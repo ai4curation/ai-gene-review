@@ -37,6 +37,7 @@ from ai_gene_review.validation.module_validator import (
     iter_evidence_go_terms,
     load_term_label_aliases,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 MODULES_DIR = PROJECT_ROOT / "modules"
@@ -776,9 +777,10 @@ def test_load_oak_adapter_map():
     assert "SBO" in cfg
 
 
-def test_load_term_label_aliases():
-    aliases = load_term_label_aliases(PROJECT_ROOT / "conf" / "oak_config.yaml")
-    assert aliases["GO:0008883"] == {"glutamyl-tRNA reductase (NADP+) activity"}
+def test_load_term_label_aliases(tmp_path):
+    config = tmp_path / "oak_config.yaml"
+    config.write_text("term_label_aliases:\n  GO:0000001: [old label, older label]\n")
+    assert load_term_label_aliases(config) == {"GO:0000001": {"old label", "older label"}}
 
 
 # --------------------------------------------------------------------------- #
@@ -849,7 +851,7 @@ def _skip_label_resolver(curie):
 def test_validate_module_file_passes_conformant_module(tmp_path):
     # Keep the smoke test focused on conformance instead of any optional
     # executable models declared by a full repository module.
-    template_doc = yaml.safe_load((MODULES_DIR / "mapk_relay.yaml").read_text())
+    template_doc = yaml.safe_load((FROZEN_REPO / "modules" / "mapk_relay.yaml").read_text())
     (tmp_path / "mapk_relay.yaml").write_text(
         yaml.safe_dump(template_doc), encoding="utf-8"
     )
@@ -864,13 +866,21 @@ def test_validate_module_file_passes_conformant_module(tmp_path):
     path = tmp_path / "conformant_mapk_relay.yaml"
     path.write_text(yaml.safe_dump(conformant_doc), encoding="utf-8")
 
-    result = validate_module_file(path, resolver=_skip_label_resolver)
+    result = validate_module_file(
+        path,
+        resolver=_skip_label_resolver,
+        genes_dir=FROZEN_REPO / "genes",
+        family_reviews_dir=FROZEN_REPO / "interpro" / "panther",
+    )
     assert result.errors == [], "\n".join(result.errors)
 
 
 def test_validate_module_file_passes_repository_module():
     result = validate_module_file(
-        MODULES_DIR / "bbsome.yaml", resolver=_skip_label_resolver
+        FROZEN_REPO / "modules" / "bbsome.yaml",
+        resolver=_skip_label_resolver,
+        genes_dir=FROZEN_REPO / "genes",
+        family_reviews_dir=FROZEN_REPO / "interpro" / "panther",
     )
     assert result.errors == [], "\n".join(result.errors)
 
@@ -1089,7 +1099,7 @@ from ai_gene_review.validation.module_validator import (  # noqa: E402
     validate_supporting_text,
 )
 
-PUBLICATIONS_DIR = PROJECT_ROOT / "publications"
+PUBLICATIONS_DIR = FROZEN_REPO / "publications"
 
 
 def test_validate_supporting_text_reports_unreadable_sources_as_unchecked():
@@ -1135,7 +1145,9 @@ BDH1_REACTION = "Reactome:R-HSA-73912"
         ("file:human/NO_SUCH_GENE/NO_SUCH_GENE-uniprot.txt", "anything", False),
     ],
 )
-def test_validate_supporting_text_checks_local_sources_in_modules(location, reference_id, quote, ok):
+def test_validate_supporting_text_checks_local_sources_in_modules(
+    frozen_local_sources, location, reference_id, quote, ok
+):
     """file:/Reactome: quotes in modules are checked in every slot that can carry one."""
     errors, _ = validate_supporting_text(location((reference_id, quote)))
     assert (errors == []) is ok, errors
@@ -1202,8 +1214,6 @@ def test_validate_supporting_text_uncached_reference_is_an_error(monkeypatch):
 def test_validate_supporting_text_verbatim_pass():
     """A quote that is a verbatim substring of the cached abstract passes."""
     pytest.importorskip("linkml_reference_validator")
-    if not (PUBLICATIONS_DIR / "PMID_10049358.md").exists():
-        pytest.skip("cached publication PMID_10049358 not present")
     doc = {
         "module": {
             "evidence": [
@@ -1222,8 +1232,6 @@ def test_validate_supporting_text_verbatim_pass():
 def test_validate_supporting_text_flags_fabricated_quote():
     """A quote absent from the cached publication is a blocking error."""
     pytest.importorskip("linkml_reference_validator")
-    if not (PUBLICATIONS_DIR / "PMID_10049358.md").exists():
-        pytest.skip("cached publication PMID_10049358 not present")
     doc = {
         "module": {
             "evidence": [
@@ -1293,8 +1301,6 @@ def test_validate_reference_titles_fetch_exception_is_warning(monkeypatch):
 @pytest.mark.integration
 def test_validate_reference_titles_correct_passes():
     pytest.importorskip("linkml_reference_validator")
-    if not (PUBLICATIONS_DIR / "PMID_10049358.md").exists():
-        pytest.skip("cached publication PMID_10049358 not present")
     doc = {
         "references": [
             {
@@ -1310,8 +1316,6 @@ def test_validate_reference_titles_correct_passes():
 @pytest.mark.integration
 def test_validate_reference_titles_wrong_title_errors():
     pytest.importorskip("linkml_reference_validator")
-    if not (PUBLICATIONS_DIR / "PMID_10049358.md").exists():
-        pytest.skip("cached publication PMID_10049358 not present")
     doc = {"references": [{"id": "PMID:10049358", "title": "An unrelated wrong title"}]}
     errors, _ = validate_reference_titles(doc, publications_dir=PUBLICATIONS_DIR)
     assert any("title mismatch" in e.lower() for e in errors), errors

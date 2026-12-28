@@ -300,17 +300,11 @@ def _score_axes(text: str) -> set[str]:
 def test_all_narrative_reviews_have_two_in_range_scores() -> None:
     """Validity of the live files: any narrative review a curator edits must still parse.
 
-    Deliberately reads the working tree and pins no count; the benchmark cohort
-    sizes are checked at the review snapshot below.
+    Deliberately reads the working tree and pins no count or gene; the benchmark
+    cohort is checked at the review snapshot below.
     """
-    tree = review_snapshot_tree(REPO_ROOT)
     for kind in ("rl", "sft"):
-        pattern = f"genes/*/*/*bioreason-{kind}-review.md"
-        paths = sorted(REPO_ROOT.glob(pattern))
-        live = {path.relative_to(REPO_ROOT).as_posix() for path in paths}
-        # Curation may add reviews but must not silently delete a benchmark one.
-        assert set(tree.glob(pattern)) <= live, sorted(set(tree.glob(pattern)) - live)
-        for path in paths:
+        for path in sorted(REPO_ROOT.glob(f"genes/*/*/*bioreason-{kind}-review.md")):
             assert _score_axes(path.read_text()) == {"correctness", "completeness"}, path
 
 

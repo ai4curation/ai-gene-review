@@ -22,9 +22,7 @@ def test_queue_runs_required_check_without_cancelling_other_groups():
     assert "merge_group" in workflow.get("on", workflow.get(True))
     assert workflow["jobs"]["test"]["strategy"]["matrix"]["python-version"] == ["3.12"]
     concurrency = workflow["concurrency"]
-    assert concurrency["cancel-in-progress"] == (
-        "${{ github.event_name == 'pull_request' || github.event_name == 'push' }}"
-    )
+    assert concurrency["cancel-in-progress"] == "${{ github.event_name == 'pull_request' }}"
     assert "(github.event_name == 'push' && github.ref)" in concurrency["group"]
     assert "github.run_id" in concurrency["group"]
     steps = workflow["jobs"]["test"]["steps"]

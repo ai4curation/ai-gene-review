@@ -1,0 +1,38 @@
+history_version: 1
+target:
+  kind: gene
+  slug: RAD54
+  organism: yeast
+  path: genes/yeast/RAD54/RAD54-ai-review.yaml
+session:
+  id: 2026-12-26T210911Z-claude-code-8cf87a
+  timestamp: '2026-12-26T21:09:11Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues:
+  - https://github.com/ai4curation/ai-gene-review/issues/3963
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/9561
+  urls: []
+events:
+- type: REVIEW
+  outcome: changed
+  sections:
+  - existing_annotations
+  summary: 'PR shepherd: regenerate the pydantic datamodel and guard it with a sync
+    test'
+  details: |
+    Addressed round-2 review on PR 9561. No curation content changed: no term, aspect, qualifier, action or core function was touched.
+
+    Blocking item. The previous round trimmed the ECO:0000312 permissible value's description in src/ai_gene_review/schema/gene_review.yaml but did not regenerate the datamodel, so src/ai_gene_review/datamodel/gene_review_model.py still carried the untrimmed text as the EvidenceType.ECOCOLON0000312 docstring, including the gene-specific clause "(seen on yeast RAD54 GO:0000724 from SGD)" that the trim existed to remove. Ran `just pydantic`; the regeneration changed exactly that one docstring line and nothing else, which also confirms the rest of the generated file was already in step with the schema.
+
+    Root cause rather than the instance. Nothing in the repo compared the two files: `just check` excludes src/ai_gene_review/datamodel/ from mypy, and the only generated-model sync guard was for the benchmark schema (packages/aigr-benchmark/tests/test_benchmark.py). Added tests/test_gene_review_datamodel_current.py, modelled on that guard, which runs gen-pydantic over src/ai_gene_review/schema/gene_review.yaml from the repo root and asserts the output equals the committed file, with "run `just pydantic`" in the failure message. It passes on the regenerated file and would have failed on the committed one. Recorded under a new "Test coverage" heading in docs/goa-evidence.md, since an evidence-enum addition is the change this guard protects.
+
+    Minor items from the same round. (1) The GO:0000724 row's reason said the oddity "prompted the schema change in this PR", which does not age well in a durable field; it now says the oddity is why ECO:0000312 is a permissible evidence value at all, with the substance unchanged. (2) docs/goa-evidence.md had the new ECO:0000312 section inserted above the pre-existing "Sources checked on 2026-11-07" list, orphaning that list from the ECO:0007744 prose it belongs to. Gave ECO:0007744 its own heading and moved its sources list back under it, so each identifier's section now ends with its own sources; no prose was reworded and no link changed.
+
+    Checks: `just validate yeast RAD54` valid; the new test passes; grep finds no supporting_text quoting either edited file (the two prior RAD54 history records reference the review path but carry no quotes).
