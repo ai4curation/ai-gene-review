@@ -1,11 +1,9 @@
 """Verbatim checks for supporting_text that quotes a local source.
 
-``conf/reference_validator_config.yaml`` lists ``file`` and ``Reactome`` under
-``skip_prefixes``, so the external reference validator passes every such quote
-without looking at it. It cannot simply be un-skipped: the validator has no
-Reactome source, and for ``file:`` it writes the file's content into the
-``publications/`` cache and reads that copy back on later runs, so an edited
-source would be compared against a stale snapshot.
+The external reference validator does not read these (see ``reference_scope``): it has no
+Reactome source, and for ``file:`` it writes the file's content into the ``publications/``
+cache and reads that copy back on later runs, so an edited source would be compared
+against a stale snapshot.
 
 This module checks those quotes against the source as it is on disk now, using
 the validator's own matcher (same normalisation, ``...`` elision and
@@ -20,27 +18,17 @@ against a cached publication. A source is tried in several renderings:
 Each rendering is also tried with brackets kept literally, because the matcher
 strips a bracket such as Rhea's ``[protein]`` as an editorial note.
 
-Quotes that already failed when this check was introduced are listed in
-``conf/local_quote_baseline.yaml`` and reported as warnings; any other failure
-is an error. Fix a listed quote, then drop it with
-``just local-quote-baseline --prune``.
-
-The baseline only ever shrinks. When a regenerated source (``just fetch-gene``
-rewriting a ``-uniprot.txt``, a re-run deep-research file) no longer contains
-text that a review quotes, re-quote the new source in the same change; do not
-rebuild the baseline with ``--write`` to make the errors go away. When a review
-file is renamed, move its baseline key to the new path unchanged.
+A quote that does not match is an error. When a regenerated source (``just fetch-gene``
+rewriting a ``-uniprot.txt``, a re-run deep-research file) no longer contains text that a
+review quotes, re-quote the new source in the same change.
 """
 
 from __future__ import annotations
 
-import hashlib
 import re
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Dict, Iterator, List, Optional, Set, Tuple
-
-import yaml
+from typing import Any, Dict, Iterator, List, Optional, Tuple
 
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 from ai_gene_review.validation.validation_report import (
@@ -49,7 +37,6 @@ from ai_gene_review.validation.validation_report import (
 )
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
-BASELINE_PATH = PROJECT_ROOT / "conf" / "local_quote_baseline.yaml"
 CHECK_TYPE = "local_source_supporting_text"
 
 _UNIPROT_LINE_CODE = re.compile(r"^[A-Z]{2}   ", re.M)
@@ -164,16 +151,6 @@ def quote_matches(quote: str, path: Path) -> bool:
     return False
 
 
-def quote_digest(reference_id: str, quote: str) -> str:
-    """Stable key for a (reference, quote) pair, insensitive to YAML reflowing.
-
-    >>> quote_digest("file:a.md", "x  y\\nz") == quote_digest("file:a.md", "x y z")
-    True
-    """
-    text = " ".join(quote.split())
-    return hashlib.sha256(f"{reference_id.strip()}\n{text}".encode()).hexdigest()[:16]
-
-
 def iter_local_quote_items(data: Any) -> Iterator[Tuple[str, str, Dict[str, Any]]]:
     """Yield ``(path, reference_id, item)`` for every local-source quote.
 
@@ -247,52 +224,23 @@ def find_local_quote_failures(
     return failures
 
 
-@lru_cache(maxsize=1)
-def _baseline(path: Path = BASELINE_PATH) -> Dict[str, Set[str]]:
-    return load_local_quote_baseline(path)
-
-
-def load_local_quote_baseline(path: Optional[Path] = None) -> Dict[str, Set[str]]:
-    """Read the gene-review local-source quote baseline."""
-    path = BASELINE_PATH if path is None else path
-    if not path.exists():
-        return {}
-    loaded = yaml.safe_load(path.read_text()) or {}
-    entries = loaded.get("entries") or {}
-    return {str(k): set(v or []) for k, v in entries.items()}
-
-
-def clear_local_quote_caches() -> None:
-    """Drop the memoised baseline and source renderings.
-
-    Call after rewriting ``conf/local_quote_baseline.yaml`` (e.g. a prune) and
-    re-validating in the same process; sources are already keyed on mtime/size.
-    """
-    _baseline.cache_clear()
-    _normalized_renderings.cache_clear()
-
-
-def baseline_key(yaml_file: Path, project_root: Path = PROJECT_ROOT) -> Optional[str]:
-    """Repo-relative POSIX path used to key a review in the baseline."""
-    try:
-        return yaml_file.resolve().relative_to(project_root).as_posix()
-    except ValueError:
+def repo_path(yaml_file: Path, project_root: Path = PROJECT_ROOT) -> Optional[str]:
+    """Repo-relative POSIX path of *yaml_file*, or None when it is outside the repository."""
+    resolved = yaml_file.resolve()
+    if not resolved.is_relative_to(project_root):
         return None
+    return resolved.relative_to(project_root).as_posix()
 
 
 def validate_local_source_quotes(
     data: Any,
     report: ValidationReport,
-    yaml_file: Optional[Path] = None,
     project_root: Path = PROJECT_ROOT,
 ) -> None:
     """Report ``file:`` / ``Reactome:`` quotes that are not in their source."""
-    key = baseline_key(yaml_file, project_root) if yaml_file is not None else None
-    known = _baseline().get(key, set()) if key else set()
-    for path, reference_id, quote, reason in find_local_quote_failures(
+    for path, reference_id, _, reason in find_local_quote_failures(
         data, project_root
     ):
-        listed = quote_digest(reference_id, quote) in known
         if reason == "unresolved":
             message = f"Cannot check supporting text: {reference_id} does not resolve to a file"
             if local_prefix(reference_id) == "Reactome":
@@ -310,10 +258,8 @@ def validate_local_source_quotes(
                 "Quote the source exactly (use ... between non-contiguous parts); a "
                 "summary or placeholder belongs in the review text, not supporting_text"
             )
-        if listed:
-            message = f"{message} (known failure, listed in conf/local_quote_baseline.yaml)"
         report.add_issue(
-            ValidationSeverity.WARNING if listed else ValidationSeverity.ERROR,
+            ValidationSeverity.ERROR,
             message,
             path=path,
             suggestion=suggestion,

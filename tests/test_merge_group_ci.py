@@ -10,7 +10,6 @@ import pytest
 
 import yaml
 
-from ai_gene_review.validation.ci_scope import QUOTE_BASELINES
 from tests.justfile_quoting import require_just
 
 
@@ -192,14 +191,14 @@ def test_signed_excerpts_do_not_validate_every_gene():
     assert "just validate-incoming-quotes" in incoming["run"]
 
 
-def test_every_conf_file_is_infra_unless_it_is_a_quote_baseline():
-    """A new conf file must be classified: it reruns everything, or it is a quote baseline."""
+def test_every_conf_file_is_infra():
+    """A change to any conf file reruns everything."""
     filters = yaml.safe_load((ROOT / ".github/ci-path-filters.yaml").read_text())
     tracked = subprocess.run(["git", "ls-files", "conf"], cwd=ROOT, capture_output=True,
                              text=True, check=True).stdout.splitlines()
     not_infra = {path for path in tracked
                  if not any(fnmatch.fnmatchcase(path, pattern) for pattern in filters["infra"])}
-    assert not_infra == set(QUOTE_BASELINES)
+    assert not_infra == set()
 
 
 def test_changed_sources_and_reviews_are_deduplicated(tmp_path):

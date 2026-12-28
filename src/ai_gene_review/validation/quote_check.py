@@ -23,30 +23,19 @@ kind, and sorts each quote into one of these outcomes:
   Quotes of only ``DR   InterPro``/``DR   PANTHER`` lines are not flagged here:
   these documents mostly cite them for family membership, which they support;
   gene reviews warn on them where they back a function claim;
-- **unchecked**: the source is a kind nothing in the repository can read (a URL,
-  a bare database id). Reported, and counted, so that output never implies these
-  were verified.
+- **no source** (``no_source``): the quote cites something nothing in the repository
+  can read (``GO:``, ``HPA:``, a bare accession) -- an error. Quote a cached source, or
+  leave ``supporting_text`` out and keep the citation;
+- **unchecked**: the quote cites a web page (``url:``, ``https:``), which this check does
+  not read yet, or has no reference id. Reported and counted, so that output never
+  implies these were verified. The reference validator does check the ``url:`` quotes
+  of gene reviews against the pages cached under ``publications/``.
 
 Literature quotes (``PMID:``, ``DOI:``) use the shared ``SupportingTextValidator``
 against ``publications/``; ``file:`` and ``Reactome:`` quotes use
 ``local_source_text``. Both apply the same normaliser, so a quote passes here
 exactly when it would pass in a gene review.
 
-Failures that already existed when a document kind was brought under this check
-are listed in ``conf/quote_check_baseline.yaml`` (keyed by file and
-``quote_digest``, the same scheme gene reviews use in
-``conf/local_quote_baseline.yaml``). A listed failure is reported as a warning;
-any other failure is an error. The baseline only ever shrinks:
-
-    just validate-quotes                     # check the default scope
-    just validate-quotes --prune-baseline    # drop entries that now pass
-
-A check added later brings its own outcome, which is seeded once with the
-failures that existed when it was introduced (``--seed-outcome dr_go_only``)
-and only shrinks from then on.
-
-Gene reviews are not in the default scope: ``validator.py`` already checks their
-``file:``/``Reactome:`` quotes (``local_source_text``) and their literature quotes.
 """
 
 from __future__ import annotations
@@ -56,19 +45,17 @@ import sys
 from collections import Counter
 from dataclasses import dataclass
 from enum import Enum
-from functools import lru_cache
 from pathlib import Path
-from typing import Any, Dict, Iterator, List, Optional, Sequence, Set, Union
+from typing import Any, Iterator, List, Optional, Sequence, Union
 
 import yaml
 
 from ai_gene_review.validation.parallel import ordered_map
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
-    baseline_key,
     local_prefix,
-    quote_digest,
     quote_matches,
+    repo_path,
     resolve_local_source,
 )
 from ai_gene_review.validation.uniprot_quote_source import (
@@ -77,15 +64,13 @@ from ai_gene_review.validation.uniprot_quote_source import (
     cross_reference_check,
     is_uniprot_source,
 )
-from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
 from ai_gene_review.validation.supporting_text import (
     LITERATURE_PREFIXES,
     build_supporting_text_validator,
     is_unfetchable,
 )
+from ai_gene_review.validation.validation_report import ValidationReport, ValidationSeverity
 from ai_gene_review.yaml_utils import safe_load
-
-BASELINE_PATH = PROJECT_ROOT / "conf" / "quote_check_baseline.yaml"
 
 #: Document kinds checked by ``just validate-quotes``: every committed YAML that
 #: carries quotes and is not a gene review, including regulatory-evidence sidecars.
@@ -111,6 +96,9 @@ EXCLUDED_PARTS = ("recapitulation-experiment",)
 #: Keys that name the source of the ``supporting_text`` beside them, in priority order.
 REFERENCE_KEYS = ("reference_id", "source_id", "reference")
 
+#: Prefixes of web pages, whose quotes are reported as unchecked.
+WEB_PREFIXES = frozenset({"url", "http", "https"})
+
 
 class Outcome(str, Enum):
     """What happened when a quote was checked."""
@@ -118,13 +106,17 @@ class Outcome(str, Enum):
     VERIFIED = "verified"
     NOT_FOUND = "not_found"
     UNRESOLVED = "unresolved"
+    #: The cited id is of a kind nothing in the repository can read.
+    NO_SOURCE = "no_source"
     UNCHECKED = "unchecked"
     #: Verbatim, but every matched line is a UniProt ``DR   GO;`` cross-reference.
     DR_GO_ONLY = "dr_go_only"
 
 
-#: Outcomes that are errors unless baselined.
-FAILURES = frozenset({Outcome.NOT_FOUND, Outcome.UNRESOLVED, Outcome.DR_GO_ONLY})
+#: Outcomes that are errors.
+FAILURES = frozenset(
+    {Outcome.NOT_FOUND, Outcome.UNRESOLVED, Outcome.NO_SOURCE, Outcome.DR_GO_ONLY}
+)
 
 
 @dataclass(frozen=True)
@@ -143,12 +135,11 @@ class QuoteResult:
     quote: Quote
     outcome: Outcome
     detail: str = ""
-    baselined: bool = False
 
     @property
     def blocking(self) -> bool:
         """True when this result should fail validation."""
-        return self.outcome in FAILURES and not self.baselined
+        return self.outcome in FAILURES
 
 
 def iter_quotes(data: Any) -> Iterator[Quote]:
@@ -252,95 +243,49 @@ def check_quote(
         if is_unfetchable(message):
             return QuoteResult(quote, Outcome.UNRESOLVED, f"{ref} is not cached: {message}")
         return QuoteResult(quote, Outcome.NOT_FOUND, f"{ref}: {message}")
+    if ref.split(":", 1)[0].strip().lower() in WEB_PREFIXES:
+        return QuoteResult(quote, Outcome.UNCHECKED, "web page, not read by this check")
     return QuoteResult(
-        quote, Outcome.UNCHECKED, f"no checkable source for prefix {ref.split(':', 1)[0]!r}"
+        quote, Outcome.NO_SOURCE, f"{ref} has no cached source this quote can be checked against"
     )
 
 
-#: A baseline: ``{repo-relative file: {outcome: {quote digest, ...}}}``. Entries are
-#: split by outcome so a quote that misquotes a readable source (``not_found``,
-#: fixable now) stays distinguishable from one whose source is absent
-#: (``unresolved``), and a quote cannot move from one class to the other unseen.
-Baseline = Dict[str, Dict[str, Set[str]]]
-
-#: The outcome keys a baseline may use.
-BASELINE_OUTCOMES = (Outcome.NOT_FOUND.value, Outcome.UNRESOLVED.value, Outcome.DR_GO_ONLY.value)
-
-#: Outcomes added after the baseline was created. Each may be seeded once, with
-#: the failures that existed when its check was introduced (``--seed-outcome``).
-NEW_CHECK_OUTCOMES = (Outcome.DR_GO_ONLY.value,)
-
-
-def load_baseline(path: Optional[Path] = None) -> Baseline:
-    """Read the baseline file (a fresh copy, safe to mutate).
-
-    *path* defaults to the module's ``BASELINE_PATH``, looked up at call time so
-    that redirecting it (as the tests do) also redirects reads.
-
-    >>> load_baseline(Path("/nonexistent.yaml"))
-    {}
-    """
-    path = BASELINE_PATH if path is None else path
-    if not path.exists():
-        return {}
-    return {k: {o: set(d) for o, d in v.items()} for k, v in _load_baseline(path).items()}
-
-
-@lru_cache(maxsize=4)
-def _load_baseline(path: Path) -> Baseline:
-    """Parse the baseline once per process (module validation checks one file at a time)."""
-    loaded = yaml.safe_load(path.read_text()) or {}
-    baseline: Baseline = {}
-    for key, by_outcome in (loaded.get("entries") or {}).items():
-        unknown = set(by_outcome or {}) - set(BASELINE_OUTCOMES)
-        if unknown:
-            raise ValueError(f"{path}: {key}: unknown baseline outcome(s) {sorted(unknown)}")
-        baseline[str(key)] = {o: set(d or []) for o, d in (by_outcome or {}).items()}
-    return baseline
-
-
 def check_document(
-    data: Any,
-    yaml_file: Optional[Path] = None,
-    project_root: Path = PROJECT_ROOT,
-    validator: Any = None,
-    baseline: Optional[Baseline] = None,
+    data: Any, project_root: Path = PROJECT_ROOT, validator: Any = None
 ) -> List[QuoteResult]:
-    """Check every quote in *data*; mark failures listed in the baseline.
+    """Check every quote in *data*."""
+    return [check_quote(quote, project_root, validator) for quote in iter_quotes(data)]
 
-    A failure is baselined only under its own outcome: a quote listed as
-    ``unresolved`` whose source now exists but does not contain it blocks.
+
+def validate_quote_sources_exist(data: Any, report: ValidationReport) -> None:
+    """Report gene-review quotes that cite something nothing in the repository can read.
+
+    The other outcomes are reported by the checks that read those sources: the reference
+    validator, ``local_source_text`` and ``uniprot_quote_source``.
     """
-    if baseline is None:
-        baseline = _load_baseline(BASELINE_PATH) if BASELINE_PATH.exists() else {}
-    key = baseline_key(yaml_file, project_root) if yaml_file is not None else None
-    known = baseline.get(key, {}) if key else {}
-    results = []
     for quote in iter_quotes(data):
-        result = check_quote(quote, project_root, validator)
-        if result.outcome in FAILURES and quote.reference_id:
-            if quote_digest(quote.reference_id, quote.text) in known.get(result.outcome.value, set()):
-                result = QuoteResult(quote, result.outcome, result.detail, baselined=True)
-            elif result.outcome is Outcome.NOT_FOUND:
-                # The linkml-reference-validator 0.9 upgrade baseline (shrink-only).
-                cause = baselined_cause(quote.path, quote.reference_id, quote.text)
-                if cause is not None:
-                    result = QuoteResult(
-                        quote, result.outcome, result.detail + baseline_note(cause), baselined=True
-                    )
-        results.append(result)
-    return results
+        ref = quote.reference_id
+        if not ref or local_prefix(ref) is not None or literature_prefix(ref) is not None:
+            continue
+        result = check_quote(quote)
+        if result.outcome is Outcome.NO_SOURCE:
+            report.add_issue(
+                ValidationSeverity.ERROR,
+                f"Cannot check supporting text: {result.detail}",
+                path=quote.path,
+                suggestion=(
+                    "Quote a cached source (a PMID or DOI, file:, Reactome:), or leave "
+                    "supporting_text out and keep the citation"
+                ),
+                validation_category="ReferenceValidator",
+                check_type="supporting_text_no_source",
+            )
 
 
 def format_result(path: Path, result: QuoteResult) -> str:
     """One output line for a non-verified result."""
     q = result.quote
-    if result.blocking:
-        tag = "❌ ERROR"
-    elif result.baselined:
-        tag = "⚠️  WARN (baselined)"
-    else:
-        tag = "ℹ️  UNCHECKED"
+    tag = "❌ ERROR" if result.blocking else "ℹ️  UNCHECKED"
     return f"{tag} {path}: {q.path} [{q.reference_id}] {result.detail}"
 
 
@@ -355,64 +300,13 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     return sorted(files)
 
 
-def write_baseline(entries: Baseline, path: Optional[Path] = None) -> None:
-    """Write *entries* to the baseline file (default: ``BASELINE_PATH`` at call time)."""
-    path = BASELINE_PATH if path is None else path
-    header = (
-        "# Known failing supporting_text quotes outside gene reviews.\n"
-        "#\n"
-        "# Generated by ai_gene_review.validation.quote_check; do not add entries by hand.\n"
-        "# Each entry is quote_digest(reference_id, supporting_text) for a quote that\n"
-        "# failed when its document kind was brought under the check (issue #6021),\n"
-        "# listed under its outcome: not_found (the source exists but does not contain\n"
-        "# the quote; fixable now), unresolved (the source is missing) or dr_go_only\n"
-        "# (the quote is only UniProt DR GO lines, seeded when that check was added in\n"
-        "# issue #6970).\n"
-        "# Listed quotes are reported as WARNINGs; any other failure is an ERROR.\n"
-        "# Fix a quote, then shrink this file with:\n"
-        "#   just validate-quotes --prune-baseline\n"
-    )
-    body = yaml.safe_dump(
-        {
-            "entries": {
-                k: {o: sorted(entries[k][o]) for o in BASELINE_OUTCOMES if entries[k].get(o)}
-                for k in sorted(entries)
-                if any(entries[k].values())
-            }
-        },
-        sort_keys=False,
-        width=100,
-    )
-    path.write_text(header + body)
-    _load_baseline.cache_clear()  # a later read in this process must see the new file
-
-
-def count_entries(baseline: Baseline) -> int:
-    """Number of digests in *baseline*.
-
-    >>> count_entries({"a.yaml": {"not_found": {"x", "y"}, "unresolved": {"z"}}})
-    3
-    """
-    return sum(len(d) for v in baseline.values() for d in v.values())
-
-
-#: The baseline each process checks against, set by ``_prepare``.
-_run_baseline: Baseline = {}
-
-
-def _prepare(baseline: Baseline) -> None:
-    """Give this process the baseline read by the parent."""
-    global _run_baseline
-    _run_baseline = baseline
-
-
 def _check_file(path: Path) -> Union[List[QuoteResult], str]:
     """Check one file's quotes, or return the YAML error text if it cannot be parsed."""
     try:
         data = safe_load(path.read_text())
     except yaml.YAMLError as exc:  # reported by main, which keeps checking the rest
         return str(exc)
-    return check_document(data, path, baseline=_run_baseline)
+    return check_document(data)
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
@@ -422,109 +316,38 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument(
         "--show-unchecked",
         action="store_true",
-        help="List each quote whose source cannot be checked (default: count only)",
-    )
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument(
-        "--prune-baseline",
-        action="store_true",
-        help="Drop baseline entries that now pass (never adds one)",
-    )
-    mode.add_argument(
-        "--init-baseline",
-        action="store_true",
-        help="Create the baseline from every current failure, over the full default "
-        "scope. Refuses when the baseline already exists: once created it only shrinks",
-    )
-    mode.add_argument(
-        "--seed-outcome",
-        choices=NEW_CHECK_OUTCOMES,
-        help="Add the current failures of one outcome a newer check introduced, over the "
-        "full default scope. Refuses once the baseline holds any entry for it",
+        help="List each quote from a web page or with no reference id (default: count only)",
     )
     args = parser.parse_args(argv)
-    if args.seed_outcome and args.files:
-        parser.error("--seed-outcome needs the full default scope; pass no files")
-    if args.seed_outcome and any(args.seed_outcome in v for v in load_baseline().values()):
-        parser.error(
-            f"{BASELINE_PATH} already lists {args.seed_outcome} failures and only shrinks; "
-            "fix failures instead"
-        )
-    if args.init_baseline and args.files:
-        parser.error("--init-baseline needs the full default scope; pass no files")
-    if args.init_baseline and BASELINE_PATH.exists():
-        parser.error(
-            f"{BASELINE_PATH} already exists and only shrinks; fix failures instead, "
-            "or delete the file deliberately in a reviewed change"
-        )
-    if args.prune_baseline and args.files:
-        parser.error("--prune-baseline needs the full default scope; pass no files")
     files = args.files or default_files()
 
-    baseline = load_baseline()
-    current: Baseline = {}
     totals: Counter = Counter()
     blocking = 0
     unparseable: List[Path] = []
-    for path, checked in zip(files, ordered_map(_check_file, files, _prepare, (baseline,))):
+    for path, checked in zip(files, ordered_map(_check_file, files, build_supporting_text_validator)):
         if isinstance(checked, str):
             print(f"❌ ERROR {path}: not valid YAML, so its quotes cannot be checked: {checked}")
             unparseable.append(path)
             continue
-        key = baseline_key(path)
+        shown = Path(repo_path(path) or path)
         for result in checked:
             totals[result.outcome.value] += 1
-            if result.outcome in FAILURES and key and result.quote.reference_id:
-                current.setdefault(key, {}).setdefault(result.outcome.value, set()).add(
-                    quote_digest(result.quote.reference_id, result.quote.text)
-                )
             if result.outcome is Outcome.VERIFIED:
                 continue
             if result.blocking:
                 blocking += 1
             if result.outcome is Outcome.UNCHECKED and not args.show_unchecked:
                 continue
-            print(format_result(Path(key) if key else path, result))
+            print(format_result(shown, result))
     print(
         f"Quotes: {totals['verified']} verified; "
         f"{totals['not_found']} not found in their source and "
         f"{totals['unresolved']} with a missing source and "
-        f"{totals['dr_go_only']} citing only UniProt DR GO lines "
-        f"({blocking} blocking, {sum(totals[o.value] for o in FAILURES) - blocking} baselined); "
+        f"{totals['no_source']} citing something that cannot be read and "
+        f"{totals['dr_go_only']} citing only UniProt DR GO lines; "
         f"{len(unparseable)} unparseable file{'' if len(unparseable) == 1 else 's'}; "
-        f"{totals['unchecked']} unchecked (no readable source); {len(files)} files"
+        f"{totals['unchecked']} unchecked (web page or no reference id); {len(files)} files"
     )
-    if args.init_baseline:
-        if unparseable:
-            # An unreadable file contributes no failures, so the baseline would be incomplete.
-            print("Not writing a baseline: fix the unparseable files first")
-            return 1
-        write_baseline(current)
-        print(f"Wrote {count_entries(current)} entries to {BASELINE_PATH}")
-        return 0
-    if args.seed_outcome:
-        if unparseable:
-            print("Not seeding: fix the unparseable files first")
-            return 1
-        seeded = {k: {o: set(d) for o, d in v.items()} for k, v in baseline.items()}
-        for k, v in current.items():
-            if v.get(args.seed_outcome):
-                seeded.setdefault(k, {})[args.seed_outcome] = set(v[args.seed_outcome])
-        write_baseline(seeded)
-        print(f"Added {count_entries(seeded) - count_entries(baseline)} {args.seed_outcome} entries")
-        return 0
-    if args.prune_baseline:
-        if unparseable:
-            # An unreadable file contributes no current failures, so pruning would
-            # silently drop its baseline entries. Fix the YAML first.
-            print("Not pruning: fix the unparseable files first, or their entries would be dropped")
-            return 1
-        pruned = {
-            k: {o: d & current.get(k, {}).get(o, set()) for o, d in v.items()}
-            for k, v in baseline.items()
-        }
-        write_baseline(pruned)
-        print(f"Dropped {count_entries(baseline) - count_entries(pruned)} baseline entries that now pass")
     return 1 if blocking or unparseable else 0
 
 

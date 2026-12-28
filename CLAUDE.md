@@ -902,11 +902,16 @@ is literal text, not editorial commentary.
 Quotes citing `file:` or `Reactome:` sources are checked the same way, against
 the local file (resolved under `genes/`, then the repository root) or the cached
 `reactome/R-*.md` entry; a UniProt flat-file quote may run across the file's line
-wraps. Failures that predate this check are listed in `conf/local_quote_baseline.yaml`
-and only warn; fix them and run `just local-quote-baseline --prune`, never add to it.
-If `just fetch-gene` or a re-run deep-research file changes a source so that a quote
-no longer matches, re-quote the new text in the same change; if a review file is
-renamed, move its key in the baseline unchanged.
+wraps. If `just fetch-gene` or a re-run deep-research file changes a source so that a quote
+no longer matches, re-quote the new text in the same change.
+
+**A quote nothing can check is an error**, in every kind of file. There is no list of
+known failures and no prefix that is skipped. A term definition (`GO:`), a database page
+(`HPA:`, `PDB:`, `PROSITE:`), a `PMC:` id or a bare accession has no cached text here:
+quote the paper or record behind it, or leave `supporting_text` out and keep the
+citation. A paper must be cached in `publications/` for its quotes and its title to be
+checked; a reference PubMed has deleted needs a `reference_review.replacement`, and its
+title is then checked against the replacement.
 
 The same checks apply to every other YAML kind that carries quotes: modules,
 family reviews, GO-CAM reviews, rules and projects. `just validate-quotes`
@@ -915,20 +920,14 @@ whether its source is named by `source_id`, `reference_id`, `reference` or the
 enclosing `references[].id`. It runs on every PR, not only when the quoting file
 changes, because a quote breaks when its *source* changes: editing a gene review
 can break a family review or module that quotes it, so re-run it after rewriting
-any file that others cite. A quote whose source has no readable text (`url`, `GO:`,
-`PMCID:`, no reference id) is reported as unchecked, never as verified. Failures
-that predate the check are in `conf/quote_check_baseline.yaml`, which only shrinks
-(`just validate-quotes --prune-baseline`).
+any file that others cite. Outside gene reviews, quotes from a web page (`url:`) and
+quotes with no reference id are not read yet: they are counted as unchecked, never as
+verified.
 
-**Signed excerpts and the 0.9 upgrade baseline.** A literature quote missing
+**Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against
 `signed_excerpts/<STEM>.yaml`, which is synced from a private full-text store by
 `just sync-signed-excerpts` and never written by hand (`docs/signed_excerpts.md`).
-Quotes that linkml-reference-validator 0.9 newly rejects (whole-word matching,
-newly checked findings and titles) are listed by cause in the shrink-only
-`conf/lrv_upgrade_baseline.yaml` and only warn. Never add to it: fix the quote
-(or the welded publication), then `just lrv-upgrade-baseline prune`
-(`docs/lrv_upgrade_baseline.md`).
 
 **Never cite a GOA file as support.** `GENE-goa.tsv` lists the annotations
 under review: it says what is annotated, never why it is true, so a
@@ -985,7 +984,7 @@ they remain fair support for family membership.
 other than ND, or a core function) is an **error**
 (`uniprot_quote_label_only_support`), whatever the row's action: it has no
 evidence behind it. A `PE` quote counts here when it supports an ACCEPT, a NEW
-or a core function, and a baselined quote counts like any other. One real item
+or a core function. One real item
 clears it, and the flagged quotes beside it stay warnings. Follow the record to the paper behind the label (its
 `RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
 and say in `reason` that no evidence was found.
@@ -1064,8 +1063,9 @@ supported_by:
       status: OPEN                       # or UNOBTAINABLE; never "resolved"
 ```
 
-The quote is always checked. Not found, and the cache holds no full text: a warning. Not
-found, and the cache holds full text: an error, so quote the full text verbatim. A request is
+The quote is always checked, and one that is not in the cached record is an error, with or
+without a request. To ask about something the cache does not say, leave `supporting_text` out
+and put it in `claims_to_check`. A request is
 resolved (reported as info; remove it) when the quote is exactly a signed excerpt, which
 resolves any request, or, for `VERIFY_SNIPPET_IN_CONTEXT` only, when it validates against cached
 full text. A `FIND_SUPPORT` or `CHECK_FIGURES_TABLES` request stays open on cached full text

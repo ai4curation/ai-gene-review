@@ -12,23 +12,22 @@ out, never recorded. The rule is shared with dismech and the mechmaker template:
   there says nothing about a table (CHECK_FIGURES_TABLES) or about support the abstract lacked
   (FIND_SUPPORT); those stay open until someone reads the full text and removes the request.
 
-The quote is always checked; the request only selects how a result is reported:
+The quote is always checked, and a request changes only what is reported beside the result:
 
-* Not found, and the cache holds no full text (abstract-only, no body, not cached): a
-  **warning**. The quote cannot be checked until someone with the full text checks it.
+* Not found: an **error**, as for any quote. A request never excuses a quote that the
+  cached record does not contain. Leave ``supporting_text`` out and put what needs
+  checking in ``claims_to_check``.
 * Resolved: reported as INFO, so the request can be removed. The weekly cache warmer creates
   this case whenever it upgrades an abstract to full text, so it must not block other changes.
 * Found, not resolved (in the abstract, or a FIND_SUPPORT / CHECK_FIGURES_TABLES quote found in
   cached full text): clean, and the request stays open.
-* Not found, and the cache holds full text: an **error**, as for any quote. A request never
-  excuses a quote that the full text does not contain.
 
 Only ``supported_by`` items carry requests. ``references[].findings`` quotes are graded by
 ``validator.validate_reference_finding_supporting_text``, which excuses no mismatch, and
 non-literature references (``file:``, ``Reactome:``) are checked by ``local_source_text``.
 
-The reference validator has no per-entry severity, so :func:`install_full_text_request_grading`
-re-grades the results of its LinkML plugin, the way ``title_matching`` extends its matcher;
+:func:`install_full_text_request_grading` adds the resolved notice to the results of the
+reference validator's LinkML plugin, the way ``title_matching`` extends its matcher;
 ``reference_cli`` installs both.
 """
 
@@ -42,7 +41,7 @@ from typing import Any, Iterator, List, Optional, Tuple
 
 import yaml
 
-from ai_gene_review.validation.local_source_text import PROJECT_ROOT, baseline_key
+from ai_gene_review.validation.local_source_text import PROJECT_ROOT, repo_path
 from ai_gene_review.validation.supporting_text import (
     LITERATURE_PREFIXES,
     build_supporting_text_validator,
@@ -70,7 +69,7 @@ class Grade(str, Enum):
     IN_ABSTRACT = "in_abstract"
     #: Found in cached full text, but the request asks for more than the quote. Still open.
     READ = "read"
-    #: Not found, and the cache holds no full text: a warning.
+    #: Not found, and the cache holds no full text: an error.
     UNVERIFIABLE = "unverifiable"
     #: Matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT) is in cached full text.
     RESOLVED = "resolved"
@@ -184,7 +183,7 @@ def _resolved_message(reference_id: str, signed_excerpt: bool) -> str:
 
 
 def install_full_text_request_grading() -> None:
-    """Re-grade the reference validator plugin's results for requested ``supported_by`` quotes.
+    """Make the reference validator plugin report resolved ``full_text_request`` items.
 
     Installing again replaces the previous installation.
     """
@@ -203,7 +202,7 @@ def install_full_text_request_grading() -> None:
         if not is_requested_literature_quote(instance, path):
             yield from original(self, instance, class_name, path, *args, **kwargs)
             return
-        results = list(original(self, instance, class_name, path, *args, **kwargs))
+        yield from original(self, instance, class_name, path, *args, **kwargs)
         reference_id = instance["reference_id"].strip()
         quote = instance["supporting_text"]
         excerpt_path = f"{path}.supporting_text" if path else "supporting_text"
@@ -212,18 +211,6 @@ def install_full_text_request_grading() -> None:
         check = self.validator.validate(quote, reference_id, path=excerpt_path)
         signed = matches_signed_excerpt(reference_id, quote, self.validator.config.signed_excerpts_dir)
         verdict = grade_result(check, full_text, request_reason(instance), signed)
-        for result in results:
-            if (
-                verdict == Grade.UNVERIFIABLE
-                and result.instantiates == excerpt_path
-                and result.severity == Severity.ERROR
-            ):
-                result = result.model_copy(update={
-                    "severity": Severity.WARN,
-                    "message": f"{result.message} ({SLOT}: the cached record holds no "
-                    "full text, so the quote cannot be checked yet)",
-                })
-            yield result
         if verdict == Grade.RESOLVED:
             yield LinkMLValidationResult(
                 type="reference_validation",
@@ -308,7 +295,7 @@ def scan_files(
     found: List[RequestedQuote] = []
     for file in files:
         data = yaml.safe_load(file.read_text())
-        key = baseline_key(file) or str(file)
+        key = repo_path(file) or str(file)
         for path, item in iter_requests(data):
             reference_id = str(item.get("reference_id") or "").strip()
             quote = item.get("supporting_text")
