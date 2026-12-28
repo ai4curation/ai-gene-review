@@ -1,9 +1,8 @@
 """Compare the deposited Agm1 protein entities with the Af293 reference protein.
 
 From this directory, run `python3 check_agm1_structures.py | diff -u agm1-structures.tsv -`.
-The matching-residue count sums the ordered, identical blocks in each deposited
-sequence and the canonical UniProt sequence, without counting missing residues.
-The TSV and the accompanying UniProt excerpt were retrieved on 2026-12-27.
+Each block gives 1-based inclusive residue ranges as reference=entity.
+The count sums the lengths of those identical blocks.
 """
 
 import csv
@@ -39,6 +38,10 @@ def compare(pdb_id, reference):
         "reference": reference["primaryAccession"],
         "reference_length": len(reference_sequence),
         "matching_residues": sum(block.size for block in blocks),
+        "identical_blocks_reference_entity": ",".join(
+            f"{block.a + 1}-{block.a + block.size}={block.b + 1}-{block.b + block.size}"
+            for block in blocks if block.size
+        ),
         "source_url": url,
     }
 
