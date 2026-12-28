@@ -9,3 +9,5 @@ The substrate assignment uses the paralog-specific results. [PMID:22179608 "Thes
 The PANTHER 20.0 graft PTN000876888 carries seven ancestral terms. The ME49 record places S8FDK9 in PTHR11157:SF126. The specificity of individual T. gondii paralogs determines which substrate and pathway assignments transfer.
 
 UniProt labels the 727-residue ME49 model with a RuleBase feature-transfer caution. The record identifies no specific catalytic residue as missing. Table S1 establishes locus identity across the legacy identifiers, while the exact boundaries of the assayed protein and the current model remain distinct questions.
+
+NCBI Protein lists the historical GT1 accession EEE21454.1 as 727 residues (record status "dead"). InterPro maps PF01151 to S8FDK9 residues 28–248. The structured model issue records the C-terminal uncertainty without assigning a second gene.

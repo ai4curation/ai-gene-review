@@ -7,3 +7,5 @@ The assigned condensation step and the localization have separate evidence. [PMI
 The substrate assignment uses the paralog-specific results. [PMID:22179608 "ELO-B elongates C18:1 to C22:1 in two carbon increments."] [PMID:22179608 "Specifically, down-regulation of ELO-B activity severely ablated labeling of the monounsaturated very long chain fatty acids C20:1, C22:1, C24:1, and C26:1 (Fig. 7A and Table 2)."]
 
 The PANTHER 20.0 graft PTN000876793 carries seven ancestral terms. The ME49 record places S8F9W9 in PTHR11157:SF140. The specificity of individual T. gondii paralogs determines which substrate and pathway assignments transfer.
+
+S8F9W9 matches IPR002076 and PF01151. Its UniProt cross-references lack the IPR030457 and PS01188 conserved-site hits seen in ELO-A and ELO-C. Absence of a profile hit does not establish loss of activity. [PMID:22179608 "ELO-B elongates C18:1 to C22:1 in two carbon increments."]
