@@ -1,70 +1,32 @@
-# ATP5PO (OSCP) review notes
+# ATP5PO (Human, UniProtKB:P48047) — Curation Notes
 
-UniProtKB:P48047 · HGNC:850 · gene ATP5PO (syn. ATP5O, ATPO) · 213 aa precursor
-(transit peptide 1-23; mature chain 24-213). Family: ATPase delta chain family.
+## 1. Gene & Family Context (`PANTHER:PTHR11910`)
+- **HGNC / UniProt**: `ATP5PO` (`HGNC:850`; synonyms `ATP5O`, `ATPO`, `OSCP`), `UniProtKB:P48047` (`SV=1`, 213 aa precursor: mitochondrial transit peptide `1–23` containing a cytoplasmic SIFI-complex degron `5–23`, mature chain `24–213` = 190 aa).
+- **PANTHER 19.0 Placement**: Assigned to `PANTHER:PTHR11910:SF21` (*ATP SYNTHASE SUBUNIT O, MITOCHONDRIAL*, clade `PTN002629318` inside the eukaryotic mitochondrial OSCP clade `PTN000226815`). Note a Homininae duplication node (`PTN004320594`) in PANTHER 19.0 creates a sister fragment clade `PTHR11910:SF20` (`PTN008332374`, unreviewed N-terminally truncated chimpanzee `A0A2I3SJP9` and gorilla `A0A2I2ZUK6`), whereas full-length human (`P48047`), chimpanzee (`A0A2I3RUL9`), and gorilla (`G3RA47`) reside in `SF21`.
+- **Subunit Nomenclature Cross-Over**: Eukaryotic mitochondrial OSCP (`ATP5PO`, `PTHR11910`) is the evolutionary ortholog of bacterial plasma-membrane F1 subunit delta (`atpH`/`uncH`, `P0ABA4`) and chloroplastic thylakoid CF1 subunit delta (`ATPD`, `Q9SSS9`), whereas mitochondrial `ATP5F1D` ("subunit delta") is the central-stalk rotor subunit orthologous to bacterial/chloroplastic subunit epsilon (`PTHR13822`).
 
-## Function (verified biology)
+## 2. Structural & Biochemical Mechanism
+- **Cryo-EM Structure of Human Complex V** ([PMID:37244256](https://pubmed.ncbi.nlm.nih.gov/37244256), `PDB:8H9E`–`8H9V`, 2.53–3.02 Å): Resolves mature `ATP5PO` (chain O, residues `24–213`) at the matrix apex ("crown") of the peripheral stator stalk alongside `ATP5PB` (b), `ATP5PD` (d), and `ATP5PF` (F6). Its N-terminal six-helix bundle (`Tyr41` in α1, `Arg117` in α5; family site `PANTHER:PTHR11910#ntd_alpha_tail_pocket`) clamps the N-terminal α-helices of the three `ATP5F1A` (α) subunits to prevent futile co-rotation of the `α3β3` catalytic head with the `γδε` central rotor, while its C-terminal mixed four-stranded β-sheet/two-helix module (`Gly184`, `Asp195`, `Ser197`; `PANTHER:PTHR11910#ctd_peripheral_stalk_sheet`) docks onto the upper helices of `ATP5PB` and `ATP5PF`.
+- **Human Mendelian Genetics (MC5DN7 / Leigh Syndrome)**:
+  - Compound heterozygous variants (`c.34C>T` p.Gln12Ter and `c.329-20A>G`) cause autosomal-recessive Mitochondrial Complex V Deficiency, Nuclear Type 7 (`MC5DN7`, `MIM:620359`) ([PMID:34954817](https://pubmed.ncbi.nlm.nih.gov/34954817)).
+  - Independent families carrying homozygous splice-donor variant `c.87+3A>G` skip coding exon 2 (17-aa in-frame deletion in the NTD), causing severe depletion of `ATP5PO` and peripheral-stalk subunits (`b`, `d`), loss of assembled Complex V holoenzyme on BN-PAGE, ~35% residual oligomycin-sensitive ATPase activity, and failure of `hATP5PO-Δex2` (unlike wild-type `hATP5PO-WT`) to rescue respiratory growth of `S. cerevisiae atp5Δ` ([PMID:35621276](https://pubmed.ncbi.nlm.nih.gov/35621276), [PMID:40913360](https://pubmed.ncbi.nlm.nih.gov/40913360)).
+- **Post-Translational Regulation & Residue Numbering**:
+  - **SIRT3 Deacetylation at `Lys162` (mature `Lys139`)**: [PMID:24252090](https://pubmed.ncbi.nlm.nih.gov/24252090) demonstrated in human HCT116/HEK293T cells, human skeletal muscle (pre/post-bariatric surgery), and `Sirt3-/-` mice that `SIRT3` directly binds and deacetylates `OSCP` within the conserved `TVLKSFLSQGQ` motif (`Lys162` in full-length 213-aa `P48047` and `Q9DB20`; `Lys139` of mature 190-aa `OSCP` `24–213` — note [PMID:24252090](https://pubmed.ncbi.nlm.nih.gov/24252090) parenthetically wrote `"163 for the full-length protein"` by adding 24 instead of the 23-residue transit peptide!). Deacetylation-mimetic `K139R` (`K162R`) increases mitochondrial ATP levels.
+  - **Murine Cardiomyocyte `Lys162` & Stress `Lys51` Studies**: [PMID:41233904](https://pubmed.ncbi.nlm.nih.gov/41233904) studied murine `Atp5po` (`Q9DB20:Lys162`, matching canonical `P48047:Lys162`), confirming `SIRT3` deacetylates `K162` (though its Abstract contains an internal typo `"upregulate the acetylation level"` contradicted by its own Results Fig. 8C `"leading to a decrease in ATP5O acetylation"`, and its Methods misstate a *Bifidobacterium bifidum* FASTA database for LC-MS/MS). [PMID:38645677](https://pubmed.ncbi.nlm.nih.gov/38645677) studied murine `Atp5po` `Lys51` (`Q9DB20:Lys51`, matching canonical `P48047:Lys51`) decrotonylation by S424-phosphorylated `HDAC2` under chronic stress.
+  - **Precursor Import Quality Control**: Unimported cytoplasmic `ATP5PO` precursor is ubiquitinated via its N-terminal SIFI-degron (`5–23`) by the `UBR4`/`KCMF1` SIFI E3 ligase complex ([PMID:38297121](https://pubmed.ncbi.nlm.nih.gov/38297121)).
 
-ATP5PO encodes the **oligomycin sensitivity conferral protein (OSCP)**, the subunit at
-the top of the **peripheral (stator) stalk** of the mitochondrial F1Fo ATP synthase
-(Complex V). It caps the F1 catalytic head and, together with the b/F6/d subunits, forms
-the stationary peripheral stalk that holds the F1 alpha3beta3 catalytic hexamer static
-against the rotating central stalk — essential for coupling proton flux through Fo to ATP
-synthesis in F1. It is a **structural (non-catalytic) subunit**; it confers oligomycin
-sensitivity on the complex.
+## 3. Audit of External Sources (`ATP5PO-deep-research-affinage.md` & `ATP5PO-uniprot.txt`)
+- **Affinage (`file:human/ATP5PO/ATP5PO-deep-research-affinage.md`)**:
+  - Rated `relevance: HIGH`, `correctness: DISPUTED` with structured `source_defects` (`resource: AFFINAGE`):
+    1. `WRONG_STATEMENT` on `dated_findings` (`PMID:41233904`): Affinage propagates the abstract typo of [PMID:41233904](https://pubmed.ncbi.nlm.nih.gov/41233904) (`"CVB-D upregulates SIRT3 expression, which increases ATP5O acetylation (at K162) and enhances mitochondrial function. ATP5O knockout inhibited the protective effects of SIRT3 overexpression in DCM, establishing SIRT3 as a writer and K162 as a functional acetylation site on ATP5O."`), falsely calling the NAD+-dependent deacetylase (eraser) `SIRT3` an acetyltransferase **"writer"**.
+    2. Coarse `goslim_generic` / top-level grounding (`localization: GO:0005739 mitochondrion` instead of `GO:0005743` `mitochondrial inner membrane`; `pathway: R-HSA-1430728 Metabolism` instead of `R-HSA-163210` *Formation of ATP by chemiosmotic coupling*) and silent conflation of mouse (`PMID:38645677`, `PMID:41233904`) and zebrafish (`PMID:38128843`) experiments with human `ATP5PO`.
+- **UniProt (`file:human/ATP5PO/ATP5PO-uniprot.txt`)**:
+  - `WRONG_STATEMENT` in `CC:FUNCTION`: `"ATP synthase complex consist of a soluble F(1) head domain - the catalytic core - and a membrane F(1) domain - the membrane proton channel (PubMed:37244256)."` (`F(1)` repeated in place of `F(0)` for the membrane proton channel; correctly written `F(0)` in `CC:SUBUNIT`).
 
-- UniProt FUNCTION [P48047]: "Subunit OSCP, of the mitochondrial membrane ATP synthase
-  complex (F(1)F(0) ATP synthase or Complex V) that produces ATP from ADP in the presence
-  of a proton gradient across the membrane... Part of the complex F(0) domain and the
-  peripheric stalk, which acts as a stator to hold the catalytic alpha(3)beta(3) subcomplex
-  and subunit a/ATP6 static relative to the rotary elements."
-- UniProt SUBUNIT: peripheral stalk = subunits F6, b, d, and OSCP. [PMID:37244256]
-- Cryo-EM structure of the human ATP synthase resolves OSCP (chain O, residues 24-213):
-  [PMID:37244256 "Structure of the human ATP synthase."]
-
-## Key experimental anchors
-
-- **PMID:12110673** (IDA): human F1Fo ATP synthase immunocaptured from heart/fibroblasts;
-  OSCP identified as a bona fide subunit; complex V displayed oligomycin-sensitive ATP
-  hydrolysis. Supports part_of ATP synthase complex + contributes_to rotational MF.
-- **PMID:15850986** (IMP / IDA): OSCP is the binding target of the F1Fo-ATPase inhibitor
-  Bz-423; RNAi knockdown of OSCP changes cellular sensitivity, functionally implicating
-  OSCP in ATP synthase activity → supports involved_in proton motive force-driven mito ATP
-  synthesis (GO:0042776) and mitochondrion localization.
-- **PMID:7490082** (cloning, NAS): "This ATP5O subunit is a key structural component of the
-  stalk of the mitochondrial respiratory chain F1F0-ATP synthase." Supports the structural
-  role and part_of complex.
-- **PMID:30266287** (IPI with PPID/Cyclophilin D, Q08752): OSCP interacts with Cyclophilin
-  D and with amyloid-beta; CypD/OSCP is functionally linked to the permeability transition
-  pore and F1Fo ATP synthase dysfunction in AD. This is the one functionally-informative
-  interaction among the IPI set.
-- **PMID:34954817** (not cached): biallelic ATP5PO variants → Mitochondrial complex V
-  deficiency, nuclear type 7 (MC5DN7); confirms essential role in complex V. Recorded from
-  the UniProt DISEASE line.
-
-## Localization
-
-- Mitochondrial inner membrane (GO:0005743) — anatomical location of the complex; supported
-  by Reactome TAS, ComplexPortal NAS (PMID:26297831), and UniProt SubCell.
-- Mitochondrion (GO:0005739) — multiple IDA/HDA/IBA.
-- Plasma membrane (PMID:17851741, IDA) and cell surface (Ensembl IEA): "ecto-ATP synthase"
-  — a minor, non-core surface pool reported on HepG2 hepatocytes; keep as non-core.
-- Nucleus (GO:0005634, HDA PMID:21630459): sperm-nucleus proteomics; contaminant / non-core.
-
-## Annotation decisions summary
-
-- Core: structural molecule activity (GO:0005198, authored MF); part_of proton-transporting
-  ATP synthase complex (GO:0045259); involved_in proton motive force-driven mitochondrial
-  ATP synthesis (GO:0042776); located_in mitochondrial inner membrane (GO:0005743).
-- `contributes_to GO:0046933` (rotational ATP synthase MF): ACCEPT — correct "contributes_to"
-  usage for a non-catalytic subunit of the catalytic complex.
-- `enables GO:0046933` (InterPro IEA): MODIFY → the enables/contributes_to distinction
-  matters; OSCP does not itself enable the rotary catalytic MF. Downgrade to structural role.
-- `GO:0016887 ATP hydrolysis activity` (contributes_to, Ensembl IEA): MARK_AS_OVER_ANNOTATED —
-  in vivo OSCP/complex only synthesizes; hydrolysis is an artificial in-vitro reverse activity.
-- `estradiol binding` (GO:1903924), `cellular response to cAMP` (GO:0071320), `cellular
-  response to cytokine stimulus` (GO:0071345): Ensembl orthology-transferred from rat; not
-  core OSCP functions → MARK_AS_OVER_ANNOTATED.
-- Bare `protein binding` IPIs (GO:0005515): MARK_AS_OVER_ANNOTATED per policy (uninformative),
-  not REMOVE.
-- `nucleus`, `cell surface`, `plasma membrane`: KEEP_AS_NON_CORE (minor/contaminant pools).
+## 4. Key Annotation Review Decisions & Module Compatibility
+- **Compatibility with `modules/mitochondrial_complex_v.yaml`**: Retains `GO:0005198` (`structural molecule activity`, `NEW`, `enables`, `IDA` from human Complex V cryo-EM [PMID:37244256](https://pubmed.ncbi.nlm.nih.gov/37244256) and human patient BN-PAGE [PMID:35621276](https://pubmed.ncbi.nlm.nih.gov/35621276) — replacing the prior `IN_PROGRESS` stub's invalid `IDA` on cDNA-cloning paper `PMID:7490082`) and `GO:0005743` (`mitochondrial inner membrane`, `ACCEPT`).
+- **Core Accepted Set**: `GO:0005739` (`mitochondrion`, per Root Organelle Policy), `GO:0005743` (`mitochondrial inner membrane`), `GO:0045259` (`proton-transporting ATP synthase complex`), `GO:0046933` (`proton-transporting ATP synthase activity, rotational mechanism`, `contributes_to`; `INTERPRO` `WRONG_QUALIFIER` source defect recorded on the `IEA enables` row), `GO:0042776` (`proton motive force-driven mitochondrial ATP synthesis`), and `GO:0015986` (`proton motive force-driven ATP synthesis`).
+- **Over-Annotated / Too General / Removed**:
+  - `TOO_GENERAL`: `GO:0016020` (`membrane`), `GO:0006754` (`ATP biosynthetic process`).
+  - `MARK_AS_OVER_ANNOTATED`: `GO:1902600` (`proton transmembrane transport`, Fo rotor/a-subunit function ~100 Å away), `GO:0005886` (`plasma membrane`, minor/disputed HepG2 ecto-ATP synthase pool), `GO:0009986` (`cell surface`), `GO:0044877` (`protein-containing complex binding`), and rat-projected pharmacological/pleiotropic terms `GO:0071320` (`cellular response to cAMP`), `GO:0071345` (`cellular response to cytokine stimulus`), and `GO:1903924` (`estradiol binding`).
+  - `REMOVE`: all 23 bare `GO:0005515` (`protein binding`) IPI rows (`protein_binding_policy`), `GO:0005634` (`nucleus`, sperm-head mitochondrial contaminant in `PMID:21630459`), and `GO:0016887` (`ATP hydrolysis activity`, non-physiological reverse reaction on a non-catalytic stator subunit projected from rat).
