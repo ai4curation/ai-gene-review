@@ -313,7 +313,7 @@ routine event in the repo into a red X.
   five is already in the repo.
 - **`.github/actions/claude-code-action` is a partly-unmanaged agent path.** It
   is an older composite — `npm install -g` plus a CBORG endpoint — sitting behind
-  `claude-issue-summarize` and `claude-issue-triage`. The manifest and checkout
+  both steps of `claude-issue-triage`. The manifest and checkout
   tests do reach it, but the pinned-SHA, input-vocabulary and central-model
   guards do not: it never calls `anthropics/claude-code-action`, and it is not in
   `agent-config.yaml`, so its model and its agent version are uncontrolled.
@@ -602,8 +602,27 @@ mergeability, and CI. A one-day retry audit with a two-PR budget selected #3006
 and #3005, deferred #3008 and #3007 at the budget, and reported no errors. Neither
 audit issued GitHub writes.
 
-Per-PR API errors deliberately make the retry job red after it writes its full
-summary and processes the other candidates. This keeps failures visible while
-isolating malformed payloads and transient errors to the affected PR. Red does
-not mean that earlier retry requests were rolled back; the summary identifies
-the accepted requests and failures separately.
+A failed read for one PR is a warning, not a job failure (#9340, porting
+DisMech's fix for the same fault). The PR is skipped this sweep and reconsidered
+on the next; the warning carries `gh`'s stderr and is also emitted as a run
+annotation. The job turns red only when at least three candidate PRs, and more
+than half of those inspected, cannot be read, which points to an outage or rate
+limit; a sweep of one or two candidates therefore never turns red on read
+failures alone. With `--specific-pr`, its one failed read fails the job, since
+the operator asked about that PR. A malformed API payload for a PR, a failed
+rerun request, or a failed discovery (including the open-PR listing) still fails
+the job. Red does not mean that earlier
+retry requests were rolled back; the summary identifies the accepted requests
+and failures separately.
+
+The December 2026 failures had two causes, both in lookup volume. `gh` 2.101
+refuses to print job logs, which contain ANSI colour codes, without
+`--allow-escape-sequences`, so every log-based association of a comment-run
+failed after two requests; comment runs created since the run-name was added
+(2026-09-28) are now resolved from their run-name, and log reads pass the flag.
+And most runs in the 30-day window belong to merged or closed PRs, each of which
+cost a commit lookup and then two refresh reads. One open-PR listing now drops
+finished `pull_request` runs on branches no open PR uses, and failed runs of
+PRs that are no longer open, before any per-run request. Together these kept
+the sweep within the `GITHUB_TOKEN` hourly request limit, which it had been
+exhausting.

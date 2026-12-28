@@ -32,3 +32,9 @@
   (AT3G57050, S. pombe cbl1).
 - PAINT node PTN000211746 asserts GO:0047804 and GO:0019448. For MetC, L-cysteine catabolism has direct support
   from gene disruption, so the IBA row is kept as non-core.
+
+## 2026-12-22 PANTHER 19.0 IBA Phylogenetic Context Audit
+- Generated `metC-phylo.yaml` (`PANTHER:PTHR43500`, 10 leaves across 9 species; `metC` / `UniProtKB:P06721` at leaf `PTN001370846` in `PTHR43500:SF1`, 3 steps below Proteobacteria family root `PTN000211746` across 0 duplications, path length 0.699).
+- Added structured `propagation_review` and verbatim `metC-phylo.yaml` + `PTHR43500-review.yaml` quotes on both GOA `IBA` rows:
+  - `GO:0019448` (`L-cysteine catabolic process`, `PTN000211746`, single resolved seed `SGD:S000001952` `IRC7` 4 steps below root across horizontal transfer, joining `metC` at Enterobacteriaceae `PTN001720806` at 40% identity over 333 aligned columns): `KEEP_AS_NON_CORE` (`NO_FAILURE_NON_CORE`; confirmed directly in *E. coli* by `metC` disruption `PMID:12883870`, `SOUND` in `PTHR43500-review.yaml`).
+  - `GO:0047804` (`cysteine-S-conjugate beta-lyase activity`, `PTN000211746`, 2 seeds: self `UniProtKB:P06721` and yeast `SGD:S000001952` `IRC7` at 40% identity): `ACCEPT` (`NO_FAILURE_CORE`).

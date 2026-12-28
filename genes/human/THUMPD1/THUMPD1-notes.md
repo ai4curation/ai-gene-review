@@ -1,0 +1,7 @@
+# THUMPD1
+
+Sharma et al. recovered the human NAT10–THUMPD1 complex by coprecipitation. They distinguished the tRNA adaptor requirement from NAT10-dependent 18S rRNA modification [PMID:25653167]. Broly et al. observed loss of acetylation in human knockout cells and in individually purified serine tRNA from affected individuals [PMID:35196516]. Yeast reconstitution identifies C12 as the target [PMID:38613394]. Fungal enzyme mutagenesis assigns the catalytic residues to NAT10 [PMID:42321159].
+
+Endogenous THUMPD1 shows exclusively nuclear staining in MCF-10A cells, with both nuclear and cytoplasmic signal in breast cancer cells. Cytosolic staining occurred in both cancer and normal tissue; the difference in frequency was not statistically significant (37% versus 24.5%, P = 0.093). The paper also reports co-IP with YAP without an observed change in Hippo pathway activity [PMID:28076326]. HPA reports cytosol. Reactome lists a nucleoplasmic catalyst complex, although its event summary explicitly distinguishes the adaptor requirement for tRNA from catalysis on rRNA [Reactome:R-HSA-6790987]. None of these observations resolves the compartment where THUMPD1 delivers tRNA.
+
+The two PMID:25653167 NAT10 interaction rows come from separate submissions by IntAct and UniProt. The three other interaction datasets establish association independently of the targeted substrate-adaptor experiments. The Sharma rows support refinement to substrate-adaptor activity; the three screen-only rows retain the partner record but the bare protein-binding term is removed.
