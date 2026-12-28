@@ -16,6 +16,23 @@ from tests.justfile_quoting import require_just
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def test_scoped_steps_skip_their_tests_only_when_the_suite_runs_them():
+    """The two steps repeat the suite's condition; if they drift apart, tests go unrun."""
+    workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
+    steps = {s.get("name"): s for s in workflow["jobs"]["test"]["steps"]}
+    suite = steps["Run test suite"]["if"]
+    for name in ("Validate history records (scoped)", "Validate shadow issues (scoped)"):
+        assert steps[name]["env"]["SUITE_RUNS"] == "${{ " + suite + " }}"
+        assert 'if [ "$SUITE_RUNS" != "true" ]; then' in steps[name]["run"]
+    # The suite step must collect the whole tests directory, those files included.
+    assert steps["Run test suite"]["run"] == "just test"
+    recipes = (ROOT / "justfile").read_text()
+    assert "\ntest: pytest " in recipes
+    pytest_recipe = recipes.split("\npytest:\n", 1)[1].split("\n", 1)[0].split()
+    assert "tests" in pytest_recipe
+    assert not {"-k", "-m", "--ignore", "--deselect"} & set(pytest_recipe)
+
+
 def test_queue_runs_required_check_without_cancelling_other_groups():
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
     assert "merge_group" in workflow.get("on", workflow.get(True))

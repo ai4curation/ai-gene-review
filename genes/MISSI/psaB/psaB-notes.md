@@ -1,5 +1,13 @@
-## Curation notes
+## Evidence for the PsaB branch of photosystem I
 
-- QuickGO export is header-only; therefore no UniProt DR/InterPro/HAMAP-derived terms are listed as `existing_annotations` or proposed as `NEW`.
-- Core process uses photosystem-I-specific electron transport, matching the reviewer-approved approach for psaA in batch 1.
-- Addressed follow-up review suggestion: added a complex-level oxidoreductase contribution supported by the UniProt plastocyanin-ferredoxin oxidoreductase statement.
+The *Miscanthus sinensis* plastome sequence encodes PsaB (A0A0S2RMA8, ALP29754.1). Its sequence carries the PsaB-specific signature IPR006244 and multiple predicted membrane helices. The tracked GOA file and the QuickGO lookup for this accession contain zero annotation rows. The assignments below are inferred from orthologs.
+
+Electron paramagnetic resonance detected electron transfer on both branches in the *Chlamydomonas reinhardtii* reaction centre. [PMID:14507426 "We have used pulsed electron paramagnetic resonance (EPR) measurements of the electron spin polarised (ESP) signals arising from the geminate radical pair P700(z.rad;+)/A(1)(z.rad;-) to detect electron transfer on both the PsaA and PsaB branches of redox cofactors in the photosystem I (PSI) reaction centre of Chlamydomonas reinhardtii."] The PsaB-M664H substitution distinguishes kinetic transfer at 100 K from photoaccumulation of reduced phylloquinone. [PMID:14507426 "The corresponding substitution on the PsaB branch (PsaB-M664H) blocks kinetic electron transfer to the PsaB phylloquinone at 100 K, but does not block the photoaccumulation of the phyllosemiquinone."]
+
+Arabidopsis topology data place loops of the heterodimer in the thylakoid lumen during assembly. [PMID:42759950 "Topology analyses reveal that both the N- and C-termini of YCF4 face the thylakoid lumen, where they directly interact with four proximal luminal loops of the PsaA/PsaB heterodimer."]
+
+The donor and acceptor refer to the assembled photosystem. Plant cryo-electron microscopy identified both electron carriers in the same complex. [PMID:33020607 "Here, using a new cryo-electron microscopy technique, we solve the structure of native plant PSI in complex with its electron donor plastocyanin and the electron acceptor ferredoxin."] This experiment supports the complex-level assignment alongside the branch-specific algal spectroscopy.
+
+HAMAP MF_00482 assigns the Miscanthus protein to the cellular thylakoid membrane. The target plastome and the angiosperm thylakoid topology support the chloroplast location. The same rule identifies chlorophyll a at 654, phylloquinone at 671 and the shared iron–sulfur cluster at 559 and 568. These are predicted target sites. They explain the core electron-transfer activity without requiring separate binding annotations for each cofactor.
+
+QuickGO searches on 2026-12-28 for EC 1.97.1.12, RHEA:30407 and the carrier names yielded no specific live term for the PSI reaction. GO:0009055 describes the subunit activity. The core description records the precise complex reaction. The four validation advisories reflect core terms with no corresponding GOA rows. The review records the ortholog inference at core-function level and does not import electronic UniProt cross-references as new annotations.
