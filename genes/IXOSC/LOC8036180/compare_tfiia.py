@@ -20,7 +20,7 @@ def main():
         open_gap_score=-10,
         extend_gap_score=-0.5,
     )
-    for accession in ("P52654", "B7Q5G2"):
+    for accession in ("P52654", "B7Q5G2", "P52655"):
         other = next(seq for key, seq in sequences.items() if key.endswith("|UniProtKB=" + accession))
         alignment = aligner.align(target, other)[0]
         pairs = [(a, b) for a, b in zip(alignment[0], alignment[1]) if "-" not in (a, b)]
