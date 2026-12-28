@@ -27,7 +27,7 @@ so they can be unit-tested directly against the YAML documents in ``modules/``.
 from __future__ import annotations
 
 import re
-from functools import lru_cache
+from functools import cache
 from pathlib import Path
 from typing import Any, Callable, Optional
 
@@ -1317,13 +1317,14 @@ def feedback_loop_findings(data: dict[str, Any]) -> list[dict[str, Any]]:
     return findings
 
 
-@lru_cache(maxsize=8)
-def compliance_analyzer(schema_path: Path = DEFAULT_SCHEMA_PATH) -> Any:
+@cache
+def compliance_analyzer(schema_path: Path) -> Any:
     """Share one ``linkml-data-qc`` analyzer per schema across modules.
 
     Each analyzer parses the schema into a new ``SchemaView``, and ``SchemaView``
     methods are ``lru_cache``-decorated without a size limit, so no instance is
-    ever freed. Building one per document leaks about 10 MB each time.
+    ever freed. Building one per document leaks about 10 MB each time. Reuse is
+    safe because ``analyze_file`` keeps no per-file state, only schema lookups.
     """
     from linkml_data_qc.analyzer import ComplianceAnalyzer  # type: ignore[import-untyped]
 

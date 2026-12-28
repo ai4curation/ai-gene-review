@@ -311,7 +311,7 @@ def test_render_all_modules_builds_one_schema_view_and_one_qc_per_module(
 
     def live_schema_views() -> int:
         gc.collect()
-        return sum(type(obj) is SchemaView for obj in gc.get_objects())
+        return sum(isinstance(obj, SchemaView) for obj in gc.get_objects())
 
     qc_calls = []
 
