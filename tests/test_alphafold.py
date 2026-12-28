@@ -40,6 +40,7 @@ from ai_gene_review.alphafold.review import (
     report_to_dict,
 )
 from ai_gene_review.sequence_read.core import Feature, ProteinRecord, read_uniprot
+from tests.frozen_repo import FROZEN_REPO
 
 THREE_LETTER = {
     "M": "MET",
@@ -554,7 +555,7 @@ def test_afdb_round_trip_for_pten(tmp_path):
     assert entry.model_version is not None
 
     afdb.fetch_model(accession, cache_dir=tmp_path, entry=entry)
-    record = read_uniprot(Path("genes/human/PTEN/PTEN-uniprot.txt"))
+    record = read_uniprot(FROZEN_REPO / "genes/human/PTEN/PTEN-uniprot.txt")
     confidence = afdb.load_confidence(accession, tmp_path)
     assert confidence.length == 403
     assert confidence.sequence == record.sequence
@@ -591,7 +592,7 @@ def test_a_model_of_another_isoform_is_not_called_a_fragment(tmp_path):
     accession = "Q09666"
     entry = afdb.fetch_prediction(accession, cache_dir=tmp_path)
     afdb.fetch_model(accession, cache_dir=tmp_path, entry=entry)
-    record = read_uniprot(Path("genes/human/AHNAK/AHNAK-uniprot.txt"))
+    record = read_uniprot(FROZEN_REPO / "genes/human/AHNAK/AHNAK-uniprot.txt")
     confidence = afdb.load_confidence(accession, tmp_path)
     assert confidence.length < len(record.sequence)
     assert not record.sequence.startswith(confidence.sequence)
