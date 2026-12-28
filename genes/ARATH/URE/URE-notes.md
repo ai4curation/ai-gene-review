@@ -19,4 +19,5 @@
 - PMID:28710280 (Myrach 2017, JBC) – full text cached; key source.
 - PMID:23940254 refetched with full text in this session.
 - Newly fetched (abstract only): PMID:22271305 (soybean UreG), PMID:11289508 (potato UreG), PMID:10652150 (soybean Eu3/UreG), PMID:20631318 (rice urease/UAPs; not cited).
+- 2026-12-13: URE ligands are the Klebsiella positions plus 271: His405, His407, Lys488, His517, His543, Asp631. Catalytic residues are His490, Asp492, His591 and Arg607.
 

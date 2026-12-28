@@ -48,3 +48,30 @@ the endogenous shedding protease, or a universal soluble-LRIG3 pathway.
   obligate LRIG1-LRIG3 complex.
 - LRIG1 and LRIG2 receptor mechanisms, mouse auditory phenotypes, Xenopus neural-crest
   biology, and glioma-derived soluble-LRIG3 effects remain separately bounded.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+Neighbour pass during the PTHR45842 re-review. Added the tree citations validation
+requires on the two overruled IBA rows, quoting `LRIG3-phylo.yaml` including the sentences
+that argue for the placements, and answered them in the reasons. The GO:0007605 verdict
+from the 2026-11-21 re-review is unchanged.
+
+The GO:0005515 screen row moved from MARK_AS_OVER_ANNOTATED to REMOVE under the
+protein-binding policy; the targeted PMID:23723069 row keeps its MODIFY.
+
+BMP signalling added as a NEW row on GO:0030513: LRIG3 rescues the LRIG-null BMP defect
+[PMID:33469151 "expression of LRIG1 or LRIG3 but not by expression of LRIG2"] and, unlike
+LRIG1, enhances GDF7 signalling
+[PMID:37603563 "LRIG3 enhanced the Id1 response at both low and high GDF7 concentrations"],
+the clearest sign difference between the paralogs. PMID:42674110 added: conditional mouse
+genetics shows LRIG3 opposing LRIG1 on EGFR in intestinal epithelium
+[PMID:42674110 "LRIG3 and LRIG1 oppose one another to balance EGFR signaling"], which is
+stronger support for the receptor-regulator core function than the abstract-only
+PMID:23723069 it previously rested on.
+
+### Review response (PR 9264)
+
+The BMP finding now reaches the description and a core function, which it did not in the
+first push while LRIG1 and LRIG2 both carried it in prose. No receptor-binding term is
+claimed for LRIG3: the co-immunoprecipitation experiments behind the LRIG1 and SMA-10
+receptor-binding rows did not test LRIG3, so its interface is inferred from the paralogs.

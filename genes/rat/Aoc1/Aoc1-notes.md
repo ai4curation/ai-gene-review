@@ -24,3 +24,11 @@ Open question: tight-junction IDA (PMID:18855986) needs full-text adjudication.
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[33], GO:0008150 biological_process (ND, ACCEPT, nd_case INFERABLE): may be stale. The gene's Falcon report cites rat-specific primary literature, Luk et al. 1980 (doi:10.1172/jci109836), which measures diamine oxidase (histaminase) activity deaminating histamine in rat ileal mucosa and plasma and links DAO to putrescine/polyamine metabolism during mucosal maturation and recovery. The review also carries rat IDA enzyme rows (putrescine oxidase activity, PMID:7626074; diamine oxidase activity, PMID:9399025). Rat literature therefore identifies histamine/putrescine (diamine) catabolism for this gene product; a curator should check whether a process term (for example histamine or putrescine catabolic process) replaces the ND. Action not changed here.
+
+### Resolution (2026-12-13)
+
+- existing_annotations[33], GO:0008150 ND: kept ACCEPT (`nd_case: INFERABLE`). Luk et al. 1980 (PMID:6772669,
+  cached abstract-only; the deep-research report summarizes the full text) measures rat DAO histaminase activity
+  in mucosa and plasma as a marker: "circulating levels can serve as a marker of mucosal maturation and
+  integrity". Activity assays (MF, already IDA from PMID:7626074 and PMID:9399025) and developmental/injury
+  expression changes do not tie rat Aoc1 to a biological process, so the BP ND is not stale.
