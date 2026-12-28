@@ -2,8 +2,21 @@
 
 ## Human respiratory doublet structure
 
-PDB 8J07 (PMID:37258679), entry title: “96nm repeat of human respiratory doublet microtubule and associated axonemal complexes”. PDBe SIFTS assigns author chain 7A to human CIMIP2C (A6NJV1), 8A to TEKT1 (Q969V4), and AZ to alpha-tubulin (Q71U36). Distances in the deposited model are between the named heavy atoms, in ångströms. Retrieve 8J07.cif.gz from the PDB and its UniProt mappings from PDBe; reproduce the measurements with CIMIP2C-bioinformatics/inspect_contacts.py. These are distances in a cryo-EM model, not affinity measurements.
+Table S2 of PMID:36191189 identifies human FAM166C at A13–A01: “FAM166C* A6NJV1 C2orf70 - 23,421 (201) 16 nm A13-A01 2-61, 100-140”. The RCSB entry field `rcsb_primary_citation.pdbx_database_id_PubMed` gives 36191189 for 7UNG and 37258679 for 8J07. [7UNG citation](https://data.rcsb.org/rest/v1/core/entry/7UNG) · [8J07 citation](https://data.rcsb.org/rest/v1/core/entry/8J07)
 
+PDBe SIFTS maps the following author chains to UniProt. The entity identifiers distinguish polymer sequences from their copies in the repeat. [7UNG mappings](https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/7ung) · [8J07 mappings](https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/8j07)
+
+| PDB | Author chain | Entity | UniProt | Protein |
+| --- | --- | --- | --- | --- |
+| 7UNG | M1 | 23 | A6NJV1 | CIMIP2C |
+| 7UNG | AA | 8 | Q71U36 | Alpha-tubulin |
+| 8J07 | 7A | 36 | A6NJV1 | CIMIP2C |
+| 8J07 | AZ | 42 | Q71U36 | Alpha-tubulin |
+| 8J07 | 8A | 38 | Q969V4 | TEKT1 |
+
+UniProt A6NJV1 also lists “PDB; 7UNG; EM; 3.60 A; M1/M2/M3/M4=1-201.” and “PDB; 8J07; EM; 4.10 A; 7A/7B/7C/7D/7E/7F/7G=1-201.” These ranges refer to the deposited sequences. Table S2 specifies which residues were built in 7UNG. The following model distances describe proximity of heavy atoms at the interfaces. [Reproduction commands](CIMIP2C-bioinformatics/RESULTS.md)
+
+    7UNG | A6NJV1 M1 ALA34 O | Q71U36 AA ARG221 NH2 | 2.40 Å
     8J07 | A6NJV1 7A GLU12 OE2 | Q969V4 8A ARG367 NH2 | 2.39 Å
     8J07 | A6NJV1 7A ALA34 O | Q71U36 AZ ARG221 NH2 | 2.78 Å
 
