@@ -46,7 +46,7 @@ def main():
     for ptn in NODES:
         an = tree.an_of[ptn]
         leaves = tree.leaves_below(an)
-        subfamilies = sorted({tree.subfamily_of[l] for l in leaves})
+        subfamilies = sorted({tree.subfamily_of[leaf] for leaf in leaves})
         site_counts = Counter(alignment[leaf][site] for leaf in leaves)
         residues = "|".join(f"{aa}={count}" for aa, count in sorted(site_counts.items()))
         out.writerow(("clade", ptn, tree.nodes[an].taxon, len(leaves),
