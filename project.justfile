@@ -1885,6 +1885,15 @@ sync-signed-excerpts source *args:
 lrv-upgrade-baseline *args:
     uv run python -m ai_gene_review.validation.lrv_upgrade_baseline "$@"
 
+# Example: just quote-repair dry-run --jobs 6
+#          just quote-repair apply genes/human/TP53/TP53-ai-review.yaml
+#          just quote-repair prune
+# Find quotes that are not verifiable evidence (baselines ignored), repair them, and shrink the baselines
+[group('QC')]
+[positional-arguments]
+quote-repair *args:
+    uv run python -m ai_gene_review.tools.quote_repair "$@"
+
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
 # Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
