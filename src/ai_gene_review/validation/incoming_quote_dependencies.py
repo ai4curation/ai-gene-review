@@ -17,9 +17,7 @@ from typing import Iterable, Sequence
 
 import yaml
 
-from ai_gene_review.validation.local_source_text import (
-    PROJECT_ROOT,
-)
+from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.quote_check import (
     DEFAULT_GLOBS,
     EXCLUDED_PARTS,

@@ -11,10 +11,13 @@ the failure was only a warning, so a quote nobody could check passed.
 
 A reference whose ``reference_review.replacement`` says PubMed deleted it
 as a duplicate (``DUPLICATE_RECORD``) is judged as the record that
-replaces it: its title must be that record's title.
+replaces it: its title must be that record's title, and quotes in its findings must be in
+that record.
 
 Like ``title_matching``, this patches the library's classes, because the library builds
-them in several places. ``reference_cli`` and ``build_supporting_text_validator`` install it.
+them in several places. ``reference_cli``, ``build_supporting_text_validator`` and
+``install_full_text_request_grading`` install it. There is no uninstall: the builder is
+cached and would not install it again, so the rest of the process would run without it.
 """
 
 from __future__ import annotations
@@ -32,7 +35,7 @@ from linkml_reference_validator.validation.supporting_text_validator import (
 #: Reference prefixes the reference validator reads, upper-cased.
 READ_PREFIXES = frozenset({"PMID", "DOI", "URL"})
 
-_SAVED = "_ai_gene_review_reference_scope"
+_MARKER = "_ai_gene_review_reference_scope"
 
 
 def reads(reference_id: str) -> bool:
@@ -80,7 +83,7 @@ def as_replacement(instance: Any) -> Any:
     replacement = review.get("replacement") if isinstance(review, dict) else None
     if not isinstance(replacement, dict) or replacement.get("reason") != "DUPLICATE_RECORD":
         return instance
-    return {**instance, "id": replacement["reference_id"]}
+    return {**instance, "id": replacement.get("reference_id") or instance.get("id")}
 
 
 def install_reference_scope() -> None:
@@ -93,17 +96,17 @@ def install_reference_scope() -> None:
     True
     >>> validator.validate_title("GO_REF:0000033", "A title").skipped
     True
-    >>> uninstall_reference_scope()
     """
-    if _SAVED in SupportingTextValidator.__dict__:
+    if _MARKER in SupportingTextValidator.__dict__:
         return
     validate = SupportingTextValidator.validate
     validate_title = SupportingTextValidator.validate_title
     validate_instance = ReferenceValidationPlugin._validate_instance
 
     def scoped_validate(self, supporting_text, reference_id, expected_title=None, path=None):  # type: ignore[no-untyped-def]
-        # A blank or bracket-only quote is wrong whatever it cites.
-        if not reads(reference_id) and not self.check_excerpt_content(supporting_text):
+        # A blank or bracket-only quote is wrong whatever it cites, so that check stays.
+        content_problem = self.check_excerpt_content(supporting_text)
+        if not reads(reference_id) and not content_problem:
             return _not_read(reference_id, supporting_text, path)
         return validate(self, supporting_text, reference_id, expected_title, path)
 
@@ -115,18 +118,7 @@ def install_reference_scope() -> None:
     def scoped_validate_instance(self, instance, *args, **kwargs):  # type: ignore[no-untyped-def]
         yield from validate_instance(self, as_replacement(instance), *args, **kwargs)
 
-    setattr(SupportingTextValidator, _SAVED, (validate, validate_title, validate_instance))
+    setattr(SupportingTextValidator, _MARKER, True)
     SupportingTextValidator.validate = scoped_validate  # type: ignore[method-assign]
     SupportingTextValidator.validate_title = scoped_validate_title  # type: ignore[method-assign]
     ReferenceValidationPlugin._validate_instance = scoped_validate_instance  # type: ignore[method-assign]
-
-
-def uninstall_reference_scope() -> None:
-    """Restore the library's own methods. A no-op when not installed."""
-    if _SAVED not in SupportingTextValidator.__dict__:
-        return
-    validate, validate_title, validate_instance = SupportingTextValidator.__dict__[_SAVED]
-    SupportingTextValidator.validate = validate  # type: ignore[method-assign]
-    SupportingTextValidator.validate_title = validate_title  # type: ignore[method-assign]
-    ReferenceValidationPlugin._validate_instance = validate_instance  # type: ignore[method-assign]
-    delattr(SupportingTextValidator, _SAVED)

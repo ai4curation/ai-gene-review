@@ -193,16 +193,19 @@ def install_full_text_request_grading() -> None:
         ReferenceValidationPlugin,
     )
 
+    from ai_gene_review.validation.reference_scope import install_reference_scope
+
+    # Before saving the original, so that uninstalling this keeps the scope in place.
+    install_reference_scope()
     uninstall_full_text_request_grading()
     original = ReferenceValidationPlugin._validate_instance
 
     # The plugin recurses through ``_validate_instance`` with extra positional
     # arguments (inherited references and title, since 0.9); pass them through.
     def _validate_instance(self, instance, class_name, path, *args, **kwargs):  # type: ignore[no-untyped-def]
-        if not is_requested_literature_quote(instance, path):
-            yield from original(self, instance, class_name, path, *args, **kwargs)
-            return
         yield from original(self, instance, class_name, path, *args, **kwargs)
+        if not is_requested_literature_quote(instance, path):
+            return
         reference_id = instance["reference_id"].strip()
         quote = instance["supporting_text"]
         excerpt_path = f"{path}.supporting_text" if path else "supporting_text"

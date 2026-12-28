@@ -10,10 +10,13 @@ from linkml_reference_validator.plugins.reference_validation_plugin import (
     ReferenceValidationPlugin,
 )
 
+from ai_gene_review.validation.full_text_request import (
+    install_full_text_request_grading,
+    uninstall_full_text_request_grading,
+)
 from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.reference_scope import (
     install_reference_scope,
-    uninstall_reference_scope,
 )
 
 SCHEMA = PROJECT_ROOT / "src/ai_gene_review/schema/gene_review.yaml"
@@ -41,8 +44,17 @@ def check(tmp_path: Path):
         report = validator.validate({"id": "P1", "references": list(references)}, target_class="GeneReview")
         return [(r.severity.value, r.instantiates or "") for r in report.results]
 
-    yield run
-    uninstall_reference_scope()
+    return run
+
+
+def test_scope_survives_full_text_request_grading_being_removed(check):
+    """The scope is never uninstalled, so test order cannot leave the validator unguarded."""
+    install_full_text_request_grading()
+    uninstall_full_text_request_grading()
+    assert check({"id": "file:x.md", "title": "Any title"}) == []
+    replacement = {"reference_id": "PMID:2", "reason": "DUPLICATE_RECORD"}
+    reference = {"id": "PMID:1", "title": TITLE, "reference_review": {"replacement": replacement}}
+    assert check(reference) == []
 
 
 @pytest.mark.parametrize("reference_id", ["GO_REF:0000033", "HPA:ENSG1", "file:x.md", "Reactome:R-HSA-1", "P35510"])

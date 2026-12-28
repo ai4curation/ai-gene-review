@@ -424,7 +424,7 @@ def validate_gene_review(
         )
         # Local sources need no network, so this runs even when reference
         # validation is off (validate-all's best-practices pass): the external
-        # validator skips file: and Reactome: quotes entirely.
+        # validator does not read file: and Reactome: quotes.
         validate_local_source_quotes(data, report)
         validate_quote_sources_exist(data, report)
         validate_uniprot_quote_sources(data, report)
