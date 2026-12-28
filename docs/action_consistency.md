@@ -147,6 +147,17 @@ REMOVE rows that cite a different reference: REMOVE is a judgment on the claim,
 whatever paper the row cites. Until the reviews it flags are fixed and the old check is
 narrowed or retired, an unexempted ACCEPT/REMOVE pair is reported by both.
 
+The older warning also sets aside a **relation-only MODIFY**: a MODIFY row whose only
+`proposed_replacement_terms` entry is the row's own term. That row keeps the term and
+corrects the gene-product-to-term relation, typically GOA `enables` on a complex-level
+activity that a subunit only `contributes_to` (SDHB, the *E. coli* `nuo*` subunits, and
+Rhea-derived rows on heteromeric enzymes). It therefore agrees with ACCEPT,
+KEEP_AS_NON_CORE and NEW rows on the same term and is not compared with them. When
+another row on the term doubts it (REMOVE, MARK_AS_OVER_ANNOTATED, TOO_GENERAL,
+UNDECIDED, or a MODIFY to a different term), the relation-only row rejoins the
+comparison under its own label, `MODIFY (relation only)`, so the conflict is reported
+even against a MODIFY that moves another row off the term.
+
 ### Known limitations
 
 - Hierarchical rules compare rows only when the specific row's qualifier carries up to
