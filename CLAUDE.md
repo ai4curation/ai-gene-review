@@ -700,6 +700,14 @@ PAINT losses on the path, and the family's curated residue sites read off the al
 
 See `docs/phylo.md` for the file format.
 
+A family review's `subfamilies[].clade_node_id` must be the PTN at the root of that
+subfamily in the PANTHER release tree (`family_residue_validator`, kind `CLADE_NODE`;
+checked only where `just fetch-panther-release` has been run, UNRESOLVED otherwise).
+The FAIL message names the expected root PTN: use it. Wrong nodes merged before the
+check are listed in the shrink-only `conf/clade_node_baseline.yaml`; never add to it.
+Fix an entry, then run `uv run python -m ai_gene_review.validation.family_residue_validator
+--prune-baseline`.
+
 **PANTHER 20 transition (#9360).** Until `just check-panther-release` reports a PAINT 20.0 snapshot with `IBD.gaf`, do not bulk-refresh `GENE-goa.tsv` files (single-gene `just fetch-gene` for a review is fine): the committed IBA rows at tag `panther19-baseline` are the baseline for `just panther-iba-eval`.
 
 See `projects/IBA_REVIEW.md` for the full propagation taxonomy and catalogued failure
@@ -1499,3 +1507,15 @@ body file first.
 
 There is also support code in `src/ai_gene_review`, see the CLAUDE.md file in that directory for more details
 on best practices for working with the code.
+
+### Tests must not depend on curated data
+
+Never write a test whose outcome depends on what a curated or fetched file currently
+says (`genes/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `projects/`,
+`publications/`, ...): a given record having or lacking a term, gap, action or count,
+or a committed report matching the live reviews. A correct curation edit then fails
+CI and blocks the merge queue. Test the code on a small inline document or `tmp_path`,
+or on a frozen copy in `tests/data/frozen_repo/` (`from tests.frozen_repo import
+FROZEN_REPO`). Tests over all live files are fine when every correct file must pass
+them (schema validity, for example) and they name no particular record or count.
+A check that a generated project file is current goes in `just check-project-drift`, not CI.
