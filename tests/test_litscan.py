@@ -19,8 +19,9 @@ from ai_gene_review.litscan.scoring import (
     extract_signal_sentences,
     is_distinctive,
 )
+from tests.frozen_repo import FROZEN_REPO
 
-MODULES_DIR = Path(__file__).resolve().parents[1] / "modules"
+MODULES_DIR = FROZEN_REPO / "modules"
 
 TINY_MODULE = yaml.safe_load(
     """
@@ -59,13 +60,13 @@ def test_module_entity_extracts_terms_and_citations():
     assert "Demo trafficking complex module" in entity.terms
 
 
-def test_load_real_modules_includes_bbsome():
+def test_load_modules_includes_bbsome():
     entities = load_modules(MODULES_DIR)
     assert len(entities) >= 5
     by_id = {e.id: e for e in entities}
     bbsome = by_id["MODULE:bbsome"]
     assert any(t.casefold() == "bbsome" for t in bbsome.terms)
-    # A known BBSome evidence PMID is collected as a cited reference.
+    # A BBSome evidence PMID is collected as a cited reference.
     assert "PMID:17574030" in bbsome.cited_pmids
 
 

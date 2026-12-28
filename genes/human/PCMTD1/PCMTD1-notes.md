@@ -1,0 +1,13 @@
+# PCMTD1 evidence notes
+
+Human PCMTD1 binds AdoMet without detectable repair methylation in the substrate assay. PMID:35486881 — “Strikingly, while PCMTD1 is able to bind AdoMet, it does not demonstrate any l-isoaspartyl methyltransferase activity under the conditions tested here.” “However, this protein is able to associate with the Cullin-RING proteins Elongins B and C and Cul5 in vitro and in human cells.”
+
+The five-subunit human complex recognizes damaged substrate. Transfer of ubiquitin to an isoaspartyl substrate remains unverified. PMID:40975169 — “To clarify the overall composition, stoichiometry and arrangement of subunits in this complex in vitro, we coexpressed and purified human PCMTD1 and ELOBC, and mixed this complex with recombinantly expressed CUL5 and RBX2, forming the human CRL5-PCMTD1 complex (Figs. 1A and S1A).” “We show that the PCMTD1 CRL complex specifically binds L-isoaspartyl residues when bound to AdoMet.” “It should be clear that we have not experimentally demonstrated ubiquitylation catalyzed by the CRL5-PCMTD1 complex.”
+
+The tagged protein occupies cytosol and nucleus in HeLa cells. These images do not resolve the location of endogenous substrate recruitment. PMID:35486881 — “Fluorescence microscopy of overexpressed PCMTD1 shows localization within the nucleus as well as the cytosol (Fig. S7), consistent with Elongins B and C and Cul5 localization (50, 51).” (Fig. S7 and Discussion, PMC9875861.)
+
+The Gly2 N-myristoylation entry in the human protein record derives from a chemical-proteomics study. The modification does not identify the resident membrane. PMID:25807930 — “In summary, the multifunctional capture reagents reported herein enable robust identification of metabolically-tagged myristoylated proteomes, with unprecedented confidence resulting from the combination of chemical-probe-based enrichment and release and direct detection of lipid-modified peptides by MS.”
+
+Human PCMT1 in SF7 supplies the experimental methyltransferase seed across the duplication from the SOCS-box proteins. PMID:6469980 — “Using a new vapor-phase methanol diffusion assay, we have found that the normal hexapeptides containing either D- or L-aspartyl residues were not substrates for the human erythrocyte methyltransferase.” “On the other hand, the L-aspartyl isopeptide, in which the glycyl residue was linked in a peptide bond to the beta-carboxyl group of the aspartyl residue, was a substrate for the enzyme with a Km of 6.3 microM and was methylated with a maximal velocity equal to that observed when ovalbumin was used as a methyl acceptor.”
+
+The literature and tree review was completed manually after the external research provider was unavailable.
