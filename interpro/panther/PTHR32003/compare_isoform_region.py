@@ -23,6 +23,8 @@ def main():
     for pos, col in zip(positions, columns, strict=True):
         (deleted if 290 <= pos <= 332 else retained).append(col)
 
+    subfamilies = {tree.subfamily_of[leaf] for leaf in leaves}
+    print("Root:", tree.ptn_of[tree.root], "Leaves:", len(leaves), "Subfamilies:", ", ".join(sorted(subfamilies)))
     print("Region columns:", len(deleted), "Other columns:", len(retained))
     for leaf_node in leaves:
         target = alignment[leaf_node].upper()
