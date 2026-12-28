@@ -18,3 +18,7 @@ NCBI Gene `otheraliases` field
 ```text
 TGME49_311290, TGME49_111290
 ```
+
+Table S1 of PMID:22179608 lists the DEH RefSeq protein accession without its version. The three ELO rows use GenBank protein accessions. The [ME49 elongase records](../fatty_acid_elongation_cycle-toxoplasma-records.md) identify those loci. Table S1 gives no reason for the difference in accession type.
+
+The claim store retained the article and its existing Table S1 transcription, then appended the DEH identifier cells from the same supplement. The appended line reads `DEH | XP_002364371 | TGME49_111290`. It adds 30 non-whitespace characters to the stored body. The source recheck and sync receipt are in the accompanying review checklist.
