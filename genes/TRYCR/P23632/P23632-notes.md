@@ -17,3 +17,7 @@ The literature search used P-JL5, X52323, TcP2 beta, the UniProt accession, and 
 ## Elongation-factor binding comparator
 
 An exact-term QuickGO query for GO:0061770 on the human, yeast and kinetoplastid stalk comparators P05386, P05387, P05318, P05319, P02401, P05317, Q57ZQ1, Q4QFE2, P23632 and P26795 returned zero rows. The same exact-term query without the protein filter returned 699 annotations. The absence of a comparator row does not outweigh the direct binding measurement on both T. cruzi P2 proteins. The general translation mapping is refined to cytoplasmic translation; the elongation mapping and TcEF-2 assay together resolve cytoplasmic translational elongation. [Binding study](https://pubmed.ncbi.nlm.nih.gov/21360618/) · [QuickGO term](https://www.ebi.ac.uk/QuickGO/term/GO:0061770)
+
+## Elongation factor 2 binding
+
+The pairwise SPR result supports an IPI annotation for P-JL5. PMID:21360618 reports, “Finally, the TcEF-2 gene was identified, cloned, expressed and refolded. Using SPR analysis we showed that TcEF-2 bound with similar affinity to the four P1/P2 ribosomal P proteins of T. cruzi but with reduced affinity to TcP0.” Q4D3T1 represents the TcEF-2 partner. The two CL Brener UniProt records, Q4D3T1 and Q4D5X0, both name elongation factor 2. The binding result does not identify a particular EF-2 allele.
