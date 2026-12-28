@@ -12,6 +12,8 @@ bL17 is represented in the large subunit of bacterial ribosomes and eukaryotic m
 - `interpro/panther/PTHR14413/family.tsv` — `subfamily	PTHR14413:SF22	5	4	160-162 aa	BRACM,BRANA,HELAN,MEDTR`
 - `interpro/panther/PTHR14413/family.tsv` — `subfamily	PTHR14413:SF23	2	2	166-203 aa	SOLLC,SOLTU`
 
+The two SF23 leaves above are specific to PANTHER 19.0. UniProt lists potato M1CNA2 and tomato A0A3Q7H4H7 in SF16. PANTHER 20.0 lists A0A3Q7H4H7 in SF25 and has no potato species file. Both leaves share node PTN001802047 with the experimentally localized Arabidopsis paralog in the pinned tree. Direct plastid localization remains unresolved for each Solanum protein. [Classification records](classification.tsv) · [Leaf paths](family.tsv)
+
 The cauliflower 78S reconstruction contains a bL17 chain modeled with the Arabidopsis At5g09770 sequence. A distinct Arabidopsis paralog, At3g54210, is identified in both original chloroplast workbooks. This distinction supports the two plant-lineage losses of bacterial cytosolic location.
 
 - PMID:32251374 — “Here, we present a cryo-electron microscopy study of the plant 78S mitoribosome from cauliflower at near-atomic resolution.”
