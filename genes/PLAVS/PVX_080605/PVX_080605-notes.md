@@ -12,6 +12,10 @@ The primary kinetic study measured the P. falciparum ortholog. PMID:15003844 —
 
 PTN001060237 is the PfOPRT leaf Q8I3Y0, two steps below root PTN002928258. The PfOPRT phylogeny records the leaf and the five root assertions. GO:0046132 derives from a yeast-seeded root call. OMP already carries phosphate, so the ribonucleoside wording does not describe the product. The UPA00070 row independently supports de novo UMP biosynthesis. The location transfer ends at cytoplasm.
 
+PTHR46683 judges the GO:0006207 assertion at PTN002928258 sound as a pathway annotation. SGD uses GO:0006207 for the URA5 mutant phenotype, and the PLAF7 OPRT review accepts the same root assertion. PMID:4550660 — “Yeast mutants deficient in orotidine-5'-phosphate (OMP) pyrophosphorylase activity have been obtained.” PMID:2182197 — “Orotate phosphoribosyl transferase (OP-RTase) catalyses the transformation of orotate to OMP in the pyrimidine pathway. In the yeast Saccharomyces cerevisiae, the URA5 gene is known to encode this enzyme activity.”
+
+The 2026-12-16 QuickGO release places GO:0044205 under GO:0006221. Neither GO:0006207 nor GO:0044205 entails the other through `is_a` or `part_of`. OPRT consumes orotate at step five and inherits a reviewed pathway assignment from its ortholog. At step six, OMP decarboxylase converts OMP to UMP. Its Sal-1 GO:0006207 row comes from two InterPro signatures for that reaction, and its product supports the correction to GO:0044205. Both genes carry a separate UniPathway annotation for de novo UMP synthesis. [GO:0044205 ancestry](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0044205/ancestors?relations=is_a%2Cpart_of) · [GO:0006207 ancestry](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0006207/ancestors?relations=is_a%2Cpart_of).
+
 The Perplexity deep-research provider was unavailable. The tracked papers, target record, mappings and release-specific family files were checked directly.
 
 ## Pathway step 5
