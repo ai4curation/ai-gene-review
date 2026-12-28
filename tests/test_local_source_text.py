@@ -7,6 +7,7 @@ validation uses.
 
 from pathlib import Path
 
+import copy
 import pytest
 import yaml
 
@@ -145,3 +146,25 @@ def test_baselined_failures_are_warnings(tmp_path, monkeypatch, listed, severity
 def test_quote_matches_uses_validator_normalisation():
     path = FROZEN_REPO / "genes" / "human" / "TP53" / "TP53-uniprot.txt"
     assert quote_matches("subcellular location:   [isoform 1]: NUCLEUS", path)
+
+
+@pytest.mark.parametrize("container", [
+    {"knowledge_gaps": [{"provenance": None}]},
+    {"core_functions": [{"knowledge_gaps": [{"provenance": None}]}]},
+    {"existing_annotations": [{"review": {"knowledge_gaps": [{"provenance": None}]}}]},
+])
+@pytest.mark.parametrize("quote,errors", [("a stated unknown", 0), ("an invented unknown", 1)])
+def test_knowledge_gap_provenance_quotes_are_checked(tmp_path, container, quote, errors):
+    """The gene-review check once read only supported_by lists and reference findings."""
+    (tmp_path / "genes").mkdir()
+    (tmp_path / "genes/notes.md").write_text("The paper names a stated unknown here.")
+    data = copy.deepcopy(container)
+    node = data
+    while "provenance" not in node:
+        node = next(iter(node.values()))
+        node = node[0] if isinstance(node, list) else node
+    node["provenance"] = [{"reference_id": "file:notes.md", "supporting_text": quote}]
+    report = ValidationReport(file_path=tmp_path / "x.yaml", is_valid=True)
+    validate_local_source_quotes(data, report, project_root=tmp_path)
+    assert [i.severity for i in report.issues] == [ValidationSeverity.ERROR.value] * errors
+    assert all(i.path.endswith("knowledge_gaps[0].provenance[0].supporting_text") for i in report.issues)
