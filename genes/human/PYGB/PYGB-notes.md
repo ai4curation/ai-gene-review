@@ -20,3 +20,7 @@ The NK-like cell membrane survey distinguishes membrane-associated proteins from
 
 - `EC:2.4.1.1 > GO:1,4-alpha-oligoglucan phosphorylase activity ; GO:0004645`
 - `RHEA:41732 > GO:1,4-alpha-oligoglucan phosphorylase activity ; GO:0004645`
+
+## AMP binding and subunit association
+
+Mathieu et al. directly resolved AMP at the human brain enzyme’s subunit interface [PMID:27402852, “Here, we report the crystal structure of human bGP in complex with PEG 400 (2.5 Å) and in complex with its allosteric activator AMP (3.4 Å).”]. Light scattering on the recombinant protein distinguishes the solution dimer from the crystallographic tetramer [PMID:27402852, “To confirm the oligomeric state of inactive and active bGP in solution, we performed DLS experiments. We observed that bGP is found as an equilibrium between a monomeric and dimeric form, which is shift toward the dimeric state upon activation (supplemental Table S1).”]. Positions in the review follow the full UniProt P11216 sequence. QuickGO exact-term queries on 2026-12-28 returned two AMP-binding IDA records and one identical-protein-binding IPI record for liver PYGL (P06737), and no records for either term on muscle PYGM (P11217) or brain PYGB (P11216). The PYGB proposals rely on the brain enzyme experiments.
