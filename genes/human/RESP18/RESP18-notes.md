@@ -2,7 +2,9 @@
 
 ## Human pancreatic expression and locus
 
-Zhang and colleagues isolated human pancreatic cDNA. Figure 2M–O shows antibody staining in human beta cells. Figure 3 uses rat pancreatic islet sections, with ER labeling in panel C and dense-core vesicles in the other indicated panels. The human staining does not establish human dense core granule lumen (GO:0098898). The publisher identifies the preparations, but the tracked copy contains only the abstract. The figure verification request remains open. [PMID:17951542, Figs. 2–3](https://doi.org/10.1677/JOE-07-0252). “Electron microscopy revealed that RESP18 is present in the lumen of DCVs.”
+Figure 2M–O identifies the tissue and antibody. “RESP18 in human β cells as determined by antibody (SVL421) to human RESP18 (M–O).” The human panels support beta-cell expression. They do not resolve a human isoform or place it in a granule lumen. [PMID:17951542, Figure 2](https://doi.org/10.1677/JOE-07-0252)
+
+Figure 3 uses rat islets for immunoelectron microscopy. Its legend identifies the ER signal in panel C. “(C) RESP18 (solid arrows) in endoplasmic reticulum.” The authors identify the dense-core vesicle lumen elsewhere in the same paper. The ER legend alone leaves luminal topology open. The tracked publication contains the abstract, and the gene review records both legend excerpts for archival verification. [PMID:17951542, Figure 3](https://doi.org/10.1677/JOE-07-0252)
 
 Zhong and colleagues report variants in a single family and explicitly defer functional verification. PMID:38970244. “In addition, although RESP18 gene mutation has been found in NSCLP patients, it is still necessary to verify the function and pathogenesis of the gene in future studies.”
 
