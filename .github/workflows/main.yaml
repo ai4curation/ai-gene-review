@@ -359,9 +359,14 @@ jobs:
           github.event_name == 'workflow_dispatch' ||
           steps.changes.outputs.infra == 'true' ||
           steps.changes.outputs.history == 'true'
+        env:
+          SUITE_RUNS: ${{ github.event_name == 'merge_group' || steps.changes.outputs.src == 'true' }}
         run: |
           just validate-history-all
-          uv run pytest tests/test_history_schema.py tests/test_backfill_history.py -q
+          # "Run test suite" below includes these tests; do not run them twice.
+          if [ "$SUITE_RUNS" != "true" ]; then
+            uv run pytest tests/test_history_schema.py tests/test_backfill_history.py -q
+          fi
 
       # Shadow-issue records (issues/<tracker>/) validate against
       # src/ai_gene_review/schema/shadow_issue.yaml; the tests cover the mirror
@@ -374,9 +379,13 @@ jobs:
           github.event_name == 'workflow_dispatch' ||
           steps.changes.outputs.infra == 'true' ||
           steps.changes.outputs.shadow_issues == 'true'
+        env:
+          SUITE_RUNS: ${{ github.event_name == 'merge_group' || steps.changes.outputs.src == 'true' }}
         run: |
           just validate-shadow-issues go-annotation
-          uv run pytest tests/test_shadow_issues.py -q
+          if [ "$SUITE_RUNS" != "true" ]; then
+            uv run pytest tests/test_shadow_issues.py -q
+          fi
 
       # Advisory-only nudge: if a PR edits curated content but adds no matching
       # history/ record, warn so curation provenance keeps pace with content.
@@ -576,19 +585,22 @@ jobs:
         if: github.event_name == 'merge_group' || steps.changes.outputs.src == 'true'
         shell: bash
         run: |
-          fetch_field() {
+          set -euo pipefail
+          read_commit() {
             local policy="$1" field="$2" commit
             commit="$(sed -n "s/^${field}: //p" "$policy")"
             if [[ ! "$commit" =~ ^[0-9a-f]{40}$ ]]; then
               echo "Invalid ${field} in ${policy}: $commit" >&2
               exit 1
             fi
-            # persist-credentials is disabled; this targeted fetch uses public read access.
-            git fetch --no-tags --depth=1 origin "$commit"
+            echo "$commit"
           }
-          fetch_field projects/BIOREASON_COMPARISON/benchmark-policy.yaml baseline_commit
-          fetch_field projects/BIOREASON_COMPARISON/benchmark-policy.yaml review_snapshot_commit
-          fetch_field projects/PROTNLM_EVALUATION/review-snapshot.yaml review_snapshot_commit
+          baseline="$(read_commit projects/BIOREASON_COMPARISON/benchmark-policy.yaml baseline_commit)"
+          bioreason="$(read_commit projects/BIOREASON_COMPARISON/benchmark-policy.yaml review_snapshot_commit)"
+          protnlm="$(read_commit projects/PROTNLM_EVALUATION/review-snapshot.yaml review_snapshot_commit)"
+          # One fetch, so files shared by the three commits are sent once.
+          # persist-credentials is disabled; this targeted fetch uses public read access.
+          git fetch --no-tags --depth=1 origin "$baseline" "$bioreason" "$protnlm"
 
       - name: Settle PANTHER member index
         if: steps.scope.outputs.run == 'true'

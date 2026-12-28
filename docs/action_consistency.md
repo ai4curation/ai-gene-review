@@ -147,6 +147,17 @@ REMOVE rows that cite a different reference: REMOVE is a judgment on the claim,
 whatever paper the row cites. Until the reviews it flags are fixed and the old check is
 narrowed or retired, an unexempted ACCEPT/REMOVE pair is reported by both.
 
+The older warning also sets aside a **relation-only MODIFY**: a MODIFY row whose only
+`proposed_replacement_terms` entry is the row's own term. That row keeps the term and
+corrects the gene-product-to-term relation, typically GOA `enables` on a complex-level
+activity that a subunit only `contributes_to` (SDHB, the *E. coli* `nuo*` subunits, and
+Rhea-derived rows on heteromeric enzymes). It therefore agrees with ACCEPT,
+KEEP_AS_NON_CORE and NEW rows on the same term and is not compared with them. When
+another row on the term doubts it (REMOVE, MARK_AS_OVER_ANNOTATED, TOO_GENERAL,
+UNDECIDED, or a MODIFY to a different term), the relation-only row rejoins the
+comparison under its own label, `MODIFY (relation only)`, so the conflict is reported
+even against a MODIFY that moves another row off the term.
+
 ### Known limitations
 
 - Hierarchical rules compare rows only when the specific row's qualifier carries up to
@@ -156,6 +167,9 @@ narrowed or retired, an unexempted ACCEPT/REMOVE pair is reported by both.
   conflicts. The directional `acts_upstream_of_*_effect` variants carry up to
   `acts_upstream_of`/`acts_upstream_of_or_within`; `enables` does not carry to
   `contributes_to`, which GO reserves for activity performed only as part of a complex.
+- That comparison still uses the `acts_upstream_of*` qualifiers, which reviewers are told to
+  ignore (CLAUDE.md). A specific `acts_upstream_of_or_within` row beside a general
+  `involved_in` row is therefore never compared, so a real conflict there goes unreported.
 - Same-term rules do not look at qualifiers yet, so `ACCEPT located_in X` beside
   `REMOVE is_active_in X` is still reported.
 - `action_2` of the REMOVE-on-ancestor rule leaves out MODIFY: a MODIFY row's own term
