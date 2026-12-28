@@ -1,7 +1,26 @@
-# SULT1E1 substrate and position specificity
+# SULT1E1 evidence
 
-Human liver estrogen sulfotransferase conjugates estrone and estradiol with high affinity [PMID:7779757, PMID:8185618]. The active donor is PAPS [PMID:11884392]. Estrogen conjugation regulates free hormone availability. The enzyme's effects on differentiation of human adipose stromal cells depend on this estrogen-inactivation pathway [PMID:24567372].
+[PMID:8185618] “Human liver EST transiently expressed in COS-1 cells was capable of catalyzing the sulfation of estrone, DHEA and 4-nitrophenol, but not that of dopamine.”
 
-The ethanol paper reports four major ethanol-sulfating enzymes in its abstract. Its published Table 1 also reports weak SULT1E1 activity. The low in vitro rate does not establish a physiological contribution to ethanol catabolism. Estradiol, the enzyme-specific positive control, was sulfated over a hundred times faster in that comparison [PMID:23207770, https://www.jstage.jst.go.jp/article/bpb/35/12/35_b12-00547/_article]. The hesperetin study reports sulfation at 3-prime or 7. Hesperetin is a flavanone without an OH group at C3, so these measurements cannot support flavonol 3-sulfotransferase activity [PMID:20056724, PMID:30398375].
+[PMID:11884392] “Estrogen sulfotransferase (EST) transfers the sulfate group from 3'-phosphoadenosine 5'-phosphosulfate (PAPS) to estrogenic steroids.”
 
-Literature and protein records were reviewed manually because the Perplexity provider was unavailable.
+[PMID:7779757] “The anti-hEST-1 antibody also detects a single band in human liver and jejunum cytosol which migrates with the same molecular mass as expressed hEST-1.”
+
+[PMID:24567372] “By using human primary adipose-derived stem cells (ASCs) and whole-fat tissues from the abdominal subcutaneous fat of obese and nonobese subjects, we showed that the expression of EST was low in preadipocytes but increased upon differentiation.”
+
+[PMID:24567372] “Overexpression and knockdown of EST in ASCs promoted and inhibited differentiation, respectively.”
+
+[PMID:20056724] “Results demonstrate that hesperetin is conjugated at positions 7 and 3' and that major enzyme-specific differences in kinetics and regioselectivity for the UGT and SULT catalyzed conjugations exist.”
+
+[PMID:30398375] “SULT1A1, SULT1A2, SULT1A3 and SULT1C4 were shown to be the major human SULTs responsible for the sulfation of hesperetin, naringenin and apigenin, while SULT1E1 is only involved in the sulfation of hesperetin, and SULT1B2 is responsible for sulfating hesperetin and naringenin.”
+
+[PMID:23207770] “A systematic analysis revealed four ethanol-sulfating SULTs, SULT1A1, SULT1A2, SULT1A3, and SULT1C4, among the eleven human SULT enzymes previously prepared and purified.”
+
+## Mapping provenance
+
+- rhea2go — `RHEA:15973 > GO:estrone sulfotransferase activity ; GO:0004304`
+- ec2go — `EC:2.8.2.4 > GO:estrone sulfotransferase activity ; GO:0004304`
+- sl2go — `UniProtKB-SubCell:SL-0091 Cytosol > GO:cytosol ; GO:0005829`
+- rhea2go — `RHEA:52372 > GO:steroid sulfotransferase activity ; GO:0050294`
+
+The Rhea, EC and UniProt location lines come from the Gene Ontology external2go files rhea2go, ec2go and uniprotkb_sl2go. The protein assays above supply independent evidence.
