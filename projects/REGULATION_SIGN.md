@@ -291,8 +291,11 @@ ones drafted here. FUN19 `GO:0045893` is MODIFY to the unsigned term, so its def
 requests CHECK instead of deletion.
 
 That leaves **31 defects shipped by this PR**, not the 34 drafted: GO_CENTRAL 14, RGD 8,
-MGI 5, and PANTHER, ARUK_UCL, SGD and UNIPROT 1 each; requested changes CHECK 17, REPOINT 7,
-DELETE_ROW 7. Whoever files the reports should go by these. The merge also brought in
+MGI 5, and PANTHER, ARUK_UCL, SGD and UNIPROT 1 each; requested changes CHECK 18, REPOINT 7,
+DELETE_ROW 6. Whoever files the reports should go by these. EGLN1 `GO:0045944` asks MGI to
+check the donor rather than delete it: its argument is that steady-state mRNA settles the
+direction neither way, which is a query, not a correction. Human ALPL keeps `DELETE_ROW`,
+because `genes/rat/Alpl` already requests deletion of that same MGI record. The merge also brought in
 `SourceResourceEnum` values that did not exist when this PR drafted `OTHER`, so Cgas
 `GO:2000042`, a TreeGrafter `GO_REF:0000118` row, is now filed against `PANTHER` rather
 than the catch-all; no `OTHER` remains in this PR.
