@@ -17,6 +17,16 @@ from tests.justfile_quoting import require_just
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def test_scoped_steps_skip_their_tests_only_when_the_suite_runs_them():
+    """The two steps repeat the suite's condition; if they drift apart, tests go unrun."""
+    workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
+    steps = {s.get("name"): s for s in workflow["jobs"]["test"]["steps"]}
+    suite = steps["Run test suite"]["if"]
+    for name in ("Validate history records (scoped)", "Validate shadow issues (scoped)"):
+        assert steps[name]["env"]["SUITE_RUNS"] == "${{ " + suite + " }}"
+        assert 'if [ "$SUITE_RUNS" != "true" ]; then' in steps[name]["run"]
+
+
 def test_queue_runs_required_check_without_cancelling_other_groups():
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
     assert "merge_group" in workflow.get("on", workflow.get(True))
