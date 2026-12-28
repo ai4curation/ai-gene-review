@@ -15,3 +15,9 @@ The p105 experiment names KPC1. [PMID:25860612] “Here, we identify KPC1 as the
 The urinary proteomics study examined a human exosome fraction. [PMID:19056867] “Here, we used LC-MS/MS to profile the proteome of human urinary exosomes.”
 
 The authors’ exosome database identifies UBADC1 (NP_057256) with one peptide in the dataset indexed as reference 2 (PMID:19056867). The primary table entry is preserved in UBAC1-source-data.tsv.
+
+UniProt Q9BSL1, FUNCTION (ECO:0000269, PMID:25860612), assigns NFKB1 p105 maturation to KPC. The primary result quoted above identifies KPC1 as the ligase. The protein maturation annotation records UBAC1’s participation in this complex. The figure request identifies the subunit-specific experiments for archiving.
+
+The three core binding activities have no assigned compartment. The cytoplasmic KPC observation (PMID:15531880, quoted above) localizes the complex. The domain assays (PMID:16227581, quoted above) identify the binding partners. Neither experiment places each binding event in the cytosol.
+
+The IntAct MITAB 2.7 export for Q9BSL1 labels all four pairs from EBI-21841966 as MI:1060 (spoke expansion). UBB and RNF123 are separate partners in that one expanded co-complex record. [IntAct export](https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/Q9BSL1?format=tab27)
