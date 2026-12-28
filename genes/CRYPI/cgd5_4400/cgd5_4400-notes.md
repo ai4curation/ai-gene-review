@@ -11,3 +11,5 @@ The type II genome supports cytosolic charging in Iowa II. A direct localization
 The June and December TreeGrafter lines for PTN001379275 carry arginine-tRNA ligase activity, cytoplasm and translation. The four InterPro mappings account for the retired arginine-specific process in the combined July GOA row. Its additional PANTHER attribution needs a source check.
 
 Europe PMC returned zero records for “cgd5_4400” OR “A3FQP6” and zero title/abstract hits for Cryptosporidium with arginyl-tRNA, arginine-tRNA ligase or ArgRS on 27 December 2026.
+
+On 2026-12-28, independent UniProtKB searches within the Iowa II reference proteome UP000006726 for IPR001278 (ArgRS family) and PF00750 (ArgRS catalytic core) each returned only cgd5_4400/A3FQP6. The accessory-fold search IPR036695 returned two entries, A3FQP6 and the TrmO homolog Q5CRZ6. The three query URLs and results are in cgd5_4400-source-records.yaml. The single identifiable ArgRS supports the inferred cytosolic charging pool. The mitochondrial FunFam name alone does not localize A3FQP6.
