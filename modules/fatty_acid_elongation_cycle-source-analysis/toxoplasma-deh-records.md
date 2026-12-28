@@ -21,4 +21,8 @@ TGME49_311290, TGME49_111290
 
 Table S1 of PMID:22179608 lists the DEH RefSeq protein accession without its version. The three ELO rows use GenBank protein accessions. The [ME49 elongase records](../fatty_acid_elongation_cycle-toxoplasma-records.md) identify those loci. Table S1 gives no reason for the difference in accession type.
 
-The claim store retained the article and its existing Table S1 transcription, then appended the DEH identifier cells from the same supplement. The appended line reads `DEH | XP_002364371 | TGME49_111290`. It adds 30 non-whitespace characters to the stored body. The source recheck and sync receipt are in the accompanying review checklist.
+The archived source matched to main contains both the DEH and ECR rows of Table S1. The new DEH evidence uses that source. The DEH row and the shared yeast-complementation sentence each occur once in its signed bundle.
+
+The family membership table lists budding-yeast PHS1 (P40857), Arabidopsis PAS2 (Q8VZB2) and rice PAS2A/B (Q7XSZ4 and Q5ZEJ0) in PTHR11035:SF3. The target's UniProt SF3 cross-reference is evidence for a conserved dehydratase role. The UniProt RecName carries the automatic ARBA00013122 attribution. [PTHR11035 membership table](../../interpro/panther/PTHR11035/PTHR11035-entries.csv)
+
+The 2012 study assigns C26:1 synthesis to the pathway. The 2015 study measures C20:4-containing phospholipids after DEH repression. Neither assigns a substrate chain-length range to isolated TgDEH. [PMID:22179608 “This elongase pathway appears to have a unique role in generating very long unsaturated fatty acids (C26:1) that cannot be salvaged from the host.”] [PMID:25825226 “Specifically, abundant PE and PI molecular species containing C20:4 fatty acyl chains were markedly decreased following conditional knock-down of DEH.”]
