@@ -9,6 +9,7 @@ from pathlib import Path
 
 import pytest
 import yaml
+from tests.frozen_repo import FROZEN_REPO
 
 libsbml = pytest.importorskip("libsbml")
 
@@ -301,7 +302,7 @@ def test_kholodenko_edges_include_the_erk_to_raf_feedback():
 
 def test_kholodenko_agrees_with_erk_cascade_module():
     report = compare_module_to_sbml(
-        ROOT / "modules" / "erk_cascade.yaml",
+        FROZEN_REPO / "modules" / "erk_cascade.yaml",
         KHOLODENKO / "model.xml",
         KHOLODENKO / "mapping_to_modules.yaml",
     )
