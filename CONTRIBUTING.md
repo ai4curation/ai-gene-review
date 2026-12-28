@@ -86,7 +86,8 @@ containing spaces through nested recipes as well as direct commands.
 ### Important: Open PRs from Origin Branches, Not Forks
 
 Do not open pull requests from forks. Fork PRs are closed automatically by the
-`close-fork-prs` workflow.
+`close-fork-prs` workflow, a scheduled sweep, so one may stay open for a few
+hours first.
 
 Two reasons. First, this repository depends on automated AI review, and GitHub
 does not expose repository secrets to workflows triggered from forks — so a

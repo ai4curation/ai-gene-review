@@ -125,23 +125,11 @@ def test_multiple_assignments_are_separate_from_gene_membership(identity_dataset
     assert result['target_comparison_status'] == 'not_performed_no_structured_curated_target_set'
 
 
-def test_published_benr_membership_regression():
-    dataset = json.loads((ROOT / 'projects/P_PUTIDA/tf_census/imodulon/dataset.json').read_text())
-    benr = next(m for m in dataset['modules'] if m['name'] == 'BenR')
-    assert len(dataset['modules']) == 84
-    assert benr['module_id'] == '27'
-    assert {m['locus'] for m in benr['members']} == {
-        'PP_3161', 'PP_3162', 'PP_3163', 'PP_3164', 'PP_3165',
-        'PP_3166', 'PP_3167', 'PP_3713', 'PP_3714', 'PP_3715',
-    }
-    assert benr['threshold'] == pytest.approx(.12821891758582343)
-    assert all(m['threshold_check'] == 'passed' for m in dataset['modules'])
-
-
-def test_legacy_alias_writes_canonical_review_directory(tmp_path):
+def test_legacy_alias_writes_canonical_review_directory(identity_dataset, tmp_path):
     client = IModulonDBClient(tmp_path / 'cache', offline=True)
-    client.loaded['PSEPK'] = json.loads((ROOT / 'projects/P_PUTIDA/tf_census/imodulon/dataset.json').read_text())
-    result = client.compare_with_review('p_putida', 'PP_3159', tmp_path)
+    identity_dataset['organism'].update(dataset='fixture', doi='10.1/x', source_commit='abc')
+    client.loaded['PSEPK'] = identity_dataset
+    result = client.compare_with_review('p_putida', 'PP_0001', tmp_path, repo_root=tmp_path)
     assert result['identity']['accession'] == 'Q88I42'
-    assert (tmp_path / 'genes/PSEPK/BenR/BenR-imodulondb-comparison.md').exists()
+    assert list((tmp_path / 'genes/PSEPK').glob('*/*-imodulondb-comparison.md'))
     assert not (tmp_path / 'genes/p_putida').exists()

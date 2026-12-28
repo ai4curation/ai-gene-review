@@ -633,8 +633,9 @@ sequence-read organism gene *args:
 # Download a gene's AlphaFold model (prediction record + PDB) into the git-ignored
 # .cache/alphafold/<ACC>/. Reads the accession from the gene's cached UniProt record.
 # Example: just afdb-fetch human PTEN
-afdb-fetch organism gene *args="":
-    uv run ai-gene-review alphafold fetch {{organism}} {{gene}} {{args}}
+[positional-arguments]
+afdb-fetch organism gene *args:
+    uv run ai-gene-review alphafold fetch "$@"
 
 # Report how confidently the cached AlphaFold model places the gene's curated
 # features (active and binding sites, domains, TM segments), plus its ordered and
@@ -642,13 +643,15 @@ afdb-fetch organism gene *args="":
 # model's confidence in its own coordinates, never evidence for or against a function.
 # Example: just afdb-report human PTEN
 # Example: just afdb-report human PTEN --output /tmp/PTEN-afdb.yaml
-afdb-report organism gene *args="":
-    uv run ai-gene-review alphafold report {{organism}} {{gene}} {{args}}
+[positional-arguments]
+afdb-report organism gene *args:
+    uv run ai-gene-review alphafold report "$@"
 
 # Say whether a gene's AlphaFold model is already in the cache, without fetching.
 # Example: just afdb-cache-status human PTEN
-afdb-cache-status organism gene *args="":
-    uv run ai-gene-review alphafold cache-status {{organism}} {{gene}} {{args}}
+[positional-arguments]
+afdb-cache-status organism gene *args:
+    uv run ai-gene-review alphafold cache-status "$@"
 
 # Generic provider-selecting entry point documented in AGENTS.md and automation prompts.
 # Supports --provider, --alias, --fallback, --timeout, and --extra-args (which must come last).
@@ -1882,6 +1885,15 @@ sync-signed-excerpts source *args:
 lrv-upgrade-baseline *args:
     uv run python -m ai_gene_review.validation.lrv_upgrade_baseline "$@"
 
+# Example: just quote-repair dry-run --jobs 6
+#          just quote-repair apply genes/human/TP53/TP53-ai-review.yaml
+#          just quote-repair prune
+# Find quotes that are not verifiable evidence (baselines ignored), repair them, and shrink the baselines
+[group('QC')]
+[positional-arguments]
+quote-repair *args:
+    uv run python -m ai_gene_review.tools.quote_repair "$@"
+
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
 # Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
@@ -1921,8 +1933,9 @@ cytoplasm-audit *files:
 # reports/viral-host-terms.tsv (git-ignored). See projects/CYTOPLASM.md.
 # Example: just viral-host-audit genes/9INFA/M2/M2-ai-review.yaml
 [group('QC')]
+[positional-arguments]
 viral-host-audit *files:
-    uv run python -m ai_gene_review.validation.viral_host_terms {{files}}
+    uv run python -m ai_gene_review.validation.viral_host_terms "$@"
 
 # List author-supplied GO ids (NEW rows and their extensions, core_functions,
 # proposed_replacement_terms, proposed_parent, isoform_specific_terms) that an
@@ -3584,6 +3597,17 @@ orphan-curated *ARGS:
 project-counterparts *ARGS:
     uv run python -m ai_gene_review.analysis.project_counterparts "$@"
 
+# Report generated project files that lag the live reviews. Run by hand, not in CI:
+# a correct review edit makes them stale. Exits 1 if any check reports drift.
+check-project-drift:
+    #!/usr/bin/env bash
+    set -uo pipefail
+    rc=0
+    uv run python projects/RADICAL_SAM/rsam_synthesis.py --check || rc=1
+    uv run python projects/TREEGRAFTER/rereview-2026-09-24/check_outcomes.py || rc=1
+    uv run python -m ai_gene_review.analysis.project_counterparts --check || rc=1
+    exit $rc
+
 # ============ History records (ported from dismech) ============
 # Append-only curation session history under history/. See docs/history.md.
 
@@ -3612,21 +3636,21 @@ validate-history file:
 [group('QC')]
 validate-history-all:
     #!/usr/bin/env bash
-    set -e
+    set -euo pipefail
     if [[ ! -d "{{history_dir}}" ]]; then
         echo "No history directory found."
         exit 0
     fi
-    files=()
-    while IFS= read -r -d '' f; do
-        files+=("$f")
-    done < <(find "{{history_dir}}" -type f -name '*.yaml' -print0 | sort -z)
-    if [ ${#files[@]} -eq 0 ]; then
+    count=$(find "{{history_dir}}" -type f -name '*.yaml' | wc -l | tr -d '[:space:]')
+    if [ "$count" -eq 0 ]; then
         echo "No history YAML files found in {{history_dir}}."
         exit 0
     fi
-    printf 'Validating %s history record(s).\n' "${#files[@]}"
-    uv run linkml-validate --schema "{{history_schema_path}}" --target-class HistoryRecord "${files[@]}"
+    printf 'Validating %s history record(s).\n' "$count"
+    # In batches: records only accumulate, and one command line holding all of
+    # them outgrows the OS argument limit. xargs exits nonzero if any batch fails.
+    find "{{history_dir}}" -type f -name '*.yaml' -print0 | sort -z \
+        | xargs -0 -n 5000 uv run python -m ai_gene_review.validation.schema_batch --schema "{{history_schema_path}}" --target-class HistoryRecord
 
 # Retrospectively backfill history records from PR metadata (needs `gh`).
 # Prefer --state merged: an open PR's new targets are not on this checkout,

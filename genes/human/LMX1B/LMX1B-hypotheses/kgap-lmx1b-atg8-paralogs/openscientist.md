@@ -241,8 +241,8 @@ artifacts:
   source: openscientist_artifacts_zip
   data_storage_id: null
   description: OpenScientist lds contacts
-- filename: provenance_lmx1b_orthologs.json
-  path: openscientist_artifacts/provenance_lmx1b_orthologs.json
+- filename: provenance_lmx1b_orthologs_empty.json
+  path: openscientist_artifacts/provenance_lmx1b_orthologs_empty.json
   media_type: application/json
   source: openscientist_artifacts_zip
   data_storage_id: null
@@ -927,7 +927,7 @@ Figures `plot_1.png` through `plot_6.png`, each generated from the analysis it d
 - [OpenScientist evidence matrix](openscientist_artifacts/provenance_evidence_matrix.csv)
 - [OpenScientist go decision table](openscientist_artifacts/provenance_go_decision_table.csv)
 - [OpenScientist lds contacts](openscientist_artifacts/provenance_lds_contacts.json)
-- [OpenScientist lmx1b orthologs](openscientist_artifacts/provenance_lmx1b_orthologs.json)
+- [OpenScientist lmx1b orthologs](openscientist_artifacts/provenance_lmx1b_orthologs_empty.json)
 - [OpenScientist lmx1b plddt](openscientist_artifacts/provenance_lmx1b_plddt.json)
 - [OpenScientist ortholog motif windows](openscientist_artifacts/provenance_ortholog_motif_windows.csv)
 - [OpenScientist paralog verdict table](openscientist_artifacts/provenance_paralog_verdict_table.csv)
