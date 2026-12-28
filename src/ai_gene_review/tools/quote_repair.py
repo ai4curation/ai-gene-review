@@ -115,8 +115,9 @@ POLARITY = re.compile(
 )
 #: Two adjacent characters inside one word or number ("ce|ll", "2.|4", "0|.6").
 _WORD_EDGE = re.compile(r"[^\W_]{2}|\.\d|\d\.")
-#: Names of a gene folder's source files, as opposed to curator prose.
-_SOURCE_FILE = re.compile(r"research.*\.md$|-uniprot\.txt$")
+#: Names of a gene folder's source files, as opposed to our own prose: notes, analysis results, and
+#: the "manual" and "claude-code" research files written when provider research failed.
+_SOURCE_FILE = re.compile(r"research(?!.*(?:manual|claude-code)).*\.md$|-uniprot\.txt$")
 _UNIPROT_REF = re.compile(r"^uniprot(?:kb)?:([A-Z0-9]+)", re.I)
 _ACCESSIONS = re.compile(r"^AC   (.*)$", re.M)
 _PATH_STEP = re.compile(r"([^.\[\]]+)|\[(\d+)\]")
@@ -432,8 +433,9 @@ def index_records(root: Path) -> Dict[str, str]:
 def sibling_source(quote: str, review: Path, root: Path) -> str:
     """Another source file of the same gene that holds *quote* verbatim, as a ``file:`` id, or ``""``.
 
-    Only provider research and the UniProt record count. Curator notes do not: a quote found
-    there is usually the notes quoting the very source that does not contain it. The record
+    Only provider research and the UniProt record count. Notes, manual research and analysis
+    results do not: a quote found there is usually our prose quoting the very source that does
+    not contain it. The record
     comes first, because research files paste its text into their prompts.
     """
     if len(words(quote)) < MIN_WORDS:
@@ -481,12 +483,11 @@ def _repair(quote: Quote, file: str, reference_id: str, root: Path, requotes: Re
     other = ""
     if match.repair is RepairClass.NO_MATCH:
         # A finding's source is the reference it sits under, so its quote cannot cite another file.
-        if file.startswith("genes/") and not quote.path.startswith("references["):
+        if chosen is None and file.startswith("genes/") and not quote.path.startswith("references["):
             other = sibling_source(quote.text, root / file, root)
-        if chosen is None and other:
+        if other:
             match = Match(RepairClass.REPOINT, quote.text, 1.0)
         elif chosen is not None:
-            other = ""
             outcome = check_quote(Quote(quote.path, reference_id, chosen), root).outcome
             if outcome is not Outcome.VERIFIED:
                 raise ValueError(f"{file}: chosen passage is {outcome.value} in {reference_id}: {chosen!r}")
@@ -549,6 +550,10 @@ def scan_file(
         decisions += [
             _repair(q, file, q.reference_id or "", root, requotes) for q in _literature_failures(path)
         ]
+    # A chosen passage that matches no quote would be ignored, and the quote it was meant for removed.
+    unused = {k for k in requotes if k[0] == file} - {(file, d.reference_id, _squash(d.text)) for d in decisions}
+    if unused:
+        raise ValueError(f"{file}: chosen passages match no quote to repair: {sorted(k[1:] for k in unused)}")
     return _drop_label_only(data, decisions, root, file) if path.name.endswith("-ai-review.yaml") else decisions
 
 
@@ -906,11 +911,19 @@ def _dump(value: Any, path: Path) -> None:
     path.write_text(yaml.dump(value, Dumper=yaml.CSafeDumper, sort_keys=False, allow_unicode=True, width=100))
 
 
-def load_requotes(path: Optional[Path]) -> Requotes:
-    """Read the passages a curator chose, keyed by file, reference and squashed quote."""
+def load_requotes(path: Optional[Path], files: Optional[Sequence[str]] = None, root: Path = PROJECT_ROOT) -> Requotes:
+    """Read the passages a curator chose, keyed by file, reference and squashed quote.
+
+    A passage for a file that does not exist, or is not among *files* when given, is an error:
+    it would never be used, and the quote it was chosen for would be removed instead.
+    """
     if path is None:
         return {}
-    return {(e["file"], e["reference_id"], _squash(e["text"])): e["passage"] for e in _load(path) or []}
+    requotes = {(e["file"], e["reference_id"], _squash(e["text"])): e["passage"] for e in _load(path) or []}
+    unknown = sorted({f for f, _, _ in requotes if (f not in files if files is not None else not (root / f).is_file())})
+    if unknown:
+        raise ValueError(f"passages chosen for files with nothing to repair: {unknown}")
+    return requotes
 
 
 app = typer.Typer(pretty_exceptions_show_locals=False, help=__doc__.splitlines()[0])
@@ -927,7 +940,8 @@ def dry_run(
 ) -> None:
     """Classify every offending quote and write the report. No review is changed."""
     files, listed = candidate_files(root)
-    scan = partial(_scan, root=root, records=index_records(root), listed=listed, requotes=load_requotes(requotes))
+    chosen = load_requotes(requotes, [f.relative_to(root).as_posix() for f in files], root)
+    scan = partial(_scan, root=root, records=index_records(root), listed=listed, requotes=chosen)
     with ProcessPoolExecutor(jobs) as pool:
         results = list(pool.map(scan, files, chunksize=8))
     decisions = [d for r in results for d in r[0]]
@@ -975,7 +989,7 @@ def apply(
     """Repair the given files in place. Prune the baselines and backfill record sections afterwards."""
     _, listed = candidate_files(root)
     repair = partial(
-        _apply_file, root=root, records=index_records(root), listed=listed, requotes=load_requotes(requotes)
+        _apply_file, root=root, records=index_records(root), listed=listed, requotes=load_requotes(requotes, root=root)
     )
     with ProcessPoolExecutor(jobs) as pool:
         done = [d for ds in pool.map(repair, [f.resolve() for f in files]) for d in ds]

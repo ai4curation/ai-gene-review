@@ -18,6 +18,7 @@ from ai_gene_review.tools.quote_repair import (
     app,
     apply_to_data,
     apply_to_text,
+    load_requotes,
     match_quote,
     scan_file,
     sibling_source,
@@ -197,6 +198,38 @@ def test_requote_must_be_in_the_cited_source(repo):
         scan_file(path, repo, {}, listed, {key: "Alpha kinase binds GTP in the nucleus"})
 
 
+def test_requote_that_matches_no_quote_is_an_error(repo):
+    file = "genes/human/TST/TST-ai-review.yaml"
+    key = (file, "file:human/TST/TST-deep-research.md", "Invented sentence that nobody ever wrote in any fil")
+    with pytest.raises(ValueError, match="match no quote to repair"):
+        scan_file(repo / file, repo, {}, Listed(local=frozenset({file})), {key: "Alpha kinase binds ATP in the cytosol"})
+
+
+@pytest.mark.parametrize("name,files,fails", [("TST", None, False), ("TSS", None, True), ("TST", ["other"], True)])
+def test_requote_for_a_file_that_is_not_repaired_is_an_error(repo, name, files, fails):
+    file = f"genes/human/{name}/{name}-ai-review.yaml"
+    chosen = repo / "requotes.yaml"
+    chosen.write_text(yaml.safe_dump([{"file": file, "reference_id": "PMID:1", "text": "a  b", "passage": "c"}]))
+    if fails:
+        with pytest.raises(ValueError, match="nothing to repair"):
+            load_requotes(chosen, files, repo)
+    else:
+        assert load_requotes(chosen, files, repo) == {(file, "PMID:1", "a b"): "c"}
+
+
+def test_requote_takes_precedence_over_an_automatic_match(repo):
+    file = "genes/human/TST/TST-ai-review.yaml"
+    review, ref = repo / file, "file:human/TST/TST-deep-research.md"
+    near = "Alpha kinase binds ATP in cytosol and phosphorylates beta protein at serine 45"
+    review.write_text(yaml.safe_dump({"existing_annotations": [
+        {"review": {"supported_by": [{"reference_id": ref, "supporting_text": near}]}}
+    ]}))
+    listed, passage = Listed(local=frozenset({file})), "loss of gamma did not reduce growth of the mutant cells"
+    assert scan_file(review, repo, {}, listed)[0].repair is RepairClass.BEST_MATCH
+    decision = scan_file(review, repo, {}, listed, {(file, ref, near): passage})[0]
+    assert (decision.repair, decision.new_text) == (RepairClass.REQUOTE, passage)
+
+
 REVIEW_TEXT = """\
 # header
 references:
@@ -356,7 +389,8 @@ def test_sibling_source_prefers_the_record_and_ignores_notes(repo):
     gene = repo / "genes" / "human" / "TST"
     quote = "Hydrolyzes test substrates in the cytosol."
     review = gene / "TST-ai-review.yaml"
-    for name in ("TST-notes.md", "TST-deep-research-falcon.md"):
+    prose = ("TST-notes.md", "TST-deep-research-manual.md", "TST-deep-research-claude-code.md")
+    for name in (*prose, "TST-deep-research-falcon.md"):
         (gene / name).write_text(quote)
     assert sibling_source(quote, review, repo) == "file:human/TST/TST-uniprot.txt"
     (gene / "TST-uniprot.txt").unlink()
@@ -378,4 +412,5 @@ def test_reference_entry_named_by_an_annotation_is_kept(original, ids):
     )
     references = yaml.safe_load(apply_to_text(text, [decision]))["references"]
     assert [r["id"] for r in references] == ids
-    assert [("findings" in r, r["title"]) for r in references][-1] == (True, "Testase")
+    assert {r["title"] for r in references} == {"Testase"}
+    assert ["findings" in r for r in references] == [False] * (len(ids) - 1) + [True]
