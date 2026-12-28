@@ -17,3 +17,5 @@ TULA counters c-Cbl-mediated EGFR downregulation in transfected 293T cells. [PMI
 In the EGFR assay the Sts-1 PGM domain dephosphorylated receptor tyrosines, whereas the Sts-2 domain did not. [PMID:17880946] “Here, we demonstrate that the PGM of Sts-1, but not of Sts-2, dephosphorylates the EGFR at multiple tyrosines thereby terminating its signalling and endocytosis.”
 
 TULA associated with dynamin, and excess dynamin counteracted inhibition of cargo internalization. [PMID:17382318] “Consistently, TULA and dynamin co-immunoprecipitated and colocalized intracellularly, and upon overexpression of dynamin the TULA-mediated inhibitory effect on endocytosis of Tf, LDL, CD59 and MHC-I was counteracted.”
+
+These are manual primary-literature notes. No provider-generated research report was used for this review.

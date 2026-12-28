@@ -15,3 +15,5 @@ Wild-type tagged UBASH3B directs Aurora B to spindle microtubules. [PMID:2676644
 Sts proteins recognize both Cbl and ubiquitin. [PMID:15159412] “Sts-1 and Sts-2 contain SH3 domains that interacted with Cbl, Ub-associated domains, which bound directly to mono-Ub or to the EGFR/Ub chimera as well as phosphoglycerate mutase domains that mediated oligomerization of Sts-1/2.”
 
 In the EGFR assay the Sts-1 PGM domain dephosphorylated receptor tyrosines, whereas the Sts-2 domain did not. [PMID:17880946] “Here, we demonstrate that the PGM of Sts-1, but not of Sts-2, dephosphorylates the EGFR at multiple tyrosines thereby terminating its signalling and endocytosis.”
+
+These are manual primary-literature notes. No provider-generated research report was used for this review.
