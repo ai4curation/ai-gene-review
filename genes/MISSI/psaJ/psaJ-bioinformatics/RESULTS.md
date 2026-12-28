@@ -1,6 +1,6 @@
 # PsaJ chlorophyll ligand
 
-The pea 4Y28 chain J LINK record places the Glu28 side-chain oxygen 2.78 Å from the magnesium of chlorophyll J1302. The deposited chain J sequence (D5MAL3), tobacco P12193 and the Miscanthus translation retain Glu28 in the same ungapped segment. P17229 is a partial pea UniProt entry and does not cover that position.
+The pea 4Y28 chain J LINK record places the Glu28 side-chain oxygen 2.78 Å from the magnesium of chlorophyll J1302. The script checks position 28 independently in the deposited pea chain J sequence, tobacco P12193 and the Miscanthus translation. Each has glutamate there. P17229 is a partial pea UniProt entry and does not cover that position.
 
 Run the comparison with the decompressed [4Y28 coordinates](https://files.rcsb.org/download/4Y28.pdb.gz) and the [tobacco FASTA](https://rest.uniprot.org/uniprotkb/P12193.fasta).
 
