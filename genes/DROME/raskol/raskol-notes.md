@@ -65,3 +65,22 @@ signalling.
 ## 2026-12-04 GTPase branch policy follow-up
 
 This row-rework batch applies cmungall's option-C small-GTPase ruling locally to `raskol`: the Ras-family and family-root intracellular-signaling BP rows are left undecided while the fly substrate and concrete downstream process remain unknown. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
+
+## 2026-12-25 — Evidence for border follicle cell migration
+
+- **Worm donor.** Loss of GAP-2 suppressed larval lethality in reduced LET-60 backgrounds.
+  The Ras-specific genetic result belongs to the donor of the ISS row. [PMID:9619631, “GAP-2 appears to function as a negative regulator of LET-60 Ras during larval development.”]
+- **Fly process.** The stage 10 migration assay supports a separate IMP proposal for GO:0007298.
+  The first two distance bins in Table S5 contain 9 + 24 of 143 CG42684 RNAi clusters and 2 + 6 of 193 controls.
+  Table S4 identifies the single RNAi stock as BDSC 54056. [PMID:30763317, Fig. 2 and Tables S4–S5, “Knockdown of babo and CG42684 caused migration delays similar to α-Cat (Fig 2E and 2F).”]
+- **Mechanism.** The paper presents the GTPase link as a model. The GO:0046580 ISS is marked
+  over-annotated. GO:0005096 remains inferred, with its fly substrate open.
+  [PMID:30763317, “We propose that Raskol functions with DE-cad to restrict Ras/Rho signaling and help guide BC migration.”]
+
+## 2026-12-25 — General signaling and migration
+
+GO:1902531 is retained as non-core. It covers general intracellular signal regulation and falls outside the family-level GTPase classes in the project decision. The PANTHER 19.0 tree places Raskol inside the regulatory seed clade. The nearest seed is the one-to-one worm ortholog GAP-2. Its own genetic evidence supports the general inference [PMID:9619631, “GAP-2 appears to function as a negative regulator of LET-60 Ras during larval development.”]. The narrower fly Ras-specific ISS still exceeds the evidence.
+
+The migration proposal revises the earlier single-reagent judgment on the same paper. Direct counts of migration in the perturbed cells support involvement [PMID:30763317, “Knockdown of babo and CG42684 caused migration delays similar to α-Cat (Fig 2E and 2F).”]. Several assays with one stock do not supply independent genetic replication. The S4 Table stock row is A12:D12, and the S5 Table migration sheet gives the bin labels in A2:E2 and the counts in rows 3 and 15.
+
+FlyBase uses GO:0007298 with IMP for fly Septin1, Septin2 and pnut from an RNAi migration assay [PMID:37329886, “Expressing RNAi against Sep1, Sep2, or Pnut impaired migration (Figures 2B–2D).”]. This is a comparator for annotation practice. The Raskol proposal rests on PMID:30763317.
