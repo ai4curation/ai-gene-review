@@ -1,6 +1,6 @@
 """Tests for checks on what kind of UniProt statement a supporting_text quotes.
 
-Run against real UniProt flat files in the repository: P. putida serA (an
+Run against frozen copies of real UniProt flat files: P. putida serA (an
 unreviewed entry whose name, function, pathway and keywords are ARBA-assigned),
 M. extorquens serA (GO cross-references from ARBA and InterPro), P. putida gyrA
 (function from a curated HAMAP rule, which is not flagged), mouse Abi2 (curated by-similarity and
@@ -29,12 +29,14 @@ from ai_gene_review.validation.uniprot_quote_source import (
     FIELD_CHECK,
     LABEL_ONLY_CHECK,
     label_only_support_findings,
-    PROJECT_ROOT,
     locate_quote,
     parse_uniprot_statements,
     quote_source_findings,
     validate_uniprot_quote_sources,
 )
+from tests.frozen_repo import FROZEN_REPO
+
+pytestmark = pytest.mark.usefixtures("frozen_local_sources")
 
 SERA_PSEPK = "file:PSEPK/serA/serA-uniprot.txt"
 SERA_METEA = "file:METEA/serA/serA-uniprot.txt"
@@ -51,7 +53,7 @@ STK36 = "file:human/STK36/STK36-uniprot.txt"
 
 
 def _path(reference_id: str) -> Path:
-    return PROJECT_ROOT / "genes" / reference_id.split(":", 1)[1]
+    return FROZEN_REPO / "genes" / reference_id.split(":", 1)[1]
 
 
 @pytest.mark.parametrize(
