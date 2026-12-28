@@ -40,7 +40,7 @@ def main():
         identities = sum(sequence[i] == row[i] for i in c_terminal)
         loop = segment[loop_start:loop_start + 12]
         print(member.organism, member.accession, tree.ptn_of[node], segment, loop[3],
-              loop[0], loop[2], loop[11], coverage, identities, sep=" | ")
+              loop[0], loop[2], loop[4], loop[6], loop[8], loop[11], coverage, identities, sep=" | ")
 
 
 if __name__ == "__main__":

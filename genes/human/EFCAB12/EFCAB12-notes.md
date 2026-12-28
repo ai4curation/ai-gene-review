@@ -1,6 +1,6 @@
 # Human EFCAB12 (C3orf25)
 
-The Q6NXP0 EF-hand profile spans residues 196–231 and carries a predicted Glu212 calcium contact. The aligned dog PS00018 match places human Gly209 at X, Gly211 at Y, Glu212 at position 4 and Glu220 at −Z. The predicted contact at Glu212 therefore merits checking. [Family register and column counts](../../../interpro/panther/PTHR47225/PTHR47225-alignment.md) The profile sequence contains no Asp. The canonical loop signature starts with Asp, so the profile match alone leaves calcium binding unresolved. [file:genes/human/EFCAB12/EFCAB12-uniprot.txt, “FT   DOMAIN          196..231
+The Q6NXP0 EF-hand profile spans residues 196–231 and carries a predicted Glu212 calcium contact. The aligned dog PS00018 match places human Gly209 at X, Gly211 at Y and Glu212 at position 4. The loop retains Asn213 at Z, the Arg215 backbone carbonyl at −Y, Thr217 at the water-mediated −X position, and Glu220 at −Z. The predicted contact at Glu212 therefore merits checking. [Family register and column counts](../../../interpro/panther/PTHR47225/PTHR47225-alignment.md) The profile sequence contains no Asp. The canonical loop signature starts with Asp, so the profile match alone leaves calcium binding unresolved. [file:genes/human/EFCAB12/EFCAB12-uniprot.txt, “FT   DOMAIN          196..231
 FT                   /note="EF-hand"
 FT                   /evidence="ECO:0000255|PROSITE-ProRule:PRU00448"”] [file:genes/human/EFCAB12/EFCAB12-uniprot.txt, “FT   BINDING         212
 FT                   /ligand="Ca(2+)"
