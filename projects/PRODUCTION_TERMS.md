@@ -243,9 +243,11 @@ specific thing that would settle each one. `basis` is curator judgement at
 textbook level, not a literature review, so only two entries carry a quote.
 
 **Curating changed 23 of the 137 verdicts** relative to reading the labels.
-That is the argument for not shipping the heuristic: 13 terms whose names look
-like ordinary cytokines do sit on dedicated machinery, and 10 that look
-mechanistic do not. The full list is in
+That is the argument for not shipping the heuristic, and the emitted
+`heuristic_disagreements` splits them: **16 terms the heuristic read as output
+do sit on dedicated machinery** — 14 of them classed `shared_programme_output`,
+i.e. names that read as ordinary cytokine output — and **7 it read as
+mechanistic do not**. The full list is in
 [`classification_check.yaml`](PRODUCTION_TERMS/data/classification_check.yaml);
 the ones worth knowing:
 
@@ -272,14 +274,18 @@ the ones worth knowing:
   to be constitutive and hormone-regulated rather than IRF-driven.
 
 The table below groups the mechanism verdicts. The mechanism column is standard
-immunology; each module, when built, carries its own cited evidence.
+immunology; each module, when built, carries its own cited evidence. Its
+production-term column sums to 46, not the 40 mechanism verdicts above: the
+groups are curated around a shared mechanism, so six terms with another verdict
+(`GROUPING`, `BIOSYNTHESIS_PLUS_TRANSPORT` or `UNCERTAIN`) sit in a group whose
+mechanism still explains them. The 40 is the verdict count; the 46 is the rows.
 
 | Group | Terms (production / regulation) | Dedicated step | GO process for the step | Module |
 |---|---|---|---|---|
 | **Mechanism verdicts** | | | | |
 | IL-1 family (IL-1β, IL-18; IL-1α by the same release route) | 6 / 18 | Precursor cleavage by an inflammasome caspase, then release through gasdermin D pores | `GO:0140447` *cytokine precursor processing*; `GO:0140632` *canonical inflammasome complex assembly* | [`canonical_nlrp3_inflammasome`](../modules/canonical_nlrp3_inflammasome.html) |
 | Ectodomain shedding (TNF, RANKL, amphiregulin, fractalkine, CXCL16) | 7 / 17 | iRhom2–ADAM17 or ADAM10 cleavage of a membrane-anchored ligand | `GO:0006509` *membrane protein ectodomain proteolysis* | **to build**: `adam17_ectodomain_shedding` |
-| IRF3/IRF7 interferon induction (type I and type III, including IL-28A/B and IL-29) | 12 / 12 | Adaptor-licensed TBK1/IKBKE, or MyD88–IRAK1–IKK-α, phosphorylating IRF3 or IRF7 | no process term exists; the module proposes one | [`irf3_irf7_interferon_induction`](../modules/irf3_irf7_interferon_induction.html), with [`cgas_sting_signaling`](../modules/cgas_sting_signaling.html), [`rig_i_signaling`](../modules/rig_i_signaling.html) and [`tlr4_md2_lps_signaling`](../modules/tlr4_md2_lps_signaling.html) upstream |
+| IRF3/IRF7 interferon induction (type I, plus the type III terms GO:0034343 and IL-28A/B / IL-29, which share the IRF arm) | 12 / 12 | Adaptor-licensed TBK1/IKBKE, or MyD88–IRAK1–IKK-α, phosphorylating IRF3 or IRF7 | no process term exists; the module proposes one | [`irf3_irf7_interferon_induction`](../modules/irf3_irf7_interferon_induction.html) — **type I only**: it names IFNB1 and IFNA2 as the transcription-factor targets and models no IFNL gene, so the four type III terms in this group are grouped here on the shared IRF arm but are not yet modelled. With [`cgas_sting_signaling`](../modules/cgas_sting_signaling.html), [`rig_i_signaling`](../modules/rig_i_signaling.html) and [`tlr4_md2_lps_signaling`](../modules/tlr4_md2_lps_signaling.html) upstream |
 | TGF-β1/2/3 | 4 / 12 | Latency complex (LAP, LTBP, GARP); activation by αvβ6/αvβ8 integrins and by force | none found by name | **to build**: `latent_tgfb_activation` |
 | IL-12 family assembly (IL-12, IL-23, IL-27, IL-35, IL-30) | 5 / 12 | Obligate pairing of shared subunits, which decides which cytokine appears | `GO:0043514`, `GO:0070743`, `GO:0070744`, `GO:0070745` (the complexes) | **to build**: `il12_family_heterodimer_assembly` |
 | Cytotoxic granule mediators (perforin, granzymes A and B, granulysin) | 4 / 6 | Granule biogenesis and polarised exocytosis (RAB27A, UNC13D, STX11, STXBP2) | `GO:0043320` *natural killer cell degranulation*; `GO:0044194` *cytolytic granule* | **to build**: `cytotoxic_granule_exocytosis` |
@@ -512,14 +518,20 @@ Rows on the production term itself (do-not-annotate) need their own worklist.
   - [`b_cell_receptor_signaling`](../modules/b_cell_receptor_signaling.html)
   - [`tgfb_smad_signaling`](../modules/tgfb_smad_signaling.html): signalling only, not latency or activation.
 - **Candidates**, one per machine as module policy requires, never one per
-  cytokine. The term counts are what each would absorb (production /
-  regulation):
-  - `adam17_ectodomain_shedding` — iRhom2–ADAM17 and ADAM10 (7 / 17)
-  - `latent_tgfb_activation` — latency complex and integrin activation (4 / 12),
-    which could also cover pro-HGF activation by HGF activator (1 / 3)
-  - `il12_family_heterodimer_assembly` — shared-subunit pairing (5 / 12)
+  cytokine. The counts below are the **group's** size (production / regulation)
+  from `data/classification_check.yaml`'s `groups`. That is not the same as the
+  number of terms naming the module in `modules_named`, which is what the module
+  would actually absorb, and the list is ordered by the latter. Where they
+  differ the group is the wider set:
+  - `adam17_ectodomain_shedding` — iRhom2–ADAM17 and ADAM10 (group 7 / 17; 6 name it)
+  - `latent_tgfb_activation` — latency complex and integrin activation
+    (group 4 / 12; 5 name it, the fifth being pro-HGF activation by HGF
+    activator, whose own group is 1 / 3)
+  - `il12_family_heterodimer_assembly` — shared-subunit pairing (group 5 / 12; 4 name it)
   - `cytotoxic_granule_exocytosis` (4 / 6)
-  - `eicosanoid_biosynthesis_and_export` (6 / 2)
+  - `eicosanoid_biosynthesis_and_export` (3 name it; the `small_molecule`
+    group is 6 / 2, but nitric oxide, serotonin and aldosterone are in it
+    without naming this module, and are not eicosanoids)
   - `are_mediated_mrna_decay` — TTP (ZFP36), Regnase-1 (ZC3H12A) and Roquin
     (RC3H1), restrained by p38–MK2 (named for 2 terms, but it is the shared
     brake on most of the 66 interleukin regulation terms)
@@ -588,18 +600,20 @@ Rows on the production term itself (do-not-annotate) need their own worklist.
 - [ ] Follow-ups the first module exposed:
   - gene reviews are missing for MAVS, IRF7, IKBKE, TBKBP1 and CHUK, all of
     which carry a role in it;
-  - the AZI2 review states the adaptor role in prose but gives its core
-    function no GO id, so the module's `GO:0060090` assertion reads as
-    unsupported in QC;
+  - the TANK and AZI2/NAP1 reviews do not carry `GO:0035591` *signaling adaptor
+    activity* in their core functions, so the module's assertion for those two
+    TBK1 scaffolds reads as a coverage gap in QC. Raising the scaffolds from
+    `GO:0060090` to the child term traded one such warning for two, which is the
+    right way round: the module's own GO-CAM notes fault models for stopping at
+    the generic term;
   - no module deep-research report exists for it yet (needs a provider run).
-- [ ] Further module stubs, in the order the classification ranks them by how
-      many terms they would absorb: `adam17_ectodomain_shedding` (7 production
-      terms, 17 regulation), `latent_tgfb_activation` (4 / 12),
-      `il12_family_heterodimer_assembly` (5 / 12),
-      `cytotoxic_granule_exocytosis` (4 / 6),
-      `eicosanoid_biosynthesis_and_export` (6 / 2), then
-      `are_mediated_mrna_decay`, `mast_cell_degranulation` and
-      `il15_trans_presentation`. The decay genes ZFP36, ZC3H12A and RC3H1 have
+- [ ] Further module stubs, in the order `modules_named` ranks them by how many
+      production terms name each one: `adam17_ectodomain_shedding` (6),
+      `latent_tgfb_activation` (5), `cytotoxic_granule_exocytosis` (4),
+      `il12_family_heterodimer_assembly` (4),
+      `eicosanoid_biosynthesis_and_export` (3), `are_mediated_mrna_decay` (2),
+      then `mast_cell_degranulation` and `il15_trans_presentation` (1 each).
+      The wider group each sits in is larger; see the candidates list above. The decay genes ZFP36, ZC3H12A and RC3H1 have
       no gene reviews yet.
 - [ ] Settle the 11 `UNCERTAIN` verdicts and the 16 `LOW`-confidence ones; each
       carries in the classification file the specific thing that would settle it.
