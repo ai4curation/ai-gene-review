@@ -19,3 +19,9 @@ UniProt links Q4Q2S5 to PTHR24012. The *L. major* classification files instead p
 Three other IBDs in the August 2026 snapshot lie on the Friedlin path. PTN008943682 carries mRNA 3′-UTR AU-rich region binding and protein–RNA adaptor activity. PTN007435161 carries nucleus. The nine current QuickGO rows include none by IBA. The papers reviewed here establish eIF3 membership and support general RNA binding but do not establish these three specific assignments. The candidate request covers placement and terminal export together so that these terms receive separate scrutiny. [Pinned PAINT IBDs](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf)
 
 Manual research covered both Leishmania composition studies and the primary yeast RNA-binding assay after the Falcon and Perplexity providers were unavailable.
+
+## Cytoplasmic translational initiation
+
+The cytoplasmic process (GO:0002183) is inferred from the accepted membership of g in eIF3 (GO:0005852), which has cytoplasm in its GO ancestry. The mass-spectrometry assignments include both Friedlin loci (“f (LmjF25.1610), g and k (LmjF34.2700 and LmjF32.2180), as identified by LC-MS/MS”). In *L. major* promastigotes, the imaged eIF3e protein was “found to strictly localize to the cellular cytoplasm”. This observation corroborates the compartment inference for g. [PMID:26092695, Fig. 1](https://pubmed.ncbi.nlm.nih.gov/26092695/) · [PMID:25539953, Fig. 7A](https://pubmed.ncbi.nlm.nih.gov/25539953/)
+
+As a check on GO annotation practice, the human EIF3E (P60228), EIF3F (O00303) and EIF3G (O75821) records each have an `involved_in` IEA for GO:0002183. The respective UniRules are UR000106293, UR000106280 and UR000106306. [EIF3E](../../human/EIF3E/EIF3E-goa.tsv) · [EIF3F](../../human/EIF3F/EIF3F-goa.tsv) · [EIF3G](../../human/EIF3G/EIF3G-goa.tsv)
