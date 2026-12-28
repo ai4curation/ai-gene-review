@@ -22,7 +22,7 @@
 
 The Rhea, EC and UniProt location lines come from the Gene Ontology external2go files rhea2go, ec2go and uniprotkb_sl2go. The protein assays above supply independent evidence.
 
-The two GO:0005737 records use different qualifiers. The TAS asserts residence, which follows from the accepted cytosol location. The IBA asserts an activity site. SULT2B1b activity in cytosol supports that qualifier. The review is DRAFT because the validator groups both actions under the same GO identifier and reports the difference.
+The two GO:0005737 records are both TOO_GENERAL. The TAS residence claim follows from the accepted cytosol localization. The IBA activity-site claim follows from the cytosolic core-function location supported for SULT2B1b by PMID:21855633 below. The native site of SULT2B1a activity remains unresolved. The evidence requests on epidermal differentiation and urinary exosomes remain open.
 
 PMID:21855633 distinguishes activity in intact cells from the fractionation experiment. “Since SULT2B1b activity is detectible in both in the cytosol and in nuclei of intact cells, as well as with the recombinant phospho-mimetic SULT2B1b-S348D, it appears that phosphorylation is not an inactivation process.” UniProt also lists microsomes and cites PMID:16855051 and PMID:21855633. The latter reports “Cytosol, microsomes and nuclei were isolated from transfected BeWo cells using differential centrifugation with an OptiPrep gradient.” These fractions do not establish a native ER site of catalysis.
 
