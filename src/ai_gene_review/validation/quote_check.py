@@ -7,7 +7,7 @@ one of them stayed invisible to the others (issue #6021):
   ``file:`` / ``Reactome:`` quotes, and every ``reference_id`` / ``findings`` quote,
   passed unread;
 - family reviews ran only the external reference validator, which lists ``file``
-  and ``Reactome`` under ``skip_prefixes``;
+  and ``Reactome`` among the prefixes it skipped;
 - GO-CAM reviews were schema-validated and nothing else.
 
 This module locates quotes structurally, so one walker serves every document

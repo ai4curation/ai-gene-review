@@ -3726,7 +3726,7 @@ validate-families *files: ensure-panther-members
         --schema src/ai_gene_review/schema/family_review.yaml \
         --target-class FamilyReview --config conf/reference_validator_config.yaml -- "${files[@]}" || rc=1
     echo "Validating file:/Reactome: supporting_text quotes against their local sources..."
-    # The reference validator above skips file: and Reactome: (skip_prefixes), so
+    # The reference validator above does not read file: and Reactome:, so
     # without this step the families' ~6,000 file: quotes were never read (#6021).
     uv run python -m ai_gene_review.validation.quote_check "${files[@]}" || rc=1
     echo "Validating curated residue sites against UniProt sequences..."
