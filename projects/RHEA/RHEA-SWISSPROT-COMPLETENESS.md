@@ -182,9 +182,10 @@ reaction is a question for Rhea, not something we can settle here.
   every carrier has the function. The requests are "ammonium transmembrane transporter
   activity" on human/CHRNA7, "thiocyanate transmembrane transporter activity" on human/SLC1A4, and
   "cholesterol intramembrane carrier activity", under GO:0140303 rather than a transmembrane
-  transporter term, on human/PTCH1. Neither CHRNA7 nor SLC1A4 gains an annotation from its request:
-  NH4+ and SCN- permeation stay side permeabilities, and SLC1A4 keeps chloride channel activity for
-  the conductance. As an `exactMatch`, any of these would project a substrate-specific function onto
+  transporter term, on human/PTCH1. Neither CHRNA7 nor SLC1A4 gains an annotation from its request
+  now. CHRNA7's NH4+ permeation stays a side permeability. SLC1A4 keeps chloride channel activity for
+  the conductance, and its review defers a thiocyanate row from the same IDA until GO creates the
+  term, since a NEW row cannot carry an NTR id. As an `exactMatch`, any of these would project a substrate-specific function onto
   channels whose permeation is incidental, and, for cholesterol, onto transfer proteins and
   scramblases that do not move it across a membrane. The staged broader rows (GO:0022857,
   GO:0022857, GO:0005215) stay as they are until the reactions are split or scoped.

@@ -30,7 +30,10 @@ reports, by ``kind``:
 A staged ``skos:exactMatch sssom:NoTermFound`` row says no exact GO term exists.
 That stays true when the request backing it is only a ``closeMatch`` or
 ``relatedMatch`` (RHEA:26522, RHEA:42624), so the review predicate is not compared
-with the staged one.
+with the staged one. (Every staged ``NoTermFound`` row is ``exactMatch``, so the
+reverse case, a staged close or related row, does not arise.) A close or related
+request does not retire the staged row: the reaction stays a gap after GO creates
+that term, which is the correct reading.
 
 Run it with ``python -m ai_gene_review.validation.rhea_review_mappings`` (or
 ``just audit-rhea-review-mappings``). Exit status is 1 if any ERROR is found

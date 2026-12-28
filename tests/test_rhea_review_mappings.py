@@ -26,8 +26,9 @@ def _kinds(findings) -> list[str]:
 def test_broad_match_to_reaction_is_a_warning():
     """Usually an inverted narrowMatch, but legitimate for a Rhea reaction over a class.
 
-    THET8/nqo1's menaquinone request is narrower than RHEA:57888, which is written for
-    "a quinone"; a hard error would force that mapping to be mis-encoded.
+    A term for one member of a compound class is narrower than a Rhea reaction written for
+    the whole class (a menaquinone term against a reaction for "a quinone"); a hard error
+    would force such a mapping to be mis-encoded. No corpus mapping does this today.
     """
     findings = audit([_m("protein UMPylase activity", "skos:broadMatch", "RHEA:1")], [])
     assert _kinds(findings) == ["broad_match_to_reaction"]
