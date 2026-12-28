@@ -58,3 +58,8 @@ Focused gene validation passed. Preservation is reproducibly checked by `.cache/
 The TreeGrafter inference is plausible and is not contradicted, but soluble sulfatase architecture and absence of transmembrane segments do not identify which side of the membrane contains active enzyme. PMID:29458126 characterizes recombinant 1021/O69787 enzyme, not its native compartment. Native bet-locus physiology in PMID:9736747 concerns 102F34R and does not supply a compartment-resolving assay for 1021; the CECT4857 structural work in PMID:35503214 likewise does not establish native 1021 localization. Downstream glycine-betaine production cannot locate the preceding sulfatase reaction. Retain the machine-sourced row as UNDECIDED and omit the core location, consistently with Ruegeria; molecular-function and choline-formation claims remain supported.
 
 The cytoplasm row is retained as UNDECIDED, and no activity location is asserted in core_functions. Molecular-function verdicts, original annotation payloads, raw sources and genuine provider research remain unchanged. No publication cache was refreshed.
+
+## 2026-12-13 PTHR45953 family review
+
+The TreeGrafter sulfuric ester hydrolase row (PTN000819111) is TOO_GENERAL. The family review keeps that general activity at the LUCA root and does not assign choline-sulfatase activity from the PANTHER family. Choline-sulfatase activity stays on its own accepted row. Cys54 and Glu386 were checked on O69787 sequence version 2.
+
