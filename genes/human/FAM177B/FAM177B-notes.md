@@ -1,0 +1,9 @@
+# Human FAM177B
+
+The QuickGO export for reviewed human A6PVY3 was header-only on 2026-12-27. Figure S2E of the VPS13B paper directly tested the human paralog. [PMID:39331042, “FAM177A1 has a close paralog in the human genome, FAM177B (Fig. S2 D). Expression of FAM177B-flag in HeLa cells showed that this protein also localizes to the Golgi complex, suggesting that the two proteins have overlapping functions (Fig. S2 E).”] [PMID:39331042, “(E) HeLa cells expressing FAM177B-flag fixed and immunolabeled with anti-flag and anti-GM130 antibodies.”]
+
+HPA v25 reports sperm midpiece with Approved reliability, one antibody without outside corroboration. Its cell type differs from the HeLa assay. An independent sperm-specific observation is needed. [file:projects/HUMAN_PROTEIN_ATLAS/data/subcellular_location.tsv, “ENSG00000197520	FAM177B	Approved	Mid piece					Mid piece					Mid piece (GO:0097225)”]
+
+A search for FAM177B in titles and abstracts found genetic and transcriptional associations. A measured association with human traits does not establish a molecular function for the protein. [PMID:42152289, “Our analyses revealed significant bidirectional genetic associations between sarcopenia and chronic pain, identifying 9 shared genes (MAPKAPK3, MYBPC3, POLR2L, DDAH1, FAM177B, ABCC8, RMDN3, RFTN2, and SUOX).”] [PMID:42152289, “However, findings are based on computational analyses of summary-level data without experimental validation.”] [PMID:42167585, “In both models, von Willebrand factor abundance was the strongest predictor of VTE, followed by clinical factors (body mass index, ABO alleles, and age) and expression of 494 genes, including STS, FAM13A, GPRIN1, FLVCR2, FAM177B, and several long noncoding RNAs not previously linked to thrombosis.”]
+
+The direct Golgi result was found by searching full text for FAM177B and reading the FAM177A1 literature. The automated research provider was unavailable.
