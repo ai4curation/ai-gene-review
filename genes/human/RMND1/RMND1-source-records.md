@@ -8,6 +8,8 @@ Table S1B, row 896 (columns A–D): 10948 | Q9NWS8 | RMND1 | 1 (MitoCoP).
 
 Table S1A, row 1006: Q9NWS8 | RMND1 | Membrane-associated [%] 97.40247 | Carbonate: # valid ratios 2.
 
+Table S1A, row 1006 (Q9NWS8, RMND1): Integral [%] 94.08072 | Carbonate: # valid ratios 2 | Membrane-associated [%] 97.40247 | Sonication: # valid ratios 4.
+
 The values are from Morgenstern et al. (PMID:34800366). Table S1A lists protein groups, and Table S1B lists the high-confidence mitochondrial set. The membrane fraction does not distinguish inner and outer membranes. [Supplementary Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S1550413121005295-mmc2.xlsx)
 
 SHA256 of Table S1: 10690847c50567e11055d474fbe265fe5d699384f38437acd95734f0a87a9183
