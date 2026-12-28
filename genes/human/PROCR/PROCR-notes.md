@@ -54,5 +54,7 @@ molecular function it carries is the generic `GO:0038023` signaling receptor act
 in the same batch, binds SERPINA10 and localises it to the membrane where factor Xa is
 assembled, and does meet the adaptor branch's both-contacts condition, so it asserts `GO:0030674`. EPCR does not: no
 contact with the thrombin-thrombomodulin complex has been shown, so no existing term covers its activity at
-all. Two unrelated proteins, one batch, the same shape of function — but GO places them differently, and only
-EPCR's is a gap. Raised as a `suggested_questions` entry on both.
+all. Two unrelated proteins, one batch, the same shape of function — and both have an ontology gap, but of
+different kinds: PROZ lacks a more specific child of a term it already asserts, EPCR lacks any term for the
+concept. Each carries a `proposed_new_terms` entry and a `suggested_questions` entry. (Correction, 2026-12-28:
+this paragraph previously said only EPCR's was a gap, which overshot — PROZ requests a child term of its own.)

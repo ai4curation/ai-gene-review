@@ -21,8 +21,11 @@ protease rows are removed, carries GO:0030674 protein-macromolecule adaptor acti
 binding as its only other molecular function. Two genes,
 one obligate mechanism, and GO can state the cofactor half of it only at the adaptor-branch level, which
 the PROZ review in this batch now asserts as GO:0030674. (Correction, 2026-12-27: this previously read
-"no way to state it".) Raised as a `suggested_questions` entry on
-both.
+"no way to state it".) Each of the two genes now carries a `proposed_new_terms` entry as well as a
+`suggested_questions` entry, and the two requests differ in kind: protein Z asks for a child of a term it
+already asserts, EPCR for a concept GO has no term for at all. (Correction, 2026-12-28: this sentence
+previously said the matter was raised as a question on both, which stopped being true once both reviews
+gained term requests.)
 
 ## The NOT row: handled slowly on purpose
 
