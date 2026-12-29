@@ -32,6 +32,8 @@ The worm binding experiment identifies EOR-2 as an EOR-1 partner. It does not id
 
 [PMID:43179723] “All four patients presented with early motor delay followed by progressive lower-limb spasticity.”
 
+The reported STRING partners are predictions. None was used to assign human binding or a nuclear process. [PMID:42732216] “However, because these interactions were inferred computationally, they should be considered hypotheses that require experimental confirmation.”
+
 ## Search and comparison
 
 Searched CCDC82, its human aliases, the worm seed eor-2, and the human GO-CAM index (no Q8N4S0 activity). Human CCDC97 (Q96F63), another nuclear coiled-coil protein, and BANP (Q8N9N5) both have human HPA IDA rows at GO:0005654. These comparator records inform choice of term only.
