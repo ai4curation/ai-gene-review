@@ -2,7 +2,7 @@
 
 QuickGO returned a header and zero annotations for the reviewed human accession A5PLN7 on 2026-12-29. UniProt lists DUF3719 and four splice products. Europe PMC title/abstract searches covered FAM149A, MST119, MSTP119 and DKFZP564J102. Human functional evidence centers on the corneal study.
 
-Corneal expression and the homozygous variant in one family motivate the physiological question. [PMID:34303830, “The expression profiles of FAM149A in cell line, murine tissues or human corneal endothelia were determined by RT-qPCR.”] [PMID:34303830, “We identified a homozygous mutation (NM_015398.3: c.991A > G; p.R331G) in the FAM149A gene that related to the phenotype of CHED.”]
+The patient’s p.Arg331Gly is numbered on A5PLN7-2. RefSeq NM_015398.3 and its successor NM_015398.4 both encode NP_056213.1. UniProt maps NP_056213.1 to isoform 2, which lacks displayed residues 1–291 (VSP_031530). Thus isoform-2 Arg331 is displayed Arg622. The displayed sequence has Asp at 331. [PMID:34303830, “The expression profiles of FAM149A in cell line, murine tissues or human corneal endothelia were determined by RT-qPCR.”] [PMID:34303830, “We identified a homozygous mutation (NM_015398.3: c.991A > G; p.R331G) in the FAM149A gene that related to the phenotype of CHED.”]
 
 The oxidative-stress experiment supports a requirement for FAM149A in cultured cells. The available abstract does not identify the species of the knockdown cells. Hold GO:0034599 pending that check. [PMID:34303830, “Small interfering RNA was used to knock down the expression of FAM149A in vitro.”] [PMID:34303830, “Further functional investigations demonstrated that deficiency in FAM149A impaired Nrf2-antioxidant signaling, rendering cells more vulnerable to oxidative stress.”]
 
