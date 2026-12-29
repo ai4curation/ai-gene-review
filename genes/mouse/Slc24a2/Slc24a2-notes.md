@@ -111,8 +111,7 @@ Re-run `just fetch-gene mouse Slc24a2 --force` on a networked machine before mer
   the slice present fills them in; the slice's only two losses (plasma membrane at PTN002586309
   and at PTN000851844) are off the Slc24a2 path, so no verdict is expected to move. Status stays
   DRAFT.
-- `--terms` validation needs semanticsql, which is blocked. GO ids and labels were checked
-  against the QuickGO ontology API instead.
+- `--terms` validation could not run in the first session. It has since been run (2026-12-29) and passes.
 - Full text of PMID:16407245 could not be read, so the IDA-to-IMP call and the direction of
   the measured flux rest on the abstract.
 - No deep-research provider file exists; this notes file is not one.
@@ -122,3 +121,40 @@ Re-run `just fetch-gene mouse Slc24a2 --force` on a networked machine before mer
   PMID:9461611, PMID:10662833), and its GO_CENTRAL call is CONFIRMED because it follows from
   the term definition and not from the tree or the seed's full text. The two can be reconciled
   when both are merged; the slc24a5 review is not edited here.
+
+## 2026-12-29 revision
+
+Supersedes the calls above where they differ. The entries above are kept as the record of the first pass.
+
+### Plasticity and behaviour rows judged on the biology
+
+- The first pass gave the LTP IMP and IBA rows different actions and defended the difference from the GOA
+  relation column. The annotation-reviewer skill says that column plays no part in a review. The two rows
+  make one claim from one experiment, so they now get one action, MARK_AS_OVER_ANNOTATED.
+- Reason: the knockout shows that LTP depends on NCKX2, not that NCKX2 carries out a step of LTP
+  [PMID:26410028 "However, the molecular mechanisms underlying these changes have not been established."].
+- Learning and memory (GO:0007612, GO:0007613) move from KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED on the
+  same test. They are further from what the exchanger does than LTP is.
+- An alternative for LTP would be MODIFY to GO:1900273 positive regulation of long-term synaptic
+  potentiation, which would mirror the LTD row. It was not taken: the LTD row is modified because its sign
+  is wrong, and the LTP row has no such error.
+- LTD: IBA REMOVE and IMP MODIFY to GO:1900453 stand, on the sign of the phenotype alone. The
+  WRONG_QUALIFIER query to MGI is withdrawn; it said itself that nothing in the row was false.
+
+### Cone evidence that points the other way
+
+- The first knockout paper reports [PMID:16407245 "Surprisingly, there was no obvious loss of photoreceptor
+  function in cones"]. The first pass did not mention it. It is now quoted on the photoresponse recovery row.
+- PMID:27580676 explains it: the earlier study read the b-wave, which comes from bipolar cells. Recording
+  from the cones directly, in the same knockout line, showed slower recovery. The verdict does not change.
+
+### Source defects and tree
+
+- The two MGI IDA-to-IMP defects are now CHECK, not REPOINT, since the full text was not read.
+- The LTP and LTD defects against GO_CENTRAL now rest on the evidence and on the reach to NCKX1.
+- `just phylo mouse Slc24a2` was re-run with the PAINT slice present (PANTHER 19.0). No PAINT loss lies on
+  the Slc24a2 path, and no quoted summary changed.
+- The leaf list of the 19.0 tree shows that SF8 is not a purely prokaryotic subfamily: 15 bacterial, 10
+  archaeal and 11 eukaryotic leaves. PTN002586362 holds exactly the 24 SF41 (NCKX2) leaves.
+- The slc24a5 review (#8362) and a PTHR10846 family review (#7531) are now on main. The family review here
+  is main's, with this branch's findings added.
