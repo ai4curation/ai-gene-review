@@ -103,14 +103,7 @@ Re-run `just fetch-gene mouse Slc24a2 --force` on a networked machine before mer
 
 ### Not done here
 
-- Update 2026-12-22: `just phylo mouse Slc24a2` has since been run on a networked runner, and
-  the three overruled IBA rows (GO:0005262, GO:0060291, GO:0060292) now quote its summaries, so
-  their `missing_tree_evidence` warnings are gone. That extract was generated before
-  `interpro/panther/PTHR10846/PTHR10846-paint.tsv` existed, so it records `paint_slice: false`
-  and PAINT losses on the path are still unchecked. Re-running `just phylo mouse Slc24a2` with
-  the slice present fills them in; the slice's only two losses (plasma membrane at PTN002586309
-  and at PTN000851844) are off the Slc24a2 path, so no verdict is expected to move. Status stays
-  DRAFT.
+- Done 2026-12-29: the PAINT-loss check on the Slc24a2 path (see the 2026-12-29 entry). No loss lies on it.
 - `--terms` validation could not run in the first session. It has since been run (2026-12-29) and passes.
 - Full text of PMID:16407245 could not be read, so the IDA-to-IMP call and the direction of
   the measured flux rest on the abstract.
