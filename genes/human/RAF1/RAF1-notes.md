@@ -79,3 +79,7 @@ UniProt P04049, human. HGNC:9829. RAF-family (TKL) Ser/Thr kinase; paralogs BRAF
 - PMID:9765203 cache has no abstract; PubMed abstract describes constitutive MEK signaling-induced senescence and does
   not mention RAF1 -> UNDECIDED.
 - PMID:19593445 (known batch miscitation) does not appear in RAF1 GOA.
+
+## 2026-12-20 · ROCK2 and cell migration
+
+Raf-1 loss impaired mouse fibroblast migration and altered ROCK2 localization. Kinase-dead rescue supports a binding-dependent motility role [PMID:15753127 "reintroduction of either WT or kinase-dead Raf-1 in knockout fibroblasts rescues their defects in shape and migration"]. Matallanas et al. identify the motility function in their synthesis [PMID:21779496 "the regulation of cell motility and differentiation by controlling the activity of Rok-α"]. The attribution to PMID:16649144 remains open.

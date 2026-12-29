@@ -38,3 +38,24 @@ The same target path confirms the current type-IX and matrix-organization source
 [PMID:17880280, accepted postprint Results, indexed lines625–626](https://www.researchgate.net/publication/5963382): “both full length and NC4-NC2 chains were found mainly as monomeric and dimeric molecules”. The surrounding Results592–641 describe individual chains expressed with prolyl 4-hydroxylase in insect cells, distinguish alpha3 from the small full-length alpha1 homotrimer fraction, and distinguish the coexpressed heterotrimer from deletion constructs. The published self-association interpretation does not imply a native autonomous alpha3 complex.
 
 These anchors preserve the original indexed text with only whitespace normalization. They are external full-text excerpts, not additions to the unchanged abstract caches or fabricated cache-verifiable supporting_text. The abstract-only PMID8586434 remains an access-limited composition source; that separate limitation does not erase the verified external sections above.
+
+## Outstanding ask to Reactome: repoint R-HSA-2213210's location row — 2026-11-30
+
+The weekly compliance pass unified all seven `GO:0005576` extracellular region rows as
+`TOO_GENERAL`, because `GO:0031012` extracellular matrix is already annotated to COL9A3 on HDA
+evidence, is accepted in this review, and entails extracellular region. Six of those rows stop at
+secretion or at membership in a multi-collagen ligand set, so they could not honestly be `MODIFY`.
+
+One row loses something by the unification, and the ask is recorded here so it survives the action
+change. `Reactome:R-HSA-2213210` ("Collagen IX is cross-linked to the surface of collagen type II
+fibrils") *does* resolve the compartment on its own evidence — the cached event states that
+"Collagen IX cross-linked to the surface of collagen type II fibrils is thought to both regulate
+fibril diameter and stabilize interfibrillar connections", and the human cross-link paper
+[PMID:8660302 "in human cartilage, type IX collagen is covalently cross-linked to type II collagen
+and to other molecules of type IX collagen"] independently places alpha3(IX)-containing molecules
+in the fibrillar matrix. That is the condition the 2026-11-14 maintainer ruling sets for `MODIFY`.
+
+**Request to Reactome / GOA:** the `located_in GO:0005576` row derived from R-HSA-2213210 should be
+repointed to `GO:0031012` extracellular matrix. This is specific to that event; the secretion,
+NCAM1, PDGF and integrin-ligand events are correctly scoped at extracellular region and need no
+change.

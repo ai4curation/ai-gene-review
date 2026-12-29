@@ -11,38 +11,6 @@ BioReason's functional summary states:
 
 > A soluble scaffold that is essential for vegetative growth in fission yeast. It uses an acidic-like interaction module to assemble cytoplasmic complexes that coordinate vegetative proliferation, likely by organizing protein networks involved in mRNA handling, cytoskeletal dynamics, and energy metabolism to sustain biomass accumulation and cell division.
 
-This fundamentally mischaracterizes an uncharacterized protein. The current curated
-review establishes that tam10 is:
+The SMAP domain assignment provides a sequence-family candidate. It supplies no assay for scaffold activity or essentiality. The cited fission yeast study lists seven other genes for its deletion experiment. [PMID:21270388 "Next, three criteria were used to select seven genes ( tam2 , new1 , new5 , tam7 , new8 , tam11 , and new21 ) for functional assessment by one-step PCR-mediated destruction ( B ahler et al. 1998 ): evidence of transcription, the absence of close neighbors, and the prediction of a phenotype based on predictions arising from deletion of the S. cerevisiae homolog."] Vegetative essentiality of Tam10 remains untested in that study.
 
-- Poorly conserved and apparently restricted to the fission-yeast lineage
-- Assigned a SMAP domain (Pfam PF15477 / InterPro IPR028124), but with no experimentally
-  validated molecular function for that domain or for tam10
-- Identified through proteogenomic screening as having altered transcript levels during
-  **meiosis**, not as an essential vegetative-growth factor
-- Associated with no deletion phenotype under standard conditions
-- Of unknown molecular function, localization, and pathway membership
-
-BioReason claims tam10 is "essential for vegetative growth," which is directly contradicted by the curated review stating that "deletion mutants show no phenotype under standard conditions." The gene was identified precisely because of its meiotic expression (PMID:21270388), not vegetative importance.
-
-The claim about an "acidic-like interaction module" extrapolates an elaborate scaffolding
-narrative from the SMAP family assignment alone. The domain call itself is present in the
-current review; the error is treating it as evidence for cytoplasmic complex assembly,
-mRNA handling, cytoskeletal dynamics, or energy metabolism when none of those functions
-has been established.
-
-Notably, the curated review also identifies and recommends removing incorrect ISO/ISS annotations that linked tam10 to human KNOP1 based on only 16.7% sequence identity. The curated review determined tam10's function should be annotated as simply unknown (GO:0003674, GO:0008150, GO:0005575 root terms).
-
-BioReason's localization claim of cytoplasm is speculative -- the curated review states "The subcellular localization of tam10 is not yet determined."
-
-Comparison with interpro2go:
-
-There are no interpro2go (GO_REF:0000002) annotations for tam10 in the curated review. The existing ISO/ISS annotations (RNA binding GO:0003723, nucleolus GO:0005730) were based on the KNOP1 orthology transfer and were marked REMOVE in the curated review due to insufficient sequence similarity. BioReason avoids the KNOP1 error but constructs an equally unsupported narrative about vegetative growth scaffolding from a single small domain. For an uncharacterized protein, an honest "unknown function" assessment would be more appropriate than BioReason's speculative account.
-
-## Notes on thinking trace
-
-The trace identifies only one domain (Small acidic protein-like, IPR028124) and then
-extrapolates extensively about scaffolding, mRNA handling, and cytoskeletal dynamics. The
-exported `UniProt Summary` line saying "Required for vegetative growth" is
-model-generated UniProt-style text, not evidence imported from UniProt. It is contradicted
-by the deletion phenotype data showing no growth defect and must not be treated as source
-provenance.
+The transcript experiment measured the intron-retained isoform of tam10. [PMID:35618415 "We extracted total RNA from S. pombe cells growing at log-phase and subsequently performed poly(A)+ selection."] [PMID:35618415 "The second example corresponds to a nucleolar RNA-binding protein also implicated in mRNA processing (tam10, SPBC14C8.19), with ∼18% of the reads mapping to the IR isoform. In both cases poly(A) length showed a significant tendency to be longer in the IR isoform."] It does not assign the protein to cytoplasmic complexes or demonstrate a role in mRNA handling. The updated PomBase export carries ND in all three aspects. The model's UniProt-style summary is a prediction.

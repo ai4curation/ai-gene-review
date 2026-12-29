@@ -1,0 +1,18 @@
+# Curation Notes for *Dictyostelium discoideum* `DDB_G0281325` (`UniProtKB:Q54U95`)
+
+## 1. Gene Identity, Literature Search & Phylogenetic Context (`PANTHER:PTHR13351`)
+- **Protein**: `UniProtKB:Q54U95` (`Q54U95_DICDI`, 537 aa, `sequence_version: 1`, `dictyBase:DDB_G0281325`, `PE = 4: Predicted`).
+- **Literature Search Result**:
+  - Targeted searches of PubMed, Europe PMC, and dictyBase references for `"DDB_G0281325"`, `"Q54U95"`, and `"EAL66959"` returned **zero gene-specific experimental publications**; the sole reference on `Q54U95` is the *Dictyostelium discoideum* genome sequencing paper (`PMID:15875012`). Notably, although *Dictyostelium* V-ATPase physiology in the contractile vacuole and phagolysosomal pathway is extensively studied, `DDB_G0281325` itself has never been biochemically copurified, localized, or knocked out in published studies.
+- **Basal Amoebozoan Placement & Sequence Architecture** (`DDB_G0281325-phylo.yaml`, `interpro/panther/PTHR13351/PTHR13351-bioinformatics/RESULTS.md`):
+  - Basal amoebozoan member of `PANTHER:PTHR13351:SF1` (`PTN001410957`, sister to *Dictyostelium purpureum* at `PTN001779792` under Unikonts `PTN001410940`, only 3 steps below the Eukaryota family root `PTN001000649`), sharing `17.4%` sequence identity over 344 aligned columns (`98.6%` seed coverage) with human `O75787`.
+  - Expanded 537-aa polypeptide due to a large N-terminal luminal extension (`18..492`, matching `Pfam:PF25294` `RENR_N` across `282..383`).
+  - **Conserved ancestral V0 transmembrane & d1-interface features**: N-terminal signal peptide (`3-VVLFVLMAIIAV-14`, `KD12 = 3.48`; SignalP `1..17`), C-terminal transmembrane helix (`497-IFLFFPIVFALFIGGGILYIM-517`, `KD21 = 2.46`; Phobius `493..516`), and the eukaryote-wide cytoplasmic V0-d1 interface motif `526-DTLLYRSS-533` conserving **`Asp526`** (= human `Asp336`), **`Tyr530`** (= human `Tyr340`), and **`Arg531`** (= human `Arg341`).
+  - **Absent metazoan/vertebrate features**: Lacks the furin/S1P cleavage motif (`Asp426`/`Cys429` at human `Arg275`/`Arg278`) and lacks the eumetazoan C-terminal COPI `-KKxx`/`-KxRxx` ER-retrieval motif (terminating in `532-SSQRQY-537`), while substituting human `Leu98` with `Pro127`.
+
+## 2. Annotation Review Decisions (`DDB_G0281325-goa.tsv`, 3 GOA rows)
+- **`ACCEPT`**: `GO:0016020` (`membrane`, `IEA` `InterPro:IPR012493`) — supported by the strongly hydrophobic N-terminal signal peptide (`1..17`) and C-terminal single-pass transmembrane alpha-helix (`493..516`, `KD21 = 2.46`), and already as specific as warranted in the absence of direct subcellular imaging in *D. discoideum*.
+- **`REMOVE` (+ `source_defects` + `residue_claims`)**:
+  - `GO:0009897` (`external side of plasma membrane`, `IBA` `is_active_in` from Eukaryota root `PTN001000649` seeded solely by human `O75787` 18 steps below the root): textbook over-deep PAINT propagation of a mammalian renin-receptor cell-surface localization onto a social amoeba lacking renin, angiotensinogen, and the furin ectodomain-shedding motif (`Asp426`/`Cys429`).
+  - `GO:0038023` (`signaling receptor activity`, `IEA` `InterPro:IPR012493`): false electronic projection from the vertebrate-named *Renin receptor* InterPro entry (`IPR012493`); *Dictyostelium* lacks renin and any evidence of cell-surface receptor signaling by `DDB_G0281325`.
+- **Knowledge Gaps**: `MF_DARK` and `BP_DARK` (`gap_kind: [BIOLOGY]`, `status: OPEN`), reflecting that `DDB_G0281325` is an uncharacterized predicted protein (`PE = 4`) whose strongly conserved V0-d1 cytoplasmic motif (`526-DTLLYR-531`) suggests an untested ancestral role in V-ATPase V0 assembly or contractile-vacuole/phagolysosomal V-ATPase function in Amoebozoa.

@@ -1,4 +1,4 @@
-# Shared by the independent validation and test jobs.
+# Read by the single Build and test job (validation and test-suite steps).
 src:
   - 'src/**'
   - 'tests/**'
@@ -16,9 +16,11 @@ src:
   # runs the receipt checks over every rules/**/*-review.yaml, and a PR
   # that edits only a rule review must run it.
   - 'rules/**'
-  # benchmarks/ for the same reason: tests/test_benchmark.py validates every
+  # benchmarks/ for the same reason: tests/test_benchmark_committed.py validates every
   # committed benchmark, check report and agent evaluation.
   - 'benchmarks/**'
+  # The aigr-benchmark workspace package (code, schema and its own tests).
+  - 'packages/**'
 # The agentic-automation surface: workflow definitions, the central
 # agent config, the composite actions, and the deterministic guard
 # scripts. Cheap to check, and not otherwise covered when a PR only
@@ -30,6 +32,9 @@ agents:
   - '.github/scripts/**'
   - '.github/agent-config.yaml'
   - '.github/cron-profiles.yaml'
+  # tests/test_guard_workflows.py checks the comment guard's skip list
+  # against it, so a controllers-only PR must run that test.
+  - '.github/ai-controllers.json'
   - 'scripts/auto_merge_ready_prs.py'
   - 'scripts/retry_failed_reviews.py'
   - 'scripts/apply_cron_profile.py'
@@ -93,12 +98,31 @@ infra:
   - 'src/ai_gene_review/validation/**'
   - 'src/ai_gene_review/cli.py'
   - 'src/ai_gene_review/tools/validate_pmid_references.py'
-  - 'conf/**'
+  # Every conf file except the quote baselines (ci_scope.QUOTE_BASELINES), whose
+  # entries each concern one file. Fixing a quote also removes its entry, so
+  # 'conf/**' here ran validate-all (80-100 min) for one-gene PRs. A test fails
+  # if a conf file is neither listed here nor a quote baseline.
+  # The clade-node baseline decides which CLADE_NODE failures block in every family
+  # review, so a change to it re-validates all families. It only shrinks, and
+  # only when a clade node is fixed, so this is rare.
+  - 'conf/clade_node_baseline.yaml'
+  - 'conf/litscan/**'
+  - 'conf/oak_config.yaml'
+  - 'conf/puppeteer-config.json'
+  - 'conf/qc_config.yaml'
+  - 'conf/reference_validator_config.yaml'
+  - 'conf/render.yaml'
+  - 'conf/specificity_fingerprints.yaml'
+  # signed_excerpts/ is deliberately not here: a bundle can only affect quotes
+  # that cite its own paper, and the ungated "Validate incoming local-source
+  # quotes" step rechecks those. Listed here, it ran validate-all (60-115 min)
+  # for every review that added one.
   - 'scripts/run_term_validator.sh'
   - 'scripts/run_reference_validator.sh'
   # Decides, for every gene/family/prediction/example, whether terms are checked
   # at all on an ontology-service outage, so it changes validation behaviour for
   # all genes.
   - 'scripts/term_validate.sh'
+  - 'scripts/in_shards.sh'
   - 'justfile'
   - 'project.justfile'

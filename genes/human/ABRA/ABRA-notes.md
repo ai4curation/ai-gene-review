@@ -139,3 +139,12 @@ sharing a phenotype; nothing from that paper is used to support an ABRA annotati
 - **A biological-process annotation for arteriogenesis or exercise response.** Real
   phenomena, but they are about ABRA's *expression* being regulated, and in the
   arteriogenesis case the loss-of-function is mouse. Left in the description and questions.
+
+## 2026-12-05 small-GTPase BP rework
+
+The three `GO:0035025` rows were withdrawn rather than mapped to another
+family-level Rho branch term. All three trace to the 2002 mouse STARS experiment
+and show that ABRA requires RhoA and actin polymerization to drive MRTF/SRF
+transcription, not that ABRA itself loads GTP onto a Rho-family switch. The
+record keeps the concrete actin-cytoskeleton and MRTF-import outputs and leaves
+the direct Rho-activation question open.

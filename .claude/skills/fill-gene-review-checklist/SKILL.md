@@ -13,13 +13,13 @@ you cannot back up. This is a warn-only pilot: no CI job runs it yet, but
 ## Setup
 
 ```bash
-uv tool install git+ssh://git@github.com/ai4curation/linkml-checklist-validator   # provides `lcv`
+uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'   # PyPI release; provides `lcv`
 ```
 
 ## Steps
 
 1. Finish the review first: `just validate <org> <GENE>` passes and the
-   history record exists (`just new-history ... --agent-tool <tool> --model <model-id>`).
+   history record exists (`just new-history ... --agent-tool <tool> --model <model-id> --reasoning-effort <effort>`).
    Checklist keys follow the review's annotations, including WITH/FROM, so if you
    edit or refetch the review afterwards, regenerate or re-check.
 2. Write the skeleton under `rubrics/checklists/`, named by the history record's session id
@@ -78,7 +78,10 @@ uv tool install git+ssh://git@github.com/ai4curation/linkml-checklist-validator 
   is only the cited paper's (or Reactome event's) title; `action_matches_reason`
   fails if, say, an ACCEPT's reason argues the term is too general. A row whose
   quotes all come from a source other than its own `original_reference_id` fails
-  `decision_has_evidence` unless the reason explains why.
+  `decision_has_evidence` unless the reason explains why. The InterPro2GO or
+  PANTHER/PAINT mapping line behind an automated row is optional: do not fail a row
+  for quoting it or for leaving it out. A REMOVE or MARK_AS_OVER_ANNOTATED on an IBA
+  row still quotes `GENE-phylo.yaml`.
 - `new_annotation_reviews`: one entry per `NEW` row, for the CLAUDE.md bar (the
   gene does the work, comparators checked with a query shown able to return a
   positive, parents and GO-CAMs read, no redundancy). `{}` when there are none.

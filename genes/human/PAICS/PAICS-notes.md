@@ -57,5 +57,11 @@ steps of the pathway:
 - BP GO:0006189 'de novo' IMP biosynthetic process (directly_involved_in);
   GO:0006164 purine nucleotide biosynthetic process (broader)
 - CC GO:0005829 cytosol
-</content>
-</invoke>
+
+## PANTHER 19.0 IBA propagation audit (2026-12-23)
+
+- Generated `PAICS-phylo.yaml` (`PTHR43599`, `PAICS` leaf `PTN002535878` in `PTHR43599:SF11`, 20 steps below Eubacteria speciation node `PTN009171110` across 1 horizontal-transfer node `PTN009171112` and 1 vertebrate duplication `PTN008683171`; restored `supporting_entities` from `PAICS-goa.tsv` across all 3 `IBA` rows).
+- `GO:0004639` (`phosphoribosylaminoimidazolesuccinocarboxamide synthase activity`, `ACCEPT`, `NO_FAILURE_CORE`): 3/3 seeds resolved across 2 of 7 branches of `PTN009171110` (`target_in_seed_clade: true`), including self-seed `UniProtKB:P22234` (`PAICS`), *Drosophila* `Paics` (`FB:FBgn0020513`, 60% identity over 345 columns), and *E. coli* `purC` (`UniProtKB:P0A7D7`, 33% identity over 221 PF01259 columns). `PTHR43599-review.yaml` marks `PTN009171110` `NEEDS_PRUNING` only for off-target `SF1` RimK-like and `SF8` Myb/SANT-only clades lacking `PF01259`.
+- `GO:0005829` (`cytosol`, `ACCEPT`, `NO_FAILURE_CORE`): single bacterial seed `UniProtKB:P0A7D7` (*E. coli* `purC`, `PTN000906450`, `target_in_seed_clade: false`, 33% identity over 221 columns); cytosolic localization holds across soluble PF01259-containing PurC and animal PAICS enzymes (`PTHR43599-review.yaml`) and is corroborated by cytosolic purinosome localization (`PMID:31600779`) and Reactome TAS rows.
+- `GO:0006189` (`'de novo' IMP biosynthetic process`, `ACCEPT`, `NO_FAILURE_CORE`): 2/2 bilaterian seeds (`FB:FBgn0020513`, self-seed `UniProtKB:P22234`) resolved inside `PTN000176642` (`target_in_seed_clade: true`).
+- Also updated eukaryotic `GO:0005737` `cytoplasm` (`IDA`, `PMID:25468996`) from `ACCEPT` to `TOO_GENERAL` under `projects/CYTOPLASM.md` (entailed by accepted `GO:0005829` `cytosol`), and preserved all `core_functions` descriptions quoted by `PTHR43599-review.yaml`.

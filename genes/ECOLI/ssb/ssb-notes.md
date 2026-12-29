@@ -13,3 +13,8 @@ All seeded annotations were assessed, including repair, regulation, localization
 `just paint-losses ECOLI ssb` reported no applicable IRD or IKR. IBA judgments concern inherited functions and target biology, not donor counts. The default Falcon research command was attempted and failed with HTTP403 authentication/access failure. No provider report was authored or fabricated; these are manual notes.
 
 Original rows: 45; current rows: 45; inherited NEW: 0; added NEW: 0. Actions: {'ACCEPT': 17, 'REMOVE': 23, 'KEEP_AS_NON_CORE': 5}.
+
+
+## 2026-12-13 IBA propagation audit (Batch M)
+- Generated `ssb-phylo.yaml` (PANTHER 19.0, `PTHR10302`, LUCA root `PTN000033807`, 347 leaves).
+- Added `propagation_review` across all four `IBA` rows (`GO:0003697`, `GO:0006260`, `GO:0008047`, `GO:0009295` — all `NO_FAILURE_CORE`), documenting self-seeded `GO:0008047` (`enzyme activator activity`, [PMID:18591666]), metazoan mitochondrial SSB-seeded `GO:0006260` (`DNA replication`, human `SSBP1` `Q04837` at 34.0% identity and fly `mtSSB` `FBgn0010438` at 29.4% identity), and bacterial/mitochondrial `GO:0009295` (`nucleoid`).

@@ -31,6 +31,11 @@ sister reviews of Capsaspora coYki (`genes/CAPO3/coYki/`) and S. rosetta yorkie
 - Junction and polarity sequestration: [PMID:21145499 "TAZ/YAP dictate the localization of active SMAD complexes"];
   [PMID:31835537 "Dsg3 formed a complex with phospho-YAP and sequestered it to the plasma membrane"].
 
+## Subcellular location
+
+- HPA subcellular profile: Mainly localized to the nucleoplasm. In addition localized
+  to the nucleoli and cytosol.
+
 ## Animal tissue-level roles (downstream, animal-specific)
 
 - Epidermal stem cell proliferation via TEAD
@@ -38,10 +43,10 @@ sister reviews of Capsaspora coYki (`genes/CAPO3/coYki/`) and S. rosetta yorkie
 - gp130/IL-6 family to Src/Yes to YAP in intestinal regeneration
   [PMID:25731159 "Through YAP and Notch, intestinal gp130 signalling stimulates epithelial cell proliferation"].
 - Organ size [PMID:21808241 "Extensive research led to the identification of the Hippo tumour-suppressor pathway as a key regulator of organ size in Drosophila and mammals"].
-- MSC fate (YAP1/TAZ together) [PMID:29496737 "kindlin-2 regulates MSC differentiation through controlling YAP1/TAZ at both the transcript and protein levels"].
+- MSC fate. Loss of YAP1 alone induced adipogenesis. Separate YAP1 and TAZ rescue arms restored osteogenic differentiation to kindlin-2-depleted human MSCs [PMID:29496737].
 - Ciliogenesis (YAP/TAZ together) [PMID:25849865 "knockdown of YAP/TAZ is sufficient to induce ciliogenesis"].
 
-**Paralog caution:** many studies (PMID:25849865, PMID:29496737, PMID:25796446,
+**Paralog caution:** many studies (PMID:25849865, PMID:25796446,
 PMID:21145499, PMID:35429439) manipulate YAP and TAZ (WWTR1) together. I accepted
 those rows as YAP1 annotations in deference to the curators, but flagged the issue as
 a suggested question.
@@ -80,12 +85,39 @@ GO:0030859, which I kept as non-core rather than removing.
 
 ## Decision summary
 
-- 164 `protein binding` IPI rows. Rows whose partners are DNA-binding TFs (TEADs, p73/p63,
-  RUNX1, SMAD1, NFE2) are MODIFY to GO:0140297. Rows whose partners are 14-3-3 are MODIFY to
-  GO:0071889. All others (mixed or regulatory partners, high-throughput screens) are REMOVE as
+- 169 `protein binding` IPI rows. Rows whose partners are DNA-binding TFs (TEADs, p73/p63,
+  RUNX1, SMAD1, TBX5, NFE2) are MODIFY to GO:0140297. Rows whose partners are 14-3-3 are MODIFY to
+  GO:0071889. The WBP1 studies map a proline-rich ligand and support GO:0070064. Mixed or regulatory associations and high-throughput
+  hits that do not resolve a specific binding activity are REMOVE as
   uninformative; the interactions themselves are not disputed.
 - REMOVE GO:0000976 and GO:0000978 (sequence-specific DNA binding): YAP1 lacks a DBD.
 - MARK_AS_OVER_ANNOTATED: chromatin binding (indirect), heart process, protein-containing
   complex assembly (x2), negative regulation of gene expression.
-- UNDECIDED (abstract only): GO:0000122 (PMID:25849865) and GO:0035331 (PMID:35429439).
-- No NEW annotations proposed.
+- UNDECIDED GO:0000122 and GO:0035331: the cached records for the ciliogenesis and
+  WWC/SuperHippo papers are abstract-only and do not expose the experimental bases for
+  the existing UniProt rows.
+- GO:0071260 is proposed for force-dependent YAP nuclear entry and downstream coactivation.
+
+## 2026-12-18 Force-dependent nuclear entry and MSC fate
+
+Elosegui-Artola et al. measured YAP movement on applying force over the nucleus. The experiments
+include mouse embryonic fibroblasts and human MCF10A mammary epithelial cells. In the latter,
+atomic force microscopy increased the nuclear-to-cytoplasmic YAP ratio in a patterned monolayer
+(Fig. 2L–M). This identifies YAP as cargo whose access to the nucleus responds to force. The
+authors attribute the change in import to reduced transport resistance at nuclear pores. The
+assay supports cellular response to mechanical stimulus (GO:0071260). The core nuclear function
+is transcription coactivation [PMID:29107331]. [Accepted manuscript, Figure 2](https://doi.org/10.1016/j.cell.2017.10.008)
+
+Dupont et al. tested both combined loss of YAP/TAZ and expression of activated YAP alone.
+5SA-YAP could drive osteogenic differentiation on a soft matrix (Fig. 4g). That tests YAP
+sufficiency. Combined depletion cannot assign the loss phenotype to either paralog individually
+[PMID:21654799]. Guo et al. then tested YAP1-specific knockdown, which induced spontaneous fat
+cell differentiation. Re-expression of either paralog in separate cultures restored the osteogenic
+response after kindlin-2 depletion (Fig. 4). Alizarin Red S and osteogenic marker expression were
+the differentiation readouts. These data support the directions of both MSC annotations. How far
+endogenous TAZ compensates for YAP1 loss during osteogenesis remains open [PMID:29496737].
+
+WWTR1 shares the transcriptional output and the MSC rescue phenotype. Its IGI annotations carry
+the kindlin-2 partner, whereas the YAP1 study also tested YAP1-specific loss. TEAD-dependent
+transcription is represented in the Hippo module. The AFM result concerns YAP localization and
+does not establish that force activates LATS1/2 or that YAP detects the initial stimulus.

@@ -11,8 +11,19 @@ claim-validation scale):
 - **OK** — well supported and best-practice-compliant (correct MF specificity,
   correct `has input`/causal usage, adequate evidence).
 - **UNCERTAIN** — defensible but imprecise or under-supported; needs a caveat.
-- **WRONG** — contradicts the evidence or breaks a hard rule (binding-as-function,
-  reversed causality, etc.).
+- **WRONG** — contradicts the evidence or breaks a hard rule (reversed
+  causality, a function on the wrong gene product, etc.).
+
+**A binding-only activity is `UNCERTAIN`, not `WRONG`** (maintainer ruling,
+2026-12-08). When the MF is a binding term that states no functional consequence (bare
+`protein binding`, or a specific binding term such as `calcium ion binding` or
+`protein kinase binding` used as the activity's only function) and the binding
+itself is supported, the claim is under-specified rather than false: set
+`verdict: UNCERTAIN`, add QC flag `BINDING_AS_FUNCTION`, and name the better MF
+in the notes (see `molecular-function.md`). Use `WRONG` only when the binding is
+itself contradicted, or the activity breaks another hard rule. Reviews merged
+before the ruling are not retroactively defective; it applies to new and
+revisited reviews.
 
 No "probably fine" — every activity gets an explicit verdict, ideally with a
 verbatim quote-back in `supporting_text`.

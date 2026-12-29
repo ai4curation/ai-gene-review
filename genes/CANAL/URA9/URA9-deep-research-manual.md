@@ -1,0 +1,7 @@
+# Biochemical assignment of Candida Ura9
+
+Zameitat et al. identified the protein encoded by the C. albicans sequence AY230865 as a family 2 dihydroorotate dehydrogenase. They purified recombinant enzyme and measured oxidation of dihydroorotate with quinones. This supplies direct species-specific support for GO:0106430. The distinction between the immediate acceptor and the terminal respiratory acceptor matters: quinone receives electrons in the DHODH reaction. Oxygen is downstream in respiration. The enzyme is a potential antifungal target on biochemical grounds; biochemical inhibition alone does not establish therapeutic efficacy. [Primary study](https://pubmed.ncbi.nlm.nih.gov/16774642/)
+
+The reaction produces orotate in the fourth step of de novo pyrimidine synthesis. Production of orotate accounts for the nucleobase annotations; phosphoribosylation and decarboxylation subsequently give UMP. The UniProt pathway mapping and curated catalytic comment describe different levels of this same biology. [Q874I4](https://www.uniprot.org/uniprotkb/Q874I4/entry)
+
+The mitochondrial localization of fission yeast Ura3 was experimentally distinguished from the cytosolic enzyme of S. cerevisiae. The homolog in C. albicans belongs to the mitochondrial class 2 branch and has a predicted N-terminal membrane anchor. The Candida catalytic assay did not directly measure where the native protein resides. [Nagy et al.](https://pubmed.ncbi.nlm.nih.gov/1409592/) · [Gojković et al.](https://pubmed.ncbi.nlm.nih.gov/15014982/)

@@ -114,5 +114,46 @@ GO mapping: GO:0016324 (apical plasma membrane) and the parent GO:0005886 (plasm
    with EGFR, blocking ligand binding and autophosphorylation.
    Directly involved in: negative regulation of EGFR signaling pathway (GO:0042059).
    Location: apical plasma membrane (GO:0016324).
-</content>
-</invoke>
+
+## Second look, December 2026 (re-review with no prior history record)
+
+Re-reviewed every row, refetched UniProt (Q9VK54, entry version 203) and GOA, and generated
+`kek1-phylo.yaml`. GOA has gained one row since the cached file: a second IGI on GO:0042059 from
+PMID:10102272, taken with Egfr (FBgn0003731) rather than with gurken; it is reviewed and accepted,
+leaving no PENDING rows. UniProt has gained an Ig-domain PROSITE caution and an AlphaFold
+cross-reference; neither bears on any annotation.
+
+What changed, and why:
+
+- **NEW GO:0016201 synaptic target inhibition** from a 2026 Nature paper that gives kek1 its first
+  EGFR-independent function: Kek1 is the receiving side of a repulsive pair with the LRR protein
+  Fili in the pupal antennal lobe [PMID:41261130 "We found that homozygous deletion of kek1 or
+  kek1 knockdown in VA1v-ORNs caused VA1v-ORN axons to mistarget to the VA1d glomerulus"], acting
+  cell-autonomously, with the overexpression phenotype abolished in Fili mutants
+  [PMID:41261130 "with Fili sending and Kek1 receiving the trans-cellular repulsive signal"]. No MF
+  is proposed: the authors could not detect direct Fili-Kek1 binding, which is recorded as the
+  review's knowledge gap.
+- **Two UNDECIDED rows become ACCEPT** (GO:0042059 IMP PMID:11141565 and GO:0030547 IDA
+  PMID:11782411). Both were marked UNDECIDED because the cached abstract does not name kek1, which
+  judges the cache rather than the claim; PMC serves neither full text to this environment. Per
+  CLAUDE.md the curator read the full text, the claims are established by nine and three other rows
+  respectively, and the two UNDECIDEDs were the sole cause of the review's action-consistency
+  warnings. The unverifiable provenance is now recorded in each paper's `reference_review` instead.
+- The four IBA rows are confirmed by the tree: PTN008615186 is seeded by kek1 itself, four steps
+  above its leaf, so the gene's own experimental annotation is the descendant evidence. The
+  placement is nevertheless one duplication too deep for the *recipients* - it hands the EGFR
+  terms to Kekkon-4 - and that is argued at family level in
+  `interpro/panther/PTHR24366/PTHR24366-review.yaml`, not by weakening kek1's own rows.
+
+Considered and not done:
+
+- No annotation from PMID:15286997 (bract formation): kek1 overexpression suppresses bracts and
+  interferes with sensory development, which is a gain-of-function readout of EGFR inhibition
+  already covered by GO:0042059.
+- No annotation from PMID:9491984 (neurotactin double mutants show phenotypic synergy with kek1):
+  the paper is about neurotactin, the kek1 contribution is a double-mutant interaction only, and
+  the cached record is abstract-only.
+- Plasma membrane (GO:0005886) is kept rather than called too general beside apical plasma
+  membrane: it is an informative compartment for a transmembrane protein, the two ISM rows cannot
+  resolve apical localisation on their own evidence, and the project's TOO_GENERAL bar is terms
+  that are imprecise on their own, such as `membrane`.

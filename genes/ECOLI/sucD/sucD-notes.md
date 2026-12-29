@@ -46,3 +46,12 @@ A retrospective audit of the succinyl-CoA synthetase reviews found the points be
 
 - GO:0046777 protein autophosphorylation: action unchanged (MARK_AS_OVER_ANNOTATED). The 2026-11-12 entry above and the review reason listed "P. aeruginosa SucC" among proteins that carry an autophosphorylation row for a phosphoenzyme intermediate. The row exists, but it is not a comparable case: it is on the beta subunit, and the phosphorylated protein in the cited paper is the alpha subunit [PMID:10671455 "During enzymatic catalysis, Scs undergoes an intermediate Scs-α subunit phosphorylation."]. The P. aeruginosa sucC review removes it on those grounds, and P. aeruginosa SucD (Q51567) has no such row (QuickGO, 2026-11-18). The review reason now says so. The comparable cases that carry the term are E. coli ppk and glmM.
 - No other change. Differences from the Pseudomonas reviews that remain are species or GOA differences: GO:0004776 non-core here (measured preference for ATP), GO:0042709 TOO_GENERAL beside the IDA-supported GO:0009361, and rows that exist only in one species.
+
+
+## 2026-12-14 PANTHER 19.0 IBA phylogenetic audit
+
+- Generated `sucD-phylo.yaml` (`PTHR11117:SF2`, leaf `PTN000874182`, 289 aa).
+- Audited all 4 GOA `IBA` rows at LUCA speciation node `PTN000122012` (7 steps across 1 duplication `PTN008512624` separating canonical `SucD` from diverged `SF24` `AllF`/`YahF` and 1 horizontal-transfer node, path length 0.979) and aligned `propagation_review` with `interpro/panther/PTHR11117/PTHR11117-review.yaml`:
+  - `GO:0004775` (`succinate-CoA ligase (ADP-forming) activity`, `ACCEPT`, `NO_FAILURE_CORE`) and `GO:0004776` (`succinate-CoA ligase (GDP-forming) activity`, `KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`): both self-seeded by *E. coli* `SucD` (`UniProtKB:P0AGE9`, `SUPPORTS_TRANSFER`, `PMID:10353839`) alongside Gammaproteobacteria ortholog *P. aeruginosa* `SucD` (`UniProtKB:Q51567`, 87.7% identity over 285 aligned columns) and eukaryotic alpha subunits.
+  - `GO:0006099` (`tricarboxylic acid cycle`, `ACCEPT`, `NO_FAILURE_CORE`): seeded by 6 eukaryotic alpha subunits in `PTN000122014` (nearest tomato `SCOA` `UniProtKB:Q8GTQ9`, 67.1% identity over 286 columns).
+  - `GO:0009361` (`succinate-CoA ligase complex (ADP-forming)`, `ACCEPT`, `NO_FAILURE_CORE`): sole seed `UniProtKB:P0AGE9` (`SUPPORTS_TRANSFER`, `PMID:8144675`).
