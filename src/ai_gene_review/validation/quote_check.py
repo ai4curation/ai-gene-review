@@ -23,15 +23,11 @@ kind, and sorts each quote into one of these outcomes:
   Quotes of only ``DR   InterPro``/``DR   PANTHER`` lines are not flagged here:
   these documents mostly cite them for family membership, which they support;
   gene reviews warn on them where they back a function claim;
-- **no source** (``no_source``): the quote cites something nothing in the repository
-  can read (``GO:``, ``HPA:``, a bare accession) -- an error. Quote a cached source, or
-  leave ``supporting_text`` out and keep the citation;
-- **unchecked**: the quote cites a web page (``url:``, ``https:``), which this check does
-  not read yet, or has no reference id. Reported and counted, so that output never
-  implies these were verified. The reference validator does check the ``url:`` quotes
-  of gene reviews against the pages cached under ``publications/``.
+- **no source** (``no_source``): the quote names no source, or one nothing in the
+  repository can read (``GO:``, ``HPA:``, a bare accession) -- an error. Quote a cached
+  source, or leave ``supporting_text`` out and keep the citation.
 
-Literature quotes (``PMID:``, ``DOI:``) use the shared ``SupportingTextValidator``
+Literature quotes (``PMID:``, ``DOI:``) and web pages (``url:``, ``https:``) use the shared ``SupportingTextValidator``
 against ``publications/``; ``file:`` and ``Reactome:`` quotes use
 ``local_source_text``. Both apply the same normaliser, so a quote passes here
 exactly when it would pass in a gene review.
@@ -64,6 +60,7 @@ from ai_gene_review.validation.uniprot_quote_source import (
     cross_reference_check,
     is_uniprot_source,
 )
+from ai_gene_review.validation.reference_scope import reads
 from ai_gene_review.validation.supporting_text import (
     LITERATURE_PREFIXES,
     build_supporting_text_validator,
@@ -96,9 +93,6 @@ EXCLUDED_PARTS = ("recapitulation-experiment",)
 #: Keys that name the source of the ``supporting_text`` beside them, in priority order.
 REFERENCE_KEYS = ("reference_id", "source_id", "reference")
 
-#: Prefixes of web pages, whose quotes are reported as unchecked.
-WEB_PREFIXES = frozenset({"url", "http", "https"})
-
 
 class Outcome(str, Enum):
     """What happened when a quote was checked."""
@@ -106,17 +100,10 @@ class Outcome(str, Enum):
     VERIFIED = "verified"
     NOT_FOUND = "not_found"
     UNRESOLVED = "unresolved"
-    #: The cited id is of a kind nothing in the repository can read.
+    #: No source is named, or it is of a kind nothing in the repository can read.
     NO_SOURCE = "no_source"
-    UNCHECKED = "unchecked"
     #: Verbatim, but every matched line is a UniProt ``DR   GO;`` cross-reference.
     DR_GO_ONLY = "dr_go_only"
-
-
-#: Outcomes that are errors.
-FAILURES = frozenset(
-    {Outcome.NOT_FOUND, Outcome.UNRESOLVED, Outcome.NO_SOURCE, Outcome.DR_GO_ONLY}
-)
 
 
 @dataclass(frozen=True)
@@ -138,8 +125,8 @@ class QuoteResult:
 
     @property
     def blocking(self) -> bool:
-        """True when this result should fail validation."""
-        return self.outcome in FAILURES
+        """True unless the quote was verified: nothing is reported without failing."""
+        return self.outcome is not Outcome.VERIFIED
 
 
 def iter_quotes(data: Any) -> Iterator[Quote]:
@@ -210,12 +197,12 @@ def check_quote(
 ) -> QuoteResult:
     """Check one quote against its source and return the outcome.
 
-    *validator* is the ``SupportingTextValidator`` for literature quotes; when
+    *validator* is the ``SupportingTextValidator`` for papers and web pages; when
     omitted the shared one is built from ``project_root / "publications"``.
     """
     ref = quote.reference_id
     if not ref:
-        return QuoteResult(quote, Outcome.UNCHECKED, "no reference id")
+        return QuoteResult(quote, Outcome.NO_SOURCE, "the quote names no source")
     if local_prefix(ref) is not None:
         source = resolve_local_source(ref, project_root)
         if source is None:
@@ -226,7 +213,7 @@ def check_quote(
             message, suggestion = CROSS_REFERENCE_MESSAGES[DR_GO_CHECK]
             return QuoteResult(quote, Outcome.DR_GO_ONLY, f"{message}. {suggestion}")
         return QuoteResult(quote, Outcome.VERIFIED)
-    if literature_prefix(ref) is not None:
+    if reads(ref):
         if validator is None:
             validator, _ = build_supporting_text_validator(project_root / "publications")
         if validator is None:
@@ -243,8 +230,6 @@ def check_quote(
         if is_unfetchable(message):
             return QuoteResult(quote, Outcome.UNRESOLVED, f"{ref} is not cached: {message}")
         return QuoteResult(quote, Outcome.NOT_FOUND, f"{ref}: {message}")
-    if ref.split(":", 1)[0].strip().lower() in WEB_PREFIXES:
-        return QuoteResult(quote, Outcome.UNCHECKED, "web page, not read by this check")
     return QuoteResult(
         quote, Outcome.NO_SOURCE, f"{ref} has no cached source this quote can be checked against"
     )
@@ -265,7 +250,7 @@ def validate_quote_sources_exist(data: Any, report: ValidationReport) -> None:
     """
     for quote in iter_quotes(data):
         ref = quote.reference_id
-        if not ref or local_prefix(ref) is not None or literature_prefix(ref) is not None:
+        if ref and (local_prefix(ref) is not None or reads(ref)):
             continue
         result = check_quote(quote)
         if result.outcome is Outcome.NO_SOURCE:
@@ -285,8 +270,7 @@ def validate_quote_sources_exist(data: Any, report: ValidationReport) -> None:
 def format_result(path: Path, result: QuoteResult) -> str:
     """One output line for a non-verified result."""
     q = result.quote
-    tag = "❌ ERROR" if result.blocking else "ℹ️  UNCHECKED"
-    return f"{tag} {path}: {q.path} [{q.reference_id}] {result.detail}"
+    return f"❌ ERROR {path}: {q.path} [{q.reference_id}] {result.detail}"
 
 
 def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
@@ -313,16 +297,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     """Check quotes in the given YAML files (default scope if none); exit 1 on failure."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("files", nargs="*", type=Path)
-    parser.add_argument(
-        "--show-unchecked",
-        action="store_true",
-        help="List each quote from a web page or with no reference id (default: count only)",
-    )
     args = parser.parse_args(argv)
     files = args.files or default_files()
 
     totals: Counter = Counter()
-    blocking = 0
     unparseable: List[Path] = []
     for path, checked in zip(files, ordered_map(_check_file, files, build_supporting_text_validator)):
         if isinstance(checked, str):
@@ -332,13 +310,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         shown = Path(repo_path(path) or path)
         for result in checked:
             totals[result.outcome.value] += 1
-            if result.outcome is Outcome.VERIFIED:
-                continue
             if result.blocking:
-                blocking += 1
-            if result.outcome is Outcome.UNCHECKED and not args.show_unchecked:
-                continue
-            print(format_result(shown, result))
+                print(format_result(shown, result))
     print(
         f"Quotes: {totals['verified']} verified; "
         f"{totals['not_found']} not found in their source and "
@@ -346,9 +319,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         f"{totals['no_source']} citing something that cannot be read and "
         f"{totals['dr_go_only']} citing only UniProt DR GO lines; "
         f"{len(unparseable)} unparseable file{'' if len(unparseable) == 1 else 's'}; "
-        f"{totals['unchecked']} unchecked (web page or no reference id); {len(files)} files"
+        f"{len(files)} files"
     )
-    return 1 if blocking or unparseable else 0
+    return 1 if unparseable or totals.total() > totals[Outcome.VERIFIED.value] else 0
 
 
 if __name__ == "__main__":

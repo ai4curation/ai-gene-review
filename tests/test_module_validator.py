@@ -1103,19 +1103,18 @@ PUBLICATIONS_DIR = FROZEN_REPO / "publications"
 
 
 def test_validate_supporting_text_rejects_sources_nothing_can_read():
-    """A database id is an error; a web page, not read yet, is reported as unverified."""
+    """A quote from a database id, or from nowhere, cannot be checked."""
     doc = {
         "module": {
             "evidence": [
                 {"source_id": "GO:1", "supporting_text": "x"},
-                {"source_id": "url:https://example.org", "supporting_text": "y"},
+                {"supporting_text": "y"},
             ]
         }
     }
-    errors, warnings = validate_supporting_text(doc)
-    assert len(errors) == 1 and "GO:1 has no cached source" in errors[0]
-    assert len(warnings) == 1
-    assert "1 supporting_text quote(s)" in warnings[0] and "not verified" in warnings[0]
+    errors = validate_supporting_text(doc)
+    assert len(errors) == 2
+    assert "GO:1 has no cached source" in errors[0] and "names no source" in errors[1]
 
 
 TP53_UNIPROT = "file:human/TP53/TP53-uniprot.txt"
@@ -1149,7 +1148,7 @@ def test_validate_supporting_text_checks_local_sources_in_modules(
     frozen_local_sources, location, reference_id, quote, ok
 ):
     """file:/Reactome: quotes in modules are checked in every slot that can carry one."""
-    errors, _ = validate_supporting_text(location((reference_id, quote)))
+    errors = validate_supporting_text(location((reference_id, quote)))
     assert (errors == []) is ok, errors
 
 
@@ -1176,8 +1175,7 @@ def test_validate_supporting_text_fetch_exception_is_an_error(monkeypatch):
             "evidence": [{"source_id": "PMID:123", "supporting_text": "a real quote"}]
         }
     }
-    errors, warnings = validate_supporting_text(doc)
-    assert warnings == []
+    errors = validate_supporting_text(doc)
     assert any("transient fetch failure" in error for error in errors)
     assert any("could not be checked" in error for error in errors)
 
@@ -1205,8 +1203,7 @@ def test_validate_supporting_text_uncached_reference_is_an_error(monkeypatch):
             "evidence": [{"source_id": "PMID:123", "supporting_text": "a real quote"}]
         }
     }
-    errors, warnings = validate_supporting_text(doc)
-    assert warnings == []
+    errors = validate_supporting_text(doc)
     assert any("could not be checked" in error for error in errors)
 
 
@@ -1224,7 +1221,7 @@ def test_validate_supporting_text_verbatim_pass():
             ]
         }
     }
-    errors, warnings = validate_supporting_text(doc, publications_dir=PUBLICATIONS_DIR)
+    errors = validate_supporting_text(doc, publications_dir=PUBLICATIONS_DIR)
     assert errors == [], errors
 
 
@@ -1242,7 +1239,7 @@ def test_validate_supporting_text_flags_fabricated_quote():
             ]
         }
     }
-    errors, _ = validate_supporting_text(doc, publications_dir=PUBLICATIONS_DIR)
+    errors = validate_supporting_text(doc, publications_dir=PUBLICATIONS_DIR)
     assert any("mismatch" in e.lower() for e in errors), errors
 
 

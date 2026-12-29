@@ -922,7 +922,8 @@ the local file (resolved under `genes/`, then the repository root) or the cached
 wraps. If `just fetch-gene` or a re-run deep-research file changes a source so that a quote
 no longer matches, re-quote the new text in the same change.
 
-**A quote nothing can check is an error**, in every kind of file. There is no list of
+**A quote nothing can check is an error**, in every kind of file, and so is a quote that
+names no source. There is no list of
 known failures and no prefix that is skipped. A term definition (`GO:`), a database page
 (`HPA:`, `PDB:`, `PROSITE:`), a `PMC:` id or a bare accession has no cached text here:
 quote the paper or record behind it, or leave `supporting_text` out and keep the
@@ -937,9 +938,8 @@ whether its source is named by `source_id`, `reference_id`, `reference` or the
 enclosing `references[].id`. It runs on every PR, not only when the quoting file
 changes, because a quote breaks when its *source* changes: editing a gene review
 can break a family review or module that quotes it, so re-run it after rewriting
-any file that others cite. Outside gene reviews, quotes from a web page (`url:`) and
-quotes with no reference id are not read yet: they are counted as unchecked, never as
-verified.
+any file that others cite. Quotes from a web page
+(`url:`) are checked against the copy in `publications/`; commit that copy with the quote.
 
 **Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against

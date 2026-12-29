@@ -74,7 +74,6 @@ def test_edit_changed_family_review_rechecks_unchanged_gene_quote(tmp_path: Path
     )
     assert issue.result.quote.path == "evidence[0].supporting_text"
     assert issue.result.outcome is Outcome.NOT_FOUND
-    assert issue.blocking
     assert (
         "changed source interpro/panther/PTHR43323/PTHR43323-review.yaml"
         in format_issue(issue)
@@ -332,7 +331,6 @@ def test_signed_excerpt_change_rechecks_the_quotes_it_verified(
             Outcome.NOT_FOUND,
         )
     ]
-    assert issues[0].blocking
 
 
 def test_changed_snapshot_source_is_excluded(tmp_path: Path):
@@ -377,6 +375,25 @@ def test_unaffected_consumers_are_not_rechecked(tmp_path: Path):
     assert unchanged.read_text() == "unchanged"
 
 
+@pytest.mark.parametrize("prefix", ["", "url:"])
+def test_changed_web_page_rechecks_quotes_under_either_spelling(tmp_path: Path, prefix: str):
+    page = _write_text(
+        tmp_path / "publications/url_https___example.org_page.md",
+        "---\nreference_id: url:https://example.org/page\nextractor_version: 1\n"
+        "url_source_version: 2\ntitle: A page\ncontent_type: url\n---\n\n# A page\n\n## Content\n\nNew text.\n",
+    )
+    review = _write_yaml(
+        tmp_path / "genes/human/X/X-ai-review.yaml",
+        _record(f"{prefix}https://example.org/page", "old text"),
+    )
+
+    issues = check_incoming_quotes(
+        [SourceChange("M", page.relative_to(tmp_path))], project_root=tmp_path, citing_files=[review]
+    )
+
+    assert [i.record_path for i in issues] == [Path("genes/human/X/X-ai-review.yaml")]
+
+
 def test_broken_incoming_quotes_block_and_snapshots_are_excluded(tmp_path: Path):
     source = _write_text(tmp_path / "sources/changed.md", "changed")
     module = _write_yaml(
@@ -393,7 +410,7 @@ def test_broken_incoming_quotes_block_and_snapshots_are_excluded(tmp_path: Path)
         citing_files=[module, snapshot],
     )
 
-    assert [(i.record_path, i.blocking) for i in issues] == [(Path("modules/m.yaml"), True)]
+    assert [i.record_path for i in issues] == [Path("modules/m.yaml")]
 
 
 def test_parse_name_status_z_handles_edit_delete_and_rename():

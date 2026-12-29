@@ -2144,12 +2144,10 @@ def validate_module_file(
     errors.extend(validate_reference_titles(doc))
 
     # Supporting-text quotes: every supporting_text, whatever it cites (PMID/DOI
-    # against publications/, file:/Reactome: against the local source), must be a
-    # verbatim (normalized) substring of its source. Quotes from web pages
-    # are not read yet and are summarised in a warning.
-    st_errors, st_warnings = validate_supporting_text(doc)
-    errors.extend(st_errors)
-    warnings.extend(st_warnings)
+    # or a web page against publications/, file:/Reactome: against the local source), must be a
+    # verbatim (normalized) substring of its source. Nothing
+    # is only warned about.
+    errors.extend(validate_supporting_text(doc))
 
     return ModuleValidationResult(
         path=path,
@@ -2232,7 +2230,7 @@ def iter_reference_titles(obj: object) -> Iterator[Tuple[str, str]]:
 def validate_supporting_text(
     doc: object,
     publications_dir: Optional[Path] = None,
-) -> Tuple[List[str], List[str]]:
+) -> List[str]:
     """Verify every ``supporting_text`` quote in a module against its source.
 
     Quotes are found by ``quote_check.iter_quotes``: ``EvidenceItem.source_id``,
@@ -2241,45 +2239,28 @@ def validate_supporting_text(
     or DOI were read, so ``file:`` / ``Reactome:`` quotes and every
     ``reference_id`` / ``findings`` quote passed unchecked.
 
-    Returns ``(errors, warnings)``:
-
-    - a quote not found in its source, or whose source is missing, uncached or
-      could not be read, or is a kind nothing here can read (``GO:``, ``HPA:``),
-      is an **error** (a crash while checking is not a pass);
-    - quotes from a web page, and quotes with no reference id, are summarised in
-      one **warning**, so the output never implies they were verified.
+    Returns an error for each quote that is not in its source, whose source is missing or
+    could not be read (a crash while checking is not a pass), or that names no source.
 
     A no-op when the reference validator is not installed.
     """
     if not isinstance(doc, dict):
-        return [], []
+        return []
     validator, _ = build_supporting_text_validator(publications_dir)
     if validator is None:
-        return [], []
+        return []
 
     errors: List[str] = []
-    warnings: List[str] = []
-    unchecked: Dict[str, int] = {}
     for result in check_document(doc, validator=validator):
+        if not result.blocking:
+            continue
         ref = result.quote.reference_id
-        if result.outcome is QuoteOutcome.VERIFIED:
-            continue
-        if result.outcome is QuoteOutcome.UNCHECKED:
-            prefix = ref.split(":", 1)[0] if ref else "(no reference id)"
-            unchecked[prefix] = unchecked.get(prefix, 0) + 1
-            continue
         if result.outcome in (QuoteOutcome.UNRESOLVED, QuoteOutcome.NO_SOURCE):
             message = f"Supporting text could not be checked ({ref}) at {result.quote.path}: {result.detail}"
         else:
             message = f"Supporting text mismatch ({ref}) at {result.quote.path}: {result.detail}"
         errors.append(message)
-    if unchecked:
-        summary = ", ".join(f"{k}: {v}" for k, v in sorted(unchecked.items()))
-        warnings.append(
-            f"{sum(unchecked.values())} supporting_text quote(s) cite a web page or no source "
-            f"and were not verified ({summary})"
-        )
-    return errors, warnings
+    return errors
 
 
 def validate_reference_titles(

@@ -37,13 +37,11 @@ GOOD_TP53 = "Nucleus. Cytoplasm. Note=Predominantly nuclear but localizes to the
         ("Reactome:R-HSA-73912", "catalyzes the reversible reaction of acetoacetate", Outcome.VERIFIED),
         ("Reactome:R-HSA-0", "anything", Outcome.UNRESOLVED),
         ("file:does/not/exist.md", "anything", Outcome.UNRESOLVED),
-        ("url:https://example.org", "anything", Outcome.UNCHECKED),
-        ("https://example.org", "anything", Outcome.UNCHECKED),
         ("GO:0005515", "anything", Outcome.NO_SOURCE),
         ("HPA:ENSG00000141510", "anything", Outcome.NO_SOURCE),
         ("UniProtKB:P04637", "anything", Outcome.NO_SOURCE),
         ("P04637", "anything", Outcome.NO_SOURCE),
-        (None, "anything", Outcome.UNCHECKED),
+        (None, "anything", Outcome.NO_SOURCE),
     ],
 )
 def test_check_quote_outcomes(reference_id, text, outcome):
@@ -81,6 +79,22 @@ def test_iter_quotes_finds_every_slot_kind():
     ]
 
 
+@pytest.mark.parametrize("reference_id", ["url:https://example.org/page", "https://example.org/page"])
+def test_web_page_quote_is_checked_against_the_cached_page(tmp_path, reference_id):
+    pubs = tmp_path / "publications"
+    pubs.mkdir()
+    (pubs / "url_https___example.org_page.md").write_text(
+        "---\nreference_id: url:https://example.org/page\nextractor_version: 1\n"
+        "url_source_version: 2\ntitle: A page\ncontent_type: url\n---\n\n"
+        "# A page\n\n## Content\n\nZinc is bound here.\n"
+    )
+    outcomes = [
+        check_quote(Quote("x", reference_id, text), project_root=tmp_path).outcome
+        for text in ("Zinc is bound", "copper is bound")
+    ]
+    assert outcomes == [Outcome.VERIFIED, Outcome.NOT_FOUND]
+
+
 def test_every_failure_blocks():
     """Nothing excuses a quote that is wrong, or that nothing can check."""
     doc = {"evidence": [
@@ -88,9 +102,9 @@ def test_every_failure_blocks():
         {"source_id": TP53, "supporting_text": "a sentence that is in no UniProt record"},
         {"source_id": "file:does/not/exist.md", "supporting_text": "anything"},
         {"source_id": "GO:0005515", "supporting_text": "anything"},
-        {"source_id": "url:https://example.org", "supporting_text": "anything"},
+        {"supporting_text": "a quote that names no source"},
     ]}
-    assert [r.blocking for r in check_document(doc)] == [False, True, True, True, False]
+    assert [r.blocking for r in check_document(doc)] == [False, True, True, True, True]
 
 
 def test_gene_review_quote_with_no_readable_source_is_an_error():
@@ -102,8 +116,11 @@ def test_gene_review_quote_with_no_readable_source_is_an_error():
         {"reference_id": TP53, "supporting_text": "invented"},
         {"reference_id": "PMID:1", "supporting_text": "invented"},
         {"reference_id": "url:https://example.org", "supporting_text": "anything"},
+        {"supporting_text": "a quote that names no source"},
     ]}, report)
-    assert [i.path for i in report.issues] == ["supported_by[0].supporting_text"]
+    assert [i.path for i in report.issues] == [
+        "supported_by[0].supporting_text", "supported_by[5].supporting_text"
+    ]
     assert not report.is_valid
 
 
