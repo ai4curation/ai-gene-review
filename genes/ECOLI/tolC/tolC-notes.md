@@ -526,3 +526,15 @@ activity"**, which is the form used above and the form the module validator
 accepted when it checked that label. The repository cache is the stale copy
 here, not these notes. Left as written; the cache will correct itself on its
 next refresh.
+
+## 15. 2026-12-29: corrected reasons for the porin and ion-channel rows
+
+The actions do not change. Two statements in the reasons were wrong:
+
+- The GO:0015288 reasons, and section 9c, said the term implies a general-diffusion pore. The GO
+  definition does not say that. It asks for transfer of substances under 1000 Da through a
+  beta-barrel of the outer membrane, which TolC meets in vitro. The rows stay
+  MARK_AS_OVER_ANNOTATED because the only evidence is that in vitro conductance, and the cell keeps
+  the channel closed until a partner opens it. The PSEPK/tolC review reaches the same verdict.
+- The GO:0005216 reason credited its own paper (PMID:15465872) with the 80 against 1500 pS
+  comparison and the "channel for peptides" conclusion. Both come from PMID:7688606.
