@@ -85,3 +85,10 @@ Four suggested questions now make the remaining gaps explicit: HuRI constructs a
 ## Follow-up verification
 
 Independent scientific review approved this follow-up and its explicit reading limits. Focused schema, ontology-term, reference, GOA and best-practice validation passed on the exact candidate YAML now applied, with no repository advisories; it was not rerun on identical bytes. History validation passed, and the rendered page reproduces the review YAML. All 119 source assertions and four supporting quotations are preserved. The review contains 24 ACCEPT, 28 KEEP_AS_NON_CORE, 6 MODIFY and 61 UNDECIDED decisions, one unchanged core and no new assertion. All source caches and previous history are unchanged.
+
+## 2026-12-29 update
+
+The donor papers behind the propagated rows have since been cached and read. This supersedes the earlier action counts, and the statements that the 54 HuRI rows and seven developmental, contraction and growth rows are UNDECIDED. Current state, 119 rows: 85 KEEP_AS_NON_CORE, 24 ACCEPT, 6 MODIFY, 4 MARK_AS_OVER_ANNOTATED.
+
+- No row remains UNDECIDED.
+- The 54 HuRI (PMID:32296183) rows are KEEP_AS_NON_CORE under the ClinGen Mendelian project exception for supported generic binding. The GJA5 and HEY2 reviews REMOVE theirs under the repository-wide policy; GJA5 is not on the ClinGen gene list, while HEY2 is and has not been aligned. The difference is policy, not evidence.
