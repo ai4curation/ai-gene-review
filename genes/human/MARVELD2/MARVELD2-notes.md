@@ -129,3 +129,7 @@ The UniProt cell membrane term SL-0039 maps to GO:0005886. SL-0265 maps the gene
 The PANTHER Euteleostomi node PTN002760867 contains 38 representatives across four subfamilies. The human and mouse seeds for the bicellular location are both in SF3. For apical membrane, vesicle and bicellular assembly, human MARVELD2 itself is the sole experimental seed. This supports the human assignment without establishing equivalent biology in the other subfamilies. See the [generated phylogenetic context](MARVELD2-phylo.yaml).
 
 The [QuickGO comparisons](MARVELD2-bioinformatics/comparators.tsv) query exact and descendant usage separately. Human LSR and ILDR1 each have two GO:1904274 records, while OCLN and MARVELD2 have none. CLDN1 and CLDN15 each have one electronic GO:0005198 record, while OCLN, MARVELD3 and MARVELD2 have none. The comparator records establish how broadly the terms are used. The full-length human rescue and junctional ultrastructure support the human MARVELD2 proposals.
+
+## Research provenance
+
+These notes use the primary papers cited beside each finding. On 2026-12-29 the shared research client reported that the Perplexity provider was unavailable.
