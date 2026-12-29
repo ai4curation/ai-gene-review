@@ -981,7 +981,9 @@ apply to every UniProt quote, whatever it supports.
   ProtNLM (`ECO:0008006`), or an electronic GO line (`IEA:`). Citing one repeats a
   prediction; citing ARBA text for an ARBA annotation is circular.
 - **Not support, labels:** protein names and EC numbers (`DE`), keywords, and the
-  record's own `DR GO` lines restate an annotation rather than support it.
+  record's own `DR GO` lines restate an annotation rather than support it. A quote that is
+  only a name or EC number is a label even where the record repeats it (a paper title,
+  the `EC=` of a reaction): quote the reaction itself, not its number.
 - **Protein existence (`PE`) is not evidence of function.** Quote it to argue that an
   annotation rests on prediction (e.g. `MARK_AS_OVER_ANNOTATED`, `KEEP_AS_NON_CORE`,
   `MODIFY`, `UNDECIDED`), never to support an `ACCEPT`, a `NEW` or a core function.

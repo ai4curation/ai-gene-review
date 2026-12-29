@@ -130,6 +130,28 @@ def test_ambiguous_quote_is_flagged_only_if_every_occurrence_is():
     assert locate_quote("text that is not in the record at all", _path(TP53)) == []
 
 
+@pytest.mark.parametrize("quote,expected", [
+    # the EC number is also in the CATALYTIC ACTIVITY comments, where it says no more
+    ("EC=1.1.1.95", [FIELD_CHECK]),
+    ("EC=1.1.1.95;", [FIELD_CHECK]),
+    ("1.1.1.95", [FIELD_CHECK]),
+    ("RecName: Full=D-3-phosphoglycerate dehydrogenase ... EC=1.1.1.95", [FIELD_CHECK]),
+    # the reaction with that EC number is a curated statement, not a name
+    ("Reaction=(2R)-3-phosphoglycerate + NAD(+) = 3-phosphooxypyruvate + NADH + H(+)", []),
+    # words from a name that are not the whole name are judged by where they occur
+    ("dehydrogenase", []),
+])
+def test_name_or_ec_number_is_a_label_wherever_else_it_occurs(quote, expected):
+    found = quote_source_findings(_review([{"reference_id": SERA_METEA, "supporting_text": quote}]))
+    assert [f.check_type for f in found if f.check_type == FIELD_CHECK] == expected
+
+
+def test_ec_number_also_in_a_comment_does_not_support_a_claim_alone():
+    ec = {"reference_id": SERA_METEA, "supporting_text": "EC=1.1.1.95"}
+    assert _label_only(_review([ec])) == ["core_functions[0].supported_by"]
+    assert _label_only(_review([ec, PAPER])) == []
+
+
 def test_feature_evidence_is_read_from_evidence_qualifier():
     statements = parse_uniprot_statements(_path(TP53).read_text())
     dna_bind = [s for s in statements if s.field == "FT" and s.topic == "DNA_BIND"]
