@@ -65,3 +65,18 @@ Changed:
 - GO:0052658 inositol-1,4,5-trisphosphate 5-phosphatase activity (IBA): over-annotated -> KEEP_AS_NON_CORE. All seeds are synaptojanin orthologs and unc-26 is inside their clade. Fly Synj has the same verdict.
 
 Upheld: the other six over-annotated rows.
+
+## Session 2026-12-29 (claude-code): review feedback on PR 10440
+
+Expanded the GO:0052658 reason after the PR review asked which promiscuous-activity tier
+applies. It is tier 1 in `projects/ENZYME_SPECIFICITY.md`, a genuine secondary activity: human
+SYNJ1 hydrolyses the soluble substrate in direct assays (PMID:33349335, PMID:40969890), and the
+catalytic domain is intact in UNC-26. Tier 3, which would be REMOVE, needs a dedicated enzyme for
+the reaction in the same organism; the worm candidates ipp-5 (Q17848) and inpp-5K (P34370) carry
+the term only by IEA and IBA, so none is established (QuickGO by term id and taxon 6239: 3 worm
+annotations, all inferred; the same query returns 50 human annotations, so it can return a
+positive).
+
+The reviewer also said the "as for fly Synj" comparison was uncited and that fly Synj has no review
+here. That is not so: `genes/DROME/Synj/Synj-ai-review.yaml` keeps this term as non-core on the same
+PAINT node, which is why the comparison was drawn. The reason now says so explicitly.

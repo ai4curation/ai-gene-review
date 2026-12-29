@@ -66,3 +66,34 @@ Added:
 - CED-4L (isoform b, P30429-1) has the opposite effect to CED-4S [PMID:8706125 "the minor transcript can act oppositely and prevent programmed cell death"] [PMID:9651369 "functions as a dominant negative inhibitor of CED-3 processing and attenuates cell death"]. Recorded in `functional_isoforms`, in the description, and as a NEW isoform-specific GO:0043066 row. Both papers are abstract-only.
 
 Upheld: GO:0030155 regulation of cell adhesion (adhesion proteins are lost from ced-4 shed cells too) and the ARBA GO:0160108 row.
+
+## Session 2026-12-29 (claude-code): review feedback on PR 10440
+
+**Correction: the CED-4L annotation added earlier in this PR is withdrawn.** Checking the
+2024 CED-9 paper for the ced-9 review turned up the endogenous test, which I had not seen when I
+added the row. CRISPR alleles that express only one isoform show nothing for CED-4L
+[PMID:39383227 "the absence of CED-4L did not cause any detectable ectopic VC cell death or
+maternal-effect lethality on its own nor did it suppress the VC cell survival phenotype of
+ced-9(n3377) mutants"], and the authors conclude they are "unable to attribute any endogenous
+function to the CED-4L isoform". That paper also frames the older result as overexpression
+["Because a long isoform of CED-4 can prevent cell death when overexpressed"]. A `NEW` row needs a
+higher bar than this, so:
+
+- the `NEW` GO:0043066 row for isoform P30429-1 is removed;
+- `isoform_specific_terms` is dropped from the CED4_CED4L entry, whose description now records
+  both the overexpression results and the negative endogenous test;
+- the `description` sentence says the protection is seen on overexpression.
+
+The isoform entry itself stays: UniProt lists it and the literature describes it.
+
+**GO:1900118 goes back to REMOVE.** Earlier in this PR it was softened to over-annotated because
+CED-4L inhibits CED-3. With that leg gone, the row rests on the ComplexPortal practice of giving a
+complex's activity to each member, where MAC-1 is the inhibitor and CED-4S activates CED-3. That is
+also what the ced-3 review says about the same row, so the two are consistent again, and both now
+carry a `source_defects` entry addressed to ComplexPortal.
+
+The comparator check the review asked for, recorded here rather than on a row that no longer
+exists: the apoptosome adaptors are not annotated to negative regulation of apoptosis (human APAF1
+and CASP9 have no GO:0043066 annotation, while MCL1, whose isoforms differ in sign, has one by IDA;
+QuickGO, queried by term id, which returns 50 human annotations for the term, so the query can
+return a positive). No cached GO-CAM contains CED-4: `gocams/index.tsv` has no row for P30429.

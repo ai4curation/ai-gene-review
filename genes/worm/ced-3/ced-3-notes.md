@@ -62,3 +62,10 @@ Changed:
 Upheld:
 - GO:1900118 negative regulation of execution phase of apoptosis, REMOVE. The row is a Complex Portal complex-level annotation (CED-3/CED-4/MAC-1); MAC-1 is the inhibitor. PMID:10101135 is abstract-only, and the reason now says so.
 - GO:0030155 regulation of cell adhesion, over-annotated.
+
+## Session 2026-12-29 (claude-code): review feedback on PR 10440
+
+Added a `source_defects` entry to the GO:1900118 row, as the PR review asked. The row is a
+ComplexPortal annotation and the diagnosis was only in the review's prose, so nothing would have
+reached the resource. `resource: COMPLEX_PORTAL`, `confidence: PROBABLE` (the paper is
+abstract-only, and giving a complex's activity to each member is a deliberate practice, not a slip).

@@ -79,3 +79,24 @@ Upheld, with corrected reasons:
 - GO:1902742, over-annotated: the paper uses ced-9(gf) as a background.
 
 Open question: PMID:39383227 reports that mutations breaking the CED-9/CED-4 interaction leave the anti-apoptotic function intact. That challenges the model in which CED-9 protects cells by sequestering CED-4, which is the basis of the first core function here. Added as a suggested question; the core function is unchanged because the structural and genetic work behind it is extensive.
+
+## Session 2026-12-29 (claude-code): review feedback on PR 10440
+
+Added a `knowledge_gaps` entry on the first core function, as the PR review asked. The
+machine-readable half of the caveat was missing: the sequestration mechanism behind
+`protein sequestering activity` is what PMID:39383227 questions [PMID:39383227 "neither this
+CED-9–CED-4 interaction nor CED-9–dependent mitochondrial sequestration of CED-4 is required for
+the anti-apoptotic function of ced-9"], and the paper calls the pro-apoptotic function "long
+been mysterious". `dark_aspect: RESIDUAL_SUBGAP`: the gene looks finished, and one load-bearing
+mechanism does not hold.
+
+Not done, and why: the reviewer suggested also adding GO:0043065 to `directly_involved_in` on that
+core function, because the pro-apoptotic function needs the CED-9/CED-4 interaction. The paper does
+not show that sequestering CED-4 is how the pro-apoptotic function works; its own models include a
+further factor that CED-9 may hold. Asserting the positive term on the sequestering activity would
+state a mechanism nobody has shown. The positive role stays on the two annotation rows as non-core.
+
+Also added `source_defects` to the two GO:0016485 rows. Both are UniProt IDAs, and the review
+establishes that CED-9 is the substrate, so the correction belongs upstream. CONFIRMED for the
+PMID:18776901 row, whose full text was read; SUSPECTED with `requested_change: CHECK` for the
+PMID:19575016 row, whose supplement could not be seen.
