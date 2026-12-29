@@ -22,4 +22,4 @@
 - **`ACCEPT` (9 rows)**: `GO:1990756` (`IBA`, `ISS`), `GO:0016567` (`IEA`, `ISS`), `GO:0046580` (`IBA` self-seed `FB:FBgn0040344`, `IMP` `PMID:30442766`), `GO:0005794` (`IBA`), `GO:0031463` (`IBA`), `GO:0055038` (`IBA`).
 - **`KEEP_AS_NON_CORE` (1 row)**: `GO:0030431` (`sleep`, `IGI` `PMID:32339168` with `UniProtKB:O01398` `Nf1`) — genuine adult neuronal organismal process downstream of core Ras-MAPK restraint.
 - **`REMOVE` (3 rows, all with `UNIPROT` `OVERINTERPRETED_RESULT` `source_defects`)**: `GO:0007214` (`gamma-aminobutyric acid signaling pathway`), `GO:0070328` (`triglyceride homeostasis`), `GO:0070875` (`positive regulation of glycogen metabolic process`).
-- **`NEW` (1 row)**: `GO:0031267` (`small GTPase binding`, `IDA`, `PMID:35467524`) — direct pull-down of recombinant *Drosophila* Lztr1 with *Drosophila* Ric.
+- **`NEW` (1 row)**: `GO:0031267` (`small GTPase binding`, `IPI` with `UniProtKB:Q7JMZ0`, `PMID:35467524`) — direct pull-down of recombinant *Drosophila* Lztr1 with *Drosophila* Ric (`Q7JMZ0`).

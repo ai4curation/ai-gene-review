@@ -17,8 +17,8 @@ PubMed/PMC and FlyBase literature searches for `("distracted" OR "CG5634" OR "FB
    - Pan-neuronal (`nSyb-Gal4`) co-expression in *Drosophila* adult heads of C-terminally myc-tagged wild-type `Dsd-myc` or `DsdΔMASR-myc` (deleting aa 1208–1218) with FLAG-tagged *Drosophila* Mahogunin RING finger 1 (`dMgrn1` / `CG9941` / `FB:FBgn0030514`) demonstrates robust in vivo co-immunoprecipitation (`n=4`) strictly dependent on the `MASRPF` motif (`n=3`), supporting `GO:0031625` (`ubiquitin protein ligase binding`, `IPI`) and sequence-model plasma-membrane topology (`GO:0005886`, `ISM`).
    - Explicitly notes that the endogenous cell-surface GPCR or receptor substrates regulated by the Dsd/dMgrn1 complex in the nervous system remain unidentified (`BP_DARK` knowledge gap).
 2. **Kurusu et al. 2008 (`PMID:18817735`, *Neuron*)**:
-   - Directed gain-of-function misexpression screen crossing 462 `EP`-like UAS insertions (410 cell-surface/secreted genes) to the pan-muscle `24B-GAL4` driver in 3rd-instar larvae.
-   - `CG5634` (`dsd`) was one of 30 pan-muscle overexpression hits causing motor-axon mistargeting in Table 1, but was **not** among the 12 hits expressed in wild-type embryonic target muscles/PNS cells by in situ hybridization, and **no loss-of-function mutant or RNAi analysis** was performed on `CG5634` (the study's loss-of-function characterization focused exclusively on four LRR genes: `trn`, `caps`, `CG14351`/`haf`, and `CG8561`). Neither paper performed direct subcellular immunofluorescence or biochemical fractionation of Dsd protein.
+   - Directed gain-of-function misexpression screen crossing `EP`-like UAS insertions (410 cell-surface/secreted genes) to the pan-muscle `24B-GAL4` driver, identifying 30 gain-of-function motor-axon targeting-error hits and focusing loss-of-function muscle-12 validation on four LRR proteins.
+   - The cached XML extract of `PMID:18817735` omits the Table 1 hit list and never mentions `dsd`, `distracted`, or `CG5634` in the body text, so `GO:0008039` (`IMP`) cannot be verified directly from the cached file and is marked `UNDECIDED` with a `SUSPECTED` (`CHECK`) `FLYBASE` source defect. Neither paper performed direct subcellular immunofluorescence or biochemical fractionation of Dsd protein.
 
 ## 3. GOA Review Summary (9 Existing Rows)
 - **`ACCEPT` (3 rows)**:
@@ -27,7 +27,8 @@ PubMed/PMC and FlyBase literature searches for `("distracted" OR "CG5634" OR "FB
   - `GO:0005575` (`cellular_component`, `ND`, `GO_REF:0000015`) — guideline-conformant (`nd_case: INFERABLE`) because no *Drosophila* study has experimentally assayed Dsd subcellular localization (`GO:0005886` is `ISM` sequence-model inference).
 - **`TOO_GENERAL` (1 row)**:
   - `GO:0016020` (`membrane`, `IEA`, `GO_REF:0000044`) — true but imprecise relative to `GO:0005886` (`plasma membrane`).
-- **`REMOVE` (5 rows)**:
+- **`UNDECIDED` (1 row)**:
+  - `GO:0008039` (`synaptic target recognition`, `IMP`, `PMID:18817735`) — cached XML of `PMID:18817735` omits Table 1 and never mentions `dsd`/`CG5634` (`FLYBASE` `SUSPECTED` `CHECK` source defect).
+- **`REMOVE` (4 rows)**:
   - `GO:0003674` (`molecular_function`, `ND`, `GO_REF:0000015`) — `nd_case: STALE`, superseded by `GO:0031625` (`IPI`, `PMID:34235405`).
-  - `GO:0008039` (`synaptic target recognition`, `IMP`, `PMID:18817735`) — artificial pan-muscle `24B-GAL4` ectopic overexpression hit with misapplied `IMP` evidence code and no wild-type VLM expression or LOF validation (`FLYBASE` `OVERINTERPRETED_RESULT` source defect).
   - `GO:0030054` (`cell junction`, `IEA`, `ARBA:ARBA00028333`), `GO:0048468` (`cell development`, `IEA`, `ARBA:ARBA00028665`), `GO:0048513` (`animal organ development`, `IEA`, `ARBA:ARBA00029247`) — unsupported ARBA machine-learning over-predictions.

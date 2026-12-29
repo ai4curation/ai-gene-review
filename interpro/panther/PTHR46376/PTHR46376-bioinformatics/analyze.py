@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import csv
 import re
+import sqlite3
 from pathlib import Path
 
 from ai_gene_review.etl.panther_release import (
@@ -45,8 +46,10 @@ KD = {
     "S": -0.8, "T": -0.7, "W": -0.9, "Y": -1.3, "V": 4.2,
 }
 
-# Canonical basic DNA-binding tract followed in-register by >=4 heptad leucines (bZIP motif)
-BZIP_RE = re.compile(r"[KR]{3,}.{1,6}[KR]{3,}.{3,18}L.{6}L.{6}L.{6}L")
+# Canonical PROSITE PS00029 / InterPro IPR004827 basic DNA-binding tract followed in-register
+# by four heptad leucines (bZIP motif), positively validated on FOS/JUN/JUNB/CREB1/GCN4
+BZIP_RE = re.compile(r"[KR].{1,3}[RKSAQ]N.{2}[SAQ]{2}.[RKTAENQ].R.[RK].{5,20}L.{6}L.{6}L.{6}L")
+BZIP_POSITIVE_CONTROLS = ("P01100", "P05412", "P17275", "P16220", "P03069")
 
 # Experimentally validated Q8N653 sites (PMID:30442766, PMID:30442762, PMID:30872527, PMID:40934300)
 SITES = [
@@ -86,6 +89,18 @@ def main() -> None:
     repo_root = here.parents[3]
     db_path = repo_root / ".cache" / "panther_release" / "PANTHER19.0.sqlite"
     pr = PantherRelease(db_path)
+    with sqlite3.connect(db_path) as con:
+        for ctrl_acc in BZIP_POSITIVE_CONTROLS:
+            row = con.execute(
+                "SELECT family FROM leaf WHERE accession = ?", (ctrl_acc,)
+            ).fetchone()
+            assert row is not None, f"Positive-control bZIP accession {ctrl_acc} missing from {db_path}"
+            ctrl_seqs = [
+                s for lid, s in pr.sequences(row[0]).items() if f"UniProtKB={ctrl_acc}" in lid
+            ]
+            assert ctrl_seqs and BZIP_RE.search(ctrl_seqs[0]), (
+                f"BZIP_RE failed positive control {ctrl_acc} ({row[0]})"
+            )
     tree = pr.tree(FAMILY)
     assert tree is not None, f"{FAMILY} missing from {db_path}"
     msa = pr.alignment(FAMILY)
