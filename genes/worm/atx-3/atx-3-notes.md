@@ -27,7 +27,7 @@
   - All three `GO:0005737` (`cytoplasm`: `EXP` `PMID:21526185`, `IDA` `PMID:17234717`, `IEA` `GO_REF:0000044`) rows -> `TOO_GENERAL`, paired with `NEW` `GO:0005829` (`cytosol`, `IDA`, `PMID:21526185`) because Figure 6D directly immunoblotted the soluble `S100` supernatant fraction.
 - **CDC-48 Interaction Refinement (`REMOVE` bare HTP `GO:0005515` + `NEW` `GO:0051117`)**:
   - Bare HTP Y2H `GO:0005515` rows (`PMID:14704431`, `PMID:19123269` with `P54812` `CDC-48.2`) -> `REMOVE` per protein-binding policy; replaced by `NEW` `GO:0051117` (`ATPase binding`, `IPI`, `PMID:19545544`, `supporting_entities: [UniProtKB:P54811, UniProtKB:P54812]`).
-- **Misattributed Human PolyQ Transgene Toxicity (`REMOVE` + `WRONG_GENE_PRODUCT` `source_defect`)**:
-  - `GO:0007268` (`chemical synaptic transmission`, `IMP`, `PMID:16805848`) and its derived `GO:0045202` (`synapse`, `IEA`, `GO_REF:0000108`) -> `REMOVE` (`PMID:16805848` expressed heterologous polyQ-expanded human `ATXN3` transgenes in *C. elegans* neurons; endogenous worm `atx-3` lacks a polyQ repeat and was not perturbed).
+- **Probable Human PolyQ Transgene Misattribution (`UNDECIDED` + `PROBABLE` `WRONG_GENE_PRODUCT` `source_defect` + `FIND_SUPPORT` `full_text_request`)**:
+  - `GO:0007268` (`chemical synaptic transmission`, `IMP`, `PMID:16805848`) and its derived `GO:0045202` (`synapse`, `IEA`, `GO_REF:0000108`) -> `UNDECIDED` (`PMID:16805848` is abstract-only in cache; the abstract describes heterologous neuronal expression of polyQ-expanded human `ATXN3` transgenes in *C. elegans*, whereas endogenous worm `atx-3` lacks a polyQ tract, so full text must be checked to confirm endogenous `atx-3` was not also perturbed).
 - **Mammal-Specific `PTN000366325` IBAs (`REMOVE`)**:
-  - `GO:1904262` (`negative regulation of TORC1 signaling`) and `GO:1904294` (`positive regulation of ERAD pathway`) -> `REMOVE`, matching `PTHR14159-review.yaml` (`Mammalia` gate `PTN008351805`).
+  - `GO:1904262` (`negative regulation of TORC1 signaling`) and `GO:1904294` (`positive regulation of ERAD pathway`) -> `REMOVE`, matching `PTHR14159-review.yaml` (`Mammalia` gate `PTN000366331`).

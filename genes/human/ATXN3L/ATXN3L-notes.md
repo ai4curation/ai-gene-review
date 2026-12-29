@@ -9,7 +9,7 @@ Organism: *Homo sapiens* (`NCBITaxon:9606`) | PANTHER: `PANTHER:PTHR14159:SF0` (
 - **Sequence & catalytic residues** (`Q9H3M9`, 355 aa, `sequence_version: 2`, `max_kd19 = 1.195` at `74..92`):
   - Conserves the complete papain-like Josephin catalytic machinery: oxyanion-hole `Gln9` (`Q9`), catalytic nucleophile `Cys14` (`C14`), ubiquitin C-terminal cleft clamp `Ile77` (`I77`), hydrophobic-patch aromatic `Trp87` (`W87`), `Lys117` (`K117`), general base `His119` (`H119`), active-site wall `Trp120` (`W120`), and triad orienter `Asn134` (`N134`), verified in the 2.6-A covalent ubiquitin complex crystal structure (`PDB:3O65`, [`PMID:21118805`]).
   - Acquires three rate-enhancing substitutions relative to vertebrate `ATXN3`: `Phe12` (`S12F`, forming a hydrophobic lid with `Phe74`), `Leu59` (`R59L`), and `Ala60` (`T60A`), making the `ATXN3L` Josephin domain dramatically faster than `ATXN3` on K48-linked and K63-linked polyubiquitin chains [`PMID:21118805`].
-  - Retains **2 UIMs** (`223..238:DQDEEDFQRALELSRQ` and `243..256:EDEHLRSTIELSMQ`) and a short non-expanded penta-glutamine run (`296..300:Q5`), while **losing UIM3** (`331..344` degenerated to `DISEGTVQAAVDTILE`) and **losing all arginines of the `282RKRR` VCP/p97-binding & nuclear-localization motif** (`280..283:KKIK`, `R=0`).
+  - Retains **2 UIMs** (`223..238:DQDEEDFQRALELSRQ` and `243..256:EDEHLRSTIELSMQ`) and a short non-expanded penta-glutamine run (`296..300:Q5`), while **losing UIM3** (`328..343` degenerated to `DISEGTVQAAVDTILE`) and **losing all arginines of the `282RKRR` VCP/p97-binding & nuclear-localization motif** (`280..283:KKIK`, `R=0`).
 
 ## Biochemical & Cellular Literature
 
