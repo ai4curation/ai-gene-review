@@ -88,3 +88,17 @@ Asp152 (proton donor) by similarity to UniProtKB:O06543. Monomer [PMID:7649182 "
 ## 2026-10-24 correction (after PR #5223 review)
 
 - The HTP GO:0005739 row (MitoCoP proteome) changed UNDECIDED -> ACCEPT in PR #5223, in deference to the curator and for consistency with the EXP, IDA, IBA and IEA rows on the same term; the per-protein call is in uncached supplementary tables. The entry above did not record this. The action-consistency warning it caused is gone.
+
+## ClinGen review update — 2026-12-29
+
+The native refresh preserves39 GOA contexts and4 alternative products. All39 contexts were independently assessed in two annotation batches and integrated by the sole writer. The previous authored NEW mitochondrial-matrix proposal is withdrawn, without changing any native assertion or claiming that matrix residence is false. The direct human evidence and retained MitoCoP TableS1 resolve mitochondrial localization but do not settle sub-mitochondrial topology. The workbook source URL, exact SHA256, target cells and limitations are recorded in AMACR-deep-research-manual.md; no source workbook was copied into this review.
+
+Earlier broad statements excluding all linear-chain acyl-CoA chemistry and implying only one transcript are superseded. PMID20442897 demonstrates human AMACR1A alpha-proton exchange on straight-chain acyl-CoAs in vitro, and PMID15880524 describes an alternative product lacking the main PTS1. No new physiological linear-fatty-acid pathway or activity of untested products is asserted. PMID19156321 supports reversible chemistry but has a correction, so unverified kinetic constants are omitted. PMID12512044 adds neonatal liver disease to the biological summary.
+
+Core function remains one racemase activity with peroxisomal and mitochondrial pools. Peroxisomal oxidase-dependent beta-oxidation is not assigned to the mitochondrial dehydrogenase route. The generic catalytic-activity and cytoplasm rows become TOO_GENERAL; the two cytosol import contexts remain non-core. Cargo binding to PEX5 is not an import-receptor function or signaling-receptor mechanism, and no missing GO:0005102 row is manufactured. Retained PAINT IBD/source records are inspected, but full topology/MSA inspection is not claimed.
+
+Reactome R-HSA-193763 currently returns404 for both stable and numeric queries while a neighboring positive control succeeds. The original identifier and unresolved machine-fetched title placeholder are preserved; this is an access/version limitation, not a deletion or miscitation verdict. PMID20102405 lacks accessible assay text. Their established activity/location claims are retained on independent evidence with explicit provenance limits. Canonical quotations come from the retained source bytes, and three new native Reactome entity/set records distinguish curated location/import assignments from experimental corroboration.
+
+The current Falcon request failed authentication and its Perplexity fallback exhausted quota; the manual research file is explicitly authored. Native history, schema, references, GOA coverage, term branches and quotations are validated separately before publication.
+
+A direct topology assay is not required in principle; matrix is withheld here because two independent matrix-resolving lines have not been established, and MitoCarta's integrative label is not demonstrated to be independent of the same functional/localization inference.
