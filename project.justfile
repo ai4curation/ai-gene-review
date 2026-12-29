@@ -1558,7 +1558,7 @@ validate-modules *files: ensure-panther-members
     #  - each supporting_text quote, in any slot (source_id, reference_id,
     #    findings), must be a verbatim (normalized) substring of its source:
     #    publications/ for PMID/DOI, the file on disk for file:/Reactome: (#6021).
-    # Quote failures are errors; quotes from a web page are summarised as a warning.
+    # Every quote failure is an error.
     scripts/in_shards.sh uv run python -m ai_gene_review.validation.module_validator -- "${files[@]}" || rc=1
     exit "$rc"
 
@@ -1804,7 +1804,7 @@ validate-changed *files:
 # (modules, family reviews, GO-CAM reviews, rules, projects; see
 # ai_gene_review.validation.quote_check). Every failure is an error. Pass files to narrow it.
 # Example: just validate-quotes
-#          just validate-quotes modules/notch_signaling.yaml --show-unchecked
+#          just validate-quotes modules/notch_signaling.yaml
 [group('QC')]
 [positional-arguments]
 validate-quotes *args:
