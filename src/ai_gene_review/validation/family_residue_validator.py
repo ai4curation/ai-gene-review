@@ -1780,6 +1780,20 @@ def _check_control_site_residues(
             f"positions {sorted(per_position)}",
             kind="CONTROL_SITE_RESIDUES",
         )
+    incomplete = next(
+        (e for e in entries
+         if e.get("position") is None or e.get("control_residue") is None),
+        None,
+    )
+    if incomplete is not None:
+        return ResidueCheck(
+            family, site_id, accession, incomplete.get("position") or 0, [], None,
+            Outcome.FAIL,
+            f"has a site_residues entry for anchor position "
+            f"{incomplete['anchor_position']} without both a position and a "
+            "control_residue",
+            kind="CONTROL_SITE_RESIDUES",
+        )
     try:
         sequence = cache.get(accession)
     except InactiveEntryError as exc:
@@ -2067,6 +2081,11 @@ def check_control_correspondence(
 
     Controls that declare no position are left to :func:`check_controls`, which reports
     them as unchecked, and a control that *is* the anchor is left to its tautology check.
+    A control whose claim is incoherent in itself -- ``site_absent`` beside a declared
+    position, say -- is left there too, so that it is reported once rather than twice;
+    an entry naming a position the site does not define is likewise reported by
+    :func:`_check_control_site_residues` alone, since there is no site position here to
+    place it against.
     """
     family = review.get("family_id", "?")
     default_anchor = (review.get("reference_protein") or {}).get("id")
@@ -2080,14 +2099,17 @@ def check_control_correspondence(
         ]
         if not anchor or not positions:
             continue
-        for control in (site.get("positive_controls") or []) + (
-            site.get("negative_controls") or []
-        ):
+        controls = [(c, True) for c in (site.get("positive_controls") or [])] + [
+            (c, False) for c in (site.get("negative_controls") or [])
+        ]
+        for control, is_positive in controls:
             states_position = (
                 control.get("control_position") is not None
                 or bool(control.get("site_residues"))
             )
             if not states_position or control.get("id") in {None, anchor}:
+                continue
+            if _control_claim_problem(control, is_positive):
                 continue
             results.extend(
                 _check_one_control_correspondence(
@@ -2201,8 +2223,11 @@ def _check_one_control_correspondence(
     from ai_gene_review.validation.residue_correspondence import align_pair
 
     accession = control["id"]
+    declared_entries = control.get("site_residues") or []
     entries = [
-        (e["anchor_position"], e["position"]) for e in control.get("site_residues") or []
+        (e.get("anchor_position"), e.get("position"))
+        for e in declared_entries
+        if e.get("anchor_position") in positions and e.get("position") is not None
     ]
     declared_only = control.get("control_position")
     try:
@@ -2233,6 +2258,11 @@ def _check_one_control_correspondence(
             for anchor_position, declared in entries
         ]
     if declared_only is None:
+        if declared_entries:
+            # Every entry named a position the site does not define, or left its own
+            # position out; _check_control_site_residues reports that, and there is
+            # nothing here to place.
+            return []
         raise ValueError(
             f"{accession} states no position for {family}#{site_id}; "
             "check_control_correspondence must not be given such a control"

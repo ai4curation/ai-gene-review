@@ -747,8 +747,12 @@ def residue_sites(
     a pairwise alignment of the same two sequences is consulted; if that puts a residue
     the site accepts at the position, the status becomes ``DISPUTED``, the family
     alignment's verdict is kept in ``family_alignment_status``, and the pairwise reading
-    and its local identity are recorded beside it. Over the corpus's committed extracts
-    that is 9 of 162 reported losses, in 5 genes.
+    and its local identity are recorded beside it. The committed extracts now hold 255
+    reported losses (219 ``SUBSTITUTED`` and 27 ``ABSENT``, plus the 9 ``DISPUTED``
+    found so far, in 5 genes). The 9 are not a corpus-wide rate: only extracts
+    regenerated with this code are examined for a dispute, and most were generated
+    before it, so further disputes almost certainly sit undetected in them. Regenerating
+    an extract is what surfaces them.
 
     A disagreement is reported whatever the local identity, because a poor local
     alignment does not mean the pairwise reading is the wrong one; the identity is

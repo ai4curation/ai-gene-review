@@ -1759,3 +1759,60 @@ def test_an_inactive_anchor_is_not_blamed_on_the_control():
                     check_control_coverage(review, cache)):
         for r in results:
             assert "anchor" in r.message and "this control" not in r.message, str(r)
+
+
+def test_a_stray_anchor_position_is_reported_once_by_the_residue_check():
+    """An entry naming a position the site does not define is one error, not two.
+
+    The residue check owns it; correspondence has no site position to place it
+    against, and placing it anyway could even PASS on an unrelated position.
+    """
+    stray = {"id": "UniProtKB:BOTH01",
+             "site_residues": [_entry(SITE_H + 1, SITE_H + OFFSET, "H")]}
+    review = _pair_review([stray], [LOSTC_SHORT])
+    claimed = [r for r in _residues(review) if r.accession == "UniProtKB:BOTH01"]
+    assert [r.outcome for r in claimed] == [Outcome.FAIL]
+    assert "not one of the site's positions" in claimed[0].message
+    assert [r for r in _correspondence(review)
+            if r.accession == "UniProtKB:BOTH01"] == []
+
+
+@pytest.mark.parametrize("entry,placeable", [
+    ({"anchor_position": SITE_H, "control_residue": "H"}, False),       # no position
+    ({"anchor_position": SITE_H, "position": SITE_H + OFFSET}, True),   # no residue
+])
+def test_an_incomplete_site_residues_entry_fails_its_review_without_aborting(
+    entry, placeable
+):
+    """A malformed entry must not raise: one bad review would end the whole run.
+
+    The schema requires all three keys, so this is a review that is already
+    invalid -- but the validator still has to report it and carry on.
+
+    Which checks speak depends on what is missing, and the split is the point: an
+    entry with no position of its own cannot be placed at all, while one that
+    states its position and omits only the residue is a sound correspondence
+    question whose answer the residue check is separately missing.
+    """
+    review = _pair_review([{"id": "UniProtKB:BOTH01", "site_residues": [entry]}],
+                          [LOSTC_SHORT])
+    claimed = [r for r in _residues(review) if r.accession == "UniProtKB:BOTH01"]
+    assert [r.outcome for r in claimed] == [Outcome.FAIL]
+    assert "without both a position and a control_residue" in claimed[0].message
+    placed = [r for r in _correspondence(review)
+              if r.accession == "UniProtKB:BOTH01"]
+    assert bool(placed) is placeable
+    if placeable:
+        assert placed[0].outcome is Outcome.PASS
+
+
+def test_an_absent_region_claim_with_a_declared_position_is_reported_once():
+    """check_controls owns the incoherent claim; correspondence stays quiet."""
+    incoherent = {"id": "UniProtKB:LOSTC1", "control_position": SITE_C,
+                  "control_residue": "S", "site_absent": True}
+    review = _pair_review([BOTH_FULL], [incoherent])
+    claimed = [r for r in check_controls(review, PAIR_CACHE)
+               if r.accession == "UniProtKB:LOSTC1" and r.outcome is not Outcome.PASS]
+    assert len(claimed) == 1, [str(r) for r in claimed]
+    assert [r for r in _correspondence(review)
+            if r.accession == "UniProtKB:LOSTC1"] == []
