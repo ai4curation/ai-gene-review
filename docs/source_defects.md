@@ -264,7 +264,11 @@ the intended gene and something else went wrong.
   clade, family or node where it holds. Fix the seed or the node, not the
   inherited rows.
 - `SCOPE_OVER_REACH` - a mapping correct for some members was applied outside
-  that scope, most often across a taxon boundary.
+  that scope, most often across a taxon boundary. This includes a reaction- or
+  complex-level mapping (Rhea, EC, InterPro2GO, UniRule, ARBA, TreeGrafter)
+  applied with `enables` to a subunit that only contributes to the activity:
+  that `WRONG_QUALIFIER` defect is `SCOPE_OVER_REACH`, not `PRACTICE_CHANGE`,
+  because it comes from one mapping's scope rather than from a dated cohort.
 - `LABEL_WITHOUT_DEFINITION` - the term's label was read and its definition was
   not, including near-miss labels in unrelated parts of the graph.
 - `SPECULATION_AS_ASSERTION` - a hedge in the source ("may function as") became
