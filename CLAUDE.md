@@ -937,9 +937,10 @@ whether its source is named by `source_id`, `reference_id`, `reference` or the
 enclosing `references[].id`. It runs on every PR, not only when the quoting file
 changes, because a quote breaks when its *source* changes: editing a gene review
 can break a family review or module that quotes it, so re-run it after rewriting
-any file that others cite. Outside gene reviews, quotes from a web page (`url:`) and
-quotes with no reference id are not read yet: they are counted as unchecked, never as
-verified.
+any file that others cite. It also checks that each recorded reference `title` is the
+cited paper's own title: copy it from `publications/`, never write it from memory.
+Outside gene reviews, quotes from a web page (`url:`) and quotes with no reference id are
+not read yet: they are counted as unchecked, never as verified.
 
 **Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against
