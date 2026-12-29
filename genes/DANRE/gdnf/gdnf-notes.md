@@ -55,3 +55,7 @@ What I found that stands, and is now recorded on the rows:
 What removes the rows anyway is this project's participation test: positive regulation of Pol II transcription is work done by the transcription machinery and the factors acting on it, and stabilising an mRNA is work done by the proteins that bind the transcript. GDNF does neither; its activity is receptor binding, and the rest is downstream. CLAUDE.md is explicit that a positive comparator result "never establish[es] that your gene does the work" and that the participation test governs. A 13-gene sweep is also the wrong place to overturn a family-level scoping decision covering every member.
 
 **Open question for the PTHR12173 family review, not settled here:** those 14 consortium rows are hard to reconcile with "never", and if GO's practice is right then the family scope should be `FAMILY_WIDE` with a non-core note rather than `NOT_APPLICABLE`. Raised on the PR for a human to decide.
+
+### Follow-up (same day)
+
+- The `GO:0045944` source defect now says in its explanation that the `CONFIRMED` confidence tracks the family-level adjudication for PTHR12173 rather than an independent reading of the term, so that this file and the open question recorded above do not read as pulling in opposite directions. The `GO:0048255` defect needs no such clause: no consortium convention annotates extracellular ligands to mRNA stabilization, and GDNF binds no transcript.

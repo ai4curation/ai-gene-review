@@ -36,3 +36,8 @@ All four calls upheld; two reasons made more precise and the description correct
 ## PR review response (2026-12-29)
 
 - The `GO:0008343` source defect kept `confidence: CONFIRMED` while this review had just established that the feeding measurements were made at 8 dpf. ZFIN's NOT row for the parent term rests on that same larval measurement, so it is not an independent leg: the two cited supports were one. Downgraded to `PROBABLE` for the adult stage, with the request now resting on the seed scope of the PAINT node. The `GO:2000253` request keeps `CONFIRMED`, since that term carries no stage qualifier and the larval measurement speaks to it directly.
+
+### Follow-up (same day)
+
+- The `GO:0008343` reason still described the removal as resting on "ZFIN's own negative row and the tree", the two-legged framing that the defect explanation had just retired. Rewritten so both say the same thing: the negative row rests on the same 8 dpf measurement, so the tree carries the adult-term removal alone.
+- `publications/PMID_8396929.md` (cloning of a novel human melanocortin receptor) was read while checking the melanocortin-receptor claims in this review's description. It is cached but not cited: the receptor pharmacology it reports is human MC1R, not the zebrafish Mc1r/Mc4r antagonism at issue here.

@@ -28,3 +28,8 @@ Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANN
 ## PR review response (2026-12-29)
 
 - Two `supporting_text` quotes transliterated Greek letters (`beta-tubulin`, `alpha-amino`) where `publications/PMID_21177827.md` and `publications/PMID_21900231.md` have β and α. The quote checker's normalisation accepted them, but they were not verbatim; now fixed with the real characters.
+
+### Follow-up (same day): a wrong GO id caught in review
+
+- The rewritten `notch1a` reason named `GO:1905770` for "positive regulation of mesodermal cell differentiation"; that id is the plain **regulation** term, and the positive one is `GO:1905772`. Corrected there. Noted here because the same mistake is easy to make from a BFS that prints labels without ids: look the id up, never infer it from a sibling's number.
+- `publications/PMID_24556617.md` (CD133/ATase1-ATase2 lysine acetylation) was read while testing whether Naa50-family enzymes have documented in vivo lysine substrates. It is cached but not cited: the paper is about ATase1/ATase2, not a Naa50 ortholog, so it does not bear on these rows.

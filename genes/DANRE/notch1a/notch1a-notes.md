@@ -26,3 +26,7 @@ Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANN
 
 - The `GO:0009792` and `GO:0045597` reasons said the kept terms are "placed under" them without naming the route. Re-derived from the GO release: somitogenesis and neural plate development are both `part_of` chordate embryonic development (`GO:0043009`), which `is_a` embryo development ending in birth or egg hatching; positive regulation of mesodermal cell fate specification reaches `GO:0045597` through positive regulation of mesodermal cell differentiation (`GO:1905770`). The relabels stand; the routes are now stated.
 - The `PMID:24226769` support quoted the paper's title, which validates but is not evidence. Replaced with the abstract sentence that carries the argument [PMID:24226769 "galnt11 or notch1 depletion increases the ratio of motile cilia at the expense of immotile cilia and produces a laterality defect reminiscent of loss of the ciliary sensor Pkd2"].
+
+### Follow-up (same day): corrected GO id
+
+- The `GO:0045597` reason named the intermediate term as `GO:1905770`. That id is **regulation** of mesodermal cell differentiation; the positive term the path runs through is **`GO:1905772`**. The id had been inferred from the label rather than looked up, which is exactly what the project forbids; the entailment itself was verified and is unchanged (positive regulation of mesodermal cell fate specification `is_a` `GO:1905772` `is_a` `GO:0045597`).
