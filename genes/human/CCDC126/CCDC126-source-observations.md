@@ -57,3 +57,23 @@ InterPro’s PTHR46941 structure list and PDBe entity-to-UniProt mappings. Value
 https://www.ebi.ac.uk/interpro/api/structure/pdb/entry/panther/PTHR46941/
 https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/7yyi
 https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/7z07
+
+## N-terminal domain and MGAT5 topology
+
+InterPro PF15027 match intervals in human CCDC126 and human MGAT5 (one-based, inclusive):
+
+```text
+PF15027 | Q96EE4 | 4–137
+PF15027 | Q09328 | 6–136
+```
+
+https://www.ebi.ac.uk/interpro/api/entry/pfam/PF15027/protein/uniprot/Q96EE4/
+https://www.ebi.ac.uk/interpro/api/entry/pfam/PF15027/protein/uniprot/Q09328/
+
+UniProtKB Q09328, transmembrane feature and note:
+
+```text
+Q09328 | MGAT5 | TRANSMEM 14..30 | Helical; Signal-anchor for type II membrane protein
+```
+
+https://rest.uniprot.org/uniprotkb/Q09328.txt
