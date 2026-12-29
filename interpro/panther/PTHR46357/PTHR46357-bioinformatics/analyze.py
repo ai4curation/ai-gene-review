@@ -409,7 +409,7 @@ Anchored on human `ATRX` (`UniProtKB:P46100`, SV=6, 2492 aa) via `embed_row` on 
 1. **Family-wide (`PTN002923542`, `Eumetazoa`) functions supported across `ADD+SNF2` and `ADD-only` clades** (with pruning only for the ADD-deleted fragment `STRPU` `A0A7M7LW45` [`PTN008707567`] and H3K9-pocket-divergent `HELRO` `T1FQM6` [`PTN002923576`]):
    - `GO:0005634` (`nucleus`), `GO:0005721` (`pericentric heterochromatin`), `GO:0000792` (`heterochromatin`), `GO:0003682` (`chromatin binding`), `GO:0042393` (`histone binding`), `GO:0062072` (`histone H3K9me2/3 reader activity`), and `GO:0006338` (`chromatin remodeling` in the GO Biological Process sense encompassing heterochromatin formation/remodeling).
 2. **`ADD + SNF2` motor-dependent functions restricted to full-length remodelers (`Euteleostomi` `PTN002923543` `16/16` + `STRPU` `A0A7M7NHG7` `PTN002245120`, absent in `Protostomia` `PTN002923565`, `Cnidaria` `PTN002923577`, non-SNF2 `STRPU` paralogs, and truncated Swiss-Prot fragments `P70486`, `P82798`, `P83946`)**:
-   - `GO:0140658` (`ATP-dependent chromatin remodeler activity`), `GO:0016887` (`ATP hydrolysis activity`), `GO:0005524` (`ATP binding`), `GO:0031490` (`chromatin DNA binding`), and `GO:0031297` (`replication fork processing`).
+   - `GO:0140658` (`ATP-dependent chromatin remodeler activity`), `GO:0016887` (`ATP hydrolysis activity`), `GO:0005524` (`ATP binding`), and `GO:0031297` (`replication fork processing`).
 """
     (here / "RESULTS.md").write_text(results_md)
     print(f"Wrote {survey_path} ({len(survey_rows)} rows) and {here / 'RESULTS.md'}")

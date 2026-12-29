@@ -13,5 +13,6 @@ Note that an older zebrafish developmental loss-of-function study of embryonic e
 
 ## 2. Key Annotation Decisions (`12` GOA rows)
 
-- **`ACCEPT`**: `GO:0005524` (`ATP binding`), `GO:0031490` (`chromatin DNA binding`), `GO:0006338` (`chromatin remodeling`), `GO:0140719` (`constitutive heterochromatin formation`), `GO:0031297` (`replication fork processing`), `GO:0005634` (`nucleus`, 2 rows), `GO:0005721` (`pericentric heterochromatin`), and `GO:0000781` (`chromosome, telomeric region`).
+- **`ACCEPT`**: `GO:0005524` (`ATP binding`), `GO:0006338` (`chromatin remodeling`), `GO:0140719` (`constitutive heterochromatin formation`), `GO:0031297` (`replication fork processing`), `GO:0005634` (`nucleus`, 2 rows), `GO:0005721` (`pericentric heterochromatin`), and `GO:0000781` (`chromosome, telomeric region`), plus proposed `NEW` `ISS` rows for `GO:0140658`, `GO:0016887`, and `GO:0062072`.
+- **`MODIFY`**: `GO:0031490` (`chromatin DNA binding`, `IBA`) -> `GO:0003682` (`chromatin binding`), because the sole PAINT seed (`FB:FBgn0026573` / `ADD1`, `PMID:24990964`) rests on crosslinked ChIP-seq chromatin occupancy rather than direct DNA binding.
 - **`TOO_GENERAL`**: `GO:0000166` (`nucleotide binding`, subsumed by `GO:0005524`) and `GO:0005694` (`chromosome`, subsumed by `GO:0000781` and `GO:0005721`), plus `GO:0016787` (`hydrolase activity`) once paired with the conserved `GO:0140658` (`ATP-dependent chromatin remodeler activity`) motor annotation.
