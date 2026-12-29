@@ -26,8 +26,9 @@ MARK_AS_OVER_ANNOTATED, 26 UNDECIDED and 23 TOO_GENERAL. Most removals (93 of
 97) are generic `protein binding` (GO:0005515) rows. A four-step
 [cGAS-STING signaling module](../modules/cgas_sting_signaling.html) spans the
 sensor, the STING adaptor, the TBK1-family kinase and the transcriptional
-output, with Drosophila variants for the two steps that have no fly counterpart
-(cGLR1 senses dsRNA rather than dsDNA, and Relish replaces IRF3).
+output, with Drosophila variants for the two steps where the fly counterpart
+differs (cGLR1 senses dsRNA rather than dsDNA, and the non-homologous NF-kappaB
+factor Relish stands in the position IRF3 holds in vertebrates).
 
 We scoped this because the pathway links innate immunity to autoimmune disease
 (AGS, SAVI, lupus), cancer immunotherapy and senescence, and many of its
@@ -87,9 +88,10 @@ listed separately below) and are recounted from the review files.
 | ENPP1 | P22413 | Extracellular cGAMP hydrolase | 97 | 39 ACCEPT, 21 UNDECIDED, 19 non-core, 12 MODIFY, 6 over-annotated |
 | SAMHD1 | Q9Y3Z3 | dNTPase, restriction factor | 86 | 62 ACCEPT, 9 non-core, 5 MODIFY, 5 REMOVE, 4 TOO_GENERAL, 1 over-annotated |
 
-NFKB1 appears in the pathway architecture above but was never a candidate: the
-STING1 NF-kappaB branch is carried as context on the STING1 review and on the
-module rather than as its own review.
+NFKB1 appears in the pathway architecture above but was never a candidate of this
+project; it is reviewed under the innate-immunity PANTHER PTHR24169 family work
+(236 rows), and the STING1 NF-kappaB branch is carried here as context on the
+STING1 review and on the module.
 
 ### Substantive findings
 
@@ -105,11 +107,12 @@ module rather than as its own review.
   binding (IDA).
 - **STING1** gained one NEW row, GO:0005546
   phosphatidylinositol-4,5-bisphosphate binding (IDA).
-- **ENPP1** is the review with the most unresolved rows (21 UNDECIDED),
-  concentrated on the nuclease, phosphodiesterase-I, dinucleotide-phosphatase
-  and PAPS activities. These are UNDECIDED because the operative full texts were
-  not recoverable, not because the claims look wrong, so they are a full-text
-  access backlog rather than a curation disagreement.
+- **ENPP1** is the review with the most unresolved rows (21 UNDECIDED), spanning
+  the nucleotide/nuclease activities (phosphodiesterase I, dinucleotide
+  phosphatase, cAMP phosphodiesterase, exonuclease, UTP diphosphatase, PAPS) and
+  a tail of seven process and location rows. These are UNDECIDED because the
+  operative full texts were not recoverable, not because the claims look wrong,
+  so they are a full-text access backlog rather than a curation disagreement.
 - **TREX1** proposes one new GO term, `mitotic micronucleus`, for the structure
   whose rupture exposes the DNA that TREX1 resects.
 
@@ -153,7 +156,8 @@ is at `modules/dmel_cgas_sting_signaling.yaml`.
 
 - [x] Gene folders and reviews for all ten candidates (1,352 existing
       annotations plus 3 NEW rows)
-- [x] cGAS-STING signaling module built from the GO-CAM fragments
+- [x] cGAS-STING signaling module built from the GO-CAM fragments (the module
+      itself is still `status: DRAFT`)
 - [x] Project slides and pathway diagram refreshed against the finished reviews
 
 ### Follow-up, not blocking
