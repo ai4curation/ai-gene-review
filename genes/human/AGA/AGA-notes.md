@@ -55,3 +55,14 @@ Exact-term comparator queries used taxon 9606 and goUsage=exact. For GO:0006516,
 Publication caches are abstract-only except the pre-existing full-text records explicitly identified as such. Limited claims use statements explicit in those abstracts; no full-text examination is implied. All quote and schema validation uses immutable source versions.
 
 Independent scientific QA prompted reframing the proposed substrate experiment as an extension of the established core-fucose result, rather than a repetition of it. The native status is DRAFT while the extracellular IDA context remains UNDECIDED and the separately supported Reactome TAS context remains KEEP_AS_NON_CORE; this source-dependent difference is intentional and is not resolved by forcing a uniform decision.
+
+
+## 2026-12-29 PR10786 feedback resolution
+
+The extracellular IDA assessment is now KEEP_AS_NON_CORE. The main Table 2 of [PMID:25645918](https://pmc.ncbi.nlm.nih.gov/articles/pmid/25645918/) explicitly identifies aspartylglucosaminidase/P20933 in human sputum at Asn38 (54.1% paucimannosylation). Sample processing removed intact cells and insoluble material. This direct source-specific observation resolves the earlier uncertainty about whether AGA was identified. It does not establish an extracellular catalytic role or prove that AGA itself was tested for stimulus-dependent secretion. The full-text request is narrowed to supplementary peptide/spectrum details and AGA-specific stimulated release, rather than retaining the now-resolved identity question. Reactome granule cargo release is corroborating curated context.
+
+GO:0006517 protein deglycosylation is restored to the single lysosomal catalytic core, matching both accepted experimental rows and the existing lysosomal-glycoprotein module. AGA performs the glycan-asparagine bond cleavage itself; the description remains explicit that glycoprotein-derived glycoasparagines, rather than intact folded glycoproteins, are the substrates. No native annotation identity, existing NEW row, isoform or phylogenetic source changed. The three unadjudicated interaction rows retain their evidence-access requests; an accessible generic binding result remains REMOVE under the project policy.
+
+The native computed status is checked again after these revisions. The previous dated DRAFT assessment is preserved as history. Gene-scoped schema, strict terms, references, GOA/best practices, all canonical quotes, history and rendering are the validation scope; hosted checks are required again for the revised head.
+
+Native forced publication refresh returned an abstract after PMC HTTP429; a separate Europe PMC full-text XML request returned HTTP500. The cache is still abstract-only. The main-table identification above was inspected in the indexed primary article by the read-only evidence reviewer; it is not represented as cached full text or as a verbatim abstract quotation.
