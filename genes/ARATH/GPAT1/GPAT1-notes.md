@@ -1,0 +1,27 @@
+# Curation Notes for *Arabidopsis thaliana* `GPAT1` (`UniProtKB:Q9SHJ5`)
+
+## Summary & Phylogenetic Context (`PANTHER:PTHR15486`)
+- **Gene / Accession**: *Arabidopsis thaliana* `GPAT1` (`AT1G06520`; `UniProtKB:Q9SHJ5`, 585 aa, sequence version 1). Note: prompt parenthetically listed `PMID:14555696` for Zheng et al. 2003, which is an unrelated MADS-box paper; the true PubMed ID for Zheng et al. 2003 (*Plant Cell* 15:1872–1887) is **`PMID:12897259`**.
+- **PANTHER Subfamily & Clade**: Member of `PANTHER:PTHR15486:SF0` (*GLYCEROL-3-PHOSPHATE ACYLTRANSFERASE 1*; 65 leaves), rooted in Tracheophyta Branch A (`PANTHER:PTN007649196`, 268 leaves) within the land-plant `GPAT1`–`GPAT8`/`RAM2` clade (`PANTHER:PTN000772335`, 491 leaves).
+- **Catalytic Architecture & Evolution**:
+  1. **Active C-terminal PlsC *sn*-2 acyltransferase domain**: Retains the intact Block I catalytic dyad (`403-HRTLLD-408`: `H403`, `R404`, `D408`) and Block III G3P-binding pocket (`465-CPEGTTCR-472`: `E467`, `G468`, `T469`, `R472`; `PANTHER:PTHR15486#plsc_acyltransferase_active_site`). Direct regiospecificity assays on recombinant `GPAT1` expressed in *Saccharomyces cerevisiae* `gat1Δ` microsomes with borate-TLC resolution proved that `GPAT1` esterifies acyl-CoAs (preferring C20:0-CoA, C18:0-CoA, and accepting C22:0-DCA-CoA) exclusively to the ***sn*-2 position** of *sn*-glycerol-3-phosphate (`EC 2.3.1.198`, `GO:0090447`) rather than *sn*-1 (`EC 2.3.1.15`) ([PMID:12897259], [PMID:22864585]).
+  2. **Catalytically inactive N-terminal pseudo-HAD domain**: Although `GPAT1` retains Motif I `109-DIDGV-113` (`D109`, `D111`), its Motif II oxyanion-hole Lys and Motif III Mg²⁺-coordinating Asp (`K178` and `D197` in bifunctional `GPAT4`) are substituted to **`S264`** and **`S283`** (`PANTHER:PTHR15486#had_phosphatase_active_site`). Consistent with these substitutions (and with `GPAT6` `D200K` mutagenesis in [PMID:20551224]), Yang et al. 2012 ([PMID:22864585]) demonstrated that `GPAT1` yields **lysophosphatidic acid (LPA)** rather than monoacylglycerol (MAG) and lacks phosphatase activity.
+  3. **Mitochondrial localization & in vivo biological role**: `GPAT1` is an integral multi-pass mitochondrial membrane protein imported into mitochondria with leader-peptide processing ([PMID:12897259], [PMID:36454754]). `gpat1` single mutants suffer perturbed tapetal ER/secretion, tapetum degeneration defects, massive microspore/pollen developmental arrest, and impaired male gametophytic competitiveness ([PMID:12897259]), without changes in leaf/seed/flower cutin or suberin polyesters ([PMID:22864585]). Together with redundant mitochondrial paralog `GPAT2` (`AT1G02390`), `GPAT1`-derived LPA binds directly to the auxin efflux carrier `PIN1` to regulate `PIN1` vesicular trafficking, polar auxin gradients, and embryonic/postembryonic development ([PMID:36454754]); pleiotropic cuticle and secondary cell wall alterations in `gpat1 gpat2` double mutants ([PMID:41003744]) arise downstream of severe mitochondrial lipid and developmental defects.
+
+## Review Decisions on Existing GOA Annotations (16 rows) & Upstream Source Defects
+- **`ACCEPT` (9 rows)**:
+  - `GO:0090447` (*glycerol-3-phosphate 2-O-acyltransferase activity*; IBA + IDA [PMID:22864585]).
+  - `GO:0005739` (*mitochondrion*; IDA [PMID:12897259], IEA, ISM) and `GO:0016020` (*membrane*; IBA, IDA [PMID:12897259], IEA) — note `mitochondrion` (`GO:0005739`) is not a subclass of `membrane` (`GO:0016020`) in GO, so both are retained as `ACCEPT`.
+  - `GO:0008654` (*phospholipid biosynthetic process*; IDA [PMID:36454754]): Mitochondrial `GPAT1` synthesizes the anionic lysophospholipid LPA in planta ([PMID:36454754]).
+- **`MODIFY` (1 row)**:
+  - `GO:0004366` (*glycerol-3-phosphate O-acyltransferase activity*; IEA `EC:2.3.1.15` / `RHEA:15325`) -> `GO:0090447` (*glycerol-3-phosphate 2-O-acyltransferase activity*): Regiospecificity correction from *sn*-1 (`EC 2.3.1.15`) to experimentally demonstrated *sn*-2 (`EC 2.3.1.198`) ([PMID:22864585]); upstream `UNIPROT` `EC:2.3.1.15` and `CC:FUNCTION` (`acyl-ACP` / `sn-1`) recorded as `source_defects`.
+- **`TOO_GENERAL` (1 row)**:
+  - `GO:0016746` (*acyltransferase activity*; IEA `InterPro:IPR002123`): Broad superfamily term subsumed by `ACCEPT`ed `GO:0090447`.
+- **`KEEP_AS_NON_CORE` (1 row)**:
+  - `GO:0048235` (*pollen sperm cell differentiation*; IMP [PMID:12897259]): Downstream developmental phenotype of mitochondrial LPA deficiency in tapetum and microspores.
+- **`MARK_AS_OVER_ANNOTATED` (1 row)**:
+  - `GO:0160062` (*cutin-based cuticle development*; IGI [PMID:41003744]): Indirect pleiotropic consequence in severely compromised `gpat1 gpat2` double mutants; single `gpat1` mutants have normal polyester profiles ([PMID:22864585]) and mitochondrial `GPAT1` does not catalyze epidermal cutin monomer synthesis.
+- **`REMOVE` (3 rows)**:
+  - `GO:0016791` (*phosphatase activity*; IBA `PTN000772335`): Over-propagated by PAINT across `PTN007649196`; `GPAT1` substituted `D197 -> S283` and `K178 -> S264` and is experimentally phosphatase-negative ([PMID:22864585]).
+  - `GO:0010143` (*cutin biosynthetic process*; IBA `PTN000772335`): Over-propagated by PAINT from the `GPAT4/6/8` cutin clade; `GPAT1` is mitochondrial and `gpat1` has no cutin chemical phenotype ([PMID:22864585]).
+  - `GO:0016024` (*CDP-diacylglycerol biosynthetic process*; IEA `UniPathway:UPA00557`): Automated mapping from UniProt's outdated `EC=2.3.1.15` de novo *sn*-1 glycerolipid pathway assignment ([PMID:22864585]).

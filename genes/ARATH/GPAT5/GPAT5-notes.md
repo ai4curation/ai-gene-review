@@ -1,0 +1,23 @@
+# Curation Notes for *Arabidopsis thaliana* `GPAT5` (`UniProtKB:Q9CAY3`)
+
+## Summary & Phylogenetic Context (`PANTHER:PTHR15486`)
+- **Gene / Accession**: *Arabidopsis thaliana* `GPAT5` (`AT3G11430`; `UniProtKB:Q9CAY3`, 502 aa, sequence version 1).
+  - **Accession / Subfamily Resolution Note**: In UniProt and PANTHER 19.0, `UniProtKB:Q9FZ22` (`PTHR15486:SF62`) is mitochondrial `GPAT2` (`AT1G02390`), whereas genuine suberin-biosynthetic *Arabidopsis* `GPAT5` (`AT3G11430`, Beisson et al. 2007 `PMID:17259262`) is **`UniProtKB:Q9CAY3`** in **`PANTHER:PTHR15486:SF80`** (*GLYCEROL-3-PHOSPHATE ACYLTRANSFERASE 5-RELATED*; nested in the `GPAT5`/`GPAT7` suberin clade `PANTHER:PTN000772349` under Tracheophyta Branch A `PANTHER:PTN007649196`). Verified primary PubMed IDs: **`PMID:17259262`** (Beisson et al. 2007 *Plant Cell*), **`PMID:17991776`** (Li et al. 2007 *PNAS*), **`PMID:20551224`** (Yang et al. 2010 *PNAS*), and **`PMID:22864585`** (Yang et al. 2012 *Plant Physiol*).
+- **Catalytic Architecture & Natural Loss of HAD Phosphatase Activity**:
+  1. **Active C-terminal PlsC *sn*-2 acyltransferase domain**: Retains the intact Block I catalytic dyad (`300-HRTLMD-305`: `H300`, `R301`, `D305`) and Block III G3P-binding pocket (`362-CPEGTTCR-369`: `E364`, `G365`, `T366`, `R369`; `PANTHER:PTHR15486#plsc_acyltransferase_active_site`). `GPAT5` esterifies saturated very-long-chain (C20–C24, peaking at C22:0) unsubstituted, ω-hydroxy, and α,ω-dicarboxylic acyl-CoAs predominantly to the ***sn*-2 position** of *sn*-glycerol-3-phosphate (`EC 2.3.1.198`, `GO:0090447`) ([PMID:20551224], [PMID:22864585]).
+  2. **Substituted N-terminal pseudo-HAD domain (`EFEGT` / `V167` / `K182`)**: Unlike bifunctional `GPAT4`/`GPAT6`/`GPAT8`, `GPAT5` naturally substituted all four HAD-like phosphatase catalytic residues (`27-DLDGT-31 -> 16-EFEGT-20` [`D27->E16`, `D29->E18`], Motif II `K178 -> V167`, and Motif III Mg²⁺-coordinating `D197 -> K182`; `PANTHER:PTHR15486#had_phosphatase_active_site`). Consequently, `GPAT5` has **zero intrinsic phosphatase activity** in both yeast microsomes and wheat-germ cell-free translation assays, producing **2-acyl-LPA** rather than 2-MAG ([PMID:20551224], [PMID:22864585]).
+  3. **Physiological role in root and seed-coat suberin biogenesis**: Expressed in root specialization/endodermal zones, hypocotyls, anthers, and seed-coat outer integument, `GPAT5` is essential for incorporating C22:0/C24:0 fatty acids, ω-hydroxy fatty acids, and α,ω-dicarboxylic acids into aliphatic suberin; `gpat5-1` and `gpat5-2` knockouts display a 50% reduction in root aliphatic suberin, several-fold loss of C22/C24 seed-coat suberin monomers, elevated seed-coat tetrazolium permeability, and salt-stress hypersensitivity, with **no** defect in membrane/storage glycerolipids or leaf cutin ([PMID:17259262]).
+
+## Review Decisions on Existing GOA Annotations (10 rows) & Upstream Source Defects
+- **`ACCEPT` (5 rows)**:
+  - `GO:0090447` (*glycerol-3-phosphate 2-O-acyltransferase activity*; IBA + IDA [PMID:22864585]).
+  - `GO:0010345` (*suberin biosynthetic process*; IMP [PMID:17259262]).
+  - `GO:0016020` (*membrane*; IBA + IEA): Integral multi-pass membrane protein (`TRANSMEM 31..51`, `237..257`; microsomal activity in [PMID:12897259], [PMID:20551224]).
+- **`MODIFY` (1 row)**:
+  - `GO:0004366` (*glycerol-3-phosphate O-acyltransferase activity*; IEA `EC:2.3.1.15` / `RHEA:15325`) -> `GO:0090447` (*glycerol-3-phosphate 2-O-acyltransferase activity*): Regiospecificity correction from *sn*-1 (`EC 2.3.1.15`) to *sn*-2 (`EC 2.3.1.198`) ([PMID:20551224], [PMID:22864585]); upstream `UNIPROT` `EC:2.3.1.15` and `CC:FUNCTION` (`acyl-ACP` / `sn-1`) recorded as `source_defects`.
+- **`TOO_GENERAL` (1 row)**:
+  - `GO:0016746` (*acyltransferase activity*; IEA `InterPro:IPR002123`): Subsumed by `ACCEPT`ed `GO:0090447`.
+- **`REMOVE` (3 rows)**:
+  - `GO:0016791` (*phosphatase activity*; IBA `PTN000772335`): Over-propagated by PAINT across `PTN007649196`; `GPAT5` substituted `D27->E16` and `D197->K182` and is experimentally phosphatase-inactive ([PMID:20551224], [PMID:22864585]).
+  - `GO:0010143` (*cutin biosynthetic process*; IBA `PTN000772335`): Over-propagated by PAINT from `GPAT4/6/8`; `GPAT5` is not expressed in leaves/stems and functions specifically in root and seed-coat suberin biosynthesis ([PMID:17259262]).
+  - `GO:0016024` (*CDP-diacylglycerol biosynthetic process*; IEA `UniPathway:UPA00557`): Automated mapping from UniProt's outdated `EC=2.3.1.15` pathway assignment; `gpat5` mutants have unaltered membrane and storage glycerolipids ([PMID:17259262], [PMID:22864585]).
