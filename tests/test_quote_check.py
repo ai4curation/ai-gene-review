@@ -4,19 +4,20 @@ They run against frozen copies of real files (UniProt flat files, cached Reactom
 entries, cached publications), so they exercise the same matcher validation uses.
 """
 
+import subprocess
 from pathlib import Path
 
 import pytest
 import yaml
 
 from ai_gene_review.validation import reference_titles
-from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.quote_check import (
     Outcome,
     Quote,
     check_document,
     check_quote,
     default_files,
+    files_with_quotes,
     iter_quotes,
     main,
     validate_quote_sources_exist,
@@ -153,14 +154,67 @@ def test_wrong_reference_title_fails(tmp_path, monkeypatch, capsys):
     assert "Reference title mismatch (PMID:1)" in capsys.readouterr().out
 
 
-def test_default_scope_covers_every_non_gene_review_kind():
-    """The gate reaches shared review kinds, sidecars and shadow issues."""
-    rel = {p.relative_to(PROJECT_ROOT).as_posix() for p in default_files()}
-    for prefix in ("modules/", "interpro/panther/", "interpro/pfam/", "gocams/", "rules/", "projects/", "issues/"):
-        assert any(r.startswith(prefix) for r in rel), prefix
-    assert not any(r.endswith("-ai-review.yaml") and r.startswith("genes/") for r in rel)
-    assert not any("recapitulation-experiment" in r for r in rel)
-    assert "genes/PSEPK/BenR/BenR-regulatory-evidence.yaml" in rel
+@pytest.fixture
+def repo(tmp_path: Path) -> Path:
+    """A git repository with one tracked, one new and one ignored file, and one of each other kind."""
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    quote = "supporting_text: q\n"
+    for name, text in {
+        ".gitignore": "ignored/\n",
+        "modules/a.yaml": quote,
+        "analysis/audit/deep/ledger.json": '{"supporting_text": "q"}',
+        "genes/human/X/X-ai-review.yaml": quote,
+        "genes/human/X/X-ai-review-CURATED.yaml": quote,
+        "genes/human/X/X-goa.yaml": "rows: []\n",
+        "new-kind/titles.yml": "- id: PMID:1\n  title: t\n",
+        "ignored/b.yaml": quote,
+        "tests/input/broken.yaml": quote,
+        "pages/copy.yaml": quote,
+        "signed_excerpts/PMID_1.yaml": "title: t\n",
+        "notes.md": quote,
+    }.items():
+        (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / name).write_text(text)
+    subprocess.run(["git", "add", "modules"], cwd=tmp_path, check=True)
+    return tmp_path
+
+
+def test_default_scope_is_every_data_file_with_a_quote_or_title(repo: Path):
+    """Files are found by content, so a new kind or folder needs no entry anywhere."""
+    assert [p.relative_to(repo).as_posix() for p in default_files(repo)] == [
+        "analysis/audit/deep/ledger.json",
+        "genes/human/X/X-ai-review-CURATED.yaml",
+        "modules/a.yaml",
+        "new-kind/titles.yml",
+    ]
+    reviews = set(files_with_quotes(repo)) - set(default_files(repo))
+    assert [p.name for p in reviews] == ["X-ai-review.yaml"]
+
+
+def test_scope_outside_a_git_repository_is_an_error(tmp_path: Path):
+    with pytest.raises(RuntimeError, match="git grep failed"):
+        files_with_quotes(tmp_path)
+
+
+def test_main_reads_json_and_several_yaml_documents(tmp_path: Path, capsys):
+    (tmp_path / "a.json").write_text('[{"id": "PMID:1", "findings": [{"supporting_text": 5}]}, {"supporting_text": "x"}]')
+    (tmp_path / "b.yaml").write_text("supporting_text: x\n---\nsupporting_text: y\n")
+    (tmp_path / "bad.json").write_text("{")
+    assert main([str(tmp_path / n) for n in ("a.json", "b.yaml", "bad.json")]) == 1
+    out = capsys.readouterr().out
+    assert "3 citing something that cannot be read" in out
+    assert "bad.json: not valid JSON" in out
+
+
+def test_quote_takes_the_nearest_enclosing_source():
+    doc = {
+        "id": "PMID:1",
+        "claim": {"id": "claim-1", "evidence": {"supporting_text": "a"}},
+        "other": {"reference_id": "PMID:2", "context": {"supporting_text": "b"}},
+        "term": {"reference_id": "GO:0003677", "supporting_text": "c"},
+    }
+    assert [(q.reference_id, q.text) for q in iter_quotes(doc)] == [
+        ("PMID:1", "a"), ("PMID:2", "b"), ("GO:0003677", "c")]
 
 
 def test_main_reports_unparseable_yaml_and_fails(tmp_path: Path, capsys):

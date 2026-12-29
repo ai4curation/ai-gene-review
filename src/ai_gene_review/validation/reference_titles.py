@@ -69,8 +69,6 @@ def validate_reference_titles(
 
     A no-op when the reference validator is not installed.
     """
-    if not isinstance(doc, dict):
-        return []
     refs = list(dict.fromkeys(iter_reference_titles(doc)))  # de-dupe, keep order
     if not refs:
         return []

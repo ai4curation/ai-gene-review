@@ -25,10 +25,10 @@ just quote-truncation-audit modules/notch_signaling.yaml
 
 ### Scope
 
-With no arguments the audit scans `quote_check`'s default globs **plus**
+With no arguments the audit scans `quote_check`'s default files **plus**
 `genes/*/*/*-ai-review.yaml`.
 
-Gene reviews are deliberately outside `quote_check.DEFAULT_GLOBS`, on the grounds
+Gene reviews are deliberately outside `quote_check.default_files`, on the grounds
 that `validator.py` already checks their quotes. That rationale does not carry over
 here: `validator.py` checks whether a gene-review quote *matches* its source, and
 nothing checks whether it was *cut*. Inheriting the narrower scope silently excluded

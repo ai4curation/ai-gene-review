@@ -1801,7 +1801,7 @@ validate-changed *files:
     echo "✓ All changed files passed validation."
 
 # Check every supporting_text quote outside gene reviews against its source
-# (modules, family reviews, GO-CAM reviews, rules, projects; see
+# (every YAML and JSON file that holds one; see
 # ai_gene_review.validation.quote_check). Every failure is an error. Pass files to narrow it.
 # Example: just validate-quotes
 #          just validate-quotes modules/notch_signaling.yaml

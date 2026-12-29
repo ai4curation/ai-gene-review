@@ -8,6 +8,7 @@ smaller CI question: if a PR edits, deletes, or renames a source that existing
 from __future__ import annotations
 
 import argparse
+import json
 import subprocess
 import sys
 from collections import defaultdict
@@ -19,13 +20,13 @@ import yaml
 
 from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.quote_check import (
-    DEFAULT_GLOBS,
-    EXCLUDED_PARTS,
     Outcome,
     Quote,
     QuoteResult,
     check_quote,
+    files_with_quotes,
     iter_quotes,
+    load_document,
 )
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
@@ -72,10 +73,6 @@ def _repo_relative(path: Path, project_root: Path) -> Path:
     if not path.is_absolute():
         return path
     return path.resolve(strict=False).relative_to(project_root.resolve(strict=False))
-
-
-def _excluded(path: Path) -> bool:
-    return any(part in EXCLUDED_PARTS for part in path.parts)
 
 
 def normalize_reference_id(reference_id: str | None) -> str | None:
@@ -140,8 +137,6 @@ def reference_ids_for_source(path: Path, project_root: Path = PROJECT_ROOT) -> s
     ['PMID:1', 'file:signed_excerpts/PMID_1.yaml']
     """
     rel = _repo_relative(path, project_root)
-    if _excluded(rel):
-        return set()
     rel_posix = rel.as_posix()
     refs = {f"file:{rel_posix}"}
 
@@ -171,19 +166,8 @@ def reference_ids_for_source(path: Path, project_root: Path = PROJECT_ROOT) -> s
 
 
 def default_citing_files(project_root: Path = PROJECT_ROOT) -> list[Path]:
-    """Return curated YAML files whose quotes are checked by repo validators."""
-    files = {
-        path
-        for pattern in DEFAULT_GLOBS
-        for path in project_root.glob(pattern)
-        if not _excluded(path)
-    }
-    files.update(
-        path
-        for path in project_root.glob("genes/*/*/*-ai-review.yaml")
-        if not _excluded(path)
-    )
-    return sorted(files)
+    """Return curated YAML and JSON files whose quotes are checked by repo validators."""
+    return files_with_quotes(project_root)
 
 
 def parse_name_status_z(output: bytes) -> list[SourceChange]:
@@ -264,8 +248,6 @@ def check_incoming_quotes(
 
     for path in citing_files or default_citing_files(project_root):
         rel = _repo_relative(path, project_root)
-        if _excluded(rel):
-            continue
         text = path.read_text(encoding="utf-8")
         if "supporting_text" not in text:
             continue
@@ -278,10 +260,10 @@ def check_incoming_quotes(
             {source for ref in matched_refs for source in by_ref[ref]}
         )
         try:
-            data = yaml.safe_load(text)
-        except yaml.YAMLError as exc:
+            data = load_document(path)
+        except (yaml.YAMLError, json.JSONDecodeError) as exc:
             issues.extend(
-                IncomingQuoteParseError(rel, source, f"not valid YAML: {exc}")
+                IncomingQuoteParseError(rel, source, f"not valid {path.suffix[1:].upper()}: {exc}")
                 for source in changed_sources
             )
             continue

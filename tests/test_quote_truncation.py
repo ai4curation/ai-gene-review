@@ -13,6 +13,8 @@ a line wrap, and a quote that merely ends at a real hyphenated token boundary.
 
 from __future__ import annotations
 
+import subprocess
+
 import pytest
 
 from ai_gene_review.validation.quote_truncation import (
@@ -307,9 +309,10 @@ def test_audit_scope_includes_gene_reviews(tmp_path) -> None:
     """
     gene = tmp_path / "genes" / "yeast" / "ACO1"
     gene.mkdir(parents=True)
-    (gene / "ACO1-ai-review.yaml").write_text("id: P19414\n")
+    (gene / "ACO1-ai-review.yaml").write_text("supporting_text: q\n")
     (tmp_path / "modules").mkdir()
-    (tmp_path / "modules" / "m.yaml").write_text("id: m\n")
+    (tmp_path / "modules" / "m.yaml").write_text("supporting_text: q\n")
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
     found = audit_files(tmp_path)
     assert gene / "ACO1-ai-review.yaml" in found
     assert tmp_path / "modules" / "m.yaml" in found

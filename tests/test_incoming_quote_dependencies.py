@@ -333,25 +333,6 @@ def test_signed_excerpt_change_rechecks_the_quotes_it_verified(
     ]
 
 
-def test_changed_snapshot_source_is_excluded(tmp_path: Path):
-    source = _write_text(
-        tmp_path / "recapitulation-experiment/source.md",
-        "changed",
-    )
-    record = _write_yaml(
-        tmp_path / "modules/affected.yaml",
-        _record("file:recapitulation-experiment/source.md", "old"),
-    )
-
-    issues = check_incoming_quotes(
-        [SourceChange("M", source.relative_to(tmp_path))],
-        project_root=tmp_path,
-        citing_files=[record],
-    )
-
-    assert issues == []
-
-
 def test_unaffected_consumers_are_not_rechecked(tmp_path: Path):
     changed = _write_text(tmp_path / "sources/changed.md", "changed")
     unchanged = _write_text(tmp_path / "sources/unchanged.md", "unchanged")
@@ -394,23 +375,21 @@ def test_changed_web_page_rechecks_quotes_under_either_spelling(tmp_path: Path, 
     assert [i.record_path for i in issues] == [Path("genes/human/X/X-ai-review.yaml")]
 
 
-def test_broken_incoming_quotes_block_and_snapshots_are_excluded(tmp_path: Path):
+def test_json_and_archived_records_are_rechecked_like_any_other(tmp_path: Path):
     source = _write_text(tmp_path / "sources/changed.md", "changed")
-    module = _write_yaml(
-        tmp_path / "modules/m.yaml", _record("file:sources/changed.md", "invented quote")
-    )
-    snapshot = _write_yaml(
-        tmp_path / "recapitulation-experiment/frozen.yaml",
-        _record("file:sources/changed.md", "invented quote"),
-    )
+    records = [
+        _write_yaml(tmp_path / "archive/frozen.yaml", _record("file:sources/changed.md", "invented quote")),
+        _write_text(
+            tmp_path / "analysis/ledger.json",
+            '[{"reference_id": "file:sources/changed.md", "supporting_text": "invented quote"}]',
+        ),
+    ]
 
     issues = check_incoming_quotes(
-        [SourceChange("M", source.relative_to(tmp_path))],
-        project_root=tmp_path,
-        citing_files=[module, snapshot],
+        [SourceChange("M", source.relative_to(tmp_path))], project_root=tmp_path, citing_files=records
     )
 
-    assert [i.record_path for i in issues] == [Path("modules/m.yaml")]
+    assert [i.record_path for i in issues] == [Path("archive/frozen.yaml"), Path("analysis/ledger.json")]
 
 
 def test_parse_name_status_z_handles_edit_delete_and_rename():

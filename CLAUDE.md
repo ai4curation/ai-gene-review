@@ -932,11 +932,12 @@ citation. A paper must be cached in `publications/` for its quotes and its title
 checked; a reference PubMed has deleted needs a `reference_review.replacement`, and its
 title is then checked against the replacement.
 
-The same checks apply to every other YAML kind that carries quotes: modules,
-family reviews, GO-CAM reviews, rules and projects. `just validate-quotes`
-(`src/ai_gene_review/validation/quote_check.py`) finds every `supporting_text`,
-whether its source is named by `source_id`, `reference_id`, `reference` or the
-enclosing `references[].id`. It runs on every PR, not only when the quoting file
+The same checks apply to every other YAML and JSON file that carries quotes, whatever
+its folder: modules, family reviews, GO-CAM reviews, rules, projects, audit ledgers and
+evidence files. `just validate-quotes`
+(`src/ai_gene_review/validation/quote_check.py`) finds every `supporting_text`. Its
+source is the `source_id`, `reference_id` or `reference` beside it, or the nearest
+enclosing one. It runs on every PR, not only when the quoting file
 changes, because a quote breaks when its *source* changes: editing a gene review
 can break a family review or module that quotes it, so re-run it after rewriting
 any file that others cite. It also checks that each recorded reference `title` is the

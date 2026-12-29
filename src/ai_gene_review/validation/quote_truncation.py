@@ -55,6 +55,7 @@ are not this check's business:
 from __future__ import annotations
 
 import argparse
+import json
 import re
 from dataclasses import dataclass
 from enum import Enum
@@ -70,10 +71,10 @@ from ai_gene_review.validation.local_source_text import (
     source_renderings,
 )
 from ai_gene_review.validation.quote_check import (
-    EXCLUDED_PARTS,
-    default_files,
+    files_with_quotes,
     iter_quotes,
     literature_prefix,
+    load_document,
 )
 from ai_gene_review.validation.supporting_text import _cached_text
 
@@ -272,27 +273,15 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
 # --------------------------------------------------------------------------- #
 
 
-#: Gene reviews, which ``quote_check.DEFAULT_GLOBS`` deliberately omits.
-GENE_REVIEW_GLOB = "genes/*/*/*-ai-review.yaml"
-
-
 def audit_files(project_root: Path = PROJECT_ROOT) -> list[Path]:
     """Every file this audit scans: ``quote_check``'s default scope plus gene reviews.
 
-    ``quote_check`` leaves ``*-ai-review.yaml`` out of its defaults on the grounds that
-    ``validator.py`` already checks those quotes. That rationale does not carry over
-    here: ``validator.py`` checks whether a gene-review quote *matches* its source, and
-    nothing checks whether it was *cut*. Inheriting the narrower scope would silently
-    exclude the largest holder of ``supporting_text`` in the repository while reporting
-    a count as if it covered everything.
+    ``quote_check`` leaves ``*-ai-review.yaml`` out of its defaults because
+    ``validator.py`` already checks those quotes. ``validator.py`` checks whether a
+    gene-review quote *matches* its source, and nothing checks whether it was *cut*, so
+    this audit reads them too.
     """
-    files = set(default_files(project_root))
-    files.update(
-        path
-        for path in project_root.glob(GENE_REVIEW_GLOB)
-        if not any(part in EXCLUDED_PARTS for part in path.parts)
-    )
-    return sorted(files)
+    return files_with_quotes(project_root)
 
 
 def source_renderings_for(
@@ -334,8 +323,8 @@ def scan_document(path: Path, project_root: Path = PROJECT_ROOT) -> list[Finding
     first one would report a partial count as though it were complete.
     """
     try:
-        data = yaml.safe_load(path.read_text())
-    except yaml.YAMLError:
+        data = load_document(path)
+    except (yaml.YAMLError, json.JSONDecodeError):
         return []
     findings: list[Finding] = []
     for quote in iter_quotes(data):

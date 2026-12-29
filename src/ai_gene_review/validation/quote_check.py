@@ -40,6 +40,8 @@ exactly when it would pass in a gene review.
 from __future__ import annotations
 
 import argparse
+import json
+import subprocess
 import sys
 from collections import Counter
 from dataclasses import dataclass
@@ -71,32 +73,25 @@ from ai_gene_review.validation.supporting_text import (
     is_unfetchable,
 )
 from ai_gene_review.validation.validation_report import ValidationReport, ValidationSeverity
-from ai_gene_review.yaml_utils import safe_load
+from ai_gene_review.yaml_utils import SafeLoader
 
-#: Document kinds checked by ``just validate-quotes``: every committed YAML that
-#: carries quotes and is not a gene review, including regulatory-evidence sidecars.
-#: Prediction reviews are covered by
-#: ``prediction_evidence`` and are listed so the census is complete.
-DEFAULT_GLOBS = (
-    "modules/**/*.yaml",
-    "interpro/*/*/*-review.yaml",
-    "gocams/*/*-review.yaml",
-    "rules/**/*.yaml",
-    "models/**/*.yaml",
-    "projects/**/*.yaml",
-    "genes/*/*/*-predictions-review.yaml",
-    "genes/*/*/*-regulatory-evidence.yaml",
-    "genes/*/*/*-reference-findings.yaml",
-    "issues/*/*/issue.yaml",
-    "src/ai_gene_review/data/imodulon_assays/*.yaml",
-)
+#: What the default scope reads: every YAML and JSON file in the repository that holds a
+#: quote or a reference title, whatever its kind or folder.
+FILE_TYPES = ("*.yaml", "*.yml", "*.json")
+_HOLDS_QUOTES = r"supporting_text|title\"?:"
 
-#: Directories excluded from the default scope: frozen experiment snapshots whose
-#: ``file:`` ids were written relative to a copied tree, not to this repository.
-EXCLUDED_PARTS = ("recapitulation-experiment",)
+#: Folders whose files cite no evidence of their own: test fixtures, many of them wrong on
+#: purpose; generated output, whose sources are checked instead; and ``signed_excerpts``,
+#: which are themselves a source that quotes are checked against.
+NOT_EVIDENCE = ("tests", "pages", "app", "signed_excerpts")
 
 #: Keys that name the source of the ``supporting_text`` beside them, in priority order.
 REFERENCE_KEYS = ("reference_id", "source_id", "reference")
+
+
+def _names_source(value: Any) -> bool:
+    """True for an id that a quote can be checked against, unlike a term or node id."""
+    return isinstance(value, str) and (local_prefix(value) is not None or reads(value))
 
 
 class Outcome(str, Enum):
@@ -138,28 +133,31 @@ def iter_quotes(data: Any) -> Iterator[Quote]:
     """Yield every non-empty ``supporting_text`` in *data* with the id it cites.
 
     The cited id is the first of ``reference_id`` / ``source_id`` / ``reference``
-    on the same mapping. A mapping with none of them inherits the ``id`` of the
-    nearest enclosing ``references[]`` entry (``references[].findings[]``); a
-    quote with no id at all is yielded with ``reference_id=None``.
+    on the same mapping, or its ``id`` when that names a source. A mapping with none
+    of them takes the nearest enclosing id that names a source; a quote with no id at
+    all is yielded with ``reference_id=None``.
 
     >>> doc = {
     ...   "references": [{"id": "file:x.md", "findings": [{"supporting_text": "a"}]}],
     ...   "evidence": [{"source_id": "PMID:1", "supporting_text": "b"}],
     ...   "gaps": [{"provenance": [{"reference_id": "Reactome:R-1", "supporting_text": "c"}]}],
     ...   "orphan": {"supporting_text": "d"},
+    ...   "ledger": [{"id": "PMID:2", "findings": [{"id": "claim-1", "supporting_text": "e"}]}],
     ... }
     >>> [(q.path, q.reference_id, q.text) for q in iter_quotes(doc)]
     ... # doctest: +NORMALIZE_WHITESPACE
     [('references[0].findings[0].supporting_text', 'file:x.md', 'a'),
      ('evidence[0].supporting_text', 'PMID:1', 'b'),
      ('gaps[0].provenance[0].supporting_text', 'Reactome:R-1', 'c'),
-     ('orphan.supporting_text', None, 'd')]
+     ('orphan.supporting_text', None, 'd'),
+     ('ledger[0].findings[0].supporting_text', 'PMID:2', 'e')]
     """
 
     def walk(node: Any, path: str, inherited: Optional[str]) -> Iterator[Quote]:
         if isinstance(node, dict):
             own = next(
-                (node[k] for k in REFERENCE_KEYS if isinstance(node.get(k), str)), None
+                (node[k] for k in REFERENCE_KEYS if isinstance(node.get(k), str)),
+                node["id"] if _names_source(node.get("id")) else None,
             )
             text = node.get("supporting_text")
             if isinstance(text, str) and text.strip():
@@ -179,7 +177,9 @@ def iter_quotes(data: Any) -> Iterator[Quote]:
                             rid if isinstance(rid, str) else None,
                         )
                     continue
-                yield from walk(value, f"{path}.{key}" if path else str(key), inherited)
+                yield from walk(
+                    value, f"{path}.{key}" if path else str(key), own if _names_source(own) else inherited
+                )
         elif isinstance(node, list):
             for i, value in enumerate(node):
                 yield from walk(value, f"{path}[{i}]", inherited)
@@ -278,15 +278,28 @@ def format_result(path: Path, result: QuoteResult) -> str:
     return f"❌ ERROR {path}: {q.path} [{q.reference_id}] {result.detail}"
 
 
+def files_with_quotes(project_root: Path = PROJECT_ROOT) -> List[Path]:
+    """Every YAML and JSON file with a quote or a reference title, gene reviews included.
+
+    Reads tracked files and new ones that are not git-ignored.
+    """
+    found = subprocess.run(
+        ["git", "grep", "-lzE", "--untracked", _HOLDS_QUOTES, "--", *FILE_TYPES],
+        cwd=project_root, capture_output=True, text=True,
+    )
+    if found.returncode not in (0, 1):  # 1: no file matches
+        raise RuntimeError(f"git grep failed in {project_root}: {found.stderr.strip()}")
+    paths = (Path(name) for name in found.stdout.split("\0") if name)
+    return sorted(project_root / p for p in paths if p.parts[0] not in NOT_EVIDENCE)
+
+
 def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
-    """The files ``just validate-quotes`` checks when none are given."""
-    files = {
-        path
-        for pattern in DEFAULT_GLOBS
-        for path in project_root.glob(pattern)
-        if not any(part in EXCLUDED_PARTS for part in path.parts)
-    }
-    return sorted(files)
+    """The files ``just validate-quotes`` checks when none are given.
+
+    Gene reviews are left out: ``just validate`` makes the same checks on them.
+    """
+    reviews = set(project_root.glob("genes/*/*/*-ai-review.yaml"))
+    return [path for path in files_with_quotes(project_root) if path not in reviews]
 
 
 @dataclass(frozen=True)
@@ -297,11 +310,20 @@ class FileResult:
     title_errors: List[str]
 
 
+def load_document(path: Path) -> Any:
+    """Read a YAML or JSON file; a YAML file of several documents becomes a list of them."""
+    text = path.read_text(encoding="utf-8")
+    if path.suffix == ".json":
+        return json.loads(text)
+    documents = list(yaml.load_all(text, Loader=SafeLoader))
+    return documents[0] if len(documents) == 1 else documents
+
+
 def _check_file(path: Path) -> Union[FileResult, str]:
     """Check one file, or return the YAML error text if it cannot be parsed."""
     try:
-        data = safe_load(path.read_text())
-    except yaml.YAMLError as exc:  # reported by main, which keeps checking the rest
+        data = load_document(path)
+    except (yaml.YAMLError, json.JSONDecodeError) as exc:  # reported by main, which keeps checking the rest
         return str(exc)
     return FileResult(check_document(data), validate_reference_titles(data))
 
@@ -321,7 +343,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     unparseable: List[Path] = []
     for path, checked in zip(files, ordered_map(_check_file, files, build_supporting_text_validator)):
         if isinstance(checked, str):
-            print(f"❌ ERROR {path}: not valid YAML, so its quotes cannot be checked: {checked}")
+            print(f"❌ ERROR {path}: not valid {path.suffix[1:].upper()}, so its quotes cannot be checked: {checked}")
             unparseable.append(path)
             continue
         shown = Path(repo_path(path) or path)
