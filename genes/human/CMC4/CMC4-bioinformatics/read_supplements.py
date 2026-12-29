@@ -74,6 +74,7 @@ def main():
     )
     xlsx_excerpt(bioid, 29568061, "a", 6, 43, (1, 2, 5, 14))
     xlsx_excerpt(bioid, 29568061, "c", 6, 5890, (1, 2, 3, 4, 5, 13, 15))
+    xlsx_excerpt(bioid, 29568061, "c", 6, 5890, (1, 3, 9, 10, 11, 12))
     bioid.close()
 
     mitocop = openpyxl.load_workbook(
