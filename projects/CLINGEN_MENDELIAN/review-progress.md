@@ -9532,3 +9532,277 @@ def verify(queue, project, journal=None, proof_text=None):
 if __name__ == '__main__':
     print(json.dumps(verify(json.loads(Path(QUEUE).read_text()), Path(PROJECT).read_text(), Path(JOURNAL).read_bytes())))
 ```
+
+
+<a id="completion-checkpoint-792-2026-12-29-112319-utc"></a>
+
+## Completion checkpoint 792 (2026-12-29T11:23:19Z)
+
+This checkpoint publishes existing ROOT acceptances for AP1B1 and AP1S1, bringing the public total to 792 of 2,876 (2084 remaining). It awards no additional gene acceptance.
+
+**AP1B1**: [merged review](https://github.com/ai4curation/ai-gene-review/pull/10845), [exact-head approval](https://github.com/ai4curation/ai-gene-review/pull/10845#pullrequestreview-6543155573), [PR Build](https://github.com/ai4curation/ai-gene-review/actions/runs/52495537010). Approved, PR-tested and actually merged trees are identical. ROOT verified all 12 delivered files, 57 source/authoring union files and 75 validation inputs at the three revisions before awarding one gene delivery. Scientific uncertainties remain explicit in the review. DRAFT review includes six UNDECIDED contexts and OPEN source requests. Six documented validator warnings remain; no new annotation or direct beta1 phospholipid activity was asserted. The 95 target cached quotations are separately validated; the hosted default quote corpus excludes gene review YAML. No independent actual-main push CI result is inferred from the successful exact-tree PR checks.
+
+**AP1S1**: [merged review](https://github.com/ai4curation/ai-gene-review/pull/10852), [exact-head approval](https://github.com/ai4curation/ai-gene-review/pull/10852#pullrequestreview-6544000978), [PR Build](https://github.com/ai4curation/ai-gene-review/actions/runs/52507907687). Approved, PR-tested and actually merged trees are identical. ROOT verified all 7 delivered files, 64 source/authoring union files and 84 validation inputs at the three revisions before awarding one gene delivery. Two core functions, thirteen propagation assessments and four sequence-checked residue claims are retained; unresolved evidence remains explicit. DRAFT review includes four UNDECIDED contexts and OPEN source requests. One validator warning remains because annotation quotations use primary sources rather than the available deep-research summaries. No NEW process was asserted. The 127 target quotations and twelve residue checks were directly validated; the hosted default quote corpus excludes gene review YAML. No independent actual-main push success is inferred from successful exact-tree PR checks.
+
+Historical receipt and source hashes are recorded in the queue entry. Default corpus quote checks exclude gene review YAMLs; target quote counts are separately attributed. A successful PR run does not imply execution of skipped general tests or an actual-main push success. Reproduce the byte/ancestry checks with the existing project Python runtime and complete required connecting paths; retrieve missing required history through the checkout owner only if an endpoint or connecting path is unavailable.
+
+```python
+"""Portable read-only tracker proof template v4; ROOT compiler pins CONFIG at finalization.
+Requires the existing project Python runtime (PyYAML) and complete required connecting Git paths.
+No fetch, network, cache, environment, index, or checkout mutation is performed.
+Hosted scope is a pinned historical observation, not a fresh CI rerun.
+"""
+import collections
+import hashlib
+import json
+import subprocess
+from pathlib import Path
+import yaml
+CONFIG = {'baseline': 'db434107f08b3c4d4b821a60aa06bc1f3537499a',
+ 'cutoff': '106f3a6712bbf950b50cc6239edf030a54d49848',
+ 'target': 792,
+ 'genes': ['AP1B1', 'AP1S1'],
+ 'ordinals': {'AP1B1': 791, 'AP1S1': 792},
+ 'paths': ['projects/CLINGEN_MENDELIAN.md',
+           'projects/CLINGEN_MENDELIAN/publication-queue.json',
+           'projects/CLINGEN_MENDELIAN/review-progress.md'],
+ 'baseline_files': {'projects/CLINGEN_MENDELIAN.md': {'bytes': 820678,
+                                                      'sha256': 'f185de35d75e64643ee7dcb1183c4f933093611edbefdfb58e2db764bb882487'},
+                    'projects/CLINGEN_MENDELIAN/publication-queue.json': {'bytes': 11369276,
+                                                                          'sha256': 'b93fda6d33847cd9f215ce6927f649e67d1de50aed5144ee3d4e582c35ab7b2e'},
+                    'projects/CLINGEN_MENDELIAN/review-progress.md': {'bytes': 1099335,
+                                                                      'sha256': '7b6c9ad0df29af85568c1cba8906111bef5b54f0b900d0a2cf9f8dd6f4a5223d'}},
+ 'entry_sha256': {'AP1B1': 'e2bad0ab42cceb2db1acc4d900fb96f27f20051f111b6a476200378f6c20d8b2',
+                  'AP1S1': 'a85feabbd69ee9894008a6f79a88918cd2697354ec62ed9ccb851f7a965bc0bb'},
+ 'update_without_entries': {'recorded_utc': '2026-12-29T11:23:19Z',
+                            'completion_cutoff_main': '106f3a6712bbf950b50cc6239edf030a54d49848',
+                            'logical_predecessor_checkpoint': 790,
+                            'baseline': {'completed': 790, 'remaining': 2086},
+                            'counts': {'completed': 792,
+                                       'campaign_audited_merged': 792,
+                                       'original_merged': 792,
+                                       'pending_followups': 0,
+                                       'remaining': 2084},
+                            'new_distinct_campaign_genes': 2,
+                            'new_distinct_original_genes': 2,
+                            'new_gene_acceptances': 0,
+                            'completion_credit': False,
+                            'acceptance_role': 'Publish existing ROOT acceptances; no duplicate acceptance '
+                                               'credit.',
+                            'journal_anchor': 'completion-checkpoint-792-2026-12-29-112319-utc',
+                            'publication_scope': 'Only the existing AP1B1 and AP1S1 acceptances are '
+                                                 'reconciled; older pending snapshots remain historical.'},
+ 'queue_status': '792 accepted merged genes; 2084 remaining. Publishes existing AP1B1 and AP1S1 acceptances '
+                 'without duplicate credit.',
+ 'project_replacements': [('- [ ] **AP1B1**', '- [x] **AP1B1**'),
+                          ('- [ ] **AP1S1**', '- [x] **AP1S1**'),
+                          ('**790 of 2,876 genes are complete; 2,086 remain.**',
+                           '**792 of 2,876 genes are complete; 2,084 remain.**'),
+                          ('This checkpoint publishes the accepted human AKT3 and AMACR reviews with their '
+                           'recorded integration scope and unresolved evidence limits. Earlier acceptances '
+                           'and their recorded uncertainties are preserved.',
+                           'This checkpoint publishes the accepted human AP1B1 and AP1S1 reviews with their '
+                           'recorded integration scope and unresolved evidence limits. Earlier acceptances '
+                           'and their recorded uncertainties are preserved.'),
+                          ('completion-checkpoint-790-2026-12-29-084133-utc',
+                           'completion-checkpoint-792-2026-12-29-112319-utc')],
+ 'journal_header_and_prose': '\n'
+                             '\n'
+                             '<a id="completion-checkpoint-792-2026-12-29-112319-utc"></a>\n'
+                             '\n'
+                             '## Completion checkpoint 792 (2026-12-29T11:23:19Z)\n'
+                             '\n'
+                             'This checkpoint publishes existing ROOT acceptances for AP1B1 and AP1S1, '
+                             'bringing the public total to 792 of 2,876 (2084 remaining). It awards no '
+                             'additional gene acceptance.\n'
+                             '\n'
+                             '**AP1B1**: [merged '
+                             'review](https://github.com/ai4curation/ai-gene-review/pull/10845), [exact-head '
+                             'approval](https://github.com/ai4curation/ai-gene-review/pull/10845#pullrequestreview-6543155573), '
+                             '[PR '
+                             'Build](https://github.com/ai4curation/ai-gene-review/actions/runs/52495537010). '
+                             'Approved, PR-tested and actually merged trees are identical. ROOT verified all '
+                             '12 delivered files, 57 source/authoring union files and 75 validation inputs '
+                             'at the three revisions before awarding one gene delivery. Scientific '
+                             'uncertainties remain explicit in the review. DRAFT review includes six '
+                             'UNDECIDED contexts and OPEN source requests. Six documented validator warnings '
+                             'remain; no new annotation or direct beta1 phospholipid activity was asserted. '
+                             'The 95 target cached quotations are separately validated; the hosted default '
+                             'quote corpus excludes gene review YAML. No independent actual-main push CI '
+                             'result is inferred from the successful exact-tree PR checks.\n'
+                             '\n'
+                             '**AP1S1**: [merged '
+                             'review](https://github.com/ai4curation/ai-gene-review/pull/10852), [exact-head '
+                             'approval](https://github.com/ai4curation/ai-gene-review/pull/10852#pullrequestreview-6544000978), '
+                             '[PR '
+                             'Build](https://github.com/ai4curation/ai-gene-review/actions/runs/52507907687). '
+                             'Approved, PR-tested and actually merged trees are identical. ROOT verified all '
+                             '7 delivered files, 64 source/authoring union files and 84 validation inputs at '
+                             'the three revisions before awarding one gene delivery. Two core functions, '
+                             'thirteen propagation assessments and four sequence-checked residue claims are '
+                             'retained; unresolved evidence remains explicit. DRAFT review includes four '
+                             'UNDECIDED contexts and OPEN source requests. One validator warning remains '
+                             'because annotation quotations use primary sources rather than the available '
+                             'deep-research summaries. No NEW process was asserted. The 127 target '
+                             'quotations and twelve residue checks were directly validated; the hosted '
+                             'default quote corpus excludes gene review YAML. No independent actual-main '
+                             'push success is inferred from successful exact-tree PR checks.\n'
+                             '\n'
+                             'Historical receipt and source hashes are recorded in the queue entry. Default '
+                             'corpus quote checks exclude gene review YAMLs; target quote counts are '
+                             'separately attributed. A successful PR run does not imply execution of skipped '
+                             'general tests or an actual-main push success. Reproduce the byte/ancestry '
+                             'checks with the existing project Python runtime and complete required '
+                             'connecting paths; retrieve missing required history through the checkout owner '
+                             'only if an endpoint or connecting path is unavailable.\n'
+                             '\n'}
+
+
+def git(*args):
+    return subprocess.check_output(['git', '--no-optional-locks', *args])
+
+
+def sha(value):
+    return hashlib.sha256(value).hexdigest()
+
+
+def canonical(value):
+    return json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode()
+
+
+def encode(value):
+    return (json.dumps(value, indent=2, ensure_ascii=False) + '\n').encode()
+
+
+def require_ancestor(earlier, later):
+    """Prove a native ancestor relation and an explicit locally available parent path."""
+    for revision in (earlier, later):
+        assert len(revision) == 40 and all(c in '0123456789abcdef' for c in revision)
+        assert git('rev-parse', '--verify', revision + '^{commit}').decode().strip() == revision
+    git('merge-base', '--is-ancestor', earlier, later)
+    if earlier == later:
+        return [earlier]
+    candidates = set(git('rev-list', '--ancestry-path', earlier + '..' + later).decode().split())
+    assert later in candidates and len(candidates) <= 10000, 'Required ancestry path missing or outside bounded proof scope'
+    candidates.add(earlier)
+    todo = [(later, [later])]
+    seen = set()
+    while todo:
+        current, witness = todo.pop()
+        if current == earlier:
+            return witness
+        if current in seen:
+            continue
+        seen.add(current)
+        header = git('cat-file', 'commit', current).split(b'\n\n', 1)[0]
+        parents = [line[7:].decode('ascii') for line in header.splitlines() if line.startswith(b'parent ')]
+        for parent in parents:
+            if parent in candidates and parent not in seen:
+                todo.append((parent, witness + [parent]))
+    raise AssertionError('No complete raw-parent witness between the required endpoints')
+
+
+def verify_file(revision, item):
+    line = git('ls-tree', revision, '--', item['path']).decode().strip()
+    meta, path = line.split('\t')
+    mode, kind, obj = meta.split()
+    data = git('cat-file', 'blob', obj)
+    assert (path, mode, kind, obj, len(data), sha(data)) == (item['path'], item['mode'], item['type'], item['git_blob'], item['bytes'], item['sha256'])
+
+
+def verify_entry(entry):
+    e = entry['durable_merge_evidence']
+    assert sha(canonical(entry)) == CONFIG['entry_sha256'][entry['gene']]
+    assert e['accepted_by'] == 'ROOT' and e['root_accepted'] and e['verified_delivery']
+    assert e['accepted_ordinal'] == CONFIG['ordinals'][entry['gene']]
+    assert e['exact_head_approval']['state'] == 'APPROVED'
+    assert e['exact_head_approval']['commit_id'] == e['reviewed_head']
+    assert e['required_pr_build']['status'] == 'completed' and e['required_pr_build']['conclusion'] == 'success'
+    assert e['integration_mode'] == 'EXACT_TRACKED_TREE'
+    revisions = [e['reviewed_head'], e['tested_checkout'], e['actual_merge']]
+    trees = [git('rev-parse', r + '^{tree}').decode().strip() for r in revisions]
+    assert len(set(trees)) == 1 and trees[0] == e['actual_merge_tree']
+    assert git('show', '-s', '--format=%P', e['actual_merge']).decode().split() == e['actual_parents']
+    require_ancestor(e['manifest_base'], e['reviewed_head'])
+    require_ancestor(e['actual_merge'], CONFIG['cutoff'])
+    assert set(git('diff', '--name-only', e['actual_parents'][0], e['actual_merge']).decode().splitlines()) == {x['path'] for x in e['delivered_files']}
+    assert len(e['retained_inputs']) == len({x['path'] for x in e['retained_inputs']})
+    assert len(e['delivered_files']) == len({x['path'] for x in e['delivered_files']})
+    for revision in sorted(set(revisions + [CONFIG['cutoff']])):
+        for item in e['retained_inputs']:
+            verify_file(revision, item)
+    for revision in sorted(set(revisions)):
+        for path, digest in e['validation_inputs'].items():
+            assert sha(git('show', revision + ':' + path)) == digest
+    assert {x['path'] for x in e['delivered_files']} <= {x['path'] for x in e['retained_inputs']}
+    for item in e['delivered_files']:
+        verify_file(e['actual_merge'], item)
+    review = yaml.safe_load(git('show', CONFIG['cutoff'] + ':' + e['review_path']))
+    rows = review['existing_annotations']
+    authored_new = [x for x in rows if x['review']['action'] == 'NEW']
+    native = [x for x in rows if x['review']['action'] != 'NEW']
+    active = [x for x in native if not x.get('retired')]
+    retired = [x for x in native if x.get('retired')]
+    assert not any(x.get('retired') for x in authored_new), 'Retired authored NEW needs explicit adjudication.'
+    assert len(rows) == len(active) + len(retired) + len(authored_new)
+    assert (len(active), len(retired), len(authored_new)) == {'AP1B1': (59, 4, 0), 'AP1S1': (53, 0, 1)}[entry['gene']]
+    counts = lambda items: dict(collections.Counter(x['review']['action'] for x in items))
+    assert counts(rows) == e['all_context_actions']
+    assert counts(active) == e['actions'] == e['current_actions']
+    assert counts(retired) == e['retired_context_actions']
+    assert counts(authored_new) == e['authored_new_actions']
+    assert len(native) == e['native_contexts']
+    assert len(authored_new) == e['authored_new_contexts'] == e['new_annotations']
+    assert e['context_partition'] == {'total': len(rows), 'native': len(native), 'current_native': len(active), 'retired_native': len(retired), 'authored_new': len(authored_new)}
+    if entry['gene'] == 'AP1S1':
+        assert e['inherited_authored_NEW_retained'] is True
+    assert (len(rows), len(active), len(retired)) == (e['total_contexts'], e['current_contexts'], e['historical_retired_contexts'])
+    assert review['status'] == e['review_status']
+    assert len(review.get('alternative_products', [])) == e['alternative_products']
+    assert len(review.get('core_functions', [])) == e['core_functions']
+    assert sum(x['review']['action'] == 'NEW' for x in rows) == e['new_annotations']
+    assert e['source_verification_cutoff'] == CONFIG['cutoff']
+    assert e['actual_push_success_claimed'] is False
+    return {'gene': entry['gene'], 'current_contexts': len(active), 'historical_retired_contexts': len(retired), 'authored_new_contexts': len(authored_new), 'source_files': len(e['retained_inputs']), 'validation_inputs': len(e['validation_inputs']), 'integration_mode': e['integration_mode']}
+
+
+def verify(queue, project, journal, proof_text):
+    assert CONFIG is not None, 'Template cannot run before ROOT finalization.'
+    base = CONFIG['baseline']
+    paths = CONFIG['paths']
+    original = {p: git('show', base + ':' + p) for p in paths}
+    for p, b in original.items():
+        assert sha(b) == CONFIG['baseline_files'][p]['sha256']
+        assert git('show', CONFIG['cutoff'] + ':' + p) == b, 'Tracker baseline advanced; stop.'
+    old = json.loads(original[paths[1]])
+    assert encode(old) == original[paths[1]], 'Unexpected queue serialization.'
+    assert len(old['genes']) == 235 and len(old['completion_updates']) == 198
+    assert len(queue['completion_updates']) == 199
+    assert queue['genes'] == old['genes'] and queue['completion_updates'][:-1] == old['completion_updates']
+    for key, value in old.items():
+        if key not in {'completion_updates', 'status', 'latest_completion_snapshot_utc'}:
+            assert queue[key] == value
+    u = queue['completion_updates'][-1]
+    assert u == CONFIG['update_without_entries'] | {'new_completed_genes': u['new_completed_genes']}
+    assert [x['gene'] for x in u['new_completed_genes']] == CONFIG['genes']
+    assert u['new_gene_acceptances'] == 0 and u['completion_credit'] is False
+    assert u['counts']['completed'] == CONFIG['target'] and u['counts']['remaining'] == 2876 - CONFIG['target']
+    earlier = {x['gene'] for prior in old['completion_updates'] for x in prior.get('new_completed_genes', [])}
+    assert not earlier.intersection(CONFIG['genes'])
+    expected_project = original[paths[0]].decode()
+    for before, after in CONFIG['project_replacements']:
+        assert expected_project.count(before) == 1, before
+        expected_project = expected_project.replace(before, after, 1)
+    assert project == expected_project
+    suffix = CONFIG['journal_header_and_prose'] + '```python\n' + proof_text + '```\n'
+    assert journal == original[paths[2]] + suffix.encode()
+    assert queue['status'] == CONFIG['queue_status'] and queue['latest_completion_snapshot_utc'] == u['recorded_utc']
+    assert ('/' + 'Users' + '/') not in json.dumps(u) and ('/' + 'Users' + '/') not in suffix
+    return {'result': 'PASS', 'public_checkpoint': CONFIG['target'], 'preserved_original_records': 235, 'preserved_prior_updates': 198, 'journal_prefix_sha256': sha(original[paths[2]]), 'entries': [verify_entry(e) for e in u['new_completed_genes']], 'new_gene_acceptances': 0, 'completion_credit': False}
+
+
+if __name__ == '__main__':
+    assert CONFIG is not None, 'Template cannot run before ROOT finalization.'
+    p, q, j = CONFIG['paths']
+    print(json.dumps(verify(json.loads(Path(q).read_bytes()), Path(p).read_text(), Path(j).read_bytes(), Path(__file__).read_text()), indent=2))
+```
