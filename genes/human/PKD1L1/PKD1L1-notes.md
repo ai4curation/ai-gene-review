@@ -1,0 +1,33 @@
+# Human PKD1L1
+
+## Ciliary channel and flow sensing
+
+DeCaen et al. recorded the primary ciliary current in human retinal pigment epithelial cells. [PMID:24336289 "Employing a human retina pigmented epithelium cell line stably expressing the cilia-specific EGFP-tagged Smoothened gene (hRPE Smo-EGFP), the cilia could be visualized under confocal fluorescence microscopy and recorded using the method we describe here, whole-cilia patch clamp (Fig. 1a, Extended Data Fig. 1a and Supplementary Video 1 )."] [PMID:24336289 "Only siRNAs specific for PKD1-L1 and PKD2-L1 reduced both inward and outward currents (Extended Data Fig. 3c-d)."]
+
+PKD1L1 changes the single-channel conductance of PKD2L1 in a reconstituted heteromer. [PMID:24336289 "In whole-cell patch clamp of HEK-293 cells transiently transfected with members of the PKD family, only PKD2-L1 produced a measurable outward current in the plasma membrane (Extended Data Fig. 4b)."] [PMID:24336289 "However, coexpression of the PKD1-L1 and PKD2-L1 yielded a less rectifying whole-cell current with a single channel outward conductance of 103 ± 3 pS (Fig. 4b-d), consistent with that found in RPE primary cilia."]
+
+The RPE channel had low pressure sensitivity. This limits inference of direct mechanical gating from the ciliary current. [PMID:24336289 "Using pressure clamp20, we observed no difference in single channel activity at pressures of 0-60 mm Hg (8 kPa) for PKD1-L1/PKD2-L1 in mRPE primary cilia or in heterologous expression (Extended Data Fig. 5)."] [PMID:24336289 "Although channel activity measurably increased at high pressure (80-100 mm Hg; 11-13 kPa), the PKD1-L1/PKD2-L1 channel lacks the sensitivity found in designated mechanosensitive channels21,22."]
+
+Full-length human PKD1L1 localized to primary cilia of RPE1 cells. [PMID:38247840 "To investigate whether the identified human PKD1L1 protein variants display normal subcellular localization to primary cilia, RPE1 cells were transduced with lentivirus encoding the normal wild-type full-length human PKD1L1 protein-coding transcript or variants identified from the patients in this study."] [PMID:38247840 "All except one variant (p.Asn288Thrfs*3) showed localization to the primary cilium no different from that observed for the WT protein, with puncta visible along the full length of the primary cilia (Figure 3A,B)."]
+
+In the mouse nodal-flow pathway, the partner is PKD2. Mutant cilia remained motile. [PMID:21307093 "We have identified the Pkd1-related locus Pkd1l1 as a crucial component of L-R patterning in mouse."] [PMID:21307093 "Cell biological analysis reveals that Pkd1l1 and Pkd2 localise to the cilium and biochemical experiments demonstrate that they can physically interact."] [PMID:21307093 "Node and cilia morphology were normal in mutants and cilia demonstrated typical motility, consistent with Pkd1l1 and Pkd2 activity downstream of nodal flow."]
+
+In cultured embryonic vascular endothelial cells the wild-type construct rescued flow-induced calcium signaling, whereas the rks mutant failed. [PMID:27272319 "Vascular endothelial cells were extracted from wild-type or Pkd1–/– embryos as previously described [49]."] [PMID:27272319 "Expression of a PKD1L1-GFP construct was able to restore FICS in Pkd1–/– cells and to increase the magnitude of the response in Pkd1+/+ cells (Fig 5A–5E)."] [PMID:27272319 "In contrast to wild-type PKD1L1-GFP, expression of PKD1L1rks-GFP protein did not rescue FICS in Pkd1–/– cells (Fig 5A–5E)."]
+
+An alternative to direct mechanical gating is transport of an extracellular signal by flow. [PMID:37413993 "We generate KikGR-PKD1L1 knockin mice in order to monitor protein dynamics with a photoconvertible fluorescence protein tag."] [PMID:37413993 "Here, we show that leftward nodal flow directs PKD1L1-containing fibrous strands and facilitates Nodal-mediated [Ca2+]i elevation on the left margin."] [PMID:27272319 "With this in mind, though our data supports the mechanosensation model, this study does not rule out the importance of asymmetrically distributed molecules in the node cavity."]
+
+Medaka genetics identifies an ortholog in the same PAINT subfamily. [PMID:21307098 "In the current study, we show that the medaka left-right mutant abecobe (abc) is defective for left-right asymmetric expression of southpaw, lefty and charon, but not for nodal flow."] [PMID:21307098 "We identify the abc gene as pkd1l1, the expression of which is confined to Kupffer's vesicle (KV, an organ equivalent to the node)."]
+
+Human biallelic PKD1L1 variants segregated with laterality defects. [PMID:27616478 "Via whole-exome sequencing (WES), we identified homozygous mutations in PKD1L1 from three affected individuals in two unrelated families."] [PMID:27616478 "Family 1 had one fetus and one deceased child with heterotaxy and complex congenital heart malformations."] [PMID:27616478 "In the second family, a homozygous c.5072G>C (p.Cys1691Ser) missense mutation was detected in an individual with SIT and congenital heart disease."]
+
+## Database and evidence checks
+
+QuickGO on 2026-12-29 lists IMP rows from PMID:21307093 on the mouse donor Q8R526 for detection of nodal flow, left/right axis specification and cilium. PANTHER release 19 places the human leaf PTN002474667 in PTHR10877:SF145 below PTN000093539. Comparing the target lineage in PKD1L1-phylo.yaml with the PAINT table found no IRD or IKR on that path. The medaka Pkd1l1 seed is an ortholog. The calcium-channel seeds are paralogs; direct human evidence supports the heteromeric contribution. The current UniProt entry uses a later family identifier, PTHR46730.
+
+The opening UniProt FUNCTION statement transposes PKD2L1 to PKD1L2. The paper identifies the subunits. [PMID:24336289 "These data establish that ICilia is conducted by a heteromer of PKD1-L1 and PKD2-L1 subunits."] The companion paper distinguishes GLI2 trafficking from GLI1 expression. [PMID:24336288 "PKD1L1-PKD2L1 acts as a ciliary calcium channel controlling ciliary calcium concentration and thereby modifying SMO-activated GLI2 translocation and GLI1 expression."]
+
+The GST pull-down establishes binding to G-protein subunits. Agonist-dependent receptor activity remains unverified. [PMID:15203210 "Furthermore, by GST pull-down assay we observed that PC1L2 and polycystin-1L1 are able to bind to specific G-protein subunits."]
+
+The abstract of the cloning study supports membrane topology. A passage or assay specific to cell–cell adhesion remains outstanding. [PMID:11863367 "Polycystin-1L1 is predicted to have two Ig-like PKD, a REJ, a GPS, a LH2/PLAT, a coiled-coil, and 11 putative transmembrane domains."]
+
+The Perplexity provider did not return a research report. These notes use the cited primary literature.
