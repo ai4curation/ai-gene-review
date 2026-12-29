@@ -1,0 +1,17 @@
+# Flap cleavage and nick sealing in long-patch repair
+
+The modeled substrate is the displaced 5′ flap. Lesion recognition, AP-site incision and strand-displacement synthesis precede this boundary. The related [human gap-filling module](dna_repair_gap_filling_synthesis_and_ligation.yaml) covers nucleotide-excision and mismatch repair. In long-patch base-excision repair the downstream DNA end must first be liberated from the flap.
+
+The pathway is [long-patch base-excision repair, GO:7770138](https://www.ebi.ac.uk/QuickGO/term/GO:7770138). The module uses its parent GO:0006284 for compatibility with the repository’s pinned ontology.
+
+## Human reference
+
+Guo et al. included both enzymes in a reconstituted long-patch reaction and compared wild-type and R137Q polymerase β. [PMID:19336415 "For LP BER, Pol β-F substrate (Table 1) was incubated with the mixture of APE1 (2 ng), Pol β (0–5 ng), FEN1 (2 ng), and Ligase I (20 ng)."] [PMID:19336415 "We observed that the uracil or THF lesions were efficiently repaired in the presence of WT Pol β but not the R137Q variant (Figure 4A and B)."] The authors describe the order of cleavage and ligation. [PMID:19336415 "In the latter, Pol β or the alternative Pol δ performs strand displacement synthesis, generating a short DNA flap of 2–10 nt, which is removed by flap endonuclease 1 (FEN1) (13–17). DNA ligase I then seals the nick (9)."] Reactome identifies the FEN1-processed DNA end joined by LIG1. [R-HSA-5651805](https://reactome.org/content/detail/R-HSA-5651805)
+
+The human FEN1 substrate-contact study provides independent evidence for flap cleavage. [PMID:11986308 "Using human FEN-1 in this study, we identified two positively charged amino acid residues, Arg-47 and Arg-70 in human FEN-1, as candidates responsible for substrate binding. Mutation of the Arg-70 significantly reduced flap endonuclease activity and eliminated exonuclease activity. Mutation or protonation of Arg-47 shifted cleavage sites with flap substrate and significantly reduced the exonuclease activity."] The human LIG1 crystal structure identifies the nicked DNA intermediate and the fragment assayed. [PMID:15565146 "Here we report the crystal structure of human DNA ligase I (residues 233 to 919) in complex with a nicked, 5' adenylated DNA intermediate. The structure shows that the enzyme redirects the path of the double helix to expose the nick termini for the strand-joining reaction."]
+
+## Iowa II assignments
+
+The [FEN1 gene review](../genes/CRYPI/FEN1/FEN1-ai-review.yaml) identifies A3FPN7 (cgd7_2140). Its SF9 assignment and the alignment of catalytic and DNA-contact positions support the nuclease assignment. The [family review](../interpro/panther/PTHR11081/PTHR11081-review.yaml) leaves family-wide transfer of flap endonuclease activity unresolved. The prediction here is specific to the FEN1 member. [Ligand-contact comparison](../genes/CRYPI/FEN1/FEN1-bioinformatics/RESULTS.md)
+
+The archived Q5CU85 entry identifies cgd3_3820, assigns it to the ligase 1 subfamily SF4 and predicts an adenylation site. An exact copy of the versioned UniSave record accompanies the module. A Europe PMC search on 26 December 2026 for either locus or accession, or for Cryptosporidium with long-patch, flap endonuclease or DNA ligase I in the title or abstract, returned zero hits. The use of this enzyme pair in the parasite remains a prediction. [Q5CU85 entry 111](https://rest.uniprot.org/unisave/Q5CU85?format=txt&versions=111)

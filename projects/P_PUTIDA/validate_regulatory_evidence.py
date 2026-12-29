@@ -72,8 +72,8 @@ def check_record(data, review, metadata, validator):
 
 
 def check_quotes(data):
-    """Require every quotation to match a readable source, without a baseline waiver."""
-    failures = [result for result in check_document(data, project_root=ROOT, baseline={})
+    """Require every quotation to match a source that was read."""
+    failures = [result for result in check_document(data, project_root=ROOT)
                 if result.outcome != Outcome.VERIFIED]
     if failures:
         raise ValueError('\n'.join(

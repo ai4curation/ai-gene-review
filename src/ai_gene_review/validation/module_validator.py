@@ -48,6 +48,11 @@ sufficient:
   exact PTN id with a positive, non-negated IBD row. PTNs *cited as evidence*
   ``source_id`` are also checked, but only for attestation (PAINT slice or a
   machine-fetched ``*-goa.tsv``), since IRD/IKR nodes are legitimate provenance.
+* **Clade nodes** in ``family.clade_nodes`` delimit membership only and need no
+  IBD. They are checked against the family tree of the pinned PANTHER release:
+  the node must be in the tree of a family the descriptor names, and the
+  representative members that are leaves of that tree must sit below it (see
+  ``ai_gene_review.validation.module_clade_nodes``).
 * **Family membership**: a descriptor's declared family must actually contain the
   protein it names in ``representative_members``, per PANTHER's sequence
   classification (the member index built into ``.cache/panther/panther-members-<release>.tsv``
@@ -98,13 +103,16 @@ from ai_gene_review.etl.panther_families import (
     load_subfamily_counts,
     member_index_path,
 )
+from ai_gene_review.etl.panther_trees import load_family as load_panther_tree
+from ai_gene_review.validation.module_clade_nodes import (
+    TreeLoader,
+    iter_clade_node_uses,
+    validate_clade_nodes,
+)
 from ai_gene_review.validation.quote_check import Outcome as QuoteOutcome
 from ai_gene_review.validation.quote_check import check_document
-from ai_gene_review.validation.supporting_text import (
-    LITERATURE_PREFIXES,
-    build_supporting_text_validator,
-    is_unfetchable,
-)
+from ai_gene_review.validation.reference_titles import validate_reference_titles
+from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
 # A resolver answers: given a CURIE, return (status, primary_label, aliases).
 # status is "ok" when the id resolved, "ok_no_aliases" when it resolved but the
@@ -1533,10 +1541,12 @@ def validate_terms(
 
     for curie, label in terms:
         if PTN_ID_RE.match(curie):
-            # PTN ancestral nodes share the PANTHER prefix but are not in the
-            # PANTHER OBO (which covers families/subfamilies). They get a
-            # stronger check than existence in validate_paint_ptns: a declared
-            # node must carry real, positive, non-negated PAINT IBD support.
+            # PTN nodes share the PANTHER prefix but are not in the PANTHER OBO
+            # (which covers families/subfamilies). An ancestral node gets a
+            # stronger check than existence in validate_paint_ptns (it must
+            # carry positive, non-negated PAINT IBD support); a clade node is
+            # checked against its family tree, and its label against the bare
+            # id, in validate_clade_nodes.
             continue
         prefix = curie.split(":", 1)[0] if ":" in curie else curie
         if prefix not in adapter_map:
@@ -1932,6 +1942,7 @@ def validate_module_file(
     family_reviews_dir: Optional[Path] = None,
     pfam_reviews_dir: Optional[Path] = None,
     term_cache: Optional[Dict[Tuple[str, str], Tuple[str, Optional[str], Set[str]]]] = None,
+    tree_loader: Optional[TreeLoader] = None,
 ) -> ModuleValidationResult:
     """Validate module grounding, structure, evidence, and functional agreement.
 
@@ -1945,6 +1956,9 @@ def validate_module_file(
     and explicit family exclusions block. Results include structured findings.
     ``term_cache`` can share ontology lookups across one immutable batch; it
     does not cache document validation or persist across CLI runs.
+    ``tree_loader`` returns the PANTHER tree of a family for the
+    ``family.clade_nodes`` check; by default trees are fetched and cached by
+    ``ai_gene_review.etl.panther_trees`` only when a module declares clade nodes.
     """
     path = Path(path)
     project_root = Path(__file__).resolve().parents[3]
@@ -2038,6 +2052,14 @@ def validate_module_file(
             )
         )
 
+    clade_uses = list(iter_clade_node_uses(doc))
+    if clade_uses:
+        clade_errors, clade_warnings = validate_clade_nodes(
+            clade_uses, tree_loader or load_panther_tree
+        )
+        errors.extend(clade_errors)
+        warnings.extend(clade_warnings)
+
     # Conformance: verify every `conforms_to` bundle against its template motif.
     # Templates are sibling module files, so they are resolved from the file's
     # own directory. Errors block; warnings/info are advisory.
@@ -2115,18 +2137,14 @@ def validate_module_file(
 
     # Reference titles: every literature reference (PMID/DOI ``id``/``source_id``
     # paired with a ``title``) must match the fetched/cached publication title
-    # (normalized). Mismatches block; unfetchable references degrade to warnings.
-    title_errors, title_warnings = validate_reference_titles(doc)
-    errors.extend(title_errors)
-    warnings.extend(title_warnings)
+    # (normalized). A mismatch, or a reference that cannot be read, is an error.
+    errors.extend(validate_reference_titles(doc))
 
     # Supporting-text quotes: every supporting_text, whatever it cites (PMID/DOI
-    # against publications/, file:/Reactome: against the local source), must be a
-    # verbatim (normalized) substring of its source. Failures block unless listed
-    # in conf/quote_check_baseline.yaml; unreadable sources are summarised.
-    st_errors, st_warnings = validate_supporting_text(doc, yaml_file=path)
-    errors.extend(st_errors)
-    warnings.extend(st_warnings)
+    # or a web page against publications/, file:/Reactome: against the local source), must be a
+    # verbatim (normalized) substring of its source. Nothing
+    # is only warned about.
+    errors.extend(validate_supporting_text(doc))
 
     return ModuleValidationResult(
         path=path,
@@ -2144,7 +2162,7 @@ def iter_evidence_go_terms(obj: object) -> Iterator[Tuple[str, str]]:
     ``source_id`` with the term's name as ``title``. Those are ontology labels
     like any ``term`` block and drift the same way, but they are not reached
     by :func:`iter_terms` (which only follows ``term`` keys) nor by
-    :func:`iter_reference_titles` (literature only) -- so a refresh that
+    :func:`~ai_gene_review.validation.reference_titles.iter_reference_titles` (literature only) -- so a refresh that
     repoints the ``term`` blocks can leave an evidence entry citing the
     retired id under its pre-obsoletion name. Untitled citations are skipped:
     there is nothing to compare.
@@ -2174,43 +2192,10 @@ def iter_evidence_go_terms(obj: object) -> Iterator[Tuple[str, str]]:
             yield from iter_evidence_go_terms(item)
 
 
-def iter_reference_titles(obj: object) -> Iterator[Tuple[str, str]]:
-    """Yield ``(reference_id, title)`` for every literature reference with a title.
-
-    A reference is any mapping carrying a literature identifier -- ``id`` (top
-    level ``references:`` list) or ``source_id`` (inline ``EvidenceItem``) with a
-    ``PMID:``/``DOI:`` prefix -- alongside a non-empty ``title``. Non-literature
-    ids (``GO:``, ``file:``, ``PANTHER:``, local node ids, ``MODULE:...``) are
-    ignored: they have no fetchable publication title to check against.
-
-    >>> doc = {"references": [{"id": "PMID:1", "title": "A"}],
-    ...        "module": {"id": "notch", "label": "Notch",
-    ...                   "evidence": [{"source_id": "GO:1", "title": "grounding"}]}}
-    >>> list(iter_reference_titles(doc))
-    [('PMID:1', 'A')]
-    """
-    if isinstance(obj, dict):
-        ref_id = obj.get("id") or obj.get("source_id")
-        title = obj.get("title")
-        if (
-            isinstance(ref_id, str)
-            and isinstance(title, str)
-            and title.strip()
-            and ref_id.split(":", 1)[0].upper() in LITERATURE_PREFIXES
-        ):
-            yield (ref_id, title)
-        for value in obj.values():
-            yield from iter_reference_titles(value)
-    elif isinstance(obj, list):
-        for item in obj:
-            yield from iter_reference_titles(item)
-
-
 def validate_supporting_text(
     doc: object,
     publications_dir: Optional[Path] = None,
-    yaml_file: Optional[Path] = None,
-) -> Tuple[List[str], List[str]]:
+) -> List[str]:
     """Verify every ``supporting_text`` quote in a module against its source.
 
     Quotes are found by ``quote_check.iter_quotes``: ``EvidenceItem.source_id``,
@@ -2219,97 +2204,28 @@ def validate_supporting_text(
     or DOI were read, so ``file:`` / ``Reactome:`` quotes and every
     ``reference_id`` / ``findings`` quote passed unchecked.
 
-    Returns ``(errors, warnings)``:
-
-    - a quote not found in its source, or whose source is missing, uncached or
-      could not be read, is an **error** (a crash while checking is not a pass);
-    - a failure listed in ``conf/quote_check_baseline.yaml`` is a **warning**;
-    - quotes whose source has no readable text (``url``, ``GO:``, ``PMCID:``, a
-      quote with no reference id) are summarised in one **warning**, so the output
-      never implies they were verified.
+    Returns an error for each quote that is not in its source, whose source is missing or
+    could not be read (a crash while checking is not a pass), or that names no source.
 
     A no-op when the reference validator is not installed.
     """
     if not isinstance(doc, dict):
-        return [], []
+        return []
     validator, _ = build_supporting_text_validator(publications_dir)
     if validator is None:
-        return [], []
+        return []
 
     errors: List[str] = []
-    warnings: List[str] = []
-    unchecked: Dict[str, int] = {}
-    for result in check_document(doc, yaml_file, validator=validator):
+    for result in check_document(doc, validator=validator):
+        if not result.blocking:
+            continue
         ref = result.quote.reference_id
-        if result.outcome is QuoteOutcome.VERIFIED:
-            continue
-        if result.outcome is QuoteOutcome.UNCHECKED:
-            prefix = ref.split(":", 1)[0] if ref else "(no reference id)"
-            unchecked[prefix] = unchecked.get(prefix, 0) + 1
-            continue
-        if result.outcome is QuoteOutcome.UNRESOLVED:
+        if result.outcome in (QuoteOutcome.UNRESOLVED, QuoteOutcome.NO_SOURCE):
             message = f"Supporting text could not be checked ({ref}) at {result.quote.path}: {result.detail}"
         else:
             message = f"Supporting text mismatch ({ref}) at {result.quote.path}: {result.detail}"
-        if result.baselined:
-            warnings.append(f"{message} (known failure, listed in conf/quote_check_baseline.yaml)")
-        else:
-            errors.append(message)
-    if unchecked:
-        summary = ", ".join(f"{k}: {v}" for k, v in sorted(unchecked.items()))
-        warnings.append(
-            f"{sum(unchecked.values())} supporting_text quote(s) cite a source with no "
-            f"readable text and were not verified ({summary})"
-        )
-    return errors, warnings
-
-
-def validate_reference_titles(
-    doc: object,
-    publications_dir: Optional[Path] = None,
-) -> Tuple[List[str], List[str]]:
-    """Verify every literature reference title against the cited publication.
-
-    For each ``PMID:``/``DOI:`` reference that carries a ``title`` (in the top
-    level ``references:`` list or an inline ``EvidenceItem``), the title is
-    compared (normalized) with the fetched/cached publication title using the
-    same matcher gene reviews use. Returns ``(errors, warnings)``:
-
-    - a title that does not match the publication is an **error** (blocks;
-      catches wrong PMIDs and stale/abbreviated titles);
-    - a reference that cannot be fetched or is not cached is a **warning**.
-
-    A no-op when the reference validator is not installed.
-    """
-    if not isinstance(doc, dict):
-        return [], []
-    refs = list(dict.fromkeys(iter_reference_titles(doc)))  # de-dupe, keep order
-    if not refs:
-        return [], []
-
-    validator, _ = build_supporting_text_validator(publications_dir)
-    if validator is None:
-        return [], []
-
-    errors: List[str] = []
-    warnings: List[str] = []
-    for ref_id, title in refs:
-        try:
-            result = validator.validate_title(ref_id, title)
-        except Exception as exc:  # noqa: BLE001 - external publication service
-            warnings.append(
-                f"Reference title unverified ({ref_id}): fetch failed: "
-                f"{type(exc).__name__}: {exc}"
-            )
-            continue
-        if result.is_valid:
-            continue
-        message = str(getattr(result, "message", "") or "")
-        if is_unfetchable(message):
-            warnings.append(f"Reference title unverified ({ref_id}): {message}")
-        else:
-            errors.append(f"Reference title mismatch ({ref_id}): {message}")
-    return errors, warnings
+        errors.append(message)
+    return errors
 
 
 def validate_chaining(doc: object) -> List[str]:
@@ -2399,9 +2315,13 @@ def validate_executable_models(
     ``repo_root``. These are curator-authored claims, so a mismatch is an error,
     like a wrong term id. Warnings: scenarios on a model this check cannot run
     (external, or a module-derived type other than Boolean, agent-based or
-    constraint-based), which are recorded but never verified.
+    constraint-based), which are recorded but never verified; and connections by which
+    a step regulates itself, which no executable model includes.
     """
-    from ai_gene_review.module_boolean import activation_logic_findings
+    from ai_gene_review.module_boolean import (
+        activation_logic_findings,
+        self_regulation_findings,
+    )
     from ai_gene_review.module_dynamics import (
         run_declared_scenarios,
         unchecked_scenario_models,
@@ -2424,6 +2344,7 @@ def validate_executable_models(
         "are simulated)"
         for model_id in unchecked_scenario_models(doc)
     ]
+    warnings += [f"Connection {p}" for p in self_regulation_findings(doc)]
     logic_errors = [f"Activation logic: {p}" for p in activation_logic_findings(doc)]
     if logic_errors:
         return errors + logic_errors, warnings
