@@ -1,6 +1,6 @@
 # TAP2 (human, Q03519) — curation notes
 
-Working journal for the review of `genes/human/TAP2/TAP2-ai-review.yaml` (76 existing
+Working journal for the review of `genes/human/TAP2/TAP2-ai-review.yaml` (79 existing
 annotations). Provenance for every assertion below is given inline as
 `[PMID:nnnnnnn "verbatim quote"]` or `[file:... "verbatim quote"]`.
 
@@ -16,9 +16,9 @@ synthesis for this gene therefore lives in this file. Material actually used:
   `CC CATALYTIC ACTIVITY`, `CC SUBUNIT`, `CC SUBCELLULAR LOCATION`, `CC DOMAIN`,
   `CC ACTIVITY REGULATION`, `CC INTERACTION`, `FT BINDING`, `FT REGION`, `FT SITE` and
   `FT MUTAGEN` blocks.
-- All 28 cited PMIDs, cached in `publications/`. Six have full text
-  (22638925, 25656091, 26789246, 28514442, 33961781, 35948544, 38805290); the other
-  twenty-two are abstract-only, which is recorded in the per-reference
+- All 28 cited PMIDs, cached in `publications/`. Eight have full text
+  (22638925, 25377891, 25656091, 26789246, 28514442, 33961781, 35948544, 38805290); the other
+  twenty are abstract-only, which is recorded in the per-reference
   `reference_review.review_notes`.
 - `TAP2-phylo.yaml` (PANTHER 19.0), read in full before touching any of the four IBA rows.
 - The seven cached Reactome events behind the TAS rows.
@@ -104,9 +104,12 @@ peptides and blocked by the herpes simplex virus protein ICP47."] with
 V(max) of 2 micromol/min per mg TAP, corresponding to a turnover number of approximately 5
 ATP per second."] The pump is vectorial
 [PMID:25377891 "TAP works as a molecular diode, translocating peptide substrates against the
-gradient in a strict unidirectional way"] and the TAP2 residue that enforces this is Asp638
+gradient in a strict unidirectional way"] and the residue that enforces this is the
+D-loop Asp674 of TAP1, not a TAP2 residue: the matching TAP2 mutant is normal on its own
+[PMID:25377891 "the corresponding D-to-A mutation in TAP2 (wt/D638A), affecting the degenerate
+ATP-binding site I, behaves like wt TAP."] and transport is lost only in the double mutant
 [file:human/TAP2/TAP2-uniprot.txt "D->A: Inactive in peptide transport when associated with
-'A-734' of TAP1."].
+'A-734' of TAP1."] (UniProt's 'A-734' is residue 674 in the paper and in the TAP1 entry).
 
 **Scaffold role.** TAP2's TMD0 is an autonomous ER domain that recruits tapasin:
 [PMID:22638925 "Both TMD0TAP1 and TMD0TAP2 co-localized to a large extent with the ER."],
@@ -179,13 +182,13 @@ MITOCHONDRIAL", SF14) while PAINT places it in `PTHR24221:SF237`. `just paint-lo
 PANTHER-files-vs-UniProt discrepancy `CLAUDE.md` warns about; it is raised as a
 `suggested_questions` entry rather than "fixed".
 
-## 4. The fifteen bare `GO:0005515` rows
+## 4. The eighteen bare `GO:0005515` rows
 
 Policy applied: never `MARK_AS_OVER_ANNOTATED`; `MODIFY` where the cited paper supports an
 informative MF; otherwise `REMOVE` as uninformative (which does not deny the interaction).
 
-- **TAP1 (`Q03518`, `Q03518-2`) — 9 rows → MODIFY to `GO:0046978` TAP1 binding.**
-  PMIDs 12213826, 16828748, 17055437, 18802093, 19201886, 19297616, 26789246, 28514442,
+- **TAP1 (`Q03518`, `Q03518-2`) — 10 rows → MODIFY to `GO:0046978` TAP1 binding.**
+  PMIDs 12213826, 16828748, 17055437, 18802093 (×2: IntAct, AgBase), 19201886, 19297616, 26789246, 28514442,
   33961781. Two of these (28514442 BioPlex 2.0, 33961781 BioPlex 3.0) are proteome-scale
   AP-MS surveys that do not name TAP2 anywhere in their cached text; they are cited without a
   quote and the claim rests on the curated
@@ -198,7 +201,9 @@ informative MF; otherwise `REMOVE` as uninformative (which does not deny the int
   (TAP) and calreticulin, and that HLA-E expression is TAP-dependent and tapasin-dependent"],
   [PMID:9427624 "HLA-E dissociates from TAP upon binding of MHC class I leader sequence
   peptides"].
-- **Viral partners (`Q77CE4` ×2, `P0C739`) — 3 rows → REMOVE.**
+- **Viral partners (`Q77CE4` ×4, `P0C739`) — 5 rows → REMOVE.**
+  `Q77CE4` is recorded by IntAct and AgBase from each of two papers. The three AgBase rows
+  (`TAP2-goa.tsv` lines 54-56) were missing until 2026-12-29 and follow their IntAct twins.
   `projects/ADAPTIVE_IMMUNITY.md` rule 6: "Viral immune evasion is annotated on the viral
   protein. The TAP and LAT inhibitors above get symbiont-mediated suppression terms; the host
   protein gets no term for being targeted." No host-side evasion term was proposed. The
@@ -382,13 +387,13 @@ filled in verbatim from the cached record (`publications/PMID_8496691.md`, Yewde
 |---|---:|
 | ACCEPT | 40 |
 | TOO_GENERAL | 14 |
-| MODIFY | 12 |
+| MODIFY | 13 |
 | KEEP_AS_NON_CORE | 7 |
-| REMOVE | 3 |
-| **Total** | **76** |
+| REMOVE | 5 |
+| **Total** | **79** |
 
 Consistency was checked against `src/ai_gene_review/schema/action_consistency.yaml`: every
 `TOO_GENERAL` row is an ancestor of an `ACCEPT` or `KEEP_AS_NON_CORE` row (the sanctioned
-pattern), the three `REMOVE` rows are all bare `GO:0005515` (the named exception), and no term
+pattern), the five `REMOVE` rows are all bare `GO:0005515` (the named exception), and no term
 carries contradictory actions across its rows. `just validate human TAP2` and
 `just validate-quotes` both pass with no blocking error for this gene.

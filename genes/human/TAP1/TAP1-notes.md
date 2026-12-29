@@ -17,8 +17,8 @@ Materials used (all already on disk; nothing refetched, `fetch-gene` not run):
 - `TAP1-uniprot.txt` — Q03518, entry version 244, sequence version 3, 748 aa.
 - `TAP1-phylo.yaml` — PANTHER 19.0, family PTHR24221 (ATP-BINDING CASSETTE SUB-FAMILY B),
   subfamily PTHR24221:SF249 (ANTIGEN PEPTIDE TRANSPORTER 1), 6 IBA rows.
-- `publications/PMID_*.md` for all 34 cited PMIDs. Only 9 carry full text
-  (`full_text_available: true`): 22638925, 22810586, 25656091, 26789246, 28514442, 32296183,
+- `publications/PMID_*.md` for all 35 cited PMIDs. Only 10 carry full text
+  (`full_text_available: true`): 22638925, 22810586, 25377891, 25656091, 26789246, 28514442, 32296183,
   33961781, 35948544, 38805290. The other 25 are **abstract-only**, which bounds how hard any
   verdict against an experimental row may be pushed.
 - Two online lookups used only to check identifiers and ontology facts, never as support:
@@ -177,11 +177,11 @@ mouse Tap1 seed — a short donor list is not weak evidence), `GO:0019885` and `
 
 ## 4. Other decisions worth recording
 
-**Bare `GO:0005515` protein binding — 34 rows.** Per the protein-binding policy none is
+**Bare `GO:0005515` protein binding — 36 rows.** Per the protein-binding policy none is
 `MARK_AS_OVER_ANNOTATED`. Twelve `MODIFY` where the partner supports an informative MF:
 eight to `GO:0046979` TAP2 binding and four to `GO:0046980` tapasin binding (a real,
 TAP1-autonomous activity — TMD0 recruits tapasin 1:1 even without coreTAP, PMID:22638925).
-Twenty-two `REMOVE` as uninformative, which does not say the interactions are false:
+Twenty-four `REMOVE` as uninformative, which does not say the interactions are false:
 
 - **Twelve** rows from the HuRI Y2H screen, PMID:32296183
   [PMID:32296183 "yeast two-hybrid (Y2H) represents the only binary PPI assay that can be operated at sufficient throughput to systematically screen the human proteome for binary PPIs"].
@@ -194,7 +194,9 @@ Twenty-two `REMOVE` as uninformative, which does not say the interactions are fa
   host-side evasion term is proposed. Identifier note: Q77CE4 is **BHV-1** envelope
   glycoprotein N (UL49.5), not HCMV as the task brief had it — the citing papers
   PMID:15793001 and PMID:18802093 are both varicellovirus UL49.5 studies. P0C739 is EBV
-  BNLF2a. The handling is the same either way.
+  BNLF2a. The handling is the same either way. Q77CE4 has four rows: IntAct and AgBase each record
+  it from both papers. The two AgBase rows (`TAP1-goa.tsv` lines 83-84) were missing until
+  2026-12-29 and take the action of their IntAct twins.
 - **PLC co-members** P4HB, CALR, PDIA3 from PMID:17055437: real co-complex members, but the
   informative claim is cellular-component and is already carried by the `GO:0042824` rows.
 - **The multi-partner row** from PMID:18802093 (TAPBP + B2M + TAP2 + gN + ERP27 together):
@@ -246,10 +248,25 @@ correct and both kept — the heterodimer and the larger assembly are different 
 both appear in `core_functions`: `GO:0042825` under the transport core function and
 `GO:0042824` under the scaffold core function.
 
+**`GO:0015833` peptide transport vs its child `GO:0046968` peptide antigen transport**
+(revised 2026-12-29 to agree with TAP2). GOA has `GO:0046968` on TAP2 (IDA PMID:8496691, IMP
+PMID:1538751) but not on TAP1, so this review first kept the parent on all four rows. The
+PMID:11133832 row is now `MODIFY` to the child, because its own abstract ties the transport
+differences to class I antigen presentation; PMID:8496691, the paper behind TAP2's IDA, which assayed
+the human TAP1-TAP2 pair, is cited beside it. The other three parent rows are `TOO_GENERAL`, as on
+TAP2: their evidence does not identify the cargo as antigen. `core_functions` names `GO:0046968`, and
+a suggested question asks about the GOA gap. No `NEW` row, because CLAUDE.md rejects a `NEW` term that
+is a descendant of one the gene already carries. Two actions on one term raise the validator's
+"Inconsistent review actions" warning; that is deliberate, since the bar for `MODIFY` is each row's
+own evidence.
+What was checked: both `-goa.tsv` files, the TAP2 review, whose notes record the ancestry from
+QuickGO, and `gocams/index.tsv`, where all four models give both subunits the same process
+(`GO:0019885`). No other comparator was queried.
+
 **`GO:0046967` cytosol to ER transport vs `GO:0015833` peptide transport**: not redundant.
 QuickGO ancestry shows neither is an ancestor of the other — `GO:0046967` is specific about
-direction and compartments, `GO:0015833` about cargo. Both accepted; both are what TAP1
-actually does
+direction and compartments, `GO:0015833` and its child `GO:0046968` about cargo. Both kinds of
+claim are asserted; both are what TAP1 actually does
 [PMID:25656091 "Cytosolic proteasomes continuously degrade proteins into peptides, which are actively transported across the endoplasmic reticulum (ER) membrane by the transporter associated with antigen processing (TAP)."].
 PMID:7538543 is abstract-only; its abstract does state the TAP-dependent cytosol-to-ER route,
 so the IMP row stands without my needing the full text.
@@ -273,9 +290,8 @@ kept as non-core. These are the dendritic-cell cross-presentation route
 [Reactome:R-HSA-8863914 "In DCs subset of ER proteins including MHC-I peptide loading complex (PLC) and transporter associated with antigen processing (TAP) transit to phagosomes via the intermediate compartment ER-Golgi intermediate compartment (ERGIC) (Cebrian et al. 2011)."],
 real but peripheral to the ER-membrane core.
 
-**No `NEW` rows proposed.** The participation test is satisfied for the processes TAP1 does
-work in, but every one of them is already annotated (`GO:0019885`, `GO:0015833`, `GO:0046967`).
-No comparator-check argument was needed, and I did not manufacture an assertion to fill a gap.
+**No `NEW` row proposed.** `GO:0046968` enters by `MODIFY` (above), and the other processes TAP1 does
+work in are already annotated (`GO:0019885`, `GO:0046967`).
 
 ## 5. Core functions recorded
 

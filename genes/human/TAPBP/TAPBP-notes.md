@@ -210,14 +210,14 @@ accepted term in this review entails it (the candidate `chaperone-mediated prote
 It is therefore as precise as its own evidence allows and peripheral to the informative,
 MHC-I-specific claims: keep, non-core. Not `TOO_GENERAL`, because nothing kept here entails it.
 
-### Protein binding (`GO:0005515`, 10 rows)
+### Protein binding (`GO:0005515`, 13 rows)
 
-Policy applied row by row. Six rows whose WITH/FROM names TAP1 (Q03518) or TAP2 (Q03519)
+Policy applied row by row. Seven rows whose WITH/FROM names TAP1 (Q03518) or TAP2 (Q03519)
 MODIFY to the informative terms the gene already carries, `GO:0046978 TAP1 binding` and
 `GO:0046979 TAP2 binding` — both independently established by IDA
 [PMID:22638925 "For both TMD0s, co-precipitation of tapasin was observed."] and by
-UniProt's IntAct-backed interaction records (13 experiments for TAP1, 8 for TAP2). Four rows
-whose partner is a viral immunoevasin — bovine herpesvirus 1 UL49.5/gN (Q77CE4, two rows)
+UniProt's IntAct-backed interaction records (13 experiments for TAP1, 8 for TAP2). Six rows
+whose partner is a viral immunoevasin — bovine herpesvirus 1 UL49.5/gN (Q77CE4, four rows)
 and EBV BNLF2a (P0C739, two rows, one of them from a systematic virus-host interactome screen
 [PMID:22810586 "by systematically examining host interactome and transcriptome network perturbations caused by DNA tumour virus proteins"])
 — are REMOVEd as uninformative: the interactions are real and stay recorded in UniProt/IntAct,
@@ -227,6 +227,12 @@ published mechanism targets TAP directly with tapasin dispensable
 [PMID:19201886 "For interactions of BNLF2a with the HLA class I peptide-loading complex, the presence of TAP2 is essential, whereas tapasin is dispensible."].
 Removal never means the interaction is false, and `MARK_AS_OVER_ANNOTATED` is excluded for
 `GO:0005515` by name.
+
+**Correction (2026-12-29): GOA has 61 rows, not 57.** The first pass left out four rows that repeat a
+term, evidence code, reference and WITH/FROM already reviewed: AgBase's copies of three IntAct
+`GO:0005515` rows (PMID:15793001 with Q77CE4; PMID:18802093 with Q03518 and with Q77CE4) and the
+second of UniProt's two `GO:0060090` IDA rows from PMID:17947644. Each now has its own row with its
+twin's action (two `MODIFY`, two `REMOVE`).
 
 ### Cross-species WITH/FROM on the TAP1/TAP2 IPI rows
 
@@ -261,7 +267,7 @@ rows, per the maintainer ruling that names `membrane` as the example of that act
   of the `GO:0023024` IBA, and the cross-species WITH/FROM on the PMID:12047747 IPI rows — both
   fail the depth test in CLAUDE.md: the propagated claim is true for this gene, and the
   cross-species design is normal practice. Both are recorded as prose in `reason` instead.
-- No `NEW` rows. The existing 57 rows already cover the adaptor activity, the chaperone/editor
+- No `NEW` rows. The existing 61 rows already cover the adaptor activity, the chaperone/editor
   activity, both complexes, both TAP subunits, the class Ia and class Ib processes and the
   locations; the participation and comparator tests gave me nothing extra that is not already
   entailed.

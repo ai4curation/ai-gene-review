@@ -166,8 +166,9 @@ catalytic happens there.
 
 ## Broad process rows
 
-- `GO:0019882 antigen processing and presentation` (InterPro IEA) → `TOO_GENERAL`. Verified: GO:0019886
-  is a subclass of GO:0019882 by two paths, and GO:0019886 is kept.
+- `GO:0019882 antigen processing and presentation` (InterPro IEA) → `ACCEPT`. Verified: GO:0019886
+  is a subclass of GO:0019882 by two paths, and GO:0019886 is kept, but the term names a definite pathway,
+  so the 2026-11-14 ruling keeps it. Revised to agree with HLA-A, HLA-B, HLA-DRA and HLA-DRB1.
 - `GO:0006955 immune response` (InterPro IEA) → `KEEP_AS_NON_CORE`, **not** TOO_GENERAL. Checked the
   ancestry: GO:0006955 is *not* an ancestor of GO:0019886, GO:0019882 or GO:0002503 — immune response
   and antigen processing and presentation are sibling children of GO:0002376 immune system process —
@@ -232,8 +233,8 @@ GO already uses for GO:0140713 histone chaperone activity under GO:0042393 histo
 
 | action | n |
 |---|---|
-| ACCEPT | 22 |
+| ACCEPT | 23 |
 | KEEP_AS_NON_CORE | 5 |
-| TOO_GENERAL | 3 |
+| TOO_GENERAL | 2 |
 | MODIFY | 2 |
 | MARK_AS_OVER_ANNOTATED | 1 |

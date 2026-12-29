@@ -203,7 +203,8 @@ Reactome entries were confirmed cached (`reactome/R-HSA-2213244.md`, `reactome/R
 before being cited.
 
 `GO:0016020 membrane` (InterPro IEA) → `TOO_GENERAL`, ancestry verified: both specific membrane terms
-are descendants and both are accepted. `GO:0019882` → `TOO_GENERAL` (ancestor of kept GO:0019886).
+are descendants and both are accepted. `GO:0019882` → `ACCEPT`: an ancestor of kept
+GO:0019886, but it names a definite pathway, so the 2026-11-14 ruling keeps it (as on HLA-DRB1).
 `GO:0006955 immune response` → `KEEP_AS_NON_CORE`, **not** TOO_GENERAL: checked, and it is not an
 ancestor of any term kept here (it is a sibling of GO:0019882 under GO:0002376).
 `GO:0050778` and `GO:0050870` → `KEEP_AS_NON_CORE`; not `MODIFY`, since a propagated row stopping at
@@ -236,9 +237,9 @@ GO:0140713 histone chaperone activity under GO:0042393 histone binding.
 
 | action | n |
 |---|---|
-| ACCEPT | 22 |
+| ACCEPT | 23 |
 | KEEP_AS_NON_CORE | 6 |
-| TOO_GENERAL | 3 |
+| TOO_GENERAL | 2 |
 | MARK_AS_OVER_ANNOTATED | 3 |
 | MODIFY | 2 |
 | REMOVE | 2 |

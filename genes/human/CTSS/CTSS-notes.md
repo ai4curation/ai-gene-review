@@ -66,10 +66,12 @@ with the cell-type split spelled out as
 **Where the cluster resolves.** `GO:0019886` (exogenous peptide antigen via MHC class II)
 `is_a` `GO:0048002` (peptide antigen) `is_a` `GO:0019882` (antigen processing and
 presentation) — verified in the GO snapshot, not assumed. `GO:0019886` is therefore the
-informative member and carries both an IDA (PMID:30612035) and a Reactome TAS; the other
-two rows are entailed by it and stop short on their own, so they are `TOO_GENERAL`
-(term-level, not a comment on PMID:8612130's quality, which is the strongest evidence in
-the file and is cited under `GO:0019886` and `GO:0004197` as well).
+informative member and carries both an IDA (PMID:30612035) and a Reactome TAS. `GO:0019882`
+names a definite pathway and is accepted under the 2026-11-14 ruling; `GO:0048002`
+is `MODIFY` to `GO:0019886`, because its own reference, PMID:8612130, already shows the class II
+step (the abstract settles class II; the exogenous route is from the invariant-chain step and
+PMID:30612035). That paper is the strongest evidence in
+the file and is cited under `GO:0019886` and `GO:0004197` as well.
 
 `GO:0002577` *regulation of* antigen processing and presentation is a different matter.
 Its reference, PMID:22365146, is about **cystatin F regulating cathepsin S**, not the
@@ -116,8 +118,8 @@ I verified the catalytic-class relationship rather than assuming it:
   entity in the catalyst set. The set is six MMPs plus CTSS: the MMPs are
   metalloendopeptidases and CTSS is a cysteine endopeptidase, so the serine-type term is
   wrong for **every** member, which is what makes an event-level fix the right ask.
-  The symmetric check confirms the reading: the five Reactome events behind the gene's
-  `GO:0004197` TAS rows (R-HSA-1678920, R-HSA-1678981, R-HSA-2130349, R-HSA-2130504,
+  The symmetric check confirms the reading: the four Reactome events behind the gene's
+  `GO:0004197` TAS rows (R-HSA-1678981, R-HSA-2130349, R-HSA-2130504,
   R-HSA-2130706) are all cross-referenced from `GO:0004197`, i.e. Reactome gets the class
   right everywhere else on this gene.
 - **The event record does not itself claim serine chemistry.** It says only
@@ -376,25 +378,24 @@ Ancestry verified: `GO:0004197` ⊂ `GO:0008234` ⊂ `GO:0008233`.
 
 | Action | Rows |
 |---|---|
-| ACCEPT | 31 |
+| ACCEPT | 32 |
 | KEEP_AS_NON_CORE | 29 |
-| TOO_GENERAL | 10 |
+| TOO_GENERAL | 8 |
 | REMOVE | 3 |
 | MARK_AS_OVER_ANNOTATED | 2 |
-| MODIFY | 1 |
+| MODIFY | 2 |
 | UNDECIDED | 1 |
 
 ACCEPT: `GO:0004197` ×10, `GO:0008234` ×3, `GO:0005764` ×3, `GO:0036021` ×3,
 `GO:0043202` ×3, `GO:0030163` ×3, `GO:0045335` ×2, `GO:0019886` ×2, `GO:0005770`,
-`GO:0016485`.
+`GO:0016485`, `GO:0019882`.
 KEEP_AS_NON_CORE: `GO:0005576` ×9, `GO:0001968` ×2, `GO:0043394` ×2, `GO:0031012` ×2,
 `GO:0022617` ×2, `GO:0030574` ×2, `GO:0034769` ×2, `GO:0005518`, `GO:0043236`,
 `GO:1904724`, `GO:1904813`, `GO:0002224`, `GO:0002250`, `GO:0160025`, `GO:2001259`.
-TOO_GENERAL: `GO:0006508` ×4, `GO:0008233` ×2, `GO:0005773`, `GO:0006955`,
-`GO:0019882`, `GO:0048002`.
+TOO_GENERAL: `GO:0006508` ×4, `GO:0008233` ×2, `GO:0005773`, `GO:0006955`.
 REMOVE: `GO:0004252` (wrong catalytic class) and `GO:0005515` ×2 (protein-binding policy).
 MARK_AS_OVER_ANNOTATED: `GO:0016020`, `GO:0010447`.
-MODIFY: `GO:0002577` → `GO:0019886`.
+MODIFY: `GO:0002577` → `GO:0019886`, `GO:0048002` → `GO:0019886`.
 UNDECIDED: `GO:0097067`.
 
 Three `source_defects`: REACTOME / `WRONG_TERM` / CONFIRMED / REPOINT
