@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 import yaml
 
+from ai_gene_review.validation import reference_titles
 from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.quote_check import (
     Outcome,
@@ -20,6 +21,7 @@ from ai_gene_review.validation.quote_check import (
     main,
     validate_quote_sources_exist,
 )
+from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 from ai_gene_review.validation.validation_report import ValidationReport
 from tests.frozen_repo import FROZEN_REPO
 
@@ -131,6 +133,24 @@ def test_main_exit_code(tmp_path: Path):
     bad.write_text(yaml.safe_dump({"evidence": [{"source_id": TP53, "supporting_text": "invented"}]}))
     assert main([str(good)]) == 0
     assert main([str(bad)]) == 1
+
+
+def test_wrong_reference_title_fails(tmp_path, monkeypatch, capsys):
+    """Every file kind gets the title check, and the paper's own title passes it."""
+    pubs = tmp_path / "publications"
+    pubs.mkdir()
+    (pubs / "PMID_1.md").write_text(
+        "---\nreference_id: PMID:1\ntitle: The real title\ncontent_type: abstract_only\n---\n\n"
+        "# The real title\n\n## Content\n\nText.\n"
+    )
+    validator = build_supporting_text_validator(pubs)
+    monkeypatch.setattr(reference_titles, "build_supporting_text_validator", lambda _=None: validator)
+    doc = tmp_path / "gocam-review.yaml"
+    doc.write_text(yaml.safe_dump({"references": [{"id": "PMID:1", "title": "The real title"}]}))
+    assert main([str(doc)]) == 0
+    doc.write_text(yaml.safe_dump({"references": [{"id": "PMID:1", "title": "An invented title"}]}))
+    assert main([str(doc)]) == 1
+    assert "Reference title mismatch (PMID:1)" in capsys.readouterr().out
 
 
 def test_default_scope_covers_every_non_gene_review_kind():

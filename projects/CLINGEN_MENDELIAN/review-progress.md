@@ -8834,3 +8834,103 @@ if __name__ == '__main__':
     print(json.dumps(verify(json.loads(Path(QUEUE).read_text()), Path(PROJECT).read_text(),
                             Path(JOURNAL).read_bytes())))
 ```
+
+
+<a id="completion-checkpoint-786-2026-12-29-052941-utc"></a>
+
+## Completion checkpoint 786 (2026-12-29T05:29:41Z)
+
+Publish the already accepted **AGA** locus: **786 / 2,876 complete; 2,090 remaining**. The original 235 queue records and 195 prior updates are unchanged. This tracker update grants no additional gene credit.
+
+| Gene | Gene PR | Accepted ordinal | Native / total contexts | Delivered canonical quotes |
+|---|---|---:|---:|---:|
+| AGA | [#10786](https://github.com/ai4curation/ai-gene-review/pull/10786) | 786 | 21 / 23 | 42 |
+
+The [exact-head approval](https://github.com/ai4curation/ai-gene-review/pull/10786#pullrequestreview-6540102173) applies to `c9a6b9316547e7d6427afcd9035d44d8da31ce8f`. The actual squash merge is `c9e90e6c47982e3fabb645766be07a8a6fb9e603`. All 28 retained review/source inputs, including the eight delivered paths, match the reviewed head, actual merge and cutoff main snapshot. The review is COMPLETE with 21 native contexts, two retained NEW annotations, one core function and three explicit UNDECIDED contexts. Its 42 canonical quote occurrences have zero unchecked, blocking or baselined results. COMPLETE does not resolve the uncertain binding contexts, and quote correspondence alone does not establish biological entailment.
+
+The [successful PR Build](https://github.com/ai4curation/ai-gene-review/actions/runs/52448463538), [job162248412688](https://github.com/ai4curation/ai-gene-review/actions/runs/52448463538/job/162248412688), executed synthetic checkout `34bf98517df1f11255c53cdedb267277f4be6aab`. Its entire tree exactly matches the actual squash-merge tree `509de2f50c53609d0bcbaad34ce695a6a5c494de`; both share base parent `803069b4d026904bcf06fc98762f7786606f485a`. This establishes the same tested content, without claiming that the pending actual-merge push had succeeded at acceptance. The executed scope was AGA validation, repository-wide and incoming-local-source quote checks, 55,829 history records and 54 history tests. The general test suite, example tests, standalone benchmark and automation were conditionally skipped; prediction validation was a no-op and the family step found zero residue claims or mappings. Repository-wide quote checks reported 85,332 verified, 2,513 unchecked web/no-reference entries and zero failure categories. Those corpus limits do not alter the separate 42-quote AGA audit.
+
+[AGBL5 PR10793](https://github.com/ai4curation/ai-gene-review/pull/10793) was merged but awaiting actual-main integration acceptance; [AKT2 PR10811](https://github.com/ai4curation/ai-gene-review/pull/10811) was open at preparation. Both remain unchecked and uncredited in this checkpoint. These are preparation-time snapshots, not claims about subsequent changes.
+
+Reproduce preservation, identity and exact Git-object checks from the repository root; the referenced Git objects must already be available. Hosted approval/CI state is documented by the links and execution evidence above, not re-queried by this byte proof.
+
+```python
+"""Reproduce checkpoint786 preservation and exact retained Git-object checks.
+
+Run from the repository root with the referenced commits available. For a shallow
+checkout, fetch the four named revisions from origin before running. This proof
+does not fetch objects or independently query the linked approval and CI state.
+"""
+import copy,hashlib,json,re,subprocess
+from pathlib import Path
+BASE='02454245c674ee23c746b9e52ae28bb8c2dea23f'
+PROJECT='projects/CLINGEN_MENDELIAN.md'
+QUEUE='projects/CLINGEN_MENDELIAN/publication-queue.json'
+JOURNAL='projects/CLINGEN_MENDELIAN/review-progress.md'
+def git(*args):return subprocess.check_output(['git','--no-optional-locks',*args])
+def encode(value):return (json.dumps(value,indent=2,ensure_ascii=False)+'\n').encode()
+def verify(queue,project,journal=None):
+ original_bytes=git('show',BASE+':'+QUEUE);original=json.loads(original_bytes)
+ assert len(original['genes'])==235 and len(original['completion_updates'])==195
+ assert original['completion_updates'][-1]['counts']['completed']==785
+ assert len(queue['completion_updates'])==196 and queue['genes']==original['genes']
+ assert queue['completion_updates'][:-1]==original['completion_updates']
+ update=queue['completion_updates'][-1]
+ assert update['logical_predecessor_checkpoint']==785 and update['completion_cutoff_main']==BASE
+ assert update['new_gene_acceptances']==0 and not update['completion_credit']
+ assert update['counts']==dict(completed=786,campaign_audited_merged=786,original_merged=786,pending_followups=0,remaining=2090)
+ assert update['new_distinct_campaign_genes']==update['new_distinct_original_genes']==1
+ assert len(update['new_completed_genes'])==1
+ reverse=copy.deepcopy(queue);reverse['completion_updates'].pop()
+ for key in ['latest_completion_snapshot_utc','status']:reverse[key]=original[key]
+ assert encode(reverse)==original_bytes
+ rows=re.findall(r'^- \[([ x])\] \*\*([^*]+)\*\*.*?\b(HGNC:\d+)\b',project,re.M)
+ assert len(rows)==len({r[1] for r in rows})==len({r[2] for r in rows})==2876
+ assert sum(r[0]=='x' for r in rows)==786
+ assert ('x','AGA','HGNC:318') in rows and ('x','AFF2','HGNC:3776') in rows
+ assert (' ','AGBL5','HGNC:26147') in rows and (' ','AKT2','HGNC:392') in rows
+ expected=git('show',BASE+':'+PROJECT).decode().replace('- [ ] **AGA**','- [x] **AGA**',1)
+ expected=expected.replace('**785 of 2,876 genes are complete; 2,091 remain.**','**786 of 2,876 genes are complete; 2,090 remain.**',1)
+ expected=expected.replace('This checkpoint adds the accepted human AFF2 merge after successful scoped validation on its actual merged commit. Earlier acceptances and their recorded uncertainties are preserved.','This checkpoint publishes the accepted human AGA review after verified delivery and successful scoped checks on a tree identical to its actual merge. Earlier acceptances and their recorded uncertainties are preserved.',1)
+ anchor=update['journal_anchor'];assert anchor.startswith('completion-checkpoint-786-')
+ old_anchor=original['completion_updates'][-1]['journal_anchor'];assert expected.count(old_anchor)==1
+ expected=expected.replace(old_anchor,anchor,1);assert project==expected
+ entry=update['new_completed_genes'][0];e=entry['durable_merge_evidence']
+ assert (entry['gene'],e['gene'],e['hgnc'],e['uniprot'],e['accepted_ordinal'])==('AGA','AGA','HGNC:318','P20933',786)
+ assert e['reviewed_head']=='c9a6b9316547e7d6427afcd9035d44d8da31ce8f'
+ assert e['actual_merge']=='c9e90e6c47982e3fabb645766be07a8a6fb9e603'
+ assert e['approval']==6540102173 and e['approval_commit']==e['reviewed_head']
+ assert e['accepted_by']=='ROOT' and e['root_accepted'] and e['verified_delivery']
+ assert (e['native_contexts'],e['total_contexts'],e['new_annotations'],e['alternative_products'],e['core_functions'],e['review_status'])==(21,23,2,0,1,'COMPLETE')
+ assert e['actions']==dict(ACCEPT=11,REMOVE=1,UNDECIDED=3,KEEP_AS_NON_CORE=4,TOO_GENERAL=2,NEW=2)
+ assert e['direct_gene_quotes']==dict(verified_occurrences=42,unchecked=0,blocking=0,baselined=0)
+ assert git('show','-s','--format=%P',e['actual_merge']).decode().split()==[e['actual_parent']]
+ assert git('rev-parse',e['actual_merge']+'^{tree}').decode().strip()==e['actual_merge_tree']
+ git('merge-base','--is-ancestor',e['actual_merge'],BASE)
+ inputs=e['retained_inputs'];assert len(inputs)==len({f['path'] for f in inputs})==28
+ assert len(e['delivery_paths'])==len(set(e['delivery_paths']))==8
+ assert set(e['delivery_paths'])<={f['path'] for f in inputs}
+ comparisons=0
+ for revision in [e['reviewed_head'],e['actual_merge'],BASE]:
+  for f in inputs:
+   meta,path=git('ls-tree',revision,'--',f['path']).decode().strip().split('\t');mode,kind,blob=meta.split();content=git('cat-file','blob',blob)
+   assert (path,mode,kind,blob,len(content),hashlib.sha256(content).hexdigest())==(f['path'],f['mode'],f['type'],f['git_blob'],f['bytes'],f['sha256']);comparisons+=1
+ integration=e['integration'];run=integration['successful_pr_run']
+ assert (run['id'],run['event'],run['head_sha'],run['conclusion'],run['job_id'],run['job_conclusion'])==(52448463538,'pull_request',e['reviewed_head'],'success',162248412688,'success')
+ synthetic=integration['executed_checkout'];assert synthetic=='34bf98517df1f11255c53cdedb267277f4be6aab'
+ assert git('show','-s','--format=%P',synthetic).decode().split()==[e['actual_parent'],e['reviewed_head']]
+ assert git('rev-parse',synthetic+'^{tree}').decode().strip()==e['actual_merge_tree']==integration['actual_merge_tree']==integration['synthetic_tree']
+ assert integration['entire_tree_equal']
+ scope=e['integration_execution_scope'];assert scope['gene_review']['executed'] and scope['gene_review']['passed']
+ assert scope['history']['tests_passed']==54 and scope['history']['records']==55829
+ assert scope['incoming_local_source_quotes']['blocking']==scope['incoming_local_source_quotes']['unchecked']==0
+ assert scope['whole_repo_quotes']['verified']==85332 and scope['whole_repo_quotes']['unchecked_web_or_no_reference']==2513
+ assert not any(scope[k] for k in ['general_test_suite_executed','example_tests_executed','standalone_benchmark_executed','agentic_automation_executed'])
+ if journal is not None:
+  old_journal=git('show',BASE+':'+JOURNAL);assert journal.startswith(old_journal)
+  assert journal[len(old_journal):].count(('<a id="'+anchor+'"></a>').encode())==1
+  assert ('/'+'Users'+'/').encode() not in journal[len(old_journal):]
+ assert ('/'+'Users'+'/') not in json.dumps(update)
+ return dict(checkpoint=786,remaining=2090,unique_added_loci=1,preserved_original_queue_records=235,preserved_prior_updates=195,delivered_quote_occurrences=42,git_object_comparisons=comparisons,new_gene_acceptances=0)
+if __name__=='__main__':print(json.dumps(verify(json.loads(Path(QUEUE).read_text()),Path(PROJECT).read_text(),Path(JOURNAL).read_bytes())))
+```

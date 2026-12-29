@@ -111,11 +111,8 @@ from ai_gene_review.validation.module_clade_nodes import (
 )
 from ai_gene_review.validation.quote_check import Outcome as QuoteOutcome
 from ai_gene_review.validation.quote_check import check_document
-from ai_gene_review.validation.supporting_text import (
-    LITERATURE_PREFIXES,
-    build_supporting_text_validator,
-    is_unfetchable,
-)
+from ai_gene_review.validation.reference_titles import validate_reference_titles
+from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
 # A resolver answers: given a CURIE, return (status, primary_label, aliases).
 # status is "ok" when the id resolved, "ok_no_aliases" when it resolved but the
@@ -2165,7 +2162,7 @@ def iter_evidence_go_terms(obj: object) -> Iterator[Tuple[str, str]]:
     ``source_id`` with the term's name as ``title``. Those are ontology labels
     like any ``term`` block and drift the same way, but they are not reached
     by :func:`iter_terms` (which only follows ``term`` keys) nor by
-    :func:`iter_reference_titles` (literature only) -- so a refresh that
+    :func:`~ai_gene_review.validation.reference_titles.iter_reference_titles` (literature only) -- so a refresh that
     repoints the ``term`` blocks can leave an evidence entry citing the
     retired id under its pre-obsoletion name. Untitled citations are skipped:
     there is nothing to compare.
@@ -2193,38 +2190,6 @@ def iter_evidence_go_terms(obj: object) -> Iterator[Tuple[str, str]]:
     elif isinstance(obj, list):
         for item in obj:
             yield from iter_evidence_go_terms(item)
-
-
-def iter_reference_titles(obj: object) -> Iterator[Tuple[str, str]]:
-    """Yield ``(reference_id, title)`` for every literature reference with a title.
-
-    A reference is any mapping carrying a literature identifier -- ``id`` (top
-    level ``references:`` list) or ``source_id`` (inline ``EvidenceItem``) with a
-    ``PMID:``/``DOI:`` prefix -- alongside a non-empty ``title``. Non-literature
-    ids (``GO:``, ``file:``, ``PANTHER:``, local node ids, ``MODULE:...``) are
-    ignored: they have no fetchable publication title to check against.
-
-    >>> doc = {"references": [{"id": "PMID:1", "title": "A"}],
-    ...        "module": {"id": "notch", "label": "Notch",
-    ...                   "evidence": [{"source_id": "GO:1", "title": "grounding"}]}}
-    >>> list(iter_reference_titles(doc))
-    [('PMID:1', 'A')]
-    """
-    if isinstance(obj, dict):
-        ref_id = obj.get("id") or obj.get("source_id")
-        title = obj.get("title")
-        if (
-            isinstance(ref_id, str)
-            and isinstance(title, str)
-            and title.strip()
-            and ref_id.split(":", 1)[0].upper() in LITERATURE_PREFIXES
-        ):
-            yield (ref_id, title)
-        for value in obj.values():
-            yield from iter_reference_titles(value)
-    elif isinstance(obj, list):
-        for item in obj:
-            yield from iter_reference_titles(item)
 
 
 def validate_supporting_text(
@@ -2260,51 +2225,6 @@ def validate_supporting_text(
         else:
             message = f"Supporting text mismatch ({ref}) at {result.quote.path}: {result.detail}"
         errors.append(message)
-    return errors
-
-
-def validate_reference_titles(
-    doc: object,
-    publications_dir: Optional[Path] = None,
-) -> List[str]:
-    """Verify every literature reference title against the cited publication.
-
-    For each ``PMID:``/``DOI:`` reference that carries a ``title`` (in the top
-    level ``references:`` list or an inline ``EvidenceItem``), the title is
-    compared (normalized) with the fetched/cached publication title using the
-    same matcher gene reviews use. Returns an error for each title that does not
-    match its publication (a wrong PMID, a stale or abbreviated title) and for each
-    reference that is not cached and cannot be fetched.
-
-    A no-op when the reference validator is not installed.
-    """
-    if not isinstance(doc, dict):
-        return []
-    refs = list(dict.fromkeys(iter_reference_titles(doc)))  # de-dupe, keep order
-    if not refs:
-        return []
-
-    validator, _ = build_supporting_text_validator(publications_dir)
-    if validator is None:
-        return []
-
-    errors: List[str] = []
-    for ref_id, title in refs:
-        try:
-            result = validator.validate_title(ref_id, title)
-        except Exception as exc:  # noqa: BLE001 - external publication service
-            errors.append(
-                f"Reference title unverified ({ref_id}): fetch failed: "
-                f"{type(exc).__name__}: {exc}"
-            )
-            continue
-        if result.is_valid:
-            continue
-        message = str(getattr(result, "message", "") or "")
-        if is_unfetchable(message):
-            errors.append(f"Reference title unverified ({ref_id}): {message}")
-        else:
-            errors.append(f"Reference title mismatch ({ref_id}): {message}")
     return errors
 
 

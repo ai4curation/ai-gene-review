@@ -901,7 +901,8 @@ points to the wrong paper).
 **Every `supporting_text` is copied word for word from a cached source that can be fetched
 again. If it is not, it is not evidence.** Never paraphrase, shorten or tidy a quote to make it
 fit a claim. If no cached source says it, leave `supporting_text` out, and put your own words in
-`reason`, `statement` or the notes. Cite a cached UniProt record as
+`reason`, `statement` or the notes. The header of a
+deep-research report (`model:`, `provider:`, ...) is not part of the report and cannot be quoted. Cite a cached UniProt record as
 `file:<ORG>/<GENE>/<GENE>-uniprot.txt`, not as `UniProtKB:<ACC>`, so that the quote is checked.
 
 The reference validator already catches the *mechanical* citation failures automatically: it
@@ -938,8 +939,10 @@ whether its source is named by `source_id`, `reference_id`, `reference` or the
 enclosing `references[].id`. It runs on every PR, not only when the quoting file
 changes, because a quote breaks when its *source* changes: editing a gene review
 can break a family review or module that quotes it, so re-run it after rewriting
-any file that others cite. Quotes from a web page
-(`url:`) are checked against the copy in `publications/`; commit that copy with the quote.
+any file that others cite. It also checks that each recorded reference `title` is the
+cited paper's own title: copy it from `publications/`, never write it from memory.
+Quotes from a web page (`url:`) are checked against the copy in `publications/`; commit
+that copy with the quote.
 
 **Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against
