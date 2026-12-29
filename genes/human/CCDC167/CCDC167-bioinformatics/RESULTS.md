@@ -28,4 +28,4 @@ XENLA|Gene=ccdc167.S|UniProtKB=A0A1L8G0U5	97	79-97	1.99	LLSVAIFLLFALGYYCWTL	79-9
 XENTR|Xenbase=XB-GENE-5947586|UniProtKB=A4QNG1	97	79-97	2.01	LLSVAIFLLFAVGYYCWTL	79-97	2.01	LLSVAIFLLFAVGYYCWTL
 ```
 
-Twenty of 22 sequences have a C-terminal peak of at least 1.85. The rat model has a hydrophobic segment at 79–97 followed by a long extension. The opossum model lacks a comparable hydrophobic segment anywhere in its 150 residues. Its sequence alone cannot distinguish a lineage difference from a gene-model difference.
+Twenty of 22 sequences have a C-terminal peak of at least 1.85. The rat model has a hydrophobic segment at 78–96 followed by a long extension. The opossum model lacks a comparable hydrophobic segment anywhere in its 150 residues. Its sequence alone cannot distinguish a lineage difference from a gene-model difference.
