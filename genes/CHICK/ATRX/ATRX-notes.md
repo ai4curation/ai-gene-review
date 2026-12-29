@@ -1,0 +1,19 @@
+# Curation Notes for *Gallus gallus* `ATRX` (`UniProtKB:A0A8V0YT68`)
+
+## 1. Orthology, Domain Architecture, and Catalytic Conservation
+
+Chicken `ATRX` (`UniProtKB:A0A8V0YT68`, `AN26`, `PANTHER:PTN000085184`, 2427 aa, TrEMBL SV=1) is the 1:1 avian ortholog of human `ATRX` (`UniProtKB:P46100`, 2492 aa) and mouse `Atrx` (`UniProtKB:Q61687`, 2476 aa) inside the full-length `Euteleostomi` clade (`PANTHER:PTN002923543`) of `PTHR46357:SF1`.
+
+Non-circular sequence analysis (`file:interpro/panther/PTHR46357/PTHR46357-bioinformatics/RESULTS.md`, `file:CHICK/ATRX/ATRX-phylo.yaml`) confirms complete retention of every functional module established in mammalian `ATRX`:
+- **ADD zinc-finger histone-reader domain**: Retains `12/12` zinc-coordinating cysteines (`C179..C276`), the invariant `Y211,Y212,D215,Q227` H3K9me2/3-binding pocket (aligned to human `Tyr203,Tyr204,Asp207,Gln219`), and the `D220,D225,E226` unmodified-H3K4 acidic triad (aligned to human `Asp212,Asp217,Glu218`).
+- **HP1 chromoshadow-binding motif**: Conserves the variant `LxVxL` motif `LIVKL` at residues `591–595` (corresponding to human `LYVKL@586` and mouse `LFVKL@578`), supporting `GO:0070087` (`chromo shadow domain binding`).
+- **DAXX helical-bundle interaction motif**: Conserves `DPENRI` at residues `1219–1224` (human `DPENRI@1266`).
+- **SNF2 ATPase/DNA-translocase motor**: Conserves Walker A `CMGLGKTL@1530` with catalytic `K1535` (human `K1600`), DEXHc motif II `DEGHILK@1654` (`D1654,E1655,H1657`, aligned to human `D1719,E1720,H1722`), and Helicase-C motif V `STKAGSLGINLV@2051`.
+
+## 2. Key Annotation Decisions (`35` GOA rows)
+
+All 35 annotations in `ATRX-goa.tsv` derive from phylogenetic propagation (`IBA` `GO_REF:0000033`) or electronic orthology/rule transfers (`IEA` `GO_REF:0000104`, `GO_REF:0000107`, `GO_REF:0000117`, `GO_REF:0000120`) from human `P46100` and mouse `Q61687`:
+- **Core `ACCEPT` set**: `GO:0140658` (`ATP-dependent chromatin remodeler activity`), `GO:0062072` (`histone H3K9me2/3 reader activity`), `GO:0042393` (`histone binding`), `GO:0070087` (`chromo shadow domain binding`), `GO:0031490` (`chromatin DNA binding`), `GO:0003682` (`chromatin binding`), `GO:0005524` (`ATP binding`), `GO:0006338` (`chromatin remodeling`, 2 rows), `GO:0006325` (`chromatin organization`), `GO:0140719` (`constitutive heterochromatin formation`), `GO:0031509` (`subtelomeric heterochromatin formation`), `GO:0031297` (`replication fork processing`, 2 rows), `GO:0010571` (`positive regulation of nuclear cell cycle DNA replication`), `GO:0070198` (`protein localization to chromosome, telomeric region`), `GO:0005634` (`nucleus`, 2 rows), `GO:0005721` (`pericentric heterochromatin`, 2 rows), `GO:0000792` (`heterochromatin`), `GO:0000781` (`chromosome, telomeric region`), `GO:0099115` (`chromosome, subtelomeric region`), `GO:0000779` (`condensed chromosome, centromeric region`), `GO:0000228` (`nuclear chromosome`), and `GO:0016605` (`PML body`).
+- **`TOO_GENERAL` set**: Imprecise parent terms mapped by `UniRule` or `ARBA`/`Compara` whose evidence stops at the broad level while specific descendants are `ACCEPT`ed here: `GO:0000166` (`nucleotide binding`, subsumed by `GO:0005524`), `GO:0016787` (`hydrolase activity`, subsumed by `GO:0140658` via `GO:0016887`), `GO:0005694` (`chromosome`, subsumed by `GO:0000781` and `GO:0005721`), and `GO:0016604` (`nuclear body`, subsumed by `GO:0016605`).
+- **`KEEP_AS_NON_CORE` set**: Contextual or downstream biological processes transferred from human/mouse (`GO:0032206`, `GO:0045944`, `GO:0072711`, `GO:1904908`), matching `human/ATRX`.
+- **`MARK_AS_OVER_ANNOTATED`**: `GO:0030330` (`DNA damage response, signal transduction by p53 class mediator`, `IEA` from mouse `Q61687`), because p53 activation upon `Atrx` loss in mouse models is a secondary checkpoint response to replication-associated DNA damage rather than a signaling pathway mediated by ATRX itself (matching `human/ATRX` and `mouse/Atrx`).
