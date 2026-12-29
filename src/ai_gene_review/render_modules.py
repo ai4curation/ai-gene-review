@@ -9,7 +9,6 @@ from pathlib import Path
 from typing import Any, Optional
 from urllib.parse import quote
 
-import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from ai_gene_review.render import full_text_badge
@@ -23,7 +22,7 @@ from ai_gene_review.module_process_projection import (
     root_go_terms,
 )
 from ai_gene_review.module_qc import collect_module_qc, index_gene_reviews, iter_nodes
-from ai_gene_review.yaml_utils import as_list
+from ai_gene_review.yaml_utils import as_list, safe_load
 
 
 def load_module_yaml(yaml_path: Path) -> dict[str, Any]:
@@ -31,7 +30,7 @@ def load_module_yaml(yaml_path: Path) -> dict[str, Any]:
     if not yaml_path.exists():
         raise FileNotFoundError(f"Module YAML file not found: {yaml_path}")
 
-    data = yaml.safe_load(yaml_path.read_text()) or {}
+    data = safe_load(yaml_path.read_text()) or {}
     if not isinstance(data, dict):
         raise ValueError(f"Module YAML must contain a mapping: {yaml_path}")
     if "module" not in data:
@@ -531,12 +530,14 @@ def render_module(
     template_path: Optional[Path] = None,
     gene_index: Optional[dict[str, Path]] = None,
     genes_dir: Path = Path("genes"),
+    qc: Optional[dict[str, Any]] = None,
 ) -> tuple[Path, list[str]]:
     """Render a single module YAML file to HTML.
 
     ``gene_index`` (base UniProt accession -> review path) may be supplied to
     avoid re-scanning the gene corpus when rendering many modules; it is built
-    lazily inside the QC step when omitted.
+    lazily inside the QC step when omitted. ``qc`` is the module's
+    ``collect_module_qc`` result, when the caller has already computed it.
     """
     data = load_module_yaml(yaml_path)
 
@@ -549,9 +550,10 @@ def render_module(
     index_path = output_dir / "index.html"
     stats = collect_module_stats(data)
     anchor_map = collect_anchor_map(data)
-    qc = collect_module_qc(
-        yaml_path, data, gene_index=gene_index, genes_dir=genes_dir
-    )
+    if qc is None:
+        qc = collect_module_qc(
+            yaml_path, data, gene_index=gene_index, genes_dir=genes_dir
+        )
     warnings = [
         f"Duplicate module element id: {duplicate_id}"
         for duplicate_id in collect_duplicate_ids(data)
@@ -680,6 +682,10 @@ def render_all_modules(
     print(f"Found {len(yaml_files)} module files to render")
     for yaml_file in yaml_files:
         try:
+            data = load_module_yaml(yaml_file)
+            qc = collect_module_qc(
+                yaml_file, data, gene_index=gene_index, genes_dir=genes_dir
+            )
             output_path, warnings = render_module(
                 yaml_file,
                 output_dir=output_dir,
@@ -687,10 +693,7 @@ def render_all_modules(
                 template_path=template_path,
                 gene_index=gene_index,
                 genes_dir=genes_dir,
-            )
-            data = load_module_yaml(yaml_file)
-            qc = collect_module_qc(
-                yaml_file, data, gene_index=gene_index, genes_dir=genes_dir
+                qc=qc,
             )
             summaries.append(
                 make_summary(data, yaml_file, output_path, index_path, qc=qc)

@@ -142,7 +142,7 @@ class ProteinRecord:
 def read_uniprot(path: Path) -> ProteinRecord:
     """Read a UniProt flat file (``GENE-uniprot.txt``) into a ProteinRecord.
 
-    >>> r = read_uniprot(Path("genes/human/PTEN/PTEN-uniprot.txt"))
+    >>> r = read_uniprot(Path("tests/data/frozen_repo/genes/human/PTEN/PTEN-uniprot.txt"))
     >>> r.accession, len(r.sequence), r.sequence[123]
     ('P60484', 403, 'C')
     >>> [(f.start, f.end) for f in r.of_type("ACT_SITE")]
@@ -513,7 +513,7 @@ def probe_at(
     any position in ``avoid``, and outside cleaved peptides, drawn with a
     generator seeded by accession and position.
 
-    >>> r = read_uniprot(Path("genes/human/PTEN/PTEN-uniprot.txt"))
+    >>> r = read_uniprot(Path("tests/data/frozen_repo/genes/human/PTEN/PTEN-uniprot.txt"))
     >>> p = probe_at(r, 124, "UniProt ACT_SITE")
     >>> p.label(p.target_position), p.label(p.decoy_position)
     ('C124A', 'C83A')
@@ -757,7 +757,7 @@ def residue_lines(record: ProteinRecord, specs: list[str]) -> list[str]:
     Every line states what the sequence has there and which UniProt features
     cover it, so an in-context observation can be quoted from a checked file.
 
-    >>> r = read_uniprot(Path("genes/human/PTEN/PTEN-uniprot.txt"))
+    >>> r = read_uniprot(Path("tests/data/frozen_repo/genes/human/PTEN/PTEN-uniprot.txt"))
     >>> residue_lines(r, ["C124"])[0][:111]
     '- Residue 124 of UniProtKB:P60484 (sequence version 1) is C; claimed C: matches the sequence. UniProt features:'
     >>> "ACT_SITE 124 (Phosphocysteine intermediate)" in residue_lines(r, ["124"])[0]
