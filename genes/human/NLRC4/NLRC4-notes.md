@@ -230,9 +230,9 @@ https://www.ebi.ac.uk/QuickGO/services/annotation/search?goId=GO%3A0035591&geneP
 ```
 
 (Accessions: PYCARD Q9ULZ3, NLRP3 Q96P20, NLRP1 Q9C000, AIM2 O14862, NAIP Q13075, NLRC4 Q9NPP4.)
-This is a **positive** comparator result: three same-role sensors carry the term by IDA and NLRC4,
-whose adaptor role is the best-structurally-characterised of the four, does not. A positive result does
-not by itself compel the annotation, but the participation answer above does.
+This is a **partial** comparator result: three sensors carry the term by IDA, but none of them is an
+adaptor. PYCARD, the closest in role, carries the parent `GO:0030674` by IDA (PMID:17349957), which its
+review refines to `GO:0035591`. The row rests on the participation answer above, not on the comparator.
 
 **Redundancy check.** QuickGO ancestors of `GO:0035591` are `GO:0060090` molecular adaptor activity and
 `GO:0030674` protein-macromolecule adaptor activity — it is neither an ancestor nor a descendant of
