@@ -3643,10 +3643,7 @@ class Finding(ConfiguredBaseModel):
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
     statement: Optional[str] = Field(default=None, description="""Concise statement describing an aspect of the gene""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'EvidenceItem'], 'recommended': True} })
-    supporting_text: Optional[str] = Field(default=None, description="""Supporting text from the publication. This should be exact substrings. Different substrings can be broken up by '...'s. These substrings will be checked against the actual text of the paper. The value must contain verbatim source text, not an empty string or editorial commentary alone. Square brackets may interpolate editorial clarification inside a real quote; bracketed scientific notation from the source remains literal. Omit this optional field when no source quotation is being asserted. For example, you can say '...[CFAP300 shows] transport within cilia is IFT dependent...'""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding',
-                       'SupportingTextInReference',
-                       'EvidenceItem',
-                       'GoCamActivityReview'],
+    supporting_text: Optional[str] = Field(default=None, description="""Supporting text from the publication. This should be exact substrings. Different substrings can be broken up by '...'s. These substrings will be checked against the actual text of the paper. The value must contain verbatim source text, not an empty string or editorial commentary alone. Square brackets may interpolate editorial clarification inside a real quote; bracketed scientific notation from the source remains literal. Omit this optional field when no source quotation is being asserted. For example, you can say '...[CFAP300 shows] transport within cilia is IFT dependent...'""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference', 'EvidenceItem'],
          'implements': ['oa:exact'],
          'recommended': True} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference'], 'recommended': True} })
@@ -3713,43 +3710,36 @@ class SupportingTextInReference(ConfiguredBaseModel):
     A supporting text in a reference.
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review',
-         'slot_usage': {'full_text_request': {'description': 'Asks for this quote to '
-                                                             'be checked against the '
-                                                             'full text. The quote is '
+         'slot_usage': {'full_text_request': {'description': 'Asks someone with the '
+                                                             'full text to check a '
+                                                             'claim. The quote is '
                                                              'still checked against '
-                                                             'the cache: if it is not '
-                                                             'found and the cached '
-                                                             'record holds no full '
-                                                             'text, validation warns '
-                                                             'instead of failing. If '
-                                                             'the quote exactly '
-                                                             'matches a signed '
+                                                             'the cache, and one that '
+                                                             'is not found is an '
+                                                             'error; leave '
+                                                             'supporting_text out and '
+                                                             'use claims_to_check '
+                                                             'instead. If the quote '
+                                                             'exactly matches a signed '
                                                              'excerpt, or '
                                                              '(VERIFY_SNIPPET_IN_CONTEXT '
                                                              'only) validates against '
                                                              'cached full text, the '
                                                              'request is resolved and '
                                                              'validation says it can '
-                                                             'be removed. If the '
-                                                             'cached record holds full '
-                                                             'text and the quote is '
-                                                             'not in it, that is an '
-                                                             'error. A quote read from '
-                                                             'a PDF that cannot be '
-                                                             'cached belongs in '
+                                                             'be removed. A quote read '
+                                                             'from a PDF that cannot '
+                                                             'be cached belongs in '
                                                              'supporting_text_fulltext.',
                                               'name': 'full_text_request'}}})
 
     reference_id: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceReplacement', 'SupportingTextInReference'],
          'implements': ['dcterms:references']} })
-    supporting_text: Optional[str] = Field(default=None, description="""Supporting text from the publication. This should be exact substrings. Different substrings can be broken up by '...'s. These substrings will be checked against the actual text of the paper. The value must contain verbatim source text, not an empty string or editorial commentary alone. Square brackets may interpolate editorial clarification inside a real quote; bracketed scientific notation from the source remains literal. Omit this optional field when no source quotation is being asserted. For example, you can say '...[CFAP300 shows] transport within cilia is IFT dependent...'""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding',
-                       'SupportingTextInReference',
-                       'EvidenceItem',
-                       'GoCamActivityReview'],
+    supporting_text: Optional[str] = Field(default=None, description="""Supporting text from the publication. This should be exact substrings. Different substrings can be broken up by '...'s. These substrings will be checked against the actual text of the paper. The value must contain verbatim source text, not an empty string or editorial commentary alone. Square brackets may interpolate editorial clarification inside a real quote; bracketed scientific notation from the source remains literal. Omit this optional field when no source quotation is being asserted. For example, you can say '...[CFAP300 shows] transport within cilia is IFT dependent...'""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference', 'EvidenceItem'],
          'implements': ['oa:exact'],
          'recommended': True} })
     supporting_text_fulltext: Optional[str] = Field(default=None, description="""Supporting text from the full-text PDF when the full text cannot be committed to the repository. This is an interim solution for cases where we have access to full text but cannot share it publicly. Unlike supporting_text, this field is not validated against cached publication text.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingTextInReference']} })
-    full_text_request: Optional[FullTextRequest] = Field(default=None, description="""Asks for this quote to be checked against the full text. The quote is still checked against the cache: if it is not found and the cached record holds no full text, validation warns instead of failing. If the quote exactly matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text, the request is resolved and validation says it can be removed. If the cached record holds full text and the quote is not in it, that is an error. A quote read from a PDF that cannot be cached belongs in supporting_text_fulltext.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingTextInReference']} })
+    full_text_request: Optional[FullTextRequest] = Field(default=None, description="""Asks someone with the full text to check a claim. The quote is still checked against the cache, and one that is not found is an error; leave supporting_text out and use claims_to_check instead. If the quote exactly matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text, the request is resolved and validation says it can be removed. A quote read from a PDF that cannot be cached belongs in supporting_text_fulltext.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingTextInReference']} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference'], 'recommended': True} })
     record_section: Optional[list[str]] = Field(default=None, description="""For a quote from a database record (currently a cached UniProt record: a flat file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`), the section(s) of the record the quote comes from, as the line code followed, where the line code has one, by its topic: the comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`), the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR` (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from different sections lists each once, in order. A quote whose text occurs in several sections (a short phrase found in both a keyword and a comment) has no established section and is left without a value. This is the database-record counterpart of `reference_section_type`, which describes manuscript sections. The value is derived from the cited file, so fill it with `just backfill-record-sections` rather than by hand; validation warns when a stated value disagrees with the cited file.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference']} })
 
@@ -3802,7 +3792,7 @@ class FullTextRequest(ConfiguredBaseModel):
 
 class EvidenceItem(ConfiguredBaseModel):
     """
-    A lightweight citable source for module-level assertions. The source may be a PMID, DOI, database record, local file, pathway record, issue, or any other citable artifact. When a literature source_id (PMID/DOI) is paired with a supporting_text, that quote is validated verbatim (normalized substring) against the cached publication by the project's module supporting-text check (ai_gene_review.validation.module_validator), using the same matcher as gene reviews; non-literature source_ids (GO, file:, Reactome, PANTHER, ...) carry no supporting_text quote and are not fetched.
+    A lightweight citable source for module-level assertions. The source may be a PMID, DOI, database record, local file, pathway record, issue, or any other citable artifact. A supporting_text is checked word for word against the cached source its source_id names (ai_gene_review.validation.quote_check), using the same matcher as gene reviews. A source with no cached text (GO, PANTHER, ...) can be cited but not quoted.
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
@@ -3815,10 +3805,7 @@ class EvidenceItem(ConfiguredBaseModel):
                        'GoCamReview',
                        'CuratedRule']} })
     statement: Optional[str] = Field(default=None, description="""The assertion this evidence supports in this module.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'EvidenceItem']} })
-    supporting_text: Optional[str] = Field(default=None, description="""Optional quote or excerpt from the evidence source.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding',
-                       'SupportingTextInReference',
-                       'EvidenceItem',
-                       'GoCamActivityReview']} })
+    supporting_text: Optional[str] = Field(default=None, description="""Optional quote or excerpt from the evidence source.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference', 'EvidenceItem']} })
     url: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -6423,11 +6410,7 @@ class GoCamActivityReview(ConfiguredBaseModel):
     qc_flags: Optional[list[GoCamQcFlagEnum]] = Field(default=None, description="""Specific GO-CAM best-practice issues observed for this activity.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamActivityReview']} })
     consistency: Optional[GoCamConsistencyEnum] = Field(default=None, description="""How this activity relates to the gene's annotation review (genes/**/<gene>-ai-review.yaml).""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamActivityReview']} })
     gene_review: Optional[str] = Field(default=None, description="""Reference to the gene review compared against, e.g. file:human/TP53/TP53-ai-review.yaml.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamActivityReview']} })
-    supporting_text: Optional[str] = Field(default=None, description="""Verbatim supporting text from a cited reference, where applicable.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding',
-                       'SupportingTextInReference',
-                       'EvidenceItem',
-                       'GoCamActivityReview']} })
-    evidence: Optional[list[EvidenceItem]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
+    evidence: Optional[list[EvidenceItem]] = Field(default=None, description="""Sources for the verdict. Quotes go here, each beside the source_id it was copied from.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
                        'AlternativeRecord',
                        'Descriptor',
                        'ComplexUnit',

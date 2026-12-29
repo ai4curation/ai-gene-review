@@ -12,7 +12,6 @@ from ai_gene_review.validation.incoming_quote_dependencies import (
     parse_name_status_z,
     reference_ids_for_source,
 )
-from ai_gene_review.validation.local_source_text import quote_digest
 from ai_gene_review.validation.quote_check import Outcome
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
@@ -65,7 +64,6 @@ def test_edit_changed_family_review_rechecks_unchanged_gene_quote(tmp_path: Path
         [SourceChange("M", source.relative_to(tmp_path))],
         project_root=tmp_path,
         citing_files=[record],
-        baseline={},
     )
 
     assert len(issues) == 1
@@ -76,7 +74,6 @@ def test_edit_changed_family_review_rechecks_unchanged_gene_quote(tmp_path: Path
     )
     assert issue.result.quote.path == "evidence[0].supporting_text"
     assert issue.result.outcome is Outcome.NOT_FOUND
-    assert issue.blocking
     assert (
         "changed source interpro/panther/PTHR43323/PTHR43323-review.yaml"
         in format_issue(issue)
@@ -93,7 +90,6 @@ def test_deleted_local_source_reports_the_citing_slot(tmp_path: Path):
         [SourceChange("D", Path("genes/human/TP53/TP53-notes.md"))],
         project_root=tmp_path,
         citing_files=[record],
-        baseline={},
     )
 
     assert [
@@ -123,7 +119,6 @@ def test_renamed_local_source_checks_the_old_and_new_aliases(tmp_path: Path):
         [SourceChange("R100", old, new)],
         project_root=tmp_path,
         citing_files=[stale, current],
-        baseline={},
     )
 
     assert len(issues) == 1
@@ -147,7 +142,6 @@ def test_gene_local_file_aliases_match_both_legal_spellings(tmp_path: Path):
         [SourceChange("M", source.relative_to(tmp_path))],
         project_root=tmp_path,
         citing_files=[short, long],
-        baseline={},
     )
 
     assert {issue.record_path for issue in issues} == {
@@ -184,7 +178,6 @@ def test_publication_and_reactome_cache_changes_use_existing_matchers(tmp_path: 
         ],
         project_root=tmp_path,
         citing_files=[pub_record, reactome_record],
-        baseline={},
     )
 
     assert {(i.record_path, i.changed_source) for i in issues} == {
@@ -218,7 +211,6 @@ def test_noncanonical_reference_id_spellings_are_matched(tmp_path: Path):
         ],
         project_root=tmp_path,
         citing_files=[pub_record, reactome_record],
-        baseline={},
     )
 
     assert {(i.record_path, i.changed_source) for i in issues} == {
@@ -241,7 +233,6 @@ def test_deleted_doi_cache_finds_underscore_alias(tmp_path: Path):
         [SourceChange("D", source)],
         project_root=tmp_path,
         citing_files=[record],
-        baseline={},
     )
 
     assert len(issues) == 1
@@ -270,7 +261,6 @@ def test_deleted_publication_cache_is_not_refetched(tmp_path: Path, monkeypatch)
         [SourceChange("D", source)],
         project_root=tmp_path,
         citing_files=[record],
-        baseline={},
     )
 
     assert len(issues) == 1
@@ -325,7 +315,6 @@ def test_signed_excerpt_change_rechecks_the_quotes_it_verified(
                 [SourceChange(status, bundle.relative_to(tmp_path))],
                 project_root=tmp_path,
                 citing_files=[citing, unrelated],
-                baseline={},
             )
         )
 
@@ -342,7 +331,6 @@ def test_signed_excerpt_change_rechecks_the_quotes_it_verified(
             Outcome.NOT_FOUND,
         )
     ]
-    assert issues[0].blocking
 
 
 def test_changed_snapshot_source_is_excluded(tmp_path: Path):
@@ -359,7 +347,6 @@ def test_changed_snapshot_source_is_excluded(tmp_path: Path):
         [SourceChange("M", source.relative_to(tmp_path))],
         project_root=tmp_path,
         citing_files=[record],
-        baseline={},
     )
 
     assert issues == []
@@ -382,64 +369,48 @@ def test_unaffected_consumers_are_not_rechecked(tmp_path: Path):
             [SourceChange("M", changed.relative_to(tmp_path))],
             project_root=tmp_path,
             citing_files=[affected, unrelated_broken],
-            baseline={},
         )
         == []
     )
     assert unchanged.read_text() == "unchanged"
 
 
-def test_baselines_and_snapshot_exclusions_stay_explicit(tmp_path: Path):
+@pytest.mark.parametrize("prefix", ["", "url:"])
+def test_changed_web_page_rechecks_quotes_under_either_spelling(tmp_path: Path, prefix: str):
+    page = _write_text(
+        tmp_path / "publications/url_https___example.org_page.md",
+        "---\nreference_id: url:https://example.org/page\nextractor_version: 1\n"
+        "url_source_version: 2\ntitle: A page\ncontent_type: url\n---\n\n# A page\n\n## Content\n\nNew text.\n",
+    )
+    review = _write_yaml(
+        tmp_path / "genes/human/X/X-ai-review.yaml",
+        _record(f"{prefix}https://example.org/page", "old text"),
+    )
+
+    issues = check_incoming_quotes(
+        [SourceChange("M", page.relative_to(tmp_path))], project_root=tmp_path, citing_files=[review]
+    )
+
+    assert [i.record_path for i in issues] == [Path("genes/human/X/X-ai-review.yaml")]
+
+
+def test_broken_incoming_quotes_block_and_snapshots_are_excluded(tmp_path: Path):
     source = _write_text(tmp_path / "sources/changed.md", "changed")
-    bad = "invented quote"
-    baselined = _write_yaml(
-        tmp_path / "modules/baselined.yaml",
-        _record("file:sources/changed.md", bad),
+    module = _write_yaml(
+        tmp_path / "modules/m.yaml", _record("file:sources/changed.md", "invented quote")
     )
     snapshot = _write_yaml(
         tmp_path / "recapitulation-experiment/frozen.yaml",
-        _record("file:sources/changed.md", bad),
+        _record("file:sources/changed.md", "invented quote"),
     )
 
     issues = check_incoming_quotes(
         [SourceChange("M", source.relative_to(tmp_path))],
         project_root=tmp_path,
-        citing_files=[baselined, snapshot],
-        baseline={
-            "modules/baselined.yaml": {
-                "not_found": {quote_digest("file:sources/changed.md", bad)}
-            }
-        },
+        citing_files=[module, snapshot],
     )
 
-    assert len(issues) == 1
-    assert issues[0].record_path == Path("modules/baselined.yaml")
-    assert not issues[0].blocking
-
-
-def test_gene_review_local_quote_baseline_marks_known_failure(tmp_path: Path):
-    source = _write_text(tmp_path / "genes/human/TP53/TP53-notes.md", "changed notes")
-    bad = "old notes"
-    record = _write_yaml(
-        tmp_path / "genes/human/TP53/TP53-ai-review.yaml",
-        _record("file:human/TP53/TP53-notes.md", bad),
-    )
-
-    issues = check_incoming_quotes(
-        [SourceChange("M", source.relative_to(tmp_path))],
-        project_root=tmp_path,
-        citing_files=[record],
-        baseline={},
-        local_baseline={
-            "genes/human/TP53/TP53-ai-review.yaml": {
-                quote_digest("file:human/TP53/TP53-notes.md", bad)
-            }
-        },
-    )
-
-    assert len(issues) == 1
-    assert issues[0].record_path == Path("genes/human/TP53/TP53-ai-review.yaml")
-    assert not issues[0].blocking
+    assert [i.record_path for i in issues] == [Path("modules/m.yaml")]
 
 
 def test_parse_name_status_z_handles_edit_delete_and_rename():

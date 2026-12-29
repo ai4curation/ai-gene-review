@@ -37,7 +37,9 @@ REVIEW = {
             "verdict": "UNCERTAIN",
             # Repo-root form of the reference, used by a quarter of the corpus.
             "gene_review": "genes/worm/kin-1/kin-1-ai-review.yaml",
-            "supporting_text": "kin-1 phosphorylates its target in vitro",
+            "evidence": [
+                {"source_id": "PMID:1", "supporting_text": "kin-1 phosphorylates its target in vitro"}
+            ],
         },
         {
             "activity_id": f"gomodel:{MODEL}/a2",
@@ -116,7 +118,7 @@ def test_review_page_shows_labels_verdicts_and_links(repo: Path) -> None:
     assert "BARE_PROTEIN_BINDING" in page
     # Both the file: form and the repo-root genes/ form link to the review.
     assert page.count('href="../../genes/worm/kin-1/kin-1-ai-review.html"') == 2
-    # Activity-level supporting_text is quoted even without an evidence list.
+    # A quote is shown with its source.
     assert "kin-1 phosphorylates its target in vitro" in page
     assert 'href="../modules/kinase_cascade.html">Kinase cascade module<' in page
     assert "Unrelated" not in page and "Other</a>" not in page

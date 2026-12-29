@@ -69,7 +69,7 @@ from ai_gene_review.validation.uniprot_quote_source import (
     validate_uniprot_quote_sources,
 )
 from ai_gene_review.validation.goa_support import validate_goa_support
-from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
+from ai_gene_review.validation.quote_check import validate_quote_sources_exist
 from ai_gene_review.validation.tree_evidence import check_tree_evidence
 from ai_gene_review.validation.obsolete_authored_terms import (
     build_label_lookup,
@@ -262,12 +262,6 @@ def validate_reference_finding_supporting_text(
                 suggestion = (
                     "Replace the quote with an exact substring from the cached publication"
                 )
-            # A failure listed in the linkml-reference-validator 0.9 upgrade baseline
-            # is a warning for its grace period; the baseline only shrinks.
-            cause = baselined_cause(path, reference_id, supporting_text)
-            if cause is not None:
-                severity = ValidationSeverity.WARNING
-                message += baseline_note(cause)
             report.add_issue(
                 severity,
                 f"{prefix} for {reference_id}: {message}",
@@ -430,9 +424,10 @@ def validate_gene_review(
         )
         # Local sources need no network, so this runs even when reference
         # validation is off (validate-all's best-practices pass): the external
-        # validator skips file: and Reactome: quotes entirely.
-        validate_local_source_quotes(data, report, yaml_file_path)
-        validate_uniprot_quote_sources(data, report, yaml_file=yaml_file_path)
+        # validator does not read file: and Reactome: quotes.
+        validate_local_source_quotes(data, report)
+        validate_quote_sources_exist(data, report)
+        validate_uniprot_quote_sources(data, report)
         validate_record_sections(data, report)
         validate_goa_support(data, report, yaml_file_path)
         validate_statement_defects(data, report)
@@ -754,9 +749,12 @@ def check_best_practices_rules(
             )
 
     # Check for review-term-consistency: all annotations to the same term should have the same action
+    RELATION_ONLY_MODIFY = "MODIFY (relation only)"
     if "existing_annotations" in data and data["existing_annotations"]:
         # Build a map from term ID to list of (index, action, evidence_code) tuples
         term_actions: Dict[str, List[Tuple[int, str, str]]] = {}
+        # Relation-only MODIFY rows, held back from the comparison (see below)
+        relation_only: Dict[str, List[Tuple[int, str, str]]] = {}
 
         for i, annotation in enumerate(data["existing_annotations"]):
             if isinstance(annotation, dict):
@@ -777,10 +775,39 @@ def check_best_practices_rules(
                         if annotation.get("negated"):
                             continue
                         evidence_code = annotation.get("evidence_type", "unknown")
+                        # A relation-only MODIFY (its only replacement is the
+                        # row's own term) corrects the gene-product-to-term
+                        # relation, e.g. GOA ``enables`` on a complex-level
+                        # activity that a subunit only ``contributes_to``. It
+                        # endorses the term, so it is held back here and only
+                        # compared when another row doubts the term.
+                        if action == "MODIFY":
+                            replacement_ids = {
+                                r.get("id")
+                                for r in review.get("proposed_replacement_terms") or []
+                                if isinstance(r, dict)
+                            }
+                            if replacement_ids == {term_id}:
+                                relation_only.setdefault(term_id, []).append(
+                                    (i, RELATION_ONLY_MODIFY, evidence_code)
+                                )
+                                continue
 
                         if term_id not in term_actions:
                             term_actions[term_id] = []
                         term_actions[term_id].append((i, action, evidence_code))
+
+        # A relation-only MODIFY agrees with rows that keep the term (ACCEPT,
+        # KEEP_AS_NON_CORE, NEW) but conflicts with a row that doubts it
+        # (REMOVE, MARK_AS_OVER_ANNOTATED, TOO_GENERAL, UNDECIDED, or a MODIFY
+        # to another term), so in that case it rejoins the comparison. It
+        # rejoins under its own label, so that it differs from a MODIFY that
+        # moves another row off the term.
+        term_keeping_actions = {"ACCEPT", "KEEP_AS_NON_CORE", "NEW"}
+        for term_id, held_back in relation_only.items():
+            others = term_actions.get(term_id, [])
+            if any(action not in term_keeping_actions for _, action, _ in others):
+                term_actions[term_id] = sorted(others + held_back)
 
         # Check for inconsistencies
         for term_id, actions_list in term_actions.items():
