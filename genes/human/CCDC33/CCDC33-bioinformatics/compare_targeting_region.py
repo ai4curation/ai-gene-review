@@ -1,4 +1,4 @@
-"""Print the sequence aligned to the C-terminal mouse PTS2-like window.
+"""Print the sequence aligned to the C-terminal mouse sequence selected by the review.
 
 Run from the repository root with the local PANTHER 19 release database:
 uv run python genes/human/CCDC33/CCDC33-bioinformatics/compare_targeting_region.py

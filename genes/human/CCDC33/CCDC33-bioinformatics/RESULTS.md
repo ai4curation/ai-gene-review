@@ -1,6 +1,6 @@
 # PTHR21623 targeting-region comparison
 
-PANTHER 19.0 alignment. The sequence window is anchored on the C-terminal mouse candidate at residues 899–907 of canonical Q3ULW6. The script prints the same nine alignment columns for every reference leaf. Gaps mean that the alignment does not resolve a corresponding peptide. Sequence similarity supports a targeting hypothesis, while transport and organellar activity require experimental evidence.
+The review's motif scan identified RILSLENQL at residues 899–907 of canonical mouse Q3ULW6. The script uses that match to select nine columns from the PANTHER 19.0 alignment for all 24 reference leaves. A gap leaves the corresponding sequence unresolved. The accessible abstract of PMID:20068295 gives no coordinates for the sequence tested in the mouse fusion. This C-terminal match therefore has no evidential weight for peroxisomal targeting in human CCDC33. [Mouse study](https://doi.org/10.1159/000251961)
 
 ```text
 Leaf | Species and gene identifiers | Subfamily | Aligned mouse C-terminal window

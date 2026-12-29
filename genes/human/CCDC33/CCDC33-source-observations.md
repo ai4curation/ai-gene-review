@@ -23,3 +23,9 @@ UniProtKB species 8355, gene ccdc33, accession, gene name, length, Xenbase and R
 ```text
 A0A1L8GZY7	ccdc33.L	1097	XB-GENE-17345194;	XP_018108398.1;
 ```
+
+UniProtKB Q66KE8 is the Xenopus laevis Ccdc78 record used in the module. The record gives the gene name without a homeolog suffix. Columns are accession, gene name, taxon, length, Xenbase and RefSeq. [UniProtKB Q66KE8](https://www.uniprot.org/uniprotkb/Q66KE8/entry)
+
+```text
+Q66KE8	ccdc78	8355	559	XB-GENE-5895378;	NP_001087605.1;
+```

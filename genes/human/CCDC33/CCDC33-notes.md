@@ -20,4 +20,6 @@ The ten human interaction records span eight partners. UniProt CC:INTERACTION an
 
 ## Family resources
 
-The InterPro family-only endpoint returned HTTP 404. The accession-filtered family metadata identify PTHR21623 and IPR039889. Its counters refer to the single queried human protein. The separate InterPro reviewed-member endpoint returns human, mouse and rat. The PANTHER 19 tree has 24 reference leaves in 19 species. The targeting-region comparison and reproducible script are under CCDC33-bioinformatics/.
+The InterPro family-only endpoint returned HTTP 404. The accession-filtered family metadata identify PTHR21623 and IPR039889. Its counters refer to the single queried human protein. The separate InterPro reviewed-member endpoint returns human, mouse and rat. The PANTHER 19 tree has 24 reference leaves in 19 species. The C-terminal sequence comparison and reproducible script are under CCDC33-bioinformatics/.
+
+The review selected the mouse 899–907 alignment window by motif scan. The experiment reported in the abstract identifies neither the residues nor the transcript tested in that assay. The sequence alone supplies no basis for a human peroxisome annotation. [PMID:20068295, “We could demonstrate that the second PTS2 sequence is functional and responsible for the targeting of CCDC33 to peroxisomes.”]
