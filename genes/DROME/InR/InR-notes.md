@@ -68,3 +68,5 @@
 
 - The tracheal row is supported by sprout, an allele of InR (PMID:30735663). Embryonic, circadian and locomotor rows are
   also KEEP_AS_NON_CORE now, and two broad ARBA parents are TOO_GENERAL.
+- Negative regulation of peptide hormone secretion (PMID:25101872): KEEP_AS_NON_CORE was considered, because the
+  systemic effect is real. It was rejected because InR acts in the opposite direction in the secreting cells.

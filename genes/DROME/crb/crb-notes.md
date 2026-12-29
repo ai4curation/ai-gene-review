@@ -34,3 +34,7 @@
 - Apical constriction and apicomedial actomyosin are no longer overexpression-only
   [PMID:21172808 "is required for tracheal cell apical constriction and for organising an actomyosin complex"]. Now KEEP_AS_NON_CORE.
 - Broad ARBA parents of kept terms are now TOO_GENERAL.
+- The three supplementary rows behind the nucleus REMOVE, transcribed with cells separated by a bar (PMID:26896675):
+  - Supplementary file 3, row 12: `85 | FBgn0259685 | Dr | germ cells and epithelial cells | nuclear`
+  - Supplementary file 3, row 19: `137 | FBgn0259685 | crb | germ cells and epithelial cells | oocyte enriched / apical in follicle cells`
+  - Supplementary file 2, row 47: line 85, gene Dr, clone `FlyFos019265(pRedFlp-Hgr)(Dr[33176]::2XTY1-SGFP-V5-preTEV-BLRP-3XFLAG)dFRT`

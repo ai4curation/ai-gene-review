@@ -60,3 +60,5 @@ falcon run completed later and wrote `cos-deep-research-falcon.md`, folded in as
 - The motor activity rows stay over-annotated. PMID:18691888 is contrary evidence and its caveat is now quoted.
 - Microtubule-based movement and cytoskeleton-dependent transport are now KEEP_AS_NON_CORE, because the review keeps
   intraciliary transport, which is a kind of both.
+- Microtubule-based movement and cytoskeleton-dependent transport are not marked TOO_GENERAL. Each names a definite kind
+  of process, and the family-level evidence on those rows stops there.

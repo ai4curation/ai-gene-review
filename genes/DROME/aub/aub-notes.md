@@ -19,3 +19,5 @@
   [PMID:24184635 "Unlike Piwi, Aub and Ago3 remain in the cytoplasm throughout the cell cycle during cycle 11-13."].
 - Yb body: the full text of PMID:21106531 says Aub is not detectable in somatic cells, where Yb bodies are. REMOVE stands,
   and P granule (GO:0043186) is recorded as the candidate intended term because AGO3 got it in the same batch.
+- Cytoplasm rows (GO:0005737) are now TOO_GENERAL under `projects/CYTOPLASM.md`. The review already asserts cytosol,
+  perinuclear region of cytoplasm and P granule.
