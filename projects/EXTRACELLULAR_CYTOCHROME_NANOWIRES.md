@@ -4,8 +4,16 @@ maturity: IN_PROGRESS
 tags: [BIOLOGY_DOMAIN, PIPELINE]
 species: [GEOSL, SHEON]
 genes: [omcS, omcE, omcZ]
-# "III" is the oxidation state in Fe(III), not the BPM13 phage gene of that name.
-autolink_exclude: [III]
+# Symbols on this page that are not the gene the autolinker would reach for.
+#   III   the oxidation state in Fe(III), not the BPM13 phage gene of that name.
+#   SF1   a PANTHER subfamily designator (PTHR30333:SF1), not ARATH splicing factor 1.
+#   MtrA  the Shewanella decaheme cytochrome, not METJA mtrA, a methanogenesis
+#         methyltransferase subunit that happens to share the symbol.
+#   NrfA  the nitrite reductases measured here are from G. sulfurreducens (Q747W1),
+#         D. desulfuricans (1OAH), D. vulgaris (2J7A) and E. coli (3L1T). The only
+#         NrfA review in the corpus is DESPS, a fifth organism, so a bare link would
+#         send a reader to a protein this page never discusses.
+autolink_exclude: [III, SF1, mtrA, nrfA]  # spelled as the gene directory, not as the prose
 index_group: BACTERIA
 manifest:
   artifacts:
