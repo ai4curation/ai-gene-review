@@ -1,6 +1,6 @@
 """Tests for checks on what kind of UniProt statement a supporting_text quotes.
 
-Run against real UniProt flat files in the repository: P. putida serA (an
+Run against frozen copies of real UniProt flat files: P. putida serA (an
 unreviewed entry whose name, function, pathway and keywords are ARBA-assigned),
 M. extorquens serA (GO cross-references from ARBA and InterPro), P. putida gyrA
 (function from a curated HAMAP rule, which is not flagged), mouse Abi2 (curated by-similarity and
@@ -15,9 +15,8 @@ from pathlib import Path
 import pytest
 import yaml
 
-from ai_gene_review.validation import ValidationSeverity, uniprot_quote_source, validate_gene_review
+from ai_gene_review.validation import ValidationSeverity, validate_gene_review
 from ai_gene_review.validation.validation_report import ValidationReport
-from ai_gene_review.validation.local_source_text import load_local_quote_baseline, quote_digest
 from ai_gene_review.validation.uniprot_quote_source import (
     UNVETTED_CHECK,
     _part_variants,
@@ -29,12 +28,14 @@ from ai_gene_review.validation.uniprot_quote_source import (
     FIELD_CHECK,
     LABEL_ONLY_CHECK,
     label_only_support_findings,
-    PROJECT_ROOT,
     locate_quote,
     parse_uniprot_statements,
     quote_source_findings,
     validate_uniprot_quote_sources,
 )
+from tests.frozen_repo import FROZEN_REPO
+
+pytestmark = pytest.mark.usefixtures("frozen_local_sources")
 
 SERA_PSEPK = "file:PSEPK/serA/serA-uniprot.txt"
 SERA_METEA = "file:METEA/serA/serA-uniprot.txt"
@@ -51,7 +52,7 @@ STK36 = "file:human/STK36/STK36-uniprot.txt"
 
 
 def _path(reference_id: str) -> Path:
-    return PROJECT_ROOT / "genes" / reference_id.split(":", 1)[1]
+    return FROZEN_REPO / "genes" / reference_id.split(":", 1)[1]
 
 
 @pytest.mark.parametrize(
@@ -127,6 +128,28 @@ def test_ambiguous_quote_is_flagged_only_if_every_occurrence_is():
     assert not restating
 
     assert locate_quote("text that is not in the record at all", _path(TP53)) == []
+
+
+@pytest.mark.parametrize("quote,expected", [
+    # the EC number is also in the CATALYTIC ACTIVITY comments, where it says no more
+    ("EC=1.1.1.95", [FIELD_CHECK]),
+    ("EC=1.1.1.95;", [FIELD_CHECK]),
+    ("1.1.1.95", [FIELD_CHECK]),
+    ("RecName: Full=D-3-phosphoglycerate dehydrogenase ... EC=1.1.1.95", [FIELD_CHECK]),
+    # the reaction with that EC number is a curated statement, not a name
+    ("Reaction=(2R)-3-phosphoglycerate + NAD(+) = 3-phosphooxypyruvate + NADH + H(+)", []),
+    # words from a name that are not the whole name are judged by where they occur
+    ("dehydrogenase", []),
+])
+def test_name_or_ec_number_is_a_label_wherever_else_it_occurs(quote, expected):
+    found = quote_source_findings(_review([{"reference_id": SERA_METEA, "supporting_text": quote}]))
+    assert [f.check_type for f in found if f.check_type == FIELD_CHECK] == expected
+
+
+def test_ec_number_also_in_a_comment_does_not_support_a_claim_alone():
+    ec = {"reference_id": SERA_METEA, "supporting_text": "EC=1.1.1.95"}
+    assert _label_only(_review([ec])) == ["core_functions[0].supported_by"]
+    assert _label_only(_review([ec, PAPER])) == []
 
 
 def test_feature_evidence_is_read_from_evidence_qualifier():
@@ -466,7 +489,7 @@ def _row(supported_by: list, evidence_type: str = "IEA", action: str = "ACCEPT")
 
 
 @pytest.fixture
-def baselined_dr_go_report(tmp_path, monkeypatch):
+def dr_go_report(tmp_path):
     gene_dir = tmp_path / "genes" / "human" / "TEST"
     gene_dir.mkdir(parents=True)
     reference = "file:human/TEST/TEST-uniprot.txt"
@@ -478,25 +501,16 @@ def baselined_dr_go_report(tmp_path, monkeypatch):
     data["existing_annotations"] = [_row([{"reference_id": reference, "supporting_text": quote}])]
     review.write_text(yaml.safe_dump(data))
 
-    baseline = tmp_path / "conf" / "local_quote_baseline.yaml"
-    baseline.parent.mkdir()
-    baseline.write_text(yaml.safe_dump({
-        "entries": {review.relative_to(tmp_path).as_posix(): [quote_digest(reference, quote)]}
-    }))
-    monkeypatch.setattr(uniprot_quote_source, "_baseline", lambda: load_local_quote_baseline(baseline))
-
     report = ValidationReport(file_path=review, is_valid=True)
     validate_uniprot_quote_sources(
-        yaml.safe_load(review.read_text()), report, project_root=tmp_path, yaml_file=review
+        yaml.safe_load(review.read_text()), report, project_root=tmp_path
     )
     return report
 
 
-def test_baselined_dr_go_quote_is_a_warning(baselined_dr_go_report):
-    issues = [i for i in baselined_dr_go_report.issues if i.check_type == DR_GO_CHECK]
-    assert len(issues) == 1
-    assert issues[0].severity == ValidationSeverity.WARNING.value
-    assert "known failure" in issues[0].message
+def test_dr_go_quote_is_an_error(dr_go_report):
+    issues = [i for i in dr_go_report.issues if i.check_type == DR_GO_CHECK]
+    assert [i.severity for i in issues] == [ValidationSeverity.ERROR.value]
 
 
 def _label_only(data: dict) -> list:
@@ -588,10 +602,8 @@ def test_label_only_ignores_source_defect_support():
     assert _label_only(data) == []
 
 
-def test_label_only_is_an_error_even_when_the_quote_is_baselined(baselined_dr_go_report):
-    """The baseline applies to the quote. A claim supported only by that label still errors."""
-    by_check = {i.check_type: i for i in baselined_dr_go_report.issues}
-    assert by_check[DR_GO_CHECK].severity == ValidationSeverity.WARNING.value
+def test_claim_with_only_a_label_is_an_error(dr_go_report):
+    by_check = {i.check_type: i for i in dr_go_report.issues}
     assert by_check[LABEL_ONLY_CHECK].severity == ValidationSeverity.ERROR.value
     assert by_check[LABEL_ONLY_CHECK].path == "existing_annotations[0].review.supported_by"
-    assert not baselined_dr_go_report.is_valid
+    assert not dr_go_report.is_valid
