@@ -1,6 +1,6 @@
 # ESPNL source records
 
-UniProt subcellular-location mapping, retrieved 2026-12-29 from [uniprot-sl2go](https://current.geneontology.org/ontology/external2go/uniprot-sl2go).
+UniProt subcellular-location mapping, retrieved 2026-12-29 from [uniprotkb_sl2go](https://current.geneontology.org/ontology/external2go/uniprotkb_sl2go).
 
 UniProtKB-SubCell:SL-0302 Stereocilium > GO:stereocilium ; GO:0032420
 
