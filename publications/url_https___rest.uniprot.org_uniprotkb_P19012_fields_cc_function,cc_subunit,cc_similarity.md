@@ -1,0 +1,13 @@
+---
+reference_id: url:https://rest.uniprot.org/uniprotkb/P19012?fields=cc_function,cc_subunit,cc_similarity
+extractor_version: 1
+url_source_version: 2
+title: "https://rest.uniprot.org/uniprotkb/P19012?fields=cc_function,cc_subunit,cc_similarity"
+content_type: url
+---
+
+# https://rest.uniprot.org/uniprotkb/P19012?fields=cc_function,cc_subunit,cc_similarity
+
+## Content
+
+{"entryType":"UniProtKB reviewed (Swiss-Prot)","primaryAccession":"P19012","comments":[{"texts":[{"evidences":[{"evidenceCode":"ECO:0000250","source":"UniProtKB","id":"Q61414"},{"evidenceCode":"ECO:0000269","source":"PubMed","id":"41511042"}],"value":"Structural component of intermediate filaments in the epithelium. Forms heteropolymers with type II keratin KRT5, assembling into keratin intermediate filament network that promotes mechanical resilience of undifferentiated cells, including hair follicle bulge cells, foregut basal progenitors and intestinal crypt cells. Displays an antagonist role with KRT14 in basal epithelial cells, where KRT14 promotes cell differentiation while KRT15 maintains the progenitor state and promotes proliferation and clonogenicity (PubMed:41511042). Promotes the progenitor state in basal keratinocytes by maintaining cytoplasmic YAP1 less effectively than KRT14 due to missing biochemical motifs, thereby allowing higher YAP1 nuclear activity (PubMed:41511042). Also contributes to epithelial cell regeneration after injury. In the absence of KRT14, forms a bona fide, but ultrastructurally distinct keratin filament network with KRT5 (By similarity)"}],"commentType":"FUNCTION"},{"texts":[{"evidences":[{"evidenceCode":"ECO:0000250","source":"UniProtKB","id":"P13645"},{"evidenceCode":"ECO:0000269","source":"PubMed","id":"27812135"},{"evidenceCode":"ECO:0000269","source":"PubMed","id":"36512409"},{"evidenceCode":"ECO:0000269","source":"PubMed","id":"41511042"}],"value":"Heterodimers composed of one type I and one type II keratins; forms parallel coiled-coil heterodimers. Heterodimers associate in an antiparallel manner to form heterotetramers, which further assemble into higher-order keratin intermediate filaments (By similarity). Interacts with NOD2 (PubMed:27812135). Interacts with SFN (PubMed:36512409, PubMed:41511042)"}],"commentType":"SUBUNIT"},{"texts":[{"evidences":[{"evidenceCode":"ECO:0000255","source":"PROSITE-ProRule","id":"PRU01188"}],"value":"Belongs to the intermediate filament family"}],"commentType":"SIMILARITY"}],"extraAttributes":{"uniParcId":"UPI000013CE0E"}}
