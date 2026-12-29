@@ -9,3 +9,7 @@ The full tree response had SHA-256 `8a1fe16edc8877d50efb5418439c7c740a890e98ae58
 “Transcriptomics and proteomics analysis reveal attenuated SREBP signaling in livers and hepatocytes of LKO mice.” [PMID:37626055](https://pubmed.ncbi.nlm.nih.gov/37626055/)
 
 “Notably, c12orf49 depletion in zebrafish blocks dietary lipid clearance in vivo, mimicking the phenotype of mbtps1 mutants.” [PMID:32694732](https://pubmed.ncbi.nlm.nih.gov/32694732/)
+
+## SREBP pathway distribution
+
+Of the 34 leaves under PTN008347672, 33 are green plants and one is Phytophthora ramorum. On 2026-12-29 UniProtKB search for xref:panther-PTHR46062 (the SREBP transcription factor family) gave zero matches with taxonomy_id:33090 (green plants) or taxonomy_id:4762 (oomycetes), and 43 human protein records as a positive control. This searches classified proteins and cannot exclude a highly divergent homolog. The SREBP-specific IPR019352 mapping should not be inferred from the plant protease alone. Arabidopsis bZIP28 processing can occur in an s1p mutant. “We demonstrated that wild-type and s1p mutant plants produce the active, nuclear form of bZIP28 in response to the ER stress inducer tunicamycin.” [PMID:28407373](https://pubmed.ncbi.nlm.nih.gov/28407373/) · [UniProt green-plant query](https://www.uniprot.org/uniprotkb?query=%28xref%3Apanther-PTHR46062%29%20AND%20%28taxonomy_id%3A33090%29)

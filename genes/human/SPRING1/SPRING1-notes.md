@@ -47,3 +47,15 @@
 ## Macrophage study. Furin binding and maturation do not demonstrate activation of purified furin
 
 “Co-IP confirmed LUR1-furin binding.” [PMID:42893749](https://pubmed.ncbi.nlm.nih.gov/42893749/)
+
+## Ordering SCAP transport and S1P activity
+
+In the Jurkat bypass experiment, redistribution of Golgi components to the ER did not restore processing. The SCAP localization phenotype can arise from impaired recycling after S1P activity is lost.
+
+“Interestingly, brefeldin A treatment failed to induce SREBP cleavage in C12orf49-null cells, strongly suggesting that C12orf49 functions downstream of SCAP localization (Fig. 3a).” [PMID:32694732](https://pubmed.ncbi.nlm.nih.gov/32694732/)
+
+“Consistent with the dysfunction of the Golgi-ER recycling of SCAP in the absence of S1P activity 39, SCAP localizes to the Golgi even in the presence of sterols in the C12of49 knockouts.” [PMID:32694732](https://pubmed.ncbi.nlm.nih.gov/32694732/)
+
+“In individual immunoprecipitation experiments, C12orf49 specifically immunoprecipitates with an N-glycosylated form of S1P, as shown by its sensitivity to PNGase F, a glycosidase that cleaves the asparagine linked glycosylation residues (Fig. 3h).” [PMID:32694732](https://pubmed.ncbi.nlm.nih.gov/32694732/)
+
+“Notably, loss of C12orf49 impacts cleavage of S1P targets including GNPTAB37, CREB3L2 and CREB438, though at different levels (Extended Data Fig. 7b).” [PMID:32694732](https://pubmed.ncbi.nlm.nih.gov/32694732/)
