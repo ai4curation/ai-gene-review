@@ -2993,9 +2993,9 @@ records that review’s scoped use of supported, non-core interaction annotation
 and its evidence limits. It is a gene-specific exception to the general
 generic-binding guidance.
 
-**780 of 2,876 genes are complete; 2,096 remain.**
-This checkpoint records the accepted human ADAR and ADCY5 actual merges and merge-group checks.
-[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-780-2026-12-19-191405-utc) records the evidence and retained uncertainties.
+**784 of 2,876 genes are complete; 2,092 remain.**
+This checkpoint adds the accepted human AFG2A, ADGRG1, ADK and ADGRL1 merges and their executed integration checks. Later ADGRG1 curation is preserved and recorded separately.
+[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-784-2026-12-27-175056-utc) records the evidence and retained uncertainties.
 
 Completion records accepted merged work; it does not resolve every biological
 uncertainty or change the reviews' computed statuses. Catalogue identities,
@@ -3127,14 +3127,14 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [x] **ADAMTS18** — HGNC:17110; [microcornea-myopic chorioretinal atrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_95caeabe-f92c-4884-87b4-ed97f15769f3-2022-03-02T212447.170Z) (MONDO:0014195; AR; Definitive).
 - [x] **ADAR** — HGNC:225; [ADAR-related type 1 interferonopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c6e83262-29db-4535-a41b-8cb8549009bf-2024-10-21T160000.000Z) (MONDO:0700261; AD; Definitive); [ADAR-related type 1 interferonopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9cf90ec8-f2fd-4b93-89ca-d20e628a6109-2024-10-31T160000.000Z) (MONDO:0700261; AR; Definitive); [Leigh syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_03f538b5-43af-4699-9ddb-264077de21c9-2020-08-27T164642.352Z) (MONDO:0009723; AR; Limited).
 - [x] **ADCY5** — HGNC:236; [dyskinesia with orofacial involvement](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ec58d44e-b258-4ca1-b678-102a9a90678b-2024-09-05T160000.000Z) (MONDO:0031115; SD; Definitive).
-- [ ] **ADGRG1** — HGNC:4512; [bilateral frontoparietal polymicrogyria](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_00a967bf-7f3a-4305-8210-7787f257a836-2023-10-24T170000.000Z) (MONDO:0011738; AR; Definitive).
-- [ ] **ADGRL1** — HGNC:20973; [complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a074c361-252e-44ca-b2b3-c814d209e9b3-2026-04-15T190000.000Z) (MONDO:0100038; AD; Definitive).
+- [x] **ADGRG1** — HGNC:4512; [bilateral frontoparietal polymicrogyria](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_00a967bf-7f3a-4305-8210-7787f257a836-2023-10-24T170000.000Z) (MONDO:0011738; AR; Definitive).
+- [x] **ADGRL1** — HGNC:20973; [complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a074c361-252e-44ca-b2b3-c814d209e9b3-2026-04-15T190000.000Z) (MONDO:0100038; AD; Definitive).
 - [x] **ADGRV1** — HGNC:17416; [Usher syndrome type 2](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_992d2cd7-5305-4278-9601-3e59ac1a8770-2017-02-15T170000.000Z) (MONDO:0016484; AR; Definitive).
-- [ ] **ADK** — HGNC:257; [adenosine kinase deficiency](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c2319ca2-652d-411e-ab6d-5b7fb7e185ea-2021-04-08T160000.000Z) (MONDO:0100255; AR; Definitive).
+- [x] **ADK** — HGNC:257; [adenosine kinase deficiency](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c2319ca2-652d-411e-ab6d-5b7fb7e185ea-2021-04-08T160000.000Z) (MONDO:0100255; AR; Definitive).
 - [x] **ADNP** — HGNC:15766; [ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_837200e1-ed55-415b-bd9e-6649e4abab1d-2020-01-15T110000.000Z) (MONDO:0014379; AD; Definitive).
 - [x] **ADSL** — HGNC:291; [adenylosuccinate lyase deficiency](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d282f565-84e4-4a47-9acc-77ee31bbe9f6-2020-09-06T220000.000Z) (MONDO:0007068; AR; Definitive).
 - [ ] **AFF2** — HGNC:3776; [non-syndromic X-linked intellectual disability](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ab4216e3-61b7-4542-ad3a-8788a7ef8b63-2025-08-11T100000.000Z) (MONDO:0019181; XL; Definitive).
-- [ ] **AFG2A** — HGNC:18119; [syndromic complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c3ae4261-8438-496b-8295-a9fdb5785436-2024-07-23T160000.000Z) (MONDO:0800439; AR; Definitive).
+- [x] **AFG2A** — HGNC:18119; [syndromic complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c3ae4261-8438-496b-8295-a9fdb5785436-2024-07-23T160000.000Z) (MONDO:0800439; AR; Definitive).
 - [x] **AFG3L2** — HGNC:315; [AFG3L2-related optic atrophy and/or spastic ataxia spectrum](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_837efbf5-6fac-4b1c-9f72-59527b5dd6fd-2024-05-16T160000.000Z) (MONDO:0700372; SD; Definitive).
 - [ ] **AGA** — HGNC:318; [aspartylglucosaminuria](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_1f315b4a-1a3b-4deb-90fd-2b73f732a4ba-2022-09-02T160000.000Z) (MONDO:0008830; AR; Definitive).
 - [ ] **AGBL5** — HGNC:26147; [inherited retinal dystrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_cb9b01dc-10a2-4307-8b51-e956f71c4b65-2025-05-01T160000.000Z) (MONDO:0019118; AR; Definitive).

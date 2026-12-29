@@ -1,0 +1,6 @@
+# Human SLC25A51
+
+Isolated mitochondria from MCART1-deficient human cells have reduced NAD uptake, and a yeast carrier rescues the defect [PMID:33087354]. Human SLC25A51 reciprocally rescues mitochondrial transport in yeast [PMID:32906142]. Genetic interaction and metabolite measurements independently support mitochondrial import [PMID:33262325]. Respiration and complex I deficits are consequences of NAD depletion. The Reactome transport step R-HSA-9938195 moves intact NAD into the matrix. The parent nicotinate pathway does not assign the carrier a reaction on nicotinate. PMID:42167142 is a commentary on SelO. A reference-wide QuickGO query returned four FlyBase annotations, including the two SLC25A51 IMPs. The commentary is a reason to check their experimental citation; the original independent studies settle the biological claim.
+
+The accompanying MitoCoP row was extracted from Morgenstern et al., Table S1, worksheet (A) All protein groups [PMID:34800366]. Columns identify the accession, protein group, study detection and consortium inclusion. NA denotes a blank cell. Workbook SHA-256 10690847c50567e11055d474fbe265fe5d699384f38437acd95734f0a87a9183.
+The primary studies and ortholog records were reviewed manually. The Perplexity provider was unavailable.

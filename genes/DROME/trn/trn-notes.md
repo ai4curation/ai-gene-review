@@ -118,3 +118,49 @@ PMID:16764850].
 | GO:0035147 branch fusion, open tracheal system | IMP | KEEP_AS_NON_CORE | supported; specific tracheal developmental context (permissive substrate) |
 | GO:0007155 cell adhesion | NAS | ACCEPT | core biological process; well supported by other literature (reference itself is weak) |
 | GO:0016477 cell migration | TAS | KEEP_AS_NON_CORE | defensible via permissive substrate for migrating tracheal cells; non-core/indirect |
+
+## Second look, December 2026 (re-review with no prior history record)
+
+Re-reviewed every row, refetched UniProt (M9PFH7, entry version 89) and GOA, and generated
+`trn-phylo.yaml` for the single IBA row. Refetch changes: the signal peptide is now 1-26 (was
+1-20), the chain 27-751, and the `DR GO; GO:0071944; C:cell periphery; IEA:UniProtKB-ARBA` line
+that the previous review cited has been withdrawn. The quotes in the plasma-membrane row were
+re-taken from the new file; the six GOA rows are otherwise unchanged.
+
+What changed, and why:
+
+- **The IBA row now has its tree read.** `trn-phylo.yaml` shows that PTN002809265 is the *root* of
+  PTHR24373 - a different family from the PTHR24366 that UniProt cross-references trn to - with
+  725 leaves in 63 subfamilies, and that all six seeds (TLR3, CD180, RTN4RL1, RTN4RL2, rat
+  Lingo-2, fly Toll-7) are paralogs sitting in one branch below the node, with trn outside the
+  clade they span. The MODIFY stands, and the quote and reasoning are now in the row.
+- **The replacement term changes from GO:0098632 to GO:0050839 cell adhesion molecule binding.**
+  Tartan's partner is identified: [PMID:31495696 "We found that the Tartan ECD selectively bound
+  to cells expressing Ten-m (also known as Tenascin-major or odz), a member of the highly
+  conserved teneurin protein family"], the interaction is trans
+  ("Reducing Ten-m expression in the Tartan-positive cell had no effect"), and
+  [PMID:31495696 "Neither Tartan nor Ten-m displayed homotypic interactions"]. An adhesion-
+  *mediator* activity would assert an adhesive output this pair has not been shown to produce, so
+  the binding term is used, matching the caps review.
+- **NEW GO:0001736 establishment of planar polarity.** A CRISPR tartan null loses myosin cables
+  and Par-3 polarity specifically at embryonic compartment boundaries, ectopic Tartan/Ten-m
+  stripes are sufficient to induce myosin accumulation, and Tartan controls where Ten-m sits
+  [PMID:31495696 "Ten-m was no longer recruited to compartment boundaries in tartan mutants, and
+  instead localized to all cell contacts"].
+- **Motor-axon row gains the Ptp52F evidence** [PMID:19332563 "trn and Ptp52F mutations produce
+  identical phenotypes affecting the SNa motor nerve."], which also bears on whether Tartan
+  signals: its tail is a phosphatase substrate.
+
+Considered and not done:
+
+- No compartment-boundary term (GO:0060288), for the reason given in the caps notes: boundaries
+  still form in tartan mutants, and caps trn double-null clones do not perturb the wing
+  dorsal-ventral boundary [PMID:18350163].
+- No term for the genital-clasper role [PMID:31484761]: the divergence is cis-regulatory and was
+  measured between *D. mauritiana* and *D. simulans*, so it is a statement about the locus rather
+  than about the D. melanogaster gene product's function.
+- The folder uses the TrEMBL accession M9PFH7 (Tartan, isoform B, 751 aa). This is the right entry:
+  it carries the six reviewed GOA rows including the IBA, whereas Q9VU51 (isoform A) carries five
+  and no IBA, and no reviewed entry exists. The accession is also the one PANTHER's leaf long id
+  names in PTHR24373.
+- No GO-CAM model and no module mentions trn: searched by symbol, FBgn0010452 and the accessions.

@@ -11,3 +11,12 @@
   DOI:10.15252/embj.2021108648) and TIMM21 overexpression rescue in NARP cybrids (Aiyar et al. 2014,
   DOI:10.1038/ncomms6585). If these papers identify an MF for human TIMM21 (and not only complex
   membership), the ND is stale. A curator should check. The action was not changed.
+
+### Resolution (2026-12-13)
+
+- existing_annotations[22], GO:0003674 ND: kept ACCEPT, `nd_case: TRUE_GAP` (with an MF_DARK BIOLOGY
+  knowledge gap). The candidate papers were cached and read: PMID:38828998 (Crameri 2024) and PMID:30190335
+  (Reyes 2018) only restate that TIMM21 and ROMO1 are the sort-specific TIM23SORT subunits; PMID:34542926
+  (complexome) reports co-migration ("TIMM21 was detected in a prominent complex at ∼1,300 kDa");
+  PMID:25519239 (Aiyar 2014) shows overexpression improves NARP cybrid survival. Complex membership,
+  co-migration and phenotype do not attribute a molecular activity to human TIMM21, so the MF ND is not stale.

@@ -6,8 +6,6 @@ contains the template's ordered tiers (by molecular-function term) and the same
 activating connection topology, honoring the declared `status`.
 """
 
-from pathlib import Path
-
 import yaml
 
 from ai_gene_review.module_qc import (
@@ -15,9 +13,9 @@ from ai_gene_review.module_qc import (
     node_tier_terms,
     resolve_template_node,
 )
+from tests.frozen_repo import FROZEN_REPO
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-MODULES_DIR = PROJECT_ROOT / "modules"
+MODULES_DIR = FROZEN_REPO / "modules"
 
 
 def load_module(name: str) -> dict:

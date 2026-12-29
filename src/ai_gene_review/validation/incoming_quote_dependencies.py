@@ -13,28 +13,20 @@ import sys
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterable, Mapping, Sequence
+from typing import Iterable, Sequence
 
 import yaml
 
-from ai_gene_review.validation.local_source_text import (
-    PROJECT_ROOT,
-    load_local_quote_baseline,
-    local_prefix,
-    quote_digest,
-)
+from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.quote_check import (
     DEFAULT_GLOBS,
     EXCLUDED_PARTS,
-    FAILURES,
     Outcome,
     Quote,
     QuoteResult,
     check_quote,
     iter_quotes,
-    load_baseline,
 )
-from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
 
@@ -113,16 +105,18 @@ def _ref_mentioned(normalized_ref: str, text_lower: str) -> bool:
 
 
 def _doi_reference_from_cache(path: Path) -> str | None:
-    """Return the DOI reference id for an existing DOI cache when recorded."""
+    """Return the DOI reference id recorded in a DOI cache or signed excerpt bundle."""
     if not path.is_file():
         return None
     text = path.read_text(encoding="utf-8")
-    if not text.startswith("---"):
-        return None
-    end = text.find("\n---", 3)
-    if end == -1:
-        return None
-    data = yaml.safe_load(text[3:end])
+    if path.suffix == ".md":
+        if not text.startswith("---"):
+            return None
+        end = text.find("\n---", 3)
+        if end == -1:
+            return None
+        text = text[3:end]
+    data = yaml.safe_load(text)
     ref = data.get("reference_id") if isinstance(data, dict) else None
     if isinstance(ref, str) and ref.upper().startswith("DOI:"):
         return ref
@@ -147,7 +141,11 @@ def reference_ids_for_source(path: Path, project_root: Path = PROJECT_ROOT) -> s
 
     ``file:`` references have two legal spellings for gene-local sources:
     ``file:ORG/GENE/name`` and ``file:genes/ORG/GENE/name``. Literature and
-    Reactome caches are cited by CURIE rather than by direct file path.
+    Reactome caches are cited by CURIE rather than by direct file path. A signed
+    excerpt bundle is a second source for the reference its file stem names.
+
+    >>> sorted(reference_ids_for_source(Path("signed_excerpts/PMID_1.yaml")))
+    ['PMID:1', 'file:signed_excerpts/PMID_1.yaml']
     """
     rel = _repo_relative(path, project_root)
     if _excluded(rel):
@@ -161,7 +159,10 @@ def reference_ids_for_source(path: Path, project_root: Path = PROJECT_ROOT) -> s
     if len(rel.parts) == 2 and rel.parts[0] == "reactome" and rel.suffix == ".md":
         refs.add(f"Reactome:{rel.stem}")
 
-    if len(rel.parts) == 2 and rel.parts[0] == "publications" and rel.suffix == ".md":
+    if len(rel.parts) == 2 and (rel.parts[0], rel.suffix) in {
+        ("publications", ".md"),
+        ("signed_excerpts", ".yaml"),
+    }:
         if rel.name.startswith("PMID_"):
             refs.add(f"PMID:{rel.stem.removeprefix('PMID_')}")
         elif rel.name.startswith("DOI_"):
@@ -250,56 +251,17 @@ def _missing_changed_cache_result(
     return None
 
 
-def _baseline_marked(
-    quote: Quote,
-    result: QuoteResult,
-    key: str | None,
-    baseline: Mapping,
-    local_baseline: Mapping[str, set[str]],
-) -> QuoteResult:
-    if result.outcome not in FAILURES or not key or not quote.reference_id:
-        return result
-    digest = quote_digest(quote.reference_id, quote.text)
-    if local_prefix(quote.reference_id) is not None and digest in local_baseline.get(
-        key, set()
-    ):
-        return QuoteResult(quote, result.outcome, result.detail, baselined=True)
-
-    known = baseline.get(key, {})
-    if digest in known.get(result.outcome.value, set()):
-        return QuoteResult(quote, result.outcome, result.detail, baselined=True)
-    if result.outcome is Outcome.NOT_FOUND:
-        cause = baselined_cause(quote.path, quote.reference_id, quote.text)
-        if cause is not None:
-            return QuoteResult(
-                quote, result.outcome, result.detail + baseline_note(cause), baselined=True
-            )
-    return result
-
-
 def check_incoming_quotes(
     changes: Sequence[SourceChange],
     *,
     project_root: Path = PROJECT_ROOT,
     citing_files: Sequence[Path] | None = None,
-    baseline: Mapping | None = None,
-    local_baseline: Mapping[str, set[str]] | None = None,
 ) -> list[IncomingIssue]:
     """Recheck only quotes that cite one of *changes*' source paths."""
     by_ref = _source_index(changes, project_root)
     if not by_ref:
         return []
 
-    baseline = (
-        load_baseline(project_root / "conf" / "quote_check_baseline.yaml")
-        if baseline is None
-        else baseline
-    )
-    local_baseline = (
-        load_local_quote_baseline(project_root / "conf" / "local_quote_baseline.yaml")
-        if local_baseline is None
-        else local_baseline
-    )
     refs = set(by_ref)
     validator, _ = build_supporting_text_validator(project_root / "publications")
     issues: list[IncomingIssue] = []
@@ -328,7 +290,6 @@ def check_incoming_quotes(
             )
             continue
 
-        key = rel.as_posix()
         for quote in iter_quotes(data):
             matched_ref = normalize_reference_id(quote.reference_id)
             if matched_ref not in matched_refs:
@@ -339,7 +300,6 @@ def check_incoming_quotes(
             ) or check_quote(quote, project_root, validator)
             if result.outcome is Outcome.VERIFIED:
                 continue
-            result = _baseline_marked(quote, result, key, baseline, local_baseline)
             for source in sorted(quote_changed_sources):
                 issues.append(IncomingQuoteResult(rel, source, result))
 
@@ -352,12 +312,7 @@ def format_issue(issue: IncomingIssue) -> str:
         return f"ERROR {issue.record_path}: changed source {issue.changed_source}: {issue.message}"
 
     q = issue.result.quote
-    if issue.result.blocking:
-        tag = "ERROR"
-    elif issue.result.baselined:
-        tag = "WARN (baselined)"
-    else:
-        tag = "UNCHECKED"
+    tag = "ERROR" if issue.result.blocking else "UNCHECKED"
     return (
         f"{tag} {issue.record_path}: {q.path} [{q.reference_id}] "
         f"changed source {issue.changed_source}: {issue.result.detail}"
@@ -378,7 +333,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         print(format_issue(issue))
     blocking = sum(1 for issue in issues if issue.blocking)
     print(
-        f"Incoming local-source quotes: {len(issues) - blocking} warning/unchecked; "
+        f"Incoming local-source quotes: {len(issues) - blocking} unchecked; "
         f"{blocking} blocking"
     )
     return 1 if blocking else 0

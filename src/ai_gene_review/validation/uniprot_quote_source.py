@@ -87,12 +87,9 @@ import yaml
 
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
-    _baseline,
     _validator,
-    baseline_key,
     iter_local_quote_items,
     iter_local_quotes,
-    quote_digest,
     resolve_local_source,
 )
 from ai_gene_review.validation.validation_report import (
@@ -705,7 +702,7 @@ def cross_reference_check(quote: str, path: Path) -> Optional[str]:
     behind it. None otherwise, including when the quote is not located (left to
     the verbatim check) or any part comes from another section.
 
-    >>> rec = PROJECT_ROOT / "genes/METEA/serA/serA-uniprot.txt"
+    >>> rec = PROJECT_ROOT / "tests/data/frozen_repo/genes/METEA/serA/serA-uniprot.txt"
     >>> cross_reference_check("GO:0009070; P:serine family amino acid biosynthetic process", rec)
     'uniprot_quote_dr_go_only'
     >>> cross_reference_check("IPR006139; D-isomer_2_OHA_DH_cat_dom", rec)
@@ -861,9 +858,7 @@ def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List
     core function in which every item has a ``LABEL_CHECKS`` finding. One real
     item clears the claim; the flagged items then stay per-quote warnings.
 
-    *findings* are taken before the local-quote baseline downgrade on
-    purpose: a grandfathered quote is still a label, and a claim with nothing
-    else behind it has no evidence however old the quote is. A quote that
+    A quote that
     cannot be located in its record has no finding and counts as an item;
     the supporting-text check reports it.
 
@@ -929,29 +924,21 @@ def validate_uniprot_quote_sources(
     data: Any,
     report: ValidationReport,
     project_root: Path = PROJECT_ROOT,
-    yaml_file: Optional[Path] = None,
 ) -> None:
     """Report UniProt quotes that are unvetted predictions, labels or only cross-references.
 
-    Two findings are errors. A quote of only ``DR   GO;`` lines is an error
-    unless it is listed for *yaml_file* in ``conf/local_quote_baseline.yaml``
-    (quotes that predate the check), when it is a warning. A claim whose every
+    Two findings are errors. A quote of only ``DR   GO;`` lines is an error.
+    A claim whose every
     ``supported_by`` item is a label or unvetted prediction
-    (:func:`label_only_support_findings`) is an error whether or not its
-    quotes are baselined. Every other finding is a warning.
+    (:func:`label_only_support_findings`) is an error. Every other finding is a warning.
     """
-    key = baseline_key(yaml_file, project_root) if yaml_file is not None else None
-    known = _baseline().get(key, set()) if key else set()
     findings = quote_source_findings(data, project_root)
     for f in findings:
         severity = ValidationSeverity.WARNING
         if f.check_type in CROSS_REFERENCE_MESSAGES:
             message, suggestion = CROSS_REFERENCE_MESSAGES[f.check_type]
             if f.check_type == DR_GO_CHECK:
-                if quote_digest(f.reference_id, f.quote) in known:
-                    message = f"{message} (known failure, listed in conf/local_quote_baseline.yaml)"
-                else:
-                    severity = ValidationSeverity.ERROR
+                severity = ValidationSeverity.ERROR
         elif f.check_type == EXISTENCE_CHECK:
             message = (
                 "Supporting text quotes UniProt protein existence, which says whether the protein "
