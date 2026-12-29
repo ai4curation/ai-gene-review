@@ -1,0 +1,9 @@
+# AaJHAMT in Aedes aegypti
+
+QuickGO returned zero annotations for Q206L4 on 2026-12-29, consistent with the header-only GOA file. A second UniProt entry at locus 5567710, A0A1S4FD52, also returned zero. The UniProt record for Q206L4 links the 278-residue product to that locus. PTHR43861:SF1 bears a trans-aconitate methyltransferase name, but it does not determine the mosquito enzyme’s substrate.
+
+The adult female gland cDNA identifies the assayed gene. [PMID:18984053] “The AaJHAMT EST sequence was queried against the A. aegypti database at VectorBase (http://www.vectorbase.org/index.php); it revealed an identical sequence with the accession number AAEL006280-RA.” The expression assay identifies both substrate classes. [PMID:18984053] “Using crude E. coli extracts expressing recombinant AaJHAMT, we detected high catalytic activity against FA and JHA III in the presence of SAM (data not shown).” “Heterologous expression produced a recombinant protein that metabolizes farnesoic acid (FA) into methyl farnesoate, as well as juvenile hormone acid into juvenile hormone III (JH III) with exquisite stereo specificity.”
+
+The substrate-product order follows from the genetic and tracer results. [PMID:34697248] “jhamt-/- larvae lacking both MF and JH died at the onset of metamorphosis.” [PMID:1495071] “These results indicated that the CA of sugar-fed and blood-fed female A. aegypti synthesized JH III in vivo and in vitro from [12-3H]methyl farnesoate.”
+
+QuickGO same-role checks on 2026-12-29 found GO:0019010 and GO:0006718 on Bombyx mori JHAMT (Q767F1, IDA) and Drosophila melanogaster Jhamt (Q9VJK8, IDA for the activity and IMP for the process). Both GO terms were queried with goUsage=exact. GO:0019010 is an O-methyltransferase activity and GO:0006718 is a hormone biosynthetic process. The GO-CAM index has no entry for Q206L4. The two reactions are connected in modules/aedes_juvenile_hormone_iii_formation.yaml.

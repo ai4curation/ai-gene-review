@@ -1,0 +1,5 @@
+# KLC2 evidence notes
+
+In mammalian cells, ARL8 recruits SKIP/PLEKHM2 to lysosomes. SKIP recruits kinesin-1 through light-chain recognition, supporting movement of lysosomes toward the cell periphery. ARL8, SKIP and KLC2 occupy different positions in this interaction chain. An annotation for a direct binding partner requires evidence resolving the relevant pair. C-terminal membrane binding by long kinesin light chains supplies an additional contribution to lysosome positioning. [Lysosome positioning](https://pubmed.ncbi.nlm.nih.gov/22172677/) · [Membrane recognition](https://pubmed.ncbi.nlm.nih.gov/34321209/)
+
+Isolated KLC1 and KLC2 cargo-binding domains differ in their recognition of the JIP1 peptide. The protein-comparison and structural studies provide direct tests of selectivity that constrain transfer of cargo-specific annotations across the light-chain paralogs. [TPR-domain comparison](https://pubmed.ncbi.nlm.nih.gov/22470497/) · [Structures of cargo-adaptor complexes](https://pubmed.ncbi.nlm.nih.gov/30320553/)

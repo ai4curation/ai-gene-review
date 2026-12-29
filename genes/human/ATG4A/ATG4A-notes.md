@@ -26,7 +26,8 @@
 
 ## 3. Audit of External Provider Synthesis (`ATG4A-deep-research-affinage.md`)
 - `self_evaluation_pairwise: tie`, `n_discoveries: 13`, `citation_count: 14`.
-- **Strengths**: Captures `PMID:32732290` (C-terminal LIR and QKO insufficiency), `PMID:35443024` (erythroid maturation & mitochondrial clearance), `PMID:33310865` (HSV2 antiviral autophagy), `PMID:36146840` (CVB3 2A cleavage before `Gly374`), `PMID:37701987` (centrosomal pro-LC3B/cell-cycle defects in `ATG4A`/`ATG4B` DKO), and `PMID:27276686` (autophagy-independent Notch/EMT in gastric cancer).
+- **Strengths**: Captures `PMID:32732290` (C-terminal LIR and QKO insufficiency), `PMID:35443024` (erythroid maturation & mitochondrial clearance), `PMID:33310865` (HSV2 antiviral autophagy), `PMID:36146840` (CVB3 2A cleavage before `Gly374`) and `PMID:37701987` (centrosomal pro-LC3B/cell-cycle defects in `ATG4A`/`ATG4B` DKO).
+  - The gastric cancer citation in the provider synthesis (PMID:27276686) is indexed as “Retracted Publication”. Its proposed Notch/EMT mechanism is excluded from the evidence for ATG4A.
 - **Defects recorded in `references[].reference_review.source_defects`**:
   1. `OUTDATED_STATEMENT` / `WRONG_STATEMENT` (`slot: current_model` & `citations`): Cites malformed preprint token `PMID:bio_10.1101_2025.01.25.634746` (`WRONG_STATEMENT` in `slot: citations`) and omits `ATG4A`'s selective biochemical efficiency as the primary mammalian `GABARAPL2`/`GATE-16` priming protease (`PMID:12473658`, `PMID:21177865`) while overstating `PMID:32732290` as a blanket inability to delipidate GABARAP (`PMID:29458288` showed robust reconstituted delipidation by `ATG4A`).
   2. `MISSING_STATEMENT` (`slot: localization`): Outputs `- **localization:** *(none)*` and coarse `goslim_generic` `GO:0140096` / `GO:0016787` instead of cytosolic/cytoplasmic localization (`GO:0005829` / `GO:0005737`) and `GO:0004197` / `GO:0019786`.
