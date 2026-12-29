@@ -108,9 +108,9 @@ def _schema_errors(doc: dict) -> list:
 @pytest.mark.parametrize(
     "reference_id,quote,requested,expected",
     [
-        # abstract-only cache: a requested miss is a warning; a match in the abstract is
+        # abstract-only cache: a request does not excuse a miss; a match in the abstract is
         # clean, and the request stays open (only full text shows the quote in context)
-        (ABSTRACT, INVENTED, True, ["WARN"]),
+        (ABSTRACT, INVENTED, True, ["ERROR"]),
         (ABSTRACT, IN_ABSTRACT, True, []),
         # without a request nothing changes: a miss is an error
         (ABSTRACT, INVENTED, False, ["ERROR"]),
@@ -125,7 +125,7 @@ def _schema_errors(doc: dict) -> list:
         (FULL, "[An editorial assertion, with no quoted passage]", True, ["ERROR"]),
     ],
 )
-def test_request_selects_severity(pubs, grading, reference_id, quote, requested, expected):
+def test_request_never_excuses_a_quote(pubs, grading, reference_id, quote, requested, expected):
     assert [s for s, _ in _results(_review(reference_id, quote, requested), pubs)] == expected
 
 
@@ -243,7 +243,9 @@ def test_request_outside_supported_by_is_not_graded(pubs, grading):
     [
         # an invented quote on a full-text record, requested
         (FULL, INVENTED, 1, "[ERROR]"),
-        (ABSTRACT, INVENTED, 0, "[WARN]"),
+        (ABSTRACT, INVENTED, 1, "[ERROR]"),
+        # a quote that verifies passes; its resolved request is only a notice
+        (ABSTRACT, IN_ABSTRACT, 0, "All validations passed"),
     ],
 )
 def test_wrapper_checks_requested_quotes_without_rewriting(

@@ -18,6 +18,7 @@ from ai_gene_review.gocam_compartments import (
     oak_ancestor_fn,
 )
 from ai_gene_review.gocam_module_bridges import ModuleBridgeIndex, ModuleGraph
+from tests.frozen_repo import FROZEN_REPO
 
 ROOT = Path(__file__).parent.parent
 MINI_GO = Path(__file__).parent / "input" / "go_cc_mini.obo"
@@ -84,7 +85,7 @@ def test_negative_regulation_does_not_carry_the_signal():
 
 @pytest.fixture(scope="module")
 def index() -> ModuleBridgeIndex:
-    return ModuleBridgeIndex.from_dir(ROOT / "modules")
+    return ModuleBridgeIndex.from_dir(FROZEN_REPO / "modules")
 
 
 @pytest.mark.parametrize(
@@ -115,7 +116,7 @@ def test_bmp4_model_edges_are_explained(index):
     cm = CompartmentModel.load()
     anc = oak_ancestor_fn(f"simpleobo:{MINI_GO}")
     model = yaml.safe_load(
-        (ROOT / "gocams/66e382fb00001232/66e382fb00001232-src.yaml").read_text()
+        (FROZEN_REPO / "gocams/66e382fb00001232/66e382fb00001232-src.yaml").read_text()
     )
     r = check_model(model, cm, anc, explainer=index.explain)
     receptor_to_smad = [e for e in r.edges if e.upstream_label == "BMPR1A Hsap"]
@@ -127,7 +128,7 @@ def test_stat3_known_locations_include_cytosol():
     """STAT3's gene folder places it in the cytosol, next to plasma-membrane JAKs."""
     cm = CompartmentModel.load()
     anc = oak_ancestor_fn(f"simpleobo:{MINI_GO}")
-    locations = ProteinLocationIndex(ROOT / "genes", cm, anc)
+    locations = ProteinLocationIndex(FROZEN_REPO / "genes", cm, anc)
     assert "CYTOSOL" in locations("UniProtKB:P40763")
     assert locations("UniProtKB:NOT_A_PROTEIN") == frozenset()
 
@@ -235,5 +236,5 @@ def test_referenced_module_locations_count_for_the_bridge(index):
 def test_isoform_accession_finds_the_gene_folder():
     cm = CompartmentModel.load()
     anc = oak_ancestor_fn(f"simpleobo:{MINI_GO}")
-    locations = ProteinLocationIndex(ROOT / "genes", cm, anc)
+    locations = ProteinLocationIndex(FROZEN_REPO / "genes", cm, anc)
     assert locations("UniProtKB:P40763-1") == locations("UniProtKB:P40763")

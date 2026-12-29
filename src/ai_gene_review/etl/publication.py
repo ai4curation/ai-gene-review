@@ -41,7 +41,7 @@ import time
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Dict, List, Optional, cast
+from typing import Any, Dict, Iterator, List, Optional, cast
 
 import requests
 import yaml
@@ -745,6 +745,51 @@ def fetch_pubmed_data(
         return None
 
 
+#: JATS elements that stand apart from the text around them. Inline markup (``italic``,
+#: ``sup``, ``xref``) is absent because it continues the word it is in.
+_XML_BLOCKS = frozenset(
+    ("break", "caption", "def", "disp-formula", "label", "list", "list-item", "p", "sec", "table", "term", "title")
+)
+#: What follows each table cell and row.
+_XML_TABLE_SEPARATORS = {"td": " | ", "th": " | ", "tr": "\n"}
+
+
+def xml_text(element: ET.Element) -> str:
+    """The text of a JATS element, with table cells and blocks kept apart.
+
+    Joining ``itertext()`` ran neighbouring cells together, so no quote taken from a
+    table could start or end on a word.
+
+    >>> xml_text(ET.fromstring("<p>H<sub>2</sub>O <italic>in vitro</italic></p>"))
+    'H2O in vitro'
+    >>> table = "<table><tr><td>COL6A1</td><td>ND</td></tr><tr><td>COL6A2</td><td>1.4</td></tr></table>"
+    >>> print(xml_text(ET.fromstring(f"<sec><label>Table 1</label><title>Matrix</title>{table}</sec>")))
+    Table 1 Matrix COL6A1 | ND |
+    COL6A2 | 1.4 |
+    >>> xml_text(ET.fromstring("<sec>Lead-in<p>Body</p></sec>"))
+    'Lead-in Body'
+    """
+
+    def pieces(node: ET.Element) -> Iterator[str]:
+        yield node.text or ""
+        for child in node:
+            space = " " if child.tag in _XML_BLOCKS else ""
+            yield space
+            yield from pieces(child)
+            yield _XML_TABLE_SEPARATORS.get(str(child.tag), space)
+            yield child.tail or ""
+
+    lines = "".join(pieces(element)).split("\n")
+    return "\n".join(re.sub(" {2,}", " ", line).strip() for line in lines).strip()
+
+
+def body_texts(body: ET.Element) -> List[str]:
+    """The quotable sections, titles and paragraphs of a JATS ``body``, in document order."""
+    skipped = ("AUTHOR CONTRIBUTIONS", "DECLARATION OF INTERESTS", "FUNDING", "ACKNOWLEDGMENTS", "COPYRIGHT")
+    texts = [xml_text(elem) for elem in body.iter() if elem.tag in ("p", "title", "sec")]
+    return [t for t in texts if len(t) > 10 and not any(k in t.upper() for k in skipped)]
+
+
 def fetch_pmc_fulltext(pmcid: str) -> FullTextResult:
     """Fetch full text from PMC using cascading fallback strategies.
 
@@ -794,32 +839,13 @@ def fetch_pmc_fulltext(pmcid: str) -> FullTextResult:
             print(f"PMC{pmcid}: No body section found in XML, trying HTML fallback...")
             return fetch_pmc_html_fallback(pmcid)
 
-        # Extract text from body sections
-        body_texts = []
-
-        # Look for main content sections
-        for elem in body_elem.iter():
-            if elem.tag in ["p", "title", "sec"]:
-                text = "".join(elem.itertext()).strip()
-                if text and len(text) > 10:  # Skip very short snippets
-                    # Skip common metadata sections
-                    if not any(
-                        keyword in text.upper()
-                        for keyword in [
-                            "AUTHOR CONTRIBUTIONS",
-                            "DECLARATION OF INTERESTS",
-                            "FUNDING",
-                            "ACKNOWLEDGMENTS",
-                            "COPYRIGHT",
-                        ]
-                    ):
-                        body_texts.append(text)
+        texts = body_texts(body_elem)
 
         # Also try to extract abstract from front matter if body is empty
-        if not body_texts:
+        if not texts:
             abstract_elem = root.find(".//abstract")
             if abstract_elem is not None:
-                abstract_text = "".join(abstract_elem.itertext()).strip()
+                abstract_text = xml_text(abstract_elem)
                 if abstract_text:
                     # We only got the abstract, not the full text
                     return FullTextResult(
@@ -829,9 +855,9 @@ def fetch_pmc_fulltext(pmcid: str) -> FullTextResult:
                         is_complete=False
                     )
 
-        if body_texts:
+        if texts:
             # Check if we have substantial content beyond just abstract
-            total_text = "\n\n".join(body_texts)
+            total_text = "\n\n".join(texts)
             # If we have more than 3000 chars, likely have full article
             is_complete = len(total_text) > 3000
             return FullTextResult(

@@ -87,3 +87,11 @@ Action policy applied:
   the PMC40352 full text or direct Ras-output evidence, and should not be
   mapped to the endosome organization or selective-autophagy biology that rests
   on separate SQSTM1 evidence.
+
+## Follow-up on the Ras-regulation annotation
+
+- Park et al. identify RasGAP as a p62 partner. The description of a negative regulator refers to RasGAP. PMID:8618896 — “Moreover, p62 is associated with a serine/threonine kinase activity and also binds to ras GTPase-activating protein, a negative regulator of the ras signaling pathway.”
+- Joung et al. tested the Lck interaction in HeLa cells. PMID:8650207 — “Using T7-epitope tagged p62 expression in HeLa cells, the expressed protein was shown to bind to the lck SH2 domain.”
+- Durán et al. tested a downstream response to Ras. PMID:18394557, Figure 5C — “(C) kB-transcriptional activity was determined in HeLa cells transfected with a kB-dependent luciferase reporter plasmid along with a plasmid control or a Ras expression vector, with or without p62 antisense.” The corresponding Results report the direction of the effect. PMID:18394557 — “Transfection of the p62 antisense construct severely impaired NF-kB activation by Ras (Figure 5C).”
+
+These experiments resolve the earlier open row. The binding observations remain in the signaling-adaptor function. The HeLa experiment supports a separate positive regulation of canonical NF-kappaB signaling annotation (GO:0043123). Whether the p62–RasGAP interaction contributes to that reporter response remains open.
