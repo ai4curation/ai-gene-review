@@ -48,12 +48,12 @@ I read the title and abstract of 32 own-complex IMP and IGI rows, drawn at rando
 
 | What the abstract shows | Rows |
 |---|---|
-| Necessity only: the complex is missing or unstable without the protein, or the protein is the material assembled | 15 |
+| Necessity only: the complex is missing or unstable without the protein, or the protein is the material assembled | 14 |
 | The protein loads, nucleates, anchors or admits identified other parts | 6 |
 | The protein is an assembly factor, and its `part_of` row reflects an intermediate, a precursor or a doubtful membership | 5 |
-| Cannot tell from the abstract | 6 |
+| Cannot tell from the abstract | 7 |
 
-About half the rows fit the pattern the 2018 discussion warned about (95% interval roughly 31% to 64%). About a third do not. NDUFAF2, a complex I assembly factor, is flagged only because of a membership row. An own-complex row is therefore a reason to read the paper. It should not trigger removal.
+Fourteen of 32 rows fit the pattern the 2018 discussion warned about (44%, Wilson 95% interval 28%–61%). About a third do not. NDUFAF2, a complex I assembly factor, is flagged only because of a membership row. An own-complex row is therefore a reason to read the paper. It should not trigger removal.
 
 One row needs a full-text check: fission yeast `rps2802` is annotated from PMID:18820293, whose abstract is about Rps2.
 
@@ -61,7 +61,7 @@ Source: `data/calibration_sample.yaml`. These are readings of abstracts by one A
 
 ## AI gene reviews
 
-Of 16,408 review files, 942 contain in-scope terms, with 1,687 judged rows.
+The project base revision contains 16,404 tracked review files. Of these, 942 have in-scope rows, including 1,687 rows with review decisions. [Gene corpus at the mined revision](https://github.com/ai4curation/ai-gene-review/tree/ae89892fc392190771bfa45f6997288878c67a1e/genes)
 
 | Own-complex rows in our reviews | Total | Kept | Rejected | Other |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Kept means `ACCEPT` or `KEEP_AS_NON_CORE`; rejected means `REMOVE` or `MARK_AS_O
 
 Reading the reasons shows four arguments at work:
 
-1. **Necessity treated as participation.** Structural subunits of complex I (16 rows on 11 genes) and of the dynein arms (17 rows on 7 genes) make up 33 of the 60 kept mutant rows. Typical reasons say that loss prevents assembly, or that the protein is a structural part of what is assembled.
+1. **Necessity treated as participation.** Structural subunits of complex I (16 rows on 11 genes) and of the dynein arms (17 rows on 7 genes) make up 33 of the 60 kept mutant rows. These structural-subunit counts exclude NDUFAF2, DNAAF19 and DRC1 from the full term-based counts. Typical reasons say that loss prevents assembly, or that the protein is a structural part of what is assembled.
 2. **A named step.** human/AHCTF1 recruits the Nup107-160 complex to chromatin, and yeast/RPF2 delivers the 5S particle to the pre-60S ribosome. These reasons would pass the draft rule.
 3. **Self-nucleating platforms.** mouse/Nlrp3 and mouse/Casp4 oligomerise in response to a signal, and human/RIPK1 is said to nucleate the ripoptosome.
 4. **Consumed material.** The histone reviews state that the chaperone does the work and still accept the histone's row as structural participation.

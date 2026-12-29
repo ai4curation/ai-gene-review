@@ -18,7 +18,7 @@ Help GO settle when a gene product should be annotated to `GO:0065003` protein-c
 ## Bottom line so far
 
 - **Subunits are often annotated to the assembly of their own complex.** 555 experimental rows on 397 genes across nine organisms have this form. 316 of them rest on mutant or genetic evidence.
-- **That form is a flag for review, and does not by itself make a row wrong.** In a hand-read sample of 32 such mutant rows, 15 abstracts showed only that the complex needs the protein. Another 11 described a protein that acts on other parts or is an assembly factor.
+- **That form is a flag for review, and does not by itself make a row wrong.** In a hand-read sample of 32 such mutant rows, 14 abstracts showed only that the complex needs the protein. Another 11 described a protein that acts on other parts or is an assembly factor.
 - **Our own reviews have not applied the draft rule.** They kept 60 of 64 existing own-complex rows with mutant evidence, and added 35 `NEW` rows of the same form.
 - **Folding a subunit is a separate case that the draft rules do not cover.** The TTT complex and Hsp90 mature Tra1 before it joins SAGA. PomBase annotated this as folding and adaptor activity, and did not use an assembly term.
 
