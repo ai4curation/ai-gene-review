@@ -13,3 +13,5 @@ The PAINT lookup recovered 55 candidate nodes and zero node-level assertions. Th
 “In the absence of vret, Piwi-bound piRNAs are lost without changes in piRNA precursor transcript production, supporting a role for Vret in primary piRNA biogenesis.” [PMID:21831924](https://pubmed.ncbi.nlm.nih.gov/21831924/)
 
 “In the germline, piRNAs can engage in an Aub- and Argonaute 3 (AGO3)-dependent amplification in the absence of Vret, suggesting that Vret function can distinguish between primary piRNAs loaded into Piwi-Aub complexes and piRNAs engaged in the amplification cycle.” [PMID:21831924](https://pubmed.ncbi.nlm.nih.gov/21831924/)
+
+The tree-count table groups terminal nodes by the root child and the leaf field `prop_sf_id` in the [PANTHER v20 tree response](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR16442). SHA-256 of the source response: `862ccf8b085b6c3e505fa44c51ca027a1c73c0b1e8c985e668d906f06120dc66`.
