@@ -172,3 +172,27 @@ and has not been read here. Both have been reworded:
 - "also represses ... ALR-1" was dropped. The full-text summary reports alr-1
   de-repression in egl-44 and egl-46 mutant FLP cells; restore the claim once the paper
   is read.
+
+## 2026-12-29: activator activity for the YAP-1 core function
+
+Core function 2 (the WTS-1/YAP-1 module) now has GO:0001228, DNA-binding transcription
+activator activity, RNA polymerase II-specific. It previously had GO:0001223,
+transcription coactivator binding, which describes the YAP-1 contact rather than
+EGL-44's own activity. The `hippo_signaling` module asserts GO:0001228 for its TEAD
+step, where egl-44 is the worm representative.
+
+Evidence, all from PMID:32857822 (full text cached):
+- Promoters of the infection-induced genes are enriched for the TEAD CATTCC motif ("we
+  identified an overrepresentation of the CATTCC DNA motif").
+- Induction of the motif-containing immune genes is lost in yap-1 and egl-44 mutants.
+- Five induced genes without the motif are "independent of the EGL-44/TEAD-YAP-1/YAP
+  complex".
+
+Together with the TEA DNA-binding domain (IBA/ISS rows on GO:0000981) and the YAP-1
+coactivator, this supports EGL-44 as the DNA-binding activator. EGL-44 binding at
+these promoters has not been shown directly.
+
+No NEW annotation row was added. GO:0001228 is a child of GO:0000981, which the
+gene already carries, and no existing row's own evidence goes beyond the parent term.
+Validation therefore notes that the core-function term has no matching annotation
+row. The repressor function with EGL-46 (core function 1) is unchanged.
