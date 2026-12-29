@@ -360,3 +360,33 @@ assembly, both ComplexPortal projections of a commentary onto an isoform it neve
 the sigma1B-specific endosomal synaptic-vesicle biology (GO:0036466, GO:0016182), the Rabex-5
 adaptor activity (GO:0030674) and the regulation of endosome maturation (GO:2000641), all coded
 ISS from the 100%-identical mouse orthologue rather than IMP on human.
+
+
+## ClinGen follow-up, 2026-12-29
+
+AP1S2 encodes the sigma1B paralog of the AP-1 small subunit. AP1S1/sigma1A and AP1S3/sigma1C are separately encoded paralogs, whereas the two AP1S2 alternative products are splice products. Human gamma1/sigma1B hemicomplex assays and assembly experiments support cargo-signal recognition within AP-1 [PMID:21097499]. The AP1S2 subunit is not independently a clathrin-binding enzyme or a complete adaptor complex.
+
+The mouse work supports endosomal synaptic-vesicle reformation and an interaction with Rabex-5 that modulates the sigma1A/ArfGAP1/Rabex-5 regulatory assembly [PMID:20203623; PMID:27411398]. These mechanisms remain in the biological synthesis. Two inherited authored synaptic-process proposals overlap existing transport coverage and are withdrawn under the project redundancy rule. The endosome-maturation mechanism does not, by itself, settle the narrower early-to-late vesicular-transport term. This is a term-mapping question, not a claim that sigma1B performs no regulatory work.
+
+For sortilin, the publisher Results and Figure 3 legend distinguish gamma1/sigma1B cargo recognition from inferred adipocyte routing [PMID:24928897](https://doi.org/10.1242/jcs.146886). The body and legend were read; figure images and supplements were not. A lysosomal-localization process proposal is withheld pending better route and source resolution. This does not negate the cargo-recognition result.
+
+The six native generic-binding rows are retained as non-core physical interactions. An MF interaction assertion cannot be replaced with a CC complex-membership term. The curated AP1G1 and MAB21L2 partner identities are retained exactly; a high-throughput assay and an unresolved physiological role do not themselves show that the interaction is wrong. IntAct experiment counts are not counts of independent publications.
+
+Three lysosomal-membrane rows remain unresolved: a lysosome-directed carrier or an uncoating event does not establish sigma1B residence on the lysosomal limiting membrane. The earlier assertion of an observed transient hand-off is withdrawn. TGN refinements use event-body and companion recruitment evidence. Broad, informative source mappings for cytoplasm, protein transport and coat membership are not rejected merely because another annotation is more specific.
+
+The native PAINT IBA remains accepted. Earlier donor resolutions and their recorded evidence are retained as dated provenance, while exact-term versus descendant-query limits are made explicit. A thin family slice, donor count, family membership or conserved residues cannot reconstruct the target path or determine a node's evolutionary age. No new PAINT tree reconstruction is claimed.
+
+All seven inherited residue correspondences remain available for canonical sequence validation. The historical alignment uses the retained analysis and its recorded method; this follow-up does not claim a new alignment run. Sigma1A, sigma2 and sigma3A mutagenesis must remain attributed to those anchors. In particular, sigma1A A63 concerns the tested tyrosinase signal, and sigma1A R15/L101 are weaker contributions in the reported AP-1 assay [PMID:21097499]. Direct human sigma1B hemicomplex evidence supplies independent functional support.
+
+These decisions preserve evidence limits. Native source refresh, deterministic validation and independent scientific QA are recorded separately; preparation alone does not count as delivery.
+
+The four withdrawn rows were authored ISS proposals, all using mouse Ap1s2/Q9DB50 as donor; none was a native GOA context. Their donor and assay provenance remains retained here and in the prior Git review:
+
+| Authored term | Retained evidence and scope | Disposition |
+|---|---|---|
+| GO:0036466 synaptic vesicle recycling via endosome | Mouse stimulation/reformation and endosomal-intermediate observations, PMID:20203623; PI-3-P-rich early-endosome characterization, PMID:25128028. | Overlaps existing GO:0016192 transport coverage. |
+| GO:0016182 synaptic vesicle budding from endosome | Mouse electron microscopy and recycling assays, PMID:20203623; coated buds are observed on accumulated intermediates. | Redundant descendant proposal; the biology remains in prose. |
+| GO:2000642 negative regulation of early endosome to late endosome transport | Gamma/sigma Y3H, mouse synaptosome and MEF evidence for the Rabex-5/ArfGAP1 regulatory assembly, PMID:27411398. | The specific vesicular-transport mapping remains unresolved. |
+| GO:0061462 protein localization to lysosome | Sortilin motif recognition and adipocyte routing model, PMID:24928897. | Withheld pending route/source resolution. |
+
+The inherited bioinformatics result reports identity across the 157 aligned human residues with a three-residue insertion in the 160-residue mouse protein. This preserves the sequence comparison without calling the two complete proteins identical or using conservation as a substitute for a human physiological assay. The original source audit contained no sigma1B point-residue claims for these process proposals; cargo-side or Rabex-5 determinants remain distinct from sigma1B residues.
