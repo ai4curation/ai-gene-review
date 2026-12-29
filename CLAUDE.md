@@ -901,7 +901,8 @@ points to the wrong paper).
 **Every `supporting_text` is copied word for word from a cached source that can be fetched
 again. If it is not, it is not evidence.** Never paraphrase, shorten or tidy a quote to make it
 fit a claim. If no cached source says it, leave `supporting_text` out, and put your own words in
-`reason`, `statement` or the notes. Cite a cached UniProt record as
+`reason`, `statement` or the notes. The header of a
+deep-research report (`model:`, `provider:`, ...) is not part of the report and cannot be quoted. Cite a cached UniProt record as
 `file:<ORG>/<GENE>/<GENE>-uniprot.txt`, not as `UniProtKB:<ACC>`, so that the quote is checked.
 
 The reference validator already catches the *mechanical* citation failures automatically: it

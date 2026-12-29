@@ -85,6 +85,7 @@ DEFAULT_GLOBS = (
     "projects/**/*.yaml",
     "genes/*/*/*-predictions-review.yaml",
     "genes/*/*/*-regulatory-evidence.yaml",
+    "genes/*/*/*-reference-findings.yaml",
     "issues/*/*/issue.yaml",
     "src/ai_gene_review/data/imodulon_assays/*.yaml",
 )
