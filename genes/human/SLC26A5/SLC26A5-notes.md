@@ -39,8 +39,32 @@ in mouse models [PMID:38431907 "This is the first functional study reporting pat
 ## Open questions and upstream reports
 
 - The molecular function is missing from GOA. GO created GO:0170085 voltage-driven motor activity in September 2026 with prestin as its example, but the term is not in the
-  current GO release (2026-07-26, which stops at GO:0170075), so it is absent from OLS, from AmiGO and from this repository's ontology snapshot, and no gene product carries it.
+  current GO release (2026-07-26, which stops at GO:0170075), so it is absent from this repository's ontology snapshot and no gene product carries it.
   The core function therefore cites the released parent GO:0031992 energy transducer activity and the precise term is proposed on an annotation row.
+
+  **QuickGO lookup, 2026-12-29**, recorded because the term cannot be verified from anything in this repository and five reviews depend on it (NEW rows in human, mouse, MERUN
+  and TURTR; `proposed_replacement_terms` in rat; a term assessment in `interpro/panther/PTHR11814/PTHR11814-review.yaml`). From
+  `https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0170085/complete`:
+
+  | Field | Value |
+  |---|---|
+  | id | GO:0170085 |
+  | name | voltage-driven motor activity |
+  | aspect | molecular_function |
+  | obsolete | false |
+  | is_a parent | GO:0031992 energy transducer activity |
+  | full is_a path | GO:0003674 → GO:0060089 molecular transducer activity → GO:0031992 energy transducer activity → GO:0170085 |
+  | synonyms | electromechanical transducer activity; electromotility activity; voltage-sensitive motor activity |
+  | term added | 2026-09-04 (the same history entry adds `is a GO:0031992`) |
+
+  Its definition names the gene under review: "A motor activity that detects and converts a change in transmembrane electrical potential directly into mechanical force or a
+  conformational change, without coupling to ATP hydrolysis, ion transport, or a proton-motive force. As an example, mammalian prestin converts voltage changes into outer hair
+  cell movement which is required for sound amplification in the hearing organ."
+
+  So the id is real and the aspect is right, and **GO:0031992 is confirmed as its released is_a ancestor**, which is what the five `core_functions` slots rest on. No fallback to
+  `proposed_new_terms` plus an NTR replacement is needed. Which service answers depends on how recently it rebuilt: QuickGO's ontology service resolves the term, while OLS4
+  (`/api/ontologies/go/terms?obo_id=GO:0170085`) and the GO API (`api.geneontology.org/api/ontology/term/GO:0170085`) both returned 404 on the same day. Treat those 404s as
+  release lag in those services rather than as evidence against the term, and expect the id to validate here once the snapshot passes the September 2026 release.
 - Source defects raised from these reviews: the InterPro2GO sulfate mapping (IPR018045) as applied to mammalian prestin; GOA's oxalate row on rat prestin, whose paper measures
   oxalate transport for chicken prestin; GOA's chloride-transport row on rat prestin, whose paper presents chloride as a bound voltage sensor; and several term choices
   (cell motility and cytoskeletal motor activity for electromotility, negative rather than positive regulation of KCNQ4).

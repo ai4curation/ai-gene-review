@@ -30,8 +30,10 @@ with half the motility and a measurable threshold shift in heterozygotes. Outer 
 ## Open questions and upstream reports
 
 - The molecular function is missing from GOA. GO created GO:0170085 voltage-driven motor activity in September 2026 with prestin as its example, but the term is not in the
-  current GO release (2026-07-26, which stops at GO:0170075), so it is absent from OLS, from AmiGO and from this repository's ontology snapshot, and no gene product carries it.
+  current GO release (2026-07-26, which stops at GO:0170075), so it is absent from this repository's ontology snapshot and no gene product carries it.
   The core function therefore cites the released parent GO:0031992 energy transducer activity and the precise term is proposed on an annotation row.
+  The term was verified against QuickGO on 2026-12-29 and confirmed live, molecular_function, `is_a` GO:0031992; the full lookup (name, aspect, parents, synonyms, creation date,
+  definition, and which services still return 404) is recorded once in `genes/human/SLC26A5/SLC26A5-notes.md` under "Open questions and upstream reports".
 - Source defects raised from these reviews: the InterPro2GO sulfate mapping (IPR018045) as applied to mammalian prestin; GOA's oxalate row on rat prestin, whose paper measures
   oxalate transport for chicken prestin; GOA's chloride-transport row on rat prestin, whose paper presents chloride as a bound voltage sensor; and several term choices
   (cell motility and cytoskeletal motor activity for electromotility, negative rather than positive regulation of KCNQ4).
