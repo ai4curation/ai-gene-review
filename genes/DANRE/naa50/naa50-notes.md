@@ -15,3 +15,21 @@ Rewrote all 19 rows; the previous version pasted the same two UniProt fragments 
 - GO:0006338 chromatin remodeling (IEA, GO_REF:0000108) REMOVE retained but re-argued: the inference chains off the in vitro histone H4 activity, and acetylating H4 in vitro is not participation in chromatin remodeling.
 - GO:0031415 NatA complex kept non-core, now argued from structure [PMID:31155310 "Naa50 makes evolutionarily conserved contacts to both the Naa10 and Naa15 subunits of NatA"] and from the independence of the cohesion role [PMID:17502424 "although a small fraction of San interacts with the NatA complex, San appears to mediate cohesion independently"].
 - Description rewritten as standalone biology; core_functions restated around the NatE catalytic activity; suggested_questions and suggested_experiments populated (both were empty).
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+- **GO:0061733 protein-lysine-acetyltransferase activity (ISS and IBA): MARK upheld, reasoning corrected.** The claim that "no in vivo lysine substrate has been established for any ortholog" is not right: Drosophila San acetylates beta-tubulin K252 [PMID:21177827 "This acetylation, which is also detected in vivo, is added to soluble tubulin heterodimers but not tubulins in MTs"], though the authors go no further than "San is likely to catalyze this acetylation in vivo" and show no loss on depletion; and the IBA's second seed, AT1G72030, is a plastid GNAT with demonstrated dual specificity (PMID:32633465). Against that, the human structure accommodates no side-chain lysine [PMID:21900231 "Naa50p can accommodate only an alpha-amino substrate and not a side chain lysine substrate"]. Both rows keep MARK_AS_OVER_ANNOTATED with the tension stated.
+- The IBA node was misreported as PTN000558165, which the phylo extract gives as the **seeds' common ancestor**; the PAINT node is **PTN001133613**. Corrected, and the tree citation added (the tree supports the transfer; what is weak is the claim at the node).
+- **Cytoplasm policy clean-up** (not part of the flagged set): the two ACCEPTed GO:0005737 rows became TOO_GENERAL and cytoplasm was dropped from `core_functions.locations`, since the review asserts located_in cytosol. Clears three validator warnings.
+- Upheld: GO:0006338 chromatin remodeling REMOVE, GO:0010485 histone H4 acetyltransferase activity MARK.
+
+## PR review response (2026-12-29)
+
+- Two `supporting_text` quotes transliterated Greek letters (`beta-tubulin`, `alpha-amino`) where `publications/PMID_21177827.md` and `publications/PMID_21900231.md` have β and α. The quote checker's normalisation accepted them, but they were not verbatim; now fixed with the real characters.
+
+### Follow-up (same day): a wrong GO id caught in review
+
+- The rewritten `notch1a` reason named `GO:1905770` for "positive regulation of mesodermal cell differentiation"; that id is the plain **regulation** term, and the positive one is `GO:1905772`. Corrected there. Noted here because the same mistake is easy to make from a BFS that prints labels without ids: look the id up, never infer it from a sibling's number.
+- `publications/PMID_24556617.md` (CD133/ATase1-ATase2 lysine acetylation) was read while testing whether Naa50-family enzymes have documented in vivo lysine substrates. It is cached but not cited: the paper is about ATase1/ATase2, not a Naa50 ortholog, so it does not bear on these rows.
