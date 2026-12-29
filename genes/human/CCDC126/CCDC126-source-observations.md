@@ -13,7 +13,7 @@ U2OS — golgi apparatus
 
 ## UniProt subcellular location mapping
 
-https://current.geneontology.org/ontology/external2go/uniprot_sl2go
+https://current.geneontology.org/ontology/external2go/uniprotkb_sl2go
 
 UniProtKB-SubCell:SL-0243 Secreted > GO:extracellular region ; GO:0005576
 
