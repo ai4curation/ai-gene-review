@@ -64,3 +64,105 @@ Shashidharan's astrocyte-negative data → over-annotation (ortholog transfer).
   biosynthetic process, superoxide metabolic process, zinc homeostasis/transport); BBB terms
   (transport across/maintenance of BBB, blood vessel morphogenesis); is_active_in cytoplasm;
   glial cell projection; presynapse.
+
+## 2026-12-29 re-audit of the negative calls (REMOVE / MARK_AS_OVER_ANNOTATED)
+
+36 `MARK_AS_OVER_ANNOTATED` rows; the 35 `REMOVE`s are all bare `GO:0005515`. This is the clearest instance in
+the sweep of one error repeated at scale, and also the clearest case of **a single boilerplate reason covering
+rows that split on the term**.
+
+### Two sentences carried 23 of the 36 marks
+
+> **A** *"Reflects the physiological consequences of EAAT3-mediated amino-acid transport (and its loss in KO mice)
+> rather than a step the transporter itself carries out. Pleiotropic/indirect; over-annotation for the molecular
+> transporter."*
+> **B** *"Downstream, pleiotropic phenotype of altered neuronal glutamate/cysteine handling rather than **a
+> molecular function the transporter performs**; an IEA ortholog projection of a KO phenotype. Over-annotation for
+> a transporter."*
+
+Both judge **biological-process** rows by whether the gene performs a molecular function, which `involved_in` has
+never required, and *"over-annotation for a transporter"* would exclude transporters from the processes their
+transport serves. The donor scan settles the factual half: **33 of 36 marked rows have an experimental rodent
+donor**, almost all IMP, and the donors are overwhelmingly dedicated EAAC1 studies **with the gene in the title** —
+*"OCD candidate gene SLC1A1/EAAT3 impacts basal ganglia-mediated activity and stereotypic behavior"*,
+*"Glutamate transporter type 3 knockout leads to decreased heart rate"*, *"EAAC1 gene deletion reduces adult
+hippocampal neurogenesis"*, *"Glutamate transporter type 3 participates in maintaining morphine-induced
+conditioned place preference"*.
+
+### The comparator check refuted the glutathione call in one query
+
+`GO:0006750 glutathione biosynthetic process` was marked with a careful participation argument — the synthetic
+steps belong to GCL and GSS, and EAAT3 only imports cysteine. That reasoning predicts transporters are absent from
+the term. Experimentally evidenced annotations in human/mouse/rat (**44 hits**) include the enzymes (GCLC, GCLM,
+GSS, GGT1, HAGH, MGST2), the regulators (NFE2L2, EIF2AK3) — **and three substrate transporters: `Slc7a11` by IMP,
+`Slc1a1` and `Slc1a2` by IDA.** xCT is the canonical member and this gene's two siblings sit beside it. The donor
+names exactly those two: *"The glutamate transporters EAAT2 and EAAT3 mediate cysteine uptake in cortical neuron
+cultures"*. → `KEEP_AS_NON_CORE`.
+
+### One reason, five BBB rows, three different answers
+
+The five blood-brain-barrier rows all got *"Supported only by NAS statements in BBB review articles and ISS
+ortholog transfer... EAAT3 is not a recognized BBB-endothelial transporter"*. Two of them have a mouse IMP from
+[PMID:25350110], *"EAAC1 gene deletion increases neuronal death and blood brain barrier disruption after transient
+cerebral ischemia in female mice"*, whose full text is cached — IgG extravasation, CD31 staining, and an NAC
+rescue of both. That full text also contains the sentence that **vindicates the instinct behind the reason while
+refuting its verdict**:
+
+> *"EAAC1 is not known to be expressed in any blood vessels and EAAC1 gene deletion mice and wild-type mice had
+> similar gross cerebral vasculature."*
+
+- **`maintenance of blood-brain barrier` → `KEEP_AS_NON_CORE`.** The term records that losing the gene degrades
+  barrier maintenance; it never required the gene to sit in the endothelium. A neuron whose glutathione supply
+  fails can compromise the barrier from outside it.
+- **`blood vessel morphogenesis` → mark stands.** What was measured is adult, injury-induced *disorganization*,
+  and baseline vasculature was indistinguishable between genotypes. A developmental term for adult barrier
+  breakdown.
+- **`transport across blood-brain barrier` (×3) → mark stands.** These are **the only three of the 36 rows with no
+  experimental donor at all**; they rest on NAS from review articles, and the term asserts the protein itself
+  carries something across a barrier it is not in.
+
+The same split logic resolved zinc: two papers titled *"EAAC1 gene deletion alters zinc homeostasis"* support
+`intracellular zinc ion homeostasis` (**raised** — altered zinc handling in a knockout is what a homeostasis term
+records, via glutathione's zinc buffering), while `zinc ion transmembrane transport` **stands marked**, because
+nothing shows EAAT3 carrying zinc and zinc's documented relationship to it is inhibitory.
+
+### A sign inversion
+
+**`GO:0051402 neuron apoptotic process` → `MODIFY` → `GO:0043524`.** Every EAAC1 deletion study in the donor set
+reports *more* neuronal death without the transporter: *"Decreased cysteine uptake by EAAC1 gene deletion
+exacerbates neuronal oxidative stress and neuronal death after traumatic brain injury"*. An `involved_in` row on
+the apoptotic process says the gene helps kill neurons; the evidence says it protects them. The counterpart term
+is already on this gene and is raised to non-core here. (Same shape as PRNP `GO:0051402` earlier in this sweep.)
+
+### Two reasons contradicted by their own donors
+
+- **`glial cell projection`.** The reason: *"Contradicted by immunolocalization showing EAAC1 is neuronal and that
+  astrocytes are not labeled."* The donor is an IDA from [PMID:9542890], titled *"EAAC1 ... **is localized to
+  astrocytes** and gabaergic neurons besides pyramidal cells in the rat cerebral cortex"* — the immunolocalisation
+  reports the glial signal, it does not deny it. There is a real disagreement in this literature; recording the
+  conflict is honest, asserting one side was not.
+- **`presynapse`.** Called *"An ISS ortholog transfer"*; the donor is an IDA from [PMID:10701825], *"Differential
+  synaptic localization of the glutamate transporter EAAC1..."* — a study whose whole subject is where EAAC1 sits
+  relative to the synapse. The presynaptic pool also has a rationale the same donor set supports: EAAC1 in
+  GABAergic neurons supplies glutamate for GABA synthesis, a presynaptic job.
+
+### Marks that stand (7) and one policy fix
+
+`superoxide metabolic process` (the chemistry is right — cysteine supply feeds glutathione-dependent defence
+against peroxides, not superoxide dismutation; a response-to-oxidative-stress term is what the donor supports and
+this review carries none, which is a gap to propose rather than a MODIFY to improvise), `blood vessel
+morphogenesis`, `zinc ion transmembrane transport`, the three `transport across blood-brain barrier` rows, and
+`retina development in camera-type eye` — whose donor, *"Edaravone suppresses retinal ganglion cell death in a
+mouse model of normal tension glaucoma"*, uses the EAAC1-null mouse **as the model** while the drug is the
+subject, and **is GO's only annotation from that paper**.
+
+`GO:0005737 cytoplasm` `is_active_in` → **`TOO_GENERAL`** per `projects/CYTOPLASM.md`, with the policy's test met
+rather than assumed: the review asserts `GO:0055037 recycling endosome` with the same qualifier, and I verified in
+QuickGO — with plasma membrane, dendrite and neuronal cell body as negative controls — that recycling endosome is
+under cytoplasm while those three are not. Not `MODIFY`: the transport happens at the plasma membrane and the
+intracellular pool is a Rab11-dependent trafficking reservoir, as its own donor describes.
+
+### Outcome
+
+27 `KEEP_AS_NON_CORE`, 7 `MARK_AS_OVER_ANNOTATED`, 1 `MODIFY`, 1 `TOO_GENERAL`; 17 new references, 2 source
+defects, 223 quotes verifying, `just validate` ✓ 2 warnings (unchanged from baseline).
