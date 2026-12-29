@@ -5,6 +5,7 @@ PANTHER 19.0 tree and alignment. Counts refer to the 367 non-gap columns of the 
 Leaf count and root event, followed by organism, accession, identities, occupied columns and human columns.
 
 33 HORIZONTAL_TRANSFER
+PTN005037194 | PTHR34094:SF1 | 33 of 33 leaves
 LISMO | Q8Y9D1 | 50 | 285 | 367
 HUMAN | Q8N0U4 | 367 | 367 | 367
 MOUSE | Q7TPD2 | 265 | 362 | 367
@@ -24,6 +25,9 @@ human = next(node for node in leaves if tree.leaf(node).accession == "Q8N0U4")
 reference = alignment[human].upper()
 positions = [i for i, residue in enumerate(reference) if residue != "-"]
 print(len(leaves), tree.nodes[tree.root].event)
+sf = tree.subfamily_of[tree.root]
+count = sum(tree.subfamily_of[node] == sf for node in leaves)
+print(f"{tree.ptn_of[tree.root]} | {sf} | {count} of {len(leaves)} leaves")
 for node in leaves:
     leaf = tree.leaf(node)
     if leaf.organism in {"HUMAN", "MOUSE", "DANRE", "DROME", "LISMO"}:
