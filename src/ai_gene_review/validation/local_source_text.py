@@ -15,6 +15,10 @@ against a cached publication. A source is tried in several renderings:
   a quote of a ``CC`` paragraph may run across the file's line wraps;
 - that unwrapped text without ``{ECO:...}`` evidence tags.
 
+The front matter of a deep-research report (``model:``, ``provider:``, run times, the
+prompt's gene details) describes how the report was made and is not part of it, so no
+rendering includes it and a quote of it fails.
+
 Each rendering is also tried with brackets kept literally, because the matcher
 strips a bracket such as Rhea's ``[protein]`` as an editorial note.
 
@@ -40,6 +44,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[3]
 CHECK_TYPE = "local_source_supporting_text"
 
 _UNIPROT_LINE_CODE = re.compile(r"^[A-Z]{2}   ", re.M)
+_DEEP_RESEARCH = re.compile(r"-deep-research(?:-[^/]*)?\.md$")
+_FRONT_MATTER = re.compile(r"\A---\n.*?^---\s*$", re.S | re.M)
 _ECO_TAG = re.compile(r"\s*\{ECO:[^}]*\}")
 
 
@@ -102,7 +108,11 @@ def source_renderings(path: Path, raw: str) -> Tuple[str, ...]:
     -!- FUNCTION: Binds DNA. Acts
     >>> source_renderings(Path("notes.md"), "text")
     ('text',)
+    >>> source_renderings(Path("X-deep-research-falcon.md"), "---\\nmodel: m\\n---\\nBinds DNA.")
+    ('\\nBinds DNA.',)
     """
+    if _DEEP_RESEARCH.search(path.name):
+        raw = _FRONT_MATTER.sub("", raw, count=1)
     renderings = [raw]
     if path.name.endswith("-uniprot.txt") or raw.startswith("ID   "):
         unwrapped = _UNIPROT_LINE_CODE.sub("", raw)
