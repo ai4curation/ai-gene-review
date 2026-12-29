@@ -7,3 +7,5 @@ Madern et al. compared the C. parvum proteins as MBP fusions expressed in E. col
 The QuickGO EC and graft annotations are provenance. EC2GO maps EC 1.1.1.27 to the lactate activity. The June and August 2026 TreeGrafter tables place PTN002454946 in SF16 and give no GO terms on that line. The PANTHER tree places this node under Archaea. The individual enzyme assays resolve the mixed substrate specificity of SF16. The mapping records accompanying this review identify both the ENA sequence and the specific export.
 
 The published cytosol assignment for the MDH was a prediction. The LDH microscopy concerns the other paralog. [PMID:14694073 “All apicomplexan MalDHs appeared to be cytosolic and no organellar homologs were identified from the completely sequenced P. falciparum genome and other ongoing apicomplexan genome-sequencing projects.”]
+
+The cofactor assignment comes from the MBP-CpMalDH1 assay itself. [PMID:14694073 “The Michaelis constants (Kₘ) for MBP-CpMalDH1 were 510 μM for oxaloacetate and 20 μM for NADH, and those values for MBP-CpLDH1 were similarly at 500 μM for NADH and pyruvate for 20 μM.”]
