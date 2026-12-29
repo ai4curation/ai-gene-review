@@ -2,8 +2,10 @@
 """Non-circular sequence, hydropathy, domain-loss, and MSA conservation analysis of PANTHER:PTHR47733.
 
 Reads ONLY the PANTHER 19.0 release tree, alignment, and full-length leaf sequences from
-``.cache/panther_release/PANTHER19.0.sqlite`` (zero reads of GOA, PAINT, or UniProt
-functional/comment/feature lines).
+``.cache/panther_release/PANTHER19.0.sqlite``, plus the raw ``SQ`` sequence block of
+committed ``genes/rat/Atxn7l3b/Atxn7l3b-uniprot.txt`` to verify 97/97 amino-acid identity
+between PANTHER 19.0 rat leaf ``D3ZFQ1`` and active GRCr8 UniProtKB record ``A0ABK0L834``
+(zero reads of GOA, PAINT, Ensembl, or UniProt functional/comment/feature lines).
 
 Quantifies across all 11 Eutheria PTHR47733 reference-tree leaves (and compares against
 parental human ATXN7L3 UniProtKB:Q14CW9 and mouse Atxn7l3 UniProtKB:A2AWT3 in PTHR46367
@@ -159,6 +161,25 @@ def main() -> None:
     # Verify colinear homology between Q96GX2[1..49] and parental Q14CW9[3..51]
     nterm_id_vs_atxn7l3 = pct_identity(anchor_seq[:49], q14cw9_seq[2:51])
 
+    # Verify 100% sequence identity between PANTHER 19.0 RAT AN11 (D3ZFQ1) and committed
+    # active GRCr8 UniProtKB record A0ABK0L834 (reading ONLY the raw SQ sequence block)
+    rat_uniprot_path = repo_root / "genes" / "rat" / "Atxn7l3b" / "Atxn7l3b-uniprot.txt"
+    in_sq = False
+    rat_sq_parts: list[str] = []
+    for raw_line in rat_uniprot_path.read_text(encoding="utf-8").splitlines():
+        if raw_line.startswith("SQ   "):
+            in_sq = True
+            continue
+        if in_sq:
+            if raw_line.startswith("//"):
+                break
+            rat_sq_parts.append(re.sub(r"\s+", "", raw_line))
+    rat_a0abk0l834_seq = "".join(rat_sq_parts)
+    rat_d3zfq1_seq = seqs[tree.nodes["AN11"].long_id]
+    assert len(rat_a0abk0l834_seq) == 97 and rat_a0abk0l834_seq == rat_d3zfq1_seq, (
+        "Committed A0ABK0L834 SQ does not match PANTHER 19.0 RAT AN11 D3ZFQ1"
+    )
+
     site_cols: dict[str, int] = {}
     for label, pos, expected_aas in SITES:
         assert anchor_seq[pos - 1] in expected_aas, (
@@ -249,6 +270,7 @@ def main() -> None:
         writer.writerows(rows)
 
     print(f"Q96GX2[1..49] vs parental Q14CW9[3..51] identity: {nterm_id_vs_atxn7l3}%")
+    print("Verified RAT AN11 D3ZFQ1 == A0ABK0L834 SQ (97/97 aa, 100.0%)")
     for r in rows:
         print(
             f"{r['an_id']:4s} {r['ptn_id']} {r['organism']:5s} {r['uniprot']:10s} "
