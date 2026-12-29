@@ -1250,7 +1250,7 @@ def test_validate_supporting_text_flags_fabricated_quote():
 # reference title validation
 # --------------------------------------------------------------------------- #
 
-from ai_gene_review.validation.module_validator import (  # noqa: E402
+from ai_gene_review.validation.reference_titles import (  # noqa: E402
     iter_reference_titles,
     validate_reference_titles,
 )
@@ -1288,7 +1288,7 @@ def test_validate_reference_titles_fetch_exception_is_an_error(monkeypatch):
             raise RuntimeError("transient fetch failure")
 
     monkeypatch.setattr(
-        "ai_gene_review.validation.module_validator.build_supporting_text_validator",
+        "ai_gene_review.validation.reference_titles.build_supporting_text_validator",
         lambda publications_dir: (RaisingValidator(), None),
     )
     errors = validate_reference_titles(

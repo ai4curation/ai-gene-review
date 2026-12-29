@@ -10,6 +10,9 @@ one of them stayed invisible to the others (issue #6021):
   ``file:`` and ``Reactome:`` quotes;
 - GO-CAM reviews were schema-validated and nothing else.
 
+It also checks that each recorded reference title is the cited paper's own title
+(``reference_titles``).
+
 This module locates quotes structurally, so one walker serves every document
 kind, and sorts each quote into one of these outcomes:
 
@@ -64,6 +67,7 @@ from ai_gene_review.validation.uniprot_quote_source import (
     cross_reference_check,
     is_uniprot_source,
 )
+from ai_gene_review.validation.reference_titles import validate_reference_titles
 from ai_gene_review.validation.supporting_text import (
     LITERATURE_PREFIXES,
     build_supporting_text_validator,
@@ -300,17 +304,28 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     return sorted(files)
 
 
-def _check_file(path: Path) -> Union[List[QuoteResult], str]:
-    """Check one file's quotes, or return the YAML error text if it cannot be parsed."""
+@dataclass(frozen=True)
+class FileResult:
+    """The quotes of one file, and the problems with its reference titles."""
+
+    quotes: List[QuoteResult]
+    title_errors: List[str]
+
+
+def _check_file(path: Path) -> Union[FileResult, str]:
+    """Check one file, or return the YAML error text if it cannot be parsed."""
     try:
         data = safe_load(path.read_text())
     except yaml.YAMLError as exc:  # reported by main, which keeps checking the rest
         return str(exc)
-    return check_document(data)
+    return FileResult(check_document(data), validate_reference_titles(data))
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    """Check quotes in the given YAML files (default scope if none); exit 1 on failure."""
+    """Check quotes and reference titles in the given YAML files; exit 1 on failure.
+
+    Without files, checks the default scope.
+    """
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("files", nargs="*", type=Path)
     parser.add_argument(
@@ -322,7 +337,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     files = args.files or default_files()
 
     totals: Counter = Counter()
-    blocking = 0
+    blocking = titles = 0
     unparseable: List[Path] = []
     for path, checked in zip(files, ordered_map(_check_file, files, build_supporting_text_validator)):
         if isinstance(checked, str):
@@ -330,7 +345,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             unparseable.append(path)
             continue
         shown = Path(repo_path(path) or path)
-        for result in checked:
+        for error in checked.title_errors:
+            titles += 1
+            print(f"❌ ERROR {shown}: {error}")
+        for result in checked.quotes:
             totals[result.outcome.value] += 1
             if result.outcome is Outcome.VERIFIED:
                 continue
@@ -345,10 +363,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         f"{totals['unresolved']} with a missing source and "
         f"{totals['no_source']} citing something that cannot be read and "
         f"{totals['dr_go_only']} citing only UniProt DR GO lines; "
+        f"{titles} reference title{'' if titles == 1 else 's'} not matching the cited paper; "
         f"{len(unparseable)} unparseable file{'' if len(unparseable) == 1 else 's'}; "
         f"{totals['unchecked']} unchecked (web page or no reference id); {len(files)} files"
     )
-    return 1 if blocking or unparseable else 0
+    return 1 if blocking or titles or unparseable else 0
 
 
 if __name__ == "__main__":
