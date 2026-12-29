@@ -135,10 +135,24 @@ scores cytoplasm; see the cytoplasm note below.
   of the mismatch-repair system, especially the Msh2p-Msh6p complex"] with Msh2
   enrichment on the tract requiring MSH6 [PMID:27045900, "this enrichment being dependent
   on MSH3 and MSH6"]. The outcome in that paper is *more* repeat instability, i.e. the
-  opposite of the quality-control framing in the `GO:0043111` definition ("Replication
-  fork arrest is one of the 'quality control' processes ensuring that DNA-dependent DNA
-  replication occurs correctly", QuickGO). Treated as an over-annotation: the
-  observation is sound, the GO claim overstates it.
+  opposite of the quality-control framing in the `GO:0043111` definition, retrieved from
+  OLS on 2026-12-29: "Any process that stops, prevents, or reduces the frequency, rate or
+  extent of DNA replication by impeding the progress of the DNA replication fork.
+  Replication fork arrest is one of the 'quality control' processes ensuring that
+  DNA-dependent DNA replication occurs correctly. DNA replication fork arrest during
+  DNA-dependent DNA replication is not known to occur outside of cases where a replication
+  error needs to be prevented or corrected." The term also comments "See also the
+  biological process term 'site-specific replication termination ; GO:0071170' and its
+  children". Treated as an over-annotation: the observation is sound, the GO claim
+  overstates it.
+- **Why that differs from MTERF1.** `genes/human/MTERF1` proposes `GO:0043111` as a core
+  `NEW` row, so the two readings have to be reconciled. MTERF1 blocks TWINKLE at one
+  defined mtDNA site and in one direction only — the programmed, site-specific barrier the
+  definition's cross-reference to site-specific replication termination points at, and the
+  function the protein exists to perform. MutS alpha has no site and no programme: it
+  pauses forks wherever a non-B-form structure traps the mispair-recognition machinery,
+  and the pausing costs fidelity rather than protecting it. Same term, opposite kind of
+  claim.
 
 ## Reference checks worth recording
 
@@ -176,7 +190,10 @@ scores cytoplasm; see the cytoplasm note below.
 | `GO:0036297` interstrand cross-link repair | KEEP_AS_NON_CORE |
 | `GO:0005737` cytoplasm | KEEP_AS_NON_CORE — eukaryote, never core (projects/CYTOPLASM.md); the screen does not resolve it |
 | `GO:0043111` replication fork arrest | MARK_AS_OVER_ANNOTATED |
-| `GO:0005515` protein binding (7 rows) | REMOVE — uninformative, interactions themselves not disputed |
+| `GO:0005515` protein binding (8 rows) | REMOVE — uninformative, interactions themselves not disputed |
+
+Totals over the 38 GOA rows: 24 ACCEPT, 4 KEEP_AS_NON_CORE, 1 TOO_GENERAL,
+1 MARK_AS_OVER_ANNOTATED, 8 REMOVE.
 
 ## Phylogeny (`MSH6-phylo.yaml`, PANTHER 19.0)
 
@@ -192,7 +209,12 @@ citation is owed.
   duplication) and `GO:0003690` at the family root PTN002260779 (752 leaves, bacterial
   MutS included). Both claims hold family-wide; nucleus is the one to watch, since yeast
   *MSH1* in the same family is mitochondrial, but that is an MSH1 question, not an MSH6
-  one.
+  one. `GO:0003690` carries one fact that points the other way and is worth stating: all
+  10 seeds sit in one of the node's two branches, their MRCA (PTN000145481) three steps
+  below the PAINT node, which is the usual `TOO_DEEP` signal. It does not change the call
+  here — that clade already covers 615 of the root's 752 leaves, and MSH6 is inside it with
+  9 of the 10 seeds on its own branch, so the inference reaching MSH6 does not depend on
+  the IBD having been placed at the root rather than at PTN000145481.
 - No PAINT losses lie on the path to MSH6 for any of the five rows.
 
 ## Open questions carried into the review
