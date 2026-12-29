@@ -83,3 +83,35 @@ enzymes, the open question recorded in
 result reported there was for the lipid A modification enzymes (ArnT, EptB, EptC), which are
 chromosomal LPS-modifying enzymes rather than acquired determinants, so the two findings do not
 conflict.
+
+## GO:0019748 recast as a lateral MODIFY, and the real receipt (2026-12-29)
+
+The row was a `REMOVE` paired with a separate `NEW GO:0046677`, justified on the grounds that "the two
+terms are in no ancestor relationship and the change is a correction, not a refinement". That reasoning
+is backwards. CLAUDE.md names exactly this case as a legitimate MODIFY: "Lateral or sign corrections ...
+are a separate, long-standing use of `MODIFY` whose replacement is not a descendant." It also made this
+slice answer one question two ways, since `aadK` and the four `mcr` reviews all record their
+non-descendant corrections as lateral MODIFYs. Now one lateral MODIFY carrying the comparator check.
+
+**The `source_defects` receipt was wrong in kind.** It quoted a `DR CARD` line from the UniProt record,
+which says nothing whatever about the InterPro2GO mapping the defect is about. It now quotes
+`rules/arba/_interpro2go.txt` directly.
+
+Reading that file turned up something the earlier explanation got wrong. IPR006748 carries **three**
+mappings, not two:
+
+```
+InterPro:IPR006748 Aminoglycoside/hydroxyurea antibiotic resistance kinase > GO:phosphotransferase activity, alcohol group as acceptor ; GO:0016773
+InterPro:IPR006748 Aminoglycoside/hydroxyurea antibiotic resistance kinase > GO:protein phosphorylation ; GO:0006468
+InterPro:IPR006748 Aminoglycoside/hydroxyurea antibiotic resistance kinase > GO:secondary metabolic process ; GO:0019748
+```
+
+The explanation had said the molecular-function half "is sound and is only too general", having seen
+only `GO:0016773`. **`GO:0006468` protein phosphorylation** is the third, and for enzymes whose
+characterised substrate is a small-molecule drug it is questionable. It does **not** appear on this
+entry's GOA (which carries only `GO:0016773` and `GO:0019748`), so it is raised as an observation for
+the same curator rather than as a second defect claim.
+
+`requested_change` also moved from `DELETE_VALUE` to `CHECK`. The explanation already argued that a
+curator should confirm the family's membership split before the mapping is changed, which is a CHECK;
+and deleting the value outright would strip the term from the producer members for which it is correct.

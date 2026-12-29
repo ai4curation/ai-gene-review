@@ -25,3 +25,40 @@ inference. Two contributions are worth keeping:
   proposed `streptomycin 6-adenylyltransferase activity` term is meant to make expressible — GO already
   has `GO:0009012` for the 3″ reaction and `GO:0050300` for phosphorylation at the same O-6, so 6-O
   adenylylation is the obvious gap in an otherwise position-resolved set.
+
+## Two template rows removed, and why GO:0046677 was the wrong ask (2026-12-29)
+
+Two leftover rows from the ARO-to-GO template draft survived the rewrite, both `RCA` with one-line
+reasons. Both are now deleted.
+
+- **`NEW GO:0034068`** was simply redundant: the four `MODIFY` rows on `GO:0070566` already propose
+  `GO:0034068` as their replacement term, so the review was asking for the same term twice.
+- **`NEW GO:0046677`** was worse than redundant. Checked against QuickGO on 2026-12-29,
+  **`GO:0046677` is an ancestor of `GO:0071239` cellular response to streptomycin** (ancestor list:
+  GO:0008150, GO:0046677, GO:0042221, GO:1901701, GO:1901700, GO:0046679, GO:1903416, GO:0009987,
+  GO:0051716, GO:0071236, GO:0050896, GO:0070887). AadK already carries `GO:0071239` **by IDA twice
+  and IMP**. Proposing the ancestor of an experimentally supported descendant is exactly what
+  CLAUDE.md forbids: "Reject a term that is an ancestor or descendant of another you are proposing,
+  or of one the gene already carries. That is redundancy, not added coverage."
+
+`core_functions.directly_involved_in` named `GO:0046677` for the same reason and is repointed to
+`GO:0071239`, the term the gene actually carries. That also cleared a real validator warning
+(`Process term GO:0046677 is not reflected in existing_annotations`) which only appeared once the
+row was gone — the warning was latent while the redundant row propped it up.
+
+### A query artifact this exposed, affecting three other reviews
+
+The `hph`, `strB` and `apmA` reviews each cited **"AadK P17585 (IDA and IMP)"** in their `GO:0046677`
+comparator lists. That is wrong. Queried per accession, P17585 carries **no direct `GO:0046677` row at
+all** — it carries `GO:0071239` by IDA and IMP, and nothing else in the biological-process aspect. The
+claim came from a term-id query that returns *descendant* annotations as hits, so AadK appeared under
+`GO:0046677` because of `GO:0071239`. A false positive produced by the query shape, not by the data.
+
+All three reviews now state the descendant and its codes instead. The other seven comparators in those
+lists were re-checked one accession at a time and **all carry `GO:0046677` directly** (P00551 IEA,
+P00552 IEA, P0A0D2 IEA+IMP, P05058 IEA, A8Z522 IEA, P05789 IEA, Q06DK7 IEA), so the comparator
+conclusion stands; only the AadK item was overstated.
+
+Worth recording as a method note: the campaign has now hit the inverse error twice. A malformed query
+returning a clean *negative* is the documented trap in CLAUDE.md; this is a descendant-inclusive query
+returning a false *positive*, which is harder to notice because a positive is what you were hoping for.
