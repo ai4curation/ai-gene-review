@@ -77,6 +77,64 @@
             font: inherit;
         }
 
+        .go-browser {
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 12px 18px;
+            margin: 18px 0;
+        }
+
+        .go-browser > summary {
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .go-trees {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            /* Keep the filtered table in view below the tree. */
+            max-height: 45vh;
+            overflow-y: auto;
+        }
+
+        .go-trees ul {
+            list-style: none;
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .go-trees > ul {
+            padding-left: 0;
+        }
+
+        .go-category {
+            background: none;
+            border: 0;
+            border-radius: 4px;
+            color: var(--blue);
+            cursor: pointer;
+            font: inherit;
+            font-size: 0.88rem;
+            padding: 1px 5px;
+            text-align: left;
+        }
+
+        .go-category:hover,
+        .go-category[aria-pressed="true"] {
+            background: var(--accent-soft);
+        }
+
+        .go-category.is-empty {
+            color: var(--muted);
+        }
+
+        .go-category .n {
+            color: var(--muted);
+            font-variant-numeric: tabular-nums;
+        }
+
         .count {
             align-self: center;
             color: var(--muted);
@@ -269,7 +327,8 @@
                 padding: 14px;
             }
 
-            .toolbar {
+            .toolbar,
+            .go-trees {
                 grid-template-columns: 1fr;
             }
         }
@@ -286,6 +345,35 @@
             (Boolean networks you can run in the browser, and associated kinetic models), or use the
             model filter below.</p>
     </header>
+
+    {%- if projection_failure %}
+    <p class="muted" data-projection-failure>Grouping by GO category is unavailable in this build: {{ projection_failure }}</p>
+    {%- endif %}
+    {%- if projection %}
+    {%- macro category_tree(node) %}
+    <li>
+        <button type="button" class="go-category{% if not node.count %} is-empty{% endif %}" data-go-category="{{ node.id }}" aria-pressed="false" title="{{ node.id }}">{{ node.label }} <span class="n">{{ node.count }}</span></button>
+        {%- if node.children %}
+        <ul>
+            {%- for child in node.children %}{{ category_tree(child) }}{% endfor %}
+        </ul>
+        {%- endif %}
+    </li>
+    {%- endmacro %}
+    <details class="go-browser" data-go-browser open>
+        <summary>Browse by GO category</summary>
+        <p class="muted">Derived from the GO terms on each module's top node, using the generic GO slim plus
+            some broader terms. Select a category to filter the table; select it again to clear. A module
+            can be in several categories, so counts overlap. Modules with no process term are grouped by
+            cellular component instead. A zero marks a process category with no module yet.</p>
+        <div class="go-trees">
+            {%- for tree in projection.trees %}
+            <ul>{{ category_tree(tree) }}</ul>
+            {%- endfor %}
+        </div>
+        <p><button type="button" class="go-category" data-go-category="none" aria-pressed="false">No process or component term <span class="n">{{ projection.unplaced }}</span></button></p>
+    </details>
+    {%- endif %}
 
     <section class="toolbar">
         <input class="search" type="search" placeholder="Filter modules" data-module-search>
@@ -309,6 +397,9 @@
                     <th data-sort="text">Status <span class="arrow"></span></th>
                     <th data-sort="text">Taxon <span class="arrow"></span></th>
                     <th class="num" data-sort="num">PTNs <span class="arrow"></span></th>
+                    {%- if projection %}
+                    <th data-sort="text">GO&nbsp;category <span class="arrow"></span></th>
+                    {%- endif %}
                     <th data-sort="text">Concepts <span class="arrow"></span></th>
                     <th class="num" data-sort="num">Nodes <span class="arrow"></span></th>
                     <th class="num" data-sort="num">Annotons <span class="arrow"></span></th>
@@ -326,7 +417,8 @@
             </thead>
             <tbody>
                 {%- for module in modules %}
-                <tr data-module-row>
+                {%- set placement = projection.placements.get(module.source_path) if projection else none %}
+                <tr data-module-row{% if placement %} data-go-categories="{{ placement.categories | sort | join(' ') or 'none' }}"{% endif %}>
                     <td class="module-cell" data-sort-value="{{ module.title }}">
                         <a class="module-name" href="{{ module.href }}">{{ module.title }}</a>
                         {%- if module.id %}<span class="module-id">{{ module.id }}</span>{% endif %}
@@ -357,6 +449,17 @@
                         {%- endif %}
                     </td>
                     <td class="num" data-sort-value="{{ module.ptn_ids | length }}">{{ module.ptn_ids | length }}</td>
+                    {%- if projection %}
+                    {%- set shown = placement.most_specific if placement else [] %}
+                    <td data-sort-value="{% for c in shown %}{{ projection.labels[c] }} {% endfor %}">
+                        <div class="concepts">
+                            {%- for c in shown %}
+                            <span class="pill" title="{{ c }}">{{ projection.labels[c] }}</span>
+                            {%- endfor %}
+                            {%- if placement and placement.basis and not shown %}<span class="muted" title="{{ placement.basis }}">other {{ projection.labels[placement.basis] | replace('_', ' ') }}</span>{% endif %}
+                        </div>
+                    </td>
+                    {%- endif %}
                     <td data-sort-value="{{ module.concepts | length }}">
                         {%- if module.concepts %}
                         <div class="concepts">
@@ -411,6 +514,8 @@
     const rows = tbody ? Array.from(tbody.querySelectorAll("[data-module-row]")) : [];
 
     const modelFilter = document.querySelector("[data-model-filter]");
+    const categoryButtons = Array.from(document.querySelectorAll("[data-go-category]"));
+    let category = "";
     const applyFilters = () => {
         const query = input ? input.value.trim().toLowerCase() : "";
         const modelType = modelFilter ? modelFilter.value : "";
@@ -420,7 +525,9 @@
             const types = (cell ? cell.dataset.modelTypes : "").split(" ").filter(Boolean);
             const modelMatch = !modelType
                 || (modelType === "*" ? types.length > 0 : types.includes(modelType));
-            const matches = modelMatch && (!query || row.textContent.toLowerCase().includes(query));
+            const categoryMatch = !category
+                || (row.dataset.goCategories || "").split(" ").includes(category);
+            const matches = modelMatch && categoryMatch && (!query || row.textContent.toLowerCase().includes(query));
             row.classList.toggle("is-hidden", !matches);
             if (matches) {
                 visible += 1;
@@ -433,6 +540,16 @@
     if (input) {
         input.addEventListener("input", applyFilters);
     }
+    categoryButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+            category = category === button.dataset.goCategory ? "" : button.dataset.goCategory;
+            // A category with two parents appears twice; mark every copy.
+            categoryButtons.forEach((other) => {
+                other.setAttribute("aria-pressed", String(other.dataset.goCategory === category));
+            });
+            applyFilters();
+        });
+    });
     if (modelFilter) {
         modelFilter.addEventListener("change", applyFilters);
     }

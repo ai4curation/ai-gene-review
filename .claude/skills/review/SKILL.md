@@ -65,7 +65,8 @@ Two standing rules from the annotation-reviewer skill that apply to every review
   review YAML's `existing_annotations` (seeded deterministically from the tsv) and
   judges each row on "does this gene product execute a function in this process". The
   tsv never needs to be opened; if it is, ignore the gene-product-to-term relationship
-  type (QUALIFIER column). The only annotation flags that matter are NOT
+  type (QUALIFIER column), including every `acts_upstream_of*` value: judge the GO term
+  in its own right. The only annotation flags that matter are NOT
   (`negated: true`) and `qualifier: contributes_to`, which must be respected.
   Ortholog source reviews (e.g. `genes/human/<GENE>/`) are in scope when the defect
   is on the donor side.

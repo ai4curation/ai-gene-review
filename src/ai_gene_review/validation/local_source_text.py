@@ -179,27 +179,20 @@ def iter_local_quote_items(data: Any) -> Iterator[Tuple[str, str, Dict[str, Any]
 
     ``item`` is the mapping holding the ``supporting_text``, so callers can read
     sibling slots such as ``record_section``; ``path`` locates the item itself.
-    Covers every ``supported_by`` list in the document and the quotes on
-    ``references[].findings[]``, which inherit the parent reference's id.
+    Covers every item with its own ``reference_id``, wherever it sits (``supported_by``,
+    ``knowledge_gaps[].provenance``, ...), and the quotes on ``references[].findings[]``,
+    which inherit the parent reference's id.
 
     >>> doc = {"references": [{"id": "file:x/y.txt", "findings": [{"supporting_text": "q"}]}],
-    ...        "core_functions": [{"supported_by": [{"reference_id": "PMID:1", "supporting_text": "p"}]}]}
+    ...        "core_functions": [{"supported_by": [{"reference_id": "PMID:1", "supporting_text": "p"}]}],
+    ...        "knowledge_gaps": [{"provenance": [{"reference_id": "file:n.md", "supporting_text": "r"}]}]}
     >>> [(p, r) for p, r, _ in iter_local_quote_items(doc)]
-    [('references[0].findings[0]', 'file:x/y.txt')]
+    [('knowledge_gaps[0].provenance[0]', 'file:n.md'), ('references[0].findings[0]', 'file:x/y.txt')]
     """
 
     def walk(node: Any, path: str) -> Iterator[Tuple[str, str, Dict[str, Any]]]:
         if isinstance(node, dict):
-            supported_by = node.get("supported_by")
-            if isinstance(supported_by, list):
-                for i, item in enumerate(supported_by):
-                    if not isinstance(item, dict):
-                        continue
-                    yield from _emit(
-                        item.get("reference_id"),
-                        item,
-                        f"{path}.supported_by[{i}]" if path else f"supported_by[{i}]",
-                    )
+            yield from _emit(node.get("reference_id"), node, path)
             for key, value in node.items():
                 yield from walk(value, f"{path}.{key}" if path else str(key))
         elif isinstance(node, list):
@@ -212,13 +205,13 @@ def iter_local_quote_items(data: Any) -> Iterator[Tuple[str, str, Dict[str, Any]
         if not isinstance(reference, dict):
             continue
         for j, finding in enumerate(reference.get("findings") or []):
-            if isinstance(finding, dict):
+            if isinstance(finding, dict) and "reference_id" not in finding:
                 yield from _emit(
                     reference.get("id"), finding, f"references[{i}].findings[{j}]"
                 )
 
 
-def _emit(reference_id: Any, item: Dict[str, Any], path: str):
+def _emit(reference_id: Any, item: Dict[str, Any], path: str) -> Iterator[Tuple[str, str, Dict[str, Any]]]:
     if not isinstance(reference_id, str) or local_prefix(reference_id) is None:
         return
     quote = item.get("supporting_text")
