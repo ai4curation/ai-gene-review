@@ -14,3 +14,7 @@ P26795 belongs to PTHR21141:SF5. In the PANTHER 20 tree, this subfamily includes
 
 Literature searches used X65065, P26795, TcP2b, TcP2α and T. cruzi P2 stalk or elongation factor 2.
 Falcon and Perplexity were unavailable. I checked the cDNA, primary literature, family tree and annotation records directly.
+
+## Elongation factor 2 binding
+
+The pairwise SPR result supports an IPI annotation for P2B. PMID:21360618 reports, “Finally, the TcEF-2 gene was identified, cloned, expressed and refolded. Using SPR analysis we showed that TcEF-2 bound with similar affinity to the four P1/P2 ribosomal P proteins of T. cruzi but with reduced affinity to TcP0.” Q4D3T1 represents the TcEF-2 partner. The two CL Brener UniProt records, Q4D3T1 and Q4D5X0, both name elongation factor 2. The binding result does not identify a particular EF-2 allele.
