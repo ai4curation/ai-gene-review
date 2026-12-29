@@ -8,7 +8,7 @@ description: >-
   to others that change with it. Project-local; not yet part of gene_review.yaml.
   See projects/ASSAY_EVIDENCE.md.
 license: CC0
-version: 0.3.0
+version: 0.5.0
 prefixes:
   linkml: https://w3id.org/linkml/
   assay_evidence: https://w3id.org/ai4curation/ai-gene-review/assay_evidence/
@@ -38,6 +38,16 @@ classes:
       One experimental design from one reference, recorded once and judged against
       the claims it is cited for. A paper with several independent designs gets
       several records.
+    rules:
+      - description: An AS_STATED record must say which unseen arms it considered.
+        preconditions:
+          slot_conditions:
+            perturbation_coverage:
+              equals_string: AS_STATED
+        postconditions:
+          slot_conditions:
+            unseen_arms_considered:
+              required: true
     attributes:
       id:
         identifier: true
@@ -92,11 +102,14 @@ classes:
         range: UnseenArm
         multivalued: true
         inlined_as_list: true
+        minimum_cardinality: 1
         description: >-
           For a record whose perturbations are AS_STATED, the kinds of arm the
           unread part of the source could hold, and whether each could change an
           attribution or claim verdict. This makes the abstract-only reasoning
-          machine-readable instead of leaving it in prose.
+          machine-readable instead of leaving it in prose. Required, with at least
+          one entry, when perturbation_coverage is AS_STATED, so the rule on
+          NOT_SUPPORTED cannot be met by leaving the list out or empty.
       readouts:
         range: Readout
         multivalued: true
@@ -135,6 +148,11 @@ classes:
         description: >-
           True if such an arm, were it present, could separate the co-varying gene
           products or otherwise change a verdict on this record.
+      affects_claims:
+        multivalued: true
+        description: >-
+          Ids of the claims on this record that such an arm could change. Empty
+          means every claim on the record.
       reason:
         required: true
 
@@ -230,6 +248,10 @@ classes:
   ClaimVerdict:
     description: A claim the design is or might be cited for, with whether the design can show it.
     attributes:
+      id:
+        description: >-
+          Optional local id of the claim, unique within its record, used by
+          UnseenArm.affects_claims. Needed only on a claim an unseen arm names.
       claim:
         required: true
       verdict:
@@ -357,7 +379,8 @@ enums:
         description: >-
           The design cannot show the claim, whether or not the claim is true. On a
           record whose perturbation_coverage is AS_STATED, use this only when no
-          entry in unseen_arms_considered has could_change_verdict true; otherwise
-          the claim is NOT_ASSESSABLE.
+          entry in unseen_arms_considered with could_change_verdict true applies to
+          the claim (lists its id in affects_claims, or has affects_claims empty);
+          otherwise the claim is NOT_ASSESSABLE.
       NOT_ASSESSABLE:
         description: Depends on a part of the design the recorder could not see.

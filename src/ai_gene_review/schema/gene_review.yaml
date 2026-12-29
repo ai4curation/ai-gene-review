@@ -1159,13 +1159,12 @@ classes:
     slot_usage:
       full_text_request:
         description: >-
-          Asks for this quote to be checked against the full text. The quote is
-          still checked against the cache: if it is not found and the cached
-          record holds no full text, validation warns instead of failing. If the
+          Asks someone with the full text to check a claim. The quote is still
+          checked against the cache, and one that is not found is an error; leave
+          supporting_text out and use claims_to_check instead. If the
           quote exactly matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT
           only) validates against cached full text, the request is resolved and
-          validation says it can be removed. If the cached record
-          holds full text and the quote is not in it, that is an error. A quote
+          validation says it can be removed. A quote
           read from a PDF that cannot be cached belongs in supporting_text_fulltext.
 
   FullTextRequest:
@@ -1213,12 +1212,10 @@ classes:
     description: >-
       A lightweight citable source for module-level assertions. The source may
       be a PMID, DOI, database record, local file, pathway record, issue, or any
-      other citable artifact. When a literature source_id (PMID/DOI) is paired
-      with a supporting_text, that quote is validated verbatim (normalized
-      substring) against the cached publication by the project's module
-      supporting-text check (ai_gene_review.validation.module_validator), using
-      the same matcher as gene reviews; non-literature source_ids (GO, file:,
-      Reactome, PANTHER, ...) carry no supporting_text quote and are not fetched.
+      other citable artifact. A supporting_text is checked word for word against the
+      cached source its source_id names (ai_gene_review.validation.quote_check),
+      using the same matcher as gene reviews. A source with no cached text (GO,
+      PANTHER, ...) can be cited but not quoted.
     attributes:
       source_id:
         range: string
@@ -2108,10 +2105,10 @@ classes:
         description: >-
           Reference to the gene review compared against, e.g.
           file:human/TP53/TP53-ai-review.yaml.
-      supporting_text:
-        range: string
-        description: Verbatim supporting text from a cited reference, where applicable.
       evidence:
+        description: >-
+          Sources for the verdict. Quotes go here, each beside the source_id it was
+          copied from.
         range: EvidenceItem
         multivalued: true
         inlined_as_list: true
@@ -4385,6 +4382,21 @@ enums:
           annotated from a protein expressed in heterologous cells, which can
           support X but cannot reach Y. The correction is usually the plain
           activity term.
+      BACKGROUND_CLAIM_CURATED:
+        description: >-
+          The annotation rests on a statement the cited paper makes about earlier
+          work (typically in its abstract or introduction, with a citation), not
+          on any result the paper itself reports. The paper can be sound; it
+          contains no experiment on this gene for this term. Pair with
+          defect_type WRONG_REFERENCE; corrected_value is the primary paper the
+          statement cites, when it can be identified.
+      OVERINTERPRETED_RESULT:
+        description: >-
+          The paper does report an experiment on this gene, but the annotation
+          claims more than the result shows, e.g. a NOT drawn from a weak
+          single-knockdown phenotype that a redundant paralog or homeolog masks,
+          or a process term drawn from a marker change alone. Distinct from
+          SPECULATION_AS_ASSERTION, where the source itself hedges.
       OTHER: {}
       UNKNOWN: {}
 
@@ -4750,6 +4762,14 @@ enums:
       "ECO:0007744":
         description: combinatorial computational and experimental evidence used in manual assertion
         meaning: ECO:0007744
+
+      "ECO:0000312":
+        description: >-
+          imported information used in manual assertion. Like ECO:0007744, this has no
+          GAF letter code, so QuickGO serves such a row with a null goEvidence and a
+          resource submitting GPAD can place it in a GOA file with the evidence-code
+          column empty. See docs/goa-evidence.md.
+        meaning: ECO:0000312
 
   PaintLossEvidenceEnum:
     description: PAINT evidence codes that record a loss of function on a tree node.

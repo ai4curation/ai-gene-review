@@ -210,3 +210,16 @@ yeast MNT4 paper that changes this boundary.
 ## ND literature-search citations (2026-11-06)
 
 - `existing_annotations[10]` GO:0005575 cellular_component (ND) may be stale. These notes record that high-throughput fluorescent-tag localization screens (as summarized on SGD) placed MNT4 fusions in the ER and vacuole; a genome-wide localization study on this gene product in this species identifies a location even if it conflicts with the Golgi family inference. The specific screen papers were not identified here; the row action is unchanged pending curator review.
+
+### Resolution (2026-12-13)
+
+The screen behind the SGD sentence is Weill et al. 2018 [PMID:29988094]. Its Supplementary
+table 1 (Europe PMC supplementary files for PMC6076999), row for YNR059W: tagging type SWAT-SP
+(GFP behind an added Kar2 signal peptide), NOP1pr-GFP `ER`, TEF2pr-mCherry `cell periphery,vacuole`,
+NATIVEpr-GFP `below threshold`, known C' localization `below threshold`. Huh et al. 2003
+[PMID:14562095], yeastgfp dataset, row for YNR059W: `tagged / not visualized / not TAP visualized`.
+SGD has no CC annotation from either paper.
+Deciding sentence: MNT4 was not visualized in Huh 2003 and was below threshold from its native
+promoter in Weill 2018; the ER and vacuole calls come only from overexpressed fusions carrying an
+imposed Kar2 signal peptide, and the two fluorophores disagree. The CC ND stays ACCEPT (not stale),
+nd_case TRUE_GAP.
