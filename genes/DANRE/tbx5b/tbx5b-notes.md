@@ -79,3 +79,7 @@ Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANN
 - Aligned with the re-review of tbx5a, whose actions this review follows by design.
 - **GO:0060429 epithelium development (ARBA): MARK_AS_OVER_ANNOTATED -> TOO_GENERAL**, since the review keeps heart looping (GO:0001947) and heart morphogenesis (GO:0003007), which GO places under it.
 - **GO:0003218 cardiac left ventricle formation (IBA): MARK upheld, tree citation added** (validator warning cleared): both seeds sit inside an Amniota clade two steps below the IBD node and tbx5b is outside it, which supports the verdict.
+
+## PR review response (2026-12-29)
+
+- The `GO:0060429` reason named heart morphogenesis (`GO:0003007`) as an entailing term. It is not: there is no path from `GO:0003007` to epithelium development in the GO release. Heart looping (`GO:0001947`) is the row that entails it, through embryonic heart tube morphogenesis and embryonic heart tube development. Corrected; the relabel stands on heart looping alone.

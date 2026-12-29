@@ -24,3 +24,7 @@ Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANN
 - The IBA node was misreported as PTN000558165, which the phylo extract gives as the **seeds' common ancestor**; the PAINT node is **PTN001133613**. Corrected, and the tree citation added (the tree supports the transfer; what is weak is the claim at the node).
 - **Cytoplasm policy clean-up** (not part of the flagged set): the two ACCEPTed GO:0005737 rows became TOO_GENERAL and cytoplasm was dropped from `core_functions.locations`, since the review asserts located_in cytosol. Clears three validator warnings.
 - Upheld: GO:0006338 chromatin remodeling REMOVE, GO:0010485 histone H4 acetyltransferase activity MARK.
+
+## PR review response (2026-12-29)
+
+- Two `supporting_text` quotes transliterated Greek letters (`beta-tubulin`, `alpha-amino`) where `publications/PMID_21177827.md` and `publications/PMID_21900231.md` have β and α. The quote checker's normalisation accepted them, but they were not verbatim; now fixed with the real characters.

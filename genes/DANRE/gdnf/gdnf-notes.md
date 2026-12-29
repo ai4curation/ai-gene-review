@@ -42,3 +42,16 @@ Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANN
 - Upheld after checking: the GO:0004709 MAP3K IDA removal (the full text confirms a downstream MAPK/ERK luciferase reporter in MG87RET cells, and ZFIN made the same row on gfra1a and gdnfa on the same day), the derived GO:0000165 IEA, the four amniote ureteric-bud/metanephros ISS rows, GO:0060688, bare protein binding, and the two complex-assembly MARK rows.
 - Not acted on: PMID:28467503 would support GO:0043410 positive regulation of MAPK cascade, which GOA does not carry; left for a future review rather than proposed as NEW here.
 - Out of scope for this sweep: `genes/human/GDNF` removes the same two IDA rows with the same argument, from an abstract.
+
+## PR review response (2026-12-29)
+
+**The two relabels in the entry above are withdrawn; both rows go back to REMOVE.** The family-and-gene cross-check caught the conflict: the curated family review for PTHR12173 (complete, 2026-11-30) scopes `GO:0045944` and `GO:0048255` `NOT_APPLICABLE` — no member of the GFL family may retain them — citing the same publication, on the ground that secreted GFL ligands act at the cell surface and the TH effects are downstream RET signalling.
+
+What I found that stands, and is now recorded on the rows:
+
+- The donor evidence really is about transcription and mRNA decay, not a curator misreading a signalling result [PMID:12358785 "GDNF significantly enhances the transcription rate of the TH gene as actinomycin D prevented the induction of TH mRNA and GDNF increased the activity of the TH promoter"].
+- The argument that a secreted ligand cannot carry such a term proves too much. QuickGO, queried per term id: human TGFB1 (P01137) has 3 `GO:0045944` rows, BMP2 (P12643) 7 and VEGFA (P15692) 4 — 14 rows between them, almost all `involved_in` with IDA, IMP or IGI from independent papers. GO's convention for secreted ligands is `involved_in`, not a qualifier distinction.
+
+What removes the rows anyway is this project's participation test: positive regulation of Pol II transcription is work done by the transcription machinery and the factors acting on it, and stabilising an mRNA is work done by the proteins that bind the transcript. GDNF does neither; its activity is receptor binding, and the rest is downstream. CLAUDE.md is explicit that a positive comparator result "never establish[es] that your gene does the work" and that the participation test governs. A 13-gene sweep is also the wrong place to overturn a family-level scoping decision covering every member.
+
+**Open question for the PTHR12173 family review, not settled here:** those 14 consortium rows are hard to reconcile with "never", and if GO's practice is right then the family scope should be `FAMILY_WIDE` with a non-core note rather than `NOT_APPLICABLE`. Raised on the PR for a human to decide.

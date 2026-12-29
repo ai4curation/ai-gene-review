@@ -26,3 +26,7 @@ Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANN
 - **GO:0032991 protein-containing complex (IPI): MARK -> TOO_GENERAL**, since the review keeps part_of ubiquitin ligase complex (GO:0000151). The WITH entry ZFIN:ZDB-GENE-030616-450 is epb41l5 (Moe), so the evidence is for a Mib-Moe complex [PMID:21262462].
 - The eleven bare GO:0005515 REMOVE rows are upheld by policy.
 - **Cytoplasm policy clean-up** (not part of the flagged set): four ACCEPTed GO:0005737 rows became KEEP_AS_NON_CORE (no more precise location is asserted anywhere in the review, so they are not redundant, and the evidence does not resolve the compartment), and cytoplasm was dropped from `core_functions.locations`, leaving plasma membrane. Clears five validator warnings.
+
+## PR review response (2026-12-29)
+
+- The cytoplasm reasons said no more precise location under cytoplasm is asserted anywhere in the review. The review does carry a `located_in` centriolar satellite (`GO:0034451`) row; the conclusion holds because the cytoplasm policy deliberately leaves the centrosome family out of the terms that make a cytoplasm row uninformative, and the reasons now say so rather than leaving the next reviewer to re-derive it.
