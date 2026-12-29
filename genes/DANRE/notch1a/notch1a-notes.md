@@ -24,7 +24,7 @@ Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANN
 
 ## PR review response (2026-12-29)
 
-- The `GO:0009792` and `GO:0045597` reasons said the kept terms are "placed under" them without naming the route. Re-derived from the GO release: somitogenesis and neural plate development are both `part_of` chordate embryonic development (`GO:0043009`), which `is_a` embryo development ending in birth or egg hatching; positive regulation of mesodermal cell fate specification reaches `GO:0045597` through positive regulation of mesodermal cell differentiation (`GO:1905770`). The relabels stand; the routes are now stated.
+- The `GO:0009792` and `GO:0045597` reasons said the kept terms are "placed under" them without naming the route. Re-derived from the GO release: somitogenesis and neural plate development are both `part_of` chordate embryonic development (`GO:0043009`), which `is_a` embryo development ending in birth or egg hatching; positive regulation of mesodermal cell fate specification reaches `GO:0045597` through positive regulation of mesodermal cell differentiation (`GO:1905772` — this bullet first said `GO:1905770`, which is the plain *regulation* term; see the correction below). The relabels stand; the routes are now stated.
 - The `PMID:24226769` support quoted the paper's title, which validates but is not evidence. Replaced with the abstract sentence that carries the argument [PMID:24226769 "galnt11 or notch1 depletion increases the ratio of motile cilia at the expense of immotile cilia and produces a laterality defect reminiscent of loss of the ciliary sensor Pkd2"].
 
 ### Follow-up (same day): corrected GO id

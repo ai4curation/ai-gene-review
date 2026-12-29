@@ -59,3 +59,7 @@ What removes the rows anyway is this project's participation test: positive regu
 ### Follow-up (same day)
 
 - The `GO:0045944` source defect now says in its explanation that the `CONFIRMED` confidence tracks the family-level adjudication for PTHR12173 rather than an independent reading of the term, so that this file and the open question recorded above do not read as pulling in opposite directions. The `GO:0048255` defect needs no such clause: no consortium convention annotates extracellular ligands to mRNA stabilization, and GDNF binds no transcript.
+
+### Follow-up: the `acts_upstream_of*` ruling (2026-12-28)
+
+- The `GO:0045944` and `GO:0048255` reasons offered `acts_upstream_of_positive_effect` as the representation for GDNF's downstream transcriptional effect. `CLAUDE.md` on `main` now carries the maintainer ruling *Ignore the `acts_upstream_of*` qualifiers: judge the term* (2026-12-28, lines 338-353): the qualifier never decides an action, so the same term carried with that qualifier would be removed identically and naming it points at a row this review would also remove. Both reasons now name only the GO-CAM causal chain, which is a genuinely different representation. Worth recording how this was missed: the branch's own `CLAUDE.md` predates the ruling, so grepping the working tree returned nothing. Check `origin/main` for a project rule, not the checkout.
