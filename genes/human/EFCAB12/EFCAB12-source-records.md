@@ -16,6 +16,15 @@ PROSITE consensus pattern (PDOC00018)
 
 D-{W}-[DNS]-{ILVFYW}-[DENSTG]-[DNQGHRK]-{GP}-[LIVMC]-[DENQSTAGC]-x(2)-[DE]-[LIVMFYW]
 
+## Calmodulin EF-hand I
+
+Chain A of 1CLL matches residues 2–149 of human P0DP23 sequence version 1. Its first loop (DKDGDGTITTKE) begins at canonical Asp21. The OD1 atoms of canonical Asp21 and Asp23 contact calcium A149 at 2.42 and 2.50 Å. The Q6NXP0 residues corresponding to positions 1 and 3 of the 12-residue dog-registered loop are Gly209 and Gly211. This comparison aligns loop positions across EF-hands. [PDB 1CLL coordinates](https://files.rcsb.org/download/1CLL.pdb) · [Calmodulin-1](https://www.uniprot.org/uniprotkb/P0DP23/entry)
+
+```text
+LINK         OD1 ASP A  20                CA    CA A 149     1555   1555  2.42
+LINK         OD1 ASP A  22                CA    CA A 149     1555   1555  2.50
+```
+
 ## Human interaction records
 
 [IntAct MITAB](https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/identifier:Q6NXP0?format=tab27), retrieved 2026-12-27. Fields 14, 1, 2, 7, 9, 29 and 28 identify the interaction record, participants, method, paper, assay host and panel.
