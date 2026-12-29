@@ -158,7 +158,10 @@ def main() -> int:
             f402_eq = fmt_col(col_f402)
             n405_eq = fmt_col(col_n405)
             msa_pam2 = f"c484={fmt_col(col_pam2_l914)};c493={fmt_col(col_pam2_f921)};c500={fmt_col(col_pam2_f926)}"
+            lsmad_start = min((emb[c][0] for c in lsmad_col_range if emb[c][0] > 0), default=100)
             lsmad_end = max((emb[c][0] for c in lsmad_col_range if emb[c][0] > 0), default=0)
+            n_prefix = seq[: max(lsmad_start - 1, 1)]
+            lsm_score = round(float(aligner.align(q99700_seq[266:344], n_prefix)[0].score), 1) if n_prefix else 0.0
         else:
             total_aln = -1
             lsm_aln = -1
@@ -171,16 +174,10 @@ def main() -> int:
 
             # Check whether N-terminal region upstream of LSmAD actually contains LSm
             t_lsmad_start = q2t_core.get(354, 100)
-            if t_lsmad_start <= 85:
-                # Too short or low-complexity N-terminus to hold the ~78-aa LSm beta-barrel;
-                # verify score against Q99700 LSm (267..344) strictly upstream of LSmAD
-                n_prefix = seq[: max(t_lsmad_start - 1, 1)]
-                lsm_score = float(aligner.align(q99700_seq[266:344], n_prefix)[0].score) if n_prefix else 0.0
-            else:
-                n_prefix = seq[: t_lsmad_start - 1]
-                lsm_score = float(aligner.align(q99700_seq[266:344], n_prefix)[0].score)
+            n_prefix = seq[: max(t_lsmad_start - 1, 1)]
+            lsm_score = round(float(aligner.align(q99700_seq[266:344], n_prefix)[0].score), 1) if n_prefix else 0.0
 
-            if lsm_score < 40.0:
+            if lsm_score < 35.0:
                 g277_eq = "-"
                 y290_eq = "-"
                 g292_eq = "-"
@@ -194,8 +191,8 @@ def main() -> int:
             msa_pam2 = "NA_HMM_ONLY"
             lsmad_end = max((q2t_core.get(qp, 0) for qp in range(353, 426)), default=0)
 
-        # Evaluate LSm presence cleanly across all 15 members
-        has_lsm = "YES" if (lsm_aln >= 50 or (an == "HMM_ONLY" and g277_eq != "-")) else "NO"
+        # Evaluate LSm presence cleanly across all 15 members using both PANTHER MSA and pairwise BLOSUM62 score
+        has_lsm = "YES" if (lsm_aln >= 50 or lsm_score >= 35.0) else "NO"
 
         # Canonical PAM2 motif scan in C-terminal region downstream of LSmAD
         c_tail = seq[lsmad_end:]
@@ -226,6 +223,7 @@ def main() -> int:
                 "panther_leaf": an,
                 "msa_aligned_cols": str(total_aln) if total_aln >= 0 else "NA",
                 "lsm_aligned_84": f"{lsm_aln}/84" if lsm_aln >= 0 else "PW",
+                "lsm_pw_score": f"{lsm_score:.1f}",
                 "lsm_present": has_lsm,
                 "lsm_G277_Y290_G292": f"{g277_eq}/{y290_eq}/{g292_eq}",
                 "lsmad_aligned_80": f"{lsmad_aln}/80" if lsmad_aln >= 0 else "PW",
