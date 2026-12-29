@@ -2993,9 +2993,9 @@ records that review’s scoped use of supported, non-core interaction annotation
 and its evidence limits. It is a gene-specific exception to the general
 generic-binding guidance.
 
-**786 of 2,876 genes are complete; 2,090 remain.**
-This checkpoint publishes the accepted human AGA review after verified delivery and successful scoped checks on a tree identical to its actual merge. Earlier acceptances and their recorded uncertainties are preserved.
-[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-786-2026-12-29-052941-utc) records the evidence and retained uncertainties.
+**788 of 2,876 genes are complete; 2,088 remain.**
+This checkpoint publishes the accepted human AGBL5 and AKT2 reviews with their recorded integration scope and unresolved annotations. Earlier acceptances and their recorded uncertainties are preserved.
+[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-788-2026-12-29-063440-utc) records the evidence and retained uncertainties.
 
 Completion records accepted merged work; it does not resolve every biological
 uncertainty or change the reviews' computed statuses. Catalogue identities,
@@ -3137,7 +3137,7 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [x] **AFG2A** — HGNC:18119; [syndromic complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c3ae4261-8438-496b-8295-a9fdb5785436-2024-07-23T160000.000Z) (MONDO:0800439; AR; Definitive).
 - [x] **AFG3L2** — HGNC:315; [AFG3L2-related optic atrophy and/or spastic ataxia spectrum](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_837efbf5-6fac-4b1c-9f72-59527b5dd6fd-2024-05-16T160000.000Z) (MONDO:0700372; SD; Definitive).
 - [x] **AGA** — HGNC:318; [aspartylglucosaminuria](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_1f315b4a-1a3b-4deb-90fd-2b73f732a4ba-2022-09-02T160000.000Z) (MONDO:0008830; AR; Definitive).
-- [ ] **AGBL5** — HGNC:26147; [inherited retinal dystrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_cb9b01dc-10a2-4307-8b51-e956f71c4b65-2025-05-01T160000.000Z) (MONDO:0019118; AR; Definitive).
+- [x] **AGBL5** — HGNC:26147; [inherited retinal dystrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_cb9b01dc-10a2-4307-8b51-e956f71c4b65-2025-05-01T160000.000Z) (MONDO:0019118; AR; Definitive).
 - [x] **AGK** — HGNC:21869; [mitochondrial disease](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9f2f03ad-0f05-4e7d-b76e-f73b6e72251a-2023-02-06T050000.000Z) (MONDO:0044970; AR; Definitive).
 - [x] **AGL** — HGNC:321; [glycogen storage disease III](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a7b762bc-a12f-4194-91b9-764784248cc7-2023-02-24T170000.000Z) (MONDO:0009291; AR; Definitive).
 - [x] **AGO1** — HGNC:3262; [complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_674ffff8-b564-4cb4-a264-f3608feb6140-2025-11-19T110000.000Z) (MONDO:0100038; AD; Definitive).
@@ -3158,7 +3158,7 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [x] **AIRE** — HGNC:360; [autoimmune polyendocrine syndrome type 1](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c8a4a9cc-050b-46dc-b24a-af6a53517274-2024-11-07T170000.000Z) (MONDO:0009411; AR; Definitive).
 - [x] **AK2** — HGNC:362; [reticular dysgenesis](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_aba98528-8032-4dd4-bd1d-5381b102323c-2021-05-20T150257.066Z) (MONDO:0009973; AR; Definitive).
 - [x] **AKR1D1** — HGNC:388; [congenital bile acid synthesis defect 2](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_236a7baf-2425-4882-a6de-130dfb5117ac-2024-09-27T160000.000Z) (MONDO:0009339; AR; Definitive).
-- [ ] **AKT2** — HGNC:392; [AKT2-related familial partial lipodystrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_77eff07e-5764-4161-86b7-ac8289cc5461-2026-01-21T170000.000Z) (MONDO:0019192; AD; Limited); [hypoinsulinemic hypoglycemia and body hemihypertrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_7e618f03-4993-4f30-8a81-5f2dc72517d6-2026-03-06T170000.000Z) (MONDO:0009416; AD; Definitive).
+- [x] **AKT2** — HGNC:392; [AKT2-related familial partial lipodystrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_77eff07e-5764-4161-86b7-ac8289cc5461-2026-01-21T170000.000Z) (MONDO:0019192; AD; Limited); [hypoinsulinemic hypoglycemia and body hemihypertrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_7e618f03-4993-4f30-8a81-5f2dc72517d6-2026-03-06T170000.000Z) (MONDO:0009416; AD; Definitive).
 - [ ] **AKT3** — HGNC:393; [microcephaly](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_6e3b524c-5d27-43d6-a0db-4f8f7cf1f872-2021-10-26T150030.155Z) (MONDO:0001149; AD; Limited); [overgrowth syndrome and/or cerebral malformations due to abnormalities in MTOR pathway genes](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_52b1df18-387f-4c38-a655-682e4d2eb378-2021-07-29T213439.431Z) (MONDO:0100283; AD; Definitive).
 - [x] **ALAS2** — HGNC:397; [X-linked erythropoietic protoporphyria](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_61e658f9-fdc9-4b3c-8788-80eb1ad83b0b-2022-03-27T181700.091Z) (MONDO:0010420; XL; Definitive).
 - [x] **ALB** — HGNC:399; [congenital analbuminemia](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a5c453ff-8474-463a-916e-45ccb14e2b39-2025-05-09T040000.000Z) (MONDO:0014449; AR; Definitive); [hyperthyroxinemia, familial dysalbuminemic](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_01c39e59-0831-4bc0-a3bb-603d92d81059-2025-05-09T040000.000Z) (MONDO:0014448; AD; Moderate).
