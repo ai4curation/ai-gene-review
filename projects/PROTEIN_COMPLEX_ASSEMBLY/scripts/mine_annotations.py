@@ -187,6 +187,7 @@ def mine(args: tuple[str, str]) -> tuple[str, list[dict], dict]:
         r["output_member"] = bool(outputs) and con.execute(
             "SELECT count(*) FROM gaf_association a JOIN isa_partof_closure c "
             "ON a.ontology_class_ref = c.subject WHERE a.subject = ? "
+            "AND a.qualifiers LIKE '%part_of%' "
             f"AND NOT a.is_negation AND a.aspect = 'C' AND c.object IN ({quote_list(outputs)})",
             [r["subject"]],
         ).fetchone()[0] > 0
@@ -337,11 +338,18 @@ def main(
     fields = ["database", "subject", "db_object_symbol", "ontology_class_ref", "label",
               "evidence_type", "supporting_references", "assigned_by", "exp_member",
               "chaperone", "ext"]
-    with (out_dir / "own_complex_experimental.tsv").open("w", newline="") as fh:
-        w = csv.DictWriter(fh, fields, delimiter="\t", extrasaction="ignore",
-                           lineterminator="\n")
-        w.writeheader()
-        w.writerows(sorted(keep, key=lambda r: [str(r[f]) for f in fields]))
+    tables = [
+        ("own_complex_experimental.tsv", keep, fields),
+        ("has_output_rows.tsv", [r for r in core if output_complexes(r["ext"])],
+         ["database", "subject", "db_object_symbol", "ontology_class_ref", "label",
+          "evidence_type", "supporting_references", "assigned_by", "ext", "output_member"]),
+    ]
+    for filename, records, columns in tables:
+        with (out_dir / filename).open("w", newline="") as fh:
+            writer = csv.DictWriter(fh, columns, delimiter="\t", extrasaction="ignore",
+                                    lineterminator="\n")
+            writer.writeheader()
+            writer.writerows(sorted(records, key=lambda row: [str(row[key]) for key in columns]))
     typer.echo(yaml.safe_dump({k: summary[k] for k in ("all", "databases")}, sort_keys=False))
 
 

@@ -10,6 +10,8 @@ title: "Mining report: how complex assembly terms are used"
 
 Annotations come from the GO-DB databases for human (reviewed UniProtKB entries), mouse, rat, zebrafish, fly, worm, budding yeast, fission yeast and Arabidopsis. The latest annotation date in each is 2026-04-28. RNA genes and complexes annotated as entities (3,682 rows, mostly Rfam mappings on spliceosomal RNA copies) are left out, so every count below is for proteins. Rows are GAF rows, and the same claim can appear in several organisms through orthology.
 
+The GO-DB refresh recorded the July 26, 2026 GO Plus release for the ontology closure. The April annotation cutoff describes dates on individual rows. The input manifest records the GAF source and checksum for each database. To reproduce the analysis, load these GAFs with GO-DB at the recorded revision, use the July ontology for the closure tables, and run `scripts/mine_annotations.py` with its DuckDB, PyYAML and Typer dependencies. [GO-DB build and schema](https://github.com/cmungall/go-db/tree/bf705aa890b56b1ab367626b87326eb2f9d33420) · [Input manifest](data/inputs.tsv) · [Rows with a GO-valued output](data/has_output_rows.tsv)
+
 GO states which complex an assembly term builds with the relation *results in assembly of* (`RO:0002588`). Each row then falls into one of three classes:
 
 - **Own complex**: the gene is also annotated `part_of` the complex the term builds, or a subcomplex of it.
@@ -32,7 +34,7 @@ There are 10,281 assembly rows on 5,568 genes, plus 1,890 rows in the oligomeriz
 
 **Where own-complex rows concentrate.** The commonest experimental terms are nucleosome assembly (37 rows), NLRP3 inflammasome complex assembly (32), complex I assembly (30) and nuclear pore complex assembly (24). Budding yeast and human supply 368 of the 555 rows.
 
-**Propagation.** 291 PAINT node and term pairs reach these proteins, and 51 of them place an assembly term on a member of the assembled complex. Electronic own-complex rows come mainly from InterPro2GO (271) and Ensembl orthology (163).
+**Propagation.** 291 PAINT node and term pairs carry an assembly term across the three classes, and 51 of them place an assembly term on a member of the assembled complex. Electronic own-complex rows come mainly from InterPro2GO (271) and Ensembl orthology (163).
 
 **Extensions.** Only 52 of the 10,281 rows name the assembled complex with `has_output`. The gene is itself a member of that complex in 27 of the 52. Budding yeast supplies 36 of them. `SGF73`, for example, has `GO:0065003` with `has_output(GO:0000124)`, SAGA complex, by IMP, although Sgf73 is a SAGA subunit. The draft rule to add `has_output` is almost unused, and where it is used it does not separate assemblers from subunits.
 
@@ -88,7 +90,7 @@ PMID:31748520 has "assembly" in its title and tests four proteins with different
 
 | Protein | What was shown | Reading |
 |---|---|---|
-| tti2 (TTT cochaperone) | Loss cuts Tra1 in SAGA about tenfold; TTT is needed for new Tra1 to enter SAGA | Folds one client. The laboratory's later paper (PMID:34686329) finds that maturation and assembly are "temporally segregated" |
+| tti2 (TTT cochaperone) | Loss cuts Tra1 in SAGA about tenfold; TTT is needed for new Tra1 to enter SAGA | Folds one client. The laboratory's later paper (PMID:34686329) finds that maturation precedes association with the partner subunits |
 | swo1 (Hsp90) | A weak mutant lowers entry of new Tra1 | General chaperone acting on the same client |
 | tra1 (SAGA subunit) | SAGA forms without it; the deubiquitinase module is reduced, and enters after Tra1 | Ordered step. The authors add that Tra1 is "presumably not directly recruiting the DUB module" |
 | tra2 (NuA4 subunit) | All 13 NuA4 subunits drop when it is lost | Scaffold. Necessity evidence, best expressed as a scaffold function |

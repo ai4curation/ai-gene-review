@@ -18,9 +18,11 @@ These are proposals for discussion. No GO group has agreed them. "PC-n" refers t
 | **2. Subunit; the complex is lost, reduced or unstable without it** | `part_of` the complex; `GO:0140378` protein complex scaffold activity if it is shown to hold the complex together | Assembly of its own complex | PC-11; go-annotation 2149 and 2213 |
 | **3. Subunit shown to recruit, load, nucleate or position identified parts** | The assembly term as well as membership | | PC-11 |
 | **4. Chaperone that folds or stabilises one subunit before it joins** | Folding or stabilization, with the client as `has_input`; its chaperone or adaptor function | Assembly of every complex the client later enters | Not covered by the CDRs |
-| **5. Material consumed**, such as a histone in nucleosome assembly | Membership | Assembly; it belongs to the chaperone or remodeller | PC-11 by extension |
+| **5. Material supplied**, such as a histone in a deposition assay | Membership | Assembly on evidence of deposition alone | PC-11 by extension |
 | **6. Oligomerization**, protein is itself the oligomer | The complex term if it is a physiological unit; otherwise nothing | `GO:0051259` and its descendants | PC-12; go-annotation 2521 |
 | **7. Oligomerization**, protein assembles others | As row 1 | | PC-10; PC-12 |
+
+Row 5 depends on the assay. A labelled histone deposited by a chaperone identifies the cargo. A histone-fold interface that positions other histones during tetramer or octamer formation is a candidate for row 3. The distinction also applies to thyroglobulin, whose scaffold positions the reacting residues. Assess each nucleosome paper for evidence of partner positioning before changing any of the 37 experimental rows.
 
 ### Evidence that separates rows 2 and 3
 

@@ -42,12 +42,13 @@ def main(
     keys = [(r["db_object_symbol"], r["ontology_class_ref"], r["supporting_references"])
             for r in sample]
     if not check:
-        for r in sample:
-            typer.echo("\t".join([r["database"], *keys[sample.index(r)], r["label"]]))
+        for r, key in zip(sample, keys):
+            typer.echo("\t".join([r["database"], *key, r["label"]]))
         return
     judged = yaml.safe_load((DATA / "calibration_sample.yaml").read_text())["rows"]
-    pairs = sorted((k[0], k[1]) for k in keys)
-    if pairs != sorted((j["gene"], j["term_id"]) for j in judged):
+    pairs = sorted((gene, term, ref) for gene, term, refs in keys
+                   for ref in refs.split("|") if ref.startswith("PMID:"))
+    if pairs != sorted((j["gene"], j["term_id"], j["reference"]) for j in judged):
         raise typer.BadParameter("calibration_sample.yaml does not match the sample")
     typer.echo(yaml.safe_dump(dict(Counter(j["verdict"] for j in judged)), sort_keys=True))
 
