@@ -1,0 +1,7 @@
+# Human ERICH6
+
+Pineau et al. Table S1 (Master list, row 266) gives the antibody and the cellular compartments observed in human testis. Nuclear staining occurs alongside cytoplasmic and membrane staining in two germ-cell classes. [PMID:31429579, “By combining genome-wide transcriptomics analysis with immunohistochemistry, more than 500 proteins with distinct testicular protein expression patterns were identified, and these were selected for in-depth characterization of their in situ expression in eight different testicular cell types.”] [PMID:31429579, “Gene name = ERICH6 ... Antibody ID = HPA048373 ... preleptotene spermatocytes loc = cytoplasmic,membrane,nuclear ... spermatogonia loc = cytoplasmic,membrane,nuclear”]
+
+The human tissue-expression study distinguishes ERICH6 from ERICH6B. Tissue specificity does not establish a role in spermatogenesis. [PMID:32814578, “Likewise, ERICH6 and MROH2B (Figs. 3 and 5, Additional file 5: Table S5) have ubiquitously expressed paralogs ERICH6B and MROH2A, respectively, with 20% and 30% amino acid sequence similarity, indicating reasonable potential for specific drug targeting.”]
+
+The cervical risk signature includes the antisense RNA ERICH6.AS1. [PMID:35075611, “Therefore, we selected 11 immune-related lncRNAs (WWC2,AS2, STXBP5.AS1, ERICH6.AS1, USP30.AS1, LINC02073, RBAKDN, IL21R.AS1, LINC02078, DLEU1, LINC00426, BOLA3.AS1) to construct the risk model”]

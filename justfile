@@ -38,8 +38,12 @@ test: pytest doctest mypy format
 
 test-full: test pytest-integration test-examples
 
+# On CI, use every core; `loadfile` keeps each file's tests on one worker, so
+# module fixtures are built once. Locally, set CI=1 for the same.
+pytest_workers := if env("CI", "") == "" { "" } else { "-n logical --dist loadfile" }
+
 pytest:
-  uv run pytest tests packages/aigr-benchmark/tests
+  uv run pytest {{pytest_workers}} --durations=25 tests packages/aigr-benchmark/tests
 
 # Run the Node tests for the GitHub Actions guard scripts (.github/scripts/).
 # Kept out of `just test` so a missing node does not break the Python workflow;
@@ -60,7 +64,7 @@ rerecord-cassettes:
 	uv run pytest -m integration --vcr-record=all -x -v
 
 doctest:
-  uv run pytest  --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
+  uv run pytest {{pytest_workers}} --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
 
 mypy:
   uv run mypy src tests packages/aigr-benchmark/src packages/aigr-benchmark/tests --exclude "src/ai_gene_review/(datamodel|tools|export)/" --exclude "packages/aigr-benchmark/src/aigr_benchmark/datamodel/"
@@ -171,8 +175,9 @@ validate-rgd-mappings:
 # projects/RHEA/overrides/{rhea_overrides.tsv,RHEA-OVERRIDES-SUMMARY.md}. Reads GO through OAK
 # (sqlite:obo:go) to split MODIFY rows by lineage, and fails rather than write a degraded report.
 # Regenerate in a dedicated refresh PR: the outputs depend on the whole review corpus.
+[positional-arguments]
 rhea-overrides *ARGS:
-	uv run python projects/RHEA/rhea_overrides.py {{ARGS}}
+	uv run python projects/RHEA/rhea_overrides.py "$@"
 
 # Validate the curated RHEA->GO gap-fill mapping set (projects/RHEA/rhea2go.sssom.yaml):
 # (1) SSSOM structural validation, then (2) GO term/label validation on the regenerated nested file.
@@ -180,6 +185,14 @@ validate-rhea-mappings:
 	uv run linkml-validate -s "$(uv run python -c 'import sssom_schema,os;print(os.path.join(os.path.dirname(sssom_schema.__file__),"schema","sssom_schema.yaml"))')" -C "mapping set" projects/RHEA/*.sssom.yaml
 	uv run python projects/RHEA/sssom_to_terms.py projects/RHEA/rhea2go.sssom.yaml -o projects/RHEA/rhea2go.terms.yaml
 	uv run linkml-term-validator validate-data projects/RHEA/rhea2go.terms.yaml -s src/ai_gene_review/schema/rhea_go_mapping.yaml -t RHEAGOMappingSet --labels -c conf/oak_config.yaml
+
+# Checks: a term broadMatching a reaction (WARNING; usually an inverted narrowMatch), duplicate
+# requests for one reaction, proposals for reactions already mapped, and staged NoTermFound rows
+# with no request. --strict also fails on WARNINGs.
+# Audit RHEA mappings on proposed GO terms in reviews and modules against the staged rhea2go set
+[positional-arguments]
+audit-rhea-review-mappings *ARGS:
+	uv run python -m ai_gene_review.validation.rhea_review_mappings "$@"
 
 # Validate the TCDB->GO mapping sets (projects/TCDB/tc2go*.sssom.yaml):
 # (1) SSSOM structural validation of all three sets, then (2) GO term/label validation on the

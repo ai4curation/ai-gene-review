@@ -22,6 +22,7 @@ HEAVY = (
         "ai_gene_review.module_fba",
         "ai_gene_review.module_notation",
         "ai_gene_review.sequence_read.core",
+        "ai_gene_review.validation.rhea_review_mappings",
         "ai_gene_review.validation.specificity_fingerprint",
         "ai_gene_review.validation.validation_report",
     ],

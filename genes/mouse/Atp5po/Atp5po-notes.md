@@ -1,0 +1,29 @@
+# Curation Notes for Mouse `Atp5po` (`UniProtKB:Q9DB20`)
+
+## 1. Identity, Phylogeny, and Structural Architecture
+- **Gene / Protein**: *Mus musculus* `Atp5po` (synonyms `Atp5o`, `D12Wsu28e`; `MGI:106341`), `UniProtKB:Q9DB20` (`ATPO_MOUSE`, sequence version `1`, 213 aa).
+- **PANTHER 19.0 Placement**: Leaf `PTN000226838` in subfamily `PANTHER:PTHR11910:SF1` (*ATP SYNTHASE SUBUNIT O, MITOCHONDRIAL*), descending from the eukaryotic mitochondrial OSCP speciation node `PTN000226815` (`Eukaryota`, 128 leaves) and root `PTN000226814` (`LUCA`, 267 leaves). Shares 81.6% identity over 190 aligned columns with human `ATP5PO` (`UniProtKB:P48047`, `PTHR11910:SF21`; 186/213 = 87.3% full-length precursor identity).
+- **Domain & Residue Conservation**:
+  - **Mitochondrial transit peptide**: Residues `1–23` (`MAAPAASGLSRQVRSFSTSVVRP`), carrying the conserved cytoplasmic SIFI (`UBR4`/`KCMF1`) unimported-precursor degron (`5–23`).
+  - **Mature OSCP (`24–213`, 190 aa)**:
+    - **N-terminal 6-helix bundle (`~24–136`)**: Binds the N-terminal amphipathic helices of the three catalytic F1 `alpha` (`Atp5f1a`) subunits; retains the conserved `alpha1` aromatic clamp **`Tyr41`** (`RYATAL`, positions `40–45`) and `alpha5` basic clamp **`Arg117`**.
+    - **C-terminal peripheral-stalk docking module (`~137–213`)**: Four-stranded mixed beta-sheet and two alpha-helices that bind peripheral-stalk subunits `b` (`Atp5pb`), `d` (`Atp5pd`), and `F6` (`Atp5pf`); retains **`Gly184`**, **`Asp195`**, and **`Ser197`** (`GGMIVRIGEKYVDMS`, positions `184–198`).
+
+## 2. Experimental Literature in Mouse
+- **Mitochondrial Proteomics**: Directly detected in purified mouse brain, heart, kidney, and liver mitochondria [PMID:14651853, "we performed a proteomic survey of mitochondria from mouse brain, heart, kidney, and liver"] and across 14 mouse tissues in the MitoCarta compendium [PMID:18614015, "The resulting compendium consists of 1098 genes ( Figure 1 ) and their protein expression across 14 mouse tissues."].
+- **Reversible Acylation & Bioenergetic Regulation**:
+  - **SIRT3-mediated deacetylation at `Lys162` (mature `Lys139`)**: Quantitative mouse liver acetylomics identified fasting-regulated acetylation at `Lys70` and `Lys158` alongside `Lys54`, `Lys60`, `Lys73`, `Lys100`, `Lys162`, `Lys172`, and `Lys176` (`PMID:23576753`), and succinylomics identified `SIRT5`-sensitive succinylation at `Lys90`, `Lys100`, `Lys158`, `Lys162`, and `Lys199` (`PMID:23806337`). Vassilopoulos et al. [PMID:24252090, "OSCP was further investigated and lysine 139 is a nutrient-sensitive SIRT3-dependent deacetylation target."] demonstrated in mouse skeletal muscle and cultured cells that `Sirt3` loss elevates OSCP acetylation at mature `Lys139` (`Q9DB20:Lys162`) and lowers mitochondrial ATP levels.
+  - **Diabetic cardiomyopathy model (`PMID:41233904`)**: An et al. (`PMID:41233904`) reported in neonatal mouse ventricular myocytes and mouse hearts that `SIRT3` binds and deacetylates `Atp5po` at `Lys162` (rather than `Lys158`), though the paper warrants caution (`LOW_QUALITY` / `DISPUTED`) because its abstract mistakenly states that CVB-D upregulates `ATP5O` acetylation (contradicting its own Fig. 8C Results) and its LC-MS/MS Methods section incongruously names a *Bifidobacterium bifidum* FASTA database (`UP000008227`).
+  - **HDAC2-regulated crotonylation at `Lys51` (`PMID:38645677`)**: Chen et al. (`PMID:38645677`) reported that chronic stress in female mice induces `HDAC2` `Ser424` hyper-phosphorylation, promoting decrotonylation of `Atp5po` at `Lys51` (`Q9DB20:Lys51`) and reducing gross `Atp5po` abundance.
+
+## 3. Source Defects & Annotation Decisions
+- **`Atp5po-uniprot.txt` (`UniProtKB:Q9DB20`) `WRONG_STATEMENT`**: Line 107 of `CC:FUNCTION` repeats the mammalian OSCP template typo `"ATP synthase complex consist of a soluble F(1) head domain - the catalytic core - and a membrane F(1) domain - the membrane proton channel"` (whereas `CC:SUBUNIT` correctly writes `"a membrane F(0) domain - the membrane proton channel"`). Recorded on `file:mouse/Atp5po/Atp5po-uniprot.txt`.
+- **`GO:0046933` `IEA` (`GO_REF:0000120`) `enables`**: Carries `WRONG_QUALIFIER` (`enables` instead of `contributes_to`) propagated from `InterPro:IPR000711|InterPro:IPR020781` (`resource: INTERPRO`) and `UniProtKB` IEA projection; kept `ACCEPT` for action consistency with `IBA`/`ISO` `contributes_to` rows because holoenzyme rotary ATP synthase activity requires the OSCP stator clamp.
+- **Added `NEW` `GO:0005198` (`structural molecule activity`, `ISS` from `UniProtKB:P48047`, `PMID:37244256`)**: Captures the direct intrinsic stator-bridge molecular function shared across `PANTHER:PTHR11910` and `modules/mitochondrial_complex_v.yaml`.
+- **Over-annotations & Spurious Projections**:
+  - `GO:0005886` (`plasma membrane`, `IEA`/`ISO`) & `GO:0009986` (`cell surface`, `IEA`/`ISO`): `MARK_AS_OVER_ANNOTATED` (orthology projections of contested ectopic-F1Fo claims).
+  - `GO:0044877` (`protein-containing complex binding`, `IEA`/`ISO` from rat `Q06647`), `GO:0071320` (`cellular response to cAMP`), `GO:0071345` (`cellular response to cytokine stimulus`), and `GO:1903924` (`estradiol binding`, from pharmacological rat brain F1Fo-ATPase OSCP estradiol-inhibition assays): `MARK_AS_OVER_ANNOTATED`.
+  - `GO:0016020` (`membrane`, `IEA`): `TOO_GENERAL` (`GO:0005743` `mitochondrial inner membrane` is asserted).
+  - `GO:0005739` (`mitochondrion`, `HDA`/`IBA`/`IEA`/`ISO`): `ACCEPT` alongside `GO:0005743` per the root organelle policy (`projects/ORGANELLES.md`).
+  - `GO:0043209` (`myelin sheath`, `HDA PMID:17634366`): `REMOVE` (axonal/oligodendroglial mitochondrial co-purification in CNS myelin membrane proteomics).
+  - `GO:0016887` (`ATP hydrolysis activity`): `REMOVE` (non-catalytic stator subunit projected from rat `Q06647`).

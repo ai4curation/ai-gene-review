@@ -1,0 +1,19 @@
+# Human MCUR1
+
+Human MCUR1 associates with the pore-forming MCU protein. “To determine whether MCUR1 similarly interacts with MCU, Flag-tagged MCUR1 and GFP-tagged MCU were co-expressed and precipitated with Flag or GFP antibodies and immunoblotted with the reciprocal antibodies.” [PMID:23178883](https://pubmed.ncbi.nlm.nih.gov/23178883/) “MCUR1 was able to pull down MCU, and vice versa (Fig. 3e).” [PMID:23178883](https://pubmed.ncbi.nlm.nih.gov/23178883/)
+
+Tagged-protein immunoprecipitation in COS-7 cells identified MCU and EMRE as partners. “Next, we cotransfected MCUR1-V5 with MCU-Flag, MICU1-Flag, CCDC90B-Flag, EMRE-Flag, and LETM1-Flag in COS-7 cells.” [PMID:27184846](https://pubmed.ncbi.nlm.nih.gov/27184846/) “The immunoprecipitation with V5 antibody was able to pull down MCU, CCDC90B and EMRE-Flag proteins along with MCUR1 (Figure 2A, top left).” [PMID:27184846](https://pubmed.ncbi.nlm.nih.gov/27184846/)
+
+MCUR1 contributes to uniporter current. The HEK293 recordings controlled the electrical driving force and included a knockdown-resistant rescue. “To determine whether a reduction of ψm could fully account for the effects of MCUR1 on MCU-mediated Ca2+ uptake, we have directly measured MCU activity by recording MCU-mediated Ca2+ currents by patch clamp electrophysiology of mitoplasts (Fieni et al., 2012; Kirichok et al., 2004) isolated from wild-type HEK293 cells and HEK cells with MCUR1 knocked down (Figure 1).” [PMID:26445506](https://pubmed.ncbi.nlm.nih.gov/26445506/) “Stable knockdown of MCUR1 (by ~75%, Figures 1E and 1F) diminished mitochondrial Ca2+ uniporter Ca2+ currents by ~65% (Figures 1B and 1D), which were rescued by expression of an shRNAi-insensitive MCUR1 (Figures 1C and 1D).” [PMID:26445506](https://pubmed.ncbi.nlm.nih.gov/26445506/)
+
+Loss of MCUR1 can also impair respiratory-chain assembly. The human fibroblast finding identifies a separate mechanism by which uptake can fall. “Here we show that suppression of CCDC90A in human fibroblasts produces a specific cytochrome c oxidase (COX) assembly defect, resulting in decreased mitochondrial membrane potential and reduced mitochondrial calcium uptake capacity.” [PMID:25565209](https://pubmed.ncbi.nlm.nih.gov/25565209/)
+
+The head-domain binding experiment in the structural paper used MCUR1. “Using mitochondrial calcium uniporter regulator 1 (MCUR1), the functionally characterized paralog of CCDC90B, we study the role of individual domains, and find that the head interacts directly with the mitochondrial calcium uniporter (MCU) and is destabilized upon Ca2+ binding.” [PMID:30612859](https://pubmed.ncbi.nlm.nih.gov/30612859/)
+
+Mouse Mcur1 is the experimental SF11 donor for adaptor activity. “Here, we report that mouse cardiomyocytes and endothelial cells lacking MCU regulator 1 (MCUR1) have severely impaired [Ca(2+)]m uptake and IMCU current.” [PMID:27184846](https://pubmed.ncbi.nlm.nih.gov/27184846/) In the independently observed yeast phenotype, expression of human MCUR1 restored proline utilization. “Yeast cells lacking either Put6 or Put7 exhibit a pronounced defect in proline utilization, which can be corrected by the heterologous expression of human MCUR1.” [PMID:32978391](https://pubmed.ncbi.nlm.nih.gov/32978391/)
+
+Permeability transition is a downstream response to calcium loading. “Conversely, inhibiting MCUR1 in mammalian cells increased the Ca(2+) threshold for inducing permeability transition.” [PMID:26976564](https://pubmed.ncbi.nlm.nih.gov/26976564/)
+
+MitoCoP Table S1 group 8995 includes human Q96AQ8 and is classified as integral. MitoCarta3.0 assigns MCUR1 to the inner membrane. The accession-resolved records and replay commands are in [the family analysis](../../../interpro/panther/PTHR14360/bioinformatics/RESULTS.md).
+
+Manual literature review began on 22 December 2026 after the configured Perplexity provider was unavailable. Primary sources and source annotations were rechecked on 27 December.

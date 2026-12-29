@@ -18,6 +18,7 @@ from ai_gene_review.gocam_compartments import (
     oak_ancestor_fn,
     summarize,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 ROOT = Path(__file__).parent.parent
 MINI_GO = Path(__file__).parent / "input" / "go_cc_mini.obo"
@@ -131,7 +132,7 @@ def test_adjacency_is_symmetric_and_connected(cm):
 
 
 def _load(model_id: str) -> dict:
-    p = ROOT / "gocams" / model_id / f"{model_id}-src.yaml"
+    p = FROZEN_REPO / "gocams" / model_id / f"{model_id}-src.yaml"
     return yaml.safe_load(p.read_text())
 
 

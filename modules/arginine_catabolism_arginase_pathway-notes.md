@@ -107,3 +107,9 @@ Machine-readable evidence and route-check reports are in
 `.cache/module-audit-logs/arginase-module-independent-evidence.json` and
 `arginase-module-independent-logic.json`. No gene, tracker or source-cache
 content was edited in this integration QA.
+
+## P. berghei ANKA arginase
+
+PBANKA_0414800 (UniProtKB:A0A509AF89) is a PTHR43782:SF3 representative for the first reaction. The gene review records L-arginine hydrolysis to ornithine and urea. [ARG review](../genes/PLABA/ARG/ARG-ai-review.yaml)
+
+Olszewski et al. compared parasite arginase loss with wild-type and uninfected erythrocytes. PMID:19218089, Results, Figure 4A — “When cultured ex vivo, WT P. berghei exhibited high levels of ornithine generation, while ornithine generation by argKO parasites was indistinguishable from that of uninfected RBCs (Figure 4 A).” This comparison assigns the excess ornithine to parasite ARG. It does not measure urea-cycle completion or identify a downstream route from ornithine to proline or glutamate.

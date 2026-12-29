@@ -572,6 +572,14 @@ class SourceDefectCauseEnum(str, Enum):
     """
     The cited work shows the activity but not the biological context the term asserts. Typical case: a precomposed "X involved in Y" term (for example a channel activity involved in regulation of presynaptic membrane potential) annotated from a protein expressed in heterologous cells, which can support X but cannot reach Y. The correction is usually the plain activity term.
     """
+    BACKGROUND_CLAIM_CURATED = "BACKGROUND_CLAIM_CURATED"
+    """
+    The annotation rests on a statement the cited paper makes about earlier work (typically in its abstract or introduction, with a citation), not on any result the paper itself reports. The paper can be sound; it contains no experiment on this gene for this term. Pair with defect_type WRONG_REFERENCE; corrected_value is the primary paper the statement cites, when it can be identified.
+    """
+    OVERINTERPRETED_RESULT = "OVERINTERPRETED_RESULT"
+    """
+    The paper does report an experiment on this gene, but the annotation claims more than the result shows, e.g. a NOT drawn from a weak single-knockdown phenotype that a redundant paralog or homeolog masks, or a process term drawn from a marker change alone. Distinct from SPECULATION_AS_ASSERTION, where the source itself hedges.
+    """
     OTHER = "OTHER"
     UNKNOWN = "UNKNOWN"
 
@@ -1032,6 +1040,10 @@ identifiers preserve the source evidence; they are not inferred GO code mappings
     ECOCOLON0007744 = "ECO:0007744"
     """
     combinatorial computational and experimental evidence used in manual assertion
+    """
+    ECOCOLON0000312 = "ECO:0000312"
+    """
+    imported information used in manual assertion. Like ECO:0007744, this has no GAF letter code, so QuickGO serves such a row with a null goEvidence and a resource submitting GPAD can place it in a GOA file with the evidence-code column empty. See docs/goa-evidence.md.
     """
 
 
@@ -3701,30 +3713,26 @@ class SupportingTextInReference(ConfiguredBaseModel):
     A supporting text in a reference.
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review',
-         'slot_usage': {'full_text_request': {'description': 'Asks for this quote to '
-                                                             'be checked against the '
-                                                             'full text. The quote is '
+         'slot_usage': {'full_text_request': {'description': 'Asks someone with the '
+                                                             'full text to check a '
+                                                             'claim. The quote is '
                                                              'still checked against '
-                                                             'the cache: if it is not '
-                                                             'found and the cached '
-                                                             'record holds no full '
-                                                             'text, validation warns '
-                                                             'instead of failing. If '
-                                                             'the quote exactly '
-                                                             'matches a signed '
+                                                             'the cache, and one that '
+                                                             'is not found is an '
+                                                             'error; leave '
+                                                             'supporting_text out and '
+                                                             'use claims_to_check '
+                                                             'instead. If the quote '
+                                                             'exactly matches a signed '
                                                              'excerpt, or '
                                                              '(VERIFY_SNIPPET_IN_CONTEXT '
                                                              'only) validates against '
                                                              'cached full text, the '
                                                              'request is resolved and '
                                                              'validation says it can '
-                                                             'be removed. If the '
-                                                             'cached record holds full '
-                                                             'text and the quote is '
-                                                             'not in it, that is an '
-                                                             'error. A quote read from '
-                                                             'a PDF that cannot be '
-                                                             'cached belongs in '
+                                                             'be removed. A quote read '
+                                                             'from a PDF that cannot '
+                                                             'be cached belongs in '
                                                              'supporting_text_fulltext.',
                                               'name': 'full_text_request'}}})
 
@@ -3737,7 +3745,7 @@ class SupportingTextInReference(ConfiguredBaseModel):
          'implements': ['oa:exact'],
          'recommended': True} })
     supporting_text_fulltext: Optional[str] = Field(default=None, description="""Supporting text from the full-text PDF when the full text cannot be committed to the repository. This is an interim solution for cases where we have access to full text but cannot share it publicly. Unlike supporting_text, this field is not validated against cached publication text.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingTextInReference']} })
-    full_text_request: Optional[FullTextRequest] = Field(default=None, description="""Asks for this quote to be checked against the full text. The quote is still checked against the cache: if it is not found and the cached record holds no full text, validation warns instead of failing. If the quote exactly matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text, the request is resolved and validation says it can be removed. If the cached record holds full text and the quote is not in it, that is an error. A quote read from a PDF that cannot be cached belongs in supporting_text_fulltext.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingTextInReference']} })
+    full_text_request: Optional[FullTextRequest] = Field(default=None, description="""Asks someone with the full text to check a claim. The quote is still checked against the cache, and one that is not found is an error; leave supporting_text out and use claims_to_check instead. If the quote exactly matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text, the request is resolved and validation says it can be removed. A quote read from a PDF that cannot be cached belongs in supporting_text_fulltext.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingTextInReference']} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference'], 'recommended': True} })
     record_section: Optional[list[str]] = Field(default=None, description="""For a quote from a database record (currently a cached UniProt record: a flat file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`), the section(s) of the record the quote comes from, as the line code followed, where the line code has one, by its topic: the comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`), the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR` (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from different sections lists each once, in order. A quote whose text occurs in several sections (a short phrase found in both a keyword and a comment) has no established section and is left without a value. This is the database-record counterpart of `reference_section_type`, which describes manuscript sections. The value is derived from the cited file, so fill it with `just backfill-record-sections` rather than by hand; validation warns when a stated value disagrees with the cited file.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference']} })
 
