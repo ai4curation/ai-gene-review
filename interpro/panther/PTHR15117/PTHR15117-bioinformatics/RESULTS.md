@@ -4,7 +4,7 @@
 
 This analysis characterizes domain architecture, zinc-coordinating motifs, nucleosome-binding interface residues, and sequence truncations across all members of `PANTHER:PTHR15117` (*ATAXIN 7 RELATED*) to inform family-level node assessments (`PTHR15117-review.yaml`) and member gene reviews.
 
-**Non-circularity**: `analyze.py` reads **only** the release-pinned PANTHER 19.0 SQLite bundle (`.cache/panther_release/PANTHER19.0.sqlite`: phylogenetic tree topology, `.AN.fasta` alignment, full-length leaf sequences, and subfamily assignments) plus raw amino-acid sequences (`.cache/uniprot_seq/{Q9CZ05,Q3T136}.seq`, falling back to the raw `SQ` sequence block of committed `genes/{mouse/Atxn7l1/Atxn7l1,BOVIN/ATXN7L1/ATXN7L1}-uniprot.txt`) for the two short reviewed Swiss-Prot `PTHR15117:SF9` isoforms that InterPro's PANTHER HMM assigns to `PTHR15117:SF9` outside the 66-leaf reference tree (`mouse/Atxn7l1` `UniProtKB:Q9CZ05`, 146 aa; `BOVIN/ATXN7L1` `UniProtKB:Q3T136`, 145 aa). Zero GOA annotations, PAINT rows, or UniProt functional/feature/GO annotations are read.
+**Non-circularity**: `analyze.py` reads **only** the release-pinned PANTHER 19.0 SQLite bundle (`.cache/panther_release/PANTHER19.0.sqlite`: phylogenetic tree topology, `.AN.fasta` alignment, full-length leaf sequences, and subfamily assignments) plus raw amino-acid sequences (`.cache/uniprot_seq/{Q9CZ05,Q3T136}.seq`, falling back to the raw `SQ` sequence block of committed `genes/{mouse/Atxn7l1/Atxn7l1,BOVIN/ATXN7L1/ATXN7L1}-uniprot.txt`) for the two short reviewed Swiss-Prot `PTHR15117:SF9` gene models that InterPro's PANTHER HMM assigns to `PTHR15117:SF9` outside the 66-leaf reference tree (`mouse/Atxn7l1` `UniProtKB:Q9CZ05`, 146 aa; `BOVIN/ATXN7L1` `UniProtKB:Q3T136`, 145 aa). Zero GOA annotations, PAINT rows, or UniProt functional/feature/GO annotations are read.
 
 Reproduce deterministically from the repository root:
 
@@ -14,11 +14,11 @@ uv run python interpro/panther/PTHR15117/PTHR15117-bioinformatics/analyze.py
 
 ---
 
-## 2. Phylogenetic Structure (`PANTHER 19.0`, 66 Tree Leaves + 2 Out-of-Tree Short Swiss-Prot `SF9` Isoforms)
+## 2. Phylogenetic Structure (`PANTHER 19.0`, 66 Tree Leaves + 2 Out-of-Tree Short Swiss-Prot `SF9` Gene Models)
 
 The PANTHER 19.0 tree for `PTHR15117` comprises **66 leaves across 27 species** rooted at speciation node `PANTHER:PTN001031559` (*Eumetazoa*). Basal chordate/vertebrate duplication node `PANTHER:PTN000387799` (`AN4`, 2R whole-genome duplication prior to *Euteleostomi*, 59 leaves) splits the vertebrate repertoire into three monophyletic Euteleostomi ohnolog subfamilies above a paraphyletic pre-2R invertebrate/cephalochordate grade:
 
-| Subfamily | Official PANTHER Label | Clade Root (`PTN`) | Tree Leaves | Out-of-Tree Swiss-Prot | Taxonomic Span |
+| Subfamily | Official PANTHER Label | Clade Root (`PTN`) | Tree Leaves | Out-of-Tree Swiss-Prot Entries | Taxonomic Span |
 |---|---|---|---:|---:|---|
 | `PTHR15117:SF2` | `ATAXIN-7` | `PTN002688728` (*Euteleostomi*) | 21 | 0 | Jawed vertebrates (mammals, birds, *Anolis*, *Xenopus*, teleosts, *Lepisosteus*) |
 | `PTHR15117:SF5` | `ATAXIN-7-LIKE PROTEIN 2` | `PTN004468563` (*Euteleostomi*) | 19 | 0 | Jawed vertebrates (mammals, birds, *Anolis*, teleosts, *Lepisosteus*; lost in *Xenopus*) |
@@ -38,7 +38,7 @@ Full-length vertebrate `ATXN7` (`O15265`) is a soluble, predominantly intrinsica
    - **Subfamily remodeling**:
      - `SF2` (`ATAXIN-7`, `n=21`): **21/21** retain an intact 4-ligand module (`20/21` `intact_C3H` with `C139-X10-C150-X2-C153-X11-H165`, including `CHCCHY` in mammals/birds/reptiles, `CYCCHY` in *Xenopus*, and `CQCCHY` in teleosts/`Lepisosteus` such as `DANRE` `E7F640` `103,106,114,117,129,130`; plus `1/21` `CHCCHC` in rat TrEMBL `A0A8I5ZME5`).
      - `SF5` (`ATAXIN-7-LIKE PROTEIN 2`, `n=19`): **17/19** carry `CHCCHC` (`intact_CHCC_HC`, e.g. human `Q5T6C5` `72,75,83,86,98,99` and mouse `Q8C8K6` `14,17,25,28,40,41`), `1/19` carries `YHCCHC` (`ORYLA` `H2M3I3`), and `1/19` carries `YQCCHC` (`DANRE` `A0A8M2BK86`).
-     - `SF9` (`ATAXIN-7-LIKE PROTEIN 1`, `n=19` tree + `2` short Swiss-Prot): **13/19** tree leaves and **both** short reviewed Swiss-Prot isoforms (`mouse/Atxn7l1` `Q9CZ05`, `BOVIN/ATXN7L1` `Q3T136`) substitute `Cys139 -> Tyr` (`Tyr91`) while gaining an adjacent `Cys` at the `Tyr166` equivalent (`Cys118`), yielding a conserved **`YHCCHC`** signature (`His94`, `Cys102`, `Cys105`, `His117`, `Cys118` in `Q9ULK2`, `Q9CZ05`, and `Q3T136`)! Four mammalian Ensembl TrEMBL entries (`H2QV75`, `G3QKA5`, `F1N344`, `F7D4F1`) are 5'-truncated downstream of Block I, `MONDO` `F6VHU3` retains `CHCCHC`, and `ORYLA` `A0A3B3HBE2` has `FLCCHY` (`3/4` ligands).
+     - `SF9` (`ATAXIN-7-LIKE PROTEIN 1`, `n=19` tree + `2` short Swiss-Prot): **13/19** tree leaves and **both** out-of-tree short reviewed Swiss-Prot gene models (`mouse/Atxn7l1` `Q9CZ05`, `BOVIN/ATXN7L1` `Q3T136`) substitute `Cys139 -> Tyr` (`Tyr91`) while gaining an adjacent `Cys` at the `Tyr166` equivalent (`Cys118`), yielding a conserved **`YHCCHC`** signature (`His94`, `Cys102`, `Cys105`, `His117`, `Cys118` in `Q9ULK2`, `Q9CZ05`, and `Q3T136`)! Four mammalian Ensembl TrEMBL entries (`H2QV75`, `G3QKA5`, `F1N344`, `F7D4F1`) are 5'-truncated downstream of Block I, `MONDO` `F6VHU3` retains `CHCCHC`, and `ORYLA` `A0A3B3HBE2` has `FLCCHY` (`3/4` ligands).
      - `SF24` (`n=7`): `4/7` retain `intact_C3H` (`A7RK03`, `A0A7M7RAH3`, `A7UUG3`, `E9H9Y6`), `1/7` is N-terminally truncated (`B7PIK1`), and `2/7` diverge at the first ligand (`A0A9J7L4H8` `RECCHI`, `T1F3E4` `YHNESK`).
 
 2. **Block II — Central `SCA7` atypical C3H zinc finger & nucleosome-binding elbow (`O15265` `330–401`, `PDB:2KKR`)**:

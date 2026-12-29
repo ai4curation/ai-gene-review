@@ -13,7 +13,7 @@
 
 ### Existing GOA Annotations & PAINT Propagation
 - `ATXN7L2-goa.tsv` has **0 GO annotations** (`DR   PAN-GO; Q5T6C5; 0 GO annotations based on evolutionary models.`; `DR   Pharos; Q5T6C5; Tdark.`).
-- In `PTHR15117-paint.tsv`, PAINT placed `GO:0030674` (`protein-macromolecule adaptor activity`) at the Eumetazoa family root `PTN001031559` from human `ATXN7` (`O15265`), though PAN-GO/GOA did not emit an IBA onto `Q5T6C5`; `PTHR15117-review.yaml` marks that root IBD `NEEDS_PRUNING` (`ADD_IRD` at `PANTHER:PTN004468563` for `PTHR15117:SF5`, alongside `ADD_IRD` at `PANTHER:PTN002688712` for `PTHR15117:SF9`).
+- In `PTHR15117-paint.tsv`, PAINT placed `GO:0030674` (`protein-macromolecule adaptor activity`) at the Eumetazoa family root `PTN001031559` from human `ATXN7` (`O15265`), though PAN-GO/GOA did not emit an IBA onto `Q5T6C5`; `PTHR15117-review.yaml` marks that root IBD `NEEDS_PRUNING` with `ADD_IRD` at `PANTHER:PTN004468563` for `PTHR15117:SF5` (while leaving `PTHR15117:SF9` unpruned as an open experimental question).
 
 ### Audit of External Provider Deep Research (`ATXN7L2-deep-research-affinage.md`)
 - Affinage (`faith_pct: 100.0`, `n_discoveries: 2`, `citation_count: 2`) reports zero molecular activity, localization, pathway, partner, or complex groundings.
