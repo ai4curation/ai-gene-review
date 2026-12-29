@@ -23,10 +23,24 @@ permissions:
 
 jobs:
   guard-comment:
-    # GitHub App authors are always "<slug>[bot]" and the gate trusts them
-    # unconditionally, so skip before taking a runner: our review bot alone
-    # otherwise queues hundreds of no-op jobs during bulk PR campaigns.
-    if: ${{ !endsWith(github.event.comment.user.login, '[bot]') }}
+    # Skip before taking a runner when the gate would trust the author
+    # unconditionally, so the job could only log "trusted" and exit:
+    # - GitHub App authors, always "<slug>[bot]": our review bot alone otherwise
+    #   queues hundreds of no-op jobs during bulk PR campaigns.
+    # - The repo controllers in .github/ai-controllers.json, which the gate
+    #   trusts before any permission lookup (while that file loads; its
+    #   fallback is cmungall alone). Agents commenting as a controller queued
+    #   dozens of no-op jobs an hour. An `if:` cannot read files, so the list
+    #   is repeated here; tests/test_guard_workflows.py fails if it names
+    #   anyone not in ai-controllers.json. A controller missing from it only
+    #   costs a no-op run.
+    # Collaborators with triage-or-better permission are also trusted by the
+    # gate, but that needs an API call. author_association cannot stand in for
+    # it (a read-only MEMBER or COLLABORATOR is untrusted), so they still run.
+    if: >-
+      ${{ !endsWith(github.event.comment.user.login, '[bot]') &&
+          !contains(fromJSON('["cmungall","balhoff","caufieldjh","kevinschaper"]'),
+                    github.event.comment.user.login) }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout the trust gate from the default branch

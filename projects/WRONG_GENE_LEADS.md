@@ -2,8 +2,9 @@
 title: "Wrong-Gene Leads"
 maturity: IN_PROGRESS
 tags: [PIPELINE]
-species: [human, ECOLI, ARATH, DICDI, DROME, mouse, SCHPO]
-genes: [CSGALNACT1, ARHGDIB, traB, PAPSS1, FLNC, SOCS3, NLRP3, AURKC, POFUT1, tagC, AHK2, GLN2, SYP121, BEH2, CYP71A12, statA, PARD6B, DLG3, GNAQ, JAK1, PPP3CA, AP2M1, Rbpj, EloC, Med, Septin1, Septin2, Septin4, ADAM17, ALDOB, spz, rl, ttv__Q9V730, rad21, ABCB7, ABL1, ACVR2A, CACNB2, CHRNB1, CDK1, BDKRB1, CHD4, CDK16, CAMK2A, BAX, COQ8B, CHRNB4, CNGA1, CNGB1, CNGB3, COL1A2, EZH2, CUL1]
+species: [human, ECOLI, ARATH, DICDI, DROME, mouse, SCHPO, rat, DANRE, ORYSJ, BACSU, IXOSC]
+genes: [CSGALNACT1, ARHGDIB, traB, PAPSS1, FLNC, SOCS3, NLRP3, AURKC, POFUT1, tagC, AHK2, GLN2, SYP121, BEH2, CYP71A12, statA, PARD6B, DLG3, GNAQ, JAK1, PPP3CA, AP2M1, Rbpj, EloC, Med, Septin1, Septin2, Septin4, ADAM17, ALDOB, spz, rl, ttv__Q9V730, rad21, ABCB7, ABL1, ACVR2A, CACNB2, CHRNB1, CDK1, BDKRB1, CHD4, CDK16, CAMK2A, BAX, COQ8B, CHRNB4, CNGA1, CNGB1, CNGB3, COL1A2, EZH2, CUL1, Dusp21, ALDOA, JAK2, SRPRB, ARATH/AGO1, ARR5, CCA1, ERS1, FRK1, HSP17.7, HSP17.6A, MLO2, MYB34, RGA, tbx5a, CycA__P14785, GstO1, GstO2, Prx4, RfC4, MADS3, RXRA, IP6K1, BRCC3, PAK1, PPP3R1, ARRB2, BMP4, GSK3B, HIF1A, Ccnt1, RAC1, TNFAIP3, ROCK2, ACTN1, ARID5A, ARID5B, ATG16L2, SNAI1, ASF1B, CDC42BPB, ACTN2, ADCY6, ARRB1, APOE, ANK2, ATP10B, ATP2A2, CYTLG, ARF5, ARATH/CRY2, IAA12, divIVA]
+index_group: CROSS_CUTTING
 ---
 
 # Wrong-Gene Leads
@@ -67,6 +68,8 @@ protein *can* do what it is annotated with, this asks whether the cited paper wa
    | The cached title and abstract do not name the annotated gene | +2 |
    | The cached title or abstract names the annotated gene | −3 |
    | The same term from the same paper and source is on 4 or more local gene folders | −2 |
+   | Otherwise, it is on a local paralog (same PANTHER family and species) that does not cite the paper | −2 |
+   | The annotated protein's own UniProt entry is unreviewed | −3 |
 
    The name check matters because papers often study several members of a family; a
    paper whose abstract names the annotated gene probably did study it. ARHGDIB's
@@ -95,7 +98,21 @@ protein *can* do what it is annotated with, this asks whether the cited paper wa
    The last signal marks complex-wide and list annotations: ComplexPortal giving one
    term to every subunit, or a proteomics paper annotated to every protein it found.
    It counts the gene folders in the sweep (every folder in a default run), so it
-   undercounts for complexes whose subunits are not reviewed here.
+   undercounts for complexes whose subunits are not reviewed here. The paralog signal
+   catches the small families that fall under that threshold (the Omega GSTs). It
+   ignores a paralog that cites the paper itself, because that copy is the row on the
+   right gene, which is evidence for the lead (CNGA3 beside CNGB3), not against it.
+
+   An unreviewed entry cites few papers beyond its own sequence submissions, so its
+   not citing a paper says little; every unreviewed top-tier lead in the seventh batch
+   was a false positive.
+
+5. Label each lead `evidence_code` or `wrong_gene` in the `lead_kind` column. A
+   direct-assay row (EXP, IDA, IPI, IMP, IGI, IEP) whose paper is cited by the same
+   gene in another species most likely reports an experiment on that ortholog (a
+   crystal of human SRα with mouse SRβ), so it is first a `WRONG_EVIDENCE_CODE`
+   question. This is a guess to check, not a verdict: mouse Rbpj's confirmed wrong-gene
+   row is labelled `evidence_code` because the human ortholog's entry cites its paper.
 
 The report is written to `reports/wrong-gene-leads/leads.tsv`. It is generated and
 git-ignored, never committed, because it aggregates every review. It joins each lead
@@ -180,7 +197,7 @@ where available:
 | ARATH/SYP121 | plasma membrane (TAS, TIGR) | **Wrong reference.** The cached full text never mentions SYP121, SYR1, PEN1 or At3g11820. The location is true; `WRONG_REFERENCE` / `CHECK`. |
 | ARATH/BEH2, ARATH/CYP71A12, DICDI/statA | TAS, IEP, IDA | **Query.** The abstracts concern BZR1, CYP71A13 and STATc respectively; full text unavailable. `WRONG_REFERENCE` / `CHECK` / `SUSPECTED`; actions unchanged. |
 | rat/Dusp21, ARATH/ERS1, ARATH/FRK1, ARATH/ARR5, DANRE/tbx5a | various | **False positives.** The papers study DSP21 directly, all five ethylene receptor isoforms, the FRK1 marker gene, the ARR5 cytokinin marker, and Tbx5 DNA binding by gel-shift assay (in the full text). |
-| human/ALDOA, ARATH/AGO1, ARATH/CCA1, ARATH/HSP17.7, ARATH/MLO2, ARATH/MYB34, ARATH/RGA | various | **No change.** An ortholog paper (rabbit aldolase), multi-gene papers whose abstracts do not settle it (AGO1, CCA1, a possible HSP17.6A/17.7 nomenclature mix-up), a family-wide statement (MLO), a gene discussed in the full text (MYB34), and a row the review already removes (RGA). |
+| human/ALDOA, ARATH/AGO1, ARATH/CCA1, ARATH/HSP17.7, ARATH/MLO2, ARATH/MYB34, ARATH/RGA | various | **No change.** An ortholog paper (rabbit aldolase), multi-gene papers whose abstracts do not settle it (ARATH/AGO1, CCA1, a possible HSP17.6A/17.7 nomenclature mix-up), a family-wide statement (MLO), a gene discussed in the full text (MYB34), and a row the review already removes (RGA). |
 
 Across both batches (26 leads): 3 rows are confirmed or probable wrong-gene
 annotations (PAPSS1, tagC, AHK2), 1 is a wrong evidence code (POFUT1), 2 are wrong
@@ -372,6 +389,143 @@ Across all six batches (106 leads): 18 wrong-gene annotations, 4 wrong evidence 
 references, 18 queries pending full text, and 58 false positives or no change (genes, each
 counted once under its most severe outcome). No action was changed on an abstract alone.
 
+## Seventh lead review (2026-11-17)
+
+A fresh sweep on current main found 11,243 leads in 3,082 genes, with 394 rows in the top
+tier. The next 20 genes were taken the same way. Few unchecked human genes remain in the top
+tier, so this batch is mostly other organisms: 3 human, 1 rat, 9 Arabidopsis, 5 fly, 1
+zebrafish and 1 rice. It is the first batch under the 2026-11-16 ruling that an annotation
+pattern is a lead, never the proof: a wrong gene is asserted only when the whole paper was
+read or the error is plain from the abstract or the record.
+
+| Gene | Row | Outcome |
+|---|---|---|
+| human/SRPRB | SRP receptor complex EXP (ComplexPortal) | **Probable wrong evidence code.** The paper's crystal, PDB 2FH5, pairs human SRα with mouse SRβ (P47758), so on this paper the human SRPRB row is an ortholog inference. `WRONG_EVIDENCE_CODE` / `CHECK`, `PROBABLE`; the membership claim is true and stays ACCEPT. (Separately, the review's two generic membrane rows move from KEEP_AS_NON_CORE to TOO_GENERAL, matching their reason.) |
+| human/ALDOA | tubulin binding TAS (BHF-UCL) | **Query.** The WASP-binding paper's abstract does not mention tubulin, but a TAS needs only an author statement, which could be in the unread full text. `WRONG_REFERENCE` / `CHECK`, `SUSPECTED`. The review's flat "does not establish" wording and its `MISCITED` reference verdict are softened to match an abstract-only check, and the action moves from MARK_AS_OVER_ANNOTATED to **UNDECIDED**, since nothing else in the row argued the term overshoots. |
+| ARATH/FRK1 | defense response to bacterium IDA (TAIR) | **Query.** FRK1 is the paper's MAMP marker gene, and UniProt gave the other marker genes IEP rows, so the observation is probably induction (IEP). `WRONG_EVIDENCE_CODE` / `CHECK`, `SUSPECTED`; the review was already UNDECIDED on this argument. |
+| DROME/RfC4 | three TAS rows (FlyBase) | **Query.** The abstract names no RfC4 and describes only the fly large subunit, Gnf1, which has no row from the paper; but the TAS matches the abstract's statement about the whole RF-C complex. `WRONG_GENE_PRODUCT` / `CHECK`, `SUSPECTED`, Gnf1 named as a candidate only. |
+| ARATH/HSP17.7, CCA1, ERS1, ARATH/AGO1, ARR5, MLO2, MYB34, RGA; DROME/CycA, GstO1, GstO2, Prx4; rat/Dusp21; human/JAK2; DANRE/tbx5a; ORYSJ/MADS3 | various | **False positives.** Most name the gene only in the full text ("CCA1-OX", "TAP-RGA", "ATR1 / Myb34", "Tbx5", CG numbers for the GSTs, "dPrx4"), by a family name ("Jak-Tyk kinases", "aldolase", "the five receptor isoforms", "AtMLO gene family"), by a form without the U ("DSP21"), or by a historical synonym ("At-HSP17.6A"). The rest are rows a resource made deliberately across a family or a figure on one day (type-A ARRs, Omega GSTs, the four peroxiredoxins, AgBase's floral MADS genes). CCA1's quote, which was only the paper's title, now quotes the Figure 6 result. |
+
+So of 20 leads: none is a wrong-gene annotation, 1 is a probable wrong evidence code (SRPRB),
+3 are queries (ALDOA, FRK1, RfC4), and 16 are false positives.
+
+**A side lead.** Checking HSP17.7 turned up the reverse case. The HSP17.7 paper (PMID:11576425)
+defines its protein in the abstract as "the cytosolic class II smHSP in Arabidopsis thaliana
+(At-HSP17.6A)", and TAIR annotated it on HSP17.7 (O81822, class II), whose ENA mRNA is titled
+heat shock protein 17.6A. UniProt cites the paper on Q9XIE3, a class I sHSP that UniProt named
+HSP17.6A, and five UniProt rows from it sit on that protein. They now carry a
+`WRONG_GENE_PRODUCT` / `CHECK` query (`PROBABLE`) in the HSP17.6A review, naming O81822 as the
+likely protein; the other class II gene (P29830) is not excluded from the abstract. The
+review no longer relies on the paper for any claim about Q9XIE3: those rows, its core function
+and its description now rest on the family-level evidence, and the reference is marked
+`MISCITED`. The osmotic stress row, whose only other support relays the same paper, moves
+to UNDECIDED. This lead
+is not counted in the tallies, since it was not one of the 20.
+
+**Why the yield fell.** Outside human, the gene's own UniProt entry is often unreviewed
+(Dusp21, GstO1, GstO2, Prx4) and cites no papers, so "the own entry does not cite it" says
+little. And small families annotated together from one paper (three Omega GSTs, four
+peroxiredoxins) fall below the four-folder shared-row threshold.
+
+Across all seven batches (126 leads, each gene counted once under its most severe outcome): 18
+wrong-gene annotations, 5 wrong evidence codes, 8 wrong references, 21 queries pending full
+text, and 74 false positives or no change. No action was changed to REMOVE or MODIFY on an
+abstract alone.
+
+## Detector fixes (2026-11-23)
+
+The three fixes the seventh batch proposed are in the scoring above: the unreviewed-entry
+and local-paralog penalties, and the `lead_kind` column. They were checked against a sweep
+of current main (11,078 leads present in both runs) and against every review row that
+carries a `WRONG_GENE_PRODUCT` or `WRONG_EVIDENCE_CODE` source defect.
+
+| | Before | After |
+|---|---|---|
+| Top-tier rows (score 6 or more) | 389 | 293 |
+| Top-tier genes | 210 | 180 |
+| Recorded wrong-gene or evidence-code rows leaving the top tier | | 1 of 127 |
+
+- The one recorded row to leave is DROME/EloC's `WRONG_EVIDENCE_CODE` query (`SUSPECTED`),
+  whose own entry is unreviewed. All 90 recorded `WRONG_GENE_PRODUCT` rows stay.
+- Of the 96 rows that leave, 82 are on genes not yet checked. Of the other 14, 8 are on
+  genes earlier batches found to be false positives (Dusp21, GstO1, GstO2, Prx4, JAK2,
+  PARD6B), 1 is EloC's query, and 5 are other rows of CHRNB4 and JAK1, whose recorded
+  defects sit on rows that stay.
+- A first version applied the paralog penalty to any local paralog carrying the row. It
+  pushed 8 recorded wrong-gene rows out of the top tier (CNGB3, CNGA1, CHRNB1, CHD4,
+  ADAM17, DLG3), all cases where the right gene carries the same row and cites the
+  paper. The penalty now skips a paralog that cites the paper, and counts only a carrier
+  in the same species: a same-family folder in another species is an ortholog, whose
+  copy of the row is the `evidence_code` case.
+- 594 leads are `evidence_code`, 28 of them in the top tier. Of the recorded defects, 12
+  `WRONG_EVIDENCE_CODE` rows are labelled `evidence_code` and 24 are not: those are
+  mostly family-level conclusions applied to a paralog (COQ8B) or rows whose ortholog
+  entry does not cite the paper, which the label cannot see.
+
+The mixed-species structure check (citing entries that are exactly a PDB entry's chains)
+was not built. The `evidence_code` label already catches SRPRB, since the mouse SRβ entry
+cites the paper, without a PDB lookup.
+
+## Evidence-code batch (2026-12-22)
+
+The 28 top-tier `evidence_code` leads named in the detector fixes ask a different question
+from the wrong-gene leads: the row's paper is cited by the same gene's UniProt entry in
+another species, so the question is which species' protein the experiment used. A fresh
+sweep had 44 such rows in the top tier; 10 already carried a source defect, leaving 34 rows
+in 16 genes (15 human, 1 mouse).
+
+| Gene | Row | Outcome |
+|---|---|---|
+| RXRA | IPI (ComplexPortal) | **Wrong evidence code** (`CONFIRMED`). The cached methods and PDB 3A9E pair human RARα with the mouse RXRα ligand-binding domain. ISS from P28700 is named as the corrected code; the request stays `CHECK`, because ComplexPortal annotated both the human and the mouse complex from this paper. |
+| IP6K1 | 2 IDA rows (UniProt) | **Probable wrong evidence code.** UniProt identifies the paper's clones as mouse InsP6K1 and human InsP6K2, and records human IP6K1's catalytic activity by similarity to the mouse protein. |
+| BRCC3 | 2 IDA rows (UniProt) | **Probable wrong evidence code.** The paper is a mouse NLRP3 knock-in study; the human entry gives the function by similarity, and only the mouse entry cites the paper. |
+| PAK1 | EXP (Reactome) | **Probable wrong evidence code.** The abstract's "alpha- and betaPAK" are rat Pak1 and Pak3. |
+| PPP3R1 | IPI (BHF-UCL) | **Probable wrong evidence code.** Calcineurin B came from a mouse cardiac library. The proteins are identical in sequence, so only the code is in question. |
+| ARRB2 | 2 IDA rows (UniProt) | **Query** on the evidence code (`SUSPECTED`). The β-arrestin experiments are in hamster CHO cells and rat cardiomyocytes. |
+| AP2M1, BMP4, GSK3B, HIF1A, mouse/Ccnt1 | various | **Species correct.** HIF1A's ChIP and siRNA were in human cells, and MGI split Ccnt1's rows from its paper by species. |
+| RAC1 | SynGO rows | **Convention.** SynGO annotates the species studied and maps the annotation to the human ortholog, as it documents. |
+| TNFAIP3 | rows from PMID:11389905 | **Already withdrawn upstream.** QuickGO no longer has any rows from the paper; the local GOA copy is stale. |
+| ROCK2, PPP3CA, JAK1 | various | **Not recorded.** Their only signal is which UniProt entry cites the paper, which the 2026-11-16 ruling treats as a lead, not grounds for a query. |
+
+So of 16 genes: 5 probable or confirmed wrong evidence codes, 1 evidence-code query, and 10
+with no defect (9 rows recorded in all, every one `WRONG_EVIDENCE_CODE` / `CHECK`). No action
+changed: each claim is true of the human gene on other evidence, so the reasons only note that
+this row's paper used the ortholog.
+
+## Eighth lead review (2026-12-22)
+
+A fresh sweep on current main found 377 top-tier rows on 133 genes not yet checked. This
+batch took the next 20 by score (33 rows). A reviewer pass found two of the first draft's
+wrong-gene claims were ComplexPortal paralog-variant complexes, curated on purpose, and they
+were withdrawn or recast before merge.
+
+| Gene | Row | Outcome |
+|---|---|---|
+| ACTN1 | vinculin binding IPI (UniProt) | **Probable wrong gene.** The paper's "residues 731 to 760" peptide is ACTN4 numbering (ACTN1 carries the same 30 residues at 712–741, and its isoforms differ only from residue 761), and only ACTN4's entry cites the paper. Candidate O43707; the row stays ACCEPT because the peptide is identical in ACTN1. |
+| ARID5A | sequence-specific DNA binding IDA (NTNU_SB) | **Probable wrong gene.** The paper's ARID5 representative was MRF2 (ARID5B), and its Methods list no ARID5A construct (full text read). Candidate Q14865. |
+| ARID5B | negative regulation of transcription by Pol II IDA (NTNU_SB) | **Probable wrong gene.** UniProt cites the 1996 MRF paper on ARID5A (MRF-1), not on ARID5B; abstract only. Candidate Q03989. With ARID5A, this looks like a reciprocal swap of references between the paralogs, and both defects say so. |
+| ATG16L2 | Atg12-Atg5-Atg16 complex IPI (ComplexPortal) | **Query on the reference** (`WRONG_REFERENCE`, `SUSPECTED`, record CPX-354). The row projects ComplexPortal's own ATG16L2 complex, so the gene is right, but the cited structure paper is of ATG16L1 and never mentions ATG16L2. |
+| SNAI1 | pericentric heterochromatin IDA (UniProt) | **Query** on the evidence code (`SUSPECTED`). The abstract places the work in mouse, and UniProt made the same row on mouse Snai1. |
+| ASF1B, CDC42BPB, ACTN2, ADCY6, ARRB1, APOE, ANK2, ATP10B, ATP2A2, IXOSC/CYTLG, ARATH/ARF5, ARATH/CRY2, ARATH/IAA12, BACSU/divIVA | various | **False positives.** The paper names the gene by a short name (MRCK beta, AC6, ankyrinB), studies a set the resource annotated deliberately (IntAct two-hybrid matrices, ComplexPortal paralog-variant complexes such as the ASF1A/ASF1B importin pair CPX-26612/CPX-26613, reciprocal UniProt rows), or the "paralog" is a duplicate entry for the same locus (tick sialostatin L). |
+| DROME/ttv__Q9V730 | IMP | Already carries a `WRONG_REFERENCE` query; no change. |
+
+So of 20 genes: 3 probable wrong-gene annotations, 2 queries, 14 false positives, and 1
+already recorded.
+
+**ComplexPortal paralog variants.** ComplexPortal curates a separate complex for each
+paralog (CPX-354 for ATG16L2 beside CPX-200 for ATG16L1), and projects each to GO on the
+same day from the same paper. A same-day row on the paralog is then the signature of that
+practice, not a slip. The gene's own `DR ComplexPortal` line shows this before any paper is
+read, so the detector could down-weight leads whose row comes from a complex that names the
+gene.
+
+Across all nine batches (158 leads, each gene counted once under its most severe outcome; the
+three evidence-code genes already checked in earlier batches and the eighth batch's
+already-recorded DROME/ttv__Q9V730 are not counted again): 21
+wrong-gene annotations, 10 wrong evidence codes, 8 wrong references, 24 queries pending full
+text, and 95 false positives or no change. No action was changed to REMOVE or MODIFY on an
+abstract alone.
+
 ## Limitations
 
 - **UniProt citation is incomplete.** An entry not citing a paper does not mean the
@@ -403,6 +557,5 @@ counted once under its most severe outcome). No action was changed on an abstrac
   cases as `WRONG_GENE_PRODUCT` source defects in the gene reviews.
 - Consider scoring IPI rows separately, or requiring that the abstract names a citing
   entry's gene.
-- Report the same-gene-other-species signal separately: a direct evidence code (IDA)
-  on a human protein from a paper on the bovine or mouse ortholog is an evidence-code
-  question (`WRONG_EVIDENCE_CODE`), not a wrong gene.
+- Down-weight leads whose row comes from a ComplexPortal complex that names the gene in
+  its own `DR ComplexPortal` line (see the eighth batch).

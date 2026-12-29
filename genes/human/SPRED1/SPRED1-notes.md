@@ -31,3 +31,13 @@ Context: reviewed as a negative regulator of Ras-ERK signalling (Sprouty/SPRED f
 - GO:0043408 regulation of MAPK cascade (TAS) MODIFY -> GO:0070373.
 - NEW: GO:0043495 protein-membrane adaptor activity; GO:0046580 negative regulation of Ras protein signal transduction (comparators SPRY1/SPRY2/SPRY4 IBA and NF1 IEA carry it; SPRED1 is in separate PANTHER family PTHR11202).
 - Deep research (falcon) agrees: [file:human/SPRED1/SPRED1-deep-research-falcon.md "SPRED1 therefore has no catalytic reaction, enzyme substrate specificity or transport substrate of its own."]
+
+## 2026-12-07: small-GTPase BP branch rework
+
+Under cmungall's practical option-C policy for go-ontology#20864, the proposed
+`GO:0046580 negative regulation of Ras protein signal transduction` row is no longer
+needed. SPRED1 truly recruits NF1 to Ras at the plasma membrane and reduces Ras-GTP,
+but the family-level Ras bucket is being dropped rather than proposed as a new BP;
+`GO:0070373 negative regulation of ERK1 and ERK2 cascade` already captures the
+concrete downstream output in this review. The Ras/NF1 step remains part of the
+protein-membrane adaptor core-function prose.

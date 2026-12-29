@@ -1,16 +1,19 @@
 """CLI interface for ai-gene-review."""
 
+import multiprocessing
 import re
 import shlex
 import shutil
 import subprocess
+import sys
 import time
+from functools import partial
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, List, Optional
 
 import typer
-from typing_extensions import Annotated
+from typing_extensions import Annotated, assert_never
 
 if TYPE_CHECKING:
     from ai_gene_review.etl.arba_match import RuleMatch
@@ -39,36 +42,26 @@ from ai_gene_review.validation import (
     validate_gene_review,
     ValidationSeverity,
 )
+from ai_gene_review.defense_go import DEFAULT_SOURCE_METHOD as DEFENSE_DEFAULT_SOURCE_METHOD
 from ai_gene_review.validation.goa_validator import GOAValidator
 from ai_gene_review.validation.validator import get_project_root, get_schema_path
 from ai_gene_review.draw import ReviewVisualizer
+from aigr_benchmark.cli import benchmark_app
 from ai_gene_review.litscan.cli import litscan_app
-from ai_gene_review.tools.audit_fulltext_flags import audit as audit_flags
+from ai_gene_review.shadow_issues.cli import shadow_issues_app
+from ai_gene_review.sequence_read.cli import sequence_read_app
+from ai_gene_review.alphafold.cli import alphafold_app
+from ai_gene_review.tools.full_text_requests import app as full_text_requests_app
+from ai_gene_review.history_effort.cli import history_effort_app
 
 app = typer.Typer(help="ai-gene-review: Gene data ETL and review tool.")
 app.add_typer(litscan_app, name="litscan")
-
-
-@app.command()
-def audit_fulltext_flags(
-    repo_root: Path = typer.Option(Path("."), help="Repository root."),
-    gene_dir: List[Path] = typer.Option(
-        None, help="Limit to specific gene directories; defaults to all of genes/."
-    ),
-    fix: bool = typer.Option(False, "--fix", help="Remove the stale flags, not just report."),
-) -> None:
-    """Report references flagged full_text_unavailable whose cached publication has full text.
-
-    No validator compares that pair, and the flag discourages extracting the evidence an
-    annotation needs, so the defect is silent. A stale flag on a reference with zero findings
-    is the signature: the flag suppressed the extraction. Exits non-zero if any remain.
-    """
-    try:
-        code = audit_flags(repo_root, gene_dir, fix, echo=typer.echo)
-    except FileNotFoundError as exc:
-        raise typer.BadParameter(str(exc)) from exc
-    if code:
-        raise typer.Exit(code=code)
+app.add_typer(benchmark_app, name="benchmark")
+app.add_typer(shadow_issues_app, name="shadow-issues")
+app.add_typer(sequence_read_app, name="sequence-read")
+app.add_typer(alphafold_app, name="alphafold")
+app.add_typer(full_text_requests_app, name="full-text-requests")
+app.add_typer(history_effort_app, name="history-effort")
 
 
 @app.command()
@@ -740,6 +733,15 @@ def _validate_rule_review_cli(
     return report
 
 
+def _prepare_gene_review_worker(check_ontology: bool) -> None:
+    """In a worker process, open the GO database afresh instead of sharing the parent's handle."""
+    from ai_gene_review.validation.action_consistency import go_ancestors
+
+    if check_ontology and multiprocessing.parent_process() is not None:
+        go_ancestors.cache_clear()
+        go_ancestors().load()
+
+
 def _validate_multiple_files_cli(
     yaml_files: list[Path],
     schema_path: Path,
@@ -752,61 +754,35 @@ def _validate_multiple_files_cli(
     show_timing: bool = False,
     check_ontology: bool = False,
 ) -> BatchValidationReport:
-    batch_report = BatchValidationReport()
+    """Validate every file, split over processes when there are many, in input order."""
+    from rich.progress import track
 
-    if show_progress and len(yaml_files) > 1:
-        from rich.progress import (
-            BarColumn,
-            Progress,
-            SpinnerColumn,
-            TaskProgressColumn,
-            TextColumn,
-            TimeElapsedColumn,
-        )
+    from ai_gene_review.validation.parallel import ordered_map
 
-        with Progress(
-            SpinnerColumn(),
-            TextColumn("[progress.description]{task.description}"),
-            BarColumn(),
-            TaskProgressColumn(),
-            TimeElapsedColumn(),
-            console=None,
-        ) as progress:
-            main_task = progress.add_task("Validating files...", total=len(yaml_files))
-
-            for yaml_file in yaml_files:
-                progress.update(main_task, description=f"Validating {yaml_file.name}")
-                batch_report.reports.append(
-                    _validate_gene_review_cli(
-                        yaml_file,
-                        schema_path,
-                        check_best_practices,
-                        check_goa,
-                        check_references,
-                        check_schema,
-                        check_terms,
-                        show_timing=show_timing,
-                        check_ontology=check_ontology,
-                    )
-                )
-                progress.advance(main_task)
-    else:
-        for yaml_file in yaml_files:
-            batch_report.reports.append(
-                _validate_gene_review_cli(
-                    yaml_file,
-                    schema_path,
-                    check_best_practices,
-                    check_goa,
-                    check_references,
-                    check_schema,
-                    check_terms,
-                    show_timing=show_timing,
-                    check_ontology=check_ontology,
-                )
+    validate_one = partial(
+        _validate_gene_review_cli,
+        schema_path=schema_path,
+        check_best_practices=check_best_practices,
+        check_goa=check_goa,
+        check_references=check_references,
+        check_schema=check_schema,
+        check_terms=check_terms,
+        show_timing=show_timing,
+        check_ontology=check_ontology,
+    )
+    reports = ordered_map(
+        validate_one, yaml_files, _prepare_gene_review_worker, (check_ontology and check_best_practices,)
+    )
+    return BatchValidationReport(
+        reports=list(
+            track(
+                reports,
+                description="Validating files...",
+                total=len(yaml_files),
+                disable=not show_progress or len(yaml_files) < 2,
             )
-
-    return batch_report
+        )
+    )
 
 
 @app.command("cafa-evaluate")
@@ -3546,6 +3522,65 @@ def render_projects(
 
 
 @app.command()
+def render_hubs(
+    root: Annotated[
+        Path, typer.Option("--root", help="Repository root to read reviews from")
+    ] = Path("."),
+    pages_dir: Annotated[
+        Path, typer.Option("--pages-dir", help="Site pages directory to write into")
+    ] = Path("pages"),
+):
+    """Render the feedback-to-resources and annotation-rules landing pages.
+
+    Writes pages/feedback/ (ontology changes, proposed new terms, source defects,
+    mapping and rule reviews, with TSV downloads) and pages/rules/index.html.
+
+    Examples:
+        ai-gene-review render-hubs
+    """
+    from ai_gene_review.render_hubs import render_feedback, render_rules
+
+    feedback = render_feedback(root=root, output_dir=pages_dir / "feedback")
+    rules = render_rules(root=root, output_dir=pages_dir / "rules")
+    typer.echo(f"Rendered {len(feedback)} feedback page(s) and {rules}")
+
+
+@app.command()
+def render_gocams(
+    gocams_dir: Annotated[
+        Path,
+        typer.Option("--gocams-dir", help="Directory of cached GO-CAM models and reviews"),
+    ] = Path("gocams"),
+    output_dir: Annotated[
+        Path,
+        typer.Option("--output-dir", "-o", help="Output directory for GO-CAM review pages"),
+    ] = Path("pages/gocams"),
+    genes_dir: Annotated[
+        Path,
+        typer.Option("--genes-dir", help="Directory of gene reviews, for links"),
+    ] = Path("genes"),
+    modules_dir: Annotated[
+        Path,
+        typer.Option("--modules-dir", help="Directory of module YAML, for links"),
+    ] = Path("modules"),
+):
+    """Render every GO-CAM review (gocams/<id>/<id>-review.yaml) plus an index page.
+
+    Examples:
+        ai-gene-review render-gocams
+    """
+    from ai_gene_review.render_gocams import render_all_gocams
+
+    written = render_all_gocams(
+        gocams_dir=gocams_dir,
+        output_dir=output_dir,
+        genes_dir=genes_dir,
+        modules_dir=modules_dir,
+    )
+    typer.echo(f"Rendered {len(written) - 1} GO-CAM review page(s) and an index to {output_dir}")
+
+
+@app.command()
 def render_modules(
     files: Annotated[
         Optional[List[Path]],
@@ -3841,6 +3876,71 @@ def compare_module_regulation(
 
 
 @app.command()
+def compare_module_sbml(
+    module_file: Annotated[
+        Path, typer.Argument(help="Curated module YAML (e.g. modules/erk_cascade.yaml)")
+    ],
+    sbml_file: Annotated[
+        Path, typer.Argument(help="SBML kinetic model to read signed edges from")
+    ],
+    mapping: Annotated[
+        Path,
+        typer.Option(
+            "--mapping",
+            "-m",
+            help="Reviewed mapping with modules, external and activity_levels sections",
+        ),
+    ],
+    module_key: Annotated[
+        Optional[str],
+        typer.Option(
+            "--module-key",
+            help="Key under modules: in the mapping (default: module file stem)",
+        ),
+    ] = None,
+    seed: Annotated[
+        int, typer.Option("--seed", help="Seed for the derivative-sign sampling")
+    ] = 0,
+    samples: Annotated[
+        int,
+        typer.Option(
+            "--samples", min=1, help="Sample points per effector for the sign check"
+        ),
+    ] = 64,
+):
+    """Diff a curated module's signed causal graph against an SBML kinetic model.
+
+    Signed edges are read from the model's rate laws (sign of the partial
+    derivative of each rate with respect to each effector, times the reaction's
+    effect on its target's activity) and compared with the module's signed edges
+    through the reviewed mapping. The model is evidence, not truth; nothing is
+    written to the module. Re-run with another --seed or more --samples to check
+    whether an undetermined (?) model sign is robust.
+
+    Example:
+        ai-gene-review compare-module-sbml \\
+            modules/erk_cascade.yaml \\
+            models/kinetic/biomd0000000010/model.xml \\
+            -m models/kinetic/biomd0000000010/mapping_to_modules.yaml
+    """
+    from ai_gene_review.sbml_signed import compare_module_to_sbml, format_comparison
+
+    for path in (module_file, sbml_file, mapping):
+        if not path.exists():
+            typer.echo(f"Error: file not found: {path}", err=True)
+            raise typer.Exit(code=1)
+    comparison = compare_module_to_sbml(
+        module_file,
+        sbml_file,
+        mapping,
+        module_key=module_key,
+        seed=seed,
+        samples=samples,
+    )
+    typer.echo(format_comparison(comparison))
+
+
+@app.command()
 def fetch_descriptions(
     organism: Annotated[
         str, typer.Argument(help="Organism name (e.g., human, yeast)")
@@ -4076,7 +4176,7 @@ def fetch_panther_paint(
         Optional[Path],
         typer.Option(
             "--cache-dir",
-            help="Where to cache the downloaded PAINT GAFs (default: <repo>/.cache/panther).",
+            help="Where to cache the downloaded PAINT GAFs (default: <repo>/.cache/panther/paint-<release>-<snapshot>).",
         ),
     ] = None,
     extra_uniprot: Annotated[
@@ -4108,13 +4208,14 @@ def fetch_panther_paint(
         ai-gene-review fetch-panther-paint PTHR35730 --extra-uniprot Q67XT3
         ai-gene-review fetch-panther-paint --all
     """
+    from ai_gene_review.etl.panther_families import paint_cache_dir
     from ai_gene_review.etl.panther_paint import (
         fetch_family_paint,
         fetch_all_family_paint,
     )
 
     repo_root = output_dir or Path.cwd()
-    cache = cache_dir or (repo_root / ".cache" / "panther")
+    cache = cache_dir or paint_cache_dir(repo_root / ".cache" / "panther")
     panther_root = repo_root / "interpro" / "panther"
 
     if all_families:
@@ -4417,6 +4518,54 @@ def gocam_compartments(
         )
     else:
         typer.echo(text)
+
+
+@app.command()
+def rank_gocams(
+    gocams_dir: Annotated[
+        Path,
+        typer.Option(
+            "--gocams-dir",
+            help="Directory of cached GO-CAM models and reviews",
+            exists=True,
+            file_okay=False,
+        ),
+    ] = Path("gocams"),
+    min_activities: Annotated[
+        int,
+        typer.Option("--min-activities", min=1, help="Skip models with fewer assessed activities"),
+    ] = 1,
+    limit: Annotated[
+        Optional[int],
+        typer.Option("--limit", "-n", min=1, help="Only report the N worst models"),
+    ] = None,
+    output: Annotated[
+        Optional[Path],
+        typer.Option("--output", "-o", help="Write the TSV to this file instead of stdout"),
+    ] = None,
+):
+    """Rank reviewed GO-CAM models from worst to best, as TSV.
+
+    The score is the mean over a model's activities of OK = 1, UNCERTAIN = 0.5
+    and WRONG = 0. Ties go to the model with more WRONG activities, then more
+    conflicts with gene reviews, then more QC flags. Models without a review
+    are not ranked.
+
+    Examples:
+        ai-gene-review rank-gocams --min-activities 3 --limit 20
+        ai-gene-review rank-gocams -o reports/gocam-ranking.tsv
+    """
+    from ai_gene_review.gocam_rank import rank_gocams as _rank
+    from ai_gene_review.gocam_rank import write_ranking_tsv
+
+    rows = _rank(gocams_dir, min_activities=min_activities)[:limit]
+    if output:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with output.open("w", encoding="utf-8", newline="") as handle:
+            write_ranking_tsv(rows, handle)
+        typer.echo(f"✓ Wrote {len(rows)} ranked models to {output}")
+    else:
+        write_ranking_tsv(rows, sys.stdout)
 
 
 @app.command()
@@ -4940,8 +5089,25 @@ def refresh_panther_members(
     from ai_gene_review.validation.prose_panther_scan import collect_claims
 
     repo_root = output_dir or Path.cwd()
-    cache = cache_dir or (repo_root / ".cache" / "panther")
+    from ai_gene_review.etl.panther_families import (
+        fetch_hmm_classifications,
+        hmm_url,
+        panther_cache_dir,
+        switch_release,
+    )
+
+    cache = cache_dir or panther_cache_dir(repo_root)
     organisms = list(organism) if organism else list(DEFAULT_ORGANISMS)
+
+    # During a PANTHER switch, validators read the previous release's names and
+    # memberships from this cache without downloading anything; warm it here. Only the
+    # default organisms: they are what the validators read, whatever --organism says.
+    previous = switch_release()  # raises on a misconfigured switch
+    if previous is not None:
+        fetch_hmm_classifications(cache, url=hmm_url(previous))
+        for slug in DEFAULT_ORGANISMS:
+            fetch_sequence_classification(slug, cache, release=previous)
+        typer.echo(f"cached PANTHER {previous} classifications for the switch allowance")
 
     # Every representative member, grounded or not -- an ungrounded descriptor's
     # members are the ones whose real family most needs resolving -- plus the
@@ -5010,6 +5176,18 @@ def refresh_panther_members(
             # files miss: for some proteins the two sources disagree, and neither
             # is privileged, so the UniProt value is recorded as an alternate that
             # membership checks also accept (reporting the disagreement).
+            #
+            # One gap, left open deliberately: a cited chain or isoform id
+            # (P57764-PRO_0000437526, Q14114-4) can never appear in the
+            # classification files, which key on bare accessions, so it always
+            # takes UniProt's value with nothing to conflict against. Where the
+            # two sources disagree about the parent entry, the index can hold the
+            # file value for the entry beside the UniProt value for its chain with
+            # no alternate recorded. Closing it means asking the files about each
+            # cited id's parent and fanning the answer back out, which changes
+            # which source wins for those ids -- a data change to the index, and
+            # to what validate-families accepts for them, so it belongs in its own
+            # change rather than riding along with the resolver fix.
             typer.echo(f"checking {len(needed)} accession(s) against UniProt...")
             from_uniprot = fetch_panther_from_uniprot(needed)
             for accession, family_sf in from_uniprot.items():
@@ -5059,6 +5237,236 @@ def refresh_panther_members(
 
 
 @app.command()
+def check_panther_release():
+    """Report whether PANTHER has moved past the pinned release or PAINT snapshot.
+
+    Compares PANTHER_RELEASE and PAINT_SNAPSHOT (etl/panther_families.py) with
+    PANTHER's FTP site and API. Exits 1 when the pinned PAINT snapshot or tree
+    release is no longer what PANTHER serves; a newer library release that PAINT
+    and the API do not serve yet is only reported. Needs the network.
+
+    Example:
+        ai-gene-review check-panther-release
+    """
+    from ai_gene_review.etl.panther_families import (
+        PAINT_SNAPSHOT,
+        PANTHER_RELEASE,
+        panther_release_drift,
+    )
+
+    stale, notices = panther_release_drift()
+    typer.echo(f"pinned: PANTHER {PANTHER_RELEASE}, PAINT snapshot {PAINT_SNAPSHOT}")
+    for notice in notices:
+        typer.echo(f"ℹ️  {notice}")
+    for problem in stale:
+        typer.echo(f"⚠️  {problem}")
+    if stale:
+        typer.echo("See docs/panther_node_anchoring_plan.md (Phase 2) before bumping.")
+        raise typer.Exit(code=1)
+    typer.echo("✓ PAINT and the tree API still serve the pinned release and snapshot.")
+
+
+@app.command()
+def panther_release_diff(
+    target_release: Annotated[
+        str, typer.Argument(help="PANTHER release to compare with, e.g. 20.0.")
+    ],
+    output_dir: Annotated[
+        Optional[Path],
+        typer.Option("--output-dir", help="Repository root (default: cwd)."),
+    ] = None,
+    output: Annotated[
+        Optional[Path],
+        typer.Option(
+            "--output",
+            help="Report path (default: <repo>/reports/panther-release-diff-<current>-to-<target>.yaml).",
+        ),
+    ] = None,
+    organism: Annotated[
+        Optional[List[str]],
+        typer.Option(
+            "--organism",
+            help="PANTHER organism slug to classify members with (repeatable). Defaults "
+            "to the set covering species curated in this repository.",
+        ),
+    ] = None,
+):
+    """Dry-run report of what bumping PANTHER_RELEASE to TARGET_RELEASE would change.
+
+    Lists cited PANTHER family and subfamily ids that are gone or renamed in the
+    target release, and, for every module family descriptor and family-review
+    subfamily that names representative members, the id those members fall into
+    in the target release, and the quotes of interpro/panther/panther.obo that the
+    rebuilt artifact would break. Edits nothing; proposals are for curators to
+    check. Downloads both releases' classification files into <repo>/.cache/panther
+    and renders the target release's OBO there.
+
+    Example:
+        ai-gene-review panther-release-diff 20.0
+    """
+    import yaml
+
+    from ai_gene_review.etl.panther_families import (
+        DEFAULT_ORGANISMS,
+        PANTHER_RELEASE,
+        build_member_index,
+        fetch_hmm_classifications,
+        fetch_sequence_classification,
+        hmm_url,
+        parse_hmm_classifications,
+        write_panther_obo,
+    )
+    from ai_gene_review.etl.panther_release_diff import (
+        DEFAULT_SCAN_GLOBS,
+        broken_obo_quotes,
+        build_report,
+        cited_ids,
+        collect_anchors,
+    )
+    from ai_gene_review.validation.quote_check import default_files
+
+    if target_release == PANTHER_RELEASE:
+        raise typer.BadParameter(
+            f"{target_release} is the pinned release; give the release to compare with"
+        )
+    repo_root = output_dir or Path.cwd()
+    cache = repo_root / ".cache" / "panther"
+    anchors = collect_anchors(repo_root)
+    accessions = {accession for anchor in anchors for accession in anchor.members}
+    organisms = list(organism or DEFAULT_ORGANISMS)
+
+    parsed: dict = {}
+
+    def entries(release: str) -> list:
+        if release not in parsed:
+            path = fetch_hmm_classifications(cache, url=hmm_url(release))
+            parsed[release] = parse_hmm_classifications(path.read_text(errors="replace").splitlines())
+        return parsed[release]
+
+    def names(release: str) -> dict:
+        return {entry.accession: entry.name for entry in entries(release)}
+
+    def member_index(release: str) -> dict:
+        paths = []
+        for slug in organisms:
+            path = fetch_sequence_classification(slug, cache, release=release)
+            if path is None:
+                typer.echo(f"⚠️  no PANTHER {release} classification for organism '{slug}'")
+            else:
+                paths.append(path)
+        return build_member_index(accessions, paths)
+
+    files = sorted({path for pattern in DEFAULT_SCAN_GLOBS for path in repo_root.glob(pattern)})
+    report = build_report(
+        PANTHER_RELEASE,
+        target_release,
+        cited_ids(files, repo_root),
+        names(PANTHER_RELEASE),
+        names(target_release),
+        anchors,
+        member_index(PANTHER_RELEASE),
+        member_index(target_release),
+        broken_obo_quotes(
+            # validate-quotes' files, plus gene reviews, whose quotes `just validate` checks.
+            sorted(set(default_files(repo_root)) | set(repo_root.glob("genes/*/*/*-ai-review.yaml"))),
+            repo_root,
+            repo_root / "interpro" / "panther" / "panther.obo",
+            write_panther_obo(
+                entries(target_release), cache / f"panther-{target_release}.obo", release=target_release
+            ),
+        ),
+    )
+    out = output or (
+        repo_root / "reports" / f"panther-release-diff-{PANTHER_RELEASE}-to-{target_release}.yaml"
+    )
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(yaml.safe_dump(report, sort_keys=False, allow_unicode=True, width=120))
+    typer.echo(yaml.safe_dump({"summary": report["summary"]}, sort_keys=False).rstrip())
+    typer.echo(f"✓ Wrote {out}")
+
+
+@app.command()
+def panther_iba_eval(
+    old: Annotated[str, typer.Argument(help="Earlier PAINT snapshot, RELEASE/DATE, e.g. 19.0/2025-10-01.")],
+    new: Annotated[str, typer.Argument(help="Later PAINT snapshot, RELEASE/DATE, e.g. 19.0/2026-08-28.")],
+    output_dir: Annotated[
+        Optional[Path],
+        typer.Option("--output-dir", help="Repository root (default: cwd)."),
+    ] = None,
+    ontology: Annotated[
+        bool,
+        typer.Option(
+            "--ontology/--no-ontology",
+            help="Consult the GO sqlite snapshot to tell obsolete terms from terms PAINT "
+            "dropped everywhere (--no-ontology: corpus GOA labels only).",
+        ),
+    ] = True,
+):
+    """Score reviewed IBA rows against what PAINT did to them between two snapshots.
+
+    Reads both snapshots' leaf GAFs (downloaded into <repo>/.cache/panther), classifies
+    every positive IBA row in the gene reviews as kept, moved, removed, negated or
+    term-retired, and reports drop rates per review action with the relative risk
+    against ACCEPT, for all rows and for rows independent of our PAINT feedback and
+    reviewed before the new snapshot. Writes
+    <repo>/reports/panther-iba-eval-<old>-to-<new>.yaml and .md (git-ignored).
+
+    Example:
+        ai-gene-review panther-iba-eval 19.0/2025-10-01 19.0/2026-08-28
+    """
+    import yaml
+
+    from ai_gene_review.analysis.panther_iba_eval import (
+        LEAF_GAF,
+        Snapshot,
+        evaluate,
+        go_obsolete_check,
+        load_feedback,
+        load_leaf_state,
+        load_reviewed_rows,
+        review_first_dates,
+        summary_table,
+    )
+    from ai_gene_review.etl.panther_paint import download_cached
+
+    repo_root = output_dir or Path.cwd()
+    snapshots = [Snapshot.parse(old), Snapshot.parse(new)]
+    if (snapshots[0].date, float(snapshots[0].release)) >= (
+        snapshots[1].date,
+        float(snapshots[1].release),
+    ):
+        raise typer.BadParameter(f"OLD ({old}) must be an earlier snapshot than NEW ({new})")
+    cache = repo_root / ".cache" / "panther"
+    rows = load_reviewed_rows(repo_root)
+    accessions = {row.accession for row in rows}
+    states = []
+    for snap in snapshots:
+        typer.echo(f"reading PAINT {snap.release}/{snap.date} leaf GAF")
+        path = download_cached(snap.url(LEAF_GAF), snap.cache_dir(cache))
+        states.append(load_leaf_state(path, accessions))
+    report = evaluate(
+        rows,
+        states[0],
+        states[1],
+        load_feedback(repo_root),
+        review_first_dates(repo_root),
+        snapshots[1].date,
+        go_obsolete_check(repo_root, use_ontology=ontology),
+    )
+    report = {"old": old, "new": new, **report}
+    stem = f"panther-iba-eval-{snapshots[0].label}-to-{snapshots[1].label}"
+    reports = repo_root / "reports"
+    reports.mkdir(parents=True, exist_ok=True)
+    (reports / f"{stem}.yaml").write_text(
+        yaml.safe_dump(report, sort_keys=False, allow_unicode=True, width=120)
+    )
+    table = summary_table(report)
+    (reports / f"{stem}.md").write_text(f"# PAINT {old} to {new}: reviewed IBA rows\n\n{table}\n")
+    typer.echo(table)
+    typer.echo(f"✓ Wrote {reports / stem}.yaml and .md")
+
+
+@app.command()
 def verify_panther_paint(
     output_dir: Annotated[
         Optional[Path],
@@ -5067,7 +5475,7 @@ def verify_panther_paint(
     cache_dir: Annotated[
         Optional[Path],
         typer.Option(
-            help="Where to cache the download (default: <repo>/.cache/panther)."
+            help="Where to cache the download (default: <repo>/.cache/panther/paint-<release>-<snapshot>)."
         ),
     ] = None,
 ):
@@ -5090,11 +5498,12 @@ def verify_panther_paint(
         fetch_ibd_gaf,
         find_pruned_paint_rows,
         load_committed_paint_rows,
+        paint_cache_dir,
         parse_ibd_row_keys,
     )
 
     repo_root = output_dir or Path.cwd()
-    cache = cache_dir or (repo_root / ".cache" / "panther")
+    cache = cache_dir or paint_cache_dir(repo_root / ".cache" / "panther")
     upstream = parse_ibd_row_keys(fetch_ibd_gaf(cache).read_text().splitlines())
     committed = load_committed_paint_rows(repo_root / "interpro" / "panther")
 
@@ -5161,7 +5570,9 @@ def fix_panther_labels(
             "--allow-divergent",
             help="Also rewrite labels that describe a different protein than the "
             "id's official name. Held back by default because that pattern "
-            "usually means the ID is wrong; only pass this after checking.",
+            "usually means the ID is wrong; only pass this after checking. "
+            "During a PANTHER switch it does not apply to ids renamed since the "
+            "previous release: those are remapped, never relabelled.",
         ),
     ] = False,
 ):
@@ -5171,7 +5582,19 @@ def fix_panther_labels(
     verified; the curator's readable description belongs in `preferred_term`.
     Descriptors whose declared family does not contain their representative
     member are deliberately SKIPPED -- relabelling those would hide a wrong
-    family id behind an authoritative-looking name. Fix the id first.
+    family id behind an authoritative-looking name. Fix the id first. So are
+    descriptors none of whose representative members has been looked up yet:
+    their id can be neither confirmed nor disputed until the index is refreshed.
+    A label on an id that no member can ever confirm (PANTHER has no family for
+    its members, or it names none) is rewritten, since no refresh would change
+    that, and listed for a check by hand.
+
+    The guards read cached data (the member index and, during a PANTHER switch,
+    the previous release's names). When that data is missing a guard cannot
+    act, so --apply refuses to run; a dry run reports the same and continues.
+    `just fix-panther-labels` builds the caches first with
+    `just ensure-panther-members`; when calling this command directly, run that
+    recipe yourself.
 
     Example:
         ai-gene-review fix-panther-labels --apply
@@ -5179,8 +5602,20 @@ def fix_panther_labels(
     import yaml
 
     from ai_gene_review.etl.panther_families import (
+        load_member_index_alternates,
+        load_member_index_gaps,
         load_obo_names,
+        MEMBERS_INDEXED,
+        MEMBERS_NO_FAMILY,
+        MEMBERS_NONE,
+        MEMBERS_NOT_LOOKED_UP,
+        DeferralReason,
+        member_corroboration,
+        member_index_path,
+        panther_cache_dir,
+        previous_release_labels,
         rewrite_panther_labels,
+        switch_release,
     )
     from ai_gene_review.validation.module_validator import (
         iter_family_member_uses,
@@ -5191,12 +5626,44 @@ def fix_panther_labels(
 
     repo_root = output_dir or Path.cwd()
     names = load_obo_names(repo_root / "interpro" / "panther" / "panther.obo")
-    from ai_gene_review.etl.panther_families import member_index_path
-
-    from ai_gene_review.etl.panther_families import load_member_index_alternates
-
+    # During a PANTHER switch, a label still carrying the previous release's name is
+    # held back for remapping rather than relabelled (see rewrite_panther_labels).
+    previous = previous_release_labels(repo_root / "interpro" / "panther")
     member_index = load_member_index(member_index_path(repo_root))
     member_alternates = load_member_index_alternates(member_index_path(repo_root))
+    member_gaps = load_member_index_gaps(member_index_path(repo_root))
+
+    # Without their cached data the guards are silently off: never relabel unguarded.
+    # An empty index refuses outright; a partial one skips, per descriptor, the ids
+    # none of whose members has been looked up (see member_corroboration below).
+    # `just fix-panther-labels` runs ensure-panther-members first, which only warns
+    # when the build fails; calling this command directly runs nothing first.
+    refresh_log = panther_cache_dir(repo_root) / "refresh.log"
+    build_hint = (
+        "`just ensure-panther-members` builds the member index and the switch caches. "
+        "`just fix-panther-labels` runs it first: if it ran and failed, see "
+        f"{refresh_log}; if you called `ai-gene-review fix-panther-labels` directly, "
+        "run it yourself."
+    )
+    unguarded: list[str] = []
+    switch = switch_release()
+    if switch is not None and previous is None:
+        unguarded.append(
+            f"PANTHER {switch} names are not cached, so labels on ids renamed in the "
+            "switch cannot be held back"
+        )
+    if not member_index:
+        unguarded.append(
+            "the PANTHER member index is empty, so descriptors whose representative "
+            "members contradict their family id cannot be skipped"
+        )
+    for reason in unguarded:
+        typer.echo(f"⚠  {reason}.", err=True)
+    if unguarded:
+        typer.echo(build_hint, err=True)
+        if apply:
+            typer.echo("Refusing --apply until they are built.", err=True)
+            raise typer.Exit(1)
     # Same PAINT-corroboration rule the validator applies, so a grounding the
     # validator merely warns about is not treated here as disputed.
     paint_index = load_paint_index(repo_root / "interpro" / "panther")
@@ -5204,26 +5671,88 @@ def fix_panther_labels(
 
     total = 0
     held_back: list[tuple[Path, str, str, str, bool]] = []
+    renamed: list[tuple[Path, str, str, str]] = []
+    not_looked_up: list[tuple[Path, str, str, str, str]] = []
+    uncorroborated_changes: list[tuple[Path, str, str, str, str]] = []
+
+    def also_deferred(reason: DeferralReason) -> str:
+        """Why a withheld label would also have been deferred had its id been confirmed."""
+        if reason == "divergent":
+            return "the label also describes a different protein than the id's name"
+        if reason == "renamed_in_switch":
+            return "the id was also renamed in the PANTHER switch"
+        assert_never(reason)
+
     for path in targets:
         text = path.read_text()
         doc = yaml.safe_load(text)
         skip: set[str] = set()
+        unconfirmed: set[str] = set()
         corroborated: set[str] = set()
+        no_family: set[str] = set()
         for use in iter_family_member_uses(doc):
             errors, _ = validate_family_members(
                 [use], member_index, paint_index, alternates=member_alternates
             )
+            corroboration = member_corroboration(
+                use.representative_accessions, member_index, member_gaps
+            )
             if errors:
                 skip.update(use.declared_family_curies)
-            elif any(a in member_index for a in use.representative_accessions):
+            elif corroboration == MEMBERS_NOT_LOOKED_UP:
+                unconfirmed.update(use.declared_family_curies)
+            elif corroboration == MEMBERS_INDEXED:
                 corroborated.update(use.declared_family_curies)
+            elif corroboration == MEMBERS_NO_FAMILY:
+                no_family.update(use.declared_family_curies)
+            elif corroboration == MEMBERS_NONE:
+                pass  # never yielded: iter_family_member_uses requires members
+            else:
+                assert_never(corroboration)
+        previous_names = None if previous is None else previous.labels
         new_text, changes, deferred = rewrite_panther_labels(
-            text, names, skip, allow_divergent=allow_divergent
+            text,
+            names,
+            skip | unconfirmed,
+            allow_divergent=allow_divergent,
+            previous_names=previous_names,
         )
-        held_back.extend(
-            (path, curie, old, new, curie in corroborated)
-            for curie, old, new in deferred
-        )
+        if unconfirmed - skip:
+            # Report every label the skip withheld, including those the rewrite would
+            # also have deferred: a skipped id is never deferred, so it would otherwise
+            # be listed nowhere.
+            _, would_change, would_defer = rewrite_panther_labels(
+                text, names, skip, allow_divergent=allow_divergent, previous_names=previous_names
+            )
+            withheld = unconfirmed - skip
+            not_looked_up.extend(
+                (path, curie, old, new, "") for curie, old, new in would_change if curie in withheld
+            )
+            not_looked_up.extend(
+                (path, item.curie, item.old, item.new, also_deferred(item.reason))
+                for item in would_defer
+                if item.curie in withheld
+            )
+        # Relabelled although no member corroborates the id: PANTHER has no family for
+        # any of its members, or it names no UniProtKB member at all. No refresh will
+        # change either, so the label is rewritten; it is listed because the risk the
+        # skip guards against (a wrong id behind an official name) is the same.
+        for curie, old, new in changes:
+            if curie in corroborated:
+                continue
+            why = (
+                "PANTHER has no family for any representative member"
+                if curie in no_family
+                else "no UniProtKB representative member names the id"
+            )
+            uncorroborated_changes.append((path, curie, old, new, why))
+        for item in deferred:
+            if item.reason == "renamed_in_switch":
+                renamed.append((path, item.curie, item.old, item.new))
+            elif item.reason == "divergent":
+                held_back.append((path, item.curie, item.old, item.new, item.curie in corroborated))
+            else:
+                assert_never(item.reason)
         if not changes:
             continue
         total += len(changes)
@@ -5234,6 +5763,39 @@ def fix_panther_labels(
             typer.echo(f"  (skipped {len(skip)} id(s) with disputed grounding)")
         if apply:
             path.write_text(new_text)
+
+    if renamed and previous is not None:
+        typer.echo(
+            f"\n⚠  {len(renamed)} label(s) NOT rewritten: they are on ids whose name "
+            f"changed since PANTHER {previous.release}, so the id may now "
+            "name something else. Remap them from `just panther-release-diff`; "
+            "--allow-divergent does not apply to these."
+        )
+        for path, curie, old, new in renamed:
+            typer.echo(f"  {path.name}: {curie}  {old!r} -> now {new!r}")
+
+    if not_looked_up:
+        typer.echo(
+            f"\n⚠  {len(not_looked_up)} label(s) NOT rewritten: no representative "
+            "member of the id has been looked up in the member index yet, so the id "
+            f"can be neither confirmed nor disputed. {build_hint} --allow-divergent "
+            "does not override this skip."
+        )
+        for path, curie, old, new, note in not_looked_up:
+            typer.echo(f"  {path.name}: {curie}  {old!r} -> {new!r}")
+            if note:
+                typer.echo(f"      ({note}; check the id once its members are looked up)")
+
+    if uncorroborated_changes:
+        verb = "rewritten" if apply else "to be rewritten"
+        typer.echo(
+            f"\nℹ  {len(uncorroborated_changes)} label(s) {verb} without member "
+            "corroboration: no representative member can confirm the id itself, and no "
+            "refresh will change that. Check these ids by hand."
+        )
+        for path, curie, old, new, why in uncorroborated_changes:
+            typer.echo(f"  {path.name}: {curie}  {old!r} -> {new!r}")
+            typer.echo(f"      ({why})")
 
     if held_back:
         typer.echo(
@@ -5530,6 +6092,290 @@ def panther_report_stats(
         "| cited accessions resolved to a PANTHER family | "
         f"{len(index):,} / {collected:,} |"
     )
+
+
+@app.command("export-annotation-review-sheet")
+def export_annotation_review_sheet(
+    paths: Annotated[
+        Optional[List[str]],
+        typer.Argument(
+            help="Review YAMLs, gene folders, organism folders or globs "
+            "(paths may also be relative to genes/, e.g. human/CCM2)."
+        ),
+    ] = None,
+    output: Annotated[
+        Path,
+        typer.Option(
+            "--output",
+            "-o",
+            help="Output path prefix (no suffix); writes PREFIX.tsv/.csv/.xlsx.",
+        ),
+    ] = Path("reports/annotation-review-sheet"),
+    project: Annotated[
+        Optional[Path],
+        typer.Option(help="Project page whose frontmatter genes/species select reviews."),
+    ] = None,
+    list_file: Annotated[
+        Optional[Path],
+        typer.Option(help="File with one review path, glob or organism/GENE per line."),
+    ] = None,
+    action: Annotated[
+        Optional[List[str]],
+        typer.Option(
+            help="Review actions to include (repeatable). Default: REMOVE, MODIFY, "
+            "MARK_AS_OVER_ANNOTATED. NEW rows go to a separate PREFIX-new file."
+        ),
+    ] = None,
+    assigned_by: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only rows whose GOA assigned_by is one of these groups."),
+    ] = None,
+    term: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only annotations to these GO terms (repeatable)."),
+    ] = None,
+    descendants: Annotated[
+        bool,
+        typer.Option(help="With --term, also include is_a/part_of descendants (uses oaklib GO)."),
+    ] = False,
+    exclude_term: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Drop annotations to these exact GO terms (repeatable)."),
+    ] = None,
+    include_protein_binding: Annotated[
+        bool,
+        typer.Option(
+            help="Keep bare GO:0005515 protein binding rows (left out by default: "
+            "their REMOVEs follow a blanket policy and are most of the rows). "
+            "A --term filter replaces this default."
+        ),
+    ] = False,
+    evidence: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only these GO evidence codes (repeatable)."),
+    ] = None,
+    exclude_evidence: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Drop these GO evidence codes, e.g. IEA (repeatable)."),
+    ] = None,
+    taxon: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only reviews for these taxa, as NCBITaxon:nnnn (repeatable)."),
+    ] = None,
+    fmt: Annotated[
+        Optional[List[str]],
+        typer.Option(
+            "--format",
+            help="Output formats: tsv, csv, xlsx (default all). The xlsx keeps the "
+            "template's column-B dropdown, frozen header, filter and colours.",
+        ),
+    ] = None,
+    split_by_group: Annotated[
+        bool,
+        typer.Option(help="Also write one PREFIX-<assigned_by> file per group."),
+    ] = False,
+    genes_dir: Annotated[Path, typer.Option(help="Root of the gene review folders.")] = Path(
+        "genes"
+    ),
+):
+    """Export review actions as rows of GO's annotation-review ticket sheet.
+
+    The first 17 columns follow the go-annotation "Review annotations to GOID"
+    template; aigr_* columns carry the rationale. See docs/annotation_review_sheet.md.
+    """
+    from ai_gene_review.export.annotation_review_sheet import (
+        DEFAULT_ACTIONS,
+        FORMATS,
+        PROTEIN_BINDING,
+        collect_rows,
+        descendant_filter,
+        resolve_reviews,
+        write_sheets,
+    )
+
+    if not paths and not project and not list_file:
+        raise typer.BadParameter("give review paths, --project or --list-file")
+    formats = fmt or list(FORMATS)
+    unknown = [f for f in formats if f not in FORMATS]
+    if unknown:
+        raise typer.BadParameter(f"--format must be one of {list(FORMATS)}: {unknown}")
+    try:
+        reviews, missing = resolve_reviews(paths or [], project, list_file, genes_dir)
+    except FileNotFoundError as err:  # a mistyped gene or path is a usage error
+        raise typer.BadParameter(str(err)) from err
+    if missing:
+        typer.echo(f"project genes with no review yet (skipped): {', '.join(missing)}")
+    outside = [p for p in reviews if not p.resolve().is_relative_to(genes_dir.resolve())]
+    if outside:
+        raise typer.BadParameter(
+            f"reviews outside --genes-dir {genes_dir}: {', '.join(map(str, outside))}"
+        )
+    included = None
+    if term:
+        included = descendant_filter(term) if descendants else set(term).__contains__
+    excluded = set(exclude_term or [])
+    if not include_protein_binding and not term:
+        excluded.add(PROTEIN_BINDING)
+
+    def term_filter(term_id: str) -> bool:
+        return term_id not in excluded and (included is None or included(term_id))
+    rows = collect_rows(
+        reviews,
+        genes_dir,
+        actions=action or DEFAULT_ACTIONS,
+        term_filter=term_filter,
+        evidence=evidence,
+        exclude_evidence=exclude_evidence,
+        assigned_by=assigned_by,
+        taxa=taxon,
+    )
+    written = write_sheets(rows, output, formats, split_by_group)
+    typer.echo(
+        f"{len(reviews)} reviews -> {len(rows.existing)} existing-annotation rows, "
+        f"{len(rows.new)} NEW rows"
+    )
+    for path in written:
+        typer.echo(f"  wrote {path}")
+
+
+@app.command("check-annotation-review-template")
+def check_annotation_review_template(
+    template_xlsx: Annotated[
+        Path,
+        typer.Argument(help="An .xlsx export of GO's annotation-review template sheet."),
+    ],
+):
+    """Check that GO's annotation-review template still matches the exporter.
+
+    Compares the header order, dropdowns, header fills and frozen row of a
+    template export with the constants export-annotation-review-sheet writes;
+    exits 1 on any difference. `just check-annotation-review-template` exports
+    the live template with gog first.
+    """
+    from ai_gene_review.export.annotation_review_workbook import template_drift
+
+    problems = template_drift(template_xlsx)
+    for problem in problems:
+        typer.echo(problem)
+    if problems:
+        raise typer.Exit(1)
+    typer.echo("template matches the exporter")
+
+
+@app.command("export-defense-prediction-review")
+def export_defense_prediction_review(
+    accession: Annotated[
+        str, typer.Argument(help="UniProt accession of the gene product (e.g. Q46896).")
+    ],
+    gene_symbol: Annotated[str, typer.Argument(help="Gene symbol (e.g. ygbT).")],
+    taxon_id: Annotated[
+        str, typer.Option("--taxon-id", help="NCBITaxon CURIE, e.g. NCBITaxon:83333.")
+    ],
+    taxon_label: Annotated[
+        str,
+        typer.Option(
+            "--taxon-label",
+            help="Verbatim NCBITaxon label for --taxon-id (it is term-validated).",
+        ),
+    ],
+    family: Annotated[
+        List[str],
+        typer.Option(
+            "--family",
+            help="Defense-family call, as ID, label or alias (repeatable). Append "
+            "'=CONFIDENCE' to record the predictor's score, e.g. 'CRISPR-Cas=0.94'.",
+        ),
+    ],
+    output: Annotated[
+        Optional[Path],
+        typer.Option("--output", "-o", help="Write the YAML here instead of stdout."),
+    ] = None,
+    locus_tag: Annotated[
+        Optional[str], typer.Option(help="Locus tag for the gene, e.g. b2755.")
+    ] = None,
+    source_method: Annotated[
+        str,
+        typer.Option(help="Predictor name recorded as source_method on each row."),
+    ] = DEFENSE_DEFAULT_SOURCE_METHOD,
+    source_version: Annotated[
+        Optional[str], typer.Option(help="Predictor version or date.")
+    ] = None,
+    source_reference_id: Annotated[
+        Optional[str], typer.Option(help="Citation for the predictor, e.g. PMID:12345.")
+    ] = None,
+    source_document: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Further provenance path, e.g. the raw predictor output."),
+    ] = None,
+    registry: Annotated[
+        Optional[Path],
+        typer.Option(help="Defense-family registry YAML; defaults to the packaged one."),
+    ] = None,
+):
+    """Export defense-family calls as a reviewable PredictionReview document.
+
+    Resolves each --family through the defense-family registry, emits every
+    automatic GO mapping as an unadjudicated UNC (CS=1) prediction row, and
+    names review-only and unmapped families in the document description rather
+    than dropping them. Nothing here judges a suggestion: a curator still has to
+    assess each row against gene-level evidence. An unregistered family is an
+    error, not a silent omission.
+    """
+    import yaml
+
+    from ai_gene_review.defense_go import (
+        DefenseFamilyPrediction,
+        DefensePredictionTarget,
+        build_prediction_review,
+        load_registry,
+        write_prediction_review,
+    )
+
+    calls: list[DefenseFamilyPrediction] = []
+    for raw_family in family:
+        name, separator, raw_confidence = raw_family.rpartition("=")
+        if separator and not name:
+            typer.echo(f"Error: no family name in --family {raw_family!r}", err=True)
+            raise typer.Exit(code=1)
+        if separator:
+            try:
+                confidence = float(raw_confidence)
+            except ValueError:
+                typer.echo(
+                    f"Error: confidence {raw_confidence!r} in --family {raw_family!r} "
+                    "is not a number",
+                    err=True,
+                )
+                raise typer.Exit(code=1)
+        else:
+            name, confidence = raw_family, None
+        calls.append(
+            DefenseFamilyPrediction(
+                family=name, confidence=confidence, source=source_method
+            )
+        )
+
+    document = build_prediction_review(
+        DefensePredictionTarget(
+            id=accession,
+            gene_symbol=gene_symbol,
+            taxon_id=taxon_id,
+            taxon_label=taxon_label,
+            locus_tag=locus_tag,
+        ),
+        calls,
+        registry=load_registry(registry) if registry is not None else None,
+        default_source_method=source_method,
+        source_version=source_version,
+        source_reference_id=source_reference_id,
+        source_documents=source_document or [],
+    )
+
+    if output is None:
+        typer.echo(yaml.safe_dump(document, sort_keys=False, allow_unicode=True, width=100))
+        return
+    write_prediction_review(output, document)
+    typer.echo(f"Wrote {output} ({len(document['predictions'])} prediction rows)")
 
 
 def main():

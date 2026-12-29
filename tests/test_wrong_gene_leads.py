@@ -1,11 +1,11 @@
 """Tests for wrong-gene lead detection from UniProt reference membership.
 
-The offline tests run the detector over real gene folders with a fixed map of
+The offline tests run the detector over frozen gene folders with a fixed map of
 citing entries, so they need no network. One integration test exercises the
 UniProt lookup against a recorded cassette.
 """
 
-from pathlib import Path
+from dataclasses import replace
 
 import pytest
 
@@ -15,18 +15,24 @@ from ai_gene_review.tools.wrong_gene_leads import (
     MAX_CITING_ENTRIES,
     MAX_RANGE,
     SHARED_ANNOTATION_GENES,
+    UNREVIEWED_PENALTY,
     candidate_rows,
     fetch_citing_entries,
     find_leads,
     gene_specific_names,
+    lead_kind,
     named_in_abstract,
+    parse_uniprot_flatfile,
     pombase_names,
     score_lead,
     shared_annotation_counts,
+    shared_annotation_carriers,
     token_forms,
 )
+from tests.frozen_repo import FROZEN_REPO
 
-GENES = Path(__file__).resolve().parents[1] / "genes"
+GENES = FROZEN_REPO / "genes"
+PUBLICATIONS = FROZEN_REPO / "publications"
 
 CHSY1 = CitingEntry("Q86X52", "CHSY1", "9606", frozenset({"PTHR12369"}))
 ARHGDIG = CitingEntry("Q99819", "ARHGDIG", "9606", frozenset({"PTHR10980"}))
@@ -41,7 +47,7 @@ def leads():
         GENES / "human" / "ARHGDIB",
         GENES / "ECOLI" / "traB",
     ]
-    return find_leads(dirs, citing=CITING)
+    return find_leads(dirs, citing=CITING, publications_dir=PUBLICATIONS)
 
 
 @pytest.mark.parametrize(
@@ -320,7 +326,7 @@ def test_protein_name_in_abstract_penalises_aurkc_lead():
     three Aurora kinases ranked in the top tier.
     """
     aurka = CitingEntry("O14965", "AURKA", "9606", frozenset({"PTHR24350"}))
-    rows = find_leads([GENES / "human" / "AURKC"], citing={"19774610": [aurka]})
+    rows = find_leads([GENES / "human" / "AURKC"], citing={"19774610": [aurka]}, publications_dir=PUBLICATIONS)
     hits = [r for r in rows if r["reference"] == "PMID:19774610"]
     assert hits
     assert all("gene_named_in_abstract" in r["reasons"] for r in hits)
@@ -355,9 +361,9 @@ def test_abstract_text_reads_abstract_without_bibliography(pmid, present, absent
     A symbol that is also a surname or an institution word would otherwise read as
     the gene being named.
     """
-    from ai_gene_review.tools.wrong_gene_leads import PUBLICATIONS_DIR, abstract_text
+    from ai_gene_review.tools.wrong_gene_leads import abstract_text
 
-    text = abstract_text(PUBLICATIONS_DIR / f"PMID_{pmid}.md")
+    text = abstract_text(PUBLICATIONS / f"PMID_{pmid}.md")
     assert all(p in text for p in present)
     assert not any(a in text for a in absent)
 
@@ -368,10 +374,10 @@ def test_undelimited_full_text_contributes_title_only():
     Nothing marks where the abstract ends, and reading the body would make the
     check a full-text check.
     """
-    from ai_gene_review.tools.wrong_gene_leads import PUBLICATIONS_DIR, abstract_text
+    from ai_gene_review.tools.wrong_gene_leads import abstract_text
 
     assert (
-        abstract_text(PUBLICATIONS_DIR / "PMID_10357231.md")
+        abstract_text(PUBLICATIONS / "PMID_10357231.md")
         == "Glutamate synthase: a complex iron-sulfur flavoprotein."
     )
 
@@ -394,9 +400,6 @@ def test_group_author_matching_does_not_swallow_sentences(paragraph, expected):
     from ai_gene_review.tools.wrong_gene_leads import _is_author_list
 
     assert _is_author_list(paragraph) is expected
-
-
-PUBLICATIONS = GENES.parent / "publications"
 
 
 @pytest.mark.parametrize(
@@ -470,24 +473,19 @@ def test_rows_shared_by_many_genes_are_down_weighted(shared, expected):
     assert score_lead(own, others, None, shared) == expected
 
 
-def test_shared_annotation_counts_real_complex_rows():
-    """ComplexPortal's bBAF rows reach several local subunits; ALDOB's row does not."""
-    dirs = list(GENES.glob("human/*"))
+def test_shared_annotation_counts_genes_carrying_the_same_row(tmp_path):
+    """A complex's row is counted once per gene that carries it; a private row once."""
+    uniprot = "AC   {acc};\nOX   NCBI_TaxID=9606;\n"
+    dirs = [
+        _gene_folder(tmp_path / str(i), uniprot.format(acc=f"P0000{i}"), f"P0000{i}")
+        for i in range(SHARED_ANNOTATION_GENES)
+    ]
+    dirs.append(
+        _gene_folder(tmp_path / "x", uniprot.format(acc="P00099"), "P00099", pmid="2")
+    )
     counts = shared_annotation_counts(dirs)
-    assert (
-        counts[("PMID:12192000", "GO:0000785", "ComplexPortal")]
-        >= SHARED_ANNOTATION_GENES
-    )
-    assert (
-        1
-        <= counts[("PMID:6696436", "GO:0004332", "Reactome")]
-        < SHARED_ANNOTATION_GENES
-    )
-    assert (
-        1
-        <= counts[("PMID:24990881", "GO:0004175", "UniProt")]
-        < SHARED_ANNOTATION_GENES
-    )
+    assert counts[("PMID:1", "GO:0003674", "UniProt")] == SHARED_ANNOTATION_GENES
+    assert counts[("PMID:2", "GO:0003674", "UniProt")] == 1
 
 
 def test_paralog_sharing_a_base_name_does_not_cancel_the_lead(tmp_path):
@@ -553,3 +551,136 @@ def test_title_case_title_does_not_name_a_one_word_gene():
     """
     own, _ = candidate_rows(GENES / "DROME/tub")
     assert named_in_abstract("28031263", [], PUBLICATIONS, own.protein_names) is False
+
+
+def test_reviewed_status_is_parsed():
+    """The ID line says whether the annotated protein's own entry is reviewed."""
+    own = parse_uniprot_flatfile(
+        "ID   D3ZAQ8_RAT              Unreviewed;       189 AA.\nAC   D3ZAQ8;\n"
+    )
+    assert own.reviewed is False
+    own = parse_uniprot_flatfile(
+        "ID   SRPRB_HUMAN             Reviewed;         271 AA.\nAC   Q9Y5M8;\n"
+    )
+    assert own.reviewed is True
+
+
+def test_unreviewed_own_entry_is_down_weighted():
+    """An unreviewed entry cites few papers, so its silence about one says little."""
+    others = [CitingEntry("P2", "X", "10090", frozenset())]
+    reviewed = GeneRecord("P1", "9606", frozenset(), frozenset({"ABC1"}), frozenset())
+    unreviewed = replace(reviewed, reviewed=False)
+    assert score_lead(reviewed, others, None) == (1, "few_citing_entries")
+    assert score_lead(unreviewed, others, None) == (
+        1 - UNREVIEWED_PENALTY,
+        "few_citing_entries;own_entry_unreviewed",
+    )
+
+
+@pytest.mark.parametrize(
+    "others,evidence,expected",
+    [
+        # SRPRB: the crystal pairs human SRalpha with mouse SRbeta.
+        (
+            [
+                CitingEntry("P08240", "SRPRA", "9606", frozenset()),
+                CitingEntry("P47758", "Srprb", "10090", frozenset()),
+            ],
+            "EXP",
+            "evidence_code",
+        ),
+        # An author statement may rest on the ortholog; it is not an assay claim.
+        ([CitingEntry("P47758", "Srprb", "10090", frozenset())], "TAS", "wrong_gene"),
+        ([CitingEntry("P08240", "SRPRA", "9606", frozenset())], "EXP", "wrong_gene"),
+        # A combinatorial manual assertion with an experimental component counts as EXP.
+        (
+            [CitingEntry("P47758", "Srprb", "10090", frozenset())],
+            "ECO:0007744",
+            "evidence_code",
+        ),
+    ],
+)
+def test_lead_kind(others, evidence, expected):
+    """A direct assay row whose paper the ortholog's entry cites is an evidence-code lead."""
+    own = GeneRecord("Q9Y5M8", "9606", frozenset(), frozenset({"SRPRB"}), frozenset())
+    assert lead_kind(own, others, evidence) == expected
+
+
+def test_srprb_lead_is_an_evidence_code_lead():
+    """The SRPRB EXP row from the mixed-species structure paper is reported as such."""
+    citing = {
+        "16439358": [
+            CitingEntry("P08240", "SRPRA", "9606", frozenset({"PTHR43134"})),
+            CitingEntry("P47758", "Srprb", "10090", frozenset({"PTHR45909"})),
+        ]
+    }
+    leads = find_leads([GENES / "human" / "SRPRB"], citing=citing, publications_dir=PUBLICATIONS)
+    exp = [r for r in leads if r["evidence"] == "EXP"]
+    assert exp and all(r["lead_kind"] == "evidence_code" for r in exp)
+    nas = [r for r in leads if r["evidence"] == "NAS"]
+    assert nas and all(r["lead_kind"] == "wrong_gene" for r in nas)
+
+
+def test_row_shared_with_a_local_paralog_is_down_weighted():
+    """GstO1 and GstO2 carry the same FlyBase rows from the Omega GST paper."""
+    se = CitingEntry("Q9VSL3", "se", "7227", frozenset({"PTHR43968"}))
+    dirs = [GENES / "DROME" / "GstO1", GENES / "DROME" / "GstO2"]
+    leads = find_leads(dirs, citing={"16712527": [se]}, publications_dir=PUBLICATIONS)
+    assert leads
+    assert all("shared_with_local_paralog" in r["reasons"] for r in leads)
+    alone = find_leads(dirs[:1], citing={"16712527": [se]}, publications_dir=PUBLICATIONS)
+    assert alone and not any("shared_with_local_paralog" in r["reasons"] for r in alone)
+
+
+def test_paralog_share_needs_a_shared_family(tmp_path):
+    """The same row on a gene of another family is not a family annotation."""
+    a = _gene_folder(
+        tmp_path / "a",
+        "AC   P00001;\nOX   NCBI_TaxID=9606;\nDR   PANTHER; PTHR1; X; 1.\n",
+    )
+    b = _gene_folder(
+        tmp_path / "b",
+        "AC   P00002;\nOX   NCBI_TaxID=9606;\nDR   PANTHER; PTHR2; X; 1.\n",
+        acc="P00002",
+    )
+    shared = shared_annotation_carriers([a, b])
+    key = ("PMID:1", "GO:0003674", "UniProt")
+    assert sorted((c.accession, sorted(c.families), c.taxon) for c in shared[key]) == [
+        ("P00001", ["PTHR1"], "9606"),
+        ("P00002", ["PTHR2"], "9606"),
+    ]
+    citing = {"1": [CitingEntry("P9", "X", "9606", frozenset({"PTHR1"}))]}
+    (lead,) = find_leads([a, b], citing=citing, publications_dir=tmp_path)[:1]
+    assert "shared_with_local_paralog" not in lead["reasons"]
+
+
+def test_copy_on_the_citing_paralog_keeps_the_lead():
+    """CNGB3's row from the CNGA3 screen sits beside CNGA3's own copy of it.
+
+    CNGA3 cites the paper, so its copy is the row on the right gene: evidence
+    for the wrong-gene lead, not a family-wide annotation.
+    """
+    cnga3 = CitingEntry("Q16281", "CNGA3", "9606", frozenset({"PTHR45638"}))
+    dirs = [GENES / "human" / "CNGB3", GENES / "human" / "CNGA3"]
+    leads = find_leads(dirs, citing={"11536077": [cnga3]}, publications_dir=PUBLICATIONS)
+    cngb3 = [r for r in leads if r["gene"] == "human/CNGB3"]
+    assert cngb3
+    assert not any("shared_with_local_paralog" in r["reasons"] for r in cngb3)
+
+
+def test_same_family_ortholog_folder_is_not_a_paralog(tmp_path):
+    """A same-family carrier in another species is an ortholog, not a family annotation."""
+    human = _gene_folder(
+        tmp_path / "a",
+        "AC   P00001;\nOX   NCBI_TaxID=9606;\nDR   PANTHER; PTHR1; X; 1.\n",
+    )
+    mouse = _gene_folder(
+        tmp_path / "b",
+        "AC   P00002;\nOX   NCBI_TaxID=10090;\nDR   PANTHER; PTHR1; X; 1.\n",
+        acc="P00002",
+        taxon="10090",
+    )
+    citing = {"1": [CitingEntry("P9", "X", "9606", frozenset({"PTHR1"}))]}
+    leads = find_leads([human, mouse], citing=citing, publications_dir=tmp_path)
+    assert leads
+    assert not any("shared_with_local_paralog" in r["reasons"] for r in leads)

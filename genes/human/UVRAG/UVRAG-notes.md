@@ -35,3 +35,37 @@ Falcon deep research was started for UVRAG on 2026-06-02. The run timed out afte
 - UVRAG has no TM or signal peptide (C2 domain, coiled coil), so this is a recruited peripheral pool. It stays at the root, with no ER membrane row.
 - The part_of qualifier on the IDA reads as membership of the ER-bound RINT-1 tether and is left unchanged.
 - The GO:0005783 that appears as a proposed replacement on the Reactome ERGIC-membrane row was not touched.
+
+## 2026-11-22 ORGANELLES lysosome batch 2
+
+- GOA has two GO:0005764 rows (IEA GO_REF:0000044; IDA PMID:19270696). The review mentions GO:0005764 five times: the two rows, one proposed replacement on the out-of-scope GO:0000323 lytic vacuole IBA row (MODIFY to lysosome, late endosome, autophagosome), and two core_functions locations. No NEW rows and no drift.
+- PMID:18843052 (Itakura et al. 2008; PMC2592660): PMC and Europe PMC returned no full text. Abstract: [PMID:18843052 "UVRAG primarily associates with Rab9-positive endosomes"]. PMID:19270696 (Matsunaga et al. 2009): abstract-only, no PMC copy; its abstract places GFP-Rubicon, not UVRAG, at the endosome/lysosome.
+- Call: both rows ACCEPT -> KEEP_AS_NON_CORE on curator deference (rule 9); lysosome removed from both core_functions.locations. UNDECIDED is the close alternative if the unread figures rest only on LysoTracker or LAMP2. Recruited cytosolic subunit, mTORC1-regulated, so no tethering route.
+- The lytic vacuole row's proposed replacement still lists lysosome; left for the vacuole series.
+
+### Review follow-up (2026-11-22)
+
+- The GO:0000323 lytic vacuole MODIFY row now carries a re-reading note: the lysosome replacement is retained as a non-core location only; action left for the vacuole series.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+Stage rows and the GO:0000323 row checked under rule 11 (no GO:0005768 root row exists).
+
+- GO:0005770 late endosome (IEA, IDA PMID:19270696): stay ACCEPT (core). The curated line behind
+  the UniProt item names a late stage marker in its abstract:
+  [PMID:18843052 "UVRAG primarily associates with Rab9-positive endosomes"]. PMC2592660 returned no
+  full text from the PMC API, so endogenous versus tagged protein is unchecked. The activity is
+  placed at this stage by PMID:18552835 (class C Vps complex, Rab7 activity and autophagosome
+  fusion with late endosomes/lysosomes) and PMID:24550300 (fusogenic SNARE assembly).
+- GO:0005769 early endosome (IEA, EXP PMID:18552835, IDA PMID:19270696): ACCEPT to
+  KEEP_AS_NON_CORE. All three papers are abstract-only (PMC2878716 also returned no text); none
+  names an early endosome marker, PMID:19270696's abstract is about GFP-Rubicon, and UniProt
+  notes colocalisation with early endosomes is only partial (PMID:24056303). Kept on deference as
+  a minor pool; removed from the first core function's locations.
+- GO:0000323 lytic vacuole IBA: MODIFY to KEEP_AS_NON_CORE, replacements removed. The PAINT IBD at
+  PTN000389174 (PTHR15157) is seeded only by Q9P2Y5; lysosome is_a lytic vacuole (OAK), so the row
+  stands on UVRAG's lysosome lines, which are KEEP_AS_NON_CORE. Late endosome and autophagosome are
+  not lytic vacuoles, so they could not be MODIFY replacements. WRONG_QUALIFIER CHECK (GO_CENTRAL).
+  The MODIFY-without-propagation_review warning is gone.
+- GO:0031410 cytoplasmic vesicle MODIFY row: action unchanged; the coordinator dropped early endosome
+  from its replacements in this batch, since the early endosome rows are now non-core.

@@ -12,17 +12,20 @@ from ai_gene_review.module_qc import (
     collect_module_qc,
     collect_uniprot_groundings,
     index_gene_reviews,
+    intentionally_ungrounded_leaf_nodes,
     is_leaf_node,
     iter_nodes,
     leaf_nodes_missing_representatives,
     module_deep_research,
     module_gene_review_summary,
+    node_concrete_nonprotein_groundings,
     node_representative_groundings,
     review_completeness,
     run_data_qc,
 )
+from tests.frozen_repo import FROZEN_REPO
 
-MODULES_DIR = Path("modules")
+MODULES_DIR = FROZEN_REPO / "modules"
 SCHEMA_PATH = Path("src/ai_gene_review/schema/gene_review.yaml")
 
 
@@ -146,6 +149,70 @@ def test_family_without_representatives_is_not_grounded():
     assert node_representative_groundings(node) == []
 
 
+def test_concrete_nonprotein_family_member_satisfies_leaf_grounding():
+    data = {
+        "module": {
+            "id": "srp_rna_module",
+            "annotons": [
+                {
+                    "participant": {
+                        "selector_type": "FAMILY",
+                        "family": {
+                            "preferred_term": "bacterial 4.5S SRP RNA family",
+                            "term": {
+                                "id": "RFAM:RF00169",
+                                "label": "Bacterial small signal recognition particle RNA",
+                            },
+                            "representative_members": [
+                                {
+                                    "preferred_term": (
+                                        "ffs (Pseudomonas putida KT2440 "
+                                        "4.5S SRP RNA)"
+                                    ),
+                                    "term": {"id": "NCBIGene:26969983"},
+                                }
+                            ],
+                        },
+                    }
+                }
+            ],
+        }
+    }
+
+    node = data["module"]
+
+    assert node_representative_groundings(node) == []
+    assert node_concrete_nonprotein_groundings(node) == [
+        {
+            "id": "NCBIGene:26969983",
+            "label": "ffs (Pseudomonas putida KT2440 4.5S SRP RNA)",
+        }
+    ]
+    assert leaf_nodes_missing_representatives(data) == []
+
+
+def test_concrete_nonprotein_gene_satisfies_leaf_grounding():
+    data = {
+        "module": {
+            "id": "rnase_p",
+            "annotons": [
+                {
+                    "participant": {
+                        "selector_type": "GENE",
+                        "gene": {
+                            "preferred_term": "RNaseP:RNA",
+                            "term": {"id": "FB:FBgn0046696"},
+                        },
+                    }
+                }
+            ],
+        }
+    }
+
+    assert node_representative_groundings(data["module"]) == []
+    assert leaf_nodes_missing_representatives(data) == []
+
+
 def test_protein_complex_active_units_grounded():
     node = {
         "id": "n",
@@ -197,24 +264,87 @@ def test_homology_selector_anchor_is_grounded(selector_type, slot):
     assert groundings == [{"id": "UniProtKB:P0ABC9", "label": "E. coli BetT"}]
 
 
+def test_name_only_gene_product_does_not_ground_leaf():
+    data = {
+        "module": {
+            "id": "pathway",
+            "parts": [
+                {
+                    "node": {
+                        "id": "hidden_orf_step",
+                        "label": "Hidden ORF step",
+                        "annotons": [
+                            {
+                                "participant": {
+                                    "selector_type": "PROTEIN_COMPLEX",
+                                    "protein_complex": {
+                                        "active_units": [
+                                            {
+                                                "participant": {
+                                                    "selector_type": "GENE_PRODUCT",
+                                                    "gene_product": {
+                                                        "preferred_term": "LhpF (Pseudomonas aeruginosa)",
+                                                        "description": "Named ORF with no UniProtKB accession.",
+                                                    },
+                                                }
+                                            }
+                                        ]
+                                    },
+                                }
+                            }
+                        ],
+                    }
+                }
+            ],
+        }
+    }
+
+    node = data["module"]["parts"][0]["node"]
+
+    assert node_representative_groundings(node) == []
+    assert leaf_nodes_missing_representatives(data) == [
+        {
+            "id": "hidden_orf_step",
+            "label": "Hidden ORF step",
+            "annoton_count": 1,
+            "selector_types": ["PROTEIN_COMPLEX"],
+        }
+    ]
+
+
 def test_bbsome_leaf_grounding():
-    # bbsome.yaml grounds most subunits to concrete UniProt accessions, but the
-    # cargo-trafficking leaf references the BBSome only by its GO complex term
-    # (no active_units / representative members), so it is correctly flagged.
+    # The completed BBSome module should ground every terminal role to concrete
+    # UniProt accessions, including BBSome-as-cargo-adaptor leaves that also
+    # carry the GO complex term.
     data = load_module("bbsome.yaml")
     flagged = leaf_nodes_missing_representatives(data)
-    flagged_ids = {item["id"] for item in flagged}
-    assert "bbsome_cargo_trafficking" in flagged_ids
-    # The octamer leaf lists concrete subunits, so it must not be flagged.
-    assert "bbsome_core_octamer" not in flagged_ids
+    assert flagged == []
 
 
-def test_ras_mapk_flags_abstract_family_leaves():
-    # erk_cascade.yaml uses some FAMILY selectors without representatives.
-    data = load_module("erk_cascade.yaml")
+def test_abstract_family_leaf_is_flagged_among_grounded_leaves():
+    """Only the FAMILY leaf without representative members is reported."""
+
+    def family_leaf(node_id: str, **family) -> dict:
+        participant = {
+            "selector_type": "FAMILY",
+            "family": {"preferred_term": node_id, **family},
+        }
+        return {"node": {"id": node_id, "annotons": [{"participant": participant}]}}
+
+    member = {"preferred_term": "SOS1", "term": {"id": "UniProtKB:Q07889"}}
+    data = {
+        "module": {
+            "id": "cascade",
+            "parts": [
+                family_leaf("adaptor"),
+                family_leaf("gef", representative_members=[member]),
+            ],
+        }
+    }
     flagged = leaf_nodes_missing_representatives(data)
-    # At least one leaf (e.g. the SOS GEF step) lacks representative members.
-    assert any("FAMILY" in item["selector_types"] for item in flagged), flagged
+    assert [(item["id"], item["selector_types"]) for item in flagged] == [
+        ("adaptor", ["FAMILY"])
+    ]
 
 
 def test_abstract_scope_skips_leaf_representative_grounding():
@@ -238,6 +368,75 @@ def test_abstract_scope_skips_leaf_representative_grounding():
         },
     }
     assert leaf_nodes_missing_representatives(data) == []
+
+
+def test_intentionally_ungrounded_leaf_skips_representative_grounding():
+    data = {
+        "module": {
+            "id": "cycle",
+            "parts": [
+                {
+                    "node": {
+                        "id": "distributed_step",
+                        "label": "Distributed step",
+                        "intentionally_ungrounded": True,
+                        "annotons": [
+                            {
+                                "participant": {
+                                    "selector_type": "ANY_WITH_FUNCTION",
+                                    "required_function": {
+                                        "term": {
+                                            "id": "GO:0008757",
+                                            "label": "S-adenosylmethionine-dependent methyltransferase activity",
+                                        }
+                                    },
+                                }
+                            }
+                        ],
+                    }
+                }
+            ],
+        }
+    }
+
+    assert leaf_nodes_missing_representatives(data) == []
+    assert intentionally_ungrounded_leaf_nodes(data) == [
+        {
+            "id": "distributed_step",
+            "label": "Distributed step",
+            "annoton_count": 1,
+            "selector_types": ["ANY_WITH_FUNCTION"],
+        }
+    ]
+
+
+def test_annotonless_leaf_skips_representative_grounding():
+    data = {
+        "module": {
+            "id": "motility",
+            "parts": [
+                {
+                    "node": {
+                        "id": "flagellar_motor_rotation_output",
+                        "label": "Flagellum-dependent motility output",
+                        "module_type": "BIOLOGICAL_PROCESS",
+                        "concepts": [
+                            {
+                                "preferred_term": "bacterial-type flagellum-dependent cell motility",
+                                "term": {
+                                    "id": "GO:0071973",
+                                    "label": "bacterial-type flagellum-dependent cell motility",
+                                },
+                            }
+                        ],
+                    }
+                }
+            ],
+        }
+    }
+
+    assert leaf_nodes_missing_representatives(data) == []
+    assert intentionally_ungrounded_leaf_nodes(data) == []
 
 
 # ---------------------------------------------------------------------------
@@ -336,8 +535,9 @@ def test_module_gene_review_summary_join(tmp_path):
 # ---------------------------------------------------------------------------
 
 
-def test_module_deep_research_present():
-    result = module_deep_research(MODULES_DIR / "photosynthesis.yaml")
+def test_module_deep_research_present(tmp_path):
+    (tmp_path / "demo-deep-research-falcon.md").write_text("# research\n")
+    result = module_deep_research(tmp_path / "demo.yaml")
     assert result["has_deep_research"] is True
     assert any(r["provider"] == "falcon" for r in result["reports"])
 
@@ -364,10 +564,13 @@ def test_run_data_qc_returns_compliance():
 def test_collect_module_qc_smoke():
     yaml_path = MODULES_DIR / "bbsome.yaml"
     data = load_module("bbsome.yaml")
-    qc = collect_module_qc(yaml_path, data, schema_path=SCHEMA_PATH)
+    qc = collect_module_qc(
+        yaml_path, data, schema_path=SCHEMA_PATH, genes_dir=FROZEN_REPO / "genes"
+    )
     assert set(qc) == {
         "data_qc",
         "leaf_nodes_missing_representatives",
+        "intentionally_ungrounded_leaf_nodes",
         "conformance_violations",
         "module_ref_violations",
         "reaction_chaining",
@@ -377,6 +580,7 @@ def test_collect_module_qc_smoke():
         "function_conformance",
     }
     assert qc["module_deep_research"]["has_deep_research"] is False
+    assert qc["intentionally_ungrounded_leaf_nodes"] == []
     assert qc["module_ref_violations"] == []
 
 

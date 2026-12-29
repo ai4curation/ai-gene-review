@@ -105,9 +105,17 @@ slots:
     description: Supporting text from the full-text PDF when the full text cannot be committed to the repository.
       This is an interim solution for cases where we have access to full text but cannot share it publicly.
       Unlike supporting_text, this field is not validated against cached publication text.
-  full_text_unavailable:
-    range: boolean
-    description: Whether the full text is unavailable
+  full_text_request:
+    range: FullTextRequest
+    inlined: true
+    description: >-
+      A request for someone with the cited publication's full text to check
+      this quote or claim. Whether the full text is available is never stored
+      here: it is worked out from the publications cache entry when a page is
+      rendered or a file is validated. A request is resolved, and never marked
+      so, when its supporting_text exactly matches a signed excerpt, or (for
+      VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
+      Lists and works through requests with `just full-text-requests`.
   evidence_type:
     range: EvidenceType
     description: Source GO evidence code (e.g., IDA, IBA, ISS, TAS), or an explicitly supported ECO identifier when the source supplies no GO shorthand.
@@ -761,7 +769,6 @@ classes:
       - findings
       - is_invalid
       - publication_type
-      - full_text_unavailable
       - reference_review
     slot_usage:
       id:
@@ -1118,7 +1125,6 @@ classes:
     slots:
       - statement
       - supporting_text
-      - full_text_unavailable
       - reference_section_type
       - record_section
       - finding_review
@@ -1147,9 +1153,53 @@ classes:
       - reference_id
       - supporting_text
       - supporting_text_fulltext
-      - full_text_unavailable
+      - full_text_request
       - reference_section_type
       - record_section
+    slot_usage:
+      full_text_request:
+        description: >-
+          Asks someone with the full text to check a claim. The quote is still
+          checked against the cache, and one that is not found is an error; leave
+          supporting_text out and use claims_to_check instead. If the
+          quote exactly matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT
+          only) validates against cached full text, the request is resolved and
+          validation says it can be removed. A quote
+          read from a PDF that cannot be cached belongs in supporting_text_fulltext.
+
+  FullTextRequest:
+    description: >-
+      A request for someone with access to a publication's full text to check a
+      claim. Shared with the other mechs (mechmaker evidence model). Only the
+      request is stored; availability is worked out from the publications cache,
+      and resolution from whether the quote matches a signed excerpt or (for
+      VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
+    attributes:
+      reason:
+        range: FullTextRequestReason
+        required: true
+        description: What the full text is needed for.
+      note:
+        range: string
+        description: Free-text detail for whoever takes the request on.
+      claims_to_check:
+        range: string
+        multivalued: true
+        description: >-
+          Specific claims that whoever has the full text should check against
+          it. Each listed claim is a target for an excerpt.
+        examples:
+          - value: APEX1 knockdown reduces AP endonuclease activity in nuclear extracts
+          - value: the Fig. 3B localisation is nuclear, not cytoplasmic
+      requested_by:
+        range: string
+        description: Who raised the request (an ORCID, GitHub handle or agent name).
+      status:
+        range: FullTextRequestStatus
+        ifabsent: string(OPEN)
+        description: >-
+          OPEN until someone finds the full text cannot be obtained. Resolved is
+          never stored: it is worked out from validation.
 
   # ============== Module KB Classes ==============
   #
@@ -1251,6 +1301,36 @@ classes:
           examples, an ancestral node makes a clade-level evolutionary claim:
           extant descendants are inferred to retain the function unless there is
           evidence of divergence, neofunctionalization, or loss of key residues.
+      clade_nodes:
+        range: CladeNodeDescriptor
+        multivalued: true
+        inlined_as_list: true
+        description: >-
+          PANTHER tree node(s) whose descendants are among the proteins this
+          descriptor means. A clade node adds members: the descriptor selects
+          the union of the proteins below its clade nodes and the proteins
+          matched by its term and family_terms. It never narrows those other
+          groundings, so a node may cover only part of the intended group (one
+          phylum's clade, say) beside family_terms that cover the rest. Use
+          this when no single subfamily covers the intended ortholog group
+          (PANTHER may split one group between subfamilies of the same name)
+          or when part of the group has a clean node and part does not. A
+          clade node states membership only: it makes no claim that a function
+          arose at the node, and needs no PAINT IBD. The descriptor must also
+          name the PANTHER family (in term or family_terms) whose tree the node
+          belongs to. Representative members that are leaves of that tree must
+          sit below one of the nodes.
+
+  CladeNodeDescriptor:
+    is_a: Descriptor
+    description: >-
+      A PANTHER tree node (a PTN identifier, e.g. PANTHER:PTN001252392) used
+      to delimit a clade: the extant proteins below the node. It states
+      membership only. Unlike an AncestralNodeDescriptor it does not say that
+      a function arose at, or was present in, the ancestor the node
+      represents. PTN identifiers are designed to carry forward between
+      PANTHER releases, which subfamily identifiers do not. Use the
+      description to say what the clade covers and what it leaves out.
 
   AncestralNodeDescriptor:
     is_a: Descriptor
@@ -1285,6 +1365,12 @@ classes:
         description: >-
           Active units or role-bearing components of the complex. This is used
           to avoid leaving functionally important complex structure as prose.
+          The module engine (module_logic) evaluates a complex with active units
+          as a conjunction: the complex step holds in a context only when every
+          listed unit holds, each through its own participant selector. List the
+          units that must all be present, which can be a discriminating subset
+          of the subunits; a unit that is common to unrelated complexes or is
+          not required belongs in prose, not in this list.
 
   ComplexUnit:
     description: A role-bearing unit within a protein complex descriptor.
@@ -1601,6 +1687,14 @@ classes:
         range: ModuleTypeEnum
       description:
         range: string
+      intentionally_ungrounded:
+        range: boolean
+        description: >-
+          Whether this terminal node intentionally represents a distributed or
+          open-ended role that cannot be grounded to a single representative
+          protein without misrepresenting the module. Set this only on leaf
+          nodes whose abstract participant selector is part of the biological
+          model, not a placeholder awaiting curation.
       concepts:
         range: Descriptor
         multivalued: true
@@ -2535,7 +2629,9 @@ classes:
         inlined_as_list: true
         description: >-
           Cellular anatomical entities (e.g. membranes, nucleus, cytosol, organelle
-          parts) where the gene product functions. Do NOT use this for protein-containing
+          parts) or virion components (e.g. virion membrane, for a viral protein)
+          where the gene product functions: descendants of GO:0110165 or GO:0044423,
+          per GORULE:0000061. Do NOT use this for protein-containing
           complexes (GO:0032991 and its descendants) — record complex membership in
           in_complex instead.
         bindings:
@@ -2801,6 +2897,24 @@ classes:
         range: SupportingTextInReference
         multivalued: true
         description: Supporting text from literature for this review
+      biological_meaning:
+        range: BiologicalMeaningAssessment
+        inlined: true
+        description: >-
+          Whether the rule is a sensible biological statement: do its condition
+          sets pick out recognisable biological units, and is the consequent the
+          most informative true statement about them? This is judged separately
+          from accuracy (annotation_assessments): a rule can be true for every
+          protein it matches and still say almost nothing.
+      biological_units:
+        range: BiologicalUnit
+        multivalued: true
+        inlined_as_list: true
+        description: >-
+          The biological units (families, complexes, pathway steps) the condition
+          sets resolve into, each with the most informative term that is true
+          of it. This is the evidence for biological_meaning, and the plan for a
+          SPLIT.
       corrections:
         range: RuleReviewCorrection
         multivalued: true
@@ -2810,6 +2924,96 @@ classes:
           showed to be wrong, each with the evidence that refuted it. The
           wrong claim is removed from the review's prose and recorded here, so
           that review errors stay countable and can become test cases.
+      source_defects:
+        range: SourceDefect
+        multivalued: true
+        inlined_as_list: true
+        description: >-
+          Defects found, while reviewing the rule, in an annotation record the
+          review cites as a receipt (for example a curated GOA row whose
+          reference looks mis-keyed), in reportable structured form. Set
+          `record` to the row (subject, term, evidence code, reference). A
+          defect of the rule itself is the review's verdict, not a source
+          defect. See docs/source_defects.md.
+
+  BiologicalMeaningAssessment:
+    description: >-
+      Rule-level judgement of biological meaning, with the measurements it rests on.
+    attributes:
+      assessment:
+        range: RuleMeaningEnum
+        required: true
+        description: The judgement
+      notes:
+        range: string
+        description: Reasoning, naming the units and terms in biological_units
+      consequent_descendant_count:
+        range: integer
+        minimum_value: 0
+        description: >-
+          Number of is_a/part_of descendants of the consequent GO term, as a measure
+          of how general it is (projects/ARBA_REVIEW/rule_redundancy.tsv
+          go_descendants, or QuickGO). The project treats more than 200 as very general.
+      sets_covered_by_more_specific_rule:
+        range: integer
+        minimum_value: 0
+        description: >-
+          Number of this rule's condition sets that a rule asserting a more
+          specific term also matches (rule_redundancy.tsv covered_sets). UniProt
+          keeps only the most specific ARBA term on a protein, so a covered set
+          emits nothing.
+      covering_terms:
+        range: string
+        multivalued: true
+        description: GO ids of the more specific terms that cover sets of this rule
+      sets_examined_for_meaning:
+        range: integer
+        minimum_value: 0
+        description: >-
+          How many condition sets were assigned to a biological unit. When this is
+          less than the rule's set count, the judgement is from a sample and
+          notes must say how the sample was taken.
+
+  BiologicalUnit:
+    description: >-
+      A recognisable biological unit that one or more condition sets select, with
+      the most informative GO term that is true of it.
+    attributes:
+      name:
+        range: string
+        required: true
+        description: Name of the unit (e.g. "Dicer", "ESCRT-III", "PI synthase")
+      unit_kind:
+        range: BiologicalUnitKindEnum
+        description: What kind of unit it is
+      condition_sets:
+        range: integer
+        multivalued: true
+        description: Numbers of the condition sets that select this unit
+      example_proteins:
+        range: string
+        multivalued: true
+        description: UniProt accessions of members that match those sets
+      most_informative_term_id:
+        range: string
+        description: >-
+          GO id of the most informative term that curated annotation supports for
+          this unit, in the same aspect as the rule's consequent
+      most_informative_term_label:
+        range: string
+        description: Official label of that term (checked against the label cache)
+      term_relation:
+        range: UnitTermRelationEnum
+        description: How that term relates to the rule's consequent
+      evidence:
+        range: string
+        multivalued: true
+        description: >-
+          Checkable facts: accession, GO id, evidence code and reference for the
+          curated annotation that supports the term on a member
+      notes:
+        range: string
+        description: Anything else, e.g. why no better term exists
 
   RuleReviewCorrection:
     description: >-
@@ -2943,6 +3147,26 @@ classes:
       notes:
         range: string
         description: Reviewer notes on this specific condition set
+      uniprot_query:
+        range: string
+        description: UniProtKB query equivalent to this condition set
+      uniprot_release:
+        range: string
+        description: UniProtKB release the counts below were taken from (e.g. 2026_04)
+      matched_count:
+        range: integer
+        minimum_value: 0
+        description: UniProtKB entries matching the set
+      reviewed_matched_count:
+        range: integer
+        minimum_value: 0
+        description: Reviewed (Swiss-Prot) entries matching the set
+      reviewed_supported_count:
+        range: integer
+        minimum_value: 0
+        description: >-
+          Reviewed matches that carry the consequent, or a descendant, on evidence
+          other than this rule (not IEA GO_REF:0000117)
       pairwise_overlap:
         range: PairwiseOverlap
         multivalued: true
@@ -3095,7 +3319,18 @@ classes:
       incorrect_examples:
         range: string
         multivalued: true
-        description: UniProt accessions for which the consequent is incorrect
+        description: >-
+          UniProt accessions that carry the consequent from this rule and for
+          which it is incorrect. A protein that only matches the conditions goes
+          in would_match_examples.
+      would_match_examples:
+        range: string
+        multivalued: true
+        description: >-
+          UniProt accessions that match the rule's conditions and should not
+          carry the consequent, but that the rule does not annotate (typically
+          reviewed entries). They show what the rule does to unreviewed
+          relatives; they are weaker evidence than incorrect_examples.
       consequent_obsolete:
         range: boolean
         description: >-
@@ -4043,6 +4278,52 @@ enums:
           The GO Consortium's ontology editors, for a defect in a term itself -
           its label, definition, or placement in the graph - rather than in any
           annotation using it.
+      SYNGO:
+        description: >-
+          SynGO expert curation of synaptic genes (assigned_by SynGO in GOA). SynGO
+          annotates the species studied and maps the annotation to the human
+          ortholog, so a defect can sit on the rodent row, the human row, or both.
+      AGBASE:
+        description: AgBase curation (assigned_by AgBase in GOA).
+      HGNC_UCL:
+        description: >-
+          The HGNC-UCL curation group (assigned_by HGNC-UCL in GOA). A separate
+          group from ARUK_UCL: both are at UCL, but a report has to reach the
+          team that made the row.
+      PARKINSONSUK_UCL:
+        description: >-
+          The ParkinsonsUK-UCL curation group (assigned_by ParkinsonsUK-UCL in
+          GOA). As for HGNC_UCL, distinct from ARUK_UCL despite the shared
+          institution.
+      GDB:
+        description: >-
+          The legacy GDB annotation set (assigned_by GDB in GOA), largely TAS rows
+          on human entries.
+      YUBIOLAB:
+        description: YuBioLab curation (assigned_by YuBioLab in GOA).
+      MENGO:
+        description: >-
+          MENGO, the microbial energy processes GO curation project (assigned_by
+          MENGO in GOA).
+      PROSITE:
+        description: >-
+          A PROSITE pattern or its ProRule (e.g. PS00161 / PRU10119), where the
+          rule places a protein name, EC number or feature on every match of a
+          motif too broad to support it. The fix is to the rule's scope. Distinct
+          from UNIPROT, which only applies the rule, and from INTERPRO, whose
+          InterPro2GO mappings are a different mechanism; PROSITE assigns no GOA
+          rows of its own.
+      RCSB_PDB:
+        description: >-
+          RCSB PDB entry or entity metadata - a deposition's description strings
+          rather than its sequences or coordinates.
+      AFFINAGE:
+        description: >-
+          An Affinage gene record (the Cheeseman Lab LLM synthesis served at
+          affinage.wi.mit.edu and cached here as GENE-deep-research-affinage.md).
+          The defect is in the synthesis itself - a wrong grounding, an omitted
+          complex, a malformed citation - not in any GOA row, so `record` is the
+          record's URL and `slot` is the field within it.
       OTHER:
         description: Name the resource in the explanation.
 
@@ -4088,6 +4369,36 @@ enums:
           shares a defect that is not a per-row judgement (e.g. a qualifier used
           consistently across one campaign's output). Fixable in bulk, and the
           explanation should give the date range and row count.
+      ORTHOLOG_TRANSFER_AS_EXPERIMENTAL:
+        description: >-
+          An annotation made from an experiment in another species was recorded on
+          the gene with an experimental evidence code (IDA, IMP, ...) rather than as
+          an orthology transfer (ISO). The experiment can be sound; the row
+          misstates how its evidence reaches this gene. Usually a resource's
+          documented convention, so raise it once rather than per row.
+      CONTEXT_NOT_ASSAYED:
+        description: >-
+          The cited work shows the activity but not the biological context the term
+          asserts. Typical case: a precomposed "X involved in Y" term (for example a
+          channel activity involved in regulation of presynaptic membrane potential)
+          annotated from a protein expressed in heterologous cells, which can
+          support X but cannot reach Y. The correction is usually the plain
+          activity term.
+      BACKGROUND_CLAIM_CURATED:
+        description: >-
+          The annotation rests on a statement the cited paper makes about earlier
+          work (typically in its abstract or introduction, with a citation), not
+          on any result the paper itself reports. The paper can be sound; it
+          contains no experiment on this gene for this term. Pair with
+          defect_type WRONG_REFERENCE; corrected_value is the primary paper the
+          statement cites, when it can be identified.
+      OVERINTERPRETED_RESULT:
+        description: >-
+          The paper does report an experiment on this gene, but the annotation
+          claims more than the result shows, e.g. a NOT drawn from a weak
+          single-knockdown phenotype that a redundant paralog or homeolog masks,
+          or a process term drawn from a marker change alone. Distinct from
+          SPECULATION_AS_ASSERTION, where the source itself hedges.
       OTHER: {}
       UNKNOWN: {}
 
@@ -4454,6 +4765,14 @@ enums:
         description: combinatorial computational and experimental evidence used in manual assertion
         meaning: ECO:0007744
 
+      "ECO:0000312":
+        description: >-
+          imported information used in manual assertion. Like ECO:0007744, this has no
+          GAF letter code, so QuickGO serves such a row with a null goEvidence and a
+          resource submitting GPAD can place it in a GOA file with the evidence-code
+          column empty. See docs/goa-evidence.md.
+        meaning: ECO:0000312
+
   PaintLossEvidenceEnum:
     description: PAINT evidence codes that record a loss of function on a tree node.
     permissible_values:
@@ -4720,10 +5039,16 @@ enums:
         - rdfs:subClassOf
 
   GOCellularLocationEnum:
-    description: A cellular location term in the GO ontology (excludes protein-containing complexes)
+    description: >-
+      A cellular location term in the GO ontology: a descendant of GO:0110165
+      cellular anatomical entity or of GO:0044423 virion component, the two
+      branches GORULE:0000061 allows with located_in / is_active_in /
+      colocalizes_with. Excludes protein-containing complexes (GO:0032991),
+      which take part_of.
     reachable_from:
       source_nodes:
         - GO:0110165
+        - GO:0044423
       is_direct: false
       relationship_types:
         - rdfs:subClassOf
@@ -4994,6 +5319,52 @@ enums:
       COMPLETE:
         description: Review is complete
 
+  RuleMeaningEnum:
+    description: Whether a rule is a sensible biological statement
+    permissible_values:
+      COHERENT:
+        description: >-
+          The condition sets select one biological unit, or closely related ones,
+          and the consequent is the most informative term true of all of them
+      TRUE_BUT_UNINFORMATIVE:
+        description: >-
+          The consequent is true of what the sets select, but it is an umbrella
+          term: the units carry more specific terms (descendants of the
+          consequent) that say what they do. The remedy is to split toward those terms.
+      HETEROGENEOUS:
+        description: >-
+          The sets select unrelated units and the consequent fits only some of
+          them, or fits them for unrelated reasons (e.g. a term copied from a
+          pathway mapping onto enzymes that do different things)
+      NOT_ASSESSED:
+        description: Not judged, with the reason in notes
+
+  BiologicalUnitKindEnum:
+    description: Kinds of biological unit a condition set can select
+    permissible_values:
+      FAMILY:
+        description: A protein family or subfamily
+      COMPLEX:
+        description: Subunits of one complex
+      PATHWAY:
+        description: Enzymes or components of one pathway
+      ARCHITECTURE:
+        description: A domain architecture shared by several families
+      OTHER:
+        description: Something else, described in notes
+
+  UnitTermRelationEnum:
+    description: How a unit's most informative term relates to the rule's consequent
+    permissible_values:
+      SAME_AS_CONSEQUENT:
+        description: The consequent is already the most informative term
+      DESCENDANT_OF_CONSEQUENT:
+        description: A more specific term under the consequent
+      OUTSIDE_CONSEQUENT:
+        description: A term that is not under the consequent (the consequent does not fit this unit)
+      NONE_KNOWN:
+        description: No curated term was found for the unit
+
   RuleReviewErrorTypeEnum:
     description: Kinds of reasoning error found in rule reviews
     permissible_values:
@@ -5011,6 +5382,10 @@ enums:
         description: The GO hierarchy or a term's scope was misread (a descendant called unrelated, a non-descendant offered as more specific, a process term replaced by function terms)
       UNEXAMINED_RULE:
         description: A verdict was given on condition sets the review never recorded or read
+      MEANING_NOT_JUDGED:
+        description: >-
+          The review checked that annotations were true but did not judge whether the
+          rule is a meaningful or parsimonious biological statement
       UNSUPPORTED_SOURCE:
         description: The claim cited the review's own notes, an AI research file, a missing file or an unresolvable reference as literature
       TAXON_MISREAD:
@@ -5035,6 +5410,11 @@ enums:
         description: Rule should be removed or retired
       SPLIT:
         description: Rule should be split into multiple more specific rules
+      WITHDRAWN:
+        description: >-
+          UniProt no longer serves the rule (rule.withdrawn is true). This is a
+          fact about the rule's state, not a judgement that it was wrong; use
+          DEPRECATE for a rule that is still served and should be retired.
       MERGE:
         description: Rule should be merged with another related rule
       UNDECIDED:
@@ -5478,13 +5858,38 @@ enums:
       NONE:
         description: Not relevant to this gene's function (a candidate for removal from the references)
 
+  FullTextRequestReason:
+    description: Why a claim needs someone with the full text.
+    permissible_values:
+      VERIFY_SNIPPET_IN_CONTEXT:
+        description: >-
+          The quote is believed to come from the full text, which the repository
+          does not hold; check it there, in context.
+      FIND_SUPPORT:
+        description: >-
+          The claim needs a supporting quote from the full text, for example
+          because the current quote is not in the paper.
+      CHECK_FIGURES_TABLES:
+        description: The claim rests on figures, tables or supplementary data.
+
+  FullTextRequestStatus:
+    description: >-
+      Stored states of a full-text request. Resolved is never stored: a request
+      is resolved when its quote exactly matches a signed excerpt, or (for
+      VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
+    permissible_values:
+      OPEN:
+        description: Not yet resolved; tools may keep trying to obtain the full text.
+      UNOBTAINABLE:
+        description: Someone tried and could not obtain the full text; tools stop retrying.
+
   ReferenceCorrectnessEnum:
     description: >-
       Reviewer's overall manual assessment of a reference's trustworthiness, spanning both citation
       correctness (does the identifier point to the intended paper that supports its use) and
       scientific soundness (is that paper's claim reliable). Single-valued: record the most salient
       issue and elaborate in review_notes. Complements is_invalid (retracted/replaced) and
-      full_text_unavailable.
+      full_text_request.
     permissible_values:
       VERIFIED:
         description: Identifier resolves to the intended paper, which supports how it is used, with no soundness concerns
@@ -5680,7 +6085,9 @@ enums:
       WRONG:
         description: >-
           The activity contradicts the evidence or violates a hard best-practice
-          rule (e.g. binding-as-function, wrong causal directionality).
+          rule (e.g. wrong causal directionality, a function on the wrong gene
+          product). A binding-only activity whose binding is supported is
+          UNCERTAIN, not WRONG.
 
   GoCamConsistencyEnum:
     description: >-

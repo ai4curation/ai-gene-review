@@ -1,15 +1,17 @@
 ---
 title: "Antimicrobial Resistance (AMR) Project"
+collections: [MAPPINGS]
 maturity: MATURE
 tags: [BIOLOGY_DOMAIN, FLAGSHIP]
-species: [ECOLX, ECO8N, ENTCL, SALSP, AERME, KLEPN, AERER, BACFG, BACAN, BACSP, STAAU, BACSU, PSEAI, PRORE, ACIBZ, ACIBA, SPHSM, STAAT, MYCSM, STAHA, STAWA]
-genes: [mphA, mphB, mcr-1, aac6-Ib, mcr2, mcr-4, mcr-3, rmtE, rmtD, rmtF, ermA, ermF, ermJ, knt, ant, aadK, hph, strB, apmA, fosA5, fosA3, blaOXA-418, blaOXA-400, blaOXA-480, tetX, fosB, arr, ereB, lnuA, cfr]
+species: [ECOLX, ECO8N, MYCTU, ENTFC, ENTFA, ECOLI, BACCR, ENTCL, SALSP, AERME, KLEPN, AERER, BACFG, BACAN, BACSP, STAAU, BACSU, PSEAI, PRORE, ACIBZ, ACIBA, SPHSM, STAAT, MYCSM, STAHA, STAWA]
+genes: [mphA, mphB, mcr-1, aac6-Ib, mcr2, mcr-4, mcr-3, rmtE, rmtD, rmtF, ermA, ermF, ermJ, knt, ant, aadK, hph, strB, apmA, fosA5, fosA3, blaOXA-418, blaOXA-400, blaOXA-480, tetX, fosB, arr, ereB, lnuA, cfr, aac, vatD, vanYB, eptA]
 sidecars:
   slide_assets:
     - ANTIMICROBIAL_RESISTANCE/slides/aro2go-pipeline.svg
     - ANTIMICROBIAL_RESISTANCE/slides/aro2go-table.jpg
     - ANTIMICROBIAL_RESISTANCE/slides/candidates-by-term.svg
     - ANTIMICROBIAL_RESISTANCE/slides/cfr-review-table.jpg
+    - ANTIMICROBIAL_RESISTANCE/slides/rhea-coverage.svg
 manifest:
   slides:
     - href: ANTIMICROBIAL_RESISTANCE/slides/ANTIMICROBIAL_RESISTANCE-slides.html
@@ -17,22 +19,29 @@ manifest:
   artifacts:
     - href: https://claude.ai/artifact/96q6dgRv3WdTTC6pcCoT4z
       title: Project brief
+index_group: BACTERIA
 ---
 
 # Antimicrobial Resistance (AMR) Project
 
 **Bottom line:** antibiotic-resistance enzymes are well characterised
-biochemically, but their GO records usually carry only a generic electronic
-term such as `transferase activity`, or nothing at all. We reviewed 30 AMR
-determinants across 21 bacterial species (140 annotation rows, 47 of them
-proposed as `NEW`), and built the first ARO→GO bridge: a validated SSSOM
-mapping set (23 mappings plus 9 recorded gaps) from CARD's Antibiotic
-Resistance Ontology to GO. A pipeline chains UniProt `DR CARD` cross-references
-through that mapping, and applied to the 4,182 UniProtKB entries with a CARD
-cross-reference it yields 630 candidate new GO annotations after a
-subsumption filter removed 104 redundant ones. A manual spot check of six
-candidates found four correct, one redundant and one questionable, so the
+biochemically, but their GO records often carry only a generic electronic
+term such as `transferase activity`, or nothing at all. We reviewed 35 AMR
+determinants across 26 bacterial species and built the first ARO→GO bridge: a
+validated SSSOM mapping set (46 GO rows plus 20 recorded gaps) from CARD's
+Antibiotic Resistance Ontology to GO. Applied to the 4,182 UniProtKB entries
+with a CARD cross-reference, it yields 1,784 candidate new GO annotations on
+1,158 entries ([report](ANTIMICROBIAL_RESISTANCE/ANNOTATION_GAIN.md)). The
 candidates are curator leads, not automatic assertions.
+
+For enzymes, much of this already reaches GO another way: UniProt curates Rhea
+reactions on 3,441 of those entries, and for 3,385 every reaction maps to GO
+through GO's `rhea2go`. The gaps are 52 Rhea reactions with no GO term (aadA,
+Rmt, Cfr, Tet(X), Mph GTP reactions, MCR, …) and enzymes with no Rhea reaction
+(FosB, AAC(2'), Vat, VanY, EptA), so the GO term requests now name their Rhea
+reactions ([Rhea and rhea2go](#rhea-and-rhea2go)). aro2go stays complete, because
+it is the only route for non-enzymatic mechanisms, biological-process terms and
+entries without Rhea.
 
 We did this because CARD already holds expert-curated mechanism, drug and
 literature data for each determinant, and mining it is a cheap way to supply
@@ -57,6 +66,58 @@ This project tracks the annotation review of **antimicrobial resistance (AMR) de
 > **Open the curator-facing mapping page:** [ARO → GO mapping table](ANTIMICROBIAL_RESISTANCE/aro2go.html)
 >
 > This is the central reusable artifact for the AMR project. It shows the curated ARO→GO mappings, mapping gaps, CARD/AmiGO links, propagation scope, and candidate annotation impact in one place. Start here when reviewing or extending the AMR mapping set.
+
+## Rhea and rhea2go
+
+UniProt already curates Rhea reactions on most CARD entries, and GO's `rhea2go`
+propagates a molecular-function term from each, as with MphA/B. Tet(X) Q06DK7 shows
+the failure mode: it has RHEA:50004 and EC 1.14.13.231 but gets only the generic
+monooxygenase term, because no GO term carries that Rhea or EC xref.
+`just rhea-coverage` measures this against the live UniProt REST API and GO's current
+`rhea2go`/`ec2go` (`releases/2026-07-26`), and `just annotation-gain` reports it
+([Rhea section](ANTIMICROBIAL_RESISTANCE/ANNOTATION_GAIN.md#rhea-and-rhea2go)):
+
+| CARD-cross-referenced UniProt entries (UniProt 2026_04) | |
+|---|---:|
+| total | 4,182 |
+| with a Rhea reaction | 3,441 |
+| every reaction maps to GO through rhea2go | 3,385 |
+| some / none map | 14 / 42 |
+| no Rhea reaction (622 unreviewed) | 741 |
+| Rhea reactions on CARD entries with no GO term | 52 of 96 |
+| aro2go gives an MF that rhea2go/ec2go do not entail | 343 (289 only MF, 36 more specific, 18 different) |
+| aro2go gives a BP (rhea2go/ec2go give MF only) | 4,176 |
+
+What follows:
+
+- **GO term requests name their Rhea reactions.** Ten new drafts cover Rhea gaps on CARD
+  entries: aadA spectinomycin 9-adenylylation (RHEA:63228, 16 entries), Rmt G1405
+  methylation (RHEA:42772, 11), KamB/NpmA A1408, Tet(50/55/56) destructases, lipid A
+  phosphoethanolamine transfer (MCR, EptA), Sat, Hph, Rph, Knt and AadK. The existing eight
+  now state their Rhea status. `GO:0050073` needs only the GTP-dependent Mph Rhea xrefs.
+  See [GO_TERM_REQUESTS.md](ANTIMICROBIAL_RESISTANCE/GO_TERM_REQUESTS.md).
+- **`GO:0043838` is the wrong term for MCR/EptA.** It is defined from EptB, the outer-Kdo
+  enzyme (PMID:15795227), not lipid A phosphate transfer (EC 2.7.8.43). The aro2go row
+  `ARO:3004112` → `GO:0043838` and its 79 candidates are therefore flagged until the
+  lipid A term exists. `GO:0043838` matches RHEA:24698 (EC 2.7.8.42, outer Kdo); MCR/EptA are
+  EC 2.7.8.43. The spot-review verdict below predates this, and five existing reviews need a
+  follow-up revisit: mcr-1, mcr2, mcr-3 and mcr-4 assert `GO:0043838` (as `NEW` rows, core
+  functions, and `MODIFY` replacements that would repoint GOA rows onto it), and PP_0024's
+  reasoning calls it the lipid A activity. They are listed in the
+  [lipid A term draft](ANTIMICROBIAL_RESISTANCE/go_term_requests/lipid-a-phosphoethanolamine-transferase.md).
+- **Some gaps are on the UniProt side.** AAC(2')-Ic (P9WQG9) has EC 2.3.1.- and no Rhea,
+  although GO's `GO:0047921` already carries EC 2.3.1.59 and RHEA:24516. A Rhea reaction
+  on an entry also does not guarantee the annotation: 418 aro2go candidates are terms the
+  entry's own Rhea already gives through rhea2go but UniProt does not show.
+- **The comparison checks aro2go too.** Of the 18 entries where aro2go and Rhea disagree,
+  some are ARO placements: ugd, ArnA and PmrF sit under "pmr phosphoethanolamine
+  transferase" and inherit a PEtN-transferase term, and erm(32) (RlmAII) is filed with the
+  Erm A2058 methyltransferases although Rhea curates G748 methylation. Others favour aro2go:
+  Rhea gives the VanB/VanG-type ligases the generic D-Ala-D-Ala ligase reaction.
+
+[MAPPING_HOME_OPTIONS.md](ANTIMICROBIAL_RESISTANCE/MAPPING_HOME_OPTIONS.md) now
+recommends Rhea/rhea2go as the route for enzyme activities and aro2go for everything,
+including what Rhea cannot express.
 
 ## Key Concepts
 
@@ -176,6 +237,20 @@ primary literature where available.
 | STAHA | <gene species="STAHA" symbol="lnuA">lnuA</gene> | P06107 | `ARO:3000221` lincosamide nucleotidyltransferase | Add broad transferase/antibiotic response; propose **lincosamide O-nucleotidyltransferase activity** |
 | STAWA | <gene species="STAWA" symbol="cfr">cfr</gene> | A2AXI2 | `ARO:3000202` Cfr 23S rRNA methyltransferase | Remove tRNA carryover; propose **23S rRNA A2503 C8 methyltransferase activity** |
 
+### Enzymes without a Rhea reaction (December 2026)
+
+Five reviewed UniProt entries that have a CARD cross-reference, only a partial EC number and
+no Rhea reaction, so rhea2go cannot reach them. Each review records what UniProt/Rhea lacks
+and which GO term is missing or would apply.
+
+| Species | Gene | UniProt | What is missing |
+|---------|------|---------|-----------------|
+| MYCTU | <gene species="MYCTU" symbol="aac">aac</gene> (AAC(2')-Ic) | P9WQG9 | UniProt-side only: EC 2.3.1.59 / RHEA:24516 are absent from the entry, but GO already has `GO:0047921` |
+| ENTFC | <gene species="ENTFC" symbol="vatD">vatD</gene> | P50870 | Rhea reaction, full EC and GO term (streptogramin A O-acetyltransferase draft) |
+| ENTFA | <gene species="ENTFA" symbol="vanYB">vanYB</gene> | Q47746 | EC 3.4.17.14 fits, and GO has `GO:0009046` (EC xref only); Rhea has no reaction for that EC, so UniProt cannot add one |
+| ECOLI | <gene species="ECOLI" symbol="eptA">eptA</gene> | P30845 | UniProt: EC 2.7.8.43 and RHEA:46896/RHEA:46904 (1-phosphate first, then 4'); GO: a lipid A PEtN transferase term (`GO:0043838` is EptB's Kdo enzyme) |
+| BACCR | <gene species="BACCR" symbol="fosB">fosB</gene> | Q81EF2 | Rhea reaction, full EC and GO term (fosfomycin thiol transferase) |
+
 Two practical lessons from this batch:
 
 - The high-level `GO:0046677` response-to-antibiotic annotation is usually true,
@@ -220,6 +295,9 @@ GO) and GO subsumption (OAK). Goal: confirm correct gains and surface false posi
 transferase Mcr-1 (**EC 2.7.8.43**)"; EC 2.7.8.43 *is* GO:0043838. Existing GO has only the broad
 `GO:0016776` (phosphotransferase, phosphate acceptor), which is **not** an ancestor of GO:0043838 —
 so the specific MF is genuinely missing. Representative of all 79 colistin/MCR gains.
+*Correction (2026-12-14): EC 2.7.8.43 is not `GO:0043838`, which is the EptB outer-Kdo
+enzyme (PMID:15795227); the lipid A activity needs a new term (see
+[GO_TERM_REQUESTS.md](ANTIMICROBIAL_RESISTANCE/GO_TERM_REQUESTS.md)).*
 
 **2. <gene species="ECOLX" symbol="rmtE">RmtE</gene> → GO:0070043 — correct refinement.** UniProt: "16S rRNA (guanine(1405)-N(7))-
 methyltransferase (**EC 2.1.1.179**)". Entry currently has `GO:0008649` (general rRNA

@@ -14,6 +14,7 @@ from ai_gene_review.validation.family_residue_validator import (
     evaluate_proposed_action,
     proposed_action_problem,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 # A small family tree: PTN1 is the root; PTN2 and PTN3 are its two internal children;
 # PTN4 sits below PTN2. Leaves are L1..L5.
@@ -48,6 +49,7 @@ def _assessment(verdict: str, node: str, action: str | None = None,
         ("WRONG_NODE", "PTN2", "REMOVE_IBD", None),
         ("NEEDS_PRUNING", "PTN1", "ADD_IKR", "PTN3"),
         ("NEEDS_PRUNING", "PTN2", "ADD_IRD", "PTN4"),
+        ("TERM_SUPERSEDED", "PTN1", "REMOVE_IBD", None),
         ("LOSS_CONTRADICTED", "PTN2", "REMOVE_LOSS", None),
         ("LOSS_STALE", "PTN2", "REMOVE_LOSS", None),
         ("LOSS_TOO_BROAD", "PTN2", "MOVE_LOSS", "PTN4"),
@@ -73,6 +75,9 @@ def test_valid_actions(verdict: str, node: str, action: str, target: str | None)
         ("LOSS_SUPPORTED", "PTN2", "REMOVE_LOSS", None, "takes no proposed action"),
         ("TOO_DEEP", "PTN1", "ADD_IKR", "PTN2", "not allowed for verdict TOO_DEEP"),
         ("NEEDS_PRUNING", "PTN1", "MOVE_IBD", "PTN2", "not allowed for verdict NEEDS_PRUNING"),
+        # a superseded term is retired in place; the replacement is already at the node
+        ("TERM_SUPERSEDED", "PTN1", "MOVE_IBD", "PTN2", "not allowed for verdict TERM_SUPERSEDED"),
+        ("TERM_SUPERSEDED", "PTN1", "REMOVE_IBD", "PTN2", "takes no target_node_id"),
         # target presence
         ("NEEDS_PRUNING", "PTN1", "ADD_IKR", None, "needs a target_node_id"),
         ("TOO_DEEP", "PTN1", "REMOVE_IBD", "PTN2", "takes no target_node_id"),
@@ -177,7 +182,7 @@ def test_action_table_matches_schema_enums() -> None:
 
 @pytest.mark.integration
 def test_real_pthr24416_proposed_actions_check_out() -> None:
-    """The committed PTHR24416 actions sit correctly in the real PANTHER tree.
+    """The PTHR24416 actions sit correctly in the real PANTHER tree.
 
     Fails, rather than going UNRESOLVED, if the tree cannot be fetched, so the claim that
     PTN007801558 is below PTN002400507 and PTN002400510 below PTN001230349 stays checkable.
@@ -185,7 +190,7 @@ def test_real_pthr24416_proposed_actions_check_out() -> None:
     from ai_gene_review.etl.panther_trees import load_family
 
     review = yaml.safe_load(
-        Path("interpro/panther/PTHR24416/PTHR24416-review.yaml").read_text())
+        FROZEN_REPO.joinpath("interpro/panther/PTHR24416/PTHR24416-review.yaml").read_text())
     results = check_proposed_actions(review, load_family)
     assert len(results) == 3, [str(r) for r in results]
     assert all(r.outcome is Outcome.PASS for r in results), [str(r) for r in results]
@@ -228,3 +233,18 @@ def test_sole_leaf_below_node_is_decidable() -> None:
     outcome, message = evaluate_proposed_action(
         _assessment("NEEDS_PRUNING", "PTN1", "ADD_IKR", "L2"), under, ["L1", "L2"])
     assert outcome is Outcome.FAIL and "is not below" in message
+
+
+def test_term_superseded_is_a_gain_verdict() -> None:
+    """TERM_SUPERSEDED judges an IBD, so it is rejected on a PAINT loss row."""
+    from types import SimpleNamespace
+
+    from ai_gene_review.validation.family_residue_validator import node_polarity_problem
+
+    gain = [SimpleNamespace(evidence="IBD", negated=False)]
+    loss = [SimpleNamespace(evidence="IRD", negated=True)]
+    assert node_polarity_problem({"assessment": "TERM_SUPERSEDED"}, gain) is None
+    problem = node_polarity_problem(
+        {"assessment": "TERM_SUPERSEDED", "negated": True, "evidence": "IRD"}, loss
+    )
+    assert problem is not None and "for gain rows" in problem

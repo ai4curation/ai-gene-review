@@ -15,3 +15,9 @@ All six PAINT lineage checks found no IRD/IKR losses. Broad true terms are refin
 Moved source-assessment wording out of the standalone description. Prior source-qualified summary retained here:
 
 FadB is the multifunctional alpha subunit of the cytoplasmic FadBA fatty acid oxidation complex in Salmonella Typhimurium LT2. Its hydratase and NAD-dependent (3S)-3-hydroxyacyl-CoA dehydrogenase domains perform consecutive beta-oxidation reactions; cis-3/trans-2 enoyl-CoA isomerization and hydroxyacyl-CoA epimerization provide additional substrate-processing activities. These individual reactions are supported by conserved FadB architecture and curated ortholog inference; LT2 fadBA gene-exchange experiments establish pathway contribution without assigning the efficiency difference to an individual FadB active site.
+
+
+## 2026-12-14 PANTHER 19.0 IBA phylogenetic audit
+
+- Generated `fadB-phylo.yaml` against PANTHER 19.0 (`PTHR43612`, 67 leaves; LT2 `Q9L6L5` leaf `PTN001911948` in `PTHR43612:SF3` lies 4 steps below LUCA root `PTN000592895` across `HORIZONTAL_TRANSFER` node `PTN005172903` and joins 1:1 Enterobacteriaceae ortholog *E. coli* `P21177` at `PTN001911947`, tree distance `0.056`, `95.5%` identity over `705` aligned columns / `96.7%` coverage).
+- Audited all 3 GOA `IBA` rows (`GO:0004300`, `GO:0006635`, `GO:0016509`), recording `propagation_review` (`NO_FAILURE_CORE`, aligned with `PTHR43612-review.yaml` `SOUND` root assessments), replaced `DR:PANTHER`-only UniProt quotes with verbatim `fadB-phylo.yaml` quotes, and added an explicit `NEW` `ISS` `GO:0005737` (`cytoplasm`, `with: UniProtKB:P21177`, [PMID:334745]) row to ground the cytoplasmic locations asserted in `core_functions` without claiming a target-specific LT2 fractionation measurement.

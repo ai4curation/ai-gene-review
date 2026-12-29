@@ -15,11 +15,14 @@ on:  # yamllint disable-line rule:truthy
     - cron: '17 6 * * 1'
   workflow_dispatch:
 
-# Cancel superseded PR/main push runs to reduce runner pressure. Queue and
+# Cancel superseded PR runs to reduce runner pressure. Let main push builds
+# finish: with the merge queue off, many merges per hour cancelled every main
+# build, so main was never tested. GitHub keeps one running and one pending main
+# build, and a newer merge replaces only the pending one. Queue and
 # scheduled/manual runs are unique: cancelling integration ejects its queued PR.
 concurrency:
   group: build-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
   FORCE_COLOR: "1" # Make tools pretty.
@@ -32,7 +35,12 @@ env:
 #permissions: {}
 
 jobs:
-  validation:
+  # One job, as in dismech: validation, then the test suite, on one runner and
+  # one checkout. Separate validation/suite jobs plus a gate cost a second
+  # checkout (3-4 min), a second runner slot and the gate's own queue wait on
+  # every run. The matrix keeps the required status-check context `test (3.12)`
+  # that branch protection and the merge queue match.
+  test:
 
     runs-on: ubuntu-latest
     strategy:
@@ -61,12 +69,43 @@ jobs:
       - name: Reject newly added gene review HTML
         run: bash .github/scripts/reject_added_review_html.sh
 
+      - name: Find the base of the PR merge commit
+        id: pr_base
+        if: github.event_name == 'pull_request'
+        run: echo "sha=$(git cat-file -p HEAD | awk '/^parent / && !p {p = $2} END {print p}')" >> "$GITHUB_OUTPUT"
+
       - name: Check for source changes
         uses: dorny/paths-filter@v4 # merge_group support requires >=4.0.1
         id: changes
         with:
+          # No token: required filtering must not depend on API quota (#9257). On PRs,
+          # compare with the base of the checked-out merge commit, because the event's
+          # base SHA can be behind it. `base` is empty, so ignored, on other events.
+          token: ''
+          base: ${{ steps.pr_base.outputs.sha }}
           list-files: shell
           filters: .github/ci-path-filters.yaml
+
+      # Advisory only: content PRs should not also edit shared status pages or
+      # rendered Pages output, because those churny files repeatedly eject
+      # otherwise-independent PRs from the merge queue.
+      - name: Warn about shared files
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          set +e
+          gh api --paginate \
+            "repos/${{ github.repository }}/pulls/${{ github.event.pull_request.number }}/files" \
+            --jq '.[].filename' \
+            | python3 .github/scripts/warn_shared_content_paths.py
+          statuses=("${PIPESTATUS[@]}")
+          set -e
+          if [ "${statuses[0]}" -ne 0 ] || [ "${statuses[1]}" -ne 0 ]; then
+            echo "::warning title=Shared-file warning skipped::Could not inspect PR files or run the advisory shared-file checker."
+          fi
+          exit 0
 
       # https://github.com/astral-sh/setup-uv
       - name: Install uv
@@ -86,22 +125,57 @@ jobs:
         run: |
           uv tool install rust-just
 
-      - name: Install project
-        run: uv sync --dev
+      # Lint here, on every run, not only in the test suite: content PRs skip the suite
+      # but also add Python (interpro/, modules/, analysis/). Takes about a second.
+      - name: Install project and lint Python
+        run: |
+          uv sync --dev
+          just format
 
       # Cache the oaklib ontology SQLite DBs so term validation does not re-download
-      # multi-GB GO/CHEBI/etc. every run. Weekly-rotating key keeps them reasonably fresh.
+      # multi-GB GO/CHEBI/etc. every run. One entry per week per cache scope, written
+      # by the first run of the week that resolves anything, and restored by exact key
+      # only. Per scope, not per repository: Actions caches belong to the branch that
+      # wrote them, so a PR branch first to resolve in a new week stores its own copy,
+      # invisible to main. That was true before this change too. The bare
+      # prefix fallback this replaces is why a build never aged out: the week's own key
+      # missed, the fallback restored the previous week's databases, and because the
+      # step both restored and saved, its post-step wrote them back under the new key,
+      # so one build rode forward for good while oaklib reused the file it found.
+      #
+      # Restore and save are separate steps, as they are for UniProt sequences below.
+      # A run later in the week that needs an ontology the week's first run did not
+      # fetch resolves it again and does not save it, so that resolve repeats for the
+      # rest of the week. Keying the save on a digest of the resolved set would carry it
+      # instead, but each distinct digest is another full copy of ~/.data/oaklib, about
+      # 874 MiB, and this repository's Actions cache already runs at its 10 GB limit
+      # with eviction active; the UniProt sequence cache below, which validation
+      # depends on, is what that would evict. A repeated resolve is the cheaper loss.
       - name: Compute ontology cache week
         id: ontoweek
         run: echo "week=$(date -u +%Y%U)" >> "$GITHUB_OUTPUT"
 
-      - name: Cache ontology databases
-        uses: actions/cache@v6
+      # Restored here and saved explicitly after validation (below), before the
+      # test suite runs, so test fixtures can never change what is saved.
+      - name: Restore ontology databases
+        uses: actions/cache/restore@v6
         with:
           path: ~/.data/oaklib
           key: oaklib-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
-          restore-keys: |
-            oaklib-${{ runner.os }}-
+
+      # mkdir first: on the week's first run the directory does not exist, and this
+      # step must still report a count rather than fail, or the save below is skipped
+      # on precisely the run that has something to save. GitHub runs a step's shell as
+      # `bash -e` with no pipefail, so a bare find would be masked by the pipeline
+      # today, but a `shell:` or `defaults:` block added here later would turn that
+      # fail-open into a failure.
+      - name: Snapshot restored ontology databases
+        id: onto_before
+        continue-on-error: true
+        run: |
+          mkdir -p ~/.data/oaklib
+          restored=$(find ~/.data/oaklib -type f -name '*.db' | wc -l | tr -d '[:space:]')
+          echo "restored=$restored" >> "$GITHUB_OUTPUT"
 
       # PR runs reuse compatible generations, with the legacy cache as fallback.
       # Scheduled/manual full passes resolve cold to detect upstream sequence drift.
@@ -130,9 +204,11 @@ jobs:
       # release-pinned PANTHER classification files cached here. A warm cache
       # makes that a quick offline no-op; a cold one downloads ~300 MB once. The
       # key changes when cited accessions change, so the extended index is saved,
-      # and restore-keys fall back to the nearest earlier cache.
+      # and restore-keys fall back to the nearest earlier cache. Saved after
+      # validation, below, like the ontology databases.
       - name: Cache PANTHER classifications and member index
-        uses: actions/cache@v6
+        id: panther_cache
+        uses: actions/cache/restore@v6
         with:
           path: .cache/panther
           key: panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-${{ hashFiles('modules/**/*.yaml', 'interpro/panther/**/*-review.yaml', 'interpro/panther/panther-members-overrides.tsv') }}
@@ -140,9 +216,43 @@ jobs:
             panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-
             panther-${{ runner.os }}-
 
+      # PANTHER family trees back the proposed_action check in family reviews and the
+      # clade-node check in modules. They change only with the pinned PANTHER release,
+      # which names their folder, so a cached tree never goes stale. The save below is
+      # keyed on the trees themselves: a run that downloads a new one saves a new
+      # entry, and the next run restores the newest. (A saved key cannot be updated,
+      # so the earlier weekly key dropped every tree fetched after the week's first run.)
+      - name: Cache PANTHER family trees
+        id: panther_trees_cache
+        uses: actions/cache/restore@v6
+        with:
+          path: .cache/panther_trees
+          key: panther-trees-${{ runner.os }}-
+          restore-keys: |
+            panther-trees-${{ runner.os }}-
+
+      # The commit this run integrates onto (the merge commit's first parent),
+      # for the gene, module and family scoping below.
+      - name: Resolve integration base
+        id: base
+        if: github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'
+        run: |
+          set -euo pipefail
+          base=$(git cat-file -p HEAD | awk '/^parent / && !p {p = $2} END {print p}')
+          if [[ ! "$base" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Unexpected parent id: $base" >&2
+            exit 1
+          fi
+          if ! git cat-file -e "$base^{commit}" 2>/dev/null; then
+            git fetch --quiet --no-tags --depth=1 origin "$base"
+          fi
+          echo "sha=$base" >> "$GITHUB_OUTPUT"
+
       # Scope validation to what changed: a change to schema/validators/config could
       # affect every gene (-> full validate-all); otherwise validate only changed genes.
       - name: Validate gene reviews (scoped)
+        env:
+          BASE_SHA: ${{ steps.base.outputs.sha }}
         run: |
           set -euo pipefail
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
@@ -193,9 +303,12 @@ jobs:
           path: reports/prediction-evidence.json
 
       # Module YAMLs are validated against the ModuleReview schema. They are not
-      # covered by validate-all (which is gene-review scoped), so validate them
-      # whenever a module changes, the schema/validators change, or on the weekly
-      # full run.
+      # covered by validate-all (which is gene-review scoped). Validating all 947
+      # took 26 min per merge-queue run, so PR and queue runs validate only the
+      # modules the diff can affect: changed modules and modules mentioning a
+      # changed module, gene, family, PTN, reference or file (module validation
+      # reads all of these). Infrastructure changes and the weekly/manual pass
+      # validate every module.
       - name: Validate modules (scoped)
         if: >-
           github.event_name == 'merge_group' ||
@@ -203,7 +316,15 @@ jobs:
           github.event_name == 'workflow_dispatch' ||
           steps.changes.outputs.infra == 'true' ||
           steps.changes.outputs.modules == 'true'
-        run: just validate-modules
+        env:
+          BASE_SHA: ${{ steps.base.outputs.sha }}
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ steps.changes.outputs.infra }}" = "true" ]; then
+            just validate-modules
+          else
+            just validate-modules-changed "$BASE_SHA"
+          fi
 
       # Every supporting_text quote outside gene reviews (modules, family reviews,
       # GO-CAM reviews, rules, projects) against its source: PMID/DOI against
@@ -214,6 +335,23 @@ jobs:
       # family-review quotes in conf/quote_check_baseline.yaml went unnoticed (#6021).
       - name: Validate supporting_text quotes (whole repo)
         run: just validate-quotes
+
+      # When a PR edits a local source (publication cache, Reactome cache,
+      # family review, gene-local file or any other file: target), unchanged
+      # records can still quote the old text. Recheck only those incoming
+      # citations against this merge commit instead of waiting for validate-all.
+      - name: Validate incoming local-source quotes
+        run: |
+          set -euo pipefail
+          base=$(git cat-file -p HEAD | awk '/^parent / && !p {p = $2} END {print p}')
+          if [[ ! "$base" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Unexpected parent id: $base" >&2
+            exit 1
+          fi
+          if ! git cat-file -e "$base^{commit}" 2>/dev/null; then
+            git fetch --quiet --no-tags --depth=1 origin "$base"
+          fi
+          just validate-incoming-quotes "$base" HEAD
 
       # History records (append-only session provenance under history/, ported
       # from dismech) validate against src/ai_gene_review/schema/history.yaml.
@@ -226,9 +364,33 @@ jobs:
           github.event_name == 'workflow_dispatch' ||
           steps.changes.outputs.infra == 'true' ||
           steps.changes.outputs.history == 'true'
+        env:
+          SUITE_RUNS: ${{ github.event_name == 'merge_group' || steps.changes.outputs.src == 'true' }}
         run: |
           just validate-history-all
-          uv run pytest tests/test_history_schema.py tests/test_backfill_history.py -q
+          # "Run test suite" below includes these tests; do not run them twice.
+          if [ "$SUITE_RUNS" != "true" ]; then
+            uv run pytest tests/test_history_schema.py tests/test_backfill_history.py -q
+          fi
+
+      # Shadow-issue records (issues/<tracker>/) validate against
+      # src/ai_gene_review/schema/shadow_issue.yaml; the tests cover the mirror
+      # code, the notification guard and its hook. Their quotes are checked by
+      # validate-quotes above.
+      - name: Validate shadow issues (scoped)
+        if: >-
+          github.event_name == 'merge_group' ||
+          github.event_name == 'schedule' ||
+          github.event_name == 'workflow_dispatch' ||
+          steps.changes.outputs.infra == 'true' ||
+          steps.changes.outputs.shadow_issues == 'true'
+        env:
+          SUITE_RUNS: ${{ github.event_name == 'merge_group' || steps.changes.outputs.src == 'true' }}
+        run: |
+          just validate-shadow-issues go-annotation
+          if [ "$SUITE_RUNS" != "true" ]; then
+            uv run pytest tests/test_shadow_issues.py -q
+          fi
 
       # Advisory-only nudge: if a PR edits curated content but adds no matching
       # history/ record, warn so curation provenance keeps pace with content.
@@ -273,27 +435,18 @@ jobs:
             echo "$ADDED_HISTORY"
           fi
 
-      # PANTHER family trees (treeinfo) back the proposed_action check in family
-      # reviews: a target node must sit correctly in the family's tree. Trees change
-      # only with a PANTHER release, so cache them on a weekly key (as for UniProt
-      # sequences); restore-keys keep earlier trees offline, and a tree first needed
-      # mid-week is saved with the next week's cache.
-      - name: Cache PANTHER family trees
-        uses: actions/cache@v6
-        with:
-          path: .cache/panther_trees
-          key: panther-trees-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
-          restore-keys: |
-            panther-trees-${{ runner.os }}-
-
       # Family reviews carry residue sites and node assessments that gene reviews
       # cite, so a change to either side can break the join.
       #
       # Also fires on gene changes, because a gene residue_claim can cite a family
-      # site and the join breaks from either side. The UniProt cache restored above is
-      # what makes that affordable: without it every run would resolve each sequence
-      # over the network, and an upstream outage would block curation that cannot have
-      # broken these checks.
+      # site and the join breaks from either side. The full run took 15 min, so PR
+      # and queue runs check only what the diff can change: every stage for
+      # families whose folder or cited PTN nodes changed, and for changed genes
+      # only the gene joins (family/gene cross-check of the gene's families,
+      # residue claims, finding residue numbers). Infrastructure changes and the
+      # weekly/manual pass validate everything. The UniProt cache restored above
+      # keeps sequence resolution offline, so an upstream outage does not block
+      # curation that cannot have broken these checks.
       - name: Validate family reviews (scoped)
         if: >-
           github.event_name == 'merge_group' ||
@@ -302,10 +455,19 @@ jobs:
           steps.changes.outputs.infra == 'true' ||
           steps.changes.outputs.families == 'true' ||
           steps.changes.outputs.genes == 'true'
-        run: just validate-families
+        env:
+          BASE_SHA: ${{ steps.base.outputs.sha }}
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ steps.changes.outputs.infra }}" = "true" ]; then
+            just validate-families
+          else
+            just validate-families-changed "$BASE_SHA"
+          fi
 
       # Cache maintenance is advisory; every validation keeps its normal exit status.
-      # Only this validation job saves sequences; tests run on a separate runner.
+      # Sequences are saved here, before the test suite runs, so fixtures cannot
+      # change what is saved.
       - name: Inspect downloaded UniProt sequences
         id: sequence_cache_after
         if: ${{ !cancelled() && steps.sequence_cache_before.outcome == 'success' }}
@@ -324,6 +486,39 @@ jobs:
           path: .cache/uniprot_seq
           key: uniprot-seq-v2-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}-${{ steps.sequence_cache_after.outputs.digest }}
 
+      # Saved even when validation failed, so a cold resolve is not repeated for
+      # nothing. Only the week's first resolving run saves: two cold runs racing will
+      # both try, and the loser's save fails on the taken key, which continue-on-error
+      # absorbs.
+      #
+      # A set resolved from empty is checked before it can be stored. Nothing replaces
+      # the week's entry once written, and oaklib reuses a database file it finds, so a
+      # run that died partway through a download would otherwise bake a truncated
+      # database into the week with no fallback to escape to and manual-only recovery.
+      # The check only runs when this run resolved from empty, which is the only case
+      # that can write.
+      #
+      # The notice is here because this gate's ordinary behaviour is to do nothing: a
+      # week of silent cold resolves, from oaklib moving its path or a `shell:` block
+      # turning pipefail on, would otherwise look exactly like a normal week.
+      - name: Inspect resolved ontology databases
+        id: onto_after
+        if: ${{ !cancelled() && steps.onto_before.outcome == 'success' }}
+        continue-on-error: true
+        run: |
+          mkdir -p ~/.data/oaklib
+          resolved=$(find ~/.data/oaklib -type f -name '*.db' | wc -l | tr -d '[:space:]')
+          if [ "${{ steps.onto_before.outputs.restored }}" = "0" ] && [ "$resolved" != "0" ]; then
+            # No pipe on this line: a step's shell runs without pipefail, so a
+            # pipeline would report tr's status and the refusal would be lost.
+            if ! reason=$(python3 .github/scripts/ontology_cache_intact.py ~/.data/oaklib 2>&1); then
+              echo "::warning title=Ontology cache::not saving, the resolved set is not whole: $(echo "$reason" | tr '\n' ' ')"
+              resolved=0
+            fi
+          fi
+          echo "resolved=$resolved" >> "$GITHUB_OUTPUT"
+          echo "::notice title=Ontology cache::restored=${{ steps.onto_before.outputs.restored }} resolved=$resolved"
+
       # PTN claims are validated against interpro/panther/*/*-paint.tsv slices
       # that curation PRs commit alongside the claim they justify, so per-PR CI
       # cannot tell a genuine slice from an authored one. Re-deriving them from
@@ -333,35 +528,42 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: just verify-panther-paint
 
-  suite:
-
-    runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        python-version: ["3.12"]
-      fail-fast: false
-
-    steps:
-
-      # Like dismech, avoid deleting preinstalled SDKs on every run. The runner
-      # started with 86 GB free in run 38122109159 (2026-10-11); cleanup still
-      # spent 121 seconds reclaiming another 22 GB. Log capacity for monitoring.
-      - name: Report disk space
-        run: df -h /
-
-      # https://github.com/actions/checkout
-      - name: Check out repository
-        uses: actions/checkout@v7
+      # Save the caches restored above, as actions/cache did at the end of the old
+      # validation job: only when every step so far succeeded and the primary key
+      # missed. Saving before the test suite keeps one save per key and keeps test
+      # fixtures out of the saved data.
+      #
+      # The ontology save is gated on the two snapshot steps rather than on cache-hit:
+      # a run that restored nothing and resolved nothing would otherwise write an empty
+      # or partial set under the week's key, and every later run that week would restore
+      # that in place of the databases. onto_after also refuses a set the intactness
+      # check cannot vouch for, and reports why.
+      - name: Save ontology databases
+        if: ${{ !cancelled() && steps.onto_after.outcome == 'success' && steps.onto_before.outputs.restored == '0' && steps.onto_after.outputs.resolved != '0' }}
+        continue-on-error: true
+        uses: actions/cache/save@v6
         with:
-          persist-credentials: false
-          fetch-depth: 1
+          path: ~/.data/oaklib
+          key: oaklib-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
 
-      - name: Check for source changes
-        uses: dorny/paths-filter@v4 # merge_group support requires >=4.0.1
-        id: changes
+      - name: Save PANTHER classifications and member index
+        if: steps.panther_cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v6
         with:
-          list-files: shell
-          filters: .github/ci-path-filters.yaml
+          path: .cache/panther
+          key: panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-${{ hashFiles('modules/**/*.yaml', 'interpro/panther/**/*-review.yaml', 'interpro/panther/panther-members-overrides.tsv') }}
+
+      - name: Save PANTHER family trees
+        # Skipped when the restored entry already holds exactly these trees.
+        if: ${{ !cancelled() && !endsWith(steps.panther_trees_cache.outputs.cache-matched-key, hashFiles('.cache/panther_trees/**/*.json.gz')) }}
+        continue-on-error: true
+        uses: actions/cache/save@v6
+        with:
+          path: .cache/panther_trees
+          key: panther-trees-${{ runner.os }}-${{ hashFiles('.cache/panther_trees/**/*.json.gz') }}
+
+      # ---- Test suite (formerly the separate `suite` job) ----
 
       - name: Decide whether test setup is needed
         id: scope
@@ -375,88 +577,22 @@ jobs:
         if: github.event_name == 'merge_group' || steps.changes.outputs.src == 'true'
         shell: bash
         run: |
-          fetch_field() {
+          set -euo pipefail
+          read_commit() {
             local policy="$1" field="$2" commit
             commit="$(sed -n "s/^${field}: //p" "$policy")"
             if [[ ! "$commit" =~ ^[0-9a-f]{40}$ ]]; then
               echo "Invalid ${field} in ${policy}: $commit" >&2
               exit 1
             fi
-            # persist-credentials is disabled; this targeted fetch uses public read access.
-            git fetch --no-tags --depth=1 origin "$commit"
+            echo "$commit"
           }
-          fetch_field projects/BIOREASON_COMPARISON/benchmark-policy.yaml baseline_commit
-          fetch_field projects/BIOREASON_COMPARISON/benchmark-policy.yaml review_snapshot_commit
-          fetch_field projects/PROTNLM_EVALUATION/review-snapshot.yaml review_snapshot_commit
-
-      # https://github.com/astral-sh/setup-uv
-      - name: Install uv
-        if: steps.scope.outputs.run == 'true'
-        uses: astral-sh/setup-uv@v6
-        with:
-          python-version: ${{ matrix.python-version }}
-          enable-cache: true
-          cache-dependency-glob: "uv.lock"
-
-      # https://github.com/actions/setup-python
-      - name: Set up Python ${{ matrix.python-version }}
-        if: steps.scope.outputs.run == 'true'
-        uses: actions/setup-python@v7
-        with:
-          python-version: ${{ matrix.python-version }}
-
-      - name: Install just
-        if: steps.scope.outputs.run == 'true'
-        run: |
-          uv tool install rust-just
-
-      - name: Install project
-        if: steps.scope.outputs.run == 'true'
-        run: uv sync --dev
-
-      # Cache the oaklib ontology SQLite DBs so term validation does not re-download
-      # multi-GB GO/CHEBI/etc. every run. Weekly-rotating key keeps them reasonably fresh.
-      - name: Compute ontology cache week
-        if: steps.scope.outputs.run == 'true'
-        id: ontoweek
-        run: echo "week=$(date -u +%Y%U)" >> "$GITHUB_OUTPUT"
-
-      - name: Cache ontology databases
-        if: steps.scope.outputs.run == 'true'
-        uses: actions/cache/restore@v6
-        with:
-          path: ~/.data/oaklib
-          key: oaklib-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
-          restore-keys: |
-            oaklib-${{ runner.os }}-
-
-      # PR runs reuse compatible generations, with the legacy cache as fallback.
-      # Scheduled/manual full passes resolve cold to detect upstream sequence drift.
-      - name: Restore UniProt sequences
-        if: steps.scope.outputs.run == 'true' && github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'
-        uses: actions/cache/restore@v6
-        with:
-          path: .cache/uniprot_seq
-          key: uniprot-seq-v2-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}-
-          restore-keys: |
-            uniprot-seq-v2-${{ runner.os }}-
-            uniprot-seq-${{ runner.os }}-
-
-      # The PANTHER member index (accession -> family) is a build artifact, not
-      # committed: validate-modules / validate-families run
-      # `just ensure-panther-members`, which extends it incrementally from the
-      # release-pinned PANTHER classification files cached here. A warm cache
-      # makes that a quick offline no-op; a cold one downloads ~300 MB once. The
-      # tests only restore this index; the validation job owns cache updates.
-      - name: Cache PANTHER classifications and member index
-        if: steps.scope.outputs.run == 'true'
-        uses: actions/cache/restore@v6
-        with:
-          path: .cache/panther
-          key: panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-${{ hashFiles('modules/**/*.yaml', 'interpro/panther/**/*-review.yaml', 'interpro/panther/panther-members-overrides.tsv') }}
-          restore-keys: |
-            panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-
-            panther-${{ runner.os }}-
+          baseline="$(read_commit projects/BIOREASON_COMPARISON/benchmark-policy.yaml baseline_commit)"
+          bioreason="$(read_commit projects/BIOREASON_COMPARISON/benchmark-policy.yaml review_snapshot_commit)"
+          protnlm="$(read_commit projects/PROTNLM_EVALUATION/review-snapshot.yaml review_snapshot_commit)"
+          # One fetch, so files shared by the three commits are sent once.
+          # persist-credentials is disabled; this targeted fetch uses public read access.
+          git fetch --no-tags --depth=1 origin "$baseline" "$bioreason" "$protnlm"
 
       - name: Settle PANTHER member index
         if: steps.scope.outputs.run == 'true'
@@ -470,6 +606,13 @@ jobs:
         if: github.event_name == 'merge_group' || steps.changes.outputs.src == 'true'
         run: just test
 
+      # aigr-benchmark must stay installable on its own, without ai-gene-review
+      # or LinkML: build the wheel, install it in an empty environment, and run
+      # its tests (LinkML-only tests skip) and CLI there.
+      - name: Test aigr-benchmark installed alone
+        if: github.event_name == 'merge_group' || steps.changes.outputs.src == 'true'
+        run: just test-aigr-benchmark-isolated
+
       # Runs even when `src` is false, so a .github-only change still gets its
       # agent-config consistency and guard-script checks.
       - name: Check agentic automation
@@ -479,29 +622,13 @@ jobs:
             tests/test_apply_cron_profile.py tests/test_auto_merge_ready_prs.py \
             tests/test_pr_shepherd_workflow.py tests/test_retry_failed_reviews.py \
             tests/test_sequence_cache_persistence.py tests/test_merge_group_ci.py tests/test_merge_queue.py \
-            tests/test_reject_added_review_html.py -q
+            tests/test_reject_added_review_html.py tests/test_warn_shared_content_paths.py \
+            tests/test_guard_workflows.py -q
           uv run ruff check --no-force-exclude scripts/auto_merge_ready_prs.py \
             scripts/retry_failed_reviews.py tests/test_auto_merge_ready_prs.py \
             tests/test_pr_shepherd_workflow.py tests/test_retry_failed_reviews.py \
             .github/scripts/sequence_cache_manifest.py tests/test_sequence_cache_persistence.py \
-            tests/test_merge_group_ci.py tests/test_merge_queue.py
+            .github/scripts/warn_shared_content_paths.py tests/test_merge_group_ci.py \
+            tests/test_merge_queue.py tests/test_warn_shared_content_paths.py \
+            tests/test_guard_workflows.py
           just test-js
-
-  # Keep the branch-protection context unchanged. An unconditional gate is needed:
-  # a skipped dependent job can otherwise look green when a prerequisite fails.
-  test:
-    needs: [validation, suite]
-    if: ${{ always() }}
-    runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        python-version: ["3.12"]
-      fail-fast: false
-    steps:
-      - name: Require validation and tests to succeed
-        env:
-          VALIDATION_RESULT: ${{ needs.validation.result }}
-          SUITE_RESULT: ${{ needs.suite.result }}
-        run: |
-          printf 'Validation: %s; tests: %s\n' "$VALIDATION_RESULT" "$SUITE_RESULT"
-          test "$VALIDATION_RESULT" = success && test "$SUITE_RESULT" = success

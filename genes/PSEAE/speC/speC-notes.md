@@ -60,3 +60,13 @@ from the UniProt record and the cached publication.
   description, AZIN1 source defect and reference adjudication were kept, and the
   family-signature quotes from this review were added as support on the rows that
   had none.
+
+
+## 2026-12-13 — High-Phylogenetic-Distance IBA Audit (Batch N)
+
+- Generated `speC-phylo.yaml` (`PTHR11482`, LUCA root `PTN000159726`, 261 leaves across 13 subfamilies).
+- `speC` (`Q9HVQ3`, `PTN002263517`, `PTHR11482:SF6`) sits 5 steps below `PTN000159726` on bacterial branch `PTN000159899` (9 leaves) across horizontal-transfer node `PTN004264359` (path length 1.484).
+- Added `propagation_review` (`NO_FAILURE_CORE`) across all 3 `IBA` rows:
+  - `GO:0004586` (`ornithine decarboxylase activity`): `Q9HVQ3` is a self-seed (`SUPPORTS_TRANSFER` — expected self-seed grounding from its PseudoCAP `IMP` in `PMID:12634339`, not circular evidence), while 7 independent eukaryotic ODC seeds on `PTN000159727` (27.8–34.7% identity over 348–355 columns) also sustain the root IBD independently; retained existing `GO_CENTRAL` `MISSING_NEGATION` `source_defects` for vertebrate `AZIN1`.
+  - `GO:0005737` (`cytoplasm`) and `GO:0009446` (`putrescine biosynthetic process`): seeded exclusively from the eukaryotic `Unikonts` clade `PTN000159729` (nearest seed *D. discoideum* `DDB_G0281109` at 29.9% identity; yeast `SPE1` at 31.6% identity), transferring cleanly to soluble cytoplasmic *P. aeruginosa* SpeC.
+- Replaced `DR:InterPro`-only UniProt quote (`&id001`) with `FT:DOMAIN` `35..271` (`Pfam:PF02784`).

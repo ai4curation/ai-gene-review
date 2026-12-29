@@ -42,3 +42,9 @@
   activity rather than by bypassing the need for presenilin activity"]. Because the screen used
   a sel-12 null, the regulated presenilin is HOP-1, not SEL-12. Added to the description as
   genetic context; no annotation.
+
+## 2026-11-30: re-review of REMOVE actions
+
+- GO:0018991 egg-laying behavior (InterPro IEA) is now MARK_AS_OVER_ANNOTATED, the action already on the IMP row
+  of the same term: rows that share a term are judged alike. The Egl defect is real but anatomical
+  [PMID:11518514 "We found that the sel-12 egg-laying defect was partially rescued by expression of the sel-12 gene in the pi cells."].

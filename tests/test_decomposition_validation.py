@@ -9,17 +9,25 @@ import yaml
 from ai_gene_review.datamodel.gene_review_model import Review
 from ai_gene_review.validation import ValidationReport, validate_gene_review
 from ai_gene_review.validation.decomposition import check_decomposition
-from ai_gene_review.validation.validator import get_project_root
+from tests.frozen_repo import FROZEN_REPO
 
 PRECOMPOSED = {
     "id": "GO:0061740",
     "label": "protein targeting to lysosome involved in chaperone-mediated autophagy",
 }
 GENUS = {"id": "GO:0006622", "label": "protein targeting to lysosome"}
-# Real repository fixtures: a cached GO-CAM and a module with a known node id.
+# In the frozen repository: a cached GO-CAM and a module with a known node id.
 GOCAM = "gomodel:63c0ac2b00001252"
 MODULE = "apoptotic_execution_phase"
 MODULE_ELEMENT = "apoptotic_execution_phase"
+
+
+@pytest.fixture(autouse=True)
+def frozen_project_root(monkeypatch):
+    """Resolve cited GO-CAMs and modules in the frozen repository."""
+    monkeypatch.setattr(
+        "ai_gene_review.validation.validator.get_project_root", lambda: FROZEN_REPO
+    )
 
 
 def _validate(review: dict) -> ValidationReport:
@@ -147,7 +155,7 @@ def _check(review: dict, term: dict = PRECOMPOSED, **lookups) -> set[str]:
     """Run check_decomposition directly, optionally with ontology lookups."""
     report = ValidationReport(file_path=Path("test"), is_valid=True)
     data = {"existing_annotations": [{"term": term, "review": review}]}
-    check_decomposition(data, report, get_project_root(), **lookups)
+    check_decomposition(data, report, FROZEN_REPO, **lookups)
     return {i.check_type for i in report.issues if i.check_type}
 
 
@@ -214,3 +222,110 @@ def test_real_go_synonym_catches_label_drift():
 
     review = {"action": "MODIFY", "proposed_replacement_terms": [NEG_PROLIF]}
     assert "decomposition_context_dropped_silently" in _check(review, DRIFTED, names=go_names)
+
+
+def _check_rows(rows: list[dict], **lookups) -> set[str]:
+    """Run check_decomposition over several annotation rows."""
+    report = ValidationReport(file_path=Path("test"), is_valid=True)
+    check_decomposition({"existing_annotations": rows}, report, FROZEN_REPO, **lookups)
+    return {i.check_type for i in report.issues if i.check_type}
+
+
+def _row(term: dict, action: str, **review) -> dict:
+    return {"term": term, "review": {"action": action, **review}}
+
+
+@pytest.mark.parametrize(
+    "other_action,warns",
+    [
+        ("KEEP_AS_NON_CORE", True),
+        ("MARK_AS_OVER_ANNOTATED", True),
+        ("REMOVE", True),
+        ("TOO_GENERAL", True),
+        ("ACCEPT", False),
+    ],
+)
+def test_decomposition_replacement_must_be_acceptable(other_action, warns):
+    """A decomposition MODIFY's replacement is a claim the review would accept."""
+    rows = [
+        _row(
+            PRECOMPOSED,
+            "MODIFY",
+            proposed_replacement_terms=[GENUS],
+            decomposed_into={"context_dropped": True},
+        ),
+        _row(GENUS, other_action),
+    ]
+    found = "decomposition_replacement_not_acceptable" in _check_rows(rows)
+    assert found is warns
+
+
+@pytest.mark.parametrize(
+    "other_action,remedy",
+    [
+        ("KEEP_AS_NON_CORE", "KEEP_AS_NON_CORE on the precomposed term"),
+        ("TOO_GENERAL", "more specific term"),
+    ],
+)
+def test_suggestion_names_the_remedy_for_the_action(other_action, remedy):
+    """TOO_GENERAL never says the claim is false, so its remedy differs."""
+    rows = [
+        _row(PRECOMPOSED, "MODIFY", proposed_replacement_terms=[GENUS]),
+        _row(GENUS, other_action),
+    ]
+    report = ValidationReport(file_path=Path("test"), is_valid=True)
+    check_decomposition({"existing_annotations": rows}, report, FROZEN_REPO)
+    (issue,) = [
+        i for i in report.issues if i.check_type == "decomposition_replacement_not_acceptable"
+    ]
+    assert remedy in (issue.suggestion or "")
+
+
+def test_genus_replacement_without_decomposed_into_is_checked_too():
+    rows = [
+        _row(PRECOMPOSED, "MODIFY", proposed_replacement_terms=[GENUS]),
+        _row(GENUS, "KEEP_AS_NON_CORE"),
+    ]
+    assert "decomposition_replacement_not_acceptable" in _check_rows(rows)
+
+
+def test_ordinary_refinement_modify_is_out_of_scope():
+    """Refining a general term to a non-core specific one stays a MODIFY (CLAUDE.md)."""
+    membrane = {"id": "GO:0016020", "label": "membrane"}
+    plasma = {"id": "GO:0005886", "label": "plasma membrane"}
+    rows = [
+        _row(membrane, "MODIFY", proposed_replacement_terms=[plasma]),
+        _row(plasma, "KEEP_AS_NON_CORE"),
+    ]
+    assert "decomposition_replacement_not_acceptable" not in _check_rows(rows)
+
+
+@pytest.mark.parametrize("order", ["accept_first", "remove_first"])
+def test_an_accepting_row_wins_whatever_the_order(order):
+    """A term the review ACCEPTs on one row is acceptable even if another row removes it."""
+    others = [_row(GENUS, "ACCEPT"), _row(GENUS, "REMOVE")]
+    if order == "remove_first":
+        others.reverse()
+    rows = [
+        _row(
+            PRECOMPOSED,
+            "MODIFY",
+            proposed_replacement_terms=[GENUS],
+            decomposed_into={"context_dropped": True},
+        ),
+        *others,
+    ]
+    assert "decomposition_replacement_not_acceptable" not in _check_rows(rows)
+
+
+def test_non_dict_replacement_is_skipped():
+    rows = [
+        _row(
+            PRECOMPOSED,
+            "MODIFY",
+            proposed_replacement_terms=["GO:0006622"],
+            decomposed_into={"context_dropped": True},
+        ),
+        _row(GENUS, "KEEP_AS_NON_CORE"),
+    ]
+    assert "decomposition_replacement_not_acceptable" not in _check_rows(rows)

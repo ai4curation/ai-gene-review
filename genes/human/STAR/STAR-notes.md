@@ -150,3 +150,28 @@ Counts: 9 MODIFY, 22 ACCEPT, 7 KEEP_AS_NON_CORE, 5 REMOVE, 1 UNDECIDED. No NEW a
 ## Root-organelle correction, 2026-10-26
 
 The supported root mitochondrion annotations are retained as ACCEPT, separately from unchanged subcompartment claims. This supersedes earlier journal wording that refined the root location or treated its breadth as non-core. Original annotation payloads, unrelated review decisions and core functions are preserved. Source-specific rationales distinguish curated location/inference, original experimental annotations and source access limits; no new assay or target-table inspection is claimed.
+
+## 2026-12-14: RHEA:39747 (cholesterol(in) = cholesterol(out)) backing analysis
+
+A staged RHEA->GO mapping (`projects/RHEA/rhea2go.sssom.yaml`) lists RHEA:39747 cholesterol(in) = cholesterol(out) as `NoTermFound` with a provisional target name "cholesterol transmembrane transporter activity". STAR (P49675) carries this reaction in UniProt:
+
+> Reaction=cholesterol(in) = cholesterol(out); Xref=Rhea:RHEA:39747, ChEBI:CHEBI:16113; Evidence={ECO:0000269|PubMed:12530629, ...}
+
+Decision: **STAR is the wrong backer for a "cholesterol transmembrane transporter activity" term, and no new term is proposed here.**
+
+Reasons:
+- STAR is a **soluble START-domain intermembrane transfer protein**, not a transmembrane transporter. It extracts cholesterol from the outer mitochondrial membrane and delivers it across the aqueous intermembrane gap to the inner membrane; it is not an integral-membrane channel/permease and performs no vectorial transport across a single membrane. This review already assigns its molecular function as **GO:0120020 cholesterol transfer activity** (intermembrane transfer with the lipid shielded from the aqueous phase), which is the correct and existing term for what STAR does. RHEA:39747 is therefore already covered for STAR by GO:0120020; there is no gap on this gene.
+- RHEA:39747 is written as a **directionless lipid equilibration** (in = out) and GO handles such lipid(in)=(out) reactions per mechanism with terms that already exist, rather than with a single generic "transmembrane transporter" term:
+  - soluble intermembrane transfer (STAR) -> GO:0120020 cholesterol transfer activity;
+  - intramembrane / leaflet-level carrier (PTCH1) -> GO:0140303 intramembrane lipid carrier activity (the human/PTCH1 review assigns exactly this for its cholesterol(in)=(out) line and explicitly rejects an "out of the cell" transmembrane framing);
+  - bidirectional scrambling (VMP1) -> lipid scramblase / translocation terms;
+  - vectorial membrane-embedded uptake (NPC1L1) -> the human/NPC1L1 review already carries a bespoke proposed term "membrane-embedded sterol uptake channel activity" (proposed parent GO:0022857 transmembrane transporter activity) that it argues is the right home for membrane-embedded sterol conduits, in preference to GO:0120020.
+- Consequently, forcing a generic "cholesterol transmembrane transporter activity" proposal onto any of these reviewed carriers would duplicate or contradict an existing, more accurate term decision in that gene's review. The genuine transmembrane-uptake case (NPC1L1) is already covered by NPC1L1's own pending proposal.
+
+Recommendation to the SSSOM maintainer (not actioned here; the SSSOM file is not edited): RHEA:39747 is better mapped to an existing term chosen by mechanism (broadMatch GO:0120020 for soluble transfer proteins such as STAR, broadMatch GO:0140303 for intramembrane carriers such as PTCH1) or to NPC1L1's pending membrane-embedded sterol uptake term, rather than staged as a new generic "cholesterol transmembrane transporter activity".
+
+### Gap check (go-edit snapshot /tmp/.../go-edit.obo, origin/master 1fa35227b, 2026-12-08)
+- `RHEA:39747` — 0 hits (no GO term carries this reaction xref).
+- Obsoleted sterol-transmembrane terms confirmed obsolete and unusable: GO:0015352 (secondary active sterol transmembrane transporter activity; "there is no evidence that this function exists"), GO:0160188 (sterol:proton antiporter activity; "added in error"), GO:0015248 (sterol transporter activity). A new generic sterol/cholesterol transmembrane transporter MF would re-tread ground GO has already retired.
+- Precedent: GO maps other `lipid(in) = lipid(out)` ATP-driven reactions to leaflet floppase terms (e.g. GO:0090556 phosphatidylserine floppase activity exactMatch RHEA:38567), i.e. GO prefers mechanism-specific membrane-movement terms over a generic "lipid transmembrane transporter".
+- POSITIVE CONTROL: GO:0120020 cholesterol transfer activity is present in the snapshot and is the term this review assigns to STAR; GO:0140303 intramembrane lipid carrier activity is present and is the term the PTCH1 review assigns to its cholesterol(in)=(out) line. The search tooling therefore resolves real cholesterol-movement terms, so the 0-hit result for RHEA:39747 is a true absence of that specific xref, not a tooling failure.
