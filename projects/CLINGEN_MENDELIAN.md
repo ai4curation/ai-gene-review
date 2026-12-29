@@ -2993,9 +2993,9 @@ records that review’s scoped use of supported, non-core interaction annotation
 and its evidence limits. It is a gene-specific exception to the general
 generic-binding guidance.
 
-**785 of 2,876 genes are complete; 2,091 remain.**
-This checkpoint adds the accepted human AFF2 merge after successful scoped validation on its actual merged commit. Earlier acceptances and their recorded uncertainties are preserved.
-[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-785-2026-12-29-042706-utc) records the evidence and retained uncertainties.
+**786 of 2,876 genes are complete; 2,090 remain.**
+This checkpoint publishes the accepted human AGA review after verified delivery and successful scoped checks on a tree identical to its actual merge. Earlier acceptances and their recorded uncertainties are preserved.
+[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-786-2026-12-29-052941-utc) records the evidence and retained uncertainties.
 
 Completion records accepted merged work; it does not resolve every biological
 uncertainty or change the reviews' computed statuses. Catalogue identities,
@@ -3136,7 +3136,7 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [x] **AFF2** — HGNC:3776; [non-syndromic X-linked intellectual disability](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ab4216e3-61b7-4542-ad3a-8788a7ef8b63-2025-08-11T100000.000Z) (MONDO:0019181; XL; Definitive).
 - [x] **AFG2A** — HGNC:18119; [syndromic complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c3ae4261-8438-496b-8295-a9fdb5785436-2024-07-23T160000.000Z) (MONDO:0800439; AR; Definitive).
 - [x] **AFG3L2** — HGNC:315; [AFG3L2-related optic atrophy and/or spastic ataxia spectrum](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_837efbf5-6fac-4b1c-9f72-59527b5dd6fd-2024-05-16T160000.000Z) (MONDO:0700372; SD; Definitive).
-- [ ] **AGA** — HGNC:318; [aspartylglucosaminuria](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_1f315b4a-1a3b-4deb-90fd-2b73f732a4ba-2022-09-02T160000.000Z) (MONDO:0008830; AR; Definitive).
+- [x] **AGA** — HGNC:318; [aspartylglucosaminuria](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_1f315b4a-1a3b-4deb-90fd-2b73f732a4ba-2022-09-02T160000.000Z) (MONDO:0008830; AR; Definitive).
 - [ ] **AGBL5** — HGNC:26147; [inherited retinal dystrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_cb9b01dc-10a2-4307-8b51-e956f71c4b65-2025-05-01T160000.000Z) (MONDO:0019118; AR; Definitive).
 - [x] **AGK** — HGNC:21869; [mitochondrial disease](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9f2f03ad-0f05-4e7d-b76e-f73b6e72251a-2023-02-06T050000.000Z) (MONDO:0044970; AR; Definitive).
 - [x] **AGL** — HGNC:321; [glycogen storage disease III](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a7b762bc-a12f-4194-91b9-764784248cc7-2023-02-24T170000.000Z) (MONDO:0009291; AR; Definitive).
