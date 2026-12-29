@@ -3,7 +3,7 @@
 
 Inputs (strictly sequence/tree/alignment data; zero GOA, PAINT, or UniProt functional text):
   - .cache/panther_release/PANTHER19.0.sqlite
-  - .cache/uniprot_seq/<ACC>.seq (optional cross-check for live UniProt sequence identity)
+  - .cache/uniprot_seq/<ACC>.seq (optional local cache comparison when cached .seq file is present)
 
 Outputs:
   - interpro/panther/PTHR14526/PTHR14526-bioinformatics/survey.tsv
@@ -128,10 +128,12 @@ def main() -> int:
 
         seq_file = seq_cache_dir / f"{acc}.seq"
         if seq_file.exists():
-            live_seq = seq_file.read_text().strip()
-            live_status = "identical" if live_seq == seq else f"changed_{len(live_seq)}aa"
+            cached_seq = seq_file.read_text().strip()
+            seq_cache_status = "identical" if cached_seq == seq else f"changed_{len(cached_seq)}aa"
         else:
-            live_status = "inactive_in_uniprot"
+            # Missing local cache file only indicates absence from .cache/uniprot_seq/,
+            # not UniProtKB retirement vs. an unfetched accession.
+            seq_cache_status = "not_in_seq_cache"
 
         msa_aligned_cols = sum(1 for c, (pos, _) in enumerate(emb) if pos > 0 and msa_row[c] != "-")
 
@@ -221,7 +223,7 @@ def main() -> int:
                 "an_id": an_id,
                 "organism": org,
                 "uniprot_acc": acc,
-                "live_uniprot_seq": live_status,
+                "seq_cache_status": seq_cache_status,
                 "length_aa": len(seq),
                 "aunip_module_start": aunip_module_start,
                 "msa_aligned_cols": msa_aligned_cols,
