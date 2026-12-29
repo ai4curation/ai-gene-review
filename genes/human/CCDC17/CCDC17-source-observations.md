@@ -94,3 +94,15 @@ A0A6I8QFN7 — https://rest.uniprot.org/uniprotkb/A0A6I8QFN7.txt
 A0A8J0SCW2 — https://rest.uniprot.org/uniprotkb/A0A8J0SCW2.txt
 
 `DR   Xenbase; XB-GENE-29087231; ccdc17l.`
+
+## Ciliary compartment relationships
+
+QuickGO returned one direct part_of edge to GO:0005929 for each query on 2026-12-29.
+
+- GO:0036064 ciliary basal body part_of GO:0005929 cilium
+- GO:0035253 ciliary rootlet part_of GO:0005929 cilium
+- GO:0097542 ciliary tip part_of GO:0005929 cilium
+
+The QuickGO paths endpoint used is_a and part_of relations: https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0036064/paths/GO:0005929?relations=is_a,part_of
+
+The human GOA files for CFAP221 (Q4G0U5) and KIF7 (Q2M1P5) both contain located_in GO:0097542 by IDA from HPA. The production GO-CAM index has no activity for Q96LX7.
