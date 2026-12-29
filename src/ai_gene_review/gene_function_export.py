@@ -97,6 +97,12 @@ UNIPROT_OWN_SOURCES = ("EC:", "RHEA:", "UniProtKB-SubCell:", "UniProtKB-KW:")
 def derived_from_uniprot(reference: str, with_from: str) -> bool:
     """Whether a GO annotation rests only on UniProt's own annotations.
 
+    A merged row counts as derived only when every source it cites is UniProt's
+    own. A row citing an EC number or Rhea reaction beside an InterPro or PANTHER
+    signature is not derived: the signature is independent support, so a
+    consumer that removes derived rows to avoid counting UniProt twice still
+    keeps such a row.
+
     >>> derived_from_uniprot("GO_REF:0000003", "EC:4.2.3.1")
     True
     >>> derived_from_uniprot("GO_REF:0000120", "RHEA:24902|EC:3.1.4.52")
@@ -822,7 +828,7 @@ def review_statements(
                         None,
                         "ASSERTED",
                         True,
-                        "located_in",
+                        "",  # the slot states no relation: judged under every qualifier
                         f"core_functions[{i}].locations[{j}]",
                     )
                 )
@@ -1142,10 +1148,27 @@ class GeneBuilder:
                 )
                 _add_support(act["support"], sup)
             else:
-                loc = self.location(st.term, location_qualifier(st.qualifier))
-                _add_support(loc["support"], sup)
+                for loc in self.review_locations(st):
+                    _add_support(loc["support"], sup)
         self.mf_status = {t: best_status(s) for t, s in mf.items()}
         self.cc_status = {t: best_status(s) for t, s in cc.items()}
+
+    def review_locations(self, st: ReviewStatement) -> list[dict[str, Any]]:
+        """The locations a kept review statement supports.
+
+        A statement with a qualifier supports the location under that qualifier.
+        One without (a core-function location) supports every location the gene
+        already has for the term, other than colocalizes_with, and a located_in
+        one only when there is none.
+        """
+        if st.qualifier:
+            return [self.location(st.term, location_qualifier(st.qualifier))]
+        existing = [
+            loc
+            for (tid, qualifier), loc in self.locations.items()
+            if tid == st.term and qualifier != "COLOCALIZES_WITH"
+        ]
+        return existing or [self.location(st.term)]
 
     def status(self, tid: Optional[str], qualifier: str, table: StatusTable) -> str:
         """The review status of a term under a qualifier."""

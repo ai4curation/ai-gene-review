@@ -415,3 +415,38 @@ def test_merged_gocam_activities_keep_their_chemicals_apart() -> None:
         "gomodel:m|gomodel:m/a1": {"CHEBI:58223", "CHEBI:46398"},
         "gomodel:m|gomodel:m/a2": {"CHEBI:58069", "CHEBI:37563"},
     }
+
+
+def _core_location_builder(goa_qualifier: str | None) -> dict:
+    """A gene whose review names cytosol as a core-function location, with an
+    optional GOA cytosol row under ``goa_qualifier``."""
+    entry = gfe.UniProtEntry("P1", True, "acly", [], {}, [], [], [])
+    b = gfe.GeneBuilder(entry, {}, gfe.Rhea())
+    if goa_qualifier:
+        b.add_goa(
+            gfe.GoaRow(
+                "P1", goa_qualifier, "GO:0005829", "C", "IBA", "GO_REF:0000033", "", "GO_Central"
+            ),
+            None,
+        )
+    doc = {"core_functions": [{"locations": [{"id": "GO:0005829"}]}]}
+    go = {"GO:0005829": ("cytosol", "cellular_component")}
+    b.add_review("genes/TEST/acly/acly-ai-review.yaml", gfe.review_statements(doc, go))
+    return {(loc["qualifier"]): loc for loc in b.build()["locations"]}
+
+
+def test_core_location_covers_an_is_active_in_row() -> None:
+    """A core-function location states no relation, so it judges the term under
+    every qualifier and supports the location the gene already has, instead of
+    inventing a located_in one (ACLY: core cytosol, GOA is_active_in cytosol)."""
+    locs = _core_location_builder("is_active_in")
+    assert set(locs) == {"IS_ACTIVE_IN"}
+    assert locs["IS_ACTIVE_IN"]["status"] == "ASSERTED"
+    assert sources(locs["IS_ACTIVE_IN"]) == ["AIGR_REVIEW", "GOA"]
+
+
+def test_core_location_without_a_goa_row_is_located_in() -> None:
+    locs = _core_location_builder(None)
+    assert set(locs) == {"LOCATED_IN"}
+    assert locs["LOCATED_IN"]["status"] == "ASSERTED"
+    assert sources(locs["LOCATED_IN"]) == ["AIGR_REVIEW"]
