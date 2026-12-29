@@ -33,6 +33,15 @@ def test_scoped_steps_skip_their_tests_only_when_the_suite_runs_them():
     assert not {"-k", "-m", "--ignore", "--deselect"} & set(pytest_recipe)
 
 
+def test_every_run_lints_all_python():
+    """Content PRs skip the suite, so a lint error in their scripts reached main twice."""
+    workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
+    steps = workflow["jobs"]["test"]["steps"]
+    lint = next(s for s in steps if "just format" in s.get("run", "").splitlines())
+    assert "if" not in lint and "continue-on-error" not in lint
+    assert "\nformat:\n\tuv run ruff check .\n" in (ROOT / "justfile").read_text()
+
+
 def test_panther_trees_are_restored_before_use_and_saved_when_they_change():
     """A key that does not follow the contents freezes the cache at its first save."""
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())

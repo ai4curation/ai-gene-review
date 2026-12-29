@@ -13,26 +13,31 @@ every predicate is individually valid.
 The audit is corpus-wide, because each finding compares several files. What it
 reports, by ``kind``:
 
-* ``broad_match_to_reaction`` (ERROR): a proposed term ``skos:broadMatch`` a
-  Rhea reaction, i.e. the term would be narrower than a single reaction. A GO
-  activity term is never narrower than the reaction that defines it; this is
-  almost always an inverted ``narrowMatch`` (the ECOLI/selO case).
+* ``broad_match_to_reaction`` (WARNING): a proposed term ``skos:broadMatch`` a
+  Rhea reaction, i.e. the term is narrower than the reaction. This is usually an
+  inverted ``narrowMatch`` (the ECOLI/selO case), but it is right when Rhea writes
+  the reaction over a class of compounds and the term names one member (a
+  menaquinone term against Rhea's "a quinone" reaction), so it is not an error.
 * ``duplicate_exact_request`` (WARNING): one reaction is ``exactMatch``ed by
   proposals with different names, so GO would receive two requests for one
   term (the SGMS2 / SAMD8 ceramide phosphoethanolamine synthase case).
 * ``proposal_for_mapped_reaction`` (WARNING): a proposal ``exactMatch``es a
   reaction that the staged set already maps ``exactMatch`` to an existing GO
   term, so either the proposal or the staged row is wrong.
-* ``predicate_disagreement`` (INFO): a staged ``sssom:NoTermFound`` row and the
-  review proposal that backs it disagree on exact versus close/related, so the
-  staged row should be refreshed (RHEA:26522, where the review downgraded to
-  ``closeMatch`` because the product's stereochemistry is disputed).
 * ``unbacked_no_term_row`` (INFO): a staged ``sssom:NoTermFound`` row with no
   proposal mapping to its reaction, i.e. a term request nobody has written.
 
+A staged ``skos:exactMatch sssom:NoTermFound`` row says no exact GO term exists.
+That stays true when the request backing it is only a ``closeMatch`` or
+``relatedMatch`` (RHEA:26522, RHEA:42624), so the review predicate is not compared
+with the staged one. (Every staged ``NoTermFound`` row is ``exactMatch``, so the
+reverse case, a staged close or related row, does not arise.) A close or related
+request does not retire the staged row: the reaction stays a gap after GO creates
+that term, which is the correct reading.
+
 Run it with ``python -m ai_gene_review.validation.rhea_review_mappings`` (or
-``just audit-rhea-review-mappings``). Exit status is 1 if any ERROR is found, so
-it can gate CI; ``--strict`` also fails on WARNINGs.
+``just audit-rhea-review-mappings``). Exit status is 1 if any ERROR is found
+(no finding kind is an ERROR at present); ``--strict`` also fails on WARNINGs.
 """
 
 from __future__ import annotations
@@ -54,12 +59,10 @@ except AttributeError:  # pragma: no cover - depends on the libyaml build
 
 NO_TERM = "sssom:NoTermFound"
 EXACT = "skos:exactMatch"
-CLOSE_OR_RELATED = {"skos:closeMatch", "skos:relatedMatch"}
 SEVERITY = {
-    "broad_match_to_reaction": "ERROR",
+    "broad_match_to_reaction": "WARNING",
     "duplicate_exact_request": "WARNING",
     "proposal_for_mapped_reaction": "WARNING",
-    "predicate_disagreement": "INFO",
     "unbacked_no_term_row": "INFO",
 }
 DEFAULT_SSSOM = Path("projects/RHEA/rhea2go.sssom.yaml")
@@ -176,9 +179,9 @@ def audit(mappings: list[ReviewMapping], staged: list[StagedRow]) -> list[Findin
                 Finding(
                     "broad_match_to_reaction",
                     m.rhea_id,
-                    f"'{m.proposed_name}' skos:broadMatch {m.rhea_id}: a GO activity term is "
-                    "not narrower than one reaction; use skos:narrowMatch if the reaction is "
-                    "one case of the term",
+                    f"'{m.proposed_name}' skos:broadMatch {m.rhea_id}: the term is narrower "
+                    "than the reaction; use skos:narrowMatch if the reaction is one case of "
+                    "the term, and keep broadMatch only if Rhea writes it over a class",
                     [m.path],
                 )
             )
@@ -226,28 +229,6 @@ def audit(mappings: list[ReviewMapping], staged: list[StagedRow]) -> list[Findin
                         "unbacked_no_term_row",
                         rhea_id,
                         "no proposal maps to this reaction",
-                    )
-                )
-                continue
-            review_preds = {m.predicate for m in ms}
-            staged_exact = row.predicate == EXACT
-            if staged_exact and review_preds <= CLOSE_OR_RELATED:
-                findings.append(
-                    Finding(
-                        "predicate_disagreement",
-                        rhea_id,
-                        f"staged {row.predicate} {NO_TERM}; review proposals use "
-                        + ", ".join(sorted(review_preds)),
-                        sorted({m.path for m in ms}),
-                    )
-                )
-            elif row.predicate in CLOSE_OR_RELATED and EXACT in review_preds:
-                findings.append(
-                    Finding(
-                        "predicate_disagreement",
-                        rhea_id,
-                        f"staged {row.predicate} {NO_TERM}; a review proposal uses {EXACT}",
-                        sorted({m.path for m in ms if m.predicate == EXACT}),
                     )
                 )
     order = {"ERROR": 0, "WARNING": 1, "INFO": 2}
