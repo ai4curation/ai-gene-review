@@ -19,3 +19,7 @@ Budding yeast Chz1 illustrates variant-specific binding in a homolog outside the
 The HPA antibody and cell-line extract records nucleoplasm with both antibodies in U2OS. Only HPA051897 in HEK293 also records nucleoli. The production GO-CAM index contains no model for Q9BW71.
 
 UniProtKB lists three isoforms. Isoform 2 lacks residues 101–413, overlapping the extended histone-binding region. Isoform 3 lacks residues 176–556, including the CHZ region. The deposition evidence applies to full-length HIRIP3.
+
+The original human localization abstract reports exclusion from condensed mitotic chromatin [PMID:17391060, “Experiments using anti-peptide antisera indicated that this 556-aa protein is nuclear throughout the cell cycle and excluded from condensed chromatin during mitosis.”]. The later introduction reports more specific sites [PMID:38334665, “During mitosis, HIRIP3 is excluded from condensed chromatin, but is concentrated in mitotic spindles at metaphase and in midbody junctions at the end of telophase [14].”]. The accessible primary account does not resolve those two sites, so neither is proposed here.
+
+Exact-term human QuickGO comparators for GO:0006334 include the histone chaperones NAP1L4 and ASF1A, both annotated by IDA. Nucleosome assembly entails chromatin organization. The GOA export has no row for the specific process, and the production GO-CAM index has no HIRIP3 model.
