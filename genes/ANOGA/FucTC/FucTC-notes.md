@@ -23,3 +23,11 @@ The accompanying source file preserves the current InterPro2GO, EC2GO and subcel
 The rule extracts record one matching input condition set for each ARBA rule. ARBA00085834 includes IPR001503, IPR031481 and PTHR48438:SF1. ARBA00028892 includes IPR001503, IPR031481 and IPR038577. These explain how the annotation was generated. The biochemical and native-glycan observations support the decisions.
 
 The expression host was Pichia pastoris GS115, and AgFucTC was purified from the His/FLAG construct. [PMID:26617287, “pPICZα vector constructs were linearised and used to transform Pichia pastoris GS115 competent cells followed by selection on YPDZeo plates [1% (w/v) yeast extract, 2% (w/v) peptone, 2% (w/v) agar, 2% (w/v) glucose, 100 μg/mL zeocin] plates.”] [PMID:26617287, “The concentrates were either mixed with pre-equilibrated 1 mL of Ni-NTA resin (Qiagen) in case of pPICZαHisFLAG constructs (AgFucT6 and AgFucTC) or with 6 mL of Affi-Gel Blue sepharose (Biorad) for the pPICZαFLAG construct (AgFucTA).”]
+
+## LacNAc as a secondary acceptor
+
+Table I reports relative conversion of the two antennal substrates by purified AgFucTC. The column order is AgFucTA, AgFucT6, AgFucTC. [PMID:26617287, Table I, “GalGal ND 1% 59% (1F) βGNβGN 1% 1% 70% (2F)”]. The 59% LacNAc conversion and the much lower activity of the core enzymes on that acceptor support a genuine secondary activity. The percentages describe product formation at the assay endpoint.
+
+UniProt Q7QF91 also records the experimental EC assignment in its description, `DE            EC=2.4.1.152 {ECO:0000269|PubMed:26617287};`. The FUNCTION and CATALYTIC ACTIVITY passages give the corresponding substrate and reaction.
+
+On 2026-12-29 the Rhea SPARQL endpoint returned 79 distinct master reaction equations containing GDP-beta-L-fucose. The search recovered RHEA:14257 on terminal Gal. Screening the equations for terminal GalNAcβ1,4GlcNAc and fucose addition to O-3 of GlcNAc found no exact reaction for the proposed term. QuickGO confirmed GO:0009101 among the ancestors of GO:0006491.
