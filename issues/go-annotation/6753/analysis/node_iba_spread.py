@@ -5,7 +5,7 @@ Counts QuickGO annotation rows whose WITH/FROM carries PANTHER:PTN001285482, for
 the node's two asserted terms, over the whole tree and over four taxon groups. Needs
 network; the committed TSV records what the query returned on the date in its header.
 """
-from datetime import date, timezone, datetime
+from datetime import date
 
 import requests
 
