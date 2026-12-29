@@ -10,7 +10,7 @@
 - Full-sequence motif analysis in `interpro/panther/PTHR46367/PTHR46367-bioinformatics/survey.tsv` and `RESULTS.md` demonstrates that this low identity is an artifact of an uncharacterized 1,079-residue N-terminal Asn/Gln/Ser-rich low-complexity extension (`1..1079`, typical of *Dictyostelium* nuclear proteins) that shifts the homologous DUBm region out of the PANTHER 19.0 MSA columns.
 - Within its C-terminal 368 residues (`1080..1447`), `Q54JM6` preserves every defining functional element of the `PTHR46367` Sgf11/ATXN7L3 family (matching the sister social amoeba *Dictyostelium purpureum* `F0ZIF9`, 1,144 aa):
   1. Conserved `1127:PGLDIFG` Sgf73/ATXN7-linker motif.
-  2. Intact `ZnF-Sgf11` C2HC zinc finger at `Cys1145`, `Cys1148`, `His1160`, `Cys1164` (`1145-1164:CIKCNGSVISSRYAPHLEKC`) with basic acidic-patch-contacting residues `Arg1156` and `Lys1163` (aligned to yeast `Arg84`/`Arg91` and human `Arg97`/`Lys104`).
+  2. Intact `ZnF-Sgf11` C2HC zinc finger at `Cys1145`, `Cys1148`, `His1160`, `Cys1164` (`1145-1164:CIKCNGSVISSRYAPHLEKC`) retaining two of the three basic acidic-patch-contacting positions (`Arg1156` and `Lys1163`, aligned to yeast `Arg84`/`Arg91`, with `Gly1150` at the yeast `Arg78` position; `GO:0031491` `nucleosome binding` is therefore withheld under the family's `RESIDUE_DETERMINED` rule pending direct binding assays).
   3. Intact C-terminal `SCA7` atypical C3H zinc finger at `Cys1315`, `Cys1326`, `Cys1332`, `His1335` (`1315-1335:CGVVSNNTGKMCTKTLKCPQH`), confirming that the dual `ZnF-Sgf11` + `SCA7` architecture was already present in the Unikont/Amorphean ancestor (`PTN002309338`) prior to the Amoebozoa-Opisthokonta split.
 
 ## Existing Annotation Decisions (9 GOA Rows)

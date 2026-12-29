@@ -27,9 +27,9 @@
   - `GO:0005737` (`cytoplasm`, `IEA`) — verified by nuclear/cytoplasmic biochemical fractionation and immunofluorescence in S2 cells (`PMID:22989713`).
 - **`MODIFY`**:
   - `GO:0005515` (`protein binding`, `IPI` `PMID:18188155` with `FB:FBgn0013717` `nonstop`) -> `GO:0035800` (`deubiquitinase activator activity`).
-  - `GO:0006325` (`chromatin organization`, `IMP` `PMID:18206972`) -> `GO:0035520` (`histone deubiquitination`), capturing the specific SAGA DUBm histone H2B/H2A deubiquitination process underlying heterochromatin/PEV modulation (`PMID:18206972`, `PMID:18188155`).
+  - `GO:0006325` (`chromatin organization`, `IMP` `PMID:18206972`) -> `GO:0035520` (`monoubiquitinated protein deubiquitination`), capturing the specific SAGA DUBm histone H2B/H2A deubiquitination process underlying heterochromatin/PEV modulation (`PMID:18206972`, `PMID:18188155`).
   - `GO:0006355` (`regulation of DNA-templated transcription`, `IMP` `PMID:18188155`) -> `GO:0006357` (`regulation of transcription by RNA polymerase II`), since SAGA/Sgf11 regulates RNA Pol II protein-coding target genes (`PMID:18188155`, `PMID:21764853`).
 - **`TOO_GENERAL`**: `GO:0070461` (`SAGA-type complex`, `ARBA:ARBA00029111` `IEA`) — subsumed by `GO:0000124`.
 - **`MARK_AS_OVER_ANNOTATED`**: `GO:0005643` (`nuclear pore`, `qualifier: part_of`, `IEA` `UniRule:UR000161210`) — Sgf11 transiently colocalizes with NPCs at the nuclear periphery via AMEX/SAGA (`PMID:22989713`) and is not a structural subunit (`part_of`) of the nuclear pore complex.
 - **`REMOVE`**: `GO:0005515` (`protein binding`, `IPI` `PMID:38944040` with `UniProtKB:Q9VYX1` `e(y)2`) — removed under the generic `GO:0005515` policy (DUBm complex membership with `e(y)2` is captured by `GO:0071819`).
-- **Proposed `NEW` Annotations**: `GO:0035520` (`histone deubiquitination`, `IMP`, `PMID:18188155`) and `GO:0035800` (`deubiquitinase activator activity`, `IDA`, `PMID:24493646`).
+- **Proposed `NEW` Annotation**: `GO:0031491` (`nucleosome binding`, `ISS` with `UniProtKB:Q03067`, `PMID:26912860`) based on conservation of all three basic nucleosome acidic-patch-docking residues (`Arg113`, `Arg119`, `Lys126`), alongside `GO:0035520` (`monoubiquitinated protein deubiquitination`) and `GO:0035800` (`deubiquitinase activator activity`) captured via `MODIFY` above.

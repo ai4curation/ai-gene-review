@@ -21,3 +21,5 @@
   - `GO:0045893` (`positive regulation of DNA-templated transcription`, `IBA` + `IEA` + `ISS`)
 - **`TOO_GENERAL`**:
   - `GO:0070461` (`SAGA-type complex`, `ARBA:ARBA00029111` `IEA`) — umbrella parent term subsumed by `GO:0000124` (`SAGA complex`).
+- **Proposed `NEW` Annotation**:
+  - `GO:0031491` (`nucleosome binding`, `ISS` with `UniProtKB:Q03067`, `PMID:26912860`) — zebrafish `A1L209` retains all three basic nucleosome acidic-patch-docking residues (`Arg91`, `Arg97`, `Lys104`).

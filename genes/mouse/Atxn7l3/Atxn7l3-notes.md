@@ -20,5 +20,6 @@
 - **`TOO_GENERAL`**: `GO:0070461` (`SAGA-type complex`, `ARBA:ARBA00029111` `IEA`) — subsumed by `GO:0000124` (`SAGA complex`).
 - **`MARK_AS_OVER_ANNOTATED`**: `GO:0006282` (`regulation of DNA repair`, `NAS` `PMID:11406595`, `PMID:11564863`) and `GO:0043484` (`regulation of RNA splicing`, `NAS` `PMID:11564863`) — ComplexPortal orthology projections of pre-2008 human TFTC/STAGA bulk co-purifications that never tested ATXN7L3.
 - **Proposed `NEW` Annotations**:
-  - `GO:0035520` (`histone deubiquitination`, `IMP`, `PMID:33731875`) — directly demonstrated in `Atxn7l3-/-` mouse embryos, mESCs, and MEFs where loss of `Atxn7l3` causes strong global accumulation of `H2Bub1`.
+  - `GO:0035520` (`monoubiquitinated protein deubiquitination`, `IMP`, `PMID:33731875`) — directly demonstrated in `Atxn7l3-/-` mouse embryos, mESCs, and MEFs where loss of `Atxn7l3` causes strong global accumulation of `H2Bub1`.
   - `GO:0035800` (`deubiquitinase activator activity`, `ISS` with `UniProtKB:Q14CW9`, `PMID:27601583` / `PMID:33731875`) — mouse Atxn7l3 shares 100% identity across the N-terminal ENY2-binding helix, `PGLDIFG` linker, and `ZnF-Sgf11` domain with human ATXN7L3 and is required in vivo for H2Bub1 deubiquitinase activity across USP22/USP27X/USP51 modules.
+  - `GO:0031491` (`nucleosome binding`, `ISS` with `UniProtKB:Q03067`, `PMID:26912860`) — mouse Atxn7l3 retains all three basic nucleosome acidic-patch-docking residues (`Arg91`, `Arg97`, `Lys104`).

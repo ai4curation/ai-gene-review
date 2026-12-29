@@ -22,4 +22,4 @@
 - **`MODIFY`**: `GO:0008047` (`enzyme activator activity`, `IDA` `PMID:18488019`) -> `GO:0035800` (`deubiquitinase activator activity`), refining the general parent to the exact child term supported by `PMID:18488019`, `PMID:20395473`, and `PMID:20434206`.
 - **`TOO_GENERAL`**: `GO:0070461` (`SAGA-type complex`, `ARBA:ARBA00029111` `IEA`) — subsumed by `GO:0000124` (`SAGA complex`) and `GO:0046695` (`SLIK (SAGA-like) complex`).
 - **`REMOVE`**: 5 `GO:0005515` (`protein binding`) `IPI` rows with `Sus1` (`UniProtKB:Q6WNK7`: `PMID:20007317`, `PMID:20434206`, `PMID:21734642`, `PMID:22771212`, `PMID:37968396`) under the generic `GO:0005515` policy, as stoichiometric assembly with Sus1 inside the heterotetrameric DUBm is captured by `GO:0071819` (`DUBm complex`).
-- **Proposed `NEW` Annotations**: `GO:0035520` (`histone deubiquitination`, `IMP`, `PMID:15657441`) and `GO:0031491` (`nucleosome binding`, `IDA`, `PMID:26912860`).
+- **Proposed `NEW` Annotations**: `GO:0035520` (`monoubiquitinated protein deubiquitination`, `IMP`, `PMID:15657441`) and `GO:0031491` (`nucleosome binding`, `IDA`, `PMID:26912860`).
