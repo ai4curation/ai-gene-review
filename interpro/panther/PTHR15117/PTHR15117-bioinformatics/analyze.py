@@ -62,9 +62,31 @@ SCA7_NTERM_POS = tuple(range(341, 351))      # F341-D342-P343-D344-I345-H346-C34
 BLOCK3_POS = (509, 510, 522, 545, 554)       # C509, H510, C522, C545, H554
 
 OUT_OF_TREE_SF9 = (
-    ("Q9CZ05", "MOUSE", "PTHR15117:SF9", "MOUSE|MGI=MGI=3584458|UniProtKB=Q9CZ05"),
-    ("Q3T136", "BOVIN", "PTHR15117:SF9", "BOVIN|Gene=ATXN7L1|UniProtKB=Q3T136"),
+    ("Q9CZ05", "MOUSE", "PTHR15117:SF9", "MOUSE|MGI=MGI=3584458|UniProtKB=Q9CZ05", "genes/mouse/Atxn7l1/Atxn7l1-uniprot.txt"),
+    ("Q3T136", "BOVIN", "PTHR15117:SF9", "BOVIN|Gene=ATXN7L1|UniProtKB=Q3T136", "genes/BOVIN/ATXN7L1/ATXN7L1-uniprot.txt"),
 )
+
+
+def load_raw_sequence(repo_root: Path, seq_cache_dir: Path, acc: str, uniprot_relpath: str) -> str:
+    """Load raw amino-acid sequence from .cache/uniprot_seq or the SQ block of a committed flat file (zero CC/FT/DR/KW lines read)."""
+    seq_file = seq_cache_dir / f"{acc}.seq"
+    if seq_file.exists():
+        return seq_file.read_text().strip()
+    flat_path = repo_root / uniprot_relpath
+    in_sq = False
+    aa_chunks: list[str] = []
+    for line in flat_path.read_text().splitlines():
+        if line.startswith("SQ   SEQUENCE"):
+            in_sq = True
+            continue
+        if in_sq:
+            if line.startswith("//"):
+                break
+            aa_chunks.append(re.sub(r"[^A-Za-z]", "", line))
+    seq = "".join(aa_chunks)
+    if not seq:
+        raise RuntimeError(f"Could not read raw sequence for {acc} from {seq_file} or {flat_path}")
+    return seq
 
 KD_SCALE = {
     "A": 1.8, "R": -4.5, "N": -3.5, "D": -3.5, "C": 2.5,
@@ -104,9 +126,13 @@ def max_nterm_polyq(seq: str, nterm_limit: int = 120) -> tuple[int, str]:
 
 
 def make_aligner() -> PairwiseAligner:
-    """Deterministic global-local blastp-like pairwise aligner for out-of-tree short isoforms."""
+    """Deterministic semi-global blastp-like pairwise aligner (free terminal gaps on short query isoforms)."""
     aligner = PairwiseAligner(scoring="blastp")
     aligner.mode = "global"
+    aligner.query_left_open_gap_score = 0.0
+    aligner.query_left_extend_gap_score = 0.0
+    aligner.query_right_open_gap_score = 0.0
+    aligner.query_right_extend_gap_score = 0.0
     return aligner
 
 
@@ -121,6 +147,25 @@ def pairwise_anchor_map(aligner: PairwiseAligner, anchor_subseq: str, anchor_off
         for off in range(span):
             mapping[anchor_offset_1b + a0 + off] = t0 + off + 1
     return mapping
+
+
+def read_pairwise_sites(
+    pmap: dict[int, int],
+    target_seq: str,
+    positions_1b: tuple[int, ...],
+) -> tuple[str, str]:
+    """Extract aligned residues and 1-based target positions from a pairwise anchor map."""
+    chars: list[str] = []
+    coords: list[str] = []
+    for apos in positions_1b:
+        tpos = pmap.get(apos)
+        if tpos is None or tpos < 1 or tpos > len(target_seq):
+            chars.append("-")
+            coords.append("-")
+        else:
+            chars.append(target_seq[tpos - 1])
+            coords.append(str(tpos))
+    return "".join(chars), ",".join(coords)
 
 
 def read_msa_sites(
@@ -304,25 +349,20 @@ def main() -> None:
         )
 
     # Append the 2 out-of-tree short reviewed Swiss-Prot SF9 isoforms (Q9CZ05, Q3T136)
-    # mapped against O15265 N-terminal segment 75..185 (covering Block I 139..166).
+    # aligned semi-globally against full-length O15265 so every site group (Block I,
+    # SCA7 Block II, and Block III) is computed dynamically rather than hardcoded.
     aligner = make_aligner()
-    anchor_b1_win_start = 75
-    anchor_b1_subseq = anchor_seq[anchor_b1_win_start - 1 : 185]
-    for acc, org, sf, pseudo_long_id in OUT_OF_TREE_SF9:
-        seq = (seq_cache_dir / f"{acc}.seq").read_text().strip()
-        pmap = pairwise_anchor_map(aligner, anchor_b1_subseq, anchor_b1_win_start, seq)
-        b1_chars: list[str] = []
-        b1_coords: list[str] = []
-        for apos in BLOCK1_POS:
-            tpos = pmap.get(apos)
-            if tpos is None or tpos < 1 or tpos > len(seq):
-                b1_chars.append("-")
-                b1_coords.append("-")
-            else:
-                b1_chars.append(seq[tpos - 1])
-                b1_coords.append(str(tpos))
-        b1_sig = "".join(b1_chars)
-        b1_pos = ",".join(b1_coords)
+    for acc, org, sf, pseudo_long_id, uniprot_relpath in OUT_OF_TREE_SF9:
+        seq = load_raw_sequence(repo_root, seq_cache_dir, acc, uniprot_relpath)
+        pmap = pairwise_anchor_map(aligner, anchor_seq, 1, seq)
+        b1_sig, b1_pos = read_pairwise_sites(pmap, seq, BLOCK1_POS)
+        zn_sig, zn_pos = read_pairwise_sites(pmap, seq, SCA7_ZN_POS)
+        hk_sig, hk_pos = read_pairwise_sites(pmap, seq, SCA7_HOOK_POS)
+        el_sig, el_pos = read_pairwise_sites(pmap, seq, SCA7_ELBOW_POS)
+        hx_sig, hx_pos = read_pairwise_sites(pmap, seq, SCA7_HELIX_POS)
+        nt_sig, nt_pos = read_pairwise_sites(pmap, seq, SCA7_NTERM_POS)
+        b3_sig, b3_pos = read_pairwise_sites(pmap, seq, BLOCK3_POS)
+        cgv_intact = nt_sig != "-" * 10 and nt_sig[6:9] == "CGV"
         polyq_len, polyq_span = max_nterm_polyq(seq)
         kd19 = max_kd_window(seq, 19)
         rows.append(
@@ -340,21 +380,21 @@ def main() -> None:
                 "block1_sig": b1_sig,
                 "block1_pos": b1_pos,
                 "block1_class": classify_block1(b1_sig),
-                "sca7_zn_sig": "----",
-                "sca7_zn_pos": "-,-,-,-",
-                "sca7_hooks_V349_L362": "--",
-                "sca7_hooks_pos": "-,-",
-                "sca7_elbow_377_379": "---",
-                "sca7_elbow_pos": "-,-,-",
-                "sca7_helix_R373_F382_D383": "---",
-                "sca7_helix_pos": "-,-,-",
-                "sca7_class": "absent_cterm_truncation",
-                "sca7_nterm_341_350": "----------",
-                "sca7_nterm_pos": "-",
-                "sca7_cgv_intact": "no",
-                "block3_sig": "-----",
-                "block3_pos": "-,-,-,-,-",
-                "block3_class": "absent_cterm_truncation",
+                "sca7_zn_sig": zn_sig,
+                "sca7_zn_pos": zn_pos,
+                "sca7_hooks_V349_L362": hk_sig,
+                "sca7_hooks_pos": hk_pos,
+                "sca7_elbow_377_379": el_sig,
+                "sca7_elbow_pos": el_pos,
+                "sca7_helix_R373_F382_D383": hx_sig,
+                "sca7_helix_pos": hx_pos,
+                "sca7_class": classify_sca7(zn_sig, el_sig),
+                "sca7_nterm_341_350": nt_sig,
+                "sca7_nterm_pos": f"{nt_pos.split(',')[0]}-{nt_pos.split(',')[-1]}" if nt_sig != "-" * 10 else "-",
+                "sca7_cgv_intact": "yes" if cgv_intact else "no",
+                "block3_sig": b3_sig,
+                "block3_pos": b3_pos,
+                "block3_class": classify_block3(b3_sig),
             }
         )
 
