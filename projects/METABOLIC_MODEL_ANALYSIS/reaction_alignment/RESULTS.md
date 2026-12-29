@@ -5,6 +5,10 @@ species:
 - yeast
 - human
 - METEA
+autolink_exclude:
+- Hand
+- PTS
+- ACP
 ---
 
 # Reaction-level alignment of four metabolic models with gene annotations
@@ -216,7 +220,7 @@ agree, and PLCH2 and B3GALT4 are MODEL_EXTRA. The other 24 are still DISJOINT.
 | Model | Real discrepancy | Representation | Matching failure |
 |---|---|---|---|
 | iML1515 | acpH (model: acyl-ACP thioesterase; UniProt: ACP phosphodiesterase), yqhD (model: aldehyde dehydrogenase; UniProt: NADPH aldehyde reductase) | thiF, accA (now agrees), trxC, dmsA, glcE | yihV, rhmA, phnG, mnaT, nhoA |
-| iMM904 | PUS2, PUS4 (tRNA pseudouridine synthases given free pseudouridine 5'-phosphate synthesis), POS5 (NADH kinase modelled as NAD kinase), SAC1 (PI 3- and 4-phosphatase modelled as a 5-phosphatase), RIB2 (ribityl or ribosyl substrate; uncertain) | PPT2, OLE1 | LRO1, INP53, DLD1 |
+| iMM904 | PUS2, PUS4 (tRNA pseudouridine synthases given free pseudouridine 5'-phosphate synthesis), POS5 (NADH kinase modelled as NAD kinase), SAC1 (PI 3- and 4-phosphatase modelled as a 5-phosphatase), RIB2 (ribityl or ribosyl substrate; uncertain) | PPT2, OLE1 | LRO1, INP53, `DLD1` |
 | Recon3D | BHMT2 (S-methylmethionine, not betaine, methyltransferase) | GALNT9, NSD1, SC5D | SELENOI, PLCH2, ST6GALNAC1, CDIPT, B3GALT4, ABHD5 |
 | iRP911 | `pyrD` META1_2095 (model: O2-dependent dihydroorotate oxidase, `R-0478`, EC 1.3.3.1; UniProt: type 2 quinone-dependent dehydrogenase, RHEA:30187, NCBIfam TIGR01036), META1_1485 (model: arogenate dehydrogenase, `R-0192`; UniProt: prephenate dehydrogenase, RHEA:13869, by ARBA only; uncertain, as the family contains both) | `gatA` META1_3538 (lumped GatCAB amidotransferase against the subunit's glutaminase step), `lpd` META1_2990 (lumped pyruvate dehydrogenase against the lipoyl-protein step), `dapA` META1_3403 and `dapB` META1_2473 (dihydrodipicolinate chemistry against Rhea's revised 4-hydroxy-tetrahydrodipicolinate intermediate) | `nahD` META1_3563 (compounds not mapped), `etfD` META1_4642 (generic ETF and ubiquinone), `lpxC` META1_3155 (3-hydroxymyristoyl against Rhea's generic 3-hydroxyacyl), `sdhA/B` META1_3861 (UQ against Rhea's generic quinone) |
 
@@ -231,8 +235,8 @@ with no ChEBI counterpart.
 
 ## Follow-up of the candidates
 
-Two of the real-discrepancy candidates already have reviews, and both side
-with UniProt against the model:
+Two of the real-discrepancy candidates had reviews before this analysis,
+and both side with UniProt against the model:
 
 - **BHMT2** (Recon3D assigns it the betaine-dependent BHMT reaction). The
   review's core function is S-methylmethionine--homocysteine
@@ -243,8 +247,8 @@ with UniProt against the model:
   dephosphorylates PtdIns4P and PtdIns3P, has low activity on PtdIns(3,5)P2,
   and Fig4 is the physiological 5-phosphatase (SAC1 review).
 
-The other five were reviewed in separate pull requests (#8084, #8086, #8088,
-#8092, #8089); each review's notes file has a section on the model assignment
+The other five were reviewed for this analysis (#8084, #8086, #8088, #8092,
+#8089); each review's notes file has a section on the model assignment
 with quotes. All five side with the annotation:
 
 | Gene | Model | Model assignment | Verdict |
