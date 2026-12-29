@@ -69,3 +69,10 @@ Added a `source_defects` entry to the GO:1900118 row, as the PR review asked. Th
 ComplexPortal annotation and the diagnosis was only in the review's prose, so nothing would have
 reached the resource. `resource: COMPLEX_PORTAL`, `confidence: PROBABLE` (the paper is
 abstract-only, and giving a complex's activity to each member is a deliberate practice, not a slip).
+
+### Follow-up, same day: second review round
+
+Second review round: changed the ComplexPortal defect's `cause` from SCOPE_OVER_REACH to OTHER.
+That value is defined for a signature or family mapping applied outside its scope; giving a
+complex's activity to each subunit is a different mechanism, and the enum has no value for it. The
+explanation now says so, so the report still reads correctly to a curator.

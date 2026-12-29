@@ -100,3 +100,8 @@ Also added `source_defects` to the two GO:0016485 rows. Both are UniProt IDAs, a
 establishes that CED-9 is the substrate, so the correction belongs upstream. CONFIRMED for the
 PMID:18776901 row, whose full text was read; SUSPECTED with `requested_change: CHECK` for the
 PMID:19575016 row, whose supplement could not be seen.
+
+### Follow-up, same day: second review round
+
+Second review round: added the missing `reference_section_type` on the PMID:9384385 quote inside
+both GO:0016485 source defects.

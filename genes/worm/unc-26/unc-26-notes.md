@@ -80,3 +80,26 @@ positive).
 The reviewer also said the "as for fly Synj" comparison was uncited and that fly Synj has no review
 here. That is not so: `genes/DROME/Synj/Synj-ai-review.yaml` keeps this term as non-core on the same
 PAINT node, which is why the comparison was drawn. The reason now says so explicitly.
+
+### Follow-up, same day: second review round
+
+Reworked the GO:0052658 justification after the second review round. The reviewer was right
+that the previous sentence overstated its citations: PMID:33349335 was not cached, and the cached
+PMID:40969890 abstract describes the domain on lipids, not on the soluble substrate the term names.
+
+PMID:33349335 is now cached, and it carries the measurement the claim needed: a steady-state kinetic
+series on the human Synj1 5-phosphatase domain [PMID:33349335 "Based on the overall specificity
+constant (kcat/KM) the following order in substrate preference is observed: diC8-PI(4,5)P2 ≈
+diC8-PI(3,4,5)P3 > IP3 >> diC8-PI(5)P ≈ diC8-PI(3,5)P2"], with IP3 at kcat/KM 171 × 10³ M⁻¹s⁻¹
+against 2171 for diC8-PI(4,5)P2 and 0.62–1.45 for the poorest substrates [PMID:33349335
+"diC8-PI(4,5)P2 has a nearly 13-fold higher kcat/KM value than IP3"]. So the soluble substrate is
+genuinely turned over, about 13-fold below the preferred lipid and three orders of magnitude above
+the dregs. PMID:40969890 is dropped from the claim.
+
+The reviewer was also right that the tier label did not fit. Tier 1 wants efficiency **and** a
+plausible physiological substrate or an in vivo phenotype, and the worm genetic study points the
+other way; tier 2 wants no other enzyme nameable, and ipp-5 and inpp-5K are nameable though only
+inferred. The reason now says that neither tier fits and rests the verdict on what is settled: the
+capability is inherited and intact, nothing shows it is used in the worm, and the physiological role
+is PI(4,5)P2 at synaptic membranes. The kinetics are from the human protein, so they speak for the
+family capability the IBA transfers, not for UNC-26 itself.

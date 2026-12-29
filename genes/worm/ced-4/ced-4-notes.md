@@ -97,3 +97,10 @@ exists: the apoptosome adaptors are not annotated to negative regulation of apop
 and CASP9 have no GO:0043066 annotation, while MCL1, whose isoforms differ in sign, has one by IDA;
 QuickGO, queried by term id, which returns 50 human annotations for the term, so the query can
 return a positive). No cached GO-CAM contains CED-4: `gocams/index.tsv` has no row for P30429.
+
+### Follow-up, same day: second review round
+
+Second review round: the same `cause` change as ced-3 on the GO:1900118 defect (SCOPE_OVER_REACH
+to OTHER), the missing `reference_section_type` on the PMID:39383227 quote, and the curation
+commentary moved out of the CED4_CED4L `description` ("so this review asserts no isoform-specific GO
+term for it"), which belongs here rather than in the record.
