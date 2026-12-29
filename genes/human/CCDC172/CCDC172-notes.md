@@ -1,5 +1,7 @@
 # Human CCDC172
 
+The human RNA expression group comprises retina and testis. [Human UniProt record, “DR   HPA; ENSG00000182645; Group enriched (retina, testis).”](https://www.uniprot.org/uniprotkb/P0C7W6/entry)
+
 Yamaguchi et al. localized the native rat protein to the midpiece, with the strongest labeling in the mitochondrial sheath. [PMID:24394471, “Immunocytochemical studies discovered that TEKT2BP1 localized in the middle piece of rat spermatozoa, predominantly concentrated at the mitochondria sheath of the flagella.”]
 
 The mouse testis-library screen identified a tektin-2 interaction. [PMID:24394471, “By yeast two-hybrid screening, we intended to isolate flagellar proteins that could interact with TEKT2, which resulted in the isolation of novel two genes from the mouse testis library, referred as a TEKT2-binding protein 1 (TEKT2BP1) and -protein 2 (TEKT2BP2).”] Mouse UniProtKB Q810N9 assigns cytoplasm to this paper. The human record transfers that compartment by similarity. The molecular site of activity remains open. [Mouse UniProt record, “CC   -!- SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:24394471}.”](https://rest.uniprot.org/uniprotkb/Q810N9.txt)
@@ -22,4 +24,4 @@ The IntAct extracts identify the protein constructs and publications for all 25 
 
 GO:0097226 is part of the sperm midpiece, which is part of the sperm flagellum. A separate flagellum proposal would add no new location. AK2 and HSP90AA1 carry ortholog-based sheath annotations. CFAP58 carries midpiece annotations. The evidence for CCDC172 specifically names the sheath. The term describes the arrangement of mitochondria around the sperm tail and specifies no mitochondrial subcompartment.
 
-The two mouse cytoplasm ISS records, P0C7W6!327549050 (2017-04-25) and P0C7W6!327549051 (2020-02-06), have identical qualifiers, terms, references, evidence and WITH/FROM. The same decision covers both original records. The PAINT seed and the combined Ensembl and UniProt mappings trace to the same mouse study.
+The two mouse cytoplasm ISS records, P0C7W6!327549050 (2017-04-25) and P0C7W6!327549051 (2020-02-06), have identical qualifiers, terms, references, evidence and WITH/FROM. Each dated record has its own KEEP_AS_NON_CORE entry. The PAINT seed and the combined Ensembl and UniProt mappings trace to the same mouse study.
