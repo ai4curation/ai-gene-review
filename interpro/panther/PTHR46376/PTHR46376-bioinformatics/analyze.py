@@ -46,7 +46,7 @@ KD = {
     "S": -0.8, "T": -0.7, "W": -0.9, "Y": -1.3, "V": 4.2,
 }
 
-# Canonical PROSITE PS00029 / InterPro IPR004827 basic DNA-binding tract followed in-register
+# Canonical PROSITE PS00036 (BZIP_BASIC) / InterPro IPR004827 basic DNA-binding tract followed in-register
 # by four heptad leucines (bZIP motif), positively validated on FOS/JUN/JUNB/CREB1/GCN4
 BZIP_RE = re.compile(r"[KR].{1,3}[RKSAQ]N.{2}[SAQ]{2}.[RKTAENQ].R.[RK].{5,20}L.{6}L.{6}L.{6}L")
 BZIP_POSITIVE_CONTROLS = ("P01100", "P05412", "P17275", "P16220", "P03069")
