@@ -350,3 +350,23 @@ RCSB API rather than by searching the gene symbol.
 - 53 references, every one with a `reference_review`. 175 `supporting_text` quotes, all
   verbatim per `checkquotes.py`.
 - 4 residue claims, all resolving against the live sequences.
+
+## 2026-12-29 source-specific campaign review
+
+Native retrieval preserved all 53 GOA contexts. The inherited structural-molecule NEW is assessed separately. Both splice products retain UniProt's primary/secondary identifier strings; the native parser does not split IsoId aliases. Sigma1A/B/C are paralogs, not these splice products.
+
+Sigma1A contributes to AP-1 assembly and gamma/sigma1 acidic-dileucine recognition (PMID:17360967, PMID:21097499, PMID:24843023). Direct beta1 clathrin binding and complex-level lipid recruitment do not establish those activities for sigma1A. One integrated core combines its structural contribution with contributes_to cargo adaptor activity (GO:0140312); GO:0035615's endocytic-vesicle restriction is inappropriate for the principal TGN/endosome route.
+
+Variant recognition and assembly differ: gamma2 assembles with sigma1A/B but not sigma1C in the tested experiments (PMID:21097499). L90P affects assembly/abundance and cargo recognition; wild-type rescue was tested in triple-sigma-paralog knockout cells (PMID:39269494). These results do not prove universal sigma1A-specific necessity or one mechanism for every allele.
+
+Newly fetched PMID:23423674 reports patient-fibroblast ATP7A trafficking rescued by wild-type AP1S1, not intrinsic sigma1A copper transport. Its publisher erratum corrects MDI and an aminotransferase abbreviation, not the rescue result. Full text was not accessed. PMID:32306098 supplies epithelial perturbation/rescue evidence, whose downstream phenotype does not by itself establish direct cargo binding.
+
+The provider account already describes sigma1A–ArfGAP1–Rabex-5 indirectly; the earlier preparation's direct-binding accusation was incorrect. PMID:27411398 distinguishes that route from direct sigma1B–Rabex-5 binding. PMID:20203623 is full-text cached and uses gamma1 imaging after tagged-sigma imaging was inconclusive. The 2016 sigma1B-null synaptosome work supplies additional sigma1A corroboration. These are qualified ortholog/complex observations, not direct human sigma1A imaging.
+
+GO:0009615 includes expression responses. Primary HTML Tables 1–3 of PMID:16548883 identify AP1S1 and qRT-PCR follow-up for two EV71 strains, correcting the old unvalidated-screen-hit rationale. Native retrieval left the cache abstract-only after XML/HTML/PDF access failures. An OPEN table-check request records the target evidence; no cached table quotation or PDF inspection is invented. Expression response does not imply antiviral activity.
+
+The abstract-only PMID:9733768 cannot justify asserting that the full paper contains no sigma1A endocytosis evidence. The native receptor-mediated-endocytosis context remains UNDECIDED.
+
+Reactome assessments distinguish donor membrane, carrier, cargo destination and soluble coat pool. Six events support correction to TGN membrane from their own context, without claiming a GO is_a/part_of relationship to Golgi membrane. Root Golgi apparatus annotations retain their resolution. R-HSA-432688 explicitly mentions lysosomal cargo and a VAMP-containing carrier proceeding to its destination; R-HSA-432707 describes scission. Their participant compartment/timing remains unresolved. Transient peripheral lysosomal association could qualify. Inaccessible ContentService graphs and UniProt omission are not negative localization evidence.
+
+Broad transport and coat terms remain meaningful. Thin PTHR11753/PAINT data do not constitute a full phylogeny; donor counts and self-seeding are not weaknesses. No target match in the pinned GO-CAM index is not a live absence claim or reason for NEW processes. No new process is proposed. Existing bioinformatics and provider files remain unchanged and were not rerun. Unsupported LOW_QUALITY flags are replaced by verification/relevance limits. The new synthesis is manual; DRAFT delivery does not settle every biological question.
