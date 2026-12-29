@@ -62,18 +62,18 @@ A quote that occurs in several places is flagged only when every occurrence
 would be flagged, so a phrase that is also in a supported comment is not
 reported. The exception is a whole protein name or EC number: UniProt repeats
 these in reference titles, family lines and ``EC=`` fields, and the name says
-no more there than on its ``DE`` line. Before matching, a quote loses any flat-file line codes and feature
-keys copied with it; feature ranges (``102..292``) are positions, not an
-ellipsis; and a part left as a lone number (``?..649``) is dropped. Brackets
-are first read as quoted text, since UniProt writes them into names and
-reactions (``Succinate dehydrogenase [ubiquinone]``, ``Pimeloyl-[acp]``); only
-if that reading is not in the record are the brackets the verbatim check treats
-as editorial read as gaps (literal notation such as ``[2Fe-2S]`` always stays).
-A part of two or more words may have its first and last words cut off, as when
-a quote stops mid-word. While a part remains, dropping one can only make a flag
-more likely, since a flag must hold for every part. A quote that cannot be
-located, including one left with no part, is not flagged and is left to the
-verbatim check.
+no more there than on its ``DE`` line. Before matching, a quote loses any
+flat-file line codes and feature keys copied with it; feature ranges
+(``102..292``) are positions, not an ellipsis; and a part left as a lone number
+(``?..649``) is dropped. Brackets are first read as quoted text, since UniProt
+writes them into names and reactions (``Succinate dehydrogenase [ubiquinone]``,
+``Pimeloyl-[acp]``); only if that reading is not in the record are the brackets
+the verbatim check treats as editorial read as gaps (literal notation such as
+``[2Fe-2S]`` always stays). A part of two or more words may have its first and
+last words cut off, as when a quote stops mid-word. While a part remains,
+dropping one can only make a flag more likely, since a flag must hold for every
+part. A quote that cannot be located, including one left with no part, is not
+flagged and is left to the verbatim check.
 Snapshot support covers embedded UniSave ``record_text`` flat files; JSON fields
 and computed observations are not classified as UniProt flat-file statements.
 """
