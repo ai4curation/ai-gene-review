@@ -351,6 +351,50 @@ budding yeast CPX-1275) and four predicted human complexes containing GPAA1.
   a computational paper, while the fly record was curated by IntAct with species-specific
   experimental papers.
 
+## Case 2: terms that cannot apply to the species (*E. coli*)
+
+GO limits some terms to certain organisms, so a CP term can be wrong for a whole complex on taxon
+grounds alone. This check can be automated. It was run on 2026-12-29 on all 725 GO terms behind the
+4,114 *E. coli* K-12 rows assigned by Complex Portal in QuickGO. Four terms conflict with GO's
+taxon rules. Two are CP errors, and two are GO errors.
+
+### CPX-5674, Transcription elongation complex: CP error
+
+- **Members:** rpoA, rpoB, rpoC, rpoZ, nusA, nusB, nusG and rpsJ. The record is inferred by curator
+  (`ECO:0005547`).
+- **Wrong term:** GO:0008023 transcription elongation factor complex. GO defines it as a complex that
+  "interacts with RNA polymerase II" and limits it to eukaryotes (`only_in_taxon` NCBITaxon:2759).
+  Bacteria have one RNA polymerase and it is not Pol II.
+- **Pushed to GOA:** `part_of`, NAS, PMID:26132790, on all eight proteins. These are the only
+  bacterial rows for the term in QuickGO, so correcting this one record clears all of them. The
+  cited paper is a review of transcript elongation in bacteria, so the reference is on topic and
+  the term is not.
+- **Verdict:** the [rpoA](../genes/ECOLI/rpoA/rpoA-ai-review.yaml),
+  [rpoB](../genes/ECOLI/rpoB/rpoB-ai-review.yaml), [rpoC](../genes/ECOLI/rpoC/rpoC-ai-review.yaml)
+  and [rpoZ](../genes/ECOLI/rpoZ/rpoZ-ai-review.yaml) reviews reject the row. The other four
+  proteins are not reviewed here yet.
+- **Requested change:** remove GO:0008023 from CPX-5674.
+
+### CPX-2855, Fimbrial Tip Complex FimFGH: CP error
+
+- **Wrong term:** GO:0007638 mechanosensory behavior, which GO limits to animals (`only_in_taxon`
+  NCBITaxon:33208).
+- **Pushed to GOA:** `involved_in`, IDA, PMID:18292092, on fimF, fimG and fimH, and on the complex
+  itself. The paper pulls single FimH bonds with an atomic force microscope and shows that force
+  strengthens them (catch bonds). That is a property of an adhesin, not a behaviour. The record
+  already carries GO:0031589 cell-substrate adhesion and GO:0005537 D-mannose binding.
+- **Requested change:** remove GO:0007638 from CPX-2855.
+
+### DNA polymerase III: GO error, CP is right
+
+GO:0044776 DNA polymerase III, core complex and GO:0043846 DNA polymerase III, clamp loader complex
+describe the bacterial replicase, but GO places both under GO:0140513 nuclear protein-containing
+complex and limits them to eukaryotes. The eight CP rows (dnaE, dnaQ, holE; dnaX, holA, holB, holC,
+holD) are correct. The parent and the taxon rule should be corrected in GO.
+
+**What this means for flagging.** A taxon conflict is a strong reason to look, but the term's
+definition has to be read before the row is rejected, because the rule itself can be wrong.
+
 ## Plan
 
 - [x] First estimate: join CP GOA rows to existing review actions (88% acceptable).
@@ -365,6 +409,9 @@ budding yeast CPX-1275) and four predicted human complexes containing GPAA1.
       them as YAML (for example `projects/COMPLEXPORTAL/complexes/CPX-*.yaml`), joined to the GOA rows.
 - [ ] For NAS rows, flag papers whose cached text does not name the organism or the complex
       (as with PMID:15003443); gene-name matching alone proved weak.
+- [x] Taxon-rule check of CP terms for *E. coli* K-12 (case 2).
+- [ ] Run the same check for the other species, and report CPX-5674 and CPX-2855 to CP and the DNA
+      polymerase III placement to GO.
 - [ ] List the BP terms that CP pushes to all subunits and that describe a downstream outcome rather
       than the complex's own process (cell wall organisation, development, signalling outcomes).
 - [ ] Check CP ECO evidence and template provenance: was the complex inferred from an ortholog
@@ -397,7 +444,9 @@ and reports any remaining ambiguous matches.
 ## Sources
 
 - Complex Portal web service: `https://www.ebi.ac.uk/intact/complex-ws/complex/CPX-10141`,
-  `.../CPX-2687`, `.../search/gaa1`
+  `.../CPX-2687`, `.../search/gaa1`, `.../CPX-5674`, `.../CPX-2855`
 - QuickGO annotation API for UniProtKB:Q9W464
+- QuickGO annotation and ontology APIs for *E. coli* K-12 rows assigned by Complex Portal, their terms
+  and taxon rules (2026-12-29)
 - `genes/SCHPO/gaa1/gaa1-goa.tsv`, `genes/SCHPO/gaa1/gaa1-ai-review.yaml`
 - PMID:15003443, PMID:23250212, PMID:33496978
