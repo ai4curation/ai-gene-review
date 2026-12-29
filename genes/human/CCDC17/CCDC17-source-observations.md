@@ -82,3 +82,15 @@ Entry	Gene Names (primary)	Organism	Protein names	Subcellular location [CC]
 Q96LX7	CCDC17	Homo sapiens (Human)	Coiled-coil domain-containing protein 17	SUBCELLULAR LOCATION: Cell projection, cilium {ECO:0000269|PubMed:28282151}. Cytoplasm, cytoskeleton, cilium axoneme {ECO:0000269|PubMed:28282151}.
 Q8CE13	Ccdc17	Mus musculus (Mouse)	Coiled-coil domain-containing protein 17	SUBCELLULAR LOCATION: Cell projection, cilium {ECO:0000250|UniProtKB:Q96LX7}. Cytoplasm, cytoskeleton, cilium axoneme {ECO:0000250|UniProtKB:Q96LX7}.
 ```
+
+## Xenopus tropicalis gene nomenclature
+
+Xenbase cross-references in the UniProtKB records for the two frog accessions.
+
+A0A6I8QFN7 — https://rest.uniprot.org/uniprotkb/A0A6I8QFN7.txt
+
+`DR   Xenbase; XB-GENE-948507; ccdc17.`
+
+A0A8J0SCW2 — https://rest.uniprot.org/uniprotkb/A0A8J0SCW2.txt
+
+`DR   Xenbase; XB-GENE-29087231; ccdc17l.`
