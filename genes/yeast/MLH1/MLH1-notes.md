@@ -64,10 +64,16 @@ either subunit "disrupted DNA mismatch repair in vivo", and ATP binding drives a
 conformational change that promotes the Mlh1–Pms1 N-terminal interaction
 [PMID:10938116].
 
-This is why this review keeps `GO:0005524` ATP binding as a core activity, where the
-bacterial MutL reviews in the same family (BACSU, PSEAE, PSEPK) made it non-core in
-favour of hydrolysis: for Mlh1 specifically, the measurement says binding is the
-functional step.
+This is why this review accepts the `GO:0005524` ATP binding rows rather than demoting
+them, where the bacterial MutL reviews in the same family (BACSU, PSEAE, PSEPK) made ATP
+binding non-core in favour of hydrolysis: for Mlh1 specifically, the measurement says
+binding is the functional step, and the Mlh1-versus-Pms1 affinity comparison has no
+counterpart in a MutL homodimer. Binding and hydrolysis are nevertheless two steps of one
+switch cycle, not two functions, so they are written as a single core function whose
+single molecular-function term is `GO:0016887` ATP hydrolysis activity — the activity
+measured directly on the isolated Mlh1 NTD — with the binding evidence cited on the same
+core function. (Added 2026-12-29 after PR review flagged that the row's "accepted as
+core" framing was not carried through into `core_functions`.)
 
 **DNA binding, but not mismatch binding.** Mlh1 binds DNA directly and does so
 independently of a mismatch. The NTDs of Mlh1 and Pms1 "independently bind to
@@ -147,8 +153,15 @@ Nucleus, as expected for the function and as the GFP survey and UniProt record
 cytoplasm call, and Mlh1 peptides appear in two yeast mitochondrial proteome surveys
 [PMID:14576278, PMID:16823961]. Yeast mitochondrial mismatch repair runs through Msh1,
 which has no known MutL partner, and nothing in the literature read here assigns Mlh1 a
-mitochondrial job; both are kept as non-core per `projects/CYTOPLASM.md` and
-`projects/ORGANELLES.md` rather than overruling the direct detections.
+mitochondrial job; the mitochondrion rows are kept as non-core per
+`projects/ORGANELLES.md` rather than overruling the direct detections, with no
+sub-compartment row invented. The cytoplasm row is `TOO_GENERAL` (corrected 2026-12-29
+after PR review): rule 2 of `projects/CYTOPLASM.md` applies because those
+`located_in GO:0005739` rows are retained as non-core, which is an asserting action, and
+GO places the mitochondrion and its parts under cytoplasm. That judges the term, not the
+GFP detection, which stands. The nucleus is not under cytoplasm and plays no part in the
+call — the original reason said so and then wrongly concluded that nothing else did
+either.
 
 ## A wrong reference in GOA
 
@@ -158,7 +171,11 @@ Poland]" (Rocz Panstw Zakl Hig 1989, in Polish). It cannot support any yeast ann
 it also predates the 1994 cloning of MLH1 [PMID:8264608]. Recorded as a
 `WRONG_REFERENCE` source defect against COMPLEX_PORTAL with `requested_change: CHECK` —
 the claim is right and is carried by the IMP rows, but I could not identify which paper
-was intended, so no corrected value is asserted. Note that the *other* 1989 reference on
+was intended, so no corrected value is asserted. The typographic neighbours were checked
+against PubMed on 2026-12-29 and none is a mismatch-repair paper: digit insertions
+(PMID:12617054, PMID:26170540–26170549), digit deletions (PMID:2617504, PMID:2617540,
+PMID:261705, PMID:26170) and single transpositions (PMID:6217054, PMID:2167054,
+PMID:2610754, PMID:2671054, PMID:2617045). Note that the *other* 1989 reference on
 this gene, PMID:2685551, is legitimate: it studies *pms2*, which is MLH1 under its
 original name.
 
