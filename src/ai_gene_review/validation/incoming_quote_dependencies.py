@@ -13,28 +13,20 @@ import sys
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterable, Mapping, Sequence
+from typing import Iterable, Sequence
 
 import yaml
 
-from ai_gene_review.validation.local_source_text import (
-    PROJECT_ROOT,
-    load_local_quote_baseline,
-    local_prefix,
-    quote_digest,
-)
+from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.quote_check import (
     DEFAULT_GLOBS,
     EXCLUDED_PARTS,
-    FAILURES,
     Outcome,
     Quote,
     QuoteResult,
     check_quote,
     iter_quotes,
-    load_baseline,
 )
-from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
 
@@ -259,56 +251,17 @@ def _missing_changed_cache_result(
     return None
 
 
-def _baseline_marked(
-    quote: Quote,
-    result: QuoteResult,
-    key: str | None,
-    baseline: Mapping,
-    local_baseline: Mapping[str, set[str]],
-) -> QuoteResult:
-    if result.outcome not in FAILURES or not key or not quote.reference_id:
-        return result
-    digest = quote_digest(quote.reference_id, quote.text)
-    if local_prefix(quote.reference_id) is not None and digest in local_baseline.get(
-        key, set()
-    ):
-        return QuoteResult(quote, result.outcome, result.detail, baselined=True)
-
-    known = baseline.get(key, {})
-    if digest in known.get(result.outcome.value, set()):
-        return QuoteResult(quote, result.outcome, result.detail, baselined=True)
-    if result.outcome is Outcome.NOT_FOUND:
-        cause = baselined_cause(quote.path, quote.reference_id, quote.text)
-        if cause is not None:
-            return QuoteResult(
-                quote, result.outcome, result.detail + baseline_note(cause), baselined=True
-            )
-    return result
-
-
 def check_incoming_quotes(
     changes: Sequence[SourceChange],
     *,
     project_root: Path = PROJECT_ROOT,
     citing_files: Sequence[Path] | None = None,
-    baseline: Mapping | None = None,
-    local_baseline: Mapping[str, set[str]] | None = None,
 ) -> list[IncomingIssue]:
     """Recheck only quotes that cite one of *changes*' source paths."""
     by_ref = _source_index(changes, project_root)
     if not by_ref:
         return []
 
-    baseline = (
-        load_baseline(project_root / "conf" / "quote_check_baseline.yaml")
-        if baseline is None
-        else baseline
-    )
-    local_baseline = (
-        load_local_quote_baseline(project_root / "conf" / "local_quote_baseline.yaml")
-        if local_baseline is None
-        else local_baseline
-    )
     refs = set(by_ref)
     validator, _ = build_supporting_text_validator(project_root / "publications")
     issues: list[IncomingIssue] = []
@@ -337,7 +290,6 @@ def check_incoming_quotes(
             )
             continue
 
-        key = rel.as_posix()
         for quote in iter_quotes(data):
             matched_ref = normalize_reference_id(quote.reference_id)
             if matched_ref not in matched_refs:
@@ -348,7 +300,6 @@ def check_incoming_quotes(
             ) or check_quote(quote, project_root, validator)
             if result.outcome is Outcome.VERIFIED:
                 continue
-            result = _baseline_marked(quote, result, key, baseline, local_baseline)
             for source in sorted(quote_changed_sources):
                 issues.append(IncomingQuoteResult(rel, source, result))
 
@@ -361,12 +312,7 @@ def format_issue(issue: IncomingIssue) -> str:
         return f"ERROR {issue.record_path}: changed source {issue.changed_source}: {issue.message}"
 
     q = issue.result.quote
-    if issue.result.blocking:
-        tag = "ERROR"
-    elif issue.result.baselined:
-        tag = "WARN (baselined)"
-    else:
-        tag = "UNCHECKED"
+    tag = "ERROR" if issue.result.blocking else "UNCHECKED"
     return (
         f"{tag} {issue.record_path}: {q.path} [{q.reference_id}] "
         f"changed source {issue.changed_source}: {issue.result.detail}"
@@ -387,7 +333,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         print(format_issue(issue))
     blocking = sum(1 for issue in issues if issue.blocking)
     print(
-        f"Incoming local-source quotes: {len(issues) - blocking} warning/unchecked; "
+        f"Incoming local-source quotes: {len(issues) - blocking} unchecked; "
         f"{blocking} blocking"
     )
     return 1 if blocking else 0

@@ -1102,8 +1102,8 @@ from ai_gene_review.validation.module_validator import (  # noqa: E402
 PUBLICATIONS_DIR = FROZEN_REPO / "publications"
 
 
-def test_validate_supporting_text_reports_unreadable_sources_as_unchecked():
-    """A quote citing a source with no readable text is reported, not silently passed (#6021)."""
+def test_validate_supporting_text_rejects_sources_nothing_can_read():
+    """A database id is an error; a web page, not read yet, is reported as unverified."""
     doc = {
         "module": {
             "evidence": [
@@ -1113,9 +1113,9 @@ def test_validate_supporting_text_reports_unreadable_sources_as_unchecked():
         }
     }
     errors, warnings = validate_supporting_text(doc)
-    assert errors == []
+    assert len(errors) == 1 and "GO:1 has no cached source" in errors[0]
     assert len(warnings) == 1
-    assert "2 supporting_text quote(s)" in warnings[0] and "not verified" in warnings[0]
+    assert "1 supporting_text quote(s)" in warnings[0] and "not verified" in warnings[0]
 
 
 TP53_UNIPROT = "file:human/TP53/TP53-uniprot.txt"
@@ -1279,10 +1279,10 @@ def test_iter_reference_titles_only_literature():
 
 def test_validate_reference_titles_no_literature_is_noop():
     doc = {"references": [{"id": "GO:1", "title": "x"}]}
-    assert validate_reference_titles(doc) == ([], [])
+    assert validate_reference_titles(doc) == []
 
 
-def test_validate_reference_titles_fetch_exception_is_warning(monkeypatch):
+def test_validate_reference_titles_fetch_exception_is_an_error(monkeypatch):
     class RaisingValidator:
         def validate_title(self, ref_id, title):
             raise RuntimeError("transient fetch failure")
@@ -1291,11 +1291,10 @@ def test_validate_reference_titles_fetch_exception_is_warning(monkeypatch):
         "ai_gene_review.validation.module_validator.build_supporting_text_validator",
         lambda publications_dir: (RaisingValidator(), None),
     )
-    errors, warnings = validate_reference_titles(
+    errors = validate_reference_titles(
         {"references": [{"id": "PMID:123", "title": "A real title"}]}
     )
-    assert errors == []
-    assert any("transient fetch failure" in warning for warning in warnings)
+    assert len(errors) == 1 and "transient fetch failure" in errors[0]
 
 
 @pytest.mark.integration
@@ -1309,7 +1308,7 @@ def test_validate_reference_titles_correct_passes():
             }
         ]
     }
-    errors, _ = validate_reference_titles(doc, publications_dir=PUBLICATIONS_DIR)
+    errors = validate_reference_titles(doc, publications_dir=PUBLICATIONS_DIR)
     assert errors == [], errors
 
 
@@ -1317,7 +1316,7 @@ def test_validate_reference_titles_correct_passes():
 def test_validate_reference_titles_wrong_title_errors():
     pytest.importorskip("linkml_reference_validator")
     doc = {"references": [{"id": "PMID:10049358", "title": "An unrelated wrong title"}]}
-    errors, _ = validate_reference_titles(doc, publications_dir=PUBLICATIONS_DIR)
+    errors = validate_reference_titles(doc, publications_dir=PUBLICATIONS_DIR)
     assert any("title mismatch" in e.lower() for e in errors), errors
 
 

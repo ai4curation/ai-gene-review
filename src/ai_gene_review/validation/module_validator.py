@@ -2140,16 +2140,14 @@ def validate_module_file(
 
     # Reference titles: every literature reference (PMID/DOI ``id``/``source_id``
     # paired with a ``title``) must match the fetched/cached publication title
-    # (normalized). Mismatches block; unfetchable references degrade to warnings.
-    title_errors, title_warnings = validate_reference_titles(doc)
-    errors.extend(title_errors)
-    warnings.extend(title_warnings)
+    # (normalized). A mismatch, or a reference that cannot be read, is an error.
+    errors.extend(validate_reference_titles(doc))
 
     # Supporting-text quotes: every supporting_text, whatever it cites (PMID/DOI
     # against publications/, file:/Reactome: against the local source), must be a
-    # verbatim (normalized) substring of its source. Failures block unless listed
-    # in conf/quote_check_baseline.yaml; unreadable sources are summarised.
-    st_errors, st_warnings = validate_supporting_text(doc, yaml_file=path)
+    # verbatim (normalized) substring of its source. Quotes from web pages
+    # are not read yet and are summarised in a warning.
+    st_errors, st_warnings = validate_supporting_text(doc)
     errors.extend(st_errors)
     warnings.extend(st_warnings)
 
@@ -2234,7 +2232,6 @@ def iter_reference_titles(obj: object) -> Iterator[Tuple[str, str]]:
 def validate_supporting_text(
     doc: object,
     publications_dir: Optional[Path] = None,
-    yaml_file: Optional[Path] = None,
 ) -> Tuple[List[str], List[str]]:
     """Verify every ``supporting_text`` quote in a module against its source.
 
@@ -2247,11 +2244,10 @@ def validate_supporting_text(
     Returns ``(errors, warnings)``:
 
     - a quote not found in its source, or whose source is missing, uncached or
-      could not be read, is an **error** (a crash while checking is not a pass);
-    - a failure listed in ``conf/quote_check_baseline.yaml`` is a **warning**;
-    - quotes whose source has no readable text (``url``, ``GO:``, ``PMCID:``, a
-      quote with no reference id) are summarised in one **warning**, so the output
-      never implies they were verified.
+      could not be read, or is a kind nothing here can read (``GO:``, ``HPA:``),
+      is an **error** (a crash while checking is not a pass);
+    - quotes from a web page, and quotes with no reference id, are summarised in
+      one **warning**, so the output never implies they were verified.
 
     A no-op when the reference validator is not installed.
     """
@@ -2264,7 +2260,7 @@ def validate_supporting_text(
     errors: List[str] = []
     warnings: List[str] = []
     unchecked: Dict[str, int] = {}
-    for result in check_document(doc, yaml_file, validator=validator):
+    for result in check_document(doc, validator=validator):
         ref = result.quote.reference_id
         if result.outcome is QuoteOutcome.VERIFIED:
             continue
@@ -2272,19 +2268,16 @@ def validate_supporting_text(
             prefix = ref.split(":", 1)[0] if ref else "(no reference id)"
             unchecked[prefix] = unchecked.get(prefix, 0) + 1
             continue
-        if result.outcome is QuoteOutcome.UNRESOLVED:
+        if result.outcome in (QuoteOutcome.UNRESOLVED, QuoteOutcome.NO_SOURCE):
             message = f"Supporting text could not be checked ({ref}) at {result.quote.path}: {result.detail}"
         else:
             message = f"Supporting text mismatch ({ref}) at {result.quote.path}: {result.detail}"
-        if result.baselined:
-            warnings.append(f"{message} (known failure, listed in conf/quote_check_baseline.yaml)")
-        else:
-            errors.append(message)
+        errors.append(message)
     if unchecked:
         summary = ", ".join(f"{k}: {v}" for k, v in sorted(unchecked.items()))
         warnings.append(
-            f"{sum(unchecked.values())} supporting_text quote(s) cite a source with no "
-            f"readable text and were not verified ({summary})"
+            f"{sum(unchecked.values())} supporting_text quote(s) cite a web page or no source "
+            f"and were not verified ({summary})"
         )
     return errors, warnings
 
@@ -2292,37 +2285,34 @@ def validate_supporting_text(
 def validate_reference_titles(
     doc: object,
     publications_dir: Optional[Path] = None,
-) -> Tuple[List[str], List[str]]:
+) -> List[str]:
     """Verify every literature reference title against the cited publication.
 
     For each ``PMID:``/``DOI:`` reference that carries a ``title`` (in the top
     level ``references:`` list or an inline ``EvidenceItem``), the title is
     compared (normalized) with the fetched/cached publication title using the
-    same matcher gene reviews use. Returns ``(errors, warnings)``:
-
-    - a title that does not match the publication is an **error** (blocks;
-      catches wrong PMIDs and stale/abbreviated titles);
-    - a reference that cannot be fetched or is not cached is a **warning**.
+    same matcher gene reviews use. Returns an error for each title that does not
+    match its publication (a wrong PMID, a stale or abbreviated title) and for each
+    reference that is not cached and cannot be fetched.
 
     A no-op when the reference validator is not installed.
     """
     if not isinstance(doc, dict):
-        return [], []
+        return []
     refs = list(dict.fromkeys(iter_reference_titles(doc)))  # de-dupe, keep order
     if not refs:
-        return [], []
+        return []
 
     validator, _ = build_supporting_text_validator(publications_dir)
     if validator is None:
-        return [], []
+        return []
 
     errors: List[str] = []
-    warnings: List[str] = []
     for ref_id, title in refs:
         try:
             result = validator.validate_title(ref_id, title)
         except Exception as exc:  # noqa: BLE001 - external publication service
-            warnings.append(
+            errors.append(
                 f"Reference title unverified ({ref_id}): fetch failed: "
                 f"{type(exc).__name__}: {exc}"
             )
@@ -2331,10 +2321,10 @@ def validate_reference_titles(
             continue
         message = str(getattr(result, "message", "") or "")
         if is_unfetchable(message):
-            warnings.append(f"Reference title unverified ({ref_id}): {message}")
+            errors.append(f"Reference title unverified ({ref_id}): {message}")
         else:
             errors.append(f"Reference title mismatch ({ref_id}): {message}")
-    return errors, warnings
+    return errors
 
 
 def validate_chaining(doc: object) -> List[str]:

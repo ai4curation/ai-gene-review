@@ -1558,8 +1558,7 @@ validate-modules *files: ensure-panther-members
     #  - each supporting_text quote, in any slot (source_id, reference_id,
     #    findings), must be a verbatim (normalized) substring of its source:
     #    publications/ for PMID/DOI, the file on disk for file:/Reactome: (#6021).
-    # Quote failures are errors unless listed in conf/quote_check_baseline.yaml;
-    # quotes citing a source with no readable text are summarised as a warning.
+    # Quote failures are errors; quotes from a web page are summarised as a warning.
     scripts/in_shards.sh uv run python -m ai_gene_review.validation.module_validator -- "${files[@]}" || rc=1
     exit "$rc"
 
@@ -1801,15 +1800,11 @@ validate-changed *files:
     fi
     echo "✓ All changed files passed validation."
 
-# conf/local_quote_baseline.yaml lists known non-verbatim file:/Reactome: quotes
-# (reported as warnings; any other failing quote is an error).
 # Check every supporting_text quote outside gene reviews against its source
 # (modules, family reviews, GO-CAM reviews, rules, projects; see
-# ai_gene_review.validation.quote_check). Failures block unless listed in
-# conf/quote_check_baseline.yaml, which only shrinks. Pass files to narrow it.
+# ai_gene_review.validation.quote_check). Every failure is an error. Pass files to narrow it.
 # Example: just validate-quotes
 #          just validate-quotes modules/notch_signaling.yaml --show-unchecked
-#          just validate-quotes --prune-baseline
 [group('QC')]
 [positional-arguments]
 validate-quotes *args:
@@ -1873,33 +1868,6 @@ sync-signed-excerpts source *args:
     set -eu
     uv run linkml-reference-validator excerpts sync --source "$1" --signed-excerpts-dir signed_excerpts \
         --config "{{ref_validator_config}}" "${@:2}"
-
-# Example: just lrv-upgrade-baseline scan
-#          just lrv-upgrade-baseline prune
-# Count quotes and titles listed in conf/lrv_upgrade_baseline.yaml (the grace
-# baseline for failures linkml-reference-validator 0.9 introduced) by cause, and
-# drop entries that now pass. The file only shrinks.
-[group('QC')]
-[positional-arguments]
-lrv-upgrade-baseline *args:
-    uv run python -m ai_gene_review.validation.lrv_upgrade_baseline "$@"
-
-# Example: just quote-repair dry-run --jobs 6
-#          just quote-repair apply genes/human/TP53/TP53-ai-review.yaml
-#          just quote-repair prune
-# Find quotes that are not verifiable evidence (baselines ignored), repair them, and shrink the baselines
-[group('QC')]
-[positional-arguments]
-quote-repair *args:
-    uv run python -m ai_gene_review.tools.quote_repair "$@"
-
-# Example: just local-quote-baseline --prune
-#          just local-quote-baseline --report reports/local-quote-failures.yaml
-# Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
-[group('QC')]
-[positional-arguments]
-local-quote-baseline *args:
-    uv run python scripts/local_quote_baseline.py "$@"
 
 # List kept MF terms whose GO EC class contradicts the protein's UniProt EC
 # (e.g. a "synthase" term on a "synthetase"). Same rule as the ec_class_conflict
@@ -3765,7 +3733,7 @@ validate-families *files: ensure-panther-members
         --schema src/ai_gene_review/schema/family_review.yaml \
         --target-class FamilyReview --config conf/reference_validator_config.yaml -- "${files[@]}" || rc=1
     echo "Validating file:/Reactome: supporting_text quotes against their local sources..."
-    # The reference validator above skips file: and Reactome: (skip_prefixes), so
+    # The reference validator above does not read file: and Reactome:, so
     # without this step the families' ~6,000 file: quotes were never read (#6021).
     uv run python -m ai_gene_review.validation.quote_check "${files[@]}" || rc=1
     echo "Validating curated residue sites against UniProt sequences..."

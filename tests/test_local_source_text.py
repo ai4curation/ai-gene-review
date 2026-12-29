@@ -13,13 +13,11 @@ import yaml
 
 from ai_gene_review.validation import (
     ValidationSeverity,
-    local_source_text,
     validate_gene_review,
 )
 from ai_gene_review.validation.local_source_text import (
     CHECK_TYPE,
     find_local_quote_failures,
-    quote_digest,
     quote_matches,
     validate_local_source_quotes,
 )
@@ -119,28 +117,17 @@ def test_edited_source_is_reread(tmp_path):
     assert find_local_quote_failures(data, tmp_path) == []
 
 
-@pytest.mark.parametrize(
-    "listed,severity",
-    [(True, ValidationSeverity.WARNING), (False, ValidationSeverity.ERROR)],
-)
-def test_baselined_failures_are_warnings(tmp_path, monkeypatch, listed, severity):
-    """A failing quote listed for its review only warns; an unlisted one is an error."""
+def test_failing_quote_is_an_error(tmp_path):
     root = tmp_path.resolve()
     (root / "genes").mkdir()
     (root / "genes" / "notes.md").write_text("what the notes say")
-    reference_id, quote = "file:notes.md", "an invented quote zzqq"
-    entries = {"genes/X-ai-review.yaml": {quote_digest(reference_id, quote)}}
-    monkeypatch.setattr(
-        local_source_text, "_baseline", lambda: entries if listed else {}
-    )
     report = ValidationReport(is_valid=True)
     validate_local_source_quotes(
-        _review([{"reference_id": reference_id, "supporting_text": quote}]),
+        _review([{"reference_id": "file:notes.md", "supporting_text": "an invented quote zzqq"}]),
         report,
-        yaml_file=root / "genes" / "X-ai-review.yaml",
         project_root=root,
     )
-    assert [(i.check_type, i.severity) for i in report.issues] == [(CHECK_TYPE, severity)]
+    assert [(i.check_type, i.severity) for i in report.issues] == [(CHECK_TYPE, ValidationSeverity.ERROR)]
 
 
 def test_quote_matches_uses_validator_normalisation():

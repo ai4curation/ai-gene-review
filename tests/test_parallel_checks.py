@@ -66,7 +66,8 @@ def test_quote_check_reports_bad_quote_and_malformed_file(many_files, capsys):
     output = capsys.readouterr().out
     assert f"ERROR {many_files[0]}: not valid YAML" in output
     assert "[file:pyproject.toml] not a verbatim substring" in output
-    assert "(1 blocking, 0 baselined); 1 unparseable file;" in output
+    assert "1 not found in their source" in output
+    assert "; 1 unparseable file;" in output
     assert f"{len(many_files)} files" in output
 
 
