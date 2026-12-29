@@ -714,8 +714,8 @@ From the 2026-10-18 run, mitochondrion only, leaving out REMOVEd rows:
         replacement: now KEEP_AS_NON_CORE with no replacements (#7268)
   - [ ] SORL1's GO:1905146 lysosomal protein catabolic process row needs the
         participation test (sorLA sorts the cargo; it does not degrade it)
-  - [ ] At the next `just local-quote-baseline --prune`, check the RAB7B and RAB9A
-        keys (quotes rewritten in #6695)
+  - [x] RAB7B and RAB9A quotes rewritten in #6695: every quote in both reviews now
+        verifies, and the list of known failures they were on is deleted (#10737)
   - [ ] MFF's two mitochondrion rows are MODIFY to GO:0005741 from an earlier
         non-ORGANELLES pass, against rule 1; fix in a mitochondrion follow-up
 - [ ] Separate sections for nucleus, autophagy series and plastids (endosome: rule 11)
