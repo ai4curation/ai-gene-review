@@ -6,6 +6,7 @@ import yaml
 
 from ai_gene_review.module_logic import abduce, compile_module, is_satisfied, iter_atoms
 from ai_gene_review.validation.module_validator import validate_module_file
+from tests.frozen_repo import FROZEN_REPO
 
 
 @pytest.mark.parametrize("label,symbol", [
@@ -55,10 +56,10 @@ def test_family_only_symbol_rule_and_accession_fallback(tmp_path: Path, label, s
         assert "symbol-first" in symbol_warnings[0]
 
 
-def test_live_carrier_alias_preserves_symbol_predicates():
+def test_carrier_alias_preserves_symbol_predicates():
     from ai_gene_review.module_logic import compile_module_file
 
-    circuit = compile_module_file(Path("modules/oxphos_adenine_nucleotide_phosphate_carriers.yaml"))
+    circuit = compile_module_file(FROZEN_REPO / "modules/oxphos_adenine_nucleotide_phosphate_carriers.yaml")
     atom = next(a for a in iter_atoms(circuit) if a.node_id == "slc25a4_activity")
     assert atom.gene_symbol == "SLC25A4"
     assert atom.gene_symbols == ("SLC25A4",)

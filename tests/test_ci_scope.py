@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 from ai_gene_review.validation.ci_scope import (
+    QUOTE_BASELINES,
     Revisions,
     changed_paths,
     select_families,
@@ -97,6 +98,8 @@ def _modules(root, edits):
     # Code, configuration and PANTHER artifacts validate everything.
     ({"src/ai_gene_review/module_qc.py": "x = 1\n"}, None),
     ({"conf/oak_config.yaml": "x: 1\n"}, None),
+    # A quote baseline entry concerns one file; validate-quotes rechecks modules.
+    ({path: "entries: {}\n" for path in QUOTE_BASELINES}, []),
     ({"uv.lock": "x\n"}, None),
     ({"interpro/panther/panther.obo": "x\n"}, None),
 ])

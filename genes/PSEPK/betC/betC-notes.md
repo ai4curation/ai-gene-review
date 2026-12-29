@@ -68,3 +68,8 @@ Focused gene validation passed. Preservation is reproducibly checked by `.cache/
 The existing TreeGrafter cytoplasm inference is plausible and is not contradicted. KT2440 provides stronger target physiology than the other BetC comparators: the betC mutant still accumulates intact COS while failing to use it as carbon or nitrogen source (PMID:17116241). This favors uptake before BetC-dependent hydrolysis, but the accessible abstract does not identify a compartment-resolving assay or locate the enzyme. Accumulation alone does not discriminate cytoplasmic enzyme activity from another cell compartment. Choline-sulfatase family membership supports the chemistry, not the side of the membrane where it occurs. With full experimental localization evidence unavailable, retain this original row as UNDECIDED and omit a core location; the supported molecular function is unchanged.
 
 The cytoplasm row is retained as UNDECIDED, and no activity location is asserted in core_functions. Molecular-function verdicts, original annotation payloads, raw sources and genuine provider research remain unchanged. No publication cache was refreshed.
+
+## 2026-12-13 PTHR45953 family review
+
+The TreeGrafter sulfuric ester hydrolase row is TOO_GENERAL. The family review keeps that general activity at the LUCA root and does not assign choline-sulfatase activity from the PANTHER family. Choline-sulfatase activity stays on its own accepted row. On Q88RQ2 sequence version 1 the C-x-P-x-R cysteine is Cys52 and the glutamate aligned to SmCS Glu386 is Glu379.
+
