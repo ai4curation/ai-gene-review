@@ -25,7 +25,7 @@ sits in the SF20 inventory beside the genuine IPC mannosyltransferases, and had 
 that no clean replacement node could be named because the PANTHER topology was not cached.
 What it did not have is the residue evidence or the fission-yeast genetics, and it drew no
 conclusion about pvg2 itself beyond listing it as a member whose IPC-to-MIPC role is
-unverified. Gene reviews already existed for the four comparators (imt1, imt2/SPCC4F11.04c,
+unverified. Gene reviews already existed for the seven comparators (imt1, imt2/SPCC4F11.04c,
 imt3/SPAC17G8.11c, mitA/Q4WDG6, SUR1, CSH1, MIT1); none existed for pvg2, and none of them
 says anything about pvg2.
 
@@ -43,8 +43,10 @@ says anything about pvg2.
   `dxd_motif.py` reads the GT32 DxD block off the PANTHER 19.0 alignment for all 53 leaves
   of the family; `pvg2_orthologs.py` does the same for every UniProt member of the family
   in Schizosaccharomycetaceae, by pairwise alignment to the four *S. pombe* members.
-- QuickGO for the spread of the two IBAs (576 rows for `GO:0051999` from this node, 309 of
-  them bacterial) and for the experimental annotations to both terms.
+- QuickGO for the spread of the two IBAs and for the experimental annotations to both
+  terms. The spread is recorded as a third analysis, `node_iba_spread.py` and its committed
+  TSV: 576 rows for each of the node's two terms, 309 of them bacterial, 267 eukaryotic and
+  66 fungal.
 
 ## Diagnosis
 
@@ -56,11 +58,17 @@ it in SF20 with the real IPC mannosyltransferases. In the family alignment every
 member of that group keeps the GGxYxDxD block whose two aspartates are the DxD motif —
 Sur1 Asp138/Asp140, imt1 Asp150/Asp152, imt3 Asp140/Asp142, mitA Asp142/Asp144 — while
 pvg2 carries **GGVWMSRS, with Ser204 and Ser206 in place of both aspartates**. Altering
-either aspartate of this motif in the homologous Golgi mannosyltransferase Mnn1 eliminates
-all enzymatic activity, so this removes the mechanism rather than weakening it. The
-substitution is not one degenerate sequence: the pvg2 ortholog of *S. octosporus*,
-*S. cryophilus*, *S. osmophilus* and *S. japonicus* carries the same serines, while the
-imt1, imt2 and imt3 orthologs of those same species all keep both aspartates. The paper
+either aspartate of this motif in Mnn1 eliminates all enzymatic activity. Mnn1 is a Golgi
+mannosyltransferase of the same conserved-motif group, not of this family: the paper found
+the motif by comparing two apparently unrelated families and leaves open whether it marks
+the catalytic site or an element of a shared fold. On either reading, losing both
+aspartates is disqualifying, and the block's conserved tyrosine is a tryptophan in pvg2
+and in all four of its orthologs as well. The loss
+is not one degenerate sequence: the motif is broken in the pvg2 ortholog of
+*S. octosporus*, *S. cryophilus*, *S. osmophilus* and *S. japonicus* as well. Three of
+those carry both serines; *S. japonicus* (B6K802, GGIWVDRS) keeps the first aspartate and
+has lost the second. Every imt ortholog in the table, eleven rows across the five species,
+keeps both. The paper
 that identified pvg2 in 2004 reached the same conclusion from a Sur1/Och1-like alignment
 (its numbering, 187–189, is 17 off the current UniProt sequence).
 
@@ -90,7 +98,7 @@ removal rests on the residues and not on the relationship.
 
 **Beyond the issue.** The IBD sits at PTN001285482, the family root, a LUCA speciation node
 with 53 leaves in 22 species, so `GO:0051999` — a fungal sphingolipid process — is
-propagated to 576 gene products, 309 of them bacterial. The existing family review already
+propagated to 576 gene products, 309 of them bacterial and only 66 fungal. The existing family review already
 called that `TOO_DEEP`, and the now-cached topology names what it could not: the seeds'
 common ancestor PTN002529441, 7 steps below the root, which excludes the bacteria and the
 diatoms. I did not add that as a PAINT request, because a move and an added loss on one
