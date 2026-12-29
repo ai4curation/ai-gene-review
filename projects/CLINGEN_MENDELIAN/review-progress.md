@@ -9186,3 +9186,349 @@ if __name__ == '__main__':
     print(json.dumps(verify(json.loads(Path(QUEUE).read_text()),
                             Path(PROJECT).read_text(), Path(JOURNAL).read_bytes())))
 ```
+
+
+<a id="completion-checkpoint-790-2026-12-29-084133-utc"></a>
+
+## Completion checkpoint 790 (2026-12-29T08:41:33Z)
+
+Publish the existing ROOT acceptances for **AKT3 / HGNC:393** and **AMACR / HGNC:451**: **790 / 2,876 complete; 2,086 remaining**. They were accepted as ordinals 789 and 790 after their actual merges. This tracker grants no additional acceptance credit. It preserves all 235 original queue records, all 197 prior updates and the complete journal prefix, then appends update 198 for both genes. Checkpoint789 was retained preparation only and was never applied or published. Older pending-work snapshots keep their historical preparation-time meaning.
+
+**AKT3.** [PR #10824](https://github.com/ai4curation/ai-gene-review/pull/10824), reviewed head `4b1f1cf4d6e423646653ae3b41f70221b73a5607`, actually merged at `613ea2cae07807c228490804388c00661121c13e`. Its [exact-head approval](https://github.com/ai4curation/ai-gene-review/pull/10824#pullrequestreview-6541331923) and [PR Build 52469265403](https://github.com/ai4curation/ai-gene-review/actions/runs/52469265403), [job 162316708332](https://github.com/ai4curation/ai-gene-review/actions/runs/52469265403/job/162316708332), cover the synthetic checkout `115845af0493d1de27b3af1cd9b91b502e8bb741`. All 16 delivery paths, 34 source-union entries and 52 historical validation inputs match reviewed, tested and actual gene-merge revisions. Actual and PR-tested whole trees differ by four already accepted tracker788 files. The original bounded acceptance also checked an exact history union: 56,273 AKT3-tested records and 56,272 tracker-tested records, with 56,271 identical common records, yield 56,274 records under the same per-record schema validator. No whole-tree equality or combined general-suite execution is inferred.
+
+Later [actual-main Build 52471016937](https://github.com/ai4curation/ai-gene-review/actions/runs/52471016937), [job 162323531843](https://github.com/ai4curation/ai-gene-review/actions/runs/52471016937/job/162323531843), successfully executed actual `613ea2cae07807c228490804388c00661121c13e`, including scoped AKT3 validation, 56,274 history records and 54 history tests. The general suite and doctests were skipped. This supplements the existing acceptance without another credit. AKT3 retains 48 native contexts, two products, one core function, no NEW annotations, DRAFT status and seven UNDECIDED contexts. Its 55 native canonical quotation occurrences and ten manually checked uncached occurrences have separate scopes. Seven advisories remain. The InterPro kinase refinement and abstract-supported TAS ACCEPT preserve the 2026-11-14 source-specific ruling; supported endothelial migration stays non-core, the sprouting-specific claim remains over-annotated, and nucleoplasm is not a core-activity location.
+
+**AMACR.** [PR #10831](https://github.com/ai4curation/ai-gene-review/pull/10831) has [exact-head approval](https://github.com/ai4curation/ai-gene-review/pull/10831#pullrequestreview-6542041462) for `b06bed68a0bebd7e75e48ad678cb273248917236`. Its required [PR Build 52479372875](https://github.com/ai4curation/ai-gene-review/actions/runs/52479372875), [job 162349868286](https://github.com/ai4curation/ai-gene-review/actions/runs/52479372875/job/162349868286), succeeded on `0301a5ef88912123f64268345a8a93ba204f4f1e`. That run performed scoped AMACR validation, 56,276 history-record checks and 54 history tests; the general suite, doctests and other documented full-run steps were skipped. Actual merge `bff6daae4c1a2c110a7245950b82a9bf4587b896` has intervening parent `ee8f274d3717cb74a6c371df7b9029047391c4ee`. Its full tree differs from the tested tree by 988 upstream paths, including three of 54 validation inputs: the gene-review schema, project.justfile and quote_check.py. All 16 delivered paths and 36 source-union entries nevertheless match reviewed, PR-tested and actual revisions.
+
+ROOT covered those three code changes with new direct native validation at the actual merge: **84 canonical AMACR quote occurrences, zero unchecked/errors, one known uncited-manual warning**, and both AMACR histories passed. All 54 actual validation inputs were independently pinned. Old-code validation is not transferred. ROOT's acceptance therefore combines the successful required PR build, unchanged scientific delivery and fresh actual-code local validation. The separate [actual-main push 52480757830](https://github.com/ai4curation/ai-gene-review/actions/runs/52480757830) was pending at the acceptance observation and remains separately monitored. That observation is final for this checkpoint, not evidence of completed actual-push execution. No successful actual hosted checkout, combined-tree general suite or whole-tree PR/actual equality is claimed, and its pending state does not grant or withhold another gene credit.
+
+AMACR retains 39 native contexts plus one authored mitochondrial-matrix IC annotation, four products, one racemase core, one narrow IBLi biological gap and two suggested experiments, with DRAFT status. Matrix is a convergent inference rather than a direct human topology assay. The inaccessible historical Reactome event, other source-access limits and approved nonblocking reviewer observations remain explicit. They are not converted into new mandatory follow-up or additional credit.
+
+**Quotation-scan scope.** Historical hosted totals of **85,377 verified and 2,513 unchecked occurrences across 6,662 files** came from DEFAULT_GLOBS, the **default non-gene-review corpus**. It includes prediction/regulatory/reference-findings sidecars but excludes `genes/*/*/*-ai-review.yaml`. Those totals are not AKT3 or AMACR native quote coverage. Original receipts and earlier journal wording remain historical; the scope is clarified here. Gene-local counts above come from their separate native validation receipts. The actual AMACR code uses a changed, stricter quote checker; the historical default-scan counts are not reused as an actual-tree scan result.
+
+The tracker preparation base is `bff6daae4c1a2c110a7245950b82a9bf4587b896`. Public tracker788 bytes and all 70 retained gene/source entries are verified there. Historical CI/code/history counts remain tied to their original revisions; matching gene sources does not imply re-execution under later tooling. Later main changes require explicit re-preparation, and this tracker needs its own native history, validation and CI. The queue retains approval/run links, exact object hashes and receipt hashes. The following portable proof checks immutable Git identities, source/code scopes, preserved records, action counts and exact journal embedding. Retain the referenced commits and their complete connecting ancestry; unshallow or sufficiently deepen normally, since named tip objects alone are insufficient. The proof does not re-query hosted CI, rerun native validation or replace scientific review.
+
+```python
+"""Read-only portable proof for checkpoint 790.
+
+Retain the required commits and complete connecting ancestry. Unshallow or deepen
+through the normal fetch procedure; fetching named tip objects alone is inadequate.
+This proof neither fetches nor changes Git state, queries hosted systems, validates
+biological claims, nor reruns the native validator. Hosted results are attributed
+to pinned observations and public URLs. The code is embedded verbatim in the journal.
+"""
+import collections
+import copy
+import hashlib
+import json
+import re
+import subprocess
+from pathlib import Path
+
+BASE = 'bff6daae4c1a2c110a7245950b82a9bf4587b896'
+AKT3_ACTUAL = '613ea2cae07807c228490804388c00661121c13e'
+PROJECT = 'projects/CLINGEN_MENDELIAN.md'
+QUEUE = 'projects/CLINGEN_MENDELIAN/publication-queue.json'
+JOURNAL = 'projects/CLINGEN_MENDELIAN/review-progress.md'
+ENTRY_PINS = {'AKT3': '2e6669409edd7e44946a8522178083a787b56955718a5821fe4e6d9173882266', 'AMACR': '4c1b37f8c8cff60ef7711c25f1e5d427555f075b53840b07e5c50c773e154107'}
+OLD_SUMMARY = 'This checkpoint publishes the accepted human AGBL5 and AKT2 reviews with their recorded integration scope and unresolved annotations. Earlier acceptances and their recorded uncertainties are preserved.'
+NEW_SUMMARY = 'This checkpoint publishes the accepted human AKT3 and AMACR reviews with their recorded integration scope and unresolved evidence limits. Earlier acceptances and their recorded uncertainties are preserved.'
+STATUS = '790 accepted merged genes; 2086 remaining. Publishes existing AKT3 and AMACR acceptances without duplicate credit.'
+ROLE = 'Publish existing ROOT acceptances 789 AKT3 and 790 AMACR; no duplicate acceptance credit.'
+SCOPE = 'Only the existing AKT3 and AMACR acceptances are reconciled; older pending snapshots remain historical.'
+
+def git(*args):
+    return subprocess.check_output(['git', '--no-optional-locks', *args])
+
+
+def sha(content):
+    return hashlib.sha256(content).hexdigest()
+
+
+def canonical(value):
+    return json.dumps(value, sort_keys=True, separators=(',', ':'), ensure_ascii=False).encode()
+
+
+def encode(value):
+    return (json.dumps(value, indent=2, ensure_ascii=False) + '\n').encode()
+
+
+def tree(revision):
+    return git('rev-parse', revision + '^{tree}').decode().strip()
+
+
+def parents(revision):
+    return git('show', '-s', '--format=%P', revision).decode().split()
+
+
+def require_ancestor(earlier, later):
+    try:
+        git('merge-base', '--is-ancestor', earlier, later)
+    except subprocess.CalledProcessError as error:
+        raise AssertionError('Missing retained ancestry or false ancestor claim. '
+                             'Unshallow/deepen normally; fetching named tips alone is insufficient.') from error
+
+
+def histories(revision):
+    result = {}
+    for record in git('ls-tree', '-r', '-z', revision, '--', 'history').split(b'\0'):
+        if not record:
+            continue
+        meta, path = record.split(b'\t')
+        mode, kind, obj = meta.decode().split()
+        if path.endswith(b'.yaml'):
+            assert kind == 'blob'
+            result[path.decode()] = obj
+    return result
+
+
+
+
+def verify_akt3(entry):
+    e = entry['durable_merge_evidence']
+    assert (e['accepted_ordinal'], e['hgnc'], e['uniprot']) == (789, 'HGNC:393', 'Q9Y243')
+    assert e['accepted_by'] == 'ROOT' and e['root_accepted'] and e['verified_delivery']
+    assert e['actual_merge'] == AKT3_ACTUAL and e['source_verification_cutoff'] == BASE
+    assert parents(AKT3_ACTUAL) == [e['actual_parent']] and tree(AKT3_ACTUAL) == e['actual_merge_tree']
+    assert e['exact_head_approval']['state'] == 'APPROVED'
+    assert e['approval_commit'] == e['exact_head_approval']['commit_id'] == e['reviewed_head']
+    assert e['actions'] == e['current_actions']
+    assert sum(e['actions'].values()) == e['native_contexts'] == e['total_contexts'] == 48
+    assert e['actions']['UNDECIDED'] == 7 and e['review_status'] == 'DRAFT'
+    assert (e['alternative_products'], e['core_functions'], e['new_annotations']) == (2, 1, 0)
+    hi = e['historical_integration']
+    pr = hi['pr_ci']
+    tested = pr['executed_checkout']
+    assert (pr['run_id'], pr['job_id'], pr['head_sha'], pr['conclusion']) == (
+        52469265403, 162316708332, e['reviewed_head'], 'success')
+    assert tree(tested) == tree(e['reviewed_head']) != tree(AKT3_ACTUAL)
+    require_ancestor(e['actual_parent'], AKT3_ACTUAL)
+    require_ancestor('8880e0286ad384dc9404b52ece54c468c444fd68', e['reviewed_head'])
+    require_ancestor('8880e0286ad384dc9404b52ece54c468c444fd68', e['actual_parent'])
+    inputs = e['retained_inputs']
+    assert len(inputs) == len({x['path'] for x in inputs}) == e['cutoff_source_files_verified'] == 34
+    assert len(e['delivery_paths']) == len(set(e['delivery_paths'])) == 16
+    assert set(e['delivery_paths']) <= {x['path'] for x in inputs}
+    assert len(e['validation_inputs']) == 52
+    comparisons = validation_comparisons = 0
+    for revision in sorted({e['reviewed_head'], tested, AKT3_ACTUAL}):
+        for f in inputs:
+            meta, path = git('ls-tree', revision, '--', f['path']).decode().strip().split('\t')
+            mode, kind, blob = meta.split()
+            content = git('cat-file', 'blob', blob)
+            assert (path, mode, kind, blob, len(content), sha(content)) == (
+                f['path'], f['mode'], f['type'], f['git_blob'], f['bytes'], f['sha256'])
+            comparisons += 1
+        for path, digest in e['validation_inputs'].items():
+            assert sha(git('show', revision + ':' + path)) == digest
+            validation_comparisons += 1
+    review = git('show', AKT3_ACTUAL + ':' + e['review_path'])
+    assert sha(review) == e['delivered_review_sha256'] == e['cutoff_review_sha256']
+    body = review.decode().split('existing_annotations:\n', 1)[1].split('\nreferences:', 1)[0]
+    assert dict(collections.Counter(re.findall(r'^    action: ([A-Z_]+)$', body, re.M))) == e['current_actions']
+    assert e['direct_gene_quotes'] == dict(verified_occurrences=55, unchecked=0, blocking=0,
+                                         baselined=0, manually_verified_uncached_occurrences=10)
+    delta = hi['tracker_delivered_files']
+    assert len(delta) == 4
+    assert set(git('diff', '--name-only', tested, AKT3_ACTUAL).decode().splitlines()) == {f['path'] for f in delta}
+    for f in delta:
+        b = git('show', AKT3_ACTUAL + ':' + f['path'])
+        assert len(b) == f['bytes'] and sha(b) == f['sha256']
+    assert set(git('diff', '--name-only', e['actual_parent'], AKT3_ACTUAL).decode().splitlines()) == set(e['delivery_paths'])
+    eq = hi['git_equivalence']
+    assert not eq['whole_actual_tree_equals_pr_tested_tree']
+    for path, obj in eq['matching_scope_git_objects'].items():
+        assert all(git('rev-parse', ref + ':' + path).decode().strip() == obj for ref in [tested, AKT3_ACTUAL])
+    h = hi['history_schema_union']
+    x, y, z = [histories(h[k]) for k in ['akt3_pr_tested_checkout', 'tracker_pr_tested_checkout', 'actual_merge']]
+    assert (len(x), len(y), len(z), len(set(x) & set(y))) == (56273, 56272, 56274, 56271)
+    assert all(x[p] == y[p] for p in set(x) & set(y)) and x | y == z
+    assert sha(canonical(sorted(z.items()))) == h['actual_path_blob_set_sha256']
+    for path, obj in h['validation_objects'].items():
+        assert all(git('rev-parse', ref + ':' + path).decode().strip() == obj
+                   for ref in [tested, h['tracker_pr_tested_checkout'], AKT3_ACTUAL])
+    assert tree(h['tracker_pr_tested_checkout']) == tree(e['actual_parent'])
+    later = e['later_actual_main_integration']
+    assert (later['run']['id'], later['job']['id'], later['run']['event'],
+            later['run']['head_sha'], later['run']['conclusion'], later['job']['conclusion']) == (
+        52471016937, 162323531843, 'push', AKT3_ACTUAL, 'success', 'success')
+    assert later['executed_checkout'] == AKT3_ACTUAL and later['executed_tree'] == tree(AKT3_ACTUAL)
+    assert later['executed']['history_schema_records'] == 56274
+    assert later['executed']['history_tests_passed'] == 54
+    assert not later['general_suite_executed'] and not later['completion_credit']
+    assert hi['acceptance_time_actual_push_observation']['status'] == 'in_progress'
+    assert not hi['acceptance_time_actual_push_observation']['actual_push_success_claimed']
+    for run in [hi['pr_ci'], later]:
+        quotes = run['executed']['default_non_gene_review_corpus_quotes']
+        assert quotes['verified'] == 85377
+        assert quotes['unchecked_web_or_missing_reference'] == 2513
+        assert quotes['gene_ai_review_yaml_included'] is False
+    return dict(historical_source_comparisons=comparisons,
+                historical_validation_comparisons=validation_comparisons,
+                historical_history_union_records=56274,
+                actual_history_records_at_gene_merge=56274,
+                actual_push_scoped_success=True,
+                actual_push_general_suite_executed=False)
+
+
+def verify_pin(revision, f):
+    meta, path = git('ls-tree', revision, '--', f['path']).decode().strip().split('\t')
+    mode, kind, obj = meta.split()
+    content = git('cat-file', 'blob', obj)
+    assert (path, mode, kind, obj, len(content), sha(content)) == (
+        f['path'], f['mode'], f['type'], f['git_blob'], f['bytes'], f['sha256'])
+
+
+def verify_amacr(entry):
+    e = entry['durable_merge_evidence']
+    assert (e['gene'], e['hgnc'], e['uniprot'], e['accepted_ordinal']) == (
+        'AMACR', 'HGNC:451', 'Q9UHK6', 790)
+    assert e['accepted_by'] == 'ROOT' and e['root_accepted'] and e['verified_delivery']
+    assert e['actual_merge'] == e['source_verification_cutoff'] == BASE
+    assert e['reviewed_head'] == 'b06bed68a0bebd7e75e48ad678cb273248917236'
+    assert parents(BASE) == [e['actual_parent']]
+    assert e['actual_parent'] == 'ee8f274d3717cb74a6c371df7b9029047391c4ee'
+    assert tree(BASE) == e['actual_merge_tree'] == '38540702ff1199b94aed57a27da04ce032cc3c78'
+    approval = e['exact_head_approval']
+    assert approval['state'] == 'APPROVED' and approval['id'] == 6542041462
+    assert approval['commit_id'] == e['approval_commit'] == e['reviewed_head']
+    pr = e['historical_pr_ci']
+    tested = pr['executed_checkout']
+    assert (pr['run_id'], pr['job_id'], pr['conclusion'], tested) == (
+        52479372875, 162349868286, 'success', '0301a5ef88912123f64268345a8a93ba204f4f1e')
+    assert tree(tested) == tree(e['reviewed_head']) == 'd251708a3ff19ebe1845bde26406ea23cfb1e92e'
+    assert tree(tested) != tree(BASE) and pr['general_suite_executed'] is False
+    assert parents(tested) == [AKT3_ACTUAL, e['reviewed_head']]
+    require_ancestor(AKT3_ACTUAL, e['reviewed_head'])
+    require_ancestor(AKT3_ACTUAL, e['actual_parent'])
+    require_ancestor(e['actual_parent'], BASE)
+    delta = git('diff', '--name-only', tested, BASE)
+    assert len(delta.decode().splitlines()) == 988
+    assert sha(delta) == e['pr_actual_changed_path_bytes_sha256']
+    assert len(e['delivery_paths']) == len(set(e['delivery_paths'])) == 16
+    assert set(git('diff', '--name-only', e['actual_parent'], BASE).decode().splitlines()) == set(e['delivery_paths'])
+    files = e['retained_inputs']
+    assert len(files) == len({f['path'] for f in files}) == 36
+    assert set(e['delivery_paths']) <= {f['path'] for f in files}
+    for revision in [e['reviewed_head'], tested, BASE]:
+        for f in files:
+            verify_pin(revision, f)
+    before, after = e['historical_validation_inputs'], e['actual_validation_inputs']
+    assert len(before) == len(after) == 54 and set(before) == set(after)
+    assert {p for p in before if before[p] != after[p]} == {
+        'src/ai_gene_review/schema/gene_review.yaml', 'project.justfile',
+        'src/ai_gene_review/validation/quote_check.py'}
+    for revision in [e['reviewed_head'], tested]:
+        for path, digest in before.items():
+            assert sha(git('show', revision + ':' + path)) == digest
+    for path, digest in after.items():
+        assert sha(git('show', BASE + ':' + path)) == digest
+    direct = e['actual_code_direct_validation']
+    assert direct['executed_checkout'] == BASE and direct['old_code_validation_transferred'] is False
+    assert (direct['canonical_quotes_verified'], direct['unchecked'], direct['errors'], direct['warnings']) == (84, 0, 0, 1)
+    assert direct['both_gene_histories_passed'] is True
+    assert (e['native_contexts'], e['total_contexts'], e['alternative_products'],
+            e['new_annotations'], e['core_functions'], e['knowledge_gaps'], e['suggested_experiments']) == (39, 40, 4, 1, 1, 1, 2)
+    assert e['actions'] == e['current_actions'] == dict(ACCEPT=35, TOO_GENERAL=2, KEEP_AS_NON_CORE=2, NEW=1)
+    assert e['review_status'] == 'DRAFT'
+    quotes = pr['default_non_gene_review_corpus_quotes']
+    assert (quotes['verified'], quotes['unchecked'], quotes['gene_ai_review_yaml_included']) == (85377, 2513, False)
+    actual = e['actual_push_integration']
+    assert actual['head_sha'] == BASE and actual['acceptance_basis_finalized'] is True
+    assert actual['observation_final_for_checkpoint'] is True
+    assert actual['acceptance_basis'] == e['integration_acceptance_basis']
+    if actual['success_claimed']:
+        assert actual['status'] == 'completed' and actual['conclusion'] == 'success'
+        assert actual['executed_checkout'] == BASE and actual['execution_scope_complete'] is True
+    else:
+        assert actual['conclusion'] != 'success'
+        if actual['status'] in {'pending', 'queued', 'in_progress'}:
+            assert actual['execution_scope_complete'] is False and actual['executed_checkout'] is None
+    assert actual['general_suite_executed'] is False or actual['general_suite_execution_evidence']
+    return dict(historical_and_actual_source_comparisons=108,
+                old_code_comparisons=108, actual_code_comparisons=54,
+                actual_push_success_claimed=actual['success_claimed'],
+                actual_push_general_suite_executed=actual['general_suite_executed'],
+                whole_pr_actual_tree_equal=False, old_code_validation_transferred=False)
+
+
+def verify(queue, project, journal=None, proof_text=None):
+    assert set(ENTRY_PINS) == {'AKT3', 'AMACR'}, 'PROVISIONAL: ROOT acceptances and final evidence pins required.'
+    old_bytes = git('show', BASE + ':' + QUEUE)
+    old = json.loads(old_bytes)
+    assert len(old['genes']) == 235 and len(old['completion_updates']) == 197
+    assert old['completion_updates'][-1]['counts']['completed'] == 788
+    assert len(queue['completion_updates']) == 198
+    assert queue['genes'] == old['genes'] and queue['completion_updates'][:-1] == old['completion_updates']
+    u = queue['completion_updates'][-1]
+    assert queue['status'] == STATUS and queue['latest_completion_snapshot_utc'] == u['recorded_utc']
+    assert set(u) == {'recorded_utc', 'completion_cutoff_main', 'logical_predecessor_checkpoint',
+                      'baseline', 'counts', 'new_distinct_campaign_genes', 'new_distinct_original_genes',
+                      'new_gene_acceptances', 'completion_credit', 'acceptance_role', 'journal_anchor',
+                      'new_completed_genes', 'publication_scope'}
+    assert u['acceptance_role'] == ROLE and u['publication_scope'] == SCOPE
+    assert u['completion_cutoff_main'] == BASE and u['logical_predecessor_checkpoint'] == 788
+    assert u['baseline'] == dict(completed=788, remaining=2088)
+    assert u['counts'] == dict(completed=790, campaign_audited_merged=790,
+                              original_merged=790, pending_followups=0, remaining=2086)
+    assert u['new_distinct_campaign_genes'] == u['new_distinct_original_genes'] == 2
+    assert u['new_gene_acceptances'] == 0 and u['completion_credit'] is False
+    entries = u['new_completed_genes']
+    assert [e['gene'] for e in entries] == ['AKT3', 'AMACR']
+    for entry in entries:
+        gene = entry['gene']
+        assert sha(canonical(entry)) == ENTRY_PINS[gene]
+        for prior in old['completion_updates']:
+            assert not any(x.get('gene') == gene for x in prior.get('new_completed_genes', []))
+    reverse = copy.deepcopy(queue)
+    reverse['completion_updates'].pop()
+    for key in ['status', 'latest_completion_snapshot_utc']:
+        reverse[key] = old[key]
+    assert encode(reverse) == old_bytes
+    rows = re.findall(r'^- \[([ x])\] \*\*([^*]+)\*\*.*?\b(HGNC:\d+)\b', project, re.M)
+    assert len(rows) == len({x[1] for x in rows}) == len({x[2] for x in rows}) == 2876
+    assert sum(x[0] == 'x' for x in rows) == 790
+    assert ('x', 'AKT3', 'HGNC:393') in rows and ('x', 'AMACR', 'HGNC:451') in rows
+    anchor = u['journal_anchor']
+    assert anchor.startswith('completion-checkpoint-790-')
+    expected = git('show', BASE + ':' + PROJECT).decode()
+    for before, after in [('- [ ] **AKT3**', '- [x] **AKT3**'),
+                          ('- [ ] **AMACR**', '- [x] **AMACR**'),
+                          ('**788 of 2,876 genes are complete; 2,088 remain.**', '**790 of 2,876 genes are complete; 2,086 remain.**'),
+                          (OLD_SUMMARY, NEW_SUMMARY), (old['completion_updates'][-1]['journal_anchor'], anchor)]:
+        assert expected.count(before) == 1
+        expected = expected.replace(before, after, 1)
+    assert project == expected
+    require_ancestor(AKT3_ACTUAL, BASE)
+    historical = {'AKT3': verify_akt3(entries[0]), 'AMACR': verify_amacr(entries[1])}
+    current_comparisons = 0
+    for entry in entries:
+        e = entry['durable_merge_evidence']
+        assert e['source_verification_cutoff'] == BASE
+        for f in e['retained_inputs']:
+            verify_pin(BASE, f)
+            current_comparisons += 1
+        content = git('show', BASE + ':' + e['review_path'])
+        assert sha(content) == e['delivered_review_sha256'] == e['cutoff_review_sha256']
+        body = content.decode().split('existing_annotations:\n', 1)[1].split('\nreferences:', 1)[0]
+        assert dict(collections.Counter(re.findall(r'^    action: ([A-Z_]+)$', body, re.M))) == e['current_actions']
+        assert e['actions'] == e['current_actions']
+    if journal is not None:
+        old_journal = git('show', BASE + ':' + JOURNAL)
+        assert journal.startswith(old_journal)
+        suffix = journal[len(old_journal):]
+        assert suffix.count(('<a id="' + anchor + '"></a>').encode()) == 1
+        proof_text = proof_text if proof_text is not None else Path(__file__).read_text()
+        assert ('```python\n' + proof_text + '```\n').encode() in suffix
+        assert ('/' + 'Users' + '/').encode() not in suffix
+    assert ('/' + 'Users' + '/') not in json.dumps(u)
+    return dict(checkpoint=790, remaining=2086, preserved_original_queue_records=235,
+                preserved_prior_updates=197, new_update_number=198, unique_added_loci=2,
+                current_source_union_comparisons=current_comparisons,
+                historical_integration=historical,
+                new_gene_acceptances=0, completion_credit=False)
+
+
+if __name__ == '__main__':
+    print(json.dumps(verify(json.loads(Path(QUEUE).read_text()), Path(PROJECT).read_text(), Path(JOURNAL).read_bytes())))
+```
