@@ -10,7 +10,8 @@ Quantifies across all 517 PANTHER 19.0 leaves (33 subfamilies):
      MSA columns 286, 287, 291) and Block III G3P phosphate-binding pocket (`E375`, `G376`,
      `T377`, `R380`; MSA columns 350, 351, 352, 355).
   2. N-terminal HAD-like 2-LPA phosphatase active-site tetrad (`D27`, `D29` in Motif I
-     `DXDX[TV]`, `K178` in Motif II, `D197` in Motif III; MSA columns 11, 13, 156, 172).
+     `DXDX[TV]`, plus first Lys `K178` and first Asp `D197` in Motif III per Yang et al.
+     2010/2012; MSA columns 11, 13, 156, 172).
   3. Eumetazoa-specific C-terminal `CUE` ubiquitin-binding motif (alpha1 `[ED]VLP..P` +
      alpha3 dileucine patch) and `G2BR` `UBE2G2`-binding amphipathic helix.
   4. Hydropathy (`max_kd19`, hydrophobic 19-aa window count, N-terminal `YAP[VIG]G` /
@@ -42,8 +43,8 @@ KD_SCALE: dict[str, float] = {
 
 # MSA 0-based match columns anchored on Arabidopsis GPAT4 (UniProtKB:Q9LMM0, 503 aa):
 #   HAD Motif I:   D27 -> col 11, D29 -> col 13 (DVDGT, cols 11..15)
-#   HAD Motif II:  K178 -> col 156
-#   HAD Motif III: D197 -> col 172
+#   HAD Motif III first Lys: K178 -> col 156 (Yang et al. 2010/2012 plant GPAT HAD convention)
+#   HAD Motif III first Asp: D197 -> col 172
 #   PlsC Block I:  H311 -> col 286, R312 -> col 287, D316 -> col 291
 #   PlsC Block III: E375 -> col 350, G376 -> col 351, T377 -> col 352, R380 -> col 355
 COL_HAD_D1 = 11

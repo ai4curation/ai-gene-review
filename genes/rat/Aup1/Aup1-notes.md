@@ -11,12 +11,10 @@
 
 ## Review Decisions on Existing GOA Annotations (27 rows)
 - **Core ERAD & LD adaptor terms (`ACCEPT`)**:
-  - `GO:0005789` (*endoplasmic reticulum membrane*; IBA, IEA, ISO, ISS) and `GO:0005811` (*lipid droplet*; IEA, ISO, ISS).
+  - `GO:0005783` (*endoplasmic reticulum*; ISO), `GO:0005789` (*endoplasmic reticulum membrane*; IBA, IEA, ISO, ISS), and `GO:0005811` (*lipid droplet*; IEA, ISO, ISS).
   - `GO:0036503` (*ERAD pathway*; IBA, IEA, ISO, ISS — label normalized from GOA's `ERAD quality control pathway` to canonical `ERAD pathway`) and `GO:0030970` (*retrograde protein transport, ER to cytosol*; ISO).
   - `GO:0031624` (*ubiquitin conjugating enzyme binding*; ISO, ISS), `GO:0031625` (*ubiquitin protein ligase binding*; ISO, ISS), and `GO:0043130` (*ubiquitin binding*; IEA `InterPro:IPR003892`).
   - `GO:0034389` (*lipid droplet organization*; ISO, ISS) and `GO:1990044` (*protein localization to lipid droplet*; ISO, ISS).
-- **Broad ancestor subsumed by accepted specific term (`TOO_GENERAL`)**:
-  - `GO:0005783` (*endoplasmic reticulum*; ISO): Subsumed by `ACCEPT`ed `GO:0005789` (*endoplasmic reticulum membrane*).
 - **Context-dependent or secondary terms (`KEEP_AS_NON_CORE`)**:
   - `GO:0140042` (*lipid droplet formation*; ISO, ISS): Secondary effect on LD abundance ([PMID:21857022]).
   - `GO:0005776` (*autophagosome*; ISO), `GO:0009615` (*response to virus*; ISO), and `GO:0061724` (*lipophagy*; ISO): Flavivirus `NS4A`-induced autophagosome relocalization and lipophagy during viral exploitation ([PMID:29902443]).

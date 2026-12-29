@@ -11,12 +11,10 @@
 
 ## Review Decisions on Existing GOA Annotations (37 rows)
 - **Core ERAD & LD adaptor terms (`ACCEPT`)**:
-  - `GO:0005789` (*endoplasmic reticulum membrane*; IBA, IEA, ISO, ISS) and `GO:0005811` (*lipid droplet*; IEA, ISO, ISS): Dual monotopic residence on ER membranes and LD surface monolayers ([PMID:21127063], [PMID:23197321]).
+  - `GO:0005783` (*endoplasmic reticulum*; IEA, ISO), `GO:0005789` (*endoplasmic reticulum membrane*; IBA, IEA, ISO, ISS), and `GO:0005811` (*lipid droplet*; IEA, ISO, ISS): Root organelle ER residence within the `HRD1`–`SEL1L` complex ([PMID:21857022]) and dual monotopic insertion into ER membranes and LD surface monolayers ([PMID:21127063], [PMID:23197321]), matching the human `AUP1` review.
   - `GO:0036503` (*ERAD pathway*; IBA, IEA, ISO, ISS — label normalized from GOA's synonym `ERAD quality control pathway` to GO canonical `ERAD pathway`) and `GO:0030970` (*retrograde protein transport, ER to cytosol*; IEA, ISO): Core role in ERAD dislocation and ubiquitination of luminal and membrane substrates ([PMID:21857022], [PMID:23223569], [PMID:25660456], [PMID:34879065]).
   - `GO:0031624` (*ubiquitin conjugating enzyme binding*; IEA, ISO, ISS), `GO:0031625` (*ubiquitin protein ligase binding*; IEA, ISO, ISS), and `GO:0043130` (*ubiquitin binding*; IEA `InterPro:IPR003892`): Direct binding to `UBE2G2` via `G2BR`, `gp78`/`Trc8` via `CUE`/adaptor contacts, and ubiquitin via `CUE` ([PMID:21127063], [PMID:21857022], [PMID:23223569], [PMID:24039768], [PMID:34879065]).
   - `GO:0034389` (*lipid droplet organization*; IEA, ISO, ISS) and `GO:1990044` (*protein localization to lipid droplet*; IEA, ISO, ISS): Monoubiquitinated `Aup1` drives LD clustering and recruits `Ube2g2` to LDs ([PMID:21127063], [PMID:23223569], [PMID:24039768]).
-- **Broad ancestor subsumed by accepted specific term (`TOO_GENERAL`)**:
-  - `GO:0005783` (*endoplasmic reticulum*; IEA, ISO): True but uninformative whole-organelle localization wholly subsumed by `ACCEPT`ed `GO:0005789` (*endoplasmic reticulum membrane*).
 - **Context-dependent or secondary terms (`KEEP_AS_NON_CORE`)**:
   - `GO:0140042` (*lipid droplet formation*; IEA, ISO, ISS): `AUP1` expression affects LD abundance ([PMID:21857022]), secondary to its primary adaptor and LD-clustering functions.
   - `GO:0005776` (*autophagosome*; IEA, ISO), `GO:0009615` (*response to virus*; IEA, ISO), and `GO:0061724` (*lipophagy*; IEA, ISO): Flavivirus `NS4A`-triggered relocalization of `AUP1` from LDs to autophagosomes to induce lipophagy during viral infection ([PMID:29902443]), consistent with the curated human `AUP1` review.
