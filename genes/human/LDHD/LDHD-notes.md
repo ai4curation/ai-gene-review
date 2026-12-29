@@ -437,3 +437,9 @@ Supporting cell quotes:
 10. **Methylglyoxal detoxification as a function.** Asserted widely (de Bari, Kwong) but PMF-seq found no methylglyoxal-sensitivity difference in LDHD KO human cells. D-2-hydroxyacid/BCKA metabolism (Jin) is the better-evidenced broader function.
 11. **Ldhd knockout mouse.** None found in the cached corpus or in the PubMed searches run here. The only mouse in vivo datum is D-lactate injection into naive mice causing hyperuricaemia (Drabkin abstract); the only whole-animal LOF model is the zebrafish ldhd sa15623 line.
 12. **D-2-hydroxyglutarate is explicitly NOT a substrate** (Jin), which separates LDHD from D2HGDH; useful against any D-2-hydroxyglutarate dehydrogenase annotation propagated by family similarity.
+
+## 2026-12-18: reconciliation with the dismech record
+
+- The rat liver study had been cited as plain support for entry of D-lactate electrons at cytochrome c. Its abstract says otherwise on the entry point [PMID:11955284 "in processes that are rotenone-insensitive, but inhibited by antimycin A and cyanide"], with a P/O ratio of 2 and matrix-side activity; antimycin sensitivity and P/O = 2 fit entry at the ubiquinone level. It supports bypass of complex I only.
+- The human data still support cytochrome c as acceptor [PMID:38413804 "addition of d-lactate can mildly elevate the membrane potential under antimycin conditions"], so GO:0004458 stays core. The review and the module now state the conflict, and the topology knowledge gap covers the acceptor and entry point as well as the membrane face.
+- "The only route of clearance" was stronger than the evidence: no source excludes another enzyme, and urinary excretion is a second route. Wording is now "the only known enzymatic route".

@@ -41,8 +41,15 @@ def _protected_tree_status() -> Optional[str]:
     return result.stdout
 
 
+def _is_xdist_worker(session) -> bool:
+    """True in a pytest-xdist worker; the controller session guards the whole run."""
+    return hasattr(session.config, "workerinput")
+
+
 def pytest_sessionstart(session):
     """Snapshot the protected trees before any test runs."""
+    if _is_xdist_worker(session):
+        return
     session.config.stash[_status_key] = _protected_tree_status()
 
 

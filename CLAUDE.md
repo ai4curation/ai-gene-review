@@ -335,6 +335,23 @@ not tissue or developmental contexts: do not create a module per Y. GO's `consid
 `replaced_by` upstream.
 See `projects/INVOLVED_IN_PRECOMPOSITION.md`.
 
+### Ignore the `acts_upstream_of*` qualifiers: judge the term
+
+When reviewing a row, ignore `acts_upstream_of`, `acts_upstream_of_or_within` and their
+`_positive_effect`/`_negative_effect` forms. Judge the GO term in its own right: does the gene
+product take part in this process?
+
+- The qualifier never decides an action. Do not keep a row, or make it non-core, because it
+  "only claims an upstream role", and do not demote a row because of it.
+- It is never a reason for two rows with the same term to get different actions.
+- Argue from the biology instead. "The knockout phenotype is an indirect consequence of X" is a
+  reason; "the qualifier records an indirect role" is not.
+
+`negated: true` and `qualifier: contributes_to` still change what a row claims and must be
+respected. A wrong qualifier can still be filed as a `WRONG_QUALIFIER` source defect; it just
+does not drive the action. This is a maintainer ruling (2026-12-28). Reviews merged before it are not
+retroactively defective; fix such reasoning when a review is revisited.
+
 ### ND annotations: reward adherence to the evidence-code guideline
 
 An ND (No biological Data available, `GO_REF:0000015`) row says a curator searched
@@ -362,10 +379,10 @@ compliance score credits an accepted ND that cites the literature search. See
 
 Cellular-component rows on a root organelle term (`GO:0005739` mitochondrion,
 `GO:0005783` endoplasmic reticulum, `GO:0005794` Golgi apparatus, `GO:0005777`
-peroxisome, `GO:0005764` lysosome) follow the policy in `projects/ORGANELLES.md`.
-The nucleus, the series organelles (endosome, vacuole, autophagosome) and plastids
-are not covered yet. For these five terms the policy is an exception to the
-"correct but general is `MODIFY`" rule above:
+peroxisome, `GO:0005764` lysosome, `GO:0005768` endosome) follow the policy in
+`projects/ORGANELLES.md`. The nucleus, the other series organelles (vacuole,
+autophagosome) and plastids are not covered yet. For these six terms the policy is an
+exception to the "correct but general is `MODIFY`" rule above:
 
 - **The organelle term is informative.** Never use `TOO_GENERAL` for it, and never
   `MODIFY` it to a sub-compartment. Knowing a protein is in the mitochondrion is a real
@@ -407,6 +424,23 @@ are not covered yet. For these five terms the policy is an exception to the
   term, `GO:0098554` for the ER, which is the more
   specific child of `GO:0005789`; brief or regulated recruitment stays at the root. See rule 7 in
   `projects/ORGANELLES.md`.
+- **Endosome: the stages count as sub-compartments.** For `GO:0005768`, a maturation
+  stage (early, late, recycling or sorting endosome, multivesicular body) is treated like a
+  membrane or lumen term: never substitute it for the root, and add it as a `NEW` row only
+  on two independent lines in unperturbed cells, each a stage marker (EEA1, RAB5 or APPL1
+  early; RAB7, LBPA, CD63, RAB9 or M6PR late; RAB11, or internalised transferrin at a stated
+  chase, recycling). LAMP1 and LAMP2 do not separate late endosome from lysosome, and RAB4
+  alone chooses no stage. An existing stage row holds on one line of its own: its marker in
+  unperturbed cells, or a mutant measured against wild type at a named marker. When the
+  stage is unresolved, the row is `MARK_AS_OVER_ANNOTATED` if the gene keeps an endosome
+  claim elsewhere, and otherwise `MODIFY` to `GO:0005768` if the root holds. A wild-type
+  receptor or transporter seen in marked endosomes under its own ligand or by constitutive
+  internalisation is a real pool, `KEEP_AS_NON_CORE` when its activity is at the plasma
+  membrane. See rule 11 in `projects/ORGANELLES.md`.
+
+Reviews merged before an organelle joined this policy are not retroactively defective: a
+root row `MODIFY`ed to a sub-compartment or marked `TOO_GENERAL` under the generic rule
+changes only when its review is revisited.
 
 ### Cytoplasm: never a core location in a eukaryote
 
@@ -428,10 +462,16 @@ than "not nuclear, not extracellular". The policy is `projects/CYTOPLASM.md`:
   `MARK_AS_OVER_ANNOTATED` when the row's own evidence does not establish it.
 - **Prokaryotes.** Cytoplasm is the main localisation contrast and is informative: normal
   rules, and never `TOO_GENERAL`.
+- **Viruses.** Never cytoplasm, or any intracellular term: GO restricts them to cellular
+  organisms (`RO:0002162` in taxon `NCBITaxon:131567`). Use the host-cell term
+  (`GO:0030430` host cell cytoplasm, `GO:0044164` host cell cytosol, `GO:0042025` host
+  cell nucleus); a GOA row on a cells-only term is `MODIFY` to it.
 
 `just validate` warns (`cytoplasm_policy`, `src/ai_gene_review/validation/cytoplasm_policy.py`)
 on these eukaryotic cases, and on a `TOO_GENERAL` cytoplasm row covered only with a weaker
-qualifier; `just cytoplasm-audit` lists every row the policy would change. Existing rows
+qualifier; it warns (`viral_host_terms`, `src/ai_gene_review/validation/viral_host_terms.py`)
+on a viral review that keeps or proposes a cells-only term. `just cytoplasm-audit` and
+`just viral-host-audit` list every row the policies would change. Existing rows
 change only when a review is revisited: the relabel is not a deterministic rule, so there
 is no bulk migration (see the project page). Reviews merged before the policy are not
 retroactively defective.
@@ -677,6 +717,16 @@ PAINT losses on the path, and the family's curated residue sites read off the al
 
 See `docs/phylo.md` for the file format.
 
+A family review's `subfamilies[].clade_node_id` must be the PTN at the root of that
+subfamily in the PANTHER release tree (`family_residue_validator`, kind `CLADE_NODE`;
+checked only where `just fetch-panther-release` has been run, UNRESOLVED otherwise).
+The FAIL message names the expected root PTN: use it. Wrong nodes merged before the
+check are listed in the shrink-only `conf/clade_node_baseline.yaml`; never add to it.
+Fix an entry, then run `uv run python -m ai_gene_review.validation.family_residue_validator
+--prune-baseline`.
+
+**PANTHER 20 transition (#9360).** Until `just check-panther-release` reports a PAINT 20.0 snapshot with `IBD.gaf`, do not bulk-refresh `GENE-goa.tsv` files (single-gene `just fetch-gene` for a review is fine): the committed IBA rows at tag `panther19-baseline` are the baseline for `just panther-iba-eval`.
+
 See `projects/IBA_REVIEW.md` for the full propagation taxonomy and catalogued failure
 patterns.
 
@@ -706,6 +756,9 @@ Validation deliberately treats the two sources of GO term ids differently:
   `molecular_function`, `contributes_to_molecular_function`, `locations`, and `in_complex`
   slots are bound to dynamic enums (branch-reachability). A wrong-branch term — e.g. a
   cellular-component term placed in `molecular_function` — is a blocking `❌ ERROR`.
+  `locations` takes descendants of `GO:0110165` cellular anatomical entity or `GO:0044423`
+  virion component (GORULE:0000061: both take located_in/is_active_in), never a complex
+  (`GO:0032991`, which goes in `in_complex`).
 
 Rule of thumb: machine-sourced ids are trusted (other deterministic steps guarantee they
 are real GOA terms); author-supplied ids are checked hard.
@@ -845,6 +898,12 @@ from the cached `publications/PMID_xxxx.md`); `reference_review` is reviewer-sup
 especially to flag citation problems that format validation cannot catch (e.g. a well-formed PMID that
 points to the wrong paper).
 
+**Every `supporting_text` is copied word for word from a cached source that can be fetched
+again. If it is not, it is not evidence.** Never paraphrase, shorten or tidy a quote to make it
+fit a claim. If no cached source says it, leave `supporting_text` out, and put your own words in
+`reason`, `statement` or the notes. Cite a cached UniProt record as
+`file:<ORG>/<GENE>/<GENE>-uniprot.txt`, not as `UniProtKB:<ACC>`, so that the quote is checked.
+
 The reference validator already catches the *mechanical* citation failures automatically: it
 verifies each cited reference's `title` matches the fetched record (a transposed/wrong PMID whose
 title no longer matches fails) and that every `supporting_text` is a **verbatim substring** of the
@@ -937,14 +996,24 @@ lines) is an **error** (`uniprot_quote_dr_go_only`), in gene reviews and in
 behind it instead. Only `DR   InterPro`/`DR   PANTHER` lines, cited for an
 ACCEPT or NEW row or a core function, warn (`uniprot_quote_dr_family_only`);
 they remain fair support for family membership.
-A claim whose **every** `supported_by` quote is a label or an unvetted
-prediction (an annotation row other than ND, or a core function) is an
-**error** (`uniprot_quote_label_only_support`), whatever the row's action: it
-has no evidence behind it. A `PE` quote counts here when it supports an ACCEPT,
-a NEW or a core function, and a baselined quote counts like any other. One real item clears it, and the flagged quotes
-beside it stay warnings. Follow the record to the paper behind the label (its
+
+**A claim with only labels behind it is an error.** A claim whose **every**
+`supported_by` quote is a label or an unvetted prediction (an annotation row
+other than ND, or a core function) is an **error**
+(`uniprot_quote_label_only_support`), whatever the row's action: it has no
+evidence behind it. A `PE` quote counts here when it supports an ACCEPT, a NEW
+or a core function, and a baselined quote counts like any other. One real item
+clears it, and the flagged quotes beside it stay warnings. Follow the record to the paper behind the label (its
 `RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
 and say in `reason` that no evidence was found.
+
+**Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
+ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the
+InterPro2GO or PANTHER/PAINT line that produced the row, but does not have to.
+Reviewers must not block a PR because such a quote is present or because it is absent.
+This covers only those two kinds of mapping line, not ARBA rules, keyword2GO or other
+mappings. The other quote rules here still apply, as does the `GENE-phylo.yaml` quote
+needed to overrule an IBA.
 
 **Record which section a UniProt quote comes from.** A UniProt quote's
 `supporting_text` item carries `record_section`, the section(s) of the record
@@ -955,6 +1024,12 @@ cautions does this review use?" answerable by query. Do not write it by hand: ru
 `just backfill-record-sections genes/<org>/<GENE>` after editing, which derives it
 from the cited file and changes nothing else. Validation warns
 (`record_section_mismatch`) when a stated value disagrees with the cited file.
+
+When an annotation is wrong because its cited paper was **misread** (a background
+sentence curated as the paper's own result, a homeolog's phenotype, an overexpression
+read as participation), record that on the annotation as a `review.source_defects`
+entry with cause `BACKGROUND_CLAIM_CURATED` or `OVERINTERPRETED_RESULT`, not on the
+reference: the paper itself may be sound. See [Source Defects](docs/source_defects.md).
 
 `reference_review` is for what those checks *cannot* see — chiefly whether an internally-consistent
 citation actually **supports** the claim, or whether a well-formed id+title points to a paper that is
@@ -1455,3 +1530,15 @@ body file first.
 
 There is also support code in `src/ai_gene_review`, see the CLAUDE.md file in that directory for more details
 on best practices for working with the code.
+
+### Tests must not depend on curated data
+
+Never write a test whose outcome depends on what a curated or fetched file currently
+says (`genes/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `projects/`,
+`publications/`, ...): a given record having or lacking a term, gap, action or count,
+or a committed report matching the live reviews. A correct curation edit then fails
+CI and blocks the merge queue. Test the code on a small inline document or `tmp_path`,
+or on a frozen copy in `tests/data/frozen_repo/` (`from tests.frozen_repo import
+FROZEN_REPO`). Tests over all live files are fine when every correct file must pass
+them (schema validity, for example) and they name no particular record or count.
+A check that a generated project file is current goes in `just check-project-drift`, not CI.

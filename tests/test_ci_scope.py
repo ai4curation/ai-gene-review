@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 from ai_gene_review.validation.ci_scope import (
+    QUOTE_BASELINES,
     Revisions,
     changed_paths,
     select_families,
@@ -87,6 +88,8 @@ def _modules(root, edits):
     ({"genes/human/AAA/AAA-goa.tsv": "UniProtKB\tP11111\n"}, ["modules/delta.yaml"]),
     # A refetched publication can change the title a module reference must match.
     ({"publications/PMID_123.md": "---\ntitle: new\n---\n"}, ["modules/epsilon.yaml"]),
+    # So can a signed excerpt bundle verify, or stop verifying, a module's quote.
+    ({"signed_excerpts/PMID_123.yaml": "reference_id: PMID:123\n"}, ["modules/epsilon.yaml"]),
     # An executable-model file path is matched literally.
     ({"genes/human/BBB/BBB-model.bnet": "a, b\n"}, ["modules/sub/eta.yaml"]),
     # Unrelated content selects nothing.
@@ -95,6 +98,8 @@ def _modules(root, edits):
     # Code, configuration and PANTHER artifacts validate everything.
     ({"src/ai_gene_review/module_qc.py": "x = 1\n"}, None),
     ({"conf/oak_config.yaml": "x: 1\n"}, None),
+    # A quote baseline entry concerns one file; validate-quotes rechecks modules.
+    ({path: "entries: {}\n" for path in QUOTE_BASELINES}, []),
     ({"uv.lock": "x\n"}, None),
     ({"interpro/panther/panther.obo": "x\n"}, None),
 ])
@@ -138,6 +143,8 @@ def _families(root, edits):
         "family\tinterpro/panther/PTHR30003/PTHR30003-review.yaml",
     ]),
     ({"modules/alpha.yaml": "changed: 1\n"}, []),
+    # Family residue and node checks read no excerpts; validate-quotes checks the quotes.
+    ({"signed_excerpts/PMID_123.yaml": "reference_id: PMID:123\n"}, []),
     ({"interpro/panther/panther-members-overrides.tsv": "x\n"}, ["all"]),
     ({"src/ai_gene_review/etl/panther_families.py": "x = 1\n"}, ["all"]),
     ({"justfile": "x:\n"}, ["all"]),

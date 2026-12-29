@@ -1,6 +1,6 @@
 # Trusted-cutoff check of electronic enzyme annotations
 
-Back to [Enzyme Specificity Project](../ENZYME_SPECIFICITY.md).
+Back to [Enzyme Specificity Project](../../ENZYME_SPECIFICITY.md).
 
 **Bottom line:** most enzyme misannotations in automatically annotated databases are
 overpredictions: the sequence resembles a family but does not belong to it. A family HMM
