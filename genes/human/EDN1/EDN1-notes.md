@@ -16,3 +16,105 @@
 
 Decision 4 of projects/LIGANDS_IN_SIGNALING.md now applies here, as it already did for EDN2. Receptor-specific binding rows (endothelin A receptor binding GO:0031707, endothelin B receptor binding GO:0031708), the protein-binding IPI rows whose partner is EDNRA or EDNRB, and signaling receptor binding (GO:0005102) are MODIFY to hormone activity (GO:0005179). Hormone activity is a child of receptor ligand activity, has signaling receptor binding as a part, and is the term that fits a secreted endothelin peptide. The IBA rows carry a propagation_review: the endothelin family node places receptor engagement correctly, and only the term is wrong. The separate receptor-binding core functions are merged into the hormone activity core function, whose description now names the receptors.
 The receptor ligand activity IEA row (GO:0048018) is now ACCEPT rather than MODIFY: it is the decision-4 ligand term and is informative on its own (maintainer ruling 2026-11-14).
+
+## 2026-12-29 re-audit of the negative calls (REMOVE / MARK_AS_OVER_ANNOTATED)
+
+EDN1 carried 38 substantive negatives, all `MARK_AS_OVER_ANNOTATED` (plus one unrelated `REMOVE`).
+Thirty-three of them are Ensembl Compara projections from rat and mouse *Edn1*, and almost all carry a
+variant of one reason: *"Orthology projection (GO_REF:0000107) reflects transcriptional upregulation
+of Edn1 by X, not a role of ET-1 in X."*
+
+### The reason describes the evidence correctly and then rejects it
+
+Induction or repression of a gene product by X is GO's standard grounds for **response to X**. The
+term says the gene product responds to the stimulus; it does not say the gene product executes a
+process the stimulus names. Here the donor evidence code states this outright: of the 33 projected
+rows marked in this review, **every one has an experimental rodent donor, and most are `IEP`** — the
+code for an assertion made from an expression pattern. Marking a row down because the donor evidence
+is expression-based rejects the very evidence type the term is designed to take.
+
+A sample of the donors: `GO:0001666` response to hypoxia (rat IEP PMID:12060564, mouse IMP
+PMID:8764295) · `GO:0071559` response to TGF-β (rat IEP PMID:11061980, PMID:8439651) · `GO:1902074`
+response to salt (rat IEP PMID:7726830) · `GO:0071372`/`GO:0071373` FSH and LH response (mouse IDA
+PMID:19111534) · `GO:0032496` response to LPS (rat IEP PMID:16360659).
+
+### A broken query that returned a confident false negative
+
+Worth recording in full, because it looked like a finding. My first donor scan reported **14 of the 33
+terms with "NO DONOR FOUND"** — a clean, tidy result that would have supported most of the existing
+marks. It was wrong, and the cause was pagination:
+
+> QuickGO's `pageInfo.total` is the **number of pages**, not the number of records. The record count
+> is the top-level **`numberOfHits`**.
+
+Rat *Edn1* has 251 annotations and mouse *Edn1* has 279, i.e. three pages each. I had fetched pages 1
+and 2 and read `pageInfo.total: 3` as "3 records, all retrieved". The scan was therefore missing 79
+mouse and 51 rat annotations, and every term that lived only in the tail came back as unannotated.
+
+What exposed it: the result was *too clean*. I probed six terms individually, including five of the
+fourteen, and **all six had a rodent donor, every one experimental** — `GO:0071456` (rat IEP
+PMID:9551744), `GO:0071375` (mouse IDA PMID:19111534), `GO:0071559`, `GO:1902074`, `GO:0071526`
+(mouse IMP ×3). Re-run over all 530 annotations with an explicit positive control, the count of rows
+without an experimental donor is **zero**.
+
+This is the failure mode `CLAUDE.md` describes for the comparator check — a malformed query returns a
+confident, error-free, entirely false absence — arriving by a different route. The lesson generalises:
+read `numberOfHits`, and page until the results are exhausted rather than until the field you
+*assumed* was a count is satisfied.
+
+### The five rows that are not response-to terms
+
+**`GO:0071526` semaphorin-plexin signaling pathway (#145) → KEEP_AS_NON_CORE.** Marked because *"mature
+ET-1 is an orthosteric peptide ligand for the GPCRs EDNRA and EDNRB and does not bind plexins"* — true,
+and beside the point: `involved_in` a pathway does not require binding its receptor. PMID:30735130
+(eLife 2019) shows ET-1 directing Ednra-expressing sympathetic neurons to the vena cavae, then
+*"Endothelin signaling in turn induces expression of the repulsive receptor Plexin-A4, via induction of
+the transcription factor MEF2C"*, with misprojection in the absence of either signal and *"the same
+anatomical and physiological consequences ... in Ednra+/-; Plxna4+/- double heterozygotes, genetically
+confirming functional interaction"*. A double-heterozygote epistasis test, behind three mouse IMP rows.
+
+**`GO:0030185` nitric oxide transport (#66) → MODIFY → `GO:0045019`.** GO defines this as *"The directed
+movement of nitric oxide ... by means of some agent such as a transporter"*. PMID:16820593 assayed
+nitrate/nitrite in the supernatant of ET-1-treated endothelial cells and NOS protein levels: *"HSVECs
+exposed to ET-1 displayed decreased NO production"*, *"eNOS protein expression was reduced after ET-1
+treatment"*. That is negative regulation of NO **biosynthesis**, and the term is simply the wrong one —
+a lateral correction, not a refinement. (This review separately keeps `GO:0045429` *positive* regulation
+of NO biosynthesis as non-core; both directions are real for ET-1, which releases NO through endothelial
+EDNRB while impairing eNOS through the PKC pathway studied here. The replacement does not contradict it.)
+
+**`GO:0060070` canonical Wnt signaling pathway (#121) → MODIFY → `GO:0090263`.** The term is individuated
+by its initiating pair — *"Wnt binding to its receptor on the surface of a target cell"* — so ET-1 cannot
+be `involved_in` it. But the donor IDA measured something the regulation term covers exactly: in
+PMID:24722437, *"treatment with endothelin-1 increased total β-catenin and phospho-NF-κB expression in
+wild-type glomeruli, but this effect was attenuated in Pod-ETRKO glomeruli"*, and `GO:0090263` is *"Any
+process that increases the rate, frequency, or extent of the Wnt signaling pathway through beta-catenin"*.
+
+**`GO:0007005` mitochondrion organization (#35) → MARK stands.** The mouse IDA rests on PMID:27899487:
+*"Glomerular endothelial mitochondrial dysfunction was associated with increased glomerular endothelin-1
+receptor type A (Ednra) expression and increased circulating endothelin-1 (Edn1)"*, with Ednra blockade
+or mitochondrial ROS scavenging preventing the damage. Real, receptor-blockade-controlled causality —
+but ET-1 does not organise, divide or fuse a mitochondrion. The form of the term is wrong and GO has no
+term for "ligand whose receptor signalling degrades mitochondrial integrity".
+
+**`GO:0070301` / `GO:0097237` (#130, #156, #157) → MARK stands, on reversed grounds.** The experiment runs
+the other way from what the term asserts. In PMID:30990108, H2O2 and cinnamaldehyde are TRPA1 **agonists**
+and ET-1 is the sensitiser: *"ET-1 sensitizes TRPA1 activated by hydrogen peroxide (H2O2), a
+well-established endogenous agonist for"* the channel, and *"ET-1 (100 nM) treatment also significantly
+increased magnitude of Ca2+ responses to H2O2 in mouse DRG neurons"*. The responder is the sensory neuron;
+ET-1 lowers its threshold through ETAR and PKA. The earlier reason — that the row reflects
+peroxide-induced changes in EDN1 levels — mis-describes the experiment too, but reaches the right verdict.
+
+### Two TAS rows: queries, not accusations
+
+`GO:0030195` negative regulation of blood coagulation (#67) and `GO:0045321` leukocyte activation (#103)
+are TAS rows on PMID:16820593, which assays neither. A TAS needs only an author statement, which can sit
+in a discussion this cached abstract does not include, so both are recorded as `SUSPECTED` / `CHECK`
+rather than asserted. The coagulation row may also be sign-inverted: ET-1 lowers NO, NO is antiplatelet,
+so ET-1 should favour rather than oppose coagulation. ET-1 does activate leukocytes in other work, so that
+row is more likely attached to the wrong reference than false.
+
+### Outcome
+
+30 `KEEP_AS_NON_CORE`, 2 `MODIFY`, 6 `MARK_AS_OVER_ANNOTATED`; 3 source defects (two `CHECK` queries, one
+`REPOINT`), 3 new references, 52 quotes verifying. Validation is unchanged at the 2-warning UV baseline,
+confirmed by restoring the original file and re-running rather than by a remembered count.
