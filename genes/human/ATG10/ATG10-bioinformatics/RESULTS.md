@@ -34,13 +34,17 @@ HeLa cells with Parkin, three focused libraries. Genes are ranked by MAGeCK scor
 
 ## Reading
 
-- **Mouse: losing Atg10 lowers mitophagy.** Atg10 is a hit in three of the four assays that follow the mitochondrial matrix. In one of them (ORCS 1682) it has the strongest score of all 19,971 genes. Its partner Atg12 is a hit in all four. The authors mark both as genes whose loss slows mitophagy (Extended Data Fig. 2i). They also report that autophagy genes scored only in the inner-membrane and matrix assays, which fits the misses in the two outer-membrane assays.
+- **Mouse: losing Atg10 lowers mitophagy.** Atg10 is a hit in three of the four assays that follow the mitochondrial matrix. In one of them (ORCS 1682) it has the strongest score of all 19,971 genes. Its partner Atg12 is a hit in all four. The authors draw both in red in Extended Data Fig. 2i, the colour the legend gives to genes whose loss slows mitophagy. They also report that autophagy genes scored only in the inner-membrane and matrix assays, which fits the misses in the two outer-membrane assays.
 - **Human: same direction, but in one library of two.** ATG10 is a clear hit in the ubiquitin-pathway library (ORCS 2204) and not in the autophagy library (ORCS 2206). ATG3, ATG5 and ATG7 also miss the cut-off in the autophagy library, so the miss is not specific to ATG10.
-- **The human paper's figures disagree about ATG10.** Fig. 3D and 3F show it as a hit, in line with the scores. The summary diagram in Fig. 3E draws it as "Not identified".
+- **The human paper's figures disagree about ATG10.** Fig. 3D labels it among the red dots, which the legend defines as log2 FE > 0.5 and FDR < 0.05, in line with the scores above. Fig. 3F shows it too. The summary diagram in Fig. 3E leaves it unfilled, which the key gives as "Not identified". That key is in the image only, not in the legend text.
 
 ## Limits
 
 - These are pooled screens. No follow-up experiment on ATG10 alone was found.
-- The ORCS hit cut-off for the mouse study is loose, at about 3,000 hits per assay, so the ranks say more than the word "hit". The authors' own cut-off is a Z-score above 1.5 in at least one assay, which Atg10 passes in ORCS 1680 and 1682.
-- Atg5 is not a hit in any mouse assay, although the job of Atg10 is to join Atg12 to it.
+- The ORCS hit cut-off for the mouse study is loose, at about 3,000 hits per assay, so the ranks say more than the word "hit". The authors' own cut-off is a Z-score above 1.5 in at least one assay. Atg10 passes it in ORCS 1680 (1.57) and ORCS 1682 (-3.08). In ORCS 1682 the scores of true hits are negative, as the control Pink1 shows (neg Z-score -2.08), so the cut-off is read here as the size of the score, whatever its sign.
+- Atg5 is not a hit in any mouse assay, although the job of Atg10 is to join Atg12 to it. The mouse screen alone is therefore weak evidence for Atg10. The human screen carries more weight, because in ORCS 2204 the whole conjugation system scores together.
 - The assays show that mitophagy is reduced, not which step fails.
+
+## Quoted by
+
+The gene reviews of human `ATG10`, mouse `Atg10` and zebrafish `atg10` and the family review `PTHR14957` quote rows of the tables above. After any change to this file, run `just validate-quotes`.

@@ -31,3 +31,8 @@
 - **New evidence.** A genome-wide CRISPR screen in mouse C2C12 cells had seven mitophagy assays. Atg10 was a hit in three and had the strongest score of all genes in one (`PMID:31618756`). The authors mark it as a gene whose loss slows mitophagy in their Extended Data Fig. 2i. Scores and limits are in `genes/human/ATG10/ATG10-bioinformatics/RESULTS.md`.
 - **How far the role reaches.** Some mouse mitophagy goes ahead without the conjugate that Atg10 makes [PMID:25831013 "In addition, mitophagy was efficiently induced in Atg5 knockout mouse embryonic fibroblasts."].
 - The searches and a note for GO curators are in section 5 of `genes/human/ATG10/ATG10-notes.md`.
+
+## 5. Review follow-up, 2026-12-29
+
+- **`GO:0006983` (*ER overload response*, `ISO` from human `ATG10`) changed from `REMOVE` to `UNDECIDED`.** Section 3 above calls the human row a miscitation of `PMID:17256008`. Only the abstract of that paper has been read, so that claim went too far. The row now waits for the human one. Details and the search for the full text are in section 6 of `genes/human/ATG10/ATG10-notes.md`.
+- **The mouse screen alone is weak evidence.** Atg5, the protein that Atg10 joins to Atg12, was a hit in none of the seven assays (`PMID:31618756`). The human screen carries more weight (`PMID:31723608`).
