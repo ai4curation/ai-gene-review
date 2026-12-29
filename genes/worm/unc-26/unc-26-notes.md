@@ -93,8 +93,8 @@ constant (kcat/KM) the following order in substrate preference is observed: diC8
 diC8-PI(3,4,5)P3 > IP3 >> diC8-PI(5)P ≈ diC8-PI(3,5)P2"], with IP3 at kcat/KM 171 × 10³ M⁻¹s⁻¹
 against 2171 for diC8-PI(4,5)P2 and 0.62–1.45 for the poorest substrates [PMID:33349335
 "diC8-PI(4,5)P2 has a nearly 13-fold higher kcat/KM value than IP3"]. So the soluble substrate is
-genuinely turned over, about 13-fold below the preferred lipid and three orders of magnitude above
-the dregs. PMID:40969890 is dropped from the claim.
+genuinely turned over, about 13-fold below the preferred lipid and more than two orders of magnitude above
+the dregs (118-fold over diC8-PI(5)P and 276-fold over diC8-PI(3,5)P2). PMID:40969890 is dropped from the claim.
 
 The reviewer was also right that the tier label did not fit. Tier 1 wants efficiency **and** a
 plausible physiological substrate or an in vivo phenotype, and the worm genetic study points the
@@ -103,3 +103,9 @@ inferred. The reason now says that neither tier fits and rests the verdict on wh
 capability is inherited and intact, nothing shows it is used in the worm, and the physiological role
 is PI(4,5)P2 at synaptic membranes. The kinetics are from the human protein, so they speak for the
 family capability the IBA transfers, not for UNC-26 itself.
+
+Corrected the same day, third review round: the first version of this paragraph and of the review's
+reason said "three orders of magnitude above its poorest substrates", which overstates Table 2.
+171/1.45 = 118 and 171/0.62 = 276, so it is more than two orders, not three. The reviewer caught it
+and was right; the figures were in the paragraph above all along, so the wrong magnitude was a
+wording slip over data that was already correct. Both files now give the fold range explicitly.
