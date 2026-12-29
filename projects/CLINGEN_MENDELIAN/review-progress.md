@@ -8634,3 +8634,63 @@ if __name__ == '__main__':
     print(json.dumps(verify_update(queue, project), indent=2))
 PYCOUNT
 ```
+
+
+<a id="completion-checkpoint-784-2026-12-27-175056-utc"></a>
+
+## Completion checkpoint 784 (2026-12-27T17:50:56Z)
+
+Publish four already accepted loci: **784 / 2,876 complete; 2,092 remaining**. The original 235 queue records and 193 prior updates are unchanged. This tracker update grants no additional gene credit.
+
+| Gene | Gene PR | Accepted ordinal | Native contexts | Delivered canonical quotes |
+|---|---|---:|---:|---:|
+| AFG2A | [#9484](https://github.com/ai4curation/ai-gene-review/pull/9484) | 781 | 27 | 72 |
+| ADGRG1 | [#8982](https://github.com/ai4curation/ai-gene-review/pull/8982) | 782 | 93 | 198 |
+| ADK | [#9003](https://github.com/ai4curation/ai-gene-review/pull/9003) | 783 | 33 | 68 |
+| ADGRL1 | [#8994](https://github.com/ai4curation/ai-gene-review/pull/8994) | 784 | 32 | 55 |
+
+Every original delivery has approval at the reviewed head, a successful executed merge-group run on its actual merge, and exact Git-bound review/source verification. All four reviews retain COMPLETE status; unresolved biological contexts remain explicit. The 393 delivered canonical quote occurrences have zero unchecked, blocking or baselined results. Separately scoped online-only evidence is not included in that total. Corpus CI still has baseline/unchecked and optional-check limits; green CI does not settle biological entailment.
+
+ADGRG1 subsequently changed in [PR9954](https://github.com/ai4curation/ai-gene-review/pull/9954): four native contexts distinguish opposing-cell receptor activation from Rho-mediated migration responses. Its current 206 quote occurrences are distinct from the original 198-quote delivery audit. Native identities, products, cores and unresolved requests are preserved. This later PR has exact-head approval and scoped validation; no successful integration run on its actual merge was observed. Its review, appended notes, history and signed excerpts are pinned separately and retained.
+
+AFF2 [PR9013](https://github.com/ai4curation/ai-gene-review/pull/9013) remains unchecked. Its approved head is unchanged; the failed PR build was retried after an external UniProt HTTP429 during family validation.
+
+Reproduce the portable identity and byte checks from the repository root; the Git objects must be available:
+
+```python
+"""Reproduce checkpoint784 identities and exact delivered/current Git objects."""
+import hashlib,json,re,subprocess
+from pathlib import Path
+def git(*a):return subprocess.check_output(['git',*a])
+def verify(queue,project):
+ updates=[u for u in queue['completion_updates'] if u.get('counts',{}).get('completed')==784]
+ assert len(updates)==1;u=updates[0]
+ assert u['logical_predecessor_checkpoint']==780 and u['new_gene_acceptances']==0 and not u['completion_credit']
+ assert u['counts']['remaining']==2092 and len(u['new_completed_genes'])==4
+ expected={'AFG2A':('HGNC:18119','Q8NB90',781),'ADGRG1':('HGNC:4512','Q9Y653',782),'ADK':('HGNC:257','P55263',783),'ADGRL1':('HGNC:20973','O94910',784)}
+ rows=re.findall(r'^- \[([ x])\] \*\*([^*]+)\*\*.*?\b(HGNC:\d+)\b',project,re.M)
+ assert len(rows)==len({r[1] for r in rows})==len({r[2] for r in rows})==2876
+ comparisons=0;quotes=0
+ def record(rev,f):
+  nonlocal comparisons
+  entry=git('ls-tree',rev,'--',f['path']).decode().strip();meta,path=entry.split('\t');mode,typ,blob=meta.split();b=git('cat-file','blob',blob)
+  assert (path,mode,typ,blob,len(b),hashlib.sha256(b).hexdigest())==(f['path'],f['mode'],f.get('type','blob'),f['git_blob'],f['bytes'],f['sha256'])
+  comparisons+=1
+ for x in u['new_completed_genes']:
+  e=x['durable_merge_evidence'];g=x['gene'];assert (e['hgnc'],e['uniprot'],e['accepted_ordinal'])==expected[g]
+  assert ('x',g,e['hgnc']) in rows
+  subprocess.run(['git','merge-base','--is-ancestor',e['actual_merge'],u['completion_cutoff_main']],check=True)
+  current={f['path']:f for f in e.get('current_revision_records',[])}
+  assert len(e['retained_inputs'])==len({f['path'] for f in e['retained_inputs']})
+  for f in e['retained_inputs']:
+   record(e['reviewed_head'],f);record(e['actual_merge'],f);record(u['completion_cutoff_main'],current.get(f['path'],f))
+  for f in current.values():
+   if f['path'] not in {r['path'] for r in e['retained_inputs']}:record(u['completion_cutoff_main'],f)
+  quotes+=e['direct_gene_quotes']['verified_occurrences']
+ assert quotes==393
+ return {'unique_loci':4,'delivered_quote_occurrences':quotes,'git_object_comparisons':comparisons,'checkpoint':784,'remaining':2092}
+if __name__=='__main__':
+ q=json.loads(Path('projects/CLINGEN_MENDELIAN/publication-queue.json').read_text())
+ p=Path('projects/CLINGEN_MENDELIAN.md').read_text()
+ print(json.dumps(verify(q,p)))
+```
