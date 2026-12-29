@@ -136,3 +136,95 @@ PMID:18545666, PMID:15030409, PMID:19847302.
 - PMID:19565474 (the TAS source, a Seger-lab review) is abstract-only and its abstract does not name
   the Golgi; no PMCID. UNDECIDED was the close alternative for the TAS row.
 - Newly cached and cited: PMID:16533948, PMID:11408587.
+
+## 2026-12-29 re-audit of the negative calls (REMOVE / MARK_AS_OVER_ANNOTATED)
+
+All 38 substantive negatives were `MARK_AS_OVER_ANNOTATED` (the 34 `REMOVE`s are all bare `GO:0005515`,
+which is routine policy). The marks divided into two formulas.
+
+**Formula A — the localisation rows (~18).** *"Falcon synthesis supports cytoplasmic/cytosolic and
+stimulus-dependent nuclear localization as core; the X location is a context-/pathway-specific or
+high-throughput-derived assignment that should not be promoted to a core ERK2 localization."* That reason
+**argues for `KEEP_AS_NON_CORE` and then takes a different action** — "context-specific, not core" is what
+non-core means, while `MARK_AS_OVER_ANNOTATED` says the claim is probably not true. Two further problems:
+the source is mischaracterised (PMID:19565474 is *"The ERK signaling cascade — views from different
+subcellular compartments"*, a narrative review of exactly this question, and a TAS from such a review is
+the code's intended use), and the authority invoked is a deep-research file — a synthesis is not evidence
+that a reported localisation is wrong.
+
+**Formula B — the stress-activated cascade rows (4).** *"GO:0051403 refers to stress-activated MAPK
+cascade biology associated with JNK/p38 signaling, not the canonical ERK1/ERK2 cascade."* **The ontology
+does not say this.** `GO:0051403` is *"A MAPK cascade that starts with the activation of a stress-activated
+MAP kinase cascade"* — keyed on the activating stimulus, not on which MAPK — and sits under `GO:0031098`
+and `GO:0033554`. GO keys the kinase-specific cascades separately and *by membership*: `GO:0007254` is *"A
+MAPK cascade containing at least the JNK (MAPK8) MAP kinase"*, `GO:0038066` names p38MAPK, `GO:0070371`
+names ERK1/ERK2. Neither JNK cascade nor p38MAPK cascade is a child of `GO:0051403`; its children are the
+regulation terms plus the *fungal* filamentous-growth and cell-integrity cascades. The comparator check
+settles it: `GO:0051403` exact in human+mouse+rat returns **127 annotations across 25 gene products, 21 of
+them IDA**, including MAPK3/Mapk3 (ERK1, 10 rows) and MAPK1/Mapk1 itself (10 rows) alongside MAPK8,
+MAPK11, MAPK13, MAPK14, MAP2K6 and MAP2K7 — so the query returns the JNK/p38 components it should, and the
+negative the claim needs is simply not there.
+
+### Three mis-attribution suspicions, withdrawn by the reference-level check
+
+This is the gene where "an annotation pattern is a lead, never the proof" did most of the work — in the
+direction of **dropping** accusations.
+
+| Row | What looked wrong | What the reference-level view showed |
+|---|---|---|
+| `myelination`, `Schwann cell development` | PMID:10704452 mutates *erbB2*, and its **cached full text never mentions ERK or MAPK** | MGI made **28 annotations** from it — Egr2, Map2k1, **Mapk1**, Erbb2 all to `GO:0014044`/`GO:0042552` by IMP. PMID:18760695 is clearer still: 26 annotations covering Erbb2, **Grb2**, **Hras**, Map2k1, Mapk1. Grb2 and Hras are plainly not mutated either — deliberate pathway-level annotation, not a slip |
+| `skeletal muscle tissue growth` | PMID:38198890 is an STX11/CD36 fatty-acid paper whose abstract never mentions ERK | UniProt made **30 annotations** from it, including mouse Mapk1 → `GO:0004707` **MAP kinase activity by IDA**. The full text contains ERK work the abstract does not summarise |
+| `RNA Pol II CTD kinase` | PMID:12721286 is a CTD **phosphatase** paper; zero ERK/MAPK mentions in the cached entry | UniProt gave `GO:0008353` to **CDK1, CDK7, CDK9 and Mapk1 alike** — four kinases assayed to generate differently-phosphorylated CTD substrate. ERK2 *was* assayed |
+
+A reminder about substring searches: my grep found three `erk` matches in PMID:18760695 — all inside the
+author name *Verkhratsky*.
+
+### Raised (28 rows)
+
+The compartment rows each have a **dedicated scaffold study** behind them, which is the opposite of
+"high-throughput-derived": MURC/Cavin-4 recruiting ERK to cardiomyocyte caveolae [PMID:24567387, rat IDA];
+β-arrestin scaffolding MAPK in pseudopodia during PAR-2 chemotaxis [PMID:12821670, mouse IDA]; MP1/p14 and
+Sef via the compartments review. Also raised: centrosome, spindle, mitotic spindle, synapse, plasma
+membrane; Pol II transcription (`GO_REF:0000108` is logical inference from annotations this review already
+accepts); the four stress-cascade rows; `phosphotyrosine residue binding` (the objection was about
+structural mechanism, but `GO:0001784` names the binding activity, and PMID:14636584 shows *"the tyrosine
+phosphorylation-dependent association of inactive ERK and ... paxillin"* with the site mapped — kept
+non-core because the same complex holds Raf and MEK, so the phospho-dependence could act through assembly);
+and the neuroinflammation rows, where ERK1/2 is the assayed node and *"a specific ERK1/2 activator (ceramide
+C6)"* reverses the rescue [PMID:31898284].
+
+### The marks that stand (10 rows) — and MAPK1 is the gene where most of them do
+
+1. **Topology.** ERK2's UniProt record carries a single `CHAIN 2..360` and **no `SIGNAL` or `TRANSMEM`
+   feature**, so it is translated into the cytosol and cannot reach a secretory-granule lumen.
+   `azurophil granule lumen`, `ficolin-1-rich granule lumen` and the two `extracellular region` rows come
+   from Reactome neutrophil-degranulation exocytosis reactions whose granule populations are *defined* by
+   proteomics — the ficolin entry cites *"(Rorvig et al. 2009, 2013)"* outright.
+2. **Pathogen-imposed, and the wrong side of the membrane.** `endoplasmic reticulum lumen` traces to
+   Reactome `R-HSA-9636296`, the reaction **"Mce3E binds MAPK1"**: an *M. tuberculosis* lipoprotein
+   translocates to the phagocyte ER and holds newly made MAPK1 there. A cytosolic kinase tethered by an
+   ER-membrane bacterial protein is on the **cytoplasmic face** (`GO:0098554` per `projects/ORGANELLES.md`),
+   not in the lumen — recorded as a `PROBABLE` `CHECK` to Reactome. No `NEW` cytoplasmic-side row, because
+   the tether is a bacterial effector, not this gene's biology.
+3. **Measured activity of unclear relevance.** The CTD kinase rows keep their marks, but **the original
+   reason is backwards and was replaced**: the CTD heptad is YSPTSPS, so its Ser5/Ser2 sites are Ser-Pro
+   and a proline-directed kinase is chemically *well suited* to them. The real objection is that ERK2 was
+   phosphorylating CTD in a tube as a reagent, beside CDK7 and CDK9 — the dedicated cellular CTD kinases,
+   which the same paper annotates identically.
+4. **Provenance with nothing behind it.** `ciliary tip` is `GO_REF:0000117` (ARBA, an unvetted prediction)
+   with only an ISO behind it in rodent — no primary study and no topic review, so there is nothing to
+   promote to non-core.
+5. **A reason that needed no repair.** The `telomere maintenance` rows: an RNAi screen hit
+   [PMID:21531765] carrying `acts_upstream_of_or_within`, the weakest qualifier, with only ISO rows in
+   rodent. Worth stating explicitly in a set where most reasons did need repair.
+
+One reference problem was recorded **as a defect rather than through the action**: `GO:0051403` row #138
+cites PMID:11096076, whose cascade is ASK1→JNK/SAPK and which never mentions ERK — but the entry is
+abstract-only, so it is a `SUSPECTED` `CHECK` with a full-text request, and the row is kept because the
+claim it makes is independently sound.
+
+### Outcome
+
+28 `KEEP_AS_NON_CORE`, 10 `MARK_AS_OVER_ANNOTATED`, no removals and no term changes; 8 new references, 4
+source defects, 2 full-text requests, 450 quotes verifying, `just validate` unchanged at ✓ Valid with 2
+warnings.
