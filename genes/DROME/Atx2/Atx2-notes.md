@@ -4,7 +4,7 @@
 
 ### 1. Domain Architecture & Family Alignment (`PTHR12854:SF7`)
 - *Drosophila melanogaster* `Atx2` (`UniProtKB:Q8SWR8`, `1084 aa`, `PANTHER:PTHR12854:SF7`) is the sole insect ortholog of vertebrate `ATXN2` (`PTHR12854:SF11`) and `ATXN2L` (`PTHR12854:SF8`).
-- In `PTHR12854-bioinformatics/RESULTS.md`, `Q8SWR8` preserves the N-terminal Like-Sm (`LSm`) beta-barrel, the universally conserved `LSmAD` core (`Trp167`, `Phe195`, `Asn198` corresponding to human `ATXN2` `Trp374`, `Phe402`, `Asn405`), a canonical C-terminal `PAM2` PABC-binding motif (`859..868:LNPSAKPFTP`, aromatic `Phe866` corresponding to human `Phe921`), an `18Q` polyglutamine tract (`548..565`), and an extended Q/N/P/G-enriched C-terminal intrinsically disordered region (`cIDR`), while lacking any hydrophobic transmembrane helix (`max 19-aa KD = 0.721`).
+- In `PTHR12854-bioinformatics/RESULTS.md`, `Q8SWR8` preserves the N-terminal Like-Sm (`LSm`) beta-barrel, the universally conserved `LSmAD` core (`Trp167`, `Phe192`, `Asn195` corresponding to human `ATXN2` `Trp374`, `Phe402`, `Asn405`), a canonical C-terminal `PAM2` PABC-binding motif (`859..868:LNPSAKPFTP`, aromatic `Phe866` corresponding to human `Phe921`), an `18Q` polyglutamine tract (`548..565`), and an extended Q/N/P/G-enriched C-terminal intrinsically disordered region (`cIDR`), while lacking any hydrophobic transmembrane helix (`max 19-aa KD = 1.100` at `59..77`).
 
 ### 2. Core Molecular Mechanisms vs. Pleiotropic Organismal Phenotypes
 - **Dual translational regulation modes on mRNPs (`PMID:16835262`, `PMID:21795609`, `PMID:23687047`, `PMID:23687048`, `PMID:24344294`, `PMID:28388438`, `PMID:38768217`)**:

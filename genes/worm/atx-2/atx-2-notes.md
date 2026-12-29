@@ -4,7 +4,7 @@
 
 ### 1. Domain Architecture & Family Alignment (`PTHR12854:SF7`)
 - *Caenorhabditis elegans* `ATX-2` (`UniProtKB:G5ED29`, `959 aa`, `PANTHER:PTHR12854:SF7`) is the sole nematode ortholog of human `ATXN2` (`PTHR12854:SF11`) and `ATXN2L` (`PTHR12854:SF8`).
-- In `PTHR12854-bioinformatics/RESULTS.md`, `G5ED29` retains the N-terminal Like-Sm (`LSm`) beta-barrel, the universally conserved `LSmAD` core (`Trp122`, `Phe150`, `Asn153` corresponding to human `ATXN2` `Trp374`, `Phe402`, `Asn405`), a canonical `PAM2` PABC-binding motif (`492..501:FNINAPEFKP`, `Phe499` corresponding to human `Phe921`), a C-terminal `10Q` tract (`902..911`), and an extended Q/N/P/G-rich C-terminal disordered region, with no transmembrane helices (`max 19-aa KD = 0.758`).
+- In `PTHR12854-bioinformatics/RESULTS.md`, `G5ED29` retains the N-terminal Like-Sm (`LSm`) beta-barrel, the universally conserved `LSmAD` core (`Trp122`, `Phe165`, `Asn168` corresponding to human `ATXN2` `Trp374`, `Phe402`, `Asn405`), a canonical `PAM2` PABC-binding motif (`492..501:FNINAPEFKP`, `Phe499` corresponding to human `Phe921`), a C-terminal `10Q` tract (`902..911`), and an extended Q/N/P/G-rich C-terminal disordered region, with no transmembrane helices (`max 19-aa KD = 1.163` at `10..28`).
 
 ### 2. Core Molecular Mechanisms vs. Pleiotropic Germline & Mitotic Phenotypes
 - **mRNA-binding and `PAB-1`/`SZY-20` ribonucleoprotein translational control (`PMID:15342467`, `PMID:15514056`, `PMID:27559134`, `PMID:27689799`)**:
