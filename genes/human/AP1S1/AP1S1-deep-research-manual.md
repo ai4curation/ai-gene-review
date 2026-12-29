@@ -15,3 +15,6 @@ Primary HTML Tables 1–3 for PMID:16548883 identify AP1S1 and qRT-PCR follow-up
 Reactome donor-TGN and carrier locations are distinguished from lysosomal cargo destinations and soluble coat pools. Transient peripheral lysosomal association could qualify, but cached narratives do not establish it. Unresolved participant locations remain UNDECIDED. Broad conserved transport/coat annotations retain source resolution. Thin PTHR11753 data supply provenance, not a complete phylogeny newly inspected here. No new process annotation is proposed.
 
 Primary web locators: [ATP7A rescue abstract](https://doi.org/10.1093/brain/awt012), [its erratum](https://academic.oup.com/brain/article/136/10/e256/325977), [EV71 response tables](https://pmc.ncbi.nlm.nih.gov/articles/PMC7162300/). Machine-validated quotations use canonical cached text.
+
+
+Scientific-feedback refinement: cargo recognition and structural assembly are represented as separate cores. The current clathrin-specific GO term is retained with its compartment-definition caveat, and a motif-binding term is proposed for ontology review. Restored residue evidence distinguishes strong V88/I103 effects, tyrosinase-specific A63D effects and the subordinate sigma1A R15 contribution. Biological uncertainties and historical propagation provenance are retained without claiming a newly inspected complete phylogeny.
