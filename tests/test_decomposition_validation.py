@@ -9,17 +9,25 @@ import yaml
 from ai_gene_review.datamodel.gene_review_model import Review
 from ai_gene_review.validation import ValidationReport, validate_gene_review
 from ai_gene_review.validation.decomposition import check_decomposition
-from ai_gene_review.validation.validator import get_project_root
+from tests.frozen_repo import FROZEN_REPO
 
 PRECOMPOSED = {
     "id": "GO:0061740",
     "label": "protein targeting to lysosome involved in chaperone-mediated autophagy",
 }
 GENUS = {"id": "GO:0006622", "label": "protein targeting to lysosome"}
-# Real repository fixtures: a cached GO-CAM and a module with a known node id.
+# In the frozen repository: a cached GO-CAM and a module with a known node id.
 GOCAM = "gomodel:63c0ac2b00001252"
 MODULE = "apoptotic_execution_phase"
 MODULE_ELEMENT = "apoptotic_execution_phase"
+
+
+@pytest.fixture(autouse=True)
+def frozen_project_root(monkeypatch):
+    """Resolve cited GO-CAMs and modules in the frozen repository."""
+    monkeypatch.setattr(
+        "ai_gene_review.validation.validator.get_project_root", lambda: FROZEN_REPO
+    )
 
 
 def _validate(review: dict) -> ValidationReport:
@@ -147,7 +155,7 @@ def _check(review: dict, term: dict = PRECOMPOSED, **lookups) -> set[str]:
     """Run check_decomposition directly, optionally with ontology lookups."""
     report = ValidationReport(file_path=Path("test"), is_valid=True)
     data = {"existing_annotations": [{"term": term, "review": review}]}
-    check_decomposition(data, report, get_project_root(), **lookups)
+    check_decomposition(data, report, FROZEN_REPO, **lookups)
     return {i.check_type for i in report.issues if i.check_type}
 
 
@@ -219,7 +227,7 @@ def test_real_go_synonym_catches_label_drift():
 def _check_rows(rows: list[dict], **lookups) -> set[str]:
     """Run check_decomposition over several annotation rows."""
     report = ValidationReport(file_path=Path("test"), is_valid=True)
-    check_decomposition({"existing_annotations": rows}, report, get_project_root(), **lookups)
+    check_decomposition({"existing_annotations": rows}, report, FROZEN_REPO, **lookups)
     return {i.check_type for i in report.issues if i.check_type}
 
 
@@ -266,7 +274,7 @@ def test_suggestion_names_the_remedy_for_the_action(other_action, remedy):
         _row(GENUS, other_action),
     ]
     report = ValidationReport(file_path=Path("test"), is_valid=True)
-    check_decomposition({"existing_annotations": rows}, report, get_project_root())
+    check_decomposition({"existing_annotations": rows}, report, FROZEN_REPO)
     (issue,) = [
         i for i in report.issues if i.check_type == "decomposition_replacement_not_acceptable"
     ]

@@ -1,0 +1,11 @@
+# Iowa II tryptophanyl-tRNA synthetase
+
+The [UniSave entry for Q5CYP8](https://rest.uniprot.org/unisave/Q5CYP8?format=txt&versions=119) is the last Iowa II protein record. The file here is its unedited version 119. UniParc UPI000042D8F6 groups the Iowa II translation EAK90203.1 with the identical sequence from strain HNJ-1, F0X4V6. QuickGO supplies seven rows on Q5CYP8 under taxon 353152. The sequence shared by the two strains does not change which accession owns these rows.
+
+Merritt et al. measured charging by the truncated parasite enzyme. [PMID:21255615 “The C. parvum enzyme remains fully active in charging tRNA(Trp) after truncation of this extra domain.”] Entry [3HV0](https://www.rcsb.org/structure/3HV0) links the experimental construct to Q5CYP8 and the Iowa II taxon. UniSave lists residues 206–593 for the crystallized protein. This evidence supports tryptophan-tRNA ligase activity without assigning the extension a second catalytic function.
+
+The authors describe a single TrpRS gene. [PMID:21255615 “The Cryptosporidium parvum genome contains a single TrpRS gene, which codes for an N-terminal domain of uncertain function in addition to the conserved core TrpRS domains.”] They relate the extension to domains found in other synthetases. [PMID:21255615 “Sequence analysis indicates that this extra domain, conserved among several apicomplexans, is related to the editing domain of some AlaRS and ThrRS.”] Its physiological substrate and a possible editing activity remain open. The cytoplasmic assignment comes from the subcellular vocabulary and the PANTHER graft. The charging assay supplies no measurement of native localization.
+
+PANTHER releases 19 and 20 place the same persistent graft node in SF1. Its ancestry passes through the Alveolata–Stramenopiles node to the LUCA root. In the release 19 IBD export, the root has separate annotations for ligase activity, the historical charging process and cytoplasm. Their source entities are recorded on the transferred rows. The GO comment on GO:0006436 directs process annotation to tRNA aminoacylation for protein translation.
+
+On 26 December 2026, the Europe PMC title/abstract search for Cryptosporidium with TrpRS or tryptophanyl-tRNA synthetase retrieved PMID:21255615. Adding localization, localisation, immunofluorescence or proofreading returned zero records.
