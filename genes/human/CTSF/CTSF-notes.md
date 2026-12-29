@@ -43,3 +43,43 @@ The same catalytic core now includes the already accepted protein-catabolic proc
 Reference access flags now distinguish cache format from access to an original. The original 9822672, 10318784, 15752368 and 18570454 texts were available beyond their abstract-only caches; those false full_text_unavailable flags remain accurate. The 17974005 cache contains XML-derived full text, so its flag is corrected to false. This does not claim a CTSF clone-table or functional-assay review; its role remains sequence-resource context. All cached files are unchanged. Original-reader attribution is preserved in the historical notes above and the immutable audit ledger, while public reference and source summaries now state scientific access limits without agent names.
 
 The extracellular-vesicle question now asks which molecular form and activity are present. The PXD000608 numbering inconsistency and the five peptide entries, including four requiring I/L equivalence, remain disclosed in the preceding notes and source index; no seven-peptide reconstruction is claimed. GO_REF method references are marked LOW gene-specific relevance, without changing the soundness of the individual mappings or experimental source assertions.
+
+## Follow-up: the two general-term rows reclassified as TOO_GENERAL (2026-12-12)
+
+Appending rather than rewriting the two earlier lines above that describe the
+vacuole row as "refined to the human lysosome" and "refined to lysosomal lumen
+(GO:0043202)". Those recorded the action as it stood at the time; the action has
+since changed, and this entry records the change and why.
+
+Two rows were moved from `MODIFY` to `TOO_GENERAL` under the 2026-11-14
+maintainer ruling in `CLAUDE.md`, which requires a `MODIFY` to rest on *this
+row's own* evidence reaching the deeper term, and reserves `TOO_GENERAL` for a
+term that is imprecise on its own once a more specific term is asserted
+elsewhere in the review.
+
+**`GO:0005773` vacuole (IBA, `GO_REF:0000033`).** The row's evidence is the PAINT
+IBD at `PTN000274640`, which asserts vacuole and nothing finer; the luminal
+refinement was borrowed from the Reactome rows rather than from this row. The
+vacuole claim itself is sound and the row is kept — `GO:0043202` lysosomal lumen
+and `GO:0005764` lysosome are both `ACCEPT` in this review and entail it.
+`projects/ORGANELLES.md` does not cover vacuole, so the root-organelle exception
+that protects mitochondrion, ER, Golgi, peroxisome, lysosome and endosome from
+`TOO_GENERAL` does not apply here.
+
+**`GO:0008234` cysteine-type peptidase activity (IEA, `GO_REF:0000002`).** Mapped
+from the papain-family signatures `IPR000668` and `IPR013128`. Peptidase family
+C1A also contains exopeptidases, which is why InterPro2GO maps these signatures to
+the general peptidase term and not to `GO:0004197`: the signature cannot tell
+endo- from exopeptidase activity, so the signature evidence genuinely stops at the
+general term. `PMID:15752368` draws the same division inside the family from the
+other side, grouping two of CTSF's relatives against it [PMID:15752368, "The
+exopeptidases, cathepsins C and X were not inhibited by cystatin F."].
+`GO:0004197` is accepted on five other rows, so the general term is entailed and
+the row is kept.
+
+The sibling `GO:0008234` **IDA** row (`PMID:15752368`) keeps `MODIFY` to
+`GO:0004197`: Z-Phe-Arg-AMC is a blocked substrate, so that row's own assay does
+establish endopeptidase activity. The resulting `MODIFY`/`TOO_GENERAL` pair on
+one term trips the `inconsistent_review_actions` warning; both rows agree that
+`GO:0004197` is the true claim and differ only on whether their own evidence
+reaches it, so the actions are not churned to silence it.
