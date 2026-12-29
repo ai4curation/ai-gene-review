@@ -88,6 +88,16 @@ Source: `data/review_decisions.yaml` and `data/review_rows.tsv`, from `scripts/m
 
 PMID:31748520 has "assembly" in its title and tests four proteins with different roles. PomBase made no assembly annotation from it. A PomBase curator explained on go-ontology 31629 that the group leader was consulted, and that the study was read as protein folding with a knock-on effect on SAGA.
 
+Filtering the PomBase GAF on column 6 (`PMID:31748520`) returns five molecular-function rows for four gene products. QuickGO reports the same four UniProtKB accessions. The PomBase symbol `hsp90` and the UniProt symbol `swo1` identify the same protein. The input extensions distinguish the two Tti2 rows. [PomBase input and release](data/inputs.tsv) · [QuickGO annotations for the paper](https://www.ebi.ac.uk/QuickGO/annotations?reference=PMID%3A31748520) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6868236/)
+
+| Fission-yeast protein | UniProtKB | GO term | Evidence | Input in PomBase GAF |
+|---|---|---|---|---|
+| Tra1 | Q9HFE8 | GO:0140463 chromatin-protein adaptor activity | EXP | — |
+| Tra2 | Q10064 | GO:0005198 structural molecule activity | EXP | — |
+| Tti2 | O94729 | GO:0030674 protein-macromolecule adaptor activity | EXP | Tra1 (SPBP16F5.03c) |
+| Tti2 | O94729 | GO:0030674 protein-macromolecule adaptor activity | IMP | Tra2 (SPAC1F5.11c) |
+| Hsp90/Swo1 | P41887 | GO:0140662 ATP-dependent protein folding chaperone | EXP | Tra1 (SPBP16F5.03c) |
+
 | Protein | What was shown | Reading |
 |---|---|---|
 | tti2 (TTT cochaperone) | Loss cuts Tra1 in SAGA about tenfold; TTT is needed for new Tra1 to enter SAGA | Folds one client. The laboratory's later paper (PMID:34686329) finds that maturation precedes association with the partner subunits |

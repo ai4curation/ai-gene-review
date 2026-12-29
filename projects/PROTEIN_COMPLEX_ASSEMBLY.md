@@ -5,7 +5,7 @@ maturity: IN_PROGRESS
 tags: [PIPELINE]
 index_group: CROSS_CUTTING
 species: [SCHPO, yeast, human, mouse, DROME]
-genes: [DROME/Atxn7, mouse/Taf10]
+genes: [DROME/Atxn7, mouse/Taf10, SCHPO/tra1, SCHPO/tra2, SCHPO/tti2, SCHPO/swo1]
 autolink_gene_symbols: false
 ---
 
