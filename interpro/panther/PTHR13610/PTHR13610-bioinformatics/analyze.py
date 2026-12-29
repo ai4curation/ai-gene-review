@@ -289,6 +289,16 @@ def main() -> None:
     print("\n=== Major Clade Summary ===")
     for cl in sorted(by_clade_stats):
         print(f"  {cl}: {dict(by_clade_stats[cl])}")
+    print("\n=== N-Terminal TM Hydropathy (KD) Sensitivity Near 1.35 ===")
+    near = [
+        r for r in rows
+        if r["nt_tm19_kd"] != "NA" and 1.20 <= float(r["nt_tm19_kd"]) <= 1.45
+    ]
+    for r in sorted(near, key=lambda x: float(x["nt_tm19_kd"])):
+        print(
+            f"  {r['an_id']} {r['major_clade']} {r['subfamily']} "
+            f"{r['org_code']} {r['uniprot_id']}: KD={r['nt_tm19_kd']} has_tm={r['has_nt_tm']}"
+        )
 
 
 if __name__ == "__main__":

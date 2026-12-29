@@ -4,8 +4,8 @@
 - **ZFIN Symbol**: `si:dkey-190g11.3` (`ZDB-GENE-081104-341`; directory slug `si_dkey-190g11.3`; TrEMBL `UniProtKB:A8WHV4`, sequence version 1, 215 aa).
 - **PANTHER 19.0 Subfamily**: `PANTHER:PTHR13610:SF18` (`PTN009011033`, leaf `PTN000341034`).
 - **Three-Paralog Anamniote Retention**: Zebrafish retains three distinct `PTN000341010`-derived mitochondrial `PTHR13610` paralogs:
-  1. `atpsckmt` (`UniProtKB:A3KPA0`, `SF8` — canonical `ATPSCKMT_N` + `VVIFGVP` Complex V subunit c methyltransferase),
-  2. `fam173a` (`UniProtKB:Q5BLD9`, `SF5` — `ANTKMT` ortholog), and
+  1. `atpsckmt` (`UniProtKB:E7EXV0`, `AN93` in `SF8` — canonical `ATPSCKMT_N` + `VVIFGVP` Complex V subunit c methyltransferase),
+  2. `antkmt` (`UniProtKB:Q6IQ61`, `AN45` in `SF5` — `ANTKMT` ortholog), and
   3. `si:dkey-190g11.3` (`UniProtKB:A8WHV4`, `SF18` — third vertebrate paralog conserved across Lepisosteiformes, Teleostei, and Amphibia [*Xenopus tropicalis* `A0A8J0QPG4`], lost in Amniota).
 
 ## Sequence & Structural Motif Evidence (`PTHR13610-bioinformatics`)
@@ -16,5 +16,5 @@
 ## Annotation Decisions
 - `GO:0005739` (`mitochondrion`, `IBA`) -> `ACCEPT`.
 - `GO:0016279` (`protein-lysine N-methyltransferase activity`, `IBA` and `IEA`) -> `ACCEPT`.
-- `GO:1905706` (`regulation of mitochondrial ATP synthesis coupled proton transport`, `IBA` from `PTN001784178`) -> `REMOVE` (`PROPAGATION_BAD`, `[WRONG_ORTHOLOG_OR_PARALOG, FUNCTIONAL_DIVERGENCE]`, `SUBSTITUTED` on `Q6P4H8:G161` -> `A8WHV4:L152`, `GO_CENTRAL` `OVER_PROPAGATION` defect).
+- `GO:1905706` (`regulation of mitochondrial ATP synthesis coupled proton transport`, `IBA` from `PTN001784178`) -> `REMOVE` (`PROPAGATION_BAD`, `[WRONG_ORTHOLOG_OR_PARALOG, FUNCTIONAL_DIVERGENCE]`, `PROBABLE` `GO_CENTRAL` `OVER_PROPAGATION` defect).
 - Recorded `BIOLOGY` / `BP_DARK` `knowledge_gaps` entry for the uncharacterized physiological substrate of `SF18`.

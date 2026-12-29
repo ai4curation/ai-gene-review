@@ -7,9 +7,10 @@
 - **Bioenergetic Phenotype**: Unlike `ATPSCKMT` KO (which reduces Complex V assembly and mitochondrial respiration by >50% [PMID:30530489]), `ANTKMT` deficiency **increases** Complex II-driven State II (basal), State III (ADP-stimulated), State IVo (oligomycin proton-leak), and State IIIu (FCCP-uncoupled) respiration by ~50% without altering steady-state levels of `ANT2`, `ATPSc`, `ATP5F1A`, or `COX4` [PMID:31213526].
 
 ## Annotation Decisions (25 GOA Rows)
-- **REMOVE (`16` rows)**:
+- **REMOVE (`15` rows)**:
   - `15 x GO:0005515` (`protein binding`, `IPI` from `PMID:32296183` HuRI binary Y2H): Removed per bare `GO:0005515` policy; binary Y2H hits involve nuclear/cytosolic/adhesion proteins (`MEIS2`, `HGS`, `ZNF76`, `MKRN3`, `EFCAB2`, `DTX2`, `CCDC24`, `BANP`, `HDAC7`, `PIK3R3`, `PPP1R16A`, `PARVG`, `FANCL`, `AIRIM`, `CTNNA3`) unvalidated in mitochondria.
-  - `1 x GO:1905706` (`regulation of mitochondrial ATP synthesis coupled proton transport`, `IBA` from `PANTHER:PTN001784178`): Paralogous over-propagation from `SF8`/`SF9` `ATPSc` `Lys-43` methyltransferase seeds (`Q6P4H8`, `MGI:1915323`, `WBGene00012658`) across the `PTN000341010` duplication onto `SF5` `ANTKMT`. Filed `GO_CENTRAL` `OVER_PROPAGATION` defect.
+- **KEEP_AS_NON_CORE (`1` row)**:
+  - `1 x GO:1905706` (`regulation of mitochondrial ATP synthesis coupled proton transport`, `IBA` from `PANTHER:PTN001784178`): Direction-neutral `GO:1905706` holds as a non-core downstream bioenergetic consequence because `ANTKMT` deficiency elevates State II and State III ATP-synthesis-linked mitochondrial respiration by ~50% via loss of `ANT` `Lys-52` trimethylation [PMID:31213526], although the `PANTHER:PTN001784178` `IBD` gain is `TOO_DEEP` above Bilateria `PTN000341007` and seeded on paralogous `ATPSc` `Lys-43` methyltransferases (`PROBABLE` `CHECK` defect filed on `GO_CENTRAL`).
 - **ACCEPT (`9` rows)**:
   - `GO:0005739` (`mitochondrion`: `HTP` `PMID:34800366`, `IBA` `PTN001784178` with self-seed `Q9BQD7` `SUPPORTS_TRANSFER`, `IDA` `PMID:31213526`) — retained per root organelle rule.
   - `GO:0031966` (`mitochondrial membrane`: `EXP` `PMID:31213526`, `IEA` `GO_REF:0000044`).
