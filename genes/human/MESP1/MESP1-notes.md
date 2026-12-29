@@ -81,3 +81,15 @@ A patient with a double-outlet right ventricle and ventricular septal defect car
 > “As a result, a novel de novo heterozygous MESP1 mutation, p.Q118X, was identified in an index patient with double outlet right ventricle (DORV) and a ventricular septal defect.” [PMID:28677747](https://pubmed.ncbi.nlm.nih.gov/28677747/)
 
 > “Functional assays indicated that the mutant MESP1 protein had no transcriptional activity when compared with its wild‑type counterpart.” [PMID:28677747](https://pubmed.ncbi.nlm.nih.gov/28677747/)
+
+## Donor experiments for the cardiac annotations
+
+Saga et al. found randomized looping in 9.5 dpc Mesp1-null mouse hearts (Figure 2H–K) and described the caudal venous anatomy in serial sections (Figure 2L,M and accompanying results). The corresponding annotations describe allele-dependent outcomes. The same experiments leave heart-specific growth and both directions of cardioblast migration unresolved. The venous excerpt omits intervening text from the adjacent column in the indexed article. [PMID:10393122, Figure 2](https://pubmed.ncbi.nlm.nih.gov/10393122/)
+
+> “Note one heart tube showing randomized looping.”
+
+> “there were middle-line tubes joined to form a single aortic sac ... and single or double sinus venosus caudally”
+
+In differentiating mouse ESCs, the three markers together distinguish the second-heart-field progenitor population induced by Mesp1. [PMID:18593560, Figure S2B](https://pubmed.ncbi.nlm.nih.gov/18593560/)
+
+> “Immunostaining revealed the presence of cells that coexpressed Isl1, Flk1, and Nkx2-5 following Mesp1 induction, consistent with the specification of MCPs from the secondary heart field by Mesp1 (Figure S2B) (Moretti et al., 2006).”
