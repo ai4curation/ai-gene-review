@@ -38,8 +38,12 @@ test: pytest doctest mypy format
 
 test-full: test pytest-integration test-examples
 
+# On CI, use every core; `loadfile` keeps each file's tests on one worker, so
+# module fixtures are built once. Locally, set CI=1 for the same.
+pytest_workers := if env("CI", "") == "" { "" } else { "-n logical --dist loadfile" }
+
 pytest:
-  uv run pytest tests packages/aigr-benchmark/tests
+  uv run pytest {{pytest_workers}} --durations=25 tests packages/aigr-benchmark/tests
 
 # Run the Node tests for the GitHub Actions guard scripts (.github/scripts/).
 # Kept out of `just test` so a missing node does not break the Python workflow;
@@ -60,7 +64,7 @@ rerecord-cassettes:
 	uv run pytest -m integration --vcr-record=all -x -v
 
 doctest:
-  uv run pytest  --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
+  uv run pytest {{pytest_workers}} --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
 
 mypy:
   uv run mypy src tests packages/aigr-benchmark/src packages/aigr-benchmark/tests --exclude "src/ai_gene_review/(datamodel|tools|export)/" --exclude "packages/aigr-benchmark/src/aigr_benchmark/datamodel/"
@@ -80,31 +84,36 @@ fix-caches:
 # Score a protein against the NCBIfam family HMMs for an annotated enzyme activity and
 # compare with each model's trusted/noise cutoffs (Schnoes et al. 2009, PMID:20011109).
 # e.g. just enzyme-cutoff-check Q88KF6 --go GO:0004451
+[positional-arguments]
 enzyme-cutoff-check ACC *ARGS:
-	uv run python -m ai_gene_review.validation.enzyme_family_cutoff {{ACC}} {{ARGS}}
+	uv run python -m ai_gene_review.validation.enzyme_family_cutoff "$@"
 
 # Check a protein for the curated substrate-specificity fingerprints in
 # conf/specificity_fingerprints.yaml (Kinateder et al. 2024, PMID:38284491).
 # e.g. just enzyme-fingerprint-check Q88CN3 --fingerprint holpase_hisn_pseudomonas
+[positional-arguments]
 enzyme-fingerprint-check ACC *ARGS:
-	uv run python -m ai_gene_review.validation.specificity_fingerprint {{ACC}} {{ARGS}}
+	uv run python -m ai_gene_review.validation.specificity_fingerprint "$@"
 
 # Report the terms the committed term-validator cache cannot answer offline
 # (cache misses need the ontology service, so an outage can hit them; #5731).
 # Pass files or directories; add --check to exit 1 on a miss, --warm to fill the
 # cache online first (then review, `just lint-caches` and commit cache/).
+[positional-arguments]
 ontology-cache-coverage *args:
-	uv run python -m ai_gene_review.tools.ontology_cache_coverage {{args}}
+	uv run python -m ai_gene_review.tools.ontology_cache_coverage "$@"
 
 # Recheck terms in an empty staging cache; --apply requires a successful offline replay.
+[positional-arguments]
 refresh-ontology-cache *args:
-	uv run python -m ai_gene_review.tools.ontology_cache_refresh {{args}}
+	uv run python -m ai_gene_review.tools.ontology_cache_refresh "$@"
 
 # Exercise the DISMECH_METABOLIC_ALIGNMENT page generator's refusals: each case breaks one
 # thing in a copy of the committed reports and checks the generator refuses with the message
 # it declares, or still renders with the clause it declares.
+[positional-arguments]
 check-alignment-page-guards *ARGS:
-	uv run python projects/DISMECH_METABOLIC_ALIGNMENT/check_page_guards.py {{ARGS}}
+	uv run python projects/DISMECH_METABOLIC_ALIGNMENT/check_page_guards.py "$@"
 
 # Validate SSSOM mapping files: (1) structural validation against the SSSOM schema, and
 # (2) ontology term validation (every ARO/GO CURIE resolves and its label matches) via
@@ -129,8 +138,9 @@ validate-mappings: _ensure-aro
 
 # Pass --latest for CARD's newest release, and --latest --update-pin to re-pin the mapping to it.
 # Download the pinned CARD release (ARO ontology + AMR gene family categories) into .cache/aro.
+[positional-arguments]
 fetch-aro *ARGS:
-	uv run python projects/ANTIMICROBIAL_RESISTANCE/aro_release.py fetch {{ARGS}}
+	uv run python projects/ANTIMICROBIAL_RESISTANCE/aro_release.py fetch "$@"
 
 # Checks label drift, ids missing from the release, and that every CARD AMR gene family is
 # mapped, covered, a recorded GO gap, or triaged.
@@ -161,12 +171,28 @@ _ensure-aro:
 validate-rgd-mappings:
 	uv run linkml-validate -s "$(uv run python -c 'import sssom_schema,os;print(os.path.join(os.path.dirname(sssom_schema.__file__),"schema","sssom_schema.yaml"))')" -C "mapping set" projects/RGD_PATHWAY_ONTOLOGY/data/pw_go_curated.sssom.yaml projects/RGD_PATHWAY_ONTOLOGY/data/pw_go_mappings.sssom.yaml
 
+# Rhea-derived GOA rows (WITH/FROM names a RHEA id) that gene reviews override: writes
+# projects/RHEA/overrides/{rhea_overrides.tsv,RHEA-OVERRIDES-SUMMARY.md}. Reads GO through OAK
+# (sqlite:obo:go) to split MODIFY rows by lineage, and fails rather than write a degraded report.
+# Regenerate in a dedicated refresh PR: the outputs depend on the whole review corpus.
+[positional-arguments]
+rhea-overrides *ARGS:
+	uv run python projects/RHEA/rhea_overrides.py "$@"
+
 # Validate the curated RHEA->GO gap-fill mapping set (projects/RHEA/rhea2go.sssom.yaml):
 # (1) SSSOM structural validation, then (2) GO term/label validation on the regenerated nested file.
 validate-rhea-mappings:
 	uv run linkml-validate -s "$(uv run python -c 'import sssom_schema,os;print(os.path.join(os.path.dirname(sssom_schema.__file__),"schema","sssom_schema.yaml"))')" -C "mapping set" projects/RHEA/*.sssom.yaml
 	uv run python projects/RHEA/sssom_to_terms.py projects/RHEA/rhea2go.sssom.yaml -o projects/RHEA/rhea2go.terms.yaml
 	uv run linkml-term-validator validate-data projects/RHEA/rhea2go.terms.yaml -s src/ai_gene_review/schema/rhea_go_mapping.yaml -t RHEAGOMappingSet --labels -c conf/oak_config.yaml
+
+# Checks: a term broadMatching a reaction (WARNING; usually an inverted narrowMatch), duplicate
+# requests for one reaction, proposals for reactions already mapped, and staged NoTermFound rows
+# with no request. --strict also fails on WARNINGs.
+# Audit RHEA mappings on proposed GO terms in reviews and modules against the staged rhea2go set
+[positional-arguments]
+audit-rhea-review-mappings *ARGS:
+	uv run python -m ai_gene_review.validation.rhea_review_mappings "$@"
 
 # Validate the TCDB->GO mapping sets (projects/TCDB/tc2go*.sssom.yaml):
 # (1) SSSOM structural validation of all three sets, then (2) GO term/label validation on the
@@ -233,10 +259,15 @@ annotation-gain: _ensure-aro
 # those map to GO through GO's rhea2go/ec2go, and what aro2go adds. `fetch` refreshes the UniProt and Rhea
 # snapshots in data/ and GO's current rhea2go/ec2go/go-edit xrefs in .cache/external2go; pass --no-fetch
 # to recompute from the existing snapshots (the GO files must be cached). Run `just annotation-gain` after.
+[positional-arguments]
 rhea-coverage *ARGS: _ensure-aro
 	#!/usr/bin/env bash
 	set -euo pipefail
-	if [[ " {{ARGS}} " != *" --no-fetch "* ]] || [ ! -f .cache/external2go/rhea2go ]; then
+	fetch=true
+	for arg in "$@"; do
+	  if [[ "$arg" == --no-fetch ]]; then fetch=false; fi
+	done
+	if [[ "$fetch" == true || ! -f .cache/external2go/rhea2go ]]; then
 	  uv run python projects/ANTIMICROBIAL_RESISTANCE/rhea_coverage.py fetch
 	fi
 	uv run python projects/ANTIMICROBIAL_RESISTANCE/rhea_coverage.py report

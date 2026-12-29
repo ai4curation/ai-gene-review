@@ -79,8 +79,14 @@ def needs_full_run(paths: Iterable[str]) -> bool:
     True
     >>> needs_full_run(["interpro/panther/panther.obo"])
     True
+    >>> needs_full_run(["conf/oak_config.yaml"])
+    True
     """
-    return any(fnmatchcase(path, pattern) for path in paths for pattern in FULL_RUN_PATTERNS)
+    return any(
+        fnmatchcase(path, pattern)
+        for path in paths
+        for pattern in FULL_RUN_PATTERNS
+    )
 
 
 def changed_paths(changes: Iterable[SourceChange]) -> list[str]:
