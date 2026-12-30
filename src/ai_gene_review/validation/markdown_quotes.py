@@ -41,6 +41,17 @@ def _without_code(text: str) -> str:
     return _CODE.sub(lambda m: re.sub(r"[^\n]", " ", m.group()), text)
 
 
+def holds_markers(text: str) -> bool:
+    """Whether a page has a marker, or a quote in the older form.
+
+    >>> holds_markers('[source: PMID:1 "words"]'), holds_markers('[PMID:1 "words"]')
+    (True, True)
+    >>> holds_markers("A claim [PMID:1].")
+    False
+    """
+    return bool(_MARKER_START.search(text) or _OLD_FORM.search(text))
+
+
 def iter_markdown_quotes(text: str) -> Iterator[Tuple[int, str, str]]:
     """Yield ``(line, source, excerpt)`` for every marker.
 
@@ -59,10 +70,8 @@ def iter_markdown_quotes(text: str) -> Iterator[Tuple[int, str, str]]:
         yield body.count("\n", 0, m.start()) + 1, m.group(1), text[m.start(2) : m.end(2)]
 
 
-def malformed_markers(text: str, old_form: bool = True) -> List[str]:
+def malformed_markers(text: str) -> List[str]:
     """Say where a source and quote are written in a form the check cannot read.
-
-    The older ``[PMID:1 "words"]`` form is left out when *old_form* is false.
 
     >>> malformed_markers('ok [source: PMID:1 "words"] and [PMID:1] and [a link](x)')
     []
@@ -91,7 +100,7 @@ def malformed_markers(text: str, old_form: bool = True) -> List[str]:
                 "with no double quote inside the excerpt"
             )
         problems.append((m.start(), problem))
-    for m in _OLD_FORM.finditer(body) if old_form else ():
+    for m in _OLD_FORM.finditer(body):
         source = m.group()[1:-1].split()[0].rstrip(",;")
         problems.append(
             (m.start(), f'write [source: {source} "..."], not [{source} "..."]')

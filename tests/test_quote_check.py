@@ -266,6 +266,7 @@ def test_default_markdown_scope(tmp_path: Path):
         ({"reference_id": "GO:0005515"}, 0, "0 citations without"),
         ({"note": "read by hand"}, 1, "claims[0].supported_by[0] names no source"),
         ("PMID:1", 1, "claims[0].supported_by[0] names no source"),
+        ({"reference_id": "file:no/x.md", "supporting_text": " "}, 1, "cites file:no/x.md, which does not exist"),
         ({"reference_id": "file:does/not/exist.md"}, 1, "cites file:does/not/exist.md, which does not exist"),
     ],
 )
@@ -276,10 +277,20 @@ def test_main_checks_citations_without_a_quote(tmp_path: Path, capsys, entry, st
     assert message in capsys.readouterr().out
 
 
-def test_older_quote_form_is_allowed_only_in_gene_notes():
-    text = '[PMID:1 "words"]'
-    assert check_markdown(text).marker_errors
-    assert not check_markdown(text, old_form=False).marker_errors
+def test_gene_notes_are_checked_in_either_quote_form(tmp_path: Path):
+    folder = tmp_path / "genes/human/X"
+    folder.mkdir(parents=True)
+    pages = {
+        "X-notes.md": '[PMID:1 "words"]',
+        "X-bioinformatics.md": '[source: PMID:1 "words"]',
+        "X-plain.md": "A claim [PMID:1].",
+        "X-deep-research-falcon.md": '[PMID:1 "words"]',
+    }
+    for name, text in pages.items():
+        (folder / name).write_text(text)
+    names = [path.name for path in default_markdown_files(tmp_path)]
+    assert names == ["X-bioinformatics.md", "X-notes.md"]
+    assert check_markdown(pages["X-notes.md"]).marker_errors
 
 
 @pytest.mark.parametrize(
