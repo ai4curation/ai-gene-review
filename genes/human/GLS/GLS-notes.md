@@ -27,7 +27,7 @@ Mitochondrion; the mature enzyme is generated from a ~74-kDa cytosolic precursor
 - Homotetramer, dimer of dimers (UniProt SUBUNIT, citing PubMed:22538822, 26988803, 28526749, 29317493). Tetramerization is coupled to activation.
 - Phosphate-activated; BPTES/CB-839-class allosteric inhibitors bind at the dimer interface and lock a nonproductive tetramer.
   - [source: PMID:22049910 "Two BPTES molecules bind at an interface region of the GAC tetramer in a manner that appears to lock the GAC tetramer into a nonproductive conformation."]
-  - Phosphate activation / tetramerization: [source: PMID:22228304 "the tetramerization-induced lifting of a \"] [source: PMID:22228304 "as essential for the phosphate-dependent activation process"] (gating loop\).
+  - Phosphate activation / tetramerization: [source: PMID:22228304 "the tetramerization-induced lifting of a ... as essential for the phosphate-dependent activation process"].
 - Active-site catalytic residues (KGA numbering): catalytic nucleophile Ser286, Lys289 general base, Tyr466; substrate/active-site residues Tyr249, Asn335, Glu381, Asn388, Tyr414, Val484 ([PMID:24451979]). DON covalently modifies Ser286.
 - KGA activity is stimulated by EGF/Raf-Mek-Erk phosphorylation and the enzyme associates with RAF1/MAP2K2 ([PMID:22538822]); interacts with ATCAY (Caytaxin), which relocalises it and reduces its activity ([PMID:16899818]).
 - C-terminal ANK repeats: [PMID:28526749] — glutaminase ANK repeats fold via intramolecular contacts that occlude the usual ANK protein-protein-interaction surface and limit assembly into supra-tetrameric filaments.

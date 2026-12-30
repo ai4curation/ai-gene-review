@@ -44,7 +44,7 @@ for GO:0001523 retinoid metabolic process. Human RPE cells and knock-out mice we
   abolished in rpe65-/-,rgr-/- double knockouts [source: PMID:18474598 "the light-dependent depletion of all- trans- REs seen in rpe65 - / - mice was abolished in rpe65 - / - , rgr - / - mice"].
 - Proposed mechanism: RGR-opsin translocates all-trans-retinyl esters from a lipid-droplet
   storage pool to an "isomerase pool" in ER membranes, where they are used as substrate for
-  synthesis of new visual chromophore [source: PMID:18474598 "RGR-opsin mediates light-dependent translocation of all- trans- retinyl esters from a storage pool in lipid droplets to an isomerase pool in membranes of the endoplasmic reticulum"].
+  synthesis of new visual chromophore [source: PMID:18474598 "RGR-opsin mediates light-dependent translocation of all- trans- retinyl esters from a storage pool in lipid droplets to an ... in membranes of the endoplasmic reticulum"].
 - In the dark, RGR-opsin inhibits LRAT (lecithin:retinol acyltransferase) and all-trans-retinyl
   ester hydrolase in vitro; inhibition is released on light exposure [source: PMID:18474598 "in the dark, RGR-opsin inhibits lecithin:retinol acyltransferase and all- trans- retinyl ester hydrolase in vitro and that this inhibition is released upon exposure to light"].
 - Reduced isomerase activity (~3-fold) in rgr-/- RPE, explaining slower rhodopsin regeneration
