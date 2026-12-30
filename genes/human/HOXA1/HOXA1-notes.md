@@ -1,6 +1,6 @@
 # HOXA1 evidence notes
 
-GO:0000785 (ISA). HOXA1 occupies a transcriptional regulatory element in chromatin. [file:human/HOXA1/HOXA1-mappings.txt] “UniProtKB	P49639	HOXA1	located_in	GO:0000785	GO_REF:0000113	ISA	tfclass:3.1.1	C	Homeobox protein Hox-A1	HOXA1|HOX1F	protein	taxon:9606	20190405	NTNU_SB		UniProtKB:P49639” [PMID:15654074] “To examine the contribution of MEIS proteins to this response, we used the chromatin immunoprecipitation assay to show that MEIS1 in addition to PBX1, HOXA1, and HOXB1 was recruited to a known PBX.HOX target, the Hoxb1 autoregulatory element following Hoxb1 transcriptional activation in P19 cells.”
+GO:0000785 (ISA). HOXA1 occupies a transcriptional regulatory element in chromatin. TFClass assignment 3.1.1 (GO_REF:0000113). [PMID:15654074] “To examine the contribution of MEIS proteins to this response, we used the chromatin immunoprecipitation assay to show that MEIS1 in addition to PBX1, HOXA1, and HOXB1 was recruited to a known PBX.HOX target, the Hoxb1 autoregulatory element following Hoxb1 transcriptional activation in P19 cells.”
 
 GO:0000978 (IBA). The full-length protein binds cis-regulatory DNA. [file:interpro/panther/PTHR45946/PTHR45946-paint.tsv] “PTHR45946	PTN000675451	GO:0000978	F	IBD	false	UniProtKB:P14653	taxon:33213	20200904” [PMID:9218805] “On the b1-ARE, only a restricted subset of HOX proteins (HOXA1, HOXB1, HOXA2) are able to bind cooperatively with Pbx1 and activate transcription.”
 
@@ -8,7 +8,7 @@ GO:0000981 (IBA). HOXA1 is a sequence-specific RNA polymerase II transcription f
 
 GO:0000981 (IEA). HOXA1 is a sequence-specific RNA polymerase II transcription factor. [file:human/HOXA1/HOXA1-mappings.txt] “InterPro:IPR017970 Homeobox, conserved site > GO:DNA-binding transcription factor activity, RNA polymerase II-specific ; GO:0000981” [PMID:9218805] “On the b1-ARE, only a restricted subset of HOX proteins (HOXA1, HOXB1, HOXA2) are able to bind cooperatively with Pbx1 and activate transcription.”
 
-GO:0000981 (ISA). HOXA1 is a sequence-specific RNA polymerase II transcription factor. [file:human/HOXA1/HOXA1-mappings.txt] “UniProtKB	P49639	HOXA1	enables	GO:0000981	GO_REF:0000113	ISA	tfclass:3.1.1	F	Homeobox protein Hox-A1	HOXA1|HOX1F	protein	taxon:9606	20190405	NTNU_SB		UniProtKB:P49639” [PMID:9218805] “On the b1-ARE, only a restricted subset of HOX proteins (HOXA1, HOXB1, HOXA2) are able to bind cooperatively with Pbx1 and activate transcription.”
+GO:0000981 (ISA). HOXA1 is a sequence-specific RNA polymerase II transcription factor. TFClass assignment 3.1.1 (GO_REF:0000113). [PMID:9218805] “On the b1-ARE, only a restricted subset of HOX proteins (HOXA1, HOXB1, HOXA2) are able to bind cooperatively with Pbx1 and activate transcription.”
 
 GO:0003677 (IEA). Generic DNA binding omits the sequence and regulatory specificity. [file:human/HOXA1/HOXA1-mappings.txt] “InterPro:IPR001356 Homeodomain > GO:DNA binding ; GO:0003677” [file:human/HOXA1/HOXA1-mappings.txt] “InterPro:IPR020479 Homeodomain, metazoa > GO:DNA binding ; GO:0003677” [PMID:9218805] “On the b1-ARE, only a restricted subset of HOX proteins (HOXA1, HOXB1, HOXA2) are able to bind cooperatively with Pbx1 and activate transcription.”
 
@@ -75,3 +75,5 @@ The expanded polyhistidine variants provide a second HOXA1-specific test of PBX-
 Human HOXA1 expression affects Bcl-2 transcription. [PMID:12482855] “Forced expression of HOXA1 in human mammary carcinoma cells resulted in increased total cell number primarily by the promotion of cell survival mediated by the transcriptional up-regulation of Bcl-2.”
 
 Yeast two-hybrid tests were used to check L3-predicted edges. [PMID:30886144] “To accurately assess the performance of L3, we also performed yeast-two-hybrid pairwise tests (PT) for the top 500 predicted links, utilizing—amongst others—the same positive and negative controls as above (Fig. 3g, Supplementary Note 1).”
+
+MGI has exact-term mouse Hoxa1 IMP annotations for both rhombomere 4 and rhombomere 5 development. The associated mouse null study documents a regional expression defect. [PMID:8102800] “However, a limited area of the hindbrain shows a strong reduction in Hoxb-1 (Hox-2.9) and Krox-20 transcripts, which most likely reflects a marked reduction in size of the former fourth and fifth rhombomeres.”
