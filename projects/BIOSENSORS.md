@@ -1,9 +1,12 @@
 ---
 title: "Plant-Encoded Sense & Response Biosensors"
-maturity: SCOPING
+maturity: IN_PROGRESS
 tags: [BIOLOGY_DOMAIN]
 species: [ARATH]
-genes: [FLS2, EFR, CERK1, BAK1, BIK1, RBOHD, MPK6, NPR1, EDS1, PAD4, RPS2, RPM1]
+genes: [FLS2, EFR, CERK1, LYK5, LYK4, PEPR1, PEPR2, BAK1, BIK1, PBL27, RBOHD, MPK3, MPK6,
+  WRKY33, NPR1, EDS1, PAD4, RPS2, RPM1, RPS4]
+# PKG here is the Populus PP2C-domain cGMP-dependent protein kinase, not the Plasmodium gene
+autolink_exclude: [PKG]
 sidecars:
   slide_figures:
     - BIOSENSORS/slides/chitin-split-gfp.svg
@@ -24,11 +27,12 @@ through plant immune receptors and report or respond to them. The flagship desig
 sensor that splits GFP across LYK5 and a kinase-dead CERK1, so chitin-induced receptor pairing
 reconstitutes fluorescence. This page collects notes on that work and lists about 20 receptor,
 signalling and NLR genes worth curating, because an engineered sensor is only as reliable as
-our understanding of the receptors and pathway it borrows. Scoped, not yet started as a
-curation project: none of the TODO items below is done. Twelve of the listed Arabidopsis genes
-(FLS2, EFR, CERK1, BAK1, BIK1, RBOHD, MPK6, NPR1, EDS1, PAD4, RPS2, RPM1) already have reviews
-in `genes/ARATH/` from other work, covering 560 annotations; LYK5, LYK4, PEPR1/2, PBL27, MPK3,
-WRKY33 and RPS4 do not, and the Populus orthologs have not been mapped.
+our understanding of the receptors and pathway it borrows. All twenty listed Arabidopsis genes
+now have reviews in `genes/ARATH/`, covering 828 reviewed annotation rows and 21 proposed new
+ones; the chitin-perception arm the flagship sensor borrows (CERK1, LYK5, LYK4, PBL27, MPK3,
+MPK6, WRKY33) is complete. The Populus side is not: the symbiosis receptor PtLecRLK1 has no
+UniProtKB accession to review against, so no `genes/POPTR/` entry can be opened for it yet
+(see [Populus identifier mapping](#populus-identifier-mapping)).
 
 Notes from SEED SFA (Secure Ecosystem Engineering and Design) at ORNL.
 
@@ -36,6 +40,65 @@ Notes from SEED SFA (Secure Ecosystem Engineering and Design) at ORNL.
 
 - Yang et al., 2025. BioDesign Research. doi:10.1016/j.bidere.2025.100007
 - "Utilizing plant synthetic biology to accelerate plant-microbe interactions research"
+
+## Curation Status
+
+Every Arabidopsis gene listed on this page is reviewed. Accessions and loci below are read from
+each review's own `id` and from its cached UniProt record, not from memory; reviewed rows are the
+`existing_annotations` entries excluding proposed `NEW` rows.
+
+| Gene | UniProt | TAIR locus | Role here | Reviewed rows | Proposed |
+|------|---------|-----------|-----------|--------------:|---------:|
+| FLS2 | Q9FL28 | AT5G46330 | flg22 PRR | 51 | 0 |
+| EFR | C0LGT6 | AT5G20480 | elf18 PRR | 23 | 0 |
+| CERK1 | A8R7E6 | AT3G21630 | chitin receptor, kinase-active | 50 | 0 |
+| LYK5 | O22808 | AT2G33580 | high-affinity chitin co-receptor | 17 | 2 |
+| LYK4 | O64825 | AT2G23770 | chitin co-receptor | 19 | 2 |
+| PEPR1 | Q9SSL9 | AT1G73080 | AtPep damage-signal receptor | 26 | 2 |
+| PEPR2 | Q9FZ59 | AT1G17750 | AtPep damage-signal receptor | 26 | 3 |
+| BAK1 | Q94F62 | AT4G33430 | shared LRR-RLK co-receptor | 61 | 1 |
+| BIK1 | O48814 | AT2G39660 | RLCK to RBOHD | 54 | 0 |
+| PBL27 | Q1PDV6 | AT5G18610 | RLCK to the MAPK cascade | 25 | 1 |
+| RBOHD | Q9FIJ0 | AT5G47910 | ROS burst | 28 | 2 |
+| MPK3 | Q39023 | AT3G45640 | MAPK | 65 | 0 |
+| MPK6 | Q39026 | AT2G43790 | MAPK | 76 | 0 |
+| WRKY33 | Q8S8P5 | AT2G38470 | defence TF | 40 | 0 |
+| NPR1 | P93002 | AT1G64280 | SA receptor/coactivator | 107 | 0 |
+| EDS1 | Q9SU72 | AT3G48090 | TNL signalling | 51 | 1 |
+| PAD4 | Q9S745 | AT3G52430 | TNL signalling | 51 | 1 |
+| RPS2 | Q42484 | AT4G26090 | CNL, AvrRpt2 | 17 | 2 |
+| RPM1 | Q39214 | AT3G07040 | CNL, AvrRpm1/AvrB | 17 | 2 |
+| RPS4 | Q9XGM3 | AT5G45250 | TNL, AvrRps4 | 24 | 2 |
+
+Totals: 828 reviewed annotation rows, 21 proposed new ones.
+
+### Populus identifier mapping
+
+The project page has called for Populus symbols and accessions since it was scoped. The outcome
+of that lookup is mostly negative, and the negative is the useful part.
+
+| Entity | Gene model | UniProt | Status |
+|--------|-----------|---------|--------|
+| PtLecRLK1, G-type lecRLK mediating *Laccaria bicolor* symbiosis | Potri.T022200 (*P. trichocarpa* v3.1) | none found | blocked |
+| PP2C-domain cGMP-dependent protein kinase, the one reported PtLecRLK1 interactor | POPTR_018G084900 | A0A2K1WXY2 (unreviewed, 1082 aa) | reviewable |
+
+PtLecRLK1's gene model is given as `Potri.T022200` (v3.1) by Shrestha et al. 2023
+(PMID:37048154, doi:10.3390/cells12071082), which also reports the PP2C-domain PKG
+`Potri.018G084900` as its only STRING interactor and supports the pairing with BiFC in poplar
+protoplasts. UniProtKB
+returns nothing for `Potri.T022200`, `POPTR_T022200`, `T022200` or the EnsemblPlants
+cross-reference, and the *P. trichocarpa* proteome carries no `POPTR_T*` gene at all — the v3.1
+scaffold models are absent from it. NCBI Protein and Nucleotide have no `PtLecRLK1` deposit, and
+Ensembl Plants no longer resolves the v3.1 identifier (searches run 2026-12-30). The same query
+shape resolves `POPTR_018G084900` to A0A2K1WXY2 immediately, so the PtLecRLK1 miss is a real
+absence rather than a malformed query.
+
+Consequence: no POPTR symbol or accession can be asserted for PtLecRLK1 on the evidence to hand,
+and none is asserted here. Opening a `genes/POPTR/` review for it needs the current (v4.1) gene
+model and its UniProt accession resolved first, which means a Phytozome lookup behind
+authentication or the authors' own sequence. The interacting PKG, by contrast, is reviewable
+today, and its UniProt protein name (`protein-serine/threonine phosphatase`) says nothing about
+the kinase half of the protein — a reviewable discrepancy in itself.
 
 ## Overview
 
@@ -185,7 +248,10 @@ degradation     ROS burst        Transcriptional
 ### Populus (poplar trees)
 - Target for bioenergy
 - Model for perennial woody plants
-- PtLecRLK1 - receptor for Laccaria bicolor symbiosis
+- PtLecRLK1 - receptor for Laccaria bicolor symbiosis; gene model `Potri.T022200`, no UniProtKB
+  accession resolvable (see [Populus identifier mapping](#populus-identifier-mapping))
+- Its one reported interactor, the PP2C-domain PKG `POPTR_018G084900` (A0A2K1WXY2), is the
+  reviewable entry point on the Populus side
 
 ### Bacillus velezensis EB14
 - Plant growth-promoting bacteria (PGPB)
@@ -422,6 +488,11 @@ RNA biosensors detect stress ~100-200 hours earlier than visible phenotypes (sto
 - doi:10.1111/pbi.70523 - Boone et al. 2025 - Split-intein biosensor for protein dimerization
 - doi:10.1111/nph.20074 - Mittendorf et al. 2024 - Chitin perception pathway (New Phytologist)
 - doi:10.1111/pbi.14612 - Liu et al. 2025 - Plant RNA Vision biosensor (R&D 100 Finalist)
+- PMID:31285560, doi:10.1038/s41477-019-0469-x - Labbé et al. 2019 - a G-type lecRLK mediates the
+  Populus-Laccaria bicolor symbiosis (the PtLecRLK1 paper)
+- PMID:37048154, doi:10.3390/cells12071082 - Shrestha et al. 2023 - phosphoproteomics of
+  engineered ectomycorrhiza; names the PtLecRLK1 gene model and its PKG interactor
+- PMID:34272801, doi:10.1111/pbi.13671 - Qiao et al. 2021 - PtLecRLK1 transferred into switchgrass
 - doi:10.1093/hr/uhae232 - Populus-Laccaria effectors
 - doi:10.1093/hr/uhad087 - CRISPR/Cas9 gene activation in Populus
 - doi:10.1016/j.copbio.2020.10.007 - Plant Biosystems Design Research Roadmap 1.0
@@ -430,7 +501,12 @@ RNA biosensors detect stress ~100-200 hours earlier than visible phenotypes (sto
 
 ## TODO
 
-- [ ] Map genes to UniProt/TAIR IDs
-- [ ] Add GO annotations for pathway components
-- [ ] Cross-reference with Arabidopsis defense pathway annotations
-- [ ] Identify orthologs in Populus trichocarpa
+- [x] Map genes to UniProt/TAIR IDs — all twenty Arabidopsis genes, in [Curation
+  Status](#curation-status)
+- [x] Review the GO annotations of the pathway components — 828 existing rows adjudicated and 21
+  new terms proposed across the twenty reviews (proposals are not yet submitted upstream)
+- [x] Cross-reference with Arabidopsis defense pathway annotations — covered by the per-gene
+  reviews; the chitin arm (CERK1, LYK5, LYK4, PBL27, MPK3, MPK6, WRKY33) is complete
+- [ ] Identify orthologs in Populus trichocarpa — blocked for PtLecRLK1 (no UniProt accession for
+  `Potri.T022200`); needs the v4.1 gene model resolved. The PKG interactor A0A2K1WXY2 is
+  reviewable now
