@@ -1,6 +1,7 @@
-"""Recover the GO source mappings and accession-specific inputs to ARBA00027022."""
+"""Recover GO source mappings, ARBA inputs and the KANSL1 Atlas localization record."""
 from pathlib import Path
 import csv
+import xml.etree.ElementTree as ET
 
 import requests
 
@@ -58,8 +59,29 @@ def rule_rows():
                     yield "UniProtKB", url, f"{accession} | {db} | {ref['id']}"
 
 
+def atlas_rows():
+    url = "https://www.proteinatlas.org/ENSG00000120071.xml"
+    entry = ET.fromstring(fetch(url).content).find("entry")
+    if entry is None or entry.findtext("name") != "KANSL1":
+        raise ValueError("Unexpected Atlas gene record")
+    assay = "cellExpression[@technology='ICC/IF']"
+    summary = entry.find(assay)
+    if summary is None:
+        raise ValueError("Missing Atlas ICC/IF summary")
+    grade = summary.findtext("verification[@type='reliability']")
+    yield f"HPA ICC/IF (gene reliability: {grade})", url, summary.findtext("summary")
+    for antibody in entry.findall("antibody"):
+        for human in antibody.findall(f"{assay}/subAssay[@type='human']"):
+            source = f"HPA ICC/IF {antibody.attrib['id']}"
+            for image in human.findall("image[@description]"):
+                yield source, url, image.attrib["description"]
+            for data in human.findall("data"):
+                for location in data.findall("location"):
+                    yield source, url, f"{data.findtext('cellLine')} | {location.attrib['GOId']} | {location.text}"
+
+
 if __name__ == "__main__":
-    rows = [*mapping_rows(), *rule_rows()]
+    rows = [*mapping_rows(), *rule_rows(), *atlas_rows()]
     with (HERE / "records.tsv").open("w") as stream:
         writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
         writer.writerow(("source", "url", "record"))

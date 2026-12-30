@@ -1,6 +1,6 @@
 # KANSL1 and KANSL1L in PANTHER 19.0
 
-Run `records.py` and `family.py` from the repository root using its Python environment. The former downloads the GO mapping tables and interrogates the UniProt rule and accession records. The latter reads the tree, canonical sequences and alignment from the PANTHER 19.0 release database installed by `just fetch-panther-release`. The results are in `records.tsv` and `family.tsv`.
+Run `records.py` and `family.py` from the repository root using its Python environment. The former downloads the GO mapping tables, checks the UniProt rule and accession records, and extracts the KANSL1 immunofluorescence summary and antibody observations from the Human Protein Atlas XML. The latter reads the tree, canonical sequences and alignment from the PANTHER 19.0 release database installed by `just fetch-panther-release`. The results are in `records.tsv` and `family.tsv`.
 
 The release tree has 58 leaves. The vertebrate duplication PTN000500246 separates the 21 SF16 representatives from a sister lineage containing SF14, SF17 and SF19. The fly seed lies outside that duplication. Both human proteins match IPR026180. ARBA00027022 matches the PEHE domain IPR029332 and the metazoan taxon on each protein.
 
