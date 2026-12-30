@@ -116,7 +116,7 @@ def main():
                           "MID49_R235_column"), sorted(members))
     clades = []
     for ptn in ("PTN001046569", "PTN002702463", "PTN001046570", "PTN008358829",
-                "PTN002702464", "PTN000419863", "PTN001046581"):
+                "PTN002702464", "PTN000419863", "PTN000419862", "PTN001046581"):
         clade = tree.an_of[ptn]
         children = tree.leaves_below(clade)
         sfs = Counter(tree.subfamily_of[n] for n in children)
