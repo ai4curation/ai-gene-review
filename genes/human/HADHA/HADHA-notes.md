@@ -23,7 +23,7 @@ trifunctional enzyme subunit beta/HADHB bears the 3-ketoacyl-CoA thiolase activi
 ## Key experimental evidence
 
 Subunit-specific activity assignment — the definitive paper:
-[source: PMID:8135828 "Expression of this cDNA in mammalian cells yielded a polypeptide with the long-chain enoyl-CoA hydratase and long-chain 3-hydroxyacyl-CoA dehydrogenase activities."] [source: PMID:8135828 "yielded a polypeptide with the long-chain 3-ketoacyl-CoA thiolase activity."] (alpha-subunit; and beta-subunit cDNA) This is the basis for assigning hydratase+dehydrogenase
+[source: PMID:8135828 "Expression of this cDNA in mammalian cells yielded a polypeptide with the long-chain enoyl-CoA hydratase and long-chain 3-hydroxyacyl-CoA dehydrogenase activities."] (alpha-subunit); and beta-subunit cDNA [source: PMID:8135828 "yielded a polypeptide with the long-chain 3-ketoacyl-CoA thiolase activity."] This is the basis for assigning hydratase+dehydrogenase
 to HADHA and thiolase to HADHB.
 
 Original multifunctional-enzyme characterization (whole complex, did not separate subunit
