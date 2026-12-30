@@ -23,7 +23,7 @@ Each statement carries its source.
   [source: PMID:21493861 "Each ASP had only a few long (>30 μm) cytonemes, most of which contained Btl:Cherry puncta."].
 - Signal transduction requires the FGFR-specific adaptor Dof/Stumps/Heartbroken, which forms a
   complex with activated Btl and is tyrosine phosphorylated, then recruits Csw (SHP2) to activate
-  Ras/MAPK [source: PMID:15082772 "expression of constitutive active Btl or Htl led to strong tyrosine phosphorylation of Dof"] [source: PMID:15082772 "full-length Dof or the minimal Dof600 protein formed a complex with the activated version of both Drosophila FGFRs upon induction"]; [source: PMID:9809073 "Dof is an intracellular protein that is essential for signal transmission by the FGFR and acts downstream of the receptor and upstream of Ras"]; [source: PMID:9778498 "acts downstream of the two FGF receptors but either upstream of or parallel to RAS1"] (heartbroken); Src64B also binds phospho-Dof [PMID:20154139].
+  Ras/MAPK [source: PMID:15082772 "expression of constitutive active Btl or Htl led to strong tyrosine phosphorylation of Dof"] [source: PMID:15082772 "full-length Dof or the minimal Dof600 protein formed a complex with the activated version of both Drosophila FGFRs upon induction"]; [source: PMID:9809073 "Dof is an intracellular protein that is essential for signal transmission by the FGFR and acts downstream of the receptor and upstream of Ras"]; (heartbroken [source: PMID:9778498 "acts downstream of the two FGF receptors but either upstream of or parallel to RAS1"]); Src64B also binds phospho-Dof [PMID:20154139].
 - The intracellular domain mainly supplies a generic RTK signal: [source: PMID:11714681 "the intracellular domain of the fibroblast growth factor receptors (FGFRs) Breathless (Btl) and Heartless (Htl) can be functionally replaced by the intracellular domains of Torso (Tor) and epidermal growth factor receptor (EGFR)"].
 - btl transcription is positively fed back by Bnl/Btl–MAPK signalling [source: PMID:12175485 "late btl expression is a target of Branchless/Breathless signaling"]. Surface level is controlled by
   endocytic machinery (Hrs/Stam, dVHL) [PMID:20422006; PMID:20516215].
@@ -47,7 +47,7 @@ Each statement carries its source.
   at the tip [PMID:16326394]; Bnl/Btl induces Vein via Pnt [PMID:26632449]; proliferation vs
   endoreplication of tracheal progenitors [PMID:31237953].
 - Terminal cells: activated Btl (λBtl) increases branching and cell growth [PMID:21750259] and
-  ectopic lumen formation, dependent on Zpr1 [source: PMID:23029159 "overexpression of this activated form of the FGFR in terminal cells resulted in increased lumen formation"] [source: PMID:23029159 "because tracheal cells mutant for btl fail to outgrow or undergo branching"] (loss-of-function could not be tested).
+  ectopic lumen formation, dependent on Zpr1 [source: PMID:23029159 "overexpression of this activated form of the FGFR in terminal cells resulted in increased lumen formation"]; loss-of-function could not be tested [source: PMID:23029159 "because tracheal cells mutant for btl fail to outgrow or undergo branching"].
 
 ### Other tissues (non-core)
 - Midline glia migration in embryo [PMID:1325393]; retinal basal glia in eye disc, where Btl

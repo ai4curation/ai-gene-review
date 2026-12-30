@@ -33,7 +33,7 @@ inhibited by magnesium ions, possibly by competition for calcium binding sites"
 
 ## Rat-specific experimental evidence (cached publications)
 
-- **Localization in ventricular myocytes.** [source: PMID:11053140 "Every image showed a well-ordered array of fluorescent spots, indicating that all of the proteins examined were distributed in discrete clusters throughout the cell"] [source: PMID:11053140 "contained only ryanodine receptors, L-type Ca(2+) channels, and calsequestrin"] (dyads) — junctional SR at the
+- **Localization in ventricular myocytes.** [source: PMID:11053140 "Every image showed a well-ordered array of fluorescent spots, indicating that all of the proteins examined were distributed in discrete clusters throughout the cell"]; dyads [source: PMID:11053140 "contained only ryanodine receptors, L-type Ca(2+) channels, and calsequestrin"] — junctional SR at the
   Z-line/dyad, i.e. junctional SR membrane.
 - **Extradyadic RyR2 pools.** [source: PMID:17627991 "in addition to the junctional SR, a small number of RyR2s can be localized at the middle of the sarcomere and in the zone of perinuclear mitochondria"] [source: PMID:17627991 "about 20% of Ca2+ sparks were not colocalized with the zone of the junctional or corbular SR (Z-line zone)"] — supports both Z disc and A band rows.
 - **Caveolin-3-adjacent RyR pool.** [source: PMID:15980179 "caveolin-3 shows a marked colocalization with a population of ryanodine receptors that are separate from those within the dyad"].
@@ -46,7 +46,7 @@ inhibited by magnesium ions, possibly by competition for calcium binding sites"
 - **Diabetic myocytes.** [source: PMID:17027851 "residual functional RyR2 from diabetic rat hearts exhibited increased sensitivity to Ca(2+) activation (EC(50activation) decreased from 80 microM to 40 microM"] — response to calcium ion (direct Ca2+ activation of the channel).
 - **Smooth muscle / non-cardiac RyR2.** [source: PMID:15870112 "an antisense strategy revealed that the ryanodine receptor subtype 2 alone was required to initiate the Ca2+ oscillations induced by acetylcholine and also by cyclic adenosine diphosphoribose"] — rat duodenum
   myocytes, IMP for regulation of cytosolic calcium ion concentration.
-- **Pulmonary artery SR store segregation.** [source: PMID:20177054 "In cells labeled for RyR2 (Fig. 3B), the distribution of labeling by density was different. Labeling by density was lowest in the perinuclear region"] [source: PMID:20177054 "lay in between these two regions of the cell"] (RyR2 labelling) — RyR2 occupies an intermediate (extraperinuclear) SR compartment, NOT the
+- **Pulmonary artery SR store segregation.** [source: PMID:20177054 "In cells labeled for RyR2 (Fig. 3B), the distribution of labeling by density was different. Labeling by density was lowest in the perinuclear region"]; RyR2 labelling [source: PMID:20177054 "lay in between these two regions of the cell"] — RyR2 occupies an intermediate (extraperinuclear) SR compartment, NOT the
   subplasmalemmal compartment, which is RyR1's. This is the reference GOA used for
   GO:0031234 extrinsic component of cytoplasmic side of plasma membrane — the paper does
   not support a plasma-membrane location for RyR2, and RyR2 is a multi-pass SR membrane

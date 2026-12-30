@@ -41,6 +41,6 @@ Mena (MGI:108360, UniProtKB:Q03173), human ENAH (UniProtKB:Q8N8S7) and the Ena/V
 
 - Filopodia formation and actin network geometry: [PMID:15066263] (neurons, downstream of
   netrin-1), [PMID:11696321] (with IRSp53 downstream of Cdc42), [PMID:12086607] (lamellipodia).
-- Axon guidance / commissure formation and neurulation in mouse genetics: [source: PMID:10069337 "failed decussation of the corpus callosum"] [source: PMID:10069337 "defects in neurulation"] (Mena/Profilin I compound mutants show); Mena/VASP double mutants [source: PMID:15371503 "display defects in neurulation, craniofacial structures, and the formation of several fiber tracts"].
+- Axon guidance / commissure formation and neurulation in mouse genetics: [source: PMID:10069337 "failed decussation of the corpus callosum"]; Mena/Profilin I compound mutants show [source: PMID:10069337 "defects in neurulation"]; Mena/VASP double mutants [source: PMID:15371503 "display defects in neurulation, craniofacial structures, and the formation of several fiber tracts"].
   These are phenotypes of loss of a cytoskeletal regulator, i.e. upstream/necessity evidence.
 - Listeria actin-based motility [PMID:8861907].

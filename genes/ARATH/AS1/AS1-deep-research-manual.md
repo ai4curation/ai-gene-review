@@ -37,7 +37,7 @@ reviewer from the cached publications in `publications/` and the UniProt record
 
 ## Localization
 
-- Nuclear [source: PMID:23271976 "HDA6 interacted with AS1 in the nucleus of as2-1 mutants"] (BiFC).
+- Nuclear (BiFC [source: PMID:23271976 "HDA6 interacted with AS1 in the nucleus of as2-1 mutants"]).
 - YFP-AS1 alone is predominantly nucleolar; with AS2 the two co-localize in nucleolus and
   nucleoplasm; AS1 associates with condensed metaphase chromosomes [source: PMID:18713400 "AS1 and AS2 alone were predominantly localized in the nucleolus and the nucleoplasm, respectively"] [source: PMID:18713400 "AS1 alone was able to associate with the condensed chromosome in the metaphase cell"].
   AS1/AS2 co-localize in subnuclear bodies adjacent to the nucleolus [PMID:17293570].

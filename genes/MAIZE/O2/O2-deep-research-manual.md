@@ -44,7 +44,7 @@ searches. Quotations are verbatim from the cached abstracts or full text.
 - An R->K substitution in the basic region (o2-676) abolishes specific binding
   and reduces zein, linking DNA binding to function in vivo [source: PMID:1899843 "the o2-676 mutant protein does not show specific recognition of zein promoter fragments"].
 - Binds 22-kD zein promoters as a homodimer and heterodimerises with OHP1
-  [source: PMID:8453304 "the O2 protein binds 22-kD zein gene promoters as a homodimer in vitro"] [source: PMID:8453304 "can bind the O2 target site both as a homodimer and in a heterodimeric complex with O2"] (OHP1).
+  [source: PMID:8453304 "the O2 protein binds 22-kD zein gene promoters as a homodimer in vitro"]; OHP1 [source: PMID:8453304 "can bind the O2 target site both as a homodimer and in a heterodimeric complex with O2"].
 - Genome-wide: ChIP-seq found 1686 binding sites over 1143 genes; TGACGTGG is
   the strongest motif; O2 directly regulates all zeins except 16- and 18-kD
   [source: PMID:25691733 "ChIP-Seq analysis detected 1686 O2 DNA binding sites distributed over 1143 genes."] [source: PMID:25691733 "We confirmed that, except for the 16- and 18-kD zeins, O2 directly regulates expression of all other zeins."].
