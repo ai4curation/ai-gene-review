@@ -124,21 +124,30 @@ That is the same claim this table measures geometrically, asserted
 by authors comparing against the solved c-type cytochrome structures rather than against the five
 non-filaments here.
 
-**And the same paper ran the PDB-wide screen, which refutes the spacing band exactly as this
-project did.** They state that [source: PMID:35798889 "we looked at all 853 entries that contain heme c (HEC) as a ligand, and kept all pairs with a minimum edge-to-edge distance less than or equal to 6"] Angstrom, and report that
-[source: PMID:35798889 "rotation angles of porphyrin orientations in heme c pairs identified from the PDB data mostly clustered near"] 170-180 and 110-140 degrees, and then, decisively, that
+**And the same paper ran a PDB-wide screen, which reaches the same conclusion by a neighbouring
+measurement.** They state that [source: PMID:35798889 "we looked at all 853 entries that contain heme c (HEC) as a ligand, and kept all pairs with a minimum edge-to-edge distance less than or equal to 6"] Angstrom, and report that
+[source: PMID:35798889 "rotation angles of porphyrin orientations in heme c pairs identified from the PDB data mostly clustered near"] 170-180 and 110-140 degrees,
+[source: PMID:35798889 "with a smaller clustering around 50"]-60 degrees for the more distantly spaced hemes, and then, decisively, that
 [source: PMID:35798889 "Notably, all of the heme pairs of OmcS and OmcE, which form cytochrome filaments, fell into the two major clusters characteristic of closely spaced hemes"].
 
+**The distance half is the closer analogue, and it says the same.** PDB-wide,
+[source: PMID:35798889 "Most of the minimum distances fell into the 3"]-4 Angstrom range, and of the filaments themselves,
+[source: PMID:35798889 "The minimum edge-to-edge distances between hemes are also similar, ranging from 3.5"]-4.0 Angstrom. So by distance too the filaments sit in the PDB-wide mode.
+
 So the filaments' heme-pair geometry is **not** distinctive, reached by these authors from 853
-depositions where this project reached it from `2J7A` and `1OAH` in a set of five. The two results
-agree, and the paper draws the same line the table above draws: pair geometry clusters with
-everything else, while the inter-subunit coordination "seems to be unique". It is not a substitute
-for the out-of-class comparator this page still wants, because it measures rotation angle against
-minimum edge-to-edge distance rather than median nearest-neighbour Fe-Fe. But a PDB-wide
-calibration for a neighbouring quantity does exist, and an earlier revision of this paragraph said
-the authors' statement was "a knowledge claim and not a reported screen" and then leaned on an
-unnamed published survey in the next clause. Both halves were wrong: the screen is reported, in
-this paper, and it is named here. The strongest control is
+depositions where this project reached it from `2J7A` and `1OAH` in a set of five. The paper draws
+the same line the table above draws: pair geometry clusters with everything else, while the
+inter-subunit coordination "seems to be unique".
+
+**Corroboration, not the refutation itself.** The survey never measured median nearest-neighbour
+Fe-Fe and never reported a non-filament inside the 8.7-10.4 Angstrom band, so it does not refute
+the band and is not the out-of-class comparator this page still wants; what it refutes is a
+neighbouring distinctiveness claim. The band's refutation is still NrfA at 9.7 Angstrom. An earlier
+revision of this paragraph opened by claiming the survey "refutes the spacing band exactly as this
+project did" and then denied it two sentences later on this very ground, which is the same
+claim-and-its-own-qualification shape as the paragraph it replaced: that one said the authors'
+statement was "a knowledge claim and not a reported screen" and then leaned on an unnamed published
+survey. Both are retracted here. The screen is reported, in this paper, and it is named above. The strongest control is
 `2J7A`, the NrfHA complex, where electrons genuinely do cross a subunit interface
 during catalysis: even there the closest inter-subunit Fe–Fe is 10% longer than the
 intra-subunit spacing, and no heme's nearest neighbour is in the other subunit. That

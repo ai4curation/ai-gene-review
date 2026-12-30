@@ -318,8 +318,15 @@ the screen discards a family a true positive descends from. Those are two famili
 trivial name. The screen removes `IPR003321` Cytochrome c552 (`PF02335`), the NrfA catalytic
 family carried by our own nitrite-reductase control; the paper's c552 is the *T. tepidum*
 reaction-centre cytochrome, whose N-terminal domain is Pfam-13435, which InterPro resolves as
-"Cytochrome c554 and c-prime" under `IPR023155`. `BASELINE.md` records the lookup. The rule's
-real weakness is that it keeps a protein because InterPro has not named it. That
+"Cytochrome c554 and c-prime" under `IPR023155`. `BASELINE.md` records the lookup.
+
+A weaker form of the objection does survive, and it is not the same point from the other side: the
+paper's conclusion is that at least some nanowires evolved from non-filamentous multiheme
+cytochromes, and the *T. tepidum* c552 it points to is itself a classified family, whatever entry
+it carries. So the rule discards classified multiheme cytochromes while a true positive is argued
+to descend from a classified multiheme cytochrome lineage. That tension is real; what was false is
+the specific claim that the screen removes `IPR003321`, the family AvECN descends from. The rule's
+other weakness is that it keeps a protein because InterPro has not named it. That
 is the same annotation-coverage dependence as the transmembrane clause in
 [BASELINE.md](EXTRACELLULAR_CYTOCHROME_NANOWIRES/BASELINE.md), and it is the clearest reason to
 keep calling this the weakest of the two rules. Fitting two rules to four positives is an obvious way to
