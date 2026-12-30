@@ -153,13 +153,22 @@ All three are accepted, so no tree-evidence quote is required, but the extract w
   seed's clade. The family review already calls this node NEEDS_PRUNING for exactly that
   reason and asks for an IRD on the deuterostome PMS1 branch - but it also states that
   "PMS2 carries the MutLalpha endonuclease motif", and yeast Pms1 is in that branch with
-  the motif intact. The row is therefore accepted on the yeast evidence (PMID:17951253)
-  and on the retained motif, not on the strength of its seed.
+  the motif intact. The row is therefore kept on the yeast evidence (PMID:17951253)
+  and on the retained motif, not on the strength of its seed. It is also `MODIFY`ed one
+  level deeper, to `GO:1990238` double-stranded DNA endonuclease activity: that term's
+  definition names the duplex as the *substrate* ("within a double-stranded DNA molecule")
+  rather than requiring a double-strand break, so nicking a heteroduplex satisfies it, and
+  the same chemistry is already modelled as `GO:1990238` in
+  `modules/muth_independent_mismatch_repair.yaml` (substrate "intact duplex DNA near a
+  mismatch", product "nicked duplex DNA") and tied to the endonuclease motif as REQUIRED /
+  RESIDUE_DETERMINED in `interpro/panther/PTHR10073/PTHR10073-review.yaml`. The deeper term
+  is supported by the same residues as the general one, so it is asserted rather than left
+  as an open question.
 
 ## Curation gaps noted (not knowledge gaps)
 
 - SGD has not annotated PMID:17951253, which is the direct demonstration that this gene
   product is the mismatch-repair endonuclease. The claim reaches GOA only as an IBA from
-  a questionably seeded node. An IDA row for `GO:0004520` from that paper would be the
+  a questionably seeded node. An IDA row for `GO:1990238` from that paper would be the
   single most useful addition to this gene's annotation set.
 - ComplexPortal CPX-1666 carries the wrong reference on two subunits (see above).
