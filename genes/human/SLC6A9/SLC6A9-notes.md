@@ -7,7 +7,7 @@ Gene on chromosome 1p34.1. Batch 10 canonical-surfaceome backfill.
 
 - Sodium- and chloride-dependent glycine transporter 1 (GlyT-1 / GlyT1). SLC6/neurotransmitter:sodium
   symporter (SNF / NSS) family, TC 2.A.22, "SLC6A9 subfamily"
-  [file:human/SLC6A9/SLC6A9-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF) (TC 2.A.22) family. SLC6A9 subfamily"].
+  [source: file:human/SLC6A9/SLC6A9-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF) (TC 2.A.22) family. SLC6A9 subfamily"].
 - 12-transmembrane topology (TM1–TM12; cytoplasmic N- and C-termini), confirmed by multiple cryo-EM / X-ray
   structures (6ZBV, 8WFI, 8WFJ–L, 9J8B–D). PANTHER PTHR11616:SF263 "SODIUM- AND CHLORIDE-DEPENDENT GLYCINE
   TRANSPORTER 1". Pfam PF00209 (SNF). InterPro IPR003028 (Na/ntran_symport_glycine_GLY1).
@@ -16,16 +16,16 @@ Gene on chromosome 1p34.1. Batch 10 canonical-surfaceome backfill.
 
 - Secondary-active symporter: couples glycine uptake to Na+ and Cl- co-transport. UniProt catalytic activity
   (Rhea RHEA:70691) gives the stoichiometry explicitly:
-  [file:human/SLC6A9/SLC6A9-uniprot.txt "glycine(out) + chloride(out) + 2 Na(+)(out) = glycine(in) + chloride(in) + 2 Na(+)(in)"].
+  [source: file:human/SLC6A9/SLC6A9-uniprot.txt "glycine(out) + chloride(out) + 2 Na(+)(out) = glycine(in) + chloride(in) + 2 Na(+)(in)"].
   => **2 Na+ : 1 Cl- : 1 glycine**. This lower Na+ coupling (vs GlyT2/SLC6A5's 3:1:1) makes GlyT1 less
   concentrative and bidirectional, so GlyT1 can both clear and release glycine depending on the Na+/membrane-potential
   gradient — relevant to whether its role is framed as "reuptake" vs "uptake/import".
 - Km ~90 uM for glycine (isoform GlyT-1C)
-  [file:human/SLC6A9/SLC6A9-uniprot.txt "KM=90 uM for glycine"].
+  [source: file:human/SLC6A9/SLC6A9-uniprot.txt "KM=90 uM for glycine"].
 - **Sarcosine-SENSITIVE** (inhibited by sarcosine), distinguishing GlyT1 from the sarcosine-insensitive GlyT2
-  [file:human/SLC6A9/SLC6A9-uniprot.txt "Inhibited by sarcosine"]. The enterocyte study independently confirms a
+  [source: file:human/SLC6A9/SLC6A9-uniprot.txt "Inhibited by sarcosine"]. The enterocyte study independently confirms a
   sarcosine-sensitive, Na+/Cl--dependent "system GLY" = GlyT1
-  [PMID:11159884 "The dominant Na(+)- and Cl(-)-dependent mechanism was characterized by a restricted inhibition profile, selectively sensitive to sarcosine"].
+  [source: PMID:11159884 "The dominant Na(+)- and Cl(-)-dependent mechanism was characterized by a restricted inhibition profile, selectively sensitive to sarcosine"].
 - GO MF handling: there is **no** glycine:Na+:Cl- symporter term in GO (search returns only GO:0140814
   glycine BETAINE:Na:Cl symporter activity). The most specific EXISTING term is **GO:0015375 glycine:sodium
   symporter activity** (def "glycine(out)+Na+(out)=glycine(in)+Na+(in)"), used as core MF. OLS ancestor check:
@@ -40,15 +40,15 @@ Gene on chromosome 1p34.1. Batch 10 canonical-surfaceome backfill.
 ## Localization and cell types
 
 - Plasma-membrane (cell membrane), multi-pass
-  [file:human/SLC6A9/SLC6A9-uniprot.txt "Cell membrane"]. Directly shown: WT GlyT1 at the cell surface
-  [PMID:37962965 "WT GLYT1 was predominantly located on the cell surface"].
+  [source: file:human/SLC6A9/SLC6A9-uniprot.txt "Cell membrane"]. Directly shown: WT GlyT1 at the cell surface
+  [source: PMID:37962965 "WT GLYT1 was predominantly located on the cell surface"].
 - Predominantly **glial/astrocytic** in CNS: "GLYT1 is primarily expressed by astrocytes adjacent to glycinergic
   neurons to facilitate the rapid clearance of glycine from the synaptic cleft"
-  [PMID:37962965 "GLYT1 is primarily expressed by astrocytes adjacent to glycinergic neurons to facilitate the rapid clearance of glycine from the synaptic cleft"].
+  [source: PMID:37962965 "GLYT1 is primarily expressed by astrocytes adjacent to glycinergic neurons to facilitate the rapid clearance of glycine from the synaptic cleft"].
   Controls extracellular/synaptic glycine, including the NMDA-receptor co-agonist pool (basis of GlyT1 inhibitors
   bitopertin/iclepertin as pro-cognitive/schizophrenia drugs; DrugBank xrefs).
 - In polarized epithelia (enterocytes), expressed basolaterally, mediating high-affinity glycine acquisition
-  [PMID:11159884 "Enterocytes express GLYT1 along the length of the crypt-villus axis, where it mediates high-affinity basolateral glycine uptake"].
+  [source: PMID:11159884 "Enterocytes express GLYT1 along the length of the crypt-villus axis, where it mediates high-affinity basolateral glycine uptake"].
 - Reuptake vs glial uptake: GlyT1 is largely glial (not presynaptic-neuronal like GlyT2). GO:0098810/GO:0051936
   "reuptake" terms are presynaptic-cytosol by definition and would overstate GlyT1's role, so NO reuptake NEW term
   is proposed (contrast the GlyT2 precedent). GO:0001504 "neurotransmitter uptake" is appropriate because its
@@ -70,9 +70,9 @@ Gene on chromosome 1p34.1. Batch 10 canonical-surfaceome backfill.
 
 - Glycine encephalopathy with normal serum glycine (GCENSG, MIM:617301), autosomal recessive, NKH-like; loss of
   GlyT1 causes raised CSF glycine (PMID:27773429, PMID:27481395; variant S407G)
-  [file:human/SLC6A9/SLC6A9-uniprot.txt "Loss of Glycine Transporter 1 Causes a Subtype of Glycine Encephalopathy"].
+  [source: file:human/SLC6A9/SLC6A9-uniprot.txt "Loss of Glycine Transporter 1 Causes a Subtype of Glycine Encephalopathy"].
 - Isolated scoliosis 6 (IS6, MIM:621428), autosomal dominant; heterozygous variants reduce surface GlyT1 and
-  glycine uptake [PMID:37962965 "Impaired glycine neurotransmission causes adolescent idiopathic scoliosis"].
+  glycine uptake "Impaired glycine neurotransmission causes adolescent idiopathic scoliosis" (PMID:37962965).
 - Disease LOF is consistent with the participation test: loss of GlyT1 establishes necessity for glycine
   homeostasis, which is what substrate-supply/transport means — it does not make GlyT1 a performer of downstream
   synaptic or developmental processes.

@@ -22,22 +22,12 @@ NADPH regeneration by feeding excess pentoses back into glycolytic intermediates
   ketose donor to an aldose acceptor, via a covalent intermediate with the cofactor
   thiamine pyrophosphate"]; catalytic activity RHEA:10508, EC 2.2.1.1.
 - Structure / cofactor / mode of action:
-  [PMID:20667822 "The crystal structure of human transketolase (TKT), a thiamine diphosphate
-  (ThDP) and Ca(2+)-dependent enzyme that catalyzes the interketol transfer between ketoses
-  and aldoses as part of the pentose phosphate pathway"]. Homodimer; Km values for
+  [source: PMID:20667822 "The crystal structure of human transketolase (TKT), a thiamine diphosphate (ThDP) and Ca(2+)-dependent enzyme that catalyzes the interketol transfer between ketoses and aldoses as part of the pentose phosphate pathway"]. Homodimer; Km values for
   xylulose-5-P/ribose-5-P reported.
-- Mg2+ / ThDP binding, dimerization: [PMID:9357955 "Active human transketolase is a
-  homodimeric enzyme possessing two active sites, each with a non-covalently bound thiamine
-  diphosphate and magnesium"]; D155 essential for ThDP-Mg binding and dimer formation.
-- Recombinant kinetics: [PMID:9611778 "the K(m) values were 0.27 +/- 0.02 and 0.51 +/- 0.05
-  mM for the substrates D-xylulose 5-phosphate and D-ribose 5-phosphate"].
-- cDNA cloning, single-copy gene, Wernicke-Korsakoff context: [PMID:8419340 "human
-  transketolase cDNA clones were isolated"; "Transketolase was found to be a single copy
-  gene"].
-- Disease (SDDHD) and in-vivo role: [PMID:27259054 "an autosomal-recessively inherited
-  deficiency of transketolase"; "Enzymatic testing confirmed significantly reduced
-  transketolase activity"; "Transketolase deficiency is one of a growing list of inborn
-  errors of metabolism in the non-oxidative part of the pentose phosphate pathway"].
+- Mg2+ / ThDP binding, dimerization: [source: PMID:9357955 "Active human transketolase is a homodimeric enzyme possessing two active sites, each with a non-covalently bound thiamine diphosphate and magnesium"]; D155 essential for ThDP-Mg binding and dimer formation.
+- Recombinant kinetics: [source: PMID:9611778 "the K(m) values were 0.27 +/- 0.02 and 0.51 +/- 0.05 mM for the substrates D-xylulose 5-phosphate and D-ribose 5-phosphate"].
+- cDNA cloning, single-copy gene, Wernicke-Korsakoff context: [source: PMID:8419340 "human transketolase cDNA clones were isolated"] [source: PMID:8419340 "Transketolase was found to be a single copy gene"].
+- Disease (SDDHD) and in-vivo role: [source: PMID:27259054 "an autosomal-recessively inherited deficiency of transketolase"] [source: PMID:27259054 "Enzymatic testing confirmed significantly reduced transketolase activity"] [source: PMID:27259054 "Transketolase deficiency is one of a growing list of inborn errors of metabolism in the non-oxidative part of the pentose phosphate pathway"].
 
 ## Localization
 

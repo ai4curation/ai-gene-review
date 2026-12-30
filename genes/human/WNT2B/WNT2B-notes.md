@@ -11,13 +11,10 @@
 
 ## Core molecular function
 - Frizzled-family ligand driving canonical (beta-catenin/TCF) Wnt signaling.
-  [file:genes/human/WNT2B/WNT2B-uniprot.txt CC:FUNCTION "Ligand for members of the frizzled
-  family of seven transmembrane receptors. Functions in the canonical Wnt/beta-catenin
-  signaling pathway. Plays a redundant role in embryonic lung development."]
+  [source: file:human/WNT2B/WNT2B-uniprot.txt "Ligand for members of the frizzled family of seven transmembrane receptors. Functions in the canonical Wnt/beta-catenin signaling pathway. Plays a redundant role in embryonic lung development."] (CC:FUNCTION)
 - Direct canonical readout: ventral injection of synthetic WNT2B2 mRNA induced Xenopus axis
   duplication in 90% of embryos, acting through the beta-catenin-TCF pathway
-  [PMID:11741304 "ventral injection of synthetic WNT2B2 mRNA induced axis duplication in 90%
-  of embryos", "activation of the beta-catenin-TCF signaling pathway"]. This grounds the
+  [source: PMID:11741304 "ventral injection of synthetic WNT2B2 mRNA induced axis duplication in 90% of embryos"] [source: PMID:11741304 "activation of the beta-catenin-TCF signaling pathway"]. This grounds the
   GO:0060070 IDA row.
 - Interacts with FZD4 and FZD5 (by similarity to mouse O70283/chick Q98SN7); forms a soluble
   1:1 complex with afamin/AFM that keeps the lipidated ligand water-soluble and active

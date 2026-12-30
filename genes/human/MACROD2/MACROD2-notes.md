@@ -15,20 +15,20 @@ Full text is cached for PMID:23474712, PMID:28069995 and PMID:31599159. Only abs
 ## Biology
 
 ### Glutamate-linked mono-ADP-ribosyl hydrolase
-- MACROD2 removes glutamate-linked mono-ADP-ribose from PARP1 and PARP10 targets [PMID:23474712 "Our biochemical, structural and modeling analyses identify a conserved family of macrodomains that reverse and antagonize cellular glutamate-linked mono-ADP-ribosylation as mediated by PARP1 and PARP10 and are inactive toward lysine- and arginine-linked mono-ADP-ribosylation."].
-- The independent study used ARTD10 targets, which are modified on acidic side chains. It did not resolve aspartate from glutamate [PMID:23474714 "ADP-ribosyltransferase diphtheria toxin-like 10 (ARTD10, also known as PARP10) mono-ADP-ribosylates acidic side chains"].
+- MACROD2 removes glutamate-linked mono-ADP-ribose from PARP1 and PARP10 targets [source: PMID:23474712 "Our biochemical, structural and modeling analyses identify a conserved family of macrodomains that reverse and antagonize cellular glutamate-linked mono-ADP-ribosylation as mediated by PARP1 and PARP10 and are inactive toward lysine- and arginine-linked mono-ADP-ribosylation."].
+- The independent study used ARTD10 targets, which are modified on acidic side chains. It did not resolve aspartate from glutamate [source: PMID:23474714 "ADP-ribosyltransferase diphtheria toxin-like 10 (ARTD10, also known as PARP10) mono-ADP-ribosylates acidic side chains"].
 - UniProt assigns both the Asp reaction (RHEA:54428) and the Glu reaction (RHEA:58248) from that paper. MACROD1 (Q9BQ69) carries the same pair of reactions.
 
 ### O-acetyl-ADP-ribose deacetylase (secondary)
-- MACROD2 also deacetylates O-acetyl-ADP-ribose [PMID:21257746 "here we demonstrate that the product of the sirtuin reaction OAADPr is a substrate for several related macrodomain proteins: human MacroD1, human MacroD2, Escherichia coli YmdB, and the sirtuin-linked MacroD-like protein from Staphylococcus aureus."].
+- MACROD2 also deacetylates O-acetyl-ADP-ribose [source: PMID:21257746 "here we demonstrate that the product of the sirtuin reaction OAADPr is a substrate for several related macrodomain proteins: human MacroD1, human MacroD2, Escherichia coli YmdB, and the sirtuin-linked MacroD-like protein from Staphylococcus aureus."].
 
 ### Nuclear location and DNA damage response
-- MACROD2 is recruited to DNA lesions [PMID:23474712 "MacroD2 recruitment to DNA-damage sites in vivo shows a role for this enzyme in PARP1-mediated functions at DNA lesions."].
-- After DNA damage it is exported from the nucleus [PMID:28069995 "In U2OS cells, endogenous MacroD2 shows nuclear depletion upon DNA damage induced with 1 hour of etoposide treatment, as revealed by immunofluorescence microscopy"].
-- Loss-of-function evidence [PMID:29880585 "MACROD2 haploinsufficiency alters DNA repair and sensitivity to DNA damage and results in chromosome instability."].
+- MACROD2 is recruited to DNA lesions [source: PMID:23474712 "MacroD2 recruitment to DNA-damage sites in vivo shows a role for this enzyme in PARP1-mediated functions at DNA lesions."].
+- After DNA damage it is exported from the nucleus [source: PMID:28069995 "In U2OS cells, endogenous MacroD2 shows nuclear depletion upon DNA damage induced with 1 hour of etoposide treatment, as revealed by immunofluorescence microscopy"].
+- Loss-of-function evidence [source: PMID:29880585 "MACROD2 haploinsufficiency alters DNA repair and sensitivity to DNA damage and results in chromosome instability."].
 
 ### Brain development (source of the mouse IEP)
-- The mouse annotation rests on expression data only [PMID:17586838 "In situ hybridisation with the mouse orthologue of C20orf133 showed expression mainly in brain, but also in kidney, eye, inner ear, ganglia of the peripheral nervous system and lung."].
+- The mouse annotation rests on expression data only [source: PMID:17586838 "In situ hybridisation with the mouse orthologue of C20orf133 showed expression mainly in brain, but also in kidney, eye, inner ear, ganglia of the peripheral nervous system and lung."].
 
 ## Annotation decisions
 

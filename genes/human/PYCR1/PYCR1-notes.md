@@ -11,14 +11,14 @@ PYCR1 is **pyrroline-5-carboxylate reductase 1**, EC 1.5.1.2, a mitochondrial
 NAD(P)H-dependent oxidoreductase that catalyzes the **last step of proline
 biosynthesis**: reduction of (S)-1-pyrroline-5-carboxylate (P5C) to L-proline.
 
-- [file:human/PYCR1/PYCR1-uniprot.txt "Oxidoreductase that catalyzes the last step in proline"] /
+- [source: file:human/PYCR1/PYCR1-uniprot.txt "Oxidoreductase that catalyzes the last step in proline"] /
   "biosynthesis, which corresponds to the reduction of pyrroline-5-" (CC FUNCTION, lines 238-239).
 - UniProt CATALYTIC ACTIVITY: L-proline + NADP(+) = (S)-1-pyrroline-5-carboxylate + NADPH + 2 H(+)
   (RHEA:14109) and the NAD(+) counterpart (RHEA:14105); EC=1.5.1.2. PhysiologicalDirection is
   right-to-left, i.e. P5C -> proline.
-- UniProt PATHWAY: [file:human/PYCR1/PYCR1-uniprot.txt "Amino-acid biosynthesis; L-proline biosynthesis; L-proline"]
+- UniProt PATHWAY: [source: file:human/PYCR1/PYCR1-uniprot.txt "Amino-acid biosynthesis; L-proline biosynthesis; L-proline"]
   from L-glutamate 5-semialdehyde: step 1/1.
-- Cofactor preference: [file:human/PYCR1/PYCR1-uniprot.txt "concentrations, has higher specific activity in the presence of NADH"]
+- Cofactor preference: [source: file:human/PYCR1/PYCR1-uniprot.txt "concentrations, has higher specific activity in the presence of NADH"]
   (physiologic conditions). Consistent with Reactome using the NADH reaction.
 - GO term IDs verified against current ontology (OLS): GO:0004735 pyrroline-5-carboxylate reductase
   activity; GO:0055129 L-proline biosynthetic process; GO:1902792 pyrroline-5-carboxylate reductase
@@ -26,27 +26,27 @@ biosynthesis**: reduction of (S)-1-pyrroline-5-carboxylate (P5C) to L-proline.
 
 ## Structure / assembly
 
-- Homodecamer = pentamer of dimers. [PMID:16730026 "a decameric architecture with five homodimer subunits"]
+- Homodecamer = pentamer of dimers. [source: PMID:16730026 "a decameric architecture with five homodimer subunits"]
   (first human crystal structure; also mutagenesis of Glu221, Rossmann motif).
-- [PMID:28258219 "PYCR1 forms a concentration-dependent decamer in solution, consistent with the"]
+- [source: PMID:28258219 "PYCR1 forms a concentration-dependent decamer in solution, consistent with the"]
   pentamer-of-dimers assembly (sedimentation velocity + crystallography). This paper corrected the
   earlier mis-assignment of the cofactor site: NADPH binds the N-terminal Rossmann fold, ~25 Å from
   the previously proposed C-terminal site. T238A mutant has decreased P5C reductase activity.
-- Early biochemistry: [PMID:2722838 "suggesting that the native enzyme exists as a 10- to"] 12-mer
+- Early biochemistry: [source: PMID:2722838 "suggesting that the native enzyme exists as a 10- to"] 12-mer
   (human erythrocyte enzyme; NADH vs NADPH kinetics; note this paper argued a possible NADP+-
   generating role in erythrocytes, i.e. proline oxidation direction — a cell-type-specific nuance).
 
 ## Localization
 
 - Mitochondrion / mitochondrial matrix.
-- [PMID:19648921 "an enzyme involved in proline metabolism, localizes to mitochondria"] (co-localization).
-- [PMID:23024808 "are localized in the mitochondria, and primarily involved in the conversion of glutamate to proline"]
+- [source: PMID:19648921 "an enzyme involved in proline metabolism, localizes to mitochondria"] (co-localization).
+- [source: PMID:23024808 "are localized in the mitochondria, and primarily involved in the conversion of glutamate to proline"]
   (subcellular fractionation; PYCR1 & PYCR2 mitochondrial, PYCRL cytoplasmic).
 - Reactome places the reaction in the mitochondrial matrix (R-HSA-70664, TAS).
 
 ## Substrate/route specialization (De Ingeniis 2012, PMID:23024808, full text)
 
-- [PMID:23024808 "PYCR1 contributes primarily to production of proline from glutamate"]; under some
+- [source: PMID:23024808 "PYCR1 contributes primarily to production of proline from glutamate"]; under some
   conditions (no extracellular proline, high ornithine) it can also use the ornithine route, but this
   is unlikely physiological. PYCR2 exclusively glutamate route; PYCRL exclusively ornithine route.
 - NADH-preferring, product-(proline)-inhibited (mitochondrial PYCRs).
@@ -57,17 +57,17 @@ biosynthesis**: reduction of (S)-1-pyrroline-5-carboxylate (P5C) to L-proline.
   progeroid/De Barsy-like. Caused by PYCR1 variants (evidence PubMed:19576563, 19648921, 22052856).
 - [PMID:19648921] (Nat Genet): mutations cause cutis laxa with progeroid features; patient fibroblasts
   show altered mitochondrial morphology, membrane potential, and
-  [PMID:19648921 "increased apoptosis rate upon oxidative stress were evident in fibroblasts from affected individuals"].
+  [source: PMID:19648921 "increased apoptosis rate upon oxidative stress were evident in fibroblasts from affected individuals"].
 
 ## Interactions / non-core roles
 
-- DJ-1/PARK7: [PMID:23743200 "DJ-1 directly bound to PYCR1 in vivo and in"] vitro;
-  [PMID:23743200 "DJ-1 enhanced the enzymatic activity of PYCR1 in vitro"];
-  [PMID:23743200 "DJ-1 and PYCR1 colocalized in mitochondria"];
-  [PMID:23743200 "involved in regulation of mitochondrial membrane potential"];
-  [PMID:23743200 "cells knocked down for DJ-1 and PYCR1 showed lower viability under oxidative stress conditions"]
+- DJ-1/PARK7: [source: PMID:23743200 "DJ-1 directly bound to PYCR1 in vivo and in"] vitro;
+  [source: PMID:23743200 "DJ-1 enhanced the enzymatic activity of PYCR1 in vitro"];
+  [source: PMID:23743200 "DJ-1 and PYCR1 colocalized in mitochondria"];
+  [source: PMID:23743200 "involved in regulation of mitochondrial membrane potential"];
+  [source: PMID:23743200 "cells knocked down for DJ-1 and PYCR1 showed lower viability under oxidative stress conditions"]
   — shared anti-oxidative-stress pathway.
-- ORAOV1/LTO1: [PMID:24930674 "ORAOV1 bound to pyrroline-5-carboxylate reductase (PYCR), which is associated with proline metabolism"]
+- ORAOV1/LTO1: [source: PMID:24930674 "ORAOV1 bound to pyrroline-5-carboxylate reductase (PYCR), which is associated with proline metabolism"]
   and ROS production in esophageal cancer.
 - TNPO2: binary interaction from HuRI interactome (PMID:32296183) — generic protein binding only.
 

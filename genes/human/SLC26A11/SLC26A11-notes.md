@@ -39,21 +39,14 @@ outputs were not consulted.
 ### What is experimentally established on the HUMAN protein
 
 1. Proton-coupled sulfate transport with chloride as counter-substrate, in purified
-   reconstituted SLC26A11ΔC proteoliposomes [PMID:42509233 "These results suggest that
-   sulfate transport is obligatorily coupled to proton transport in the same direction."]
-   [PMID:42509233 "In the most parsimonious model, SLC26A11 is an exchanger that couples the
-   symport of one proton and one sulfate ion (net charge of −1) to the antiport of one
-   chloride ion (net charge of −1)."] Electroneutral. Glu-320 (TM8, unique among human
+   reconstituted SLC26A11ΔC proteoliposomes [source: PMID:42509233 "These results suggest that sulfate transport is obligatorily coupled to proton transport in the same direction."]
+   [source: PMID:42509233 "In the most parsimonious model, SLC26A11 is an exchanger that couples the symport of one proton and one sulfate ion (net charge of −1) to the antiport of one chloride ion (net charge of −1)."] Electroneutral. Glu-320 (TM8, unique among human
    SLC26 members) controls pH-dependent sulfate affinity; E320Q abolishes transport.
 2. Substrate range: thiosulfate, oxalate, selenate strongly compete; oxalate and selenate
    trans-stimulate sulfate efflux (so are likely transported); bicarbonate and phosphate
-   have NO effect [PMID:42509233 "Molybdate, iodide, acetate and chloride inhibited transport
-   to a lesser extent, whereas phosphate and bicarbonate had no effect on SLC26A11ΔC
-   activity."]
+   have NO effect [source: PMID:42509233 "Molybdate, iodide, acetate and chloride inhibited transport to a lesser extent, whereas phosphate and bicarbonate had no effect on SLC26A11ΔC activity."]
 3. Chloride-selective, channel-like conductance gated by the proton:sulfate transport
-   cycle (Sf9 whole-cell patch clamp) [PMID:42509233 "Taken together, our findings suggest
-   that SLC26A11 exhibits two distinct transport functions: electroneutral
-   proton:sulfate/chloride exchange and chloride channel activity."]
+   cycle (Sf9 whole-cell patch clamp) [source: PMID:42509233 "Taken together, our findings suggest that SLC26A11 exhibits two distinct transport functions: electroneutral proton:sulfate/chloride exchange and chloride channel activity."]
 4. Homodimeric cryo-EM structure (nanodiscs), domain-swapped STAS domains, inward-open.
 5. Localization: lysosomal membrane (proteomics PMID:20957757 and cell imaging cited in
    PMID:42509233: "SLC26A11 exclusively localizes to lysosomes in various mammalian cell

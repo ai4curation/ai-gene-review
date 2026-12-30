@@ -21,11 +21,11 @@ and a cardiac form (cAE3/CAE3, N-terminally truncated, 1034 aa) — both express
 
 - **Cl⁻/HCO₃⁻ exchange, plasma membrane, intracellular pH, cardiac AP** — primary SQT7 paper,
   full text available.
-  [PMID:29167417 "SLC4A3) gene, which encodes a Cl,HCO3-exchanger (AE3)"]
-  [PMID:29167417 "The mutation causes reduced surface expression of AE3 and reduced membrane bicarbonate transport."]
-  [PMID:29167417 "Slc4a3 knockdown in zebrafish causes increased cardiac pHi, short QTc, and reduced systolic duration, which is rescued by wildtype but not mutated SLC4A3."]
-  [PMID:29167417 "the surface localization of the mutated protein was significantly reduced compared to the wild-type protein"]
-  [PMID:29167417 "The increased pHi was associated with a reduced APD of the cardiomyocytes"]
+  [source: PMID:29167417 "SLC4A3) gene, which encodes a Cl,HCO3-exchanger (AE3)"]
+  [source: PMID:29167417 "The mutation causes reduced surface expression of AE3 and reduced membrane bicarbonate transport."]
+  [source: PMID:29167417 "Slc4a3 knockdown in zebrafish causes increased cardiac pHi, short QTc, and reduced systolic duration, which is rescued by wildtype but not mutated SLC4A3."]
+  [source: PMID:29167417 "the surface localization of the mutated protein was significantly reduced compared to the wild-type protein"]
+  [source: PMID:29167417 "The increased pHi was associated with a reduced APD of the cardiomyocytes"]
   The R370H variant sits in the conserved E367-TARWIKFEE376 SLC4 motif; the functional assay
   (Fig. 2d/e) measured net base transfer upon Cl⁻ removal/addition in the presence of HCO₃⁻,
   i.e. the coupled Cl⁻/HCO₃⁻ exchange, which is reduced for the mutant — so the IMP on
@@ -34,9 +34,9 @@ and a cardiac form (cAE3/CAE3, N-terminally truncated, 1034 aa) — both express
 
 - **Chloride transport by both isoforms; isoform diversity; heart expression** — cloning paper
   (abstract only; full_text_available: false).
-  [PMID:7923606 "Cl-/HCO3- exchange contributes to regulation of pHi and [Cl-] in cardiac muscle"]
-  [PMID:7923606 "produced increased 36Cl- uptake into the oocytes, confirming the ability of both AE3 isoforms to transport Cl-"]
-  [PMID:7923606 "Northern blot analysis with isoform-specific probes revealed the presence of both cAE3 and bAE3 mRNAs in human heart tissue."]
+  [source: PMID:7923606 "Cl-/HCO3- exchange contributes to regulation of pHi and [Cl-] in cardiac muscle"]
+  [source: PMID:7923606 "produced increased 36Cl- uptake into the oocytes, confirming the ability of both AE3 isoforms to transport Cl-"]
+  [source: PMID:7923606 "Northern blot analysis with isoform-specific probes revealed the presence of both cAE3 and bAE3 mRNAs in human heart tissue."]
 
 - **UniProt curated statements** (ECO:0000269 tied to the two PubMed refs):
   CC FUNCTION "Sodium-independent anion exchanger which mediates the electroneutral exchange

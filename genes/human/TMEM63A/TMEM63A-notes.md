@@ -17,54 +17,35 @@ in the cellular context at rest.
 
 ## Channel function (core, uncontested)
 
-Family-level founding demonstration: [PMID:30382938 "Here, we show that various members of the
-OSCA and TMEM63 family of proteins from plants, flies, and mammals confer mechanosensitivity to
-naïve cells."].
+Family-level founding demonstration: [source: PMID:30382938 "Here, we show that various members of the OSCA and TMEM63 family of proteins from plants, flies, and mammals confer mechanosensitivity to naïve cells."].
 
-Human genetics: [PMID:31587869 "Here we report heterozygous missense mutations in the gene
-encoding the MA ion channel TMEM63A that result in an infantile disorder resembling a
-hypomyelinating leukodystrophy."].
+Human genetics: [source: PMID:31587869 "Here we report heterozygous missense mutations in the gene encoding the MA ion channel TMEM63A that result in an infantile disorder resembling a hypomyelinating leukodystrophy."].
 
 Structure and biophysics, monomeric with a single restricted pore:
-[PMID:37543036 "Functional analyses demonstrated that TMEM63s are bona fide mechanosensitive
-ion channels, characterized by small conductance and high thresholds."] and
-[PMID:37543036 "Here, we uncover an unanticipated monomeric configuration of TMEM63 proteins."].
+[source: PMID:37543036 "Functional analyses demonstrated that TMEM63s are bona fide mechanosensitive ion channels, characterized by small conductance and high thresholds."] and
+[source: PMID:37543036 "Here, we uncover an unanticipated monomeric configuration of TMEM63 proteins."].
 
 In vivo lung physiology, alongside TMEM63B:
-[PMID:38127458 "we show that loss of the mechanosensitive channels TMEM63A and TMEM63B
-(TMEM63A/B) resulted in atelectasis and respiratory failure in mice due to a deficit of
-surfactant secretion"] with the localisation
-[PMID:38127458 "TMEM63A/B were predominantly localized at the limiting membrane of the lamellar
-body (LB), a lysosome-related organelle that stores pulmonary surfactant and ATP in AT2
-cells."].
+[source: PMID:38127458 "we show that loss of the mechanosensitive channels TMEM63A and TMEM63B (TMEM63A/B) resulted in atelectasis and respiratory failure in mice due to a deficit of surfactant secretion"] with the localisation
+[source: PMID:38127458 "TMEM63A/B were predominantly localized at the limiting membrane of the lamellar body (LB), a lysosome-related organelle that stores pulmonary surfactant and ATP in AT2 cells."].
 
 The 2026 Neuron paper is a purely channel-framed account in the cell type where TMEM63A matters
-most: [PMID:41483808 "we identified TMEM63A as a key mechanosensitive channel in
-oligodendrocytes. TMEM63A enabled oligodendrocytes to sense membrane stretch and translate it
-into Ca2+ signals."] with the loss-of-function phenotype
-[PMID:41483808 "In the absence of TMEM63A, developmental myelination was severely impaired with
-shorter and thinner myelin sheaths on large-diameter axons, ectopic myelination of very
-small-diameter axons, and increased sheath retractions."]. (Abstract-only in the cache;
+most: [source: PMID:41483808 "we identified TMEM63A as a key mechanosensitive channel in oligodendrocytes. TMEM63A enabled oligodendrocytes to sense membrane stretch and translate it into Ca2+ signals."] with the loss-of-function phenotype
+[source: PMID:41483808 "In the absence of TMEM63A, developmental myelination was severely impaired with shorter and thinner myelin sheaths on large-diameter axons, ectopic myelination of very small-diameter axons, and increased sheath retractions."]. (Abstract-only in the cache;
 `full_text_available: false`.)
 
 ## The scramblase question for TMEM63A — the `NOT` annotation is sound
 
 GOA carries `NOT|enables GO:0017128 phospholipid scramblase activity`, IDA, PMID:39716028.
 That paper deliberately compared paralogs in a scramblase-null background:
-[PMID:39716028 "We expressed human TMEM63 paralogs, TMEM63B orthologs, and plant OSCA1.1 in
-Tmem63b-deficient mouse pro-B cells and found that vertebrate TMEM63B orthologs exhibit
-scramblase activity at the PM."] — i.e. the activity tracked with TMEM63B orthology, not with
+[source: PMID:39716028 "We expressed human TMEM63 paralogs, TMEM63B orthologs, and plant OSCA1.1 in Tmem63b-deficient mouse pro-B cells and found that vertebrate TMEM63B orthologs exhibit scramblase activity at the PM."] — i.e. the activity tracked with TMEM63B orthology, not with
 family membership.
 
 The 2026 Nat Commun paper appears at first to contradict this, since it reports lipid
-translocation by purified hTMEM63A: [PMID:41617699 "Interestingly, GUVs containing hTMEM63A or
-hTMEM63B also showed a reduction in fluorescence ratio significantly below the negative
-controls."]. But the **same paper states the cellular result agrees with the NOT annotation**:
-[PMID:41617699 "Results from our experimental scrambling assays show that WT TMEM63A
-translocates lipids in GUVs but this is not the case in the cellular context."]. Only when
+translocation by purified hTMEM63A: [source: PMID:41617699 "Interestingly, GUVs containing hTMEM63A or hTMEM63B also showed a reduction in fluorescence ratio significantly below the negative controls."]. But the **same paper states the cellular result agrees with the NOT annotation**:
+[source: PMID:41617699 "Results from our experimental scrambling assays show that WT TMEM63A translocates lipids in GUVs but this is not the case in the cellular context."]. Only when
 force is actively applied does cellular PS exposure appear:
-[PMID:41617699 "We saw a profound increase in PS exposure indicated by annexinV-FITC labeled
-cells in the mTMEM63A expressing group that was not present in untransfected Piezo1"].
+[source: PMID:41617699 "We saw a profound increase in PS exposure indicated by annexinV-FITC labeled cells in the mTMEM63A expressing group that was not present in untransfected Piezo1"].
 
 So the two results are reconcilable, and the reconciliation is about **gating state, not
 identity**: TMEM63A retains the structural capacity to scramble, but under resting cellular
@@ -74,13 +55,10 @@ condition-dependence recorded in the review `reason` and the open question moved
 
 Mechanistically, the V→M latch variants make the same point from the other direction: the
 TMEM63A V53M disease substitution *creates* constitutive scrambling
-[PMID:40480214 "We first found that TMEM63B p.V44M and the homologous TMEM63A p.V53M are
-gain-of-function mutations that do not enhance channel activity but instead evoke constitutive
-lipid scramblase activity."] — which only makes sense if WT TMEM63A does not normally scramble.
+[source: PMID:40480214 "We first found that TMEM63B p.V44M and the homologous TMEM63A p.V53M are gain-of-function mutations that do not enhance channel activity but instead evoke constitutive lipid scramblase activity."] — which only makes sense if WT TMEM63A does not normally scramble.
 
 The authors of that structural work leave the WT question open:
-[PMID:40480214 "A further question is whether the scramblase activity of endogenous WT TMEM63
-channels is associated with physiological functions."].
+[source: PMID:40480214 "A further question is whether the scramblase activity of endogenous WT TMEM63 channels is associated with physiological functions."].
 
 ## Term-choice problems found in the existing annotation set
 

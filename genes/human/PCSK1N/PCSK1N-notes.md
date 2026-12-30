@@ -43,12 +43,10 @@ The original characterization showed that:
 
 - "Purified proSAAS inhibits prohormone convertase 1 activity with an IC50 of 590 nM
   but does not inhibit prohormone convertase 2"
-  [PMID:10632593, "Purified proSAAS inhibits prohormone convertase 1 activity with
-  an IC(50) of 590 n m but does not inhibit prohormone convertase 2"]
+  [source: PMID:10632593 "Purified proSAAS inhibits prohormone convertase 1 activity with an IC(50) of 590 n m but does not inhibit prohormone convertase 2"]
 - "Overexpression of proSAAS in the AtT-20 cells substantially reduces the rate of
   processing of the endogenous prohormone proopiomelanocortin"
-  [PMID:10632593, "Overexpression of proSAAS in the AtT-20 cells substantially
-  reduces the rate of processing of the endogenous prohormone proopiomelanocortin"]
+  [source: PMID:10632593 "Overexpression of proSAAS in the AtT-20 cells substantially reduces the rate of processing of the endogenous prohormone proopiomelanocortin"]
 - Mutagenesis maps the inhibitory determinants to the LLRVKR motif:
   "K->A: Abolishes inhibition of PCSK1" / "R->A: Abolishes inhibition of PCSK1"
   for K243 and R244 [PMID:11435430, UniProt MUTAGEN annotations]
@@ -77,23 +75,20 @@ Hoshino et al. 2014 [PMID:24102330]:
 
 - "We here describe a novel anti-aggregant chaperone function for the
   neuroendocrine protein proSAAS"
-  [PMID:24102330, "We here describe a novel anti-aggregant chaperone function for
-  the neuroendocrine protein proSAAS"]
+  [source: PMID:24102330 "We here describe a novel anti-aggregant chaperone function for the neuroendocrine protein proSAAS"]
 - "In vitro, proSAAS efficiently prevented the fibrillation of Aβ(1-42) at molar
   ratios of 1 : 10, and this anti-aggregation effect was dose dependent. Structure-
   function studies showed that residues 97-180 were sufficient for the anti-
   aggregation function against Aβ"
-  [PMID:24102330, "In vitro, proSAAS efficiently prevented the fibrillation of
-  Aβ(1-42) at molar ratios of 1 : 10..."]
+  [source: PMID:24102330 "In vitro, proSAAS efficiently prevented the fibrillation of Aβ(1-42) at molar ratios of 1 : 10..."]
 - "proSAAS immunoreactivity was highly colocalized with amyloid pathology…
   Immunoreactive proSAAS co-immunoprecipitated with Aβ immunoreactivity in lysates
   from APdE9 mouse brains"
-  [PMID:24102330, "proSAAS immunoreactivity was highly colocalized with amyloid
-  pathology"]
+  [source: PMID:24102330 "proSAAS immunoreactivity was highly colocalized with amyloid pathology"]
 - "inclusion of recombinant proSAAS in the medium of Neuro2a cells, as well as
   lentiviral-mediated proSAAS over-expression, blocked the neurocytotoxic effect
   of Aβ(1-42) in Neuro2a cells"
-  [PMID:24102330, "blocked the neurocytotoxic effect of Aβ(1-42) in Neuro2a cells"]
+  [source: PMID:24102330 "blocked the neurocytotoxic effect of Aβ(1-42) in Neuro2a cells"]
 
 This evidence supports MF **GO:0001540 amyloid-beta binding** and
 **GO:0051787 misfolded protein binding**, plus BP **GO:1905907 negative
@@ -114,18 +109,15 @@ Jarvela et al. 2016 [PMID:27457957]:
 - "proSAAS, widely expressed in neurons throughout the brain, is associated with
   aggregated synuclein deposits in the substantia nigra of patients with Parkinson's
   disease"
-  [PMID:27457957, "associated with aggregated synuclein deposits in the substantia
-  nigra of patients with Parkinson's disease"]
+  [source: PMID:27457957 "associated with aggregated synuclein deposits in the substantia nigra of patients with Parkinson's disease"]
 - "Recombinant proSAAS potently inhibits the fibrillation of α-synuclein in an in
   vitro assay; residues 158-180, containing a largely conserved element, are
   critical to this bioactivity"
-  [PMID:27457957, "Recombinant proSAAS potently inhibits the fibrillation of
-  α-synuclein in an in vitro assay"]
+  [source: PMID:27457957 "Recombinant proSAAS potently inhibits the fibrillation of α-synuclein in an in vitro assay"]
 - "proSAAS-encoding lentivirus blocks α-synuclein-induced cytotoxicity in primary
   cultures of nigral dopaminergic neurons, and recombinant proSAAS blocks
   α-synuclein-induced cytotoxicity in SH-SY5Y cells"
-  [PMID:27457957, "proSAAS-encoding lentivirus blocks α-synuclein-induced
-  cytotoxicity in primary cultures of nigral dopaminergic neurons"]
+  [source: PMID:27457957 "proSAAS-encoding lentivirus blocks α-synuclein-induced cytotoxicity in primary cultures of nigral dopaminergic neurons"]
 
 Lindberg et al. 2022, in vivo extension [PMID:35527562]:
 
@@ -133,14 +125,12 @@ Lindberg et al. 2022, in vivo extension [PMID:35527562]:
   asymmetry caused by unilateral nigral AAV-mediated human aSyn overexpression.
   This was accompanied by significant amelioration of the human aSyn-induced loss
   of both nigral TH-positive cells and striatal TH-positive terminals"
-  [PMID:35527562, "Coinjection of proSAAS-encoding lentivirus profoundly reduced
-  the motor asymmetry…"]
+  [source: PMID:35527562 "Coinjection of proSAAS-encoding lentivirus profoundly reduced the motor asymmetry…"]
 - "Following vagal administration of human aSyn-encoding AAV, the number of human
   aSyn-positive neurites in the pons and caudal midbrain was considerably reduced
   in mice coinjected with proSAAS-, but not GFP-encoding AAV, supporting proSAAS-
   mediated blockade of transsynaptic aSyn transmission"
-  [PMID:35527562, "supporting proSAAS-mediated blockade of transsynaptic aSyn
-  transmission"]
+  [source: PMID:35527562 "supporting proSAAS-mediated blockade of transsynaptic aSyn transmission"]
 
 This supports MF **GO:0051787 misfolded protein binding** (binding aSyn
 aggregates) and BP **GO:1905907 negative regulation of amyloid fibril formation**
@@ -155,18 +145,15 @@ Peinado et al. 2022 [PMID:35549000]:
   exhibits potent chaperone activity against protein aggregation in vitro and
   blocks the cytotoxic effects of amyloid and synuclein oligomers in cell culture
   systems"
-  [PMID:35549000, "exhibits potent chaperone activity against protein aggregation
-  in vitro"]
+  [source: PMID:35549000 "exhibits potent chaperone activity against protein aggregation in vitro"]
 - "expression of proSAAS within the cytoplasm generates dense, membraneless 2 μm
   proSAAS spheres which progressively fuse to form larger spheres, suggesting
   liquid droplet-like properties"
-  [PMID:35549000, "expression of proSAAS within the cytoplasm generates dense,
-  membraneless 2 μm proSAAS spheres"]
+  [source: PMID:35549000 "expression of proSAAS within the cytoplasm generates dense, membraneless 2 μm proSAAS spheres"]
 - "we demonstrate that proSAAS expression results in cytoprotection against
   full-length TDP-43 toxicity in yeast. We conclude that proSAAS can act as a
   functional holdase for TDP-43 via this phase-separation property"
-  [PMID:35549000, "proSAAS can act as a functional holdase for TDP-43 via this
-  phase-separation property"]
+  [source: PMID:35549000 "proSAAS can act as a functional holdase for TDP-43 via this phase-separation property"]
 
 **Important caveat:** the TDP-43-encapsulating sphere phenotype was obtained by
 forcing **non-physiological cytoplasmic** expression of proSAAS (signal peptide

@@ -9,7 +9,7 @@ endolysosomal/secretory-lysosome system [file:human/LAMP1/LAMP1-uniprot.txt].
 The most informative current molecular function is regulation of lysosomal pH:
 LAMP1 and LAMP2 directly interact with TMEM175 and inhibit TMEM175 cation/proton
 channel activity, which facilitates lysosomal acidification and hydrolase
-activity [PMID:37390818 "LAMP-1 and LAMP-2 directly interact with and inhibit the activity of the lysosomal cation channel TMEM175"].
+activity [source: PMID:37390818 "LAMP-1 and LAMP-2 directly interact with and inhibit the activity of the lysosomal cation channel TMEM175"].
 
 The core GO interpretation should therefore keep `GO:0005765 lysosomal membrane`
 as the primary location, accept `GO:0007042 lysosomal lumen acidification`, and
@@ -25,7 +25,7 @@ The node is marked `no_mapping`, so PN membership alone is not evidence for a GO
 annotation. The workbook note says LAMP1 recruits clathrin to tubules during ALR,
 but the locally cached Rong et al. ALR abstract supports clathrin and PI(4,5)P2
 as central ALR components without providing a LAMP1-specific statement
-[PMID:22885770 "clathrin and phosphatidylinositol-4,5-bisphosphate ... regulate ALR"].
+[source: PMID:22885770 "clathrin and phosphatidylinositol-4,5-bisphosphate ... regulate ALR"].
 I am therefore not adding a new ALR/lysosome-organization annotation from the PN
 row alone. Expert follow-up should ask whether the LAMP1-specific clathrin
 recruitment evidence is in figures or supplemental material that should support
@@ -35,22 +35,21 @@ a future annotation.
 
 LAMP1 has a non-core but well-supported role in cytotoxic lymphocyte secretory
 lysosomes. LAMP1 RNAi in NK cells reduces cytotoxicity, disturbs lytic-granule
-movement, and reduces perforin delivery to lytic granules [PMID:23632890
-"LAMP1 silencing causes inhibition of NK-cell cytotoxicity"]. Surface LAMP1 also
+movement, and reduces perforin delivery to lytic granules [source: PMID:23632890 "LAMP1 silencing causes inhibition of NK-cell cytotoxicity"]. Surface LAMP1 also
 protects NK cells from degranulation-associated self-damage by reducing perforin
-binding [PMID:23847195 "Surface CD107a/LAMP-1 protects natural killer cells from degranulation-associated damage"].
+binding "Surface CD107a/LAMP-1 protects natural killer cells from degranulation-associated damage" (PMID:23847195).
 These support NK-cell and cytolytic-granule annotations, but they are not the
 general core function of LAMP1.
 
 LAMP1 also stabilizes the lysosomal polypeptide transporter TAPL/ABCB9. The TAPL
 paper reports LAMP1/LAMP2 as abundant TAPL interactors and shows that TAPL
-half-life is reduced in LAMP-deficient cells [PMID:22641697 "LAMP proteins retain TAPL on the limiting membrane of endosomes"].
+half-life is reduced in LAMP-deficient cells [source: PMID:22641697 "LAMP proteins retain TAPL on the limiting membrane of endosomes"].
 This supports protein stabilization as a secondary process, while generic
 enzyme/protein-binding annotations are not informative.
 
 LAMP1 is a host factor/receptor for Lassa virus entry in acidic endolysosomal
 compartments; this is a valid host-pathogen context but not a normal human core
-function [PMID:24970085 "Lassa virus ... involved a pH-dependent switch to ... LAMP1"].
+function [source: PMID:24970085 "Lassa virus ... involved a pH-dependent switch to ... LAMP1"].
 
 ## Annotation decisions
 

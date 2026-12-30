@@ -5,13 +5,10 @@ cached publications and the UniProt record.
 
 ## Function
 - Voltage-gated channel: open state weakly anion-selective, closed state cation-selective
-  [file:human/VDAC1/VDAC1-uniprot.txt "The open state has a weak anion selectivity whereas the closed state is"];
+  [source: file:human/VDAC1/VDAC1-uniprot.txt "The open state has a weak anion selectivity whereas the closed state is"];
   human VDAC1 expressed in yeast forms VDAC-type channels in bilayers [PMID:8420959].
-- Dimers act as a phospholipid scramblase, independent of channel activity [PMID:38065946 "dimers of human VDAC1
-  and VDAC2 catalyze rapid transbilayer translocation of phospholipids by a mechanism that is unrelated to their
-  channel activity"].
-- Lipid binding (ceramide verified in full text despite the VDAC2-focused title) [PMID:31015432 "indicating that
-  VDAC1 and VDAC2 are genuine mitochondrial CBPs"].
+- Dimers act as a phospholipid scramblase, independent of channel activity [source: PMID:38065946 "dimers of human VDAC1 and VDAC2 catalyze rapid transbilayer translocation of phospholipids by a mechanism that is unrelated to their channel activity"].
+- Lipid binding (ceramide verified in full text despite the VDAC2-focused title) [source: PMID:31015432 "indicating that VDAC1 and VDAC2 are genuine mitochondrial CBPs"].
 - mPTP component with SPG7/PPIF [PMID:26387735]; Parkin substrate setting mitophagy vs apoptosis [PMID:32047033,
   PMID:20098416].
 

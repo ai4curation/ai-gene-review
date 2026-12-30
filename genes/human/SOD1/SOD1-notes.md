@@ -17,65 +17,53 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
 
 ## Metal binding details
 - [source: PMID:17381088 "The apparent thermodynamics of zinc binding to the apoproteins were favorable (Ka > 108 M-1)"] — zinc binding to apo-SOD1; structural/stability role; IDA zinc ion binding.
-- [PMID:17008312 "the likely source of copper for assembly of cytochrome c oxidase (CcO) and
-  superoxide dismutase 1 (Sod1) within the intermembrane space (IMS)"] — copper supply; supports
+- [source: PMID:17008312 "the likely source of copper for assembly of cytochrome c oxidase (CcO) and superoxide dismutase 1 (Sod1) within the intermembrane space (IMS)"] — copper supply; supports
   copper ion binding (IDA). Note: this paper localizes Sod1 metallation to IMS, NOT matrix; the
   GOA "mitochondrial matrix" NAS annotation from this PMID is a misread (the CuL complex is in matrix,
   but SOD1 itself is in IMS/cytosol).
 
 ## Copper chaperone (CCS) / maturation
-- [PMID:9726962 "CCS and SOD1 directly interact in vitro and in vivo and that this interaction is
-  mediated via the homologous domains"] — SOD1 binds its copper chaperone CCS (chaperone binding).
+- [source: PMID:9726962 "CCS and SOD1 directly interact in vitro and in vivo and that this interaction is mediated via the homologous domains"] — SOD1 binds its copper chaperone CCS (chaperone binding).
 - [PMID:30735496] hCCS catalyses SOD1 folding, copper insertion, disulfide formation; structures of
   reaction precursors/intermediates/products. Supports "superoxide dismutase copper chaperone complex"
   (GO:1902694, part_of).
-- [PMID:31292775 "Ccs stably interacts with the cytosolic C-terminal tail of Ctr1 ... This interaction
-  becomes tripartite ... the activation of the target (Sod1) regulates the Ccs·Ctr1 interaction"] —
+- [source: PMID:31292775 "Ccs stably interacts with the cytosolic C-terminal tail of Ctr1 ... This interaction becomes tripartite ... the activation of the target (Sod1) regulates the Ccs·Ctr1 interaction"] —
   SOD1:CCS:Ctr1 heterotrimer; SOD1 activation terminates the interaction. Protein binding (CCS).
-- [PMID:24026195 "both localize to the cytosol and the mitochondrial intermembrane space where they
-  specifically counteract mitochondria-derived superoxide ... CCS1 import parallels SOD1 import"] —
+- [source: PMID:24026195 "both localize to the cytosol and the mitochondrial intermembrane space where they specifically counteract mitochondria-derived superoxide ... CCS1 import parallels SOD1 import"] —
   CCS-dependent oxidation-coupled import of SOD1 into mitochondrial IMS. Supports IMS localization (IDA).
 - [PMID:24567322] DJ-1 (PARK7) is a copper chaperone activating SOD1 — supports SOD activity (IDA) and
   removal of superoxide radicals (IDA), and copper delivery.
 
 ## Subcellular localization
-- Primary: cytosol/cytoplasm. [PMID:1332049 "Cu,Zn-SOD was found widely distributed in the cell cytosol
-  and in the cell nucleus ... Mitochondria and secretory compartments did not label for this protein.
-  ... peroxisomes showed a labeling density slightly less than that of cytoplasm"] — strongly supports
+- Primary: cytosol/cytoplasm. [source: PMID:1332049 "Cu,Zn-SOD was found widely distributed in the cell cytosol and in the cell nucleus ... Mitochondria and secretory compartments did not label for this protein. ... peroxisomes showed a labeling density slightly less than that of cytoplasm"] — strongly supports
   cytosol + nucleus; argues AGAINST mitochondrion/secretory; peroxisome labeling near background.
 - Also nucleus [PMID:22496122, palmitoylation Cys-7 helps nuclear targeting; UniProt SUBCELLULAR LOCATION; not found word for word in our copy: Nucleus {PubMed:22496122}].
 - A minor pool in mitochondrial intermembrane space (IMS), delivered via CCS [PMID:24026195;
   PMID:17008312]. Reactome R-HSA-3777112 SOD1 dismutation in IMS.
 - Secreted/extracellular pool: SOD1 detected extracellularly/in exosomes [PMID:9453566 blood;
   PMID:23533145, PMID:19056867 urinary/prostatic exosomes — HDA proteomics]. Minor, non-core.
-- Plasma membrane colocalization on endocytosis into endothelial cells [PMID:17077646 "Rapid endocytosis
-  of copper-zinc superoxide dismutase into human endothelial cells"].
+- Plasma membrane colocalization on endocytosis into endothelial cells "Rapid endocytosis of copper-zinc superoxide dismutase into human endothelial cells" (PMID:17077646).
 
 ## Oxidative-stress defense / downstream processes
-- [PMID:16790527 "Superoxide dismutases (SODs) represent the first line of defense against oxidative
-  stress ... SOD1 down-regulation ... superoxide increase ... mitochondria were significantly affected
-  with impairment of the mitochondrial transmembrane potential"] — supports removal of superoxide
+- [source: PMID:16790527 "Superoxide dismutases (SODs) represent the first line of defense against oxidative stress ... SOD1 down-regulation ... superoxide increase ... mitochondria were significantly affected with impairment of the mitochondrial transmembrane potential"] — supports removal of superoxide
   radicals (IDA), response to superoxide (IDA), regulation of mitochondrial membrane potential (IMP),
   redundancy of SOD1 in redox homeostasis.
 - [PMID:12551919] CuZn-SOD overexpression modulates hydroperoxide-induced apoptosis in PC-12 — supports
   superoxide metabolic process (IDA); apoptosis effects are downstream/context-specific.
-- [PMID:24140062 "SOD1 is succinylated and that succinylation decreases its activity. SIRT5 binds to,
-  desuccinylates and activates SOD1 ... SOD1-mediated ROS reduction is increased"] — SOD activity (IDA),
+- [source: PMID:24140062 "SOD1 is succinylated and that succinylation decreases its activity. SIRT5 binds to, desuccinylates and activates SOD1 ... SOD1-mediated ROS reduction is increased"] — SOD activity (IDA),
   reactive oxygen species metabolic process (IDA), hydrogen peroxide biosynthesis (product of SOD).
 
 ## Moonlighting / interactions (mostly non-core)
-- [PMID:18219391 "SOD1 is not just a catabolic enzyme, but can also directly regulate NADPH oxidase ...
-  by binding Rac1 and inhibiting its GTPase activity"] — small GTPase binding (Rac1), regulation of
+- [source: PMID:18219391 "SOD1 is not just a catabolic enzyme, but can also directly regulate NADPH oxidase ... by binding Rac1 and inhibiting its GTPase activity"] — small GTPase binding (Rac1), regulation of
   GTPase activity, positive regulation of superoxide anion generation (via Nox). Real but specialized.
-- "depends on direct SOD1-Cn protein interactions occurring in vitro and in vivo." (PMID:17324120) — protein phosphatase 2B (calcineurin) binding. Direct, specialized.
-- [PMID:26643113 "α-synuclein and SOD1 physically interact ... promotes its oligomerization"] —
+- [source: PMID:17324120 "depends on direct SOD1-Cn protein interactions occurring in vitro and in vivo."] — protein phosphatase 2B (calcineurin) binding. Direct, specialized.
+- [source: PMID:26643113 "α-synuclein and SOD1 physically interact ... promotes its oligomerization"] —
   protein binding (disease context).
 - [PMID:12968035] Murr1/COMMD1–Wilson disease protein paper; SOD1 IPI listed in GOA but this paper is
   about copper toxicosis, peripheral. Generic protein binding.
 
 ## ALS / disease (gain-of-function; downstream of core enzyme)
-- [PMID:17504823 "ALS ... linked to mutations of superoxide dismutase type-1 (SOD1), an antioxidant
-  enzyme whose activity is preserved in most mutant forms ... gain of a loss of function"] — ALS is a
+- [source: PMID:17504823 "ALS ... linked to mutations of superoxide dismutase type-1 (SOD1), an antioxidant enzyme whose activity is preserved in most mutant forms ... gain of a loss of function"] — ALS is a
   toxic gain-of-function (misfolding/aggregation), NOT loss of dismutase activity. Localization: wtSOD1
   cytoplasm + nuclei; mutant mainly cytoplasmic.
 - [PMID:24023695] HSJ1/DNAJB2 chaperone reduces mutant SOD1 aggregation in SOD1(G93A) mice — chaperone
@@ -109,9 +97,9 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
 
 ## 2026-11-21 ORGANELLES peroxisome/lysosome batch 1
 
-- Correction to the entries above: PMID:1332049 does not report peroxisome labeling "near background". Its abstract says [PMID:1332049 "In human cells, peroxisomes showed a labeling density slightly less than that of cytoplasm"], i.e. human peroxisomes contain endogenous SOD1 at nearly cytosolic density (immuno-EM). PMC50347 offered no readable full text.
+- Correction to the entries above: PMID:1332049 does not report peroxisome labeling "near background". Its abstract says [source: PMID:1332049 "In human cells, peroxisomes showed a labeling density slightly less than that of cytoplasm"], i.e. human peroxisomes contain endogenous SOD1 at nearly cytosolic density (immuno-EM). PMC50347 offered no readable full text.
 - Rat donor papers traced via QuickGO (P07632): peroxisome IDA PMID:19686298 (UniProt) and lysosome IDA PMID:7096343 (CACAO); both fetched into publications/ (abstract-only).
-- Peroxisome: rat liver peroxisome proteomics found SOD1 and CCS; SOD1 has no PTS and is imported piggyback with PTS1-bearing CCS [PMID:19686298 "CCS-mediated SOD1 import into peroxisomes was abolished by deletion of the SOD domain of CCS, which is required for heterodimer formation."]. All four peroxisome rows (IBA, Ensembl IEA, IDA, ISS) moved from MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE. IBA (PTN002558033) seeds are rat Sod1 and human SOD1, both positive. is_active_in on the IBA queried (WRONG_QUALIFIER, CHECK, SUSPECTED, GO_CENTRAL): neither seed abstract measures activity in peroxisomes. No matrix row: the only import assay is co-overexpression in CHO cells.
-- Lysosome (Ensembl IEA from rat): KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED. The donor authors attribute the 2-8% lysosomal pool to autophagy of cytosolic SOD1 [PMID:7096343 "This increase in lysosomal Cu,Zn-superoxide dismutase upon fasting is consistent with what is known to occur with other soluble cytosolic proteins during autophagy."]. Cargo, not residence.
+- Peroxisome: rat liver peroxisome proteomics found SOD1 and CCS; SOD1 has no PTS and is imported piggyback with PTS1-bearing CCS [source: PMID:19686298 "CCS-mediated SOD1 import into peroxisomes was abolished by deletion of the SOD domain of CCS, which is required for heterodimer formation."]. All four peroxisome rows (IBA, Ensembl IEA, IDA, ISS) moved from MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE. IBA (PTN002558033) seeds are rat Sod1 and human SOD1, both positive. is_active_in on the IBA queried (WRONG_QUALIFIER, CHECK, SUSPECTED, GO_CENTRAL): neither seed abstract measures activity in peroxisomes. No matrix row: the only import assay is co-overexpression in CHO cells.
+- Lysosome (Ensembl IEA from rat): KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED. The donor authors attribute the 2-8% lysosomal pool to autophagy of cytosolic SOD1 [source: PMID:7096343 "This increase in lysosomal Cu,Zn-superoxide dismutase upon fasting is consistent with what is known to occur with other soluble cytosolic proteins during autophagy."]. Cargo, not residence.
 - The same rat paper attributes the apparent mitochondrial SOD1 signal to lysosomal contamination; relevant to the mitochondrion rows in a later pass (not changed here).
 - Description now lists the peroxisomal pool.

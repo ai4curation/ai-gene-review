@@ -2,29 +2,29 @@
 
 ## Identity (authoritative: UniProt)
 - UniProt entry: **Q9UI09**, name **NDUAC_HUMAN**, gene **NDUFA12** (synonym DAP13), 145 aa, human (NCBITaxon:9606).
-  [file:human/NDUFA12/NDUFA12-uniprot.txt "ID   NDUAC_HUMAN"; "GN   Name=NDUFA12; Synonyms=DAP13;"]
+  [source: file:human/NDUFA12/NDUFA12-uniprot.txt "ID NDUAC_HUMAN"] [source: file:human/NDUFA12/NDUFA12-uniprot.txt "Name=NDUFA12; Synonyms=DAP13;"]
 - RecName: "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 12"; AltNames "13 kDa differentiation-associated protein" (hence DAP13), "Complex I-B17.2 / CI-B17.2", "NADH-ubiquinone oxidoreductase subunit B17.2".
-  [file:human/NDUFA12/NDUFA12-uniprot.txt "AltName: Full=13 kDa differentiation-associated protein"; "AltName: Full=Complex I-B17.2"]
+  [source: file:human/NDUFA12/NDUFA12-uniprot.txt "AltName: Full=13 kDa differentiation-associated protein"] [source: file:human/NDUFA12/NDUFA12-uniprot.txt "AltName: Full=Complex I-B17.2"]
 
 ## Core biology
 - **Accessory (supernumerary) subunit of Complex I** (NADH:ubiquinone oxidoreductase), the first enzyme of the mitochondrial respiratory chain (45 subunits in humans). It is a **genuine stable subunit of the mature holoenzyme**, located in the **peripheral (matrix) arm** near the N/Q-module junction. **Non-catalytic** ("believed not to be involved in catalysis").
-  [file:human/NDUFA12/NDUFA12-uniprot.txt "Accessory subunit of the mitochondrial membrane respiratory"; "chain NADH dehydrogenase (Complex I), that is believed not to be"; "involved in catalysis."]
+  [source: file:human/NDUFA12/NDUFA12-uniprot.txt "Accessory subunit of the mitochondrial membrane respiratory"] [source: file:human/NDUFA12/NDUFA12-uniprot.txt "chain NADH dehydrogenase (Complex I), that is believed not to be"] [source: file:human/NDUFA12/NDUFA12-uniprot.txt "involved in catalysis."]
 - Complex I transfers electrons from NADH to the respiratory chain; the immediate electron acceptor is ubiquinone.
-  [file:human/NDUFA12/NDUFA12-uniprot.txt "Complex I functions in the transfer of electrons"; "from NADH to the respiratory chain. The immediate electron acceptor for"]
+  [source: file:human/NDUFA12/NDUFA12-uniprot.txt "Complex I functions in the transfer of electrons"] [source: file:human/NDUFA12/NDUFA12-uniprot.txt "from NADH to the respiratory chain. The immediate electron acceptor for"]
 - **Subcellular location:** mitochondrion inner membrane; peripheral membrane protein; matrix side.
-  [file:human/NDUFA12/NDUFA12-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"; "Matrix side"]
+  [source: file:human/NDUFA12/NDUFA12-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"] [source: file:human/NDUFA12/NDUFA12-uniprot.txt "Matrix side"]
 - **SIMILARITY:** "Belongs to the complex I NDUFA12 subunit family."
-  [file:human/NDUFA12/NDUFA12-uniprot.txt "Belongs to the complex I NDUFA12 subunit family."]
+  [source: file:human/NDUFA12/NDUFA12-uniprot.txt "Belongs to the complex I NDUFA12 subunit family."]
 
 ## NDUFA12 vs NDUFAF2 (do NOT conflate)
 - **NDUFA12 is the mature-enzyme subunit**, NOT the assembly factor. Its paralog **NDUFAF2 (a.k.a. NDUFA12L)** is the assembly factor.
 - In NDUFA12-knockout cells, Complex I assembly is not affected, "probably due to substitution by the NDUFAF2 paralog."
-  [file:human/NDUFA12/NDUFA12-uniprot.txt "In NDUFA12-knockout cells, complex I assembly is not"; "affected, probably due to substitution by the NDUFAF2 paralog."]
+  [source: file:human/NDUFA12/NDUFA12-uniprot.txt "In NDUFA12-knockout cells, complex I assembly is not"] [source: file:human/NDUFA12/NDUFA12-uniprot.txt "affected, probably due to substitution by the NDUFAF2 paralog."]
 - Consequence for BP annotation: unlike many accessory subunits, NDUFA12 is dispensable for *assembly* per se (its slot can be filled by NDUFAF2), so the strongest core BP is electron transport / OXPHOS rather than complex-I assembly. It is nonetheless required for a fully mature, correctly functioning complex, and its loss causes disease (below).
 
 ## Disease
 - **Mitochondrial complex I deficiency, nuclear type 23 (MC1DN23)** [MIM:618244]; autosomal recessive; NDUFA12 mutations are a cause of Leigh syndrome. A truncating variant (60-Arg--Lys-145 del) is documented.
-  [file:human/NDUFA12/NDUFA12-uniprot.txt "Mitochondrial complex I deficiency, nuclear type 23 (MC1DN23)"; PMID:21617257 (Ostergaard et al. 2011, J Med Genet) "Respiratory chain complex I deficiency due to NDUFA12 mutations as a new cause of Leigh syndrome"]
+  [source: file:human/NDUFA12/NDUFA12-uniprot.txt "Mitochondrial complex I deficiency, nuclear type 23 (MC1DN23)"] [source: file:human/NDUFA12/NDUFA12-uniprot.txt "Respiratory chain complex I deficiency due to NDUFA12 mutations as a new cause of Leigh syndrome"] (Ostergaard et al. 2011, J Med Genet) (PMID:21617257)
 
 ## Evidence sources for existing annotations
 - **PMID:12611891** (Murray et al. 2003, JBC) — one-step immunopurification of human Complex I; MS identifies human homologues of 42 polypeptides including "a protein thought to be in differentiation linked processes" (= DAP13/NDUFA12). Basis for IDA part_of Complex I. Abstract-only in cache (full_text_available: false).

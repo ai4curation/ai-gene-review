@@ -14,16 +14,14 @@ site (Asn178). PE 1 (protein-level evidence).
   [file:human/SLC52A1/SLC52A1-uniprot.txt]. Humans cannot synthesize riboflavin and
   obtain it by intestinal absorption.
 - **Transport mechanism / kinetics.** Na+-, potential-, pH-independent facilitated
-  diffusion; KM ~1.38 uM for riboflavin (hRFT1) [PMID:20463145
-  "The apparent"; UniProt "KM=1.38 uM for riboflavin"]. Overexpression of hRFT1
+  diffusion; KM ~1.38 uM for riboflavin (hRFT1) [source: PMID:20463145 "The apparent"] [source: file:human/SLC52A1/SLC52A1-uniprot.txt "KM=1.38 uM for riboflavin"] (UniProt) (PMID:20463145). Overexpression of hRFT1
   increases cellular [3H]riboflavin accumulation; siRNA knockdown decreases uptake
-  [PMID:18632736 "Overexpression of hRFT1 and rRFT1, but not"]. Activity strongly
+  [source: PMID:18632736 "Overexpression of hRFT1 and rRFT1, but not"]. Activity strongly
   inhibited by lumiflavin, weakly by FAD [UniProt ACTIVITY REGULATION].
 - **Localization = plasma membrane; basolateral in polarized epithelia.**
   UniProt SUBCELLULAR LOCATION: Cell membrane, multi-pass. GFP-hRFT1 in HEK-293 =
-  plasma-membrane signal [PMID:18632736 "exhibited a fluorescent"]. In polarized
-  Caco-2/MDCK cells hRFT-1 is mainly basolateral [PMID:21854757 (full text) "the
-  hRFT-1 is mainly expressed at the BLM"], consistent with mediating riboflavin
+  plasma-membrane signal [source: PMID:18632736 "exhibited a fluorescent"]. In polarized
+  Caco-2/MDCK cells hRFT-1 is mainly basolateral [source: PMID:21854757 "the hRFT-1 is mainly expressed at the BLM"] (full text), consistent with mediating riboflavin
   EXIT out of enterocytes toward the bloodstream (hRFT-2/SLC52A3 is the apical
   luminal uptake transporter). So SLC52A1 is not the main apical intestinal uptake
   route; its GO:0016323 basolateral localization is well supported.

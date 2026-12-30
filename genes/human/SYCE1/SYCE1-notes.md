@@ -24,73 +24,36 @@ SYCE1 is a coiled-coil protein of the central element of the synaptonemal comple
 the midline structure in which the N-terminal ends of the SYCP1 transverse filaments from
 the two homologs meet.
 
-- Discovery and location (mouse): [PMID:15944401 "found two proteins localising solely to
-  the central element of the mammalian synaptonemal complex. These new proteins, SYCE1 and
-  CESC1, interact with the transverse filament protein SYCP1, and their localisation to
-  the central element appears to depend on recruitment by SYCP1."] and [PMID:15944401
-  "This suggests a role for SYCE1 and CESC1 in synaptonemal-complex assembly, and perhaps
-  also stability and recombination."]
-- Loss of function (mouse): [PMID:19247432 "Syce1−/− mice are infertile."];
-  [PMID:19247432 "In Syce1−/− cells, although AEs are formed and aligned SCs do not
-  assemble between them as indicated by the absence of continuous SYCP1 staining (Figure
-  2B,D)."]; [PMID:19247432 "Syce1−/− oocytes display very similar defects in chromosome
-  synapsis to males (Figure 2G–H)."] So axial elements form and homologs align without
+- Discovery and location (mouse): [source: PMID:15944401 "found two proteins localising solely to the central element of the mammalian synaptonemal complex. These new proteins, SYCE1 and CESC1, interact with the transverse filament protein SYCP1, and their localisation to the central element appears to depend on recruitment by SYCP1."] and [source: PMID:15944401 "This suggests a role for SYCE1 and CESC1 in synaptonemal-complex assembly, and perhaps also stability and recombination."]
+- Loss of function (mouse): [source: PMID:19247432 "Syce1−/− mice are infertile."];
+  [source: PMID:19247432 "In Syce1−/− cells, although AEs are formed and aligned SCs do not assemble between them as indicated by the absence of continuous SYCP1 staining (Figure 2B,D)."]; [source: PMID:19247432 "Syce1−/− oocytes display very similar defects in chromosome synapsis to males (Figure 2G–H)."] So axial elements form and homologs align without
   SYCE1; what fails is construction of the SC between them.
-- Structure (human protein): [PMID:30607510 "The structural core of SYCE1 is formed by
-  amino acids 25-179, within the N-terminal half of the protein, which mediates SYCE1
-  dimerization."] and [PMID:30607510 "The SYCE1 structure is compatible with it
-  functioning as a physical strut that tethers other components to achieve structural
-  stability of the SC central element."]
-- Partner SIX6OS1 (C14orf39): [PMID:27796301 "Yeast two-hybrid analysis reveals that
-  SIX6OS1 interacts with SYCE1."]; [PMID:32917591 "The N terminus of SIX6OS1 binds and
-  disrupts SYCE1's core dimeric structure to form a 1:1 complex, while their downstream
-  sequences provide a distinct second interface."]; [PMID:32917591 "We conclude that both
-  SYCE1-SIX6OS1 binding interfaces are essential for SC assembly, thus explaining how
-  SYCE1's reported clinical mutations give rise to human infertility."]
-- Partner SYCE3: [PMID:25394919 "Furthermore, we demonstrate that the SYCE3 N-helix
-  interacts with the SYCE1 C-helix, which is another central element component."];
-  [PMID:36635604 "SYCE3 also interacts with CE complexes SYCE1-SIX6OS1 and SYCE2-TEX12,
-  providing a mechanism for their recruitment."]
-- Place in the assembly order: [PMID:32917591 "In this capacity, CE proteins have been
-  categorized as synaptic initiation factors (SYCE3, SYCE1, and SIX6OS1) and elongation
-  factors (SYCE2 and TEX12), of which their disruption leads to complete loss of
-  tripartite SC structure and failure of extension of short SC-like stretches,
-  respectively (10, 11, 16–18)."]; [PMID:17339376 "We show that SC formation can initiate
-  at sites of SYCE1/SYCP1 localization but that these points of initiation cannot be
-  extended in the absence of SYCE2."]
+- Structure (human protein): [source: PMID:30607510 "The structural core of SYCE1 is formed by amino acids 25-179, within the N-terminal half of the protein, which mediates SYCE1 dimerization."] and [source: PMID:30607510 "The SYCE1 structure is compatible with it functioning as a physical strut that tethers other components to achieve structural stability of the SC central element."]
+- Partner SIX6OS1 (C14orf39): [source: PMID:27796301 "Yeast two-hybrid analysis reveals that SIX6OS1 interacts with SYCE1."]; [source: PMID:32917591 "The N terminus of SIX6OS1 binds and disrupts SYCE1's core dimeric structure to form a 1:1 complex, while their downstream sequences provide a distinct second interface."]; [source: PMID:32917591 "We conclude that both SYCE1-SIX6OS1 binding interfaces are essential for SC assembly, thus explaining how SYCE1's reported clinical mutations give rise to human infertility."]
+- Partner SYCE3: [source: PMID:25394919 "Furthermore, we demonstrate that the SYCE3 N-helix interacts with the SYCE1 C-helix, which is another central element component."];
+  [source: PMID:36635604 "SYCE3 also interacts with CE complexes SYCE1-SIX6OS1 and SYCE2-TEX12, providing a mechanism for their recruitment."]
+- Place in the assembly order: [source: PMID:32917591 "In this capacity, CE proteins have been categorized as synaptic initiation factors (SYCE3, SYCE1, and SIX6OS1) and elongation factors (SYCE2 and TEX12), of which their disruption leads to complete loss of tripartite SC structure and failure of extension of short SC-like stretches, respectively (10, 11, 16–18)."]; [source: PMID:17339376 "We show that SC formation can initiate at sites of SYCE1/SYCP1 localization but that these points of initiation cannot be extended in the absence of SYCE2."]
 
 ## Human disease and variant numbering
 
-- Primary ovarian insufficiency (POF12): [PMID:25062452 "A nonsense homozygous mutation
-  (c.613C>T) was identified in the SYCE1 gene in both affected sisters."] The parents and
+- Primary ovarian insufficiency (POF12): [source: PMID:25062452 "A nonsense homozygous mutation (c.613C>T) was identified in the SYCE1 gene in both affected sisters."] The parents and
   three brothers were heterozygous; no homozygous male was in the family.
-- Non-obstructive azoospermia (SPGF15): [PMID:25899990 "The two patients were homozygous
-  for a splice site mutation in SYCE1 which resulted in retention of intron three in the
-  cDNA and premature stop codon."] and [PMID:25899990 "Immunostaining of patient's
-  testicular tissue with anti-Syce1 antibody revealed an undetectable level of Syce1."];
-  a second family: [PMID:31916078 "A novel splice site mutation c.375-2A > G in SYCE1 that
-  is thought to be the cause of azoospermia was identified."]
+- Non-obstructive azoospermia (SPGF15): [source: PMID:25899990 "The two patients were homozygous for a splice site mutation in SYCE1 which resulted in retention of intron three in the cDNA and premature stop codon."] and [source: PMID:25899990 "Immunostaining of patient's testicular tissue with anti-Syce1 antibody revealed an undetectable level of Syce1."];
+  a second family: [source: PMID:31916078 "A novel splice site mutation c.375-2A > G in SYCE1 that is thought to be the cause of azoospermia was identified."]
 - Both mouse knockout sexes are infertile, so POF12 and SPGF15 are the same recessive
   loss of function seen in women and in men, not two mechanisms.
 - **Numbering.** c.613C>T is numbered on the shorter transcript (UniProt isoform 2, which
   lacks residues 1-36). On the displayed 351-residue sequence the same change is
-  c.721C>T, p.Gln241*: [PMID:32402064 "SYCE1 c.721C>T (former c.613C>T)"] and
-  [PMID:32917591 "The POF mutation c.613C>T generates a premature stop codon (p.Gln241*)
-  to give a truncated product of amino acids 1 to 240, relative to the canonical
-  351–amino acid isoform (Fig. 1B) (41)."] Checked against the UniProt sequence:
+  c.721C>T, p.Gln241*: [source: PMID:32402064 "SYCE1 c.721C>T (former c.613C>T)"] and
+  [source: PMID:32917591 "The POF mutation c.613C>T generates a premature stop codon (p.Gln241*) to give a truncated product of amino acids 1 to 240, relative to the canonical 351–amino acid isoform (Fig. 1B) (41)."] Checked against the UniProt sequence:
   residue 241 of Q8N0S2 is Gln, residue 205 is Thr.
 - **Two mouse models of the same human allele disagree on mechanism.** One finds the
-  truncated protein: [PMID:32917591 "Analysis of SYCE1 expression in the testis of
-  Syce1POF/POF mice confirmed the presence of Syce1 transcript and a protein product of
-  the correct molecular weight, albeit at reduced levels in comparison with WT"]. The
-  other does not: [PMID:32402064 "No SYCE1 protein was detected in homozygous mutants and
-  Syce1 transcript level was highly diminished, suggesting transcript degradation as the
-  basis of the infertility mechanism."] Either way the outcome is failed synapsis, but
+  truncated protein: [source: PMID:32917591 "Analysis of SYCE1 expression in the testis of Syce1POF/POF mice confirmed the presence of Syce1 transcript and a protein product of the correct molecular weight, albeit at reduced levels in comparison with WT"]. The
+  other does not: [source: PMID:32402064 "No SYCE1 protein was detected in homozygous mutants and Syce1 transcript level was highly diminished, suggesting transcript degradation as the basis of the infertility mechanism."] Either way the outcome is failed synapsis, but
   "truncated SYCE1 that has lost its second SIX6OS1 interface" and "no SYCE1 because the
   transcript is degraded" are different statements of the disease mechanism. The
   c.197-2A>G allele modelled in mouse also gave no detectable protein
-  [PMID:39909494 "SYCE1 protein was not detected and Syce1 transcript presented minimal
-  levels, suggesting transcript degradation underlying the infertility mechanism."]
+  [source: PMID:39909494 "SYCE1 protein was not detected and Syce1 transcript presented minimal levels, suggesting transcript degradation underlying the infertility mechanism."]
 
 ## Annotation decisions
 

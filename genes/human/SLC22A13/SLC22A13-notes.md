@@ -6,8 +6,7 @@ cation transporter family (TC 2.A.1.19). Chromosome 3p21.3.
 ## Identity and nomenclature
 - Originally cloned as **ORCTL3** (organic cation transporter-like 3) / OCTL1 by homology
   to organic cation transporters [PMID:10072596]. Functionally re-characterized and renamed
-  **hOAT10** (organic anion transporter 10) once anion transport was shown [PMID:18411268
-  "Hence, hORCTL3 is an organic anion transporter, and we renamed it hOAT10"].
+  **hOAT10** (organic anion transporter 10) once anion transport was shown [source: PMID:18411268 "Hence, hORCTL3 is an organic anion transporter, and we renamed it hOAT10"].
 
 ## Core molecular function: apical renal anion antiporter
 - **Na+-independent organic anion/anion exchanger (antiporter).** Takes up nicotinate, urate,
@@ -20,12 +19,9 @@ cation transporter family (TC 2.A.1.19). Chromosome 3p21.3.
 - **High-affinity nicotinate transporter** [source: PMID:18411268 "hORCTL3-expressing Xenopus laevis oocytes showed uptake of [(3)H]nicotinate, [(3)H]p-aminohippurate, and [(14)C]urate."] [source: PMID:18411268 "Nicotinate transport by hOAT10 ... saturable with Michaelis constants (K(m)) of 22 and 44 microm ... hOAT10 may be the molecular equivalent of the postulated high affinity nicotinate transporter in kidneys and intestine"]. Km ~22 µM (oocytes), ~44-48 µM (Caco-2).
 - **Urate transporter** (low-affinity): Km 558 µM (pH 6.4) [PMID:35462902]; urate uptake
   trans-stimulated by L-lactate, pyrazinoate, nicotinate; urate(-)/glutathione exchange
-  detected [PMID:18411268 "hOAT10-mediated [(14)C]urate uptake was elevated by an exchange with
-  l -lactate, pyrazinoate, and nicotinate. Surprisingly, we have detected urate(-)/glutathione
-  exchange by hOAT10"]. Cyclosporine A enhanced urate uptake (molecular basis for CsA-induced
+  detected [source: PMID:18411268 "hOAT10-mediated [(14)C]urate uptake was elevated by an exchange with l -lactate, pyrazinoate, and nicotinate. Surprisingly, we have detected urate(-)/glutathione exchange by hOAT10"]. Cyclosporine A enhanced urate uptake (molecular basis for CsA-induced
   hyperuricemia).
-- **Orotate transporter** [PMID:35144162 "human OAT10 has been demonstrated to operate for
-  orotate transport"]. Biphasic kinetics (high-affinity Km 36.3 µM; low-affinity Km 3.65 µM per
+- **Orotate transporter** [source: PMID:35144162 "human OAT10 has been demonstrated to operate for orotate transport"]. Biphasic kinetics (high-affinity Km 36.3 µM; low-affinity Km 3.65 µM per
   UniProt note) and Cl−-dependent; "Orotate transport by OAT10 was found to be kinetically
   saturable with a biphasic characteristic and dependent on Cl-." The rat ortholog does NOT
   transport orotate (species difference). No specific GO term exists for orotate transport
@@ -39,14 +35,10 @@ cation transporter family (TC 2.A.1.19). Chromosome 3p21.3.
 
 ## Physiology: renal urate reabsorption and gout
 - OAT10 acts as a **renal urate re-absorber** on the apical membrane, a URAT1-like role
-  [PMID:35462902 title "OAT10/SLC22A13 Acts as a Renal Urate Re-Absorber"; "our data indicate
-  that OAT10 is involved in the renal urate reabsorption in renal proximal tubules from urine"].
+  [source: PMID:35462902 "OAT10/SLC22A13 Acts as a Renal Urate Re-Absorber"] (title) [source: PMID:35462902 "our data indicate that OAT10 is involved in the renal urate reabsorption in renal proximal tubules from urine"].
 - The dysfunctional missense variant **R377C (rs117371763; c.1129C>T)** is an almost-null urate
   transporter and is associated with **lower gout risk** (OR=0.67) and lower serum urate
-  [PMID:31780526 "the urate transport activity of R377C variant-expressing cells was close to
-  that of mock cells, demonstrating that this variant disrupts OAT10's function as a urate
-  transporter"; "we conclude that OAT10 is a urate reabsorption transporter on the apical side
-  of the renal proximal tubular cells"]. R377C has no effect on protein level or localization.
+  [source: PMID:31780526 "the urate transport activity of R377C variant-expressing cells was close to that of mock cells, demonstrating that this variant disrupts OAT10's function as a urate transporter"] [source: PMID:31780526 "we conclude that OAT10 is a urate reabsorption transporter on the apical side of the renal proximal tubular cells"]. R377C has no effect on protein level or localization.
 - OAT10 is a potential urate-lowering drug target; inhibited by losartan and lesinurad
   [PMID:35462902].
 - UniProt: "Shows similar transport characteristics as the urate/orotate renal antiporter

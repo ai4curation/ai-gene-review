@@ -26,7 +26,7 @@ coproporphyrinogen III (plus 4 CO2), in the **cytosol**.
   structures with coproporphyrinogen I and III products.
 - [PMID:11719352] — 12 F-PCT mutations characterized; recombinant mutant activities 29–94%
   of normal; crystal structures of 3 mutants; confirms enzymatic activity (IDA).
-- [PMID:21668429 "Hepatoerythropoietic porphyria (HEP) is a rare form of porphyria that results from a deficient activity of the heme biosynthetic enzyme uroporphyrinogen decarboxylase (UROD)"]
+- [source: PMID:21668429 "Hepatoerythropoietic porphyria (HEP) is a rare form of porphyria that results from a deficient activity of the heme biosynthetic enzyme uroporphyrinogen decarboxylase (UROD)"]
   — G170D HEP variant; recombinant UROD purified and assayed on uroporphyrinogen I and III
   (IDA for activity).
 - [source: PMID:11069625 "deficiency of hepatic uroporphyrin- ogen decarboxylase activity"] — F-PCT

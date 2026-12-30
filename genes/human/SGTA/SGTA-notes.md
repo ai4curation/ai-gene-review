@@ -10,17 +10,17 @@ it acts upstream of / together with the BAG6 complex and the ASNA1/TRC40 (GET) p
 to deliver TA proteins to the ER, and it antagonizes BAG6-mediated ubiquitination/triage
 to the proteasome (a maturation-vs-degradation rheostat).
 
-- [file:human/SGTA/SGTA-uniprot.txt "FUNCTION: Co-chaperone that binds misfolded and hydrophobic patches-containing client proteins in the cytosol. Mediates their targeting to the endoplasmic reticulum but also regulates their sorting to the proteasome when targeting fails"]
-- [file:human/SGTA/SGTA-uniprot.txt "Functions upstream of the BAG6 complex and ASNA1, binding more rapidly the transmembrane domain of newly synthesized proteins"]
-- [file:human/SGTA/SGTA-uniprot.txt "collaborates with the BAG6 complex to maintain hydrophobic substrates in non-ubiquitinated states"]
-- [file:human/SGTA/SGTA-uniprot.txt "Competes with RNF126 for interaction with BAG6, preventing the ubiquitination of client proteins associated with the BAG6 complex"]
-- [file:human/SGTA/SGTA-uniprot.txt "Binds directly to HSC70 and HSP70 and regulates their ATPase activity"]
+- [source: file:human/SGTA/SGTA-uniprot.txt "FUNCTION: Co-chaperone that binds misfolded and hydrophobic patches-containing client proteins in the cytosol. Mediates their targeting to the endoplasmic reticulum but also regulates their sorting to the proteasome when targeting fails"]
+- [source: file:human/SGTA/SGTA-uniprot.txt "Functions upstream of the BAG6 complex and ASNA1, binding more rapidly the transmembrane domain of newly synthesized proteins"]
+- [source: file:human/SGTA/SGTA-uniprot.txt "collaborates with the BAG6 complex to maintain hydrophobic substrates in non-ubiquitinated states"]
+- [source: file:human/SGTA/SGTA-uniprot.txt "Competes with RNF126 for interaction with BAG6, preventing the ubiquitination of client proteins associated with the BAG6 complex"]
+- [source: file:human/SGTA/SGTA-uniprot.txt "Binds directly to HSC70 and HSP70 and regulates their ATPase activity"]
 - [file:human/SGTA/SGTA-uniprot.txt; not found word for word: SUBUNIT: Homodimer. ... Interacts (via TPR repeats) with HSP90AA1. ... Interacts (via TPR repeats) with HSPA8/Hsc70; the interaction is direct. Interacts with BAG6 (via ubiquitin-like domain)]
-- [file:human/SGTA/SGTA-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus."]
-- [file:human/SGTA/SGTA-uniprot.txt "SIMILARITY: Belongs to the SGT family."]
+- [source: file:human/SGTA/SGTA-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus."]
+- [source: file:human/SGTA/SGTA-uniprot.txt "SIMILARITY: Belongs to the SGT family."]
 
 ## BAG6 antagonism (PMID:23129660, Leznicki & High 2012)
-- [PMID:23129660 "SGTA actively promotes the deubiquitination of mislocalized proteins that are already covalently modified, thus reversing the actions of BAG6 and inhibiting its capacity to promote substrate-specific degradation."]
+- [source: PMID:23129660 "SGTA actively promotes the deubiquitination of mislocalized proteins that are already covalently modified, thus reversing the actions of BAG6 and inhibiting its capacity to promote substrate-specific degradation."]
 
 ## GO annotation review (goa.tsv)
 Partner map: P07900=HSP90AA1; P08238=HSP90AB1; O95816=BAG6; P46379=BAG6; P11441=UBL4A

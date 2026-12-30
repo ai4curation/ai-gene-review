@@ -12,13 +12,8 @@ probably SUMO4. It mediates ATP-dependent activation of SUMO proteins followed b
 formation of a thioester bond between a SUMO protein and a conserved active site cysteine
 residue on UBA2/SAE2." and that the pair "corresponds to the two domains that are encoded
 on a single polypeptide chain in ubiquitin-activating enzyme E1". The enzyme was
-identified as the SUMO-1 activating enzyme by two groups in 1999 [PMID:10187858, "In
-vitro, recombinant SAE1/SAE2 (SUMO-1-activating enzyme) was capable of catalyzing the
-ATP-dependent formation of a thioester linkage between SUMO-1 and SAE2."; PMID:9920803,
-"In this complex, hUba2 bound SUMO-1 and this complex had the activity of the SUMO-1
-activating enzyme."]. Reactome models the two steps separately, placing both in the
-nucleoplasm [Reactome:R-HSA-2990833, "The UBA2:SAE1 complex catalyzes the formation of a
-thioester bond between SUMO1 and cysteine-173 of UBA2"; Reactome:R-HSA-2993780].
+identified as the SUMO-1 activating enzyme by two groups in 1999 [source: PMID:10187858 "In vitro, recombinant SAE1/SAE2 (SUMO-1-activating enzyme) was capable of catalyzing the ATP-dependent formation of a thioester linkage between SUMO-1 and SAE2."] [source: PMID:9920803 "In this complex, hUba2 bound SUMO-1 and this complex had the activity of the SUMO-1 activating enzyme."]. Reactome models the two steps separately, placing both in the
+nucleoplasm [source: Reactome:R-HSA-2990833 "The UBA2:SAE1 complex catalyzes the formation of a thioester bond between SUMO1 and cysteine-173 of UBA2"] (Reactome:R-HSA-2993780).
 
 ## enables vs contributes_to for this subunit
 

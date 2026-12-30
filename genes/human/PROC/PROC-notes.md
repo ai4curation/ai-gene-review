@@ -34,31 +34,31 @@ All GOA-cited papers except PMID:32296183 are abstract-only in the cache.
 
 - Thrombin bound to thrombomodulin cleaves the activation peptide on the endothelial surface;
   EPCR binding of the protein C Gla domain lowers the apparent Km.
-  [PMID:8816778 "These data indicate that the protein C activation complex involves protein C, thrombin, thrombomodulin, and EPCR."]
-  [PMID:15005336 "Activation of protein C is achieved on the surface of endothelial cells by thrombin bound to the membrane protein thrombomodulin."]
+  [source: PMID:8816778 "These data indicate that the protein C activation complex involves protein C, thrombin, thrombomodulin, and EPCR."]
+  [source: PMID:15005336 "Activation of protein C is achieved on the surface of endothelial cells by thrombin bound to the membrane protein thrombomodulin."]
 - Glycosylation at Asn313 slows activation; T315A removes the sequon and raises the Vmax of
-  activation by thrombin-TM four- to fivefold [PMID:25651845 "its elimination significantly (∼four- to fivefold) improves the maximum velocity of PC activation by the thrombin-TM complex"].
+  activation by thrombin-TM four- to fivefold [source: PMID:25651845 "its elimination significantly (∼four- to fivefold) improves the maximum velocity of PC activation by the thrombin-TM complex"].
 - Na+ and Ca2+ sites in the protease domain raise catalytic efficiency ~110-fold
-  [PMID:12029084 "Sodium-occupied APC has approximately 100-fold increased catalytic efficiency"].
+  [source: PMID:12029084 "Sodium-occupied APC has approximately 100-fold increased catalytic efficiency"].
 
 ### Anticoagulant activity (core)
 
 - APC inactivates membrane-bound FVa by cleaving the heavy chain at Arg506 then Arg306 (Arg679 minor)
-  [PMID:7989361 "Our data demonstrate that inactivation of human factor V and human factor Va only occurs in the presence of a membrane surface after cleavage at Arg306."].
+  [source: PMID:7989361 "Our data demonstrate that inactivation of human factor V and human factor Va only occurs in the presence of a membrane surface after cleavage at Arg306."].
 - Membrane binding through the Gla domain is required for the Arg306 cleavage
-  [PMID:8043858 "impairs membrane binding of human APC, which in turn is required for cleavage of factor Va at Arg306 and inactivation of the cofactor"].
+  [source: PMID:8043858 "impairs membrane binding of human APC, which in turn is required for cleavage of factor Va at Arg306 and inactivation of the cofactor"].
 - APC inactivates FVIIIa by cleaving Arg336 and Arg562
-  [PMID:1939075 "Human factor VIII and factor VIIIa were proteolytically inactivated by activated protein C."].
-- Protein S (and FV) are cofactors [PMID:15005336 "Vitamin K-dependent protein S stimulates the APC-mediated regulation of coagulation."].
+  [source: PMID:1939075 "Human factor VIII and factor VIIIa were proteolytically inactivated by activated protein C."].
+- Protein S (and FV) are cofactors [source: PMID:15005336 "Vitamin K-dependent protein S stimulates the APC-mediated regulation of coagulation."].
 - Deficiency causes venous thrombosis (THPH3/THPH4) and neonatal purpura fulminans [PMID:25618265].
 
 ### Cytoprotective signalling
 
 - EPCR-bound APC cleaves PAR1 on endothelial cells
-  [PMID:12052963 "Activated PC (APC) was shown to use the endothelial cell PC receptor (EPCR) as a coreceptor for cleavage of protease activated receptor 1 (PAR1) on endothelial cells."].
+  [source: PMID:12052963 "Activated PC (APC) was shown to use the endothelial cell PC receptor (EPCR) as a coreceptor for cleavage of protease activated receptor 1 (PAR1) on endothelial cells."].
 - APC cleaves PAR1 at Arg46 (non-canonical) as well as Arg41; the Arg46-generated tethered ligand
   (TR47) drives beta-arrestin-2 biased cytoprotective signalling (Akt, Rac1, barrier stabilisation)
-  [PMID:23149848 "Biochemical studies of APC's protease specificity showed that APC cleaved PAR1 sequences at both Arg41 and Arg46."].
+  [source: PMID:23149848 "Biochemical studies of APC's protease specificity showed that APC cleaved PAR1 sequences at both Arg41 and Arg46."].
 - Downstream effects: anti-apoptotic (p53 inhibition in brain endothelium, EPCR and PAR1 dependent)
   [PMID:12563316], anti-inflammatory and endothelial barrier protection [PMID:25651845; UniProt FUNCTION].
   These are consequences of the PAR1 signalling, kept non-core in the review.

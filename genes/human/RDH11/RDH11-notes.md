@@ -13,19 +13,18 @@ retinol dehydrogenase** of the short-chain dehydrogenase/reductase (SDR) family
 - Enzyme classification EC=1.1.1.300; catalyzes all-trans-retinol + NADP(+) =
   all-trans-retinal + NADPH + H(+) (Rhea:RHEA:25033), plus the 11-cis (RHEA:54912),
   9-cis (RHEA:54916) and 13-cis (RHEA:54920) reactions
-  [file:human/RDH11/RDH11-uniprot.txt "EC=1.1.1.300"].
+  [source: file:human/RDH11/RDH11-uniprot.txt "EC=1.1.1.300"].
 - Function: "Retinol dehydrogenase with a clear preference for NADP. Displays high
   activity towards 9-cis, 11-cis and all-trans-retinol, and to a lesser extent on
-  13-cis-retinol" [file:human/RDH11/RDH11-uniprot.txt "Retinol dehydrogenase with a
-  clear preference for NADP."].
+  13-cis-retinol" [source: file:human/RDH11/RDH11-uniprot.txt "Retinol dehydrogenase with a clear preference for NADP."].
 - The physiologically dominant direction is **reduction** of retinaldehyde to retinol:
   the enzyme is "approximately 50-fold more efficient for the reduction of
   all-trans-retinal than for the oxidation of all-trans-retinol"
-  [PMID:12036956 "The enzyme is approximately 50-fold more efficient for the reduction of all-trans-retinal than for the oxidation of all-trans-retinol."]. Kinetics favor NADP(H): "with at
+  [source: PMID:12036956 "The enzyme is approximately 50-fold more efficient for the reduction of all-trans-retinal than for the oxidation of all-trans-retinol."]. Kinetics favor NADP(H): "with at
   least an 800-fold lower apparent K(m) values for NADP+ and NADPH versus NAD+ and NADH
-  as cofactors" [PMID:12036956 "with at least an 800-fold lower apparent K(m) values for NADP+ and NADPH versus NAD+ and NADH"].
+  as cofactors" [source: PMID:12036956 "with at least an 800-fold lower apparent K(m) values for NADP+ and NADPH versus NAD+ and NADH"].
 - No steroid dehydrogenase activity: "Has no dehydrogenase activity towards steroid"
-  [file:human/RDH11/RDH11-uniprot.txt "Has no dehydrogenase"].
+  [source: file:human/RDH11/RDH11-uniprot.txt "Has no dehydrogenase"].
 - NADP binding site: BINDING 48..54 /ligand="NADP(+)"; catalytic proton acceptor
   ACT_SITE 202 [file:human/RDH11/RDH11-uniprot.txt].
 
@@ -48,7 +47,7 @@ short-chain aldehydes "including nonanal and 4-hydroxy-2-nonenal" and also retin
 is much weaker on these toxic aldehydes than mouse — UniProt CAUTION: "In contrast to
 mouse, human RDH11 exhibits little or no activity towards toxic lipid peroxidation
 products, such as nonanal or 4-hydroxy-nonenal"
-[file:human/RDH11/RDH11-uniprot.txt "In contrast to"]. So the "cellular detoxification of
+[source: file:human/RDH11/RDH11-uniprot.txt "In contrast to"]. So the "cellular detoxification of
 aldehyde" (GO:0110095) and generic "aldehyde dehydrogenase (NADP+)" annotations
 originate from the mouse ortholog and are, at best, weakly supported for the human gene.
 Note that GO:0033721 aldehyde dehydrogenase (NADP+) activity is defined as aldehyde ->
@@ -60,8 +59,8 @@ wrong-reaction over-annotation.
 
 Endoplasmic reticulum membrane; single-pass type II membrane protein (N-terminal
 signal-anchor TM 1..21, cytoplasmic catalytic domain 22..318)
-[file:human/RDH11/RDH11-uniprot.txt "Endoplasmic reticulum membrane"]. Localization to
-the ER shown experimentally [PMID:12036956 "localizes to the endoplasmic reticulum."].
+[source: file:human/RDH11/RDH11-uniprot.txt "Endoplasmic reticulum membrane"]. Localization to
+the ER shown experimentally [source: PMID:12036956 "localizes to the endoplasmic reticulum."].
 IEA (Ensembl) also assigns photoreceptor inner segment (GO:0001917) — from the mouse
 ortholog; consistent with retinal expression but not experimentally shown for the human
 protein in the cached literature.
@@ -80,7 +79,7 @@ this paper axis (SELENOF O60613) and the BioPlex AP-MS studies (UBAC1 Q9BSL1).
 
 Biallelic RDH11 nonsense mutations cause "Retinal dystrophy, juvenile cataracts, and
 short stature syndrome (RDJCSS)" [MIM:616108]
-[file:human/RDH11/RDH11-uniprot.txt "Retinal dystrophy, juvenile cataracts, and"];
+[source: file:human/RDH11/RDH11-uniprot.txt "Retinal dystrophy, juvenile cataracts, and"];
 originally reported by PMID:24916380 (a new syndrome with retinitis pigmentosa caused by
 nonsense mutations in RDH11).
 

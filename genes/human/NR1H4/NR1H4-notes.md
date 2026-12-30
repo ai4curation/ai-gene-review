@@ -34,17 +34,10 @@ DNA-binding specificity, from the curated record:
 Two back-to-back 1999 *Science* papers established bile acids as the endogenous
 ligands, and both are the `IDA` reference for the MF terms in GOA.
 
-- [PMID:10334992 "bile acids are physiological ligands for the farnesoid X
-  receptor"] — and in the same abstract, the output: [PMID:10334992 "FXR
-  repressed transcription of the gene encoding cholesterol 7alpha-hydroxylase,
-  which is the rate-limiting enzyme in bile acid synthesis, and activated the
-  gene encoding intestinal bile acid-binding protein"]. Both halves of the
+- [source: PMID:10334992 "bile acids are physiological ligands for the farnesoid X receptor"] — and in the same abstract, the output: [source: PMID:10334992 "FXR repressed transcription of the gene encoding cholesterol 7alpha-hydroxylase, which is the rate-limiting enzyme in bile acid synthesis, and activated the gene encoding intestinal bile acid-binding protein"]. Both halves of the
   feedback loop are in that one sentence: CYP7A1 down, FABP6/I-BABP up.
-- [PMID:10334993 "Physiological concentrations of free and conjugated
-  chenodeoxycholic acid, lithocholic acid, and deoxycholic acid activated the
-  farnesoid X receptor"], acting through coactivator recruitment:
-  [PMID:10334993 "these bile acids and their conjugates modulated interaction of
-  FXR with a peptide derived from steroid receptor coactivator 1"].
+- [source: PMID:10334993 "Physiological concentrations of free and conjugated chenodeoxycholic acid, lithocholic acid, and deoxycholic acid activated the farnesoid X receptor"], acting through coactivator recruitment:
+  [source: PMID:10334993 "these bile acids and their conjugates modulated interaction of FXR with a peptide derived from steroid receptor coactivator 1"].
 
 CDCA is the most potent of these, which is why GOA carries both the general
 `GO:0032052 bile acid binding` and the specific `GO:1902122 chenodeoxycholic
@@ -77,10 +70,7 @@ BA synthesis, also `By similarity`.
 > In the intestine activates FGF19 expression and secretion leading to hepatic
 > CYP7A1 repression — `file:human/NR1H4/NR1H4-uniprot.txt` CC FUNCTION
 
-The primary result: [PMID:12815072 "We demonstrate that FXR directly regulates
-expression of fibroblast growth factor-19"] and [PMID:12815072 "FGF-19 strongly
-suppresses expression of CYP7A1 in primary cultures of human hepatocytes and
-mouse liver through a c-Jun N-terminal kinase (JNK)-dependent pathway"]. Human
+The primary result: [source: PMID:12815072 "We demonstrate that FXR directly regulates expression of fibroblast growth factor-19"] and [source: PMID:12815072 "FGF-19 strongly suppresses expression of CYP7A1 in primary cultures of human hepatocytes and mouse liver through a c-Jun N-terminal kinase (JNK)-dependent pathway"]. Human
 hepatocytes and mouse liver in the same sentence — so an evidence item quoting
 it needs care over which organism the quoted clause covers.
 
@@ -120,17 +110,14 @@ Relevant because this is where FXR activity reaches LDL and cholesterol, and
 where the GOA terms are the least comfortable fit.
 
 - `GO:0010988 regulation of low-density lipoprotein particle clearance` (IDA,
-  PMID:12660231) rests on SDC1 induction: [PMID:12660231 "resulted in both
-  induction of SDC1 mRNA and enhanced binding, internalization, and degradation
-  of low density lipoprotein"]. Human hepatocytes, agonist-driven (CDCA and
+  PMID:12660231) rests on SDC1 induction: [source: PMID:12660231 "resulted in both induction of SDC1 mRNA and enhanced binding, internalization, and degradation of low density lipoprotein"]. Human hepatocytes, agonist-driven (CDCA and
   GW4064). The same paper reports the effect is **isoform-specific** — only the
   FXR isoforms lacking the four-amino-acid hinge insert activated the SDC1
   promoter — which is a point the `isoform:` field should carry if the GOA row
   does not already.
 - `GO:0010903 negative regulation of very-low-density lipoprotein particle
   remodeling` (IDA, PMID:27471003) rests on PLA2G12B repression via SHP:
-  [source: PMID:27471003 "PLA2G12B expression was transcriptionally repressed due to an FXR-mediated up-regulation of small heterodimer partner (SHP) which functionally suppresses HNF-4α activity."] with the physiological readout [PMID:27471003
-  "CDCA treatment lowered hepatic VLDL-TG secretion"]. **Flag for review:** the
+  [source: PMID:27471003 "PLA2G12B expression was transcriptionally repressed due to an FXR-mediated up-regulation of small heterodimer partner (SHP) which functionally suppresses HNF-4α activity."] with the physiological readout [source: PMID:27471003 "CDCA treatment lowered hepatic VLDL-TG secretion"]. **Flag for review:** the
   paper measures VLDL *secretion*, while the GO term says particle
   *remodeling* — those are different processes, and the term may be a
   mis-selection rather than a mis-attribution. Check the term definition before

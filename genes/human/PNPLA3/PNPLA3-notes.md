@@ -17,8 +17,8 @@ biochemical claims. This file records what each primary source actually reports.
 ### TAG lipase / acylglycerol transacylase (Jenkins 2004)
 The founding biochemistry. Three iPLA2 family members (adiponutrin/PNPLA3, TTS-2.2, GS2)
 expressed in Sf9 cells and affinity purified.
-[PMID:15364929 "we demonstrate that each possesses abundant TAG lipase activity"]
-[PMID:15364929 "iPLA2epsilon, iPLA2zeta, and iPLA2eta also possess acylglycerol transacylase activity utilizing mono-olein as an acyl donor which, in the presence of mono-olein or diolein acceptors, results in the synthesis of diolein and triolein, respectively."]
+[source: PMID:15364929 "we demonstrate that each possesses abundant TAG lipase activity"]
+[source: PMID:15364929 "iPLA2epsilon, iPLA2zeta, and iPLA2eta also possess acylglycerol transacylase activity utilizing mono-olein as an acyl donor which, in the presence of mono-olein or diolein acceptors, results in the synthesis of diolein and triolein, respectively."]
 
 Note what the abstract does **not** report: no phospholipase A2 assay result for these three
 proteins. The "iPLA2-epsilon"/"phospholipase A2" naming is a family-membership label based on
@@ -28,16 +28,16 @@ EC 3.1.1.4 with ECO:0000269|PubMed:15364929. Flagged below as a probable name-dr
 over-annotation.
 
 ### TAG hydrolysis lost in I148M (He 2010)
-[PMID:20034933 "In vitro assays using recombinant PNPLA3 partially purified from Sf9 cells confirmed that the wild type enzyme hydrolyzes emulsified triglyceride and that the I148M substitution abolishes this activity."]
-[PMID:20034933 "Cell fractionation studies revealed that approximately 90% of wild type PNPLA3 partitioned between membranes and lipid droplets"]
+[source: PMID:20034933 "In vitro assays using recombinant PNPLA3 partially purified from Sf9 cells confirmed that the wild type enzyme hydrolyzes emulsified triglyceride and that the I148M substitution abolishes this activity."]
+[source: PMID:20034933 "Cell fractionation studies revealed that approximately 90% of wild type PNPLA3 partitioned between membranes and lipid droplets"]
 
 ### Substrate scope, and an explicit negative for acyltransferase (Huang 2011)
-[PMID:21878620 "Maximal hydrolytic activity of PNPLA3 was observed against the three major glycerolipids, TAG, diacylglycerol, and monoacylglycerol, with a strong preference for oleic acid as the acyl moiety."]
-[PMID:21878620 "Purified PNPLA3 also catalyzed the hydrolysis of oleoyl-CoA, but the V(max) was 100-fold lower for oleoyl-CoA than for triolein."]
-[PMID:21878620 "The enzyme had little or no hydrolytic activity against the other lipid substrates tested, including phospholipids, cholesteryl ester, and retinyl esters."]
-[PMID:21878620 "Neither the wild-type nor mutant enzyme catalyzed transfer of oleic acid from oleoyl-CoA to glycerophosphate, lysophosphatidic acid, or diacylglycerol, suggesting that the enzyme does not promote de novo TAG synthesis."]
+[source: PMID:21878620 "Maximal hydrolytic activity of PNPLA3 was observed against the three major glycerolipids, TAG, diacylglycerol, and monoacylglycerol, with a strong preference for oleic acid as the acyl moiety."]
+[source: PMID:21878620 "Purified PNPLA3 also catalyzed the hydrolysis of oleoyl-CoA, but the V(max) was 100-fold lower for oleoyl-CoA than for triolein."]
+[source: PMID:21878620 "The enzyme had little or no hydrolytic activity against the other lipid substrates tested, including phospholipids, cholesteryl ester, and retinyl esters."]
+[source: PMID:21878620 "Neither the wild-type nor mutant enzyme catalyzed transfer of oleic acid from oleoyl-CoA to glycerophosphate, lysophosphatidic acid, or diacylglycerol, suggesting that the enzyme does not promote de novo TAG synthesis."]
 Full text, results section heading:
-[PMID:21878620 "Purified PNPLA3 has no detectable GPAT, LPAAT, or DGAT activity."]
+[source: PMID:21878620 "Purified PNPLA3 has no detectable GPAT, LPAAT, or DGAT activity."]
 
 **Curation problem.** GOA carries `GO:0003841 1-acylglycerol-3-phosphate O-acyltransferase
 activity` with evidence code EXP and `PMID:21878620` as the reference, with a plain `enables`
@@ -50,8 +50,8 @@ carry a NOT qualifier or the reference is wrong. Recorded in the review and in
 report the activity.
 
 ### LPAAT (Kumari 2012)
-[PMID:22560221 "Here we show that ADPN promotes cellular lipid synthesis by converting lysophosphatidic acid (LPA) into phosphatidic acid. The ADPN-catalyzed LPA acyltransferase (LPAAT) reaction is specific for LPA and long-chain acyl-CoAs."]
-[PMID:22560221 "Notably, the I148M variant of human ADPN exhibits increased LPAAT activity leading to increased cellular lipid accumulation."]
+[source: PMID:22560221 "Here we show that ADPN promotes cellular lipid synthesis by converting lysophosphatidic acid (LPA) into phosphatidic acid. The ADPN-catalyzed LPA acyltransferase (LPAAT) reaction is specific for LPA and long-chain acyl-CoAs."]
+[source: PMID:22560221 "Notably, the I148M variant of human ADPN exhibits increased LPAAT activity leading to increased cellular lipid accumulation."]
 
 So two groups, using purified/immunoisolated protein, reach opposite conclusions on the same
 reaction, and they also disagree on the *direction* of the I148M effect (Huang/He: loss of
@@ -62,13 +62,13 @@ lipase and acyltransferase branches are adjudicated differently below rather tha
 accepted at face value.
 
 ### Acyl-chain remodelling (Ruhanen 2014)
-[PMID:24511104 "This study reveals a function of PNPLA3 in FA-selective TAG remodeling, resulting in increased TAG saturation."]
+[source: PMID:24511104 "This study reveals a function of PNPLA3 in FA-selective TAG remodeling, resulting in increased TAG saturation."]
 A cell-based readout that is compatible with either a lipase or a transacylase mechanism; it
 constrains the *net* metabolic effect rather than the elementary reaction.
 
 ### Lipid droplet targeting (Chamoun 2013)
-[PMID:23398201 "We demonstrate that PNPLA3 is targetted to LDs in a process that requires an intact Brummer box domain"]
-[PMID:23398201 "We show that increased levels of the NAFLD-linked PNPLA3 isoform leads to larger LDs, whereas decreased levels of PNPLA3 had the opposite effect."]
+[source: PMID:23398201 "We demonstrate that PNPLA3 is targetted to LDs in a process that requires an intact Brummer box domain"]
+[source: PMID:23398201 "We show that increased levels of the NAFLD-linked PNPLA3 isoform leads to larger LDs, whereas decreased levels of PNPLA3 had the opposite effect."]
 
 ---
 
@@ -76,21 +76,21 @@ constrains the *net* metabolic effect rather than the elementary reaction.
 
 ### (a) Loss-of-function: PNPLA3 is a PUFA-selective TG lipase feeding VLDL
 Johnson et al. 2024, Nat Commun.
-[PMID:38844467 "we show that PNPLA3 preferentially hydrolyzes polyunsaturated triglycerides, mobilizing polyunsaturated fatty acids for phospholipid desaturation and enhancing hepatic secretion of triglyceride-rich lipoproteins."]
+[source: PMID:38844467 "we show that PNPLA3 preferentially hydrolyzes polyunsaturated triglycerides, mobilizing polyunsaturated fatty acids for phospholipid desaturation and enhancing hepatic secretion of triglyceride-rich lipoproteins."]
 This paper explicitly frames the open question:
-[PMID:38844467 "Recent evidence indicates that the I148M mutant functions as an inhibitor of PNPLA2/ATGL-mediated lipolysis, leaving the role of wild-type PNPLA3 undefined."]
+[source: PMID:38844467 "Recent evidence indicates that the I148M mutant functions as an inhibitor of PNPLA2/ATGL-mediated lipolysis, leaving the role of wild-type PNPLA3 undefined."]
 
 ### (b) Gain-of-function: 148M sequesters ABHD5/CGI-58 away from ATGL
 Wang et al. 2025, J Hepatol.
-[PMID:39550037 "ABHD5 interacted preferentially with PNPLA3 relative to ATGL in cultured hepatocytes."]
-[PMID:39550037 "luciferase reconstitution assays were used in cultured hepatocytes to show that ABHD5 binds preferentially to PNPLA3 over ATGL"]
-[PMID:39550037 "These findings support the premise that PNPLA3(148M) is a gain-of-function mutation that promotes hepatic steatosis by accumulating on lipid droplets and inhibiting ATGL-mediated lipolysis in an ABHD5-dependent manner."]
-[PMID:39550037 "Although the substitution of methionine for isoleucine reduces the TG hydrolase activity of PNPLA3, the loss of enzymatic function is not directly related to the steatotic effect of the variant."]
+[source: PMID:39550037 "ABHD5 interacted preferentially with PNPLA3 relative to ATGL in cultured hepatocytes."]
+[source: PMID:39550037 "luciferase reconstitution assays were used in cultured hepatocytes to show that ABHD5 binds preferentially to PNPLA3 over ATGL"]
+[source: PMID:39550037 "These findings support the premise that PNPLA3(148M) is a gain-of-function mutation that promotes hepatic steatosis by accumulating on lipid droplets and inhibiting ATGL-mediated lipolysis in an ABHD5-dependent manner."]
+[source: PMID:39550037 "Although the substitution of methionine for isoleucine reduces the TG hydrolase activity of PNPLA3, the loss of enzymatic function is not directly related to the steatotic effect of the variant."]
 
 Crucially, the *same* paper is the first to show that PNPLA3's own lipase activity is
 ABHD5-stimulated, i.e. it does not deny that PNPLA3 is a lipase:
-[PMID:39550037 "Addition of ABHD5 increased the TG hydrolase activity of both forms of PNPLA3"]
-[PMID:39550037 "We concluded from these experiments that PNPLA3, as well as ATGL, is activated by ABHD5 and that this effect occurs in the absence of other proteins."]
+[source: PMID:39550037 "Addition of ABHD5 increased the TG hydrolase activity of both forms of PNPLA3"]
+[source: PMID:39550037 "We concluded from these experiments that PNPLA3, as well as ATGL, is activated by ABHD5 and that this effect occurs in the absence of other proteins."]
 
 The genetic argument against pure LOF, from the same discussion: Pnpla3-/- mice do not
 develop steatosis even on high-carbohydrate diets, whereas 148M knock-in mice do, and a
@@ -98,13 +98,13 @@ catalytically dead S47A knock-in phenocopies 148M only when the protein is expre
 
 ### (c) Neomorph: 148M blocks both lipolysis and VLDL/ApoB secretion
 Sherman et al. 2025, Cell Rep (abstract only in cache).
-[PMID:41046517 "we find that the variant impairs cellular secretion of apolipoprotein B (ApoB), the scaffolding protein of very-low-density lipoprotein (VLDL). This is not due to loss-of-function of wild-type PNPLA3."]
-[PMID:41046517 "We propose that I148M is a neomorph that exacerbates fatty liver risk by simultaneously impeding two major CGI-58-dependent pathways for liver triglyceride clearance: lipolysis and secretion."]
+[source: PMID:41046517 "we find that the variant impairs cellular secretion of apolipoprotein B (ApoB), the scaffolding protein of very-low-density lipoprotein (VLDL). This is not due to loss-of-function of wild-type PNPLA3."]
+[source: PMID:41046517 "We propose that I148M is a neomorph that exacerbates fatty liver risk by simultaneously impeding two major CGI-58-dependent pathways for liver triglyceride clearance: lipolysis and secretion."]
 
 ### Supporting mechanism: LD targeting is required for the ABHD5 interaction
 Teskey et al. 2025, J Biol Chem.
-[PMID:39814233 "PNPLA3 148M functions to sequester ABHD5 and prevent coactivation of PNPLA2, which has implications for initiating MASLD"]
-[PMID:39814233 "Here, we demonstrate that LD targeting of both ABHD5 and PNPLA3 I148M is required for the interaction."]
+[source: PMID:39814233 "PNPLA3 148M functions to sequester ABHD5 and prevent coactivation of PNPLA2, which has implications for initiating MASLD"]
+[source: PMID:39814233 "Here, we demonstrate that LD targeting of both ABHD5 and PNPLA3 I148M is required for the interaction."]
 
 ### The field acknowledges the conflict
 Mikaeeli & Cohen 2025, J Hepatol, is a dedicated editorial titled "Loss or gain of function:

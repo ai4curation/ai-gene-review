@@ -11,19 +11,19 @@ SLC10A7 (originally C4orf13) is the seventh and most divergent member of the SLC
 ("sodium/bile acid cotransporter") family. Its only published molecular characterization is
 Godoy et al. 2007: a 340–343 residue protein, >85% identity between human, mouse, rat and frog,
 with a membrane topology unlike the rest of the family
-[PMID:17628207 "we established a topology of 10 transmembrane domains with an intracellular cis orientation of the N-terminal and C-terminal ends"].
+[source: PMID:17628207 "we established a topology of 10 transmembrane domains with an intracellular cis orientation of the N-terminal and C-terminal ends"].
 Unlike every other SLC10 member it has pre-vertebrate relatives
-[PMID:17628207 "SLC10A7-related proteins exist also in yeasts, plants, and bacteria, making SLC10A7 taxonomically the most widespread member of this carrier family"].
+[source: PMID:17628207 "SLC10A7-related proteins exist also in yeasts, plants, and bacteria, making SLC10A7 taxonomically the most widespread member of this carrier family"].
 
 **It is not a bile acid or steroid sulfate carrier.** The only transport assays ever reported were
-negative [PMID:17628207 "When expressed in Xenopus laevis oocytes and HEK293 cells, SLC10A7 was detected in the plasma membrane but revealed no transport activity for bile acids and steroid sulfates"],
+negative [source: PMID:17628207 "When expressed in Xenopus laevis oocytes and HEK293 cells, SLC10A7 was detected in the plasma membrane but revealed no transport activity for bile acids and steroid sulfates"],
 and UniProt records this explicitly ("Does not show transport activity towards bile acids or steroid
 sulfates"). As of 2026 **the substrate is still unknown**
-[PMID:30082715 "SLC10A7 is a 10-transmembrane-domain transporter located at the plasma membrane, with a yet unidentified substrate14."].
+[source: PMID:30082715 "SLC10A7 is a 10-transmembrane-domain transporter located at the plasma membrane, with a yet unidentified substrate14."].
 
 Consistent with its divergence, SLC10A7 does not associate with the family's prototype: NTCP
 co-immunoprecipitates and co-localizes with SLC10A4 and SLC10A6 but
-[PMID:22029531 "NTCP co-localized in U2OS cells with SLC10A4 and SLC10A6, but not with SLC10A3, SLC10A5 or SLC10A7."].
+[source: PMID:22029531 "NTCP co-localized in U2OS cells with SLC10A4 and SLC10A6, but not with SLC10A3, SLC10A5 or SLC10A7."].
 
 ## 2. Where it is — the localization conflict
 
@@ -34,14 +34,14 @@ Three compartments are annotated, from three papers, and they are not of equal w
   oocytes [PMID:17628207 as quoted above]. Dubail et al. re-asserted it from c-myc-tagged protein
   transfected into HEK293F cells, with no plasma-membrane co-marker, and the staining they describe
   is punctate rather than rim-like
-  [PMID:30082715 "C-myc immunolabelling demonstrated a uniform punctate staining following transfection with wild-type SLC10A7, consistent with a cell membrane localization."],
+  [source: PMID:30082715 "C-myc immunolabelling demonstrated a uniform punctate staining following transfection with wild-type SLC10A7, consistent with a cell membrane localization."],
   and they cite Godoy for the claim
-  [PMID:30082715 "SLC10A7, previously named C4orf1317, is a 340-amino acid 10-transmembrane-domain protein localized at the plasma membrane (confirmed by the immunocytofluorescence assay performed in this study)."].
+  [source: PMID:30082715 "SLC10A7, previously named C4orf1317, is a 340-amino acid 10-transmembrane-domain protein localized at the plasma membrane (confirmed by the immunocytofluorescence assay performed in this study)."].
 - **Golgi** is where the protein sits when asked about the human protein directly, and it is the
   compartment the functional data point to
-  [PMID:29878199 "In contrast to yeast, human SLC10A7 localized to the Golgi."],
+  [source: PMID:29878199 "In contrast to yeast, human SLC10A7 localized to the Golgi."],
   with loss of SLC10A7 producing a secretory-pathway defect
-  [PMID:29878199 "Cell biology studies in fibroblasts of affected individuals showed intracellular mislocalization of glycoproteins and a defect in post-Golgi transport of glycoproteins to the cell membrane."].
+  [source: PMID:29878199 "Cell biology studies in fibroblasts of affected individuals showed intracellular mislocalization of glycoproteins and a defect in post-Golgi transport of glycoproteins to the cell membrane."].
   Note that Ashikov et al. frame this as a human/yeast **difference**, which also tells us the
   fungal orthologs (Rch1p, CaRch1p) are the plasma-membrane ones.
 - **Endoplasmic reticulum / ER membrane** is attributed by UniProt and GOA to PMID:17628207
@@ -53,15 +53,15 @@ Three compartments are annotated, from three papers, and they are not of equal w
 over-annotation of the endogenous protein, driven by over-expression of tagged constructs
 (MARK_AS_OVER_ANNOTATED, including the IBA, whose donor set is fungal/bacterial — see §5); the two
 ER rows are UNDECIDED pending Godoy's full text. GAG assembly begins at the ER exit and continues
-through the Golgi [PMID:30082715 "The GAG biosynthesis, initiated at the exit of endoplasmic reticulum"],
+through the Golgi [source: PMID:30082715 "The GAG biosynthesis, initiated at the exit of endoplasmic reticulum"],
 so an early-secretory-pathway pool is biologically plausible; it is simply unverifiable here.
 
 ## 3. Calcium
 
 The yeast and Candida orthologs are calcium regulators, which is what prompted the human experiment
-[PMID:30082715 "two studies performed with SLC10A7 homologues in yeast, CaRch1p and Rch1p, suggest a possible role as a negative regulator of cytosolic calcium homoeostasis15,16."].
+[source: PMID:30082715 "two studies performed with SLC10A7 homologues in yeast, CaRch1p and Rch1p, suggest a possible role as a negative regulator of cytosolic calcium homoeostasis15,16."].
 Patient fibroblasts behave the same way:
-[PMID:30082715 "After addition of extracellular CaCl2, SLC10A7-deficient patient fibroblasts showed a significantly increased Ca2+ influx compared with control fibroblasts"],
+[source: PMID:30082715 "After addition of extracellular CaCl2, SLC10A7-deficient patient fibroblasts showed a significantly increased Ca2+ influx compared with control fibroblasts"],
 i.e. loss of SLC10A7 **raises** Ca2+ entry, so the wild-type protein is a negative regulator of
 Ca2+ influx. This is the one mechanistic function that is both conserved from yeast to human and
 directly measured in human cells, so `GO:0006874 intracellular calcium ion homeostasis` is accepted
@@ -72,10 +72,10 @@ species is unknown, so the directionality is inferred from a loss-of-function ph
 ## 4. The GAG phenotype — necessity vs participation
 
 What was measured in Dubail et al.:
-- [PMID:30082715 "Furthermore, we identify decreased heparan sulfate levels in Slc10a7-/- mouse cartilage and patient fibroblasts."]
-- [PMID:30082715 "the proportion of heparan sulfate (HS) was significantly reduced by ~2-fold in SLC10A7-deficient patient fibroblasts compared with control fibroblasts and by about 2.5-fold in Slc10a7−/− mouse cartilage compared with wild-type mouse cartilage"]
-- Sulfation itself is **normal**: [PMID:30082715 "indicating that HS decrease in Slc10a7−/− is mostly related to the number of HS chains, rather than to their sulfation and length."]
-- And the authors' own mechanism is indirect: [PMID:30082715 "This deregulation of Ca2+ homoeostasis due to SLC10A7 deficiency is most likely responsible for defects in GAG synthesis and glycosylation."]
+- [source: PMID:30082715 "Furthermore, we identify decreased heparan sulfate levels in Slc10a7-/- mouse cartilage and patient fibroblasts."]
+- [source: PMID:30082715 "the proportion of heparan sulfate (HS) was significantly reduced by ~2-fold in SLC10A7-deficient patient fibroblasts compared with control fibroblasts and by about 2.5-fold in Slc10a7−/− mouse cartilage compared with wild-type mouse cartilage"]
+- Sulfation itself is **normal**: [source: PMID:30082715 "indicating that HS decrease in Slc10a7−/− is mostly related to the number of HS chains, rather than to their sulfation and length."]
+- And the authors' own mechanism is indirect: [source: PMID:30082715 "This deregulation of Ca2+ homoeostasis due to SLC10A7 deficiency is most likely responsible for defects in GAG synthesis and glycosylation."]
 
 So: **heparin was never assayed** (heparin is the hypersulfated, mast-cell/serglycin GAG;
 `GO:0030210` is defined as formation of heparin proteoglycans specifically), and SLC10A7 catalyses
@@ -109,10 +109,10 @@ may yet turn out to be a donor transporter in the SLC35B2 mould.
 
 Human: short stature, skeletal dysplasia with multiple dislocations, scoliosis, decreased bone
 mineral density, amelogenesis imperfecta
-[PMID:29878199 "The patients' phenotype consisted of amelogenesis imperfecta, skeletal dysplasia, and decreased bone mineral density compatible with osteoporosis."].
-Mouse: [PMID:30082715 "We generate a Slc10a7-/- mouse model, which displays shortened long bones, growth plate disorganization and tooth enamel anomalies, recapitulating the human phenotype."]
-and [PMID:30082715 "There was a strong reduction of Safranin O staining, a marker of sulfated GAG chains, in Slc10a7−/− mice compared with wild-type mice, which was associated with disorganization of the growth plate"].
-Zebrafish: [PMID:29878199 "Furthermore, alizarin red staining of calcium deposits in zebrafish morphants showed a strong reduction in bone mineralization."]
+[source: PMID:29878199 "The patients' phenotype consisted of amelogenesis imperfecta, skeletal dysplasia, and decreased bone mineral density compatible with osteoporosis."].
+Mouse: [source: PMID:30082715 "We generate a Slc10a7-/- mouse model, which displays shortened long bones, growth plate disorganization and tooth enamel anomalies, recapitulating the human phenotype."]
+and [source: PMID:30082715 "There was a strong reduction of Safranin O staining, a marker of sulfated GAG chains, in Slc10a7−/− mice compared with wild-type mice, which was associated with disorganization of the growth plate"].
+Zebrafish: [source: PMID:29878199 "Furthermore, alizarin red staining of calcium deposits in zebrafish morphants showed a strong reduction in bone mineralization."]
 
 SLC10A7 is widely expressed (UniProt TISSUE SPECIFICITY; liver highest), and the skeletal
 phenotype is the tissue in which a general cartilage/bone ECM defect becomes visible. This is the

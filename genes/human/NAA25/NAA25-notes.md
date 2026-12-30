@@ -6,11 +6,11 @@
 
 ## Core function
 - Non-catalytic scaffold of NatB; NatB acetylates N-terminal Met of substrates retaining iMet before acidic/amide residues (Met-Asp, Met-Glu, Met-Asn, Met-Gln).
-  [PMID:18570629 "They form a stable complex and in vitro display sequence-specific N(alpha)-acetyltransferase activity on a peptide with the N-terminus Met-Asp-"]
+  [source: PMID:18570629 "They form a stable complex and in vitro display sequence-specific N(alpha)-acetyltransferase activity on a peptide with the N-terminus Met-Asp-"]
 - NatB acts co-translationally; subunits co-sediment with ribosomes.
-  [PMID:18570629 "hNAT3 and hMDM20 co-sediment with ribosomal pellets, thus supporting a model where hNatB acts co-translationally on nascent polypeptides"]
+  [source: PMID:18570629 "hNAT3 and hMDM20 co-sediment with ribosomal pellets, thus supporting a model where hNatB acts co-translationally on nascent polypeptides"]
 - hMDM20/NAA25 is required for normal cell-cycle progression; knockdown disrupts cell cycle.
-  [PMID:18570629 "Specific knockdown of hNAT3 and hMDM20 disrupts normal cell-cycle progression, and induces growth inhibition in HeLa cells"]
+  [source: PMID:18570629 "Specific knockdown of hNAT3 and hMDM20 disrupts normal cell-cycle progression, and induces growth inhibition in HeLa cells"]
 - NatB N-terminal acetylation of actin/tropomyosin in yeast is linked to actin cytoskeleton/tropomyosin function (origin of the IBA "cytoskeleton organization" annotation from yeast/fly NatB phenotypes). In humans this is an inferred downstream BP, not a direct molecular activity of NAA25.
 
 ## Structure / complex

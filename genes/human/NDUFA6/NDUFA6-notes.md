@@ -6,7 +6,7 @@
   "Complex I-B14 / CI-B14"; AltName "LYR motif-containing protein 6"
   [file:human/NDUFA6/NDUFA6-uniprot.txt].
 - Belongs to the complex I LYR family
-  [file:human/NDUFA6/NDUFA6-uniprot.txt "Belongs to the complex I LYR family."].
+  [source: file:human/NDUFA6/NDUFA6-uniprot.txt "Belongs to the complex I LYR family."].
 
 ## Core biology (what it is)
 - Accessory / supernumerary (non-core) structural subunit of mitochondrial respiratory
@@ -32,8 +32,7 @@
 
 ## Localization
 - Mitochondrial inner membrane; peripheral membrane protein on the matrix side
-  [file:human/NDUFA6/NDUFA6-uniprot.txt "Mitochondrion inner membrane";
-  "Peripheral membrane protein"; "Matrix side"].
+  [source: file:human/NDUFA6/NDUFA6-uniprot.txt "Mitochondrion inner membrane"] [source: file:human/NDUFA6/NDUFA6-uniprot.txt "Peripheral membrane protein"] [source: file:human/NDUFA6/NDUFA6-uniprot.txt "Matrix side"].
 - Detected in mitochondrion by HTP proteomics (PMID:34800366) and localized to
   mitochondrial inner membrane / Complex I by IDA (ComplexPortal CPX-577; PMID:28844695,
   PMID:12611891, PMID:17209039, PMID:27626371).

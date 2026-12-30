@@ -19,7 +19,7 @@ Substrate profile (from kinetics + structure):
 - Also transports (genuine secondary substrates): **galactose** (Km 8.5 mM), mannose, xylose,
   fucose, 2-deoxyglucose, and **dehydroascorbate (DHA)** (Km ~1.7 mM).
 - **Does NOT transport fructose** — this is a defining distinction from GLUT2/GLUT5
-  [PMID:9477959 "GLUT2 is capable of D-fructose transport, while GLUT3 is not"; also PMID:26176916].
+  [source: PMID:9477959 "GLUT2 is capable of D-fructose transport, while GLUT3 is not"] (also PMID:26176916).
   The QLS motif (residues 277–279, TM7) governs selectivity against fructose; the QLS→HVA mutant
   gains fructose transport [source: file:human/SLC2A3/SLC2A3-uniprot.txt "Important for selectivity against fructose"] (UniProt REGION 277-279) (PMID:9477959).
 

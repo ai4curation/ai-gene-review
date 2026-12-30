@@ -16,21 +16,21 @@ the "sulfate activation" pathway on a single polypeptide:
 The product PAPS is the universal sulfonate donor used by all cytosolic and Golgi
 sulfotransferases.
 
-- [file:human/PAPSS2/PAPSS2-uniprot.txt "Bifunctional enzyme with both ATP sulfurylase and APS kinase activity, which mediates two steps in the sulfate activation pathway"]
-- [file:human/PAPSS2/PAPSS2-uniprot.txt "The first step is the transfer of a sulfate group to ATP to yield"] adenosine 5'-phosphosulfate (APS); the second step is the transfer of a phosphate group from ATP to APS yielding PAPS, "the activated sulfate donor used by sulfotransferases".
-- [file:human/PAPSS2/PAPSS2-uniprot.txt "In mammals, PAPS is the sole source of sulfate while"] APS is only an intermediate.
-- Domain architecture: [file:human/PAPSS2/PAPSS2-uniprot.txt "In the N-terminal section; belongs to the APS kinase"] family; [file:human/PAPSS2/PAPSS2-uniprot.txt "In the C-terminal section; belongs to the sulfate"] adenylyltransferase family.
-- EC numbers: [file:human/PAPSS2/PAPSS2-uniprot.txt "EC=2.7.7.4"] and [file:human/PAPSS2/PAPSS2-uniprot.txt "EC=2.7.1.25"].
-- Pathway: [file:human/PAPSS2/PAPSS2-uniprot.txt "Sulfur metabolism; sulfate assimilation."]
+- [source: file:human/PAPSS2/PAPSS2-uniprot.txt "Bifunctional enzyme with both ATP sulfurylase and APS kinase activity, which mediates two steps in the sulfate activation pathway"]
+- [source: file:human/PAPSS2/PAPSS2-uniprot.txt "The first step is the transfer of a sulfate group to ATP to yield"] adenosine 5'-phosphosulfate (APS); the second step is the transfer of a phosphate group from ATP to APS yielding PAPS, "the activated sulfate donor used by sulfotransferases".
+- [source: file:human/PAPSS2/PAPSS2-uniprot.txt "In mammals, PAPS is the sole source of sulfate while"] APS is only an intermediate.
+- Domain architecture: [source: file:human/PAPSS2/PAPSS2-uniprot.txt "In the N-terminal section; belongs to the APS kinase"] family; [source: file:human/PAPSS2/PAPSS2-uniprot.txt "In the C-terminal section; belongs to the sulfate"] adenylyltransferase family.
+- EC numbers: [source: file:human/PAPSS2/PAPSS2-uniprot.txt "EC=2.7.7.4"] and [source: file:human/PAPSS2/PAPSS2-uniprot.txt "EC=2.7.1.25"].
+- Pathway: [source: file:human/PAPSS2/PAPSS2-uniprot.txt "Sulfur metabolism; sulfate assimilation."]
 
 ## Tissue specificity and physiology
 
-- [file:human/PAPSS2/PAPSS2-uniprot.txt "Expressed in cartilage and adrenal gland."] (PubMed:19474428)
+- [source: file:human/PAPSS2/PAPSS2-uniprot.txt "Expressed in cartilage and adrenal gland."] (PubMed:19474428)
 - PAPSS2 is the predominant PAPS synthase in cartilage; PAPS is required for
   glycosaminoglycan/proteoglycan sulfation. Reactome: PAPSS2 "is essential for the sulfation
   of glycosaminoglycan chains of proteoglycans, a necessary post-translational modification"
   (reactome/R-HSA-174389.md, R-HSA-174392.md).
-- [file:human/PAPSS2/PAPSS2-uniprot.txt "Plays indirectly an important role in skeletogenesis"] during postnatal growth (PubMed:9771708).
+- [source: file:human/PAPSS2/PAPSS2-uniprot.txt "Plays indirectly an important role in skeletogenesis"] during postnatal growth (PubMed:9771708).
 
 ## Disease
 
@@ -39,8 +39,8 @@ Biallelic loss-of-function PAPSS2 mutations cause an autosomal-recessive skeleta
 via undersulfation of cartilage proteoglycans; some patients also show premature pubarche and
 androgen excess from impaired DHEA sulfation.
 
-- [file:human/PAPSS2/PAPSS2-uniprot.txt "Brachyolmia type 4 with mild epiphyseal and metaphyseal"] changes (BCYM4) [MIM:612847].
-- [file:human/PAPSS2/PAPSS2-uniprot.txt "Some BCYM4 patients may manifest premature pubarche and"] hyperandrogenism.
+- [source: file:human/PAPSS2/PAPSS2-uniprot.txt "Brachyolmia type 4 with mild epiphyseal and metaphyseal"] changes (BCYM4) [MIM:612847].
+- [source: file:human/PAPSS2/PAPSS2-uniprot.txt "Some BCYM4 patients may manifest premature pubarche and"] hyperandrogenism.
 - Premature pubarche / androgen excess mechanism: SULT2A1 (DHEA sulfotransferase) "requires
   3'-phosphoadenosine-5'-phosphosulfate (PAPS) for catalytic activity" and compound
   heterozygous PAPSS2 mutations were identified "in a girl with premature pubarche,
@@ -57,9 +57,9 @@ androgen excess from impaired DHEA sulfation.
 Both PAPS synthases shuttle between cytoplasm and nucleus; PAPSS2 is predominantly cytosolic
 while PAPSS1 is predominantly nuclear (PMID:22242175, full text).
 
-- [PMID:22242175 "PAPSS1 was predominantly nuclear, whereas PAPSS2 localised mainly within the cytoplasm."]
-- [PMID:22242175 "both isoforms contain a conserved N-terminal basic Lys-Lys-Xaa-Lys motif indispensable for their nuclear localisation"]
-- [PMID:22242175 "mobile enzymes capable of executing their function in the cytoplasm as well as in the nucleus"]
+- [source: PMID:22242175 "PAPSS1 was predominantly nuclear, whereas PAPSS2 localised mainly within the cytoplasm."]
+- [source: PMID:22242175 "both isoforms contain a conserved N-terminal basic Lys-Lys-Xaa-Lys motif indispensable for their nuclear localisation"]
+- [source: PMID:22242175 "mobile enzymes capable of executing their function in the cytoplasm as well as in the nucleus"]
 - Older nuclear-relocation observation (PMID:10657990, abstract only): PAPSS2 "localizes to the
   cytoplasm when ectopically expressed in mammalian cells, is relocated to the nucleus when
   coexpressed with PAPSS1." The nucleus IGI (GO:0005634) annotation is transferred with/from

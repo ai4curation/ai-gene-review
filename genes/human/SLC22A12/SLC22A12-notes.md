@@ -10,7 +10,7 @@ mediates reabsorption of urate from the tubular lumen across the brush-border (a
 membrane of the renal proximal tubule. It is the major molecular determinant of serum
 urate and the pharmacological target of uricosuric drugs.
 
-- **Molecular identification / mechanism** [PMID:12024214 "Here we identify the long-hypothesized urate transporter in the human kidney (URAT1, encoded by SLC22A12), a urate anion exchanger regulating blood urate levels and targeted by uricosuric and antiuricosuric agents"].
+- **Molecular identification / mechanism** [source: PMID:12024214 "Here we identify the long-hypothesized urate transporter in the human kidney (URAT1, encoded by SLC22A12), a urate anion exchanger regulating blood urate levels and targeted by uricosuric and antiuricosuric agents"].
 - UniProt FUNCTION (curated, ECO:0000269): [source: file:human/SLC22A12/SLC22A12-uniprot.txt "Electroneutral antiporter that translocates urate across the apical membrane of proximal tubular cells in exchange for monovalent organic or inorganic anions"] (CC:FUNCTION) and [source: file:human/SLC22A12/SLC22A12-uniprot.txt "Mediates urate uptake by an exchange with organic anions such as (S)-lactate and nicotinate, and inorganic anion Cl(-)"] (CC:FUNCTION).
 - The transporter itself is **Na+-independent**; the inward urate flux is driven by the outward gradient of monocarboxylate counter-anions (lactate, nicotinate, pyrazinoate), which is maintained by separate Na+-monocarboxylate cotransporters (SMCT1/2). This is the tertiary-active "urate trap" model, mirroring the OAT3 organic-anion:dicarboxylate exchanger mechanism (its sister transporter SLC22A8).
 - **Km(urate) = 371 uM** [UniProtKB:Q96S37 CC:BIOPHYSICOCHEMICAL PROPERTIES].
@@ -25,13 +25,13 @@ urate and the pharmacological target of uricosuric drugs.
 - Kidney-enriched expression; proximal tubule epithelial cells of renal cortex
   [source: file:human/SLC22A12/SLC22A12-uniprot.txt "Detected in epithelial cells of proximal tubules in renal cortex"] (CC:TISSUE SPECIFICITY).
 - Also reported on human aortic vascular smooth muscle cell membrane (non-renal context)
-  [PMID:16775029 "Expression of URAT1 was localized to the cell membrane"]; proposed relevance to urate entry in vascular disease.
+  [source: PMID:16775029 "Expression of URAT1 was localized to the cell membrane"]; proposed relevance to urate entry in vascular disease.
 - Detected in urinary exosomes by LC-MS/MS (shed renal membrane protein, not a functional site) [PMID:19056867].
 
 ## Regulation / interactions
 
 - **PDZK1** (NHERF3) scaffolds URAT1 at the apical brush border via its C-terminal PDZ
-  motif and up-regulates transport activity [PMID:15304510 "The multivalent PDZ domain-containing protein PDZK1 regulates transport activity of renal urate-anion exchanger URAT1 via its C terminus"]; also PMID:14531806. This is the informative MF behind the bare protein-binding rows.
+  motif and up-regulates transport activity "The multivalent PDZ domain-containing protein PDZK1 regulates transport activity of renal urate-anion exchanger URAT1 via its C terminus" (PMID:15304510); also PMID:14531806. This is the informative MF behind the bare protein-binding rows.
 - A high-throughput fragmentomics PDZ-interactome screen (PMID:36115835) mapped URAT1's
   C-terminal PDZ-binding motif against many PDZ-domain proteins (PDZK1, DLG1/3/4, MAGI1/2,
   MPDZ, SCRIB, TJP1/ZO-1, PATJ, GRIP1/2, NHERF4, LNX1/2, APBA1/2, IL16, FRMPD2, GRID2IP).

@@ -22,12 +22,12 @@ PMID:17596512 and PMID:19414552 have full text).
   the IBD at Theria deliberately.
 
 ### Function (experimental, human protein unless stated)
-- Trypsin inhibition by native domain HF7665 [PMID:10419450 "An inhibitory effect of HF7665 on trypsin activity is demonstrated."]
+- Trypsin inhibition by native domain HF7665 [source: PMID:10419450 "An inhibitory effect of HF7665 on trypsin activity is demonstrated."]
 - Full-length recombinant LEKTI inhibits plasmin, subtilisin A, cathepsin G, elastase and trypsin, but not
-  chymotrypsin or cysteine proteinases [PMID:12667078 "rLEKTI did not inhibit the cysteine proteinase papain or cathepsin K, L, or S."]
-- Domain 6 inhibits KLK5 and KLK7 [PMID:16307658 "LEKTI domain 6 is a potent inhibitor of hK5 and hK7"]
+  chymotrypsin or cysteine proteinases [source: PMID:12667078 "rLEKTI did not inhibit the cysteine proteinase papain or cathepsin K, L, or S."]
+- Domain 6 inhibits KLK5 and KLK7 [source: PMID:16307658 "LEKTI domain 6 is a potent inhibitor of hK5 and hK7"]
 - Furin fragments inhibit KLK5, KLK7 and KLK14; pH-dependent release of KLK5
-  [PMID:17596512 "All LEKTI fragments, except D1, showed specific and differential inhibition of human kallikreins 5, 7, and 14."]
+  [source: PMID:17596512 "All LEKTI fragments, except D1, showed specific and differential inhibition of human kallikreins 5, 7, and 14."]
 - Caspase 14 inhibition in vitro, single study [PMID:20533828]; not used for GO.
 - Localization: lamellar granules, then extracellular space of the stratum granulosum [PMID:15675955].
 - Mouse genetics: Spink5-null mice show DSG1 degradation and barrier loss [PMID:15619623], increased

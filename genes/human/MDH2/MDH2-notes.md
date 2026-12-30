@@ -8,20 +8,20 @@ UniProt: P40926 (MDHM_HUMAN). HGNC:6971. Gene on chromosome 7. 338 aa precursor
 MDH2 is the **mitochondrial (NAD-dependent) malate dehydrogenase**. It catalyzes
 the reversible oxidation of L-malate to oxaloacetate with reduction of NAD+ to NADH.
 
-- EC 1.1.1.37 [file:human/MDH2/MDH2-uniprot.txt "EC=1.1.1.37"].
-- Catalytic reaction: [file:human/MDH2/MDH2-uniprot.txt "Reaction=(S)-malate + NAD(+) = oxaloacetate + NADH + H(+)"]
+- EC 1.1.1.37 [source: file:human/MDH2/MDH2-uniprot.txt "EC=1.1.1.37"].
+- Catalytic reaction: [source: file:human/MDH2/MDH2-uniprot.txt "Reaction=(S)-malate + NAD(+) = oxaloacetate + NADH + H(+)"]
   (Rhea:21432; ECO:0000269|PubMed:27989324).
-- FUNCTION (UniProt): [file:human/MDH2/MDH2-uniprot.txt "Mitochondrial malate dehydrogenase that catalyzes the"]
+- FUNCTION (UniProt): [source: file:human/MDH2/MDH2-uniprot.txt "Mitochondrial malate dehydrogenase that catalyzes the"]
   ... "reversible conversion of malate to oxaloacetate using NAD(+) as a cofactor (PubMed:27989324)".
-- Central role in TCA cycle: [file:human/MDH2/MDH2-uniprot.txt "Plays a central role in the tricarboxylic"]
+- Central role in TCA cycle: [source: file:human/MDH2/MDH2-uniprot.txt "Plays a central role in the tricarboxylic"]
   ("acid (TCA) cycle contributing to cellular respiration and energy production via the
   mitochondrial electron transport chain (PubMed:35366151)").
-- Malate-aspartate shuttle: [file:human/MDH2/MDH2-uniprot.txt "Also participates in the malate-aspartate NADH"]
+- Malate-aspartate shuttle: [source: file:human/MDH2/MDH2-uniprot.txt "Also participates in the malate-aspartate NADH"]
   ("shuttle, facilitating transfer of reducing equivalents between cytosol and mitochondria to
   maintain redox balance (NAD(+)/NADH homeostasis)...").
-- Subunit: **Homodimer** [file:human/MDH2/MDH2-uniprot.txt "SUBUNIT: Homodimer. Interacts with GATD3"].
-- Subcellular location: **Mitochondrion matrix** [file:human/MDH2/MDH2-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion matrix"].
-- Family: LDH/MDH superfamily, MDH type 1 family [file:human/MDH2/MDH2-uniprot.txt "Belongs to the LDH/MDH superfamily. MDH type 1 family"].
+- Subunit: **Homodimer** [source: file:human/MDH2/MDH2-uniprot.txt "SUBUNIT: Homodimer. Interacts with GATD3"].
+- Subcellular location: **Mitochondrion matrix** [source: file:human/MDH2/MDH2-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion matrix"].
+- Family: LDH/MDH superfamily, MDH type 1 family [source: file:human/MDH2/MDH2-uniprot.txt "Belongs to the LDH/MDH superfamily. MDH type 1 family"].
 - Structural genomics X-ray structures (2DFD, 4WLE etc.) of residues 20-338 in complex with
   NAD and substrate; classic NAD(P)-binding Rossmann fold + LDH/MDH C-terminal domain.
 
@@ -29,7 +29,7 @@ the reversible oxidation of L-malate to oxaloacetate with reduction of NAD+ to N
 
 Bi-allelic loss-of-function mutations cause **developmental and epileptic
 encephalopathy 51 (DEE51; MIM:617339)**, autosomal recessive
-[file:human/MDH2/MDH2-uniprot.txt "Developmental and epileptic encephalopathy 51 (DEE51)"].
+[source: file:human/MDH2/MDH2-uniprot.txt "Developmental and epileptic encephalopathy 51 (DEE51)"].
 Also a pheochromocytoma/paraganglioma susceptibility gene (Orphanet 29072).
 
 Primary paper PMID:27989324 (Ait-El-Mkadem 2017, Am J Hum Genet, FULL TEXT available):
@@ -68,7 +68,7 @@ Large-scale RNA-interactome captures also annotate GO:0003723 (PMID:22658674, PM
 
 ## PTM / regulation (context, from UniProt)
 
-- Acetylation enhances activity [file:human/MDH2/MDH2-uniprot.txt "Enzyme activity is enhanced by acetylation"]
+- Acetylation enhances activity [source: file:human/MDH2/MDH2-uniprot.txt "Enzyme activity is enhanced by acetylation"]
   (PubMed:20167786); deacetylation by SIRT3 decreases activity.
 - Palmitoylation at Cys-138 by ZDHHC18 increases activity / modulates mitochondrial respiration
   (PubMed:35366151).
@@ -104,7 +104,7 @@ Large-scale RNA-interactome captures also annotate GO:0003723 (PMID:22658674, PM
   NAD-dependent (EC 1.1.1.37), not NADP. NADP+ activity is not a documented MDH2 function; this is
   an incorrect ortholog transfer → REMOVE (clearly-wrong IEA).
 - GO:0042802 identical protein binding (IEA, Ensembl) — MDH2 is a homodimer
-  [file:human/MDH2/MDH2-uniprot.txt "SUBUNIT: Homodimer"], so self-association is real; keep as
+  [source: file:human/MDH2/MDH2-uniprot.txt "SUBUNIT: Homodimer"], so self-association is real; keep as
   non-core (not the informative MF). KEEP_AS_NON_CORE.
 - GO:0003723 RNA binding — real moonlighting activity (see above). KEEP_AS_NON_CORE.
 

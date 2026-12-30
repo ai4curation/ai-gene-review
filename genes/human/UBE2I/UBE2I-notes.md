@@ -54,8 +54,7 @@ reason given row by row.
 - The nuclear pore and nuclear envelope rows are kept as non-core: UniProt records that
   UBE2I "Forms a tight complex with RANGAP1 and RANBP2", and that complex both ligates
   SUMO at the pore [PMID:22194619] and disassembles Crm1 export complexes
-  [PMID:27160050, "the RanBP2/RanGAP1*SUMO1/Ubc9 complex functions as an autonomous
-  disassembly machine with a preference for the export receptor Crm1"], which is also why
+  [source: PMID:27160050 "the RanBP2/RanGAP1*SUMO1/Ubc9 complex functions as an autonomous disassembly machine with a preference for the export receptor Crm1"], which is also why
   the `GO:0051168` nuclear export row is kept.
 - Synapse rows (`GO:0050804`, `GO:0098685`, `GO:0098978`, `GO:0099523`, `GO:0099524`) are
   all IEA transfers from the rodent ortholog; kept as non-core, since nothing was shown
