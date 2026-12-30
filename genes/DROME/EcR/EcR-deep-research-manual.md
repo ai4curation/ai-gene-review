@@ -6,7 +6,7 @@ carries its source.
 
 ## Identity and isoforms
 
-- EcR encodes an NR1-subfamily nuclear receptor [UniProt P34021 "Belongs to the nuclear hormone receptor family. NR1 subfamily."].
+- EcR encodes an NR1-subfamily nuclear receptor [source: file:DROME/EcR/EcR-uniprot.txt "Belongs to the nuclear hormone receptor family. NR1 subfamily."] (UniProt P34021).
 - Three isoforms share the DNA- and ligand-binding domains and differ at the N terminus
   [source: PMID:8324824 "the EcR gene encodes three ecdysone receptor isoforms (EcR-A, EcR-B1, and EcR-B2) that have common DNA- and hormone-binding domains but different N-terminal regions"].
 - The isoforms have unrelated AF1 regions [source: PMID:22912598 "The three isoforms of EcR (FlyBase ID: FBgn0000546) have unrelated AF1 regions, each capable of mediating transcriptional activation in some contexts"].

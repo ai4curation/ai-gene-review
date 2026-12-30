@@ -10,7 +10,7 @@ its source.
 - Member of the TRP superfamily, TRPV subfamily: six transmembrane helices with a pore
   loop between S5 and S6, an N-terminal ankyrin-repeat domain, cytoplasmic N- and C-termini
   [source: PMID:11081638 "Hydrophobicity analysis of VR-OAC indicates a structure similar to those of OSM-9, VR1, and VRL-1, with six predicted membrane-spanning domains and a putative pore loop"].
-- Assembles as a homotetramer [UniProt Q9ERZ8 SUBUNIT "Homotetramer." (By similarity)].
+- Assembles as a homotetramer [source: file:rat/Trpv4/Trpv4-uniprot.txt "Homotetramer."] (UniProt Q9ERZ8 SUBUNIT) ((By similarity)).
 
 ## Discovery and channel activity
 

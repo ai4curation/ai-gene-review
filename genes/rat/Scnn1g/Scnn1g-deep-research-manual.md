@@ -9,7 +9,7 @@ PMID:24419567, PMID:26297031 and PMID:27413634.
 
 - Rat Scnn1g (UniProt P37091, RGD:3641, 650 aa) encodes gamma-ENaC, the gamma subunit of the
   amiloride-sensitive epithelial sodium channel. It belongs to the DEG/ENaC family
-  (TC 1.A.6), SCNN1G subfamily [UniProt P37091 "Belongs to the amiloride-sensitive sodium channel (TC 1.A.6) family. SCNN1G subfamily."].
+  (TC 1.A.6), SCNN1G subfamily [source: file:rat/Scnn1g/Scnn1g-uniprot.txt "Belongs to the amiloride-sensitive sodium channel (TC 1.A.6) family. SCNN1G subfamily."] (UniProt P37091).
 - It was cloned in two labs in 1994: by functional complementation of the alpha subunit
   [source: PMID:8107805 "Here we identify two other subunits (beta and gamma) by functional complementation of the alpha-subunit of the rat epithelial Na+ channel."]
   and as RCNaCh2 from rat colon
@@ -26,7 +26,7 @@ PMID:24419567, PMID:26297031 and PMID:27413634.
 - Gating: a conserved N-terminal glycine, mutated in PHA-1, controls open probability in all
   three subunits [source: PMID:9118951 "Homologous mutations, introduced into alpha, beta or gamma subunits, all significantly reduce macroscopic sodium channel currents recorded in Xenopus laevis oocytes."].
 - ENaC is constitutively active. Proteolysis activates it: furin and prostasin cleave gamma and
-  release an inhibitory tract [UniProt P37091 "Furin cleaves the SCNN1G subunit first, followed by cleavage by prostasin (PRSS8), which results in a stepwise increase in the open probability of the channel due to the release of an inhibitory tract."].
+  release an inhibitory tract [source: file:rat/Scnn1g/Scnn1g-uniprot.txt "Furin cleaves the SCNN1G subunit first, followed by cleavage by prostasin (PRSS8), which results in a stepwise increase in the open probability of the channel due to the release of an inhibitory tract."] (UniProt P37091).
   It is not a classic ligand-gated channel.
 
 ## Location

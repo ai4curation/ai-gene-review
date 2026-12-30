@@ -10,11 +10,11 @@ the reviewer from the cached publications in `publications/` and the UniProt rec
   single sarco/endoplasmic reticulum Ca2+-ATPase of the fly. Cloned by Magyar and Varadi:
   [source: PMID:2148477 "It consists of 1002 amino acids with all the characteristic features of the P-type ATPases. It shows 67-71% amino acid identity and an apparently identical hydropathy profile with the mammalian sarco/endoplasmic reticulum-type Ca2(+)-ATPases."]
 - It is the only SERCA expressed in flies: [source: PMID:23434461 "knockdown of Ca-P60A, the only SERCA expressed in Drosophila"].
-- UniProt: [UniProt P22700 "Belongs to the cation transport ATPase (P-type) (TC 3.A.3)"];
+- UniProt: [source: file:DROME/SERCA/SERCA-uniprot.txt "Belongs to the cation transport ATPase (P-type) (TC 3.A.3)"] (UniProt P22700);
   NCBIfam TIGR01116 (ATPase-IIA1_Ca, the SERCA-type P2A calcium ATPase family); 10 TM helices
   (UniProt TRANSMEM features), catalytic phospho-Asp at residue 351 (FT ACT_SITE 351), Ca2+ site
   residues in TM4-TM8 (FT BINDING).
-- Reaction: [UniProt P22700 "Reaction=Ca(2+)(in) + ATP + H2O = Ca(2+)(out) + ADP + phosphate + H(+);"] (EC 7.2.2.10).
+- Reaction: [source: file:DROME/SERCA/SERCA-uniprot.txt "Reaction=Ca(2+)(in) + ATP + H2O = Ca(2+)(out) + ADP + phosphate + H(+);"] (UniProt P22700) (EC 7.2.2.10).
 
 ## Molecular function: P-type Ca2+ pump into the ER/SR
 
@@ -29,13 +29,13 @@ the reviewer from the cached publications in `publications/` and the UniProt rec
 
 - Sarcolamban peptides SclA/SclB (smORF peptides; phospholamban/sarcolipin-like) regulate cardiac
   Ca2+ uptake [source: PMID:23970561 "Here, we describe two peptides of less than 30 amino acids regulating calcium transport, and hence influencing regular muscle contraction, in the Drosophila heart."];
-  UniProt [UniProt P22700 "Interacts with SclA and SclB."].
+  UniProt [source: file:DROME/SERCA/SERCA-uniprot.txt "Interacts with SclA and SclB."] (UniProt P22700).
 - Seipin binds and promotes SERCA activity in fat body [source: PMID:24807223 "Seipin physically interacts with the sarco/endoplasmic reticulum Ca(2+)-ATPase (SERCA) in both Drosophila and man."].
 - THADA binds SERCA and acts as an uncoupler [source: PMID:28399403 "THADA binds the sarco/ER Ca2+ ATPase (SERCA) and acts on it as an uncoupler."].
 
 ## Localization
 
-- ER membrane and SR membrane [UniProt P22700 "Endoplasmic reticulum membrane"; "Sarcoplasmic reticulum membrane"], colocalizing with SclA/SclB at diads (PMID:23970561 via UniProt).
+- ER membrane and SR membrane [source: file:DROME/SERCA/SERCA-uniprot.txt "Endoplasmic reticulum membrane"] (UniProt P22700) [source: file:DROME/SERCA/SERCA-uniprot.txt "Sarcoplasmic reticulum membrane"], colocalizing with SclA/SclB at diads (PMID:23970561 via UniProt).
 - Used as an ER marker in fat body and salivary gland [source: PMID:28399403 "SERCA, which is widely used as an ER marker, co-localizes with THADA in all tissues tested such as the fat body and salivary gland (Figure 2D)."].
 - LOPIT organelle proteomics of embryos (PMID:19317464).
 

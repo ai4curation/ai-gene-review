@@ -8,7 +8,7 @@ manually from cached publications (`publications/PMID_*.md`) and the UniProt rec
 
 - Rheb (CG1081, FBgn0041191) encodes a 182-aa Ras-superfamily small GTPase; the C-terminal
   CaaX box (Cys179, farnesylated; residues 180-182 removed) anchors it to membranes
-  [Rheb-uniprot.txt "Belongs to the small GTPase superfamily. Rheb family."].
+  [source: file:DROME/Rheb/Rheb-uniprot.txt "Belongs to the small GTPase superfamily. Rheb family."].
 - UniProt: "Activates the protein kinase activity of TORC1, and thereby plays a role in the
   regulation of apoptosis (PubMed:22493059)" [Rheb-uniprot.txt].
 

@@ -9,7 +9,7 @@ PubMed searches and cached publications (publications/PMID_*.md). Provenance is 
   the basic transcription element (BTE), a GC box in the CYP1A1 promoter
   [source: PMID:1356762 "have been isolated from a rat liver cDNA library by using the BTE sequence as a binding probe"].
 - Three C-terminal C2H2 zinc fingers (UniProt FT ZN_FING 143-167, 173-197, 203-225; PROSITE PS50157);
-  Sp1 C2H2-type zinc-finger family [UniProt Q01713 "Belongs to the Sp1 C2H2-type zinc-finger protein family."].
+  Sp1 C2H2-type zinc-finger family [source: file:rat/Klf9/Klf9-uniprot.txt "Belongs to the Sp1 C2H2-type zinc-finger protein family."] (UniProt Q01713).
 - N-terminal alpha-helical Sin3-interacting domain (SID, aa 2-25) shared with KLF10/11/13/14
   [source: PMID:11438660 "we showed that an α-helical SID similar to the TIEG α-HRM domains is conserved in the N termini of BTEB1, BTEB3, and BTEB4."].
 

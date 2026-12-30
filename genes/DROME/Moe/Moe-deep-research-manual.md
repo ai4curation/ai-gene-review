@@ -11,7 +11,7 @@ plus full text where `full_text_available: true`) and the UniProt record
   (578 aa canonical isoform J; several splice isoforms). [source: PMID:12511959 "the sole Drosophila ERM protein Moesin"]
 - Domain architecture: N-terminal FERM domain (1-296), alpha-helical linker, and C-terminal
   ERM_C (C-ERMAD) actin-binding domain; the conserved activating phospho-site is Thr559.
-  [UniProt FT DOMAIN 1..296 FERM; Pfam PF00769 ERM_C; CC PTM "Phosphorylated on Thr-559"]
+  [source: file:DROME/Moe/Moe-uniprot.txt "Phosphorylated on Thr-559"] (UniProt FT DOMAIN 1..296 FERM; Pfam PF00769 ERM_C; CC PTM)
 - PANTHER family PTHR23281 (MERLIN/MOESIN/EZRIN/RADIXIN); Merlin (Mer) is the only other
   family member in fly. [UniProt DR PANTHER]
 

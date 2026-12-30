@@ -7,7 +7,7 @@ compiled manually from cached publications (`publications/`) and PubMed searches
 ## Identity and gene structure
 - FPS1 encodes farnesyl diphosphate synthase (EC 2.5.1.10 / 2.5.1.1), a member of the
   FPP/GGPP synthase (trans-isoprenyl diphosphate synthase, head-to-tail) family
-  [UniProt Q09152 "Belongs to the FPP/GGPP synthase family."].
+  [source: file:ARATH/FPS1/FPS1-uniprot.txt "Belongs to the FPP/GGPP synthase family."] (UniProt Q09152).
 - Alternative translation initiation yields two isoforms: FPS1L (mitochondrial, with a
   41-residue N-terminal transit peptide) and FPS1S (cytosolic)
   [source: PMID:9182568 "Translation of the FPS1L mRNA from the upstream AUG codon generates a novel FPS1 isoform (FPS1L) with an NH2-terminal extension of 41 amino acid residues, which has all the characteristics of a mitochondrial transit peptide."].

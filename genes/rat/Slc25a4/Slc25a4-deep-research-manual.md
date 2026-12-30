@@ -10,8 +10,7 @@ UniProt record `Slc25a4-uniprot.txt`.
   (ANT1, AAC1), a 298-aa member of the mitochondrial carrier family
   (TC 2.A.29), with three Solcar repeats (Pfam PF00153 x3), six
   transmembrane helices and the nucleotide-carrier signature motif
-  (residues 235-240) [Slc25a4-uniprot.txt: "Belongs to the mitochondrial
-  carrier (TC 2.A.29) family."].
+  (residues 235-240) [source: file:rat/Slc25a4/Slc25a4-uniprot.txt "Belongs to the mitochondrial carrier (TC 2.A.29) family."].
 - Rat ANT paralogs: Slc25a5 (ANT2, RGD:620353), Slc25a31 (ANT4).
   ANT1 is the heart/skeletal-muscle isoform; adult liver expresses ANT2
   [source: PMID:9468308 "in contrast to adult liver, perinatal liver expressed the ANT1 isoform at the mRNA and protein level"].

@@ -10,11 +10,11 @@ PMID:24084215, PMID:27664298 and PMID:31092551.
 
 - Rat Creb1 (P15337, RGD:620218, GeneID 81646) is a 327-aa (delta isoform, displayed) bZIP protein of
   the CREB/ATF family; the alpha isoform carries a 14-residue insertion after residue 86.
-  [Creb1-uniprot.txt "SIMILARITY: Belongs to the bZIP family."]
+  [source: file:rat/Creb1/Creb1-uniprot.txt "SIMILARITY: Belongs to the bZIP family."]
 - Domains: kinase-inducible domain (KID, 8-146) and C-terminal bZIP (269-327; basic motif 270-295,
   leucine zipper 297-318). [Creb1-uniprot.txt FT DOMAIN]
 - Ser-119 (Ser-133 in alpha numbering) is the activating phosphosite; S119A abolishes activation by
-  CaMK4 [Creb1-uniprot.txt "S->A: Loss of activation by CaMK4."]; Ser-128 phosphorylation by CaMKII
+  CaMK4 [source: file:rat/Creb1/Creb1-uniprot.txt "S->A: Loss of activation by CaMK4."]; Ser-128 phosphorylation by CaMKII
   is inhibitory.
 - Rat Creb1 was the original CREB cDNA (Gonzalez et al. 1989, PMID:2521922), cloned from rat
   PC12/brain and recognized as a cAMP-regulated nuclear factor with a phosphorylation-site cluster.

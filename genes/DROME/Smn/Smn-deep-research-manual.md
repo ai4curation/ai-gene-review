@@ -10,8 +10,7 @@ UniProt record `Smn-uniprot.txt`. Provenance is given inline.
 - Smn (CG16725, FBgn0036641, GeneID 39844) encodes the single Drosophila ortholog of
   human SMN1/SMN2, a 226-aa protein with an N-terminal Gemin2-binding region, a central
   Tudor domain (residues 69-128) and a C-terminal YG-box self-association region
-  [UniProt Q9VV74 FT DOMAIN 69..128 "Tudor"; FT REGION 159..226 "Required for
-  homodimerization" (PubMed:11113446)]. Pfam: SMN_G2-BD (PF20636), SMN_Tudor (PF06003),
+  [source: file:DROME/Smn/Smn-uniprot.txt "Tudor"] (UniProt Q9VV74 FT DOMAIN 69..128) [source: file:DROME/Smn/Smn-uniprot.txt "Required for homodimerization"] (FT REGION 159..226) (PubMed:11113446). Pfam: SMN_G2-BD (PF20636), SMN_Tudor (PF06003),
   SMN_YG-box (PF20635).
 - Homodimerization through the C-terminal region is abolished by the SMA-like allele
   Smn-B (S201F), which is lethal at late larval stages [UniProt FT MUTAGEN 201].

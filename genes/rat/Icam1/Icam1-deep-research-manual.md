@@ -8,7 +8,7 @@ It was written by hand and is not output from a deep-research provider.
 
 - Rat ICAM-1 (CD54, RICAM-I), 545 aa precursor, gene Icam1 (RGD:2857, GeneID 25464).
   Immunoglobulin superfamily, ICAM family; single-pass type I membrane protein
-  [UniProt Q00238 "Belongs to the immunoglobulin superfamily. ICAM family."].
+  [source: file:rat/Icam1/Icam1-uniprot.txt "Belongs to the immunoglobulin superfamily. ICAM family."] (UniProt Q00238).
 - Human ICAM-1 primary structure: "The amino acid sequence specifies an integral membrane
   protein with an extracellular domain of 453 residues containing five immunoglobulin-like
   domains." [PMID:3349522]

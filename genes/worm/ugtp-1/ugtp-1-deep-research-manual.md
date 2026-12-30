@@ -5,8 +5,7 @@ publications, UniProt, Alliance), 2026-10-28.
 
 ## Identity and family
 ugtp-1 (ZK370.7/ZK370.9; WBGene00022721) encodes a 355-aa multi-pass membrane protein of the
-nucleotide-sugar transporter family, SLC35A subfamily [UniProt Q02334, "Belongs to the
-nucleotide-sugar transporter family"; Pfam PF04142 Nuc_sug_transp]. Its best-score vertebrate
+nucleotide-sugar transporter family, SLC35A subfamily [source: file:worm/ugtp-1/ugtp-1-uniprot.txt "Belongs to the nucleotide-sugar transporter family"] (UniProt Q02334) (Pfam PF04142 Nuc_sug_transp). Its best-score vertebrate
 ortholog is SLC35A1, the Golgi CMP-sialic acid transporter (Alliance orthology). Human SLC35A1 also
 imports CDP-ribitol into the Golgi [source: PMID:34015330 "We discovered that CDP-ribitol transport relies on the CMP-sialic acid transporter SLC35A1"].
 

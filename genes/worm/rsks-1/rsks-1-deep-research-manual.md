@@ -8,7 +8,7 @@ record (rsks-1-uniprot.txt) and PubMed/PMC full text. All quotes are verbatim.
 
 - RSKS-1 (Y47D3A.16, WBGene00012929) is the single C. elegans p70 ribosomal protein S6
   kinase (S6K) ortholog, 550 aa, AGC kinase family, S6 kinase subfamily
-  [UniProt Q9NAH6 "Belongs to the protein kinase superfamily. AGC Ser/Thr protein kinase family. S6 kinase subfamily."].
+  [source: file:worm/rsks-1/rsks-1-uniprot.txt "Belongs to the protein kinase superfamily. AGC Ser/Thr protein kinase family. S6 kinase subfamily."] (UniProt Q9NAH6).
 - Domains: protein kinase domain 83-344 (ATP-binding K115; proton acceptor D210), AGC-kinase
   C-terminal domain 345-415, disordered C-terminal tail (UniProt FT lines; PIRSF000605,
   CDD cd05584 STKc_p70S6K).

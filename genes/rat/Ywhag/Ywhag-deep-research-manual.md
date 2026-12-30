@@ -5,8 +5,8 @@ cached publications (publications/PMID_*.md), PubMed searches and the UniProt re
 
 ## Identity and family
 - 247-aa member of the 14-3-3 family; rat RGD:62002, GeneID 56010. Belongs to the 14-3-3 family
-  [UniProt P61983 "Belongs to the 14-3-3 family."].
-- Forms homodimers and heterodimers with other 14-3-3 isoforms [UniProt "Homodimer (By similarity)"].
+  [source: file:rat/Ywhag/Ywhag-uniprot.txt "Belongs to the 14-3-3 family."] (UniProt P61983).
+- Forms homodimers and heterodimers with other 14-3-3 isoforms [source: file:rat/Ywhag/Ywhag-uniprot.txt "Homodimer (By similarity)"] (UniProt).
 
 ## Molecular function: phosphoserine/phosphothreonine motif reader
 - UniProt: "Binds to a large number of partners, usually by recognition of a phosphoserine or

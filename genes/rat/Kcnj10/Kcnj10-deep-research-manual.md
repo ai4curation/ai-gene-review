@@ -25,7 +25,7 @@ assertion carries its source.
   (K67) H-bond at the helix-bundle crossing controls PIP2/pH gating kinetics [PMID:18690035].
   The cryo-EM structure (rat, 2.85 A) shows PIP2 bound at R36, K168, K171 etc.
   [file:rat/Kcnj10/Kcnj10-uniprot.txt FT BINDING, ECO:0000269|PubMed:38355723] and a homotetramer
-  [UniProt SUBUNIT "Homotetramer (PubMed:38355723)"]; the antidepressant lead Lys05 blocks in the
+  [source: file:rat/Kcnj10/Kcnj10-uniprot.txt "Homotetramer (PubMed:38355723)"] (UniProt SUBUNIT); the antidepressant lead Lys05 blocks in the
   central cavity [PMID:38355723].
 - EAST/SeSAME disease mutations studied in rat Kir4.1 compromise channel function, several by
   alkaline-shifting pH sensitivity [source: PMID:20807765 "All of the mutations compromised channel function"].
