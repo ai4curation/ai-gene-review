@@ -34,3 +34,7 @@ print(sum(a == b for a, b in zip(retrocopy, parent)), len(parent))
 for start, end in [(51, 56), (190, 193), (225, 227)]:
     print(start, end, retrocopy[start-1:end], parent[start-1:end])
 ```
+
+## Yeast donor record
+
+On 2026-12-30 the exact-term QuickGO query for P32481 and GO:0003924 returned UniProt annotation `UniProtKB:P32481!237945644`, EXP, PMID:3888990, dated 2025-10-27. This identifies the later database attribution. The scope of the 1985 assay and the 1993 subunit identification are evaluated separately in the gene review. [QuickGO exact-term query](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=UniProtKB%3AP32481&goId=GO%3A0003924&goUsage=exact)
