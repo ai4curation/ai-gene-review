@@ -49,7 +49,7 @@ This distinction supports four linked curation choices:
 The rBAT-SLC7A9 heterodimer is the minimal functional transport unit. rBAT also
 supplies the interface that joins two heterodimers into a heterotetramer. Native
 and engineered complex analysis found that the heavy chain dictates
-oligomerization "The heavy subunit rBAT dictates oligomerization of the heteromeric amino acid transporters" (PMID:16825196),
+oligomerization [source: PMID:16825196 "The heavy subunit rBAT dictates oligomerization of the heteromeric amino acid transporters"],
 while structural work independently reports that "rBAT mediates the dimerization
 of HATs" [PMID:32494597]. The specific complex classification is
 `GO:1990184 amino acid transport complex`, which is more informative than the

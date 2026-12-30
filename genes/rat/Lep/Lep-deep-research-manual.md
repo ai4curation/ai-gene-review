@@ -30,7 +30,7 @@ hand from the cached publications in `publications/`, the rat UniProt record
 ## Central role: appetite and energy homeostasis
 
 - In rat, PI3K is a key intracellular mediator of leptin-induced anorexia
-  "Key enzyme in leptin-induced anorexia." (PMID:11677594) (title) (no abstract cached).
+  [source: PMID:11677594 "Key enzyme in leptin-induced anorexia."] (title) (no abstract cached).
 - Chronic rAAV leptin in rats produced anorexia and increased energy expenditure, with
   persistent hypothalamic pSTAT3 [source: PMID:12130569 "phosphorylated signal transducer and activator of transcription-3 remained elevated for the duration of the study"].
 - A central leptin antagonist increased food intake and weight gain on chow and high-fat
