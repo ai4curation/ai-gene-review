@@ -29,7 +29,7 @@ Abstract-only caches (curators read the full text; I did not): PMID:9203579, 974
   specific (no effect on seven Ypt GTPases) ["Byr4 and Cdc16 form a two-component GAP for
   the Spg1 GTPase."]. Deep research: >2/min combined dissociation+hydrolysis with Byr4-Cdc16
   vs ~0.2/min alone.
-- Localisation and nucleotide-state asymmetry [source: PMID:9420333 "We demonstrate that Spg1p localizes to the spindle pole body in interphase and to both spindle poles during mitosis."] [source: PMID:9420333 "Spg1p activity is required for localization of Cdc7p in vivo but not for its kinase activity in vitro."] [source: PMID:9420333 "may be mediated by inactivation of Spg1p on one spindle pole"] (GDP-Spg1-preferring antiserum: GTP-Spg1 predominates in mitosis when Cdc7 is on the SPB; Cdc7 asymmetry). Byr4 sits on SPBs lacking Cdc7; Byr4 overexpression displaces Spg1 and Cdc7
+- Localisation and nucleotide-state asymmetry [source: PMID:9420333 "We demonstrate that Spg1p localizes to the spindle pole body in interphase and to both spindle poles during mitosis."] [source: PMID:9420333 "Spg1p activity is required for localization of Cdc7p in vivo but not for its kinase activity in vitro."]; GDP-Spg1-preferring antiserum: GTP-Spg1 predominates in mitosis when Cdc7 is on the SPB; Cdc7 asymmetry [source: PMID:9420333 "may be mediated by inactivation of Spg1p on one spindle pole"]. Byr4 sits on SPBs lacking Cdc7; Byr4 overexpression displaces Spg1 and Cdc7
   from SPBs [source: PMID:10799520 "In contrast, Byr4 overexpression prevented Spg1 and Cdc7 localization to SPBs."].
 - Anchoring: Sid4-Cdc11 scaffold; Cdc11 N-terminus binds Spg1 (Morrell 2004, PMID:15062098,
   in UniProt SUBUNIT, not cached). Cached Cdc11 papers: "Spg1p, Sid2p, and Mob1p are detected

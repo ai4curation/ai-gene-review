@@ -41,7 +41,7 @@ understudied ("dark") gene. Provenance is recorded inline as
   from the Huh et al. global GFP screen
   [source: PMID:14562095 "provide localization information for 70% of previously unlocalized proteins"].
 - **Nuclear periphery (HDA)** — SGD annotation GO:0034399 from the SWAp-Tag N'-GFP
-  library screen [source: PMID:26928762 "Nuclear periphery"] (localization category) (is one of the assigned classes: `GTT3-goa.tsv` row GO:0034399 HDA PMID:26928762).
+  library screen (localization category [source: PMID:26928762 "Nuclear periphery"] is one of the assigned classes: `GTT3-goa.tsv` row GO:0034399 HDA PMID:26928762).
 - **Membrane (IBA)** — GO:0016020, phylogenetic (GO_Central) inference.
 - Two orthogonal high-throughput localizations agree on nuclear-envelope / perinuclear
   membrane. `nuclear periphery` (a nuclear-lumen-proximal region) and `nuclear membrane`

@@ -36,7 +36,7 @@ publications in `publications/` or the deep-research file.
   binding extended the half-life of Cdc4"; the Ub site is separate from the degron
   pocket ("phosphodegron peptides that bind Fbw7 and Cdc4 did not diminish Ub
   binding by the" propeller). Graded non-core (regulates Cdc4's own turnover).
-- Cdc4 is itself turned over via the proteasome adaptor Cic1: [source: PMID:11500370 "proteins Cdc4 and Grr1, substrate recognition subunits of the SCF complex"] [source: PMID:11500370 "interacts in vitro and in vivo with Cdc4"] (are stabilised in cic1 mutants; Cic1).
+- Cdc4 is itself turned over via the proteasome adaptor Cic1: [source: PMID:11500370 "proteins Cdc4 and Grr1, substrate recognition subunits of the SCF complex"] are stabilised in cic1 mutants; Cic1 [source: PMID:11500370 "interacts in vitro and in vivo with Cdc4"].
 
 ## Localisation
 
@@ -45,7 +45,7 @@ publications in `publications/` or the deep-research file.
   1-106; the NES-fused cytoplasmic form "Cdc4 was unable to complement the growth
   defect of cdc4-1 cells" but degrades cytoplasmic Far1. Basis of the nucleus and
   nuclear SCF complex IDA rows (both ACCEPT).
-- [source: PMID:2244914 "the CDC4 gene product localizes in the nucleus by two different biochemical"] [source: PMID:2244914 "includes the CDC4 gene product as a component of the yeast nuclear skeleton"] (preparations of nucleoskeletal proteins). Nuclear-matrix IDA graded
+- [source: PMID:2244914 "the CDC4 gene product localizes in the nucleus by two different biochemical"] preparations of nucleoskeletal proteins; [source: PMID:2244914 "includes the CDC4 gene product as a component of the yeast nuclear skeleton"]. Nuclear-matrix IDA graded
   MARK_AS_OVER_ANNOTATED: the nucleus is right, the "matrix" claim is a 1990
   fractionation interpretation never substantiated later; deep research: "the most
   defensible modern annotation is **nuclear SCF substrate receptor**".

@@ -41,7 +41,7 @@ EC 2.7.11.1. Essential gene.
 
 ## Spindle assembly checkpoint
 - Ark1 required for the attachment response (unlike budding yeast Ipl1 = tension only)
-  [source: PMID:12676091 "the single aurora kinase of fission yeast, Ark1, is required for the attachment response"] [source: PMID:12676091 "the loss of Ark1 from kinetochores ... overides the checkpoint response to microtubule depolymerization"] (required for Mad2 kinetochore association and Mad2-Mad3 complex).
+  [source: PMID:12676091 "the single aurora kinase of fission yeast, Ark1, is required for the attachment response"]; required for Mad2 kinetochore association and Mad2-Mad3 complex; [source: PMID:12676091 "the loss of Ark1 from kinetochores ... overides the checkpoint response to microtubule depolymerization"].
 - Ark1 kinase activity directly required to maintain SAC arrest; PP1(Dis2) silences
   [source: PMID:19592249 "Aurora (Ark1) kinase activity is directly required to maintain spindle checkpoint arrest, even in the presence of many unattached kinetochores"].
 - Ark1 is high in the hierarchy of SAC protein recruitment (with Mph1)

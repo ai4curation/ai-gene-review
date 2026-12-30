@@ -6,7 +6,7 @@
 ## Function
 - Acetolactate synthase EC 2.2.1.6: "Reaction=2 pyruvate + H(+) = (2S)-2-acetolactate + CO2;" [UniProt:P36620]; ThDP, Mg2+ cofactors; FAD (flavoprotein keyword). First step of valine (and leucine) synthesis, second step of isoleucine synthesis [UniProt:P36620 PATHWAY lines].
 - Gene cloned; complements S. cerevisiae ilv2 deletion [source: PMID:8299177 "The putative ilv1 isolated from S. pombe was shown to encode a functional subunit of acetolactate synthase by complementation of an S. cerevisiae strain deleted for the ILV2 locus."].
-- S. pombe AHAS enzymology [source: PMID:4698210 "The regulatory properties of acetohydroxy acid synthetase (AHAS), the first enzyme in the biosynthetic pathway to valine and the second in the isoleucine pathway, were investigated in the fission yeast Schizosaccharomyces pombe."] [source: PMID:4698210 "K(i) = 0.1 mM"] (valine feedback). Extract-based; gene assignment by curator.
+- S. pombe AHAS enzymology [source: PMID:4698210 "The regulatory properties of acetohydroxy acid synthetase (AHAS), the first enzyme in the biosynthetic pathway to valine and the second in the isoleucine pathway, were investigated in the fission yeast Schizosaccharomyces pombe."]; valine feedback [source: PMID:4698210 "K(i) = 0.1 mM"]. Extract-based; gene assignment by curator.
 - PMID:4821071 is abstract-less in cache (regulation of BCAA enzymes); IDA rows deferred to curator.
 
 ## Localization
