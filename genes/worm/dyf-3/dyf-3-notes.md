@@ -76,7 +76,7 @@ PTHR21547, Pfam Cluap1). dyf-11 is the true IFT54/TRAF3IP1 ortholog.
 
 ### 5. Cell-autonomous, DAF-19/RFX–regulated ciliary gene
 - [PMID:15713455 "dyf-3 acts cell-autonomously for fluorescent dye uptake"].
-- [source: PMID:15713455 "Reduction of dyf-3Colon, two colonsgfp expression in a daf-19 mutant suggests that dyf-3 expression is regulated by DAF-19 transcription factor"]. (X-box/RFX ciliary
+- [source: PMID:15713455 "suggests that dyf-3 expression is regulated by DAF-19 transcription factor"]. (X-box/RFX ciliary
   gene battery — consistent with a dedicated ciliary component.)
 
 ### 6. Required for cilia-dependent sensory behaviors (downstream/indirect)

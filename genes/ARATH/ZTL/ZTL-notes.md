@@ -47,7 +47,7 @@ with GIGANTEA (GI), which stabilizes ZTL in a blue-light-enhanced manner.
   stability through a blue-light-enhanced GI interaction." ZTL is localized mainly in the
   cytoplasm. (Supports response to blue light + photoreceptor activity, LOV/FMN.)
 
-- [source: file:ARATH/ZTL/ZTL-deep-research-falcon.md "Targeted Degradation of PSEUDO-RESPONSE REGULATOR5 by an SCF^ZTL Complex Regulates Clock Function and Photomorphogenesis in Arabidopsis thaliana"] (Kiba, Henriques, Sakakibara, Chua, Plant Cell 2007) (PMID:17693530) — "the Pseudo-Receiver (PR) domain of PRR5
+- "Targeted degradation of PSEUDO-RESPONSE REGULATOR5 by an SCFZTL complex regulates clock function and photomorphogenesis in Arabidopsis thaliana" (PMID:17693530; Kiba, Henriques, Sakakibara, Chua, Plant Cell 2007) — "the Pseudo-Receiver (PR) domain of PRR5
   interacts directly with the F-box protein ZEITLUPE (ZTL) in vitro and in vivo, and ZTL
   targets PRR5 for degradation by 26S proteasomes in the circadian clock and in early
   photomorphogenesis." Explicitly demonstrates an SCF^ZTL E3 ligase complex. (Supports protein
