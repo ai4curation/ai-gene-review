@@ -35,7 +35,7 @@ Trp ~21.4 µM; UniProt BIOPHYSICOCHEMICAL PROPERTIES).
   BCH (inhibitor), JPH203 (LAT1-selective inhibitor). LAT1 is a BBB drug-delivery route and
   anti-cancer target.
 - **Toxicant mimicry**: methylmercury-L-cysteine complex [PMID:12117417]; S-nitroso-L-cysteine
-  [PMID:15769744]; Trp/kynurenine exchange cycle "immunoregulatory tryptophan influx/kynurenine efflux cycle" (PMID:17896864).
+  [PMID:15769744]; Trp/kynurenine exchange cycle [source: PMID:17896864 "immunoregulatory tryptophan influx/kynurenine efflux cycle"].
 
 ## Localization
 

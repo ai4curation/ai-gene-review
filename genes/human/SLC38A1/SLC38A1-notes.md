@@ -62,7 +62,7 @@ neurotransmitters themselves.
 ## Placenta / pregnancy
 
 System A activity in placental trophoblast; SNAT1 contributes to that activity and is
-down-regulated by hypoxia. "contribution of SNAT1 to system A amino acid transporter activity in human placental trophoblast" (PMID:20599747) (cited in UniProt) (PMID:12388062 hypoxia reduces System A). "female pregnancy" (GO:0007565, IEA from rat) is a
+down-regulated by hypoxia. [source: PMID:20599747 "contribution of SNAT1 to system A amino acid transporter activity in human placental trophoblast"] (cited in UniProt) (PMID:12388062 hypoxia reduces System A). "female pregnancy" (GO:0007565, IEA from rat) is a
 whole-organism physiological context downstream of the transport function — SNAT1
 supplies amino acids but does not itself execute "pregnancy" => over-annotated.
 

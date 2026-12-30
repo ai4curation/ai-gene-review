@@ -9,8 +9,7 @@ MAN1B1 encodes the human Endoplasmic reticulum mannosyl-oligosaccharide 1,2-alph
 (ER alpha-1,2-mannosidase I, ERManI, ERMan1, Man9-mannosidase). It is a true, active glycosidase.
 
 - [source: file:human/MAN1B1/MAN1B1-uniprot.txt "EC=3.2.1.113"] and CAZy GH47 family membership.
-- It "catalyzes the first mannose trimming step in mammalian Asn-linked oligosaccharide biosynthesis"
-  "the enzyme that catalyzes the first mannose trimming step in mammalian Asn-linked oligosaccharide biosynthesis" (PMID:10409699).
+- It is [source: PMID:10409699 "the enzyme that catalyzes the first mannose trimming step in mammalian Asn-linked oligosaccharide biosynthesis"].
 - Cleaves a single specific alpha-1,2-mannose at low concentration: the recombinant enzyme "removes a
   single mannose residue from Man9GlcNAc and [1H]-NMR analysis indicates that the only product is
   Man8GlcNAc isomer B, the form lacking the middle-arm terminal alpha 1,2-mannose"

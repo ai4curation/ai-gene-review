@@ -36,7 +36,7 @@ Pyrin (TRIM20) also acts as a selective-autophagy receptor that targets inflamma
 ## Localization
 Cytoplasm/cytoskeleton (associates with microtubules and actin), perinuclear filaments and lamellar ruffles/lamellipodium; colocalizes with ASC specks; autophagosome (during precision autophagy). Isoform 2 (lacking exon 2) translocates to the nucleus.
 [file:human/MEFV/MEFV-uniprot.txt SUBCELLULAR LOCATION]
-"associates with microtubules and colocalizes with actin filaments" (PMID:11468188)
+[source: PMID:11468188 "associates with microtubules and colocalizes with actin filaments"]
 [PMID:11115844 nuclear translocation of an alternatively spliced isoform]
 
 ## Disease

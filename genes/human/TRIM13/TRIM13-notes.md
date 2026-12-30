@@ -10,7 +10,7 @@ ER membrane-anchored, single-pass membrane protein. Chromosome 13 (B-CLL minimal
 (No PRYSPRY; differs from TRIM5.)
 
 ## Core functions (UniProt FUNCTION + experimental)
-1. ER membrane-anchored E3 ubiquitin ligase in ERAD: retrotranslocation/turnover of membrane and secretory proteins from the ER; acts on misfolded and regulated correctly-folded proteins. Interacts (via C-terminal domain) with VCP/p97. "novel transmembrane E3 ubiquitin ligase involved in ERAD" (PMID:17314412) (UniProt)
+1. ER membrane-anchored E3 ubiquitin ligase in ERAD: retrotranslocation/turnover of membrane and secretory proteins from the ER; acts on misfolded and regulated correctly-folded proteins. Interacts (via C-terminal domain) with VCP/p97. [source: PMID:17314412 "novel transmembrane E3 ubiquitin ligase involved in ERAD"] (UniProt)
    - Supports GO:0036503 ERAD pathway (IDA, IBA), GO:0004842 ubiquitin-protein transferase (IDA), GO:0061659 ubiquitin-like protein ligase activity (IDA), GO:0043161 proteasome-mediated Ub-dependent catabolism (IDA), GO:0051865 protein autoubiquitination (IDA), GO:0005789 ER membrane (IDA/EXP).
 2. Regulates ER-stress-induced autophagy / reticulophagy; coiled-coil required; colocalizes with p62/SQSTM1 and ZFYVE1 (DFCP1) at perinuclear ER; may act as tumor suppressor. "TRIM13 regulates ER stress induced autophagy and clonogenic ability" (PMID:22178386)
    - Supports GO:0016239 positive regulation of macroautophagy (IDA, IBA), GO:0097038 perinuclear ER (IDA).

@@ -70,7 +70,7 @@ facilitated transport" for all substrates.
 ## Localization
 - **Primary: plasma membrane** — apical in intestinal/renal epithelia
   [source: file:human/SLC22A4/SLC22A4-uniprot.txt "Localized to the apical membrane of small"] (Q9H015 CC:SUBCELLULAR LOCATION) (PMID:20601551) (intestines), basal in Sertoli cells of the blood–testis barrier
-  [source: PMID:35307651 "OCTN) 1 primarily localized to the basal membrane of SCs"]; Q9H015 [source: PMID:35307651 "Localized to the basal membrane of"] (Sertoli cells).
+  [source: PMID:35307651 "OCTN) 1 primarily localized to the basal membrane of SCs"] [source: file:human/SLC22A4/SLC22A4-uniprot.txt "Localized to the basal membrane of Sertoli cells"].
 - **Mitochondrion (debated, secondary)** — Lamhonwah & Tein reported GFP/RFP-hOCTN1
   mitochondrial localization and L-carnitine uptake by isolated mitochondria
   [source: PMID:16729965 "report novel localization of the organic cation/carnitine transporter, OCTN1, to mitochondria"]; also HPA immunofluorescence (GO_REF:0000052)

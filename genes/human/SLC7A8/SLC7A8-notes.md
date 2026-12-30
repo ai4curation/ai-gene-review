@@ -58,7 +58,7 @@ which it needs for plasma-membrane trafficking and stability.
   the iodotyrosine MIT; not T4/rT3: [source: PMID:26305885 "LAT2 showed a net uptake of T3, 3,3'-T2, and MIT"].
   Genuine secondary activity → KEEP_AS_NON_CORE (GO:0015349 MF, GO:0070327 BP).
 - **Methylmercury-L-cysteine** (xenobiotic, molecular mimicry): transported as a methionine mimic:
-  "the methylmercury-L-cysteine complex is a substrate for human L-type large neutral amino acid transporter (LAT) 1 and LAT2" (PMID:12117417). Real in-vitro activity but an incidental mimicry
+  [source: PMID:12117417 "the methylmercury-L-cysteine complex is a substrate for human L-type large neutral amino acid transporter (LAT) 1 and LAT2"]. Real in-vitro activity but an incidental mimicry
   substrate, not an evolved function → GO:0019534 "toxin transmembrane transporter activity"
   marked MARK_AS_OVER_ANNOTATED.
 - L-nitrosocysteine, L-DOPA (UniProt): further broad-specificity substrates.

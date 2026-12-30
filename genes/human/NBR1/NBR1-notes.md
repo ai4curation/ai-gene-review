@@ -26,7 +26,7 @@ NBR1 is a ubiquitin-binding autophagy cargo receptor that, like its functional p
 
 ## Innate immunity / antiviral selective autophagy
 - "NBR1 mediates autophagic degradation of IRF3 to negatively regulate type I interferon production" (PMID:35914352) — NBR1 binds IRF3 (both unphosphorylated and phosphorylated) and targets it for autophagic degradation; negatively regulates type I IFN. Interacts with IRF3; induced upon viral infection.
-- "PB1 protein of influenza A virus inhibits the innate immune response by targeting MAVS for NBR1-mediated selective autophagic degradation" (PMID:33577621) — NBR1 recognizes ubiquitinated MAVS (K27-linked) and delivers it to autophagosomes; influenza PB1 hijacks this; NBR1 deficiency impairs MAVS degradation. Verified via PubMed (not cached). Supports antiviral innate immune response / selective autophagy roles.
+- [source: PMID:33577621 "PB1 protein of influenza A virus inhibits the innate immune response by targeting MAVS for NBR1-mediated selective autophagic degradation"] — NBR1 recognizes ubiquitinated MAVS (K27-linked) and delivers it to autophagosomes; influenza PB1 hijacks this; NBR1 deficiency impairs MAVS degradation. Verified via PubMed (not cached). Supports antiviral innate immune response / selective autophagy roles.
 
 ## SRBD1 clearance / cellular senescence
 - [source: PMID:38169523 "Selective Autophagy Receptor NBR1... Directing the Clearance of SRBD1"] — NBR1 interacts with SRBD1 and clears it via the autophagic-lysosomal pathway, retarding nucleus pulposus cell senescence. full_text_available: true.

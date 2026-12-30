@@ -41,7 +41,7 @@ below is anchored to a cached publication in `publications/` with a verbatim quo
 ## NLRP3 inflammasome licensing (non-catalytic, scaffold)
 
 - Genetic screens in mouse identified NEK7 as essential for NLRP3 activation
-  "...Screen Identifies NEK7 as an Essential Component of NLRP3 Inflammasome Activation" (PMID:26553871) (title);
+  [source: PMID:26553871 "...Screen Identifies NEK7 as an Essential Component of NLRP3 Inflammasome Activation"] (title);
   [source: PMID:26814970 "We have shown that Nek7 is an essential factor that specifically and non-redundantly functions downstream of potassium efflux to regulate the activation of the NLRP3 inflammasome."].
 - Direct binding to NLRP3 LRR; kinase-dead NEK7 (K64M) rescues
   [source: PMID:26642356 "These results indicate that the kinase activity of NEK7 is nonessential for activation of the NLRP3 inflammasome."]

@@ -32,7 +32,7 @@ substrates.
   and "failed to act on N (1)-acetylspermidine, spermidine or the preferred PAO substrate,
   N (1), N (12)-diacetylspermine".
 - Designation as spermine oxidase to distinguish from back-conversion PAO:
-  "novel flavin-containing spermine oxidase of mammalian cell origin" (PMID:12141946).
+  [source: PMID:12141946 "novel flavin-containing spermine oxidase of mammalian cell origin"].
 - The contrasting PAOX enzyme (PMID:12477380) has preference ranking
   "N1-acetylspermine= N1-acetylspermidine> N1,N12-diacetylspermine>>spermine", i.e. the
   opposite of SMOX; the same paper notes SMO "prefers spermine over N1-acetylspermine".

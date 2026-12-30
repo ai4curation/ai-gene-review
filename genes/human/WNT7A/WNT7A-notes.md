@@ -14,7 +14,7 @@ HGNC:12786. Secreted, lipid-modified (O-palmitoleoyl Ser-206 by PORCN) Wnt-famil
 
 ## Receptor binding / mechanism
 - Signals through a FZD5 x LRP6 receptor complex; modulated by Dickkopf proteins
-  "interaction with A FZD5 x LRP6 receptor complex and modulation by Dickkopf proteins" (PMID:12857724).
+  [source: PMID:12857724 "interaction with A FZD5 x LRP6 receptor complex and modulation by Dickkopf proteins"].
 - Interacts with FZD5; promotes synapse formation via FZD5 [source: PMID:20530549 "Frizzled-5, a receptor for the synaptic organizer Wnt7a"] (file UniProt SUBUNIT/FUNCTION; PMID:26908622 INTERACTION WITH FZD5).
 - Wnt7-specific CNS vascular signaling requires GPR124/RECK: "Interacts (via intrinsically
   disordered linker region) with RECK; interaction with RECK confers ligand selectivity for

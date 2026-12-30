@@ -34,7 +34,7 @@ UniProt: P17568 (NDUB7_HUMAN). HGNC:7702. Gene ID 4713. NCBI taxon 9606.
   "NDUFB7 and NDUFA8 are located at the intermembrane surface of complex I" (PMID:21310150)
   (This paper's title/abstract is explicitly about NDUFB7 — HIGH relevance, VERIFIED.)
 - **Complex membership (MS)** — identified as a subunit by immunopurification + MS of human Complex I.
-  "subunit composition of the human NADH dehydrogenase" (PMID:12611891)
+  [source: PMID:12611891 "subunit composition of the human NADH dehydrogenase"]
 - **Complex membership (structure)** — cryo-EM of human megacomplex I2III2IV2 assigns individual CI subunits.
   [source: PMID:28844695 "precise assignment of individual subunits of"]
 - **Accessory-subunit importance** — systematic accessory-subunit KO/proteomics: accessory subunits are

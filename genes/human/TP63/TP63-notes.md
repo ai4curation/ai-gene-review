@@ -40,7 +40,7 @@ ectoderm."
 
 The apoptosis and DNA-damage rows are also real but isoform- and
 cell-type-specific. The original cloning paper showed that TP63 isoforms differ
-in death-inducing activity "multiple products with transactivating, death-inducing, and dominant-negative activities" (PMID:9774969), and Reactome
+in death-inducing activity [source: PMID:9774969 "multiple products with transactivating, death-inducing, and dominant-negative activities"], and Reactome
 models TP63 with TP73 in promoter-binding events for canonical p53-family
 pro-apoptotic target genes such as BAX, BBC3/PUMA, TP53I3/PIG3, FAS, PERP and
 GSDME.

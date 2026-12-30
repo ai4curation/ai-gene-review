@@ -24,7 +24,7 @@ RecA and yeast Rad51 — the central recombinase of homologous recombination (HR
   "RAD51 mutants cause replication defects and chromosomal instability" (PMID:22778135);
   PMID:25585578 (FBH1/RAD51 ubiquitylation & fork stability).
 - **Interstrand crosslink repair.** RAD51 has a role in ICL repair; a dominant RAD51
-  variant separates ICL repair from HR. "Function in DNA Interstrand Crosslink Repair Independent of Homologous Recombination" (PMID:26253028).
+  variant separates ICL repair from HR. [source: PMID:26253028 "Function in DNA Interstrand Crosslink Repair Independent of Homologous Recombination"].
 - **Nucleosome interaction.** Cryo-EM: RAD51 filament binds nucleosomal DNA and peels
   it from the histone octamer. [source: PMID:38509361 "directly bind to the nucleosomal DNA"];
   filament peels nucleosomal DNA (GO:0031491 nucleosome binding IDA).

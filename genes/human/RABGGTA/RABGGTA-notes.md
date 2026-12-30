@@ -76,7 +76,7 @@ partners of RABGGTA (escort protein and catalytic beta subunit), consistent with
 block [source: file:human/RABGGTA/RABGGTA-uniprot.txt "Q92696; P24386: CHM; NbExp=7; IntAct=EBI-9104196, EBI-2515129;"],
 [source: file:human/RABGGTA/RABGGTA-uniprot.txt "Q92696; P53611: RABGGTB; NbExp=10; IntAct=EBI-9104196, EBI-536715;"].
 - PMID:21905166 (Esposito 2011): CHM/REP1 (P24386) — a choroideremia REP1 missense variant p.H507R prevents
-  REP1 binding to RabGGTase "a missense variant that prevents the binding of REP1 with Rab geranylgeranyl transferase" (PMID:21905166).
+  REP1 binding to RabGGTase [source: PMID:21905166 "a missense variant that prevents the binding of REP1 with Rab geranylgeranyl transferase"].
 - PMID:28514442 (BioPlex/Huttlin 2017): CHM (P24386) and RABGGTB (P53611), AP-MS.
 - PMID:31209342 (Kuchay 2019, GGTase3): WITH RABGGTB (P53611). This paper is about a NEW prenyltransferase
   GGTase3 = PTAR1 + RabGGTB; RABGGTB is the shared beta subunit. The interaction captured here is the

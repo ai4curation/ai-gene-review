@@ -10,7 +10,7 @@ alternative-ORF peptide: SMIM1 is the canonical product of its own protein-codin
   complexes [source: PMID:23505126 "we now know that SMIM1 can form molecular complexes (likely homodimers) via disulphide bonds"].
 - Transmembrane protein on RBCs [source: PMID:23563606 "evolutionarily conserved transmembrane protein expressed on RBCs"].
 - Type II topology, Vel on C-terminus [source: PMID:26452714 "In conclusion, all our experimental data argue for SMIM1 being a type II membrane protein that displays the Vel antigen on its C-terminus."].
-- Tail-anchored, homodimers in cell-free system "is a tail-anchored transmembrane protein and readily forms homodimers in a cell-free system" (PMID:32301496).
+- Tail-anchored, homodimers in cell-free system [source: PMID:32301496 "is a tail-anchored transmembrane protein and readily forms homodimers in a cell-free system"].
 - Dimerization via Cys77 and TM GxxxG [source: PMID:31879955 "dimerization is mediated both by an extracellular Cys77-dependent, homomeric"] (abstract only).
 
 ### Function (unknown)

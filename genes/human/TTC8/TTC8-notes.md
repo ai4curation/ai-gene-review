@@ -29,7 +29,7 @@ syndrome type 8 (BBS8, MIM:615985) and nonsyndromic retinitis pigmentosa 51 (RP5
   phenotype (IMP, GO:0048560).
 
 - **LZTFL1 regulates BBSome ciliary trafficking**: BBSome (incl. TTC8) cytoplasmic localization
-  and ciliary trafficking; LZTFL1 controls SMO and BBSome ciliary entry. "LZTFL1 regulates ciliary trafficking of the BBSome and Smoothened." (PMID:22072986) Supports cytoplasm (EXP) and
+  and ciliary trafficking; LZTFL1 controls SMO and BBSome ciliary entry. [source: PMID:22072986 "LZTFL1 regulates ciliary trafficking of the BBSome and Smoothened."] Supports cytoplasm (EXP) and
   BBSome/SHH-pathway role.
 
 - **NPHP5/Cep290 regulate BBSome integrity; BBS8 interacts with NPHP5/IQCB1**: Depletion of
