@@ -8,18 +8,19 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import requests
 import typer
 import yaml
 from typing_extensions import Annotated
 
 from ai_gene_review.alphafold.afdb import (
     AlphafoldUnavailable,
+    cached_uniprot_path,
     default_cache_dir,
     fetch_model,
     fetch_prediction,
     fetch_uniprot_record,
     model_path,
-    uniprot_path,
 )
 from ai_gene_review.alphafold.review import (
     report_for_accession,
@@ -70,6 +71,12 @@ def fetch_cmd(
         path = fetch_model(accession, cache_dir=cache_dir, refresh=refresh, entry=entry)
     except AlphafoldUnavailable as error:
         typer.secho(f"AFDB: {error}", fg=typer.colors.YELLOW)
+        raise typer.Exit(code=1)
+    except requests.RequestException as error:
+        # A 5xx or a dropped connection, after uniprot_http has exhausted its
+        # retries. Worth a one-liner rather than a traceback: the accession form
+        # is meant to be looped over a rule's members.
+        typer.secho(f"{accession}: request failed: {error}", fg=typer.colors.YELLOW)
         raise typer.Exit(code=1)
     version = entry.model_version or "unknown"
     typer.echo(f"{resolved.label}: AFDB model v{version} cached at {path}")
@@ -133,6 +140,6 @@ def cache_status_cmd(
     state = "cached" if path.is_file() else "not cached"
     typer.echo(f"{resolved.label}: model {state} ({path})")
     if resolved.folder is None:
-        record = uniprot_path(resolved.accession, cache_dir)
+        record = cached_uniprot_path(resolved.accession, cache_dir)
         record_state = "cached" if record.is_file() else "not cached"
         typer.echo(f"{resolved.label}: UniProt record {record_state} ({record})")

@@ -14,6 +14,7 @@ import json
 from pathlib import Path
 
 import pytest
+import requests
 import yaml
 from typer.testing import CliRunner
 
@@ -690,7 +691,9 @@ def accession_cache(tmp_path) -> Path:
     afdb.prediction_path("P00001", cache_dir).write_text(
         json.dumps(PAYLOAD), encoding="utf-8"
     )
-    afdb.uniprot_path("P00001", cache_dir).write_text(UNIPROT_RECORD, encoding="utf-8")
+    afdb.cached_uniprot_path("P00001", cache_dir).write_text(
+        UNIPROT_RECORD, encoding="utf-8"
+    )
     return cache_dir
 
 
@@ -705,9 +708,22 @@ def test_report_for_accession_places_features_without_a_gene_folder(accession_ca
 
 
 def test_report_for_accession_needs_the_cached_uniprot_record(accession_cache):
-    afdb.uniprot_path("P00001", accession_cache).unlink()
+    afdb.cached_uniprot_path("P00001", accession_cache).unlink()
     with pytest.raises(afdb.AlphafoldUnavailable, match="no cached UniProt record"):
         report_for_accession("P00001", cache_dir=accession_cache)
+
+
+def test_report_for_accession_names_the_primary_accession_of_a_secondary_one(tmp_path):
+    # An older rule's member list can name an accession UniProt has since made
+    # secondary: the record caches under the name asked for, while the model is
+    # keyed on the entry's primary accession. Say which to use rather than
+    # reporting the model as uncached.
+    cache_dir = tmp_path / "afdb"
+    record = afdb.cached_uniprot_path("P99999", cache_dir)
+    record.parent.mkdir(parents=True, exist_ok=True)
+    record.write_text(UNIPROT_RECORD, encoding="utf-8")
+    with pytest.raises(afdb.AlphafoldUnavailable, match="P99999 is a secondary"):
+        report_for_accession("P99999", cache_dir=cache_dir)
 
 
 def test_report_command_accepts_a_bare_accession(accession_cache, tmp_path):
@@ -759,7 +775,7 @@ def test_fetch_command_caches_the_uniprot_record_for_an_accession(
     assert afdb.model_path("P00001", cache_dir).is_file()
     # Without the record there is nothing to place the features against, so the
     # accession form has to cache it where the gene form reads the gene folder.
-    assert afdb.uniprot_path("P00001", cache_dir).is_file()
+    assert afdb.cached_uniprot_path("P00001", cache_dir).is_file()
     report = report_for_accession("P00001", cache_dir=cache_dir)
     assert report.accession == "P00001"
 
@@ -782,6 +798,21 @@ def test_fetch_uniprot_record_reports_an_unknown_accession(tmp_path, monkeypatch
     )
     with pytest.raises(afdb.AlphafoldUnavailable, match="no entry for P00001"):
         afdb.fetch_uniprot_record("P00001", cache_dir=tmp_path)
+
+
+def test_fetch_command_reports_a_failed_request_as_a_one_liner(tmp_path, monkeypatch):
+    # Not a 404 but an exhausted retry: the accession form is looped over a
+    # rule's members, so this has to read as a message rather than a traceback.
+    def boom(url: str, **_: object):
+        raise requests.ConnectionError("connection reset")
+
+    monkeypatch.setattr(uniprot_http, "requests_get", boom)
+    result = CliRunner().invoke(
+        alphafold_app, ["fetch", "P00001", "--cache-dir", str(tmp_path / "cold")]
+    )
+    assert result.exit_code == 1
+    assert "P00001: request failed: connection reset" in result.output
+    assert "Traceback" not in result.output
 
 
 def test_cache_status_command_reports_the_record_for_an_accession(

@@ -78,10 +78,10 @@ class ReviewTarget:
         return f"{self.gene} ({self.accession})" if self.gene else self.accession
 
 
-def uniprot_file(organism: str, gene: str, genes_root: Path) -> Path:
+def gene_uniprot_file(organism: str, gene: str, genes_root: Path) -> Path:
     """The gene folder's cached UniProt flat file.
 
-    >>> uniprot_file("human", "PTEN", Path("genes")).as_posix()
+    >>> gene_uniprot_file("human", "PTEN", Path("genes")).as_posix()
     'genes/human/PTEN/PTEN-uniprot.txt'
     """
     return genes_root / organism / gene / f"{gene}-uniprot.txt"
@@ -111,7 +111,7 @@ def resolve_target(
     from ai_gene_review.sequence_read.core import read_uniprot
 
     if gene is not None:
-        path = uniprot_file(target, gene, genes_root)
+        path = gene_uniprot_file(target, gene, genes_root)
         if not path.is_file():
             raise FileNotFoundError(
                 f"{path} not found; run `just fetch-gene {target} {gene}` first"

@@ -2,6 +2,7 @@
 
 from ai_gene_review.alphafold.afdb import (
     AlphafoldUnavailable,
+    cached_uniprot_path,
     default_cache_dir,
     entry_from_payload,
     fetch_model,
@@ -12,7 +13,6 @@ from ai_gene_review.alphafold.afdb import (
     load_uniprot_path,
     model_path,
     prediction_path,
-    uniprot_path,
 )
 from ai_gene_review.alphafold.features import (
     band_fractions,
@@ -43,9 +43,9 @@ from ai_gene_review.alphafold.review import (
 from ai_gene_review.alphafold.targets import (
     ACCESSION_RE,
     ReviewTarget,
+    gene_uniprot_file,
     is_accession,
     resolve_target,
-    uniprot_file,
 )
 
 __all__ = [
@@ -63,6 +63,7 @@ __all__ = [
     "StructureConfidence",
     "band_fractions",
     "build_report",
+    "cached_uniprot_path",
     "classify_region",
     "default_cache_dir",
     "entry_from_payload",
@@ -70,6 +71,7 @@ __all__ = [
     "fetch_model",
     "fetch_prediction",
     "fetch_uniprot_record",
+    "gene_uniprot_file",
     "is_accession",
     "load_confidence",
     "load_prediction",
@@ -84,6 +86,4 @@ __all__ = [
     "report_for_gene",
     "report_to_dict",
     "resolve_target",
-    "uniprot_file",
-    "uniprot_path",
 ]

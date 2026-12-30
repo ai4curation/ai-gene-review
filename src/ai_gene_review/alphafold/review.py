@@ -37,6 +37,7 @@ from ai_gene_review.alphafold.models import (
     StructuralEvidenceReport,
     StructureConfidence,
 )
+from ai_gene_review.alphafold.targets import gene_uniprot_file
 from ai_gene_review.sequence_read.core import ProteinRecord, read_uniprot
 
 #: UniProt feature types a molecular-function or cellular-component claim rests on.
@@ -258,7 +259,7 @@ def report_for_gene(
     feature_types: tuple[str, ...] = REVIEW_FEATURE_TYPES,
 ) -> StructuralEvidenceReport:
     """Build the report for a gene folder from the cached UniProt record and model."""
-    uniprot = genes_root / organism / gene / f"{gene}-uniprot.txt"
+    uniprot = gene_uniprot_file(organism, gene, genes_root)
     if not uniprot.is_file():
         raise FileNotFoundError(
             f"{uniprot} not found; run `just fetch-gene {organism} {gene}` first"
@@ -284,9 +285,22 @@ def report_for_accession(
     so a rule member can be reported on without a review being created for it.
     The report is identical in every other way, caveats included, and carries no
     ``gene`` or ``organism``: nothing here knows them.
+
+    An older rule's member list can name an accession UniProt has since made
+    secondary. The record is then cached under the name it was asked for while
+    the model and prediction are keyed on the entry's primary accession, so say
+    which accession to use rather than report the model as uncached.
     """
+    record = read_uniprot(load_uniprot_path(accession, cache_dir))
+    if record.accession != accession:
+        raise AlphafoldUnavailable(
+            f"the UniProt record cached for {accession} is entry "
+            f"{record.accession}, so {accession} is a secondary accession; "
+            f"AFDB keys on the primary one, so fetch and report on "
+            f"{record.accession}"
+        )
     return _report_from_record(
-        read_uniprot(load_uniprot_path(accession, cache_dir)),
+        record,
         gene=None,
         organism=None,
         cache_dir=cache_dir,

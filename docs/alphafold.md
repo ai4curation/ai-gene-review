@@ -50,8 +50,12 @@ so run `just fetch-gene <organism> <gene>` first. For the accession form there i
 no such record, so `afdb-fetch` caches the UniProt flat file next to the model
 (`.cache/alphafold/<ACC>/<ACC>-uniprot.txt`) and `afdb-report` reads it from there;
 `afdb-cache-status` reports both files, since the model alone is not enough to run
-a report. A gene folder's own record always wins over the cached copy: it is the
-record the review was written against.
+a report. The two records are independent — the gene form reads the folder's
+copy, the accession form the cached one, and neither falls back to the other, so
+`just afdb-report P60484` reports no cached record even though `genes/human/PTEN/`
+holds one. They can drift, too: `just fetch-gene` refreshes the folder's copy and
+`--refresh` only the cached one. For a protein that has a folder, name it as a
+gene folder, so the report is read from the record the review was written against.
 
 The accession form exists for the proteins a **rule** review covers. An ARBA or
 UniRule condition set names UniProt accessions, and most of its members have no
