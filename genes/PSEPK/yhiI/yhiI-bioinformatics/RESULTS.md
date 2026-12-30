@@ -13,6 +13,26 @@ python compare_yhii.py P37626.txt
 
 “The wild-type strain used in this study is Escherichia coli K-12 MG1655 Δ(argF-lac)U169 rprA::lacZ (53).” [PMID:32127419](https://pubmed.ncbi.nlm.nih.gov/32127419/) “Proteins in cluster 1 were strongly enriched for OM proteins, cluster 2 with IM proteins, and cluster 3 and 4 with soluble proteins (Fig. 3C).” [PMID:32127419](https://pubmed.ncbi.nlm.nih.gov/32127419/) The YHII / P37626 entry in Table S3, row 1504 of “Average ratio and clustering,” has replicate assignments 2 and 2 and the experimental location IM. The six extracted fields retain the experimental assignments separately from prior annotations in the spreadsheet. [Table S3](https://pmc-oa-opendata.s3.amazonaws.com/PMC7055658.1/mSystems.00808-19-st003.xlsx) · [Extracted fields](Sueki-Table-S3.tsv)
 
+Reproduce the six Table S3 fields from the published workbook with openpyxl.
+
+```sh
+curl -fsSL 'https://pmc-oa-opendata.s3.amazonaws.com/PMC7055658.1/mSystems.00808-19-st003.xlsx' -o Table-S3.xlsx
+python extract_sueki.py Table-S3.xlsx | diff - Sueki-Table-S3.tsv
+```
+
+## Chromosomal neighbors
+
+The following coding sequences are on the plus strand of KT2440 chromosome NC_002947.4. Positions are one-based and inclusive. [RefSeq feature table for the region](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002947.4&rettype=ft&retmode=text&seq_start=5927000&seq_stop=5947000)
+
+| Locus | Chromosome interval | RefSeq product | Protein accession |
+| --- | --- | --- | --- |
+| PP_5205 | 5935939–5936388 | EVE domain-containing protein | WP_010955729.1 |
+| PP_5206 | 5936484–5937443 | HlyD family secretion protein | WP_010955730.1 |
+| PP_5207 | 5937440–5940160 | ribosome-associated ATPase/putative transporter RbbA | WP_010955731.1 |
+| PP_5208 | 5940162–5941274 | ABC transporter permease | WP_010955732.1 |
+
+The upstream EVE-domain gene ends 95 bases before PP_5206. PP_5206 overlaps the downstream rbbA (PP_5207) by four bases. One base separates rbbA from PP_5208, which encodes an annotated ABC transporter permease. The spacing is consistent with cotranscription of the three downstream genes. It leaves their physical association and the identity of an outer-membrane partner unresolved.
+
 ## Electronic source
 
 The graft lies at the internal Proteobacteria node PTN000764877. Its path from the PANTHER 19 root is PTN002411688 → PTN001252467 → PTN000764877. The E. coli YhiI leaf PTN000764882 is a descendant of that node. The following lines give the graft and its ancestral IBD source. [Family tree](https://archive.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR30438) · [PAINT snapshot](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/)
