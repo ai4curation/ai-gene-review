@@ -270,7 +270,7 @@ def run_relay() -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[s
         ("Wild type", "module", "wild_type", 1.0),
         ("acaA null", "module", "acaa_null", 1.0),
         ("pdsA null", "module", "pdsa_null", 1.0),
-        ("regA null,\nmodule's wiring", "module", "rega_null", 1.0),
+        ("regA null, our reading\nof the module", "module", "rega_null", 1.0),
         ("regA null, receptor\nadaptation added", "module_plus_receptor_adaptation", "rega_null", 1.0),
         ("Wild type,\n30% of sites filled", "module", "wild_type", 0.3),
     ]

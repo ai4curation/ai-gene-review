@@ -70,7 +70,7 @@ removed one gene at a time, changing nothing else, with ten random runs each.
 | *carA* null | Nothing is passed on | The module's premise; no paper quoted here | Not tested |
 | *acaA* null | Stimulated cells respond, but nothing is passed on | Fails to aggregate | Consistent |
 | *pdsA* null | One front, then cAMP stays high and cells fire out of step | Fails to aggregate unless the enzyme is added back | Consistent |
-| *regA* null, wired as in the module | **Every cell locks on** | **Still makes waves, with too many spiral centres** | **No** |
+| *regA* null, our reading of the module | **Every cell locks on** | **Still makes waves, with too many spiral centres** | **No** |
 | *regA* null, with a second off-switch added | Cells keep firing in disorganised bursts | As above | Closer |
 
 "Consistent" is deliberately weak. The papers report whether cells aggregate, and our
@@ -83,19 +83,33 @@ does not.
 
 ### What this says about the module
 
-The module has RegA as the only thing that switches a cell off, "letting the oscillator
-reset rather than saturate". If that were the whole story, cells without RegA would
-stay on for good. They do not: *regA* mutants show
-[source: PMID:17659086 "crowded-wave phenotypes due to the emergence of abnormally large numbers of spiral cores"].
-So something else must also switch cells off. Two candidates for a curator to check:
+**The module cannot describe a *regA* null at all.** It puts two enzymes that break down cAMP
+into one step: PdsA, which works outside the cell, and RegA, which works inside it. Removing
+only RegA is therefore not possible in the module or its Boolean version. To model it, we had
+to separate the two, so the *regA* result above depends on **our reading of the module**.
 
-- the receptor adapting to a steady signal, which the module does not mention;
-- the other enzyme that breaks down cAMP inside the cell, DdPDE6
-  [source: PMID:17040207 "cAMP-/cGMP-stimulated class II DdPDE6"].
+We gave each enzyme the job the module's text gives it. PdsA clears cAMP outside the cell. RegA
+resets the cell,
+[source: file:modules/dicty_extracellular_camp_relay.yaml "letting the oscillator reset rather than saturate"].
+Read that way, RegA is the only thing that can turn off a cell that is making cAMP, and
+without it cells stay on for good. PdsA cannot do it instead: such a cell makes cAMP faster than
+PdsA clears it. We checked this by also letting cells switch off whenever the cAMP around
+them ran low, and they still locked on in all 10 runs (a one-off test, not part of `run.py`).
+
+Real cells do not lock on. *regA* mutants show
+[source: PMID:17659086 "crowded-wave phenotypes due to the emergence of abnormally large numbers of spiral cores"].
+So either our reading is wrong, or something else also switches cells off. For a curator to
+check:
+
+- whether PdsA and RegA should be separate steps in the module;
+- whether the receptor adapts to a steady signal, which the module does not mention;
+- whether the other enzyme that breaks down cAMP inside the cell, DdPDE6, takes over
+  [source: PMID:17040207 "Intracellular cAMP is degraded by the DdPDE2, a class I enzyme regulated by histidine kinase/phospho-relay, and by the cAMP-/cGMP-stimulated class II DdPDE6."].
+  DdPDE2 is another name for RegA.
 
 The module also has no recovery period after a pulse. We had to add one, because a wave
-needs it. Neither change has been made to the module; that needs its own evidence and
-its own pull request.
+needs it. We have not changed the module; that needs its own evidence and its own pull
+request.
 
 ### How far to trust it
 
@@ -103,8 +117,8 @@ its own pull request.
   only 4 of the first 16 settings did, all with a long recovery. The mutants were not tuned.
 - **Time and distance have no units**, so wave speed and period cannot be compared with
   real cells.
-- **The *regA* result follows from the wiring**, not from the rates: with the only
-  off-switch gone, nothing can switch off.
+- **The *regA* result follows from how we read the module**, not from the rates: with the
+  only off-switch gone, nothing can switch off.
 - **We did not count spiral centres**, so "closer" is a judgement from the pictures and
   from cells not locking on.
 
