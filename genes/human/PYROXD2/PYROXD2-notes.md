@@ -1,0 +1,27 @@
+# Human PYROXD2
+
+## Localization and phenotype
+
+The hepatic-cell study places PYROXD2 at the inner membrane/matrix and identifies COX5B as a partner. The knockout affects morphology and bioenergetics. [PMID:31170524, “The aim of this study is to investigate the subcellular localization and biological function of PYROXD2 in hepatic cells.”] [PMID:31170524, “The results showed that PYROXD2 was imported to the mitochondrial inner membrane/matrix by Tom40 and Tim23, but not Mia40.”] [PMID:31170524, “PYROXD2 interacted with complex IV subunit COX5B.”] [PMID:31170524, “Knockout of PYROXD2 decreased MMP, intracellular ROS, complex IV activity, cell proliferation, ATP content and mtDNA copy number, but increased mtROS levels and the number of immature mitochondria.”]
+
+A patient with biallelic variants had a different respiratory-chain readout. Complex I protein abundance fell, whereas complex IV abundance and CS-normalized enzyme activities were preserved. [PMID:35055180, “In the present paper, we report biallelic variants in PYROXD2 identified by genome sequencing in a patient with suspected mitochondrial disease.”] [PMID:35055180, “The ratio of each OXPHOS complex subunit in the patient fibroblasts was normalized to that of the controls and showed a significant reduction in complex I (70% abundance) compared to the controls, whilst complexes II, III, IV, and V were normal (Figure 4C).”] [PMID:35055180, “Similarly, the activity of the enzymes in cultured patient fibroblasts was within the reference range when expressed relative to CS and CII; however, the activity was higher when normalized to protein (Supplemental Table S2).”]
+
+Fibroblasts also had increased mitochondrial superoxide. The primary cause of their mitoribosomal phenotype remains unresolved. [PMID:35055180, “Functional studies in patient fibroblasts showed a heightened sensitivity to mitochondrial metabolic stress and increased mitochondrial superoxide levels.”] [PMID:35055180, “The primary cause of the changes to the mitoribosomal levels in patient fibroblasts remains to be demonstrated.”]
+
+Human mitochondrial fractionation and protein-specific records support the organelle. Table S1B row 874 places Q8N2H3 in the high-confidence set. S1A row 982 has no valid carbonate ratios. [PMID:34800366, “We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP).”]
+
+HPA067394 stains mitochondria in U2OS cells. The MitoCarta3.0 all-genes worksheet gives no subcompartment for Q8N2H3. Source rows, URLs and workbook fingerprints are in PYROXD2-source-records.md.
+
+## Molecular activity
+
+InterPro:IPR002937 Amine oxidase > GO:oxidoreductase activity ; GO:0016491. UniProtKB-SubCell:SL-0170 Mitochondrion matrix > GO:mitochondrial matrix ; GO:0005759.
+
+Human metabolic associations identify candidate methylated amines. [PMID:35120996, “Our study identified new associations at this locus for N6-methyllysine and N6,N6-dimethyllysine.”] [PMID:35120996, “The common feature across these disparate molecules is the presence of a methylated amine, suggesting a specific role for PYROXD2 oxidoreductase action on CH-NH groups that would lead to the removal of a methyl group from these molecules.”]
+
+The related CtmA/CtmB bacterial enzyme has a measured substrate and requires both subunits. These findings support a redox fold but do not specify a human reaction. [PMID:29716998, “Here, we describe a limonene dehydrogenase that was purified from the facultatively anaerobic betaproteobacterium Castellaniella defragrans 65Phen grown on monoterpenes under denitrifying conditions in the absence of molecular oxygen.”] [PMID:29716998, “The purified limonene:ferrocenium oxidoreductase activity hydroxylated the methyl group of limonene (1-methyl-4-(1-methylethenyl)-cyclohex-1-ene) yielding perillyl alcohol ([4-(prop-1-en-2-yl)cyclohex-1-en-1-yl]methanol).”] [PMID:29716998, “Heterologous expression of CtmA, CtmB, and CtmAB in Escherichia coli demonstrated that limonene dehydrogenase activity required both subunits, each carrying a flavin cofactor.”]
+
+The increase in mouse Pyroxd2 followed Prdm16 perturbation. It cannot by itself establish a cardiac function for human PYROXD2. [PMID:37842925, “This study performed in-depth pathophysiological and molecular analyses of male and female Prdm16csp1/wt mice that carry systemic, monoallelic Prdm16 gene inactivation.”] [PMID:37842925, “We verified up-regulated expression of Pbxip1 and Pyroxd2 in Prdm16csp1/wt hearts using qPCR (Figure 3G).”]
+
+House finch PYROXD2 gave no detectable carotenoid turnover under the cell assay conditions. The human substrate remains open. [PMID:40167337, “All genes were cloned from house finch sequences except CYP2C19, which we cloned from Gouldian finch ( Erythrura gouldiae ) DNA based on a previous analysis of Gouldian finch colour morphs.”] [PMID:40167337, “We cloned and tested PYROXD2 in our cell culture assays, but did not detect any carotenoid metabolising activity (Figure S6).”]
+
+In 786-0 renal carcinoma cells, increased YueF expression inhibited growth. This gain-of-expression result does not establish a direct cell-cycle function. [PMID:21731453, “Here, we examined the expression of the YueF gene in RCC tissues and the effect of YueF on cell proliferation in RCC 786-0 cells.”] [PMID:21731453, “Lentivirus-mediated YueF overexpression in RCC 786-0 cells caused cell-cycle arrest in the G1 phase and dramatically reduced proliferation in culture.”]
