@@ -13,3 +13,11 @@
 
 ## GO-CAM
 - gomodel:67c10cc400002026: SPCC1235.02 enables GO:0004076 part_of GO:0009102 (IGI PMID:10525840 + IBA); no occurs_in given.
+
+
+## PANTHER 19.0 IBA Phylogenetic Context Audit (2026-12-23)
+
+- Generated `bio2-phylo.yaml` (`PTHR22976:SF2`, leaf `PTN001492081`, 363 aa, `0` duplications and 1 HGT node `PTN009057711` below LUCA root `PTN000540961`; family review `interpro/panther/PTHR22976/PTHR22976-review.yaml` assessed `MOSTLY_COHERENT`, noting divergent archaeal `HcgA` on the separate archaeal branch).
+- Added structured `propagation_review` and verbatim `bio2-phylo.yaml` + `PTHR22976-review.yaml` quotes across all 3 GOA `IBA` rows:
+  - `GO:0004076` (`ACCEPT`, `NO_FAILURE_CORE`, 4/4 seeds in `PTN000540981`, `self_seed: true`, `target_in_seed_clade: true`) and `GO:0009102` (`ACCEPT`, `NO_FAILURE_CORE`, 4/4 seeds in `PTN009057711`, `self_seed: true`, `target_in_seed_clade: true`).
+  - `GO:0051537` (`ACCEPT`, `NO_FAILURE_CORE`, single bacterial seed *E. coli* `BioB` `P12996`, `target_in_seed_clade: false`, 52% identity over 318 aligned columns spanning 92% of `P12996`; sacrificial `[2Fe-2S]` sulfur-donor cluster is conserved across BioB/BIO2 biotin synthases and assessed `SOUND` in `PTHR22976-review.yaml`).

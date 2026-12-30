@@ -205,7 +205,11 @@ a function in this process** (or have this activity, or act in this location) �
 on the biology, from the literature and your synthesized understanding of the gene.
 If you do open the tsv, ignore the gene-product-to-term relationship type (the
 QUALIFIER column) — it plays no role in review reasoning, and any such value you
-encounter in a YAML row is likewise inert; never add, edit, or argue from it. The two
+encounter in a YAML row is likewise inert; never add, edit, or argue from it. In
+particular, ignore `acts_upstream_of_or_within` and the other `acts_upstream_of*`
+values: judge the term in its own right, and never give the qualifier as a reason to
+keep a row, make it non-core or demote it (CLAUDE.md, "Ignore the `acts_upstream_of*`
+qualifiers"). The two
 annotation flags that DO matter are applied consistently and surfaced in the YAML
 rows: `negated: true` (a NOT annotation asserts the absence of the function — never
 review it as if it claimed the function) and `qualifier: contributes_to` (a complex

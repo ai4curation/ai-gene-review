@@ -1,0 +1,26 @@
+# spe-5 (V-type proton ATPase subunit B 2; VATB2_CAEEL, Q9N5A0)
+
+## Identity & Subfamily Placement
+- **Gene / UniProt**: *Caenorhabditis elegans* `spe-5` (`Y110A7A.12`, `WB:WBGene00004959`, `UniProtKB:Q9N5A0`, 501 aa, sequence version 1), an autosomal (chromosome I) male-germline-enriched V-ATPase V1 non-catalytic B-subunit paralog [PMID:22446317, "We determined that spe-5, which is on chromosome I, encodes one of two V-ATPase B paralogous subunits."].
+- **PANTHER subfamily**: `PANTHER:PTHR43389:SF2` (`PTN000389757`, leaf `PTN000389759`), a *Caenorhabditis*-specific duplication branch (`C. elegans` `spe-5` + `C. briggsae` `A8XMY2`) derived alongside the X-linked ubiquitous somatic paralog `vha-12` (`F20B6.2`, `UniProtKB:Q19626`, `PTHR43389:SF4`) [file:worm/spe-5/spe-5-phylo.yaml; PMID:22446317].
+- **Key sequence determinants**: Retains the invariant inter-subunit arginine finger `Arg392` (`PANTHER:PTHR43389#arg_finger`), the catalytic-cleft aromatic `Tyr363` (`PANTHER:PTHR43389#catalytic_cleft_aromatic`), and the non-catalytic `GLPHN` loop `His193`/`Asn194` (`PANTHER:PTHR43389#noncatalytic_loop`) despite elevated sequence divergence (`83%` identity to `VHA-12`, branch length `0.839` from `PTN000389697`) [PMID:22446317; file:worm/spe-5/spe-5-phylo.yaml].
+
+## Germline Specialization & FB-MO Acidification
+1. **Escape from X-chromosome meiotic silencing (`PMID:22446317`)**:
+   - In *C. elegans*, most V-ATPase subunit families are encoded by single somatic genes, except when the somatic gene sits on the X chromosome, which undergoes transcriptional silencing during male germline meiosis. Because `vha-12` is X-linked, autosomal `spe-5` is strongly upregulated in developing spermatocytes to supply V1 B subunits after `vha-12` transcription shuts down (persisting `VHA-12` protein allows arrested `spe-5` spermatocytes to bud ~4% viable sperm before depletion) [PMID:22446317].
+2. **Acidification and morphogenesis of fibrous body-membranous organelles (FB-MOs) (`PMID:9178007`, `PMID:22446317`)**:
+   - During spermatogenesis, Golgi-derived specialized secretory/lysosome-related vesicles called fibrous body-membranous organelles (FB-MOs) partition major sperm protein (MSP) and membrane proteins into budding haploid spermatids and become acidified as fibrous bodies disassemble in spermatids [PMID:9178007; PMID:22446317].
+   - Anti-SPE-5 immunofluorescence localizes SPE-5 directly to MOs in budding spermatids and mature spermatozoa (merging with the MO monoclonal marker 1CB4, not the plasma membrane), and LysoSensor Blue/Yellow DND-160 staining proves that `spe-5(ok1054)` null spermatocytes fail to acidify FB-MOs, causing distended/vacuolated FB-MOs and arrest as multinucleate terminal spermatocytes defective in the second meiotic division [PMID:9178007; PMID:22446317].
+3. **Suppression of necrotic cell death (`PMID:16005300`)**:
+   - Syntichaki et al. 2005 (`PMID:16005300`) showed that hypomorphic `spe-5(hc93)` reduces hyperactive `mec-4(d)` touch-neuron necrotic death (`IGI` on `GO:0043068`), reflecting low-level somatic `spe-5` contribution to endolysosomal/vacuolar acidification required downstream of necrotic execution rather than dedicated apoptotic/cell-death signaling (`MARK_AS_OVER_ANNOTATED`).
+
+## WormBase MOD Description Audit (`spe-5-deep-research-wormbase.md`)
+- WormBase's hand-written synopsis (`WB:WBGene00004959`) predates Gleason et al. 2012 (`PMID:22446317`):
+  1. `OUTDATED_STATEMENT`: `"SPE-5 may also play a role in acidification of the FB-MO, a process known to occur during C. elegans spermatid formation."` — Gleason et al. 2012 (`PMID:22446317`) directly demonstrated that SPE-5 localizes to MO membranes and is required for FB-MO acidification (`spe-5(ok1054)` abolishes LysoSensor acidification).
+  2. `OUTDATED_STATEMENT`: `"defined by six cold-sensitive alleles, spe-5 is required for morphogenesis of the Golgi-derived fibrous body-membranous organelle (FB-MO) complex"` — `spe-5` is not only defined by six early EMS/cold-sensitive alleles (`hc93`, `hc110`, `oz3`, `eb29`, `eb30`, etc.) but also by molecularly characterized null deletion (`ok1054`) and nonsense (`q790`, Trp393Stop) alleles in `Y110A7A.12` [PMID:22446317].
+  3. `MISSING_STATEMENT`: Omits the evolutionary rationale and genetic interaction with the X-linked somatic V1 B paralog `vha-12`, whose meiotic X-chromosome silencing necessitates autosomal `spe-5` upregulation during spermatogenesis [PMID:22446317].
+
+## Key Annotation Decisions
+- **`GO:0005886` (`plasma membrane`, `IBA`, `PTN000389697`)**: `REMOVE` (`PROPAGATION_BAD`, `LINEAGE_OR_TAXON_MISMATCH` + `COMPARTMENT_OR_COMPLEX_MISMATCH`), citing `spe-5-phylo.yaml` and `PMID:22446317` showing intracellular MO localization rather than plasma-membrane localization (MO fusion with the plasma membrane occurs only transiently during spermiogenesis activation).
+- **`GO:0043068` (`positive regulation of programmed cell death`)**: `MARK_AS_OVER_ANNOTATED` on both `IGI` (`PMID:16005300`, necrotic neurodegeneration permissive pH requirement, not programmed cell death regulation) and `IEA` (`GO_REF:0000117`).
+- **`GO:0046034` (`ATP metabolic process`)**: `MARK_AS_OVER_ANNOTATED` consistent with `PTHR43389-review.yaml`.

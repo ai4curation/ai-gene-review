@@ -33,3 +33,8 @@ completed later and wrote the file).
   drug-response row over-annotated; two rows UNDECIDED (17183368 PI3K/PKB sign; axon guidance sign
   from Rheb gain-of-function).
 - protein binding (Lst8) REMOVE; complex membership captures it.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- Chromatin DNA binding (PMID:29186112) is now MODIFY to chromatin binding, since ChIP does not show direct DNA contact.
+- Positive regulation of cell cycle is KEEP_AS_NON_CORE. Four broad ARBA parents of kept terms are TOO_GENERAL.

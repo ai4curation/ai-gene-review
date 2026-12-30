@@ -11,7 +11,7 @@ PTHR23255 contains BMP, activin/nodal, AMH and TGF-beta receptor branches. The s
 - PAINT node PTN002758232 supports the broadly conserved plasma-membrane assertion across the family, while PTN000583675 supports broad signaling-receptor complex and receptor serine/threonine kinase assertions.
 - The ACVR1C lineage has one PAINT IRD: PTN002758343 blocks GO:0048185 activin binding from PTN000583887 as of 2024-11-20. The current human ACVR1C seed has no GO:0048185 row, so the loss was recorded here and no exception row was needed.
 - Bare GO:0005515 rows were removed under the project protein-binding policy. This is a removal of an uninformative generic term, not a rejection of every underlying interaction.
-- Mouse ISS/IEA developmental transfers were left UNDECIDED where the exact donor experiment was outside the cached human primary-paper set.
+- Mouse ISS/IEA developmental transfers were left UNDECIDED where the exact donor experiment was outside the cached human primary-paper set. (Superseded: see the 2026-12-29 entry below.)
 
 ## Primary papers used most heavily
 
@@ -29,3 +29,11 @@ PTHR23255 contains BMP, activin/nodal, AMH and TGF-beta receptor branches. The s
 - Cholesterol/caveola/membrane-raft rows were kept only where PMID:17878231 directly placed TGF-beta receptors in caveolae or lipid rafts; abstract-only ROS, proliferation, xenobiotic, EMT, and endocardial-cushion rows were left unresolved.
 
 - PMID:34568316 supports TGFBR2-SE as a secreted soluble splice variant and explains the extracellular-region rows as isoform-specific rather than a localization of the canonical transmembrane receptor.
+
+## 2026-12-29 update
+
+The donor papers behind the propagated rows have since been cached and read. This supersedes the statements above that mouse ISS/IEA transfers, and the ROS, proliferation, xenobiotic, EMT and endocardial-cushion rows, were left UNDECIDED or unresolved. Current state, 276 rows: 99 REMOVE, 88 ACCEPT, 55 KEEP_AS_NON_CORE, 11 MODIFY, 10 TOO_GENERAL, 9 UNDECIDED, 4 MARK_AS_OVER_ANNOTATED.
+
+- 9 rows remain UNDECIDED (6 of them ISS or Ensembl transfers): GO:0002663, GO:0003148, GO:0005539, GO:0035162, GO:0046332.
+- The SMAD binding rows remain UNDECIDED, as stated above.
+- 4 upstream reference queries are now structured `source_defects` (SUSPECTED, CHECK).

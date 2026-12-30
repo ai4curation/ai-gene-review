@@ -22,3 +22,17 @@
   - `MARK_AS_OVER_ANNOTATED`: `GO:0000423` (*mitophagy*, `IBA` from `PTN001029551` seeded solely by `PomBase:SPAC227.04`) and `GO:0006497` (*protein lipidation*, `IDA` `PMID:12890687` `acts_upstream_of_or_within`, because `Atg10` is a protein-to-protein UBL E2 rather than a lipidating enzyme — `Atg3` catalyzes `LC3-PE` lipidation, and `PMID:12890687` explicitly ruled out `MAP-LC3` as an `Atg10` substrate).
   - `TOO_GENERAL`: `GO:0005737` (*cytoplasm*, `IEA`) and `GO:0006914` (*autophagy*, `ISO`), subsumed by `GO:0005829` and `GO:0000045`.
   - `REMOVE`: 5 `IPI` rows on bare `GO:0005515` (*protein binding* with `Atg5`, `Atg12`, `Atg7`) per GO protein-binding policy, plus `GO:0006983` (*ER overload response*, `ISO` from human `Q9H0Y0`, inheriting BHF-UCL's miscitation of `PMID:17256008`; `root_cause: SOURCE_BAD`, `failure_modes: [SOURCE_MISCITATION]`).
+
+## 4. Mitophagy re-check, 2026-12-27
+
+`GO:0000423` (*mitophagy*, `IBA`) changed from `MARK_AS_OVER_ANNOTATED` to `KEEP_AS_NON_CORE`. Section 3 above shows the earlier decision.
+
+- **The earlier reasons do not hold.** They read the breakdown of mitochondria in fission yeast as bulk turnover, but it is selective [PMID:33138913 "These findings suggest that Atg43 is specific to mitochondrial degradation, indicating that mitochondria are selectively degraded Atg43-dependently."]. They also cited `PMID:20723759`, which shows how the ATG12-ATG3 conjugate forms and never tests whether mitophagy needs Atg10.
+- **New evidence.** A genome-wide CRISPR screen in mouse C2C12 cells had seven mitophagy assays. Atg10 was a hit in three and had the strongest score of all genes in one (`PMID:31618756`). The authors mark it as a gene whose loss slows mitophagy in their Extended Data Fig. 2i. Scores and limits are in `genes/human/ATG10/ATG10-bioinformatics/RESULTS.md`.
+- **How far the role reaches.** Some mouse mitophagy goes ahead without the conjugate that Atg10 makes [PMID:25831013 "In addition, mitophagy was efficiently induced in Atg5 knockout mouse embryonic fibroblasts."].
+- The searches and a note for GO curators are in section 5 of `genes/human/ATG10/ATG10-notes.md`.
+
+## 5. Review follow-up, 2026-12-29
+
+- **`GO:0006983` (*ER overload response*, `ISO` from human `ATG10`) changed from `REMOVE` to `UNDECIDED`.** Section 3 above calls the human row a miscitation of `PMID:17256008`. Only the abstract of that paper has been read, so that claim went too far. The row now waits for the human one. Details and the search for the full text are in section 6 of `genes/human/ATG10/ATG10-notes.md`.
+- **The mouse screen alone is weak evidence.** Atg5, the protein that Atg10 joins to Atg12, was a hit in none of the seven assays (`PMID:31618756`). The human screen carries more weight (`PMID:31723608`).

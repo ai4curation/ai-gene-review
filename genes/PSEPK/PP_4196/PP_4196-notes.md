@@ -1,0 +1,9 @@
+# PP_4196 in Pseudomonas putida KT2440
+
+UniProt attributes the IF-2 name of unreviewed Q88FA2 to ProtNLM. [QuickGO](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=UniProtKB%3AQ88FA2&limit=1) returned zero annotations on 2026-12-29, matching the header-only GOA file. Europe PMC returned zero articles for the OR query across PP_4196, PP4196, PP_RS21790, Q88FA2, WP_010954953 and AAN69777. The genome references concern the strain as a whole. “Sequence analysis of the 6.18 Mb genome of strain KT2440 reveals diverse transport and metabolic systems.” [PMID:12534463] “In this work we have adopted a suite of state-of-the-art genomic analysis tools to revisit the functional and metabolic information encoded in the chromosomal sequence of strain KT2440.” [PMID:26913973]
+
+The native expression evidence comes from the KT2440 ribosome-profiling dataset. “P. putida was grown in glucose-containing M9 minimal medium in three biological replicates, and paired RNA-Seq and Ribo-Seq were performed.” [PMID:40413180] The [two feature rows](PP_4196-bioinformatics/RS-counts.csv) distinguish PP_4196 from infB. Neither the footprint counts nor the gene name assay the protein’s function.
+
+An isolated domain establishes one biochemical feature of bacterial IF2. “Here, we present the solution structures of GDP-bound and apo-IF2-G2 of Bacillus stearothermophilus and provide evidence that this isolated domain binds the 50 S ribosomal subunit and hydrolyzes GTP.” [PMID:22308033] The [controlled family comparison](PP_4196-bioinformatics/RESULTS.md) detects the GTPase and four other InfB profiles only in the same-strain InfB control. The predicted signal peptide suggests export. Direct localization and molecular activity of PP_4196 remain open.
+
+The Falcon and Perplexity research providers and the FEBA fitness data source were unavailable.
