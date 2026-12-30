@@ -10,7 +10,7 @@
 
 ## Historical Context
 
-PAP2/TRF4 was originally identified as a gene required for proper function of DNA topoisomerase I and was initially thought to be a DNA polymerase ("Pol kappa" / "Pol sigma") ("Isolation of mutants of Saccharomyces cerevisiae requiring DNA topoisomerase I", PMID:8647385). The protein was later conclusively shown to lack DNA polymerase activity and instead function as a poly(A) RNA polymerase [PMID:16260630, "Trf4 and Trf5 proteins of Saccharomyces cerevisiae exhibit poly(A) RNA polymerase activity but no DNA polymerase activity"].
+PAP2/TRF4 was originally identified as a gene required for proper function of DNA topoisomerase I and was initially thought to be a DNA polymerase ("Pol kappa" / "Pol sigma") "Isolation of mutants of Saccharomyces cerevisiae requiring DNA topoisomerase I" (PMID:8647385). The protein was later conclusively shown to lack DNA polymerase activity and instead function as a poly(A) RNA polymerase [PMID:16260630, "Trf4 and Trf5 proteins of Saccharomyces cerevisiae exhibit poly(A) RNA polymerase activity but no DNA polymerase activity"].
 
 ## TRAMP Complex
 
