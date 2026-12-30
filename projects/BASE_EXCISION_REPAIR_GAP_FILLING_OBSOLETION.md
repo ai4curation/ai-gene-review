@@ -457,11 +457,18 @@ approach*: the `MODIFY` plus `proposed_replacement_terms` edits can be made now,
 FEN1's `core_functions` entry waits on a GO release that
 `linkml-term-validator` resolves (author-supplied ids are hard validated), and
 only the rows' own terms wait on Reactome remapping its exports and a fresh
-`just fetch-gene`. While waiting,
-confirm the `GO:77701xx` allocation with the ontology editors: the ids here are
-reported verbatim from the merged `go-edit.obo` patch, but the range is
-unusual for GO, and it is cheap insurance before writing them into a
-hard-validated slot.
+`just fetch-gene`.
+
+The `GO:777xxxx` id range itself needs no query to the ontology editors: it is a
+live released range this repo already consumes. `genes/human/ARX/ARX-goa.tsv`
+carries `GO:7770021`–`GO:7770025` (Ensembl `GO_REF:0000107`, `20260724`, and
+UniProt IDA on `PMID:37883554`, `20251111`), `genes/human/GM2A/GM2A-goa.tsv`
+carries `GO:7770043 lipid chaperone activity`, that id resolves in the ontology
+cache (`cache/go/terms.csv`), and `genes/human/GM2A/GM2A-ai-review.yaml` already
+uses it in the hard-validated `core_functions.molecular_function` slot. The
+narrower true statement is that these two *specific* ids are not in a release
+yet — which is exactly what the phase 2 gate above already waits on, so no
+separate insurance step is needed.
 
 ## Related obsoletions
 
