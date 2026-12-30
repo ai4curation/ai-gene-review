@@ -41,3 +41,7 @@ PAINT gain for GO:0071013 (PANTHER 19.0): `PTHR10701	PTN000075760	GO:0071013	C	I
 PAINT gain for GO:0070990 (PANTHER 19.0): `PTHR10701	PTN000075760	GO:0070990	F	IBD	false	RGD:621301	taxon:2759	20231129`. [PMID:19605687, “To answer this question, we tested in the same manner the separate His-tagged SmB and SmD3 proteins for SMN interaction (Fig. 3A).”]
 
 PAINT gain for GO:0000398 (PANTHER 19.0): `PTHR10701	PTN000075760	GO:0000398	P	IBD	false	PomBase:SPAC26A3.08|SGD:S000000831|UniProtKB:P14678|UniProtKB:Q586Q6	taxon:2759	20250902`. [PMID:19605687, “Spliceosomal small nuclear ribonucleoproteins (snRNPs) in trypanosomes contain either the canonical heptameric Sm ring (U1, U5, spliced leader snRNPs), or variant Sm cores with snRNA-specific Sm subunits (U2, U4 snRNPs).”]
+
+SSm2-1, Sm15K and SSm1 name the same U2 subunit, Tb927.6.4340 ([UniProtKB D6XIG3](https://www.uniprot.org/uniprotkb/D6XIG3/entry)). Table 1 identifies the locus: [PMID:19429779, “Tb927.6.4340 Sm15K/SSm2.1* 12.8 10.3 4 U2 37 , 39”]. The paper also gives SSm1 as an alias: [PMID:19429779, “The trypanosome U2 snRNA binds a specific Sm complex in which the canonical SmB and SmD3 subunits are replaced by the U2-specific paralogues Sm15K (also termed SSm1) and Sm16.5K (SSm2), respectively (37, 39).”].
+
+The [U4 assembly module](../../../modules/tryb2_u4_snrnp_assembly.yaml) includes SmB in the U4 core. The [SMN assembly module](../../../modules/tryb2_smn_assisted_sm_core_assembly.yaml) describes the canonical-core intermediate assayed for the GO:0000387 row.

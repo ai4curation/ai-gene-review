@@ -13,3 +13,5 @@ The PTP fusion localizes SSm4 to the nucleoplasm. [PMID:20081062, “To determin
 The GFP speck image concerns SSm2-1. [PMID:17105994, “We next examined the localization of the GFP-fused SSm 2-1. The images presented in Figure 5, C-a and C-b, suggest that both the U2 snRNA and the GFP-fused protein are found in speckles.”]
 
 TrypTag reports one weak cytoplasmic signal. [PMID:36804636, “We generated cell lines and microscopy data in the procyclic life cycle stage by endogenous N- or C-terminal tagging, using the workflow outlined in the project announcement12.”] [PMID:36804636, TableS3 A2517 Tb927.7.6380. C-terminal N2517: blank. N-terminal Y2517: cytoplasm[weak,reticulated].]
+
+The [U4 assembly module](../../../modules/tryb2_u4_snrnp_assembly.yaml) places SSm4 in the ring at the U4 core assembly step.
