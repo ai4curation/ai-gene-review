@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who is signalling to whom? A test with simulated tissue</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: light; --ink: #191919; --muted: #595959; --line: #dcdcdc; --soft: #f6f6f4; --link: #1b64be; }
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 1180px; padding: 28px 20px 60px; font: 16px/1.5 system-ui, sans-serif; color: var(--ink); background: #fff; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; } h2 { font-size: 21px; margin: 44px 0 6px; } h3 { font-size: 16px; margin: 0 0 4px; }
+  p { max-width: 78ch; margin: 6px 0 12px; } a { color: var(--link); }
+  .note { border: 1px solid var(--line); background: var(--soft); border-radius: 6px; padding: 10px 14px; max-width: 82ch; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 14px; }
+  .card { border: 1px solid var(--line); border-radius: 6px; padding: 14px; display: flex; flex-direction: column; }
+  .card p { font-size: 14px; margin: 4px 0 10px; flex: 1; } .card a { font-weight: 600; }
+  .controls { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: end; margin: 14px 0; }
+  .controls label { font-size: 14px; color: var(--muted); display: grid; gap: 4px; }
+  select, input { font: inherit; } select { padding: 5px 8px; } input[type=range] { width: 230px; }
+  output { color: var(--ink); font-weight: 600; }
+  .maps { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 16px; }
+  .maps canvas { width: 100%; aspect-ratio: 48 / 42; display: block; }
+  .key { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 3px 12px; min-height: 22px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+  .ramp { display: inline-block; width: 90px; height: 9px; margin: 0 5px; background: linear-gradient(90deg, #ececec, #9dc8f7, #257de0, #0e3d7e); }
+  #cell { font-size: 14px; color: var(--muted); min-height: 24px; margin-top: 6px; }
+  .scroll { overflow-x: auto; } table { border-collapse: collapse; margin: 8px 0 12px; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 7px 12px; text-align: right; } th:first-child, td:first-child { text-align: left; }
+  thead th { font-weight: 600; vertical-align: bottom; } td.wrong { font-weight: 700; } td.wrong::after { content: " (false)"; font-weight: 400; }
+  figure { margin: 18px 0 30px; } figure img { max-width: 100%; height: auto; display: block; } figcaption { font-size: 14px; color: var(--muted); max-width: 84ch; margin-top: 6px; }
+</style>
+</head>
+<body>
+<h1>Who is signalling to whom? A test with simulated tissue</h1>
+<p>Some methods try to work out which cells signal to which, using gene counts from cells whose positions are known.
+In real tissue nobody knows the right answer. Here we do, because we simulated the tissue with
+<a href="https://github.com/ihh/rdc">rdc</a> and chose the signals ourselves.</p>
+<p class="note"><strong>All rates and gene counts are invented.</strong> We also adjusted the rates until each signal made a visible
+pattern, before scoring any method. The results show how methods behave on these tissues, not how accurate they are on real ones.</p>
+
+<h2>1. Watch the models run</h2>
+<p>Each link opens the live model in rdc's own viewer. <b>Reset</b> starts again from a random mix, and you can paint cells onto the
+board. The rules are the ones used in the benchmark. The board is larger, 64 sites on a side instead of 48. Black squares are empty sites.</p>
+<div class="cards">
+  <div class="card"><h3>Contact signal</h3><p>Notch-Delta lateral inhibition. An orange cell (high in Delta) turns the cells touching it blue
+    (target gene on), and blue cells cannot become orange. Watch orange cells end up spaced apart.</p>
+    <a href="rdc/viewer/?model=local/contact">Run the contact model</a></div>
+  <div class="card"><h3>Diffusing signal</h3><p>A few orange cells release a ligand, shown as a green haze. Cells with the receptor turn blue
+    where there is enough of it. Paint a new orange source and watch blue cells appear around it.</p>
+    <a href="rdc/viewer/?model=local/diffusing">Run the diffusing model</a></div>
+  <div class="card"><h3>No signal, mixed</h3><p>The same kinds of cell, but nobody signals. Neighbours only swap places, so any pattern
+    is chance.</p>
+    <a href="rdc/viewer/?model=local/no_signal_mixed">Run the mixed control</a></div>
+  <div class="card"><h3>No signal, patches</h3><p>Again nobody signals. Cells divide into their neighbours' places, so each kind forms patches.
+    The patches keep growing; the benchmark stops at time 4.</p>
+    <a href="rdc/viewer/?model=local/no_signal_patches">Run the patches control</a></div>
+</div>
+
+<h2>2. See what the methods were given, and what they found</h2>
+<p>The first map is the truth. The other three are the random gene counts a method sees. Move the slider to weaken the signal, lower the
+counts or thin out the cells.</p>
+<div class="controls">
+  <label>Tissue <select id="tissue"><option value="contact">Contact signal</option><option value="paracrine">Diffusing signal</option></select></label>
+  <label>What to change <select id="axis"><option value="signal">Signal strength</option><option value="depth">Counts per cell</option>
+    <option value="density">Share of sites with a cell</option><option value="layout">Signalling or not</option></select></label>
+  <label><span><span id="axisname"></span>: <output id="value"></output></span><input id="step" type="range" min="0" step="1"></label>
+</div>
+<div class="maps" id="maps"></div>
+<div id="cell" aria-live="off">Point at a cell to read its state and counts.</div>
+<h3 id="tabletitle" style="margin-top:14px"></h3>
+<div class="scroll"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<p id="reading"></p>
+<p style="font-size:14px;color:var(--muted)">The maps show one simulated tissue; the table covers ten. The decoys are pairs we added that do not signal.
+<b>Twin</b>: expressed exactly like the real pair, but its target gene never responds. <b>Patchy</b>: each gene fills its own unrelated patches.
+<b>Flat</b>: no pattern.</p>
+
+<h2>3. The whole picture</h2>
+<figure><img src="tissues.png" alt="Six simulated tissues: contact and diffusing signals, each with two controls without signalling">
+<figcaption><b>What we planted.</b> Top: the contact signal. Bottom: the diffusing signal. The two right-hand columns have the same mix of cells but no
+signalling, so a method that reports a signal there is wrong.</figcaption></figure>
+<figure><img src="recovery.png" alt="Line charts of how often each method finds the planted pair as conditions worsen, and the recovered range">
+<figcaption><b>What was found.</b> Comparing a ligand with its target gene in touching cells (blue) finds the contact signal almost always, and the
+diffusing signal in 6 of 10 runs. In a tissue four times larger it found the diffusing signal in 10 of 10. Comparing a ligand with its receptor
+(green) almost never finds either. The cell-type test (orange) ignores positions and reports the pair even at signal strength 0. Right: in the larger
+tissue the recovered range follows the truth. The contact signal reaches touching cells only; the diffusing one fades over several cells.</figcaption></figure>
+<h3>Caveats</h3>
+<ul>
+  <li>Patchy genes that have nothing to do with each other caused most of the false findings from the two spatial tests.</li>
+  <li>The diffusing signal has few senders, about 33 per tissue. That seems to be the main reason it is hard to find.</li>
+  <li>The cell-type test was given the true cell states, which no real analysis has.</li>
+  <li>A fourth method, COMMOT, was slow, so it was run only on the main cases. The report covers it.</li>
+</ul>
+<p>More detail: <a href="https://github.com/ai4curation/ai-gene-review/blob/cmungall/rdc-exploration-prototype/projects/EXECUTABLE_MODELS/spatial_ccc_benchmark.md">the report</a>
+and <a href="https://github.com/ai4curation/ai-gene-review/pull/11210">the draft pull request</a>.</p>
+
+<script type="module">
+const $ = id => document.getElementById(id);
+const data = await (await fetch('data.json')).json();
+const AXES = {
+  signal: ['Signal strength (1 = full)', [0, 0.02, 0.05, 0.1, 0.2, 0.5, 1], 1],
+  depth: ['Counts per cell (1 = full)', [0.05, 0.1, 0.2, 0.5, 1], 1],
+  density: ['Share of sites with a cell', [0.2, 0.35, 0.5, 0.7, 0.95], 0.95],
+  layout: ['Tissue', ['signalling', 'mixed', 'clonal'], 'signalling'],
+};
+const LAYOUT = { signalling: 'signalling', mixed: 'no signal, mixed', clonal: 'no signal, patches' };
+const STATE = {
+  sender: ['sender', '#f47230'], sender_on: ['sender', '#f47230'], responder_on: ['target gene on', '#257de0'],
+  neither: ['target gene off', '#cce3fd'], responder_off: ['target gene off', '#cce3fd'], other: ['cannot respond', '#dddddd'],
+};
+const METHODS = { liana_target: 'Ligand vs target gene, touching cells (LIANA+)', liana_receptor: 'Ligand vs receptor, touching cells (LIANA+)',
+  ligrec: 'Cell-type test, ignores positions (squidpy)' };
+const PAIR = { contact: ['DLL1', 'NOTCH1'], paracrine: ['TGFB1', 'TGFBR2'] };
+const RAMP = ['#ececec', '#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac', '#0e3d7e'];
+const HINT = 'Point at a cell to read its state and counts.';
+const TOP = 20;  // counts at or above this get the darkest colour
+let now;
+
+const shade = n => RAMP[Math.min(RAMP.length - 1, Math.ceil(Math.log1p(n) / Math.log1p(TOP) * (RAMP.length - 1)))];
+const place = (canvas, d, i) => { const k = canvas.width / 49; return [(d.xy[2 * i] + 0.7) * k, (d.xy[2 * i + 1] + 0.7) * k, k]; };
+
+function map(title, key, colour) {
+  const box = document.createElement('div'), h = document.createElement('h3'), canvas = document.createElement('canvas'), legend = document.createElement('div');
+  h.textContent = title; legend.className = 'key'; legend.innerHTML = key;
+  canvas.width = 588; canvas.height = 514; canvas.setAttribute('role', 'img'); canvas.setAttribute('aria-label', title);
+  const g = canvas.getContext('2d');
+  for (let i = 0; i < now.state.length; i++) {
+    const [x, y, k] = place(canvas, now, i);
+    g.fillStyle = colour(i); g.beginPath(); g.arc(x, y, k * 0.46, 0, 7); g.fill();
+  }
+  canvas.onpointermove = e => {
+    const r = canvas.getBoundingClientRect(), px = (e.clientX - r.left) * canvas.width / r.width, py = (e.clientY - r.top) * canvas.height / r.height;
+    let best = -1, near = 144;
+    for (let i = 0; i < now.state.length; i++) { const [x, y] = place(canvas, now, i), q = (x - px) ** 2 + (y - py) ** 2; if (q < near) { near = q; best = i; } }
+    $('cell').textContent = best < 0 ? HINT
+      : `This cell: ${STATE[now.states[now.state[best]]][0]}. Counts: ` + Object.entries(now.counts).map(([n, v]) => `${n} ${v[best]}`).join(', ') + '.';
+  };
+  box.append(h, canvas, legend); $('maps').append(box);
+}
+
+function draw() {
+  const tissue = $('tissue').value, axis = $('axis').value, [name, values] = AXES[axis], v = values[+$('step').value];
+  const want = { signal: 1, depth: 1, density: 0.95, layout: 'signalling', [axis]: v };
+  now = data.find(d => d.tissue === tissue && Object.entries(want).every(([k, x]) => d[k] === x));
+  $('axisname').textContent = name; $('value').textContent = LAYOUT[v] ?? v;
+  $('maps').replaceChildren(); $('cell').textContent = HINT;
+  const used = new Map(now.states.map(s => STATE[s]));
+  map('Truth: cell state', [...used].map(([n, c]) => `<span><span class="dot" style="background:${c}"></span>${n}</span>`).join(''), i => STATE[now.states[now.state[i]]][1]);
+  const ramp = `<span>0 <span class="ramp"></span> ${TOP} or more counts</span>`;
+  ['Ligand', 'Receptor', 'Target gene'].forEach((role, j) => { const [gene, counts] = Object.entries(now.counts)[j]; map(`${role}: ${gene}`, ramp, i => shade(counts[i])); });
+
+  const [ligand, receptor] = PAIR[tissue], real = now.layout === 'signalling' && now.signal > 0;
+  $('tabletitle').textContent = `How often each method reported a pair, in ten runs`;
+  $('head').innerHTML = `<tr><th>Method</th><th>${real ? 'Planted' : 'Not signalling here'}:<br>${ligand} and ${receptor}</th><th>Twin decoy</th><th>Patchy decoys</th><th>Flat decoys</th></tr>`;
+  const cell = (x, wrong) => `<td class="${wrong && x > 0 ? 'wrong' : ''}">${Math.round(100 * x)}%</td>`;
+  $('body').innerHTML = Object.entries(METHODS).map(([m, text]) => { const c = now.called[m];
+    return `<tr><td>${text}</td>${cell(c[ligand], !real)}${cell(c.same_expression_as_planted, true)}${cell(c.own_patches, true)}${cell(c.no_pattern, true)}</tr>`; }).join('');
+  const hit = Math.round(10 * now.called.liana_target[ligand]);
+  $('reading').textContent = real
+    ? `Here a signal was planted. The ligand-target test found it in ${hit} of 10 runs. The cell-type test also reports it, but it does so with no signal too, so that tells us nothing.`
+    : `Here nothing signals, so every report is false. The cell-type test still reported the pair in ${Math.round(10 * now.called.ligrec[ligand])} of 10 runs; the ligand-target test did in ${hit}.`;
+}
+function axis() { const [, values, start] = AXES[$('axis').value]; $('step').max = values.length - 1; $('step').value = values.indexOf(start); draw(); }
+$('tissue').onchange = draw; $('axis').onchange = axis; $('step').oninput = draw;
+axis();
+</script>
+</body>
+</html>

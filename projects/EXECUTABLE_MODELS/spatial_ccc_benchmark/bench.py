@@ -5,6 +5,7 @@
     just spatial-ccc-benchmark commot    # COMMOT on the core conditions (slow)
     just spatial-ccc-benchmark embryo    # compare with a public seqFISH embryo
     just spatial-ccc-benchmark figures
+    just spatial-ccc-benchmark demo      # build the browser demo
 """
 
 from __future__ import annotations
@@ -276,6 +277,14 @@ def embryo() -> None:
             "cells": a.n_obs, "share_detected": {g: round(float(v.mean()), 3) for g, v in has.items()},
         } | {f"Dll1_{g}": enrichment(xy / spacing, has["Dll1"], v, rng) for g, v in has.items() if v.sum() >= 20}
     dump("embryo.yaml", out)
+
+
+@app.command()
+def demo() -> None:
+    """Build the browser demo in .cache/spatial_ccc/demo. Serve that folder over HTTP."""
+    from demo import build
+
+    typer.echo(build())
 
 
 @app.command()

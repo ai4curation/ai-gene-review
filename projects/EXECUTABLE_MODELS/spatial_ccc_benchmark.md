@@ -178,6 +178,13 @@ just spatial-ccc-benchmark embryo    # downloads 32 MB once
 just spatial-ccc-benchmark figures
 ```
 
+For a browser demo, with the models running live and a slider through the results:
+
+```bash
+just spatial-ccc-benchmark demo                                       # build it (15 seconds)
+projects/EXECUTABLE_MODELS/spatial_ccc_benchmark/serve_demo.sh        # http://127.0.0.1:8071/
+```
+
 Models, scripts, full results and two small example tissues (`.h5ad`) are in
 [`spatial_ccc_benchmark/`](https://github.com/ai4curation/ai-gene-review/tree/main/projects/EXECUTABLE_MODELS/spatial_ccc_benchmark).
 Full-size tissues are written to the git-ignored `.cache/`.

@@ -3812,7 +3812,7 @@ validate-families-changed base:
     exit $rc
 
 # Spatial cell-cell communication benchmark on rdc-simulated tissue (exploration; not in CI).
-# Has its own environment, so nothing is added to this repository's. ARGS: install, run, commot, embryo, figures, test
+# Has its own environment, so nothing is added to this repository's. ARGS: install, run, commot, embryo, figures, demo, test
 spatial-ccc-benchmark *ARGS:
     #!/usr/bin/env bash
     set -euo pipefail
