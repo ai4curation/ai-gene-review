@@ -57,7 +57,7 @@ completion.
 - Interacts with TECR (the downstream trans-2-enoyl-CoA reductase, step 4) via its third
   lumenal loop; HACD2-TECR forms a stable complex ([PMID:38422897]).
   [PMID:38422897 "we identified a stable complex of human HACD2-TECR based on extensive in vitro characterizations"]
-  [source: file:human/HACD2/HACD2-uniprot.txt "Interacts CC (via the third lumenal loop) with TECR (PubMed:38422897)."]
+  [source: file:human/HACD2/HACD2-uniprot.txt "Interacts (via the third lumenal loop) with TECR (PubMed:38422897)."]
   (Note: quote above spans two CC lines in UniProt so cannot be used verbatim as
   supporting_text; TECR interaction verified from the abstract of PMID:38422897 instead.)
 - Interacts with BCAP31 (BAP31), which acts as an ER chaperone/quality-control factor

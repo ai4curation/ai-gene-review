@@ -93,7 +93,7 @@ only because the cited papers are the evidence for SUFU's own annotations.
 - **DYRK2 at the ciliary base.**
   [PMID:38968120 "This phosphorylation induces the dissociation of GLI2/GLI3 from suppressor, SUFU, and their translocation into the nucleus."]
   with a direct affinity measurement
-  [source: PMID:38968120 "In contrast, the phospho-GLI3S313309–345 peptide demonstrated reduced binding to SUFU, with a KD of 5.08"]
+  [source: PMID:38968120 "In contrast, the phospho-GLI3S313309–345 peptide demonstrated reduced binding to SUFU, with a KD of 5.08 × 10−6M"]
 - **ERK2/MAPK crosstalk.**
   [PMID:35831023 "Here we show that MAP kinase-mediated phosphorylation weakens the binding of the GLI1 transcription factor to its negative regulator SUFU."]
   quantitatively

@@ -65,7 +65,7 @@ enzymatic activity (NMN mimics the effect; the NAMPT inhibitor APO866 blocks it)
 Verbatim single-line quotes:
 - "ePBEF/NAMPT/visfatin (10-250 ng/ml) induced iNOS in a"
 - "triggered a biphasic ERK 1/2 activation"
-- "elicited a sustained \nactivation of NF-kappaB" -> use "activation of NF-kappaB and triggered a biphasic ERK 1/2 activation." (single line 70)
+- "elicited a sustained activation of NF-kappaB" -> use "activation of NF-kappaB and triggered a biphasic ERK 1/2 activation." (single line 70)
 - "exogenous nicotinamide mononucleotide, the product"
 - "of NAMPT activity, mimicked NF-kappaB activation and iNOS induction by"
 
@@ -108,8 +108,7 @@ Real but derivative of enzymatic NAD output; KEEP_AS_NON_CORE.
 - GO:0005515 protein binding, IPI PMID:32296183: HuRI binary interactome (high-throughput
   Y2H); interactor USP49 (Q70CQ1-2). MARK_AS_OVER_ANNOTATED.
 - GO:0042802 identical protein binding, IPI PMID:16783377 and PMID:19666527: NAMPT is a
-  homodimer, well supported [PMID:16783377 "SUBUNIT" homodimer; from UniProt
-  "Homodimer. {ECO:0000269|PubMed:16783377}."]. Homodimerization is functionally real
+  homodimer, well supported [source: file:human/NAMPT/NAMPT-uniprot.txt "SUBUNIT"] (PMID:16783377) [source: file:human/NAMPT/NAMPT-uniprot.txt "Homodimer. {ECO:0000269|PubMed:16783377}."] (homodimer; from UniProt) (PMID:16783377). Homodimerization is functionally real
   (the FK866 site and active site lie at the dimer interface), so ACCEPT / KEEP_AS_NON_CORE
   rather than over-annotated. GO:0042802 IEA (GO_REF:0000120) is redundant with these.
 

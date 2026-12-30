@@ -25,7 +25,8 @@ freshly fetched for Q9UK80.
 - Catalytic activity re-confirmed with active-site mapping and Cys-221 mutagenesis.
   [PMID:32011234 — active site, mutagenesis of Cys-221]
 - USP21 USP domain crystallized in complex with ubiquitin (PDB 3I3T/2Y5B/3MTN); structural Zn
-  site. "Polyubiquitin binding and cross-reactivity in the USP domain deubiquitinase USP21." (PMID:21399617)
+  site. [PMID:21399617 "Polyubiquitin binding and cross-reactivity in the USP domain
+  deubiquitinase USP21."]
 
 ## Substrate / process contexts (BP)
 1. **Ribosome-associated quality control (RQC), negative regulator.** USP21 (with OTUD3)

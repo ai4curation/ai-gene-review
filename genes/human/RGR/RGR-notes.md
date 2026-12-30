@@ -60,7 +60,7 @@ Although structurally a class-A GPCR opsin, RGR is not a canonical signalling GP
   "GPCR-family opsin, there is no consistent evidence that RGR activates G proteins or initiates
   a canonical second-messenger signaling cascade".
 - The paper notes RGR has variant, non-canonical G-protein-coupling motifs: it "contains the
-  variant\n motifs GRY and NA XX Y" (vs the canonical D(E)RY / NPxxY), i.e. impaired canonical
+  variant motifs GRY and NA XX Y" (vs the canonical D(E)RY / NPxxY), i.e. impaired canonical
   G-protein coupling [PMID:18474598].
 - Consequence: GPCR-signalling / phototransduction annotations (GO:0007186, GO:0007602,
   GO:0004930, GO:0008020) are best treated as family-level electronic/phylogenetic
@@ -72,8 +72,8 @@ Although structurally a class-A GPCR opsin, RGR is not a canonical signalling GP
 - SUBCELLULAR LOCATION: "Membrane; Multi-pass membrane protein"
   [file:human/RGR/RGR-uniprot.txt "Membrane"]. Functionally RGR is an ER/microsomal (RPE
   endoplasmic-reticulum) membrane protein; PMID:18474598 lists RGR-opsin among ER-associated
-  retinoid-processing proteins ("Several retinoid-processing\n proteins are associated with the
-  ER, including LRAT\n ..., 11- cis- RDH\n ..., RGR-opsin"). The GOA "plasma membrane" (IBA/TAS)
+  retinoid-processing proteins ("Several retinoid-processing proteins are associated with the
+  ER, including LRAT ..., 11- cis- RDH ..., RGR-opsin"). The GOA "plasma membrane" (IBA/TAS)
   annotations are phylogenetic transfers from signalling opsins and are not the biologically
   demonstrated location; "membrane" (GO:0016020) is defensible but non-specific.
 
@@ -87,9 +87,7 @@ Although structurally a class-A GPCR opsin, RGR is not a canonical signalling GP
 ## Disease
 
 - Mutations cause **Retinitis pigmentosa 44 (RP44)** [MIM:613769]; variant Ser66Arg (VAR_017034)
-  reported in RP patients [file:human/RGR/RGR-uniprot.txt "Retinitis pigmentosa 44 (RP44)";
-  PMID:10581022 "Mutations in RGR, encoding a light-sensitive opsin homologue, in patients with
-  retinitis pigmentosa"].
+  reported in RP patients [source: file:human/RGR/RGR-uniprot.txt "Retinitis pigmentosa 44 (RP44)"] [source: file:human/RGR/RGR-uniprot.txt "Mutations in RGR, encoding a light-sensitive opsin homologue, in patients with retinitis pigmentosa"] (PMID:10581022).
 
 ## Protein interaction (PMID:16189514) — abstract-only
 

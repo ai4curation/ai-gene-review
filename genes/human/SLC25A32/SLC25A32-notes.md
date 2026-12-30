@@ -58,7 +58,7 @@ UniProt: Q9H2D1 (S2532_HUMAN). Gene symbol SLC25A32; synonyms MFT, MFTC. Human, 
 - **RREI — Exercise intolerance, riboflavin-responsive (MIM:616839), autosomal recessive**
   [file:human/SLC25A32/SLC25A32-uniprot.txt "Exercise intolerance, riboflavin-responsive (RREI)"].
   Variants (e.g. R147H, Y174C, K235R) reduce FAD transport / flavoenzyme (SDH, G3PDH) activity; riboflavin
-  responsive "SLC25A32 Mutations and Riboflavin-Responsive Exercise Intolerance" (PMID:26933868) (title) (UniProt VARIANT notes).
+  responsive [PMID:26933868 title "SLC25A32 Mutations and Riboflavin-Responsive Exercise Intolerance"; UniProt VARIANT notes].
 - **NTD — Neural tube defects susceptibility (MIM:182940)** [file:human/SLC25A32/SLC25A32-uniprot.txt
   "Neural tube defects (NTD)"]. Slc25a32 knockout mice die in utero with folate-resistant cranial NTDs
   rescued by formate; a biallelic LOF human NTD case was found

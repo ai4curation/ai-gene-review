@@ -43,7 +43,7 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
   and in the cell nucleus ... Mitochondria and secretory compartments did not label for this protein.
   ... peroxisomes showed a labeling density slightly less than that of cytoplasm"] — strongly supports
   cytosol + nucleus; argues AGAINST mitochondrion/secretory; peroxisome labeling near background.
-- Also nucleus [PMID:22496122, palmitoylation Cys-7 helps nuclear targeting; UniProt SUBCELLULAR LOCATION; quoted from the paper, not in our copy: Nucleus {PubMed:22496122}].
+- Also nucleus [PMID:22496122, palmitoylation Cys-7 helps nuclear targeting; UniProt SUBCELLULAR LOCATION; not found word for word in our copy: Nucleus {PubMed:22496122}].
 - A minor pool in mitochondrial intermembrane space (IMS), delivered via CCS [PMID:24026195;
   PMID:17008312]. Reactome R-HSA-3777112 SOD1 dismutation in IMS.
 - Secreted/extracellular pool: SOD1 detected extracellularly/in exosomes [PMID:9453566 blood;
@@ -67,7 +67,7 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
 - [PMID:18219391 "SOD1 is not just a catabolic enzyme, but can also directly regulate NADPH oxidase ...
   by binding Rac1 and inhibiting its GTPase activity"] — small GTPase binding (Rac1), regulation of
   GTPase activity, positive regulation of superoxide anion generation (via Nox). Real but specialized.
-- [PMID:17324120; quoted from the paper, not in our copy: native ... human ... SOD1 ... activated Cn (calcineurin) ... depends on direct SOD1-Cn protein interactions] — protein phosphatase 2B (calcineurin) binding. Direct, specialized.
+- [PMID:17324120; not found word for word in our copy: native ... human ... SOD1 ... activated Cn (calcineurin) ... depends on direct SOD1-Cn protein interactions] — protein phosphatase 2B (calcineurin) binding. Direct, specialized.
 - [PMID:26643113 "α-synuclein and SOD1 physically interact ... promotes its oligomerization"] —
   protein binding (disease context).
 - [PMID:12968035] Murr1/COMMD1–Wilson disease protein paper; SOD1 IPI listed in GOA but this paper is

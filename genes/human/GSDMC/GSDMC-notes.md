@@ -84,7 +84,7 @@ alpha-ketoglutarate driving DR6/caspase-8-dependent [PMID:34012073 "GSDMC-depend
 pyroptosis"].
 
 Wu et al., *Signal Transduct Target Ther* 2025 (PMID:41407678, full text) adds a third
-protease: [PMID:41407678; quoted from the paper, not in our copy: we discovered a chemical compound, dodecyl 1H-benzo[d]imidazole-5-carboxylate (DdBIC), that targeted the nuclear receptor Nur77 to induce pyroptosis through cleaving GSDMC by granzyme B in melanoma cells.] and
+protease: [PMID:41407678; not found word for word in our copy: we discovered a chemical compound, dodecyl 1H-benzo[d]imidazole-5-carboxylate (DdBIC), that targeted the nuclear receptor Nur77 to induce pyroptosis through cleaving GSDMC by granzyme B in melanoma cells.] and
 [PMID:41407678 "reveals a novel paradigm, by which granzyme B, rather than caspases,
 cleaves GSDMC for pyroptotic induction"].
 

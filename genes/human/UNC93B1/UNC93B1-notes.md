@@ -35,7 +35,7 @@ and TLR9 responses"].
   (TLR7, TLR9; also TLR3, TLR8) from the ER to endolysosomes
   [PMID:18305481 "function of the polytopic membrane protein UNC93B1 is to deliver the nucleotide-sensing receptors TLR7 and TLR9 from the ER to endolysosomes"].
 - Physically interacts with TLR3/7/8/9 in the ER via their transmembrane regions
-  [PMID:18305481 "essential for\nsignalling of TLR3, TLR7 and TLR9 in both humans and mice, physically interacts\nwith these TLRs in the endoplasmic reticulum (ER)"; PMID:33432245 "Both TLRs interact with the UNC93B1\namino-terminal six-helix bundle through their transmembrane and luminal\njuxtamembrane regions"].
+  [source: PMID:18305481 "essential for signalling of TLR3, TLR7 and TLR9 in both humans and mice, physically interacts with these TLRs in the endoplasmic reticulum (ER)"] [source: PMID:33432245 "Both TLRs interact with the UNC93B1 amino-terminal six-helix bundle through their transmembrane and luminal juxtamembrane regions"].
 - Cryo-EM structures of human/mouse TLR3-UNC93B1 and human TLR7-UNC93B1 complexes; UNC93B1
   resembles MFS transporters and is indispensable for TLR ER-to-endosome trafficking
   [source: PMID:33432245 "indispensable for the trafficking of TLRs from the endoplasmic reticulum to the endosome"].

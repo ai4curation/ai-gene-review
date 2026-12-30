@@ -15,11 +15,7 @@ ligands and dampens the in vivo innate immune response."]
 The full text does contain a direct human experiment, but it used engineered HEK293 cells
 stably expressing TLR4/MD-2/CD14 or TLR2 rather than a native human immune-cell system.
 Endogenous human LRCH4 siRNA reduced ligand-induced IL-8 in both systems and did not reduce
-the TNF-alpha-induced response. [PMID:30523158, "HEK293 cells stably expressing either
-TLR4/MD-2/CD14 or TLR2 were transfected with Lrch4 siRNA or Scr siRNA and then exposed to
-LPS or Pam3CSK4, respectively."; "As shown in Fig. 2G, Lrch4 siRNA attenuated IL-8
-induction by both ligands in HEK293 cells"; "Lrch4 silencing did not affect induction of
-IL-8 by HEK293 cells in response to stimulation with TNFα"]
+the TNF-alpha-induced response. [source: PMID:30523158 "HEK293 cells stably expressing either TLR4/MD-2/CD14 or TLR2 were transfected with Lrch4 siRNA or Scr siRNA and then exposed to LPS or Pam3CSK4, respectively."] [source: PMID:30523158 "As shown in Fig. 2 G , Lrch4 siRNA attenuated IL-8 induction by both ligands in HEK293 cells"] [source: PMID:30523158 "Lrch4 silencing did not affect induction of IL-8 by HEK293 cells in response to stimulation with TNFα"]
 
 This species/context split supports retaining the TLR/raft biology as plausible and
 experimentally grounded, while labeling the detailed membrane-raft mechanism as chiefly

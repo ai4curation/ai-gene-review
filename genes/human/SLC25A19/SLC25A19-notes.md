@@ -26,7 +26,7 @@
 
 ## Disease
 - Microcephaly, Amish type (MCPHA, MIM 607196): severe congenital microcephaly, 2-ketoglutaric (α-ketoglutaric) aciduria, death in first year; G177A hypomorph reduces TPP transport ~70% [source: file:human/SLC25A19/SLC25A19-uniprot.txt "characterized by severe congenital microcephaly and severe 2- ketoglutaric aciduria"] (PMID:12185364 variant).
-- Thiamine metabolism dysfunction syndrome 4 (THMD4, MIM 613710): recurrent flaccid paralysis/encephalopathy, bilateral striatal necrosis, progressive polyneuropathy; variants G125S, S194P, Q192H reduce TPP uptake [PMID:19798730, PMID:31506564; quoted from the paper, not in our copy: the mitochondrial TPP transporter (hMTPPT)].
+- Thiamine metabolism dysfunction syndrome 4 (THMD4, MIM 613710): recurrent flaccid paralysis/encephalopathy, bilateral striatal necrosis, progressive polyneuropathy; variants G125S, S194P, Q192H reduce TPP uptake [PMID:19798730, PMID:31506564; not found word for word in our copy: the mitochondrial TPP transporter (hMTPPT)].
 - Reactome R-HSA-8875838 "SLC25A19 transports ThDP from cytosol to mitochondrial matrix" and R-HSA-196819 "Vitamin B1 (thiamin) metabolism" describe the pathway context; ThDP is a cofactor for PDH, OGDH and BCKDH [reactome/R-HSA-8875838 "ThDP is a cofactor for the mitochondrial enzymes pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, and branched chain amino acid dehydrogenase"].
 
 ## Annotation review summary (actions)

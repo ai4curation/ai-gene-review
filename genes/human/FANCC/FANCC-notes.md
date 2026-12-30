@@ -7,7 +7,7 @@
 
 ## Core biology — FA core complex subunit required for FANCD2-FANCI monoubiquitination / ICL repair
 - The FA core complex is a multisubunit E3 ubiquitin ligase; FANCC is a non-catalytic subunit of it.
-  [source: PMID:22266823 "frequency.Eight of the FA proteins comprise the FA core complex, a multisubunit complex required for DNA damage recognition at a stalled replication fork3. In response to DNA damage, the complex, an E3 ligase, monoubiquitinates the FANCD2/FANCI heterodimer4,5."].
+  [source: PMID:22266823 "in increased spontaneous chromosome breakage and decreased point mutation frequency.Eight of the FA proteins comprise the FA core complex, a multisubunit complex required for DNA damage recognition at a stalled replication fork3. In response to DNA damage, the complex, an E3 ligase, monoubiquitinates the FANCD2/FANCI heterodimer4,5."].
 - FANCC is co-immunoprecipitated as an integral member of the core complex
   [PMID:22266823 "Flag-tagged FAAP20 co-immunoprecipitated with FANCA, FANCE, and FANCC, indicating that FAAP20 associates with the FA core complex"].
 - The five-subunit nuclear complex (FANCA/C/E/F/G) is required for FANCD2 monoubiquitination

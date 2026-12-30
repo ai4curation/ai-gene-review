@@ -41,10 +41,10 @@ PMID:33712997 (batokine review).
   but not proliferation or migration, and stimulated phosphorylation of the anti-apoptotic
   mediator Akt but not ERK MAPK" [PMID:23033483 "in contrast to related ligands, NRG4 enhanced cell survival but not proliferation or migration, and stimulated phosphorylation of the anti-apoptotic mediator Akt but not ERK MAPK"];
   protective in experimental colitis and necrotizing enterocolitis, present in human breast milk
-  (McElroy 2014) [source: PMID:25216938 "Neuregulin-4 (NRG4) is an ErbB4-specific ligand that promotes epithelial cell survival"].
+  (McElroy 2014) [PMID:25216938 "Neuregulin-4 (NRG4) is an ErbB4-specific ligand that promotes epithelial cell survival"].
 - **Metabolic / endocrine role.** NRG4 is a brown-adipose-tissue-derived batokine that acts on
   liver to reduce hepatic steatosis and improve insulin sensitivity
-  [source: PMID:33712997 "In response to BAT thermogenic activation, batokines such as NRG4 and PLTP are released and act to reduce hepatic steatosis and improve insulin sensitivity"].
+  [PMID:33712997 "In response to BAT thermogenic activation, batokines such as NRG4 and PLTP are released and act to reduce hepatic steatosis and improve insulin sensitivity"].
   Expressed strongly in pancreas and brown fat (UniProt/HPA tissue-enhanced brain, pancreas).
 
 ## Annotation review summary

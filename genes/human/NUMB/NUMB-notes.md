@@ -31,7 +31,7 @@ cached publications (GOA references plus cached Numb papers) and the UniProt rec
 - Endocytic adaptor at clathrin-coated pits / endosomes: "Numb localizes to endocytic
   organelles and is cotrafficked with internalizing receptors" and associates with the
   alpha-adaptin appendage [PMID:11121447 "Here, we demonstrate that Numb is an endocytic
-  protein."]. Binds Eps15/Eps15R EH domains through C-terminal NPF motifs [PMID:11121447, PMID:23211419; quoted from the paper, not in our copy: In vitro binding measurements indicated exon 9-independent Numb interaction with REPS1 and Eps15 EH domains.].
+  protein."]. Binds Eps15/Eps15R EH domains through C-terminal NPF motifs [source: PMID:23211419 "In vitro binding measurements indicated exon 9-independent Numb interaction with REPS1 and Eps15 EH domains."] (PMID:11121447).
 - AAK1 phosphorylates T102 and controls plasma membrane vs perinuclear endosome
   distribution [PMID:18657069].
 - Cargo recognition of YxNxxF motifs (NPC1L1, EAAT3) and clathrin recruitment

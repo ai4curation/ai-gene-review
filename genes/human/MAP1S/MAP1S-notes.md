@@ -10,7 +10,7 @@ are neuron-restricted). Like MAP1A/B it is synthesized as a precursor that is pr
 cleaved into heavy and light chains that re-associate as a heterodimer; both chains bind
 microtubules and the light chain binds actin [UniProt SUBUNIT]. Its established core
 molecular activity is binding to microtubules/tubulin and cross-linking/bundling them
-[PMID:12762840, beta-tubulin binding; PMID:15528209; quoted from the paper, not in our copy: Microtubule-associated protein 1S ... member of the microtubule-associated protein 1 family; microtubule binding/bundle formation].
+[source: PMID:15528209 "Microtubule-associated protein 1S ... member of the microtubule-associated protein 1 family"] (beta-tubulin binding) (PMID:12762840) (microtubule binding/bundle formation).
 
 The functionally distinctive role of MAP1S, and the reason it is of high interest, is as
 a bridge that couples the autophagy machinery to the microtubule cytoskeleton and

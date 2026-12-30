@@ -21,7 +21,7 @@ UniProt: Q8IUQ4 (SIAH1_HUMAN), 282 aa. EC 2.3.2.27. RING-type E3 ubiquitin ligas
   [PMID:9334332 "DCC was found to be ubiquitinated and the Sina/Siah proteins regulated its expression"]
 - beta-catenin (CTNNB1) — Siah1 mediates a p53-inducible, GSK3beta/beta-TrCP-INDEPENDENT
   beta-catenin degradation pathway via APC; part of a multiprotein E3 complex with SIP/CACYBP,
-  SKP1, Ebi (TBL1X). [PMID:11389840, PMID:16085652; quoted from the paper, not in our copy: Siah1 is the central component of a multiprotein E3 ubiquitin ligase complex that targets beta-catenin for destruction in response to p53 activation]
+  SKP1, Ebi (TBL1X). [source: PMID:16085652 "Siah1 is the central component of a multiprotein E3 ubiquitin ligase complex that targets beta-catenin for destruction in response to p53 activation"] (PMID:11389840)
   -> beta-catenin destruction complex (GO:0030877) part_of [PMID:16085652].
 - AXIN1 — Wnt-induced degradation; SIAH1/2 mediate Wnt-induced Axin degradation, a feed-forward
   mechanism to sustain Wnt/beta-catenin signaling. NOTE: this is POSITIVE regulation of canonical Wnt

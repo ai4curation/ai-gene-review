@@ -139,7 +139,7 @@ reported by EM-immunohistochemistry [PMID:15567815] and by uptake of labelled
 peptide [PMID:26990160 "Exogenous HN was taken up by RPE and colocalized with
 mitochondria."] — i.e. exogenous peptide entering mitochondria, not evidence of
 matrix synthesis. Sperm midpiece/flagellum localization is replicated by two
-groups [PMID:20542501, PMID:30920769; quoted from the paper, not in our copy: Humanin was expressed in the midpiece of the spermatozoa].
+groups [source: PMID:30920769 "Humanin was expressed in the midpiece of the spermatozoa"] (PMID:20542501).
 
 ## 5. Downstream phenotypes (the over-annotation zone)
 
@@ -160,7 +160,7 @@ downstream of anything HN touches.
 Two rows are flatly unsupported:
 - `GO:0006879 intracellular iron ion homeostasis` (NAS) rests only on humanin
   immunoreactivity being seen near iron deposits in villonodular synovitis
-  [source: PMID:15567815 "Electron microscopy disclosed immunolocalisation of this peptide, predominantly around dense iron deposits within"]. Proximity to iron
+  [source: PMID:15567815 "Electron microscopy disclosed immunolocalisation of this peptide, predominantly around dense iron deposits within the siderosome."]. Proximity to iron
   is not iron homeostasis. REMOVE.
 - `GO:0048471 perinuclear region of cytoplasm` rests on GFP-HN overexpression
   colocalizing with endogenous actinin in HEK293 [PMID:15619032 "Green

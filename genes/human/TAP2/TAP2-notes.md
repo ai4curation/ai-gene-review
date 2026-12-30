@@ -2,7 +2,7 @@
 
 Working journal for the review of `genes/human/TAP2/TAP2-ai-review.yaml` (79 existing
 annotations). Provenance for every assertion below is given inline as
-`[PMID:nnnnnnn "verbatim quote"]` or `[source: file:human/TAP2/TAP2-notes.md "verbatim quote"]`.
+`[PMID:nnnnnnn "verbatim quote"]` or `[file:... "verbatim quote"]`.
 
 ## 0. Provider deep research was not available
 

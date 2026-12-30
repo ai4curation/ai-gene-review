@@ -14,7 +14,7 @@ molecular function is still not determined, and the temptation here is to invent
 novel negative regulator of erythropoiesis."]
 
 Localisation, stated more precisely in the body than in the abstract:
-[PMID:41824385; quoted from the paper, not in our copy: We found that TMEM187, primarily localized to the trans-Golgi network, interacts with RAB11A, one of the members of the Rab (small guanine triphosphatases [GTPases]) protein family, and modulates the endosomal vesicle release from the Golgi.]. The topology is six transmembrane helices,
+[PMID:41824385; not found word for word in our copy: We found that TMEM187, primarily localized to the trans-Golgi network, interacts with RAB11A, one of the members of the Rab (small guanine triphosphatases [GTPases]) protein family, and modulates the endosomal vesicle release from the Golgi.]. The topology is six transmembrane helices,
 consistent with the UniProt record (TRANSMEM 8-28, 43-63, 88-108, 113-133, 140-162, 190-210):
 [PMID:41824385 "TMEM187 encodes a 261-amino-acid, 6-transmembrane protein located on chromosome Xq28. The
 precise function of TMEM187 remains unknown."]

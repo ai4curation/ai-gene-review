@@ -16,10 +16,10 @@ direction depends on CER/DAG levels in Golgi membranes.
 [file:human/SGMS1/SGMS1-uniprot.txt "Major sphingomyelin synthase at the Golgi apparatus"]
 
 Substrate specificity: uses PC (and PE for CPE), **NOT** free phosphorylcholine or CDP-choline.
-[source: file:human/SGMS1/SGMS1-uniprot.txt "Does not use free phosphorylcholine or CDP-choline CC as donor"] (quote spans a wrapped line in the file; see UniProt FUNCTION comment.)
+[source: file:human/SGMS1/SGMS1-uniprot.txt "Does not use free phosphorylcholine or CDP-choline as donor"] (quote spans a wrapped line in the file; see UniProt FUNCTION comment.)
 
 Reaction (RHEA:18765, EC 2.7.8.27):
-[source: file:human/SGMS1/SGMS1-uniprot.txt "an N-acylsphing-4-enine + a 1,2-diacyl-sn-glycero-3- CC phosphocholine = a sphingomyelin + a 1,2-diacyl-sn-glycerol"] (wrapped).
+[source: file:human/SGMS1/SGMS1-uniprot.txt "an N-acylsphing-4-enine + a 1,2-diacyl-sn-glycero-3- phosphocholine = a sphingomyelin + a 1,2-diacyl-sn-glycerol"] (wrapped).
 
 ## Localization
 
@@ -44,7 +44,7 @@ SAM domain at N-terminus (aa 7-70). N-terminal SAM mediates heteromeric complex 
 
 By consuming pro-apoptotic ceramide and generating pro-mitogenic DAG, SMS1 couples SM synthesis
 to signaling. SM is a structural component of membrane rafts.
-[source: file:human/SGMS1/SGMS1-uniprot.txt "Regulates receptor-mediated signal transduction via mitogenic DAG and CC proapoptotic CER"] (wrapped)
+[source: file:human/SGMS1/SGMS1-uniprot.txt "Regulates receptor-mediated signal transduction via mitogenic DAG and proapoptotic CER"] (wrapped)
 [PMID:14685263 "This reaction is catalysed by SM synthase, an enzyme whose biological potential can be judged from the roles of diacylglycerol and ceramide as anti- and proapoptotic stimuli, respectively."]
 [PMID:17982138 "SMS1 and SMS2 are key factors in the control of SM and DAG levels within the cell and thus influence apoptosis."]
 
@@ -52,14 +52,14 @@ to signaling. SM is a structural component of membrane rafts.
 
 SMS1 modulates a biologically active Golgi DAG pool that recruits DAG-binding proteins (PKD/PRKD1).
 [PMID:18370930 "directly implicate SMS1 and SMS2 as regulators of DAG-binding proteins in the Golgi apparatus."]
-[source: file:human/SGMS1/SGMS1-uniprot.txt "Plays a CC role in secretory transport via regulation of DAG pool at the Golgi CC apparatus and its downstream effects on PRKD1"] (wrapped)
+[source: file:human/SGMS1/SGMS1-uniprot.txt "Plays a role in secretory transport via regulation of DAG pool at the Golgi apparatus and its downstream effects on PRKD1"] (wrapped)
 
 ## SMS1-GCS complex (glucosylceramide branch point)
 
 SMS1 forms a heteromeric complex with glucosylceramide synthase (GCS/UGCG); complex increases
 SM synthesis and decreases GlcCer synthesis — controls the metabolic fate of ceramide at the Golgi.
 [PMID:30242129 "formation of the SMS1–GCS heteromeric complex increases SM synthesis and decreases GlcCer synthesis"]
-[source: file:human/SGMS1/SGMS1-uniprot.txt "Can form CC a heteromeric complex with glucosylceramide synthase (GCS) increasing CC SMS activity and reducing glucosylceramide synthesis"] (wrapped)
+[source: file:human/SGMS1/SGMS1-uniprot.txt "Can form a heteromeric complex with glucosylceramide synthase (GCS) increasing SMS activity and reducing glucosylceramide synthesis"] (wrapped)
 
 This underpins the EXP annotation to GO:0046317 regulation of glucosylceramide biosynthetic process.
 

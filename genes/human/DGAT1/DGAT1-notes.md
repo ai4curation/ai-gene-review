@@ -22,7 +22,7 @@ Two Nature 2020 cryo-EM structures established the mechanism, topology, and olig
 
 DGAT1 esterifies acceptors beyond DAG. These are genuine biochemical activities but are NOT the defining/core physiological function (TAG synthesis):
 
-- **Retinol -> retinyl ester** (ARAT; EC 2.3.1.76, GO:0050252): [PMID:16214399 "DGAT1 appears to have the highest specific activity"] among TAG-synthesis enzymes for the ARAT reaction; "approximately 64% of total retinyl ester formation occurs via \nDGAT1/ARAT" in Caco-2 cells. In skin, DGAT1 is the major ARAT maintaining retinoid homeostasis (UniProt FUNCTION).
+- **Retinol -> retinyl ester** (ARAT; EC 2.3.1.76, GO:0050252): [PMID:16214399 "DGAT1 appears to have the highest specific activity"] among TAG-synthesis enzymes for the ARAT reaction; "approximately 64% of total retinyl ester formation occurs via DGAT1/ARAT" in Caco-2 cells. In skin, DGAT1 is the major ARAT maintaining retinoid homeostasis (UniProt FUNCTION).
 - **Monoacylglycerol acyltransferase (MGAT)** — 2-acylglycerol O-acyltransferase activity (GO:0003846, Rhea:37911/38071). UniProt: "acyl CoA:monoacylglycerol acyltransferase (MGAT)" activity.
 - **Long-chain-alcohol O-fatty-acyltransferase / wax synthase** (GO:0047196, Rhea:38167/38171) — "wax monoester and wax diester synthases (By similarity)".
 - **Ether-lipid (monoalkylglycerol) acylation**: [source: PMID:28420705 "DGAT1 is the predominant enzyme responsible for the intracellular synthesis of MADAG in this model system"] — DGAT1 uses 1-monoalkylglycerol as an acyl acceptor to make monoalkyl-monoacylglycerol/monoalkyl-diacylglycerol. Supports GO:0006640 monoacylglycerol biosynthetic process (IDA).

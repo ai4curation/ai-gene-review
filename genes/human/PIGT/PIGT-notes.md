@@ -33,7 +33,7 @@ seizures syndrome 3 (MCAHS3; MIM:615398)**, an inherited GPI deficiency
 ophthalmologic anomalies). A germline + somatic PIGT combination also causes a
 **paroxysmal nocturnal hemoglobinuria-like phenotype (PNH2; MIM:615399)**. Patient
 and knockout-rescue assays show variants reduce cell-surface GPI-AP display
-(CD16b/CD59). [PMID:28327575, PMID:36970549; quoted from the paper, not in our copy: leads to mildly reduced; activity]
+(CD16b/CD59). [source: PMID:36970549 "leads to mildly reduced"] (PMID:28327575) (activity)
 
 ## GOA term inventory (what is actually present)
 - MF present: GO:0005515 protein binding (IPI, multiple); GO:0034235 GPI anchor

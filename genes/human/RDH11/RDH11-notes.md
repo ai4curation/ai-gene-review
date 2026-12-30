@@ -34,7 +34,7 @@ retinol dehydrogenase** of the short-chain dehydrogenase/reductase (SDR) family
 RDH11 belongs to a novel subfamily of four retinol dehydrogenases (RDH11-14) that
 "display dual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols
 with C(15) pro-R specificity" [source: PMID:12226107 "display dual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols with C(15) pro-R specificity."]. The paper positions RDH11 in the RPE:
-"RDH11-14 fill the \ngap in our understanding of 11-cis-retinal and all-trans-retinal transformations \nin photoreceptor (RDH12) and retinal pigment epithelial cells (RDH11)"
+"RDH11-14 fill the gap in our understanding of 11-cis-retinal and all-trans-retinal transformations in photoreceptor (RDH12) and retinal pigment epithelial cells (RDH11)"
 [PMID:12226107].
 
 ## Aldehyde detoxification / mouse ortholog (SCALD)
@@ -70,9 +70,9 @@ protein in the cached literature.
 
 Selenoprotein F (SELENOF, Sep15) physically interacts with RDH11 (Y2H, FRET, co-IP,
 pull-down) and inhibits its retinaldehyde-reductase activity:
-"SELENOF interacts with RDH11 and blocks its enzyme activity to \nreduce all-trans-retinaldehyde"
+"SELENOF interacts with RDH11 and blocks its enzyme activity to reduce all-trans-retinaldehyde"
 [source: PMID:29410696 "SELENOF interacts with RDH11 and blocks its enzyme activity to reduce all-trans-retinaldehyde."]. The paper restates RDH11 function:
-"RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to \nall-trans-retinol (vitamin A)"
+"RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to all-trans-retinol (vitamin A)"
 [source: PMID:29410696 "RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to all-trans-retinol (vitamin A)."]. GOA records two IPI "protein binding" annotations from
 this paper axis (SELENOF O60613) and the BioPlex AP-MS studies (UBAC1 Q9BSL1).
 

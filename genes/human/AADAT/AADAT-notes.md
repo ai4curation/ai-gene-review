@@ -19,7 +19,7 @@ transaminase with two physiologically prominent activities:
    2-oxoglutarate → kynurenate (kynurenic acid, KYNA) + L-glutamate, the committed step of
    **kynurenic acid biosynthesis** in the tryptophan/kynurenine pathway.
    [source: PMID:18056995 "Human kynurenine aminotransferase II (hKAT-II) efficiently catalyzes the transamination of knunrenine to kynurenic acid (KYNA)"]
-   KYNA is a neuroactive metabolite: "KYNA is the only known \nendogenous antagonist of N-methyl-D-aspartate (NMDA) receptors and is also an \nantagonist of 7-nicotinic acetylcholine receptors" [PMID:18056995].
+   KYNA is a neuroactive metabolite: "KYNA is the only known endogenous antagonist of N-methyl-D-aspartate (NMDA) receptors and is also an antagonist of 7-nicotinic acetylcholine receptors" [PMID:18056995].
 
 KAT II "is a primary enzyme in the brain for catalysing the transamination of kynurenine
 to KYNA" [PMID:18620547], and is "the principal enzyme responsible for the synthesis of
@@ -46,7 +46,7 @@ towards tryptophan, aspartate and hydroxykynurenine." [file:human/AADAT/AADAT-un
 
 ## Cofactor
 
-PLP-dependent: "belongs to the fold-type I pyridoxal 5-phosphate \n(PLP)-dependent enzymes"
+PLP-dependent: "belongs to the fold-type I pyridoxal 5-phosphate (PLP)-dependent enzymes"
 [PMID:18056995]; UniProt COFACTOR pyridoxal 5'-phosphate (evidence PubMed:12126930,
 18056995, 18056996). Lys263 forms the internal Schiff base (N6-(pyridoxal phosphate)lysine
 at position 263 in UniProt FT).

@@ -22,7 +22,7 @@ groups for protein prenylation).
 - GHMP kinase superfamily member. [PMID:18823933 "MDD is a member of the GHMP kinase (galactokinase, homoserine kinase, mevalonate kinase, phosphomevalonate kinase) family of proteins."]
 - Homodimer of ~43-kDa subunits. [PMID:8626466 "The recombinant human enzyme is a homodimer of 43-kDa subunits with a specific activity of 2.4 units/mg."] Also UniProt SUBUNIT: Homodimer.
 - Crystal structure 3D4J (2.4 Å); R161 and N17 are active-site residues important for binding/orientation of mevalonate diphosphate. R161Q ~1000-fold loss of activity. [PMID:18823933 "R161Q exhibits a approximately 1000-fold diminution in specific activity"]
-- ATP-binding (KW: ATP-binding; Nucleotide-binding). [file:human/MVD/MVD-uniprot.txt; not found word for word: F:ATP binding; IEA:UniProtKB-KW]
+- ATP-binding (KW: ATP-binding; Nucleotide-binding). [file:human/MVD/MVD-uniprot.txt: F:ATP binding; IEA:UniProtKB-KW]
 
 ## Localization
 
@@ -36,7 +36,7 @@ groups for protein prenylation).
 - Porokeratosis 7, multiple types (POROK7; MIM:614714), a disorder of faulty
   keratinization (cornoid lamella). MVD and MVK are the principal porokeratosis genes.
   Many POROK7 missense variants; R161Q abolishes decarboxylase activity.
-  "Genomic variations of the mevalonate pathway in porokeratosis" (PMID:26202976)
+  [PMID:26202976 — "Genomic variations of the mevalonate pathway in porokeratosis"]
   (variant paper; also UniProt DISEASE + VARIANT annotations)
 
 ## Notes on specific annotations

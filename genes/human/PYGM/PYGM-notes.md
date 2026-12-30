@@ -9,7 +9,7 @@ UniProtKB:P11217, HGNC:9726, EC 2.4.1.1, 842 aa.
   from alpha-1,6 branch points.
   [source: file:human/PYGM/PYGM-uniprot.txt "Reaction=[(1->4)-alpha-D-glucosyl](n) + phosphate = [(1->4)-alpha-D-glucosyl](n-1) + alpha-D-glucose 1-phosphate"] (CATALYTIC ACTIVITY)
 - Cofactor: pyridoxal 5'-phosphate (PLP) covalently attached at Lys-681
-  [file:UniProt COFACTOR "Name=pyridoxal 5'-phosphate"; MOD_RES 681 "N6-(pyridoxal phosphate)lysine"].
+  [source: file:human/PYGM/PYGM-uniprot.txt "Name=pyridoxal 5'-phosphate"] (COFACTOR) [source: file:human/PYGM/PYGM-uniprot.txt "N6-(pyridoxal phosphate)lysine"] (MOD_RES 681).
 - Homodimer (phosphorylase b); homotetramer for active phosphorylase A
   [source: file:human/PYGM/PYGM-uniprot.txt "Homodimer ... Homotetramer; to form the enzymatically active phosphorylase A"] (SUBUNIT).
 - Allosteric enzyme: activated by AMP; inhibited by ATP, ADP, glucose-6-phosphate

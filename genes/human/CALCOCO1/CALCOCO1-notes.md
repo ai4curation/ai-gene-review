@@ -41,7 +41,7 @@ and proposed_new_terms.
 - FUNCTION (Wnt): "Involved in the transcriptional activation of target genes in the Wnt/CTNNB1
   pathway. Functions as a secondary coactivator in LEF1-mediated transcriptional activation via
   its interaction with CTNNB1."
-  [source: file:human/CALCOCO1/CALCOCO1-uniprot.txt "Involved in the CC transcriptional activation of target genes in the Wnt/CTNNB1"]
+  [source: file:human/CALCOCO1/CALCOCO1-uniprot.txt "Involved in the transcriptional activation of target genes in the Wnt/CTNNB1"]
 - FUNCTION (calphoglin): "Seems to enhance inorganic pyrophosphatase thus activating
   phosphogluomutase (PMG). Probably functions as a component of the calphoglin complex"
   [file:human/CALCOCO1/CALCOCO1-uniprot.txt "Seems to enhance inorganic pyrophosphatase thus activating"]

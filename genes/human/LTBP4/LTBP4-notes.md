@@ -62,7 +62,7 @@ independent promoters."].
   elastogenic property of LTBP-4 is independent of bound TGF-β because
   TGF-β-free recombinant LTBP-4 was as potent an elastogenic inducer as
   TGF-β-bound recombinant LTBP-4."]
-- Mouse genetics separate the two roles. [source: PMID:19016471 "Reversal of the air-sac septation defect was not associated with normalization of the elastogenesis indicating two separate functions of LTBP-4"] (sentence continues
+- Mouse genetics separate the two roles. [source: PMID:19016471 "Reversal of the air-sac septation defect was not associated with normalization of the elastogenesis indicating two separate functions of LTBP-4 as a regulator of elastic fiber assembly"] (sentence continues
   in the abstract). [PMID:24962333 "Expression of a form of Ltbp4 that could
   not bind latent TGFβ did not affect lung phenotype indicating that normal
   lung development does not require the formation of LTBP4-latent TGFβ

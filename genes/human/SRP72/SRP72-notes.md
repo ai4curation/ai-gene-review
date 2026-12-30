@@ -11,7 +11,7 @@ SRP72 is the largest subunit of the mammalian signal recognition particle (SRP),
 - SRP72 is an RNA-binding scaffold subunit, NOT a GTPase (the GTPase activity of SRP resides in SRP54 and the SRP receptor).
 - The N-terminal region (~9-163) contains TPR-like repeats and mediates the interaction with SRP68; the C-terminal region (RNA-binding, residues 545-617) binds the 7SL RNA 5e/5f loops.
 
-[source: file:human/SRP72/SRP72-uniprot.txt "Within the SRP complex, CC interacts (via N-terminus) with SRP68 (via C-terminus)"]
+[source: file:human/SRP72/SRP72-uniprot.txt "Within the SRP complex, interacts (via N-terminus) with SRP68 (via C-terminus)"]
 
 [file:human/SRP72/SRP72-uniprot.txt "Binds the signal recognition particle RNA (7SL RNA) in presence of"]
 
@@ -30,9 +30,9 @@ SRP72 is the largest subunit of the mammalian signal recognition particle (SRP),
 ## Biological process
 - Core process: SRP-dependent cotranslational protein targeting to the ER membrane.
 
-[source: file:human/SRP72/SRP72-uniprot.txt "mediates the cotranslational targeting CC of secretory and membrane proteins to the endoplasmic reticulum (ER)"]
+[source: file:human/SRP72/SRP72-uniprot.txt "mediates the cotranslational targeting of secretory and membrane proteins to the endoplasmic reticulum (ER)"]
 
-[source: file:human/SRP72/SRP72-uniprot.txt "The SRP complex targets the CC ribosome-nascent chain complex to the SRP receptor (SR), which is CC anchored in the ER, where SR compaction and GTPase rearrangement drive CC cotranslational protein translocation into the ER"]
+[source: file:human/SRP72/SRP72-uniprot.txt "The SRP complex targets the ribosome-nascent chain complex to the SRP receptor (SR), which is anchored in the ER, where SR compaction and GTPase rearrangement drive cotranslational protein translocation into the ER"]
 
 - SRP72/68 binding remodels 7SL RNA into an SRP54 binding competent state [source: PMID:17254600 "SRP68/72, together with SRP19, rearranges the 7SL RNA in an SRP54 binding competent state."].
 

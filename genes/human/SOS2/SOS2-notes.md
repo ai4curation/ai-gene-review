@@ -33,7 +33,7 @@
   this interaction is dependent on the SH3 domains of Grb2."; "the apparent binding affinity of hSos2 for
   Grb2 is significantly higher relative to that of hSos1 both in vitro and in vivo"].
 - Other IPI partners are all SH3-domain proteins (NCK1, CRK, PLCG1, ABL1, PACSIN3, SNX9), identified in
-  SH3/proline-peptide screens [PMID:17474147, PMID:14679214; quoted from the paper, not in our copy: The proline-rich Sos peptide retrieved only SH3 domain containing proteins as specific binding partners.]. All GO:0005515 rows -> MODIFY to
+  SH3/proline-peptide screens [source: PMID:14679214 "The proline-rich Sos peptide retrieved only SH3 domain containing proteins as specific binding partners."] (PMID:17474147). All GO:0005515 rows -> MODIFY to
   GO:0017124 SH3 domain binding.
 
 ## Localization

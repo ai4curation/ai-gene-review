@@ -10,9 +10,9 @@ protein (initiator Met removed; chain 2-86) belonging to the SRP9 family.
 SRP9 together with SRP14 and the Alu portion of the SRP RNA constitutes the
 elongation-arrest domain of SRP. SRP9 binds RNA as a heterodimer with SRP14.
 
-[source: file:human/SRP9/SRP9-uniprot.txt "SRP9 together with SRP14 and the Alu portion of the CC SRP RNA, constitutes the elongation arrest domain of SRP"]
+[source: file:human/SRP9/SRP9-uniprot.txt "SRP9 together with SRP14 and the Alu portion of the SRP RNA, constitutes the elongation arrest domain of SRP"]
 [file:human/SRP9/SRP9-uniprot.txt "Heterodimer with SRP14; binds RNA as heterodimer"]
-[source: file:human/SRP9/SRP9-uniprot.txt "The complex of SRP9 and SRP14 is required for SRP CC RNA binding"]
+[source: file:human/SRP9/SRP9-uniprot.txt "The complex of SRP9 and SRP14 is required for SRP RNA binding"]
 
 Review (PMID:34208095, full text available) describes the elongation arrest mechanism:
 [PMID:34208095 "SRP9 and SRP14 function in elongation arrest"]
@@ -29,7 +29,7 @@ This supports:
 ## Complex membership
 SRP is a ribonucleoprotein of one 7SL RNA (~300 nt) and six proteins: SRP72, SRP68,
 SRP54, SRP19, SRP14, SRP9. SRP9 forms the Alu-domain heterodimer with SRP14.
-[source: file:human/SRP9/SRP9-uniprot.txt "Component of a signal recognition particle complex that CC consists of a 7SL RNA molecule of 300 nucleotides and six protein CC subunits: SRP72, SRP68, SRP54, SRP19, SRP14 and SRP9"]
+[source: file:human/SRP9/SRP9-uniprot.txt "Component of a signal recognition particle complex that consists of a 7SL RNA molecule of 300 nucleotides and six protein subunits: SRP72, SRP68, SRP54, SRP19, SRP14 and SRP9"]
 
 ComplexPortal: CPX-2652 Signal recognition particle.
 [file:human/SRP9/SRP9-uniprot.txt "ComplexPortal; CPX-2652; Signal recognition particle."]

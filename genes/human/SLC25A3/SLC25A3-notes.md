@@ -109,7 +109,7 @@ GO MF term choices:
 - Mitochondrial phosphate carrier deficiency (MPCD; MIM:610773): autosomal recessive
   disorder of oxidative phosphorylation with lactic acidosis, hypertrophic cardiomyopathy
   and muscular hypotonia, death within the first year of life; caused by the Gly72Glu
-  variant [file:human/SLC25A3/SLC25A3-uniprot.txt, "Mitochondrial phosphate carrier deficiency (MPCD)"; PMID:17273968 (not cached), "Mitochondrial phosphate-carrier deficiency: a novel disorder of oxidative phosphorylation"].
+  variant [source: file:human/SLC25A3/SLC25A3-uniprot.txt "Mitochondrial phosphate carrier deficiency (MPCD)"] [source: file:human/SLC25A3/SLC25A3-uniprot.txt "Mitochondrial phosphate-carrier deficiency: a novel disorder of oxidative phosphorylation"] ((not cached)) (PMID:17273968).
 
 ## Isoforms
 

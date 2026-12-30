@@ -39,7 +39,7 @@ Supporting text:
 - ETFBKMT (METTL20) trimethylates Lys-200 and Lys-203, adjacent to the recognition loop,
   reducing ETFB's ability to receive electrons from MCAD and GCDH [PMID:25416781].
 - MBTPS1/S1P forms a trimeric complex with ETFA/ETFB, stabilizing the heterodimer and
-  promoting FAD binding (flavination) [PMID:35362222; quoted from the paper, not in our copy: S1P forms a trimeric complex with ETFA/ETFB. S1P enhances ETFA/ETFB flavination and maintains its stability.].
+  promoting FAD binding (flavination) [PMID:35362222; not found word for word in our copy: S1P forms a trimeric complex with ETFA/ETFB. S1P enhances ETFA/ETFB flavination and maintains its stability.].
 - ETFRF1 (LYRM5) is a "deflavinase" that removes FAD from ETF [PMID:27499296].
 
 ## Disease

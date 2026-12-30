@@ -11,7 +11,7 @@ EC=2.3.2.- (transferase). It is the catalytic component of the **UREL complex** 
 
 ## Core biology
 - **Principal substrate RPL26/uL24** on 60S ribosomes [PMID:30626644 "Ribosomal protein RPL26 is the principal target of UFMylation."].
-- **Ribosome recycling / ER-RQC**: mono-ufmylation of RPL26 weakens the 60S–SEC61 junction, promoting release/recycling of post-termination or stalled 60S subunits [PMID:38383785, PMID:38383789; PMID:37036982; quoted from the paper, not in our copy: UFMylation of translocon-bound 60S subunits modulates the RTJ]. Core BP = GO:0072344 rescue of stalled ribosome (recycling).
+- **Ribosome recycling / ER-RQC**: mono-ufmylation of RPL26 weakens the 60S–SEC61 junction, promoting release/recycling of post-termination or stalled 60S subunits [source: PMID:37036982 "UFMylation of translocon-bound 60S subunits modulates the RTJ"] (PMID:38383785) (PMID:38383789). Core BP = GO:0072344 rescue of stalled ribosome (recycling).
 - **Reticulophagy / ER stress**: ufmylates CYB5R3 [PMID:36543799], RPN1; drives ER-phagy.
 - **DNA-damage response**: recruited to DSBs via NBN; ufmylates histone H4 and MRE11 to promote ATM activation [PMID:30886146; PMID:30783677]. Phosphorylated at Ser-462 by ATM (positive feedback).
 - **Other substrates**: TP53/p53 (stabilization) [PMID:32807901]; PD-L1/CD274 [PMID:36893266]; PD-1/PDCD1 (immune regulation) [PMID:38377992]; P4HB [PMID:35753586]; SYVN1/HRD1 [PMID:37795761]; TRIP4/ASC1 [PMID:25219498].

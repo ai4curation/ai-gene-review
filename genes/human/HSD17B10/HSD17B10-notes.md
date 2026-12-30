@@ -42,7 +42,7 @@ HSD17B10 has **two distinct, essential roles** that are functionally independent
      CCA-adding enzyme
      [PMID:29040705 "MRPP1/2 is not only a component of the mitochondrial RNase P but that it retains the tRNA product from the 5'-processing step and significantly enhances the efficiency of ELAC2-catalyzed 3'-processing for 17 of the 22 tRNAs ... presents the nascent tRNA to the mitochondrial CCA-adding enzyme"].
    - Confirmed by cryo-EM structures of mt-RNase P and mt-RNase Z (ELAC2/SDR5C1/TRMT10C)
-     [PMID:38824131, PMID:39516281; quoted from the paper, not in our copy: a SDR5C1 ... tetramer of SDR5C1 interacts with a monomer of TRMT10C that wraps around the mt pre-tRNA].
+     [PMID:38824131, PMID:39516281; not found word for word in our copy: a SDR5C1 ... tetramer of SDR5C1 interacts with a monomer of TRMT10C that wraps around the mt pre-tRNA].
    - Binds tRNA [GOA: GO:0000049 tRNA binding IDA PMID:29040705].
    - Localizes to mitochondrial matrix / nucleoid, initiating RNA processing there
      [PMID:24703694 "mitochondrial RNA processing enzymes involved in tRNA excision, ribonuclease P (RNase P) and ELAC2 ... associate with nucleoids to initiate RNA processing and ribosome assembly"].

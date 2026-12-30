@@ -26,7 +26,7 @@ PPP2CB is predominantly cytoplasmic and nuclear [deep-research-falcon, baskaran2
 
 ## STRIPAK Complex
 
-PPP2CB is part of the STRIPAK complex [source: PMID:18782753 "STRIPAK contains the PP2A catalytic (PP2Ac) and scaffolding (PP2A A) subunits, the striatins (PP2A regulatory B''' subunits), the striatin-associated protein Mob3, the novel proteins STRIP1 and STRIP2...PDCD10...and members of the germinal center kinase III family of Ste20 kinases"].
+PPP2CB is part of the STRIPAK complex [PMID:18782753, "STRIPAK contains the PP2A catalytic (PP2Ac) and scaffolding (PP2A A) subunits, the striatins (PP2A regulatory B''' subunits), the striatin-associated protein Mob3, the novel proteins STRIP1 and STRIP2...PDCD10...and members of the germinal center kinase III family of Ste20 kinases"].
 
 ## Key Protein Interactions (from GOA IPI annotations)
 

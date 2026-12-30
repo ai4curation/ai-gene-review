@@ -13,7 +13,7 @@ associated with obesity.
 
 ## Molecular function
 - Canonical Wnt ligand / Frizzled binder.
-  [source: file:genes/human/WNT10B/WNT10B-uniprot.txt "Specifically activates canonical Wnt/beta-catenin signaling and thus triggers beta-catenin/LEF/TCF-mediated transcriptional programs"] (CC:FUNCTION).
+  [source: file:human/WNT10B/WNT10B-uniprot.txt "Specifically activates canonical Wnt/beta-catenin signaling and thus triggers beta-catenin/LEF/TCF-mediated transcriptional programs"] (CC:FUNCTION).
 - Directly activates beta-catenin/TCF reporter activity [PMID:17761539 "WNT10B up-regulated
   beta-catenin/Tcf activity"], grounding the IC GO:0048018 receptor ligand activity and IDA
   GO:0060070 canonical Wnt rows.

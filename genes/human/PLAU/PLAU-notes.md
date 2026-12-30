@@ -14,7 +14,7 @@ prompt text (19 citations to generic annotation tooling, six mentions of "urokin
 
 uPA and tPA catalyse the same reaction — [source: file:human/PLAU/PLAU-uniprot.txt "Serine protease that cleaves the inactive precursor plasminogen at a specific Arg-Val peptide bond, converting it into active plasmin"] — but they are localised by different means, and that is the whole
 functional difference between them. tPA is targeted by fibrin. uPA is targeted by a
-receptor: [source: file:human/PLAU/PLAU-uniprot.txt "Secreted as an inactive zymogen, it is recruited and activated at the cell surface through interaction with the urokinase plasminogen activator receptor (uPAR). Cell-surface activation enables localized, plasmin-dependent pericellular proteolysis, regulating extracellular matrix degradation in cell"].
+receptor: [source: file:human/PLAU/PLAU-uniprot.txt "Secreted as an inactive zymogen, it is recruited and activated at the cell surface through interaction with the urokinase plasminogen activator receptor (uPAR). Cell-surface activation enables localized, plasmin-dependent pericellular proteolysis, regulating extracellular matrix degradation in cell migration and tissue remodeling"].
 
 So uPA's core location is the cell surface, not the clot, and its core process is
 pericellular matrix proteolysis rather than clot lysis. The review follows this: the

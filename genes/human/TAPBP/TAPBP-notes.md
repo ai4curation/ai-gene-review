@@ -2,7 +2,7 @@
 
 Working notes for the GO annotation review of human TAPBP. Journal format: appended
 as the review progressed. Provenance is given inline as
-`[PMID:NNNNNN "verbatim quote"]` or `[source: file:human/TAPBP/TAPBP-ai-review.yaml "quote"]`.
+`[PMID:NNNNNN "verbatim quote"]` or `[file:... "quote"]`.
 
 ## 0. Provider deep research was unavailable
 

@@ -22,14 +22,12 @@
   Overexpression in HEK-293T cells raised shuttle activity
   [PMID:11566871 "increased the activity of the malate/aspartate NADH shuttle"].
 - Ca2+ stimulation from the external (IMS) face of the inner membrane
-  [PMID:11566871 "was stimulated by Ca 2+ on the external side of"; and file:...-uniprot.txt
-  "ACTIVITY REGULATION: Activated by calcium-binding in the mitochondrial"].
+  [source: PMID:11566871 "was stimulated by Ca 2+ on the external side of"] [source: file:human/SLC25A12/SLC25A12-uniprot.txt "ACTIVITY REGULATION: Activated by calcium-binding in the mitochondrial"].
 - Also transports L-cysteinesulfinate in exchange for glutamate or aspartate
   [PMID:11566871 "AGC also transports cysteinesulfinate in exchange for either aspartate or glutamate"].
   This underlies the GO:0000514 (3-sulfino-L-alanine:proton,glutamate antiporter) annotation (IDA PMID:11566871).
 - Does NOT transport GABA (negative finding, corrects a Drosophila claim) and does not transport
-  L-glutamine [PMID:38945283 "AGC does not transport GABA"; "GABA has no inhibitory effect on the";
-  file:...-uniprot.txt "Lacks transport activity towards L-glutamine or ... GABA"].
+  L-glutamine [source: PMID:38945283 "AGC does not transport GABA"] [source: PMID:38945283 "GABA has no inhibitory effect on the"] [source: file:human/SLC25A12/SLC25A12-uniprot.txt "Lacks transport activity towards L-glutamine or ... GABA"].
 
 ### GO term choice for core MF
 - GO:0000515 "aspartate:glutamate, proton antiporter activity" (MF) is the most specific term and
@@ -44,8 +42,7 @@
 
 ## Secondary molecular function — calcium binding (EF-hands)
 - N-terminal regulatory domain (residues 2-294) has EF-hand motifs; binds Ca2+ in the IMS to gate the
-  carrier [file:...-uniprot.txt "Regulatory N-terminal domain"; "binds one calcium in the mitochondrial
-  intermembrane space. Calcium"].
+  carrier [source: file:human/SLC25A12/SLC25A12-uniprot.txt "Regulatory N-terminal domain"] [source: file:human/SLC25A12/SLC25A12-uniprot.txt "binds one calcium in the mitochondrial intermembrane space. Calcium"].
 - Crystal structures (4P5X/4P60): homodimer; of 8 EF-hands only EF-hand 2 binds Ca2+; EF-hands 4-8 form
   a static dimerization interface [PMID:25410934 "Only EF-hand 2 binds calcium"; "form a twofold
   symmetrical homodimer"; "import glutamate together with a proton into the mitochondrial matrix and

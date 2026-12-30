@@ -2,7 +2,7 @@
 
 ## Summary
 
-LMAN1L (gene synonym ERGL; "Protein ERGIC-53-like" / "Lectin mannose-binding 1-like"; ORFNames UNQ2784/PRO7174) is a human paralog of LMAN1/ERGIC-53. It is a 526-aa single-pass type I membrane glycoprotein of the L-type lectin family. It was originally cloned by Yerushalmi et al. as a novel gene related to ERGIC-53 that is highly expressed in normal and neoplastic prostate "ERGL, a novel gene related to ERGIC-53 that is highly expressed in normal and neoplastic prostate and several other tissues." (PMID:11255007) (via file:human/LMAN1L/LMAN1L-uniprot.txt).
+LMAN1L (gene synonym ERGL; "Protein ERGIC-53-like" / "Lectin mannose-binding 1-like"; ORFNames UNQ2784/PRO7174) is a human paralog of LMAN1/ERGIC-53. It is a 526-aa single-pass type I membrane glycoprotein of the L-type lectin family. It was originally cloned by Yerushalmi et al. as a novel gene related to ERGIC-53 that is highly expressed in normal and neoplastic prostate [PMID:11255007, via file:human/LMAN1L/LMAN1L-uniprot.txt "ERGL, a novel gene related to ERGIC-53 that is highly expressed in normal and neoplastic prostate and several other tissues."].
 
 **Key caveat for the review:** There is essentially NO experimental functional characterization of LMAN1L's lectin activity or transport role in human (or any organism). UniProt evidence level is PE 2 ("Evidence at transcript level"). Almost all GO annotations are IBA (phylogenetic/PANTHER-propagated from the L-type lectin / ERGIC-53 family) or IEA (electronic: InterPro, UniProtKB-SubCell, ARBA). The single experimental annotation is an HDA mass-spectrometry detection in an extracellular-matrix proteomics dataset.
 

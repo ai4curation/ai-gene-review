@@ -53,7 +53,7 @@ best-supported molecular function, and the Mg2+-transport role is secondary/cont
   [PMID:31831667 "structural differences in the catalytic subunits STT3A and STT3B
   facilitate contacts to distinct OST subunits, DC2 in OST-A and MAGT1 in OST-B"].
 - OST-B / STT3B redundancy: MAGT1 and TUSC3 are functionally interchangeable; loss of
-  MAGT1 up-regulates TUSC3 as a compensatory mechanism [PMID:26864433, PMID:31036665; quoted from the paper, not in our copy: MAGT1 deficiency is associated with an enhanced expression of TUSC3].
+  MAGT1 up-regulates TUSC3 as a compensatory mechanism [source: PMID:31036665 "MAGT1 deficiency is associated with an enhanced expression of TUSC3"] (PMID:26864433).
 
 ## Localization
 

@@ -15,13 +15,13 @@ primary substrate-binding site.
 
 Substrate profile (from kinetics + structure):
 - Primary: **D-glucose** (high affinity; Km for 2-deoxyglucose ~1.4–1.5 mM, vs ~11 mM for GLUT2)
-  [PMID:8457197, PMID:9477959; quoted from the paper, not in our copy: Km values for deoxyglucose transport of approximately 11 mM and approximately 1.5 mM, respectively].
+  [source: PMID:9477959 "Km values for deoxyglucose transport of approximately 11 mM and approximately 1.5 mM, respectively"] (PMID:8457197).
 - Also transports (genuine secondary substrates): **galactose** (Km 8.5 mM), mannose, xylose,
   fucose, 2-deoxyglucose, and **dehydroascorbate (DHA)** (Km ~1.7 mM).
 - **Does NOT transport fructose** — this is a defining distinction from GLUT2/GLUT5
   [PMID:9477959 "GLUT2 is capable of D-fructose transport, while GLUT3 is not"; also PMID:26176916].
   The QLS motif (residues 277–279, TM7) governs selectivity against fructose; the QLS→HVA mutant
-  gains fructose transport [PMID:9477959, UniProt REGION 277-279; quoted from the paper, not in our copy: Important for selectivity against fructose].
+  gains fructose transport [source: file:human/SLC2A3/SLC2A3-uniprot.txt "Important for selectivity against fructose"] (UniProt REGION 277-279) (PMID:9477959).
 
 Facilitated diffusion / uniport — there is NO coupling to Na+ or any ion and NO active transport.
 Any symporter / active-transport / Na+-coupled term would be wrong-mode for this protein.
