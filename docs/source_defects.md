@@ -17,8 +17,9 @@ should fix, in a form from which a report to that resource can be generated.
 ## Where it goes
 
 - Gene reviews: `existing_annotations[].review.source_defects`. The defective
-  record is the GOA/MOD row described by the enclosing annotation, so `record`
-  is usually left unset.
+  record is usually the GOA/MOD row described by the enclosing annotation, so
+  `record` is usually left unset. When the defect is in a *different* record,
+  set `record` to it: see "Propagated rows" below.
 - GO-CAM reviews: `activity_reviews[].source_defects`. Set `record` to the
   activity id.
 - Functional isoforms: `functional_isoforms[].source_defects`, for a defect in
@@ -54,7 +55,7 @@ should fix, in a form from which a report to that resource can be generated.
 |---|---|---|
 | `defect_type` | yes | `WRONG_GENE_PRODUCT`, `WRONG_REFERENCE`, `WRONG_TERM`, `WRONG_EVIDENCE_CODE`, `MISSING_NEGATION`, `WRONG_WITH_FROM`, `WRONG_QUALIFIER`, `WRONG_CAUSAL_RELATION`, `WRONG_STATEMENT`, `OUTDATED_STATEMENT`, `MISSING_STATEMENT`, `MISSING_ISOFORM`, `DUPLICATE_ASSERTION`, `OTHER` |
 | `resource` | yes | Who must fix it. For a GOA row this is the `assigned_by` group (`TAIR`, `MGI`, ...), not GOA. A GO-CAM model is `GO_CAM`. Pipelines and non-MOD resources have their own values too - see [Choosing a resource](#choosing-a-resource). |
-| `record` | no | Id of the defective record when it is not the enclosing annotation. |
+| `record` | no | Id of the defective record when it is not the enclosing annotation. When it is set, `requested_change` describes what should happen to **that** record, not to the enclosing row. |
 | `slot` | no | The field holding `asserted_value`, in the source's own terms: `enabled_by` or `has_input` for a GO-CAM activity; `DB_Object_ID`, `DB:Reference`, `With/From`, `Evidence_Code` or `Qualifier` for a GAF row. |
 | `requested_change` | no | `REPOINT` (replace with `corrected_value`), `DELETE_VALUE` (drop the value, keep the record), `DELETE_ROW`, `ADD` (add `corrected_value`, which the record lacks), or `CHECK` (the right change depends on information we could not see; the explanation gives the alternatives). |
 | `asserted_value` | yes | What the source says now, as a CURIE (`AGI_LocusCode:AT2G45160`, `PMID:32213638`). For `requested_change: ADD` nothing wrong is asserted, so this names the record that lacks the value (the same CURIE as `record`, e.g. `UniProtKB:Q96PV0` for a missing isoform); group `ADD` rows separately when analysing asserted values. |
@@ -114,6 +115,41 @@ A functional isoform with no `UNIPROT_ISOFORM` mapping is one that the reviewed
 entry does not contain. When a paper only *numbers* residues on a non-displayed
 isoform, nothing in UniProt is wrong: record that with `residue_mappings` on
 the finding instead (see `CLAUDE.md`, Isoform and Negation Tracking).
+
+## Propagated rows: file against the record that holds the defect
+
+A row under review is often a transfer — ISO, IEA from Ensembl Compara, ISS, IBA —
+and the error is then in the record it was transferred *from*, not in the row in
+front of you. Fixing the donor removes every row transferred from it, so that is
+where the report should go:
+
+- Set `resource` to the group that **holds the defective record** and `record` to
+  that record (the donor gene, e.g. `MGI:MGI:87983` or `RGD:2248`), not to the group
+  that ran the transfer. `requested_change` then describes what should happen to the
+  donor's row; the enclosing row follows from it, and the explanation should say so.
+- When the donor is sound and only the transfer is wrong, the defect belongs to the
+  transferring group, with `record` unset.
+- When the transfer has no current donor — the donor annotation is already gone —
+  it is an orphan: file `DELETE_ROW` against the transferring group, again with
+  `record` unset, since the enclosing row identifies itself.
+
+Human `ALPL` and rat `Alpl` both file `GO:0140928` against `MGI:MGI:87983` this way.
+About a third of the gene-review defects in the corpus set `record` (1949 of 5901 at
+the time of writing), so this is the established minority case rather than an
+exception.
+
+**Open:** when the propagating group and the group that would fix it differ — a
+TreeGrafter row (`GO_REF:0000118`) whose remedy is a PAINT edit at a PAINT node —
+"the holder of the defective record" picks out two different groups. Name both nodes
+in the `explanation` so the reader lands in the right place whichever report carries
+it, and prefer `CHECK`, which commits to nothing. This is not settled.
+
+## `CHECK` may name a candidate correction
+
+`CHECK` means the right change depends on something the reviewer could not see, but it
+may still carry `corrected_value`: read as "if the check confirms the problem, this is
+the direction". 920 of the 3233 `CHECK` defects in gene reviews do this. Use it when
+you have a specific replacement in mind and `REPOINT` would overstate your confidence.
 
 ## Generating reports
 
