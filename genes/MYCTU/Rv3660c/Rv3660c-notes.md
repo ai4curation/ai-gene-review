@@ -21,9 +21,9 @@ This is the primary characterization study. Rv3660c was identified as encoding a
 
 Kishore et al. showed that Rv1708 (not Rv3660c) is the true E. coli MinD homologue in M. tuberculosis:
 
-- Rv1708/MSMEG_3743 fully complemented the E. coli MinD mutant (minicell phenotype), while Rv3660c showed only partial complementation [PMID:37526955 "Rv1708 and Rv3660c were found to be the true homologues, through complementation of the minD mutant HL1, overexpression studies, and structural comparisons"]
+- Rv1708/MSMEG_3743 fully complemented the E. coli MinD mutant (minicell phenotype), while Rv3660c showed only partial complementation [source: PMID:37526955 "Rv1708/MSMEG_3743 and Rv3660c/ MSMEG_6171. Of these, Rv1708/MSMEG_3743 were found to be the true homologues, through complementation of the E. coli ∆minDE mutant HL1, overexpression studies, and structural comparisons."]
 - Structural analysis showed Rv1708 overlaps better with E. coli MinD than Rv3660c does [PMID:37526955 "Comparative structural analyses showed Rv1708 to be closer in similarity to Ec MinD than Rv3660c"]
-- Rv3660c has a unique N-terminal domain (CheY-like, IPR059050) absent in E. coli MinD [PMID:37526955 "The N-terminal region encircled in Rv3660c is absent in MinD"]
+- Rv3660c has a unique N-terminal domain (CheY-like, IPR059050) absent in E. coli MinD [source: PMID:37526955 "The N-terminal region encircled in Rv3660c is absent in E. coli MinD."]
 - MSMEG_3743 (Rv1708 homologue) showed ATPase activity consistent with Walker A motif [PMID:37526955 "MSMEG_3743 displayed ATPase activity, consistent with its containing a conserved Walker A motif"]
 
 ### Essential for growth (PMID:12657046, Sassetti et al. 2003)

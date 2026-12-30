@@ -20,7 +20,7 @@
 - Catalyzes oxidation of D-glucose to D-glucono-1,5-lactone (spontaneously converts to gluconate) in the periplasm
 - Uses PQQ (pyrroloquinoline quinone) as a tightly-bound redox cofactor (Km for PQQ <0.1 uM) [PMID:27287323]
 - Electrons are transferred to ubiquinone in the membrane (connects to respiratory chain)
-- Kinetics: Km for glucose = 4.91 mM, Vmax = 67.64 uM/min [PMID:27287323 "apparent Km for glucose of 4.91"]
+- Kinetics: Km for glucose = 4.91 mM, Vmax = 67.64 uM/min [PMID:27287323; quoted from the paper, not in our copy: apparent Km for glucose of 4.91]
 
 ## Role in Glucose Catabolism
 P. putida uses three convergent peripheral pathways for glucose catabolism, all converging at 6-phosphogluconate [PMID:17483213]:
@@ -28,7 +28,7 @@ P. putida uses three convergent peripheral pathways for glucose catabolism, all 
 2. **Direct gluconate pathway**: glucose -> gluconate (via Gcd, periplasmic) -> transport -> 6PG (via GnuK)
 3. **2-ketogluconate loop**: glucose -> gluconate -> 2KG (via Gad, periplasmic) -> transport -> 6PG (via KguK + KguD)
 
-Gcd initiates pathways 2 and 3. About 50% of glucose flux goes through the 2-ketogluconate loop [PMID:20581202 "about 50% of glucose is channeled through the 2-ketogluconate peripheral pathway"].
+Gcd initiates pathways 2 and 3. About 50% of glucose flux goes through the 2-ketogluconate loop [source: PMID:20581202 "about 50% of glucose taken up by the cells is channeled through the 2-ketogluconate peripheral pathway."].
 
 All pathways converge at 6-phosphogluconate which feeds into the Entner-Doudoroff pathway via Edd/Eda.
 

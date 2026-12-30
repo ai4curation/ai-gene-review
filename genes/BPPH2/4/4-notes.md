@@ -35,7 +35,7 @@
 - 125-residue early protein; the master regulator of the phi29 early-to-late switch.
   Phage gene expression is read out by the **host** *B. subtilis* sigma-A RNA
   polymerase, with no phage-encoded polymerase and no phage sigma factor
-  [PMID:21614197 "Phage Ø29 gene expression is directed by the Bacillus subtilis σ A -RNAP"].
+  [source: PMID:21614197 "Phage Ø29 gene expression is directed by the Bacillus subtilis σA-RNAP"].
 - Genome organisation: early genes at both genome ends, late genes in the middle
   [PMID:21614197 "Genes coding for structural proteins and for proteins involved in morphogenesis and cell lysis, centered in the genome, are coded in the complementary DNA strand and are transcribed at later times of infection."]
   and [PMID:21614197 "Late genes are expressed from a single promoter, A3."]

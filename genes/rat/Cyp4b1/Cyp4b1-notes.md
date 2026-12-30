@@ -34,11 +34,8 @@ IEA/ISS/IDA siblings and naming the mouse ortholog donor.
 
 **UniProt refresh.** The generic P15129 FUNCTION text ("Cytochromes P450 are a group of
 heme-thiolate monooxygenases. In liver microsomes...") was replaced by a rat-specific
-FUNCTION giving experimental evidence [UniProtKB:P15129 "Catalyzes the omega- and
-(omega-1)-hydroxylation of saturated fatty acids and n-alkanes (PubMed:2229008)"] and a
-bioactivation sentence [UniProtKB:P15129 "Also bioactivates xenobiotics such as the
-procarcinogen 3-methoxy-4-aminoazobenzene and the cyclic arylamines 2-aminofluorene and
-2-aminoanthracene (By similarity)"]. Eight existing_annotations quotes and three
+FUNCTION giving experimental evidence [source: file:rat/Cyp4b1/Cyp4b1-uniprot.txt "Catalyzes the omega- and (omega-1)-hydroxylation of saturated fatty acids and n-alkanes (PubMed:2229008)"] and a
+bioactivation sentence [source: file:rat/Cyp4b1/Cyp4b1-uniprot.txt "Also bioactivates xenobiotics such as the procarcinogen 3-methoxy-4-aminoazobenzene and the cyclic arylamines 2-aminofluorene and 2-aminoanthracene (By similarity)"]. Eight existing_annotations quotes and three
 core_functions quotes that cited the old text were replaced. Note this file still retains
 DR GO; cross-reference lines, so the "GO; ..." UniProt quotes (monooxygenase, iron ion
 binding, ER membrane) remain valid; only the GO:0016712 "GO; GO:0016712;..." quote was

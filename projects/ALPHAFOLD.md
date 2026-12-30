@@ -20,9 +20,10 @@ manifest:
 # AlphaFold Database Integration for Gene Annotation Review
 
 **Bottom line:** A monomer pipeline exists and has been piloted; the complex half
-and the schema question are still open. `ai-gene-review alphafold` fetches a
-gene's AFDB model by UniProt accession and reports how confidently the model
-places each curated feature a GO claim might rest on — an active site, a binding
+and the schema question are still open. `ai-gene-review alphafold` fetches an
+AFDB model — for a gene folder, or for a bare accession with no folder here, which
+is how a rule's members are reached — and reports how confidently the model
+places each curated feature a GO claim might rest on: an active site, a binding
 residue, a transmembrane helix, a domain. The
 [ten-gene pilot](ALPHAFOLD/plddt-placement-pilot.md) answers this page's third
 action item: on ten reviews picked because the call turned on such a feature, the
@@ -174,13 +175,13 @@ Tracker: issue 3959.
 
 - [x] Add AFDB lookup to the gene review bioinformatics pipeline (fetch structure per UniProt ID) — `ai-gene-review alphafold fetch`
 - [x] Create a skill or script that extracts structural features relevant to GO term validation — `ai-gene-review alphafold report`
-- [x] Pilot: does structural evidence change the review outcome? — [ten gene reviews](ALPHAFOLD/plddt-placement-pilot.md); it changed none. Still to do on **ARBA/UniRule** cases, which first needs the CLI to accept a bare accession rather than a gene folder.
+- [x] Pilot: does structural evidence change the review outcome? — [ten gene reviews](ALPHAFOLD/plddt-placement-pilot.md); it changed none. Still to do on **ARBA/UniRule** cases, now unblocked: the CLI takes a bare accession as of issue 3959.
 - [ ] Explore using AFDB quaternary structures for complex membership validation
 - [x] Evaluate whether pLDDT-based disorder prediction adds value for flagging incorrect domain annotations — yes, but narrowly: it separates ordered modules from disordered context (ATXN7L3B) and mature chains from pro-regions (ARTN), and says nothing about whether a confidently folded domain is active
 - [ ] Consider adding structural evidence as a field in the gene review YAML schema — the pilot argues against a field for now: nothing in the report supports an annotation on its own
 
 Opened by the pilot:
 
-- [ ] Accept a bare UniProt accession, so rule members outside `genes/` can be reported on
+- [x] Accept a bare UniProt accession, so rule members outside `genes/` can be reported on — `just afdb-fetch P9WIE5` / `just afdb-report P9WIE5`; the accession form caches the UniProt flat file beside the model, since there is no gene folder to read one from
 - [ ] Catalytic-site **geometry**, not just confidence — the check every pseudoenzyme case needed and none got (active-site distances, or Foldseek against a characterised active homolog)
 - [ ] Place `DISULFID` pairings by Cα–Cα distance (ARTN's cystine knot is the worked case)

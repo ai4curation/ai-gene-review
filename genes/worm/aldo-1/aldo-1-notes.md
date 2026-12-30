@@ -20,7 +20,7 @@ Title: "Caenorhabditis elegans has two isozymic forms, CE-1 and CE-2, of fructos
 - CE-2 is more similar to vertebrate aldolase C, while CE-1 has unique characteristics
 - Highest sequence diversity between CE-1 and CE-2 is in the C-terminal region (isozyme-specific)
 - EC assigned: 4.1.2.13 (IDA evidence)
-[PMID:9056253 "CE-1 evolved to act as an intrinsic enzyme that exhibits a much broader substrate specificity than does CE-2"]
+[source: PMID:9056253 "CE-1 evolved to act as an intrinsic enzyme that exhibits a much broader substrate specificity than dose CE-2."]
 
 ### PMID:21611156 - Meissner et al. 2011 (PLoS One)
 Title: "Determining the sub-cellular localization of proteins within Caenorhabditis elegans body wall muscle."

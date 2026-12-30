@@ -20,8 +20,7 @@
 - Purified E. coli TtcA is a dimer with a [4Fe-4S] cluster bound by three Cys,
   essential for activity; non-redox reaction. [PMID:24914049 "TtcA is unique
   tRNA-thiolating enzyme using an iron-sulfur cluster for catalyzing a non-redox reaction."]
-- In vitro activity needs ATP, DTT and reconstituted cluster [PMID:24914049 "No s2C32
-  could be detected when reconstituted 6his-TtcA protein, D"] (sentence continues
+- In vitro activity needs ATP, DTT and reconstituted cluster [source: PMID:24914049 "No s2C32 could be detected when reconstituted 6his-TtcA protein"] (sentence continues
   "TT, ATP, were omitted individually").
 - The cluster does not contribute to tRNA binding; purely catalytic. [PMID:40107730
   "emphasizing the purely catalytic role of the [4Fe-4S] cluster"]

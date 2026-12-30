@@ -25,9 +25,7 @@
 - The transferred `miRNA binding` term appears to be a misannotation. The cited
   paper supports Sox2 binding the miR-302 promoter and regulating transcription,
   not direct binding to a mature miRNA molecule
-  [PMID:18710938 Oct4/Sox2-regulated miR-302 targets cyclin D1 in human embryonic
-  stem cells., "Oct4 and Sox2 bind to a conserved promoter region of miR-302 in
-  human ESCs"].
+  [PMID:18710938, Oct4/Sox2-regulated miR-302 targets cyclin D1 in human embryonic stem cells; quoted from the paper, not in our copy: Oct4 and Sox2 bind to a conserved promoter region of miR-302 in human ESCs].
 - For mouse review purposes, nucleus/chromatin and stem-cell maintenance should
   remain the core picture, while cytoplasmic/stress/fibrosis terms are better
   treated as non-core or over-annotated context-specific states.

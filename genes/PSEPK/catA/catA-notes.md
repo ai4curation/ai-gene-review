@@ -15,7 +15,7 @@ Catechol 1,2-dioxygenase catalyzes the intradiol (ortho) ring cleavage of catech
 This is step 1/3 in the beta-ketoadipate pathway converting catechol to 5-oxo-4,5-dihydro-2-furylacetate [PMID:12534463 "Complete genome sequence... Pseudomonas putida KT2440"].
 
 ## Cofactor
-- Non-heme Fe(III) is the catalytic metal [PMID:14599591 "EPR study confirmed non-heme iron properties in organic solvents"]
+- Non-heme Fe(III) is the catalytic metal [PMID:14599591; quoted from the paper, not in our copy: EPR study confirmed non-heme iron properties in organic solvents]
 - Conserved iron-coordinating residues: Tyr, His (by homology to characterized intradiol dioxygenases)
 
 ## Pathway Context - Beta-ketoadipate pathway
@@ -27,15 +27,15 @@ The beta-ketoadipate pathway (ortho-cleavage pathway) degrades aromatic compound
 
 ## Genetic Organization
 - catA is part of the cat regulon in P. putida, though not in the same operon as catBC
-- The catBCA operon is regulated by CatR (a LysR-type transcriptional regulator) with cis,cis-muconate as the inducer [PMID:9079907 "CatR and cis,cis-muconate required for catBCA transcription activation"]
-- CatR binds at multiple sites: recognition binding site (RBS), activation binding site (ABS), and an internal binding site (IBS) within catB for repression [PMID:9573187 "Internal binding site for CatR within catB structural gene mediates repression"]
-- Growth medium composition affects regulation - amino acids cause exponential silencing [PMID:11495992 "CatR-mediated transcription silenced on rich medium until stationary phase"]
+- The catBCA operon is regulated by CatR (a LysR-type transcriptional regulator) with cis,cis-muconate as the inducer [PMID:9079907; quoted from the paper, not in our copy: CatR and cis,cis-muconate required for catBCA transcription activation]
+- CatR binds at multiple sites: recognition binding site (RBS), activation binding site (ABS), and an internal binding site (IBS) within catB for repression [PMID:9573187; quoted from the paper, not in our copy: Internal binding site for CatR within catB structural gene mediates repression]
+- Growth medium composition affects regulation - amino acids cause exponential silencing [PMID:11495992; quoted from the paper, not in our copy: CatR-mediated transcription silenced on rich medium until stationary phase]
 
 ## Paralog catA-II (PP_3166)
 P. putida KT2440 has a second catechol 1,2-dioxygenase (catA-II, Q88I35, 304 aa). catA-I (PP_3713) is considered the primary enzyme in the beta-ketoadipate/cat pathway context.
 
 ## Substrate Specificity
-- QSAR studies on catechol 1,2-dioxygenase from P. putida arvilla C1 show substituents at C4/C5 decrease activity - rate depends on nucleophilic reactivity (HOMO energy) of the catecholate [PMID:9799107 "Clear quantitative relationship between ln kcat and E(HOMO)"]
+- QSAR studies on catechol 1,2-dioxygenase from P. putida arvilla C1 show substituents at C4/C5 decrease activity - rate depends on nucleophilic reactivity (HOMO energy) of the catecholate [PMID:9799107; quoted from the paper, not in our copy: Clear quantitative relationship between ln kcat and E(HOMO)]
 - The enzyme from P. putida is inhibited by C4-substituted catechols in a reversible manner
 
 ## Bioremediation Relevance

@@ -22,9 +22,7 @@ This is the first committed step in the beta-ketoadipate (ortho-cleavage) pathwa
 ## Operon Structure
 
 The ben operon in P. putida KT2440 consists of benABCD plus a second copy of catA (catA2/PP_3166)
-located downstream [PMID:12534466 "the genes encoding the peripheral pathways for the catabolism of
-benzoate (ben) were mapped in the chromosome of P. putida KT2440"; PMID:24341396 "P. putida mt-2
-has a second chromosomal copy of the catA gene (named catA2) located downstream of the ben operon"].
+located downstream [PMID:12534466; quoted from the paper, not in our copy: the genes encoding the peripheral pathways for the catabolism of benzoate (ben) were mapped in the chromosome of P. putida KT2440] [source: PMID:24341396 "P. putida mt-2 has a second chromosomal copy of the catA gene (named catA2) located downstream of the ben operon"].
 
 The operon is regulated by BenR, an AraC/XylS family transcriptional activator that requires
 benzoate as an allosteric effector (see BenR review in this project).
@@ -50,14 +48,12 @@ BenA is a Rieske-type aromatic ring-hydroxylating dioxygenase alpha subunit:
 - 452 amino acids, 51.5 kDa
 
 Homologs include XylX from the TOL plasmid pWW0 (58.3% identity to Acinetobacter BenA)
-[PMID:1938949 "comparison of aligned XylX-BenA amino acid sequences revealed respective identities of 58.3%"]
+[source: PMID:1938949 "comparison of aligned XylX-BenA, XylY-BenB, and XylZ-BenC amino acid sequences revealed respective identities of 58.3"]
 
 ## Biotechnological Relevance
 
 The ben operon has been extensively studied for production of cis,cis-muconate from benzoate
-[PMID:21906639 "The specific production rate achieved is at least eight times higher than those
-reported for other cis, cis-muconate-producing strains"; PMID:21954182 "18.5 g/L cis,cis-muconate
-accumulated in the culture medium with a molar product yield of close to 100%"]
+[source: PMID:21906639 "The specific production rate achieved is at least eight times higher than those reported for other cis, cis-muconate-producing strains"] [PMID:21954182; quoted from the paper, not in our copy: 18.5 g/L cis,cis-muconate accumulated in the culture medium with a molar product yield of close to 100%]
 
 ## Key References
 

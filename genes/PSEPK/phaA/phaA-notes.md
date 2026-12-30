@@ -22,7 +22,7 @@ The pha locus in P. putida KT2440 contains:
 - **phaC2** (PP_5005) - PHA synthase 2
 - **phaD** - TetR-like transcriptional regulator
 
-The operon is transcribed as phaC1ZC2D and regulated by PhaD [PMID:20406286 "PhaD behaves as a carbon source-dependent activator of the pha cluster"].
+The operon is transcribed as phaC1ZC2D and regulated by PhaD [source: PMID:20406286 "PhaD, a TetR-like transcriptional regulator, behaves as a carbon source-dependent activator of the pha cluster."].
 
 ## Enzyme Classification
 

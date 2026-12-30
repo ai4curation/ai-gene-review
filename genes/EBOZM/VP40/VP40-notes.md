@@ -24,9 +24,7 @@ VP40 is the 326-residue matrix protein of Zaire ebolavirus and the most abundant
 protein in the virion ("Most abundant protein in the virion",
 `file:EBOZM/VP40/VP40-uniprot.txt`). It is a two-domain protein: an N-terminal
 domain that mediates oligomerisation and a C-terminal domain that mediates
-membrane binding [PMID:23297401 "VP40 consists of an N-terminal domain that has
-been shown to mediate oligomerization and a C-terminal domain has been shown to
-mediate lipid binding."]. UniProt records a conformationally plastic oligomer
+membrane binding [source: PMID:23297401 "The N-terminal domain has been shown to mediate oligomerization of VP40 in vitro and in cells ... The C-terminal domain of VP40 has been shown to mediate the membrane association of VP40"]. UniProt records a conformationally plastic oligomer
 series — dimer, hexamer, octamer — with "Hexamers are critical for budding" and
 "Octamers function in genome replication and RNA binding"
 (`file:EBOZM/VP40/VP40-uniprot.txt`).

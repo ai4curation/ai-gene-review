@@ -67,7 +67,7 @@ plastid-targeted, membrane-associated flavoenzyme.
 - PMID:16890225 (Fiore 2006, "Elucidation of the beta-carotene hydroxylation pathway").
   full_text_available: FALSE (abstract only). Constructed double/triple mutants in CHY1, CHY2,
   LUT1, LUT5 and LUT2 (lycopene epsilon-cyclase); chy1chy2lut2 leaves are ~80% beta-carotene.
-  [PMID:16890225 "We\nconstructed double and triple mutant combinations in CHY1, CHY2, LUT1, LUT5 and\nLUT2 (lycopene epsilon-cyclase)."].
+  [source: PMID:16890225 "We constructed double and triple mutant combinations in CHY1, CHY2, LUT1, LUT5 and LUT2 (lycopene epsilon-cyclase)."].
   GOA source of the GO:0016123 xanthophyll biosynthetic process IGI row (WITH/FROM
   AT4G25700 = CHY1/BCH1, AT5G52570 = CHY2/BCH2). Experimental genetic-interaction annotation;
   defer to curator.

@@ -16,11 +16,11 @@
 
 ## Biological processes
 - Positive regulator of ABA-activated signaling pathway / stomatal closure in response to drought, darkness, high CO2, pathogens, low humidity [UniProt FUNCTION; PMID:30361234].
-- Response to water deprivation / drought: srk2e wilty; SRK2D/E/I triple mutant drought-hypersensitive [PMID:12514244; PMID:19880399 "srk2d srk2e srk2i (srk2d/e/i) triple mutants exhibit greatly reduced tolerance to drought stress and highly enhanced insensitivity to ABA"].
+- Response to water deprivation / drought: srk2e wilty; SRK2D/E/I triple mutant drought-hypersensitive [source: PMID:19880399 "srk2d srk2e srk2i (srk2d/e/i) triple mutants exhibit greatly reduced tolerance to drought stress and highly enhanced insensitivity to ABA"] (PMID:12514244).
 - Osmotic stress / salt stress: SnRK2s activated by hyperosmotic/saline stress [PMID:15292193]; SnRK2 decuple mutant shows in-vivo osmotic-stress importance [PMID:21220313].
 - Acts upstream of ROS production in guard cells [PMID:12468729 "OST1 acts in the interval between ABA perception and ROS production"; PMID:15064385].
 - Stomatal innate immunity (PAMP-triggered stomatal closure against bacteria) requires guard-cell OST1 [PMID:16959575 "Stomatal guard cells of Arabidopsis perceive bacterial surface molecules, which requires the FLS2 receptor, production of nitric oxide, and the guard-cell-specific OST1 kinase"].
-- CO2 / darkness-induced stomatal closure delayed in ost1 [PMID:30361234 "Delayed CO(2)-mediated and darkness-induced and reduced abscisic acid (ABA)-triggered stomatal closure"].
+- CO2 / darkness-induced stomatal closure delayed in ost1 [source: file:ARATH/OST1/OST1-uniprot.txt "Delayed CO(2)-mediated and darkness-induced and reduced abscisic acid (ABA)-triggered stomatal closure"] (PMID:30361234).
 - Sucrose metabolism / fatty-acid desaturation / triglyceride (seed oil) / leaf growth: SnRK2.6 overexpression increases Suc synthesis and fatty acid desaturation; knockout reduces seed oil [PMID:20200070 "Inactivation of this gene reduced oil synthesis in Arabidopsis ... seeds, whereas its overexpression increased Suc synthesis and fatty acid desaturation in the leaves"]. These are pleiotropic/non-core metabolic effects of a broadly expressed kinase.
 
 ## Regulators / interactors (mostly upstream regulation, not OST1 MF)

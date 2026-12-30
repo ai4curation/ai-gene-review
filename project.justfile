@@ -655,27 +655,32 @@ check-upstream-refs +files:
 sequence-read organism gene *args:
     uv run ai-gene-review sequence-read run "$@"
 
-# Download a gene's AlphaFold model (prediction record + PDB) into the git-ignored
-# .cache/alphafold/<ACC>/. Reads the accession from the gene's cached UniProt record.
+# Download an AlphaFold model (prediction record + PDB) into the git-ignored
+# .cache/alphafold/<ACC>/. Takes either a gene folder, whose cached UniProt record
+# supplies the accession, or a bare accession for a protein outside genes/ (a rule
+# member, say), whose UniProt record is cached alongside the model.
 # Example: just afdb-fetch human PTEN
+# Example: just afdb-fetch P9WIE5
 [positional-arguments]
-afdb-fetch organism gene *args:
+afdb-fetch target *args:
     uv run ai-gene-review alphafold fetch "$@"
 
-# Report how confidently the cached AlphaFold model places the gene's curated
+# Report how confidently the cached AlphaFold model places a protein's curated
 # features (active and binding sites, domains, TM segments), plus its ordered and
 # low-confidence spans. Cache-only, so run `just afdb-fetch` first. pLDDT is the
 # model's confidence in its own coordinates, never evidence for or against a function.
 # Example: just afdb-report human PTEN
 # Example: just afdb-report human PTEN --output /tmp/PTEN-afdb.yaml
+# Example: just afdb-report P9WIE5
 [positional-arguments]
-afdb-report organism gene *args:
+afdb-report target *args:
     uv run ai-gene-review alphafold report "$@"
 
-# Say whether a gene's AlphaFold model is already in the cache, without fetching.
+# Say whether a protein's AlphaFold model is already in the cache, without fetching.
 # Example: just afdb-cache-status human PTEN
+# Example: just afdb-cache-status P9WIE5
 [positional-arguments]
-afdb-cache-status organism gene *args:
+afdb-cache-status target *args:
     uv run ai-gene-review alphafold cache-status "$@"
 
 # Generic provider-selecting entry point documented in AGENTS.md and automation prompts.

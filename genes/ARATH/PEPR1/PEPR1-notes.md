@@ -57,10 +57,9 @@ from FLS2/EFR and it matters for term choice (see "Ontology notes" below).
 
 - PEPR1 interacts specifically with the receptor-like cytoplasmic kinases BIK1 and PBL1 and
   phosphorylates BIK1 in response to Pep1
-  [PMID:23431184, "PEPR1 specifically interacts with receptor-like cytoplasmic kinases
-  botrytis-induced kinase 1 (BIK1) and PBS1-like 1 (PBL1) to mediate \nPep1-induced defenses"].
-  The same paper places PEPRs/BIK1 in ethylene-amplified immunity: "ET-induced \nexpression of
-  defense genes and resistance to Botrytis cinerea were compromised \nin pepr1/pepr2 and bik1
+  [source: PMID:23431184 "PEPR1 specifically interacts with receptor-like cytoplasmic kinases botrytis-induced kinase 1 (BIK1) and PBS1-like 1 (PBL1) to mediate Pep1-induced defenses"].
+  The same paper places PEPRs/BIK1 in ethylene-amplified immunity: "ET-induced expression of
+  defense genes and resistance to Botrytis cinerea were compromised in pepr1/pepr2 and bik1
   mutants".
 - The isolated cytoplasmic domain autophosphorylates on Thr and strongly on Tyr; Tyr995 is the
   major in-vitro Tyr autophosphorylation site, and PEPR1(Y995F)/PEPR1(Y995D) transgenics in the
@@ -77,8 +76,7 @@ from FLS2/EFR and it matters for term choice (see "Ontology notes" below).
 - Ca2+/cGMP branch: Peps activate inward Ca2+-permeable channels in mesophyll cells in a
   PEPR1- and CNGC2-dependent manner [PMID:21088220]. Pep-induced cGMP generation and downstream
   signalling are lost when the *predicted* PEPR guanylyl cyclase active site is mutated
-  [PMID:23150556, "Pep application causes in vivo cGMP generation and downstream\nsignaling that is
-  lost when the predicted PEPR receptor guanylyl cyclase (GC)\nactive site is mutated"].
+  [source: PMID:23150556 "Pep application causes in vivo cGMP generation and downstream signaling that is lost when the predicted PEPR receptor guanylyl cyclase (GC) active site is mutated"].
 - Immunity to bacteria: Pep1-induced defense gene induction and enhanced resistance to
   *Pseudomonas syringae* pv. tomato DC3000 were **partially reduced in single `pepr1` and `pepr2`
   mutants and abolished in the double mutant** [PMID:20179141]. Peps/PEPRs also act in stomatal
@@ -89,8 +87,7 @@ from FLS2/EFR and it matters for term choice (see "Ontology notes" below).
   antagonistic jasmonate and salicylate branches [PMID:24357608].
 - Backup for MAMP signalling: when BAK1 is depleted (as pathogens cause), the PEPR pathway becomes
   necessary for basal resistance, including to *Colletotrichum higginsianum*
-  [PMID:26574534, "the PEPR pathway ensures basal resistance when MAMP-triggered defenses are\n
-  compromised by BAK1 depletion"]. Note this is also the clearest demonstration that PEPR function
+  [source: PMID:26574534 "the PEPR pathway ensures basal resistance when MAMP-triggered defenses are compromised by BAK1 depletion"]. Note this is also the clearest demonstration that PEPR function
   is partly BAK1-independent.
 - Amplification of PAMP-triggered immunity: a fungal NLP pattern (SsNLP1 from *Sclerotinia
   sclerotiorum*) induces PEPR expression, and SsNLP1-triggered ROS, defense-gene activation and

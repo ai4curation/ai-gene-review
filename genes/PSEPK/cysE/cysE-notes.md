@@ -4,7 +4,7 @@
 
 - Q88PL0 is the named KT2440 `cysE` product and its exact UniProt record assigns
   the reaction L-serine + acetyl-CoA to O-acetyl-L-serine + CoA
-  [UniProtKB:Q88PL0, "Reaction=L-serine + acetyl-CoA = O-acetyl-L-serine + CoA;"].
+  [source: file:PSEPK/cysE/cysE-uniprot.txt "Reaction=L-serine + acetyl-CoA = O-acetyl-L-serine + CoA;"].
 - GO:0006535 is the live, route-specific process term for cysteine biosynthesis
   from L-serine. The review retains broad GO:0019344 and adds GO:0006535 as the
   more informative authored core process.
