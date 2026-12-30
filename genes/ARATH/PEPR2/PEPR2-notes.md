@@ -90,8 +90,10 @@ receptor kinase term used in `core_functions` is stated with that caveat in its 
   closest\nhomolog, PEPR2 as BAK1-interacting RLKs" [PMID:20018402], curated by UniProt as
   "Interacts with BAK1". The LRR-RK network paper states the general requirement: "Ligand-induced
   activation of BRI1, FLS2 or PEPR1/2 signaling requires physical interaction with the LRR-RK
-  co-receptor BRI1-ASSOCIATED KINASE 1 (BAK1)" [PMID:29320478]. This is the basis for the proposed
-  GO:0043235 receptor complex row.
+  co-receptor BRI1-ASSOCIATED KINASE 1 (BAK1)" [PMID:29320478]. A GO:0043235 receptor complex row
+  was considered on this basis and rejected: no Arabidopsis LRR-RK co-receptor complex, FLS2-BAK1
+  included, carries that term in GOA, so the absence is a convention rather than a gap. The point is
+  raised in suggested_questions instead.
 - APEX (AT5G63710, Q8W4S5): one of the IntAct partners, and the only one of the ten bare
   protein-binding rows with follow-up. The network paper validated it on full-length receptors in
   plant cells — "PEPR1/2 both associated with APEX in plant cells in the presence or absence of
