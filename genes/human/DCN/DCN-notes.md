@@ -1,5 +1,13 @@
 # DCN literature notes
 
+## Cartilage compression, 2026-12-30
+
+Decorin strengthens adhesion between aggrecan molecules and between aggrecan and type II collagen. In mouse cartilage, decorin loss reduced aggrecan content and the micromodulus of the pericellular matrix. The two experiments connect a molecular interaction to a local mechanical phenotype. [source: PMID:31550133 "At the molecular level, we demonstrated that decorin significantly increases the adhesion between aggrecan and aggrecan molecules and between aggrecan molecules and collagen II fibrils."] and [source: PMID:33246102 "As a result, decorin-null pericellular matrix showed a significant reduction in micromodulus, which became progressively more pronounced with maturation."]
+
+Bovine decorin increased the indentation modulus of glycosaminoglycan-depleted wild-type mouse cartilage. The authors detected no increase in untreated wild-type cartilage or in decorin-null explants. A different knockout study found increased local stiffness accompanied by increased glycosaminoglycan sulfation. These results support a secondary contribution to compression resistance that depends on the matrix and how it is measured. The human proteomic records establish where decorin was detected and leave its mechanical contribution in those tissues open. [source: PMID:42263900 "Notably, infiltration of decorin significantly increased the modulus of GAG-depleted cartilage to 0.25 ± 0.07 MPa (p < 0.05, n = 8)."] and [source: PMID:27377816 "AFM analysis revealed a strikingly higher compressive stiffness in Dcn-/- than in WT cartilage."]
+
+GO:0030020 describes resistance to longitudinal stress. The cartilage experiment measured indentation. The reduced tensile strength of decorin-null mouse skin is consistent with abnormal collagen fibril assembly. Conditional loss in mature patellar tendon delayed fiber realignment while maximum stress was preserved. These findings support the collagen fibril organization annotation and leave open whether decorin itself bears longitudinal load. [PMID:9024701](https://pubmed.ncbi.nlm.nih.gov/9024701/) and [PMID:35171523](https://pubmed.ncbi.nlm.nih.gov/35171523/)
+
 ## Mechanobiology Batch E pass - 2026-11-29
 
 DCN fits Batch E as an extracellular-matrix mechanics modifier, not as a direct
