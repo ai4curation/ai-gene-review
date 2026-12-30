@@ -17,26 +17,20 @@ review grounded in the UniProtKB entry, the seeded GOA TSV, the PDC-deficiency d
   PDHB subunits"].
 - E1 catalyses the TPP (thiamine diphosphate)-dependent oxidative decarboxylation of pyruvate
   and the reductive acetylation of the E2 lipoyl group. EC 1.2.4.1; Rhea:19189.
-  [PMID:19081061 full text: "The E1p component catalyzes the ThDP-mediated decarboxylation of
-  pyruvate ... and the reductive acetylation of a lipoyl group"].
+  [source: PMID:19081061 "The E1p component catalyzes the ThDP-mediated decarboxylation of pyruvate ... and the reductive acetylation of a lipoyl group"] (full text).
 - Structure: alpha2beta2 heterotetramer; TPP-dependent; K+ structural sites in E1beta.
-  [PMID:12651851 abstract: "In alpha2beta2-heterotetrameric human pyruvate dehydrogenase, this
-  cofactor is used to cleave the Calpha-C(=O) bond of pyruvate followed by reductive acetyl
-  transfer to lipoyl-dihydrolipoamide acetyltransferase"; crystal structure 1.95 A holo-form].
+  [source: PMID:12651851 "In alpha2beta2-heterotetrameric human pyruvate dehydrogenase, this cofactor is used to cleave the Calpha-C(=O) bond of pyruvate followed by reductive acetyl transfer to lipoyl-dihydrolipoamide acetyltransferase"] (abstract) (crystal structure 1.95 A holo-form).
 - Subcellular location: mitochondrial matrix. [UniProt SUBCELLULAR LOCATION: Mitochondrion
   matrix]. E1 heterotetramer binds the E2 (DLAT) core.
 - The whole PDC links glycolysis to the TCA cycle (gateway/committed step, pyruvate ->
-  acetyl-CoA + CO2). [PMID:19081061: "the gate-keeper enzyme that strategically links
-  glycolysis to the Krebs cycle and lipogenic pathways"].
+  acetyl-CoA + CO2). [source: PMID:19081061 "the gate-keeper enzyme that strategically links glycolysis to the Krebs cycle and lipogenic pathways"] (PMID:19081061:).
 
 ## Disease
 
 - PDHB variants cause **pyruvate dehydrogenase E1-beta deficiency (PDHBD, MIM 614111;
   MONDO:0013580; ORPHA:255138)**, an autosomal-recessive PDC-deficiency subtype (~10% as
   frequent as PDHA1) presenting with primary lactic acidosis, developmental delay, hypotonia.
-  [PMID:18164639 abstract: "We have found four cases of PDHB mutations among 83 analyzed cases
-  of PDC deficiency ... All cases were diagnosed by low PDC activity, with normal E2 and E3
-  activities"]. Disorder KB: PDHB → MONDO:0013580, autosomal recessive.
+  [source: PMID:18164639 "We have found four cases of PDHB mutations among 83 analyzed cases of PDC deficiency ... All cases were diagnosed by low PDC activity, with normal E2 and E3 activities"] (abstract). Disorder KB: PDHB → MONDO:0013580, autosomal recessive.
 
 ## Annotation notes / decisions
 

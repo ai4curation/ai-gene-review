@@ -6,9 +6,7 @@ transporter of the SLC22 (MFS, TC 2.A.1.19) family. It couples Na+ symport to ca
 uptake (1 Na+ : 1 carnitine), Km ~4–20 µM for (R)-carnitine [file UniProt CATALYTIC
 ACTIVITY RHEA:72091; PMID:9685390 "Km value of 4.34 microM"; PMID:10966938 "K(m)) of
 4.8 +/- 0.3 microM for L-carnitine"]. It also transports organic cations (e.g. TEA)
-in a Na+-independent, lower-affinity manner [PMID:10454528 "OCTN2 transports organic
-cations without involving Na(+), but it transports carnitine only in the presence of
-Na(+)"]. Carnitine uptake feeds the mitochondrial carnitine shuttle (CPT1/CACT/CPT2)
+in a Na+-independent, lower-affinity manner [source: PMID:10454528 "OCTN2 transports organic cations without involving Na(+), but it transports carnitine only in the presence of Na(+)"]. Carnitine uptake feeds the mitochondrial carnitine shuttle (CPT1/CACT/CPT2)
 for long-chain fatty-acid beta-oxidation, and OCTN2 drives renal tubular carnitine
 reabsorption (>95% of filtered carnitine) [PMID:17274673].
 
@@ -24,11 +22,10 @@ reabsorption (>95% of filtered carnitine) [PMID:17274673].
 Loss-of-function biallelic variants cause Systemic Primary Carnitine Deficiency
 (CDSP / CUD, MIM 212140, MONDO:0008919): hypoketotic hypoglycemia + acute metabolic
 decompensation in infancy, and cardiomyopathy / skeletal myopathy; treatable with
-oral L-carnitine [PMID:9916797 "loss of OCTN2 function causes SCD"; dismech
-Primary_Carnitine_Deficiency.yaml].
+oral L-carnitine [source: PMID:9916797 "loss of OCTN2 function causes SCD"] (dismech Primary_Carnitine_Deficiency.yaml).
 
 ## Substrate breadth (polyspecific / secondary activities — genuine but non-core)
-- Betaine (glycine betaine) [PMID:10966938 "hOCTN2 mediated transport of betaine"];
+- Betaine (glycine betaine) [source: PMID:10966938 "hOCTN2 mediated transport of betaine"];
   dimethylglycine [file UniProt RHEA:76591; PMID:33124720 "Dimethylglycine, known to
   interact with SLC22A5"].
 - Acyl-carnitines: acetyl-, propionyl-, butyryl- [PMID:17855766 butyryl-L-carnitine
@@ -87,7 +84,7 @@ KEEP_AS_NON_CORE. No ER sub-compartment rows.
 Checks:
 - UniProt O76082: "[Isoform 3]: Endoplasmic reticulum {ECO:0000269|PubMed:17509700}"; canonical
   isoform at the cell membrane. The IEA derives from this line.
-- PMID:17509700 (abstract-only): [PMID:17509700 "OCTN2 was expressed on the plasma membrane with robust N-glycosylation, whereas OCTN2VT was retained in the endoplasmic reticulum (ER) with poor N-glycosylation."]
+- PMID:17509700 (abstract-only): [source: PMID:17509700 "OCTN2 was expressed on the plasma membrane with robust N-glycosylation, whereas OCTN2VT was retained in the endoplasmic reticulum (ER) with poor N-glycosylation."]
 - GOA rows carry no isoform although the ER location is isoform 3 (O76082-3) only.
 
 Outcome: actions unchanged (KEEP_AS_NON_CORE; ABCA7/ATP7A precedent for a natural splice form

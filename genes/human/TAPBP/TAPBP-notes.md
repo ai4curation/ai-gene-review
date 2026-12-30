@@ -21,69 +21,69 @@ confidently individual experimental rows can be second-guessed.
 
 Tapasin is a 448-residue type I single-pass ER membrane glycoprotein: signal peptide
 1–20, lumenal domain 21–414, transmembrane helix 415–435, short cytoplasmic tail 436–448
-[file:human/TAPBP/TAPBP-uniprot.txt "TOPO_DOM        21..414"]. Reactome states the
+[source: file:human/TAPBP/TAPBP-uniprot.txt "TOPO_DOM 21..414"]. Reactome states the
 topology and the function in one sentence
-[Reactome:R-HSA-983142 "Tapasin is a type I transmembrane protein that interacts directly with TAP and tethers the MHC complex to it."].
+[source: Reactome:R-HSA-983142 "Tapasin is a type I transmembrane protein that interacts directly with TAP and tethers the MHC complex to it."].
 The cytoplasmic tail ends `...CKDSKKKAE`, i.e. a di-lysine (KKxx) COPI retrieval motif —
 this matters for the retrograde-transport row below, and the motif is stated explicitly in
-the literature [PMID:22638925 "TMD0TAP1 and TMD0TAP2 lack any known ER retention signal but interact with tapasin, which harbors a di-lysine ER retrieval signal"].
+the literature [source: PMID:22638925 "TMD0TAP1 and TMD0TAP2 lack any known ER retention signal but interact with tapasin, which harbors a di-lysine ER retrieval signal"].
 The lumenal part comprises an N-terminal domain plus an Ig-like C1-type domain (292–399);
 InterPro assigns the tapasin-specific signature IPR008056 and PANTHER family PTHR23411
 (TAPASIN).
 
 UniProt's own functional summary is the compact statement of the core role
-[file:human/TAPBP/TAPBP-uniprot.txt "Involved in the association of MHC class I with transporter associated with antigen processing (TAP) and in the assembly of MHC class I with peptide (peptide loading)."],
+[source: file:human/TAPBP/TAPBP-uniprot.txt "Involved in the association of MHC class I with transporter associated with antigen processing (TAP) and in the assembly of MHC class I with peptide (peptide loading)."],
 and the subunit note gives the bridging claim explicitly
-[file:human/TAPBP/TAPBP-uniprot.txt "Obligatory mediator for the interaction between newly assembled MHC class I molecules, calreticulin, PDIA3 and TAP."].
+[source: file:human/TAPBP/TAPBP-uniprot.txt "Obligatory mediator for the interaction between newly assembled MHC class I molecules, calreticulin, PDIA3 and TAP."].
 
 ## 2. Core biology, from the cached literature
 
 **Bridge between TAP and MHC I.** Tapasin recruits peptide-receptive MHC I and the
 accessory chaperones to the N-terminal membrane extensions (TMD0) of TAP1 and TAP2
-[PMID:17947644 "Tapasin organizes the peptide-loading complex (PLC) by recruiting peptide-receptive MHC class I (MHC-I) and accessory chaperones to the N-terminal regions of the TAP subunits TAP1 and TAP2."].
+[source: PMID:17947644 "Tapasin organizes the peptide-loading complex (PLC) by recruiting peptide-receptive MHC class I (MHC-I) and accessory chaperones to the N-terminal regions of the TAP subunits TAP1 and TAP2."].
 Direct co-IP shows each TMD0 binds tapasin autonomously
-[PMID:22638925 "Importantly, each TMD0 interacts with tapasin, confirming that the TMD0s are correctly folded and form an independent interaction domain for tapasin."],
+[source: PMID:22638925 "Importantly, each TMD0 interacts with tapasin, confirming that the TMD0s are correctly folded and form an independent interaction domain for tapasin."],
 and cryo-EM of the reconstituted PLC puts tapasin at the centre of the assembly
-[PMID:35948544 "As major interaction hub, tapasin contacts all other PLC subunits"].
+[source: PMID:35948544 "As major interaction hub, tapasin contacts all other PLC subunits"].
 That is an adaptor/bridging activity in the strict sense: two macromolecular partners
 held in productive contact.
 
 **Peptide editor / chaperone, not a peptide receptor.** Tapasin stabilises the
 peptide-receptive conformation of MHC I and catalyses exchange
-[PMID:36104323 "During peptide loading and editing, tapasin stabilizes peptide-receptive MHC I heterodimers and catalyzes peptide exchange by accelerating peptide association and dissociation"].
+[source: PMID:36104323 "During peptide loading and editing, tapasin stabilizes peptide-receptive MHC I heterodimers and catalyzes peptide exchange by accelerating peptide association and dissociation"].
 Structurally the mechanism acts *on the MHC groove*, via an editing loop over the F-pocket
-[PMID:35948544 "A well-resolved loop of tapasin (residues 11–20), henceforth referred to as editing loop, is positioned on top of the F-pocket of the empty MHC I peptide-binding groove"],
-[PMID:36104323 "The editing loop of tapasin rigidifies upon client recognition and contributes to a widened MHC I F-pocket."].
+[source: PMID:35948544 "A well-resolved loop of tapasin (residues 11–20), henceforth referred to as editing loop, is positioned on top of the F-pocket of the empty MHC I peptide-binding groove"],
+[source: PMID:36104323 "The editing loop of tapasin rigidifies upon client recognition and contributes to a widened MHC I F-pocket."].
 The 2009 heterodimer structure says the same in functional terms
-[PMID:19119025 "Further, we identify a conserved surface on tapasin that mediates the recruitment and peptide loading of MHC class I molecules, and we propose that interaction with this surface stabilizes the MHC class I peptide binding groove in an open, peptide-receptive conformation that facilitates peptide binding."].
+[source: PMID:19119025 "Further, we identify a conserved surface on tapasin that mediates the recruitment and peptide loading of MHC class I molecules, and we propose that interaction with this surface stabilizes the MHC class I peptide binding groove in an open, peptide-receptive conformation that facilitates peptide binding."].
 Note what that sentence does **and does not** say: the surface facilitates peptide binding
 *by MHC I*. Nothing in the cached corpus demonstrates tapasin binding free peptide itself —
 see §4 on `GO:0042605`.
 
 **Functional unit is the tapasin–ERp57 conjugate.** Tapasin is disulfide-linked to PDIA3
 (ERp57) through Cys95 of the mature protein (Cys115 in the precursor numbering UniProt uses)
-[PMID:19119025 "Within the PLC, Cys57, the N-terminal residue in the catalytic motif of the ERp57 a domain, forms a disulfide bond with Cys95 of tapasin"],
+[source: PMID:19119025 "Within the PLC, Cys57, the N-terminal residue in the catalytic motif of the ERp57 a domain, forms a disulfide bond with Cys95 of tapasin"],
 and the conjugate, not tapasin alone, is active
-[PMID:17603487 "although recombinant tapasin was ineffective in recruiting MHC class I molecules and facilitating peptide binding, recombinant tapasin-ERp57 conjugates accomplished both of those functions"],
-[PMID:19119025 "Furthermore, the tapasin/ERp57 heterodimer, but not monomeric tapasin, supports PLC assembly, the stabilization of empty MHC class I molecules, and peptide editing in vitro"].
-UniProt records the same [file:human/TAPBP/TAPBP-uniprot.txt "Heterodimer with PDIA3; disulfide-linked."].
+[source: PMID:17603487 "although recombinant tapasin was ineffective in recruiting MHC class I molecules and facilitating peptide binding, recombinant tapasin-ERp57 conjugates accomplished both of those functions"],
+[source: PMID:19119025 "Furthermore, the tapasin/ERp57 heterodimer, but not monomeric tapasin, supports PLC assembly, the stabilization of empty MHC class I molecules, and peptide editing in vitro"].
+UniProt records the same [source: file:human/TAPBP/TAPBP-uniprot.txt "Heterodimer with PDIA3; disulfide-linked."].
 
 **Tapasin stabilises TAP itself.** Independent of the MHC-I-facing role, tapasin
 thermostabilises the TAP1–TAP2 transporter and raises its steady-state level
-[PMID:12213826 "However, at near physiological temperatures, both tapasin and nucleotides stabilize the peptide binding site of TAP1.TAP2 complexes against inactivation, and enhanced thermostability of both TAP subunits is observed in the presence of tapasin."],
-[PMID:12213826 "The enhanced structural stability of TAP1.TAP2 complexes in the presence of tapasin might explain the observations that tapasin increases TAP protein expression levels in mammalian cells."],
+[source: PMID:12213826 "However, at near physiological temperatures, both tapasin and nucleotides stabilize the peptide binding site of TAP1.TAP2 complexes against inactivation, and enhanced thermostability of both TAP subunits is observed in the presence of tapasin."],
+[source: PMID:12213826 "The enhanced structural stability of TAP1.TAP2 complexes in the presence of tapasin might explain the observations that tapasin increases TAP protein expression levels in mammalian cells."],
 and the later literature treats this as settled
-[PMID:21263072 "Tapasin stabilizes TAP and increases peptide transport by TAP"].
+[source: PMID:21263072 "Tapasin stabilizes TAP and increases peptide transport by TAP"].
 Loss of tapasin reduces peptide binding to TAP
-[PMID:10636848 "The binding of peptides to TAP in tapasin mutant 721.220 cells was significantly diminished in comparison with 721.221 cells."],
-reversibly [PMID:10636848 "After transfection of tapasin cDNA into 721.220 cells, efficient peptide-TAP interaction was restored."].
+[source: PMID:10636848 "The binding of peptides to TAP in tapasin mutant 721.220 cells was significantly diminished in comparison with 721.221 cells."],
+reversibly [source: PMID:10636848 "After transfection of tapasin cDNA into 721.220 cells, efficient peptide-TAP interaction was restored."].
 
 **Non-classical (class Ib) clients.** Tapasin is required for high-affinity peptide
 loading of HLA-G, an MHC class Ib molecule
-[PMID:12582157 "HLA-G, an MHC class Ib molecule that binds a more restricted set of peptides than class Ia molecules"],
-[PMID:12582157 "In the absence of tapasin, HLA-G molecules cannot bind high affinity peptides, and an abundant supply of peptides cannot overcome the tapasin requirement for high affinity peptide loading."].
+[source: PMID:12582157 "HLA-G, an MHC class Ib molecule that binds a more restricted set of peptides than class Ia molecules"],
+[source: PMID:12582157 "In the absence of tapasin, HLA-G molecules cannot bind high affinity peptides, and an abundant supply of peptides cannot overcome the tapasin requirement for high affinity peptide loading."].
 UniProt adds MR1, another non-classical client
-[file:human/TAPBP/TAPBP-uniprot.txt "providing for stable MR1 pools ready for metabolite antigen processing"].
+[source: file:human/TAPBP/TAPBP-uniprot.txt "providing for stable MR1 pools ready for metabolite antigen processing"].
 So the `GO:0002398 MHC class Ib protein complex assembly` row is not over-specific: GO's
 definitions of `GO:0002474`/`GO:0002502` restrict "class I" to *classical* molecules
 ("Class I here refers to classical class I molecules"), which makes the Ib term a genuinely
@@ -112,7 +112,7 @@ Seed structure, row by row:
   besides.
 - `GO:0023024` — the one row whose seeding is weak: the sole seed is the paralog
   Q9BX59 (TAPBPL) and `target_in_seed_clade` is **false**
-  [file:human/TAPBP/TAPBP-phylo.yaml "The single seed leaf PTN002511797 is 9 steps below the PAINT node. By the tree the seed is a paralog of TAPBP."].
+  [source: file:human/TAPBP/TAPBP-phylo.yaml "The single seed leaf PTN002511797 is 9 steps below the PAINT node. By the tree the seed is a paralog of TAPBP."].
   But the *claim* — tapasin binds the MHC class I complex — is independently established on
   human material (see §2, plus the `GO:0042288` TAS row and the MHC-I–tapasin–ERp57 crystal
   structure), so the right verdict is ACCEPT-with-a-caveat, not a removal. Per the
@@ -131,7 +131,7 @@ if the term were not separately supported, which it is.
 
 The cited paper is about the varicellovirus UL49.5 protein blocking TAP; tapasin appears in
 it as a PLC component that turns out to be *dispensable* for that inhibition
-[PMID:18802093 "Inhibition of TAP by UL49.5 appeared to be independent of the presence of other peptide-loading complex components, including tapasin."].
+[source: PMID:18802093 "Inhibition of TAP by UL49.5 appeared to be independent of the presence of other peptide-loading complex components, including tapasin."].
 Nothing about tapasin regulating transcription or translation of any gene is in it, and
 tapasin has no activity of that kind anywhere in the corpus. What *is* real, and what is
 annotated from the same PMID as `GO:0061635 regulation of protein complex stability` (IDA),
@@ -145,13 +145,13 @@ a refinement — `GO:0061635` is not a descendant of `GO:0010468`.)
 ### `GO:0006890 retrograde vesicle-mediated transport, Golgi to ER` (NAS, PMID:11884415) → MARK_AS_OVER_ANNOTATED
 
 This is the cargo-versus-participant question. The source paper reports that tapasin binds
-COPI coatomer [PMID:11884415 "We show that tapasin interacts with beta- and gamma-subunits of COPI coatomer."]
+COPI coatomer [source: PMID:11884415 "We show that tapasin interacts with beta- and gamma-subunits of COPI coatomer."]
 and proposes a cargo-receptor model
-[PMID:11884415 "The COPI subunit-associated tapasin also interacts with MHC class I molecules suggesting that tapasin acts as the cargo receptor for packing MHC class I molecules as cargo proteins into COPI-coated vesicles."].
+[source: PMID:11884415 "The COPI subunit-associated tapasin also interacts with MHC class I molecules suggesting that tapasin acts as the cargo receptor for packing MHC class I molecules as cargo proteins into COPI-coated vesicles."].
 Taken at face value that would be participation. Three things argue the other way:
 
 1. The mechanistic basis of tapasin's COPI association is its own C-terminal di-lysine
-   retrieval motif [PMID:22638925 "interact with tapasin, which harbors a di-lysine ER retrieval signal"] — the
+   retrieval motif [source: PMID:22638925 "interact with tapasin, which harbors a di-lysine ER retrieval signal"] — the
    signal that makes a membrane protein COPI **cargo**. Being retrieved, and bringing a bound
    client along, is being transported, not transporting.
 2. The transport steps themselves (coat recruitment, budding, tethering, fusion) are
@@ -215,16 +215,16 @@ MHC-I-specific claims: keep, non-core. Not `TOO_GENERAL`, because nothing kept h
 Policy applied row by row. Seven rows whose WITH/FROM names TAP1 (Q03518) or TAP2 (Q03519)
 MODIFY to the informative terms the gene already carries, `GO:0046978 TAP1 binding` and
 `GO:0046979 TAP2 binding` — both independently established by IDA
-[PMID:22638925 "For both TMD0s, co-precipitation of tapasin was observed."] and by
+[source: PMID:22638925 "For both TMD0s, co-precipitation of tapasin was observed."] and by
 UniProt's IntAct-backed interaction records (13 experiments for TAP1, 8 for TAP2). Six rows
 whose partner is a viral immunoevasin — bovine herpesvirus 1 UL49.5/gN (Q77CE4, four rows)
 and EBV BNLF2a (P0C739, two rows, one of them from a systematic virus-host interactome screen
-[PMID:22810586 "by systematically examining host interactome and transcriptome network perturbations caused by DNA tumour virus proteins"])
+[source: PMID:22810586 "by systematically examining host interactome and transcriptome network perturbations caused by DNA tumour virus proteins"])
 — are REMOVEd as uninformative: the interactions are real and stay recorded in UniProt/IntAct,
 but no evidence-backed informative MF follows from them, and in both viral systems the
 published mechanism targets TAP directly with tapasin dispensable
-[PMID:18802093 "Inhibition of TAP by UL49.5 appeared to be independent of the presence of other peptide-loading complex components, including tapasin."],
-[PMID:19201886 "For interactions of BNLF2a with the HLA class I peptide-loading complex, the presence of TAP2 is essential, whereas tapasin is dispensible."].
+[source: PMID:18802093 "Inhibition of TAP by UL49.5 appeared to be independent of the presence of other peptide-loading complex components, including tapasin."],
+[source: PMID:19201886 "For interactions of BNLF2a with the HLA class I peptide-loading complex, the presence of TAP2 is essential, whereas tapasin is dispensible."].
 Removal never means the interaction is false, and `MARK_AS_OVER_ANNOTATED` is excluded for
 `GO:0005515` by name.
 
@@ -238,7 +238,7 @@ twin's action (two `MODIFY`, two `REMOVE`).
 
 `GO:0046978`/`GO:0046979` IPI rows from PMID:12047747 cite **rat** TAP1/TAP2 (P36370/P36372)
 as the partners of human tapasin — the paper expressed rat subunits in the human TAP-deficient
-T2 line [PMID:12047747 "Immunoprecipitation of rat TAP1 and TAP2 expressed individually in the human TAP-deficient cell line, T2, revealed that both bound the endogenously expressed HLA-A2 and -B51 class I molecules."].
+T2 line [source: PMID:12047747 "Immunoprecipitation of rat TAP1 and TAP2 expressed individually in the human TAP-deficient cell line, T2, revealed that both bound the endogenously expressed HLA-A2 and -B51 class I molecules."].
 The claims are correct and independently supported by the human IDA rows, so ACCEPT; the
 cross-species WITH/FROM is noted in `reason` and deliberately **not** raised as a source
 defect, since reconstitution in a human cell line is a normal design, not a curation error.
@@ -246,7 +246,7 @@ defect, since reconstitution in a human cell line is a normal design, not a cura
 ### Locations
 
 ER membrane is the functional location (IDA PMID:11884415; UniProt topology; and the PLC
-acts there [PMID:36104323 "As the major MHC I editor, tapasin fulfils its function predominantly as part of the peptide-loading complex (PLC) in conjunction with the oxidoreductase ERp57 and the lectin-like chaperone calreticulin in the ER"]).
+acts there [source: PMID:36104323 "As the major MHC I editor, tapasin fulfils its function predominantly as part of the peptide-loading complex (PLC) in conjunction with the oxidoreductase ERp57 and the lectin-like chaperone calreticulin in the ER"]).
 The `GO:0005783` root-organelle IC row is informative and stays as-is per the organelle policy
 (never `TOO_GENERAL`, never MODIFYed to a sub-compartment). The four Reactome `GO:0098553
 lumenal side of ER membrane` rows match the type I topology exactly and are accepted. Golgi
@@ -254,7 +254,7 @@ membrane (IDA) and the three ERGIC-membrane Reactome rows reflect the KKxx retri
 real but peripheral, kept as non-core. `GO:0030670 phagocytic vesicle membrane` is the
 cross-presentation context: Reactome models SEC22B-dependent delivery of PLC components to
 phagosomes in dendritic cells
-[Reactome:R-HSA-8863914 "In DCs subset of ER proteins including MHC-I peptide loading complex (PLC) and transporter associated with antigen processing (TAP) transit to phagosomes via the intermediate compartment ER-Golgi intermediate compartment (ERGIC)"],
+[source: Reactome:R-HSA-8863914 "In DCs subset of ER proteins including MHC-I peptide loading complex (PLC) and transporter associated with antigen processing (TAP) transit to phagosomes via the intermediate compartment ER-Golgi intermediate compartment (ERGIC)"],
 a documented, cell-type-restricted location — kept as non-core rather than accepted or removed.
 Generic `GO:0016020 membrane` (InterPro IEA) is `TOO_GENERAL` beside the accepted ER membrane
 rows, per the maintainer ruling that names `membrane` as the example of that action.

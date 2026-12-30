@@ -108,64 +108,42 @@ the PAINT extract's row for PTN000219731/GO:0005634 is dated
 There is more human experimental work on this protein than its GO record admits.
 
 1. **Direct, sequence-specific DNA binding by the human protein.**
-   [PMID:7910944 "Here we demonstrate that the homeodomains encoded by PBX1, as
-   well as by the highly related PBX2 and PBX3 genes, bind the DNA sequence
-   ATCAATCAA."] This is the experiment behind UniProt's FUNCTION line. The
+   [source: PMID:7910944 "Here we demonstrate that the homeodomains encoded by PBX1, as well as by the highly related PBX2 and PBX3 genes, bind the DNA sequence ATCAATCAA."] This is the experiment behind UniProt's FUNCTION line. The
    construct is the PBX3 **homeodomain**, i.e. the gene's own DNA-binding region
    (235..297), and PBX3 was assayed beside, not instead of, its paralogues.
    Cached abstract only (`full_text_available: false`; Europe PMC reports
    `isOpenAccess N` and `/PMC358760/fullTextXML` returns HTTP 500), but the
    sentence is unambiguous and species-explicit.
-   The same abstract also says [PMID:7910944 "E2A-Pbx1 strongly activates
-   transcription in vivo through this motif, while Pbx1 does not."] — i.e. a bare
+   The same abstract also says [source: PMID:7910944 "E2A-Pbx1 strongly activates transcription in vivo through this motif, while Pbx1 does not."] — i.e. a bare
    PBX homeodomain protein is *not* an autonomous activator. That bears directly
    on UniProt's unqualified "Transcriptional activator" (see §8).
 
 2. **Promoter occupancy in human cells, three independent loci, three
    independent groups, all with an anti-PBX3 antibody.**
-   - *G6PD*, HCT116 colon carcinoma: [PMID:37781025 "we performed a ChIP assay
-     utilizing a set of primers flanking the predicted PBX3 binding site on the
-     G6PD promoter, and detected the fragment of the -2,134 to -1,868 region of
-     the G6PD promoter in the chromatin immunoprecipitated using the anti-PBX3
-     antibody"], with the functional controls that matter: mutating the four-base
+   - *G6PD*, HCT116 colon carcinoma: [source: PMID:37781025 "we performed a ChIP assay utilizing a set of primers flanking the predicted PBX3 binding site on the G6PD promoter, and detected the fragment of the -2,134 to -1,868 region of the G6PD promoter in the chromatin immunoprecipitated using the anti-PBX3 antibody"], with the functional controls that matter: mutating the four-base
      TGAC core abolishes the knockdown response, and a DBD-deleted PBX3 cannot
-     activate the reporter [PMID:37781025 "while overexpressing PBX3 could
-     significantly promote G6PD-luc activity, overexpressing PBX3DBDdel had no
-     significant effect"]. Full text cached.
-   - *HMGCR*, HCC-LM3 and MHCC-97H hepatoma: [PMID:40508020 "we performed ChIP
-     using an anti-PBX3 antibody and found that PBX3 specifically binds to the
-     −337 to −112 region of the HMGCR promoter, but fails to bind to other
-     predicted binding sites on the HMGCR promoter"]. The negative result at the
+     activate the reporter [source: PMID:37781025 "while overexpressing PBX3 could significantly promote G6PD-luc activity, overexpressing PBX3DBDdel had no significant effect"]. Full text cached.
+   - *HMGCR*, HCC-LM3 and MHCC-97H hepatoma: [source: PMID:40508020 "we performed ChIP using an anti-PBX3 antibody and found that PBX3 specifically binds to the −337 to −112 region of the HMGCR promoter, but fails to bind to other predicted binding sites on the HMGCR promoter"]. The negative result at the
      other three predicted sites is the useful part — it is a specificity
      control. Full text cached.
-   - *TET2*, oesophageal carcinoma: [PMID:39668567 "ChIP assay verified the
-     binding between PBX3 and the TET2 promoter region in esophageal cancer
-     cells."] Full text cached.
+   - *TET2*, oesophageal carcinoma: [source: PMID:39668567 "ChIP assay verified the binding between PBX3 and the TET2 promoter region in esophageal cancer cells."] Full text cached.
 
 3. **Transcriptional output in human cells.** siRNA against PBX3 in the human
-   MLL-AF9 line MonoMac-6 [PMID:26747896 "As expected, knockdown of PBX3 and
-   MEIS1 each alone or together resulted in a significant down-regulation of
-   expression of HOXA genes"]. Note this is the *human* half of that paper; its
+   MLL-AF9 line MonoMac-6 [source: PMID:26747896 "As expected, knockdown of PBX3 and MEIS1 each alone or together resulted in a significant down-regulation of expression of HOXA genes"]. Note this is the *human* half of that paper; its
    interface-mutant transformation work used mouse constructs (§6).
 
-4. **Repression as well as activation.** PBX3 represses *TET2* [PMID:39668567
-   "PBX3 then transcriptionally repressed TET2 expression"] and *TP53*
-   [PMID:33526870 "suppressor p53, as PBX3 binds to the p53 promoter and
-   suppresses its"] (the latter abstract-only). This is the clearest gap in the
+4. **Repression as well as activation.** PBX3 represses *TET2* [source: PMID:39668567 "PBX3 then transcriptionally repressed TET2 expression"] and *TP53*
+   [source: PMID:33526870 "suppressor p53, as PBX3 binds to the p53 promoter and suppresses its"] (the latter abstract-only). This is the clearest gap in the
    gene's GO record and is taken up in §9.
 
-5. **Isoform-specific partner binding.** [PMID:11579467 "Functional studies
-   showed that PBX3C and PBX3D proteins were unable to interact with the
-   PBX-interacting factor PREP1 and weakly interacted with MEIS proteins."]
+5. **Isoform-specific partner binding.** [source: PMID:11579467 "Functional studies showed that PBX3C and PBX3D proteins were unable to interact with the PBX-interacting factor PREP1 and weakly interacted with MEIS proteins."]
    Human PBX3 isoforms; abstract-only. The paper's title ("…with distinct
    interaction specificities") implies the canonical PBX3A/B were the comparator,
    but the abstract does not state the positive result, so the review does not
    lean on it for a positive claim.
 
 6. **HOX–PBX interaction as a drug target in human leukaemic cells.**
-   [PMID:23264595 "we show that a small peptide, namely HXR9, which was developed
-   to specifically disrupt the interactions between HOX and PBX proteins, can
-   selectively kill leukemic cells with overexpression of HOXA/PBX3 genes"].
+   [source: PMID:23264595 "we show that a small peptide, namely HXR9, which was developed to specifically disrupt the interactions between HOX and PBX proteins, can selectively kill leukemic cells with overexpression of HOXA/PBX3 genes"].
    Abstract-only; a pharmacological, not a binding, result.
 
 ## 6. Evidence that is NOT human, and must not be presented as such
@@ -192,21 +170,12 @@ construct in every paper used:
 **Rodent in vivo work.** The whole developmental phenotype of this gene is
 mouse:
 - *Pbx3*-null mice die within hours of birth of central respiratory failure
-  [PMID:15466398 "We report here that lack of Pbx3 results in neonatal death due
-  to central respiratory failure"], and the same paper shows the complex:
-  [PMID:15466398 "This indicated that Rnx has the capacity to assemble into a
-  higher order, trimeric DNA-binding complex with TALE homeodomain proteins Pbx3
-  and Meis1a"] and the location [PMID:15466398 "Immunofluorescence analysis
-  demonstrated that both Rnx and Pbx3a proteins were present in the nuclei of
-  neurons of the caudal portion of the medulla"]. Full text cached.
+  [source: PMID:15466398 "We report here that lack of Pbx3 results in neonatal death due to central respiratory failure"], and the same paper shows the complex:
+  [source: PMID:15466398 "This indicated that Rnx has the capacity to assemble into a higher order, trimeric DNA-binding complex with TALE homeodomain proteins Pbx3 and Meis1a"] and the location [source: PMID:15466398 "Immunofluorescence analysis demonstrated that both Rnx and Pbx3a proteins were present in the nuclei of neurons of the caudal portion of the medulla"]. Full text cached.
 - Conditional *Pbx3* loss caudal to the hindbrain gives dorsal-horn and
-  locomotor deficits [PMID:18155191 "Loss of Pbx3 function thus leads to the
-  incorrect specification of some glutamatergic neurons in the dorsal horn and
-  alters the integration of peripheral sensation into the spinal circuitry
-  regulating locomotion."].
+  locomotor deficits [source: PMID:18155191 "Loss of Pbx3 function thus leads to the incorrect specification of some glutamatergic neurons in the dorsal horn and alters the integration of peripheral sensation into the spinal circuitry regulating locomotion."].
 - Pbx3/Meis1 dimerisation in Hox-driven leukaemia is explicitly **murine**
-  [PMID:25911551 "This correlated with the requirement of Meis1 to bind Pbx3 in
-  order to form high affinity DNA/Hoxa9/Meis1/Pbx3 complexes in vitro."].
+  [source: PMID:25911551 "This correlated with the requirement of Meis1 to bind Pbx3 in order to form high affinity DNA/Hoxa9/Meis1/Pbx3 complexes in vitro."].
 
 I found **no human genetic evidence** linking PBX3 to congenital central
 hypoventilation: a Europe PMC search for `("PBX3" OR "Pbx3") AND (hypoventilation
@@ -259,13 +228,8 @@ docstring describes for a pleiotropic gene.
 compartment specification, both TAS from **PMID:1682799** (PINC/ProtInc, dated
 2003-09-04). PMID:1682799 is the 1991 cloning paper. Its abstract reports
 isolation by homology, chromosomal mapping, splice variants, and — the opposite
-of a patterning claim — [PMID:1682799 "Expression of PBX2 or PBX3 was not
-restricted to particular states of differentiation or development, as mRNA
-transcripts of these genes were detected in most fetal and adult tissues and all
-cell lines, unlike PBX1, which is not expressed in lymphoid cell lines."] Its
-only functional sentence is a hedge: [PMID:1682799 "Their extensive sequence
-similarity and widespread expression suggest a generalized, overlapping role for
-Pbx proteins in most cell types."]
+of a patterning claim — [source: PMID:1682799 "Expression of PBX2 or PBX3 was not restricted to particular states of differentiation or development, as mRNA transcripts of these genes were detected in most fetal and adult tissues and all cell lines, unlike PBX1, which is not expressed in lymphoid cell lines."] Its
+only functional sentence is a hedge: [source: PMID:1682799 "Their extensive sequence similarity and widespread expression suggest a generalized, overlapping role for Pbx proteins in most cell types."]
 
 Both GO terms are defined over "the segmented embryo", a *Drosophila*
 compartment concept. The comparator check is decisive: QuickGO (2026-12-24,

@@ -19,8 +19,7 @@ target-gene activator involved in muscle differentiation and notes that efficien
 DNA binding requires dimerization with another bHLH protein. Conerly et al. give
 the best mechanistic split from MYOD1: Myf5 binds the same genome-wide E-box
 sites as MyoD but weakly induces the shared target genes and instead primes
-bound loci by inducing local histone H4 acetylation [PMID:26906734, "Myf5
-induces local H4Ac, despite its lack of transcriptional induction"]. The early
+bound loci by inducing local histone H4 acetylation [source: PMID:26906734 "Myf5 induces local H4Ac, despite its lack of transcriptional induction"]. The early
 human MYF5 cDNA paper, PMID:2721498, is cached only as an abstract, so the
 review keeps the old TAS developmental rows but does not build new claims from
 the unread full text.

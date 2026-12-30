@@ -4,26 +4,19 @@
 TAS2R38 (T2R38, PTC bitter taste receptor; UniProt P59533) is a single-exon, intronless
 class-A-like 7TM GPCR of the human TAS2R bitter-taste-receptor family (PANTHER PTHR11394;
 InterPro IPR007960 family / IPR030050 gene-specific). Confirmed via UniProt record and PANTHER
-family assignment [file:human/TAS2R38/TAS2R38-uniprot.txt "Belongs to the G protein-coupled
-receptor T2R family."].
+family assignment [source: file:human/TAS2R38/TAS2R38-uniprot.txt "Belongs to the G protein-coupled receptor T2R family."].
 
 ## Core function
 Principal human receptor for phenylthiocarbamide (PTC) and 6-n-propylthiouracil (PROP), and
 other thiourea-containing bitter compounds. Established via a 25-receptor/104-compound
-heterologous-expression screen [PMID:20022913 "we have challenged 25 human taste 2 receptors
-(hTAS2Rs) with 104 natural or synthetic bitter chemicals in a heterologous expression system"].
+heterologous-expression screen [source: PMID:20022913 "we have challenged 25 human taste 2 receptors (hTAS2Rs) with 104 natural or synthetic bitter chemicals in a heterologous expression system"].
 UniProt's FUNCTION comment (by similarity) states the canonical downstream cascade:
-gustducin -> PLCB2 -> IP3/Ca2+ -> TRPM5 [file:human/TAS2R38/TAS2R38-uniprot.txt "The activity of
-this receptor may stimulate alpha gustducin, mediate PLC-beta-2 activation and lead to the
-gating of TRPM5 (By similarity)."].
+gustducin -> PLCB2 -> IP3/Ca2+ -> TRPM5 [source: file:human/TAS2R38/TAS2R38-uniprot.txt "The activity of this receptor may stimulate alpha gustducin, mediate PLC-beta-2 activation and lead to the gating of TRPM5 (By similarity)."].
 
 ## PAV/AVI polymorphism
 Three linked coding SNPs (A49P, A262V, I296V) define the common PAV ("taster") and AVI
 (hypofunctional, "non-taster") haplotypes underlying classical PTC/PROP taste-sensitivity
-variation [file:human/TAS2R38/TAS2R38-uniprot.txt "Variations in TAS2R38 are associated with
-the ability to taste phenylthiocarbamide (PTC tasting) [MIM:171200]; also called thiourea
-tasting."; falcon deep research: "Three strongly linked nonsynonymous variants at amino-acid
-positions **49, 262, and 296** generate the common haplotypes"].
+variation [source: file:human/TAS2R38/TAS2R38-uniprot.txt "Variations in TAS2R38 are associated with the ability to taste phenylthiocarbamide (PTC tasting) [MIM:171200]; also called thiourea tasting."] [source: file:human/TAS2R38/TAS2R38-deep-research-falcon.md "Three strongly linked nonsynonymous variants at amino-acid positions **49, 262, and 296** generate the common haplotypes"] (falcon deep research).
 
 ## Extraoral / innate-defense role (not annotated in GOA; recorded as a knowledge gap)
 Falcon deep-research synthesis (not independently verified against primary full text by this

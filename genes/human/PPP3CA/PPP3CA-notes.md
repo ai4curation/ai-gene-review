@@ -57,16 +57,10 @@ Consistent with PPP3CB: MF GO:0033192 calmodulin-dependent protein phosphatase a
 (is_a GO:0004723 calcium-dependent protein Ser/Thr phosphatase activity; checked in OLS),
 in_complex GO:0005955 calcineurin complex, location GO:0005829 cytosol.
 1. Catalytic activity -> protein dephosphorylation and calcineurin-mediated signaling
-   (substrates: NFAT, Elk-1, DARPP-32, DNM1L, SSH1L, KLHL3) [PMID:19154138 "CaN alpha
-   dephosphorylates the transcription factor Elk-1 with 7- and 2-fold higher catalytic
-   efficiencies than the beta and gamma isoforms, respectively"].
+   (substrates: NFAT, Elk-1, DARPP-32, DNM1L, SSH1L, KLHL3) [source: PMID:19154138 "CaN alpha dephosphorylates the transcription factor Elk-1 with 7- and 2-fold higher catalytic efficiencies than the beta and gamma isoforms, respectively"].
 2. NFAT dephosphorylation in GO:0033173 (substrates NFATC1, NFATC2), with T cell, cardiac,
-   muscle, bone and neuronal contexts [PMID:8631904 "We also demonstrate a direct interaction
-   between calcineurin and NFAT1 that is consistent with a direct enzyme-substrate relation
-   between these two proteins"].
-3. Calmodulin binding as the activating input [PMID:18384083 "Upon binding of Ca2+ and
-   calmodulin (Ca2+/CaM) to CaMBD, the autoinhibitory domains dissociate from the catalytic
-   groove, thus activating the enzyme."].
+   muscle, bone and neuronal contexts [source: PMID:8631904 "We also demonstrate a direct interaction between calcineurin and NFAT1 that is consistent with a direct enzyme-substrate relation between these two proteins"].
+3. Calmodulin binding as the activating input [source: PMID:18384083 "Upon binding of Ca2+ and calmodulin (Ca2+/CaM) to CaMBD, the autoinhibitory domains dissociate from the catalytic groove, thus activating the enzyme."].
 
 ## Deep research integration (falcon)
 
@@ -108,4 +102,4 @@ No annotation action changed because of the report.
 
 - Coordinator follow-up: the GO:1905665 positive regulation of calcium ion import (NAS, PMID:17640527) row was changed from MARK_AS_OVER_ANNOTATED to REMOVE, since the cited study contradicts the direction; this matches PPP3R1.
 
-- 2026-11-15 re-review of source defects: the two WRONG_REFERENCE defects on the TAS rows citing PMID:2556704 (GO:0016311, GO:0033192) were withdrawn. QuickGO by reference shows UniProt made the same two TAS rows on the same day (2011-12-20) for human PPP3CA (Q08209), human PPP3CB (P16298) and bovine PPP3CA (P48452). A TAS needs only an author statement, and the abstract calls calcineurin "a calmodulin-regulated protein phosphatase" [PMID:2556704 "the large (A) subunit of calcineurin, a calmodulin-regulated protein phosphatase"], so the family-wide rows are deliberate practice and not a mis-keyed reference. Actions unchanged (MODIFY, ACCEPT); only the abstract was read.
+- 2026-11-15 re-review of source defects: the two WRONG_REFERENCE defects on the TAS rows citing PMID:2556704 (GO:0016311, GO:0033192) were withdrawn. QuickGO by reference shows UniProt made the same two TAS rows on the same day (2011-12-20) for human PPP3CA (Q08209), human PPP3CB (P16298) and bovine PPP3CA (P48452). A TAS needs only an author statement, and the abstract calls calcineurin "a calmodulin-regulated protein phosphatase" [source: PMID:2556704 "the large (A) subunit of calcineurin, a calmodulin-regulated protein phosphatase"], so the family-wide rows are deliberate practice and not a mis-keyed reference. Actions unchanged (MODIFY, ACCEPT); only the abstract was read.

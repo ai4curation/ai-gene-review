@@ -23,12 +23,9 @@ where CYP11A1 (P450scc) cleaves cholesterol to pregnenolone.
 - PATHWAY: Steroid metabolism; cholesterol metabolism.
 
 ## Localization / mechanism
-- [PMID:12530629 "StAR works only on the OMM ... exerts its biological activity in a cellular
-  location it occupies only transiently, rather than in the location (the matrix) to which it
-  is targeted"]. Constructs immobilizing StAR on the OMM were active; matrix/IMS ones were not.
+- [source: PMID:12530629 "StAR works only on the OMM ... exerts its biological activity in a cellular location it occupies only transiently, rather than in the location (the matrix) to which it is targeted"]. Constructs immobilizing StAR on the OMM were active; matrix/IMS ones were not.
   So although the mature protein ends up in the matrix, its site of ACTION is the OMM.
-- [PMID:17433772 (Miller, review) "StAR moves large amounts of cholesterol from the outer to
-  inner mitochondrial membrane, but acts exclusively on the outer membrane"]; only the
+- [source: PMID:17433772 "StAR moves large amounts of cholesterol from the outer to inner mitochondrial membrane, but acts exclusively on the outer membrane"] (Miller, review); only the
   C-terminal alpha-helix interacts with the OMM; molten-globule transition required for activity.
 - Reactome R-HSA-196126: "STAR steroidogenic acute regulatory protein mediates its delivery to
   the mitochondrial inner membrane"; R-HSA-196108 (Pregnenolone biosynthesis): "Cholesterol
@@ -41,13 +38,10 @@ where CYP11A1 (P450scc) cleaves cholesterol to pregnenolone.
 - Expressed in gonads, adrenal cortex, kidney (UniProt TISSUE SPECIFICITY); HPA: adrenal-enriched.
 - Loss of function → congenital lipoid adrenal hyperplasia (Adrenal hyperplasia 1, AH1;
   MIM:201710): impaired synthesis of ALL adrenal and gonadal steroids, lipid accumulation,
-  male pseudohermaphroditism. [PMID:7892608 "In three unrelated individuals ... steroidogenic
-  acute regulatory protein ... was mutated and nonfunctional, providing genetic evidence that
-  this protein is indispensable normal adrenal and gonadal steroidogenesis"].
+  male pseudohermaphroditism. [source: PMID:7892608 "In three unrelated individuals ... steroidogenic acute regulatory protein ... was mutated and nonfunctional, providing genetic evidence that this protein is indispensable normal adrenal and gonadal steroidogenesis"].
 
 ## Function / activity evidence
-- [PMID:7761400 "Human StAR, coexpressed in COS-1 cells with cytochrome P450scc and adrenodoxin,
-  increased pregnenolone synthesis > 4-fold"] — functional steroidogenic activity; also tissue
+- [source: PMID:7761400 "Human StAR, coexpressed in COS-1 cells with cytochrome P450scc and adrenodoxin, increased pregnenolone synthesis > 4-fold"] — functional steroidogenic activity; also tissue
   expression (ovary, testis, kidney) and gene mapping.
 - [PMID:7892608] — genetic (loss-of-function) evidence, glucocorticoid/steroid deficiency.
 
@@ -86,8 +80,8 @@ where CYP11A1 (P450scc) cleaves cholesterol to pregnenolone.
 
 This audit supersedes earlier policy and citation conclusions above. All 44 original rows were assessed; original term/evidence/reference/qualifier fields are unchanged.
 
-- **Actual work:** STAR binds and transfers cholesterol. It supplies the substrate for CYP11A1 and thereby participates in adrenal and gonadal steroidogenesis; it does not oxidize cholesterol. [PMID:12372832, "Thus StAR can transfer cholesterol between synthetic membranes without other protein components found in mitochondria."] Primary vesicle work complements the human cellular reconstitution in PMID:7761400 and human deficiency evidence in PMID:7892608.
-- **Wrong-paralog suspicion corrected:** supported cache refresh of PMID:18403318 recovered full text. StarD1 was actually tested alongside STARD4, with direct cholesterol-binding comparison and a bile-acid synthesis increase after overexpression in primary mouse hepatocytes [PMID:18403318, "rates similar to that observed after StarD1 overexpression (10-fold increase)."]. GO:0070859 is KEEP_AS_NON_CORE, not misattributed. The experiment does not show normal human liver expression or an adrenal bile-acid role.
+- **Actual work:** STAR binds and transfers cholesterol. It supplies the substrate for CYP11A1 and thereby participates in adrenal and gonadal steroidogenesis; it does not oxidize cholesterol. [source: PMID:12372832 "Thus StAR can transfer cholesterol between synthetic membranes without other protein components found in mitochondria."] Primary vesicle work complements the human cellular reconstitution in PMID:7761400 and human deficiency evidence in PMID:7892608.
+- **Wrong-paralog suspicion corrected:** supported cache refresh of PMID:18403318 recovered full text. StarD1 was actually tested alongside STARD4, with direct cholesterol-binding comparison and a bile-acid synthesis increase after overexpression in primary mouse hepatocytes [source: PMID:18403318 "rates similar to that observed after StarD1 overexpression (10-fold increase)."]. GO:0070859 is KEEP_AS_NON_CORE, not misattributed. The experiment does not show normal human liver expression or an adrenal bile-acid role.
 - **Localization:** active STAR acts at the OMM; imported matrix STAR is retained as a non-core location and substrate of turnover. Broad mitochondrion rows refine to both supported compartments. The separate intermembrane-space claim remains UNDECIDED: moving cholesterol across a compartment does not locate the protein there, and OMM activity does not exclude transient import transit. No proteolysis participation is inferred from being a LONP1/AFG3L2 substrate.
 - **Tissue limits:** human STAR expression was reported in adrenal/gonadal contexts but not placenta in PMID:7761400. STAR dependence is not a universal rule for all steroidogenic cells or all vertebrates. Historical suggestions of a compulsory TSPO partnership are not promoted to a core complex.
 - **GO-CAM inspected:** `685de18700001735` general transport, `685de18700001799` gonads, and `68b0f0d000007688` adrenal. The adrenal model places GO:0120020 at GO:0005741 in UBERON:0002369, with cholesterol transport nested within glucocorticoid biosynthesis. These curator roles agree with direct transfer, not enzymatic steroid conversion.

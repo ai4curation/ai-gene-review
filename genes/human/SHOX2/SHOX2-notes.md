@@ -99,83 +99,46 @@ them is in GOA.
 **(a) Direct DNA binding by the human protein, in vitro.** PMID:20858598 (Puskaric et al.,
 Hum Mol Genet 2010; cached with full text) narrowed the Shox2-responsive element of the
 *BMP4* promoter to a 34 bp motif and showed in EMSA that
-[PMID:20858598 "Electrophoretic mobility shift assay (EMSA) competitive experiments showed
-that a SHOX2–GST fusion protein could bind to this 34 bp BMP4-sequence motif with high
-affinity and was competed away by an excess of the unlabeled BMP4 oligonucleotide"], with the
-specificity control [PMID:20858598 "A non-specific random oligonucleotide sequence did not
-affect the binding of the SHOX2–GST to the BMP4 oligonucleotide."]. The probe is a
+[source: PMID:20858598 "Electrophoretic mobility shift assay (EMSA) competitive experiments showed that a SHOX2–GST fusion protein could bind to this 34 bp BMP4-sequence motif with high affinity and was competed away by an excess of the unlabeled BMP4 oligonucleotide"], with the
+specificity control [source: PMID:20858598 "A non-specific random oligonucleotide sequence did not affect the binding of the SHOX2–GST to the BMP4 oligonucleotide."]. The probe is a
 double-stranded oligonucleotide, so this is GO:1990837 by assay. Caveat recorded honestly:
 the Methods say only "purified, bacterially expressed recombinant GST–SHOX2 protein" and do
 **not** state the construct's species; the paper writes the human form in capitals
 throughout (SHOX2, SHOX2a, hBMP4) and its reporter work explicitly used a human plasmid
-[PMID:20858598 "Co-transfections of the different Bmp4 reporter-constructs together with the
-expression plasmids for either human or X. tropicalis Shox2 led to an approximately 3-fold
-upregulation in luciferase activity"].
+[source: PMID:20858598 "Co-transfections of the different Bmp4 reporter-constructs together with the expression plasmids for either human or X. tropicalis Shox2 led to an approximately 3-fold upregulation in luciferase activity"].
 
 **(b) Chromatin occupancy in human cells.** Three papers, three loci, three groups.
-- *BMP4*, HEK-293: [PMID:20858598 "An anti-FLAG antibody was used to immunoprecipitate
-  chromatin from HEK-293 cells transiently co-transfected with the FLAG-tagged SHOX2a
-  expression plasmid and the hBMP4 2013-Luc reporter-construct containing the putative
-  SHOX2-binding site of the BMP4 promoter"], with [PMID:20858598 "We obtained PCR products in
-  the sample that was immunoprecipitated with the anti-FLAG antibody as well as in the input
-  DNA, whereas the negative controls (no antibody control, transfections with empty vectors)
-  failed to yield a product"]. **Caveat: the immunoprecipitated template is the transfected
+- *BMP4*, HEK-293: [source: PMID:20858598 "An anti-FLAG antibody was used to immunoprecipitate chromatin from HEK-293 cells transiently co-transfected with the FLAG-tagged SHOX2a expression plasmid and the hBMP4 2013-Luc reporter-construct containing the putative SHOX2-binding site of the BMP4 promoter"], with [source: PMID:20858598 "We obtained PCR products in the sample that was immunoprecipitated with the anti-FLAG antibody as well as in the input DNA, whereas the negative controls (no antibody control, transfections with empty vectors) failed to yield a product"]. **Caveat: the immunoprecipitated template is the transfected
   reporter plasmid, not the endogenous BMP4 locus.**
-- *WASF3*, breast carcinoma: [PMID:34465361 "we carried out ChIP assays which demonstrated
-  the specific occupancy of SHOX2 at the WASF3 promoter-binding sites in breast cancer
-  cells"]. This one is the endogenous locus and, in MDA-MB-231, endogenous SHOX2 recovered
+- *WASF3*, breast carcinoma: [source: PMID:34465361 "we carried out ChIP assays which demonstrated the specific occupancy of SHOX2 at the WASF3 promoter-binding sites in breast cancer cells"]. This one is the endogenous locus and, in MDA-MB-231, endogenous SHOX2 recovered
   with an anti-SHOX2 antibody.
-- *NPHP4*, prostate carcinoma: [PMID:37664594 "The ChIP assay provided further confirmation
-  that SHOX2 was present in the promoter region of NPHP4"], with the binding site shown to be
-  required: [PMID:37664594 "The results showed that SHOX2 substantially enhanced the activity
-  of the wild-type promoter, while it had no impact on the activity of the mutant
-  promoters"].
+- *NPHP4*, prostate carcinoma: [source: PMID:37664594 "The ChIP assay provided further confirmation that SHOX2 was present in the promoter region of NPHP4"], with the binding site shown to be
+  required: [source: PMID:37664594 "The results showed that SHOX2 substantially enhanced the activity of the wild-type promoter, while it had no impact on the activity of the mutant promoters"].
 
 **(c) Transactivation and repression by the human protein.** Activation: *BMP4* and *ISL1*
-in HEK-293 [PMID:30443179 "Consistent with its role as a transcription factor, wild-type
-SHOX2 activated the promoter of its target gene BMP4, while the R194X-mutant SHOX2 failed to
-activate its target molecule."], quantified as [PMID:30443179 "the wild-type and R194X-mutant
-SHOX2 proteins activated the BMP4 promoter by ~16 folds and ~1 fold, respectively"];
-confirmed independently in HEK293 [PMID:27138930 "We could show that SHOX2 harboring the
-p.G81E mutation has still transactivational activity similar to wild type, while the p.H283Q
-mutant severely affects the transactivational activity and was not able to activate its
-targets"] and HEK293T [PMID:31354791 "we found that both novel identified missense variants
-p.P33R and p.G77D were unable to activate the BMP4 promoter compared with wild-type SHOX2"];
-and on *NPPB* in U2OS [PMID:24421874 "SHOX2 was able to activate NPPB expression to an even
-greater degree than that observed for SHOX"] with [PMID:24421874 "Both SHOX2 mutants failed
-to activate the NPPB promoter"].
-Repression: the one direct statement about the **human** protein is [PMID:21454626 "We first
-showed that human SHOX and SHOX2 and mouse Shox2 possess similar transcriptional repressive
-activities in cell cultures, particularly the repressive effects on the Nkx2.5 promoter
-activity."] — cached abstract only (`full_text_available: false` checked in the file, not
+in HEK-293 [source: PMID:30443179 "Consistent with its role as a transcription factor, wild-type SHOX2 activated the promoter of its target gene BMP4, while the R194X-mutant SHOX2 failed to activate its target molecule."], quantified as [source: PMID:30443179 "the wild-type and R194X-mutant SHOX2 proteins activated the BMP4 promoter by ~16 folds and ~1 fold, respectively"];
+confirmed independently in HEK293 [source: PMID:27138930 "We could show that SHOX2 harboring the p.G81E mutation has still transactivational activity similar to wild type, while the p.H283Q mutant severely affects the transactivational activity and was not able to activate its targets"] and HEK293T [source: PMID:31354791 "we found that both novel identified missense variants p.P33R and p.G77D were unable to activate the BMP4 promoter compared with wild-type SHOX2"];
+and on *NPPB* in U2OS [source: PMID:24421874 "SHOX2 was able to activate NPPB expression to an even greater degree than that observed for SHOX"] with [source: PMID:24421874 "Both SHOX2 mutants failed to activate the NPPB promoter"].
+Repression: the one direct statement about the **human** protein is [source: PMID:21454626 "We first showed that human SHOX and SHOX2 and mouse Shox2 possess similar transcriptional repressive activities in cell cultures, particularly the repressive effects on the Nkx2.5 promoter activity."] — cached abstract only (`full_text_available: false` checked in the file, not
 assumed), so the cell type and construct cannot be read here.
 So SHOX2 is a **dual-function** regulator in human assays, which is why the unsigned parent
 GO:0006357 is accepted rather than called too general even though the signed child
 GO:0000122 is asserted: the opposite child, GO:0045944, is not on the entry at all.
 
 **(d) Partner binding.** Human transcription factors, by two methods in two papers:
-[PMID:24421874 "Co-immunoprecipitation in HEK293 cells clearly demonstrated that SHOX2
-interacts with both SOX5 and SOX6"] and [PMID:24421874 "using yeast two-hybrid assays and
-co-immunoprecipitation we have characterized the domains implicated in the dimerization of
-SHOX2 and its interaction with SHOX, SOX5 and SOX6"]; and with STAT3 [PMID:34465361 "The
-binding of SHOX2 to STAT3 was determined by IP assays in SHOX2 overexpressing T47D cells."]
-plus co-occupancy [PMID:34465361 "the STAT3 re-ChIP assay with anti-SHOX2 immunoprecipitates
-led to the precipitation of the WASF3 promoter DNA fragment"]. Every named partner is itself
+[source: PMID:24421874 "Co-immunoprecipitation in HEK293 cells clearly demonstrated that SHOX2 interacts with both SOX5 and SOX6"] and [source: PMID:24421874 "using yeast two-hybrid assays and co-immunoprecipitation we have characterized the domains implicated in the dimerization of SHOX2 and its interaction with SHOX, SOX5 and SOX6"]; and with STAT3 [source: PMID:34465361 "The binding of SHOX2 to STAT3 was determined by IP assays in SHOX2 overexpressing T47D cells."]
+plus co-occupancy [source: PMID:34465361 "the STAT3 re-ChIP assay with anti-SHOX2 immunoprecipitates led to the precipitation of the WASF3 promoter DNA fragment"]. Every named partner is itself
 an RNA polymerase II sequence-specific DNA-binding transcription factor: STAT3
 (UniProtKB:P40763) carries GO:0000981 by IDA and IMP, SOX5 (UniProtKB:P35711) and SOX6
 (UniProtKB:P35712) by IBA and ISA, SHOX (UniProtKB:O15266) by IBA, IEA and ISA (QuickGO,
 exact-term query, 2026-12-25). Accessions verified at the EBI proteins API, not guessed.
 **This is the one NEW row in the review: GO:0061629.**
 
-Human tissue context, for completeness: [PMID:24421874 "Immunohistochemistry of human fetal
-growth plates demonstrated that SHOX2 is coexpressed with SOX5, SOX6, SOX9 and SHOX."] and
-[PMID:27138930 "Expression analysis revealed significantly reduced SHOX2 transcripts in AF
-patients compared to the control group"].
+Human tissue context, for completeness: [source: PMID:24421874 "Immunohistochemistry of human fetal growth plates demonstrated that SHOX2 is coexpressed with SOX5, SOX6, SOX9 and SHOX."] and
+[source: PMID:27138930 "Expression analysis revealed significantly reduced SHOX2 transcripts in AF patients compared to the control group"].
 
 Human genetics, which is what makes the cardiac rows more than a rodent transfer:
-[PMID:30443179 "all the mutation carriers in this family had severely reduced heart rates
-(sinus bradycardia) and significantly prolonged PR interval as well as RR and QRS lengths
-prior to AF occurrence"].
+[source: PMID:30443179 "all the mutation carriers in this family had severely reduced heart rates (sinus bradycardia) and significantly prolonged PR interval as well as RR and QRS lengths prior to AF occurrence"].
 
 ## 5. The donor: mouse Shox2 (UniProtKB:P70390)
 
@@ -214,11 +177,8 @@ term, ISS is still correct — and batch 6's ruling is that a reviewer must chec
 applies before writing either sentence. Here it is the first case.)
 
 **Donor evidence, read.** GO:0000122 on the donor rests on a mouse in vivo result
-[PMID:21640717 "tissue specific ectopic expression of Shox2 in the developing mouse heart
-downregulates the expression of Nkx2.5 and causes cardiac malformations"] and on a reporter
-experiment [PMID:19166829 "The reporter gene expression assays clearly demonstrated a
-concentration-dependent repression of the Nkx2-5 promoter activity by Shox2 in both types of
-cells"]. **Species precision:** that reporter assay used a mouse myc-Shox2 construct and a
+[source: PMID:21640717 "tissue specific ectopic expression of Shox2 in the developing mouse heart downregulates the expression of Nkx2.5 and causes cardiac malformations"] and on a reporter
+experiment [source: PMID:19166829 "The reporter gene expression assays clearly demonstrated a concentration-dependent repression of the Nkx2-5 promoter activity by Shox2 in both types of cells"]. **Species precision:** that reporter assay used a mouse myc-Shox2 construct and a
 mouse Nkx2-5 promoter in *rat* host cells (neonatal rat cardiomyocytes and H9c2 rat
 cardiogenic cells). It is rodent, not human, and this review never presents it as human.
 
@@ -262,13 +222,8 @@ has no experimental support for this term" would have been false, and it is not 
 
 Both come from PMID:9482898 (Blaschke et al., PNAS 1998), the paper that cloned human SHOT.
 Cached abstract only (checked: `full_text_available: false`). What the paper actually
-reports: the cloning and two isoforms [PMID:9482898 "Two different isoforms were isolated,
-SHOTa and SHOTb, which have identical homeodomains and share a C-terminal 14-amino acid
-residue motif characteristic for craniofacially expressed homeodomain proteins."], mapping to
-3q25-q26, and an expression survey **of the mouse orthologue** [PMID:9482898 "In situ
-hybridization of the mouse equivalent, OG-12, on sections from staged mouse embryos detected
-highly restricted transcripts in the developing sinus venosus (aorta), female genitalia,
-diencephalon, mes- and myelencephalon, nasal capsula, palate, eyelid, and in the limbs."].
+reports: the cloning and two isoforms [source: PMID:9482898 "Two different isoforms were isolated, SHOTa and SHOTb, which have identical homeodomains and share a C-terminal 14-amino acid residue motif characteristic for craniofacially expressed homeodomain proteins."], mapping to
+3q25-q26, and an expression survey **of the mouse orthologue** [source: PMID:9482898 "In situ hybridization of the mouse equivalent, OG-12, on sections from staged mouse embryos detected highly restricted transcripts in the developing sinus venosus (aorta), female genitalia, diencephalon, mes- and myelencephalon, nasal capsula, palate, eyelid, and in the limbs."].
 
 There is **no functional assay of SHOT/SHOX2 in this paper at all**. The author statement
 that licenses the two rows is the title's own claim that the gene is "implicated in
@@ -288,11 +243,8 @@ KEEP_AS_NON_CORE.
 
 GO:0048743, GO:0050772, GO:0060415 and GO:2000172 all trace to one study, PMID:21156168
 (Vickerman, Neufeld & Cobb, Dev Biol 2011), through BHF-UCL IMP rows on the donor and then
-Ensembl Compara. The paper reports [PMID:21156168 "We report here an axonal migration defect
-in Shox2 mutants resulting in a profound innervation deficiency of the dorsal forelimb,
-including the complete absence of the radial and axillary nerves."] and concludes
-[PMID:21156168 "These data demonstrate that Shox2 is required for normal skeletal, neural and
-muscular development in the forelimb at a similar early developmental stage in each tissue."].
+Ensembl Compara. The paper reports [source: PMID:21156168 "We report here an axonal migration defect in Shox2 mutants resulting in a profound innervation deficiency of the dorsal forelimb, including the complete absence of the radial and axillary nerves."] and concludes
+[source: PMID:21156168 "These data demonstrate that Shox2 is required for normal skeletal, neural and muscular development in the forelimb at a similar early developmental stage in each tissue."].
 
 The obvious criticism is that Shox2's established site of action in the limb is the proximal
 mesenchyme, so the nerve and muscle phenotypes could be downstream of the missing humerus

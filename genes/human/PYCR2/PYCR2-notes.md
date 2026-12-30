@@ -26,11 +26,9 @@ reduction of (S)-1-pyrroline-5-carboxylate (P5C) to L-proline.
 
 - Historic erythrocyte enzyme (the "PYCR" purified by Merrill/Yeh/Phang) has HIGHER affinity for
   NADPH than NADH and is competitively inhibited by NADP+; not inhibited by proline in those studies
-  [PMID:2722838 "The affinity for NADPH is 15-fold higher than that for NADH"], [PMID:2722838
-  "Erythrocyte pyrroline-5-carboxylate reductase is competitively inhibited by NADP+"].
+  [source: PMID:2722838 "The affinity for NADPH is 15-fold higher than that for NADH"], [source: PMID:2722838 "Erythrocyte pyrroline-5-carboxylate reductase is competitively inhibited by NADP+"].
   These authors proposed that in erythrocytes the enzyme's physiologic role may be to **generate
-  NADP+** rather than proline [PMID:6894153 "the function of the enzyme in human erythrocytes may
-  be to generate oxidizing potential in the form of NADP+"].
+  NADP+** rather than proline [source: PMID:6894153 "the function of the enzyme in human erythrocytes may be to generate oxidizing potential in the form of NADP+"].
 - The isozyme-resolved study (De Ingeniis 2012) purified recombinant PYCR2 and measured kinetics.
   UniProt records, from this paper, that at physiologic conditions PYCR2 has higher specific
   activity with NADH; kcat 149 s-1 (NADH) vs 85 s-1 (NADPH) for P5C reduction
@@ -44,7 +42,7 @@ reduction of (S)-1-pyrroline-5-carboxylate (P5C) to L-proline.
   is found only in the cytoplasm" [PMID:23024808]; "PYCR1 and PYCR2, which are localized in the
   mitochondria, are primarily involved in conversion of glutamate to proline" [PMID:23024808].
 - Nakayama 2015 confirmed mitochondrial localization of WT and mutant PYCR2 in HEK293FT
-  [PMID:25865492 "both variant proteins retained normal mitochondrial localization"].
+  [source: PMID:25865492 "both variant proteins retained normal mitochondrial localization"].
 - UniProt SUBCELLULAR LOCATION lists both Cytoplasm (from the 1989 erythrocyte prep, PMID:2722838)
   and Mitochondrion (PMID:23024808, PMID:25865492) [file:human/PYCR2/PYCR2-uniprot.txt]. The
   cytoplasm/cytosol annotations largely derive from the erythrocyte enzyme (erythrocytes lack
@@ -74,9 +72,7 @@ reduction of (S)-1-pyrroline-5-carboxylate (P5C) to L-proline.
 ## Protein interaction (ORAOV1/LTO1)
 
 - PYCR2 co-purified with the ORAOV1/LTO1 protein (UniProtKB:Q8WV07) in an ESCC study; PYCR
-  knockdown reversed the ORAOV1-driven stress resistance [PMID:24930674 "ORAOV1 bound to
-  pyrroline-5-carboxylate reductase (PYCR), which is associated with proline metabolism and
-  reactive oxygen species (ROS) production"]. UniProt: "Interacts with LTO1 (PubMed:24930674)"
+  knockdown reversed the ORAOV1-driven stress resistance [source: PMID:24930674 "ORAOV1 bound to pyrroline-5-carboxylate reductase (PYCR), which is associated with proline metabolism and reactive oxygen species (ROS) production"]. UniProt: "Interacts with LTO1 (PubMed:24930674)"
   [file:human/PYCR2/PYCR2-uniprot.txt]. Note the paper writes "PYCR" generically and its focus is
   ORAOV1; the interaction is a single IPI ("protein binding"). Kept as non-core; the specific
   binding partner is captured but "protein binding" is uninformative as a core MF.

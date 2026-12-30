@@ -15,13 +15,12 @@ PubMed/QuickGO/OLS lookups instead.
 ## Molecular identity and ligand
 
 - Cloned from the human colonic adenocarcinoma line HT29; "encodes a putative peptide of 418 amino
-  acids with 7 transmembrane domains" [PMID:8381365, "amino acids with 7 transmembrane domains"], with
-  transcript "indicated a single transcript of 4 kb in the brain" [PMID:8381365, "indicated a single
-  transcript of 4 kb in the brain"] plus small intestine and blood mononuclear cells.
+  acids with 7 transmembrane domains" [source: PMID:8381365 "amino acids with 7 transmembrane domains"], with
+  transcript "indicated a single transcript of 4 kb in the brain" [source: PMID:8381365 "indicated a single transcript of 4 kb in the brain"] plus small intestine and blood mononuclear cells.
 - UniProt FUNCTION: "G protein-coupled receptor for the tridecapeptide neurotensin" — signaling
   "effected via G proteins that activate a phosphatidylinositol-calcium second messenger system",
   leading to MAP kinase activation and protection from apoptosis
-  [file:human/NTSR1/NTSR1-uniprot.txt, "G protein-coupled receptor for the tridecapeptide neurotensin"].
+  [source: file:human/NTSR1/NTSR1-uniprot.txt "G protein-coupled receptor for the tridecapeptide neurotensin"].
 - Reactome places NTSR1 at the plasma membrane as a Gq/11-coupled GEF: "Neurotensin receptors can bind
   neurotensins" [Reactome:R-HSA-388900] and "Liganded Gq/11-activating GPCRs act as GEFs for Gq/11"
   [Reactome:R-HSA-379048], with Gq binding and complex dissociation steps (R-HSA-749448, R-HSA-749452).

@@ -2,8 +2,7 @@
 
 Human WNT5B, a secreted lipid-modified Wnt-family ligand (signal peptide 1-17, CHAIN 18-359,
 palmitoleoylation Ser223; UniProt Q9H1J7). Wnt family (PTHR12027, PTN000246517). Binds Frizzled
-receptors [file:genes/human/WNT5B/WNT5B-uniprot.txt "Ligand for members of the frizzled family of
-seven"]. Close paralog of WNT5A; predominantly beta-catenin-independent (non-canonical).
+receptors [source: file:human/WNT5B/WNT5B-uniprot.txt "Ligand for members of the frizzled family of seven"]. Close paralog of WNT5A; predominantly beta-catenin-independent (non-canonical).
 
 ## Core molecular function
 - GO:0005109 frizzled binding (IBA). Core extracellular ligand activity.
@@ -13,7 +12,7 @@ seven"]. Close paralog of WNT5A; predominantly beta-catenin-independent (non-can
 
 ## Biology
 - **Non-canonical / anti-canonical.** WNT5B (like WNT5A) inhibits beta-catenin-dependent Wnt
-  signaling [PMID:19577541 "both inhibit beta-catenin dependent Wnt signaling"] and stimulates
+  signaling [source: PMID:19577541 "both inhibit beta-catenin dependent Wnt signaling"] and stimulates
   adipogenesis by activating PPARgamma (GO:0045444; GO:2000052 positive regulation of non-canonical
   Wnt signaling pathway, ISS). GO:0060070 canonical Wnt IBA is a propagated family term and is
   kept non-core (no activating canonical role shown for WNT5B).

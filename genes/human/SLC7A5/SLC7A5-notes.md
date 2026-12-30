@@ -8,22 +8,16 @@ Gene family: SLC7 / amino acid-polyamine-organocation (APC) superfamily; PANTHER
 LAT1 is the **catalytic light chain of a heteromeric amino-acid transporter (HAT)**. It forms a
 **disulfide-linked heterodimer with the heavy chain SLC3A2 (4F2hc / CD98hc)** via an interchain
 disulfide (LAT1 Cys164 ↔ SLC3A2 Cys210). SLC3A2 is required for trafficking of LAT1 to the plasma
-membrane and for transport activity [PMID:30867591 "4F2hc is essential for the transport activity";
-"a type II membrane glycoprotein that is essential for the stability of LAT1 and for its localization
-to the plasma membrane"]. The cryo-EM structure (3.3 Å) shows LAT1 in an inward-open state with
+membrane and for transport activity [source: PMID:30867591 "4F2hc is essential for the transport activity"] [source: PMID:30867591 "a type II membrane glycoprotein that is essential for the stability of LAT1 and for its localization to the plasma membrane"]. The cryo-EM structure (3.3 Å) shows LAT1 in an inward-open state with
 extensive LAT1–4F2hc contacts on the extracellular side, within the membrane, and intracellularly
 [PMID:30867591].
 
 ## Mechanism: obligate Na+-independent antiporter (1:1 exchange)
 
 System L / LAT1-4F2hc is an **obligatory amino-acid exchanger with 1:1 stoichiometry**, not a
-uniporter/symporter/channel [PMID:11847106 "Quantification of amino acid influx and efflux by HPLC
-demonstrated an obligatory amino acid exchange with 1:1 stoichiometry"; "the two system L amino acid
-transporters that are implicated in cell growth (LAT1-4F2hc) and transcellular transport (LAT2-4F2hc)
-are obligatory exchangers"]. UniProt lists ~30 Rhea exchange reactions, all of the form
+uniporter/symporter/channel [source: PMID:11847106 "Quantification of amino acid influx and efflux by HPLC demonstrated an obligatory amino acid exchange with 1:1 stoichiometry"] [source: PMID:11847106 "the two system L amino acid transporters that are implicated in cell growth (LAT1-4F2hc) and transcellular transport (LAT2-4F2hc) are obligatory exchangers"]. UniProt lists ~30 Rhea exchange reactions, all of the form
 `X(in) + L-phenylalanine(out) = X(out) + L-phenylalanine(in)` etc. — i.e. antiport. Transport is
-**Na+- and pH-independent** [PMID:30867591 "catalyses the cross-membrane flux of large neutral amino
-acids in a sodium- and pH-independent manner"]. Intracellular substrate availability limits the rate;
+**Na+- and pH-independent** [source: PMID:30867591 "catalyses the cross-membrane flux of large neutral amino acids in a sodium- and pH-independent manner"]. Intracellular substrate availability limits the rate;
 asymmetric affinities (high outside, low/mM inside) make the intracellular pool the controller
 [PMID:11847106]. Because it is an exchanger, net cellular *accumulation* of EAAs (e.g. Leu) occurs by
 coupling to the outward gradient of other amino acids (e.g. Gln efflux), which is the physiological
@@ -32,8 +26,7 @@ import role.
 ## Substrates
 
 Large neutral/branched-chain/aromatic L-amino acids: Leu, Ile, Val, Phe, Tyr, Trp, His, Met (and more
-weakly Gln, Cys, Ser, Ala, Gly, Pro) [PMID:11557028 "hLAT1 transports large neutral amino acids with
-high affinity"; UniProt CATALYTIC ACTIVITY]. Km values in the low-µM range (Leu ~19.7 µM, Phe ~14.2 µM,
+weakly Gln, Cys, Ser, Ala, Gly, Pro) [source: PMID:11557028 "hLAT1 transports large neutral amino acids with high affinity"] (UniProt CATALYTIC ACTIVITY). Km values in the low-µM range (Leu ~19.7 µM, Phe ~14.2 µM,
 Trp ~21.4 µM; UniProt BIOPHYSICOCHEMICAL PROPERTIES).
 - **Thyroid hormones / iodothyronines**: T4, T3, rT3, 3,3'-T2, and iodotyrosines (MIT, DIT)
   [source: PMID:26305885 "The L-type amino acid transporters LAT1 and LAT2 are known to facilitate TH transport"] (PMID:11564694). Km T3 ~0.8 µM, T4 ~7.9 µM.
@@ -42,16 +35,13 @@ Trp ~21.4 µM; UniProt BIOPHYSICOCHEMICAL PROPERTIES).
   BCH (inhibitor), JPH203 (LAT1-selective inhibitor). LAT1 is a BBB drug-delivery route and
   anti-cancer target.
 - **Toxicant mimicry**: methylmercury-L-cysteine complex [PMID:12117417]; S-nitroso-L-cysteine
-  [PMID:15769744]; Trp/kynurenine exchange cycle [PMID:17896864 "immunoregulatory tryptophan
-  influx/kynurenine efflux cycle"].
+  [PMID:15769744]; Trp/kynurenine exchange cycle "immunoregulatory tryptophan influx/kynurenine efflux cycle" (PMID:17896864).
 
 ## Localization
 
 Plasma membrane (apical in placental syncytiotrophoblast; basolateral/basal in some epithelia;
 microvillus membrane) [PMID:11742812; PMID:26050671]. Recruited to the **lysosomal membrane** by
-LAPTM4B, where it imports leucine into lysosomes to drive **mTORC1 activation** [PMID:25998567
-"LAPTM4b recruits LAT1-4F2hc to lysosomes, leading to uptake of Leu into lysosomes, and is required
-for mTORC1 activation"]. HPA "cytosol" IF staining is an antibody artifact for this polytopic membrane
+LAPTM4B, where it imports leucine into lysosomes to drive **mTORC1 activation** [source: PMID:25998567 "LAPTM4b recruits LAT1-4F2hc to lysosomes, leading to uptake of Leu into lysosomes, and is required for mTORC1 activation"]. HPA "cytosol" IF staining is an antibody artifact for this polytopic membrane
 protein. Found in extracellular exosomes (HDA proteomics).
 
 ## Physiology / downstream roles (indirect — LAT1 supplies amino acids, does not execute these)
@@ -59,8 +49,7 @@ protein. Found in extracellular exosomes (HDA proteomics).
 - **Cell growth / cancer**: overexpressed in many tumors; supplies EAAs for growth; mTORC1 signalling.
 - **Immune activation**: in CD3/CD28-activated human T cells LAT1 is induced (NF-κB/AP-1) and is the
   major EAA importer; its inhibition attenuates cytokine production (IL-4, IL-17, IFN-γ) via NF-κB/NFAT
-  [PMID:24038088 "L-type amino acid transporter 1 (LAT1) is a major transporter for essential amino
-  acids into activated human T cells"]. These are `acts_upstream_of` regulatory annotations, not LAT1's
+  [source: PMID:24038088 "L-type amino acid transporter 1 (LAT1) is a major transporter for essential amino acids into activated human T cells"]. These are `acts_upstream_of` regulatory annotations, not LAT1's
   own molecular activity.
 - **Blood-brain barrier / placenta**: transcellular neutral-AA and thyroid-hormone and drug transport.
 - **HCV (microbial infection)**: SLC3A2-SLC7A5 complex facilitates viral entry and leucine-driven

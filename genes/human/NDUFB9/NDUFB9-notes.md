@@ -7,8 +7,7 @@ HGNC:7704. GeneID 4715. Chromosome 8 (8q13). 179 aa.
 - RecName: "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 9";
   AltNames: Complex I-B22 / CI-B22; LYR motif-containing protein 3; NADH-ubiquinone
   oxidoreductase B22 subunit. [file:human/NDUFB9/NDUFB9-uniprot.txt lines 6-11]
-- Belongs to the complex I LYR family. [file:human/NDUFB9/NDUFB9-uniprot.txt
-  "Belongs to the complex I LYR family."]
+- Belongs to the complex I LYR family. [source: file:human/NDUFB9/NDUFB9-uniprot.txt "Belongs to the complex I LYR family."]
 - InterPro: Complex1_LYR domain (IPR008011), Complex1_LYR_NDUFB9_LYRM3 (IPR045292),
   NDUFB9 (IPR033034); Pfam PF05347; CDD cd20263. [file:human/NDUFB9/NDUFB9-uniprot.txt lines 312-318]
 
@@ -17,24 +16,21 @@ HGNC:7704. GeneID 4715. Chromosome 8 (8q13). 179 aa.
   NADH dehydrogenase (Complex I), **believed to be NOT involved in catalysis**.
   Complex I transfers electrons from NADH to the respiratory chain; the immediate
   electron acceptor is believed to be ubiquinone.
-  [file:human/NDUFB9/NDUFB9-uniprot.txt "involved in catalysis. Complex I functions
-  in the transfer of electrons"] (FUNCTION, ECO:0000269|PubMed:27626371)
+  [source: file:human/NDUFB9/NDUFB9-uniprot.txt "involved in catalysis. Complex I functions in the transfer of electrons"] (FUNCTION, ECO:0000269|PubMed:27626371)
 - Non-catalytic → honest MF is **structural molecule activity (GO:0005198)**,
   contributing to the complex-level NADH dehydrogenase (ubiquinone) activity
   (GO:0008137) via `contributes_to_molecular_function`, NOT a direct `enables`.
 
 ## Complex membership
 - Mammalian complex I is composed of 45 different subunits.
-  [file:human/NDUFB9/NDUFB9-uniprot.txt "Mammalian complex I is composed of 45
-  different subunits."] (SUBUNIT; ECO:0000269|PubMed:12611891, PubMed:27626371)
+  [source: file:human/NDUFB9/NDUFB9-uniprot.txt "Mammalian complex I is composed of 45 different subunits."] (SUBUNIT; ECO:0000269|PubMed:12611891, PubMed:27626371)
 - Direct MS/immunopurification identification of NDUFB9 as a Complex I subunit:
-  [PMID:12611891 "we can resolve and identify the human"] — resolved human
+  [source: PMID:12611891 "we can resolve and identify the human"] — resolved human
   homologues of 42 Complex I polypeptides.
 - Systematic knockout / complexome study: accessory subunits integral for assembly
   and function; most "required for assembly of a functional complex and 1 subunit
   is essential for" cell viability; loss of a subunit destabilizes subunits of the
-  same structural module. [PMID:27626371 "required for assembly of a functional
-  complex and 1 subunit is essential for"]
+  same structural module. [source: PMID:27626371 "required for assembly of a functional complex and 1 subunit is essential for"]
 - Cryo-EM megacomplex I2III2IV2 gives "precise assignment of individual subunits of"
   human CI, placing NDUFB9 in the complex and respirasome. [PMID:28844695]
 - part_of GO:0045271 (respiratory chain complex I) is the well-supported core CC:
@@ -43,7 +39,7 @@ HGNC:7704. GeneID 4715. Chromosome 8 (8q13). 179 aa.
 
 ## Localization
 - Subcellular: Mitochondrion inner membrane; Peripheral membrane protein; Matrix side.
-  [file:human/NDUFB9/NDUFB9-uniprot.txt "Mitochondrion inner membrane"] (SUBCELLULAR
+  [source: file:human/NDUFB9/NDUFB9-uniprot.txt "Mitochondrion inner membrane"] (SUBCELLULAR
   LOCATION, ECO:0000305|PubMed:12611891)
 - Supported by IDA (ComplexPortal PMID:28844695), TAS (Reactome; PMID:8661098),
   HPA IDA (mitochondrion), HTP (PMID:34800366).

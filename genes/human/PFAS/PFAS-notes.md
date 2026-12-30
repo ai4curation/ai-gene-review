@@ -9,8 +9,7 @@
   + ATP + H2O → 2-formamido-N1-(5-O-phospho-β-D-ribosyl)acetamidine (FGAM) + L-glutamate + ADP +
   phosphate + H+.
 - **Pathway**: fourth step of de novo purine synthesis (DNPS); IMP biosynthesis via de novo pathway.
-  [PMID:10548741 "phosphoribosylformylglycineamide amidotransferase (FGARAT) gene, which encodes the
-  fourth step of this pathway"]. Deep research (falcon) unavailable — HTTP 402, out of credits.
+  [source: PMID:10548741 "phosphoribosylformylglycineamide amidotransferase (FGARAT) gene, which encodes the fourth step of this pathway"]. Deep research (falcon) unavailable — HTTP 402, out of credits.
 - **Domain architecture (UniProt)**: N-terminal FGAR-AT / PurL synthetase region (ATP-binding,
   Mg2+-binding) + C-terminal class-I glutamine amidotransferase (GATase-1) domain (residues
   1064–1302; catalytic Cys1158 nucleophile). Glutamine amidotransferase keyword.

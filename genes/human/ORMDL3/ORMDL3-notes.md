@@ -26,13 +26,13 @@ What was checked / changed:
 Action distribution: 14 ACCEPT, 3 MODIFY (the SPTLC1-interaction protein-binding
 IPIs from PMID:20182505/33558761/33558762, proposed replacement GO:0004857 —
 the structures show the ORMDL3 N-terminus physically occluding the SPT substrate
-tunnel [PMID:33558761 "ORMDL3 blocks the tunnel and competes with substrate binding through its amino terminus"]),
+tunnel [source: PMID:33558761 "ORMDL3 blocks the tunnel and competes with substrate binding through its amino terminus"]),
 1 MARK_AS_OVER_ANNOTATED (the HuRI HT screen protein-binding IPI),
 4 KEEP_AS_NON_CORE (the PMID:28747345 B-cell/autophagy/ATF6 annotations —
 downstream immune phenotypes of the sphingolipid/ER-stress axis, not core
 molecular functions), 4 REMOVE (the four Reactome TAS localizations to plasma
 membrane / secretory granule membrane / specific granule membrane, contradicted
-by the primary localization literature [PMID:12093374 "these data show that the ORMDL proteins locate at the ER membrane"]),
+by the primary localization literature [source: PMID:12093374 "these data show that the ORMDL proteins locate at the ER membrane"]),
 and 3 NEW (GO:0004857, GO:0097001, GO:0090155).
 
 Notable curation findings:
@@ -46,4 +46,4 @@ Notable curation findings:
 - ORMDL3 appearing in its own WITH/FROM for the SPT-complex and ceramide IBAs is
   expected (its own experimental annotations seeded the IBDs), not circular.
 - The ceramide-sensing mechanism is now structurally settled
-  [PMID:37308477 "Structure-guided mutational analyses reveal the essential function of this ceramide binding site for the suppression of SPT activity."].
+  [source: PMID:37308477 "Structure-guided mutational analyses reveal the essential function of this ceramide binding site for the suppression of SPT activity."].

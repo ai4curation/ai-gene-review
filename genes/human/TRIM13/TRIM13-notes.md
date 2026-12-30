@@ -10,11 +10,11 @@ ER membrane-anchored, single-pass membrane protein. Chromosome 13 (B-CLL minimal
 (No PRYSPRY; differs from TRIM5.)
 
 ## Core functions (UniProt FUNCTION + experimental)
-1. ER membrane-anchored E3 ubiquitin ligase in ERAD: retrotranslocation/turnover of membrane and secretory proteins from the ER; acts on misfolded and regulated correctly-folded proteins. Interacts (via C-terminal domain) with VCP/p97. [PMID:17314412 "novel transmembrane E3 ubiquitin ligase involved in ERAD"; UniProt]
+1. ER membrane-anchored E3 ubiquitin ligase in ERAD: retrotranslocation/turnover of membrane and secretory proteins from the ER; acts on misfolded and regulated correctly-folded proteins. Interacts (via C-terminal domain) with VCP/p97. "novel transmembrane E3 ubiquitin ligase involved in ERAD" (PMID:17314412) (UniProt)
    - Supports GO:0036503 ERAD pathway (IDA, IBA), GO:0004842 ubiquitin-protein transferase (IDA), GO:0061659 ubiquitin-like protein ligase activity (IDA), GO:0043161 proteasome-mediated Ub-dependent catabolism (IDA), GO:0051865 protein autoubiquitination (IDA), GO:0005789 ER membrane (IDA/EXP).
-2. Regulates ER-stress-induced autophagy / reticulophagy; coiled-coil required; colocalizes with p62/SQSTM1 and ZFYVE1 (DFCP1) at perinuclear ER; may act as tumor suppressor. [PMID:22178386 "TRIM13 regulates ER stress induced autophagy and clonogenic ability"]
+2. Regulates ER-stress-induced autophagy / reticulophagy; coiled-coil required; colocalizes with p62/SQSTM1 and ZFYVE1 (DFCP1) at perinuclear ER; may act as tumor suppressor. "TRIM13 regulates ER stress induced autophagy and clonogenic ability" (PMID:22178386)
    - Supports GO:0016239 positive regulation of macroautophagy (IDA, IBA), GO:0097038 perinuclear ER (IDA).
-3. Apoptosis/DNA-damage: enhances ionizing-radiation-induced p53 stability and apoptosis by ubiquitinating MDM2 and AKT1 -> their proteasomal degradation, decreasing AKT1 kinase activity. [PMID:21333377 "Ret finger protein 2 enhances ionizing radiation-induced apoptosis via degradation of AKT and MDM2"]
+3. Apoptosis/DNA-damage: enhances ionizing-radiation-induced p53 stability and apoptosis by ubiquitinating MDM2 and AKT1 -> their proteasomal degradation, decreasing AKT1 kinase activity. "Ret finger protein 2 enhances ionizing radiation-induced apoptosis via degradation of AKT and MDM2" (PMID:21333377)
 4. NF-kB signaling - bidirectional:
    - Positive: stimulates NF-kB in TLR2 pathway; ubiquitinates TRAF6 via K29 chains -> NF-kB activation (PMID:28087809); participates in TCR-mediated NF-kB activation (PMID:25088585). HMP screen (PMID:12761501) and IDA (PMID:23077300) report TRIM13 activates NF-kB.
    - Negative: in presence of TNF, modulates IKK complex by regulating IKBKG/NEMO ubiquitination -> represses NF-kB (PMID:25152375 "TRIM13 regulates ubiquitination and turnover of NEMO to suppress TNF induced NF-kB activation").

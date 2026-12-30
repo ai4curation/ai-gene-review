@@ -10,20 +10,20 @@ ending in a C-terminal RKR di-arginine / KRFY ER-retention/retrieval motif.
 LMAN2L is an L-type (leguminous-type, ConA-like) lectin family member, a paralog of
 LMAN2/VIP36 and related to LMAN1/ERGIC-53. It was identified by profile-based database
 scanning for animal L-type lectins and named VIPL ("VIP36-Like")
-[PMID:12609988 "the sequence of a novel family member related to VIP36, named VIPL for VIP36-like"].
+[source: PMID:12609988 "the sequence of a novel family member related to VIP36, named VIPL for VIP36-like"].
 It is ubiquitously expressed and evolutionarily older than VIP36
-[PMID:12609988 "Sequence analysis suggests that VIPL is a ubiquitously expressed protein and appeared earlier in evolution than VIP36"].
+[source: PMID:12609988 "Sequence analysis suggests that VIPL is a ubiquitously expressed protein and appeared earlier in evolution than VIP36"].
 
 ## Subcellular localization — ER-resident (key distinction from VIP36)
 
 Unlike VIP36 and ERGIC-53 (which cycle in the early secretory pathway), VIPL is a
 **non-cycling resident protein of the ER**
-[PMID:12609988 "Unlike VIP36 and ERGIC-53 that are predominantly associated with postendoplasmic reticulum (ER) membranes and cycle in the early secretory pathway, VIPL is a non-cycling resident protein of the ER"].
+[source: PMID:12609988 "Unlike VIP36 and ERGIC-53 that are predominantly associated with postendoplasmic reticulum (ER) membranes and cycle in the early secretory pathway, VIPL is a non-cycling resident protein of the ER"].
 ER retention depends on a cytoplasmic RKR di-arginine signal
-[PMID:12609988 "Mutagenesis experiments indicate that ER retention of VIPL involves a RKR di-arginine signal"];
+[source: PMID:12609988 "Mutagenesis experiments indicate that ER retention of VIPL involves a RKR di-arginine signal"];
 UniProt records loss of ER retention on RKR->SSS mutagenesis (MUTAGEN 344..346).
 A second study found VIPL "localized primarily to the ER and partly to the Golgi complex"
-[PMID:12878160 "VIPL localized primarily to the ER and partly to the Golgi complex"],
+[source: PMID:12878160 "VIPL localized primarily to the ER and partly to the Golgi complex"],
 consistent with the UniProt subcellular location ("Predominantly found in the endoplasmic
 reticulum. Partly found in the Golgi"). Supports CC = ER membrane (IDA, core) and Golgi
 apparatus (IDA, accepted, minor pool).
@@ -31,9 +31,9 @@ apparatus (IDA, accepted, minor pool).
 ## Molecular function — D-mannose/lectin binding (by homology/domain, not directly shown)
 
 VIPL is a **high-mannose type I membrane glycoprotein with the same domain organization as
-VIP36** [PMID:12609988 "VIPL is a high-mannose type I membrane glycoprotein with similar domain organization as VIP36"].
+VIP36** [source: PMID:12609988 "VIPL is a high-mannose type I membrane glycoprotein with similar domain organization as VIP36"].
 The carbohydrate recognition domain (CRD) was used as the search string to identify it
-[PMID:12878160 "the conserved carbohydrate recognition domain (CRD) as a search string"].
+[source: PMID:12878160 "the conserved carbohydrate recognition domain (CRD) as a search string"].
 Neither cached abstract directly demonstrates D-mannose binding by VIPL itself; the
 D-mannose binding (GO:0005537) assignment rests on the conserved L-type lectin CRD /
 PROSITE L_LECTIN_LIKE profile and homology to VIP36 (whose mannose binding is
@@ -52,15 +52,15 @@ reticulum of a subset of glycoproteins. May function as a regulator of ERGIC-53.
 
 Two complementary lines of evidence:
 - Overexpression of VIPL redistributes ERGIC-53 to the ER, suggesting VIPL is a regulator
-  of ERGIC-53 [PMID:12609988 "Overexpression of VIPL redistributed ERGIC-53 to the ER without affecting the cycling of the KDEL-receptor and the overall morphology of the early secretory pathway. The results suggest that VIPL may function as a regulator of ERGIC-53"].
+  of ERGIC-53 [source: PMID:12609988 "Overexpression of VIPL redistributed ERGIC-53 to the ER without affecting the cycling of the KDEL-receptor and the overall morphology of the early secretory pathway. The results suggest that VIPL may function as a regulator of ERGIC-53"].
 - siRNA knock-down of VIPL slows secretion of two glycoproteins, indicating an ER export
-  receptor role [PMID:12878160 "knock-down of VIPL mRNA using siRNA significantly slowed down the secretion of two glycoproteins (M(R) 35 and 250 kDa) to the medium, suggesting that VIPL may also function as an ER export receptor"].
+  receptor role [source: PMID:12878160 "knock-down of VIPL mRNA using siRNA significantly slowed down the secretion of two glycoproteins (M(R) 35 and 250 kDa) to the medium, suggesting that VIPL may also function as an ER export receptor"].
 
 This supports the core BP framing: regulation of ER export of a subset of glycoproteins /
 ER-to-Golgi transport. The IMP (PMID:12878160, protein transport GO:0015031) and TAS
 (PMID:12878160, ER-to-Golgi vesicle-mediated transport GO:0006888) annotations are core.
 Note that "lectin-like membrane receptors" are thought to be required for efficient export
-of glycoprotein subsets from the ER [PMID:12878160 "Subsets of glycoproteins are thought to require lectin-like membrane receptors for efficient export out of the endoplasmic reticulum (ER)"].
+of glycoprotein subsets from the ER [source: PMID:12878160 "Subsets of glycoproteins are thought to require lectin-like membrane receptors for efficient export out of the endoplasmic reticulum (ER)"].
 
 ## protein folding (GO:0006457 NAS)
 

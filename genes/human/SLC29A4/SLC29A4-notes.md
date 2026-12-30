@@ -17,14 +17,10 @@ cations — i.e. an "uptake-2" transporter like the OCTs (SLC22A1-3).
   (Km 114 uM), dopamine (Km 329 uM) and the neurotoxin MPP+ (Km 33 uM); "there is no
   significant interaction of PMAT with nucleosides or nucleobases"; "PMAT-mediated monoamine
   transport does not require Na(+) or Cl(-) but appears to be sensitive to changes in membrane
-  potential" [PMID:15448143 "PMAT efficiently transports serotonin (K(m) = 114 mum), dopamine
-  (K(m) = 329 mum), and the neurotoxin 1-methyl-4-phenylpyridinium (K(m) = 33 mum). In
-  contrast, there is no significant interaction of PMAT with nucleosides or nucleobases"].
+  potential" [source: PMID:15448143 "PMAT efficiently transports serotonin (K(m) = 114 mum), dopamine (K(m) = 329 mum), and the neurotoxin 1-methyl-4-phenylpyridinium (K(m) = 33 mum). In contrast, there is no significant interaction of PMAT with nucleosides or nucleobases"].
 - Polyspecific organic cation transporter functionally similar to OCTs: transports TEA,
   guanidine, histamine; inhibited by cimetidine, quinidine; bidirectional
-  [PMID:16099839 "PMAT transports classic OCT substrates, such as tetraethylammonium,
-  guanidine, and histamine... we therefore conclude that PMAT can function as a polyspecific
-  organic cation transporter"].
+  [source: PMID:16099839 "PMAT transports classic OCT substrates, such as tetraethylammonium, guanidine, and histamine... we therefore conclude that PMAT can function as a polyspecific organic cation transporter"].
 - Substrate selectivity hierarchy (uptake-2): "hPMAT is highly selective toward serotonin
   (5-HT) and dopamine, with the rank order of transport efficiency (V(max)/K(m)) being:
   dopamine, 5-HT >> histamine, norepinephrine, epinephrine"; PMAT is "a major uptake(2)
@@ -51,8 +47,7 @@ regulation.
   least 10-fold lower than that of the organic cation substrates... Functionally, PMAT should
   be viewed as a polyspecific organic cation transporter rather than an archetypical nucleoside
   transporter" [PMID:20592246].
-- Bidirectional, allosteric at acidic pH [PMID:31537831 "both the influx and efflux of
-  2-chloroadenosine by hENT4 are enhanced in an acidic environment"].
+- Bidirectional, allosteric at acidic pH [source: PMID:31537831 "both the influx and efflux of 2-chloroadenosine by hENT4 are enhanced in an acidic environment"].
 - UniProt MISCELLANEOUS: "Does not interact with nucleosides, nucleobases or nucleotides,
   other than a moderate activity for adenosine."
 
@@ -75,17 +70,14 @@ from IBA — PAINT correctly did not propagate nucleoside transport to PMAT).
 ## Localization
 
 Plasma membrane (the defining location). Polarized: APICAL in kidney epithelium
-[PMID:17018840] and in choroid plexus (CSF-facing) epithelium [PMID:23255610 "PMAT protein is
-localized to the apical (CSF-facing) membrane of the CP epithelium"]. At the BBB endothelium,
-both luminal and abluminal (basolateral) [PMID:26376205 "Western blotting demonstrated its
-localization at the luminal and abluminal sides of BMECs"].
+[PMID:17018840] and in choroid plexus (CSF-facing) epithelium [source: PMID:23255610 "PMAT protein is localized to the apical (CSF-facing) membrane of the CP epithelium"]. At the BBB endothelium,
+both luminal and abluminal (basolateral) [source: PMID:26376205 "Western blotting demonstrated its localization at the luminal and abluminal sides of BMECs"].
 
 ## Physiological roles / substrate detoxification / barriers
 
 - CNS monoamine homeostasis (uptake-2), especially 5-HT and DA [PMID:15448143, PMID:20858707].
 - Astrocytic histamine clearance: PMAT is the major low-affinity histamine transporter in human
-  astrocytes [PMID:23505051 "Drug inhibition assays and gene knockdown assays revealed the major
-  contribution of PMAT and the minor contribution of OCT3 to histamine transport"].
+  astrocytes [source: PMID:23505051 "Drug inhibition assays and gene knockdown assays revealed the major contribution of PMAT and the minor contribution of OCT3 to histamine transport"].
 - Choroid plexus / blood-CSF barrier: Slc29a4-/- mice show reduced CP uptake of monoamines and
   MPP+; "PMAT is a major transporter for CP uptake of bioactive amines and xenobiotic cations...
   PMAT may play an important role in protecting the brain from cationic neurotoxins"

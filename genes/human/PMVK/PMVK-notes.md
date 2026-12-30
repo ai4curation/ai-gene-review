@@ -15,22 +15,20 @@ decarboxylase (MVD) in the mevalonate/isoprenoid pathway.
 
 - UniProt CATALYTIC ACTIVITY: "Reaction=(R)-5-phosphomevalonate + ATP = (R)-5-diphosphomevalonate + ADP; ... EC=2.7.4.2" [Rhea:16341].
 - UniProt PATHWAY: "Isoprenoid biosynthesis; isopentenyl diphosphate biosynthesis via mevalonate pathway; isopentenyl diphosphate from (R)-mevalonate: step 2/3."
-- [PMID:16519518 "Phosphomevalonate kinase (PMK) catalyzes a key step in isoprenoid/sterol biosynthesis, converting mevalonate 5-phosphate and ATP to mevalonate 5-diphosphate and ADP"] — recombinant human enzyme; monomer; kinetics both directions.
-- [PMID:17902708 "Phosphomevalonate kinase (PMK) catalyzes the cation-dependent reaction of mevalonate 5-phosphate with ATP to form mevalonate 5-diphosphate and ADP, a key step in the mevalonate pathway for isoprenoid/sterol biosynthesis"] — Walker-A / basic-residue mutagenesis (K48, R73, R110, R111, R84, R141).
+- [source: PMID:16519518 "Phosphomevalonate kinase (PMK) catalyzes a key step in isoprenoid/sterol biosynthesis, converting mevalonate 5-phosphate and ATP to mevalonate 5-diphosphate and ADP"] — recombinant human enzyme; monomer; kinetics both directions.
+- [source: PMID:17902708 "Phosphomevalonate kinase (PMK) catalyzes the cation-dependent reaction of mevalonate 5-phosphate with ATP to form mevalonate 5-diphosphate and ADP, a key step in the mevalonate pathway for isoprenoid/sterol biosynthesis"] — Walker-A / basic-residue mutagenesis (K48, R73, R110, R111, R84, R141).
 - [PMID:8663599] cloning of human liver PMKase; PMKase activity expressed in bacteria; sterol-regulated transcription; identified a C-terminal PTS-1 (Ser-Arg-Leu) but this is now known NOT to drive peroxisomal targeting.
 - [PMID:9392419] PMKase (with MKase, MDDase) expressed in E. coli and assayed; only MKase (not PMKase) was feedback-inhibited by isoprene intermediates.
 
 ## Localization: cytosolic (peroxisomal claim retracted)
 Early reports (rat, and PTS-1 motif reasoning) proposed peroxisomal localization
-[PMID:10191291 "phosphomevalonate kinase is a peroxisomal protein which requires the
-C-terminal peroxisomal targeting signal, Ser-Arg-Leu"]. This was overturned:
-- [PMID:14729858 "We found an exclusive cytosolic localization of both endogenously expressed human phosphomevalonate kinase ... and overexpressed human phosphomevalonate kinase ... No indication of a peroxisomal localization was obtained."] — GOA uses this as NOT|peroxisome (IDA) and as cytosol (IDA).
-- [PMID:27052676 "The wild-type PMVK exhibited dispersed cytoplasmic localization and showed little co-localization with the peroxisomal marker PEX14"; "PMVK and MVK were predominantly cytosolically localized"] — confirms cytosol.
+[source: PMID:10191291 "phosphomevalonate kinase is a peroxisomal protein which requires the C-terminal peroxisomal targeting signal, Ser-Arg-Leu"]. This was overturned:
+- [source: PMID:14729858 "We found an exclusive cytosolic localization of both endogenously expressed human phosphomevalonate kinase ... and overexpressed human phosphomevalonate kinase ... No indication of a peroxisomal localization was obtained."] — GOA uses this as NOT|peroxisome (IDA) and as cytosol (IDA).
+- [source: PMID:27052676 "The wild-type PMVK exhibited dispersed cytoplasmic localization and showed little co-localization with the peroxisomal marker PEX14"] [source: PMID:27052676 "PMVK and MVK were predominantly cytosolically localized"] — confirms cytosol.
 - UniProt CAUTION: "Was originally thought to be located in the peroxisome (PubMed:10191291). However, was later shown to be cytosolic (PubMed:14729858, PubMed:27052676)."
 - [PMID:14680974] shows cholesterol biosynthesis is normal in peroxisome-biogenesis-deficient fibroblasts (presqualene enzymes including PMK retain activity), arguing against obligate peroxisomal function.
 
-The conflicting IDA peroxisome annotation from [PMID:17180682 "the pre-squalene segment of
-the cholesterol biosynthetic pathway is localized to peroxisomes"] (Kovacs/Krisans) is the
+The conflicting IDA peroxisome annotation from [source: PMID:17180682 "the pre-squalene segment of the cholesterol biosynthetic pathway is localized to peroxisomes"] (Kovacs/Krisans) is the
 minority view that the field and UniProt have since rejected. Per curation policy (do not
 REMOVE an experimental IDA whose full text I cannot read), this is kept but marked
 over-annotated with the contradicting evidence noted.

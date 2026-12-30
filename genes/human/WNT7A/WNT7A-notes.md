@@ -14,7 +14,7 @@ HGNC:12786. Secreted, lipid-modified (O-palmitoleoyl Ser-206 by PORCN) Wnt-famil
 
 ## Receptor binding / mechanism
 - Signals through a FZD5 x LRP6 receptor complex; modulated by Dickkopf proteins
-  [PMID:12857724 "interaction with A FZD5 x LRP6 receptor complex and modulation by Dickkopf proteins"].
+  "interaction with A FZD5 x LRP6 receptor complex and modulation by Dickkopf proteins" (PMID:12857724).
 - Interacts with FZD5; promotes synapse formation via FZD5 [file UniProt SUBUNIT/FUNCTION;
   PMID:26908622 INTERACTION WITH FZD5; PMID:20530549 "Frizzled-5, a receptor for the synaptic
   organizer Wnt7a"].
@@ -31,8 +31,7 @@ HGNC:12786. Secreted, lipid-modified (O-palmitoleoyl Ser-206 by PORCN) Wnt-famil
   presynaptic inputs (PMID:18986540 "Wnt7a and Wnt7b activate canonical signaling").
 - Also NON-CANONICAL/PCP in some contexts: corneal wound healing activates beta-catenin AND
   Rac (beta-catenin-independent) and the GOA carries a GO:0060071 PCP IDA from this paper
-  [PMID:15802269 "Wnt-7a induced the accumulation of beta-catenin and the activation of Rac...
-  in addition to the beta-catenin pathway, Wnt-7a might induce a beta-catenin-independent pathway"].
+  [source: PMID:15802269 "Wnt-7a induced the accumulation of beta-catenin and the activation of Rac... in addition to the beta-catenin pathway, Wnt-7a might induce a beta-catenin-independent pathway"].
   JNK-cascade IBA (sub-node PTN000246687) reflects the non-canonical branch. Treated as non-core.
 
 ## Developmental / context roles (all downstream of ligand activity -> non-core)

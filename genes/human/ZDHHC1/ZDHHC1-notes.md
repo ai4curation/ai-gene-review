@@ -10,9 +10,7 @@ and NEK7-dependent activation. No provider deep-research file was present; PANTH
    and endosomes to the MTOC where LATS1/2 and NEK7 finish the job [PMID:39173637]; Zdhhc1-deficient mice are protected
    from LPS-induced inflammation and mortality (same paper). NCDN is a further reported substrate (UniProt, by
    similarity to mouse Q8R0N9).
-2. **Catalysis-independent STING activation.** [PMID:25299331, "ZDHHC1 constitutively associated with MITA/STING and
-   mediates dimerization/aggregation of MITA/STING and recruitment of the downstream signaling components TBK1 and
-   IRF3."]; Zdhhc1-null cells fail to respond to DNA but not RNA viruses, and Zdhhc1-null mice have higher HSV-1 brain
+2. **Catalysis-independent STING activation.** [source: PMID:25299331 "ZDHHC1 constitutively associated with MITA/STING and mediates dimerization/aggregation of MITA/STING and recruitment of the downstream signaling components TBK1 and IRF3."]; Zdhhc1-null cells fail to respond to DNA but not RNA viruses, and Zdhhc1-null mice have higher HSV-1 brain
    titres and lethality. UniProt records this arm as activity-independent, so it is given its own `core_functions` entry
    with no molecular function attached.
 

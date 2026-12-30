@@ -3,7 +3,7 @@
 Human N-acetyl-D-glucosamine kinase (GlcNAc kinase), HGNC:17174, gene ID 55577, chromosome 2.
 344 aa; homodimer; sugar kinase / Hsp70 / actin (ASKHA) superfamily,
 "eukaryotic-type N-acetylglucosamine kinase family"
-[file:human/NAGK/NAGK-uniprot.txt "Belongs to the eukaryotic-type N-acetylglucosamine kinase"].
+[source: file:human/NAGK/NAGK-uniprot.txt "Belongs to the eukaryotic-type N-acetylglucosamine kinase"].
 
 ## Core molecular function: N-acetylglucosamine kinase (EC 2.7.1.59)
 
@@ -83,7 +83,7 @@ non-core; the associated GO:0005515 IPI is a bare protein-binding capture.
 ## Localization
 
 Cytosolic (TAS Reactome, GO:0005829). Also detected in urinary extracellular exosomes by
-mass spec [PMID:19056867 "urinary exosomes"] — an HDA proteomics capture (GO:0070062),
+mass spec [source: PMID:19056867 "urinary exosomes"] — an HDA proteomics capture (GO:0070062),
 non-core; exosome/secretome MS commonly detects abundant cytosolic enzymes.
 
 ## Protein-binding (IPI) annotations

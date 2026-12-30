@@ -2,8 +2,7 @@
 
 UniProt: Q96A37 (RN166_HUMAN), 237 aa. EC 2.3.2.27. RING-type E3 ubiquitin ligase.
 Member of a subfamily of small C3HC4 RING ligases together with RNF114, RNF125, RNF138
-[PMID:26456228 "RNF125 and its homologous proteins RNF114, RNF138, and RNF166 form a
-subfamily of small C3HC4 RING ubiquitin ligases"].
+[source: PMID:26456228 "RNF125 and its homologous proteins RNF114, RNF138, and RNF166 form a subfamily of small C3HC4 RING ubiquitin ligases"].
 
 ## Domain architecture
 - RING-type zinc finger 33..73 (catalytic; recruits ubiquitin-charged E2) [UniProt FT].
@@ -17,22 +16,17 @@ subfamily of small C3HC4 RING ubiquitin ligases"].
 ## Core molecular function
 - RING-type E3 ubiquitin-protein ligase / ubiquitin-protein transferase (EC 2.3.2.27).
   Demonstrated in vitro with UBA1 (E1), UBE2D2 (E2), HA-ubiquitin, GST-RNF166, SUMO-p62.
-  [PMID:27880896 "we used an in vitro ubiquitination assay with recombinant UBA1 (E1),
-  E2 enzymes, HA-ubiquitin, GST-RNF166, and SUMO-p62...ubiquitination of p62 was observed
-  only in the presence of all defined proteins and the E2 enzyme UBE2D2"]
+  [source: PMID:27880896 "we used an in vitro ubiquitination assay with recombinant UBA1 (E1), E2 enzymes, HA-ubiquitin, GST-RNF166, and SUMO-p62...ubiquitination of p62 was observed only in the presence of all defined proteins and the E2 enzyme UBE2D2"]
 - Zinc ion binding (RING + C2HC Zn fingers) [UniProt KW Zinc-finger; BINDING residues].
 
 ## Substrates / processes
 - SQSTM1/p62 — RNF166 directly catalyzes K29- and K33-linked polyubiquitination of p62 at
   K91 and K189. This is an ATYPICAL (non-degradative) ubiquitination that promotes xenophagy
   (antibacterial selective autophagy) of cytosol-adapted bacteria (Listeria, Shigella).
-  [PMID:27880896 "RNF166 catalyzes K29- and K33-linked polyubiquitination of p62 at residues
-  K91 and K189"; "RNF166 limits intracellular replication of Shigella and...the E3 ligase
-  activity of RNF166 is important for this function"]
+  [source: PMID:27880896 "RNF166 catalyzes K29- and K33-linked polyubiquitination of p62 at residues K91 and K189"] [source: PMID:27880896 "RNF166 limits intracellular replication of Shigella and...the E3 ligase activity of RNF166 is important for this function"]
   - RNF166 is required for early recruitment of autophagy adaptors p62 and NDP52, and of
     ubiquitin and LC3, to bacteria; localizes to bacteria with p62.
-    [PMID:27880896 "controls the recruitment of ubiquitin as well as the autophagy adaptors
-    p62 and NDP52 to bacteria"]
+    [source: PMID:27880896 "controls the recruitment of ubiquitin as well as the autophagy adaptors p62 and NDP52 to bacteria"]
   - NOTE: K29/K33-linked polyubiquitination of p62 here is NOT proteasome-targeting; the
     IBA "ubiquitin-dependent protein catabolic process" / "proteasome" framing from
     GO_Central is the family-level default and only partially fits RNF166's verified biology
@@ -41,9 +35,7 @@ subfamily of small C3HC4 RING ubiquitin ligases"].
   of TRAF3 and TRAF6, potentiating VISA(MAVS)-mediated IFN-beta production (innate antiviral
   immunity). RNF166 binds TRAF3/TRAF6 via its zinc finger; RING domain required for the
   positive effect. RNF166 acts downstream of VISA, upstream of TBK1.
-  [PMID:26456228 "RNF166...potentiates RNA virus-triggered IFN-beta production by enhancing
-  the ubiquitination of TRAF3 and TRAF6"; "K63-linked rather than K48-linked ubiquitination
-  of TRAF3 and TRAF6 was decreased...when RNF166 was knocked down"]
+  [source: PMID:26456228 "RNF166 plays an important role in RNA virus-triggered IFN-β production by enhancing the ubiquitination of TRAF3 and TRAF6."] [source: PMID:26456228 "K63-linked rather than K48-linked ubiquitination of TRAF3 and TRAF6 was decreased...when RNF166 was knocked down"]
 
 ## Subcellular location
 - Cytoplasm; forms cytosolic dots/aggregates; relocalizes to intracellular bacteria.

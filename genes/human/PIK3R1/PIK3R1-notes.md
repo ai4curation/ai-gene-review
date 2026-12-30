@@ -19,14 +19,14 @@ Class IA PI3K regulatory subunit alpha. 724 aa. Family: PI3K p85 subunit family.
   receptors/adaptors, allosterically activating and positioning it at the membrane
   [source: file:human/PIK3R1/PIK3R1-deep-research-falcon.md "stabilizes p110α/β/δ while suppressing basal lipid-kinase activity"].
 - Structural: nSH2 of p85α "form[s] a scaffold for the entire enzyme complex"
-  [PMID:19805105 "domain of p85alpha is shown to form a scaffold for the entire enzyme complex"];
+  [source: PMID:19805105 "domain of p85alpha is shown to form a scaffold for the entire enzyme complex"];
   p85α polypeptide is "a protein required for its enzymatic" activity of p110α
-  [PMID:18079394 "a protein required for its enzymatic"].
+  [source: PMID:18079394 "a protein required for its enzymatic"].
 - Cancer p85α mutants "weaken an inhibitory interaction between p85alpha and p110alpha while
   preserving the stabilizing interaction between p85alpha iSH2 and the adapter-binding domain of
-  p110alpha" [PMID:20713702 "preserving the stabilizing"] — confirms dual stabilize+inhibit role.
+  p110alpha" [source: PMID:20713702 "preserving the stabilizing"] — confirms dual stabilize+inhibit role.
 - KBTBD2 (Cul3 E3) targets p85α for ubiquitin/proteasome degradation, controlling PI3K abundance
-  [PMID:27708159 "KBTBD2 targeted p85α, the regulatory subunit"; "causing p85α ubiquitination"].
+  [source: PMID:27708159 "KBTBD2 targeted p85α, the regulatory subunit"] [source: PMID:27708159 "causing p85α ubiquitination"].
   Note: p85α is the SUBSTRATE here, not the ubiquitinating enzyme.
 
 ## SH2 phosphotyrosine binding / receptor coupling (adaptor recruitment)
@@ -35,8 +35,7 @@ Class IA PI3K regulatory subunit alpha. 724 aa. Family: PI3K p85 subunit family.
 - Direct binding to IGF1R: "phosphatidylinositol 3-kinase interact directly and specifically with
   the IGFIR." [PMID:7541045].
 - INSR interaction via SH2/YTHM motif (UniProt SUBUNIT; PMID:7537849 characterizes the NPEY docking).
-- p85 SH2/PTB captured on SH2-domain microarray [PMID:20624904 "virtually all human SRC homology 2
-  (SH2) and phosphotyrosine binding domains"].
+- p85 SH2/PTB captured on SH2-domain microarray [source: PMID:20624904 "virtually all human SRC homology 2 (SH2) and phosphotyrosine binding domains"].
 - Broad RTK/adaptor partner list (UniProt SUBUNIT): FGFR1-4, KIT, PDGFRA/B, ERBB3/4, CSF1R, MET,
   IRS1/2/4, GAB1, CBL/CBLB, LAT, CD28, ICOS, etc. Most are generic protein-binding GO rows.
 
@@ -45,15 +44,11 @@ Class IA PI3K regulatory subunit alpha. 724 aa. Family: PI3K p85 subunit family.
   cellular response to insulin; glucose homeostasis / GLUT4 glucose uptake.
 - GH signaling: "binding of IRS-1 to the 85-kDa regulatory subunit of PI 3'-kinase."
   [PMID:7782332] (GH, IFN-γ, LIF -> IRS1 tyrosine phosphorylation -> p85/PI3K).
-- Immune: NK cytotoxicity via DAP10 [PMID:16582911 "For full calcium release and cytotoxicity to
-  occur, both Grb2-Vav1 and p85 had" to bind DAP10]; TLR4 regulation via MyD88
-  [PMID:19289601 "MyD88 and p85 were shown previously to" co-immunoprecipitate]; ICOS costimulation /
-  Tfh differentiation [PMID:30523347 "required for p85 recruitment to ICOS and subsequent PI3K
-  activation"; "fails to support TFH" development]; B/T cell differentiation; IL-18 signaling.
+- Immune: NK cytotoxicity via DAP10 [source: PMID:16582911 "For full calcium release and cytotoxicity to occur, both Grb2-Vav1 and p85 had"] (to bind DAP10); TLR4 regulation via MyD88
+  [source: PMID:19289601 "MyD88 and p85 were shown previously to co-immunoprecipitate"]; ICOS costimulation /
+  Tfh differentiation [source: PMID:30523347 "required for p85 recruitment to ICOS and subsequent PI3K activation"] [source: PMID:30523347 "fails to support TFH development"]; B/T cell differentiation; IL-18 signaling.
 - ER stress / UPR: p85α interacts with XBP1 and increases its nuclear accumulation
-  [PMID:20348923 "transcriptional mediator of the unfolded protein response (UPR), in an" ER
-  stress-dependent manner; knockdown gives "ER stress-dependent accumulation of nuclear XBP-1,
-  decreased induction of UPR" target genes and increased apoptosis]. Drives the cluster of
+  [source: PMID:20348923 "transcriptional mediator of the unfolded protein response (UPR), in an"] [source: PMID:20348923 "ER stress-dependent accumulation of nuclear XBP-1, decreased induction of UPR"] (ER stress-dependent manner; knockdown gives) (target genes and increased apoptosis). Drives the cluster of
   XBP1-related BP annotations (nuclear import, transcription, RNA splicing, anti-apoptosis, UPR).
 - Cytoskeleton (BH domain / Rho-family GTPases): lamellipodium/filopodium assembly, stress-fiber,
   focal-adhesion disassembly, cell spreading (mostly ISS from mouse Pik3r1 / IEA).

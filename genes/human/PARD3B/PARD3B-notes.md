@@ -16,13 +16,13 @@ and the Swiss-Prot entry.
 - All IBA rows come from PTN001046835, the PAR3 family root that also contains
   PARD3, Bazooka and PAR-3. Hence IBA terms reflect family-level functions;
   aPKC-dependent ones need care because PARD3B lost the FXR/KR aPKC-binding motifs
-  [PMID:33565714 "In the case of vertebrate PARD3B, both the FXR and KR motifs are mutated"].
+  [source: PMID:33565714 "In the case of vertebrate PARD3B, both the FXR and KR motifs are mutated"].
 
 ### Experimentally established in human
-- Tight-junction localization [PMID:12459187 "Nevertheless PAR3beta, expressed intrinsically or extrinsically, localizes to the tight junctions"].
-- No PAR6/aPKC binding [PMID:12459187 "PAR3beta is incapable of binding to any isotypes of PAR6 or aPKC"]; but Gao 2002 reports isoform-differential Par6 binding [PMID:12234671]; Caco-2 co-IP negative [PMID:34815476].
+- Tight-junction localization [source: PMID:12459187 "Nevertheless PAR3beta, expressed intrinsically or extrinsically, localizes to the tight junctions"].
+- No PAR6/aPKC binding [source: PMID:12459187 "PAR3beta is incapable of binding to any isotypes of PAR6 or aPKC"]; but Gao 2002 reports isoform-differential Par6 binding [PMID:12234671]; Caco-2 co-IP negative [PMID:34815476].
 - INSC binding [PMID:16458856].
-- 14-3-3 binding via pSer-746 [PMID:15721295 "Here we show that Par3beta as well as Par3alpha interacts with 14-3-3 proteins in a phosphorylation-dependent manner."].
+- 14-3-3 binding via pSer-746 [source: PMID:15721295 "Here we show that Par3beta as well as Par3alpha interacts with 14-3-3 proteins in a phosphorylation-dependent manner."].
 - Required for single-lumen Caco-2 cyst formation [PMID:34815476].
 - LKB1 binding mapped with full-length human Par3L constructs; CRC cells [PMID:24859006, PMID:27908725].
 

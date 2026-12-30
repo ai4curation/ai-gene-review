@@ -13,18 +13,18 @@
 
 ## Import / precursor processing
 - Nuclear-encoded precursor with 32-aa N-terminal leader (4 arginines, no acidic residues); leader cleaved after import into the matrix.
-  - [PMID:6372096 "We have deduced the complete primary structure of the precursor of a human mitochondrial matrix enzyme, ornithine transcarbamylase (OTC)"]
-  - [PMID:6372096 "The amino-terminal leader peptide of OTC is 32 amino acids in length and contains four arginines but no acidic residues."]
+  - [source: PMID:6372096 "We have deduced the complete primary structure of the precursor of a human mitochondrial matrix enzyme, ornithine transcarbamylase (OTC)"]
+  - [source: PMID:6372096 "The amino-terminal leader peptide of OTC is 32 amino acids in length and contains four arginines but no acidic residues."]
 - Basic arginine residues in the leader are required for import and proteolytic cleavage.
-  - [PMID:3895227 "we demonstrate a critical role for one or more of the basic arginine residues in the leader peptide of the subunit precursor for the human mitochondrial matrix enzyme, ornithine transcarbamoylase"]
-  - [PMID:3895227 "The altered ornithine transcarbamoylase precursor failed to be taken up by intact mitochondria in vitro."]
+  - [source: PMID:3895227 "we demonstrate a critical role for one or more of the basic arginine residues in the leader peptide of the subunit precursor for the human mitochondrial matrix enzyme, ornithine transcarbamoylase"]
+  - [source: PMID:3895227 "The altered ornithine transcarbamoylase precursor failed to be taken up by intact mitochondria in vitro."]
 
 ## Enzyme activity / disease functional evidence
 - Missense mutations abolish/reduce OTC activity; expression in Cos1 cells confirms causality.
-  - [PMID:2556444 "the specific activity of mutant OTC was 100-fold lower than that of wild type"]
-  - [PMID:2556444 "Ornithine transcarbamylase (OTC) is an important enzyme in the detoxification of ammonia to urea, and its deficiency is the most common inborn error of ureagenesis in humans."]
-  - [PMID:8112735 "Predicted OTC activities of mutant OTC cDNAs ranged from 0% to 8.9% of the normal level"]
-  - [PMID:8112735 "The predicted enzyme activities account for the clinical phenotype of the disease."]
+  - [source: PMID:2556444 "the specific activity of mutant OTC was 100-fold lower than that of wild type"]
+  - [source: PMID:2556444 "Ornithine transcarbamylase (OTC) is an important enzyme in the detoxification of ammonia to urea, and its deficiency is the most common inborn error of ureagenesis in humans."]
+  - [source: PMID:8112735 "Predicted OTC activities of mutant OTC cDNAs ranged from 0% to 8.9% of the normal level"]
+  - [source: PMID:8112735 "The predicted enzyme activities account for the clinical phenotype of the disease."]
 
 ## OTC deficiency (OTCD; MONDO:0010703)
 - Most common urea cycle disorder; deficiency -> impaired citrulline synthesis -> hyperammonemia.

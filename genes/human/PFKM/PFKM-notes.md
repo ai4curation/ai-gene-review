@@ -5,14 +5,14 @@ UniProtKB: P08237. HGNC:8877. Muscle isoform of 6-phosphofructokinase (PFK-1), E
 ## Core biology (from UniProt P08237 + literature)
 
 - Catalyzes the committed, rate-limiting step of glycolysis: ATP-dependent phosphorylation of
-  D-fructose 6-phosphate to fructose 1,6-bisphosphate. [file:human/PFKM/PFKM-uniprot.txt "Catalyzes the phosphorylation of D-fructose 6-phosphate to fructose 1,6-bisphosphate by ATP, the first committing step of glycolysis."]
+  D-fructose 6-phosphate to fructose 1,6-bisphosphate. [source: file:human/PFKM/PFKM-uniprot.txt "Catalyzes the phosphorylation of D-fructose 6-phosphate to fructose 1,6-bisphosphate by ATP, the first committing step of glycolysis."]
 - Reaction: beta-D-fructose 6-phosphate + ATP = beta-D-fructose 1,6-bisphosphate + ADP + H+ (Rhea:16109, EC 2.7.1.11). Requires Mg2+ cofactor.
 - Allosteric enzyme: activated by ADP, AMP, or fructose 2,6-bisphosphate; inhibited by ATP or citrate.
-  [file:human/PFKM/PFKM-uniprot.txt "Allosterically activated by ADP, AMP, or fructose 2,6-bisphosphate, and allosterically inhibited by ATP or citrate."]
+  [source: file:human/PFKM/PFKM-uniprot.txt "Allosterically activated by ADP, AMP, or fructose 2,6-bisphosphate, and allosterically inhibited by ATP or citrate."]
 - Two-domain protein: N-terminal catalytic PFK domain 1 (res 2-390) and C-terminal regulatory PFK domain 2 (res 402-780); the C-terminal domain binds the F-2,6-BP allosteric activator.
 - Active enzyme is a tetramer built from three subunit types (PFKM/muscle, PFKL/liver, PFKP/platelet).
   Muscle = M4 homotetramer; erythrocytes = mixture M4, M3L, M2L2, ML3, L4. [PMID:6444721]
-- Cytoplasmic/cytosolic. [file:human/PFKM/PFKM-uniprot.txt "Cytoplasm"]
+- Cytoplasmic/cytosolic. [source: file:human/PFKM/PFKM-uniprot.txt "Cytoplasm"]
 
 ## Disease
 - Glycogen storage disease type VII (Tarui disease, MIM:232800): exercise intolerance, muscle cramps,

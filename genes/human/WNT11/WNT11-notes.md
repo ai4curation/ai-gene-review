@@ -2,8 +2,7 @@
 
 Human WNT11, a secreted lipid-modified Wnt-family ligand (signal peptide 1-24, CHAIN 25-354,
 palmitoleoylation Ser215; UniProt O96014). Wnt family (PTHR12027, PTN000246517). Binds Frizzled
-receptors [file:genes/human/WNT11/WNT11-uniprot.txt "Ligand for members of the frizzled family of
-seven"]. Prototypical non-canonical Wnt (PCP and Wnt/Ca2+-PKC); antagonizes canonical
+receptors [source: file:human/WNT11/WNT11-uniprot.txt "Ligand for members of the frizzled family of seven"]. Prototypical non-canonical Wnt (PCP and Wnt/Ca2+-PKC); antagonizes canonical
 beta-catenin signaling.
 
 ## Core molecular function
@@ -12,8 +11,7 @@ beta-catenin signaling.
 
 ## Biology
 - **Non-canonical / anti-canonical.** WNT11 activates PKC and antagonizes canonical beta-catenin
-  signaling [PMID:20103596 "Wnt11 antagonized the canonical β-catenin signaling by promoting
-  phosphorylation of β-catenin via PKC activation"] (GO:0090090 negative regulation of canonical
+  signaling [source: PMID:20103596 "Wnt11 antagonized the canonical β-catenin signaling by promoting phosphorylation of β-catenin via PKC activation"] (GO:0090090 negative regulation of canonical
   Wnt signaling, IMP). Planar-cell-polarity (GO:0060071, NAS) and Wnt/Ca2+ modulating
   (GO:0007223, NAS) pathways are its core non-canonical outputs.
 - **Cardiac/gastrulation.** Heart field specification, atrial/ventricular septum development

@@ -19,8 +19,7 @@ fails specifically in the liver/polarized cells where LDLRAP1 is the dominant ad
 
 ## Key evidence (provenance)
 
-- [PMID:12221107 "ARH is a modular adaptor protein that interacts with the LDL receptor,
-  clathrin, and AP-2", abstract]:
+- "ARH is a modular adaptor protein that interacts with the LDL receptor, clathrin, and AP-2" (PMID:12221107) (abstract):
   - PTB→LDLR NPVY: "The phosphotyrosine binding domain of ARH interacted with the
     internalization sequence (NPVY) in the cytoplasmic tail of LDLR in a
     sequence-specific manner."
@@ -30,8 +29,7 @@ fails specifically in the liver/polarized cells where LDLRAP1 is the dominant ad
     bound the beta(2)-adaptin subunit of AP-2."
   - adaptor model: "ARH functions as an adaptor protein that couples LDLR to the
     endocytic machinery."
-- [PMID:15728179 "Functional dissection of an AP-2 beta2 appendage-binding sequence
-  within the autosomal recessive hypercholesterolemia protein", abstract]: maps the
+- "Functional dissection of an AP-2 beta2 appendage-binding sequence within the autosomal recessive hypercholesterolemia protein" (PMID:15728179) (abstract): maps the
   AP-2 β2-appendage-binding sequence; source of the GO:0035615 clathrin-cargo adaptor
   activity IDA.
 - UniProt Q5SW96 CC:FUNCTION: "Adapter protein (clathrin-associated sorting protein

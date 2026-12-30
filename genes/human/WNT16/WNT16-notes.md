@@ -25,10 +25,7 @@
     activated in osteoblasts is both canonical and non-canonical"].
   - Non-canonical: in primary human epidermal keratinocytes WNT16B did NOT stabilise
     beta-catenin or activate LEF/TCF reporters, but activated the JNK cascade
-    [PMID:17200136 "Cellular expression of WNT16B neither stabilised beta-catenin nor activated
-    the lymphoid enhancer factor or T-cell factor transcriptional reporter ... WNT16B activated
-    the Jun-N-terminal kinase cascade suggesting the activation of a non-canonical WNT signalling
-    pathway"].
+    [source: PMID:17200136 "Cellular expression of WNT16B neither stabilised beta-catenin nor activated the lymphoid enhancer factor or T-cell factor transcriptional reporter ... WNT16B activated the Jun-N-terminal kinase cascade suggesting the activation of a non-canonical WNT signalling pathway"].
   - Senescence: WNT16B is overexpressed in replicative/stress/oncogene-induced senescence,
     is required for p21(WAF1) transactivation, and regulates the PI3K/AKT pathway
     [PMID:19951988].

@@ -8,20 +8,15 @@ threonine protease chemistry.
 Evidence summary:
 
 - The eukaryotic 26S proteasome contains a 20S core particle of 28 subunits capped
-  by 19S regulatory particles [PMID:23495936 "barrel-shaped proteolytic 20S core
-  particle (CP) of 28 subunits"].
+  by 19S regulatory particles [source: PMID:23495936 "barrel-shaped proteolytic 20S core particle (CP) of 28 subunits"].
 - The 20S core has alpha outer rings and beta inner rings; beta1, beta2, and beta5
-  contain the proteolytic active sites [PMID:23495936 "The β1, β2, and β5 subunits
-  contain the proteolytic active sites"].
+  contain the proteolytic active sites [source: PMID:23495936 "The β1, β2, and β5 subunits contain the proteolytic active sites"].
 - Human structural studies of the 20S proteasome support the assembled complex context
-  for PSMA1 [PMID:27493187 "native human 20S proteasome was determined at an
-  unprecedented resolution of 1.8 angstroms"].
+  for PSMA1 [source: PMID:27493187 "native human 20S proteasome was determined at an unprecedented resolution of 1.8 angstroms"].
 - Proteasomes are found in cytoplasmic and nuclear contexts, including clastosomes
-  enriched for 19S and 20S proteasomes [PMID:12181345 "proteolytically active 20S
-  core and the 19S regulatory complexes"].
+  enriched for 19S and 20S proteasomes [source: PMID:12181345 "proteolytically active 20S core and the 19S regulatory complexes"].
 - AKIRIN2 binds fully assembled 20S proteasomes and mediates nuclear import, supporting
-  nuclear active-location annotations for proteasome subunits [PMID:34711951 "directly
-  bind to fully assembled 20S proteasomes to mediate their nuclear import"].
+  nuclear active-location annotations for proteasome subunits [source: PMID:34711951 "directly bind to fully assembled 20S proteasomes to mediate their nuclear import"].
 
 Curation decisions:
 

@@ -4,15 +4,15 @@ UniProt: **P31641** (SC6A6_HUMAN). HGNC:11052. Taxon: Homo sapiens (9606). 620 a
 
 ## Identity and family
 
-- RecName: **Sodium- and chloride-dependent taurine transporter**; AltName: Solute carrier family 6 member 6; Taurine transporter (**TauT**) [file:human/SLC6A6/SLC6A6-uniprot.txt "RecName: Full=Sodium- and chloride-dependent taurine transporter"].
-- Belongs to the **sodium:neurotransmitter symporter (SNF) (TC 2.A.22) family. SLC6A6 subfamily** [file:human/SLC6A6/SLC6A6-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF)"].
+- RecName: **Sodium- and chloride-dependent taurine transporter**; AltName: Solute carrier family 6 member 6; Taurine transporter (**TauT**) [source: file:human/SLC6A6/SLC6A6-uniprot.txt "RecName: Full=Sodium- and chloride-dependent taurine transporter"].
+- Belongs to the **sodium:neurotransmitter symporter (SNF) (TC 2.A.22) family. SLC6A6 subfamily** [source: file:human/SLC6A6/SLC6A6-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF)"].
 - 12 transmembrane helices confirmed by cryo-EM (TOPO_DOM/TRANSMEM 1..620, N- and C-termini cytoplasmic). Na+, Cl−, and taurine binding sites mapped near TM1/TM6/TM8 residues (G57, F58, N63, Y138, F300, S301, S402, E406, etc.).
 
 ## Core molecular function and mechanism
 
-- **Mediates sodium- and chloride-dependent transport of taurine** [file:human/SLC6A6/SLC6A6-uniprot.txt "Mediates sodium- and chloride-dependent transport of taurine,"]. Stoichiometry Na+/Cl−/taurine = 2:1:1 [PMID:8010975 "The Na+/Cl-/taurine stoichiometry for the cloned transporter is 2:1:1."].
+- **Mediates sodium- and chloride-dependent transport of taurine** [source: file:human/SLC6A6/SLC6A6-uniprot.txt "Mediates sodium- and chloride-dependent transport of taurine,"]. Stoichiometry Na+/Cl−/taurine = 2:1:1 [source: PMID:8010975 "The Na+/Cl-/taurine stoichiometry for the cloned transporter is 2:1:1."].
 - Catalytic reaction (RHEA:71223): taurine(out) + chloride(out) + 2 Na(+)(out) = taurine(in) + chloride(in) + 2 Na(+)(in) [file:human/SLC6A6/SLC6A6-uniprot.txt].
-- Also transports, with lower affinity, **beta-alanine, hypotaurine and GABA (4-aminobutanoate)** [file:human/SLC6A6/SLC6A6-uniprot.txt "Can also mediate transport of beta-alanine, hypotaurine and"]. Substrate specificity: taurine and other beta-amino acids incl. beta-alanine; high affinity for taurine (KM ~6 µM) [PMID:8010975 "The transporter is specific for taurine and other beta-amino acids,"]. RPE clone: taurine, beta-alanine and GABA compete for uptake; alpha-alanine and AIB do not [PMID:8654117 "beta-alanine and gamma-amino-n-butyric acid at 100 microM inhibited the uptake"].
+- Also transports, with lower affinity, **beta-alanine, hypotaurine and GABA (4-aminobutanoate)** [source: file:human/SLC6A6/SLC6A6-uniprot.txt "Can also mediate transport of beta-alanine, hypotaurine and"]. Substrate specificity: taurine and other beta-amino acids incl. beta-alanine; high affinity for taurine (KM ~6 µM) [source: PMID:8010975 "The transporter is specific for taurine and other beta-amino acids,"]. RPE clone: taurine, beta-alanine and GABA compete for uptake; alpha-alanine and AIB do not [source: PMID:8654117 "beta-alanine and gamma-amino-n-butyric acid at 100 microM inhibited the uptake"].
 - KM for taurine: 5.9 µM (PMID:8010975), 2 µM (PMID:8654117), 3.8 µM (PMID:31903486), 7.62 µM (PMID:41269860). Uniformly high-affinity, low-µM.
 - Intestinal TauT: **Na+- and Cl−-dependent, high-affinity, low-capacity transporter of taurine and beta-alanine** [source: PMID:19074966 "TauT (SLC6A6) is a Na(+)- and Cl(-)-dependent, high-affinity, low-capacity transporter of taurine and beta-alanine;"].
 
@@ -20,7 +20,7 @@ Note on GO term choice: GOA carries both **GO:0005369 taurine:sodium symporter a
 
 ## Subcellular location
 
-- **Cell membrane (plasma membrane); multi-pass** [file:human/SLC6A6/SLC6A6-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane"]. IDA plasma membrane from patient-mutation and proteomic studies (PMID:31345061, PMID:31903486, PMID:28112518).
+- **Cell membrane (plasma membrane); multi-pass** [source: file:human/SLC6A6/SLC6A6-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane"]. IDA plasma membrane from patient-mutation and proteomic studies (PMID:31345061, PMID:31903486, PMID:28112518).
 - **Mitochondrion inner membrane** — newly reported: SLC6A6 also localizes to mitochondria and imports taurine for mt-tRNA modification [source: PMID:41652173 "we show that SLC6A6, but not exogenous taurine, is essential for mitochondrial metabolism and cancer cell growth. We discover that SLC6A6 also localizes to mitochondria and imports taurine for mitochondrial transfer RNA modifications."]. PKA phosphorylation at Ser-21/Ser-25 promotes plasma-membrane localization while inhibiting mitochondrial localization; N-terminal MTS (1–41) targets mitochondria.
 - Epithelial polarity: in placental syncytiotrophoblast TAUT is **primarily localized in the syncytiotrophoblast microvillous plasma membrane (MVM)** — maternal-facing/apical [source: PMID:15166008 "TAUT was primarily localized in the syncytiotrophoblast microvillous plasma membrane (MVM)."]. In human fetal RPE, TAUT quantified on both apical and basolateral surfaces (PMID:31791063 QTAP of apical vs basolateral membranes).
 
@@ -30,7 +30,7 @@ Note on GO term choice: GOA carries both **GO:0005369 taurine:sodium symporter a
 
 ## Physiology and disease
 
-- Loss of function causes **Hypotaurinemic retinal degeneration and cardiomyopathy (HTRDC, MIM:145350)**, autosomal recessive: low plasma taurine, childhood-onset progressive retinal degeneration, cardiomyopathy [file:human/SLC6A6/SLC6A6-uniprot.txt "Hypotaurinemic retinal degeneration and cardiomyopathy (HTRDC)"].
+- Loss of function causes **Hypotaurinemic retinal degeneration and cardiomyopathy (HTRDC, MIM:145350)**, autosomal recessive: low plasma taurine, childhood-onset progressive retinal degeneration, cardiomyopathy [source: file:human/SLC6A6/SLC6A6-uniprot.txt "Hypotaurinemic retinal degeneration and cardiomyopathy (HTRDC)"].
 - Biallelic SLC6A6 mutation linked to early retinal degeneration; variant A78E severely decreases taurine transport in patient cells [PMID:31345061 title].
 - Variant G399V; taurine supplementation treats retinal degeneration and cardiomyopathy in a consanguineous family [PMID:31903486 title].
 - Taurine is the most abundant amino acid in human placenta; TauT knockdown compromises trophoblast differentiation and increases apoptosis under inflammatory cytokine [source: PMID:23519128 "Trophoblast differentiation was compromised in TauT-deficient cells, and susceptibility of these cells to an inflammatory cytokine that is elevated in FGR was increased, evidenced by elevated levels of apoptosis."].
@@ -41,7 +41,7 @@ Note on GO term choice: GOA carries both **GO:0005369 taurine:sodium symporter a
 
 - Stimulated by thyrotropin (TSH) via cAMP in thyroid (FRTL-5) cells [source: PMID:8382624 "The taurine uptake in FRTL-5 cells appears to be regulated by thyrotropin through cAMP."].
 - Stimulated by hypertonic stress (osmoregulation; by similarity); inhibited by GABA, hypotaurine, beta-alanine and various sulfonate analogs; down-regulated by Ser-322 phosphorylation (by similarity) and by PKC activation / NO in placenta.
-- Induction regulated by NFAT5 (tonicity-responsive), which regulates mitochondrial function of SLC6A6 [file:human/SLC6A6/SLC6A6-uniprot.txt "Expression is regulated by NFAT5"].
+- Induction regulated by NFAT5 (tonicity-responsive), which regulates mitochondrial function of SLC6A6 [source: file:human/SLC6A6/SLC6A6-uniprot.txt "Expression is regulated by NFAT5"].
 
 ## Annotation-review reasoning highlights
 

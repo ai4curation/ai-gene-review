@@ -39,9 +39,7 @@ The raw prey output contains accession-level protein-group rows for YWHAB isofor
 P63104 plus the unreviewed truncated YWHAZ fragment E7ESK7. These rows do not establish
 isoform-specific detection, isoform-exclusive biology, or another 14-3-3 gene.
 hu.MAP3.0 integrates BioPlex
-with other proteomic inputs and states: [PMID:40425816, "We also identify LNP1, an
-uncharacterized protein, as associated with members of the 14-3-3 complex
-(huMAP3_06971.1)."]
+with other proteomic inputs and states: [source: PMID:40425816 "We also identify LNP1, an uncharacterized protein, as associated with members of the 14-3-3 complex (huMAP3_06971.1)."]
 
 hu.MAP3.0 assigns LNP1-YWHAE a high integrated score and models a phosphoserine-bound
 interface, but the paper frames its uncharacterized-protein analyses as testable
@@ -50,9 +48,7 @@ Portal cluster should not be interpreted as one stable stoichiometric complex.
 
 There is also a residue-numbering ambiguity that must remain unresolved. Current
 A1A4G5 residues 110-115 are `KFSESF`, with serines at 112 and 114. The hu.MAP3.0 paper
-says: [PMID:40425816, "LNP1 has a known phosphoserine site at Ser114 (Ochoa et al,
-2020) in a motif reminiscent of 14-3-3 binding (KFpSESF vs RXY/FXpSXP (Yaffe et al,
-1997))."] The written `KFpSESF` motif places the phosphate on current Ser112, not
+says: [source: PMID:40425816 "LNP1 has a known phosphoserine site at Ser114 (Ochoa et al, 2020) in a motif reminiscent of 14-3-3 binding (KFpSESF vs RXY/FXpSXP (Yaffe et al, 1997))."] The written `KFpSESF` motif places the phosphate on current Ser112, not
 Ser114. No site-specific mechanism should be asserted until the underlying
 phosphoproteomic mapping is reconciled experimentally.
 
@@ -60,8 +56,7 @@ phosphoproteomic mapping is reconciled experimentally.
 
 PLATO screened a ribosome-displayed human ORFeome against GST-LYN and then tested
 selected candidates in HEK293T lysates. The paper describes the relevant validation
-strategy as follows: [PMID:23503679, "GSTLYN precipitation and western blot analysis
-confirmed binding for five of seven novel candidates tested (Figure 2c)."] The
+strategy as follows: [source: PMID:23503679 "GSTLYN precipitation and western blot analysis confirmed binding for five of seven novel candidates tested (Figure 2c)."] The
 paper's Figure 2c visibly labels LNP1 and shows its GST-LYN pulldown validation, and
 BioGRID interaction 868526 maps the prey to A1A4G5/NP3. The specific term GO:1990782
 protein tyrosine kinase binding is therefore preferable to generic protein binding.
@@ -90,15 +85,10 @@ provisional to make a core location or to infer where the reported interactions 
 ## NUP98 fusion boundary
 
 The best-established biology involving the name LNP1 concerns rare NUP98 fusions, not
-the wild-type protein. The original molecular report states: [PMID:18603550, "In a case
-of acute myeloid leukemia we report molecular cytogenetic findings of a
-t(3;11)(q12;p15), characterized as a new NUP98 translocation rearranging with
-LOC348801 at chromosome 3."] The current UniProt disease note also restricts the claim
+the wild-type protein. The original molecular report states: [source: PMID:18603550 "In a case of acute myeloid leukemia we report molecular cytogenetic findings of a t(3;11)(q12;p15), characterized as a new NUP98 translocation rearranging with LOC348801 at chromosome 3."] The current UniProt disease note also restricts the claim
 to a chromosomal translocation with NUP98.
 
-A later mechanistic study found: [PMID:34903620, "We also show that three additional
-leukemia-associated NUP98 FOs (NUP98-PRRX1, NUP98-KDM5A, and NUP98-LNP1) form nuclear
-puncta and transform hematopoietic cells."] These are properties of NUP98::LNP1 fusion
+A later mechanistic study found: [source: PMID:34903620 "We also show that three additional leukemia-associated NUP98 FOs (NUP98-PRRX1, NUP98-KDM5A, and NUP98-LNP1) form nuclear puncta and transform hematopoietic cells."] These are properties of NUP98::LNP1 fusion
 oncoprotein constructs. They do not support annotations of wild-type LNP1 for nuclear
 puncta, phase separation, transcriptional control, transformation, or leukemia.
 

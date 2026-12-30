@@ -11,31 +11,20 @@ and PMC. Nothing here is provider output.
 PROSITE-ProRule:PRU00214) and a C-terminal helical domain that UniProt records as
 "Required and sufficient for interaction with BAG6" (residues 96–138,
 ECO:0000269|PubMed:25535373, PubMed:25713138). Named GdX when first cloned as an
-X-linked housekeeping gene whose product resembles ubiquitin [PMID:2829204,
-"Residues 1-74 of GdX show 43% identity to ubiquitin, a highly conserved 76 amino acid
-protein."]. It is the mammalian homolog of yeast Get5 [PMID:34887561, "bridging factors
-Get4, Ubl4a and Bag6"].
+X-linked housekeeping gene whose product resembles ubiquitin [source: PMID:2829204 "Residues 1-74 of GdX show 43% identity to ubiquitin, a highly conserved 76 amino acid protein."]. It is the mammalian homolog of yeast Get5 [source: PMID:34887561 "bridging factors Get4, Ubl4a and Bag6"].
 
 ## Core: the SGTA-docking subunit of the BAG6 complex
 
 - The heterotrimer. BAG6 affinity-purified from reticulocyte lysate brought down an
-  ~18 kDa and a ~35 kDa protein identified as UBL4A and TRC35/GET4 [PMID:20676083,
-  "Bat3 affinity purified from reticulocyte lysate co-purified with proteins of ~18 kD
-  and 35 kD"]. Architecture: BAG6's C terminus has separate binding sites for GET4 and
-  UBL4A [PMID:25535373, "both TRC35 and Ubl4A have distinct C-terminal binding sites on
-  Bag6 defining a minimal Bag6 complex"]; the UBL4A C-terminal domain (TUGS) is tethered
+  ~18 kDa and a ~35 kDa protein identified as UBL4A and TRC35/GET4 [source: PMID:20676083 "Bat3 affinity purified from reticulocyte lysate co-purified with proteins of ~18 kD and 35 kD"]. Architecture: BAG6's C terminus has separate binding sites for GET4 and
+  UBL4A [source: PMID:25535373 "both TRC35 and Ubl4A have distinct C-terminal binding sites on Bag6 defining a minimal Bag6 complex"]; the UBL4A C-terminal domain (TUGS) is tethered
   to the BAG6 "BAGS"/mock-BAG domain, solved crystallographically [PMID:25713138].
   Cryo-EM of the metazoan pre-targeting complex places the BAG6–UBL4A module as a
-  platform projecting from GET4 on GET3 [PMID:34887561, "These interactions may position
-  the platform to maximize Ubl4a accessibility for SGTA recruitment."].
+  platform projecting from GET4 on GET3 [source: PMID:34887561 "These interactions may position the platform to maximize Ubl4a accessibility for SGTA recruitment."].
 - The UBL domain binds SGTA, not ubiquitin-binding domains. NMR and pulldowns show the
   UBL4A UBL binds the SGTA N-terminal domain directly and specifically, and is a
-  "type IIb" UBL that does not bind CUE or UBA domains [PMID:23246001, "A representative
-  of the type IIb class is found in Ubl4A, which does not bind either CUE or UBA
-  domains."; "These results suggest that SGTA interacts with the Bag6 complex in cells
-  likely through Ubl4A."]. Independently restated as a direct, dynamic interaction
-  [PMID:24424410, "the interaction of Bag6 with SGTA is facilitated by Ubl4A as the
-  latter binds directly to SGTA in a highly dynamic manner"].
+  "type IIb" UBL that does not bind CUE or UBA domains [source: PMID:23246001 "A representative of the type IIb class is found in Ubl4A, which does not bind either CUE or UBA domains."] [source: PMID:23246001 "These results suggest that SGTA interacts with the Bag6 complex in cells likely through Ubl4A."]. Independently restated as a direct, dynamic interaction
+  [source: PMID:24424410 "the interaction of Bag6 with SGTA is facilitated by Ubl4A as the latter binds directly to SGTA in a highly dynamic manner"].
 - Function in targeting. The three-protein complex "bridges the SGTA-TRC40 interaction
   via Ubl4A and TRC35, respectively" [PMID:28104892]. The purified minimal complex
   transfers a tail-anchored client from SGTA to TRC40 [PMID:25535373], and the UBL4A
@@ -54,21 +43,17 @@ than chaperone binding and (wrongly, see below) ubiquitin-like transferase activ
   retrotranslocated polypeptides soluble en route to the proteasome [PMID:21636303,
   abstract only in cache]. UBL4A itself is ubiquitinated by gp78 on Lys48 and
   deubiquitinated by USP13; forcing ubiquitination (Ub-UBL4A fusion) slows degradation of
-  the ERAD substrate TCRalpha [PMID:24424410, "Moreover, expression of Ub-Ubl4A also
-  significantly reduced the rate of TCRα degradation"]. That is a regulatory input on the
+  the ERAD substrate TCRalpha [source: PMID:24424410 "Moreover, expression of Ub-Ubl4A also significantly reduced the rate of TCRα degradation"]. That is a regulatory input on the
   complex, and is the reason the review keeps an ERAD row and the membrane row (see
   next) rather than treating UBL4A as purely cytosolic.
 - Membrane association is ER, and indirect. The UBL4A–BAG6 complex was purified from an
   ER-enriched membrane fraction, with the tether attributed to BAG6 binding gp78
-  [PMID:23246001, "the association of Ubl4A with the membrane is mediated by Bag6 binding
-  to gp78"]. UBL4A has no transmembrane segment, so the bare `GO:0016020` row was
+  [source: PMID:23246001 "the association of Ubl4A with the membrane is mediated by Bag6 binding to gp78"]. UBL4A has no transmembrane segment, so the bare `GO:0016020` row was
   MODIFYed to ER membrane (the same replacement the BAG6 review uses for the row from
   this paper), not to a cytoplasmic-side term: this is a sub-pool recruited through a
   ligase, not stable tethering of the whole protein.
 - Nuclear pool. UBL4A and GET4 move into the nucleus with BAG6 after DNA damage
-  [PMID:23723067 (abstract only), "UBL4A and GET4 translocate to the nucleus upon DNA
-  damage and appear to play redundant roles in cell killing, as depletion of either one
-  has no effect but co-depletion leads to resistance."]. Kept non-core.
+  [source: PMID:23723067 "UBL4A and GET4 translocate to the nucleus upon DNA damage and appear to play redundant roles in cell killing, as depletion of either one has no effect but co-depletion leads to resistance."] (abstract only). Kept non-core.
 
 ## Two removals
 
@@ -77,8 +62,7 @@ modification process (TAS), both from PMID:2829204. That paper cloned GdX and re
 sequence similarity to ubiquitin; it proposes no enzymatic activity. UBL4A has no
 catalytic domain, no free ubiquitin-like C-terminal glycine (the UBL domain is followed
 by the BAG6-binding domain), and is explicitly described as having none of this activity
-[PMID:27998771, "Ubiquitin-like protein Ubl4A is a small, multi-functional protein with
-no ubiquitination activity."]. These rows read "resembles ubiquitin" as "conjugates
+[source: PMID:27998771 "Ubiquitin-like protein Ubl4A is a small, multi-functional protein with no ubiquitination activity."]. These rows read "resembles ubiquitin" as "conjugates
 ubiquitin-like proteins". Recorded as a MISCITED reference review on PMID:2829204.
 
 ## Claims examined and not annotated

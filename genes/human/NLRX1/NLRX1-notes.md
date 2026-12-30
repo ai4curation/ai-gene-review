@@ -16,7 +16,7 @@ Core/established functions:
 1. Negative regulation of MAVS-mediated (RIG-I/RLH) antiviral signaling. NLRX1 localizes
    to the mitochondrial outer membrane and interacts with MAVS, inhibiting the virus-induced
    RIG-I-like-helicase-MAVS interaction and dampening type I interferon induction
-   [PMID:18200010 "human NLRX1 ... localizes to the mitochondrial outer membrane and interacts with MAVS. Expression of NLRX1 results in the potent inhibition of RLH- and MAVS-mediated interferon-beta promoter activity and in the disruption of virus-induced RLH-MAVS interactions. Depletion of NLRX1 ... promotes virus-induced type I interferon production"].
+   [source: PMID:18200010 "human NLRX1 ... localizes to the mitochondrial outer membrane and interacts with MAVS. Expression of NLRX1 results in the potent inhibition of RLH- and MAVS-mediated interferon-beta promoter activity and in the disruption of virus-induced RLH-MAVS interactions. Depletion of NLRX1 ... promotes virus-induced type I interferon production"].
 2. Promotion of autophagy via TUFM. NLRX1 binds the mitochondrial elongation factor TUFM,
    which in turn recruits the autophagy proteins ATG5-ATG12 (ATG16L1), linking NLRX1 to
    autophagy induction and modulation of type I IFN [UniProt FUNCTION; PMID:22749352
@@ -28,7 +28,7 @@ Core/established functions:
 3. Regulation of MAVS-dependent NLRP3 inflammasome activation / attenuation of apoptosis
    and inflammation. NLRX1 inhibits MAVS-dependent NLRP3 inflammasome activation, reducing
    IL-1beta/IL-18/IL-6 and apoptosis (shown in myocardial ischemia)
-   [PMID:27393910 "NLRX1 ... regulated MAVS-dependent NLRP3 inflammasome activation ... NLRX1 overexpression significantly inhibited hypoxia-induced up-regulation of MAVS, NLRP3 and Caspase-1 expression"].
+   [source: PMID:27393910 "NLRX1 ... regulated MAVS-dependent NLRP3 inflammasome activation ... NLRX1 overexpression significantly inhibited hypoxia-induced up-regulation of MAVS, NLRP3 and Caspase-1 expression"].
 4. ROS and NF-kB/JNK modulation. NLRX1 has no inhibitory function on NF-kB itself but
    amplifies NF-kB and JNK signaling through ROS production [UniProt FUNCTION; PMID:18219313].
    Note the GOA carries an IBA "negative regulation of canonical NF-kappaB signal transduction"

@@ -17,8 +17,7 @@ Sources read:
 - No PubMed searches were needed beyond the cached set; no deep-research file.
 
 Key findings:
-- NPRL2 Arg-78 is GATOR1's arginine finger [PMID:30651352 "a critical residue on Nprl2, Arg-78, is the arginine
-  finger that carries out GATOR1's GAP function"]; core MF GTPase activator activity, in GATOR1, at the lysosomal
+- NPRL2 Arg-78 is GATOR1's arginine finger [source: PMID:30651352 "a critical residue on Nprl2, Arg-78, is the arginine finger that carries out GATOR1's GAP function"]; core MF GTPase activator activity, in GATOR1, at the lysosomal
   membrane.
 - Off-switches: GATOR2/UBE2D3 ubiquitination of NPRL2 with leucine [PMID:36528027]; PRMT1 methylation of NPRL2
   with SAM [PMID:38006878].

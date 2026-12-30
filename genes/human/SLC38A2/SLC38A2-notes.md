@@ -9,9 +9,9 @@ pH-sensitive, Li+-intolerant symporter of small **neutral** amino acids, with a 
 Na+:amino-acid stoichiometry. It is the molecular correlate of the classic, adaptively
 regulated "System A" activity.
 
-- [PMID:10930503 "hATA2 mediates Na+-dependent transport of alpha-(methylamino)isobutyric acid, a specific model substrate for system A. The transporter is specific for neutral amino acids. It is pH-sensitive and Li+-intolerant. The Na+:amino acid stoichiometry is 1:1."]
-- [PMID:10930503 "hATA2-specific mRNA is ubiquitously expressed in human tissues."]
-- UniProt CC:FUNCTION: [file:human/SLC38A2/SLC38A2-uniprot.txt "Symporter that cotransports neutral amino acids and sodium ions from the extracellular to the intracellular side of the cell membrane"]
+- [source: PMID:10930503 "hATA2 mediates Na+-dependent transport of alpha-(methylamino)isobutyric acid, a specific model substrate for system A. The transporter is specific for neutral amino acids. It is pH-sensitive and Li+-intolerant. The Na+:amino acid stoichiometry is 1:1."]
+- [source: PMID:10930503 "hATA2-specific mRNA is ubiquitously expressed in human tissues."]
+- UniProt CC:FUNCTION: [source: file:human/SLC38A2/SLC38A2-uniprot.txt "Symporter that cotransports neutral amino acids and sodium ions from the extracellular to the intracellular side of the cell membrane"]
 
 Substrates (UniProt CATALYTIC ACTIVITY, each as `AA(in) + Na(+)(in) = AA(out) + Na(+)(out)`,
 ECO:0000250 from mouse Q9JHE5): Ala, Gly, Ser, Pro, Met, His, Asn, Gln, Thr, and weakly
@@ -23,18 +23,18 @@ cycle).
 ## Localization and regulation
 - Plasma membrane (multi-pass), with an intracellular reserve pool in the TGN/endosomes;
   insulin recruits SNAT2 to the PM. Enriched in the somatodendritic compartment of neurons;
-  at the axonal shaft but excluded from the nerve terminal. [file:human/SLC38A2/SLC38A2-uniprot.txt "Insulin promotes recruitment to the plasma membrane from a pool localized in the trans-Golgi network or endosomes."]
+  at the axonal shaft but excluded from the nerve terminal. [source: file:human/SLC38A2/SLC38A2-uniprot.txt "Insulin promotes recruitment to the plasma membrane from a pool localized in the trans-Golgi network or endosomes."]
 - Adaptively upregulated by **amino-acid starvation** (ATF4/AARE transcription + eIF2alpha-P
   / IRES cap-independent translation) and by **hypertonic (osmotic) stress** (cell-volume
-  recovery). [PMID:16621798 "Both a starvation-dependent and a hypertonic increase of system A transport activity are due to the induction of SNAT2, the ubiquitous member of SLC38 family."]
-- [PMID:15922329 "the up-regulation of SNAT2 is essential for the rapid restoration of cell volume after hypertonic stress."]
+  recovery). [source: PMID:16621798 "Both a starvation-dependent and a hypertonic increase of system A transport activity are due to the induction of SNAT2, the ubiquitous member of SLC38 family."]
+- [source: PMID:15922329 "the up-regulation of SNAT2 is essential for the rapid restoration of cell volume after hypertonic stress."]
 - Turnover controlled by NEDD4L (UniProt PTM) and by RNF5 ubiquitination under ER stress
-  [PMID:25759021 "We identify regulation of the L-glutamine carrier proteins SLC1A5 and SLC38A2 (SLC1A5/38A2) by the ubiquitin ligase RNF5."].
+  [source: PMID:25759021 "We identify regulation of the L-glutamine carrier proteins SLC1A5 and SLC38A2 (SLC1A5/38A2) by the ubiquitin ligase RNF5."].
 
 ## Physiological contexts (non-core / pleiotropic)
 - Placental maternal-fetal amino-acid supply (By similarity); BBB amino-acid transport;
   glutamine supply for the neuronal glutamine/glutamate cycle; muscle (sarcolemma);
-  mediator of arsenite-induced ER stress via glutamine/mTOR [PMID:22215663 "SNAT2 expression and activity are up-regulated by arsenite, in a manner dependent on activating transcription factor 4 (ATF4)"].
+  mediator of arsenite-induced ER stress via glutamine/mTOR [source: PMID:22215663 "SNAT2 expression and activity are up-regulated by arsenite, in a manner dependent on activating transcription factor 4 (ATF4)"].
 
 ## Review decisions (summary)
 - ACCEPT: all neutral-AA / Na+-symporter MF and the corresponding neutral-AA import BP terms,

@@ -10,13 +10,8 @@ CAT-3 / hCAT-3 is a **sodium-independent facilitative uniporter** ("system y+") 
 mediates uptake of **cationic (basic) L-amino acids** — L-arginine, L-lysine, L-ornithine —
 by passive, electrogenic facilitated diffusion.
 
-- [PMID:11591158 "hCAT-3 is glycosylated and localized to the plasma membrane. Transport
-  studies in Xenopus laevis oocytes revealed that hCAT-3 is selective for cationic L-amino
-  acids and exhibits a maximal transport activity similar to other CAT proteins."]
-- UniProt CC FUNCTION: [file:human/SLC7A3/SLC7A3-uniprot.txt "Uniporter that mediates the
-  uptake of cationic L-amino acids such as L-arginine, L-lysine and L-ornithine
-  (PubMed:11591158). The transport is sodium ions- and pH-independent, moderately trans-
-  stimulated and is mediated by passive diffusion"].
+- [source: PMID:11591158 "hCAT-3 is glycosylated and localized to the plasma membrane. Transport studies in Xenopus laevis oocytes revealed that hCAT-3 is selective for cationic L-amino acids and exhibits a maximal transport activity similar to other CAT proteins."]
+- UniProt CC FUNCTION: [source: file:human/SLC7A3/SLC7A3-uniprot.txt "Uniporter that mediates the uptake of cationic L-amino acids such as L-arginine, L-lysine and L-ornithine (PubMed:11591158). The transport is sodium ions- and pH-independent, moderately trans- stimulated and is mediated by passive diffusion"].
 - UniProt CATALYTIC ACTIVITY (ECO:0000269|PubMed:11591158): L-arginine(in)=L-arginine(out)
   RHEA:32143, CHEBI:32682; L-lysine(in)=L-lysine(out) RHEA:70935, CHEBI:32551;
   L-ornithine(in)=L-ornithine(out) RHEA:71199, CHEBI:46911.
@@ -36,23 +31,16 @@ CHEBI:32551, L-ornithine CHEBI:46911.
 
 Originally CAT-3 was described as neuron-specific in adult rat/mouse brain, but human
 hCAT-3 has a much wider distribution:
-- [PMID:11591158 "Human CAT-3 expression is not restricted to the brain, in fact, by far
-  the highest expression was found in thymus. Also in other peripheral tissues, hCAT-3
-  expression was equal to or higher than in most brain regions, suggesting that hCAT-3 is
-  not a neuron-specific transporter."]
+- [source: PMID:11591158 "Human CAT-3 expression is not restricted to the brain, in fact, by far the highest expression was found in thymus. Also in other peripheral tissues, hCAT-3 expression was equal to or higher than in most brain regions, suggesting that hCAT-3 is not a neuron-specific transporter."]
 - UniProt TISSUE SPECIFICITY: highest in thymus, uterus, testis; lower in brain, mammary
   gland, prostate, salivary gland, fetal spleen; in brain highest in thalamus, hippocampus,
   amygdala [file:human/SLC7A3/SLC7A3-uniprot.txt].
-- [PMID:16332251 "hCAT-3, an isoform expressed in thymus, brain, ovary, uterus and mammary
-  gland"].
+- [source: PMID:16332251 "hCAT-3, an isoform expressed in thymus, brain, ovary, uterus and mammary gland"].
 
 ### The arginine-for-nNOS / blood-brain-barrier trap
 A "special role of CAT-3 providing substrate for nNOS" was proposed on the basis of
 neuron-specific expression in rat, but this does NOT hold in human:
-- [PMID:16332251 "A special role of CAT-3 providing substrate for the nNOS (neuronal nitric
-  oxide synthase) has been proposed based on the neuron-specific expression of CAT-3 in rat
-  brain [9]. However, in humans, hCAT-3 exhibits a much wider expression pattern that does
-  not correlate with the expression pattern of nNOS [10]."]
+- [source: PMID:16332251 "A special role of CAT-3 providing substrate for the nNOS (neuronal nitric oxide synthase) has been proposed based on the neuron-specific expression of CAT-3 in rat brain [9]. However, in humans, hCAT-3 exhibits a much wider expression pattern that does not correlate with the expression pattern of nNOS [10]."]
 
 Supplying arginine substrate for NO synthesis is substrate supply, not participation in NO
 biosynthesis — the gene fails the participation test for NO-biosynthesis BP terms (none are
@@ -66,8 +54,7 @@ BBB-endothelial system-y+ transporter).
 
 ## Regulation
 - PKC (classical cPKC) activation reduces cell-surface hCAT-3 by internalization (not by
-  changing catalytic activity): [PMID:16332251 "hCAT-3 activity is decreased by PKC via
-  reduction of transporter molecules in the plasma membrane"]. This supports the plasma
+  changing catalytic activity): [source: PMID:16332251 "hCAT-3 activity is decreased by PKC via reduction of transporter molecules in the plasma membrane"]. This supports the plasma
   membrane localization (surface biotinylation + confocal).
 
 ## Localization

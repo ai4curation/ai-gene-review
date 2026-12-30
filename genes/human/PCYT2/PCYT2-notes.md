@@ -12,26 +12,26 @@ phosphoethanolamine + CTP + H(+) -> CDP-ethanolamine + diphosphate.
 
 - UniProt: "Ethanolamine-phosphate cytidylyltransferase that catalyzes the second step
   in the synthesis of phosphatidylethanolamine (PE) from ethanolamine via the
-  CDP-ethanolamine pathway" [file:human/PCYT2/PCYT2-uniprot.txt "the second step in the synthesis of phosphatidylethanolamine (PE) from"].
+  CDP-ethanolamine pathway" [source: file:human/PCYT2/PCYT2-uniprot.txt "the second step in the synthesis of phosphatidylethanolamine (PE) from"].
 - UniProt CATALYTIC ACTIVITY: Rhea:RHEA:24592; EC=2.7.7.14; reaction "phosphoethanolamine
   + CTP + H(+) = CDP-ethanolamine + diphosphate"
-  [file:human/PCYT2/PCYT2-uniprot.txt "Reaction=phosphoethanolamine + CTP + H(+) = CDP-ethanolamine +"].
+  [source: file:human/PCYT2/PCYT2-uniprot.txt "Reaction=phosphoethanolamine + CTP + H(+) = CDP-ethanolamine +"].
 - UniProt PATHWAY: "Phospholipid metabolism; phosphatidylethanolamine biosynthesis;
   phosphatidylethanolamine from ethanolamine: step 2/3"
-  [file:human/PCYT2/PCYT2-uniprot.txt "phosphatidylethanolamine from ethanolamine: step 2/3"].
+  [source: file:human/PCYT2/PCYT2-uniprot.txt "phosphatidylethanolamine from ethanolamine: step 2/3"].
 - Vaz et al. 2019: "CTP:phosphoethanolamine cytidylyltransferase (ET), encoded by the
   PCYT2 gene, is the ubiquitously expressed rate-limiting enzyme for PE synthesis via the
   CDP-ethanolamine pathway"
-  [PMID:31637422 "is the ubiquitously expressed rate-limiting enzyme for PE synthesis via the CDP-ethanolamine pathway"].
+  [source: PMID:31637422 "is the ubiquitously expressed rate-limiting enzyme for PE synthesis via the CDP-ethanolamine pathway"].
 - Vaz et al. 2019: "ET catalyses the conversion of CTP and phosphoethanolamine into the
   activated nucleotide intermediate CDP-ethanolamine and pyrophosphate"
-  [PMID:31637422 "ET catalyses the conversion of CTP and phosphoethanolamine into the activated nucleotide intermediate CDP-ethanolamine and pyrophosphate"].
+  [source: PMID:31637422 "ET catalyses the conversion of CTP and phosphoethanolamine into the activated nucleotide intermediate CDP-ethanolamine and pyrophosphate"].
 - Original cloning (Nakashima et al. 1997): "CTP-phosphoethanolamine cytidylyltransferase
   (ET) is the enzyme that catalyzes the formation of CDP-ethanolamine in the
   phosphatidylethanolamine biosynthetic pathway from ethanolamine"
-  [PMID:9083101 "the enzyme that catalyzes the formation of CDP-ethanolamine in the"];
+  [source: PMID:9083101 "the enzyme that catalyzes the formation of CDP-ethanolamine in the"];
   cDNA rescued a yeast ect1 mutant, and the GST fusion "shown to have ET activity"
-  [PMID:9083101 "shown to have ET activity"]. Abstract-only cache (full_text_available: false).
+  [source: PMID:9083101 "shown to have ET activity"]. Abstract-only cache (full_text_available: false).
 
 ## Structure / localization
 
@@ -39,7 +39,7 @@ phosphoethanolamine + CTP + H(+) -> CDP-ethanolamine + diphosphate.
   domains**: UniProt lists Pfam PF01467 (x2), CDD cd02174 (CCT) and cd02173 (ECT),
   and InterPro IPR044608 (Ect1/PCYT2). Vaz et al. describe patient-1 missense variants
   "both within the second cytidylyltransferase (CTP) catalytic domain"
-  [PMID:31637422 "both within the second cytidylyltransferase (CTP) catalytic domain"].
+  [source: PMID:31637422 "both within the second cytidylyltransferase (CTP) catalytic domain"].
 - Mammalian ET/PCYT2 is a **soluble cytosolic** enzyme (unlike the membrane-associated
   choline counterpart PCYT1A). GOA IBA localizes it to cytoplasm (GO:0005737,
   GO_REF:0000033). Cytosol (GO:0005829) is the more precise anatomical location.
@@ -55,7 +55,7 @@ phosphoethanolamine + CTP + H(+) -> CDP-ethanolamine + diphosphate.
   spastic para- or tetraparesis, epilepsy and progressive cerebral and cerebellar atrophy"
   [source: PMID:31637422 "global developmental delay with regression, spastic para- or tetraparesis, epilepsy and progressive cerebral and cerebellar atrophy"].
 - Patient variants are hypomorphic with "reduced enzyme activity"
-  [PMID:31637422 "reduced enzyme activity"]; complete loss is likely lethal in vertebrates
+  [source: PMID:31637422 "reduced enzyme activity"]; complete loss is likely lethal in vertebrates
   (Pcyt2-null mice embryonically lethal).
 
 ## Annotation notes

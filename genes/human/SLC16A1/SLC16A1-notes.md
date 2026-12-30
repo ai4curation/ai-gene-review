@@ -10,14 +10,14 @@ no GOA annotation for it and the review does not add one.
 
 ## Function
 - Proton-coupled bidirectional monocarboxylate transporter of the plasma membrane: lactate, pyruvate,
-  acetate, ketone bodies [file:human/SLC16A1/SLC16A1-uniprot.txt "Bidirectional proton-coupled monocarboxylate transporter"];
-  [PMID:8124722 "properties resemble those of the erythrocyte MCT, including proton symport"].
-- Surface expression needs BSG/CD147 [PMID:10921872 "CD147 facilitates proper expression of MCT1 and MCT4 at the cell surface"].
-- pH-gated succinate export from exercising muscle [PMID:32946811 "succinate is rendered a transport substrate for monocarboxylate"].
+  acetate, ketone bodies [source: file:human/SLC16A1/SLC16A1-uniprot.txt "Bidirectional proton-coupled monocarboxylate transporter"];
+  [source: PMID:8124722 "properties resemble those of the erythrocyte MCT, including proton symport"].
+- Surface expression needs BSG/CD147 [source: PMID:10921872 "CD147 facilitates proper expression of MCT1 and MCT4 at the cell surface"].
+- pH-gated succinate export from exercising muscle [source: PMID:32946811 "succinate is rendered a transport substrate for monocarboxylate"].
 
 ## Disease link used in dismech (HHF7, exercise-induced hyperinsulinism)
 - Promoter-activating variants de-repress MCT1 in beta cells, where it is normally silenced
-  [PMID:17701893 "induce SLC16A1 expression in beta cells, where this gene is not usually transcribed, permitting pyruvate uptake and pyruvate-stimulated insulin release despite ensuing hypoglycemia"].
+  [source: PMID:17701893 "induce SLC16A1 expression in beta cells, where this gene is not usually transcribed, permitting pyruvate uptake and pyruvate-stimulated insulin release despite ensuing hypoglycemia"].
   This is a gain-of-expression disease state; normal beta cells do not use MCT1, so SLC16A1 is not a
   part of the normal GSIS module.
 

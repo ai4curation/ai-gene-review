@@ -12,10 +12,8 @@
   complex N-glycans. [UniProt P15907]
 - Kinetics: KM = 530 uM for CMP-NeuAc; inhibited by CTP. Crystal structure (4JS1/4JS2; PDB 6QVS/6QVT
   of catalytic domain) shows GT-A variant fold, SN2 inversion mechanism, substrate-assisted
-  charge-relay catalysis. [PMID:23999306 abstract: "ST6Gal-I adopts a variant of the canonical
-  glycosyltransferase A fold"; "support an SN2 mechanism with inversion of configuration"]
-- KM/activity measured by phosphatase-coupled assay. [PMID:21081508 "we measured the kinetic
-  parameters of human sialyltransferase ST6GAL1"]
+  charge-relay catalysis. [source: PMID:23999306 "ST6Gal-I adopts a variant of the canonical glycosyltransferase A fold"] (abstract) [source: PMID:23999306 "support an SN2 mechanism with inversion of configuration"]
+- KM/activity measured by phosphatase-coupled assay. [source: PMID:21081508 "we measured the kinetic parameters of human sialyltransferase ST6GAL1"]
 - Activity confirmed by multiple groups making the alpha-2,6-sialyl N-glycan epitope, including
   IgG Fc remodeling. [PMID:25733881, PMID:36280670, PMID:37632720 — all EXP/IDA GO:0003835 in GOA]
 
@@ -31,9 +29,7 @@
 - Monomer and homodimer. ST6Gal-I forms disulfide-mediated + non-covalent homodimers in live Golgi
   membranes (BiFC). >90% of molecules appear homodimeric. Also forms a trans-Golgi heterodimer with
   B4GALT1 (GalT). C24G TM-cysteine mutation abolishes disulfide dimer but not BiFC homodimerization.
-  [PMID:20378551 "over 90% of the SiaT molecules appear to be homodimeric in the Golgi membranes of
-  live cells"; "the two trans-Golgi enzymes (GalT and SiaT) ... assemble into Golgi-localized
-  heterodimers"] — supports GO:0042803 protein homodimerization activity (IDA).
+  [source: PMID:20378551 "over 90% of the SiaT molecules appear to be homodimeric in the Golgi membranes of live cells"] [source: PMID:20378551 "are able to assemble into functionally relevant heterodimers, one in the medial Golgi (GnTI and GnTII) and the other in the trans"] — supports GO:0042803 protein homodimerization activity (IDA).
 
 ## CD75 caution
 

@@ -7,22 +7,22 @@ MEIOB, the meiosis-specific paralog of RPA1. The pair binds single-stranded DNA 
 meiotic double-strand breaks, alongside RPA.
 
 - Identified by the mouse repro42 mutation; expression is germ-cell restricted
-  [PMID:22011390 "The Spata22 gene is essential for one or more key events of early meiotic prophase, as homologous chromosomes of mutant germ cells do not achieve normal synapsis or repair meiotic DNA double-strand breaks."].
+  [source: PMID:22011390 "The Spata22 gene is essential for one or more key events of early meiotic prophase, as homologous chromosomes of mutant germ cells do not achieve normal synapsis or repair meiotic DNA double-strand breaks."].
 - MEIOB and SPATA22 need each other for stability and chromatin association
-  [PMID:24240703 "MEIOB forms a complex with RPA and with SPATA22, and these three proteins co-localize in foci that are associated with meiotic chromosomes. Strikingly, chromatin localization and stability of MEIOB depends on SPATA22 and vice versa."]
-  [PMID:28453612 "We find that MEIOB and SPATA22 form an obligate complex and contain defined interaction domains."]
-  [PMID:28453612 "MEIOB and SPATA22 are recruited to induced DNA double-strand breaks (DSBs) together but not alone."].
+  [source: PMID:24240703 "MEIOB forms a complex with RPA and with SPATA22, and these three proteins co-localize in foci that are associated with meiotic chromosomes. Strikingly, chromatin localization and stability of MEIOB depends on SPATA22 and vice versa."]
+  [source: PMID:28453612 "We find that MEIOB and SPATA22 form an obligate complex and contain defined interaction domains."]
+  [source: PMID:28453612 "MEIOB and SPATA22 are recruited to induced DNA double-strand breaks (DSBs) together but not alone."].
 
 ## Molecular function: single-stranded DNA binding
 
 Two groups assayed SPATA22 itself, not only the heterodimer.
 
-- [PMID:33812231 "Here, we show that like MEIOB, SPATA22 resembles RPA subunits and binds ssDNA."]
-  and, on RPA, [PMID:33812231 "MEIOB and SPATA22 interact with the preformed RPA complex through their interacting domain and condense RPA-coated ssDNA in vitro."]. Abstract only in the cache.
+- [source: PMID:33812231 "Here, we show that like MEIOB, SPATA22 resembles RPA subunits and binds ssDNA."]
+  and, on RPA, [source: PMID:33812231 "MEIOB and SPATA22 interact with the preformed RPA complex through their interacting domain and condense RPA-coated ssDNA in vitro."]. Abstract only in the cache.
 - Purified human proteins, EMSA, magnetic tweezers and bio-layer interferometry (full text cached)
-  [PMID:40296718 "The results show that hMEIOB has low ssDNA-binding affinity and stability alone, but hSPATA22 binds to ssDNA faster and more stably and promotes ssDNA condensation. Strong binding affinity and stability to ssDNA are present when the hMEIOB-hSPATA22 heterodimer is formed."].
+  [source: PMID:40296718 "The results show that hMEIOB has low ssDNA-binding affinity and stability alone, but hSPATA22 binds to ssDNA faster and more stably and promotes ssDNA condensation. Strong binding affinity and stability to ssDNA are present when the hMEIOB-hSPATA22 heterodimer is formed."].
   The same paper's discussion notes that each protein alone binds weakly
-  [PMID:40296718 "In our study, EMSA and BLI assay showed that hMEIOB and hSPATA22 alone has a weak affinity with ssDNA."],
+  [source: PMID:40296718 "In our study, EMSA and BLI assay showed that hMEIOB and hSPATA22 alone has a weak affinity with ssDNA."],
   so the functional unit is the heterodimer.
 
 GOA has this paper as a protein-binding IPI row on SPATA22 (with MEIOB), while MEIOB carries
@@ -34,22 +34,22 @@ GO:0003697.
 
 - Nucleus, in transfected human cells; SPATA22 carries the nuclear localisation signal that
   brings MEIOB in
-  [PMID:36331299 "When hMEIOB and hSPATA22 were coexpressed, this heterodimer could enter the nucleus and be enriched at DSB sites."]
-  [PMID:36331299 "hMEIOB can enter the nucleus effectively only when the hSPATA22 fragment contains both the NLS (aa 1–31) and the hMEIOB-interacting domains (aa 237–363)."].
+  [source: PMID:36331299 "When hMEIOB and hSPATA22 were coexpressed, this heterodimer could enter the nucleus and be enriched at DSB sites."]
+  [source: PMID:36331299 "hMEIOB can enter the nucleus effectively only when the hSPATA22 fragment contains both the NLS (aa 1–31) and the hMEIOB-interacting domains (aa 237–363)."].
 - Foci on meiotic chromosomes in mouse
-  [PMID:28297563 "Analysis of SPATA22 distribution reveals that it localizes to foci associated with meiotic chromosomes during prophase I and that the number of foci peaks at zygonema"].
+  [source: PMID:28297563 "Analysis of SPATA22 distribution reveals that it localizes to foci associated with meiotic chromosomes during prophase I and that the number of foci peaks at zygonema"].
 - Loading at breaks does not need RPA
-  [PMID:30716097 "Surprisingly, loading of MEIOB, SPATA22, and ATR to DNA double strand breaks is RPA-independent and does not promote RAD51/DMC1 recruitment in the absence of RPA."].
+  [source: PMID:30716097 "Surprisingly, loading of MEIOB, SPATA22, and ATR to DNA double strand breaks is RPA-independent and does not promote RAD51/DMC1 recruitment in the absence of RPA."].
 
 ## Process: which step of recombination
 
 - Breaks form and recombination starts; the defect is in completing repair
-  [PMID:32388826 "mutant cells appear to form DSBs and initiate meiotic recombination, but are unable to complete DSB repair, leading to meiotic prophase arrest, apoptosis and sterility."].
+  [source: PMID:32388826 "mutant cells appear to form DSBs and initiate meiotic recombination, but are unable to complete DSB repair, leading to meiotic prophase arrest, apoptosis and sterility."].
 - Recombinase foci form and are then lost early
-  [PMID:25142975 "the maintenance, but not the formation, of Rad51 foci requires Spata22"]
-  [PMID:32388826 "shani mutants show precocious loss of DMC1 foci and improper accumulation of BLM-positive recombination foci"].
+  [source: PMID:25142975 "the maintenance, but not the formation, of Rad51 foci requires Spata22"]
+  [source: PMID:32388826 "shani mutants show precocious loss of DMC1 foci and improper accumulation of BLM-positive recombination foci"].
 - SPATA22 is needed for MEIOB localisation but not for RPA
-  [PMID:28297563 "SPATA22 is required for localization of MEIOB but not RPA"].
+  [source: PMID:28297563 "SPATA22 is required for localization of MEIOB but not RPA"].
 
 So SPATA22-MEIOB acts after break formation and initial recombinase loading, on the
 ssDNA-containing intermediates. What exactly it does there (second-end capture, stabilising
@@ -70,12 +70,12 @@ recombination (IBA) in human (QuickGO by gene product, 2026-12-05, 39 hits).
 ## Human disease
 
 - Non-obstructive azoospermia: a homozygous frameshift that abolishes MEIOB binding
-  [PMID:34392356 "The SPATA22 mutation destroyed the interaction with MEIOB."].
+  [source: PMID:34392356 "The SPATA22 mutation destroyed the interaction with MEIOB."].
 - Primary ovarian insufficiency and azoospermia in one family, zygotene-like arrest in the man
-  [PMID:35285020 "this is the first report identifying SPATA22 as the causative gene for human POI"].
+  [source: PMID:35285020 "this is the first report identifying SPATA22 as the causative gene for human POI"].
 - A 2026 report proposes that heterozygous variants cause ovarian insufficiency through a
   somatic role in granulosa cells
-  [PMID:42098781 "provides the first definitive demonstration of a non-canonical somatic function of SPATA22 in GCs"].
+  [source: PMID:42098781 "provides the first definitive demonstration of a non-canonical somatic function of SPATA22 in GCs"].
   The evidence is one pedigree and Spata22+/- mice. It is at odds with the germ-cell-restricted
   expression reported at discovery (PMID:22011390 "Expression of both transcript and protein is restricted predominantly to germ cells of both sexes")
   and with the recessive inheritance in the two reports above, where heterozygous carriers were
