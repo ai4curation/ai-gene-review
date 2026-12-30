@@ -74,29 +74,42 @@ comparison under defined cyclic strain. The narrower claim is participation in e
 The full text resolves the earlier abstract-only assessment of the nucleolus row.
 Rajgor et al. observed pAbN4 staining over fibrillarin in U2OS cells and human
 dermal fibroblasts. In U2OS cells, si-83 and si-90 depleted processing-body
-foci, yet nucleolar staining persisted. The authors explicitly raised antibody
+foci and knocked down p31Nesp1 and p50Nesp1, yet nucleolar staining persisted. The authors explicitly raised antibody
 cross-reactivity as a possible explanation. The p50 processing-body experiments
 and the antibody staining therefore answer different questions.
 [Rajgor et al., Figures 1 and 8](https://pubmed.ncbi.nlm.nih.gov/24862572/)
 
-The group's earlier construct study resolves the protein identity. In human
-dermal fibroblasts expressed p31Nesp1 colocalized with fibrillarin. Expressed
-p23Nesp1 and p12Nesp1 also reached nucleoli, but redistributed fibrillarin
-into caps. Flag-p56CHNesp1 localized to nucleoli in U2OS cells. This supports
-GO:0005730 as a non-core location for particular expressed variants. The
-endogenous form responsible for nucleolar localization is still unclear, so
-the row asks BHF-UCL to check the citation and isoform scope.
-[Rajgor et al., Figures 4C and 5C](https://pubmed.ncbi.nlm.nih.gov/22768332/)
+In the earlier transfection study, p31Nesp1 colocalized with fibrillarin in
+human dermal fibroblasts and was diffuse in U2OS cells. Flag-p56CHNesp1 reached
+nucleoli in U2OS cells and actin stress fibres and focal adhesions in fibroblasts.
+Expressed p23Nesp1 and p12Nesp1 redistributed fibrillarin into caps. These
+results describe expressed constructs. They do not explain the knockdown-resistant
+endogenous signal. The GO:0005730 IDA is marked over-annotated and asks BHF-UCL
+to check the interpretation of its original imaging evidence.
+[Rajgor et al., Figures 4C–D and 5B–C](https://pubmed.ncbi.nlm.nih.gov/22768332/)
+
+The deposited translations from JQ740783 (AFN44378.1, p56CHNesp1, 494 residues)
+and JQ740785 (AFN44380.1, p31Nesp1, 380 residues) match human TrEMBL I6XKI8
+and E9PEL9, respectively, over the entire sequence. Comparing them with all
+12 Q8NF91 isoforms on 2026-12-30 found no identical reviewed sequence. The
+two functional isoform records link the verified sequences and document the
+transfection contexts. [p56CHNesp1](https://www.uniprot.org/uniprotkb/I6XKI8/entry)
+· [p31Nesp1](https://www.uniprot.org/uniprotkb/E9PEL9/entry)
 
 ## Nuclear organization in striated muscle
 
 Leong et al. found increased nuclear roundness and loss of nuclear-envelope
-pericentrin after nesprin-1 depletion in differentiated C2C12 cells. Myotubes
+pericentrin after nesprin-1 depletion in differentiated C2C12 cells (Fig. 3B–C). Myotubes
 from a patient with a homozygous SYNE1 nonsense variant also had rounder
-nuclei than controls. A separate mouse experiment introduced a frameshift
+nuclei than controls in the separate human comparison (Fig. 3D–E). A separate mouse experiment introduced a frameshift
 in the terminal Syne1 exon that disrupted the SUN-binding end of the KASH
 domain. The two nuclei of binucleate mutant cardiomyocytes were closer
-together. This experiment measures nuclear spacing. The evidence for nuclear
-migration comes from the developing mouse brain.
+together. This experiment measures nuclear spacing. In the developing mouse brain, Zhang et al. used EGFP-Histone1B to track
+individual nuclei in cortical ventricular-zone slices. In the combined Syne-1−/− Syne-2−/−
+KASH deletion, nuclei traveled a shorter distance toward the apical surface over
+four hours (Fig. 7I–K). That comparison cannot assign the deficit to Syne-1 alone.
+The evidence for redundancy in the hindbrain and cerebellum comes from laminar
+phenotypes (Fig. 2). The authors inferred failed radial migration from the
+missing Purkinje cell layer. They did not measure nuclear displacement there.
 [Leong et al., Figures 1–3](https://pubmed.ncbi.nlm.nih.gov/35925868/) ·
-[Zhang et al., mouse neuronal migration](https://pubmed.ncbi.nlm.nih.gov/19874786/)
+[Zhang et al., Figures 2 and 7I–K](https://pubmed.ncbi.nlm.nih.gov/19874786/)
