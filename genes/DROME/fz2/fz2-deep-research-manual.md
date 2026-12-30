@@ -9,8 +9,7 @@ inline provenance.
 - Swiss-Prot entry FRIZ2_DROME (Q9VVX3), 694 aa, FlyBase FBgn0016797, GeneID 40090.
 - Class-F seven-transmembrane receptor: signal peptide (1-22), extracellular cysteine-rich FZ domain
   (Wnt-binding CRD), 7 TM helices, C-terminal cytoplasmic tail with the KTxxxW Dishevelled-binding
-  motif and a C-terminal PDZ-binding motif (ASHV) [UniProt; PMID:16682643 "DFz2 contains a PDZ-binding
-  motif (ASHV) at the C-terminal tail"].
+  motif and a C-terminal PDZ-binding motif (ASHV) [source: PMID:16682643 "DFz2 contains a PDZ-binding motif (ASHV) at the C-terminal tail"] (UniProt).
 - PANTHER PTHR11309:SF126 (FRIZZLED-2), Pfam PF01392 (Fz) and PF01534 (Frizzled).
 
 ## Wingless receptor (core function)

@@ -13,10 +13,7 @@ PMID:21990363, PMID:31639005 and PMID:31748600.
 ## Catalytic activity
 - Converts long-chain acyl-CoA plus L-carnitine to acylcarnitine plus CoA (EC 2.3.1.21,
   RHEA:12661), the first committed step of the carnitine shuttle that moves long-chain
-  fatty acids into mitochondria for beta-oxidation [UniProt P32198 FUNCTION, ECO:0000269
-  PubMed:16908527, 21990363, 24222496; PMID:24222496 "The enzyme carnitine
-  palmitoyltransferase 1 (CPT1) catalyzes the transfer of an acyl group from acyl-CoA to
-  carnitine to form acylcarnitine"].
+  fatty acids into mitochondria for beta-oxidation [source: PMID:24222496 "The enzyme carnitine palmitoyltransferase 1 (CPT1) catalyzes the transfer of an acyl group from acyl-CoA to carnitine to form acylcarnitine"] (UniProt P32198 FUNCTION, ECO:0000269 PubMed:16908527, 21990363, 24222496).
 - Catalytic residues His473 and Asp477 were assigned from a structural model based on
   carnitine acetyltransferase and confirmed by mutagenesis [source: PMID:14711372 "We conclude that the catalytic residues are His473 and Asp477, while Ser687 probably stabilizes the transition state."]. Glu-590 and Glu-603 are also needed for activity [PMID:12826662;
   PMID:12540837].

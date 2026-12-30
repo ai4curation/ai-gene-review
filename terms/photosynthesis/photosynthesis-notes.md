@@ -4,7 +4,7 @@
 > authored notes that complement the automated `term-deep-research` report in
 > `photosynthesis-deep-research-falcon.md` (see provenance log — the first run failed on a
 > template bug; after fixing it the falcon provider returned a full report).
-> Provenance is recorded inline as `[PMID:xxxx "supporting text"]`. Identifiers are
+> Provenance is recorded inline as `[source: PMID:xxxx "supporting text"]`. Identifiers are
 > verified against the local GO term cache (`cache/go/terms.csv`), GOlr, UniProt, and
 > PubMed; gene accessions that are not yet verified are explicitly marked.
 

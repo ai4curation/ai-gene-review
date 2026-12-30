@@ -2,7 +2,7 @@
 
 No deep-research provider was available in this session (no API keys). This file is a
 hand-written synthesis from the cached publications in `publications/` plus the curated
-UniProt record `Slc18a2-uniprot.txt`. Provenance is inline as `[PMID:xxxx "quote"]`.
+UniProt record `Slc18a2-uniprot.txt`. Provenance is inline as `[source: PMID:xxxx "quote"]`.
 
 ## 1. Identity
 

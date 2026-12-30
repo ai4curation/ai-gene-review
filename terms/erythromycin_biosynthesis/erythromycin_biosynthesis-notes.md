@@ -1,7 +1,7 @@
 # Erythromycin biosynthesis — concept notes
 
 > Concept-level research notes for the AI gene review project. Manually authored;
-> provenance recorded inline as `[PMID:xxxx "supporting text"]`. Gene→UniProt mappings
+> provenance recorded inline as `[source: PMID:xxxx "supporting text"]`. Gene→UniProt mappings
 > verified against UniProt (organism *Saccharopolyspora erythraea* NRRL 2338,
 > NCBITaxon:405948); cluster membership and product names aligned to **MIBiG BGC0000055**.
 > Genes with a full review under `genes/SACEN/` are marked **reviewed**. **All 23 cluster genes
