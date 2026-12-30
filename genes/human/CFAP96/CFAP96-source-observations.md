@@ -13,3 +13,7 @@ PDBe also identifies the sea urchin protein in the corresponding reconstruction.
 
 PDB | entity | molecule | organism | author chains
 8SNB | 1 | Cilia-and flagella-associated protein 96 | Strongylocentrotus purpuratus | 1A, 1B
+
+The cell line identified as ATCC CRL-2123 in PMID:29257953 is mIMCD-3. [ATCC cell record](https://www.atcc.org/products/crl-2123)
+
+mIMCD-3 are cells exhibiting epithelial morphology that were isolated from the kidney of an adult mouse.
