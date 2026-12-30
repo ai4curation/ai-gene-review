@@ -278,7 +278,9 @@ Recommended setting, `--min-hemes 3 --max-hemes 8 --refine --no-require-signal`:
 geometry work — the bundled antiparallel ECN of PDB `9YUQ` (`A0A0M4DKA8`, which UniProt
 names `omcE`). That gene name is not evidence of family, and the checkable signature is
 better: `A0A0M4DKA8` carries `IPR036280`, the same multiheme cytochrome homologous superfamily
-as all five other solved subunits. Neither the rules nor the thresholds were
+as all five other solved subunits — read from UniProt online on 2026-12-30, not from a cached
+record, since this accession has no gene folder here and so, unlike the other five, is not
+checkable in the tree. Neither the rules nor the thresholds were
 touched for it, so it is a clean out-of-sample test, and its candidate set is the
 cleanest of the six: all seven survivors are annotated "putative multiheme cytochrome
 c", with the named-family rule removing five others. The two
@@ -341,7 +343,7 @@ Nothing in the sequence separates these from the real subunit. They are tracked 
 `near_misses` rather than negatives for that reason: counting them as false positives would
 blame the filter for the one thing a sequence filter cannot be expected to do, and would
 understate what the structural stage is for. An independent group needed cryo-EM to make
-exactly the discrimination this project proposes to make with heme geometry.
+exactly the discrimination this project proposes to make computationally.
 
 ## Honest limits
 
@@ -363,10 +365,16 @@ exactly the discrimination this project proposes to make with heme geometry.
   off by default, so only the TM call is load-bearing — and in *P. calidifontis* it is
   load-bearing on its own, excluding all three of that proteome's other multiheme
   candidates.
-- **The named-family rule is still the weakest.** It survived an archaeal test it was
-  never tuned on, which is real evidence, but it remains close to "the positives are
-  unclassified" — partly a fact about what InterPro has curated rather than about the
-  biology. If InterPro ever builds a family for this class, the rule inverts.
+- **The named-family rule is still the weakest**, and two specific things make it so.
+  It survived an archaeal test it was never tuned on, which is real evidence, but it remains
+  close to "the positives are unclassified" — partly a fact about what InterPro has curated
+  rather than about the biology. If InterPro ever builds a family for this class, the rule
+  inverts. Worse, it excludes candidates for carrying **Cytochrome c552**, and PMID:37290436
+  derives AvECN itself from the c552 family by profile-profile search; the rule works only
+  because InterPro has not placed the filament subunits in it. And its one tunable element,
+  the `IPR051174` exemption, is fitted on the training positives and is also exactly what
+  retains the held-out `B5EHF0`, so the held-out test does not independently validate it.
+  See the project page for the longer version.
 - **Two domains, six proteomes.** The *S. oneidensis* run is a sanity check, not a
   measurement. Untested: the ANME and Methanoperedenaceae OmcZ-type cytochromes, where
   there is no solved filament to score against.

@@ -207,9 +207,12 @@ def chain_continuity(sites) -> tuple[float, float, float, int, int] | None:
     and it is not a distance threshold. A filament's hemes form one chain that runs
     *through* the subunit interface, so some hemes -- the ones at each subunit's end
     -- have their nearest neighbour in the neighbouring subunit, at roughly the same
-    spacing as inside a subunit. A globular enzyme keeps its hemes inside one
-    protomer: even in an obligate dimer no heme's nearest neighbour is across the
-    interface. Nearest-neighbour spacing alone does not separate the two, because
+    spacing as inside a subunit. A globular enzyme's heme chain does not continue
+    across the interface: the spacing jumps there, even in an obligate dimer whose
+    protomers touch. That is the ratio, not the fraction -- 1OAH is an obligate NrfA
+    dimer and does have 10% of its hemes nearest-neighboured across the interface, so
+    a rule phrased as "no heme's nearest neighbour is across the interface" would be
+    false. Nearest-neighbour spacing alone does not separate the two either, because
     NrfA's spacing sits inside the filament band; continuity does.
     """
     chains = {chain for chain, *_ in sites}

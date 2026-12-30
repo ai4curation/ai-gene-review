@@ -107,8 +107,11 @@ deposition here that contains more than one chain:
 | 2BQ4 | cytochrome c3 (crystal copies) | 24.8 Å | 11.6 Å | 2.14× | 0 / 2 |
 
 All three filaments sit at exactly **1.00×** — the chain simply does not notice the
-interface — and every non-filament is at 1.10× or above, with not one chain of any of
-them continuous at the 1.05× factor. The strongest control is
+interface — and every non-filament is at 1.10× or above. The "chains continuous" column adds
+nothing out of class, where it is entailed by the ratio (a chain counts as continuous exactly
+when the ratio clears the factor, so 0 follows from ≥1.10× and is not separate corroboration);
+it carries real information only in class, where 7/7 and 3/3 against 4/16 is the interesting
+split. The strongest control is
 `2J7A`, the NrfHA complex, where electrons genuinely do cross a subunit interface
 during catalysis: even there the closest inter-subunit Fe–Fe is 10% longer than the
 intra-subunit spacing, and no heme's nearest neighbour is in the other subunit. That
