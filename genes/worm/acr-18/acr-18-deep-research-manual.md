@@ -30,7 +30,7 @@ search below was done by hand (PubMed searches and the cached publications in
   Sattelle grouped the subunits into groups (UNC-38, UNC-29, ACR-16, ACR-8,
   DEG-3) [source: PMID:14696039 "Analysis of the Caenorhabditis elegans genome has revealed one of the most-extensive and diverse nAChR gene families known, consisting of at least 27 subunits."] (abstract only in cache). Nomenclature update
   [PMID:17503100].
-- ACR-18 is a DEG-3-group subunit [source: PMID:23577128 "We observed that acr-18, which encodes a DEG-3 type acetylcholine receptor, is also expressed in AVA"] (PMID:23577128:).
+- ACR-18 is a DEG-3-group subunit [source: PMID:23577128 "We observed that acr-18, which encodes a DEG-3 type acetylcholine receptor, is also expressed in AVA"].
   The DEG-3 group is nematode-specific. Some characterised DEG-3-group channels
   are gated by ligands other than acetylcholine (e.g. choline for DEG-3/DES-2,
   betaine for ACR-23, from general knowledge of the literature, not verified in

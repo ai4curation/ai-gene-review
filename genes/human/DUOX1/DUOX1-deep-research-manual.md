@@ -16,7 +16,7 @@ From [PMID:33420071](https://pubmed.ncbi.nlm.nih.gov/33420071/):
 
 ## Evidence inventory
 
-- [source: PMID:19460756 "peroxidase"] (Caenorhabditis elegans and human dual oxidase 1 (DUOX1)) (PMID:19460756:) (domains: insights into heme binding and catalytic activity.). [DOI:10.1074/jbc.M109.013581](https://doi.org/10.1074/jbc.M109.013581). The repository cache contains the abstract; source-specific claims beyond it remain unresolved.
+- "Caenorhabditis elegans and human dual oxidase 1 (DUOX1) peroxidase domains: insights into heme binding and catalytic activity" (PMID:19460756). [DOI:10.1074/jbc.M109.013581](https://doi.org/10.1074/jbc.M109.013581). The repository cache contains the abstract; source-specific claims beyond it remain unresolved.
 - [PMID:33420071: Structures of human dual oxidase 1 complex in low-calcium and high-calcium states.](https://pubmed.ncbi.nlm.nih.gov/33420071/). [DOI:10.1038/s41467-020-20466-9](https://doi.org/10.1038/s41467-020-20466-9). Full text is available in the repository cache.
 - [PMID:25761904: When an Intramolecular Disulfide Bridge Governs the Interaction of DUOX2 with Its Partner DUOXA2.](https://pubmed.ncbi.nlm.nih.gov/25761904/). [DOI:10.1089/ars.2015.6265](https://doi.org/10.1089/ars.2015.6265). The repository cache contains the abstract; source-specific claims beyond it remain unresolved.
 
