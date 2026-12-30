@@ -265,11 +265,11 @@ def check_incoming_quotes(
             continue
         text = path.read_text(encoding="utf-8")
         is_markdown = path.suffix == ".md"
-        keys = ("[source:",) if is_markdown else ("supporting_text", "excerpt:")
+        keys = ("[source:",) if is_markdown else ("supporting_text", "excerpt")
         if not any(key in text for key in keys):
             continue
         # a checklist names a file by its path alone
-        text_lower = text.lower().replace("file_path: ", "file:")
+        text_lower = text.lower().replace("file_path:", "file:")
         matched_refs = {ref for ref in refs if _ref_mentioned(ref, text_lower)}
         if not matched_refs:
             continue

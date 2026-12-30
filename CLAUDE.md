@@ -965,7 +965,7 @@ The same checks apply to every other YAML kind that carries quotes: modules,
 family reviews, GO-CAM reviews, rules, projects, and the evidence files kept beside a
 gene or family review. A quote always goes in `supporting_text` with its `reference_id`
 (`schema/evidence.yaml`), never under a key of its own such as `quote`, which
-nothing checks. (Review checklists in `rubrics/` use `excerpt`, which is checked too, so changing
+nothing checks. (Review checklists in `rubrics/` use `excerpt`, which is checked wherever it appears, so changing
 a review or its notes can break a checklist that quotes it: see `docs/gene_review_checklists.md`.) The one exception is a database row or a set of fields that you joined
 yourself, which is not a run of text in any source: put it under a key that starts with
 `transcribed_` (`transcribed_record`). It is not evidence for a claim, and a sentence copied

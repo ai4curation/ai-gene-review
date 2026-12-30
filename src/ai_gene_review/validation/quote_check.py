@@ -210,9 +210,12 @@ def iter_quotes(data: Any) -> Iterator[Quote]:
                 if isinstance(node.get("file_path"), str)
                 else None
             )
-            if isinstance(excerpt, str) and excerpt.strip() and source:
+            # A checklist has no references[] list, so an excerpt inherits no source.
+            if isinstance(excerpt, str) and excerpt.strip():
                 yield Quote(
-                    f"{path}.excerpt" if path else "excerpt", source.strip(), excerpt
+                    f"{path}.excerpt" if path else "excerpt",
+                    source.strip() if source else None,
+                    excerpt,
                 )
             for key, value in node.items():
                 if key == "references" and isinstance(value, list):

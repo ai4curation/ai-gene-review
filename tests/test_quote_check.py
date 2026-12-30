@@ -158,7 +158,7 @@ def test_wrong_reference_title_fails(tmp_path, monkeypatch, capsys):
 def test_default_scope_covers_every_non_gene_review_kind():
     """The gate reaches shared review kinds, sidecars and shadow issues."""
     rel = {p.relative_to(PROJECT_ROOT).as_posix() for p in default_files()}
-    for prefix in ("modules/", "interpro/panther/", "interpro/pfam/", "gocams/", "rules/", "projects/", "issues/"):
+    for prefix in ("modules/", "interpro/panther/", "interpro/pfam/", "gocams/", "rules/", "projects/", "issues/", "rubrics/checklists/", "rubrics/examples/"):
         assert any(r.startswith(prefix) for r in rel), prefix
     assert not any(r.endswith("-ai-review.yaml") and r.startswith("genes/") for r in rel)
     assert not any("recapitulation-experiment" in r for r in rel)
@@ -248,10 +248,15 @@ def test_default_markdown_scope(tmp_path: Path):
         (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
         (tmp_path / name).write_text("text\n")
     (tmp_path / "genes/human/Y").mkdir()
-    for name in ("Y-notes.md", "Y-deep-research-falcon.md"):
+    for name in ("Y-notes.md", "Y-deep-research-manual.md", "Y-deep-research-falcon.md"):
         (tmp_path / "genes/human/Y" / name).write_text('A [source: PMID:1 "b"].\n')
     found = [p.relative_to(tmp_path).as_posix() for p in default_markdown_files(tmp_path)]
-    assert sorted(found) == ["genes/human/Y/Y-notes.md", "projects/P.md", "projects/P/sub.md"]
+    assert sorted(found) == [
+        "genes/human/Y/Y-deep-research-manual.md",
+        "genes/human/Y/Y-notes.md",
+        "projects/P.md",
+        "projects/P/sub.md",
+    ]
 
 
 @pytest.mark.parametrize(
@@ -286,3 +291,10 @@ def test_main_checks_checklist_excerpts(tmp_path: Path, source, excerpt, status)
     path = tmp_path / "x.checklist.yaml"
     path.write_text(yaml.safe_dump({"check": {"evidence": [{**source, "excerpt": excerpt}]}}))
     assert main([str(path)]) == status
+
+
+def test_main_reports_an_excerpt_that_names_no_source(tmp_path: Path, capsys):
+    path = tmp_path / "x.checklist.yaml"
+    path.write_text(yaml.safe_dump({"check": {"evidence": [{"command": "ls", "excerpt": "words"}]}}))
+    assert main([str(path)]) == 1
+    assert "the quote names no source" in capsys.readouterr().out

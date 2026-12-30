@@ -443,6 +443,7 @@ def test_changed_notes_recheck_the_checklist_that_quotes_them(tmp_path: Path, ke
     notes = _write_text(tmp_path / "genes/human/X/X-notes.md", "The new words.")
     evidence = [{key: f"{prefix}genes/human/X/X-notes.md", "excerpt": "the old words"}]
     checklist = _write_yaml(tmp_path / "rubrics/checklists/x.yaml", {"check": {"evidence": evidence}})
+    checklist.write_text(checklist.read_text().replace("file_path: ", "file_path:   "))
     issues = check_incoming_quotes(
         [SourceChange("M", notes.relative_to(tmp_path))],
         project_root=tmp_path,
