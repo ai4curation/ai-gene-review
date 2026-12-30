@@ -8,6 +8,7 @@ for f in sorted(glob.glob(str(HERE / "results" / "claude-*.jsonl"))):
     ok = [r for r in R if r.get("ans")]
     print(f"\n== {pathlib.Path(f).stem}: {len(R)} calls, {len(R)-len(ok)} unparsed, cost ${sum(r.get('cost') or 0 for r in R):.2f}")
     pooled = collections.defaultdict(list)  # IoUs pooled over sets, so the number quoted in the write-up is emitted here
+    helix_pooled = collections.Counter()  # same for the TM helix counters, which are only computed for the real condition
     for cond in ("real", "shuffled"):
         for st in ("B", "A"):
             x = [r for r in ok if r["condition"] == cond and T[r["accession"]]["set"] == st]
@@ -35,6 +36,7 @@ for f in sorted(glob.glob(str(HERE / "results" / "claude-*.jsonl"))):
                   f"boundary IoU mean {sum(iou)/len(iou) if iou else float('nan'):.2f} (n={len(iou)})")
             pooled[cond] += iou
             if cond == "real":
+                helix_pooled.update(hit=helix_hit, true=helix_true, tp=helix_tp, pred=helix_pred)
                 print(f"           TM: membrane yes/no agrees {tmc}/{tmn}, helix count exact {tmexact}/{tmn}, helix recall {helix_hit}/{helix_true}, "
                       f"helix precision {helix_tp}/{helix_pred}; "
                       f"signal peptide TP {sp[(True,True)]} FN {sp[(False,True)]} FP {sp[(True,False)]} TN {sp[(False,False)]}")
@@ -42,3 +44,5 @@ for f in sorted(glob.glob(str(HERE / "results" / "claude-*.jsonl"))):
                 print(f"           (shuffled = hallucination check) proteins given any Pfam domain {prot_any}/{len(x)}")
     for cond, v in pooled.items():
         if v: print(f"  {cond:8s} sets pooled: boundary IoU mean {sum(v)/len(v):.4f} (n={len(v)})")
+    if helix_pooled["true"] or helix_pooled["pred"]:
+        print(f"  real     sets pooled: helix recall {helix_pooled['hit']}/{helix_pooled['true']}, helix precision {helix_pooled['tp']}/{helix_pooled['pred']}")
