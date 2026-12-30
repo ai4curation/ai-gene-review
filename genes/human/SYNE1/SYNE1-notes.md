@@ -68,3 +68,35 @@ The EMD review proposes the same cellular-response term from loading-induced eme
 and nuclear stiffening [PMID:24609268]. The SUN1 mechanical-response projection instead rests on
 increased abundance in loaded rat tissue [PMID:24036726]. SYNE1 has its own human loss-of-function
 comparison under defined cyclic strain. The narrower claim is participation in endothelial alignment.
+
+## Short isoforms in the nucleolus
+
+The full text resolves the earlier abstract-only assessment of the nucleolus row.
+Rajgor et al. observed pAbN4 staining over fibrillarin in U2OS cells and human
+dermal fibroblasts. In U2OS cells, si-83 and si-90 depleted processing-body
+foci, yet nucleolar staining persisted. The authors explicitly raised antibody
+cross-reactivity as a possible explanation. The p50 processing-body experiments
+and the antibody staining therefore answer different questions.
+[Rajgor et al., Figures 1 and 8](https://pubmed.ncbi.nlm.nih.gov/24862572/)
+
+The group's earlier construct study resolves the protein identity. In human
+dermal fibroblasts expressed p31Nesp1 colocalized with fibrillarin. Expressed
+p23Nesp1 and p12Nesp1 also reached nucleoli, but redistributed fibrillarin
+into caps. Flag-p56CHNesp1 localized to nucleoli in U2OS cells. This supports
+GO:0005730 as a non-core location for particular expressed variants. The
+endogenous form responsible for nucleolar localization is still unclear, so
+the row asks BHF-UCL to check the citation and isoform scope.
+[Rajgor et al., Figures 4C and 5C](https://pubmed.ncbi.nlm.nih.gov/22768332/)
+
+## Nuclear organization in striated muscle
+
+Leong et al. found increased nuclear roundness and loss of nuclear-envelope
+pericentrin after nesprin-1 depletion in differentiated C2C12 cells. Myotubes
+from a patient with a homozygous SYNE1 nonsense variant also had rounder
+nuclei than controls. A separate mouse experiment introduced a frameshift
+in the terminal Syne1 exon that disrupted the SUN-binding end of the KASH
+domain. The two nuclei of binucleate mutant cardiomyocytes were closer
+together. This experiment measures nuclear spacing. The evidence for nuclear
+migration comes from the developing mouse brain.
+[Leong et al., Figures 1–3](https://pubmed.ncbi.nlm.nih.gov/35925868/) ·
+[Zhang et al., mouse neuronal migration](https://pubmed.ncbi.nlm.nih.gov/19874786/)
