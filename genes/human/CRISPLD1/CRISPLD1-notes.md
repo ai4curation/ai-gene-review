@@ -83,8 +83,7 @@ The current CRISPLD1 GOA routes both IBA annotations through PANTHER node
 PTN000036124. The local PAINT table shows that extracellular region is supported by
 many secreted CAP-family proteins, whereas molecular adaptor activity has a single
 seed, mouse Glipr1l1 (MGI:MGI:1916536)
-[file:interpro/panther/PTHR31331/PTHR31331-paint.tsv,
-"PTHR31331\tPTN000036124\tGO:0060090\tF\tIBD\tfalse\tMGI:MGI:1916536"].
+[source: file:interpro/panther/PTHR31331/PTHR31331-paint.tsv "PTHR31331	PTN000036124	GO:0060090	F	IBD	false	MGI:MGI:1916536"].
 
 The source GO-CAM places Glipr1l1 molecular adaptor activity at the outer acrosomal
 membrane in sperm and connects it to protein localization involved in the acrosome

@@ -5,7 +5,7 @@
 - UniProt: Q96LB4 (VATG3_HUMAN), 118 aa, ~13.9 kDa.
 - HGNC:18265, gene ID 127124, chromosome 1.
 - One of three human paralogs of the V-ATPase V1 "G" subunit (G1/ATP6V1G1, G2/ATP6V1G2, G3/ATP6V1G3).
-- G3 is the kidney-specific/kidney-enriched isoform [PMID:12384298 "TISSUE SPECIFICITY: Kidney"] [file:human/ATP6V1G3/ATP6V1G3-uniprot.txt "TISSUE SPECIFICITY: Kidney. {ECO:0000269|PubMed:12384298}"]; HPA reports "Tissue enriched (kidney)".
+- G3 is the kidney-specific/kidney-enriched isoform [source: file:human/ATP6V1G3/ATP6V1G3-uniprot.txt "TISSUE SPECIFICITY: Kidney"] (PMID:12384298) [file:human/ATP6V1G3/ATP6V1G3-uniprot.txt "TISSUE SPECIFICITY: Kidney. {ECO:0000269|PubMed:12384298}"]; HPA reports "Tissue enriched (kidney)".
 
 ## Function
 

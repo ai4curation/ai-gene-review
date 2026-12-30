@@ -10,15 +10,11 @@
   pancreas).
 
 ## Core molecular function
-- Frizzled-family ligand [file:genes/human/WNT16/WNT16-uniprot.txt CC:FUNCTION "Ligand for
-  members of the frizzled family of seven transmembrane receptors. Probable developmental
-  protein. May be a signaling molecule which affects the development of discrete regions of
-  tissues. Is likely to signal over only few cell diameters"]. UniProt hedges this function
+- Frizzled-family ligand [source: file:human/WNT16/WNT16-uniprot.txt "Ligand for members of the frizzled family of seven transmembrane receptors. Probable developmental protein. May be a signaling molecule which affects the development of discrete regions of tissues. Is likely to signal over only few cell diameters"] (CC:FUNCTION). UniProt hedges this function
   (Probable/May be/likely/By similarity), so the description is hedged accordingly.
 - Palmitoleoylation is required for Frizzled binding (UniProt PTM). Secreted, extracellular
   space / extracellular matrix [UniProt CC:SUBCELLULAR LOCATION]; directly detected in
-  conditioned medium / as a secreted protein [PMID:10500199; PMID:19951988 "WNT16B, a member
-  of the WNT family of secreted proteins"].
+  conditioned medium / as a secreted protein [source: PMID:19951988 "WNT16B, a member of the WNT family of secreted proteins"] (PMID:10500199).
 
 ## Pathway usage is context-dependent
 - WNT16 engages BOTH canonical and non-canonical outputs depending on cell type.

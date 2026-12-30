@@ -13,7 +13,7 @@ processed **tissue-specifically** by prohormone convertases:
 - **Intestinal L-cells and selected brain neurons:** PCSK1/PC1 liberates
   **GLP-1, GLP-2, glicentin and oxyntomodulin**.
 
-[UniProt:P01275 PTM, "Proglucagon is post-translationally processed in a tissue-specific manner in pancreatic A cells and intestinal L cells. In pancreatic A cells, the major bioactive hormone is glucagon cleaved by PCSK2/PC2. In the intestinal L cells PCSK1/PC1 liberates GLP-1, GLP-2, glicentin and oxyntomodulin."]
+[source: file:human/GCG/GCG-uniprot.txt "Proglucagon is post-translationally processed in a tissue-specific manner in pancreatic A cells and intestinal L cells. In pancreatic A cells, the major bioactive hormone is glucagon cleaved by PCSK2/PC2. In the intestinal L cells PCSK1/PC1 liberates GLP-1, GLP-2, glicentin and oxyntomodulin."] (PTM)
 
 ### The chains (UniProt feature table, PRO IDs)
 

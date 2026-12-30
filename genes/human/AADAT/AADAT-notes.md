@@ -13,13 +13,13 @@ transaminase with two physiologically prominent activities:
    L-2-aminoadipate + 2-oxoglutarate → 2-oxoadipate + L-glutamate, an intermediate step in
    **L-lysine degradation** (saccharopine/aminoadipate pathway).
    [file:human/AADAT/AADAT-uniprot.txt "Reaction=L-2-aminoadipate + 2-oxoglutarate = 2-oxoadipate + L-"]
-   [PMID:12126930 "the conversion of alpha-aminoadipate to alpha-ketoadipate by \nalpha-aminoadipate aminotransferase (AADAT) is an intermediate step in lysine \ndegradation"]
+   [source: PMID:12126930 "the conversion of alpha-aminoadipate to alpha-ketoadipate by alpha-aminoadipate aminotransferase (AADAT) is an intermediate step in lysine degradation"]
 
 2. **Kynurenine aminotransferase II (KAT II; EC 2.6.1.7)** — transaminates L-kynurenine +
    2-oxoglutarate → kynurenate (kynurenic acid, KYNA) + L-glutamate, the committed step of
    **kynurenic acid biosynthesis** in the tryptophan/kynurenine pathway.
-   [PMID:18056995 "Human kynurenine aminotransferase II (hKAT-II) efficiently catalyzes the \ntransamination of knunrenine to kynurenic acid (KYNA)"]
-   KYNA is a neuroactive metabolite: "KYNA is the only known \nendogenous antagonist of N-methyl-D-aspartate (NMDA) receptors and is also an \nantagonist of 7-nicotinic acetylcholine receptors" [PMID:18056995].
+   [source: PMID:18056995 "Human kynurenine aminotransferase II (hKAT-II) efficiently catalyzes the transamination of knunrenine to kynurenic acid (KYNA)"]
+   KYNA is a neuroactive metabolite: "KYNA is the only known endogenous antagonist of N-methyl-D-aspartate (NMDA) receptors and is also an antagonist of 7-nicotinic acetylcholine receptors" [PMID:18056995].
 
 KAT II "is a primary enzyme in the brain for catalysing the transamination of kynurenine
 to KYNA" [PMID:18620547], and is "the principal enzyme responsible for the synthesis of
@@ -46,7 +46,7 @@ towards tryptophan, aspartate and hydroxykynurenine." [file:human/AADAT/AADAT-un
 
 ## Cofactor
 
-PLP-dependent: "belongs to the fold-type I pyridoxal 5-phosphate \n(PLP)-dependent enzymes"
+PLP-dependent: "belongs to the fold-type I pyridoxal 5-phosphate (PLP)-dependent enzymes"
 [PMID:18056995]; UniProt COFACTOR pyridoxal 5'-phosphate (evidence PubMed:12126930,
 18056995, 18056996). Lys263 forms the internal Schiff base (N6-(pyridoxal phosphate)lysine
 at position 263 in UniProt FT).

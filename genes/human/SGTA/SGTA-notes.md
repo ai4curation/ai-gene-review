@@ -15,7 +15,7 @@ to the proteasome (a maturation-vs-degradation rheostat).
 - [file:human/SGTA/SGTA-uniprot.txt "collaborates with the BAG6 complex to maintain hydrophobic substrates in non-ubiquitinated states"]
 - [file:human/SGTA/SGTA-uniprot.txt "Competes with RNF126 for interaction with BAG6, preventing the ubiquitination of client proteins associated with the BAG6 complex"]
 - [file:human/SGTA/SGTA-uniprot.txt "Binds directly to HSC70 and HSP70 and regulates their ATPase activity"]
-- [file:human/SGTA/SGTA-uniprot.txt "SUBUNIT: Homodimer. ... Interacts (via TPR repeats) with HSP90AA1. ... Interacts (via TPR repeats) with HSPA8/Hsc70; the interaction is direct. Interacts with BAG6 (via ubiquitin-like domain)"]
+- [file:human/SGTA/SGTA-uniprot.txt; not found word for word: SUBUNIT: Homodimer. ... Interacts (via TPR repeats) with HSP90AA1. ... Interacts (via TPR repeats) with HSPA8/Hsc70; the interaction is direct. Interacts with BAG6 (via ubiquitin-like domain)]
 - [file:human/SGTA/SGTA-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus."]
 - [file:human/SGTA/SGTA-uniprot.txt "SIMILARITY: Belongs to the SGT family."]
 

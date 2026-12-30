@@ -27,7 +27,7 @@ D'D3-A1-A2-A3-D4-C1..C6-CTCK).
 - Dimerization (CTCK, ER) and multimerization (D3, Golgi), propeptide acts as pH-dependent oxidoreductase/chaperone: [PMID:17895385 "Von Willebrand factor (VWF) dimerizes through C-terminal CK domains, and VWF dimers assemble into multimers in the Golgi by forming intersubunit disulfide bonds between D3 domains."]; Cys1099/Cys1142 essential.
 - Low pH and Ca2+ drive tubule assembly of D1D2 + D'D3 in WPB [PMID:18182488]; C-terminal dimeric bouquet at acidic pH [PMID:21857647].
 - ER chaperone clients: binds BiP, Grp94, ERp72, calnexin, calreticulin [PMID:10887119]; transient BiP association [PMID:3121636]. NB: the GO "immunoglobulin binding" annotation from PMID:3121636 appears to derive from BiP's alias "heavy chain binding protein" — VWF was shown to associate with BiP, not immunoglobulin.
-- Storage in endothelial Weibel–Palade bodies [PMID:6754744; PMID:3082891; PMID:3087627 "Endothelial cells therefore concentrate a special subclass of very large and biologically potent vWf multimers in Weibel-Palade bodies"]; also platelet alpha granules [PMID:9759493 review; Reactome R-HSA-481007].
+- Storage in endothelial Weibel–Palade bodies [source: PMID:3087627 "Endothelial cells therefore concentrate a special subclass of very large and biologically potent vWf multimers in Weibel-Palade bodies"] (PMID:6754744) (PMID:3082891); also platelet alpha granules [PMID:9759493 review; Reactome R-HSA-481007].
 - Deposited in subendothelial / endothelial ECM [PMID:6754744 "on filaments of the extracellular matrix"; PMID:2839553].
 
 ## Regulation by ADAMTS13

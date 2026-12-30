@@ -69,9 +69,7 @@ trunk). 161 existing GOA rows plus one proposed new row.
   recalcitrant HPV warts with double-negative T cells substituting for the CD4+ compartment
   [PMID:31781092].
 - **HIV-1 receptor.** CD4 binds gp120 at the same D1 surface and induces the conformational
-  change that creates the coreceptor site [PMID:9641677; PMID:20080564 "Binding of the initial
-  receptor, CD4, induces changes in gp120 conformation that allow high-affinity interaction
-  with the coreceptor, CCR5 or CXCR4"]. Treated as a real but non-physiological function:
+  change that creates the coreceptor site [source: PMID:20080564 "Binding of the initial receptor, CD4, induces changes in gp120 conformation that allow high-affinity interaction with the coreceptor, CCR5 or CXCR4"] (PMID:9641677). Treated as a real but non-physiological function:
   GO:0001618 and GO:0046718 are kept as non-core, per the project's convention that virus
   receptor terms are legitimate but not core T cell biology, and the rows where a viral protein
   (Nef, Vpu) targets CD4 get no molecular function on the host side.
@@ -129,8 +127,7 @@ citations) arrived after the annotation review was written and was then sorted c
 
 - *Compact TCR-CD3-pMHCII-CD4 macrocomplex.* FRET between the CD4 and CD3-delta cytosolic
   juxtamembrane regions increases on concurrent engagement of the same agonist pMHC
-  [PMID:27183595 "indicating that concurrent TCR and CD4 engagement of agonist pMHC positions
-  CD3delta and CD4 in a cl"], and notably the clasp domain was replaced by the FRET probe, so
+  [source: PMID:27183595 "indicating that concurrent TCR and CD4 engagement of agonist pMHC positions CD3δ and CD4 in a close spatial relationship"], and notably the clasp domain was replaced by the FRET probe, so
   the proximity is not an artefact of LCK-ITAM binding [PMID:27183595]. This strengthens the
   reasoning behind marking the `part_of` T cell receptor complex row over-annotated: ligand-
   induced proximity is not subunit membership.

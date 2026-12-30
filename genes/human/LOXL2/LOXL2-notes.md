@@ -29,7 +29,7 @@ The reliable core localization is the secretory pathway and extracellular matrix
 
 - Secreted recombinant human LOXL2 and ECM activity are supported by PMID:23319596 and PMID:21835952.
 - Nuclear/cytoplasmic LOXL2 was detected by tumor immunohistochemistry, but this does not demonstrate nuclear catalysis: [PMID:22204712, "The protein manifested decreased nuclear expression and increased cytoplasmic expression."]
-- Endoplasmic-reticulum accumulation was induced by LOXL2 overexpression in carcinoma cells: [PMID:28332555, "We demonstrate that overexpression of LOXL2 promotes its accumulation in the Endoplasmic Reticulum (ER), inducing ER stress and activating the IRE1-XBP1 signalling pathway of the ER-stress response."] It is a maturation/overexpression context rather than the mature extracellular enzyme's terminal site of action.
+- Endoplasmic-reticulum accumulation was induced by LOXL2 overexpression in carcinoma cells: [source: PMID:28332555 "overexpression of LOXL2 promotes its accumulation in the Endoplasmic Reticulum where it interacts with HSPA5 leading to activation of the IRE1-XBP1 signalling pathway of the ER-stress response."] It is a maturation/overexpression context rather than the mature extracellular enzyme's terminal site of action.
 - The UniProt chromosome/chromatin localization currently cites PMID:27735137, which belongs to the disputed H3K4me3 evidence chain described below. It should not be treated as secure catalytic localization.
 
 ## Retraction and disputed H3K4me3 oxidation

@@ -33,7 +33,7 @@ publications (abstracts unless noted), UniProt, and QuickGO.
 - Endocardial cushion mesenchyme proliferation/ECM (chick) [PMID:17064679].
 - Cardiomyocyte proliferation [PMID:23751911 "The T-box transcription factor Tbx20 is necessary and sufficient to promote prenatal cardiomyocyte proliferation"].
 - Adult cardiomyocyte homeostasis [PMID:22080862 "This ablation resulted in the onset of severe cardiomyopathy accompanied by arrhythmias"].
-- Motor neurons: [PMID:15843409 role in Isl2/Hb9 regulation]; [PMID:17119020 "Tbx20 was required for the tangential and the trans-median movement of vestibuloacoustic neurons"].
+- Motor neurons: [PMID:15843409 role in Isl2/Hb9 regulation]; [PMID:17119020; quoted from the paper, not in our copy: Tbx20 was required for the tangential and the trans-median movement of vestibuloacoustic neurons].
 - Human: ASD, valve defects, cardiomyopathy [PMID:17668378]; ASDII/PFO GOF variant [PMID:19762328]; Chinese CHD cohort ASD/TAPVC/TOF [PMID:18834961, abstract-only]; TBX20 expression in TOF biopsies [PMID:18275040, abstract-only].
 
 ## Points of curation interest

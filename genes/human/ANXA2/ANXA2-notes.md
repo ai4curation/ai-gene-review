@@ -12,9 +12,7 @@ for this batch). Research by hand.
 
 ## Core function, and an honest caveat about why this gene is here
 
-The defining activity is simple: [UniProtKB:P07355 "FUNCTION: Calcium-regulated
-membrane-binding protein whose affinity for calcium is greatly enhanced by anionic
-phospholipids. It binds two calcium ions with high affinity."] Almost everything else
+The defining activity is simple: [source: file:human/ANXA2/ANXA2-uniprot.txt "FUNCTION: Calcium-regulated membrane-binding protein whose affinity for calcium is greatly enhanced by anionic phospholipids. It binds two calcium ions with high affinity."] Almost everything else
 annexin A2 does follows from aggregating and bridging anionic membranes when calcium rises —
 exocytosis, endosomal and lysosomal dynamics, raft organisation, plasma-membrane repair.
 
@@ -34,8 +32,7 @@ statement of this, and `GO:0010756` positive regulation of plasminogen activatio
 the functional one.
 
 **The caveat, stated rather than glossed:** UniProt grades this role as inferred, and that was the only evidential caveat recorded here while the measuring paper above was unread.
-[UniProtKB:P07355 "Required for endothelial cell surface plasmin generation and may support
-fibrinolytic surveillance and neoangiogenesis (By similarity)."] carries `ECO:0000250`, by
+[source: file:human/ANXA2/ANXA2-uniprot.txt "Required for endothelial cell surface plasmin generation and may support fibrinolytic surveillance and neoangiogenesis (By similarity)."] carries `ECO:0000250`, by
 similarity to the bovine/mouse protein — so the curated text and the human IDA row rest on
 different footings. And the externalisation itself is unexplained: the protein has no signal
 peptide and is largely cytosolic, yet the surface tetramer is the basis of its best-known
@@ -88,8 +85,7 @@ about mechanism rather than an accusation of invention.
 PMID:22848640 — whose title is "Annexin A2 is a natural extrahepatic inhibitor of the
 PCSK9-induced LDL receptor degradation". The inhibition is of an *outcome*, achieved by
 competing with LDLR for binding to PCSK9 and by lowering PCSK9 levels:
-[UniProtKB:P07355 "Inhibits PCSK9-enhanced LDLR degradation, probably reduces PCSK9 protein
-levels via a translational mechanism but also competes with LDLR for binding with PCSK9"].
+[source: file:human/ANXA2/ANXA2-uniprot.txt "Inhibits PCSK9-enhanced LDLR degradation, probably reduces PCSK9 protein levels via a translational mechanism but also competes with LDLR for binding with PCSK9"].
 
 PCSK9's effect on the LDL receptor is not proteolytic at all — it escorts the receptor to
 the lysosome, and its catalytic activity is confined to autoprocessing. So annexin A2 is not

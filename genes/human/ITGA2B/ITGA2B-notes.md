@@ -14,9 +14,7 @@ of the work rather than merely being required. The fibrinogen-binding pocket is 
 alphaIIb β-propeller and the beta3 βI domain, and the curated record states that the receptor recognises a
 specific dodecapeptide in the fibrinogen γ chain. Added as a `NEW` row.
 
-[UniProtKB:P08514 "Following activation integrin
-alpha-IIb/beta-3 brings about platelet/platelet interaction through
-binding of soluble fibrinogen (PubMed:9111081)."]
+[source: file:human/ITGA2B/ITGA2B-uniprot.txt "Following activation integrin alpha-IIb/beta-3 brings about platelet/platelet interaction through binding of soluble fibrinogen (PubMed:9111081)."]
 
 **A title wrap changed my reading of the reference.** PMID:9111081's first line is about neutrophil
 elastase activating the integrin, which I judged tangential. The full title ends "**Involvement in the

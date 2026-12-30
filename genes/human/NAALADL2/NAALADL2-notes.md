@@ -15,13 +15,11 @@ under scrutiny — but were strengthened as below.
 
 - **Named the interaction partners in the IPI review.** The five GOA `protein binding`
   rows correspond to IntAct/HuRI partners GPR25 (O00155), GRM2 (Q14416), LAPTM4B
-  (Q86VI4), SLC30A3 (Q99726) and ITM2B (Q9Y287) [file:NAALADL2-uniprot.txt "Q58DX5;
-  O00155: GPR25; NbExp=3"]. All five are integral membrane proteins detected by yeast
+  (Q86VI4), SLC30A3 (Q99726) and ITM2B (Q9Y287) [source: file:human/NAALADL2/NAALADL2-uniprot.txt "Q58DX5; O00155: GPR25; NbExp=3"]. All five are integral membrane proteins detected by yeast
   two-hybrid — a system with known limitations for transmembrane baits — and none has a
   functional connection to NAALADL2. This materially supports the over-annotation call.
 - **Anchored the pseudoenzyme claim to UniProt's CAUTION.** Added the explicit CAUTION
-  quote [file:NAALADL2-uniprot.txt "conserved zinc-binding and active sites and therefore
-  has probably lost"] to the reference findings and core_functions support, alongside the
+  quote [source: file:human/NAALADL2/NAALADL2-uniprot.txt "conserved zinc-binding and active sites and therefore has probably lost"] to the reference findings and core_functions support, alongside the
   weaker FUNCTION line ("May be catalytically inactive").
 - **Added the foundational gene paper** PMID:15168106 (Tonkin et al. 2004, Hum Genet;
   fetched full text) as a reference: 1.37 Mb gene at 3q26.3 severed by a CdLS-associated

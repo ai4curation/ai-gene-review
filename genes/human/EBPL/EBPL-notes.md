@@ -8,7 +8,7 @@ The proteins shared a cross-linking result. [PMID:12760743, “Chemical cross-li
 
 ## Localization
 
-Figure 6 shows perinuclear staining of EBPL and EBP [PMID:12760743, Figure 6, “A granular distribution of EBPL and EBP immunoreactivities across the cytoplasm and strong perinuclear but no plasmalemmal staining were observed.”]. Independently, the Human Protein Atlas assigns endogenous EBPL to the ER with Supported reliability. HPA049891 stains the ER in HEK293 and PC-3 cells. The HPA and UniProt records support ER membrane residence. The biochemical activity performed there remains unknown. [Source records](EBPL-source-records.md)
+Figure 6 shows perinuclear staining of EBPL and EBP [PMID:12760743, Figure 6; quoted from the paper, not in our copy: A granular distribution of EBPL and EBP immunoreactivities across the cytoplasm and strong perinuclear but no plasmalemmal staining were observed.]. Independently, the Human Protein Atlas assigns endogenous EBPL to the ER with Supported reliability. HPA049891 stains the ER in HEK293 and PC-3 cells. The HPA and UniProt records support ER membrane residence. The biochemical activity performed there remains unknown. [Source records](EBPL-source-records.md)
 
 ## Literature search
 

@@ -2,7 +2,7 @@
 
 ## Identity and isoforms
 
-- Human SHC1 / ShcA; three major isoforms p46Shc, p52Shc (alternative translation start) and p66Shc (alternative promoter, extra N-terminal CH2). Domain order PTB (PID) - CH1 - SH2. [UniProt:P29353 "Isoform p46Shc and isoform p52Shc, once phosphorylated, couple activated receptor tyrosine kinases to Ras via the recruitment of the GRB2/SOS complex"]
+- Human SHC1 / ShcA; three major isoforms p46Shc, p52Shc (alternative translation start) and p66Shc (alternative promoter, extra N-terminal CH2). Domain order PTB (PID) - CH1 - SH2. [source: file:human/SHC1/SHC1-uniprot.txt "Isoform p46Shc and isoform p52Shc, once phosphorylated, couple activated receptor tyrosine kinases to Ras via the recruitment of the GRB2/SOS complex"]
 - All GOA rows are on the canonical accession P29353; none are isoform-specific in the GOA file, so no `isoform` fields were added. Isoform differences are handled in review reasons (p46 mitochondrial matrix; p66 oxidative stress).
 
 ## Core molecular function: phosphotyrosine adaptor

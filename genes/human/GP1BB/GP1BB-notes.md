@@ -6,8 +6,7 @@ Human GP1BB, UniProtKB:P13224. Platelet-receptor batch. Research by hand.
 
 `GO:0004888` **transmembrane signaling receptor activity** (NAS). GPIbβ carries no ligand-binding domain —
 the leucine-rich repeat region that captures VWF is on GPIbα. Its role is structural and regulatory:
-[UniProtKB:P13224 "SUBUNIT: Two GP-Ib beta are disulfide-linked to one GP-Ib alpha. GP-IX
-is complexed with the GP-Ib heterodimer via a non covalent linkage."] It is required for surface
+[source: file:human/GP1BB/GP1BB-uniprot.txt "SUBUNIT: Two GP-Ib beta are disulfide-linked to one GP-Ib alpha. GP-IX is complexed with the GP-Ib heterodimer via a non covalent linkage."] It is required for surface
 expression of the complex, and its cytoplasmic tail is phosphorylated by PKA.
 
 A subunit of a receptor complex is not itself a transmembrane signalling receptor. `MARK_AS_OVER_ANNOTATED`

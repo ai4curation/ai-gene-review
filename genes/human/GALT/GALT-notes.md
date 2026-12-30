@@ -17,7 +17,7 @@ catabolism:
   residues 184–186), forming a phospho-His–UMP intermediate with release of glucose-1-P;
   the intermediate then transfers UMP to gal-1-P to form UDP-Gal.
   [PMID:27005423 "In the first step, hydrolysis of the UDP-sugar substrate results in a phospho-histidine bond between uridine monophosphate (UMP) and His166 (His186 in hGALT) from the active site motif 'HPH' (residues 164-166), with the release of hexose 1-phosphate"]
-  [PMID:22461411 "the enzyme catalyzes the above-mentioned reaction through a double displacement mechanism ... to form an uridylyl-enzyme intermediate"]
+  [source: PMID:22461411 "the GALT enzyme catalyzes the above-mentioned reaction through a double displacement mechanism ... to form an uridylyl-enzyme intermediate"]
 - **Homodimer**, obligate; each active site formed by residues from BOTH subunits.
   [PMID:27005423 "hGALT is an obligate dimer, where each active site is formed by both dimeric subunits"]
   UniProt SUBUNIT: "Homodimer. {ECO:0000269|PubMed:27005423}."
@@ -25,7 +25,7 @@ catabolism:
   ONE divalent metal site per monomer (Glu202, His301, His319, His321), ~20 Å from the
   active site, preferring Zn2+; Zn2+ stabilises the protein and prevents aggregation.
   UniProt COFACTOR annotates "Binds 2 zinc ions per subunit" (ECO:0000305|PubMed:27005423).
-  [PMID:27005423 "the observed hGALT metal site is located ~20 A away from the active site ... Altogether our findings suggest hGALT contains one Zn2+ binding site, which confers stability to the protein"]
+  [source: PMID:27005423 "Altogether our findings suggest hGALT contains one Zn2+ binding site, which confers stability to the protein."]
   Note: the E. coli enzyme has separate Zn (catalytic-stabilising) and Fe sites; those
   residues are NOT all conserved in human GALT — so zinc here is structural.
 - **Localization: cytosol** (GO:0005829). Cytosolic metabolic enzyme (Reactome TAS;

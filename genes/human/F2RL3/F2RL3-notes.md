@@ -4,8 +4,7 @@ Human F2RL3, UniProtKB:Q96RI0. PAR-family batch of the RGD_PATHWAY_ONTOLOGY camp
 
 ## Core function
 
-[UniProtKB:Q96RI0 "FUNCTION: Receptor for activated thrombin or trypsin coupled to G proteins that
-stimulate phosphoinositide hydrolysis (PubMed:10079109)."]
+[source: file:human/F2RL3/F2RL3-uniprot.txt "FUNCTION: Receptor for activated thrombin or trypsin coupled to G proteins that stimulate phosphoinositide hydrolysis (PubMed:10079109)."]
 
 PAR4 is the second of the two thrombin receptors that signal in human platelets. Its distinguishing
 feature is what it *lacks*: the hirudin-like binding sequence that gives PAR1 high thrombin affinity. So

@@ -7,22 +7,22 @@ UniProtKB:P11217, HGNC:9726, EC 2.4.1.1, 842 aa.
 - Catalyzes phosphorolytic cleavage of alpha-1,4 glycosidic bonds at glycogen non-reducing
   ends, releasing alpha-D-glucose-1-phosphate (Rhea:RHEA:41732, EC 2.4.1.1). Stops ~4 residues
   from alpha-1,6 branch points.
-  [file:UniProt CATALYTIC ACTIVITY, "Reaction=[(1->4)-alpha-D-glucosyl](n) + phosphate = [(1->4)-alpha-D-glucosyl](n-1) + alpha-D-glucose 1-phosphate"]
+  [source: file:human/PYGM/PYGM-uniprot.txt "Reaction=[(1->4)-alpha-D-glucosyl](n) + phosphate = [(1->4)-alpha-D-glucosyl](n-1) + alpha-D-glucose 1-phosphate"] (CATALYTIC ACTIVITY)
 - Cofactor: pyridoxal 5'-phosphate (PLP) covalently attached at Lys-681
-  [file:UniProt COFACTOR "Name=pyridoxal 5'-phosphate"; MOD_RES 681 "N6-(pyridoxal phosphate)lysine"].
+  [source: file:human/PYGM/PYGM-uniprot.txt "Name=pyridoxal 5'-phosphate"] (COFACTOR) [source: file:human/PYGM/PYGM-uniprot.txt "N6-(pyridoxal phosphate)lysine"] (MOD_RES 681).
 - Homodimer (phosphorylase b); homotetramer for active phosphorylase A
-  [file:UniProt SUBUNIT "Homodimer ... Homotetramer; to form the enzymatically active phosphorylase A"].
+  [source: file:human/PYGM/PYGM-uniprot.txt "Homodimer ... Homotetramer; to form the enzymatically active phosphorylase A"] (SUBUNIT).
 - Allosteric enzyme: activated by AMP; inhibited by ATP, ADP, glucose-6-phosphate
-  [file:UniProt ACTIVITY REGULATION "activated by AMP and inhibited by ATP, ADP, and glucose-6-phosphate"].
+  [source: file:human/PYGM/PYGM-uniprot.txt "activated by AMP and inhibited by ATP, ADP, and glucose-6-phosphate"] (ACTIVITY REGULATION).
 - Covalent regulation: phosphorylation of Ser-15 by phosphorylase kinase (PHK) converts
   phosphorylase b (inactive) → phosphorylase a (active)
-  [file:UniProt PTM "Phosphorylation of Ser-15 converts phosphorylase B (unphosphorylated) to phosphorylase A"].
+  [source: file:human/PYGM/PYGM-uniprot.txt "Phosphorylation of Ser-15 converts phosphorylase B (unphosphorylated) to phosphorylase A"] (PTM).
 - Cytosolic. Expressed skeletal-muscle-enriched (HPA: skeletal muscle, tongue).
 
 ## Disease
 - GSD5 / McArdle disease [MIM:232600]: exercise intolerance, cramps, muscle weakness,
   recurrent myoglobinuria (rhabdomyolysis), "second wind" phenomenon.
-  [file:UniProt DISEASE "myopathy characterized by exercise intolerance, cramps, muscle weakness and recurrent myoglobinuria"]
+  [source: file:human/PYGM/PYGM-uniprot.txt "myopathy characterized by exercise intolerance, cramps, muscle weakness and recurrent myoglobinuria"] (DISEASE)
 
 ## Key experimental refs (cached)
 - PMID:1150650 (Carty, Tu, Graves 1975): CATALYTIC ACTIVITY, ACTIVITY REGULATION, SUBUNIT,

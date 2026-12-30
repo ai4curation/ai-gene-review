@@ -7,9 +7,7 @@ membrane subunit of the **serine palmitoyltransferase (SPT)** holoenzyme, which
 catalyses the **first, committed and rate-limiting step of de novo sphingolipid
 biosynthesis**: the PLP-dependent condensation of **L-serine + palmitoyl-CoA ->
 3-ketodihydrosphinganine (3-oxosphinganine) + CO2 + CoA** (EC 2.3.1.50) at the
-**ER membrane** [file:human/SPTLC1/SPTLC1-uniprot.txt; PMID:9363775 "It catalyzes the
-pyridoxal-5'-phosphate-dependent condensation of L-serine and palmitoyl-CoA to
-3-oxosphinganine."].
+**ER membrane** [source: PMID:9363775 "It catalyzes the pyridoxal-5'-phosphate-dependent condensation of L-serine and palmitoyl-CoA to 3-oxosphinganine."].
 
 The catalytic core is a **heterodimer of SPTLC1 + SPTLC2 (or SPTLC3)** that assembles
 as a dimer of heterodimers; small subunits **SPTSSA/SPTSSB** confer full activity and

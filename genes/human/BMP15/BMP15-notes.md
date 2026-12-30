@@ -12,8 +12,7 @@ Oocyte-secreted member of the TGF-beta superfamily, the paralog/partner of GDF9.
   primary follicle stage and continuing through ovulation"; "BMP-15 is most closely related to
   and shares a coincident expression pattern with the mouse growth/differentiation factor 9
   (GDF-9) gene that is essential for female fertility"].
-- UniProt FUNCTION: [file:human/BMP15/BMP15-uniprot.txt "Oocyte-specific\n       growth/differentiation
-  factor that stimulates folliculogenesis and granulosa cell (GC) growth"].
+- UniProt FUNCTION: [source: file:human/BMP15/BMP15-uniprot.txt "Oocyte-specific growth/differentiation factor that stimulates folliculogenesis and granulosa cell (GC) growth"].
 - UniProt SUBCELLULAR LOCATION: [file:human/BMP15/BMP15-uniprot.txt "SUBCELLULAR LOCATION: Secreted"].
 - Unusual among the family: the mature peptide lacks the cysteine that forms the inter-chain
   covalent dimer, so BMP15 forms a non-covalent homodimer (UniProt SUBUNIT: "Homodimer. But, in

@@ -52,7 +52,7 @@ and autosomal dominant/recessive distal renal tubular acidosis (DRTA1/DRTA4).
 - Kidney AE1 basolateral residency requires GAPDH:
   [PMID:20980406 "in the kidney, GAPDH is required for kidney AE1 to achieve stable basolateral residency"]
 - Mutant transport loss (SAO/dRTA):
-  [PMID:10926824 "Red cells with A858D/SAO had only 3% of the SO(4)(2-) efflux of normal cells, the lowest anion transport activity so far reported for human red cells"]
+  [source: PMID:10926824 "Red cells with A858D/SAO had only 3% ofthe SO(4)(2-) efflux of normal cells, thelowest anion transport activity so far reported for human red cells."]
 - Subunit (dimer/tetramer):
   [file:human/SLC4A1/SLC4A1-uniprot.txt CC:SUBUNIT "A dimer in solution, but in its membrane environment, it exists primarily as a mixture of dimers and tetramers"]
 

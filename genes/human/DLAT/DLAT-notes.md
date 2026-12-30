@@ -24,9 +24,7 @@ and catalytic core of the complex.
   dodecahedron shape"; PMID:19240034 "60-meric dodecahedral core comprising the C-terminal domains
   of E2p"; PMID:18184588 "Dihydrolipoyl acetyltransferase (E2) is the central component"].
 - **Cofactor / lipoyl**: two covalent lipoyl cofactors at K132 and K259 (lipoyl-binding domains 1
-  and 2); the lipoyl arm shuttles intermediates between active sites [PMID:25525879 K132/K259
-  lipoyl; PMID:18184587 "lipoyl domains of E2 that carry catalytic intermediates shuttle between
-  E1, E2, and E3 active sites"]. SIRT4 delipoylates DLAT to inhibit PDH (regulatory, non-core).
+  and 2); the lipoyl arm shuttles intermediates between active sites [source: PMID:18184587 "lipoyl domains of E2 that carry catalytic intermediates shuttle between E1, E2, and E3 active sites"] (K132/K259 lipoyl) (PMID:25525879). SIRT4 delipoylates DLAT to inhibit PDH (regulatory, non-core).
 - **Disease**: biallelic loss-of-function DLAT variants cause pyruvate dehydrogenase E2 deficiency
   (PDHE2, MIM:245348) — a rare PDH-deficiency subtype with childhood lactic acidosis, episodic
   dystonia and neurologic dysfunction [UniProt DISEASE; PMID:16049940; disorders KB Orphanet

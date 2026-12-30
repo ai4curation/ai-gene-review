@@ -43,7 +43,7 @@ causes LR axis malformations → LEFTY2 is a core determinant of left/right symm
 - extracellular region (IBA/IEA/Reactome TAS): secreted — ACCEPT.
 - extracellular matrix (HDA PMID:23658023): LEFTY2 (as "TGF-β4") detected by
   MS in human PSF-derived ECM supporting hESC growth
-  [PMID:23658023 proteomic table, "LEFTY2TGF-β4 ... 16.7"]. Secreted factor
+  [PMID:23658023, proteomic table; not found word for word in our copy: LEFTY2TGF-β4 ... 16.7]. Secreted factor
   associating with ECM; peripheral → KEEP_AS_NON_CORE.
 - platelet alpha granule lumen (TAS Reactome R-HSA-481007, Platelet
   degranulation): secreted factor stored in platelet alpha granules (alpha granules

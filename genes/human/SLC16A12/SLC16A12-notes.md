@@ -155,8 +155,7 @@ biosynthesis term names the enzymes; moving the intermediate between organs is n
   segregates with it (abstract of PMID:26376857). Full text of PMID:33459166: neither heterozygous
   nor knockout rats excrete more glucose.
 - Mechanism of dominance is unresolved. The truncated protein is retained in the ER and does not
-  trap the wild type [PMID:21778275 "the truncated protein was retained in the endoplasmic
-  reticulum (ER) whereas full-length MCT12 was trafficked to the PM"]; complete loss gives no eye
+  trap the wild type [PMID:21778275; quoted from the paper, not in our copy: the truncated protein was retained in the endoplasmic reticulum (ER) whereas full-length MCT12 was trafficked to the PM]; complete loss gives no eye
   phenotype in the rat [PMID:21778275 "In the Slc16a12(TKO) rat, complete loss of MCT12 did not
   result in any detectable ocular phenotype"]; the authors conclude [PMID:21778275 "These data
   support a model whereby the SLC16A12 (c.643C>T) mutation causes juvenile cataract by a defect in

@@ -23,8 +23,7 @@
   [PMID:21164014 "We identified cyclic adenosine monophosphate-regulated phosphoprotein 19
   (Arpp19) and α-Endosulfine as two substrates of Gwl that, when phosphorylated by this
   kinase, associate with and inhibit PP2A, thus promoting mitotic entry."]
-  [PMID:38123684 "ARPP19 strictly requires phosphorylation by MASTL kinase to inhibit
-  PP2A:B55"] [PMID:38123684 "pS62-ARPP19 functions first as an inhibitor of PP2A:B55 but
+  [PMID:38123684; not found word for word in our copy: ARPP19 strictly requires phosphorylation by MASTL kinase to inhibit PP2A:B55] [PMID:38123684 "pS62-ARPP19 functions first as an inhibitor of PP2A:B55 but
   later becomes a substrate"]
 - Structure: cryo-EM 8TTB of PP2A:B55 with thiophosphorylated ARPP19; tripartite binding
   to the top of B55 (res 25-61), PP2Ac (pS62 + helix alpha4) and a distal B55 pocket

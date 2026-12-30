@@ -21,11 +21,11 @@ these feed the NMNAT step of NAD+ biosynthesis.
 - PMID:15137942 (Bieganowski & Brenner, Cell 2004). Discovery paper: identified conserved NRK
   genes (yeast + human) establishing a Preiss-Handler-independent route to NAD+ via nicotinamide
   riboside; NRKs "found to be highly specific for phosphorylation of nicotinamide riboside and the
-  cancer drug tiazofurin" [PMID:15137942 "found to be highly \nspecific for phosphorylation of nicotinamide riboside and the cancer drug \ntiazofurin"]. Abstract-only in cache (full_text_available: false); curator (Reactome EXP) read full text.
+  cancer drug tiazofurin" [source: PMID:15137942 "found to be highly specific for phosphorylation of nicotinamide riboside and the cancer drug tiazofurin"]. Abstract-only in cache (full_text_available: false); curator (Reactome EXP) read full text.
 - PMID:8809081 (Sasiak & Saunders, Arch Biochem Biophys 1996). Purified the human enzyme
   ("nicotinamide ribonucleoside kinase") to near-homogeneity from placenta; monomer ~29-32 kDa,
   pI 5.6, requires ATP, pH optimum 6.5-9.0. "NRK phosphorylated several substrates including
-  nicotinamide ribonucleoside, guanosine, tiazofurin, and 3-deazaguanosine" [PMID:8809081 "NRK phosphorylated several substrates including \nnicotinamide ribonucleoside, guanosine, tiazofurin, and 3-deazaguanosine"]. Abstract-only in cache.
+  nicotinamide ribonucleoside, guanosine, tiazofurin, and 3-deazaguanosine" [source: PMID:8809081 "NRK phosphorylated several substrates including nicotinamide ribonucleoside, guanosine, tiazofurin, and 3-deazaguanosine"]. Abstract-only in cache.
 - PMID:17914902 (Tempel et al., PLoS Biol 2007). "Nicotinamide riboside kinase structures reveal
   new pathways to NAD+." X-ray structures (1.32 Å) of human NRK1 in complex with ATP and substrates;
   substrate specificity, kinetics, mutagenesis of catalytic Asp-36 and Glu-98. Establishes both

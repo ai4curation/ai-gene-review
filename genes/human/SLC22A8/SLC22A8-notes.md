@@ -11,7 +11,7 @@ organic anion uptake for efflux of intracellular dicarboxylate (chiefly 2-oxoglu
 alpha-ketoglutarate or glutarate). The outwardly directed dicarboxylate gradient is maintained
 by Na(+)-dicarboxylate cotransporters (NaDC3/SLC13A3) that use the inward Na(+) gradient set by
 the Na(+)/K(+)-ATPase; OAT3 itself is thus coupled to the Na(+) gradient only indirectly and is
-not a Na(+)- or proton-symporter [UniProtKB:Q8TCC7 CC:FUNCTION, "organic anion/dicarboxylate exchanger that couples organic anion uptake indirectly to the sodium gradient"].
+not a Na(+)- or proton-symporter [source: file:human/SLC22A8/SLC22A8-uniprot.txt "organic anion/dicarboxylate exchanger that couples organic anion uptake indirectly to the sodium gradient"] (CC:FUNCTION).
 
 - Mechanism / exchanger: "Human organic anion transporter 3 (hOAT3) can operate as an exchanger and mediate secretory urate flux" [PMID:14586168 title]. UniProt records the explicit exchange reactions, e.g. urate(in) + 2-oxoglutarate(out) and estrone-3-sulfate(out) + glutarate(in) [UniProtKB:Q8TCC7 CATALYTIC ACTIVITY, Rhea:72403/72151].
 - Broad substrate range (endogenous): urate/uric acid, estrone-3-sulfate (E1S), DHEA-sulfate, cortisol, prostaglandins E2/F2alpha, cAMP, the tryptophan metabolites kynurenate and xanthurenate, uremic toxins (indoxyl sulfate, indole-acetate, hippurate, CMPF), and biopterins (BH4, BH2, sepiapterin) [UniProtKB:Q8TCC7 CC:FUNCTION].

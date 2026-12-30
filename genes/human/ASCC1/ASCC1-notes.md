@@ -36,8 +36,7 @@ The PN projection report proposes two candidate additions for ASCC1:
 GO:0006515 protein quality control for misfolded or incompletely synthesized
 proteins and GO:0072344 rescue of stalled cytosolic ribosome, from
 `Translation|Cytosolic translation|Ribosome-associated QC|Ribosomal rescue`
-[file:projects/PROTEOSTASIS/reports/pn_projection/pn_projected_candidate_additions.tsv
-"ASCC1		GO:0072344	rescue of stalled cytosolic ribosome"].
+[file:projects/PROTEOSTASIS/reports/pn_projection/pn_projected_candidate_additions.tsv; not found word for word: ASCC1		GO:0072344	rescue of stalled cytosolic ribosome].
 
 I did not promote these to ASCC1 GO annotations. The ASCC1-specific literature
 reviewed here supports nuclear ASCC transcription and alkylation-damage repair,

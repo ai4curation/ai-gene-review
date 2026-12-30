@@ -53,7 +53,7 @@ phosphoethanolamine + CTP + H(+) -> CDP-ethanolamine + diphosphate.
 - Biallelic hypomorphic PCYT2 variants cause **autosomal-recessive complex hereditary
   spastic paraplegia (SPG82; MIM:618770)**: "global developmental delay with regression,
   spastic para- or tetraparesis, epilepsy and progressive cerebral and cerebellar atrophy"
-  [PMID:31637422 "global developmental delay with regression, spastic para- or tetraparesis, epilepsy and\nprogressive cerebral and cerebellar atrophy"].
+  [source: PMID:31637422 "global developmental delay with regression, spastic para- or tetraparesis, epilepsy and progressive cerebral and cerebellar atrophy"].
 - Patient variants are hypomorphic with "reduced enzyme activity"
   [PMID:31637422 "reduced enzyme activity"]; complete loss is likely lethal in vertebrates
   (Pcyt2-null mice embryonically lethal).

@@ -6,8 +6,7 @@ Research by hand.
 ## The thrombin receptor that isn't
 
 PAR2 is the **one member of the family thrombin does not activate**. UniProt is unambiguous:
-[UniProtKB:P55085 "FUNCTION: Receptor for trypsin and trypsin-like enzymes coupled to G proteins
-(PubMed:28445455)."]
+[source: file:human/F2RL1/F2RL1-uniprot.txt "FUNCTION: Receptor for trypsin and trypsin-like enzymes coupled to G proteins (PubMed:28445455)."]
 
 Yet GOA gives it `GO:0015057` **thrombin-activated receptor activity** and `GO:0070493` thrombin-activated
 receptor signaling pathway — both from the same InterPro2GO mapping (`GO_REF:0000002`). Both removed, with

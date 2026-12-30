@@ -12,10 +12,8 @@ for this batch). Research by hand.
 
 ## Core function
 
-[UniProtKB:P03952 "FUNCTION: Participates in the surface-dependent activation of blood
-coagulation. Activates, in a reciprocal reaction, coagulation factor XII/F12 after binding
-to negatively charged surfaces. Releases bradykinin from HMW kininogen"], and
-[UniProtKB:P03952 "converting prorenin into renin."]
+[source: file:human/KLKB1/KLKB1-uniprot.txt "FUNCTION: Participates in the surface-dependent activation of blood coagulation. Activates, in a reciprocal reaction, coagulation factor XII/F12 after binding to negatively charged surfaces. Releases bradykinin from HMW kininogen"], and
+[source: file:human/KLKB1/KLKB1-uniprot.txt "converting prorenin into renin."]
 
 Three things follow from that: the reciprocal activation with factor XII is the
 amplification step of the contact system; the release of bradykinin from its own carrier is

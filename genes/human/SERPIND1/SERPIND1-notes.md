@@ -5,9 +5,7 @@ Research by hand.
 
 ## Core function
 
-[UniProtKB:P05546 "FUNCTION: Thrombin inhibitor activated by the glycosaminoglycans,
-heparin or dermatan sulfate. In the presence of the latter, HC-II becomes the predominant
-thrombin inhibitor in place of antithrombin III"]
+[source: file:human/SERPIND1/SERPIND1-uniprot.txt "FUNCTION: Thrombin inhibitor activated by the glycosaminoglycans, heparin or dermatan sulfate. In the presence of the latter, HC-II becomes the predominant thrombin inhibitor in place of antithrombin III"]
 
 Two things distinguish it from antithrombin, and both follow from that sentence. It is
 essentially thrombin-specific rather than broad. And **dermatan sulfate** works as well as
@@ -29,8 +27,7 @@ convention. (Correction, 2026-12-27: this previously ended "Raised as a `suggest
 no longer only asks the question - it asserts `GO:0008201` as a NEW row, grounded on the mutagenesis and variant
 features of the UniProt record and on PMID:1939083.)
 
-Also absent: [UniProtKB:P05546 "FUNCTION: Peptides at the N-terminal of HC-II have chemotactic
-activity for both monocytes and neutrophils."] — an experimentally supported activity of a
+Also absent: [source: file:human/SERPIND1/SERPIND1-uniprot.txt "FUNCTION: Peptides at the N-terminal of HC-II have chemotactic activity for both monocytes and neutrophils."] — an experimentally supported activity of a
 cleavage fragment, with no GOA counterpart. Raised as a second question, since how to
 annotate a fragment's activity on the parent gene is a genuine curatorial choice rather than
 something to assert.

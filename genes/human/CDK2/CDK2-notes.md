@@ -25,9 +25,7 @@ CMGC group, CDC2/CDKX subfamily. EC 2.7.11.22. Gene on chromosome 12.
   p33 kinase [PMID:1653904]. Cyclin A is required at two points in the human cell cycle
   (S-phase entry and mitosis) [PMID:1312467]. Cyclin E2 is a G1 cyclin and activating partner
   of CDK2 and CDK3 [PMID:9840943]. Atypical activator Speedy/RINGO (SPDYA) can activate CDK2
-  independent of T-loop phosphorylation [PMID:28666995, "Interaction with SPDYA promotes
-  kinase activation via a conformation change that alleviates obstruction of the
-  substrate-binding cleft by the T-loop"].
+  independent of T-loop phosphorylation [source: file:human/CDK2/CDK2-uniprot.txt "Interaction with SPDYA promotes kinase activation via a conformation change that alleviates obstruction of the substrate-binding cleft by the T-loop"] (PMID:28666995).
 
 ## Inhibitors
 

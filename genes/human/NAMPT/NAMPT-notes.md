@@ -65,7 +65,7 @@ enzymatic activity (NMN mimics the effect; the NAMPT inhibitor APO866 blocks it)
 Verbatim single-line quotes:
 - "ePBEF/NAMPT/visfatin (10-250 ng/ml) induced iNOS in a"
 - "triggered a biphasic ERK 1/2 activation"
-- "elicited a sustained \nactivation of NF-kappaB" -> use "activation of NF-kappaB and triggered a biphasic ERK 1/2 activation." (single line 70)
+- "elicited a sustained activation of NF-kappaB" -> use "activation of NF-kappaB and triggered a biphasic ERK 1/2 activation." (single line 70)
 - "exogenous nicotinamide mononucleotide, the product"
 - "of NAMPT activity, mimicked NF-kappaB activation and iNOS induction by"
 
@@ -86,7 +86,7 @@ treat the signaling/inflammation BP terms as KEEP_AS_NON_CORE.
 - Secreted / extracellular region: eNAMPT/visfatin is genuinely released despite
   lacking a signal peptide; secreted into milk at ~100x serum levels
   [PMID:21741723 "visfatin is abundantly secreted into"] and by inflamed endothelium
-  [PMID:24130902 "IL-1β promoted \nvisfatin secretion"]. KEEP_AS_NON_CORE (secreted form).
+  [source: PMID:24130902 "IL-1β promoted visfatin secretion"]. KEEP_AS_NON_CORE (secreted form).
 - Extracellular exosome (GO:0070062): HDA from two large exosome-proteomics datasets
   [PMID:23533145 prostatic-secretion exosomes; PMID:20458337 B-cell exosomes]. These
   are high-throughput proteomic detections; keep as non-core.
@@ -108,8 +108,7 @@ Real but derivative of enzymatic NAD output; KEEP_AS_NON_CORE.
 - GO:0005515 protein binding, IPI PMID:32296183: HuRI binary interactome (high-throughput
   Y2H); interactor USP49 (Q70CQ1-2). MARK_AS_OVER_ANNOTATED.
 - GO:0042802 identical protein binding, IPI PMID:16783377 and PMID:19666527: NAMPT is a
-  homodimer, well supported [PMID:16783377 "SUBUNIT" homodimer; from UniProt
-  "Homodimer. {ECO:0000269|PubMed:16783377}."]. Homodimerization is functionally real
+  homodimer, well supported [source: file:human/NAMPT/NAMPT-uniprot.txt "SUBUNIT"] (PMID:16783377) [source: file:human/NAMPT/NAMPT-uniprot.txt "Homodimer. {ECO:0000269|PubMed:16783377}."] (homodimer; from UniProt) (PMID:16783377). Homodimerization is functionally real
   (the FK866 site and active site lie at the dimer interface), so ACCEPT / KEEP_AS_NON_CORE
   rather than over-annotated. GO:0042802 IEA (GO_REF:0000120) is redundant with these.
 
@@ -117,7 +116,7 @@ Real but derivative of enzymatic NAD output; KEEP_AS_NON_CORE.
 
 This paper is primarily about HCLS1/HAX1/LEF-1 in granulopoiesis. It references the
 Nampt-NAD+-SIRT1 pathway as an upstream trigger of G-CSF-induced granulopoiesis
-[PMID:23001182 "G-SCF induces granulopoiesis via upregulation \nof the Nampt-NAD+-SIRT1 pathway"],
+[source: PMID:23001182 "G-SCF induces granulopoiesis via upregulation of the Nampt-NAD+-SIRT1 pathway"],
 but NAMPT is treated as a pathway component whose mRNA is measured as a control; the
 paper does not demonstrate NAMPT acting directly as a Pol II transcriptional activator.
 The BHF-UCL IDA "positive regulation of transcription by RNA polymerase II" is an

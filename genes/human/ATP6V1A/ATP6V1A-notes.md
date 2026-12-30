@@ -18,7 +18,7 @@ The primary role of ATP6V1A is to hydrolyze ATP and power proton translocation a
 
 The complete human V-ATPase structure was determined by cryo-EM (Wang et al. 2020, PMID:33065002). The V1 complex consists of three catalytic AB heterodimers forming a heterohexamer, three EG peripheral stalks, one central rotor (subunits D and F), and regulatory subunits C and H. ATP hydrolysis by subunit A (the catalytic subunit) at the AB interface drives rotation of the central rotor, which in turn drives proton translocation through the V0 ring.
 
-[PMID:33065002 "The V1 ATPase is composed of three copies of subunits A, B, E, and G, and one copy of subunit C, D, F, and H."]
+[source: PMID:33065002 "The V 1 ATPase is composed of three copies of subunits A, B, E, and G, and one copy of subunit C, D, F, and H"]
 
 ## mTORC1 lysosomal amino acid sensing
 

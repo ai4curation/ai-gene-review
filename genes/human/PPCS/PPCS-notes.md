@@ -38,7 +38,7 @@
 ## Disease
 
 - **CMD2C = dilated cardiomyopathy, autosomal recessive** (MIM:618189), caused by biallelic PPCS variants (107-111del, A180P, E233V), which reduce/abolish ligase activity and decrease protein abundance and cellular CoA.
-  [file:human/PPCS/PPCS-uniprot.txt "A form of\nCC       dilated cardiomyopathy"] (paraphrase; see UniProt DISEASE block), [PMID:29754768 "biallelic mutations in PPCS, linking CoA synthesis with a cardiac phenotype"], [PMID:29754768 "Biochemical analysis revealed a decrease in CoA levels in fibroblasts of all affected individuals."]
+  [source: file:human/PPCS/PPCS-uniprot.txt "A form of dilated cardiomyopathy"] (paraphrase; see UniProt DISEASE block), [PMID:29754768 "biallelic mutations in PPCS, linking CoA synthesis with a cardiac phenotype"], [PMID:29754768 "Biochemical analysis revealed a decrease in CoA levels in fibroblasts of all affected individuals."]
 - Pantethine (a PPCS-independent CoA source) proposed as targeted treatment.
   [PMID:29754768 "CoA biosynthesis can occur with pantethine as a source independent from PPCS, suggesting pantethine as targeted treatment"]
 

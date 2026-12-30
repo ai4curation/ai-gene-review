@@ -9,15 +9,15 @@ Class IA PI3K regulatory subunit alpha. 724 aa. Family: PI3K p85 subunit family.
 - Domain layout: N-terminal SH3 -> proline-rich -> BCR/RhoGAP-homology (BH) -> nSH2 -> iSH2
   (coiled-coil) -> cSH2. iSH2 is the principal high-affinity p110-binding region; nSH2/cSH2
   bind phosphotyrosine and make inhibitory contacts with p110
-  [file:PIK3R1-deep-research-falcon.md "iSH2 is the principal p110-binding coiled coil"].
+  [source: file:human/PIK3R1/PIK3R1-deep-research-falcon.md "iSH2 is the principal p110-binding coiled coil"].
 - Not an enzyme. Lipid-kinase catalysis belongs to the p110 catalytic subunit (PIK3CA/CB/CD)
-  [file:PIK3R1-deep-research-falcon.md "p85α is not an enzyme"].
+  [source: file:human/PIK3R1/PIK3R1-deep-research-falcon.md "p85α is not an enzyme"].
 
 ## Core function (established)
 - Non-catalytic regulatory/adaptor subunit of class IA PI3K: stabilizes p110, restrains basal
   lipid-kinase activity (autoinhibition), and couples the heterodimer to tyrosine-phosphorylated
   receptors/adaptors, allosterically activating and positioning it at the membrane
-  [file:PIK3R1-deep-research-falcon.md "stabilizes p110α/β/δ while suppressing basal lipid-kinase activity"].
+  [source: file:human/PIK3R1/PIK3R1-deep-research-falcon.md "stabilizes p110α/β/δ while suppressing basal lipid-kinase activity"].
 - Structural: nSH2 of p85α "form[s] a scaffold for the entire enzyme complex"
   [PMID:19805105 "domain of p85alpha is shown to form a scaffold for the entire enzyme complex"];
   p85α polypeptide is "a protein required for its enzymatic" activity of p110α
@@ -31,7 +31,7 @@ Class IA PI3K regulatory subunit alpha. 724 aa. Family: PI3K p85 subunit family.
 
 ## SH2 phosphotyrosine binding / receptor coupling (adaptor recruitment)
 - SH2 domains dock phosphorylated YXXM motifs on RTKs and IRS proteins
-  [file:PIK3R1-deep-research-falcon.md "p85α SH2 domains recognize phosphorylated YXXM motifs"].
+  [source: file:human/PIK3R1/PIK3R1-deep-research-falcon.md "p85α SH2 domains recognize phosphorylated YXXM motifs"].
 - Direct binding to IGF1R: "phosphatidylinositol 3-kinase interact directly and specifically with
   the IGFIR." [PMID:7541045].
 - INSR interaction via SH2/YTHM motif (UniProt SUBUNIT; PMID:7537849 characterizes the NPEY docking).

@@ -62,8 +62,7 @@ makes and destroys epitopes, depending on length: "ERAP1 trimmed peptides that w
 residues or longer, but spared eight-residue peptides" and "By destroying such nine-residue
 peptides in normal human cells, ERAP1 reduced the overall supply of antigenic peptides"
 [PMID:12436110]. It works with ERAP2, whose specificity is complementary [PMID:15908954].
-It is IFN-γ inducible [PMID:12436109; file:human/ERAP1/ERAP1-uniprot.txt "INDUCTION: By
-IFNG/IFN-gamma."].
+It is IFN-γ inducible [source: file:human/ERAP1/ERAP1-uniprot.txt "INDUCTION: By IFNG/IFN-gamma."] (PMID:12436109).
 
 Two side activities carry much of the GO annotation and neither is core:
 - **Peptide-hormone inactivation.** "it was found that the enzyme hydrolyzes a variety of

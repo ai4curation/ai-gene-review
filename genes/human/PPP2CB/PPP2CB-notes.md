@@ -18,7 +18,7 @@ Regulatory B subunits determine substrate specificity and subcellular localizati
 ## Regulation
 
 - C-terminal Leu-309 methylation by LCMT1 (reversed by PME-1/PPME1) controls B subunit selection [PMID:8206937, "carboxyl-methylated in vivo...Methylation of PP2Ac subunit, in vitro, increases its activity toward both phosphorylase a and a phosphopeptide"]
-- PTPA activates latent phosphatase; alpha4 (IGBP1) protects monomeric C subunit [PMID:9647778, "alpha 4 associates constitutively with the catalytic subunits of PP4, PP6, and both isoforms of PP2A"]
+- PTPA activates latent phosphatase; alpha4 (IGBP1) protects monomeric C subunit [source: PMID:9647778 "alpha 4, a previously identified phosphoprotein, associates constitutively with the catalytic subunits of PP4, PP6, and both isoforms of PP2A."]
 
 ## Subcellular Localization
 

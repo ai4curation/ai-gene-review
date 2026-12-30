@@ -20,4 +20,4 @@ Exact-term QuickGO queries on 2026-12-20 returned zero annotations on human Q9BS
 
 Research used CHCHD5, C2orf9, CHTM1, MIC14, nutrient stress, respiration, localization and AIF. The Falcon and Perplexity Lite providers were unavailable. Primary texts, the MitoCoP workbook and the release 19 tree were examined directly.
 
-Swiss-Prot links mitochondrial protein import (Reactome R-HSA-1268020). Import as a cargo does not assign CHCHD5 the activity of a disulfide relay enzyme. FlyBase supplied the human mitochondrial HTP row; the accession and actual human MitoCoP table agree, so the source assignment does not establish an annotation defect. [PMID:34800366, Table S1B, “9799\tQ9BSY4\tCHCHD5\t1”]
+Swiss-Prot links mitochondrial protein import (Reactome R-HSA-1268020). Import as a cargo does not assign CHCHD5 the activity of a disulfide relay enzyme. FlyBase supplied the human mitochondrial HTP row; the accession and actual human MitoCoP table agree, so the source assignment does not establish an annotation defect. [PMID:34800366, Table S1B; not found word for word in our copy: 9799 Q9BSY4 CHCHD5 1]

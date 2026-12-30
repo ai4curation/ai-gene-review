@@ -15,8 +15,7 @@ twice, or two mechanistically distinct activities.
 The cryo-EM/AFM study that underpins the GOA `GO:0022829` IDA established both the prepore and the
 pore, and the acid trigger:
 
-[PMID:31537793 "We use cryo-Electron Microscopy (cryo-EM) to determine the 2.4 A structure of a
-hexadecameric assembly of MPEG1 that displays the expected features of a soluble prepore complex."]
+[source: PMID:31537793 "We use cryo-Electron Microscopy (cryo-EM) to determine the 2.4 Å structure of a hexadecameric assembly of MPEG1 that displays the expected features of a soluble prepore complex."]
 
 [PMID:31537793 "We further discover that MPEG1 prepore-like assemblies can be induced to perforate
 membranes through acidification, such as would occur within maturing phagolysosomes."]
@@ -33,8 +32,7 @@ to the phagolysosome membrane while simultaneously forming pores in engulfed bac
 
 Independent morphological evidence for pores on the bacterial surface:
 
-[PMID:26402460 "Subsequently, Perforin-2 polymerizes and forms large clusters of 100 A pores in the
-bacterial surface with Perforin-2 cleavage products present in bacteria."]
+[source: PMID:26402460 "Subsequently, Perforin-2 polymerizes and forms large clusters of 100 Å pores in the bacterial surface with Perforin-2 cleavage products present in bacteria."]
 
 UniProt (Q2M385) records the mechanism as an acid-triggered prepore-to-pore transition in which two
 alpha-helical regions refold into transmembrane beta-hairpins (TMH1/TMH2) forming a giant

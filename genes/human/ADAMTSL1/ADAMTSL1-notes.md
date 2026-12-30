@@ -35,7 +35,7 @@ Nothing in the review depends on the exact repeat count.
 ## 2. The peptidase error IS present — but in UniProt's keywords, not in GOA
 
 `Q8N6G6` carries **`KW-0378 Hydrolase`** (Molecular function category), which generates
-[file:human/ADAMTSL1/ADAMTSL1-uniprot.txt "GO:0016787; F:hydrolase activity; IEA:UniProtKB-KW."]
+[file:human/ADAMTSL1/ADAMTSL1-uniprot.txt: GO:0016787; F:hydrolase activity; IEA:UniProtKB-KW.]
 in the entry's own GO cross-reference list
 [file:human/ADAMTSL1/ADAMTSL1-uniprot.txt "Extracellular matrix; Glycoprotein; Hydrolase; Immunoglobulin domain;"].
 

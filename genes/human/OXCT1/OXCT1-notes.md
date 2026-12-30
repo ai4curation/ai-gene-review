@@ -23,8 +23,7 @@
   [PMID:10964512, PMID:23420214 subunit]. PDB 3DLX (dimer). Active site Glu344 forms
   glutamyl-CoA thioester intermediate.
 - Tissue: abundant in heart, then brain/kidney/skeletal muscle/lung; **undetectable in liver**
-  (liver makes ketones but cannot use them) [PMID:9380443 tissue specificity; PMID:8751852
-  "no signal is detectable in the human hepatoma cell line HepG2"].
+  (liver makes ketones but cannot use them) [source: PMID:8751852 "no signal is detectable in the human hepatoma cell line HepG2"] (tissue specificity) (PMID:9380443).
 - Disease: SCOT deficiency (SCOTD, MIM:245050) — episodic severe ketoacidosis; many
   loss-of-function missense variants (V133E, C456F, G219E, V221M, G324E, etc.) abolish/reduce
   activity [PMID:9671268, PMID:10964512, PMID:21296660, PMID:33596448, PMID:31073471].

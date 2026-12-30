@@ -5,7 +5,7 @@
 - Unlike BAG1, BAG2 lacks a ubiquitin-like (UBL) domain. [PMID:19228967 "However, BAG2 lacks the ubiquitin-like domain ( Lüders et al., 2000 ; Alberti et al., 2002 ), and therefore, may be suited to triage client proteins independently of ubiquitin."]
 
 ## Core molecular function: HSP70/HSC70 nucleotide-exchange factor (co-chaperone)
-- BAG2 is a co-chaperone for HSP70/HSC70, acting as a nucleotide-exchange factor (NEF) that promotes ADP release and thereby client release. [file:human/BAG2/BAG2-uniprot.txt "Acts as\nCC       a nucleotide-exchange factor (NEF) promoting the release of ADP from"]
+- BAG2 is a co-chaperone for HSP70/HSC70, acting as a nucleotide-exchange factor (NEF) that promotes ADP release and thereby client release. [source: file:human/BAG2/BAG2-uniprot.txt "Acts as a nucleotide-exchange factor (NEF) promoting the release of ADP from"]
 - Member of an evolutionarily conserved family of Hsp70/Hsc70 regulators; binds with high affinity (KD ~1-10 nM) to the ATPase domain of Hsc70 and modulates chaperone activity in a Hip-repressible manner. [PMID:9873016 "The human BAG-1, BAG-2, and BAG-3 proteins bind with high affinity (KD congruent with 1-10 nM) to the ATPase domain of Hsc70 and inhibit its chaperone activity in a Hip-repressible manner."]
 - Direct biochemical confirmation of NEF / Hsp70-binding activity: BAG2 binds Hsp72 (HSPA1A) and acts in nucleotide/peptide release assays (though with notably lower affinity than BAG1/BAG3). [PMID:24318877 "Proteins with Bcl2-associated anthanogene (BAG) domains act as nucleotide exchange factors (NEFs) for the molecular chaperone heat shock protein 70 (Hsp70)."] [PMID:24318877 "their relative affinity values predicted their potency in nucleotide and peptide release assays"]
 

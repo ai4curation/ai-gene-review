@@ -12,7 +12,7 @@ ATP6V1F encodes the F subunit of the V1 peripheral sector of the vacuolar-type H
 
 [PMID:18752060 "Energy from this reaction drives the rotation of a central stalk consisting of V1 subunits D and F and this is coupled to rotation of the V0 proteolipid ring made up of c, c′ and c″."]
 
-[PMID:33065002 "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"]
+[source: file:human/ATP6V1F/ATP6V1F-uniprot.txt "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"] (PMID:33065002)
 
 Smith et al. (2008) directly demonstrated that human subunit F interacts with the V0 d subunit, confirming its central stalk position:
 

@@ -57,9 +57,9 @@ inhibiting and ADP activating, leucine activating) and adds four points worth re
   ADP-ribosylation occurs on one subunit per catalytically active homohexamer
   [PMID:16023112 "a modification of one subunit per catalytically active homohexamer"].
 - **PTM / SIRT4.** "SIRT4 is a mitochondrial enzyme that uses NAD to ADP-ribosylate and
-  downregulate glutamate dehydrogenase (GDH) activity" [PMID:16959573 "uses NAD to ADP-ribosylate and \ndownregulate glutamate dehydrogenase (GDH) activity"].
+  downregulate glutamate dehydrogenase (GDH) activity" [source: PMID:16959573 "uses NAD to ADP-ribosylate and downregulate glutamate dehydrogenase (GDH) activity"].
   ADP-ribosylation site is Cys172 in the mature-numbering UniProt feature (paper identifies
-  the reactive Cys as "Cys119" in their synthetic-gene numbering) [PMID:16023112 "only Cys119 \nmutants showed a significant reduction in the ADP-ribosylation"].
+  the reactive Cys as "Cys119" in their synthetic-gene numbering) [source: PMID:16023112 "only Cys119 mutants showed a significant reduction in the ADP-ribosylation"].
 
 ## Localization
 
@@ -82,9 +82,9 @@ inhibiting and ADP activating, leucine activating) and adds four points worth re
   hyperammonemia" [file:human/GLUD1/GLUD1-uniprot.txt "combined with"]. Caused by gain-of-function
   regulatory mutations that desensitize GDH to GTP inhibition: "Mutations of glutamate
   dehydrogenase cause the hyperinsulinism/hyperammonemia syndrome by desensitizing glutamate
-  dehydrogenase to allosteric inhibition by GTP" [PMID:11502802 "by desensitizing glutamate \ndehydrogenase to allosteric inhibition by GTP"]. Loss of GTP inhibition leaves leucine
+  dehydrogenase to allosteric inhibition by GTP" [source: PMID:11502802 "by desensitizing glutamate dehydrogenase to allosteric inhibition by GTP"]. Loss of GTP inhibition leaves leucine
   activation unopposed, producing exaggerated leucine-stimulated insulin release
-  [PMID:11502802 "excessively increased insulin \nresponses to leucine"].
+  [source: PMID:11502802 "excessively increased insulin responses to leucine"].
 
 ## Interactions
 

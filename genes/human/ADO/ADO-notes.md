@@ -53,7 +53,7 @@ significantly above the physiological range, which underpins its oxygen-sensing 
 ## Subcellular location
 
 - **Cytosol** is the authoritative location.
-  [file:human/ADO/ADO-uniprot.txt "GO:0005829; C:cytosol; TAS:Reactome."]
+  [file:human/ADO/ADO-uniprot.txt: GO:0005829; C:cytosol; TAS:Reactome.]
   Reactome R-HSA-6814153 places the cysteamine→hypotaurine reaction in the cytosol.
 - **Mitochondrion** appears in GOA via IBA (GO_REF:0000033), Ensembl-Compara IEA
   (GO_REF:0000107), and a large-scale HTP mito-proteome dataset (PMID:34800366).
