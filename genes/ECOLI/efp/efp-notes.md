@@ -15,26 +15,26 @@ text), PMID:9405429, PMID:20729861, PMID:21841797 (full text), PMID:22128152, PM
 ## Function
 
 - Discovery: a soluble factor that stimulates fMet-puromycin synthesis on 70S ribosomes, named EF-P
-  [PMID:1105576 "regard it as a new factor required for peptide chain elongation, which we call EF-P"].
-- Localization: [PMID:1105576 "Over 90% of this activity was found in the ribosome-free cytoplasm of Escherichia coli extracts."]
+  [source: PMID:1105576 "regard it as a new factor required for peptide chain elongation, which we call EF-P"].
+- Localization: [source: PMID:1105576 "Over 90% of this activity was found in the ribosome-free cytoplasm of Escherichia coli extracts."]
 - Polyproline rescue (2013):
-  [PMID:23239623 "In the absence of EF-P, ribosomes stall at polyproline stretches, whereas the presence of EF-P alleviates the translational stalling."]
-  [PMID:23239624 "EF-P promotes peptide-bond formation and stabilizes the peptidyl-transfer RNA in the catalytic center of the ribosome."]
-- Structure: [PMID:29100052 "Binding of EF-P stabilizes the P-site tRNA, particularly via interactions between its modification and the CCA end"];
+  [source: PMID:23239623 "In the absence of EF-P, ribosomes stall at polyproline stretches, whereas the presence of EF-P alleviates the translational stalling."]
+  [source: PMID:23239624 "EF-P promotes peptide-bond formation and stabilizes the peptidyl-transfer RNA in the catalytic center of the ribosome."]
+- Structure: [source: PMID:29100052 "Binding of EF-P stabilizes the P-site tRNA, particularly via interactions between its modification and the CCA end"];
   UniProt SUBUNIT: "In stalled 70S ribosomes binds in the tRNA E-site, stabilizing the peptidyl-tRNA".
-- In vivo profiling: [PMID:25843707 "We find that loss of EFP amplifies pausing at the vast majority of instances of Pro-Pro in the genome."]
+- In vivo profiling: [source: PMID:25843707 "We find that loss of EFP amplifies pausing at the vast majority of instances of Pro-Pro in the genome."]
   The same effect is seen in epmA/epmB mutants but not in epmC mutants.
-- Frameshifting: [PMID:26009254 "Suppression of +1FS errors requires the m(1)G37 methylation of tRNA(Pro) on the 3' side of the anticodon and the translation factor EF-P."]
-- Paralog EfpL overlap and EF-P-induced pauses: [PMID:39622818 "Notably, the two factors can also induce pauses."]
-- Essentiality: [PMID:9405429 "We conclude that the efp gene is essential for cell viability and is required for protein synthesis."]
+- Frameshifting: [source: PMID:26009254 "Suppression of +1FS errors requires the m(1)G37 methylation of tRNA(Pro) on the 3' side of the anticodon and the translation factor EF-P."]
+- Paralog EfpL overlap and EF-P-induced pauses: [source: PMID:39622818 "Notably, the two factors can also induce pauses."]
+- Essentiality: [source: PMID:9405429 "We conclude that the efp gene is essential for cell viability and is required for protein synthesis."]
   Other strain backgrounds grow very slowly instead (UniProt DISRUPTION PHENOTYPE, PMID:20729861).
 
 ## Modification (Lys34)
 
-- EpmA (PoxA/GenX/YjeA) lysylates EF-P [PMID:20729861 "it specifically aminoacylates EF-P with lysine"].
-- (R)-beta-lysine is the functional moiety [PMID:21841797 "EF-P was efficiently functionally modified with (R)-β-lysine but not (S)-β-lysine"].
-- The modification is needed for activity [PMID:22128152 "The mutant lacking the modification site lysine (K34A) was inactive."].
-- EpmC (YfcM) adds a final hydroxylation [PMID:22706199 "lacks a final hydroxylation step mediated by YfcM"].
+- EpmA (PoxA/GenX/YjeA) lysylates EF-P [source: PMID:20729861 "it specifically aminoacylates EF-P with lysine"].
+- (R)-beta-lysine is the functional moiety [source: PMID:21841797 "EF-P was efficiently functionally modified with (R)-β-lysine but not (S)-β-lysine"].
+- The modification is needed for activity [source: PMID:22128152 "The mutant lacking the modification site lysine (K34A) was inactive."].
+- EpmC (YfcM) adds a final hydroxylation [source: PMID:22706199 "lacks a final hydroxylation step mediated by YfcM"].
 
 ## Curation decisions and consistency with genes/PSEPK/efp
 

@@ -9,7 +9,7 @@ No deep-research provider call was made.
 ## Sequence
 
 - 573 aa vs human 573 aa; 95.99% identity over 524 paired residues, 91.45% coverage of each
-  [file:EQUAS/BICDL1/BICDL1-bioinformatics/RESULTS.md "with 95.99% identity across 524 paired residues"].
+  [source: file:EQUAS/BICDL1/BICDL1-bioinformatics/RESULTS.md "with 95.99% identity across 524 paired residues"].
 - The donkey model lacks human residues 255-303 (inside the long central coiled coil) and instead contains
   donkey 389-436, which matches the extra exon of human isoform 2 [human UniProt VAR_SEQ 436 "T ->
   TGSRRLDDDSLEEQIRQTSEDSRALRELMEGERGKLRQSLEELQRLH SQ (in isoform 2)"; donkey alignment shows
@@ -71,8 +71,7 @@ The existing RESULTS.md and alignment were left unchanged.
   The benchmark also includes the human isoform-2-type exon. Its length (573 aa) equals human canonical
   only by coincidence.
 - The CC1 box (AARLG, donkey 114) and the C-terminal BICDL1/2-like / Rab6-binding region are retained.
-  Mouse BICDR-1 382-577 binds Rab6-GTP [PMID:20360680 "a C-terminal region of BICDR-1, amino acids
-  382–577, interact with constitutively active GTPase-deficient Rab6A-Q72R"]. So the core activities
+  Mouse BICDR-1 382-577 binds Rab6-GTP [source: PMID:20360680 "a C-terminal region of BICDR-1, amino acids 382–577, interact with constitutively active GTPase-deficient Rab6A-Q72R"]. So the core activities
   are expected to transfer, but the spacing between the dynein-binding and cargo-binding regions may differ.
 - A0A9L0I4K1 (574 aa) has the human/mouse canonical architecture (SEG_CORE present, alt exon absent).
 
@@ -93,15 +92,13 @@ The existing RESULTS.md and alignment were left unchanged.
 - GO:0047496 vesicle transport along microtubule: ACCEPT (unchanged). Support is now PMID:20360680.
 - GO:0055107 Golgi to secretory granule transport: KEEP_AS_NON_CORE (unchanged), with a revised rationale.
   The earlier argument that Rab6 carriers "are not secretory granules" was weakened: the carriers contain
-  NPY-GFP, a dense-core cargo [PMID:20360680 "most of the centrosomal BICDR-1-positive vesicles contain
-  NPY-GFP"]. The term is kept as non-core because BICDR-1 mainly retains the carriers pericentrosomally.
+  NPY-GFP, a dense-core cargo [source: PMID:20360680 "most of the centrosomal BICDR-1-positive vesicles contain NPY-GFP"]. The term is kept as non-core because BICDR-1 mainly retains the carriers pericentrosomally.
 - NEW GO:0140660 cytoskeletal motor activator activity: retained. The reference is changed to PMID:29420470
   ["both BICDR1 and HOOK3 preferentially recruit two"].
 - NEW GO:0031267 small GTPase binding: added, because of the GTP-dependent Rab6A binding by the C-terminal
   region shown in PMID:20360680. It is a core MF that defines the adaptor's cargo.
 - NEW GO:0005813 centrosome: retained, now supported by the endogenous-staining quote from PMID:20360680.
-- Description corrected: KIF1C binds the N-terminal region (1-353), not the C-terminus [PMID:20360680
-  "an N-terminal region of BICDR-1, amino acids 1–353, interact with the C-terminal tail domain of Kif1C"].
+- Description corrected: KIF1C binds the N-terminal region (1-353), not the C-terminus [source: PMID:20360680 "an N-terminal region of BICDR-1, amino acids 1–353, interact with the C-terminal tail domain of Kif1C"].
   The description now also states that the product is a non-canonical splice form.
 - Not added: negative regulation of neuron projection development. This is a downstream cellular phenotype
   of overexpression and knockdown (the zebrafish morphant data are organismal), not process participation.

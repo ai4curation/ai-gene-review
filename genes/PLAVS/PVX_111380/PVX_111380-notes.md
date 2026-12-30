@@ -4,7 +4,7 @@ Wong et al. identify the source of the ribosome they modeled. “Cytoplasmic rib
 
 The assembly evidence comes from yeast. Demianova et al. conclude, “We conclude that the Yst proteins are required for translation and contribute to the assembly and/or stability of the 40 S ribosomal subunit.” Ford et al. report, “Here, we show that the Rps0 proteins are required for the processing of the 20S rRNA-precursor to mature 18S rRNA, a late step in the maturation of 40S ribosomal subunits.” These experiments and the Sal-1 HAMAP assignment support the conserved assembly role. The cited Plasmodium structure captures the mature subunit and cannot establish a particular precursor-processing step for Sal-1. [PMID:8626693, abstract](../../../publications/PMID_8626693.md) · [PMID:9973221, abstract](../../../publications/PMID_9973221.md) · [Sal-1 UniProt record](PVX_111380-uniprot.txt)
 
-Ford et al. discuss the human laminin receptor precursor as background. The study tests ribosome maturation in yeast. No evidence cited here supports transferring laminin receptor activity to Sal-1. [PMID:9973221, abstract, “Yeast homologues of p40/37-LRP are encoded by a duplicated pair of genes, RPS0A and RPS0B.”](../../../publications/PMID_9973221.md)
+Ford et al. discuss the human laminin receptor precursor as background. The study tests ribosome maturation in yeast. No evidence cited here supports transferring laminin receptor activity to Sal-1. [source: PMID:9973221 "Yeast homologues of p40/37-LRP are encoded by a duplicated pair of genes, RPS0A and RPS0B."] (abstract)
 
 ## Specificity of the seven electronic rows
 

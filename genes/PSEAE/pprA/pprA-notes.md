@@ -11,12 +11,9 @@ Primary data, Wang et al. 2003 [PMID:12499175], **full text read** (PMC149007):
 
 - A spontaneous aminoglycoside-resistant PAK mutant (PAK1-3) with reduced membrane
   permeability was complemented by a genomic clone carrying PA4293, named *pprA*
-  [PMID:12499175 "pUCP19B was found to contain a 3,280-bp DNA insert encoding a
-  2,768-bp putative histidine kinase homolog, identical to PA4293 of the Pseudomonas
-  genome sequence"].
+  [source: PMID:12499175 "pUCP19B was found to contain a 3,280-bp DNA insert encoding a 2,768-bp putative histidine kinase homolog, identical to PA4293 of the Pseudomonas genome sequence"].
 - PprA has no signal sequence or TM segment and is predicted cytoplasmic, with
-  N-terminal PAS and PAC motifs [PMID:12499175 "the PprA protein lacks a signal
-  sequence or transmembrane segments; thus, it is likely a cytoplasmic protein"].
+  N-terminal PAS and PAC motifs [source: PMID:12499175 "the PprA protein lacks a signal sequence or transmembrane segments; thus, it is likely a cytoplasmic protein"].
 - **In vitro kinase assay with purified His-tagged proteins**: "PprA alone underwent
   active autophosphorylation, while PprB did not" and "in the presence of PprA, PprB is
   highly phosphorylated; thus, PprA functions as a specific kinase for PprB"

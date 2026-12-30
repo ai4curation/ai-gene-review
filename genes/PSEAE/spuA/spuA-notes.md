@@ -12,16 +12,14 @@ Lu et al. 2002 (PMID:12081945, also the spuD/spuE source), and the 2021 SpuA str
 ### Literature
 
 - PMID:12081945 (Lu et al. 2002, full text cached): the spuA mutant phenotype originates here
-  [PMID:12081945 "Although spuA and spuB mutants showed an apparent defect in spermidine
-  utilization, the biochemical functions of the gene products have yet to be elucidated."].
+  [source: PMID:12081945 "Although spuA and spuB mutants showed an apparent defect in spermidine utilization, the biochemical functions of the gene products have yet to be elucidated."].
 - PMID:21622750 (Yao et al. 2011, the PseudoCAP-cited paper). The abstract does not mention spuA.
   In the full text (read online, not in the cache) spuA is renamed pauD1, the only E. coli PuuD
   homologue in PAO1 (44% identity), and the spuA phenotype is restated as earlier work ("we
   reported previously that a lesion in pauD1 (spuA) causes a significant growth defect on Spd
   but not Put"). The 2011 paper constructed pauA mutants, not a new spuA mutant, so the IMP
   experiment is in PMID:12081945. Recorded as a PSEUDOCAP WRONG_REFERENCE defect, PROBABLE.
-- PMID:34605433 (Chen et al. 2021): [PMID:34605433 "Activity and substrate-binding assays
-  confirm that SpuA exhibits a preference for γ-Glu-GABA as a substrate."]; crystal structures
+- PMID:34605433 (Chen et al. 2021): [source: PMID:34605433 "Activity and substrate-binding assays confirm that SpuA exhibits a preference for γ-Glu-GABA as a substrate."]; crystal structures
   with a glutamyl thioester intermediate place it in the class I glutamine amidotransferase
   family. A comparator class I GATase from M. smegmatis uses glutamine instead.
 - Consistency with spuD/spuE (genes/PSEAE/spuD, spuE): those are the periplasmic binding

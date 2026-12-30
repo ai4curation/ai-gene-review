@@ -27,28 +27,21 @@ Its only CC comment is an ARBA/ProRule nucleus line; it has no curated FUNCTION 
 
 The hoover (hoo) ENU mutant from the Tubingen screen [PMID:9007254] and the b1086 allele
 from the Oregon screen are both mef2ca. Hinits et al. 2012 label the allele that way
-[PMID:22750409 "mef2ca+/b1086 (hoover)"], and Hinits and Hughes saw loss of Mef2c protein
-in hoover muscle [PMID:17537787 "noticed a loss of Mef2c-specific immunoreaction and mRNA in
-skeletal muscle of fish carrying the hoover (hoo) mutation"]. DeLaurier et al. describe
-b1086 as likely null [PMID:24269905 "This mutation, mef2cab1086 (hereafter mef2ca−), likely
-causes complete loss of function"].
+[source: PMID:22750409 "mef2ca+/b1086 (hoover)"], and Hinits and Hughes saw loss of Mef2c protein
+in hoover muscle [source: PMID:17537787 "noticed a loss of Mef2c-specific immunoreaction and mRNA in skeletal muscle of fish carrying the hoover (hoo) mutation"]. DeLaurier et al. describe
+b1086 as likely null [source: PMID:24269905 "This mutation, mef2cab1086 (hereafter mef2ca−), likely causes complete loss of function"].
 
 ### Molecular function
 
 - Ticho et al. 1996 cloned three zebrafish MEF2 genes and showed that they act as
-  activators [PMID:8951797 "DNA-binding transcriptional activators of muscle specific
-  promoters"]. Abstract only in the cache; ZFIN's IDA rows (GO:0000976, GO:0045944) are
+  activators [source: PMID:8951797 "DNA-binding transcriptional activators of muscle specific promoters"]. Abstract only in the cache; ZFIN's IDA rows (GO:0000976, GO:0045944) are
   taken on trust for the assay details.
 - Ganassi et al. 2014: zebrafish Mef2ca splice isoforms transactivate a MEF2-site
   luciferase reporter in COS-1 cells, the full-length 4-5-6 isoform most strongly, and
-  all isoforms are nuclear [PMID:24844180 "Immunofluorescence analysis revealed that all
-  Mef2ca and Mef2cb splice variants efficiently localized to the nucleus (data not
-  shown)"]. Isoform lacking exon 5 has half the activity.
+  all isoforms are nuclear [source: PMID:24844180 "Immunofluorescence analysis revealed that all Mef2ca and Mef2cb splice variants efficiently localized to the nucleus (data not shown)"]. Isoform lacking exon 5 has half the activity.
 - Raices et al. 2017 (Nup210): the Nup210-Mef2C complex at the nuclear pore was shown in
   mouse C2C12 myotubes (co-IP, PLA). The zebrafish part of the paper is genetic: Mef2ca mRNA
-  rescues Nup210 morphant muscle [PMID:28586646 "We determined that overexpression of
-  Mef2Cα, but not control GST, significantly rescued the muscle defects of Nup210 morphants
-  (Figures 5E and 5F)."]. So ZFIN's IDA row for GO:0090575 rests on mouse protein; I
+  rescues Nup210 morphant muscle [source: PMID:28586646 "We determined that overexpression of Mef2Cα, but not control GST, significantly rescued the muscle defects of Nup210 morphants (Figures 5E and 5F)."]. So ZFIN's IDA row for GO:0090575 rests on mouse protein; I
   record this as a probable evidence-code defect (would be ISO), not a wrong claim.
 - No zebrafish-specific DNA-binding (EMSA/ChIP) or dimerization assay was found; those
   rest on the MADS-box family and mammalian MEF2C.
@@ -56,30 +49,23 @@ causes complete loss of function"].
 ### Craniofacial skeleton (cranial neural crest)
 
 - Piotrowski et al. 1996: hoover is one of four genes whose mutants reduce ventral first-
-  and second-arch cartilages [PMID:9007254 "In these mutants ventral components of the
-  mandibular and hyoid arches are reduced"].
+  and second-arch cartilages [source: PMID:9007254 "In these mutants ventral components of the mandibular and hyoid arches are reduced"].
 - Miller et al. 2007: mef2ca acts in cranial neural crest within the Edn1 pathway
-  [PMID:17574232 "mef2ca interacts genetically with edn1, arguing that mef2ca functions
-  within the edn1 pathway"; "Proper expression of many edn1-dependent target genes
-  including hand2, bapx1, and gsc, depends upon mef2ca function."]. Mosaics show the
+  [source: PMID:17574232 "mef2ca interacts genetically with edn1, arguing that mef2ca functions within the edn1 pathway"] [source: PMID:17574232 "Proper expression of many edn1-dependent target genes including hand2, bapx1, and gsc, depends upon mef2ca function."]. Mosaics show the
   requirement is in CNC. Not annotated in GOA; basis of the NEW
   embryonic viscerocranium morphogenesis row.
 - Kimmel et al. 2003 (abstract only) describe Edn1-dependent dermal bone phenotypes; ZFIN
   annotated the hoover genotypes from the full text. Deferred to the curator.
 - DeLaurier et al. 2014: b1086 mutants have highly variable opercle/branchiostegal ray
-  (OpBR) bone expansion [PMID:24269905 "The OpBR mutant phenotype variably includes bone
-  expansion and fusion, Op duplication, and BR homeosis."]; the wild-type gene represses
-  pre-osteoblast fate [PMID:24269905 "loss of mef2ca repression results in a markedly
-  expanded region of runx2a-expressing pre-osteoblasts"]; mef2ca and mef2cb are partly
+  (OpBR) bone expansion [source: PMID:24269905 "The OpBR mutant phenotype variably includes bone expansion and fusion, Op duplication, and BR homeosis."]; the wild-type gene represses
+  pre-osteoblast fate [source: PMID:24269905 "loss of mef2ca repression results in a markedly expanded region of runx2a-expressing pre-osteoblasts"]; mef2ca and mef2cb are partly
   redundant for cartilage but not bone.
 - Nichols et al. 2016: the ectopic bone comes from a ligament fate switch
-  [PMID:27789622 "we report evidence that a key component of this phenotype is variable
-  fate switching from ligament to bone"]. Penetrance tracks mef2ca mutant transcript level
+  [source: PMID:27789622 "we report evidence that a key component of this phenotype is variable fate switching from ligament to bone"]. Penetrance tracks mef2ca mutant transcript level
   and a transposon upstream of the locus.
 - Sucharov et al. 2019: selective breeding tunes penetrance through Notch; jaw-joint and
   interhyal-joint fusions and a short symplectic are among the most dosage-sensitive
-  phenotypes [PMID:31790396 "we only observe the shortened symplectic and jaw-joint fusion
-  phenotypes in mef2ca heterozygotes (Fig 4B and 4C)"].
+  phenotypes [source: PMID:31790396 "we only observe the shortened symplectic and jaw-joint fusion phenotypes in mef2ca heterozygotes (Fig 4B and 4C)"].
 - Adriao et al. 2023: mef2ca;mef2cb double mutants have a much more severe craniofacial
   phenotype than mef2ca single mutants (PMID:37238675).
 
@@ -96,13 +82,9 @@ NEW bar. It is listed as a suggested question and experiment.
 ### Muscle and heart
 
 - Skeletal muscle: Mef2d and Mef2c (mef2ca) are redundantly required for thick filament
-  assembly [PMID:17537787 "zebrafish Mef2d and Mef2c proteins are required redundantly for
-  assembly of myosin-containing thick filaments in nascent muscle fibres"].
+  assembly [source: PMID:17537787 "zebrafish Mef2d and Mef2c proteins are required redundantly for assembly of myosin-containing thick filaments in nascent muscle fibres"].
 - Heart: mef2ca and mef2cb are redundantly essential for cardiomyocyte differentiation
-  [PMID:22750409 "Without Mef2ca and Mef2cb, the heart fails to form, and CMs are specified
-  but developmentally arrested."]; mef2ca single mutants are only delayed [PMID:22750409
-  "Mef2ca single mutants have delayed heart development, but form an apparently normal
-  heart."].
+  [source: PMID:22750409 "Without Mef2ca and Mef2cb, the heart fails to form, and CMs are specified but developmentally arrested."]; mef2ca single mutants are only delayed [source: PMID:22750409 "Mef2ca single mutants have delayed heart development, but form an apparently normal heart."].
 - Ghosh et al. 2009: morpholino tbx5/mef2c double knockdown in zebrafish disrupts heart
   looping and myh6 expression; this is morpholino-only and the mef2c MO target is
   assigned by ZFIN.

@@ -13,8 +13,7 @@ PubMed search), UniProt and a local motif check.
   ligands at C33, C45 and C48 (ECO:0000250 from Q9X0Z6), and a regex scan of the sequence
   finds no CxxxCxxC; the spacing is C33-x11-C45-x2-C48. Checked locally on the UniProt
   sequence.
-- UniProt FUNCTION: [file:ECOLI/yhcC/yhcC-uniprot.txt "In vitro, can cleave
-  S-adenosyl-L-methionine into methionine"] and COFACTOR "Binds 1 [4Fe-4S] cluster",
+- UniProt FUNCTION: [source: file:ECOLI/yhcC/yhcC-uniprot.txt "In vitro, can cleave S-adenosyl-L-methionine into methionine"] and COFACTOR "Binds 1 [4Fe-4S] cluster",
   both ECO:0000269|PubMed:25117543.
 
 ## Function: YhcC is the anaerobic MnmL of E. coli
@@ -42,11 +41,8 @@ Boswinkle et al. 2026 (bioRxiv preprint, full text cached) assign the function
   related facultative anaerobes"]. Review keeps the symbol yhcC (current UniProt/GOA
   nomenclature).
 - Family context: MnmL was identified in B. subtilis and S. mutans as the YtqA-subgroup
-  rSAM enzyme needed for mnm5s2U [PMID:38551342 "a member of the YtqA subgroup of the
-  radical Sam superfamily was found to be involved in the synthesis of mnm5s2U in both
-  Bacillus subtilis and Streptococcus mutans. This protein, renamed MnmL"].
-- Independently cited in a 2026 review [PMID:42517620: "under anaerobiosis, this reaction
-  is catalyzed by YhcC, a radical SAM-dependent enzyme that is orthologous to MnmL"].
+  rSAM enzyme needed for mnm5s2U [source: PMID:38551342 "a member of the YtqA subgroup of the radical Sam superfamily was found to be involved in the synthesis of mnm5s2U in both Bacillus subtilis and Streptococcus mutans. This protein, renamed MnmL"].
+- Independently cited in a 2026 review [source: PMID:42517620 "under anaerobiosis, this reaction is catalyzed by YhcC, a radical SAM-dependent enzyme that is orthologous to MnmL"] (PMID:42517620:).
 
 Caveat: the primary source is a preprint. Evidence is genetic plus in vitro with purified
 protein, and it is corroborated by the peer-reviewed B. subtilis MnmL work and by the

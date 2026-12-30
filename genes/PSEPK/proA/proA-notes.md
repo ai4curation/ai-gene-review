@@ -5,12 +5,12 @@
 proA (PP_4811) encodes the reviewed cytoplasmic gamma-glutamyl phosphate
 reductase (glutamate-5-semialdehyde dehydrogenase, EC 1.2.1.41), the second
 enzyme of the glutamate-to-P5C branch of L-proline biosynthesis
-[file:PSEPK/proA/proA-uniprot.txt "Catalyzes the NADPH-dependent reduction of L-glutamate 5-"].
+[source: file:PSEPK/proA/proA-uniprot.txt "Catalyzes the NADPH-dependent reduction of L-glutamate 5-"].
 The product cyclizes non-enzymatically
-[file:PSEPK/proA/proA-uniprot.txt "The product spontaneously undergoes cyclization to form 1-pyrroline-5-carboxylate."].
+[source: file:PSEPK/proA/proA-uniprot.txt "The product spontaneously undergoes cyclization to form 1-pyrroline-5-carboxylate."].
 
-- Pathway: [file:PSEPK/proA/proA-uniprot.txt "PATHWAY: Amino-acid biosynthesis; L-proline biosynthesis"]
-- Localization: [file:PSEPK/proA/proA-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]
+- Pathway: [source: file:PSEPK/proA/proA-uniprot.txt "PATHWAY: Amino-acid biosynthesis; L-proline biosynthesis"]
+- Localization: [source: file:PSEPK/proA/proA-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]
 - PANTHER: PTHR11063 (GLUTAMATE SEMIALDEHYDE DEHYDROGENASE), subfamily SF8.
   SF8 also contains bifunctional animal P5C synthases; Q88DL4 is a
   monofunctional ProA-type enzyme (no amino-acid-kinase domain), so the

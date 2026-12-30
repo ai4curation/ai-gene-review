@@ -8,22 +8,16 @@ is in both places, by two routes, doing two things, and the literature separates
 
 **Periplasmic, as the binding component of the Pst phosphate importer.** The 1984 characterisation
 purified it from osmotic-shock fluid, which is the periplasmic fraction:
-[PMID:6436026 "A binding protein for inorganic phosphate was purified to apparent homogeneity from
-the shock fluids of phosphate-limited Pseudomonas aeruginosa."] It binds one phosphate with
-sub-micromolar affinity [PMID:6436026 "The purified protein bound one molecule of phosphate per
-molecule of binding protein with an average Kd of 0.34 microM."], is specific for inorganic over
+[source: PMID:6436026 "A binding protein for inorganic phosphate was purified to apparent homogeneity from the shock fluids of phosphate-limited Pseudomonas aeruginosa."] It binds one phosphate with
+sub-micromolar affinity [source: PMID:6436026 "The purified protein bound one molecule of phosphate per molecule of binding protein with an average Kd of 0.34 microM."], is specific for inorganic over
 organic phosphates, and its loss removes the high-affinity uptake system
-[PMID:6436026 "Mutants lacking the phosphate-binding protein were isolated and shown to be
-deficient in phosphate transport compared with wild-type cells."].
+[source: PMID:6436026 "Mutants lacking the phosphate-binding protein were isolated and shown to be deficient in phosphate transport compared with wild-type cells."].
 
 **Surface-exposed, exported by a second secretion system.** A later study found PstS on the outside
 of the cell, in appendages, under the same phosphate limitation that induces the transporter, and
 identified the export route:
-[PMID:18282104 "Formation of the PstS rich appendages was induced during phosphate limitation and
-completely suppressed in phosphate-rich media."] and
-[PMID:18282104 "significantly less outer surface PstS was observed in the MPAO1 mutant DeltaHxcR
-thus establishing a role for the alternative type II secretion system Hxc in outer surface PstS
-expression"].
+[source: PMID:18282104 "Formation of the PstS rich appendages was induced during phosphate limitation and completely suppressed in phosphate-rich media."] and
+[source: PMID:18282104 "significantly less outer surface PstS was observed in the MPAO1 mutant DeltaHxcR thus establishing a role for the alternative type II secretion system Hxc in outer surface PstS expression"].
 
 ## The surface location is annotated to the wrong term
 
@@ -48,10 +42,7 @@ paper behind it reported that the single mutant had **no** attachment defect. Th
 `pstS` is among the best-supported rows in either batch, and the difference is worth stating
 because the term and the evidence code are identical:
 
-[PMID:25223609 "Structure-based experiments showed that PstS-mediated phosphate uptake and biofilm
-formation are in fact two distinct functions. Specifically, a point mutation that abrogated
-phosphate binding did not eliminate biofilm formation; conversely, truncation of the N' loop
-diminished the ability of PA to form biofilms but had no effect on phosphate binding and uptake."]
+[source: PMID:25223609 "Structure-based experiments showed that PstS-mediated phosphate uptake and biofilm formation are in fact two distinct functions. Specifically, a point mutation that abrogated phosphate binding did not eliminate biofilm formation; conversely, truncation of the N' loop diminished the ability of PA to form biofilms but had no effect on phosphate binding and uptake."]
 
 That is a separation-of-function pair: one mutation kills binding and spares biofilm, the other
 kills biofilm and spares binding. It does not merely show that the gene is needed for biofilm; it

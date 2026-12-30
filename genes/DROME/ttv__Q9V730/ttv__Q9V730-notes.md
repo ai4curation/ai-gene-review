@@ -23,28 +23,19 @@ evidence folder was opened or used.
 
 ### Molecular function (experimental, in Drosophila)
 
-- Izumikawa et al. 2006 [PMID:16303756 "Here we demonstrated that TTV/DEXT1 and SOTV/DEXT2
-  had GlcNAcT-II and GlcAT-II activities required for the biosynthesis of repeating
-  disaccharide units of the HS backbone, and the coexpression of TTV with SOTV markedly
-  augmented both glycosyltransferase activities"]. So both co-polymerase half-reactions
+- Izumikawa et al. 2006 [source: PMID:16303756 "Here we demonstrated that TTV/DEXT1 and SOTV/DEXT2 had GlcNAcT-II and GlcAT-II activities required for the biosynthesis of repeating disaccharide units of the HS backbone, and the coexpression of TTV with SOTV markedly augmented both glycosyltransferase activities"]. So both co-polymerase half-reactions
   (GO:0050508 GlcNAcT-II, GO:0050509 GlcAT-II) are directly assayed for Ttv itself.
-- Ttv-Sotv lacks GlcNAcT-I (chain initiation): [PMID:16303756 "In contrast to human,
-  TTV-SOTV exhibited no GlcNAcT-I activity"]. Initiation is Botv (DEXT3/EXTL3 ortholog)
+- Ttv-Sotv lacks GlcNAcT-I (chain initiation): [source: PMID:16303756 "In contrast to human, TTV-SOTV exhibited no GlcNAcT-I activity"]. Initiation is Botv (DEXT3/EXTL3 ortholog)
   [PMID:11832488]. So Ttv must NOT be given chain-initiation (GlcNAcT-I, alpha-1,4-GlcNAc
   transfer to the linkage tetrasaccharide) activity — a deliberate difference from the
   claim that human EXT1 can do this.
-- Complex: [PMID:14998928 "We demonstrate further that Ttv and Sotv form a complex and are
-  co-localized in vivo."]. GO:0120504 EXT1-EXT2 complex definition explicitly says "In
+- Complex: [source: PMID:14998928 "We demonstrate further that Ttv and Sotv form a complex and are co-localized in vivo."]. GO:0120504 EXT1-EXT2 complex definition explicitly says "In
   Drosophila, the complex consists of ttv and sotv."
 
 ### Biological process
 
-- In vivo HS loss: [PMID:10806213 "A mutation in tout-velu ... likewise does not affect
-  chondroitin sulfate synthesis but reduces all forms of heparan sulfate to below the limit
-  of detection."]; [PMID:10644674 marked reductions in HS but not CS].
-- Non-redundant with sotv/botv: [PMID:14645127 "Mutation in any of these genes impaired
-  biosynthesis of HSPGs in vivo"]; [PMID:15056609 HS levels "dramatically reduced in the
-  absence of Sotv or its partner co-polymerase Tout velu (Ttv)"].
+- In vivo HS loss: [source: PMID:10806213 "A mutation in tout-velu ... likewise does not affect chondroitin sulfate synthesis but reduces all forms of heparan sulfate to below the limit of detection."]; [PMID:10644674 marked reductions in HS but not CS].
+- Non-redundant with sotv/botv: [source: PMID:14645127 "Mutation in any of these genes impaired biosynthesis of HSPGs in vivo"]; [source: PMID:15056609 "dramatically reduced in the absence of Sotv or its partner co-polymerase Tout velu (Ttv)"] (HS levels).
 - Glypicans Dally/Dly are substrates [PMID:14729575].
 - Morphogen (Hh, Dpp, Wg) movement/gradient defects are downstream consequences of loss of
   HSPGs, not Ttv participating in signal transduction. Per CLAUDE.md "Do not add what

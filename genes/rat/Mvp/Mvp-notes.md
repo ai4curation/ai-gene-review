@@ -26,25 +26,13 @@ Newly cached: PMID:7828886, 2943744, 25354757, 18044992, 18453688, 7681830, 1008
 
 ## Rat-specific evidence
 
-- Discovery: vaults purified from rat liver; p104 (Mvp) dominates [PMID:2943744 "One of
-  these (Mr 104,000) greatly predominates, accounting for greater than 70% of the total
-  Coomassie Brilliant Blue-staining protein"]. Rat vault RNA is 141 nt, Pol III
-  [PMID:7681830 "Vaults are large cytoplasmic ribonucleoprotein particles with a
-  sedimentation value of about 150 S"].
-- Structure of native rat liver vault, 3.5 A [PMID:19150846 "the cage structure consists
-  of a dimer of half-vaults, with each half-vault comprising 39 identical major vault
-  protein (MVP) chains"]; 39-fold symmetry [PMID:18453688 "indicated that the particle has
-  39-fold dihedral symmetry"]. Earlier models (eightfold, 96 copies; PMID:1988458,
+- Discovery: vaults purified from rat liver; p104 (Mvp) dominates [source: PMID:2943744 "One of these (Mr 104,000) greatly predominates, accounting for greater than 70% of the total Coomassie Brilliant Blue-staining protein"]. Rat vault RNA is 141 nt, Pol III
+  [source: PMID:7681830 "Vaults are large cytoplasmic ribonucleoprotein particles with a sedimentation value of about 150 S"].
+- Structure of native rat liver vault, 3.5 A [source: PMID:19150846 "the cage structure consists of a dimer of half-vaults, with each half-vault comprising 39 identical major vault protein (MVP) chains"]; 39-fold symmetry [source: PMID:18453688 "indicated that the particle has 39-fold dihedral symmetry"]. Earlier models (eightfold, 96 copies; PMID:1988458,
   PMID:18044992, PMID:8270627) are superseded on stoichiometry.
-- Rat Mvp alone self-assembles [PMID:11349122 "the expression of the rat MVP alone can
-  direct the formation of particles that have biochemical characteristics similar to
-  endogenous rat vaults"]; assembly on polyribosomes [PMID:25354757].
-- Nuclear pore/envelope association, rat tissue immunogold [PMID:8270627 "Immunogold EM
-  confirmed that vaults associate with the nuclear envelope in tissue sections and with
-  NPCs of isolated nuclei"].
-- Microtubules and neurite tips in rat PC12 cells [PMID:10087261 "In neuritic extensions
-  of differentiated PC12 cells, there is an almost complete overlap of the distribution of
-  microtubules and vaults"; PMID:16505994].
+- Rat Mvp alone self-assembles [source: PMID:11349122 "the expression of the rat MVP alone can direct the formation of particles that have biochemical characteristics similar to endogenous rat vaults"]; assembly on polyribosomes [PMID:25354757].
+- Nuclear pore/envelope association, rat tissue immunogold [source: PMID:8270627 "Immunogold EM confirmed that vaults associate with the nuclear envelope in tissue sections and with NPCs of isolated nuclei"].
+- Microtubules and neurite tips in rat PC12 cells [source: PMID:10087261 "In neuritic extensions of differentiated PC12 cells, there is an almost complete overlap of the distribution of microtubules and vaults"] (PMID:16505994).
 - Phosphorylated by co-purifying kinases in PC12 cells [PMID:11727830].
 - Co-purifies with GR from rat liver cytosol [PMID:16619302] - source of the two IPI
   protein binding rows.

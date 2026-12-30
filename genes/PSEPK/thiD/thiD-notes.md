@@ -12,16 +12,12 @@ thiamin(e) biosynthesis and Pseudomonas putida KT2440).
 ## Evidence
 
 - Family: HMP/HMP-P kinase domain and ThiD/THI20 subfamily
-  [file:PSEPK/thiD/thiD-uniprot.txt "InterPro; IPR004399; HMP/HMP-P_kinase_dom.";
-  "PANTHER; PTHR20858:SF17; HYDROXYMETHYLPYRIMIDINE_PHOSPHOMETHYLPYRIMIDINE KINASE THI20-RELATED; 1."].
+  [source: file:PSEPK/thiD/thiD-uniprot.txt "InterPro; IPR004399; HMP/HMP-P_kinase_dom."] [source: file:PSEPK/thiD/thiD-uniprot.txt "PANTHER; PTHR20858:SF17; HYDROXYMETHYLPYRIMIDINE_PHOSPHOMETHYLPYRIMIDINE KINASE THI20-RELATED; 1."].
 - Subfamily member biochemistry: Thi20 ThiD-like domain has HMP and HMP-P kinase
-  activity [PMID:15967475 "incubation of Thi20 with HMP ... reveals that it has HMP
-  kinase and HMP-P ... kinase activity"]; Thi20/Thi21 also HMP kinase
-  [PMID:15614489 "we demonstrate that both Thi20p and Thi21p proteins also have HMP
-  kinase activity."].
+  activity [source: PMID:15967475 "incubation of Thi20 with HMP ... reveals that it has HMP kinase and HMP-P ... kinase activity"]; Thi20/Thi21 also HMP kinase
+  [source: PMID:15614489 "we demonstrate that both Thi20p and Thi21p proteins also have HMP kinase activity."].
 - Bacterial genetics: E. coli auxotrophs lacking phosphomethylpyrimidine kinase
-  [PMID:6284709 "thiamine auxotrophs that had lost the enzymatic activity of either
-  phosphomethylpyrimidine kinase or thiamine phosphate pyrophosphorylase"].
+  [source: PMID:6284709 "thiamine auxotrophs that had lost the enzymatic activity of either phosphomethylpyrimidine kinase or thiamine phosphate pyrophosphorylase"].
 - Pathway: HMP-PP + thiazole-P -> TMP -> TPP [PMID:8432721].
 - Genome context: PP_4782 (thiD) is adjacent to PP_4783 (thiE).
 - UniProt protein name/EC and pathway lines are ARBA-derived (unvetted) and were not

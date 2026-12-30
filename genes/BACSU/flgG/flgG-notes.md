@@ -31,7 +31,7 @@ mis-posed question rather than a finding.
 
 The hook, not a rod component:
 
-- [PMID:22730131 "fluorescently labeled hook to demonstrate that FlgE is the hook structural"]
+- [source: PMID:22730131 "fluorescently labeled hook to demonstrate that FlgE is the hook structural"]
   — direct fluorescent labelling of a cysteine-substituted derivative.
 - The same paper: *B. subtilis* "encodes three proteins homologous to the
   flagellar hook protein from" *S. enterica*, and the other two, FlhO and FlhP
@@ -107,9 +107,7 @@ Two things found after this review was first written, both recorded in the YAML.
 paper.** Kubori *et al.* purified the *B. subtilis* hook-basal body complex in 1997
 and sequenced the N-terminus of every major component. The 29 kDa hook protein's
 N-terminus matched this protein, and the abstract says so explicitly
-[PMID:9159525 "its N-terminal sequence was identical to that of B. subtilis FIgG,
-which was previously reported as a rod protein" — the cached abstract renders FlgG as
-"FIgG"], adding that its sequence is closer to *Salmonella* FlgE than to *Salmonella*
+[source: PMID:9159525 "its N-terminal sequence was identical to that of B. subtilis FIgG, which was previously reported as a rod protein"] [source: PMID:9159525 "FIgG"] (the cached abstract renders FlgG as), adding that its sequence is closer to *Salmonella* FlgE than to *Salmonella*
 FlgG. UniProt cites this very paper with `ECO:0000269` on the sibling entry P24500
 (`flgB`) and does not cite it here, where the by-similarity rod description still
 stands. The `UNIPROT` source defect's confidence is raised from `PROBABLE` to

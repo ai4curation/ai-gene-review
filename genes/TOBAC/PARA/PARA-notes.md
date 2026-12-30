@@ -19,24 +19,12 @@ The `par` ("protoplast auxin-regulated") genes were isolated by Takahashi & Naga
 from cultured tobacco mesophyll protoplasts as genes induced very rapidly by
 2,4-dichlorophenoxyacetic acid (2,4-D, a synthetic auxin) during the G0→S transition.
 
-- `parA` was the founding clone [PMID:2594768 "A cDNA clone for an auxin-regulated
-  gene was isolated from a tobacco mesophyll protoplast cDNA library by differential
-  screening"; "The mRNA of the par gene ... its accumulation was detected in
-  cultured mesophyll protoplasts as early as 30 min after the addition of
-  2,4-dichlorophenoxyacetic acid to the culture medium. The par mRNA was not
-  detected in leaves or freshly prepared protoplasts or in protoplasts in the
-  absence of 2,4-dichlorophenoxyacetic acid"]. At the time of isolation the authors
+- `parA` was the founding clone [source: PMID:2594768 "A cDNA clone for an auxin-regulated gene was isolated from a tobacco mesophyll protoplast cDNA library by differential screening"] [source: PMID:2594768 "The mRNA of the par gene ... its accumulation was detected in cultured mesophyll protoplasts as early as 30 min after the addition of 2,4-dichlorophenoxyacetic acid to the culture medium. The par mRNA was not detected in leaves or freshly prepared protoplasts or in protoplasts in the absence of 2,4-dichlorophenoxyacetic acid"]. At the time of isolation the authors
   found "No significant homology to other known proteins" — the GST relationship
   was recognised only later.
 - `parB` was isolated from the same system and was the first par gene whose product
-  was directly shown to be a GST [PMID:1729717 "parB cDNA has homology to glutathione
-  S-transferase (GST; RX:glutathione R-transferase, EC 2.5.1.18) from several sources
-  including plant and animal cells. When we introduced expression vector pKK233-2,
-  which retains parB cDNA, into Escherichia coli, we could detect GST activity in the
-  parB gene product"]. parB is also known as Nt103. parB GST activity is robustly
-  induced by 2,4-D [PMID:1729717 "a significant increase of GST activity was
-  detected in the tobacco mesophyll protoplasts cultured in the presence of
-  2,4-dichlorophenoxyacetic acid"].
+  was directly shown to be a GST [source: PMID:1729717 "parB cDNA has homology to glutathione S-transferase (GST; RX:glutathione R-transferase, EC 2.5.1.18) from several sources including plant and animal cells. When we introduced expression vector pKK233-2, which retains parB cDNA, into Escherichia coli, we could detect GST activity in the parB gene product"]. parB is also known as Nt103. parB GST activity is robustly
+  induced by 2,4-D [source: PMID:1729717 "a significant increase of GST activity was detected in the tobacco mesophyll protoplasts cultured in the presence of 2,4-dichlorophenoxyacetic acid"].
 - `parC` is another member of the family; PANTHER places parC (P49332/Q03666) in
   subfamily PTHR11260:SF726 ("PARC-RELATED"), distinct from parA's SF756. parA, parC
   and Nicotiana plumbaginifolia MSR-1 (P50471) share the PARA-related subfamily/
@@ -46,20 +34,13 @@ So the par family is a cluster of auxin-inducible (and stress-inducible) tau-cla
 plant GSTs. The naming "auxin-regulated" refers to **transcriptional induction by
 auxin**, established by promoter-reporter work: deletion of a 111-bp direct repeat
 in the parA promoter abolished auxin-induced expression, localising a cis-acting
-auxin-responsive region [PMID:2236015 (abstract) "deletion of a 111-base-pair (bp)
-direct repeat in the 5' flanking sequences of the par gene abolished the
-auxin-induced GUS activity ... an auxin-responsive region, which regulates
-auxin-mediated activation of transcription"].
+auxin-responsive region [source: PMID:2236015 "deletion of a 111-base-pair (bp) direct repeat in the 5' flanking sequences of the par gene abolished the auxin-induced GUS activity ... an auxin-responsive region, which regulates auxin-mediated activation of transcription"] (abstract).
 
 ## parA = str246C: a pathogen/stress defense gene
 
-The genomic clone str246C is sequence-identical to parA [PMID:7948901 "The
-nucleotide sequence of the str 246C gene was found to be identical to that of the
-parA gene, previously shown to be regulated by auxin"]. str246C transcripts
+The genomic clone str246C is sequence-identical to parA [source: PMID:7948901 "The nucleotide sequence of the str 246C gene was found to be identical to that of the parA gene, previously shown to be regulated by auxin"]. str246C transcripts
 accumulate in leaves on inoculation with the bacterial pathogen Pseudomonas
-(Ralstonia) solanacearum [PMID:7948901 "a cDNA clone, pNt246, whose corresponding
-transcripts accumulate in leaves in response to inoculation by compatible and
-incompatible isolates of the phytopathogenic bacterium Pseudomonas solanacearum"].
+(Ralstonia) solanacearum [source: PMID:7948901 "a cDNA clone, pNt246, whose corresponding transcripts accumulate in leaves in response to inoculation by compatible and incompatible isolates of the phytopathogenic bacterium Pseudomonas solanacearum"].
 str246C/parA is therefore both auxin-inducible AND pathogen/defense-inducible —
 classic behaviour of stress-responsive plant tau GSTs, which are induced by a wide
 range of stimuli (auxin, herbicides, pathogens, oxidative stress, heavy metals).
@@ -100,9 +81,7 @@ parA specifically.
 ## Plant tau-class GST biology (general)
 
 Plant GSTs (EC 2.5.1.18) are a large, plant-specific-rich superfamily; phi (F) and
-tau (U) classes are plant-specific and most numerous [PMID:11897031 "can be divided
-on the basis of sequence identity into the phi, tau, theta, zeta and lambda classes
-... the tau and phi classes being the most numerous"]. They use GSH as cosubstrate/
+tau (U) classes are plant-specific and most numerous [source: PMID:11897031 "can be divided on the basis of sequence identity into the phi, tau, theta, zeta and lambda classes ... the tau and phi classes being the most numerous"]. They use GSH as cosubstrate/
 coenzyme; functions include "conjugation and resulting detoxification of herbicides,
 the reduction of organic hydroperoxides formed during oxidative stress and the
 isomerization of maleylacetoacetate" plus non-catalytic ligandin roles "binding

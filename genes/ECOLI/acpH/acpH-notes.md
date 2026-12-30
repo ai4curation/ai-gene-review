@@ -17,17 +17,13 @@
 ## Function
 
 AcpH removes the 4'-phosphopantetheine (4'-PP) prosthetic group from holo-ACP
-[PMID:17198382 "AcpH hydrolyzes the link between 4'-phosphopanthetheine and the serine-36
-side chain of acyl carrier protein (ACP)."]. The gene was identified as yajB
-[PMID:16107329 "is encoded by a gene (yajB) of previously unknown function that we have
-renamed acpH"]. It is not essential but is needed for prosthetic group turnover
-[PMID:16107329 "phosphodiesterase activity is not essential for growth, although it is
-required for turnover of the ACP prosthetic group in vivo"]. It is Mn2+-dependent and a
-non-canonical HD-family enzyme [PMID:17198382 "AcpH requires Mn2+ for activity"].
+[source: PMID:17198382 "AcpH hydrolyzes the link between 4'-phosphopanthetheine and the serine-36 side chain of acyl carrier protein (ACP)."]. The gene was identified as yajB
+[source: PMID:16107329 "is encoded by a gene (yajB) of previously unknown function that we have renamed acpH"]. It is not essential but is needed for prosthetic group turnover
+[source: PMID:16107329 "phosphodiesterase activity is not essential for growth, although it is required for turnover of the ACP prosthetic group in vivo"]. It is Mn2+-dependent and a
+non-canonical HD-family enzyme [source: PMID:17198382 "AcpH requires Mn2+ for activity"].
 
 An earlier purified "ACP phosphodiesterase" (PMID:2168383) was attributed to acpD, which
-turned out to be the azoreductase AzoR [PMID:11583992 "the acpD gene product is not acyl
-carrier protein phosphodiesterase but an azoreductase"].
+turned out to be the azoreductase AzoR [source: PMID:11583992 "the acpD gene product is not acyl carrier protein phosphodiesterase but an azoreductase"].
 
 ## Metabolic model (iML1515) assignment
 
@@ -43,27 +39,19 @@ gem-reaction-alignment cache.)
 **Verdict: the assignment is wrong.** None of the seven model reactions is supported.
 
 - AcpH attacks the other bond. It cleaves the phosphodiester between 4'-PP and Ser36,
-  producing apo-ACP, not holo-ACP [PMID:17198382 "AcpH hydrolyzes the link between
-  4'-phosphopanthetheine and the serine-36 side chain of acyl carrier protein (ACP)."];
-  [PMID:2168383 "catalyzes the hydrolytic cleavage of the 4'-phosphopantetheine residue from
-  ACP, with the generation of apo-ACP"].
-- AcpH does act on acyl-ACPs [PMID:16107329 "The purified enzyme has been shown to cleave
-  acyl-ACP species with acyl chains of 6-16 carbon atoms"]. With an acylated substrate, the
-  ortholog releases the acyl group still bound to 4'-PP [PMID:20064615 "PaAcpH hydrolyzes and
-  releases the 4'-phosphopantetheinyl group-linked products from a multidomain polyketide
-  synthase, demonstrating that the enzyme is fully capable of hydrolyzing acylated ACP
-  substrates"]. So the products from palmitoyl-ACP would be apo-ACP + S-palmitoyl-4'-PP, not
+  producing apo-ACP, not holo-ACP [source: PMID:17198382 "AcpH hydrolyzes the link between 4'-phosphopanthetheine and the serine-36 side chain of acyl carrier protein (ACP)."];
+  [source: PMID:2168383 "catalyzes the hydrolytic cleavage of the 4'-phosphopantetheine residue from ACP, with the generation of apo-ACP"].
+- AcpH does act on acyl-ACPs [source: PMID:16107329 "The purified enzyme has been shown to cleave acyl-ACP species with acyl chains of 6-16 carbon atoms"]. With an acylated substrate, the
+  ortholog releases the acyl group still bound to 4'-PP [source: PMID:20064615 "PaAcpH hydrolyzes and releases the 4'-phosphopantetheinyl group-linked products from a multidomain polyketide synthase, demonstrating that the enzyme is fully capable of hydrolyzing acylated ACP substrates"]. So the products from palmitoyl-ACP would be apo-ACP + S-palmitoyl-4'-PP, not
   holo-ACP + palmitate. I found no report that AcpH hydrolyses the acyl thioester.
 - The correct reaction is RHEA:20537 (EC 3.1.4.14), holo-[ACP] + H2O = apo-[ACP] +
-  (R)-4'-phosphopantetheine + H+, as in UniProt [file:ECOLI/acpH/acpH-uniprot.txt
-  "Converts holo-ACP to apo-ACP by hydrolytic cleavage of the phosphopantetheine prosthetic
-  group from ACP."]. An acyl-ACP version (acyl-ACP + H2O = apo-ACP +
+  (R)-4'-phosphopantetheine + H+, as in UniProt [source: file:ECOLI/acpH/acpH-uniprot.txt "Converts holo-ACP to apo-ACP by hydrolytic cleavage of the phosphopantetheine prosthetic group from ACP."]. An acyl-ACP version (acyl-ACP + H2O = apo-ACP +
   acyl-4'-phosphopantetheine) is also supported for C6 to C16 chains by PMID:16107329. That
   is the extent of the evidence: the abstract gives the chain-length range but no per-chain
   kinetics.
 - iML1515 has no ACP phosphodiesterase reaction. Only the reverse direction is present:
   ACPS1 (`apoACP + coa -> ACP + pap`, AcpS). Adding the AcpH reaction would close the
-  turnover cycle. The deletion grows normally [PMID:16107329 "grows normally"], so leaving
+  turnover cycle. The deletion grows normally [source: PMID:16107329 "grows normally"], so leaving
   it out would not change growth predictions.
 - Removing b0404 from the FA*ACPHi reactions leaves them with no gene. Which E. coli
   thioesterase, if any, should carry them is outside this review and was not checked here.

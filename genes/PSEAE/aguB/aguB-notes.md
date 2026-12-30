@@ -10,20 +10,14 @@ UniProt entry.
 ## Literature (no deep-research provider available; own reading)
 
 - Haas et al. 1984 (abstract only): agmatine-utilization (agu) mutants;
-  aguA and aguB were mapped by cotransduction [PMID:6423933 "The genes encoding
-  agmatine deiminase (aguA) and N-carbamoylputrescine amidinohydrolase (aguB)
-  were 98% cotransducible"]. This is the PseudoCAP IMP source. The abstract
+  aguA and aguB were mapped by cotransduction [source: PMID:6423933 "The genes encoding agmatine deiminase (aguA) and N-carbamoylputrescine amidinohydrolase (aguB) were 98% cotransducible"]. This is the PseudoCAP IMP source. The abstract
   names aguB as the gene for the enzyme; the IMP most likely rests on loss of
   the activity in agu mutants, i.e. a lysate assay, which on its own is weaker
   than direct biochemistry.
 - Nakada & Itoh 2003 (abstract only): purified AguB, specific for
-  N-carbamoylputrescine [PMID:12634339 "AguB was specific to
-  N-carbamoylputrescine and the K(m) and K(cat) values of the enzyme for the
-  substrate were 0.5 mM and 3.3 s(-1), respectively."]; AguB is a nitrilase-family
-  protein [PMID:12634339 "AguB is a protein of the nitrilase family that performs
-  thiol-assisted catalysis."]; AguA and AguB act biosynthetically in the ADC
-  route [PMID:12634339 "a double mutant of aguAB and speC was a putrescine
-  auxotroph."]. This direct biochemistry confirms the term annotated from the
+  N-carbamoylputrescine [source: PMID:12634339 "AguB was specific to N-carbamoylputrescine and the K(m) and K(cat) values of the enzyme for the substrate were 0.5 mM and 3.3 s(-1), respectively."]; AguB is a nitrilase-family
+  protein [source: PMID:12634339 "AguB is a protein of the nitrilase family that performs thiol-assisted catalysis."]; AguA and AguB act biosynthetically in the ADC
+  route [source: PMID:12634339 "a double mutant of aguAB and speC was a putrescine auxotroph."]. This direct biochemistry confirms the term annotated from the
   1984 paper.
 - PubMed MCP search returned API errors on 2026-11-05.
 

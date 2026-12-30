@@ -2,11 +2,11 @@
 
 ## Evidence journal
 
-- Swiss-Prot curates Q4WV38/AFUA_5G10680 as A. fumigatus erg8, a phosphomevalonate kinase that converts 5-phosphomevalonate to 5-diphosphomevalonate [file:ASPFU/erg8/erg8-uniprot.txt, "5-phosphomevalonate is then further converted to 5-diphosphomevalonate by the phosphomevalonate kinase erg8 (AFUA_5G10680)."].
-- The curated catalytic reaction is `(R)-5-phosphomevalonate + ATP = (R)-5-diphosphomevalonate + ADP`, and the pathway entry places Erg8 at step 2/3 of IPP biosynthesis from mevalonate [file:ASPFU/erg8/erg8-uniprot.txt, "Reaction=(R)-5-phosphomevalonate + ATP = (R)-5-diphosphomevalonate +"; file:ASPFU/erg8/erg8-uniprot.txt, "via mevalonate pathway; isopentenyl diphosphate from (R)-mevalonate:"].
-- `PTHR31814:SF2` is the fungal phosphomevalonate kinase subfamily and includes Q4WV38 [file:ASPFU/erg8/erg8-uniprot.txt, "DR   PANTHER; PTHR31814:SF2; PHOSPHOMEVALONATE KINASE; 1."].
-- Ferreira et al. 2005 gives A. fumigatus ergosterol-pathway context, though the cached abstract does not name erg8 directly [PMID:16110826, "About 20 genes are involved in the A. fumigatus ergosterol biosynthesis pathway. There are several duplicated genes in this pathway."].
-- Yasmin et al. 2012 establishes mevalonate as a limiting precursor linking A. fumigatus ergosterol and siderophore biosynthesis, consistent with an essential upstream PMK step supplying IPP/FPP precursors [PMID:22106303, "Consistent with mevalonate being a limiting prerequisite for TAFC biosynthesis, we observed increased expression of 3-hydroxy-3-methyl-glutaryl (HMG)-CoA reductase (Hmg1) under iron starvation"].
+- Swiss-Prot curates Q4WV38/AFUA_5G10680 as A. fumigatus erg8, a phosphomevalonate kinase that converts 5-phosphomevalonate to 5-diphosphomevalonate [source: file:ASPFU/erg8/erg8-uniprot.txt "5-phosphomevalonate is then further converted to 5-diphosphomevalonate by the phosphomevalonate kinase erg8 (AFUA_5G10680)."].
+- The curated catalytic reaction is `(R)-5-phosphomevalonate + ATP = (R)-5-diphosphomevalonate + ADP`, and the pathway entry places Erg8 at step 2/3 of IPP biosynthesis from mevalonate [source: file:ASPFU/erg8/erg8-uniprot.txt "Reaction=(R)-5-phosphomevalonate + ATP = (R)-5-diphosphomevalonate +"] [source: file:ASPFU/erg8/erg8-uniprot.txt "via mevalonate pathway; isopentenyl diphosphate from (R)-mevalonate:"].
+- `PTHR31814:SF2` is the fungal phosphomevalonate kinase subfamily and includes Q4WV38 [source: file:ASPFU/erg8/erg8-uniprot.txt "PANTHER; PTHR31814:SF2; PHOSPHOMEVALONATE KINASE; 1."].
+- Ferreira et al. 2005 gives A. fumigatus ergosterol-pathway context, though the cached abstract does not name erg8 directly [source: PMID:16110826 "About 20 genes are involved in the A. fumigatus ergosterol biosynthesis pathway. There are several duplicated genes in this pathway."].
+- Yasmin et al. 2012 establishes mevalonate as a limiting precursor linking A. fumigatus ergosterol and siderophore biosynthesis, consistent with an essential upstream PMK step supplying IPP/FPP precursors [source: PMID:22106303 "Consistent with mevalonate being a limiting prerequisite for TAFC biosynthesis, we observed increased expression of 3-hydroxy-3-methyl-glutaryl (HMG)-CoA reductase (Hmg1) under iron starvation"].
 
 ## IBA and annotation decisions
 

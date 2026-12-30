@@ -6,9 +6,9 @@
 - Sequence comparison: FBXL20-bioinformatics/RESULTS.md.
 
 ## Biology
-- FBXL20 is an F-box/LRR substrate receptor of SCF E3 ligases: [file:human/FBXL20/FBXL20-uniprot.txt "Substrate-recognition component of the SCF (SKP1-CUL1-F-box"]; [PMID:34731788 "an F-box protein that serves as a substrate recognition component of the SCF (Skp1_Cul1_F-box) E3 ubiquitin ligase complexes that promote proteasomal degradation"].
-- Substrates: VPS34/PIK3C3 after DNA damage, leading to autophagy inhibition [PMID:33234069 "Removal of Vps34 by Fbxl20-mediated ubiquitination leads to inhibition of autophagy."]; PR55alpha/PPP2R2A, a PP2A regulatory subunit [PMID:34731788 "FBXL20 interacts with PR55α in vitro and in vivo"].
-- FBXL20 is the paralogue of FBXL2 [PMID:33234069 "Fbxl20 is considered a paralogue for Fbxl2"].
+- FBXL20 is an F-box/LRR substrate receptor of SCF E3 ligases: [source: file:human/FBXL20/FBXL20-uniprot.txt "Substrate-recognition component of the SCF (SKP1-CUL1-F-box"]; [source: PMID:34731788 "an F-box protein that serves as a substrate recognition component of the SCF (Skp1_Cul1_F-box) E3 ubiquitin ligase complexes that promote proteasomal degradation"].
+- Substrates: VPS34/PIK3C3 after DNA damage, leading to autophagy inhibition [source: PMID:33234069 "Removal of Vps34 by Fbxl20-mediated ubiquitination leads to inhibition of autophagy."]; PR55alpha/PPP2R2A, a PP2A regulatory subunit [source: PMID:34731788 "FBXL20 interacts with PR55α in vitro and in vivo"].
+- FBXL20 is the paralogue of FBXL2 [source: PMID:33234069 "Fbxl20 is considered a paralogue for Fbxl2"].
 - Mouse ortholog (Scrapper) acts at the presynapse (By similarity in human UniProt: "Role in neural transmission").
 
 ## Donkey sequence
@@ -27,12 +27,12 @@
 
 ### Identity of A0A9L0IQA3
 - 448 aa, unreviewed (PE 4). PANTHER PTHR13318:SF47 (F-BOX_LRR-REPEAT PROTEIN 20), the same subfamily as reviewed human Q96IG2, mouse Q9CZV8 and bovine Q58DG6 (interpro/panther/PTHR13318/PTHR13318-entries.csv).
-- It is an alternative-first-exon gene model, not the canonical product: the first 26 residues (MRSVLVPQLPSMQAVIFKATAHLGIG) replace the canonical 14-residue start (MRRDVNGVTKSRFE); downstream of the conserved MFSNSDEAV motif it has the canonical 422-residue body with F-box, complete LRR domain and CAAX tail [file:EQUAS/FBXL20/FBXL20-bioinformatics/RESULTS-rereview.md "is an alternative first exon (alternative gene model), not an insertion."]. The earlier "12-residue insertion" wording in RESULTS.md is superseded (RESULTS.md left unchanged).
+- It is an alternative-first-exon gene model, not the canonical product: the first 26 residues (MRSVLVPQLPSMQAVIFKATAHLGIG) replace the canonical 14-residue start (MRRDVNGVTKSRFE); downstream of the conserved MFSNSDEAV motif it has the canonical 422-residue body with F-box, complete LRR domain and CAAX tail [source: file:EQUAS/FBXL20/FBXL20-bioinformatics/RESULTS-rereview.md "is an alternative first exon (alternative gene model), not an insertion."]. The earlier "12-residue insertion" wording in RESULTS.md is superseded (RESULTS.md left unchanged).
 - Horse F6YIL4 starts with the same alternative segment; other donkey models use other first exons. No donkey model combines the canonical start with an intact F-box, and there is no reviewed donkey FBXL20, so the canonical reviewed product for the gene is human Q96IG2 (reviewed, COMPLETE in genes/human/FBXL20).
 
 ### Evolutionary grounding
 - TreeGrafter node PTN002541195 gives SCF complex and SCF-dependent catabolism; mouse Fbxl20 gets the same two terms by IBA from PAINT node PTN002547163 (seeds include Arabidopsis, yeast, fly, mouse, human F-box/LRR proteins). PAINT placed GO:1990756 at other PTHR13318 nodes (PTN004419270, PTN009029653) but not on the FBXL20 lineage, whose members have no experimental MF annotation besides protein binding (mouse IPI with RIM1). I read that as missing descendant evidence, not a curated exclusion, so the NEW adaptor-activity MF is kept, supported by the mouse and human experiments.
-- Mouse SCRAPPER [PMID:17803915 "Similarly, SCRAPPER formed an SCF complex with Skp1 and Cullin1 in mouse brain lysates"]; [PMID:17803915 "In neurons from Scrapper -knockout (SCR-KO) mice, RIM1 had a longer half-life with significant reduction in ubiquitination, indicating that SCRAPPER is the predominant ubiquitin ligase that mediates RIM1 degradation."].
+- Mouse SCRAPPER [source: PMID:17803915 "Similarly, SCRAPPER formed an SCF complex with Skp1 and Cullin1 in mouse brain lysates"]; [source: PMID:17803915 "In neurons from Scrapper -knockout (SCR-KO) mice, RIM1 had a longer half-life with significant reduction in ubiquitination, indicating that SCRAPPER is the predominant ubiquitin ligase that mediates RIM1 degradation."].
 - Mouse synaptic terms (presynapse, glutamatergic synapse, regulation of synaptic vesicle exocytosis) are neural-context roles of the ortholog and were not proposed for donkey.
 
 ### Decisions (re-review)

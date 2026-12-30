@@ -13,28 +13,28 @@
 
 - Discovery: mucD encodes an HtrA homolog; inactivation causes mucoidy and
   heat/H2O2 sensitivity
-  [PMID:8550474 "Inactivation of mucD on the PAO1 chromosome resulted in conversion to the mucoid phenotype."].
+  [source: PMID:8550474 "Inactivation of mucD on the PAO1 chromosome resulted in conversion to the mucoid phenotype."].
 - PseudoCAP localisation seed (Hay et al. 2012, abstract only)
-  [PMID:21713511 "Experimental evidence was provided for a periplasmic multiprotein complex composed of AlgX, AlgK, and the regulatory protein MucD."].
+  [source: PMID:21713511 "Experimental evidence was provided for a periplasmic multiprotein complex composed of AlgX, AlgK, and the regulatory protein MucD."].
   A 2026 paper describes this evidence as affinity pull-downs
-  [PMID:42766672 "Affinity pull-down studies further suggested that MucD could form a periplasmic complex with the terminal acetyltransferase AlgX and tetratricopeptide repeat (TPR)-rich scaffold protein AlgK [14]."].
+  [source: PMID:42766672 "Affinity pull-down studies further suggested that MucD could form a periplasmic complex with the terminal acetyltransferase AlgX and tetratricopeptide repeat (TPR)-rich scaffold protein AlgK [14]."].
 - AlgX-MucD complex purified from detergent-solubilised membranes
-  [PMID:16376476 "This data suggested a protein-protein interaction between AlgX and MucD (AlgY) with a 1:1 stoichiometry."].
+  [source: PMID:16376476 "This data suggested a protein-protein interaction between AlgX and MucD (AlgY) with a 1:1 stoichiometry."].
   This paper has no protease assay, so it is a weak reference for the ISS
   serine-type endopeptidase row (the ISS itself rests on E. coli DegP).
 - Regulated intramembrane proteolysis: in a mucD mutant MucA is degraded through
   MucP even without AlgW
-  [PMID:21036998 "When mucD is inactivated, a high level of algU promoter activity was noted (Fig. 3A ), suggesting that the RIP activities are negatively regulated by MucD."].
+  [source: PMID:21036998 "When mucD is inactivated, a high level of algU promoter activity was noted (Fig. 3A ), suggesting that the RIP activities are negatively regulated by MucD."].
   This is a genetic (mutant + reporter + Western) paper, so IMP rather than IDA,
   and it shows negative regulation of the AlgW/MucP signalling cascade, not a
   part of it.
 - Direct biochemistry and structure (Jiang et al. 2026, full text): purified MucD
   degrades AlgK and AlgX; S217A is inactive; cryo-EM of the 12-mer and
   24-mer; resting 12-mer/active trimer equilibrium
-  [PMID:42766672 "In contrast, isolated AlgK and AlgX were completely degraded by MucD within 2 h of incubation (Figs 1B and S1C–S1E)."];
-  [PMID:42766672 "Collectively, these results suggest that MucD can alternatively regulate alginate production by directly degrading alginate biosynthetic proteins."];
+  [source: PMID:42766672 "In contrast, isolated AlgK and AlgX were completely degraded by MucD within 2 h of incubation (Figs 1B and S1C–S1E)."];
+  [source: PMID:42766672 "Collectively, these results suggest that MucD can alternatively regulate alginate production by directly degrading alginate biosynthetic proteins."];
   P1 preference for small hydrophobic residues
-  [PMID:42766672 "In particular, short side-chain nonpolar residues, such as alanine, valine, and leucine, were enriched at P1 position and accounted for more than 50% of P1 residues in both AlgK and AlgX degradation products (Fig 2C)."].
+  [source: PMID:42766672 "In particular, short side-chain nonpolar residues, such as alanine, valine, and leucine, were enriched at P1 position and accounted for more than 50% of P1 residues in both AlgK and AlgX degradation products (Fig 2C)."].
 
 ## PseudoCAP IBA-seed assessment
 

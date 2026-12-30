@@ -24,20 +24,16 @@
 Unreviewed entry, PE 2 (transcript level). Single homeodomain (FT DNA_BIND 120..179,
 PROSITE-ProRule PRU00108), PANTHER PTHR24340:SF34 "HOMEOBOX PROTEIN NKX-3.2", an
 N-terminal disordered acidic region (MobiDB-lite 49..98). Two-exon gene; the homeodomain
-is encoded by exon 2 [PMID:34411150 "the black box labelled “HD” marks the location of
-the homeodomain-coding sequence in the second exon"]. No zebrafish-reactive antibody
-exists [PMID:33462117 "lack of a zebrafish-reactive Nkx3.2 antibody did not allow us to
-test this directly"], so no zebrafish protein localization or DNA-binding data exist.
+is encoded by exon 2 [source: PMID:34411150 "the black box labelled ... HD ... marks the location of the homeodomain-coding sequence in the second exon"]. No zebrafish-reactive antibody
+exists [source: PMID:33462117 "lack of a zebrafish-reactive Nkx3.2 antibody did not allow us to test this directly"], so no zebrafish protein localization or DNA-binding data exist.
 
 ### Molecular function (ortholog evidence only)
 
 - Chick Nkx3.2 binds DNA sequence-specifically and represses a reporter
-  [PMID:12746429 "identified TAAGTG as a high affinity Nkx3.2 binding sequence"]
-  [PMID:12746429 "the expression of a reporter gene containing reiterated Nkx3.2 binding
-  sites was repressed in vivo by Nkx3.2 co-expression"].
+  [source: PMID:12746429 "identified TAAGTG as a high affinity Nkx3.2 binding sequence"]
+  [source: PMID:12746429 "the expression of a reporter gene containing reiterated Nkx3.2 binding sites was repressed in vivo by Nkx3.2 co-expression"].
 - Chick Nkx3.2 repressor activity is essential for its pro-chondrogenic action
-  [PMID:11702952 "The transcriptional repressor activity of Nkx3.2 is essential for this
-  factor to promote chondrogenesis."].
+  [source: PMID:11702952 "The transcriptional repressor activity of Nkx3.2 is essential for this factor to promote chondrogenesis."].
 - No zebrafish biochemistry. I did not add a NEW repressor-activity row, since the only
   evidence is chick, and the IBA rows already carry the TF activity.
 
@@ -45,41 +41,28 @@ test this directly"], so no zebrafish protein localization or DNA-binding data e
 
 - Morpholino knockdown: Edn1-dependent intermediate-domain expression, required for jaw
   joint, retroarticular process and retroarticular bone; required for joint expression of
-  chd and gdf5 [PMID:12588851 "bapx1 is expressed in an intermediate domain, which later
-  marks the jaw joint, and this expression requires edn1 function"]
-  [PMID:12588851 "hand2 specifies ventral pharyngeal cartilage of the lower jaw and bapx1
-  specifies the jaw joint"]. Abstract only.
+  chd and gdf5 [source: PMID:12588851 "bapx1 is expressed in an intermediate domain, which later marks the jaw joint, and this expression requires edn1 function"]
+  [source: PMID:12588851 "hand2 specifies ventral pharyngeal cartilage of the lower jaw and bapx1 specifies the jaw joint"]. Abstract only.
 - moz mutants: bapx1 ectopic in second arch; bapx1 knockdown removes first and second arch
-  joints in moz mutants [PMID:15128673 "Reduction of bapx1 function in moz mutants causes
-  loss of both first and second arch joints"]. Abstract only.
+  joints in moz mutants [source: PMID:15128673 "Reduction of bapx1 function in moz mutants causes loss of both first and second arch joints"]. Abstract only.
 - CRISPR null uu2803 (p.Lys95*, homeodomain absent): jaw joint lost from 3 dpf, RAP missing;
   occipital bone fusions; Weberian apparatus changes; parapophyses absent
-  [PMID:34411150 "The jaw joint was lost in nkx3.2uu2803/uu2803 fish as Meckel’s cartilage
-  and the palatoquadrate were fused from 3 dpf onwards"]
-  [PMID:34411150 "mutants displayed a dramatic fusion between the basioccipital and
-  exoccipital"] [PMID:34411150 "the parapophyses were absent"]. Full text read.
+  [source: PMID:34411150 "The jaw joint was lost in nkx3.2uu2803/uu2803 fish as Meckel’s cartilage and the palatoquadrate were fused from 3 dpf onwards"]
+  [source: PMID:34411150 "mutants displayed a dramatic fusion between the basioccipital and exoccipital"] [source: PMID:34411150 "the parapophyses were absent"]. Full text read.
 - TALEN el802 and CRISPR ua5011 mutants (Crump lab): no jaw joint, loss of trps1:GFP
   articular chondrocytes, adult viable with fixed open jaw; pterosphenoid/orbitosphenoid
   fusion; spine defects; cartilage overgrowth with more BrdU+/PCNA+ chondrocytes at the
   presumptive joint; morpholino comparison argues for a post-embryonic requirement
-  [PMID:33462117 "animals homozygous for either nkx3.2 mutant allele fail to develop a jaw
-  joint"] [PMID:33462117 "These findings indicate post-embryonic roles for Nkx3.2 in
-  restricting joint-associated cartilage growth and ensuring normal spine development."].
-  Hypertrophic genes were not changed [PMID:33462117 "Rather than suppressing hypertrophic
-  maturation, our results indicate post-embryonic roles for Nkx3.2 in restricting
-  chondrocyte proliferation"]. Full text read.
+  [source: PMID:33462117 "animals homozygous for either nkx3.2 mutant allele fail to develop a jaw joint"] [source: PMID:33462117 "These findings indicate post-embryonic roles for Nkx3.2 in restricting joint-associated cartilage growth and ensuring normal spine development."].
+  Hypertrophic genes were not changed [source: PMID:33462117 "Rather than suppressing hypertrophic maturation, our results indicate post-embryonic roles for Nkx3.2 in restricting chondrocyte proliferation"]. Full text read.
 - Expression in chondrocytes flanking the joint and in pre-hypertrophic chondrocytes of the
-  ceratohyal growth plate [PMID:33462117 "we observed nkx3.2 expression in chondrocytes on
-  either side of the jaw joint but not in the superficial zone"].
+  ceratohyal growth plate [source: PMID:33462117 "we observed nkx3.2 expression in chondrocytes on either side of the jaw joint but not in the superficial zone"].
 - Miyashita et al. 2020: two null alleles, functionally jawless by ankylosis; skull
-  remodelling secondary to joint loss [PMID:32527964 "These mutations caused zebrafish to
-  become functionally jawless via fusion of the upper and lower jaw cartilages
-  (ankylosis)"].
+  remodelling secondary to joint loss [source: PMID:32527964 "These mutations caused zebrafish to become functionally jawless via fusion of the upper and lower jaw cartilages (ankylosis)"].
 - Upstream regulation: enhancer JRS1 drives early jaw joint expression; its deletion causes
   a transient jaw joint deformation (PMID:36377467). Irx7/5a and nkx3.2 are restricted to
   joint regions of the hyoid and mandibular arches by similar Edn1/Hand2 logic
-  [PMID:26555055 "Similar dorsoventral signaling pathways therefore restrict irx7/5a and
-  nkx3.2 to the joint-forming regions of the hyoid and mandibular arches, respectively"].
+  [source: PMID:26555055 "Similar dorsoventral signaling pathways therefore restrict irx7/5a and nkx3.2 to the joint-forming regions of the hyoid and mandibular arches, respectively"].
 
 ### Curation gap (not a knowledge gap)
 
@@ -103,8 +86,7 @@ the mutant/morpholino comparison isolates a post-embryonic requirement in chondr
   mouse Smad7 (IDA, PMID:29503843), human CCN3 (IMP, PMID:21871891) and mouse Dspp (IMP,
   PMID:25027178, acts_upstream_of_or_within); chick BMPR1B (IMP, PMID:9442116) is also there. Still
   0 rows in taxon 7955. The reason now says that the morphant control rests on few animals
-  [PMID:33462117 "From 225 animals lacking the embryonic jaw joint, only four inflated their swim
-  bladders and survived until adulthood"] (n=2 at 60 dpf, n=2 at 90 dpf). Added the two most direct
+  [source: PMID:33462117 "From 225 animals lacking the embryonic jaw joint, only four inflated their swim bladders and survived until adulthood"] (n=2 at 60 dpf, n=2 at 90 dpf). Added the two most direct
   quotes, both verified verbatim in the cached full text ("Rather than suppressing hypertrophic
   maturation, ... restricting chondrocyte proliferation"; "By comparing mutants to animals with
   transient, early knockdown of nkx3.2 function, ...").

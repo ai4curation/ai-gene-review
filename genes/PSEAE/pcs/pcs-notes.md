@@ -9,22 +9,18 @@ activity tied to RHEA:14597, eight transmembrane helices, and a dedicated NCBIfa
 same correct thing by different routes.
 
 The biology: bacteria make phosphatidylcholine by two routes, and
-[PMID:14663079 "important pathogens such as Brucella melitensis, P. aeruginosa and Borrelia
-burgdorferi seem to be exceptional as they possess only the PCS pathway for PC formation."] —
+[source: PMID:14663079 "important pathogens such as Brucella melitensis, P. aeruginosa and Borrelia burgdorferi seem to be exceptional as they possess only the PCS pathway for PC formation."] —
 *P. aeruginosa* has no working methylation route, so Pcs is the organism's only way to make PC.
-[PMID:12169604 "Although the pathway for synthesizing PC by use of Pcs is functional in P.
-aeruginosa, it does not appear that this organism uses the PmtA pathway for PC synthesis."]
+[source: PMID:12169604 "Although the pathway for synthesizing PC by use of Pcs is functional in P. aeruginosa, it does not appear that this organism uses the PmtA pathway for PC synthesis."]
 
 The genetics is equally clean:
-[PMID:22363496 "The PAO1 and PA14 Δpcs mutants completely lacked PC, and these defects were
-complemented by expression of the pcs gene from a separate genomic location (Fig."]
+[source: PMID:22363496 "The PAO1 and PA14 Δpcs mutants completely lacked PC, and these defects were complemented by expression of the pcs gene from a separate genomic location (Fig."]
 
 ## Two things worth recording rather than acting on
 
 **The enzyme depends on an exogenous substrate.** Pcs condenses choline directly with
 CDP-diacylglycerol, and *P. aeruginosa* does not make choline:
-[PMID:22363496 "In all the strains tested, PC synthesis occurred only when choline is provided
-exogenously."] So the gene's product is an enzyme whose reaction only runs when the environment
+[source: PMID:22363496 "In all the strains tested, PC synthesis occurred only when choline is provided exogenously."] So the gene's product is an enzyme whose reaction only runs when the environment
 supplies one of the substrates. That is unusual enough to be worth a question, and it is probably
 why the mutant has no phenotype in the laboratory.
 
@@ -32,9 +28,7 @@ why the mutant has no phenotype in the laboratory.
 antimicrobial-peptide sensitivity, motility, biofilm formation, surface colonisation, a mouse
 infection model, and a global phenotypic microarray all came out the same as wild type. The
 authors' reading is that
-[PMID:22363496 "Membrane PC may serve a highly specific role during P. aeruginosa interactions
-with its eukaryotic hosts based on all the clinical strains tested retaining the ability to
-synthesize it during availability of choline."] This is a genuine biological unknown — why a
+[source: PMID:22363496 "Membrane PC may serve a highly specific role during P. aeruginosa interactions with its eukaryotic hosts based on all the clinical strains tested retaining the ability to synthesize it during availability of choline."] This is a genuine biological unknown — why a
 conserved, functional pathway is retained with no measurable benefit — and is recorded as a
 knowledge gap.
 

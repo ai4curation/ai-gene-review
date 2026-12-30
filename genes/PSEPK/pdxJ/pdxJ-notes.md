@@ -13,8 +13,7 @@ complete DXP-dependent PLP pathway.
 
 - The OpenScientist file `pdxJ-deep-research-openscientist.md` is present
   (a later run succeeded) and is now cited; it reports no direct study of
-  PP_1436 [file:PSEPK/pdxJ/pdxJ-deep-research-openscientist.md "No experimental
-  study directly characterizes the *P. putida* KT2440 protein itself"].
+  PP_1436 [source: file:PSEPK/pdxJ/pdxJ-deep-research-openscientist.md "No experimental study directly characterizes the *P. putida* KT2440 protein itself"].
 - `GO:0016769` changed MARK_AS_OVER_ANNOTATED -> MODIFY to `GO:0033856`
   (the draft argued redundancy with the specific activity).
 - `GO:0005737` cytoplasm changed KEEP_AS_NON_CORE -> MODIFY to `GO:0005829`

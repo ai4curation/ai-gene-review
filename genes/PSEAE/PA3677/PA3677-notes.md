@@ -11,9 +11,7 @@ for PMC135324, and PubMed and Europe PMC searches failed (HTTP 500/503) during t
 ### Literature
 
 - PMID:12193619 (Chuanchuen et al. 2002), abstract: MexJK effluxes tetracycline and
-  erythromycin only with OprM; [PMID:12193619 "Triclosan efflux required neither of the outer
-  membrane protein channels tested but necessitated the MexJ membrane fusion protein and the
-  MexK inner membrane RND transporter."]
+  erythromycin only with OprM; [source: PMID:12193619 "Triclosan efflux required neither of the outer membrane protein channels tested but necessitated the MexJ membrane fusion protein and the MexK inner membrane RND transporter."]
 - UniProt Q9HXW3: MFP family (TIGR01730 RND_mfp; PANTHER PTHR30469 MDTA), signal peptide 1-20
   and a lipoprotein lipidation site at Cys21 (PROSITE-ProRule PRU00303), as in MexA, the
   inner-membrane-anchored MFP of MexAB-OprM.

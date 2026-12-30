@@ -9,10 +9,8 @@ subfamily (HAMAP MF_02120; NCBIfam TIGR01048; PANTHER PTHR43727).
 
 - Martin et al. 1986 (abstract only): the cloned P. aeruginosa lysA gene
   complemented a P. aeruginosa lys-12 mutant and an E. coli lysA mutant
-  [PMID:3018430 "This gene complemented a lys mutation at the lys-12 locus of P.
-  aeruginosa and a lysA defect in Escherichia coli."], and DAP-decarboxylase was
-  made constitutively [PMID:3018430 "The P. aeruginosa DAP-decarboxylase was
-  synthesized constitutively in P. aeruginosa as well as in E. coli"].
+  [source: PMID:3018430 "This gene complemented a lys mutation at the lys-12 locus of P. aeruginosa and a lysA defect in Escherichia coli."], and DAP-decarboxylase was
+  made constitutively [source: PMID:3018430 "The P. aeruginosa DAP-decarboxylase was synthesized constitutively in P. aeruginosa as well as in E. coli"].
   Complementation of an E. coli lysA mutant by the cloned gene, plus DAPDC
   activity measured from the clone, directly supports the activity of this gene
   product.

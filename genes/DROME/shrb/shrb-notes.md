@@ -22,36 +22,36 @@
 ## Core biology
 
 - Shrub is the fly Snf7/CHMP4, the core polymerising ESCRT-III subunit
-  [PMID:16713958 "shrub encodes an evolutionarily conserved coiled-coil protein homologous to the yeast protein Snf7"].
+  [source: PMID:16713958 "shrub encodes an evolutionarily conserved coiled-coil protein homologous to the yeast protein Snf7"].
   Its core forms staggered electrostatic filaments; interface mutants fail to
-  polymerise and fail to rescue [PMID:27452459 "Mutations that disrupt interface salt bridges interfere with Shrub polymerization and function."].
+  polymerise and fail to rescue [source: PMID:27452459 "Mutations that disrupt interface salt bridges interfere with Shrub polymerization and function."].
   Lgd binds the same surface and regulates assembly
-  [PMID:28564595 "Lgd regulates ESCRT activity by controlling access to the Shrub self-assembly surface"].
+  [source: PMID:28564595 "Lgd regulates ESCRT activity by controlling access to the Shrub self-assembly surface"].
 - MVB biogenesis and receptor down-regulation: ESCRT-III pinches off ILVs
-  [PMID:33349255 "which is eventually pinched off as an ILV by the concerted action of ESCRT-III and Vps4"];
-  hypomorphic Shrub activity slows ILV formation [PMID:33349255 "This hypomorphic shrub mutant situation causes a slight decrease in the rate of ILV formation"].
-  Shrub delivers Notch into MVBs [PMID:22162134 "Shrub promotes the lysosomal degradation of the receptor by mediating its delivery into multivesicular bodies (MVBs)."];
+  [source: PMID:33349255 "which is eventually pinched off as an ILV by the concerted action of ESCRT-III and Vps4"];
+  hypomorphic Shrub activity slows ILV formation [source: PMID:33349255 "This hypomorphic shrub mutant situation causes a slight decrease in the rate of ILV formation"].
+  Shrub delivers Notch into MVBs [source: PMID:22162134 "Shrub promotes the lysosomal degradation of the receptor by mediating its delivery into multivesicular bodies (MVBs)."];
   ESCRT mutants accumulate ubiquitylated cargo and over-signal through Notch and EGFR
-  [PMID:19571114 "All ESCRT components are required for trafficking of ubiquitylated proteins and are required to prevent excess Notch and EGFR signaling."].
+  [source: PMID:19571114 "All ESCRT components are required for trafficking of ubiquitylated proteins and are required to prevent excess Notch and EGFR signaling."].
 - Abscission: Shrub is needed to complete abscission of female germline stem cells
-  [PMID:25635693 "Here we show that ALIX and the ESCRT-III component Shrub are required for completion of abscission"]
-  [PMID:25647097 "We found that Shrub is required for complete abscission, and that levels of Shrub are critical for proper timing of abscission."]
+  [source: PMID:25635693 "Here we show that ALIX and the ESCRT-III component Shrub are required for completion of abscission"]
+  [source: PMID:25647097 "We found that Shrub is required for complete abscission, and that levels of Shrub are critical for proper timing of abscission."]
   and of sensory organ precursors, where it is also recruited to neighbouring-cell
-  membrane protrusions [PMID:37226981 "In addition, Shrub is recruited to membrane protrusions and is required for SJ integrity"].
+  membrane protrusions [source: PMID:37226981 "In addition, Shrub is recruited to membrane protrusions and is required for SJ integrity"].
 - Neurons: shrub mutants have reduced dendrite fields with ectopic branching
   (the name), and Shrub with Myopic is needed for neurite severing during pruning
-  [PMID:25676218 "Our data show that a specific ESCRT pruning module, including members of the ESCRT-I and ESCRT-III complexes, but not ESCRT-0 or ESCRT-II, are required for the neurite scission event during pruning."].
+  [source: PMID:25676218 "Our data show that a specific ESCRT pruning module, including members of the ESCRT-I and ESCRT-III complexes, but not ESCRT-0 or ESCRT-II, are required for the neurite scission event during pruning."].
 
 ## Nuclear envelope (two non-duplicative IBA rows)
 
 - Human ESCRT-III, recruited by CHMP7 via CHMP4B, seals the reforming nuclear envelope
-  [PMID:26040712 "ESCRT-III and its regulatory AAA (ATPase associated with diverse cellular activities) ATPase VPS4 are specifically recruited by the ESCRT-III-like protein CHMP7 to sites where the reforming nuclear envelope engulfs spindle microtubules"]
-  [PMID:26040713 "The ESCRT-III component charged multivesicular body protein 2A (CHMP2A) is directed to the forming NE through binding to CHMP4B"].
+  [source: PMID:26040712 "ESCRT-III and its regulatory AAA (ATPase associated with diverse cellular activities) ATPase VPS4 are specifically recruited by the ESCRT-III-like protein CHMP7 to sites where the reforming nuclear envelope engulfs spindle microtubules"]
+  [source: PMID:26040713 "The ESCRT-III component charged multivesicular body protein 2A (CHMP2A) is directed to the forming NE through binding to CHMP4B"].
 - Fly data: in dividing larval neuroblasts, Shrub-GFP puncta line the reforming daughter
   nuclei in telophase and mark the contacts where lagging acentric fragments fuse into
   the nucleus; Shrub RNAi raises micronucleus formation from acentrics from 17% to 51%
-  [PMID:32032426 "Shrub-GFP puncta localized along the periphery of daughter nuclei, presumably mediating fusion of nuclear membrane on daughter nuclei"]
-  [PMID:32032426 "RNAi depletion of Shrub also resulted in acentrics forming micronuclei in 51% (n = 37) of divisions imaged (compared with 17% of control divisions)."].
+  [source: PMID:32032426 "Shrub-GFP puncta localized along the periphery of daughter nuclei, presumably mediating fusion of nuclear membrane on daughter nuclei"]
+  [source: PMID:32032426 "RNAi depletion of Shrub also resulted in acentrics forming micronuclei in 51% (n = 37) of divisions imaged (compared with 17% of control divisions)."].
   The authors did not run a sealing assay (GFP-NLS) on Shrub-depleted cells, so the
   fly evidence is localization plus a requirement for nuclear-membrane fusion of
   acentrics, not a direct sealing test.
@@ -64,8 +64,8 @@
 ## Vesicle budding and plasma membrane (two non-duplicative IBA rows)
 
 - Vesicle budding from membrane: ESCRT-III budding and scission of ILVs was
-  reconstituted with yeast Snf7, Vps20 and Vps24 [PMID:19234443 "Here we show that three subunits of ESCRT-III, Vps20, Snf7 and Vps24, are sufficient to detach intralumenal vesicles."];
-  CHMP4 filaments bend membrane away from the cytoplasm into buds [PMID:18209100 "We demonstrate that hSnf7 proteins form novel membrane-attached filaments that can promote or stabilize negative curvature and outward budding."].
+  reconstituted with yeast Snf7, Vps20 and Vps24 [source: PMID:19234443 "Here we show that three subunits of ESCRT-III, Vps20, Snf7 and Vps24, are sufficient to detach intralumenal vesicles."];
+  CHMP4 filaments bend membrane away from the cytoplasm into buds [source: PMID:18209100 "We demonstrate that hSnf7 proteins form novel membrane-attached filaments that can promote or stabilize negative curvature and outward budding."].
   Fly ILV data above. Verdict: ACCEPT.
 - Cytoplasmic side of plasma membrane: the IBD (PTN000509454) is seeded by CHMP4A and
   CHMP4B. In flies Shrub acts on the cytosolic face of the plasma membrane at the
@@ -75,7 +75,7 @@
 ## FlyBase description
 
 - "shrub (shrb) encodes Shrub encodes Vps32/Snf7, ..." is a duplicated phrase. The
-  sentence appears to be adapted from the abstract of PMID:33660341 [PMID:33660341 "Shrub (CG8055) encodes the vps32/snf7 protein, a filament-forming subunit of the ESCRT (endosomal sorting complexes required for transport)-III complex involved in inward membrane budding."].
+  sentence appears to be adapted from the abstract of PMID:33660341 [source: PMID:33660341 "Shrub (CG8055) encodes the vps32/snf7 protein, a filament-forming subunit of the ESCRT (endosomal sorting complexes required for transport)-III complex involved in inward membrane budding."].
   Recorded as an editorial (OTHER) defect, not a wrong biological statement.
 - "inward membrane budding" (FlyBase) and "outward budding" (PMID:28564595, UniProt)
   describe the same reverse topology from different reference frames (into the

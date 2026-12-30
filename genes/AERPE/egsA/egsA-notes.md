@@ -44,28 +44,20 @@ and the Wiley PDF route returned only the abstract):
 - **[PMID:11846799](https://doi.org/10.1046/j.0014-2956.2001.02731.x)** Han,
   Kosugi, Ishida & Ishikawa (2002) *Eur J Biochem* — the two-substrate kinetic
   study. This is the paper behind the EC number and both Rhea reactions.
-  [PMID:11846799 "The enzyme showed substrate specificity for NAD(P)H-dependent
-  dihydroxyacetone phosphate reduction and NAD(+)-dependent glycerol-1-phosphate
-  (Gro1P) oxidation."] and, decisively for the cofactor question,
-  [PMID:11846799 "For the production of Gro1P in A. pernix cells, NADPH is the
-  preferred coenzyme rather than NADH."] with the counterpoint
-  [PMID:11846799 "NADP(+)-dependent Gro1P oxidation was not observed with this
-  enzyme."] Also: dimer by gel filtration, optimum 94–96 °C, ordered bi-bi.
+  [source: PMID:11846799 "The enzyme showed substrate specificity for NAD(P)H-dependent dihydroxyacetone phosphate reduction and NAD(+)-dependent glycerol-1-phosphate (Gro1P) oxidation."] and, decisively for the cofactor question,
+  [source: PMID:11846799 "For the production of Gro1P in A. pernix cells, NADPH is the preferred coenzyme rather than NADH."] with the counterpoint
+  [source: PMID:11846799 "NADP(+)-dependent Gro1P oxidation was not observed with this enzyme."] Also: dimer by gel filtration, optimum 94–96 °C, ordered bi-bi.
 - **[PMID:15876564](https://doi.org/10.1155/2005/257264)** Han & Ishikawa (2005)
   *Archaea* — the active-site paper.
-  [PMID:15876564 "The enzyme was found to be a zinc-dependent metalloenzyme,
-  containing one zinc ion for every monomer protein that was essential for
-  activity."] and
-  [PMID:15876564 "it was clarified that residues D191, H271 and H287 participate
-  in the catalytic activity of the enzyme by binding the zinc ion"], with the
+  [source: PMID:15876564 "The enzyme was found to be a zinc-dependent metalloenzyme, containing one zinc ion for every monomer protein that was essential for activity."] and
+  [source: PMID:15876564 "it was clarified that residues D191, H271 and H287 participate in the catalytic activity of the enzyme by binding the zinc ion"], with the
   double mutant losing both activity and zinc.
 
 **The project page's "Carbone et al. 2015 lineage" attribution is wrong for this
 accession, and it was worth checking.** `PMID:26175150` (Carbone *et al.* 2015,
 *J Biol Chem*) is real and highly relevant to the divide, but its structures are
 of ***Methanocaldococcus jannaschii*** G1PDH:
-[PMID:26175150 "the first structures of archaeal G1PDH from the hyperthermophilic
-methanogen Methanocaldococcus jannaschii"]. **No structure of the *A. pernix*
+[source: PMID:26175150 "the first structures of archaeal G1PDH from the hyperthermophilic methanogen Methanocaldococcus jannaschii"]. **No structure of the *A. pernix*
 enzyme has ever been published.** What *A. pernix* has is the mechanistic and
 kinetic lineage (Han & Ishikawa), which is why its active-site assignment rests on
 mutagenesis guided by the glycerol dehydrogenase fold rather than on its own
@@ -80,7 +72,7 @@ cited, since it is a different organism and was not read.
 The 2005 paper names its mutants **D144, D191, H271, H287**; UniProt places the
 equivalent features at **126, 173, 253, 269** — a uniform offset of exactly 18.
 This is not an error by either party. The 2002 companion paper states the gene is
-[PMID:11846799 "1113 nucleotides"], i.e. 370 codons plus stop; UniProt sequence
+[source: PMID:11846799 "1113 nucleotides"], i.e. 370 codons plus stop; UniProt sequence
 **version 2 (26-JUN-2007)** is 352 residues, 370 − 18, after the N-terminal
 protein sequencing in that same paper corrected the start site. Each of Asp-126,
 Asp-173, His-253 and His-269 was checked against the deposited 352-residue
@@ -144,8 +136,7 @@ headgroup step inherits. This is the *scaffold*-shaped case of CLAUDE.md's three
 (thyroglobulin, fibrin, C3), not the substrate-shaped one: the product is not
 consumed and discarded, it **becomes the backbone of the lipid**. The product's
 stereochemistry *is* the archaeal membrane
-[PMID:15876564 "is key to the formation of the enantiomeric configuration of the
-glycerophosphate backbone (sn-glycerol-1-phosphate) of archaeal ether lipids"].
+[source: PMID:15876564 "is key to the formation of the enantiomeric configuration of the glycerophosphate backbone (sn-glycerol-1-phosphate) of archaeal ether lipids"].
 
 **Comparator check, run positively.** E. coli **gpsA** (P0A6S7) is the enzyme in
 the *same role* for the mirror-image enantiomer, and it carries `GO:0046474` by

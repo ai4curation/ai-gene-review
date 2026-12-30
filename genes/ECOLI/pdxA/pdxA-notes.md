@@ -21,20 +21,13 @@ PAINT node PTN002408757 (PTHR30004).
 ## Function
 
 - PdxA oxidizes HTP with NAD(P)+; the product decarboxylates to AHAP.
-  [file:ECOLI/pdxA/pdxA-uniprot.txt "Catalyzes the NAD(P)-dependent oxidation
-  of 4-(phosphooxy)-L-threonine (HTP) into 2-amino-3-oxo-4-(phosphooxy)butyric
-  acid which spontaneously decarboxylates to form 3-amino-2-oxopropyl phosphate
-  (AHAP)."]
-- AHAP is the released product. [PMID:15026039 "confirms that AHAP is the
-  product of the PdxA-catalyzed reaction"]
+  [source: file:ECOLI/pdxA/pdxA-uniprot.txt "Catalyzes the NAD(P)-dependent oxidation of 4-(phosphooxy)-L-threonine (HTP) into 2-amino-3-oxo-4-(phosphooxy)butyric acid which spontaneously decarboxylates to form 3-amino-2-oxopropyl phosphate (AHAP)."]
+- AHAP is the released product. [source: PMID:15026039 "confirms that AHAP is the product of the PdxA-catalyzed reaction"]
 - Structure: tight homodimer, active site at the interface, one Zn2+ per site.
-  [PMID:12896974 "A Zn2+ ion is bound within each active site, coordinated by
-  three conserved histidine residues from both monomers."]
-- Metal promiscuity. [file:ECOLI/pdxA/pdxA-uniprot.txt "Can use ions such as
-  Zn(2+), Mg(2+) or Co(2+)."]
+  [source: PMID:12896974 "A Zn2+ ion is bound within each active site, coordinated by three conserved histidine residues from both monomers."]
+- Metal promiscuity. [source: file:ECOLI/pdxA/pdxA-uniprot.txt "Can use ions such as Zn(2+), Mg(2+) or Co(2+)."]
 - PdxA + PdxJ + DXP make PNP; PNP, not pyridoxine, is the first vitamer.
-  [PMID:10225425 "The first vitamin B6 vitamer synthesised is PNP, and not
-  pyridoxine."]
+  [source: PMID:10225425 "The first vitamin B6 vitamer synthesised is PNP, and not pyridoxine."]
 
 ## Curation decisions
 

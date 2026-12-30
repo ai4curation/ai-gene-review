@@ -5,19 +5,16 @@
 PP_2116/Q88L21 is the relay-relevant TusA paralog. The OpenScientist analysis
 reports 57.5% identity to *E. coli* TusA and the specific IPR022931
 `Sulphur_carrier_TusA` signature; PP_1233 has only the broader TusA-like
-signature and remains outside this module. [file:projects/P_PUTIDA/deep-research/PSEPK__bacterial-mnma-trna-wobble-uridine-thiolation-sulfur-relay__ppu04122-deep-research-openscientist.md
-"it uniquely carries the specific InterPro **IPR022931
-(Sulphur_carrier_TusA)**"]
+signature and remains outside this module. [source: file:projects/P_PUTIDA/deep-research/PSEPK__bacterial-mnma-trna-wobble-uridine-thiolation-sulfur-relay__ppu04122-deep-research-openscientist.md "it uniquely carries the specific InterPro **IPR022931 (Sulphur_carrier_TusA)**"]
 
 ## Evidence boundary
 
 The specific KT2440 assignment is based on family discrimination and conserved
 sequence, while the mechanistic evidence comes from *E. coli*. The reconstituted
 system directly transfers persulfide sulfur from IscS to TusA.
-[PMID:16387657 "IscS transfers the persulfide sulfur to TusA."] TusA can also
+[source: PMID:16387657 "IscS transfers the persulfide sulfur to TusA."] TusA can also
 serve broader physiological roles, so the review does not claim exclusivity to
-this relay. [PMID:33526615 "TusA, however, is a versatile protein that is also
-involved in numerous other cellular pathways."]
+this relay. [source: PMID:33526615 "TusA, however, is a versatile protein that is also involved in numerous other cellular pathways."]
 
 
 ## 2026-11-07 — complete source-aware review

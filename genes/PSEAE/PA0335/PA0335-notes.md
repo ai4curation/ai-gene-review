@@ -9,10 +9,8 @@
 
 ## Key evidence
 
-- [PMID:31862725 "we found that the growth defect was due to incomplete histidine auxotrophy caused by
-  PA0335 inactivation."]
-- [PMID:31862725 "PA0335 was shown to encode Hol-Pase, and its function and enzymatic activity were
-  investigated using genetic and biochemical methods."]
+- [source: PMID:31862725 "we found that the growth defect was due to incomplete histidine auxotrophy caused by PA0335 inactivation."]
+- [source: PMID:31862725 "PA0335 was shown to encode Hol-Pase, and its function and enzymatic activity were investigated using genetic and biochemical methods."]
 - UniProt CC DISRUPTION PHENOTYPE (ECO:0000269, PubMed:31862725): growth defect and incomplete
   auxotrophy, rescued by C. glutamicum hisN.
 - Family: HAD-like hydrolase superfamily, SerB family (curated SIMILARITY); InterPro IPR064235 HIS9;

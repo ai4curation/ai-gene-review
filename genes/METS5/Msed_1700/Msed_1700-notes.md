@@ -24,15 +24,15 @@ REST queries (2026-10-15).
   (NP_377174, 38% identical to MCR) as the true asd, "because it is located on a gene
   cluster together with aspartokinase and threonine synthase". That ORF was not
   expressed or assayed. Msed_1700 itself is not discussed.
-  Abstract: [PMID:17041055 "Malonyl-CoA reductase has 38% amino acid sequence identity to aspartate-semialdehyde dehydrogenase, suggesting a common ancestor for both proteins."]
+  Abstract: [source: PMID:17041055 "Malonyl-CoA reductase has 38% amino acid sequence identity to aspartate-semialdehyde dehydrogenase, suggesting a common ancestor for both proteins."]
   - NP_377174 is the *S. tokodaii* ST1242 / STK_12420 protein (Q971Y6). Its NCBI GenPept
     record has locus_tag ST1242. A RIKEN structural-genomics structure exists for it
     (PDB 2EP5) but has no publication.
 - **Kockelkorn & Fuchs 2009 (PMID:19684143).** Full text is cached. Peptide mass
   fingerprinting of the succinyl-CoA reductase matched only Msed_0709:
-  [PMID:19684143 "The only hit was with the gene gi|146303492 (100% identity, 54% coverage) annotated as an aspartate-semialdehyde dehydrogenase gene coding for a 39.2-kDa protein (Msed_0709; 357 amino acids)."]
+  [source: PMID:19684143 "The only hit was with the gene gi|146303492 (100% identity, 54% coverage) annotated as an aspartate-semialdehyde dehydrogenase gene coding for a 39.2-kDa protein (Msed_0709; 357 amino acids)."]
   The paper does not mention Msed_1700. It discusses the duplication only in general terms:
-  [PMID:19684143 "A phylogenetic tree of the gene ( 1 , 9 ) suggests that there was duplication of the aspartate semialdehyde dehydrogenase gene in the ancestor of the Sulfolobales and that there was independent evolution of the two genes to perform different functions."]
+  [source: PMID:19684143 "A phylogenetic tree of the gene ( 1 , 9 ) suggests that there was duplication of the aspartate semialdehyde dehydrogenase gene in the ancestor of the Sulfolobales and that there was independent evolution of the two genes to perform different functions."]
 - Neither paper tested Msed_1700 directly. The only *M. sedula* protein assigned to
   malonyl-CoA (and succinyl-CoA) reduction is Msed_0709. Every judgment below therefore
   rests on genomic context, sequence signatures, and comparison with the paralog and with
@@ -47,9 +47,9 @@ REST queries (2026-10-15).
 - Msed_1701: PHP-domain protein
 
 This is the asd context described for Sulfolobales:
-[PMID:23325803 "The asd gene clusters together with threonine synthase, aspartokinase, and ornithine carbamoyltransferase, among other genes, which is in line with its role in the biosynthesis of amino acids of the aspartate family."]
+[source: PMID:23325803 "The asd gene clusters together with threonine synthase, aspartokinase, and ornithine carbamoyltransferase, among other genes, which is in line with its role in the biosynthesis of amino acids of the aspartate family."]
 By contrast, the mcr gene has no conserved neighbours:
-[PMID:23325803 "The mcr gene occurs only in autotrophic Sulfolobales underlining its role in the carbon fixation cycle and its neighbor genes are generally not conserved among different species."]
+[source: PMID:23325803 "The mcr gene occurs only in autotrophic Sulfolobales underlining its role in the carbon fixation cycle and its neighbor genes are generally not conserved among different species."]
 Aspartokinase makes 4-phospho-L-aspartate, the ASD substrate. ASD turns it into
 L-aspartate 4-semialdehyde, which leads via homoserine to threonine (threonine synthase).
 Sulfolobales make lysine by the alpha-aminoadipate/LysW route; the *M. sedula* LysW-pathway
@@ -99,13 +99,13 @@ gene and the project.
 
 - M. jannaschii ASD (archaeal/fungal branch) keeps all the active-site residues and uses
   both NAD and NADP:
-  [PMID:16225889 "However, the entire repertoire of functionally important active site amino acid residues is conserved, suggesting an identical catalytic mechanism but with lower catalytic efficiency."]
-  [PMID:16225889 "A new coenzyme-binding conformation and dual NAD/NADP coenzyme specificity further distinguish this archaeal branch from the bacterial ASADHs."]
-  [PMID:23325803 "This difference rationalizes its dual specificity for NADPH and NADH as electron donor, albeit still with a clear preference for NADPH ( 18 )."]
+  [source: PMID:16225889 "However, the entire repertoire of functionally important active site amino acid residues is conserved, suggesting an identical catalytic mechanism but with lower catalytic efficiency."]
+  [source: PMID:16225889 "A new coenzyme-binding conformation and dual NAD/NADP coenzyme specificity further distinguish this archaeal branch from the bacterial ASADHs."]
+  [source: PMID:23325803 "This difference rationalizes its dual specificity for NADPH and NADH as electron donor, albeit still with a clear preference for NADPH ( 18 )."]
   Whether *M. sedula* ASD also uses NADH is unknown.
 - Oligomeric state: ASDs of the archaeal/fungal branch are dimers of dimers (tetramers):
-  [PMID:26869335 "Further, our structural analyses and native PAGE results with other fungal ASADHs demonstrated that ASADH tetramerization is universal in the archaeal/fungal branch."]
-  [PMID:26869335 "Crystal packing analysis was performed for the structures of caASADH and mjASADH, which also identified the presence of GAPDH-like homotetramers in each of these structures."]
+  [source: PMID:26869335 "Further, our structural analyses and native PAGE results with other fungal ASADHs demonstrated that ASADH tetramerization is universal in the archaeal/fungal branch."]
+  [source: PMID:26869335 "Crystal packing analysis was performed for the structures of caASADH and mjASADH, which also identified the presence of GAPDH-like homotetramers in each of these structures."]
 
 ## Annotation decisions (summary)
 

@@ -8,14 +8,14 @@ PMID:25146485, PMID:10558994, PMID:12121993, PMID:9002610 (abstract-only).
 ### Activity and substrate
 
 - Physiological substrate O-phospho-L-homoserine (OPH):
-  [PMID:9531508 "the gamma-replacement of the phosphoryl substituent of O-phosphohomoserine by cysteine"];
+  [source: PMID:9531508 "the gamma-replacement of the phosphoryl substituent of O-phosphohomoserine by cysteine"];
   Km 2.5 mM OPH, 460 uM Cys, Vmax 33.6 U/mg.
 - UniProt (curated, ECO:0000269 PMID:9531508): OPH > OSH >> OAH. So GO:0003962 (defined with OSH) is
   genuinely catalysed, but the physiological reaction (EC 2.5.1.160, RHEA:80891) has no GO term.
   Proposed new term: O-phospho-L-homoserine-dependent cystathionine gamma-synthase activity.
-- Gamma-elimination negligible: [PMID:9531508 "about 1/2700 as fast as the gamma-replacement reaction and approx. 1/1500 as fast as the gamma-elimination catalysed by the E. coli enzyme"].
+- Gamma-elimination negligible: [source: PMID:9531508 "about 1/2700 as fast as the gamma-replacement reaction and approx. 1/1500 as fast as the gamma-elimination catalysed by the E. coli enzyme"].
   Contrast with E. coli MetB (see genes/ECOLI/metB notes).
-- Complements E. coli metB: [PMID:9002610 "Cells expressing CGS1 can grow on medium lacking Met and contain CGS enzyme activity."]
+- Complements E. coli metB: [source: PMID:9002610 "Cells expressing CGS1 can grow on medium lacking Met and contain CGS enzyme activity."]
 
 ### Location (plastid; projects/ORGANELLES.md does not cover plastids, judged by analogy)
 
@@ -27,7 +27,7 @@ PMID:25146485, PMID:10558994, PMID:12121993, PMID:9002610 (abstract-only).
 ### Regulation
 
 - mto1 (PMID:12232133) over-accumulates Met; later shown to be CGS1 exon-1 mutations disrupting
-  Met-triggered mRNA destabilisation [PMID:10558994 "an amino acid sequence encoded by the first exon of CGS acts in cis to destabilize its own mRNA"];
+  Met-triggered mRNA destabilisation [source: PMID:10558994 "an amino acid sequence encoded by the first exon of CGS acts in cis to destabilize its own mRNA"];
   motif mapped [PMID:12121993]. IMP row accepted (TAIR attribution backed by later cloning).
 
 ### Other

@@ -11,18 +11,18 @@ this folder.
 - TrEMBL entry `A0AAX6QC09_HETGA`, 798 aa, `PE 3: Inferred from homology`, derived from RefSeq
   `XP_004871305.1`. Gene name `Ntrk1`. No experimental UniProt evidence of any kind.
 - UniProt names it generically `Tyrosine-protein kinase receptor` with
-  [file:HETGA/Ntrk1/Ntrk1-uniprot.txt "EC=2.7.10.1 {ECO:0000256|RuleBase:RU000312};"], and
+  [source: file:HETGA/Ntrk1/Ntrk1-uniprot.txt "EC=2.7.10.1 {ECO:0000256|RuleBase:RU000312};"], and
   places it in
-  [file:HETGA/Ntrk1/Ntrk1-uniprot.txt "Belongs to the protein kinase superfamily. Tyr protein"]
+  [source: file:HETGA/Ntrk1/Ntrk1-uniprot.txt "Belongs to the protein kinase superfamily. Tyr protein"]
   kinase family, insulin receptor subfamily.
 - The NTRK1-specific identity is nonetheless unambiguous from the domain signatures:
-  [file:HETGA/Ntrk1/Ntrk1-uniprot.txt "DR   InterPro; IPR020461; NTRK1."] and
-  [file:HETGA/Ntrk1/Ntrk1-uniprot.txt "DR   PANTHER; PTHR24416:SF370; HIGH AFFINITY NERVE GROWTH FACTOR RECEPTOR; 1."].
+  [source: file:HETGA/Ntrk1/Ntrk1-uniprot.txt "InterPro; IPR020461; NTRK1."] and
+  [source: file:HETGA/Ntrk1/Ntrk1-uniprot.txt "PANTHER; PTHR24416:SF370; HIGH AFFINITY NERVE GROWTH FACTOR RECEPTOR; 1."].
 - Architecture from the feature table: signal peptide 1–33, LRR + two Ig-like domains
   extracellularly, a single TM helix
-  [file:HETGA/Ntrk1/Ntrk1-uniprot.txt "FT   TRANSMEM        418..441"], and an intracellular
+  [source: file:HETGA/Ntrk1/Ntrk1-uniprot.txt "TRANSMEM 418..441"], and an intracellular
   protein-kinase domain
-  [file:HETGA/Ntrk1/Ntrk1-uniprot.txt "FT   DOMAIN          512..783"].
+  [source: file:HETGA/Ntrk1/Ntrk1-uniprot.txt "DOMAIN 512..783"].
 
 ### Sequence check of the catalytic and docking machinery
 
@@ -56,14 +56,9 @@ The decisive paper is Omerbašić et al. 2016, and we have its full text.
 ### 2a. The organismal phenotype it explains
 
 Naked mole-rats do not develop NGF- or inflammation-induced heat hyperalgesia
-[PMID:18232734 "But NGF also failed to produce heat hyperalgesia both acutely (<4 h) and
-chronically (>24h)"]. Critically, the 2008 phenotype paper already ruled out simple receptor
-loss: [PMID:18232734 "The lack of NGF-induced thermal hyperalgesia cannot be explained by a
-lack of functional NGF receptors, because we were able to observe a robust stimulation of
-neurite-growth in cultured small and medium sensory neurons that were also stained positive
-for the NGF receptor TrkA"], with the effect seen at
-[PMID:18232734 "In the presence of 500 ng/ml of NGF, sensory neurons elaborated extensive
-neurites and the same cells were positive for the trk A receptor"].
+[source: PMID:18232734 "But NGF also failed to produce heat hyperalgesia both acutely (<4 h) and chronically (>24h)"]. Critically, the 2008 phenotype paper already ruled out simple receptor
+loss: [source: PMID:18232734 "The lack of NGF-induced thermal hyperalgesia cannot be explained by a lack of functional NGF receptors, because we were able to observe a robust stimulation of neurite-growth in cultured small and medium sensory neurons that were also stained positive for the NGF receptor TrkA"], with the effect seen at
+[source: PMID:18232734 "In the presence of 500 ng/ml of NGF, sensory neurons elaborated extensive neurites and the same cells were positive for the trk A receptor"].
 
 **This is the single most important sentence in the whole dossier for GO purposes:** NGF
 binds and signals through naked mole-rat TrkA well enough to drive neurite outgrowth in the
@@ -71,29 +66,18 @@ animal's own sensory neurons.
 
 ### 2b. The receptor is expressed on naked mole-rat nociceptors
 
-[PMID:27732851 "Immunohistochemistry confirmed that IB4-negative sensory neurons are TrkA
-positive in mouse and naked mole-rat"]; of cultured naked mole-rat sensory neurons the authors
-[PMID:27732851 "found that 50% (34/68 cells) were TrkA positive"]. Independently confirmed in
-2025: [PMID:40705105 "IB4 binding and TrkA expression also define largely distinct populations
-in NMR DRG neurons"].
+[source: PMID:27732851 "Immunohistochemistry confirmed that IB4-negative sensory neurons are TrkA positive in mouse and naked mole-rat"]; of cultured naked mole-rat sensory neurons the authors
+[source: PMID:27732851 "found that 50% (34/68 cells) were TrkA positive"]. Independently confirmed in
+2025: [source: PMID:40705105 "IB4 binding and TrkA expression also define largely distinct populations in NMR DRG neurons"].
 
 ### 2c. The receptor was cloned; sequence divergence maps to the kinase domain
 
-[PMID:27732851 "We cloned the naked mole-rat TrkA cDNA from mRNA isolated from sensory neurons
-(nmrTrkA). The nmrTrkA sequence was identical to that predicted from the naked mole-rat genome
-assembly"]. Alignment across 27 mammals showed
-[PMID:27732851 "There was significant sequence divergence in the extracellular TrkA domains,
-including the juxtamembrane NGF-binding domain; however, the intracellular sequences within
-the kinase domain were highly conserved"] and, importantly,
-[PMID:27732851 "All tyrosine residues important for receptor activation were conserved in all
-the species, including the naked mole-rat."]
+[source: PMID:27732851 "We cloned the naked mole-rat TrkA cDNA from mRNA isolated from sensory neurons (nmrTrkA). The nmrTrkA sequence was identical to that predicted from the naked mole-rat genome assembly"]. Alignment across 27 mammals showed
+[source: PMID:27732851 "There was significant sequence divergence in the extracellular TrkA domains, including the juxtamembrane NGF-binding domain; however, the intracellular sequences within the kinase domain were highly conserved"] and, importantly,
+[source: PMID:27732851 "All tyrosine residues important for receptor activation were conserved in all the species, including the naked mole-rat."]
 
-The species-specific change: [PMID:27732851 "There was just one amino acid change that appeared
-to be unique to naked mole-rat, which was a leucine (rat) to cysteine substitution at position
-774"] — matching the C at position 774 found in A0AAX6QC09 (§1). The overall claim is
-[PMID:27732851 "Between one- and three-amino-acid substitutions in the kinase domain of the
-naked mole-rat TrkA are sufficient to render the receptor hypofunctional, and this is
-associated with the absence of heat hyperalgesia."]
+The species-specific change: [source: PMID:27732851 "There was just one amino acid change that appeared to be unique to naked mole-rat, which was a leucine (rat) to cysteine substitution at position 774"] — matching the C at position 774 found in A0AAX6QC09 (§1). The overall claim is
+[source: PMID:27732851 "Between one- and three-amino-acid substitutions in the kinase domain of the naked mole-rat TrkA are sufficient to render the receptor hypofunctional, and this is associated with the absence of heat hyperalgesia."]
 
 **Note the numbering caveat.** The paper states position 774 with rat numbering as the
 reference. That the naked mole-rat UniProt entry also carries a Cys at its own position 774 is
@@ -104,78 +88,50 @@ facts are recorded separately above; neither is inferred from the other.
 
 This is the crux for curation, so the assays are itemised precisely:
 
-1. **Native nociceptors.** [PMID:27732851 "in naked mole-rat IB4-negative sensory neurons, NGF
-   never sensitized TRPV1 currents"] (100 ng/mL NGF, 5 min). This is an *absence of TRPV1
+1. **Native nociceptors.** [source: PMID:27732851 "in naked mole-rat IB4-negative sensory neurons, NGF never sensitized TRPV1 currents"] (100 ng/mL NGF, 5 min). This is an *absence of TRPV1
    sensitisation*, not an absence of receptor function.
-2. **Full-length nmrTrkA in oocytes at 100 ng/mL NGF.** [PMID:27732851 "the same NGF
-   concentration produced a significantly smaller sensitization of TRPV1 currents in oocytes
-   injected with nmrTrkA and ratTrpv1 cRNA"], with equal receptor protein
-   [PMID:27732851 "Comparable amounts of rat and naked mole-rat TrkA protein were present in
-   membranes isolated from X. laevis oocytes"]. So: *smaller*, not *absent*.
-3. **Dose–response — the deficit is surmountable.** [PMID:27732851 "When oocytes were
-   stimulated with 1,000 ng/mL NGF, activation of the naked mole-rat TrkA receptor produced a
-   degree of sensitization similar to that observed with rat TrkA"], the authors concluding
-   [PMID:27732851 "the naked mole-rat TrkA molecule is less efficient at initiating
-   sensitization with NGF concentrations of ∼100 ng/mL"]. A right-shifted dose–response curve
+2. **Full-length nmrTrkA in oocytes at 100 ng/mL NGF.** [source: PMID:27732851 "the same NGF concentration produced a significantly smaller sensitization of TRPV1 currents in oocytes injected with nmrTrkA and ratTrpv1 cRNA"], with equal receptor protein
+   [source: PMID:27732851 "Comparable amounts of rat and naked mole-rat TrkA protein were present in membranes isolated from X. laevis oocytes"]. So: *smaller*, not *absent*.
+3. **Dose–response — the deficit is surmountable.** [source: PMID:27732851 "When oocytes were stimulated with 1,000 ng/mL NGF, activation of the naked mole-rat TrkA receptor produced a degree of sensitization similar to that observed with rat TrkA"], the authors concluding
+   [source: PMID:27732851 "the naked mole-rat TrkA molecule is less efficient at initiating sensitization with NGF concentrations of ∼100 ng/mL"]. A right-shifted dose–response curve
    that reaches the wild-type maximum is the textbook signature of *reduced efficiency*, not
    *lost function*.
 4. **The lesion is intracellular, not in ligand binding.** A chimera (rat ectodomain, naked
    mole-rat TM + kinase domain) reproduced the deficit — summarised by the later review as
-   [PMID:32206859 "Indeed experiments using naked mole-rat TrkA and a chimeric TrkA
-   (extracellular rat/intracellular naked mole-rat) further showed that activation of the naked
-   mole-rat TrkA receptor is much less efficient at producing NGF-induced TRPV1 sensitization,
-   thus indicating that the deficit lies in the intracellular domain"]. Consequently the
+   [source: PMID:32206859 "Indeed experiments using naked mole-rat TrkA and a chimeric TrkA (extracellular rat/intracellular naked mole-rat) further showed that activation of the naked mole-rat TrkA receptor is much less efficient at producing NGF-induced TRPV1 sensitization, thus indicating that the deficit lies in the intracellular domain"]. Consequently the
    possibility that human recombinant NGF simply binds the naked mole-rat ectodomain poorly was
    experimentally excluded as the explanation.
-5. **Receptor autophosphorylation.** [PMID:27732851 "NGF stimulation triggered rapid
-   phosphorylation of Tyr674/675 in rat TrkA, but not in chimeric TrkA"] — but in the same
-   experiment [PMID:27732851 "the Tyr674/675 residues in both chimeric TrkA and rat TrkA
-   displayed strong basal receptor phosphorylation in the absence of NGF"], which the authors
+5. **Receptor autophosphorylation.** [source: PMID:27732851 "NGF stimulation triggered rapid phosphorylation of Tyr674/675 in rat TrkA, but not in chimeric TrkA"] — but in the same
+   experiment [source: PMID:27732851 "the Tyr674/675 residues in both chimeric TrkA and rat TrkA displayed strong basal receptor phosphorylation in the absence of NGF"], which the authors
    attribute to overexpression-driven dimerisation. **The naked mole-rat kinase domain is
    therefore catalytically competent**; what is blunted is the *ligand-driven increment*.
 6. **Downstream phospho-proteome.** NGF still upregulated a large phosphopeptide set through
    the naked mole-rat intracellular domain, just fewer of them:
-   [PMID:27732851 "significantly more phosphopeptides were upregulated in NGF-treated cells
-   with rat TrkA (361/2,239 [16.8%]) compared to cells with chimeric TrkA (270/2,007 [13.5%]"].
-   Specific effectors: [PMID:27732851 "there was a stronger activation of specific
-   phosphopeptides from Erk2 (MAPK1, pTyr-187) and Erk1 (MAPK3, pTyr-204)"] with rat TrkA;
-   [PMID:27732851 "western blotting for phosphorylated Erk in HEK293 cells transfected with rat
-   or chimeric TrkA after NGF stimulation revealed reduced levels of phospho-Erk protein after
-   stimulation of the chimeric receptor"]; and
-   [PMID:27732851 "We observed a stronger increase in the abundance of p38-α
-   derived-phosphopeptides containing the pTyr182 residue after stimulation of rat TrkA
-   compared to chimeric TrkA"].
+   [source: PMID:27732851 "significantly more phosphopeptides were upregulated in NGF-treated cells with rat TrkA (361/2,239 [16.8%]) compared to cells with chimeric TrkA (270/2,007 [13.5%]"].
+   Specific effectors: [source: PMID:27732851 "there was a stronger activation of specific phosphopeptides from Erk2 (MAPK1, pTyr-187) and Erk1 (MAPK3, pTyr-204)"] with rat TrkA;
+   [source: PMID:27732851 "western blotting for phosphorylated Erk in HEK293 cells transfected with rat or chimeric TrkA after NGF stimulation revealed reduced levels of phospho-Erk protein after stimulation of the chimeric receptor"]; and
+   [source: PMID:27732851 "We observed a stronger increase in the abundance of p38-α derived-phosphopeptides containing the pTyr182 residue after stimulation of rat TrkA compared to chimeric TrkA"].
 
    Every one of these is a **reduced**, not abolished, output. The naked mole-rat intracellular
    domain does couple NGF stimulation to ERK1/2 and p38α — less efficiently than rat.
 
 ### 2e. Development and survival outputs are preserved
 
-[PMID:27732851 "It thus appears that the signaling capacity of the naked mole-rat TrkA is
-sufficient to support the survival and functional development of sensory neurons during
-embryonic development"], and
-[PMID:27732851 "The maintained efficacy of the naked mole-rat TrkA receptor at very high NGF
-concentrations is consistent with our previous observation that NGF (500 ng/mL) promotes
-neurite outgrowth of both mouse and naked mole-rat sensory neurons in culture"].
+[source: PMID:27732851 "It thus appears that the signaling capacity of the naked mole-rat TrkA is sufficient to support the survival and functional development of sensory neurons during embryonic development"], and
+[source: PMID:27732851 "The maintained efficacy of the naked mole-rat TrkA receptor at very high NGF concentrations is consistent with our previous observation that NGF (500 ng/mL) promotes neurite outgrowth of both mouse and naked mole-rat sensory neurons in culture"].
 
 There *is* a chronic in-vivo consequence, but it is postnatal and correlative:
-[PMID:27732851 "a hypofunctional TrkA receptor in the naked mole-rat is associated with a
-striking paucity of unmyelinated C-fibers in adult peripheral nerves"], while at P3
-[PMID:27732851 "the number of unmyelinated C-fibers counted in cross-sections from the purely
-cutaneous saphenous nerve and the mixed common peroneal nerve from naked mole-rats was between
-2- and 3.5-fold higher than the number observed in adult nerves"]. The authors are explicit
+[source: PMID:27732851 "a hypofunctional TrkA receptor in the naked mole-rat is associated with a striking paucity of unmyelinated C-fibers in adult peripheral nerves"], while at P3
+[source: PMID:27732851 "the number of unmyelinated C-fibers counted in cross-sections from the purely cutaneous saphenous nerve and the mixed common peroneal nerve from naked mole-rats was between 2- and 3.5-fold higher than the number observed in adult nerves"]. The authors are explicit
 that this is a postulate, and note the confound that the Mashona mole-rat shares two of the
 three kinase-domain variants yet retains C-fibers.
 
 ### 2f. NGF signalling is not globally dead in the adult animal
 
-[PMID:27732851 "NGF signaling in adult naked mole-rat is still capable of producing mechanical
-hyperalgesia, a process that does not involve TRPV1"]. Two independent lines confirm the
+[source: PMID:27732851 "NGF signaling in adult naked mole-rat is still capable of producing mechanical hyperalgesia, a process that does not involve TRPV1"]. Two independent lines confirm the
 narrowness of the defect: the naked mole-rat retains a functional purinergic pain pathway
 (PMID:32478202) and its sensory neurons are still sensitised by artemin/GFRα3
-[PMID:40705105 "This lack of NGF-induced neuronal sensitization and thermal hyperalgesia
-results from hypofunctional signaling of the NGF receptor, tropomyosin receptor kinase A
-(TrkA)."] — i.e. other sensitising pathways work, bounding what the TrkA deficit explains.
+[source: PMID:40705105 "This lack of NGF-induced neuronal sensitization and thermal hyperalgesia results from hypofunctional signaling of the NGF receptor, tropomyosin receptor kinase A (TrkA)."] — i.e. other sensitising pathways work, bounding what the TrkA deficit explains.
 
 ---
 
@@ -218,7 +174,7 @@ phenotype, and instead recorded it as prose in `description` and as a `suggested
 | `GO:0010976` positive regulation of neuron projection development | **Confirms, in this species.** [PMID:18232734, Fig. S2]. `ACCEPT`. |
 | `GO:0031175` neuron projection development | Correct but the receptor's role is regulatory; `MODIFY` → `GO:0010976`. |
 | `GO:0043524` negative regulation of neuron apoptotic process | **Attenuates.** Embryonic sensory-neuron survival is supported (§2e); a postnatal C-fibre deficit suggests the activity is weaker, not absent, and the apoptotic mechanism was never demonstrated. `ACCEPT` with caveat. |
-| `GO:0051897` positive regulation of PI3K/AKT | **Does not address.** The 2016 proteomics measured ERK1/2 and p38α, never AKT/PI3K output. The only PI3K contact is a speculation: [PMID:27732851 "Tyrosine 751 has been implicated in binding of the p85 subunit of phosphoinositide 3-kinase"] combined with [PMID:27732851 "insertion of a cysteine for a leucine at position 774 in the naked mole-rat TrkA receptor may alter the efficiency of phosphorylation or recognition of the flanking"] tyrosines. That is a hypothesis about the branch most likely to be affected — not evidence for or against the annotation. `KEEP_AS_NON_CORE`. |
+| `GO:0051897` positive regulation of PI3K/AKT | **Does not address.** The 2016 proteomics measured ERK1/2 and p38α, never AKT/PI3K output. The only PI3K contact is a speculation: [source: PMID:27732851 "Tyrosine 751 has been implicated in binding of the p85 subunit of phosphoinositide 3-kinase"] combined with [source: PMID:27732851 "insertion of a cysteine for a leucine at position 774 in the naked mole-rat TrkA receptor may alter the efficiency of phosphorylation or recognition of the flanking"] tyrosines. That is a hypothesis about the branch most likely to be affected — not evidence for or against the annotation. `KEEP_AS_NON_CORE`. |
 | ERK1/2 branch | **Measured, and reduced but present.** Not currently annotated; added as `NEW` (`GO:0070374`). |
 
 ### 3d. Why `GO:0070374` is added as NEW rather than left implicit

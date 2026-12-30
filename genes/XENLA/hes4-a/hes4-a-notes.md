@@ -8,8 +8,7 @@
   López 2022 nomenclature chapter summarised in the falcon deep research). X. tropicalis
   hes4 = Q6PBD4; human HES4 = Q9HCC6.
 - Domains: bHLH with helix-interrupting proline in the basic region (N-box CACNAG binding),
-  Orange domain, C-terminal WRPW Groucho/TLE-recruiting motif [file:XENLA/hes4-a/hes4-a-uniprot.txt
-  "Transcriptional repressor. Binds DNA on N-box motifs"; "The C-terminal WRPW motif is a transcriptional repression"].
+  Orange domain, C-terminal WRPW Groucho/TLE-recruiting motif [source: file:XENLA/hes4-a/hes4-a-uniprot.txt "Transcriptional repressor. Binds DNA on N-box motifs"] [source: file:XENLA/hes4-a/hes4-a-uniprot.txt "The C-terminal WRPW motif is a transcriptional repression"].
 - **Homeolog problem (central to this gene).** Murato 2007 knocked down each alloallele
   separately: "Xhairy2a seems not to function in the neural crest, although both of them
   are required in the floor plate and the prechordal plate" and "Xhairy2b expression in
@@ -53,7 +52,7 @@
 ### Expression
 - UniProt: neurula presumptive floor plate, anterior prechordal plate, anterior neural
   border; PSM stripes, pronephros; maternal + zygotic, lower zygotic than hes4-b
-  [PMID:17724611 "Xhairy2a is a maternal factor having lower zygotic expression than Xhairy2b"].
+  [source: PMID:17724611 "Xhairy2a is a maternal factor having lower zygotic expression than Xhairy2b"].
 - Glavic: "Xiro1, Notch and the Notch target gene Hairy2A are all expressed in the neural
   crest territory" [PMID:14681193].
 - Nagatomo: "During gastrulation, Xhairy2 is localized at the presumptive neural crest

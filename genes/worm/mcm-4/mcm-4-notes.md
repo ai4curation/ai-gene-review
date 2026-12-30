@@ -18,13 +18,13 @@ checkpoint coupling M-phase entry to S-phase completion.
 ### PMID:21146520 (Korzelius et al., 2011, Dev Biol) — full text available, PRIMARY
 - Cloned **lin-6 and showed lin-6 = mcm-4**, encoding the C. elegans MCM4 ortholog,
   member of the MCM2-7 pre-RC / replicative helicase complex.
-  [PMID:21146520 "lin-6 corresponds to mcm-4 and encodes an evolutionarily conserved component of the MCM2-7 pre-RC and replicative helicase complex"]
+  [source: PMID:21146520 "lin-6 corresponds to mcm-4 and encodes an evolutionarily conserved component of the MCM2-7 pre-RC and replicative helicase complex"]
 - lin-6/mcm-4 mutants lack DNA synthesis in postembryonic somatic lineages while
   entry into mitosis continues → **checkpoint defect** (M phase entry uncoupled from
-  S phase completion). [PMID:21146520 "lin-6 is required for the checkpoint that couples M phase entry to S phase completion"]
+  S phase completion). [source: PMID:21146520 "lin-6 is required for the checkpoint that couples M phase entry to S phase completion"]
 - MCM-4 protein expressed in all dividing cells during embryonic and postembryonic
   development; **associates with chromatin in late anaphase**. → supports nucleus /
-  chromosome / chromatin localization. [PMID:21146520 "associates with chromatin in late anaphase"]
+  chromosome / chromatin localization. [source: PMID:21146520 "associates with chromatin in late anaphase"]
 - Tissue-specific: epidermis (hypodermis) expression sufficient to rescue growth
   retardation/lethality; somatic gonad and germline cope with loss of zygotic mcm-4.
 - Supports GO: MCM complex, DNA replication, replication initiation, DNA strand
@@ -36,7 +36,7 @@ checkpoint coupling M-phase entry to S-phase completion.
 ### PMID:31283754 (Wang et al., 2019, PLoS Genet) — full text available, PRIMARY
 - NMAD-1 (DNA demethylase) study. **NMAD-1 physically interacts with MCM-4** (and
   TOP-2), components of the DNA replication machinery.
-  [PMID:31283754 "MCM-4 is a component of the minichromosome maintenance complex which is responsible for licensing origins for DNA replication and is the DNA helicase complex responsible for unwinding the DNA at the origins of replication"]
+  [source: PMID:31283754 "MCM-4 is a component of the minichromosome maintenance complex which is responsible for licensing origins for DNA replication and is the DNA helicase complex responsible for unwinding the DNA at the origins of replication"]
 - Source of IPI "protein binding" (GO:0005515) annotation. Real interaction but
   "protein binding" is uninformative per curation guidelines.
 
@@ -105,9 +105,9 @@ in vivo co-IP and the summary wrongly implied MCM-4 co-IP. Verified from PMID:31
 full text:
 - MCM-4 identified in NMAD-1 IP/MS as a candidate binder.
 - NMAD-1 binds MCM-4 **directly in vitro** (recombinant His-NMAD-1 pulldown of MCM-4;
-  Fig 4B / S5). [PMID:31283754 "NMAD-1 directly bound to MTSS-1, TOP-2, and MCM-4, components of the DNA replication machinery"]
+  Fig 4B / S5). [source: PMID:31283754 "NMAD-1 directly bound to MTSS-1, TOP-2, and MCM-4, components of the DNA replication machinery"]
 - In vivo interaction with MCM-4 was **not** confirmed; only NMAD-1/TOP-2 confirmed in
-  vivo. [PMID:31283754 "Although we were unable to confirm NMAD-1's interaction with MTSS-1 and MCM-4 in vivo"]
+  vivo. [source: PMID:31283754 "Although we were unable to confirm NMAD-1's interaction with MTSS-1 and MCM-4 in vivo"]
 Corrected the annotation summary/reason and supporting_text accordingly (in vitro direct
 binding cited; in vivo caveat stated), and refined the PMID:31283754 reference finding.
 Action remains KEEP_AS_NON_CORE (uninformative MF term; in vitro direct binding still

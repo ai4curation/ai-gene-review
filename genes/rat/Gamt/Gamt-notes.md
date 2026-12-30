@@ -41,7 +41,7 @@ None. All 21 previously reviewed rows kept their action after re-audit:
 - GO:0042802 identical protein binding (IPI, PMID:12079381) stays
   `KEEP_AS_NON_CORE`, but the reasoning was made specific rather than generic. The
   dimer is real and resolved, with an inter-subunit contact at the substrate site
-  [PMID:12079381 "The truncated enzyme forms a dimer, and each subunit contains one SAH molecule in the active site. Arg220 of the partner subunit forms a pair of hydrogen bonds with Asp134 at the guanidinoacetate-binding site."],
+  [source: PMID:12079381 "The truncated enzyme forms a dimer, and each subunit contains one SAH molecule in the active site. Arg220 of the partner subunit forms a pair of hydrogen bonds with Asp134 at the guanidinoacetate-binding site."],
   but it is the N-terminally truncated protein, and UniProt records the physiological
   state as a monomer
   [source: file:rat/Gamt/Gamt-uniprot.txt "SUBUNIT: Monomer. May form homodimers upon proteolytic removal of the first 36 amino acid residues."],
@@ -58,16 +58,16 @@ on the annotation:
 
 - GO:0006601 (TAS, PMID:12079381) and GO:0008757 / GO:0030731 (IDA, PMID:15533043):
   now quote the enzymatic statement and the structural observations
-  [PMID:15533043 "SAH has extensive interactions with GAMT through H-bonds and hydrophobic interactions."],
-  [PMID:15533043 "The guanidino groups of GAA and GUN form two pairs of H-bonds with E45 and D134, respectively."],
-  [PMID:15533043 "O(D1) of D134 and C(E) of SAM approach N(E) of GAA from the tetrahedral directions."].
+  [source: PMID:15533043 "SAH has extensive interactions with GAMT through H-bonds and hydrophobic interactions."],
+  [source: PMID:15533043 "The guanidino groups of GAA and GUN form two pairs of H-bonds with E45 and D134, respectively."],
+  [source: PMID:15533043 "O(D1) of D134 and C(E) of SAM approach N(E) of GAA from the tetrahedral directions."].
 - GO:0030731 (NAS, PMID:3277179): now quotes the heterologous-expression result that
   ties this cDNA to the activity
-  [PMID:3277179 "This protein represented as much as 5% of the bacterial soluble protein and showed the guanidinoacetate methyltransferase activity."],
-  [PMID:3277179 "Also, the enzyme showed kinetic properties indistinguishable from those of the liver enzyme."].
+  [source: PMID:3277179 "This protein represented as much as 5% of the bacterial soluble protein and showed the guanidinoacetate methyltransferase activity."],
+  [source: PMID:3277179 "Also, the enzyme showed kinetic properties indistinguishable from those of the liver enzyme."].
 - GO:1990402 embryonic liver development (IEP, PMID:15918910): now quotes the
   expression finding itself
-  [PMID:15918910 "AGAT and GAMT are expressed in hepatic primordium as soon as 12.5 days"],
+  [source: PMID:15918910 "AGAT and GAMT are expressed in hepatic primordium as soon as 12.5 days"],
   which is what makes the over-annotation call concrete - the study maps expression
   and never perturbs Gamt or assays a hepatic developmental outcome.
 - `core_functions` had a paraphrase of the UniProt FUNCTION and PATHWAY lines spliced

@@ -5,11 +5,10 @@
 - UniProt P37295, LCPS_NEUCR, "Bifunctional lycopene cyclase/phytoene synthase",
   AltName "Protein albino-2". 602 aa. Gene al-2, ORFNames B22I21.230, NCU00585.
 - Two enzymatic activities are recorded by UniProt with experimental evidence:
-  - Phytoene synthase, EC 2.5.1.32 [file:NEUCR/al-2/al-2-uniprot.txt "EC=2.5.1.32"]
-  - Lycopene beta-cyclase, EC 5.5.1.19 [file:NEUCR/al-2/al-2-uniprot.txt "EC=5.5.1.19"]
+  - Phytoene synthase, EC 2.5.1.32 [source: file:NEUCR/al-2/al-2-uniprot.txt "EC=2.5.1.32"]
+  - Lycopene beta-cyclase, EC 5.5.1.19 [source: file:NEUCR/al-2/al-2-uniprot.txt "EC=5.5.1.19"]
 - N-terminal region (1..241) = lycopene beta-cyclase; C-terminal region (248..602)
-  = phytoene synthase [file:NEUCR/al-2/al-2-uniprot.txt "Lycopene beta-cyclase";
-  "Phytoene synthase"]. Deep research independently gives ~1-244 cyclase /
+  = phytoene synthase [source: file:NEUCR/al-2/al-2-uniprot.txt "Lycopene beta-cyclase"] [source: file:NEUCR/al-2/al-2-uniprot.txt "Phytoene synthase"]. Deep research independently gives ~1-244 cyclase /
   remaining 358 residues synthase [source: file:NEUCR/al-2/al-2-deep-research-falcon.md "N-terminal residues 1–244 form the cyclase region"].
 - Distinct from al-1 (NCU00552, phytoene desaturase) and al-3 (GGPP synthase)
   [source: file:NEUCR/al-2/al-2-deep-research-falcon.md "al-3, geranylgeranyl-diphosphate synthase"].
@@ -50,7 +49,7 @@
   torulene (from 3,4-didehydrolycopene) / gamma-carotene; cao-2 cleaves, ylo-1
   oxidizes to neurosporaxanthin [source: file:NEUCR/al-2/al-2-uniprot.txt "Torulene is the substrate of the dioxidase cao-2"] (deep-research pathway section). Single cyclizations
   preferred, so monocyclic products dominate natively
-  [PMID:16928467 "single cyclizations were preferentially catalyzed"].
+  [source: PMID:16928467 "single cyclizations were preferentially catalyzed"].
 
 ## Annotation-by-annotation reasoning
 

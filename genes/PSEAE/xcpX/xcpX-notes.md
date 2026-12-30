@@ -12,28 +12,18 @@ publications and the UniProt record.
   UniProt: "Belongs to the GSP K family"; Pfam PF03934 (T2SSK), NCBIfam NF037980 (T2SS_GspK),
   PANTHER PTHR38831.
 - It is a bitopic inner-membrane protein processed by the prepilin peptidase PilD/XcpA
-  [PMID:9466253 "we characterized the xcpX gene product, a bitopic cytoplasmic membrane protein";
-  "We show that XcpX could be processed by the prepilin peptidase, PilD/XcpA, and that the highly
-  conserved glycine residue preceding the hydrophobic segment could not be mutated without loss of
-  the XcpX function"]. UniProt: TRANSMEM 8..29, periplasmic domain 30..333.
+  [source: PMID:9466253 "we characterized the xcpX gene product, a bitopic cytoplasmic membrane protein"] [source: PMID:9466253 "We show that XcpX could be processed by the prepilin peptidase, PilD/XcpA, and that the highly conserved glycine residue preceding the hydrophobic segment could not be mutated without loss of the XcpX function"]. UniProt: TRANSMEM 8..29, periplasmic domain 30..333.
 - XcpX controls the length of the XcpT pseudopilus and binds XcpT directly
-  [PMID:16012171 "when the number of XcpX subunits increases, the length of the pseudopilus
-  decreases. Conversely, in the absence of XcpX, the pseudopilus length is abnormally long";
-  "Our results indicate that XcpT and XcpX directly interact with each other"].
-- XcpX forms the tip complex with XcpU, XcpV and XcpW [PMID:19828448 "We found an XcpV(I)-W(J)-X(K)
-  complex, which demonstrates that the crystallized trimeric complex also exists in the P.
-  aeruginosa T2SS"]. Crystal structure of XcpVWX (Zhang et al. 2018) places XcpX on top of the
-  tip complex [PMID:30346996 "XcpX is on the top (Fig 2B, in yellow) of the tip complex"] and shows
-  a third Ca2+ site confirmed by ITC [PMID:30346996 "The calcium binding of XcpX was also confirmed
-  by isothermal titration calorimetry"].
+  [source: PMID:16012171 "when the number of XcpX subunits increases, the length of the pseudopilus decreases. Conversely, in the absence of XcpX, the pseudopilus length is abnormally long"] [source: PMID:16012171 "Our results indicate that XcpT and XcpX directly interact with each other"].
+- XcpX forms the tip complex with XcpU, XcpV and XcpW [source: PMID:19828448 "We found an XcpV(I)-W(J)-X(K) complex, which demonstrates that the crystallized trimeric complex also exists in the P. aeruginosa T2SS"]. Crystal structure of XcpVWX (Zhang et al. 2018) places XcpX on top of the
+  tip complex [source: PMID:30346996 "XcpX is on the top (Fig 2B, in yellow) of the tip complex"] and shows
+  a third Ca2+ site confirmed by ITC [source: PMID:30346996 "The calcium binding of XcpX was also confirmed by isothermal titration calorimetry"].
 
 ### Conflict on secretion requirement
 
 Bleves et al. 1998 (abstract) report loss of XcpX function on mutating the conserved glycine.
 Zhang et al. 2018, using PAO1 transposon mutants from the Manoil library, found the xcpX mutant
-still secreted protease [PMID:30346996 "The WT, xcpU and xcpX mutant strains generated clear rim by
-secreting protease while the xcpV and -W mutants did not because of the lack of the functional
-T2SS"]. The insertion site was not given; a late insertion could leave a functional protein, and
+still secreted protease [source: PMID:30346996 "The WT, xcpU and xcpX mutant strains generated clear rim by secreting protease while the xcpV and -W mutants did not because of the lack of the functional T2SS"]. The insertion site was not given; a late insertion could leave a functional protein, and
 in Klebsiella PulK deletion affects PulA secretion (cited in the same paper). The weight of
 evidence (classic Xcp genetics, the GspK family role in tip assembly) still supports involvement in
 T2SS secretion, but the necessity of XcpX for every substrate is open. Recorded as a question.

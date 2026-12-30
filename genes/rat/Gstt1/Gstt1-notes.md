@@ -18,7 +18,7 @@
 - GO:0004364 ISO (human GSTT1): PENDING -> ACCEPT, matching the mouse-donor row and the rat IDA rows (PMID:20097269, PMID:12588193).
 - GO:0005829 ISO (human GSTT1): PENDING -> KEEP_AS_NON_CORE, as for the mouse-donor row; rat enzyme purified from liver cytosol.
 - GO:0006749 ISO involved_in (mouse Gstt1; human GSTT1): PENDING -> ACCEPT, consistent with IBA/IDA rows.
-- No action changed on existing rows. The IEA response to salicylic acid row (ARBA) cited a UniProt DR GO line no longer present in the refreshed flat file; it now cites the rat NSAID induction data [PMID:9729437 "Colonic GSTT1-1 levels were elevated by all NSAIDs tested except for relafen"] and stays MARK_AS_OVER_ANNOTATED as stimulus-response context. Donors are now named on the existing ISO rows.
+- No action changed on existing rows. The IEA response to salicylic acid row (ARBA) cited a UniProt DR GO line no longer present in the refreshed flat file; it now cites the rat NSAID induction data [source: PMID:9729437 "Colonic GSTT1-1 levels were elevated by all NSAIDs tested except for relafen"] and stays MARK_AS_OVER_ANNOTATED as stimulus-response context. Donors are now named on the existing ISO rows.
 - Description rewritten as standalone biology (removed "The review accepts ..." commentary).
 
 **Open questions.** None new.

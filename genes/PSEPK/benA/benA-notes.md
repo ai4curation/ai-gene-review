@@ -35,9 +35,7 @@ BenA functions in the beta-ketoadipate pathway:
 3. Catechol → cis,cis-muconate (CatA/CatA2 - catechol 1,2-dioxygenase)
 4. cis,cis-muconate → muconolactone → beta-ketoadipate → TCA cycle intermediates
 
-[PMID:12534466 "four main pathways for the catabolism of central aromatic intermediates, that is,
-the protocatechuate (pca genes) and catechol (cat genes) branches of the beta-ketoadipate pathway,
-the homogentisate pathway (hmg/fah/mai genes) and the phenylacetate pathway (pha genes)"]
+[source: PMID:12534466 "four main pathways for the catabolism of central aromatic intermediates, that is, the protocatechuate (pca genes) and catechol (cat genes) branches of the beta-ketoadipate pathway, the homogentisate pathway (hmg/fah/mai genes) and the phenylacetate pathway (pha genes)"]
 
 ## Protein Structure
 

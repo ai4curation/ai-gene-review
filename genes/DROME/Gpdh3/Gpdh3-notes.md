@@ -7,7 +7,7 @@ ProtNLM2 output was not opened or used.
 ### Identity
 - The benchmark accession E1JIT1 is **Gpdh3-PB** (1291 aa), one of three FlyBase products of
   Gpdh3/CG43343 (FBgn0263048): PA = Q8IN06 (1304 aa), PB = E1JIT1 (1291 aa), PC = Q9VD20 (1303 aa)
-  [file:DROME/Gpdh3/Gpdh3-flybase.txt "Gpdh3-PB FBpp0297799 144.8 1291 4.81 E1JIT1 NP_001163685 ACZ94981"].
+  [source: file:DROME/Gpdh3/Gpdh3-flybase.txt "Gpdh3-PB FBpp0297799 144.8 1291 4.81 E1JIT1 NP_001163685 ACZ94981"].
 - None of the three is Swiss-Prot reviewed. PANTHER uses Q8IN06 (PA) as the gene's tree leaf, and the
   gene-level IBA/ISS annotations (cytosol ISS, IBA GO:0047952 and GO:0006072) sit on Q8IN06, not E1JIT1.
 - PB is a genuine alternative isoform, not a fragment. Compared with PA it replaces the 14-residue

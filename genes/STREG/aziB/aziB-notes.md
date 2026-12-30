@@ -31,21 +31,9 @@ gap.
 
 ### Biology
 
-- Reaction: [file:STREG/aziB/aziB-uniprot.txt "Reaction=5 malonyl-CoA +
-  acetyl-CoA + 3 NADPH + 7 H(+) = 5-methyl-1-naphthoate + 5 CO2 + 3 NADP(+) + 6
-  CoA + 4 H2O;"] (RHEA:42836, EC 2.3.1.236).
-- Function: [file:STREG/aziB/aziB-uniprot.txt "Polyketide synthase that catalyzes
-  the biosynthesis of the bicyclic aromatic compound 5-methyl-1-naphthoate in the
-  biosynthesis of the antitumor antibiotic azinomycin B."]
-- Characterisation: [PMID:18635006 "Characterization of AziB as a
-  5-methyl-naphthoic acid (NPA) synthase showed a distinct selective reduction
-  pattern in aromatic polyketide biosynthesis governed by bacterial iterative
-  type I PKSs."] and [PMID:18635006 "Heterologous expression established the
-  PKS-post modification route from 5-methyl-NPA to reach the first building block
-  3-methoxy-5-methyl-NPA."] The cluster context is [PMID:18635006 "Cloning and
-  sequence analysis of the azi gene cluster revealed an iterative type I
-  polyketide synthase (PKS) gene, five nonribosomal peptide synthetases (NRPSs)
-  genes"].
+- Reaction: [source: file:STREG/aziB/aziB-uniprot.txt "Reaction=5 malonyl-CoA + acetyl-CoA + 3 NADPH + 7 H(+) = 5-methyl-1-naphthoate + 5 CO2 + 3 NADP(+) + 6 CoA + 4 H2O;"] (RHEA:42836, EC 2.3.1.236).
+- Function: [source: file:STREG/aziB/aziB-uniprot.txt "Polyketide synthase that catalyzes the biosynthesis of the bicyclic aromatic compound 5-methyl-1-naphthoate in the biosynthesis of the antitumor antibiotic azinomycin B."]
+- Characterisation: [source: PMID:18635006 "Characterization of AziB as a 5-methyl-naphthoic acid (NPA) synthase showed a distinct selective reduction pattern in aromatic polyketide biosynthesis governed by bacterial iterative type I PKSs."] and [source: PMID:18635006 "Heterologous expression established the PKS-post modification route from 5-methyl-NPA to reach the first building block 3-methoxy-5-methyl-NPA."] The cluster context is [source: PMID:18635006 "Cloning and sequence analysis of the azi gene cluster revealed an iterative type I polyketide synthase (PKS) gene, five nonribosomal peptide synthetases (NRPSs) genes"].
 - Naming: Rhea and EC use the anion "5-methyl-1-naphthoate" (ChEBI:78251); the
   paper writes the acid, "5-methyl-naphthoic acid (NPA)". Same compound; the
   proposal follows Rhea and EC and the justification records the difference.

@@ -12,12 +12,9 @@ PMID:8313474, PMID:9144964, PMID:15347654, PMID:11148280, PMID:12663550.
 
 Decisions:
 - MF: DNA-binding transcription activator activity is the core, supported by
-  EMSA/ChIP plus target activation [PMID:23113982 "Using a combination of
-  EMSA and ChIP experiments, we established that the Zmf3'h1 gene is a direct
-  target of P1"]. DNA binding (IEA) MODIFY to sequence-specific DNA binding,
+  EMSA/ChIP plus target activation [source: PMID:23113982 "Using a combination of EMSA and ChIP experiments, we established that the Zmf3'h1 gene is a direct target of P1"]. DNA binding (IEA) MODIFY to sequence-specific DNA binding,
   which is already present (ARBA) and is supported by the CCT/AACC motif
-  [PMID:8313474 "P encodes a Myb homolog that recognizes the sequence
-  CCT/AACC"].
+  [source: PMID:8313474 "P encodes a Myb homolog that recognizes the sequence CCT/AACC"].
 - BP: regulation and positive regulation of transcription accepted (binding can
   lead to activation or repression, PMID:22822204). DNA-templated
   transcription MODIFY to positive regulation (TF does not perform

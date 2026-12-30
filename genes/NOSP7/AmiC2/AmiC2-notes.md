@@ -25,19 +25,14 @@ prerequisite for multicellular behaviour, filament integrity and heterocyst
 ## Direct experimental evidence (this protein, Npun_F1846)
 
 - **Crystal structure of the catalytic domain, PDB 5EMI**, X-ray 1.12 Å, residues 439-616
-  in complex with Zn(2+) [file:NOSP7/AmiC2/AmiC2-uniprot.txt "X-RAY CRYSTALLOGRAPHY (1.12
-  ANGSTROMS) OF 439-616 IN COMPLEX WITH ZN(2+)."; "PDB; 5EMI; X-ray; 1.12 A; A=439-616."].
+  in complex with Zn(2+) [source: file:NOSP7/AmiC2/AmiC2-uniprot.txt "X-RAY CRYSTALLOGRAPHY (1.12 ANGSTROMS) OF 439-616 IN COMPLEX WITH ZN(2+)."] [source: file:NOSP7/AmiC2/AmiC2-uniprot.txt "PDB; 5EMI; X-ray; 1.12 A; A=439-616."].
   The AmiC2-cat structure "differs significantly from known structures of cell splitting
   and PGN recycling amidases" and has "A wide and shallow binding cavity" whose active site
   "harbors an essential zinc ion" [PMID:26833702]. The E. coli AmiC autoinhibitory α-helix
   is absent, and "AmiC2-cat exhibits strong hydrolytic activity in vitro" [PMID:26833702].
   A conserved-glutamate point mutation near the zinc abolishes activity, and zinc removal
-  destabilises the domain [PMID:26833702 "A single point mutation of a conserved glutamate
-  near the zinc ion results in total loss of activity, whereas zinc removal leads to
-  instability of AmiC2-cat."]. => IDA amidase activity + IDA zinc ion binding.
-- **Amidase activity in vivo and in vitro** [PMID:23444428 "The AmiC2 protein localizes to
-  the young septum between cells and shows bona fide amidase activity in vivo and in
-  vitro."].
+  destabilises the domain [source: PMID:26833702 "A single point mutation of a conserved glutamate near the zinc ion results in total loss of activity, whereas zinc removal leads to instability of AmiC2-cat."]. => IDA amidase activity + IDA zinc ion binding.
+- **Amidase activity in vivo and in vitro** [source: PMID:23444428 "The AmiC2 protein localizes to the young septum between cells and shows bona fide amidase activity in vivo and in vitro."].
 - **Morphogene / multicellular-development phenotype (IMP).** Inactivation of the single
   *N. punctiforme amiC2* gene "completely changes the morphology and abrogates cell
   differentiation and intercellular communication" [PMID:21244533], establishing AmiC2 as

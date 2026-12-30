@@ -12,50 +12,34 @@ from the UniProt record, PubMed searches and the cached publications in `publica
   145-146) [file:TRYBB/PFRC/PFRC-uniprot.txt].
 - **Naming trap.** The UniProt mnemonic is PFR2_TRYBB, but in the modern T. brucei literature the
   73 kDa protein PFRC is called **PFR1**, and the 69 kDa protein PFRA is called **PFR2**. The snl-2
-  / snl4 RNAi lines target PFRA, which Portman et al. call PFR2 [PMID:19888464 "We compared the
-  phenotype of snl4 with the previously described snl2 PFR2 knock down mutant"]; snl-2 is the PFRA
-  RNAi line of Bastin et al. [PMID:10954429 "We have generated an inducible mutant trypanosome cell
-  line (snl-2) that expresses linked inverted copies of a PFRA gene"]. So in this review:
+  / snl4 RNAi lines target PFRA, which Portman et al. call PFR2 [source: PMID:19888464 "We compared the phenotype of snl4 with the previously described snl2 PFR2 knock down mutant"]; snl-2 is the PFRA
+  RNAi line of Bastin et al. [source: PMID:10954429 "We have generated an inducible mutant trypanosome cell line (snl-2) that expresses linked inverted copies of a PFRA gene"]. So in this review:
   PFRC = 73 kDa = PFR1; PFRA = 69 kDa = PFR2. Literature about "PFR2" phenotypes in T. brucei is
   about PFRA, not this entry.
-- Gene cloning: [PMID:7961827 "The present study reports the characterization of the genes coding
-  for the 73-kDa PFR protein from T. brucei. Their gene product, PFR-C, is closely related to, but
-  clearly distinct from, the 69 kDa species PFR-A."] The abstract describes four tandem genes per
-  locus [PMID:7961827 "PFR-A and PFR-C are each coded for by a similarly organized cluster of four
-  closely spaced, tandemly arranged genes"], whereas UniProt names two ORFs (PFRC, PFRD). Not a
+- Gene cloning: [source: PMID:7961827 "The present study reports the characterization of the genes coding for the 73-kDa PFR protein from T. brucei. Their gene product, PFR-C, is closely related to, but clearly distinct from, the 69 kDa species PFR-A."] The abstract describes four tandem genes per
+  locus [source: PMID:7961827 "PFR-A and PFR-C are each coded for by a similarly organized cluster of four closely spaced, tandemly arranged genes"], whereas UniProt names two ORFs (PFRC, PFRD). Not a
   functional issue.
 
 ## Function
 
 - The PFR is a lattice-like extra-axonemal structure restricted to euglenozoans and
-  dinoflagellates [PMID:7961827 "Its occurrence is limited to a few groups of unicellular
-  eukaryotes, the Euglenoids, Dinoflagellates, and Kinetoplastids."]. It is built mainly from the
-  69 and 73 kDa proteins, proposed to form heteropolymers [PMID:7961827 "This finding indicates
-  that the PFR fibers of the flagellum might represent heteropolymers formed by PFR-A and PFR-C"].
-- Two major proteins [PMID:10954429 "The PFR is composed of 2 major proteins, PFRA and PFRC."];
-  both flagellum-restricted [PMID:10567544 "PFRA and PFRC are abundant, and their localization is
-  restricted to the flagellum."]. The PFR is assembled at the distal tip and forms a stable
-  cytoskeletal structure [PMID:10954429 "The PFR is constructed by a polar assembly process at the
-  distal end of the flagellum resulting in a stable cytoskeletal structure with low turn-over."];
-  see also [PMID:32295845 "is assembled via PFR1 and PFR2 subunit incorporation at the distal tip
-  of the growing flagellum"].
-- A seven-residue distal-tip addition motif is conserved in PFRA and PFRC [PMID:10567544 "This
-  seven-amino-acid sequence is conserved in all PFRA and PFRC proteins"].
+  dinoflagellates [source: PMID:7961827 "Its occurrence is limited to a few groups of unicellular eukaryotes, the Euglenoids, Dinoflagellates, and Kinetoplastids."]. It is built mainly from the
+  69 and 73 kDa proteins, proposed to form heteropolymers [source: PMID:7961827 "This finding indicates that the PFR fibers of the flagellum might represent heteropolymers formed by PFR-A and PFR-C"].
+- Two major proteins [source: PMID:10954429 "The PFR is composed of 2 major proteins, PFRA and PFRC."];
+  both flagellum-restricted [source: PMID:10567544 "PFRA and PFRC are abundant, and their localization is restricted to the flagellum."]. The PFR is assembled at the distal tip and forms a stable
+  cytoskeletal structure [source: PMID:10954429 "The PFR is constructed by a polar assembly process at the distal end of the flagellum resulting in a stable cytoskeletal structure with low turn-over."];
+  see also [source: PMID:32295845 "is assembled via PFR1 and PFR2 subunit incorporation at the distal tip of the growing flagellum"].
+- A seven-residue distal-tip addition motif is conserved in PFRA and PFRC [source: PMID:10567544 "This seven-amino-acid sequence is conserved in all PFRA and PFRC proteins"].
 - Co-dependence of the two major subunits: when PFRA is ablated (snl-1), PFRC still enters the
-  flagellum but fails to assemble, piling up at the tip [PMID:10523512 "other PFR proteins such as
-  the second major constituent, PFRC, accumulated at the distal tip of the growing flagellum"]
-  [PMID:10523512 "This was not assembled as filaments and was removed by detergent-extraction."].
+  flagellum but fails to assemble, piling up at the tip [source: PMID:10523512 "other PFR proteins such as the second major constituent, PFRC, accumulated at the distal tip of the growing flagellum"]
+  [source: PMID:10523512 "This was not assembled as filaments and was removed by detergent-extraction."].
   This indicates PFRC requires PFRA to polymerise, consistent with heteropolymer assembly.
-- Non-redundant structural requirement: [PMID:34257277 "despite sharing high-percentage amino acid
-  identity, PFR1 and PFR2 are essential and non-redundant components of the PFR"]; [PMID:32295845
-  "The two most abundant proteins in the PFR, PFR1 and PFR2, are critical for its assembly."];
-  [PMID:19888464 "perhaps PFR1 and PFR2 (the only proteins that have been shown to localise to the
-  PFR whose ablation results in a failure of PFR assembly)"]. Cryo-ET models the distal zone as
+- Non-redundant structural requirement: [source: PMID:34257277 "despite sharing high-percentage amino acid identity, PFR1 and PFR2 are essential and non-redundant components of the PFR"]; [source: PMID:32295845 "The two most abundant proteins in the PFR, PFR1 and PFR2, are critical for its assembly."];
+  [source: PMID:19888464 "perhaps PFR1 and PFR2 (the only proteins that have been shown to localise to the PFR whose ablation results in a failure of PFR assembly)"]. Cryo-ET models the distal zone as
   scissors-shaped densities connected by coiled-coil "wires" to which PFR1/PFR2 helices may
   contribute (PMID:34257277; identity of densities not resolved).
 - PFRC RNAi was performed (Durand-Dubief 2003), described as targeting motility-required flagellar
-  proteins [PMID:12798502 "PFRA and PFRC genes, which code for flagellar proteins required for cell
-  motility"]; the abstract reports only the PFRA results, so the PFRC-specific phenotype is not
+  proteins [source: PMID:12798502 "PFRA and PFRC genes, which code for flagellar proteins required for cell motility"]; the abstract reports only the PFRA results, so the PFRC-specific phenotype is not
   verifiable from the cache.
 - Motility: PFR loss (via PFRA RNAi) paralyses procyclic cells (PMID:9468133, PMID:10954429);
   PFRC is implicated in motility only through its structural role.
@@ -66,10 +50,8 @@ from the UniProt record, PubMed searches and the cached publications in `publica
   binding" comes from the Pfam Flagellar_rod (IPR007824) InterPro2GO mapping.
 - Ridgley et al. 2000 (PMID:10960180, "Calmodulin-binding properties of the paraflagellar rod
   complex from Trypanosoma brucei") – no abstract in cache; cited by Portman et al. as
-  [PMID:19888464 "There is also evidence for either direct or indirect interactions between the
-  major PFR components and calmodulin"]. CaM resides in the PFR and is needed for its assembly
-  [PMID:23787017 "calmodulin (CaM) is found within the paraflagellar rod (PFR)"] [PMID:23787017
-  "CaM depletion resulted in total and catastrophic failure in PFR assembly"].
+  [source: PMID:19888464 "There is also evidence for either direct or indirect interactions between the major PFR components and calmodulin"]. CaM resides in the PFR and is needed for its assembly
+  [source: PMID:23787017 "calmodulin (CaM) is found within the paraflagellar rod (PFR)"] [source: PMID:23787017 "CaM depletion resulted in total and catastrophic failure in PFR assembly"].
 - Direct, PFRC-specific CaM binding is therefore plausible but not established in sources I can
   read. Treated as non-core.
 
@@ -101,9 +83,8 @@ from the UniProt record, PubMed searches and the cached publications in `publica
 - GO:0120268 is not annotated. A structural subunit incorporated into the rod is arguably what
   is assembled rather than an agent of assembly, so this is raised as a suggested question.
 - NEW GO:0060285 cilium-dependent cell motility (IMP). PFRC-specific support is weaker than for
-  PFRA: [PMID:12798502 "PFRA and PFRC genes, which code for flagellar proteins required for cell
-  motility"], plus PFR1/PFR2 non-redundancy (PMID:34257277) and paralysis on PFR loss
-  [PMID:10954429 "PFR construction was affected, resulting in cell paralysis"].
+  PFRA: [source: PMID:12798502 "PFRA and PFRC genes, which code for flagellar proteins required for cell motility"], plus PFR1/PFR2 non-redundancy (PMID:34257277) and paralysis on PFR loss
+  [source: PMID:10954429 "PFR construction was affected, resulting in cell paralysis"].
 - The cytoskeleton -> paraflagellar rod MODIFY is a lateral correction, not a descendant
   refinement.
 
@@ -130,10 +111,7 @@ a reason. Two were corrected.
   complex-level "direct or indirect" interactions from the PFR interaction map. The one piece
   of biochemistry, Ridgley et al. (PMID:10960180, abstract not cached), is accessible only
   through the Portman and Gull review, which states it was run on a bulk PFR protein pool and
-  does not resolve PFR1 from PFR2: [PMID:19879876 "This suggests that there are two pools of
-  PFR proteins that are differentiated by their ability to bind calmodulin, although the
-  presence in the preparations of proteins of similar molecular weight such as PAR1 and PAR4
-  homologues may also explain these results."]. PMID:19879876 was added to the reference list
+  does not resolve PFR1 from PFR2: [source: PMID:19879876 "This suggests that there are two pools of PFR proteins that are differentiated by their ability to bind calmodulin, although the presence in the preparations of proteins of similar molecular weight such as PAR1 and PAR4 homologues may also explain these results."]. PMID:19879876 was added to the reference list
   and the row's supported_by so the judgement rests on that evidence rather than on absence of
   contradiction. MARK_AS_OVER_ANNOTATED rather than REMOVE, since calmodulin is a resident,
   assembly-critical PFR protein and the claim is plausible at the complex level; it is an

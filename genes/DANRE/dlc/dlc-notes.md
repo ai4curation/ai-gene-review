@@ -22,41 +22,22 @@ cytoplasmic tail with C-terminal ATEV PDZ-binding motif (UniProt FT, sequence an
 ## Literature findings
 
 - Expression: tailbud, PSM stripes and posterior half of somites; also retina, cranial ganglia,
-  sensory epithelia, notochord, vessels, pronephros [PMID:10585570 "In the mesoderm, expression is
-  visible by 50% epiboly; it is seen subsequently in the tail bud, in stripes in the presomitic mesoderm
-  and in the posterior half of each somite."].
-- Synchronisation: [PMID:11100729 "the essential function of Notch signalling in somite segmentation is
-  to keep the oscillations of neighbouring presomitic mesoderm cells synchronized"].
-- bea = dlc: [PMID:16125692 "we show that the final member of the group, beamter (bea), codes for the
-  Notch ligand DeltaC"]; also [PMID:16607654 "we show here that bea mutants are defective in the
-  zebrafish dlC gene"].
-- dlc is an oscillator component: [PMID:15766754 "We find that dlc is required for coherence of wavelike
-  expression domains of cyclic genes her1 and her7 and maintenance of their expression levels, as well as
-  for cyclic transcription of dlc itself, confirming that dlc is a component of the segmentation
-  oscillator."]
-- DeltaC synchronises in posterior PSM, DeltaD primes: [PMID:17417625 "Oscillations of adjacent cells are
-  synchronized and amplified by deltaC in the posterior presomitic mesoderm as cell movement subsides and
-  cells maintain stable neighbour relationships."]
-- Coupled oscillators: [PMID:17702912 "This clock comprises a multicellular genetic network of
-  synchronized oscillators, coupled by intercellular Delta-Notch signaling."]
-- Mechanism: [PMID:18248098 "The oscillating levels of these proteins also drive oscillating expression of
-  the Notch ligand DeltaC, and thereby activate Notch cyclically in the neighbouring cells."]
-- Direct test: [PMID:24715465 "In DeltaC-defective embryos, in which endogenous Notch signalling fails, the
-  artificial pulses restore synchrony, thereby rescuing somite formation."]
-- Dimers: [PMID:21653612 "We use our antibodies to show that these Delta proteins can bind to one another
-  homo- and heterophilically"]; [PMID:40069165 "DeltaC and DeltaD proteins form homo- and heterodimers"];
+  sensory epithelia, notochord, vessels, pronephros [source: PMID:10585570 "In the mesoderm, expression is visible by 50% epiboly; it is seen subsequently in the tail bud, in stripes in the presomitic mesoderm and in the posterior half of each somite."].
+- Synchronisation: [source: PMID:11100729 "the essential function of Notch signalling in somite segmentation is to keep the oscillations of neighbouring presomitic mesoderm cells synchronized"].
+- bea = dlc: [source: PMID:16125692 "we show that the final member of the group, beamter (bea), codes for the Notch ligand DeltaC"]; also [source: PMID:16607654 "we show here that bea mutants are defective in the zebrafish dlC gene"].
+- dlc is an oscillator component: [source: PMID:15766754 "We find that dlc is required for coherence of wavelike expression domains of cyclic genes her1 and her7 and maintenance of their expression levels, as well as for cyclic transcription of dlc itself, confirming that dlc is a component of the segmentation oscillator."]
+- DeltaC synchronises in posterior PSM, DeltaD primes: [source: PMID:17417625 "Oscillations of adjacent cells are synchronized and amplified by deltaC in the posterior presomitic mesoderm as cell movement subsides and cells maintain stable neighbour relationships."]
+- Coupled oscillators: [source: PMID:17702912 "This clock comprises a multicellular genetic network of synchronized oscillators, coupled by intercellular Delta-Notch signaling."]
+- Mechanism: [source: PMID:18248098 "The oscillating levels of these proteins also drive oscillating expression of the Notch ligand DeltaC, and thereby activate Notch cyclically in the neighbouring cells."]
+- Direct test: [source: PMID:24715465 "In DeltaC-defective embryos, in which endogenous Notch signalling fails, the artificial pulses restore synchrony, thereby rescuing somite formation."]
+- Dimers: [source: PMID:21653612 "We use our antibodies to show that these Delta proteins can bind to one another homo- and heterophilically"]; [source: PMID:40069165 "DeltaC and DeltaD proteins form homo- and heterodimers"];
   2025 work also finds Notch promotes deltaC/deltaD transcription (positive feedback).
-- Trafficking: Mib/Mib2 ubiquitylate and internalise DeltaC [PMID:17196985 "They function similarly in
-  Notch signaling by using DeltaC as a common substrate."]; endogenous DeltaC mainly in cytoplasmic puncta
-  [PMID:19056830 "we showed that DeltaA, DeltaC and DeltaD is primarily located in cytoplasmic puncta"].
-- MAGI binding via C terminus [PMID:15509766 "These ATEV Deltas include Delta1 and Delta4 in mammals and
-  DeltaD and DeltaC in the zebrafish."].
+- Trafficking: Mib/Mib2 ubiquitylate and internalise DeltaC [source: PMID:17196985 "They function similarly in Notch signaling by using DeltaC as a common substrate."]; endogenous DeltaC mainly in cytoplasmic puncta
+  [source: PMID:19056830 "we showed that DeltaA, DeltaC and DeltaD is primarily located in cytoplasmic puncta"].
+- MAGI binding via C terminus [source: PMID:15509766 "These ATEV Deltas include Delta1 and Delta4 in mammals and DeltaD and DeltaC in the zebrafish."].
 - Non-clock roles: HSC specification from somite with dld, via Notch3 in sclerotome [PMID:21654806,
-  PMID:25230933, PMID:25428693]; V2a/V2b interneuron fate [PMID:24768892 "On the other hand, DeltaA,
-  DeltaC, and Notch1a mainly contribute to the V2a/V2b cell fate determination."]; hindbrain neurogenesis
-  and hypochord [PMID:16125692]; arterial Notch activation redundantly with dll4 [PMID:24598161
-  "which are both required for early Notch activation in etv2 -positive cells, alone are dispensable for
-  arterial differentiation"]; trunk vessel patterning secondary to somite guidance cues [PMID:16607654].
+  PMID:25230933, PMID:25428693]; V2a/V2b interneuron fate [source: PMID:24768892 "On the other hand, DeltaA, DeltaC, and Notch1a mainly contribute to the V2a/V2b cell fate determination."]; hindbrain neurogenesis
+  and hypochord [PMID:16125692]; arterial Notch activation redundantly with dll4 [source: PMID:24598161 "which are both required for early Notch activation in etv2 -positive cells, alone are dispensable for arterial differentiation"]; trunk vessel patterning secondary to somite guidance cues [PMID:16607654].
 - deltaC(tv2) splice variant signals poorly in somitogenesis but strongly in midline [PMID:18430417].
 
 ## Decisions of note

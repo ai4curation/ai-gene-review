@@ -8,8 +8,7 @@
   Swiss-Prot P43283 (bioinformatics/RESULTS.md).
 - Key paper PMID:18430213 read in full: recombinant ZmTSB1 (= this protein) has the
   beta-reaction alone (Table 1), forms beta2 homodimers, and forms an alpha2beta2 complex with
-  ZmTSA that performs the overall reaction [PMID:18430213 "These results are consistent with
-  formation of a ZmTSA2ZmTSB12 heterotetramer."]
+  ZmTSA that performs the overall reaction [source: PMID:18430213 "These results are consistent with formation of a ZmTSA2ZmTSB12 heterotetramer."]
 - Decisions mirror the sibling review LOC732803 (TSB2) for consistency: IBA/IEA tryptophan
   biosynthesis ACCEPT; contributes_to GO:0004834 ACCEPT; IEA enables GO:0004834 ACCEPT with a
   WRONG_QUALIFIER source defect; cytoplasm IBA MODIFY to chloroplast; chloroplast IEA ACCEPT;

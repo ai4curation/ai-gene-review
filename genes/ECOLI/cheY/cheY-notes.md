@@ -10,13 +10,13 @@
 - Full text cached only for PMID:16176121, PMID:20161720, PMID:21496648, PMID:29184123; others abstract-only.
 
 ### Key evidence
-- Phosphotransfer from CheA: [PMID:3280143 "the phosphate group on CheA can be rapidly transferred to CheB, a protein involved in adaptation to stimuli, or to CheY, a protein involved in the excitation response."]
-- Asp57 phosphoacceptor: [PMID:2404281 "consistent with the hypothesis that Asp-57 is the normal site of acyl phosphate formation."]
-- Specific kinetic preference of CheA: [PMID:16176121 "at 10 s we detect only phosphorylation of CheY and CheB (Figure 4F)."]
-- Output at FliM: [PMID:8415608 "the primary docking site is FliM, that the extent of CheY binding to FliM is dependent upon the phosphorylation level of CheY"]
-- Phosphorylation boosts motor activity >100x: [PMID:1737035 "this activity is increased by at least 2 orders of magnitude by phosphorylation."]
-- Loss of function: [PMID:353036 "Mutants defective in cheA, cheW, cheX, or cheY function swam smoothly, with little or no tumbling"]
-- Autoacetylation: [PMID:16630631 "we demonstrated that one of these means is autoacetylation, with AcCoA serving as an acetyl donor and with a rate similar to that of Acs-mediated acetylation."]
+- Phosphotransfer from CheA: [source: PMID:3280143 "the phosphate group on CheA can be rapidly transferred to CheB, a protein involved in adaptation to stimuli, or to CheY, a protein involved in the excitation response."]
+- Asp57 phosphoacceptor: [source: PMID:2404281 "consistent with the hypothesis that Asp-57 is the normal site of acyl phosphate formation."]
+- Specific kinetic preference of CheA: [source: PMID:16176121 "at 10 s we detect only phosphorylation of CheY and CheB (Figure 4F)."]
+- Output at FliM: [source: PMID:8415608 "the primary docking site is FliM, that the extent of CheY binding to FliM is dependent upon the phosphorylation level of CheY"]
+- Phosphorylation boosts motor activity >100x: [source: PMID:1737035 "this activity is increased by at least 2 orders of magnitude by phosphorylation."]
+- Loss of function: [source: PMID:353036 "Mutants defective in cheA, cheW, cheX, or cheY function swam smoothly, with little or no tumbling"]
+- Autoacetylation: [source: PMID:16630631 "we demonstrated that one of these means is autoacetylation, with AcCoA serving as an acetyl donor and with a rate similar to that of Acs-mediated acetylation."]
 
 ### Decisions (48 rows)
 - GO:0000156 phosphorelay response regulator activity (IBA + 3 IDA): ACCEPT; the module MF for CheY is supported and is the core MF in both core_functions.

@@ -5,7 +5,7 @@
 - fetch-gene resolved P06002 (OPS1_DROME, FlyBase FBgn0002940, GeneID 42367); 44 GOA rows.
 - No deep-research API keys; literature summarised manually in `ninaE-deep-research-manual.md`.
 - PMID:22105348 (Pocha et al. 2011, Crumbs/MyoV) read in full: it concerns Rh1 as MyoV cargo
-  transported to the rhabdomere [PMID:22105348 "Loss of MyoV in crb mutant photoreceptors was accompanied by defective transport of the MyoV cargo Rh1 to the light-sensing organelle, the rhabdomere."].
+  transported to the rhabdomere [source: PMID:22105348 "Loss of MyoV in crb mutant photoreceptors was accompanied by defective transport of the MyoV cargo Rh1 to the light-sensing organelle, the rhabdomere."].
   It supports rhabdomere localisation and dependence of Rh1 delivery on MyoV; it is not the
   source of any ninaE GOA row.
 

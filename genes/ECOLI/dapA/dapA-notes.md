@@ -8,7 +8,7 @@
 - Literature checked (cached abstracts; full text available only where the cache says so):
   PMID:1463470, PMID:15911532, PMID:16858726, PMID:18304323, PMID:24561554, PMID:4910051, PMID:7832769, PMID:8993314.
 - Core function: 4-hydroxy-tetrahydrodipicolinate synthase activity (GO:0008840),
-  [PMID:8993314 "Dihydrodipicolinate synthase (DHDPS) catalyzes the condensation of pyruvate with L-aspartate beta-semialdehyde."].
+  [source: PMID:8993314 "Dihydrodipicolinate synthase (DHDPS) catalyzes the condensation of pyruvate with L-aspartate beta-semialdehyde."].
 - Used as the experimentally characterised E. coli exemplar for its step in
   `modules/lysine_biosynthesis.yaml`; the P. putida KT2440 ortholog is the second,
   family-rule-only exemplar.

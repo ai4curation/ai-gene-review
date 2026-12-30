@@ -11,7 +11,7 @@ outputs were not opened or used.
 No deep-research file exists; the review uses the cached primary literature and UniProt.
 
 ### Evolutionary placement
-- PANTHER: PTHR10807:SF73 (LD06050P) [file:worm/mtm-9/mtm-9-uniprot.txt "DR   PANTHER; PTHR10807:SF73; LD06050P; 1."].
+- PANTHER: PTHR10807:SF73 (LD06050P) [source: file:worm/mtm-9/mtm-9-uniprot.txt "PANTHER; PTHR10807:SF73; LD06050P; 1."].
   Human MTMR9 (Q96QG7) is in SF56, a separate subfamily. MTM-9 is the only experimentally
   studied SF73 member.
 - PAINT (interpro/panther/PTHR10807/PTHR10807-paint.tsv):

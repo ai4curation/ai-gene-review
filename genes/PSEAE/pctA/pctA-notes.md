@@ -18,10 +18,10 @@ record.
 
 - Major amino acid receptor. The pct deletion strain PCT2 shows no taxis to any of the
   20 L-amino acids; cloned pctA restores taxis to 18
-  [PMID:9353923 "A null mutant strain PCT2, which contained a deletion in the entire pctC, orf1, pctA and pctB genes, did not show chemotaxis towards all 20 commonly occurring L-amino acids."];
-  [PMID:9353923 "The pctA gene restored the ability of strain PCT2 to respond to 18 L-amino acids, suggesting that PctA plays a major role in detecting L-amino acids in P. aeruginosa."].
+  [source: PMID:9353923 "A null mutant strain PCT2, which contained a deletion in the entire pctC, orf1, pctA and pctB genes, did not show chemotaxis towards all 20 commonly occurring L-amino acids."];
+  [source: PMID:9353923 "The pctA gene restored the ability of strain PCT2 to respond to 18 L-amino acids, suggesting that PctA plays a major role in detecting L-amino acids in P. aeruginosa."].
 - Direct binding of 17 L-amino acids to the recombinant LBR
-  [PMID:23650915 "We show that the recombinant ligand binding regions (LBRs) of PctA, PctB and PctC bind 17, 5 and 2 l-amino acids respectively."].
+  [source: PMID:23650915 "We show that the recombinant ligand binding regions (LBRs) of PctA, PctB and PctC bind 17, 5 and 2 l-amino acids respectively."].
 - Repellent responses to TCE/chloroform/methylthiocyanate [PMID:16233808]. UniProt also
   records histamine (indirect) and AI-2 chemotaxis.
 

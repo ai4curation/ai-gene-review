@@ -8,13 +8,13 @@ No provider deep research available; notes from cached publications and
   (UniProt RC line gives "STRAIN=PRJEB5721"; the ENA project title is "Acidithiobacillus ferrivorans CF27").
 - 503 aa, SignalP signal peptide 1-22, two PQQ_2 propeller regions.
 - 98.8% identical to A. ferrivorans SS3 tetH1 (Acife_0037), but only 35% to the SS3 paralog tetH2
-  [file:ACIF2/tth/tth-bioinformatics/RESULTS.md "A0A060URH6 vs AEM46280 (A. ferrivorans SS3 tetH1): 98.8% over 503 aligned; vs tetH2 (AEM48684) only 35.4%."].
+  [source: file:ACIF2/tth/tth-bioinformatics/RESULTS.md "A0A060URH6 vs AEM46280 (A. ferrivorans SS3 tetH1): 98.8% over 503 aligned; vs tetH2 (AEM48684) only 35.4%."].
 - 57.9% identical to Af-Tth (B7J3C9) and 71.7% to A. caldus SM-1 TetH; catalytic Asp conserved (D323).
 
 ## Evidence in A. ferrivorans (all transcript/genomic; no enzymology)
-- SS3 carries two tetH genes [PMID:23183980 "ferrivorans genome also contains two genes coding for tetrathionate hydrolase ( tetH1 [Acife_0037] and tetH2 [Acife_2602])."]
-  and tetH1 was the more likely ISC gene [PMID:23183980 "These analyses suggested that sqr1 and tetH1 were more likely to be involved in ISC metabolism."].
-- RNA-seq on tetrathionate [PMID:26956550 "RNA transcripts suggested that tetrathionate was hydrolyzed by the tetH1 gene product to form thiosulfate, elemental sulfur and sulfate."].
+- SS3 carries two tetH genes [source: PMID:23183980 "ferrivorans genome also contains two genes coding for tetrathionate hydrolase ( tetH1 [Acife_0037] and tetH2 [Acife_2602])."]
+  and tetH1 was the more likely ISC gene [source: PMID:23183980 "These analyses suggested that sqr1 and tetH1 were more likely to be involved in ISC metabolism."].
+- RNA-seq on tetrathionate [source: PMID:26956550 "RNA transcripts suggested that tetrathionate was hydrolyzed by the tetH1 gene product to form thiosulfate, elemental sulfur and sulfate."].
 - No purification, localization or mutant data for A. ferrivorans TetH.
 
 ## Annotation decisions

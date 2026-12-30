@@ -13,7 +13,7 @@ PTHR43322:SF5).
 ### Evidence
 
 - Function, cofactors (UniProt, HAMAP MF_00315): "Catalyzes the acyloin condensation reaction between C atoms 2 and 3 of pyruvate and glyceraldehyde 3-phosphate to yield 1-deoxy-D-xylulose-5-phosphate (DXP)"; "Binds 1 Mg(2+) ion per subunit."; "Binds 1 thiamine pyrophosphate per subunit."; "Belongs to the transketolase family. DXPS subfamily."
-- Branch point [file:PSEPK/dxs/dxs-deep-research-openscientist.md, quoting PMID:30203647: "feeds into three separate essential pathways for bacterial central metabolism: ThDP synthesis, pyridoxal phosphate (PLP) synthesis, and the MEP pathway for isoprenoid synthesis"].
+- Branch point [source: file:PSEPK/dxs/dxs-deep-research-openscientist.md "feeds into three separate essential pathways for bacterial central metabolism: ThDP synthesis, pyridoxal phosphate (PLP) synthesis, and the MEP pathway for isoprenoid synthesis"] (quoting) (PMID:30203647:).
 - KT2440 uses only the MEP route [same report, quoting PMID:31500633: "In P. putida and most other bacteria, these precursors are produced from pyruvate and glyceraldehyde 3-phosphate by the methylerythritol 4-phosphate (MEP) pathway"].
 
 ### Decisions

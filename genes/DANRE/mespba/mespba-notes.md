@@ -24,7 +24,7 @@ Synonyms mesp-b, mespb. Module: zebrafish segmentation clock and somite boundary
 Zebrafish has four Mesp genes. Sawada et al. 2000 cloned mesp-a and mesp-b; after Cutty et al.
 2012 found two more, these became mespaa (mesp-a, ZDB-GENE-000406-8) and mespba (mesp-b,
 ZDB-GENE-000406-9), with mespab and mespbb as the new ohnologs
-[PMID:25259583 "mesp-aa and mesp-ba, previously referred to as mesp-a and mesp-b, respectively"].
+[source: PMID:25259583 "mesp-aa and mesp-ba, previously referred to as mesp-a and mesp-b, respectively"].
 The UniProt entry ties Q9IB69 to the Sawada clone (EMBL AB037940, RX PubMed=10725245) and to
 ZDB-GENE-000406-9. So "Mesp-b" in Sawada 2000 is this gene. For papers after 2012, the bare
 name "Mesp-b"/"mespb" can mean mespba alone or the mespba/mespbb pair:
@@ -43,45 +43,31 @@ name "Mesp-b"/"mespb" can mean mespba alone or the mespba/mespbb pair:
 Expression and position in the network
 - Sawada 2000: mesp-a and mesp-b expressed in one to three stripes in the anterior parts of
   somite primordia; only mesp-a is expressed in gastrula paraxial mesoderm; both absent from
-  fss (tbx6) mutants during segmentation [PMID:10725245 "During gastrulation, only mesp-a is
-  expressed in the paraxial mesoderm at the blastoderm margin"; "both genes are segmentally
-  expressed in one to three stripes in the anterior parts of somite primordia"].
+  fss (tbx6) mutants during segmentation [source: PMID:10725245 "During gastrulation, only mesp-a is expressed in the paraxial mesoderm at the blastoderm margin"] [source: PMID:10725245 "both genes are segmentally expressed in one to three stripes in the anterior parts of somite primordia"].
 - Four mesp genes are expressed in the rostral compartment of the forming somites, complementary
-  to her/deltaC [PMID:30711748 "four Mesp2 homologs (mespaa, mespab, mespba, and mespbb) are
-  dynamically expressed in the anterior PSM"; "mesp genes are expressed in the rostral
-  compartment"].
-- mespb is not expressed in tbx6 mutants [PMID:29624170 "mespb is not expressed in tbx6−/−"];
-  Tbx6 directly regulates mesp-b [PMID:25725067 "We show that Tbx6 directly regulates mesp-b and
-  ripply1 expression in vivo"].
+  to her/deltaC [source: PMID:30711748 "four Mesp2 homologs (mespaa, mespab, mespba, and mespbb) are dynamically expressed in the anterior PSM"] [source: PMID:30711748 "mesp genes are expressed in the rostral compartment"].
+- mespb is not expressed in tbx6 mutants [source: PMID:29624170 "mespb is not expressed in tbx6−/−"];
+  Tbx6 directly regulates mesp-b [source: PMID:25725067 "We show that Tbx6 directly regulates mesp-b and ripply1 expression in vivo"].
 - The posteriormost mesp-ba stripe matches the anterior border of the Tbx6 protein domain
-  [PMID:25259583 "the posteriormost band coinciding with the anterior border of Tbx6 at S-II"].
+  [source: PMID:25259583 "the posteriormost band coinciding with the anterior border of Tbx6 at S-II"].
 - mespba depends more on Tbx6 than on Notch; Ripply1 overexpression lowers it; mespab/mespbb
-  overexpression lowers it indirectly [PMID:30711748 "transcription of mespba depended more on
-  Tbx6 than on Notch signaling"; "overexpression of ripply1 decreased transcription of both
-  mespba and mespaa"; "Overexpression of either of the mespab or mespbb genes reduced the
-  expression of mespba, but not of mespaa"]. Ripply1 represses mesp-b via Groucho
-  [PMID:16326386 "Ripply1 represses mesp-b expression in the PSM through a Groucho-interacting
-  motif"].
+  overexpression lowers it indirectly [source: PMID:30711748 "transcription of mespba depended more on Tbx6 than on Notch signaling"] [source: PMID:30711748 "overexpression of ripply1 decreased transcription of both mespba and mespaa"] [source: PMID:30711748 "Overexpression of either of the mespab or mespbb genes reduced the expression of mespba, but not of mespaa"]. Ripply1 represses mesp-b via Groucho
+  [source: PMID:16326386 "Ripply1 represses mesp-b expression in the PSM through a Groucho-interacting motif"].
 - RA represses the zebrafish mesp genes, partly through Ripply induction
-  [PMID:18261720 "RA represses the zebrafish Mesp genes"]. This is an expression readout.
+  [source: PMID:18261720 "RA represses the zebrafish Mesp genes"]. This is an expression readout.
 
 Function
 - Gain of function: ectopic Mesp-b removes posterior identity within each somite primordium
-  [PMID:10725245 "Ectopic expression of Mesp-b in embryos causes a loss of the posterior
-  identity within the somite primordium, leading to a segmentation defect"].
+  [source: PMID:10725245 "Ectopic expression of Mesp-b in embryos causes a loss of the posterior identity within the somite primordium, leading to a segmentation defect"].
 - Loss of function: quadruple mespaa;mespab;mespba;mespbb mutants still position and form
-  boundaries, but each somite is caudalized [PMID:27385009 "each somite was caudalized in a
-  similar manner to the mouse Mesp2 mutant"]. Zebrafish mesp genes are dispensable for Tbx6
-  degradation and boundary definition [PMID:37055428 "all zebrafish mesp homologs are
-  dispensable for degradation of Tbx6 protein and somite boundary definition"]. So the
+  boundaries, but each somite is caudalized [source: PMID:27385009 "each somite was caudalized in a similar manner to the mouse Mesp2 mutant"]. Zebrafish mesp genes are dispensable for Tbx6
+  degradation and boundary definition [source: PMID:37055428 "all zebrafish mesp homologs are dispensable for degradation of Tbx6 protein and somite boundary definition"]. So the
   conserved role is rostro-caudal polarity, not boundary formation, which differs from mouse
   Mesp2.
 - Myogenesis: "Mesp-b" specifies the central dermomyotome, inhibits myogenic differentiation and
-  induces meox1 [PMID:25725067 "Mesp-b is necessary and sufficient for the specification of a
-  subpopulation of muscle progenitors"]. Paralog identity unresolved (see above).
+  induces meox1 [source: PMID:25725067 "Mesp-b is necessary and sufficient for the specification of a subpopulation of muscle progenitors"]. Paralog identity unresolved (see above).
 - Heart: mespaa is the cardiogenic paralog; mespaa nulls have a laterality defect made worse by
-  depleting other paralogues [PMID:27554166 "This is further exacerbated by the depletion of other
-  mesp paralogues"]. The abstract reports no cardiovascular specification defect; the IMP row for
+  depleting other paralogues [source: PMID:27554166 "This is further exacerbated by the depletion of other mesp paralogues"]. The abstract reports no cardiovascular specification defect; the IMP row for
   blood vessel endothelial cell fate specification cannot be checked from the abstract.
 
 Molecular function

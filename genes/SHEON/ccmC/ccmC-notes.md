@@ -12,8 +12,7 @@
   (Cyt_c_biogenesis_CcsA/CcmC), PANTHER `PTHR30071` (HEME EXPORTER PROTEIN C).
 - Topology: six helical transmembrane segments annotated by UniRule RuleBase
   (`RU364092`), consistent with the experimentally established six-TMS topology of
-  the CcmC family in *E. coli* [PMID:29518410 "The CcmC protein, comprised of six
-  TMDs, is necessary for heme delivery to CcmE"].
+  the CcmC family in *E. coli* [source: PMID:29518410 "The CcmC protein, comprised of six TMDs, is necessary for heme delivery to CcmE"].
 
 ## What CcmC does (System I cytochrome c biogenesis)
 
@@ -24,43 +23,29 @@ in a heme-dependent way.
 - The conserved periplasmic tryptophan-rich **WWD domain** of CcmC is the heme
   binding site: alanine substitutions of its invariant tryptophans perturb the heme
   spectrum and abolish heme binding and function
-  [PMID:20599545 "We conclude that the WWD domain and the conserved tryptophans that
-  define this superfamily directly interact with heme, forming the specific heme
-  binding site."].
+  [source: PMID:20599545 "We conclude that the WWD domain and the conserved tryptophans that define this superfamily directly interact with heme, forming the specific heme binding site."].
 - Heme is liganded by two external histidines of CcmC (His60/His184 in *E. coli*
   numbering); the double mutant binds no heme, co-purifies no CcmE and is
-  non-functional [PMID:20599545 "These results are consistent with His60 and His184
-  as axial ligands to the heme iron, at least one of which is required for stable
-  binding of heme."].
+  non-functional [source: PMID:20599545 "These results are consistent with His60 and His184 as axial ligands to the heme iron, at least one of which is required for stable binding of heme."].
 - CcmC is the protein that attaches heme to apoCcmE
-  [PMID:20599545 "CcmC is necessary to attach heme to apoCcmE; thus, it is sometimes
-  referred to as the holoCcmE synthase."].
+  [source: PMID:20599545 "CcmC is necessary to attach heme to apoCcmE; thus, it is sometimes referred to as the holoCcmE synthase."].
 - Release of holoCcmE from CcmC requires the ATPase CcmA with CcmB, i.e. the
   CcmA2B1C1 complex; in the absence of CcmA or CcmB a stable CcmC:heme:CcmE dead-end
-  complex accumulates [PMID:16824107 "In the absence of CcmA or CcmB, holo(haem)CcmE
-  binds to CcmC in a stable dead-end complex, indicating high affinity binding of
-  haem to CcmC."].
+  complex accumulates [source: PMID:16824107 "In the absence of CcmA or CcmB, holo(haem)CcmE binds to CcmC in a stable dead-end complex, indicating high affinity binding of haem to CcmC."].
 - Cysteine/heme crosslinking maps endogenous heme to the WWD domain and supports
-  trafficking of heme by CcmC [PMID:29518410 "We conclude that CcmC trafficks heme
-  via its WWD domain and propose the structural basis for stereochemical attachment
-  of heme."].
+  trafficking of heme by CcmC [source: PMID:29518410 "We conclude that CcmC trafficks heme via its WWD domain and propose the structural basis for stereochemical attachment of heme."].
 
 ### Is CcmC a heme *transmembrane transporter*?
 
 The historical name "heme exporter protein C" and the InterPro2GO mapping to
 `GO:0015232 heme transmembrane transporter activity` both assert an activity that
 the primary literature still treats as unproven. The route by which heme reaches the
-periplasmic WWD domain is explicitly open [PMID:20599545 "It is still unclear how
-heme travels to the CcmC WWD domain to interact with CcmE."], and no heme-binding
+periplasmic WWD domain is explicitly open [source: PMID:20599545 "It is still unclear how heme travels to the CcmC WWD domain to interact with CcmE."], and no heme-binding
 site within the membrane-spanning helices was found, in contrast to the System II
 protein CcsBA. The CcmABCD ABC complex hydrolyses ATP to *release holoCcmE*, not to
-pump heme [PMID:16824107 "This ABC transporter is composed of the ABC subunit CcmA,
-and two membrane proteins, CcmB and CcmC."; the abstract frames the ABC function as
-"required for release of the periplasmic haem chaperone CcmE"]. The 2018 review of
+pump heme [source: PMID:16824107 "This ABC transporter is composed of the ABC subunit CcmA, and two membrane proteins, CcmB and CcmC."] [source: PMID:16824107 "required for release of the periplasmic haem chaperone CcmE"] (the abstract frames the ABC function as). The 2018 review of
 the field still calls the step "putative heme transport through CcmC"
-[PMID:29518410 "In System I, composed of eight integral membrane proteins (CcmA–H),
-the first step in biogenesis involves putative heme transport through CcmC via the
-CcmABCD complex"]. The review therefore keeps the heme-binding and heme-trafficking
+[source: PMID:29518410 "In System I, composed of eight integral membrane proteins (CcmA–H), the first step in biogenesis involves putative heme transport through CcmC via the CcmABCD complex"]. The review therefore keeps the heme-binding and heme-trafficking
 claims and marks the transmembrane-transporter molecular function as an
 over-annotation rather than removing it outright.
 
@@ -72,8 +57,7 @@ P0ABM1, computed in `ccmC-bioinformatics/` and summarised in
 `ccmC-bioinformatics/RESULTS.md`, is gap-free from the N-terminus through residue
 184 at 58.8% identity and maps both axial histidines onto His60 and His184 *of
 Q8EK42*, with the WWD motif intact as `WWVWD` at Q8EK42 122-126
-[file:SHEON/ccmC/ccmC-bioinformatics/RESULTS.md "Both axial histidines are conserved
-and fall at the **same positions in Q8EK42**, His60 and His184."]. These are
+[source: file:SHEON/ccmC/ccmC-bioinformatics/RESULTS.md "Both axial histidines are conserved and fall at the **same positions in Q8EK42**, His60 and His184."]. These are
 positions in the reviewed sequence, established by that alignment, not the *E. coli*
 numbers carried across by assumption — they happen to coincide because the two
 proteins align without gaps over that span. The mutant phenotype below corroborates
@@ -84,13 +68,10 @@ protein.
 
 Marshall et al. 2006 used an MR-1 `CcmC−` mutant as the "no c-type cytochromes"
 control in the U(VI)-reduction experiments
-[PMID:16875436 "we evaluated a mutant lacking all functionally active c-type
-cytochromes"; "we used an S. oneidensis MR-1 mutant lacking the ability to
-covalently incorporate heme into nascent apocytochromes (CcmC"]. That mutant was
+[source: PMID:16875436 "we evaluated a mutant lacking all functionally active c-type cytochromes"] [source: PMID:16875436 "we used an S. oneidensis MR-1 mutant lacking the ability to covalently incorporate heme into nascent apocytochromes (CcmC"]. That mutant was
 the only strain that **abolished** U(VI) reduction; single and double outer-membrane
 cytochrome deletions only slowed it
-[PMID:16875436 "none of the mutants tested abolished the ability to reduce U(VI) as
-was seen with the CcmC"].
+[source: PMID:16875436 "none of the mutants tested abolished the ability to reduce U(VI) as was seen with the CcmC"].
 
 This is a maturation-pathway phenotype: the mutant lacks holo-cytochromes, so every
 c-type-cytochrome-dependent activity in the cell fails. It establishes that CcmC is
@@ -152,8 +133,7 @@ CcmC — and `catalase activity` is a molecular function, which a mutant phenoty
 cannot establish at all. The cited paper is moreover a biochemical study of System I
 CcmABC-mediated release of holoCcmE and does not report any of these
 *P. aeruginosa* phenotypes
-[PMID:16824107 "We have previously shown evidence that the system I pathway has a
-higher affinity for haem than system II for cytochrome c biogenesis."].
+[source: PMID:16824107 "We have previously shown evidence that the system I pathway has a higher affinity for haem than system II for cytochrome c biogenesis."].
 The cached record for PMID:16824107 is abstract-only (`full_text_available: false`)
 and its abstract names no organism at all — a case-insensitive search for
 `Escherichia`/`coli` in `publications/PMID_16824107.md` returns nothing — so no

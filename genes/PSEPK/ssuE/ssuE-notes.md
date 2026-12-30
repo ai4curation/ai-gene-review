@@ -4,15 +4,13 @@
 
 - Q88R97 is the reviewed PP_0236 SsuE-family NADPH-dependent FMN reductase at
   the start of the KT2440 `ssuEADCB` locus
-  [file:PSEPK/ssuE/ssuE-uniprot.txt, "Belongs to the SsuE family"].
+  [source: file:PSEPK/ssuE/ssuE-uniprot.txt "Belongs to the SsuE family"].
 - Purified E. coli SsuE P80644 is the explicit ISS comparator and directly
-  supplies reduced FMN to SsuD [PMID:10480865, "SsuE is the FMN reducing enzyme
-  providing SsuD with FMNH(2)"].
+  supplies reduced FMN to SsuD [source: PMID:10480865 "SsuE is the FMN reducing enzyme providing SsuD with FMNH(2)"].
 - P. putida S-313 genetics provides both positive pathway evidence and an
   essentiality caveat: SsuE was needed for arylsulfonate growth but was
   dispensable for tested aliphatic sulfonates, implying an alternative
-  reductase [PMID:10781557, "was needed for growth with arylsulfonates";
-  "suggesting that an alternative isozyme exists"]. This is why the reusable
+  reductase [source: PMID:10781557 "was needed for growth with arylsulfonates"] [source: PMID:10781557 "suggesting that an alternative isozyme exists"]. This is why the reusable
   module makes canonical SsuE-mediated FMNH2 supply optional while retaining
   the SsuD requirement for reduced FMN.
 

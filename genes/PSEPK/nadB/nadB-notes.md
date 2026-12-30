@@ -17,5 +17,4 @@
   oxidase reaction, and de novo NAD+ entry role. Its proposed physical
   NadB-NadA channeling and physiological fumarate acceptor use in KT2440 are
   ortholog-based hypotheses, not target observations, and were not converted
-  into annotations [file:PSEPK/nadB/nadB-deep-research-openscientist.md,
-  "The functional assignment for Q88MZ2 is a well-supported homology inference, not a direct measurement."].
+  into annotations [source: file:PSEPK/nadB/nadB-deep-research-openscientist.md "The functional assignment for Q88MZ2 is a well-supported homology inference, not a direct measurement."].

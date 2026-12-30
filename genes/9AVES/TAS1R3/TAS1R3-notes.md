@@ -25,33 +25,23 @@ Baldwin et al. 2014 Science, PMID:25146290 (full text cached,
 - Most vertebrates have three T1Rs; TAS1R2-TAS1R3 mediates sweet taste and
   TAS1R1-TAS1R3 mediates umami taste. Birds (including chickens, turkeys,
   zebra finches, and swifts) generally **lack TAS1R2** entirely
-  [PMID:25146290 "We failed to detect T1R2 in bird genomes, despite the
-  presence of flanking loci."].
+  [source: PMID:25146290 "We failed to detect T1R2 in bird genomes, despite the presence of flanking loci."].
 - In the hummingbird lineage specifically (studied via Anna's hummingbird,
   *Calypte anna*), the ancestral TAS1R1-TAS1R3 umami heterodimer was
   repurposed to detect carbohydrates instead of amino acids
-  [PMID:25146290 "Receptor expression studies revealed that the ancestral
-  umami receptor (the T1R1-T1R3 heterodimer) was repurposed in hummingbirds
-  to function as a carbohydrate receptor."].
+  [source: PMID:25146290 "Receptor expression studies revealed that the ancestral umami receptor (the T1R1-T1R3 heterodimer) was repurposed in hummingbirds to function as a carbohydrate receptor."].
 - Neither TAS1R1 nor TAS1R3 alone gave a ligand response in heterologous
   cells - only the co-expressed heterodimer did
-  [PMID:25146290 "Responses were not observed when T1R1 or T1R3 alone was
-  used, suggesting that hummingbird T1R1-T1R3 functions as an obligate
-  heterodimer."]. This means TAS1R3 cannot sensibly be annotated as an
+  [source: PMID:25146290 "Responses were not observed when T1R1 or T1R3 alone was used, suggesting that hummingbird T1R1-T1R3 functions as an obligate heterodimer."]. This means TAS1R3 cannot sensibly be annotated as an
   independently-functional receptor; its molecular activity is always
   exercised as part of the TAS1R1-TAS1R3 dimer.
 - Chicken/swift T1R1-T1R3 (which lack the hummingbird-specific
   substitutions) instead detect amino acids (alanine, serine), not sugars
-  [PMID:25146290 "cells expressing chicken or swift T1R1-T1R3 failed to
-  detect carbohydrates at any concentration tested and instead recognized
-  alanine and serine."]. Hummingbird T1R1-T1R3 retains only low-affinity
-  amino-acid responses [PMID:25146290 "Low-affinity responses were observed
-  to some amino acids, as with the human sweet receptor..."].
+  [source: PMID:25146290 "cells expressing chicken or swift T1R1-T1R3 failed to detect carbohydrates at any concentration tested and instead recognized alanine and serine."]. Hummingbird T1R1-T1R3 retains only low-affinity
+  amino-acid responses [source: PMID:25146290 "Low-affinity responses were observed to some amino acids, as with the human sweet receptor..."].
 - The sugar-response-conferring substitutions are concentrated in the TAS1R3
   Venus-flytrap domain (109-residue region; 19 key substitutions)
-  [PMID:25146290 "Reintroducing 109 amino acids (residues 158 to 266) of
-  hummingbird T1R3 into the chicken T1R3 venus flytrap domain restored
-  sucrose responses (chimera 2)."], with additional contributing
+  [source: PMID:25146290 "Reintroducing 109 amino acids (residues 158 to 266) of hummingbird T1R3 into the chicken T1R3 venus flytrap domain restored sucrose responses (chimera 2)."], with additional contributing
   substitutions in TAS1R1.
 - Receptor pharmacology (sugars/sugar-alcohols agonist; several human
   sweeteners inactive/aversive) matched taste behavior in both captive and

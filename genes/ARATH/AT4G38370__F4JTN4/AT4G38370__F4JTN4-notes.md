@@ -9,8 +9,7 @@ No ProtNLM file or prediction-evidence folder was opened.
 - F4JTN4 is the UniProt reference-proteome (UP000006548) entry for At4g38370, from the genome
   annotation (EMBL AEE86920.1, RefSeq NP_568040.1). It carries the locus's TAIR GO rows.
 - Its 225-residue sequence is identical to Q0WW53 (RIKEN cDNA entry), which is reviewed in
-  `genes/ARATH/AT4G38370/` [file:ARATH/AT4G38370__F4JTN4/AT4G38370__F4JTN4-bioinformatics/RESULTS.md
-  "- Identical sequences: True"]. Because the symbol folder is taken by Q0WW53, this entry uses the
+  `genes/ARATH/AT4G38370/` [source: file:ARATH/AT4G38370__F4JTN4/AT4G38370__F4JTN4-bioinformatics/RESULTS.md "- Identical sequences: True"]. Because the symbol folder is taken by Q0WW53, this entry uses the
   `<HOST>__<ACC>` convention, fetched with `just fetch-gene ARATH F4JTN4 --alias AT4G38370__F4JTN4`.
 - Because the sequences are identical, the catalytic-residue mapping made for Q0WW53
   (`genes/ARATH/AT4G38370/AT4G38370-bioinformatics/RESULTS-rereview.md`) applies residue for residue
@@ -21,9 +20,7 @@ No ProtNLM file or prediction-evidence folder was opened.
 - `just deep-research-falcon ARATH F4JTN4 --alias AT4G38370__F4JTN4 --fallback perplexity-lite`
   failed: falcon "Failed to authenticate", perplexity fallback HTTP 401 (quota exceeded). No
   deep-research file exists in this folder. The falcon report for the same locus in the Q0WW53
-  folder is used instead [file:ARATH/AT4G38370/AT4G38370-deep-research-falcon.md "Exact searches for
-  AT4G38370 and Q0WW53 did not identify a publication establishing its reaction, substrate, cellular
-  localization, physiological pathway, or mutant phenotype."].
+  folder is used instead [source: file:ARATH/AT4G38370/AT4G38370-deep-research-falcon.md "Exact searches for AT4G38370 and Q0WW53 did not identify a publication establishing its reaction, substrate, cellular localization, physiological pathway, or mutant phenotype."].
 - PubMed/Europe PMC rechecks (done for the Q0WW53 re-review on the same day) found no functional
   study of At4g38370, Q0WW53 or F4JTN4.
 

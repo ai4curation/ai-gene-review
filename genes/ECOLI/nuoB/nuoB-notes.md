@@ -9,17 +9,17 @@ and the UniProt record. Most cited complex I papers are cached abstract-only
 have full text.
 
 - NuoB is the complex I 20 kDa (PSST/NDUFS7) family subunit
-  [file:ECOLI/nuoB/nuoB-uniprot.txt "Belongs to the complex I 20 kDa subunit family."]
-  and binds one [4Fe-4S] cluster [file:ECOLI/nuoB/nuoB-uniprot.txt "Binds 1 [4Fe-4S] cluster."].
+  [source: file:ECOLI/nuoB/nuoB-uniprot.txt "Belongs to the complex I 20 kDa subunit family."]
+  and binds one [4Fe-4S] cluster [source: file:ECOLI/nuoB/nuoB-uniprot.txt "Binds 1 [4Fe-4S] cluster."].
 - Cluster N2 is on NuoB: Cys mutants lose activity and the N2 EPR signal
-  [PMID:12975362 "From this we conclude that the Fe/S cluster N2 is located on subunit NuoB."].
+  [source: PMID:12975362 "From this we conclude that the Fe/S cluster N2 is located on subunit NuoB."].
 - N2 is the terminal centre of the chain and is reduced in ~90 us
-  [PMID:18316732 "Center N2 is widely thought to donate electrons directly to ubiquinone."].
+  [source: PMID:18316732 "Center N2 is widely thought to donate electrons directly to ubiquinone."].
 - Conserved acidic residues near N2 are catalytically essential and linked to
-  redox-coupled protonation [PMID:16807239 "We discuss the possible participation of Glu(67) in a proton pathway coupled with the redox reaction of N2."].
-- Q-site lies between NuoD and NuoB [PMID:34308841 "The Q-binding site in complex I is formed at the end of a crevice between NuoD and NuoB subunits"].
+  redox-coupled protonation [source: PMID:16807239 "We discuss the possible participation of Glu(67) in a proton pathway coupled with the redox reaction of N2."].
+- Q-site lies between NuoD and NuoB [source: PMID:34308841 "The Q-binding site in complex I is formed at the end of a crevice between NuoD and NuoB subunits"].
   Quinone binding kept as non-core for NuoB (head group mostly coordinated by NuoD).
-- NDH-1 is electrogenic, distinct from NDH-2 [PMID:3122832 "an enzyme (NADH dh I) that reacts with deamino-NADH or NADH whose turnover leads to generation of a H+ electrochemical gradient"],
+- NDH-1 is electrogenic, distinct from NDH-2 [source: PMID:3122832 "an enzyme (NADH dh I) that reacts with deamino-NADH or NADH whose turnover leads to generation of a H+ electrochemical gradient"],
   so GO:0050136 (non-electrogenic) is REMOVEd.
 
 ## Decisions

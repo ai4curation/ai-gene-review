@@ -11,27 +11,20 @@
 
 ## Function
 
-- GluTR catalyses the first step of the C5 route: [PMID:12370189 "glutamyl-tRNA reductase
-  (GluTR, encoded by hemA) catalyzes the NADPH-dependent reduction of glutamyl-tRNA to
-  glutamate-1-semialdehyde"].
+- GluTR catalyses the first step of the C5 route: [source: PMID:12370189 "glutamyl-tRNA reductase (GluTR, encoded by hemA) catalyzes the NADPH-dependent reduction of glutamyl-tRNA to glutamate-1-semialdehyde"].
 - Mechanism: active-site Cys50 forms a thioester with tRNA-bound glutamate, reduced by NADPH;
-  without NADPH the enzyme acts as an esterase [PMID:12370189 "In the absence of NADPH, E. coli
-  GluTR exhibited substrate esterase activity"]. The esterase is a partial reaction of the
+  without NADPH the enzyme acts as an esterase [source: PMID:12370189 "In the absence of NADPH, E. coli GluTR exhibited substrate esterase activity"]. The esterase is a partial reaction of the
   same catalytic cycle, not a separate function.
-- hemA mutants are ALA auxotrophs [PMID:12370189 "Eight 5-aminolevulinic acid auxotrophic E.
-  coli hemA mutants were genetically selected"].
-- Substrate specificity for E. coli tRNA(Glu) [PMID:1990004 "E. coli Glu-tRNA(2Glu) is a good
-  substrate"].
+- hemA mutants are ALA auxotrophs [source: PMID:12370189 "Eight 5-aminolevulinic acid auxotrophic E. coli hemA mutants were genetically selected"].
+- Substrate specificity for E. coli tRNA(Glu) [source: PMID:1990004 "E. coli Glu-tRNA(2Glu) is a good substrate"].
 
 ## Quaternary structure and partner
 
-- Homodimer [PMID:12370189 "Soluble homodimeric E. coli GluTR"]. PMID:1990004 (the source of
+- Homodimer [source: PMID:12370189 "Soluble homodimeric E. coli GluTR"]. PMID:1990004 (the source of
   the GO:0042802 IDA row) reported an 85 kDa native enzyme it interpreted as monomeric; with a
   418-residue (about 46 kDa) HemA chain, the 85 kDa species fits the later homodimer
   assignment. Treated as homodimer evidence.
-- Complex with HemL (GSA-AM) for channeling of glutamate 1-semialdehyde [PMID:15757895
-  "Co-immunoprecipitation experiments using antibodies directed against E. coli GluTR and
-  GSA-AM demonstrated the physical interaction of both enzymes"]. Dimerization needed for
+- Complex with HemL (GSA-AM) for channeling of glutamate 1-semialdehyde [source: PMID:15757895 "Co-immunoprecipitation experiments using antibodies directed against E. coli GluTR and GSA-AM demonstrated the physical interaction of both enzymes"]. Dimerization needed for
   complex formation. No GO MF term captures "channeling partner"; the bare protein-binding row
   is removed per policy, the interaction is real.
 

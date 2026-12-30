@@ -18,9 +18,7 @@ of PSI.
 
 - PsaC structurally resembles 2[4Fe-4S] bacterial dicluster ferredoxins, but has
   two extra elements: an internal loop and a C-terminal extension that mediate
-  binding into the PSI complex [PMID:9463363 "This subunit resembles 2[4Fe-4S]
-  bacterial ferredoxins but contains two additional sequences: an internal loop and
-  a C-terminal extension."].
+  binding into the PSI complex [source: PMID:9463363 "This subunit resembles 2[4Fe-4S] bacterial ferredoxins but contains two additional sequences: an internal loop and a C-terminal extension."].
 - The 81-aa protein has two 4Fe-4S ferredoxin-type domains (residues ~2-31 and
   ~39-68). Eight cysteine residues coordinate the two clusters: cluster 1 (FB)
   ligated by Cys11, Cys14, Cys17, Cys58; cluster 2 (FA) ligated by Cys21, Cys48,
@@ -33,18 +31,13 @@ of PSI.
 ## PsaC is essential for PSI: insertional inactivation
 
 - The chloroplast `psaC` gene of C. reinhardtii was cloned; its deduced sequence is
-  highly conserved relative to higher plants and cyanobacteria [PMID:1712288 "The
-  deduced amino acid sequence is highly related to that of higher plants and
-  cyanobacteria."].
+  highly conserved relative to higher plants and cyanobacteria [source: PMID:1712288 "The deduced amino acid sequence is highly related to that of higher plants and cyanobacteria."].
 - Directed chloroplast transformation disrupting `psaC` with an aadA cassette gave
   transformants that "are unable to grow on minimal medium lacking acetate and are
   deficient in PSI activity" [PMID:1712288].
 - In `psaC` knockout cells, neither the PSI reaction center subunits nor the seven
   small PSI subunits accumulate stably; the reaction center subunits are made but
-  turn over rapidly [PMID:1712288 "neither PSI reaction center subunits nor the
-  seven small subunits belonging to PSI accumulate stably in the thylakoid
-  membranes of the transformants. Pulse-chase labeling ... shows that the PSI
-  reaction center subunits are synthesized normally but turn over rapidly"].
+  turn over rapidly [source: PMID:1712288 "neither PSI reaction center subunits nor the seven small subunits belonging to PSI accumulate stably in the thylakoid membranes of the transformants. Pulse-chase labeling ... shows that the PSI reaction center subunits are synthesized normally but turn over rapidly"].
 - Conclusion: "the iron sulfur binding protein encoded by the psaC gene is an
   essential component, both for photochemical activity and for stable assembly of
   PSI" [PMID:1712288].
@@ -57,30 +50,18 @@ of PSI.
   gave a 60-fold increase in ferredoxin affinity and faster, near-monophasic Fd
   reduction; mutations next to FA (V49I/K52T/R53Q, "FA2") only modestly decreased Fd
   affinity. "These data indicate that F(B) is the cluster interacting with Fd and
-  therefore the outermost iron-sulfur cluster of PSI." [PMID:10438510 "The
-  introduction of positively charged residues close to the F(B) cluster in the
-  FB(1) triple mutant ... results in a 60-fold increase of Fd affinity ... These
-  data indicate that F(B) is the cluster interacting with Fd and therefore the
-  outermost iron-sulfur cluster of PSI."].
+  therefore the outermost iron-sulfur cluster of PSI." [source: PMID:10438510 "The introduction of positively charged residues close to the F(B) cluster in the FB(1) triple mutant ... results in a 60-fold increase of Fd affinity ... These data indicate that F(B) is the cluster interacting with Fd and therefore the outermost iron-sulfur cluster of PSI."].
 - Lysine 35 in the PsaC internal loop is a key electrostatic interaction site with
   ferredoxin: K35T/K35D/K35E mutations "drastically affect electron transfer from
   PSI to Fd", and abolish chemical cross-linking of Fd to PsaC; the conservative
-  K35R change has no effect [PMID:9463363 "K35 is a main interaction site between
-  PsaC and ferredoxin (Fd) and ... it plays a key role in the electrostatic
-  interaction between Fd and PSI ... the mutations K35T, K35D and K35E drastically
-  affect electron transfer from PSI to Fd ... whereas the K35R change has no
-  effect"].
+  K35R change has no effect [source: PMID:9463363 "K35 is a main interaction site between PsaC and ferredoxin (Fd) and ... it plays a key role in the electrostatic interaction between Fd and PSI ... the mutations K35T, K35D and K35E drastically affect electron transfer from PSI to Fd ... whereas the K35R change has no effect"].
 - Cross-linking shows ferredoxin contacts not only PsaD and PsaE but also PsaC
-  [PMID:9463363 "Chemical cross-linking experiments show that Fd interacts not only
-  with PsaD and PsaE, but also with the PsaC subunit of PSI."].
+  [source: PMID:9463363 "Chemical cross-linking experiments show that Fd interacts not only with PsaD and PsaE, but also with the PsaC subunit of PSI."].
 - Mutations of K52/R53 near FA (K52S/R53A) can make FB preferentially photoreduced
   at low temperature (as in green sulfur bacterium Chlorobium), but room-temperature
   measurements show "electron transfer from PSI to ferredoxin proceeds at normal
   rates in the mutant" — i.e. the FA-region change did not block the FX->FA->FB->Fd
-  flow [PMID:8993322 "in contrast to wild type, FB is preferentially photoreduced in
-  this mutant ... room temperature optical measurements show that stable charge
-  separation still occurs and, surprisingly, that electron transfer from PSI to
-  ferredoxin proceeds at normal rates in the mutant."].
+  flow [source: PMID:8993322 "in contrast to wild type, FB is preferentially photoreduced in this mutant ... room temperature optical measurements show that stable charge separation still occurs and, surprisingly, that electron transfer from PSI to ferredoxin proceeds at normal rates in the mutant."].
 
 ## PSI overall reaction (UniProt / HAMAP MF_01303)
 

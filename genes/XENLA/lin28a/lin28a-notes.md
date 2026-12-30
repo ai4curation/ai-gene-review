@@ -8,33 +8,23 @@ Reviewed 2026-10-07 (claude-code).
 - Q8JHC4 = Xenbase lin28a.S (UniProt DR line `Xenbase; XB-GENE-866059; lin28a.S`), 195 aa, cold-shock domain
   (CSD) + two CCHC zinc knuckles; PANTHER PTHR46109:SF2 (Protein lin-28 homolog A). Paralog in frog:
   lin28b (Q8AVK2). X. tropicalis ortholog Q5EB47.
-- Cloned by Moss & Tang 2003 [PMID:12798299 "These homologues are characterized by the LIN-28 protein's
-  unusual pairing of RNA-binding motifs: a cold shock domain (CSD) and a pair of retroviral-type CCHC zinc
-  knuckles"]. Frog expression: "Expressed from mid-gastrula to the tadpole stage" (UniProt, ECO:0000269 from
+- Cloned by Moss & Tang 2003 [source: PMID:12798299 "These homologues are characterized by the LIN-28 protein's unusual pairing of RNA-binding motifs: a cold shock domain (CSD) and a pair of retroviral-type CCHC zinc knuckles"]. Frog expression: "Expressed from mid-gastrula to the tadpole stage" (UniProt, ECO:0000269 from
   PMID:12798299).
 - All GO annotations on Q8JHC4 are electronic or ISS/IBA; there are no experimental frog annotations.
 
 ## Molecular activity (mostly mammalian, by homology)
 
 - Human/mouse LIN28A binds the terminal loop of pre-let-7 (GGAG motif) and recruits TUT4 for
-  oligouridylation, which blocks Dicer [PMID:19703396 "Lin28 recruits TUT4 to pre-let-7 by recognizing a
-  tetra-nucleotide sequence motif (GGAG) in the terminal loop"]; [PMID:18951094 "The uridylated pre-let-7
-  (up-let-7) fails Dicer processing and undergoes degradation"]. Lin28 "selectively blocks the processing of
+  oligouridylation, which blocks Dicer [source: PMID:19703396 "Lin28 recruits TUT4 to pre-let-7 by recognizing a tetra-nucleotide sequence motif (GGAG) in the terminal loop"]; [source: PMID:18951094 "The uridylated pre-let-7 (up-let-7) fails Dicer processing and undergoes degradation"]. Lin28 "selectively blocks the processing of
   pri-let-7 miRNAs in embryonic cells" [PMID:18292307].
 - So Lin28 is a *negative regulator* of let-7 biogenesis, not a component of the processing machinery:
   "Lin28 as a negative regulator of miRNA biogenesis" [PMID:18292307].
-- Translational enhancer of specific mRNAs via RNA helicase A [PMID:21247876 "Lin28 may stimulate
-  translation by actively recruiting RHA to polysomes"].
+- Translational enhancer of specific mRNAs via RNA helicase A [source: PMID:21247876 "Lin28 may stimulate translation by actively recruiting RHA to polysomes"].
 - Localisation: cytoplasmic, mRNPs, P-bodies, stress granules; nuclear accumulation when RNA binding is lost
-  [PMID:17617744 "Lin28 is a conserved cytoplasmic protein"; "When both RNA-binding domains are mutated,
-  Lin28 accumulates in the nucleus, suggesting that it normally shuttles from nucleus to cytoplasm bound to
-  RNA"].
+  [source: PMID:17617744 "Lin28 is a conserved cytoplasmic protein"] [source: PMID:17617744 "When both RNA-binding domains are mutated, Lin28 accumulates in the nucleus, suggesting that it normally shuttles from nucleus to cytoplasm bound to RNA"].
 - **Frog-protein biochemistry (X. tropicalis lin28a, ortholog of Q8JHC4):** recombinant Xenopus lin28a binds
-  the let-7g and pre-mir-363 terminal loops with similar affinity, GGAG-dependent [PMID:26447465
-  "We demonstrate that lin28a binds to the terminal loop of pre-mir-363 with an affinity similar to that of
-  let-7, and that this high affinity interaction requires to conserved a GGAG motif"]. Lin28 knockdown
-  *reduces* mir-17~92/mir-106~363 family miRNAs [PMID:26447465 "Our data suggest a novel function for
-  amphibian lin28 proteins as positive regulators of mir-17∼92 family miRNAs"]. So in frog the activity is
+  the let-7g and pre-mir-363 terminal loops with similar affinity, GGAG-dependent [source: PMID:26447465 "We demonstrate that lin28a binds to the terminal loop of pre-mir-363 with an affinity similar to that of let-7, and that this high affinity interaction requires to conserved a GGAG motif"]. Lin28 knockdown
+  *reduces* mir-17~92/mir-106~363 family miRNAs [source: PMID:26447465 "Our data suggest a novel function for amphibian lin28 proteins as positive regulators of mir-17∼92 family miRNAs"]. So in frog the activity is
   pre-miRNA binding with sign-dependent outcome; MF = GO:0070883 pre-miRNA binding (NEW, ISS).
 
 ## Developmental roles in Xenopus

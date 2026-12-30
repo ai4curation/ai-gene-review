@@ -14,36 +14,36 @@ PMID:23142411 (RifI2). Most E. coli primary papers are cached abstract-only.
 ## Activity
 
 - Purified E. coli enzyme is a monomeric NADP-linked dehydrogenase
-  [PMID:3883995 "E. coli shikimate dehydrogenase is therefore a monomeric NADP-linked dehydrogenase."].
+  [source: PMID:3883995 "E. coli shikimate dehydrogenase is therefore a monomeric NADP-linked dehydrogenase."].
 - Structure of AroE with bound cofactor at 1.5 A; E. coli has two paralogs, NADP-specific
   AroE and YdiB (dual quinate/shikimate, NAD or NADP)
-  [PMID:12637497 "Escherichia coli expresses two shikimate dehydrogenase paralogs, the NADP-specific AroE and a putative enzyme YdiB."]
-  [PMID:12637497 "Structures of AroE and YdiB with bound cofactors were determined at 1.5 and 2.5 A resolution, respectively."]
-  [PMID:12637497 "Comparison of their dinucleotide-binding domains reveals the molecular basis for cofactor specificity."]
+  [source: PMID:12637497 "Escherichia coli expresses two shikimate dehydrogenase paralogs, the NADP-specific AroE and a putative enzyme YdiB."]
+  [source: PMID:12637497 "Structures of AroE and YdiB with bound cofactors were determined at 1.5 and 2.5 A resolution, respectively."]
+  [source: PMID:12637497 "Comparison of their dinucleotide-binding domains reveals the molecular basis for cofactor specificity."]
 - UniProt curated function (ECO:0000269 to PMID:12637497 and PMID:3883995): reversible NADPH-linked
   reduction of 3-dehydroshikimate to shikimate; no activity with NAD. Km 56 uM NADP, 65 uM shikimate.
 - Reaction is step 4 of the 7-step shikimate pathway (chorismate biosynthesis)
-  [PMID:12637497 "Shikimate dehydrogenase catalyzes the fourth step of the shikimate pathway, the essential route for the biosynthesis of aromatic compounds in plants and microorganisms."].
+  [source: PMID:12637497 "Shikimate dehydrogenase catalyzes the fourth step of the shikimate pathway, the essential route for the biosynthesis of aromatic compounds in plants and microorganisms."].
 - Family context: AroE is the archetype of a mechanistically conserved family with several
-  functional classes [PMID:25524738 "SDH is the archetypal member of a large protein family, which contains at least four additional functional classes with diverse metabolic roles."].
+  functional classes [source: PMID:25524738 "SDH is the archetypal member of a large protein family, which contains at least four additional functional classes with diverse metabolic roles."].
   YdiB is the catabolic quinate/shikimate paralog; AroE is the biosynthetic enzyme
-  [PMID:23142411 "The two most widespread members of the family, AroE and YdiB, function in amino acid biosynthesis and quinate catabolism, respectively."].
+  [source: PMID:23142411 "The two most widespread members of the family, AroE and YdiB, function in amino acid biosynthesis and quinate catabolism, respectively."].
 - Orthologous H. influenzae AroE structure: two domains, Rossmann-fold NADPH-binding domain
-  [PMID:12837789 "The molecule contains two domains, a catalytic domain with a novel open twisted alpha/beta motif and an NADPH binding domain with a typical Rossmann fold."].
+  [source: PMID:12837789 "The molecule contains two domains, a catalytic domain with a novel open twisted alpha/beta motif and an NADPH binding domain with a typical Rossmann fold."].
 
 ## In vivo role
 
 - Classic mutant mapping identified structural genes of the common (chorismate) pathway, aroE among them
-  [PMID:5326114 "Structural genes for five of the enzymes of the common pathway leading to chorismate and for the two enzymes converting chorismate to phenylpyruvate and p-hydroxyphenylpyruvate, respectively, were identified."].
+  [source: PMID:5326114 "Structural genes for five of the enzymes of the common pathway leading to chorismate and for the two enzymes converting chorismate to phenylpyruvate and p-hydroxyphenylpyruvate, respectively, were identified."].
 - aroE- strains accumulate the substrate 3-dehydroshikimate, i.e. the pathway is blocked at this step in vivo
-  [PMID:12363343 "3-dehydroshikimate (DHS, aroE(-))- and shikimate 3-phosphate (S3P, aroA(-))-producing E. coli strains"].
+  [source: PMID:12363343 "3-dehydroshikimate (DHS, aroE(-))- and shikimate 3-phosphate (S3P, aroA(-))-producing E. coli strains"].
 - YdiB cannot substitute physiologically: it is the catabolic quinate/shikimate enzyme, so AroE is
   the biosynthetic shikimate dehydrogenase of E. coli.
 
 ## Location
 
 - Detected in the soluble cytosolic fraction in a quantitative cytosol proteome of E. coli MC4100
-  [PMID:18304323 "The decision to only investigate the cytosol of E. coli, rather than a whole cell lysate, was a direct consequence of our intention to provide reliable concentration estimates of all identified proteins"].
+  [source: PMID:18304323 "The decision to only investigate the cytosol of E. coli, rather than a whole cell lysate, was a direct consequence of our intention to provide reliable concentration estimates of all identified proteins"].
   Soluble, no signal peptide or TM segment in the 272-residue sequence.
 
 ## Interactions

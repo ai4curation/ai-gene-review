@@ -6,7 +6,6 @@
 - Both molecular functions are retained as core because they represent
   distinct required roles in FAS-II elongation and cis-unsaturated fatty-acid
   synthesis
-  [file:PSEPK/fabA/fabA-uniprot.txt,
-  "Reaction=(2E)-decenoyl-[ACP] = (3Z)-decenoyl-[ACP];"].
+  [source: file:PSEPK/fabA/fabA-uniprot.txt "Reaction=(2E)-decenoyl-[ACP] = (3Z)-decenoyl-[ACP];"].
 - Cytoplasmic localization, fatty-acid biosynthesis, and unsaturated
   fatty-acid biosynthesis are accepted.

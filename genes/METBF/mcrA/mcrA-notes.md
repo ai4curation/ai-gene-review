@@ -11,15 +11,10 @@ from the UniProt-cited papers and PubMed searches for M. barkeri Fusaro physiolo
 ## Evidence
 
 - Crystal structure (PDB 1E6Y, 1.6 A): active site almost identical to Methanothermobacter
-  MCR; four of the five modified residues present [PMID:11023796 "four of the five
-  modified amino acid residues of MCR from M. thermoautotrophicum, namely a thiopeptide,
-  an S-methylcysteine, a 1-N-methylhistidine and a 5-methylarginine were also present"].
+  MCR; four of the five modified residues present [source: PMID:11023796 "four of the five modified amino acid residues of MCR from M. thermoautotrophicum, namely a thiopeptide, an S-methylcysteine, a 1-N-methylhistidine and a 5-methylarginine were also present"].
   The missing one is 2-methylglutamine.
-- Didehydroaspartate present [PMID:27467699 "in MCR of phylogenetically distantly related
-  Methanosarcina barkeri"].
-- Substrates: H2/CO2, methanol, acetate [PMID:11929975 "The mutant was unable to grow on
-  methanol/H(2)/CO(2), H(2)/CO(2), or acetate ... but showed wild-type growth rates with
-  methanol as sole substrate."] (wild type grows on all).
+- Didehydroaspartate present [source: PMID:27467699 "in MCR of phylogenetically distantly related Methanosarcina barkeri"].
+- Substrates: H2/CO2, methanol, acetate [source: PMID:11929975 "The mutant was unable to grow on methanol/H(2)/CO(2), H(2)/CO(2), or acetate ... but showed wild-type growth rates with methanol as sole substrate."] (wild type grows on all).
 - Residue comparison: Tyr444 (P11558 numbering, coenzyme M contact) is Phe464 here, as
   in M. acetivorans; otherwise conserved.
 

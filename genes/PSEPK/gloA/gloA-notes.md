@@ -21,7 +21,6 @@ supports the KT2440 assignment while preserving the locus caveat.
 The Q88GF8 record has both Ni2+ and Zn2+ COFACTOR blocks, whereas its
 PIRSR-derived residue features specify Zn2+ binding
 [file:PSEPK/gloA/gloA-uniprot.txt]. Bacterial GlxI proteins divide into
-Zn2+-activated and Ni2+-activated classes [PMID:25557363, "can be divided into
-two classes according to its metal activation profile"]. The generic metal-ion
+Zn2+-activated and Ni2+-activated classes [source: PMID:25557363 "can be divided into two classes according to its metal activation profile"]. The generic metal-ion
 binding annotation is therefore retained without choosing a physiological
 metal for Q88GF8.

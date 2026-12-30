@@ -11,9 +11,9 @@ genes/PSEAE/hutH, hutI and hutF, whose notes record a full-text reading of PMID:
   step II of histidine degradation, converting trans-urocanate to 4-imidazolone-5-propanoate
   (UniProt CC:CATALYTIC ACTIVITY and CC:COFACTOR, HAMAP-Rule MF_00577).
 - The first three pathway steps are HutH, HutU and HutI
-  [PMID:16475788 "The first three steps for the degradation of histidine include the action of HutH, HutU, and HutI to convert L-histidine to N-formimino-L-glutamate."].
+  [source: PMID:16475788 "The first three steps for the degradation of histidine include the action of HutH, HutU, and HutI to convert L-histidine to N-formimino-L-glutamate."].
 - Lessie and Neidhardt 1967 assay urocanase in P. aeruginosa and describe urocanase-deficient
-  mutants [PMID:4290562 "Urocanase-deficient bacteria formed enzymes I and IV constitutively; presumably they accumulate enough urocanate from the breakdown of endogenous histidine to induce formation of the pathway."].
+  mutants [source: PMID:4290562 "Urocanase-deficient bacteria formed enzymes I and IV constitutively; presumably they accumulate enough urocanate from the breakdown of endogenous histidine to induce formation of the pathway."].
   The hutI and hutF notes record that the full text has
   these mutants (a copy supplied by the user was read): "Its mutants are a urocanase-deficient strain, a histidine auxotroph and
   regulatory mutants with altered repression" (genes/PSEAE/hutI/hutI-notes.md).

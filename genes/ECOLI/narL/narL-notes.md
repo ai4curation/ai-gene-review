@@ -25,16 +25,11 @@
 ## Phosphorylation (receiver activity)
 
 - NarX autophosphorylates and transfers phosphate to NarL; NarX also
-  dephosphorylates NarL-P [PMID:8473280 "Incubation of the labeled NarX with
-  purified NarL resulted in the transient phosphorylation of NarL."].
+  dephosphorylates NarL-P [source: PMID:8473280 "Incubation of the labeled NarX with purified NarL resulted in the transient phosphorylation of NarL."].
 - Cytoplasmic domains of both NarX and NarQ phosphorylate NarL; NarQ transfers
   faster, NarX is the stronger phosphatase; NarL also autophosphorylates with
-  acetyl phosphate [PMID:8051011 "Each protein transferred its phosphoryl group
-  to purified NarL protein"; "NarL was autophosphorylated with acetyl phosphate
-  but not with ATP as a substrate"].
-- D59N is a recessive null [PMID:2066339 "This change, narL502(D59N), was a
-  recessive null allele, which is consistent with the hypothesis that NarL
-  requires phosphorylation for activation."].
+  acetyl phosphate [source: PMID:8051011 "Each protein transferred its phosphoryl group to purified NarL protein"] [source: PMID:8051011 "NarL was autophosphorylated with acetyl phosphate but not with ATP as a substrate"].
+- D59N is a recessive null [source: PMID:2066339 "This change, narL502(D59N), was a recessive null allele, which is consistent with the hypothesis that NarL requires phosphorylation for activation."].
 - Genetics: narX narQ double mutants lose all nitrate regulation, and all
   regulation requires narL [PMID:1508040].
 - Conclusion: GO:0000156 phosphorelay response regulator activity is well

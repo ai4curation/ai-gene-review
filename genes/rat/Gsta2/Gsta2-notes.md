@@ -9,11 +9,8 @@ This paper is often read as evidence that Gsta2 detoxifies bromobenzene metaboli
 opposite direction of causality: GSTA1/GSTA2 are *targets* of arylation, not catalysts acting on
 bromobenzene metabolites. The GST here was simply an abundant hepatic protein recovered on a
 GSH-agarose column.
-- [PMID:17112229 "Here we report that treatment of rats with bromobenzene results in the site-specific
-  modification of Cys-111 in cytosolic glutathione transferase subunits A1 and A2 by bromobenzoquinone."]
-- [PMID:17112229 "although the effect of Cys-111 alkylation on the activity of GSTA1 and A2 is not known,
-  the distance from this residue to the active site suggests that its modification would not be likely to
-  affect catalysis adversely"]
+- [source: PMID:17112229 "Here we report that treatment of rats with bromobenzene results in the site-specific modification of Cys-111 in cytosolic glutathione transferase subunits A1 and A2 by bromobenzoquinone."]
+- [source: PMID:17112229 "although the effect of Cys-111 alkylation on the activity of GSTA1 and A2 is not known, the distance from this residue to the active site suggests that its modification would not be likely to affect catalysis adversely"]
 
 Neither UniProtKB:P04903 nor this paper establishes GSTA2-catalysed conjugation of bromobenzene-derived
 epoxides or quinones, so `description` and `core_functions[0]` state the adduction finding rather than a
@@ -61,9 +58,9 @@ protein and states the effect on activity "is not known".
 
 **Actions.**
 - Mouse Gsta2-donor rows: PENDING -> same action as their mouse Gsta1-donor siblings (GST activity ACCEPT; cytosol KEEP_AS_NON_CORE; mitochondrion, response to bacterium, response to stilbenoid MARK_AS_OVER_ANNOTATED). The MGI:MGI:95863 `propagation_review.source_entities` entries that had been written on the sibling rows were moved to the new rows, so each row now carries only its own donor.
-- Cytosol ISO from human GSTA2: PENDING -> KEEP_AS_NON_CORE (location confirmed for rat GSTA2 [PMID:17112229 "site-specific modification of Cys-111 in cytosolic glutathione transferase subunits A1 and A2 by bromobenzoquinone"]).
-- GO:0047066 ISS from human GSTA2: PENDING -> KEEP_AS_NON_CORE. Donor activity is measured [PMID:10395737 "the catalytic efficiency of hGSTA2-2 for PC-hydroperoxide and PE-hydroperoxide was 317.5 and 353 s-1 mM-1, respectively"]; not measured on rat GSTA2, and secondary to conjugation. PMID:10395737 was fetched and added to references.
-- GO:0098869 IEA: PENDING -> KEEP_AS_NON_CORE, following GO:0047066 [PMID:10395737 "the alpha-class GSTs contribute a major portion of GPx activity toward lipid hydroperoxides in human liver"].
+- Cytosol ISO from human GSTA2: PENDING -> KEEP_AS_NON_CORE (location confirmed for rat GSTA2 [source: PMID:17112229 "site-specific modification of Cys-111 in cytosolic glutathione transferase subunits A1 and A2 by bromobenzoquinone"]).
+- GO:0047066 ISS from human GSTA2: PENDING -> KEEP_AS_NON_CORE. Donor activity is measured [source: PMID:10395737 "the catalytic efficiency of hGSTA2-2 for PC-hydroperoxide and PE-hydroperoxide was 317.5 and 353 s-1 mM-1, respectively"]; not measured on rat GSTA2, and secondary to conjugation. PMID:10395737 was fetched and added to references.
+- GO:0098869 IEA: PENDING -> KEEP_AS_NON_CORE, following GO:0047066 [source: PMID:10395737 "the alpha-class GSTs contribute a major portion of GPx activity toward lipid hydroperoxides in human liver"].
 - No action changed on existing rows. Donors are now named on the cytosol, GST ISO and GST ISS (mouse Gsta2, P10648) siblings; IDA rows from PMID:17112229 now quote the Cys-111/cytosolic A1/A2 sentence rather than a background sentence; UniProt FUNCTION / SUBCELLULAR LOCATION lines added as positive support.
 
 **Open questions.** Has selenium-independent peroxidase activity toward phospholipid hydroperoxides been measured for purified rat GST A2-2 (Ya2 homodimer)? Which mouse alpha-class gene is the true one-to-one orthologue of rat Gsta2 (both mouse Gsta1 and Gsta2 donate ISO rows)?

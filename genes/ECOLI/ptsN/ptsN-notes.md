@@ -64,14 +64,8 @@ The following is the incoming review journal; current target-specific adjudicati
 
 ## Findings
 
-- Dephosphorylated IIA(Ntr) binds TrkA and limits K+ accumulation [PMID:17289841
-  "We demonstrate that dephosphorylated EIIA(Ntr), but not its phosphorylated form,
-  forms a tight complex with TrkA that inhibits the accumulation of high
-  intracellular concentrations of K(+)."].
-- IIA(Ntr) binds KdpD and stimulates its kinase activity [PMID:19400808 "Two-hybrid
-  data and biochemical analysis revealed that IIA(Ntr) interacts with sensor kinase
-  KdpD and stimulates kinase activity, resulting in increased levels of
-  phosphorylated response regulator KdpE."].
+- Dephosphorylated IIA(Ntr) binds TrkA and limits K+ accumulation [source: PMID:17289841 "We demonstrate that dephosphorylated EIIA(Ntr), but not its phosphorylated form, forms a tight complex with TrkA that inhibits the accumulation of high intracellular concentrations of K(+)."].
+- IIA(Ntr) binds KdpD and stimulates its kinase activity [source: PMID:19400808 "Two-hybrid data and biochemical analysis revealed that IIA(Ntr) interacts with sensor kinase KdpD and stimulates kinase activity, resulting in increased levels of phosphorylated response regulator KdpE."].
 - In P. putida the PtsN-KdpD interaction represses kdpFABC (PMID:26224366, see the
   PSEPK ptsN review), so the direction of KdpD regulation is lineage-dependent.
 
@@ -114,14 +108,8 @@ Remove the obsolete cross-species BP contrast from the GO:0008982 MF reason. Thi
 
 ## Findings
 
-- Dephosphorylated IIA(Ntr) binds TrkA and limits K+ accumulation [PMID:17289841
-  "We demonstrate that dephosphorylated EIIA(Ntr), but not its phosphorylated form,
-  forms a tight complex with TrkA that inhibits the accumulation of high
-  intracellular concentrations of K(+)."].
-- IIA(Ntr) binds KdpD and stimulates its kinase activity [PMID:19400808 "Two-hybrid
-  data and biochemical analysis revealed that IIA(Ntr) interacts with sensor kinase
-  KdpD and stimulates kinase activity, resulting in increased levels of
-  phosphorylated response regulator KdpE."].
+- Dephosphorylated IIA(Ntr) binds TrkA and limits K+ accumulation [source: PMID:17289841 "We demonstrate that dephosphorylated EIIA(Ntr), but not its phosphorylated form, forms a tight complex with TrkA that inhibits the accumulation of high intracellular concentrations of K(+)."].
+- IIA(Ntr) binds KdpD and stimulates its kinase activity [source: PMID:19400808 "Two-hybrid data and biochemical analysis revealed that IIA(Ntr) interacts with sensor kinase KdpD and stimulates kinase activity, resulting in increased levels of phosphorylated response regulator KdpE."].
 - In P. putida the PtsN-KdpD interaction represses kdpFABC (PMID:26224366, see the
   PSEPK ptsN review), so the direction of KdpD regulation is lineage-dependent.
 

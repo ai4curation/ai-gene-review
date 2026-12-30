@@ -8,8 +8,7 @@
 - A 2026 *Microbiology Spectrum* paper directly deleted `CYB5` in the
   azole-resistant ISTB218 clinical strain and tied CgCyb5 to ergosterol
   abundance, methylated-sterol accumulation and azole tolerance under
-  fluconazole stress [PMID:41891695, "required for 14-demethylation of
-  lanosterol and 22-desaturation of episterol"].
+  fluconazole stress [source: PMID:41891695 "required for 14-demethylation of lanosterol and 22-desaturation of episterol"].
 - CGD still carries root ND rows for cellular component and biological process.
   The biological-process row is stale because the 2026 paper identifies the
   ergosterol-biosynthesis role in *N. glabratus* itself. The

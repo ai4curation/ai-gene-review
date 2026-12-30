@@ -12,11 +12,11 @@ nine `FT BINDING` features, and NCBIfam `TIGR00565 trpE_proteo`.
 *P. aeruginosa* has **two** anthranilate synthase gene pairs, and PMID:2153661 is the paper
 that separated them:
 
-`[PMID:2153661 "One anthranilate synthase enzyme participates in tryptophan synthesis; its genes are designated trpE and trpG."]`
-`[PMID:2153661 "The other anthranilate synthase enzyme, encoded by phnA and phnB, participates in the synthesis of pyocyanin, the characteristic phenazine pigment of the organism."]`
+[source: PMID:2153661 "One anthranilate synthase enzyme participates in tryptophan synthesis; its genes are designated trpE and trpG."]
+[source: PMID:2153661 "The other anthranilate synthase enzyme, encoded by phnA and phnB, participates in the synthesis of pyocyanin, the characteristic phenazine pigment of the organism."]
 
 PhnA is the large alpha (catalytic) subunit:
-`[file:PSEAE/phnA/phnA-uniprot.txt "Heterotetramer consisting of two non-identical subunits: a beta subunit (PhnB) and a large alpha subunit (PhnA)."]`
+[source: file:PSEAE/phnA/phnA-uniprot.txt "Heterotetramer consisting of two non-identical subunits: a beta subunit (PhnB) and a large alpha subunit (PhnA)."]
 
 The curated `FUNCTION` sets out the division of labour: PhnB supplies the glutamine
 amidotransferase half-reaction generating ammonia, and the second step — ammonia plus
@@ -36,21 +36,21 @@ This is **not** a paralog-confusion claim, and it would be wrong to frame it as 
 paper's title is about the *interchangeability* of the two enzymes, and the capability is
 real in both directions:
 
-- `[PMID:2153661 "The cloned phnA phnB gene pair complements trpE and trpE(G) mutants of Escherichia coli."]`
+- [source: PMID:2153661 "The cloned phnA phnB gene pair complements trpE and trpE(G) mutants of Escherichia coli."]
 - a `trpE` deletion reverts to prototrophy at 10⁻⁵–10⁻⁶, and
-  `[PMID:2153661 "revertants is not feedback inhibited by tryptophan, suggesting that it arises from PhnAB."]`
-- conversely `[PMID:2153661 "the trpE trpG gene products are capable of providing some anthranilate for pyocyanin synthesis"]`
+  [source: PMID:2153661 "revertants is not feedback inhibited by tryptophan, suggesting that it arises from PhnAB."]
+- conversely [source: PMID:2153661 "the trpE trpG gene products are capable of providing some anthranilate for pyocyanin synthesis"]
 
 So PhnAB *can* make anthranilate for tryptophan. What settles the annotation is whether it
 *does*, and two curated results say it does not:
 
-- `[file:PSEAE/phnA/phnA-uniprot.txt "Double phnA-phnB deletions are tryptophan prototrophs; they make less PQS"]`
+- [source: file:PSEAE/phnA/phnA-uniprot.txt "Double phnA-phnB deletions are tryptophan prototrophs; they make less PQS"]
   — removing both genes leaves tryptophan synthesis intact (`ECO:0000269|PubMed:23449919`).
-- Deleting `trpE` instead gives `[PMID:2153661 "This resulted in tryptophan auxotrophy"]` —
+- Deleting `trpE` instead gives [source: PMID:2153661 "This resulted in tryptophan auxotrophy"] —
   PhnAB does not cover for it at wild-type expression.
 
 The reason it cannot is on the record:
-`[file:PSEAE/phnA/phnA-uniprot.txt "PhnAB is not feedback inhibited by tryptophan."]` — PhnAB
+[source: file:PSEAE/phnA/phnA-uniprot.txt "PhnAB is not feedback inhibited by tryptophan."] — PhnAB
 sits outside tryptophan's regulatory circuit, which is exactly why it serves a separate,
 signal-molecule pathway and why only derepressed revertants press it into tryptophan service.
 
@@ -63,12 +63,12 @@ exactly that.
 ## `GO:0002047` phenazine biosynthetic process is accepted, with the mechanism flagged
 
 Accepted. The paper asserts participation directly (quoted above), and the genetics are
-strong: `[file:PSEAE/phnA/phnA-uniprot.txt "Disruption of phnA alone yields 22-34% pyocyanine."]`,
+strong: [source: file:PSEAE/phnA/phnA-uniprot.txt "Disruption of phnA alone yields 22-34% pyocyanine."],
 while the double `trpE`-`phnA` disruption `does not make pyocyanine`.
 
 One nuance is recorded rather than acted on. The curated `FUNCTION` describes the route as
 anthranilate →
-`[file:PSEAE/phnA/phnA-uniprot.txt "a precursor for Pseudomonas quinolone signal"]` → PQS,
+[source: file:PSEAE/phnA/phnA-uniprot.txt "a precursor for Pseudomonas quinolone signal"] → PQS,
 which then induces the pyocyanin biosynthetic genes. If that induction step is the whole
 story, PhnA's contribution to phenazine synthesis is regulatory rather than biosynthetic, and
 a regulation term would fit better than `involved_in`. But the 1990 curator read the full

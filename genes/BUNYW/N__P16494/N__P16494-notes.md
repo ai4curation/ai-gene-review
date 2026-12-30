@@ -37,8 +37,7 @@ annotation worksheet could be consulted (2026-10-29).
 virus that makes no NSs: "The generation of viruses lacking the NSs gene shows
 conclusively that the product is not essential for replication in either cultured
 cells or in mice, and thus NSs can be designated as an accessory protein"
-[PMID:11209062 "shows conclusively that the product is not essential for replication in either cultured
- cells or in mice, and thus NSs can be designated as an accessory protein"].
+[source: PMID:11209062 "shows conclusively that the product is not essential for replication in either cultured cells or in mice, and thus NSs can be designated as an accessory protein"].
 Attenuation in mice: "Eleven of the 12
  mice inoculated i.c. with wt BUN were dead or moribund and had to be
  killed by 4 days after infection, whereas most of the mice inoculated

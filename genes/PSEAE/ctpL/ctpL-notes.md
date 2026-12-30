@@ -20,14 +20,14 @@ is cached.
 
 - Pi chemoreceptor. The ctpL mutant fails to respond to low (0.01 mM) Pi, and the ctpH
   ctpL double mutant is defective in Pi taxis at all concentrations
-  [PMID:10852870 "Conversely, the ctpL single mutant could not respond to P(i) at the concentration of 0.01 mM."];
-  [PMID:10852870 "The ctpH ctpL double mutant was defective in P(i) taxis at any concentration ranging from 0.01 to 10 mM."].
+  [source: PMID:10852870 "Conversely, the ctpL single mutant could not respond to P(i) at the concentration of 0.01 mM."];
+  [source: PMID:10852870 "The ctpH ctpL double mutant was defective in P(i) taxis at any concentration ranging from 0.01 to 10 mM."].
 - Indirect sensing. CtpL does not bind Pi directly; the Pi-loaded periplasmic binding
   protein PstS binds CtpL and stimulates it
-  [PMID:27353565 "We demonstrate that the ligand binding domain (LBD) of CtpH but not CtpL binds Pi directly."];
-  [PMID:27353565 "We identify the periplasmic ligand binding protein PstS as the protein that binds in its Pi loaded state to CtpL, resulting in receptor stimulation."].
+  [source: PMID:27353565 "We demonstrate that the ligand binding domain (LBD) of CtpH but not CtpL binds Pi directly."];
+  [source: PMID:27353565 "We identify the periplasmic ligand binding protein PstS as the protein that binds in its Pi loaded state to CtpL, resulting in receptor stimulation."].
 - Also the 4-chloroaniline / catechol chemoreceptor (screen of all 26 MCP mutants)
-  [PMID:24038698 "CtpL, a chromosomally encoded chemoreceptor, was responsible for the positive chemotactic response toward 4CA."].
+  [source: PMID:24038698 "CtpL, a chromosomally encoded chemoreceptor, was responsible for the positive chemotactic response toward 4CA."].
 
 ## Annotation decisions
 

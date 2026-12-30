@@ -17,9 +17,9 @@
 ## Function
 
 - GPI-anchored heparan sulfate proteoglycan [human UniProt "Cell membrane {ECO:0000269|PubMed:14610063}; Lipid-anchor, GPI-anchor"].
-- Wnt: [PMID:24496449 "GPC3 stimulates HCC growth by promoting canonical Wnt signaling."]; [human UniProt "Positively regulates the canonical Wnt signaling pathway by binding to the Wnt receptor Frizzled"].
+- Wnt: [source: PMID:24496449 "GPC3 stimulates HCC growth by promoting canonical Wnt signaling."]; [human UniProt "Positively regulates the canonical Wnt signaling pathway by binding to the Wnt receptor Frizzled"].
 - Hedgehog: [human UniProt "Negatively regulates the hedgehog signaling pathway when attached via the GPI-anchor to the cell surface by competing with the hedgehog receptor PTC1 for binding to hedgehog proteins"] (by similarity to mouse).
-- Processing: [PMID:14610063 "This processing is essential for GPC3 modulating Wnt"]; cell movements [PMID:14610063 "for supporting embryonic cell movements"].
+- Processing: [source: PMID:14610063 "This processing is essential for GPC3 modulating Wnt"]; cell movements [source: PMID:14610063 "for supporting embryonic cell movements"].
 - Shedding: [human UniProt "leading to its shedding from the cell surface"].
 
 ## Review decisions (summary)
@@ -38,7 +38,7 @@ ProtNLM2 output was not opened or used. Everything below comes from the UniProt/
 - `just deep-research-falcon EQUAS GPC3 --fallback perplexity-lite` failed: falcon returned "Failed to authenticate" and perplexity-lite returned HTTP 401 (insufficient quota). No deep-research file was produced. The review relies on the cached literature listed below.
 
 ### Identity of the benchmark accession (gene-model problem)
-- A0A9L0J2B1 (565 aa) is an **alternative-first-exon model** of donkey GPC3 (Ensembl transcript ENSEAST00005057340, gene ENSEASG00005018489). Its residues 1-43 (MSFQFAPGGCYGHARVFDCQMVMMMEARMFIFWPRFWKGTPNK) are not homologous to human P51654 1-58, and the human signal peptide (P51654 SIGNAL 1..24) is absent. From donkey 44 / human 59 (GSDLQVCLPK) onward the two are 502/522 identical (96.17%) [file:EQUAS/GPC3/GPC3-bioinformatics/RESULTS-rereview.md "Human signal peptide present verbatim in donkey: False"].
+- A0A9L0J2B1 (565 aa) is an **alternative-first-exon model** of donkey GPC3 (Ensembl transcript ENSEAST00005057340, gene ENSEASG00005018489). Its residues 1-43 (MSFQFAPGGCYGHARVFDCQMVMMMEARMFIFWPRFWKGTPNK) are not homologous to human P51654 1-58, and the human signal peptide (P51654 SIGNAL 1..24) is absent. From donkey 44 / human 59 (GSDLQVCLPK) onward the two are 502/522 identical (96.17%) [source: file:EQUAS/GPC3/GPC3-bioinformatics/RESULTS-rereview.md "Human signal peptide present verbatim in donkey: False"].
 - The 92.61% figure in the earlier `RESULTS.md` includes the non-homologous N-terminus forced into register. The site-conservation conclusions there still hold.
 - The canonical donkey GPC3 product is **A0A9L0JGR2** (580 aa, ENSEAST00005069329). It has a human-like signal peptide and is the GPC3 entry in the UniProt one-protein-per-gene reference proteome (UP000694387). The Ensembl canonical transcript ENSEAST00005080949 (A0A9L0J383, 611 aa) has the same signal peptide plus a 31-residue net insertion. Horse A0A3Q2GY79 has the same divergent N-terminus as A0A9L0J2B1.
 - Consequence: the secretory-pathway annotations (plasma membrane, cell surface, GPI-anchored HSPG, Frizzled binding via HS chains) describe the canonical product of the gene. They are not established for this transcript model as such. I kept the gene-level actions and recorded the caveat in the review rows and in a suggested question.
@@ -51,10 +51,10 @@ ProtNLM2 output was not opened or used. Everything below comes from the UniProt/
 - No PANTHER family review (`PTHR10822-review.yaml`) exists, so there is no subfamily-placement disagreement to report.
 
 ### Literature used (cached)
-- PMID:18477453 (abstract only): [PMID:18477453 "GPC3 interacts with high affinity with Hedgehog but not with its receptor, Patched, and that GPC3 competes with Patched for Hedgehog binding"]; [PMID:18477453 "GPC3 induces Hedgehog endocytosis and degradation"]. Newly cached and cited.
+- PMID:18477453 (abstract only): [source: PMID:18477453 "GPC3 interacts with high affinity with Hedgehog but not with its receptor, Patched, and that GPC3 competes with Patched for Hedgehog binding"]; [source: PMID:18477453 "GPC3 induces Hedgehog endocytosis and degradation"]. Newly cached and cited.
 - PMID:19590577 (abstract): Gpc3-null overgrowth is partly Ihh-dependent. Newly cached and cited.
-- PMID:24496449 (abstract): [PMID:24496449 "GPC3 and Frizzled interact directly through the glycosaminoglycan chains of GPC3"].
-- PMID:14610063 (full text): convertase processing; zebrafish morphant gastrulation defects; and [PMID:14610063 "increasing the amount of wild-type GPC3 repressed Wnt1-mediated pTOPFLASH activation in a dose-dependent manner"]. The sign of the canonical Wnt effect is therefore context-dependent.
+- PMID:24496449 (abstract): [source: PMID:24496449 "GPC3 and Frizzled interact directly through the glycosaminoglycan chains of GPC3"].
+- PMID:14610063 (full text): convertase processing; zebrafish morphant gastrulation defects; and [source: PMID:14610063 "increasing the amount of wild-type GPC3 repressed Wnt1-mediated pTOPFLASH activation in a dose-dependent manner"]. The sign of the canonical Wnt effect is therefore context-dependent.
 
 ### Changes to the review
 - Description: rewritten to state the gene-model identity (alternative first exon, no signal peptide, canonical = A0A9L0JGR2).

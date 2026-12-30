@@ -11,22 +11,17 @@ manual literature review built from the UniProt record and primary papers cached
 - CEN1 is TgCentrin1, UniProt reviewed accession A0A125YHX7, a 169 aa EF-hand protein
   with four predicted EF-hands.
 - Direct in vitro NMR and ITC assays showed that only the N-terminal pair binds calcium:
-  [PMID:32759683 "TgCEN1 binds two Ca2+ ions through its N-terminal domain composed of
-  EF-1 and EF-2 with high/medium affinity"].
+  [source: PMID:32759683 "TgCEN1 binds two Ca2+ ions through its N-terminal domain composed of EF-1 and EF-2 with high/medium affinity"].
 - Biophysical assays showed calcium-dependent self-association:
-  [PMID:34114596 "the self-assembly process of TgCEN1 depends on different
-  physicochemical factors, including Ca2+ concentration, temperature, and protein
-  concentration"].
+  [source: PMID:34114596 "the self-assembly process of TgCEN1 depends on different physicochemical factors, including Ca2+ concentration, temperature, and protein concentration"].
 - TgCEN1 binds synthetic repeats from the outer-core centrosomal partner TgSFI1:
-  [PMID:36009009 "Overall, our data indicate that the repeats in TgSFI1 constitute
-  binding sites for TgCEN1"].
+  [source: PMID:36009009 "Overall, our data indicate that the repeats in TgSFI1 constitute binding sites for TgCEN1"].
 
 ### Localization and biological role
 
 - The T. gondii centrosome is bipartite. TgCentrin1 labels the distal outer core, while
   an inner core with CEP250-like proteins sits closer to the nucleus. TgSFI1 is an
-  outer-core partner: [PMID:25734885 "TgSfi1 (red), exclusively co-localized with
-  TgCentrin1 (green) in the outer centrosomal core"].
+  outer-core partner: [source: PMID:25734885 "TgSfi1 (red), exclusively co-localized with TgCentrin1 (green) in the outer centrosomal core"].
 - Loss of the outer core through a temperature-sensitive TgSFI1 mutant blocks budding
   and yields amplified inner cores, but the paper perturbed SFI1 rather than CEN1
   directly. That is enough for the centrosome component annotation and for the CEN1-SFI1

@@ -38,16 +38,13 @@ data into a stress role. Two refinements:
   as are the tRNA-contact residues N111 and R201 and the subfamily
   signature residues R314 and R317 (K198 -> R). Identity to E. coli DusA is 53.1%
   over 311 aligned columns (`dusA-bioinformatics/RESULTS.md`).
-- E. coli DusA is the U20/U20a enzyme [PMID:29294097 "DusC and DusB are mono-site
-  specific flavoenzymes involved in D16 and D17 biosynthesis, respectively, while
-  DusA is a U20/U20a bi-site specific enzyme"]. COG0042 genes were first shown to be
+- E. coli DusA is the U20/U20a enzyme [source: PMID:29294097 "DusC and DusB are mono-site specific flavoenzymes involved in D16 and D17 biosynthesis, respectively, while DusA is a U20/U20a bi-site specific enzyme"]. COG0042 genes were first shown to be
   the tRNA dihydrouridine synthases by E. coli deletions [PMID:11983710].
 - FMN cofactor and catalytic Cys from Thermus Dus (the D20/D20a enzyme)-tRNA
-  structures [PMID:22123979 "C5 of the U20 uracil ring is covalently cross linked to
-  the thiol group of Cys93"].
+  structures [source: PMID:22123979 "C5 of the U20 uracil ring is covalently cross linked to the thiol group of Cys93"].
 - The tRNA orientation is set by subfamily "binding signatures" [PMID:25902496].
 - In E. coli, DusA is the most active Dus in vivo and in vitro and uses NADPH
-  [PMID:39460624 "revealing DusA as the most active enzyme, followed by DusB"]. It
+  [source: PMID:39460624 "revealing DusA as the most active enzyme, followed by DusB"]. It
   binds tRNA in two steps and enhances translation at specific codons [PMID:42080256].
 - Brucella ovis DusA (BOV_RS04255, 56.4% identity per the dashboard's PaperBLAST
   panel; same order Hyphomicrobiales) is
@@ -68,8 +65,7 @@ data into a stress role. Two refinements:
 - The extensions in the two strains differ. In USDA1810 a tyrosine
   recombinase/integrase (CN234_RS21645) meets dusA 5'-to-5'. This is the
   dusA-associated integrase island architecture, in which the island supplies a new
-  dusA 5' end [PMID:25883135 "The 5′ portion of the dusA gene affected by the
-  integration is replaced by a new 5′ end (white) provided by the GEI"].
+  dusA 5' end [source: PMID:25883135 "The 5′ portion of the dusA gene affected by the integration is replaced by a new 5′ end (white) provided by the GEI"].
   Sinorhizobium fredii USDA 257 is among the genomes with such islands (same paper).
 
 ## Fitness data (from the dashboard; Fitness Browser not reachable from here)

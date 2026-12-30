@@ -58,21 +58,18 @@ carries an explicit `reason` alongside its summary.
 
 - The four IBA rows are argued on node placement rather than donor count, per the IBA policy.
   The node is PANTHER:PTN001211870; the activity behind it was measured on purified ortholog
-  enzymes [PMID:11882650 "homotetramers with NADPH-linked reductase activity for alpha-dicarbonyl
-  compounds, catalyzed the oxidoreduction between xylitol and l-xylulose"], and the zebrafish
+  enzymes [source: PMID:11882650 "homotetramers with NADPH-linked reductase activity for alpha-dicarbonyl compounds, catalyzed the oxidoreduction between xylitol and l-xylulose"], and the zebrafish
   protein sits inside the clade that inherited it - gap-free alignment to human DCXR over 244
   residues with 169 identities and the catalytic positions retained (dcxr-bioinformatics/RESULTS.md).
   Absence of a zebrafish assay is not evidence of divergence.
 - GO:0006006 glucose metabolic process stays non-core with the indirection spelled out: the
   enzyme acts on L-xylulose, not on glucose, and reaches glucose metabolism only through the
-  uronate cycle [PMID:11882650 "which is involved in the uronate cycle of glucose metabolism"].
+  uronate cycle [source: PMID:11882650 "which is involved in the uronate cycle of glucose metabolism"].
 - GO:0005997 xylulose metabolic process is justified on the participation test: the gene product
   performs the L-xylulose-to-xylitol step itself, so it does work in the process rather than
   merely being required for it.
 - The ND row for GO:0005575 is accepted with the reason stated: no zebrafish localization
-  evidence exists [file:DANRE/dcxr/dcxr-deep-research-falcon.md "No direct zebrafish
-  immunolocalization, cell fractionation, proximity-labeling, or fluorescent-tag study was
-  found."], and the mammalian renal-tubule and liver-fraction observations are ortholog data
+  evidence exists [source: file:DANRE/dcxr/dcxr-deep-research-falcon.md "No direct zebrafish immunolocalization, cell fractionation, proximity-labeling, or fluorescent-tag study was found."], and the mammalian renal-tubule and liver-fraction observations are ortholog data
   that should not be transferred as a compartment annotation.
 - reference_review on PMID:11882650 was already present and the HIGH/VERIFIED judgment is
   correct, but the note claimed the paper had been checked against "the cached abstract/full
@@ -115,12 +112,10 @@ PTHR44252 gene in PANTHER 19.0, and so does human.
 - The PAINT node PTN001211870 lists donors from all three subfamilies: MGI:107200 Cbr2 (SF1), the
   mammalian Dcxr/DCXR (SF2) and WB dhs-21 (SF3). The node is above the subfamily split.
 - A same-subfamily characterised ortholog exists. Recombinant DHS-21 reduces L-xylulose with NADPH
-  [PMID:21477590 "Recombinant DHS-21 was shown to convert L-xylulose to xylitol using NADPH as a cofactor."],
-  and it was identified as the DCXR ortholog by substrate comparison [PMID:21300042 "revealed that SDR20C18
-  is the DCXR-orthologue enzyme to the human enzyme"]. L-xylulose reductase activity is therefore
+  [source: PMID:21477590 "Recombinant DHS-21 was shown to convert L-xylulose to xylitol using NADPH as a cofactor."],
+  and it was identified as the DCXR ortholog by substrate comparison [source: PMID:21300042 "revealed that SDR20C18 is the DCXR-orthologue enzyme to the human enzyme"]. L-xylulose reductase activity is therefore
   established on both sides of the SF2/SF3 boundary and is not a subfamily-specific transfer.
-- Chicken DER (SF3) is a purified NADPH-preferring D-erythrulose reductase [PMID:7358641 "was highly
-  specific to D-erythrulose with an apparent Km of 0.38 mM"]. I did not propose erythrulose reductase
+- Chicken DER (SF3) is a purified NADPH-preferring D-erythrulose reductase [source: PMID:7358641 "was highly specific to D-erythrulose with an apparent Km of 0.38 mM"]. I did not propose erythrulose reductase
   activity (GO:0047880) as NEW. PAINT did not propagate it and chicken DER is not a donor. It is recorded
   as a suggested question.
 
@@ -133,8 +128,7 @@ PTHR44252 gene in PANTHER 19.0, and so does human.
 - GO:0005997 xylulose metabolic process: ACCEPT. The enzyme performs the step itself.
 - GO:0006006 glucose metabolic process: changed from KEEP_AS_NON_CORE to MODIFY -> GO:0042840 D-glucuronate
   catabolic process. DCXR has no glucose substrate. It works in the pentose branch of glucuronate
-  catabolism [PMID:40737316 "L-xylulose is then converted into D-xylulose-5P by the subsequent action of
-  L-xylulose reductase (DCXR), sorbitol dehydrogenase (SORD), and xylulokinase (XYLB)."], and the mouse
+  catabolism [source: PMID:40737316 "L-xylulose is then converted into D-xylulose-5P by the subsequent action of L-xylulose reductase (DCXR), sorbitol dehydrogenase (SORD), and xylulokinase (XYLB)."], and the mouse
   GO-CAM 6246724f00000078 models Dcxr L-xylulose reductase as part of GO:0042840. This is a lateral
   correction. The previous KEEP_AS_NON_CORE argued that the term tells a reader nothing about what the
   enzyme does, which is inconsistent with keeping it.

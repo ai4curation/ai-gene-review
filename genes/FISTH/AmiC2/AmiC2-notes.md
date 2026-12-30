@@ -5,7 +5,7 @@ UniProt: **G6FW05** (G6FW05_9CYAN; unreviewed, TrEMBL), 616 aa, MW 66,924. ORF n
 true-branching, heterocyst-forming cyanobacterium of the order Nostocales /
 Hapalosiphonaceae — the "Stigonematales" morphotype). UniProt SubName "Cell wall
 hydrolase/autolysin" with EC 3.5.1.28
-[file:FISTH/AmiC2/AmiC2-uniprot.txt "SubName: Full=Cell wall hydrolase/autolysin"].
+[source: file:FISTH/AmiC2/AmiC2-uniprot.txt "SubName: Full=Cell wall hydrolase/autolysin"].
 
 ## Orthology basis (this protein is NOT directly characterized)
 
@@ -55,8 +55,7 @@ identical to that of the characterized 7120/*N. punctiforme* AmiC2.
 The characterized ortholog is a bona fide N-acetylmuramoyl-L-alanine amidase (EC 3.5.1.28)
 that hydrolyses the bond between N-acetylmuramoyl residues and L-alanine in peptidoglycan.
 The single-gene *amiC2* mutant of *N. punctiforme*
-[PMID:21244533 "mutation of a single gene, encoding cell wall amidase AmiC2, completely
-changes the morphology and abrogates cell differentiation and intercellular communication"].
+[source: PMID:21244533 "mutation of a single gene, encoding cell wall amidase AmiC2, completely changes the morphology and abrogates cell differentiation and intercellular communication"].
 The GOA IEA amidase-activity assignment (InterPro IPR002508 / PANTHER PTN002018865) for
 G6FW05 is thus consistent with both the catalytic domain and the orthologous biochemistry.
 ACCEPT.
@@ -64,14 +63,9 @@ ACCEPT.
 ## Biological process — septal PG remodelling / nanopore array / cell–cell communication
 
 In PCC 7120 the AmiC2 ortholog perforates the septal peptidoglycan, creating the nanopore
-array [PMID:28929086 "This enzyme perforates the septal peptidoglycan creating an array of
-nanopores, which may be the framework for septal junction complexes"]. Inactivation of either
+array [source: PMID:28929086 "This enzyme perforates the septal peptidoglycan creating an array of nanopores, which may be the framework for septal junction complexes"]. Inactivation of either
 amidase reduces the nanopore array and impairs FRAP tracer exchange, and the double mutant
-loses filament morphology and heterocyst differentiation [PMID:28929086 "Inactivation of
-either amidase resulted in significant reduction in nanopore count and in the rate of
-fluorescent tracer exchange between neighboring cells measured by FRAP analysis. In an amiC1
-amiC2 double mutant, filament morphology was affected and heterocyst differentiation was
-abolished"].
+loses filament morphology and heterocyst differentiation [source: PMID:28929086 "Inactivation of either amidase resulted in significant reduction in nanopore count and in the rate of fluorescent tracer exchange between neighboring cells measured by FRAP analysis. In an amiC1 amiC2 double mutant, filament morphology was affected and heterocyst differentiation was abolished"].
 
 For G6FW05 (by orthology, ISS):
 - **GO:0009253 peptidoglycan catabolic process** — amidase cleavage of PG is PG catabolism

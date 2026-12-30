@@ -15,8 +15,7 @@ accession (`just fetch-gene ARATH Q9LU14 --alias APG__Q9LU14`) and the folder
 uses the `SYMBOL__ACCESSION` convention (precedent: `genes/ARATH/AT4G38370__F4JTN4`,
 `genes/PSEPK/aroE__Q88K85`). Q9LU14's "APG" name appears to be a family-based
 carry-over from P40602 rather than a TAIR symbol; TAIR/Lai et al. call AT3G16370
-**GGL19 / AtGELP67** [PMID:34621289, "GGL19"; table row "GGL19" / "AT3G16370" /
-"AtGELP67"]. Recorded as a UniProt source defect (WRONG_NAME, POSSIBLE) rather
+**GGL19 / AtGELP67** [source: PMID:34621289 "GGL19"] [source: PMID:34621289 "GGL19"] (table row) [source: PMID:34621289 "AT3G16370"] [source: PMID:34621289 "AtGELP67"]. Recorded as a UniProt source defect (WRONG_NAME, POSSIBLE) rather
 than corrected here.
 
 ## What is actually known about AT3G16370
@@ -96,10 +95,8 @@ conclusion of `genes/PSEAE/estA`):
    **wrong**. `OSP1 / AT2G04570 / GELP47 / GGL14` (UniProtKB:Q9SJB4,
    PTHR45642:SF32) is a leaf of PTN005219546 — it carries the same two IBAs
    (GO:0008610 and GO:0052689, WITH `PANTHER:PTN005219546|UniProtKB:O33407`) —
-   and it *is* characterised: [PMID:32542680 "significant reduction in leaf wax
-   synthesis and occlusion of stomata, leading to"] in the mutant, and
-   [PMID:32542680 "demonstrated that OSP1 possesses thioesterase activity,
-   particularly on C22:0"] and C26:0 acyl-CoAs, with the authors placing OSP1
+   and it *is* characterised: [source: PMID:32542680 "significant reduction in leaf wax synthesis and occlusion of stomata, leading to"] in the mutant, and
+   [source: PMID:32542680 "demonstrated that OSP1 possesses thioesterase activity, particularly on C22:0"] and C26:0 acyl-CoAs, with the authors placing OSP1
    upstream of CER3 in wax biosynthesis. TAIR curated that paper as MF
    GO:0016297 IDA and added **no** BP term, so GOA currently hides this.
 5. **It still does not rescue the IBD, for three reasons.** (a) OSP1's role is
@@ -124,8 +121,7 @@ clade" claim flagged for correction.
 Other GDSL enzymes with demonstrated *biosynthetic* roles are in **different**
 PANTHER families, so they are irrelevant to this node (PANTHER cross-references
 checked at UniProt, 2026-11-06): the five suberin-polymerising GELPs of
-[PMID:33686223 "One is required for suberin synthesis, while the other can drive
-suberin degradation"] are GELP22/AT1G54000 (Q1H583, PTHR45966), GELP38/AT1G74460
+[source: PMID:33686223 "One is required for suberin synthesis, while the other can drive suberin degradation"] are GELP22/AT1G54000 (Q1H583, PTHR45966), GELP38/AT1G74460
 (Q9CA68, PTHR45648), GELP49/AT2G19050 (O64468, PTHR45650), GELP51/AT2G23540
 (O80470, PTHR45648) and GELP96/AT5G37690 (Q9FHQ1, PTHR45650) — none of them in
 PTHR45642, and none of them carrying a GO:0008610 IBA.

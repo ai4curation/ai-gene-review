@@ -10,10 +10,10 @@ failing), so later PAO1 fliC literature was not surveyed.
   flagella." PAO1 carries the b-type flagellin; flagellin family (Pfam PF00669, PF07196, PF00700).
 - PMID:9423837 (Feldman et al. 1998) works in strain PAK, which carries an a-type flagellin. fliC was
   disrupted by gene replacement in PAK and PAK/NP and the mutants were identified as nonmotile
-  [PMID:9423837 "Nonmotile mutants of PAK were analyzed to confirm that the expected gene replacement events, in which the interrupted copy of fliC , the gene encoding flagellin protein, introduced into PAK and PAK/NP had replaced the wild-type coding sequence, had occurred."].
+  [source: PMID:9423837 "Nonmotile mutants of PAK were analyzed to confirm that the expected gene replacement events, in which the interrupted copy of fliC , the gene encoding flagellin protein, introduced into PAK and PAK/NP had replaced the wild-type coding sequence, had occurred."].
   The paper's main data are virulence in neonatal mouse pneumonia, adherence and ganglioside binding.
   PAO1 is used only for adherence assays, not for fliC mutagenesis
-  [PMID:9423837 "Fla − mutants of PAK and PAK/NP were isolated by gene replacement."].
+  [source: PMID:9423837 "Fla − mutants of PAK and PAK/NP were isolated by gene replacement."].
 - So the PseudoCAP IDA of GO:0071973 to PAO1 FliC rests on a mutant phenotype (loss of motility) of the
   orthologous, antigenically distinct a-type fliC of PAK. The term is correct for flagellin (the
   filament subunit is the propeller), but the evidence code should be IMP and the experiment was on the

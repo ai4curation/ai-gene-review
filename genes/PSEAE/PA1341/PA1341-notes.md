@@ -21,26 +21,16 @@ Biolog/growth screen paper) and the Dpp permeases PA4503/PA4504.
 
 - Johnson et al. 2008 (PMID:18833300; full text cached), Biolog PM screen of
   transposon mutants (PA1339-PA1341 mutants are in the PAK background):
-  - [PMID:18833300 "PA1339, PA1340 and PA1341 all encode components of a
-    predicted ABC amino acid transporter, and are located in a putative three gene
-    operon. All three mutants were defective for utilization of L-glutamic acid
-    as a carbon source, and expression of two of these genes was induced by
-    L-glutamic acid"]
+  - [source: PMID:18833300 "PA1339, PA1340 and PA1341 all encode components of a predicted ABC amino acid transporter, and are located in a putative three gene operon. All three mutants were defective for utilization of L-glutamic acid as a carbon source, and expression of two of these genes was induced by L-glutamic acid"]
   - Table 2 scores PA1341 only for L-glutamic acid as C source, "C+/-"
     (partial). PA1340 additionally shows L-Gln, D-Glu and N-acetyl-L-Glu
     phenotypes; the authors note the other two mutants had sub-threshold
     reductions on those, "suggesting that this transport system is probably
     specific for all four of these substrates".
 - Singh and Rohm 2008 (PMID:18310026; abstract only), P. putida ortholog:
-  - [PMID:18310026 "We describe an ATP-binding cassette (ABC) transporter in
-    Pseudomonas putida KT2440 that mediates the uptake of glutamate and
-    aspartate."]
-  - [PMID:18310026 "Uptake of Glu and Asp by either mutant was greatly impaired at
-    both low and high amino acid concentrations."]
-  - [PMID:18310026 "The purified solute-binding protein AatJ exhibited high
-    affinity towards Glu and Asp (K(d)=0.4 and 1.3 muM, respectively), while Gln
-    and Asn as well as dicarboxylates (succinate and fumarate) were bound with
-    much lower affinity."]
+  - [source: PMID:18310026 "We describe an ATP-binding cassette (ABC) transporter in Pseudomonas putida KT2440 that mediates the uptake of glutamate and aspartate."]
+  - [source: PMID:18310026 "Uptake of Glu and Asp by either mutant was greatly impaired at both low and high amino acid concentrations."]
+  - [source: PMID:18310026 "The purified solute-binding protein AatJ exhibited high affinity towards Glu and Asp (K(d)=0.4 and 1.3 muM, respectively), while Gln and Asn as well as dicarboxylates (succinate and fumarate) were bound with much lower affinity."]
 
 Assessment: the PA1341 phenotype is a partial growth defect (indirect), but it is
 consistent across all three operon mutants, matches substrate induction, and the

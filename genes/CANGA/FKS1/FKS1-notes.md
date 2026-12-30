@@ -16,24 +16,18 @@ treated as reviewed IBA transfer.
 
 - Garcia-Effron et al. studied 13 *C. glabrata* strains with `FKS1` and `FKS2`
   hotspot mutations and found reduced drug sensitivity of the mutant
-  beta-1,3-glucan synthases [PMID:19546367, "amino acid substitutions in
-  Fks1p and Fks2p reduced drug sensitivity in mutant 1,3-beta-D-glucan
-  synthase"]. The cache is abstract-only, but the abstract directly names both
+  beta-1,3-glucan synthases [source: PMID:19546367 "amino acid substitutions in Fks1p and Fks2p reduced drug sensitivity in mutant 1,3-beta-D-glucan synthase"]. The cache is abstract-only, but the abstract directly names both
   Fks proteins and the measured enzyme.
 - A 2026 cryo-ET/proteomics study extracted crude membranes from CBS 138 and
   found Fks1 and Fks2 among the most abundant large integral plasma-membrane
-  candidates [PMID:41087328, "top six candidates are Fks1, Fks2, Aqy1, Pma1,
-  Inp53, and Osh2"]. This is the direct evidence behind the CGD
+  candidates [source: PMID:41087328 "top six candidates are Fks1, Fks2, Aqy1, Pma1, Inp53, and Osh2"]. This is the direct evidence behind the CGD
   plasma-membrane row.
 - The S. cerevisiae structural papers provide conserved support that fungal FKS
   proteins are the membrane catalytic subunits of the Rho1-regulated
-  beta-1,3-glucan synthase holoenzyme [PMID:36949198, "active site of the
-  enzyme at the membrane-cytoplasm interface"; PMID:40021629, "GS holoenzyme
-  comprises the glycosyltransferase FKS1 and its regulatory factor Rho1"].
+  beta-1,3-glucan synthase holoenzyme [source: PMID:36949198 "active site of the enzyme at the membrane-cytoplasm interface"] [source: PMID:40021629 "GS holoenzyme comprises the glycosyltransferase FKS1 and its regulatory factor Rho1"].
 - A 2026 C. glabrata FKS1/FKS2 expression study frames FKS1 and FKS2 as the
   two functionally redundant glucan-synthase paralogs and FKS3 as a third,
-  minimally expressed paralog [PMID:40525410, "The third GS subunit paralog,
-  FKS3, has not been implicated in resistance"]. It also reports that the
+  minimally expressed paralog [source: PMID:40525410 "The third GS subunit paralog, FKS3, has not been implicated in resistance"]. It also reports that the
   Garcia-Effron et al. qRT-PCR primers assigned to FKS1 and FKS2 had been
   swapped, so this review uses Garcia-Effron only for the mutant
   glucan-synthase kinetics quoted in the abstract.

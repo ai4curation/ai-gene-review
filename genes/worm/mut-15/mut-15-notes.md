@@ -9,15 +9,13 @@ Deep research: falcon timed out (exit 137) and perplexity-lite is unavailable. N
 deep-research file was generated.
 
 ## Key facts with provenance
-- MUT-15 is also called RDE-5 [PMID:25635455 "MUT-15/RDE-5"].
+- MUT-15 is also called RDE-5 [source: PMID:25635455 "MUT-15/RDE-5"].
 - MUT-15 has no sequence-detectable domain, but structure-based search assigns two tandem
-  RecA-like domains [file:worm/mut-15/mut-15-hypotheses/kgap-mut15-fold-and-activity/openscientist.md
-  "sequence methods and a false statement about the protein"]. An earlier version of this note
-  asserted "no recognizable domains" on the strength of [PMID:30036386 "two proteins of unknown
-  function, RDE-2 and MUT-15"]; that quote speaks to unknown function, not to domain content, and
+  RecA-like domains [source: file:worm/mut-15/mut-15-hypotheses/kgap-mut15-fold-and-activity/openscientist.md "sequence methods and a false statement about the protein"]. An earlier version of this note
+  asserted "no recognizable domains" on the strength of [source: PMID:30036386 "two proteins of unknown function, RDE-2 and MUT-15"]; that quote speaks to unknown function, not to domain content, and
   the claim itself is superseded. See the 2026-12-23 entry below.
-- It is recruited by MUT-16 [PMID:30036386 "MUT-2, MUT-14, and MUT-15 likely interact directly with MUT-16"].
-- It recruits the RDE-8 and NYN nucleases [PMID:30036386 "Since MUT-15 recruits NYN-1, NYN-2 and RDE-8"; "Localization of RDE-8 and NYN-1 to Mutator foci requires both mut-16 and mut-15."].
+- It is recruited by MUT-16 [source: PMID:30036386 "MUT-2, MUT-14, and MUT-15 likely interact directly with MUT-16"].
+- It recruits the RDE-8 and NYN nucleases [source: PMID:30036386 "Since MUT-15 recruits NYN-1, NYN-2 and RDE-8"] [source: PMID:30036386 "Localization of RDE-8 and NYN-1 to Mutator foci requires both mut-16 and mut-15."].
 - It is needed for RDE-8 to engage target mRNA [PMID:25635455].
 - Secondary siRNAs are lost in mut-15 mutants [PMID:30036386].
 
@@ -32,14 +30,11 @@ The run refuted the seed premise that MUT-15 is featureless. It is 72.8% ordered
 two tandem RecA-like domains in the canonical SF2 arrangement, RecA1 ~48-285 and RecA2 ~327-517,
 matching DEAD-box helicase cores at TM 0.67-0.77; CATH already holds both segments in superfamily
 3.40.50.300. Sequence methods see nothing, which is why this file recorded "no recognizable
-domains" [file:worm/mut-15/mut-15-hypotheses/kgap-mut15-fold-and-activity/openscientist.md
-"sequence methods and a false statement about the protein"].
+domains" [source: file:worm/mut-15/mut-15-hypotheses/kgap-mut15-fold-and-activity/openscientist.md "sequence methods and a false statement about the protein"].
 
 The fold carries none of the chemistry. Walker A is absent in even its loosest form
-[file:worm/mut-15/mut-15-hypotheses/kgap-mut15-fold-and-activity/openscientist.md
-"minimal relaxed form `GK[ST]`, which occurs zero times anywhere in the protein"], and so are the
-others [file:worm/mut-15/mut-15-hypotheses/kgap-mut15-fold-and-activity/openscientist.md
-"Motif II (DEAD) is absent, as is the relaxed DExD/H pattern"]. MUT-15 is therefore a
+[source: file:worm/mut-15/mut-15-hypotheses/kgap-mut15-fold-and-activity/openscientist.md "minimal relaxed form `GK[ST]`, which occurs zero times anywhere in the protein"], and so are the
+others [source: file:worm/mut-15/mut-15-hypotheses/kgap-mut15-fold-and-activity/openscientist.md "Motif II (DEAD) is absent, as is the relaxed DExD/H pattern"]. MUT-15 is therefore a
 pseudohelicase, and helicase, RNA helicase and ATP binding terms are excluded rather than merely
 unsupported. This is a standing over-annotation risk: any pipeline keyed on a DEAD-box RecA fold
 will propose exactly those terms.

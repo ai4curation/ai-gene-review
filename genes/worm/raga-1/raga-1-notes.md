@@ -9,7 +9,7 @@
 
 - MF (GTPase activity, GTP binding): family-level, no worm biochemistry. Accepted on
   orthology (IBA; Pfam Gtr1_RagA) and because the T18N/Q63L nucleotide-state mutants
-  behave as expected [PMID:20523893 "we made corresponding DN (T18N in C. elegans raga-1) and GF (Q63L) mutations in worm raga-1"].
+  behave as expected [source: PMID:20523893 "we made corresponding DN (T18N in C. elegans raga-1) and GF (Q63L) mutations in worm raga-1"].
 - CC lysosome (IBA): root organelle term; accepted. Sub-compartment (lysosomal membrane,
   cytosolic face) has only one line of support (orthology), so no NEW sub-compartment row.
 - CC nucleus (IBA): kept as non-core; no worm data, seeded by yeast Gtr1/Gtr2 and human

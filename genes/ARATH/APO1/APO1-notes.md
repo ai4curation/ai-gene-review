@@ -6,23 +6,23 @@ APO1 is a chloroplast-localized RNA-binding protein that promotes the splicing o
 ## Key Findings
 
 ### RNA Splicing Activity
-- APO1 promotes splicing of chloroplast group II introns [PMID:21421812 "APO1 promotes the splicing of several chloroplast group II introns"]
-- In apo1 mutants: ycf3-intron 2 remains completely unspliced, petD intron splicing is strongly reduced [PMID:21421812 "ycf3-intron 2 remains completely unspliced, petD intron splicing is strongly reduced"]
-- Splicing defects account for loss of photosynthetic complexes [PMID:21421812 "These splicing defects can account for the loss of photosynthetic complexes"]
+- APO1 promotes splicing of chloroplast group II introns [source: PMID:21421812 "APO1 promotes the splicing of several chloroplast group II introns"]
+- In apo1 mutants: ycf3-intron 2 remains completely unspliced, petD intron splicing is strongly reduced [source: PMID:21421812 "ycf3-intron 2 remains completely unspliced, petD intron splicing is strongly reduced"]
+- Splicing defects account for loss of photosynthetic complexes [source: PMID:21421812 "These splicing defects can account for the loss of photosynthetic complexes"]
 
 ### RNA Binding Domain
-- Contains DUF794 (Domain of Unknown Function 794), now identified as RNA binding domain [PMID:21421812 "DUF794...is an RNA binding domain"]
-- APO domain contains zinc binding motifs [PMID:21421812 "DUF794...is an RNA binding domain harboring zinc binding motifs"]
-- Binds RNA with high affinity in vitro [PMID:21421812 "Recombinant APO1...binds RNA with high affinity in vitro"]
+- Contains DUF794 (Domain of Unknown Function 794), now identified as RNA binding domain [source: PMID:21421812 "DUF794...is an RNA binding domain"]
+- APO domain contains zinc binding motifs [source: PMID:21421812 "DUF794...is an RNA binding domain harboring zinc binding motifs"]
+- Binds RNA with high affinity in vitro [source: PMID:21421812 "Recombinant APO1...binds RNA with high affinity in vitro"]
 
 ### Role in Photosystem Assembly
-- Required for accumulation of PSI core subunits [PMID:15494558 "levels of PSI core subunits are below the limit of detection in the apo1 mutant"]
-- Required for accumulation of [4Fe-4S] cluster-containing complexes [PMID:15494558 "required for accumulation of [4Fe-4S] cluster containing chloroplast complexes"]
+- Required for accumulation of PSI core subunits [source: PMID:15494558 "levels of PSI core subunits are below the limit of detection in the apo1 mutant"]
+- Required for accumulation of [4Fe-4S] cluster-containing complexes [source: PMID:15494558 "required for accumulation of [4Fe-4S] cluster containing chloroplast complexes"]
 - Plants fail to form grana stacks without APO1 [source: file:ARATH/APO1/APO1-uniprot.txt "Plants fail to accumulate significant amounts of the outer antenna subunits of PSI and PSII and to form grana stacks"] (PMID:15494558)
 
 ### Molecular Details
 - Contains two APO repeats (~100 aa each) that may provide ligands for 4Fe-4S centers [PMID:15494558]
-- Plant-specific gene family only found in vascular plants [PMID:15494558 "Members of the APO gene family are only found in vascular plants"]
+- Plant-specific gene family only found in vascular plants [source: PMID:15494558 "Members of the APO gene family are only found in vascular plants"]
 - Chloroplast-localized with transit peptide [PMID:15494558]
 
 ### Revised Understanding

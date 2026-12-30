@@ -25,13 +25,9 @@ this repository were read for pathway context.
 
 ### What PMID:11591691 (the seed reference) shows
 
-- Mavrodi et al. cloned both operons [PMID:11591691 "Two seven-gene phenazine
-  biosynthetic loci were cloned from Pseudomonas aeruginosa PAO1"] and showed
+- Mavrodi et al. cloned both operons [source: PMID:11591691 "Two seven-gene phenazine biosynthetic loci were cloned from Pseudomonas aeruginosa PAO1"] and showed
   that each is sufficient in a heterologous host
-  [PMID:11591691 "Functional studies of phenazine-nonproducing strains of
-  fluorescent pseudomonads indicated that each of the biosynthetic operons from
-  P. aeruginosa is sufficient for production of a single compound,
-  phenazine-1-carboxylic acid (PCA)"].
+  [source: PMID:11591691 "Functional studies of phenazine-nonproducing strains of fluorescent pseudomonads indicated that each of the biosynthetic operons from P. aeruginosa is sufficient for production of a single compound, phenazine-1-carboxylic acid (PCA)"].
 - The evidence is therefore at the level of the operon: PseudoCAP applied the
   same IDA row to phzA1, phzB1, phzC1, phzE1, phzF1, phzG1 and the phzA2/B2/G2
   copies (QuickGO, reference PMID:11591691). Only the abstract is cached (PMC
@@ -43,22 +39,12 @@ this repository were read for pathway context.
 
 - The PAO1 phz-cluster DAH7PS has been purified and crystallised. It is kinetically
   competent (KM 17 and 16 microM for PEP and E4P) and, unlike the housekeeping
-  enzyme, is not feedback-inhibited [PMID:30242059 "Consistent with this is the
-  observation made during functional characterisation that PaeDAH7PSPA1901 is
-  insensitive to allosteric regulation by aromatic amino acids, confirming that
-  PaeDAH7PSPA1901 functions primarily within secondary metabolism"]. The same
+  enzyme, is not feedback-inhibited [source: PMID:30242059 "Consistent with this is the observation made during functional characterisation that PaeDAH7PSPA1901 is insensitive to allosteric regulation by aromatic amino acids, confirming that PaeDAH7PSPA1901 functions primarily within secondary metabolism"]. The same
   work contrasts it explicitly with the housekeeping paralogue PA2843
-  [PMID:30242059 "A primary structure alignment among type II DAH7PSs
-  (Supplementary Figure S1) indicates that PaeDAH7PSPA1901 appears to lack much
-  of the sequence that corresponds to the alpha2a and alpha2b helices of
-  PaeDAH7PSPA2843, MtuDAH7PS or CglDAH7PS"].
+  [source: PMID:30242059 "A primary structure alignment among type II DAH7PSs (Supplementary Figure S1) indicates that PaeDAH7PSPA1901 appears to lack much of the sequence that corresponds to the alpha2a and alpha2b helices of PaeDAH7PSPA2843, MtuDAH7PS or CglDAH7PS"].
 - In the close relative P. chlororaphis, deleting the orthologous phzC collapses
   phenazine output and complementation restores it
-  [PMID:35053084 "As shown in Figure 4, no morphological difference was found,
-  whereas phzC mutant strain HT66DphzC displayed a reduction in PCN
-  production."; PMID:35053084 "After the complementation of gene phzC in the
-  corresponding DAHP synthase-deficient strain, the production of PCN was
-  significantly restored."], while the housekeeping aroF/aroG/aroH deletions
+  [source: PMID:35053084 "As shown in Figure 4, no morphological difference was found, whereas phzC mutant strain HT66ΔphzC displayed a reduction in PCN production."] [source: PMID:35053084 "After the complementation of gene phzC in the corresponding DAHP synthase-deficient strain, the production of PCN was significantly restored."], while the housekeeping aroF/aroG/aroH deletions
   barely affect it.
 
 So, unlike several other seeds in this worklist, the seed claim itself is right:

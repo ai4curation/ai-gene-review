@@ -5,19 +5,12 @@ Reviewer: claude-code, 2026-11-05. PseudoCAP tier-2 IBA-seed batch (ECF sigma fa
 ## Literature
 
 - pvdS is required for pyoverdine promoter expression and activates them in E. coli
-  [PMID:7751284 "The pvdS gene is required for expression from promoters of at least two
-  pyoverdine synthesis genes and can cause expression from these promoters in Escherichia
-  coli, where they are otherwise inactive"]. A null mutant makes no pyoverdine
+  [source: PMID:7751284 "The pvdS gene is required for expression from promoters of at least two pyoverdine synthesis genes and can cause expression from these promoters in Escherichia coli, where they are otherwise inactive"]. A null mutant makes no pyoverdine
   [PMID:7651323]. pvdA transcription needs PvdS [PMID:8636031].
 - Biochemistry: purified PvdS directs core RNAP to pvd promoters and transcribes them in
-  vitro [PMID:10873648 "The purified protein caused core RNA polymerase from Escherichia coli
-  to bind specifically to the promoters of pyoverdine synthesis genes and enabled
-  transcription from these promoters in vitro"]. It forms 1:1 complexes with core RNAP
-  [PMID:10692351 "it spontaneously forms 1:1 complexes with the core fraction of RNA
-  polymerase"].
-- The IS box is the PvdS -35 recognition element [PMID:11222621 "IS box elements
-  participate in sequence-specific recognition by PvdS to enable initiation of transcription
-  from pvd promoters"].
+  vitro [source: PMID:10873648 "The purified protein caused core RNA polymerase from Escherichia coli to bind specifically to the promoters of pyoverdine synthesis genes and enabled transcription from these promoters in vitro"]. It forms 1:1 complexes with core RNAP
+  [source: PMID:10692351 "it spontaneously forms 1:1 complexes with the core fraction of RNA polymerase"].
+- The IS box is the PvdS -35 recognition element [source: PMID:11222621 "IS box elements participate in sequence-specific recognition by PvdS to enable initiation of transcription from pvd promoters"].
 - PvdS also drives toxA, regA and ptxR [PMID:18048935]. Membrane retention of part of the
   PvdS pool is relieved by pyoverdine signalling [PMID:18047579]. pvdS is a Fur target
   [PMID:8633080].

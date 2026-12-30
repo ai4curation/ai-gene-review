@@ -11,17 +11,13 @@ UreF partners UreH (the UreD ortholog) to build the platform that recruits UreG:
 
 - UreF-UreH crystal structure: complex formation orders the UreF C-terminal tail (Arg250) and
   uncoils the first turn of helix alpha2 to expose Tyr48; R250A and Y48A both abolish
-  UreG-UreF-UreH formation and urease maturation [PMID:22013070 "Substitution of R250A or
-  Y48A in UreF abolishes the formation of the heterotrimeric complex of UreG-UreF-UreH and
-  abolishes urease maturation."].
+  UreG-UreF-UreH formation and urease maturation [source: PMID:22013070 "Substitution of R250A or Y48A in UreF abolishes the formation of the heterotrimeric complex of UreG-UreF-UreH and abolishes urease maturation."].
 - (UreG/UreF/UreH)2 structure: UreF and UreH facilitate UreG dimerization and juxtapose the
   two Cys66-Pro67-His68 motifs into one nickel site; a dimerization-interface UreF variant
   (R179A/Y183D) still binds UreH but cannot activate urease in vivo
-  [PMID:24115911 "homodimerization of the UreF/UreH complex is essential for the recruitment
-  of two copies of UreG to form the (UreG/UreF/UreH)2 complex and urease maturation"].
+  [source: PMID:24115911 "homodimerization of the UreF/UreH complex is essential for the recruitment of two copies of UreG to form the (UreG/UreF/UreH)2 complex and urease maturation"].
 - Nickel-charged UreG activates apo-urease only in the presence of UreF/UreH
-  [PMID:24115911 "We found that the nickel-charged UreG dimer can activate urease only in the
-  presence of the UreF/UreH complex (Figure 7A)."]. This is literally the GO:0018237
+  [source: PMID:24115911 "We found that the nickel-charged UreG dimer can activate urease only in the presence of the UreF/UreH complex (Figure 7A)."]. This is literally the GO:0018237
   definition ("Increases the activity of urease by promoting the incorporation of nickel into
   the active site").
 - ureF is required for urease activity in the E. coli reconstitution [PMID:1313413].
@@ -30,9 +26,7 @@ UreF partners UreH (the UreD ortholog) to build the platform that recruits UreG:
 
 `GO:0016151` (UniRule) was initially a REMOVE candidate by analogy with genes/PSEPK/ureF, but
 there *is* a statement that H. pylori UreF binds nickel by ITC
-[PMID:26401965 "HpUreF was structurally characterized25 and isothermal titration calorimetry
-demonstrates it binds nickel,26 although the functional relevance of metal binding was not
-tested."]. Since no nickel site appears in either H. pylori structure and the measured metal
+[source: PMID:26401965 "HpUreF was structurally characterized25 and isothermal titration calorimetry demonstrates it binds nickel,26 although the functional relevance of metal binding was not tested."]. Since no nickel site appears in either H. pylori structure and the measured metal
 load of the preactivation complex is on the UreG dimer interface, the row is kept as
 KEEP_AS_NON_CORE rather than removed. If the PSEPK ureF review is re-touched, the same
 evidence should be weighed there.

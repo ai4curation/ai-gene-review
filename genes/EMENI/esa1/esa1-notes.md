@@ -7,9 +7,7 @@
   domain plus the C2HC MYST-type zinc finger, and infers nuclear/chromosomal
   NuA4 membership from fungal ESA1 orthologs.
 - Cached the only PMID currently returned for the GOA rows, Soukup et al. 2012
-  [PMID:22882998, "Overexpression of the Aspergillus nidulans histone 4
-  acetyltransferase EsaA increases activation of secondary metabolite
-  production."]. The full text directly establishes that `AN10956.4`, renamed
+  "Overexpression of the Aspergillus nidulans histone 4 acetyltransferase EsaA increases activation of secondary metabolite production." (PMID:22882998). The full text directly establishes that `AN10956.4`, renamed
   `esaA`, is a fungal ESA1 homolog that can complement budding-yeast `ESA1`;
   that overexpression of A. nidulans `esaA` increases histone H4K5/H4K8/H4K12
   acetylation; and that increased H4 acetylation correlates with increased

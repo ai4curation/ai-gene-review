@@ -13,10 +13,10 @@ source reachable); murI is essential in media lacking D-glutamate.
 
 - murI complements the only known D-Glu auxotroph (E. coli B/r WM335); depleted
   cells accumulate UDP-MurNAc-L-Ala and lyse
-  [PMID:1355768 "Cells altered in the murI gene accumulate UDP-N-acetylmuramyl-L-alanine to a high level when depleted of D-glutamic acid."].
+  [source: PMID:1355768 "Cells altered in the murI gene accumulate UDP-N-acetylmuramyl-L-alanine to a high level when depleted of D-glutamic acid."].
 - Insertional mutagenesis shows murI is essential for D-glutamate synthesis;
   overproduced MurI has glutamate racemase activity
-  [PMID:8098327 "The murI gene product was overproduced and identified as a glutamate racemase activity."].
+  [source: PMID:8098327 "The murI gene product was overproduced and identified as a glutamate racemase activity."].
 - D-Glu is incorporated at position 2 of the stem peptide by MurD
   (UDP-MurNAc-L-Ala:D-Glu ligase); MurI is the sole route for D-Glu supply in
   E. coli.
@@ -25,14 +25,14 @@ source reachable); murI is essential in media lacking D-glutamate.
 
 - Purified MurI has an absolute in vitro requirement for UDP-MurNAc-L-Ala
   (the MurD substrate; KD 4 microM); no other precursor activates
-  [PMID:8172902 "In vitro, the glutamate racemase activity shows an absolute requirement for UDP-N-acetylmuramoyl-L-alanine (UDP-MurNAc-L-Ala), the substrate of the D-glutamic acid-adding enzyme"].
+  [source: PMID:8172902 "In vitro, the glutamate racemase activity shows an absolute requirement for UDP-N-acetylmuramoyl-L-alanine (UDP-MurNAc-L-Ala), the substrate of the D-glutamic acid-adding enzyme"].
   This feed-forward activation couples D-Glu formation to demand and avoids
   draining the L-Glu pool
-  [PMID:8172902 "It adjusts the formation of D-glutamic acid to the requirements of peptidoglycan synthesis and avoids an excessive racemization of the intracellular pool of L-glutamic acid."].
+  [source: PMID:8172902 "It adjusts the formation of D-glutamic acid to the requirements of peptidoglycan synthesis and avoids an excessive racemization of the intracellular pool of L-glutamic acid."].
 - Crystal structure of E. coli MurI with D-Glu and UDP-MurNAc-L-Ala (PDB 2JFN)
   identifies the allosteric activator site; basal activity rises ~1000-fold with
   activator (UniProt ACTIVITY REGULATION, PMID:17568739)
-  [PMID:17568739 "Here we describe three distinct mechanisms of regulation for the family of glutamate racemases: allosteric activation by metabolic precursors"].
+  [source: PMID:17568739 "Here we describe three distinct mechanisms of regulation for the family of glutamate racemases: allosteric activation by metabolic precursors"].
   The E. coli enzyme is a monomer.
 
 ## Reported DNA gyrase inhibition (moonlighting) - judged peripheral
@@ -40,7 +40,7 @@ source reachable); murI is essential in media lacking D-glutamate.
 - Ashiuchi et al. 2002 reported that overproduction of E. coli MurI lowered
   plasmid copy number and supercoiling, and that MurI modulated E. coli DNA
   gyrase in vitro in the presence of UDP-MurNAc-L-Ala
-  [PMID:12213801 "we found that the DNA gyrase of E. coli was modulated by the glutamate racemase of E. coli in the presence of UDP-N-acetylmuramyl-l-alanine"].
+  [source: PMID:12213801 "we found that the DNA gyrase of E. coli was modulated by the glutamate racemase of E. coli in the presence of UDP-N-acetylmuramyl-l-alanine"].
 - Similar gyrase inhibition is better characterized for mycobacterial MurI,
   where it is independent of racemization [PMID:18757813].
 - Judgement: for E. coli the evidence is a single study relying on

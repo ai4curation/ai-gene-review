@@ -9,16 +9,16 @@
 ## Summary of evidence
 - GlcD is a subunit of the E. coli glycolate oxidase (glycolate dehydrogenase)
   GlcDEF, encoded in the glcDEFGB operon with malate synthase G
-  [PMID:8606183 "The insertional mutation by a chloramphenicol acetyltransferase cassette in either glcD, glcE, or glcF abolished glycolate oxidase activity, indicating that presumably these proteins are subunits of this enzyme."].
+  [source: PMID:8606183 "The insertional mutation by a chloramphenicol acetyltransferase cassette in either glcD, glcE, or glcF abolished glycolate oxidase activity, indicating that presumably these proteins are subunits of this enzyme."].
 - GlcD and GlcE resemble flavoenzymes; GlcF resembles iron-sulfur proteins
-  [PMID:8606183 "The proteins encoded from glcD and glcE displayed similarity to several flavoenzymes, the one from glcF was found to be similar to iron-sulfur proteins"].
+  [source: PMID:8606183 "The proteins encoded from glcD and glcE displayed similarity to several flavoenzymes, the one from glcF was found to be similar to iron-sulfur proteins"].
 - Enzyme is membrane-associated
-  [PMID:2689218 "The enzyme was found to be largely associated with the cytoplasmic membranes."].
+  [source: PMID:2689218 "The enzyme was found to be largely associated with the cytoplasmic membranes."].
 - Biochemistry (Lord 1972; abstract not available in cache, data from UniProt
   curation tied to PMID:4557653): Km 40 uM glycolate, Km 0.7 mM D-lactate, no
   direct reaction with O2, DCIP and PMS as artificial acceptors
-  [file:ECOLI/glcD/glcD-uniprot.txt "Does not link directly to O(2), and"];
-  [file:ECOLI/glcD/glcD-uniprot.txt "KM=40 uM for glycolate {ECO:0000269|PubMed:4557653};"].
+  [source: file:ECOLI/glcD/glcD-uniprot.txt "Does not link directly to O(2), and"];
+  [source: file:ECOLI/glcD/glcD-uniprot.txt "KM=40 uM for glycolate {ECO:0000269|PubMed:4557653};"].
 - Domain architecture: full PCMH FAD-binding domain + FAD-oxidase C-terminal
   domain (Pfam PF01565, PF02913; NCBIfam TIGR00387 glcD) -> catalytic FAD subunit.
 

@@ -15,13 +15,13 @@ transcription factor **Relish** through the IMD pathway (via the kinase dIKKbeta
 antimicrobial peptide (AMP) and antiviral gene expression.
 
 ### Ligand recognition (molecular function)
-- Binds bacterial **cyclic di-GMP** (c-di-GMP): [PMID:29924997 "DmSTING retains its ability to bind cyclic di-GMP, leading to the induction of innate immune response genes."]
-- Binds the virus-induced CDNs **3'2'-cGAMP** (strongly preferred) and **2'3'-cGAMP**, produced by the cGAS-like receptors cGLR1/cGLR2 in response to (ds)RNA virus: [PMID:34261127 "We show that RNA recognition activates Drosophila cGLR1 to synthesize the novel product cG[3'-5']pA[2'-5']p (3'2'-cGAMP)."] and [PMID:34261128 "We show that cGLR1 and cGLR2 activate Sting- and NF-κB-dependent antiviral immunity in response to infection with RNA or DNA viruses."]
-- A crystal structure of dSTING bound to 3'2'-cGAMP explains isomer selectivity: [PMID:34261127 "A crystal structure of Drosophila stimulator of interferon genes (dSTING) in complex with 3'2'-cGAMP explains selective isomer recognition"]
-- Also responds to the virus-induced CDN **2'3'-c-di-GMP**, a more potent dSTING agonist than cGAMP: [PMID:37659413 "This CDN was a more potent STING agonist than cGAMP in D. melanogaster"]
+- Binds bacterial **cyclic di-GMP** (c-di-GMP): [source: PMID:29924997 "DmSTING retains its ability to bind cyclic di-GMP, leading to the induction of innate immune response genes."]
+- Binds the virus-induced CDNs **3'2'-cGAMP** (strongly preferred) and **2'3'-cGAMP**, produced by the cGAS-like receptors cGLR1/cGLR2 in response to (ds)RNA virus: [source: PMID:34261127 "We show that RNA recognition activates Drosophila cGLR1 to synthesize the novel product cG[3'-5']pA[2'-5']p (3'2'-cGAMP)."] and [source: PMID:34261128 "We show that cGLR1 and cGLR2 activate Sting- and NF-κB-dependent antiviral immunity in response to infection with RNA or DNA viruses."]
+- A crystal structure of dSTING bound to 3'2'-cGAMP explains isomer selectivity: [source: PMID:34261127 "A crystal structure of Drosophila stimulator of interferon genes (dSTING) in complex with 3'2'-cGAMP explains selective isomer recognition"]
+- Also responds to the virus-induced CDN **2'3'-c-di-GMP**, a more potent dSTING agonist than cGAMP: [source: PMID:37659413 "This CDN was a more potent STING agonist than cGAMP in D. melanogaster"]
 
 ### Antibacterial function
-- Activates AMP production and defense against *Listeria monocytogenes* via Relish/IMD: [source: PMID:29924997 "Following infection with Listeria monocytogenes, dmSTING activates an innate immune response via activation of the NF-κB transcription factor Relish, part of the immune deficiency (IMD) pathway."] and [PMID:29924997 "epistasis analysis in flies indicated that dmSTING functioned predominantly through the IMD pathway and Relish to achieve antimicrobial peptide induction."]
+- Activates AMP production and defense against *Listeria monocytogenes* via Relish/IMD: [source: PMID:29924997 "Following infection with Listeria monocytogenes, dmSTING activates an innate immune response via activation of the NF-κB transcription factor Relish, part of the immune deficiency (IMD) pathway."] and [source: PMID:29924997 "epistasis analysis in flies indicated that dmSTING functioned predominantly through the IMD pathway and Relish to achieve antimicrobial peptide induction."]
 - Protects against the Gram-negative bacterium *Coxiella burnetii* by limiting reactive oxygen species: [source: PMID:38363133 "Sting-null flies exhibit higher mortality and reduced induction of antimicrobial peptides following C. burnetii infection compared to control flies."]
 
 ### Antiviral function (NF-kappaB / Relish, interferon-independent)

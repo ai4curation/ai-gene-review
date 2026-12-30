@@ -24,7 +24,7 @@ role in autophagy induction.
 
 ### C-terminal tail / NF-kappaB bias and TRAF6 recruitment
 - A motif appended to the zebrafish STING CTT inverts the vertebrate signaling response toward strong NF-kappaB and weak IRF3-IFN, by recruiting TRAF6: [source: PMID:31018131 "a motif appended to the CTT of zebrafish STING that inverts the typical vertebrate signaling response and results in dramatic NF-κB activation and weak IRF3-interferon signaling."] and [source: PMID:31018131 "co-crystal structure that explains how this CTT sequence recruits TRAF6 as a new binding partner"]
-- This grounds treating the IPI "protein binding" (partner traf6, ZFIN:ZDB-GENE-030131-5735) as a molecular adaptor / signaling-hub activity rather than an uninformative binding term: [PMID:31018131 "our results define the STING CTT as a linear signaling hub"]
+- This grounds treating the IPI "protein binding" (partner traf6, ZFIN:ZDB-GENE-030131-5735) as a molecular adaptor / signaling-hub activity rather than an uninformative binding term: [source: PMID:31018131 "our results define the STING CTT as a linear signaling hub"]
 
 ### Autophagy (interferon-independent, conserved)
 - STING activates autophagy independently of TBK1/IFN; zebrafish (dr) STING was among the orthologs tested for cGAMP-induced LC3 conversion: [source: PMID:30842662 "STING also activates autophagy through a mechanism that is independent of TBK1 activation and interferon induction."]

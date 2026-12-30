@@ -18,41 +18,33 @@ Full text available: 11032815, 20534815, 21205787, 22020250, 23135995, 23787121,
 - "Dictyostelium possesses only a single GSK-3 gene that can be deleted to eliminate all
   GSK-3 activity" [PMID:23787121].
 - Lithium-inhibited; Mg2+ cofactor (UniProt). Kinase-dead GskA(K85R) fails to rescue the
-  null [PMID:20534815 "no phenotypic rescue was seen after expression of a mutant gene that
-  lacks kinase activity (GskAK85R)"].
+  null [source: PMID:20534815 "no phenotypic rescue was seen after expression of a mutant gene that lacks kinase activity (GskAK85R)"].
 
 ## Upstream regulation
 
 - Activated downstream of cAMP receptor cAR3 via tyrosine kinases ZAK1 and ZAK2
-  [PMID:10571182 "recombinant ZAK1 phosphorylates and activates GSK3 in vitro"]
-  [PMID:21205787 "we now identify ZAK2 as the other tyrosine kinase in the cAMP-activation
-  pathway for GSK3"].
-- LKB1 acts upstream; lkb1 knockdown lowers GSK3 activity [PMID:22020250 "LKB1 positively
-  functions at the upstream of GSK3 during development"].
+  [source: PMID:10571182 "recombinant ZAK1 phosphorylates and activates GSK3 in vitro"]
+  [source: PMID:21205787 "we now identify ZAK2 as the other tyrosine kinase in the cAMP-activation pathway for GSK3"].
+- LKB1 acts upstream; lkb1 knockdown lowers GSK3 activity [source: PMID:22020250 "LKB1 positively functions at the upstream of GSK3 during development"].
 
 ## Cell-fate (prespore vs prestalk B) – classic role
 
 - Null mutant: few spores, excess stalk/pstB cells; cAMP fails to inhibit pstB and to induce
-  prespore differentiation [PMID:7813009 "We propose that cAMP acts through a common pathway
-  that requires GSK-3 and determines the proportion of prespore and pstB cells"].
+  prespore differentiation [source: PMID:7813009 "We propose that cAMP acts through a common pathway that requires GSK-3 and determines the proportion of prespore and pstB cells"].
 - Ax2/gskA- strain: accelerated early development, curtailed slug migration, DIF-1
-  hypersensitivity, ectopic ecmB [PMID:15342480 "GskA forms part of the repressive signalling
-  pathway that prevents premature commitment to stalk cell differentiation"].
+  hypersensitivity, ectopic ecmB [source: PMID:15342480 "GskA forms part of the repressive signalling pathway that prevents premature commitment to stalk cell differentiation"].
 - Cell-type specific regulation by ZAK1 (pstB, autonomous) and ZAK2 (prespore)
-  [PMID:21205787 "Conversely, prestalk B differentiation is negatively regulated autonomously
-  by ZAK1/GSK3"].
+  [source: PMID:21205787 "Conversely, prestalk B differentiation is negatively regulated autonomously by ZAK1/GSK3"].
 
 ## Substrates / direct kinase function
 
-- Dd-STATa: serine phosphorylation by GskA enhances nuclear export [PMID:11032815
-  "Phosphorylation by GskA enhances nuclear export of Dd-STATa"].
+- Dd-STATa: serine phosphorylation by GskA enhances nuclear export [source: PMID:11032815 "Phosphorylation by GskA enhances nuclear export of Dd-STATa"].
 - TacA: nuclear export partially GskA dependent [PMID:22944283].
 - GtaC (GATA TF): GskA required for cAMP-induced mobility shift; purified Flag-GskA restores
   shift in vitro [PMID:24653039].
 - DydA (Daydreamer, MRL adaptor) [PMID:23135995]; GflB (RapGEF) [PMID:27237792];
   PdeD, dynacortin, SogA [PMID:29626371]; RacE (Rho) Ser192 → mTORC2 activation
-  [PMID:31263268 "chemoattractant stimulation induces GSK-3-mediated S192 phosphorylation of
-  RacE-GDP to activate mTORC2-mediated AKT phosphorylation"]. Note: in 23135995 and 31263268
+  [source: PMID:31263268 "chemoattractant stimulation induces GSK-3-mediated S192 phosphorylation of RacE-GDP to activate mTORC2-mediated AKT phosphorylation"]. Note: in 23135995 and 31263268
   the in vitro phosphorylation used recombinant human GSK-3beta; in-cell dependence used
   gskA- cells or GSK-3 inhibitors.
 

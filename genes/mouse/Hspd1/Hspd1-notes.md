@@ -50,16 +50,14 @@ No earlier review existed for this gene. This review does not use any ProtNLM2 o
 
 1. **Essential mitochondrial chaperonin needed for folding of matrix proteins in vivo.**
    - Homozygous gene-trap null embryos die at E6.5–7.5. Heterozygotes are viable, and
-     Hspe1/Hsp10 is co-regulated with Hspd1 [PMID:20393889 "Homozygous Hspd1 mutant
-     embryos, however, died shortly after implantation"].
+     Hspe1/Hsp10 is co-regulated with Hspd1 [source: PMID:20393889 "Homozygous Hspd1 mutant embryos, however, died shortly after implantation"].
    - Adult cardiomyocyte deletion: proteomics identifies proteins "that rely on HSP60
      (HSP60-dependent) for correctly folding in mitochondria". Import of SIRT3 and NDUFA9
      is normal, but the imported protein is degraded faster [PMID:31209364]. So the
      mouse protein acts after import, as a folding and stability factor, not in import.
    - Hspd1+/- mice develop a late-onset motor deficit with a defect in complex III
      assembly [PMID:23466696]. Hsp60 interacts with MnSOD, which needs it to fold
-     [PMID:24151936 "we propose that MnSOD is a substrate of the Hsp60 folding
-     machinery"].
+     [source: PMID:24151936 "we propose that MnSOD is a substrate of the Hsp60 folding machinery"].
    - Tissue-specific deletions in intestinal epithelium (MT-UPR activation, loss of
      stemness; PMID:27786175), embryonic heart (PMID:38588611) and Tie2 lineage
      (yolk-sac erythropoiesis; PMID:31601784), plus the Hsp60+/- metabolic phenotypes

@@ -18,7 +18,7 @@ temporarily offline while we perform upgrades"; checked 2026-10-29 for
 protein-primed DNA replication. Covalently attached to both 5' ends of the
 linear 19,285-bp phi29 genome through a phosphoester bond between a serine
 hydroxyl and the terminal 5'-dAMP
-[PMID:6779279 "indicate that protein p3 is covalently linked to phi 29 DNA through a phosphoester bond between L-serine and 5'-dAMP, namely a O,5'-deoxyadenylyl-L-serine bond"].
+[source: PMID:6779279 "indicate that protein p3 is covalently linked to phi 29 DNA through a phosphoester bond between L-serine and 5'-dAMP, namely a O,5'-deoxyadenylyl-L-serine bond"].
 The linking residue is Ser-232; the S232T mutant protein "has been purified to
 homogeneity and shown to be inactive in the formation of the initiation
 complex; nevertheless, the mutant protein retains its ability to interact with
@@ -29,13 +29,13 @@ Three domains (crystal structure of the DNA polymerase/TP heterodimer, PDB
 polymerase, an intermediate domain (74-172) conferring specificity of the
 polymerase interaction, and a C-terminal priming domain (173-266) carrying
 Ser-232
-[PMID:16511564 "The 3.0 A resolution structure shows one domain of terminal protein making no interactions, a second binding the polymerase and a third domain containing the priming serine occupying the same binding cleft in the polymerase as duplex DNA does during elongation"].
+[source: PMID:16511564 "The 3.0 A resolution structure shows one domain of terminal protein making no interactions, a second binding the polymerase and a third domain containing the priming serine occupying the same binding cleft in the polymerase as duplex DNA does during elongation"].
 
 ## Core role 1: the protein primer
 
 DNA polymerases cannot start de novo synthesis; phi29 solves the end-replication
 problem by using the TP's serine hydroxyl as the primer
-[PMID:16511564 "The DNA polymerase of bacteriophage phi29 solves this problem by using a serine hydroxyl of terminal protein to prime replication"].
+[source: PMID:16511564 "The DNA polymerase of bacteriophage phi29 solves this problem by using a serine hydroxyl of terminal protein to prime replication"].
 Mechanism, from the review in PMID:22210885: "the DNA polymerase forms a
 heterodimer with a free TP that recognizes the origins and initiates
 replication using as primer the hydroxyl group of TP residue Ser232"; the
@@ -76,9 +76,9 @@ Direct evidence for the initiation reaction (the two CACAO GO:0006270 rows):
 
 The N-terminal domain binds DNA sequence-independently and tethers the phage
 genome and the replication machinery to the *B. subtilis* nucleoid
-[PMID:20823229 "the terminal proteins (TPs) of phages ϕ29 and PRD1, infecting the distantly related bacteria Bacillus subtilis and Escherichia coli , respectively, associate with the host bacterial nucleoid independently of other viral-encoded proteins"],
+[source: PMID:20823229 "the terminal proteins (TPs) of phages ϕ29 and PRD1, infecting the distantly related bacteria Bacillus subtilis and Escherichia coli , respectively, associate with the host bacterial nucleoid independently of other viral-encoded proteins"],
 and
-[PMID:20823229 "Analyses of phage ϕ29 revealed that the TP N-terminal domain (residues 1–73) possesses sequence-independent DNA-binding capacity and is responsible for its nucleoid association"].
+[source: PMID:20823229 "Analyses of phage ϕ29 revealed that the TP N-terminal domain (residues 1–73) possesses sequence-independent DNA-binding capacity and is responsible for its nucleoid association"].
 This matters functionally: "in the absence of the TP N-terminal domain the
 efficiency of ϕ29 DNA replication is severely affected" and "the TP recruits
 the phage DNA polymerase to the bacterial nucleoid" [PMID:20823229, Figs 1-4].
@@ -123,7 +123,7 @@ virus entry. {ECO:0000269|PubMed:14763988}", and with it the keywords
 Hydrolase (KW-0378), Virus entry into host cell (KW-1160) and the two
 cell-envelope/peptidoglycan-degradation keywords (KW-1235, KW-1236). These
 produce four IEA GOA rows. The source is
-[PMID:14763988 "The activity associated with virions of Bacillus subtilis phage ø29 and its relatives lies in the terminal protein gp3"].
+[source: PMID:14763988 "The activity associated with virions of Bacillus subtilis phage ø29 and its relatives lies in the terminal protein gp3"].
 
 That attribution has since been overturned. The phi29 tail protein gp13
 (UniProt P15132, annotated by UniProt itself as "Lysozyme-like glycosidase"

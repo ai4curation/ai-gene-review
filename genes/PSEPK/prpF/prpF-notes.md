@@ -1,8 +1,7 @@
 # prpF curation notes
 
 - UniProt accession Q88KF3 names the target `Aconitate isomerase`
-  [file:PSEPK/prpF/prpF-uniprot.txt,
-  "SubName: Full=Aconitate isomerase"].
+  [source: file:PSEPK/prpF/prpF-uniprot.txt "SubName: Full=Aconitate isomerase"].
 - Pathway-level family and locus analysis identifies it as PrpF, acting after
   AcnD to convert a methyl-trans-aconitate intermediate to
   2-methyl-cis-aconitate.

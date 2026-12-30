@@ -2,19 +2,18 @@
 
 - GmhB has a secure D-glycero-beta-D-manno-heptose 1,7-bisphosphate
   7-phosphatase activity and contributes to LPS core precursor synthesis
-  [file:PSEPK/gmhB/gmhB-uniprot.txt, "LPS core biosynthesis"].
+  [source: file:PSEPK/gmhB/gmhB-uniprot.txt "LPS core biosynthesis"].
 - The inherited GO:0097171 annotation is not accepted as a core process because
   KT2440 lacks a resolved HldD ortholog; the upstream GmhB reaction does not by
   itself establish the L,D stereochemical endpoint
-  [file:projects/P_PUTIDA/deep-research/PSEPK__adp-heptose-biosynthesis__ppu00541-deep-research-openscientist.md,
-  "is a genome-confirmed GAP in KT2440"].
+  [source: file:projects/P_PUTIDA/deep-research/PSEPK__adp-heptose-biosynthesis__ppu00541-deep-research-openscientist.md "is a genome-confirmed GAP in KT2440"].
 - GO:0009244 remains the endpoint-neutral biological-process anchor for GmhB.
 
 ## 2026-10-25 source-specific annotation audit
 
 All 7 seeded annotations were reviewed individually. The target-specific biochemical evidence is stronger than the earlier generated report recognized.
 
-- `just fetch-pmid 25848029 --force` successfully refreshed an abstract-only record to full text. The main text explicitly states: [PMID:25848029, "Here, we screened GmhB from Pseudomonas putida (UniProt: Q88RS0 ) and found the enzyme dephosphorylated five substrates"]. The paper reports beta-HBP catalytic efficiency of 1.8 × 10^6 M−1 s−1. Thus both the EXP and IEA GO:0034200 rows are ACCEPT with target-specific evidence.
+- `just fetch-pmid 25848029 --force` successfully refreshed an abstract-only record to full text. The main text explicitly states: [source: PMID:25848029 "Here, we screened GmhB from Pseudomonas putida (UniProt: Q88RS0 ) and found the enzyme dephosphorylated five substrates"]. The paper reports beta-HBP catalytic efficiency of 1.8 × 10^6 M−1 s−1. Thus both the EXP and IEA GO:0034200 rows are ACCEPT with target-specific evidence.
 - The five screened substrates include both HBP anomers, fructose 1,6-bisphosphate, D-allitol 6-phosphate and KDO 8-phosphate. This does not establish five physiological pathways. No extra MF/BP assertions are added from screening promiscuity.
 - The existing Falcon report was reused, not rewritten. Its statement that no direct target study was found is incomplete and contradicted by the explicitly identified Q88RS0 experiments. Its reference assessment now flags this limitation; it is only background for a compartment inference, not the source of the catalytic claim.
 - [PMID:11751812] reconstitutes the pathway with E. coli K-12 HldE/GmhB and A. thermoaerophilus enzymes in some mixtures. Its LPS mutant/biochemical results provide conserved-pathway context, not KT2440 mutant phenotypes. The UniProt LPS-core role is also expressly by similarity; localization is a PIRNR family inference.
@@ -59,8 +58,7 @@ epimerase. It does not. Two independent committed sources agree:
   [file:interpro/panther/PTHR43103/PTHR43103-entries.csv].
 - The project deep-research page concludes the same from KEGG, UniProt/UniRef, RefSeq
   and genome similarity search
-  [file:projects/P_PUTIDA/deep-research/PSEPK__adp-heptose-biosynthesis__ppu00541-deep-research-openscientist.md,
-  "is a genome-confirmed GAP in KT2440"].
+  [source: file:projects/P_PUTIDA/deep-research/PSEPK__adp-heptose-biosynthesis__ppu00541-deep-research-openscientist.md "is a genome-confirmed GAP in KT2440"].
 
 A reproducible UniProt query with a positive control is committed under the hldE
 gene's `hldE-bioinformatics/` folder and is cited by both rows.
