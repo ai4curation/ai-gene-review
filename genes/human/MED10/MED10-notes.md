@@ -1,0 +1,34 @@
+# MED10 evidence notes
+
+Middle module (NUT2); one of the subunits used to immunopurify mammalian Mediator.
+
+## Mediator complex context
+
+- [source: PMID:9989412 "Here we describe a new human factor, CRSP, that is required together with the TAF(II)s for transcriptional activation by Sp1."]
+- [source: PMID:11559591 "The removal of human Mediator abolished transcription by RNA polymerase II."]
+- [source: PMID:16595664 "TFIIB recruitment is Mediator-dependent, whereas Mediator recruitment is TFIIB-independent"]
+- [source: PMID:33958484 "The 26-subunit Mediator stimulates transcription and cyclin-dependent kinase 7 (CDK7)-mediated phosphorylation of the Pol II C-terminal domain (CTD)."]
+
+## MED10-specific evidence
+
+- [source: PMID:15175163 "By comparing MudPIT data sets obtained from six independent Mediator preparations immunoaffinity purified through their Nut2 (MED10), Med25 (MED9), Intersex (MED29), LCMR1 (MED19), AK007855 (MED28), or CRSP70 (MED26) subunits, we identify a set of consensus mammalian Mediator subunits."]
+- [source: PMID:25383669 "Sequential affinity chromatography (Supplementary Fig. 1a,b) yielded a MED4--MED7--MED10--MED21--MED31 complex containing all essential subunits of the middle module"]
+
+## UniProt curated statements
+
+- [source: file:human/MED10/MED10-uniprot.txt "Component of the Mediator complex, which is composed of MED1, MED4, MED6, MED7, MED8, MED9, MED10, MED11, MED12, MED13, MED13L, MED14, MED15, MED16, MED17, MED18, MED19, MED20, MED21, MED22, MED23, MED24, MED25, MED26, MED27, MED29, MED30, MED31, CCNC, CDK8 and CDC2L6/CDK11."]
+
+## Review decisions taken here
+
+- **Coactivator and coregulator activity is complex-level.** Every human assay behind these
+  rows used a purified multisubunit preparation (ARC, CRSP, DRIP, PC2, SMCC or TRAP), so the rows
+  are accepted and the core function records `contributes_to_molecular_function`, not a function
+  of the isolated subunit.
+- **`GO:0005515` protein binding rows are removed** as uninformative, per the project's
+  protein-binding policy, except where the partner identifies a specific activator-binding
+  function; those are `MODIFY`. Removal does not dispute the interaction.
+- **Nucleus rows are `TOO_GENERAL`** because this review accepts `located_in` nucleoplasm for the
+  same protein, which entails them.
+- **`GO:0032968` positive regulation of elongation** (NAS from the Mediator-depletion paper) is
+  marked over-annotated for every subunit without elongation-specific evidence; MED26 is the
+  exception and is accepted.
