@@ -324,8 +324,9 @@ A weaker form of the objection does survive, and it is not the same point from t
 paper's conclusion is that at least some nanowires evolved from non-filamentous multiheme
 cytochromes, and the *T. tepidum* c552 it points to is itself a classified family, whatever entry
 it carries. So the rule discards classified multiheme cytochromes while a true positive is argued
-to descend from a classified multiheme cytochrome lineage. That tension is real; what was false is
-the specific claim that the screen removes `IPR003321`, the family AvECN descends from. The rule's
+to descend from a classified multiheme cytochrome lineage. That tension is real. What was false was never that the
+screen removes `IPR003321` — it does, as above — but the identification of `IPR003321` as the
+family AvECN descends from. The rule's
 other weakness is that it keeps a protein because InterPro has not named it. That
 is the same annotation-coverage dependence as the transmembrane clause in
 [BASELINE.md](EXTRACELLULAR_CYTOCHROME_NANOWIRES/BASELINE.md), and it is the clearest reason to
