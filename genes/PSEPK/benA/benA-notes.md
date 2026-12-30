@@ -50,7 +50,7 @@ BenA is a Rieske-type aromatic ring-hydroxylating dioxygenase alpha subunit:
 - 452 amino acids, 51.5 kDa
 
 Homologs include XylX from the TOL plasmid pWW0 (58.3% identity to Acinetobacter BenA)
-[PMID:1938949 "comparison of aligned XylX-BenA amino acid sequences revealed respective identities of 58.3%"]
+[source: PMID:1938949 "comparison of aligned XylX-BenA, XylY-BenB, and XylZ-BenC amino acid sequences revealed respective identities of 58.3"]
 
 ## Biotechnological Relevance
 

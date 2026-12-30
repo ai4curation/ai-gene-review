@@ -4,7 +4,7 @@
 
 `just fetch-gene BACCE phnW` resolved to Q8RLU1 (PHNW_BACCE), not a strain-specific substitute. The UniProt record links the nucleotide sequence to B. cereus ATCC 43881 / AI-2 and Baker's 1996 thesis. It assigns the PhnW class-V aminotransferase subfamily with HAMAP MF_01376, InterPro IPR012703 and PANTHER PTHR42778:SF1. These support an inferred catalytic role in the first step of PhnWX 2-aminoethylphosphonate degradation.
 
-**Sequence limitation:** the reviewed record is 344 aa and has a C-terminal NON_TER feature, a probable-fragment caution, and a frameshift caution on AAL83669.1. [UniProtKB:Q8RLU1, CC:CAUTION, "Upon comparison to orthologs, this is probably a fragment."] Do not use this accession as evidence for an experimentally active intact Bacillus PhnW, and do not interpret the sequence warning as proof that the native bacterial gene is nonfunctional. Resolving that distinction requires resequencing the original isolate.
+**Sequence limitation:** the reviewed record is 344 aa and has a C-terminal NON_TER feature, a probable-fragment caution, and a frameshift caution on AAL83669.1. [source: file:BACCE/phnW/phnW-uniprot.txt "Upon comparison to orthologs, this is probably a fragment."] (CC:CAUTION) Do not use this accession as evidence for an experimentally active intact Bacillus PhnW, and do not interpret the sequence warning as proof that the native bacterial gene is nonfunctional. Resolving that distinction requires resequencing the original isolate.
 
 The two GOA assertions are retained as inferred gene-function assignments. The reaction and process are supported by specific curated family classification rather than by the protein name, GO lines, or another gene's annotations. No location annotation is invented.
 

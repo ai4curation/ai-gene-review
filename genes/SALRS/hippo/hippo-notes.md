@@ -39,16 +39,16 @@ API, QuickGO). No `-deep-research-*.md` file exists for this gene.
 
 ## Experimental findings (Combredet & Brunet preprint, full text cached)
 
-- Two KO clones per gene [DOI:10.1101/2024.07.13.603360 "isolated two knockout clones for each gene by insertion"].
+- Two KO clones per gene [source: DOI:10.1101/2024.07.13.603360 "isolated two knockout clones for each gene by insertion"].
 - hippo and warts KO proliferate more slowly
-  [DOI:10.1101/2024.07.13.603360 "On the other hand, hippopac1 and warts pac1 KO clones proliferated markedly slower"]
+  [source: DOI:10.1101/2024.07.13.603360 "On the other hand, hippopac1 and warts pac1 KO clones proliferated markedly slower"]
   (doubling time about 11.7 h for hippo versus about 8.1 h for wild type, per the same paragraph).
 - hippo KO rosettes are normal in size
-  [DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type (11.6 ± 1.7 cells and 9.8 ± 3.1 cells"].
+  [source: DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type (11.6 ± 1.7 cells and 9.8 ± 3.1 cells"].
 - All KO clones form rosettes
-  [DOI:10.1101/2024.07.13.603360 "all six KO clones reliably developed into rosettes, as did wild-type cells"].
+  [source: DOI:10.1101/2024.07.13.603360 "all six KO clones reliably developed into rosettes, as did wild-type cells"].
 - Authors' framing: slower growth is the opposite of the animal loss-of-function phenotype
-  [DOI:10.1101/2024.07.13.603360 "down proliferation in S. rosetta, which is the opposite of their animal loss-of-function phenotype"].
+  [source: DOI:10.1101/2024.07.13.603360 "down proliferation in S. rosetta, which is the opposite of their animal loss-of-function phenotype"].
 - The published version (PMID:41037400, abstract only cached) mentions only warts and
   yorkie knockouts in the abstract.
 

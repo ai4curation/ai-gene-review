@@ -20,7 +20,7 @@ gcl (germ cell-less) encodes a 569 aa BTB/POZ-domain protein that is a critical 
 - Loss of gcl causes loss of pole cells but not posterior somatic cells
 
 ### Nuclear Envelope Requirements (1999)
-[PMID:10545238 "germ cell-less is required only during the establishment of the germ cell lineage of Drosophila and has activities which are dependent and independent of its localization to the nuclear envelope." Robertson et al., Development, 1999]
+"germ cell-less is required only during the establishment of the germ cell lineage of Drosophila and has activities which are dependent and independent of its localization to the nuclear envelope." (PMID:10545238) (Robertson et al., Development, 1999)
 - GCL localizes to the nucleoplasmic surface of the nuclear envelope
 - Nuclear envelope localization is important but some activities are independent of it
 

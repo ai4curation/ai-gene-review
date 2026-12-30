@@ -12,7 +12,7 @@
 
 ## Physiological Role
 
-- Deletion of phaZ increases and stabilizes PHA accumulation, showing that PP_5004 participates in poly(3-hydroxyalkanoate) metabolic process in vivo. [PMC3918157, "the Delta phaZ knockout phenotype suggests that the PhaZ depolymerase is a major determinant of PHA accumulation and maintenance in the cell"; https://pmc.ncbi.nlm.nih.gov/articles/PMC3918157/]
+- Deletion of phaZ increases and stabilizes PHA accumulation, showing that PP_5004 participates in poly(3-hydroxyalkanoate) metabolic process in vivo. [PMC3918157; quoted from the paper, not in our copy: the Delta phaZ knockout phenotype suggests that the PhaZ depolymerase is a major determinant of PHA accumulation and maintenance in the cell; https://pmc.ncbi.nlm.nih.gov/articles/PMC3918157/]
 - PhaZ is associated with polyhydroxyalkanoate granules rather than glycerolipid catabolism. [JBC 2007 PDF, "Identification of PhaZ as granule-associated protein"; PMC6922519, "the gene encoding the PHA depolymerase (phaZ; PP_5004) was deleted"; https://pdfs.semanticscholar.org/ae3e/1d24baa56e7222a02f12b2b3b75ee84cee02.pdf; https://pmc.ncbi.nlm.nih.gov/articles/PMC6922519/]
 
 ## GO Review Implications

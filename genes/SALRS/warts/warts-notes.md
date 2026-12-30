@@ -45,13 +45,13 @@ API, QuickGO). No `-deep-research-*.md` file exists for this gene.
 
 ## Experimental findings (Combredet & Brunet preprint, full text cached)
 
-- Rosette size: [DOI:10.1101/2024.07.13.603360 "warts pac1 cells grew into giant rosettes containing about twice as many cells as wild-type ones (21.1 ± 4.4 versus 10.9 ± 3.8 cells per rosette, respectively)"];
-  maxima [DOI:10.1101/2024.07.13.603360 "as many as 60 cells, while their wild type counterparts did not exceed 25 cells"].
-- ECM: [DOI:10.1101/2024.07.13.603360 "that ECM core appeared larger and with a more conspicuously branched geometry in warts pac1"].
-- Growth: [DOI:10.1101/2024.07.13.603360 "On the other hand, hippopac1 and warts pac1 KO clones proliferated markedly slower"]
+- Rosette size: [source: DOI:10.1101/2024.07.13.603360 "warts pac1 cells grew into giant rosettes containing about twice as many cells as wild-type ones (21.1 ± 4.4 versus 10.9 ± 3.8 cells per rosette, respectively)"];
+  maxima [source: DOI:10.1101/2024.07.13.603360 "as many as 60 cells, while their wild type counterparts did not exceed 25 cells"].
+- ECM: [source: DOI:10.1101/2024.07.13.603360 "that ECM core appeared larger and with a more conspicuously branched geometry in warts pac1"].
+- Growth: [source: DOI:10.1101/2024.07.13.603360 "On the other hand, hippopac1 and warts pac1 KO clones proliferated markedly slower"]
   (doubling about 10.2 h versus 8.1 h wild type).
-- Rosettes still form: [DOI:10.1101/2024.07.13.603360 "all six KO clones reliably developed into rosettes, as did wild-type cells"].
-- Authors' conclusion: [DOI:10.1101/2024.07.13.603360 "These observations pinpoint warts as a genetic regulator of S. rosetta rosette size"].
+- Rosettes still form: [source: DOI:10.1101/2024.07.13.603360 "all six KO clones reliably developed into rosettes, as did wild-type cells"].
+- Authors' conclusion: [source: DOI:10.1101/2024.07.13.603360 "These observations pinpoint warts as a genetic regulator of S. rosetta rosette size"].
 - Published version adds RNA-seq: [PMID:41037400 "RNA sequencing revealed that Warts and Yorkie regulated several extracellular matrix genes involved in multicellularity (including couscous)"];
   [PMID:41037400 "suggesting that Hippo signaling regulates multicellular size in choanoflagellates by modulating matrix secretion"].
 - Not measured: Warts kinase activity, Yorkie phosphorylation or localization, Warts

@@ -9,7 +9,7 @@ Context: 5'->3' excision exonuclease candidate for the MMR module.
 - ssDNA-specific 5'-3' exonuclease, no dsDNA exo/endo activity [PMID:2649886 "The RecJ nuclease degraded linear single-stranded DNA but did not have exonuclease activity on linear double-stranded substrates"; "greater activity on duplex DNA molecules with 5'-rather than 3'-single-stranded tails"].
 - Required for RecF-pathway recombination [PMID:6317649 "a gene essential for the RecF pathway of recombination"].
 - Daughter-strand gap repair after UV [PMID:3286613 "the recJ mutation produced a deficiency in the repair of daughter strand gaps in uvrB recB cells"]; RecJ ExoVII double mutant extremely UV sensitive [PMID:9584082].
-- MMR excision, redundant with ExoVII, ExoI, ExoX [PMID:11418610; PMID:11381137 "These observations confirm involvement of the four exonucleases in methyl-directed mismatch repair in vivo"].
+- MMR excision, redundant with ExoVII, ExoI, ExoX [PMID:11418610, PMID:11381137; quoted from the paper, not in our copy: These observations confirm involvement of the four exonucleases in methyl-directed mismatch repair in vivo].
 
 ### Decisions
 

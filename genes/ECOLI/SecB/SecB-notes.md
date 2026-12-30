@@ -11,7 +11,7 @@ SecA at membrane export sites.
   unusually strong antifolding activity and that it maintains secretory proteins in an
   unfolded, secretion-competent state while targeting them to SecA
   [PMID:27501151, "SecB is a multitasking molecular chaperone in the cytosol that exhibits an unusually strong antifolding activity"]
-  [PMID:27501151, "SecB is responsible for maintaining secretory proteins in an unfolded, secretion-competent state, as well as for their targeted delivery to the SecA ATPase"].
+  [source: PMID:27501151 "SecB is responsible for maintaining secretory proteins in an unfolded, secretion-competent state7–10, as well as for their targeted delivery to the SecA ATPase7,11."].
 - NMR structures establish the physical basis: non-native proteins engage extended
   hydrophobic grooves and wrap around the SecB tetramer
   [PMID:27501151, "The most remarkable feature is that PhoA wraps around SecB in an overall arrangement that maximizes the interacting surface between the client protein, which is held in an unfolded conformation, and the chaperone."].

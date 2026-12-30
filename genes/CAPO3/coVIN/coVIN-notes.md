@@ -10,9 +10,7 @@ publications and the bioRxiv preprint of PMID:32857975 (read 2026-10-01).
   834 aa, unreviewed, submitted name "Vinculin"; "Belongs to the vinculin/alpha-catenin
   family" (ARBA). PANTHER PTHR46180 (VINCULIN).
 - The paper's anti-vinculin antibody was raised against this protein: preprint methods
-  [DOI:10.1101/2020.02.27.967653 "The vinculin-antigen is a polypeptide corresponding to
-  the C-terminus region of one of the vinculin homologs (CAOG_05123, amino acid region
-  335-834)"]. CAOG_05123 = CAOG_005123 = A0A0D2WSN3. The antigen ends at residue 834,
+  [source: DOI:10.1101/2020.02.27.967653 "The vinculin-antigen is a polypeptide corresponding to the C-terminus region of one of the vinculin homologs (CAOG_05123, amino acid region 335-834)"]. CAOG_05123 = CAOG_005123 = A0A0D2WSN3. The antigen ends at residue 834,
   the length of the UniProt model, so the gene model used matches.
 - Second vinculin paralog in Capsaspora: A0A0D2UBD6 (CAOG_003344, 1038 aa, ProtNLM name
   "Vinculin", PTHR46180, two Pfam PF01044 hits). Checked via UniProt REST 2026-10-01.
@@ -40,8 +38,7 @@ publications and the bioRxiv preprint of PMID:32857975 (read 2026-10-01).
 
 - Immunostaining of fixed adherent Capsaspora cells with the anti-CAOG_05123 antibody
   (rat polyclonal, Genecust) plus phalloidin:
-  [DOI:10.1101/2020.02.27.967653 "Distinct patches of vinculin are observed in the
-  filopodia."]; "both antibodies stain the cell body and multiple distinct patches along
+  [source: DOI:10.1101/2020.02.27.967653 "Distinct patches of vinculin are observed in the filopodia."]; "both antibodies stain the cell body and multiple distinct patches along
   filopodia".
 - Co-immunostaining with anti-integrin beta2 (β2E3): partial overlap
   ["Co-immunostaining showed a partial overlap, some patches contain both, whereas others

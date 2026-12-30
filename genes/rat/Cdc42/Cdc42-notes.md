@@ -17,8 +17,7 @@
 
 - Core MF: G protein activity (GO:0003925) plus GTPase activity and GTP binding; effector
   binding via GBD domain binding / GTP-dependent protein binding.
-  [UniProtKB:Q8CFN2 "Plasma membrane-associated small GTPase which cycles between an active
-  GTP-bound and an inactive GDP-bound state"]
+  [source: file:rat/Cdc42/Cdc42-uniprot.txt "Plasma membrane-associated small GTPase which cycles between an active GTP-bound and an inactive GDP-bound state"]
 - Core BPs: actin filament organization, positive regulation of filopodium assembly,
   establishment of cell polarity; Rho protein signal transduction as the refinement of the IBA
   signal transduction row.

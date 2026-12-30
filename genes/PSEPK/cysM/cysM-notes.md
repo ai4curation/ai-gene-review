@@ -4,8 +4,7 @@
 
 - Q88MC0 is the KT2440 CysM-family enzyme (IPR005858). Its exact record assigns
   the same sulfide-dependent GO:0004124 reaction as CysK and maps the PLP
-  cofactor [UniProtKB:Q88MC0, "Reaction=O-acetyl-L-serine + hydrogen sulfide =
-  L-cysteine + acetate;"].
+  cofactor [source: file:PSEPK/cysM/cysM-uniprot.txt "Reaction=O-acetyl-L-serine + hydrogen sulfide = L-cysteine + acetate;"].
 - The core review does not infer thiosulfate specificity from the gene symbol.
   That chemistry is left as a hypothesis because P. aeruginosa CysM, not
   Q88MC0, has been shown to produce S-sulfocysteine

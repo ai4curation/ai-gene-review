@@ -1,6 +1,6 @@
 # eIF3a (Q4QEJ8)
 
-Table 2 maps eIF3a to the Friedlin locus. [PMID:25539953, Table 2, “eIF3a | LmjF.17.0010 | 774 (87.6) | 20 (38) | 51 | Hypothetical protein, conserved”]
+Table 2 maps eIF3a to the Friedlin locus. [source: PMID:25539953 "eIF3a | LmjF.17.0010 | 774 (87.6) | 20 (38) | 51 | Hypothetical protein, conserved"] (Table 2)
 
 The anti-e experiment recovered the native complex from L. infantum. [PMID:25539953, “IP reactions were set up using total L. infantum cytoplasmic extract and the affinity purified antibodies directed against Leishmania EIF3E, as well as the respective pre-immune control serum (IP Control).”]
 

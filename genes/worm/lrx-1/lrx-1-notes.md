@@ -33,8 +33,8 @@ While specific functional data for lrx-1 is limited, related lipoprotein recepto
 
 ### LRP-1 and LRP-2
 - Major lipoprotein receptors in C. elegans with well-characterized functions
-- LRP-1 essential for molting and cuticle shedding [PMID:9876188 "mutations confer a striking defect, an inability to shed and degrade all of the old cuticle at each of the larval molts"]
-- LRP-2 regulates glutamatergic signaling and GLR-1 receptor trafficking [PMID:37179968 "lrp-2 loss-of-function mutants have defects in glutamatergic mechanosensory nose-touch behavior"]
+- LRP-1 essential for molting and cuticle shedding [source: PMID:9876188 "mutations confer a striking defect, an inability to shed and degrade all of the old cuticle at each of the larval molts"]
+- LRP-2 regulates glutamatergic signaling and GLR-1 receptor trafficking [source: PMID:37179968 "lrp-2 loss-of-function mutants have defects in glutamatergic mechanosensory nose-touch behavior"]
 - Both involved in vulval development and Wnt signaling [PMID:32550404]
 
 ### Functional Context from LRP Family

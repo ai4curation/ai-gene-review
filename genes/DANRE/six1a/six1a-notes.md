@@ -34,7 +34,7 @@ Zebrafish has two SIX1 co-orthologues and their names were swapped between paper
 - O'Brien 2014 uses ZFIN names and says so
   [PMID:24634509 "there are two SIX1 orthologs in zebrafish, six1a and six1b (that latter of which was formerly known as six1a"].
   Their six1a CDS primer starts ATGTCAATCTTGCCCTCG (M-S-I-L-P-S), which matches Q6DHF9, not
-  Q6NZ04 (M-S-M-L-P-S) [PMID:24634509 "ATGTCAATCTTGCCCTCGTT"]; their six1a MO is
+  Q6NZ04 (M-S-M-L-P-S) [PMID:24634509; quoted from the paper, not in our copy: ATGTCAATCTTGCCCTCGTT]; their six1a MO is
   [PMID:24634509 "six1a MO (5′-CAAGATTGACATGGCTCCCCTATGC-3′)"], whose reverse complement covers the
   same start codon.
 - Nord 2013 uses ZFIN names (UniProt six1b caution: "called six1b by ZFIN and in PubMed:23444384").

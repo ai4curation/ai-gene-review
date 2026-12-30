@@ -10,11 +10,9 @@ UniProt, and the PTHR44068 family review directly.
 Reviewed local evidence:
 
 - `Q4W9V1` is the reviewed A. fumigatus Af293 Erg6/SMT-family sterol
-  24-C-methyltransferase encoded by `erg6`/`AFUA_4G03630` [UniProt:Q4W9V1,
-  "Name=erg6 {ECO:0000303|PubMed:16110826}; ORFNames=AFUA_4G03630"].
+  24-C-methyltransferase encoded by `erg6`/`AFUA_4G03630` [source: file:ASPFU/erg6/erg6-uniprot.txt "Name=erg6 {ECO:0000303|PubMed:16110826}; ORFNames=AFUA_4G03630"].
 - UniProt curates the exact A. fumigatus Erg6 reaction as lanosterol + SAM to
-  eburicol [UniProt:Q4W9V1, "Reaction=lanosterol +
-  S-adenosyl-L-methionine = eburicol + S-adenosyl-"].
+  eburicol [source: file:ASPFU/erg6/erg6-uniprot.txt "Reaction=lanosterol + S-adenosyl-L-methionine = eburicol + S-adenosyl-"].
 - Xie et al. 2024 is the key primary paper. It generated tetracycline-repressible
   and inducible `erg6` mutants, showed severe growth/viability defects when
   `erg6` was repressed, measured ergosterol depletion with lanosterol

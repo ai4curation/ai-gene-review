@@ -9,8 +9,7 @@ from secreted and periplasmic proteins [file:PSEPK/lepB/lepB-uniprot.txt
 and periplasmic proteins."].
 
 The local UniProt record still maps the S26 peptidase to GO:0006465
-[file:PSEPK/lepB/lepB-uniprot.txt "GO; GO:0006465; P:signal peptide processing;
-IEA:InterPro."]. The authoritative [QuickGO term endpoint](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0006465),
+[file:PSEPK/lepB/lepB-uniprot.txt: GO; GO:0006465; P:signal peptide processing; IEA:InterPro.]. The authoritative [QuickGO term endpoint](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0006465),
 retrieved 2026-08-08, returns `isObsolete: true`, names the term `obsolete signal
 peptide processing`, and gives the definition "OBSOLETE. The proteolytic removal
 of a signal peptide from a protein during or after transport to a specific

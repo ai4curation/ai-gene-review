@@ -120,9 +120,7 @@ is the functionally load-bearing claim and is the one supported by mutagenesis i
 et al.
 
 A related 2025 paper on the sibling AcrIE5 states the comparison explicitly
-[PMID:41161091 — not cached, abstract only via E-utilities: "AcrIE5 may compete with
-DNA binding to the PAM recognition site of type I-E Cascade, similar to AcrIE3 and
-AcrIE4"]. Not cited in the review (not in `publications/`).
+[source: PMID:41161091 "AcrIE5 may compete with DNA binding to the PAM recognition site of type I-E Cascade, similar to AcrIE3 and AcrIE4"] (not cached, abstract only via E-utilities). Not cited in the review (not in `publications/`).
 
 ## Ontology gap: no MF term for anti-CRISPR activity
 

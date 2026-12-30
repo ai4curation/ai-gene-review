@@ -13,9 +13,7 @@
   GT2 chitin synthases.
 - Banks et al. made individual H99 chitin synthase deletion mutants and report
   deleting more than 97 percent of `CHS4` in the relevant construct
-  [PMID:16278457, "This resulted in the deletion of greater than 95% of CHS1,
-  greater than 81% of CHS2, greater than 99% of CHS3, greater than 97% of
-  CHS4"]. The PMID cache is abstract-only because the fetcher hit a
+  [source: PMID:16278457 "This resulted in the deletion of greater than 95% of CHS1, greater than 81% of CHS2, greater than 99% of CHS3, greater than 97% of CHS4"]. The PMID cache is abstract-only because the fetcher hit a
   publisher-restricted PMC path; the ASM PDF was consulted for the
   CHS4-specific Fig. 8 result on page 1910 that `chs4` and `chs5` strains had
   about half as much chitin as wild type.

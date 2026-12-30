@@ -72,8 +72,7 @@ and morphology scores for each transcription-regulator knockout, but the
 BCR1-specific spreadsheet cells are not present in the cached Markdown.
 
 Elson et al. identified BCR1 mRNA as She3-bound in yeast and hyphal RNA
-immunoprecipitation arrays [PMID:19779551,
-"orf19.723BCR1USV1Transcription factorBiofilm regulationXXXX"]. The same paper
+immunoprecipitation arrays [PMID:19779551; quoted from the paper, not in our copy: orf19.723BCR1USV1Transcription factorBiofilm regulationXXXX]. The same paper
 deleted 33 genes whose transcripts were She3-bound and reported that about one
 third had solid-medium filamentation defects. The cached full text does not
 state which deletion phenotype belonged to BCR1, so the Elson row is kept only

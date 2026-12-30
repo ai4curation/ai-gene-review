@@ -45,7 +45,7 @@ All quotes below were verified as verbatim substrings of the cached `publication
 - Physically and functionally partners with the helicase **ZNFX-1**:
   [PMID:29769721 "3xFLAG::WAGO-4 co-precipitates with HA::ZNFX-1, but not a HA tagged negative control protein HA::HRDE-1,"]
 - WAGO-4 is required for ZNFX-1 to engage target mRNA:
-  [PMID:29769721 "in wago-4 mutant animals, ZNFX-1 failed [to] interact with the oma-1 mRNA in response to oma-1 RNAi"]
+  [source: PMID:29769721 "in wago-4 mutant animals, ZNFX-1 failed to interact with the oma-1 mRNA in response to oma-1 RNAi"]
   (verbatim string in text: "in wago-4 mutant animals, ZNFX-1 faile")
 - Genetically/physically interacts with the KH-domain RBP **MINA-1**:
   [PMID:30728462 "WAGO-4 co-precipitated with MINA-1, suggesting a potential protein–protein interaction."]
@@ -54,7 +54,7 @@ All quotes below were verified as verbatim substrings of the cached `publication
 - Cytoplasmic; germline perinuclear foci:
   [PMID:29791857 "accumulates at the perinuclear foci in the germline"]
 - P-granule associated (transient component), adjacent to P granules:
-  [PMID:30728462 "WAGO-4, like several other Argonautes including ALG-3, PRG-1, and CSR-1, is a transient component of P granules and localizes adjacent to P granules in germ cells."]
+  [source: PMID:30728462 "WAGO-4, like several other Argonautes including ALG-3, PRG-1, and CSR-1 [ 41 , 42 ], is a transient component of P granules and localizes adjacent to P granules in germ cells."]
 - With ZNFX-1, localizes to P granules in early germline blastomeres:
   [PMID:29769721 "in early P1-P3 germline blastomeres, ZNFX-1 and WAGO-4 localize to P granules."]
 - Defines a distinct condensate, the **Z granule**, between P granules and Mutator foci:

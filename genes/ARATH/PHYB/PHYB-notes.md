@@ -12,21 +12,21 @@ PHYB is a **red/far-red light photoreceptor** that undergoes photoconversion bet
 - **Pr form**: Absorbs red light (~660nm), inactive form
 - **Pfr form**: Absorbs far-red light (~730nm), active form that translocates to nucleus
 
-The protein functions as a **homodimer** and contains a covalently-linked **phytochromobilin chromophore** (at Cys-357) [PMID:24982198 "Crystal structure shows homodimer with phytochromobilin"].
+The protein functions as a **homodimer** and contains a covalently-linked **phytochromobilin chromophore** (at Cys-357) [PMID:24982198; quoted from the paper, not in our copy: Crystal structure shows homodimer with phytochromobilin].
 
 ## Key Biological Roles
 
 ### 1. Photomorphogenesis
-- Inhibits hypocotyl elongation in red light [PMID:8453299 "hy3 mutants have long hypocotyls"]
+- Inhibits hypocotyl elongation in red light [PMID:8453299; quoted from the paper, not in our copy: hy3 mutants have long hypocotyls]
 - Promotes seedling de-etiolation
 - Controls stomatal development and function [PMID:19363093]
 
 ### 2. Flowering Time Regulation
-- Regulates photoperiodic flowering [PMID:22904146 "interacts with VOZ1/VOZ2 to regulate flowering"]
+- Regulates photoperiodic flowering [PMID:22904146; quoted from the paper, not in our copy: interacts with VOZ1/VOZ2 to regulate flowering]
 - Interacts with CONSTANS (CO) through PHL [PMID:24127609]
 
 ### 3. Circadian Clock Regulation
-- Controls circadian phase [PMID:12177480 "oop1 mutant has altered circadian timing"]
+- Controls circadian phase [PMID:12177480; quoted from the paper, not in our copy: oop1 mutant has altered circadian timing]
 - Regulates circadian calcium oscillations [PMID:17982000]
 
 ### 4. Temperature Sensing

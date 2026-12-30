@@ -7,7 +7,7 @@ Dscam1 (Down syndrome cell adhesion molecule 1) is a remarkable cell surface rec
 
 ### 1. Homophilic Binding and Self-Recognition
 - Dscam1 mediates isoform-specific homophilic binding - each isoform preferentially binds to itself [PMID:15339666 "Alternative splicing of Drosophila Dscam generates axon guidance receptors that exhibit isoform-specific homophilic binding"]
-- The binding specificity is determined by three variable Ig domains (Ig2, Ig3, Ig7) [PMID:15339666 "sequences within three Ig domains determine binding specificity"]
+- The binding specificity is determined by three variable Ig domains (Ig2, Ig3, Ig7) [PMID:15339666; quoted from the paper, not in our copy: sequences within three Ig domains determine binding specificity]
 - Crystal structures reveal a symmetric "double-S shape" dimer interface [PMID:18805093 "A double S shape provides the structural basis for the extraordinary binding specificity"]
 
 ### 2. Axon Guidance Receptor Activity

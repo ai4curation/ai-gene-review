@@ -64,7 +64,7 @@ Date: 2026-11-16. De-novo review for the MOD descriptions project (IBA-novel bat
   determination were not reproduced with a clean null
   [PMID:12663533 "homozygosity for dsir2(17) had no apparent deleterious effects on viability, developmental rate, or sex ratio, and it fully complemented sir2(ex10)"]
   [PMID:12663533 "Moreover, through a genetic test, we ruled out the reported effect of dSir2(ex10) on Sex-lethal expression."].
-  Independent nulls are viable and fertile [PMID:12524341; PMID:19951294 "These Sir2 null mutant flies were fully viable and fertile, and showed no obvious morphological or behavioral defects."].
+  Independent nulls are viable and fertile [PMID:12524341, PMID:19951294; quoted from the paper, not in our copy: These Sir2 null mutant flies were fully viable and fertile, and showed no obvious morphological or behavioral defects.].
 - In vitro, dSir2 represses transcription from hyperacetylated histone-DNA templates
   [PMID:12571358 "we observed potent (50- to 100-fold) NAD-dependent transcriptional repression by purified dSir2"].
 
@@ -85,7 +85,7 @@ Date: 2026-11-16. De-novo review for the MOD descriptions project (IBA-novel bat
   [PMID:21938067 "We found that dietary restriction increased fly lifespan independently of dSir2."].
 - Whitaker et al. 2013: modest (2 to 5-fold) induction extends lifespan, higher levels are toxic
   [PMID:24036492 "Using approaches that allow us to titrate dSir2 expression, we describe here a strong dose-dependent effect of dSir2 on life span."].
-- Loss-of-function shortens lifespan in some studies [PMID:12663533; PMID:17159295 "Suppression of the Sir2 in neurons and ubiquitous silencing of the Sir2-like genes shortened life spans."],
+- Loss-of-function shortens lifespan in some studies [PMID:12663533, PMID:17159295; quoted from the paper, not in our copy: Suppression of the Sir2 in neurons and ubiquitous silencing of the Sir2-like genes shortened life spans.],
   not in others [PMID:12524341 title: "does not affect life span"]. The lifespan role is unresolved.
 - GOA has a NOT|involved_in determination of adult lifespan row from Burnett et al. (IMP). The paper
   refutes the overexpression and dietary-restriction claims but its authors state

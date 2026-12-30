@@ -8,8 +8,7 @@ Core function judgment: JAK1 is a receptor-associated, non-receptor protein
 tyrosine kinase that phosphorylates receptor tails and STAT proteins in
 cytokine signaling. UniProt describes JAK1 as a non-receptor tyrosine kinase
 involved in IFN-alpha/beta/gamma pathways, IL-2 and IL-10 receptor signaling,
-and direct STAT phosphorylation [UniProt:P52332 "Directly phosphorylates STAT
-proteins"]. Mouse conditional knockout resources and cytokine-signaling studies
+and direct STAT phosphorylation [source: file:mouse/Jak1/Jak1-uniprot.txt "Directly phosphorylates STAT proteins"]. Mouse conditional knockout resources and cytokine-signaling studies
 support a broad immune/cytokine signaling role [PMID:27671227 "Generation of
 Janus kinase 1 (JAK1) conditional knockout mice"; PMID:8272873 "Association and
 activation of Jak-Tyk kinases"].

@@ -14,7 +14,7 @@
 
 ## Pathway Context And Regulation
 
-- `glk` is physically linked to the Entner-Doudoroff pathway because `edd` and `glk` form one operon in KT2440. [PMID:19506074 Regulation of Glucose Metabolism in *Pseudomonas*: The Phosphorylative Branch and Entner-Doudoroff Enzymes Are Regulated by a Repressor Containing a Sugar Isomerase Domain, "The edd and glk genes form another operon that encodes, respectively, 6-phosphogluconate dehydratase (the first enzyme of the Entner-Doudoroff pathway) and glucokinase (an enzyme of the glucose phosphorylative pathway)."]
+- `glk` is physically linked to the Entner-Doudoroff pathway because `edd` and `glk` form one operon in KT2440. [PMID:19506074; quoted from the paper, not in our copy: The edd and glk genes form another operon that encodes, respectively, 6-phosphogluconate dehydratase (the first enzyme of the Entner-Doudoroff pathway) and glucokinase (an enzyme of the glucose phosphorylative pathway).] (Regulation of Glucose Metabolism in *Pseudomonas*: The Phosphorylative Branch and Entner-Doudoroff Enzymes Are Regulated by a Repressor Containing a Sugar Isomerase Domain)
 
 - Because of this genomic organization, the glucokinase pathway is co-induced with Entner-Doudoroff genes and is expressed even during growth on gluconate or 2-ketogluconate. [PMID:19506074 Regulation of Glucose Metabolism in *Pseudomonas*: The Phosphorylative Branch and Entner-Doudoroff Enzymes Are Regulated by a Repressor Containing a Sugar Isomerase Domain, "the glucokinase pathway genes are co-transcribed with Entner-Doudoroff pathway enzymes"; "the glucokinase pathway is induced when bacteria are exposed to gluconate and 2-ketogluconate."]
 

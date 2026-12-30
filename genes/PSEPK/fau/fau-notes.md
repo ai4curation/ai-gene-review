@@ -10,8 +10,7 @@ PTHR23407:SF1 5-formyltetrahydrofolate cyclo-ligase family
 PTN000601268 from experimentally supported family members including E. coli
 YgfA. The same positive, non-negated PAINT node supports GO:0009396, which is
 not restricted to de novo folate-ring synthesis
-[file:interpro/panther/PTHR23407/PTHR23407-paint.tsv
-"PTHR23407\tPTN000601268\tGO:0009396\tP\tIBD\tfalse"].
+[file:interpro/panther/PTHR23407/PTHR23407-paint.tsv; not found word for word: PTHR23407\tPTN000601268\tGO:0009396\tP\tIBD\tfalse].
 
 The max3 OpenScientist gene report found no direct biochemical or genetic
 characterization of Q88CH8. It independently recapitulates the target

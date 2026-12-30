@@ -71,7 +71,7 @@ Initial characterization of RumA, establishing the presence of a [4Fe-4S] cluste
 "Erythromycin resistance mutations in ribosomal proteins L22 and L4 perturb the higher order structure of 23 S ribosomal RNA."
 
 - L22 mutation influences modification at m5U747 position
-- [PMID:10369764 "The L22 mutation influences modification in domain II at positions m5U747, G748, and A1268"]
+- [source: PMID:10369764 "The L22 mutation influences modification in domain II at positions m5U747, G748, and A1268"]
 - This indicates that m5U747 is in domain II of 23S rRNA and its accessibility is influenced by ribosomal protein L22
 
 ### PMID:17459887 - Urbonavicius et al. 2007, Nucleic Acids Res 35:3297-305

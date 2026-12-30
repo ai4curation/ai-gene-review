@@ -8,8 +8,8 @@ PMID:16621825 shared claim; `tatA` and `tatC` are already merged.
 Single-pass inner-membrane subunit of the twin-arginine translocation system, assigned to
 the TatB family by HAMAP MF_00237.
 
-- `[file:PSEAE/tatB/tatB-uniprot.txt "Together with\nTatC, TatB is part of a receptor directly interacting with Tat signal\npeptides."]`
-- `[file:PSEAE/tatB/tatB-uniprot.txt "TatB may form an oligomeric binding site that transiently\naccommodates folded Tat precursor proteins before their translocation."]`
+- `[source: file:PSEAE/tatB/tatB-uniprot.txt "Together with TatC, TatB is part of a receptor directly interacting with Tat signal peptides."]`
+- `[source: file:PSEAE/tatB/tatB-uniprot.txt "TatB may form an oligomeric binding site that transiently accommodates folded Tat precursor proteins before their translocation."]`
 - `[file:PSEAE/tatB/tatB-uniprot.txt "The Tat system comprises two distinct complexes: a TatABC"]`
 - `[file:PSEAE/tatB/tatB-uniprot.txt "Cell inner membrane"]`, `Single-pass membrane protein`,
   and one TM segment (`FT   TRANSMEM        1..21`).

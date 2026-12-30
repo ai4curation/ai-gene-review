@@ -44,9 +44,9 @@ None. All 21 previously reviewed rows kept their action after re-audit:
   [PMID:12079381 "The truncated enzyme forms a dimer, and each subunit contains one SAH molecule in the active site. Arg220 of the partner subunit forms a pair of hydrogen bonds with Asp134 at the guanidinoacetate-binding site."],
   but it is the N-terminally truncated protein, and UniProt records the physiological
   state as a monomer
-  [UniProtKB:P10868 "SUBUNIT: Monomer. May form homodimers upon proteolytic removal of the first 36 amino acid residues."],
+  [source: file:rat/Gamt/Gamt-uniprot.txt "SUBUNIT: Monomer. May form homodimers upon proteolytic removal of the first 36 amino acid residues."],
   with that cleavage abolishing activity
-  [UniProtKB:P10868 "The N-terminal first 36 amino acid residues are susceptible to proteolytic cleavage, leading to loss of activity."].
+  [source: file:rat/Gamt/Gamt-uniprot.txt "The N-terminal first 36 amino acid residues are susceptible to proteolytic cleavage, leading to loss of activity."].
   So the row is kept, with the caveat stated, rather than read as the enzyme's
   functional quaternary form.
 

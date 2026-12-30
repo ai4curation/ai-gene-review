@@ -19,9 +19,9 @@ The Sullivan et al. (2019) crystal structures of A. baumannii ThiL in complex wi
 
 ## Structural features
 
-ThiL belongs to the PurM-like ATP-binding superfamily with a bilobal fold consisting of an N-terminal domain (PurM-like N-terminal fold, IPR016188/IPR036921) and a C-terminal domain (PurM-like C-terminal fold, IPR036676). The active site resides in the cleft between these two domains and also spans the dimer interface [PMID:30867460, "The active site is located in the dimer interface. ATP/ADP is deeply buried in pocket generated at the interface between molecule A and B"].
+ThiL belongs to the PurM-like ATP-binding superfamily with a bilobal fold consisting of an N-terminal domain (PurM-like N-terminal fold, IPR016188/IPR036921) and a C-terminal domain (PurM-like C-terminal fold, IPR036676). The active site resides in the cleft between these two domains and also spans the dimer interface [source: PMID:30867460 "The active site is located in the dimer interface. ATP/ADP is deeply buried in pocket generated at the interface between molecule A and B"].
 
-ThiL functions as a homodimer. The enzyme binds multiple magnesium ions in the active site to coordinate the phosphate groups of ATP and TMP [PMID:30867460, "the active site can accommodate a variety of metals, and that the metal content is in part influenced by the crystallization condition"]. However, magnesium appears to be the physiologically relevant metal, particularly for the transferred phosphate groups.
+ThiL functions as a homodimer. The enzyme binds multiple magnesium ions in the active site to coordinate the phosphate groups of ATP and TMP [source: PMID:30867460 "the active site can accommodate a variety of metals, and that the metal content is in part influenced by the crystallization condition"]. However, magnesium appears to be the physiologically relevant metal, particularly for the transferred phosphate groups.
 
 ## Thiamine biosynthesis in archaea
 
@@ -31,7 +31,7 @@ Comparative genomics analysis by Rodionov et al. (2002) predicted that archaea, 
 
 ## ThiL as a drug target
 
-ThiL is essential in bacteria (demonstrated in A. baumannii by transposon mutagenesis) and has no human homolog, making it an attractive antimicrobial target [PMID:30867460, "Humans lack ThiL, potentially making it an attractive antimicrobial therapeutic target for pathogens"]. Recent computational studies have explored ThiL as a drug target in Leptospira species [PMID:41662777].
+ThiL is essential in bacteria (demonstrated in A. baumannii by transposon mutagenesis) and has no human homolog, making it an attractive antimicrobial target [source: PMID:30867460 "Humans lack ThiL, potentially making it an attractive antimicrobial therapeutic target for pathogens"]. Recent computational studies have explored ThiL as a drug target in Leptospira species [PMID:41662777].
 
 ## Key points for annotation
 

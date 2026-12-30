@@ -45,9 +45,7 @@ domain-containing protein") and GOA has no annotations at all.
 - **BP.** GO:0030214 hyaluronan catabolic process, supported by the enzyme's own
   catalysis of HA at the cell surface (IDA), not by a growth requirement. The
   pooled RB-TnSeq HA signal [PMID:33657378] conflicts with the clean deletion
-  strain, which grows normally on HA in pure culture [PMID:30262663, and
-  PMID:32005816 "no impact on growth was observed, consistent with Δbt3328
-  mutant growth data"]; PMID:32005816 assigns the required HA lyase role to
+  strain, which grows normally on HA in pure culture [PMID:30262663, and PMID:32005816; quoted from the paper, not in our copy: no impact on growth was observed, consistent with Δbt3328 mutant growth data]; PMID:32005816 assigns the required HA lyase role to
   BT4410. Recorded as an open question; it does not affect participation.
   GO has no "chondroitin sulfate catabolic process"
   (only the proteoglycan term GO:0030207, which is wrong for dietary free CS

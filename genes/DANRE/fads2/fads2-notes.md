@@ -13,13 +13,9 @@ Starting state: valid with 1 warning (2 PENDING IBA rows); every ACCEPT was supp
 UniProt FUNCTION plus falcon deep-research paraphrases, with no primary literature cached.
 
 - Cached the two primary papers and rebuilt the evidence base on them:
-  Hastings et al. 2001 [PMID:11724940 "it conferred on the yeast the ability to convert
-  di-homo-gamma-linoleic \nacid (20:3n-6) and eicosatetraenoic acid (20:4n-3) to arachidonic
-  acid (20:4n-6) \nand eicosapentaenoic acid (20:5n-3), respectively, indicating that the
-  zebrafish \ngene encodes an enzyme having both Delta5 and Delta6 desaturase activity."] —
+  Hastings et al. 2001 [source: PMID:11724940 "it conferred on the yeast the ability to convert di-homo-gamma-linoleic acid (20:3n-6) and eicosatetraenoic acid (20:4n-3) to arachidonic acid (20:4n-6) and eicosapentaenoic acid (20:5n-3), respectively, indicating that the zebrafish gene encodes an enzyme having both Delta5 and Delta6"] —
   this is the ECO:0000269 source behind the UniProt catalytic activities — and Bláhová et al.
-  2022 [PMID:35456508 "...suggest \nthat the zebrafish bifunctional FADS2 enzyme is actually a
-  trifunctional \nΔ6/Δ5/Δ8 desaturase."].
+  2022 [source: PMID:35456508 "...suggest that the zebrafish bifunctional FADS2 enzyme is actually a trifunctional Δ6/Δ5/Δ8 desaturase."].
 - Resolved the 2 PENDING rows, both IBA from the front-end desaturase node PTN002321280:
   GO:0006629 lipid metabolic process -> MODIFY to GO:0006636 (same action as the InterPro IEA
   row for that term), and GO:0016717 -> MODIFY to GO:0016213 + GO:0062076. Term definition of

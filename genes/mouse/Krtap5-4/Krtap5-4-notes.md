@@ -11,7 +11,7 @@ Family-batched review of mammalian keratin-associated proteins (KRTAPs). No deep
 
 ## Gene-specific notes
 
-- Wood et al. 1990 (PMID:2250030) describe two murine serine-rich UHS genes (gUHS-SER-1, 230 aa; gUHS-SER-2, 223 aa); the 223-aa product matches Krtap5-4 (Q62220, 223 aa) [PMID:2250030 "gUHS-SER-2, encodes 223 amino acids with 41% cysteine and 21% serine"]. In situ signal was reported in medulla, inner root sheath and upper epidermis, whereas human KAP5 proteins are cuticle proteins [PMID:21712910 "we can now provide direct evidence for the presence of KAP 5"]; the mouse compartment assignment should be treated with caution (3'UTR probe, 1990 resolution).
+- Wood et al. 1990 (PMID:2250030) describe two murine serine-rich UHS genes (gUHS-SER-1, 230 aa; gUHS-SER-2, 223 aa); the 223-aa product matches Krtap5-4 (Q62220, 223 aa) [PMID:2250030 "gUHS-SER-2, encodes 223 amino acids with 41% cysteine and 21% serine"]. In situ signal was reported in medulla, inner root sheath and upper epidermis, whereas human KAP5 proteins are cuticle proteins [source: PMID:21712910 "we can now provide direct evidence for the presence of KAP 5.1"]; the mouse compartment assignment should be treated with caution (3'UTR probe, 1990 resolution).
 
 - [PMID:2250030 "mRNA for the ultra high sulfur protein gene is found during the active phases of the hair cycle not only in the medulla and the inner root sheath of the forming hair but also in upper layers of the epidermis of skin."]
 

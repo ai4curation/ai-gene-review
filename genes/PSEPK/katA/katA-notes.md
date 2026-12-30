@@ -2,7 +2,7 @@
 
 - UniProt `Q88QK9` / locus `PP_0481` is annotated as a catalase (`EC=1.11.1.6`) with heme as cofactor and the reaction `2 H2O2 = O2 + 2 H2O`, placing the protein squarely in the monofunctional catalase family. [file:PSEPK/katA/katA-uniprot.txt "RecName: Full=Catalase"; "EC=1.11.1.6"; "Name=heme"; "Reaction=2 H2O2 = O2 + 2 H2O;"]
 
-- KT2440 transcriptomics gives strong strain-specific support for peroxide-response context: under H2O2 stress, `PP_0481 katA` is among the most induced oxidative-stress genes in the table summarizing differential expression. [PMID:28130298 "PP_0481 katA 3.4 936.5 7.7"]
+- KT2440 transcriptomics gives strong strain-specific support for peroxide-response context: under H2O2 stress, `PP_0481 katA` is among the most induced oxidative-stress genes in the table summarizing differential expression. [PMID:28130298; quoted from the paper, not in our copy: PP_0481 katA 3.4 936.5 7.7]
 
 - A P. putida oxidative-stress regulation paper in KT2442 shows that OxyR controls `katA` expression together with other principal peroxide-defense genes. This is not the exact KT2440 strain, so use it as close-strain support rather than as sole evidence for the core catalytic function. [PMID:17107553 "OxyR regulated the expression of two major catalases, KatA and KatB, along with peroxiredoxin, AhpC in Pseudomonas putida"; "This mutation was shown to cause the accumulation of a catalase (KatA)"; "OxyR controlled expression of all the principal peroxide-degrading enzymes in P. putida"]
 

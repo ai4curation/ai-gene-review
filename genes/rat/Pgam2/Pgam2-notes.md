@@ -11,7 +11,7 @@
 
 ## Re-review 2026-10-10
 
-- GOA refresh added three rows; none retired. Two ISO rows (GO_REF:0000121) are donor-splits from human PGAM2 (UniProtKB:P15259): GO:0004619 phosphoglycerate mutase activity and GO:0006096 (now labelled "glycolysis" in GO). Both ACCEPT, matching the mouse-donor (MGI:1933118) siblings [UniProtKB:P16290 "Catalyzes the interconversion of 3- and 2-phosphoglycerate with 2,3-bisphosphoglycerate as the primer of the reaction."].
+- GOA refresh added three rows; none retired. Two ISO rows (GO_REF:0000121) are donor-splits from human PGAM2 (UniProtKB:P15259): GO:0004619 phosphoglycerate mutase activity and GO:0006096 (now labelled "glycolysis" in GO). Both ACCEPT, matching the mouse-donor (MGI:1933118) siblings [source: file:rat/Pgam2/Pgam2-uniprot.txt "Catalyzes the interconversion of 3- and 2-phosphoglycerate with 2,3-bisphosphoglycerate as the primer of the reaction."].
 - New GO:1990917 ooplasm IEA (ARBA:ARBA00093730): MARK_AS_OVER_ANNOTATED, consistent with the IDA ooplasm row. The cited localization study is on skeletal muscle [PMID:2158448 "the enzyme was found in both cytosol and nucleus of rat skeletal muscle"]; GO defines ooplasm as "The cytoplasm of an ovum" (QuickGO). The ARBA rule most likely propagates the RGD IDA row.
 - Replaced two stale UniProt quotes (DR GO line for GO:0004082 IEA:UniProtKB-EC no longer present) with the FUNCTION CC text.
 - Description stripped of review/curation commentary.

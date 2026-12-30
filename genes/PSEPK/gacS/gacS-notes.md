@@ -3,7 +3,7 @@
 ## Identity and architecture
 
 - gacS (PP_1650; UniProt Q88MC3) encodes a membrane-bound hybrid sensor histidine kinase with predicted HAMP, histidine kinase, receiver, and C-terminal HPt domains, consistent with a multistep phosphorelay architecture [UniProt:Q88MC3 "DOMAIN          292..513 /note=\"Histidine kinase\""] [UniProt:Q88MC3 "DOMAIN          669..788 /note=\"Response regulatory\""] [UniProt:Q88MC3 "DOMAIN          824..917 /note=\"HPt\""].
-- UniProt places GacS in the inner membrane as a multi-pass membrane protein and annotates histidine kinase catalytic activity [UniProt:Q88MC3 "-!- SUBCELLULAR LOCATION: Cell inner membrane {ECO:0000256|ARBA:ARBA00004429}; Multi-pass membrane protein {ECO:0000256|ARBA:ARBA00004429}."] [UniProt:Q88MC3 "-!- CATALYTIC ACTIVITY: Reaction=ATP + protein L-histidine = ADP + protein N-phospho-L-histidine.; EC=2.7.13.3; Evidence={ECO:0000256|ARBA:ARBA00000085};"].
+- UniProt places GacS in the inner membrane as a multi-pass membrane protein and annotates histidine kinase catalytic activity [source: file:PSEPK/gacS/gacS-uniprot.txt "-!- SUBCELLULAR LOCATION: Cell inner membrane {ECO:0000256|ARBA:ARBA00004429}; Multi-pass membrane protein {ECO:0000256|ARBA:ARBA00004429}."] [source: file:PSEPK/gacS/gacS-uniprot.txt "-!- CATALYTIC ACTIVITY: Reaction=ATP + protein L-histidine = ADP + protein N-phospho-L-histidine.; EC=2.7.13.3; Evidence={ECO:0000256|ARBA:ARBA00000085};"].
 
 ## Organism-specific functional evidence
 

@@ -1,7 +1,7 @@
 # hmgB curation notes
 
 Q88E48/PP_4620 is annotated as fumarylacetoacetase (EC 3.7.1.2)
-[UniProtKB:Q88E48, "RecName: Full=fumarylacetoacetase"].
+[source: file:PSEPK/hmgB/hmgB-uniprot.txt "RecName: Full=fumarylacetoacetase"].
 
 The organism-specific pathway paper identifies HmgB as one of three enzymes
 that catabolize homogentisate and produce fumarate and acetoacetate

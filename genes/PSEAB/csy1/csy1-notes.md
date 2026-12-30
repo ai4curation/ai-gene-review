@@ -29,9 +29,7 @@ This is the structural-subunit problem, but Cas8f is not a passive scaffold — 
 three assignable jobs, all resolved in cryo-EM of the PA14 complex.
 
 **1. Binds the PAM-containing target DNA duplex.**
-[PMID:28985564 "the duplex region of the target DNA (including the G-C/G-C PAM) is
-sandwiched between the Cas8f N-terminal hook domain (residues 1-166), the Cas5f thumb
-domain (residues 48-109), and Cas7"], with the pocket dominated by Cas8f side chains:
+[source: PMID:28985564 "the duplex region of the target DNA (including the G-C/G-C PAM) is sandwiched between the Cas8f N-terminal hook domain (residues 1-166), the Cas5f thumb domain (residues 48-109), and Cas7.6f"], with the pocket dominated by Cas8f side chains:
 [PMID:28985564 "Numerous positively charged residues line this DNA binding pocket,
 including residues from Cas7.6f (K299), the Cas5f thumb (R90), and especially the Cas8f
 hook (R24, K28, K31, R59, K71 and R78)"].

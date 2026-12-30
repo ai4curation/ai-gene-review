@@ -37,7 +37,7 @@ targeted web/PubMed searches for `gpx-3`, `C11E4.2` and `Q95003`.
   percent survival under 0.15 mM juglone and 83.3 +/- 4.7 percent survival under
   3 mM arsenite, with no significance mark. The same screen did detect
   arsenite sensitivity for C11E4.1/gpx-5, which is the "extracellular GPX"
-  discussed in the paper [PMID:23593298 "C11E4.2 gpx-3 X - 4D1290.0±11.583.3±4.7C11E4.1"].
+  discussed in the paper [PMID:23593298; quoted from the paper, not in our copy: C11E4.2 gpx-3 X - 4D1290.0±11.583.3±4.7C11E4.1].
 - I found no direct GPX-3 biochemical assay, localization study or loss-of-function
   phenotype. Recent expression/RNAi hits mentioning gpx-3 do not identify a
   protein-level molecular activity.

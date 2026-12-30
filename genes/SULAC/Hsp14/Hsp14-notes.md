@@ -12,7 +12,7 @@ Hsp14 is a small heat shock protein (sHSP) of the alpha-crystallin/Hsp20 family 
 Key findings:
 - Hsp14 dimer is the active form; forms oligomeric storage form at higher temperature [PMID:34637594 "the dimer is the active form of Hsp14, and it forms an oligomeric storage form at a higher temperature"]
 - Rapid subunit exchange between dimeric states; rate increases with temperature [PMID:34637594 "the dynamics of the Hsp14 oligomer are maintained by rapid subunit exchange between the dimeric states"]
-- Forms hetero-oligomers with Hsp20 at 50-70 degrees C via subunit exchange [PMID:34637594 "hetero-oligomer formation only at higher temperatures (50-70 degrees C)"]
+- Forms hetero-oligomers with Hsp20 at 50-70 degrees C via subunit exchange [source: PMID:34637594 "hetero-oligomer formation only at higher temperatures (50 °C-70"]
 - Direct physical interaction between Hsp14 and Hsp60 (thermosome), enthalpy-driven [PMID:34637594 "an enthalpy-driven direct physical interaction between Hsp14 and Hsp60"]
 - Hsp14 transfers sHsp-captured substrate proteins to Hsp60 for refolding [PMID:34637594 "Hsp14 could transfer sHsp-captured substrate proteins to Hsp60, which then refolds them back to their active form"]
 - Fills the substrate transfer role normally played by Hsp70 in other organisms [PMID:34637594 "In the absence of Hsp70, how aggregating protein substrates are transferred to Hsp60 for refolding remains elusive"]
@@ -21,7 +21,7 @@ Key findings:
 "Heat shock response in Sulfolobus acidocaldarius and first implications for cross-stress adaptation"
 
 Key findings:
-- hsp14 and hsp20 play crucial roles in the majority of stress conditions [PMID:37516156 "the gene thB encoding the B subunit of the thermosome, as well as hsp14 and hsp20, play crucial roles in the majority of stress conditions"]
+- hsp14 and hsp20 play crucial roles in the majority of stress conditions [source: PMID:37516156 "the gene thβ encoding the β subunit of the thermosome, as well as hsp14 and hsp20, play crucial roles in the majority of stress conditions."]
 - Upregulated under heat shock (92 degrees C), oxidative stress, and nutrient stress [PMID:37516156 "we assessed the expression of these selected genes under oxidative and nutrient stresses"]
 
 ### PMID:32562000 - Baes et al. (2020) Extremophiles

@@ -1,6 +1,6 @@
 # eIF3d (Q4Q6Y6)
 
-Table 2 maps eIF3d to the Friedlin locus. [PMID:25539953, Table 2, “eIF3d | LmjF.30.3040 | 531 (60.6) | 24 (40) | 90 | Eukaryotic translation initiation factor 3 subunit 7-like, putative”]
+Table 2 maps eIF3d to the Friedlin locus. [source: PMID:25539953 "eIF3d | LmjF.30.3040 | 531 (60.6) | 24 (40) | 90 | Eukaryotic translation initiation factor 3 subunit 7-like, putative"] (Table 2)
 
 The anti-e experiment recovered the native complex from L. infantum. [PMID:25539953, “IP reactions were set up using total L. infantum cytoplasmic extract and the affinity purified antibodies directed against Leishmania EIF3E, as well as the respective pre-immune control serum (IP Control).”]
 

@@ -60,7 +60,7 @@ The Legionella CMD family protein lpg0406 demonstrates this diversity:
 
 The Streptococcus pneumoniae AhpD has a three-cysteine active site and unusually does NOT
 transfer electrons to AhpC, showing the family has diverse and sometimes unexpected functions:
-[PMID:31974167, "We propose that it is unlikely that AhpD removes peroxides either directly or via AhpC, and that AhpD cysteine oxidation may act as a redox switch or mediate electron transfer with other thiol proteins"].
+[source: PMID:31974167 "We propose that it is unlikely that SpAhpD removes peroxides either directly or via AhpC, and that SpAhpD cysteine oxidation may act as a redox switch or mediate electron transfer with other thiol proteins."].
 
 ## Assessment
 

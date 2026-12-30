@@ -51,9 +51,7 @@ text) was already cached.
   fourfold"].
 - Hmd (H2-forming methylene-H4MPT dehydrogenase, EC 1.12.98.2, GO:0047068) is the
   enzyme that uses H2 for the same C1 interconversion; it is a different protein
-  [PMID:1521540; PMID:8599536 "contains neither nickel nor iron-sulfur
-  clusters" (as then understood; Hmd was later shown to carry an iron-guanylylpyridinol
-  cofactor, not cited here)]. Mtd and Hmd share no sequence homology [PMID:7852356].
+  [PMID:1521540, PMID:8599536; quoted from the paper, not in our copy: contains neither nickel nor iron-sulfur clusters; (as then understood; Hmd was later shown to carry an iron-guanylylpyridinol cofactor, not cited here)]. Mtd and Hmd share no sequence homology [PMID:7852356].
 
 ## InterPro2GO verdict (IPR002844 / IPR036080 -> GO:0008901)
 

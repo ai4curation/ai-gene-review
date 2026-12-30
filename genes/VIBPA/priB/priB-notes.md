@@ -17,14 +17,14 @@ No direct experimental characterization exists for the *V. parahaemolyticus* Pri
 
 ## Key Molecular Function
 
-- **ssDNA binding**: PriB binds ssDNA via its OB-fold. Binding is cooperative and salt-sensitive [PMID:16935876 "PriB–ssDNA binding can be cooperative and salt-sensitive"]. Key residues in *E. coli* include Phe42, Trp47, and Lys82 (L45 loop) [PMID:15350383 "WT Kd = 34.6 nM"]. PriB uses a binding mode distinct from tetrameric SSB despite structural similarity.
+- **ssDNA binding**: PriB binds ssDNA via its OB-fold. Binding is cooperative and salt-sensitive [PMID:16935876; quoted from the paper, not in our copy: PriB–ssDNA binding can be cooperative and salt-sensitive]. Key residues in *E. coli* include Phe42, Trp47, and Lys82 (L45 loop) [PMID:15350383; quoted from the paper, not in our copy: WT Kd = 34.6 nM]. PriB uses a binding mode distinct from tetrameric SSB despite structural similarity.
 
 - **Scaffolding/adapter function**: PriB stabilizes PriA on DNA and facilitates DnaT recruitment. It is not an enzyme - it functions through protein-protein and protein-DNA interactions [PMID:16935876, PMID:28096444].
 
 ## Biological Process
 
-- PriB functions specifically in **replication restart** - the reloading of replicative helicase at stalled/collapsed replication forks, NOT in general replication initiation from the origin [PMID:28096444 "Replication restart in bacteria"].
-- Assembly order: PriA binds fork first -> PriB stabilizes PriA -> DnaT recruited -> helicase loading [PMID:37185258 "fork binding triggers large PriA conformational changes including an ~85 degree pivot"].
+- PriB functions specifically in **replication restart** - the reloading of replicative helicase at stalled/collapsed replication forks, NOT in general replication initiation from the origin [PMID:28096444; quoted from the paper, not in our copy: Replication restart in bacteria].
+- Assembly order: PriA binds fork first -> PriB stabilizes PriA -> DnaT recruited -> helicase loading [PMID:37185258; quoted from the paper, not in our copy: fork binding triggers large PriA conformational changes including an ~85 degree pivot].
 
 ## Cellular Component
 

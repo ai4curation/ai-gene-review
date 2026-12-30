@@ -26,10 +26,7 @@
 
 - Earlier KT2440 work on compartmentalized glucose metabolism likewise describes
   Edd as the enzyme that converts 6PG to KDPG in the ED branch of the network.
-  [PMID:20971912 Compartmentalized Glucose Metabolism in Pseudomonas putida Is
-  Controlled by the PtxS Repressor, "6PG...enters the Entner-Doudoroff route,
-  where it is first converted into 2-keto-3-deoxy-6-phosphogluconate (KDPG) by
-  the Edd enzyme"]
+  [PMID:20971912, Compartmentalized Glucose Metabolism in Pseudomonas putida Is Controlled by the PtxS Repressor; quoted from the paper, not in our copy: 6PG...enters the Entner-Doudoroff route, where it is first converted into 2-keto-3-deoxy-6-phosphogluconate (KDPG) by the Edd enzyme]
 
 - KT2440 relies strongly on ED catabolism rather than a canonical EMP glycolytic
   route; pathway-level studies connect this organization to redox balance and

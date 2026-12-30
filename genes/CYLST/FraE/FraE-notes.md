@@ -18,8 +18,7 @@ genes, \nalr2393 (fraD) and alr2394 (fraE)"; PMID:20487302 "Single mutants of th
 filament fragmentation under \nnitrogen deprivation and did not grow diazotrophically, although
 they formed \nheterocysts"]. The operon partners FraC and FraD localize to the intercellular septa
 and act as structural components of the septal junction that connects adjacent cells in the
-filament [PMID:20487302 "As shown with GFP fusions, FraC and FraD are also \nlocated at the
-intercellular septa"]. FraE itself has little direct functional characterization; its molecular
+filament [source: PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa"]. FraE itself has little direct functional characterization; its molecular
 classification is essentially domain-based, and no transported substrate is known. The UniProt
 SubName "multi-copper enzyme maturation" is an unreviewed EMBL annotation and is not an
 experimentally supported substrate assignment; do not over-claim it.

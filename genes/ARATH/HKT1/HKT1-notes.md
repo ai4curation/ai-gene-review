@@ -17,10 +17,7 @@ the wheat ortholog (TaHKT1), and does not reflect the Arabidopsis protein's sele
   At4g10310. 506 aa. Member of TrkH potassium transport family, HKT (TC 2.A.38.3)
   subfamily [UniProt Q84TI7].
 - Topology: four transmembrane-pore-transmembrane (4-TM-pore) repeats, i.e. a
-  K-channel-like architecture but as a single subunit [PMID:11344270 title
-  "Evidence in support of a four transmembrane-pore-transmembrane topology model for
-  the Arabidopsis thaliana Na+/K+ translocating AtHKT1 protein, a member of the
-  superfamily of K+ transporters"]. UniProt feature table lists 8 TM helices.
+  K-channel-like architecture but as a single subunit "Evidence in support of a four transmembrane-pore-transmembrane topology model for the Arabidopsis thaliana Na+/K+ translocating AtHKT1 protein, a member of the superfamily of K+ transporters" (PMID:11344270) (title). UniProt feature table lists 8 TM helices.
 - Cryo-EM structures available: PDB 8W9N, 8W9O (2.7-2.8 Å) [UniProt Q84TI7 DR PDB lines].
 - N-glycosylated at Asn-429; glycosylation not essential for function/targeting
   [PMID:11344270; UniProt PTM].

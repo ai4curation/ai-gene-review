@@ -12,8 +12,7 @@ as a representative for Poales (9POAL).
 ### 1. Carbon Fixation (Carboxylase Activity)
 RuBisCO catalyzes the primary carbon fixation reaction in the Calvin-Benson-Bassham cycle (reductive 
 pentose-phosphate cycle): fixation of atmospheric CO2 onto ribulose-1,5-bisphosphate (RuBP) to produce 
-two molecules of 3-phosphoglycerate (3-PGA) [PMID:22609438 "RuBisCO catalyzes two reactions: the 
-carboxylation of D-ribulose 1,5-bisphosphate, the primary event in carbon dioxide fixation"].
+two molecules of 3-phosphoglycerate (3-PGA) [PMID:22609438; quoted from the paper, not in our copy: RuBisCO catalyzes two reactions: the carboxylation of D-ribulose 1,5-bisphosphate, the primary event in carbon dioxide fixation].
 
 ### 2. Oxygenase Activity (Photorespiration)
 RuBisCO also catalyzes an oxygenase reaction where O2 competes with CO2 at the same active site, 

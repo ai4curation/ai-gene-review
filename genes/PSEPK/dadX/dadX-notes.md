@@ -14,8 +14,7 @@ The reaction is reversible, and the protein has a cytosol IEA, making DadX the
 best current candidate for cytoplasmic D-alanine production. However, the
 target paper describes a catabolic dadAX locus and does not report a DadX
 knockout, D-alanine auxotrophy, cell-wall composition, or peptidoglycan flux.
-[PMID:23995642, "Often referred to as a 'catabolic racemase' ( 45 ), DadX
-enzymes are proposed to serve a role in the catabolism of l -alanine"]
+[source: PMID:23995642 "Often referred to as a 'catabolic racemase' ( 45 ), DadX enzymes are proposed to serve a role in the catabolism of l -alanine"]
 
 Accordingly, alanine racemase activity is core, but GO:0030632 D-alanine
 biosynthetic process remains undecided for the target. The module records a

@@ -53,7 +53,7 @@ canonical transcriptional *readout* of the C. elegans epidermal antifungal immun
   protein kinase C (PKC) delta"; "C. elegans PKC acts through the p38 MAPK pathway to regulate
   nlp-29"; "the tribbles-like kinase nipi-3 acts upstream of PKCdelta"].
 - Also induced by osmotic stress and physical injury, not only infection
-  [PMID:19380113 "Upon physical injury and osmotic stress" — INDUCTION, per UniProt CC].
+  [PMID:19380113; quoted from the paper, not in our copy: Upon physical injury and osmotic stress; — INDUCTION, per UniProt CC].
 - Expression is transcriptionally driven by the STAT-like factor STA-2 (with the SLC6
   transporter SNF-12) during molting and after adult epidermal injury; nlp-29 is part of a
   >dozen-AMP module [PMID:33259791 "STAT/STA-2 and SLC6 (solute carrier)/SNF-12-dependent

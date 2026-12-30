@@ -43,7 +43,7 @@ notes were compiled manually from cached publications and the UniProt record.
 
 ## Localization
 
-- Cytosolic: two proteomic fractionation studies [PMID:15911532; PMID:18304323 "we identified 1103 proteins from the cytosolic fraction of the Escherichia coli strain MC4100"];
+- Cytosolic: two proteomic fractionation studies [PMID:15911532, PMID:18304323; quoted from the paper, not in our copy: we identified 1103 proteins from the cytosolic fraction of the Escherichia coli strain MC4100];
   UniProt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:21778229}".
 
 ## Curation decisions (summary)

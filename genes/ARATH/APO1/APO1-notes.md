@@ -18,7 +18,7 @@ APO1 is a chloroplast-localized RNA-binding protein that promotes the splicing o
 ### Role in Photosystem Assembly
 - Required for accumulation of PSI core subunits [PMID:15494558 "levels of PSI core subunits are below the limit of detection in the apo1 mutant"]
 - Required for accumulation of [4Fe-4S] cluster-containing complexes [PMID:15494558 "required for accumulation of [4Fe-4S] cluster containing chloroplast complexes"]
-- Plants fail to form grana stacks without APO1 [PMID:15494558 "Plants fail to accumulate significant amounts of the outer antenna subunits of PSI and PSII and to form grana stacks"]
+- Plants fail to form grana stacks without APO1 [source: PMID:15494558 "to accumulate significant amounts of the outer antenna subunits of PSI and PSII and to form grana stacks."]
 
 ### Molecular Details
 - Contains two APO repeats (~100 aa each) that may provide ligands for 4Fe-4S centers [PMID:15494558]

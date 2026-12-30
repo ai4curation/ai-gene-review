@@ -50,7 +50,7 @@ Rad3(ATR)-dependent phosphorylation of Eme1; the complex is activated at G2/M.
 In meiosis, MUS81-EME1 (with Yen1/GEN1 and SLX1-SLX4) must be kept inactive
 during prophase I to allow proper CO patterning; precocious activation disrupts
 crossover distribution.
-[PMID:29920281 "active suppression of Yen1 function, and by inference also of Mus81-Mms4(EME1) and Slx1-Slx4(BTBD12) resolvases, avoids precocious resolution of recombination intermediates to enable meiotic crossover patterning."]
+[source: PMID:29920281 "active suppression of Yen1 function, and by inference also of Mus81-Mms4(EME1) and Slx1-Slx4(BTBD12) resolvases, avoids precocious resolution of recombination intermediates to enable meiotic crossover patterning."]
 
 ## 2. OsEME1 — the primary rice paper (Du et al. 2025, Plant Biotechnol J)
 
@@ -118,8 +118,8 @@ Key findings:
   in turn drive chloroplast development. The chloroplast phenotype is a
   downstream consequence of genome-maintenance failure, not a direct chloroplast
   function (OsEME1 is nuclear).
-  [PMID:40333587 "OsEME1 regulates chloroplast development by modulating homologous recombination repair in response to damage to double-stranded DNA."]
-  [PMID:40333587 "OsEME1 cleaves damaged double-stranded DNA substrates such as ...GLK1 and GLK2 DNA and maintains gene transcription."]
+  [source: PMID:40333587 "OsEME1 in regulating chloroplast development by modulating homologous recombination repair in response to damage to double-stranded DNA."]
+  [source: PMID:40333587 "OsEME1 cleaves damaged double‐stranded DNA substrates such as OsGLK1 and OsGLK2 DNA and maintains gene transcription."]
 
 - **High-light sensitivity is real and experimentally demonstrated** in this
   paper (oseme1 mutants are hypersensitive to high light, with severe leaf
@@ -163,9 +163,9 @@ endonuclease" role. The "Essential meiotic endonuclease" name is historical
   blocking HR), showing MUS81 processes recombination-induced intermediates
   during replication. MUS81 is required for efficient synthesis-dependent strand
   annealing (SDSA).
-  [PMID:20971895 "MUS81 and RECQ4A are required for processing recombination-induced aberrant intermediates during replication"]
+  [source: PMID:20971895 "RECQ4A and MUS81 are required for processing recombination-induced aberrant intermediates during replication."]
   [PMID:20971895 "MUS81 and RECQ4A are required for efficient synthesis-dependent strand annealing (SDSA)"]
-  [PMID:24635147 "FANCM has an MHF1-independent function in replicative repair in a parallel pathway to the endonuclease MUS81"]
+  [source: PMID:24635147 "FANCM has an MHF1-independent function in replicative repair in a parallel pathway to the endonuclease MUS81"]
 - AtEME1A/AtEME1B are recruited to Holliday junction substrates and cleave at
   nicks in the DNA strands.
   [PMID:40333587 "The homologous proteins AtEME1A and AtEME1B are recruited to Holliday junction substrates in Arabidopsis; these proteins bind to and cleave their substrates at nicks in the DNA strands"]

@@ -19,8 +19,8 @@ NifA is a σ54-dependent transcriptional activator that is central to nitrogen f
 
 ### Key Features:
 - ATP binding sites at positions 239-246 and 302-311 [UniProt structural annotation]
-- Conserved ATP binding consensus sequence [PMID:2840552 "conserved regions with consensus ATP binding site"]
-- DNA binding HTH motif for promoter recognition [PMID:2840552 "conserved DNA binding site"]
+- Conserved ATP binding consensus sequence [PMID:2840552; quoted from the paper, not in our copy: conserved regions with consensus ATP binding site]
+- DNA binding HTH motif for promoter recognition [source: PMID:2840552 "DNA binding site"]
 
 ## Molecular Mechanism
 
@@ -38,7 +38,7 @@ NifA activity is regulated by multiple environmental signals:
 
 2. **Nitrogen Status**:
    - GlnK protein (PII paralogue) transduces nitrogen signals through protein-protein interactions
-   - NH4+ represses nif gene expression [PMID:2450865 "transcripts NH4+ repressible"]
+   - NH4+ represses nif gene expression [PMID:2450865; quoted from the paper, not in our copy: transcripts NH4+ repressible]
 
 3. **Carbon Status**:
    - 2-oxoglutarate binding to NifA prevents NifL inhibition under nitrogen-fixing conditions

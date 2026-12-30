@@ -13,7 +13,7 @@
 ## Zebrafish literature
 
 - No functional study of slc7a10a. A catalogue of zebrafish SLC7 genes lists an adult EST profile for slc7a10a only
-  [PMID:34338990 "slc7a10a (Chr 7)Developmental stage|adultAdult|heart > kidney > brain > eye---slc7a10b (Chr 25)----"].
+  [PMID:34338990; quoted from the paper, not in our copy: slc7a10a (Chr 7)Developmental stage|adultAdult|heart > kidney > brain > eye---slc7a10b (Chr 25)----].
 - The zebrafish obesity study used slc7a10b, chosen by sequence identity
   [PMID:36172277 "Moreover, Slc7a10b was chosen over Slc7a10a due to its slightly higher sequence identity (76% over 74%) with the human SLC7A10 (found using the T-coffee multiple sequence alignment tool (Notredame et al., 2000))."].
 

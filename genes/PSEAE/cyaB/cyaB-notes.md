@@ -15,8 +15,7 @@ predicted TM helices, Phobius) and a C-terminal Guanylate_cyc (CHD) catalytic do
   BP rows.
 - Topal et al. 2012 (full text, PMC3269522): biochemical and structural
   characterisation of CyaB. Purified catalytic domain is active and stimulated by
-  CO2/HCO3- [PMID:22226839 "CO2/HCO3− stimulated CyaB217–463 activity in the
-  presence of either divalent, with optimal stimulation occurring at pH 7."];
+  CO2/HCO3- [source: PMID:22226839 "CO2/HCO3− stimulated CyaB217–463 activity in the presence of either divalent, with optimal stimulation occurring at pH 7.5"];
   CyaB makes most cellular cAMP [PMID:22226839 "CyaB activity indeed accounts for
   the majority of intracellular cAMP"]; the MASE2 domain anchors it in the inner
   membrane [PMID:22226839 "Full-length CyaB and CyaBΔ1–17 were detected

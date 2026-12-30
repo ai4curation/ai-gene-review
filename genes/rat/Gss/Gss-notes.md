@@ -7,7 +7,7 @@
 **Actions.**
 - GO:0004363 IBA and ISO (human GSS): PENDING -> ACCEPT. Directly assayed on rat enzyme [PMID:10964706 "We report the detailed kinetic data for purified recombinant rat glutathione synthetase."].
 - GO:0005829 IBA: PENDING -> ACCEPT (site of glutathione synthesis; the rat UniProt entry gives no subcellular location). Cytosol added to core_functions locations.
-- GO:0006750 IBA: PENDING -> ACCEPT [UniProtKB:P46413 "PATHWAY: Sulfur metabolism; glutathione biosynthesis; glutathione from L-cysteine and L-glutamate: step 2/2."].
+- GO:0006750 IBA: PENDING -> ACCEPT [source: file:rat/Gss/Gss-uniprot.txt "PATHWAY: Sulfur metabolism; glutathione biosynthesis; glutathione from L-cysteine and L-glutamate: step 2/2."].
 - GO:0042277 peptide binding IPI (gamma-Glu-Abu): PENDING -> KEEP_AS_NON_CORE, matching its sibling; substrate binding within the catalytic cycle [PMID:10964706 "The Lineweaver-Burk double reciprocal plot for gamma-glutamyl substrate binding revealed a departure from linearity indicating cooperative binding."].
 - GO:0005654 nucleoplasm ISO (human GSS): REMOVE -> KEEP_AS_NON_CORE. The donor annotation is a Human Protein Atlas immunofluorescence IDA (GO_REF:0000052), the human GSS review keeps it as a secondary localization, and there is no contrary evidence; the earlier REMOVE gave no evidence-based reason.
 - All 18 UniProt quotes were stale: UniProt now appends "(PubMed:7862666)" inside the FUNCTION sentence (and the flat file hyphen-breaks "gamma-glutamylcysteine"). Replaced with current CATALYTIC ACTIVITY, PATHWAY, COFACTOR or SUBUNIT text as appropriate to each row.

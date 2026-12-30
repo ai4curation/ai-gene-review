@@ -2,8 +2,8 @@
 
 ## Literature summary
 
-- P. aeruginosa has two anthranilate synthases; trpE/trpG make the tryptophan enzyme [PMID:2153661 "its genes are designated trpE and trpG"], and chromosomal trpE deletion gives [PMID:2153661 "This resulted in\ntryptophan auxotrophy"].
-- TrpEG is the tryptophan anthranilate synthase, PhnAB the pyocyanin one [PMID:23449919 "P. aeruginosa\npossesses two functional anthranilate synthases, TrpEG and PhnAB"]; [PMID:23449919 "trpEG mutants are tryptophan\nauxotrophs but produce PQS"].
+- P. aeruginosa has two anthranilate synthases; trpE/trpG make the tryptophan enzyme [PMID:2153661 "its genes are designated trpE and trpG"], and chromosomal trpE deletion gives [source: PMID:2153661 "This resulted in tryptophan auxotrophy"].
+- TrpEG is the tryptophan anthranilate synthase, PhnAB the pyocyanin one [source: PMID:23449919 "P. aeruginosa possesses two functional anthranilate synthases, TrpEG and PhnAB"]; [source: PMID:23449919 "trpEG mutants are tryptophan auxotrophs but produce PQS"].
 - Anthranilate synthase catalyses the first step shared by tryptophan and PQS synthesis [PMID:23449919 "PQS biosynthesis requires conversion of the\ncentral metabolite chorismate to anthranilate by anthranilate synthase"; "This reaction is also the first step in tryptophan biosynthesis"].
 - UniProt: reaction chorismate + L-glutamine = anthranilate + pyruvate + L-glutamate (RHEA:21732, EC 4.1.3.27); heterotetramer of TrpE and TrpG; anthranilate synthase component I family.
 

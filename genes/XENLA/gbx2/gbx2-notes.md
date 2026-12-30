@@ -41,8 +41,7 @@ Reviewed 2026-10-05 by claude-code.
 - Early gbx2 sits between Otx2 and Xcad2 domains [PMID:11850185 "Early
   transcription of the Xenopus Gbx2 homologue, Xgbx2a, is spatially restricted
   between Otx2 and Xcad2."]
-- BMP timing: [PMID:37489332 "Expression of gbx2 and hoxd1 was significantly
-  reduced and only detectable from stage 11."] (after BMP inhibition), so gbx2 is
+- BMP timing: [source: PMID:37489332 "Expression of gbx2 and hoxd1 was significantly reduced and only detectable from stage 11.5"] (after BMP inhibition), so gbx2 is
   in a BMP-sensitive, temporally ordered head-patterning sequence.
 - In the pre-placodal region (PPR) gbx2 and otx2 form an abutting boundary:
   [PMID:22564795 "Thus, like in the neural plate, Gbx2 and Otx2 form a gene

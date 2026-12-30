@@ -23,9 +23,7 @@ Research journal for the AI GO-annotation review of *C. elegans* **che-13**
 - che-13 is a component of IFT complex B, the anterograde IFT particle.
   [PMID:12651157 "loss of che-13 differentially affects the localization of two known IFT complex B proteins, OSM-5 and OSM-6, implying that CHE-13 functions as part of this complex"]
 - IFT-B membership confirmed biochemically / by mass-spec identification in the IFT-B
-  complex. [PMID:28479320 abstract establishes IFT-B complex; UniProt SUBUNIT: "Component of the
-  IFT complex B composed of at least che-2, che-13, dyf-1, dyf-3, dyf-6, dyf-11, dyf-13,
-  ift-20, ift-74, ift-81, ifta-2, osm-1, osm-5 and osm-6" ECO:0000269|PubMed:28479320]
+  complex. [PMID:28479320, abstract establishes IFT-B complex; UniProt SUBUNIT; quoted from the paper, not in our copy: Component of the IFT complex B composed of at least che-2, che-13, dyf-1, dyf-3, dyf-6, dyf-11, dyf-13, ift-20, ift-74, ift-81, ifta-2, osm-1, osm-5 and osm-6; ECO:0000269|PubMed:28479320]
 - Modular assignment placed che-13 in the IFT-B subcomplex module (Ou et al. 2007).
   [PMID:17314406 "the C. elegans IFT machinery has a modular design, consisting of modules IFT-subcomplex A, IFT-subcomplex B, and a BBS protein complex"]
 

@@ -54,9 +54,7 @@ bacterial effectors:
   C-terminal WRKY transcription factor domain of RRS1-R that binds DNA. This disrupts RRS1-R
   DNA association and activates RPS4-dependent immunity."].
 - Derepression is conformational and phosphorylation-gated, and differs between the two
-  effectors [PMID:32234500 "Derepression of RRS1-R or RRS1-S involves effector-triggered
-  proximity between their TIR domain and C termini. This effector-promoted interaction between
-  these domains relieves inhibition of TIR(RPS4) by TIR(RRS1)."].
+  effectors [source: PMID:32234500 "Derepression of RRS1-R or RRS1-S involves effector-triggered proximity between their TIR domain and C termini. This effector-promoted interaction between these domains relieves inhibition of TIRRPS4 by TIRRRS1."].
 - Specificity is pairwise and not interchangeable: a second, linked pair exists and the
   mismatched combinations are dead
   [PMID:25744164 "Inappropriate combinations (RRS1/RPS4B or RRS1B/RPS4) are non-functional and

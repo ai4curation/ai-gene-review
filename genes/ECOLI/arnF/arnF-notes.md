@@ -12,7 +12,7 @@
 
 ArnF is one subunit of an undecaprenyl phosphate-alpha-L-Ara4N flippase heterodimer (ArnE/ArnF). This flippase translocates 4-amino-4-deoxy-L-arabinose-phosphoundecaprenol (alpha-L-Ara4N-phosphoundecaprenol) from the cytoplasmic to the periplasmic side of the inner membrane [PMID:17928292 "PmrL and PmrM could specifically function to flip undecaprenyl phosphate-α-L-Ara4N from the cytosolic to the periplasmic side of the inner membrane, possibly functioning as a heterodimer"].
 
-This flipping step is essential for the L-Ara4N modification of lipid A by ArnT (whose active site faces the periplasm), which in turn is required for polymyxin resistance [PMID:17928292 "Cells lacking this gene are polymyxin sensitive"].
+This flipping step is essential for the L-Ara4N modification of lipid A by ArnT (whose active site faces the periplasm), which in turn is required for polymyxin resistance [PMID:17928292; quoted from the paper, not in our copy: Cells lacking this gene are polymyxin sensitive].
 
 ## Pathway Context
 

@@ -50,8 +50,7 @@ Organism: *Caenorhabditis elegans* (NCBITaxon:6239). Chromosome I.
   mutant animals do not produce detectable levels of siRNAs in vivo"].
 - rde-2 is one of the six "mutator" genes whose products form perinuclear Mutator foci; loss of any
   mutator gene (including rde-2) causes substantial loss of RdRP-dependent secondary siRNAs
-  [PMID:30036386 "mutations in any of the Mutator complex proteins (mut-2, mut-7, mut-14 smut-1,
-  mut-15, rde-2, rde-8, or rrf-1) result in a substantial loss of the RdRP-dependent secondary siRNAs"].
+  [source: PMID:30036386 "mutations in mut-16 or any of the associated Mutator complex proteins (mut-2, mut-7, mut-14 smut-1, mut-15, rde-2, rde-8, or rrf-1) result in a substantial loss of the RdRP-dependent secondary siRNAs"].
 - The Mutator focus is a platform for 22G-RNA amplification by the RdRP RRF-1
   [PMID:22713602 "We propose that the mutator proteins and RRF-1 constitute an RNA processing
   compartment required for siRNA amplification and RNA silencing"].

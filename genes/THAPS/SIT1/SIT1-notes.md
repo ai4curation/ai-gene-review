@@ -33,8 +33,7 @@ cached publications, the UniProt entries and a sequence comparison
   proteoliposomes driven by "An inward-directed electrochemical sodium gradient"; ITC indicated
   "1:1:1 Na+:Si(OH)4:SIT stoichiometry" [PMID:27305972]. TpSIT3 (a T. pseudonana paralog, NOT SIT1)
   was reconstituted earlier: "silicon uptake was found to be dependent upon an applied sodium
-  gradient" [PMID:22530967; the T. pseudonana SIT in that paper is identified as TpSIT3 in
-  PMID:27305972, "similar to previous results with TpSIT3 (ref. 30)"].
+  gradient" [PMID:22530967, the T. pseudonana SIT in that paper is identified as TpSIT3 in PMID:27305972; quoted from the paper, not in our copy: similar to previous results with TpSIT3 (ref. 30)].
 - AlphaFold modelling predicts a conserved SIT fold with a central polar binding site "consistent
   with an alternating access mechanism of transport" [PMID:36191629].
 - TpSIT1 itself has never been purified or assayed for transport in vitro. Knight et al. found

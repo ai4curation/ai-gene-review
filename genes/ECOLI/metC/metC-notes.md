@@ -9,8 +9,7 @@
 - No deep-research provider file was generated; these notes are a manual literature pass.
 
 ## Key facts
-- Core reaction: L-cystathionine + H2O = L-homocysteine + pyruvate + NH4+ [PMID:7049234 via UniProt
-  "Primarily catalyzes the cleavage of cystathionine to homocysteine, pyruvate and ammonia during methionine biosynthesis"].
+- Core reaction: L-cystathionine + H2O = L-homocysteine + pyruvate + NH4+ [PMID:7049234, via UniProt; quoted from the paper, not in our copy: Primarily catalyzes the cleavage of cystathionine to homocysteine, pyruvate and ammonia during methionine biosynthesis].
 - Broad S-substituted cysteine range: KM 0.04 mM cystathionine and 0.25 mM cystine, with similar Vmax
   [UniProt BIOPHYSICOCHEMICAL PROPERTIES, from PMID:7049234]; the structure paper says MetC "cleaves C beta-S bonds
   of a broad variety of substrates" [PMID:8831789].

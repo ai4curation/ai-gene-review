@@ -5,7 +5,7 @@ UniProt: `Q9N358` (TCPQ_CAEEL), "T-complex protein 1 subunit theta" (CCT-theta /
 NCBI taxon: 6239.
 
 This is a research journal. Provenance is recorded inline as `[PMID:xxxx "verbatim quote"]`
-or `[file:... "quote"]`. KNOWN vs NOT-KNOWN are separated at the end.
+or `[source: file:worm/cct-8/cct-8-ai-review.html "quote"]`. KNOWN vs NOT-KNOWN are separated at the end.
 
 ## Identity and family
 

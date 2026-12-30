@@ -27,8 +27,7 @@
   "residues 1-18 of FliI were essential for the FliI/FliH interaction"; "This similarity suggests
   that FliH may function as a molecular stator."]
 - Dhindwal et al. 2024: H. pylori FlgN (HP1120) chaperone binds FliI and FliI(2-92) with
-  sub-micromolar Kd [PMID:38151822 "FlgN Δ 126–144 , like FliT, binds with sub‐micromolar affinity
-  to the flagellum ATPase FliI or its N‐terminal domain"].
+  sub-micromolar Kd [source: PMID:38151822 "FlgNΔ126-144 , like FliT, binds with sub-micromolar affinity to the flagellum ATPase FliI or its N-terminal domain."].
 - No ATPase kinetics measured for H. pylori FliI in cached literature. Deep research (falcon)
   reports a thesis in which H. pylori FliI(E193Q) was monomeric by SEC; not a peer-reviewed source.
 

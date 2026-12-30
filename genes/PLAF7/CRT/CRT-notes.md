@@ -49,7 +49,7 @@ The best-supported current model: PfCRT exports host-haemoglobin-derived **pepti
 of 4–11 residues** from the DV lumen to the parasite cytosol:
 
 - [PMID:32764664 "We show that PfCRT functions to export host-derived peptides 4–11 residues in length from the parasite’s DV, and that the protein does not behave as a non-specific transporter of other metabolites and/or ions."]
-- [PMID:32764664 "The transport of peptides and peptide mimics via PfCRT is saturable, blocked by known PfCRT inhibitors, and is dependent on protons as well as on a co-substrate that remains to b"e identified]
+- [source: PMID:32764664 "The transport of peptides and peptide mimics via PfCRT is saturable, blocked by known PfCRT inhibitors, and is dependent on protons as well as on a co-substrate that remains to be identified."] (e identified)
 - Physiological consequence: [PMID:32764664 "the PfCRT-mediated transport of peptides from the DV to the cytosol serves to (1) provide a source of amino acids to support the parasite’s high growth rate and (2) reduce peptide levels within the DV and thereby prevent the osmotic stress, swelling and dysfunction of this organelle."]
 
 An earlier proteoliposome study with purified protein reported broader polyspecific,

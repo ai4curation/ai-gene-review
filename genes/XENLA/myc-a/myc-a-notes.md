@@ -67,8 +67,7 @@ broader term), not GO:0014036 neural crest cell fate specification. Comparator c
 X. laevis id3-a (Q91399, Myc's target, same layer) carries GO:0014029 by IMP (5 papers) and
 zic1 carries GO:0014029 IMP. Human P01106, mouse P01108 and X. laevis P06171/P15171 c-Myc
 carry no NC term, but the Myc family is not systematically absent: zebrafish mych carries
-GO:0014032 neural crest cell development by IMP [PMID:18446220, "The mych gene is required
-for neural crest survival during zebrafish development"; QuickGO check 2026-10-02]. So the
+GO:0014032 neural crest cell development by IMP "The mych gene is required for neural crest survival during zebrafish development" (PMID:18446220) (QuickGO check 2026-10-02). So the
 c-Myc gap reflects the Bellmeyer paper never having been curated, not a convention.
 Stem cell population maintenance (GO:0019827) for the NC pool is supported in chick only;
 left as a suggested question.

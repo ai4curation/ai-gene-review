@@ -4,7 +4,7 @@
 
 - Target identity: PP_1628 / UniProtKB Q88ME5, a 160-aa submitted NMN
   amidohydrolase with PncC-specific TIGR00199 and CinA C-terminal domains
-  [UniProtKB:Q88ME5, "NCBIfam; TIGR00199; PncC_domain; 1."].
+  [source: file:PSEPK/pncC/pncC-uniprot.txt "NCBIfam; TIGR00199; PncC_domain; 1."].
 - Family function: bacterial PncC was established biochemically and genetically
   as NMN deamidase, routing NMN to NaMN and then through the Preiss-Handler
   pathway [PMID:21953451, "the predominant route, PNC IV, proceeds via NMN deamidation to NaMN, which is then converted to NAD by entering the Preiss-Handler pathway;"].
@@ -26,7 +26,7 @@
   artifact from which those calculations can be reproduced.
 - OpenScientist proposed PP_3298/Q88HQ5 as a second PncC. Direct UniProt review
   confirms a 167-aa TIGR00199/IPR008136/PF02464 protein but no EC, GO activity,
-  PncC name, or experiment [UniProtKB:Q88HQ5, "SubName: Full=CinA domain protein"].
+  PncC name, or experiment [source: file:PSEPK/PP_3298/PP_3298-uniprot.txt "SubName: Full=CinA domain protein"].
   It is included as a hole-filled, unresolved family paralog, not as a
   replacement for the better-annotated Q88ME5 or as a catalytic module member.
 - PncA gap: exact searches of proteome UP000000556 found no `pncA`, EC 3.5.1.19,

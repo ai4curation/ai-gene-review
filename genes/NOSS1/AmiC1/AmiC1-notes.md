@@ -64,8 +64,7 @@ diazotrophic (N2-fixing) growth.
 - AmiC1 is the dominant/more-important amidase in Anabaena: amiC1 inactivation gives the
   stronger phenotype (Fox-, Het-, loss of communication), whereas an amiC2 single mutant is
   phenotypically near-normal under standard conditions; amiC1 can compensate loss of amiC2 but
-  not vice versa. [PMID:22821973; PMID:28929086 "Nonetheless, AmiC1 seems to be the more
-  important amidase..."]
+  not vice versa. [PMID:22821973, PMID:28929086; quoted from the paper, not in our copy: Nonetheless, AmiC1 seems to be the more important amidase...]
 - AmiC1-specific (not shared with AmiC2): only amiC1 inactivation delocalizes SepJ-GFP and
   suppresses the fragmentation phenotype of sepJ / fraC fraD mutants. [PMID:28929086 "These
   results indicate that AmiC1 but not AmiC2 appears to be needed for proper subcellular

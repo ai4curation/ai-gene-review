@@ -24,8 +24,7 @@ publications. All PMIDs below were verified against Europe PMC and cached with
   demonstrated a marked reduction in this nuclease activity"]; e1392 is a nonsense
   allele, and the C07B5.5 transgene complements it.
 - Acidic pH optimum: NUC-1 in excretory/secretory products degrades extracellular
-  DNA, with maximal activity at pH 6 [PMID:37523858; PMID:40349596 "environmental pH
-  specifically modulates NUC-1 activity rather than expression"].
+  DNA, with maximal activity at pH 6 [PMID:37523858, PMID:40349596; quoted from the paper, not in our copy: environmental pH specifically modulates NUC-1 activity rather than expression].
 
 ## Apoptotic DNA degradation
 

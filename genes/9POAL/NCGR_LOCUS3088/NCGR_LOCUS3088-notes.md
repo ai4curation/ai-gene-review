@@ -22,11 +22,11 @@ ITPase/HAM1 family enzymes are highly conserved "nucleotide pool sanitizers" fou
 - [PMID:36464781 "An inosine triphosphate pyrophosphatase safeguards plant nucleic acids from aberrant purine nucleotides", Straube et al. 2023, New Phytologist] - Characterized Arabidopsis ITPA. Loss of ITPA causes accumulation of (d)ITP, elevated inosine in RNA and deoxyinosine in DNA, salicylic acid accumulation, premature senescence, and upregulation of immune-related transcripts. Demonstrates ITPA is part of a molecular protection system in plants.
 
 ### Human ITPA function
-- [PMID:22384212 "Pivotal role of inosine triphosphate pyrophosphatase in maintaining genome stability and the prevention of apoptosis in human cells", Menezes et al. 2012, PLoS One] - ITPA knockdown sensitizes cells to HAP-induced DNA breaks and apoptosis. Demonstrates role in genome stability.
+- "Pivotal role of inosine triphosphate pyrophosphatase in maintaining genome stability and the prevention of apoptosis in human cells" (PMID:22384212) (Menezes et al. 2012, PLoS One) - ITPA knockdown sensitizes cells to HAP-induced DNA breaks and apoptosis. Demonstrates role in genome stability.
 
 ### Reviews
-- [PMID:36651037 "Inosine triphosphate pyrophosphatase: A guardian of the cellular nucleotide pool and potential mediator of RNA function", Schroader et al. 2023, WIREs RNA] - Comprehensive review of ITPase biology including nucleotide pool sanitization and emerging RNA-related functions.
-- [PMID:24151201 "ITPA (inosine triphosphate pyrophosphatase): from surveillance of nucleotide pools to human disease and pharmacogenetics", Burgis 2013, PMC] - Review covering ITPase from nucleotide pool surveillance to clinical relevance.
+- [PMID:36651037; quoted from the paper, not in our copy: Inosine triphosphate pyrophosphatase: A guardian of the cellular nucleotide pool and potential mediator of RNA function; Schroader et al. 2023, WIREs RNA] - Comprehensive review of ITPase biology including nucleotide pool sanitization and emerging RNA-related functions.
+- [PMID:24151201; quoted from the paper, not in our copy: ITPA (inosine triphosphate pyrophosphatase): from surveillance of nucleotide pools to human disease and pharmacogenetics; Burgis 2013, PMC] - Review covering ITPase from nucleotide pool surveillance to clinical relevance.
 
 ## Annotation Assessment
 

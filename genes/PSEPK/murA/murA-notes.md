@@ -8,5 +8,4 @@ biosynthesis."].
 
 The InterPro-derived UDP-N-acetylgalactosamine biosynthetic-process annotation
 is removed because the recorded MurA reaction uses UDP-N-acetylglucosamine
-[UniProtKB:Q88P88, "Reaction=phosphoenolpyruvate +
-UDP-N-acetyl-alpha-D-glucosamine = UDP-"].
+[source: file:PSEPK/murA/murA-uniprot.txt "Reaction=phosphoenolpyruvate + UDP-N-acetyl-alpha-D-glucosamine = UDP-"].

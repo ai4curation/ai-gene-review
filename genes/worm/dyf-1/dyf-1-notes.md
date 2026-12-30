@@ -54,8 +54,7 @@ same IFT particles cooperatively. DYF-1 is the factor that couples OSM-3 to the 
 - [PMID:16049494 "OSM-3 kinesin is inactive and intact IFT particles are moved by kinesin-II
   alone in dyf-1 mutants"].
 - Consequence: distal singlet segments fail to assemble, dye filling fails
-  [PMID:16049494 disruption phenotype: "Sensory neurons are unable to take up a fluorescent dye
-  from the media, a phenotype that is often associated with aberrant sensory cilia."].
+  [PMID:16049494, disruption phenotype; quoted from the paper, not in our copy: Sensory neurons are unable to take up a fluorescent dye from the media, a phenotype that is often associated with aberrant sensory cilia.].
 
 The same study established DYF-1's ciliary localization and IFT behavior (basis of the
 axonemal-microtubule / cilium IDA localization annotations). UniProt FUNCTION synthesizes:

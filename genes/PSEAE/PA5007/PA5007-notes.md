@@ -94,12 +94,9 @@ Two sources disagree, and a later paper adds a fourth gene:
 
 - The later open-access mBio paper (PMID:21810964, PMC3147165, full text read) describes the
   operon and uses gene names for three and a locus tag for the fourth:
-  [PMID:21810964 "P. aeruginosa waaP occurs within a gene cluster containing LPS sugar transferase
-  genes waaF, waaC, and wapG; two other LPS kinase genes, wapP and wapQ; and a putative LPS kinase
-  gene, PA5006"]
+  [source: PMID:21810964 "P. aeruginosa waaP occurs within a gene cluster containing LPS sugar transferase genes waaF, waaC, and wapG; two other LPS kinase genes, wapP and wapQ; and a putative LPS kinase gene, PA5006"]
   and
-  [PMID:21810964 "The four proposed LPS kinase genes waaP, wapP, wapQ, and PA5006 are annotated as
-  a single operon among other LPS synthesis genes in P. aeruginosa PAO1."]
+  [source: PMID:21810964 "The four proposed LPS kinase genes waaP, wapP, wapQ, and PA5006 are annotated as a single operon among other LPS synthesis genes in P. aeruginosa PAO1."]
   It never writes PA5007, PA5008 or PA5009, so it does not map the names to those tags.
 - A web search of the secondary literature turned up a direct conflict: the *Pseudomonas*
   Metabolome Database lists **PA5007 as wapG** — a sugar *transferase*, which the mBio paper groups

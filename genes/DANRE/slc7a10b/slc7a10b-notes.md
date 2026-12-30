@@ -21,7 +21,7 @@
   not measured.
 - Meninges scRNA-seq: SLC7A10B among transporters enriched in arachnoid cells
   [PMID:35805100 "solute transporter Slc6a13 (GABA transporter), and many other SLC transporters (SLC1A2B, SLC1A3B, SLC3A2A SLC4A4, SLC6A1B, SLC6A9, SLC6A10, SLC7A10B, SLC27A1B) (Figure 6)."].
-- No ZFIN curated expression and no EST profile [PMID:34338990 "slc7a10a (Chr 7)Developmental stage|adultAdult|heart > kidney > brain > eye---slc7a10b (Chr 25)----"].
+- No ZFIN curated expression and no EST profile [PMID:34338990; quoted from the paper, not in our copy: slc7a10a (Chr 7)Developmental stage|adultAdult|heart > kidney > brain > eye---slc7a10b (Chr 25)----].
 
 ## Mammalian background
 

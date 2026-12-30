@@ -25,7 +25,7 @@ ProtNLM2 output was not opened or used.
   (GO:0006072, GO:0005829). I read this as a deliberate PAINT decision and did not REMOVE anything on
   the basis of family placement.
 - Bao & Friedrich 2020 list Gpdh2 and Gpdh3 as testis-biased, long-branch paralogs of the
-  muscle-specific cytosolic Gpdh1 [PMID:33083121 "Glycerol 3 phosphate dehydrogenaseGpdh1cytosolicmuscle specific0Gpdh211Gpdh311"].
+  muscle-specific cytosolic Gpdh1 [PMID:33083121; quoted from the paper, not in our copy: Glycerol 3 phosphate dehydrogenaseGpdh1cytosolicmuscle specific0Gpdh211Gpdh311].
   This fits Bgee's top tissue, early-mid elongation-stage spermatids.
 
 ### Residue-level divergence (new analysis, compare_isoforms_rereview.py / survey_orthologs_rereview.py)

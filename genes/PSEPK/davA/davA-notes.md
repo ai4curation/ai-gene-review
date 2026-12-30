@@ -19,7 +19,6 @@
 - The same TreeGrafter transfer also places GO:0033388 putrescine biosynthetic
   process from arginine on the UniProt record. It is absent from the GOA
   snapshot reviewed here but should be rejected for the same substrate and
-  pathway mismatch [file:PSEPK/davA/davA-uniprot.txt, "GO; GO:0033388;
-  P:putrescine biosynthetic process from arginine"].
+  pathway mismatch [file:PSEPK/davA/davA-uniprot.txt: GO; GO:0033388; P:putrescine biosynthetic process from arginine].
 - Comparative kinetics with N-carbamoylputrescine remain absent and would
   resolve the nitrilase-family specificity boundary more directly.

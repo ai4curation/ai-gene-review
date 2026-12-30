@@ -72,7 +72,7 @@ but the direct enzymatic activity of the fly protein has not been biochemically 
 - Egm was one of six lipid-metabolism-related association candidates for TM-induced ER-stress survival
   (HMP, GO:0034976). This is a GWAS/association + P-element functional-test candidate; a putative,
   correlative role rather than a mechanistic one.
-  [PMID:23667151 "we identified six association candidates ( CG12428 , bgm , Egm , CG9518 , RdgA , and CG5162 ) with known or putative roles in lipid metabolism"]
+  [source: PMID:23667151 "We also identified six association candidates ( CG12428 , bgm , Egm , CG9518 , RdgA , and CG5162 ) with known or putative roles in lipid metabolism."]
 
 ### PMID:26362788 (Chen et al. 2015, PNAS) — APEX mitochondrial-matrix proteomics. full_text_available: true
 - APEX-based proteomic mapping of the Drosophila muscle mitochondrial matrix ("MitoMax"). Egm was

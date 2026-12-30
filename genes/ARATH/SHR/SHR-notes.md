@@ -55,7 +55,7 @@ SHR's defining biochemical activity is heterodimerization with SCR via the GRAS
 - [PMID:28211915 "ZF4 is essential for binding to the SHR-SCR complex... high affinity of the SHR-SCR complex to MGP ZF3-ZF4 (the KD value of 36 nM) and JKD ZF3-ZF4 (124 nM)"]
 - [PMID:17785527 "the JACKDAW and MAGPIE genes, which encode members of a plant-specific family of zinc finger proteins, act in a SHR-dependent feed-forward loop to regulate the range of action of SHORT-ROOT and SCARECROW"] (SHR interacts with JKD/AT1G03840 and MGP/AT5G03150)
 - [PMID:18500650 "we confirmed the protein-protein interaction between SHORT-ROOT (SHR) and SCARECROW (SCR)... we identified a new SHR-interacting protein, SCARECROW-LIKE23 (SCL23)"]
-- [PMID:22921914 "This cyclin (CYCD6;1) is itself under transcriptional control of SCR and its partner SHORT ROOT (SHR)"] (IntAct WITH = SCR Q9M384)
+- [source: PMID:22921914 "This cyclin is itself under transcriptional control of SCR and its partner SHORT ROOT (SHR)"] (IntAct WITH = SCR Q9M384)
 - [PMID:28746306 in vivo FRET-FLIM: SHR forms cell-type-specific complexes with SCR and JKD in roots]
 
 The "protein binding" (GO:0005515) IPI entries are all SHR–SCR / SHR–IDD

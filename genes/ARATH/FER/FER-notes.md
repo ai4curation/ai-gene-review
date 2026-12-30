@@ -100,8 +100,7 @@ and kinase domain (7XDV/W/X/Y, 9UBI) exist.
   phenotypes"; "functions cooperatively with, but largely independent of the BR pathway"]
 - **Negative regulation of cell expansion via RALF1->FER->AHA2.** RALF1-FER inhibits
   PM H+-ATPase (AHA2 pSer899), raising apoplastic pH and suppressing root cell
-  elongation. [PMID:24458638 "causes phosphorylation of plasma membrane H(+)-ATPase 2
-  at Ser(899), mediating the inhibition of proton transport"]
+  elongation. [source: PMID:24458638 "causes phosphorylation of plasma membrane H(+)-adenosine triphosphatase 2 at Ser(899), mediating the inhibition of proton transport."]
 - **Root hair development (ROS-mediated).** [PMID:20876100]
 - **Defense response to fungus (powdery mildew susceptibility).** fer is PM-resistant.
   [PMID:21071669 "Homozygous fer mutants also display PM resistance, revealing a new

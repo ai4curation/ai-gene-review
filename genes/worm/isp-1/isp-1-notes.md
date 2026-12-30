@@ -38,8 +38,8 @@ passes them to cytochrome c1, as part of the protonmotive Q-cycle.
 - The complex III mutant `isp-1(qm150)` reduces mitochondrial respiration: it shows impaired
   complex I-dependent (malate) and diminished complex II-dependent (succinate) oxidative
   phosphorylation capacity — expected because complex III is the common downstream acceptor.
-  [PMID:16920626 "in isp-1 (complex III mutant)"] and
-  [PMID:16920626 "somewhat diminished in the complex III ( isp-1 ) mutant"]. This is the basis of
+  [source: PMID:16920626 "in isp-1 (complex III mutant)"] and
+  [source: PMID:16920626 "somewhat diminished in the complex III ( isp-1 ) mutant"]. This is the basis of
   the WormBase IMP annotation to GO:0006122.
 
 ### The isp-1(qm150) longevity mutant (downstream phenotype, NOT the core MF)

@@ -8,8 +8,7 @@
 - Most cached papers are abstract-only; full text available for PMID:10884433, 19230846,
   19736311, 19948503, 20167931, 20356829, 20380727, 26026271, 28220894 and 19193640.
 - Core picture: myristoylated SH3-SH2-kinase non-receptor tyrosine kinase
-  [UniProtKB:Q9WUD9 "Non-receptor protein tyrosine kinase which is activated following
-  engagement of many different classes of cellular receptors"]; at the plasma membrane and
+  [source: file:rat/Src/Src-uniprot.txt "Non-receptor protein tyrosine kinase which is activated following engagement of many different classes of cellular receptors"]; at the plasma membrane and
   focal adhesions it relays integrin, RTK and GPCR (angiotensin II) signals; in neurons it is
   anchored to the NMDA receptor complex and up-regulates NMDA channel activity
   [PMID:9005855 "the endogenous tyrosine kinase Src was shown to regulate the activity of

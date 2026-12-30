@@ -12,7 +12,7 @@ FEN1 is a structure-specific endonuclease that cleaves 5'-flap structures at the
 
 ### 5'-3' Exonuclease Activity
 
-FEN1 also possesses 5'-3' exonuclease activity on nicked or gapped double-stranded DNA [PMID:23451868, "substrate specificity allowing FEN1 to process intermediates of Okazaki fragment maturation, long-patch base excision repair, telomere maintenance, and stalled replication fork rescue"]. The exonuclease activity requires occupancy of both the high- and low-affinity metal binding sites, whereas the endonuclease activity requires only the high-affinity site [PMID:18697748, three metal ions participate in the FEN reaction].
+FEN1 also possesses 5'-3' exonuclease activity on nicked or gapped double-stranded DNA [source: PMID:23451868 "Substrate specificity allows FEN1 to process intermediates of Okazaki fragment maturation, long-patch base excision repair, telomere maintenance, and stalled replication fork rescue."]. The exonuclease activity requires occupancy of both the high- and low-affinity metal binding sites, whereas the endonuclease activity requires only the high-affinity site [PMID:18697748, three metal ions participate in the FEN reaction].
 
 ### RNA-DNA Hybrid Ribonuclease Activity
 
