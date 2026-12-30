@@ -2,7 +2,7 @@
 
 Journal of research for the AI GO-annotation review of *Saccharomyces cerevisiae* NVJ3
 ("Nucleus-Vacuole Junction 3"). Understudied / dark gene. Provenance is recorded inline as
-`[PMID:xxxx "verbatim quote"]`.
+`[source: PMID:xxxx "verbatim quote"]`.
 
 ## Identity
 

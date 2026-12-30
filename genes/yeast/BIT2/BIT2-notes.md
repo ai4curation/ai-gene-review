@@ -1,7 +1,7 @@
 # BIT2 (YBR270C) curation notes
 
 Journal-style working notes for the AI GO-annotation review of *Saccharomyces cerevisiae* BIT2.
-Provenance is recorded inline as `[PMID:xxxx "verbatim supporting text"]` or `[source "..."]`.
+Provenance is recorded inline as `[source: PMID:xxxx "verbatim supporting text"]` or `[source "..."]`.
 BIT2-specific evidence is kept strictly separate from evidence about its paralog BIT61.
 
 ## Identity (from UniProt P38346 / SGD S000000474)

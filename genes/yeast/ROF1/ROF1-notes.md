@@ -1,7 +1,7 @@
 # ROF1 (YHR177W) — S. cerevisiae — Curation Notes
 
 Journal for the AI GO-annotation review of ROF1. Provenance recorded inline as
-`[PMID:xxxx "verbatim supporting text"]` or `[SGD]` / `[UniProt]` where appropriate.
+`[source: PMID:xxxx "verbatim supporting text"]` or `[SGD]` / `[UniProt]` where appropriate.
 
 ## Identity (verified)
 

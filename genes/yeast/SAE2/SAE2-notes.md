@@ -6,7 +6,7 @@ project (issue #3963, "Homologous Recombination - Early Steps": MRE11, RAD50, XR
 
 No provider deep-research file could be generated: no Perplexity/OpenAI/Falcon API key is
 configured in this environment, so the research below is recorded here with verbatim
-`[PMID:x "..."]` provenance rather than as a fabricated `-deep-research-<provider>.md`
+`[source: PMID:x "..."]` provenance rather than as a fabricated `-deep-research-<provider>.md`
 file. The SGD curated gene description was fetched machine-side as
 `SAE2-deep-research-sgd.md`.
 

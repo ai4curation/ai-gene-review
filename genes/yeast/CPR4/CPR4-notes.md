@@ -1,7 +1,7 @@
 # CPR4 (S. cerevisiae, YCR069W, P25334) — curation notes
 
 Journal of research for the AI GO-annotation review. Inline provenance uses
-`[PMID:xxxx "verbatim supporting text"]`.
+`[source: PMID:xxxx "verbatim supporting text"]`.
 
 ## Identity (verified)
 

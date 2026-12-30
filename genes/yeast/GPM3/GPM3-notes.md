@@ -9,7 +9,7 @@ never invents function.
 
 ## Provenance rule for these notes
 
-Every substantive claim carries inline `[PMID:xxxx "verbatim quote"]` or a `[file:...]`
+Every substantive claim carries inline `[source: PMID:xxxx "verbatim quote"]` or a `[file:...]`
 provenance pointer. Domain reasoning done inline (see "Domain / pseudoenzyme analysis") is my
 own analysis of the UniProt record and a pairwise alignment I ran locally.
 

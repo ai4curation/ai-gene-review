@@ -1,7 +1,7 @@
 # MBP1 (P39678, YDL056W) — working notes
 
 Journal-style notes for the GO annotation review of *Saccharomyces cerevisiae* MBP1.
-Inline citations are `[PMID:NNN "verbatim text"]` where the publication is cached in
+Inline citations are `[source: PMID:NNN "verbatim text"]` where the publication is cached in
 `publications/`; uncached papers are cited by PubMed-verified PMID with a paraphrase
 (no quotation marks) and are flagged `(not cached)`.
 

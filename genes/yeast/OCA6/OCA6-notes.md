@@ -1,6 +1,6 @@
 # OCA6 (YDR067C) — S. cerevisiae — curation notes
 
-Reviewer journal. Provenance recorded inline as `[PMID:xxxx "verbatim supporting text"]` or `[source URL]`.
+Reviewer journal. Provenance recorded inline as `[source: PMID:xxxx "verbatim supporting text"]` or `[source URL]`.
 This is a DARK / understudied gene: the primary deliverable is an honest `knowledge_gaps` section
 plus carefully-reasoned `description`/`core_functions` grounded in domain, orthology, and literature.
 OCA6-specific evidence is carefully separated from evidence about other OCA-family members.

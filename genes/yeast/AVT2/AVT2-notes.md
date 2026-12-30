@@ -1,7 +1,7 @@
 # AVT2 (YEL064C / P39981) review notes
 
 Journal of the AI GO-annotation review for *S. cerevisiae* AVT2. Provenance is recorded inline
-as `[PMID:xxxxx "verbatim text"]` or `[SGD/UniProt ...]`.
+as `[source: PMID:xxxxx "verbatim text"]` or `[SGD/UniProt ...]`.
 
 ## Identity (verified)
 

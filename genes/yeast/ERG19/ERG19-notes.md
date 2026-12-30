@@ -10,7 +10,7 @@ decarboxylase; MDD/MVD), **EC 4.1.1.33**. It catalyzes the third and final step
 of the mevalonate module of isoprenoid/ergosterol biosynthesis:
 
 > (R)-5-diphosphomevalonate + ATP → isopentenyl diphosphate (IPP) + ADP + CO2 + phosphate
-> (Rhea:RHEA:23732) [UniProt; PMID:8626466 "recombinant ... enzyme is a homodimer of 43-kDa subunits with a specific activity of 2.4 units/mg"]
+> (Rhea:RHEA:23732) [source: PMID:8626466 "recombinant ... enzyme is a homodimer of 43-kDa subunits with a specific activity of 2.4 units/mg"] (UniProt)
 
 This is an ATP-dependent decarboxylation: ATP phosphorylates the 3-hydroxyl of
 diphosphomevalonate, and the resulting phosphate is eliminated together with the

@@ -1,6 +1,6 @@
 # SRP40 (YKR092C, P32583) — curation notes
 
-Autonomous AI review journal. Provenance recorded inline as `[PMID:xxxx "verbatim quote"]`
+Autonomous AI review journal. Provenance recorded inline as `[source: PMID:xxxx "verbatim quote"]`
 or `[file:...]`. SRP40 is an understudied ("dark") *S. cerevisiae* nucleolar protein.
 
 ## Identity and basic facts

@@ -2,7 +2,7 @@
 
 Working notes for the GO annotation review of *Saccharomyces cerevisiae* MAD3, the
 budding-yeast orthologue of BubR1. Inline citations use the repository convention
-`[PMID:NNN "verbatim text"]`; claims from papers that are not in the publication cache are
+`[source: PMID:NNN "verbatim text"]`; claims from papers that are not in the publication cache are
 attributed to the deep-research file (`MAD3-deep-research-falcon.md`) with their DOI.
 
 ## 1. Identity and architecture

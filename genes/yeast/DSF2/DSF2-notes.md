@@ -1,7 +1,7 @@
 # DSF2 (YBR007C / P38213) — curation notes
 
 Journal-style notes for the AI GO review of *Saccharomyces cerevisiae* DSF2. Provenance is
-recorded inline as `[PMID:xxxx "verbatim supporting text"]` or `[SGD]`/`[UniProt P38213]`.
+recorded inline as `[source: PMID:xxxx "verbatim supporting text"]` or `[SGD]`/`[UniProt P38213]`.
 
 ## Identity
 

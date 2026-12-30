@@ -1,7 +1,7 @@
 # SET6 (YPL165C / UniProt Q12529) — research notes
 
 Research journal for the GO-annotation review of *Saccharomyces cerevisiae* SET6.
-Provenance recorded inline as `[PMID:xxxxx "verbatim quote"]` or `[file:... ]` for the
+Provenance recorded inline as `[source: PMID:xxxxx "verbatim quote"]` or `[file:... ]` for the
 local bioinformatics analysis.
 
 ## One-line summary

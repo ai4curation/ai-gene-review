@@ -1,7 +1,7 @@
 # SWI6 (P09959, YLR182W) — curation notes
 
 Working journal for the GO annotation review of *Saccharomyces cerevisiae* SWI6.
-Inline citations use `[PMID:NNN "verbatim text"]`; all quoted text is from the cached
+Inline citations use `[source: PMID:NNN "verbatim text"]`; all quoted text is from the cached
 `publications/PMID_*.md` files. Note that many of the older papers are abstract-only in
 the cache (1465410, 16429126, 18268013, 1832338, 25112483, 2649246, 3542227, 8372350,
 8423776, 8590795, 9628912, 9719633); full text is cached for 10490612, 12697814,

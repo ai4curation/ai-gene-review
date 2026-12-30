@@ -2,7 +2,7 @@
 
 Working journal for the GO annotation review of *Schizosaccharomyces pombe* cdc10, the
 Start control protein and core subunit of MBF/DSC1. Inline citations use
-`[PMID:NNN "verbatim text"]`; all quoted text is from the cached `publications/PMID_*.md`
+`[source: PMID:NNN "verbatim text"]`; all quoted text is from the cached `publications/PMID_*.md`
 files unless marked as fetched from PubMed for background. Full text is cached for
 19714215, 18662996, 21132016 and 24006488; every other cited paper is abstract-only
 (1734281, 7916653, 7926774, 8223442, 8313888, 14648198, 9303312, 9755169, 11781565,
