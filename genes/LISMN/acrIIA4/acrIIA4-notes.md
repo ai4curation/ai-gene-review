@@ -64,7 +64,7 @@ and Yang & Patel devote a results section to it
 — so AcrIIA4 engages a ribonucleoprotein, not apo Cas9.
 
 Contrast with AcrIIC1, which also inhibits Cas9 but leaves DNA binding intact
-[source: PMID:28844692 "Both of these mechanisms are different from that of the anti-CRISPR protein AcrIIA4, which acts as a DNA mimetic that prevents DNA binding by occupying the PAM-recognition site within a small subset of related"]
+[source: PMID:28844692 "Both of these mechanisms are different from that of the anti-CRISPR protein AcrIIA4, which acts as a DNA mimetic that prevents DNA binding by occupying the PAM-recognition site"]
 (truncated in cache at this point) — the two mechanism classes in the module (part 1
 recognition blockade vs part 2 nuclease neutralisation) are distinguished in the primary
 literature itself.

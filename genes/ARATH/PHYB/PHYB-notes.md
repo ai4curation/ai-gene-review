@@ -26,7 +26,7 @@ The protein functions as a **homodimer** and contains a covalently-linked **phyt
 - Interacts with CONSTANS (CO) through PHL [PMID:24127609]
 
 ### 3. Circadian Clock Regulation
-- Controls circadian phase [PMID:12177480; not found word for word in our copy: oop1 mutant has altered circadian timing]
+- Controls circadian phase [source: PMID:12177480 "we characterize one mutant, out of phase 1 (oop1), with the circadian phenotype of altered phase."]
 - Regulates circadian calcium oscillations [PMID:17982000]
 
 ### 4. Temperature Sensing

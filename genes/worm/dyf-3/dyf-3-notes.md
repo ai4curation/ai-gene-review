@@ -67,7 +67,7 @@ PTHR21547, Pfam Cluap1). dyf-11 is the true IFT54/TRAF3IP1 ortholog.
   sensory cilia — the "motile" wording is generic CLUAP1-family text.
 
 ### 4. Localization: ciliated sensory neurons (dendrite, cell body, axon, cilium)
-- Expressed in a defined set of ciliated chemosensory neurons: [source: PMID:15713455 "Expression of a functional dyf-3Colon, two colonsgfp fusion gene is detected in 26 chemosensory neurons, including six IL2 neurons, eight pairs of amphid neurons (ASE, ADF, ASG, ASH, ASI, ASJ, ASK and ADL) and two pairs of phasmid neurons (PHA and PHB)."].
+- Expressed in a defined set of ciliated chemosensory neurons: [source: PMID:15713455 "fusion gene is detected in 26 chemosensory neurons"].
 - UniProt SUBCELLULAR LOCATION: axon, cilium, dendrite (all IDA from PMID:15713455).
 - GOA IDA (PMID:15713455): axon (GO:0030424), dendrite (GO:0030425), cell projection
   (GO:0042995), neuronal cell body (GO:0043025). These reflect the pan-neuronal

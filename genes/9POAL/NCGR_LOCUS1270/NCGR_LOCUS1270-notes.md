@@ -91,7 +91,7 @@ The cytosol annotation from TreeGrafter (GO_REF:0000118) is an error from automa
 
 ### Thioredoxin-mediated redox regulation (primary mechanism)
 
-cpFBPase is one of the best-characterized targets of the ferredoxin/thioredoxin (Fd/Trx) system in chloroplasts [source: PMID:18377232 "Forty years ago, ferredoxin (Fdx) was shown to activate fructose 1,6-bisphosphatase in illuminated chloroplast preparations, thereby laying the foundation for the field now known as"].
+cpFBPase is one of the best-characterized targets of the ferredoxin/thioredoxin (Fd/Trx) system in chloroplasts [source: PMID:18377232 "Forty years ago, ferredoxin (Fdx) was shown to activate fructose 1,6-bisphosphatase in illuminated chloroplast preparations"].
 
 The regulatory mechanism:
 1. Light drives photosynthetic electron transport

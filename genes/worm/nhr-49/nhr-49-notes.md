@@ -20,7 +20,7 @@ NHR-49 forms a homodimer and physically interacts with distinct partner NHRs to 
 
 ### NHR-80: Fatty acid desaturation
 - NHR-49 and NHR-80 directly interact, demonstrated by GST pull-down assays and yeast two-hybrid [source: PMID:22511885 "GST-NHR-49 successfully formed a homodimer with radiolabeled NHR-49 (Figure 3B). In addition, it was also able to interact directly with NHR-66 and NHR-80."]
-- The NHR-49/NHR-80 partnership regulates delta-9 desaturase genes (fat-5, fat-6, fat-7) [PMID:22511885; not found word for word in our copy: NHR-49 partners with...NHR-80 to regulate genes encoding fatty acid desaturases]
+- The NHR-49/NHR-80 partnership regulates delta-9 desaturase genes (fat-5, fat-6, fat-7) [source: PMID:22511885 "NHR-49 partners with NHR-66 to regulate sphingolipid and lipid remodeling genes and with NHR-80 to regulate genes involved in fatty acid desaturation."]
 - Loss of NHR-80 reduces lifespan to 13.19+/-0.38 days vs. 17.35+/-0.34 days in wild-type [PMID:22511885]
 - nhr-80;nhr-13 double mutants have lifespan (12.29+/-0.37 days) approaching nhr-49 mutant lifespan (9.52+/-0.23 days) [PMID:22511885]
 - Both NHR-49 and NHR-80 are derived from the same HNF4 ancestral gene [PMID:16839188 "Both of these transcription factors are proposed to be derived from the same ancestral gene that also is the progenitor of the mammalian gene encoding hepatocyte nuclear factor 4"]

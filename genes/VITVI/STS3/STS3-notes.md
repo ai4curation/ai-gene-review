@@ -49,7 +49,7 @@ and STS."] — this is the "aldol switch" study; an "aldol switch" hydrogen-bond
 network (the "thioesterase-like" pocket) in STS reorients the terminal carbonyl to
 favor aldol over Claisen cyclization.
 
-[source: PMID:10926848 "Chalcone synthase (CHS) and stilbene synthase (STS) catalyse condensation reactions of p-coumaroyl-CoA and three C(2) units from malonyl-CoA up to a common tetraketide intermediate but then catalyse different cyclization reactions to produce naringenin chalcone and resveratrol respectively. On the basis of sequence alignment with other condensing enzymes including 3-ketoacyl-(acyl carrier"]
+[PMID:10926848; quoted from the paper, not in our copy: Chalcone synthase (CHS) and stilbene synthase (STS) catalyse condensation reactions of p-coumaroyl-CoA and three C2 units from malonyl-CoA up to a common tetraketide intermediate but then catalyse different cyclization reactions to produce naringenin chalcone and resveratrol respectively... the G372FGPG loop in CHS and STS contribute to a determination of the outcome during cyclization reactions.]
 Note: STS3 contains the FGPG loop (sequence ...LFGFGPGLTIE... near residues 367–377).
 
 STS arose from CHS by convergent evolution multiple independent times across
