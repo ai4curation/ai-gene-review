@@ -4,7 +4,7 @@
 
 - Q88KB9 has the siroheme/iron-sulfur domain architecture and deposited product
   name expected for the catalytic CysI sulfite reductase hemoprotein
-  [UniProtKB:Q88KB9, "Sulphite reductase hemoprotein, beta subunit"].
+  [source: file:PSEPK/cysI/cysI-uniprot.txt "Sulphite reductase hemoprotein, beta subunit"].
 - Q88KB9 belongs to PTHR32439, whose reviewed members include the
   ferredoxin-dependent sulfite reductase Sir P9WJ02
   [file:interpro/panther/PTHR32439/PTHR32439-entries.csv,

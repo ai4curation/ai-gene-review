@@ -8,8 +8,7 @@ PDB: 5A10 (1.42 Å), 5A11 (2.47 Å)
   defense system. It does **not** hydrolyze intact glucosinolate; it captures the
   unstable aglucone produced by myrosinase and **redirects its rearrangement** away from
   the default isothiocyanate toward **organic thiocyanates, epithionitriles, and simple
-  nitriles**. [PMID:21783213 "A thiocyanate-forming protein generates multiple products
-  upon allylglucosinolate hydrolysis"]
+  nitriles**. "A thiocyanate-forming protein generates multiple products upon allylglucosinolate breakdown in Thlaspi arvense." (PMID:21783213)
 - UniProt RecName: "N-(sulfonatooxy)prop-2-enimidothioate **sulfolyase**" (EC 4.8.1.8) —
   i.e. it is curated as a **lyase/catalyst**, not merely a regulator. Eisenschmidt-Bönn
   et al. 2019 reclassify specifier proteins as **Fe(2+)-dependent lyases** based on

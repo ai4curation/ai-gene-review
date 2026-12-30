@@ -2,7 +2,7 @@
 
 Q88CA5 is an unreviewed two-PLD-domain protein assigned to PANTHER
 PTHR21248:SF12, the ClsC subfamily
-[UniProtKB:Q88CA5, "PTHR21248:SF12; CARDIOLIPIN SYNTHASE C"]. Current UniProt
+[source: file:PSEPK/PP_5276/PP_5276-uniprot.txt "PTHR21248:SF12; CARDIOLIPIN SYNTHASE C"]. Current UniProt
 retains a generic phospholipase D-family product name and does not assign an
 exact reaction.
 

@@ -20,8 +20,7 @@ Accepted refreshed nucleoplasm, cytoplasm, and cytosol rows because they match
 the established ERK2 nuclear-cytosolic shuttling model already used in the
 review. Kept `regulation of ossification` and `myelination` as non-core
 developmental ERK outputs; the new myelination row is from the neuregulin/ErbB
-study [PMID:18760695 "myelination is markedly different between Schwann cells
-and oligodendrocytes"], consistent with the existing non-core myelination rows.
+study [source: PMID:18760695 "Thus, NRG1/ErbB signaling is markedly different between Schwann cells and oligodendrocytes"], consistent with the existing non-core myelination rows.
 
 Handled the transferred pathway rows consistently with the existing review:
 `GO:0045542 positive regulation of cholesterol biosynthetic process` and

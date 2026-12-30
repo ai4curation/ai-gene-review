@@ -2,7 +2,7 @@
 
 ## Gene Overview
 
-nhr-49 (K10C3.6) encodes a nuclear hormone receptor in C. elegans (UniProt: O45666), classified as an orphan receptor belonging to the HNF4 (hepatocyte nuclear factor 4) family [PMID:15719061 "Despite its sequence relationship with the mammalian hepatocyte nuclear factor 4 receptor, the biological activities of nhr-49 were most similar to those of the mammalian PPARs"]. NHR-49 is a central regulator of lipid metabolism, functioning analogously to mammalian PPARalpha in controlling fatty acid beta-oxidation and desaturation [PMID:15719061 "nhr-49 served as a key regulator of fat usage, modulating pathways that control the consumption of fat and maintain a normal balance of fatty acid saturation"]. The protein contains a C4-type zinc finger DNA-binding domain (aa 8-83), a nuclear receptor ligand-binding domain (aa 157-422), and a 9aaTAD transactivation motif (aa 413-421). Four isoforms (a-d) are produced by alternative splicing. NHR-49 acts as a hub nuclear receptor that partners with distinct co-factors (NHR-80, NHR-66, NHR-13) to regulate separate branches of lipid metabolism [PMID:22511885 "NHR-49 regulates distinct subsets of its target genes by partnering with at least two other NHRs"].
+nhr-49 (K10C3.6) encodes a nuclear hormone receptor in C. elegans (UniProt: O45666), classified as an orphan receptor belonging to the HNF4 (hepatocyte nuclear factor 4) family [PMID:15719061 "Despite its sequence relationship with the mammalian hepatocyte nuclear factor 4 receptor, the biological activities of nhr-49 were most similar to those of the mammalian PPARs"]. NHR-49 is a central regulator of lipid metabolism, functioning analogously to mammalian PPARalpha in controlling fatty acid beta-oxidation and desaturation [PMID:15719061 "nhr-49 served as a key regulator of fat usage, modulating pathways that control the consumption of fat and maintain a normal balance of fatty acid saturation"]. The protein contains a C4-type zinc finger DNA-binding domain (aa 8-83), a nuclear receptor ligand-binding domain (aa 157-422), and a 9aaTAD transactivation motif (aa 413-421). Four isoforms (a-d) are produced by alternative splicing. NHR-49 acts as a hub nuclear receptor that partners with distinct co-factors (NHR-80, NHR-66, NHR-13) to regulate separate branches of lipid metabolism [source: PMID:22511885 "NHR-49 regulates distinct subsets of its target genes by partnering with at least two other distinct nuclear receptors."].
 
 ## Core Pathway: LIPL-4 -> LBP-8 -> NHR-49/NHR-80
 
@@ -12,15 +12,15 @@ Key details of NHR-49's role in this pathway:
 - Both NHR-49 and NHR-80 are required for LIPL-4- and LBP-8-mediated longevity [PMID:25554789 "RNAi-mediated inactivation of nhr-49 in adult worms shortened the lifespan of WT worms but also completely suppressed longevity extension in lipl-4 Tg and lbp-8 Tg worms"]
 - NHR-49 does NOT directly bind OEA; rather, OEA binds NHR-80 directly (Kd ~7.8 uM) and NHR-49 functions as a co-factor [PMID:25554789 "no binding was detected between NHR-49 and OEA or OEA analogue"]
 - The NHR-49/NHR-80 heterodimer activates transcription of target genes including acs-2 (>15-fold increase in lipl-4 Tg animals) and lbp-8 itself, forming a positive feedback loop [PMID:25554789 "acs-2 transcription was increased more than 15-fold in lipl-4 Tg animals; this effect was dependent on nhr-49 and nhr-80"]
-- The pathway is independent of dietary restriction [PMID:25554789 "the longevity extensions by lipl-4 Tg and eat-2(ad1116), a genetic model of dietary restriction in C. elegans, were additive"]
+- The pathway is independent of dietary restriction [source: PMID:25554789 "the longevity extensions by lipl-4 Tg and eat-2(ad1116), a genetic model of dietary restriction in C. elegans (13), were additive"]
 
 ## Heterodimerization Partners
 
-NHR-49 forms a homodimer and physically interacts with distinct partner NHRs to regulate separate metabolic programs [PMID:22511885 "NHR-49 regulates distinct subsets of its target genes by partnering with at least two other NHRs"].
+NHR-49 forms a homodimer and physically interacts with distinct partner NHRs to regulate separate metabolic programs [source: PMID:22511885 "NHR-49 regulates distinct subsets of its target genes by partnering with at least two other distinct nuclear receptors."].
 
 ### NHR-80: Fatty acid desaturation
-- NHR-49 and NHR-80 directly interact, demonstrated by GST pull-down assays and yeast two-hybrid [PMID:22511885 "GST-NHR-49 successfully formed a homodimer with radiolabeled NHR-49. In addition, it was also able to interact directly with NHR-66 and NHR-80"]
-- The NHR-49/NHR-80 partnership regulates delta-9 desaturase genes (fat-5, fat-6, fat-7) [PMID:22511885 "NHR-49 partners with...NHR-80 to regulate genes encoding fatty acid desaturases"]
+- NHR-49 and NHR-80 directly interact, demonstrated by GST pull-down assays and yeast two-hybrid [source: PMID:22511885 "GST-NHR-49 successfully formed a homodimer with radiolabeled NHR-49 (Figure 3B). In addition, it was also able to interact directly with NHR-66 and NHR-80."]
+- The NHR-49/NHR-80 partnership regulates delta-9 desaturase genes (fat-5, fat-6, fat-7) [source: PMID:22511885 "NHR-49 partners with NHR-66 to regulate sphingolipid and lipid remodeling genes and with NHR-80 to regulate genes involved in fatty acid desaturation."]
 - Loss of NHR-80 reduces lifespan to 13.19+/-0.38 days vs. 17.35+/-0.34 days in wild-type [PMID:22511885]
 - nhr-80;nhr-13 double mutants have lifespan (12.29+/-0.37 days) approaching nhr-49 mutant lifespan (9.52+/-0.23 days) [PMID:22511885]
 - Both NHR-49 and NHR-80 are derived from the same HNF4 ancestral gene [PMID:16839188 "Both of these transcription factors are proposed to be derived from the same ancestral gene that also is the progenitor of the mammalian gene encoding hepatocyte nuclear factor 4"]
@@ -116,7 +116,7 @@ NHR-49 is required for transgenerational inheritance of high-fat-diet (HFD)-indu
 
 ## Subcellular Localization
 
-- NHR-49 localizes to both nucleus and cytoplasm, with highest expression in intestinal cells [PMID:25474470 "In adults, it was visible in all somatic tissues, localized to both nuclei and cytoplasm, with highest expression in intestinal cells"]
+- NHR-49 localizes to both nucleus and cytoplasm, with highest expression in intestinal cells [source: PMID:25474470 "In adults, it was visible in all somatic tissues (Fig. 1E–H), localized to both nuclei and cytoplasm, with highest expression in intestinal cells"]
 - Expressed in head, intestine, and hypodermal seam cells (UniProt, PMID:35285794)
 - Also expressed in neurons, muscle, and hypodermis [PMID:25474470]
 - NHR-49::GFP is visible throughout embryonic and larval development [PMID:25474470]

@@ -15,7 +15,7 @@
 **GOA changes:** none relevant. The refresh added no new rows and retired none (20 rows, all previously reviewed); qualifiers and WITH/FROM were backfilled.
 
 **Actions changed:**
-- GO:0005515 protein binding (IPI, PMID:24076154): MARK_AS_OVER_ANNOTATED -> MODIFY to GO:0042803 protein homodimerization activity, following the protein-binding policy. WITH/FROM is P15693 itself, i.e. the homodimer [UniProtKB:P15693 "SUBUNIT: Homodimer."].
+- GO:0005515 protein binding (IPI, PMID:24076154): MARK_AS_OVER_ANNOTATED -> MODIFY to GO:0042803 protein homodimerization activity, following the protein-binding policy. WITH/FROM is P15693 itself, i.e. the homodimer [source: file:rat/Alpi/Alpi-uniprot.txt "SUBUNIT: Homodimer."].
 - No other action changes.
 
 **Supporting evidence fixed:**

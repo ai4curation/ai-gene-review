@@ -118,8 +118,8 @@ Key findings:
   in turn drive chloroplast development. The chloroplast phenotype is a
   downstream consequence of genome-maintenance failure, not a direct chloroplast
   function (OsEME1 is nuclear).
-  [PMID:40333587 "OsEME1 regulates chloroplast development by modulating homologous recombination repair in response to damage to double-stranded DNA."]
-  [PMID:40333587 "OsEME1 cleaves damaged double-stranded DNA substrates such as ...GLK1 and GLK2 DNA and maintains gene transcription."]
+  [source: PMID:40333587 "OsEME1 in regulating chloroplast development by modulating homologous recombination repair in response to damage to double-stranded DNA."]
+  [source: PMID:40333587 "OsEME1 cleaves damaged double‐stranded DNA substrates such as OsGLK1 and OsGLK2 DNA and maintains gene transcription."]
 
 - **High-light sensitivity is real and experimentally demonstrated** in this
   paper (oseme1 mutants are hypersensitive to high light, with severe leaf
@@ -163,7 +163,7 @@ endonuclease" role. The "Essential meiotic endonuclease" name is historical
   blocking HR), showing MUS81 processes recombination-induced intermediates
   during replication. MUS81 is required for efficient synthesis-dependent strand
   annealing (SDSA).
-  [PMID:20971895 "MUS81 and RECQ4A are required for processing recombination-induced aberrant intermediates during replication"]
+  [source: PMID:20971895 "homologous recombination (HR) through disruption of RAD51C, showing that RECQ4A and MUS81 are required for processing recombination-induced aberrant intermediates during replication."]
   [PMID:20971895 "MUS81 and RECQ4A are required for efficient synthesis-dependent strand annealing (SDSA)"]
   [PMID:24635147 "FANCM has an MHF1-independent function in replicative repair in a parallel pathway to the endonuclease MUS81"]
 - AtEME1A/AtEME1B are recruited to Holliday junction substrates and cleave at

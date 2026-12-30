@@ -6,7 +6,7 @@ UniProt Q8IQ70 (Calcium uniporter protein, mitochondrial); PANTHER PTHR13462.
 
 - Null allele abolishes fast uptake [PMID:31042479 "Altogether, these data show that MCU1 is a null mutant incapable of fast Ca2+ uptake."]; mild organismal phenotypes but short lifespan [PMID:31042479 "Despite lacking fast Ca2+ uptake, MCU and EMRE mutants present a surprising lack of organismal phenotypes, although both mutants are short lived, with a more pronounced effect when MCU is lost."]
 - EMRE dependence of fly MCU [PMID:27099988 "metazoan MCU homologues from C. elegans and D. melanogaster require EMRE to transport Ca2+"]; [PMID:28726639 "Drosophila MCU contains evolutionarily conserved structures and requires essential MCU regulator (EMRE) for its calcium channel activities"].
-- Gating residues conserved [PMID:33296646 "metazoan (containing EMRE) and non-metazoan (without EMRE) MCU homologs share a core gating mecha"] (fly MCU tested).
+- Gating residues conserved [source: PMID:33296646 "metazoan (containing EMRE) and non-metazoan (without EMRE) MCU homologs share a core gating mechanism that involves the corresponding residues of Y281"] (fly MCU tested).
 - Oxidative stress and ER-mitochondria transfer [PMID:28726639 "oxidative stress-induced increases in mitochondrial calcium, mitochondrial membrane potential depolarization, and cell death were prevented in these mutants"].
 - Memory [PMID:27568554 "Collectively, these results demonstrate that MCU expression and function are required in MBn to support ITM, but not learning."]
 

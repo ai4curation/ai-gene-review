@@ -3,12 +3,12 @@
 ## 2026-07-20
 
 - Target identity: PP_4869 / reviewed UniProtKB Q88DF6, a 275-aa
-  ammonia-dependent NadE [UniProtKB:Q88DF6, "RecName: Full=NH(3)-dependent NAD(+) synthetase"].
+  ammonia-dependent NadE [source: file:PSEPK/nadE/nadE-uniprot.txt "RecName: Full=NH(3)-dependent NAD(+) synthetase"].
 - Reaction: deamido-NAD, ammonium, and ATP yield NAD+, AMP, and diphosphate
-  [UniProtKB:Q88DF6, "Reaction=deamido-NAD(+) + NH4(+) + ATP = AMP + diphosphate + NAD(+) + H(+)"]
+  [source: file:PSEPK/nadE/nadE-uniprot.txt "Reaction=deamido-NAD(+) + NH4(+) + ATP = AMP + diphosphate + NAD(+) + H(+)"]
   [RHEA:21188, ammonia-dependent NAD synthetase reaction].
 - Specificity: the target has IPR022926 (NH(3)-dependent NAD synthetase) and no
-  glutaminase module [UniProtKB:Q88DF6, "InterPro; IPR022926; NH(3)-dep_NAD(+)_synth."].
+  glutaminase module [source: file:PSEPK/nadE/nadE-uniprot.txt "InterPro; IPR022926; NH(3)-dep_NAD(+)_synth."].
 - Family grounding: Q88DF6 and the E. coli ammonia-dependent exemplar P18843
   map to PTHR23090:SF7, whereas human glutamine-dependent Q6IA69 maps to
   PTHR23090:SF9 [file:interpro/panther/PTHR23090/PTHR23090-entries.csv].

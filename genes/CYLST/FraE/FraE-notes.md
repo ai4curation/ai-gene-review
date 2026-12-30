@@ -13,13 +13,9 @@ K9WTV4 is the **FraE ortholog** in *Cylindrospermum stagnale* PCC 7417 of the we
 least-characterized gene of the **fraC-fraD-fraE** operon in filamentous, heterocyst-forming
 cyanobacteria. In PCC 7120 the operon is constitutively expressed, and single mutants of its
 genes fragment under nitrogen deprivation and fail to grow diazotrophically despite forming
-heterocysts [PMID:20487302 "was constitutively expressed as an operon together with two downstream
-genes, \nalr2393 (fraD) and alr2394 (fraE)"; PMID:20487302 "Single mutants of these genes showed
-filament fragmentation under \nnitrogen deprivation and did not grow diazotrophically, although
-they formed \nheterocysts"]. The operon partners FraC and FraD localize to the intercellular septa
+heterocysts [source: PMID:20487302 "was constitutively expressed as an operon together with two downstream genes, alr2393 (fraD) and alr2394 (fraE)"] [source: PMID:20487302 "Single mutants of these genes showed filament fragmentation under nitrogen deprivation and did not grow diazotrophically, although they formed heterocysts"]. The operon partners FraC and FraD localize to the intercellular septa
 and act as structural components of the septal junction that connects adjacent cells in the
-filament [PMID:20487302 "As shown with GFP fusions, FraC and FraD are also \nlocated at the
-intercellular septa"]. FraE itself has little direct functional characterization; its molecular
+filament [source: PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa"]. FraE itself has little direct functional characterization; its molecular
 classification is essentially domain-based, and no transported substrate is known. The UniProt
 SubName "multi-copper enzyme maturation" is an unreviewed EMBL annotation and is not an
 experimentally supported substrate assignment; do not over-claim it.

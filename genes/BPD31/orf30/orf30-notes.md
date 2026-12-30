@@ -49,7 +49,7 @@ describe the mimicry physically
 and conclude with a competition statement
 [PMID:28340349 "these results suggest that AcrF2 is a double-stranded DNA mimic that blocks target recognition by competing for a critical DNA binding site"].
 Their introduction gives the mechanism in one clause
-[PMID:28340349 "by inserting between the Cas8f and Cas7f subunits in the tail (AcrF2), which prevents interactions with the t"]
+[source: PMID:28340349 "by inserting between the Cas8f and Cas7f subunits in the tail (AcrF2), which prevents interactions with the target DNA duplex"]
 (truncated in cache). The complementary Guo et al. structures add the conformational
 consequence
 [PMID:28985564 "AcrF2 binding wrenches the hook outwards away from the closed state"].

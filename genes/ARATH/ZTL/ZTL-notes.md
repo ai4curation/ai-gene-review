@@ -47,9 +47,7 @@ with GIGANTEA (GI), which stabilizes ZTL in a blue-light-enhanced manner.
   stability through a blue-light-enhanced GI interaction." ZTL is localized mainly in the
   cytoplasm. (Supports response to blue light + photoreceptor activity, LOV/FMN.)
 
-- [PMID:17693530 Kiba, Henriques, Sakakibara, Chua, Plant Cell 2007 "Targeted Degradation of
-  PSEUDO-RESPONSE REGULATOR5 by an SCF^ZTL Complex Regulates Clock Function and
-  Photomorphogenesis in Arabidopsis thaliana"] — "the Pseudo-Receiver (PR) domain of PRR5
+- "Targeted degradation of PSEUDO-RESPONSE REGULATOR5 by an SCFZTL complex regulates clock function and photomorphogenesis in Arabidopsis thaliana" (PMID:17693530; Kiba, Henriques, Sakakibara, Chua, Plant Cell 2007) — "the Pseudo-Receiver (PR) domain of PRR5
   interacts directly with the F-box protein ZEITLUPE (ZTL) in vitro and in vivo, and ZTL
   targets PRR5 for degradation by 26S proteasomes in the circadian clock and in early
   photomorphogenesis." Explicitly demonstrates an SCF^ZTL E3 ligase complex. (Supports protein
@@ -63,8 +61,7 @@ with GIGANTEA (GI), which stabilizes ZTL in a blue-light-enhanced manner.
 ## Notes on subcellular location
 The GOA "nucleus" annotation (GO:0005634) is an IEA from UniProtKB SubCell mapping
 (GO_REF:0000044). Experimental literature places ZTL predominantly in the cytoplasm/cytosol,
-where it heterodimerizes with GI [PMID:17704763; PMID:24004949 "localized mainly in the
-cytoplasm"]. Its substrates TOC1 and PRR5 are nucleocytoplasmic; ZTL itself is reported mainly
+where it heterodimerizes with GI [PMID:17704763, PMID:24004949; quoted from the paper, not in our copy: localized mainly in the cytoplasm]. Its substrates TOC1 and PRR5 are nucleocytoplasmic; ZTL itself is reported mainly
 cytoplasmic. The bare "nucleus"-only IEA is therefore an incomplete/likely-inaccurate location
 call. Kept as UNDECIDED rather than asserting a confident REMOVE, since cytoplasmic SCF action
 on shuttling clock proteins does not exclude some nuclear pool, and this is an electronic call

@@ -34,11 +34,11 @@ The yeast and human primary literature supports the family-level assignment to
 an early cytosolic Fe-S assembly electron-transfer chain. Netz et al. showed
 that yeast Tah18 and Dre2 form an electron-transfer chain in cytosolic Fe-S
 biogenesis and that human NDOR1-CIAPIN1 could replace yeast Tah18-Dre2
-[PMID:20802492, "Electrons are transferred from NADPH via\nthe FAD- and FMN-containing Tah18 to the Fe-S clusters of Dre2."]. Banci et
+[source: PMID:20802492 "Electrons are transferred from NADPH via the FAD- and FMN-containing Tah18 to the Fe-S clusters of Dre2."]. Banci et
 al. then resolved the human interaction mechanism, finding that the anamorsin
 linker forms a stable complex with NDOR1 while the C-terminal [2Fe-2S] domain
 contacts the FMN-binding region for electron transfer
-[PMID:23596212, "the C-terminal region of anamorsin, containing the\n[2Fe-2S] redox center, transiently interacts through complementary charged\nresidues with the FMN-binding site region of Ndor1 to perform electron transfer"].
+[source: PMID:23596212 "the C-terminal region of anamorsin, containing the [2Fe-2S] redox center, transiently interacts through complementary charged residues with the FMN-binding site region of Ndor1 to perform electron transfer"].
 HAMAP predicts a second B7PP17 site-B [4Fe-4S] cluster, but the human Cx2C
 C-terminal domain was reported to bind [2Fe-2S]
 [PMID:21700214, "the C-terminal domain binds a [2Fe-2S] cluster through a previously unknown cysteine binding motif in Fe/S proteins"], so the site-B cluster type needs direct testing before proposing a new `GO:0051539` 4 iron, 4 sulfur cluster binding row on B7PP17.
@@ -47,7 +47,7 @@ The mitochondrial intermembrane-space row is plausible because the predicted
 C-terminal twin Cx2C motif is a substrate motif for the MIA40-ERV1 disulfide
 relay. The human anamorsin import study showed that Mia40 forms disulfide bonds
 in the twin Cx2C motif and that anamorsin enters mitochondria
-[PMID:21700214, "Mia40\nspecifically introduces two disulfide bonds in a twin CX(2)C motif of the\nC-terminal domain"]. The abstract only raises the possibility of an IMS role in
+[source: PMID:21700214 "Mia40 specifically introduces two disulfide bonds in a twin CX(2)C motif of the C-terminal domain"]. The abstract only raises the possibility of an IMS role in
 cytosolic Fe-S assembly, so this review keeps the IMS location as real but
 non-core until tick-specific localization or function is known.
 

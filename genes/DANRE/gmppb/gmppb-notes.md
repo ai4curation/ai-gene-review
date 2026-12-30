@@ -40,9 +40,7 @@ Action changes and arguments:
   which shows the phenotypes track catalytic competence and so are downstream of the metabolic
   step.
 - GO:0004475 EXP (PMID:33986552): kept ACCEPT, with a note that the enzymology is on the human
-  GMPPA-GMPPB complex while the same paper's in vivo test is in zebrafish [PMID:33986552
-  "disruption of the interactions between GMPPA and GMPPB or the binding of GDP-Man to GMPPA in
-  \nzebrafish leads to abnormal brain development and muscle abnormality"]. This is the
+  GMPPA-GMPPB complex while the same paper's in vivo test is in zebrafish [source: PMID:33986552 "disruption of the interactions between GMPPA and GMPPB or the binding of GDP-Man to GMPPA in zebrafish leads to abnormal brain development and muscle abnormality"]. This is the
   ECO:0000269 source behind the UniProt catalytic activity.
 - Replaced the repeated boilerplate supporting_text with term-specific quotes throughout; kept
   one deep-research quote (Mg2+/mannose-1-P dependence of the assay) because it adds assay

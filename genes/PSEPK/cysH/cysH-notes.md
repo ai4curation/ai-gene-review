@@ -3,8 +3,7 @@
 ## First-pass synthesis
 
 - Q88KG2 is assigned EC 1.8.4.10 and the direct reduction of APS to sulfite
-  using thioredoxin [UniProtKB:Q88KG2, "Catalyzes the formation of sulfite from
-  adenosine 5'-phosphosulfate (APS) using thioredoxin as an electron donor"].
+  using thioredoxin [source: file:PSEPK/cysH/cysH-uniprot.txt "Catalyzes the formation of sulfite from adenosine 5'-phosphosulfate (APS) using thioredoxin as an electron donor"].
 - The record also carries a conflicting electronic PAPS-reductase GO
   annotation. Because the exact reaction and APS-reductase family assignments
   agree, GO:0004604 was removed while GO:0043866 was accepted.

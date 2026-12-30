@@ -7,8 +7,7 @@
 - No deep-research provider available; literature synthesis written by hand in
   `Vcp-deep-research-manual.md` from cached publications.
 - Rat-specific experimental evidence is strong for: hexameric ATPase activity and
-  nucleotide binding [PMID:7806566; PMID:18332143 "We sought to explore nucleotide
-  binding to recombinant rat p97 by studying the D1 and D2 domains separately."], the
+  nucleotide binding [source: PMID:18332143 "We sought to explore nucleotide binding to recombinant rat p97 by studying the D1 and D2 domains separately."] (PMID:7806566), the
   p97-p47 and p97-Ufd1-Npl4 complexes [PMID:10811609 "Cytosolic p97 therefore comprises
   at least two alternative complexes: p97/p47 and p97/Ufd1/Npl4."], p97/p47-driven Golgi
   reassembly [PMID:10811609 "Only a combination of p97 and p47 could promote

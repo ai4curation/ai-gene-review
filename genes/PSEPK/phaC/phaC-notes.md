@@ -2,7 +2,7 @@
 
 ## Identity
 
-- UniProt Q88D23 is the KT2440 entry for `phaC-II`, locus `PP_5005` [file:PSEPK/phaC/phaC-uniprot.txt, "GN   Name=phaC-II {ECO:0000313|EMBL:AAN70571.1}; OrderedLocusNames=PP_5005 {ECO:0000313|EMBL:AAN70571.1};"].
+- UniProt Q88D23 is the KT2440 entry for `phaC-II`, locus `PP_5005` [source: file:PSEPK/phaC/phaC-uniprot.txt "Name=phaC-II {ECO:0000313|EMBL:AAN70571.1}; OrderedLocusNames=PP_5005 {ECO:0000313|EMBL:AAN70571.1};"].
 - The deep-research output consistently maps the requested `phaC` review target to `phaC-II/phaC2` rather than a distinct `phaC` exact symbol entry [file:PSEPK/phaC/phaC-deep-research-openai.md, "The gene **phaC-II** (UniProt Q88D23) in *P. putida* KT2440 encodes **poly(3-hydroxyalkanoate) synthase 2**"].
 
 ## Functional Summary
@@ -20,7 +20,7 @@
 
 ## Evidence Limits
 
-- I did not find a local KT2440 paper that purified PP_5005/PhaC-II alone and measured its substrate panel directly. The review should therefore stay conservative: the polymerase function is well supported by pathway context, orthology/domain architecture, and KT2440 expression/engineering studies, but the precise standalone biochemical preference of KT2440 PhaC-II remains an evidence gap [file:PSEPK/phaC/phaC-deep-research-openai.md, "Available KT2440 literature supports a role in medium-chain-length poly(3-hydroxyalkanoate) biosynthesis and transcriptional induction under PHA-producing conditions"].
+- I did not find a local KT2440 paper that purified PP_5005/PhaC-II alone and measured its substrate panel directly. The review should therefore stay conservative: the polymerase function is well supported by pathway context, orthology/domain architecture, and KT2440 expression/engineering studies, but the precise standalone biochemical preference of KT2440 PhaC-II remains an evidence gap [file:PSEPK/phaC/phaC-deep-research-openai.md; not found word for word: Available KT2440 literature supports a role in medium-chain-length poly(3-hydroxyalkanoate) biosynthesis and transcriptional induction under PHA-producing conditions].
 
 
 ## 2026-11-07 comparative source audit

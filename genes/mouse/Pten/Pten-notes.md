@@ -10,8 +10,7 @@ most characteristic activity is dephosphorylation of PtdIns(3,4,5)P3 at the D3
 position, thereby antagonizing PI3K-AKT signaling. UniProt describes lipid
 phosphatase activity on PtdIns(3,4,5)P3 with preference for PtdIns(3,4,5)P3 and
 also describes protein tyrosine-, serine-, and threonine-phosphatase activity
-[UniProt:O08586 "Dual-specificity protein phosphatase... Also functions as a
-lipid phosphatase"]. The experimental mouse literature supports the tumor
+[source: file:mouse/Pten/Pten-uniprot.txt "Dual-specificity protein phosphatase... Also functions as a lipid phosphatase"]. The experimental mouse literature supports the tumor
 suppressor and PI3K/AKT pathway role [PMID:9778245 "Negative regulation of
 PKB/Akt-dependent cell survival by the tumor suppressor PTEN"; PMID:9990064
 "Mutation of Pten/Mmac1 in mice causes neoplasia in multiple organ systems"].

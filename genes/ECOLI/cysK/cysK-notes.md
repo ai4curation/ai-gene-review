@@ -8,8 +8,7 @@ The review rests on the UniProt record, PAINT data for PTHR10314 and the cached
 publications for every GOA row (all abstract-only except PMID:18304323).
 
 - Core activity: CysK (OASS-A) makes L-cysteine from O-acetyl-L-serine and
-  sulfide [UniProtKB:P0ABK5, "Reaction=O-acetyl-L-serine + hydrogen sulfide =
-  L-cysteine + acetate;"]. cysK mutants lack the activity [PMID:338862 "cysK
+  sulfide [source: file:ECOLI/cysK/cysK-uniprot.txt "Reaction=O-acetyl-L-serine + hydrogen sulfide = L-cysteine + acetate;"]. cysK mutants lack the activity [PMID:338862 "cysK
   mutants, deficient in O-acetylserine sulphydrylase A"].
 - Cysteine synthase complex with CysE [PMID:22179612 "The complex is comprised
   of the two enzymes that catalyze the final steps in cysteine biosynthesis"];

@@ -22,9 +22,7 @@ Although TOC1 has a receiver-domain-like fold, it is a *pseudo*-response regulat
 > receiver domain, which is one of the conserved features of the two-component response
 > regulators (ARRs) family." [Q9LKL2 UniProt]
 
-> [PMID:18055606 "The pseudo receiver domain shows high similarity to receiver domains of
-> two-component response regulators but lacks the key Asp residue that accepts a phosphoryl
-> group to modulate the activity of the protein."]
+> [source: PMID:18055606 "The pseudo receiver domain shows high similarity to receiver domains of two-component response regulators but lacks the key Asp residue that accepts a phosphoryl group to modulate the activity of the protein."]
 
 GO:0000160 "phosphorelay signal transduction system" is defined as a His-kinase
 autophosphorylation → Asp phosphotransfer → response regulator cascade (QuickGO API,
@@ -36,21 +34,15 @@ TOC1. There is no experimental evidence linking TOC1 to cytokinin signaling.
 
 ## Molecular function: DNA-binding transcriptional repressor
 
-> [PMID:22315425 "Purified TOC1 binds directly to DNA through its CCT domain, which is
-> similar to known DNA-binding domains."]
+> [source: PMID:22315425 "Purified TOC1 binds directly to DNA through its CCT domain, which is similar to known DNA-binding domains."]
 
-> [PMID:22315425 "we use the Gal4/UAS system in Arabidopsis to show that TOC1 acts as a
-> general transcriptional repressor, and that repression activity is in the
-> pseudoreceiver domain of the protein."]
+> [source: PMID:22315425 "we use the Gal4/UAS system in Arabidopsis to show that TOC1 acts as a general transcriptional repressor, and that repression activity is in the pseudoreceiver domain of the protein."]
 
-> [PMID:22315425 "Chemical induction and transient overexpression of TOC1 in Arabidopsis
-> seedlings cause repression of CCA1 / LHY expression ... mutation or deletion of the CCT
-> domain prevents this repression showing that DNA-binding is necessary for TOC1 action."]
+> [source: PMID:22315425 "Chemical induction and transient overexpression of TOC1 in Arabidopsis seedlings cause repression of CCA1 / LHY expression ... mutation or deletion of the CCT domain prevents this repression showing that DNA-binding is necessary for TOC1 action."]
 
 TOC1 binds the T1ME element (TGTG core), and also ME and HUD motifs.
 
-> [PMID:22315425 "TOC1 can bind a site [T1ME (TGTG)] that is part of the CO response
-> element [TGTG(N2-N3)ATG] ( 16 ) and also binds the ME ( 22 ) and HUD ( 23 ) motifs"]
+> [source: PMID:22315425 "TOC1 can bind a site [T1ME (TGTG)] that is part of the CO response element [TGTG(N2-N3)ATG] ( 16 ) and also binds the ME ( 22 ) and HUD ( 23 ) motifs"]
 
 ### Apparent contradiction with the 2009 NOT annotation
 
@@ -58,13 +50,9 @@ The 2009 CHE paper (PMID:19286557) carries a NOT annotation for GO:0000976
 "transcription cis-regulatory region binding" because at that time direct TOC1 DNA
 binding could not be detected and TOC1 was thought to lack DNA-binding domains:
 
-> [PMID:19286557 "the TOC1 protein has no DNA binding domains, which suggests that it
-> cannot directly regulate CCA1."]
+> [source: PMID:19286557 "the TOC1 protein has no DNA binding domains, which suggests that it cannot directly regulate CCA1."]
 
-> [PMID:19286557 "A direct interaction of TOC1 with the CCA1 promoter was investigated by
-> electrophoretic mobility shift assays and the yeast one-hybrid system, but no binding
-> was detected using these approaches (data not shown), suggesting that TOC1 is unable to
-> bind directly to the CCA1 promoter."]
+> [source: PMID:19286557 "A direct interaction of TOC1 with the CCA1 promoter was investigated by electrophoretic mobility shift assays and the yeast one-hybrid system, but no binding was detected using these approaches (data not shown), suggesting that TOC1 is unable to bind directly to the CCA1 promoter."]
 
 The 2009 study used the CHE/TCP-binding region of the CCA1 promoter and concluded TOC1
 is recruited to that specific promoter region via CHE (a TCP transcription factor),
@@ -83,32 +71,20 @@ current view.
 TOC1/PRRs also directly bind and repress *PIF4* and *PIF5* promoters to control
 photoperiodic hypocotyl growth:
 
-> [PMID:32165445 "PRRs directly bind the promoters of PHYTOCHROME-INTERACTING FACTOR4
-> (PIF4) and PIF5 to repress their expression, hence PRRs act as transcriptional
-> repressors of the positive growth regulators PIF4 and PIF5"]
+> [source: PMID:32165445 "PRRs directly bind the promoters of PHYTOCHROME-INTERACTING FACTOR4 (PIF4) and PIF5 to repress their expression, hence PRRs act as transcriptional repressors of the positive growth regulators PIF4 and PIF5"]
 
-> [PMID:32165445 "mutation or truncation of the TIMING OF CAB EXPRESSION1 (TOC1) DNA
-> binding domain, without compromising its physical interaction with PIFs, still caused
-> long hypocotyl growth under short days"]
+> [source: PMID:32165445 "mutation or truncation of the TIMING OF CAB EXPRESSION1 (TOC1) DNA binding domain, without compromising its physical interaction with PIFs, still caused long hypocotyl growth under short days"]
 
 The IDA GO:0003677 DNA-binding annotation to PMID:32165445 is supported by the EMSA
 evidence (PRRs binding G-box cis-elements of CCA1/PIF4/PIF5 promoters).
 
 ## Circadian clock role
 
-> [PMID:10926537 "The toc1 mutation causes shortened circadian rhythms in light-grown
-> Arabidopsis plants ... TOC1 is itself circadianly regulated and participates in a
-> feedback loop to control its own expression."]
+> [source: PMID:10926537 "The toc1 mutation causes shortened circadian rhythms in light-grown Arabidopsis plants ... TOC1 is itself circadianly regulated and participates in a feedback loop to control its own expression."]
 
-> [PMID:11100772 "all these members of the APRR1/TOC1 family (APRR1, APRR3, APRR5, APRR7,
-> and APRR9) are subjected to a circadian rhythm at the level of transcription ... the
-> APRR-mRNAs started accumulating sequentially after dawn ... in the order of
-> APRR9-->APRR7-->APRR5-->APRR3-->APRR1."]
+> [source: PMID:11100772 "all these members of the APRR1/TOC1 family (APRR1, APRR3, APRR5, APRR7, and APRR9) are subjected to a circadian rhythm at the level of transcription ... the APRR-mRNAs started accumulating sequentially after dawn ... in the order of APRR9-->APRR7-->APRR5-->APRR3-->APRR1."]
 
-> [PMID:23638299 "two morning-phased Myb-like transcription factors, CIRCADIAN CLOCK
-> ASSOCIATED 1 (CCA1) and LATE ELONGATED HYPOCOTYL (LHY), repressing expression of an
-> evening-phased pseudo-response regulator, TIMING OF CAB EXPRESSION 1 (TOC1 or PRR1),
-> which in turn represses expression of CCA1 and LHY"]
+> [source: PMID:23638299 "two morning-phased Myb-like transcription factors, CIRCADIAN CLOCK ASSOCIATED 1 (CCA1) and LATE ELONGATED HYPOCOTYL (LHY), repressing expression of an evening-phased pseudo-response regulator, TIMING OF CAB EXPRESSION 1 (TOC1 or PRR1), which in turn represses expression of CCA1 and LHY"]
 
 PMID:23638299 (RVE8 paper, IMP for regulation of gene expression) shows TOC1 expression
 itself is activated by RVE8 and that TOC1 represses morning genes; the loss-of-clock-
@@ -116,8 +92,7 @@ function genetic context supports TOC1's role in regulation of gene expression.
 
 ## Subcellular location: nucleus
 
-> [PMID:18562312 "Each PRR protein examined is nuclear-localized and is differentially
-> phosphorylated over the circadian cycle."]
+> [source: PMID:18562312 "Each PRR protein examined is nuclear-localized and is differentially phosphorylated over the circadian cycle."]
 
 UniProt: SUBCELLULAR LOCATION: Nucleus (PROSITE-ProRule CCT NLS + PubMed:18562312).
 Multiple independent IDA/TAS/ISM nucleus annotations.
@@ -135,26 +110,20 @@ are individually true but uninformative as molecular function:
 - Large-scale interactome / phytohormone network screens [PMID:21798944; PMID:28650476;
   PMID:32612234].
 
-> [PMID:20407420 "both proteins interact in vitro and in vivo through their conserved
-> N-termini. TOC1-PRR5 oligomerization enhances TOC1 nuclear accumulation"]
+> [source: PMID:20407420 "both proteins interact in vitro and in vivo through their conserved N-termini. TOC1-PRR5 oligomerization enhances TOC1 nuclear accumulation"]
 
-> [PMID:18055606 "PRR3 was able to bind to TOC1 in yeast and in plants and to perturb TOC1
-> interaction with ZEITLUPE (ZTL), which targets TOC1 for proteasome-dependent
-> degradation."]
+> [source: PMID:18055606 "PRR3 was able to bind to TOC1 in yeast and in plants and to perturb TOC1 interaction with ZEITLUPE (ZTL), which targets TOC1 for proteasome-dependent degradation."]
 
 ## Post-translational regulation
 
-> [PMID:18562312 "The more highly phosphorylated forms of PRR5 and TOC1 interact best with
-> the F-box protein ZTL (ZEITLUPE), suggesting a mechanism to modulate their proteolysis."]
+> [source: PMID:18562312 "The more highly phosphorylated forms of PRR5 and TOC1 interact best with the F-box protein ZTL (ZEITLUPE), suggesting a mechanism to modulate their proteolysis."]
 
 TOC1 is phosphorylated during the day and degraded by SCF(ZTL)/26S proteasome; PRR3 and
 PRR5 modulate its stability and nuclear accumulation.
 
 ## Output: circumnutation (clock output, non-core)
 
-> [PMID:15908440 "toc1 appears to shorten the period ... in circumnutation speed in LL,
-> suggesting that a common circadian clock may control both circumnutation speed and other
-> circadian outputs."]
+> [source: PMID:15908440 "toc1 appears to shorten the period ... in circumnutation speed in LL, suggesting that a common circadian clock may control both circumnutation speed and other circadian outputs."]
 
 This is a downstream circadian output phenotype of clock disruption, not a core TOC1
 molecular function — best kept as non-core.

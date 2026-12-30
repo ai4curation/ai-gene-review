@@ -9,8 +9,7 @@ Core function judgment: AKT1 is a PH-domain AGC serine/threonine protein kinase
 activated downstream of PI3K and growth factor/insulin signaling. UniProt
 describes AKT1 as one of three closely related AKT serine/threonine kinases that
 regulate metabolism, proliferation, survival, growth, and angiogenesis through
-serine/threonine phosphorylation of downstream substrates [UniProt:P31750
-"This is mediated through serine and/or threonine phosphorylation"]. The
+serine/threonine phosphorylation of downstream substrates [source: file:mouse/Akt1/Akt1-uniprot.txt "This is mediated through serine and/or threonine phosphorylation"]. The
 BioReason report supports the same architecture-based conclusion:
 PH-domain membrane recruitment plus an AGC kinase domain explains
 ATP-dependent serine/threonine kinase activity

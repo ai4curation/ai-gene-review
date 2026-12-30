@@ -9,7 +9,7 @@
   - GO:0005576 ISO located_in from human CFD (P00746)
   - GO:0006957 complement activation, alternative pathway ISO involved_in from human CFD (P00746)
 - No rows retired. GOA lists the human-donor ISS GO:0004252 row twice; the review carries it once.
-- UniProt FUNCTION text was expanded in the refresh, so the old FUNCTION quote was no longer verbatim. All 16 occurrences were replaced with the current sentence [UniProtKB:P32038 "Activated CFD cleaves factor B (CFB) when the latter is complexed with complement C3b, activating the C3 convertase of the alternative pathway."].
+- UniProt FUNCTION text was expanded in the refresh, so the old FUNCTION quote was no longer verbatim. All 16 occurrences were replaced with the current sentence [source: file:rat/Cfd/Cfd-uniprot.txt "Activated CFD cleaves factor B (CFB) when the latter is complexed with complement C3b, activating the C3 convertase of the alternative pathway."].
 
 **PENDING resolved:** the three extracellular region rows -> KEEP_AS_NON_CORE; GO:0006957 ISO from human -> ACCEPT. Each has its own propagation_review naming the donor.
 

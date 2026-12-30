@@ -8,8 +8,7 @@ and BioReason research.
 Core function judgment: SRC is a non-receptor protein tyrosine kinase with
 SH3-SH2-kinase architecture. UniProt describes activation after engagement of
 many receptor classes and phosphorylation of receptor/adaptor/cytoskeletal
-substrates [UniProt:P05480 "Non-receptor protein tyrosine kinase... activated
-following engagement of many different classes of cellular receptors"]. The
+substrates [source: file:mouse/Src/Src-uniprot.txt "Non-receptor protein tyrosine kinase... activated following engagement of many different classes of cellular receptors"]. The
 BioReason report independently supports the same domain-based call
 [file:mouse/Src/Src-bioreason-rl-predictions.md "A cytoplasmic non-receptor
 tyrosine kinase"].

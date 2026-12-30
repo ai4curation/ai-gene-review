@@ -29,14 +29,11 @@ Other changes:
 - Replaced the boilerplate supporting_text everywhere with term-appropriate evidence: the
   UniProt SUBCELLULAR LOCATION line for the two GO:0005789 rows, the CATALYTIC/FUNCTION lines
   for the MF rows, and paper-specific quotes for each developmental row, e.g. tendon
-  [PMID:29227993 "In the absence of cyp26b1, tenoblasts are generated in normal \nnumbers but
-  fail to condense into nascent tendons within the ventral arches and, \nsubsequently, muscles
-  project into ectopic locales."], ossification [PMID:18927157 "The hyperossification of
+  [source: PMID:29227993 "In the absence of cyp26b1, tenoblasts are generated in normal numbers but fail to condense into nascent tendons within the ventral arches and, subsequently, muscles project into ectopic locales."], ossification [PMID:18927157 "The hyperossification of
   craniofacial bones and vertebrae of mutant animals is anticipated by an increase in
   osteopontin expression in osteoblasts."], hindbrain [PMID:17164423 "the zebrafish orthologs
   of mammalian Cyp26b1 and Cyp26c1 function redundantly with cyp26a1 to pattern the
-  hindbrain"], teeth [PMID:25652838 "Heterozygous adult zebrafish \nheterozygous for the
-  cyp26b1 mutant ... possess an extra tooth in the ventral row."]. Dropped the
+  hindbrain"], teeth [source: PMID:25652838 "Heterozygous adult zebrafish heterozygous for the cyp26b1 mutant ... possess an extra tooth in the ventral row."]. Dropped the
   deep-research paraphrases of UniProt.
 - Participation test on the ZFIN developmental IMP/IGI rows: all kept as KEEP_AS_NON_CORE
   (unchanged action, new argument). In each case the work of the process is done by another

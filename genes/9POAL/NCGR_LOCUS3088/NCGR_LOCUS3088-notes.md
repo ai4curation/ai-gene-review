@@ -25,8 +25,8 @@ ITPase/HAM1 family enzymes are highly conserved "nucleotide pool sanitizers" fou
 - [PMID:22384212 "Pivotal role of inosine triphosphate pyrophosphatase in maintaining genome stability and the prevention of apoptosis in human cells", Menezes et al. 2012, PLoS One] - ITPA knockdown sensitizes cells to HAP-induced DNA breaks and apoptosis. Demonstrates role in genome stability.
 
 ### Reviews
-- [PMID:36651037 "Inosine triphosphate pyrophosphatase: A guardian of the cellular nucleotide pool and potential mediator of RNA function", Schroader et al. 2023, WIREs RNA] - Comprehensive review of ITPase biology including nucleotide pool sanitization and emerging RNA-related functions.
-- [PMID:24151201 "ITPA (inosine triphosphate pyrophosphatase): from surveillance of nucleotide pools to human disease and pharmacogenetics", Burgis 2013, PMC] - Review covering ITPase from nucleotide pool surveillance to clinical relevance.
+- [PMID:36651037; quoted from the paper, not in our copy: Inosine triphosphate pyrophosphatase: A guardian of the cellular nucleotide pool and potential mediator of RNA function] (Schroader et al. 2023, WIREs RNA) - Comprehensive review of ITPase biology including nucleotide pool sanitization and emerging RNA-related functions.
+- [PMID:24151201; quoted from the paper, not in our copy: ITPA (inosine triphosphate pyrophosphatase): from surveillance of nucleotide pools to human disease and pharmacogenetics] (Burgis 2013, PMC) - Review covering ITPase from nucleotide pool surveillance to clinical relevance.
 
 ## Annotation Assessment
 

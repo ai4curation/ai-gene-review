@@ -3,7 +3,7 @@
 Q88FJ8 is the KT2440 PgsA candidate. Current UniProt assigns the exact
 CDP-diacylglycerol--glycerol-3-phosphate phosphatidyltransferase reaction
 (RHEA:12593) and a multi-pass membrane topology
-[UniProtKB:Q88FJ8, "Full=CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase"].
+[source: file:PSEPK/pgsA/pgsA-uniprot.txt "Full=CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase"].
 
 The KT2440 lipidomics/pathway study explicitly places `pgsA` upstream of
 `pgpA` in phosphatidylglycerol biosynthesis and detects phosphatidylglycerol

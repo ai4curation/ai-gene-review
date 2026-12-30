@@ -16,33 +16,24 @@ This is the one place where NMR-specific, on-the-protein evidence exists, and it
 Tian et al. 2013 blocked CD44 on intact NMR cells with an antibody and got a
 proliferation phenotype:
 
-> [PMID:23783513 "To confirm that HA signaling triggers ECI via the CD44 receptor we
-> cultured naked mole-rat cells in the presence of a CD44-blocking antibody. Naked
-> mole-rat cells grown with CD44 antibodies reached a higher cell density (Figure 3b)
-> indicating that the ECI signal from HMW-HA is in part transmitted via the CD44
-> receptor."]
+> [source: PMID:23783513 "To confirm that HA signaling triggers ECI via the CD44 receptor we cultured naked mole-rat cells in the presence of a CD44-blocking antibody. Naked mole-rat cells grown with CD44 antibodies reached a higher cell density (Figure 3b) indicating that the ECI signal from HMW-HA is in part transmitted via the CD44 receptor."]
 
 The same blockade removes the transformation barrier:
 
-> [PMID:23783513 "Similarly, naked mole rat cells cultured in the presence of CD44
-> blocking antibody formed colonies in soft agar (Supplementary Figure 6)."]
+> [source: PMID:23783513 "Similarly, naked mole rat cells cultured in the presence of CD44 blocking antibody formed colonies in soft agar (Supplementary Figure 6)."]
 
 and the authors place CD44 in a defined axis:
 
-> [PMID:23783513 "Collectively these results establish that ECI is controlled by the
-> HA/CD44/NF2 pathway."]
+> [source: PMID:23783513 "Collectively these results establish that ECI is controlled by the HA/CD44/NF2 pathway."]
 
 with the cytoplasmic partner named explicitly:
 
-> [PMID:23783513 "On the cytoplasmic face, the CD44 receptor interacts with NF2 (merlin),
-> which mediates contact inhibition17."]
+> [source: PMID:23783513 "On the cytoplasmic face, the CD44 receptor interacts with NF2 (merlin), which mediates contact inhibition17."]
 
 The HA-affinity FACS assay is a **whole-cell** measurement, not a CD44-specific one, and
 I have been careful not to over-read it:
 
-> [PMID:23783513 "Naked mole-rat cells displayed a two-fold higher affinity to HA than
-> mouse or human cells (Figure 3d), which can contribute to higher sensitivity of naked
-> mole rat cells to HA signaling."]
+> [source: PMID:23783513 "Naked mole-rat cells displayed a two-fold higher affinity to HA than mouse or human cells (Figure 3d), which can contribute to higher sensitivity of naked mole rat cells to HA signaling."]
 
 The methods make the assay design explicit — fluorescein-labelled bovine HA on whole
 cells read by FACS — so the two-fold difference is attributable to the cell surface as a
@@ -52,19 +43,14 @@ direct measurement of it.
 
 Independent restatement in a 2023 comparative-genomics paper:
 
-> [PMID:38052795 "NMR HMM-HA triggers a signaling cascade through the membrane receptor
-> CD44 and induces a p16-dependent early contact inhibition1."]
+> [source: PMID:38052795 "NMR HMM-HA triggers a signaling cascade through the membrane receptor CD44 and induces a p16-dependent early contact inhibition1."]
 
 and in the "myths" review, which is careful to note the pathway is **not** classical
 cell-contact-dependent inhibition:
 
-> [PMID:34476892 "naked mole‐rat fibroblasts secrete abundant hyaluronan into the culture
-> medium which increases its viscosity and arrests cell proliferation before cells reach
-> confluence via cluster of differentiation 44 (CD44) receptor signalling"]
+> [source: PMID:34476892 "naked mole‐rat fibroblasts secrete abundant hyaluronan into the culture medium which increases its viscosity and arrests cell proliferation before cells reach confluence via cluster of differentiation 44 (CD44) receptor signalling"]
 
-> [PMID:34476892 "Frequent medium changes remove this hyaluronan and result in confluent
-> cell culture with naked mole‐rat cells attaining higher densities than observed for
-> mouse cells, suggesting that contact inhibition is not a cell autonomous process"]
+> [source: PMID:34476892 "Frequent medium changes remove this hyaluronan and result in confluent cell culture with naked mole‐rat cells attaining higher densities than observed for mouse cells, suggesting that contact inhibition is not a cell autonomous process"]
 
 **Curation consequence.** The proliferation phenotype is real and CD44-dependent, but the
 mechanism is a *soluble/pericellular* hyaluronan signal read at the cell surface, not
@@ -80,37 +66,27 @@ function that is nowhere in the projected GOA set. Crucially, part of the work i
 **in naked mole-rat cells with naked mole-rat CD44**, so it is not merely a cross-species
 inference:
 
-> [PMID:37708026 "Indeed, NMR OPCs showed higher resistance against an ER stress inducer,
-> tunicamycin, compared with mouse OPCs in a manner dependent on CD44."]
+> [source: PMID:37708026 "Indeed, NMR OPCs showed higher resistance against an ER stress inducer, tunicamycin, compared with mouse OPCs in a manner dependent on CD44."]
 
-> [PMID:37708026 "In addition, overexpression of mouse or NMR CD44 enhanced tunicamycin
-> resistance in mouse OPCs (Figures 3J and 3K)."]
+> [source: PMID:37708026 "In addition, overexpression of mouse or NMR CD44 enhanced tunicamycin resistance in mouse OPCs (Figures 3J and 3K)."]
 
-> [PMID:37708026 "In the genes that were downregulated by CD44 knockdown, most of the
-> overrepresented terms were associated with the ER, unfolded protein response (UPR)/ER
-> stress, and the UPR regulator ATF6 (Figure 3E)."]
+> [source: PMID:37708026 "In the genes that were downregulated by CD44 knockdown, most of the overrepresented terms were associated with the ER, unfolded protein response (UPR)/ER stress, and the UPR regulator ATF6 (Figure 3E)."]
 
-> [PMID:37708026 "NMR OPCs and U2OS cells also exhibited ER localization of CD44 (Figures
-> S6D and S6E)."]
+> [source: PMID:37708026 "NMR OPCs and U2OS cells also exhibited ER localization of CD44 (Figures S6D and S6E)."]
 
-> [PMID:37708026 "High expression of CD44 was confirmed at protein levels in expanded and
-> freshly isolated NMR OPCs (Figures 3A and S2D)."]
+> [source: PMID:37708026 "High expression of CD44 was confirmed at protein levels in expanded and freshly isolated NMR OPCs (Figures 3A and S2D)."]
 
 The overall claim, and its explicit hyaluronan-independence:
 
-> [PMID:37708026 "CD44 modifies proteome and membrane properties of the ER and enhances ER
-> stress resistance in a manner dependent on unfolded protein response regulators without
-> the requirement of HA."]
+> [source: PMID:37708026 "CD44 modifies proteome and membrane properties of the ER and enhances ER stress resistance in a manner dependent on unfolded protein response regulators without the requirement of HA."]
 
-> [PMID:37708026 "We found that CD44 localizes to the endoplasmic reticulum (ER) and
-> enhances basal ATF6 activity."]
+> [source: PMID:37708026 "We found that CD44 localizes to the endoplasmic reticulum (ER) and enhances basal ATF6 activity."]
 
 The sufficiency experiment is done in human CD44-KO cells but is mechanistically
 decisive: an ER-retained CD44 ectodomain reproduces the effect, so the function is
 exerted from inside the ER rather than from the plasma membrane.
 
-> [PMID:37708026 "CD44-ectodomain-KDEL enhanced the expressions of HSP90B1 and HSPA5 and
-> cellular resistance to tunicamycin in CD44 KO U2OS cells (Figures 7F and 7G)"]
+> [source: PMID:37708026 "CD44-ectodomain-KDEL enhanced the expressions of HSP90B1 and HSPA5 and cellular resistance to tunicamycin in CD44 KO U2OS cells (Figures 7F and 7G)"]
 
 **How much of this is NMR-specific?** Honest answer: the *mechanism* is presented as
 general mammalian biology (IMR90 human fibroblasts, U2OS, mouse OPCs), and the
@@ -118,10 +94,7 @@ NMR-specific claim is one of **expression level**, not of a different protein ac
 CD44 is unusually highly expressed in NMR OPCs and CD44 expression correlates with maximum
 lifespan across mammals:
 
-> [PMID:37708026 "expression levels of CD44, an ECM-binding protein that has been suggested
-> to contribute to NMR longevity by mediating the effect of hyaluronan (HA), are not only
-> high in OPCs of long-lived species but also positively correlate with longevity in
-> multiple cell types/tissues."]
+> [source: PMID:37708026 "expression levels of CD44, an ECM-binding protein that has been suggested to contribute to NMR longevity by mediating the effect of hyaluronan (HA), are not only high in OPCs of long-lived species but also positively correlate with longevity in multiple cell types/tissues."]
 
 So the correct framing for the review is: this is a **conserved CD44 function that the
 naked mole rat uses more of**, not a naked-mole-rat-specific invention. That is enough to
@@ -131,8 +104,7 @@ done on NMR CD44 in NMR cells.
 **Ontology fit is imperfect.** The paper is explicit that the effect is on *basal* ATF6
 tone, not on the stress-induced UPR:
 
-> [PMID:37708026 "Taken together, CD44 promotes basal ATF6 activity but does not affect UPR
-> gene expressions once exposed to strong ER stress."]
+> [source: PMID:37708026 "Taken together, CD44 promotes basal ATF6 activity but does not affect UPR gene expressions once exposed to strong ER stress."]
 
 `GO:1903893 positive regulation of ATF6-mediated unfolded protein response` is the closest
 existing term and I used it, but it does not distinguish setting the basal tone of a
@@ -144,8 +116,7 @@ knowledge gap.
 The 2020 cytoprotection paper establishes that CD44 is the receptor through which NMR
 very-high-molecular-mass HA acts:
 
-> [PMID:32398747 "Knockdown of RHAMM did not block the cytoprotective effect of NSF-HA,
-> whereas CD44 siRNA as well as a CD44 neutralizing antibody abrogated its effect"]
+> [source: PMID:32398747 "Knockdown of RHAMM did not block the cytoprotective effect of NSF-HA, whereas CD44 siRNA as well as a CD44 neutralizing antibody abrogated its effect"]
 
 **Important caveat I kept in front of me throughout:** these experiments put *NMR
 hyaluronan* onto *human IMR90 cells*, so the receptor tested is human CD44. The paper is
@@ -153,15 +124,13 @@ evidence about the ligand's species-specific properties, not about the NMR recep
 protein. The key mechanistic result is a **negative** one for several projected
 annotations:
 
-> [PMID:32398747 "These results show that CD44 protein-protein interactions are promoted
-> by HMM-HA but are suppressed by vHMM-HA."]
+> [source: PMID:32398747 "These results show that CD44 protein-protein interactions are promoted by HMM-HA but are suppressed by vHMM-HA."]
 
 i.e. the very-high-mass hyaluronan that NMR tissue is full of *suppresses* CD44
 clustering and CD44 protein-protein interactions rather than driving them. A review of
 NMR hyaluronan restates this:
 
-> [PMID:33846452 "very-HMW HA molecules (> 6 MDa) bind CD44 and thus reduce the binding of
-> CD44 with other proteins, leading to a partial attenuation of p53 and its target genes"]
+> [source: PMID:33846452 "very-HMW HA molecules (> 6 MDa) bind CD44 and thus reduce the binding of CD44 with other proteins, leading to a partial attenuation of p53 and its target genes"]
 
 This bears directly on the receptor-clustering-dependent outputs projected from human —
 ERK activation, migration, endocytic uptake — and is the main reason several of those are
@@ -169,10 +138,7 @@ marked non-core rather than accepted.
 
 ### 1.4 CD44 ectodomain shedding is absent in NMR fibroblasts
 
-> [PMID:36790936 "we observed an absence of ADAM10 mediated CD44 cleavage, as well as
-> shedding of exogenous and overexpressed betacellulin in NPSF, whereas in mouse primary
-> skin fibroblasts ionomycin induced ADAM10-dependent cleavage of both CD44 and
-> betacellulin."]
+> [source: PMID:36790936 "we observed an absence of ADAM10 mediated CD44 cleavage, as well as shedding of exogenous and overexpressed betacellulin in NPSF, whereas in mouse primary skin fibroblasts ionomycin induced ADAM10-dependent cleavage of both CD44 and betacellulin."]
 
 This is **abstract-only** (`full_text_available: false`), so I have not quoted any method
 detail beyond what the abstract states. Two things it does establish and one it does not:
@@ -181,9 +147,7 @@ detail beyond what the abstract states. Two things it does establish and one it 
   primary skin fibroblasts, while it does in mouse.
 - It establishes the cause is **upstream of CD44** — a cell-level phosphatidylserine
   externalisation deficit, not a change in CD44 itself:
-  > [PMID:36790936 "increased phosphatidylserine (PS) externalization, which rescued the
-  > ADAM10 sheddase activity and promoted cell migration in NPSF in an ADAM10-dependent
-  > manner."]
+  > [source: PMID:36790936 "increased phosphatidylserine (PS) externalization, which rescued the ADAM10 sheddase activity and promoted cell migration in NPSF in an ADAM10-dependent manner."]
 - It does **not** establish that NMR CD44 is never shed: one cell type, one stimulus
   (ionomycin), one sheddase; MT1-MMP and other proteases also shed CD44 in other systems.
 
@@ -196,8 +160,7 @@ protein, and is rescuable.
 A separate, independent line of speculation points the same way — that the material
 properties of NMR hyaluronan may themselves protect the receptor from cleavage:
 
-> [PMID:31036852 "The main HA receptor is CD44, a cell surface adhesion receptor that binds
-> a range of ligands and is itself associated with metastasis12."]
+> [source: PMID:31036852 "The main HA receptor is CD44, a cell surface adhesion receptor that binds a range of ligands and is itself associated with metastasis12."]
 
 (that paper's cleavage discussion is explicitly speculative and I did not use it as
 evidence).
@@ -206,11 +169,9 @@ evidence).
 
 Two independent NMR results:
 
-> [PMID:23783513 "HAase activity of the naked mole-rat cells was much lower than that of
-> human, mouse or guinea pig cells (Figure 2c)."]
+> [source: PMID:23783513 "HAase activity of the naked mole-rat cells was much lower than that of human, mouse or guinea pig cells (Figure 2c)."]
 
-> [PMID:39009271 "Naked mole-rats (NMRs) accumulate abundant high-molecular weight
-> hyaluronan (HA) in their tissues, suggesting decreased HA degradation."]
+> [source: PMID:39009271 "Naked mole-rats (NMRs) accumulate abundant high-molecular weight hyaluronan (HA) in their tissues, suggesting decreased HA degradation."]
 
 (the TMEM2 paper is abstract-only; it reports that NMR TMEM2 carries Asn247/Val302 in
 place of the catalytic His/Ala and is inactive.)
@@ -224,9 +185,7 @@ has tested whether NMR CD44 internalises HA).
 
 ### 1.6 The naked mole rat lacks NK cells
 
-> [PMID:34476892 "These findings are further supported by studies that their immune cell
-> populations lack natural killer cells, the cells responsible for immune surveillance and
-> eradication of virally infected cells (Hilton et al., 2019)."]
+> [source: PMID:34476892 "These findings are further supported by studies that their immune cell populations lack natural killer cells, the cells responsible for immune surveillance and eradication of virally infected cells (Hilton et al., 2019)."]
 
 Note the term actually projected is `GO:0051132 NK T cell activation`, which by definition
 concerns natural killer **T** cells, a distinct αβ-TCR lineage. I did not conflate the two:

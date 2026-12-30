@@ -15,7 +15,7 @@ The summary correctly identifies GCL as a BTB/POZ-domain CUL3 adaptor that promo
 
 **Correctness issues:**
 
-1. **"Clears posterior cortical determinants" is incorrect.** GCL does not clear posterior cortical determinants. It clears Torso, a receptor tyrosine kinase that promotes *somatic* cell fate. Torso is the identified substrate of CRL3-GCL [PMID:28743001 "CRL3GCL promotes PGC fate by mediating degradation of Torso, a receptor tyrosine kinase and major determinant of somatic cell fate"]. The posterior cortical determinants (germ plasm components like oskar, nanos, vasa) are *not* GCL substrates -- they are required for pole cell formation and GCL itself is one of them.
+1. **"Clears posterior cortical determinants" is incorrect.** GCL does not clear posterior cortical determinants. It clears Torso, a receptor tyrosine kinase that promotes *somatic* cell fate. Torso is the identified substrate of CRL3-GCL [source: PMID:28743001 "CRL3GCL promotes PGC fate by mediating degradation of Torso, a receptor tyrosine kinase (RTK) and major determinant of somatic cell fate."]. The posterior cortical determinants (germ plasm components like oskar, nanos, vasa) are *not* GCL substrates -- they are required for pole cell formation and GCL itself is one of them.
 
 2. **The directionality of the mechanism is backwards.** GCL does not "clear cortical determinants to drive pole cell specification." Rather, GCL removes a somatic fate determinant (Torso) to *permit* pole cell fate. This is a switch-off of a somatic pathway, not clearance of germ plasm components.
 
@@ -23,7 +23,7 @@ The summary correctly identifies GCL as a BTB/POZ-domain CUL3 adaptor that promo
 
 4. **The interaction partner analysis is speculative and partly incorrect.** The thinking trace mentions oskar as "a plausible substrate or scaffolded client" -- there is no evidence for this. Oskar is a germ plasm organizer that helps localize gcl mRNA; it is not a GCL substrate. The mention of "succinate-CoA ligase beta subunit" and "metabolic coupling where local ATP/GTP flux could influence ubiquitination efficiency" is pure speculation with no published support.
 
-5. **Subcellular dynamics are described imprecisely.** The summary says GCL "concentrates at the cell cortex and samples the nuclear periphery." The actual biology is the opposite: GCL primarily resides at the nuclear envelope during interphase and only reaches the plasma membrane/cell cortex transiently during mitosis upon nuclear envelope breakdown [PMID:28743001 "We observed the GCLWT transgene at the nuclear membrane during interphase... following nuclear envelope breakdown during mitosis, GCL localized closer to submembranous F-actin"]. The nuclear localization serves as a sequestration mechanism to prevent excessive CRL3 activity.
+5. **Subcellular dynamics are described imprecisely.** The summary says GCL "concentrates at the cell cortex and samples the nuclear periphery." The actual biology is the opposite: GCL primarily resides at the nuclear envelope during interphase and only reaches the plasma membrane/cell cortex transiently during mitosis upon nuclear envelope breakdown [source: PMID:28743001 "We observed the GCLWT transgene at the nuclear membrane during interphase in blastoderm embryos (Fig. 6A). However, following nuclear envelope breakdown during mitosis, we found that GCL localized closer to submembranous F-actin"]. The nuclear localization serves as a sequestration mechanism to prevent excessive CRL3 activity.
 
 **Completeness issues:**
 

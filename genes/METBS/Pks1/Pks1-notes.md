@@ -4,7 +4,7 @@
 
 ### Primary Function
 - Polyketide synthase producing anthraquinone-derived conidial pigments [PMID:29958281 "PKS1 is involved in synthesis of an anthraquinone derivative"]
-- Essential for UV protection and temperature stress resistance [PMID:29958281 "play[ing] an important role in fungal tolerance to UV radiation and extreme temperatures"]
+- Essential for UV protection and temperature stress resistance [source: PMID:29958281 "anthraquinone derivative, and contributes to conidial pigmentation, which plays an important role in fungal tolerance to UV radiation and extreme temperatures."]
 - Type I non-reducing PKS with modular domain architecture
 
 ### Biosynthetic Details

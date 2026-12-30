@@ -4,7 +4,7 @@
 
 - The unreviewed Q88PJ0 record calls PP_0860 a sulfite-reductase flavoprotein
   component, but supplies no EC number or catalytic reaction
-  [UniProtKB:Q88PJ0, "Sulfite reductase, flavoprotein component"].
+  [source: file:PSEPK/PP_0860/PP_0860-uniprot.txt "Sulfite reductase, flavoprotein component"].
 - Its 849-residue architecture includes flavodoxin-like, FAD/NAD-binding, and
   PepSY-associated transmembrane features. PANTHER places it in an
   iron-regulated inner-membrane-protein-related family, not a specific CysJ

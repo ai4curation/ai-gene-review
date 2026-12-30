@@ -28,8 +28,7 @@ The issue text names **RHEA:43232** as the myeloperoxidase reaction. That is
 wrong, and the error is worth recording so it is not propagated: RHEA:43232 is
 `isatin + H2O = isatinate + H(+)` (EBI search, this session). The
 myeloperoxidase reaction is **RHEA:28218**, as the UniProt record itself states
-[UniProtKB:P11247, "Reaction=chloride + H2O2 + H(+) = hypochlorous acid + H2O;
-Xref=Rhea:RHEA:28218 ... EC=1.11.2.2"].
+[source: file:mouse/Mpo/Mpo-uniprot.txt "Reaction=chloride + H2O2 + H(+) = hypochlorous acid + H2O; Xref=Rhea:RHEA:28218 ... EC=1.11.2.2"].
 
 Searching GO for a matching MF term (QuickGO term search for "myeloperoxidase",
 "hypochlorous", "hypochlorite"; plus an xref scan of the local `go.db` for

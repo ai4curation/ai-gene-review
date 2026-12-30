@@ -11,8 +11,7 @@ abstract-only (`full_text_available: false`); only PMID:21219465 has full text.
 ## Identity and complex
 
 - RecC (exonuclease V gamma chain) is one of the three subunits of the RecBCD
-  helicase-nuclease, which processes double-strand DNA ends [UniProtKB:P07648
-  "Heterotrimer of RecB, RecC and RecD. All subunits contribute to DNA-binding"].
+  helicase-nuclease, which processes double-strand DNA ends [source: file:ECOLI/recC/recC-uniprot.txt "Heterotrimer of RecB, RecC and RecD. All subunits contribute to DNA-binding"].
 - The purified subunits reassemble into a holoenzyme indistinguishable from
   native RecBCD, but RecC alone has no detectable holoenzyme activity
   [PMID:1618858 "The RecB, RecC, and RecD subunits can associate in vitro to give
@@ -36,8 +35,7 @@ abstract-only (`full_text_available: false`); only PMID:21219465 has full text.
   of ATP"].
 - RecC is not a motor: RecB carries the slow 3'-5' helicase and nuclease, RecD the
   fast 5'-3' helicase, and RecC stimulates RecB and contributes to Chi recognition
-  [UniProtKB:P07648 "RecC stimulates the ATPase and processivity of the RecB
-  helicase and contributes to recognition of the Chi site"].
+  [source: file:ECOLI/recC/recC-uniprot.txt "RecC stimulates the ATPase and processivity of the RecB helicase and contributes to recognition of the Chi site"].
 - Mutations in RecC change or abolish Chi recognition (UniProt MUTAGEN/VARIANT
   lines from PMID:22603794 and PMID:10884344, e.g. "Q->A: Acts at variant Chi
   sequences", "L->A: Does not act at Chi").

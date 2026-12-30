@@ -35,10 +35,8 @@ problem flagged in the PEPR1 notes applies here (GO has no DAMP-receptor MF term
 `suggested_questions`).
 
 PEPR2 was identified as a plasma-membrane LRR-RK with 76% amino acid similarity to PEPR1
-[PMID:20179141 "we identify a plasma membrane\nLRR receptor kinase, designated PEPR2, that has 76%
-amino acid similarity to\nPEPR1"]. Its ligand range is narrower than PEPR1's: PEPR1 binds Pep1-Pep6
-and PEPR2 binds only Pep1 and Pep2 [PMID:20179141 "PEPR1 is a receptor for Pep1-6 and that PEPR2 is
-a receptor\nfor Pep1 and Pep2"], shown by photoaffinity labelling and binding assays in transgenic
+[source: PMID:20179141 "we identify a plasma membrane LRR receptor kinase, designated PEPR2, that has 76% amino acid similarity to PEPR1"]. Its ligand range is narrower than PEPR1's: PEPR1 binds Pep1-Pep6
+and PEPR2 binds only Pep1 and Pep2 [source: PMID:20179141 "PEPR1 is a receptor for Pep1-6 and that PEPR2 is a receptor for Pep1 and Pep2"], shown by photoaffinity labelling and binding assays in transgenic
 tobacco cells expressing each receptor.
 
 ## Core evidence
@@ -46,30 +44,30 @@ tobacco cells expressing each receptor.
 ### Pep perception (receptor activity)
 
 - Binding and gain of function in a heterologous host: "Photoaffinity labeling and binding assays
-  using\ntransgenic tobacco (Nicotiana tabacum) cells expressing PEPR1 and PEPR2 clearly\ndemonstrated
-  that PEPR1 is a receptor for Pep1-6 and that PEPR2 is a receptor\nfor Pep1 and Pep2"
+  using transgenic tobacco (Nicotiana tabacum) cells expressing PEPR1 and PEPR2 clearly demonstrated
+  that PEPR1 is a receptor for Pep1-6 and that PEPR2 is a receptor for Pep1 and Pep2"
   [PMID:20179141]. This is the IDA behind the GO:0042277 peptide-binding row, and it supports the
   more informative GO:0001653 peptide receptor activity that PEPR1 already carries by IDA from the
   equivalent experiment.
-- Genetics: the single mutants retain Pep sensitivity, the double mutant loses it. "wild type\nplants
-  and the pepr1 and pepr2 mutants, affected in PEPR1 and in its homologue\nPEPR2, are sensitive to
-  AtPep1, but that the double mutant pepr1/pepr2 is\ncompletely insensitive" [PMID:20200150]. The
-  same paper shows the receptors are needed for the earliest membrane event: "AtPep1\ntriggers a
-  receptor-dependent transient depolarization through activation of\nplasma membrane anion channels,
-  and that this effect is absent in the double\nmutant pepr1/pepr2".
+- Genetics: the single mutants retain Pep sensitivity, the double mutant loses it. "wild type plants
+  and the pepr1 and pepr2 mutants, affected in PEPR1 and in its homologue PEPR2, are sensitive to
+  AtPep1, but that the double mutant pepr1/pepr2 is completely insensitive" [PMID:20200150]. The
+  same paper shows the receptors are needed for the earliest membrane event: "AtPep1 triggers a
+  receptor-dependent transient depolarization through activation of plasma membrane anion channels,
+  and that this effect is absent in the double mutant pepr1/pepr2".
 - Partial single-mutant contribution to immunity: "The effects of Pep1 application on
-  defense-related gene\ninduction and enhancement of resistance to Pseudomonas syringae pv tomato
-  DC3000\nwere partially reduced in single mutants of PEPR1 and PEPR2 and abolished\ncompletely in
+  defense-related gene induction and enhancement of resistance to Pseudomonas syringae pv tomato
+  DC3000 were partially reduced in single mutants of PEPR1 and PEPR2 and abolished completely in
   double mutants" [PMID:20179141]. The *single* `pepr2` phenotype is what makes
   GO:0042742 defense response to bacterium attributable to this gene rather than only to the pair.
 
 ### A second ligand: CLE14, and a non-immune role
 
 PEPR2 — unlike PEPR1 — is also a receptor for the CLE14 peptide in the phosphate-starvation root
-response: "CLV2 and PEPR2 receptors perceive CLE14 and trigger RAM differentiation,\nwith concomitant
+response: "CLV2 and PEPR2 receptors perceive CLE14 and trigger RAM differentiation, with concomitant
 downregulation of SHR/SCR and PIN/AUXIN pathway" [PMID:28586647]. The trigger is iron mobilisation
-under low Pi: "Low Pi stress induces iron mobilization in the RAM through the\naction of LPR1/LPR2,
-causing expression of CLE14 in the proximal meristem\nregion." UniProt curates the interaction
+under low Pi: "Low Pi stress induces iron mobilization in the RAM through the action of LPR1/LPR2,
+causing expression of CLE14 in the proximal meristem region." UniProt curates the interaction
 (`CC SUBUNIT`, "Interacts with CLE14", ECO:0000269|PubMed:28586647). Only the abstract is cached, so
 the proposed GO:0010082 regulation of root meristem growth row is flagged as resting on the authors'
 own summary statement plus the curated UniProt interaction, not on figures I have read.
@@ -77,17 +75,17 @@ own summary statement plus the curated UniProt interaction, not on figures I hav
 ### Kinase activity and signalling output
 
 Direct demonstration of PEPR2 kinase activity is thinner than for PEPR1. Liu et al. assayed PEPR1 and
-extended the conclusion: "In vitro and in vivo studies suggested that PEPR1, and \nlikely PEPR2,
+extended the conclusion: "In vitro and in vivo studies suggested that PEPR1, and likely PEPR2,
 directly phosphorylates BIK1 in response to Pep1 treatment" [PMID:23431184], and the genetic readout
 is receptor-level rather than PEPR1-specific: "both ET and Pep1 treatments induced BIK1
-phosphorylation in a PEPR-dependent \nmanner". With an intact kinase domain, catalytic Asp921, the two
+phosphorylation in a PEPR-dependent manner". With an intact kinase domain, catalytic Asp921, the two
 Rhea reactions and EC 2.7.11.1 on the record, the Ser/Thr kinase rows are sound; the transmembrane
 receptor kinase term used in `core_functions` is stated with that caveat in its description.
 
 ### Receptor complex
 
 - BAK1: the abstract names PEPR2 directly — "the identification of an additional RLK, PEPR1, and its
-  closest\nhomolog, PEPR2 as BAK1-interacting RLKs" [PMID:20018402], curated by UniProt as
+  closest homolog, PEPR2 as BAK1-interacting RLKs" [PMID:20018402], curated by UniProt as
   "Interacts with BAK1". The LRR-RK network paper states the general requirement: "Ligand-induced
   activation of BRI1, FLS2 or PEPR1/2 signaling requires physical interaction with the LRR-RK
   co-receptor BRI1-ASSOCIATED KINASE 1 (BAK1)" [PMID:29320478]. A GO:0043235 receptor complex row
@@ -119,21 +117,21 @@ they simply carry no functional information about PEPR2, which is what the bare-
 Recorded here rather than as annotations, because each rests on the `pepr1 pepr2` double mutant and
 is already covered by the accepted GO:0042742 or by the non-core response rows:
 
-- Stomatal immunity: "synthetic Arabidopsis Peps (AtPeps) effectively induced\nstomatal closure in
-  wild-type but not pepr1 pepr2 mutant leaves" and "The mutant plants\nlacking both PEPR1 and PEPR2
-  (pepr1 pepr2) displayed enhanced bacterial growth\nafter being sprayed with Pseudomonas syringae pv
-  tomato (Pst) DC3000, but not\nafter pathogen infiltration into leaves" [PMID:29716993].
+- Stomatal immunity: "synthetic Arabidopsis Peps (AtPeps) effectively induced stomatal closure in
+  wild-type but not pepr1 pepr2 mutant leaves" and "The mutant plants lacking both PEPR1 and PEPR2
+  (pepr1 pepr2) displayed enhanced bacterial growth after being sprayed with Pseudomonas syringae pv
+  tomato (Pst) DC3000, but not after pathogen infiltration into leaves" [PMID:29716993].
 - Local-to-systemic coupling and hormone-branch co-activation: "co-activation of otherwise
-  antagonistic\njasmonate- and salicylate-mediated immune branches as a key output of
-  PEPR\nsignalling", and "as well as basal defences against hemibiotrophic\npathogens, systemic
+  antagonistic jasmonate- and salicylate-mediated immune branches as a key output of
+  PEPR signalling", and "as well as basal defences against hemibiotrophic pathogens, systemic
   immunity is reduced in pepr1 pepr2 plants" [PMID:24357608].
 - Basal immunity when BAK1 is depleted by a pathogen: "BAK1 depletion is linked to defense activation
-  through the\nendogenous PROPEP peptides (Pep epitopes) and their LRR receptor kinases\nPEPR1/PEPR2"
+  through the endogenous PROPEP peptides (Pep epitopes) and their LRR receptor kinases PEPR1/PEPR2"
   [PMID:26574534].
-- Herbivory: "promoters of both Pep-receptors, PEPR1 and PEPR2, as well as PROPEP3 are\nstrongly
-  activated upon herbivore attack", and "pepr1 pepr2 double mutant\nplants, which are insensitive to
-  Peps, display a reduced resistance to feeding\nSpodoptera littoralis larvae and a reduced
-  accumulation of jasmonic acid upon\nexposure to herbivore oral secretions" [PMID:26034129].
+- Herbivory: "promoters of both Pep-receptors, PEPR1 and PEPR2, as well as PROPEP3 are strongly
+  activated upon herbivore attack", and "pepr1 pepr2 double mutant plants, which are insensitive to
+  Peps, display a reduced resistance to feeding Spodoptera littoralis larvae and a reduced
+  accumulation of jasmonic acid upon exposure to herbivore oral secretions" [PMID:26034129].
 
 ## Ontology notes
 
@@ -151,8 +149,8 @@ is already covered by the accepted GO:0042742 or by the non-core response rows:
   GO:0006952 and GO:0051707 TOO_GENERAL.
 - **GO:0009611 response to wounding and GO:0009753 response to jasmonic acid are KEEP_AS_NON_CORE.**
   The IEP rows record exactly what was measured — "Both PEPR1 and PEPR2 were transcriptionally
-  induced by\nwounding, treatment with methyl jasmonate, Pep peptides, and
-  pathogen-associated\nmolecular patterns" [PMID:20179141] — which is as precise as the evidence
+  induced by wounding, treatment with methyl jasmonate, Pep peptides, and
+  pathogen-associated molecular patterns" [PMID:20179141] — which is as precise as the evidence
   allows, but transcriptional induction by these stimuli is peripheral to the receptor's core
   function. Same treatment as PEPR1.
 - **No DAMP-receptor MF term exists.** GO:0038187 pattern recognition receptor activity and

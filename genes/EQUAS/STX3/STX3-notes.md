@@ -20,7 +20,7 @@
 - Partners SNAP25 and VAMP2 (by similarity) [same file, "Interacts with SNAP25 (By similarity)"].
 - Mouse Stx3 (Q64704) has SynGO IDA annotations to postsynapse and to exocytic insertion of
   neurotransmitter receptor to postsynaptic membrane, and MGI IDA to dendrite
-  [file:EQUAS/STX3/STX3-bioinformatics/mouse_Q64704-uniprot.txt "C:postsynapse; IDA:SynGO."].
+  [file:EQUAS/STX3/STX3-bioinformatics/mouse_Q64704-uniprot.txt: C:postsynapse; IDA:SynGO.].
   The underlying SynGO paper (PMID:23395379) is not cached, so it is cited only through the
   mouse UniProt cross-reference.
 

@@ -23,8 +23,7 @@ SQOR/ETHE1 (IDA) and TSTD1 (TAS) carry GO:0019418 sulfide oxidation. The NEW row
 **UniProt refresh.** The rewritten P24329 FUNCTION no longer contains "is involved in
 formation of iron-sulfur complexes, cyanide detoxification, or modification of
 sulfur-containing enzymes". It now gives rat-specific experimental evidence (PubMed:7608189)
-for the reaction [UniProtKB:P24329 "Catalyzes the transfer of sulfur ion from thiosulfate to
-cyanide, although other thiol compounds, besides cyanide, can act as sulfur ion acceptors"].
+for the reaction [source: file:rat/Tst/Tst-uniprot.txt "Catalyzes the transfer of sulfur ion from thiosulfate to cyanide, although other thiol compounds, besides cyanide, can act as sulfur ion acceptors"].
 All 15 stale UniProt quotes were replaced with current FUNCTION, SUBCELLULAR LOCATION or
 5S-rRNA FUNCTION sentences that fit each row. The description was rewritten to remove the
 curation commentary, and status was set to COMPLETE.

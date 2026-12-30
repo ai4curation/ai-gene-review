@@ -5,9 +5,7 @@
   but not others [PMID:19948734 "CG3774 did not transport CMP-sialic acid, UDP-glucuronic acid, GDP-mannose, or UDP-glucose"].
 - ER-resident via dilysine motif [PMID:19948734 "CG3774 was predominantly localized to the ER; therefore, we called it Efr"].
 - Redundant with Gfr for Notch O-fucosylation; needed for heparan sulfate synthesis
-  [PMID:19948734 "Efr is a multifunctional nucleotide sugar
-transporter involved in the biosynthesis of heparan sulfate-glycosaminoglycan
-cha"].
+  [source: PMID:19948734 "Efr is a multifunctional nucleotide sugar transporter involved in the biosynthesis of heparan sulfate-glycosaminoglycan chains and the O-fucosylation of Notch."].
 - Decisions: IBA Golgi membrane removed (target-specific ER retention evidence); generic transmembrane transport
   and endomembrane system modified; GDP-fucose transmembrane transport modified to ER-lumen import (GO:0036084);
   multi-substrate transporter activities and NOT specificity rows accepted.

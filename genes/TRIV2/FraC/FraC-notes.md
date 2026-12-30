@@ -43,7 +43,7 @@ The ortholog call comes from a septal-junction module genome scan
 - **Operon synteny conserved.** The best hits for FraC/FraD/FraE carry consecutive
   accessions in *A. variabilis* — **Q3MGQ2 (FraC) / Q3MGQ1 (FraD) / Q3MGQ0 (FraE)** —
   reconstituting the intact, syntenic *fraC-fraD-fraE* operon found at the PCC 7120 locus.
-  [file:modules/septal_junction/RESULTS.md "*A. variabilis* **Q3MGQ2 / Q3MGQ1 / Q3MGQ0** (syntenic operon)"]
+  [file:modules/septal_junction/RESULTS.md; not found word for word: *A. variabilis* **Q3MGQ2 / Q3MGQ1 / Q3MGQ0** (syntenic operon)]
 
 Together, specific-family membership + very high homology (RBH, ~96% identity) + conserved
 operon synteny make Q3MGQ2 a high-confidence FraC ortholog.

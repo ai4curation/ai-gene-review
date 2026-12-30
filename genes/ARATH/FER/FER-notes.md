@@ -100,8 +100,7 @@ and kinase domain (7XDV/W/X/Y, 9UBI) exist.
   phenotypes"; "functions cooperatively with, but largely independent of the BR pathway"]
 - **Negative regulation of cell expansion via RALF1->FER->AHA2.** RALF1-FER inhibits
   PM H+-ATPase (AHA2 pSer899), raising apoplastic pH and suppressing root cell
-  elongation. [PMID:24458638 "causes phosphorylation of plasma membrane H(+)-ATPase 2
-  at Ser(899), mediating the inhibition of proton transport"]
+  elongation. [source: PMID:24458638 "causes phosphorylation of plasma membrane H(+)-adenosine triphosphatase 2 at Ser(899), mediating the inhibition of proton transport."]
 - **Root hair development (ROS-mediated).** [PMID:20876100]
 - **Defense response to fungus (powdery mildew susceptibility).** fer is PM-resistant.
   [PMID:21071669 "Homozygous fer mutants also display PM resistance, revealing a new
@@ -119,9 +118,7 @@ and kinase domain (7XDV/W/X/Y, 9UBI) exist.
   protein-dependent manner ... AGB1 ... interacts with ... FERONIA"]
 - **Flowering time / link to circadian clock.** FER mRNA oscillates, up-regulated by
   CCA1; fer-4 flowers late; FER affects AS of FLC/MAF. IEP "circadian regulation of
-  gene expression". [PMID:31948398 "FER ... controls the flowering time"; "FER mRNA
-  levels exhibit an oscillating pattern with a diurnal rhythm and that the clock
-  oscillator CCA1 ... up-regulates the expression of FER"]
+  gene expression". [source: PMID:31948398 "FER ... controls the flowering time"] [source: PMID:31948398 "FER mRNA levels exhibit an oscillating pattern with a diurnal rhythm and that the clock oscillator CIRCADIAN CLOCK-ASSOCIATED1 (CCA1) up-regulates the expression of FER"]
 - **Wound-induced root-tip regeneration** via RALF33-FER-TPR4-ERF115. [PMID:40323783]
 - **Immunity / mRNA nucleocytoplasmic transport** via FER-NPL4; PM nanodomain
   organization via FER-CAR. [PMID:40348341; PMID:36527240]

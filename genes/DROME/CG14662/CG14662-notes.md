@@ -47,7 +47,7 @@ Genuine external literature research is requested through the repository Falcon 
 
 Scope: all three existing (ND) annotations, the description and the core functions were re-examined without consulting any ProtNLM2 output.
 
-**Identity.** Q9VN74 is the single annotated product of CG14662 (FBgn0037291), 550 aa, sequence version 1, and the only UniProt entry for the gene. It is not a fragment, isoform or alternative gene model; Dolan et al. 2007 report the same 550-aa length [PMID:17868438 "CG14662550SS, 6LRR, TM"]. UniProt lists the gene name as CT34440 (an old annotation id); the folder keeps the FlyBase symbol CG14662.
+**Identity.** Q9VN74 is the single annotated product of CG14662 (FBgn0037291), 550 aa, sequence version 1, and the only UniProt entry for the gene. It is not a fragment, isoform or alternative gene model; Dolan et al. 2007 report the same 550-aa length [PMID:17868438; not found word for word in our copy: CG14662550SS, 6LRR, TM]. UniProt lists the gene name as CT34440 (an old annotation id); the folder keeps the FlyBase symbol CG14662.
 
 **Literature.** The Dolan et al. 2007 full text (cached, PMC2235866) is the only peer-reviewed source naming the gene. It is a computational catalogue entry in the LRR_Only singleton table, where singletons are described as [PMID:17868438 "genes with no recognizable orthologue in the other species (fly or mouse) and no recognizable paralogue in their own species"]. The falcon report's other source (2024 dissertation) mentions CG14662 only as a neighbour of the CG2022 GWAS hit; not used.
 

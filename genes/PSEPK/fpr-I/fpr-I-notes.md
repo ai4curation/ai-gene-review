@@ -3,8 +3,7 @@
 ## First-pass synthesis
 
 - Q88MD5 (PP_1638) is a type-1 FAD-dependent ferredoxin--NADP reductase with
-  EC 1.18.1.2 [UniProtKB:Q88MD5, "Belongs to the ferredoxin--NADP reductase type
-  1 family"].
+  EC 1.18.1.2 [source: file:PSEPK/fpr-I/fpr-I-uniprot.txt "Belongs to the ferredoxin--NADP reductase type 1 family"].
 - Pseudomonas fprA loss or reduced expression compromises sulfate assimilation,
   while expression of fprA or E. coli cysJI complements the phenotype
   [PMID:23794620, "The Pdt phenotype of finR mutants could be complemented by

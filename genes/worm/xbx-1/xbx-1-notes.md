@@ -19,9 +19,9 @@ Human ortholog: **DYNC2LI1 / D2LIC** (UniProt Q8TCX1); PANTHER family **PTHR1323
 
 **Molecular role — a light intermediate chain of the cytoplasmic dynein-2 (retrograde IFT) motor.**
 - xbx-1 "shares homology with a mammalian dynein light intermediate chain (D2LIC)"
-  [PMID:12802075 "a novel \nCaenorhabditis elegans gene, xbx-1, that is required for retrograde IFT and \nshares homology with a mammalian dynein light intermediate chain (D2LIC)"].
+  [source: PMID:12802075 "a novel Caenorhabditis elegans gene, xbx-1, that is required for retrograde IFT and shares homology with a mammalian dynein light intermediate chain (D2LIC)"].
 - XBX-1 functions together with the CHE-3 dynein heavy chain in retrograde IFT:
-  [PMID:12802075 "the DLIC protein XBX-1 functions together with the CHE-3 dynein in retrograde IFT, \ndownstream of the complex A proteins"].
+  [source: PMID:12802075 "the DLIC protein XBX-1 functions together with the CHE-3 dynein in retrograde IFT, downstream of the complex A proteins"].
   CHE-3 is the C. elegans cytoplasmic dynein-2 heavy chain (DYNC2H1 ortholog); XBX-1 is its LIC
   partner. This is the basis of the ISS "dynein heavy chain binding" (GO:0045504) annotation
   (with/from UniProtKB:Q6AY43 = rat D2LIC).
@@ -32,16 +32,15 @@ Human ortholog: **DYNC2LI1 / D2LIC** (UniProt Q8TCX1); PANTHER family **PTHR1323
 - xbx-1 is "required for retrograde IFT and shares homology with a mammalian dynein light intermediate
   chain" [PMID:12802075].
 - Loss of xbx-1 gives short, malformed cilia with a distal bulb where IFT proteins pile up (the
-  classic retrograde-IFT/dynein-mutant phenotype): [PMID:12802075 "Analysis of cilia in xbx-1 mutants
-  reveals that they are shortened and have a bulb like \nstructure in which IFT proteins accumulate"].
+  classic retrograde-IFT/dynein-mutant phenotype): [source: PMID:12802075 "Analysis of cilia in xbx-1 mutants reveals that they are shortened and have a bulb like structure in which IFT proteins accumulate"].
   This underlies the IMP annotations to intraciliary retrograde transport (GO:0035721) and non-motile
   cilium assembly (GO:1905515).
 - Placement in the pathway: XBX-1/CHE-3 dynein acts downstream of the IFT-A (complex A) proteins;
-  notably "retrograde XBX-1 movement was detected in complex A mutants" [PMID:12802075 "retrograde \nXBX-1 movement was detected in complex A mutants"], distinguishing dynein-2 motor behaviour from
+  notably "retrograde XBX-1 movement was detected in complex A mutants" [source: PMID:12802075 "retrograde XBX-1 movement was detected in complex A mutants"], distinguishing dynein-2 motor behaviour from
   IFT-A cargo.
 
 **Localization — ciliary base/basal body and the axoneme, moving bidirectionally.**
-- "XBX-1 localizes to the base of the cilia and undergoes anterograde and \nretrograde movement along
+- "XBX-1 localizes to the base of the cilia and undergoes anterograde and retrograde movement along
   the axoneme" [PMID:12802075]. (Note: the anterograde run reflects the motor being carried as
   inactive cargo by kinesin-2 to the ciliary tip, then powering the retrograde run.)
 - Restated in later work: "The dynein light intermediate chain protein XBX-1 localizes to the basal
@@ -58,8 +57,8 @@ Human ortholog: **DYNC2LI1 / D2LIC** (UniProt Q8TCX1); PANTHER family **PTHR1323
   these IDA calls read the full text.
 
 **Transcriptional regulation.**
-- xbx-1 is part of the DAF-19 (RFX) ciliary gene battery: "xbx-1 \nexpression in ciliated sensory
-  neurons is regulated by the transcription factor \nDAF-19" [PMID:12802075]. (This is regulation OF
+- xbx-1 is part of the DAF-19 (RFX) ciliary gene battery: "xbx-1 expression in ciliated sensory
+  neurons is regulated by the transcription factor DAF-19" [PMID:12802075]. (This is regulation OF
   xbx-1, not a molecular function of the protein — informative for the gene's identity as an X-box
   ciliary gene, but not a GO MF/BP annotation for the protein.)
 
