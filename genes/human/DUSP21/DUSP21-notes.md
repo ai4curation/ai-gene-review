@@ -17,3 +17,5 @@ K562 and K562R perturbations identify a GATA-1-dependent erythroid differentiati
 Knockdown implicates p38-dependent proliferation in hepatocellular carcinoma. It does not identify p38 as a DUSP21 substrate. [PMID:23929653] “Furthermore, the antiproliferative role of DUSP21 knockdown is through activation of p38 mitogen-activated protein kinase in HCC.”
 
 QuickGO labels GO:0046426 negative regulation of cell surface receptor signaling pathway via JAK-STAT. The repository label for the same identifier omits “cell surface”. Examples of exact-term human experimental annotations include SOCS3 (IMP) and HGS (IDA). No DUSP21 activity appears in the production GO-CAM index.
+
+The Human Protein Atlas lists centrosome as the main location (GO:0005813), graded Approved. HPA059171 stained centrosomes in CACO-2 (0.1 nTPM), K-562 (0.6 nTPM) and U2OS (0.0 nTPM). These are repeat observations with one antibody in cells with very low DUSP21 transcript abundance. Without independent localization evidence, the centrosome remains a lead and no new GO:0005813 row is proposed. [HPA subcellular record](https://www.proteinatlas.org/ENSG00000189037-DUSP21/subcellular)
