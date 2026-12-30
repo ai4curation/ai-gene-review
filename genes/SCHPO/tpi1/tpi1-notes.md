@@ -3,7 +3,7 @@
 Role in module `emp_glycolysis`: triose-phosphate isomerase step (EC 5.3.1.1); S. cerevisiae counterpart TPI1.
 
 ## Evidence
-- Reaction GAP <-> DHAP [UniProt:P07669 "Reaction=D-glyceraldehyde 3-phosphate = dihydroxyacetone phosphate;"].
+- Reaction GAP <-> DHAP [source: file:SCHPO/tpi1/tpi1-uniprot.txt "Reaction=D-glyceraldehyde 3-phosphate = dihydroxyacetone phosphate;"].
 - Cloned by complementation of S. cerevisiae tpi1 [PMID:3912263 "Gene tpi, encoding the glycolytic enzyme triose phosphate isomerase (TPI) from the fission yeast Schizosaccharomyces pombe was cloned by complementation of a Saccharomyces cerevisiae tpil mutant."] (abstract only; the paper is mainly about transcription start sites).
 - Cytosol by ORFeome screen [PMID:16823372 "we determined the localization of 4,431 proteins"].
 

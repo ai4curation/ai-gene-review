@@ -2,7 +2,7 @@
 
 Journal for the AI GO-annotation review of *Saccharomyces cerevisiae* GTT3, an
 understudied ("dark") gene. Provenance is recorded inline as
-`[PMID:xxxx "verbatim quote"]` or `[file:... "quote"]`.
+`[PMID:xxxx "verbatim quote"]` or `[source: file:... "quote"]`.
 
 ## Identity (from UniProt P39996, `GTT3-uniprot.txt`)
 
@@ -58,8 +58,7 @@ understudied ("dark") gene. Provenance is recorded inline as
   specificity, or catalytic mechanism for the specific YEL017W protein was retrieved"].
 - The GST-family literature (Gtt1/Gtt2/Gto1-3) is about the **paralogs**, not GTT3;
   Gtt1/Gtt2 are soluble ER/mitochondrial CDNB-active GSTs induced by oxidative stress
-  [file:...falcon.md "Gtt1 and Gtt2 ... catalyze the enzymatic conjugation of glutathione
-  (GSH) with a multitude of ... toxic compounds"]. GTT3 has the distinct Put_GTT3/GTT3_N
+  [source: file:yeast/GTT3/GTT3-deep-research-falcon.md "Gtt1 and Gtt2 ... catalyze the enzymatic conjugation of glutathione (GSH) with a multitude of ... toxic compounds"]. GTT3 has the distinct Put_GTT3/GTT3_N
   domains and does **not** share these signatures.
 
 ## Biological process (NOT known)
@@ -67,15 +66,12 @@ understudied ("dark") gene. Provenance is recorded inline as
 - GOA carries **GO:0008150 biological_process, ND** [`GTT3-goa.tsv`].
 - GTT3 is **not** co-regulated with the oxidative-stress GSTs: in a frataxin-deficient
   Friedreich's-ataxia yeast model its transcription is essentially unchanged
-  [file:...falcon.md "GTT3 transcription was not detectably altered in the
-  frataxin-deficient oxidative-stress model, unlike some other glutathione-related genes"],
+  [source: file:yeast/GTT3/GTT3-deep-research-falcon.md "GTT3 transcription was not detectably altered in the frataxin-deficient oxidative-stress model, unlike some other glutathione-related genes"],
   whereas Gtt1/Gtt2 are induced by H2O2 / cumene hydroperoxide. This weakens the
   assumption that GTT3 belongs to the same oxidative-stress detox pathway.
 - The only deletion phenotype found is indirect: a SCRaMbLE synthetic-chromosome-V study
   where a YEL017W-containing deletion set increased prodeoxyviolacein output, mechanism
-  unresolved and confounded by co-deletions [file:...falcon.md "the exact mechanism by
-  which YEL017W deletion increases PDV productivity was not elucidated ... difficult to
-  attribute the phenotype solely to loss of GTT3"]. Not curatable as a specific GTT3 role.
+  unresolved and confounded by co-deletions [source: file:yeast/GTT3/GTT3-deep-research-falcon.md "the exact mechanism by which YEL017W deletion increases PDV productivity was not elucidated ... difficult to attribute the phenotype solely to loss of GTT3"]. Not curatable as a specific GTT3 role.
 
 ## Caveats about the falcon report
 

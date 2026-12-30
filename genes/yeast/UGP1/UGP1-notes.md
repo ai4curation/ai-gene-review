@@ -1,7 +1,7 @@
 # UGP1 (YKL035W, P32861) notes
 
 ## Identity and activity
-- Major UTP--glucose-1-phosphate uridylyltransferase (UGPase, EC 2.7.7.9), UDPGP type 1 family, homo-octamer [UniProt:P32861 "SUBUNIT: Homooctamer."].
+- Major UTP--glucose-1-phosphate uridylyltransferase (UGPase, EC 2.7.7.9), UDPGP type 1 family, homo-octamer [source: file:yeast/UGP1/UGP1-uniprot.txt "SUBUNIT: Homooctamer."].
 - Identified as UGP1 by galU complementation, overexpression gives a 40-fold activity increase [PMID:7588797 "multi-copy expression of YKL248 resulted in a 40-fold increase in UGPase activity"].
 - Essential [PMID:7588797 "showed that UGPase is essential for cell viability"]; lethality is due to cell-wall failure [PMID:9252577 "the loss of function of UGP1 is lethal mainly because of the inability of yeast cells to properly form the cell wall"].
 - Recombinant ScUGP assayed alongside 10 other UGPases [PMID:40178507 "fungi Saccharomyces cerevisiae (ScUGP)"].

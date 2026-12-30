@@ -32,8 +32,7 @@
   line ("initiation of the G0 program by preventing the degradation of specific
   nutrient-regulated mRNAs") is a transfer from S. cerevisiae Igo1 (Talarek 2010)
   and has no fission-yeast experimental support. The Falcon report flags this
-  [file:igo1-deep-research-falcon.md "The historical description “mRNA
-  stability protein” is incomplete relative to current evidence."]. Recorded as
+  [source: file:SCHPO/igo1/igo1-deep-research-falcon.md "The historical description ... is incomplete relative to current evidence."]. Recorded as
   `correctness: LOW_QUALITY` on the UniProt reference.
 - mug134 = meiotically upregulated gene 134 from the Martin-Castellanos 2005
   deletion screen [PMID:16303567 "we have deleted 175 meiotically upregulated
@@ -51,10 +50,7 @@
    endosulfine (Igo1) and inhibition of PP2A·B55, which in turn allows full
    activation of Cdk1·CyclinB and entry into mitosis with a smaller cell size."].
    Falcon adds the Ser64 site, the elevated PP2A-B55 activity in igo1Δ and the
-   pab1 epistasis [file:igo1-deep-research-falcon.md "Loss of *igo1* causes
-   abnormally high PP2A-B55 activity under nitrogen-poor or nitrogen-free
-   conditions, while genetically reducing PP2A-B55 can rescue multiple *igo1Δ*
-   phenotypes."]. Ser64 phosphorylation is detected in vivo with a P-ENSA
+   pab1 epistasis [source: file:SCHPO/igo1/igo1-deep-research-falcon.md "Loss of *igo1* causes abnormally high PP2A-B55 activity under nitrogen-poor or nitrogen-free conditions, while genetically reducing PP2A-B55 can rescue multiple *igo1Δ* phenotypes."]. Ser64 phosphorylation is detected in vivo with a P-ENSA
    antibody on nitrogen starvation or tor2-51 inactivation (Martin 2017, Fig S4;
    online full text). GO:0004865 IDA, GO:1905287 IMP and GO:0035556 IMP all
    ACCEPT; GO:0004864 IBA ACCEPT (igo1 in its own WITH/FROM is expected).
@@ -80,12 +76,7 @@
    AAA codons during entry into quiescence"; igo1Δ loses Rap1, Sgo2, Clr2/Clr3,
    telomere attachment and subtelomeric silencing after nitrogen removal, all
    rescued by repressing pab1; reduced mcm5s2U34 and t6A37 tRNA modification;
-   paromomycin sensitivity; partial rescue by gsk3Δ [file:igo1-deep-research-
-   falcon.md "In *igo1Δ* cells, polysome-to-monosome ratios were **78% of wild
-   type in nitrogen-rich medium** and only **27% after four hours of
-   starvation**."]. Autophagy: [file:igo1-deep-research-falcon.md "Igo1 loss
-   also reduces autophagic flux, and deletion of the PP2A catalytic subunit gene
-   *ppa2* rescues this defect."]. None of this is in GOA. Not proposed as NEW:
+   paromomycin sensitivity; partial rescue by gsk3Δ [source: file:SCHPO/igo1/igo1-deep-research-falcon.md "In *igo1Δ* cells, polysome-to-monosome ratios were **78% of wild type in nitrogen-rich medium** and only **27% after four hours of starvation**."]. Autophagy: [source: file:SCHPO/igo1/igo1-deep-research-falcon.md "Igo1 loss also reduces autophagic flux, and deletion of the PP2A catalytic subunit gene *ppa2* rescues this defect."]. None of this is in GOA. Not proposed as NEW:
    the work of translation/tRNA modification is done by Elongator, Ctu1, Trm112
    and TORC2-Gad8 downstream; Igo1's contribution is entirely through PP2A-B55
    inhibition, which is already captured. Folded into the narrative of core
@@ -102,13 +93,11 @@
    proteins ... by tagging each ORF with the yellow fluorescent protein"];
    UniProt "SUBCELLULAR LOCATION: Nucleus {ECO:0000269|PubMed:16823372}.
    Cytoplasm". Falcon says it found no direct localisation
-   [file:igo1-deep-research-falcon.md "not direct Igo1 microscopy or
-   fractionation"] - a retrieval gap, not a contradiction. Laboucarie 2017 used
+   [source: file:SCHPO/igo1/igo1-deep-research-falcon.md "not direct Igo1 microscopy or fractionation"] - a retrieval gap, not a contradiction. Laboucarie 2017 used
    Igo1-MYC only for Phos-tag westerns. All four CC rows ACCEPT.
 6. **Other phosphosites (Falcon, from the Garcia Blanco 2021 thesis).** Cdk1
    sites Ser31/Ser89/Ser102 in vitro and by MS; PKA-consensus Ser76/Ser115;
-   Igo1-4A has nutrient-dependent size phenotypes [file:igo1-deep-research-
-   falcon.md "Cdk1–Cyclin B phosphorylates Igo1 in vitro."]. Raised as a
+   Igo1-4A has nutrient-dependent size phenotypes [source: file:SCHPO/igo1/igo1-deep-research-falcon.md "Cdk1–Cyclin B phosphorylates Igo1 in vitro."]. Raised as a
    suggested question, not annotated.
 
 ### NEW-term consideration

@@ -10,7 +10,7 @@ PomBase API (2026-10-06): name thi201, product "phosphomethylpyrimidine kinase T
 
 ## Evidence
 - Two-domain: ThiD-like HMP/HMP-P kinase (IPR004399, Pfam Phos_pyr_kin) + C-terminal TenA/thiaminase-2 domain [UniProt:O94266].
-- Function and EC by similarity to S. cerevisiae THI21 (Q08975) only [UniProt:O94266 "Catalyzes the phosphorylation of hydroxymethylpyrimidine"].
+- Function and EC by similarity to S. cerevisiae THI21 (Q08975) only [source: file:SCHPO/thi201/thi201-uniprot.txt "Catalyzes the phosphorylation of hydroxymethylpyrimidine"].
 - ORFeome YFP: cytoplasm; PomBase HDA cytosol.
 - Budding-yeast THI20/THI21 are isofunctional HMP-P kinases and also HMP kinases [PMID:10383756; PMID:15614489].
 

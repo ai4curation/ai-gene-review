@@ -61,8 +61,7 @@ unknown.
   [PMID:11536335 "It is concluded that the yeast monocarboxylate transporter-homologous
   proteins perform other functions than do their mammalian counterparts."]
 - UniProt encodes this negative result directly:
-  [UniProt:P36032 "FUNCTION: Probable transporter. Does not act in the transport of
-  monocarboxylic acids across the plasma membrane."]
+  [source: file:yeast/MCH2/MCH2-uniprot.txt "FUNCTION: Probable transporter. Does not act in the transport of monocarboxylic acids across the plasma membrane."]
 - The mch1-5Δ strain had strongly reduced biomass yields in aerobic glucose-limited
   chemostat cultures, which the authors interpreted as pointing to involvement of Mch
   transporters in mitochondrial metabolism — but pyruvate uptake into isolated mitochondria

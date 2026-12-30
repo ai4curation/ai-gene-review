@@ -2,7 +2,7 @@
 
 ## Experimental (S. pombe)
 - Izumiya & Yamamoto 1995 (abstract-only): [PMID:7499258 "The gene product exhibited NDK activity and cross-reacted with antibodies raised against rat NDK."]; [PMID:7499258 "Disruption of ndk1 greatly reduced the cellular NDK activity but caused no obvious phenotype in cell growth and sexual development of the organism."]; C116 allele [PMID:7499258 "the mutant gene product showed no NDK activity"] and acts dominant-negatively on mating [PMID:7499258 "a mutated allele of ndk1 could inhibit sexual development in a dominant-negative manner"].
-- Activity: [UniProt:P49740 "Reaction=a ribonucleoside 5'-diphosphate + ATP = a ribonucleoside 5'-"]; [UniProt:P49740 "FUNCTION: Major role in the synthesis of nucleoside triphosphates other"].
+- Activity: [source: file:SCHPO/ndk1/ndk1-uniprot.txt "Reaction=a ribonucleoside 5'-diphosphate + ATP = a ribonucleoside 5'-"]; [source: file:SCHPO/ndk1/ndk1-uniprot.txt "FUNCTION: Major role in the synthesis of nucleoside triphosphates other"].
 
 ## Location
 - HDA cytosol + nucleus (PMID:16823372). Mitochondrion IBA and IMS ISO derive from S. cerevisiae Ynk1 [PMID:12472466 "a small fraction of total NDPK activity encoded by YNK1 is present in the intermembrane space (IMS) of mitochondria"]; untested in S. pombe -> non-core.

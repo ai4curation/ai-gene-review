@@ -7,7 +7,7 @@
 - Cytosolic [PMID:2665820 "The activity of the cytosolic enzyme pyruvate decarboxylase in S. cerevisiae"]; nuclear enrichment reported [PMID:16850348 "Interestingly, the enzymes Pdc1 and Pdc5 are enriched in the nucleus."].
 - Ehrlich pathway: decarboxylates branched-chain 2-oxo acids [PMID:9546164 "both PDC1- and PDC5-encoded isoenzymes can decarboxylate branched-chain 2-oxo acids"; PMID:22904058 "Aro10, Pdc1, Pdc5, and Pdc6 exhibited activity with all branched-chain and sulfur-containing 2-oxo acids tested"]; valine: "any one of the isozymes of pyruvate decarboxylase will decarboxylate alpha-ketoisovalerate" [PMID:10753893].
 - Aromatic substrates conflict: genetics says any Pdc can decarboxylate phenylpyruvate/indolepyruvate [PMID:12499363 "This decarboxylation can be effected by any of Pdc1p, Pdc5p, Pdc6p, or Ydr380wp"], but direct assay of individually expressed enzymes finds only Aro10 and Pdc5 active with phenylpyruvate [PMID:22904058 "Only Aro10 and Pdc5 catalyzed the decarboxylation of the aromatic substrate phenylpyruvate"]. Phenylpyruvate rows left UNDECIDED.
-- Acetoin carboligation side reaction [UniProt:P06169 "Reaction=2 acetaldehyde = acetoin"].
+- Acetoin carboligation side reaction [source: file:yeast/PDC1/PDC1-uniprot.txt "Reaction=2 acetaldehyde = acetoin"].
 
 ## Curation decisions
 - RCA "bifid shunt" (GLUCFERMEN-PWY) removed: wrong for yeast.

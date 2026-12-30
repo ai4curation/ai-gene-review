@@ -8,8 +8,8 @@ PomBase API (2026-10-06): name thi20, product "phosphomethylpyrimidine kinase Th
 - Pairwise identity (local alignment): thi20 vs THI20 0.29; thi201 vs THI20 0.41 [file:SCHPO/thi201/thi201-bioinformatics/RESULTS.md].
 
 ## Evidence
-- Domain architecture like budding-yeast Thi20/21/22: N-terminal ThiD-like HMP/HMP-P kinase domain (Pfam Phos_pyr_kin, IPR004399) + C-terminal TenA/thiaminase-2 domain (Pfam TENA_THI-4) [UniProt:O94265 "In the N-terminal section; belongs to the ThiD family."].
-- Function and EC 2.7.1.49/2.7.4.7 by similarity to S. cerevisiae THI20 (Q08224) only [UniProt:O94265 "Catalyzes the phosphorylation of hydroxymethylpyrimidine"]. No S. pombe biochemistry.
+- Domain architecture like budding-yeast Thi20/21/22: N-terminal ThiD-like HMP/HMP-P kinase domain (Pfam Phos_pyr_kin, IPR004399) + C-terminal TenA/thiaminase-2 domain (Pfam TENA_THI-4) [source: file:SCHPO/thi20/thi20-uniprot.txt "In the N-terminal section; belongs to the ThiD family."].
+- Function and EC 2.7.1.49/2.7.4.7 by similarity to S. cerevisiae THI20 (Q08224) only [source: file:SCHPO/thi20/thi20-uniprot.txt "Catalyzes the phosphorylation of hydroxymethylpyrimidine"]. No S. pombe biochemistry.
 - In S. cerevisiae, THI20 and THI21 both have HMP and HMP-P kinase activity [PMID:15614489 "we demonstrate that both Thi20p and Thi21p proteins also have HMP kinase activity."]; two of three family members are HMP-P kinases [PMID:10383756 "We demonstrate that two members are isofunctional and encode a hydroxymethylpyrimidine phosphate (HMP-P) kinase (EC 2.7.4.7)"]. THI22 has no demonstrated activity (THI22 review).
 - ORFeome YFP: cytoplasm, nucleus, cytosol (PomBase HDA).
 - PomBase lists deletion as inviable with germination/cell-cycle arrest phenotypes and increased acid phosphatase activity (PomBase API; large-scale deletion screens). Surprising for a thiamine-biosynthetic kinase in rich medium (which contains thiamine) when two paralogues exist; could indicate a non-thiamine essential function or a screen artefact. Not used as evidence for activity; raised as a question.

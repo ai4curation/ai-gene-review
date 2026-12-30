@@ -6,10 +6,9 @@ Naming: UniProt MET16_SCHPO; ortholog of S. cerevisiae MET16 (PAPS reductase, E.
 
 - Activity: thioredoxin-dependent PAPS reductase, PAPS + [thioredoxin]-dithiol -> sulfite +
   adenosine 3',5'-bisphosphate + [thioredoxin]-disulfide (EC 1.8.4.8, RHEA:11724)
-  [UniProt:Q10270 "FUNCTION: The NADP dependent reduction of PAPS into sulfite involves"];
+  [source: file:SCHPO/met16/met16-uniprot.txt "FUNCTION: The NADP dependent reduction of PAPS into sulfite involves"];
   PAPS reductase family, CysH subfamily [UniProt:Q10270].
-- Genetics: deletion causes methionine auxotrophy [UniProt:Q10270 "DISRUPTION PHENOTYPE:
-  Leads to methionine auxotrophy."] (UniProt cites PMID:16436428).
+- Genetics: deletion causes methionine auxotrophy [source: file:SCHPO/met16/met16-uniprot.txt "DISRUPTION PHENOTYPE: Leads to methionine auxotrophy."] (UniProt cites PMID:16436428).
 - Electron donor: the cytosolic thioredoxin trx1 is the primary donor; trx1 deletion causes
   cysteine auxotrophy rescued by sulfite [PMID:18758731 "This suggests that Trxl serves as a
   primary electron donor for 3'-phosphoadenosine-5'-phosphosulfate (PAPS) reductase"].

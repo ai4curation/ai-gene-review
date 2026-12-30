@@ -44,8 +44,7 @@ has no OA full text for any of these. Full text cached for the other 15 papers.
   anaphase B spindle collapse in clp1Δ/C286S [PMID:28178520].
 - Kinetochores: Clp1 at kinetochores in prometaphase; clp1Δ cosegregates sisters when
   mono-orientation-prone; works with Aurora/Ark1 [PMID:15525536]. Nsk1 substrate: dephosphorylation
-  needed for kinetochore-SPB junction localization [PMID:21965289; PMID:22065639 "purified MBP-Clp1
-  but not catalytically inactive MBP-Clp1-C286S dephosphorylated Nsk1"]. Mde4 (monopolin) substrate
+  needed for kinetochore-SPB junction localization [source: PMID:22065639 "purified MBP-Clp1 but not catalytically inactive MBP-Clp1-C286S dephosphorylated Nsk1"] (PMID:21965289). Mde4 (monopolin) substrate
   [PMID:19523829 "Clp1 can dephosphorylate Mde4 in vitro"].
 - IMPORTANT opposite sign: Choi & McCollum 2012 — clp1Δ *reduces* lagging chromosomes in mde4Δ and
   swi6Δ; Clp1-NLS increases them: "Clp1 antagonizes correction of merotelic attachments"
@@ -57,9 +56,7 @@ has no OA full text for any of these. Full text cached for the other 15 papers.
   Clp1 substrates [PMID:23297348].
 - Cytokinesis checkpoint: Clp1-dependent G2 delay and ring maintenance under mild cytokinetic
   perturbation; ectopic SIN activation bypasses the need for Clp1 [PMID:15265986]. Sid2 (SIN)
-  phosphorylates Clp1 RxxS sites → 14-3-3 Rad24 binding → cytoplasmic retention [PMID:16085489;
-  PMID:18951025 "Mutation of the Sid2 phosphorylation sites on Clp1 disrupts the Clp1-Rad24
-  interaction and causes Clp1 to return prematurely to the nucleolus during cytokinesis"]. clp1-6A
+  phosphorylates Clp1 RxxS sites → 14-3-3 Rad24 binding → cytoplasmic retention [source: PMID:18951025 "Mutation of the Sid2 phosphorylation sites on Clp1 disrupts the Clp1-Rad24 interaction and causes Clp1 to return prematurely to the nucleolus during cytokinesis"] (PMID:16085489). clp1-6A
   keeps the checkpoint but fails to complete cytokinesis under ring stress.
 - Nuclear import via Sal3 (importin-β3); C-terminal basic NLS [PMID:23297348 "Thus, Sal3 is
   required for Clp1 nuclear import."].

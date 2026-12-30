@@ -45,8 +45,7 @@ ring at the end of anaphase to trigger ring constriction and septum formation.
   kinase in the signaling cascade, Sid2, feeds back to phosphorylate Cdc11 during mitosis."].
 - Sid2 phosphorylates the cytokinetic formin Cdc12 to inhibit multimerization [PMID:24115772 "we identify the
   essential cytokinetic formin Cdc12 as a key CR substrate of SIN kinase Sid2."].
-- Sid2 phosphorylates Mid1 (anillin) to drive it from the cortex at constriction onset [PMID:30853434 "the
-  terminal SIN kinase, Sid2, phosphorylates Mid1 to drive its removal from the cortex at CR constriction onset."].
+- Sid2 phosphorylates Mid1 (anillin) to drive it from the cortex at constriction onset [source: PMID:30853434 "the terminal SIN kinase, Sid2 [6], phosphorylates Mid1 to drive its removal from the cortex at CR constriction onset."].
 - Sid2 phosphorylates MOR components Nak1 and Sog2 (SIN-MOR crosstalk) [PMID:23394829 "multiple substrates
   of the SIN effector kinase Sid2, including the MOR pathway components Nak1 kinase and an associated protein, Sog2."].
 - SIN inhibits MOR via Sid2 phosphorylation of Nak1 [PMID:20805322 "The SIN inhibits MOR signaling in mitosis

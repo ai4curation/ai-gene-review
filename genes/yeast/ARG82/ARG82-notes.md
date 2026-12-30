@@ -1,6 +1,6 @@
 # ARG82 (YDR173C, P07250) notes
 
-- Inositol polyphosphate multikinase (IPMK; ArgRIII/Ipk2/Gsl3). Predominant in vivo route Ins(1,4,5)P3 -> Ins(1,4,5,6)P4 -> Ins(1,3,4,5,6)P5 [UniProt:P07250 "Its predominant in vivo catalytic function is to convert Ins(1,4,5)P3 to Ins(1,4,5,6)P4 to Ins(1,3,4,5,6)P5 via 6- and 3-kinase activities"].
+- Inositol polyphosphate multikinase (IPMK; ArgRIII/Ipk2/Gsl3). Predominant in vivo route Ins(1,4,5)P3 -> Ins(1,4,5,6)P4 -> Ins(1,3,4,5,6)P5 [source: file:yeast/ARG82/ARG82-uniprot.txt "Its predominant in vivo catalytic function is to convert Ins(1,4,5)P3 to Ins(1,4,5,6)P4 to Ins(1,3,4,5,6)P5 via 6- and 3-kinase activities"].
 - Purified yeast IP3 kinase is a 6-kinase [PMID:7945194 "The yeast enzyme is thus an Ins(1,4,5)P3 6-kinase."]; identified as Arg82 [PMID:10720331 "designated Ipk2, was found to be identical to Arg82"].
 - Converts IP3 to higher IPs [PMID:10574768 "the yeast protein, ArgRIII, is an inositol-polyphosphate kinase that can convert InsP(3) to InsP(4), InsP(5) and InsP(6)"]; IP6 step is actually Ipk1.
 - Also IP4(1,3,4,5) 6-kinase and IP5 pyrophosphorylation to PP-IP4 [PMID:11311242 "Arg82 phosphorylates inositol 1,3,4,5-tetrakisphosphate to inositol pentakisphosphate, which is itself converted to two isomers of diphosphoinositol tetrakisphosphate"].

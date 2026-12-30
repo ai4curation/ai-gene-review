@@ -4,7 +4,7 @@ Role: ketopantoate hydroxymethyltransferase PanB (EC 2.1.2.11); module `coenzyme
 Fetch: `just fetch-gene SCHPO ecm31` FAILED (UniProt has no gene name for this entry: "PomBase; SPAC5H10.09c; -."); refetched with `-u Q09672`.
 
 ## Evidence
-- Family and reaction [UniProt:Q09672 "SIMILARITY: Belongs to the PanB family."]; no S. pombe experiments on activity.
+- Family and reaction [source: file:SCHPO/ecm31/ecm31-uniprot.txt "SIMILARITY: Belongs to the PanB family."]; no S. pombe experiments on activity.
 - Mitochondrial in ORFeome screen [PMID:16823372] (PomBase HDA). S. cerevisiae ECM31 deletion requires pantothenate [PMID:19266201 "we show that deletion of ECM31 and PAN6 results in mutants requiring pantothenate"].
 - Gene is adjacent to pan6 (SPAC5H10.08c).
 

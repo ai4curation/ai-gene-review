@@ -6,8 +6,8 @@
 
 ## Evidence
 - Genetic: disruption of YJR130c (STR2) or YGL184c (STR3) gives strains that cannot convert cysteine into homocysteine [PMID:10821189 "Two genes that presumably encode cystathionine gamma-synthase and cystathionine beta-lyase were identified by genetic disruption (ORFs YJR130c and YGL184c), yielding yeast strains that cannot convert cysteine into homocysteine."].
-- Disruption phenotype: growth defect on cysteine or glutathione as sole sulfur source [UniProt:P47164 "DISRUPTION PHENOTYPE: Leads to a clear growth defect on medium"].
-- Localization: cytoplasm and nucleus in the global GFP screen [UniProt:P47164 "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:14562095}. Nucleus"].
+- Disruption phenotype: growth defect on cysteine or glutathione as sole sulfur source [source: file:yeast/STR2/STR2-uniprot.txt "DISRUPTION PHENOTYPE: Leads to a clear growth defect on medium"].
+- Localization: cytoplasm and nucleus in the global GFP screen [source: file:yeast/STR2/STR2-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:14562095}. Nucleus"].
 
 ## Pathway context
 - STR2/STR3 form the forward (cysteine -> homocysteine) transsulfuration route; CYS4/CYS3 form the reverse route. The main de novo homocysteine route in yeast is direct sulfhydrylation by Met17p, so STR2 matters mainly when sulfur is supplied as cysteine/GSH.

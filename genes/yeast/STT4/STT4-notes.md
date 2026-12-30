@@ -3,7 +3,7 @@
 Evidence journal (YeastPathways phosphoinositide_biosynthesis batch, 2026-10-06).
 
 ## Activity
-- Type III PI4K (PI4KA ortholog) [UniProt:P37297 "Type III PI4K"].
+- Type III PI4K (PI4KA ortholog) [source: file:yeast/STT4/STT4-uniprot.txt "Type III PI4K"].
 - stt4 deletion lacks most PI4K activity [PMID:8288577 "Cell homogenates of the stt4 deletion mutant show normal PI3-kinase activity but lack most of the PI4-kinase activity that is detected in the wild-type."].
 - Wortmannin-sensitive PI4K activity in vitro [PMID:9346907 "In vitro, the PI 4-kinase activity of STT4, but not of PIK1, was potently inhibited by wortmannin."].
 - YeastPathways step PI + ATP -> PI4P (EC 2.7.1.67) is correct.

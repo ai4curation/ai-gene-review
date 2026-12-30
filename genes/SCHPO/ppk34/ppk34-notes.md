@@ -32,8 +32,7 @@ ppk34 was the systematic name assigned by Bimbo et al. 2005 [PMID:15821139] in t
   with a broader evolutionary AMPK-kinase relationship; it does not establish that
   Ppk34 directly phosphorylates Ssp2.
 - The target-specific full-text evidence remains decisive: Ppk34 is required for
-  stress-induced Ssp2 activation, while [PMID:25639242 "Ssp1, but
-  not CaMKKPpk34, appears to play a direct role in AMPKαSsp2 Thr189 phosphorylation"].
+  stress-induced Ssp2 activation, while [source: PMID:25639242 "Thus, CaMKKSsp1, but not CaMKKPpk34, appears to play a direct role in AMPKαSsp2 Thr189 phosphorylation"].
 - InterPro: IPR000719 (Protein kinase domain), IPR008271 (Ser/Thr kinase active site)
 - Pfam: PF00069 (Pkinase)
 
@@ -92,8 +91,7 @@ N stress:    N stress -> Ckk2 --(direct reaction unresolved)--> Ssp2/AMPK -> Tsc
 ## Key Interaction Partners
 - **Cmk1** (SPACUNK12.02c) - direct substrate, phosphorylated by Ckk2 in Ca2+ signaling
 - **Ssp2** (SPCC74.03c) - AMPKalpha whose stress-induced T189 phosphorylation requires
-  Ppk34; Ppk34 is not established as its direct kinase [PMID:25639242 "Ssp1, but not
-  CaMKKPpk34, appears to play a direct role in AMPKαSsp2 Thr189 phosphorylation"]
+  Ppk34; Ppk34 is not established as its direct kinase [source: PMID:25639242 "Thus, CaMKKSsp1, but not CaMKKPpk34, appears to play a direct role in AMPKαSsp2 Thr189 phosphorylation"]
 - **Ssp1** (SPCC297.03) - the other CaMKK, constitutively required for basal Ssp2
   T-loop phosphorylation
 - **Prz1** - indirect target (phosphorylated by Cmk1, not directly by Ckk2)

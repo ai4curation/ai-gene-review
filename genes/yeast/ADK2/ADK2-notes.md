@@ -1,6 +1,6 @@
 # ADK2 (AKY3/PAK3, YER170W, P26364) notes
 
-- AK3-type GTP:AMP phosphotransferase; does NOT use ATP [PMID:8537371 "The encoded protein exhibited GTP:AMP and ITP:AMP phosphotransferase activities but did not accept ATP as phosphate donor"]; [UniProt:P26364 "Belongs to the adenylate kinase family. AK3 subfamily."].
+- AK3-type GTP:AMP phosphotransferase; does NOT use ATP [PMID:8537371 "The encoded protein exhibited GTP:AMP and ITP:AMP phosphotransferase activities but did not accept ATP as phosphate donor"]; [source: file:yeast/ADK2/ADK2-uniprot.txt "Belongs to the adenylate kinase family. AK3 subfamily."].
 - Mitochondrial matrix [PMID:8537371 "was located exclusively in the mitochondrial matrix"].
 - Short (PAK3, lab strains) vs long (AKY3) C-terminal forms; both active at 30C [PMID:15753074 "both short and long forms of Adk2p are enzymatically active"].
 - Null has no phenotype [PMID:8537371 "yeast mitochondria can completely dispense with GTP:AMP phosphotransferase activity"].

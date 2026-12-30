@@ -74,9 +74,7 @@ From `interpro/panther/PTHR21575/PTHR21575-entries.csv` (8 reviewed proteins, 40
    SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:14562095}. Consistent with the human
    ortholog's cytosol↔Golgi shuttling (peripheral, not integral membrane).
 2. **Cell-wall phenotype** (source of the gene name): ecm30 mutants show altered calcofluor-
-   white sensitivity and abnormal relative levels of mannose and glucose [PMID:9335584; SGD
-   description "may play a role in cell wall biosynthesis, mutants have abormal relative
-   levels of mannose and glucose"].
+   white sensitivity and abnormal relative levels of mannose and glucose [source: file:yeast/ECM30/ECM30-deep-research-sgd.md "may play a role in cell wall biosynthesis, mutants have abormal relative levels of mannose and glucose"] (SGD description) (PMID:9335584).
 3. **Gap1p (general amino acid permease) sorting and transport defects** in ecm30 mutants
    [SGD locus description, S000004428: "have Gap1p sorting and transport defects"]. This is a
    membrane-cargo intracellular-sorting phenotype (Gap1 traffics TGN → endosome → vacuole vs

@@ -2,7 +2,7 @@
 
 - Identified as yeast carnitine/acylcarnitine translocase in CDAT screen [PMID:10545096 "we identified the genes for the yeast orthologue of the human mitochondrial carnitine acylcarnitine translocase (YOR100C or CAC)"]
 - Reconstituted substrate range [PMID:10622748 "It transports carnitine, acetylcarnitine, propionylcarnitine and to a much lower extent medium- and long-chain acylcarnitines"]
-- Inner membrane carrier [UniProt:Q12289 "Mitochondrion inner membrane"]
+- Inner membrane carrier [source: file:yeast/CRC1/CRC1-uniprot.txt "Mitochondrion inner membrane"]
 
 ## Decisions
 - All annotations accepted except fatty acid metabolic process (kept non-core: indirect, via acetyl-unit transfer).

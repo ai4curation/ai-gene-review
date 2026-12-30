@@ -5,7 +5,7 @@
 - coq4 mutants make no Q and accumulate 3-hexaprenyl-4-hydroxybenzoate (HHB) [PMID:9266513 "Q mutant strains harboring mutations in the coq3, coq4, coq5, coq6, coq7, or coq8 genes were unable to produce Q"].
 - Structural organizer of the CoQ synthome [PMID:24406904 "indicating that Coq4 is a central organizer of the Coq complex"].
 - Catalytic role: COQ4 performs C1 decarboxylation + hydroxylation as a single oxidative decarboxylation [PMID:38295803 "these two reactions occur in a single oxidative decarboxylation step catalyzed by COQ4"]. Evidence is complementation of E. coli ubiD/ubiX-ubiH defects and activity in C. glutamicum; the abstract does not specify which COQ4 ortholog(s) were used.
-- UniProt: EC 4.1.1.130 by similarity (HAMAP MF_03111); Zn2+ cofactor by similarity [UniProt:O13525 "Name=Zn(2+)"].
+- UniProt: EC 4.1.1.130 by similarity (HAMAP MF_03111); Zn2+ cofactor by similarity [source: file:yeast/COQ4/COQ4-uniprot.txt "Name=Zn(2+)"].
 
 ## GO notes
 - GO:0120539 (4-hydroxy-3-methoxy-5-polyprenylbenzoate decarboxylase) is the right MF; GO definition cites PMID:38295803. The companion GO:0120538 (2-methoxy-6-polyprenylphenol 4-hydroxylase, ferredoxin-dependent) is defined as a separate reaction; PomBase GO-CAM 662af8fa00000408 assigns GO:0120538 to coq6 whereas Pelosi et al. attribute both C1 reactions to COQ4.

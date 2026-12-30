@@ -3,7 +3,7 @@
 Module: `ergosterol_biosynthesis` (C-3 sterol dehydrogenase/C-4 decarboxylase); S. cerevisiae ortholog ERG26 (P53199). Fetch verified: O43050.
 
 ## Evidence
-- 3-beta-HSD family; reaction [UniProt:O43050 "Reaction=4beta-methylzymosterol-4alpha-carboxylate + NADP(+) = 3-"]; ER membrane peripheral (ORFeome) [PMID:16823372].
+- 3-beta-HSD family; reaction [source: file:SCHPO/erg26/erg26-uniprot.txt "Reaction=4beta-methylzymosterol-4alpha-carboxylate + NADP(+) = 3-"]; ER membrane peripheral (ORFeome) [PMID:16823372].
 - All activity evidence is by similarity/phylogeny; no S. pombe biochemistry.
 
 ## Curation decisions

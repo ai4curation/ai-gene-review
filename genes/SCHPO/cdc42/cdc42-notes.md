@@ -33,7 +33,7 @@ plasma-membrane/cell-tip localization.
 - Functional Cdc42-mCherrySW localizes to cell tips, division site, nuclear membrane;
   trafficked on exocytic vesicles.
   [PMID:25837586 "Cdc42-mCherrySW was enriched at the cell tips and division sites... localization to nuclear membrane... and on internal membranes including the nuclear and presumably vacuolar membranes"]
-  [PMID:25837586 "In cells depleted of the exocyst member Sec8, in which exocytic vesicles accumulate but fail to fuse at the cell tip, Cdc42-mCherrySW accumulated sub-apically, confirming that Cdc42 is trafficked on exocytic vesicles"]
+  [source: PMID:25837586 "In cells depleted of the exocyst member Sec8, in which exocytic vesicles accumulate but fail to fuse at the cell tip [41,42], Cdc42-mCherrySW accumulated sub-apically, confirming that Cdc42 is trafficked on exocytic vesicles"]
   Membrane targeting (CAAX prenylation) essential.
   [PMID:25837586 "removal of the CAAX sequence yielded a diffuse, non-functional Cdc42 allele unable to complement the cdc42-1625 temperature-sensitive mutant"]
   Cdc42-GTP slower mobility than GDP at membrane (positive-feedback accumulation).
@@ -62,7 +62,7 @@ plasma-membrane/cell-tip localization.
   [PMID:41855172 "Cdc42 also functions in cell-cell fusion during Schizosaccharomyces pombe sexual reproduction"]
   [PMID:41855172 "mating and cell fusion require higher Cdc42 protein levels than mitotic polarized growth"]
   Ras1-GTP hydrolysis coordinates Cdc42 into single growth zone during mating.
-  [PMID:24147005 "they die due to their failure to coordinate active Cdc42 into a single growth zone resulting in disorganized actin deposition"]
+  [source: PMID:24147005 "We demonstrate that these cells die due to their failure to coordinate active Cdc42 into a single growth zone resulting in disorganized actin deposition"]
 
 - Effectors / complex: Scd1, Scd2, Cdc42, Ras1-GTP cooperatively form a complex.
   [PMID:7923372 "scd1, scd2, cdc42sp, and ras1, in its GTP-bound state, act cooperatively to form a protein complex"]

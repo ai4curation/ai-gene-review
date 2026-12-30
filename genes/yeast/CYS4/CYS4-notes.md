@@ -3,7 +3,7 @@
 Evidence journal (UniProt and cached publications; no paid deep research).
 
 ## Activity
-- Cystathionine beta-synthase, EC 4.2.1.22 [UniProt:P32582 "Reaction=L-homocysteine + L-serine = L,L-cystathionine + H2O;"].
+- Cystathionine beta-synthase, EC 4.2.1.22 [source: file:yeast/CYS4/CYS4-uniprot.txt "Reaction=L-homocysteine + L-serine = L,L-cystathionine + H2O;"].
 - PLP enzyme without heme, unlike mammalian CBS [PMID:10766767 "Our results establish the overall catalytic mechanism of yeast cystathionine beta-synthase"]; kinetics [PMID:11948191 "Cystathionine beta-synthase found in yeast catalyzes a pyridoxal phosphate-dependent condensation of homocysteine and serine to form cystathionine."]; S289 mutants [PMID:19264153].
 - H2S-generating side reactions [PMID:19531479 "CBS from both organisms shows a marked preference for H2S generation by beta-replacement of cysteine by homocysteine."].
 

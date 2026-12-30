@@ -3,7 +3,7 @@
 Fetched accession verified: `AC   P36587` (NCPR_SCHPO, 678 aa) [UniProt:P36587].
 
 ## Identity and domain architecture
-- NADPH--cytochrome P450 reductase, EC 1.6.2.4; HAMAP MF_03212 family rule [UniProt:P36587 "This enzyme is required for electron transfer from NADP to cytochrome P450 in microsomes"].
+- NADPH--cytochrome P450 reductase, EC 1.6.2.4; HAMAP MF_03212 family rule [source: file:SCHPO/ccr1/ccr1-uniprot.txt "This enzyme is required for electron transfer from NADP to cytochrome P450 in microsomes"].
 - Flavodoxin (FMN) N-terminal module + FNR-like FAD/NADPH C-terminal module; PANTHER PTHR19384:SF17 (NADPH--CYTOCHROME P450 REDUCTASE) [UniProt:P36587].
 - Location by rule: ER membrane, single-pass, cytoplasmic side; HAMAP also lists mitochondrial outer membrane and cell membrane (these derive from the S. cerevisiae Ncp1 template, not from S. pombe data) [UniProt:P36587].
 - Genome-wide YFP localisation (Matsuyama 2006, HDA) places Ccr1 at the ER (PomBase GOA row GO:0005783 HDA PMID:16823372). Abstract-only in cache.

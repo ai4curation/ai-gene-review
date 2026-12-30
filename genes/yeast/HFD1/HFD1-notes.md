@@ -1,9 +1,9 @@
 # HFD1 (YMR110C, UniProt Q04458) – review notes
 
 ## Identity and family
-- Fatty aldehyde dehydrogenase HFD1; EC 1.2.1.3 and EC 1.2.1.64; ALDH superfamily, closest to the human ALDH3 family [UniProt:Q04458 "Belongs to the aldehyde dehydrogenase family"].
+- Fatty aldehyde dehydrogenase HFD1; EC 1.2.1.3 and EC 1.2.1.64; ALDH superfamily, closest to the human ALDH3 family [source: file:yeast/HFD1/HFD1-uniprot.txt "Belongs to the aldehyde dehydrogenase family"].
 - PANTHER PTHR43570 (ALDEHYDE DEHYDROGENASE), subfamily SF16 [UniProt:Q04458].
-- C-terminal single-pass membrane anchor (predicted) [UniProt:Q04458 "Single-pass membrane protein"].
+- C-terminal single-pass membrane anchor (predicted) [source: file:yeast/HFD1/HFD1-uniprot.txt "Single-pass membrane protein"].
 
 ## Activities
 - Fatty aldehyde (hexadecenal) oxidation in the sphingosine-1-phosphate (S1P) degradation pathway: [PMID:22633490 "are responsible for conversion of the S1P degradation product hexadecenal to hexadecenoic acid"]. NAD+-dependent; UniProt lists EC 1.2.1.3 and the hexadecanal/hexadecanoate RHEA:33739 reaction with ECO:0000269 from this paper.

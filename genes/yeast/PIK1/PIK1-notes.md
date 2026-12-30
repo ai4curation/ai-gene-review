@@ -3,7 +3,7 @@
 Evidence journal (YeastPathways phosphoinositide_biosynthesis batch, 2026-10-06).
 
 ## Activity
-- Type III PI 4-kinase (PI4KB ortholog) [UniProt:P39104 "Type III PI4K"].
+- Type III PI 4-kinase (PI4KB ortholog) [source: file:yeast/PIK1/PIK1-uniprot.txt "Type III PI4K"].
 - Encodes PI 4-kinase essential for growth [PMID:8194527 "PIK1 encodes a phosphatidylinositol 4-kinase (PI 4-kinase) essential for growth."]; overexpression raises activity [PMID:8248783 "Expression of PIK1 from a multicopy plasmid elevated PtdIns 4-kinase activity"].
 - Stt4 and Pik1 have the same biochemical activity but are non-redundant [PMID:10930462 "Both gene products phosphorylate PtdIns at the D-4 position of the inositol ring to generate PtdIns(4)P"]; each single ts mutant halves PtdIns4P, double >10-fold [PMID:10930462 "Both single mutants reduce PtdIns(4)P by approximately 50%"].
 - YeastPathways step PI + ATP -> PI4P (EC 2.7.1.67) is correct.

@@ -3,8 +3,8 @@
 Evidence journal (no paid deep research run; built from UniProt, cached PMIDs and the PomBase GO-CAM).
 
 ## Identity and activity
-- Zinc medium-chain ADH, EC 1.1.1.1, ortholog of S. cerevisiae ADH1 [UniProt:P00332 "Belongs to the zinc-containing alcohol dehydrogenase"].
-- Function: [UniProt:P00332 "Reduces acetaldehyde to ethanol during the fermentation of"] glucose.
+- Zinc medium-chain ADH, EC 1.1.1.1, ortholog of S. cerevisiae ADH1 [source: file:SCHPO/adh1/adh1-uniprot.txt "Belongs to the zinc-containing alcohol dehydrogenase"].
+- Function: [source: file:SCHPO/adh1/adh1-uniprot.txt "Reduces acetaldehyde to ethanol during the fermentation of"] glucose.
 - Kinetics of the cloned S. pombe enzyme compared with ScADH I-III [PMID:3546317 "All four wild-type enzymes were produced from the cloned genes"]; S. pombe ADH has Met at position 294 like ScADH I [PMID:3546317 "Isozyme I and the S. pombe enzyme have methionine at position 294"]. UniProt KM for acetaldehyde 1.6 mM, NADH 100 uM.
 - Two Zn2+ per subunit, homotetramer by similarity to P00330 [UniProt:P00332].
 

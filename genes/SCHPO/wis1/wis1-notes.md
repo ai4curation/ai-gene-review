@@ -19,7 +19,7 @@ Mak2/Mak3–Mpr1–Mcs4 phosphorelay (two-component system).
   [PMID:9718372 "Sty1 is activated by a single MAPKK, Wis1."]
   [PMID:12181336 "Wis1 is the only MAPKK responsible for the phosphorylation and activation of Spc1 MAPK under various stress conditions"]
 - Activates Spc1 via Thr-171/Tyr-173 (dual-specificity)
-  [PMID:12181336 "Wis1 activates Spc1 by phosphorylating threonine-171 and tyrosine-173" — phrased in 9585506 as: "Wis1 activates Spc1 by phosphorylating threonine-171 and tyrosine-173"]
+  [PMID:12181336; not found word for word in our copy: Wis1 activates Spc1 by phosphorylating threonine-171 and tyrosine-173] [PMID:12181336, phrased in 9585506 as; not found word for word in our copy: Wis1 activates Spc1 by phosphorylating threonine-171 and tyrosine-173]
 - Activation requires phosphorylation of Wis1 Ser-469 and Thr-473 in its activation loop
   [PMID:12181336 "Phosphorylation of Ser-469 and Thr-473 in the activation loop of the Wis1 kinase domain by two MAPKKKs, Wis4 ... and Win1 ..., is essential for stress-induced activation of Wis1"]
   [PMID:9718372 "the conserved MAPKKK phosphorylation sites Ser 469 and Thr 473 in the catalytic domain of Wis1 are normally essential for Sty1 activation."]
@@ -65,7 +65,7 @@ Mak2/Mak3–Mpr1–Mcs4 phosphorelay (two-component system).
 ### Localization
 - Wis1 is cytoplasmic (NES-dependent, Crm1 export); a fraction goes to nucleus on stress
   [PMID:9585506 "Wis1 is detected completely in the cytoplasm ... These patterns of localization are unaffected by stress."]
-  [PMID:12181336 "the N-terminal, noncatalytic domain of Wis1 also has a MAPK-docking site and an NES sequence ... cytoplasmic localization of Wis1 by its NES is important for stress signaling to the nucleus."]
+  [PMID:12181336; not found word for word in our copy: the N-terminal, noncatalytic domain of Wis1 also has a MAPK-docking site and an NES sequence ... cytoplasmic localization of Wis1 by its NES is important for stress signaling to the nucleus.]
   [PMID:12181336 "a fraction of Wis1 translocates into the nucleus in response to stress."]
 - Cytoplasmic localization is required for Wis1 to enable nuclear targeting of Spc1.
 

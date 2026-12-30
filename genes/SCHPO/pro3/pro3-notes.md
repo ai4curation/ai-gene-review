@@ -1,7 +1,7 @@
 # pro3 (SPAPYUG7.05, UniProt Q9P7Y7) notes
 
 ## Identity
-- PomBase pro3 = pyrroline-5-carboxylate reductase (P5CR, EC 1.5.1.2), ortholog of S. cerevisiae PRO3. [UniProt:Q9P7Y7 "Reaction=L-proline + NADP(+) = (S)-1-pyrroline-5-carboxylate + NADPH +"]
+- PomBase pro3 = pyrroline-5-carboxylate reductase (P5CR, EC 1.5.1.2), ortholog of S. cerevisiae PRO3. [source: file:SCHPO/pro3/pro3-uniprot.txt "Reaction=L-proline + NADP(+) = (S)-1-pyrroline-5-carboxylate + NADPH +"]
 - PANTHER PTHR11645:SF0; InterPro IPR000304.
 
 ## Evidence

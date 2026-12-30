@@ -3,8 +3,8 @@
 Module: `ergosterol_biosynthesis` (C-4 methylsterol oxidase); S. cerevisiae ortholog ERG25 (P53045). Fetch verified: Q9UUH4.
 
 ## Evidence
-- Sterol desaturase-family di-iron oxidase; three His boxes [UniProt:Q9UUH4 "demethylation complex that catalyzes the three-step monooxygenation"].
-- Strongly Sre1/Scp1-induced under low O2/sterol [UniProt:Q9UUH4 "INDUCTION: Expression is highly up-regulated under low oxygen and low"]; [PMID:15797383 "Microarray analysis revealed that Sre1 activates sterol biosynthetic"].
+- Sterol desaturase-family di-iron oxidase; three His boxes [source: file:SCHPO/erg25/erg25-uniprot.txt "demethylation complex that catalyzes the three-step monooxygenation"].
+- Strongly Sre1/Scp1-induced under low O2/sterol [source: file:SCHPO/erg25/erg25-uniprot.txt "INDUCTION: Expression is highly up-regulated under low oxygen and low"]; [PMID:15797383 "Microarray analysis revealed that Sre1 activates sterol biosynthetic"].
 - ER IDA from PMID:31217286 (abstract only; ergosterol and F-actin cables).
 
 ## Curation decisions
