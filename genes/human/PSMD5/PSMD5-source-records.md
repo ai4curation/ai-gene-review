@@ -97,3 +97,21 @@ DR   PaxDb; 10090-ENSMUSP00000028225; -.
 DR   Ensembl; ENSMUST00000028225.12; ENSMUSP00000028225.6; ENSMUSG00000026869.13.
 
 DR   PANTHER; PTHR13554:SF10; 26S PROTEASOME NON-ATPASE REGULATORY SUBUNIT 5; 1.
+
+QuickGO mouse donor annotation, checked 2026-12-30. Fields are gene product, taxon, qualifier, GO term, evidence, reference, assigned by and annotation date.
+
+UniProtKB:Q8BJY1 | 10090 | part_of | GO:0022624 | IDA | PMID:16857966 | UniProt | 20120920
+
+https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=Q8BJY1&goId=GO:0022624&goUsage=exact
+
+## Gene Ontology definitions
+
+QuickGO, checked 2026-12-30.
+
+GO:0022624 | proteasome accessory complex | A protein complex, that caps one or both ends of the proteasome core complex and regulates entry into, or exit from, the proteasome core complex.
+
+https://www.ebi.ac.uk/QuickGO/term/GO:0022624
+
+GO:1903009 | proteasome complex disassembly | The disaggregation of a proteasome complex into its constituent components.
+
+https://www.ebi.ac.uk/QuickGO/term/GO:1903009
