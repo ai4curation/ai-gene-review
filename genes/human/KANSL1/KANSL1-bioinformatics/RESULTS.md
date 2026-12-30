@@ -1,0 +1,9 @@
+# KANSL1 and KANSL1L in PANTHER 19.0
+
+Run `records.py` and `family.py` from the repository root using its Python environment. The former downloads the GO mapping tables and interrogates the UniProt rule and accession records. The latter reads the tree, canonical sequences and alignment from the PANTHER 19.0 release database installed by `just fetch-panther-release`. The results are in `records.tsv` and `family.tsv`.
+
+The release tree has 58 leaves. The vertebrate duplication PTN000500246 separates the 21 SF16 representatives from a sister lineage containing SF14, SF17 and SF19. The fly seed lies outside that duplication. Both human proteins match IPR026180. ARBA00027022 matches the PEHE domain IPR029332 and the metazoan taxon on each protein.
+
+The script embeds the aligned human KANSL1 sequence into the full Q7Z3B3 sequence, checks the identity of each anchor residue and reports one-based alignment columns. Columns 806 and 817 correspond to Glu910 and His921. UniProt reports that replacing either with arginine abolishes association with KAT8. Both residues are present in 57 of the 58 sequences. Daphnia E9H708 has gaps at both columns. The intervening control Phe917 at column 813 varies even in sequences retaining both flanking residues. Every SF16 representative retains the two interaction-sensitive residues. These data support a binding hypothesis for KANSL1L. An endogenous complex measurement is needed to assign NSL membership.
+
+Run `intact.py` to compare the imported KANSL1 binding pairs with the IntAct molecular interaction records. The filter requires matching human accessions and the source row's PMID. It finds a matching record for 35 of 44 rows. The table preserves the interaction detection method so that co-purification can be distinguished from a binary interaction assay. An unmatched pair remains attributable to the imported source.
