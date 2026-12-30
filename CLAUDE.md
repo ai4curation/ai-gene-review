@@ -362,10 +362,11 @@ process. Apply it to every process row, whatever its evidence code or current ac
   transport becomes `GO:2000012`. A signal, receptor or transcription factor that is itself part
   of a signalling, response or developmental process does part of its work, and its row is kept.
 
-A phenotype that is only a distant consequence of losing the gene, or that has no known
-mechanism, shows necessity and not participation: `MARK_AS_OVER_ANNOTATED`. "Do not add what
-curators deliberately declined to add", below, works through the scaffold, cofactor and
-substrate cases.
+A phenotype that is only a distant consequence of losing the gene, or a screen hit with no
+known mechanism, shows necessity and not participation: `MARK_AS_OVER_ANNOTATED`. A direct
+defect in the process itself can support the row while the gene's exact step is still unknown;
+say in `reason` that the step is unknown. "Do not add what curators deliberately declined to
+add", below, works through the scaffold, cofactor and substrate cases.
 
 `negated: true` and `qualifier: contributes_to` still change what a row claims and must be
 respected. A wrong qualifier can still be filed as a `WRONG_QUALIFIER` source defect; it just
