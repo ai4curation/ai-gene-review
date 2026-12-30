@@ -66,3 +66,7 @@ All 190 rows re-checked after the status change to COMPLETE; no corrections were
 history/genes/human/FGF23). The physiological axis is now modelled in
 `modules/fgf23_klotho_phosphate_homeostasis.yaml`, using hormone activity (GO:0005179) for FGF23,
 consistent with this review's core functions.
+
+## 2026-12-07 LIGANDS_IN_SIGNALING batch 6: FGF ligand decision 4
+
+- Fibroblast growth factor receptor binding rows (and their type 1/type 2 children) are MODIFY to receptor ligand activity (GO:0048018), as for the VEGF family (#7720): a receptor-specific binding term describes the interaction, not the ligand's activity. Each row's evidence is receptor binding, which supports receptor ligand activity; the more specific activity is asserted on its own rows. IBA rows carry a propagation_review (term scoping, transfer sound). Protein-binding rows with an FGFR or Klotho partner now propose receptor ligand activity instead of a receptor-specific binding term. The receptor-binding core function now has hormone activity (GO:0005179), matching its accepted hormone core. The Klotho and FGFR1 protein-binding rows now propose receptor ligand activity.

@@ -1,0 +1,4 @@
+# Curation Notes: mouse Atg13 (`UniProtKB:Q91YI1`, `PANTHER:PTHR13430:SF4`)
+
+- **Protein & Coordinates**: Mouse `Atg13` (`Q91YI1`, `SV=2`, 516 aa; isoform `Q91YI1-2` = 479 aa `Delta263..299`). Aligns 1:1 with human `O75143` across `1..234` (`Trp50`, `Tyr118`, `Ser127`, `Arg133`, `AMPK` `Ser224`) and carries a `-1` offset C-terminal to `Ala234` (`mTORC1` `Ser258` in `Q91YI1` [PMID:26801615] = human `Ser259`; `ULK1` mitophagy site `Ser354` in `Q91YI1-1` / `Ser317` in `Q91YI1-2` [PMID:21855797] = human `Ser355`/`Ser318`; `LIR` `Phe443`/`Ile446`; `MIM` `Leu494`/`Leu498`/`Phe508`/`Phe511`).
+- **GOA Parity**: Curated all `54` `existing_annotations` matching all `54` rows in `Atg13-goa.tsv` (0 duplicates). Fixed `PMID:19258318` stub title, modified obsolete `GO:0034045` -> `GO:0000407`, marked `GO:0034727` `MARK_AS_OVER_ANNOTATED` (`PROPAGATION_BAD`), and removed erroneous orthology-transferred `GO:0035032` (`ENSEMBL` and `GO_CENTRAL` `source_defects`).

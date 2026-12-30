@@ -18,7 +18,7 @@
 ## Core biological process and localization
 - Physiological role: "import/export pyrimidine nucleotides into and from mitochondria" providing precursors for de novo synthesis of mitochondrial DNA and RNA while exporting catabolites; the main physiological role "is to import/export pyrimidine nucleotides" and to "accomplish transport steps essential for mitochondrial DNA and RNA synthesis and breakdown" [PMID:25320081].
 - BP term: GO:1990519 pyrimidine nucleotide import into mitochondrion (IDA from PMID:25320081; also IBA). Verified BP-branch.
-- Localization: mitochondrion inner membrane. UniProt SUBCELLULAR LOCATION "Mitochondrion inner membrane {ECO:0000305|PubMed:25320081}; Multi-pass membrane protein" [file:human/SLC25A36/SLC25A36-uniprot.txt]. Targeting confirmed: "SLC25A33 and SLC25A36 were found to be targeted to mitochondria" [PMID:25320081]. GO:0005743 (mitochondrial inner membrane, CC) is the specific core location; GO:0005739 (mitochondrion) is the redundant organelle-level parent (IDA/HTP/IBA).
+- Localization: mitochondrion inner membrane. UniProt SUBCELLULAR LOCATION "Mitochondrion inner membrane {ECO:0000305|PubMed:25320081}; Multi-pass membrane protein" [file:human/SLC25A36/SLC25A36-uniprot.txt]. Targeting confirmed: "SLC25A33 and SLC25A36 were found to be targeted to mitochondria" [PMID:25320081]. GO:0005743 (mitochondrial inner membrane, CC) is the specific core location; GO:0005739 (mitochondrion) is the root organelle term (IDA/HTP/IBA), which rule 1 of `projects/ORGANELLES.md` keeps as an informative claim in its own right rather than one made redundant by the inner-membrane rows — see the Corrections section below.
 - Functional confirmation across species: expression of SLC25A36 rescued yeast RIM2 (mitochondrial pyrimidine nucleotide carrier) deletion phenotypes [PMID:25320081].
 
 ## Disease
@@ -50,3 +50,60 @@
 - directly_involved_in: GO:1990519 pyrimidine nucleotide import into mitochondrion
 - locations: GO:0005743 mitochondrial inner membrane
 - NOT a catalytic/enzymatic MF — it is a transporter. Avoided "protein binding". Purine (guanine) nucleotide transport (GO:0015216) is a real secondary activity but pyrimidine transport is the core.
+
+## 2026-12-13 — PR review follow-up (PR #7578)
+
+Process notes relocated here from `references[].findings` on the four `GO_REF:*`
+entries. They were commentary about *this review's* choices rather than
+statements about the gene, which is what the schema's `Finding` class is for, and
+the same reasoning already lives in each row's `review.reason`.
+
+- **GO_REF:0000002 (InterPro2GO).** Two InterPro2GO rows reach SLC25A36. The
+  paralog-specific SLC25A33/36-like signature `IPR049562` maps to `GO:0015218`,
+  which the reconstitution data confirm and this review accepts as core. The
+  family-wide mitochondrial-carrier signature `IPR002067`, which every SLC25
+  member matches, maps to `GO:0055085` transmembrane transport — true, but
+  entailed by the specific import process, hence `TOO_GENERAL` rather than
+  removed. The split is the reason the mapping *source* matters for granularity:
+  one reference yields both a core-function term and an uninformative one
+  depending on which signature matched, and neither row's evidence can on its own
+  license a term deeper than the signature that generated it.
+- **GO_REF:0000033 (PAINT).** No PANTHER phylo extract has been generated for
+  this gene (`just phylo human SLC25A36` would produce `SLC25A36-phylo.yaml`), so
+  the node identity and seed set were **not** inspected here. The earlier finding
+  asserted where the node sits while the next one conceded the tree was never
+  examined; the GOA `WITH/FROM` column gives the seeds, not the node. What can be
+  said without the extract is that SLC25A36 carries its own IDA annotations for
+  `GO:0015218` and `GO:1990519` from the defining reconstitution study, so it is
+  itself among the descendant evidences behind the placement — which is grounding,
+  not circularity. No IBA row is removed or downgraded, so nothing in this review
+  depends on overruling the tree.
+- **GO_REF:0000044 (UniProt SubCell mapping).** Contributes the core
+  `GO:0005743` mitochondrial inner membrane row, as a faithful translation of a
+  curated UniProt location drawn from the transport study
+  (`ECO:0000305|PubMed:25320081`) rather than from prediction.
+- **GO_REF:0000117 (ARBA).** The single ARBA row asserts `GO:0006862` nucleotide
+  transport, correct for SLC25A36 but an entailed ancestor of the accepted
+  `GO:1990519`; an association rule learned from generic mitochondrial-carrier
+  features cannot discriminate the transported substrate.
+
+### Corrections to the annotation-by-annotation list above
+
+The three `GO:0005739` mitochondrion rows (items 1, 9 and 10) are **`ACCEPT`**,
+not `KEEP_AS_NON_CORE`, and the "redundant with inner-membrane" justification was
+wrong. Rule 1 of `projects/ORGANELLES.md` says a root organelle term is not made
+redundant by its descendants, and rule 2 allows `KEEP_AS_NON_CORE` only where the
+organelle is *peripheral* to the function — which it is not for an inner-membrane
+nucleotide carrier. Items 5 and 7 are `TOO_GENERAL` in the review, not
+`MARK_AS_OVER_ANNOTATED` / `KEEP_AS_NON_CORE` as written above.
+
+### Substrate specificity wording
+
+The carrier is not pyrimidine-*exclusive*. UniProt's curated FUNCTION records
+that it "Selectively transports cytosine, guanosine, inosine and uridine
+(deoxy)nucleoside mono-, di-, and triphosphates", and `KM=0.23 mM for GTP` is
+indistinguishable from `KM=0.21 mM for CTP`
+[file:human/SLC25A36/SLC25A36-uniprot.txt]. What makes `GO:0015218` the right
+granularity is the **exclusion of adenine nucleotides**, which separates
+SLC25A36 from the ADP/ATP translocases of the same family — not a confinement to
+pyrimidines.

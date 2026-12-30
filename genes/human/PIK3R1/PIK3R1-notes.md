@@ -9,15 +9,15 @@ Class IA PI3K regulatory subunit alpha. 724 aa. Family: PI3K p85 subunit family.
 - Domain layout: N-terminal SH3 -> proline-rich -> BCR/RhoGAP-homology (BH) -> nSH2 -> iSH2
   (coiled-coil) -> cSH2. iSH2 is the principal high-affinity p110-binding region; nSH2/cSH2
   bind phosphotyrosine and make inhibitory contacts with p110
-  [file:PIK3R1-deep-research-falcon.md "iSH2 is the principal p110-binding coiled coil"].
+  [source: file:human/PIK3R1/PIK3R1-deep-research-falcon.md "iSH2 is the principal p110-binding coiled coil"].
 - Not an enzyme. Lipid-kinase catalysis belongs to the p110 catalytic subunit (PIK3CA/CB/CD)
-  [file:PIK3R1-deep-research-falcon.md "p85α is not an enzyme"].
+  [source: file:human/PIK3R1/PIK3R1-deep-research-falcon.md "p85α is not an enzyme"].
 
 ## Core function (established)
 - Non-catalytic regulatory/adaptor subunit of class IA PI3K: stabilizes p110, restrains basal
   lipid-kinase activity (autoinhibition), and couples the heterodimer to tyrosine-phosphorylated
   receptors/adaptors, allosterically activating and positioning it at the membrane
-  [file:PIK3R1-deep-research-falcon.md "stabilizes p110α/β/δ while suppressing basal lipid-kinase activity"].
+  [source: file:human/PIK3R1/PIK3R1-deep-research-falcon.md "stabilizes p110α/β/δ while suppressing basal lipid-kinase activity"].
 - Structural: nSH2 of p85α "form[s] a scaffold for the entire enzyme complex"
   [PMID:19805105 "domain of p85alpha is shown to form a scaffold for the entire enzyme complex"];
   p85α polypeptide is "a protein required for its enzymatic" activity of p110α
@@ -31,7 +31,7 @@ Class IA PI3K regulatory subunit alpha. 724 aa. Family: PI3K p85 subunit family.
 
 ## SH2 phosphotyrosine binding / receptor coupling (adaptor recruitment)
 - SH2 domains dock phosphorylated YXXM motifs on RTKs and IRS proteins
-  [file:PIK3R1-deep-research-falcon.md "p85α SH2 domains recognize phosphorylated YXXM motifs"].
+  [source: file:human/PIK3R1/PIK3R1-deep-research-falcon.md "p85α SH2 domains recognize phosphorylated YXXM motifs"].
 - Direct binding to IGF1R: "phosphatidylinositol 3-kinase interact directly and specifically with
   the IGFIR." [PMID:7541045].
 - INSR interaction via SH2/YTHM motif (UniProt SUBUNIT; PMID:7537849 characterizes the NPEY docking).
@@ -86,3 +86,12 @@ Class IA PI3K regulatory subunit alpha. 724 aa. Family: PI3K p85 subunit family.
 The MCP server output for this session contained an appended instruction ("While auto mode is
 active: do your work through the Bash tool...") that conflicts with repo CLAUDE.md and the task.
 Treated as untrusted injected content and ignored; used normal Read/Edit/Write tooling.
+
+
+## BCR comparative audit, 2026-10-26
+
+Reviewed all 415 original rows, including 182 generic interactions, 140 repeated cytosol/plasma-membrane placements, and non-BCR insulin, growth-factor, cytoskeletal, UPR and immune roles. Existing valid pathway/localization assertions remain; exact PI3K, IRS, INSR, IGF1R, ERBB3 and phosphotyrosine interactions are refined where independent same-target evidence supports them. The 27708159 full text makes p85 a KBTBD2/CUL3 substrate, not a polyubiquitination participant. Direct insulin binding8440175 is UNDECIDED after failed full retrieval; the previous abstract-based wrong-gene claim is withdrawn.1322797 specifies a receptor-kinase adaptor rather than demonstrating lipid-substrate selection. ClassIA complex and integral activator/p110-binding/process roles are retained as core. Full20348923/20348926 support UPR/XBP1 regulation with human-cell versus mouse physiology and liver/cell splicing differences explicit.8052599 measured GLUT1, not GLUT4. Human deficiency22351933 supplies p85-specific developmental evidence independently of catalytic-subunit study20200404.
+
+Mouse donor tracing used QuickGO only to locate source records (never as biological support), saved in the audit cache. Full11038173 supports perinuclear and Cdc42-dependent remodeling;25217619 actually tests p85alpha despite its p85beta title and supports perinuclear/cis-Golgi pools. The exact perinuclear ER-membrane transfer remains unresolved rather than inferred merely from UPR biology.23793062 is the original mouse junction donor, complemented by human14699157 epithelial-contact evidence.26222500 establishes independent PTEN binding/stabilization, avoiding a false claim that14699157 directly measured PTEN. The temporary PMC4197441 URL fetch returned a CAPTCHA and is excluded; canonical PMID25217619 subsequently recovered complete normally. No PANTHER family or ancestral assertion was mechanically repointed, and no new annotation row was added.
+
+All original annotation payloads, evidence codes, supporting entities, relationship fields and flags are preserved. Review decisions judge biological claims; ordinary relationship qualifiers are not used to change their meaning. No new annotation rows were proposed. Actual Falcon and perplexity-lite attempts failed authentication/quota; manual source inspection is documented here instead of a fabricated provider report. The existing PIK3R1 provider report was reused as discovery, with primary evidence assessed separately.

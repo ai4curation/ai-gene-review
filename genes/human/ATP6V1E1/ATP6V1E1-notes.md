@@ -10,7 +10,7 @@
 
 ATP6V1E1 encodes the E subunit of the V1 peripheral sector of the vacuolar-type H+-ATPase (V-ATPase). Subunit E, together with subunit G, forms the three peripheral stalks that hold the catalytic head fixed relative to the membrane-embedded V0 domain during rotation.
 
-[PMID:33065002 "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"]
+[source: file:human/ATP6V1E1/ATP6V1E1-uniprot.txt "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"] (PMID:33065002)
 
 [PMID:32001091 "V-ATPases are membrane-embedded protein complexes that function as ATP hydrolysis-driven proton pumps. V-ATPases are the primary source of organellar acidification in all eukaryotes, making them essential for many fundamental cellular processes."]
 
@@ -86,3 +86,10 @@ association documented above, and sharpens the disease mechanism; no change to c
 
 Net: no change to calls — E1 is the peripheral-stalk (EG) stator subunit supporting
 V-ATPase assembly/coupling and organellar (incl. Golgi) acidification.
+
+## 2026-11-23 ORGANELLES endosome batch 1
+
+- Endosome ISS (GO_REF:0000024, 2009, bovine P50518): ACCEPT kept, reason rewritten.
+- The current bovine record (UniProt REST 2026-11-23) lists no endosome, so the ISS donor statement is stale and cannot be traced.
+- The root rests on membership of the V-ATPase (E1 is the somatic peripheral-stalk subunit) and on the endosome-acidification function (Reactome R-HSA-74723, R-HSA-917841; PMID:28065471 abstract; PMID:33065002). Core because acidification acts at the endosome; UNDECIDED is the alternative since no marker-controlled assay places E1 on endosomes.
+- The old reason referred to a "more specific endosome membrane annotation" that does not exist in the review; corrected. No membrane or stage row (no direct line; V1 assembly is regulated, not tethering).

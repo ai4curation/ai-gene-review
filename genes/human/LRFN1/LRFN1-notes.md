@@ -43,3 +43,16 @@ SALM2 controls excitatory postsynaptic differentiation, but it was not a presyna
 - Full cached text: PMID:20410109, PMID:29348429, PMID:32822567.
 - Abstract-only cache: PMID:16630835, PMID:16828986, PMID:18227064, PMID:18585462. PMID:18227064 and PMID:18585462 have PMC identifiers, but the project fetcher could not retrieve usable full text from the publisher/PMC routes; findings are therefore limited to exact abstract text.
 - All four seeded GO_REF records were checked as annotation-method provenance and contain no gene-specific experimental findings. All three seeded Reactome records were checked against their cached text and linked primary literature.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+No change on re-review. Every row was re-checked against the cited papers, the
+refetched UniProt record and the newly generated `LRFN1-phylo.yaml`. The single IBA
+(GO:0098839) is an IBD at PTN000690342, a Theria node covering the LRFN1 subfamily
+alone, seeded by the one-to-one rat ortholog four steps below it at 96% identity
+[`file:human/LRFN1/LRFN1-phylo.yaml`]. GOA and UniProt were compared with live QuickGO
+and UniProt: 12 rows on both sides, nothing added or withdrawn. A Europe PMC sweep on
+LRFN1 and SALM2 returned no functional primary study after PMID:32822567; later hits are
+tumour-expression signatures. Family-level judgements that bear on this gene are in
+`interpro/panther/PTHR45842/PTHR45842-review.yaml`: LAR-RPTP binding is safe across the
+SALM subfamilies, and the PDZ-binding motif is confined to SALM1-SALM3, LRFN1 included.

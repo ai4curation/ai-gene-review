@@ -1,6 +1,6 @@
 # ILV5 (YLR355C, P06168) notes
 
-- Ketol-acid reductoisomerase EC 1.1.1.86, mitochondrial [UniProt:P06168 "RecName: Full=Ketol-acid reductoisomerase, mitochondrial"]; gene identity [PMID:3027658 "which codes for the branched-chain amino acid biosynthesis enzyme acetohydroxyacid reductoisomerase"].
+- Ketol-acid reductoisomerase EC 1.1.1.86, mitochondrial [source: file:yeast/ILV5/ILV5-uniprot.txt "RecName: Full=Ketol-acid reductoisomerase, mitochondrial"]; gene identity [PMID:3027658 "which codes for the branched-chain amino acid biosynthesis enzyme acetohydroxyacid reductoisomerase"].
 - Mitochondrial; cytosolic only after N-terminal truncation [PMID:18193418 "exhibited an unequivocal localization in the cytosol judged from microscopy"] (of the Delta46 construct); native pathway [PMID:18193418 "intermediates in isoleucine and valine biosynthesis taking place in the mitochondria"].
 - mtDNA moonlighting:
   - [PMID:7621838 "Wild-type mtDNA is unstable in cells with an ILV5 null mutation (delta ilv5), leading to the production of mostly rho- petite mutants"]

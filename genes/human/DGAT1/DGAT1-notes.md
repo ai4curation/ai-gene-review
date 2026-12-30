@@ -7,25 +7,25 @@ UniProt: O75907 (DGAT1_HUMAN), 488 aa. HGNC:2843. EC 2.3.1.20 (DGAT), EC 2.3.1.7
 DGAT1 = **diacylglycerol O-acyltransferase 1**, a multi-pass endoplasmic-reticulum membrane enzyme of the **membrane-bound O-acyltransferase (MBOAT) family** (Pfam PF03062 MBOAT; sterol O-acyltransferase / ACAT subfamily) that catalyzes the **terminal and only committed step of triacylglycerol (TAG) synthesis**: acyl-CoA + 1,2-diacyl-sn-glycerol -> triacyl-sn-glycerol + CoA (Rhea:RHEA:10868, EC 2.3.1.20).
 
 - [file:human/DGAT1/DGAT1-uniprot.txt "Catalyzes the terminal and only committed step in"] triacylglycerol synthesis by using diacylglycerol and fatty acyl CoA as substrates (FUNCTION comment; supported by PubMed:16214399, 18768481, 28420705, 32433610, 32433611, 9756920).
-- Original cloning of a DGAT: [PMID:9789033 "Acyl CoA:diacylglycerol acyltransferase (DGAT, EC \n2.3.1.20) catalyzes the terminal and only committed step in triacylglycerol \nsynthesis, by using diacylglycerol and fatty acyl CoA as substrates."] (mouse ortholog; established the enzyme family; DGAT1 = human ARGP1 from PMID:9756920).
-- Human DGAT1 was originally described as "ACAT-related gene product 1 (ARGP1)": [PMID:9756920 "ARGP1, unlike any other member of \nthis multigene family, possesses a predicted diacylglycerol binding motif \nsuggesting that it may perform the last acylation in triglyceride biosynthesis."]
+- Original cloning of a DGAT: [source: PMID:9789033 "Acyl CoA:diacylglycerol acyltransferase (DGAT, EC 2.3.1.20) catalyzes the terminal and only committed step in triacylglycerol synthesis, by using diacylglycerol and fatty acyl CoA as substrates."] (mouse ortholog; established the enzyme family; DGAT1 = human ARGP1 from PMID:9756920).
+- Human DGAT1 was originally described as "ACAT-related gene product 1 (ARGP1)": [source: PMID:9756920 "ARGP1, unlike any other member of this multigene family, possesses a predicted diacylglycerol binding motif suggesting that it may perform the last acylation in triglyceride biosynthesis."]
 
 ## Structure (2020 cryo-EM)
 
 Two Nature 2020 cryo-EM structures established the mechanism, topology, and oligomeric state:
-- [PMID:32433610 "Each DGAT1 protomer has \nnine transmembrane helices, TM1–9"] and the MBOAT fold "forms a hollow chamber in the membrane that encloses highly conserved catalytic residues."
+- [source: PMID:32433610 "Each DGAT1 protomer has nine transmembrane helices"] and the MBOAT fold "forms a hollow chamber in the membrane that encloses highly conserved catalytic residues."
 - Active site His415 (and Glu416): [PMID:32433610 "Mutations to active site residues, His415 and Glu416, abolish the enzymatic activities"].
-- Oligomeric state: [PMID:32433610 "DGAT1 can exist as either a homodimer or a homotetramer and the \ntwo forms have similar enzymatic activity."] Basis for the IPI GO:0042802 identical protein binding annotations (self-interaction, homo-oligomer).
+- Oligomeric state: [source: PMID:32433610 "DGAT1 can exist as either a homodimer or a homotetramer and the two forms have similar enzymatic activity."] Basis for the IPI GO:0042802 identical protein binding annotations (self-interaction, homo-oligomer).
 - [PMID:32433611 "DGAT1 has a broader acyl-acceptor substrate specificity"] than DGAT2 — the molecular basis for DGAT1's secondary acyltransferase activities.
 
 ## Broad acyl-acceptor specificity (secondary activities — real but non-core)
 
 DGAT1 esterifies acceptors beyond DAG. These are genuine biochemical activities but are NOT the defining/core physiological function (TAG synthesis):
 
-- **Retinol -> retinyl ester** (ARAT; EC 2.3.1.76, GO:0050252): [PMID:16214399 "DGAT1 appears to have the highest specific activity"] among TAG-synthesis enzymes for the ARAT reaction; "approximately 64% of total retinyl ester formation occurs via \nDGAT1/ARAT" in Caco-2 cells. In skin, DGAT1 is the major ARAT maintaining retinoid homeostasis (UniProt FUNCTION).
+- **Retinol -> retinyl ester** (ARAT; EC 2.3.1.76, GO:0050252): [PMID:16214399 "DGAT1 appears to have the highest specific activity"] among TAG-synthesis enzymes for the ARAT reaction; "approximately 64% of total retinyl ester formation occurs via DGAT1/ARAT" in Caco-2 cells. In skin, DGAT1 is the major ARAT maintaining retinoid homeostasis (UniProt FUNCTION).
 - **Monoacylglycerol acyltransferase (MGAT)** — 2-acylglycerol O-acyltransferase activity (GO:0003846, Rhea:37911/38071). UniProt: "acyl CoA:monoacylglycerol acyltransferase (MGAT)" activity.
 - **Long-chain-alcohol O-fatty-acyltransferase / wax synthase** (GO:0047196, Rhea:38167/38171) — "wax monoester and wax diester synthases (By similarity)".
-- **Ether-lipid (monoalkylglycerol) acylation**: [PMID:28420705 "DGAT1 is the predominant enzyme responsible for the \nintracellular synthesis of MADAG in this model system"] — DGAT1 uses 1-monoalkylglycerol as an acyl acceptor to make monoalkyl-monoacylglycerol/monoalkyl-diacylglycerol. Supports GO:0006640 monoacylglycerol biosynthetic process (IDA).
+- **Ether-lipid (monoalkylglycerol) acylation**: [source: PMID:28420705 "DGAT1 is the predominant enzyme responsible for the intracellular synthesis of MADAG in this model system"] — DGAT1 uses 1-monoalkylglycerol as an acyl acceptor to make monoalkyl-monoacylglycerol/monoalkyl-diacylglycerol. Supports GO:0006640 monoacylglycerol biosynthetic process (IDA).
 
 ## Localization
 
@@ -33,10 +33,10 @@ Endoplasmic reticulum membrane, multi-pass. [file:human/DGAT1/DGAT1-uniprot.txt 
 
 ## Physiology / disease
 
-- Essential for **intestinal dietary fat absorption** ([PMID:32433610 "its \nactivity is essential for dietary fat absorption"]); expressed highly in small-intestine epithelium (UniProt; HPA "Tissue enhanced (intestine)").
-- Liver fat storage; mammary/milk fat; may contribute to **VLDL assembly** ([PMID:15308631 "Overexpression of human DGAT1 in rat hepatoma McA-RH7777 cells resulted in \nincreased synthesis, cellular accumulation, and secretion of TG."] — this is overexpression, not a physiological requirement; supports IMP GO:0034379 VLDL particle assembly and GO:0006869 lipid transport, but note the effect is via TG loading, upstream/positive-effect qualifier).
+- Essential for **intestinal dietary fat absorption** ([source: PMID:32433610 "its activity is essential for dietary fat absorption"]); expressed highly in small-intestine epithelium (UniProt; HPA "Tissue enhanced (intestine)").
+- Liver fat storage; mammary/milk fat; may contribute to **VLDL assembly** ([source: PMID:15308631 "Overexpression of human DGAT1 in rat hepatoma McA-RH7777 cells resulted in increased synthesis, cellular accumulation, and secretion of TG."] — this is overexpression, not a physiological requirement; supports IMP GO:0034379 VLDL particle assembly and GO:0006869 lipid transport, but note the effect is via TG loading, upstream/positive-effect qualifier).
 - **DIAR7** (diarrhea 7, protein-losing enteropathy type; MIM 615863): biallelic loss-of-function causes a congenital diarrheal disorder (UniProt DISEASE; PubMed:23114594, 30237576).
-- Host factor for HCV: DGAT1 recruits HCV core/NS5A to lipid droplets ([PMID:23420847 "DGAT1 forms a complex with NS5A and core and facilitates the interaction between both \nviral proteins."]) — basis for the GO:0005515 protein binding (IPI) annotation (interaction with viral NS5A PRO_0000045602 of Q99IB8). Not a core cellular function; keep as protein-binding evidence only.
+- Host factor for HCV: DGAT1 recruits HCV core/NS5A to lipid droplets ([source: PMID:23420847 "DGAT1 forms a complex with NS5A and core and facilitates the interaction between both viral proteins."]) — basis for the GO:0005515 protein binding (IPI) annotation (interaction with viral NS5A PRO_0000045602 of Q99IB8). Not a core cellular function; keep as protein-binding evidence only.
 
 ## Annotations attributed to papers about other enzymes (do NOT remove — experimental)
 

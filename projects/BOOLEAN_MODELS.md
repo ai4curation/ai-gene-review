@@ -2,6 +2,7 @@
 title: "Boolean models: modules as executable logic"
 maturity: SCOPING
 tags: [PIPELINE]
+collections: [MODELS]
 species: [human]
 autolink_gene_symbols: false
 manifest:
@@ -9,6 +10,7 @@ manifest:
     - href: https://claude.ai/artifact/RvU9kSUAsvoz17LfaKWAXw
       title: Executable modules brief
       description: AI generated
+index_group: CROSS_CUTTING
 ---
 
 # Boolean models

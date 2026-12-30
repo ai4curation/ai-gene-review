@@ -27,3 +27,48 @@ LRIG1 can act as a tumor suppressor in defined settings, but a universal human t
 ## Curation implications
 
 The defensible core is that membrane LRIG1 restrains multiple receptor tyrosine kinase pathways through receptor- and context-dependent mechanisms, including c-Cbl-linked ERBB ubiquitination/degradation, CBL-independent MET destabilization, and inhibition of RET activation. Ectodomain shedding adds a soluble, non-cell-autonomous mode of EGF-pathway inhibition. Generic protein-binding annotations do not express these mechanisms, and screen interactions should remain non-core unless functionally resolved.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+Re-review, three substantive changes.
+
+**The signaling-receptor row was wrong to remove.** PMID:38758807 identifies LRIG1 as the
+receptor for the checkpoint ligand VISTA: the ectodomain is required for binding
+[PMID:38758807 "Deleting the LRIG1 ECD significantly diminished the luminescence signal"]
+and the cytoplasmic tail for the output
+[PMID:38758807 "the cytoplasmic domain of LRIG1 is required for its inhibitory function when engaging VISTA"].
+That is receiving a signal and transmitting it, so GO:0038023 is now KEEP_AS_NON_CORE
+rather than REMOVE. The node placement is still poor (family root of PTHR24373, six
+paralogous receptor seeds) and the move belongs in the family review, not in deleting a
+true claim. PMID:40883589 reports the same axis in gut epithelium.
+
+**BMP signalling was missing entirely.** LRIG1 binds BMP type I and type II receptors
+[PMID:20502686 "SMA-10 and LRIG1 physically interact with BMP type I and type II receptors"],
+most strongly ALK6
+[PMID:20502686 "We found that LRIG1 interacted strongly with type I receptor ALK6"], and
+also TGF-beta receptors and the TGF-beta1 ligand
+[PMID:38987622 "LRIG1 interacts with TGFβRI and TGFβRII, as well as with TGFβ1 ligand"].
+Functionally it rescues the BMP defect of LRIG-null fibroblasts
+[PMID:33469151 "expression of LRIG1 or LRIG3 but not by expression of LRIG2"] and enhances
+BMP2/BMP4 responses [PMID:37603563 "expression of LRIG1, LRIG2, and LRIG3 enhanced the induction of Id1 when the cells were stimulated with BMP2 or BMP4"].
+Added as NEW rows on GO:0070700 and GO:0030513 and as a third core function. This brings
+the human gene into line with the worm ortholog review, which already carries GO:0030513.
+The direction is ligand-specific: GDF7 is suppressed by LRIG1 and enhanced by LRIG3.
+
+**Protein-binding policy.** Both LRIG3-partner GO:0005515 rows moved from
+MARK_AS_OVER_ANNOTATED to REMOVE. The relationship itself is now better recorded by
+PMID:42674110 [PMID:42674110 "LRIG3 and LRIG1 oppose one another to balance EGFR signaling"].
+
+### Review response (PR 9264)
+
+The `GO:0070700` row is coded ISO from mouse Lrig1, not IDA: the direct binding assays
+used overexpressed mouse LRIG1 in mouse N2a cells
+[PMID:38987622 "LRIG1 interacts directly with TGFβRI, TGFβRII, BMPRI and TGFβ1 in vitro."],
+and PMID:20502686 names no species for its constructs ("the mammalian ortholog LRIG1 and
+mammalian BMP receptors"), though its Figure 2 diagrams the human proteins. The TGF-beta
+receptor terms that the worm ortholog carries are deliberately not asserted here: the two
+studies disagree on whether the TGF-beta branch is LRIG-dependent at all
+[PMID:33469151 "receptor tyrosine kinase (RTK) signaling appeared unaltered in Lrig-null cells"]
+versus impaired TGF-beta activation in LRIG1-null neural stem cells. The `GO:0038023` row
+stays KEEP_AS_NON_CORE rather than MODIFY to `GO:0004888`: the deeper term would need this
+row's own evidence, and this row is an IBA from a pan-LRR-receptor root.

@@ -102,6 +102,9 @@ the existing reviews that violate it have been fixed.
 | [ACCEPT, KEEP_AS_NON_CORE], negated_1 | ANCESTOR_OF | [ACCEPT, KEEP_AS_NON_CORE, NEW, TOO_GENERAL] | WARNING | a kept NOT row is on an ancestor of a kept positive term |
 | TOO_GENERAL | ANCESTOR_OF | ACCEPT | OK | the TOO_GENERAL term is more general than an ACCEPTed term |
 | TOO_GENERAL | ANCESTOR_OF | KEEP_AS_NON_CORE | OK | the TOO_GENERAL term is more general than a kept term |
+| REMOVE | ANCESTOR_OF | [ACCEPT, KEEP_AS_NON_CORE, NEW, TOO_GENERAL] | WARNING | a REMOVEd term is an ancestor of a term the review keeps |
+| REMOVE (term_1 exactly GO:0005515) | ANCESTOR_OF | [ACCEPT, KEEP_AS_NON_CORE, NEW, TOO_GENERAL] | OK | exception: protein binding is tracked by its own policy |
+| REMOVE (term_1 exactly a root: GO:0003674, GO:0008150, GO:0005575) | ANCESTOR_OF | [ACCEPT, KEEP_AS_NON_CORE, NEW, TOO_GENERAL] | OK | exception: ND root rows are judged by the ND policy (`nd_policy`), not by ancestry |
 
 When it was introduced, the ACCEPT/REMOVE rule fired on 35 reviews (325 row pairs; the
 REMOVEd rows are mostly TAS, IDA, IMP and IPI); with the protein binding exception,
@@ -110,6 +113,19 @@ RGA, WUS, Akt1), and its ancestor form on 11 reviews (22 row pairs; e.g. ARL6 NO
 `cilium` vs `axoneme`, DNM1L NOT `endoplasmic reticulum` vs `endoplasmic reticulum
 membrane`, APP NOT `dendrite` vs `dendritic spine`). All stay WARNINGs until those are
 fixed, then can become ERRORs.
+
+The REMOVE-on-ancestor rule first fired on 304 REMOVE rows in 209 reviews. Exempting
+ND root-term rows and making hierarchical rules respect qualifiers left 210 rows in
+136 reviews. The 124 rows whose broad term was plainly true (redundant, removed for
+one row's weak evidence, or `cytoplasm`/`membrane` read as cytosol or integral
+membrane) were then changed to TOO_GENERAL, or to the action already on another row for
+the same term. By the second batch, 47 rows in 43 reviews were still flagged on main;
+the rest had been re-curated by other PRs or dropped by GOA and GO refreshes in between.
+That batch fixed 15 more rows in 13 reviews. The rest are judgement cases and stay WARNINGs:
+ontology placements a review disputes (some GO edges look wrong, such as microtubule
+motor activity under an isomerase term), pseudoenzymes, genuine biological disputes, and
+rows on GO:0061753, which GOA's ontology now marks obsolete but the local GO release
+used for validation does not.
 
 ### Hierarchical rules and the ontology
 
@@ -131,8 +147,42 @@ REMOVE rows that cite a different reference: REMOVE is a judgment on the claim,
 whatever paper the row cites. Until the reviews it flags are fixed and the old check is
 narrowed or retired, an unexempted ACCEPT/REMOVE pair is reported by both.
 
+The older warning also sets aside a **relation-only MODIFY**: a MODIFY row whose only
+`proposed_replacement_terms` entry is the row's own term. That row keeps the term and
+corrects the gene-product-to-term relation, typically GOA `enables` on a complex-level
+activity that a subunit only `contributes_to` (SDHB, the *E. coli* `nuo*` subunits, and
+Rhea-derived rows on heteromeric enzymes). It therefore agrees with ACCEPT,
+KEEP_AS_NON_CORE and NEW rows on the same term and is not compared with them. When
+another row on the term doubts it (REMOVE, MARK_AS_OVER_ANNOTATED, TOO_GENERAL,
+UNDECIDED, or a MODIFY to a different term), the relation-only row rejoins the
+comparison under its own label, `MODIFY (relation only)`, so the conflict is reported
+even against a MODIFY that moves another row off the term. The older warning's other
+exemptions still apply after it rejoins: a REMOVE anchored to a reference that no kept row
+cites, and a term whose rows are all IPI with distinct references, are not reported.
+
 ### Known limitations
 
+- The older `inconsistent_review_actions` warning compares action names only. Two MODIFY
+  rows on one term never conflict, even when they replace it with different terms
+  (`MODIFY -> A` beside `MODIFY -> B`). The one exception is the relation-only MODIFY,
+  which is compared under its own label (see above).
+- Hierarchical rules compare rows only when the specific row's qualifier carries up to
+  the general row's (`located_in` a part is `located_in` the whole but not
+  `is_active_in` it; `contributes_to` does not entail `enables`). A row with no
+  `qualifier` is assumed to match, so older reviews that omit it can raise false
+  conflicts. The directional `acts_upstream_of_*_effect` variants carry up to
+  `acts_upstream_of`/`acts_upstream_of_or_within`; `enables` does not carry to
+  `contributes_to`, which GO reserves for activity performed only as part of a complex.
+- That comparison still uses the `acts_upstream_of*` qualifiers, which reviewers are told to
+  ignore (CLAUDE.md). A specific `acts_upstream_of_or_within` row beside a general
+  `involved_in` row is therefore never compared, so a real conflict there goes unreported.
+- Same-term rules do not look at qualifiers yet, so `ACCEPT located_in X` beside
+  `REMOVE is_active_in X` is still reported.
+- `action_2` of the REMOVE-on-ancestor rule leaves out MODIFY: a MODIFY row's own term
+  may be the reason it is modified, and its replacement terms are not in the relation
+  graph (below).
+- The ND root-term exception is keyed on the three root terms, not on the ND evidence
+  code; in practice root rows are ND.
 - The pair rules compare each row's own `term.id`. MODIFY `proposed_replacement_terms`
   are not yet part of the relation graph, so a replacement term never takes part in a
   pair conflict. (The TOO_GENERAL precondition below does count them.)
@@ -161,6 +211,10 @@ groups), MARK_AS_OVER_ANNOTATED + REMOVE (44), NEW + REMOVE (14).
 more specific term asserted elsewhere in the same review already entails it:
 `hydrolase activity` beside an accepted `metalloendopeptidase activity`, or `membrane`
 beside an accepted `endoplasmic reticulum membrane`.
+
+Root-term ND rows are the exception: an ND is a statement about the literature, not a
+broad term subsumed by a specific one, so `TOO_GENERAL` is never used for it (the
+`nd_policy` check warns; see `projects/NO_DATA.md`).
 
 It judges the term, not the row's evidence, which is weighed separately, and it never
 means the claim is false. How it differs from the other actions:

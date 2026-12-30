@@ -94,3 +94,11 @@ from the UniProt record (`NUP98-uniprot.txt`) and the cached publications in
 - NEW: mRNA export from nucleus (GO:0006406); protein autoprocessing (GO:0016540; the
   C-terminal autoproteolytic domain cleaves its own precursor — the autoprocessing case
   explicitly allowed under proteolysis-type process terms).
+
+
+## Batch I IBA distance curation (2026-12)
+
+- Added existing `NUP98-phylo.yaml` (`PTHR23198`, 7 IBA rows on Eukaryota speciation node `PTN000574450`) to `references` and promoted `NUP98-ai-review.yaml` from `DRAFT` to `COMPLETE`.
+- **`GO:0000973` (`post-transcriptional tethering of RNA polymerase II gene DNA at nuclear periphery`, `R2` Tier 5)**: changed `KEEP_AS_NON_CORE` -> `MARK_AS_OVER_ANNOTATED` (`PROPAGATION_BAD`: `COMPARTMENT_OR_COMPLEX_MISMATCH`, `FUNCTIONAL_DIVERGENCE`). Both seeds (`SGD:S000001551` `NUP100` and `SGD:S000003060` `NUP145`) sit inside a 7-leaf Saccharomycetaceae duplication node (`PTN008382699`, 10 steps below `PTN000574450`) outside human `NUP98` (`22%` identity); metazoan Nup98 regulates inducible/DHX9-target chromatin dynamically in the nucleoplasm and intranuclear GLFG bodies (`PMID:28221134`) rather than tethering Pol II gene DNA at the nuclear periphery.
+- **`GO:0034398` (`telomere tethering at nuclear periphery`, `R1` Tier 5)**: retained `MARK_AS_OVER_ANNOTATED`, added verbatim `NUP98-phylo.yaml` tree evidence (`SGD:S000003060` 12 steps below `PTN000574450`), and resolved `propagation_review` (`UNRESOLVED` -> `PROPAGATION_BAD`: `LINEAGE_OR_TAXON_MISMATCH`, `FUNCTIONAL_DIVERGENCE`).
+- **`GO:0044614` (`nuclear pore cytoplasmic filaments`, `R1` Tier 5 from `SGD:S000004650` `NUP116`)**: retained `KEEP_AS_NON_CORE` (`NO_FAILURE_NON_CORE`) because vertebrate Nup98 docks onto the cytoplasmic-filament NUP88/NUP214 subcomplex (`PMID:30543681`; `NUP98-uniprot.txt` `CC:SUBUNIT`) in addition to its predominant nucleoplasmic/central-channel pools.

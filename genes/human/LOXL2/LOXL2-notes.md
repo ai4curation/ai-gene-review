@@ -29,7 +29,7 @@ The reliable core localization is the secretory pathway and extracellular matrix
 
 - Secreted recombinant human LOXL2 and ECM activity are supported by PMID:23319596 and PMID:21835952.
 - Nuclear/cytoplasmic LOXL2 was detected by tumor immunohistochemistry, but this does not demonstrate nuclear catalysis: [PMID:22204712, "The protein manifested decreased nuclear expression and increased cytoplasmic expression."]
-- Endoplasmic-reticulum accumulation was induced by LOXL2 overexpression in carcinoma cells: [PMID:28332555, "We demonstrate that overexpression of LOXL2 promotes its accumulation in the Endoplasmic Reticulum (ER), inducing ER stress and activating the IRE1-XBP1 signalling pathway of the ER-stress response."] It is a maturation/overexpression context rather than the mature extracellular enzyme's terminal site of action.
+- Endoplasmic-reticulum accumulation was induced by LOXL2 overexpression in carcinoma cells: [source: PMID:28332555 "overexpression of LOXL2 promotes its accumulation in the Endoplasmic Reticulum where it interacts with HSPA5 leading to activation of the IRE1-XBP1 signalling pathway of the ER-stress response."] It is a maturation/overexpression context rather than the mature extracellular enzyme's terminal site of action.
 - The UniProt chromosome/chromatin localization currently cites PMID:27735137, which belongs to the disputed H3K4me3 evidence chain described below. It should not be treated as secure catalytic localization.
 
 ## Retraction and disputed H3K4me3 oxidation
@@ -49,3 +49,19 @@ Reported partners include SNAI1, MARCKSL1, vimentin, collagen IV, fibronectin, a
 ## Human versus ortholog evidence
 
 Human recombinant protein establishes catalytic activity, structural chemistry, and several interactions. Physiological angiogenesis evidence in PMID:21835952 combines endothelial-cell assays with zebrafish knockdown, while inhibitor phenotypes in PMID:20818376 use xenograft and fibrosis models. These ortholog/model results support conserved biology but do not by themselves demonstrate the identical tissue-specific mechanism in healthy humans.
+
+## 2026-11-05 ORGANELLES ER batch 3 (endoplasmic reticulum rows)
+
+Rows: GO:0005783 IEA (GO_REF:0000044, SL-0095) and IDA (PMID:28332555); no ER sub-compartment row.
+
+- The UniProt ER line is curated from PMID:28332555 (ECO:0000269). Full text read:
+  endogenous LOXL2 in MDA-MB-231 and Hs578T cells "co-fractionated mainly with Calnexin
+  in the lineal Optiprep gradients (Fig. 1a,b) and immunofluorescence analysis confirmed
+  LOXL2 co-localization with Calnexin-positive ER structures in both cell lines"
+  [PMID:28332555]. A minor Golgi pool is read as "LOXL2 leaving the ER", and the authors
+  hypothesize that the ER pool is "accumulated precursor forms of LOXL2 waiting for
+  departure from the ER" [PMID:28332555].
+- Sequence: signal peptide 1-25, no TM, C-terminus ...SGLLNNQLSPQ (no KDEL-like motif).
+- Outcome: both rows stay KEEP_AS_NON_CORE, with rewritten reasons (the old "overexpression-induced"
+  wording was inaccurate; the endogenous protein was shown). Transit pool with direct
+  evidence on the gene in native cells (ADIPOQ, GBA1 precedent). No ER lumen row.

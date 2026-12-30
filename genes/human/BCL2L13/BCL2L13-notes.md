@@ -22,7 +22,7 @@ best-established, distinct activities reported in the literature are:
    UniProt/Ensembl GOA also carries GO:0000423 mitophagy (IEA:Ensembl) and GO:0007005 mitochondrion
    organization (IEA:Ensembl), reflecting this role, though these specific terms are not in the
    seeded existing_annotations set.
-   [file:human/BCL2L13/BCL2L13-uniprot.txt "GO:0000423; P:mitophagy; IEA:Ensembl."]
+   [file:human/BCL2L13/BCL2L13-uniprot.txt: GO:0000423; P:mitophagy; IEA:Ensembl.]
 
 2. **Apoptosis (original characterization)** — Bcl-rambo was first described as a pro-apoptotic
    BCL-2 homolog whose cell-death activity is induced by its membrane-anchored C-terminal domain
@@ -123,9 +123,7 @@ verbatim supporting_text).
   ER-mitochondria Ca2+ homeostasis in skeletal muscle. Knockdown alters cytosolic Ca2+ release and
   mitochondrial Ca2+ uptake without changing the NUMBER of ER-mito contacts (a functional, not
   structural, contact-site effect); Bcl2l13-KO zebrafish show impaired muscle structure/function and
-  decreased mitochondrial complex activity. [PMID:39175772 "BCL2L13 at mitochondria, ER, and
-  mitochondria-associated membranes... knockdown of BCL2L13 in C2C12 cells changes cytosolic Ca release
-  and mitochondrial Ca uptake"] (Grepper 2024, iScience). This is a genuinely new functional context
+  decreased mitochondrial complex activity. [source: PMID:39175772 "knockdown of BCL2L13 in C2C12 cells changes cytosolic Ca2+ release and mitochondrial Ca2+ uptake."] (Grepper 2024, iScience). This is a genuinely new functional context
   (Ca2+ homeostasis at MAMs) not in the existing review.
 
 - NEW (disease / context-dependent fission wiring): In glioblastoma, BCL2L13 is upregulated and

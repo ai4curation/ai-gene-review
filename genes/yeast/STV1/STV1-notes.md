@@ -1,0 +1,25 @@
+# Research Notes: *Saccharomyces cerevisiae* `STV1` (`UniProtKB:P37296`, `SGD:S000004658`)
+
+## 1. Gene Identity & Family Placement (`PANTHER:PTHR11629:SF59`)
+- **Gene / ORF**: `STV1` (*Similar To VPH1*, `YMR054W`, `SGD:S000004658`), encoding the 890-residue (`UniProtKB:P37296`, `sv=2`) Golgi and endosomal isoform of the membrane-embedded `V0` stator `a` subunit of the yeast rotary vacuolar H+-ATPase (`V-ATPase`) [PMID:7514599].
+- **Fungal Paralog Divergence**: Derived from the Saccharomycotina gene duplication (`PTN000179659`) alongside vacuolar `VPH1` (`UniProtKB:P32563`, `PTHR11629:SF63`; 54–55% amino acid identity). Expressed at ~50-fold lower cellular abundance (~1,084 vs ~55,714 molecules/cell) than `Vph1p` in log-phase yeast [PMID:7514599; `STV1-uniprot.txt`].
+
+## 2. Structural & Catalytic Proton-Channel Properties
+- **Cryo-EM Architecture**: Cryo-EM structures of purified `Stv1-V-ATPase` and `Stv1-V0` complexes (`PMID:30910982`) show a conserved 8-TM proton-conducting stator bundle (`aCT`) and cytosolic `aNT` scaffold, with lower lipid-dependent ATPase turnover and weaker `V1` retention during detergent purification than `Vph1-V-ATPase`, as well as a ~4-fold lower H+/ATP coupling ratio in isolated vesicles and absence of glucose-depletion-triggered `V1`-`V0` dissociation at steady state in the Golgi [PMID:11278748; PMID:11592965; PMID:30910982].
+- **Conserved Catalytic Proton-Pathway Residues on `UniProtKB:P37296` (`sv=2`)**:
+  - **`Arg795`** (TM7, aligned to `Vph1p Arg735` at `PANTHER:PTHR11629#tm7_stator_arginine`): strictly conserved essential stator guanidinium residue opposite rotating `c`-ring glutamates.
+  - **`Glu852`** (TM8, aligned to `Vph1p Glu789` at `PANTHER:PTHR11629#tm8_luminal_glutamate`): conserved luminal proton-exit half-channel carboxylate.
+
+## 3. Golgi/Endosomal Sorting (`W83KY`) & `PI(4)P` Recognition (`Lys84`)
+- **Steady-State Late-Golgi Residency & Endosome-to-Golgi Retrograde Cycling**: At endogenous single-copy levels, `Stv1p` resides in the late/*trans*-Golgi membrane (`GO:0000139`, `GO:0005794`) and cycles continuously through prevacuolar late endosomes (`GO:0005770`, `GO:0010008`) back to the Golgi; `Stv1p` reaches the vacuolar membrane ONLY when overexpressed or when its retrograde retrieval machinery (`W83KY`, `PI(4)P`, or retromer) is disrupted [PMID:7514599; PMID:11592965; PMID:22496448; PMID:28720663].
+- **`W83KY` Sorting Signal & Direct `PI(4)P` Binding**:
+  - Random and targeted mutagenesis in `Stv1-NT` identified the tripeptide **`W83KY`** (`Trp83`, `Lys84`, `Tyr85` on `UniProtKB:P37296` `sv=2`; `PANTHER:PTHR11629#stv1_wky_golgi_sorting_motif`) as necessary and sufficient in ancestral `Anc.Stv1` for Golgi/endosomal retention [PMID:22496448].
+  - Banerjee & Kane 2017 (`PMID:28720663`) demonstrated direct binding of `Stv1-NT` to Golgi-enriched **`PI(4)P`** (`GO:0070273`) in vitro and `Pik1`-generated `PI(4)P`-dependent Golgi localization in vivo, abolished by the **`K84A`** substitution (`Lys84Ala`) within `W83KY`.
+- **Over-Propagated PAINT IBA on `GO:0000329` (`fungal-type vacuole membrane`)**:
+  - PAINT placed `GO:0000329` at Fungi speciation node `PTN000908025` above the Saccharomycotina `VPH1`/`STV1` duplication (`PTN000179659`) solely from vacuolar `SF63` seeds (`VPH1` and *Candida albicans* `VPH1`). Because endogenous `Stv1p` (`SF59`) is actively retrieved to the Golgi/endosome and excluded from the vacuolar membrane, `GO:0000329` IBA is **`REMOVE`**d with `propagation_review` (`PROPAGATION_BAD`, `FUNCTIONAL_DIVERGENCE`, `COMPARTMENT_OR_COMPLEX_MISMATCH`).
+- **Compensatory Vacuolar Acidification (`GO:0007035`)**:
+  - High-copy `STV1` or endogenous `Stv1p` spillover in `vph1Δ` cells partially acidifies the vacuole and suppresses the `Vma-` growth arrest of `vph1Δ` (`PMID:7514599`, `PMID:11278748`, `PMID:11948198`), whereas physiological endogenous `Stv1p` acidifies the Golgi (`GO:0061795`) and endosomal (`GO:0048388`) lumens; all four `GO:0007035` rows are therefore retained consistently as **`KEEP_AS_NON_CORE`**.
+
+## 4. Audit of SGD MOD Description (`STV1-deep-research-sgd.md`, `SGD:S000004658`)
+- **Confirmed `WRONG_STATEMENT` Defect**: The final clause of `STV1-deep-research-sgd.md` states `"targeted to vacuole via AP-3 pathway"`. This is **false**: endogenous `Stv1p` is NOT targeted to the vacuole (via AP-3 or any vacuolar biosynthetic pathway), but localizes at steady state to the late Golgi and cycles between prevacuolar endosomes and the Golgi via its `W83KY` retrograde signal and `PI(4)P` interaction, escaping to the vacuole only upon overexpression or retrieval-motif mutation (`PMID:7514599`, `PMID:11592965`, `PMID:22496448`, `PMID:28720663`).
+- **Confirmed `MISSING_STATEMENT` Defect**: Omits the `W83KY` Golgi/endosomal retention signal (`PMID:22496448`), `Lys84` essentiality for `PI(4)P` binding (`PMID:28720663`), conserved TM7 stator arginine `Arg795` / lower lipid-dependent ATPase activity, and lack of glucose-depletion-induced `V1`-`V0` dissociation at steady state (`PMID:11278748`, `PMID:30910982`).

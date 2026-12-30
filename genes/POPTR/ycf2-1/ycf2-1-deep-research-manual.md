@@ -1,0 +1,11 @@
+# Ycf2 evidence across species
+
+## Transfer to cottonwood
+
+Poplar A4GYV4 and Arabidopsis P56786 belong to the Ycf2 family PTHR33078. Both entries are named Protein Ycf2, in subfamilies SF92 and SF100 respectively. The [PANTHER entries](../../../interpro/panther/PTHR33078/PTHR33078-entries.csv) identify the two accessions. The [PAINT table](../../../interpro/panther/PTHR33078/PTHR33078-paint.tsv) records gains at PTN001892652 based on Arabidopsis ATCG00860 for the Ycf2/FtsHi complex, chloroplast protein-transporting ATPase activity, and import into the stroma. QuickGO currently returns three electronic rows for poplar A4GYV4. The proposed import annotations are transfers based on the Arabidopsis and tobacco primary evidence.
+
+## Evidence for the import motor and for catalysis
+
+Kikuchi and colleagues identified the complex and traced its function to inner-envelope transport in two flowering plants. [PMID:30309901 "In this study, we have identified a 2-MD Ycf2/FtsHi complex in Arabidopsis and tobacco and demonstrated its essential role as a TIC-associated import motor in the translocation of preproteins across the inner envelope membrane of chloroplasts."] Liang and colleagues examined the Arabidopsis motor and a pea translocase–motor assembly. [PMID:39197452 "Here, we present the structures of the Ycf2-FtsHi and TIC complexes from Arabidopsis and an ultracomplex formed between them from Pisum."]
+
+The direct subunit hydrolysis experiment used the algal homolog. [PMID:35708659 "Orf2971 of Chlamydomonas was proposed to be the ortholog of Ycf2 in Arabidopsis (Kikuchi et al., 2018)."] [PMID:35708659 "We first expressed the entire C-terminal region of Orf2971 (AAA+ ATPase1+2) containing both the first AAA+ ATPase1 and the second AAA+ ATPase2 domain (Figure 7C)."] [PMID:35708659 "The rate of hydrolysis increased almost linearly with increasing concentration of the three AAA+ ATPase constructs at 2.5-mM ATP (Figure 7D)."] This identifies an intrinsic activity of the algal constructs. No comparable assay on isolated flowering-plant Ycf2 was found in these studies. The [coordinate analysis](ycf2-1-bioinformatics/RESULTS.md) separately tests which subunits contact visible ATP in the Arabidopsis model.

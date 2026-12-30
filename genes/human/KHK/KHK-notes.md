@@ -36,8 +36,7 @@ dietary fructose catabolism (fructolysis)**: fructose + ATP -> fructose-1-phosph
 ## Structure / mechanism
 
 - pfkB family of carbohydrate kinases (ribokinase-like fold). InterPro IPR034093 (KHK),
-  IPR011611 (PfkB_dom), IPR029056 (Ribokinase-like). Pfam PF00294. [file:P50053 DR / CC SIMILARITY
-  "Belongs to the carbohydrate kinase PfkB family."]
+  IPR011611 (PfkB_dom), IPR029056 (Ribokinase-like). Pfam PF00294. [source: file:human/KHK/KHK-uniprot.txt "Belongs to the carbohydrate kinase PfkB family."] (DR / CC SIMILARITY)
 - Functions as a **homodimer**; dimer interface formed by extended four-stranded beta-sheets.
   [PMID:19237742 full text, "Gel filtration and nondenaturing polyacrylamide gel electrophoresis
   ... have demonstrated that KHK is a dimer in solution."; "The KHK-A ternary-complex structure

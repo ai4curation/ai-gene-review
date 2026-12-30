@@ -58,3 +58,11 @@
   UNC-10 regulates vesicle priming, it does not transport protein cargo.
 - Behavioural terms (locomotion, mating, pumping, defecation, dauer, growth) are retained as
   non-core or flagged, being downstream of the release defect.
+
+## 2026-11-30: re-review of REMOVE actions
+
+- GO:0048790 maintenance of presynaptic active zone structure (IEA) is now MARK_AS_OVER_ANNOTATED. The row is the
+  automatic projection (GO_REF:0000108) of the GO:0098882 structural constituent row, which is kept as non-core;
+  while that row is kept, the process cannot be called unlikely. The worm data are unchanged
+  [PMID:11559854 "the ultrastructure of the presynaptic densities is normal in Rim"], and the row would fall
+  with the structural-constituent row.

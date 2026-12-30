@@ -32,11 +32,11 @@ Cfap61 knockout mice show MMAF phenotype including short, coiled, and irregular 
 
 ### OAT phenotype and additional variants (Hu et al. 2023)
 
-Biallelic CFAP61 variants (p.R552C, p.D971N, splice site, p.G556R) were found in infertile men with severe oligoasthenoteratozoospermia. H&E and electron microscopy showed MMAF, absence of central pair microtubules, and mitochondrial sheath malformation [PMID:35387802 "CFAP61 is essential for spermatogenesis and that biallelic variants lead to male infertility in humans and mice with OAT"; DOI:10.1136/jmedgenet-2021-108249].
+Biallelic CFAP61 variants (p.R552C, p.D971N, splice site, p.G556R) were found in infertile men with severe oligoasthenoteratozoospermia. H&E and electron microscopy showed MMAF, absence of central pair microtubules, and mitochondrial sheath malformation [source: PMID:35387802 "CFAP61 is essential for spermatogenesis and that biallelic CFAP61 variants lead to male infertility in humans and mice with OAT."] (DOI:10.1136/jmedgenet-2021-108249).
 
 ### Cfap91-dependent stability (Bicka et al. 2022)
 
-In Tetrahymena, loss of Cfap91 causes significant reduction of RS3-specific proteins Cfap61 and Cfap251 at the axoneme level. This demonstrates interdependency among CSC components for radial spoke stability [PMID:36552811 "the level of RS3-specific proteins, Cfap61 and Cfap251, as well as RS2-associated Cfap206, are significantly diminished in CFAP91-KO cells"; DOI:10.3390/cells11244048].
+In Tetrahymena, loss of Cfap91 causes significant reduction of RS3-specific proteins Cfap61 and Cfap251 at the axoneme level. This demonstrates interdependency among CSC components for radial spoke stability [source: PMID:36552811 "the level of RS3-specific proteins, Cfap61 and Cfap251, as well as RS2-associated Cfap206, are significantly diminished in Tetrahymena CFAP91-KO cells."] (DOI:10.3390/cells11244048).
 
 ### Proteomic identification in airway cilia (Blackburn et al. 2017)
 

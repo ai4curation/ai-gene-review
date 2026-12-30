@@ -58,7 +58,6 @@ def test_valid_reference_ids():
 
 def _finding_quote_review(
     *findings,
-    reference_flag=False,
     reference_id="PMID:12345",
 ):
     """Build a minimal review containing parent-PMID finding quotes."""
@@ -67,8 +66,6 @@ def _finding_quote_review(
         "title": "Test publication",
         "findings": list(findings),
     }
-    if reference_flag:
-        reference["full_text_unavailable"] = True
     return {
         "id": "P10592",
         "gene_symbol": "SSA2",
@@ -140,12 +137,8 @@ def test_abstract_only_undeclared_finding_mismatch_is_error(tmp_path):
     from a verified one, and 47% of the publication cache is abstract-only, so the silent
     case is common rather than marginal.
 
-    There is no longer an escape hatch, so "undeclared" in this test's name describes the
-    fixture, not a condition of the error: declaring ``full_text_unavailable: true`` gets
-    the same ERROR, which is what
-    ``test_full_text_unavailable_flag_no_longer_downgrades_mismatch`` asserts for both
-    placements of the flag. An earlier version of this docstring said the hatch was
-    "unchanged" and named two tests that assert the opposite or do not exist.
+    There is no escape hatch: findings carry no ``full_text_request``, and the retired
+    ``full_text_unavailable`` flag no longer exists in the schema.
     """
     _write_cached_publication(tmp_path, full_text_available=False)
     review_path = tmp_path / "review.yaml"
@@ -159,46 +152,6 @@ def test_abstract_only_undeclared_finding_mismatch_is_error(tmp_path):
             )
         )
     )
-
-    report = validate_gene_review(
-        review_path,
-        check_goa=False,
-        publications_dir=tmp_path / "publications",
-    )
-    quote_issues = [
-        issue
-        for issue in report.issues
-        if issue.check_type == "reference_finding_supporting_text"
-    ]
-    assert len(quote_issues) == 1
-    assert quote_issues[0].severity == ValidationSeverity.ERROR
-
-
-@pytest.mark.parametrize("flag_location", ["reference", "finding"])
-def test_full_text_unavailable_flag_no_longer_downgrades_mismatch(
-    tmp_path, flag_location
-):
-    """The escape hatch is gone: a snippet must be checkable, and a mismatch is an error.
-
-    This test previously asserted the opposite, under the name
-    ``test_full_text_unavailable_flag_downgrades_mismatch``. The flag let an author
-    silence the one signal separating a verified quote from an unverified one, by
-    asserting the very thing that made it unverifiable. It remains meaningful as metadata
-    about the cached record; it just no longer excuses a failure to match.
-    """
-    _write_cached_publication(tmp_path, full_text_available=True)
-    finding = {
-        "statement": "Full-text result.",
-        "supporting_text": "A sentence available only in uncached full text.",
-    }
-    if flag_location == "finding":
-        finding["full_text_unavailable"] = True
-    data = _finding_quote_review(
-        finding,
-        reference_flag=flag_location == "reference",
-    )
-    review_path = tmp_path / "review.yaml"
-    review_path.write_text(yaml.safe_dump(data))
 
     report = validate_gene_review(
         review_path,
@@ -261,40 +214,6 @@ def test_legacy_doi_abstract_only_undeclared_mismatch_is_error(tmp_path):
                     "supporting_text": "A sentence available only in full text.",
                 },
                 reference_id=reference_id,
-            )
-        )
-    )
-
-    report = validate_gene_review(
-        review_path,
-        check_goa=False,
-        publications_dir=tmp_path / "publications",
-    )
-    quote_issues = [
-        issue
-        for issue in report.issues
-        if issue.check_type == "reference_finding_supporting_text"
-    ]
-    assert len(quote_issues) == 1
-    assert quote_issues[0].severity == ValidationSeverity.ERROR
-
-
-def test_abstract_only_declared_finding_mismatch_is_still_an_error(tmp_path):
-    """Declaring the limitation does not make the quote checkable.
-
-    Written while the design still had an escape hatch; kept, inverted, because it is the
-    case most likely to be re-introduced by someone restoring "kindness" to the rule.
-    """
-    _write_cached_publication(tmp_path, full_text_available=False)
-    review_path = tmp_path / "review.yaml"
-    review_path.write_text(
-        yaml.safe_dump(
-            _finding_quote_review(
-                {
-                    "statement": "Full-text result.",
-                    "supporting_text": "A sentence available only in full text.",
-                    "full_text_unavailable": True,
-                }
             )
         )
     )

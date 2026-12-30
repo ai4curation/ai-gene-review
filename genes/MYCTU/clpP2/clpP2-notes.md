@@ -68,3 +68,12 @@ ClpP2 is the proteolytic subunit of the essential ClpP1P2 heterotetradecameric p
 3. Protein quality control (degradation of misfolded proteins)
 4. Regulated proteolysis of anti-sigma factors (RseA, RsdA) for stress response
 5. Essential for viability - validated drug target
+
+
+## PANTHER 19.0 IBA Phylogenetic Context Audit (2026-12-23)
+
+- Generated `clpP2-phylo.yaml` (`PTHR10381:SF26`, leaf `PTN002234379`, 214 aa, 7 steps across 2 duplications below LUCA root `PTN000043558`).
+- Restored GOA `supporting_entities` and added structured `propagation_review` + verbatim `clpP2-phylo.yaml` quotes across all 5 `IBA` rows:
+  - `GO:0009368` (`ACCEPT`, `NO_FAILURE_CORE`, 11/11 seeds, `target_in_seed_clade: true`), `GO:0006515` (`ACCEPT`, `NO_FAILURE_CORE`, 2/2 seeds, `target_in_seed_clade: true`), and `GO:0004176` (`ACCEPT`, `NO_FAILURE_CORE`, 2/2 bacterial seeds `P80244`/`P0A6G7`, `target_in_seed_clade: true`).
+  - `GO:0004252` (`ACCEPT`, `NO_FAILURE_CORE`, 3 bilaterian mitochondrial ClpP seeds `Q16740`/`FBgn0032229`/`WBGene00014172`, `target_in_seed_clade: false`) and `GO:0051117` (`ACCEPT`, `NO_FAILURE_CORE`, single *E. coli* ClpP seed `P0A6G7`, `target_in_seed_clade: false`): transfer holds because `ClpP2` retains the active Ser110-His135-Asp triad (`PMID:22286948`, `PMID:25759383`) and provides the sole AAA+ chaperone docking face on `ClpP1P2` (`PMID:25933022`).
+- Fixed hyphenated line-wrap split (`stress-responsive`) in `core_functions[0].description`.

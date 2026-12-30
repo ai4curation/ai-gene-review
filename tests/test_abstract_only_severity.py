@@ -6,9 +6,9 @@ was abstract-only, or whenever the check itself raised. Each of those made an *u
 quote indistinguishable from a *verified* one -- which is the only distinction this check
 exists to draw.
 
-There is now no downgrade path. ``full_text_unavailable`` remains meaningful as metadata
-about the cached record, but declaring that you cannot check a quote is not the same as
-checking it, so it no longer excuses a mismatch.
+There is now no downgrade path. The flag is retired (availability is worked out from the
+cache, and a quote that needs the full text carries a ``full_text_request`` on a
+``supported_by`` item); these tests keep a stray copy of it from excusing a mismatch.
 """
 
 from pathlib import Path
@@ -261,6 +261,7 @@ def test_clear_publication_caches_clears_all_three(tmp_path: Path):
         cached_record_has_no_body,
         cached_text_missing,
         clear_publication_caches,
+        reference_availability,
     )
 
     pubs = tmp_path / "publications"
@@ -269,7 +270,7 @@ def test_clear_publication_caches_clears_all_three(tmp_path: Path):
         "---\npmid: '7'\ntitle: t\nfull_text_available: false\n---\n\n# t\n\n"
         "## Abstract\n\nCached metadata for local validation.\n"
     )
-    predicates = (cached_full_text_available, cached_record_has_no_body, cached_text_missing)
+    predicates = (reference_availability, cached_record_has_no_body, cached_text_missing)
 
     assert cached_full_text_available("PMID:7", pubs) is False
     assert cached_record_has_no_body("PMID:7", pubs) is True

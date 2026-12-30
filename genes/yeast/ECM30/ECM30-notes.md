@@ -74,9 +74,7 @@ From `interpro/panther/PTHR21575/PTHR21575-entries.csv` (8 reviewed proteins, 40
    SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:14562095}. Consistent with the human
    ortholog's cytosol↔Golgi shuttling (peripheral, not integral membrane).
 2. **Cell-wall phenotype** (source of the gene name): ecm30 mutants show altered calcofluor-
-   white sensitivity and abnormal relative levels of mannose and glucose [PMID:9335584; SGD
-   description "may play a role in cell wall biosynthesis, mutants have abormal relative
-   levels of mannose and glucose"].
+   white sensitivity and abnormal relative levels of mannose and glucose [source: file:yeast/ECM30/ECM30-deep-research-sgd.md "may play a role in cell wall biosynthesis, mutants have abormal relative levels of mannose and glucose"] (SGD description) (PMID:9335584).
 3. **Gap1p (general amino acid permease) sorting and transport defects** in ecm30 mutants
    [SGD locus description, S000004428: "have Gap1p sorting and transport defects"]. This is a
    membrane-cargo intracellular-sorting phenotype (Gap1 traffics TGN → endosome → vacuole vs
@@ -185,3 +183,17 @@ S. cerevisiae target-specific experiments and a metazoan dense-core-vesicle spec
 not from target-specific loss of the broader PTN000491103 Golgi/membrane/cytosol
 ancestral assertions. No existing annotation action changed. The current GOA WITH/FROM
 supporting entities were backfilled for all IBA and UniProt SubCell rows.
+
+## ND literature-search citations (2026-11-06)
+
+- `existing_annotations[7]` GO:0003674 molecular_function (ND) cited to these notes (no
+  biochemical activity assigned; the Ubp15 complex is a binding partner only).
+- `existing_annotations[8]` GO:0008150 biological_process (ND) not cited, flagged as possibly
+  stale. These notes record that Costanzo et al. 2010 [PMID:20093466] "directly links deletion to
+  Gap1 sorting/transport defects" and that Benschop et al. 2010 [PMID:20620961] has a Results
+  section "The Ubp15-Ecm30 Ubiquitin Protease Complex Is Involved in Methionine Metabolism".
+  These are S. cerevisiae ECM30 mutant phenotypes tied to specific processes (amino acid permease
+  sorting; methionine metabolism), so the BP ND may be stale; a curator should judge whether
+  they meet the IMP bar.
+
+- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. Costanzo 2010 [PMID:20093466] is a genome-wide genetic-interaction map whose Fig. 2E follow-up (publisher PDF) shows reduced Gap1 plasma-membrane localization/activity in ecm30, par32 and ubp15 deletions, a necessity phenotype with a speculative mechanism; Benschop 2010 [PMID:20620961 "gene expression profiling of strains with deleted subunits"] is an expression change. QuickGO shows no GO annotation from either paper for any gene.

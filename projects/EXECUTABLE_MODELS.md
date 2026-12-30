@@ -2,6 +2,7 @@
 title: "Executable models: running the module knowledge base"
 maturity: IN_PROGRESS
 tags: [PIPELINE]
+collections: [MODELS]
 species: [human]
 autolink_gene_symbols: false
 manifest:
@@ -9,6 +10,7 @@ manifest:
     - href: https://claude.ai/artifact/RvU9kSUAsvoz17LfaKWAXw
       title: Executable modules brief
       description: AI generated
+index_group: CROSS_CUTTING
 ---
 
 # Executable models
@@ -118,6 +120,14 @@ JSON and recomputes the attractors whenever a box is locked.
 | [ERK cascade](../modules/erk_cascade.html) | MAPK network and cancer cell fate (Grieco 2013, BBM-070) | Boolean | external | |
 | [JAK-STAT signaling](../modules/jak_stat_signaling.html) | [JAK-STAT signaling as a Boolean network](../models/jak_stat_signaling_boolean.html) | Boolean | derived | 6, all hold |
 | [p38 cascade](../modules/p38_cascade.html) | [p38 cascade as a Boolean network](../models/p38_cascade_boolean.html) | Boolean | derived | 4, all hold |
+| [Endosomal trafficking & escape](../modules/endosomal_trafficking_routing.html) | [Endosomal Trafficking, Sorting & Cytosolic Escape (Agent-Based Cohort Model)](../models/endosomal_trafficking_abm.html) | Agent-Based | derived | 6, all hold |
+| [ASGR1/ASGR2 hepatocyte GalNAc delivery](../modules/asgr_galnac_hepatocyte_delivery.html) | [Hepatocyte ASGR1/ASGR2 GalNAc Uptake & Endosomal Escape (Agent-Based Cohort Model)](../models/asgr_galnac_delivery_abm.html) | Agent-Based | derived | 6, all hold |
+| [FcRn IgG & albumin salvage](../modules/fcrn_igg_albumin_salvage_transcytosis.html) | [Neonatal Fc Receptor (FCGRT/B2M) IgG & Albumin Salvage (Agent-Based Cohort Model)](../models/fcrn_salvage_transcytosis_abm.html) | Agent-Based | derived | 6, all hold |
+| [Retromer & SORL1 TGN retrieval](../modules/retromer_endosome_to_tgn_retrieval.html) | [Retromer (VPS35/VPS26A/VPS29) & SORL1 Endosome-to-TGN Retrieval (Agent-Based Cohort Model)](../models/retromer_retrograde_sorting_abm.html) | Agent-Based | derived | 6, all hold |
+| [LDLR endocytosis](../modules/ldl_receptor_mediated_endocytosis.html) | [LDLR Endocytosis & Cholesterol Clearance (Agent-Based Cohort Model)](../models/ldlr_endocytosis_abm.html) | Agent-Based | derived | 4, all hold |
+| [Glycerol metabolism](../modules/glycerol_metabolism.html) | [Glycerol Catabolism, Synthesis & G3P Shuttle (Constraint-Based FBA / E-Flux Model)](../models/glycerol_metabolism_fba.html) | Constraint-Based | derived | 5, all hold |
+| [Alcoholic fermentation](../modules/alcoholic_fermentation.html) | [Alcoholic Fermentation & Goldfish Anoxic Pyruvate Bypass (Constraint-Based FBA / E-Flux Model)](../models/alcoholic_fermentation_fba.html) | Constraint-Based | derived | 5, all hold |
+| [PDH bypass acetyl-CoA synthesis](../modules/pdh_bypass_acetyl_coa_synthesis.html) | [Cytosolic PDH Bypass to Nucleocytosolic Acetyl-CoA (Constraint-Based FBA / E-Flux Model)](../models/pdh_bypass_acetyl_coa_fba.html) | Constraint-Based | derived | 4, all hold |
 | [Methionine cycle](../modules/methionine_cycle.html) | Maud kinetic model (biosustain) | Kinetic | external | |
 
 The ERK scenarios encode what the curated wiring predicts: no stimulus → rest;
@@ -173,17 +183,28 @@ what the curated wiring implies; they are not a literature-validated mechanism.
    (`models/boolean/*/mapping_to_modules.yaml`). A node-level `model_associations`
    slot ([schema gaps §5](BOOLEAN_MODELS/schema_gaps.md)) would make the mapping
    visible on module pages.
-4. **Constraint-based models (GEMMs).** Metabolic modules map to reactions. A
-   derived flux model per module (or a module's reactions checked against a
-   genome-scale model's) is the next type to add. Small ones can run in the
-   browser with a JS LP solver.
-5. **Agent-based models.** Developmental modules (neuronal migration, cerebellum
-   development) are rules about cells, not molecules, and want an agent-based
-   runner like dismech's
-   [neuronal migration ABM](https://dismech.monarchinitiative.org/pages/models/neuronal_migration_abm.html),
-   whose spec + Python runner + in-browser runner + committed results layout fits
-   `executable_models` directly.
-6. **GO-CAM as a source.** A GO-CAM is a signed causal graph over activities and
+4. **Constraint-based models (FBA / pFBA / E-Flux).** Metabolic modules compile into
+   steady-state stoichiometric flux networks (`src/ai_gene_review/module_fba.py`) with
+   hierarchical gene-protein-reaction (GPR) rules derived from `variant_sets`,
+   `annotons`, and `PROTEIN_COMPLEX` `active_units` (`all_of` for multi-subunit
+   complexes, `any_of` for isozymes/paralogs). Fluxes are the exact pFBA optimum,
+   solved as a min-cost maximum flow and checked against the same LP in scipy (HiGHS)
+   and COBRApy; the in-browser FBA / E-Flux simulators (`executable_fba.html.j2`) run
+   the same algorithm (`fba_solver.js`), checked against the Python solver under Node.
+   Linking module reactions to external genome-scale reconstructions (BiGG / MetaNetX)
+   is the next extension.
+5. **Agent-based models ([ABM_TRAFFICKING](ABM_TRAFFICKING.md)).** Intracellular
+   trafficking and delivery modules ([Deliverome](DELIVEROME.md)) track a conserved
+   cohort of cargo particles partitioning across competing sorting branches (`src/ai_gene_review/module_abm.py`)
+   and render an interactive in-browser cohort simulator (`executable_abm.html.j2`).
+   Developmental modules (neuronal migration, cerebellum development) can extend the
+   same `AGENT_BASED` model type to cell-level rules like dismech's
+   [neuronal migration ABM](https://dismech.monarchinitiative.org/pages/models/neuronal_migration_abm.html).
+6. **Consolidate the code.** The translator, engine and viewer now exist twice, here
+   and in AmiGO 3's Dynamics tab. [Architecture and long-term plan](EXECUTABLE_MODELS/architecture.md)
+   sets out what depends on what, and plans one translator kept with the schema and
+   a JSON payload as the contract between translator and viewers.
+7. **GO-CAM as a source.** A GO-CAM is a signed causal graph over activities and
    can be read by the same translator. It has the same blind spot for feedback as
    uncurated modules, so its value is calibration, not a ready-made model.
 
@@ -191,22 +212,31 @@ what the curated wiring implies; they are not a literature-validated mechanism.
 
 - `src/ai_gene_review/module_boolean.py`: translation, now honouring
   `activation_logic` and removed connections.
-- `src/ai_gene_review/module_dynamics.py`: attractors, scenario checks, browser
-  payload.
+- `src/ai_gene_review/module_abm.py`: agent-based compartment & particle cohort
+  compiler, conservation-preserving simulator, scenario runner (`expected_active`,
+  `expected_inactive`, `expected_outcome_order`), and browser payload builder.
+- `src/ai_gene_review/module_fba.py`: constraint-based steady-state stoichiometric
+  FBA / pFBA / E-Flux compiler, hierarchical GPR capacity evaluator, scenario runner,
+  and browser payload builder.
+- `src/ai_gene_review/module_dynamics.py`: attractors, scenario checks (Boolean,
+  Agent-Based, and Constraint-Based), browser payload.
 - `src/ai_gene_review/render_models.py` and templates
-  `executable_model.html.j2`, `executable_model_index.html.j2`: model pages,
-  rendered with the module pages into `pages/models/`.
+  `executable_model.html.j2`, `executable_abm.html.j2`, `executable_fba.html.j2`,
+  `executable_model_index.html.j2`: model pages, rendered with the module pages
+  into `pages/models/`.
 - `src/ai_gene_review/validation/module_validator.py`:
   `validate_executable_models` (blocking).
-- `tests/test_module_dynamics.py`, `tests/test_render_models.py`.
+- `tests/test_module_dynamics.py`, `tests/test_module_abm.py`, `tests/test_module_fba.py`, `tests/test_render_models.py`.
+- `projects/EXECUTABLE_MODELS/architecture.md`: dependency layers and the
+  consolidation plan with AmiGO 3.
 
 ---
 # STATUS
 
 - [x] Schema: `activation_logic` (declarative AND/OR/NOT over regulators) on nodes and annotons
-- [x] Schema: `executable_models` with typed models, derivation, scenarios and expectations
+- [x] Schema: `executable_models` with typed models, derivation, scenarios and expectations (`expected_outcome_order`)
 - [x] Translator honours `activation_logic`; consistency checks against declared connections
-- [x] Exhaustive asynchronous attractor search, cross-checked against biodivine-aeon
+- [x] Exhaustive asynchronous attractor search, cross-checked against biodivine-aeon (a dev dependency since 2026-10-25, so the cross-checks run in CI)
 - [x] Scenario expectations checked in module validation (blocking)
 - [x] ERK cascade: derived Boolean model with six curated scenarios; BBM-070 as external model
 - [x] Methionine cycle: Maud kinetic model as external model
@@ -216,10 +246,67 @@ what the curated wiring implies; they are not a literature-validated mechanism.
 - [x] Corpus audit of multi-activator steps for `activation_logic`: generated, 40 settled by structure, 8 curated
 - [ ] Curate the 226 undecided steps in the audit
 - [ ] Node-level `model_associations` for external model variables
-- [ ] First constraint-based model type
-- [ ] First agent-based model, following the dismech layout
+- [x] First constraint-based model type (`glycerol_metabolism_fba`, `alcoholic_fermentation_fba`, and `pdh_bypass_acetyl_coa_fba`), with steady-state FBA / pFBA / E-Flux solver, hierarchical GPR bounds, in-browser simulator, and blocking scenario checks
+- [x] First agent-based models (`endosomal_trafficking_abm` and `ldlr_endocytosis_abm`), with Python + in-browser cohort simulator and blocking scenario checks
+- [ ] Payload JSON Schema and a `--json` mode for `module-to-bnet` ([architecture](EXECUTABLE_MODELS/architecture.md), Order step 3)
+- [x] Shared conformance fixtures in `models/boolean/conformance/`, checked here against the translator, the engine and biodivine-aeon ([architecture](EXECUTABLE_MODELS/architecture.md), Order step 2)
+- [ ] AmiGO 3 runs the same conformance fixtures against its translator port and JS engine
 
 # NOTES
+
+## 2026-11-04
+
+Implemented `model_type: CONSTRAINT_BASED` (`derivation: DERIVED_FROM_MODULE`) in
+`src/ai_gene_review/module_fba.py` and `src/ai_gene_review/templates/executable_fba.html.j2`,
+closing the constraint-based roadmap item. Metabolic modules compile into steady-state
+flux-balance and E-Flux models ($\mathbf{S}\mathbf{v} = \mathbf{0}$, $0 \le v_r \le u_r(\mathbf{e})$)
+where reaction upper bounds are derived from hierarchical gene-protein-reaction (GPR)
+trees (`all_of` for multi-subunit `PROTEIN_COMPLEX` `active_units` such as the heteromeric
+Carassius PDC formed by the E1α3 and E1β2 paralog products; `any_of` for `variant_sets` and isozyme annotons).
+Unlike `AGENT_BASED` trafficking models where blocking a downstream step causes upstream
+cargo accumulation, steady-state mass balance forces dead-end upstream unbranched steps
+to zero flux and reroutes flux at upstream branch points. Curated derived constraint-based
+models and scenarios were added to `glycerol_metabolism.yaml`, `alcoholic_fermentation.yaml`,
+and `pdh_bypass_acetyl_coa_synthesis.yaml`, and cross-checked against COBRApy LP in
+`tests/test_module_fba.py`.
+
+Follow-up after review: the first flux solver was a greedy water-filling heuristic that
+fell short of the LP optimum where routes reconverge; it is replaced by the exact pFBA
+optimum (maximum export, then minimum weighted L1), computed as a min-cost maximum flow
+and checked against scipy and COBRApy on every curated scenario and single-element
+knockout. Isozyme `any_of` capacity is now a sum capped at full capacity (losing a
+redundant isozyme has no effect) rather than a mean. Two curated scenarios had expected
+small flux on side branches that only the heuristic produced; exact pFBA puts no flux on
+a costlier branch while the main route has spare capacity, so their expectations now say
+so. A flow network with no entry or no exit (a closed cycle) is reported as a model
+failure rather than simulated as zero flux.
+
+## 2026-10-25
+
+Shared conformance fixtures, Order step 2 of the
+[architecture](EXECUTABLE_MODELS/architecture.md) plan. `models/boolean/conformance/`
+holds twelve cases: seven synthetic modules, each isolating one translation rule or
+dynamic behaviour (default rule, oscillation under negative feedback, bistability,
+container flattening with a GAP tier, unwired-container expansion, declared logic with
+an omitted regulator, a removal that collapses a container into one step), and slimmed frozen copies of ERK, JAK-STAT, p38, the DBL-1
+pathway and the type IV secretion apparatus. `scripts/build_boolean_conformance.py`
+writes each case's `expected.json`, and `--check` fails CI when the translator or
+engine output changes. `biodivine-aeon` is now a dev dependency: every fixture's
+attractors, with inputs free and under each scenario, match aeon's symbolic search,
+including which steps stay on, stay off or oscillate. The endosomal-trafficking and LDL
+receptor scenarios belong to agent-based models and are not part of these Boolean
+fixtures. Parity with AmiGO 3's port was re-measured at `6987a3bd0`: 574 modules, no
+differences.
+
+## 2026-10-20
+
+AmiGO 3 is adding a Dynamics tab to module pages
+([cmungall/amigo3#74](https://github.com/cmungall/amigo3/pull/74), opened today, merged
+2026-10-21). It ports this
+repository's translator, which reproduces `module-to-bnet` on all 559 translating
+modules at `924358b17`, and has its own JS engine. With two viewers, the translator
+now exists twice. [Architecture](EXECUTABLE_MODELS/architecture.md) records the
+dependency layers and the plan to make `boolean_model_payload` the contract.
 
 ## 2026-10-16
 

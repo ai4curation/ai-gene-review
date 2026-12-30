@@ -30,18 +30,18 @@ than a bulk cellular SMase:
 - Sawai et al. 1999 (PMID:10608884) showed that although SM → ceramide +
   phosphocholine occurs in vitro, in overexpressing cells "The metabolism of
   ceramide and SM was not apparently affected in overexpressing cells"
-  [PMID:10608884 "The metabolism of\nceramide and SM was not apparently affected in overexpressing cells"].
+  [source: PMID:10608884 "The metabolism of ceramide and SM was not apparently affected in overexpressing cells"].
   Instead, radiolabeling showed accumulation of 1-O-alkyl-sn-glycerol and loss
   of alkyl-acyl-PC, and both lyso-PC and lyso-PAF are good in vitro substrates;
   they concluded "the protein acts as lyso-PAF-PLC rather than lyso-PC-PLC or
   N-SMase in cells"
-  [PMID:10608884 "these results suggest that the protein acts as lyso-PAF-PLC rather than \nlyso-PC-PLC or N-SMase in cells"].
+  [source: PMID:10608884 "these results suggest that the protein acts as lyso-PAF-PLC rather than lyso-PC-PLC or N-SMase in cells"].
 - Miura et al. 2004 (PMID:14741383) showed nSMase1 (and nSMase2) hydrolyze
   sphingosylphosphocholine (SPC) efficiently under detergent-free conditions
-  [PMID:14741383 "nSMase1 and nSMase2,\nhuman neutral sphingomyelinases (SMases), are capable of hydrolyzing SPC \nefficiently under detergent-free conditions"].
+  [source: PMID:14741383 "nSMase1 and nSMase2, human neutral sphingomyelinases (SMases), are capable of hydrolyzing SPC efficiently under detergent-free conditions"].
   Substrate specificity requires a hydrogen-bond donor at C-2/sn-2 (hence SM,
   SPC, and monoradyl-glycerophosphocholine but not diradyl-GPC are substrates)
-  [PMID:14741383 "a hydrogen-bond donor at the C-2 or sn-2 \nposition in the substrate is required for recognition by the enzymes"].
+  [source: PMID:14741383 "a hydrogen-bond donor at the C-2 or sn-2 position in the substrate is required for recognition by the enzymes"].
 
 UniProt records EC 3.1.4.12 with multiple catalytic-activity reactions:
 sphingomyelin → ceramide + phosphocholine; sphingosylphosphocholine → sphingoid
@@ -145,3 +145,11 @@ assertions and supporting evidence are preserved.
 - PMID:32296183: KEEP_AS_NON_CORE -> REMOVE
 - PMID:32814053: KEEP_AS_NON_CORE -> REMOVE
 - PMID:33961781: KEEP_AS_NON_CORE -> REMOVE
+
+## 2026-11-06 ORGANELLES ER batch 4 (endoplasmic reticulum rows)
+
+- Rows: GO:0005783 IBA (GO_REF:0000033, is_active_in). No ER sub-compartment row before this check.
+- IBA check: PAINT PTN000273522 ER IBD seeds are PomBase SPBC32F12.01c (Css1) and SGD S000000821 (Isc1) (interpro/panther/PTHR16320/PTHR16320-paint.tsv).
+- Human evidence: overexpressed nSMase1 in HEK293 [PMID:10681556 "The enzyme colocalized with marker proteins of the endoplasmic reticulum and the Golgi apparatus in immunocytochemistry."] (abstract only; fetched this session); removing the TM domains kills activity [PMID:10681556 "the removal of one or both putative transmembrane domains lead to the complete loss of enzymatic activity of human nSMase1 expressed in HEK293 cells"]; endogenous phospho-nSMase1 in Jurkat [PMID:25168245 "Phosphorylated nSMase1 co-localized with the ER marker calnexin"]. The Jurkat microsomal fraction was checked only with pan-cadherin.
+- Topology: UniProt TRANSMEM 330-350 and 354-374 (ECO:0000255), "Multi-pass membrane protein".
+- Outcome: IBA stays ACCEPT (is_active_in reasonable but soft: activated form at the ER, no ER-fraction activity assay). NEW GO:0005789 ER membrane (IC, PMID:10681556) beside the root. core_functions left at the ER root.

@@ -15,9 +15,7 @@ converted to an O2-dependent **oxidase (XO)** form — reversibly by oxidation o
 sulfhydryl groups (Cys535/Cys993, Cys509/Cys1318 disulfides in oxidase form) or
 irreversibly by proteolysis. The XO form produces urate + H2O2 (EC 1.17.3.2;
 RHEA:21132), a source of superoxide/H2O2 (reactive oxygen species).
-[file:P47989 FUNCTION "Key enzyme in purine degradation. Catalyzes the oxidation of
-hypoxanthine to xanthine. Catalyzes the oxidation of xanthine to uric acid.
-Contributes to the generation of reactive oxygen species."]
+[source: file:human/XDH/XDH-uniprot.txt "Key enzyme in purine degradation. Catalyzes the oxidation of hypoxanthine to xanthine. Catalyzes the oxidation of xanthine to uric acid. Contributes to the generation of reactive oxygen species."] (FUNCTION)
 
 Localization: cytoplasm/cytosol (primary); also reported peroxisome and secreted
 (detected in milk/colostrum). [file:P47989 SUBCELLULAR LOCATION]
@@ -102,3 +100,19 @@ separate MOCS-gene disorder, NOT XDH.)
   MARK_AS_OVER_ANNOTATED per curation policy (do not REMOVE experimental IPI).
 - GO:0042803 protein homodimerization activity IPI (17301077) — XDH is a genuine
   homodimer; ACCEPT (informative and structurally supported).
+
+## 2026-11-21 ORGANELLES peroxisome/lysosome batch 1
+
+- One GO:0005777 row (IEA SL-0204). Stays MARK_AS_OVER_ANNOTATED; reason extended and a
+  UniProt CHECK source defect added.
+- Tracing: human P47989 "Peroxisome {ECO:0000250}" names no donor; mouse Q00519 is also
+  ECO:0000250; rat P22985 has "Peroxisome {ECO:0000269|PubMed:11993848}" (UniProt REST,
+  2026-11-21). PMID:11993848 (Frederiks & Vreeling-Sindelarova 2002, fetched, abstract
+  only): cerium/ferricyanide activity histochemistry, XOR and XO activity "in matrix and
+  core of peroxisomes" of rat hepatocytes.
+- Against: PMID:1619276 (Ichikawa et al. 1992, abstract): immunogold EM with antibody to
+  purified rat liver XO; label over cytosol, not over peroxisomes "including their
+  crystalloid core", consistent with biochemistry. A protein-specific readable negative
+  outweighs an activity stain. Alternative KEEP_AS_NON_CORE.
+- Pattern: the same Amsterdam enzyme-histochemistry lab supplies the rat peroxisome lines
+  for TKT (PMID:16116031) and XDH (PMID:11993848).

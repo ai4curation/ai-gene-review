@@ -20,7 +20,9 @@ Catalytic reaction (Rhea RHEA:13345, EC 2.5.1.58):
 [file:human/FNTB/FNTB-uniprot.txt CC CATALYTIC ACTIVITY].
 
 Cofactor: "Binds 1 zinc ion per subunit" — catalytic Zn2+ coordinated by the beta subunit
-(residues His297, Asp299, His362 per FT BINDING lines)
+(residues Asp297, Cys299, His362 — positions from the FT BINDING lines, identities read off
+the P49356 sequence and checked with `ai-gene-review sequence-read residues human FNTB D297
+C299 H362`; UniProt's BINDING features give the positions only)
 [file:human/FNTB/FNTB-uniprot.txt CC COFACTOR / FT BINDING 297,299,362].
 
 FPP substrate binding is mediated by the beta subunit: neither FNTA nor FNTB alone binds

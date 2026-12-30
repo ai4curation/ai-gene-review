@@ -1,7 +1,7 @@
 # GLK1 (YCL040W, P17709) notes
 
 ## Activity / specificity
-- Glucokinase EC 2.7.1.2 [UniProt:P17709 "Reaction=D-glucose + ATP = D-glucose 6-phosphate + ADP + H(+);"]; aldohexose-specific [UniProt:P17709 "isoenzyme, GLK, is specific for aldohexoses."]; monomer.
+- Glucokinase EC 2.7.1.2 [source: file:yeast/GLK1/GLK1-uniprot.txt "Reaction=D-glucose + ATP = D-glucose 6-phosphate + ADP + H(+);"]; aldohexose-specific [source: file:yeast/GLK1/GLK1-uniprot.txt "isoenzyme, GLK, is specific for aldohexoses."]; monomer.
 - hxk1 hxk2 strains (Glk1 only) grow on glucose but not fructose [PMID:6300872 "one (hxk1 hxk2) lacking both hexokinase A(P-I) and B(P-II) but containing glucokinase (and hence able to grow on glucose but not fructose)"] -> IBA fructokinase activity is wrong for Glk1.
 - Triple mutant hxk1 hxk2 glk1 is glucose-negative [PMID:6341351 "Genes complementing the glucose-negative fructose-negative Saccharomyces cerevisiae triple mutant strain (hxkl hxk2 glk1), which lacks hexokinase PI, hexokinase PII, and glucokinase, were obtained"].
 - Glycolytic flux in Glk1-dependent strains [PMID:8501032 "Glucose phosphorylation capacity is known to be in excess of glucose flux in Saccharomyces cerevisiae wild type but not in a mutant strain lacking the two hexokinases but still having glucokinase."].

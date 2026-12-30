@@ -69,7 +69,7 @@ silently assigned to another.
   human LOX-PP is an elongated, monomeric, intrinsically disordered protein, and the
   study identified many extracellular binding partners:
   [PMID:30082873, ABSTRACT, "We characterized the recombinant human propeptide by circular dichroism, dynamic light scattering, and small-angle X-ray scattering (SAXS), and showed that it is elongated, monomeric, disordered and flexible (Dmax: 11.7 nm, Rg: 3.7 nm)."]
-  [PMID:30082873, RESULTS, "We have identified 17 new partners of LOX-PP including four GAGs (chondroitin sulfate, dermatan sulfate, heparan sulfate, hyaluronan), collagen I, cross-linking and proteolytic enzymes (lysyl oxidase-like 2, transglutaminase-2, and MMP-2), one proteoglycan (fibromodulin), one matricryptin (anastellin), and the ectodomain of one membrane protein (Tumor Endothelial Marker-8 also known as anthrax receptor-1)."]
+  [source: PMID:30082873 "We have identified 17 new partners of LOX-PP including four GAGs (chondroitin sulfate, dermatan sulfate, heparan sulfate, hyaluronan), collagen I, cross-linking and proteolytic enzymes (lysyl oxidase-like 2, transglutaminase-2, and MMP-2), one proteoglycan (fibromodulin), one matricryptin (anastellin), and the ectodomain of one membrane protein (Tumor Endothelial Marker-8 also known as anthrax receptor-137)."] (RESULTS)
 - LOX-PP/RPTP-kappa and β-catenin results come from ectopic LOX-PP in lung-cancer
   cells. They describe a context-specific propeptide effect, not the catalytic
   enzyme's core extracellular function:
@@ -104,3 +104,24 @@ localization directly support that core. Released-propeptide signaling and
 overexpression-dependent nuclear localization should remain non-core and retain their
 tested-fragment and cellular-context qualifiers. Human thoracic-aortic disease supports
 physiological importance but is not itself a molecular function.
+
+## Mechanobiology Batch E pass - 2026-11-29
+
+LOX fits Batch E as a matrix-mechanics modifier. It is not a direct sensor of stretch, shear, or membrane tension; its direct function is the extracellular copper/LTQ oxidation of selected collagen and elastin lysines that produces aldehydes for covalent cross-links. The existing core `GO:0004720` protein-lysine 6-oxidase activity with `GO:0018057` peptidyl-lysine oxidation, `GO:0030199` collagen fibril organization, and `GO:0048251` elastic fiber assembly already captures that GO-level mechanism.
+
+The mechanical consequence is material remodeling of the fibrous extracellular matrix: collagen and elastin cross-links stabilize fibrils and elastic fibers, and loss of LOX activity compromises aortic-wall matrix integrity. That downstream mechanics should be represented through the cross-linking mechanism here, not by adding a generic response-to-mechanical-stimulus or fibrosis annotation to LOX.
+
+I added a stiffness-focused suggested question to separate site-resolved LOX biochemistry from the tissue-scale mechanical phenotypes that also depend on substrate abundance, LOXL paralogs, collagen/elastin composition, and remodeling by other matrix enzymes.
+
+## Regional stiffness of the newborn mouse aorta
+
+Staiculescu et al. compared the ascending and descending thoracic aorta of newborn
+Lox-null and wild-type mice by pressure myography. Both knockout segments had
+fragmented elastic laminae, disorganized smooth muscle cells, and changes in opening
+angle, circumferential stress and circumferential stretch. Only the ascending aorta
+showed increased diameter under pressure and an increased tangent modulus. Lamellar
+fragmentation was common to both segments and did not distinguish which one stiffened.
+[PMID:28550176 "Lox-/- AAs and DAs have altered opening angles, circumferential stresses, and circumferential stretch ratios; however, only Lox-/- AAs have increased pressurized diameters and tangent moduli."]
+
+The study leaves open which collagen or elastin cross-links account for regional
+differences in human aortic stiffness.

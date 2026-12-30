@@ -20,3 +20,9 @@ Key curation decisions:
   of Timeless or Period rather than Ras85D.
 - Marked a narrow set of downstream gene-expression and oncogenic
   Malpighian-tubule stem-cell readouts as over-annotated.
+
+## 2026-11-30: re-review of REMOVE actions
+
+- The two Reactome plasma-membrane rows are now ACCEPT. Reactome lists Ras85D among the participants of both
+  events, as a member of its plasma-membrane complex with the KSR scaffold [Reactome:R-DME-432535
+  "UniProt:P08646 Ras85D"], and the claim is the one accepted on the other plasma membrane rows.

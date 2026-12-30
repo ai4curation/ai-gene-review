@@ -12,7 +12,7 @@
 - Podocyte slit diaphragm localization is biologically central for CD2AP in vivo, even though several slit-diaphragm details in the current GOA set are electronically transferred. I accepted slit diaphragm/anchoring junction context because it is consistent with UniProt and the established renal disease association.
 - Neuronal axon/dendrite and synapse annotations are plausible Alzheimer/endosomal context but are not the primary evolved function of CD2AP. The RIN3 Alzheimer paper shows that RIN3 recruited BIN1 and CD2AP to early endosomes and that RIN3/CD2AP expression affected APP cleavage/trafficking in neuronal models [PMID:32552912 "RIN3 recruited BIN1(bridging integrator 1) and CD2AP (CD2 associated protein), two other AD risk factors, to early endosomes"]. I kept axon/dendrite/synapse context non-core rather than making it the defining function.
 - The tau secretion annotation from PMID:27044754 is experimental but the cached record is abstract-only and the abstract names FRMD4A rather than CD2AP. Following the project rule not to overrule curators from incomplete evidence, I marked this annotation UNDECIDED rather than removing it [PMID:27044754 "Individual silencing of ten common late-onset Alzheimer's disease risk genes"].
-- High-throughput cadhesome, exosome, AD network, and interactome annotations are useful context but not core molecular function evidence. Cadherin binding from E-cadherin proximity proteomics is over-specific for CD2AP because the paper describes a large cadhesome proximity/interactome resource rather than direct CD2AP cadherin binding [PMID:25468996 "isolate and identify 612 proteins in the vicinity of E-cadherin's cytoplasmic tail"].
+- High-throughput cadhesome, exosome, AD network, and interactome annotations are useful context but not core molecular function evidence. Cadherin binding from E-cadherin proximity proteomics is over-specific for CD2AP because the paper describes a large cadhesome proximity/interactome resource rather than direct CD2AP cadherin binding [source: PMID:25468996 "We used proximity biotinylation and quantitative proteomics to identify 561 proteins in the vicinity of the cytoplasmic tail of E-cadherin."].
 
 ## 2026-06-20 Second-Pass Review Notes
 
@@ -146,3 +146,11 @@ The proposed CP-specific inhibitor term follows the existing [CARMIL2 proposal](
 The nuclear-envelope lumen electronic row is now over-annotated at its compartmental precision. A cytoplasmic adaptor with no annotated signal peptide or transmembrane feature and perinuclear staining lacks demonstrated luminal topology; this does not establish absolute biological impossibility or invalidate the underlying microscopy. SH3-domain recognition and the broad structural-constituent assertion remain supported non-core annotations. The structural term is not restricted to polymer subunits, but junctional knockdown necessity alone does not establish its molecular mechanism. The core now records direct filament binding/capping, partner assembly and CPI-mediated CP inhibition separately. The human mutation abstract supplies an additional limited F-actin-binding anchor, and GO:0003779 to GO:0051015 is explicitly a collapse/refinement, not a new assertion. [PMID:17713465](https://pubmed.ncbi.nlm.nih.gov/17713465/).
 
 The earlier journal's unexplained “T” denotes the computational reviewer assigned the bounded source consultation, not a biological source or an experimenter. Its historical sentence remains in the unchanged prefix; the biological judgments above are grounded in the named papers. New prose here avoids repeating source-access bookkeeping for every unchanged partner.
+
+## 2026-12-12 small-GTPase BP cleanup
+
+- Replaced the `GO:0051058 negative regulation of small GTPase mediated signal transduction`
+  row from PMID:22891260 with `GO:0007043 cell-cell junction assembly`. The paper supports
+  CD2AP as a scaffold in the SH3BP1/JACOP junctional complex under the go-ontology#20864
+  option-C cleanup; CD2AP depletion inhibits actin remodeling and junction formation while reducing
+  bulk Cdc42 activity, so a blanket negative Cdc42 replacement would misstate the measured sign.

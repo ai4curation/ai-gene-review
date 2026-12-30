@@ -7,3 +7,10 @@
 - GOA ISS "L-leucine metabolic process" (GO:0006551, from S. cerevisiae ILV5) -> MODIFY to GO:0009098. The PomBase GO-CAM leucine-branch ilv5 activity also uses GO:0006551 (module notes flag this).
 - generic oxidoreductase activity -> MODIFY to GO:0004455 (as in S. cerevisiae ILV5 review).
 - S. cerevisiae Ilv5 moonlights in mtDNA nucleoid stability; no S. pombe data and no such annotation in GOA for ilv5. Not a core function here (differs from the S. cerevisiae review, which has a second core function for dsDNA binding).
+
+## 2026-12-22 PANTHER 19.0 IBA Phylogenetic Context Audit
+- Generated `ilv5-phylo.yaml` (`PANTHER:PTHR21371`, 149 leaves; `ilv5` / `UniProtKB:P78827` at leaf `PTN000483131` in `PTHR21371:SF1`, 7 steps below LUCA speciation node `PTN000483120` across 0 duplications and 1 horizontal-transfer node `PTN004540377` and 3 steps below Dikarya speciation node `PTN001085749` across 0 duplications, path lengths 1.76 / 0.29).
+- Added structured `propagation_review` (`NO_FAILURE_CORE`) and verbatim `ilv5-phylo.yaml` + `PTHR21371-review.yaml` quotes on all 3 GOA `IBA` rows:
+  - `GO:0004455` (`ketol-acid reductoisomerase activity`, `PTN000483120`, 4 seeds spanning both branches including 1:1 Ascomycota ortholog `SGD:S000004347` `ILV5` at 75% identity over 325 aligned columns): `ACCEPT` (`NO_FAILURE_CORE`).
+  - `GO:0005739` (`mitochondrion`, Dikarya node `PTN001085749`, single 1:1 Ascomycota ortholog seed `SGD:S000004347` at 75% identity, corroborated by *S. pombe* YFP localization `PMID:16823372`): `ACCEPT` (`NO_FAILURE_CORE`).
+  - `GO:0009099` (`L-valine biosynthetic process`, `PTN000483120`, single bacterial seed `UniProtKB:P05793` *E. coli* `ilvC` at 27% identity over 315 aligned columns): `ACCEPT` (`NO_FAILURE_CORE`; `SOUND` across `SF1` in `PTHR21371-review.yaml`).

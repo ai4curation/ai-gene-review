@@ -16,8 +16,7 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
   detoxifying role [UniProt; PubMed:36630448 — abstract not cached but UniProt-curated].
 
 ## Metal binding details
-- [PMID:17381088 "The apparent thermodynamics of zinc binding to the apoproteins were favorable
-  (Ka > 10^8 M-1)"] — zinc binding to apo-SOD1; structural/stability role; IDA zinc ion binding.
+- [source: PMID:17381088 "The apparent thermodynamics of zinc binding to the apoproteins were favorable (Ka > 108 M-1)"] — zinc binding to apo-SOD1; structural/stability role; IDA zinc ion binding.
 - [PMID:17008312 "the likely source of copper for assembly of cytochrome c oxidase (CcO) and
   superoxide dismutase 1 (Sod1) within the intermembrane space (IMS)"] — copper supply; supports
   copper ion binding (IDA). Note: this paper localizes Sod1 metallation to IMS, NOT matrix; the
@@ -44,8 +43,7 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
   and in the cell nucleus ... Mitochondria and secretory compartments did not label for this protein.
   ... peroxisomes showed a labeling density slightly less than that of cytoplasm"] — strongly supports
   cytosol + nucleus; argues AGAINST mitochondrion/secretory; peroxisome labeling near background.
-- Also nucleus [PMID:22496122 palmitoylation Cys-7 helps nuclear targeting; UniProt SUBCELLULAR LOCATION
-  "Nucleus {PubMed:22496122}"].
+- Also nucleus [PMID:22496122, palmitoylation Cys-7 helps nuclear targeting; UniProt SUBCELLULAR LOCATION; not found word for word in our copy: Nucleus {PubMed:22496122}].
 - A minor pool in mitochondrial intermembrane space (IMS), delivered via CCS [PMID:24026195;
   PMID:17008312]. Reactome R-HSA-3777112 SOD1 dismutation in IMS.
 - Secreted/extracellular pool: SOD1 detected extracellularly/in exosomes [PMID:9453566 blood;
@@ -69,8 +67,7 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
 - [PMID:18219391 "SOD1 is not just a catabolic enzyme, but can also directly regulate NADPH oxidase ...
   by binding Rac1 and inhibiting its GTPase activity"] — small GTPase binding (Rac1), regulation of
   GTPase activity, positive regulation of superoxide anion generation (via Nox). Real but specialized.
-- [PMID:17324120 "native ... human ... SOD1 ... activated Cn (calcineurin) ... depends on direct
-  SOD1-Cn protein interactions"] — protein phosphatase 2B (calcineurin) binding. Direct, specialized.
+- "depends on direct SOD1-Cn protein interactions occurring in vitro and in vivo." (PMID:17324120) — protein phosphatase 2B (calcineurin) binding. Direct, specialized.
 - [PMID:26643113 "α-synuclein and SOD1 physically interact ... promotes its oligomerization"] —
   protein binding (disease context).
 - [PMID:12968035] Murr1/COMMD1–Wilson disease protein paper; SOD1 IPI listed in GOA but this paper is
@@ -109,3 +106,12 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
   partners where direct (CCS chaperone binding, Rac1, calcineurin).
 - Mitochondrion (whole) and peroxisome are largely IBA/IEA over-annotations; PMID:1332049 explicitly
   found mitochondria/secretory compartments did NOT label and peroxisome ~background. Mark accordingly.
+
+## 2026-11-21 ORGANELLES peroxisome/lysosome batch 1
+
+- Correction to the entries above: PMID:1332049 does not report peroxisome labeling "near background". Its abstract says [PMID:1332049 "In human cells, peroxisomes showed a labeling density slightly less than that of cytoplasm"], i.e. human peroxisomes contain endogenous SOD1 at nearly cytosolic density (immuno-EM). PMC50347 offered no readable full text.
+- Rat donor papers traced via QuickGO (P07632): peroxisome IDA PMID:19686298 (UniProt) and lysosome IDA PMID:7096343 (CACAO); both fetched into publications/ (abstract-only).
+- Peroxisome: rat liver peroxisome proteomics found SOD1 and CCS; SOD1 has no PTS and is imported piggyback with PTS1-bearing CCS [PMID:19686298 "CCS-mediated SOD1 import into peroxisomes was abolished by deletion of the SOD domain of CCS, which is required for heterodimer formation."]. All four peroxisome rows (IBA, Ensembl IEA, IDA, ISS) moved from MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE. IBA (PTN002558033) seeds are rat Sod1 and human SOD1, both positive. is_active_in on the IBA queried (WRONG_QUALIFIER, CHECK, SUSPECTED, GO_CENTRAL): neither seed abstract measures activity in peroxisomes. No matrix row: the only import assay is co-overexpression in CHO cells.
+- Lysosome (Ensembl IEA from rat): KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED. The donor authors attribute the 2-8% lysosomal pool to autophagy of cytosolic SOD1 [PMID:7096343 "This increase in lysosomal Cu,Zn-superoxide dismutase upon fasting is consistent with what is known to occur with other soluble cytosolic proteins during autophagy."]. Cargo, not residence.
+- The same rat paper attributes the apparent mitochondrial SOD1 signal to lysosomal contamination; relevant to the mitochondrion rows in a later pass (not changed here).
+- Description now lists the peroxisomal pool.

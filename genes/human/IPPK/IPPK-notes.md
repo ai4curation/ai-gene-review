@@ -1,0 +1,9 @@
+# Human IPPK
+
+Purified human IPPK converted Ins(1,3,4,5,6)P5 to IP6 at 31 nmol/min/mg. The human gene also restored IP6 synthesis in yeast lacking Ipk1. These assays distinguish IPPK from the kinases that add diphosphate groups to IP6 downstream. [Verbsky et al., 2002](https://pubmed.ncbi.nlm.nih.gov/12084730/)
+
+IPPK also acts as a scaffold in the nucleolus. In Figure 1F of Brehm et al., IPPK pulled down TCOF1, UBF and CK2. In the Figure 4 run-on assay, excess IPPK lowered rRNA production by 72%, and kinase-inactive IPPK produced a similar reduction. The authors interpreted the effect as disruption of scaffold stoichiometry. Those experiments support regulation of Pol I transcription but do not establish the direction of an endogenous dose change in isolation. [Brehm et al., 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3613177/)
+
+The human localization study showed active nuclear import. Reactome identifies distinct nucleoplasmic and cytosolic catalyst entities. IPPK-reactome-catalysts.tsv records the reaction ID, catalyst activity DB ID and the physical entity returned by Reactome's ContentService. The Human Protein Atlas independently reports cytosol. [Localization experiment](https://pubmed.ncbi.nlm.nih.gov/17705785/) · [Nuclear reaction](https://reactome.org/content/detail/R-HSA-1855176) · [Cytosolic reaction](https://reactome.org/content/detail/R-HSA-1855179) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000127080-IPPK/subcellular)
+
+The deep-research provider was unavailable. Manual research covered human IPPK enzymology, intracellular localization and the independent nucleolar scaffolding experiment. The PMID:23203802 publication cache contains the abstract. The review quotes the cached abstract; the figure interpretation above comes from the published article.

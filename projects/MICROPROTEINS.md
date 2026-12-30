@@ -4,6 +4,7 @@ maturity: SCOPING
 tags: [BIOLOGY_DOMAIN]
 species: [human]
 genes: [STRIT1, MRLN, ERLN, SLN, PLN, MTLN, UQCC6, NBDY, MYMX, SPAAR, PIGBOS1, SMIM43, TUNAR, ASDURF, MLDHR, MARCHF6-DT, CLMB, TZMP1, SMIM1, SMIM22, APELA, SNRPGP15, PMCHL1, DPH3P1, GNG5B, SMIM26, P3R3URF, ADIG, MICOS10, SMIM3, TINCR, FBXW7-AS1, SNURF, C18orf32, C8orf17, C2orf15, KIAA0040, LINC01587, SMIM10L1, NLRP2B, SMIM45, PRAC2, SEPTIN14P20]
+index_group: MAMMAL
 ---
 
 # Microproteins (sORF-encoded peptides)
@@ -25,7 +26,7 @@ The thousands of Ribo-seq ORFs outside Swiss-Prot have essentially no GO.
 "Microprotein" (also micropeptide, SEP — sORF-encoded peptide) conventionally
 means a polypeptide of ≤100 aa encoded by a small open reading frame, usually
 one that genome annotation missed because it is short or sits in an RNA
-labelled non-coding [PMID:28698598 "Classification and function of small open reading frames."].
+labelled non-coding "Classification and function of small open reading frames." (PMID:28698598).
 This project cares mostly about that *sORF* sense: peptides
 translated from lncRNAs (e.g. `MRLN`, `STRIT1`, `NBDY`, `MTLN`), from upstream
 ORFs (uORFs) in 5′ leaders (e.g. `ASDURF`, the PRKCH and DDIT3 uORF peptides),
@@ -35,17 +36,16 @@ comparison class.
 
 The field is large and growing. Proteogenomics first showed that sORF peptides
 are made in human cells
-[PMID:23160002 "Peptidomic discovery of short open reading frame-encoded peptides in human cells."];
+"Peptidomic discovery of short open reading frame-encoded peptides in human cells." (PMID:23160002);
 CRISPR screens then found hundreds of noncanonical ORFs that are needed for growth
-[PMID:32139545 "we exploit a systematic CRISPR-based screening strategy to identify hundreds of
-noncanonical CDSs that are essential for cellular growth"]; and GENCODE,
+[source: PMID:32139545 "we exploit a systematic CRISPR-based screening strategy to identify hundreds of noncanonical CDSs that are essential for cellular growth"]; and GENCODE,
 HGNC and UniProt agreed a shared catalogue of human Ribo-seq ORFs
-[PMID:35831657 "a standardized catalog of 7,264 human Ribo-seq ORFs"].
+[source: PMID:35831657 "a standardized catalog of 7,264 human Ribo-seq ORFs"].
 The classic single-gene exemplars — muscle SERCA regulators, the
 P-body protein NoBody — were first identified as "non-coding" RNAs
-[PMID:25640239 "A micropeptide encoded by a putative long noncoding RNA regulates muscle performance."]
-[PMID:26816378 "A peptide encoded by a transcript annotated as long noncoding RNA enhances SERCA activity in muscle."]
-[PMID:27918561 "A human microprotein that interacts with the mRNA decapping complex."].
+"A micropeptide encoded by a putative long noncoding RNA regulates muscle performance." (PMID:25640239)
+"A peptide encoded by a transcript annotated as long noncoding RNA enhances SERCA activity in muscle." (PMID:26816378)
+"A human microprotein that interacts with the mRNA decapping complex." (PMID:27918561).
 
 ## Questions
 

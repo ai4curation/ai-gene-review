@@ -1,7 +1,8 @@
 # sox9-a (Xenopus laevis, UniProt B7ZR65) - review notes
 
 Project context: `projects/NEURAL_CREST_ORIGINS.md`, Tier 1 (neural crest specifiers).
-Homeolog: sox9-b (Q6DFF5). Cross-check: `genes/human/SOX9/`.
+This entry is Xenbase sox9.S (XB-GENE-6253910); its homeolog is sox9-b (Q6DFF5, Xenbase
+sox9.L, XB-GENE-1034775). Cross-check: `genes/human/SOX9/`.
 
 ## Identity and molecular activity
 
@@ -89,6 +90,17 @@ All experimental (IMP/IDA/IPI) annotations are attached to sox9-a (B7ZR65). The
 morpholinos and the mRNA constructs in these papers were described as "Sox9"; whether they
 distinguish the L and S homeologs is not stated in the abstracts. Do not transfer by
 assertion; note as question.
+
+### 2026-12-13: homeolog assignment corrected
+
+The review previously called sox9-a the L homeolog and sox9-b the S homeolog. That is
+the wrong way round. UniProt's Xenbase cross-reference for this entry is the S gene
+[file:XENLA/sox9-a/sox9-a-uniprot.txt "DR   Xenbase; XB-GENE-6253910; sox9.S."], and
+UniProt Q6DFF5 (SOX9B_XENLA, checked at rest.uniprot.org on 2026-12-13) carries
+`Xenbase; XB-GENE-1034775; sox9.L`. UniProt's "-a"/"-b" suffixes do not encode the
+subgenome: across the 20 X. laevis reviews here, six "-a" entries are .S and two are .L.
+The description and the homeolog suggested question now use the Xenbase symbols. No
+annotation decision depended on which subgenome this entry is.
 
 ## Pleiotropy: core vs non-core
 

@@ -5,7 +5,7 @@ UniProt: Q9UKJ5 (CHIC2_HUMAN); Gene: CHIC2; Synonym: BTL ("BrX-like translocated
 ## Core biology
 
 - CHIC2 is a small (165 aa, ~19 kDa) protein and the founding/defining member of the CHIC family, characterized by a single **cysteine-rich hydrophobic (CHIC) motif** (residues 88–106) [file:human/CHIC2/CHIC2-uniprot.txt MOTIF 88..106].
-- It is **palmitoylated** within the CHIC motif, and palmitoylation is **required for membrane association** [PMID:11257495 "Palmitoylation in the CHIC motif is required for membrane association"]. Mutagenesis of the cysteine cluster (88-CGCLCCCC-95 → SGSLSSSS) causes **loss of palmitoylation and abolishes membrane association** [file:human/CHIC2/CHIC2-uniprot.txt MUTAGEN 88..95].
+- It is **palmitoylated** within the CHIC motif, and palmitoylation is **required for membrane association** [source: file:human/CHIC2/CHIC2-uniprot.txt "Palmitoylation in the CHIC motif is required for membrane association"] (PMID:11257495). Mutagenesis of the cysteine cluster (88-CGCLCCCC-95 → SGSLSSSS) causes **loss of palmitoylation and abolishes membrane association** [file:human/CHIC2/CHIC2-uniprot.txt MUTAGEN 88..95].
 - Subcellular location (experimental, IDA): **cell membrane / plasma membrane** and **cytoplasmic vesicle**; also present at a **Golgi-like vesicular compartment and at scattered vesicles** [PMID:11257495; file:human/CHIC2/CHIC2-uniprot.txt SUBCELLULAR LOCATION].
 - The N-terminus (1–26) is predicted coiled-coil (acidic, EEEDEE-rich) [file:human/CHIC2/CHIC2-uniprot.txt COILED 1..26].
 - Pfam: Erf4 (PF10256); InterPro: CHIC1/2 (IPR039735), Golgin_A_7/ERF4 (IPR019383); PANTHER PTHR13005. The Erf4/Golgin-A7 relationship suggests possible roles in vesicle/Golgi-associated trafficking and protein palmitoylation/processing; direct biochemical work now supports a non-catalytic STUB1-adapter role for CHIC2 in a membrane-associated ubiquitin ligase complex.
@@ -51,3 +51,9 @@ Palmitoylated, membrane/vesicle-associated small protein localized to the plasma
   adaptor/complex-membership level because CHIC2 is the adapter while STUB1 carries the U-box E3
   catalytic activity.
 - Updated the review description, references, core functions, and suggested questions/experiments to remove the stale "molecular function unknown" framing and capture the IFRPD-dependent STUB1-adapter role.
+
+## 2026-11-15 ORGANELLES Golgi batch 2 (Golgi apparatus rows)
+
+- One GO:0005794 row: IEA GO_REF:0000107, an Ensembl projection from mouse Chic2 (Q9D9G3). QuickGO shows the mouse donor is an MGI IDA from PMID:11257495 (Cools et al. 2001), which is also UniProt's source for human CHIC2's membrane and vesicle items.
+- PMID:11257495 is abstract-only. Europe PMC has no PMC record, and the publisher copy is subscription-only (fetch refused). The abstract says only "associated with vesicular structures and the plasma membrane". The UniProt "Golgi-like vesicular compartment" note is untagged and describes a resemblance, not a marker. PMID:40796662 (full text) does not mention the Golgi.
+- Action KEEP_AS_NON_CORE -> UNDECIDED (unreadable donor, the CD247 line). The two readings are set out in the reason. The Golgi-associated vesicle rows were not part of this check.

@@ -88,3 +88,7 @@ The four additional publication records were recovered by the normal fetcher wit
 source authoring. The 2011 and 2012 records contain XML-derived full text; the 2005
 and 2013 records are abstract-only. Reference and quotation availability flags
 follow those actual records, while external reading is documented separately.
+
+## 2026-12-04 GTPase branch policy follow-up
+
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to ARHGAP29: the broad Rho-cycle and negative-small-GTPase BP rows are not retained as downstream processes, while the Rho-directed GAP activity is tied to the specific endothelial-barrier output. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.

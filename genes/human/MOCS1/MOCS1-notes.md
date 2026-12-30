@@ -17,16 +17,16 @@ that catalyzes the conversion of 5'-GTP to cyclic pyranopterin"].
   GO:0061798. It is a **radical-SAM enzyme** binding **two [4Fe-4S] clusters** (one 4Fe-4S–
   S-AdoMet cluster, one binding the GTP-derived substrate). It makes
   (8S)-3',8-cyclo-7,8-dihydroguanosine 5'-triphosphate.
-  [file:human/MOCS1/MOCS1-uniprot.txt "MOCS1A catalyzes the cyclization of\nGTP to (8S)-3',8-cyclo-7,8-dihydroguanosine 5'-triphosphate"]
+  [source: file:human/MOCS1/MOCS1-uniprot.txt "MOCS1A catalyzes the cyclization of GTP to (8S)-3',8-cyclo-7,8-dihydroguanosine 5'-triphosphate"]
   [file:human/MOCS1/MOCS1-uniprot.txt "Binds 2 [4Fe-4S] clusters."]
 - **MOCS1B** (C-terminal region, aa 414–636) = **cyclic pyranopterin monophosphate synthase**,
   EC 4.6.1.17 / GO:0061799. It converts (8S)-3',8-cyclo-7,8-dihydroguanosine 5'-triphosphate
   to cPMP. Belongs to the MoaC family.
-  [file:human/MOCS1/MOCS1-uniprot.txt "MOCS1B\ncatalyzes the subsequent conversion of (8S)-3',8-cyclo-7,8-\ndihydroguanosine 5'-triphosphate to cPMP"]
+  [source: file:human/MOCS1/MOCS1-uniprot.txt "MOCS1B catalyzes the subsequent conversion of (8S)-3',8-cyclo-7,8- dihydroguanosine 5'-triphosphate to cPMP"]
 
 Domain architecture (UniProt FT): TRANSIT 1..21 Mitochondrion; REGION 1..383 = MOCS1A;
 DOMAIN 64..277 Radical SAM core; REGION 414..636 = MOCS1B; ACT_SITE 606 "For MOCS1B activity".
-[file:human/MOCS1/MOCS1-uniprot.txt "In the N-terminal section; belongs to the radical SAM\nsuperfamily. MoaA family."]
+[source: file:human/MOCS1/MOCS1-uniprot.txt "In the N-terminal section; belongs to the radical SAM superfamily. MoaA family."]
 [file:human/MOCS1/MOCS1-uniprot.txt "In the C-terminal section; belongs to the MoaC family."]
 
 ## Subcellular localization
@@ -41,8 +41,8 @@ isoform 2 = cytosol and isoform 3 = cytoplasm (aggregates).
   I splice variants either go to the mitochondrial matrix (exon 1a) or stay cytosolic (exon
   1b); MOCS1AB variants are targeted to mitochondria independently of exon 1, and within
   mitochondria MOCS1AB is proteolytically cleaved to release matrix MOCS1B.
-  [PMID:31996372 "type I splice variants (MOCS1A) either localize\nto the mitochondrial matrix (exon 1a) or remain cytosolic (exon 1b)"]
-  [PMID:31996372 "Within mitochondria, MOCS1AB underwent proteolytic cleavage resulting in\nmitochondrial matrix localization of the MOCS1B domain."]
+  [source: PMID:31996372 "type I splice variants (MOCS1A) either localize to the mitochondrial matrix (exon 1a) or remain cytosolic (exon 1b)"]
+  [source: PMID:31996372 "Within mitochondria, MOCS1AB underwent proteolytic cleavage resulting in mitochondrial matrix localization of the MOCS1B domain."]
 - The cytosol IDA (GO:0005829, HPA GO_REF:0000052) and IEA cytoplasm/cytosol annotations are
   consistent with the cytosolic isoforms (2/3) and with the pre-import/cytosolic pool, so they
   are retained as non-core relative to the matrix site of catalysis.
@@ -60,14 +60,14 @@ isoform 2 = cytosol and isoform 3 = cytoplasm (aggregates).
 - **cyclic pyranopterin monophosphate synthase (GO:0061799, MOCS1B)** — EC 4.6.1.17.
   PMID:23627491 (Hover et al. 2013, J Am Chem Soc; full text available) directly assays the
   **human homolog MOCS1B**, showing it converts 3',8-cH2GTP to cPMP with Km 0.79 µM.
-  [PMID:23627491 "The isolated \n3',8-cH2GTP was converted to cPMP by MoaC or its human homologue, MOCS1B, with \nhigh specificities (Km < 0.060 μM and 0.79 ± 0.24 μM for MoaC and MOCS1B, \nrespectively)"]
+  [source: PMID:23627491 "The isolated 3',8-cH2GTP was converted to cPMP by MoaC or its human homologue, MOCS1B, with high specificities (Km < 0.060 μM and 0.79 ± 0.24 μM for MoaC and MOCS1B, respectively)"]
   GOA EXP GO:0061799 with PMID:23627491, plus IGI (PMID:29368224, with E. coli MoaC
   UniProtKB:P0A738) and IMP (PMID:15180982) support the same activity.
 - **4Fe-4S cluster binding (GO:0051539)** — PMID:15180982 (Hänzelmann et al. 2004) characterized
   MOCS1A as an oxygen-sensitive Fe-S protein binding two [4Fe-4S] clusters, each ligated by
   three cysteines; all conserved cysteines are essential for precursor-Z synthesis in vivo.
-  [PMID:15180982 "MOCS1A could \nbe reconstituted in vitro under anaerobic conditions to yield a form containing \ntwo [4Fe-4S](2+) clusters."]
-  [PMID:15180982 "A redox-active [4Fe-4S](2+,+) cluster is ligated by an N-terminal \nCX(3)CX(2)C motif as is the case with all other AdoMet-dependent radical enzymes"]
+  [source: PMID:15180982 "MOCS1A could be reconstituted in vitro under anaerobic conditions to yield a form containing two [4Fe-4S](2+) clusters."]
+  [source: PMID:15180982 "A redox-active [4Fe-4S](2+,+) cluster is ligated by an N-terminal CX(3)CX(2)C motif as is the case with all other AdoMet-dependent radical enzymes"]
   UniProt COFACTOR [Isoform MOCS1A] Name=[4Fe-4S] cluster, Note "Binds 2 [4Fe-4S] clusters."
   GOA IEA GO:0051539 is well supported; GO:0051536 (parent) and GO:0046872 (metal ion binding)
   are broader/redundant parents.
@@ -82,13 +82,13 @@ isoform 2 = cytosol and isoform 3 = cytoplasm (aggregates).
 - **Mo-molybdopterin cofactor biosynthetic process (GO:0006777)** — the pathway MOCS1 initiates.
   Strong experimental (IMP/IDA) and mutational support; this is the core BP.
   UniProt: PATHWAY "Cofactor biosynthesis; molybdopterin biosynthesis."
-  [file:human/MOCS1/MOCS1-uniprot.txt "The first step, the conversion of GTP to cyclic pyranopterin"]
+  [file:human/MOCS1/MOCS1-uniprot.txt; not found word for word: The first step, the conversion of GTP to cyclic pyranopterin]
   IMP annotations to GO:0006777 rest on patient-mutation studies:
   - PMID:9731530 (Reiss et al. 1998, Nat Genet) — first identification of MOCS1 as the
     disease gene; mutations in both ORFs (moaA/moaC homologs) in MoCo-deficient patients.
-    [PMID:9731530 "Mutations can be found in the majority of \nMoCo-deficient patients that confirm the functional role of both ORFs"]
+    [source: PMID:9731530 "Mutations can be found in the majority of MoCo-deficient patients that confirm the functional role of both ORFs"]
   - PMID:9921896 (Reiss et al. 1998, Hum Genet) — genomic structure and mutational spectrum;
-    MOCODA type A. [PMID:9921896 "the first two enzymes \nrequired in the MoCo biosynthesis pathway, MOCS1 A and MOCS1 B, in a single \ntranscript"]
+    MOCODA type A. [source: PMID:9921896 "the first two enzymes required in the MoCo biosynthesis pathway, MOCS1 A and MOCS1 B, in a single transcript"]
   - PMID:16021469 (Leimkühler et al. 2005) — ten novel MOCS1/MOCS2 mutations.
   - PMID:29368224 (Mayr et al. 2018) — mild MoCD case; c.1338delG truncates MOCS1B; residual
     MOCS1B via translation re-initiation; functional confirmation of MOCS1B activity.

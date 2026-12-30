@@ -107,9 +107,7 @@ term for it (no "insulin-like growth factor binding protein binding").
 [PMID:14561895 "By using a yeast two-hybrid screen to identify
 IGFBP-3-interacting proteins, we cloned humanin (HN) as an IGFBP-3-binding
 partner"]; Kd 5.05 uM and competition with importin-beta1
-[PMID:26216267 "humanin binds to IGFBP3 with a Kd of 5.05 uM and 2) both humanin
-(IC50 of 18.1 uM) and HN 3-19 (IC50 of 10.3 uM) interfere with the binding of
-importin-beta1 to IGFBP3 in vitro"]. Mapped to the IGFBP3 heparin-binding
+[source: PMID:26216267 "humanin binds to IGFBP3 with a Kd of 5.05 µM and 2) both humanin (IC50 of 18.1 µM) and HN 3-19 (IC50 of 10.3 μM) interfere with the binding of importin-β1 to IGFBP3 in vitro."]. Mapped to the IGFBP3 heparin-binding
 domain, and competitive with hyaluronan for the same segment
 [PMID:30184438 "Either HA or humanin could bind to this IGFBP-3 segment, but not
 simultaneously"].
@@ -141,8 +139,7 @@ reported by EM-immunohistochemistry [PMID:15567815] and by uptake of labelled
 peptide [PMID:26990160 "Exogenous HN was taken up by RPE and colocalized with
 mitochondria."] — i.e. exogenous peptide entering mitochondria, not evidence of
 matrix synthesis. Sperm midpiece/flagellum localization is replicated by two
-groups [PMID:20542501; PMID:30920769 "Humanin was expressed in the midpiece of
-the spermatozoa"].
+groups [source: PMID:30920769 "Humanin was expressed in the midpiece of the spermatozoa"] (PMID:20542501).
 
 ## 5. Downstream phenotypes (the over-annotation zone)
 
@@ -163,8 +160,7 @@ downstream of anything HN touches.
 Two rows are flatly unsupported:
 - `GO:0006879 intracellular iron ion homeostasis` (NAS) rests only on humanin
   immunoreactivity being seen near iron deposits in villonodular synovitis
-  [PMID:15567815 "Electron microscopy disclosed immunolocalisation of this
-  peptide, predominantly around dense iron deposits withi"]. Proximity to iron
+  [source: PMID:15567815 "Electron microscopy disclosed immunolocalisation of this peptide, predominantly around dense iron deposits within the siderosome."]. Proximity to iron
   is not iron homeostasis. REMOVE.
 - `GO:0048471 perinuclear region of cytoplasm` rests on GFP-HN overexpression
   colocalizing with endogenous actinin in HEK293 [PMID:15619032 "Green
@@ -188,3 +184,11 @@ Two rows are flatly unsupported:
   intrinsic apoptotic signaling pathway") would be an ancestor/descendant
   neighbour of terms the gene already carries (GO:0043066, GO:1900118), which
   CLAUDE.md excludes as redundancy rather than coverage.
+
+## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
+
+- Rows: GO:0005739 IDA x3 (PMID:15567815 synovitis HSP60 double staining; PMID:20542501 sperm immuno-EM; PMID:26990160 exogenous FITC-humanin uptake in RPE) and IEA (GO_REF:0000044, SL-0173); all located_in. All ACCEPT -> KEEP_AS_NON_CORE.
+- [PMID:15567815 "Double staining with anti-humanin and anti-heat shock protein 60 showed that humanin was expressed mainly in mitochondria"] (abstract-only); [PMID:26990160 "Exogenous HN was taken up by RPE and colocalized with mitochondria."].
+- IEA: SL-0173 rests on curated UniProt location [file:human/MT-RNR2__Q8IVG9/MT-RNR2__Q8IVG9-uniprot.txt "Also detected in sperm mitochondria (PubMed:20542501)"].
+- All assays organelle-level; no TM or transit peptide; no sub-compartment. Stays at root.
+- Why non-core: core activities (receptor ligand, extracellular; BAX/tBID sequestration, cytosolic) are outside the organelle, as in core_functions. Antibody results cannot separate humanin from MTRNR2L paralogs (caveat kept).

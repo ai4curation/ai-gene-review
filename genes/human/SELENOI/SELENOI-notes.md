@@ -48,9 +48,9 @@ phosphatidylethanolamine from ethanolamine: step 3/3"
   (full_text_available: false). Identified/characterized hEPT1: bacterial (E. coli)
   expression showed the product "specifically used CDP-ethanolamine as the phosphobase
   donor to produce PE with the activation by both Mn(2+) and Mg(2+)"
-  [PMID:17132865 "specifically used \nCDP-ethanolamine as the phosphobase donor to \nproduce PE"].
+  [source: PMID:17132865 "specifically used CDP-ethanolamine as the phosphobase donor to produce PE"].
   Supports GO:0004307 (IDA, HGNC) and GO:0006646 (IDA). CDP-alcohol phosphatidyltransferase
-  signature noted [PMID:17132865 "human selenoprotein I contained the CDP-alcohol \nphosphatidyltransferase signature"].
+  signature noted [source: PMID:17132865 "human selenoprotein I contained the CDP-alcohol phosphatidyltransferase signature"].
   Tissue specificity: ubiquitous; highest in brain cerebellum.
 
 - **PMID:28052917 (Ahmed et al. 2017, Brain)** — FULL TEXT available. First human disease
@@ -61,7 +61,7 @@ phosphatidylethanolamine from ethanolamine: step 3/3"
   [PMID:28052917 "only 3% that of wild-type EPT1"]. Supports IMP GO:0004307 & GO:0006646.
   ER-membrane / integral-membrane: the enzyme was "associated with the membrane fraction as
   would be expected for an integral membrane protein"
-  [PMID:28052917 "associated with \nthe membrane fraction as would be expected for an integral membrane protein"].
+  [source: PMID:28052917 "associated with the membrane fraction as would be expected for an integral membrane protein"].
   NOTE: the "is_active_in ER membrane" IDA (ECO:0000314, PubMed:28052917) rests on membrane-
   fraction association in the heterologous yeast system, not on direct human-cell imaging;
   the ER localization is nonetheless firmly established across sources (UniProt SUBCELLULAR
@@ -74,7 +74,7 @@ phosphatidylethanolamine from ethanolamine: step 3/3"
   from cytidine diphosphate-ethanolamine to lipid acceptors to produce ethanolamine
   glycerophospholipids, such as diacyl-linked phosphatidylethanolamine (PE) and ether-linked
   plasmalogen [plasmenyl-PE]"
-  [PMID:29500230 "produce ethanolamine \nglycerophospholipids, such as diacyl-linked phosphatidylethanolamine (PE) and \nether-linked plasmalogen"].
+  [source: PMID:29500230 "produce ethanolamine glycerophospholipids, such as diacyl-linked phosphatidylethanolamine (PE) and ether-linked plasmalogen"].
   In patient fibroblasts and EPT1-KO HeLa cells: reduced PE species and "most plasmenyl-PE
   species were significantly decreased" [PMID:29500230 "most plasmenyl-PE species were significantly decreased"].
   Concludes "the indispensable role of EPT1 in the myelination process and neurodevelopment,
@@ -132,3 +132,30 @@ Reactome). ACCEPT as core location.
 - located in: GO:0005789 endoplasmic reticulum membrane
 - part of BP: GO:0006646 phosphatidylethanolamine biosynthetic process (CDP-ethanolamine /
   Kennedy pathway, final step)
+
+## 2026-11-19 ORGANELLES Golgi batch 4 (Golgi apparatus rows)
+
+- One GO:0005794 row (IBA, is_active_in). MARK_AS_OVER_ANNOTATED changed to KEEP_AS_NON_CORE.
+- PAINT IBD at PTN000045767 (interpro/panther/PTHR10414/PTHR10414-paint.tsv) is seeded only by the
+  CHPT1 lineage (fly cpt FBgn0031948, mouse Chpt1 MGI:2384841, human CHPT1 Q8WUD6). SELENOI seeds
+  the ER membrane IBD at the same node. This is the same seed pattern as CEPT1 (Golgi batch 1).
+- The earlier action assumed SELENOI is an established ER enzyme. The UniProt ER item is ECO:0000305
+  (curator inference), and none of the cached SELENOI papers images the protein.
+- A PubMed search (EPT1/SELENOI/selenoprotein I AND Golgi/localization) found Horibata, Ando and
+  Sugimoto 2020 [PMID:32576654 "Immunohistochemical analyses revealed that EPT1 localizes to the
+  Golgi apparatus and CEPT1 to the ER."]. Fetched with `ai-gene-review fetch-pmid`: abstract only.
+  The full text (PMC7397746, DOI 10.1194/jlr.RA120000898) could not be retrieved through the PubMed
+  MCP or the Europe PMC REST API. So the Golgi marker and whether EPT1 was endogenous or tagged are
+  unchecked. The positive author statement gets deference (P3H2/RP2 pattern).
+- Varlamova et al. 2017 (PMID:29101747, abstract seen in PubMed only, not cached or cited) report
+  SELENOI in nucleus, cytoplasm and ER of tumour cell lines. Low weight.
+- is_active_in: activity at the Golgi is not shown. Brefeldin A did not change the PE species made.
+- Description now says the protein is assigned to the ER membrane and reported in the Golgi in
+  HEK293 cells. The ER rows and core_functions (ER membrane) were left untouched (outside this
+  check). Open question for a later pass: whether EPT1's ER location (ECO:0000305 only) still holds
+  given PMID:32576654, and whether CEPT1's review should cite PMID:32576654 as a second line for
+  its ER location.
+
+### Review follow-up (2026-11-19)
+
+- Softened the Golgi reason (the ER premise is weaker than assumed, not refuted), added a dated note to both ER membrane rows recording what they rest on (actions unchanged, left for an ER pass), added a SUSPECTED WRONG_QUALIFIER source defect on the Golgi row, and reworded the description.

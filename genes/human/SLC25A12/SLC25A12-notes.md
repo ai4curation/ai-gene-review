@@ -18,18 +18,16 @@
   L-aspartate(out) + L-glutamate(in) + H(+)(in); RHEA:70783
   [file:human/SLC25A12/SLC25A12-uniprot.txt lines 221-226].
 - Reconstituted-liposome proof of transport function (recombinant human aralar1 + citrin):
-  [PMID:11566871 "reconstituted \ninto liposomes and shown to catalyze the electrogenic exchange of aspartate for \nglutamate and a H"].
+  [source: PMID:11566871 "reconstituted into liposomes and shown to catalyze the electrogenic exchange of aspartate for glutamate and a H"].
   Overexpression in HEK-293T cells raised shuttle activity
   [PMID:11566871 "increased the activity of the malate/aspartate NADH shuttle"].
 - Ca2+ stimulation from the external (IMS) face of the inner membrane
-  [PMID:11566871 "was stimulated by Ca 2+ on the external side of"; and file:...-uniprot.txt
-  "ACTIVITY REGULATION: Activated by calcium-binding in the mitochondrial"].
+  [source: PMID:11566871 "was stimulated by Ca 2+ on the external side of"] [source: file:human/SLC25A12/SLC25A12-uniprot.txt "ACTIVITY REGULATION: Activated by calcium-binding in the mitochondrial"].
 - Also transports L-cysteinesulfinate in exchange for glutamate or aspartate
   [PMID:11566871 "AGC also transports cysteinesulfinate in exchange for either aspartate or glutamate"].
   This underlies the GO:0000514 (3-sulfino-L-alanine:proton,glutamate antiporter) annotation (IDA PMID:11566871).
 - Does NOT transport GABA (negative finding, corrects a Drosophila claim) and does not transport
-  L-glutamine [PMID:38945283 "AGC does not transport GABA"; "GABA has no inhibitory effect on the";
-  file:...-uniprot.txt "Lacks transport activity towards L-glutamine or ... GABA"].
+  L-glutamine [source: PMID:38945283 "AGC does not transport GABA"] [source: PMID:38945283 "GABA has no inhibitory effect on the"] [source: file:human/SLC25A12/SLC25A12-uniprot.txt "Lacks transport activity towards L-glutamine or ... GABA"].
 
 ### GO term choice for core MF
 - GO:0000515 "aspartate:glutamate, proton antiporter activity" (MF) is the most specific term and
@@ -44,8 +42,7 @@
 
 ## Secondary molecular function — calcium binding (EF-hands)
 - N-terminal regulatory domain (residues 2-294) has EF-hand motifs; binds Ca2+ in the IMS to gate the
-  carrier [file:...-uniprot.txt "Regulatory N-terminal domain"; "binds one calcium in the mitochondrial
-  intermembrane space. Calcium"].
+  carrier [source: file:human/SLC25A12/SLC25A12-uniprot.txt "Regulatory N-terminal domain"] [source: file:human/SLC25A12/SLC25A12-uniprot.txt "binds one calcium in the mitochondrial intermembrane space. Calcium"].
 - Crystal structures (4P5X/4P60): homodimer; of 8 EF-hands only EF-hand 2 binds Ca2+; EF-hands 4-8 form
   a static dimerization interface [PMID:25410934 "Only EF-hand 2 binds calcium"; "form a twofold
   symmetrical homodimer"; "import glutamate together with a proton into the mitochondrial matrix and
@@ -66,13 +63,13 @@
 
 ## Localization
 - Mitochondrion inner membrane, multi-pass; N- and C-terminal domains face the intermembrane space
-  [file:...-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]. GO:0005743 mitochondrial
+  [source: file:human/SLC25A12/SLC25A12-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]. GO:0005743 mitochondrial
   inner membrane (IDA PMID:11566871; EXP PMID:9722566/19641205/24515575; TAS Reactome). GO:0005739
   mitochondrion (IDA/HDA/HTP) is the correct but less specific parent.
 
 ## Physiology / disease
 - Predominantly heart and skeletal muscle, weaker in brain/kidney; neuron- and muscle-specific isoform
-  [file:...-uniprot.txt "Expressed predominantly in the heart and skeletal muscle, weakly in brain and kidney"].
+  [source: file:human/SLC25A12/SLC25A12-uniprot.txt "Expressed predominantly in the heart and skeletal muscle, weakly in brain and kidney"].
 - Biallelic loss-of-function causes Developmental and epileptic encephalopathy 39 with leukodystrophy
   (DEE39; MIM:612949) — global cerebral hypomyelination, epilepsy, reduced N-acetylaspartate. Variants
   Q590R and R353Q abolish/reduce antiporter activity [PMID:19641205 "showed abolished activity";

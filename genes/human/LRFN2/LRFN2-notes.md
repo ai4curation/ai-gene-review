@@ -119,3 +119,20 @@ cone-DBC transmission [PMID:38408870 "LRFN2 absence compromises normal synaptic
 transmission between cones and cone DBCs."]. The responsible molecular partner and
 whether LRFN2 is pre-, post-, or bidirectionally positioned at this retinal synapse
 remain unresolved.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+Re-review addition: the retinal OFF pathway. PMID:40251167 (2025) reports that
+mammalian cones express LRFN2 and that it sits at the pedicle base
+[PMID:40251167 "which localizes to the pedicle base"], where its loss disperses the
+kainate and AMPA receptor clusters of OFF bipolar cells and loosens the basal contacts
+between those dendrites and the pedicle
+[PMID:40251167 "LRFN2, in addition to controlling postsynaptic receptor clustering, maintains basal contacts between OFF bipolar cell dendrites and cone pedicles"].
+Recorded as a NEW ISO row on GO:0099084, the same presynaptic-organizer pattern used for
+LRIT3. This is not a correction of the hippocampal rows: the same paper states the
+contrast explicitly
+[PMID:40251167 "In the hippocampus (and other brain areas), LRFN2 is found in the postsynaptic densities of excitatory synapses"],
+so LRFN2 is presynaptic in cones and postsynaptic in forebrain excitatory synapses. No
+receptor-binding term was proposed, because the authors report that co-immunoprecipitation
+with AMPA and kainate receptors was negative in preliminary experiments. The earlier ERG
+study PMID:38408870 stays cited but is superseded as the account of the retinal role.

@@ -25,9 +25,7 @@ CMGC group, CDC2/CDKX subfamily. EC 2.7.11.22. Gene on chromosome 12.
   p33 kinase [PMID:1653904]. Cyclin A is required at two points in the human cell cycle
   (S-phase entry and mitosis) [PMID:1312467]. Cyclin E2 is a G1 cyclin and activating partner
   of CDK2 and CDK3 [PMID:9840943]. Atypical activator Speedy/RINGO (SPDYA) can activate CDK2
-  independent of T-loop phosphorylation [PMID:28666995, "Interaction with SPDYA promotes
-  kinase activation via a conformation change that alleviates obstruction of the
-  substrate-binding cleft by the T-loop"].
+  independent of T-loop phosphorylation [source: file:human/CDK2/CDK2-uniprot.txt "Interaction with SPDYA promotes kinase activation via a conformation change that alleviates obstruction of the substrate-binding cleft by the T-loop"] (PMID:28666995).
 
 ## Inhibitors
 
@@ -104,3 +102,9 @@ CMGC group, CDC2/CDKX subfamily. EC 2.7.11.22. Gene on chromosome 12.
   histone H1 kinase as a primary function; weak).
 - Ras protein signal transduction GO:0007265 IEP (PMID:9054499) — IEP/senescence context;
   KEEP_AS_NON_CORE (correlative).
+
+## 2026-11-23 ORGANELLES endosome batch 1
+
+- Rows: GO:0005768 IEA (GO_REF:0000044) and IDA (PMID:21262353); no sub-compartment row. GOA and review agree.
+- UniProt's Endosome item has no evidence tag. PMID:21262353 is abstract-only (no PMC): [PMID:21262353 "Here we show that Cdk2 present in hepatic endosome fractions is strictly located in a Triton X-100-resistant environment."] No marker or fraction control is named; the liver species is not stated in the abstract.
+- Outcome: both rows stay KEEP_AS_NON_CORE on curator deference; a weak fraction-only line for a nuclear/cytosolic kinase. No stage row. Added full_text_unavailable and a reference_review on PMID:21262353.

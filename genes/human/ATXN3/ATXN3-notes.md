@@ -22,17 +22,25 @@ CAG/polyglutamine tract expands beyond ~52 repeats, causes **spinocerebellar
 ataxia type 3 (SCA3) / Machado-Joseph disease**, the most common dominantly
 inherited ataxia worldwide.
 
-Domain architecture:
+Domain architecture (`UniProtKB:P54252`, canonical displayed isoform 2 `P54252-2`, 361 aa, `sequence_version: 5` in `PTHR14159-bioinformatics/survey.tsv`):
 - **Josephin domain (aa 1–180)**: catalytic papain-like cysteine-protease
-  DUB domain. Catalytic triad **Cys14–His119–Asn134** (UniProt ACT_SITE 14,
-  119, 134; MUTAGENESIS of Cys-14 abolishes activity, PMID:23625928,
-  PMID:16118278, PMID:33157014).
-- **Ubiquitin-interacting motifs (UIMs)**: UIM1 (224–243), UIM2 (244–263),
-  and (isoform-dependent) UIM3 (331–349). UIMs bind ubiquitin and are
-  required to limit the length of ubiquitin chains.
-- **PolyQ tract** (~aa 292 onward): normal 12–40 Gln; pathogenic when
-  expanded (~>52). The poly-Gln region also mediates interaction with BECN1.
-- Multiple splice isoforms (P54252-1..-5); isoform composition affects the
+  DUB domain conserving oxyanion-hole `Gln9`, rate-restraining active-site/hairpin
+  residues `Ser12` and `Arg59`/`Thr60`, ubiquitin-cleft clamp `Ile77` and aromatic
+  `Trp87`/`Trp120`, regulatory monoubiquitination site `Lys117`, and catalytic triad
+  **Cys14–His119–Asn134** (UniProt ACT_SITE 14, 119, 134; MUTAGENESIS of Cys-14
+  abolishes activity, PMID:23625928, PMID:16118278, PMID:33157014). Maximum 19-aa
+  Kyte-Doolittle hydropathy is `1.284` (`75..93`), confirming a soluble fold.
+- **Ubiquitin-interacting motifs (UIMs) & VCP-binding motif (VBM)**: UniProt FT
+  annotates UIM1 (`224–243`), UIM2 (`244–263`), and isoform-dependent UIM3
+  (`331–349`) (detected at `223..238`, `243..258`, and `336..349` by the core UIM
+  motif scan in `survey.tsv`), plus the arginine-rich VCP/p97-binding motif
+  `282..285:RKRR` (PMID:16525503; PMID:22970133). Canonical isoform 2 (`P54252-2`,
+  361 aa) contains all 3 UIMs, whereas isoform 1 (`MJD1a`, `P54252-1`, 354 aa)
+  carries UIM1 and UIM2 without UIM3 (PMID:30455355).
+- **PolyQ tract** (`296..305:Q10` in the reference `P54252` sequence): normal
+  12–40 Gln in population alleles; pathogenic when expanded (~>52). The poly-Gln
+  region also mediates interaction with BECN1 (PMID:28445460).
+- Multiple splice isoforms (`P54252-1`..`-5`); isoform composition affects the
   C-terminal UIM3 and the tail (see PMID:30455355).
 
 ## Molecular function — DUB activity and linkage specificity
@@ -113,18 +121,23 @@ polyQ-aggregate hallmark.
 - **VCP/p97** — DUB activator, ERAD (PMID:16525503, PMID:22970133, PMID:17000876)
 - **PRKN/parkin** — ataxin-3 is a multivalent ligand for the parkin Ubl domain
   (PMID:24063750); deubiquitinates parkin (Reactome R-HSA-5688837)
-- **STUB1/CHIP** — ubiquitin ligase partner (GO:0031625 sources incl. PMID:24068323)
+- **SYVN1/Hrd1 & STUB1/CHIP** — ERAD E3 ligase Hrd1/SYVN1 co-immunoprecipitates with wild-type ataxin-3 in PMID:24068323 (Figure 1D, supporting `GO:0031625`), and STUB1/CHIP pairs functionally with ataxin-3 in chaperone quality control (PMID:21855799)
 - **HSJ1a (DNAJB2)** co-chaperone — regulates ataxin-3 proteasomal degradation (PMID:21625540)
 - **NOD2/TLR2** innate immune signaling in myeloid cells (PMID:31379806)
 - Interactome / aggregation network (PMID:32814053), ataxia PPI network (PMID:16713569)
 
 ## Curation considerations for the annotation review
 
-- **`protein binding` (GO:0005515, IPI)**: multiple instances. Per project
-  guidance this uninformative term is not a *core function*; where a more
-  specific MF exists (ubiquitin ligase binding GO:0031625, ATPase binding
-  GO:0051117) that is preferable. Keep IPI protein-binding as accepted
-  evidence-of-interaction but non-core.
+- **`protein binding` (GO:0005515, IPI)**: multiple instances. Per the repository
+  protein-binding policy, bare `GO:0005515` rows are `REMOVE`d as uninformative
+  (without disputing the underlying interactions; `PMID:16713569`, `PMID:31379806`,
+  `PMID:32814053`, `PMID:30455355`, `PMID:17000876`, `PMID:22970133`), except
+  where the row's own paper supports `MODIFY` to an informative partner-class MF
+  not already curated from that paper (`PMID:16525503` -> `GO:0051117` ATPase
+  binding; `PMID:21625540` -> `GO:0051087` protein-folding chaperone binding).
+  Broad `GO:0005737` (`cytoplasm`, TAS `PMID:9124802`) is marked `TOO_GENERAL`
+  under `GO:0005829` (`cytosol`), `GO:0005765` (`lysosomal membrane`), and
+  `GO:0005789` (`endoplasmic reticulum membrane`).
 - **DUB activity (GO:0004843) and linkage-specific DUB (GO:1990380,
   GO:0061578)**: these are the **core molecular function** — accept.
 - **ERAD, PQC, mTORC1, autophagy, transcription**: genuine biological roles —
@@ -149,23 +162,31 @@ polyQ-aggregate hallmark.
 Ran the endorsed Affinage integration (`projects/AFFINAGE_EVALUATION/affinage_deep_research.py`)
 producing `ATXN3-deep-research-affinage.md` (gates passed; human; UniProt P54252
 matches; self-eval pairwise=win; 24 citation-anchored findings). Fetched and
-read the full text of the strongest normal-function findings and added two NEW
-annotations. The DSB-repair role has since been promoted to a core
-function (nuclear DUB activity on stalled RNAP II); the chromatin role is
+read the full text of the strongest normal-function findings and added three NEW
+annotations (`GO:0006303`, `GO:0019211`, `GO:0006325`). The transcription-coupled
+DSB-repair role is captured in `core_functions` via ATXN3's demonstrated nuclear
+requirement for **PNKP 3'-phosphatase activation (`GO:0019211`)** rather than
+asserting RNAP II deubiquitination at the break site (which `PMID:32205441`
+explicitly frames as a hedged model), while the chromatin-organization role is
 kept non-core (catalytic-independent):
 
-- **double-strand break repair via nonhomologous end joining (GO:0006303)** —
-  WT ATXN3 associates with RNAP II, PNKP and LIG4 and is required for error-free,
-  PNKP-mediated transcription-coupled classical NHEJ of transcribed genes; ATXN3
-  deubiquitinates stalled RNAP II [PMID:32205441 "ATXN3 depletion significantly
-  decreased global transcription, repair of transcribed genes, and error-free
-  double-strand break repair"; PMID:30994454 TCR complex]. This is the real
-  DNA-repair mechanism — distinct from the legacy NER TAS term (GO:0006289,
-  RAD23-interaction-derived) that I flagged as over-annotated.
+- **double-strand break repair via nonhomologous end joining (GO:0006303)** &
+  **phosphatase activator activity (GO:0019211)** — WT ATXN3 associates with
+  RNAP II, PNKP and LIG4 in a megadalton complex and is required for PNKP
+  3'-phosphatase activity and error-free, PNKP-mediated transcription-coupled
+  classical NHEJ of transcribed genes (`PMID:32205441`; `PMID:30994454` TCR
+  complex). Distinct from the legacy NER TAS term (`GO:0006289`,
+  RAD23-interaction-derived) flagged as over-annotated.
 - **chromatin organization (GO:0006325)** — catalytic (DUB)-independent control
   of chromatin organization, DNA replication timing and HDAC3 chromatin
-  recruitment [PMID:36971114 "the role of ATXN3 in chromatin organization during
-  unperturbed conditions, in a catalytic-independent manner"].
+  recruitment (`PMID:36971114`).
+- **Affinage audit (`source_defects`)**: Recorded two structured `AFFINAGE`
+  `WRONG_TERM` defects on `https://affinage.wi.mit.edu/api/gene/ATXN3` (`REPOINT`
+  coarse `GO:0016787` to `GO:0004843` on `molecular_activity`; `DELETE_VALUE`
+  `GO:0005730` `nucleolus` on `localization`, which over-interprets nucleolar
+  fusion caused by global chromatin relaxation in `PMID:36971114`) and noted the
+  `Efna3` ("Ephrin receptor A3" instead of ephrin-A3 ligand) misgloss on the
+  `PMID:30231063` finding row.
 
 Other Affinage substrate-specific DUB findings (HDAC3/PMID:29802126, KLF4, YAP,
 JunB/IRF1/STAT3/HIF-2α→PD-L1, EIF5A2; D2 retrotranslocation/PMID:24196352) are

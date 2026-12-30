@@ -4,6 +4,7 @@ maturity: IN_PROGRESS
 tags: [BIOLOGY_DOMAIN]
 species: [XENLA, human, CIOIN]
 genes: [foxd3-a, sox10, snai2, sox9-a, twist1, ets1-a, myc-a, id3-a, sox8, pax3-a, zic1, MSX1, TFAP2A, hes4-a, gbx2, pou5f1.1, lin28a, snai1, sox2, sox3-a, TFAP2B, TFAP2C, PAX7]
+index_group: OTHER_ORGANISM
 ---
 # Project NEURAL_CREST_ORIGINS: the gene regulatory network that made the vertebrate head
 
@@ -26,7 +27,7 @@ annotations blur it.
 
 Gans and Northcutt proposed that the vertebrate "new head" was built from two
 embryonic novelties, the neural crest and the cranial placodes
-[PMID:17732898 "Neural crest and the origin of vertebrates: a new head"].
+"Neural crest and the origin of vertebrates: a new head" (PMID:17732898).
 Forty years later the question has become one of gene regulation. Which parts
 of the neural crest gene regulatory network (GRN) were already present in the
 invertebrate chordate ancestor, and which were added at the base of vertebrates?
@@ -35,28 +36,28 @@ The evidence so far, from the outgroups:
 
 | Lineage | Key observation | Reference |
 |---|---|---|
-| Lamprey (jawless vertebrate) | Most of the gnathostome NC GRN is already deployed in lamprey, so the network is at least as old as crown vertebrates | [PMID:17765683 "Ancient evolutionary origin of the neural crest gene regulatory network"], [PMID:19104059] |
-| Lamprey | Lamprey cranial NC lacks most of the amniote cranial-specific transcriptional circuit [PMID:27339986] and resembles amniote trunk NC; that circuit was added gradually in gnathostomes, so the ancestral NC was trunk-like | [PMID:31645763 "Evolution of the new head by gradual acquisition of neural crest regulatory circuits"] |
+| Lamprey (jawless vertebrate) | Most of the gnathostome NC GRN is already deployed in lamprey, so the network is at least as old as crown vertebrates | "Ancient evolutionary origin of the neural crest gene regulatory network" (PMID:17765683), [PMID:19104059] |
+| Lamprey | Lamprey cranial NC lacks most of the amniote cranial-specific transcriptional circuit [PMID:27339986] and resembles amniote trunk NC; that circuit was added gradually in gnathostomes, so the ancestral NC was trunk-like | "Evolution of the new head by gradual acquisition of neural crest regulatory circuits" (PMID:31645763) |
 | Lamprey | SoxE paralog duplication and subfunctionalisation in the branchial skeleton | [PMID:21889937] |
-| Lamprey | NC and blastula pluripotency networks share regulatory factors as far back as the vertebrate ancestor. Lamprey *pou5* is expressed in animal pole cells but not in NC, yet lamprey and *Xenopus* pou5 both promote NC formation | [PMID:39060477 "Shared features of blastula and neural crest stem cells evolved at the base of vertebrates"] |
-| Amphioxus (cephalochordate) | The genome has homologs of most NC GRN genes. Border patterning genes and their BMP responsiveness are conserved, but many NC specifier genes are not expressed at the neural plate border. The AmphiFoxD regulatory region drives mesoderm, not NC, reporter expression in chick | [PMID:18562679 "Insights from the amphioxus genome on the origin of vertebrate neural crest"], [PMID:12397104], [PMID:14651928] |
-| Amphioxus / vertebrates | Amphioxus FoxD and vertebrate FoxD3 are both repressors with similar DNA binding, but only FoxD3 induces ectopic NC in chick, through a vertebrate-specific N-terminal motif. Protein evolution, not only *cis*-regulatory change, contributed | [PMID:24252777 "A novel N-terminal motif is responsible for the evolution of neural crest-specific gene-regulatory activity in vertebrate FoxD3"] |
-| *Ciona* (tunicate, sister group of vertebrates) | The cephalic melanocyte lineage (a9.49) is a "rudimentary neural crest"; targeted misexpression of Twist (Ci-Twist-like-2) reprograms it into migrating ectomesenchyme | [PMID:23135395 "Identification of a rudimentary neural crest in a non-vertebrate chordate"] |
-| *Ciona* | Migratory bipolar tail neurons arise from the neural plate border | [PMID:26524532 "Migratory neuronal progenitors arise from the neural plate borders in tunicates"] |
-| *Ciona* | Neural crest and cranial placodes share an evolutionary origin in a border cell population | [PMID:30069052 "Shared evolutionary origin of vertebrate neural crest and cranial placodes"], [PMID:26258298] |
-| Lamprey / jawed vertebrates | Neofunctionalisation of the endothelin pathway drove NC diversification into skeletal cell types | [PMID:32939088 "Evolution of the endothelin pathway drove neural crest cell diversification"] |
+| Lamprey | NC and blastula pluripotency networks share regulatory factors as far back as the vertebrate ancestor. Lamprey *pou5* is expressed in animal pole cells but not in NC, yet lamprey and *Xenopus* pou5 both promote NC formation | "Shared features of blastula and neural crest stem cells evolved at the base of vertebrates" (PMID:39060477) |
+| Amphioxus (cephalochordate) | The genome has homologs of most NC GRN genes. Border patterning genes and their BMP responsiveness are conserved, but many NC specifier genes are not expressed at the neural plate border. The AmphiFoxD regulatory region drives mesoderm, not NC, reporter expression in chick | "Insights from the amphioxus genome on the origin of vertebrate neural crest" (PMID:18562679), [PMID:12397104], [PMID:14651928] |
+| Amphioxus / vertebrates | Amphioxus FoxD and vertebrate FoxD3 are both repressors with similar DNA binding, but only FoxD3 induces ectopic NC in chick, through a vertebrate-specific N-terminal motif. Protein evolution, not only *cis*-regulatory change, contributed | "A novel N-terminal motif is responsible for the evolution of neural crest-specific gene-regulatory activity in vertebrate FoxD3" (PMID:24252777) |
+| *Ciona* (tunicate, sister group of vertebrates) | The cephalic melanocyte lineage (a9.49) is a "rudimentary neural crest"; targeted misexpression of Twist (Ci-Twist-like-2) reprograms it into migrating ectomesenchyme | "Identification of a rudimentary neural crest in a non-vertebrate chordate" (PMID:23135395) |
+| *Ciona* | Migratory bipolar tail neurons arise from the neural plate border | "Migratory neuronal progenitors arise from the neural plate borders in tunicates" (PMID:26524532) |
+| *Ciona* | Neural crest and cranial placodes share an evolutionary origin in a border cell population | "Shared evolutionary origin of vertebrate neural crest and cranial placodes" (PMID:30069052), [PMID:26258298] |
+| Lamprey / jawed vertebrates | Neofunctionalisation of the endothelin pathway drove NC diversification into skeletal cell types | "Evolution of the endothelin pathway drove neural crest cell diversification" (PMID:32939088) |
 
 A second line of work concerns *potency*. Neural crest cells share a regulatory
 programme with pluripotent blastula cells (Pou5f3/Oct25/Oct60, Ventx, Sox2/3,
 Snail, Id3, Myc, Sox5, FoxD3 [PMID:25931449]; Lin28 is linked to the crest
 separately, from chick and lamprey work [PMID:30520734, PMID:39060477]). This suggests the crest kept, or reacquired, blastula-stage
 potential, and that this may be the true vertebrate innovation
-[PMID:25931449 "Shared regulatory programs suggest retention of blastula-stage potential in neural crest cells"],
-[PMID:33542111 "Reactivation of the pluripotency program precedes formation of the cranial neural crest"],
-[PMID:36182685 "Pluripotency factors are repurposed to shape the epigenomic landscape of neural crest cells"],
-[PMID:30144418]. Reviews: [PMID:25903629 "Evolution of vertebrates as viewed from the crest"],
-[PMID:25564621 "Establishing neural crest identity: a gene regulatory recipe"],
-[PMID:31619682 "A genome-wide assessment of the ancestral neural crest gene regulatory network"].
+"Shared regulatory programs suggest retention of blastula-stage potential in neural crest cells" (PMID:25931449),
+"Reactivation of the pluripotency program precedes formation of the cranial neural crest" (PMID:33542111),
+"Pluripotency factors are repurposed to shape the epigenomic landscape of neural crest cells" (PMID:36182685),
+[PMID:30144418]. Reviews: "Evolution of vertebrates as viewed from the crest" (PMID:25903629),
+"Establishing neural crest identity: a gene regulatory recipe" (PMID:25564621),
+"A genome-wide assessment of the ancestral neural crest gene regulatory network" (PMID:31619682).
 
 ## Why this is a GO curation problem
 
@@ -153,8 +154,8 @@ Last updated: 2026-10-01
 - [x] `XENLA/pax3-a` (Q645N4) — Pax3/7; neural plate border specifier. Reviewed 2026-10-05: 25 GOA rows (15 ACCEPT, 4 over-annotated, 3 MODIFY, 3 non-core) + 1 NEW (GO:0001228)
 - [x] `XENLA/zic1` (O73689) — Zic1; border specifier (with Pax3), also preplacodal. Reviewed 2026-10-05: 33 GOA rows (20 ACCEPT, 6 MODIFY, 6 non-core, 1 over-annotated) + 2 NEW (GO:0001228, GO:0060788)
 - [x] `human/MSX1` (P28360) — Msx1; border specifier upstream of Pax3/Zic. Reviewed 2026-10-05: 64 GOA rows (38 ACCEPT, 17 non-core, 5 over-annotated, 2 REMOVE, 2 UNDECIDED) + 1 NEW (*neural plate border formation* (NTR), formerly GO:0014029, ISS)
-- [x] `human/TFAP2A` (P05549) — AP-2α; spans border and NC layers. Reviewed 2026-10-05: 114 GOA rows (73 ACCEPT, 19 non-core, 10 REMOVE, 6 MODIFY, 6 over-annotated) + 2 NEW (*neural plate border formation* (NTR), formerly GO:0014029; `GO:0014036`; both ISS)
-- [x] `XENLA/hes4-a` (Q90Z12) — Hairy2; border / progenitor-maintenance repressor. Reviewed 2026-10-05: 29 GOA rows (17 ACCEPT, 6 MODIFY, 5 non-core, 1 UNDECIDED) + 1 NEW (GO:0001227)
+- [x] `human/TFAP2A` (P05549) — AP-2α; spans border and NC layers. Reviewed 2026-10-05: 114 GOA rows (73 ACCEPT, 19 non-core, 10 REMOVE, 6 MODIFY, 6 over-annotated) + 2 NEW (*neural plate border formation* (NTR), formerly GO:0014029; GO:0014036; both ISS)
+- [x] `XENLA/hes4-a` (Q90Z12) — Hairy2; border / progenitor-maintenance repressor. Reviewed 2026-10-05: 29 GOA rows (17 ACCEPT, 6 MODIFY, 5 non-core, 1 REMOVE; the NOT row was UNDECIDED until 2026-10-20) + 1 NEW (GO:0001227)
 - [x] `XENLA/gbx2` (Q91907) — Gbx2; border specifier, upstream of pax3/msx1. Reviewed 2026-10-05: 13 GOA rows (9 ACCEPT, 2 MODIFY, 2 non-core) + 4 NEW (*neural plate border formation* (NTR), formerly GO:0014029, GO:0001227, GO:0030917, GO:0043049)
 
 ## Tier 3 — Blastula pluripotency programme retained in the crest — COMPLETE 2026-10-07
@@ -224,7 +225,34 @@ reviewed chicken or frog entries exist (UniProt checked 2026-10-08).
 
 ## Synthesis deliverables
 
-- [ ] Layer table: for each gene, its GRN layer, the outgroup expression data, and the GO process terms kept after review
+- [x] Layer table: for each gene, its GRN layer, the outgroup expression data, and the GO process terms kept after review (2026-10-19; consolidated from the tier syntheses, with the post-2026-10-09 term choices)
+
+| Layer | Gene | NC process terms kept | Outgroup / evolution |
+|---|---|---|---|
+| Border | gbx2 | *neural plate border formation* (NTR) (NEW) | Gbx/Otx positioning ancestral (amphioxus); lost in *Ciona* |
+| Border | MSX1 | *neural plate border formation* (NTR) (NEW, ISS, flagged) | Border expression ancestral (amphioxus) |
+| Border | pax3-a | *neural plate border formation* (NTR), `GO:0014034` | Border expression ancestral (amphioxus) |
+| Border | PAX7 | *neural plate border formation* (NTR) (NEW, ISS) | Pax3/7 border expression ancestral (amphioxus); lead paralog differs (frog Pax3, chick Pax7) |
+| Border | zic1 | *neural plate border formation* (NTR), `GO:0014034` | Border expression ancestral (amphioxus) |
+| Border | TFAP2C | *neural plate border formation* (NTR) (NEW, ISS) | Amphioxus AP-2 non-neural only; TFAP2C keeps transient border induction after duplication |
+| Border and crest | TFAP2A | *neural plate border formation* (NTR) + `GO:0014036` (both NEW, ISS) | Amphioxus AP-2 non-neural only: co-opted |
+| Competence | myc-a | *neural crest progenitor maintenance* (NTR) (NEW) | Frog c-Myc vs chick N-Myc at the border |
+| Competence | id3-a | *neural crest progenitor maintenance* (NTR) (GOA rows MODIFY from `GO:0014029`) | Border expression from lamprey; old protein, new expression |
+| Competence | hes4-a | *neural crest progenitor maintenance* (NTR) (NOT row removed 2026-10-20) | No outgroup data found |
+| Competence | pou5f1.1 (Oct25) | *neural crest progenitor maintenance* (NTR) (NEW, flagged) | pou5 vertebrate-new; lamprey pou5 absent from crest yet rescues frog crest |
+| Competence, then specifier | snai1 | `GO:0014036`, `GO:0001755` | Snail border expression ancestral (amphioxus); lamprey's single snail flat across stages |
+| Specifier | sox8 | `GO:0014036` | Leading SoxE paralog differs by lineage |
+| Specifier | sox9-a | `GO:0014036` | Cartilage role ancestral (lamprey Sox9 with Col2a1) |
+| Specifier | sox10 | `GO:0014036` | Never in blastula; SoxE recruitment a vertebrate novelty |
+| Specifier | snai2 | `GO:0014036`, `GO:0001755` | Snail border expression ancestral (amphioxus) |
+| Specifier | foxd3-a | `GO:0014034` | FoxD repressor activity ancestral; border expression plus N-terminal motif new in vertebrates |
+| Specifier | TFAP2B | `GO:0014036` (NEW, ISS) | Amphioxus AP-2 not at the border; lamprey Tfap2 pan-axial; A/B/C split after duplication |
+| Late specifier | twist1 | `GO:0014036` | *Ciona* Twist mesoderm-only, sufficient for ectomesenchyme: co-option |
+| Late specifier, delamination | ets1-a | `GO:0036032`, `GO:0001755` (NEW) | Absent from lamprey crest, present in skate: a gnathostome addition |
+| Not a crest participant | lin28a | none (crest evidence chick-only) | Not assessed |
+| Not a crest participant | sox2 | none (must be switched off) | Lamprey also switches soxB1 off as soxE comes on |
+| Not a crest participant | sox3-a | none (must be switched off) | SoxB1 → SoxE hand-off shared with lamprey |
+
 - [x] Decide whether to propose a "neural plate border formation/specification" term — decided 2026-10-09: proposed, with *neural crest progenitor maintenance*, alongside the obsoletion of `GO:0014029` (see the gene reviews' `proposed_new_terms` and [NEURAL_CREST_FORMATION_OBSOLETION](NEURAL_CREST_FORMATION_OBSOLETION.md))
 - [ ] Cross-check against GO-CAM (`gocams/index.tsv`) for NC models
 
@@ -547,7 +575,7 @@ Cross-cutting findings:
 | MSX1 | Border specifier (BMP-responsive; upstream of pax3/zic) | *neural plate border formation* (NTR) (NEW, ISS, flagged) | Border expression ancestral (amphioxus) |
 | pax3-a | Border specifier; with Zic1, necessary and sufficient for crest | *neural plate border formation* (NTR), `GO:0014034` | Border expression ancestral (amphioxus) |
 | zic1 | Border specifier; also preplacodal | *neural plate border formation* (NTR), `GO:0014034` | Border expression ancestral (amphioxus) |
-| hes4-a | Competence / progenitor maintenance | *neural crest progenitor maintenance* (NTR) (one NOT row UNDECIDED) | No outgroup data found |
+| hes4-a | Competence / progenitor maintenance | *neural crest progenitor maintenance* (NTR) (one NOT row UNDECIDED; REMOVE from 2026-10-20) | No outgroup data found |
 | TFAP2A | Spans border and crest | *neural plate border formation* (NTR) + `GO:0014036` (both NEW, ISS) | Amphioxus AP-2 is non-neural only: **co-opted** |
 
 Cross-cutting findings:

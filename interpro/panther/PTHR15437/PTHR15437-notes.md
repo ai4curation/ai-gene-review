@@ -1,0 +1,24 @@
+# Mitochondrial transcription termination factor family PTHR15437
+
+The 51 reference proteins fall into four subfamilies. SF1 contains 21 vertebrate MTERF2 proteins, SF2 contains 18 vertebrate MTERF1 proteins, SF6 contains eight divergent homologs including fly mTTF, and SF7 contains four arthropod mTerf5 homologs. Two different duplications separate the vertebrate MTERF1 and MTERF2 lineages and the arthropod mTTF and mTerf5 lineages. Within SF2 the mouse has Mterf1a and Mterf1b. The family is named for termination factors, but physical association with DNA recurs in proteins whose roles differ. [PANTHER family](https://www.ebi.ac.uk/interpro/entry/panther/PTHR15437/) · [Mammalian MTERF2](https://pubmed.ncbi.nlm.nih.gov/19366608/) · [Fly mTerf5](https://pubmed.ncbi.nlm.nih.gov/22784680/)
+
+Human MTERF1 recognizes a terminator in the tRNA-Leu(UUR) gene. In contrast, the MTERF2 monomer binds DNA with little sequence preference, and human ChIP detects it across the mitochondrial genome. A report of promoter-selective MTERF2 binding was retracted. The root DNA specificity gain reaches both lineages. The SF1 clade rooted at PTN002693154 is the proposed pruning point for this gain. A role for MTERF2 in gene expression can be distinguished from the specific step of releasing a mitochondrial transcript. [MTERF1 structure](https://pubmed.ncbi.nlm.nih.gov/20550934/) · [Independent MTERF2 assay](https://pubmed.ncbi.nlm.nih.gov/20577816/) · [Human ChIP](https://pubmed.ncbi.nlm.nih.gov/21558281/) · [Retraction](https://pubmed.ncbi.nlm.nih.gov/26693524/)
+
+Fly mTTF protects two short noncoding sequences in mitochondrial DNA and impedes the polymerase there. In fly cells, loss of mTTF increased downstream sense and antisense RNA levels without reducing the mitochondrial DNA copy number. Fly mTerf5 occupies the same sites in a manner dependent on mTTF. Their perturbation phenotypes have opposite effects on replication pausing. These experiments argue for different molecular activities even when both partners participate in regulating transcription termination. Mouse Mterf2 and human MTERF1 seed the bilaterian matrix gain. Independent studies place human MTERF1 at an mtDNA terminator and human MTERF2 on mitochondrial DNA throughout the genome. The current QuickGO mouse nucleoid IDA maps to PMID 19366608. The matrix IBD in the pinned PAINT snapshot is an ancestral inference and is not an independent subfractionation experiment. [Fly binding](https://pubmed.ncbi.nlm.nih.gov/12626700/) · [Fly termination](https://pubmed.ncbi.nlm.nih.gov/15845400/) · [Fly transcription in cells](https://pubmed.ncbi.nlm.nih.gov/16648357/) · [Fly replication genetics](https://pubmed.ncbi.nlm.nih.gov/24068965/) · [Mouse nucleoid](https://pubmed.ncbi.nlm.nih.gov/19366608/)
+
+## Two guanine contacts in the human terminator
+
+In the 3MVA structure, the NH2 atoms of human MTERF1 Arg169 and Arg202 contact the O6 atoms of adjacent guanines at 2.71 and 2.48 Å, respectively. In human MTERF1, separate R169A and R202A substitutions reduce DNA binding and transcription termination. The two arginines contact different bases of the same duplex. Residues are numbered on Swiss-Prot Q99551 version 1. Coordinates use protein label chain A and DNA label chain C in 3MVA. The side-chain atoms are NH2 in both cases, and the acceptors are guanine O6 at chain C author positions 7 and 8. The mmCIF protein label alignment begins at position 4, corresponding to UniProt position 57. Distances are Euclidean distances between deposited nonhydrogen atoms, rounded to hundredths of an ångström. [3MVA](https://www.rcsb.org/structure/3MVA) · [Human MTERF1 mutagenesis](https://pubmed.ncbi.nlm.nih.gov/20550934/) · [Q99551 features](https://www.uniprot.org/uniprotkb/Q99551/entry)
+
+All 18 vertebrate SF2 sequences retain Arg at both MTERF1 positions. All 21 SF1 sequences lack Arg at both aligned positions. Human MTERF2 has Thr142 and Asn175 there. PANTHER 19.0 places these residues at one-based alignment columns 157 and 191. The fly mTTF protein has serine and phenylalanine at the aligned MTERF1 Arg169 and Arg202 positions, yet footprinting demonstrates sequence-specific binding to its own two targets. The alignment supports divergence in SF1, while the fly experiment shows that the human interface is not a universal requirement for recognition of a different terminator. [Fly specificity](https://pubmed.ncbi.nlm.nih.gov/12626700/) · [Human MTERF2 binding](https://pubmed.ncbi.nlm.nih.gov/19366608/)
+
+| Organism | Accession | Subfamily | Column 157 | Column 191 |
+|---|---|---|---|---|
+| HUMAN | Q99551 | SF2 | R | R |
+| MOUSE | Q8CHZ9 | SF2 | R | R |
+| MOUSE | B9EJ57 | SF2 | R | R |
+| HUMAN | Q49AM1 | SF1 | T | N |
+| MOUSE | Q8BKY8 | SF1 | T | S |
+| DROME | Q9V3F3 | SF6 | S | F |
+| DROME | Q9VEB4 | SF7 | V | K |
+| STRPU | A0A7M7N996 | SF6 | - | S |

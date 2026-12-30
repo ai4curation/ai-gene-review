@@ -79,3 +79,23 @@ Thus the two steroid-hormone-binding rows retain their non-core decisions. The s
 The ATP-metabolism comment concerns the existing GO:0046034 row (the review comment named GO:0006200). It remains ACCEPT because alpha2 performs ATP hydrolysis as part of the core transport reaction, which the single GO:0005391 core already states. The distilled core need not duplicate all broad parent annotations. The two cardiac specificity cautions remain MARK_AS_OVER_ANNOTATED: this follow-up adds no evidence that would warrant escalating the conservative calls to REMOVE. Other physiological and unresolved donor-assay decisions are unchanged. The older notes remain an append-only record; this section provides the concise biological rationale for the current changes.
 
 The independently reviewed follow-up passed focused validation (`just validate human ATP1A2`, 3fd1e7), rendering (f2c5c7), and validation of the new EDIT history record `2026-09-29T201203Z-codex-06c8e5.yaml` (399a22). The single generic-binding advisory is resolved by the supported molecular-function refinement. No repository-wide validation result is inferred from these focused checks.
+
+## 2026-11-04 ORGANELLES ER batch 1 (endoplasmic reticulum rows)
+
+- Row: GO:0005783 IEA (GO_REF:0000107, Ensembl projection from mouse Q6PIE5), qualifier is_active_in. No ER sub-compartment rows.
+- Traced the source via QuickGO: mouse Q6PIE5 GO:0005783 is_active_in IDA PMID:21731499 (MGI). Fetched the paper (full text). Myc-tagged alpha2 overexpressed in HeLa: [PMID:21731499 "Wild type α2 Na,K ATPase showed a typical plasmamembrane and slightly endoplasmic reticulum staining"]; the FHM2 R887 mutant colocalizes with calnexin and [PMID:21731499 "the mutant R887 protein is ineffectively exported from the endoplasmic reticulum-Golgi system"].
+- No pumping activity in the ER is shown, so the is_active_in qualifier is unsupported (qualifier left unchanged per policy).
+- Outcome: KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED (transit pool plus QC retention of an overexpressed mutant). No sub-compartment row. Added PMID:21731499 to references and publications/.
+
+## 2026-11-23 ORGANELLES endosome batch 1
+
+- Endosome IEA (Ensembl projection GO_REF:0000107 from rat P06686): KEEP_AS_NON_CORE kept, reason extended.
+- Donor traced (QuickGO 2026-11-23): rat Atp1a2 endosome is an RGD IDA from PMID:16893515 (fetched; abstract only). The abstract states endogenous alpha2 is in an endosome fraction of cultured skeletal muscle cells and moves to the plasma membrane on cyclic stretch (PI3K-dependent). Rat UniProt lists only membrane/cell membrane.
+- Kept non-core on deference to a positive donor abstract (recycling pool under a physiological trigger); UNDECIDED (CD247) is the alternative because fraction markers cannot be read and there is no human line. No stage row.
+
+## 2026-12-14 — PANTHER:PTHR43294 family review & COMPLETE upgrade
+
+- Upgraded `ATP1A2-ai-review.yaml` from `DRAFT` to `COMPLETE` as part of the `PANTHER:PTHR43294` human paralog family review (`PTHR43294:SF6`, leaf `PTN002535074`).
+- Regenerated `ATP1A2-phylo.yaml` with PANTHER 19.0 `residue_sites` projections and recorded `propagation_review` (`root_cause: NO_FAILURE_CORE`) with four MSA-verified `RETAINED` `residue_claims` on `UniProtKB:P50993` v1 (`1020 aa`) anchored to `UniProtKB:P05023` v1: `Glu219` (`216-LTGES-220`), `Asp374` (`374-DKTGTLT-380`), `Asp714` (`712-TGDGVND-718`), and TM5 `Ser779` (`776-TLTSNIPEI-784`, paired with TM6 `Asp808` in `806-CIDLGTD-812`) supporting electrogenic `3 Na+ : 2 K+` exchange (`GO:0005391`).
+- Added verbatim `supported_by` excerpts from cached `PMID:18728015`, `PMID:20100892`, `PMID:19751721`, `ATP1A2-phylo.yaml`, and `PTHR43294-bioinformatics/RESULTS.md` across all `ACCEPT` rows that lacked `supported_by`, resolving all validation warnings to zero.
+- Fetched and audited `ATP1A2-deep-research-affinage.md` (`correctness: MINOR_ISSUES`), recording three `AFFINAGE` `source_defects`: omission of obligate beta subunits (notably astrocytic `ATP1B2`/`HGNC:805`) from `partners`, attribution of pre-vertebrate *C. elegans* `eat-6` (`PTHR43294:SF13`) as a specific `ATP1A2` homolog in `dated_findings`, and generic GO slim `GO:0005215` grounding instead of `GO:0005391`.

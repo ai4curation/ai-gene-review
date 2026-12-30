@@ -50,8 +50,7 @@ Secondary, genuine localizations:
   [file:human/FTCD/FTCD-uniprot.txt "Golgi apparatus"]. Human data: PMID:14697341
   "The human formiminotransferase-cyclodeaminase binds reversibly to the Golgi
   membranes". Reversible association, not the catalytic compartment → non-core.
-- **Centrosome / centriole** — [file:human/FTCD/FTCD-uniprot.txt
-  "microtubule\n... organizing center, centrosome, centriole"] from PubMed:16534631
+- **Centrosome / centriole** — [source: file:human/FTCD/FTCD-uniprot.txt "microtubule ... organizing center, centrosome, centriole"] from PubMed:16534631
   (Golgi 58K protein localized to the centrosome; "More abundantly located around the
   mother centriole"). Secondary/structural → non-core.
 - **ER / ERGIC / smooth ER membrane** — ISS from rat ortholog (O88618) and one human

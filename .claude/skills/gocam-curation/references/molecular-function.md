@@ -14,7 +14,8 @@ does**, as specifically as the evidence allows.
 
 A bare `protein binding` (or any unqualified `*binding`) MF, with no functional
 consequence specified, is QC flag `BINDING_AS_FUNCTION`. Binding without a role
-does not advance causal understanding.
+does not advance causal understanding. When the binding itself is supported, the
+activity's verdict is `UNCERTAIN`, not `WRONG` (see `qc-and-consistency.md`).
 
 Co-IP, pull-down, and Y2H demonstrate **interaction only**. They do not, by
 themselves, license an "activates"/"regulates" claim — that needs a mechanistic

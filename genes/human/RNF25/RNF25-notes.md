@@ -27,3 +27,15 @@ on stalled/collided ribosomes.
 - Core MF: GO:0061630 ubiquitin protein ligase activity. Core BP: GO:0072344 rescue of stalled cytosolic ribosome; GO:0006511 ubiquitin-dependent protein catabolic process; GO:0085020 K6-linked ubiquitination; GO:0160127 protein-RNA covalent cross-linking repair.
 - protein binding IPI (HT screens, E2s): keep non-core / over-annotated.
 - NF-kB binding, nucleus: keep non-core (older AO7 role).
+
+## 2026-12-08 correction: PMID:27863242 is a mis-keyed reference
+
+The line above summarising "[PMID:27863242] cryo-EM/RQC study: RNF25 K6-linked
+ubiquitination, cytosolic ribosome, ubiquitin protein ligase activity" is wrong about
+the paper: Shao et al. 2016 is a cryo-EM study of translational GTPase complexes and its
+full text (PMC5119991) never mentions RNF14, RNF25 or GCN1. The UniProt rows citing it
+record findings of PMID:36638793 (Oltion et al. 2023). In that paper the K6 chains depend
+on RNF14, and RNF25 acts upstream by ubiquitinating RPS27A K113. PMID:37951216 shows that
+RNF25 is required for K6/K48 ubiquitylation of RNA-protein crosslinks, which RNF14
+catalyzes. The review now marks the RNF25 K6 row as over-annotated (necessity, not
+participation) and records WRONG_REFERENCE source defects on the affected rows.

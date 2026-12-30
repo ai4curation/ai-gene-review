@@ -11,7 +11,7 @@
 - C-terminal ATEV PDZ-binding motif binds MAGI1-3 PDZ4 [PMID:15509766]; SYNJ2BP stabilises DLL1/DLL4 via PDZ motif [PMID:24025447].
 - Cis-inhibition: NOTCH2NL relieves cis DLL1-NOTCH interactions [PMID:29856955 "At the molecular level, NOTCH2NL function by activating the Notch pathway through inhibition of cis Delta/Notch interactions."]
 - Lymphoid fate: DLL1 blocks B and promotes T/NK precursors [PMID:11581320].
-- DOS motif present in EGF1-2 (unlike DLL4) [file:human/DLL1/DLL1-deep-research-falcon.md].
+- DOS motif present in EGF1-2 (unlike DLL4) [file:human/DLL1/DLL1-deep-research-falcon_artifacts/artifact-01.md].
 - Ubiquitinated by MIB1 (Lys-613) -> endocytosis/pulling force (UniProt, by similarity).
 
 ## Curation decisions

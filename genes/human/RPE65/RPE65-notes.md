@@ -57,3 +57,15 @@
 - BP: GO:0007601 (visual perception).
 - BP: GO:0001523 (retinoid metabolic process) [and GO:0042574 retinal metabolic process].
 - Secondary MF/BP: GO:1901827 (zeaxanthin biosynthetic process) via lutein→meso-zeaxanthin isomerase activity — non-core, eye-specific carotenoid metabolism.
+
+## Second look (2026-12-22)
+Corrections to the notes above:
+- **Phospholipid binding.** The bovine source rows are experimental. Rpe65 binds the acidic phospholipids phosphatidylserine, phosphatidylglycerol and cardiolipin, and not basic or neutral lipids [PMID:19892706]. Phosphatidylserine binding is kept as non-core. The bovine phosphatidylcholine row looks inconsistent with that abstract; the full text was not available.
+- **Nucleus.** The mouse source is an IDA row (PMID:26404741), not an unsupported transfer. The paper is about CRB2 and uses RPE65 as an RPE marker.
+- **Rat transfers.** Circadian rhythm, response to light and camera-type eye development all trace to expression-pattern (IEP) rows in rat. In the circadian study the protein level did not change [PMID:12742352].
+- **GO:0050251 retinol isomerase** is not a parent of GO:0052885. It describes free retinol, and RPE65 uses retinyl esters.
+- **Dioxygenase terms.** Bovine RPE65 activity does not need O2 [PMID:26499794].
+- **Palmitoylation is debated.** None at significant stoichiometry in bovine RPE65 [PMID:19892706]; about 25%, at C112 and C146, in later work [PMID:30914787].
+- **PAINT.** The losses at the RPE65 node cover GO:0010436 and GO:0016121 only, so GO:0003834 still descends from PTN000830314. The family review now asks for a loss at PTN008307311, the shared ancestor of RPE65 and BCO2.
+- **GO-CAM.** No cached model contains RPE65 under a human, mouse, rat or zebrafish identifier.
+- GOA refresh: two ARBA rows (GO:0001523, GO:0120254) are no longer in GOA and were dropped; a second ISS row for GO:0052885 (from Q9YGX2) was added.

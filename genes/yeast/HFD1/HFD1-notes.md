@@ -1,9 +1,9 @@
 # HFD1 (YMR110C, UniProt Q04458) – review notes
 
 ## Identity and family
-- Fatty aldehyde dehydrogenase HFD1; EC 1.2.1.3 and EC 1.2.1.64; ALDH superfamily, closest to the human ALDH3 family [UniProt:Q04458 "Belongs to the aldehyde dehydrogenase family"].
+- Fatty aldehyde dehydrogenase HFD1; EC 1.2.1.3 and EC 1.2.1.64; ALDH superfamily, closest to the human ALDH3 family [source: file:yeast/HFD1/HFD1-uniprot.txt "Belongs to the aldehyde dehydrogenase family"].
 - PANTHER PTHR43570 (ALDEHYDE DEHYDROGENASE), subfamily SF16 [UniProt:Q04458].
-- C-terminal single-pass membrane anchor (predicted) [UniProt:Q04458 "Single-pass membrane protein"].
+- C-terminal single-pass membrane anchor (predicted) [source: file:yeast/HFD1/HFD1-uniprot.txt "Single-pass membrane protein"].
 
 ## Activities
 - Fatty aldehyde (hexadecenal) oxidation in the sphingosine-1-phosphate (S1P) degradation pathway: [PMID:22633490 "are responsible for conversion of the S1P degradation product hexadecenal to hexadecenoic acid"]. NAD+-dependent; UniProt lists EC 1.2.1.3 and the hexadecanal/hexadecanoate RHEA:33739 reaction with ECO:0000269 from this paper.
@@ -27,3 +27,13 @@
 ## GO term issues
 - GO:0047770 carboxylate reductase activity (IMP, PMID:22633490): GO:0047770 is EC 1.2.99.6 with an unspecified acceptor; HFD1 is NAD+-dependent, so the correct term is GO:0050061 long-chain fatty aldehyde dehydrogenase (NAD+) activity (or GO:0004029). MODIFY.
 - GO:0005743 mitochondrial inner membrane (Reactome TAS): MODIFY to outer membrane.
+
+## Audit to COMPLETE (2026-11-11)
+
+- Deep research: no provider deep-research file is available (no API keys in this session).
+- membrane (IBA) changed from ACCEPT to TOO_GENERAL (entailed by the accepted mitochondrial outer membrane).
+- Oxidoreductase (IEA) MODIFY now lists both supported descendants (GO:0018484, GO:0050061).
+- Reasons rewritten so that ACCEPT rows no longer argue over-generality; reference reviews added.
+- Module note: the module's Hfd1 annoton uses GO:0018484 (NAD+), matching the in vitro cofactor
+  [PMID:27669165 "WT Hfd1p catalyzes NAD+-dependent dehydrogenation of 4-HBz"]; the module lists NAD(P)+
+  as substrate, which could be tightened to NAD+.

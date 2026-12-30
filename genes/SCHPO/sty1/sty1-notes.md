@@ -31,12 +31,12 @@ Sty1 (aka Spc1, Phh1, Hog1-like) is the fission-yeast stress-activated MAP kinas
 
 ## Sexual differentiation / meiosis
 - Required for sexual development under nitrogen starvation; needed for ste11 induction and mating. [PMID:8824587 "Mutant spc1- cells are defective at arresting in G2 during nitrogen starvation and exhibit a poor mating ability"]
-- Negatively regulates conjugation under non-starvation via Srk1. [PMID:12080074 "overexpression of srk1+ inhibits the nitrogen starvation-induced arrest in G1"] (Srk1 negatively regulates entry into sexual development; sty1 acts through Srk1.)
+- Negatively regulates conjugation under non-starvation via Srk1. [source: PMID:12080074 "overexpression of srk1(+) inhibits the nitrogen starvation-induced arrest in G(1)."] (Srk1 negatively regulates entry into sexual development; sty1 acts through Srk1.)
 - Regulates ade6-M26 meiotic recombination hotspot via Atf1(Mts1) phosphorylation. [PMID:9819443 "protein-DNA interaction within cells is dependent upon the Spc1 MAP kinase, which phosphorylates the Mts1 protein"] -> grounds GO:0010520 regulation of reciprocal meiotic recombination and GO:0051445 regulation of meiotic cell cycle.
 
 ## Other processes
 - Translation adaptation: binds eEF2/eIF3a; sty1 mutants recover translation poorly after stress. [PMID:18065650 "We find Sty1... to bind to the translation elongation factor... eEF2... and the translation initiation factor... eIF3a"] -> grounds GO:1990625 neg reg of cytoplasmic translational initiation in response to stress.
-- Actomyosin ring integrity: SAPK downregulates CAR assembly by reducing For3 under stress. [PMID:32915139 "the SAPK pathway and its effector, MAPK Sty1, downregulates CAR assembly in S. pombe when its integrity becomes compromised... by reducing For3 levels"] -> grounds GO:1903500.
+- Actomyosin ring integrity: SAPK downregulates CAR assembly by reducing For3 under stress. [source: PMID:32915139 "the stress-activated protein kinase pathway (SAPK) and its effector, MAPK Sty1, downregulates CAR assembly in S. pombe when its integrity becomes compromised during cytoskeletal damage and stress by reducing For3 levels."] -> grounds GO:1903500.
 - Heterochromatin (mating-type silencing): MAPK pathway + Atf1/Pcr1 phosphorylation promote Swi6/HP1 heterochromatin assembly at mat locus. [PMID:15292231 "a phosphorylation event catalyzed by the conserved mitogen-activated protein kinase pathway is important for regulation of heterochromatin silencing by Atf1 and Pcr1"] -> grounds GO:0090055.
 - Positive regulation of protein import into nucleus: Sty1 required for stress-induced nuclear accumulation of Pap1. [PMID:9585505] -> grounds GO:0042307.
 
