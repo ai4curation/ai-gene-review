@@ -25,7 +25,7 @@ Older literature uses conflicting names for the three worm B9 proteins. Williams
 - Direct imaging: MKSR-1/B9D1 localizes to the **ciliary transition zone** in C. elegans sensory neurons [source: PMID:21422230 "This is evident for MKS-1, MKS-1 related-1 (MKSR-1)/B9D1, MKS-1 related-2 (MKSR-2)/B9D2, MKS-3/meckelin, NPHP-1, and NPHP-4"] (GFP-MKSR-1 imaged at TZ, Fig 1–2, Fig 8G). This is the basis of the WormBase IDA GO:0035869 (ciliary transition zone) annotation (PMID:21422230).
 - Localization is **co-dependent** among the B9 proteins: "Their subcellular localization is largely co-dependent, pointing to a functional relationship between the proteins" [PMID:19208769 abstract].
 - MKSR-1 TZ localization depends on upstream MKS-5: "mks-5 mutants failed to properly localize MKS-1, MKSR-1, and MKSR-2" [PMID:21422230].
-- MKSR-1::tdTomato is used as a TZ comarker [mks-2 review cites PMID:26982032, "MKSR-1::tdTomato and MKS-2::GFP are TZ protein comarkers"].
+- MKSR-1::tdTomato is used as a TZ comarker (the mks-2 review cites [source: PMID:26982032 "MKSR-1::tdTomato and MKS-2::GFP are TZ protein comarkers"]).
 
 ### The MKS module / complex
 - MKSR-1 is a member of the MKS/MKSR module together with MKS-1, MKSR-2, MKS-3, MKS-6: "MKS/MKSR module ... consisting of MKS-1/MKSR-1/MKSR-2/MKS-3/MKS-6" [PMID:21422230]. Modeled in GO as the **MKS complex (GO:0036038)**.

@@ -51,8 +51,7 @@ canonical transcriptional *readout* of the C. elegans epidermal antifungal immun
   >dozen-AMP module [source: PMID:33259791 "STAT/STA-2 and SLC6 (solute carrier)/SNF-12-dependent expression of antimicrobial peptide (AMP) genes"]. (UniProt records this as
   "Transcriptionally regulated by the transcription factor sta-2".)
 - Developmentally, nlp-29 oscillates with the molting cycle, peaking during lethargus
-  [UniProt DEVELOPMENTAL STAGE, ECO:0000269|PMID:33259791: "expressed in an oscillating
-  pattern with expression increasing during the lethargus phase"].
+  [source: file:worm/nlp-29/nlp-29-uniprot.txt "expressed in an oscillating pattern with expression increasing during the lethargus phase"] (UniProt DEVELOPMENTAL STAGE, ECO:0000269|PMID:33259791).
 - Tissue: weakly/not expressed without infection; upon *D. coniospora* infection expressed in
   hypoderm and in perivulval cells where spores adhere [UniProt TISSUE SPECIFICITY, PMIDs
   11717458/15048112/18394898/19380113]. The nlp-29 promoter (Pnlp-29::GFP, the "IFB" reporter)

@@ -43,7 +43,7 @@ checkpoint coupling M-phase entry to S-phase completion.
 ### PMID:7262539 (Sulston & Horvitz, 1981, Genetics) — ABSTRACT ONLY (no full text)
 - Classic "Isolation and genetic characterization of cell-lineage mutants of the
   nematode C. elegans" — the original lin mutant screen where **lin-6(e1466) was
-  isolated**. [confirmed via PMID:21146520 "first systematic search for mutants with defects in the normally invariant postembryonic cell lineages... (Sulston and Horvitz, 1981)"]
+  isolated**. (confirmed via [source: PMID:21146520 "first systematic search for mutants with defects in the normally invariant postembryonic cell lineages... (Sulston and Horvitz, 1981)"])
 - This is the basis for the IMP annotations to **nervous system development
   (GO:0007399), gonad development (GO:0008406), locomotion (GO:0040011)**.
 - These are pleiotropic downstream phenotypes of a general postembryonic DNA
