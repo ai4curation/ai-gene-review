@@ -481,8 +481,14 @@ not a constant.
   reaction-centre cytochrome, whose N-terminal domain it names as Pfam-13435; a live InterPro
   lookup on 2026-12-30 resolves `PF13435` as "Cytochrome c554 and c-prime", integrated into
   `IPR023155`, not `IPR003321`. The screen therefore does not discard the family AvECN is argued
-  to descend from, and the objection as written was false. Rule 2's real weakness is the one
-  above — it keeps a protein because InterPro has not named it. And its one tunable element,
+  to descend from, and the objection as written was false. **A weaker form of it does survive,
+  though**, and is not the same point from the other side: the paper's conclusion is that at least
+  some nanowires evolved from non-filamentous multiheme cytochromes, and the *T. tepidum* c552 it
+  points to is itself a classified family, whatever entry it carries. So rule 2 discards classified
+  multiheme cytochromes while a true positive is argued to descend from a classified multiheme
+  cytochrome lineage. That is a real tension; what it is not is the specific claim that the screen
+  removes `IPR003321`, the family AvECN descends from. Rule 2's other weakness is the one above —
+  it keeps a protein because InterPro has not named it. And its one tunable element,
   the `IPR051174` exemption, is fitted on the training positives and is also exactly what
   retains the held-out `B5EHF0`, so the held-out test does not independently validate it.
   See the project page for the longer version.
