@@ -8,7 +8,7 @@
 **Species:** Saccharomyces cerevisiae (strain ATCC 204508 / S288c)  
 **UniProt ID:** P31115  
 
-DEG1 encodes the third characterized tRNA:pseudouridine synthase (Pus3p) in yeast, responsible for the formation of pseudouridine at positions 38 and 39 in the anticodon loop of transfer RNAs [PMID:9430663; quoted from the paper, not in our copy: Lecointe et al., 1998, J Biol Chem - Characterization of yeast protein Deg1 as pseudouridine synthase (Pus3) catalyzing the formation of psi 38 and psi 39 in tRNA anticodon loop].
+DEG1 encodes the third characterized tRNA:pseudouridine synthase (Pus3p) in yeast, responsible for the formation of pseudouridine at positions 38 and 39 in the anticodon loop of transfer RNAs (Lecointe et al., 1998, J Biol Chem, "Characterization of yeast protein Deg1 as pseudouridine synthase (Pus3) catalyzing the formation of psi 38 and psi 39 in tRNA anticodon loop", PMID:9430663).
 
 ## Molecular Function
 
