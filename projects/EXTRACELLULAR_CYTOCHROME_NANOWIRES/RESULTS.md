@@ -72,7 +72,9 @@ cytochromes from *Desulfovibrio* species also have similar haem structures (PDB 
 1gyo, 2bq4 and 2e84) … All four structures have consecutive histidines causing tight
 haem T-junction with similar haem–haem distances. However, none of the c3 cytochromes
 is known to form nanowires." At the Fe–Fe level that is not what the coordinates say:
-all three sit 1.0–3.0 Å *above* the filament band and separate cleanly from it. The
+all three sit 1.0–1.3 Å *above* the filament band and separate cleanly from it (11.4, 11.6 and
+11.7 Å against the band's upper edge of 10.4 Å; an earlier revision said 1.0–3.0, taking its
+maximum from the band's *lower* edge, which is not a distance above the band). The
 paper is describing edge-to-edge porphyrin contact and T-stacking geometry, which is a
 different measurement, so this is not a contradiction of the paper — but it does mean
 the c3 entries cannot be used to argue that spacing is non-specific.
@@ -131,11 +133,13 @@ measurement.** They state that [source: PMID:35798889 "we looked at all 853 entr
 [source: PMID:35798889 "Notably, all of the heme pairs of OmcS and OmcE, which form cytochrome filaments, fell into the two major clusters characteristic of closely spaced hemes"].
 
 **The distance half is the closer analogue, and it says the same.** PDB-wide,
-[source: PMID:35798889 "Most of the minimum distances fell into the 3"]-4 Angstrom range, and of the filaments themselves,
-[source: PMID:35798889 "The minimum edge-to-edge distances between hemes are also similar, ranging from 3.5"]-4.0 Angstrom. So by distance too the filaments sit in the PDB-wide mode.
+[source: PMID:35798889 "Most of the minimum distances fell into the 3"]-4 Angstrom range, and of OmcE and OmcS specifically,
+[source: PMID:35798889 "The minimum edge-to-edge distances between hemes are also similar, ranging from 3.5"]-4.0 Angstrom. So by distance too those two filaments sit in the PDB-wide mode; the survey says
+nothing about the other four in the table above.
 
 So the filaments' heme-pair geometry is **not** distinctive, reached by these authors from 853
-depositions where this project reached it from `2J7A` and `1OAH` in a set of five. The paper draws
+depositions. This project reached a **parallel** result for a different quantity, from `1OAH`,
+`2J7A` and `3L1T`, all three at 9.7 Angstrom in the table above. The paper draws
 the same line the table above draws: pair geometry clusters with everything else, while the
 inter-subunit coordination "seems to be unique".
 

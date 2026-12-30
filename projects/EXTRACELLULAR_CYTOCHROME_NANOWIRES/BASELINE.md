@@ -491,7 +491,7 @@ not a constant.
   it keeps a protein because InterPro has not named it. And its one tunable element,
   the `IPR051174` exemption, is fitted on the training positives and is also exactly what
   retains the held-out `B5EHF0`, so the held-out test does not independently validate it.
-  See the project page for the longer version.
+  The project page carries the narrative version; the two sub-points above, the surviving c552 tension and the `IPR051174` exemption being fitted on the positives, are recorded here only.
 - **Two domains, six proteomes.** The *S. oneidensis* run is a sanity check, not a
   measurement. Untested: the ANME and Methanoperedenaceae OmcZ-type cytochromes, where
   there is no solved filament to score against.
