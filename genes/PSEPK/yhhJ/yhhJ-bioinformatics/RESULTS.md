@@ -12,9 +12,11 @@ curl -fsSL 'https://pmc-oa-opendata.s3.amazonaws.com/PMC7055658.1/mSystems.00808
 python check_yhhj.py P0AGH1.txt Table-S3.xlsx | diff - Sueki-Table-S3.tsv
 ```
 
-## Native locus
+## Gene order in KT2440 and E. coli
 
 The rbbA coding sequence ends at 5940160 on the plus strand. PP_5208 begins at 5940162 on the same strand. In RefSeq NC_002947.4, the PP_5208 product is WP_010955732.1, annotated as an ABC transporter permease. The one-base gap makes RbbA a candidate partner. Gene spacing does not establish physical association or ATP coupling. [RefSeq feature table](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002947.4&rettype=ft&retmode=text&seq_start=5927000&seq_stop=5947000)
+
+In E. coli K-12 MG1655, rbbA (b3486) and yhhJ (b3485) overlap by one base on the minus strand, preserving the KT2440 gene order in the direction of transcription. On NC_000913.3, the rbbA CDS spans complement(3626803..3629538) and the yhhJ CDS spans complement(3625679..3626803). TCDB 3.A.1.105.16 groups YhhJ with RbbA and YhiI in a putative ABC export system of unknown substrate. Conserved gene order and this database proposal support RbbA as a candidate coupling partner. Neither establishes ATP-dependent transport by the native KT2440 pair. [MG1655 RefSeq feature table](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000913.3&rettype=ft&retmode=text&seq_start=3625001&seq_stop=3630000) · [TCDB system description](https://www.tcdb.org/search/result.php?acc=P0AGH1&tc=3.A.1.105.16)
 
 “P. putida was grown in glucose-containing M9 minimal medium in three biological replicates, and paired RNA-Seq and Ribo-Seq were performed.” [PMID:40413180](https://pubmed.ncbi.nlm.nih.gov/40413180/) The deposited matrix records PP_5208 footprints in all three KT2440 cultures. This is evidence for expression. [Source matrix](https://raw.githubusercontent.com/jdtibochab/pputidame/8a02709511296499fee154285661ac27ad8c9c62/datasets/omics/RS-counts.csv) · [Extracted row](RS-counts.csv)
 
