@@ -1,9 +1,11 @@
 # GOLGA8A
 
-The human GM88 submission AF204231 encodes a 631-residue protein. Its entire C-terminal 30 residues match both golgin-67 cDNA products. Swiss-Prot assigns the two golgin-67 papers to GOLGA8B isoform 2. The comparison supports Golgi localization by similarity for GM88. [PMID:10660574, PMID:10677249]
+The 631-residue GM88 deposit AF204231 includes the same last 30 residues as the two short human golgin-67 cDNAs. The Swiss-Prot assignment of the short clones to GOLGA8B isoform 2 makes Golgi targeting an inference by similarity for GM88. [PTHR10881 sequence and HPA records](../../../interpro/panther/PTHR10881/PTHR10881-GOLGA8AB-evidence.tsv) [source: PMID:10660574 "The C-terminal region of golgin-67, which contains a predicted transmembrane domain, was demonstrated to be essential for its Golgi localization."]
 
-The expansion associated with atypical frontotemporal lobar degeneration is intronic. The authors discuss GOLGA8A locus deletions in the population and leave the role of protein dosage open. The increase in blood after intracerebral hemorrhage is a biomarker observation. Neither study identifies a biochemical function. [PMID:41820575, PMID:26738811]
+The intronic repeat is associated with atypical frontotemporal lobar degeneration. The authors considered protein dosage in light of population deletions. [source: PMID:41820575 "While GOLGA8A locus deletions in the general population suggest that loss of GOLGA8A expression is not the primary driver of disease, we cannot exclude potential misregulation of the GOLGA8 gene cluster."]
 
-HPA051808 gives Golgi staining in HEK293, HeLa and U2OS, with additional cytosolic staining in HEK293 and U2OS. HPA assigns both genes the same images and flags antibody recognition of multiple gene products. The two records and their cell-line calls are transcribed in the family evidence table. The human GOLGA8-HA construct used in HeLa supports a group-level trans-Golgi signal. [PMID:37096163]
+Elevated blood levels after intracerebral hemorrhage are a biomarker observation. [source: PMID:26738811 "The GOLGA8A level was increased in the blood of patients who suffered a primary ICH."]
 
-The PANTHER 19 accession-matched leaf is PTN002474700 (PTHR10881:SF64). Swiss-Prot instead reports SF63 for A7E2F4. The node assessments use the tree release consistently.
+HPA051808 stains the Golgi in HEK293, HeLa and U2OS cells and the cytosol in HEK293 and U2OS cells. Both HPA records use the same antibody and selected images. The authors of the HeLa imaging study used GOLGA8 collectively. [source: PMID:37096163 "We herein use GOLGA8N interchangeably with GOLGA8 to include highly homologous family members."]
+
+The exact PANTHER 19 leaf PTN002474700 belongs to SF64. Swiss-Prot A7E2F4 reports SF63. The UniProt cross-reference is flagged for a release check. [PTHR10881 sequence and HPA records](../../../interpro/panther/PTHR10881/PTHR10881-GOLGA8AB-evidence.tsv)
