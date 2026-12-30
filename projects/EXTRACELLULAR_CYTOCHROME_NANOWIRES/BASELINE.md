@@ -487,7 +487,7 @@ not a constant.
   points to is itself a classified family, whatever entry it carries. So rule 2 discards classified
   multiheme cytochromes while a true positive is argued to descend from a classified multiheme
   cytochrome lineage. That is a real tension. What was false was never that the screen
-  removes `IPR003321` — it does, as four sentences above say — but the identification of
+  removes `IPR003321` — it does, as above — but the identification of
   `IPR003321` as the family AvECN descends from. Rule 2's other weakness is the one above —
   it keeps a protein because InterPro has not named it. And its one tunable element,
   the `IPR051174` exemption, is fitted on the training positives and is also exactly what
