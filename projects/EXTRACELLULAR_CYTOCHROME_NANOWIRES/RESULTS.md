@@ -36,8 +36,10 @@ Across six proteins carrying four, six and eight hemes, from two domains of life
 folds differ, the median nearest-neighbour Fe–Fe
 distance falls in a band about 1.7 Å wide, **8.7–10.4 Å**. (An earlier revision said "no
 sequence or fold similarity", which overstates it: all six carry `IPR036280`, a *homologous*
-superfamily, and PMID:37290436 relates AvECN to the c552 family by profile-profile search. The
-failed searches were structural.) The band widened when the
+superfamily, and PMID:37290436 relates AvECN to a c552-family protein by profile-profile search.
+The failed searches were structural. That c552 is the *T. tepidum* reaction-centre cytochrome,
+Pfam-13435 under `IPR023155`, not the `IPR003321` Cytochrome c552 the screen excludes; an
+objection built on treating them as one family is withdrawn in `BASELINE.md`.) The band widened when the
 *Desulfuromonas* filament was added: it is the tightest-packed member measured, 0.4 Å
 below the previous lower edge, which moves NrfA's 9.7 Å from just inside the band to
 near its middle. The two independent OmcZ
@@ -111,7 +113,17 @@ interface — and every non-filament is at 1.10× or above. The "chains continuo
 nothing out of class, where it is entailed by the ratio (a chain counts as continuous exactly
 when the ratio clears the factor, so 0 follows from ≥1.10× and is not separate corroboration);
 it carries real information only in class, where 7/7 and 3/3 against 4/16 is the interesting
-split. The strongest control is
+split.
+
+**The literature states this discriminator in words, and more strongly than eight structures
+can.** The OmcE paper says of the inter-subunit coordination that it [PMID:35798889, "To the
+best of our knowledge, the coordination of a heme in one subunit by a histidine in an adjacent
+subunit in both the OmcE and OmcS filaments seems to be unique among all c-type cytochrome
+structures solved to date"]. That is the same claim this table measures geometrically, asserted
+by authors comparing against the solved c-type cytochrome structures rather than against the five
+non-filaments here. It does not remove the need for a larger out-of-class comparator, since their
+statement is a knowledge claim and not a reported screen, but it means the 1.00x result is
+consistent with a published survey rather than resting only on this test set. The strongest control is
 `2J7A`, the NrfHA complex, where electrons genuinely do cross a subunit interface
 during catalysis: even there the closest inter-subunit Fe–Fe is 10% longer than the
 intra-subunit spacing, and no heme's nearest neighbour is in the other subunit. That

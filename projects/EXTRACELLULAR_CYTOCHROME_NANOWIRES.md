@@ -312,11 +312,14 @@ gave a mechanistic rule, *not a lipoprotein* (a lipid-anchored protein is tether
 not a free polymer subunit), and a classification rule, *no named InterPro family*
 (the characterised subunits carry only superfamilies and structural domains, while
 the false positives are already classified as Cytochrome c552, Octaheme c-type
-cytochrome and the like). That second rule has an awkwardness worth stating, found when the
-archaeal reviews were curated: the paper derives AvECN itself from the **c552 family**, by
-profile-profile HMM search and by superposing its helices on the c552 N-terminal domain. So the
-rule excludes candidates for belonging to a family that at least one true positive is argued to
-descend from, and it works only because InterPro has not placed the filament subunits in it. That
+cytochrome and the like). An objection recorded here against that second rule has been
+**withdrawn**: it held that the paper derives AvECN from the *c552 family* the rule excludes, so
+the screen discards a family a true positive descends from. Those are two families sharing a
+trivial name. The screen removes `IPR003321` Cytochrome c552 (`PF02335`), the NrfA catalytic
+family carried by our own nitrite-reductase control; the paper's c552 is the *T. tepidum*
+reaction-centre cytochrome, whose N-terminal domain is Pfam-13435, which InterPro resolves as
+"Cytochrome c554 and c-prime" under `IPR023155`. `BASELINE.md` records the lookup. The rule's
+real weakness is that it keeps a protein because InterPro has not named it. That
 is the same annotation-coverage dependence as the transmembrane clause in
 [BASELINE.md](EXTRACELLULAR_CYTOCHROME_NANOWIRES/BASELINE.md), and it is the clearest reason to
 keep calling this the weakest of the two rules. Fitting two rules to four positives is an obvious way to

@@ -472,9 +472,17 @@ not a constant.
   It survived an archaeal test it was never tuned on, which is real evidence, but it remains
   close to "the positives are unclassified" — partly a fact about what InterPro has curated
   rather than about the biology. If InterPro ever builds a family for this class, the rule
-  inverts. Worse, it excludes candidates for carrying **Cytochrome c552**, and PMID:37290436
-  derives AvECN itself from the c552 family by profile-profile search; the rule works only
-  because InterPro has not placed the filament subunits in it. And its one tunable element,
+  inverts. **A second objection recorded here was wrong and is withdrawn.** It said the rule
+  excludes candidates for carrying Cytochrome c552 while PMID:37290436 derives AvECN from the
+  c552 family, so the screen discards a family a true positive descends from. Those are two
+  families sharing a trivial name. The entry the screen removes is `IPR003321` Cytochrome c552
+  (`PF02335`, `PTHR30633`, `cd00548`) — the NrfA catalytic family, carried by our own
+  `DESPS/nrfA` control alongside `EC=1.7.2.2`. The paper's c552 is the *T. tepidum*
+  reaction-centre cytochrome, whose N-terminal domain it names as Pfam-13435; a live InterPro
+  lookup on 2026-12-30 resolves `PF13435` as "Cytochrome c554 and c-prime", integrated into
+  `IPR023155`, not `IPR003321`. The screen therefore does not discard the family AvECN is argued
+  to descend from, and the objection as written was false. Rule 2's real weakness is the one
+  above — it keeps a protein because InterPro has not named it. And its one tunable element,
   the `IPR051174` exemption, is fitted on the training positives and is also exactly what
   retains the held-out `B5EHF0`, so the held-out test does not independently validate it.
   See the project page for the longer version.
