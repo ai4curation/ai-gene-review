@@ -3720,9 +3720,12 @@ class ReferenceReplacement(ConfiguredBaseModel):
     """
     A curated identifier remapping. Keep the original Reference.id and original_reference_id; declare the target in references and explicitly cite it in supported_by when quoting its text. Record how the mapping was established in review_notes. A duplicate-record deletion is not a retraction of the paper.
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review',
+         'slot_usage': {'reference_id': {'description': 'The identifier that replaces '
+                                                        'the original one.',
+                                         'name': 'reference_id'}}})
 
-    reference_id: str = Field(default=..., description="""The source quoted or cited: a CURIE (PMID:, DOI:, Reactome:), a file in the repository (file:), or a web page with a committed copy (url:).""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText', 'ReferenceReplacement'],
+    reference_id: str = Field(default=..., description="""The identifier that replaces the original one.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText', 'ReferenceReplacement'],
          'implements': ['dcterms:references']} })
     review_notes: Optional[str] = Field(default=None, description="""Free-text note explaining the relevance/correctness judgment (e.g. what was verified, or why a citation is wrong, disputed, or low quality).""", json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceReview', 'ReferenceReplacement', 'FindingReview']} })
     reason: ReferenceReplacementReasonEnum = Field(default=..., description="""Why the source identifier should resolve to the target reference.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FullTextRequest',
