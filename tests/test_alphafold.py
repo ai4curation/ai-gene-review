@@ -321,7 +321,12 @@ def test_report_does_not_warn_about_existence_for_a_protein_level_entry():
     rec = record("MKTA", [])
     rec.protein_existence = 1
     report = build_report(rec, conf, gene="X")
-    assert not any("protein existence" in caveat for caveat in report.caveats)
+    marker = "records this entry as PE"
+    assert not any(marker in caveat for caveat in report.caveats)
+    # The negative above is only meaningful if the marker is the wording a
+    # non-protein-level entry actually emits.
+    rec.protein_existence = 3
+    assert any(marker in caveat for caveat in build_report(rec, conf, gene="X").caveats)
 
 
 def test_report_to_dict_is_yaml_friendly():

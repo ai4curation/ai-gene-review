@@ -127,8 +127,10 @@ def feature_confidence(
     A feature covering the whole modelled sequence is left out: its mean pLDDT is
     the report's own ``mean_plddt``, so the row restates the model-wide figure
     rather than saying anything about the feature. UniProt annotates such spans
-    freely -- ``CHAIN 1..N`` on every single-chain entry, interaction ``REGION``s
-    over most of a scaffold -- and they would otherwise dominate the table.
+    freely -- ``CHAIN 1..N`` on every entry that is not processed -- and they
+    would otherwise dominate the table. Only exactly-full-span features are
+    dropped: a ``REGION`` over most of a scaffold is kept, since its mean can
+    differ from the model-wide one.
     """
     rows = [
         FeatureConfidence(

@@ -132,8 +132,8 @@ confidence on a sequence that is not a product.
 ### The one that adds something (ATXN7L3B)
 
 In a 97-residue protein whose record annotates nothing but a disordered C-terminus,
-the model finds one ordered block, 4–45 at pLDDT 90.8, with everything from 46
-onwards below 50. The review's core function is protein sequestering activity
+the model finds one ordered block, 4–45 at pLDDT 90.8, with 46–97 a single
+low-confidence span (below the tool's 70 cutoff, mean 48.7). The review's core function is protein sequestering activity
 through ENY2 binding but maps it to no region. The ordered block is therefore a
 candidate ENY2-binding module and a concrete thing to truncate in the
 `suggested_experiments` sense. It is a hypothesis, not an annotation action, and it
@@ -152,9 +152,10 @@ the same change as this page:
    secreted-protein case readable at all.
 2. **Whole-protein features drowned the table.** A feature covering the entire
    modelled sequence has the report's own `mean_plddt` by construction, so the row
-   restates the global figure. UniProt annotates these freely: ATXN7L3B's
-   `CHAIN 1..97`, CFLAR's `REGION 1..480 Interaction with TRAF1 and TRAF2`. They
-   are now left out.
+   restates the global figure. UniProt annotates these freely: a full-length
+   `CHAIN 1..N` sits on every entry that is not processed, which is five of the ten
+   here — PHLPP2 `1..1323`, PLK5 `1..336`, HYI `1..277`, ATP6AP1L `1..224` and
+   ATXN7L3B `1..97`. They are now left out.
 3. **Nothing warned about conceptual ORFs.** The report now names the entry's
    UniProt `PE` level when it is not "evidence at protein level", so the
    ATP6AP1L trap is visible in the report rather than in the reviewer's memory.
@@ -178,6 +179,8 @@ the same change as this page:
   `DISULFID` bonds are a structural claim a model could check directly by Cα–Cα
   distance. `DISULFID` is not in the placed feature set because confidence alone
   cannot assess a pairing.
-- **Overlapping interaction regions.** CFLAR still reports eight nested `REGION`
-  rows with means between 73 and 81. Dropping only the exactly-full-length spans
-  helps; a reviewer still has to read past the rest.
+- **Overlapping interaction regions.** CFLAR still reports nine nested `REGION`
+  rows with means between 73.3 and 93.6. The full-length filter drops nothing for
+  it: on a 480-residue sequence the widest of those regions is `REGION 1..435`
+  (76.84) and the next `REGION 192..480` (76.42), so neither is full span. A
+  reviewer still has to read past all nine.
