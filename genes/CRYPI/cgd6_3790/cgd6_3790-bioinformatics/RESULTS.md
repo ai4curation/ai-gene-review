@@ -10,3 +10,9 @@ Run `python compare.py` from this directory to retrieve entity 1 from each RCSB 
 - 1VSV entity 1: Q5CWT6 1–339, polymer 21–359, 339/339 identical; differences: none
 - 3CIF entity 1: Q5CWT6 1–339, polymer 21–359, 337/339 identical; differences: C153S, F298L
 - 3CPS entity 1: Q5CWT6 4–339, polymer 19–354, 336/336 identical; differences: none
+
+## TreeGrafter source
+
+PANTHER 20 places PTN002585998 below the PTN008507066 cytosol IBD in the GAPDH family. The family tree gives the following path from the root to the graft.
+
+`PTN008507066 → PTN000089475 → PTN007466865 → PTN008507067 → PTN009244709 → PTN000851308 → PTN002585998`. The terminal node of this path is an internal Alveolata speciation node in SF76. Its reviewed cellular-component terms include GO:0005829. [PTHR10836 tree, release 20](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR10836)
