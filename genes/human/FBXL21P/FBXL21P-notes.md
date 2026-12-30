@@ -1,0 +1,17 @@
+# Human FBXL21P
+
+## Human coding sequence
+
+AF129533.1 (CDS 22..>1323, AAF04467.1) has TAT at nucleotides 187–189, encoding Tyr56. In NR_152421.1 the aligned nucleotides 570–572 are TAA. The reference transcript stops within the predicted F-box (residues 39–85 of Q9UKT6), before the leucine-rich repeats. AF129533.1 is annotated as a partial CDS. No population frequency follows from these two records. The human U-2 OS clock study measured FBXL3 and explicitly cited NR_152421.1 when discussing a possible species difference. Comparative genomics independently identifies the syntenic human pseudogene. [PMID:39141353](https://pubmed.ncbi.nlm.nih.gov/39141353/) [PMID:39452101](https://pubmed.ncbi.nlm.nih.gov/39452101/)
+
+## Experimental attribution
+
+The 1999 paper describes family discovery by both sequence search and a two-hybrid assay. Its abstract calls the proteins subsequently characterized representatives. The corresponding Fbl3b submission is AF129533.1. The publisher's full text could not be added by the repository's OA cache warmer. The reference carries a figure request to verify attribution to Fbl3a versus Fbl3b before treating the HeLa assays as evidence for FBXL21P. [PMID:10531035](https://pubmed.ncbi.nlm.nih.gov/10531035/)
+
+The two BioPlex records are affinity purifications with FBXL21P as an expressed bait and ubiquitin as prey. Neither tests native expression from the reference locus. CPX-2748 explicitly gives paralogy as its evidence. No FBXL21P entry was found in the repository HPA subcellular table or the GO-CAM activity index. [PMID:28514442](https://pubmed.ncbi.nlm.nih.gov/28514442/) [PMID:33961781](https://pubmed.ncbi.nlm.nih.gov/33961781/)
+
+Full-length ovine Fbxl21 co-purifies with CRY1 in transfected COS7 cells, whereas the shorter splice variant lacks this property. Mouse Past-time and knockout experiments support control of clock period or activity organization, depending on the allele. The mouse locus and the separate human clock gene FBXL3 cannot provide evidence for native human FBXL21P translation. The literature search used FBXL21P, FBXL21, FBL3B, AF129533 and NR_152421.1. The Perplexity provider was unavailable, and the primary studies were reviewed manually. [PMID:18953409](https://pubmed.ncbi.nlm.nih.gov/18953409/) [PMID:23452855](https://pubmed.ncbi.nlm.nih.gov/23452855/) [PMID:23452856](https://pubmed.ncbi.nlm.nih.gov/23452856/)
+
+RefSNP rs780782275 places both A>G and A>T at NC_000005.10:g.135936762. The reference codon TAA becomes TAG with G and TAT with T. The GnomAD_exomes frequency record in dbSNP counts G once among 365568 alleles. The Tyr-restoring T allele has a submission but no frequency record in this snapshot. This single-site comparison does not phase the other coding bases or establish translation. [RefSNP rs780782275](https://www.ncbi.nlm.nih.gov/snp/rs780782275)
+
+The human polymorphic pseudogene study identifies FBXL21 in Table 2 by comparison of genomic and transcript sequences. Its rs17169429 (+27) is nearby. It is distinct from the codon-56 RefSNP. The schizophrenia association study tests markers at the locus and cites ESTs. The dendritic-cell expression study focuses its functional experiment on UBE2L6, and the coeliac association study identifies risk regions elsewhere. [PMID:20210993](https://pubmed.ncbi.nlm.nih.gov/20210993/) [PMID:18404645](https://pubmed.ncbi.nlm.nih.gov/18404645/) [PMID:19028597](https://pubmed.ncbi.nlm.nih.gov/19028597/) [PMID:19240061](https://pubmed.ncbi.nlm.nih.gov/19240061/)
