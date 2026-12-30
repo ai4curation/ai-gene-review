@@ -1,0 +1,219 @@
+---
+title: "Executable models: could rdc run our spatial models?"
+maturity: SCOPING
+tags: [PIPELINE]
+species: [DICDI]
+autolink_gene_symbols: false
+---
+
+# Could rdc run our spatial models?
+
+Part of [EXECUTABLE_MODELS](../EXECUTABLE_MODELS.md). Assessed 2026-12-30, at rdc
+revision `7ba49fd`.
+
+[rdc](https://github.com/ihh/rdc) is Ian Holmes's compiler for models in which cells or
+molecules sit on a grid and react with their neighbours at random times. You write a few
+rules in Prolog; it produces a small WebAssembly program that runs in a browser or in
+Node.js.
+
+## Recommendation
+
+**Prototype only, for now.** rdc does something none of our engines can: signals that
+travel through space. It is worth keeping as an optional tool for the few modules where
+that matters. It should not become a dependency of validation or of the site yet, for
+three reasons:
+
+1. **There is no licence.** Until rdc has one, we cannot copy its runtime or viewer into
+   our site.
+2. **It is new.** Its history starts in November 2026 and it went public on 2026-12-30 (UTC).
+   It is carefully tested, but we still hit a bug that silently halves a rate (below).
+3. **Few modules need it.** For pathways inside one cell, the engines we have are simpler
+   and exact.
+
+Reconsider when rdc has a licence and that bug is fixed, and when we have a second
+module that needs space.
+
+## What we tried
+
+Everything here ran with rdc as an outside tool. `run.py` fetches a pinned revision into a
+git-ignored folder; the repository gains no dependency.
+
+### 1. Our existing Boolean models, translated automatically
+
+`run.py` turns a module's Boolean network into rdc rules with no hand editing. Each grid
+site is one independent cell, and each step switches on or off after a random wait.
+
+All 16 curated scenarios for the p38, ERK and JAK-STAT modules behaved as they do in our
+own engine. No simulated cell was ever found in a state our exact method rules out.
+
+This shows the translation works. It is not a reason to switch: our method checks every
+possible state, while a simulation only samples them (it visited 164 of the 188 states in
+the ERK cycle). What a simulation adds is proportions, such as 27% of cells having ERK on at
+a given moment, but those depend on rates we made up (every step at rate 1).
+
+### 2. A model where space matters: cAMP waves in *Dictyostelium*
+
+Starving *Dictyostelium* amoebae gather by passing pulses of cAMP from cell to cell. Our
+module [`dicty_extracellular_camp_relay`](../../modules/dicty_extracellular_camp_relay.html)
+describes this, but as a Boolean network it cannot show it: with cAMP breakdown on,
+everything is off, and with breakdown off, the relay is stuck either on or off. There are no
+pulses and no waves.
+
+We wrote the module as an rdc model by hand ([`camp_relay.pl`](https://github.com/ai4curation/ai-gene-review/blob/main/projects/EXECUTABLE_MODELS/rdc/camp_relay.pl)).
+Cells stay still, cAMP spreads between them, and one edge is stimulated twice. We then
+removed one gene at a time, changing nothing else, with ten random runs each.
+
+![Snapshots of the simulated field for wild type and mutants](rdc/waves.png)
+
+| Case | What the model does | What is reported for cells | Match |
+|---|---|---|---|
+| Wild type | One wave per stimulus, then quiet (9 of 10 runs; in one, firing continued) | Waves of cAMP | Yes |
+| *carA* null | Nothing is passed on | The module's premise; no paper quoted here | Not tested |
+| *acaA* null | Stimulated cells respond, but nothing is passed on | Fails to aggregate | Consistent |
+| *pdsA* null | One front, then cAMP stays high and cells fire out of step | Fails to aggregate unless the enzyme is added back | Consistent |
+| *regA* null, wired as in the module | **Every cell locks on** | **Still makes waves, with too many spiral centres** | **No** |
+| *regA* null, with a second off-switch added | Cells keep firing in disorganised bursts | As above | Closer |
+
+"Consistent" is deliberately weak. The papers report whether cells aggregate, and our
+cells do not move, so the model only shows whether the signal would reach them.
+
+The model also makes a prediction no other engine here could: waves need enough cells.
+They crossed the field in all runs with 40% or more of sites filled, in 7 of 10 at 30%, and
+in none at 20% or below. The threshold depends on our made-up rates; that there is one
+does not.
+
+### What this says about the module
+
+The module has RegA as the only thing that switches a cell off, "letting the oscillator
+reset rather than saturate". If that were the whole story, cells without RegA would
+stay on for good. They do not: *regA* mutants show
+[source: PMID:17659086 "crowded-wave phenotypes due to the emergence of abnormally large numbers of spiral cores"].
+So something else must also switch cells off. Two candidates for a curator to check:
+
+- the receptor adapting to a steady signal, which the module does not mention;
+- the other enzyme that breaks down cAMP inside the cell, DdPDE6
+  [source: PMID:17040207 "cAMP-/cGMP-stimulated class II DdPDE6"].
+
+The module also has no recovery period after a pulse. We had to add one, because a wave
+needs it. Neither change has been made to the module; that needs its own evidence and
+its own pull request.
+
+### How far to trust it
+
+- **The rates are invented.** We tuned the wild type until it gave clean repeated waves;
+  only 4 of the first 16 settings did, all with a long recovery. The mutants were not tuned.
+- **Time and distance have no units**, so wave speed and period cannot be compared with
+  real cells.
+- **The *regA* result follows from the wiring**, not from the rates: with the only
+  off-switch gone, nothing can switch off.
+- **We did not count spiral centres**, so "closer" is a judgement from the pictures and
+  from cells not locking on.
+
+## Where rdc fits beside the other engines
+
+| Question | Engine to use |
+|---|---|
+| Does this wiring switch on, off, or cycle? | Boolean (exact) |
+| How much, how fast, inside one well-mixed cell? | Kinetic equations, usually a published model |
+| Which route does metabolism take? | Flux balance |
+| How does cargo split between routes? | Our agent-based cohort model |
+| Does a signal travel, form a pattern, or need neighbours? | **rdc** |
+| Do small numbers of molecules at one place matter? | **rdc** |
+
+**What rdc adds:** diffusion, neighbours, chance, crowding, chains and flexible membranes,
+and a viewer where you can paint on the running model and edit its rules.
+
+**What it does not do:**
+
+- It works on a flat, wrap-around grid. There is no 3D, and no cell shapes unless you
+  build them from sites.
+- A rule changes one site or two neighbouring sites. Bigger complexes need several steps
+  or a slower general rule.
+- A site holds a small fixed set of states, so concentrations must be counted in coarse
+  steps (0 to 7 here).
+- It samples behaviour. It cannot prove that something never happens, and it does not
+  fit rates to data.
+- It does not read or write SBML, the usual exchange format for kinetic models.
+
+Compartments can be drawn as regions of the grid with different site types. We did not
+try this.
+
+## Can a module be translated automatically?
+
+**On/off behaviour: yes**, as shown above. **Spatial behaviour: only partly.** The wiring carries
+over, but a module lacks several things a spatial model needs.
+
+| In the module | In rdc | Automatic? |
+|---|---|---|
+| Step or gene product | A field of the site's state, on or off | Yes |
+| `POSITIVELY_REGULATES`, `NEGATIVELY_REGULATES`, `activation_logic` | A condition on the rule that switches the step | Yes |
+| Knockout or removed connection in a scenario | The rule is left out | Yes |
+| `PROVIDES_INPUT_FOR` | One rule makes the substance, another needs it | Only if the substance is named |
+| Whether a substance leaves the cell | A diffusion rule | No: the module says this only in prose |
+| Location (membrane, cytosol, outside) | A type of site, or a layer | No: needs a layout |
+| Rates and thresholds | Numbers on the rules | No: modules have none |
+| Recovery times | Extra states | No: often missing from the module too |
+
+Rates should come from a published model or measurement, each with a citation. Where
+there is none, use round numbers, say so, and claim only results that survive changing
+them. GO-CAMs have the same gaps.
+
+## How it would plug in, if we adopt it
+
+- **Schema.** No new model type is needed: `AGENT_BASED` already covers "cells or
+  molecules". Add one optional `engine` field (`rdc`) with a pinned revision. The
+  prototype's [scenario file](https://github.com/ai4curation/ai-gene-review/blob/main/projects/EXECUTABLE_MODELS/rdc/camp_relay.yaml) already validates
+  as an `ExecutableModel`, with one gap: scenarios can say a step is on, off or changing,
+  but not "a wave crosses the field" or "the field settles again". Those need a small
+  list of named measurements, plus settings that are numbers, such as cell density.
+- **Hand-written models.** Our rule is that a derived model is never edited by hand. A
+  spatial model contains choices the module cannot hold, so it should be marked `EXTERNAL`
+  and treated as a test of the module, not as the module itself.
+- **Checking scenarios.** It runs without a browser. Compiling takes about a second per
+  model, and this whole prototype (26 models, 222 runs) takes about 30 seconds on a laptop.
+- **CI: add nothing.** rdc needs SWI-Prolog and Node.js. Run it on demand, commit the results
+  file with the revision that made it, and let ordinary validation check only the
+  YAML. If we adopt it, a separate job that runs only when a spatial model changes would
+  be enough. Results are random, so expectations should be "at least 8 of 10 runs", not
+  exact numbers.
+- **On the website.** A compiled model is small (about 40 KB), and so is the code that runs it
+  (40 KB); the full viewer with its in-browser compiler is about 6 MB. We could host a
+  compiled model with our own simple page. Both routes wait on the licence. Linking to
+  Ian's viewer works today only for models bundled in his repository; it cannot load one
+  from a web address.
+
+## Notes for Ian
+
+Nothing has been filed on ihh/rdc. For Chris to decide:
+
+1. **No licence file.** This blocks reuse more than anything technical.
+2. **Bug: equal rates are counted once.** If two one-cell reactions have the same outcome and the same
+   rate, only one counts. `on => off @ 0.5.` written twice gives a rate of 0.50 instead of
+   1.00, with no warning; 0.4 and 0.6 correctly give 1.00, and so do equal rates in
+   two-cell reactions. The language guide says separate clauses add. The likely
+   cause is the `sort(Raw1, Raw)` at line 333 of `lib/rd_site.pl`, which removes duplicates across
+   clauses. `--check` reports no mismatches, because it compares only two-cell
+   reactions.
+3. **Wish: open a model from a web address** in the viewer (`?model=https://...`). That
+   would let our pages link to a live model with no copying.
+4. **Wish: a command that runs a compiled model** and prints counts over time. We had to write
+   our own runner.
+5. **Small:** `tools/demo.sh` fails if the shell sets `CDPATH`.
+
+## Run it
+
+Needs `swipl` and `node`.
+
+```bash
+uv run python projects/EXECUTABLE_MODELS/rdc/run.py install   # fetch the pinned rdc
+uv run python projects/EXECUTABLE_MODELS/rdc/run.py run       # about 30 seconds
+```
+
+This rewrites [`results.yaml`](https://github.com/ai4curation/ai-gene-review/blob/main/projects/EXECUTABLE_MODELS/rdc/results.yaml) and the figure. To
+open the wild type in rdc's viewer afterwards:
+
+```bash
+.cache/rdc/7ba49fd*/tools/demo.sh .cache/rdc/work/relay__module__wild_type.pl
+```
+
+Pick the `c(7,rest)` brush and dab the board to start a wave.
