@@ -10,7 +10,7 @@
 - No S. pombe-specific biochemistry found.
 
 ## Location
-- HTP YFP: cytoplasm/cytosol and nucleus [PMID:16823372, UniProt; quoted from the paper, not in our copy: Cytoplasm {ECO:0000269|PubMed:16823372}].
+- HTP YFP: cytoplasm/cytosol and nucleus [source: file:SCHPO/pgm1/pgm1-uniprot.txt "Cytoplasm {ECO:0000269|PubMed:16823372}"] (UniProt) (PMID:16823372).
 
 ## GO-CAM
 - 6796b94c00002484 (Leloir, usually silenced): pgm1 enables GO:0004614 (IBA), cytosol (HDA), part_of GO:0033499 (IC). In wild-type S. pombe the gal genes are silenced, so the dominant physiological role of pgm1 is Glc-1-P/UDP-glucose supply, not galactose catabolism. Not present in the PomBase dolichol models used by the dolichol_phosphate_sugar_donor_supply module.

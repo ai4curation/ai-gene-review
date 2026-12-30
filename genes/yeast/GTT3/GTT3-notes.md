@@ -2,7 +2,7 @@
 
 Journal for the AI GO-annotation review of *Saccharomyces cerevisiae* GTT3, an
 understudied ("dark") gene. Provenance is recorded inline as
-`[PMID:xxxx "verbatim quote"]` or `[source: file:yeast/GTT3/GTT3-notes.md "quote"]`.
+`[PMID:xxxx "verbatim quote"]` or `[file:... "quote"]`.
 
 ## Identity (from UniProt P39996, `GTT3-uniprot.txt`)
 

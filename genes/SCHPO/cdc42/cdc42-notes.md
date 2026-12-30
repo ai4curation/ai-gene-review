@@ -62,7 +62,7 @@ plasma-membrane/cell-tip localization.
   [PMID:41855172 "Cdc42 also functions in cell-cell fusion during Schizosaccharomyces pombe sexual reproduction"]
   [PMID:41855172 "mating and cell fusion require higher Cdc42 protein levels than mitotic polarized growth"]
   Ras1-GTP hydrolysis coordinates Cdc42 into single growth zone during mating.
-  [source: PMID:24147005 "die due to their failure to coordinate active Cdc42 into a single growth zone resulting in disorganized actin deposition"]
+  [source: PMID:24147005 "We demonstrate that these cells die due to their failure to coordinate active Cdc42 into a single growth zone resulting in disorganized actin deposition"]
 
 - Effectors / complex: Scd1, Scd2, Cdc42, Ras1-GTP cooperatively form a complex.
   [PMID:7923372 "scd1, scd2, cdc42sp, and ras1, in its GTP-bound state, act cooperatively to form a protein complex"]

@@ -64,7 +64,7 @@ BIT2-specific evidence is kept strictly separate from evidence about its paralog
 
 - The **cryo-EM TORC2 structure was solved from TORC2 purified via Bit61-TAP in a *bit2Δ* strain**;
   the structural placement ("Finger2", the acute angle of the rhombohedron, contact with Avo3) is
-  therefore for **Bit61, not BIT2**: [source: PMID:29170376 "TORC2 was prepared through pull-down of TAP-tagged Bit61 from yeast extracts lacking Bit224."] and [PMID:29170376 "despite the fact that we
+  therefore for **Bit61, not BIT2**: [source: PMID:29170376 "TORC2 was prepared through pull-down of TAP-tagged Bit61 from yeast extracts"] and [PMID:29170376 "despite the fact that we
   purified TORC2 via tagged Bit61 from cells lacking Bit2, the density for the Bit61 subunit is not
   well-defined, and beyond a general localization to Finger2, we cannot conclude more."]. I will NOT
   cite the Finger2/edge placement as BIT2 evidence — only the general "Bit61 or its paralog Bit2 is

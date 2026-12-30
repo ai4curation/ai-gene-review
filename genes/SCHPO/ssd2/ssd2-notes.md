@@ -11,7 +11,7 @@
 - Pathway: GABA degradation (UniPathway 4-aminobutanoate degradation). S. pombe lacks glutamate decarboxylase, so ssd2 participates in GABA catabolism (GO:0009450) rather than in a complete GABA shunt.
 
 ## Location
-- Experimental (HTP): cytoplasm/cytosol, ORFeome YFP screen [PMID:16823372 "we determined the localization of 4,431 proteins"; UniProt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:16823372}."].
+- Experimental (HTP): cytoplasm/cytosol, ORFeome YFP screen [source: PMID:16823372 "we determined the localization of 4,431 proteins"] [source: file:SCHPO/ssd2/ssd2-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:16823372}."] (UniProt) (PMID:16823372).
 - PomBase IC (GO_REF:0000111, from GO:0004777) and ARBA IEA assign mitochondrial matrix; the PomBase GO-CAM 696022cd00001857 places ssd2 in the mitochondrial matrix. The N-terminus (MAPQFKRPELFGFDKSHAQ...) does not look like a classical cleavable presequence (by inspection only, no predictor run), and the budding-yeast ortholog Uga2 is cytosolic. Conflict unresolved -> both mitochondrial matrix annotations (IC and ARBA IEA) left UNDECIDED; cytosol (HDA) used as core location.
 
 ## GO-CAM

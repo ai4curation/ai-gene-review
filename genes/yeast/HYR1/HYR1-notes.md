@@ -6,7 +6,7 @@ Module context: `glutathione_thioredoxin_redox_systems`; YeastCyc places it on H
 - H2O2 sensor/transducer for Yap1 [PMID:12437921 "We identified the glutathione peroxidase (GPx)-like enzyme Gpx3 as a second component of the pathway, serving the role of sensor and transducer of the hydroperoxide signal to Yap1."]; thioredoxin reduces it [PMID:12437921 "Thioredoxin turns off the pathway by reducing both sensor and regulator."]
 - Orp1 redox relay generalises to roGFP2 [PMID:19755417 "Orp1 mediates near quantitative oxidation of roGFP2 by H(2)O(2)"]
 - PHGPx activity with GSH in vitro [PMID:11445588]
-- Minor IMS pool [PMID:22984289, table entry; quoted from the paper, not in our copy: YIR037WHYR1Thiol peroxidase]
+- Minor IMS pool [PMID:22984289, table entry; not found word for word in our copy: YIR037WHYR1Thiol peroxidase]
 - Peroxisomal matrix (UniProt from PMID:22659048) — the abstract only describes Gpx1 in peroxisomal matrix [PMID:22659048 "We found that Gpx1 was located in the peroxisomal matrix."]; left UNDECIDED.
 
 ## Conclusions

@@ -5,7 +5,7 @@ Evidence journal built from UniProt and cached abstracts.
 - Multifunctional CAD-like protein: GATase + CPSase (CPSase P, EC 6.3.5.5), defective DHOase-like domain, ATCase (EC 2.1.3.2) [UniProt:P07259]. "The DHOase domain is defective"; DHOase is URA4 [UniProt:P07259].
 - [PMID:10446140 "The first two steps of the de novo pyrimidine biosynthetic pathway in Saccharomyces cerevisiae are catalyzed by a 240-kDa bifunctional protein encoded by the ura2 locus."]; channelling: [PMID:10446140 "the intermediate carbamoyl phosphate is channeled from the CPSase domain where it is synthesized to the ATCase domain"]; [PMID:3281587 "direct evidence for the channeling of carbamylphosphate"].
 - pDHO: [PMID:10446140 "an inactive dihydroorotase homologue that bridges the two functional domains in the native molecule."]
-- CPSase kinetics: UTP inhibition, XMP activation, K+ requirement [PMID:182284, PMID:237624; quoted from the paper, not in our copy: Glutamine could be replaced partially by ammonium ions as nitrogen donor.].
+- CPSase kinetics: UTP inhibition, XMP activation, K+ requirement [source: PMID:237624 "Glutamine could be replaced partially by ammonium ions as nitrogen donor."] (PMID:182284).
 - ATCase: in situ kinetics [PMID:6354093].
 - Regulation: [PMID:5651325 "The activities of the first two enzymes, carbamoyl phosphate synthetase and aspartic transcarbamylase, are simultaneously controlled by feedback inhibition and repression."]
 - Location: [PMID:11015727 "All three approaches localize the bulk of Ura2 to the cytoplasm, whereas the signals associated with the nucleus, mitochondria or vacuoles are close to or at the background level."]; some activity in membrane fractions [PMID:11921093].

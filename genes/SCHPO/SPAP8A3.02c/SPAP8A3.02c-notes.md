@@ -14,7 +14,7 @@ analysis and `interpro/panther/PTHR21052/PTHR21052-review.yaml` for the node ass
 
 A 225-residue 2-oxoglutarate- and Fe(II)-dependent dioxygenase of the AlkB subfamily,
 with a Fe2OG dioxygenase domain at residues 114–219
-[file:genes/SCHPO/SPAP8A3.02c/SPAP8A3.02c-uniprot.txt "FT   DOMAIN          114..219"].
+[source: file:SCHPO/SPAP8A3.02c/SPAP8A3.02c-uniprot.txt "DOMAIN 114..219"].
 Recombinant Ofd2 decarboxylates 2OG in an Fe(II)- and histidine-dependent manner, and
 the activity is stimulated by histones
 [PMID:21949882 "dependent on Fe(II) and a histidine residue predicted to be involved in Fe(II)"].
@@ -35,9 +35,9 @@ Ofd2-GFP is nuclear and is excluded from the nucleolus
 in agreement with the ORFeome localisation screen (PMID:16823372), which also recorded
 some cytoplasmic signal. The 2011 authors attribute the cytoplasmic staining to
 overexpression of the fusion. ChIP places the protein on chromatin at specific promoters
-[source: PMID:22235339 "Ofd2 was found to be enriched at the 5′ region of each of the three oxidative phosphorylation"].
+[source: PMID:22235339 "Ofd2 was found to be enriched at the 5′ region of each of the three oxidative phosphorylation genes previously identified as Ofd2 regulated"].
 UniProt reports no transit peptide and a mature chain of 1..225
-[file:genes/SCHPO/SPAP8A3.02c/SPAP8A3.02c-uniprot.txt "FT   CHAIN           1..225"],
+[source: file:SCHPO/SPAP8A3.02c/SPAP8A3.02c-uniprot.txt "CHAIN 1..225"],
 whereas human ALKBH7 carries a predicted 20-residue mitochondrial presequence. There is
 no evidence of mitochondrial residence for Ofd2 in any source consulted.
 
@@ -66,7 +66,7 @@ mammalian ALKBH7, which has its own IDA for that term.
 
 PANTHER places Ofd2 and human ALKBH7 in PTHR21052, both in subfamily SF0. By the family
 alignment they share 23% identity over 180 columns
-[file:genes/SCHPO/SPAP8A3.02c/SPAP8A3.02c-phylo.yaml "23% identity over 180 aligned columns"],
+[source: file:SCHPO/SPAP8A3.02c/SPAP8A3.02c-phylo.yaml "23% identity over 180 aligned columns"],
 and the 2011 authors reached the same view of the relationship
 [PMID:21949882 "Ofd2, on the other hand, does not show strong similarity to any of the human AlkB homologs, and might represent a unique fungal evolutionary clade of AlkB homologs."].
 The shared, well-supported inheritance is the catalytic one; the compartment and the

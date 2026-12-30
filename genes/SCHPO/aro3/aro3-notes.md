@@ -1,7 +1,7 @@
 # aro3 (DAHP synthase, UniProt Q9UT09, SPAP8A3.07c) - notes
 
 ## Identity / NAMING TRAP
-- PomBase names SPAP8A3.07c **aro3** (product "phospho-2-dehydro-3-deoxyheptonate aldolase Aro3", PomBase API), but UniProt Q9UT09 carries Name=aro4 [source: file:SCHPO/aro3/aro3-uniprot.txt "GN Name=aro4; ORFNames=SPAP8A3.07c;"]. GOA (QuickGO) rows for Q9UT09 also use symbol "aro4". The other paralog, SPAC24H6.10c (Q09755), has no UniProt gene name and is PomBase **aro4**.
+- PomBase names SPAP8A3.07c **aro3** (product "phospho-2-dehydro-3-deoxyheptonate aldolase Aro3", PomBase API), but UniProt Q9UT09 carries Name=aro4 [source: file:SCHPO/aro3/aro3-uniprot.txt "Name=aro4; ORFNames=SPAP8A3.07c;"]. GOA (QuickGO) rows for Q9UT09 also use symbol "aro4". The other paralog, SPAC24H6.10c (Q09755), has no UniProt gene name and is PomBase **aro4**.
 - The S. pombe names do not map one-to-one to S. cerevisiae ARO3 (Phe-inhibited) / ARO4 (Tyr-inhibited). UniProt calls Q9UT09 "Phospho-2-dehydro-3-deoxyheptonate aldolase, tyrosine-inhibited" and PANTHER places it in PTHR21225:SF19 ("...TYROSINE-INHIBITED"), but no S. pombe feedback-inhibition data were found.
 
 ## Function

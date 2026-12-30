@@ -69,7 +69,7 @@ protein; the ~30-residue post-TM segment is short and enriched in basic/charged 
   in S. cerevisiae). It was "one of four novel proteins smaller than 100 amino acids
   identified in this screen."
 - **Crucial ambiguity of function** — the paper explicitly does NOT resolve whether NCE1
-  is machinery or cargo: [PMID:8655575; quoted from the paper, not in our copy: The small NCE1 gene product may be part of the export machinery, or, along with the other low molecular weight proteins identified in the screen, may also be a substrate for nonclassical export.]
+  is machinery or cargo: [source: file:SCHPO/nce101/nce101-deep-research-falcon.md "The small NCE1 gene product may be part of the export machinery, or, along with the other low molecular weight proteins identified in the screen, may also be a substrate for nonclassical export."] (PMID:8655575)
   This is the exact hedge preserved in the UniProt FUNCTION line.
 - The paper's **mechanistic/genetic characterization (transmembrane topology model, null
   allele, essentiality, suppression of ste6Δ) is done on NCE2, not NCE1.** NCE2 is the
