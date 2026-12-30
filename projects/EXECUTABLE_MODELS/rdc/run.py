@@ -6,11 +6,13 @@ It needs SWI-Prolog (``swipl``) and Node.js on the PATH.
 
     uv run python projects/EXECUTABLE_MODELS/rdc/run.py install
     uv run python projects/EXECUTABLE_MODELS/rdc/run.py run
+    uv run python projects/EXECUTABLE_MODELS/rdc/run.py demo   # a page to open in a browser
 """
 
 from __future__ import annotations
 
 import json
+import shutil
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -48,6 +50,22 @@ WIRINGS = {
 SEEDS = range(1, 11)
 FIELD = {"kind": "field", "width": 96, "height": 48, "density": 1.0,
          "stimuli": [0, 60], "until": 120, "interval": 0.5}
+
+# Only for the browser demo: resting cells rarely fire on their own, so that waves
+# start without painting. The experiments use a stimulus and do not have this rule.
+DEMO_FIRING = "c(N, rest) => c(N, on) @ 1.6e-5.  % DEMO ONLY: starts waves\n"
+DEMO_RELAY = {
+    "relay_wild_type": ("cAMP relay: wild type", "module", set()),
+    "relay_rega_null": ("cAMP relay: regA removed", "module", {"rega_activity_relay"}),
+    "relay_rega_null_second_switch": (
+        "cAMP relay: regA removed, second off-switch added",
+        "module_plus_receptor_adaptation", {"rega_activity_relay"}),
+}
+DEMO_P38 = {
+    "p38_stress": ("p38: stress", "sustained_stress"),
+    "p38_mkp1_removed": ("p38: stress, MKP-1 removed", "mkp1_lost"),
+    "p38_mkk_blocked": ("p38: stress, MKK3/6 blocked", "map2k_inhibited"),
+}
 
 app = typer.Typer(help=__doc__)
 
@@ -363,6 +381,63 @@ def run() -> None:
                    f"cAMP {row['camp_left_at_end_0_to_7']}")
     typer.echo("Density: " + ", ".join(
         f"{s['density']}: {s['runs_reaching_far_side']}/{s['runs']}" for s in sweep))
+
+
+def p38_demo_program(scenario_id: str) -> str:
+    """A curated p38 scenario as rdc rules, with colours and an all-off start."""
+    doc = load_module("p38_cascade")
+    scenario = next(s for s in boolean_models(doc)[0]["scenarios"] if s["id"] == scenario_id)
+    model = module_to_boolean(doc, removed_connections=_removed(scenario))
+    fixed = _settings(scenario)
+    start = ", ".join(str(int(fixed.get(v, False))) for v in model.variables)
+    lines = [f"% State: s({', '.join(model.variables)})", network_program(model, fixed)]
+    for p38, mkp1, colour in ((1, 0, "#ffd166"), (1, 1, "#e07a5f"),
+                              (0, 1, "#2a6f97"), (0, 0, "#0d1b2a")):
+        shown = {"p38_mapk": str(p38), "p38_negative_regulation": str(mkp1)}
+        state = ", ".join(shown.get(v, "_") for v in model.variables)
+        lines.append(f"color(s({state}), '{colour}').")
+    return "\n".join([*lines, f"init(s({start}), 1)."])
+
+
+@app.command()
+def demo(
+    out: Path = typer.Option(
+        Path.home() / ".cache" / "aigr-rdc-demo", help="Folder to build (it is replaced)."
+    ),
+    port: int = typer.Option(8070, help="Port shown in the serve command."),
+) -> None:
+    """Build a self-contained browser demo: rdc's viewer, our models and a guide page."""
+    programs = {
+        name: relay_program(off, WIRINGS[wiring]) + DEMO_FIRING
+        for name, (_, wiring, off) in DEMO_RELAY.items()
+    }
+    programs |= {name: p38_demo_program(sid) for name, (_, sid) in DEMO_P38.items()}
+    compile_models(programs)
+    marker = out / ".aigr-rdc-demo"
+    if out.exists():
+        if not marker.is_file():
+            raise typer.BadParameter(f"{out} exists and was not made by this command")
+        shutil.rmtree(out)
+    for part in ("viewer", "runtime"):
+        shutil.copytree(RDC / part, out / part, ignore=shutil.ignore_patterns("local"))
+    marker.touch()
+    catalogue = []
+    for name in programs:
+        folder = out / "viewer" / "models" / "local" / name
+        folder.mkdir(parents=True)
+        for built in ("model.wasm", "model.json"):
+            shutil.copy(WORK / name / built, folder)
+        shutil.copy(WORK / f"{name}.pl", folder / "source.pl")
+        relay = name in DEMO_RELAY
+        catalogue.append({
+            "name": f"local/{name}", "title": (DEMO_RELAY if relay else DEMO_P38)[name][0],
+            "pace": "time", "speed": 42 if relay else 38,
+            "source": f"models/local/{name}.pl", "sourceUrl": f"models/local/{name}/source.pl",
+        })
+    (out / "viewer" / "models" / "local" / "index.json").write_text(json.dumps(catalogue, indent=1))
+    shutil.copy(HERE / "demo.html", out / "index.html")
+    typer.echo(f"Built {out}. Serve it with:")
+    typer.echo(f"python3 -m http.server {port} --bind 127.0.0.1 --directory {out}")
 
 
 if __name__ == "__main__":

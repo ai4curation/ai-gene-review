@@ -211,11 +211,15 @@ uv run python projects/EXECUTABLE_MODELS/rdc/run.py install   # fetch the pinned
 uv run python projects/EXECUTABLE_MODELS/rdc/run.py run       # about 30 seconds
 ```
 
-This rewrites [`results.yaml`](https://github.com/ai4curation/ai-gene-review/blob/main/projects/EXECUTABLE_MODELS/rdc/results.yaml) and the figure. To
-open the wild type in rdc's viewer afterwards:
+This rewrites [`results.yaml`](https://github.com/ai4curation/ai-gene-review/blob/main/projects/EXECUTABLE_MODELS/rdc/results.yaml) and the figure.
+
+### Browser demo
 
 ```bash
-.cache/rdc/7ba49fd*/tools/demo.sh .cache/rdc/work/relay__module__wild_type.pl
+uv run python projects/EXECUTABLE_MODELS/rdc/run.py demo      # build it, then run the command it prints
 ```
 
-Pick the `c(7,rest)` brush and dab the board to start a wave.
+This builds a page in `~/.cache/aigr-rdc-demo` (27 MB, not committed) that runs the cAMP relay
+and the p38 cascade in rdc's viewer, with their mutants beside them and a note on what is
+curated and what is invented. The relay models there have one extra rule, rare spontaneous
+firing, so that waves start without painting. The results above do not use it.
