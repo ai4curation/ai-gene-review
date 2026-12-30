@@ -3,7 +3,7 @@
 ## Gene identity
 - Human BBS12, gene C4orf24, HGNC:26648, chromosome 4. 710 aa.
 - UniProt RecName: "Chaperonin-containing T-complex member BBS12". SIMILARITY: belongs to the TCP-1 chaperonin family, BBS12 subfamily.
-- Vertebrate-specific branch of chaperonin-related proteins [PMID:17160889 "highlights the major role of a vertebrate-specific branch of chaperonin-related proteins in Bardet-Biedl syndrome"].
+- Vertebrate-specific branch of chaperonin-related proteins "highlights the major role of a vertebrate-specific branch of chaperonin-related proteins in Bardet-Biedl syndrome" (PMID:17160889).
 - InterPro domains: Cpn60/GroEL/TCP-1 (IPR002423), GroEL-like apical/equatorial/intermediate folds; PANTHER PTHR46883 "Bardet-Biedl syndrome 12 protein".
 
 ## Core function: BBSome assembly chaperone (not a structural BBSome subunit)

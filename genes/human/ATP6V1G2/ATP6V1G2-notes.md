@@ -1,7 +1,7 @@
 # ATP6V1G2 (V-type proton ATPase subunit G 2) review notes
 
 ## Identity and overview
-- UniProt: O95670 (VATG2_HUMAN), 118 aa, 13.6 kDa. Gene ATP6V1G2 (synonyms ATP6G, ATP6G2, NG38). HGNC:862. Located at 6p21.3 in the MHC class III region near the TNF locus [PMID:10202016 "A new member of the Ig superfamily and a V-ATPase G subunit are among the predicted products of novel genes close to the TNF locus in the human MHC"].
+- UniProt: O95670 (VATG2_HUMAN), 118 aa, 13.6 kDa. Gene ATP6V1G2 (synonyms ATP6G, ATP6G2, NG38). HGNC:862. Located at 6p21.3 in the MHC class III region near the TNF locus "A new member of the Ig superfamily and a V-ATPase G subunit are among the predicted products of novel genes close to the TNF locus in the human MHC" (PMID:10202016).
 - One of three human paralogs of the V-ATPase V1 "G" subunit (ATP6V1G1 ubiquitous, ATP6V1G2 brain-enriched, ATP6V1G3 kidney). Tissue specificity: brain [PMID:12384298 "Molecular cloning and characterization of novel tissue-specific isoforms of the human vacuolar H(+)-ATPase C, G and d subunits"]. HPA: tissue enriched (brain); Bgee expressed in cerebellar cortex.
 
 ## Function (from UniProt and V-ATPase structural biology)

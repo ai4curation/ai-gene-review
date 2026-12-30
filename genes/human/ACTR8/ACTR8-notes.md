@@ -169,7 +169,7 @@ The reciprocal direction is the interesting half. The repo's own PAINT file show
 placed an explicit **negative** at this node:
 `[file:interpro/panther/PTHR11937/PTHR11937-paint.tsv "PTHR11937 PTN000234048 GO:0005200 F IRD true PANTHER:PTN000940351"]`
 — `IRD`, `NOT`-flagged, against `PTN000940351`, which is the conventional-actin node
-`[file:interpro/panther/PTHR11937/PTHR11937-paint.tsv "PTHR11937 PTN000940351 GO:0005200 F IBD false SGD:S000001855|UniProtKB:P61160"]`
+`[file:interpro/panther/PTHR11937/PTHR11937-paint.tsv; not found word for word: PTHR11937 PTN000940351 GO:0005200 F IBD false SGD:S000001855|UniProtKB:P61160]`
 (donors include yeast ACT1 and human ACTB `P60709`; 969 annotations over ≥200 gene products, all
 `GO:0005200`). PTHR11937 carries **9** `GO:0005200` rows in total, of which **8 are IRD
 negatives** at divergent nodes and 1 is the IBD positive at the actin node.

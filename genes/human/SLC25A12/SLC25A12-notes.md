@@ -18,7 +18,7 @@
   L-aspartate(out) + L-glutamate(in) + H(+)(in); RHEA:70783
   [file:human/SLC25A12/SLC25A12-uniprot.txt lines 221-226].
 - Reconstituted-liposome proof of transport function (recombinant human aralar1 + citrin):
-  [PMID:11566871 "reconstituted \ninto liposomes and shown to catalyze the electrogenic exchange of aspartate for \nglutamate and a H"].
+  [source: PMID:11566871 "reconstituted into liposomes and shown to catalyze the electrogenic exchange of aspartate for glutamate and a H"].
   Overexpression in HEK-293T cells raised shuttle activity
   [PMID:11566871 "increased the activity of the malate/aspartate NADH shuttle"].
 - Ca2+ stimulation from the external (IMS) face of the inner membrane
@@ -66,13 +66,13 @@
 
 ## Localization
 - Mitochondrion inner membrane, multi-pass; N- and C-terminal domains face the intermembrane space
-  [file:...-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]. GO:0005743 mitochondrial
+  [source: file:human/SLC25A12/SLC25A12-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]. GO:0005743 mitochondrial
   inner membrane (IDA PMID:11566871; EXP PMID:9722566/19641205/24515575; TAS Reactome). GO:0005739
   mitochondrion (IDA/HDA/HTP) is the correct but less specific parent.
 
 ## Physiology / disease
 - Predominantly heart and skeletal muscle, weaker in brain/kidney; neuron- and muscle-specific isoform
-  [file:...-uniprot.txt "Expressed predominantly in the heart and skeletal muscle, weakly in brain and kidney"].
+  [source: file:human/SLC25A12/SLC25A12-uniprot.txt "Expressed predominantly in the heart and skeletal muscle, weakly in brain and kidney"].
 - Biallelic loss-of-function causes Developmental and epileptic encephalopathy 39 with leukodystrophy
   (DEE39; MIM:612949) — global cerebral hypomyelination, epilepsy, reduced N-acetylaspartate. Variants
   Q590R and R353Q abolish/reduce antiporter activity [PMID:19641205 "showed abolished activity";

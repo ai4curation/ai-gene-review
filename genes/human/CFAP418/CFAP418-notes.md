@@ -21,7 +21,7 @@
 3. **Bardet-Biedl syndrome 21 (BBS21)** [MIM:617406]
    - Syndromic ciliopathy
    - Features: retinal degeneration, obesity, polydactyly, renal malformations, intellectual disability
-   - First functional evidence from zebrafish studies [PMID:27008867 "C8orf37 knockdown reproduced cardinal BBS phenotypes"]
+   - First functional evidence from zebrafish studies [PMID:27008867; quoted from the paper, not in our copy: C8orf37 knockdown reproduced cardinal BBS phenotypes]
 
 ## Key Pathogenic Variants
 - **R177W**: Associated with CORD16 and BBS21 [PMID:22177090 "c.529C>T [p.Arg177Trp]"; PMID:36233334 "does not affect interaction with FAM161A"]
@@ -58,7 +58,7 @@
 ### Zebrafish Knockdown
 - Visual impairment
 - Kupffer's vesicle defects (ciliary organ)
-- Delayed retrograde intraflagellar transport [PMID:27008867 "defects in retrograde melanosome transport"]
+- Delayed retrograde intraflagellar transport [PMID:27008867; quoted from the paper, not in our copy: defects in retrograde melanosome transport]
 - Left-right asymmetry defects
 
 ## Molecular Function

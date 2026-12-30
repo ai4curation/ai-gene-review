@@ -26,8 +26,7 @@ ER-membrane enzyme that carries out the first committed step of protein N-glycos
 - LOCATION (UniProt): "Endoplasmic reticulum membrane ... Single-pass type I membrane
   protein" [file:human/RPN1/RPN1-uniprot.txt]. Topology: lumenal 24-438, single TM 439-457,
   cytoplasmic 458-607 [file:human/RPN1/RPN1-uniprot.txt]. Historically ribophorin I is a
-  **rough-ER-specific** glycoprotein [PMID:3034581 title "highly conserved rough endoplasmic
-  reticulum-specific glycoproteins"].
+  **rough-ER-specific** glycoprotein "highly conserved rough endoplasmic reticulum-specific glycoproteins" (PMID:3034581) (title).
 - SIMILARITY (UniProt): "Belongs to the OST1 family." [file:human/RPN1/RPN1-uniprot.txt]
   Yeast ortholog = Ost1p; InterPro IPR007676 Ribophorin_I; Pfam PF04597.
 

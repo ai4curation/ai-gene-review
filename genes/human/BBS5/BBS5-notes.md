@@ -27,7 +27,7 @@ Numerous IPI GO:0005515 "protein binding" annotations from IntAct/affinity captu
 - PMID:24550735 -> AZI1/CEP131 (Q9UPN4): regulates BBSome ciliary trafficking. [PMID:24550735]
 - PMID:24939912 -> PKD1 (Q8TAM2): BBSome regulates ciliary trafficking of PKD1. [PMID:24939912; UniProt INTERACTION with PKD1]
 - PMID:18762586 -> PCM1 (Q9NRI5): centriolar satellite context (SYSCILIA).
-- PMID:16327777 -> CCDC28B (Q9BUN5): epistatic BBS modifier; pericentriolar. [PMID:16327777; UniProt "Interacts with CCDC28B"]
+- PMID:16327777 -> CCDC28B (Q9BUN5): epistatic BBS modifier; pericentriolar. [PMID:16327777, UniProt; quoted from the paper, not in our copy: Interacts with CCDC28B]
 - PMID:33144677 -> DLEC1 (Q9Y238): DLEC1 interacts with BBS complex subunits in mouse spermatogenesis. [PMID:33144677 "DLEC1 interacted with ... Bardet-Biedl Syndrome (BBS) protein complex subunits"]
 All map to uninformative "protein binding" (GO:0005515). Per curation guidelines, "protein binding" should be avoided in favor of more informative MF terms. These are valid experimental interaction records but the GO term itself is uninformative as a molecular function statement -> MARK_AS_OVER_ANNOTATED (keep evidence of interaction but flag as not an informative MF). None should be REMOVE'd (real experimental IPI data).
 

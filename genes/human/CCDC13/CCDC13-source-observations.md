@@ -10,7 +10,7 @@ UniProtKB-SubCell:SL-0485 Centriolar satellite > GO:centriolar satellite ; GO:00
 
 ## Human cell experiments
 
-Staples et al., Figure 3A, identified CEP131 in the FLAG–Ccdc13 sample. The four columns are gene symbol, unique peptides without induction, unique peptides after induction, and peptide coverage. Figure 3D shows reciprocal co-immunoprecipitation. [PMID:24816561, Figure 3A, “Cep131 | 0 | 18 | 16%”](https://doi.org/10.1242/jcs.147785)
+Staples et al., Figure 3A, identified CEP131 in the FLAG–Ccdc13 sample. The four columns are gene symbol, unique peptides without induction, unique peptides after induction, and peptide coverage. Figure 3D shows reciprocal co-immunoprecipitation. [PMID:24816561, Figure 3A; quoted from the paper, not in our copy: Cep131 | 0 | 18 | 16%](https://doi.org/10.1242/jcs.147785)
 
 ```text
 Cep131 | 0 | 18 | 16%

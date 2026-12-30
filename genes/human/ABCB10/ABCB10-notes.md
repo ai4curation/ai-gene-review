@@ -13,15 +13,11 @@ For years ABCB10 was assumed to export **5-aminolevulinic acid (ALA)**, the firs
 precursor, out of the mitochondrion — which would make it a direct participant in heme
 biosynthesis. That model is **explicitly disproven**:
 
-> [PMID:28808058, "our findings rule out that Abcb10
-> transports ALA and indicate that Abcb10's ATP-hydrolysis activity is critical
-> for hemoglobinization and that the substrate transported by Abcb10 provides a
-> signal that optimizes hemoglobinization."]
+> [source: PMID:28808058 "our findings rule out that Abcb10 transports ALA and indicate that Abcb10's ATP-hydrolysis activity is critical for hemoglobinization and that the substrate transported by Abcb10 provides a signal that optimizes hemoglobinization."]
 
 and the same paper shows directly why:
 
-> [PMID:28808058, "demonstrating that reductions in Abcb10 do not affect ALA
-> export from mitochondria and indicating that Abcb10 does not transport ALA."]
+> [source: PMID:28808058 "demonstrating that reductions in Abcb10 do not affect ALA export from mitochondria and indicating that Abcb10 does not transport ALA."]
 
 The actual substrate is **biliverdin** — [PMID:34011630, "ABCB10 exports mitochondrial biliverdin, driving metabolic maladaptation in obesity."]
 

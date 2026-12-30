@@ -44,9 +44,7 @@ characterization and supersedes the "uncertain / cationic" picture:
   pH sensor (MUTAGEN E125Q/E125S abolish acidic activation).
 - Selectivity is tunable: a triple mutant V332S/L336S/L394M switches affinity toward
   L-Arg, showing the WT pocket is leucine-selective by design (UniProt MUTAGEN).
-- Tissue context consistent with a pH-responsive role: [PMID:41904136 "SLC7A4
-  enrichment in the choroid plexus (blood-brain barrier) and testis, with secondary
-  expression reported in placental trophoblasts"].
+- Tissue context consistent with a pH-responsive role: [source: PMID:41904136 "SLC7A4 enrichment in the choroid plexus (blood–brain barrier)72 and testis73, with secondary expression reported in placental trophoblasts74."].
 
 ## Localization
 

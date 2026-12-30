@@ -7,7 +7,7 @@
 
 ## Core biology — FA core complex subunit required for FANCD2-FANCI monoubiquitination / ICL repair
 - The FA core complex is a multisubunit E3 ubiquitin ligase; FANCC is a non-catalytic subunit of it.
-  [PMID:22266823 "Eight of the FA proteins comprise the FA core complex, a multisubunit complex required for DNA damage recognition at a stalled replication fork. In response to DNA damage, the complex, an E3 ligase, monoubiquitinates the FANCD2/FANCI heterodimer"].
+  [source: PMID:22266823 "frequency.Eight of the FA proteins comprise the FA core complex, a multisubunit complex required for DNA damage recognition at a stalled replication fork3. In response to DNA damage, the complex, an E3 ligase, monoubiquitinates the FANCD2/FANCI heterodimer4,5."].
 - FANCC is co-immunoprecipitated as an integral member of the core complex
   [PMID:22266823 "Flag-tagged FAAP20 co-immunoprecipitated with FANCA, FANCE, and FANCC, indicating that FAAP20 associates with the FA core complex"].
 - The five-subunit nuclear complex (FANCA/C/E/F/G) is required for FANCD2 monoubiquitination
@@ -25,7 +25,7 @@
 ## FANCC and translesion synthesis (TLS) — branch of the pathway
 - Genetic (DT40) epistasis links FANCC to REV1-mediated error-prone TLS; the FA core (not FANCD2) is
   needed for REV1 focus formation and point mutagenesis
-  [PMID:22266823 "Studies by Niedzwiedz et al. in chicken DT40 cells demonstrated an epistatic relationship between FANCC of the FA core complex and the error-prone TLS polymerase, Rev1, suggesting that the FA pathway regulates TLS through this mechanism."]
+  [source: PMID:22266823 "Studies by Niedzwiedz et al.17 in chicken DT40 cells demonstrated an epistatic relationship between FANCC of the FA core complex and the error-prone TLS polymerase, Rev1, suggesting that the FA pathway regulates TLS through this mechanism."]
   [PMID:22266823 "FANCC-deficient DT40 cells display a reduced frequency of spontaneous point mutations, suggesting that the FA pathway is required for Rev1-mediated TLS of abasic sites or other spontaneously generated DNA lesions"].
 
 ## FA core complex assembly / integrity — FANCA-FANCC interaction

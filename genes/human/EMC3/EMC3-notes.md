@@ -6,13 +6,13 @@
 - Belongs to the EMC3 family [file:human/EMC3/EMC3-uniprot.txt "Belongs to the EMC3 family"].
 
 ## EMC complex membership
-- Identified biochemically in the EMC during ERAD network mapping [PMID:22119785; UniProt "Component of the ER membrane protein complex (EMC)."].
+- Identified biochemically in the EMC during ERAD network mapping [PMID:22119785, UniProt; quoted from the paper, not in our copy: Component of the ER membrane protein complex (EMC).].
 - Strongest verified binary partner is EMC2: UniProt INTERACTION line "Q9P0I2; Q15006: EMC2; NbExp=12" — EMC2 is the cytosolic scaffold that cradles EMC3.
 
 ## Function — EMC is a TMD insertase; EMC3 is the catalytic core
 - EMC catalyzes energy-independent insertion of newly synthesized membrane proteins into the ER membrane [file:human/EMC3/EMC3-uniprot.txt "(EMC) that enables the energy-independent insertion into endoplasmic"].
 - Demonstrated as a transmembrane-domain insertase, reconstituted in liposomes: "EMC is a transmembrane domain insertase, a function" [PMID:29242231]; "EMC as an ER-resident insertase for moderately hydrophobic TMDs" [PMID:29242231].
-- Post-translational insertion of tail-anchored (TA) proteins (e.g. SQS/squalene synthase) [PMID:29242231; UniProt "post-translational insertion of tail-anchored/TA proteins in"].
+- Post-translational insertion of tail-anchored (TA) proteins (e.g. SQS/squalene synthase) [PMID:29242231, UniProt; quoted from the paper, not in our copy: post-translational insertion of tail-anchored/TA proteins in].
 - Cotranslational role for multipass proteins: "EMC binds to and promotes the biogenesis of a range of multipass transmembrane proteins" and "EMC engages clients cotranslationally and immediately following" clusters of charged TMDs [PMID:29809151].
 - Initiates accurate topogenesis by inserting the first TMD (N-exo) of GPCRs; cooperates with Sec61: "EMC inserts TMDs co-translationally and cooperates with the Sec61 translocon to ensure accurate topogenesis" [PMID:30415835]; "Sec61 translocon was necessary for insertion of the next TMD" [PMID:30415835]. This = stop-transfer membrane-anchor insertion (GO:0045050).
 

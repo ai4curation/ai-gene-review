@@ -47,7 +47,7 @@ GET3 is a TMD chaperone that shields the hydrophobic TA-TMD and carries it to th
 
 ## Pre-targeting / bridging complex interactions (IPI partners)
 
-- GET4 (TRC35): [file:human/GET3/GET3-uniprot.txt "Interacts with GET4 (PubMed:34887561)."]; GOA IPI partners include UniProtKB:Q7L5D6 (GET4). [PMID:34887561 "interacts with Get4 (also known as TRC35 in metazoans), a subunit of a 'bridging' complex that facilitates client loading onto Get3"]
+- GET4 (TRC35): [file:human/GET3/GET3-uniprot.txt "Interacts with GET4 (PubMed:34887561)."]; GOA IPI partners include UniProtKB:Q7L5D6 (GET4). [source: PMID:34887561 "interacts with Get4 (also known as TRC35 in metazoans), a subunit of a ‘bridging’ complex that facilitates client loading onto Get36,7,9–16."]
 - CAMLG (P49069): [file:human/GET3/GET3-uniprot.txt "GET3 shows a higher affinity for CAMLG than for GET1"]; IPI partner UniProtKB:P49069 (CAMLG) in PMID:28514442, 33961781, 40205054, 32296183.
 - Bag6 complex transfers TA from SGTA to TRC40: [PMID:25535373 "the minimal Bag6 complex defined here facilitates tail-anchored substrate transfer from small glutamine-rich tetratricopeptide repeat-containing protein α to TRC40."] — basis for GO:0071816 IDA (MUTAGEN K86D reduces pathway).
 - IntAct binary-interactome IPI captures (PMID:21516116, 25416956, 28514442, 32296183, 33961781, 40205054) include many TA-protein-like ER/secretory partners (AGR2, GPX7/8, PGRMC1/2, FKBP7, PDIA6, RCN1, TMX1, etc.) consistent with TA-client capture, plus GET4/CAMLG. Bare "protein binding" is uninformative; keep non-core. PMID:21911467 is a Yersinia pestis–human PPI screen (xeno partner yscD Q56975) — incidental, non-core.

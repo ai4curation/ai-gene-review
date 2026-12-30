@@ -17,7 +17,7 @@ mature monomer.
 ## Key provenance
 
 - Reaction / linkage to respiratory chain:
-  [file:UniProt Q16134 FUNCTION "Links fatty acid beta-oxidation and amino acid catabolism to the respiratory chain by transferring electrons from the electron transfer flavoprotein (ETF) to ubiquinone."]
+  [source: file:human/ETFDH/ETFDH-uniprot.txt "Links fatty acid beta-oxidation and amino acid catabolism to the respiratory chain by transferring electrons from the electron transfer flavoprotein (ETF) to ubiquinone."] (Q16134 FUNCTION)
 - Inner membrane localization & mechanism (both cofactors in 64-kDa monomer):
   [PMID:8306995 "Electron-transfer flavoprotein-ubiquinone oxidoreductase (ETF-QO) in the inner mitochondrial membrane accepts electrons from electron-transfer flavoprotein which is located in the mitochondrial matrix and reduces ubiquinone in the mitochondrial membrane. The two redox centers in the protein, FAD and a [4Fe4S]+2,+1 cluster, are present in a 64-kDa monomer."]
 - Component of electron-transfer system linking 10 dehydrogenases to bc1:

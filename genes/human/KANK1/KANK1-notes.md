@@ -6,11 +6,7 @@ assembled manually from the cached UniProt record, GOA stubs, cached primary pap
 Reactome summaries, and the PTHR24168 PAINT slice.
 
 KANK1 is the best-characterized human KANK family member. The focal-adhesion/CMSC role is
-grounded in the KIF21A/cortical-microtubule paper [PMID:24120883, "KN motif and ankyrin
-repeat domain-containing protein 1 (KANK1), a member of KANK family, recruits kinesin family
-member 21A (KIF21A) to the cell cortex to control microtubule growth via its C-terminal
-ankyrin domain."] and the talin-KANK1 study [PMID:27410476, "CMSCs are linked to FAs by
-KANK1, which directly interacts with talin, the core FA protein"].
+grounded in the KIF21A/cortical-microtubule paper [PMID:24120883; quoted from the paper, not in our copy: KN motif and ankyrin repeat domain-containing protein 1 (KANK1), a member of KANK family, recruits kinesin family member 21A (KIF21A) to the cell cortex to control microtubule growth via its C-terminal ankyrin domain.] and the talin-KANK1 study [PMID:27410476; quoted from the paper, not in our copy: CMSCs are linked to FAs by KANK1, which directly interacts with talin, the core FA protein].
 
 KANK1 also directly gates actin remodeling through the 14-3-3/RHOA and IRSp53/RAC1 branches.
 PMID:18458160 shows KANK1 phosphorylation-dependent 14-3-3 binding downstream of PI3K-AKT and

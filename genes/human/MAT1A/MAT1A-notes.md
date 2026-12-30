@@ -28,7 +28,7 @@ Note: falcon deep research was OUT OF CREDITS (HTTP 402) at review time, so ther
   MAT III (homodimer) [PMID:10677294 "MAT I and MAT III are homotetramers and homodimers of
   the α1 subunit, encoded by the MAT1A gene"].
 - Crystal structure of human MAT1A (PDB 2OBV) solved bound to product SAM; dimer of dimers
-  [PMID:23425511; UniProt SUBUNIT "Homotetramer (MAT-I); dimer of dimers ... Homodimer (MAT-III)"].
+  [PMID:23425511, UniProt SUBUNIT; quoted from the paper, not in our copy: Homotetramer (MAT-I); dimer of dimers ... Homodimer (MAT-III)].
 - MAT2A (α2, ubiquitous) is the paralog; MAT II is its product; MAT2B is the regulatory
   β subunit that partners MAT2A (not MAT1A in vivo).
 
@@ -41,8 +41,7 @@ Note: falcon deep research was OUT OF CREDITS (HTTP 402) at review time, so ther
 - Methionine adenosyltransferase deficiency (MATD; MIM 250850) = isolated persistent
   hypermethioninemia, without elevated homocysteine or tyrosine. Usually benign; severe
   (biallelic null) forms have hepatic SAM deficiency and CNS demyelination
-  [PMID:10677294 abstract + discussion; PMID:8770875 "Demyelination of the brain is associated
-  with methionine adenosyltransferase I/III deficiency"].
+  [PMID:10677294, abstract + discussion; PMID:8770875; quoted from the paper, not in our copy: Demyelination of the brain is associated with methionine adenosyltransferase I/III deficiency].
 - PMID:10677294 characterized MATD missense variants by transient-expression enzyme assays
   (S38N abolishes activity; R264C virtually none; G336R 23%; E344A 12%; I322M 46%), directly
   supporting MF (GO:0004478 IDA) and the SAM-biosynthesis / methionine-catabolism processes (IMP).

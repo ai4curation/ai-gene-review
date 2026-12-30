@@ -8,7 +8,7 @@
 - BBS2 together with BBS7 and BBS9 forms the β-propeller/GAE/platform scaffold core of the BBSome.
 
 ## Core complex membership (BBSome)
-- BBSome is a stable octameric complex of BBS1, BBS2, BBS4, BBS5, BBS7, BBS8/TTC8, BBS9, and BBIP1/BBIP10 [PMID:17574030 "seven highly conserved BBS proteins form a stable complex, the BBSome"; PMID:19081074 BBIP10 added as eighth subunit].
+- BBSome is a stable octameric complex of BBS1, BBS2, BBS4, BBS5, BBS7, BBS8/TTC8, BBS9, and BBIP1/BBIP10 [PMID:17574030; quoted from the paper, not in our copy: seven highly conserved BBS proteins form a stable complex, the BBSome; PMID:19081074 BBIP10 added as eighth subunit].
 - ComplexPortal CPX-1908 (BBSome complex). TCDB 3.A.33.1.1 "the bbsome complex (bbsome) family".
 - BBS2 interacts directly via its C-terminus with BBS7, and via its coiled coil with MKKS/BBS6 [UniProt SUBUNIT]. IntAct: strong BBS2–BBS7 (NbExp=17), BBS2–BBS9 (NbExp=14), BBS2–BBS1 (NbExp=10).
 - BBSome assembly is chaperonin-assisted: BBS6/MKKS, BBS10, BBS12 form a complex with CCT/TRiC chaperonins that mediates BBSome assembly; BBS7 is delivered by the chaperonin to nucleate assembly [PMID:20080638; PMID:22500027].

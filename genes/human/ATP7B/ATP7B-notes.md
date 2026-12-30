@@ -10,7 +10,7 @@
 
 ATP7B is a P1B-type copper-transporting ATPase predominantly expressed in liver hepatocytes. Its two main physiological roles are:
 
-1. **Copper incorporation into ceruloplasmin** at the TGN [PMID:12763797 "copper is incorporated into various cuproenzymes such as ceruloplasmin in hepatocytes (mediated by ATP7B)"]
+1. **Copper incorporation into ceruloplasmin** at the TGN [PMID:12763797; quoted from the paper, not in our copy: copper is incorporated into various cuproenzymes such as ceruloplasmin in hepatocytes (mediated by ATP7B)]
 2. **Biliary copper excretion** via vesicular sequestration and exocytosis [PMID:16472602 "the primary mechanism of biliary copper excretion involves ATP7B-mediated vesicular sequestration of copper rather than direct copper translocation across the canalicular membrane"]
 
 ## Key Structural Features
@@ -23,7 +23,7 @@ ATP7B is a P1B-type copper-transporting ATPase predominantly expressed in liver 
 ## Copper-Dependent Trafficking
 
 ATP7B undergoes copper-responsive subcellular trafficking:
-- **Low copper:** Resides at the TGN [PMID:16939419 "ATP7B...mediates the excretion of excess copper from hepatocytes into bile. Excess copper causes the protein to traffic from the TGN to subapical vesicles"]
+- **Low copper:** Resides at the TGN [source: PMID:16939419 "(ATP7B) is a copper-translocating P-type ATPase that mediates the excretion of excess copper from hepatocytes into bile. Excess copper causes the protein to traffic from the TGN (trans-Golgi network) to subapical vesicles."]
 - **High copper:** Redistributes to cytoplasmic/pericanalicular vesicles [PMID:16472602 "elevated copper levels stimulated trafficking of ATP7B to pericanalicular vesicles and not to the canalicular membrane"]
 - **Copper removal:** Returns to TGN [UniProt CC, PMID:10942420]
 - Trafficking is coupled to catalytic cycle: acyl-phosphorylation required for anterograde trafficking, dephosphorylation for TGN retrieval [PMID:16939419]
@@ -41,7 +41,7 @@ Key distinction: ATP7B primarily mediates copper excretion via **vesicular seque
 
 ## Protein Interactions
 
-- **ATOX1 (copper chaperone):** Delivers copper to ATP7B N-terminal domains, stimulates catalytic activity [PMID:12029094 "Atox1 transfers copper to the purified amino-terminal domain of WNDP in a dose-dependent and saturable manner...leads to the stimulation of the WNDP catalytic activity"]
+- **ATOX1 (copper chaperone):** Delivers copper to ATP7B N-terminal domains, stimulates catalytic activity [PMID:12029094; quoted from the paper, not in our copy: Atox1 transfers copper to the purified amino-terminal domain of WNDP in a dose-dependent and saturable manner...leads to the stimulation of the WNDP catalytic activity]
 - **COMMD1/MURR1:** Interacts with ATP7B; mutations cause copper toxicosis in Bedlington terriers; involved in biliary copper excretion pathway [PMID:12968035, PMID:17919502]
 - **DCTN4 (dynactin p62):** Copper-dependent interaction, may facilitate retrograde microtubule-mediated trafficking [PMID:16554302]
 - **GRX1 (glutaredoxin):** Copper-dependent interaction, may facilitate copper binding by reducing disulphide bridges [PMID:16884690]

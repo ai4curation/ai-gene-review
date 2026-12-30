@@ -8,7 +8,7 @@
   "Proteomes; UP000005640; Chromosome 21"; PMID:16780588 "human chromosome 21 proteins"].
 - Domain architecture: N-terminal WD40 beta-propeller (7 WD repeats, ~res 1-385) plus a
   C-terminal disordered/low-complexity region (386-559) that is heavily phosphorylated
-  [file:human/CHAF1B/CHAF1B-uniprot.txt; "Belongs to the WD repeat HIR1 family"].
+  [source: file:human/CHAF1B/CHAF1B-uniprot.txt "Belongs to the WD repeat HIR1 family"].
 
 ## Core function: medium subunit of CAF-1 histone H3-H4 chaperone
 - CAF-1 (CHAF1A/p150, CHAF1B/p60, RBBP4/p48) is a three-subunit histone chaperone that

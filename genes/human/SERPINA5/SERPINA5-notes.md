@@ -13,18 +13,12 @@ hand; no `-deep-research-*` file exists for this gene.
 ## What the protein is
 
 PCI is a heparin-dependent serpin with an unusually broad target range, acting in
-secretions as well as in plasma: [UniProtKB:P05154 "FUNCTION: Heparin-dependent serine
-protease inhibitor acting in body fluids and secretions. Inactivates serine proteases by
-binding irreversibly to their serine activation site."]
+secretions as well as in plasma: [source: file:human/SERPINA5/SERPINA5-uniprot.txt "FUNCTION: Heparin-dependent serine protease inhibitor acting in body fluids and secretions. Inactivates serine proteases by binding irreversibly to their serine activation site."]
 
 Its targets cross both arms of haemostasis, and UniProt is unusually explicit that the same
 protein pulls in opposite directions. It is procoagulant because
-[UniProtKB:P05154 "Acts as a procoagulant and pro-inflammatory factor by inhibiting the
-anticoagulant activated protein C factor as well as the generation of activated protein C
-factor by the thrombin/thrombomodulin complex."], and simultaneously
-[UniProtKB:P05154 "Acts as an anticoagulant factor by inhibiting blood coagulation factors
-like prothrombin, factor XI, factor Xa, plasma kallikrein and fibrinolytic enzymes such as
-tissue- and urinary-type plasminogen activators."] That last clause is why it belongs in
+[source: file:human/SERPINA5/SERPINA5-uniprot.txt "Acts as a procoagulant and pro-inflammatory factor by inhibiting the anticoagulant activated protein C factor as well as the generation of activated protein C factor by the thrombin/thrombomodulin complex."], and simultaneously
+[source: file:human/SERPINA5/SERPINA5-uniprot.txt "Acts as an anticoagulant factor by inhibiting blood coagulation factors like prothrombin, factor XI, factor Xa, plasma kallikrein and fibrinolytic enzymes such as tissue- and urinary-type plasminogen activators."] That last clause is why it belongs in
 this batch.
 
 ## The finding: ten complexes, no process

@@ -96,9 +96,7 @@ transcripts. Examples reviewed here:
   enhancing the stability of DUSP1 mRNA and increasing the abundance of DUSP1 protein."]
 - aged liver regeneration / Parp10 [PMID:42315153 "Mechanistically, Nat10 installed ac4C on
   Parp10 mRNA to enhance its stability and translational efficiency."]
-- renal fibrosis, combining both proposed activities [PMID:42592486 "Mechanistically, nuclear
-  NAT10 coordinated with cytoplasmic NAT10 to promote exosome secretion of TEC to induce
-  fibroblast activationcombining mRNA ac4C modification and lysine acetylation (Kac)."]
+- renal fibrosis, combining both proposed activities [source: PMID:42592486 "Mechanistically, nuclear NAT10 coordinated with cytoplasmic NAT10 to promote exosome secretion of TEC to induce fibroblast activation via combining mRNA ac4C modification and lysine acetylation (Kac)."]
 
 These papers use antibody-based ac4C-RIP and NAT10 knockdown, i.e. exactly the assay class whose
 specificity is at issue, and none of them cite or address PMID:38640895. They are therefore

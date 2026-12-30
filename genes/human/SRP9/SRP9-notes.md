@@ -10,9 +10,9 @@ protein (initiator Met removed; chain 2-86) belonging to the SRP9 family.
 SRP9 together with SRP14 and the Alu portion of the SRP RNA constitutes the
 elongation-arrest domain of SRP. SRP9 binds RNA as a heterodimer with SRP14.
 
-[file:human/SRP9/SRP9-uniprot.txt "SRP9 together with SRP14 and the Alu portion of the\nCC       SRP RNA, constitutes the elongation arrest domain of SRP"]
+[source: file:human/SRP9/SRP9-uniprot.txt "SRP9 together with SRP14 and the Alu portion of the CC SRP RNA, constitutes the elongation arrest domain of SRP"]
 [file:human/SRP9/SRP9-uniprot.txt "Heterodimer with SRP14; binds RNA as heterodimer"]
-[file:human/SRP9/SRP9-uniprot.txt "The complex of SRP9 and SRP14 is required for SRP\nCC       RNA binding"]
+[source: file:human/SRP9/SRP9-uniprot.txt "The complex of SRP9 and SRP14 is required for SRP CC RNA binding"]
 
 Review (PMID:34208095, full text available) describes the elongation arrest mechanism:
 [PMID:34208095 "SRP9 and SRP14 function in elongation arrest"]
@@ -29,7 +29,7 @@ This supports:
 ## Complex membership
 SRP is a ribonucleoprotein of one 7SL RNA (~300 nt) and six proteins: SRP72, SRP68,
 SRP54, SRP19, SRP14, SRP9. SRP9 forms the Alu-domain heterodimer with SRP14.
-[file:human/SRP9/SRP9-uniprot.txt "Component of a signal recognition particle complex that\nCC       consists of a 7SL RNA molecule of 300 nucleotides and six protein\nCC       subunits: SRP72, SRP68, SRP54, SRP19, SRP14 and SRP9"]
+[source: file:human/SRP9/SRP9-uniprot.txt "Component of a signal recognition particle complex that CC consists of a 7SL RNA molecule of 300 nucleotides and six protein CC subunits: SRP72, SRP68, SRP54, SRP19, SRP14 and SRP9"]
 
 ComplexPortal: CPX-2652 Signal recognition particle.
 [file:human/SRP9/SRP9-uniprot.txt "ComplexPortal; CPX-2652; Signal recognition particle."]
@@ -45,8 +45,8 @@ geometry and SRP9 as an Alu-domain RNA-binding subunit — SRP9 itself is NOT a 
 ## Original characterization (PMID:7730321, abstract only)
 Hsu, Chang & Maraia 1995 characterized human SRP9; SRP9/14 = the Alu RNA-binding
 protein (RBP); binds the Alu region of 7SL plus scAlu/scB1 RNAs with high affinity.
-[PMID:7730321 "together with hSRP14 (SRP9/14), forms the activity previously identified as Alu \nRNA-binding protein (RBP)"]
-[PMID:7730321 "This region of 7SL RNA together \nwith 9- and 14-kDa polypeptides (SRP9/14) regulates translational elongation of \nribosomes engaged by SRP"]
+[source: PMID:7730321 "together with hSRP14 (SRP9/14), forms the activity previously identified as Alu RNA-binding protein (RBP)"]
+[source: PMID:7730321 "This region of 7SL RNA together with 9- and 14-kDa polypeptides (SRP9/14) regulates translational elongation of ribosomes engaged by SRP"]
 This GOA reference (PMID:7730321) underlies the TAS annotations RNA binding (GO:0003723)
 and signal recognition particle binding (GO:0005047). It also was used (PINC) for a
 GO:0005785 "signal recognition particle receptor complex" CC annotation — but the paper

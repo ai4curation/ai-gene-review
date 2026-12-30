@@ -2,7 +2,7 @@
 
 Working journal for the review of `genes/human/TAP2/TAP2-ai-review.yaml` (79 existing
 annotations). Provenance for every assertion below is given inline as
-`[PMID:nnnnnnn "verbatim quote"]` or `[file:... "verbatim quote"]`.
+`[PMID:nnnnnnn "verbatim quote"]` or `[source: file:human/TAP2/TAP2-notes.md "verbatim quote"]`.
 
 ## 0. Provider deep research was not available
 
@@ -29,18 +29,14 @@ synthesis for this gene therefore lives in this file. Material actually used:
 TAP2 is the ABCB3 half of the heterodimeric ABC exporter TAP. UniProt's curated function
 is unambiguous that neither half acts alone:
 
-> [file:human/TAP2/TAP2-uniprot.txt "In complex with TAP1 mediates unidirectional
-> translocation of peptide antigens from cytosol to endoplasmic reticulum (ER) for loading
-> onto MHC class I (MHCI) molecules"]
+> [source: file:human/TAP2/TAP2-uniprot.txt "In complex with TAP1 mediates unidirectional translocation of peptide antigens from cytosol to endoplasmic reticulum (ER) for loading onto MHC class I (MHCI) molecules"]
 
-> [file:human/TAP2/TAP2-uniprot.txt "Uses the chemical energy of ATP to export peptides
-> against the concentration gradient"]
+> [source: file:human/TAP2/TAP2-uniprot.txt "Uses the chemical energy of ATP to export peptides against the concentration gradient"]
 
 The reaction is curated with an EC number and a Rhea identifier, with `ECO:0000269`
 evidence from three papers on the human protein:
 
-> [file:human/TAP2/TAP2-uniprot.txt "Reaction=a peptide antigen(in) + ATP + H2O = a peptide
-> antigen(out) + ADP + phosphate + H(+)"]
+> [source: file:human/TAP2/TAP2-uniprot.txt "Reaction=a peptide antigen(in) + ATP + H2O = a peptide antigen(out) + ADP + phosphate + H(+)"]
 
 **Architecture.** 686 residues: an N-terminal four-helix extension (TMD0, roughly residues
 1–127), a six-helix ABC type-1 transmembrane domain (`FT DOMAIN 152..435`) and a
@@ -54,12 +50,9 @@ the membrane."].
 **The two functional sites are both composite.** This is the single most important fact for
 grading the molecular-function rows:
 
-> [file:human/TAP2/TAP2-uniprot.txt "The peptide-binding site is shared between the
-> cytoplasmic loops of TAP1 and TAP2."]
+> [source: file:human/TAP2/TAP2-uniprot.txt "The peptide-binding site is shared between the cytoplasmic loops of TAP1 and TAP2."]
 
-> [file:human/TAP2/TAP2-uniprot.txt "Each NBS is formed by Walker A (GxxGxGKST) and Q-loop
-> motifs from NBD of one subunit, while the NBD from the second subunit completes the active
-> site by contributing the C loop motif (LSGGQ)."]
+> [source: file:human/TAP2/TAP2-uniprot.txt "Each NBS is formed by Walker A (GxxGxGKST) and Q-loop motifs from NBD of one subunit, while the NBD from the second subunit completes the active site by contributing the C loop motif (LSGGQ)."]
 
 So the transport *activity* belongs to the dimer, while TAP2 makes real, identified
 contributions to both sites. That is exactly the `contributes_to_molecular_function`
@@ -70,16 +63,11 @@ as the complex-level activity it contributes to, `in_complex: GO:0042825 TAP com
 **TAP2 touches the peptide itself.** The cryo-EM series of peptide-bound human TAP settles
 this, and it is the strongest single piece of evidence in the file:
 
-> [PMID:38805290 "The terminal carboxyl group of all three peptides forms hydrogen bonds
-> with TAP2 N269 and R273, as well as longer-range electrostatic interactions with TAP2
-> R210."]
+> [source: PMID:38805290 "The terminal carboxyl group of all three peptides forms hydrogen bonds with TAP2 N269 and R273, as well as longer-range electrostatic interactions with TAP2 R210."]
 
-> [PMID:38805290 "In comparison, binding of the C-terminal end of each peptide is dominated
-> by interactions with TAP2"]
+> [source: PMID:38805290 "In comparison, binding of the C-terminal end of each peptide is dominated by interactions with TAP2"]
 
-> [PMID:38805290 "Alanine mutagenesis of the N-terminal binding residues E242 and D246 in
-> TAP1, and of the C-terminal binding residue R273 in TAP2, resulted in the greatest defects
-> in transport (50 to 60% decrease in surface MHC-I levels relative to WT)."]
+> [source: PMID:38805290 "Alanine mutagenesis of the N-terminal binding residues E242 and D246 in TAP1, and of the C-terminal binding residue R273 in TAP2, resulted in the greatest defects in transport (50 to 60% decrease in surface MHC-I levels relative to WT)."]
 
 That is consistent with the older mutational mapping
 [PMID:8955196 "we identify four regions, two on the TAP1 and two on the TAP2 subunit, that

@@ -8,7 +8,7 @@
 - Closest paralog SCGB3A2 (UGRP1); both NKX2-1/TTF-1 lung targets.
 
 ## Expression / localization
-- Highly expressed in lung and prostate; also mammary gland, spleen, pancreas, testis, liver [PMID:11481438; file:human/SCGB3A1/SCGB3A1-uniprot.txt "Highly expressed in lung and prostate"]. Airway epithelium / submucosal glands [PMID:12406855]. In mammary gland localizes to luminal epithelial cells [file:human/SCGB3A1/SCGB3A1-uniprot.txt "specifically localizes to luminal epithelial cells"].
+- Highly expressed in lung and prostate; also mammary gland, spleen, pancreas, testis, liver [PMID:11481438, file:human/SCGB3A1/SCGB3A1-uniprot.txt; quoted from the paper, not in our copy: Highly expressed in lung and prostate]. Airway epithelium / submucosal glands [PMID:12406855]. In mammary gland localizes to luminal epithelial cells [file:human/SCGB3A1/SCGB3A1-uniprot.txt "specifically localizes to luminal epithelial cells"].
 - Secreted; detected in colostrum (proteomics, PMID:16502470) and parotid-gland exosomes (PMID:19199708). HPA: group enriched (cervix, lung, salivary gland).
 
 ## Molecular function / mechanism

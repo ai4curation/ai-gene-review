@@ -38,20 +38,20 @@ and TLR9 responses"].
   [PMID:18305481 "essential for\nsignalling of TLR3, TLR7 and TLR9 in both humans and mice, physically interacts\nwith these TLRs in the endoplasmic reticulum (ER)"; PMID:33432245 "Both TLRs interact with the UNC93B1\namino-terminal six-helix bundle through their transmembrane and luminal\njuxtamembrane regions"].
 - Cryo-EM structures of human/mouse TLR3-UNC93B1 and human TLR7-UNC93B1 complexes; UNC93B1
   resembles MFS transporters and is indispensable for TLR ER-to-endosome trafficking
-  [PMID:33432245 "indispensable for the\ntrafficking of TLRs from the endoplasmic reticulum to the endosome"].
+  [source: PMID:33432245 "indispensable for the trafficking of TLRs from the endoplasmic reticulum to the endosome"].
 - UNC93B1 also physically associates with human TLR8 and is critical for TLR8 signalling
-  [PMID:22164301 "UNC93B1 physically associated with human TLR8,\nsimilar to TLRs 3, 7, and 9, and played a critical role in TLR8-mediated\nsignaling"].
+  [source: PMID:22164301 "UNC93B1 physically associated with human TLR8, similar to TLRs 3, 7, and 9, and played a critical role in TLR8-mediated signaling"].
 - Crucially, UNC93B1 is DISPENSABLE for ligand recognition and signal initiation by the TLRs
   themselves — it acts upstream as a trafficking chaperone, not as a signal transducer
   [PMID:18305481 "UNC93B1 is dispensable for ligand recognition and signal initiation by TLRs"].
 - The mouse 3d mutation (H412R, Unc93b1) abolishes TLR3/7/9 signalling and antigen cross-presentation
-  [PMID:16415873 "no signaling\noccurs via the intracellular Toll-like receptors 3, 7 and 9"].
+  [source: PMID:16415873 "no signaling occurs via the intracellular Toll-like receptors 3, 7 and 9"].
 - Human UNC-93B (UNC93B1) deficiency causes isolated herpes simplex encephalitis via impaired
-  type I/III IFN responses [PMID:16973841 "autosomal recessive deficiency in the intracellular protein\nUNC-93B, resulting in impaired cellular interferon-alpha/beta and -lambda\nantiviral responses"].
+  type I/III IFN responses [source: PMID:16973841 "autosomal recessive deficiency in the intracellular protein UNC-93B, resulting in impaired cellular interferon-alpha/beta and -lambda antiviral responses"].
 - UNC93B1-deficient human cells are unresponsive to TLR3, TLR7, TLR8 and TLR9 and patients show
-  defective B-cell tolerance checkpoints [PMID:19006693 "UNC-93B-deficient cells are unresponsive to TLR3, TLR7,\nTLR8, and TLR9"].
+  defective B-cell tolerance checkpoints [source: PMID:19006693 "UNC-93B-deficient cells are unresponsive to TLR3, TLR7, TLR8, and TLR9"].
 - Also required for TLR5 (a cell-surface TLR) plasma membrane localization and signalling
-  [PMID:24778236 "TLR5, a cell surface receptor for bacterial protein flagellin, also\nrequires UNC93B1 for plasma membrane localization and signaling"].
+  [source: PMID:24778236 "TLR5, a cell surface receptor for bacterial protein flagellin, also requires UNC93B1 for plasma membrane localization and signaling"].
 
 ## Participation-test analysis for TLR signaling-pathway process terms (project focus)
 UNC93B1 is a trafficking chaperone. Applying the CLAUDE.md participation test: the "work" of a TLR

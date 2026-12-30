@@ -11,14 +11,14 @@ beta-oxidation spiral**: the thiolytic (CoA-dependent) cleavage of a 3-ketoacyl-
 (3-oxoacyl-CoA) into acetyl-CoA and a fatty acyl-CoA shortened by two carbon atoms.
 
 From UniProt FUNCTION (P42765):
-- [UniProt:P42765 "this is one of the enzymes that catalyzes the last step of the mitochondrial beta-oxidation pathway, an aerobic process breaking down fatty acids into acetyl-CoA"]
-- [UniProt:P42765 "Using free coenzyme A/CoA, catalyzes the thiolytic cleavage of medium- to long-chain unbranched 3-oxoacyl-CoAs into acetyl-CoA and a fatty acyl-CoA shortened by two carbon atoms"]
-- Reverse/biosynthetic direction: [UniProt:P42765 "Also catalyzes the condensation of two acetyl-CoA molecules into acetoacetyl-CoA and could be involved in the production of ketone bodies"]
-- Side hydrolase activity: [UniProt:P42765 "Also displays hydrolase activity on various fatty acyl-CoAs (PubMed:25478839). Thereby, could be responsible for the production of acetate in a side reaction to beta-oxidation"]
-- Pathway: [UniProt:P42765 "PATHWAY: Lipid metabolism; fatty acid beta-oxidation."]
-- Subunit: [UniProt:P42765 "Homotetramer (PubMed:25478839). Interacts with BNIP3."]
-- Location: [UniProt:P42765 "SUBCELLULAR LOCATION: Mitochondrion"]; Reactome places it in mitochondrial matrix (soluble matrix enzyme, distinct from the membrane-bound MTP).
-- Family: [UniProt:P42765 "Belongs to the thiolase-like superfamily. Thiolase family."]
+- [source: file:human/ACAA2/ACAA2-uniprot.txt "this is one of the enzymes that catalyzes the last step of the mitochondrial beta-oxidation pathway, an aerobic process breaking down fatty acids into acetyl-CoA"]
+- [source: file:human/ACAA2/ACAA2-uniprot.txt "Using free coenzyme A/CoA, catalyzes the thiolytic cleavage of medium- to long-chain unbranched 3-oxoacyl-CoAs into acetyl-CoA and a fatty acyl-CoA shortened by two carbon atoms"]
+- Reverse/biosynthetic direction: [source: file:human/ACAA2/ACAA2-uniprot.txt "Also catalyzes the condensation of two acetyl-CoA molecules into acetoacetyl-CoA and could be involved in the production of ketone bodies"]
+- Side hydrolase activity: [source: file:human/ACAA2/ACAA2-uniprot.txt "Also displays hydrolase activity on various fatty acyl-CoAs (PubMed:25478839). Thereby, could be responsible for the production of acetate in a side reaction to beta-oxidation"]
+- Pathway: [source: file:human/ACAA2/ACAA2-uniprot.txt "PATHWAY: Lipid metabolism; fatty acid beta-oxidation."]
+- Subunit: [source: file:human/ACAA2/ACAA2-uniprot.txt "Homotetramer (PubMed:25478839). Interacts with BNIP3."]
+- Location: [source: file:human/ACAA2/ACAA2-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"]; Reactome places it in mitochondrial matrix (soluble matrix enzyme, distinct from the membrane-bound MTP).
+- Family: [source: file:human/ACAA2/ACAA2-uniprot.txt "Belongs to the thiolase-like superfamily. Thiolase family."]
 
 EC numbers assigned by UniProt: EC 2.3.1.16 (3-ketoacyl-CoA thiolase / acetyl-CoA
 C-acyltransferase), EC 2.3.1.9 (acetyl-CoA C-acetyltransferase, the acetoacetyl-CoA

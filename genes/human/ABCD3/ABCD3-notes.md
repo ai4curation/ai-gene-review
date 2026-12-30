@@ -17,13 +17,13 @@ ABCD3 (ATP-binding cassette sub-family D member 3), also known as PMP70, is a pe
 - NOTE: The bile acid transport evidence is primarily from patient/mouse studies (loss-of-function), not direct in vitro transport assays with bile acid substrates
 
 ### Dicarboxylic Acid Transport
-- Abcd3 knockout mice show increased hepatic long-chain DCAs (C14-C18) and urinary medium-chain DCAs [PMID:34564857 "ABCD3 mediates transport of dicarboxylic acids into peroxisomes"]
+- Abcd3 knockout mice show increased hepatic long-chain DCAs (C14-C18) and urinary medium-chain DCAs [PMID:34564857; quoted from the paper, not in our copy: ABCD3 mediates transport of dicarboxylic acids into peroxisomes]
 - Knockout mice show hepatomegaly, lipodystrophy, elevated C27 bile acid precursors [PMID:34564857]
 
 ### ATPase and Thioesterase Activities
 - Purified NBF of PMP70: KM for ATP = 8.2 uM; ATP-specific, no GTPase activity [PMID:11248239]
 - G478R mutation decreased ATP binding; S572I decreased ATPase activity [PMID:11248239]
-- Reconstituted in proteoliposomes: displays stable ATPase activity (inhibited by AlF3) and acyl-CoA thioesterase activity [PMID:29397936 "ABCD1-4 were found to possess equal levels of acyl-CoA thioesterase activity"]
+- Reconstituted in proteoliposomes: displays stable ATPase activity (inhibited by AlF3) and acyl-CoA thioesterase activity [source: PMID:29397936 "were found to possess an equal levels of acyl-CoA thioesterase activity."]
 
 ### Cryo-EM Structural Studies
 1. **Xu et al. 2024 (PMID:39223112)** - Cell Discovery

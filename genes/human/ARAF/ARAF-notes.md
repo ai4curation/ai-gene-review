@@ -29,9 +29,7 @@
 ## Regulation
 
 - Inactive RAFs bound by 14-3-3 at S214/S582 in ARAF [Reactome:R-HSA-5672951 "S214 and S582 in ARAF"].
-- S214 dephosphorylated by PP2A/PP1 and by the SHOC2-MRAS-PP1C complex [Reactome:R-HSA-5672961;
-  PMID:35768504 "NTpS from ARAF, BRAF and CRAF ... were dephosphorylated with a significantly higher
-  catalytic efficiency by the complex"].
+- S214 dephosphorylated by PP2A/PP1 and by the SHOC2-MRAS-PP1C complex [Reactome:R-HSA-5672961, PMID:35768504; not found word for word: NTpS from ARAF, BRAF and CRAF ... were dephosphorylated with a significantly higher catalytic efficiency by the complex].
 - RAS binding: the N-terminal regulatory region (RBD + CRD) binds HRAS / RRAS2 in Y2H
   [PMID:12620389]; RAS-GTP effector [PMID:24441586].
 - HSP90/CDC37 client kinase [PMID:22939624 "Unexpectedly, many more kinases than transcription factors bound

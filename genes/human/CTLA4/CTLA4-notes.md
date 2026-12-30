@@ -6,8 +6,7 @@ Reviewed the full `CTLA4-ai-review.yaml` draft (all actions pre-assigned). CTLA4
 the inhibitory checkpoint counterpart to CD28, competing for CD80/CD86 with higher
 avidity. Core MF `receptor decoy activity` (GO:0140319) and the NEW `signaling
 receptor inhibitor activity` (GO:0030547) are well grounded in the two crystal
-structures [PMID:11279501; PMID:11279502 "Signalling through CD28 augments the T-cell
-response, whereas CTLA-4 signalling attenuates it"].
+structures [PMID:11279501, PMID:11279502; quoted from the paper, not in our copy: Signalling through CD28 augments the T-cell response, whereas CTLA-4 signalling attenuates it].
 
 Changes made this pass:
 1. `DNA damage response` (GO:0006974, IMP, PMID:17875758): changed action

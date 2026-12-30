@@ -4,8 +4,7 @@ UniProt: Q13451. EC 5.2.1.8 (peptidyl-prolyl cis-trans isomerase). Two FKBP-type
 domains + three TPR repeats. Two isoforms (Q13451-1 displayed; -2 = VSP_044820/VSP_044821).
 
 ## Core biology (well-established)
-- Immunophilin with PPIase + co-chaperone activities [PMID:11350175; uniprot "Immunophilin
-  protein with PPIase and co-chaperone activities"]. PPIase directly demonstrated (IDA PMID:11350175);
+- Immunophilin with PPIase + co-chaperone activities [PMID:11350175, uniprot; quoted from the paper, not in our copy: Immunophilin protein with PPIase and co-chaperone activities]. PPIase directly demonstrated (IDA PMID:11350175);
   EC 5.2.1.8; inhibited by FK506 and rapamycin.
 - Component of unligated steroid receptor heterocomplexes via HSP90; maintains complex in
   cytoplasm when unliganded [uniprot "Component of unligated steroid receptors heterocomplexes...
@@ -14,8 +13,7 @@ domains + three TPR repeats. Two isoforms (Q13451-1 displayed; -2 = VSP_044820/V
   place [uniprot "Upon ligand binding dissociates from the complex and FKBP4 takes its place"].
 - Part of heteromultimeric cytoplasmic complex with HSP90AA1, HSPA1A/B and steroid receptors.
 - Regulator of Akt/AKT1: scaffolds AKT1-PHLPP1 to enhance AKT1 dephosphorylation -> negative
-  regulation of PI3K/AKT signaling [PMID:28147277, PMID:28363942; uniprot "Acts as a regulator
-  of Akt/AKT1 activity by promoting the interaction between Akt/AKT1 and PHLPP1"]. This is the
+  regulation of PI3K/AKT signaling [PMID:28147277, PMID:28363942; uniprot; quoted from the paper, not in our copy: Acts as a regulator of Akt/AKT1 activity by promoting the interaction between Akt/AKT1 and PHLPP1]. This is the
   basis for GO:0030674 adaptor activity (IDA) and GO:0051898 neg reg PI3K/AKT (IDA).
 - IKK assembly: interacts with IKBKE/IKBKB, facilitates IKK complex assembly, NF-kB activation,
   IFN production [PMID:26101251, PMID:31434731].

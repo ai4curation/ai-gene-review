@@ -34,7 +34,7 @@ Key mechanistic facts (all grounded in local files below):
    the 26S proteasome; degradation is ubiquitin-independent.
    - [PMID:26443277 "AZ1 is not only essential for the degradation of ODC, it also shortens the half-life of ODC from the basal level of 1.5 hours to approximately 15 minutes"]
    - [PMID:26443277 "ODC is degraded by the 26S proteasome in an ubiquitin-independent manner"]
-   - [PMID:26443277 "the binding of AZ1 to ODC causes a global conformational change of ODC and renders its C-terminal region flexible, therefore exposing this region for degradation by the 26S proteasome"]
+   - [source: PMID:26443277 "the binding of cAZ1 to ODC causes a global conformational change of ODC and renders its C-terminal region flexible, therefore exposing this region for degradation by the 26S proteasome."]
    - [file:human/OAZ1/OAZ1-uniprot.txt "targets the monomers for ubiquitin-"] (continues: "independent proteolytic destruction by the 26S proteasome")
 
 4. **It inhibits cellular polyamine uptake/transport.** Beyond regulating synthesis, AZ1

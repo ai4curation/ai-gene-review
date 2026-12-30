@@ -49,8 +49,7 @@ receptor binding, extracellular region) and `PTN002618644` (the immune-process r
   [UniProt P01574, "SIGNAL 1..21"; "CHAIN 22..187"]. The cloning paper states the
   same: [PMID:6157094 "The protein is 166 amino acids long and is preceded by a
   21-amino acid signal sequence."]
-- Single-copy, intronless gene on chromosome 9p21 [PMID:6164984 title "Human
-  fibroblast interferon gene lacks introns."], originally characterised as
+- Single-copy, intronless gene on chromosome 9p21 "Human fibroblast interferon gene lacks introns." (PMID:6164984) (title), originally characterised as
   "fibroblast interferon" [UniProt `DE AltName: Full=Fibroblast interferon`].
 - Classic four-helix-bundle cytokine fold, solved at 2.2 Å [UniProt `DR PDB; 1AU1`;
   PMID:9342320], a **monomer** [UniProt "SUBUNIT: Monomer."], N-glycosylated at

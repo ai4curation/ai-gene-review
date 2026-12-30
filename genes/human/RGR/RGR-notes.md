@@ -38,27 +38,19 @@ for GO:0001523 retinoid metabolic process. Human RPE cells and knock-out mice we
 
 - RGR-opsin mediates **light-dependent mobilization of all-trans-retinyl esters** in RPE cells;
   RNAi knockdown of RGR in human RPE cells abolishes the light-dependent depletion of
-  all-trans-REs [PMID:18474598 "these data suggest that RGR-opsin mediates light-dependent
-  mobilization of\n all- trans- REs by RPE cells"] (verbatim in full text: "RGR-opsin mediates
+  all-trans-REs [source: PMID:18474598 "these data suggest that RGR-opsin mediates light-dependent mobilization of all- trans- REs by RPE cells"] (verbatim in full text: "RGR-opsin mediates
   light-dependent mobilization of").
 - Genetic epistasis: light-dependent all-trans-RE mobilization seen in rpe65-/- mice is
-  abolished in rpe65-/-,rgr-/- double knockouts [PMID:18474598 "the light-dependent depletion of
-  all- trans- REs seen in rpe65 - / - mice was\n abolished in rpe65 - / - , rgr - / - mice"].
+  abolished in rpe65-/-,rgr-/- double knockouts [source: PMID:18474598 "the light-dependent depletion of all- trans- REs seen in rpe65 - / - mice was abolished in rpe65 - / - , rgr - / - mice"].
 - Proposed mechanism: RGR-opsin translocates all-trans-retinyl esters from a lipid-droplet
   storage pool to an "isomerase pool" in ER membranes, where they are used as substrate for
-  synthesis of new visual chromophore [PMID:18474598 "RGR-opsin mediates light-dependent
-  translocation of\n all- trans- retinyl esters from a storage pool in lipid droplets to an\n
-  isomerase pool in membranes\n of the endoplasmic reticulum"].
+  synthesis of new visual chromophore [source: PMID:18474598 "RGR-opsin mediates light-dependent translocation of all- trans- retinyl esters from a storage pool in lipid droplets to an isomerase pool in membranes of the endoplasmic reticulum"].
 - In the dark, RGR-opsin inhibits LRAT (lecithin:retinol acyltransferase) and all-trans-retinyl
-  ester hydrolase in vitro; inhibition is released on light exposure [PMID:18474598 "in the dark,
-  RGR-opsin inhibits lecithin:retinol\n acyltransferase\n and all- trans- retinyl ester hydrolase
-  in vitro and that this\n inhibition is released upon exposure to light"].
+  ester hydrolase in vitro; inhibition is released on light exposure [source: PMID:18474598 "in the dark, RGR-opsin inhibits lecithin:retinol acyltransferase and all- trans- retinyl ester hydrolase in vitro and that this inhibition is released upon exposure to light"].
 - Reduced isomerase activity (~3-fold) in rgr-/- RPE, explaining slower rhodopsin regeneration
-  [PMID:18474598 "Isomerase\n activity was ...3-fold lower in the rgr - / - versus wild-type
-  homogenates"].
+  [source: PMID:18474598 "Isomerase activity was ...3-fold lower in the rgr - / - versus wild-type homogenates"].
 - The paper explicitly states RGR functions as a **photoisomerase**, independent of RPE65:
-  [PMID:18474598 "RGR does not require Rpe65 for\n synthesis of its chromophore because RGR
-  functions as a photoisomerase"].
+  [source: PMID:18474598 "RGR does not require Rpe65 for synthesis of its chromophore because RGR functions as a photoisomerase"].
 
 ## G-protein signalling: NOT well supported
 

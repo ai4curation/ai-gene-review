@@ -7,7 +7,7 @@
 - Belongs to the secretoglobin family, UGRP subfamily [file:human/SCGB3A2/SCGB3A2-uniprot.txt "Belongs to the secretoglobin family. UGRP subfamily."].
 
 ## Expression / localization
-- Highly lung/trachea-enriched; airway epithelium, submucosal gland serous cells, club cells of bronchioles; fetal lung [PMID:12406855; PMID:12175512; file:human/SCGB3A2/SCGB3A2-uniprot.txt "Highly expressed in lung and trachea"]. HPA: "Tissue enriched (lung)".
+- Highly lung/trachea-enriched; airway epithelium, submucosal gland serous cells, club cells of bronchioles; fetal lung [PMID:12406855, PMID:12175512; file:human/SCGB3A2/SCGB3A2-uniprot.txt; quoted from the paper, not in our copy: Highly expressed in lung and trachea]. HPA: "Tissue enriched (lung)".
 - Subcellular location: Secreted [file:human/SCGB3A2/SCGB3A2-uniprot.txt "SUBCELLULAR LOCATION: Secreted"].
 
 ## Molecular function / mechanism

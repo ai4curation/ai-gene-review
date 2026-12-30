@@ -129,9 +129,7 @@ where the GOA terms are the least comfortable fit.
   does not already.
 - `GO:0010903 negative regulation of very-low-density lipoprotein particle
   remodeling` (IDA, PMID:27471003) rests on PLA2G12B repression via SHP:
-  [PMID:27471003 "PLA2G12B expression was transcriptionally repressed due to an
-  FXR-mediated up-regulation of small heterodimer partner (SHP) which
-  functionally suppresses HNF-4"] with the physiological readout [PMID:27471003
+  [source: PMID:27471003 "PLA2G12B expression was transcriptionally repressed due to an FXR-mediated up-regulation of small heterodimer partner (SHP) which functionally suppresses HNF-4α"] with the physiological readout [PMID:27471003
   "CDCA treatment lowered hepatic VLDL-TG secretion"]. **Flag for review:** the
   paper measures VLDL *secretion*, while the GO term says particle
   *remodeling* — those are different processes, and the term may be a

@@ -16,8 +16,7 @@ incorporate into this review.
 GBA1 encodes lysosomal acid glucosylceramidase. The UniProt record summarizes the
 core activity as lysosomal hydrolysis of glucosylceramides to ceramides and glucose,
 with a pH optimum in the acidic lysosomal range and activation by saposins A/C
-[UniProt:P04062 "Glucosylceramidase that catalyzes, within the lysosomal compartment,
-the hydrolysis of glucosylceramides/GlcCers ... into free ceramides ... and glucose"].
+[source: file:human/GBA1/GBA1-uniprot.txt "Glucosylceramidase that catalyzes, within the lysosomal compartment, the hydrolysis of glucosylceramides/GlcCers ... into free ceramides ... and glucose"].
 
 The glucosylceramide catabolic role is repeatedly supported by experimental papers:
 saposin A/C assays state that glucosylceramide degradation in lysosomes is accomplished

@@ -43,8 +43,7 @@ Human MMAB / cblB, mitochondrial **ATP:cob(I)alamin adenosyltransferase (ATR)**.
 - **Methylmalonic aciduria, cblB type (MACB; MIM:251110)** — autosomal recessive, defective AdoCbl
   synthesis; frequently vitamin B12-responsive (Orphanet 79311 "Vitamin B12-responsive methylmalonic
   acidemia type cblB"). Confirmed in dismech disorder KB Methylmalonic_Acidemia.yaml (MMAB listed
-  under MMUT/AdoCbl pathway molecular-function deficiency; [PMID:27653704 "genes encoding the enzymes
-  responsible for the generation of 5-deoxyadenosylcobalamin (AdoCbl) cofactor of Mut (MMAA and MMAB)"]).
+  under MMUT/AdoCbl pathway molecular-function deficiency; [source: PMID:27653704 "genes encoding the enzymes responsible for the generation of 5-deoxyadenosylcobalamin (AdoCbl) cofactor of Mut (MMAA and MMAB)"]).
 
 ## GOA annotation notes
 

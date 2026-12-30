@@ -19,7 +19,7 @@ ER lumen (UniProt: "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen {ECO:00003
 
 ## Tissue expression / context
 
-Highly expressed in placenta, liver, and fetal skin; weakly in fetal epiphyseal cartilage, fetal liver, fibroblast, lung, skeletal muscle [PMID:14500733]. Also expressed in the fibrous cap of human atherosclerotic plaque / carotid lesions [PMID:12874193 cloned as the subunit "expressed in the fibrous cap of human atherosclerotic plaque"]. HPA: tissue-enhanced in blood vessel / smooth muscle. P4HA3 is frequently discussed in cancer contexts (proliferation/migration/EMT in various tumors) but those roles are downstream/contextual rather than the enzyme's core biochemical function.
+Highly expressed in placenta, liver, and fetal skin; weakly in fetal epiphyseal cartilage, fetal liver, fibroblast, lung, skeletal muscle [PMID:14500733]. Also expressed in the fibrous cap of human atherosclerotic plaque / carotid lesions "expressed in the fibrous cap of human atherosclerotic plaque" (PMID:12874193) (cloned as the subunit). HPA: tissue-enhanced in blood vessel / smooth muscle. P4HA3 is frequently discussed in cancer contexts (proliferation/migration/EMT in various tumors) but those roles are downstream/contextual rather than the enzyme's core biochemical function.
 
 ## Annotation notes / GOA review reasoning
 

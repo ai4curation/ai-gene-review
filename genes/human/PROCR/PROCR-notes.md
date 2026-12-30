@@ -6,10 +6,7 @@ Research by hand.
 
 ## Core function
 
-[UniProtKB:Q9UNN8 "FUNCTION: Binds activated protein C. Enhances protein C activation by the
-thrombin-thrombomodulin complex; plays a role in the protein C pathway controlling blood
-coagulation."] It is a [UniProtKB:Q9UNN8 "SUBCELLULAR LOCATION: Membrane; Single-pass type I
-membrane protein."] of the CD1/MHC class I fold.
+[source: file:human/PROCR/PROCR-uniprot.txt "FUNCTION: Binds activated protein C. Enhances protein C activation by the thrombin-thrombomodulin complex; plays a role in the protein C pathway controlling blood coagulation."] It is a [source: file:human/PROCR/PROCR-uniprot.txt "SUBCELLULAR LOCATION: Membrane; Single-pass type I membrane protein."] of the CD1/MHC class I fold.
 
 EPCR does two things with one binding site. It holds protein C by that protein's own Gla domain at the
 endothelial surface so that the thrombin–thrombomodulin complex can activate it, enhancing that activation (no magnitude is reported in the

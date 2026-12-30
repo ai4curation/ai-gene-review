@@ -37,7 +37,7 @@ canonical BMP (Smad1/5/8) signalling.
 - Independently, in neurons GDF10 was shown to "signal through TGFβ receptors
   (TGFβR)" and, "Unlike other GDFs, GDF10 signals through TGFβRI and RII and
   downstream transcription factors Smad2/3, and not BMPRI/II and Smad1/5"
-  [PMID:26502261 "Unlike other GDFs, GDF10 signals through TGFβRI and RII and downstream transcription factors Smad2/3, and not BMPRI/II and Smad1/5"].
+  [source: PMID:26502261 "Unlike other GDFs, GDF10 signals through TGFβRI and RII and downstream transcription factors Smad2/3, and not BMPRI/II and Smad1/515"].
 
 So the core molecular identity is a **secreted TGF-beta-family cytokine /
 receptor ligand that drives TGF-beta-receptor (Smad2/3) signalling**. GO's

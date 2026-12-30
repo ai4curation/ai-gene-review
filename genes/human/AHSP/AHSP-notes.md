@@ -188,14 +188,14 @@ verified as a descendant of `GO:2000378` and not obsolete.
 grounds to remove it:
 
 1. **The cited paper says the opposite in its abstract.**
-   [PMID:12066189 "AHSP) is an abundant, erythroid-specific protein that forms\na stable complex with free alpha-haemoglobin but not with beta-haemoglobin or\nhaemoglobin A (alpha(2)beta(2))"]
+   [source: PMID:12066189 "AHSP) is an abundant, erythroid-specific protein that forms a stable complex with free alpha-haemoglobin but not with beta-haemoglobin or haemoglobin A (alpha(2)beta(2))"]
 2. **UniProt says the opposite**, from two curated structural papers
    (`ECO:0000269|PubMed:15550245, ECO:0000269|PubMed:15931225`).
 3. **The term definition excludes it.** `GO:0005833` = "An iron-containing, oxygen
    carrying complex. In vertebrates it is made up of two pairs of associated globin
    polypeptide chains". The AHSP complex is a 1:1 heterodimer of one non-globin
    chain with one globin chain
-   [PMID:12192002 "AHSP and alpha-globin are both monomeric in solution as determined by analytical\nultracentrifugation and bind each other to form a complex with 1:1 subunit\nstoichiometry"],
+   [source: PMID:12192002 "AHSP and alpha-globin are both monomeric in solution as determined by analytical ultracentrifugation and bind each other to form a complex with 1:1 subunit stoichiometry"],
    and it is specifically **not** oxygen-carrying — binding drives α-globin to the
    non-reactive hexacoordinate ferric state.
 
@@ -445,11 +445,11 @@ the human protein. Both `NEW` rows are anchored to experiments on human material
   Note this is also why the row is IDA rather than IMP: the assay is biochemical, on
   purified components, not a perturbation of a cell.
 - `GO:1903427` — **IDA**. Purified human AHSP and human α-subunits
-  [PMID:23264625 "α-Hemoglobin stabilizing protein (AHSP) is a molecular chaperone that binds\nmonomeric α-subunits of human hemoglobin A (HbA) and modulates heme iron\noxidation and subunit folding states."].
+  [source: PMID:23264625 "α-Hemoglobin stabilizing protein (AHSP) is a molecular chaperone that binds monomeric α-subunits of human hemoglobin A (HbA) and modulates heme iron oxidation and subunit folding states."].
 
 A human IMP is also available for the ROS row from shRNA knockdown in human K562
 and human CD34+ erythroblasts
-[PMID:18179859 "AHSP-knockdown cells demonstrated an increased ROS production and\nincreased rate of apoptosis."],
+[source: PMID:18179859 "AHSP-knockdown cells demonstrated an increased ROS production and increased rate of apoptosis."],
 recorded as a second supporting reference rather than a second row.
 
 ## 11. What affinage got right and what it missed
@@ -536,7 +536,7 @@ proposed complex term.
 
 ## 12. Deliberately not annotated
 
-**`GO:0005634` nucleus.** [PMID:32629835 "sub-cellular location of AHSP is both in the cytoplasm and nucleus in the early erythroblasts\nwhile in the late stages of maturation AHSP is found predominantly in the\nnucleus, being expelled with it during enucleation."]
+**`GO:0005634` nucleus.** [source: PMID:32629835 "sub-cellular location of AHSP is both in the cytoplasm and nucleus in the early erythroblasts while in the late stages of maturation AHSP is found predominantly in the nucleus, being expelled with it during enucleation."]
 Human primary erythroblasts, Amnis image-based flow cytometry, two independent cell
 sources. Not carried into GO because: it is a single antibody-based imaging study
 from one laboratory; AHSP has no NLS and at 11.8 kDa can enter the nucleus by

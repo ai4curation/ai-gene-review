@@ -24,8 +24,7 @@ passed to the electron-transfer flavoprotein (ETF).
   Thus catalytic efficiency favors isobutyryl-CoA approximately 3.5-fold over
   (S)-2-methylbutyryl-CoA and 20-fold over propionyl-CoA. Valine catabolism is the established
   physiological pathway; the alternate-substrate assays do not establish additional physiological flux.
-- Cofactor: FAD [file:human/ACAD8/ACAD8-uniprot.txt: "Name=FAD; Xref=ChEBI:CHEBI:57692;
-  Evidence={ECO:0000269|PubMed:14752098}"]. Crystal structure 1RX0 (1.77 A) solved with
+- Cofactor: FAD [source: file:human/ACAD8/ACAD8-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692; Evidence={ECO:0000269|PubMed:14752098}"]. Crystal structure 1RX0 (1.77 A) solved with
   FAD and substrate analog (PubMed:14752098).
 - Subunit: "Homotetramer, formed by a dimer of dimers" [file:human/ACAD8/ACAD8-uniprot.txt].
 - Location: "Mitochondrion" [file:human/ACAD8/ACAD8-uniprot.txt]; residues 1-22 are a

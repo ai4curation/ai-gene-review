@@ -88,17 +88,14 @@ paralogs: STAU1 (ubiquitous) and STAU2 (brain-enriched).
 
 ### Behavioral Phenotypes
 
-- Popper et al. 2018 [PMID:29496644 "Stau2 mice displayed reduced locomotor activity
-  in the open field and altered novelty preference"] generated a gene-trap Stau2-deficient
+- Popper et al. 2018 [source: PMID:29496644 "mice displayed reduced locomotor activity in the open field and altered novelty preference"] generated a gene-trap Stau2-deficient
   mouse model. Stau2 mice show reduced locomotor activity, altered novelty preference
   (fail to discriminate familiar vs new objects), and deficits in spatial context
   discrimination in Barnes maze.
 
 ### mRNP Complex Membership
 
-- Weidensdorfer et al. 2009 [PMID:19029303 "Identified in a mRNP complex, at least
-  composed of DHX9, DDX3X, ELAVL1, HNRNPU, IGF2BP1, ILF3, PABPC1, PCBP2, PTBP2, STAU1,
-  STAU2, SYNCRIP and YBX1"] identified STAU2 in an IGF2BP1-associated mRNP that controls
+- Weidensdorfer et al. 2009 [PMID:19029303; quoted from the paper, not in our copy: Identified in a mRNP complex, at least composed of DHX9, DDX3X, ELAVL1, HNRNPU, IGF2BP1, ILF3, PABPC1, PCBP2, PTBP2, STAU1, STAU2, SYNCRIP and YBX1] identified STAU2 in an IGF2BP1-associated mRNP that controls
   c-myc mRNA stability.
 
 ### Protein Interactions

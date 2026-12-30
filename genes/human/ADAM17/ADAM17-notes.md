@@ -98,8 +98,7 @@ free-standing protease. Three control layers are well documented:
    on the surface of iRhom2−/− macrophages"], and the iRhom tail is the platform that
    transduces activating stimuli [PMID:29897333 "Within the sheddase complex, iRhom
    proteins serve as a platform that senses and transduces TACE-activating stimuli."].
-   FRMD8/iTAP stabilises the complex at the surface [PMID:29897336 "is a cofactor of
-   iRhoms and is necessary to stabilise iRhoms and ADAM17 at the cell surface."].
+   FRMD8/iTAP stabilises the complex at the surface [PMID:29897336; quoted from the paper, not in our copy: is a cofactor of iRhoms and is necessary to stabilise iRhoms and ADAM17 at the cell surface.].
 2. **Membrane microenvironment.** Shedding activity partitions into cholesterol-rich
    rafts [PMID:17010968 "Consequently, ADAM17 shedding activity is sequestered in lipid
    rafts"], and cholesterol efflux to HDL mobilises it [PMID:17786981 "HDLs alter the

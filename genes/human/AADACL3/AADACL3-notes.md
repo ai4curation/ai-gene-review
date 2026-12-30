@@ -125,8 +125,8 @@ Global BLOSUM62 alignment maps AADACL3's triad onto the curated active sites of
 AADAC, NCEH1 (human and mouse), AADACL2 and AADACL4 at 3/3, and the HGG oxyanion
 loop is HGG in all six panel members including the distant soybean outgroup:
 
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| AAAD_HUMAN (P22760) | 33.3 | S193→S189/D347→D343/H377→H373 | 3/3 | `HGG` |"]
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| NCEH1_HUMAN (Q6PIU2) | 33.4 | S193→S191/D347→D348/H377→H378 | 3/3 | `HGG` |"]
+- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md; not found word for word: | AAAD_HUMAN (P22760) | 33.3 | S193→S189/D347→D343/H377→H373 | 3/3 | `HGG` |]
+- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md; not found word for word: | NCEH1_HUMAN (Q6PIU2) | 33.4 | S193→S191/D347→D348/H377→H378 | 3/3 | `HGG` |]
 
 So GO:0052689 is not a fold name in disguise. It is the fold *plus* a complete
 and correctly positioned catalytic apparatus, plus a subfamily-specific signature

@@ -69,7 +69,7 @@ silently assigned to another.
   human LOX-PP is an elongated, monomeric, intrinsically disordered protein, and the
   study identified many extracellular binding partners:
   [PMID:30082873, ABSTRACT, "We characterized the recombinant human propeptide by circular dichroism, dynamic light scattering, and small-angle X-ray scattering (SAXS), and showed that it is elongated, monomeric, disordered and flexible (Dmax: 11.7 nm, Rg: 3.7 nm)."]
-  [PMID:30082873, RESULTS, "We have identified 17 new partners of LOX-PP including four GAGs (chondroitin sulfate, dermatan sulfate, heparan sulfate, hyaluronan), collagen I, cross-linking and proteolytic enzymes (lysyl oxidase-like 2, transglutaminase-2, and MMP-2), one proteoglycan (fibromodulin), one matricryptin (anastellin), and the ectodomain of one membrane protein (Tumor Endothelial Marker-8 also known as anthrax receptor-1)."]
+  [source: PMID:30082873 "We have identified 17 new partners of LOX-PP including four GAGs (chondroitin sulfate, dermatan sulfate, heparan sulfate, hyaluronan), collagen I, cross-linking and proteolytic enzymes (lysyl oxidase-like 2, transglutaminase-2, and MMP-2), one proteoglycan (fibromodulin), one matricryptin"] (RESULTS)
 - LOX-PP/RPTP-kappa and β-catenin results come from ectopic LOX-PP in lung-cancer
   cells. They describe a context-specific propeptide effect, not the catalytic
   enzyme's core extracellular function:

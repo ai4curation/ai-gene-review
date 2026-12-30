@@ -76,8 +76,7 @@ facilitated transport" for all substrates.
 
 ## Localization
 - **Primary: plasma membrane** — apical in intestinal/renal epithelia
-  [PMID:20601551; Q9H015 CC:SUBCELLULAR LOCATION "Localized to the apical membrane
-  of small" intestines], basal in Sertoli cells of the blood–testis barrier
+  [PMID:20601551, Q9H015 CC:SUBCELLULAR LOCATION; quoted from the paper, not in our copy: Localized to the apical membrane of small; intestines], basal in Sertoli cells of the blood–testis barrier
   [PMID:35307651 "OCTN) 1 primarily localized to the basal membrane of SCs";
   Q9H015 "Localized to the basal membrane of" Sertoli cells].
 - **Mitochondrion (debated, secondary)** — Lamhonwah & Tein reported GFP/RFP-hOCTN1

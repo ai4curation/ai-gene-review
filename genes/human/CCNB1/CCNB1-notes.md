@@ -6,7 +6,7 @@
 - UniProt FUNCTION: "Essential for the control of the cell cycle at the G2/M (mitosis) transition ... Binds and activates cyclin-dependent protein kinase CDK1/CDC2" [UniProt P14635, PMID:41100585].
 
 ## Core biology (holistic synthesis)
-- Cyclin B1 accumulates through G2 and is abruptly destroyed at mitosis [PMID:2570636 "Accumulates steadily during G2 and is abruptly destroyed at mitosis"].
+- Cyclin B1 accumulates through G2 and is abruptly destroyed at mitosis [PMID:2570636; quoted from the paper, not in our copy: Accumulates steadily during G2 and is abruptly destroyed at mitosis].
 - Binds CDK1, induces the active kinase conformation, and confers substrate specificity and localization on the kinase. It is NOT itself a catalyst — the phosphotransfer is performed by the cyclin B1–CDK1 complex.
 - Brown et al. 2007: "The cyclins activate their respective CDKs and confer substrate recognition properties" and "cyclin B confers M phase-like properties on CDK2" [PMID:17495531].
 - Localization is dynamic and integral to function: cytoplasmic in interphase, shuttles through the nucleus, accumulates in the nucleus at prophase (after CDK1 phosphorylation of the cytoplasmic-retention/NES region), and localizes to centrosomes, spindle microtubules, condensed chromosomes and unattached kinetochores in mitosis.

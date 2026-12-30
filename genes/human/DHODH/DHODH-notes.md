@@ -10,7 +10,7 @@ cached Reactome entries, and the pre-existing `DHODH-deep-research-falcon.md` (g
 - Class 2 (type 2) flavoenzyme; catalyses the **4th and only mitochondrial step** of de
   novo pyrimidine biosynthesis: FMN-dependent oxidation of **(S)-dihydroorotate → orotate**,
   passing electrons to **ubiquinone** [file:human/DHODH/DHODH-uniprot.txt "Reaction=(S)-dihydroorotate + a quinone = orotate + a quinol"; EC=1.3.5.2].
-- Cofactor **FMN**, 1 per subunit [file:... "Name=FMN; Xref=ChEBI:CHEBI:58210"; PMID:10673429].
+- Cofactor **FMN**, 1 per subunit [source: file:human/DHODH/DHODH-notes.md "Name=FMN; Xref=ChEBI:CHEBI:58210"] (PMID:10673429).
 - Kinetics of recombinant human enzyme: Km 4 µM (DHO), 9.9 µM (ubiquinone-50)
   [PMID:8925840 "Km values for dihydroorotate and ubiquinone-50 were found to be 4 microM and 9.9 microM"].
 - **Mitochondrion inner membrane**, single-pass; catalytic TIM-barrel domain faces the

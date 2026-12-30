@@ -114,8 +114,7 @@ at the IMM. `GO:0099093 calcium export from the mitochondrion` (IDA from *both* 
 
 Both 2025/2026 cryo-EM structures of NCLX note it lacks the canonical Na+ sites — which is also
 Position A's structural argument against NCLX:
-[PMID:40691517 "However, it is unclear whether NCLX binds Na+, since it lacks multiple
-Na+-coordinating residues found in canonical CaCA Na+/Ca2+ exchangers, such as cardiac NCX1"]
+[source: PMID:40691517 "However, it is unclear whether NCLX binds Na+, since it lacks multiple Na+-coordinating residues found in canonical CaCA Na+/Ca2+ exchangers, such as cardiac NCX143"]
 [PMID:40931067 "Structural comparison indeed reveals that NCLX lacks the Na+-binding sites identified
 in MjNCX (Sext and Sint)."]
 

@@ -31,7 +31,7 @@ PPP3CB has a unique proline-rich N-terminal sequence (poly-Pro domain) that dete
 - Km for NFATC1: 0.69 μM; Km for DARPP32: 0.7 μM [PMID:19154138]
 
 ### Key Substrates
-1. **NFAT family** (NFATC1, NFAT1): Dephosphorylation → nuclear translocation → transcriptional activation of cytokine genes [PMID:19154138, PMID:8631904 "a direct interaction between calcineurin and NFAT1 that is consistent with a direct enzyme-substrate relation"]
+1. **NFAT family** (NFATC1, NFAT1): Dephosphorylation → nuclear translocation → transcriptional activation of cytokine genes [PMID:19154138, PMID:8631904; quoted from the paper, not in our copy: a direct interaction between calcineurin and NFAT1 that is consistent with a direct enzyme-substrate relation]
 2. **TFEB**: Dephosphorylation in response to lysosomal Ca2+ release → TFEB nuclear translocation → lysosomal biogenesis and autophagy [PMID:25720963 "The most significant hit identified by the primary screening was the calcineurin catalytic subunit isoform beta (PPP3CB)"]
 3. **ELK1**: Dephosphorylation → inactivation [PMID:19154138]
 4. **DARPP-32**: Dephosphorylation [PMID:19154138]
@@ -88,7 +88,7 @@ PPP3CB was identified as the key calcineurin isoform for TFEB regulation:
 
 ### New: SMURF1-mediated non-canonical activation at lysosomes (Xia et al., Autophagy 2024)
 This study goes beyond the canonical MCOLN1/Ca2+ activation of calcineurin-TFEB (PMID:25720963) and reveals a new regulatory layer:
-- Lysosomal damage recruits PPP3CB to damaged lysosomes via a **Galectin-3 (LGALS3) → SMURF1 → PPP3CB/PPP3R1** scaffold [PMID:37846590 "SMURF1 controls the PPP3/calcineurin complex and TFEB at a regulatory node for lysosomal biogenesis"]
+- Lysosomal damage recruits PPP3CB to damaged lysosomes via a **Galectin-3 (LGALS3) → SMURF1 → PPP3CB/PPP3R1** scaffold [PMID:37846590; quoted from the paper, not in our copy: SMURF1 controls the PPP3/calcineurin complex and TFEB at a regulatory node for lysosomal biogenesis]
 - SMURF1 ubiquitinates PPP3CB at **K146 with K63-linked chains**, which displaces the autoinhibitory domain (AID) from the catalytic domain — a non-canonical activation mechanism independent of Ca2+/CaM alone
 - K146R mutant reduces ubiquitination and weakens TFEB nuclear translocation
 - PPP3CB AID directly interacts with TFEB residues 444-476

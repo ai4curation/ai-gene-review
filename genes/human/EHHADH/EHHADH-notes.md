@@ -51,10 +51,10 @@ Using recombinant human LBP expressed in a yeast fox2 (DBP) deletion mutant plus
 fibroblast studies, it showed that peroxisomes (not mitochondria) β-oxidize C16
 dicarboxylic acid, and that "the main enzymes involved in beta-oxidation of C16DCA are
 SCOX, both LBP and DBP, and sterol carrier protein X"
-[PMID:15060085 "the main enzymes involved in \nbeta-oxidation of C16DCA are SCOX, both LBP and DBP"].
+[source: PMID:15060085 "the main enzymes involved in beta-oxidation of C16DCA are SCOX, both LBP and DBP"].
 Importantly it states: "This is the first indication of a specific function for LBP,
 which has remained elusive until now"
-[PMID:15060085 "This is the first indication \nof a specific function for LBP, which has remained elusive until now"].
+[source: PMID:15060085 "This is the first indication of a specific function for LBP, which has remained elusive until now"].
 This paper is the IDA source in GOA for enoyl-CoA hydratase activity (GO:0004300),
 (3S)-3-hydroxyacyl-CoA dehydrogenase (NAD+) activity (GO:0003857), long-chain (3S)-3-
 hydroxyacyl-CoA dehydrogenase (NAD+) activity (GO:0016509), and fatty acid β-oxidation
@@ -69,13 +69,13 @@ targeting signal"`) [file:human/EHHADH/EHHADH-uniprot.txt "Microbody targeting s
 PMID:1651711 demonstrated PTS1-dependent import: "A tripeptide sequence, SKL, located
 at the carboxyl-terminus of human bifunctional enzyme appears to be the targeting
 signal for the peroxisomal importation"
-[PMID:1651711 "SKL, located at the carboxyl-terminus of human bifunctional \nenzyme appears to be the targeting signal"],
+[source: PMID:1651711 "SKL, located at the carboxyl-terminus of human bifunctional enzyme appears to be the targeting signal"],
 and deletion of the last nine residues blocks import
-[PMID:1651711 "A deletion of the last nine amino acid residues at the \ncarboxyl-terminus of this polypeptide prevents its peroxisomal import"].
+[source: PMID:1651711 "A deletion of the last nine amino acid residues at the carboxyl-terminus of this polypeptide prevents its peroxisomal import"].
 Immunocytochemistry localized the bifunctional protein to peroxisomes of human kidney
-proximal tubules [PMID:2895531 "bifunctional protein \n(enoyl-CoA hydratase, 3-hydroxyacyl-CoA dehydrogenase)"],
-[PMID:2895531 "immunoreactive peroxisomes were \ndistinctly visualized in proximal tubular epithelial cells"], and of human liver
-[PMID:9053548 "subcellular localization of peroxisomal proteins (catalase, the \nthree beta-oxidation enzymes"].
+proximal tubules [source: PMID:2895531 "bifunctional protein (enoyl-CoA hydratase, 3-hydroxyacyl-CoA dehydrogenase)"],
+[source: PMID:2895531 "immunoreactive peroxisomes were distinctly visualized in proximal tubular epithelial cells"], and of human liver
+[source: PMID:9053548 "subcellular localization of peroxisomal proteins (catalase, the three beta-oxidation enzymes"].
 
 ## Tissue expression
 
@@ -84,7 +84,7 @@ Liver and kidney, strongly in terminal proximal tubule segments:
 Lower amounts seen in the brain"
 [file:human/EHHADH/EHHADH-uniprot.txt "Strongly expressed in the"]. Northern analysis
 originally showed highest expression in liver and kidney
-[PMID:8188243 "RNA analysis shows one band with highest intensity in liver and \nkidney"].
+[source: PMID:8188243 "RNA analysis shows one band with highest intensity in liver and kidney"].
 
 ## Disease
 
@@ -118,7 +118,7 @@ detail is not quoted from the UniProt file here.
 - **Catalase (CAT, P04040)** — enzyme binding, IPI, PMID:16781659. Yeast two-hybrid +
   affinity purification + co-IP showed L-bifunctional enzyme interacts with catalase:
   "catalase physically interacts with L-bifunctional enzyme (L-BFE)"
-  [PMID:16781659 "catalase physically \ninteracts with L-bifunctional enzyme (L-BFE)"]; proposed to help localize catalase at
+  [source: PMID:16781659 "catalase physically interacts with L-bifunctional enzyme (L-BFE)"]; proposed to help localize catalase at
   the site of H2O2 production. This is a biologically plausible peroxisomal-matrix
   interaction (catalase detoxifies the H2O2 produced by acyl-CoA oxidase upstream in the
   same pathway).

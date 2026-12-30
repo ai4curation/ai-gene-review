@@ -16,7 +16,7 @@
   acetoacetyl-CoA + acetyl-CoA + H2O = (3S)-3-hydroxy-3-methylglutaryl-CoA + CoA + H(+).
 - It is the FIRST, rate-limiting/committed step of ketogenesis (ketone body biosynthesis), chiefly in
   liver during fasting; HMG-CoA product is then cleaved by HMG-CoA lyase (HMGCL) to acetoacetate.
-  [file:HMGCS2-uniprot.txt "Catalyzes the first irreversible step in ketogenesis"]
+  [source: file:human/HMGCS2/HMGCS2-uniprot.txt "Catalyzes the first irreversible step in ketogenesis"]
   Disorder KB: "which is the rate-limiting step of ketone body synthesis"; "the rate-limiting step of ketogenesis".
 - Localization: mitochondrion / mitochondrial matrix. UniProt SUBCELLULAR LOCATION: Mitochondrion (ISS
   from rat P22791). Reactome and Ensembl place it in mitochondrial matrix.

@@ -36,7 +36,7 @@ Ballif et al. measured the Rap1 response in Reelin-stimulated neurons [PMID:1506
 
 The mouse Rap1 IDA cites Ballif et al. directly. Mouse TOR and PI3K/Akt IDAs cite PMID:21664258, and the MGI dendrite IDA cites PMID:15677725. Each human source row cites its transfer method. [Mouse GO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q60841&goId=GO%3A0051057%2CGO%3A0051897%2CGO%3A0032008%2CGO%3A0030425&goUsage=exact)
 
-Umemura et al. stained mouse olfactory bulb projection neurons with anti-Reelin and examined dendrite orientation in wild-type tissue (Figure S5C) [PMID:25704077 "The Reelin-positive dendrites of mitral cells are oriented in an apical direction"]. [Primary study, results and Figure S5](https://doi.org/10.1080/09168451.2015.1012042)
+Umemura et al. stained mouse olfactory bulb projection neurons with anti-Reelin and examined dendrite orientation in wild-type tissue (Figure S5C) [PMID:25704077; quoted from the paper, not in our copy: The Reelin-positive dendrites of mitral cells are oriented in an apical direction]. [Primary study, results and Figure S5](https://doi.org/10.1080/09168451.2015.1012042)
 
 ## 2026-12-26 · Rap1 and migration direction
 

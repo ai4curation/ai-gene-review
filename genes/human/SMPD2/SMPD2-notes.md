@@ -30,18 +30,18 @@ than a bulk cellular SMase:
 - Sawai et al. 1999 (PMID:10608884) showed that although SM → ceramide +
   phosphocholine occurs in vitro, in overexpressing cells "The metabolism of
   ceramide and SM was not apparently affected in overexpressing cells"
-  [PMID:10608884 "The metabolism of\nceramide and SM was not apparently affected in overexpressing cells"].
+  [source: PMID:10608884 "The metabolism of ceramide and SM was not apparently affected in overexpressing cells"].
   Instead, radiolabeling showed accumulation of 1-O-alkyl-sn-glycerol and loss
   of alkyl-acyl-PC, and both lyso-PC and lyso-PAF are good in vitro substrates;
   they concluded "the protein acts as lyso-PAF-PLC rather than lyso-PC-PLC or
   N-SMase in cells"
-  [PMID:10608884 "these results suggest that the protein acts as lyso-PAF-PLC rather than \nlyso-PC-PLC or N-SMase in cells"].
+  [source: PMID:10608884 "these results suggest that the protein acts as lyso-PAF-PLC rather than lyso-PC-PLC or N-SMase in cells"].
 - Miura et al. 2004 (PMID:14741383) showed nSMase1 (and nSMase2) hydrolyze
   sphingosylphosphocholine (SPC) efficiently under detergent-free conditions
-  [PMID:14741383 "nSMase1 and nSMase2,\nhuman neutral sphingomyelinases (SMases), are capable of hydrolyzing SPC \nefficiently under detergent-free conditions"].
+  [source: PMID:14741383 "nSMase1 and nSMase2, human neutral sphingomyelinases (SMases), are capable of hydrolyzing SPC efficiently under detergent-free conditions"].
   Substrate specificity requires a hydrogen-bond donor at C-2/sn-2 (hence SM,
   SPC, and monoradyl-glycerophosphocholine but not diradyl-GPC are substrates)
-  [PMID:14741383 "a hydrogen-bond donor at the C-2 or sn-2 \nposition in the substrate is required for recognition by the enzymes"].
+  [source: PMID:14741383 "a hydrogen-bond donor at the C-2 or sn-2 position in the substrate is required for recognition by the enzymes"].
 
 UniProt records EC 3.1.4.12 with multiple catalytic-activity reactions:
 sphingomyelin → ceramide + phosphocholine; sphingosylphosphocholine → sphingoid

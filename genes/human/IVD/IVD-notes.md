@@ -11,10 +11,10 @@ of isovaleryl-CoA (3-methylbutanoyl-CoA) to 3-methylcrotonyl-CoA (3-methylbut-2-
 transferring electrons via its FAD to the electron-transfer flavoprotein (ETF).
 
 - Reaction / substrate specificity established biochemically on purified human liver enzyme
-  [PMID:3597357 "IV \ndehydrogenase/isovaleryl-CoA reactions were identified as crotonyl-CoA, ... 3-methylcrotonyl-CoA"];
+  [source: PMID:3597357 "IV dehydrogenase/isovaleryl-CoA reactions were identified as crotonyl-CoA, ... 3-methylcrotonyl-CoA"];
   same paper shows ETF/PMS as electron acceptors and homotetrameric structure with 1 mol FAD/subunit.
 - Catalytic mechanism / active-site glutamate (E254 in mature numbering; Glu-286 in precursor)
-  identified by mutagenesis [PMID:7640268 "The E254G and E254Q mutant IVDs had no detectable \nenzymatic activity"].
+  identified by mutagenesis [source: PMID:7640268 "The E254G and E254Q mutant IVDs had no detectable enzymatic activity"].
   This paper is the UniProt evidence for FUNCTION and the EC assignments (1.3.8.4, 1.3.8.1).
 - Cofactor FAD and homotetramer confirmed by X-ray structure at 2.6 A [PMID:9214289] (UniProt COFACTOR/SUBUNIT).
 - Mitochondrial matrix localization: NAS [PMID:2063866 "isovaleryl-CoA dehydrogenase (IVD), a mitochondrial matrix enzyme"];

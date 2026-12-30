@@ -22,8 +22,7 @@ mononucleotide (NMN) and ATP (PubMed:16118205, PubMed:17402747, PubMed:26616331)
 use the deamidated form; nicotinic acid mononucleotide (NaMN) as substrate with the same
 efficiency."]
 
-[file:human/NMNAT3/NMNAT3-uniprot.txt "Nicotinamide mononucleotide adenylyltransferase
-(NMNAT) is the central enzyme of"] — from PMID:16118205 abstract.
+[file:human/NMNAT3/NMNAT3-uniprot.txt; not found word for word: Nicotinamide mononucleotide adenylyltransferase (NMNAT) is the central enzyme of] — from PMID:16118205 abstract.
 
 PMID:16118205 (Berger et al. 2005) [PMID:16118205 "Analyses of the subcellular localization
 confirmed NMNAT1 to be a nuclear protein, whereas NMNAT2 and -3 were localized to the Golgi

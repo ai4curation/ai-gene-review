@@ -8,8 +8,8 @@ beta-oxidation and amino-acid catabolism), relaying electrons to ETF-ubiquinone
 oxidoreductase (ETFDH) and thence to the respiratory-chain ubiquinone pool.
 
 Supporting text:
-- [file:UniProt P38117 FUNCTION "Heterodimeric electron transfer flavoprotein that accepts electrons from several mitochondrial dehydrogenases, including acyl-CoA dehydrogenases, glutaryl-CoA and sarcosine dehydrogenase"]
-- [file:UniProt P38117 FUNCTION "It transfers the electrons to the main mitochondrial respiratory chain via ETF-ubiquinone oxidoreductase"]
+- [source: file:human/ETFB/ETFB-uniprot.txt "Heterodimeric electron transfer flavoprotein that accepts electrons from several mitochondrial dehydrogenases, including acyl-CoA dehydrogenases, glutaryl-CoA and sarcosine dehydrogenase"] (P38117 FUNCTION)
+- [source: file:human/ETFB/ETFB-uniprot.txt "It transfers the electrons to the main mitochondrial respiratory chain via ETF-ubiquinone oxidoreductase"] (P38117 FUNCTION)
 - [PMID:8962055 abstract "They function as electron shuttles between primary flavoprotein dehydrogenases involved in mitochondrial fatty acid and amino acid catabolism and the membrane-bound electron transfer flavoprotein ubiquinone oxidoreductase."]
 - [PMID:25416781 "ETF acts as a mobile electron carrier that shuttles electrons between several FAD-containing dehydrogenases present in the mitochondrial matrix and the membrane-bound ETF:quinone oxidoreductase"]
 - [PMID:25416781 "in addition to complexes I and II, it is the third major provider of electrons to the ubiquinone pool of the mitochondrial respiratory chain"]
@@ -21,7 +21,7 @@ Supporting text:
   [file:UniProt FUNCTION].
 - **Recognition loop** (residues 183-205; ~191-200 in older numbering) at the surface of ETFB
   recognizes a hydrophobic patch on interacting dehydrogenases and acts as a static anchor
-  [file:UniProt DOMAIN "The recognition loop recognizes a hydrophobic patch at the surface of interacting dehydrogenases and acts as a static anchor at the interface."].
+  [source: file:human/ETFB/ETFB-uniprot.txt "The recognition loop recognizes a hydrophobic patch at the surface of interacting dehydrogenases and acts as a static anchor at the interface."] (DOMAIN).
 - L195A severely impairs complex formation with ACADM (MCAD) [file:UniProt MUTAGEN 195].
 
 ## Localization
@@ -39,7 +39,7 @@ Supporting text:
 - ETFBKMT (METTL20) trimethylates Lys-200 and Lys-203, adjacent to the recognition loop,
   reducing ETFB's ability to receive electrons from MCAD and GCDH [PMID:25416781].
 - MBTPS1/S1P forms a trimeric complex with ETFA/ETFB, stabilizing the heterodimer and
-  promoting FAD binding (flavination) [PMID:35362222 "S1P forms a trimeric complex with ETFA/ETFB. S1P enhances ETFA/ETFB flavination and maintains its stability."].
+  promoting FAD binding (flavination) [PMID:35362222; quoted from the paper, not in our copy: S1P forms a trimeric complex with ETFA/ETFB. S1P enhances ETFA/ETFB flavination and maintains its stability.].
 - ETFRF1 (LYRM5) is a "deflavinase" that removes FAD from ETF [PMID:27499296].
 
 ## Disease

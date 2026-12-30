@@ -106,7 +106,7 @@ review, and on the two catalytic `core_functions` entries.
 Seven missense variants (T131P, L209P, I296T, G303D, R340H, L361P, R449H) were expressed in
 HEK293T cells and assayed with [4-14C]-progesterone (hydroxylase) and
 [21-3H]-17alpha-hydroxypregnenolone (lyase).
-[DOI:10.20944/preprints202610.2735.v1 "Residual 17α-hydroxylase activity ranged from approximately 1% of wild type for L209P to approximately 50% for R340H, and residual 17,20-lyase activity exceeded hydroxylase activity for every variant"]
+[source: DOI:10.20944/preprints202610.2735.v1 "Residual 17α-hydroxylase activity ranged from approximately 1% of wild type for L209P to approximately 50% for R340H, and residual 17,20-lyase activity exceeded hydroxylase activity for every variant"]
 
 Single substitutions therefore perturb the two reactions to *different* degrees. This is
 independent support for treating oxidative C17-C20 cleavage as a molecular function distinct
@@ -124,7 +124,7 @@ is a statement about the enzyme's two catalytic steps, not about pathway flux.
 
 Second caveat, on the assay design itself: the two reactions were measured on different substrate
 classes, hydroxylase on Delta4 progesterone and lyase on Delta5 17alpha-hydroxypregnenolone
-[DOI:10.20944/preprints202610.2735.v1 "17α-hydroxylase and 17,20-lyase activities were measured with [4-14C]-progesterone and [21-3H]-17α-hydroxypregnenolone and normalized to immunoreactive CYP17A1 abundance"].
+[source: DOI:10.20944/preprints202610.2735.v1 "17α-hydroxylase and 17,20-lyase activities were measured with [4-14C]-progesterone and [21-3H]-17α-hydroxypregnenolone and normalized to immunoreactive CYP17A1 abundance"].
 Each residual is expressed as a percentage of wild type *within its own assay*, so the intrinsic
 rate difference between the two substrates is controlled for and the comparison largely survives.
 What it does not exclude is a variant that selectively impairs Delta4 substrate handling: such a
@@ -136,8 +136,8 @@ the preprint corroborates that case rather than carrying it.
 
 ### The defect is catalytic, not loss of enzyme
 
-[DOI:10.20944/preprints202610.2735.v1 "All seven variants retained substantial immunoreactive protein, but below wild type, and the set-level reduction was significant in all assays"]
-[DOI:10.20944/preprints202610.2735.v1 "The pathogenicity of these CYP17A1 variants reflects specific catalytic and regulatory defects in a largely intact protein rather than loss of steady-state enzyme"]
+[source: DOI:10.20944/preprints202610.2735.v1 "All seven variants retained substantial immunoreactive protein, but below wild type, and the set-level reduction was significant in all assays"]
+[source: DOI:10.20944/preprints202610.2735.v1 "The pathogenicity of these CYP17A1 variants reflects specific catalytic and regulatory defects in a largely intact protein rather than loss of steady-state enzyme"]
 
 Two further abstract-level results, recorded for completeness but not used to support any
 annotation here: none of the seven variants altered splicing by SpliceAI or AlphaGenome

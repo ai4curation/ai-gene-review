@@ -18,8 +18,7 @@ is modulated by beta subunits (SCN1B/SCN2B/SCN3B/SCN4B).
   [Rhea:RHEA:34963 Na(+)(in)=Na(+)(out); PMID:7720699 functional expression, TTX-sensitive,
   rapid activation/inactivation kinetics]
 - **Cellular location:** plasma membrane, multi-pass; in nociceptor neurons localizes to
-  axons, neuron terminals, and nodes of Ranvier. [PMID:30795902 "Cell projection, axon...
-  Also detected at Nodes of Ranvier"]
+  axons, neuron terminals, and nodes of Ranvier. [PMID:30795902; quoted from the paper, not in our copy: Cell projection, axon... Also detected at Nodes of Ranvier]
 - **Biological role:** Nav1.7 is the principal sodium channel setting the gain/threshold of
   **nociceptor (pain-sensing) neurons**, strongly expressed in dorsal root ganglion (DRG)
   and sympathetic ganglia. It acts as a "threshold channel" that amplifies subthreshold

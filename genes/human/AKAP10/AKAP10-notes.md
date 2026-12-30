@@ -1,7 +1,7 @@
 # AKAP10 (D-AKAP2, O43572) — review notes
 
 Working journal for the GO annotation review. Provenance is recorded inline as
-`[PMID:xxxx "verbatim"]` or `[file:... "verbatim"]`.
+`[PMID:xxxx "verbatim"]` or `[source: file:human/AKAP10/AKAP10-notes.md "verbatim"]`.
 
 ## 1. Row accounting (done first, per the ADAMTSL5 lesson)
 

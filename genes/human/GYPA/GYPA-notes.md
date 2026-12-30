@@ -17,9 +17,7 @@ cached publications, and Reactome.
 
 ## Function
 - Component of the ankyrin-1 complex (ANK1, RHCE, RHAG, SLC4A1, EPB42, GYPA, GYPB, AQP1), which
-  provides stability and shape to the erythrocyte membrane [PMID:35835865 "Component of the
-  ankyrin-1 complex, a multiprotein complex involved in the stability and shape of the erythrocyte
-  membrane"]. Cryo-EM: "a GPA monomer is bound at each end of the SLC4A1 dimer".
+  provides stability and shape to the erythrocyte membrane [PMID:35835865; quoted from the paper, not in our copy: Component of the ankyrin-1 complex, a multiprotein complex involved in the stability and shape of the erythrocyte membrane]. Cryo-EM: "a GPA monomer is bound at each end of the SLC4A1 dimer".
 - Associates with band 3 / SLC4A1 (anion exchanger); important for SLC4A1 activity and may assist
   its surface trafficking, though GPA knockdown did not change AE1 surface level [PMID:19438409].
 - Forms homodimers via the TM GXXXG motif (classic model membrane-helix dimer) [PMID:35835865

@@ -15,8 +15,7 @@ publications. Human experimental literature in GOA is limited to HCV-entry work 
 ## Functions
 - Tight junction strand component: UniProt "Plays a major role in tight junction-specific obliteration of
   the intercellular space"; binds ZO-1/ZO-2/ZO-3.
-- HCV entry receptor (host-factor role) [PMID:20375010; UniProt "Acts as a receptor for hepatitis C virus
-  (HCV) entry into hepatic cells"].
+- HCV entry receptor (host-factor role) [PMID:20375010, UniProt; quoted from the paper, not in our copy: Acts as a receptor for hepatitis C virus (HCV) entry into hepatic cells].
 
 ## Curation decisions
 - All generic protein-binding rows removed: CD81/OCLN (functional content already captured by virus

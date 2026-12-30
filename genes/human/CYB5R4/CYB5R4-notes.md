@@ -4,7 +4,7 @@ UniProt: Q7L1T6 (NB5R4_HUMAN), 521 aa, EC 1.6.2.2. Gene synonym NCB5OR.
 
 ## Identity and domain architecture
 - Multidomain redox enzyme: an N-terminal CS/Hsp20-like (p23_NCB5OR) domain, a cytochrome b5-like heme-binding domain, and a C-terminal FAD-dependent cytochrome-b5-reductase (FNR-type FAD + NAD-binding) module. UniProt domains: Cytochrome b5 heme-binding (54-130), CS (165-256), FAD-binding FR-type (273-385) [file:human/CYB5R4/CYB5R4-uniprot.txt].
-- "First example of an animal flavohemoprotein containing cytochrome b5 and cytochrome b5 reductase domains" [PMID:15131110 "NCB5OR is the first example of an animal flavohemoprotein containing cytochrome b5 and cytochrome b5 reductase domains"].
+- "First example of an animal flavohemoprotein containing cytochrome b5 and cytochrome b5 reductase domains" [source: PMID:15131110 "NCB5OR is the first example of an animal flavohemoprotein containing cytochrome b 5 and cytochrome b 5 reductase domains."].
 - Binds heme (axial residues His-89, His-112), FAD, and NAD(P)H prosthetic groups; lacks a membrane anchor [PMID:10611283 "b5+b5R also has binding motifs for heme, FAD, and NAD(P)H prosthetic groups but no membrane anchor"].
 - Recombinant protein contains stoichiometric amounts of heme and FAD; six-coordinate low-spin heme by resonance Raman [PMID:15131110 "Recombinant NCB5OR is soluble and has stoichiometric amounts of heme and flavin adenine dinucleotide"].
 

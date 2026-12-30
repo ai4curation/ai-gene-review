@@ -6,7 +6,7 @@ UniProt: O15244 (S22A2_HUMAN), 555 aa, HGNC:10966. Gene synonym OCT2.
 
 SLC22A2 encodes **organic cation transporter 2 (OCT2)**, a 12-transmembrane-domain
 member of the SLC22 family within the major facilitator superfamily
-[UniProtKB:O15244 CC:SIMILARITY, "Belongs to the major facilitator (TC 2.A.1) superfamily. Organic cation transporter (TC 2.A.1.19) family."].
+[source: file:human/SLC22A2/SLC22A2-uniprot.txt "Belongs to the major facilitator (TC 2.A.1) superfamily. Organic cation transporter (TC 2.A.1.19) family."] (CC:SIMILARITY).
 It is an **electrogenic, Na+-independent, membrane-potential-driven, bidirectional
 (facilitated) polyspecific organic-cation uniporter** — NOT a coupled symporter
 [UniProtKB:O15244 CC:FUNCTION, "Electrogenic voltage-dependent uniporter that mediates the transport of a variety of organic cations such as endogenous bioactive amines, cationic drugs and xenobiotics"; "Functions as a Na(+)-independent, bidirectional uniporter"; "Cation cellular uptake or release is driven by the electrochemical potential, i.e. membrane potential and concentration gradient"].

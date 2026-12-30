@@ -13,17 +13,13 @@ state both numbers, one of which is the literature itself
 The single sentence that frames every annotation decision here is from the paper that
 established the gene's disease association:
 
-> [PMID:17994018 "SMC contractile force requires cyclic interactions between SMC alpha-actin
-> (encoded by ACTA2) and the beta-myosin heavy chain (encoded by MYH11)."]
+> [source: PMID:17994018 "SMC contractile force requires cyclic interactions between SMC alpha-actin (encoded by ACTA2) and the beta-myosin heavy chain (encoded by MYH11)."]
 
 and the isoform's tissue scope:
 
-> [PMID:19409525 "The vascular smooth muscle cell (SMC)-specific isoform of alpha-actin (ACTA2)
-> is a major component of the contractile apparatus in SMCs located throughout the arterial
-> system."]
+> [source: PMID:19409525 "The vascular smooth muscle cell (SMC)-specific isoform of alpha-actin (ACTA2) is a major component of the contractile apparatus in SMCs located throughout the arterial system."]
 
-> [PMID:20734336 "SMC lineage in these organs is characterized by cellular expression of the SMC
-> isoform of α-actin, encoded by the ACTA2 gene."]
+> [source: PMID:20734336 "SMC lineage in these organs is characterized by cellular expression of the SMC isoform of α-actin, encoded by the ACTA2 gene."]
 
 ACTA2 is also the canonical myofibroblast marker, and that dual identity — contractile protein
 and lineage marker — is the source of most of the questionable rows in its GOA (see

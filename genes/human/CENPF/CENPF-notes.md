@@ -15,7 +15,7 @@ file was absent at the start and arrived mid-review; it was incorporated (see en
 ### Microtubule coupling at kinetochores
 - Two MT-binding domains (N- and C-terminal) [PMID:23892111 "We have biochemically and structurally characterized the microtubule-binding properties of the amino- and carboxyl-terminal domains of CENP-F"];
   both track depolymerizing MT ends and transduce force [PMID:26101217 "identifying CENP-F as a highly effective coupler to shortening MTs"].
-- Depletion: misalignment, reduced tension, unstable K-fibres [PMID:15870278; PMID:16252009 "a crucial role for CENP-F in efficient assembly of a stable microtubule-kinetochore interface"].
+- Depletion: misalignment, reduced tension, unstable K-fibres [PMID:15870278, PMID:16252009; quoted from the paper, not in our copy: a crucial role for CENP-F in efficient assembly of a stable microtubule-kinetochore interface].
 - Depletion does NOT affect S/G2 progression [PMID:16252009 "the absence of nuclear CENP-F does not affect cell cycle progression in S and G2"] -> G2/M regulation rows (overexpression of truncations) marked over-annotated.
 - Kinetochore recruitment directly via BUB1 (and CENP-E) [PMID:29748388, PMID:29632243].
 

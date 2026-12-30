@@ -27,9 +27,7 @@ of PMID:33139725 (PMC7606486), which was read but is cached abstract-only.
   has no cilium movement row in GOA.
 - Sperm motility IMP (PMID:18492703) marked over-annotated.
 - protein localization to motile cilium (CFAP45, IMP) marked over-annotated: CFAP45
-  depends on DNAH11 for its axonemal position [PMC7606486 full text "In contrast,
-  CFAP45 ciliary localization was abnormal or undetectable in respiratory cilia from
-  several genetically distinct DNAH11-mutant subtypes"], which does not make DNAH11
+  depends on DNAH11 for its axonemal position [PMC7606486, full text; quoted from the paper, not in our copy: In contrast, CFAP45 ciliary localization was abnormal or undetectable in respiratory cilia from several genetically distinct DNAH11-mutant subtypes], which does not make DNAH11
   a participant in protein localization. The cached record is abstract-only, so
   the full-text sentence is recorded as supporting_text_fulltext.
 - Light intermediate chain binding (IEA/IBA) removed: the outer dynein arm has no

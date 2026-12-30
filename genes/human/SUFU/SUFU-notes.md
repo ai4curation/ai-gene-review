@@ -53,7 +53,7 @@ An intrinsically disordered loop (IDR) in SUFU is the element through which upst
 signal is relayed:
 [PMID:24311597 "Collectively, these results imply that the IDR in SUFU is dispensable for GLI binding and repression activity in cells without upstream pathway activation."]
 Deleting it makes repression constitutive and SMO-agonist-resistant
-[PMID:24311597 "While activation of cells with SMO agonist (SAG), a Hh pathway activator upstream to SUFU, overrode repression by the full-length protein, it failed to reactivate the pathway in the presence of SUFU-Δ or SUFU-SH (p ≤ 0."].
+[source: PMID:24311597 "While activation of cells with SMO agonist (SAG), a Hh pathway activator upstream to SUFU, overrode repression by the full-length protein, it failed to reactivate the pathway in the presence of SUFU-Δ or SUFU-SH (p ≤ 0.005"].
 
 ## 3. Second mechanism — promoting GLI3 processing to the repressor form
 
@@ -93,7 +93,7 @@ only because the cited papers are the evidence for SUFU's own annotations.
 - **DYRK2 at the ciliary base.**
   [PMID:38968120 "This phosphorylation induces the dissociation of GLI2/GLI3 from suppressor, SUFU, and their translocation into the nucleus."]
   with a direct affinity measurement
-  [PMID:38968120 "In contrast, the phospho-GLI3S313309–345 peptide demonstrated reduced binding to SUFU, with a KD of 5."]
+  [source: PMID:38968120 "In contrast, the phospho-GLI3S313309–345 peptide demonstrated reduced binding to SUFU, with a KD of 5.08"]
 - **ERK2/MAPK crosstalk.**
   [PMID:35831023 "Here we show that MAP kinase-mediated phosphorylation weakens the binding of the GLI1 transcription factor to its negative regulator SUFU."]
   quantitatively

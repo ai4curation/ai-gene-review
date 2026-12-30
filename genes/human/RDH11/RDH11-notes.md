@@ -33,7 +33,7 @@ retinol dehydrogenase** of the short-chain dehydrogenase/reductase (SDR) family
 
 RDH11 belongs to a novel subfamily of four retinol dehydrogenases (RDH11-14) that
 "display dual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols
-with C(15) pro-R specificity" [PMID:12226107 "display \ndual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols \nwith C(15) pro-R specificity."]. The paper positions RDH11 in the RPE:
+with C(15) pro-R specificity" [source: PMID:12226107 "display dual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols with C(15) pro-R specificity."]. The paper positions RDH11 in the RPE:
 "RDH11-14 fill the \ngap in our understanding of 11-cis-retinal and all-trans-retinal transformations \nin photoreceptor (RDH12) and retinal pigment epithelial cells (RDH11)"
 [PMID:12226107].
 
@@ -42,9 +42,9 @@ with C(15) pro-R specificity" [PMID:12226107 "display \ndual-substrate specifici
 PMID:12807874 characterizes the **mouse** ortholog SCALD (short-chain aldehyde
 reductase): "SCALD appears to be the mouse ortholog of the human protein that has been
 designated variously as prostate short-chain dehydrogenase/reductase 1, retinal
-reductase 1, and retinol dehydrogenase 11" [PMID:12807874 "SCALD appears to be the mouse ortholog of the human protein that has been \ndesignated variously as prostate short-chain \ndehydrogenase/reductase 1, retinal reductase 1, and retinol dehydrogenase 11."]. Mouse SCALD reduces
+reductase 1, and retinol dehydrogenase 11" [source: PMID:12807874 "SCALD appears to be the mouse ortholog of the human protein that has been designated variously as prostate short-chain dehydrogenase/reductase 1, retinal reductase 1, and retinol dehydrogenase 11."]. Mouse SCALD reduces
 short-chain aldehydes "including nonanal and 4-hydroxy-2-nonenal" and also retinaldehydes
-[PMID:12807874 "The enzyme specifically uses NADPH to reduce a variety of short-chain aldehydes, \nincluding nonanal and 4-hydroxy-2-nonenal."]. IMPORTANT species caveat: **human** RDH11
+[source: PMID:12807874 "The enzyme specifically uses NADPH to reduce a variety of short-chain aldehydes, including nonanal and 4-hydroxy-2-nonenal."]. IMPORTANT species caveat: **human** RDH11
 is much weaker on these toxic aldehydes than mouse — UniProt CAUTION: "In contrast to
 mouse, human RDH11 exhibits little or no activity towards toxic lipid peroxidation
 products, such as nonanal or 4-hydroxy-nonenal"
@@ -71,9 +71,9 @@ protein in the cached literature.
 Selenoprotein F (SELENOF, Sep15) physically interacts with RDH11 (Y2H, FRET, co-IP,
 pull-down) and inhibits its retinaldehyde-reductase activity:
 "SELENOF interacts with RDH11 and blocks its enzyme activity to \nreduce all-trans-retinaldehyde"
-[PMID:29410696 "SELENOF interacts with RDH11 and blocks its enzyme activity to \nreduce all-trans-retinaldehyde."]. The paper restates RDH11 function:
+[source: PMID:29410696 "SELENOF interacts with RDH11 and blocks its enzyme activity to reduce all-trans-retinaldehyde."]. The paper restates RDH11 function:
 "RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to \nall-trans-retinol (vitamin A)"
-[PMID:29410696 "RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to \nall-trans-retinol (vitamin A)."]. GOA records two IPI "protein binding" annotations from
+[source: PMID:29410696 "RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to all-trans-retinol (vitamin A)."]. GOA records two IPI "protein binding" annotations from
 this paper axis (SELENOF O60613) and the BioPlex AP-MS studies (UBAC1 Q9BSL1).
 
 ## Disease

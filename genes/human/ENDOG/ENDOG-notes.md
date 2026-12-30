@@ -319,7 +319,7 @@ cites earlier work for mammalian EndoG, so the legend's statement about both pro
 the stronger of the two, and the experiment used tagged expressed protein throughout.
 
 A further detail from the same paper, not used for an annotation but worth knowing: its
-summary table lists mammalian EndoG's localization as [PMID:18187503 "IMS, IMM, MM"] —
+summary table lists mammalian EndoG's localization as [PMID:18187503; quoted from the paper, not in our copy: IMS, IMM, MM] —
 intermembrane space, inner membrane and matrix together. The paper that established the
 EndoG/EXOG split already recorded the multi-compartment picture this review has been
 circling.
@@ -349,7 +349,7 @@ review whose whole point is not doing that. Both verified independently before e
 credit it had given me in round 2, and it is right. That paper's methods say
 [PMID:18187503 "we expressed 3 × FLAG fusion proteins of human EXOG, and, for comparison,
 of bovine EndoG in mammalian cell lines"], and its Table 1 lists the organisms as
-[PMID:18187503 "OrganismS. cerevisiaeB. taurusH. sapiens"] — yeast Nuc1, bovine EndoG,
+[PMID:18187503; quoted from the paper, not in our copy: OrganismS. cerevisiaeB. taurusH. sapiens] — yeast Nuc1, bovine EndoG,
 human EXOG. I had read that sentence while pulling the membrane quotes and missed what it
 meant for the claim I then wrote, which was that this is "direct evidence for membrane
 association of ENDOG itself". The mitochondria are human; the EndoG is not. Reworded to

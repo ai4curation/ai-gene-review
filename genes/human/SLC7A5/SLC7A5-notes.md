@@ -36,8 +36,7 @@ weakly Gln, Cys, Ser, Ala, Gly, Pro) [PMID:11557028 "hLAT1 transports large neut
 high affinity"; UniProt CATALYTIC ACTIVITY]. Km values in the low-µM range (Leu ~19.7 µM, Phe ~14.2 µM,
 Trp ~21.4 µM; UniProt BIOPHYSICOCHEMICAL PROPERTIES).
 - **Thyroid hormones / iodothyronines**: T4, T3, rT3, 3,3'-T2, and iodotyrosines (MIT, DIT)
-  [PMID:11564694; PMID:26305885 "The L-type amino acid transporters LAT1 and LAT2 are known to
-  facilitate TH transport"]. Km T3 ~0.8 µM, T4 ~7.9 µM.
+  [PMID:11564694, PMID:26305885; quoted from the paper, not in our copy: The L-type amino acid transporters LAT1 and LAT2 are known to facilitate TH transport]. Km T3 ~0.8 µM, T4 ~7.9 µM.
 - **L-DOPA** and 3-O-methyl-L-dopa (UniProt CATALYTIC ACTIVITY; neutral AA-like aromatic).
 - **Drugs / xenobiotics**: gabapentin [PMID:23567998], pregabalin [PMID:30374619], melphalan,
   BCH (inhibitor), JPH203 (LAT1-selective inhibitor). LAT1 is a BBB drug-delivery route and

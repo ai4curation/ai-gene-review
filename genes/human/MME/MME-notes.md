@@ -14,8 +14,7 @@ and recombinant human NEP cleaves angiotensin peptides under defined kinetic con
 [PMID:15283675 "Ang I was effectively cleaved by NEP to Ang (1-7)"].
 
 The amyloid-beta annotations are also direct for the protease branch: wild-type neprilysin and targeted
-chimeras clear intracellular and extracellular Abeta in cortical neurons [PMID:15100223 "Wild-type
-neprilysin cleared both intracellular and extracellular Abeta more efficiently than Sec12-NEP"], and human
+chimeras clear intracellular and extracellular Abeta in cortical neurons [PMID:15100223; quoted from the paper, not in our copy: Wild-type neprilysin cleared both intracellular and extracellular Abeta more efficiently than Sec12-NEP], and human
 MME gene transfer lowers amyloid deposits in APP-transgenic mice [PMID:12657655 "unilateral intracerebral
 injection of Lenti-Nep reduced amyloid-beta deposits by half"]. Downstream rescue of learning, synapses or
 neurogenesis by a brain-penetrating ASN12 neprilysin protein is phenotypic context, not evidence that MME

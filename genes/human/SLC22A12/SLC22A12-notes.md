@@ -11,7 +11,7 @@ membrane of the renal proximal tubule. It is the major molecular determinant of 
 urate and the pharmacological target of uricosuric drugs.
 
 - **Molecular identification / mechanism** [PMID:12024214 "Here we identify the long-hypothesized urate transporter in the human kidney (URAT1, encoded by SLC22A12), a urate anion exchanger regulating blood urate levels and targeted by uricosuric and antiuricosuric agents"].
-- UniProt FUNCTION (curated, ECO:0000269): [UniProtKB:Q96S37 CC:FUNCTION "Electroneutral antiporter that translocates urate across the apical membrane of proximal tubular cells in exchange for monovalent organic or inorganic anions"] and [UniProtKB:Q96S37 CC:FUNCTION "Mediates urate uptake by an exchange with organic anions such as (S)-lactate and nicotinate, and inorganic anion Cl(-)"].
+- UniProt FUNCTION (curated, ECO:0000269): [source: file:human/SLC22A12/SLC22A12-uniprot.txt "Electroneutral antiporter that translocates urate across the apical membrane of proximal tubular cells in exchange for monovalent organic or inorganic anions"] (CC:FUNCTION) and [source: file:human/SLC22A12/SLC22A12-uniprot.txt "Mediates urate uptake by an exchange with organic anions such as (S)-lactate and nicotinate, and inorganic anion Cl(-)"] (CC:FUNCTION).
 - The transporter itself is **Na+-independent**; the inward urate flux is driven by the outward gradient of monocarboxylate counter-anions (lactate, nicotinate, pyrazinoate), which is maintained by separate Na+-monocarboxylate cotransporters (SMCT1/2). This is the tertiary-active "urate trap" model, mirroring the OAT3 organic-anion:dicarboxylate exchanger mechanism (its sister transporter SLC22A8).
 - **Km(urate) = 371 uM** [UniProtKB:Q96S37 CC:BIOPHYSICOCHEMICAL PROPERTIES].
 - UniProt curates four exchange catalytic activities (Rhea) to the Enomoto paper: urate(out)/(S)-lactate(in) (RHEA:72003), nicotinate(in)/urate(out) (RHEA:72023), urate(out)/n chloride(in) (RHEA:72319), and orotate(out)/nicotinate(in) (RHEA:72039; orotate from PMID:21350910).
@@ -19,11 +19,11 @@ urate and the pharmacological target of uricosuric drugs.
 ## Location
 
 - **Apical plasma / brush-border membrane** of proximal tubule epithelial cells
-  (multi-pass membrane protein) [UniProtKB:Q96S37 CC:SUBCELLULAR LOCATION "Apical cell membrane"].
+  (multi-pass membrane protein) [source: file:human/SLC22A12/SLC22A12-uniprot.txt "Apical cell membrane"] (CC:SUBCELLULAR LOCATION).
   EXP/IDA support: PMID:12024214, PMID:22194875, PMID:35144162, PMID:35462902.
 - Brush border membrane ISS from mouse ortholog (Q8CFZ5); NAS from PMID:12024214.
 - Kidney-enriched expression; proximal tubule epithelial cells of renal cortex
-  [UniProtKB:Q96S37 CC:TISSUE SPECIFICITY "Detected in epithelial cells of proximal tubules in renal cortex"].
+  [source: file:human/SLC22A12/SLC22A12-uniprot.txt "Detected in epithelial cells of proximal tubules in renal cortex"] (CC:TISSUE SPECIFICITY).
 - Also reported on human aortic vascular smooth muscle cell membrane (non-renal context)
   [PMID:16775029 "Expression of URAT1 was localized to the cell membrane"]; proposed relevance to urate entry in vascular disease.
 - Detected in urinary exosomes by LC-MS/MS (shed renal membrane protein, not a functional site) [PMID:19056867].
@@ -41,7 +41,7 @@ urate and the pharmacological target of uricosuric drugs.
 - Insulin stimulates renal urate reabsorption (URAT1 up-regulation); captured as an IEA
   `cellular response to insulin stimulus` transferred from the rat ortholog — a peripheral
   regulatory response.
-- N-glycosylated [UniProtKB:Q96S37 CC:PTM "N-glycosylated"]; glycosylation characterized in PMID:35462902.
+- N-glycosylated [source: file:human/SLC22A12/SLC22A12-uniprot.txt "N-glycosylated"] (CC:PTM); glycosylation characterized in PMID:35462902.
 
 ## Disease
 

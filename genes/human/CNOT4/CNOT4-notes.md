@@ -6,7 +6,7 @@
 - 10 alternative-splicing isoforms.
 
 ## Core molecular function: RING E3 ubiquitin ligase
-- CNOT4 RING finger is a C4C4-type that is the first shown to use exclusively cysteines for metal binding; NMR structure of aa 1-78 determined [PMID:11087754 "The structure of the C4C4 ring finger of human NOT4 reveals features distinct from those of C3HC4 RING fingers"].
+- CNOT4 RING finger is a C4C4-type that is the first shown to use exclusively cysteines for metal binding; NMR structure of aa 1-78 determined "The structure of the C4C4 ring finger of human NOT4 reveals features distinct from those of C3HC4 RING fingers" (PMID:11087754).
 - CNOT4 functions as an E2-dependent RING E3 ubiquitin-protein ligase. Its C4C4 RING interacts with a subset of E2s (UBC4/5 subfamily: UbcH5B, UbcH6, UbcH9) and is a potent E3 in vitro that catalyzes assembly of polyubiquitin chains in a UbcH5B-dependent manner [PMID:11823428 "We demonstrate that CNOT4 functions as a ubiquitin-protein ligase (E3)... CNOT4 acts as a potent E3 ligase in vitro. Mutations that destabilize the E2-E3 interface abolish this activity"].
 - RING residues critical for E2 (UbcH5B/UBE2D2) interaction mapped by mutagenesis: L16, C17, M18, C33, W42, R44, I45, E49, P54, R57 [file:human/CNOT4/CNOT4-uniprot.txt MUTAGEN]. Charge-swap of CNOT4 E49 + UbcH5B K63 restores binding, demonstrating a specific electrostatic E2-E3 interface [PMID:15001359 "Concomitant charge-alteration of E49 of CNOT4 and K63 of UbcH5B restored binding and re-created a functional enzyme pair"].
 - CNOT4 is autoubiquitinated in vitro (PTM: autoubiquitinated) [PMID:11823428; PMID:15001359].

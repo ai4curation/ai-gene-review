@@ -136,8 +136,7 @@ read).
 - Core: cytosol/cytoplasm (resting), relocating to a single perinuclear speck/inflammasome on
   activation [PMID:11103777; PMID:12191486; PMID:15030775]. Nucleus is a genuine resting
   location in monocytes [PMID:19234215]. ER/mitochondria redistribution on NLRP3 activation
-  [PMID:21124315]. Golgi membrane only under HRSV infection [PMID:23229815 "Upon HRSV
-  infection, the protein is mainly located in lipid rafts in the Golgi membrane."].
+  [PMID:21124315]. Golgi membrane only under HRSV infection [PMID:23229815; quoted from the paper, not in our copy: Upon HRSV infection, the protein is mainly located in lipid rafts in the Golgi membrane.].
 - Extracellular region / granule-lumen annotations are Reactome neutrophil-degranulation
   pathway memberships, not a primary ASC location (secondary).
 

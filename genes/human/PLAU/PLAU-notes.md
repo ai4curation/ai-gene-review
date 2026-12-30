@@ -12,15 +12,9 @@ prompt text (19 citations to generic annotation tooling, six mentions of "urokin
 
 ## Core function, and how it differs from tPA
 
-uPA and tPA catalyse the same reaction — [UniProtKB:P00749 "Serine protease that cleaves
-the inactive precursor plasminogen at a specific Arg-Val peptide bond, converting it into
-active plasmin"] — but they are localised by different means, and that is the whole
+uPA and tPA catalyse the same reaction — [source: file:human/PLAU/PLAU-uniprot.txt "Serine protease that cleaves the inactive precursor plasminogen at a specific Arg-Val peptide bond, converting it into active plasmin"] — but they are localised by different means, and that is the whole
 functional difference between them. tPA is targeted by fibrin. uPA is targeted by a
-receptor: [UniProtKB:P00749 "Secreted as an inactive zymogen, it is recruited and
-activated at the cell surface through interaction with the urokinase plasminogen
-activator receptor (uPAR). Cell-surface activation enables localized, plasmin-dependent
-pericellular proteolysis, regulating extracellular matrix degradation in cell migration
-and tissue remodeling"].
+receptor: [source: file:human/PLAU/PLAU-uniprot.txt "Secreted as an inactive zymogen, it is recruited and activated at the cell surface through interaction with the urokinase plasminogen activator receptor (uPAR). Cell-surface activation enables localized, plasmin-dependent pericellular proteolysis, regulating extracellular matrix degradation in cell"].
 
 So uPA's core location is the cell surface, not the clot, and its core process is
 pericellular matrix proteolysis rather than clot lysis. The review follows this: the
@@ -29,8 +23,7 @@ locations, and `GO:0042730` fibrinolysis is kept as **non-core**. That is a deli
 contrast with the PLAT review in the same batch, where fibrinolysis is core. UniProt
 supports it: uPA's contribution to clot clearance is flagged by similarity only, while
 its pericellular role carries `ECO:0000269` experimental support —
-[UniProtKB:P00749 "Also contributes to fibrinolysis and blood clot clearance by
-promoting plasmin generation (By similarity)"].
+[source: file:human/PLAU/PLAU-uniprot.txt "Also contributes to fibrinolysis and blood clot clearance by promoting plasmin generation (By similarity)"].
 
 uPA is also a receptor ligand in its own right, which is recorded as a second core
 function: binding uPAR is not incidental to the protease activity, it is what puts the

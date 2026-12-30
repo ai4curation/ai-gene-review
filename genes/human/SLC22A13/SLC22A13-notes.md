@@ -38,9 +38,7 @@ cation transporter family (TC 2.A.1.19). Chromosome 3p21.3.
 ## Location
 - **Apical (brush-border) membrane of renal proximal tubular cells.** UniProt CC:SUBCELLULAR
   LOCATION: "Apical cell membrane"; multi-pass membrane protein. Immunohistochemistry on human
-  kidney localizes OAT10 to the apical side of proximal tubular cells [PMID:35462902;
-  PMID:31780526 "reported expression of OAT10 on the apical membrane of the renal proximal
-  tubular cells"]. Strongly expressed in kidney (proximal convoluted tubule, cortical collecting
+  kidney localizes OAT10 to the apical side of proximal tubular cells [PMID:35462902, PMID:31780526; quoted from the paper, not in our copy: reported expression of OAT10 on the apical membrane of the renal proximal tubular cells]. Strongly expressed in kidney (proximal convoluted tubule, cortical collecting
   duct), weaker in brain, heart, intestine.
 
 ## Physiology: renal urate reabsorption and gout

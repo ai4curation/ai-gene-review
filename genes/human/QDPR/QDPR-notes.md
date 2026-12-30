@@ -30,7 +30,7 @@ BH4 deficiency. Loss of BH4 regeneration → hyperphenylalaninemia + dopamine/se
 (monoamine neurotransmitter) deficiency + secondary cerebral folate deficiency; NOT corrected
 by dietary Phe restriction alone; lethal if untreated.
 - UniProt DISEASE (HPABH4C): "attributable to depletion of the neurotransmitters dopamine and serotonin, whose syntheses are controlled by tryptophan and tyrosine hydroxylases that use BH-4 as cofactor. Patients do not respond to phenylalanine-restricted diet."
-- dismech `Tetrahydrobiopterin_Deficiency.yaml` DHPR Deficiency subtype: [PMID:32022462 "Biallelic pathogenic variants in QDPR gene lead to BH4‐deficient HPA, accompanied with a severe biogenic amines deficiency"].
+- dismech `Tetrahydrobiopterin_Deficiency.yaml` DHPR Deficiency subtype: [source: PMID:32022462 "Biallelic pathogenic variants in QDPR gene lead to BH4‐deficient HPA, accompanied with a severe biogenic amines deficiency"].
 
 ## Localization
 

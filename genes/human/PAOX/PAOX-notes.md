@@ -63,7 +63,7 @@ PAO. Confirms natural substrates: "The natural substrates for the enzyme are
 N1-acetylspermidine, N1-acetylspermine, and N1,N12-diacetylspermine"
 [PMID:16354669 "The natural substrates for the enzyme are N1-acetylspermidine, N1-acetylspermine, and N1,N12-diacetylspermine"]
 and that PAO is "one of the key enzymes in the catabolism of polyamines spermidine and spermine"
-[PMID:16354669 "one of the key enzymes in \nthe catabolism of polyamines spermidine and spermine"].
+[source: PMID:16354669 "one of the key enzymes in the catabolism of polyamines spermidine and spermine"].
 This paper is the GOA source for several human IDA annotations (putrescine biosynthesis,
 positive regulation of spermidine biosynthesis, putrescine/spermidine/spermine catabolic
 process, polyamine oxidase activity). The cached record is abstract-only

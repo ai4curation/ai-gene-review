@@ -51,7 +51,7 @@ ATP6V1B2 was detected in early melanosomes by mass spectrometry (PMID:12643545).
 
 **ZLS2 (Zimmermann-Laband syndrome 2, MIM:616455)**: Caused by dominant mutations in ATP6V1B2. Characterized by facial dysmorphism, gingival enlargement, hypoplasia or aplasia of terminal phalanges/nails, hypertrichosis, joint hyperextensibility, and hepatosplenomegaly. Some patients have intellectual disability with or without epilepsy. ZLS2 is caused by p.Arg485Pro variant (PMID:25915598). KCNH1 mutations cause the allelic Zimmermann-Laband syndrome type 1.
 
-[PMID:25915598 paper: "Mutations in KCNH1 and ATP6V1B2 cause Zimmermann-Laband syndrome"]
+"Mutations in KCNH1 and ATP6V1B2 cause Zimmermann-Laband syndrome" (PMID:25915598) (paper)
 
 ## Protein interactions
 

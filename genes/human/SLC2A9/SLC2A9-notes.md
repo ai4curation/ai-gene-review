@@ -27,14 +27,14 @@ urate handling and sets serum urate levels in humans.
 ## Localization / isoforms (vectorial renal urate reabsorption)
 
 Two splice variants differing only in the N-terminus:
-- **Isoform 1 (Q9NRM0-1; SLC2A9-L, SLC2A9a, GLUT9):** 540 aa; **basolateral** membrane of proximal tubule cells [PMID:14739288; PMID:24409316 "SLC2A9-L was expressed at the basolateral membrane of proximal tubules, which were positive for LTL"]. Likely responsible for urate reabsorption (urate exit to blood) [PMID:24409316].
+- **Isoform 1 (Q9NRM0-1; SLC2A9-L, SLC2A9a, GLUT9):** 540 aa; **basolateral** membrane of proximal tubule cells [PMID:14739288, PMID:24409316; quoted from the paper, not in our copy: SLC2A9-L was expressed at the basolateral membrane of proximal tubules, which were positive for LTL]. Likely responsible for urate reabsorption (urate exit to blood) [PMID:24409316].
 - **Isoform 2 (Q9NRM0-2; SLC2A9-S, SLC2A9b, GLUT9ΔN):** 512 aa; **apical** membrane of collecting ducts / polarized renal cells [PMID:24409316 "SLC2A9-S was expressed at the apical membrane of collecting ducts, which were stained with DBA"].
-- Model: urate reabsorbed from urine via apical URAT1 (SLC22A12) and exits basolaterally via GLUT9 [PMID:18701466 "urate is taken up via apically located URAT1 and exits the cell via basolaterally located GLUT9"].
+- Model: urate reabsorbed from urine via apical URAT1 (SLC22A12) and exits basolaterally via GLUT9 [PMID:18701466; quoted from the paper, not in our copy: urate is taken up via apically located URAT1 and exits the cell via basolaterally located GLUT9].
 - Plasma membrane localization confirmed by subcellular fractionation of human kidney [PMID:14739288 "subcellular fractionation of human kidney revealed the GLUT9 protein in plasma membranes"].
 
 ## Disease / genetics
 
-- GWAS: common SLC2A9 variants are among the strongest determinants of serum urate and gout risk [PMID:18834626; PMID:19503597 "the common variants associated with serum uric acid levels fall in the following nine regions: SLC2A9 (p = 5.2x10(-201))"; PMID:20053405; pronounced sex-specific effects, UniProt POLYMORPHISM].
+- GWAS: common SLC2A9 variants are among the strongest determinants of serum urate and gout risk [PMID:18834626, PMID:19503597; quoted from the paper, not in our copy: the common variants associated with serum uric acid levels fall in the following nine regions: SLC2A9 (p = 5.2x10(-201)); PMID:20053405; pronounced sex-specific effects, UniProt POLYMORPHISM].
 - Loss-of-function SLC2A9 variants cause renal hypouricemia type 2 (RHUC2, MIM:612076) with high urinary urate excretion (UniProt DISEASE; PMID:18701466 and multiple RHUC2 reports in UniProt).
 
 ## GO review decisions (high level)

@@ -14,8 +14,7 @@ gene also makes MAp19 (sMAP, O00187-2), which has no protease domain.
 - In serum it is activated by MASP-1 [PMID:22691502 "In normal human serum, MASP-2 activation strictly depends
   on MASP-1. MASP-1 activates MASP-2"] and is itself essential for the pathway [PMID:22511776 "In accordance
   with the key role of MASP-2, the MASP-2 inhibitor completely blocks the lectin pathway activation."].
-- Binds MBL and L-ficolin Ca2+-dependently through CUB1-EGF(-CUB2) [PMID:11290788; PMID:12421953 "Binding was
-  Ca(2+) dependent and was only partly sensitive to EDTA for MASP-1, MASP-2, and MASP-2 CUB1-EGF-CUB2."].
+- Binds MBL and L-ficolin Ca2+-dependently through CUB1-EGF(-CUB2) [PMID:11290788, PMID:12421953; quoted from the paper, not in our copy: Binding was Ca(2+) dependent and was only partly sensitive to EDTA for MASP-1, MASP-2, and MASP-2 CUB1-EGF-CUB2.].
 - Inhibited by C1 inhibitor and TFPI [PMID:10946292; PMID:25359215].
 
 ## Sources read

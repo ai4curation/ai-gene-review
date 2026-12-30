@@ -40,7 +40,7 @@ replaces the provider deep research for this review.
   [PMID:14653779 "a portion of RIP, which is similar to this 50-residue domain of ABIN-2, is also essential for RIP interaction with IKKgamma"];
   p62/SQSTM1 links RIP to aPKC [PMID:10356400].
 - **Death-domain interactions.** DD binds TRADD, FAS, TNFR1, FADD and CRADD
-  [PMID:7538908; PMID:8612133; PMID:9044836 "a COOH-terminal DD that interacts with RIP"].
+  [PMID:7538908, PMID:8612133; PMID:9044836; quoted from the paper, not in our copy: a COOH-terminal DD that interacts with RIP].
   DD-mediated homodimerization activates the kinase [PMID:29440439 "Our study demonstrates the role of RIPK1-DD in mediating RIPK1 dimerization and activation of its kinase activity during necroptosis and RIPK1-dependent apoptosis."].
 - **RHIM amyloid.** RHIMs of RIP1 and RIP3 form hetero-amyloid fibrils required
   for necrosis [PMID:22817896 "the RIP homotypic interaction motifs (RHIMs) of RIP1 and RIP3 mediate the assembly of heterodimeric filamentous structures"].

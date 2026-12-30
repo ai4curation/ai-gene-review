@@ -11,8 +11,7 @@ genes/human/TGFB1.
   TGFb_propeptide PF00688). [file:human/BMP2/BMP2-uniprot.txt, CC:SIMILARITY, "Belongs to the TGF-beta family."]
 - Made as a precursor: signal peptide 1-23, propeptide 24-282 (cleaved by PCSK5/PC6), mature
   chain 283-396. Disulfide-linked homodimer (cystine-knot cytokine fold). [file:human/BMP2/BMP2-uniprot.txt, FT:CHAIN]
-  PC6/PCSK5 processing is required for activation during decidualization [PMID:20555025 title,
-  "Posttranslational activation of bone morphogenetic protein 2 is mediated by proprotein convertase 6 during decidualization for pregnancy establishment."].
+  PC6/PCSK5 processing is required for activation during decidualization "Posttranslational activation of bone morphogenetic protein 2 is mediated by proprotein convertase 6 during decidualization for pregnancy establishment." (PMID:20555025) (title).
 - Subcellular location: Secreted. [file:human/BMP2/BMP2-uniprot.txt, CC:SUBCELLULAR LOCATION, "Secreted."]
   It acts extracellularly / at the cell surface; it is not an intrinsic membrane or cytosolic
   protein. The single Ensembl IEA "is_active_in plasma membrane" row is an ortholog transfer and

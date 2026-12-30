@@ -36,7 +36,7 @@
 - GOA "protein binding" IPI annotations are to **CCT6B (Q92526)**, a CCT/TRiC chaperonin subunit, from BioPlex AP-MS ([PMID:28514442], [PMID:33961781]). These are generic high-throughput interactions (bait-prey AP-MS), likely reflecting chaperonin-assisted folding rather than a functionally informative partnership. Bare "protein binding" → mark as over-annotated (do not remove IPI per policy).
 
 ## Biological process
-- **Visual perception** (GO:0007601, TAS PMID:9326941) and **retinoid/retinal/retinol/vitamin A metabolic process** are all well supported. RPE65 is essential for 11-cis-retinal production for both rods and cones [PMID:17848510 "Human cone photoreceptor dependence on RPE65 isomerase", UniProt ref].
+- **Visual perception** (GO:0007601, TAS PMID:9326941) and **retinoid/retinal/retinol/vitamin A metabolic process** are all well supported. RPE65 is essential for 11-cis-retinal production for both rods and cones "Human cone photoreceptor dependence on RPE65 isomerase" (PMID:17848510) (UniProt ref).
 - IMP annotations GO:0001895 (retina homeostasis) and GO:0050908 (detection of light stimulus involved in visual perception) from PMID:15557452: this is a homozygosity-mapping case report identifying the R515W RPE65 mutation "known to cause Leber's congenital amaurosis" in an arRP patient [PMID:15557452]. Human loss-of-function → visual/retinal phenotype; these BP terms are reasonable phenotype-derived annotations though downstream of the core enzymatic MF.
 
 ## Disease

@@ -13,7 +13,7 @@ ATP6V1D encodes the D subunit of the V1 peripheral sector of the vacuolar-type H
 
 The cryo-EM structure of the complete human V-ATPase (Wang et al. 2020) places subunit D as one of two central rotor subunits (D and F) that transmit ATP hydrolysis energy from the catalytic head to the V0 ring.
 
-[PMID:33065002 "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"]
+[PMID:33065002; quoted from the paper, not in our copy: The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H]
 
 Smith et al. (2008) directly demonstrated that the human D subunit physically interacts with the V0 d subunit (d1 and d2) and with subunit F, establishing that subunit D forms part of the central stalk in man:
 
@@ -40,7 +40,7 @@ The V-ATPase acts upstream of the Rag GTPases and its ATP hydrolysis (not just t
 - Notably, ATP6V1D also localizes to centrosome and cilia base (via SNX10 interaction)
 
 [PMID:21844891 "SNX10 interacts with V-ATPase complex and targets it to the centrosome where ciliogenesis is initiated."]
-[PMID:21844891 "SNX10/V-ATPase regulate the ciliary trafficking of Rab8a, which is a critical regulator of ciliary membrane extension."]
+[source: PMID:21844891 "SNX10. We further discover that SNX10 and V-ATPase regulate the ciliary trafficking of Rab8a, which is a critical regulator of ciliary membrane extension."]
 
 ## Ciliogenesis Role
 

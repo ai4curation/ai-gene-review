@@ -86,7 +86,7 @@ treat the signaling/inflammation BP terms as KEEP_AS_NON_CORE.
 - Secreted / extracellular region: eNAMPT/visfatin is genuinely released despite
   lacking a signal peptide; secreted into milk at ~100x serum levels
   [PMID:21741723 "visfatin is abundantly secreted into"] and by inflamed endothelium
-  [PMID:24130902 "IL-1β promoted \nvisfatin secretion"]. KEEP_AS_NON_CORE (secreted form).
+  [source: PMID:24130902 "IL-1β promoted visfatin secretion"]. KEEP_AS_NON_CORE (secreted form).
 - Extracellular exosome (GO:0070062): HDA from two large exosome-proteomics datasets
   [PMID:23533145 prostatic-secretion exosomes; PMID:20458337 B-cell exosomes]. These
   are high-throughput proteomic detections; keep as non-core.
@@ -117,7 +117,7 @@ Real but derivative of enzymatic NAD output; KEEP_AS_NON_CORE.
 
 This paper is primarily about HCLS1/HAX1/LEF-1 in granulopoiesis. It references the
 Nampt-NAD+-SIRT1 pathway as an upstream trigger of G-CSF-induced granulopoiesis
-[PMID:23001182 "G-SCF induces granulopoiesis via upregulation \nof the Nampt-NAD+-SIRT1 pathway"],
+[source: PMID:23001182 "G-SCF induces granulopoiesis via upregulation of the Nampt-NAD+-SIRT1 pathway"],
 but NAMPT is treated as a pathway component whose mRNA is measured as a control; the
 paper does not demonstrate NAMPT acting directly as a Pol II transcriptional activator.
 The BHF-UCL IDA "positive regulation of transcription by RNA polymerase II" is an

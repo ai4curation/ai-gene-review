@@ -14,10 +14,7 @@ in 55 KB, with no synthesis step. Marked `relevance: NONE`; research below by ha
 ## Core function
 
 PAI-1 is the primary physiological inhibitor of both plasminogen activators:
-[UniProtKB:P05121 "Is a primary inhibitor of tissue-type plasminogen activator (PLAT) and
-urokinase-type plasminogen activator (PLAU). As PLAT inhibitor, it is required for
-fibrinolysis down-regulation and is responsible for the controlled degradation of blood
-clots"]. As a serpin it works by presenting its reactive-centre loop as a pseudo-substrate;
+[source: file:human/SERPINE1/SERPINE1-uniprot.txt "Is a primary inhibitor of tissue-type plasminogen activator (PLAT) and urokinase-type plasminogen activator (PLAU). As PLAT inhibitor, it is required for fibrinolysis down-regulation and is responsible for the controlled degradation of blood clots"]. As a serpin it works by presenting its reactive-centre loop as a pseudo-substrate;
 cleavage triggers the conformational change that translocates and distorts the trapped
 protease, giving a covalent, irreversible complex.
 
@@ -92,9 +89,7 @@ legitimate part of the same practice.
 ## The protease-independent arm
 
 PAI-1 does a substantial amount that has nothing to do with inhibiting proteases:
-[UniProtKB:P05121 "Acts as a regulator of cell migration, independently of its role as
-protease inhibitor"], and [UniProtKB:P05121 "As PLAU inhibitor, it is involved in the
-regulation of cell adhesion and spreading"]. The mechanism is competition with integrins
+[source: file:human/SERPINE1/SERPINE1-uniprot.txt "Acts as a regulator of cell migration, independently of its role as protease inhibitor"], and [source: file:human/SERPINE1/SERPINE1-uniprot.txt "As PLAU inhibitor, it is involved in the regulation of cell adhesion and spreading"]. The mechanism is competition with integrins
 and uPAR for vitronectin. This is represented in GOA only by downstream process terms
 (`GO:0030336`, `GO:0014912`, `GO:2000098`, `GO:2001045`), so the mechanism itself is not
 recoverable from the annotations — raised as a `suggested_questions` entry, since there

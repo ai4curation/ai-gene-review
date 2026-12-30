@@ -10,9 +10,7 @@ in PIGK.
 
 - PIGT is a **required structural subunit**: it disulfide-links to the catalytic
   PIGK/GPI8 (Cys182 of PIGT ↔ Cys92 of PIGK) and stabilises/holds the complex
-  together. [PMID:11483512 "we demonstrate that PIG-S and PIG-T form a protein
-  complex with GAA1 and GPI8, and that PIG-T maintains the complex by stabilizing
-  the expression of GAA1 and GPI8"]; disulfide bridge [PMID:12582175 "two subunits
+  together. [source: PMID:11483512 "We also demonstrate that PIG-S and PIG-T form a protein complex with GAA1 and GPI8, and that PIG-T maintains the complex by stabilizing the expression of GAA1 and GPI8."]; disulfide bridge [PMID:12582175 "two subunits
   of mammalian GPI transamidase, GPI8 and PIG-T, form" ... "required for full
   transamidase activity"].
 - Cryo-EM structures confirm an equimolar heteropentamer; PIGK holds the catalytic
@@ -35,7 +33,7 @@ seizures syndrome 3 (MCAHS3; MIM:615398)**, an inherited GPI deficiency
 ophthalmologic anomalies). A germline + somatic PIGT combination also causes a
 **paroxysmal nocturnal hemoglobinuria-like phenotype (PNH2; MIM:615399)**. Patient
 and knockout-rescue assays show variants reduce cell-surface GPI-AP display
-(CD16b/CD59). [PMID:28327575; PMID:36970549 "leads to mildly reduced" activity]
+(CD16b/CD59). [PMID:28327575, PMID:36970549; quoted from the paper, not in our copy: leads to mildly reduced; activity]
 
 ## GOA term inventory (what is actually present)
 - MF present: GO:0005515 protein binding (IPI, multiple); GO:0034235 GPI anchor

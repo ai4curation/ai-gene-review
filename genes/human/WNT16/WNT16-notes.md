@@ -17,8 +17,7 @@
   (Probable/May be/likely/By similarity), so the description is hedged accordingly.
 - Palmitoleoylation is required for Frizzled binding (UniProt PTM). Secreted, extracellular
   space / extracellular matrix [UniProt CC:SUBCELLULAR LOCATION]; directly detected in
-  conditioned medium / as a secreted protein [PMID:10500199; PMID:19951988 "WNT16B, a member
-  of the WNT family of secreted proteins"].
+  conditioned medium / as a secreted protein [PMID:10500199, PMID:19951988; quoted from the paper, not in our copy: WNT16B, a member of the WNT family of secreted proteins].
 
 ## Pathway usage is context-dependent
 - WNT16 engages BOTH canonical and non-canonical outputs depending on cell type.

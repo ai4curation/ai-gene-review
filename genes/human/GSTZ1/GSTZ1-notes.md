@@ -15,7 +15,7 @@
 - UniProt DR includes GO:0006572 L-tyrosine catabolic process (IEA UniProtKB-KW) and Reactome R-HSA-8963684 Tyrosine catabolism.
 
 ## GST / xenobiotic role
-- [PMID:9396740 "Recombinant human GSTZ1-1 ... minimal glutathione-conjugating activity with ethacrynic acid and 7-chloro-4-nitrobenz-2-oxa-1,3-diazole. Although low in comparison with other GSTs, GSTZ1-1 has glutathione peroxidase activity with t-butyl and cumene hydroperoxides."] — defines Zeta class GST; low GST + low GPx activity.
+- [source: PMID:9396740 "minimal glutathione-conjugating activity with ethacrynic acid and 7-chloro-4-nitrobenz-2-oxa-1, 3-diazole. Although low in comparison with other GSTs, GSTZ1-1 has glutathione peroxidase activity with t-butyl and cumene hydroperoxides."] — defines Zeta class GST; low GST + low GPx activity.
 - [PMID:10739172] — functional polymorphism (GSTZ1*A K32/R42 vs variants); GSTZ1a-1a has 3.6-fold higher DCA activity. UniProt FUNCTION cites this for both catalytic activities and DCA oxygenation.
 - Crystal structure with GSH [PMID:11327815] "molecular basis for its remarkable catalytic promiscuity"; homodimer.
 

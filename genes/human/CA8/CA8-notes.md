@@ -58,9 +58,7 @@ and PINC used this paper for the human entry in the first place.)
   essential for calcium (Ca2+) homeostasis within the body, and achieves this by
   allosterically inhibiting the binding of inositol 1,4,5-triphosphate (IP3) to the IP3
   receptor type 1 (ITPR1) protein."]
-- [PMID:42268453 "However, carbonic anhydrase VIII (CA VIII) represents a catalytically
-  inactive member of this family due to the absence of one of the three histidine residues
-  required for enzymatic activity"]
+- [source: PMID:42268453 "However, carbonic anhydrase VIII (CA VIII) represents a catalytically inactive member of this family due to the absence of one of the three histidine residues required for enzymatic activityStructural"]
 
 **Decision:** `GO:0004089` (both the IEA and the TAS rows — same term must carry the same
 action) and `GO:0008270` → **REMOVE**. This is not second-guessing an experimental

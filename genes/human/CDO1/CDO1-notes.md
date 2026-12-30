@@ -28,7 +28,7 @@ Ye et al. 2007 (PMID:17135237) solved the first human CDO structure with substra
 Abstract (cached, abstract-only): "Cysteine dioxygenase is a non-heme mononuclear iron
 metalloenzyme that catalyzes the oxidation of cysteine to cysteine sulfinic acid with
 addition of molecular dioxygen." A cross-linked **Tyr-157/Cys-93 thioether cofactor**
-is catalytically important. [PMID:17135237 "non-heme mononuclear iron metalloenzyme that catalyzes \nthe oxidation of cysteine to cysteine sulfinic acid with addition of molecular \ndioxygen"]
+is catalytically important. [source: PMID:17135237 "non-heme mononuclear iron metalloenzyme that catalyzes the oxidation of cysteine to cysteine sulfinic acid with addition of molecular dioxygen"]
 - UniProt FT: catalytic Fe binding at residues 86, 88, 140; CROSSLNK 93..157
   "3'-(S-cysteinyl)-tyrosine (Cys-Tyr)". [file:human/CDO1/CDO1-uniprot.txt]
 - Metal-substitution mutagenesis (Y157F almost total loss of activity/Fe; C93S reduces
@@ -43,7 +43,7 @@ is catalytically important. [PMID:17135237 "non-heme mononuclear iron metalloenz
   is the initial and rate-limiting enzyme involved in the oxidative degradation of
   cysteine to inorganic sulphate. It is believed to be the major source of sulphate
   in vivo." Cytokines TNF-alpha and TGF-beta inhibit CDO expression in human cell lines.
-  [PMID:12110289 "the initial and rate-limiting enzyme involved in \nthe oxidative degradation of cysteine to inorganic sulphate"]
+  [source: PMID:12110289 "the initial and rate-limiting enzyme involved in the oxidative degradation of cysteine to inorganic sulphate"]
 - Satsu et al. 2003 (PMID:12871209, abstract-only): CDO described as "one of the key
   enzymes of taurine biosynthesis"; CDO mRNA up-regulated under hypertonic conditions
   in HepG2 cells. [PMID:12871209 "one of the key enzymes of taurine "]

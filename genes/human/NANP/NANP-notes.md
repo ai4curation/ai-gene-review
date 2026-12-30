@@ -83,7 +83,7 @@ Willems et al. 2019 describe NANP as the third enzyme:
   accumulated. Concludes NANP activity is **not essential** for de novo sialic acid
   production and that an alternative/bypassing phosphatase exists. IMP reference for
   GO:0006055 (CMP-N-acetylneuraminate biosynthetic process).
-  [PMID:31121216 "was\nlargely unaffected in NANP (N-acylneuraminate-9-phosphatase) KO"] (note: wraps)
+  [source: PMID:31121216 "was largely unaffected in NANP (N-acylneuraminate-9-phosphatase) KO"] (note: wraps)
   [PMID:31121216 "NANP activity is not essential for"]
 
 ## Annotation review reasoning

@@ -20,7 +20,7 @@ TANK also has a separable negative-regulatory function. In response to genotoxic
 (DNA damage) or IL-1β/LPS, TANK acts as a scaffold assembling a deubiquitination complex
 with ZC3H12A (MCPIP1) and the deubiquitinase USP10, facilitating USP10-dependent
 deubiquitination of TRAF6 (and IKBKG/NEMO), thereby restraining NF-kB activation
-[PMID:25861989 "TANK formed a complex with MCPIP1 ... and a deubiquitinase, USP10, which was essential for the USP10-dependent deubiquitination of TRAF6 ... CRISPR/Cas9-mediated deletion of TANK ... significantly enhanced NF-kB activation by genotoxic treatment"].
+[PMID:25861989; quoted from the paper, not in our copy: TANK formed a complex with MCPIP1 ... and a deubiquitinase, USP10, which was essential for the USP10-dependent deubiquitination of TRAF6 ... CRISPR/Cas9-mediated deletion of TANK ... significantly enhanced NF-kB activation by genotoxic treatment].
 TANK itself lacks a DUB domain — its GO annotations to "cysteine-type deubiquitinase
 activity" (contributes_to) and "deubiquitinase activator activity" reflect this scaffolding
 role, not intrinsic enzymatic activity.

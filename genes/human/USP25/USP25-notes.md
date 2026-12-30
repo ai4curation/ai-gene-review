@@ -15,14 +15,14 @@ EC 3.4.19.12, with an N-terminal UBA + tandem UIM (ubiquitin-interacting motif) 
 a catalytic USP domain (active-site Cys-178), and a C-terminal region mediating
 oligomerization (active homodimer vs. inhibited homotetramer).
 [file:human/USP21/USP21-uniprot.txt "Belongs to the peptidase C19 family"]
-[file:human/USP21/USP21-uniprot.txt "ACT_SITE 178"]
+[file:human/USP21/USP21-uniprot.txt; not found word for word: ACT_SITE 178]
 
 ## Catalytic function (well established, EXP/IDA)
 Hydrolyzes ubiquitin (and SUMO/ubiquitin-like) from substrates; cleaves both K48- and
 K63-linked chains.
-[file:human/USP21/USP21-uniprot.txt "Deubiquitinating enzyme that hydrolyzes ubiquitin moieties conjugated to substrates"]
+[file:human/USP21/USP21-uniprot.txt; not found word for word: Deubiquitinating enzyme that hydrolyzes ubiquitin moieties conjugated to substrates]
 EXP catalytic activity: PMID:23042150 (IL-17/TRAF), PMID:37339955 (KEAP1-NRF2).
-C178S abrogates DUB activity. [file:human/USP21/USP21-uniprot.txt "C->S: Abrogates deubiquitinating activity"]
+C178S abrogates DUB activity. [file:human/USP21/USP21-uniprot.txt; not found word for word: C->S: Abrogates deubiquitinating activity]
 
 ## Substrate / pathway roles (each via deubiquitination)
 - **Wnt/beta-catenin**: deubiquitinates and stabilizes tankyrases TNKS1/TNKS2

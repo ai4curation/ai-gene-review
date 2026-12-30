@@ -8,8 +8,7 @@ N-terminal stalk (three cullin repeats) binds the SKP1 adaptor, which in turn ca
 ~70 interchangeable F-box substrate receptors, while its C-terminal globular domain binds the
 RING protein RBX1, which recruits ubiquitin-charged E2s (CDC34/UBE2R, UBE2D) or the RBR E3
 ARIH1. [PMID:11961546 "Cul1 serves as a rigid scaffold that organizes the Skp1-F boxSkp2 and Rbx1
-subunits, holding them over 100 A apart"] [PMID:15520277 "The CUL1/RBX1 complex functions as a
-scaffold to assemble the E2 ubiquitin conjugating enzyme with the substrate specificity mod"].
+subunits, holding them over 100 A apart"] [source: PMID:15520277 "The CUL1/RBX1 complex functions as a scaffold to assemble the E2 ubiquitin conjugating enzyme with the substrate specificity module"].
 
 Key mechanistic facts used in the review:
 

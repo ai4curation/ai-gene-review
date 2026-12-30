@@ -12,7 +12,7 @@ The V-ATPase is a multi-subunit complex split into the cytoplasmic V1 domain (AT
 
 [PMID:9442887 "The peripheral V1 domain, a 500-kDa complex responsible for ATP hydrolysis, contains at least eight different subunits of molecular weight 70-13 (subunits A-H)."]
 
-[PMID:33065002 "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"]
+[PMID:33065002; quoted from the paper, not in our copy: The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H]
 
 ## Role of subunit H specifically
 

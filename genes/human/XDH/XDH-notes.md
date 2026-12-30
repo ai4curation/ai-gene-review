@@ -15,9 +15,7 @@ converted to an O2-dependent **oxidase (XO)** form — reversibly by oxidation o
 sulfhydryl groups (Cys535/Cys993, Cys509/Cys1318 disulfides in oxidase form) or
 irreversibly by proteolysis. The XO form produces urate + H2O2 (EC 1.17.3.2;
 RHEA:21132), a source of superoxide/H2O2 (reactive oxygen species).
-[file:P47989 FUNCTION "Key enzyme in purine degradation. Catalyzes the oxidation of
-hypoxanthine to xanthine. Catalyzes the oxidation of xanthine to uric acid.
-Contributes to the generation of reactive oxygen species."]
+[file:P47989, FUNCTION; not found word for word: Key enzyme in purine degradation. Catalyzes the oxidation of hypoxanthine to xanthine. Catalyzes the oxidation of xanthine to uric acid. Contributes to the generation of reactive oxygen species.]
 
 Localization: cytoplasm/cytosol (primary); also reported peroxisome and secreted
 (detected in milk/colostrum). [file:P47989 SUBCELLULAR LOCATION]

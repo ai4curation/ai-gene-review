@@ -84,7 +84,7 @@ This matches the core functions chosen here.
   and increases a contractile/elongated cell state. In Drosophila cells coHpo
   phosphorylates Wts and Yki [PMID:22832104 "Interestingly, Co-Hpo also stimulated the phosphorylation of Dm-Wts and Dm-Yki"].
 - S. rosetta hippo (repo review genes/SALRS/hippo): knockout slows proliferation but
-  rosette size is unchanged [DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type"].
+  rosette size is unchanged [source: DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type"].
 - Synthesis (Phillips, Zheng & Pan review): ancestral function is cytoskeletal; proliferation/
   tissue-size control is a later co-option [PMID:38729842 "The deep conservation of cytoskeletal regulation by the Hippo pathway indicates an ancestral role for the Hippo pathway in cytoskeletal regulation, implying a subsequent co-option of the pathway to constrain proliferation and tissue size in animals."]
 - Conclusion for STK3:

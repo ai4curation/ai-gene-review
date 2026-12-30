@@ -55,7 +55,7 @@ factor; TGFB1 accepts both). Receptor-specific / receptor-partner binding rows a
   affinity"; "the follistatin domain is primarily responsible for the binding of mature growth
   factor"]. These are extracellular inhibitors, NOT receptors.
 - **Follistatin FST isoform 2 / FS-288 (P19883-2)** — secreted activin/GDF antagonist; crystallized
-  in complex with GDF11 [PMID:28257634, UniProt SUBUNIT "Interacts with FST isoform 2/FS-288"].
+  in complex with GDF11 [PMID:28257634, UniProt SUBUNIT; quoted from the paper, not in our copy: Interacts with FST isoform 2/FS-288].
   Extracellular antagonist, NOT a receptor.
 - **GASP-1 / GASP-2** inhibit by "blocking the initial signaling event (namely, the binding of the
   ligand to the type II receptor)"; Gasp knockouts phenocopy GDF11/MSTN overactivity

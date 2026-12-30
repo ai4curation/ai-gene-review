@@ -8,7 +8,7 @@ UniProt: Q8TB61 (S35B2_HUMAN), 432 aa. Gene HGNC:16872. Chromosome 6.
 - Belongs to the nucleotide-sugar transporter family, SLC35B subfamily
   [file:human/SLC35B2/SLC35B2-uniprot.txt "Belongs to the nucleotide-sugar transporter family. SLC35B"].
 - Multi-pass Golgi membrane protein; UniProt models 9 TM helices (ECO:0000255)
-  [file:human/SLC35B2/SLC35B2-uniprot.txt "Multi-pass\nCC       membrane protein"].
+  [source: file:human/SLC35B2/SLC35B2-uniprot.txt "Multi-pass CC membrane protein"].
 - Legacy alternative names reflect an overexpression cDNA screen artifact:
   "Putative MAPK-activating protein PM15" and "Putative NF-kappa-B-activating protein 48"
   [file:human/SLC35B2/SLC35B2-uniprot.txt "AltName: Full=Putative NF-kappa-B-activating protein 48"].
@@ -28,14 +28,14 @@ UniProt: Q8TB61 (S35B2_HUMAN), 432 aa. Gene HGNC:16872. Chromosome 6.
   expression in yeast increased PAPS transport into the Golgi membrane fraction
   [PMID:12716889 "The expression of PAPST1 and SLL in yeast Saccharomyces cerevisiae significantly increased the transport of PAPS into the Golgi membrane fraction"].
   Abstract also: "a specific PAPS transporter is present in Golgi membrane"; "PAPST1... a universal sulfuryl donor for sulfation"
-  [PMID:12716889 "3'-phosphoadenosine 5'-phosphosulfate (PAPS), is a \nuniversal sulfuryl donor for sulfation"].
+  [source: PMID:12716889 "3'-phosphoadenosine 5'-phosphosulfate (PAPS), is a universal sulfuryl donor for sulfation"].
 
 ## Cellular location (core)
 - Golgi apparatus membrane [file:human/SLC35B2/SLC35B2-uniprot.txt "SUBCELLULAR LOCATION: Golgi apparatus membrane"].
 - Transient expression of PAPST1 in SW480 cells localizes to the Golgi membrane
-  [PMID:12716889 "The transient expression of PAPST1 in SW480 cells showed \na subcellular localization in Golgi membrane"].
+  [source: PMID:12716889 "The transient expression of PAPST1 in SW480 cells showed a subcellular localization in Golgi membrane"].
 - Guasto et al. confirmed Golgi localization and showed HLD26 variant causes partial mislocalization
-  [file:human/SLC35B2/SLC35B2-uniprot.txt "partial mislocalization of the\nCC       protein, with diffuse signal in the cell and only partial"].
+  [file:human/SLC35B2/SLC35B2-uniprot.txt; not found word for word: partial mislocalization of the\nCC protein, with diffuse signal in the cell and only partial].
 
 ## Biological process
 - Supplies the sulfonate (sulfuryl) donor PAPS to Golgi-lumenal sulfotransferases, driving
@@ -43,11 +43,11 @@ UniProt: Q8TB61 (S35B2_HUMAN), 432 aa. Gene HGNC:16872. Chromosome 6.
   reduces proteoglycan/chondroitin sulfate sulfation.
 - Guasto et al. 2022 (PMID:35325049): biallelic SLC35B2 variants cause hypomyelinating leukodystrophy
   with chondrodysplasia (HLD26, MIM:620269); patient fibroblasts show proteoglycan sulfation impairment
-  [PMID:35325049 "we detected proteoglycan sulphation impairment in SLC35B2 patient \nfibroblasts and serum"];
+  [source: PMID:35325049 "we detected proteoglycan sulphation impairment in SLC35B2 patient fibroblasts and serum"];
   HLD26 variant caused "decreased chondroitin\nsulfate disaccharide sulfation in homozygous patient's skin\nfibroblasts"
   [file:human/SLC35B2/SLC35B2-uniprot.txt "decreased chondroitin"].
 - Drosophila ortholog slalom (sll) is essential for viability (RNAi lethal), underscoring the pathway's importance
-  [PMID:12716889 "An RNA interference fly of sll produced with a GAL4-UAS system revealed that the \nPAPS transporter is essential for viability"].
+  [source: PMID:12716889 "An RNA interference fly of sll produced with a GAL4-UAS system revealed that the PAPS transporter is essential for viability"].
 
 ## Substrate note: APS vs PAPS (relevant to a GOA annotation)
 - SLC35B2 transports **PAPS** = 3'-phosphoadenosine 5'-phosphosulfate = "3'-phospho-5'-adenylyl sulfate"
@@ -72,7 +72,7 @@ UniProt: Q8TB61 (S35B2_HUMAN), 432 aa. Gene HGNC:16872. Chromosome 6.
   activator (hence UniProt's "Putative ... PM15" / "Putative NF-kappa-B-activating protein 48" names).
   Evidence code is HMP (high-throughput). This is a screen artifact of forced overexpression, not a
   demonstrated physiological function of a Golgi PAPS antiporter; treated as over-annotation.
-  [PMID:12761501 "we identified 299 \ncDNAs that activate the NF-kappaB pathway"].
+  [source: PMID:12761501 "we identified 299 cDNAs that activate the NF-kappaB pathway"].
 
 ## Disease
 - HLD26 (Leukodystrophy, hypomyelinating, 26, with chondrodysplasia), autosomal recessive, MIM:620269
