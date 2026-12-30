@@ -36,3 +36,14 @@ because the alpha CTD binds UP elements and NusA
 [PMID:21742261 "The αCTD residues that interface with AR2 are identical to those that recognize UP promoter elements"].
 GO:0065003 protein-containing complex assembly added as NEW (alpha dimerization
 is the first assembly step; UniProt CC:FUNCTION, ECO:0000269).
+
+## 2026-12-27 Re-check of over-annotated calls
+- GO:0008023 transcription elongation factor complex: changed from MARK_AS_OVER_ANNOTATED
+  to REMOVE. The term is defined for RNA polymerase II and GO restricts it to Eukaryota;
+  the earlier reason quoted the definition without "II". The row comes from Complex Portal
+  CPX-5674, recorded as a source defect.
+- GO:2000142 regulation of initiation (3 rows): changed from MARK_AS_OVER_ANNOTATED to
+  KEEP_AS_NON_CORE. The earlier reason said the core subunit is directed, not a regulator,
+  but the alpha CTD binds UP elements [PMID:8248780 "Purified alpha binds specifically to the UP
+  element"] and is contacted by CAP [PMID:10550204 "protein-protein interactions between CAP and
+  the RNAP alpha subunit C-terminal domain"].

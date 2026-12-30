@@ -33,3 +33,14 @@ E. coli K-12 and P. putida KT2440 (see projects/PROTEIN_COMPLEX_FUNCTIONS.md):
 Regulation of elongation (GO:0032784) is kept as non-core for beta and
 beta-prime because pausing is intrinsic to the active centre
 [PMID:26132790 "Pausing is thus an intrinsic property of RNAP augmented by sequence context"].
+
+## 2026-12-27 Re-check of over-annotated calls
+- GO:0008023 transcription elongation factor complex: changed from MARK_AS_OVER_ANNOTATED
+  to REMOVE. The term is defined for RNA polymerase II and GO restricts it to Eukaryota;
+  the earlier reason quoted the definition without "II". The row comes from Complex Portal
+  CPX-5674, recorded as a source defect.
+- GO:2000142 regulation of initiation (3 rows): changed from MARK_AS_OVER_ANNOTATED to
+  KEEP_AS_NON_CORE. The earlier reason said the core subunit is directed, not a regulator.
+  Beta-prime forms part of the ppGpp site [PMID:23623682 "ppGpp binding site on E. coli RNAP at
+  the interface of the β′ and ω subunits"].
+- To consider: no RNAP review has GO:0097216 guanosine tetraphosphate binding.
