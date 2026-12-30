@@ -394,3 +394,11 @@ Row numbers are one-based YAML order. The ledger makes the review coverage and s
 | 349 | GO:0043565 sequence-specific DNA binding | MODIFY | PMID:9732876, PMID:10823886 |
 
 Final checks: `just backfill-record-sections genes/human/SMAD3` made no changes; `just validate human SMAD3` passed without warnings. All 349 seeded non-review row objects match HEAD exactly. History schema validation also passed for the new audit record.
+
+## Compression of scar fibroblasts
+
+Huang et al. cultured primary fibroblasts from patients' hypertrophic scars and nearby normal skin. In three-dimensional culture, compression increased MMP9 mRNA in scar fibroblasts. SMAD3 knockdown reduced MMP9 expression in compressed primary cells. This identifies a downstream transcriptional response to compression. Direct SMAD3 occupancy at the MMP9 locus and the response to changing substrate stiffness remain open. [source: PMID:25166894 "SiRNA-mediated knockdown of SMAD3 in the primary fibroblasts exposed to mechanical stress resulted in a decrease in the expression of MMP9 compared to control cells."]
+
+QuickGO exact-term queries for GO:0071260 found human NFKB1 (P19838, IEP) and SOX9 (P48436, ISS and IEA), both transcriptional regulators. Human SMAD3 (P84022) and SMAD2 (Q15796) returned zero. The seven SMAD3 activities in the repository GO-CAM index describe transcription in growth-factor signaling models. Huang et al. provide separate experimental support for the response to compression. Their apparatus applied a mechanical load to a culture; the abstract does not identify a hydrostatic-pressure stimulus.
+
+The imported review now represents all 425 GOA records individually. Multiple records from a paper can identify different binding partners, miRNA targets or annotation sources. For the miR-17-92 study, QuickGO distinguishes the BHF-UCL rows by RNAcentral target and carotid smooth muscle cell context. The PMID:18832382 GO_Central rows differ by the presence of the SNAI1 target extension. The compression experiment contributes one additional IMP proposal.
