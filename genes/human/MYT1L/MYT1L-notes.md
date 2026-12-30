@@ -1,7 +1,7 @@
 # MYT1L (human, UniProtKB:Q9UL68) — curation notes
 
 Reviewer notes for `MYT1L-ai-review.yaml`. Provenance convention:
-`[PMID:nnnn "<verbatim text>"]`. Dates of live queries are given because the
+`[source: PMID:nnnn "<verbatim text>"]`. Dates of live queries are given because the
 annotation state moves.
 
 ## 1. What the entry says about itself
@@ -116,11 +116,11 @@ Rat **P70475**: 53 rows. Two papers carry everything experimental:
   annotating one paper, not duplicates inside one source, so no
   DUPLICATE_ASSERTION defect is filed. All five terms reach human through
   GO_REF:0000107. Abstract only in the cache.
-  `[source: PMID:8631881 "A screen designed to identify proteins that specifically bind to retinoic acid response elements resulted in the identification of a rat cDNA encoding a novel protein containing six Cys-Cys, His-Cys zinc fingers."]`, `[source: PMID:8631881 "In heterologous cells, NZF-1 activates transcription from promoters containing specific binding sequences and can synergize with other factors, such as Pit-1, to regulate gene expression."]`
+  [source: PMID:8631881 "A screen designed to identify proteins that specifically bind to retinoic acid response elements resulted in the identification of a rat cDNA encoding a novel protein containing six Cys-Cys, His-Cys zinc fingers."], [source: PMID:8631881 "In heterologous cells, NZF-1 activates transcription from promoters containing specific binding sequences and can synergize with other factors, such as Pit-1, to regulate gene expression."]
 - **PMID:10606515** (Berkovits & Berg, *Biochemistry* 1999, a two-finger
   peptide): `GO:0008270` EXP+IDA+IMP, `GO:0003677` IDA, `GO:0140487` EXP+IDA
   (DisProt), `GO:0050897` IMP and a second `GO:0044323` IMP (CAFA). Abstract
-  only. `[source: PMID:10606515 "The metal binding site was probed via cobalt(II) substitution."]`
+  only. [source: PMID:10606515 "The metal binding site was probed via cobalt(II) substitution."]
 
 The split matters for the review: **the "repressor" half of the human record
 comes from mouse and the "activator" half from rat**, and the rat half comes
@@ -132,13 +132,13 @@ all appear, and `just export-source-defects` routes by that field.
 
 **Mechanism.** MYT1L is a pan-neuronal CCHHC zinc-finger transcription factor
 that binds an AAGTT/AAAGTT core motif and represses transcription, recruiting a
-Sin3/HDAC complex. In mouse: `[source: PMID:28379941 "De novo motif discovery identified an AAGTT-motif significantly enriched in all Myt1l ChIP-seq experiments"]`, `[source: PMID:28379941 "the chromatin at Myt1l targets is preferentially open (nucleosomal-free) in fibroblasts"]`, `[source: PMID:28379941 "Thus, transcriptional repression is the predominant function of Myt1l during neuronal reprogramming."]`, `[source: PMID:28379941 "We found that both full length and minimal Myt1l 200–623, but not Ascl1 or Brn2, could enrich Sin3b by immunoprecipitation"]`. In adult mouse cortex the partners were confirmed in
-vivo: `[source: PMID:37100461 "We found MYT1L interacts with SIN3B as well as HDAC2 in the mouse cortex, whereas no direct interaction between MYT1L and HDAC1, HDAC3, HDAC4, or MEF2A was observed (Fig. 4E)."]`
+Sin3/HDAC complex. In mouse: [source: PMID:28379941 "De novo motif discovery identified an AAGTT-motif significantly enriched in all Myt1l ChIP-seq experiments"], [source: PMID:28379941 "the chromatin at Myt1l targets is preferentially open (nucleosomal-free) in fibroblasts"], [source: PMID:28379941 "Thus, transcriptional repression is the predominant function of Myt1l during neuronal reprogramming."], [source: PMID:28379941 "We found that both full length and minimal Myt1l 200–623, but not Ascl1 or Brn2, could enrich Sin3b by immunoprecipitation"]. In adult mouse cortex the partners were confirmed in
+vivo: [source: PMID:37100461 "We found MYT1L interacts with SIN3B as well as HDAC2 in the mouse cortex, whereas no direct interaction between MYT1L and HDAC1, HDAC3, HDAC4, or MEF2A was observed (Fig. 4E)."]
 
 **The one direct experiment on the human protein.** Marcum & Radhakrishnan
 mapped the Sin3-interaction domain (SID) using **human** MYT1L constructs:
-`[source: PMID:32391601 "Human Myt1L constructs spanning amino acid residues 193 to 340 and 193 to 214 were generated as maltose-binding protein (MBP) fusion proteins"]`, `[source: PMID:32391601 "Non-linear least squares regression yielded an equilibrium dissociation constant (Kd) of 6.0 ± 0.9 μM from three independent measurements, implying a moderate affinity interaction."]`, and the
-residue-level test `[source: PMID:32391601 "In the pulldown assay, an I211E mutant, like L205E, failed to bind GST-Sin3A PAH1 efficiently (Figure 4A), implicating I211 as a key affinity determinant"]`. **Their numbering is the canonical human
+[source: PMID:32391601 "Human Myt1L constructs spanning amino acid residues 193 to 340 and 193 to 214 were generated as maltose-binding protein (MBP) fusion proteins"], [source: PMID:32391601 "Non-linear least squares regression yielded an equilibrium dissociation constant (Kd) of 6.0 ± 0.9 μM from three independent measurements, implying a moderate affinity interaction."], and the
+residue-level test [source: PMID:32391601 "In the pulldown assay, an I211E mutant, like L205E, failed to bind GST-Sin3A PAH1 efficiently (Figure 4A), implicating I211 as a key affinity determinant"]. **Their numbering is the canonical human
 sequence's**: residue 205 is Leu and 211 is Ile in `MYT1L-uniprot.txt`, checked
 by indexing the SQ block, and 193..214 reads EYDNYDELVAKSLLNLGKIAED. The Sin3A
 PAH1 partner protein in that work is mouse, so the measurement is
@@ -151,22 +151,22 @@ ISS row.
 neither has reached GOA.
 
 - hESC conditional heterozygous deletion of *MYT1L* exon 7, differentiated to
-  neurons: `[source: PMID:36782060 "Cre-mediated MYT1L (+/−) deletion resulted in ~50% protein reduction, mimicking MYT1L haploinsufficiency found in patients"]`,
-  `[source: PMID:36782060 "Overall, MYT1L depletion resulted in stronger gene activation early (week 1) and late (week 6) after neuronal induction"]`, `[source: PMID:36782060 "The MYT1L DNA-binding motif (AAAGTT) was enriched at genes upregulated upon MYT1L depletion (Fig. 4E and Supplementary Fig. S7D, E)."]` — derepression at
+  neurons: [source: PMID:36782060 "Cre-mediated MYT1L (+/−) deletion resulted in ~50% protein reduction, mimicking MYT1L haploinsufficiency found in patients"],
+  [source: PMID:36782060 "Overall, MYT1L depletion resulted in stronger gene activation early (week 1) and late (week 6) after neuronal induction"], [source: PMID:36782060 "The MYT1L DNA-binding motif (AAAGTT) was enriched at genes upregulated upon MYT1L depletion (Fig. 4E and Supplementary Fig. S7D, E)."] — derepression at
   motif-containing genes is exactly the claim `GO:0001227`/`GO:0000122` make, in
   human cells.
 - Patient-derived and variant-knockin hPSC cortical interneurons carrying
-  S707QfsX56, plus two CRISPRi knockdowns: `[source: PMID:40020682 "both KD models exhibited significantly reduced expression of markers of neuronal and cIN identity"]`, and the first genome-wide occupancy map of the human protein:
-  `[source: PMID:40020682 "we used cleavage under targets and release using nuclease (CUT&RUN) to assess MYT1L genome-wide occupancy in cINs"]`, `[source: PMID:40020682 "found that most sites were in gene promoters, distal intergenic regions, or introns, all sites often associated with regulatory element functions"]`,
-  `[source: PMID:40020682 "we found that MYT1L binding sites were primarily (60%) associated with active (H3K27ac and H3K4me3) marked chromatin"]`. That paper
+  S707QfsX56, plus two CRISPRi knockdowns: [source: PMID:40020682 "both KD models exhibited significantly reduced expression of markers of neuronal and cIN identity"], and the first genome-wide occupancy map of the human protein:
+  [source: PMID:40020682 "we used cleavage under targets and release using nuclease (CUT&RUN) to assess MYT1L genome-wide occupancy in cINs"], [source: PMID:40020682 "found that most sites were in gene promoters, distal intergenic regions, or introns, all sites often associated with regulatory element functions"],
+  [source: PMID:40020682 "we found that MYT1L binding sites were primarily (60%) associated with active (H3K27ac and H3K4me3) marked chromatin"]. That paper
   reports **no motif analysis** (grep for "motif" returns nothing), so
   sequence-specificity in human rests on PMID:36782060's motif enrichment, not
   on this occupancy map.
 
 **Notch.** MYT1L represses Notch-pathway genes, and this is the one
 well-supported claim with **no term at all** in the gene's GO record. Mouse:
-`[source: PMID:28379941 "demonstrating that Myt1l-mediated Notch-inactivation is primarily caused by direct repression of Hes1 transcription"]`, `[source: PMID:28379941 "RNA-seq of cultured hippocampal neurons upon shRNA-mediated Myt1l depletion led to a striking de-repression of Myt1l target genes like Notch and Wnt pathway members"]`. Human: `[source: PMID:36782060 "Here, we observed increased expression of these genes in MYT1L-deficient human neurons during neuronal induction (Fig. 4F)."]` (the genes being Id3 plus WNT and NOTCH pathway members) and the rescue
-`[source: PMID:36782060 "Combined application of chemical inhibitors targeting the WNT and NOTCH pathways restored TUJ1 protein to control levels and partially normalised gene expression changes in MYT1L mutants based on RNA-Seq measurements"]`. Proposed as the review's single NEW row, `GO:0045746`, IMP
+[source: PMID:28379941 "demonstrating that Myt1l-mediated Notch-inactivation is primarily caused by direct repression of Hes1 transcription"], [source: PMID:28379941 "RNA-seq of cultured hippocampal neurons upon shRNA-mediated Myt1l depletion led to a striking de-repression of Myt1l target genes like Notch and Wnt pathway members"]. Human: [source: PMID:36782060 "Here, we observed increased expression of these genes in MYT1L-deficient human neurons during neuronal induction (Fig. 4F)."] (the genes being Id3 plus WNT and NOTCH pathway members) and the rescue
+[source: PMID:36782060 "Combined application of chemical inhibitors targeting the WNT and NOTCH pathways restored TUJ1 protein to control levels and partially normalised gene expression changes in MYT1L mutants based on RNA-Seq measurements"]. Proposed as the review's single NEW row, `GO:0045746`, IMP
 from PMID:36782060.
 
 Comparator check for that term, run **before** choosing it and confirmed able
@@ -179,7 +179,7 @@ mouse Dlx1 and Dlx2 (IGI); mouse Ovol2 (ISO, ISS). The convention exists and
 MYT1L is missing from it.
 
 **Dosage and direction.** Repression dominates but activation is real:
-`[source: PMID:39604385 "While MYT1L can both activate and repress gene expression, the repressive effects are most sensitive to haploinsufficiency, likely mediating MYT1L syndrome."]` and `[source: PMID:34614421 "During brain development we discovered disrupted gene expression, mediated in part by loss of Myt1l gene-target activation, and identified precocious neuronal differentiation as the mechanism for microcephaly."]` (both mouse). The cleanest activation experiment is
+[source: PMID:39604385 "While MYT1L can both activate and repress gene expression, the repressive effects are most sensitive to haploinsufficiency, likely mediating MYT1L syndrome."] and [source: PMID:34614421 "During brain development we discovered disrupted gene expression, mediated in part by loss of Myt1l gene-target activation, and identified precocious neuronal differentiation as the mechanism for microcephaly."] (both mouse). The cleanest activation experiment is
 PMID:29291346 (abstract only): Myt1l activates from multimerised consensus
 sites while Myt1 represses, and an activation function maps to a poorly
 conserved N-terminal region — but the same paper's genome-wide result is that
@@ -189,7 +189,7 @@ Tet-O-FUW-Myt1l, from the Wernig laboratory) expressed in **human**
 glioblastoma lines, which is also true of its companion paper PMID:30312684;
 neither is human-protein evidence.
 
-**In vivo requirement (mouse).** `[source: PMID:28379941 "Myt1l depletion led to a substantial reduction of electroporated cells in the cortical plate two days later, with a corresponding increase in GFP-positive cells in the ventricular and subventricular zones"]`; haploinsufficient mice show microcephaly,
+**In vivo requirement (mouse).** [source: PMID:28379941 "Myt1l depletion led to a substantial reduction of electroporated cells in the cortical plate two days later, with a corresponding increase in GFP-positive cells in the ventricular and subventricular zones"]; haploinsufficient mice show microcephaly,
 precocious differentiation and failure of transcriptional maturation
 [PMID:34614421], disrupted cortical neuron proportions [PMID:39604385], and
 homozygous null postnatal lethality [PMID:36782060].
@@ -226,7 +226,7 @@ owns it and because PANTHER's current classification cannot be checked here
    `Binding to a metal ion to prevent it from interacting with other partners or
    to inhibit its localization to the area of the cell or complex where it is
    active.` (QuickGO, 2026-12-25). PMID:10606515, DisProt's only source, is a
-   two-finger peptide folding on zinc: `[source: PMID:10606515 "The domains fold upon the addition of zinc, as observed by (1)H NMR."]` A structural zinc site is
+   two-finger peptide folding on zinc: [source: PMID:10606515 "The domains fold upon the addition of zinc, as observed by (1)H NMR."] A structural zinc site is
    the opposite of a sequestering one — the metal is used, not withheld.
    QuickGO places GO:0140487 under GO:0140313 molecular sequestering activity,
    with no is_a/part_of relation to GO:0008270, so removing it leaves zinc ion
@@ -236,7 +236,7 @@ owns it and because PANTHER's current classification cannot be checked here
 2. **`GO:0050897` cobalt ion binding — MARK_AS_OVER_ANNOTATED.** Cobalt(II) is
    the standard spectroscopic surrogate for Zn(II) in this field; the same paper
    measures both, and zinc binds about 3,000-fold more tightly
-   (4 x 10^-7 M against 1.4 x 10^-10 M): `[source: PMID:10606515 "The two domains appear to have similar affinities for metal and bind cobalt(II) and zinc(II) with dissociation constants of 4 (+/- 2) x 10(-)(7) M and 1.4 (+/- 0.8) x 10(-)(10) M, respectively."]` The binding is real in vitro, so
+   (4 x 10^-7 M against 1.4 x 10^-10 M): [source: PMID:10606515 "The two domains appear to have similar affinities for metal and bind cobalt(II) and zinc(II) with dissociation constants of 4 (+/- 2) x 10(-)(7) M and 1.4 (+/- 0.8) x 10(-)(10) M, respectively."] The binding is real in vitro, so
    the term is not false; propagating it to human as a function is the
    over-reach. Deliberately **no** source defect: the rat IDA/IMP rows record a
    measurement that was made, and GO_REF:0000107 projects experimental rodent
@@ -248,9 +248,9 @@ owns it and because PANTHER's current classification cannot be checked here
    spaced by five nucleotides (DR5) found in the promoters of retinoic acid-
    responsive genes, to which retinoic acid receptors bind.` MYT1L's established
    consensus is AAGTT/AAAGTT, which is not a DR5. The rat evidence is a
-   RARE-baited screen that recovered `[source: PMID:8631881 "NZF-1 binds specifically to a cis-regulatory element of the beta-retinoic acid receptor (RAR beta) gene, as well as to other related DNA elements, including two in the upstream enhancer region of the mouse Pit-1 gene."]` — an element *in* the RARβ gene,
+   RARE-baited screen that recovered [source: PMID:8631881 "NZF-1 binds specifically to a cis-regulatory element of the beta-retinoic acid receptor (RAR beta) gene, as well as to other related DNA elements, including two in the upstream enhancer region of the mouse Pit-1 gene."] — an element *in* the RARβ gene,
    which is not the same claim as a DR5 RARE. The follow-up biophysics calls the
-   same probe "βRAR DNA" and reports `[source: PMID:10606515 "Both domains were required for specific DNA binding to the beta-retinoic acid receptor element, producing a DNase I footprint covering predominantly one strand."]` Neither
+   same probe "βRAR DNA" and reports [source: PMID:10606515 "Both domains were required for specific DNA binding to the beta-retinoic acid receptor element, producing a DNase I footprint covering predominantly one strand."] Neither
    abstract gives the sequence, so the identity of the element is genuinely
    unresolved here: defect filed SUSPECTED / CHECK against RGD, naming the CAFA
    row on the same paper as sharing the failure. Note that QuickGO places
@@ -298,7 +298,7 @@ a row to a deeper term.
   `projects/HUMAN_PROTEIN_ATLAS/data/subcellular_location.tsv` line 11386 gives
   MYT1L (ENSG00000186487) reliability "Approved" with a single location,
   **Vesicles**, and no nuclear location at all. For a protein with a functional
-  NLS (a mouse isoform lacking it fails to enter the nucleus, `[source: PMID:36782060 "This isoform failed to translocate to the nucleus due to lack of the nuclear localisation signal and therefore is expected to be non-functional"]`) and a
+  NLS (a mouse isoform lacking it fails to enter the nucleus, [source: PMID:36782060 "This isoform failed to translocate to the nucleus due to lack of the nuclear localisation signal and therefore is expected to be non-functional"]) and a
   CUT&RUN cistrome in human neurons, that is almost certainly antibody
   background in a cell line that does not express the gene — HPA's own tissue
   call is `Tissue enhanced (brain, pituitary gland)`. Recorded here and as a
@@ -307,8 +307,8 @@ a row to a deeper term.
 - **Oligodendrocytes.** PMID:29397565 (abstract only) reports that Myt1L binds
   the Olig1 promoter and promotes OPC differentiation and remyelination. No
   `GO:0048709` row is proposed, because Mall et al.'s marker panel in adult
-  mouse cortex points the other way: `[source: PMID:28379941 "Note that Myt1l only overlaps with neuronal markers."]` (immunofluorescence against OLIG2 and APC
-  among others), and so does the paper that cloned the gene: `[source: PMID:9373037 "Unlike Myt1, Myt1l has not been detected in the glial lineage."]` The conflict
+  mouse cortex points the other way: [source: PMID:28379941 "Note that Myt1l only overlaps with neuronal markers."] (immunofluorescence against OLIG2 and APC
+  among others), and so does the paper that cloned the gene: [source: PMID:9373037 "Unlike Myt1, Myt1l has not been detected in the glial lineage."] The conflict
   is left as a question.
 - **No GO term for the central claim.** The finding Mall et al. are known for
   is *maintenance* of neuronal identity — continued repression of non-neuronal

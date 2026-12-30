@@ -6,12 +6,10 @@ Member of a subfamily of small C3HC4 RING ligases together with RNF114, RNF125, 
 
 ## Domain architecture
 - RING-type zinc finger 33..73 (catalytic; recruits ubiquitin-charged E2) [UniProt FT].
-- C2HC RNF-type zinc finger 98..117 (mediates substrate/target interaction) [UniProt FT;
-  PMID:26456228 "RNF166 interacts with TRAF3 and TRAF6 via its zinc finger domain"].
+- C2HC RNF-type zinc finger 98..117 (mediates substrate/target interaction) [source: PMID:26456228 "RNF166 interacts with TRAF3 and TRAF6 via its zinc finger domain"] (UniProt FT).
 - C-terminal UIM (ubiquitin-interacting motif) ~221..237 [UniProt FT].
 - Catalytic Cys33/Cys36 are essential: C33A/C36A is ligase-dead.
-  [UniProt MUTAGEN 33/36; PMID:27880896 "a ligase-dead RNF166 mutant (RNF166 C33A, C36A)
-  was unable to drive p62 ubiquitination"]
+  [source: PMID:27880896 "a ligase-dead RNF166 mutant (RNF166 C33A, C36A) was unable to drive p62 ubiquitination"] (UniProt MUTAGEN 33/36)
 
 ## Core molecular function
 - RING-type E3 ubiquitin-protein ligase / ubiquitin-protein transferase (EC 2.3.2.27).
@@ -39,8 +37,7 @@ Member of a subfamily of small C3HC4 RING ligases together with RNF114, RNF125, 
 
 ## Subcellular location
 - Cytoplasm; forms cytosolic dots/aggregates; relocalizes to intracellular bacteria.
-  [UniProt SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:26456228}; PMID:26456228
-  "Overexpressed RNF166 localized predominantly in the cytosol as dots"]
+  [source: PMID:26456228 "Overexpressed RNF166 localized predominantly in the cytosol as dots"] (UniProt SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:26456228})
 
 ## Interactors (UniProt IntAct)
 - PRKN, TARDBP, UBE2D4, UBE2K, XAF1. UBE2D4/UBE2K are E2 enzymes (consistent with RING E3).

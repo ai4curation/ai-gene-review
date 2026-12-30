@@ -47,8 +47,7 @@ the 6 cached primary publications, GOA, and `~/repos/dismech/kb/disorders/Methyl
 
 - **Disease.** Deficiency = methylmalonic aciduria, cblA type (MACA; MIM 251100), autosomal
   recessive, often vitamin-B12(hydroxocobalamin)-responsive. cblA mutations reduce the
-  mitochondrial AdoCbl pool. [UniProt DISEASE; disorders KB Methylmalonic_Acidemia.yaml;
-  PMID:31056463 "AdoCbl ... reduced to 3.3±1.6 % of the total pool in fibroblasts from cblA patients"]
+  mitochondrial AdoCbl pool. [source: PMID:31056463 "AdoCbl ... reduced to 3.3±1.6 % of the total pool in fibroblasts from cblA patients"] (UniProt DISEASE; disorders KB Methylmalonic_Acidemia.yaml)
 
 ## Annotation-level notes
 

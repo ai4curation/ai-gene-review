@@ -9,7 +9,7 @@ oxidoreductase). It is **not** a structural subunit of the mature holoenzyme.
 
 - It is a SAM-dependent (7-β-strand / class I fold) protein methyltransferase that
   **symmetrically dimethylates Arg-85 of the core Complex I subunit NDUFS2**
-  [source: PMID:24089531 "it is responsible for the methylation of residue Arg-85 in the NDUFS2 subunit of complex I"] [source: PMID:24089531 "experiments establish that NDUFAF7 is the enzyme in mitochondria that is responsible for the symmetrical dimethylation of Arg-85 of the NDUFS2 subunit of complex"]..
+  [source: PMID:24089531 "it is responsible for the methylation of residue Arg-85 in the NDUFS2 subunit of complex I"] [source: PMID:24089531 "experiments establish that NDUFAF7 is the enzyme in mitochondria that is responsible for the symmetrical dimethylation of Arg-85 of the NDUFS2 subunit of complex"].
 - The methylation occurs early in assembly and stabilizes an early ~400-kDa peripheral-arm
   intermediate [source: PMID:24089531 "This methylation step occurs early in the assembly of complex I and"] [source: PMID:24089531 "probably stabilizes a 400-kDa subcomplex that forms the initial nucleus of the peripheral arm and its juncture with the membrane arm"] (abstract).
 - Loss of NDUFAF7 (siRNA / morpholino / germline KO) causes a **specific Complex I assembly

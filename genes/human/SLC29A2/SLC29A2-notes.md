@@ -5,7 +5,7 @@ UniProt: Q14542. HGNC: SLC29A2. Equilibrative nucleoside transporter 2.
 (IPR002259 Eqnu_transpt; IPR034764 ENT1/ENT2).
 
 These are my own working notes for the review; provenance is recorded inline as
-`[PMID:xxxx "verbatim supporting text"]`. Quotes are taken from the cached
+`[source: PMID:xxxx "verbatim supporting text"]`. Quotes are taken from the cached
 publications used in the review and verified as verbatim substrings by
 `just validate-quotes`.
 

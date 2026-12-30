@@ -5,7 +5,7 @@ PANTHER family: PTHR45793 (Paired homeobox transcription factors); bicoid subfam
 of the paired-like homeodomain class.
 
 Journal-style working notes. Provenance is recorded inline as
-`[PMID:xxxxx "<verbatim supporting text>"]`. Anything without a citation is my own
+`[source: PMID:xxxxx "<verbatim supporting text>"]`. Anything without a citation is my own
 synthesis and is flagged as such.
 
 ---

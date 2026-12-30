@@ -1,7 +1,7 @@
 # PBX3 (human, UniProtKB:P40426) — curation notes
 
 Reviewer notes for `PBX3-ai-review.yaml`. Everything asserted here is cited; the
-provenance convention is `[PMID:nnnn "<verbatim text>"]`.
+provenance convention is `[source: PMID:nnnn "<verbatim text>"]`.
 
 ## 1. What the entry says about itself
 

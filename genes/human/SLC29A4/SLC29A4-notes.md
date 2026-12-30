@@ -30,9 +30,7 @@ cations — i.e. an "uptake-2" transporter like the OCTs (SLC22A1-3).
   dominates those) -> non-core.
 - Electrogenic/membrane-potential driven, pH-sensitive: "establish the physiological
   inside-negative membrane potential as a driving force for PMAT-mediated OC transport"
-  [PMID:22396231]. Activated at acidic pH [UniProt ACTIVITY REGULATION; PMID:17018840
-  "PMAT-mediated MPP(+) uptake is strongly dependent on extracellular pH. Lowering
-  extracellular pH from 7.4 to 6.6 greatly stimulated PMAT-mediated MPP(+) uptake"].
+  [PMID:22396231]. Activated at acidic pH [source: PMID:17018840 "PMAT-mediated MPP(+) uptake is strongly dependent on extracellular pH. Lowering extracellular pH from 7.4 to 6.6 greatly stimulated PMAT-mediated MPP(+) uptake"] (UniProt ACTIVITY REGULATION).
 
 ## Adenosine: genuine but secondary, pH-dependent
 

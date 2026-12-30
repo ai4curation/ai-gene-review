@@ -1,7 +1,7 @@
 # SHOX2 (human, UniProtKB:O60902) — review notes
 
 Working notes for the GO annotation review. Provenance is given inline as
-`[PMID:nnnnnnn "<verbatim>"]`. Everything quoted here is also quoted, verbatim, in
+`[source: PMID:nnnnnnn "<verbatim>"]`. Everything quoted here is also quoted, verbatim, in
 `SHOX2-ai-review.yaml`.
 
 ## 1. The entry and the gene

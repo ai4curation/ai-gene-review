@@ -20,9 +20,7 @@
 - WNT16 engages BOTH canonical and non-canonical outputs depending on cell type.
   - Canonical (beta-catenin/TCF): the family IBA places WNT16 on GO:0060070; in bone,
     osteoblast WNT16 signals through both canonical and non-canonical pathways
-    [Movérare-Skrtic et al. 2014, PMID:25038830 (PMC4392888), not cached: "The signaling
-    pathway activated by WNT16 in osteoclast progenitors is noncanonical, whereas the pathway
-    activated in osteoblasts is both canonical and non-canonical"].
+    [PMID:25038830, PMC4392888; quoted from the paper, not in our copy: The signaling pathway activated by WNT16 in osteoclast progenitors is noncanonical, whereas the pathway activated in osteoblasts is both canonical and non-canonical] (Movérare-Skrtic et al. 2014).
   - Non-canonical: in primary human epidermal keratinocytes WNT16B did NOT stabilise
     beta-catenin or activate LEF/TCF reporters, but activated the JNK cascade
     [source: PMID:17200136 "Cellular expression of WNT16B neither stabilised beta-catenin nor activated the lymphoid enhancer factor or T-cell factor transcriptional reporter ... WNT16B activated the Jun-N-terminal kinase cascade suggesting the activation of a non-canonical WNT signalling pathway"].

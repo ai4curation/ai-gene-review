@@ -1,7 +1,7 @@
 # VEZT (vezatin, human, UniProt Q9HBM0) — curation notes
 
 Journal for the GO annotation review. Provenance is given inline as
-`[PMID:NNNNN "verbatim quote"]`. All quotes below were checked to be verbatim
+`[source: PMID:NNNNN "verbatim quote"]`. All quotes below were checked to be verbatim
 substrings of the cached `publications/PMID_*.md` files.
 
 ## 2026-09-04 — annotation review pass

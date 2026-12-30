@@ -3,9 +3,7 @@
 ## Summary of gene function
 SLC22A5 / OCTN2 is a plasma-membrane, sodium-dependent, high-affinity L-carnitine
 transporter of the SLC22 (MFS, TC 2.A.1.19) family. It couples Na+ symport to carnitine
-uptake (1 Na+ : 1 carnitine), Km ~4–20 µM for (R)-carnitine [file UniProt CATALYTIC
-ACTIVITY RHEA:72091; PMID:9685390 "Km value of 4.34 microM"; PMID:10966938 "K(m)) of
-4.8 +/- 0.3 microM for L-carnitine"]. It also transports organic cations (e.g. TEA)
+uptake (1 Na+ : 1 carnitine), Km ~4–20 µM for (R)-carnitine [source: PMID:9685390 "Km value of 4.34 microM"] [source: PMID:10966938 "K(m)) of 4.8 +/- 0.3 microM for L-carnitine"] (file UniProt CATALYTIC ACTIVITY RHEA:72091). It also transports organic cations (e.g. TEA)
 in a Na+-independent, lower-affinity manner [source: PMID:10454528 "OCTN2 transports organic cations without involving Na(+), but it transports carnitine only in the presence of Na(+)"]. Carnitine uptake feeds the mitochondrial carnitine shuttle (CPT1/CACT/CPT2)
 for long-chain fatty-acid beta-oxidation, and OCTN2 drives renal tubular carnitine
 reabsorption (>95% of filtered carnitine) [PMID:17274673].
@@ -26,8 +24,7 @@ oral L-carnitine [source: PMID:9916797 "loss of OCTN2 function causes SCD"] (dis
 
 ## Substrate breadth (polyspecific / secondary activities — genuine but non-core)
 - Betaine (glycine betaine) [source: PMID:10966938 "hOCTN2 mediated transport of betaine"];
-  dimethylglycine [file UniProt RHEA:76591; PMID:33124720 "Dimethylglycine, known to
-  interact with SLC22A5"].
+  dimethylglycine [source: PMID:33124720 "Dimethylglycine, known to interact with SLC22A5"] (file UniProt RHEA:76591).
 - Acyl-carnitines: acetyl-, propionyl-, butyryl- [PMID:17855766 butyryl-L-carnitine
   via OCTN2, high-affinity].
 - Organic cations / drugs (TEA, quinidine, verapamil, cimetidine, many DrugBank

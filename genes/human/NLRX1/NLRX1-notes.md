@@ -19,8 +19,7 @@ Core/established functions:
    [source: PMID:18200010 "human NLRX1 ... localizes to the mitochondrial outer membrane and interacts with MAVS. Expression of NLRX1 results in the potent inhibition of RLH- and MAVS-mediated interferon-beta promoter activity and in the disruption of virus-induced RLH-MAVS interactions. Depletion of NLRX1 ... promotes virus-induced type I interferon production"].
 2. Promotion of autophagy via TUFM. NLRX1 binds the mitochondrial elongation factor TUFM,
    which in turn recruits the autophagy proteins ATG5-ATG12 (ATG16L1), linking NLRX1 to
-   autophagy induction and modulation of type I IFN [UniProt FUNCTION; PMID:22749352
-   "The mitochondrial proteins NLRX1 and TUFM form a complex that regulates type I interferon and autophagy"].
+   autophagy induction and modulation of type I IFN [source: PMID:22749352 "The mitochondrial proteins NLRX1 and TUFM form a complex that regulates type I interferon and autophagy"] (UniProt FUNCTION).
    The TUFM interaction is also captured by the cached PMID:28611246 (TUFM as a host
    restriction factor against avian influenza, correlated with autophagy), where NLRX1-TUFM
    is the IPI partner in the GOA. NLRX1 is thus a mitochondrial regulator of autophagy/mitophagy

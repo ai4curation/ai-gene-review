@@ -1,7 +1,7 @@
 # TRAF3 (Q13114) — curation notes
 
 Working journal for the TRAF3 GO annotation review. Provenance is recorded inline as
-`[PMID:xxxx "verbatim supporting text"]`. Quotes are taken from the cached records in
+`[source: PMID:xxxx "verbatim supporting text"]`. Quotes are taken from the cached records in
 `publications/`; where only an abstract is cached this is noted.
 
 ## 1. Identity and architecture

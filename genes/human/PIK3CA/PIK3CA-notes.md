@@ -1,7 +1,7 @@
 # PIK3CA (human, P42336) — curation notes
 
 Journal of the GO annotation review. Provenance recorded inline as
-`[PMID:xxxx "verbatim text"]`.
+`[source: PMID:xxxx "verbatim text"]`.
 
 ## Identity and core biology
 

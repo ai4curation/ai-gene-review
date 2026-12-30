@@ -63,7 +63,7 @@ SOS1 was reviewed independently on main in PR #3319 while this review was in pro
 
 Journal for the GO annotation review of human SOS1 (Son of sevenless homolog 1),
 HGNC:11187, gene ID 6654. Provenance for every assertion is given inline as
-`[PMID:xxxx "verbatim supporting text"]` or from the UniProt record / deep-research file.
+`[source: PMID:xxxx "verbatim supporting text"]` or from the UniProt record / deep-research file.
 
 #### Identity and architecture
 
