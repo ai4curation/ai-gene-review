@@ -138,8 +138,9 @@ measurement.** They state that [source: PMID:35798889 "we looked at all 853 entr
 nothing about the other four in the table above.
 
 So the filaments' heme-pair geometry is **not** distinctive, reached by these authors from 853
-depositions. This project reached a **parallel** result for a different quantity, from `1OAH`,
-`2J7A` and `3L1T`, all three at 9.7 Angstrom in the table above. The paper draws
+depositions, measuring rotation angle against minimum edge-to-edge distance. This project reached
+a **parallel** result for a different quantity, median nearest-neighbour Fe-Fe, from `1OAH`, `2J7A`
+and `3L1T`, all three at 9.7 Angstrom in the table above. The paper draws
 the same line the table above draws: pair geometry clusters with everything else, while the
 inter-subunit coordination "seems to be unique".
 
