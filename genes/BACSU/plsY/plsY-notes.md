@@ -271,3 +271,34 @@ near this long; and the service was already known to be degraded.
    report under another's name.
 
 No annotation action in this review depends on the unreturned result.
+
+### Correction, 2026-12-30: the report did return, and the gap is NARROWING
+
+The section above closes with the gap left **OPEN** with no run wired in. That was
+true when it was written, at 03:00 UTC on 2026-12-08 when local polling was
+abandoned, and it is no longer true. The job outlived the polling and its report was
+retrieved later the same morning.
+
+`plsY-hypotheses/kgap-plsy-g1p-in-vivo/openscientist.md` carries
+`start_time: '2026-12-08T05:47:14.335409'` and `duration_seconds: 1.26`. A 1.26-second
+call cannot have performed the analysis, so this is a retrieval of the job that was
+already finished server-side — the same job the section above lists as possibly still
+alive — about 2h47m after polling stopped. The retrieval is the payoff of the
+attach-wrapper investigation those paragraphs document: the job was never cancelled,
+so it was still there to collect.
+
+**The pairing caution in point 2 above is answered for this report, without the
+job-management API.** The 403 on `GET /api/v1/jobs` leaves the job id unverifiable,
+and a wrong id would file one hypothesis' report under another's name. That risk does
+not arise here, because the report's own frontmatter records what it was run on:
+`template_variables` gives `gene: plsY`, `uniprot_accession: Q45064` and
+`hypothesis_slug: kgap-plsy-g1p-in-vivo`, with the hypothesis text quoted in full.
+The report identifies itself; the id is not load-bearing.
+
+The glycerol-1-phosphate-in-vivo gap in `plsY-ai-review.yaml` is therefore
+`status: NARROWING`, not OPEN, and the run is wired in as
+`file:BACSU/plsY/plsY-hypotheses/kgap-plsy-g1p-in-vivo/openscientist.md`. The second
+gap in that file, on the source of sn-glycerol 1-phosphate, is a different question
+and remains `OPEN`. The closing sentence above — that no annotation action depends on
+the unreturned result — still holds: no action changed, only the gap's status and its
+boundary.
