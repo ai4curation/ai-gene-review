@@ -54,8 +54,10 @@ def iter_markdown_quotes(text: str) -> Iterator[Tuple[int, str, str]]:
         yield body.count("\n", 0, m.start()) + 1, m.group(1), m.group(2)
 
 
-def malformed_markers(text: str) -> List[str]:
+def malformed_markers(text: str, old_form: bool = True) -> List[str]:
     """Say where a source and quote are written in a form the check cannot read.
+
+    The older ``[PMID:1 "words"]`` form is left out when *old_form* is false.
 
     >>> malformed_markers('ok [source: PMID:1 "words"] and [PMID:1] and [a link](x)')
     []
@@ -84,7 +86,7 @@ def malformed_markers(text: str) -> List[str]:
                 "with no double quote inside the excerpt"
             )
         problems.append((m.start(), problem))
-    for m in _OLD_FORM.finditer(body):
+    for m in _OLD_FORM.finditer(body) if old_form else ():
         source = m.group()[1:-1].split()[0].rstrip(",;")
         problems.append(
             (m.start(), f'write [source: {source} "..."], not [{source} "..."]')

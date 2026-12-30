@@ -952,7 +952,8 @@ wraps. If `just fetch-gene` or a re-run deep-research file changes a source so t
 no longer matches, re-quote the new text in the same change.
 
 **A quote nothing can check is an error**, in every kind of file, and so is a quote that
-names no source. There is no list of
+names no source. A `supported_by` entry without a quote must still name its source, and a
+`file:` or `Reactome:` source must exist. There is no list of
 known failures and no prefix that is skipped. A term definition (`GO:`), a database page
 (`HPA:`, `PDB:`, `PROSITE:`), a `PMC:` id or a bare accession has no cached text here:
 quote the paper or record behind it, or leave `supporting_text` out and keep the
@@ -985,8 +986,9 @@ markdown reports. `just validate-quotes` checks every marker in `projects/**/*.m
 there the older `[PMID:12345 "words"]` form is an error. Quoted text without a marker is not
 checked, so mark every sentence you quote from a paper. The check cannot see two mistakes:
 your own emphasis inside the quote (keep it outside), and a title that matches only because
-the cited paper lists it in its references. Write a title as `"Title" (PMID:12345)`. Gene
-notes still hold many quotes in the older form and are not checked yet.
+the cited paper lists it in its references. Write a title as `"Title" (PMID:12345)`. In
+gene notes every marker is checked too, but the older form is still allowed until all notes
+have been moved.
 
 **Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against
