@@ -13,7 +13,8 @@ row = alignment[anchor]
 offset = row.replace("-", "").upper().index(domain)
 columns = [i for i, letter in enumerate(row) if letter != "-"][offset:offset + len(domain)]
 seed_mrca = release.locate_node("PTN002682519")[1]
-for node in [tree.root, *tree.nodes[tree.root].children, seed_mrca]:
+parent = tree.nodes[seed_mrca].parent
+for node in [tree.root, *tree.nodes[tree.root].children, parent, *tree.nodes[parent].children]:
     leaves = tree.leaves_below(node)
     coverage = [sum(alignment[leaf][c] != "-" for c in columns) for leaf in leaves]
     matches = [sum(alignment[leaf][c].upper() == row[c].upper() for c in columns) for leaf in leaves]
