@@ -255,7 +255,24 @@ chromatin-organization rows.
 Forced a current GOA refresh and resolved all 73 live source rows. Seven older
 GOA rows no longer appear in the live feed and are preserved as `retired: true`
 rather than silently dropped: six UniProt-keyword GO_REF:0000043 rows and one
-old aggregate `GO:0005515` Cdc14-binding row from PMID:16554755.
+old aggregate `GO:0005515` row from PMID:16554755.
+
+**Correction (2026-12-30, from PR review).** That seventh retirement was
+described here, and in the 2026-10-01 history record, as a *Cdc14*-binding row.
+It is not. In the pre-refresh feed (`b5d260ac0f:genes/yeast/SIR2/SIR2-goa.tsv`)
+PMID:16554755 carried two `GO:0005515` rows, with partners `UniProtKB:P11978`
+(Sir4) and `UniProtKB:P47035` (Net1). Cdc14 is `Q00684` and never appeared on a
+PMID:16554755 row. "Aggregate" is right — the two partner rows did collapse into
+one review row, which predates this PR — but the partners were Sir4 and Net1.
+The 2026-10-01 history record is append-only and keeps its wording; the
+correction is recorded in a new record beside it.
+
+Worth recording while correcting this, because the term-level
+`retired_rows_by_term` accounting cannot see it: **all seven** `P47035`/Net1
+partner rows went from the feed in this refresh (7 → 0), across PMID:15282295,
+16429126, 16554755, 17043313, 20489023, 21179020 and 37968396. Sir4
+(`P11978`) went 7 → 6. So the Net1 interactor disappeared from SIR2's GOA
+entirely, not just from the one retired row.
 
 The current PTHR11085 IBA placements are unchanged from the 2026-09-29 PAINT
 check: `GO:0005634` nucleus propagates through `PANTHER:PTN008492176`, while
