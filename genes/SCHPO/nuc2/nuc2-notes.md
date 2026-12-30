@@ -4,7 +4,7 @@
 
 - Anaphase-promoting complex subunit 3 / Apc3; synonyms nuc2, apc3; "nuclear alteration protein 2",
   "nuclear scaffold-like protein p76". 665 aa, APC3/CDC27 family, TPR repeats (IPR019734, PF12895 ANAPC3)
-  [file:SCHPO/nuc2/nuc2-uniprot.txt "Belongs to the APC3/CDC27 family."].
+  [source: file:SCHPO/nuc2/nuc2-uniprot.txt "Belongs to the APC3/CDC27 family."].
 - Orthologue of budding yeast Cdc27 and human ANAPC3/CDC27. Comparator reviews: `genes/yeast/CDC16`
   (complete), `genes/human/CDC27` (complete); `genes/SCHPO/cut9` is still INITIALIZED.
 - Cited as a fission yeast exemplar in `modules/metaphase_anaphase_transition_and_mitotic_exit.yaml`
@@ -57,20 +57,15 @@
   (12/61 and 6/71 vs >=80% in controls). nda3-KM311 cut9-665 and nda3-KM311 lid1-6 do not accumulate
   multiple septa, so the SIN-inhibitory role appears not to require the rest of the APC/C; proposed
   mechanism via Spg1p nucleotide state / Byr4p-Cdc16p. Deep research quotes used instead:
-  [file:SCHPO/nuc2/nuc2-deep-research-falcon.md "Loss of Nuc2 activity caused persistent SPB localization of
-  Cdc7 and Sid1, persistent Sid2 at the division site, and formation of multiple actomyosin rings and septa."].
+  [source: file:SCHPO/nuc2/nuc2-deep-research-falcon.md "Loss of Nuc2 activity caused persistent SPB localization of Cdc7 and Sid1, persistent Sid2 at the division site, and formation of multiple actomyosin rings and septa."].
 
 ## Structural picture (from comparators and deep research)
 
 - TPR lobe order Cdc23(innermost)-Cdc16-Cdc27(outermost); Apc3 is the subunit whose TPR groove binds the
-  C-terminal IR tails of Cdc20/Cdh1 and of Apc10 [file:SCHPO/nuc2/nuc2-deep-research-falcon.md "Repeated
-  TPR-lobe binding sites engage short linear motifs, including C-box and isoleucine–arginine tails on APC/C
-  coactivators or associated subunits."]. Catalysis is Apc2-Apc11; degron reading is coactivator + Apc10
-  [file:SCHPO/nuc2/nuc2-deep-research-falcon.md "Catalysis must be attributed to the holoenzyme rather than
-  Nuc2."].
+  C-terminal IR tails of Cdc20/Cdh1 and of Apc10 [source: file:SCHPO/nuc2/nuc2-deep-research-falcon.md "Repeated TPR-lobe binding sites engage short linear motifs, including C-box and isoleucine–arginine tails on APC/C coactivators or associated subunits."]. Catalysis is Apc2-Apc11; degron reading is coactivator + Apc10
+  [source: file:SCHPO/nuc2/nuc2-deep-research-falcon.md "Catalysis must be attributed to the holoenzyme rather than Nuc2."].
 - Human APC3 has a flexible loop that binds the nucleosome acidic patch (Cirillo 2024; Skrajna 2025);
-  untested for Nuc2 [file:SCHPO/nuc2/nuc2-deep-research-falcon.md "No direct S. pombe experiment establishes
-  Nuc2 binding to nucleosomes or chromosomes through the same motif."].
+  untested for Nuc2 [source: file:SCHPO/nuc2/nuc2-deep-research-falcon.md "No direct S. pombe experiment establishes Nuc2 binding to nucleosomes or chromosomes through the same motif."].
 
 ## Curation decisions
 

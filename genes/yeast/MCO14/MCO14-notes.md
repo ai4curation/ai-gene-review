@@ -5,7 +5,7 @@
 - **Standard name:** MCO14 (SGD). Name description at SGD: "Mitochondrial Class One protein of 14 kDa".
   The `MCO` prefix = "Mitochondrial Class One" protein, a naming series introduced by Morgenstern et al.
   2017 for high-confidence mitochondrial proteins of previously unknown function
-  [PMID:28658629, "The mitochondrial class 1 protein of 10 kDa (Mco10)..."]. MCO14 was named in the same
+  [source: PMID:28658629 "The mitochondrial class 1 protein of 10 kDa (Mco10)..."]. MCO14 was named in the same
   study; the trailing number encodes the ~kDa mass (Mco14 ≈ 14 kDa).
 - **Systematic name:** YHL018W (chromosome VIII). **SGDID:** S000001010. **UniProt:** P38744 (PHS_YEAST),
   120 aa, 14 kDa, "Evidence at protein level" (PE1).

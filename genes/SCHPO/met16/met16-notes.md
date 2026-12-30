@@ -10,11 +10,8 @@ Naming: UniProt MET16_SCHPO; ortholog of S. cerevisiae MET16 (PAPS reductase, E.
   PAPS reductase family, CysH subfamily [UniProt:Q10270].
 - Genetics: deletion causes methionine auxotrophy [source: file:SCHPO/met16/met16-uniprot.txt "DISRUPTION PHENOTYPE: Leads to methionine auxotrophy."] (UniProt cites PMID:16436428).
 - Electron donor: the cytosolic thioredoxin trx1 is the primary donor; trx1 deletion causes
-  cysteine auxotrophy rescued by sulfite [PMID:18758731 "This suggests that Trxl serves as a
-  primary electron donor for 3'-phosphoadenosine-5'-phosphosulfate (PAPS) reductase"].
-  Met16 is listed among thioredoxin-recycled enzymes [PMID:28640807 "These two cascades have
-  to recycle enzymes which suffer disulfide formation as part of their catalytic functions,
-  such as the essential Cdc22 and the non-essential Tpx1, Mxr1 or Met16 (Fig 1A)."].
+  cysteine auxotrophy rescued by sulfite [source: PMID:18758731 "This suggests that Trxl serves as a primary electron donor for 3'-phosphoadenosine-5'-phosphosulfate (PAPS) reductase"].
+  Met16 is listed among thioredoxin-recycled enzymes [source: PMID:28640807 "These two cascades have to recycle enzymes which suffer disulfide formation as part of their catalytic functions, such as the essential Cdc22 and the non-essential Tpx1, Mxr1 or Met16 (Fig 1A)."].
 - Localization: cytosol and nucleus (ORFeome YFP, PMID:16823372).
 - PomBase GO-CAM gomodel:66a3e0bb00001342 activity 66a3e0bb00001388: met16 enables GO:0004604
   in cytosol, part_of GO:0000103; trx1 (GO:0009055) provides input for met16.

@@ -8,10 +8,10 @@ Existing DRAFT review audited row by row; all 11 GOA rows were already present a
 
 - No S. pombe-specific biochemistry or genetics for met3 was found (EuropePMC search for "SPBC15D4.09c" or
   "cystathionine gamma-synthase" with pombe returned no met3 paper). UniProt PE level 3; FUNCTION by similarity.
-- Negative crude-extract result: [PMID:6526818 "A crude extract of Schizosaccharomyces pombe cells catalyzed sulfhydrylation of both O-acetyl-L-serine and O-acetyl-L-homoserine with H2S, but did not synthesize cystathionine from O-acetyl-L-homoserine and L-cysteine."]
+- Negative crude-extract result: [source: PMID:6526818 "A crude extract of Schizosaccharomyces pombe cells catalyzed sulfhydrylation of both O-acetyl-L-serine and O-acetyl-L-homoserine with H2S, but did not synthesize cystathionine from O-acetyl-L-homoserine and L-cysteine."]
   Read as low expression/activity under those growth conditions; it does not test met3 directly. Recorded
   as a caveat on the IBA ACCEPT and as a suggested question.
-- S. pombe lacks reverse trans-sulfuration: [PMID:11754480 "Schizosaccharomyces pombe, in contrast to Saccharomyces cerevisiae and Aspergillus nidulans, lacks cystathionine beta-synthase and cystathionine gamma-lyase, two enzymes in the pathway from methionine to cysteine."]
+- S. pombe lacks reverse trans-sulfuration: [source: PMID:11754480 "Schizosaccharomyces pombe, in contrast to Saccharomyces cerevisiae and Aspergillus nidulans, lacks cystathionine beta-synthase and cystathionine gamma-lyase, two enzymes in the pathway from methionine to cysteine."]
 
 ### Decisions changed in this audit
 

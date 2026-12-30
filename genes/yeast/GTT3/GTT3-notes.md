@@ -2,7 +2,7 @@
 
 Journal for the AI GO-annotation review of *Saccharomyces cerevisiae* GTT3, an
 understudied ("dark") gene. Provenance is recorded inline as
-`[PMID:xxxx "verbatim quote"]` or `[source: file:... "quote"]`.
+`[source: PMID:xxxx "verbatim quote"]` or `[source: file:... "quote"]`.
 
 ## Identity (from UniProt P39996, `GTT3-uniprot.txt`)
 
@@ -39,10 +39,9 @@ understudied ("dark") gene. Provenance is recorded inline as
 
 - **Nuclear membrane / multi-pass membrane protein** — UniProt SUBCELLULAR LOCATION,
   from the Huh et al. global GFP screen
-  [PMID:14562095 "provide localization information for 70% of previously unlocalized proteins"].
+  [source: PMID:14562095 "provide localization information for 70% of previously unlocalized proteins"].
 - **Nuclear periphery (HDA)** — SGD annotation GO:0034399 from the SWAp-Tag N'-GFP
-  library screen [PMID:26928762; localization category "Nuclear periphery" is one of the
-  assigned classes: `GTT3-goa.tsv` row GO:0034399 HDA PMID:26928762].
+  library screen (localization category [source: PMID:26928762 "Nuclear periphery"] is one of the assigned classes: `GTT3-goa.tsv` row GO:0034399 HDA PMID:26928762).
 - **Membrane (IBA)** — GO:0016020, phylogenetic (GO_Central) inference.
 - Two orthogonal high-throughput localizations agree on nuclear-envelope / perinuclear
   membrane. `nuclear periphery` (a nuclear-lumen-proximal region) and `nuclear membrane`
@@ -54,8 +53,7 @@ understudied ("dark") gene. Provenance is recorded inline as
   no molecular-function data [`GTT3-goa.tsv` GO:0003674 ND GO_REF:0000015].
 - Deep research: *no direct enzymatic assay, substrate specificity, catalytic mechanism,
   or localization study* for Gtt3p was found
-  [file:yeast/GTT3/GTT3-deep-research-falcon.md "no direct enzymatic assay, substrate
-  specificity, or catalytic mechanism for the specific YEL017W protein was retrieved"].
+  [source: file:yeast/GTT3/GTT3-deep-research-falcon.md "no direct enzymatic assay, substrate specificity, or catalytic mechanism for the specific YEL017W protein was retrieved"].
 - The GST-family literature (Gtt1/Gtt2/Gto1-3) is about the **paralogs**, not GTT3;
   Gtt1/Gtt2 are soluble ER/mitochondrial CDNB-active GSTs induced by oxidative stress
   [source: file:yeast/GTT3/GTT3-deep-research-falcon.md "Gtt1 and Gtt2 ... catalyze the enzymatic conjugation of glutathione (GSH) with a multitude of ... toxic compounds"]. GTT3 has the distinct Put_GTT3/GTT3_N

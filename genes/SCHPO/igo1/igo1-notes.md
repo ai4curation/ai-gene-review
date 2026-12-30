@@ -35,20 +35,12 @@
   [source: file:SCHPO/igo1/igo1-deep-research-falcon.md "The historical description ... is incomplete relative to current evidence."]. Recorded as
   `correctness: LOW_QUALITY` on the UniProt reference.
 - mug134 = meiotically upregulated gene 134 from the Martin-Castellanos 2005
-  deletion screen [PMID:16303567 "we have deleted 175 meiotically upregulated
-  genes and found seven genes not previously reported to be critical for
-  meiotic events"]; igo1 was not one of the seven.
+  deletion screen [source: PMID:16303567 "we have deleted 175 meiotically upregulated genes and found seven genes not previously reported to be critical for meiotic events"]; igo1 was not one of the seven.
 
 ### Holistic picture
 
 1. **Core function: Ppk18-phosphorylated PP2A-B55 (Pab1) inhibitor that couples
-   nitrogen status to G2/M size control.** [PMID:26776736 "Here we show that the
-   greatwall-endosulfine (Ppk18-Igo1 in fission yeast) pathway couples the
-   nutritional environment to the cell-cycle machinery by regulating the
-   activity of PP2A·B55."; "When nutrients are limiting, TORC1 activity falls
-   off, and the activation of greatwall (Ppk18) leads to the phosphorylation of
-   endosulfine (Igo1) and inhibition of PP2A·B55, which in turn allows full
-   activation of Cdk1·CyclinB and entry into mitosis with a smaller cell size."].
+   nitrogen status to G2/M size control.** [source: PMID:26776736 "Here we show that the greatwall-endosulfine (Ppk18-Igo1 in fission yeast) pathway couples the nutritional environment to the cell-cycle machinery by regulating the activity of PP2A·B55."] [source: PMID:26776736 "When nutrients are limiting, TORC1 activity falls off, and the activation of greatwall (Ppk18) leads to the phosphorylation of endosulfine (Igo1) and inhibition of PP2A·B55, which in turn allows full activation of Cdk1·CyclinB and entry into mitosis with a smaller cell size."].
    Falcon adds the Ser64 site, the elevated PP2A-B55 activity in igo1Δ and the
    pab1 epistasis [source: file:SCHPO/igo1/igo1-deep-research-falcon.md "Loss of *igo1* causes abnormally high PP2A-B55 activity under nitrogen-poor or nitrogen-free conditions, while genetically reducing PP2A-B55 can rescue multiple *igo1Δ* phenotypes."]. Ser64 phosphorylation is detected in vivo with a P-ENSA
    antibody on nitrogen starvation or tor2-51 inactivation (Martin 2017, Fig S4;
@@ -63,9 +55,7 @@
    phosphorylation is reduced in starved ppk18 Δ, igo1 Δ, and igo1‐S64A mutants";
    "the absence of PP2A‐Pab1 rescues the inability of igo1‐S64A mutants to
    induce Taf12 phosphorylation". Cached abstract only gives the framework
-   [PMID:29079657 "Taf12 phosphorylation increases early upon starvation and is
-   controlled by the opposing activities of the PP2A phosphatase, which is
-   activated by TORC1, and the TORC2-activated Gad8AKT kinase."]. Martin 2017
+   [source: PMID:29079657 "Taf12 phosphorylation increases early upon starvation and is controlled by the opposing activities of the PP2A phosphatase, which is activated by TORC1, and the TORC2-activated Gad8AKT kinase."]. Martin 2017
    (online): igo1Δ blocks Gad8 Ser546 phosphorylation and mei2 induction on
    tor2-51 TORC1 inactivation; constitutively active ryh1QL (TORC2 activator)
    rescues mei2 expression in tor2-51 igo1Δ. GO:0031139 IGI (with pab1,
@@ -81,16 +71,13 @@
    and TORC2-Gad8 downstream; Igo1's contribution is entirely through PP2A-B55
    inhibition, which is already captured. Folded into the narrative of core
    function 2.
-4. **Sds23 genetic interaction (full text cached).** [PMID:31553675 "Both igo1∆
-   and ppk18∆ mutants alone did not display defects in cell shape, cell length
-   at division, or division symmetry under normal growing conditions"]; double
+4. **Sds23 genetic interaction (full text cached).** [source: PMID:31553675 "Both igo1∆ and ppk18∆ mutants alone did not display defects in cell shape, cell length at division, or division symmetry under normal growing conditions"]; double
    mutants more bent and larger at division, but for division symmetry "the
    double mutants were not significantly different from sds23∆ alone despite
    this trend (Figure 5E)". GO:1902472 IGI -> MARK_AS_OVER_ANNOTATED, same
    grading as the ppk18 review.
 5. **Localisation.** Only direct datum: ORFeome YFP screen (rich medium),
-   cytosol + nucleus [PMID:16823372 "we determined the localization of 4,431
-   proteins ... by tagging each ORF with the yellow fluorescent protein"];
+   cytosol + nucleus [source: PMID:16823372 "we determined the localization of 4,431 proteins ... by tagging each ORF with the yellow fluorescent protein"];
    UniProt "SUBCELLULAR LOCATION: Nucleus {ECO:0000269|PubMed:16823372}.
    Cytoplasm". Falcon says it found no direct localisation
    [source: file:SCHPO/igo1/igo1-deep-research-falcon.md "not direct Igo1 microscopy or fractionation"] - a retrieval gap, not a contradiction. Laboucarie 2017 used

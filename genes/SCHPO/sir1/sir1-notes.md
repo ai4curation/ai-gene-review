@@ -20,9 +20,7 @@ alpha flavoprotein partner.
   paper; abstract-only cache does not mention sir1). Curator saw full text; the process is
   certainly correct for sulfite reductase. Deferred.
 - Indirect pombe evidence: sulfite reductase activity is a labile cytosolic Fe-S enzyme
-  activity that falls in gpx1 mutants [PMID:18162174 "Activity of sulfite reductase, a
-  labile Fe-S enzyme in the cytosol, was also dramatically lowered in the mutant in the
-  stationary phase."].
+  activity that falls in gpx1 mutants [source: PMID:18162174 "Activity of sulfite reductase, a labile Fe-S enzyme in the cytosol, was also dramatically lowered in the mutant in the stationary phase."].
 - PomBase GO-CAM gomodel:66a3e0bb00001342 activity 66a3e0bb00001438: sir1 enables GO:0004783
   in cytosol, part_of GO:0000103 (met10 is a separate GO:0004783 activity, 66a3e0bb00001449).
 - Module: aps_dependent_assimilatory_sulfate_reduction, sulfite reduction step, fungal

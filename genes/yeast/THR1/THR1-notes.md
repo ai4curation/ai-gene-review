@@ -1,9 +1,9 @@
 # THR1 (YHR025W, P17423) review notes
 
 ## Evidence journal
-- Purified homoserine kinase, homodimer, gene cloned [PMID:2165904 "the enzyme was purified by four consecutive column chromatographies, monitoring homoserine kinase activity"; "the native enzyme appears to be a homodimer"].
-- Pathway step [PMID:20305003 "Homoserine is converted to threonine by the sequential actions of homoserine kinase (Thr1p) and threonine synthase (Thr4p)."].
-- Homoserine toxicity in thr1/thr4 [PMID:20305002 "they are dependent on the toxic biosynthetic intermediate homoserine"].
+- Purified homoserine kinase, homodimer, gene cloned [source: PMID:2165904 "the enzyme was purified by four consecutive column chromatographies, monitoring homoserine kinase activity"] [source: PMID:2165904 "the native enzyme appears to be a homodimer"].
+- Pathway step [source: PMID:20305003 "Homoserine is converted to threonine by the sequential actions of homoserine kinase (Thr1p) and threonine synthase (Thr4p)."].
+- Homoserine toxicity in thr1/thr4 [source: PMID:20305002 "they are dependent on the toxic biosynthetic intermediate homoserine"].
 - GHMP kinase family [UniProt:P17423].
 
 ## Pathway observations

@@ -4,8 +4,8 @@ Role in module `emp_glycolysis`: phosphoglycerate mutase step, cofactor-dependen
 
 ## Evidence
 - BPG-dependent PGAM subfamily [source: file:SCHPO/gpm1/gpm1-uniprot.txt "SIMILARITY: Belongs to the phosphoglycerate mutase family. BPG-"].
-- Purified with 2,3-BPG elution; monomeric ~23 kDa [PMID:2996957 "it is monomeric with Mr approximately 23,000, an extremely low value for this enzyme."].
-- Expressed in S. cerevisiae gpm1 deletion [PMID:8765231 "The small, monomeric, phosphoglycerate mutase (PGAM) from Schizosaccharomyces pombe has been overexpressed in a strain of Saccharomyces cerevisiae in which the gene encoding PGAM has been deleted"]; His163 active site [PMID:8765231 "The third mutant (H163Q) involving a histidine thought to be part of the active site has greatly reduced mutase and phosphatase activities."].
+- Purified with 2,3-BPG elution; monomeric ~23 kDa [source: PMID:2996957 "it is monomeric with Mr approximately 23,000, an extremely low value for this enzyme."].
+- Expressed in S. cerevisiae gpm1 deletion [source: PMID:8765231 "The small, monomeric, phosphoglycerate mutase (PGAM) from Schizosaccharomyces pombe has been overexpressed in a strain of Saccharomyces cerevisiae in which the gene encoding PGAM has been deleted"]; His163 active site [source: PMID:8765231 "The third mutant (H163Q) involving a histidine thought to be part of the active site has greatly reduced mutase and phosphatase activities."].
 - Both 1985 and 1996 papers are abstract-only in cache.
 
 ## Curation decisions

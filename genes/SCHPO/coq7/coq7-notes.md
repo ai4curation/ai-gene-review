@@ -8,17 +8,9 @@ literature; PMID:24911838 was read in full, PMID:18808426 from the abstract.
 
 ## Literature
 
-- DMQ10 accumulates in the deletion [PMID:18808426 "We first confirmed that coq7 is
-  necessary for the penultimate step in ubiquinone biosynthesis, from the observation that
-  the deletion mutant accumulated the ubiquinone precursor demethoxyubiquinone-10 instead
-  of ubiquinone-10."]
-- Mitochondrial [PMID:18808426 "Finally, Coq7 was found to localize in mitochondria,
-  consistent with the possibility that ubiquinone biosynthesis occurs in mitochondria in
-  yeasts."]
-- Complementation [PMID:24911838 "An HPLC peak that we previously identified as
-  demethoxyubiquinone (DMQ10) [22] was detected in the Δcoq7 strain; this peak was fully
-  converted to CoQ10 by expression of S. pombe coq7 and partly converted by expression of
-  HsCOQ7 containing a mitochondrial targeting signal (Figure 7A)."]
+- DMQ10 accumulates in the deletion [source: PMID:18808426 "We first confirmed that coq7 is necessary for the penultimate step in ubiquinone biosynthesis, from the observation that the deletion mutant accumulated the ubiquinone precursor demethoxyubiquinone-10 instead of ubiquinone-10."]
+- Mitochondrial [source: PMID:18808426 "Finally, Coq7 was found to localize in mitochondria, consistent with the possibility that ubiquinone biosynthesis occurs in mitochondria in yeasts."]
+- Complementation [source: PMID:24911838 "An HPLC peak that we previously identified as demethoxyubiquinone (DMQ10) [22] was detected in the Δcoq7 strain; this peak was fully converted to CoQ10 by expression of S. pombe coq7 and partly converted by expression of HsCOQ7 containing a mitochondrial targeting signal (Figure 7A)."]
 - No purified-enzyme assay for S. pombe Coq7.
 
 ## Audit decisions (2026-11)

@@ -4,7 +4,7 @@ Fetch: correct accession fetched (PUR6_SCHPO, P15567, 552 aa). Naming trap: S. p
 
 ## Evidence
 - Domains: [source: file:SCHPO/ade6/ade6-uniprot.txt "IPR005875; PurK."], [source: file:SCHPO/ade6/ade6-uniprot.txt "IPR033747; PurE_ClassI."].
-- Fungal ADE2 mechanism (C. neoformans): [PMID:9500840 "The N-terminal domain is related to E. coli PurK and a series of kinetic experiments show that the ADE2-PurK activity uses AIR, ATP, and HCO3- as substrates."]; [PMID:9500840 "thus confirming that the C-terminal domain contains a catalytic activity similar to that of the E. coli PurE"].
+- Fungal ADE2 mechanism (C. neoformans): [source: PMID:9500840 "The N-terminal domain is related to E. coli PurK and a series of kinetic experiments show that the ADE2-PurK activity uses AIR, ATP, and HCO3- as substrates."]; [source: PMID:9500840 "thus confirming that the C-terminal domain contains a catalytic activity similar to that of the E. coli PurE"].
 - Cytosol (ORFeome, PMID:16823372).
 
 ## Decisions

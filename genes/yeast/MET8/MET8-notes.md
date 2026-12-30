@@ -5,9 +5,9 @@
 - PANTHER PTHR35330 (siroheme biosynthesis protein MET8); InterPro IPR028161 Met8-like [UniProt:P15807].
 
 ## Evidence
-- Purified His-tagged Met8p performs dehydrogenase and chelatase reactions in vitro [PMID:10051442 "The results demonstrated that Met8p acts as a dehydrogenase and chelatase in the biosynthesis of sirohaem."].
-- Crystal structure (PDB 1KYQ, 2.2 A), homodimer, NAD bound; single active site with Asp141 needed for both activities [PMID:11980703 "Met8p is a bifunctional enzyme that carries out both of these reactions."; "Asp141 plays an essential role in both dehydrogenase and chelatase processes"].
-- Chelatase assays used sirohydrochlorin with Co2+ as metal surrogate [PMID:11980703 "The chelatase activity was assayed by incubating sirohydrochlorin with enzyme and cobalt, since cobalt is more stable than ferrous iron"]. No protoporphyrin IX substrate was tested; Met8p is structurally unrelated to protoporphyrin ferrochelatase HemH [PMID:11980703 "There is no structural similarity between any region of Met8p and the known structures of the anaerobic cobalt chelatase, CbiK, or protoporphyrin IX ferrochelatase (HemH)"].
+- Purified His-tagged Met8p performs dehydrogenase and chelatase reactions in vitro [source: PMID:10051442 "The results demonstrated that Met8p acts as a dehydrogenase and chelatase in the biosynthesis of sirohaem."].
+- Crystal structure (PDB 1KYQ, 2.2 A), homodimer, NAD bound; single active site with Asp141 needed for both activities [source: PMID:11980703 "Met8p is a bifunctional enzyme that carries out both of these reactions."] [source: PMID:11980703 "Asp141 plays an essential role in both dehydrogenase and chelatase processes"].
+- Chelatase assays used sirohydrochlorin with Co2+ as metal surrogate [source: PMID:11980703 "The chelatase activity was assayed by incubating sirohydrochlorin with enzyme and cobalt, since cobalt is more stable than ferrous iron"]. No protoporphyrin IX substrate was tested; Met8p is structurally unrelated to protoporphyrin ferrochelatase HemH [source: PMID:11980703 "There is no structural similarity between any region of Met8p and the known structures of the anaerobic cobalt chelatase, CbiK, or protoporphyrin IX ferrochelatase (HemH)"].
 - Met1p and Met8p both required for siroheme synthesis [PMID:9003798].
 
 ## Annotation issues

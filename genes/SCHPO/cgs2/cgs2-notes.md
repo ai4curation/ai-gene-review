@@ -14,17 +14,17 @@
 ## Key literature (manual)
 - Identification: cgs2 ("continues to grow in stationary") mutants cannot undergo meiosis, are sterile and
   fail to enter stationary phase; cgs2 mutant cells "have elevated levels of cAMP"
-  [PMID:1657594 "biochemical studies demonstrate that cells containing a mutant allele of cgs2+ have elevated levels of cAMP"].
+  [source: PMID:1657594 "biochemical studies demonstrate that cells containing a mutant allele of cgs2+ have elevated levels of cAMP"].
 - pde1 isolated as a multicopy suppressor of high-cAMP sterility; disruption gives partial sterility
-  [PMID:1318497 "this cAMP phosphodiesterase plays an important role in balancing the cAMP level in vivo"].
+  [source: PMID:1318497 "this cAMP phosphodiesterase plays an important role in balancing the cAMP level in vivo"].
 - Biochemistry: expressed in PDE-deficient S. cerevisiae
-  [PMID:8392846 "Extracts from such cells that express the Sz. pombe Pde1 exhibit high levels of cAMP phosphodiesterase activity."].
-- Genetic interaction with gpa2: [PMID:1340462 "The cAMP level reaches 20 times as high as the wild-type level if a cell carries both this type of gpa2 mutation and a null mutation in pde1"].
+  [source: PMID:8392846 "Extracts from such cells that express the Sz. pombe Pde1 exhibit high levels of cAMP phosphodiesterase activity."].
+- Genetic interaction with gpa2: [source: PMID:1340462 "The cAMP level reaches 20 times as high as the wild-type level if a cell carries both this type of gpa2 mutation and a null mutation in pde1"].
 - Feedback limitation of glucose cAMP signal: cgs2-s1 (S24F) keeps normal basal cAMP but loses feedback
-  [PMID:16143612 "cgs2-s1 cells maintain normal basal cAMP levels, but are severely defective in feedback regulation upon glucose detection"];
-  [PMID:16143612 "the wild-type Cgs2 cAMP phosphodiesterase becomes activated almost immediately after adenylate cyclase activation to limit the cAMP response to glucose in fission yeast"].
+  [source: PMID:16143612 "cgs2-s1 cells maintain normal basal cAMP levels, but are severely defective in feedback regulation upon glucose detection"];
+  [source: PMID:16143612 "the wild-type Cgs2 cAMP phosphodiesterase becomes activated almost immediately after adenylate cyclase activation to limit the cAMP response to glucose in fission yeast"].
 - cGMP: reporter assay with exogenous nucleotides
-  [PMID:21118717 "suggests that Cgs2 is more effective at hydrolysing cGMP than cAMP"].
+  [source: PMID:21118717 "suggests that Cgs2 is more effective at hydrolysing cGMP than cAMP"].
 - Transcriptional regulation by Spc1-Atf1-Pcr1 at M26 in cgs2 promoter [PMID:15448137].
 - S. cerevisiae ortholog Pde1 specifically controls glucose/acidification-induced cAMP, PKA site conserved in
   S. pombe [PMID:9880329].

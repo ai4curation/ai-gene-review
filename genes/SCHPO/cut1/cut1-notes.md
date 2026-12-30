@@ -22,56 +22,37 @@ segregate but septation proceeds.
   securin/cut2 protein. It is also required for pointed nuclear formation."
   EC 3.4.22.49. ACT_SITE Cys1730.
 
-- [PMID:8978688 "Fission yeast Schizosaccharomyces pombe temperature-sensitive (ts)
-  cut1 mutants fail to separate sister chromatids in anaphase but the cells
-  continue to divide, leading to bisection of the undivided nucleus (the cut
-  phenotype)."] — establishes mitotic sister chromatid separation role (cut1 ts).
-  [PMID:8978688 "Cut1 protein concentrates along the short spindle in metaphase as
-  does Cut2."] — spindle localization (IDA C:mitotic spindle).
-  [PMID:8978688 "Cut1 (approximately 200 kDa) and Cut2 (42 kDa) associate, as shown
-  by immunoprecipitation, and co-sediment as large complexes (30 and 40S)..."] —
+- [source: PMID:8978688 "Fission yeast Schizosaccharomyces pombe temperature-sensitive (ts) cut1 mutants fail to separate sister chromatids in anaphase but the cells continue to divide, leading to bisection of the undivided nucleus (the cut phenotype)."] — establishes mitotic sister chromatid separation role (cut1 ts).
+  [source: PMID:8978688 "Cut1 protein concentrates along the short spindle in metaphase as does Cut2."] — spindle localization (IDA C:mitotic spindle).
+  [source: PMID:8978688 "Cut1 (approximately 200 kDa) and Cut2 (42 kDa) associate, as shown by immunoprecipitation, and co-sediment as large complexes (30 and 40S)..."] —
   separase-securin (Cut1-Cut2) complex (IPI/IDA C:separase-securin complex);
   also UniProt SUBUNIT "Interacts with cut2. Interacts with rad21."
 
-- [PMID:9635190 "Cut1 is retained in the cytoplasm during interphase and moves to
-  the mitotic spindle pole bodies and the spindle upon entry into prophase, when
-  spindles are formed."] — SPB and spindle localization (IDA C:mitotic spindle
-  pole body; C:nucleus on the spindle). [PMID:9635190 "Cut2 is required for
-  loading Cut1 onto the spindle at prophase and Cut2 proteolysis is needed for the
-  active participation of Cut1 in sister chromatid separation."] Also notes Cut1
+- [source: PMID:9635190 "Cut1 is retained in the cytoplasm during interphase and moves to the mitotic spindle pole bodies and the spindle upon entry into prophase, when spindles are formed."] — SPB and spindle localization (IDA C:mitotic spindle
+  pole body; C:nucleus on the spindle). [source: PMID:9635190 "Cut2 is required for loading Cut1 onto the spindle at prophase and Cut2 proteolysis is needed for the active participation of Cut1 in sister chromatid separation."] Also notes Cut1
   "remains bound to the anaphase spindle" -> midzone localization in anaphase
   (IDA C:mitotic spindle midzone).
 
-- [PMID:14532136 "Here we show that separase activation and resultant Rec8 cleavage
-  are required for meiotic chromosome segregation in fission yeast."] and
-  [PMID:14532136 "We identify two Cut1-dependent cleavage sites within Rec8
-  sequences and demonstrate that the homologue segregation at meiosis I is
-  completely blocked by the expression of a non-cleavable form of Rec8."] —
+- [source: PMID:14532136 "Here we show that separase activation and resultant Rec8 cleavage are required for meiotic chromosome segregation in fission yeast."] and
+  [source: PMID:14532136 "We identify two Cut1-dependent cleavage sites within Rec8 sequences and demonstrate that the homologue segregation at meiosis I is completely blocked by the expression of a non-cleavable form of Rec8."] —
   meiotic chromosome separation; endopeptidase activity cleaving Rec8 (IMP
   F:endopeptidase activity; IMP/NAS P:meiotic chromosome separation).
 
-- [PMID:15329725 "Experiments using either mutant cohesin that cannot be cleaved by
-  separase or a protease-dead separase provide evidence that this DNA repair
-  function of securin-separase acts through the cleavage of cohesin. We propose
-  that the securin-separase complex might aid DNA repair by removing local cohesin
-  in interphase cells."] — DNA damage response role via interphase cohesin
+- [source: PMID:15329725 "Experiments using either mutant cohesin that cannot be cleaved by separase or a protease-dead separase provide evidence that this DNA repair function of securin-separase acts through the cleavage of cohesin. We propose that the securin-separase complex might aid DNA repair by removing local cohesin in interphase cells."] — DNA damage response role via interphase cohesin
   cleavage (IMP P:DNA damage response). Non-core / secondary process.
 
-- [PMID:12390246 "The pointed nuclear formation did not require the protease site
-  of separase, but required the conserved C-terminus..."] and CONCLUSIONS
+- [source: PMID:12390246 "The pointed nuclear formation did not require the protease site of separase, but required the conserved C-terminus..."] and CONCLUSIONS
   "Overproduced separase C-fragment abolishes correct SPB-positioning in
   interphase." — TAS endopeptidase activity (the paper discusses separase
   protease) + a non-proteolytic C-terminal SPB-positioning role. UniProt
   MUTAGEN D1767A/E1779V affect pointed-nucleus formation.
 
-- [PMID:1934126 "Single mutants in cut1 or cut2 did not effect sporulation, whereas
-  the double mutant cut1 cut2 formed two-spored asci."] — basis for meiotic
+- [source: PMID:1934126 "Single mutants in cut1 or cut2 did not effect sporulation, whereas the double mutant cut1 cut2 formed two-spored asci."] — basis for meiotic
   nuclear division IMP (PMID:1934126). Genetic, cut1 single mutant had no
   sporulation defect; phenotype only in cut1 cut2 double. Supports a meiotic role
   but indirect. KEEP_AS_NON_CORE.
 
-- [PMID:8065367 "Two multicopy suppressor genes for cut8-563 are identified. They
-  are the cut1+ gene essential for nuclear division..."] — cut1 as multicopy
+- [source: PMID:8065367 "Two multicopy suppressor genes for cut8-563 are identified. They are the cut1+ gene essential for nuclear division..."] — cut1 as multicopy
   suppressor of cut8-563 anaphase block; basis for IMP mitotic sister chromatid
   separation (involvement in anaphase/nuclear division). Indirect (suppressor)
   but supports involvement in mitotic chromatid separation/anaphase.

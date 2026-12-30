@@ -13,7 +13,7 @@ DEG1 encodes the third characterized tRNA:pseudouridine synthase (Pus3p) in yeas
 ## Molecular Function
 
 ### Primary Enzymatic Activity
-DEG1/Pus3p is a **tRNA pseudouridine(38/39) synthase** (EC 5.4.99.45) that catalyzes the isomerization of uridine to pseudouridine (Ψ) specifically at positions 38 and 39 in the anticodon stem-loop of tRNAs [PMID:9430663 "DEG1-disrupted yeast strain lacks synthase activity for the formation of pseudouridines psi 38 and psi 39 in tRNA whereas the other activities, specific for psi formation at positions 13, 27, 28, 32, 34, 35, 36, and 55 in tRNA, remain unaffected"]. This modification is critical for:
+DEG1/Pus3p is a **tRNA pseudouridine(38/39) synthase** (EC 5.4.99.45) that catalyzes the isomerization of uridine to pseudouridine (Ψ) specifically at positions 38 and 39 in the anticodon stem-loop of tRNAs [source: PMID:9430663 "DEG1-disrupted yeast strain lacks synthase activity for the formation of pseudouridines psi 38 and psi 39 in tRNA whereas the other activities, specific for psi formation at positions 13, 27, 28, 32, 34, 35, 36, and 55 in tRNA, remain unaffected"]. This modification is critical for:
 
 - **tRNA stability**: Pseudouridine formation stabilizes the anticodon loop structure through additional hydrogen bonding
 - **Translation fidelity**: The modifications at positions 38/39 affect codon-anticodon interactions and ribosome binding
@@ -29,10 +29,10 @@ The enzyme shows remarkable specificity for positions 38 and 39 in the anticodon
 - **Pus8**: modifies position 32
 - **Pus9**: modifies position 32
 
-DEG1/Pus3p modifies both **cytoplasmic and mitochondrial tRNAs** [PMID:9430663 "Identification of the pseudouridine residues present (or absent) in selected naturally occurring cytoplasmic and mitochondrial tRNAs from DEG1-disrupted strain points out a common origin of psi 38- and psi 39-synthesizing activity in both of these two cellular compartments"].
+DEG1/Pus3p modifies both **cytoplasmic and mitochondrial tRNAs** [source: PMID:9430663 "Identification of the pseudouridine residues present (or absent) in selected naturally occurring cytoplasmic and mitochondrial tRNAs from DEG1-disrupted strain points out a common origin of psi 38- and psi 39-synthesizing activity in both of these two cellular compartments"].
 
 ### mRNA Pseudouridylation
-Recent evidence from high-throughput pseudouridine profiling reveals that Pus3 also modifies mRNAs [PMID:25192136 "We also identified novel targets for Pus3 (20 mRNA, 1 ncRNA)"]. This discovery expands the functional scope of DEG1/Pus3p beyond its canonical tRNA targets and suggests potential roles in:
+Recent evidence from high-throughput pseudouridine profiling reveals that Pus3 also modifies mRNAs [source: PMID:25192136 "We also identified novel targets for Pus3 (20 mRNA, 1 ncRNA)"]. This discovery expands the functional scope of DEG1/Pus3p beyond its canonical tRNA targets and suggests potential roles in:
 - Post-transcriptional gene regulation
 - mRNA stability
 - Translation regulation under stress conditions
@@ -63,7 +63,7 @@ Like other TruA family members, DEG1/Pus3p likely functions as a **homodimer**, 
 
 ## Cellular Localization
 
-DEG1/Pus3p displays **dual localization** [PMID:9430663 "Deg1p localizes both in the nucleus and in the cytoplasm, as shown by immunofluorescence microscopy"]:
+DEG1/Pus3p displays **dual localization** [source: PMID:9430663 "Deg1p localizes both in the nucleus and in the cytoplasm, as shown by immunofluorescence microscopy"]:
 
 ### Nuclear Localization
 - Site of initial tRNA modification during tRNA maturation
@@ -84,7 +84,7 @@ While direct mitochondrial localization remains uncertain, DEG1/Pus3p clearly mo
 ## Biological Processes and Phenotypes
 
 ### Growth and Temperature Sensitivity
-Deletion of DEG1 causes significant growth defects [PMID:9430663 "Disruption of the DEG1 gene is not lethal but reduces considerably the yeast growth rate, especially at an elevated temperature (37 degrees C)"]:
+Deletion of DEG1 causes significant growth defects [source: PMID:9430663 "Disruption of the DEG1 gene is not lethal but reduces considerably the yeast growth rate, especially at an elevated temperature (37 degrees C)"]:
 - **Normal conditions (30°C)**: Reduced growth rate but viable
 - **Heat stress (37°C)**: Severe growth impairment
 - **Cold sensitivity**: Some reports suggest cold-sensitive phenotypes
@@ -101,7 +101,7 @@ Loss of Pus3-mediated pseudouridylation affects:
 - **Stress response**: Impaired adaptation to nutrient limitation or temperature stress
 
 ### Specific tRNA Functionality
-Recent studies show that loss of DEG1/Pus3 specifically impairs **tRNAGlnUUG** function under conditions of temperature-induced down-regulation of wobble uridine thiolation [PMID: from web search "Loss of Deg1/Pus3 and concomitant elimination of pseudouridine in tRNA at positions 38 and 39 (ψ38/39) was shown to specifically impair the function of tRNAGlnUUG"].
+Recent studies show that loss of DEG1/Pus3 specifically impairs **tRNAGlnUUG** function under conditions of temperature-induced down-regulation of wobble uridine thiolation [from a web search, paper not identified: Loss of Deg1/Pus3 and concomitant elimination of pseudouridine in tRNA at positions 38 and 39 (ψ38/39) was shown to specifically impair the function of tRNAGlnUUG].
 
 ### Regulated mRNA Pseudouridylation
 The 2014 Carlile et al. study revealed that Pus3-dependent mRNA modifications are **regulated by growth conditions** [PMID:25192136]:
