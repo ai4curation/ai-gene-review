@@ -26,11 +26,11 @@ three reasons:
 1. **There is no licence.** Until rdc has one, we cannot copy its runtime or viewer into
    our site.
 2. **It is new.** Its history starts in November 2026 and it went public on 2026-12-30 (UTC).
-   It is carefully tested, but we still hit a bug that silently halves a rate (below).
+   It is carefully tested, but we still hit a case where a rate is silently halved (below).
 3. **Few modules need it.** For pathways inside one cell, the engines we have are simpler
    and exact.
 
-Reconsider when rdc has a licence and that bug is fixed, and when we have a second
+Reconsider when rdc has a licence and that question is settled, and when we have a second
 module that needs space.
 
 ## What we tried
@@ -184,20 +184,23 @@ them. GO-CAMs have the same gaps.
 
 ## Notes for Ian
 
-Nothing has been filed on ihh/rdc. For Chris to decide:
+Items 1 and 2 were checked again at the same revision, still the latest, and filed as
+[an issue on rdc](https://github.com/ihh/rdc/issues/1). The rest are not filed.
 
-1. **No licence file.** This blocks reuse more than anything technical.
-2. **Bug: equal rates are counted once.** If two one-cell reactions have the same outcome and the same
-   rate, only one counts. `on => off @ 0.5.` written twice gives a rate of 0.50 instead of
-   1.00, with no warning; 0.4 and 0.6 correctly give 1.00, and so do equal rates in
-   two-cell reactions. The language guide says separate clauses add. The likely
-   cause is the `sort(Raw1, Raw)` at line 333 of `lib/rd_site.pl`, which removes duplicates across
-   clauses. `--check` reports no mismatches, because it compares only two-cell
-   reactions.
+1. **No licence.** The only notices are for the bundled SWI-Prolog and icons. This blocks
+   reuse more than anything technical.
+2. **Equal rates are counted once: a bug, or intended?** If two one-cell reactions have the
+   same outcome and the same rate, only one counts. `on => off @ 0.5.` written twice gives a rate
+   of 0.50 instead of 1.00, with no warning; 0.4 and 0.6 give 1.00, and so do equal rates
+   in two-cell reactions. The language guide says separate clauses add, but in its section on
+   two-cell reactions, and the formal definition does not settle it for one-cell reactions. The cause
+   is the `sort(Raw1, Raw)` at line 333 of `lib/rd_site.pl`: keeping duplicates there
+   gives 1.00. `--check` does not notice, because it compares only two-cell reactions.
 3. **Wish: open a model from a web address** in the viewer (`?model=https://...`). That
    would let our pages link to a live model with no copying.
-4. **Wish: a command that runs a compiled model** and prints counts over time. We had to write
-   our own runner.
+4. **Wish: one-cell reactions in the command-line simulator.** `rdsim.pl` prints counts over
+   time, but it ignores one-cell reactions without a warning, so it cannot run our
+   models. We wrote our own runner on rdc's documented JavaScript interface.
 5. **Small:** `tools/demo.sh` fails if the shell sets `CDPATH`.
 
 ## Run it
