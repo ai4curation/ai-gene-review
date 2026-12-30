@@ -62,3 +62,43 @@ conclusion stands; only the AadK item was overstated.
 Worth recording as a method note: the campaign has now hit the inverse error twice. A malformed query
 returning a clean *negative* is the documented trap in CLAUDE.md; this is a descendant-inclusive query
 returning a false *positive*, which is harder to notice because a positive is what you were hoping for.
+
+## 2026-12-30: finished the four under-reviewed parts of this file
+
+Round 5 made this file's template rows load-bearing by repointing
+`core_functions.directly_involved_in` to `GO:0071239`, and the round-5 review was right that the
+three rows it now rests on had never actually been reviewed. Fixed here, with no action or term
+changed:
+
+- **The three `GO:0071239` rows** carried one boilerplate reason — "The CARD/ARO determinant
+  identity supports an antibiotic-resistance biological role" — which justifies an annotation by a
+  resource's classification rather than by anything shown about the gene, the same shape as the `DR
+  CARD` support on the row deleted in round 5. Each row now argues from its own reference:
+  PMID:17609790 is the decoy-acceptor experiment (occupying the enzyme's acceptor site with free
+  streptidine restores streptomycin's activity, which is what ties the drug response causally to
+  this enzyme); PMID:3137862 identified the adenylylated streptomycin that *B. subtilis* makes;
+  PMID:8293959 is the deletion mutant. The participation test in CLAUDE.md is answered explicitly —
+  the gene product is the entity that modifies the drug, so `involved_in` is right, and the IMP row
+  says so, since a mutant phenotype alone shows only that the gene is required.
+- **The two cytoplasm rows** said only that the location "is consistent with the protein type".
+  The actual provenance is in the deep research and the UniProt record: the cytoplasmic call comes
+  from the 1987 purification (Ref.5), which UniProt cites as `ECO:0000305|Ref.5`. Both rows now say
+  that, and say why `ACCEPT` rather than a general-term demotion is right here — BACSU is a
+  prokaryote, where cytoplasm is the main localisation contrast and therefore informative
+  (`projects/CYTOPLASM.md`). There is no imaging or fractionation study resolving anything finer.
+- **The five primary references** had `findings: []` and no `reference_review`, although all four
+  PMIDs are cached with abstracts, as `ant` and `knt` already adjudicate theirs. Each now carries
+  findings and a verdict. Two caveats worth keeping visible: PMID:3137862 is a half-page note whose
+  cache holds the title and header with no abstract body, so its finding carries no quotation
+  rather than a fabricated one; and the 1987 paper has no PMID and is not cached at all, so its
+  claims are attributed to the UniProt record that cites it. The two kinetic datasets on the record
+  (Ref.5 and PMID:17609790) differ by about 500-fold in KM and 15,000-fold in Vmax and must not be
+  combined — that is recorded on the 1987 reference.
+- **The top-level description** was still the template ("UniProt/CARD identify this entry as…",
+  naming the accession), the provenance framing cleaned from seven other files in round 4. It now
+  states the chemistry: adenylyl transfer from ATP to the 6-hydroxyl of streptomycin's streptidine
+  ring, the narrow specificity on both the acceptor and the donor side, the fold and homodimer, and
+  the fact that the gene is chromosomal and confers only low-level resistance.
+
+`just validate BACSU aadK` passes, and `record_section` values were filled by
+`just backfill-record-sections` rather than written by hand.
