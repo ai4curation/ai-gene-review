@@ -27,6 +27,7 @@ prefixes:
 
 imports:
   - linkml:types
+  - evidence
 
 default_prefix: gene_review
 default_range: string
@@ -89,33 +90,6 @@ slots:
     range: string
     description: Summary of the review
     recommended: true
-  supporting_text:
-    range: string
-    description: Supporting text from the publication.
-      This should be exact substrings. Different substrings can be broken up by '...'s. These substrings will be checked against the actual
-      text of the paper. The value must contain verbatim source text, not an empty string or editorial commentary alone.
-      Square brackets may interpolate editorial clarification inside a real quote; bracketed scientific notation from the source remains literal.
-      Omit this optional field when no source quotation is being asserted. For example, you can say
-      '...[CFAP300 shows] transport within cilia is IFT dependent...'
-    implements:
-      - oa:exact
-    recommended: true
-  supporting_text_fulltext:
-    range: string
-    description: Supporting text from the full-text PDF when the full text cannot be committed to the repository.
-      This is an interim solution for cases where we have access to full text but cannot share it publicly.
-      Unlike supporting_text, this field is not validated against cached publication text.
-  full_text_request:
-    range: FullTextRequest
-    inlined: true
-    description: >-
-      A request for someone with the cited publication's full text to check
-      this quote or claim. Whether the full text is available is never stored
-      here: it is worked out from the publications cache entry when a page is
-      rendered or a file is validated. A request is resolved, and never marked
-      so, when its supporting_text exactly matches a signed excerpt, or (for
-      VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
-      Lists and works through requests with `just full-text-requests`.
   evidence_type:
     range: EvidenceType
     description: Source GO evidence code (e.g., IDA, IBA, ISS, TAS), or an explicitly supported ECO identifier when the source supplies no GO shorthand.
@@ -228,12 +202,6 @@ slots:
   negated:
     range: boolean
     description: Whether the term is negated
-  reference_id:
-    range: Reference
-    inlined: false
-    implements:
-      - dcterms:references
-    required: true
   original_reference_id:
     range: Reference
     inlined: false
@@ -319,30 +287,6 @@ slots:
       hand; for non-PMID references (GO_REF, Reactome, file:) it is inferred from the
       identifier. Lets analyses ask, e.g., whether review articles or abstracts alone are
       sufficient to support a given annotation action.
-  reference_section_type:
-    range: ManuscriptSection
-    description: Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')
-    recommended: true
-  record_section:
-    range: string
-    multivalued: true
-    pattern: "^(?:REF|[A-Z]{2}(?::[A-Za-z0-9][A-Za-z0-9 ,/_.()-]*)?)$"
-    description: >-
-      For a quote from a database record (currently a cached UniProt record: a flat
-      file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`),
-      the section(s) of the record the quote comes from,
-      as the line code followed, where the line code has one, by its topic: the
-      comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`),
-      the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR`
-      (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used
-      otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from
-      different sections lists each once, in order. A quote whose text occurs in
-      several sections (a short phrase found in both a keyword and a comment) has
-      no established section and is left without a value. This is the database-record
-      counterpart of `reference_section_type`, which describes manuscript sections.
-      The value is derived from the cited file, so fill it with
-      `just backfill-record-sections` rather than by hand; validation warns when a
-      stated value disagrees with the cited file.
   proposed_new_terms:
     range: ProposedOntologyTerm
     multivalued: true
@@ -1147,92 +1091,12 @@ classes:
           that contradict, overturn, or corroborate the original finding. Each snippet is
           attributed to its explicit reference_id, not the parent finding's publication.
 
-  SupportingTextInReference:
-    description: A supporting text in a reference.
-    slots:
-      - reference_id
-      - supporting_text
-      - supporting_text_fulltext
-      - full_text_request
-      - reference_section_type
-      - record_section
-    slot_usage:
-      full_text_request:
-        description: >-
-          Asks someone with the full text to check a claim. The quote is still
-          checked against the cache, and one that is not found is an error; leave
-          supporting_text out and use claims_to_check instead. If the
-          quote exactly matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT
-          only) validates against cached full text, the request is resolved and
-          validation says it can be removed. A quote
-          read from a PDF that cannot be cached belongs in supporting_text_fulltext.
-
-  FullTextRequest:
-    description: >-
-      A request for someone with access to a publication's full text to check a
-      claim. Shared with the other mechs (mechmaker evidence model). Only the
-      request is stored; availability is worked out from the publications cache,
-      and resolution from whether the quote matches a signed excerpt or (for
-      VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
-    attributes:
-      reason:
-        range: FullTextRequestReason
-        required: true
-        description: What the full text is needed for.
-      note:
-        range: string
-        description: Free-text detail for whoever takes the request on.
-      claims_to_check:
-        range: string
-        multivalued: true
-        description: >-
-          Specific claims that whoever has the full text should check against
-          it. Each listed claim is a target for an excerpt.
-        examples:
-          - value: APEX1 knockdown reduces AP endonuclease activity in nuclear extracts
-          - value: the Fig. 3B localisation is nuclear, not cytoplasmic
-      requested_by:
-        range: string
-        description: Who raised the request (an ORCID, GitHub handle or agent name).
-      status:
-        range: FullTextRequestStatus
-        ifabsent: string(OPEN)
-        description: >-
-          OPEN until someone finds the full text cannot be obtained. Resolved is
-          never stored: it is worked out from validation.
-
   # ============== Module KB Classes ==============
   #
   # Modules are reusable, recursively decomposable biological sketches. They
   # intentionally do not try to be GO-CAMs or exports of gene reviews. They
   # provide a place to bag together functions, processes, locations, variants,
   # and causal/temporal connections with lightweight provenance.
-
-  EvidenceItem:
-    description: >-
-      A lightweight citable source for module-level assertions. The source may
-      be a PMID, DOI, database record, local file, pathway record, issue, or any
-      other citable artifact. A supporting_text is checked word for word against the
-      cached source its source_id names (ai_gene_review.validation.quote_check),
-      using the same matcher as gene reviews. A source with no cached text (GO,
-      PANTHER, ...) can be cited but not quoted.
-    attributes:
-      source_id:
-        range: string
-        required: true
-        description: Identifier for the evidence source, e.g. PMID:123456, DOI:..., Reactome:R-HSA-..., MetaCyc:..., file:...
-      title:
-        range: string
-      statement:
-        range: string
-        description: The assertion this evidence supports in this module.
-      supporting_text:
-        range: string
-        description: Optional quote or excerpt from the evidence source.
-      url:
-        range: string
-      notes:
-        range: string
 
   Descriptor:
     description: >-
@@ -5117,98 +4981,6 @@ enums:
       COMPLETE:
         description: No PENDING annotations and no validation warnings - review is fully complete and validated
 
-  ManuscriptSection:
-    description: |-
-      Sections of a scientific manuscript or publication
-    permissible_values:
-
-      TITLE:
-        description: Title section
-        meaning: IAO:0000305  # document title
-        annotations:
-          order: 1
-
-      ABSTRACT:
-        description: Abstract
-        meaning: IAO:0000315  # abstract
-        annotations:
-          order: 3
-          typical_length: 150-300 words
-
-      KEYWORDS:
-        description: Keywords
-        meaning: IAO:0000630  # keywords section
-        annotations:
-          order: 4
-
-      # Main Text
-      INTRODUCTION:
-        description: Introduction/Background
-        meaning: IAO:0000316  # introduction to a publication about an investigation
-        annotations:
-          order: 5
-          aliases: Background
-
-      LITERATURE_REVIEW:
-        description: Literature review
-        meaning: IAO:0000639  # related work section
-        annotations:
-          order: 6
-          optional: true
-
-      METHODS:
-        description: Methods/Materials and Methods
-        meaning: IAO:0000317  # methods section
-        annotations:
-          order: 7
-          aliases: Materials and Methods, Methodology, Experimental
-
-      RESULTS:
-        description: Results
-        meaning: IAO:0000318  # results section
-        annotations:
-          order: 8
-          aliases: Findings
-
-      DISCUSSION:
-        description: Discussion
-        meaning: IAO:0000319  # discussion section of a publication about an investigation
-        annotations:
-          order: 9
-
-      CONCLUSIONS:
-        description: Conclusions
-        meaning: IAO:0000615  # conclusion section
-        annotations:
-          order: 10
-          aliases: Conclusion
-
-      APPENDICES:
-        description: Appendices
-        meaning: IAO:0000326  # supplementary material to a document
-        annotations:
-          order: 13
-          aliases: Appendix
-
-      SUPPLEMENTARY_MATERIAL:
-        description: Supplementary material
-        meaning: IAO:0000326  # supplementary material to a document
-        annotations:
-          order: 14
-          aliases: Supporting Information, Supplemental Data
-          location: often online-only
-
-      DATABASE_ENTRY:
-        description: Database entry
-        annotations:
-          order: 15
-
-      OTHER:
-        description: Other main text section
-        annotations:
-          catch_all: true
-
-
   # ============== Rule Review Enums ==============
 
   RuleTypeEnum:
@@ -5855,31 +5627,6 @@ enums:
         description: Background or contextual only (e.g. family/pathway reviews, methods, or a passing mention)
       NONE:
         description: Not relevant to this gene's function (a candidate for removal from the references)
-
-  FullTextRequestReason:
-    description: Why a claim needs someone with the full text.
-    permissible_values:
-      VERIFY_SNIPPET_IN_CONTEXT:
-        description: >-
-          The quote is believed to come from the full text, which the repository
-          does not hold; check it there, in context.
-      FIND_SUPPORT:
-        description: >-
-          The claim needs a supporting quote from the full text, for example
-          because the current quote is not in the paper.
-      CHECK_FIGURES_TABLES:
-        description: The claim rests on figures, tables or supplementary data.
-
-  FullTextRequestStatus:
-    description: >-
-      Stored states of a full-text request. Resolved is never stored: a request
-      is resolved when its quote exactly matches a signed excerpt, or (for
-      VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
-    permissible_values:
-      OPEN:
-        description: Not yet resolved; tools may keep trying to obtain the full text.
-      UNOBTAINABLE:
-        description: Someone tried and could not obtain the full text; tools stop retrying.
 
   ReferenceCorrectnessEnum:
     description: >-

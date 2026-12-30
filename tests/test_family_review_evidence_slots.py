@@ -22,8 +22,9 @@ def test_claim_classes_have_supported_by(class_name):
     assert "supported_by" in sv.class_slots(class_name), class_name
 
 
-def test_supported_by_is_a_list_of_supporting_text():
+def test_supported_by_is_a_list_of_quotes():
     sv = SchemaView(str(SCHEMA))
     slot = sv.induced_slot("supported_by", "NodeAssessment")
-    assert slot.range == "SupportingText"
+    assert slot.range == "QuotedText"
+    assert sv.induced_slot("supporting_text", "QuotedText").required
     assert slot.multivalued
