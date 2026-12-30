@@ -132,7 +132,7 @@ module to the respiratory module.
 RAS2 is a GTPase whose core role is Ras signal transduction through
 adenylate cyclase and PKA, with separate morphogenetic roles. TOR1 is the
 TORC1 kinase. RIM15 is the kinase activated when these signals fall: [source: PMID:23273919 "attenuation of signaling by these kinases following nitrogen and/or carbon limitation activates the protein kinase Rim15, which orchestrates the initiation of a reversible cellular quiescence program to ensure normal chronological life span"]. A general statement that Tor1, Sch9 and Ras2 deficiency
-[source: PMID:27922823 "promotes lifespan extension"] is in [PMID:27922823]. **These cited links are to
+"promotes lifespan extension" is in [PMID:27922823]. **These cited links are to
 chronological lifespan or are not specific to replicative lifespan**; the gene
 reviews do not annotate lifespan processes, and RIM15's G1-to-G0 and autophagy
 roles were kept as its core processes.

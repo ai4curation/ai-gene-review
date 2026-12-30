@@ -235,7 +235,7 @@ something that happens only where a synthetic vitamer has been supplied.
   [PMID:17307853]. The authors note that the true physiological substrate may be
   a related molecule.
 - The purified AbgAB enzyme barely touches folic acid: [source: PMID:20190044 "Folic acid and a variety of dipeptides served as poor substrates of PGH"]. The
-  *E. coli* selection that first found abgT was a selection for growth [source: PMID:9829935 "on folic acid"], and [source: PMID:9829935 "Supplementation was shown to be due to p-aminobenzoyl-glutamate present as a breakdown product in commercial folic acid preparations"], a cautionary case for folic-acid-based assays.
+  *E. coli* selection that first found abgT was a selection for growth "on folic acid", and [source: PMID:9829935 "Supplementation was shown to be due to p-aminobenzoyl-glutamate present as a breakdown product in commercial folic acid preparations"], a cautionary case for folic-acid-based assays.
 - The PTHR30575 root node (PTN000778600) carries GO:0046657 and GO:0071713
   seeded by AbgA/AbgB, and also a dipeptidase IBD seeded only by mammalian
   PM20D2, a β-alanyl-lysine dipeptidase [PMID:24891507]. PAINT blocks the folate

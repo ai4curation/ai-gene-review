@@ -163,7 +163,7 @@ existing review).
 - **What GO says now — and this is the interesting part:** GOA has already sided against the
   channel. `GO:0005216` monoatomic ion channel activity appears three times, every one of them
   **`NOT|enables`**: IMP from PMID:34374645 (*"TMEM120A is a coenzyme A-binding membrane protein
-  with structural similarities to ELO..."*, eLife 2021), IDA from PMID:34409941 (*[source: PMID:34409941 "TMEM120A contains a specific coenzyme A-binding site and **might not mediate poking- or stretch-induced channel activities**"]*, eLife 2021) and IDA from PMID:34465718 (Cell Discov
+  with structural similarities to ELO..."*, eLife 2021), IDA from PMID:34409941 (*"TMEM120A contains a specific coenzyme A-binding site and might not mediate poking- or stretch-induced channel activities" (PMID:34409941)*, eLife 2021) and IDA from PMID:34465718 (Cell Discov
   2021 cryo-EM). `GO:0120225` coenzyme A binding is positively annotated, IDA from
   PMID:34374645.
 - **The residual problem:** one positive `enables GO:0005216` **ISS** survives, projected from
@@ -210,7 +210,7 @@ This is the cleanest three-way conflict found, and GOA encodes it directly.
   counterions (non-selective). The second demotes Na+ rather than refuting it. Against both,
   PMID:28130126 mapped distinct Na+- and Li+-selective residues in the NCLX transport site by
   mutagenesis — positive functional evidence the structural "no Na+ sites" argument has to answer.
-- **The field has noticed:** *[source: PMID:41061666 "Mitochondrial sodium-calcium exchange — Can TMEM65 do it alone?"]*
+- **The field has noticed:** *"Mitochondrial sodium-calcium exchange — Can TMEM65 do it alone?" (PMID:41061666)*
   (PMID:41061666, *Cell Metab* 2025, [DOI](https://doi.org/10.1016/j.cmet.2025.09.005)).
 - **What GO says now:** the contradiction is recorded verbatim. On **TMEM65**, `GO:0005432`
   calcium:sodium antiporter activity appears **twice**: `enables`/IDA citing PMID:40691517
@@ -347,7 +347,7 @@ Not a literature controversy so much as an internal inconsistency the controvers
 - The repo review (1443 lines, no PENDING) states in its `description` that SLC7A11 has
   *"novel lysosomal proton channel activity"* (line 17) and repeats it at line 152.
 - The verbatim `supporting_text` it quotes from the same source says something materially
-  weaker: SLC7A11 *[source: PMID:40280132 "mediates a slow lysosomal H+ leak **through downward flux of cystine and glutamate**"]* (PMID:40280132, *Cell* 2025, [DOI](https://doi.org/10.1016/j.cell.2025.04.004)).
+  weaker: SLC7A11 *[source: PMID:40280132 "mediates a slow lysosomal H+ leak through downward flux of cystine and glutamate"]* (PMID:40280132, *Cell* 2025, [DOI](https://doi.org/10.1016/j.cell.2025.04.004)).
   That is antiport-coupled H⁺ movement, not channel activity.
 - The distinction matters more now that PMID:41134537 argues the native lysosomal H⁺ leak is
   ~0.02 fA and unlikely to be channel-mediated at all.

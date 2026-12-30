@@ -953,10 +953,12 @@ that copy with the quote.
 **Quotes in markdown.** In project pages and gene notes, write a quote as
 `[source: PMID:12345 "exact words"]`: on one line, with no double quote inside the excerpt
 (leave out a passage with `...`). This is the marker linkml-reference-validator uses for
-markdown reports. `just validate-quotes` checks every marker in `projects/**/*.md`, and there
-the older `[PMID:12345 "words"]` form is an error. Quoted text without a marker is not
-checked, so mark every sentence you quote from a paper, and keep your own emphasis outside it. Gene notes still hold many quotes in the
-older form and are not checked yet.
+markdown reports. `just validate-quotes` checks every marker in `projects/**/*.md`, and
+there the older `[PMID:12345 "words"]` form is an error. Quoted text without a marker is not
+checked, so mark every sentence you quote from a paper. The check cannot see two mistakes:
+your own emphasis inside the quote (keep it outside), and a title that matches only because
+the cited paper lists it in its references. Write a title as `"Title" (PMID:12345)`. Gene
+notes still hold many quotes in the older form and are not checked yet.
 
 **Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against

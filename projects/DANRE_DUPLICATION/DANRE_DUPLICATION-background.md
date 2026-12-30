@@ -275,7 +275,7 @@ lineages separated, but partly differently in each lineage:
 
 **fabp1a/fabp1b (and fabp10).** Hierarchical subfunctionalization:
 
-- [source: PMID:16857010 "genes imply a hierarchical subfunctionalization that may account for the"]
+- [source: PMID:16857010 "genes imply a hierarchical subfunctionalization that may account for the retention of both the duplicated fabp1a and fabp1b genes, and the fabp10 gene in the zebrafish genome."]
 
 ### Subfunctionalization followed by neofunctionalization
 

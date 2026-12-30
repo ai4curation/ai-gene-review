@@ -73,16 +73,17 @@ def malformed_markers(text: str) -> List[str]:
         if m.start() in good:
             continue
         bare = _NO_QUOTE.match(body, m.start())
-        problems.append(
-            (
-                m.start(),
+        if bare:
+            problem = (
                 "this marker has no quote; add the exact words, or cite the source "
                 f"as [{bare.group(1)}]"
-                if bare
-                else 'write the marker on one line, as [source: ID "exact words"], '
-                "with no double quote inside the excerpt",
             )
-        )
+        else:
+            problem = (
+                'write the marker on one line, as [source: ID "exact words"], '
+                "with no double quote inside the excerpt"
+            )
+        problems.append((m.start(), problem))
     for m in _OLD_FORM.finditer(body):
         source = m.group()[1:-1].split()[0].rstrip(",;")
         problems.append(
