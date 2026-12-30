@@ -45,7 +45,7 @@ drives export; Sid2 phosphorylation drives cortical removal).
 - [PMID:9852154 "Plo1p is required for Mid1p to exit the nucleus and form a ring"] ; [PMID:9852154 "Genetic and two-hybrid analyses suggest that Plo1p and Mid1p act in a common pathway"]. Cdk1 phosphorylates Mid1 T517 to create a polo-box binding site (per 31243991 introduction).
 
 ### Sid2 phosphorylation / cortical removal
-- [PMID:30853434 "the terminal SIN kinase, Sid2, phosphorylates Mid1 to drive its removal from the cortex at CR constriction onset."]
+- [source: PMID:30853434 "the terminal SIN kinase, Sid2 [6], phosphorylates Mid1 to drive its removal from the cortex at CR constriction onset."]
 - [PMID:30853434 IPI interactors PomBase:SPAC31A2.16 and PomBase:SPAC57A10.02 (Sid2/Mob1 NDR complex).]
 
 ### Localization (CC)

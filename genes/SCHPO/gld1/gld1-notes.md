@@ -1,9 +1,9 @@
 # gld1 (SPAC13F5.03c, UniProt O13702) notes
 
 ## Identity
-- Glycerol dehydrogenase 1, EC 1.1.1.6, iron-containing alcohol dehydrogenase (GldA-type) family [UniProt:O13702 "Belongs to the iron-containing alcohol dehydrogenase"].
-- Reaction: glycerol + NAD+ = dihydroxyacetone + NADH + H+ (RHEA:13769) [UniProt:O13702 "Reaction=glycerol + NAD(+) = dihydroxyacetone + NADH + H(+);"].
-- Zn2+ cofactor from a 1.9 A crystal structure [UniProt:O13702 "Note=Binds 1 zinc ion per subunit."].
+- Glycerol dehydrogenase 1, EC 1.1.1.6, iron-containing alcohol dehydrogenase (GldA-type) family [source: file:SCHPO/gld1/gld1-uniprot.txt "Belongs to the iron-containing alcohol dehydrogenase"].
+- Reaction: glycerol + NAD+ = dihydroxyacetone + NADH + H+ (RHEA:13769) [source: file:SCHPO/gld1/gld1-uniprot.txt "Reaction=glycerol + NAD(+) = dihydroxyacetone + NADH + H(+);"].
+- Zn2+ cofactor from a 1.9 A crystal structure [source: file:SCHPO/gld1/gld1-uniprot.txt "Note=Binds 1 zinc ion per subunit."].
 - PANTHER PTHR43616:SF5 (GLYCEROL DEHYDROGENASE 1). No S. cerevisiae ortholog: the budding-yeast glycerol dehydrogenase step is
   carried out by the unrelated aldo-keto reductase GCY1 (NADP-dependent) [PMID:20396879 "No equivalent of S. cerevisiae Gcy1/glycerol dehydrogenase has been identified in S. pombe."].
 
@@ -19,7 +19,7 @@
 - Glucose-repressed, derepressed in scr1 and tup12 mutants [PMID:20396879 "We found that gld1 (+) was regulated by glucose repression"].
 
 ## Localization: unresolved
-- UniProt subcellular location = Mitochondrion from the ORFeome YFP screen [UniProt:O13702 "SUBCELLULAR LOCATION: Mitochondrion"].
+- UniProt subcellular location = Mitochondrion from the ORFeome YFP screen [source: file:SCHPO/gld1/gld1-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"].
 - PomBase instead asserts is_active_in cytosol by IC (GO_REF:0000111, from the ISS to bacterial GldA), and the PomBase GO-CAM
   gomodel:6796b94c00004743 places gld1 GO:0008888 in cytosol.
 - Sequence check done during this review (python on the UniProt sequence): residues 1-45

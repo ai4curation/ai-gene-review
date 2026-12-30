@@ -1,6 +1,6 @@
 # PUT1 (YLR142W, P09368) notes
 
-- Mitochondrial FAD-dependent proline dehydrogenase (proline oxidase, EC 1.5.5.2), first step of proline degradation to glutamate (with PUT2) [UniProt:P09368 "Converts proline to delta-1-pyrroline-5-carboxylate."].
+- Mitochondrial FAD-dependent proline dehydrogenase (proline oxidase, EC 1.5.5.2), first step of proline degradation to glutamate (with PUT2) [source: file:yeast/PUT1/PUT1-uniprot.txt "Converts proline to delta-1-pyrroline-5-carboxylate."].
 - put1 mutants lack proline oxidase and cannot use proline as N source; induced by proline [PMID:387737 "Mutants in put1 are deficient in proline oxidase"].
 - Mitochondrial import signal; lacZ fusions mitochondrial [PMID:3125423 "two PUT1-lacZ gene fusions were constructed that produced mitochondrially localized beta-galactosidase in vivo"]. Mitochondrial proteomes [PMID:14576278; PMID:16823961].
 - Purified recombinant Put1p: bound flavin, Km 36 mM proline, uses CoQ1 as acceptor [PMID:20450881 "Put1p also exhibited high activity using ubiquinone-1 (CoQ(1)) as an electron acceptor"]. Electrons pass to the respiratory quinone pool; ETF not required [PMID:20450881 "demonstrating that ETF is not required for proline utilization in yeast"].

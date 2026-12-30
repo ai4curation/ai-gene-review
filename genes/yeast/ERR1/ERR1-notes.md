@@ -44,11 +44,7 @@ could do so, and I have found no such ERR1-specific functional study. Any functi
 claim from the literature (or from IBA/ISA propagation) is really a claim about the
 ERR family, not ERR1 uniquely.
 
-Foundational reference: Pryde, Huckle & Louis 1995 [PMID:7785338, "The first of
-these shows 61%\nand 60% DNA sequence identity to Enolases 1 and 2 respectively. The
-Enolase-like\nsequence appears to be species specific, with three copies being found
-in all\nstrains of S. cerevisiae studied. The location of the three copies is the same\nfor
-all strains."]. Note: this reference is **abstract-only** in our cache
+Foundational reference: Pryde, Huckle & Louis 1995 [source: PMID:7785338 "The first of these shows 61% and 60% DNA sequence identity to Enolases 1 and 2 respectively. The Enolase-like sequence appears to be species specific, with three copies being found in all strains of S. cerevisiae studied. The location of the three copies is the same for all strains."]. Note: this reference is **abstract-only** in our cache
 (`full_text_available: false`) and reports DNA (not protein) identity and genomic
 location — it does NOT assay enzymatic activity.
 

@@ -28,9 +28,9 @@ Key findings for Wsc1:
 3. Overexpression activates cell wall biosynthesis [PMID:23907979 "its overexpression activated cell wall biosynthesis"]
 4. Single deletion (wsc1-delta) is viable but double deletion with mtl2 is lethal [PMID:23907979 "Each gene could be deleted individually without affecting viability, but the deletion of both was lethal"]
 5. Rescued by overexpression of Rho1 or its GEFs [PMID:23907979 "this phenotype was rescued by overexpression of the genes encoding either Rho1p or its GDP/GTP exchange factors (GEFs)"]
-6. wsc1-delta shows low Rho1p-GTP under cell wall stress [PMID:23907979 "wsc1-delta and mtl2-delta cells showed a low level of Rho1p-GTP under cell wall stress"]
+6. wsc1-delta shows low Rho1p-GTP under cell wall stress [source: PMID:23907979 "and mtl2Δ cells showed a low level of Rho1p-GTP under cell wall stress."]
 7. Two separate signaling branches: Wsc1->Rgf2->Rho1->glucan synthase (GS); Mtl2->Rho1->Pck1 [PMID:23907979 "signaling from Wsc1p and Rgf2p through Rho1p to activate glucan synthase (GS)"]
-8. CRITICAL: MAPK Pmk1p pathway remains active in wsc1-delta, meaning Wsc1 acts INDEPENDENTLY of the canonical CWI MAPK pathway [PMID:23907979 "signaling through the mitogen-activated protein kinase (MAPK) Pmk1p remained active in mtl2-delta and wsc1-delta disruptants exposed to cell wall stress"]
+8. CRITICAL: MAPK Pmk1p pathway remains active in wsc1-delta, meaning Wsc1 acts INDEPENDENTLY of the canonical CWI MAPK pathway [source: PMID:23907979 "signaling through the mitogen-activated protein kinase (MAPK) Pmk1p remained active in mtl2Δ and wsc1Δ disruptants exposed to cell wall stress"]
 
 ### PMID:34666001 - Neeli-Venkata et al. 2021 (Dev Cell)
 "Detection of surface forces by the cell-wall mechanosensor Wsc1 in yeast."

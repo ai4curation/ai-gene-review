@@ -1,6 +1,6 @@
 # CAB4 (YGR277C, P53332) notes
 
-- Eukaryotic CoaD-family PPAT, single domain [UniProt:P53332 "Belongs to the eukaryotic CoaD family."; InterPro IPR004821 only]
+- Eukaryotic CoaD-family PPAT, single domain [source: file:yeast/CAB4/CAB4-uniprot.txt "Belongs to the eukaryotic CoaD family."] (InterPro IPR004821 only)
 - Complemented by E. coli coaD [PMID:19266201 "Null mutants could be complemented by their bacterial counterparts coaBC, coaD and coaE, respectively."]
 - Human ortholog domain = PPAT half of COASY [PMID:11923312 "Using comparative genomics, we have identified human genes encoding the last four enzymatic steps in CoA biosynthesis"]
 - CoA-SPC member [PMID:23789928]

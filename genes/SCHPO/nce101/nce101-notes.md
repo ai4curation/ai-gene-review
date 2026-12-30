@@ -64,15 +64,12 @@ protein; the ~30-residue post-TM segment is short and enriched in basic/charged 
   expressed in yeast; a **multicopy cDNA library** screen looked for clones whose
   overexpression modulated non-classical export of galectin-1.
 - NCE1 = "clone07"; NCE2 = "clone17":
-  [PMID:8655575 "We have named the clone07 and clone17 genes NCE1 and NCE2 (nonclassical
-  _export), respectively."]
-- NCE1 encodes a small protein: [PMID:8655575 "The NCE1 cDNA encodes a 53-amino"] (53 aa
+  [PMID:8655575; quoted from the paper, not in our copy: We have named the clone07 and clone17 genes NCE1 and NCE2 (nonclassical _export), respectively.]
+- NCE1 encodes a small protein: [PMID:8655575; quoted from the paper, not in our copy: The NCE1 cDNA encodes a 53-amino] (53 aa
   in S. cerevisiae). It was "one of four novel proteins smaller than 100 amino acids
   identified in this screen."
 - **Crucial ambiguity of function** — the paper explicitly does NOT resolve whether NCE1
-  is machinery or cargo: [PMID:8655575 "The small NCE1 gene product may be part of the
-  export machinery, or, along with the other low molecular weight proteins identified in
-  the screen, may also be a substrate for nonclassical export."]
+  is machinery or cargo: [PMID:8655575; quoted from the paper, not in our copy: The small NCE1 gene product may be part of the export machinery, or, along with the other low molecular weight proteins identified in the screen, may also be a substrate for nonclassical export.]
   This is the exact hedge preserved in the UniProt FUNCTION line.
 - The paper's **mechanistic/genetic characterization (transmembrane topology model, null
   allele, essentiality, suppression of ste6Δ) is done on NCE2, not NCE1.** NCE2 is the

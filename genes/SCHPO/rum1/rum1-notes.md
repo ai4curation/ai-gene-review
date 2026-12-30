@@ -60,10 +60,10 @@
 
 ### Pheromone- and starvation-induced G1 arrest, mating
 
-- [PMID:9614176 "Here we show that rum1 + is required for this pheromone-induced G1 arrest."]
+- [source: PMID:9614176 "Here we show that rum1 + is required for this pheromone-induced G 1 arrest."]
 - [PMID:9614176 "rum1p is required to maintain this G 1 arrest and specifically inhibits the cdc13p-cdc2p kinase"]
 - Not confined to pheromone: [PMID:9614176 "the rum1 function is not confined to pheromone response, being required in other situations with a prolonged G 1 phase, such as the extended G 1 in a wee1–50 mutant or after nitrogen starvation"]
-- rum1 null cells are sterile because they cannot arrest in G1: [PMID:9614176 "mutants such as rum1 Δ and nuc2–663 that fail to arrest in G1 under mating conditions are sterile"].
+- rum1 null cells are sterile because they cannot arrest in G1: [source: PMID:9614176 "mutants such as rum1 Δ and nuc2–663 that fail to arrest in G 1 under mating conditions are sterile"].
 - Nutrient coupling via mRNA stability (UniProt INDUCTION, PMID:14653990, not cached).
 
 ### Regulation of Rum1 itself (substrate side)

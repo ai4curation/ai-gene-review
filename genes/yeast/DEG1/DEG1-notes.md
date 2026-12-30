@@ -8,7 +8,7 @@
 **Species:** Saccharomyces cerevisiae (strain ATCC 204508 / S288c)  
 **UniProt ID:** P31115  
 
-DEG1 encodes the third characterized tRNA:pseudouridine synthase (Pus3p) in yeast, responsible for the formation of pseudouridine at positions 38 and 39 in the anticodon loop of transfer RNAs [PMID:9430663 "Lecointe et al., 1998, J Biol Chem - Characterization of yeast protein Deg1 as pseudouridine synthase (Pus3) catalyzing the formation of psi 38 and psi 39 in tRNA anticodon loop"].
+DEG1 encodes the third characterized tRNA:pseudouridine synthase (Pus3p) in yeast, responsible for the formation of pseudouridine at positions 38 and 39 in the anticodon loop of transfer RNAs [PMID:9430663; quoted from the paper, not in our copy: Lecointe et al., 1998, J Biol Chem - Characterization of yeast protein Deg1 as pseudouridine synthase (Pus3) catalyzing the formation of psi 38 and psi 39 in tRNA anticodon loop].
 
 ## Molecular Function
 
@@ -76,7 +76,7 @@ DEG1/Pus3p displays **dual localization** [PMID:9430663 "Deg1p localizes both in
 - Could be involved in mRNA pseudouridylation
 
 ### Mitochondrial Activity
-While direct mitochondrial localization remains uncertain, DEG1/Pus3p clearly modifies mitochondrial tRNAs [PMID:9430663 "lacking pseudouridines at position 38 or 39 in cytoplasmic tRNAGly and in mitochondrial tRNAArg present in DEG1-disrupted yeast strain"], suggesting either:
+While direct mitochondrial localization remains uncertain, DEG1/Pus3p clearly modifies mitochondrial tRNAs [PMID:9430663; quoted from the paper, not in our copy: lacking pseudouridines at position 38 or 39 in cytoplasmic tRNAGly and in mitochondrial tRNAArg present in DEG1-disrupted yeast strain], suggesting either:
 - Import of the protein into mitochondria
 - Modification of mitochondrial tRNAs before their import
 - A separate mitochondrial pool of the enzyme

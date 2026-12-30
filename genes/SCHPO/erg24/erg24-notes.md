@@ -4,7 +4,7 @@ Module: `ergosterol_biosynthesis` (Delta14-sterol reductase); S. cerevisiae orth
 
 ## Evidence
 - Cloned as C-14 sterol reductase homolog [PMID:7698661 "The Schizosaccharomyces pombe (Sp) erg24 cDNA, encoding C-14 sterol reductase"]; family includes ERG4 and lamin B receptor.
-- Reaction [UniProt:Q09195 "Reaction=4,4-dimethyl-5alpha-cholesta-8,24-dien-3beta-ol + NADP(+) ="]; all activity evidence is by similarity.
+- Reaction [source: file:SCHPO/erg24/erg24-uniprot.txt "Reaction=4,4-dimethyl-5alpha-cholesta-8,24-dien-3beta-ol + NADP(+) ="]; all activity evidence is by similarity.
 
 ## Curation decisions
 - Generic membrane and CH-CH oxidoreductase IEA MODIFY to specific terms; NADP binding ISS non-core.

@@ -26,7 +26,7 @@ Cdc13 is the major mitotic B-type cyclin of fission yeast, the regulatory partne
 [PMID:12419251 "the mitotic B type cyclin Cdc13/Cdc2 kinase associates with replication origins in vivo. This association is dependent on the origin recognition complex (ORC) ... ORC bound mitotic Cyclin B/Cdc2 kinase imposes the dependency of S phase on an intervening mitosis"]
 
 ## DNA damage checkpoint / recombinational repair in G2
-[PMID:12023299 "the major Schizosaccharomyces pombe CDK, Cdc2-cyclin B, influences recombinational repair of radiation-induced DSBs during the G(2) phase at two distinct stages ... This effect of Cdc2-cyclin B kinase on Top3 function is mediated by the BRCT-domain-containing checkpoint protein Crb2, thus linking checkpoint proteins directly with recombinational repair in G2."]
+[PMID:12023299; quoted from the paper, not in our copy: the major Schizosaccharomyces pombe CDK, Cdc2-cyclin B, influences recombinational repair of radiation-induced DSBs during the G(2) phase at two distinct stages ... This effect of Cdc2-cyclin B kinase on Top3 function is mediated by the BRCT-domain-containing checkpoint protein Crb2, thus linking checkpoint proteins directly with recombinational repair in G2.]
 
 ## Chromosome bi-orientation
 - CPC/Survivin phosphorylation: [PMID:20739936 "we identified Cdk1 (also known as Cdc2)-cyclin-B-dependent phosphorylation of Survivin ... a key role of Cdk1-cyclin B in chromosome bi-orientation."]

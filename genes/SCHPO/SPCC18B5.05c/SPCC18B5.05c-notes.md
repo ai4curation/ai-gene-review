@@ -4,7 +4,7 @@ Fetch check: `just fetch-gene SCHPO SPCC18B5.05c` fetched `AC   Q9USL6;` (YJK5_S
 PomBase API (2026-10-06): no gene name assigned (name = None); product "phosphomethylpyrimidine kinase"; characterisation "biological role inferred"; deletion viable. Folder name kept as the systematic ID.
 
 ## Sequence-based evidence
-- Single-domain ThiD-family kinase (Pfam Phos_pyr_kin, IPR004399), no C-terminal TenA/thiaminase-II domain - the architecture of bacterial ThiD rather than of the fused S. cerevisiae Thi20/21/22 or S. pombe thi20/thi201 [UniProt:Q9USL6 "CC   -!- SIMILARITY: Belongs to the ThiD family."].
+- Single-domain ThiD-family kinase (Pfam Phos_pyr_kin, IPR004399), no C-terminal TenA/thiaminase-II domain - the architecture of bacterial ThiD rather than of the fused S. cerevisiae Thi20/21/22 or S. pombe thi20/thi201 [source: file:SCHPO/SPCC18B5.05c/SPCC18B5.05c-uniprot.txt "CC -!- SIMILARITY: Belongs to the ThiD family."].
 - HMP binding site annotated at residue 54 [UniProt:Q9USL6].
 - EC 2.7.1.49 / 2.7.4.7 given with ECO:0000305 (curator inference) and function by similarity to S. cerevisiae THI21 [UniProt:Q9USL6].
 - PANTHER PTHR20858:SF20 ("...KINASE C18B5.05C-RELATED"), a subfamily distinct from both thi20 (SF22) and thi201/THI20/21/22 (SF17).

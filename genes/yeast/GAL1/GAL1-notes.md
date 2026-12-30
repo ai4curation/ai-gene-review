@@ -1,7 +1,7 @@
 # GAL1 (YBR020W, P04385) notes
 
 ## Activity
-- Galactokinase EC 2.7.1.6 [UniProt:P04385 "Reaction=alpha-D-galactose + ATP = alpha-D-galactose 1-phosphate + ADP"]; GHMP kinase family, GalK subfamily [UniProt:P04385 "Belongs to the GHMP kinase family. GalK subfamily."].
+- Galactokinase EC 2.7.1.6 [source: file:yeast/GAL1/GAL1-uniprot.txt "Reaction=alpha-D-galactose + ATP = alpha-D-galactose 1-phosphate + ADP"]; GHMP kinase family, GalK subfamily [source: file:yeast/GAL1/GAL1-uniprot.txt "Belongs to the GHMP kinase family. GalK subfamily."].
 - Purified to homogeneity from induced cells; monomer of 58 kDa; highly galactose-specific [PMID:14144 "The enzyme is highly specific for galactose since galactokinase did not appear to phosphorylate any of the other sugars tested at a rate greater than 0.5% of the rate of galactose phosphorylation."].
 - Kinetics: compulsory ordered ternary-complex mechanism [PMID:12106903 "Galactose-1-phosphate, a product of the reaction, is a mixed inhibitor both with respect to galactose and to ATP suggesting that the reaction proceeds via a compulsory, ordered, ternary complex mechanism."].
 - First step of galactose catabolism [PMID:12106903 "Galactokinase (EC 2.7.1.6) catalyses the first step in the catabolism of galactose."].

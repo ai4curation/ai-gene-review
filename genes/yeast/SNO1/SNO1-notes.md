@@ -1,6 +1,6 @@
 # SNO1 (YMR095C, UniProt Q03144) – review notes
 
-- PdxT/SNO class-I glutamine amidotransferase glutaminase subunit; UniProt function is by similarity [UniProt:Q03144 "Catalyzes the hydrolysis of glutamine to glutamate and"].
+- PdxT/SNO class-I glutamine amidotransferase glutaminase subunit; UniProt function is by similarity [source: file:yeast/SNO1/SNO1-uniprot.txt "Catalyzes the hydrolysis of glutamine to glutamate and"].
 - Co-expressed with Snz1 forms a glutaminase-active complex; Sno1 alone barely active [PMID:14764090 "the complex of Sno1p and Snz1p is a glutamine amidotransferase with the former serving as the glutaminase, although the activity was barely detectable with Sno1p alone"] -> contributes_to glutaminase activity is correct.
 - In vivo: [PMID:30498136 "This result suggested that SNO1 was required for optimal PLP synthesis"]; [PMID:12271461 "SNZ1 and SNO1 were both required for growth in certain conditions"].
 - Cytoplasmic in the GFP collection (PMID:14562095).

@@ -6,7 +6,7 @@
 - Second S. pombe ASL paralog: arg41 (SPBC1539.03c, UniProt P50514, UniProt gene name "argx").
 
 ## Function
-- [UniProt:P40369 "Reaction=2-(N(omega)-L-arginino)succinate = fumarate + L-arginine;"] evidence ECO:0000305 from PMID:1868575.
+- [source: file:SCHPO/arg7/arg7-uniprot.txt "Reaction=2-(N(omega)-L-arginino)succinate = fumarate + L-arginine;"] evidence ECO:0000305 from PMID:1868575.
 - PMID:1868575 (abstract only): gene sequenced, expressed in S. cerevisiae; C-terminal 66-aa deletion retains some activity [PMID:1868575 "Additionally, a deletion removing 66"]. PomBase IMP for ASL activity and arginine biosynthesis from this paper (presumably complementation of a S. cerevisiae arg4 mutant; full text not available).
 - Deletion-library screen: arg7 deletion was NOT recovered as an arginine auxotroph, whereas arg41 deletion was [PMID:32896087 "arg7 is one of two argininosuccinate lyases (with deletion of the other one, arg41, showing arginine auxotrophy)"]. This suggests arg41 carries most in vivo ASL flux, or that arg7 is redundant; it conflicts with the classical naming of arg7 as an arginine-requiring locus — worth checking.
 

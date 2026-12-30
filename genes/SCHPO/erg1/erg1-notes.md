@@ -3,7 +3,7 @@
 Module: `ergosterol_biosynthesis` (squalene epoxidase); S. cerevisiae ortholog ERG1 (P32476). Fetch verified: Q9C1W3.
 
 ## Evidence
-- Reaction squalene + O2 + reduced CPR -> (S)-2,3-epoxysqualene; FAD cofactor [UniProt:Q9C1W3 "Reaction=squalene + reduced [NADPH--hemoprotein reductase] + O2 = (S)-"].
+- Reaction squalene + O2 + reduced CPR -> (S)-2,3-epoxysqualene; FAD cofactor [source: file:SCHPO/erg1/erg1-uniprot.txt "Reaction=squalene + reduced [NADPH--hemoprotein reductase] + O2 = (S)-"].
 - Inhibition of Erg1 (terbinafine) causes squalene accumulation [PMID:33223513 "Moreover, inhibition of Erg1 leads to the intracellular accumulation of squalene, a toxic metabolite that leads to rapid cell death"]; UniProt disruption phenotype: squalene accumulation.
 - Takami et al. quantified fission-yeast squalene and ergosterol by LC-MS/MS after terbinafine treatment, directly tying Erg1 inhibition to squalene accumulation and ergosterol-pathway flux [PMID:23145048 "terbinafine significantly decreased lanosterol level and increased squalene level in wild-type cells"].
 - Anaerobic induction is Sre1-independent [PMID:16537923 "Importantly, erg1 + , the first oxygen-requiring step in the pathway, was induced anaerobically but was Sre1p independent."] - contradicts UniProt INDUCTION text ("up-regulated via ... sre1").

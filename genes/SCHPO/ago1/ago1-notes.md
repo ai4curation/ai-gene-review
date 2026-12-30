@@ -28,7 +28,7 @@ Slicing converts double-stranded siRNA to single-stranded (passenger strand clea
 ## siRNA / ssRNA binding
 
 GO:0035197 siRNA binding, GO:0003727 ssRNA binding — IDA from multiple papers (24095277, 17512405, 28541282). Ago1 binds 22-nt siRNAs; F276A reduces siRNA association.
-[PMID:17310250 (FT) F276 "Decreased association with siRNAs."]
+[PMID:17310250, (FT) F276; quoted from the paper, not in our copy: Decreased association with siRNAs.]
 
 ## priRNA / siRNA 3'-end processing & adaptor activity (Triman)
 
@@ -68,7 +68,7 @@ GO:0035197 siRNA binding, GO:0003727 ssRNA binding — IDA from multiple papers 
 
 ## RITS assembly checkpoint & GW proteins
 
-[PMID:25730778 "loading of small RNAs onto Argonaute is a checkpoint for Argonaute's association with conserved GW-protein components of silencing complexes... the Argonaute small interfering RNA chaperone (ARC) complex mediates loading of small RNAs onto Ago1... deletion of its subunits, or mutations in Ago1 that prevent small-RNA loading, abolish the assembly of the GW protein-containing RITS complex."] — Ago1-Tas3 interaction; ARC loads siRNA before RITS assembly.
+[source: PMID:25730778 "loading of small RNAs onto Argonaute is a checkpoint for Argonaute's association with conserved GW-protein components of silencing complexes... the Argonaute small interfering RNA chaperone (ARC) complex mediates loading of small RNAs onto Ago1... deletion of its subunits, or mutations in Ago1 that"] — Ago1-Tas3 interaction; ARC loads siRNA before RITS assembly.
 
 [PMID:17891150 "a repetitive motif within Tas3, termed the 'Argonaute hook'... binds Ago proteins through their PIWI domains in vitro and in vivo... a PIWI domain pocket that binds the 5' end of the short interfering RNA guide strand is required for direct binding of the Ago hook."] — Ago1-Tas3 interaction via PIWI domain.
 

@@ -2,7 +2,7 @@
 
 ## Identity
 - UniProt gene name is "argx" (ARLZ_SCHPO); PomBase name arg41. Fetched with `-u P50514`.
-- [UniProt:P50514 "RecName: Full=Probable argininosuccinate lyase;"]; ortholog of S. cerevisiae ARG4. Paralog arg7 (SPBC1773.14).
+- [source: file:SCHPO/arg41/arg41-uniprot.txt "RecName: Full=Probable argininosuccinate lyase;"]; ortholog of S. cerevisiae ARG4. Paralog arg7 (SPBC1773.14).
 
 ## Evidence
 - [PMID:32896087 "arg7 is one of two argininosuccinate lyases (with deletion of the other one, arg41, showing arginine auxotrophy)"] -> arg41 is the paralog needed for prototrophy.

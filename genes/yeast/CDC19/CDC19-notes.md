@@ -1,8 +1,8 @@
 # CDC19 / PYK1 (YAL038W, P00549) notes
 
 ## Activity
-- Pyruvate kinase 1, EC 2.7.1.40: PEP + ADP -> pyruvate + ATP, last step of glycolysis [UniProt:P00549 "Reaction=pyruvate + ATP = phosphoenolpyruvate + ADP + H(+);"].
-- Allosterically activated by fructose-1,6-bisphosphate [UniProt:P00549 "Activated by fructose-1,6-bisphosphate."]; homotetramer; Mg2+ and K+ cofactors.
+- Pyruvate kinase 1, EC 2.7.1.40: PEP + ADP -> pyruvate + ATP, last step of glycolysis [source: file:yeast/CDC19/CDC19-uniprot.txt "Reaction=pyruvate + ATP = phosphoenolpyruvate + ADP + H(+);"].
+- Allosterically activated by fructose-1,6-bisphosphate [source: file:yeast/CDC19/CDC19-uniprot.txt "Activated by fructose-1,6-bisphosphate."]; homotetramer; Mg2+ and K+ cofactors.
 - Lys240 mechanistic mutagenesis on purified yeast PK [PMID:10413488 "Site-directed mutagenesis was used to change Lys 240 of yeast pyruvate kinase"].
 - PKA phosphorylates Pyk1 (and Pyk2), increasing activity [PMID:12063246 "Saccharomyces cerevisiae pyruvate kinase 1 (Pyk1) was demonstrated to be associated to an immunoprecipitate of yeast protein kinase A holoenzyme"].
 

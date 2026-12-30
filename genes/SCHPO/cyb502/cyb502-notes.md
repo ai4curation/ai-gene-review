@@ -6,7 +6,7 @@ PomBase API (2026-10-06): uniquename SPBC29A10.16c, name **cyb502**, product "cy
 
 ## Sequence-based evidence
 - Cyt-b5 heme-binding domain (Pfam PF00173, residues 3-79) with heme-ligand binding sites at 38 and 62, and a single C-terminal transmembrane segment (100-120): a tail-anchored microsomal-type cytochrome b5 [UniProt:O94391].
-- UniProt function is by similarity only [UniProt:O94391 "Membrane bound hemoprotein which function as an electron"].
+- UniProt function is by similarity only [source: file:SCHPO/cyb502/cyb502-uniprot.txt "Membrane bound hemoprotein which function as an electron"].
 - PANTHER PTHR19359:SF150 (CYTOCHROME B5); paralog oca8 (Q9USM6) is PTHR19359:SF147.
 
 ## Experimental data in S. pombe

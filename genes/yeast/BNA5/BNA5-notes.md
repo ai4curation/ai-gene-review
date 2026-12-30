@@ -3,10 +3,10 @@
 Evidence journal, built from the UniProt record and cached publications (no paid deep research).
 
 ## Identity and activity
-- Kynureninase (EC 3.7.1.3), PLP-dependent; cleaves L-kynurenine to anthranilate + L-alanine and 3-hydroxy-L-kynurenine to 3-hydroxyanthranilate + L-alanine [UniProt:Q05979 "Reaction=3-hydroxy-L-kynurenine + H2O = 3-hydroxyanthranilate + L-"].
+- Kynureninase (EC 3.7.1.3), PLP-dependent; cleaves L-kynurenine to anthranilate + L-alanine and 3-hydroxy-L-kynurenine to 3-hydroxyanthranilate + L-alanine [source: file:yeast/BNA5/BNA5-uniprot.txt "Reaction=3-hydroxy-L-kynurenine + H2O = 3-hydroxyanthranilate + L-"].
 - Genetic/biochemical confirmation in yeast: [PMID:12062417 "for BNA5 (YLR231c) and BNA6 (YFR047c) confirmed that they encode kynureninase and quinolinate phosphoribosyl transferase respectively"].
 - Kynurenine pathway mutants are co-lethal with npt1, i.e. the kynurenine (de novo) and Preiss-Handler routes are the only sources of the nicotinic acid moiety [PMID:12062417 "deletion of genes encoding kynurenine pathway enzymes are co-lethal with the Deltanpt1"].
-- Pathway position: step 2/3 of quinolinate synthesis from kynurenine (after Bna4 kynurenine 3-monooxygenase, before Bna1 3-HAO) [UniProt:Q05979 "L-kynurenine: step 2/3"].
+- Pathway position: step 2/3 of quinolinate synthesis from kynurenine (after Bna4 kynurenine 3-monooxygenase, before Bna1 3-HAO) [source: file:yeast/BNA5/BNA5-uniprot.txt "L-kynurenine: step 2/3"].
 
 ## Location
 - GFP survey: cytoplasm and nucleus [UniProt:Q05979, PMID:14562095].

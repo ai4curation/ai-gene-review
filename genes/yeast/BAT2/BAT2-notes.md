@@ -2,9 +2,9 @@
 
 Batch: YeastPathways module `branched_chain_amino_acid_biosynthesis`.
 
-- Cytosolic BCAT, EC 2.6.1.42 [UniProt:P47176 "RecName: Full=Branched-chain-amino-acid aminotransferase, cytosolic"]; [PMID:8798704 "A highly homologous protein, Bat2p, of 376 amino acid residues was found in the cytosol"].
+- Cytosolic BCAT, EC 2.6.1.42 [source: file:yeast/BAT2/BAT2-uniprot.txt "RecName: Full=Branched-chain-amino-acid aminotransferase, cytosolic"]; [PMID:8798704 "A highly homologous protein, Bat2p, of 376 amino acid residues was found in the cytosol"].
 - Imaging: [PMID:21267457 "Bat1 is mitochondrially located, while Bat2 is cytoplasmic."]
-- Catabolic role (first step of Ehrlich pathway): [PMID:21267457 "These results indicate that Bat2 has a prominent role in VIL catabolism, while Bat1 catabolic role is only evidenced in a bat2Δ genetic background"]; [UniProt:P47176 "aminotransferase, which catalyzes the first reaction in the catabolism"].
+- Catabolic role (first step of Ehrlich pathway): [PMID:21267457 "These results indicate that Bat2 has a prominent role in VIL catabolism, while Bat1 catabolic role is only evidenced in a bat2Δ genetic background"]; [source: file:yeast/BAT2/BAT2-uniprot.txt "aminotransferase, which catalyzes the first reaction in the catabolism"].
 - Backup biosynthesis: only double bat1 bat2 is auxotrophic [PMID:8798704 "deletion of both genes resulted in an auxotrophy for branched-chain amino acids (Ile, Leu, and Val)"].
 - Expression: BAT2 highest under catabolic conditions / stationary phase [PMID:21267457 "BAT1 is highly expressed under biosynthetic conditions, while BAT2 expression is highest under catabolic conditions"].
 - Methionine salvage KMTB transamination (UniProt, PMID:18625006 not cached). Non-core.

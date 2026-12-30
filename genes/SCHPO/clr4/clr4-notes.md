@@ -44,7 +44,7 @@ An internal autoregulatory loop autoinhibits the SET pocket; automethylation of 
 H3K9me recruits Swi6/HP1 -> silencing at centromeres, telomeres, mating-type locus, rDNA.
 - Mating-type silencing: [PMID:8001791 "the transcription and recombination blocks require three newly defined trans-acting loci, clr2, clr3 and clr4"]
 - Pericentric/silencing via RNAi self-enforcing loop: [PMID:15615848 "its localization at centromeric repeats depends on components of RITS and Dicer as well as heterochromatin assembly factors including Clr4/Suv39h and Swi6/HP1 proteins"]
-- Co-transcriptional gene silencing / RNA turnover: [PMID:17512405 "the RNAi pathway is required for heterochromatin-dependent silencing... Clr4 promoting H3K9 methylation and heterochromatin formation"] (Clr4 IMP for GO:0033562)
+- Co-transcriptional gene silencing / RNA turnover: [PMID:17512405; quoted from the paper, not in our copy: the RNAi pathway is required for heterochromatin-dependent silencing... Clr4 promoting H3K9 methylation and heterochromatin formation] (Clr4 IMP for GO:0033562)
 - Facultative heterochromatin islands at meiotic genes: [PMID:22144463 "RNA elimination machinery is enriched at meiotic loci and interacts with Clr4/SUV39h, a methyltransferase involved in heterochromatin assembly."]
 - Subtelomeric: [PMID:24240238 deletion of shelterin restores pericentric heterochromatin in RNAi mutants — Clr4 IMP for subtelomeric formation] ; [PMID:32269268 "Abo1 in stabilising directly or indirectly Clr4 recruitment to allow the H3K9me2 to H3K9me3 transition in heterochromatin."]
 - siRNA processing/antisense suppression via Mlo3: [PMID:21436456 "Clr4 and the RNAi effector RITS... interact with Mlo3... required for centromeric siRNA production and antisense suppression."]

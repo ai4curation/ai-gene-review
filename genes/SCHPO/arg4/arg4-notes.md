@@ -4,7 +4,7 @@
 - S. pombe arg4 = CPSase A large subunit (= S. cerevisiae CPA2). S. cerevisiae ARG4 = argininosuccinate lyase (= S. pombe arg41/arg7).
 
 ## Evidence
-- [UniProt:O94313 "linked to the arginine pathway and is designated CPSase A (arg5-arg4),"]; [UniProt:O94313 "it is localized to mitochondria and repressed by arginine."]; location from Urrestarazu et al. 1977 (PMID:200419, title only cached) and ORFeome HDA.
+- [source: file:SCHPO/arg4/arg4-uniprot.txt "linked to the arginine pathway and is designated CPSase A (arg5-arg4),"]; [source: file:SCHPO/arg4/arg4-uniprot.txt "it is localized to mitochondria and repressed by arginine."]; location from Urrestarazu et al. 1977 (PMID:200419, title only cached) and ORFeome HDA.
 - Classical mutant (Kohli et al. 1977, PMID:17248775) and deletion screen (PMID:32896087).
 - Not in the PomBase arginine GO-CAM (gomodel:6690711d00000916 omits CPSase).
 

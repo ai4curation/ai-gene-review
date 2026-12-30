@@ -59,8 +59,7 @@ from both TOM and TOB/SAM:
 The second, low-abundance subunit is **Mim2** (Q3E798, ~10 kDa, same topology, 1–2 copies
 per complex):
 
-- [PMID:22467864 "Mim2 physically and\ngenetically interacts with Mim1, and both proteins
-  form the MIM complex."] — this is the reference behind both the `GO:0140595 MIM complex`
+- [source: PMID:22467864 "Mim2 physically and genetically interacts with Mim1, and both proteins form the MIM complex."] — this is the reference behind both the `GO:0140595 MIM complex`
   IPI annotations and the `GO:0005515 protein binding` IPI (WITH `UniProtKB:Q3E798`).
 - [PMID:28916712 "A second subunit, the 10-kD protein Mim2, possesses the same topology as
   Mim1 yet is present in the MIM complex in lower abundance (one to two copies per
@@ -82,18 +81,14 @@ classes established over ~15 years:
 | Tail-anchored (C-terminal anchor) | subset | [PMID:32348752] |
 | β-barrel, indirectly (late TOM assembly) | Tom40 | [PMID:15326197], [PMID:15608614] |
 
-- [PMID:22467864 "Some of the single-span proteins and all known\nmultiple-span proteins
-  are inserted into the membrane in a pathway that depends\non the MOM protein
-  Mitochondrial Import 1 (Mim1)."]
-- [PMID:32348752 "the mitochondrial import (MIM) complex\ninserts precursors of
-  multi-spanning α-helical proteins"] and "We report that the yeast MIM\ncomplex promotes
+- [source: PMID:22467864 "Some of the single-span proteins and all known multiple-span proteins are inserted into the membrane in a pathway that depends on the MOM protein Mitochondrial Import 1 (Mim1)."]
+- [source: PMID:32348752 "the mitochondrial import (MIM) complex inserts precursors of multi-spanning α-helical proteins"] and "We report that the yeast MIM\ncomplex promotes
   the insertion of proteins with N-terminal (signal-anchored) or\nC-terminal
   (tail-anchored) membrane anchors."
 - The 2020 study concludes "the MIM complex\nis a major and versatile protein translocase
   of the mitochondrial outer\nmembrane" [PMID:32348752].
 
-MIM also cooperates with the TOM receptor Tom70 to accept precursors — [PMID:32348752 "MIM
-interacts with TOM to accept precursor proteins from\nthe receptor Tom70."] — and
+MIM also cooperates with the TOM receptor Tom70 to accept precursors — [source: PMID:32348752 "MIM interacts with TOM to accept precursor proteins from the receptor Tom70."] — and
 UniProt records a direct Mim1–Tom70 interaction from [PMID:21825073].
 
 ## 5. Role in TOM complex assembly
@@ -108,12 +103,9 @@ Tom40 maturation.
   TOB-complex-dependent insertion of Tom40 into the outer membrane."
 - Independently: [PMID:15326197 "Depletion of Tom13 or Tom38 affects assembly of Tom40 and
   porin in the mitochondrial outer membrane in vitro."]
-- Receptor specificity: [PMID:17974559 "We report that Mim1 is required\nfor efficient
-  membrane insertion and assembly of Tom20 and Tom70, but not Tom22."] — Tom22, being
+- Receptor specificity: [source: PMID:17974559 "We report that Mim1 is required for efficient membrane insertion and assembly of Tom20 and Tom70, but not Tom22."] — Tom22, being
   tail-anchored and requiring pre-existing Tom receptors, is Mim1-independent here.
-- Mim1 physically joins SAM: [PMID:17974559 "We show that Mim1 associates with SAM(core)
-  components to a large SAM complex,\nexplaining its role in late steps of the assembly
-  pathway of Tom40."], echoed in 2020 as "coupling of MIM and SAM\npromotes early assembly
+- Mim1 physically joins SAM: [source: PMID:17974559 "We show that Mim1 associates with SAM(core) components to a large SAM complex, explaining its role in late steps of the assembly pathway of Tom40."], echoed in 2020 as "coupling of MIM and SAM\npromotes early assembly
   steps of TOM subunits" [PMID:32348752].
 - Disruption phenotype (UniProt, ECO:0000269|PubMed:17974559): "Leads to reduced levels of
   TOM complex but retains the respiratory chain."
@@ -467,11 +459,9 @@ turns on the disputed point. Recorded as a suggested question and experiment.
 
 ### Substrate scope is narrower than "the" insertase implies
 
-- [PMID:31945731 "we\nfound that the MIM complex is required for the membrane insertion of
-  some\nsingle-span proteins"] — others are MIM-independent. Also independently establishes
+- [source: PMID:31945731 "we found that the MIM complex is required for the membrane insertion of some single-span proteins"] — others are MIM-independent. Also independently establishes
   tail-anchored proteins as MIM substrates.
-- [PMID:35262629 "We\nfurther demonstrate that Mim1 and Porin support optimal membrane
-  integration of\nOm14 but none of them are absolutely required."] — even a multi-span client
+- [source: PMID:35262629 "We further demonstrate that Mim1 and Porin support optimal membrane integration of Om14 but none of them are absolutely required."] — even a multi-span client
   is not absolutely MIM-dependent.
 - Against this, [PMID:41748941] credits MIM with >90% of integral outer-membrane precursors.
   Both are now in the `description`: main translocase, but substrate-specific rather than

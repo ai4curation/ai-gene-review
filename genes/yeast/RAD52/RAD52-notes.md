@@ -81,7 +81,7 @@ show an annealing function acting after strand invasion
 - **Break-induced replication.** Absolute requirement
   [PMID:17096599 "we did not recover any transformants that result from BIR in the absence of Rad52"],
   quantified in the same passage as a 4,000-fold drop in rad52Δ
-  [PMID:17096599 "the efficiency of BIR in this assay is reduced at least 4,000-fold in rad52"].
+  [source: PMID:17096599 "the efficiency of BIR in this assay is reduced at least 4,000-fold in rad52Δ"].
 - **Single-strand annealing.** The pathway that most directly reads out the annealing
   activity; Rad59 augments it
   [PMID:11606529 "Rad59 appears to augment the activity of Rad52 in strand annealing."].

@@ -33,7 +33,7 @@ MCC (Mad2-Mad3-Cdc20/Slp1) structure.
   direct interaction with Cdc20; up to ~8% of APC/C co-depletes with Mad2.
   [PMID:18556659 "we find that the Mad3 and Mad2 spindle checkpoint proteins interact stably with the APC/C in mitosis"]
   [PMID:18556659 "Mad2 interaction with the APC/C is most likely bridged by direct interaction with Cdc20"]
-  [PMID:18556659 "in fission yeast, where Slp1 is the Cdc20 homolog that we will refer to as Cdc20 hereafter"]
+  [source: PMID:18556659 "in S. pombe, where Slp1 is the Cdc20 homolog that we will refer to as Cdc20 hereafter)"]
   Mad2 binds APC/C each mitosis (every cell cycle).
   [PMID:22281223 "Thus Mad2p and Mad3p bind to the APC/C each mitosis, even under optimal growth conditions, demonstrating that the fission yeast spindle checkpoint is active every cell cycle."]
 
@@ -41,7 +41,7 @@ MCC (Mad2-Mad3-Cdc20/Slp1) structure.
   [PMID:22281223 "Mph1 is an active kinase that can phosphorylate itself and Mad2 in vitro"]
   [PMID:22281223 "Mad2p and Mad3p displayed a significantly reduced ability to bind stably to fission yeast APC/C in mph1-kd"]
   Mad2 dimerization (R133/Q134) and phosphorylation (S92) important for Cdc20-APC/C binding & checkpoint maintenance.
-  [PMID:26882497 "Mps1Mph1 kinase-dependent modifications of Mad3 and Mad2 act in a concerted manner to maintain spindle checkpoint arrests"]
+  [source: PMID:26882497 "kinase-dependent modifications of Mad3 and Mad2 act in a concerted manner to maintain spindle checkpoint arrests."]
 
 ## Localization
 

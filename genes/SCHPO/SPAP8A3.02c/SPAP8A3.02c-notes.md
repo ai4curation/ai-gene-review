@@ -35,7 +35,7 @@ Ofd2-GFP is nuclear and is excluded from the nucleolus
 in agreement with the ORFeome localisation screen (PMID:16823372), which also recorded
 some cytoplasmic signal. The 2011 authors attribute the cytoplasmic staining to
 overexpression of the fusion. ChIP places the protein on chromatin at specific promoters
-[PMID:22235339 "Ofd2 was found to be enriched at the 5′ region of each of the three oxidative phosph"].
+[source: PMID:22235339 "Ofd2 was found to be enriched at the 5′ region of each of the three oxidative phosphorylation"].
 UniProt reports no transit peptide and a mature chain of 1..225
 [file:genes/SCHPO/SPAP8A3.02c/SPAP8A3.02c-uniprot.txt "FT   CHAIN           1..225"],
 whereas human ALKBH7 carries a predicted 20-residue mitochondrial presequence. There is

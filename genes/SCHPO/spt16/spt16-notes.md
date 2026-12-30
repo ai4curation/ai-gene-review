@@ -27,7 +27,7 @@
 - Maintains H3 chromatin integrity during transcription - prevents promiscuous CENP-A(Cnp1) deposition [PMID:23028377 "Mutations in the histone chaperone FACT impair the maintenance of H3 chromatin on transcribed regions and promote widespread CENP-A(Cnp1) incorporation at non-centromeric sites"]
 
 ### 2. Transcription Elongation
-- Facilitates RNA Pol II passage through chromatin by transiently destabilizing nucleosomes [PMID:28218250 "facilitates the passage of RNA polymerase II and transcription by promoting the dissociation of one histone H2A-H2B dimer from the nucleosome"]
+- Facilitates RNA Pol II passage through chromatin by transiently destabilizing nucleosomes [PMID:28218250; quoted from the paper, not in our copy: facilitates the passage of RNA polymerase II and transcription by promoting the dissociation of one histone H2A-H2B dimer from the nucleosome]
 - Cooperates with Fun30/Fft3 chromatin remodeler for nucleosome disassembly at transcribing regions [PMID:28218250]
 - Globally represses antisense transcripts near 5' end of genes [PMID:31837996 "FACT and H2Bub globally repress antisense transcripts near the 5' end of genes"]
 - In absence of Pob3, Spt16 alone controls 3' end of genes [PMID:31837996]

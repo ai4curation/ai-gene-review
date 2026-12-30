@@ -13,8 +13,7 @@ as a dedicated chaperone for the ribosomal protein **Rps6/eS6**, not H2A-H2B:
 
 > "We report the identification of Nap1 and Tsr4 as direct binding partners of Rps6
 > and Rps2, respectively. Both factors promote the solubility of their r-protein
-> clients in vitro." [PMID:31062022, Abstract, "Nap1 and Tsr4 as direct binding
-> partners of Rps6 and Rps2"]
+> clients in vitro." [source: PMID:31062022 "Nap1 and Tsr4 as direct binding partners of Rps6 and Rps2"] (Abstract)
 
 The MODIFY action's justification quoted a Falcon deep-research statement ("The
 primary substrate of Nap1 is the H2A-H2B dimer") that is drawn from different papers

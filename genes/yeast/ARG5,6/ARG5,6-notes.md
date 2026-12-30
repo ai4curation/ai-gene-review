@@ -1,6 +1,6 @@
 # ARG5,6 (YER069W, Q01217) notes
 
-- Single 863-aa precursor processed in mitochondria into acetylglutamate kinase (EC 2.7.2.8, N-terminal) and N-acetyl-gamma-glutamyl-phosphate reductase (EC 1.2.1.38, NADP-dependent) [UniProt:Q01217; PMID:1851947 "the ARG5,6 gene encodes acetylglutamyl-P reductase and acetylglutamate kinase, two arginine anabolic enzymes which are localized in the mitochondria"].
+- Single 863-aa precursor processed in mitochondria into acetylglutamate kinase (EC 2.7.2.8, N-terminal) and N-acetyl-gamma-glutamyl-phosphate reductase (EC 1.2.1.38, NADP-dependent) [UniProt:Q01217, PMID:1851947; not found word for word: the ARG5,6 gene encodes acetylglutamyl-P reductase and acetylglutamate kinase, two arginine anabolic enzymes which are localized in the mitochondria].
 - "ARG5,6 encodes a precursor that is maturated in the mitochondria into acetylglutamate kinase and acetylglutamyl-phosphate reductase" [PMID:11553611].
 - NAGS/NAGK metabolon with Arg2; the ascomycete-specific C-terminal domain of NAGK "is required to maintain synthase activity and protein level"; mutual feedback-regulation coupling [PMID:12603335].
 - Moonlighting DNA binding/transcription: "Chromatin immunoprecipitation experiments revealed that Arg5,6 is associated with specific nuclear and mitochondrial loci in vivo" and "Deletion of Arg5,6 causes altered transcript levels of both nuclear and mitochondrial target genes." [PMID:15486299] -> KEEP_AS_NON_CORE.

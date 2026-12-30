@@ -4,7 +4,7 @@ Fetch: `just fetch-gene SCHPO cab4` failed (UniProt entry is "Uncharacterized pr
 
 ## Evidence
 - Domain content: only a cytidylyltransferase-like domain [UniProt:Q10350 "IPR004821; Cyt_trans-like."; "PF01467; CTP_transf_like; 1."]; no CoaE/DPCK domain (no IPR001977/PF01121, contrast cab5).
-- Orthology: [UniProt:Q10350 "SIMILARITY: To yeast YGR277c."] (S. cerevisiae CAB4, the PPAT).
+- Orthology: [source: file:SCHPO/cab4/cab4-uniprot.txt "SIMILARITY: To yeast YGR277c."] (S. cerevisiae CAB4, the PPAT).
 - S. cerevisiae CAB4 (YGR277C) is essential and complemented by E. coli coaD [PMID:19266201 "Null mutants could be complemented by their bacterial counterparts coaBC, coaD and coaE, respectively."].
 - Localization: cytosol + nucleus (ORFeome YFP, PMID:16823372).
 

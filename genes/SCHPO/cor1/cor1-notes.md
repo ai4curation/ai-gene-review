@@ -13,7 +13,7 @@
 
 - The S. pombe Cor1 UniProt record classifies O14038/SPAC2C4.05 as a predicted cornichon-family multipass ER-membrane protein [file:genes/SCHPO/cor1/cor1-uniprot.txt, "Belongs to the cornichon family"].
 - Its current reviewed UniProt entry still lacks the `cor1` gene name and has no functional comment, so the current PomBase symbol is carried in this review rather than copied from the `GN` line [file:genes/SCHPO/cor1/cor1-uniprot.txt, "ORFNames=SPAC2C4.05"].
-- The same PTHR12290 PAINT node, PTN000265246, supports ER membrane, COPII-coated ER-to-Golgi transport vesicle, and ER-to-Golgi vesicle-mediated transport for both S. pombe Cor1 and Erv14; the more specific PTN000265245 cargo receptor activity node is also inherited by Cor1 and Erv14 [file:interpro/panther/PTHR12290/PTHR12290-paint.tsv, "PTN000265245\tGO:0038024"].
+- The same PTHR12290 PAINT node, PTN000265246, supports ER membrane, COPII-coated ER-to-Golgi transport vesicle, and ER-to-Golgi vesicle-mediated transport for both S. pombe Cor1 and Erv14; the more specific PTN000265245 cargo receptor activity node is also inherited by Cor1 and Erv14 [source: file:interpro/panther/PTHR12290/PTHR12290-paint.tsv "PTN000265245	GO:0038024"].
 - Kacovska et al. describe the broad cornichon mechanism, in which conserved CNIH/Erv14-family COPII cargo receptors facilitate ER export of transmembrane cargoes into COPII-coated vesicles [PMID:41676957, "Cornichon (CNIH/Erv14) proteins are a family of COPII-coated vesicle cargo receptors that are conserved from yeasts to mammals"].
 - That conserved evidence supports a predicted cornichon cargo-receptor role for Cor1, but the cached literature did not identify an assayed Cor1-specific cargo; avoid adding cargo-specific phenotypes or named substrates.
 

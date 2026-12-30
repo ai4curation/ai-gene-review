@@ -1,7 +1,7 @@
 # ssd2 (SPAC139.05, UniProt Q9UTM8) notes
 
 ## Identity
-- UniProt: "Succinate-semialdehyde dehydrogenase [NADP(+)] 2", EC 1.2.1.16 by similarity to S. cerevisiae UGA2 (P38067) [UniProt:Q9UTM8 "EC=1.2.1.16 {ECO:0000250|UniProtKB:P38067}"].
+- UniProt: "Succinate-semialdehyde dehydrogenase [NADP(+)] 2", EC 1.2.1.16 by similarity to S. cerevisiae UGA2 (P38067) [source: file:SCHPO/ssd2/ssd2-uniprot.txt "EC=1.2.1.16 {ECO:0000250|UniProtKB:P38067}"].
 - Paralog: ssd1 (SPAC1002.12c, Q9US47). Naming trap: S. cerevisiae SSD1 is an unrelated RNA-binding protein; the S. cerevisiae SSADH is UGA2 (UGA5/YBR006W).
 - PANTHER PTHR43353:SF12 "SUCCINATE-SEMIALDEHYDE DEHYDROGENASE C139.05 [NADP(+)]-RELATED"; InterPro IPR010102 Succ_semiAld_DH [UniProt:Q9UTM8].
 

@@ -1,6 +1,6 @@
 # CTA1 notes (YDR256C, P15202)
 
-- Peroxisomal catalase A, heme catalase, homotetramer [UniProt:P15202 "SUBCELLULAR LOCATION: Peroxisome matrix"]; PTS1 C-terminal SKF.
+- Peroxisomal catalase A, heme catalase, homotetramer [source: file:yeast/CTA1/CTA1-uniprot.txt "SUBCELLULAR LOCATION: Peroxisome matrix"]; PTS1 C-terminal SKF.
 - Structure/activity: [PMID:9931255 "The structure of the peroxisomal catalase A from the budding yeast Saccharomyces cerevisiae, with 515 residues per subunit, has been determined and refined to 2.4 A resolution."]
 - Genetics: [PMID:3897793 "The single recessive mutation causing specific lack of catalase A was designated cta1."]; glucose-repressed.
 - Dual targeting: [PMID:14998369 "catalase A was efficiently targeted to the mitochondrial matrix where it presumably functions as scavenger of H2O2 and mitochondrial-derived ROS."]
