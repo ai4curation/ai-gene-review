@@ -35,7 +35,18 @@ whose tyrosines are the ones that get phosphorylated
 and whose phosphotyrosines SYK reads
 [Reactome:R-HSA-5621366 "Tyrosine phosphorylation of the FCER1G ITAM recruits SYK and initiates a signaling cascade, leading to the activation of transcription factors such as NF-kB via CARD9-BCL10-MALT1"].
 
-So the review splits the molecular-function rows by agency:
+An earlier draft of this review tried to express that split in the ontology, recording
+`GO:0038023` under `contributes_to_molecular_function` while putting `GO:0038187` in
+`molecular_function`. That is incoherent and has been removed: `GO:0038187` *is_a*
+`GO:0038023` (checked live against QuickGO's ancestor chart, which returns `GO:0038023`
+for `GO:0038187`), so asserting the child already entails the parent, and the schema
+defines `contributes_to_molecular_function` as an activity the product does **not**
+independently enable. A gene product cannot both enable a term and merely contribute to
+that term's parent. Mincle is a signaling receptor in GO's sense; what it does not do is
+the transmitting step on its own.
+
+So the division of labour below is biology recorded in prose and in the row reasons, not
+a pair of ontology slots:
 
 - **Mincle's own (`enables`, `core_functions.molecular_function`).** Ligand binding.
   `GO:0038187 pattern recognition receptor activity` is Mincle's own because the
@@ -44,17 +55,19 @@ So the review splits the molecular-function rows by agency:
   [PMID:18509109 "The human and mouse homologues bound yeast extract, and the isolated dimeric and monomeric species also demonstrated the recognition of whole C. albicans yeast cells."].
   Likewise `GO:0051861 glycolipid binding`, `GO:0030246 carbohydrate binding` and
   `GO:0005509 calcium ion binding`.
-- **The complex's (`contributes_to_molecular_function`).** `GO:0038023 signaling
-  receptor activity`, whose definition is receiving *and transmitting* a signal. The
-  transmitting half is FCER1G's ITAM and SYK's kinase activity, so the `enables` IEA row
-  on `GO:0038023` was MODIFYed to `GO:0038187` and the complex-level activity recorded
-  under `contributes_to_molecular_function` instead. The deep-research report reaches the
-  same reading
+- **The partner's.** The *transmitting* half of `GO:0038023 signaling receptor activity`
+  is FCER1G's ITAM and SYK's kinase activity, not anything Mincle's 19-residue tail does.
+  The deep-research report reaches the same reading
   [file:human/CLEC4E/CLEC4E-deep-research-claude-code.md "Mincle has no signalling motif of its own in the pathway as described."].
+  This is why the `enables` IEA row on `GO:0038023` was MODIFYed to `GO:0038187` — the
+  specific term names the step the row's own evidence shows Mincle performing — and why
+  `suggested_questions` asks whether GO should have a term for the Mincle-FCER1G pair.
+  It is *not* recorded as a `contributes_to_molecular_function`, for the parent/child
+  reason above.
 
-No row was downgraded to `contributes_to` as a qualifier; the GOA qualifiers are inert
-for review purposes, and the distinction is carried in `core_functions` and in the row
-reasons.
+No row was downgraded to `contributes_to` as a qualifier either; the GOA qualifiers are
+inert for review purposes, and the distinction is carried in the row reasons and the
+core-function description.
 
 ## 3. Protein binding
 
@@ -158,9 +171,10 @@ with a per-source comment, rather than a bare enum block.
   Term checked live: current, 183 human annotations.
 
 Nothing else was proposed. In particular no row was added for the FcRgamma coupling
-itself: the activity there belongs to FCER1G, and the relationship is expressed as a
-`contributes_to_molecular_function` plus a `suggested_questions` entry about whether GO
-should have a complex term for the pair.
+itself: the ITAM and the kinase recruitment are FCER1G's and SYK's work, so under the
+participation test Mincle does not perform that step. The relationship is left as a
+`suggested_questions` entry asking whether GO should have a complex term for the pair,
+which is the right place for it until such a term exists.
 
 ## 8. Source records
 
