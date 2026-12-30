@@ -936,7 +936,10 @@ The same checks apply to every other YAML kind that carries quotes: modules,
 family reviews, GO-CAM reviews, rules, projects, and the evidence files kept beside a
 gene or family review. A quote always goes in `supporting_text` with its `reference_id`
 (`schema/evidence.yaml`), never under a key of its own such as `quote` or `excerpt`, which
-nothing checks. `just validate-quotes`
+nothing checks. The one exception is a database row or a set of fields that you joined
+yourself, which is not a run of text in any source: put it under a key that starts with
+`transcribed_` (`transcribed_record`). It is not evidence for a claim, and a sentence copied
+from a record is never one: cache the record and quote it. `just validate-quotes`
 (`src/ai_gene_review/validation/quote_check.py`) finds every `supporting_text`,
 whether its source is named by `source_id`, `reference_id`, `reference` or the
 enclosing `references[].id`. It runs on every PR, not only when the quoting file

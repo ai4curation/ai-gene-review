@@ -71,7 +71,10 @@ from ai_gene_review.validation.supporting_text import (
     build_supporting_text_validator,
     is_unfetchable,
 )
-from ai_gene_review.validation.validation_report import ValidationReport, ValidationSeverity
+from ai_gene_review.validation.validation_report import (
+    ValidationReport,
+    ValidationSeverity,
+)
 from ai_gene_review.yaml_utils import safe_load
 
 #: Document kinds checked by ``just validate-quotes``: every committed YAML that
@@ -90,7 +93,9 @@ DEFAULT_GLOBS = (
 )
 
 #: Evidence files kept beside a gene or family review, under any name. Most YAML there is
-#: fetched or computed, so only the files that hold a quote or a title are read.
+#: fetched or computed, so only the files that hold a quote or a title are read. Snapshots
+#: of finished audits, under ``analysis/`` and ``genes/*/*/*-source-analysis/``, are not
+#: read yet: other files pin their hashes, so their quotes cannot be repaired in place.
 SIDECAR_GLOBS = (
     "genes/*/*/*.yaml",
     "genes/*/*/*-bioinformatics/**/*.yaml",
@@ -219,32 +224,47 @@ def check_quote(
     if local_prefix(ref) is not None:
         source = resolve_local_source(ref, project_root)
         if source is None:
-            return QuoteResult(quote, Outcome.UNRESOLVED, f"{ref} does not resolve to a file")
+            return QuoteResult(
+                quote, Outcome.UNRESOLVED, f"{ref} does not resolve to a file"
+            )
         if not quote_matches(quote.text, source):
-            return QuoteResult(quote, Outcome.NOT_FOUND, f"not a verbatim substring of {ref}")
-        if is_uniprot_source(source) and cross_reference_check(quote.text, source) == DR_GO_CHECK:
+            return QuoteResult(
+                quote, Outcome.NOT_FOUND, f"not a verbatim substring of {ref}"
+            )
+        if (
+            is_uniprot_source(source)
+            and cross_reference_check(quote.text, source) == DR_GO_CHECK
+        ):
             message, suggestion = CROSS_REFERENCE_MESSAGES[DR_GO_CHECK]
             return QuoteResult(quote, Outcome.DR_GO_ONLY, f"{message}. {suggestion}")
         return QuoteResult(quote, Outcome.VERIFIED)
     if reads(ref):
         if validator is None:
-            validator, _ = build_supporting_text_validator(project_root / "publications")
+            validator, _ = build_supporting_text_validator(
+                project_root / "publications"
+            )
         if validator is None:
             raise RuntimeError("linkml_reference_validator is not installed")
         try:
             result = validator.validate(quote.text, ref)
         except Exception as exc:  # noqa: BLE001 - external publication service
             return QuoteResult(
-                quote, Outcome.UNRESOLVED, f"could not check {ref}: {type(exc).__name__}: {exc}"
+                quote,
+                Outcome.UNRESOLVED,
+                f"could not check {ref}: {type(exc).__name__}: {exc}",
             )
         if result.is_valid:
             return QuoteResult(quote, Outcome.VERIFIED)
         message = str(getattr(result, "message", "") or "")
         if is_unfetchable(message):
-            return QuoteResult(quote, Outcome.UNRESOLVED, f"{ref} is not cached: {message}")
+            return QuoteResult(
+                quote, Outcome.UNRESOLVED, f"{ref} is not cached: {message}"
+            )
         return QuoteResult(quote, Outcome.NOT_FOUND, f"{ref}: {message}")
     return QuoteResult(
-        quote, Outcome.NO_SOURCE, f"{ref} has no cached source this quote can be checked against"
+        quote,
+        Outcome.NO_SOURCE,
+        f"{ref} has no cached source this quote can be checked against",
     )
 
 
@@ -288,19 +308,17 @@ def format_result(path: Path, result: QuoteResult) -> str:
 
 def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     """The files ``just validate-quotes`` checks when none are given."""
-    files = {
-        path
-        for pattern in DEFAULT_GLOBS
-        for path in project_root.glob(pattern)
-        if not any(part in EXCLUDED_PARTS for part in path.parts)
-    }
+    files = {path for pattern in DEFAULT_GLOBS for path in project_root.glob(pattern)}
     files.update(
         path
         for pattern in SIDECAR_GLOBS
         for path in project_root.glob(pattern)
-        if not path.name.endswith("-ai-review.yaml") and _HOLDS_QUOTES.search(path.read_bytes())
+        if not path.name.endswith("-ai-review.yaml")
+        and _HOLDS_QUOTES.search(path.read_bytes())
     )
-    return sorted(files)
+    return sorted(
+        p for p in files if not any(part in EXCLUDED_PARTS for part in p.parts)
+    )
 
 
 @dataclass(frozen=True)
@@ -333,9 +351,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     totals: Counter = Counter()
     titles = 0
     unparseable: List[Path] = []
-    for path, checked in zip(files, ordered_map(_check_file, files, build_supporting_text_validator)):
+    for path, checked in zip(
+        files, ordered_map(_check_file, files, build_supporting_text_validator)
+    ):
         if isinstance(checked, str):
-            print(f"❌ ERROR {path}: not valid YAML, so its quotes cannot be checked: {checked}")
+            print(
+                f"❌ ERROR {path}: not valid YAML, so its quotes cannot be checked: {checked}"
+            )
             unparseable.append(path)
             continue
         shown = Path(repo_path(path) or path)
