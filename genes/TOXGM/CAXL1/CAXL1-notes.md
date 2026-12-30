@@ -45,3 +45,9 @@ GO:0046873 metal ion transmembrane transporter activity part_of GO:0030001 metal
 ```
 
 [QuickGO children of metal ion transport](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0030001/children)
+
+## Cytosolic pH recovery
+
+Figure 7 reports similar resting pH in the RH and mutant lines. After acidification the mutant recovered more slowly, eventually reaching neutral pH. The result supports participation in pH recovery. [PMID:40043955 "TgCAXL1 functions in cytosolic pH regulation and recovery from acidic stress."] [PMID:40043955 "the ΔCAXL1 mutant displayed a significantly slower recovery rate"]
+
+QuickGO exact-term queries for yeast Gdt1 (P38301) and human TMEM165 (Q9HC07) returned zero for each candidate. Queries without a gene filter returned 69,324 annotations for GO:0051453 and 46,253 for its ancestor GO:0006885, including A0A010QIH3 for both. GO:0030641 is obsolete and returned zero globally. The intracellular term matches the measured compartment. The two comparator results establish no precedent for this term. [QuickGO term](https://www.ebi.ac.uk/QuickGO/term/GO:0051453)
