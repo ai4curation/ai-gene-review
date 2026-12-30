@@ -116,10 +116,11 @@ it carries real information only in class, where 7/7 and 3/3 against 4/16 is the
 split.
 
 **The literature states this discriminator in words, and more strongly than eight structures
-can.** The OmcE paper says of the inter-subunit coordination that it [PMID:35798889, "To the
-best of our knowledge, the coordination of a heme in one subunit by a histidine in an adjacent
-subunit in both the OmcE and OmcS filaments seems to be unique among all c-type cytochrome
-structures solved to date"]. That is the same claim this table measures geometrically, asserted
+can.** The OmcE paper says so of the inter-subunit coordination:
+
+[source: PMID:35798889 "To the best of our knowledge, the coordination of a heme in one subunit by a histidine in an adjacent subunit in both the OmcE and OmcS filaments seems to be unique among all c-type cytochrome structures solved to date"]
+
+That is the same claim this table measures geometrically, asserted
 by authors comparing against the solved c-type cytochrome structures rather than against the five
 non-filaments here. It does not remove the need for a larger out-of-class comparator, since their
 statement is a knowledge claim and not a reported screen, but it means the 1.00x result is
