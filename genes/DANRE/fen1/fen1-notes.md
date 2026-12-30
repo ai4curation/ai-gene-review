@@ -38,7 +38,7 @@ FEN1 participates in the removal of RNA primers from Okazaki fragments, working 
 
 ### Long-Patch Base Excision Repair
 
-In long-patch base excision repair (LP-BER), DNA polymerase beta or delta performs strand displacement synthesis after an AP site is incised, creating a 5'-flap. FEN1 trims these flaps to complete repair "a central component of DNA metabolism" (PMID:15189154). This pathway is critical for genomic integrity.
+In long-patch base excision repair (LP-BER), DNA polymerase beta or delta performs strand displacement synthesis after an AP site is incised, creating a 5'-flap. FEN1 trims these flaps to complete repair [source: PMID:15189154 "a central component of DNA metabolism"]. This pathway is critical for genomic integrity.
 
 ### Retina Development in Camera-Type Eye (Zebrafish-Specific)
 

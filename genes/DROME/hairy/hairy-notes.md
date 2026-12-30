@@ -53,7 +53,7 @@ neural-fate two-hybrid network: [source: PMID:9371806 "It does interact with the
 
 Hairy additionally contacts the **CtBP** corepressor through a weak C-terminal PLSLV motif:
 [source: PMID:9524128 "dCtBP interacts"] (specifically and directly with a small, previously uncharacterized C-terminal region of Hairy), and dCtBP is [source: PMID:9524128 "essential for proper embryonic segmentation"]. However, in vivo the WRPW/Groucho pathway is dominant and the two corepressors can
-act antagonistically: [source: PMID:9892668 "recruit a different corepressor"] "mediate separate pathways of transcriptional repression" (PMID:9892668) (and dCtBP/Gro). The Groucho/WRPW paradigm generalises to other
+act antagonistically: [source: PMID:9892668 "recruit a different corepressor"] [source: PMID:9892668 "mediate separate pathways of transcriptional repression"] (and dCtBP/Gro). The Groucho/WRPW paradigm generalises to other
 FRPW/WRPW repressors (e.g. Huckebein) [source: PMID:10433905 "WRPW Groucho-recruitment domain found in Hairy-related repressor proteins"].
 
 Both **CtBP** and **Groucho** are transcription corepressors; therefore several GOA "protein

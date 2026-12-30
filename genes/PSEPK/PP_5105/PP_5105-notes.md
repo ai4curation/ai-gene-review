@@ -20,7 +20,7 @@ QuickGO and the ortholog analysis in `PP_5105-bioinformatics/`.
   Only one other entry has the 1-21 extension. Recorded as a SUSPECTED WRONG_START_SITE.
 
 ## Ortholog biochemistry (E. coli, abstracts only)
-- ThiS thiocarboxylate is the immediate S donor "Identification of ThiS thiocarboxylate as the immediate sulfur donor in the thiazole formation." (PMID:9632726).
+- ThiS thiocarboxylate is the immediate S donor [source: PMID:9632726 "Identification of ThiS thiocarboxylate as the immediate sulfur donor in the thiazole formation."].
 - ThiF adenylates ThiS, and ThiF-ThiS acyldisulfide is an intermediate [PMID:11438688], [PMID:16388576].
 - Reconstituted thiazole synthase requires ThiS-COSH [source: PMID:17403671 "was the use of ThiS in the thiocarboxylate form."].
 

@@ -13,12 +13,12 @@
 ## Substrates (also annotated as bare protein binding -> REMOVE)
 - ERF104 (Q9FKG1) [source: PMID:19416906 "the in vivo enzyme-substrate interaction of the Arabidopsis thaliana MAP kinase, MPK6, with an ethylene response factor (ERF104)"]
 - MYB41 (Q9M0J5), Ser251 [source: PMID:22575450 "Ser(251) in MYB41 was identified as the site phosphorylated by MPK6"]
-- VQ4 (O82170), IKU1/VQ14 (Q5M750) "target a subclass of 'VQ-motif'-containing proteins to regulate immune responses" (PMID:24750137)
+- VQ4 (O82170), IKU1/VQ14 (Q5M750) [source: PMID:24750137 "target a subclass of 'VQ-motif'-containing proteins to regulate immune responses"]
 - LIP5 (Q9SZ15) [source: PMID:25010425 "LIP5 is a target of pathogen-responsive ... MPKs"]
 - PTI1-4/CARK3 (O80719), OXI1 [source: PMID:21276203 "OXI1 and PTI1-4 were substrates of MPK3 and MPK6 in vitro"]
 - ICE1 (AT3G26744) "MPK3- and MPK6-Mediated ICE1 Phosphorylation Negatively Regulates ICE1 Stability and Freezing Tolerance" (PMID:29056553)
-- BASL (Q5BPF3), YDA (Q9CAD5) "BASL polarity protein controls a MAPK signaling feedback loop" (PMID:25843888)
-- AHL13 (AT4G17950) "AT-hook motif nuclear localized protein AHL13 in PAMP-triggered immunity" (PMID:33419940)
+- BASL (Q5BPF3), YDA (Q9CAD5) [source: PMID:25843888 "BASL polarity protein controls a MAPK signaling feedback loop"]
+- AHL13 (AT4G17950) [source: PMID:33419940 "AT-hook motif nuclear localized protein AHL13 in PAMP-triggered immunity"]
 - WRKY34/WRKY2 "Phosphorylation of a WRKY transcription factor by MAPKs is required for pollen development" (PMID:24830428)
 - Also ACS2/ACS6 and EIN3 (UniProt FUNCTION; ethylene), SPCH (stomatal).
 

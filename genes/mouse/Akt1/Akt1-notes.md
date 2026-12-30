@@ -16,8 +16,8 @@ ATP-dependent serine/threonine kinase activity
 [source: file:mouse/Akt1/Akt1-bioreason-rl-predictions.md "A cytoplasmic AGC-type serine/threonine kinase"].
 
 Key local evidence for process calls includes insulin-stimulated GLUT4
-translocation "Physiological role of Akt in insulin-stimulated translocation of GLUT4" (PMID:9415393), GSK3/CRMP2 signaling "degrading AKT to induce GSK3B-dependent CRMP2 phosphorylation" (PMID:22057101), direct regulation of mTORC2
-[source: PMID:23684622 "Akt directly regulates mTORC2"] "positive feedback loop between Akt and mTORC2" (PMID:26235620), and MICU1/mitochondrial calcium control
+translocation "Physiological role of Akt in insulin-stimulated translocation of GLUT4" (PMID:9415393), GSK3/CRMP2 signaling [source: PMID:22057101 "degrading AKT to induce GSK3B-dependent CRMP2 phosphorylation"], direct regulation of mTORC2
+[source: PMID:23684622 "Akt directly regulates mTORC2"] [source: PMID:26235620 "positive feedback loop between Akt and mTORC2"], and MICU1/mitochondrial calcium control
 [source: PMID:30504268 "Akt-mediated phosphorylation of MICU1"].
 
 Curation stance: protein serine/threonine kinase activity and protein

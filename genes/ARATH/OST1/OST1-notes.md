@@ -27,7 +27,7 @@
 - Negatively regulated by group A PP2Cs: ABI1, ABI2, PP2CA/AHG3, HAB1 — physical interaction and dephosphorylation [PMID:16365038 (ABI1, Domain II); PMID:19955427 (PP2CA); PMID:22090030 (ABI1 structure); UniProt SUBUNIT].
 - ABA receptors PYR/PYL/RCAR inhibit PP2Cs to de-repress OST1 (core ABA signalosome).
 - TOPP1/PP1 + Inhibitor-2 negatively regulate [PMID:26943172]; PIA1 phosphatase [PMID:37514328].
-- RAF15 (B3-Raf MAP3K) acts upstream in guard cells "RAF15-SnRK2.6/OST1 kinase cascade in guard cells" (PMID:37226855).
+- RAF15 (B3-Raf MAP3K) acts upstream in guard cells [source: PMID:37226855 "RAF15-SnRK2.6/OST1 kinase cascade in guard cells"].
 - SnRK2-interacting calcium sensors (SCS) negatively regulate [PMID:31699848].
 - GHR1 receptor-like pseudokinase required for stomatal closure / SLAC1 activation context [PMID:30361234].
 - MAP4K1/MAP4K2 upstream in ABA/Ca2+ stomatal closure; OST1 cytosolic localization shown [PMID:41417897].

@@ -39,7 +39,7 @@ and facilitates the movement of preproteins into the translocation pore"*
   TIM23 inner-membrane translocase. [source: PMID:35733257 "Tom20 and Tom22 are involved in targeting signal recognition during protein import"] (human TOM cryo-EM, Su et al. 2022).
 - **Chaperone-like activity.** The cytosolic domain of mammalian Tom20/Tom22 suppresses
   aggregation of unfolded preprotein substrates, keeping them import-competent.
-  "Tom20 and Tom22 have chaperone-like activity" (PMID:14699115) (Yano et al. 2004).
+  [source: PMID:14699115 "Tom20 and Tom22 have chaperone-like activity"] (Yano et al. 2004).
 - **Structural organizer / scaffold.** Two TOM22 molecules sit between the two TOM40
   β-barrels in the dimeric TOM core, tethering and stabilizing the complex (structural work
   in yeast/human; falcon report). TOM22 is one of the most ancient TOM subunits — the

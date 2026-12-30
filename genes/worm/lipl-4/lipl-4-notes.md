@@ -5,7 +5,7 @@ lipl-4 (K04A8.5) encodes a lysosomal acid lipase in C. elegans with sequence and
 
 ## Core Pathway: LIPL-4 → LBP-8 → NHR-49/NHR-80
 
-The central discovery is that LIPL-4 generates lipid signaling molecules in the lysosome, which are then transported to the nucleus by the lipid chaperone LBP-8 to activate transcription factors NHR-49 and NHR-80 "Lysosomal signaling molecules regulate longevity in Caenorhabditis elegans" (PMID:25554789).
+The central discovery is that LIPL-4 generates lipid signaling molecules in the lysosome, which are then transported to the nucleus by the lipid chaperone LBP-8 to activate transcription factors NHR-49 and NHR-80 [source: PMID:25554789 "Lysosomal signaling molecules regulate longevity in Caenorhabditis elegans"].
 
 ### Key lipid signals produced by LIPL-4:
 1. **Oleoylethanolamide (OEA)** - an N-acylethanolamine fatty acid derivative. OEA directly binds LBP-8 (with ~3x higher affinity than fatty acids) and NHR-80 (Kd ~7.8 µM). OEA supplementation extends lifespan [PMID:25554789].

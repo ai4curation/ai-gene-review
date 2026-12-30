@@ -25,7 +25,7 @@ RBOHD is the catalytic subunit of a plasma-membrane NADPH oxidase that transfers
 - MPK8 (Ca2+/CaM-MKK3 pathway) negatively regulates ROS via control of RbohD expression in wound signaling. [source: PMID:21419340 "The MPK8 pathway negatively regulates ROS accumulation through controlling expression of the Rboh D gene"]
 
 ## Biological processes
-- PAMP/PTI immunity and the apoplastic oxidative (respiratory) burst; defense response. "AtrbohD and AtrbohF are required for accumulation of reactive oxygen intermediates in the plant defense response" (PMID:11756663) [source: PMID:11756663 "AtrbohD gene is required for most of the ROI observed after inoculation with avirulent Pst"]
+- PAMP/PTI immunity and the apoplastic oxidative (respiratory) burst; defense response. [source: PMID:11756663 "AtrbohD and AtrbohF are required for accumulation of reactive oxygen intermediates in the plant defense response"] [source: PMID:11756663 "AtrbohD gene is required for most of the ROI observed after inoculation with avirulent Pst"]
 - Control/limitation of cell death: RBOHD-derived ROS suppress spread of hypersensitive cell death in surrounding cells (antagonize SA-dependent pro-death signals). [source: PMID:16170317 "the subsequent oxidative burst can suppress cell death in cells surrounding sites of NADPH oxidase activation"] Context-dependent (dual roles) in Alternaria pathosystem. [source: PMID:19726575 "dual roles of RBOHD ... suggesting either initiation or prevention of cell death dependent on the distance from pathogen attack"]
 - Defense response to fungus (Alternaria brassicicola). [PMID:19726575]
 - ROS metabolic process / ROS gene network. [PMID:15608336; PMID:15705948 (ozone, G-protein)]
