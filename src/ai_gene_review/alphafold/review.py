@@ -52,8 +52,19 @@ REVIEW_FEATURE_TYPES: tuple[str, ...] = (
     "INTRAMEM",
     "SIGNAL",
     "TRANSIT",
+    "PROPEP",
+    "CHAIN",
     "REGION",
 )
+
+#: UniProt's ``PE`` levels, so a caveat can name the one the entry carries.
+PROTEIN_EXISTENCE = {
+    1: "evidence at protein level",
+    2: "evidence at transcript level",
+    3: "inferred from homology",
+    4: "predicted",
+    5: "uncertain",
+}
 
 STANDING_CAVEAT = (
     "pLDDT is the model's confidence in its own coordinates, not evidence for or "
@@ -111,7 +122,16 @@ def feature_confidence(
     confidence: StructureConfidence,
     feature_types: tuple[str, ...] = REVIEW_FEATURE_TYPES,
 ) -> list[FeatureConfidence]:
-    """Every curated feature of the given types, with the model's confidence on it."""
+    """Every curated feature of the given types, with the model's confidence on it.
+
+    A feature covering the whole modelled sequence is left out: its mean pLDDT is
+    the report's own ``mean_plddt``, so the row restates the model-wide figure
+    rather than saying anything about the feature. UniProt annotates such spans
+    freely -- ``CHAIN 1..N`` on every entry that is not processed -- and they
+    would otherwise dominate the table. Only exactly-full-span features are
+    dropped: a ``REGION`` over most of a scaffold is kept, since its mean can
+    differ from the model-wide one.
+    """
     rows = [
         FeatureConfidence(
             feature_type=feature.type,
@@ -120,6 +140,7 @@ def feature_confidence(
             evidence=feature.evidence,
         )
         for feature in record.of_type(*feature_types)
+        if not (feature.start <= 1 and feature.end >= confidence.length)
     ]
     return sorted(rows, key=lambda row: (row.start, row.end, row.feature_type))
 
@@ -165,8 +186,21 @@ def build_report(
             )
     if record.of_type("SIGNAL", "TRANSIT", "PROPEP"):
         caveats.append(
-            "Cleaved N-terminal segments (signal, transit, propeptide) model poorly "
-            "by construction; low pLDDT there says nothing about the mature protein."
+            "Cleaved segments (signal, transit, propeptide -- including a "
+            "C-terminal GPI-anchor propeptide) model poorly by construction; low "
+            "pLDDT there says nothing about the mature protein."
+        )
+    existence = record.protein_existence
+    if existence is not None and existence != 1:
+        # AFDB models every UniProt entry, pseudogene-derived conceptual ORFs
+        # included, and folds them as confidently as anything else. A confident
+        # model of a sequence no one has observed as a protein is not evidence
+        # that the protein is made; ATP6AP1L is the worked case.
+        caveats.append(
+            f"UniProt records this entry as PE {existence}, "
+            f"{PROTEIN_EXISTENCE.get(existence, 'an unrecognised level')}: AFDB "
+            "models the conceptual sequence whether or not a protein is made, so "
+            "confidence here speaks to foldability, not to the product existing."
         )
 
     return StructuralEvidenceReport(

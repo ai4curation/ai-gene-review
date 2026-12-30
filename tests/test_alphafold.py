@@ -255,16 +255,78 @@ def test_a_longer_record_that_is_not_a_prefix_is_a_version_mismatch():
     assert not any("fragments long proteins" in caveat for caveat in report.caveats)
 
 
-def test_report_warns_about_cleaved_segments():
+@pytest.mark.parametrize("feature_type", ["SIGNAL", "TRANSIT", "PROPEP"])
+def test_report_warns_about_cleaved_segments(feature_type):
+    """Including a C-terminal propeptide: ART3's GPI-anchor signal is one."""
     conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
-    report = build_report(record("MKTA", [Feature("SIGNAL", 1, 2)]), conf, gene="X")
-    assert any("Cleaved N-terminal segments" in caveat for caveat in report.caveats)
+    report = build_report(record("MKTA", [Feature(feature_type, 3, 4)]), conf, gene="X")
+    assert any("Cleaved segments" in caveat for caveat in report.caveats)
 
 
 def test_report_always_carries_the_standing_caveat():
     conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
     report = build_report(record("MKTA", []), conf)
     assert "pLDDT is the model's confidence" in report.caveats[0]
+
+
+def test_a_feature_spanning_the_whole_model_is_not_placed():
+    """Its mean pLDDT is the report's own, so the row would only repeat it.
+
+    UniProt annotates whole-protein features freely -- `CHAIN 1..N` on every
+    single-chain entry, and interaction `REGION`s that cover most of a scaffold --
+    and averaging pLDDT over all of them says nothing about any part.
+    """
+    conf = StructureConfidence("P00001", (95.0, 93.0, 20.0, 18.0), "MKTA")
+    rec = record(
+        "MKTA",
+        [
+            Feature("CHAIN", 1, 4, note="Whole product"),
+            Feature("REGION", 1, 2, note="Interaction with X"),
+        ],
+    )
+    rows = feature_confidence(rec, conf)
+    assert [(r.feature_type, r.start, r.end) for r in rows] == [("REGION", 1, 2)]
+
+
+def test_a_propeptide_and_its_mature_chain_are_placed_separately():
+    """A cleaved pro-region models poorly while the mature chain need not.
+
+    Reporting only the model-wide mean for a secreted pro-protein hides that
+    split, which is why both feature types are placed.
+    """
+    conf = StructureConfidence("P00001", (20.0, 18.0, 95.0, 93.0), "MKTA")
+    rec = record("MKTA", [Feature("PROPEP", 1, 2), Feature("CHAIN", 3, 4)])
+    rows = feature_confidence(rec, conf)
+    assert [(r.feature_type, r.verdict.value) for r in rows] == [
+        ("PROPEP", "likely_disordered"),
+        ("CHAIN", "well_ordered"),
+    ]
+
+
+def test_report_warns_when_the_entry_is_not_evidence_at_protein_level():
+    """AFDB models conceptual ORFs too, and a confident one is not a protein.
+
+    The case this came from is ATP6AP1L, a transcribed unitary pseudogene whose
+    224-residue conceptual sequence carries a pLDDT-95 transmembrane helix.
+    """
+    conf = StructureConfidence("P00001", (95.0,) * 4, "MKTA")
+    rec = record("MKTA", [])
+    rec.protein_existence = 2
+    report = build_report(rec, conf, gene="X")
+    assert any("evidence at transcript level" in caveat for caveat in report.caveats)
+
+
+def test_report_does_not_warn_about_existence_for_a_protein_level_entry():
+    conf = StructureConfidence("P00001", (95.0,) * 4, "MKTA")
+    rec = record("MKTA", [])
+    rec.protein_existence = 1
+    report = build_report(rec, conf, gene="X")
+    marker = "records this entry as PE"
+    assert not any(marker in caveat for caveat in report.caveats)
+    # The negative above is only meaningful if the marker is the wording a
+    # non-protein-level entry actually emits.
+    rec.protein_existence = 3
+    assert any(marker in caveat for caveat in build_report(rec, conf, gene="X").caveats)
 
 
 def test_report_to_dict_is_yaml_friendly():
