@@ -101,6 +101,9 @@ Geobacteraceae not used to derive them, each with known OmcS-family members from
 | *C. bemidjiense* (held out) | 4,042 | 24 | 17 | **12** | 4 / 5 |
 | *G. daltonii* (held out) | 3,798 | 19 | 18 | **14** | 2 / 2 |
 
+The bolded column is the named-family stage, which is the one the drift note below found to be a
+dated reading rather than a constant; this table was read at `cd21555` and is not re-measured here.
+
 **The refinements cost no recall.** Precision improves by about a third, and every
 known member that entered the refinement came out of it. The single miss, *C.
 bemidjiense* `B5EHF0` (omcS-3), is lost by the **base** filter, not by either new
@@ -120,6 +123,9 @@ SignalP over every proteome. Measuring first made that unnecessary. Running with
 | *G. sulfurreducens* | 17 | 21 | 4/4 → 4/4 |
 | *C. bemidjiense* | 12 | 16 | 4/5 → **5/5** |
 | *G. daltonii* | 14 | 17 | 2/2 → 2/2 |
+
+Both columns pass through the named-family stage, so these too are a dated reading — see the drift
+note below.
 
 Dropping the clause costs about 25% more candidates and buys complete recall: 11/11
 known members across the three organisms instead of 10/11, with `B5EHF0` recovered.
@@ -286,7 +292,7 @@ below, which is InterPro's classification moving, not this screen changing):
 | *A. veneficus* SNP6 | 2,065 | 10 | 9 | **7** | 295× | 1 / 1 |
 | *D. soudanensis* WTL | 3,469 | 22 | 16 | **7** | 496× | 1 / 1 |
 
-**14 / 14 recall**, across two domains of life, at 142–2151× reduction. The
+**14 / 14 recall**, across two domains of life, at 136–2151× reduction. The
 *D. soudanensis* row was added last, after a third solved filament turned up during the
 geometry work — the bundled antiparallel ECN of PDB
 [`9YUQ`](https://www.rcsb.org/structure/9YUQ) (`A0A0M4DKA8`, which UniProt names `omcE`),
@@ -402,7 +408,10 @@ Measured before adopting it, because a pattern change could have moved every tab
 does **not** move is the load-bearing part: no proteome's 3–8 window (45/36/36/4/10/22 either
 way), no candidate count, no recall figure. What it does move is 24 of the 18,927 proteins
 across the six proteomes — 3, 3, 7, 2, 4, 5 respectively — which is what a motif this common
-should do; an earlier revision of this section said "one count anywhere", which was wrong and
+should do. **All 24 moved up, none down**, which was worth measuring rather than assuming: `CXCH`
+is matched second, so a 4-residue span can in principle block two later non-overlapping candidates
+and net a protein −1, and the floor of 3 only tolerates undercounting by one. The arrangement
+that would do it (`C x x x C H C H … C … C H`) does not occur in these six proteomes; an earlier revision of this section said "one count anywhere", which was wrong and
 came from checking only the known positives. The count that matters is `A3MW92`'s own, 3 → 4,
 and that alone is enough to make a floor of 4 return the PcECN instead of nothing. The floor
 stays at 3, which is conservative and loses nothing, but the published reason for lowering it

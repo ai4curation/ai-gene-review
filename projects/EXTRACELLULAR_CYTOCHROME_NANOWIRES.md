@@ -387,6 +387,10 @@ loses no recall anywhere:
 | *A. veneficus* SNP6 | 2,065 | 7 | 295× | 1 / 1 |
 | *D. soudanensis* WTL | 3,469 | 7 | 496× | 1 / 1 |
 
+These candidate counts are a reading taken on 2026-12-30, not constants: the named-family stage
+queries InterPro live, and the three bacterial counts moved by one in the six weeks before that
+date. `BASELINE.md` records the drift and how it was isolated to that stage.
+
 **14 / 14 recall across two domains of life.** Both rules derived from four bacterial
 positives survive an archaeal test they were never tuned on: all seven proteins the paper
 considered carry only `IPR036280`, a homologous superfamily, and no named family, so the
