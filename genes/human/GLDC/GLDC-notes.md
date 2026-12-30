@@ -22,7 +22,7 @@ in `GLDC-uniprot.txt`, seeded GOA, and cached `publications/PMID_*.md`.
   methylamine; "aminomethyl moiety is instead transferred to an accessory H-protein"; the GCS
   "couples the decarboxylation of glycine to the biosynthesis of serine". Also frames GLDC as a
   metabolic oncogene, but that is tumour context, not the core catalytic function.
-- Homodimer; interacts with GCSH (By similarity). [source: file:human/GLDC/GLDC-uniprot.txt "Homodimer (By similarity)"] (file)
+- Homodimer; interacts with GCSH (By similarity). [source: file:human/GLDC/GLDC-uniprot.txt "Homodimer (By similarity)"]
 - Localisation: mitochondrion / mitochondrial matrix. UniProt SUBCELLULAR LOCATION: Mitochondrion
   (ECO:0000269|PubMed:28244183). Reactome places reaction in mitochondrial matrix. HPA IDA
   (GO_REF:0000052) and HTP mito-proteome (PMID:34800366) both localise to mitochondrion.

@@ -7,7 +7,7 @@ Deep research: falcon OUT OF CREDITS (HTTP 402) — no `-deep-research-falcon.md
 ## Core biology
 
 - Class-I fructose-bisphosphate aldolase; homotetramer; Schiff-base (lysine) mechanism
-  [source: file:human/ALDOA/ALDOA-uniprot.txt "Belongs to the class I fructose-bisphosphate aldolase family"] [source: file:human/ALDOA/ALDOA-uniprot.txt "Schiff-base intermediate with dihydroxyacetone-P"] [source: file:human/ALDOA/ALDOA-uniprot.txt "Schiff base"] ((ACT_SITE 230); KW).
+  [source: file:human/ALDOA/ALDOA-uniprot.txt "Belongs to the class I fructose-bisphosphate aldolase family"] [source: file:human/ALDOA/ALDOA-uniprot.txt "Schiff-base intermediate with dihydroxyacetone-P"] [source: file:human/ALDOA/ALDOA-uniprot.txt "Schiff base"] (ACT_SITE 230; KW).
 - Reversible aldol cleavage of beta-D-fructose 1,6-bisphosphate -> dihydroxyacetone phosphate (DHAP)
   + D-glyceraldehyde 3-phosphate (G3P); EC 4.1.2.13; RHEA:14729
   [source: file:human/ALDOA/ALDOA-uniprot.txt "beta-D-fructose 1,6-bisphosphate = D-glyceraldehyde 3-phosphate + dihydroxyacetone phosphate"].

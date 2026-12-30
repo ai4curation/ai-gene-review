@@ -13,7 +13,7 @@
 - No direct chaperone (holdase) activity demonstrated experimentally for HSPB9; function is largely inferred from sHSP family membership. Poorly characterized.
 
 ## Localization
-- Cytoplasm and nucleus; translocates to nuclear foci during heat shock [source: file:human/HSPB9/HSPB9-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm ... Nucleus ... Note=Translocates to nuclear foci during heat shock."] ((PMID:19464326)). GOA: cytosol (IDA, HPA), nucleoplasm (IDA, HPA), nucleus, cytoplasm.
+- Cytoplasm and nucleus; translocates to nuclear foci during heat shock [source: file:human/HSPB9/HSPB9-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm ... Nucleus ... Note=Translocates to nuclear foci during heat shock."] (PMID:19464326). GOA: cytosol (IDA, HPA), nucleoplasm (IDA, HPA), nucleus, cytoplasm.
 
 ## GO review plan
 - Localization terms (nucleus, cytoplasm, cytosol, nucleoplasm): ACCEPT (IDA/HPA/UniProt supported); nucleus/nucleoplasm partly from heat-shock translocation.

@@ -58,7 +58,7 @@ CONFIRMS / NEW / PROVISIONAL below.
   linkage preference (ITC: monoUb Kd ~57 uM; K63Ub2 ~8.7-10.4 uM; K48Ub2 ~98 uM;
   M1/linear diUb ~400 uM), and N-terminal alpha1-helix residues (E467, S470)
   are required for recruitment to alkylation-damage foci
-  "recognizes adjacent ubiquitins in K63-linked polyubiquitin" (PMID:34971705) ((Lombardi 2022)). Supports the existing GO:0070530 MODIFY/ACCEPT decisions; no
+  "recognizes adjacent ubiquitins in K63-linked polyubiquitin" (PMID:34971705) (Lombardi 2022). Supports the existing GO:0070530 MODIFY/ACCEPT decisions; no
   change needed, but adds a primary structural reference.
 
 - NEW (ASCC2-ASCC3 scaffold interface; disease principle): A dedicated
@@ -67,7 +67,7 @@ CONFIRMS / NEW / PROVISIONAL below.
   N-terminal arms, and shows somatic cancer mutations at this evolutionarily
   conserved interface reduce ASCC2-ASCC3 affinity -- a "loss of scaffold
   coupling" disease principle rather than loss of helicase catalysis
-  "interaction of DNA repair factors ASCC2 and ASCC3 is affected by somatic cancer mutations" (PMID:33139697) ((Jia 2020)). This is mechanistic context for the
+  "interaction of DNA repair factors ASCC2 and ASCC3 is affected by somatic cancer mutations" (PMID:33139697) (Jia 2020). This is mechanistic context for the
   ASCC2-ASCC3 interaction (relevant to the GO:0005515 MARK_AS_OVER_ANNOTATED
   decision on PMID:29997253) and to GO:1990391 DNA repair complex. Does not
   change actions; supports representing the interaction via complex/process
@@ -76,7 +76,7 @@ CONFIRMS / NEW / PROVISIONAL below.
 - NEW (pathway selection / complex modularity): TRIP4 and ALKBH3 bind ASCC3
   mutually exclusively, so the ASCC3 motor is directed either to RQC (TRIP4 /
   RQT complex) or to DNA alkylation repair (ALKBH3 complex); ASCC2 is shared by
-  both assemblies as the K63-Ub reader [source: PMID:37019967 "TRIP4 binds ASCC3 mutually exclusively with the DNA/RNA dealkylase, ALKBH3"] ((Jia 2023)). This
+  both assemblies as the K63-Ub reader [source: PMID:37019967 "TRIP4 binds ASCC3 mutually exclusively with the DNA/RNA dealkylase, ALKBH3"] (Jia 2023). This
   reinforces, with a mechanistic basis, why ASCC2 has dual nuclear-repair and
   cytosolic-RQC roles in the review.
 
@@ -85,14 +85,14 @@ CONFIRMS / NEW / PROVISIONAL below.
   disassembly; ASCC can split monosomes, polysome queues, and even 48S
   complexes given (i) >=30-35 nt of 3' mRNA downstream of the P site and (ii)
   sufficiently long K63-linked ubiquitin chains on uS10/eS10
-  "Ribosomal collision is not a prerequisite for ZNF598-mediated ribosome ubiquitination and disassembly of ribosomal complexes by ASCC" (PMID:38366554) ((Miscicka 2024)). Consistent with existing GO:0032790 / GO:0072344 / GO:0070530
+  "Ribosomal collision is not a prerequisite for ZNF598-mediated ribosome ubiquitination and disassembly of ribosomal complexes by ASCC" (PMID:38366554) (Miscicka 2024). Consistent with existing GO:0032790 / GO:0072344 / GO:0070530
   decisions; sharpens the mechanism but does not change any action.
 
 - CONFIRMS (RQC synthesis / in vivo vs in vitro tension): A 2024 review
   reiterates ASCC2 CUE-mediated K63-Ub recognition as the recruitment step for
   ASCC ribosome splitting, and notes context-dependence between strong in vitro
   requirement and partial in vivo dispensability of ASCC2 ubiquitin binding
-  "Ubiquitin-dependent translation control mechanisms: Degradation and beyond" (PMID:39661518) ((Ford 2024)). Supports the existing suggested question
+  "Ubiquitin-dependent translation control mechanisms: Degradation and beyond" (PMID:39661518) (Ford 2024). Supports the existing suggested question
   about whether CUE binding is required under endogenous conditions.
 
 - PROVISIONAL / LOW-CONFIDENCE (disease associations, NOT used to change

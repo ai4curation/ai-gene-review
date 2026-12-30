@@ -24,7 +24,7 @@ prostaglandin A2-glutathione diastereomers, 2'3'-cGAMP, sphingosine-1-phosphate,
 and vincristine.
 
 Substrate breadth / physiological substrates
-[source: PMID:9426231 "The human multidrug resistance protein MRP1 mediates transport of organic"] (substrates conjugated to glutathione, glucuronide, or sulfate):
+[source: PMID:9426231 "The human multidrug resistance protein MRP1 mediates transport of organic substrates conjugated to glutathione, glucuronide, or sulfate"]:
 glutathione-, glucuronide- and sulfate-conjugates. Basolateral export of GSH-prostaglandin A
 conjugates shown in polarized MDCKII cells, consistent with
 [source: PMID:9426231 "the lateral localization of human MRP1 in these cells"].
@@ -32,7 +32,7 @@ conjugates shown in polarized MDCKII cells, consistent with
 ## Multidrug resistance (drug efflux)
 
 MRP1 confers resistance to a structurally diverse range of drugs. In transfected HEK cells,
-[source: PMID:9281595 "human MRP has also been shown to be a primary active transporter of a"] (structurally diverse range of organic anionic conjugates);
+[source: PMID:9281595 "human MRP has also been shown to be a primary active transporter of a structurally diverse range of organic anionic conjugates"];
 mouse and human orthologs
 [source: PMID:9281595 "mrp and MRP conferred similar drug resistance profiles, with the"] (exception that only MRP conferred resistance to the anthracyclines tested).
 Many unmodified drugs (vincristine) are co-transported only in the presence of GSH. EC 7.6.2.2
@@ -42,7 +42,7 @@ Many unmodified drugs (vincristine) are co-transported only in the presence of G
 
 - Glutathione / GSSG export: main pathway for GSH release from astrocytes; upregulated by
   monomeric amyloid-beta [source: PMID:26200696 "the transporter ABCC1 (also referred to as MRP1) that is the main pathway for GSH release"],
-  [source: PMID:26200696 "cortical ABCC1 was significantly increased in temporal register with the surge of"] (Abeta levels).
+  [source: PMID:26200696 "cortical ABCC1 was significantly increased in temporal register with the surge of Abeta levels"].
   UniProt: MRP1 can "export both GSH and its oxidized form GSSG in a protective mechanism"
   "that limits cellular damage especially during oxidative stress" (CC FUNCTION). → redox
   homeostasis / cytoprotection.
@@ -64,7 +64,7 @@ Many unmodified drugs (vincristine) are co-transported only in the presence of G
 Multi-pass plasma-membrane protein (extracytosolic N-terminus). In polarized epithelia MRP1 is
 predominantly basolateral:
 - Sertoli cells (blood-testis barrier): [source: PMID:24130369 "MRP1 was restricted to the basolateral membrane of Sertoli cells"] (IDA, full text, rat/macaque/human).
-- Choroid plexus / blood-CSF barrier: [source: PMID:25986174 "confirmed basolateral expression of ABCC1"]; functional efflux shown ([source: PMID:25986174 "Functionality of ABCC1, ABCC4, ABCB1"] (and ABCG2 could be shown in uptake assays)).
+- Choroid plexus / blood-CSF barrier: [source: PMID:25986174 "confirmed basolateral expression of ABCC1"]; functional efflux shown ([source: PMID:25986174 "Functionality of ABCC1, ABCC4, ABCB1 and ABCG2 could be shown in uptake assays"]).
 - Rat BBB: [source: PMID:18619525 "Mrp1 (Abcc1) appeared primarily abluminal by immunofluorescence"] (i.e. basal/abluminal), and basal-lateral in choroid plexus.
 - Retinal pigment epithelium: present on both surfaces [source: PMID:31791063 "Most drug transporters showed similar abundance on both RPE surfaces"] (apical + basolateral + lateral IDA).
 - Membrane/plasma-membrane proteomics: NK-cell membrane proteome (HDA, [PMID:19946888]), hCMEC/D3 ([source: PMID:23137377 "MRP1 and ATA1 were found only in hCMEC/D3 cells"]), RPE plasma membranes ([source: PMID:28112518 "MRP1, MRP5, GLUT1, 4F2hc, TAUT, CAT1,"]).

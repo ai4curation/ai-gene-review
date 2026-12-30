@@ -17,7 +17,7 @@ Enhances the phosphorylation of NF-kappa-B p65 subunit RELA by TBK1."
 
 ## Innate antiviral immunity / type I IFN
 
-"NAK-associated protein 1 participates in both the TLR3 and the cytoplasmic pathways in type I IFN induction" (PMID:17142768) ((Sasai et al., abstract-only in cache)) — NAP1 is a shared adaptor
+"NAK-associated protein 1 participates in both the TLR3 and the cytoplasmic pathways in type I IFN induction" (PMID:17142768) (Sasai et al., abstract-only in cache) — NAP1 is a shared adaptor
 downstream of TLR3 (via TICAM1/TRIF) and the cytoplasmic RIG-I/MDA5 pathway feeding IRF3
 activation and type I IFN (IFN-β). This paper is the ComplexPortal source for the NAS annotations:
 defense response to virus (GO:0051607), type I IFN-mediated signaling (GO:0060337), and

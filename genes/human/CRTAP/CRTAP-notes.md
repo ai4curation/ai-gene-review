@@ -66,7 +66,7 @@ CRTAP is a TPR-like α-helical (leprecan-domain) scaffold subunit.
 Biallelic loss-of-function CRTAP variants cause autosomal recessive osteogenesis
 imperfecta type VII (OI7, MIM:610682), a severe-to-lethal bone dysplasia with
 rhizomelia, overmodified type I collagen, reduced bone mass, fractures.
-- "CRTAP is required for prolyl 3-hydroxylation and mutations cause recessive osteogenesis imperfecta." (PMID:17055431) ((title; UniProt FUNCTION + DISEASE))
+- "CRTAP is required for prolyl 3-hydroxylation and mutations cause recessive osteogenesis imperfecta." (PMID:17055431) (title; UniProt FUNCTION + DISEASE)
 - UniProt DISEASE: OI7 autosomal recessive (ECO:0000269|PubMed:17055431,
   18566967, 19550437, 21955071).
 Crtap-knockout mice have recessive osteochondrodystrophy with loss of prolyl

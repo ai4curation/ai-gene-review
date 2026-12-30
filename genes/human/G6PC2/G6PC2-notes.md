@@ -108,7 +108,7 @@ Same conclusion as mouse, reached on human evidence, plus one row mouse did not 
   G6PC2's path is PTN000971890 > ... > PTN002650241 > PTN000287500 > ... > PTN002488967
   (projects/BGEEDB_EXPRESSION/data/panther_leaves.tsv).
 - **Biology.** G6PC2 is pancreas and islet restricted
-  [source: file:human/G6PC2/G6PC2-uniprot.txt "Specifically expressed in pancreas and also"] ((detected to a lower extent in testis), ECO:0000269|PubMed:11297555). In islet cells
+  [source: file:human/G6PC2/G6PC2-uniprot.txt "Specifically expressed in pancreas and also"] (detected to a lower extent in testis, ECO:0000269|PubMed:11297555). In islet cells
   its substrate is glucokinase-derived G6P, so its activity is a futile substrate cycle
   that lowers glycolytic flux [source: PMID:25552595 "glucose cycling was abolished in G6pc2 KO mouse islets, confirming that G6pc2 opposes the action of the glucose sensor glucokinase by hydrolyzing G6P"], not a route from pyruvate, lactate, glycerol or amino
   acids to glucose (the GO definition of gluconeogenesis). Islet cells do not export

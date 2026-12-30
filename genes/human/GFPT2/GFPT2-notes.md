@@ -18,7 +18,7 @@
 ## Biological process (core)
 - First step of UDP-N-acetyl-alpha-D-glucosamine biosynthesis via glucosamine 6-phosphate (UniProt PATHWAY: "Nucleotide-sugar biosynthesis; UDP-N-acetyl-alpha-D-glucosamine biosynthesis; alpha-D-glucosamine 6-phosphate from D-fructose 6-phosphate: step 1/1") [file:human/GFPT2/GFPT2-uniprot.txt].
 - GO BP terms: **GO:0006048** "UDP-N-acetylglucosamine biosynthetic process" (the whole-pathway process this step initiates; IDA in GOA from PMID:35229715, plus IBA and Reactome TAS) and **GO:0006002** "fructose 6-phosphate metabolic process" (the substrate-consuming process; IDA from PMID:35229715). Both are supported and appropriate.
-- Downstream, HBP output (UDP-GlcNAc) supplies precursors for N-/O-linked protein glycosylation [source: file:human/GFPT2/GFPT2-uniprot.txt "likely regulates the availability of precursors for N- and O-linked"] [source: file:human/GFPT2/GFPT2-uniprot.txt "protein glycosylation"] ((By similarity)). The IBA GO:0006487 "protein N-linked glycosylation" annotation in UniProt DR is a downstream/context BP, not a direct GFPT2 function; it is not in this GOA seed.
+- Downstream, HBP output (UDP-GlcNAc) supplies precursors for N-/O-linked protein glycosylation [source: file:human/GFPT2/GFPT2-uniprot.txt "likely regulates the availability of precursors for N- and O-linked"] [source: file:human/GFPT2/GFPT2-uniprot.txt "protein glycosylation"] (By similarity). The IBA GO:0006487 "protein N-linked glycosylation" annotation in UniProt DR is a downstream/context BP, not a direct GFPT2 function; it is not in this GOA seed.
 
 ## Localization
 - **Cytosol** (GO:0005829), from Reactome TAS. HBP enzymes act in the cytosol; consistent with a soluble metabolic enzyme with no predicted TM/signal features. ACCEPT.

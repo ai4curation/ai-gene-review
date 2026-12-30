@@ -123,7 +123,7 @@ proteome paper was checked but its text does not name AARS2, so it was not used.
 inferential lines agree on the mitochondrial matrix (GO:0005759):
 
 1. Targeting: UniProt annotates a cleavable N-terminal transit peptide and no
-   transmembrane or intramembrane segment [source: file:human/AARS2/AARS2-uniprot.txt "TRANSIT 1..23"] ((HAMAP MF_03133); chain 24..985).
+   transmembrane or intramembrane segment [source: file:human/AARS2/AARS2-uniprot.txt "TRANSIT 1..23"] (HAMAP MF_03133; chain 24..985).
 2. Core function: AARS2 charges mtDNA-encoded mitochondrial tRNA(Ala), which is
    transcribed, matured and used in translation in the matrix [source: PMID:32080176 "Hs mt AlaRS charges cognate mt tRNAAla but not mt tRNAs specific for Asp, Leu, or Ser."] [source: PMID:32080176 "mtDNA-encoded mt tRNAs have undergone an unprecedented metamorphosis"].
 3. Editing context: the serine-editing requirement is related to the matrix amino acid
