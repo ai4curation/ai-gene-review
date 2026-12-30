@@ -134,7 +134,8 @@ captured. PMIDs below were resolved from the report DOIs via PubMed and verified
 - CONFIRMS (core): NIX is an OMM tail-anchored selective-autophagy (mitophagy) receptor that engages
   ATG8/LC3-GABARAP via its LIR and is central to programmed mitochondrial clearance in erythroid
   maturation; also contributes to basal mitophagy. Consistent with existing GO:1901524 / GO:0005741 /
-  PMID:20200478 annotations. "Coordinating BNIP3/NIX-mediated mitophagy in space and time" (PMID:39377319) (Niemi & Friedman 2024 review); [PMID:34597467 Marinkovic & Novak 2021 review].
+  PMID:20200478 annotations. [PMID:39377319 Niemi & Friedman 2024 review "Coordinating BNIP3/NIX-mediated
+  mitophagy in space and time"]; [PMID:34597467 Marinkovic & Novak 2021 review].
 
 - NEW (mechanism — initiation beyond LC3 binding): Beyond the LIR, NIX has a minimal essential region
   (MER) that binds and recruits the autophagy effector WIPI2 to mitochondria; both LIR and MER are

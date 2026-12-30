@@ -17,7 +17,7 @@ UniProt: Q96L12 (CALR3_HUMAN), 384 aa, gene CALR3 (synonym CRT2), HGNC:20407, ch
 - Testis-specific / testis-enriched expression. [file:human/CALR3/CALR3-uniprot.txt TISSUE SPECIFICITY
   "Testis specific. {ECO:0000269|PubMed:12384296}"; HPA "Tissue enriched (testis)"]
 - Originally identified as a novel testis calreticulin isoform.
-  "Identification of a novel calreticulin isoform (Crt2) in human and mouse" (PMID:12384296)
+  [PMID:12384296 "Identification of a novel calreticulin isoform (Crt2) in human and mouse"]
 
 ## Function
 - During spermatogenesis, CALR3 (calsperin) acts as a (lectin-independent) molecular chaperone

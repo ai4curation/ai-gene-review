@@ -15,7 +15,7 @@ transmembrane protein amnionless (AMN), forming the **cubam** endocytic receptor
 
 - **Cubam receptor:** cubilin + AMN. Three cubilin chains combine into an intertwined
   β-helix that docks onto AMN; AMN provides the transmembrane anchor and clathrin-coated-pit
-  internalization signals [PMID:30523278, PMID:14576052; quoted from the paper, not in our copy: cubilin and AMN are subunits of a novel cubilin/AMN (cubam) complex]. UniProt: "Component of the cubam complex composed of
+  internalization signals [source: PMID:14576052 "cubilin and AMN are subunits of a novel cubilin/AMN (cubam) complex"] (PMID:30523278). UniProt: "Component of the cubam complex composed of
   one CUBN trimer and one AMN chain." AMN is required for cubilin surface expression and
   glycosylation maturation; without AMN cubilin is retained in the ER [PMID:29402915;
   PMID:14576052].

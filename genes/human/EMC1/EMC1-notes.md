@@ -14,7 +14,7 @@
 - Catalytic insertase vestibule is formed by EMC3 + EMC6, NOT EMC1 [PMID:32439656 "occurs via an enclosed hydrophilic vestibule within the membrane formed by the subunits EMC3 and EMC6"]. EMC1 contributes as a structural lumenal scaffold subunit (contributes_to / part_of qualifiers in GOA reflect this complex-level contribution).
 
 ## Localization
-- ER membrane (IDA) first established in the ERAD interaction-mapping study that identified EMC subunits [PMID:22119785, file:human/EMC1/EMC1-uniprot.txt; quoted from the paper, not in our copy: SUBCELLULAR LOCATION: Endoplasmic reticulum membrane].
+- ER membrane (IDA) first established in the ERAD interaction-mapping study that identified EMC subunits [source: file:human/EMC1/EMC1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"] (PMID:22119785).
 
 ## Disease
 - Biallelic/monoallelic variants cause CAVIPMR (cerebellar atrophy, visual impairment, psychomotor retardation; MIM 616875), AR neurodegenerative disorder [file:human/EMC1/EMC1-uniprot.txt "Cerebellar atrophy, visual impairment, and psychomotor"]. Variants: T82M, G471R, G868R (PMID:26942288); A144T in retinitis pigmentosa (uncertain; PMID:23105016).

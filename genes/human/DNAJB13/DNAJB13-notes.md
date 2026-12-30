@@ -7,7 +7,7 @@
 ## Core function
 - Structural/co-chaperone component of the axonemal **radial spoke complex** (radial spoke stalk),
   essential for motility of sperm flagella and motile (respiratory) cilia.
-  [PMID:27486783; quoted from the paper, not in our copy: Functions as part of axonemal radial spoke complexes that play an important part in the motility of sperm and cilia.; (UniProt FUNCTION)]
+  [source: file:human/DNAJB13/DNAJB13-uniprot.txt "Functions as part of axonemal radial spoke complexes that play an important part in the motility of sperm and cilia."] (PMID:27486783) ((UniProt FUNCTION))
 - The Chlamydomonas ortholog localizes to radial spokes [PMID:27486783 "a gene encoding a HSP40 co-chaperone whose ortholog in the flagellated alga Chlamydomonas localizes to the radial spokes."].
 - Homodimer; component of radial spoke complex 1 (RS1) spoke stalk together with RSPH14, DYDC1, ROPN1L, NME5 (UniProt SUBUNIT).
 - RS1 composition / function in mammalian flagella confirmed by Iqub mouse model [PMID:36417862].

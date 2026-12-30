@@ -65,7 +65,7 @@ review:
   APC/C, pairing with the RING subunit ANAPC11 to form the Apc2-Apc11 cullin-RING
   catalytic core that recruits and activates ubiquitin-loaded E2 enzymes; APC/C is
   a RING E3 that does not form a covalent E3~Ub intermediate. This matches the
-  existing core_functions and ACCEPT annotations [PMID:30449648, Watson 2019; quoted from the paper, not in our copy: Posing the APC/C E3 ubiquitin ligase; PMID:11739784 minimal Apc2-Apc11 module].
+  existing core_functions and ACCEPT annotations [source: file:human/ANAPC2/ANAPC2-deep-research-falcon.md "Posing the APC/C E3 ubiquitin ligase"] (Watson 2019) (PMID:30449648) (PMID:11739784 minimal Apc2-Apc11 module).
 
 - NEW (structural detail, mechanism): Time-resolved cryo-EM of active human APC/C
   during substrate polyubiquitination shows a two-E2 division of labor where the
@@ -74,7 +74,7 @@ review:
   APC2-APC4; UBE2S CTP allosterically stabilizes a catalytically active "CRL up"
   state and increases UBE2C recruitment. APC2 thus directly contributes E2-docking
   surfaces (WHB; APC2-APC4 groove) and a mobile "CRL up/down" catalytic arm
-  "Time-resolved cryo-EM (TR-EM) analysis of substrate polyubiquitination by the RING E3 anaphase-promoting complex/cyclosome (APC/C)." (PMID:37735619) (Bodrug 2023) (doi:10.1038/s41594-023-01105-5). This
+  [source: PMID:37735619 "Time-resolved cryo-EM (TR-EM) analysis of substrate polyubiquitination by the RING E3 anaphase-promoting complex/cyclosome (APC/C)."] (Bodrug 2023) (doi:10.1038/s41594-023-01105-5). This
   enriches but does not contradict the existing K11-ubiquitination / scaffold
   annotations.
 

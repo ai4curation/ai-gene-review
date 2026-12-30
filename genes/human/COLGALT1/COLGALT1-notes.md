@@ -8,7 +8,7 @@
 - 622 aa precursor; signal peptide 1-29, chain 30-622; C-terminal RDEL (619-622) ER retention motif.
 
 ## Core function
-- Beta(1-O)galactosyltransferase that transfers galactose from UDP-alpha-D-galactose onto (5R)-5-hydroxy-L-lysine (hydroxylysine, Hyl) residues of collagen, forming Gal-O-Hyl. This is the FIRST step of collagen O-linked glycosylation; the resulting galactose is the acceptor for subsequent alpha1,2-glucosylation, yielding the conserved Glc(alpha1-2)Gal disaccharide [PMID:19075007, PMID:27402836; quoted from the paper, not in our copy: Nascent procollagen chains are modified ... and glycosylation of selected hydroxylysine (Hyl) residues].
+- Beta(1-O)galactosyltransferase that transfers galactose from UDP-alpha-D-galactose onto (5R)-5-hydroxy-L-lysine (hydroxylysine, Hyl) residues of collagen, forming Gal-O-Hyl. This is the FIRST step of collagen O-linked glycosylation; the resulting galactose is the acceptor for subsequent alpha1,2-glucosylation, yielding the conserved Glc(alpha1-2)Gal disaccharide [PMID:19075007, PMID:27402836; not found word for word in our copy: Nascent procollagen chains are modified ... and glycosylation of selected hydroxylysine (Hyl) residues].
 - Reaction: (5R)-5-hydroxy-L-lysyl-[collagen] + UDP-alpha-D-galactose = (5R)-5-O-(beta-D-galactosyl)-5-hydroxy-L-lysyl-[collagen] + UDP + H+ (RHEA:12637) [file:human/COLGALT1/COLGALT1-uniprot.txt CATALYTIC ACTIVITY].
 - Schegg et al. identified GLT25D1/GLT25D2 as the two beta(1-O)galactosyltransferases that initiate core glycosylation of collagen and also act on the collagenous domain of MBL [PMID:19075007 (UniProt FUNCTION/CATALYTIC ACTIVITY)].
 - KM for UDP-galactose ~18.7 uM (PubMed:19075007) / 29.9 uM (PubMed:22216269).

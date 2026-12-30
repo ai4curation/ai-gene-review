@@ -84,7 +84,7 @@ transmembrane anchor or are fully released in soluble form"].
 ICaCC in a paracrine fashion."]; [PMID:25781344 "These results demonstrate that
 CLCA1-dependent ICaCC in 293T cells are indeed carried by TMEM16A."]; [PMID:25781344
 "These results indicate that exogenous secreted CLCA1 colocalizes with and enhances the
-fraction of TMEM16A located at the cell surface."]; [PMID:25781344; quoted from the paper, not in our copy: These results indicate that N-CLCA1 engages TMEM16A on the surface of HEK293T cells, and suggests that the enhanced TMEM16A level is a consequence of stabilization by CLCA1.] All human CLCA1
+fraction of TMEM16A located at the cell surface."]; [source: PMID:25781344 "These results indicate that N-CLCA1 engages TMEM16A on the surface of HEK293T cells, and suggests that the enhanced TMEM16A level is a consequence of stabilization by CLCA1.10.7554/eLife.05875.007Figure 5.N-CLCA1"] All human CLCA1
 constructs in HEK293T cells; full text cached and read.
 
 **2017 and 2020, the interacting module.** [PMID:28420732 "the von Willebrand factor type A

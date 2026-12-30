@@ -17,7 +17,7 @@ V-ATPases are ATP-hydrolysis-driven proton pumps that acidify intracellular comp
 Subunit G 1 is one of three G-subunit paralogs in humans (G1, G2, G3). G1 is ubiquitously expressed.
 
 The V1 complex contains three peripheral stalks, each consisting of EG heterodimers.
-[PMID:33065002; quoted from the paper, not in our copy: The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H]
+[source: file:human/ATP6V1G1/ATP6V1G1-uniprot.txt "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"] (PMID:33065002)
 
 The G subunit forms heterodimers with the E subunit, and these peripheral stalks link V1 to V0.
 [PMID:17360703 "This confirms that a4 and G3 are component subunits of the same proton pump and explains the observed epitope masking. This interaction was also found to be a more general feature of human H(+)-ATPases, as similar G1/a1, G3/a1, and G1/a4 interactions were also demonstrated. These interactions represent a novel link between the V(1) and V(0) domains in man, which is known to be required for H(+)-ATPase assembly and regulation."]

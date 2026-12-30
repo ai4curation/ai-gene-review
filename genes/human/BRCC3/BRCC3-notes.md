@@ -14,7 +14,7 @@ M67.004, peptidase M67A family / BRCC36 subfamily. The MPN domain spans residues
 the JAMM motif at 122–135 with the three catalytic Zn(2+) ligands His122, His124 and Asp135
 [file:human/BRCC3/BRCC3-uniprot.txt, "MOTIF          122..135" / "BINDING         122"]. Mutating
 `HSH122-124` to `QSQ` abolishes both catalysis and biological function
-[source: file:human/BRCC3/BRCC3-uniprot.txt "HSH->QSQ: Abolishes metalloprotease activity and FT function in DNA repair."].
+[source: file:human/BRCC3/BRCC3-uniprot.txt "HSH->QSQ: Abolishes metalloprotease activity and function in DNA repair."].
 
 PANTHER places it in PTHR10410 (the MPN/JAMM family that also contains PSMD14/Poh1, COPS5/CSN5 and
 the catalytically dead eIF3H), subfamily PTHR10410:SF34 "LYS-63-SPECIFIC DEUBIQUITINASE BRCC36"
@@ -72,7 +72,7 @@ This arm is experimentally solid for BRCC36 itself but has no biological-process
 - [PMID:26195665 "BRISC is a microtubule (MT)-associated protein complex that predominantly localizes to the minus ends of K-fibers and spindle poles and directly binds to MTs; importantly, BRISC promotes the assembly of functional bipolar spindle by deubiquitinating the essential spindle assembly factor nuclear mitotic apparatus (NuMA)."]
 - Catalysis is required, shown by rescue with wild type but not the catalytic mutant: [PMID:26195665 "these mitotic defects raised by BRCC36 depletion were partially rescued by the coexpression of CFP-BRCC36res WT, but not that of the DUB-inactive CFP-BRCC36res QSQ"]
 - Kinetochore attachment: [PMID:26195665 "The number of MTs that attached to kinetochores was reduced, and some lateral contacts (instead of typical end-on attachments) between MTs and kinetochores were observed in BRCC36-silenced cells"]
-- UniProt summarises both outcomes [source: file:human/BRCC3/BRCC3-uniprot.txt "The BRISC complex CC is required for normal mitotic spindle assembly and microtubule CC attachment to kinetochores via its role in deubiquitinating NUMA1"].
+- UniProt summarises both outcomes [source: file:human/BRCC3/BRCC3-uniprot.txt "The BRISC complex is required for normal mitotic spindle assembly and microtubule attachment to kinetochores via its role in deubiquitinating NUMA1"].
 
 **Comparator check before proposing the two spindle BP terms** (QuickGO, `aspect=biological_process`,
 2026-12-02). Same-role BRISC/BRCA1-A scaffold subunits carry them and the catalytic subunit does not:

@@ -15,7 +15,7 @@ complex IV (cytochrome c oxidase)**. It is **non-catalytic**.
   MT-CO1 [UniProt FUNCTION/SUBUNIT; PMID:23260140].
 - MITRAC **couples MT-CO1 (COX1) translation to complex IV assembly**: it stabilises
   newly synthesised MT-CO1 and coordinates its progression into the assembly pathway
-  [PMID:23260140, PMID:26321642; quoted from the paper, not in our copy: regulates mitochondrial translation of COX1 mRNA].
+  [source: PMID:26321642 "regulates mitochondrial translation of COX1 mRNA"] (PMID:23260140).
 - COA3 sits in an **early CIV assembly intermediate (COX1–COA3–COX14)** together with the
   IMS twin-CX9C protein CMC1 [PMID:28082314, "the cardiomyopathy proteins COA3 and COX14";
   "CMC1 stabilizes a COX1-COA3-COX14 complex before the incorporation of COX4"].

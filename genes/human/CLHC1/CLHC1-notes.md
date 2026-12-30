@@ -18,7 +18,7 @@ The relevant PANTHER family is PTHR10292, but CLHC1 occupies the mammalian CLHC1
 
 ## Existing GO annotations and interaction evidence
 
-GOA contains three IPI rows for GO:0005515 `protein binding`, all assigned by IntAct from PMID:25416956. The partners are LMO2 (P25791), SGF29 (Q96ES7), and CEP170P1 (Q96L14). [source: file:human/CLHC1/CLHC1-goa.tsv "PMID:25416956	UniProtKB:P25791"] [source: file:human/CLHC1/CLHC1-goa.tsv "PMID:25416956	UniProtKB:Q96ES7"] [source: file:human/CLHC1/CLHC1-goa.tsv "PMID:25416956	UniProtKB:Q96L14"]
+GOA contains three IPI rows for GO:0005515 `protein binding`, all assigned by IntAct from PMID:25416956. The partners are LMO2 (P25791), SGF29 (Q96ES7), and CEP170P1 (Q96L14). [file:human/CLHC1/CLHC1-goa.tsv: PMID:25416956\tUniProtKB:P25791] [file:human/CLHC1/CLHC1-goa.tsv: PMID:25416956\tUniProtKB:Q96ES7] [file:human/CLHC1/CLHC1-goa.tsv: PMID:25416956\tUniProtKB:Q96L14]
 
 UniProt independently exposes the same three binary-interaction records, each with `NbExp=3`. [source: file:human/CLHC1/CLHC1-uniprot.txt "Q8NHS4; Q96L14: CEP170P1; NbExp=3"] [source: file:human/CLHC1/CLHC1-uniprot.txt "Q8NHS4; P25791: LMO2; NbExp=3"] [source: file:human/CLHC1/CLHC1-uniprot.txt "Q8NHS4; Q96ES7: SGF29; NbExp=3"]
 

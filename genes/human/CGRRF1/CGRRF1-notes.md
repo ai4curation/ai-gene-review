@@ -21,7 +21,7 @@
 - The only MF annotation in GOA is GO:0005515 protein binding (IPI), derived entirely from the HuRI high-throughput binary interactome (Y2H) screen [PMID:32296183 "a human 'all-by-all' reference interactome map... HuRI"]. UniProt INTERACTION lists ~30 partners, predominantly other multi-pass / single-pass membrane or ER/Golgi proteins (e.g., BET1, CYB5B, MARCHF5, RHBDD1, ZFPL1, YIPF6, JAGN1, SCAMP4). These are systematic Y2H hits, not validated functional partners, and are consistent with membrane-protein co-localization rather than a defined molecular function. Bare "protein binding" is uninformative.
 
 ## Tissue expression
-- Ubiquitously expressed; high in testis and cerebellum [PMID:27485036; quoted from the paper, not in our copy: Ubiquitously expressed with high expression in testis and the cerebellum]. HPA: low tissue specificity.
+- Ubiquitously expressed; high in testis and cerebellum [source: file:human/CGRRF1/CGRRF1-uniprot.txt "Ubiquitously expressed with high expression in testis and the cerebellum"] (PMID:27485036). HPA: low tissue specificity.
 
 ## Summary of curation decisions
 - MF GO:0005515 protein binding (IPI, HuRI) -> MARK_AS_OVER_ANNOTATED (uninformative, HT only).

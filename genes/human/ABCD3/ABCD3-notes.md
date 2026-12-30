@@ -23,7 +23,7 @@ ABCD3 (ATP-binding cassette sub-family D member 3), also known as PMP70, is a pe
 ### ATPase and Thioesterase Activities
 - Purified NBF of PMP70: KM for ATP = 8.2 uM; ATP-specific, no GTPase activity [PMID:11248239]
 - G478R mutation decreased ATP binding; S572I decreased ATPase activity [PMID:11248239]
-- Reconstituted in proteoliposomes: displays stable ATPase activity (inhibited by AlF3) and acyl-CoA thioesterase activity [source: PMID:29397936 "were found to possess an equal levels of acyl-CoA thioesterase activity."]
+- Reconstituted in proteoliposomes: displays stable ATPase activity (inhibited by AlF3) and acyl-CoA thioesterase activity [source: PMID:29397936 "Furthermore, ABCD1‒4 were found to possess an equal levels of acyl-CoA thioesterase activity."]
 
 ### Cryo-EM Structural Studies
 1. **Xu et al. 2024 (PMID:39223112)** - Cell Discovery

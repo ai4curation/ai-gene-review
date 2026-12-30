@@ -69,7 +69,7 @@ and GTP.
   (PMID:30811988, 31299200, 31544964, 32351706, 32912999, 33051594).
 - Nucleosome binding inactivates cGAS: cGAS binds the histone H2A-H2B acidic patch via an
   arginine anchor, blocking DNA binding/activation — structural basis established by multiple
-  cryo-EM studies [PMID:32911482, PMID:32912999; quoted from the paper, not in our copy: two cGAS monomers bridge two NCPs by binding the acidic patch of the histone H2A-H2B dimer and nucleosomal DNA; PMID:33051594]. This is
+  cryo-EM studies [source: PMID:32912999 "two cGAS monomers bridge two NCPs by binding the acidic patch of the histone H2A-H2B dimer and nucleosomal DNA"] (PMID:32911482) (PMID:33051594). This is
   the mechanism of GO:0031491 nucleosome binding and (uninformatively) chromatin binding.
 - Enzyme-independent nuclear moonlighting function: nuclear cGAS suppresses homologous
   recombination and promotes tumorigenesis: "Here we demonstrate that cGAS inhibits homologous
