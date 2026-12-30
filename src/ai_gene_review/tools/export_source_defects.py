@@ -6,8 +6,9 @@ under ``source_defects`` (see ``docs/source_defects.md``). They appear in these
 places:
 
 * ``existing_annotations[].review.source_defects`` in gene reviews
-  (``genes/*/*/*-ai-review.yaml``), where the defective record is the GOA/MOD
-  annotation row described by the enclosing ``existing_annotations`` entry;
+  (``genes/*/*/*-ai-review.yaml``), where the defective record is usually the
+  GOA/MOD annotation row described by the enclosing ``existing_annotations``
+  entry, and otherwise is named by ``record`` (often a propagated row's donor);
 * ``references[].reference_review.source_defects`` in gene reviews, where the
   defect is in a cited source's own text (a MOD gene description, a UniProt
   FUNCTION comment);

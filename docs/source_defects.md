@@ -19,7 +19,10 @@ should fix, in a form from which a report to that resource can be generated.
 - Gene reviews: `existing_annotations[].review.source_defects`. The defective
   record is usually the GOA/MOD row described by the enclosing annotation, so
   `record` is usually left unset. When the defect is in a *different* record,
-  set `record` to it: see "Propagated rows" below.
+  set `record` to it: usually a propagated row's donor (see "Propagated rows"
+  below), sometimes another record the row leans on, such as an InterPro entry
+  (`InterPro:IPR025703`), a UniProt comment (`UniProtKB:P50870`) or a GO-CAM
+  activity (`gomodel:.../...`).
 - GO-CAM reviews: `activity_reviews[].source_defects`. Set `record` to the
   activity id.
 - Functional isoforms: `functional_isoforms[].source_defects`, for a defect in
@@ -57,7 +60,7 @@ should fix, in a form from which a report to that resource can be generated.
 | `resource` | yes | Who must fix it. For a GOA row this is the `assigned_by` group (`TAIR`, `MGI`, ...), not GOA. A GO-CAM model is `GO_CAM`. Pipelines and non-MOD resources have their own values too - see [Choosing a resource](#choosing-a-resource). |
 | `record` | no | Id of the defective record when it is not the enclosing annotation. When it is set, `requested_change` describes what should happen to **that** record, not to the enclosing row. |
 | `slot` | no | The field holding `asserted_value`, in the source's own terms: `enabled_by` or `has_input` for a GO-CAM activity; `DB_Object_ID`, `DB:Reference`, `With/From`, `Evidence_Code` or `Qualifier` for a GAF row. |
-| `requested_change` | no | `REPOINT` (replace with `corrected_value`), `DELETE_VALUE` (drop the value, keep the record), `DELETE_ROW`, `ADD` (add `corrected_value`, which the record lacks), or `CHECK` (the right change depends on information we could not see; the explanation gives the alternatives). |
+| `requested_change` | no | `REPOINT` (replace with `corrected_value`), `DELETE_VALUE` (drop the value, keep the record), `DELETE_ROW`, `ADD` (add `corrected_value`, which the record lacks), or `CHECK` (the right change depends on information we could not see; the explanation gives the alternatives, and `corrected_value` may name a candidate direction — see below). |
 | `asserted_value` | yes | What the source says now, as a CURIE (`AGI_LocusCode:AT2G45160`, `PMID:32213638`). For `requested_change: ADD` nothing wrong is asserted, so this names the record that lacks the value (the same CURIE as `record`, e.g. `UniProtKB:Q96PV0` for a missing isoform); group `ADD` rows separately when analysing asserted values. |
 | `corrected_value` / `corrected_label` | no | What it should say, when known. Leave unset when the value is wrong but the right one is unknown. |
 | `cause` | no | `SYMBOL_COLLISION`, `LEGACY_ALIAS`, `IDENTIFIER_TRANSPOSITION`, `SEQUENCE_MISMAPPING`, `CONTAMINANT`, `OVER_PROPAGATION`, `SCOPE_OVER_REACH`, `LABEL_WITHOUT_DEFINITION`, `SPECULATION_AS_ASSERTION`, `PRACTICE_CHANGE`, `ORTHOLOG_TRANSFER_AS_EXPERIMENTAL`, `CONTEXT_NOT_ASSAYED`, `BACKGROUND_CLAIM_CURATED`, `OVERINTERPRETED_RESULT`, `OTHER`, `UNKNOWN`. The first five are gene-identity confusions; the next seven are pipeline, process and evidence mechanisms; the next two are misreadings of a sound paper - see [Choosing a cause](#choosing-a-cause). |
@@ -142,7 +145,7 @@ exception.
 TreeGrafter row (`GO_REF:0000118`) whose remedy is a PAINT edit at a PAINT node —
 "the holder of the defective record" picks out two different groups. Name both nodes
 in the `explanation` so the reader lands in the right place whichever report carries
-it, and prefer `CHECK`, which commits to nothing. This is not settled.
+it, and prefer `CHECK`, which commits to no specific edit. This is not settled.
 
 ## `CHECK` may name a candidate correction
 
@@ -150,6 +153,13 @@ it, and prefer `CHECK`, which commits to nothing. This is not settled.
 may still carry `corrected_value`: read as "if the check confirms the problem, this is
 the direction". 920 of the 3233 `CHECK` defects in gene reviews do this. Use it when
 you have a specific replacement in mind and `REPOINT` would overstate your confidence.
+
+**State the candidate in `explanation` as well.** `_describe_change` in
+`export_source_defects.py` renders a `CHECK` row as "check <asserted> (alternatives in
+the explanation)" and does not interpolate `corrected_value`, so a candidate recorded
+only in that field reaches the TSV but never the Markdown report sent to the resource.
+Until the exporter is taught to append it, the `explanation` is the only place the
+reader will see it.
 
 ## Generating reports
 
