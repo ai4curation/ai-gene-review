@@ -53,3 +53,30 @@ The cell-line study uses HPA043383, graded Approved. Immunofluorescent staining 
 ## Family survey
 
 PANTHER 19.0 reference alignment and tree: 47 SF1 sequences in 39 species. The QuickGO experimental descendant query (ECO:0000269) for each accession returned hits for Q6V702, Q810M1, Q9VFY6. A separate search of the family node GAF found no IBD, IRD or IKR assertion. InterPro reports 1,300 protein matches. The five reviewed members in the entries CSV form a smaller set.
+
+## Human cytoplasm annotation identifiers
+
+QuickGO returned the following human ISS records on 2026-12-30. The record identifier and date distinguish the two entries in the GOA file. [Exact-term query](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=Q6V702&goId=GO%3A0005737&goUsage=exact)
+
+| QuickGO record | Date | Qualifier | Term | Evidence | Reference | Donor |
+| --- | --- | --- | --- | --- | --- | --- |
+| UniProtKB:Q6V702!29150466 | 2019-03-08 | located_in | GO:0005737 | ISS | GO_REF:0000024 | UniProtKB:Q810M1 |
+| UniProtKB:Q6V702!29150467 | 2020-11-29 | located_in | GO:0005737 | ISS | GO_REF:0000024 | UniProtKB:Q810M1 |
+
+## Drosophila SF1 assignments and root
+
+The first four fields of the [PANTHER 19.0 fruit fly sequence classification](https://data.pantherdb.org/ftp/sequence_classifications/19.0/PANTHER_Sequence_Classification_files/PTHR19.0_fruit_fly) identify each fly protein and its subfamily.
+
+```text
+DROME|FlyBase=FBgn0031721|UniProtKB=Q9VMP5	Q9VMP5	Dmel\CG14017	PTHR33588:SF1
+DROME|FlyBase=FBgn0031430|UniProtKB=Q9VQD0	Q9VQD0	Dmel\CG3528	PTHR33588:SF1
+DROME|FlyBase=FBgn0031720|UniProtKB=Q9VMP6	Q9VMP6	Dmel\CG14013	PTHR33588:SF1
+DROME|FlyBase=FBgn0038122|UniProtKB=Q9VFY6	Q9VFY6	Dmel\CG8138	PTHR33588:SF1
+```
+
+The [PANTHER 19.0 TreeGrafter release](https://data.pantherdb.org/ftp/downloads/TreeGrafter/PANTHER19.0_data.tar.gz) assigns SF1 to the tree root and all 47 leaves.
+
+```text
+family	root	PTN	subfamily	descendant leaves
+PTHR33588	AN0	PTN002130370	PTHR33588:SF1	47
+```
