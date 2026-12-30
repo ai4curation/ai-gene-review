@@ -16,7 +16,7 @@
 
 - Recombinant human MyHC-emb expressed in C2C12 is an actin-activated ATPase that moves actin filaments
   in vitro [source: PMID:20080549 "In this study we describe a mammalian muscle cell expression system and the functional analysis of all six recombinant human type II skeletal muscle myosin isoforms."] [source: PMID:20080549 "MyHC-Embryonic was also determined not to copurify with detectable associated light chains, but was capable of directing actin-filament motility"]. Lowest Vmax and slowest filament velocity of the human skeletal isoforms.
-- Transient kinetics of human embryonic S1 (WT and FSS mutants R672H, R672C, T178I) [source: PMID:26945064 "Our data suggest that the WT embryonic myosin motor is similar in contractile speed to the slow type I/β cardiac based on the rate constant for ADP release and ADP affinity for actin-myosin."] [source: PMID:26945064 "These mutations therefore seriously disrupt myosin function."] (FSS mutants slow the ATP hydrolysis step and Vmax).
+- Transient kinetics of human embryonic S1 (WT and FSS mutants R672H, R672C, T178I) [source: PMID:26945064 "Our data suggest that the WT embryonic myosin motor is similar in contractile speed to the slow type I/β cardiac based on the rate constant for ADP release and ADP affinity for actin-myosin."]; FSS mutants slow the ATP hydrolysis step and Vmax: [source: PMID:26945064 "These mutations therefore seriously disrupt myosin function."].
 - Cross-isoform comparison of the ATPase cycle (embryonic vs perinatal and adult isoforms)
   [source: PMID:31387944 "The perinatal is distinct from the embryonic isoform"].
 - Homologous R672C/H in embryonic myosin vs R671C beta-cardiac: divergent effects on molecular power

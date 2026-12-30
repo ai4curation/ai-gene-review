@@ -48,7 +48,7 @@ Class IA PI3K regulatory subunit alpha. 724 aa. Family: PI3K p85 subunit family.
   [source: PMID:19289601 "MyD88 and p85 were shown previously to co-immunoprecipitate"]; ICOS costimulation /
   Tfh differentiation [source: PMID:30523347 "required for p85 recruitment to ICOS and subsequent PI3K activation"] [source: PMID:30523347 "fails to support TFH development"]; B/T cell differentiation; IL-18 signaling.
 - ER stress / UPR: p85α interacts with XBP1 and increases its nuclear accumulation
-  [source: PMID:20348923 "transcriptional mediator of the unfolded protein response (UPR), in an"] [source: PMID:20348923 "ER stress-dependent accumulation of nuclear XBP-1, decreased induction of UPR"] (ER stress-dependent manner; knockdown gives) (target genes and increased apoptosis). Drives the cluster of
+  [source: PMID:20348923 "transcriptional mediator of the unfolded protein response (UPR), in an"] ER stress-dependent manner; knockdown gives [source: PMID:20348923 "ER stress-dependent accumulation of nuclear XBP-1, decreased induction of UPR"] (target genes and increased apoptosis). Drives the cluster of
   XBP1-related BP annotations (nuclear import, transcription, RNA splicing, anti-apoptosis, UPR).
 - Cytoskeleton (BH domain / Rho-family GTPases): lamellipodium/filopodium assembly, stress-fiber,
   focal-adhesion disassembly, cell spreading (mostly ISS from mouse Pik3r1 / IEA).

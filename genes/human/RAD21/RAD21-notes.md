@@ -42,7 +42,7 @@ relationship was handled on the enzyme side.
 
 ## 4. DNA damage
 
-- [source: PMID:19629043 "Cohesin also becomes enriched at DNA double-strand break sites and facilitates recombinational DNA repair."] [source: PMID:19629043 "Here, we report that cohesin is essential for the DNA damage-induced G2/M checkpoint."] [source: PMID:19629043 "In contrast to cohesin's role in DNA repair, the checkpoint function of cohesin is independent of its ability to mediate cohesion."] [source: PMID:19629043 "almost all mitotic cells contained broken chromosomes, most of which were highly fragmented"] (Scc1-depleted mitotic cells).
+- [source: PMID:19629043 "Cohesin also becomes enriched at DNA double-strand break sites and facilitates recombinational DNA repair."] [source: PMID:19629043 "Here, we report that cohesin is essential for the DNA damage-induced G2/M checkpoint."] [source: PMID:19629043 "In contrast to cohesin's role in DNA repair, the checkpoint function of cohesin is independent of its ability to mediate cohesion."]; Scc1-depleted mitotic cells: [source: PMID:19629043 "almost all mitotic cells contained broken chromosomes, most of which were highly fragmented"].
 - [source: PMID:17349791 "Like cohesin, sororin is also needed for efficient repair of DNA double-strand breaks in G2."]
 - Reactome R-HSA-3108212: NSMCE2 SUMOylates RAD21; SUMOylation needed for sister chromatid recombination.
 - The original human TAS annotations (DSB repair, DNA recombination, reciprocal meiotic recombination)

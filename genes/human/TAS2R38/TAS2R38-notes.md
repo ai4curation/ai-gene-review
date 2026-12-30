@@ -16,7 +16,7 @@ gustducin -> PLCB2 -> IP3/Ca2+ -> TRPM5 [source: file:human/TAS2R38/TAS2R38-unip
 ## PAV/AVI polymorphism
 Three linked coding SNPs (A49P, A262V, I296V) define the common PAV ("taster") and AVI
 (hypofunctional, "non-taster") haplotypes underlying classical PTC/PROP taste-sensitivity
-variation [source: file:human/TAS2R38/TAS2R38-uniprot.txt "Variations in TAS2R38 are associated with the ability to taste phenylthiocarbamide (PTC tasting) [MIM:171200]; also called thiourea tasting."] [source: file:human/TAS2R38/TAS2R38-deep-research-falcon.md "Three strongly linked nonsynonymous variants at amino-acid positions **49, 262, and 296** generate the common haplotypes"] (falcon deep research).
+variation [source: file:human/TAS2R38/TAS2R38-uniprot.txt "Variations in TAS2R38 are associated with the ability to taste phenylthiocarbamide (PTC tasting) [MIM:171200]; also called thiourea tasting."]; falcon deep research: [source: file:human/TAS2R38/TAS2R38-deep-research-falcon.md "Three strongly linked nonsynonymous variants at amino-acid positions **49, 262, and 296** generate the common haplotypes"].
 
 ## Extraoral / innate-defense role (not annotated in GOA; recorded as a knowledge gap)
 Falcon deep-research synthesis (not independently verified against primary full text by this

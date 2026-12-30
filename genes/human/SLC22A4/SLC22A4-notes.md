@@ -36,7 +36,7 @@ facilitated transport" for all substrates.
 
 ### Acetylcholine (secondary physiological function)
 - OCTN1 catalyses bidirectional ACh transport, **principally export**, implicating
-  it in the non-neuronal cholinergic system [source: PMID:22569296 "physiological acetylcholine is principally exported by the"] [source: PMID:22569296 "Acetylcholine transport catalyzed by hOCTN1 revealed an asymmetric"] (transporter) (regulation by Na+).
+  it in the non-neuronal cholinergic system [source: PMID:22569296 "physiological acetylcholine is principally exported by the"] transporter; [source: PMID:22569296 "Acetylcholine transport catalyzed by hOCTN1 revealed an asymmetric"] (regulation by Na+).
   KM ~0.8–1 mM (low affinity). UniProt: [Q9H015 CC:FUNCTION "acetycholine,
   although the exact transport mechanism has not been fully" identified]. This is
   bidirectional, not strictly Na+-coupled; transport is inhibited by external Na+.
@@ -70,7 +70,7 @@ facilitated transport" for all substrates.
 ## Localization
 - **Primary: plasma membrane** — apical in intestinal/renal epithelia
   [source: file:human/SLC22A4/SLC22A4-uniprot.txt "Localized to the apical membrane of small"] (Q9H015 CC:SUBCELLULAR LOCATION) (PMID:20601551) (intestines), basal in Sertoli cells of the blood–testis barrier
-  [source: PMID:35307651 "OCTN) 1 primarily localized to the basal membrane of SCs"] [source: PMID:35307651 "Localized to the basal membrane of"] (Q9H015) (Sertoli cells).
+  [source: PMID:35307651 "OCTN) 1 primarily localized to the basal membrane of SCs"]; Q9H015 [source: PMID:35307651 "Localized to the basal membrane of"] (Sertoli cells).
 - **Mitochondrion (debated, secondary)** — Lamhonwah & Tein reported GFP/RFP-hOCTN1
   mitochondrial localization and L-carnitine uptake by isolated mitochondria
   [source: PMID:16729965 "report novel localization of the organic cation/carnitine transporter, OCTN1, to mitochondria"]; also HPA immunofluorescence (GO_REF:0000052)

@@ -14,9 +14,9 @@ in PIGK.
 - Cryo-EM structures confirm an equimolar heteropentamer; PIGK holds the catalytic
   triad; a GPI substrate-binding cleft is formed by transmembrane helices under
   PIGK, and PIGT contributes lipid-substrate binding residues (UniProt BINDING
-  461/521/523/527). [source: PMID:35551457 "revealing an equimolar"] [source: PMID:35551457 "endogenous GPI in the structure defines a composite cavity for the lipid"] (heteropentameric assembly); [source: PMID:35165458 "The PIGK subunit"] [source: PMID:35165458 "C206-H164-N58"] (is the catalytic component) (triad); [source: PMID:37684232 "replaces it with GPI via a transamidation reaction"].
+  461/521/523/527). [source: PMID:35551457 "revealing an equimolar"] heteropentameric assembly; [source: PMID:35551457 "endogenous GPI in the structure defines a composite cavity for the lipid"]; [source: PMID:35165458 "The PIGK subunit"] is the catalytic component; [source: PMID:35165458 "C206-H164-N58"] (triad); [source: PMID:37684232 "replaces it with GPI via a transamidation reaction"].
 - Localisation: ER membrane, single-pass type I membrane protein; ER retention is
-  encoded in its transmembrane span. [source: PMID:15713669 "PIG-T is a type I"] [source: PMID:15713669 "PIG-T revealed that it is ER-localized because of information in its"] (membrane glycoprotein) (transmembrane span).
+  encoded in its transmembrane span. [source: PMID:15713669 "PIG-T is a type I"] membrane glycoprotein; [source: PMID:15713669 "PIG-T revealed that it is ER-localized because of information in its"] (transmembrane span).
 
 ## Disease
 Biallelic loss-of-function variants cause **multiple congenital anomalies-hypotonia-

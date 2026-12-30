@@ -51,7 +51,7 @@
 
 ## Biological process
 - Makes the malate-aspartate shuttle directional/irreversible; transfers reducing equivalents (NADH)
-  into mitochondria [source: PMID:19641205 "supplies aspartate to the cytosol and, as a component of the"] [source: PMID:19641205 "malate-aspartate shuttle, enables mitochondrial oxidation of cytosolic NADH"] [source: PMID:24515575 "an essential component of the"] [source: PMID:24515575 "transfers NADH and H(+) reducing"] (neuronal malate/aspartate shuttle that) (equivalents). GO:0043490 malate-aspartate shuttle (IDA PMID:11566871; IGI PMID:37647199).
+  into mitochondria [source: PMID:19641205 "supplies aspartate to the cytosol and, as a component of the"] [source: PMID:19641205 "malate-aspartate shuttle, enables mitochondrial oxidation of cytosolic NADH"] [source: PMID:24515575 "an essential component of the"] neuronal malate/aspartate shuttle that [source: PMID:24515575 "transfers NADH and H(+) reducing"] (equivalents). GO:0043490 malate-aspartate shuttle (IDA PMID:11566871; IGI PMID:37647199).
 - Downstream transport processes: GO:0015810 aspartate transmembrane transport, GO:0015813 L-glutamate
   transmembrane transport (both IDA PMID:11566871/19641205/24515575) — components of the antiport.
 - Ca2+ regulation captured by GO:0051592 response to calcium ion (IDA PMID:11566871).
