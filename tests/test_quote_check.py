@@ -244,19 +244,26 @@ def test_main_checks_markdown_markers(tmp_path: Path, capsys, page, status, mess
 
 
 def test_default_markdown_scope(tmp_path: Path):
-    for name in ("projects/P.md", "projects/P/sub.md", "genes/human/X/X-notes.md"):
+    marker, older = 'A [source: PMID:1 "b"].', '[UniProt FUNCTION; PMID:1 "b"]'
+    checked = {
+        "projects/P.md": marker,
+        "projects/P/sub.md": older,
+        "genes/human/X/X-notes.md": older,
+        "genes/human/X/X-deep-research-manual.md": older,
+        "genes/human/X/X-bioinformatics/RESULTS.md": marker,
+        "modules/m-notes.md": marker,
+        "interpro/panther/PTHR1/PTHR1-notes.md": marker,
+    }
+    skipped = {
+        "projects/plain.md": "A claim [PMID:1].",
+        "genes/human/X/X-deep-research-falcon.md": marker,
+        "publications/PMID_1.md": marker,
+    }
+    for name, text in {**checked, **skipped}.items():
         (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
-        (tmp_path / name).write_text("text\n")
-    (tmp_path / "genes/human/Y").mkdir()
-    for name in ("Y-notes.md", "Y-deep-research-manual.md", "Y-deep-research-falcon.md"):
-        (tmp_path / "genes/human/Y" / name).write_text('A [source: PMID:1 "b"].\n')
-    found = [p.relative_to(tmp_path).as_posix() for p in default_markdown_files(tmp_path)]
-    assert sorted(found) == [
-        "genes/human/Y/Y-deep-research-manual.md",
-        "genes/human/Y/Y-notes.md",
-        "projects/P.md",
-        "projects/P/sub.md",
-    ]
+        (tmp_path / name).write_text(text)
+    found = {p.relative_to(tmp_path).as_posix() for p in default_markdown_files(tmp_path)}
+    assert found == set(checked)
 
 
 @pytest.mark.parametrize(
@@ -275,22 +282,6 @@ def test_main_checks_citations_without_a_quote(tmp_path: Path, capsys, entry, st
     path.write_text(yaml.safe_dump({"claims": [{"statement": "s", "supported_by": [entry]}]}))
     assert main([str(path)]) == status
     assert message in capsys.readouterr().out
-
-
-def test_gene_notes_are_checked_in_either_quote_form(tmp_path: Path):
-    folder = tmp_path / "genes/human/X"
-    folder.mkdir(parents=True)
-    pages = {
-        "X-notes.md": '[PMID:1 "words"]',
-        "X-bioinformatics.md": '[source: PMID:1 "words"]',
-        "X-plain.md": "A claim [PMID:1].",
-        "X-deep-research-falcon.md": '[PMID:1 "words"]',
-    }
-    for name, text in pages.items():
-        (folder / name).write_text(text)
-    names = [path.name for path in default_markdown_files(tmp_path)]
-    assert names == ["X-bioinformatics.md", "X-notes.md"]
-    assert check_markdown(pages["X-notes.md"]).marker_errors
 
 
 @pytest.mark.parametrize(

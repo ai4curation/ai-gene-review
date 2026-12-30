@@ -111,11 +111,18 @@ SIDECAR_GLOBS = (
     "interpro/*/*/*.yaml",
 )
 
-#: Pages whose quotes are ``[source: ID "exact words"]`` markers (``markdown_quotes``). Gene
-#: folders also hold providers' research reports, which are left out (``_is_our_own``).
-MARKDOWN_GLOBS = ("projects/**/*.md",)
-
-GENE_MARKDOWN_GLOBS = ("genes/*/*/*.md",)
+#: Markdown whose quotes are ``[source: ID "exact words"]`` markers (``markdown_quotes``).
+#: Research reports from providers are left out (``_is_our_own``).
+MARKDOWN_GLOBS = (
+    "projects/**/*.md",
+    "genes/*/*/**/*.md",
+    "modules/*.md",
+    "interpro/**/*.md",
+    "gocams/**/*.md",
+    "rules/**/*.md",
+    "terms/**/*.md",
+    "issues/**/*.md",
+)
 
 #: Directories excluded from the default scope: frozen experiment snapshots whose
 #: ``file:`` ids were written relative to a copied tree, not to this repository.
@@ -342,7 +349,10 @@ def citation_errors(data: Any, project_root: Path = PROJECT_ROOT) -> List[str]:
         ).strip()
         if not ref:
             yield f"{path} names no source; give its reference_id"
-        elif not str(fields.get("supporting_text") or "").strip() and local_prefix(ref) is not None:
+        elif (
+            not str(fields.get("supporting_text") or "").strip()
+            and local_prefix(ref) is not None
+        ):
             if resolve_local_source(ref, project_root) is None:
                 yield f"{path} cites {ref}, which does not exist"
 
@@ -396,7 +406,7 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
 
 
 def _is_our_own(path: Path) -> bool:
-    """Whether we wrote a gene markdown file; a provider's research report is kept as it came.
+    """Whether we wrote a markdown file; a provider's research report is kept as it came.
 
     >>> _is_our_own(Path("X-notes.md")), _is_our_own(Path("X-deep-research-falcon.md"))
     (True, False)
@@ -410,19 +420,14 @@ def _is_our_own(path: Path) -> bool:
 
 def default_markdown_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     """The markdown pages ``just validate-quotes`` checks when no files are given."""
-    pages = [
+    pages = {path for pattern in MARKDOWN_GLOBS for path in project_root.glob(pattern)}
+    return sorted(
         path
-        for pattern in MARKDOWN_GLOBS
-        for path in project_root.glob(pattern)
-        if not any(part in EXCLUDED_PARTS for part in path.parts)
-    ]
-    notes = [
-        path
-        for pattern in GENE_MARKDOWN_GLOBS
-        for path in project_root.glob(pattern)
-        if _is_our_own(path) and holds_markers(path.read_text())
-    ]
-    return sorted([*pages, *notes])
+        for path in pages
+        if _is_our_own(path)
+        and not any(part in EXCLUDED_PARTS for part in path.parts)
+        and holds_markers(path.read_text())
+    )
 
 
 @dataclass(frozen=True)

@@ -207,7 +207,7 @@ When creating a new review, always make sure files are in place:
 
 This creates the uniprot, goa files, and a stub for the gene review.
 
-The next thing is for you to do deep research on that gene and make a GENE-notes.md file, with citations inline (e.g [PMID:12345 title, "<supporting text>"]). In some cases this will have been done ahead of time for you.
+The next thing is for you to do deep research on that gene and make a GENE-notes.md file, with citations inline (e.g. `[source: PMID:12345 "<supporting text>"]`). In some cases this will have been done ahead of time for you.
 
 ## Reviewing existing annotations
 
@@ -983,8 +983,11 @@ that copy with the quote.
 **Quotes in markdown.** In project pages and gene notes, write a quote as
 `[source: PMID:12345 "exact words"]`: on one line, with no double quote inside the excerpt
 (leave out a passage with `...`). This is the marker linkml-reference-validator uses for
-markdown reports. `just validate-quotes` checks every marker in project pages and in the
-markdown we write in gene folders; the older `[PMID:12345 "words"]` form is an error. Quoted text without a marker is not
+markdown reports. `just validate-quotes` checks every marker in the
+markdown we write under `projects/`, `genes/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `terms/`
+and `issues/`. The older `[PMID:12345 "words"]` form is an error there, also behind a label
+(`[UniProt FUNCTION; PMID:12345 "words"]`): put the label after the marker. A marker formatted as code
+is an example and is not checked. Quoted text without a marker is not
 checked, so mark every sentence you quote from a paper. The check cannot see two mistakes:
 your own emphasis inside the quote (keep it outside), and a title that matches only because
 the cited paper lists it in its references. Write a title as `"Title" (PMID:12345)`.

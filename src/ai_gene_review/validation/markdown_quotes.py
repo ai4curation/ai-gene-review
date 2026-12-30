@@ -23,8 +23,16 @@ MARKER = re.compile(r'\[source:[ \t]*(\S+)[ \t]+["“]([^"“”\n]+)["”]\]')
 
 _MARKER_START = re.compile(r"\[source:")
 _NO_QUOTE = re.compile(r"\[source:[ \t]*([^\s\]\"“]+)[ \t]*\]")
+#: A bracket that names a source and then opens a quote, with or without a label first; it
+#: may run over lines but not over a blank one. Group 1 is the source.
+_IN_BRACKET = r'(?:[^\]\["“\n]|\n(?!\s*\n))*?'
 _OLD_FORM = re.compile(
-    r'\[(?:PMID|DOI|PMC|Reactome|file|url):[^\]\[\n"“]*\s["“]', re.IGNORECASE
+    r"\[(?!source:)"
+    + _IN_BRACKET
+    + r"(?<![\w/])((?:PMID|DOI|PMC|Reactome|file|url):[^\s,;\"“\]]+)"
+    + _IN_BRACKET
+    + r'\s["“]',
+    re.IGNORECASE,
 )
 #: Fenced blocks and inline code show syntax; they do not quote anything.
 _CODE = re.compile(r"^[ \t]*(```|~~~).*?^[ \t]*\1|(`+)[^`\n]+?\2", re.M | re.S)
@@ -81,6 +89,8 @@ def malformed_markers(text: str) -> List[str]:
     ['line 1: this marker has no quote; add the exact words, or cite the source as [PMID:1]']
     >>> malformed_markers('\\n[PMID:1 "words"]')
     ['line 2: write [source: PMID:1 "..."], not [PMID:1 "..."]']
+    >>> malformed_markers('[UniProt FUNCTION; PMID:1,\\n  "words"]')
+    ['line 1: write [source: PMID:1 "..."], not [PMID:1 "..."]']
     """
     body = _without_code(text)
     good = {m.start() for m in MARKER.finditer(body)}
@@ -101,7 +111,7 @@ def malformed_markers(text: str) -> List[str]:
             )
         problems.append((m.start(), problem))
     for m in _OLD_FORM.finditer(body):
-        source = m.group()[1:-1].split()[0].rstrip(",;")
+        source = m.group(1)
         problems.append(
             (m.start(), f'write [source: {source} "..."], not [{source} "..."]')
         )
