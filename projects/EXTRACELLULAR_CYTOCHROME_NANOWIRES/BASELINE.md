@@ -102,7 +102,8 @@ Geobacteraceae not used to derive them, each with known OmcS-family members from
 | *G. daltonii* (held out) | 3,798 | 19 | 18 | **14** | 2 / 2 |
 
 The bolded column is the named-family stage, which is the one the drift note below found to be a
-dated reading rather than a constant; this table was read at `cd21555` and is not re-measured here.
+dated reading rather than a constant. This table was measured on 2026-11-16 and is not
+re-measured here.
 
 **The refinements cost no recall.** Precision improves by about a third, and every
 known member that entered the refinement came out of it. The single miss, *C.
@@ -124,8 +125,8 @@ SignalP over every proteome. Measuring first made that unnecessary. Running with
 | *C. bemidjiense* | 12 | 16 | 4/5 → **5/5** |
 | *G. daltonii* | 14 | 17 | 2/2 → 2/2 |
 
-Both columns pass through the named-family stage, so these too are a dated reading — see the drift
-note below.
+Both columns pass through the named-family stage, so these too are a dated reading — measured on
+2026-11-15; see the drift note below.
 
 Dropping the clause costs about 25% more candidates and buys complete recall: 11/11
 known members across the three organisms instead of 10/11, with `B5EHF0` recovered.
@@ -388,10 +389,12 @@ arginine, tryptophan and lysine, so not ligating residues; heme 3 has none.
 The sequence at 113 reads `C-A-C-H`: a **`CXCH`**, one residue shorter than canonical, whose
 histidine is exactly the proximal ligand the paper names.
 
-**Read the `covalent` note carefully, because on its own it proves nothing.** In this record
-every one of the eight histidines (30, 38, **73**, 89, 104, 116, 120, 308) carries both
-`axial binding residue` and `covalent`, and every one of the six cysteines (34, 37, 88, 113,
-115, 307) carries `covalent` alone. So `covalent` on a His marks the modelled Fe–N bond, not a
+**Read the `covalent` note carefully, because on its own it proves nothing.** Of the positions
+appearing in this record's heme `BINDING` features, every one of the eight histidines (30, 38,
+**73**, 89, 104, 116, 120, 308) carries both `axial binding residue` and `covalent`, and every
+one of the six cysteines (34, 37, 88, 113, 115, 307) carries `covalent` alone. Those are counts
+within the features: the 385-residue sequence itself holds eleven histidines and twelve
+cysteines. So `covalent` on a His marks the modelled Fe–N bond, not a
 thioether — including on His73, the residue the paper places on the *neighbouring* subunit.
 The thioether evidence is the two cysteines, and the conclusion rests on them: Cys113 and
 Cys115 are intra-subunit, so the covalent attachment is, whatever the His annotations say.
