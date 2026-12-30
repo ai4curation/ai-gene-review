@@ -44,8 +44,10 @@ explicitly, once per key, after validation and before the test suite, so fixture
 cannot publish modified data. A failing validation step skips the test suite of
 that run.
 
-Superseded PR and main-push runs are cancelled. Integration, scheduled and manual
-runs have unique concurrency groups. Queue CI failure is blocking; GitHub removes
+Superseded PR runs are cancelled. Main push runs finish: with the queue off, frequent
+merges otherwise cancel every main build. A newer merge replaces only the pending main
+run, which GitHub still lists as cancelled. Revisit this if the queue is turned on.
+Integration, scheduled and manual runs have unique concurrency groups. Queue CI failure is blocking; GitHub removes
 the failing entry.
 
 ## Shepherd admission

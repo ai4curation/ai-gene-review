@@ -9,7 +9,7 @@
   - Dinuclear $\text{Ni}^{2+}$ metallocenter ligands (`ChEBI:CHEBI:49786`):
     - $\text{Ni}_1$: His139, His141, and bridging N6-carboxylysine Lys222 (`MOD_RES 222`) + His365 (`BINDING 365`, Asp365)
     - $\text{Ni}_2$: bridging N6-carboxylysine Lys222, His251, His277
-    - Substrate binding: His224; General acid proton donor: His325 (`ACT_SITE 325`) [UniProtKB:C5CY00, "Note=Binds 2 nickel ions per subunit. {ECO:0000255|HAMAP-Rule:MF_01953};"].
+    - Substrate binding: His224; General acid proton donor: His325 (`ACT_SITE 325`) [source: file:VARPS/ureC/ureC-uniprot.txt "Note=Binds 2 nickel ions per subunit. {ECO:0000255|HAMAP-Rule:MF_01953};"].
 
 ## 2. Pathway Context & Module Linkage
 - **Existing Reusable Module:** [`modules/urease_biogenesis_urea_hydrolysis.yaml`](file:///Users/cjm/orca/workspaces/ai-gene-review/aigr-variovorax/modules/urease_biogenesis_urea_hydrolysis.yaml) (`MODULE:urease_biogenesis_urea_hydrolysis`).

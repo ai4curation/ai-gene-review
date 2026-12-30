@@ -22,6 +22,8 @@ from ruamel.yaml.comments import CommentedMap
 from ruamel.yaml.tokens import ScalarToken
 from typing import Tuple, Optional, List, Dict, Any
 import requests
+
+from ai_gene_review import uniprot_http
 import time
 import yaml
 import re
@@ -800,7 +802,7 @@ def expand_organism_name(organism: str) -> str:
             # Query UniProt taxonomy API
             url = "https://rest.uniprot.org/taxonomy/stream"
             params = {"query": f"mnemonic:{organism}", "format": "json", "size": "1"}
-            response = requests.get(url, params=params, timeout=10)
+            response = uniprot_http.requests_get(url, params=params, timeout=10)
             response.raise_for_status()
 
             results = response.json().get("results", [])
@@ -815,7 +817,7 @@ def expand_organism_name(organism: str) -> str:
             # Query UniProt taxonomy API with taxon ID
             url = "https://rest.uniprot.org/taxonomy/stream"
             params = {"query": f"id:{organism}", "format": "json", "size": "1"}
-            response = requests.get(url, params=params, timeout=10)
+            response = uniprot_http.requests_get(url, params=params, timeout=10)
             response.raise_for_status()
 
             results = response.json().get("results", [])
@@ -839,7 +841,7 @@ def get_organism_name_from_uniprot(uniprot_id: str) -> Optional[str]:
     """
     try:
         url = f"https://rest.uniprot.org/uniprotkb/{uniprot_id}?format=json&fields=organism_name"
-        response = requests.get(url, timeout=10)
+        response = uniprot_http.requests_get(url, timeout=10)
         response.raise_for_status()
 
         data = response.json()
@@ -918,7 +920,7 @@ def _resolve_taxon_name(taxon_id: str) -> str:
         # UniProt taxonomy API scientificName -- the string QuickGO mirrors.
         url = "https://rest.uniprot.org/taxonomy/stream"
         params = {"query": f"id:{taxon_id}", "format": "json", "size": "1"}
-        response = requests.get(url, params=params, timeout=10)
+        response = uniprot_http.requests_get(url, params=params, timeout=10)
         response.raise_for_status()
         results = response.json().get("results", [])
         name = ""
@@ -1007,7 +1009,7 @@ def resolve_organism_code_to_taxon(organism_code: str) -> Optional[str]:
         # Query UniProt taxonomy API with the mnemonic
         url = "https://rest.uniprot.org/taxonomy/stream"
         params = {"query": f"mnemonic:{organism_code}", "format": "json", "size": "1"}
-        response = requests.get(url, params=params, timeout=10)
+        response = uniprot_http.requests_get(url, params=params, timeout=10)
         response.raise_for_status()
 
         results = response.json().get("results", [])
@@ -1109,7 +1111,7 @@ def uniprot_by_gene_taxon(
 
     # Make request
     url = "https://rest.uniprot.org/uniprotkb/stream"
-    response = requests.get(url, params=params, timeout=30)
+    response = uniprot_http.requests_get(url, params=params, timeout=30)
     response.raise_for_status()
 
     # Parse results
@@ -1251,7 +1253,7 @@ def fetch_uniprot_data(uniprot_id: str) -> str:
         ValueError: If UniProt data cannot be fetched
     """
     url = f"https://rest.uniprot.org/uniprotkb/{uniprot_id}.txt"
-    response = requests.get(url)
+    response = uniprot_http.requests_get(url, timeout=60)
 
     if response.status_code != 200:
         raise ValueError(

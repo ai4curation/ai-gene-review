@@ -3,10 +3,9 @@
 ## 2026-07-20
 
 - Target identity: PP_0787 / UniProtKB Q88PR1, NadC-family quinolinate
-  phosphoribosyltransferase [UniProtKB:Q88PR1, "Belongs to the NadC/ModD family."].
+  phosphoribosyltransferase [source: file:PSEPK/nadC/nadC-uniprot.txt "Belongs to the NadC/ModD family."].
 - Reaction: quinolinate plus PRPP yields NaMN, carbon dioxide, and diphosphate in
-  the physiological biosynthetic direction [UniProtKB:Q88PR1,
-  "Reaction=nicotinate beta-D-ribonucleotide + CO2 + diphosphate = quinolinate + 5-phospho-alpha-D-ribose 1-diphosphate + 2 H(+)"]
+  the physiological biosynthetic direction [source: file:PSEPK/nadC/nadC-uniprot.txt "Reaction=nicotinate beta-D-ribonucleotide + CO2 + diphosphate = quinolinate + 5-phospho-alpha-D-ribose 1-diphosphate + 2 H(+)"]
   [RHEA:12733, quinolinate phosphoribosyltransferase reaction].
 - Family grounding: PTHR32179; PAINT node PTN000789406 carries GO:0004514 with
   characterized seed P30011 [GO_REF:0000033, PTHR32179 PAINT tree].

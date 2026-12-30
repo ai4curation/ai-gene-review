@@ -1,10 +1,8 @@
 """Tests for the GO-CAM structural linter (ai_gene_review.gocam_lint).
 
-Graph-rule tests run on real cached models under gocams/. Ontology tests need
+Graph-rule tests run on frozen copies of real models. Ontology tests need
 the oaklib GO SQLite build and are marked integration.
 """
-
-from pathlib import Path
 
 import pytest
 
@@ -19,8 +17,9 @@ from ai_gene_review.gocam_lint import (
     load_model,
     near_duplicate_models,
 )
+from tests.frozen_repo import FROZEN_REPO
 
-GOCAMS = Path(__file__).resolve().parents[1] / "gocams"
+GOCAMS = FROZEN_REPO / "gocams"
 
 
 def _model(model_id: str):
@@ -194,7 +193,7 @@ def test_cli_rejects_bad_options(args, message):
 
     from ai_gene_review.cli import app
 
-    result = CliRunner().invoke(app, ["gocam-lint", "--no-ontology", *args])
+    result = CliRunner().invoke(app, ["gocam-lint", "--no-ontology", "--cache-dir", str(GOCAMS), *args])
     assert result.exit_code != 0
     assert message in _plain(result.output)
 
@@ -217,7 +216,7 @@ def test_cli_corpus_rule_runs():
     from ai_gene_review.cli import app
 
     result = CliRunner().invoke(
-        app, ["gocam-lint", "--no-ontology", "--rule", "near_duplicate_models",
+        app, ["gocam-lint", "--no-ontology", "--cache-dir", str(GOCAMS), "--rule", "near_duplicate_models",
               "62b4ffe300004525", "62b4ffe300004489"])
     assert result.exit_code == 0, result.output
     assert "near_duplicate_models" in result.output

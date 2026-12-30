@@ -47,11 +47,11 @@ Product: 3-ketoacyl-CoA thiolase, peroxisomal (peroxisomal thiolase 1).
   via Reactome — wrong MF; over-annotation.
 - **PMID:2318981** (Clayton 1990, abstract only). Bile acid profiles in a patient whose liver had NO
   immunoreactive peroxisomal 3-oxoacyl-CoA thiolase; accumulation of C27 bile-acid intermediates
-  (varanic acid, THCA). [PMID:2318981 "whose \nliver contained no immunoreactive peroxisomal 3-oxoacyl-CoA thiolase"]. Supports VLCFA metabolic process (IMP) and bile acid metabolic process (IMP, non-core).
+  (varanic acid, THCA). [source: PMID:2318981 "whose liver contained no immunoreactive peroxisomal 3-oxoacyl-CoA thiolase"]. Supports VLCFA metabolic process (IMP) and bile acid metabolic process (IMP, non-core).
 - **PMID:2365812** (Heikoop 1990, abstract only). RCDP fibroblasts: impaired maturation of peroxisomal
   3-oxoacyl-CoA thiolase; reduced thiolase activity reduces peroxisomal beta-oxidation of palmitoyl-CoA;
   peroxisomal localization via catalase-containing fractions. Supports fatty acid beta-oxidation (IMP)
-  and peroxisome localization (IDA). [PMID:2365812 "The reduction of 3-oxoacyl-CoA \nthiolase activity results in a decrease in the rate of peroxisomal \nbeta-oxidation of palmitoyl-CoA."]
+  and peroxisome localization (IDA). [source: PMID:2365812 "The reduction of 3-oxoacyl-CoA thiolase activity results in a decrease in the rate of peroxisomal beta-oxidation of palmitoyl-CoA."]
 - **PMID:22057399** (Kunze 2011, full text). PTS2/PEX7 import; ACAA1 (acyl-CoA thiolase) is a mammalian
   PTS2-carrying protein "exerting the last step of fatty acid beta-oxidation". Mutagenesis of the PTS2.
   Supports peroxisome localization (IDA, is_active_in). [PMID:22057399 "acyl-CoA thiolase exerting the last step of fatty acid β-oxidation"].

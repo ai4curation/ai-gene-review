@@ -1,0 +1,19 @@
+# RpsN (uS14, PP_0467) in KT2440
+
+## Native protein and ortholog structure
+
+Supplementary Table S1 lists “rpsN”, “PP_0467”, “Q88QM2” and “30S ribosomal protein S14” in the three KT2440 controls (Add. File_2_Tab1, row 554). “This work delivers the first comprehensive systems biology insight into the electrogenic phenotype of P. putida KT2440 through carefully conducted transcriptomic, proteomic, and metabolomic analyses.” [PMID 39261865](https://pubmed.ncbi.nlm.nih.gov/39261865/) [Published workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC11389600.1/12934_2024_2509_MOESM3_ESM.xlsx) · [Control values](rpsN-bioinformatics/Weimer-Table-S1.tsv)
+
+In the PAO1 initiation complex, chain N contacts 16S RNA, uS3 and uS10. “70 S ribosomes were purified from P. aeruginosa PAO1 as previously reported44 with some modifications.” “We report cryo-EM structures of the Pseudomonas aeruginosa 70S-IC bound to IF2, mRNA, and initiator fMet-tRNAifMet.” [PMID 35697706](https://pubmed.ncbi.nlm.nih.gov/35697706/) [Measured contacts](rpsN-bioinformatics/RESULTS.md)
+
+## 16S RNA binding and assembly
+
+The E. coli S7/S14/S19 particle gives a group footprint. “14C-labelled proteins from E. coli 30S ribosomal subunits were isolated by HPLC, and selected groups of these proteins were reconstituted with 32P-labelled 16S RNA.” “Protein S7 alone gave no protected fragments, but S7 together with S14 and S19 protected an RNA region comprising the sequences 936-965, 972-1030, 1208-1262 and 1285-1379 of the 16S RNA.” [PMID 2438658](https://pubmed.ncbi.nlm.nih.gov/2438658/) Differential probing identifies a change attributable to S14. “We have used rapid probing methods to follow the changes in reactivity of residues in 16 S rRNA to chemical and enzymatic probes as ribosomal proteins S2, S3, S10, S13 and S14 are assembled into 30 S subunits.” “Proteins S13 and S14 each affect the reactivities of different residues which are adjacent to regions previously found protected by S19.” [PMID 2459390](https://pubmed.ncbi.nlm.nih.gov/2459390/) Supplying purified S3 and S14 together improves the activity of the reconstituted particles. “Supplementation of the protein component with pure S3 and S14 leads to an enhancement of the activity of the reconstituted product.” [PMID 3533932](https://pubmed.ncbi.nlm.nih.gov/3533932/)
+
+In the B. subtilis replacement study, the heterologous S14 persisted in the 30S fraction while the amounts of S2 and S3 fell. “In the present study, the C+ type S14 from Bacillus subtilis ribosomes (S14BsC+) were completely replaced by the heterologous C- long type of S14 from Escherichia coli (S14Ec) or Synechococcus elongatus (S14Se).” “The abundance of ribosomal proteins S2 and S3 in the 30S fraction in these mutants was reduced while that of S14 was not significantly decreased.” [PMID 33649148](https://pubmed.ncbi.nlm.nih.gov/33649148/)
+
+## tRNA binding by the assembled particle
+
+The puromycin-modified S14 reconstitution measures tRNA binding by the 30S subunit and 70S ribosome. The experiment leaves direct binding by uS14 unresolved. “We show that reconstituted 30S subunits, in which all of the S14 present is stoichiometrically modified with puromycin and all other ribosomal components are present in unmodified form, lack Phe-tRNAPhe binding activity and further that 70S ribosomes containing such reconstituted 30S subunits have substantially diminished binding activity to both the A and P sites, as differentiated through use of tetracycline.” [PMID 3542041](https://pubmed.ncbi.nlm.nih.gov/3542041/)
+
+I searched Europe PMC for KT2440, Pseudomonas putida or Pseudomonas alloputida with rpsN, PP_0467, Q88QM2 or “ribosomal protein S14”. The native proteomics establishes expression. The RNA and assembly assignments use bacterial ortholog experiments. I reviewed the papers and supplementary table manually after the research providers were unavailable. The FEBA lookup had no reachable source for PP_0467.

@@ -43,7 +43,7 @@ Human RAD51C / RAD51L2 / R51H3 / FANCO. RAD51 paralog. 376 aa, chr17q. RecA fami
   [PMID:20413593 "Rad51 and the related HR proteins Rad51C and Xrcc3 exist in human mitochondria ... Depletion of Rad51, Rad51C, or Xrcc3 results in a dramatic decrease in mtDNA copy number"]
 
 - Regulates Rad51 stability (cytoplasmic/perinuclear pools; ubiquitin-mediated proteolysis of Rad51):
-  [PMID:16215984 "we are able to detect endogenous Rad51C and Xrcc3 in human cells ... Rad51C plays an important role in regulating this [Rad51 ubiquitin-proteasome degradation] process"]
+  [PMID:16215984; quoted from the paper, not in our copy: we are able to detect endogenous Rad51C and Xrcc3 in human cells ... Rad51C plays an important role in regulating this [Rad51 ubiquitin-proteasome degradation] process]
 
 - Mitotic protection: RAD51B/RAD51C depletion → G2/M arrest; paralogs protect against mitotic defects/aneuploidy:
   [PMID:23108668 "inhibition of RAD51B or RAD51C induces G2/M cell cycle arrest in HeLa cells"]

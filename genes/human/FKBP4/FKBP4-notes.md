@@ -17,13 +17,12 @@ Domains: two FKBP-type PPIase domains (50-138 active; 167-253), three TPR repeat
 - Recruits dynein motor to receptor-HSP90 complexes, promoting NR3C1 transport to nucleus
   [uniprot "Interacts with dynein; causes partially NR3C1 transport to the nucleus."].
 - PPIase activity controls neuronal growth cones via TRPC1 channel opening
-  [PMID:19945390; uniprot "The isomerase activity controls neuronal growth cones via
-  regulation of TRPC1 channel opening."]; F67/D68 mutation reduces catalytic activity toward TRPC1.
+  [source: file:human/FKBP4/FKBP4-uniprot.txt "The isomerase activity controls neuronal growth cones via regulation of TRPC1 channel opening."] (uniprot) (PMID:19945390); F67/D68 mutation reduces catalytic activity toward TRPC1.
 - Regulator of microtubule dynamics by inhibiting MAPT/TAU promotion of microtubule assembly
   [uniprot "Also acts as a regulator of microtubule dynamics by inhibiting MAPT/TAU ability
   to promote microtubule assembly."]; C-terminal region (375-458) prevents tubulin polymerization.
 - May have protective role against oxidative stress in mitochondria (shuttles mito->nucleus)
-  [PMID:21730050; uniprot "May have a protective role against oxidative stress in mitochondria."].
+  [source: file:human/FKBP4/FKBP4-uniprot.txt "May have a protective role against oxidative stress in mitochondria."] (uniprot) (PMID:21730050).
 - Inhibited by FK506; binds immunosuppressant FK506 (FKBP = FK506-binding protein).
 
 ## Interactions

@@ -44,7 +44,7 @@ and the mechanism is RING rotation, caught in a trapped intermediate
 [PMID:24949976 "Nonetheless, RING E3 mechanisms matching a specific UBL and acceptor lysine remain elusive, including for RBX1, which mediates NEDD8 ligation to cullins and >10% of all ubiquitination."],
 [PMID:21765416 "We propose RING domain rotation as a general mechanism for UBL transfer for the largest family of E3s."].
 Neddylation then reorients the cullin-RING arm and removes the CAND1 site
-[PMID:18805092 "Second, in a model of Rbx1 bound to a ubiquitin E2, a predicted ~60Å gap between an E2’s Cys and the substrate bind"].
+[source: PMID:18805092 "Second, in a model of Rbx1 bound to a ubiquitin E2, a predicted ~60Å gap between an E2’s Cys and the substrate binding site"].
 DCN-type co-E3s (DCUN1D1-5) deliver UBE2M~NEDD8 to the cullin-RBX1 module
 [PMID:26906416 "Cullin-RING ligases (CRL) are ubiquitin E3 enzymes that bind substrates through variable substrate receptor proteins"].
 
@@ -65,7 +65,7 @@ RBX1 sits in CRL1/SCF [PMID:15520277 "CUL1 interacts with RBX1 through its C ter
 CRL2 (elongin BC plus VHL-box receptors; CUL2-Rbx1 versus CUL5-Rbx2 selectivity)
 [PMID:15601820 "VHL-box and SOCS-box domains determine binding specificity for Cul2-Rbx1 and Cul5-Rbx2 modules of ubiquitin ligases."],
 CRL3 [PMID:14528312 "Targeting of protein ubiquitination by BTB-Cullin 3-Roc1 ubiquitin ligases."],
-CRL4A/B [PMID:22118460 "The DDB1-CUL4-RBX1 (CRL4) ubiquitin ligase family regulates a diverse set of cellular pathways through dedicated su"],
+CRL4A/B [source: PMID:22118460 "The DDB1-CUL4-RBX1 (CRL4) ubiquitin ligase family regulates a diverse set of cellular pathways through dedicated substrate receptors"],
 CUL7-FBXW8 and the hexameric CUL9 assembly
 [PMID:24793696 "Together, these results indicate that ROC1 mediates CUL7-CUL9 heterodimerization."].
 Two structural caveats worth recording: in CRL7(FBXW8) the RBX1 RING is held
@@ -80,7 +80,7 @@ CUL5-RBX1 is retained but treated as non-core, since SOCS-box receptors select C
 Nucleus and cytoplasm, with the effective site set by the assembled ligase
 [file:human/RBX1/RBX1-deep-research-falcon.md "RBX1 is reported in both the **nucleus and cytoplasm**, consistent with degradation of substrates in both compartments."].
 ROC1 binding itself promotes nuclear accumulation of CUL1
-[PMID:11027288 "The CUL1 C-terminal sequence and ROC1 are required for efficient nuclear accumulation, NEDD8 modification, and ubiq"].
+[source: file:human/RBX1/RBX1-uniprot.txt "The CUL1 C-terminal sequence and ROC1 are required for efficient nuclear accumulation, NEDD8 modification, and ubiq"] (PMID:11027288).
 "Site of DNA damage" is accepted: the CRL4(CSA) ligase ubiquitinates stalled Pol II at
 lesions [PMID:34526721 "RBX1 and the E2 enzyme–donor ubiquitin complex were modelled as described in the Methods."].
 Golgi (from a CRL4-DCAF12 study) and centrosome (SCF(cyclin F)) are kept as non-core
@@ -95,7 +95,7 @@ receptor-driven pools.
   NEDD8 ligase activity, the bipartite NEDD8 E3 the interaction defines. Proteome-scale
   interactome rows (HuRI, BioPlex, Hein, HNSCC network, the E2/E3-RING Y2H map) → REMOVE
   as uninformative, not as false. SESN2: the 2018 study makes RBX1 the ligase for SESN2
-  [PMID:29294217 "RBX1-mediated ubiquitination of SESN2 promotes cell death upon prolonged mitochondrial damage in SH-SY5Y neuroblast"]
+  "RBX1-mediated ubiquitination of SESN2 promotes cell death upon prolonged mitochondrial damage in SH-SY5Y neuroblastoma cells." (PMID:29294217)
   → MODIFY to GO:0061630; the earlier sestrin-KEAP1-p62 paper stays uninformative → REMOVE.
 - **GO:0061629 (RNA Pol II transcription factor binding, partner JUN)** → REMOVE: c-Jun is
   the substrate and is recruited by COP1/DET1, not by RBX1

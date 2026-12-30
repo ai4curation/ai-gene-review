@@ -13,7 +13,7 @@
   O13902 vs O74215 gives 257 identical positions (~44% over 580 aa): dak1 and dak2 are distinct paralogs.
 
 ## Activity
-- Recombinant dak1 purified and characterized; UniProt records Km 0.01 mM for DHA, homodimer [UniProt:O13902 "KM=0.01 mM for dihydroxyacetone"].
+- Recombinant dak1 purified and characterized; UniProt records Km 0.01 mM for DHA, homodimer [source: file:SCHPO/dak1/dak1-uniprot.txt "KM=0.01 mM for dihydroxyacetone"].
 - DHAK I and II purified from IFO 0354; both also act weakly on DL-glyceraldehyde and glycerol
   [PMID:16535475 "both of the enzymes had some affinity for glycerol and dl-glyceraldehyde in addition to dihydroxyacetone and glyceraldehyde"].
   PomBase maps this IDA to both dak1 and dak2.

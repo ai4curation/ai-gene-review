@@ -17,7 +17,7 @@ the hexosamine / UDP-GlcNAc pool.
   component of complex carbohydrates, from lysosomal degradation or nutritional sources
   into GlcNAc 6-phosphate" [file:human/NAGK/NAGK-uniprot.txt].
 - Catalytic activity (verbatim): "N-acetyl-D-glucosamine + ATP = N-acetyl-D-glucosamine 6-phosphate + ADP + H(+)"; EC=2.7.1.59; Evidence ECO:0000269|PubMed:22692205 [file:human/NAGK/NAGK-uniprot.txt].
-- First cloning/characterization: "N-Acetylglucosamine is produced by the endogenous degradation of glycoconjugates and by the degradation of dietary glycoconjugates by glycosidases. It enters the pathways of aminosugar metabolism by the action of N-acetylglucosamine kinase." [PMID:10824116 "It enters the \npathways of aminosugar metabolism by the action of N-acetylglucosamine kinase"]. Recombinant enzyme "displays N-acetylglucosamine kinase activity as well as N-acetylmannosamine kinase activity" and is ubiquitously expressed [PMID:10824116].
+- First cloning/characterization: "N-Acetylglucosamine is produced by the endogenous degradation of glycoconjugates and by the degradation of dietary glycoconjugates by glycosidases. It enters the pathways of aminosugar metabolism by the action of N-acetylglucosamine kinase." [source: PMID:10824116 "It enters the pathways of aminosugar metabolism by the action of N-acetylglucosamine kinase"]. Recombinant enzyme "displays N-acetylglucosamine kinase activity as well as N-acetylmannosamine kinase activity" and is ubiquitously expressed [PMID:10824116].
 - Direct IDA of GlcNAc kinase activity by recombinant human enzyme in the Neu5Gc study [PMID:22692205]; also assigns EC 2.7.1.59 (ECO:0000269).
 - Structure: X-ray structures (PDB 2CH5/2CH6) of human NAGK with GlcNAc and ADP/glucose; homodimer; substrate-binding and ATP-binding residues mapped (Weihofen et al. 2006, PMID:17010375). SUBUNIT "Homodimer." [file:human/NAGK/NAGK-uniprot.txt].
 
@@ -26,7 +26,7 @@ the hexosamine / UDP-GlcNAc pool.
 NAGK also phosphorylates N-acetyl-D-mannosamine (ManNAc). In UniProt the ManNAc
 kinase reaction is By-similarity (ECO:0000250|UniProtKB:Q9QZ08 mouse), but the
 original murine/human cloning paper reported both activities biochemically
-[PMID:10824116 "N-acetylglucosamine kinase activity as well as N-acetylmannosamine \nkinase activity"]. GO:0009384 "N-acylmannosamine kinase activity" is a reasonable
+[source: PMID:10824116 "N-acetylglucosamine kinase activity as well as N-acetylmannosamine kinase activity"]. GO:0009384 "N-acylmannosamine kinase activity" is a reasonable
 (if imprecise) MF; N-acetylmannosamine metabolic process GO:0006051 is the BP.
 Note: ManNAc-6-P from GNE/MNK is the canonical route to sialic acid biosynthesis;
 NAGK's ManNAc activity is a secondary/salvage capacity.
@@ -76,7 +76,7 @@ phosphorylation) is mechanistically the same kinase chemistry.
 Timalsina et al. (2023) report NAGK acts as a non-canonical structural/anchor protein
 that, via interaction with SNRPN and the dynein light chain DYNLRB1, promotes
 axodendritic branching through dynein-mediated microtubule transport
-[PMID:37511433 "N-acetylglucosamine kinase (NAGK) has been identified as an anchor protein that \nfacilitates neurodevelopment with its non-canonical structural role"]. This is the basis
+[source: PMID:37511433 "N-acetylglucosamine kinase (NAGK) has been identified as an anchor protein that facilitates neurodevelopment with its non-canonical structural role"]. This is the basis
 for the SNRPN (P63164) IntAct annotation. This role is developmental / neuron-specific and
 non-core; the associated GO:0005515 IPI is a bare protein-binding capture.
 

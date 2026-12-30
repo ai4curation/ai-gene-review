@@ -42,3 +42,11 @@ beta-prime because pausing is intrinsic to the active centre
   - `GO:0003899` (`DNA-directed RNA polymerase activity`, `contributes_to`, LUCA root `PTN000465875`, 6 eukaryotic Pol I/II/III subunit-2 seeds including `PomBase:SPAC23G3.01` `rpb2` at 24% identity over 911 aligned columns): `ACCEPT` (`NO_FAILURE_CORE`).
   - `GO:0006352` (`DNA-templated transcription initiation`, Eubacteria node `PTN000466095`, sole seed `UniProtKB:P0A8V2`, the target itself): `ACCEPT` (`NO_FAILURE_CORE`; grounded on *E. coli* `rpoB`'s own `IDA` initiation rows while `PTN000466095` encodes bacterial-clade inheritance).
   - `GO:0006354` (`DNA-templated transcription elongation`, LUCA root `PTN000465875`, 5 eukaryotic Pol I/II subunit-2 seeds including human `UniProtKB:P30876` `POLR2B` at 24% identity over 915 aligned columns): `ACCEPT` (`NO_FAILURE_CORE`).
+
+## 2026-12-27 Re-check of over-annotated calls
+- GO:0008023 transcription elongation factor complex: changed from MARK_AS_OVER_ANNOTATED
+  to REMOVE. The term is defined for RNA polymerase II and GO restricts it to Eukaryota;
+  the earlier reason quoted the definition without "II". The row comes from Complex Portal
+  CPX-5674, recorded as a source defect.
+- GO:2000142 regulation of initiation (3 rows): left as MARK_AS_OVER_ANNOTATED. The evidence that
+  changed this call for alpha, beta-prime and omega (UP elements, CAP, ppGpp site) is not about beta.

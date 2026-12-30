@@ -103,3 +103,13 @@ ATP binding rows, which come from the kinase-domain signature and cannot see the
 - The FlyBase description says otk "associates with the product of PlexA"; the 2001 association
   was by co-immunoprecipitation in vitro, and the 2020 SPR study found no direct binding. Recorded
   in the reference_review of the FlyBase description.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- PMID:1371458 has now been read as page scans of PMC556467. The kinase claim rests on an immune-complex kinase assay
+  (Fig. 6B, 6C) and adhesion-induced phosphotyrosine (Fig. 9). No catalytically dead control is described, and the
+  authors write "the possibility that this activity might be mediated by a contaminating kinase, albeit unlikely,
+  cannot be ruled out at the present time". The over-annotated call stands.
+- Dendrite self-avoidance: the seeds are not only Dscam paralogs. One is turtle, which shares otk's branch. An otk null
+  allele gave no genetic interaction in larval sensory neurons
+  [PMID:26853303 "we did not find genetic interaction between sema-2b and a null allele of a transmembrane protein Off-track (Otk)"].

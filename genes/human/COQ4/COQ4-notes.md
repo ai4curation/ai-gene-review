@@ -38,7 +38,7 @@ the catalytic decarboxylase activity is the current core molecular function.
 
 - "Component of a multi-subunit COQ enzyme complex, composed of at least COQ3,
   COQ4, COQ5, COQ6, COQ7 and COQ9." [file:human/COQ4/COQ4-uniprot.txt]
-  [PMID:27499296 "identified a dynamic human coenzyme Q biosynthetic complex that includes multiple MXPs"]
+  [source: PMID:27499296 "directly regulates the electron transferring flavoprotein (ETF), and identify a dynamic human coenzyme Q biosynthetic complex that includes multiple MXPs."]
 - ComplexPortal CPX-3642 "CoQ biosynthetic complex". GO:0110142 (ubiquinone
   biosynthesis complex) definition explicitly lists COQ3/4/5/6/7/9.
 - Direct binary interactions (IntAct, from PMID:27499296): COQ3 (Q9NZJ6),

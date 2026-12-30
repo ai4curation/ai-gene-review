@@ -24,7 +24,7 @@ broad signaling rows are kept as non-core.
 The cold-induced thermogenesis rows trace to an adipocyte-specific mouse double
 knockout of both beta subunits. The experiment removed beta-1 and beta-2 from
 brown and white adipocytes and impaired cold-induced BAT function
-[PMID:27411013, "found that iβ1β2AKO mice\nwere cold intolerant and resistant to β-adrenergic activation of BAT and beiging"].
+[source: PMID:27411013 "found that iβ1β2AKO mice were cold intolerant and resistant to β-adrenergic activation of BAT and beiging"].
 That supports a non-core thermogenesis role for beta-containing AMPK complexes.
 
 The Reactome ER-lumen row comes from an AMPK to PD-L1 phosphorylation event

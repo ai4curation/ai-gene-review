@@ -32,17 +32,17 @@ protein localizes to **photoreceptor inner segments**.
   (UniProt FUNCTION comment; lines wrapped with `CC` prefix so not a single grep-able span).
 - [file:human/RDH12/RDH12-uniprot.txt "EC=1.1.1.300"] with the catalytic-activity Rhea reaction
   "all-trans-retinol + NADP(+) = all-trans-retinal + NADPH".
-- [PMID:12226107 "Members of the short chain alcohol \ndehydrogenase/reductase superfamily catalyze the transformation of retinol to \nretinal"] — establishes RDH12 as an SDR retinol dehydrogenase.
-- [PMID:12226107 "three enzymes \nfrom a novel subfamily of four retinol dehydrogenases (RDH11-14) that display \ndual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols \nwith C(15) pro-R specificity"] — dual (all-trans/cis) substrate specificity; source of the IDA MF annotations.
-- [PMID:15865448 "RDH12 exhibits approximately 2000-fold lower K(m) values for NADP(+) \nand NADPH than for NAD(+) and NADH and recognizes both retinoids and lipid \nperoxidation products (C(9) aldehydes) as substrates"] — NADP(H) preference (basis for treating the NAD+ term as over-annotation).
-- [PMID:15865448 "The enzyme exhibits the highest catalytic \nefficiency for all-trans-retinal"] — all-trans-retinal is the best substrate.
-- [PMID:15865448 "in \nmost tissues, RDH12 primarily contributes to the reduction of \nall-trans-retinaldehyde"] — physiological reductive direction (retinaldehyde -> retinol).
+- [source: PMID:12226107 "Members of the short chain alcohol dehydrogenase/reductase superfamily catalyze the transformation of retinol to retinal"] — establishes RDH12 as an SDR retinol dehydrogenase.
+- [source: PMID:12226107 "three enzymes from a novel subfamily of four retinol dehydrogenases (RDH11-14) that display dual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols with C(15) pro-R specificity"] — dual (all-trans/cis) substrate specificity; source of the IDA MF annotations.
+- [source: PMID:15865448 "RDH12 exhibits approximately 2000-fold lower K(m) values for NADP(+) and NADPH than for NAD(+) and NADH and recognizes both retinoids and lipid peroxidation products (C(9) aldehydes) as substrates"] — NADP(H) preference (basis for treating the NAD+ term as over-annotation).
+- [source: PMID:15865448 "The enzyme exhibits the highest catalytic efficiency for all-trans-retinal"] — all-trans-retinal is the best substrate.
+- [source: PMID:15865448 "in most tissues, RDH12 primarily contributes to the reduction of all-trans-retinaldehyde"] — physiological reductive direction (retinaldehyde -> retinol).
 
 ### Aldehyde detoxification (BP: cellular detoxification of aldehyde)
 
-- [PMID:19686838 "We conclude that in \nmouse retina RDH12 reduces 4-HNE to a nontoxic alcohol, protecting cellular \nmacromolecules against oxidative modification and protecting photoreceptors from \nlight-induced apoptosis"] — IDA support for GO:0110095.
+- [source: PMID:19686838 "We conclude that in mouse retina RDH12 reduces 4-HNE to a nontoxic alcohol, protecting cellular macromolecules against oxidative modification and protecting photoreceptors from light-induced apoptosis"] — IDA support for GO:0110095.
 - [PMID:19686838 "we found that light-induced production of 4-HNE co-localized with RDH11 and RDH12 in mouse photoreceptors"] — inner-segment localization of activity.
-- [PMID:15865448 "at saturating concentrations of peroxidic \naldehydes in the cells undergoing oxidative stress, for example, photoreceptors, \nRDH12 might also play a role in detoxification of lipid peroxidation products"].
+- [source: PMID:15865448 "at saturating concentrations of peroxidic aldehydes in the cells undergoing oxidative stress, for example, photoreceptors, RDH12 might also play a role in detoxification of lipid peroxidation products"].
 
 ### Localization
 
@@ -52,7 +52,7 @@ protein localizes to **photoreceptor inner segments**.
 ### Visual cycle role (indirect/auxiliary)
 
 - [PMID:19686838 "As both RDH11 and RDH12 are located in photoreceptor inner segments, and their loss-of-function in knockout mice does not limit chromophore synthesis, their contribution to visual cycle activity per se is likely to be indirect"] — RDH12's role in vision is auxiliary; supports KEEP_AS_NON_CORE for "visual perception".
-- [PMID:12226107 "photoreceptor RDH12 could \nbe involved in the production of 11-cis-retinal from 11-cis-retinol during \nregeneration of the cone visual pigments"] — proposed (not proven) visual-cycle role.
+- [source: PMID:12226107 "photoreceptor RDH12 could be involved in the production of 11-cis-retinal from 11-cis-retinol during regeneration of the cone visual pigments"] — proposed (not proven) visual-cycle role.
 
 ### Disease
 

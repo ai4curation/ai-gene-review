@@ -11,16 +11,14 @@ set. No `erg-4-deep-research-falcon.md` file was written.
 Reviewed local evidence:
 
 - `Q9P3R1` is the Neurospora crassa Erg6/SMT-family sterol 24-C-methyltransferase
-  encoded by `erg-4`/`NCU03006` [UniProt:Q9P3R1,
-  "Name=erg-4 {ECO:0000303|PubMed:154056}; ORFNames=B24P7.240, NCU03006"].
+  encoded by `erg-4`/`NCU03006` [source: file:NEUCR/erg-4/erg-4-uniprot.txt "Name=erg-4 {ECO:0000303|PubMed:154056}; ORFNames=B24P7.240, NCU03006"].
 - The original mutant paper reports that no tested sterol mutant made
   ergosterol and that `erg-4` lacks the C-24 methyltransferase step
   [PMID:154056, "None of the mutants was able to synthesize ergosterol"];
   [PMID:154056, "erg-4 has an inactive C-24 methyl transferase"].
 - UniProt curates the Neurospora reaction as lanosterol + SAM -> eburicol,
   rather than the budding-yeast zymosterol + SAM -> fecosterol reaction
-  [UniProt:Q9P3R1,
-  "Reaction=lanosterol + S-adenosyl-L-methionine = eburicol + S-adenosyl-"].
+  [source: file:NEUCR/erg-4/erg-4-uniprot.txt "Reaction=lanosterol + S-adenosyl-L-methionine = eburicol + S-adenosyl-"].
 - `Q9P3R1` is a reviewed `PTHR44068:SF1` member alongside S. cerevisiae ERG6,
   S. pombe erg6, C. albicans ERG6, A. fumigatus erg6, and additional fungal
   sterol C-24 methyltransferases. The PAINT activity/localization node

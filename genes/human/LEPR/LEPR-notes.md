@@ -56,8 +56,7 @@ from PubMed and the cached `publications/` entries. The provider finished afterw
 - LEPRb signals through JAK2/STAT3 with additional MAPK/FOS arms
   [file:human/LEPR/LEPR-uniprot.txt "the activation of different signaling pathways such as
   JAK2/STAT3 and"], as expected for a class I cytokine receptor
-  [PMID:18042720 "OB-R belongs to the class I cytokine receptor family, which typically uses the
-  JAK/STAT signaling pathwa"].
+  [source: PMID:18042720 "OB-R belongs to the class I cytokine receptor family, which typically uses the JAK/STAT signaling pathway"].
 - The STAT3 arm specifically carries the energy-balance and melanocortin outputs
   [file:human/LEPR/LEPR-uniprot.txt "Control of energy homeostasis and melanocortin"], i.e. POMC
   induction and AgRP repression — the step that places LEPR upstream of PCSK1/POMC/MC4R.

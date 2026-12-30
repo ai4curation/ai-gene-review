@@ -23,7 +23,7 @@ octopine/nopaline-dehydrogenase-family protein.
 The local whole-proteome metadata also places PP_4452 immediately before an
 opine ABC-transporter neighborhood and the named opine-oxidase genes `ooxA`
 (PP_4456) and `ooxB` (PP_4457).
-[file:projects/P_PUTIDA/data/psepk_gene_list.tsv "ooxA PP_4456\tOpine oxidase subunit A"]
+[source: file:projects/P_PUTIDA/data/psepk_gene_list.tsv "ooxA PP_4456	Opine oxidase subunit A"]
 
 The family and neighborhood support an opine-related physiological role, but
 they do not establish which opine PP_4452 uses or whether the relevant in vivo

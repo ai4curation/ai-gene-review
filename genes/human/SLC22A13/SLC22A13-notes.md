@@ -17,11 +17,7 @@ cation transporter family (TC 2.A.1.19). Chromosome 3p21.3.
 - UniProt curates Rhea anion-exchange catalytic activities: urate(out)+(S)-lactate(in),
   urate(out)+succinate(in), urate(out)+glutathione(in), nicotinate(in)+urate(out),
   orotate(out)+carboxylate(in) — all ECO:0000269/ECO:0000305 from the four functional papers.
-- **High-affinity nicotinate transporter** [PMID:18411268 "hOAT10-expressing Xenopus laevis
-  oocytes showed uptake of [(3)H]nicotinate, [(3)H]p-aminohippurate, and [(14)C]urate";
-  "Nicotinate transport by hOAT10 ... saturable with Michaelis constants (K(m)) of 22 and 44
-  microm ... hOAT10 may be the molecular equivalent of the postulated high affinity nicotinate
-  transporter in kidneys and intestine"]. Km ~22 µM (oocytes), ~44-48 µM (Caco-2).
+- **High-affinity nicotinate transporter** [source: PMID:18411268 "hORCTL3-expressing Xenopus laevis oocytes showed uptake of [(3)H]nicotinate, [(3)H]p-aminohippurate, and [(14)C]urate."] [source: PMID:18411268 "Nicotinate transport by hOAT10 ... saturable with Michaelis constants (K(m)) of 22 and 44 microm ... hOAT10 may be the molecular equivalent of the postulated high affinity nicotinate transporter in kidneys and intestine"]. Km ~22 µM (oocytes), ~44-48 µM (Caco-2).
 - **Urate transporter** (low-affinity): Km 558 µM (pH 6.4) [PMID:35462902]; urate uptake
   trans-stimulated by L-lactate, pyrazinoate, nicotinate; urate(-)/glutathione exchange
   detected [PMID:18411268 "hOAT10-mediated [(14)C]urate uptake was elevated by an exchange with
@@ -38,9 +34,7 @@ cation transporter family (TC 2.A.1.19). Chromosome 3p21.3.
 ## Location
 - **Apical (brush-border) membrane of renal proximal tubular cells.** UniProt CC:SUBCELLULAR
   LOCATION: "Apical cell membrane"; multi-pass membrane protein. Immunohistochemistry on human
-  kidney localizes OAT10 to the apical side of proximal tubular cells [PMID:35462902;
-  PMID:31780526 "reported expression of OAT10 on the apical membrane of the renal proximal
-  tubular cells"]. Strongly expressed in kidney (proximal convoluted tubule, cortical collecting
+  kidney localizes OAT10 to the apical side of proximal tubular cells [source: PMID:31780526 "reported expression of OAT10 on the apical membrane of the renal proximal tubular cells"] (PMID:35462902). Strongly expressed in kidney (proximal convoluted tubule, cortical collecting
   duct), weaker in brain, heart, intestine.
 
 ## Physiology: renal urate reabsorption and gout

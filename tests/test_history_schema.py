@@ -11,10 +11,11 @@ import sys
 from pathlib import Path
 
 import pytest
-import yaml
 from linkml.validator import Validator
 from linkml.validator.plugins import JsonschemaValidationPlugin
 from linkml_runtime.utils.schemaview import SchemaView  # type: ignore[import-untyped]
+
+from ai_gene_review.yaml_utils import safe_load
 
 ROOT_DIR = Path(__file__).parent.parent
 HISTORY_SCHEMA_PATH = ROOT_DIR / "src" / "ai_gene_review" / "schema" / "history.yaml"
@@ -35,7 +36,7 @@ KIND_DIRS = {
 
 def _safe_load(path: Path) -> dict:
     with path.open(encoding="utf-8") as fh:
-        return yaml.safe_load(fh)
+        return safe_load(fh)
 
 
 def _load_new_history_module():

@@ -4,7 +4,7 @@ Family-batched SIRH/RTL review. PEG10 = SIRH1, founding family member.
 
 ## Key verified facts (primary sources)
 - Domesticated Ty3/gypsy LTR retrotransposon; paternally imprinted, 7q21 [PMID:22866050 "PEG10 (SIRH1) and PEG11/RTL1 (SIRH2) play essential but different roles in placental development"].
-- Essential for placentation; Peg10-null mice die ~E10.5 [PMID:16341224 "Peg10\nknockout mice showed early embryonic lethality owing to defects in the placenta"].
+- Essential for placentation; Peg10-null mice die ~E10.5 [source: PMID:16341224 "Peg10 knockout mice showed early embryonic lethality owing to defects in the placenta"].
 - Gag capsid self-assembles into VLPs; packages own mRNA; intercellular transfer (SEND) [PMID:34413232 "preferentially binds and facilitates vesicular secretion of its own messenger RNA"].
 - X-ray CA fold confirms Gag ancestry [PMID:34357660 "highly similar to the C-terminal capsid (CA) domains of cognate Gag proteins"].
 - -1 frameshift GAG / GAG-POL; ORF2 aspartic protease active, autoprocesses; DSG motif, D370A abolishes cleavage [PMID:17942406 "this enzyme is active and participates in post-translational processing of PEG10 ORF1-2"; PMID:32244497 "corresponds to the consensus -Asp-Ser/Thr-Gly- active-site motif of retroviral aspartic proteases"].

@@ -14,7 +14,7 @@
 2. **Ribosome collision sensor in the RNF14/RNF25 elongation-factor quality-control pathway (RQC).**
    - [PMID:36638793 title "An E3 ligase network engages GCN1 to promote the degradation of translation factors on stalled ribosomes"]
    - [PMID:36638793 "interacts with RNF14 and is also essential for eEF1A degradation"]
-   - GCN1 required for resolution of mRNA-RNA-protein crosslink (RPC) stalls (RNF14/RNF25). [PMID:37951216 "RNF14 and RNF25 were recently shown to promote the degradation of translation factors that persistently block the ribosomal A site, which also requires the ribosome collision sensor GCN1"]
+   - GCN1 required for resolution of mRNA-RNA-protein crosslink (RPC) stalls (RNF14/RNF25). [source: PMID:37951216 "RNF14 and RNF25 were recently shown to promote the degradation of translation factors that persistently block the ribosomal A site,39,40 which also requires the ribosome collision sensor GCN1."]
    - [PMID:37651229 "activating a branch of the ribosome-associated quality control network, which involves the translational stress sensor GCN1 and the catalytic activity of the E3 ubiquitin ligases RNF14 and RNF25"]
 
 ## Localization

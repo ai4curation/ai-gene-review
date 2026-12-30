@@ -182,3 +182,36 @@ OLS check: GO:0048226 "Casparian strip" is a cellular_component (cellular anatom
 structure). There is no separate GO CC term for the "Casparian strip membrane domain"
 distinct from the plasma membrane; the CSD is a plasma-membrane subdomain. GO:0005886
 plasma membrane is therefore the appropriate (if generic) CC; ACCEPT.
+
+## Second look, 2026-12-22
+
+**Correction.** The notes above call GO:1990877 a "Casparian strip" component term. That is
+wrong: GO:1990877 is "FNIP-folliculin RagC/D GAP". The Casparian strip term is GO:0048226, and GO
+has no term for the Casparian strip membrane domain.
+
+**CASPs do not place the lignin.** The notes above say that CASPs recruit the machinery that
+deposits the strip. A full Arabidopsis CASP knockout qualifies this
+[PMID:36959183 "CASPs are not needed for localized lignification, since correctly positioned lignin
+microdomains still form in the mutant"]. What the mutant lacks is membrane protein exclusion,
+attachment of the membrane to the wall, and orderly fusion of the deposits into a strip.
+
+**Closest characterized relative.** SbCASP1 is about 79% identical to rice OsCASP1 (Q7XPU9) over 222
+aligned residues (global BLOSUM62 alignment, free end gaps), closer than to any Arabidopsis CASP (about
+50%). OsCASP1 has direct loss-of-function evidence [PMID:31484684 "Knockout of OsCASP1 resulted in a
+defect of CS formation at the endodermis"].
+
+**Why SbCASP1 has no Casparian strip IBA.** UniProt places SbCASP1 in PTHR36488:SF11 by HMM, but in
+the PANTHER 19.0 trees it is a leaf of PTHR33573, whereas OsCASP1 is a leaf of PTHR11615 below the node
+that carries the Casparian strip terms. SbCASP1 therefore receives only the plasma membrane IBA from
+the PTHR33573 root. The CASP signature check in
+`interpro/panther/PTHR36488/casp-signature-check.txt` finds two substitutions in SbCASP1, within the
+published limit for a CASP. See `interpro/panther/PTHR36488/PTHR36488-review.yaml`.
+
+## Core function scope, 2026-12-25
+
+The endodermal barrier's control of water and nutrient uptake was dropped from `core_functions`. It is a
+systems-level outcome of the Casparian strip, not something SbCASP1 does itself, and it has not been
+tested for this protein. The evidence is from relatives: [PMID:21593871 "belts of specialized cell wall
+material that generate an extracellular diffusion barrier"] and [PMID:36600916 "Our findings suggest that
+OsCASP1 could play an important role in nutrient homeostasis and adaptation to the growth environment"].
+It is now a suggested question.

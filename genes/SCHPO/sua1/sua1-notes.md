@@ -7,7 +7,7 @@ other met genes.
 ## Evidence journal
 
 - Activity: ATP sulfurylase, sulfate + ATP -> APS + PPi (EC 2.7.7.4, RHEA:18133)
-  [UniProt:P78937 "FUNCTION: Catalyzes the first intracellular reaction of sulfate"]
+  [source: file:SCHPO/sua1/sua1-uniprot.txt "FUNCTION: Catalyzes the first intracellular reaction of sulfate"]
   (HAMAP rule MF_03106; homohexamer, dimer of trimers by rule).
 - Genetics: selenate-resistant mutants of one complementation group are low in sulfate
   uptake and ATP sulfurylase activity and cannot use sulfate

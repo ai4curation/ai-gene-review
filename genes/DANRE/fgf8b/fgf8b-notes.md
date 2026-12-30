@@ -19,7 +19,7 @@
 - Even at first description it was closer to Fgf8 in sequence
   [PMID:11091072 "In spite of a slightly higher aminoacid similarity to Fgf8"].
 - Synteny: fgf8b on Dre1 with FGF8-flanking orthologues
-  [PMID:19562753 "4 Mb region on zebrafish chromosome Dre1 containing fgf8b (Fig 4B)"].
+  [source: PMID:19562753 "4C) are located in a 0.4 Mb region on zebrafish chromosome Dre1 containing fgf8b (Fig 4B)."].
 - The fgf8b block lost fbxw4, whose introns carry fgf8 enhancers
   [PMID:17387144 "This block has retained NP_056263.1 and POLL , two genes that in the human genome are downstream from FGF8 , but has undergone deletion of fbxw4"].
 - Protein: 212 aa, signal peptide 1-27, one N-glycosylation site; 70.8% identity to fgf8a
@@ -66,3 +66,15 @@
 - NAS MHB development and pattern specification process: KEEP_AS_NON_CORE (expression and
   genetic-hierarchy evidence only; no loss-of-function).
 - No NEW terms: no loss-of-function data exist for fgf8b.
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+- **GO:0009952 anterior/posterior pattern specification (ARBA): MARK -> TOO_GENERAL.** The review keeps involved_in midbrain-hindbrain boundary development (GO:0030917), which GO places under this term, so it is true of fgf8b and merely uninformative.
+- **GO:0005737 cytoplasm (IBA) and GO:0009953 dorsal/ventral pattern formation (IBA): MARK upheld, tree citations added** (two validator warnings cleared). For cytoplasm the extract confirms the node is the family root, reached across three duplications, with all 13 seeds paralogs. For D/V patterning the tree speaks against the verdict (three seeds bracket a Euteleostomi node four steps above fgf8b, two on its own branch) and the reason now answers it: what the tree cannot represent is the stage at which each paralog is expressed.
+- Upheld: GO:0007498 mesoderm development and GO:0001714 endodermal cell fate specification.
+
+## PR review response (2026-12-29)
+
+- The `GO:0009952` reason named the wrong ancestry route: midbrain-hindbrain boundary *morphogenesis* is a child of MHB development, not a parent. The real route, from the GO release, is MHB development `part_of` rostrocaudal neural tube patterning (`GO:0021903`) `is_a` anterior/posterior pattern specification. Corrected; the relabel stands.

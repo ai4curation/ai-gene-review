@@ -2,7 +2,7 @@
 
 Evidence journal for the review. No paid deep research was run; sources are the UniProt record and cached publications.
 
-- Iron-sulfur (Ip) subunit of complex II; forms the catalytic dimer with Sdh1p [UniProt:P21801 "SDH1 and SDH2 form the catalytic dimer."].
+- Iron-sulfur (Ip) subunit of complex II; forms the catalytic dimer with Sdh1p [source: file:yeast/SDH2/SDH2-uniprot.txt "SDH1 and SDH2 form the catalytic dimer."].
 - Electron relay: [PMID:24954416 "The two electrons that result from succinate oxidation are channeled through the three iron-sulfur clusters in Sdh2 to ubiquinone"]; [PMID:9822678 "The membrane extrinsic domain, consisting of Sdh1p and Sdh2p, contains a covalent FAD cofactor and three iron-sulfur clusters."]
 - Architecture: [PMID:24954416 "The Sdh3/Sdh4 dimer binds the peripheral membrane protein Sdh2 (SDHB), which tethers the catalytic Sdh1 (SDHA) subunit to the complex."]
 - Required for the holocomplex: [PMID:24954416 "We also observed that deletion of SDH2 or SDH4, which ablates the SDH holocomplex"].

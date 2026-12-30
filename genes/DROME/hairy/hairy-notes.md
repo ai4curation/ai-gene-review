@@ -165,4 +165,4 @@ supports, but the prose now records that the partner comes from the GOA `WITH/FR
 Also added `UniProtKB:P14003` as a reference so the two Groucho `MODIFY` rows carry a
 `supported_by` anchor. The SUBUNIT block is the right source, since the partner is curated
 input data rather than something asserted by either cited paper
-[UniProtKB:P14003 "Interacts with gro (via WPRW motif)"].
+[source: file:DROME/hairy/hairy-uniprot.txt "Interacts with gro (via WPRW motif)"].

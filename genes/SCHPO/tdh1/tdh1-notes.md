@@ -3,7 +3,7 @@
 Role in module `emp_glycolysis`: phosphorylating GAPDH step (EC 1.2.1.12); S. cerevisiae counterparts TDH1/TDH2/TDH3. S. pombe paralog gpd3 (O43026).
 
 ## Evidence: glycolysis
-- Reaction [UniProt:P78958 "Reaction=D-glyceraldehyde 3-phosphate + phosphate + NAD(+) = (2R)-3-"].
+- Reaction [source: file:SCHPO/tdh1/tdh1-uniprot.txt "Reaction=D-glyceraldehyde 3-phosphate + phosphate + NAD(+) = (2R)-3-"].
 - Tdh1 is the major GAPDH; gpd3 is minor [PMID:18406331 "a second GAPDH gene expressed at a much lower level than tdh1"] and [PMID:18406331 "The other is Tdh1, GAPDH enzyme that catalyzes the sixth step of the glycolytic pathway."].
 
 ## Evidence: peroxide signalling (moonlighting)

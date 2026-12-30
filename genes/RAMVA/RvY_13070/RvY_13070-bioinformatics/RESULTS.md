@@ -2,12 +2,10 @@
 
 ## Audit Note
 
-This report is retained as a Cu/Zn-superoxide-dismutase paralog screen, not as
-direct evidence for `RvY_13070-ai-review.yaml`. The target RvSOD15 review rests
-on the RvY_13070/RvSOD15 experimental structure and activity data from
-PMID:37358501 plus GOA evidence; the cross-paralog PROSITE failures below are
-hypotheses for future Ramazzottius reviews and should not be promoted to GO
-annotation decisions without per-gene review of each accession.
+This screen compares Cu/Zn SOD sequences. For RvSOD15, the metal-site evidence
+comes from the [wild-type and V87H crystal structures](https://doi.org/10.1107/S2053230X2300523X).
+The qualitative activity comparison comes from [Sim’s thesis examination summary, Form 7, p. 3](../RvY_13070-Sim2023-thesis-excerpt.md).
+The motif predictions for other paralogs require separate experimental assessment.
 
 ## Question
 
@@ -48,14 +46,12 @@ Checked which PROSITE Cu/Zn SOD signatures match each paralog:
 
 Also checked Pfam membership: **PF00080** (Sod_Cu, the canonical Cu/Zn SOD family).
 
-PROSITE patterns are more rigorous than simple residue conservation because
-they require canonical *flanking residues* that maintain the structural geometry
-of the active site loop. A protein can have the catalytic residues but fail
-PROSITE because the surrounding context is divergent - precisely the type of
-"subtle" defect that may impair catalysis even when key residues are present.
-This is exactly what Sim & Inoue's V87H rescue experiment demonstrated for
-RvSOD15: restoring the histidine alone did not restore activity because a
-nearby flexible loop destabilized the coordination.
+PROSITE PS00087 also tests residues flanking the copper ligands. A mismatch
+flags sequence divergence. In the RvSOD15 V87H structure, a flexible loop can
+destabilize His87 coordination to copper. [Sim and Inoue, PMID:37358501](https://doi.org/10.1107/S2053230X2300523X)
+The thesis committee reports that V87H had higher activity than wild-type
+RvSOD15, but remained far less active than SODs from other organisms.
+The summary gives no rate or fold change. [Sim, Form 7, p. 3](../RvY_13070-Sim2023-thesis-excerpt.md)
 
 Script: `check_prosite.py`
 
@@ -63,7 +59,7 @@ Script: `check_prosite.py`
 
 | Gene (ORF) | Accession | Length | Pfam SODC | PS00087 (N-term Cu) | PS00332 (C-term SS) | Cu lig (residue) | Zn lig | SS | Verdict |
 |------------|-----------|--------|-----------|---------------------|---------------------|-----:|-------:|---:|---------|
-| **RvY_13070 (RvSOD15)** | A0A1D1VU85 | 194 | YES | **MISSING** | MATCH | 3/4 (H48→V) | 4/4 | 2/2 | **PSEUDOENZYME** |
+| **RvY_13070 (RvSOD15)** | A0A1D1VU85 | 194 | YES | **MISSING** | MATCH | 3/4 (H48→V) | 4/4 | 2/2 | Altered copper site. V87H activity exceeds wild type but remains far below comparison SODs. |
 | RvY_00650 | A0A1D1UDY8 | 292 | YES | **MISSING** | MATCH | 4/4 | 4/4 | 2/2 | **PROBABLY IMPAIRED** |
 | RvY_00651 | A0A1D1UKR0 | 154 | YES | MATCH | MATCH | 4/4 | 4/4 | 2/2 | Likely functional |
 | RvY_01767 | A0A1D1USM4 | 230 | NO | **MISSING** | **MISSING** | 2/4 | 0/4 | 0/2 | **HIGHLY DEGRADED** |
@@ -76,26 +72,18 @@ Script: `check_prosite.py`
 
 ## Key findings
 
-### 1. Confirmed pseudoenzyme: RvSOD15 (RvY_13070)
-Both methods agree. PROSITE PS00087 fails because the H-x-H motif is broken
-(H48 → V). PROSITE PS00332 (the disulfide signature) still matches because
-the C-terminal Cys region is intact. This independently confirms the Sim &
-Inoue (2023) finding that RvSOD15 has lost a critical Cu ligand. PROSITE
-agrees with their structural conclusion that this protein cannot perform
-canonical SOD catalysis.
+### 1. Altered copper site in RvSOD15 (RvY_13070)
+Val87 in the precursor aligns with His48 in mature human SOD1. Three of the
+four canonical copper ligands are conserved. PS00087 misses the N-terminal
+signature, while PS00332 matches the disulfide region. The alignment agrees
+with the crystal structure. The physiological significance of the low activity
+reported in the thesis remains open.
 
-### 2. Three additional "context pseudoenzymes": RvY_00650, RvY_03757, RvY_17310
-These three proteins have **all four Cu-binding histidines preserved** by
-direct sequence inspection, but **fail PROSITE PS00087**. This means the
-catalytic residues themselves are present, but the surrounding loop context
-required for proper Cu coordination has diverged. By analogy with the V87H
-rescue experiment in Sim & Inoue (where restoring His alone did not restore
-activity due to loop dynamics), these proteins likely have impaired
-catalytic function despite retaining the catalytic residues.
-
-PROSITE detected these as suspect even though my simple residue-conservation
-script did not - this is exactly the type of subtle pseudoenzyme that
-sequence-only approaches miss.
+### 2. PS00087 mismatches in RvY_00650, RvY_03757 and RvY_17310
+These three paralogs retain all four copper-binding histidines but fail
+PS00087. Their flanking sequences therefore differ from the signature.
+Whether those differences affect catalysis in any of the three proteins
+requires measurements on that paralog.
 
 ### 3. Heavily degraded: RvY_01767
 26.9% identity to human SOD1, 2/4 Cu ligands, 0/4 Zn ligands, 0/2 disulfide
@@ -135,7 +123,7 @@ proteomics) would be needed to confirm the predicted protein boundaries.
 
 | Paralog | Sequence-only | PROSITE | Final verdict |
 |---------|---------------|---------|---------------|
-| RvY_13070 | Broken (H48→V) | Broken (PS00087) | PSEUDOENZYME |
+| RvY_13070 | H48→V | PS00087 absent | Altered copper site and modest wild-type activity |
 | RvY_01767 | Heavily degraded | Both broken + no Pfam | HIGHLY DEGRADED |
 | RvY_15948 | Missing 2 Cu His | No PROSITE match | NOT A SOD (chaperone) |
 | RvY_00650 | OK | Broken (PS00087) | PROBABLY IMPAIRED |
@@ -153,7 +141,7 @@ appears to be at least 4 out of 9 SOD-like proteins (excluding the chaperone).
 
 ## Limitations
 
-- **No biochemical assays**: Even paralogs flagged as impaired could retain
+- **Sequence screen only**: This screen did not measure activity. Paralogs flagged as impaired could retain
   weak/altered activity. Conversely, "likely functional" paralogs could have
   defects not detectable by sequence alone (e.g., metal binding stoichiometry,
   aggregation propensity).

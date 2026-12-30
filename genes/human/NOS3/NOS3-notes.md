@@ -47,3 +47,9 @@ Main curation decisions:
   ion binding`, the obsolete tetrahydrobiopterin-metabolism row was removed, and
   the scaffold protein binding row was kept because UniProt records NOS3
   interactions with NOSIP, NOSTRIN and HSP90AB1.
+
+## Endothelial response to fluid shear stress
+
+The original study links Akt-dependent activation of eNOS to NO output in endothelial cells. Its cached abstract resolves the cellular scale and leaves the flow pattern and any change in NOS3 abundance unspecified. The IEP code belongs to the imported row. [PMID:10376603 "Here we demonstrate that the serine/threonine protein kinase Akt/PKB mediates the activation of eNOS, leading to increased NO production." "Inhibition of the phosphatidylinositol-3-OH kinase/Akt pathway or mutation of the Akt site on eNOS protein (at serine 1177) attenuates the serine phosphorylation and prevents the activation of eNOS."]
+
+Jin et al. place NOS3 downstream of the endothelial force sensor PIEZO1. [PMID:34499618 "In human endothelial cells, we demonstrated that protein kinase N2 (PKN2), which is activated by flow through the mechanosensitive cation channel Piezo1 and Gq/G11-mediated signaling, as well as by Ca2+ and phosphoinositide-dependent protein kinase 1 (PDK1), plays a pivotal role in this process."] The enzyme supplies NO through two distinguishable phosphorylation routes in human cells. [PMID:34499618 "PKN2-mediated eNOS phosphorylation at serine 1177 involved the phosphorylation of AKT synergistically with mTORC2-mediated AKT phosphorylation, whereas active PKN2 directly phosphorylated human eNOS at serine 1179." "Active PKN2 promoted the phosphorylation of human eNOS at serine 1177 and at a newly identified site, serine 1179. These phosphorylation events additively led to increased eNOS activity."] The curated positions refer to human P29474 (sequence version 4). Both residues match the displayed sequence. The cellular response is represented on the existing shear-stress row.

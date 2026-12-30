@@ -13,8 +13,7 @@
   Q8P8J5 and P23908, while the member snapshot identifies Q8P8J5 as an
   N-acetyl-L-citrulline deacetylase. This makes the substrate-specific
   propagation insufficient by itself
-  [file:interpro/panther/PTHR43808/PTHR43808-paint.tsv,
-  "UniProtKB:Q8P8J5|UniProtKB:P23908"].
+  [file:interpro/panther/PTHR43808/PTHR43808-paint.tsv; not found word for word: UniProtKB:Q8P8J5|UniProtKB:P23908].
 - The immediate PP_3565-PP_3577 neighborhood contains transport, quinate,
   porin, regulatory, monooxygenase, and siderophore-system genes rather than a
   recognizable arginine-biosynthesis cluster

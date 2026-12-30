@@ -28,3 +28,9 @@ Falcon deep research could not be generated locally because `just deep-research-
 - Pseudopodium and integrin-binding TAS rows from early neutrophil work predate the cloning of ACTN4 and describe alpha-actinin as a class rather than actinin-4 specifically [PMID:8104223; PMID:1629252].
 - The SCN5A/Nav1.5 paper is principally an ACTN2 study: its abstract identifies alpha-actinin-2 as the channel partner, and ACTN4 appears only as a heterologous isoform tested for binding, with no ACTN4-specific channel trafficking or electrophysiology result [PMID:19943616].
 - The PTHR11915 PAINT nodes for F-actin binding and actin-cytoskeleton organization are compatible with ACTN4, but the Z-disc and muscle-development node is dominated by muscle alpha-actinin evidence and over-propagates sarcomeric biology onto nonmuscle ACTN4.
+
+## Force-dependent binding to F-actin
+
+Mulla et al. measured binding between individual ACTN4 molecules and actin filaments in a cell-free assay [PMID:36008604 “To directly test this idea, we tethered single α-actinin-4 molecules to polystyrene beads via DNA handles, and probed their binding to fluorescently tagged actin filaments, which fully coated another set of beads (Figure 1c).”].
+
+Wild-type ACTN4 stayed attached longest at intermediate force [PMID:36008604 “The bond lifetime for the wild type α-actinin-4 showed a load dependence consistent with catch bond behavior: short lifetimes at low loads, peaking at an intermediate load (around 4 pN), and decreasing for further increasing loads (Figure 1f, red data).”]. K255E reversed that force dependence over the low-to-intermediate range [PMID:36008604 “By contrast, the K255E point mutant showed slip bond behavior, with a lifetime higher than the wild type variant at low loads, consistent with the biochemical data (Figure 1e, and Extended Data Figure 1 and 2), and monotonically decreasing for increasing tensions (Figure 1f, blue data).”].

@@ -200,58 +200,26 @@ def test_mixed_reference_types():
         temp_path.unlink()
 
 
-@pytest.mark.integration
-def test_real_file_reference():
-    """Test file reference validation with real gene directory structure."""
-    # Check if we have the worm/lrx-1 directory
-    lrx1_path = Path("genes/worm/lrx-1")
-    if not lrx1_path.exists():
-        pytest.skip("worm/lrx-1 gene directory not found")
-
-    # Create a test results file
-    bio_dir = lrx1_path / "bioinformatics"
-    bio_dir.mkdir(exist_ok=True)
-    results_file = bio_dir / "TEST_RESULTS.md"
-    results_file.write_text("# Test Results\nThis is a test file for validation.")
-
-    try:
-        # Create a test YAML with valid file reference
-        data = {
-            "id": "Q12345",
-            "gene_symbol": "LRX1_TEST",
-            "taxon": {"id": "NCBITaxon:6239", "label": "Caenorhabditis elegans"},
-            "description": "Test gene with real file reference",
-            "references": [
-                {
-                    "id": "file:worm/lrx-1/bioinformatics/TEST_RESULTS.md",
-                    "title": "Test bioinformatics results",
-                }
-            ],
-        }
-
-        with tempfile.NamedTemporaryFile(mode="w", suffix=".yaml", delete=False) as f:
-            yaml.dump(data, f)
-            temp_path = Path(f.name)
-
-        try:
-            report = validate_gene_review(temp_path)
-
-            # Should not have errors about the file reference
-            file_errors = [
-                issue
-                for issue in report.issues
-                if issue.severity == ValidationSeverity.ERROR
-                and "File reference" in issue.message
-            ]
-            assert len(file_errors) == 0
-
-        finally:
-            temp_path.unlink()
-
-    finally:
-        # Clean up test file
-        if results_file.exists():
-            results_file.unlink()
+def test_existing_file_reference_is_accepted(tmp_path, monkeypatch):
+    """A ``file:`` reference resolves under ``genes/`` of the working directory."""
+    results = tmp_path / "genes/worm/lrx-1/bioinformatics/RESULTS.md"
+    results.parent.mkdir(parents=True)
+    results.write_text("# Test Results\n")
+    monkeypatch.chdir(tmp_path)
+    review = tmp_path / "review.yaml"
+    review.write_text(yaml.dump({
+        "id": "Q12345",
+        "gene_symbol": "LRX1_TEST",
+        "taxon": {"id": "NCBITaxon:6239", "label": "Caenorhabditis elegans"},
+        "description": "Test gene with a file reference",
+        "references": [
+            {"id": "file:worm/lrx-1/bioinformatics/RESULTS.md", "title": "Results"},
+            {"id": "file:worm/lrx-1/bioinformatics/ABSENT.md", "title": "Absent"},
+        ],
+    }))
+    report = validate_gene_review(review, check_goa=False, check_supporting_text=False)
+    errors = [i.message for i in report.issues if "File reference" in i.message]
+    assert len(errors) == 1 and "ABSENT.md" in errors[0]
 
 
 @pytest.mark.parametrize("location", ["missing", "shared", "gene", "directory"])

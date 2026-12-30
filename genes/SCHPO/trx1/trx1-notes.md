@@ -9,7 +9,7 @@ thioredoxin.
 ## Evidence journal
 
 - Family/active site: classical thioredoxin, CGPC active site Cys30/Cys33 redox-active
-  disulfide [UniProt:O14463 "FUNCTION: Participates in various redox reactions through the"].
+  disulfide [source: file:SCHPO/trx1/trx1-uniprot.txt "FUNCTION: Participates in various redox reactions through the"].
 - Main cytosolic Trx; ∆trx1 sensitive to oxidants, heat and salt; trx1 induced by H2O2 via
   Pap1; trx1 deletion causes cysteine auxotrophy rescued by sulfite, implicating Trx1 as the
   PAPS reductase donor [PMID:18758731 "This suggests that Trxl serves as a primary electron

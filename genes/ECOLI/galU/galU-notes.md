@@ -63,9 +63,7 @@
   [PMID:3131312 "GalU mutants, defective in synthesis of UDP-glucose, did not accumulate
   trehalose."].
 - sigma S regulation: galU mutants have higher sigma S levels; UDP-glucose has been
-  proposed as a signal [PMID:7814331 "we propose that the cellular content of UDP-glucose
-  serves as an internal signal that controls expression of osmY and other sigma
-  S-dependent genes"]. This is the likely origin of UniProt's "May play a role in
+  proposed as a signal [source: PMID:7814331 "We therefore propose that the cellular content of UDP-glucose serves as an internal signal that controls expression of osmY and other sigma S-dependent genes."]. This is the likely origin of UniProt's "May play a role in
   stationary phase survival".
 - Colanic acid (glucose-containing exopolysaccharide): IMP row from PMID:1320618; kept as
   non-core precursor supply.

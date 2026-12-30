@@ -22,3 +22,6 @@
   P36889-propagated rows. `just phylo` still could not emit a tracked
   `P36889-phylo.yaml` because `.cache/panther_release/PANTHER19.0.sqlite` is
   absent in this checkout.
+
+- 2026-12-27: Yang and Borchardt measured catalytic activity of recombinant parasite SAHH. [PMID:11185563, “The gene encoding S-adenosylhomocysteine (AdoHcy) hydrolase in Leishmania donovani was subcloned into an expression vector (pPROK-1) and expressed in Escherichia coli.”] [PMID:11185563, “Unlike recombinant human AdoHcy hydrolase, the catalytic activity of the recombinant L. donovani enzyme was shown to be dependent on the concentration of NAD+ in the incubation medium.”] This supplies direct evidence for GO:0004013 independent of PTHR23420:SF0 membership.
+- The affinity and substrate kinetics answer the earlier biochemical question. [PMID:11185563, “The dissociation constant (Kd) for NAD+ with the L. donovani enzyme was estimated to be 2.1 +/- 0.2 microM. The Km values for the natural substrates of the enzyme, AdoHcy, Ado, and Hcy, were determined to be 21 +/- 3, 8 +/- 2, and 82 +/- 5 microM, respectively.”] The QuickGO records of human AHCY (P23526), budding yeast SAH1 (P39954) and fission yeast sah1 (O13639) carry GO:0004013 without a separate GO:0070403 row. NAD+ binding is recorded with the catalytic activity here.

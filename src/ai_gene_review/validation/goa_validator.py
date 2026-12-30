@@ -192,8 +192,8 @@ class GOAValidator:
     Example:
         >>> validator = GOAValidator()
         >>> result = validator.validate_against_goa(
-        ...     yaml_file=Path("genes/human/CFAP300/CFAP300-ai-review.yaml"),
-        ...     goa_file=Path("genes/human/CFAP300/CFAP300-goa.tsv")
+        ...     yaml_file=Path("tests/data/frozen_repo/genes/human/CFAP300/CFAP300-ai-review.yaml"),
+        ...     goa_file=Path("tests/data/frozen_repo/genes/human/CFAP300/CFAP300-goa.tsv")
         ... )
         >>> if result.is_valid:
         ...     print("Annotations match!")

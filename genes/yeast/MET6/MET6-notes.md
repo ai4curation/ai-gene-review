@@ -1,9 +1,9 @@
 # MET6 notes (YER091C, P05694)
 
-- Cobalamin-independent methionine synthase (MetE), EC 2.1.1.14, Zn-dependent [UniProt:P05694 "Reaction=5-methyltetrahydropteroyltri-L-glutamate + L-homocysteine ="]; [UniProt:P05694 "SIMILARITY: Belongs to the vitamin-B12 independent methionine synthase"].
+- Cobalamin-independent methionine synthase (MetE), EC 2.1.1.14, Zn-dependent [source: file:yeast/MET6/MET6-uniprot.txt "Reaction=5-methyltetrahydropteroyltri-L-glutamate + L-homocysteine ="]; [source: file:yeast/MET6/MET6-uniprot.txt "SIMILARITY: Belongs to the vitamin-B12 independent methionine synthase"].
 - Cloned by complementation of met6 [PMID:3542720 "A yeast DNA fragment complementing the met6 mutation in yeast (Saccharomyces cerevisiae) was cloned in a shuttle vector"].
 - Zinc protein [PMID:30358795 "Our analysis of two abundant zinc proteins, Fba1 aldolase and Met6 methionine synthetase, supported that hypothesis."]
-- Very abundant [UniProt:P05694 "Present with 264000 molecules/cell in log phase SD"].
+- Very abundant [source: file:yeast/MET6/MET6-uniprot.txt "Present with 264000 molecules/cell in log phase SD"].
 
 ## Curation observations
 - IBA GO:0008705 methionine synthase activity (EC 2.1.1.13 = MetH, monoglutamate) -> MODIFY to GO:0003871 (EC 2.1.1.14). Yeast lacks MetH.

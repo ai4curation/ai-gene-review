@@ -38,8 +38,7 @@ Notch-like protein; one of the two C. elegans Notch receptors (the other is GLP-
   [PMID:10830967 "Here we identify LAG-3, a glutamine-rich protein that forms a ternary complex together
   with the LAG-1 DNA-binding protein and the receptor's intracellular domain."]
 - Crystal structure of worm CSL-LIN-12 NICD-LAG-3 on DNA [PMID:16530045]; LIN-12 RAM peptide binds
-  LAG-1 BTD [PMID:15297877; PMID:18381292 "Our binding data show that RAM and CSL form a high affinity
-  complex in the presence or absence of DNA."]
+  LAG-1 BTD [source: PMID:18381292 "Our binding data show that RAM and CSL form a high affinity complex in the presence or absence of DNA."] (PMID:15297877)
 - Nuclear LIN-12::GFP detectable in embryos and differentiating vm2 cells [PMID:22901814; PMID:24512688].
 
 ## Regulation / trafficking (pathway-variant relevant)

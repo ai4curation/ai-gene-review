@@ -16,9 +16,9 @@ from ai_gene_review.validation.ec_class_consistency import (
     uniprot_ec_numbers,
 )
 from ai_gene_review.validation.validation_report import ValidationReport
+from tests.frozen_repo import FROZEN_REPO
 
-ROOT = Path(__file__).resolve().parent.parent
-PP_2213 = ROOT / "genes/PSEPK/PP_2213/PP_2213-ai-review.yaml"
+PP_2213 = FROZEN_REPO / "genes/PSEPK/PP_2213/PP_2213-ai-review.yaml"
 
 #: A fixed term -> EC table, so the logic is tested without the GO database.
 TERM_ECS: Dict[str, FrozenSet[str]] = {
@@ -126,7 +126,7 @@ def test_no_protein_ec_means_no_conflict() -> None:
 
 def test_uniprot_ec_numbers_reads_pp_2213() -> None:
     """The PP_2213 record carries EC 6.2.1.- on its DE lines."""
-    text = (ROOT / "genes/PSEPK/PP_2213/PP_2213-uniprot.txt").read_text()
+    text = (FROZEN_REPO / "genes/PSEPK/PP_2213/PP_2213-uniprot.txt").read_text()
     assert uniprot_ec_numbers(text) == frozenset({"6.2.1.-"})
     assert protein_ecs_for_review(PP_2213) == frozenset({"6.2.1.-"})
 

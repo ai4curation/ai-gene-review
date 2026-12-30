@@ -12,7 +12,7 @@ Inline provenance uses `[PMID:xxxxx "verbatim quote"]`. WormBase/Alliance-curate
 nhr-47 is one of the ~280 nuclear hormone receptors (NHRs) of C. elegans, the great majority of
 which arose by a nematode-specific expansion of an ancestral HNF4-like orphan receptor and remain
 functionally uncharacterized ("supplementary nuclear receptors", supnrs)
-[PMID:15983867 "the supplementary\nnuclear receptors (supnrs) originated from an explosive burst of duplications of\na unique orphan receptor, HNF4"]. Its DNA-binding domain is HNF4-like (CDD cd06960 NR_DBD_HNF4A;
+[source: PMID:15983867 "the supplementary nuclear receptors (supnrs) originated from an explosive burst of duplications of a unique orphan receptor, HNF4"]. Its DNA-binding domain is HNF4-like (CDD cd06960 NR_DBD_HNF4A;
 InterPro IPR049636 HNF4-like_DBD).
 
 ## Molecular architecture (KNOWN, from sequence/UniProt Q17370)
@@ -76,7 +76,7 @@ KNOWN:
 NOT KNOWN (knowledge gaps):
 - Ligand: whether nhr-47 has any endogenous small-molecule ligand, and its identity — it is an orphan
   receptor, and supnrs may have altered/lost ligand-dependence
-  [PMID:15983867 "This origin has specific implications for the\nrole of ligand binding in the function and evolution of the nematode\nsupplementary nuclear receptors"].
+  [source: PMID:15983867 "This origin has specific implications for the role of ligand binding in the function and evolution of the nematode supplementary nuclear receptors"].
 - Direct target genes / response element: no ChIP, reporter, or motif defines the nhr-47 regulon;
   it is unknown whether it is an activator or repressor, and whether the toxicant-context downstream
   genes (ins-3, daf-28, efn-3, …) are direct or indirect targets.

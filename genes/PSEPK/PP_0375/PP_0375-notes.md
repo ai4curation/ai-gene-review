@@ -12,8 +12,7 @@
   gene cluster (pqqFABCDEG) encodes at least two independent transcripts"].
 - The Pseudomonas fluorescens B16 homolog is named PqqG/PqqM. The primary full
   text says that Tn3-gusA insertions in every named ORF, including `pqqM`,
-  abolished PQQ production [PMID:18055583, "the Tn3-gusA insertions in each ORF
-  abolished PQQ production"]. The study assayed culture filtrate, so it cannot
+  abolished PQQ production [source: PMID:18055583 "the Tn 3 - gusA insertions in each ORF abolished PQQ production"]. The study assayed culture filtrate, so it cannot
   distinguish failed formation from failed export and does not support a
   PQQ-biosynthetic-process annotation by itself.
 - A reproducible MMseqs2 comparison in `PP_0375-bioinformatics/` found 66.0%

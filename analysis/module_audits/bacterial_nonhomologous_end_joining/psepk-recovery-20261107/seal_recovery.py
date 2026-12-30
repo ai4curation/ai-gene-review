@@ -1,8 +1,15 @@
-"""Seal freshly verified reconstruction, without recreating the lost old seal."""
+"""Seal freshly verified reconstruction, without recreating the lost old seal.
+
+Historical one-shot script (2026-11-07): its assertions describe the repository state at that
+time. The Sharaev article copy it hashes was later removed from the tree (see
+../prune-20261225/receipt.yaml); those two files are now read from Git at the commit the
+receipt records, so the dependency stays checkable.
+"""
 
 import hashlib
 import json
 import stat
+import subprocess
 from pathlib import Path
 import yaml
 
@@ -13,6 +20,15 @@ A = Path(
 
 def sha(p):
     return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+
+def sha_from_git(p):
+    """Hash a file that was pruned from the tree, read from the commit in the prune receipt."""
+    receipt = yaml.safe_load((A.parent / "prune-20261225" / "receipt.yaml").read_text())
+    data = subprocess.run(
+        ["git", "show", f"{receipt['recoverable_from']}:{p}"], check=True, capture_output=True
+    ).stdout
+    return hashlib.sha256(data).hexdigest()
 
 
 def write(name, value):
@@ -84,7 +100,7 @@ files += [
 ]
 for name in ["Sharaev2022-English.html", "Sharaev2022-English-recovery-receipt.json"]:
     p = A.parent / "literature-acquisition-20261107" / name
-    deps[str(p)] = sha(p)
+    deps[str(p)] = sha_from_git(p)
 # Parent-owned recovered/fresh ontology records are optional only until root confirms their path.
 if (A / "additional-dependencies.json").exists():
     for p in json.loads((A / "additional-dependencies.json").read_text()):

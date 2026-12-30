@@ -1,64 +1,21 @@
-# nadX (MJ0915) - L-aspartate dehydrogenase - Research Notes
+# NadX (MJ0915)
 
-## Gene Identity
+MJ0915 encodes the Methanocaldococcus jannaschii protein Q58325. Its UniProt record names HAMAP MF_01265 as the source of the reaction and pathway assignments. The original study sequenced the genome. [PMID:8688087 "The complete 1.66-megabase pair genome sequence of an autotrophic archaeon, Methanococcus jannaschii, and its 58- and 16-kilobase pair extrachromosomal elements have been determined by whole-genome random sequencing."]
 
-- UniProt: Q58325 (ASPD_METJA)
-- Locus: MJ0915
-- Organism: Methanocaldococcus jannaschii (strain ATCC 43067 / DSM 2661)
-- EC: 1.4.1.21
-- Gene name: nadX
+## Product and pathway
 
-## Core Function: L-aspartate dehydrogenase in de novo NAD biosynthesis
+The strongest link to de novo NAD+ synthesis comes from Thermotoga maritima. TM1643 occupies an NAD-pathway operon, and assays identify the product of its reaction with L-aspartate as iminoaspartate. [PMID:12496312 "The open reading frame TM1643 of Thermotoga maritima belongs to a large family of proteins, with homologues in bacteria, archaea, and eukaryotes. TM1643 is found in an operon with two other genes that encode enzymes involved in the biosynthesis of NAD."] [PMID:12496312 "The enzymatic characterization of TM1643 revealed that it possesses NAD or NADP-dependent dehydrogenase activity toward l-aspartate but no aspartate oxidase activity. The product of the aspartate dehydrogenase activity is also iminoaspartate."] The authors identify iminoaspartate as the substrate for the next enzyme, NadA. [PMID:12496312 "In several bacteria, the gene in the position occupied by TM1643 encodes an aspartate oxidase (NadB), which synthesizes iminoaspartate as a substrate for NadA, the next enzyme in the pathway."] Whether MJ0915 physically channels it to NadA remains open. UniProt distinguishes this immediate product from oxaloacetate and ammonia formed when it decomposes in water.
 
-NadX catalyzes the first committed step in the de novo NAD+ biosynthetic pathway from L-aspartate in archaea and some bacteria. It performs the NAD(P)-dependent oxidative deamination of L-aspartate to iminoaspartate, which is the substrate for the next enzyme in the pathway, quinolinate synthase (NadA).
+## Cofactors, structure and cellular location
 
-This enzyme represents an alternative to the FAD-dependent L-aspartate oxidase (NadB) used in the classical bacterial NAD biosynthesis pathway (e.g., in E. coli). The key discovery paper is Yang et al. (2003), who identified this novel enzymatic activity in the Thermotoga maritima homolog TM1643 [PMID:12496312 "two different enzymes, an oxidase and a dehydrogenase, may have evolved to catalyze the first step of NAD biosynthesis in prokaryotes. TM1643 establishes a new class of amino acid dehydrogenases"].
+The purified Archaeoglobus fulgidus homolog forms a dimer and accepts NAD or NADP during L-aspartate oxidation. The reported kinetic constants apply to that recombinant protein. [PMID:16731057 "A gene encoding an L-aspartate dehydrogenase (EC 1.4.1.21) homologue was identified in the anaerobic hyperthermophilic archaeon Archaeoglobus fulgidus. After expression in Escherichia coli, the gene product was purified to homogeneity, yielding a homodimeric protein with a molecular mass of about 48 kDa."] [PMID:16731057 "The enzyme specifically utilized L-aspartate as the electron donor, while either NAD or NADP could serve as the electron acceptor."] [PMID:16731057 "The Km values for L-aspartate were 0.19 and 4.3 mM when NAD or NADP, respectively, served as the electron acceptor. The Km values for NAD and NADP were 0.11 and 0.32 mM, respectively."] Its optimum temperature for dehydrogenation was about 80 degrees C. [PMID:16731057 "Characterization revealed the enzyme to be a highly thermostable L-aspartate dehydrogenase, showing little loss of activity following incubation for 1 h at up to 80 degrees C. The optimum temperature for L-aspartate dehydrogenation was about 80 degrees C."]
 
-## Key Biochemical Features
+The bacterial homolog has a Rossmann fold with bound NAD+, and the archaeal structure resolves NAD and citrate. [PMID:12496312 "The structure reveals the presence of an N-terminal Rossmann fold domain with a bound NAD(+) cofactor and a C-terminal alpha+beta domain."] [PMID:17651440 "The crystal structure of the highly thermostable L-aspartate dehydrogenase (L-aspDH; EC 1.4.1.21) from the hyperthermophilic archaeon Archaeoglobus fulgidus was determined in the presence of NAD and a substrate analog, citrate."] [PMID:17651440 "The dimeric structure of A. fulgidus L-aspDH was refined at a resolution of 1.9 A with a crystallographic R-factor of 21.7% (R(free) = 22.6%). The structure indicates that each subunit consists of two domains separated by a deep cleft containing an active site."] These studies support cofactor binding by MJ0915 as a family inference. They leave its cofactor preference, oligomeric state in the native cell and intracellular location unresolved.
 
-### Reaction catalyzed
+## Prediction assessment
 
-L-aspartate + NAD(P)+ + H2O -> iminoaspartate -> (spontaneous) oxaloacetate + NH4+ + NAD(P)H
+The BioReason functional summary and its embedded “UniProt Summary” assign chorismate synthesis. The reviewed Q58325 record assigns the aspartate route to NAD+. The product assay and genomic context support that assignment in the characterized bacterial homolog. [PMID:12496312 "The enzymatic characterization of TM1643 revealed that it possesses NAD or NADP-dependent dehydrogenase activity toward l-aspartate but no aspartate oxidase activity. The product of the aspartate dehydrogenase activity is also iminoaspartate."] [PMID:12496312 "The open reading frame TM1643 of Thermotoga maritima belongs to a large family of proteins, with homologues in bacteria, archaea, and eukaryotes. TM1643 is found in an operon with two other genes that encode enzymes involved in the biosynthesis of NAD."] Neither the proposed chorismate flux nor the proposed physical interactions follow from these observations.
 
-The iminoaspartate product is unstable in aqueous solution and spontaneously hydrolyzes to oxaloacetate and ammonia. The biologically relevant product is iminoaspartate, which is channeled to NadA for quinolinate synthesis before it can decompose.
+Canonical DAHP synthase condenses erythrose 4-phosphate with phosphoenolpyruvate. [PMID:15326172 "Escherichia coli phenylalanine-sensitive 3-deoxy-arabino-heptulosonate 7-phosphate synthase (DAHP synthase) catalyzes the net aldol condensation of phosphoenolpyruvate and erythrose 4-phosphate to form 3-deoxy-D-arabino-heptulosonate 7-phosphate and inorganic phosphate."] The alternative entry measured in M. jannaschii uses L-aspartate semialdehyde and 6-deoxy-5-ketofructose 1-phosphate. [PMID:15182204 "The absence of these genes prompted me to examine the nature of the reactions involved in the archaeal pathway leading to DHQ in Methanocaldococcus jannaschii. Here I report that 6-deoxy-5-ketofructose 1-phosphate and l-aspartate semialdehyde are precursors to DHQ."] Oxaloacetate from iminoaspartate decomposition is not an entry substrate in either reaction. Its formation therefore gives no evidence for the model’s proposed role in chorismate synthesis.
 
-### Cofactor specificity
-
-The enzyme can use either NAD+ or NADP+ as electron acceptor. According to PubMed, kinetic characterization of the A. fulgidus homolog showed Km values for L-aspartate of 0.19 mM (with NAD+) and 4.3 mM (with NADP+), and Km values for NAD and NADP of 0.11 and 0.32 mM respectively [PMID:16731057, DOI:10.1016/j.bbapap.2006.04.006 "The enzyme specifically utilized L-aspartate as the electron donor, while either NAD or NADP could serve as the electron acceptor"].
-
-### Structure
-
-According to PubMed, the crystal structure of the T. maritima homolog (TM1643) revealed an N-terminal Rossmann fold domain with a bound NAD+ cofactor and a C-terminal alpha+beta domain, with the active site at the interface between the two domains [PMID:12496312, DOI:10.1074/jbc.M211892200 "The structure reveals the presence of an N-terminal Rossmann fold domain with a bound NAD(+) cofactor and a C-terminal alpha+beta domain"].
-
-The crystal structure of the A. fulgidus homolog in complex with NAD and citrate (substrate analog) was determined at 1.9 A resolution, showing a dimeric enzyme with a closed conformation upon substrate binding [PMID:17651440, DOI:10.1111/j.1742-4658.2007.05961.x "The dimeric structure of A. fulgidus L-aspDH was refined at a resolution of 1.9 A...each subunit consists of two domains separated by a deep cleft containing an active site"].
-
-### Oligomeric state
-
-The enzyme forms a homodimer. According to PubMed, the A. fulgidus homolog was characterized as "a homodimeric protein with a molecular mass of about 48 kDa" [PMID:16731057, DOI:10.1016/j.bbapap.2006.04.006].
-
-### Thermostability
-
-The enzyme is highly thermostable, consistent with the hyperthermophilic lifestyle of M. jannaschii and related archaea. The A. fulgidus homolog showed an optimum temperature of about 80 degrees C and little loss of activity after incubation for 1 h at up to 80 degrees C [PMID:16731057].
-
-## Pathway Context
-
-The de novo NAD+ biosynthetic pathway from L-aspartate in prokaryotes proceeds:
-
-1. L-aspartate -> iminoaspartate (NadB in bacteria via FAD-dependent oxidation, or NadX in archaea/some bacteria via NAD(P)-dependent dehydrogenation)
-2. Iminoaspartate + dihydroxyacetone phosphate -> quinolinate (NadA, quinolinate synthase)
-3. Quinolinate -> nicotinate mononucleotide (NadC, quinolinate phosphoribosyltransferase)
-4. Further steps to NAD+
-
-The discovery that NadX provides an alternative to NadB was a significant finding in comparative genomics [PMID:12496312 "our studies demonstrate that two different enzymes, an oxidase and a dehydrogenase, may have evolved to catalyze the first step of NAD biosynthesis in prokaryotes"].
-
-## Taxonomic Distribution
-
-Within the archaeal domain, homologs of L-aspartate dehydrogenase occur in many methanogenic species, but not in Thermococcales or Sulfolobales [PMID:16731057, DOI:10.1016/j.bbapap.2006.04.006 "Within the archaeal domain, homologues of this enzyme occurred in many Methanogenic species, but not in Thermococcales or Sulfolobales species"]. Some bacteria (e.g., Thermotoga maritima) also have NadX instead of NadB.
-
-## Genome Context
-
-The M. jannaschii genome was sequenced in 1996 [PMID:8688087, DOI:10.1126/science.273.5278.1058 "Complete genome sequence of the methanogenic archaeon, Methanococcus jannaschii"]. The nadX gene (MJ0915) was identified based on homology. In T. maritima, TM1643 was found in an operon with two other genes encoding enzymes involved in NAD biosynthesis [PMID:12496312].
-
-## Important Note: Not Involved in Chorismate Biosynthesis
-
-The UniProt entry includes a note about a role in chorismate biosynthesis. However, the primary literature does not support a direct role for NadX in chorismate biosynthesis. The enzyme's established function is exclusively in NAD+ biosynthesis, converting L-aspartate to iminoaspartate for quinolinate synthesis. While oxaloacetate (the spontaneous decomposition product) could theoretically enter other metabolic pathways, the biological function of NadX is specifically to produce iminoaspartate for NAD biosynthesis, not to supply oxaloacetate for the shikimate pathway.
+The homolog assay supports a dehydrogenase alternative to the FAD-linked NadB reaction in E. coli. [PMID:8706749 "This paper reports the biochemical characterization of the flavoprotein L-aspartate oxidase from Escherichia coli. Modification of a previously published procedure allowed overexpression of the holoenzyme in an unproteolysed form. L-Aspartate oxidase is a monomer of 60 kDa containing 1 mol of noncovalently bound FAD/mol protein."] The target record has no annotated signal peptide or transmembrane segment. A soluble fold is compatible with a cytoplasmic enzyme, but it does not localize endogenous MJ0915. The core function therefore has no assigned compartment.

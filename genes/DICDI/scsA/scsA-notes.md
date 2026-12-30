@@ -204,3 +204,12 @@ abstract does not name SCS).
   PMID:33923051).
 - UniProt cites HAMAP rule MF_03222 in evidence tags while the cross-reference line lists HAMAP MF_01988;
   the EC 6.2.1.4 evidence from PMID:8448193 is ECO:0000305 (curator inference), not ECO:0000269.
+
+## PANTHER 19.0 IBA propagation audit (2026-12-23)
+
+- Generated `scsA-phylo.yaml` (`PTHR11117`, `scsA` leaf `PTN000122071` in `PTHR11117:SF2`, 6 steps below LUCA node `PTN000122012` via horizontal-transfer node `PTN004231559` and 3 steps below Eukaryota node `PTN000122014` across 0 duplications).
+- `GO:0004775` (`succinate-CoA ligase (ADP-forming) activity`, `KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`): 6/6 seeds resolved under `PTN004231559` (`target_in_seed_clade: true`), 67–74% identical to `scsA`.
+- `GO:0004776` (`succinate-CoA ligase (GDP-forming) activity`, `ACCEPT`, `NO_FAILURE_CORE`): 6/6 seeds resolved under `PTN004231559` (`target_in_seed_clade: true`), including self-seed `dictyBase:DDB_G0289325` (`scsA`).
+- `GO:0005739` (`mitochondrion`, `ACCEPT`, `NO_FAILURE_CORE`): 7/7 eukaryotic seeds resolved across both branches of `PTN000122014` (`target_in_seed_clade: true`).
+- `GO:0006099` (`tricarboxylic acid cycle`, `ACCEPT`, `NO_FAILURE_CORE`): 6/6 eukaryotic seeds resolved under `PTN000122014` (`target_in_seed_clade: true`).
+- `GO:0009361` (`succinate-CoA ligase complex (ADP-forming)`, `KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`): single bacterial xenolog seed `UniProtKB:P0AGE9` (*E. coli* SucD, `PTN000874182`, `target_in_seed_clade: false`) joins `scsA` at `PTN004231559` with 67% identity over 286 aligned columns (`91%` of `scsA`); preserved all `summary:` strings quoted by `PTHR11117-review.yaml`.

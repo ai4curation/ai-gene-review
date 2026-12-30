@@ -153,3 +153,8 @@ sequence features section of the entry carries no `FT BINDING` rows.
 Brichta et al. is abstract-only in the cache (`full_text_available: false`); everything quoted
 above is from the abstract, which states the locus assignments, the complementation and the
 double-mutant phenotype explicitly, so no part of the review depends on unread text.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0004038 allantoinase activity` (IBA, PTN000909483) stays REMOVE, and the record now shows it as the close call it is. The row's summary in `pyrQ-phylo.yaml` is quoted in full and answered in the reason. By the tree a genuine allantoinase, E. coli AllB, sits in the same branch as pyrQ below the node and is a one-to-one ortholog of it [file:PSEAE/pyrQ/pyrQ-phylo.yaml "By the tree the seeds are 1 one-to-one ortholog and 3 orthologs across horizontal-transfer nodes of pyrQ."]. The removal does not dispute that descent. It holds that this leaf has diverged in function, on the evidence about the gene [PMID:15278241 "Both pyrC and pyrC2 were cloned and complemented an Escherichia coli pyrC mutant."] [PMID:15278241 "A pyrC, pyrC2 double mutant was also constructed, and this strain had an absolute requirement for pyrimidines."] and on the pruning PAINT applied to the neighbouring dihydroorotase clade. Only the abstract of that paper is cached. Taken by itself the tree would keep the term.
+- `GO:0006145 purine nucleobase catabolic process` (IBA, PTN000909483) stays REMOVE, and here the tree supports the removal [file:PSEAE/pyrQ/pyrQ-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN000182357, a speciation node at Eukaryota, covering 92 leaves, 2 steps below the PAINT node; pyrQ is outside that clade."].

@@ -38,11 +38,11 @@ term exists in GO for this).
 ### Enzymatic evidence (EXP/IDA)
 - Kitazawa et al. 2009 (PMID:19575253): Unifilter-96 GF/C assay; recombinant human ELOVL1,-2,-3,-5,-6;
   "ELOVL1, -3 and -6 preferably elongated the saturated fatty acyl-CoAs"
-  [PMID:19575253 "ELOVL1, -3 and -6\npreferably elongated the saturated fatty acyl-CoAs"].
+  [source: PMID:19575253 "ELOVL1, -3 and -6 preferably elongated the saturated fatty acyl-CoAs"].
   UniProt cites this for CATALYTIC ACTIVITY (EC 2.3.1.199) and for several Rhea reactions.
 - Ohno et al. 2010 (PMID:20937905): "we determined the precise substrate specificities of all the
   ELOVLs by in vitro analyses"
-  [PMID:20937905 "we determined the precise substrate specificities of all the\nELOVLs by in vitro analyses"].
+  [source: PMID:20937905 "we determined the precise substrate specificities of all the ELOVLs by in vitro analyses"].
   Abstract foregrounds ELOVL1, but the full text characterizes every ELOVL including ELOVL3; UniProt
   cites this paper for ELOVL3 FUNCTION, CATALYTIC ACTIVITY, PATHWAY, SUBCELLULAR LOCATION, GLYCOSYLATION,
   and TISSUE SPECIFICITY. UniProt records ELOVL3 catalytic activity on C16:0, C18:0, C18:1, C18:2, C18:3,
@@ -65,9 +65,7 @@ N-glycosylated (Asn6, Asn110) [file:human/ELOVL3/ELOVL3-uniprot.txt "N-Glycosyla
   GO:0042761, GO:0019367, GO:0034625, GO:0034626.
 - Cold-induced thermogenesis / brown adipose tissue: mouse Elovl3 mRNA is elevated >200-fold in
   cold-stressed mice; Elovl3-ablated mice cannot hyperrecruit brown adipose tissue and have an
-  impaired skin barrier [PMID:16326704 "the mRNA level of the\nfatty acyl chain elongase Elovl3 is
-  elevated more than 200-fold in cold-stressed\nmice"] [PMID:16326704 "they were unable to
-  hyperrecruit their brown adipose\ntissue"]. Human GO:0120162 (positive regulation of cold-induced
+  impaired skin barrier [source: PMID:16326704 "the mRNA level of the fatty acyl chain elongase Elovl3 is elevated more than 200-fold in cold-stressed mice"] [source: PMID:16326704 "they were unable to hyperrecruit their brown adipose tissue"]. Human GO:0120162 (positive regulation of cold-induced
   thermogenesis) is ISS/IEA from mouse Elovl3 (O35949) — kept as non-core (regulatory/physiological
   outcome, not the enzyme's molecular activity).
 - Human ELOVL3 tissue: UniProt TISSUE SPECIFICITY says Testis (PMID:20937905)

@@ -8,10 +8,9 @@ alpha flavoprotein partner.
 ## Evidence journal
 
 - Activity: sulfite reductase (NADPH), sulfite + 3 NADPH -> H2S (EC 1.8.1.2, RHEA:13801), by
-  similarity to MET5 [UniProt:Q1K9C2 "FUNCTION: Catalyzes the reduction of sulfite to sulfide,
-  one of several"]; siroheme and [4Fe-4S] cofactors by similarity to E. coli CysI
-  [UniProt:Q1K9C2 "Note=Binds 1 siroheme per subunit."]; alpha2beta2 by similarity
-  [UniProt:Q1K9C2 "SUBUNIT: Alpha(2)-beta(2). The alpha component is a flavoprotein, the"].
+  similarity to MET5 [source: file:SCHPO/sir1/sir1-uniprot.txt "FUNCTION: Catalyzes the reduction of sulfite to sulfide, one of several"]; siroheme and [4Fe-4S] cofactors by similarity to E. coli CysI
+  [source: file:SCHPO/sir1/sir1-uniprot.txt "Note=Binds 1 siroheme per subunit."]; alpha2beta2 by similarity
+  [source: file:SCHPO/sir1/sir1-uniprot.txt "SUBUNIT: Alpha(2)-beta(2). The alpha component is a flavoprotein, the"].
 - Domains: flavodoxin-like FMN domain (Pfam PF00258, ~728-876), nitrite/sulfite reductase
   ferredoxin-like (PF03460 x2) and 4Fe-4S/siroheme (PF01077) domains; [4Fe-4S]/siroheme Cys
   ligands at 1328, 1334, 1373, 1377 [UniProt:Q1K9C2]. As for S. cerevisiae MET5, the FMN

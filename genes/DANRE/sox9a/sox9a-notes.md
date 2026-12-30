@@ -28,3 +28,10 @@
 - heart development (IBA): MARK_AS_OVER_ANNOTATED for sox9a (paralog-partitioned function; donor is sox9b; sox9a MO had no cardiac effect). Added propagation_review.
 - NEW GO:0001228 (transcription activator activity) on both copies, from PMID:11180959.
 - Otic, fin, glial, placode terms: KEEP_AS_NON_CORE. Cartilage/chondrocyte: ACCEPT (core).
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+- **GO:0007507 heart development (IBA): MARK upheld, tree citation added** (validator warning cleared). The tree speaks against the verdict and the reason now answers it: the four seeds bracket the Euteleostomi node, sox9a sits four steps below it, and one seed is sox9b, which shares sox9a's own branch. What the tree cannot see is the post-duplication partition of expression domains, which is what the zebrafish experiments show.
+- Upheld: the bare GO:0005515 REMOVE (the co-IP used a commercial anti-SOX9 antibody) and the two GO:0005737 cytoplasm MARK rows (the cited observation is of unspliced *sox9a transcript* accumulating in the nucleus, not of protein).

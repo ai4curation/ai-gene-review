@@ -4,7 +4,7 @@ Module: `ergosterol_biosynthesis` (lanosterol synthase); S. cerevisiae ortholog 
 
 ## Evidence
 - cDNA cloned by complementing S. cerevisiae lanosterol synthase mutant [PMID:8604986 "A Schizosaccharomyces pombe cDNA encoding lanosterol synthase was cloned by"].
-- Reaction (S)-2,3-epoxysqualene = lanosterol [UniProt:Q10231 "Reaction=(S)-2,3-epoxysqualene = lanosterol; Xref=Rhea:RHEA:14621,"].
+- Reaction (S)-2,3-epoxysqualene = lanosterol [source: file:SCHPO/erg7/erg7-uniprot.txt "Reaction=(S)-2,3-epoxysqualene = lanosterol; Xref=Rhea:RHEA:14621,"].
 - Localisation only by similarity (lipid droplet, ER membrane peripheral) plus ORFeome HTP cytosol call [PMID:16823372].
 
 ## Curation decisions

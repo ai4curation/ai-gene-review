@@ -10,17 +10,17 @@ Facilitator Superfamily (MFS).
 
 - Mechanism: electrogenic, voltage-dependent, Na(+)- and pH-independent, bidirectional
   **facilitated uniporter** — NOT a Na(+)-coupled symporter.
-  [UniProtKB:O15245 CC:FUNCTION, "Electrogenic voltage-dependent uniporter that mediates the transport of a variety of organic cations such as endogenous bioactive amines, cationic drugs and xenobiotics"]
-  [UniProtKB:O15245 CC:FUNCTION, "Functions as a pH- and Na(+)-independent, bidirectional transporter"]
-  [UniProtKB:O15245 CC:FUNCTION, "cellular uptake or release is driven by the electrochemical potential"]
-- Family: [UniProtKB:O15245 CC:SIMILARITY, "Belongs to the major facilitator (TC 2.A.1) superfamily. Organic cation transporter (TC 2.A.1.19) family."]
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Electrogenic voltage-dependent uniporter that mediates the transport of a variety of organic cations such as endogenous bioactive amines, cationic drugs and xenobiotics"] (CC:FUNCTION)
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Functions as a pH- and Na(+)-independent, bidirectional transporter"] (CC:FUNCTION)
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "cellular uptake or release is driven by the electrochemical potential"] (CC:FUNCTION)
+- Family: [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Belongs to the major facilitator (TC 2.A.1) superfamily. Organic cation transporter (TC 2.A.1.19) family."] (CC:SIMILARITY)
 - Topology: 12 TM helices (FT TRANSMEM 22-42, 150-170, ... 493-513), large extracellular loop (43-149, glycosylated at Asn71).
 
 ## Core location
 
 - Primarily basolateral (sinusoidal) membrane of hepatocytes — the core physiological site.
-  [UniProtKB:O15245 CC:SUBCELLULAR LOCATION, "Note=Localized to the sinusoidal/basolateral membrane of"] (hepatocytes)
-  [UniProtKB:O15245 CC:FUNCTION, "Primarily expressed at the basolateral membrane of hepatocytes and proximal tubules"]
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Note=Localized to the sinusoidal/basolateral membrane of"] (CC:SUBCELLULAR LOCATION) (hepatocytes)
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Primarily expressed at the basolateral membrane of hepatocytes and proximal tubules"] (CC:FUNCTION)
 - Basolateral confirmed by IDA in liver [PMID:12719534].
 - Polarity is tissue-dependent and partly contested (apical in airway ciliated epithelium [PMID:15817714]; apical vs basolateral in enterocytes and proximal tubule debated — see UniProt CAUTION). Apical/lateral/basal rows are genuine but peripheral to the hepatic core.
 
@@ -29,16 +29,16 @@ Facilitator Superfamily (MFS).
 Endogenous substrates (UniProt curated, with Rhea catalytic-activity entries and kinetics):
 - Monoamines / neurotransmitters: dopamine (CHEBI:59905), serotonin (CHEBI:350546),
   (R)-adrenaline (CHEBI:71406), histamine (CHEBI:58432), N-1-methylnicotinamide, guanidine.
-  [UniProtKB:O15245 CC:FUNCTION, "Transports endogenous"] "monoamines such as N-1-methylnicotinamide (NMN), guanidine, histamine, neurotransmitters dopamine, serotonin and adrenaline".
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Transports endogenous"] (CC:FUNCTION) "monoamines such as N-1-methylnicotinamide (NMN), guanidine, histamine, neurotransmitters dopamine, serotonin and adrenaline".
 - Thiamine / vitamin B1 (CHEBI:18385): high-capacity hepatic uptake; regulates hepatic lipid/energy metabolism; metformin competitively inhibits this uptake.
-  [UniProtKB:O15245 CC:FUNCTION, "the hepatic uptake of vitamin B1/thiamine, hence regulating hepatic"] (lipid and energy metabolism) [PMID:24961373 "OCT1 is a high-capacity thiamine transporter that regulates hepatic steatosis and is a target of metformin"].
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "the hepatic uptake of vitamin B1/thiamine, hence regulating hepatic"] (CC:FUNCTION) (lipid and energy metabolism) [PMID:24961373 "OCT1 is a high-capacity thiamine transporter that regulates hepatic steatosis and is a target of metformin"].
 - Acetylcholine: bidirectional transport at apical membrane of airway ciliated cells (luminal ACh release).
-  [UniProtKB:O15245 CC:FUNCTION, "Mediates the bidirectional"] "transport of acetylcholine (ACh) at the apical membrane of ciliated cell in airway epithelium" [PMID:15817714].
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Mediates the bidirectional"] (CC:FUNCTION) "transport of acetylcholine (ACh) at the apical membrane of ciliated cell in airway epithelium" [PMID:15817714].
 - Choline (CHEBI:15354): low affinity (Km ~3445 uM) [PMID:40972734].
 - Natural polyamines: spermidine, agmatine, putrescine — low affinity, relatively high turnover.
-  [UniProtKB:O15245 CC:FUNCTION, "natural polyamines such as spermidine, agmatine and putrescine at low"] (affinity, but relatively high turnover) [PMID:21128598].
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "natural polyamines such as spermidine, agmatine and putrescine at low"] (CC:FUNCTION) (affinity, but relatively high turnover) [PMID:21128598].
 - Prostaglandins E2/F2alpha (non-amine; high affinity, nM Km): genuine secondary activity, physiological relevance uncertain.
-  [UniProtKB:O15245 CC:FUNCTION, "Also capable of transporting non-amine"] "endogenous compounds such as prostaglandin E2 (PGE2) and prostaglandin F2-alpha (PGF2-alpha)" [PMID:11907186].
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Also capable of transporting non-amine"] (CC:FUNCTION) "endogenous compounds such as prostaglandin E2 (PGE2) and prostaglandin F2-alpha (PGF2-alpha)" [PMID:11907186].
 - Quaternary ammonium cations (TEA, prototypical substrate) [PMID:23567998].
 
 Xenobiotics/drugs (major pharmacogene): metformin (signature hepatic-uptake substrate → glucose-lowering action), MPP+, cisplatin/oxaliplatin, tetraethylammonium, quinidine, lamivudine, many cationic drugs. OCT1 polymorphisms affect metformin and other drug responses.

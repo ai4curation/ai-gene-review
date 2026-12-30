@@ -193,3 +193,13 @@ Biomolecules review; Malagrino 2024; Nocka 2023 eLife BTK; Qiu 2024 PNAS).
 ## 2026-12-20 · Laminin, Rac1 and the human GRB2 annotation
 
 The GO:0035022 IC row is now UNDECIDED under the small-GTPase curator rule. Zhou et al. found that laminin binding changes how GRB2 binds syntrophin and increases Rac1 activation. Oak et al. recovered Rac1 with a syntrophin–GRB2–SOS1 complex from rabbit muscle and observed opposite responses of p46 and p54 JNK to laminin. These observations preserve the Rac1 connection. Whether GRB2 recruitment is required for the p46 JNK response in human muscle remains open, so this row has no proposed downstream replacement. [Zhou et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16475793/) · [Oak et al., 2003](https://pubmed.ncbi.nlm.nih.gov/12885773/)
+
+## 2026-12-26 · Signal complex assembly in the laminin response
+
+The replacement for the GO:0035022 IC is **GO:0007172 signal complex assembly**. GRB2's binding site changes when syntrophin is phosphorylated. “The C-terminal SH3 domain of Grb2 (C-SH3) binds only to nonphosphorylated syntrophin, and phosphorylation causes the Grb2 SH2 domain to bind and prevents SH3 binding.” [PMID:16475793](https://pubmed.ncbi.nlm.nih.gov/16475793/)
+
+Oak et al. place the adaptor in the complex that recruits the switch. “Here we have shown that laminin binding causes syntrophin to recruit Rac1 from the rabbit skeletal muscle.” “The dystrophin glycoprotein complex recruits Rac1 via syntrophin through a Grb2.Sos1 complex.” [PMID:12885773](https://pubmed.ncbi.nlm.nih.gov/12885773/)
+
+The p46 JNK question remains open for GRB2 in human muscle. The comparison reported by Oak et al. varied laminin engagement. “c-Jun NH2-terminal kinase-p46 is phosphorylated and activated only when laminin is present, and the p54 isoform is activated when laminin is depleted or binding is inhibited with heparin.” [PMID:12885773](https://pubmed.ncbi.nlm.nih.gov/12885773/)
+
+A separate experiment in the human T-cell receptor pathway supports the assembly function at LAT. “To address the role of GRB2 in receptor-mediated signaling, the expression of GRB2 was suppressed in human CD4+ T cells and its role downstream of the T cell receptor (TCR) was examined.” “Add back of wild-type GRB2, but not a novel N-terminal SH3 domain mutant, rescued LAT microcluster formation, calcium mobilization, and cytokine release, providing the first direct evidence that GRB2, and its ability to bind to SH3 domain ligands, is required for establishing LAT microclusters.” [PMID:25870599](https://pubmed.ncbi.nlm.nih.gov/25870599/)

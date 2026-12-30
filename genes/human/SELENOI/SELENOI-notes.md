@@ -48,9 +48,9 @@ phosphatidylethanolamine from ethanolamine: step 3/3"
   (full_text_available: false). Identified/characterized hEPT1: bacterial (E. coli)
   expression showed the product "specifically used CDP-ethanolamine as the phosphobase
   donor to produce PE with the activation by both Mn(2+) and Mg(2+)"
-  [PMID:17132865 "specifically used \nCDP-ethanolamine as the phosphobase donor to \nproduce PE"].
+  [source: PMID:17132865 "specifically used CDP-ethanolamine as the phosphobase donor to produce PE"].
   Supports GO:0004307 (IDA, HGNC) and GO:0006646 (IDA). CDP-alcohol phosphatidyltransferase
-  signature noted [PMID:17132865 "human selenoprotein I contained the CDP-alcohol \nphosphatidyltransferase signature"].
+  signature noted [source: PMID:17132865 "human selenoprotein I contained the CDP-alcohol phosphatidyltransferase signature"].
   Tissue specificity: ubiquitous; highest in brain cerebellum.
 
 - **PMID:28052917 (Ahmed et al. 2017, Brain)** — FULL TEXT available. First human disease
@@ -61,7 +61,7 @@ phosphatidylethanolamine from ethanolamine: step 3/3"
   [PMID:28052917 "only 3% that of wild-type EPT1"]. Supports IMP GO:0004307 & GO:0006646.
   ER-membrane / integral-membrane: the enzyme was "associated with the membrane fraction as
   would be expected for an integral membrane protein"
-  [PMID:28052917 "associated with \nthe membrane fraction as would be expected for an integral membrane protein"].
+  [source: PMID:28052917 "associated with the membrane fraction as would be expected for an integral membrane protein"].
   NOTE: the "is_active_in ER membrane" IDA (ECO:0000314, PubMed:28052917) rests on membrane-
   fraction association in the heterologous yeast system, not on direct human-cell imaging;
   the ER localization is nonetheless firmly established across sources (UniProt SUBCELLULAR
@@ -74,7 +74,7 @@ phosphatidylethanolamine from ethanolamine: step 3/3"
   from cytidine diphosphate-ethanolamine to lipid acceptors to produce ethanolamine
   glycerophospholipids, such as diacyl-linked phosphatidylethanolamine (PE) and ether-linked
   plasmalogen [plasmenyl-PE]"
-  [PMID:29500230 "produce ethanolamine \nglycerophospholipids, such as diacyl-linked phosphatidylethanolamine (PE) and \nether-linked plasmalogen"].
+  [source: PMID:29500230 "produce ethanolamine glycerophospholipids, such as diacyl-linked phosphatidylethanolamine (PE) and ether-linked plasmalogen"].
   In patient fibroblasts and EPT1-KO HeLa cells: reduced PE species and "most plasmenyl-PE
   species were significantly decreased" [PMID:29500230 "most plasmenyl-PE species were significantly decreased"].
   Concludes "the indispensable role of EPT1 in the myelination process and neurodevelopment,

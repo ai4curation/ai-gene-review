@@ -48,3 +48,9 @@ Other rows:
 - GO:0006355 regulation of DNA-templated transcription IEA (InterPro IPR013767 PAS fold):
   REMOVE. PA0847 has no DNA-binding domain; the PAS domain here regulates the DGC
   (PMID:31114257). This is the generic PAS2GO over-mapping, not a PseudoCAP row.
+
+## PANTHER 19.0 IBA propagation audit (2026-12-23)
+
+- Generated `PA0847-phylo.yaml` (`PTHR46663`, `PA0847` leaf `PTN002246628` in `PTHR46663:SF4`, 7 steps and 3 duplications below family root `PTN005315326` at LUCA; path length 4.371; `paint_slice: false`, so `paint_losses_on_path` is unavailable from the extract, and there is no family review under `interpro/panther/PTHR46663/`).
+- `GO:0052621` (`diguanylate cyclase activity`, `ACCEPT`, `NO_FAILURE_CORE`): 5/5 seeds resolved across both branches of `PTN005315326` (`target_in_seed_clade: true`), including self-seed `UniProtKB:Q9I594` (`PA0847`) and nearest SF4 ortholog `UniProtKB:P75908` (*E. coli* DgcT, 24% identity over 293 GGDEF-region columns).
+- `GO:0061939` (`c-di-GMP signaling`, `ACCEPT`, `NO_FAILURE_CORE`): single eukaryotic SF2 seed `dictyBase:DDB_G0283453` (*D. discoideum* DgcA, `PTN005315327`, `target_in_seed_clade: false`, 16% identity over 443 columns across divergent N-terminal sensory regions); transfer holds because catalytic GGDEF cyclases inherently generate second-messenger c-di-GMP and `PA0847` deletion directly lowers cellular c-di-GMP controlling motility and Psl exopolysaccharide (`PMID:32012489`, `PMID:31114257`).

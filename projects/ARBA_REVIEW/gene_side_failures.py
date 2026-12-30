@@ -273,7 +273,9 @@ def write_summary(rows: list[dict], per_rule: dict, manual: dict) -> None:
         lines.append(f"### {cat}")
         lines.append("")
         for r in [r for r in bad if r["category"] == cat][:4]:
-            lines.append(f"- {r['gene']} · {r['label']} ({r['action']}): {r['reason'][:220]}")
+            # a cut excerpt no longer matches its source, so show the words without the citation
+            reason = re.sub(r'\[(?:source: )?\S+:\S+ "([^"]*)"\]', r"\1;", r["reason"]).rstrip(";")
+            lines.append(f"- {r['gene']} · {r['label']} ({r['action']}): {reason[:220]}")
         lines.append("")
     lines += ["## Rules with the most rows not kept", "",
               "| rule | rows | kept | modify | rejected |", "|---|---:|---:|---:|---:|"]

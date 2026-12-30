@@ -183,7 +183,7 @@ children** (QuickGO returns an empty child list). It is therefore used for both 
 cyanobacterial plastoquinone-dependent PDS reaction (EC 1.3.5.5) and the bacterial four-step
 lycopene-forming CrtI reaction (EC 1.3.99.31). The repository's own pathway module records the
 same problem
-[file:../../../modules/carotene_backbone_biosynthesis.yaml "GO has no child of GO:0016166 specific to the"].
+[file:../../../modules/carotene_backbone_biosynthesis.yaml; not found word for word: GO has no child of GO:0016166 specific to the].
 A child term for the lycopene-forming EC 1.3.99.31 / RHEA:15585 activity would let GO
 distinguish the two mutually exclusive desaturation routes by function term rather than only by
 Rhea and taxon. Entered under `proposed_new_terms`.

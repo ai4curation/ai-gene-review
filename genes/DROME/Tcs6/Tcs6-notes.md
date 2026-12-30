@@ -27,3 +27,9 @@
   with a contributing role in KEOPS t6A synthesis, so the MF ND may no longer reflect the literature. A
   curator should check the paper (not cached) before changing the row. Action not changed; no search
   citation added.
+
+- 2026-12-13 resolution: REMOVE, nd_case STALE. The Lin et al. 2015 paper is PMID:26516084 (cached, full
+  text). Fly Pcc1/Tcs6 co-expressed with fly Kae1 in yeast kae1 nulls improved growth rescue and t6A
+  restoration over fly Kae1 alone [PMID:26516084 "Coexpression with either Kae1 partner improved growth
+  rescue."]. That is experimental evidence on this gene product for a contribution to KEOPS t6A synthesis;
+  the informative term is already the review's NEW row GO:0061711 (contributes_to).

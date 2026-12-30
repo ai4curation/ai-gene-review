@@ -117,3 +117,12 @@ Reviewed all 22 rows. Corrected phosphite physiology, core dephosphorylation, pe
 ## 2026-12-23 UTC — PR #9268 review follow-up
 
 Addressed source-specific localization evidence: restored PMID:14269305 on its IDA row with title-only access caveat; used the actual UniProt location statement for IEA; retained the existing family review's SOUND Enterobacteriaceae placement of PTN001698225 for IBA. The target-row refinement uses the E. coli outer membrane anatomy and the live QuickGO definitions of GO:0042597/GO:0030288; it does not retype every PAINT descendant. Restored distinct LRRK2/PP1 and neurofilament-FTIR triage leads as CHECK questions, without claiming either citation is wrong. PMC full-text access for PMID:23937259 returned a browser challenge. Removed turnover/duplication arguments from the hydrogenase row. Core synthesis now includes dephosphorylation and quotes the explicit Zn/Zn/Mg structural result in PMID:3910843 instead of a title. Original annotation payloads and verdicts are preserved in this follow-up.
+
+## 2026-12-27: aligned with the re-reviewed PTHR11596 family
+
+The family review was rewritten in #9277, so three statements here no longer matched it. It now
+finds the nucleophilic serine substituted in two of 185 tree leaves (Drosophila Alp13, for which it
+requests an IKR, and an Anopheles model); neither is on the bacterial branch, so the phoA
+molecular-function row is unaffected. The quote for the periplasm node PTN001698225 was replaced
+with the current text; the node is still assessed SOUND. The rewritten review does not discuss
+dimerisation, so the homodimer row no longer attributes that point to it. No action changed.

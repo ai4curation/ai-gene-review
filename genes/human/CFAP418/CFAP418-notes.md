@@ -21,11 +21,11 @@
 3. **Bardet-Biedl syndrome 21 (BBS21)** [MIM:617406]
    - Syndromic ciliopathy
    - Features: retinal degeneration, obesity, polydactyly, renal malformations, intellectual disability
-   - First functional evidence from zebrafish studies [PMID:27008867 "C8orf37 knockdown reproduced cardinal BBS phenotypes"]
+   - First functional evidence from zebrafish studies [source: file:human/CFAP418/CFAP418-deep-research.md "C8orf37 knockdown reproduced cardinal BBS phenotypes"] (PMID:27008867)
 
 ## Key Pathogenic Variants
-- **R177W**: Associated with CORD16 and BBS21 [PMID:22177090 "c.529C>T [p.Arg177Trp]"; PMID:36233334 "does not affect interaction with FAM161A"]
-- **Q182R**: Associated with RP64 [PMID:22177090 "c.545A>G [p.Gln182Arg]"; PMID:36233334 "does not affect interaction with FAM161A"]
+- **R177W**: Associated with CORD16 and BBS21 [source: PMID:22177090 "c.529C>T [p.Arg177Trp]"] [source: file:human/CFAP418/CFAP418-uniprot.txt "does not affect interaction with FAM161A"] (PMID:36233334)
+- **Q182R**: Associated with RP64 [source: PMID:22177090 "c.545A>G [p.Gln182Arg]"] [source: file:human/CFAP418/CFAP418-uniprot.txt "does not affect interaction with FAM161A"] (PMID:36233334)
 - **L166***: Nonsense mutation in RP patient [PMID:22177090 "c.497T>A [p.Leu166(∗)]"]
 - **c.156-2A>G**: Splice site mutation, associated with postaxial polydactyly [PMID:22177090 "two CRD siblings with the c.156−2A>G mutation also showed unilateral postaxial polydactyly"]
 
@@ -58,7 +58,7 @@
 ### Zebrafish Knockdown
 - Visual impairment
 - Kupffer's vesicle defects (ciliary organ)
-- Delayed retrograde intraflagellar transport [PMID:27008867 "defects in retrograde melanosome transport"]
+- Delayed retrograde intraflagellar transport [PMID:27008867; not found word for word in our copy: defects in retrograde melanosome transport]
 - Left-right asymmetry defects
 
 ## Molecular Function

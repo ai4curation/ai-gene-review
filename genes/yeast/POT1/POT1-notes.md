@@ -1,7 +1,7 @@
 # POT1 (FOX3/POX3, YIL160C; UniProt P27796) notes
 
 ## Identity and activity
-- Peroxisomal 3-ketoacyl-CoA thiolase, EC 2.3.1.16, last step of the peroxisomal beta-oxidation cycle [UniProt:P27796 "Responsible for the thiolytic cleavage of straight chain 3-"].
+- Peroxisomal 3-ketoacyl-CoA thiolase, EC 2.3.1.16, last step of the peroxisomal beta-oxidation cycle [source: file:yeast/POT1/POT1-uniprot.txt "Responsible for the thiolytic cleavage of straight chain 3-"].
 - Purified from S. cerevisiae as a homodimer of 45 kDa subunits; peroxisomal location by subcellular fractionation and immunogold [PMID:7754706 "isolation of the 3-oxoacyl-CoA thiolase of the peroxisomal beta-oxidation system from Saccharomyces cerevisiae as a dimer of identical subunits"].
 - Purified ScFox3 shows thiolase activity [PMID:19470242 "Purified yeast ScFox3 exhibited thiolase activity that catalyzed the thiolytic cleavage of 3-ketoacyl-CoA to acetyl-CoA and acyl-CoA"]. Same paper reports antifungal activity of the purified protein (in vitro; physiological relevance unclear).
 

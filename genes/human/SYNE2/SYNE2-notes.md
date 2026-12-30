@@ -71,3 +71,17 @@ Together the studies support force transmission through the cytoskeleton–nucle
 membrane anchor (GO:0140444). The assays establish the anchor’s role in
 carrying force. Whether nesprin-2G initiates a sensory response is a separate
 question.
+
+## Cyclic stretch in primary human dermal fibroblasts
+
+Xu et al. compared fibroblasts from healthy skin with myofibroblasts from hypertrophic scars. [PMID:34558192 “Myofibroblasts and fibroblasts were isolated from HTS and healthy skin tissues of the same patient.”] [PMID:34558192 “After the cell model was confirmed, fibroblasts transfected with siRNA targeting human Nesprin-2 were exposed to cyclic stretch.”] [PMID:34558192 “Fibroblasts were exposed to cyclic stretch with 10% magnitude and a frequency of 0.1 Hz for 3 days, 5 days, and 7 days, respectively.”]
+
+At day 5, Figure 3 compares stretched fibroblasts (SF), knockdown cells under the same stretch (SF + siRNA), and unstretched scar myofibroblasts (USM). The knockdown reduced α-SMA mRNA and the levels of collagen I and TGF-β1 in the culture supernatant. [PMID:34558192 “The mRNA expression levels of α‐SMA, Nesprin‐2 and lamin A/C in SF + siRNA was lower than those in SF and USM at day 5 (all, P < 0.05, n = 3).”] [PMID:34558192 “The SF + siRNA at day 5 produced significantly lower levels of collagen type I and TGF‐β1 than those in SF and USM at day 5 (all, P < 0.05, n = 3).”]
+
+Figure 3A also shows lower proliferation in the knockdown group, limiting interpretation of the protein output per cell. [PMID:34558192 “The proliferation ability of SF transfected with siRNA (SF + siRNA) was lower than that in SF and USM at day 5 (P < 0.05, n = 3) (Figure 3A).”]
+
+The human knockdown supports GO:0071260 at gene level. A separate tension reporter establishes that the giant form can carry load. [PMID:26745407 “To directly measure forces across the LINC complex, we generated a fluorescence resonance energy transfer-based tension biosensor for nesprin-2G, a key structural protein in the LINC complex, which physically links this complex to the actin cytoskeleton.”] [PMID:26745407 “Using this sensor we show that nesprin-2G is subject to mechanical tension in adherent fibroblasts, with highest levels of force on the apical and equatorial planes of the nucleus.”] Banerjee et al. independently observed impaired load-responsive transcription in their murine myocardial study. [PMID:24586179 “Loss of Nesprin 1 or 2, or both, led to impairment of gene expression changes in response to biomechanical stimuli.”]
+
+Ciucci et al. use the term mechanosensor in a cardiac setting. [PMID:42024763 “These changes affect chromatin accessibility at proliferation-related loci, with Nesprin-2 identified as a key mechanosensor.”] The abstract does not specify which experimental system or SYNE2 perturbation distinguished initial force detection from transmission. The proposed dermal-fibroblast row concerns the measured response.
+
+QuickGO, 2026-12-30. The exact GO:0071260 term was absent on human SYNE2 (Q8WXH0), SYNE1 (Q8NF91) and SUN2 (Q9UH99). Human PECAM1 (P16284) carries it with IMP. The GO definition includes a change in cellular state or activity after a mechanical stimulus. Cyclic stretch was applied to dermal fibroblasts, so the muscle-stretch term GO:0035994 does not describe the assay. No retained biological-process term or proposed replacement in the SYNE2 review entails GO:0071260 through is_a or part_of. The LINC module describes force transmission at the anchor, and the GO-CAM index has no activity for Q8WXH0.
