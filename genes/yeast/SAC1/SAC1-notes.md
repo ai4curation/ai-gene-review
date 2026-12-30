@@ -3,7 +3,7 @@
 Evidence journal (YeastPathways phosphoinositide_biosynthesis batch, 2026-10-06).
 
 ## Activity
-- Phosphoinositide phosphatase; PtdIns3P and PtdIns4P hydrolysis, low activity on PtdIns(3,5)P2 [UniProt:P32368 "Has low activity towards phosphatidylinositol-3,5-"].
+- Phosphoinositide phosphatase; PtdIns3P and PtdIns4P hydrolysis, low activity on PtdIns(3,5)P2 [source: file:yeast/SAC1/SAC1-uniprot.txt "Has low activity towards phosphatidylinositol-3,5-"].
 - [PMID:10625610 "SAC1 encodes a novel lipid phosphoinositide phosphatase"]; sac1 mutants alter PtdIns4P and PI(4,5)P2 levels.
 - Principal in vivo substrate PtdIns4P [PMID:11514624 "inactivation of Sac1p leads to a specific increase in the cellular levels of phosphatidylinositol 4-phosphate (PtdIns(4)P)"]; mainly the Stt4 pool [PMID:11514624 "Sac1p primarily turns over Stt4p-generated PtdIns(4)P"].
 - [PMID:11792713 "Sac1p is an important 4-phosphatase in the ER"]; Osh-stimulated activity [PMID:21295699 "We reconstitute Osh protein-stimulated Sac1 PI phosphatase activity in vitro."].

@@ -14,7 +14,7 @@ Scope: full re-examination of all 13 GOA rows, the NEW MF row, description and c
 ### Evolutionary grounding
 - PANTHER: PTHR12444 (EFR3 family), subfamily PTHR12444:SF1 (PROTEIN EFR3 HOMOLOG A). Same subfamily contains mouse Efr3a (Q8BG67) and Xenopus efr3a; EFR3B orthologs are in SF4; fly stmA/rbo and worm efr-3 are in SF8 (interpro/panther/PTHR12444/PTHR12444-entries.csv). Yeast Efr3 is in a separate PANTHER family (PTHR47766), so yeast structural data are used for mechanism only, with the mammalian test done on mouse EFR3A (same SF1) [PMID:24360784 "Whereas wild-type EFR3A-GFP localized to the plasma membrane"].
 - PAINT node PTN000278197 (EFR3A+EFR3B clade) carries plasma membrane and protein localization to plasma membrane. PAINT did not propagate synaptic vesicle priming or glutamatergic synapse, although mouse Efr3a has SynGO IDA/IMP rows for both from PMID:30867420 (QuickGO, checked 2026-10-20). That omission is consistent with this review removing/over-annotating the Compara transfers.
-- Family review interpro/panther/PTHR12444/PTHR12444-review.yaml places EFR3A in SF1 and assesses GO:0072659 as family-wide; no disagreement with subfamily placement or with this review.
+- The PTHR12444 family review places EFR3A in SF1 and treats GO:0005886 plasma membrane as family-wide. GO:0072659 protein localization to plasma membrane is supported for mammalian EFR3A and EFR3B. Its placement at the family root is unresolved because recruitment through a TTC7-like partner has not been verified in the Dictyostelium branch.
 
 ### Annotation decisions (re-checked; unchanged)
 - Plasma membrane (IDA x2, EXP, IBA, IEA): ACCEPT, core location.

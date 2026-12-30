@@ -17,7 +17,7 @@ PMID:17540176 (Sablina et al., Cell, 2007) is a landmark paper demonstrating PPP
 - Suppression of PP2A Abeta expression permits immortalized human cells to achieve a tumorigenic state [PMID:17540176 "suppression of PP2A Abeta expression permits immortalized human cells to achieve a tumorigenic state"]
 - PP2A Abeta specifically forms complexes with RalA GTPase (PP2A Aalpha does not) [PMID:17540176 "the small GTPase protein RalA was the only protein that specifically formed complexes with Abeta subunit"]
 - PP2A Abeta-containing complexes dephosphorylate RalA at Ser183 and Ser194 [PMID:17540176 "PP2A Abeta-containing complexes dephosphorylate RalA at Ser183 and Ser194, inactivating RalA"]
-- Cancer-associated Abeta mutants fail to form productive PP2A complexes and cannot bind RalA [PMID:17540176 "cancer-associated Abeta mutants are defective in binding to B and/or C subunits"]
+- Cancer-associated Abeta mutants fail to form productive PP2A complexes and cannot bind RalA [source: PMID:17540176 "cancer-associated PP2A Aβ mutants are defective in binding to B and/or C subunits"]
 - Aalpha does NOT functionally substitute for Abeta loss [PMID:17540176 "Overexpression of PP2A Aalpha in these cells failed to revert the transformed phenotype induced by Abeta suppression"]
 
 ### UNC5H2/B-PP2A-DAPk Apoptosis Pathway

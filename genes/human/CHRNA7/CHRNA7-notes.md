@@ -87,6 +87,7 @@ reactions differ, so it is not an exact match.
 | MF names matching `ammoni.*(transport\|channel)` | GO:0008519 ammonium channel activity, GO:0015200 / GO:0015264 methylammonium, GO:0036081 ammonia-gated channel, quaternary ammonium terms, obsolete secondary-active terms |
 | Positive control `^name: methylammonium transmembrane transporter activity$` | 1 hit (GO:0015200), so the query form works |
 | Positive control `RHEA:29463` | 3 hits (GO:0005267, GO:0015079, GO:0022819) |
+| `^id: GO:0008519$` stanza | `alt_id: GO:0015251` and `alt_id: GO:0051739`, the two secondary ids named in the ammonium term request as candidates to revive |
 
 Parent GO:0022857 checked in the snapshot: is_a chain GO:0005215 transporter
 activity, GO:0003674 molecular_function; part_of GO:0055085 transmembrane

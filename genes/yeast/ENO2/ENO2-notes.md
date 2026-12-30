@@ -1,7 +1,7 @@
 # ENO2 (P00925) notes
 
 ## Activity and isozymes
-- Enolase (EC 4.2.1.11), Mg2+-dependent [UniProt:P00925 "Reaction=(2R)-2-phosphoglycerate = phosphoenolpyruvate + H2O;"].
+- Enolase (EC 4.2.1.11), Mg2+-dependent [source: file:yeast/ENO2/ENO2-uniprot.txt "Reaction=(2R)-2-phosphoglycerate = phosphoenolpyruvate + H2O;"].
 - Two enolase genes, ENO1 and ENO2; polypeptides assort randomly into three active dimers [PMID:6282834 "isozymes are formed in the cell by random assortment of the two polypeptides into three active enolase dimers"].
 - Carbon-source regulation [PMID:6282834 "Log phase cells grown on glucose contain 20-fold more enolase 2 polypeptide than enolase 1 polypeptide, whereas cells grown on ethanol or glycerol plus lactate contain similar amounts of the two polypeptides."].
 - ENO1 non-essential, ENO2 essential [PMID:16565073 "Either deletion of the non-essential ENO1 gene or diminished expression of the essential ENO2 gene causes vacuole fragmentation in vivo"].

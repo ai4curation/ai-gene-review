@@ -12,12 +12,12 @@
 
 ## Physiological Role
 
-- Deletion of phaZ increases and stabilizes PHA accumulation, showing that PP_5004 participates in poly(3-hydroxyalkanoate) metabolic process in vivo. [PMC3918157, "the Delta phaZ knockout phenotype suggests that the PhaZ depolymerase is a major determinant of PHA accumulation and maintenance in the cell"; https://pmc.ncbi.nlm.nih.gov/articles/PMC3918157/]
+- Deletion of phaZ increases and stabilizes PHA accumulation, showing that PP_5004 participates in poly(3-hydroxyalkanoate) metabolic process in vivo. [PMC3918157; quoted from the paper, not in our copy: the Delta phaZ knockout phenotype suggests that the PhaZ depolymerase is a major determinant of PHA accumulation and maintenance in the cell] (https://pmc.ncbi.nlm.nih.gov/articles/PMC3918157/)
 - PhaZ is associated with polyhydroxyalkanoate granules rather than glycerolipid catabolism. [JBC 2007 PDF, "Identification of PhaZ as granule-associated protein"; PMC6922519, "the gene encoding the PHA depolymerase (phaZ; PP_5004) was deleted"; https://pdfs.semanticscholar.org/ae3e/1d24baa56e7222a02f12b2b3b75ee84cee02.pdf; https://pmc.ncbi.nlm.nih.gov/articles/PMC6922519/]
 
 ## GO Review Implications
 
-- GO:0004806 triacylglycerol lipase activity is a substrate-misassigned automated annotation and should be replaced by GO:0050527. [file:PSEPK/phaZ/phaZ-uniprot.txt, "SubName: Full=Poly(3-hydroxyalkanoate) depolymerase"; AmiGO GO:0050527, "poly(3-hydroxyoctanoate) depolymerase activity"; https://amigo.geneontology.org/amigo/term/GO%3A0050527]
+- GO:0004806 triacylglycerol lipase activity is a substrate-misassigned automated annotation and should be replaced by GO:0050527. [source: file:PSEPK/phaZ/phaZ-uniprot.txt "SubName: Full=Poly(3-hydroxyalkanoate) depolymerase"] [file:PSEPK/phaZ/phaZ-uniprot.txt, AmiGO GO:0050527; not found word for word: poly(3-hydroxyoctanoate) depolymerase activity] (https://amigo.geneontology.org/amigo/term/GO%3A0050527)
 - GO:0046503 glycerolipid catabolic process is misleading because intracellular PHA mobilization is not glycerolipid catabolism; GO:0042620 poly(3-hydroxyalkanoate) metabolic process is closer, but GO currently lacks a direct poly(3-hydroxyalkanoate) catabolic process term for intracellular PHA mobilization. [AmiGO term graph, "GO:0042620 poly(3-hydroxyalkanoate) metabolic process"; JBC 2007 PDF; https://amigo.geneontology.org/amigo/term/GO%3A0008152; https://pdfs.semanticscholar.org/ae3e/1d24baa56e7222a02f12b2b3b75ee84cee02.pdf]
 
 

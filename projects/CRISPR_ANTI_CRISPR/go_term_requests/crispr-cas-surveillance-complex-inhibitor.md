@@ -64,9 +64,9 @@ The missing parent on the JBD30_035 draft is supplied from the DMS3-30 draft: `G
 
 ## References
 
-- PMID:26416740 — "Two block the DNA-binding activity of the CRISPR-Cas complex, yet do this by interacting with different protein subunits, and using steric or non-steric modes of inhibition."
-- PMID:28340349 — "AcrF1 binds to the Cas7f backbone and prevents target binding"
-- PMID:39541974 — "Our results reveal that AcrIE3 selectively binds to the Cas8e subunit of the Cascade complex."; "Through extensive mutational analyses, we show that AcrIE3 interacts with the protospacer adjacent motif (PAM) recognition site in Cas8e through its negatively charged surface residues."
+- PMID:26416740 — [source: PMID:26416740 "Two block the DNA-binding activity of the CRISPR-Cas complex, yet do this by interacting with different protein subunits, and using steric or non-steric modes of inhibition."]
+- PMID:28340349 — [source: PMID:28340349 "AcrF1 binds to the Cas7f backbone and prevents target binding"]
+- PMID:39541974 — [source: PMID:39541974 "Our results reveal that AcrIE3 selectively binds to the Cas8e subunit of the Cascade complex."]; [source: PMID:39541974 "Through extensive mutational analyses, we show that AcrIE3 interacts with the protospacer adjacent motif (PAM) recognition site in Cas8e through its negatively charged surface residues."]
 
 ## Drafted in
 

@@ -70,7 +70,7 @@ endogenous (deoxy)cytidine.
 
 - Cytosol/cytoplasm: strongly supported (IDA UniProtKB DR "C:cytosol; IDA:UniProtKB";
   multiple GOA IDA entries; Reactome R-HSA-73608 "Cytosolic cytidine deaminase").
-  [file:human/CDA/CDA-uniprot.txt "GO:0005829; C:cytosol; IDA:UniProtKB."]
+  [file:human/CDA/CDA-uniprot.txt: GO:0005829; C:cytosol; IDA:UniProtKB.]
 - Neutrophil-granule / extracellular-region annotations come from Reactome neutrophil
   degranulation proteomics (R-HSA-6798745/6798748/6800434, "Exocytosis of ... granule lumen
   proteins"). CDA has no signal peptide (UniProt shows no SIGNAL feature; CHAIN 1..146,

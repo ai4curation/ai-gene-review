@@ -27,7 +27,7 @@ same migration in a third repo — the things that were different here.
 | **Reviewer identity** | `claude-code-review` used the same `AI4C_AGENT` app as the writers | separate `ai4c-reviewer` App |
 | **Model config** | 28 model IDs pinned across workflows, several stale | `.github/agent-config.yaml` + `resolve-agent-config`; Opus 5 / Sonnet 5; a test forbids re-pinning |
 | **Cron cadence** | hand-edited `schedule:` per workflow | `.github/cron-profiles.yaml` + `just cron-profile <name>`, with an `off` kill switch |
-| **Fork-PR injection** | nothing | `close-fork-prs.yml` closes fork PRs at the door |
+| **Fork-PR injection** | nothing | `close-fork-prs.yml` closes fork PRs in a scheduled sweep (originally on the PR event; GitHub has blocked `pull_request_target` by default since 2026-12-02) |
 | **Untrusted comments** | nothing | `untrusted-comment-guard.yml` + a deterministic trust gate |
 | **Mention dispatch** | `ai.yml` and `dragon-ai.yml`, byte-identical, both firing | one `ai.yml`, keyword `@ai4c-agent please` (legacy alias kept) |
 | **Run reports** | `echo "${{ ... }}"` — an injection sink | `env:` + `printf`, tilde-fenced |

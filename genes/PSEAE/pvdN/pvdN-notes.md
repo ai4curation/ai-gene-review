@@ -62,3 +62,9 @@ proposed in this campaign on firmer ground.
 This leaves the gene with no molecular-function annotation at all once the cysteine desulfurase
 rows go, which is the honest state: the activity is known in outline, named nowhere in GO, and
 has never been assayed directly on the purified protein.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0031071 cysteine desulfurase activity` (IBA, PTN008451775) stays REMOVE. The row did not cite the placement of the gene in the PANTHER tree; the row's summary in `pvdN-phylo.yaml` is now quoted in full and answered in the reason.
+- The tree is against the removal on topology [file:PSEAE/pvdN/pvdN-phylo.yaml "pvdN is inside that clade. By the tree the seeds are 3 orthologs across later duplications and 2 orthologs across horizontal-transfer nodes of pvdN."]. What it shows on the other side is distance: three duplications between the PAINT node and pvdN, the last of them after the Gammaproteobacteria speciation at which E. coli CsdA joins, a terminal branch of 1.153 in a path of 3.765, and low identity to that nearest seed [file:PSEAE/pvdN/pvdN-phylo.yaml "18% identity over 359 aligned columns, which span 84% of pvdN and 90% of the seed."].
+- The removal therefore rests on the evidence about PvdN itself, set out in the sections above. It disputes the ortholog call of the tree for this leaf and does not claim the support of the tree.

@@ -17,6 +17,7 @@ from ai_gene_review.validation.gene_residue_claims import (
     load_family_sites,
     validate_gene_residue_claims,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 
 class StubCache:
@@ -155,18 +156,18 @@ def test_review_without_claims_yields_nothing(tmp_path):
 
 
 # --------------------------------------------------------------------------
-# Against the real corpus
+# Against frozen copies of real reviews
 # --------------------------------------------------------------------------
 
 
 @pytest.mark.integration
 def test_real_pgrplc_claims_all_pass():
-    """The committed PGRPLC residue claims resolve against real UniProt sequences."""
+    """The PGRPLC residue claims resolve against real UniProt sequences."""
     from ai_gene_review.validation.family_residue_validator import SequenceCache
 
-    sites = load_family_sites(Path("interpro/panther"))
+    sites = load_family_sites(FROZEN_REPO / "interpro/panther")
     results = validate_gene_residue_claims(
-        Path("genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml"),
+        FROZEN_REPO / "genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml",
         SequenceCache(Path(".cache/uniprot_seq")),
         sites,
     )
@@ -178,7 +179,7 @@ def test_real_pgrplc_claims_all_pass():
 @pytest.mark.integration
 def test_real_site_ref_resolves_to_the_family_review():
     """The gene's site_ref really points at the curated PTHR11022 site."""
-    sites = load_family_sites(Path("interpro/panther"))
+    sites = load_family_sites(FROZEN_REPO / "interpro/panther")
     assert sites["PANTHER:PTHR11022#zn_triad"] == {410, 522, 530}
 
 
@@ -187,7 +188,7 @@ def test_corrupting_a_real_claim_is_caught(tmp_path):
     """Flip PGRPLC's retained His to a LOST claim; the consistency check must fire."""
     from ai_gene_review.validation.family_residue_validator import SequenceCache
 
-    src = Path("genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml")
+    src = FROZEN_REPO / "genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml"
     doc = yaml.safe_load(src.read_text())
     flipped = 0
     for ann in doc["existing_annotations"]:
@@ -201,7 +202,7 @@ def test_corrupting_a_real_claim_is_caught(tmp_path):
     bad.write_text(yaml.safe_dump(doc))
     results = validate_gene_residue_claims(
         bad, SequenceCache(Path(".cache/uniprot_seq")),
-        load_family_sites(Path("interpro/panther")),
+        load_family_sites(FROZEN_REPO / "interpro/panther"),
     )
     bad_consistency = [
         r for r in results
@@ -288,7 +289,7 @@ def test_real_claims_pin_current_sequence_versions():
     for path in ["genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml",
                  "genes/human/SEPHS1/SEPHS1-ai-review.yaml"]:
         results = validate_gene_residue_claims(
-            Path(path), cache, load_family_sites(Path("interpro/panther"))
+            FROZEN_REPO / path, cache, load_family_sites(FROZEN_REPO / "interpro/panther")
         )
         drifted = [r for r in results if "sequence version has moved" in r.detail]
         assert not drifted, [str(d) for d in drifted]

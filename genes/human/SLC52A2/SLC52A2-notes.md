@@ -43,7 +43,7 @@ plasma-membrane / cell-surface expression.
 - KINETICS: KM = 0.33 uM for riboflavin
   [file:human/SLC52A2/SLC52A2-uniprot.txt "KM=0.33 uM for riboflavin"].
   This matches the "hRFT3" KM = 0.33 umol/L in PMID:20463145, confirming that paper is about Q9HAB3
-  [PMID:20463145 "hRFT1, hRFT2, and hRFT3 for riboflavin were 1.38,\n0.98, and 0.33 micromol/L"].
+  [source: PMID:20463145 "hRFT1, hRFT2, and hRFT3 for riboflavin were 1.38, 0.98, and 0.33 micromol/L"].
 - SUBCELLULAR LOCATION: Cell membrane; multi-pass membrane protein
   [file:human/SLC52A2/SLC52A2-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane"].
 - TISSUE SPECIFICITY: "Highly expressed in brain, fetal brain and salivary gland"
@@ -69,7 +69,7 @@ clinical and biochemical improvements"
   gland. Abstract only (full_text_available: false).
 - PMID:24253200 (Foley 2014): in-vitro 3H-riboflavin transport assays for 7 BVVLS2 mutants;
   WT SLC52A2 transports riboflavin; "The dysfunctional p.W31S mutant was expressed in the plasma
-  membrane" [PMID:24253200 "The dysfunctional p.W31S mutant was expressed in the plasma\nmembrane."];
+  membrane" [source: PMID:24253200 "The dysfunctional p.W31S mutant was expressed in the plasma membrane."];
   disease mutants show "a moderate but significant decrease in 3H-riboflavin transport activity
   compared with wild-type SLC52A2" [PMID:24253200 "3H-riboflavin transport activity compared with wild-type SLC52A2"].
 - PMID:27702554 (Udhayabanu 2016): patient with SLC52A2 p.P141T + SLC52A3 p.N21S; 3H-RF uptake and

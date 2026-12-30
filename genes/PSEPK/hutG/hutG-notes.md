@@ -5,9 +5,8 @@
 - In the KT2440 terminal route, HutG is curated as acting on the
   N-formyl-L-glutamate produced by HutF and releasing glutamate plus formate.
   This is the two-enzyme formate branch, not the alternative one-step release
-  of formamide. [file:PSEPK/hutF/hutF-uniprot.txt,
-  "formimidoylglutamate deiminase activity"]
-  [file:PSEPK/hutG/hutG-uniprot.txt, "N-formylglutamate deformylase activity"]
+  of formamide. [file:PSEPK/hutF/hutF-uniprot.txt: formimidoylglutamate deiminase activity]
+  [file:PSEPK/hutG/hutG-uniprot.txt: N-formylglutamate deformylase activity]
 - The mapped P. putida hut locus directly identifies hutG as specifying
   N-formylglutamate amidohydrolase. [PMID:2842309 "hutG, which specifies
   N-formylglutamate amidohydrolase"]

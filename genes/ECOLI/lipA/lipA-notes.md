@@ -27,7 +27,7 @@ abstract-only), the UniProt record and PubMed searches.
   assembled on the carrier. [PMID:14700636 "octanoyl domain and octanoyl-PDH were substrates for sulfur insertion in vitro"]
   [PMID:15157071 "the octanoylated derivative of the lipoyl-bearing subunit of the glycine cleavage system (H-protein) is also a substrate for LipA"]
 - 2 SAM per lipoyl group; 5'-dA radical abstracts H from the octanoyl chain.
-  [PMID:15157071 "our data indicate that 2 equiv of AdoMet are cleaved irreversibly in forming 1 equiv of [lipoyl]H-protein"]
+  [PMID:15157071; quoted from the paper, not in our copy: our data indicate that 2 equiv of AdoMet are cleaved irreversibly in forming 1 equiv of [lipoyl]H-protein]
 - Both sulfurs come from the same LipA polypeptide.
   [PMID:15740115 "each lipoyl synthase polypeptide contributes both of the sulfur atoms to the intact cofactor"]
 - Enzyme-substrate cross-link through a partly disassembled auxiliary cluster is a competent

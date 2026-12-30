@@ -91,6 +91,12 @@ def test_recipes_preserve_path_arguments(justfile: str) -> None:
         ("export-goa-changeset", ["group (1)"],
          ["run", "python", "scripts/export_goa_changeset.py", "--organism", "group (1)",
           "-o", "exports/goa_changeset_group (1).tsv"]),
+        ("audit-rhea-review-mappings", ["--genes-dir", "my genes", "--strict"],
+         ["run", "python", "-m", "ai_gene_review.validation.rhea_review_mappings",
+          "--genes-dir", "my genes", "--strict"]),
+        ("rhea-overrides", ["--genes", "my genes", "--tsv", "out dir/o.tsv"],
+         ["run", "python", "projects/RHEA/rhea_overrides.py",
+          "--genes", "my genes", "--tsv", "out dir/o.tsv"]),
     ],
 )
 def test_recipe_arguments(tmp_path, recipe, args, expected):

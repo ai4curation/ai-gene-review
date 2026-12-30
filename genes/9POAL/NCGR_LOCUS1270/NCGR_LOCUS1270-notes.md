@@ -15,9 +15,9 @@
 
 Chloroplastic FBPase (cpFBPase, also called cFBP1) catalyzes the irreversible hydrolysis of fructose-1,6-bisphosphate (FBP) to fructose-6-phosphate (F6P) and inorganic phosphate within the Calvin-Benson-Bassham (CBB) cycle. This is one of two irreversible phosphatase reactions in the CBB cycle (the other being catalyzed by sedoheptulose-1,7-bisphosphatase, SBPase).
 
-cpFBPase occupies a critical branch point in the CBB cycle: it controls the partitioning of carbon between RuBP regeneration and output of fixed carbon (as starch within the chloroplast or as triose-phosphate exported for sucrose synthesis in the cytosol) [PMID:16415064 "FBPase contributes to the partitioning of the fixed carbon for RuBP regeneration or starch synthesis"]. Overexpression of cyanobacterial FBPase/SBPase in tobacco chloroplasts increased photosynthetic CO2 fixation 1.24-fold and dry matter 1.5-fold [PMID:11581664 "expression of a single plastid-targeted enzyme has been shown to improve carbon fixation and growth in transgenic plants"]. Transgenic plants with enhanced chloroplastic FBPase showed increased starch in source leaves and higher RuBP levels [PMID:16415064 "TpF-11 plants with 2.3-fold higher FBPase activity... the amount of final dry matter was approximately 1.3-fold higher"].
+cpFBPase occupies a critical branch point in the CBB cycle: it controls the partitioning of carbon between RuBP regeneration and output of fixed carbon (as starch within the chloroplast or as triose-phosphate exported for sucrose synthesis in the cytosol) [PMID:16415064 "FBPase contributes to the partitioning of the fixed carbon for RuBP regeneration or starch synthesis"]. Overexpression of cyanobacterial FBPase/SBPase in tobacco chloroplasts increased photosynthetic CO2 fixation 1.24-fold and dry matter 1.5-fold [PMID:11581664 "expression of a single plastid-targeted enzyme has been shown to improve carbon fixation and growth in transgenic plants"]. Transgenic plants with enhanced chloroplastic FBPase showed increased starch in source leaves and higher RuBP levels [PMID:16415064; quoted from the paper, not in our copy: TpF-11 plants with 2.3-fold higher FBPase activity... the amount of final dry matter was approximately 1.3-fold higher].
 
-The enzyme is essential for photoautotrophic growth. In cyanobacteria, mutants lacking the combined SBP/FBPase protein cannot grow photoautotrophically [PMID:36518499 "Mutants lacking the gene coding for SBP/FBPase protein are not able to grow photoautotrophically and require glucose to survive"]. Antisense reduction of chloroplastic FBPase in potato resulted in reduced photosynthetic assimilation rates, with saturation at much lower light intensities [PMID:10467036 "assimilation rates of the FBPase antisense plants were significantly reduced... Saturation of assimilation rates in transgenic plants occurred at a photon flux density of 200 micromol m-2 s-1"].
+The enzyme is essential for photoautotrophic growth. In cyanobacteria, mutants lacking the combined SBP/FBPase protein cannot grow photoautotrophically [PMID:36518499 "Mutants lacking the gene coding for SBP/FBPase protein are not able to grow photoautotrophically and require glucose to survive"]. Antisense reduction of chloroplastic FBPase in potato resulted in reduced photosynthetic assimilation rates, with saturation at much lower light intensities [source: PMID:10467036 "assimilation rates of the FBPase antisense plants were significantly reduced as compared to the wild type. Saturation of assimilation rates in transgenic plants occurred at a photon flux density of 200 micromol m(-2) s(-1)"].
 
 ## 2. Chloroplastic vs. Cytosolic FBPase: Different Genes, Regulation, Pathways
 
@@ -91,7 +91,7 @@ The cytosol annotation from TreeGrafter (GO_REF:0000118) is an error from automa
 
 ### Thioredoxin-mediated redox regulation (primary mechanism)
 
-cpFBPase is one of the best-characterized targets of the ferredoxin/thioredoxin (Fd/Trx) system in chloroplasts [PMID:18377232 "Forty years ago, ferredoxin was shown to activate fructose 1,6-bisphosphatase in illuminated chloroplast preparations, thereby laying the foundation for the field now known as redox biology"].
+cpFBPase is one of the best-characterized targets of the ferredoxin/thioredoxin (Fd/Trx) system in chloroplasts [source: PMID:18377232 "Forty years ago, ferredoxin (Fdx) was shown to activate fructose 1,6-bisphosphatase in illuminated chloroplast preparations"].
 
 The regulatory mechanism:
 1. Light drives photosynthetic electron transport
@@ -102,7 +102,7 @@ The regulatory mechanism:
 
 In darkness, cpFBPase is oxidized (disulfide formed) and inactive, preventing futile cycling with phosphofructokinase [PMID:6260483 "Activation by light of spinach fructose-1,6-bisphosphatase is mimicked by dithiothreitol. This process of activation by dithiothreitol implies the specific reduction of two disulfide bridges and a conformation change"].
 
-The type-f thioredoxins are the primary reductants for cpFBPase. In Arabidopsis trxf1f2 double mutants, FBPase showed "retarded and incomplete reduction... upon illumination" and carbon fixation activation was delayed [PMID:26842981 "fructose 1,6-bisphosphatase and Rubisco activase showed retarded and incomplete reduction in the double mutant upon illumination"].
+The type-f thioredoxins are the primary reductants for cpFBPase. In Arabidopsis trxf1f2 double mutants, FBPase showed "retarded and incomplete reduction... upon illumination" and carbon fixation activation was delayed [source: PMID:26842981 "fructose 1,6-bisphosphatase (FBPase) and Rubisco activase, showed retarded and incomplete reduction in the double mutant upon illumination"].
 
 The redox states of FBPase and SBPase are linearly correlated with photosynthetic electron transport rates [PMID:38305687 "the redox states of FBPase and SBPase were linearly correlated with electron transport rates"].
 
@@ -112,15 +112,15 @@ cpFBPase is also regulated by S-nitrosylation in pea, specifically at Cys153. Th
 
 ### 2-Cys peroxiredoxin modulation
 
-Native 2-Cys peroxiredoxin stimulates cpFBPase activity through a non-reductive mechanism requiring both FBP and Ca2+, distinct from the thioredoxin-mediated activation [PMID:17307139 "the native and the recombinant forms of rapeseed leaves stimulate the activity of chloroplast fructose-1,6-bisphosphatase... The absence of reductants, the strict requirement of both fructose 1,6-bisphosphate and Ca2+... bring forward clear differences with the well-known stimulation mediated by reduced thioredoxin"].
+Native 2-Cys peroxiredoxin stimulates cpFBPase activity through a non-reductive mechanism requiring both FBP and Ca2+, distinct from the thioredoxin-mediated activation [PMID:17307139; quoted from the paper, not in our copy: the native and the recombinant forms of rapeseed leaves stimulate the activity of chloroplast fructose-1,6-bisphosphatase... The absence of reductants, the strict requirement of both fructose 1,6-bisphosphate and Ca2+... bring forward clear differences with the well-known stimulation mediated by reduced thioredoxin].
 
 ### pH regulation
 
-Illumination raises stromal pH from ~7 to ~8, which promotes cpFBPase activation through a conformational transition [PMID:6096140]. A recent study demonstrated that Cys95 mediates pH-driven structural changes: at pH 8.3 (illuminated stroma), cFBP1 is active as a dimer; at pH 7.0, it forms inactive tetramers [PMID:40485148 "active cFBP1 is strictly dimeric at pH values occurring in illuminated chloroplasts and Cys95 is an important determinant of the stromal pH-driven structure and activity"].
+Illumination raises stromal pH from ~7 to ~8, which promotes cpFBPase activation through a conformational transition [PMID:6096140]. A recent study demonstrated that Cys95 mediates pH-driven structural changes: at pH 8.3 (illuminated stroma), cFBP1 is active as a dimer; at pH 7.0, it forms inactive tetramers [source: PMID:40485148 "active cFBP1 is strictly dimeric at pH values occurring in illuminated chloroplasts and (ii) Cys95 is an important determinant of the stromal pH-driven structure and activity"].
 
 ### Dark inactivation
 
-CBSX2 participates in the oxidation (inactivation) of cpFBPase during dark transitions [PMID:38028645 "the redox states of the Calvin cycle enzymes FBPase and SBPase in cbsx2 were similar to those of CF-gamma during light/dark transitions"].
+CBSX2 participates in the oxidation (inactivation) of cpFBPase during dark transitions [source: PMID:38028645 "The redox states of the Calvin cycle enzymes FBPase and SBPase in cbsx2 were similar to those of CF1γ during light/dark transitions."].
 
 ## 9. cpFBPase in C4 Plants
 
@@ -132,7 +132,7 @@ In maize, chloroplastic FBPase is **primarily located in bundle sheath cells**, 
 
 ### C4 models and Miscanthus
 
-Miscanthus x giganteus and related species (including M. lutarioriparius) are NADP-malic enzyme subtype C4 grasses [PMID:20693355 "S. viridis uses an NADP-malic enzyme subtype C4 photosynthetic system to fix carbon"]. The C4 photosynthesis model has been parameterized for this group [PMID:34173821 "C4 crops such as maize and sorghum are major contributors to food production... the C4 grasses sugarcane, miscanthus, and switchgrass are major plant sources of bioenergy"].
+Miscanthus x giganteus and related species (including M. lutarioriparius) are NADP-malic enzyme subtype C4 grasses [source: PMID:20693355 "S. viridis uses an NADP-malic enzyme subtype C(4) photosynthetic system to fix carbon"]. The C4 photosynthesis model has been parameterized for this group [PMID:34173821 "C4 crops such as maize and sorghum are major contributors to food production... the C4 grasses sugarcane, miscanthus, and switchgrass are major plant sources of bioenergy"].
 
 Photosynthetic efficiency in Miscanthus has been studied in the context of chilling tolerance, light responses, and bundle sheath conductance [PMID:26714623, PMID:22812384], though these studies focused on PEPCase, Rubisco, and PPDK rather than cpFBPase specifically.
 

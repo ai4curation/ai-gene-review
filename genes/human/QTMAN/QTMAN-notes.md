@@ -1,0 +1,17 @@
+# Human QTMAN
+
+[PMID:37992713](https://pubmed.ncbi.nlm.nih.gov/37992713/) Enzyme reconstitution distinguishes the QTMAN and QTGAL reactions. Ribosome profiling links manQ with the rate of aspartate decoding. The abstract gives no compartment-resolved catalytic assay. “Here, we biochemically identified two RNA glycosylases, QTGAL and QTMAN, and successfully reconstituted Q-glycosylation of tRNAs using nucleotide diphosphate sugars.” “In vertebrate tRNAs for Tyr and Asp, Q is further glycosylated with galactose and mannose to generate galQ and manQ, respectively.” “Ribosome profiling of knockout cells revealed that Q-glycosylation slowed down elongation at cognate codons, UAC and GAC (GAU), respectively.”
+
+[PMID:34880214](https://pubmed.ncbi.nlm.nih.gov/34880214/) Synthetic standards and natural material establish the alpha-allyl connectivity of manQ and resolve the conflict in the GO term name. “By combining total synthesis and LC-MS-co-injection experiments, together with a metabolic feeding study of labelled hexoses, we show here that the natural compound manQ isolated from mouse liver deviates from the literature-reported structure. Our data show that manQ features an α-allyl connectivity of its sugar moiety.”
+
+[PMID:20603](https://pubmed.ncbi.nlm.nih.gov/20603/) Rat liver soluble material transfers mannose from GDP-mannose onto Q-containing bacterial tRNA(Asp); the biochemical preparation predates assignment to a gene. “A Q nucleoside containing mannose (manQ) was synthesized by a cell-free system from rat liver, using purified E. coli tRNAAsp as an acceptor and GDP-mannose as a donor molecule. The novel mannosyltransferase catalyzing this reaction was purified from a particulate-free soluble enzyme fraction and found to be strictly specific for tRNAAsp.”
+
+[PMID:40899493](https://pubmed.ncbi.nlm.nih.gov/40899493/) Feeding experiments with modified queuines independently distinguish the acceptor hydroxyls used for manQ and galQ. “From this data we can conclude that both enzymes, QTMAN and QTGAL, are remarkably selective for their respective substrate hydroxyl group.”
+
+[PMID:15068588](https://pubmed.ncbi.nlm.nih.gov/15068588/) Human GTDC1 cloning and sequence comparison establish the protein and its homology to mouse and fly. Homology alone does not demonstrate substrate specificity. “Here we report the cloning and characterization of a novel human GTDC1 (glycosyltransferase-like domain containing 1) gene, which locates on human chromosome 2q22. The GTDC1 cDNA is 2954 bp in length, encoding a putative protein of 458 amino acids.” “At protein level human GTDC1 has 75 and 37% identity with its homologous counterparts in the mouse and fruitfly, respectively.”
+
+[PMID:21821951](https://pubmed.ncbi.nlm.nih.gov/21821951/) The authors connect Hmat-Xa with GTDC1. The expression study does not establish its tRNA substrate. “After that, the GTDC1 gene, as reported by Zhao et al., DNA Cell Biol., 23, 183-187 (2004), was found to be the same as the Hmat-Xa gene.”
+
+The human U2OS cytosol observation in the Human Protein Atlas is a location measurement. The human GO-CAM places the enzymatic step in the cytoplasm. The still-open question is where the tRNA acquires mannose, which need not be where the mature tRNA is decoded.
+
+The primary papers were reviewed manually after the configured research provider was unavailable. The abstract of PMID:37992713 is cached; no panel-specific cell line or construct claim is taken from that abstract.

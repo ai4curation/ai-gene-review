@@ -61,8 +61,7 @@ UniProt: P60903 (human). 97 aa S100 family protein. PANTHER PTHR11639:SF74.
 - TRPM4 peptide binding in an S100ome-wide FP screen (PMID:31837246; abstract only).
 
 ### Cell-surface plasminogen receptor / plasmin generation
-- [PMID:9836589 "The fluid-phase recombinant p11 subunit stimulated the rate of t-PA-dependent
-  activation of [Glu]plasminogen about 46-fold"]; [PMID:9836589 "the C-terminal lysine residues
+- [PMID:9836589; quoted from the paper, not in our copy: The fluid-phase recombinant p11 subunit stimulated the rate of t-PA-dependent activation of [Glu]plasminogen about 46-fold]; [PMID:9836589 "the C-terminal lysine residues
   of the p11 subunit bind plasminogen and participate in the stimulation of t-PA-dependent
   activation of plasminogen by AIIt"]
 - In vivo: [PMID:21768297 "S100A10-null mice displayed increased deposition of fibrin in the

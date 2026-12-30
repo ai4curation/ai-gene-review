@@ -35,3 +35,52 @@ The genuine normal intake and publication retrievals are preserved. Falcon timed
 Current donor records and matching ARBA conditions are authenticated. The curated PAINT node is supported by actual target biology, while its historical tree, MSA and IBD placement remain uninspected. Neither donor count nor target self-inclusion is treated as a propagation failure. The compact source-evidence file holds record identifiers, URLs, hashes, definitions and scoped provenance; complete primary responses and literal donor records remain in the temporary audit packet. File citations contain no self-quoted authored claims. Primary quote strings are allocated only in the review YAML and are not repeated in this notes file or artifact metadata.
 
 Normal validation, calculated status and rendering are run in the isolated genuine tooling workspace before the packet is sealed. Publication and history creation remain separate from this temporary review packet; campaign completion requires the qualifying review and merge.
+
+## Session 2026-12-24: completing the draft (antigen-presentation batch)
+
+Picked up as part of the ADAPTIVE_IMMUNITY antigen-presentation slice, where CIITA
+was the one MHC class II anchor gene that already had a review. The draft was found
+to be substantially complete — all rows actioned, description written, 27 references
+reviewed — so this session only closed the gaps rather than re-reviewing it.
+
+**One GOA row was unreviewed.** `GO:0005515` protein binding, IPI, PMID:16600381,
+partner `UniProtKB:Q2QGD7` (ZXDC) appears **twice** in `CIITA-goa.tsv`: once assigned
+by UniProt (2009-07-03) and once by IntAct (2026-07-25). The review carried only one
+of the two. A row was added for the second so that every line in the GOA file has an
+entry, as `CLAUDE.md` requires. Per the action-consistency rule, rows sharing a term
+reinforce each other and a duplicate is never removed *as* a duplicate, so the new row
+takes the same action and the same reasoning as its counterpart. After the addition the
+review and the GOA file agree exactly in both directions (no row in one and not the
+other).
+
+**The bare protein-binding rows were deliberately left as `KEEP_AS_NON_CORE`.**
+`just validate human CIITA` emits five `protein_binding_policy` warnings for them. These
+are expected and must not be "fixed": CIITA is a ClinGen Mendelian gene (listed in
+`projects/CLINGEN_MENDELIAN.md`, HGNC:7067, MHC class II deficiency, AR, Definitive),
+and `CLAUDE.md` records that project's standing instruction that supported generic
+binding may remain `KEEP_AS_NON_CORE` when no evidence-backed specific function is
+available, that the generic validator still warns, and that the computed status is to be
+retained and reported. The computed status is therefore reported as-is, with the
+warnings present.
+
+**The two `NEW` rows were re-checked rather than taken on trust**, because their stated
+rationales hedge about which pages were inspected. Both hold:
+- `GO:0004402` histone acetyltransferase activity — its quote is verbatim in
+  PMID:24036077, which **does** have full text cached
+  [PMID:24036077 "Purified CIITA retains its HAT activity"].
+- `GO:0005525` GTP binding — its quote is verbatim in PMID:10464099, which is
+  abstract-only, but the paper's own title asserts the finding
+  [PMID:10464099 "GTP binding by class II transactivator: role in nuclear import."],
+  and a cached title is checkable text for quote validation.
+
+**`CIITA-phylo.yaml` was generated** (`just phylo human CIITA`); it was absent before.
+No IBA row in this review is overruled, so no tree citation was required, but the
+extract is now on disk for anyone revisiting those rows.
+
+**Provider deep research remains unavailable.** The earlier session recorded Falcon
+timing out and the Perplexity fallback returning HTTP 401 for insufficient quota. The
+same holds in this container: there is no `PERPLEXITY_API_KEY`, `FUTUREHOUSE_API_KEY` or
+`OPENAI_API_KEY`, and an OpenScientist run was attempted and died on timeout without
+producing output. No provider file was fabricated, here or previously.
+
+`status` is left at `DRAFT` for the maintainer to promote.

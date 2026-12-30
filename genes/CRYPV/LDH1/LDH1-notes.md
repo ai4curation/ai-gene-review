@@ -1,0 +1,11 @@
+# LDH1 in Cryptosporidium parvum
+
+The species-level UniProt record Q9GT92 links to cgd7_480 and AF274310. Its 321 residues match the complete ENA translation AAG17668.1. Both paralogs fall under PTHR43128:SF16. The same family contains experimentally established LDH and MDH enzymes.
+
+Madern et al. compared the C. parvum proteins as MBP fusions expressed in E. coli. The substrate preference identifies this protein as LDH. [PMID:14694073 “We have expressed the L-lactate dehydrogenase (LDH) and L-malate dehydrogenase (malDH) genes from the apicomplexan Cryptosporidium parvum (CpLDH1 and CpMalDH1) as maltose-binding protein (MBP) fusion proteins in Escherichia coli.”] [PMID:14694073 “Our analysis confirmed that the substrates for CpMalDH1 and CpLDH1 are oxaloacetate and pyruvate, respectively.”]
+
+The QuickGO EC and graft annotations are provenance. EC2GO maps EC 1.1.1.27 to the lactate activity. The June and August 2026 TreeGrafter tables place PTN002454946 in SF16 and give no GO terms on that line. The PANTHER tree places this node under Archaea. The individual enzyme assays resolve the mixed substrate specificity of SF16. The mapping records accompanying this review identify both the ENA sequence and the specific export.
+
+The cloned C. parvum LDH and the later structure study independently identify this enzyme. [PMID:12120991 “We have cloned and sequenced a lactate dehydrogenase (LDH) gene from Cryptosporidium parvum (CpLDH1).”] [PMID:25542170 “This paper describes the biochemical characterization of C. parvum lactate dehydrogenase and high resolution crystal structures of the apo-enzyme and four ternary complexes.”]
+
+The native IOWA-1 protein changes location by stage. Microscopy establishes physical localization. [PMID:26562790 “The IOWA-1 strain of C. parvum was used in all experiments.”] [PMID:26562790 “In the present study, we found that the CpLDH protein is cytosolic during the motile, extracellular, stages of parasite growth, but associates with the PVM during the intracellular development.”] The enzyme favors lactate production in biochemical assays. [PMID:26562790 “CpLDH prefers using NADH/NAD+ to convert pyruvate to lactate at conditions near neutral pH.”]

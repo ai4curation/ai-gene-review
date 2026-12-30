@@ -16,7 +16,7 @@ primary papers on PTF1-complex assembly and lineage specification.
 PTF1A is a tissue-restricted class II basic helix-loop-helix transcription factor. Its
 functional unit is the Notch-independent trimeric PTF1 complex: PTF1A forms a bHLH dimer
 with a class A E protein, and the dimer associates with either RBPJ or RBPJL
-[PMID:16354684 "It comprises a dimer of P48/PTF1a (a pancreas and neural restricted basic helix-loop-helix [bHLH] protein) and a class A bHLH protein"]
+[PMID:16354684; quoted from the paper, not in our copy: It comprises a dimer of P48/PTF1a (a pancreas and neural restricted basic helix-loop-helix [bHLH] protein) and a class A bHLH protein]
 [PMID:16354684 "a third protein that we show can be either the mammalian Suppressor of Hairless (RBP-J) or its paralogue, RBP-L"].
 The complex is a stable DNA-binding complex, not an instance of canonical Notch signaling
 [PMID:17938243 "active PTF1a requires interaction with RBPJ, the vertebrate Suppressor of Hairless, within a stable trimeric DNA-binding complex (PTF1)"]

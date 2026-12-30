@@ -84,7 +84,7 @@ the nuclear demethylase KDM1A/LSD1 and mitochondrial dimethylglycine dehydrogena
   supplying LSD1/KDM1A.
 
 [PMID:20060505 "hFADS1, but not hFADS2, localizes in mitochondria"]
-[file:human/FLAD1/FLAD1-uniprot.txt "Isoform 1 and 2 are located in mitochondria and cytosol, respectively"]
+[file:human/FLAD1/FLAD1-uniprot.txt; not found word for word: Isoform 1 and 2 are located in mitochondria and cytosol, respectively]
 [file:human/FLAD1/FLAD1-uniprot.txt "SUBCELLULAR LOCATION: Nucleus"]
 [file:human/FLAD1/FLAD1-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 1]: Mitochondrion matrix"]
 [file:human/FLAD1/FLAD1-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 2]: Cytoplasm, cytosol"]

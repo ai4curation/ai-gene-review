@@ -93,6 +93,15 @@ The module index (`pages/modules/index.html`) surfaces the headline figures
 (reviewed-gene count, leaf-grounding gaps, module deep-research presence) as
 sortable columns.
 
+The index also groups modules by GO category
+(`ai_gene_review.module_process_projection`). The grouping is derived at render
+time from the GO terms in the root node's `concepts`, so nothing is curated or
+stored for it: to change where a module appears, fix its root concepts.
+Categories are `goslim_generic` plus a short list of broader terms
+(`EXTRA_CATEGORIES`), nested by `is_a` and `part_of`. A module with a
+biological-process term is grouped by process; one without (mostly complexes) is
+grouped by cellular component; one with neither is listed as having no such term.
+
 Translate a module's `connections` graph into a Boolean network (BoolNet `.bnet`;
 SBML-qual via biodivine-aeon) and calibrate its signed wiring against external
 Boolean models and SIGNOR (see `projects/BOOLEAN_MODELS.md`, `models/boolean/`):

@@ -15,3 +15,9 @@ The smooth-muscle and myogenic rows are real peripheral consequences of SRF targ
 ## PAINT
 
 `just paint-losses human SRF` reported no IRD or IKR loss on the human SRF lineage. The current PAINT slice for PTHR48019 places the ancestral MADS-box transcription-factor activities at the eukaryotic root and the serum-response element / positive Pol II transcription terms on the SRF/MCM1 subclade, with UniProtKB:P11831 itself among the experimental seeds.
+
+## Restricted cell spreading in human epidermal keratinocytes
+
+Connelly et al. varied the adhesive area available to individual human epidermal cells. Cells confined to small islands remained rounded and differentiated more frequently. [PMID:20581838 “Here, we employ micropatterned surfaces to identify the signalling pathways by which restricted ECM contact triggers human epidermal stem cells to initiate terminal differentiation.”] [PMID:20581838 “On small (20 microm diameter) circular islands, keratinocytes remained rounded, and differentiated at higher frequency than cells that could spread on large (50 microm diameter) islands.”]
+
+Depleting either SRF or its cofactor MAL impaired differentiation. This puts SRF at the transcriptional step downstream of cell shape. The experiment varied adhesive area and did not measure matrix stiffness. [PMID:20581838 “Knockdown of SRF or its co-factor MAL inhibited differentiation, whereas overexpression of MAL stimulated SRF activity and involucrin expression.”]

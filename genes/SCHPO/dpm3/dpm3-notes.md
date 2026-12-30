@@ -1,7 +1,7 @@
 # dpm3 (S. pombe, SPBC1677.02, UniProt O94633) notes
 
 ## Identity
-- UniProt O94633 (DPM3_SCHPO), 90 aa, DPM3 family (PANTHER PTHR16433) [UniProt:O94633 "Stabilizer subunit of the dolichol-phosphate-mannose synthase"].
+- UniProt O94633 (DPM3_SCHPO), 90 aa, DPM3 family (PANTHER PTHR16433) [source: file:SCHPO/dpm3/dpm3-uniprot.txt "Stabilizer subunit of the dolichol-phosphate-mannose synthase"].
 
 ## Function
 - Direct S. pombe evidence (heterologous): S. pombe dpm3 rescues DPM synthesis in DPM2-null CHO Lec15 cells [PMID:10835346 "S.pombe DPM3 restored biosynthesis of DPM in Lec15 cells, indicating its orthologous relationship to human DPM3."].

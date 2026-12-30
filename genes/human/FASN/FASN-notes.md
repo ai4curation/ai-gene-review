@@ -85,8 +85,7 @@ GO:0046949 (fatty-acyl-CoA biosynthetic process) [PMID:39979457].
   reduces FAS activity). ComplexPortal CPX-26624 "Fatty acid synthase complex" (homodimer).
 - ACTIVITY REGULATION: activated by S-nitrosylation which promotes dimerization
   (Cys-1471, Cys-2091); inhibited by cerulenin (covalent, condensing enzyme) and orlistat
-  (thioesterase) [file:human/FASN/FASN-uniprot.txt; PMID:26851298 "S-nitrosylation of FAS
-  at Cys(1471)and Cys(2091)... increased its enzymatic activity"]. Key lipogenic enzyme in
+  (thioesterase) [source: PMID:26851298 "S-nitrosylation of FAS at Cys(1471)and Cys(2091)... increased its enzymatic activity"]. Key lipogenic enzyme in
   adipocytes; S-nitrosylation increases during adipogenesis [PMID:26851298 "FAS, a key
   lipogenic enzyme in adipocytes"].
 - ACP holo-enzyme formation: AASDHPPT (human holo-ACP synthase / PPTase) attaches the

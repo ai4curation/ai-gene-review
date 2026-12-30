@@ -2,10 +2,10 @@
 
 ## Identity
 - S-adenosylmethionine synthase 2 (AdoMet synthase 2, MAT2), EC 2.5.1.6; synonym ETH2; paralog of SAM1 (P10659) [UniProt:P19358].
-- Catalytic activity: L-methionine + ATP + H2O = S-adenosyl-L-methionine + phosphate + diphosphate (RHEA:21080) [UniProt:P19358 "FUNCTION: Catalyzes the formation of S-adenosylmethionine from"].
+- Catalytic activity: L-methionine + ATP + H2O = S-adenosyl-L-methionine + phosphate + diphosphate (RHEA:21080) [source: file:yeast/SAM2/SAM2-uniprot.txt "FUNCTION: Catalyzes the formation of S-adenosylmethionine from"].
 - Mg2+ and K+ cofactors by similarity to E. coli MetK [UniProt:P19358].
 - Family: AdoMet synthase family (PANTHER PTHR11964; Pfam PF00438/PF02772/PF02773) [UniProt:P19358].
-- Subunit: heterotetramer; IntAct records 5 experiments for Sam1-Sam2 interaction [UniProt:P19358 "P19358; P10659: SAM1; NbExp=5; IntAct=EBI-10795, EBI-10789;"].
+- Subunit: heterotetramer; IntAct records 5 experiments for Sam1-Sam2 interaction [source: file:yeast/SAM2/SAM2-uniprot.txt "P19358; P10659: SAM1; NbExp=5; IntAct=EBI-10795, EBI-10789;"].
 
 ## Enzyme activity evidence
 - Recombinant SAM2 expressed in Pichia is active [PMID:18078345 "The specific activity of the purified synthetase was 23.84 U/mg."].

@@ -21,7 +21,7 @@ UniProt record (P25092), cached publications, and PubMed searches.
 
 ## Function
 - Ligands: guanylin (GUCA2A), uroguanylin (GUCA2B), E. coli STa (Reactome R-HSA-8936214, R-HSA-8936356).
-- cGMP produced activates PKGII/CFTR, driving Cl-/water secretion [PMID:11950846; PMID:22521417 "the encoded protein activates the CFTR protein through local generation of cGMP"].
+- cGMP produced activates PKGII/CFTR, driving Cl-/water secretion [source: PMID:22521417 "the encoded protein activates the CFTR protein through local generation of cGMP"] (PMID:11950846).
 - KHD is a pseudokinase: binds ATP (Lys516) which modulates cyclase activity, no kinase activity
   [PMID:16460035 "The KHD lacks many of the amino acids required for phosphotransfer activity and, therefore, is not expected to possess kinase activity."; "we demonstrate that the intracellular domain of GC-C and the KHD bind ATP"]; [PMID:11478887].
 - PDZ protein NHERF4/IKEPP binds the C-terminus and inhibits ST-activated cyclase [PMID:11950846].

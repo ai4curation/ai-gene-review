@@ -35,8 +35,7 @@ Five kringle domains plus a peptidase S1 domain; catalytic triad His622, Asp665,
 ## Core function
 
 Plasmin degrades fibrin. UniProt's curated FUNCTION is explicit and experimentally
-tagged: [UniProtKB:P00747 "Protease which primary function is to degrade
-fibrin, the main component of blood clots"], with `ECO:0000269` PubMed support. It also
+tagged: [source: file:human/PLG/PLG-uniprot.txt "Protease which primary function is to degrade fibrin, the main component of blood clots"], with `ECO:0000269` PubMed support. It also
 cleaves other clot components (thrombospondin-1, von Willebrand factor) and degrades ECM
 components "including collagen, fibronectin and laminin", and in vitro cleaves complement
 zymogens C1, C4 and C5. EC 3.4.21.7, "Preferential cleavage: Lys-|-Xaa > Arg-|-Xaa,
@@ -94,8 +93,7 @@ not the regulator, so the direction is reversed or the gene is wrong.
    IC(50) ∼2.9 μg/ml) of ATP synthase inhibited the Tβ4-induced increase in cell surface
    ATP levels, as measured by luciferase assay, and the Tβ4-induced increase in HUVEC
    migration, as measured by transwell migration assay."]. UniProt curates angiostatin as
-   antiangiogenic: [UniProtKB:P00747 "Has an antiangiogenic activity and inhibits
-   neovascularization"].
+   antiangiogenic: [source: file:human/PLG/PLG-uniprot.txt "Has an antiangiogenic activity and inhibits neovascularization"].
    How the error arose is visible in the annotation pattern, and the pattern is a lead
    rather than the proof. TMSB4X holds `GO:0043536` by IDA (correct: Tbeta4 induces
    migration) plus three reciprocal IGI rows naming its antagonists —

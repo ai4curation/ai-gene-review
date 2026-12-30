@@ -4,6 +4,6 @@ Pathway context: TRPSYN-PWY-1 step 5, tryptophan synthase (EC 4.2.1.20), fused a
 
 - [PMID:6342605 "Kinetic parameters for the following three activities were measured: indole-serine condensation, indolylglycerol phosphate lyase and the overall reaction of serine with 1-(indol-3-yl)glycerol 3-phosphate."]
 - [PMID:391563 "Purification of tryptophan synthase from Saccharomyces cerevisiae and partial activity of its nicked subunits."] (title only cached)
-- Domain architecture [UniProt:P00931 "In the N-terminal section; belongs to the TrpA family."]; PLP cofactor.
+- Domain architecture [source: file:yeast/TRP5/TRP5-uniprot.txt "In the N-terminal section; belongs to the TrpA family."]; PLP cofactor.
 - Cytoplasmic (HDA PMID:14562095, PMID:11914276); nucleus HDA kept non-core.
 - Curation decisions: chorismate metabolic process RCA MARK_AS_OVER_ANNOTATED.

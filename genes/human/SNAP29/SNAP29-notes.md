@@ -13,5 +13,5 @@ Key family reading:
 
 SNAP29-specific cached evidence:
 
-- PMID:25686604 supports SNAP29 as the Qbc component of the STX17-SNAP29-VAMP8 autophagic t-SNARE complex [PMID:25686604 "STX17, SNAP29 and the vesicle (v)-SNARE VAMP8 (vesicle-associated membrane protein 8) form a SNARE complex"].
+- PMID:25686604 supports SNAP29 as the Qbc component of the STX17-SNAP29-VAMP8 autophagic t-SNARE complex [PMID:25686604; not found word for word in our copy: STX17, SNAP29 and the vesicle (v)-SNARE VAMP8 (vesicle-associated membrane protein 8) form a SNARE complex].
 - PMID:38182888 preserves SNAP29's starvation-induced autophagy role while distinguishing it from SNAP47's default role in non-starvation selective autophagy [PMID:38182888 "Two SNAP29-containing SNARE complexes have been extensively studied in starvation-induced bulk autophagy"].

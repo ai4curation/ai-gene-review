@@ -11,13 +11,13 @@ SRP72 is the largest subunit of the mammalian signal recognition particle (SRP),
 - SRP72 is an RNA-binding scaffold subunit, NOT a GTPase (the GTPase activity of SRP resides in SRP54 and the SRP receptor).
 - The N-terminal region (~9-163) contains TPR-like repeats and mediates the interaction with SRP68; the C-terminal region (RNA-binding, residues 545-617) binds the 7SL RNA 5e/5f loops.
 
-[file:human/SRP72/SRP72-uniprot.txt "Within the SRP complex,\nCC       interacts (via N-terminus) with SRP68 (via C-terminus)"]
+[source: file:human/SRP72/SRP72-uniprot.txt "Within the SRP complex, interacts (via N-terminus) with SRP68 (via C-terminus)"]
 
 [file:human/SRP72/SRP72-uniprot.txt "Binds the signal recognition particle RNA (7SL RNA) in presence of"]
 
-- The SRP72 RNA-binding domain is "a flexible peptide crawling along the 5e- and 5f-loops of SRP RNA. A conserved tryptophan inserts into the 5e-loop forming a novel type of RNA kink-turn" [PMID:27899666 "The SRP72-RBD is a \nflexible peptide crawling along the 5e- and 5f-loops of SRP RNA."].
+- The SRP72 RNA-binding domain is "a flexible peptide crawling along the 5e- and 5f-loops of SRP RNA. A conserved tryptophan inserts into the 5e-loop forming a novel type of RNA kink-turn" [source: PMID:27899666 "The SRP72-RBD is a flexible peptide crawling along the 5e- and 5f-loops of SRP RNA."].
 - RNA-binding residues mapped by mutagenesis (source PMID:21073748): e.g. 553-558 (KKKKKK->AAAAAA) "Loss of RNA binding"; W577-L578 "Loss of RNA binding" [file:human/SRP72/SRP72-uniprot.txt "KKKKKK->AAAAAA: Loss of RNA binding."].
-- SRP72-PBD is a tetratricopeptide repeat that binds an extended linear motif of SRP68 [PMID:27899666 "The SRP72-PBD is a tetratricopeptide repeat, which binds an \nextended linear motif of SRP68 with high affinity."]. This TPR-mediated SRP68 binding is the experimental basis for the GO:0030911 "TPR domain binding" IPI annotation.
+- SRP72-PBD is a tetratricopeptide repeat that binds an extended linear motif of SRP68 [source: PMID:27899666 "The SRP72-PBD is a tetratricopeptide repeat, which binds an extended linear motif of SRP68 with high affinity."]. This TPR-mediated SRP68 binding is the experimental basis for the GO:0030911 "TPR domain binding" IPI annotation.
 
 ## Cellular component / localization
 - SRP72 acts within the cytosolic SRP and at the ER membrane during co-translational targeting.
@@ -30,16 +30,16 @@ SRP72 is the largest subunit of the mammalian signal recognition particle (SRP),
 ## Biological process
 - Core process: SRP-dependent cotranslational protein targeting to the ER membrane.
 
-[file:human/SRP72/SRP72-uniprot.txt "mediates the cotranslational targeting\nCC       of secretory and membrane proteins to the endoplasmic reticulum (ER)"]
+[source: file:human/SRP72/SRP72-uniprot.txt "mediates the cotranslational targeting of secretory and membrane proteins to the endoplasmic reticulum (ER)"]
 
-[file:human/SRP72/SRP72-uniprot.txt "The SRP complex targets the\nCC       ribosome-nascent chain complex to the SRP receptor (SR), which is\nCC       anchored in the ER, where SR compaction and GTPase rearrangement drive\nCC       cotranslational protein translocation into the ER"]
+[source: file:human/SRP72/SRP72-uniprot.txt "The SRP complex targets the ribosome-nascent chain complex to the SRP receptor (SR), which is anchored in the ER, where SR compaction and GTPase rearrangement drive cotranslational protein translocation into the ER"]
 
-- SRP72/68 binding remodels 7SL RNA into an SRP54 binding competent state [PMID:17254600 "SRP68/72, together with SRP19, rearranges the 7SL RNA in an SRP54 binding \ncompetent state."].
+- SRP72/68 binding remodels 7SL RNA into an SRP54 binding competent state [source: PMID:17254600 "SRP68/72, together with SRP19, rearranges the 7SL RNA in an SRP54 binding competent state."].
 
 ## Disease
 - Heterozygous SRP72 mutations cause autosomal-dominant bone marrow failure syndrome 1 (BMFS1; aplastic anemia / myelodysplasia). The BMFS1 variant R207H affects localization to the ER. This is a disease association, not a clean GO biological process.
 
-[PMID:22541560 "We identified a heterozygous \nmutation in SRP72, a component of the signal recognition particle (SRP) that is \nresponsible for the translocation of nascent membrane-bound and excreted \nproteins to the endoplasmic reticulum."]
+[source: PMID:22541560 "We identified a heterozygous mutation in SRP72, a component of the signal recognition particle (SRP) that is responsible for the translocation of nascent membrane-bound and excreted proteins to the endoplasmic reticulum."]
 
 [file:human/SRP72/SRP72-uniprot.txt "Bone marrow failure syndrome 1 (BMFS1)"]
 

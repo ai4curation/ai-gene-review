@@ -8,7 +8,7 @@ Notch-module role: **canonical activating Delta-class (DSL) Notch ligand** (sign
 - Binds Notch1/Notch2 in trans and activates cleavage and RBP-J-dependent transcription
   [PMID:10958687 "All of the three DSL proteins bound to endogenous Notch2 on the surface of BaF3 cells"]
   [PMID:10958687 "binding of DSL proteins to Notch2 also activated the transcription of reporter genes driven by the RBP-Jkappa-responsive promoter."]
-- Fringe increases Delta1 binding and Notch1 activation [PMID:15574878 "expression of mammalian fringe proteins (Lunatic [LFng], Manic [MFng], or Radical [RFng] Fringe) increased Delta1 binding and activation of Notch1 signaling"]
+- Fringe increases Delta1 binding and Notch1 activation [source: PMID:15574878 "increased Delta1 binding and activation of Notch1 signaling in 293T and NIH 3T3 cells."]
 - Ubiquitinated by E3 ligases Mib1 and Neurl1/Neurl1b; ubiquitination needed for recycling and Notch-binding
   competence and to drive Notch1 transendocytosis
   [PMID:16000382 "Mib1 interacts with and regulates all of the Notch ligands, jagged 1 and jagged 2, as well as Dll1, Dll3 and Dll4."]

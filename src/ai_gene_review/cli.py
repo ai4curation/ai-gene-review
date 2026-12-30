@@ -1,10 +1,13 @@
 """CLI interface for ai-gene-review."""
 
+import multiprocessing
 import re
 import shlex
 import shutil
 import subprocess
+import sys
 import time
+from functools import partial
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, List, Optional
@@ -730,6 +733,15 @@ def _validate_rule_review_cli(
     return report
 
 
+def _prepare_gene_review_worker(check_ontology: bool) -> None:
+    """In a worker process, open the GO database afresh instead of sharing the parent's handle."""
+    from ai_gene_review.validation.action_consistency import go_ancestors
+
+    if check_ontology and multiprocessing.parent_process() is not None:
+        go_ancestors.cache_clear()
+        go_ancestors().load()
+
+
 def _validate_multiple_files_cli(
     yaml_files: list[Path],
     schema_path: Path,
@@ -742,61 +754,35 @@ def _validate_multiple_files_cli(
     show_timing: bool = False,
     check_ontology: bool = False,
 ) -> BatchValidationReport:
-    batch_report = BatchValidationReport()
+    """Validate every file, split over processes when there are many, in input order."""
+    from rich.progress import track
 
-    if show_progress and len(yaml_files) > 1:
-        from rich.progress import (
-            BarColumn,
-            Progress,
-            SpinnerColumn,
-            TaskProgressColumn,
-            TextColumn,
-            TimeElapsedColumn,
-        )
+    from ai_gene_review.validation.parallel import ordered_map
 
-        with Progress(
-            SpinnerColumn(),
-            TextColumn("[progress.description]{task.description}"),
-            BarColumn(),
-            TaskProgressColumn(),
-            TimeElapsedColumn(),
-            console=None,
-        ) as progress:
-            main_task = progress.add_task("Validating files...", total=len(yaml_files))
-
-            for yaml_file in yaml_files:
-                progress.update(main_task, description=f"Validating {yaml_file.name}")
-                batch_report.reports.append(
-                    _validate_gene_review_cli(
-                        yaml_file,
-                        schema_path,
-                        check_best_practices,
-                        check_goa,
-                        check_references,
-                        check_schema,
-                        check_terms,
-                        show_timing=show_timing,
-                        check_ontology=check_ontology,
-                    )
-                )
-                progress.advance(main_task)
-    else:
-        for yaml_file in yaml_files:
-            batch_report.reports.append(
-                _validate_gene_review_cli(
-                    yaml_file,
-                    schema_path,
-                    check_best_practices,
-                    check_goa,
-                    check_references,
-                    check_schema,
-                    check_terms,
-                    show_timing=show_timing,
-                    check_ontology=check_ontology,
-                )
+    validate_one = partial(
+        _validate_gene_review_cli,
+        schema_path=schema_path,
+        check_best_practices=check_best_practices,
+        check_goa=check_goa,
+        check_references=check_references,
+        check_schema=check_schema,
+        check_terms=check_terms,
+        show_timing=show_timing,
+        check_ontology=check_ontology,
+    )
+    reports = ordered_map(
+        validate_one, yaml_files, _prepare_gene_review_worker, (check_ontology and check_best_practices,)
+    )
+    return BatchValidationReport(
+        reports=list(
+            track(
+                reports,
+                description="Validating files...",
+                total=len(yaml_files),
+                disable=not show_progress or len(yaml_files) < 2,
             )
-
-    return batch_report
+        )
+    )
 
 
 @app.command("cafa-evaluate")
@@ -4532,6 +4518,54 @@ def gocam_compartments(
         )
     else:
         typer.echo(text)
+
+
+@app.command()
+def rank_gocams(
+    gocams_dir: Annotated[
+        Path,
+        typer.Option(
+            "--gocams-dir",
+            help="Directory of cached GO-CAM models and reviews",
+            exists=True,
+            file_okay=False,
+        ),
+    ] = Path("gocams"),
+    min_activities: Annotated[
+        int,
+        typer.Option("--min-activities", min=1, help="Skip models with fewer assessed activities"),
+    ] = 1,
+    limit: Annotated[
+        Optional[int],
+        typer.Option("--limit", "-n", min=1, help="Only report the N worst models"),
+    ] = None,
+    output: Annotated[
+        Optional[Path],
+        typer.Option("--output", "-o", help="Write the TSV to this file instead of stdout"),
+    ] = None,
+):
+    """Rank reviewed GO-CAM models from worst to best, as TSV.
+
+    The score is the mean over a model's activities of OK = 1, UNCERTAIN = 0.5
+    and WRONG = 0. Ties go to the model with more WRONG activities, then more
+    conflicts with gene reviews, then more QC flags. Models without a review
+    are not ranked.
+
+    Examples:
+        ai-gene-review rank-gocams --min-activities 3 --limit 20
+        ai-gene-review rank-gocams -o reports/gocam-ranking.tsv
+    """
+    from ai_gene_review.gocam_rank import rank_gocams as _rank
+    from ai_gene_review.gocam_rank import write_ranking_tsv
+
+    rows = _rank(gocams_dir, min_activities=min_activities)[:limit]
+    if output:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with output.open("w", encoding="utf-8", newline="") as handle:
+            write_ranking_tsv(rows, handle)
+        typer.echo(f"✓ Wrote {len(rows)} ranked models to {output}")
+    else:
+        write_ranking_tsv(rows, sys.stdout)
 
 
 @app.command()

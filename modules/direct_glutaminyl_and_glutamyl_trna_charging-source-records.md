@@ -1,0 +1,205 @@
+# Glutamine and glutamate charging of tRNA
+
+Protein entries are versioned UniSave records. Database records were retrieved on 27 December 2026. The two Iowa II assignments refer to separate genes.
+
+### RHEA:20121
+
+[Database record](https://www.rhea-db.org/rhea/20121)
+
+```text
+tRNA(Gln) + L-glutamine + ATP = L-glutaminyl-tRNA(Gln) + AMP + diphosphate
+```
+
+### RHEA:20121 to GO
+
+[Database record](https://current.geneontology.org/ontology/external2go/rhea2go)
+
+```text
+RHEA:20121 > GO:glutamine-tRNA ligase activity ; GO:0004819
+```
+
+### RHEA:23540
+
+[Database record](https://www.rhea-db.org/rhea/23540)
+
+```text
+tRNA(Glu) + L-glutamate + ATP = L-glutamyl-tRNA(Glu) + AMP + diphosphate
+```
+
+### RHEA:23540 to GO
+
+[Database record](https://current.geneontology.org/ontology/external2go/rhea2go)
+
+```text
+RHEA:23540 > GO:glutamate-tRNA ligase activity ; GO:0004818
+```
+
+### Q5CSM0 gene
+
+[Database record](https://rest.uniprot.org/unisave/Q5CSM0?format=txt&versions=108)
+
+```text
+GN   ORFNames=cgd1_2130 {ECO:0000313|EMBL:EAK88392.1};
+```
+
+### Q5CSM0 subfamily
+
+[Database record](https://rest.uniprot.org/unisave/Q5CSM0?format=txt&versions=108)
+
+```text
+DR   PANTHER; PTHR43097:SF4; GLUTAMINE--TRNA LIGASE; 1.
+```
+
+### Q5CSM0 profile
+
+[Database record](https://rest.uniprot.org/unisave/Q5CSM0?format=txt&versions=108)
+
+```text
+DR   NCBIfam; TIGR00440; glnS; 1.
+```
+
+### Q5CSM0 electronic activity assignment
+
+[Database record](https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?geneProductId=UniProtKB:Q5CSM0)
+
+```text
+{"GENE PRODUCT ID":"Q5CSM0","GO TERM":"GO:0004819","WITH/FROM":"InterPro:IPR004514|RHEA:20121|EC:6.1.1.18|PANTHER:PTN000804332"}
+```
+
+### PTN000804332 release 20 transfer
+
+[Database record](https://data.pantherdb.org/ftp/downloads/paint/20.0/2026-12-15/PAINT_TreeGrafter_Annotations_TOTAL.txt.gz)
+
+```text
+PTHR43097:AN279 PTHR43097:SF4 GO:0004819;GO:0005829;GO:0006425; PC00047; PTN000804332
+```
+
+### EC 6.1.1.18 to GO
+
+[Database record](https://current.geneontology.org/ontology/external2go/ec2go)
+
+```text
+EC:6.1.1.18 > GO:glutamine-tRNA ligase activity ; GO:0004819
+```
+
+### A3FPY0 gene
+
+[Database record](https://rest.uniprot.org/unisave/A3FPY0?format=txt&versions=95)
+
+```text
+GN   ORFNames=cgd8_790 {ECO:0000313|EMBL:EAZ51461.1};
+```
+
+### A3FPY0 subfamily
+
+[Database record](https://rest.uniprot.org/unisave/A3FPY0?format=txt&versions=95)
+
+```text
+DR   PANTHER; PTHR43097:SF5; GLUTAMATE--TRNA LIGASE; 1.
+```
+
+### A3FPY0 profile
+
+[Database record](https://rest.uniprot.org/unisave/A3FPY0?format=txt&versions=95)
+
+```text
+DR   NCBIfam; TIGR00463; gltX_arch; 1.
+```
+
+### A3FPY0 electronic activity assignment
+
+[Database record](https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?geneProductId=UniProtKB:A3FPY0)
+
+```text
+{"GENE PRODUCT ID":"A3FPY0","GO TERM":"GO:0004818","WITH/FROM":"InterPro:IPR004526|EC:6.1.1.17|PANTHER:PTN000804279"}
+```
+
+### PTN000804279 release 20 transfer
+
+[Database record](https://data.pantherdb.org/ftp/downloads/paint/20.0/2026-12-15/PAINT_TreeGrafter_Annotations_TOTAL.txt.gz)
+
+```text
+PTHR43097:AN57 PTHR43097:SF5 GO:0004818;GO:0005829;GO:0006424;GO:0017102; PC00047; PTN000804279
+```
+
+### EC 6.1.1.17 to GO
+
+[Database record](https://current.geneontology.org/ontology/external2go/ec2go)
+
+```text
+EC:6.1.1.17 > GO:glutamate-tRNA ligase activity ; GO:0004818
+```
+
+### A3FPY0 sequence completeness
+
+[Database record](https://rest.uniprot.org/unisave/A3FPY0?format=txt&versions=95)
+
+```text
+FT   NON_TER         1
+```
+
+### P13188 gene
+
+[Database record](https://rest.uniprot.org/unisave/P13188?format=txt&versions=215)
+
+```text
+GN   Name=GLN4; OrderedLocusNames=YOR168W; ORFNames=O3601;
+```
+
+### P13188 subfamily
+
+[Database record](https://rest.uniprot.org/unisave/P13188?format=txt&versions=215)
+
+```text
+DR   PANTHER; PTHR43097:SF4; GLUTAMINE--TRNA LIGASE; 1.
+```
+
+### P13188 profile
+
+[Database record](https://rest.uniprot.org/unisave/P13188?format=txt&versions=215)
+
+```text
+DR   NCBIfam; TIGR00440; glnS; 1.
+```
+
+### P46655 gene
+
+[Database record](https://rest.uniprot.org/unisave/P46655?format=txt&versions=219)
+
+```text
+GN   Name=GUS1; OrderedLocusNames=YGL245W; ORFNames=G0583, HRB724;
+```
+
+### P46655 subfamily
+
+[Database record](https://rest.uniprot.org/unisave/P46655?format=txt&versions=219)
+
+```text
+DR   PANTHER; PTHR43097:SF5; GLUTAMATE--TRNA LIGASE; 1.
+```
+
+### P46655 profile
+
+[Database record](https://rest.uniprot.org/unisave/P46655?format=txt&versions=219)
+
+```text
+DR   NCBIfam; TIGR00463; gltX_arch; 1.
+```
+
+## Primary evidence
+
+The authors purified the native budding yeast GlnRS. [PMID:8449914 “Glutamine tRNA synthetase from Saccharomyces cerevisiae has been purified to homogeneity and shown to be a monomer of 91 kDa.”]
+
+In budding yeast, direct glutaminylation serves the cytosol. Mitochondrial Gln-tRNA formation uses transamidation. [PMID:22821561 “In Saccharomyces cerevisiae, cytosolic Gln-tRNA(Gln) is generated by direct glutaminylation of tRNA(Gln) by glutaminyl-tRNA synthetase (GlnRS), whereas mitochondrial Gln-tRNA(Gln) is formed by an indirect pathway involving charging by a non-discriminating glutamyl-tRNA synthetase and the subsequent transamidation by a specific Glu-tRNA(Gln) amidotransferase.”]
+
+The yeast enzymes in this study include the GluRS that binds Arc1p. [PMID:15667228 “Yeast methionyl-tRNA synthetase (MetRS) and glutamyl-tRNA synthetase (GluRS) possess N-terminal extensions that bind the cofactor Arc1p in trans.”]
+
+The authors compared charging of unfractionated yeast tRNA by free and Arc1p-bound GluRS. [PMID:15667228 “The GluRS apoenzyme fails to show significant kinetics of tRNA aminoacylation and charges unfractionated yeast tRNA at a level 10-fold reduced compared to Arc1p-bound GluRS.”]
+
+The tRNA(Glu)-dependent ATP exchange assay distinguished the effect on turnover from that on the apparent Michaelis constant. [PMID:15667228 “The K(m) values for tRNA(Glu) measured in the ATP-PP(i) exchange were similar for the two forms of GluRS, whereas k(cat) is increased 2-fold in the presence of Arc1p.”]
+
+The authors could not resolve a cognate-transcript charging effect for Arc1p. [PMID:15667228 “Transcripts of yeast tRNA(Glu) were poor substrates for measuring tRNA aminoacylation and could not be used to clarify whether Arc1p has a specific effect on the tRNA charging reaction.”]
+
+The sequenced parasite was a type II isolate. [PMID:15044751 “We report the complete genome sequence of C. parvum, type II isolate.”]
+
+The C. parvum genome study found neither a plastid genome nor a mitochondrial genome. [PMID:15044751 “In contrast to Plasmodium and Toxoplasma, the parasite lacks an apicoplast and its genome, and possesses a degenerate mitochondrion that has lost its genome.”]

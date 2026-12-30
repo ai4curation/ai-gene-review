@@ -437,6 +437,13 @@ function-requirements command *args:
 gocam-lint *args:
     uv run ai-gene-review gocam-lint "$@"
 
+# Rank reviewed GO-CAM models worst to best by mean activity verdict (TSV)
+# Example: just rank-gocams --min-activities 3 --limit 20
+# Example: just rank-gocams -o reports/gocam-ranking.tsv
+[positional-arguments]
+rank-gocams *args:
+    uv run ai-gene-review rank-gocams "$@"
+
 # Check GO-CAM activity locations against the disjoint compartment model
 # (unresolved occurs_in terms; causal edges between non-adjacent compartments)
 # Example: just gocam-compartments 59cc772c00000000
@@ -583,6 +590,24 @@ test-aigr-benchmark-isolated:
     (cd packages/aigr-benchmark && "$work/venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests)
     "$work/venv/bin/aigr-benchmark" validate benchmarks/human-goa-2025-06/human-goa-2025-06.yaml --class Benchmark
 
+# Build aigr-bio, install the wheel alone in fresh environments, and run its tests and
+# doctests there, on the oldest Python it supports and on this repository's.
+test-aigr-bio-isolated:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    work="$(mktemp -d)"
+    trap 'rm -rf "$work"' EXIT
+    uv build --package aigr-bio --wheel --out-dir "$work/dist"
+    for version in 3.10 3.12; do
+        venv="$work/venv-$version"
+        uv venv -q --python "$version" "$venv"
+        uv pip install -q --python "$venv" "$work"/dist/*.whl pytest
+        if "$venv/bin/python" -c "import ai_gene_review" 2>/dev/null; then
+            echo "aigr-bio pulled in ai-gene-review" >&2; exit 1
+        fi
+        (cd packages/aigr-bio && "$venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests --pyargs aigr_bio)
+    done
+
 # Regenerate the benchmark schema's JSON Schema and Pydantic model (commit both).
 # Run from the package's src/ so the recorded source_file does not depend on the checkout.
 gen-benchmark-models:
@@ -630,27 +655,32 @@ check-upstream-refs +files:
 sequence-read organism gene *args:
     uv run ai-gene-review sequence-read run "$@"
 
-# Download a gene's AlphaFold model (prediction record + PDB) into the git-ignored
-# .cache/alphafold/<ACC>/. Reads the accession from the gene's cached UniProt record.
+# Download an AlphaFold model (prediction record + PDB) into the git-ignored
+# .cache/alphafold/<ACC>/. Takes either a gene folder, whose cached UniProt record
+# supplies the accession, or a bare accession for a protein outside genes/ (a rule
+# member, say), whose UniProt record is cached alongside the model.
 # Example: just afdb-fetch human PTEN
+# Example: just afdb-fetch P9WIE5
 [positional-arguments]
-afdb-fetch organism gene *args:
+afdb-fetch target *args:
     uv run ai-gene-review alphafold fetch "$@"
 
-# Report how confidently the cached AlphaFold model places the gene's curated
+# Report how confidently the cached AlphaFold model places a protein's curated
 # features (active and binding sites, domains, TM segments), plus its ordered and
 # low-confidence spans. Cache-only, so run `just afdb-fetch` first. pLDDT is the
 # model's confidence in its own coordinates, never evidence for or against a function.
 # Example: just afdb-report human PTEN
 # Example: just afdb-report human PTEN --output /tmp/PTEN-afdb.yaml
+# Example: just afdb-report P9WIE5
 [positional-arguments]
-afdb-report organism gene *args:
+afdb-report target *args:
     uv run ai-gene-review alphafold report "$@"
 
-# Say whether a gene's AlphaFold model is already in the cache, without fetching.
+# Say whether a protein's AlphaFold model is already in the cache, without fetching.
 # Example: just afdb-cache-status human PTEN
+# Example: just afdb-cache-status P9WIE5
 [positional-arguments]
-afdb-cache-status organism gene *args:
+afdb-cache-status target *args:
     uv run ai-gene-review alphafold cache-status "$@"
 
 # Generic provider-selecting entry point documented in AGENTS.md and automation prompts.
@@ -1551,9 +1581,8 @@ validate-modules *files: ensure-panther-members
     #  - each supporting_text quote, in any slot (source_id, reference_id,
     #    findings), must be a verbatim (normalized) substring of its source:
     #    publications/ for PMID/DOI, the file on disk for file:/Reactome: (#6021).
-    # Quote failures are errors unless listed in conf/quote_check_baseline.yaml;
-    # quotes citing a source with no readable text are summarised as a warning.
-    uv run python -m ai_gene_review.validation.module_validator "${files[@]}" || rc=1
+    # Every quote failure is an error.
+    scripts/in_shards.sh uv run python -m ai_gene_review.validation.module_validator -- "${files[@]}" || rc=1
     exit "$rc"
 
 # Validate only the modules a diff against BASE can change: changed modules and
@@ -1762,14 +1791,6 @@ validate-changed *files:
             for review in "$(dirname "$f")"/*-ai-review.yaml; do
                 [[ -f "$review" ]] && existing+=("$review")
             done
-        elif [[ "$f" == conf/local_quote_baseline.yaml || "$f" == conf/lrv_upgrade_baseline.yaml ]]; then
-            # An entry only excuses one quote in one file: validate the reviews
-            # whose entries differ from $BASE_SHA (default: HEAD, so only
-            # uncommitted baseline edits count in a local run).
-            reviews=$(uv run python -m ai_gene_review.validation.ci_scope baselined-reviews "$f" --base "${BASE_SHA:-HEAD}") || exit 1
-            while IFS= read -r review; do
-                [[ -n "$review" ]] && existing+=("$review")
-            done <<< "$reviews"
         elif [[ ! -f "$f" ]]; then
             echo "Skipping deleted/missing file: $f"
         else
@@ -1802,15 +1823,12 @@ validate-changed *files:
     fi
     echo "✓ All changed files passed validation."
 
-# conf/local_quote_baseline.yaml lists known non-verbatim file:/Reactome: quotes
-# (reported as warnings; any other failing quote is an error).
 # Check every supporting_text quote outside gene reviews against its source
-# (modules, family reviews, GO-CAM reviews, rules, projects; see
-# ai_gene_review.validation.quote_check). Failures block unless listed in
-# conf/quote_check_baseline.yaml, which only shrinks. Pass files to narrow it.
+# (modules, family reviews, GO-CAM reviews, rules, projects, evidence files), and every
+# [source: ID "exact words"] marker in project pages; see
+# ai_gene_review.validation.quote_check. Every failure is an error. Pass files to narrow it.
 # Example: just validate-quotes
-#          just validate-quotes modules/notch_signaling.yaml --show-unchecked
-#          just validate-quotes --prune-baseline
+#          just validate-quotes modules/notch_signaling.yaml
 [group('QC')]
 [positional-arguments]
 validate-quotes *args:
@@ -1874,24 +1892,6 @@ sync-signed-excerpts source *args:
     set -eu
     uv run linkml-reference-validator excerpts sync --source "$1" --signed-excerpts-dir signed_excerpts \
         --config "{{ref_validator_config}}" "${@:2}"
-
-# Example: just lrv-upgrade-baseline scan
-#          just lrv-upgrade-baseline prune
-# Count quotes and titles listed in conf/lrv_upgrade_baseline.yaml (the grace
-# baseline for failures linkml-reference-validator 0.9 introduced) by cause, and
-# drop entries that now pass. The file only shrinks.
-[group('QC')]
-[positional-arguments]
-lrv-upgrade-baseline *args:
-    uv run python -m ai_gene_review.validation.lrv_upgrade_baseline "$@"
-
-# Example: just local-quote-baseline --prune
-#          just local-quote-baseline --report reports/local-quote-failures.yaml
-# Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
-[group('QC')]
-[positional-arguments]
-local-quote-baseline *args:
-    uv run python scripts/local_quote_baseline.py "$@"
 
 # List kept MF terms whose GO EC class contradicts the protein's UniProt EC
 # (e.g. a "synthase" term on a "synthetase"). Same rule as the ec_class_conflict
@@ -1969,13 +1969,18 @@ validate-all:
     # (exit 96) and the unverified terms are caught once the service is back. All
     # other cases pass through, so the grep still classifies ❌ ERROR / NCBITaxon
     # mismatch (blocking) vs advisory ⚠️ WARN. See the script header.
-    term_out="$(scripts/term_validate.sh validate-data genes/*/*/*-ai-review.yaml -s "{{schema_path}}" -t GeneReview --labels -c "{{oak_config}}" 2>&1)"
+    term_out="$(scripts/in_shards.sh scripts/term_validate.sh validate-data -s "{{schema_path}}" -t GeneReview --labels -c "{{oak_config}}" -- genes/*/*/*-ai-review.yaml 2>&1)"
     term_rc=$?
     printf '%s\n' "$term_out"
     if [ "$term_rc" -eq 97 ]; then
         echo "::warning::Ontology service unavailable; term validation skipped (not a data error)."
     elif [ "$term_rc" -eq 96 ]; then
         echo "✗ Ontology service unavailable during strict term validation (full pass blocks)"
+        exit_code=1
+    elif [ "$term_rc" -gt 1 ]; then
+        # 1 means "issues found", classified below; anything else is a crash or a
+        # killed process, whose missing output must not read as a pass.
+        echo "✗ Term validation did not finish (exit $term_rc)"
         exit_code=1
     elif printf '%s\n' "$term_out" | grep -qE "❌[[:space:]]*ERROR|Traceback"; then
         echo "✗ Term validation found errors (see above)"
@@ -1988,9 +1993,9 @@ validate-all:
     fi
     echo ""
     echo "Reference validation (batch; errors block, advisory warnings allowed)..."
-    # One linkml-reference-validator process over all files (schema parsed once),
+    # One linkml-reference-validator process per core (schema parsed once each),
     # rather than one process per file. Requires linkml-reference-validator >= 0.3.0.
-    "{{ref_validator}}" validate data genes/*/*/*-ai-review.yaml --schema "{{schema_path}}" --target-class GeneReview --config "{{ref_validator_config}}" || exit_code=1
+    scripts/in_shards.sh "{{ref_validator}}" validate data --schema "{{schema_path}}" --target-class GeneReview --config "{{ref_validator_config}}" -- genes/*/*/*-ai-review.yaml || exit_code=1
     echo ""
     echo "Best practices validation..."
     mkdir -p reports
@@ -3588,6 +3593,17 @@ orphan-curated *ARGS:
 project-counterparts *ARGS:
     uv run python -m ai_gene_review.analysis.project_counterparts "$@"
 
+# Report generated project files that lag the live reviews. Run by hand, not in CI:
+# a correct review edit makes them stale. Exits 1 if any check reports drift.
+check-project-drift:
+    #!/usr/bin/env bash
+    set -uo pipefail
+    rc=0
+    uv run python projects/RADICAL_SAM/rsam_synthesis.py --check || rc=1
+    uv run python projects/TREEGRAFTER/rereview-2026-09-24/check_outcomes.py || rc=1
+    uv run python -m ai_gene_review.analysis.project_counterparts --check || rc=1
+    exit $rc
+
 # ============ History records (ported from dismech) ============
 # Append-only curation session history under history/. See docs/history.md.
 
@@ -3616,21 +3632,21 @@ validate-history file:
 [group('QC')]
 validate-history-all:
     #!/usr/bin/env bash
-    set -e
+    set -euo pipefail
     if [[ ! -d "{{history_dir}}" ]]; then
         echo "No history directory found."
         exit 0
     fi
-    files=()
-    while IFS= read -r -d '' f; do
-        files+=("$f")
-    done < <(find "{{history_dir}}" -type f -name '*.yaml' -print0 | sort -z)
-    if [ ${#files[@]} -eq 0 ]; then
+    count=$(find "{{history_dir}}" -type f -name '*.yaml' | wc -l | tr -d '[:space:]')
+    if [ "$count" -eq 0 ]; then
         echo "No history YAML files found in {{history_dir}}."
         exit 0
     fi
-    printf 'Validating %s history record(s).\n' "${#files[@]}"
-    uv run linkml-validate --schema "{{history_schema_path}}" --target-class HistoryRecord "${files[@]}"
+    printf 'Validating %s history record(s).\n' "$count"
+    # In batches: records only accumulate, and one command line holding all of
+    # them outgrows the OS argument limit. xargs exits nonzero if any batch fails.
+    find "{{history_dir}}" -type f -name '*.yaml' -print0 | sort -z \
+        | xargs -0 -n 5000 uv run python -m ai_gene_review.validation.schema_batch --schema "{{history_schema_path}}" --target-class HistoryRecord
 
 # Retrospectively backfill history records from PR metadata (needs `gh`).
 # Prefer --state merged: an open PR's new targets are not on this checkout,
@@ -3723,9 +3739,9 @@ validate-families *files: ensure-panther-members
     # not block (exit 97 skip); the weekly/manual pass runs TERM_VALIDATION_STRICT
     # and an outage blocks (exit 96). Any real validator error (exit 1) still sets
     # rc=1. An EBI blip here otherwise jams the merge queue (runs every merge_group).
-    scripts/term_validate.sh validate-data "${files[@]}" \
+    scripts/in_shards.sh scripts/term_validate.sh validate-data \
         -s src/ai_gene_review/schema/family_review.yaml \
-        -t FamilyReview --labels -c conf/oak_config.yaml
+        -t FamilyReview --labels -c conf/oak_config.yaml -- "${files[@]}"
     trc=$?
     if [ "$trc" -eq 97 ]; then
         echo "::warning::Ontology service unavailable; family term validation skipped (not a data error)."
@@ -3736,16 +3752,16 @@ validate-families *files: ensure-panther-members
         rc=1
     fi
     echo "Validating supporting_text quotes against cached publications..."
-    # One multi-file call (schema parsed once); same wrapper and config as gene reviews.
-    scripts/run_reference_validator.sh validate data "${files[@]}" \
+    # Multi-file calls (schema parsed once each); same wrapper and config as gene reviews.
+    scripts/in_shards.sh scripts/run_reference_validator.sh validate data \
         --schema src/ai_gene_review/schema/family_review.yaml \
-        --target-class FamilyReview --config conf/reference_validator_config.yaml || rc=1
+        --target-class FamilyReview --config conf/reference_validator_config.yaml -- "${files[@]}" || rc=1
     echo "Validating file:/Reactome: supporting_text quotes against their local sources..."
-    # The reference validator above skips file: and Reactome: (skip_prefixes), so
+    # The reference validator above does not read file: and Reactome:, so
     # without this step the families' ~6,000 file: quotes were never read (#6021).
     uv run python -m ai_gene_review.validation.quote_check "${files[@]}" || rc=1
     echo "Validating curated residue sites against UniProt sequences..."
-    uv run python -m ai_gene_review.validation.family_residue_validator "${files[@]}" || rc=1
+    scripts/in_shards.sh uv run python -m ai_gene_review.validation.family_residue_validator -- "${files[@]}" || rc=1
     echo "Cross-checking family reviews against the gene corpus..."
     uv run python -m ai_gene_review.validation.family_gene_crosscheck "${files[@]}" || rc=1
     echo "Validating gene-level residue claims..."

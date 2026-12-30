@@ -11,11 +11,14 @@ from __future__ import annotations
 
 import ast
 import importlib.util
+import re
 import sys
 import types
 from pathlib import Path
 
 DEMO_DIR = Path(__file__).resolve().parents[1] / "projects" / "PATHWAY_SATISFIABILITY"
+#: The module and expression data the build embeds, as base64 string literals.
+EMBEDDED = re.compile(r'"[A-Za-z0-9+/=]{200,}"')
 DEMO = DEMO_DIR / "demo_standalone.py"
 
 
@@ -35,13 +38,17 @@ def test_demo_imports_only_the_standard_library_and_marimo():
     assert _top_level_modules(source) - set(sys.stdlib_module_names) == {"marimo"}
 
 
-def test_committed_demo_matches_a_fresh_build():
-    """Regenerate with ``uv run python projects/PATHWAY_SATISFIABILITY/build_standalone_demo.py``."""
+def test_committed_demo_inlines_the_current_engine():
+    """The code matches a fresh build; the embedded module copies may lag curation.
+
+    Regenerate with ``uv run python projects/PATHWAY_SATISFIABILITY/build_standalone_demo.py``."""
     spec = importlib.util.spec_from_file_location("build_standalone_demo", DEMO_DIR / "build_standalone_demo.py")
     assert spec and spec.loader
     build = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(build)
-    assert build.NOTEBOOK == DEMO.read_text()
+    fresh, committed = build.NOTEBOOK, DEMO.read_text()
+    assert EMBEDDED.search(committed)
+    assert EMBEDDED.sub('""', fresh) == EMBEDDED.sub('""', committed)
 
 
 def test_inlined_engine_executes_without_the_package():

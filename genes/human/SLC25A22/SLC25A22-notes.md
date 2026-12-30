@@ -29,15 +29,13 @@ glutamate carrier isoforms (GC1 = SLC25A22, GC2 = SLC25A18) were bacterially exp
 reconstituted into liposomes, and shown to be **glutamate/H+ symporters**
 [PMID:11897791 "Glutamate is co-transported with H(+) (or exchanged for OH(-))"] and
 [PMID:11897791 "the two proteins are isoforms of the glutamate/H(+) symporter described in
-the past in whole mitochondria"]. KM ~4.85 mM for glutamate [file:...SLC25A22-uniprot.txt
-"KM=4.85 mM for glutamate"]. This is the source of the IDA MF/BP/CC annotations
+the past in whole mitochondria"]. KM ~4.85 mM for glutamate [source: file:human/SLC25A22/SLC25A22-uniprot.txt "KM=4.85 mM for glutamate"]. This is the source of the IDA MF/BP/CC annotations
 (GO:0005313 L-glutamate transmembrane transporter activity; GO:0005280 amino acid:proton
 symporter activity; GO:0015813 L-glutamate transmembrane transport; GO:0005743
 mitochondrial inner membrane).
 
 The paper notes the two ESTs are **related to** the aspartate-glutamate carrier
-[PMID:11897791 "related to \nthe aspartate-glutamate carrier, a member of the carrier
-family"], but the demonstrated activity is glutamate/H+ symport, not aspartate transport.
+[source: PMID:11897791 "related to the aspartate-glutamate carrier, a member of the carrier family"], but the demonstrated activity is glutamate/H+ symport, not aspartate transport.
 
 ## Aspartate annotations are over-annotations
 
@@ -71,8 +69,7 @@ mitochondrial metabolite, not as a synaptic neurotransmitter being cleared from 
 ## Insulin secretion / proton transport
 
 - GO:0050796 regulation of insulin secretion (ISS/IEA, By similarity to rat A0A0G2K5L2):
-  UniProt: [file:human/SLC25A22/SLC25A22-uniprot.txt "Plays a role\nin the control of
-  glucose-stimulated insulin secretion (By similarity)"]. Non-core (physiological role by
+  UniProt: [source: file:human/SLC25A22/SLC25A22-uniprot.txt "Plays a role in the control of glucose-stimulated insulin secretion (By similarity)"]. Non-core (physiological role by
   similarity; expressed in pancreas).
 - GO:1902600 proton transmembrane transport (IEA, inferred from GO:0005280): consistent with
   the co-transported proton in the symport reaction; non-core mechanistic component.
@@ -88,8 +85,7 @@ GO:0005739 (mitochondrion) is the less-specific HTP location.
 
 ## Tissue expression and disease
 
-- Expressed at high levels in brain, liver, pancreas [file:human/SLC25A22/SLC25A22-uniprot.txt
-  "Expressed at high levels in brain, liver, and\npancreas"].
+- Expressed at high levels in brain, liver, pancreas [source: file:human/SLC25A22/SLC25A22-uniprot.txt "Expressed at high levels in brain, liver, and pancreas"].
 - Disease: Developmental and epileptic encephalopathy 3 (DEE3 / EIEE3; MIM:609304), autosomal
   recessive, a severe early-onset neonatal epilepsy (migrating partial seizures of infancy /
   neonatal myoclonic epilepsy) [file:human/SLC25A22/SLC25A22-uniprot.txt "Developmental and

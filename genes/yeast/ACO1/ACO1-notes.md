@@ -1,6 +1,6 @@
 # ACO1 (YLR304C, P19414) notes
 
-- Mitochondrial aconitase, EC 4.2.1.3, [4Fe-4S] [UniProt:P19414 "Catalyzes the isomerization of citrate to isocitrate via cis-"].
+- Mitochondrial aconitase, EC 4.2.1.3, [4Fe-4S] [source: file:yeast/ACO1/ACO1-uniprot.txt "Catalyzes the isomerization of citrate to isocitrate via cis-"].
 - Cloned by complementing glu1-1; deletion gives glutamate auxotrophy [PMID:1972545 "Disruption of the gene by deletion-insertion led to glutamate auxotrophy."].
 - Small cytosolic pool serves glyoxylate shunt [PMID:15975908 "the glyoxylate shunt in the cytosol and the TCA cycle in mitochondria"].
 - Minor homocitrate-dehydratase contribution to lysine synthesis; ACO2 is the main enzyme [PMID:23106124 "Aco1p mainly serves for the citric acid cycle with minor contribution to lysine biosynthesis"].

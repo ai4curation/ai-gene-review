@@ -85,9 +85,7 @@
   proteins for sorting."]. In clathrin mutants Vps10 is rerouted via the plasma membrane
   [PMID:12475953].
 - Retrieval from the PVC: needs the cytoplasmic tail [PMID:8534908, PMID:8636229 (YSSL
-  signal)], retromer [PMID:9105038; PMID:9700157 "Disruption of VPS29, VPS30, or VPS35
-  resulted in almost complete mislocalization of the Vps10 receptor to the vacuole, causing
-  CPY to be secreted from the cell."]. Retrieval also from the vacuole membrane, with
+  signal)], retromer [source: PMID:9700157 "Disruption of VPS29, VPS30, or VPS35 resulted in almost complete mislocalization of the Vps10 receptor to the vacuole, causing CPY to be secreted from the cell."] (PMID:9105038). Retrieval also from the vacuole membrane, with
   retromer, Vps1 and Ypt7 [PMID:25512334].
 - Cargo recognition by retromer: allele-specific suppression between Vps35 and the Vps10
   tail (Q1499L suppresses vps35-105) [PMID:11038177 "The allele-specific suppression data

@@ -36,9 +36,8 @@ For each reference, structure your findings as follows:
   title: [Full paper title]
   findings:
     - statement: [Concise statement of the finding]
-      supporting_text: [Direct quote or close paraphrase from the paper]
+      supporting_text: [Exact quote copied from the cached paper; omit if none supports the statement]
       reference_section_type: [ABSTRACT|INTRODUCTION|RESULTS|DISCUSSION|METHODS]
-      full_text_unavailable: [true if only abstract available (or paper unavailable), false otherwise]
 ```
 
 ## Quality Guidelines
@@ -50,7 +49,9 @@ For each reference, structure your findings as follows:
    - Free from speculation beyond what the paper states
 
 2. **Supporting Text Requirements**:
-   - Must be a direct quote or very close paraphrase
+   - Copy it word for word from `publications/PMID_xxxx.md`; validation rejects a paraphrase or a summary
+   - Join separate passages with ` ... `; do not reword to join them
+   - If nothing in the cached text supports the statement, leave `supporting_text` out
    - Should be the most relevant excerpt that supports the statement
    - Include enough context to be meaningful
    - Indicate the section where the text was found
@@ -62,7 +63,7 @@ For each reference, structure your findings as follows:
 
 4. **Handling Missing Information**:
    - If a publication file cannot be found, note: "Publication not available in cache"
-   - If only abstract is available, set `full_text_unavailable: true`
+   - If only the abstract is cached, quote the abstract or leave `supporting_text` out
    - Never fabricate findings or supporting text
    - If no relevant findings exist, state: "No findings directly relevant to gene function"
 
