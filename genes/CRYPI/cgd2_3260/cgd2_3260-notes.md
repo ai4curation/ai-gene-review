@@ -1,0 +1,9 @@
+# CpPGM1A (cgd2_3260)
+
+Nie et al. identify the two adjacent loci individually. The assayed parasites are C. parvum subtype IIaA17G2R1. The locus identifiers connect the observations to the Iowa II records. The study does not identify the experimental isolate as Iowa II. [Primary paper, Figures 1 and 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8781159/)
+
+The paper identifies the C. parvum paralogs by locus and tests them separately. The full-length fusion had an apparent Km of 0.17 mM for glucose 1-phosphate. The activity agrees with the specific InterPro signature, EC 5.4.2.2 and RHEA:23536. Both recombinant enzymes converted glucose 1-phosphate to glucose 6-phosphate in a coupled assay. The coupling enzyme supplies the readout. Its activity was insensitive to Mg variation. [Primary paper, Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8781159/)
+
+TreeGrafter assigned the cytosol from PTN000501328. Isoform-resolved microscopy agrees for sporozoites and shows redistribution toward the cell periphery in intracellular stages. The imported qualifier describes residence. The C. parvum study gives the locus explicitly but does not identify the specimen as Iowa II. Full-length recombinant enzyme turns over glucose 1-phosphate, and native sporozoite protein is cytosolic. The in vitro rate does not establish stage-specific flux or contribution to storage carbohydrate metabolism. [Primary paper, Figures 6–8](https://pmc.ncbi.nlm.nih.gov/articles/PMC8781159/)
+
+Both UniProt records belong to PTHR22573:SF2. In the PANTHER family review the family-root cytosol seeds and the plant plastid exception explain why family membership alone cannot settle the parasite location. The preliminary WGS caution is consistent with the source of the sequence and does not establish a locus error. [Family review](../../../interpro/panther/PTHR22573/PTHR22573-review.yaml)
