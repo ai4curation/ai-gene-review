@@ -30,7 +30,7 @@ So the recommended invocation is not the default. Use:
 
     uv run python filament_baseline.py <PROTEOME> --max-hemes 8 --refine --no-require-signal
 
-which is what the five-proteome table in BASELINE.md was made with.
+which is what the six-proteome table in BASELINE.md was made with.
 
 Usage::
 

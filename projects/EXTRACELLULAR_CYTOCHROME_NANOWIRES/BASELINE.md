@@ -68,7 +68,8 @@ unnecessary did not.
 original sentence here was that "what distinguishes them is where the hemes end up",
 and the out-of-class measurement in [RESULTS.md](RESULTS.md) shows that the hemes end
 up in the *same* place: three independent NrfA structures give a 9.7 Å median
-nearest-neighbour Fe–Fe, inside the 9.1–10.4 Å filament band. A spacing filter would
+nearest-neighbour Fe–Fe, inside the 8.7–10.4 Å filament band — and nearer its middle than
+its edge, once the *Desulfuromonas* filament pulled the lower bound down. A spacing filter would
 keep every nitrite reductase this screen keeps. What does separate them is whether the
 heme chain is continuous *through the subunit interface*, which is a property of the
 assembled polymer rather than of the subunit — so the second stage needs the filament,
@@ -76,7 +77,7 @@ not a monomer model of its subunit.
 
 ## Refining it: two more rules, validated on held-out organisms (2026-11-15)
 
-Run with `--refine`. The 26 survivors above were inspected for features the four
+Run with `--refine`. The 27 survivors above were inspected for features the four
 characterised subunits share and the rest do not, which gave two rules:
 
 1. **Not a lipoprotein** (`--refine`). A lipid-anchored protein is tethered to a
@@ -259,7 +260,7 @@ candidate, and that candidate is the PcECN** — 2,151 proteins to 1.
 Lowering the floor costs about 20% more candidates elsewhere and loses no recall anywhere,
 so **3 is now the default**.
 
-### The five-proteome result
+### The six-proteome result
 
 Recommended setting, `--min-hemes 3 --max-hemes 8 --refine --no-require-signal`:
 
@@ -275,7 +276,9 @@ Recommended setting, `--min-hemes 3 --max-hemes 8 --refine --no-require-signal`:
 **14 / 14 recall**, across two domains of life, at 142–2151× reduction. The
 *D. soudanensis* row was added last, after a third solved filament turned up during the
 geometry work — the bundled antiparallel ECN of PDB `9YUQ` (`A0A0M4DKA8`, which UniProt
-names `omcE`, so an OmcE-family subunit). Neither the rules nor the thresholds were
+names `omcE`). That gene name is not evidence of family, and the checkable signature is
+better: `A0A0M4DKA8` carries `IPR036280`, the same multiheme cytochrome homologous superfamily
+as all five other solved subunits. Neither the rules nor the thresholds were
 touched for it, so it is a clean out-of-sample test, and its candidate set is the
 cleanest of the six: all seven survivors are annotated "putative multiheme cytochrome
 c", with the named-family rule removing five others. The two
@@ -285,6 +288,36 @@ archaeon, and both survive it: all seven proteins the paper considered carry **o
 family rule keeps every one of them; the TM clause does the real work in
 *P. calidifontis*, excluding `A3MW89`, `A3MW94` and `A3MW99`; and the lipoprotein rule
 drops two in *A. veneficus*.
+
+### The 2151× row rests on a gap in UniProt, not on biology
+
+This is the most fragile number on the page and it was presented without the caveat until
+2026-12-30. The *P. calidifontis* funnel is four proteins in the 3–8 motif window, of which
+the TM clause removes three, leaving exactly one — the real subunit. So the whole 2151×
+reduction is that one clause, and `A3MW92` survives it **only because UniProt records no
+transmembrane feature for that entry**. Its cached record carries `SIGNAL 1..20` and
+`CHAIN 21..385` and nothing else.
+
+The paper this project now curates says otherwise: "Notably, PcECN has a predicted C-terminal
+transmembrane domain (residues 361-380), which was not present in our cryo-EM map, suggesting
+it has been proteolytically processed prior to ECN assembly" (PMID:37290436). That is five
+residues from the Phobius call at 356–374 on which
+[`structural_exclusions.yaml`](structural_exclusions.yaml) drops `A3MW89` — two proteins in one
+proteome with a C-terminal TM in nearly the same place, one annotated and one not.
+
+Were UniProt to annotate it, the no-TM count would be 0, the candidate set would be 0 and recall
+would be 0/1: the screen would return **nothing** from a proteome that demonstrably contains an
+ECN, which is the same failure the heme floor produced at `--min-hemes 4`. The biology makes it
+worse rather than better, because the TM is real and is removed before assembly, so the mature
+subunit genuinely has none — the screen reads the precursor, and gets the right answer for the
+wrong reason.
+
+A screen for filament subunits that must exclude transmembrane proteins cannot be applied to
+precursors whose anchors are cleaved during maturation, and this class cleaves them: OmcZ needs
+OzpA, and the same arrangement is reported here. The honest reading of the 2151× row is that it
+is an accident of annotation coverage, and the fix is not a threshold but a feature — the clause
+should test the *mature* chain, which needs the cleavage site, which is exactly what is not
+predictable from sequence alone.
 
 The caveat on the held-out Geobacteraceae still applies and is now explicit in the script:
 their "known members" are CDD `cd21555` homologs — membership in a hand-curated model, not

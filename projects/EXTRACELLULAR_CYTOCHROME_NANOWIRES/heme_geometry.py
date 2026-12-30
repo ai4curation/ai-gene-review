@@ -11,7 +11,7 @@ a common heme arrangement" (PMID:37290436).
 That is checkable from coordinates. For each deposited structure this reads the
 heme-c iron positions and reports the nearest-neighbour Fe-Fe distance distribution.
 If the claim holds, the medians should cluster despite the proteins carrying
-different numbers of hemes. They do: 9.1-10.4 A across five proteins and two domains.
+different numbers of hemes. They do: 8.7-10.4 A across six proteins and two domains.
 
 The claim that matters for classification is a different one, and it fails. A band
 that every member shares is only useful as a filter if non-members fall outside it,
@@ -87,7 +87,7 @@ LABELS = {
 #: inter-chain Fe-Fe is within this factor of the intra-chain spacing. The filaments
 #: measure 1.00 -- the spacing simply does not change at the interface -- and the
 #: closest non-filament measured is 1.10 (the NrfHA complex). Provisional: it rests
-#: on two multi-subunit filament depositions. See RESULTS.md.
+#: on three multi-subunit filament depositions (6EF8, 7LQ5, 9YUQ). See RESULTS.md.
 CONTINUITY_FACTOR = 1.05
 
 CIF_URL = "https://files.rcsb.org/download/{entry}.cif"
@@ -192,6 +192,10 @@ def chain_continuity(sites) -> tuple[float, float, float, int, int] | None:
     1.29-1.40x. So its minimum is filament-like while most modelled chains are not in
     axial contact, which is a property of what the bundle model contains rather than
     evidence against the filament.
+
+    The cross-chain nearest-neighbour fraction is reported for description, not as a
+    test: it overlaps across the class boundary and in one pair inverts (9% for the
+    in-class 9YUQ against 10% for the out-of-class 1OAH), so only the ratio separates.
 
     Treat the per-chain count as indicative only: for 9YUQ it is threshold-sensitive,
     reading 2/16 at a factor of 1.03, 4/16 at 1.05 and 6/16 at 1.07. The minimum

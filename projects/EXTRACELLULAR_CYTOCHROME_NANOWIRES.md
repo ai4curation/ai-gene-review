@@ -111,8 +111,13 @@ files and taking each one's distance to its nearest neighbour
 | 8E5G | AvECN (`F2KMU8`), archaeal | 4 | 9.4 Å |
 | 9YUQ | DsECN (`A0A0M4DKA8`), bundled | 4 | 8.7 Å |
 
-Six proteins, four six and eight hemes, two domains of life, no sequence or fold
-similarity, and the medians fall in a band about 1.7 Å wide. The two independent OmcZ
+Six proteins, four six and eight hemes, two domains of life, differing folds, and the
+medians fall in a band about 1.7 Å wide. "No sequence or fold similarity" is how an earlier
+revision put it and it was too strong: every one of the six carries InterPro `IPR036280`, a
+multiheme cytochrome *homologous* superfamily, and the discovering authors relate AvECN to the
+c552 family by profile-profile HMM search, concluding "that at least some ECNs have evolved from
+non-filamentous multi-heme cytochrome proteins". What the structural searches failed to find is a
+structural homolog; common ancestry is not excluded and is in part asserted. The two independent OmcZ
 depositions agree to 0.2 Å, which is the control showing the spread between proteins is
 not deposition noise. The two archaeal filaments were measured after the bacterial band
 was fixed and land inside it, so they are an out-of-sample confirmation rather than part
@@ -307,7 +312,14 @@ gave a mechanistic rule, *not a lipoprotein* (a lipid-anchored protein is tether
 not a free polymer subunit), and a classification rule, *no named InterPro family*
 (the characterised subunits carry only superfamilies and structural domains, while
 the false positives are already classified as Cytochrome c552, Octaheme c-type
-cytochrome and the like). Fitting two rules to four positives is an obvious way to
+cytochrome and the like). That second rule has an awkwardness worth stating, found when the
+archaeal reviews were curated: the paper derives AvECN itself from the **c552 family**, by
+profile-profile HMM search and by superposing its helices on the c552 N-terminal domain. So the
+rule excludes candidates for belonging to a family that at least one true positive is argued to
+descend from, and it works only because InterPro has not placed the filament subunits in it. That
+is the same annotation-coverage dependence as the transmembrane clause in
+[BASELINE.md](EXTRACELLULAR_CYTOCHROME_NANOWIRES/BASELINE.md), and it is the clearest reason to
+keep calling this the weakest of the two rules. Fitting two rules to four positives is an obvious way to
 fool yourself, so they were tested on two Geobacteraceae not used to derive them:
 
 | Proteome | base 4–8 | refined | known members kept |

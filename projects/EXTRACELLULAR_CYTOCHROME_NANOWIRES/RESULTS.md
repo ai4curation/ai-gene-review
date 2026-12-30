@@ -32,9 +32,12 @@ classifier would have to key on.
 | 8E5G | AvECN (`F2KMU8`), *A. veneficus* | 4 | 1 | **9.4 Å** | 9.4 | 9.4 |
 | 9YUQ | DsECN (`A0A0M4DKA8`), *D. soudanensis*, 16-chain bundle | 4 | 16 | **8.7 Å** | 7.8 | 11.9 |
 
-Across six proteins carrying four, six and eight hemes, from two domains of life,
-with no sequence or fold similarity between them, the median nearest-neighbour Fe–Fe
-distance falls in a band about 1.7 Å wide, **8.7–10.4 Å**. The band widened when the
+Across six proteins carrying four, six and eight hemes, from two domains of life, whose
+folds differ, the median nearest-neighbour Fe–Fe
+distance falls in a band about 1.7 Å wide, **8.7–10.4 Å**. (An earlier revision said "no
+sequence or fold similarity", which overstates it: all six carry `IPR036280`, a *homologous*
+superfamily, and PMID:37290436 relates AvECN to the c552 family by profile-profile search. The
+failed searches were structural.) The band widened when the
 *Desulfuromonas* filament was added: it is the tightest-packed member measured, 0.4 Å
 below the previous lower edge, which moves NrfA's 9.7 Å from just inside the band to
 near its middle. The two independent OmcZ
@@ -165,7 +168,7 @@ monomer prediction cannot carry.
 - **7LQ5 includes inter-subunit neighbours** because the deposition has three chains,
   which is why its spread is the tightest. That is the physiologically relevant case
   for a polymer, and the single-chain rows understate how regular the real filament is.
-- **Seven in-class depositions is still not a survey**, though it is no longer one
+- **Eight in-class depositions is still not a survey**, though it is no longer one
   genus: the two archaeal filaments were measured after the bacterial band was fixed
   and fall inside it, which is a real out-of-sample confirmation of the published
   claim.
@@ -200,9 +203,18 @@ band. A spacing filter would keep every nitrite reductase the sequence stage kee
 which is to say it would add nothing where it is needed.
 
 What survives is narrower and more demanding. The discriminating feature is that the
-heme chain is **continuous through the subunit interface** — spacing unchanged across
-it, and a measurable fraction of hemes whose nearest neighbour is in the neighbouring
-subunit. That is a property of the assembled polymer. The practical consequence for
+heme chain is **continuous through the subunit interface**: the closest inter-chain Fe–Fe
+is unchanged from the intra-chain spacing, a ratio of 1.00× in class against ≥1.10× out of
+it. That is a property of the assembled polymer.
+
+**Only that ratio discriminates.** `chain_continuity()` also reports the fraction of hemes
+whose nearest neighbour lies in another chain, and an earlier revision of this page stated
+the discriminator as a conjunction of the two. It is not: that fraction overlaps across the
+boundary and in one pair inverts, 9% for the in-class `9YUQ` filament against 10% for the
+out-of-class `1OAH` dimer, with the in-class values running 29%, 17%, 9% and the out-of-class
+10%, 0%, 0%, 0%, 0%. It is kept in the output because it describes how much of a deposition is
+in axial register, which is worth seeing, but it is a description and not a test, and nothing
+here rests on it. The practical consequence for
 this project is that the structural stage cannot be a monomer-structure lookup: it
 needs the filament, either from a deposition or from a polymer prediction, and
 AlphaFold DB supplies neither. Until that is solved the honest position is that the
