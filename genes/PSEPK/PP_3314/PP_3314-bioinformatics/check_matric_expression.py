@@ -2,7 +2,7 @@
 import csv
 import gzip
 from io import StringIO
-from statistics import mean
+from statistics import mean, stdev
 from urllib.request import urlopen
 
 
@@ -34,16 +34,21 @@ def summarize():
         raise ValueError("Platform and matrix must identify the same PP_3314 spots")
     groups = ["Control at -0.5 kPa C", "4 hr at -0.4 MPa P", "24 hr at -0.4 MPa P",
               "72 hr at -0.4 MPa P"]
-    averages = []
+    control_mean = None
     print("Spot IDs and probe names:", ", ".join(f"{k} ({v})" for k, v in spots.items()))
-    print("Group\tSamples\tMean signal\tDifference from control")
+    print("Group\tSamples\tMean signal\tSample SD\tDifference from control\tArray signals")
     for group in groups:
         columns = [key for key, label in labels.items() if label.startswith(group)]
-        if not columns:
-            raise ValueError(f"Missing samples for {group}")
-        # Each array is a biological sample. Average the spots within each array first.
-        averages.append(mean(mean(float(r[col]) for r in signals.values()) for col in columns))
-        print(f"{group}\t{len(columns)}\t{averages[-1]:.3f}\t{averages[-1]-averages[0]:.3f}")
+        if len(columns) < 2:
+            raise ValueError(f"At least two arrays are needed for a sample SD in {group}")
+        # Average the spots within each biological sample before comparing arrays.
+        per_array = {col: mean(float(row[col]) for row in signals.values()) for col in columns}
+        group_mean = mean(per_array.values())
+        if control_mean is None:
+            control_mean = group_mean
+        array_values = ", ".join(f"{col}={value:.3f}" for col, value in per_array.items())
+        print(f"{group}\t{len(columns)}\t{group_mean:.3f}\t{stdev(per_array.values()):.3f}"
+              f"\t{group_mean - control_mean:.3f}\t{array_values}")
 
 
 if __name__ == "__main__":
