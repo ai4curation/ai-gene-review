@@ -1,9 +1,11 @@
 ---
 title: "Cuproptosis (Copper-Dependent Cell Death) Project"
-maturity: SCOPING
+maturity: MATURE
+description: Copper-induced regulated cell death; all 17 selected human genes reviewed, with a pathway summary and an ontology-gap assessment of GO:0160119.
 tags: [BIOLOGY_DOMAIN]
 species: [human]
-genes: [DLD, DLAT, PDHA1, PDHB, ATP7B, GLS, GCSH]
+autolink_exclude: [CTR1]
+genes: [FDX1, FDX2, LIAS, LIPT1, LIPT2, DLD, DLAT, PDHA1, PDHB, GCSH, SLC31A1, ATOX1, ATP7A, ATP7B, MTF1, GLS, CDKN2A]
 manifest:
   slides:
     - href: CUPROPTOSIS/slides/CUPROPTOSIS-slides.html
@@ -18,19 +20,24 @@ index_group: CROSS_CUTTING
 
 **Bottom line:** cuproptosis is a form of regulated cell death, defined in 2022,
 in which copper reduced by the ferredoxin FDX1 binds lipoylated TCA-cycle
-enzymes such as DLAT and makes them aggregate. Scoped, not yet started as a
-review campaign: this page selects 17 human genes in three priority tiers
-(copper handling, the FDX1 trigger, the lipoylation machinery and its
-lipoylated targets, and regulators), and a draft
+enzymes such as DLAT and makes them aggregate. **All 17 selected human genes are
+now reviewed** (793 annotation rows), together with a draft
 [cuproptosis module](../modules/cuproptosis.html) grounded in the GO term
-`GO:0160119` cuproptosis was built alongside it. We chose it because the
-pathway is young, so its GO annotations are likely incomplete, and it pairs
-with the Ferroptosis project as a second metal-dependent death pathway. Seven
-of the 17 genes (DLD, DLAT, PDHA1, PDHB, ATP7B, GLS, GCSH) already have
-reviewed annotations from other work (no pending rows, though DLD, DLAT, PDHA1,
-PDHB and GLS are still flagged `status: INITIALIZED`), none of which mentions
-cuproptosis. Of the other ten, LIPT1 has been fetched but not reviewed and nine
-have no gene folder yet.
+`GO:0160119` cuproptosis, a
+[pathway summary](CUPROPTOSIS/CUPROPTOSIS-pathway.md) and an
+[ontology-gap assessment](CUPROPTOSIS/CUPROPTOSIS-ontology-gaps.md). We chose the
+pathway because it is young, so its GO annotations are likely incomplete, and it
+pairs with the Ferroptosis project as a second metal-dependent death pathway.
+
+The headline curation result is that **almost none of these genes performs
+cuproptosis**: copper does the chemistry, the lipoylation machinery builds the
+moiety it attacks, and the lipoylated enzymes are what is attacked, so the
+CRISPR-screen resistance hits show necessity rather than participation. Exactly
+one cuproptosis annotation came out of the cohort — a `NEW` IMP row on
+`GO:7770152` negative regulation of cuproptosis for MTF1, which sets the
+threshold through metallothionein-mediated copper buffering. `GO:0160119` and
+both of its regulation children have **zero annotations anywhere in GOA** (checked
+2026-12-30), so that row would be the branch's first.
 
 ## Overview
 
@@ -137,9 +144,10 @@ The lipoic acid post-translational modification on TCA-cycle E2 enzymes is the
    PMID:35298263; erratum PMID:36356160) — genome-wide CRISPR screens identified
    FDX1 and the lipoylation pathway; showed copper binds lipoylated DLAT causing
    aggregation and Fe–S cluster protein loss.
-3. **Mechanistic/therapeutic syntheses** (e.g. Tang, Chen & Kang, *Mol Cell*
-   2022, PMID:35594843) — placed cuproptosis among regulated-cell-death pathways
-   and outlined cancer-therapy implications.
+3. **Mechanistic/therapeutic syntheses** (Cobine & Brady, *Mol Cell* 2022,
+   PMID:35594843; Tang, Chen & Kroemer, *Cell Res* 2022, PMID:35354936, which is
+   the second xref on the `GO:0160119` definition) — placed cuproptosis among
+   regulated-cell-death pathways and outlined cancer-therapy implications.
 
 ## Disease and Therapeutic Relevance
 
@@ -154,28 +162,81 @@ The lipoic acid post-translational modification on TCA-cycle E2 enzymes is the
 
 ## Curation Focus / Open Questions
 
-- Is there (or should there be) a GO biological-process term for cuproptosis,
-  analogous to GO:0097707 *ferroptosis*? Scope the ontology gap.
-- Are FDX1's two roles (Cu²⁺ reduction vs. promoting protein lipoylation)
-  captured by distinct, appropriately specific MF/BP terms, or over-/under-annotated?
-- DLAT: distinguish its canonical acetyltransferase MF from its
-  cuproptosis-effector behavior (copper-induced aggregation) — the latter is a
-  process role, not a new MF.
-- Watch for over-annotation of every lipoylation/TCA gene with a generic
-  "cell death" process term where the experimental support is indirect.
+Resolved by the [ontology-gap assessment](CUPROPTOSIS/CUPROPTOSIS-ontology-gaps.md):
+
+- *Is there (or should there be) a GO term for cuproptosis?* — Yes, since
+  2023-11-01: `GO:0160119` cuproptosis plus `GO:7770152`/`GO:7770153` for negative
+  and positive regulation. The gap is in annotation, not in the ontology: all
+  three have zero annotations in GOA. (`GO:7770152`/`GO:7770153` are not yet in
+  OLS or in `cache/go/terms.csv`, so authored ids in this branch must be checked
+  against QuickGO by hand.)
+- *Are FDX1's roles captured by appropriate terms?* — Partly. The P450 shuttle and
+  the lipoylation role are both curated as `GO:0009055` electron transfer activity
+  in context. The Cu(II)→Cu(I) activity has **no usable MF**: `GO:0008823` cupric
+  reductase (NADH) activity names an NAD(P)-dependent reaction, so it is the wrong
+  reaction rather than a broader one. This is the project's one genuine ontology
+  request.
+- *DLAT's canonical MF vs. its effector behaviour* — kept separate. DLAT retains
+  `GO:0004742`; the copper-induced oligomerization is the execution step of
+  `GO:0160119` at the process level, and no MF for it is wanted (the protein is
+  the substrate of the chemistry, not its catalyst).
+- *Over-annotation watch* — nothing to report: no lipoylation or TCA gene in the
+  cohort carries a generic cell-death process term on indirect support, and the
+  empty GOA branch means it has not happened upstream either. Worth re-checking as
+  the branch fills.
+
+Still open:
+
+- Whether the ACSL4 precedent in the ferroptosis branch (a substrate-building
+  enzyme annotated to *positive regulation of ferroptosis*) licenses `GO:7770153`
+  on FDX1 and/or the lipoylation enzymes. Needs a maintainer decision; screen
+  resistance alone does not establish a regulatory relationship.
+- FDX1 has a curated core function `directly_involved_in` `GO:0009249` protein
+  lipoylation, but no GOA row and no `NEW` row proposing one.
 
 ## Key References
 
 - Tsvetkov P et al. (2019) *Nat Chem Biol* — FDX1/elesclomol (PMID:31133756)
 - Tsvetkov P et al. (2022) *Science* — Cuproptosis definition (PMID:35298263; erratum PMID:36356160)
-- Tang D, Chen X, Kang R (2022) *Mol Cell* — Mechanisms review (PMID:35594843)
+- Cobine PA, Brady DC (2022) *Mol Cell* — Mechanisms review (PMID:35594843)
+- Tang D, Chen X, Kroemer G (2022) *Cell Res* — Mechanism synthesis; second xref on the `GO:0160119` definition (PMID:35354936)
 
 ## Project Status
 
-- [ ] Gene folder setup (`just fetch-gene human <GENE>`) — done for the reviewed
-  genes below; FDX1, LIAS, SLC31A1, ATP7A, ATOX1, MTF1, LIPT2, CDKN2A and FDX2 still
-  need folders (LIPT1 has only a UniProt record)
-- [ ] Priority 1 genes reviewed (4/7: DLD, DLAT, PDHA1, PDHB; FDX1, LIAS, LIPT1 pending)
-- [ ] Priority 2 genes reviewed (2/6: GLS, ATP7B; SLC31A1, ATP7A, ATOX1, MTF1 pending)
-- [ ] Priority 3 genes reviewed (1/4: GCSH; LIPT2, CDKN2A, FDX2 pending)
-- [ ] Pathway summary + ontology-gap assessment
+- [x] Gene folder setup (`just fetch-gene human <GENE>`) — all 17 genes
+- [x] Priority 1 genes reviewed (7/7: FDX1, LIAS, LIPT1, DLD, DLAT, PDHA1, PDHB)
+- [x] Priority 2 genes reviewed (6/6: SLC31A1, ATP7A, ATP7B, ATOX1, MTF1, GLS)
+- [x] Priority 3 genes reviewed (4/4: LIPT2, GCSH, CDKN2A, FDX2)
+- [x] [Pathway summary](CUPROPTOSIS/CUPROPTOSIS-pathway.md) +
+  [ontology-gap assessment](CUPROPTOSIS/CUPROPTOSIS-ontology-gaps.md)
+- [ ] File the `GO:0008823`-adjacent cupric-reductase term request, plus the LIPT1
+  and GCSH lipoylation-branch requests already drafted in those reviews
+- [ ] Maintainer decision on `GO:7770153` for FDX1 / the lipoylation enzymes
+- [ ] Add the missing FDX1 `GO:0009249` protein lipoylation row
+- [ ] Promote `modules/cuproptosis.yaml` out of `DRAFT`
+
+### Reviewed annotation rows by gene
+
+| Gene | UniProt | Rows | Review status |
+|------|---------|------|---------------|
+| FDX1 | P10109 | 25 | COMPLETE |
+| LIAS | O43766 | 21 | COMPLETE |
+| LIPT1 | Q9Y234 | 25 | COMPLETE |
+| LIPT2 | A6NK58 | 14 | COMPLETE |
+| DLD | P09622 | 89 | COMPLETE |
+| DLAT | P10515 | 45 | COMPLETE |
+| PDHA1 | P08559 | 40 | COMPLETE |
+| PDHB | P11177 | 33 | COMPLETE |
+| GCSH | P23434 | 29 | COMPLETE |
+| SLC31A1 | O15431 | 77 | COMPLETE |
+| ATOX1 | O00244 | 36 | COMPLETE |
+| ATP7A | Q04656 | 116 | COMPLETE |
+| ATP7B | P35670 | 62 | COMPLETE |
+| MTF1 | Q14872 | 34 | COMPLETE |
+| GLS | O94925 | 36 | COMPLETE |
+| CDKN2A | P42771 | 79 | DRAFT |
+| FDX2 | Q6P4F2 | 32 | COMPLETE |
+
+No pending rows remain in any of the 17 reviews. Totals across the 793 rows: 436
+ACCEPT, 120 KEEP_AS_NON_CORE, 101 REMOVE, 81 MODIFY, 23 MARK_AS_OVER_ANNOTATED,
+19 TOO_GENERAL, 7 NEW, 6 UNDECIDED.
