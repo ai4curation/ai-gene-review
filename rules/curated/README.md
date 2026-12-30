@@ -21,7 +21,6 @@ auditable record, and names the external source it replaces.
 | [CR-0012](CR-0012.yaml) | GO:0009085 L-lysine biosynthetic process | (IPR012080 OR IPR011534) AND NOT Fungi | interpro2go IPR012080, IPR011534 | PROPOSED |
 | [CR-0013](CR-0013.yaml) | GO:0003755 peptidyl-prolyl cis-trans isomerase activity, GO:0000413 protein peptidyl-prolyl isomerization | IPR002130 AND NOT IPR035538 AND NOT IPR029488 | interpro2go IPR002130 | PROPOSED |
 | [CR-0014](CR-0014.yaml) | GO:0008083 growth factor activity | IPR001839 AND NOT IPR003942 | interpro2go IPR001839 | PROPOSED |
-| [CR-0015](CR-0015.yaml) | GO:0005576 extracellular region | IPR018244 AND NOT IPR034113 | interpro2go IPR018244 | PROPOSED |
 
 ## Semantics
 
