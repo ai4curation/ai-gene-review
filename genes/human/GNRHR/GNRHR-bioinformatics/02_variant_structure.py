@@ -303,7 +303,7 @@ lit = yaml.safe_load(open(HERE / "variants_literature.yaml"))
 for v in lit:
     mm = re.match(r"([A-Z])(\d+)([A-Z])$", v["variant"])
     add(int(mm.group(2)), mm.group(1), mm.group(3), lit_class=v["reported_class"],
-        lit_mechanism=v.get("reported_mechanism"), lit_pmid=v["pmid"], lit_mechanism_pmid=v.get("mechanism_pmid"))
+        lit_mechanism=v.get("reported_mechanism"), lit_pmid=int(v["reference_id"].removeprefix("PMID:")), lit_mechanism_pmid=v.get("mechanism_pmid"))
 bad = [k for k, v in variants.items() if not v["ref_matches_canonical"]]
 if bad:
     sys.exit(f"reference residue does not match canonical sequence for: {bad}")
