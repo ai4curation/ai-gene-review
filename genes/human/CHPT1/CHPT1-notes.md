@@ -36,10 +36,10 @@ specificity hCEPT1. [source: PMID:10893425 "codes for a cholinephosphotransferas
 identity and differ by a single residue within the CDP-alcohol phosphotransferase
 catalytic motif. The two enzymes also differ in diradylglycerol specificity, including
 their capacity to synthesize platelet-activating factor (PAF) and PAF precursor.
-[source: PMID:10893425 "revealed differences in diradylglycerol specificities including their capacity to synthesize platelet-activating factor and platelet-activating factor precursor."] (PMID:10893425:)
+[source: PMID:10893425 "revealed differences in diradylglycerol specificities including their capacity to synthesize platelet-activating factor and platelet-activating factor precursor."]
 
 Notably, in the same paper, only hCEPT1-derived activity (not hCPT1) complemented the
-yeast CPT1 gene in its SEC14 interaction and affected cell growth: [source: PMID:10893425 "only hCEPT1-derived activity was able to complement the yeast CPT1 gene in its interaction with SEC14 and affect cell growth."] (PMID:10893425:). This is relevant to the
+yeast CPT1 gene in its SEC14 interaction and affected cell growth: [source: PMID:10893425 "only hCEPT1-derived activity was able to complement the yeast CPT1 gene in its interaction with SEC14 and affect cell growth."]. This is relevant to the
 NAS `regulation of cell growth` (GO:0001558) annotation attributed to this paper (see
 below): the growth effect in that study was a property of the paralog CEPT1, not CPT1,
 so a growth-regulation role is not established for CHPT1 by this reference.
@@ -48,7 +48,7 @@ so a growth-regulation role is not established for CHPT1 by this reference.
 
 "The major sites of cellular phospholipid synthesis..." (PMID:12221122) (Henneberry, Wright & McMaster 2002) localized CPT1 to the **Golgi** by immunofluorescence
 (brefeldin A relocalized CPT1 but not CEPT1) plus co-immunofluorescence and subcellular
-fractionation: [source: PMID:12221122 "brefeldin A treatment relocalizes CPT1, but not CEPT1, implying CPT1 is found in the Golgi"] (PMID:12221122:) and [source: PMID:12221122 "confirmed that CPT1 was found in the Golgi and CEPT1 was found in both the endoplasmic reticulum and nuclear membranes."] (PMID:12221122:). UniProt SUBCELLULAR LOCATION: "Golgi apparatus membrane ... Multi-pass
+fractionation: [source: PMID:12221122 "brefeldin A treatment relocalizes CPT1, but not CEPT1, implying CPT1 is found in the Golgi"] and [source: PMID:12221122 "confirmed that CPT1 was found in the Golgi and CEPT1 was found in both the endoplasmic reticulum and nuclear membranes."]. UniProt SUBCELLULAR LOCATION: "Golgi apparatus membrane ... Multi-pass
 membrane protein." [file:human/CHPT1/CHPT1-uniprot.txt]. Reactome R-HSA-1482973 places
 the reaction "at the Golgi membrane."
 
@@ -80,7 +80,7 @@ paper reports differences in the capacity of hCPT1 vs hCEPT1 to synthesize PAF a
 precursor, i.e. hCPT1 can contribute PAF/PAF-precursor-synthesizing cholinephospho-
 transferase activity in vitro. This is a genuine, experimentally supported but
 secondary/minor activity (the enzyme's core role is bulk PC synthesis), so kept as
-non-core. [source: PMID:10893425 "their capacity to synthesize platelet-activating factor and platelet-activating factor precursor."] (PMID:10893425:)
+non-core. [source: PMID:10893425 "their capacity to synthesize platelet-activating factor and platelet-activating factor precursor."]
 
 ## Tissue expression (UniProt / PMID:12359261)
 
