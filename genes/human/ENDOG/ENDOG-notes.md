@@ -26,7 +26,7 @@ The best direct human and mammalian process evidence splits into three branches:
 - **Starvation autophagy.** Wang et al. showed that starvation-released, GSK3beta-
   phosphorylated ENDOG binds YWHAG/14-3-3gamma, freeing TSC2 and VPS34 from YWHAG to
   suppress mTORC1 and initiate autophagy; they also support an endonuclease-dependent
-  DNA damage-response branch of the same autophagy phenotype [source: PMID:33473107 "mTOR pathway suppression and autophagy initiation"] (Endonuclease G promotes autophagy by suppressing mTOR signaling and activating the DNA damage response) [PMID:33473107; not found word for word in our copy: enhances its interaction with 14-3-3].
+  DNA damage-response branch of the same autophagy phenotype [source: PMID:33473107 "mTOR pathway suppression and autophagy initiation"] (Endonuclease G promotes autophagy by suppressing mTOR signaling and activating the DNA damage response) [source: PMID:33473107 "GSK-3β is a likely kinase for the phosphorylation of ENDOG, which enhances the interaction between ENDOG with 14-3-3γ."].
 
 The inherited apoptotic DNA-fragmentation row is plausible and should stay specific:
 ENDOG can itself cleave DNA after mitochondrial release, so `GO:0006309 apoptotic DNA

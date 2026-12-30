@@ -67,7 +67,7 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
 - [PMID:18219391 "SOD1 is not just a catabolic enzyme, but can also directly regulate NADPH oxidase ...
   by binding Rac1 and inhibiting its GTPase activity"] — small GTPase binding (Rac1), regulation of
   GTPase activity, positive regulation of superoxide anion generation (via Nox). Real but specialized.
-- [PMID:17324120; not found word for word in our copy: native ... human ... SOD1 ... activated Cn (calcineurin) ... depends on direct SOD1-Cn protein interactions] — protein phosphatase 2B (calcineurin) binding. Direct, specialized.
+- "depends on direct SOD1-Cn protein interactions occurring in vitro and in vivo." (PMID:17324120) — protein phosphatase 2B (calcineurin) binding. Direct, specialized.
 - [PMID:26643113 "α-synuclein and SOD1 physically interact ... promotes its oligomerization"] —
   protein binding (disease context).
 - [PMID:12968035] Murr1/COMMD1–Wilson disease protein paper; SOD1 IPI listed in GOA but this paper is

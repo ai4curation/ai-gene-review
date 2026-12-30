@@ -16,7 +16,7 @@ phosphodegrons:
   depletion gives excessive Wnt signalling, and gut ablation gives massive Wnt activation with a p53-dependent
   DNA-damage/senescence response [PMID:21331045].
 - **DEPTOR.** With mTOR, generates the BTRC degron; destroying DEPTOR amplifies mTORC1
-  [PMID:22017877; not found word for word in our copy: SCF\u03b2TrCP mediates the mTOR- and CK1\u03b1-dependent degradation of DEPTOR], [PMID:22017875].
+  [source: PMID:22017877 "SCFβTrCP mediates the mTOR- and CK1α-dependent degradation of DEPTOR."], [PMID:22017875].
 - **dMyc, MDM2, MDMX.** The same chemistry [PMID:19364825].
 
 Scaffold-directed pools do the rest: the SACK1/FAM83 DUF1669 domain anchors CK1 isoforms [PMID:29789297], giving the

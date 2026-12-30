@@ -19,7 +19,7 @@
 - UniProt also annotates Golgi apparatus membrane (by similarity, type II membrane protein) — typical for GT31 family. Note PMID:23453667 discusses that O-mannosylation occurs in the ER and that some GalNAc transferases can be ER-located, "which appears to be the case for B3GALNT2." So ER is the experimentally supported compartment for the alpha-DG function; Golgi membrane is the family-default/IBA location.
 
 ## Disease
-- Biallelic loss-of-function/missense mutations cause muscular dystrophy-dystroglycanopathy congenital with brain and eye anomalies, type A11 (MDDGA11; MIM:615181), spectrum from severe Walker-Warburg syndrome to milder MEB/FCMD-like. A secondary congenital disorder of glycosylation (CDG) / dystroglycanopathy. [PMID:23453667; not found word for word in our copy: mutations in B3GALNT2 can cause dystroglycanopathy with muscle and brain involvement.]
+- Biallelic loss-of-function/missense mutations cause muscular dystrophy-dystroglycanopathy congenital with brain and eye anomalies, type A11 (MDDGA11; MIM:615181), spectrum from severe Walker-Warburg syndrome to milder MEB/FCMD-like. A secondary congenital disorder of glycosylation (CDG) / dystroglycanopathy. [source: PMID:23453667 "B3GALNT2 mutations can cause dystroglycanopathy with muscle and brain involvement."]
 - Mechanism: hypoglycosylation of alpha-DG -> reduced laminin/ECM binding. Zebrafish b3galnt2 knockdown recapitulates muscle + brain phenotype and reduced functional alpha-DG glycosylation. [PMID:23453667]
 
 ## Interactions

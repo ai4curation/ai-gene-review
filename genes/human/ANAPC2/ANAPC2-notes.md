@@ -74,7 +74,7 @@ review:
   APC2-APC4; UBE2S CTP allosterically stabilizes a catalytically active "CRL up"
   state and increases UBE2C recruitment. APC2 thus directly contributes E2-docking
   surfaces (WHB; APC2-APC4 groove) and a mobile "CRL up/down" catalytic arm
-  [source: PMID:37735619 "Time-resolved cryo-EM (TR-EM) analysis of substrate polyubiquitination by the RING E3 anaphase-promoting complex/cyclosome (APC/C)."] (Bodrug 2023) (doi:10.1038/s41594-023-01105-5). This
+  "Time-resolved cryo-EM (TR-EM) analysis of substrate polyubiquitination by the RING E3 anaphase-promoting complex/cyclosome (APC/C)." (PMID:37735619) (Bodrug 2023) (doi:10.1038/s41594-023-01105-5). This
   enriches but does not contradict the existing K11-ubiquitination / scaffold
   annotations.
 

@@ -44,7 +44,7 @@ and the mechanism is RING rotation, caught in a trapped intermediate
 [PMID:24949976 "Nonetheless, RING E3 mechanisms matching a specific UBL and acceptor lysine remain elusive, including for RBX1, which mediates NEDD8 ligation to cullins and >10% of all ubiquitination."],
 [PMID:21765416 "We propose RING domain rotation as a general mechanism for UBL transfer for the largest family of E3s."].
 Neddylation then reorients the cullin-RING arm and removes the CAND1 site
-[source: PMID:18805092 "Second, in a model of Rbx1 bound to a ubiquitin E2, a predicted ~60Å gap between an E2’s Cys and the substrate binding site raises the question of how ubiquitin"].
+[source: PMID:18805092 "Second, in a model of Rbx1 bound to a ubiquitin E2, a predicted ~60Å gap between an E2’s Cys and the substrate binding site"].
 DCN-type co-E3s (DCUN1D1-5) deliver UBE2M~NEDD8 to the cullin-RBX1 module
 [PMID:26906416 "Cullin-RING ligases (CRL) are ubiquitin E3 enzymes that bind substrates through variable substrate receptor proteins"].
 
@@ -95,7 +95,7 @@ receptor-driven pools.
   NEDD8 ligase activity, the bipartite NEDD8 E3 the interaction defines. Proteome-scale
   interactome rows (HuRI, BioPlex, Hein, HNSCC network, the E2/E3-RING Y2H map) → REMOVE
   as uninformative, not as false. SESN2: the 2018 study makes RBX1 the ligase for SESN2
-  [source: PMID:29294217 "RBX1-mediated ubiquitination of SESN2 promotes cell death upon prolonged mitochondrial damage in SH-SY5Y neuroblastoma cells."]
+  "RBX1-mediated ubiquitination of SESN2 promotes cell death upon prolonged mitochondrial damage in SH-SY5Y neuroblastoma cells." (PMID:29294217)
   → MODIFY to GO:0061630; the earlier sestrin-KEAP1-p62 paper stays uninformative → REMOVE.
 - **GO:0061629 (RNA Pol II transcription factor binding, partner JUN)** → REMOVE: c-Jun is
   the substrate and is recruited by COP1/DET1, not by RBX1

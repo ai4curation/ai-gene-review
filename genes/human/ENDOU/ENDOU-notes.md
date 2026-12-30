@@ -7,9 +7,9 @@ ENDOU (Endonuclease, Poly(U) specific) encodes a uridylate-specific endoribonucl
 
 ### Endoribonuclease Activity
 - **Primary function**: Uridylate-specific endoribonuclease that cleaves single-stranded RNA at uridine-rich sequences [PMID:18936097 "The tumor marker human placental protein 11 is an endoribonuclease"]
-- **Substrate specificity**: Preferentially cleaves at UU or GU dinucleotides [PMID:18936097; not found word for word in our copy: cleaves single stranded RNA harboring U-rich sequences]
+- **Substrate specificity**: Preferentially cleaves at UU or GU dinucleotides [source: PMID:18936097 "cleaves single stranded RNA in a Mn(2+)-dependent manner at uridylates, to produce molecules with 2',3'-cyclic phosphate ends."]
 - **Metal cofactor requirement**: Mn²⁺-dependent activity, unlike classical RNase A [source: file:human/ENDOU/ENDOU-deep-research.md "Mn²⁺-dependent RNA cleavage at uridines"] (PMID:18936097)
-- **Cleavage products**: Generates 2′,3′-cyclic phosphate termini on cleaved RNA fragments [PMID:18936097; not found word for word in our copy: producing cyclic phosphate ends]
+- **Cleavage products**: Generates 2′,3′-cyclic phosphate termini on cleaved RNA fragments [source: PMID:18936097 "to produce molecules with 2',3'-cyclic phosphate ends."]
 
 ### Catalytic Mechanism
 - **Active site**: Contains a conserved His–His–Lys catalytic triad similar to RNase A
