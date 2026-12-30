@@ -12,7 +12,11 @@ PMID:26157485 — “KIAA1549L is preferentially expressed in the human cerebral
 
 ## Human Protein Atlas
 
-The gene-level ICC/IF grade is Approved. Both HPA010132 and HPA051594 detect nucleoplasm in U-251MG and U2OS; HPA010132 also detects nucleoplasm in A-431, and HPA051594 in BJ fibroblasts. The distinct antibodies provide agreement beyond repeated staining in different cell lines. Only HPA010132 reports vesicles. The antibodies do not resolve isoforms, and these experiments do not identify a function in the nucleus. See the per-antibody records in ../KIAA1549/KIAA1549-bioinformatics/records.tsv.
+HPA010132 and HPA051594 target different protein fragments. Both stain nucleoplasm in U-251MG and U2OS. HPA010132 also stains nucleoplasm in A-431 and HPA051594 in BJ fibroblasts. Only HPA010132 reports vesicles. The Atlas grades the nucleoplasm and overall gene reliability Approved. Both antibodies have standard Approved ICC validation. Neither has a reported siRNA or tagged-protein ICC confirmation. On the western blot panel HPA010132 detected bands of unexpected sizes and HPA051594 detected no bands. The identity of the nucleoplasmic signal remains open. [HPA localization](https://www.proteinatlas.org/ENSG00000110427-KIAA1549L/subcellular) · [Antibody validation by assay](https://www.proteinatlas.org/ENSG00000110427-KIAA1549L/summary/antibody)
+
+HPA requires literature support to export an IF localization to GO. The single human Q6ZVL6 GOA record is a UniProt membrane mapping. The absence of a nucleoplasm annotation agrees with the export rule. Agreement between the two stains warrants investigation, but supplies no independent identification of a native nuclear species. We therefore withhold GO:0005654. The fusion paper attributes the localization statement quoted above to earlier work, including the Human Protein Atlas (PMID:26157485, refs. 26–27). [GO_REF:0000052](https://geneontology.org/GO_REF/0000052.html) · [QuickGO annotations for Q6ZVL6](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q6ZVL6)
+
+The two gene reviews and the family assessment share the [per-antibody records](../KIAA1549/KIAA1549-bioinformatics/records.tsv). The [extraction script](../KIAA1549/KIAA1549-bioinformatics/records.py) records antibody and cell line for both paralogs. Check incoming quotes from KIAA1549L and PTHR21590 when refreshing that table.
 
 ## Leukemia fusion products
 
