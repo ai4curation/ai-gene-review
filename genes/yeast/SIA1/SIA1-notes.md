@@ -186,9 +186,18 @@ Pma1 H+-ATPase; molecular mechanism unknown. I will use the BP "regulation of pr
   the ACCEPT stands has been dropped. The matching `CC_DARK` BIOLOGY knowledge gap
   is what carries the open question, and closing it needs an endogenous-tag
   localization experiment.
-- `nd_case` on the `GO:0003674` MF ND row is deliberately still unset: the choice
-  between `INFERABLE` (a retained inferred row, the `GO:0004721` IBA, does cover the
-  aspect) and `TRUE_GAP` (this review's own position that the family inference is
-  not defensible for Sia1p, recorded as two `MF_DARK` BIOLOGY gaps and the possible
-  pseudophosphatase hypothesis) is a curation judgement on how much the DCR2-seeded
-  IBA is worth, not a bookkeeping fix. Raised on the PR rather than guessed.
+- `nd_case` on the `GO:0003674` MF ND row is `TRUE_GAP`. This was raised on the PR as
+  a judgement between `INFERABLE` and `TRUE_GAP`, but the enum settles it rather than
+  leaving it open:
+  - `INFERABLE` (N2) requires that *nothing* has been published on this gene product
+    in this species. `PMID:9450541` is a primary *S. cerevisiae* paper on SIA1, so
+    that condition fails on its face. N2 also says "Not a knowledge gap", which
+    contradicts the two `MF_DARK` BIOLOGY gaps this review carries, and requires the
+    function be clear from well-characterized orthologs — the opposite of this
+    review's position on the DCR2-seeded `GO:0004721` IBA.
+  - `TRUE_GAP` (N4) is "no experiment and no defensible inference assigns a term in
+    this aspect", paired with a BIOLOGY knowledge gap whose `dark_aspect` matches the
+    ND aspect. `MF_DARK` is already present, so the value matches what the file holds.
+  - `projects/NO_DATA.md` line 345 ("INFERABLE where a retained inferred row covers
+    the aspect") describes how one bulk pass assigned values; where both clauses fire,
+    the enum text governs.
