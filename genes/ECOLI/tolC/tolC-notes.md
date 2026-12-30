@@ -536,5 +536,10 @@ The actions do not change. Two statements in the reasons were wrong:
   beta-barrel of the outer membrane, which TolC meets in vitro. The rows stay
   MARK_AS_OVER_ANNOTATED because the only evidence is that in vitro conductance, and the cell keeps
   the channel closed until a partner opens it. The PSEPK/tolC review reaches the same verdict.
+  Corrected again on 2026-12-30: the two `summary` fields still opened with "not a general
+  diffusion pore", which is the framing the new reasons repudiate, so they now state the ground
+  the actions actually rest on — in vitro bilayer conductance only, and a channel held closed in
+  the cell. For the IBA row the reason now says "ultimately the only evidence", because that row's
+  proximate evidence is PAINT node PTN002011530, whose only seed is tolC's own direct assay.
 - The GO:0005216 reason credited its own paper (PMID:15465872) with the 80 against 1500 pS
   comparison and the "channel for peptides" conclusion. Both come from PMID:7688606.

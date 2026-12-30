@@ -39,3 +39,17 @@ GO:0030337 DNA polymerase processivity factor activity, as the PMID:2040637 row 
 
 The Pol IV row from PMID:23549287 stays REMOVE: that paper shows epsilon keeping Pol IV off the
 clamp, not the clamp making Pol IV processive. The other protein-binding rows were not changed.
+
+The two remaining alpha (P10443) rows also stay REMOVE, for reasons of their own rather than by
+oversight:
+
+- PMID:9545254 is about the psi subunit of the clamp loader contacting SSB, not about the clamp
+  holding alpha. Its title names processive elongation, but the processivity it measures is that
+  of the holoenzyme when psi contacts SSB-coated ssDNA
+  [PMID:9545254 "These results establish a role for the psi subunit in contacting SSB, thus enhancing the clamp loading and processivity of synthesis of the holoenzyme"],
+  and the beta clamp appears only as background. The record is
+  abstract-only in the cache, so nothing in it shows this beta-alpha contact conferring
+  processivity; the same reading is recorded for this paper in `holC-notes.md`. If the full text
+  does assay the contact, the row should become MODIFY to GO:0030337 like the other three.
+- PMID:24561554 is the binary interaction landscape screen, which the review treats as a partner
+  list rather than a focused assay.
