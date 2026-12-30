@@ -1,0 +1,9 @@
+# UBTF evidence notes
+
+Cloned human UBF recognizes two rDNA elements. [PMID:2330041 — “Expression, cellular localization and in vitro transcription studies establish that cloned hUBF encodes a nucleolar factor that binds specifically to the upstream control element and core of the rRNA gene promoter to activate transcription in a binding site-dependent manner.”]
+
+Reconstitution separates promoter binding from the UBF-dependent stimulatory step. [PMID:16858408 — “However, we found no evidence that UBF could stimulate recruitment or stabilization of the pre-initiation complex (PIC) in reconstituted transcription assays.”] [PMID:16858408 — “We provide evidence to suggest that UBF activates transcription in the transition between initiation and elongation, at promoter escape by Pol I.”]
+
+Human epithelial cells also show occupancy at histone genes. [PMID:25452314 — “Here, we report that the two isoforms of UBTF (UBTF1/2) are also enriched at highly expressed Pol II-transcribed genes throughout the mouse genome.”] [PMID:25452314 — “Further analysis of UBTF1/2 DNA binding in immortalized human epithelial cells and their isogenically matched transformed counterparts reveals an additional repertoire of UBTF1/2-bound genes involved in the regulation of cell cycle checkpoints and DNA damage response.”]
+
+The RNA interactome study placed UBTF in its candidate class. [PMID:22681889 — “We developed a photoreactive nucleotide-enhanced UV crosslinking and oligo(dT) purification approach to identify the mRNA-bound proteome using quantitative proteomics and to display the protein occupancy on mRNA transcripts by next-generation sequencing.”] [file:human/UBTF/UBTF-source-data.yaml — “Table S1, identified proteins, row 760 | IPI00014533 | NP_055048 | UBTF | P17480-1;P17480;A8K962;P17480-2;B4DLB0;B4DNQ1;Q05BZ1;Q9BQR2;O00164 | candidate mRNA binder”]
