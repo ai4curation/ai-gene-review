@@ -131,12 +131,26 @@ of failed V-ATPase assembly. The mature V-ATPase complex `part_of` row is a
 role-confounded transfer because Vma22 is a transient ER Vma12-Vma22 assembly
 factor rather than a subunit of the final proton pump.
 
-The current local `PTHR31996` cache contains family metadata and entries for
-yeast Vma22 and human CCDC115/VMA22, but no `PTHR31996-paint.tsv`, so the exact
-current IBD placement could not be inspected locally. The GOA `WITH/FROM`
-strings identify `PANTHER:PTN001592797` as the PTN source for all three live
-IBA rows; the extant `UniProtKB:Q96NT0` and `SGD:S000001102` entries in
-`WITH/FROM` are descendant evidence, not the curated source entity.
+The regenerated `VMA22-phylo.yaml` (PANTHER 19.0, `just phylo yeast VMA22`) now
+states the placement that earlier rounds could not inspect. All three live IBA
+rows carry their IBD at `PANTHER:PTN001592797`, which is the `PTHR31996` family
+root — a speciation node at Eukaryota with 99 leaves in 80 species and two
+subfamilies. VMA22 (`PTN001592817`, `PTHR31996:SF2`) sits 9 steps below it
+across 0 duplications and 0 transfers, path length 4.123, and human
+CCDC115/VMA22 (`UniProtKB:Q96NT0`) is a one-to-one ortholog by the tree at 22%
+identity over 164 aligned columns spanning 91% of each sequence.
+
+The three rows differ in how they are seeded, which is what decides each
+verdict. `GO:0007035` is **self-seeded** (`self_seed: true`,
+`target_in_seed_clade: true`): VMA22's own experimental annotation is among the
+descendant evidence, and both seeds sit in the Opisthokont branch containing
+VMA22, 2 steps below the node. Per CLAUDE.md that is direct grounding on the
+target, not circularity. `GO:0005783` and `GO:0016471` are seeded by CCDC115
+alone, whose leaf sits 17 steps below the node on the other side, so neither is
+self-grounded; the ER claim survives on independent yeast evidence while the
+mature-complex claim does not, which is why they diverge. The extant
+`UniProtKB:Q96NT0` and `SGD:S000001102` entries in `WITH/FROM` are descendant
+evidence, not the curated source entity.
 
 Current SGD also carries a `GO:0005515 protein binding` row from the 1995
 Vma22-Vma12 evidence. The interaction is real, but the generic molecular
