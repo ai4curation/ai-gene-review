@@ -8,14 +8,14 @@ The canonical GOLGA8M tail ends in RRRR, like the targeting region of human golg
 
 The PANTHER 19 tree places this protein two duplications below PTN000094136. Rat GM130 microscopy and fly GM130 genetics establish localization and structural roles for the donor proteins. [PMID:8557739] [PMID:24835455]
 
-> In the course of screening a lambdagt11 human leukemic T-cell cDNA expression library with an antibody specific to the mitotic target of Src, Sam68, we identified and cloned a cDNA encoding a novel protein with a predicted molecular mass of 51.4 kDa. [PMID:10660574]
+[source: PMID:10660574 "In the course of screening a lambdagt11 human leukemic T-cell cDNA expression library with an antibody specific to the mitotic target of Src, Sam68, we identified and cloned a cDNA encoding a novel protein with a predicted molecular mass of 51.4 kDa."]
 
-> The C-terminal region of golgin-67, which contains a predicted transmembrane domain, was demonstrated to be essential for its Golgi localization. [PMID:10660574]
+[source: PMID:10660574 "The C-terminal region of golgin-67, which contains a predicted transmembrane domain, was demonstrated to be essential for its Golgi localization."]
 
-> We herein use GOLGA8N interchangeably with GOLGA8 to include highly homologous family members. [PMID:37096163]
+[source: PMID:37096163 "We herein use GOLGA8N interchangeably with GOLGA8 to include highly homologous family members."]
 
-> To detect a more robust GOLGA8 signal, we expressed a GOLGA8-HA expression construct in HeLa cells for co-staining with additional intracellular compartment markers. [PMID:37096163]
+[source: PMID:37096163 "To detect a more robust GOLGA8 signal, we expressed a GOLGA8-HA expression construct in HeLa cells for co-staining with additional intracellular compartment markers."]
 
-> We observed very little co-staining of GOLGA8 with the cis-Golgi marker GM130 (Figure 3D) compared with the highly correlated co-staining of GOLGA8 with the trans-Golgi marker TGN138 (Figure 3E). [PMID:37096163]
+[source: PMID:37096163 "We observed very little co-staining of GOLGA8 with the cis-Golgi marker GM130 (Figure 3D) compared with the highly correlated co-staining of GOLGA8 with the trans-Golgi marker TGN138 (Figure 3E)."]
 
-> Upon further bioinformatic analysis of the GOLGA8N gRNA sequence (Figure S5A), we identified four additional perfectly matched binding sites in GOLGA8M, GOLGA8O, GOGLA8Q, and GOLGA8R. [PMID:37096163]
+[source: PMID:37096163 "Upon further bioinformatic analysis of the GOLGA8N gRNA sequence (Figure S5A), we identified four additional perfectly matched binding sites in GOLGA8M, GOLGA8O, GOGLA8Q, and GOLGA8R."]
