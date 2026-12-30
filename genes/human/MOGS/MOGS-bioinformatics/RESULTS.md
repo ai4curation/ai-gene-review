@@ -11,6 +11,8 @@ The PANTHER 19.0 tree and alignment contain 150 representatives from seven subfa
 
 SF11 contains both human MOGS and a pair of 488-residue spikemoss proteins at PTN007440062. D8QTR2 hydrolyzed mannosylglycerate and glucosylglycerate in the substrate assay. Its sister D8T3S4 matches it at 484 positions and carries a similarity-based functional assignment. Both carry proline at the human Asp583 column. Two longer spikemoss proteins, D8RUL9 and D8QXV8, fall in SF20 and retain both acidic residues. These observations distinguish the short MGH branch within SF11. The acidic pair by itself does not identify a protein's substrate. [Spikemoss enzyme study](https://pubmed.ncbi.nlm.nih.gov/23179444/) · [Release measurements](family.tsv)
 
+Three subfamilies match a single release-19.0 clade exactly. These are SF16 (PTN002234617), SF19 (PTN007440083), and SF21 (PTN008499345). For SF10, SF11, SF17, and SF20, the lowest common ancestor also contains representatives assigned to other subfamilies. The `subfamily_ancestor` rows report both counts for each case. [Release measurements](family.tsv)
+
 ## Proteomics records
 
 | Study and original data | Protein record | Measurement |

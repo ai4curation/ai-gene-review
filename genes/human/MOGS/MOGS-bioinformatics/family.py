@@ -1,6 +1,7 @@
 """Inspect the MOGS active-site columns and PAINT placements in PANTHER 19.0."""
 from collections import Counter
 import csv
+from functools import reduce
 from pathlib import Path
 
 from ai_gene_review.etl.panther_release import PantherRelease, column_of_position, embed_row
@@ -40,6 +41,12 @@ def measurements():
     for subfamily in sorted({tree.subfamily_of[leaf] for leaf in leaves}):
         group = [leaf for leaf in leaves if tree.subfamily_of[leaf] == subfamily]
         yield "subfamily", subfamily, f"{len(group)} sequences | D583/E807 columns: {frequencies(pairs[leaf] for leaf in group)}"
+        common_ancestor = reduce(tree.mrca, group)
+        descendants = tree.leaves_below(common_ancestor)
+        yield (
+            "subfamily_ancestor", subfamily,
+            f"{tree.ptn_of[common_ancestor]} | {len(group)} subfamily members among {len(descendants)} descendant leaves",
+        )
     for ptn in (tree.ptn_of[tree.root], "PTN000045704", "PTN008499339", "PTN007440062", "PTN000045757"):
         group = tree.leaves_below(tree.an_of[ptn])
         yield "clade", ptn, f"{len(group)} leaf sequences | {frequencies(tree.subfamily_of[leaf] for leaf in group)}"
