@@ -39,7 +39,7 @@ publications (`publications/PMID_*.md`), the UniProt record and targeted web loo
 ## Location
 
 - Soluble cytosolic enzyme; detected in cytosolic fractions by proteomics
-  [source: PMID:15911532 "cytosol, periplasm, inner membrane, and outer membrane"] (fractionation to); [PMID:18304323 cytosol profiling].
+  (fractionation to [source: PMID:15911532 "cytosol, periplasm, inner membrane, and outer membrane"]); [PMID:18304323 cytosol profiling].
   UniProt: "SUBCELLULAR LOCATION: Cytoplasm".
 
 ## Interactions (not modelled as GO terms)

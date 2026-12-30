@@ -17,7 +17,7 @@ notes are manual, from the cached publications, the UniProt record and the cache
   SctC subfamily"; NCBIfam TIGR02516 (type_III_yscC), PANTHER PTHR30332:SF5.
 - The membrane-inserted multimer has been purified and imaged: cryo-EM of cell-free-synthesised
   PscC gives a barrel with a "cup and saucer" architecture and a plugged central chamber, closely
-  similar to the T2SS secretin PulD [source: PMID:25156426 "The membrane-inserted, multimeric regions of PscC, the"] [source: PMID:25156426 "of two distinct rings, with that of PulD being less segmented than that of PscC."] (Pseudomonas aeruginosa type III secretion system secretin).
+  similar to the T2SS secretin PulD [source: PMID:25156426 "The membrane-inserted, multimeric regions of PscC, the"] Pseudomonas aeruginosa type III secretion system secretin ... [source: PMID:25156426 "of two distinct rings, with that of PulD being less segmented than that of PscC."].
 - Its outer-membrane localisation has been examined directly in PAO1 depletion strains
   [source: PMID:22147293 "PilQ, XcpQ, and PscC form multimeric ring-like structures in the OM"], where
   PscC levels fall on LolB depletion but are little affected by BamA depletion.

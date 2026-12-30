@@ -17,7 +17,7 @@
   loss of function lowers GSLs [source: PMID:17461791 "The corresponding loss-of-function mutant hig1-1 contained low levels of glucosinolates."]. Overexpression specifically raises IGs
   without auxin effects (unlike MYB34/MYB122) [source: PMID:17461791 "overexpression of HIG1/MYB51 resulted in the specific accumulation of indolic glucosinolates without affecting auxin metabolism and plant morphology."]. Touch/wounding induce MYB51; overexpression reduces
   S. exigua herbivory (same paper). Abstract-only cache.
-- Division of labour among the three IG MYBs [source: PMID:24431192 "MYB51 regulating biosynthesis in shoots, and MYB122 having an accessory role"] [source: PMID:24431192 "MYB51 is the central regulator of IG synthesis upon SA and ET signaling"] [source: PMID:24431192 "devoid of IGs"] (triple mutant). Abstract-only cache.
+- Division of labour among the three IG MYBs [source: PMID:24431192 "MYB51 regulating biosynthesis in shoots, and MYB122 having an accessory role"] [source: PMID:24431192 "MYB51 is the central regulator of IG synthesis upon SA and ET signaling"]; triple mutant [source: PMID:24431192 "devoid of IGs"]. Abstract-only cache.
 - Partners: bHLH05 (and bHLH04, bHLH06/MYC2) interact with MYB51; bHLH04/05/06 required for
   MYB51 to drive IG production [source: PMID:25049362 "we identified basic helix-loop-helix transcription factor05 (bHLH05) as an interacting partner of MYB51"] [source: PMID:25049362 "The MYBs could induce the transcription of all tested promoters of GSL biosynthetic pathway in trans, indicating a direct role of MYB51 in the binding and activation of GSL biosynthesis genes."].
   MYC2/3/4 interact directly with GS-related MYBs [PMID:23943862].

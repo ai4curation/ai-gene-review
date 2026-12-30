@@ -12,7 +12,7 @@ Lung-enriched secretoglobin; most UGRP1 biology was done in mouse (Kimura/Niimi 
   [source: PMID:24213919 "Human SCGB3A2, as well as mouse SCGB3A2, readily formed a dimer in solution and exhibited novel phospholipase A2 inhibitory activity"]. UniProt CC:FUNCTION "Strongly inhibits phospholipase A2
   (PLA2G1B) activity". → NEW GO:0019834.
 - Anti-inflammatory (gain + loss of function):
-  [source: PMID:16456148 "markedly reduced the number of infiltrating inflammatory cells, particularly eosinophils ... IL-4, IL-5, and IL-13"] (overexpression); [source: PMID:25242865 "suggest that SCGB3A2 has anti-inflammatory property"] (KO); [PMID:26559674 KO -> more severe bleomycin inflammation/fibrosis]. → NEW GO:0050728.
+  (overexpression [source: PMID:16456148 "markedly reduced the number of infiltrating inflammatory cells, particularly eosinophils ... IL-4, IL-5, and IL-13"]); (KO [source: PMID:25242865 "suggest that SCGB3A2 has anti-inflammatory property"]); [PMID:26559674 KO -> more severe bleomycin inflammation/fibrosis]. → NEW GO:0050728.
 - Lung growth factor:
   [source: PMID:18535256 "SCGB3A2 is a novel growth factor in lung"]; [source: PMID:24213919 "human SCGB3A2 exhibited growth factor activity by promoting embryonic lung development in both ex vivo and in vivo systems"]. → NEW GO:0008083
   (growth factor activity MF; lung development kept in prose only, not asserted as BP, to avoid developmental

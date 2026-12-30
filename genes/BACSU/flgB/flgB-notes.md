@@ -23,7 +23,7 @@ is experimental and in this organism.
   (see `genes/BACSU/flgG/flgG-notes.md`).
 - The hook-basal body complex of *B. subtilis* was purified and its components
   identified by N-terminal sequencing [source: PMID:9159525 "The purified HBB complex consisted of the inner (M and S) rings, a rod and a hook."], and FlgB is among
-  them [source: PMID:9159525 "The band at 20 kDa was a mixture of FIgB and FIgC, as revealed by two-dimensional gel analysis."] [source: PMID:9159525 "FIgB"] (the cached abstract renders FlgB as). UniProt cites this paper with `ECO:0000269` for both the FUNCTION and
+  them [source: PMID:9159525 "The band at 20 kDa was a mixture of FIgB and FIgC, as revealed by two-dimensional gel analysis."] — the cached abstract renders FlgB as [source: PMID:9159525 "FIgB"]. UniProt cites this paper with `ECO:0000269` for both the FUNCTION and
   the SUBCELLULAR LOCATION line, so the basal body location on this entry is
   experimentally grounded rather than transferred.
 - The rod assignment specifically is also author-stated, by the same group that

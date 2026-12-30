@@ -6,7 +6,7 @@ found no further biochemical papers. UniProt has no gene name; the protein is Ki
 
 ## Function
 
-- Autokinase and AlgB phosphotransferase [source: PMID:9218420 "COOH-terminal KinB protein was observed to undergo progressive"] [source: PMID:9218420 "rapidly transferred to purified AlgB. Substitutions of the residues conserved"] (autophosphorylation).
+- Autokinase and AlgB phosphotransferase [source: PMID:9218420 "COOH-terminal KinB protein was observed to undergo progressive"] autophosphorylation; [source: PMID:9218420 "rapidly transferred to purified AlgB. Substitutions of the residues conserved"].
 - Inner-membrane topology with periplasmic N-terminus [source: PMID:9218420 "indicate that KinB localizes to the inner membrane and has a NH2-terminal"].
 - Phospho-AlgB phosphatase, the dominant in vivo output [source: PMID:23024348 "Together, these data argue that KinB exhibits phosphatase activity and can directly dephosphorylate AlgB."]. P390S abolishes phosphatase but not autophosphorylation.
 

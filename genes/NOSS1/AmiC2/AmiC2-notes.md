@@ -97,7 +97,7 @@ AmiC1 (alr0092) is an adjacent, very similar paralog. In Anabaena the two are pa
 functionally redundant for nanopore formation and cell–cell communication, but they are not
 equivalent: amiC1 mutants are Fox− (cannot fix N2 aerobically) and delayed in heterocyst
 differentiation, and AmiC1 (not AmiC2) is required for proper focal SepJ localisation and
-influences the sepJ/fraCD filament-fragmentation phenotype [source: PMID:28929086 "these results indicate that AmiC1 but not AmiC2 appears to be needed for proper subcellular localization of SepJ"] [source: PMID:28929086 "deletion of amiC2 had no impact on the localization of SepJ-GFP"] (paraphrase; verbatim). AmiC1 was independently characterised in Berendt et al. 2012 "Cell wall amidase AmiC1 is required for cellular communication and heterocyst development in the cyanobacterium Anabaena PCC 7120 but not for filament integrity" (PMID:22821973) — that paper is
+influences the sepJ/fraCD filament-fragmentation phenotype [source: PMID:28929086 "these results indicate that AmiC1 but not AmiC2 appears to be needed for proper subcellular localization of SepJ"] — paraphrase; verbatim: [source: PMID:28929086 "deletion of amiC2 had no impact on the localization of SepJ-GFP"]. AmiC1 was independently characterised in Berendt et al. 2012 "Cell wall amidase AmiC1 is required for cellular communication and heterocyst development in the cyanobacterium Anabaena PCC 7120 but not for filament integrity" (PMID:22821973) — that paper is
 about the paralog, not alr0093. Care was taken to attribute each result to the amidase
 actually assayed.
 

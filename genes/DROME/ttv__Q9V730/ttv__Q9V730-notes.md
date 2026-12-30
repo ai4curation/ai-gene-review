@@ -35,7 +35,7 @@ evidence folder was opened or used.
 ### Biological process
 
 - In vivo HS loss: [source: PMID:10806213 "A mutation in tout-velu ... likewise does not affect chondroitin sulfate synthesis but reduces all forms of heparan sulfate to below the limit of detection."]; [PMID:10644674 marked reductions in HS but not CS].
-- Non-redundant with sotv/botv: [source: PMID:14645127 "Mutation in any of these genes impaired biosynthesis of HSPGs in vivo"]; [source: PMID:15056609 "dramatically reduced in the absence of Sotv or its partner co-polymerase Tout velu (Ttv)"] (HS levels).
+- Non-redundant with sotv/botv: [source: PMID:14645127 "Mutation in any of these genes impaired biosynthesis of HSPGs in vivo"]; (HS levels [source: PMID:15056609 "dramatically reduced in the absence of Sotv or its partner co-polymerase Tout velu (Ttv)"]).
 - Glypicans Dally/Dly are substrates [PMID:14729575].
 - Morphogen (Hh, Dpp, Wg) movement/gradient defects are downstream consequences of loss of
   HSPGs, not Ttv participating in signal transduction. Per CLAUDE.md "Do not add what

@@ -29,7 +29,7 @@ ProtNLM2 output was not opened or used. Evidence: human CACNB3 UniProt record (P
 ### Literature
 
 - [source: PMID:8119293 "The cloned H beta 3 subunit was further expressed in Xenopus oocytes to demonstrate its ability to modulate VDCC activity."]
-- [source: PMID:11160515 "co-expressed with alpha(2)delta-1 and beta(3a)"] (alpha1D L-type currents studied) - beta3 in an L-type complex.
+- (alpha1D L-type currents studied [source: PMID:11160515 "co-expressed with alpha(2)delta-1 and beta(3a)"]) - beta3 in an L-type complex.
 - [source: PMID:34234349 "cryo-electron microscopy structures of human Cav2.2 (comprising the core α1 and the ancillary α2δ-1 and β3 subunits)"] - beta3 is a structural component of an N-type complex too, so beta3 is not L-type-restricted.
 
 ### Decisions

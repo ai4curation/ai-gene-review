@@ -153,7 +153,7 @@ literature for this project, and it cuts against the divide:
 > These results suggest that the enzyme dose not recognize ether or ester bonds
 > between glycerophosphate and hydrocarbon chains nor the stereostructure of the
 > glycerophosphate backbone but mainly targets substrates with geranylgeranyl
-> chains. [source: PMID:10960477 "dose"] (the typo) (is in the original)
+> chains. (the typo [source: PMID:10960477 "dose"] is in the original)
 
 So the methanogen CarS activity is neutral as to **both** G1P/G3P stereochemistry
 **and** ether/ester linkage — two of the four parts of the divide — and

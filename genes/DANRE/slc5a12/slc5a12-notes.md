@@ -25,7 +25,7 @@ one stale yaml row (GO:0022857 IEA GO_REF:0000120, not in GOA).
     (+ GO:0015718 monocarboxylic acid transport).
   - [13] GO:0022857 transmembrane transporter activity IEA (was PENDING) -> GO:0140161.
 - Core: GO:0140161 (IDA), GO:0015355 (IDA) ACCEPT as the direct zebrafish activities
-  [source: PMID:17255103 "Both zSMCTs oocytes increased [Na(+)](i) with addition of monocarboxylates (MC) such as lactate, pyruvate, nicotinate, and butyrate."] [source: PMID:17255103 "we found no significant MC-elicited current in either zSMCTn or control oocytes."] (electroneutral); GO:0015718 (IDA) ACCEPT.
+  [source: PMID:17255103 "Both zSMCTs oocytes increased [Na(+)](i) with addition of monocarboxylates (MC) such as lactate, pyruvate, nicotinate, and butyrate."]; electroneutral: [source: PMID:17255103 "we found no significant MC-elicited current in either zSMCTn or control oocytes."]; GO:0015718 (IDA) ACCEPT.
 - Localization: apical plasma membrane (IEA, ISS) ACCEPT [source: PMID:17255103 "Within the kidney, zSMCTn mRNA is expressed in pronephric tubules"]; plasma membrane IBA ACCEPT. GO:0035725 and GO:1905039
   IEA ACCEPT as accurate coupled-ion / substrate-class transport processes.
 - Description rewritten (electroneutral vs electrogenic paralog distinction, substrate range,

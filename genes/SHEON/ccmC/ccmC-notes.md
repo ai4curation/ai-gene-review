@@ -43,7 +43,7 @@ the primary literature still treats as unproven. The route by which heme reaches
 periplasmic WWD domain is explicitly open [source: PMID:20599545 "It is still unclear how heme travels to the CcmC WWD domain to interact with CcmE."], and no heme-binding
 site within the membrane-spanning helices was found, in contrast to the System II
 protein CcsBA. The CcmABCD ABC complex hydrolyses ATP to *release holoCcmE*, not to
-pump heme [source: PMID:16824107 "This ABC transporter is composed of the ABC subunit CcmA, and two membrane proteins, CcmB and CcmC."] [source: PMID:16824107 "required for release of the periplasmic haem chaperone CcmE"] (the abstract frames the ABC function as). The 2018 review of
+pump heme [source: PMID:16824107 "This ABC transporter is composed of the ABC subunit CcmA, and two membrane proteins, CcmB and CcmC."]; the abstract frames the ABC function as [source: PMID:16824107 "required for release of the periplasmic haem chaperone CcmE"]. The 2018 review of
 the field still calls the step "putative heme transport through CcmC"
 [source: PMID:29518410 "In System I, composed of eight integral membrane proteins (CcmA–H), the first step in biogenesis involves putative heme transport through CcmC via the CcmABCD complex"]. The review therefore keeps the heme-binding and heme-trafficking
 claims and marks the transmembrane-transporter molecular function as an

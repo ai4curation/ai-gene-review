@@ -2,7 +2,7 @@
 
 ## Core mouse biology
 
-- Mouse `Ghr` encodes a bona fide growth hormone receptor with direct receptor/binding evidence in mouse liver membranes [source: PMID:6303755 "little"] (Hepatic binding of human and bovine growth hormones and ovine prolactin in the dwarf) [source: PMID:6303755 "GH receptors were at normal levels in lit/lit mice despite their deficiency of pituitary and serum GH."] (mouse).
+- Mouse `Ghr` encodes a bona fide growth hormone receptor with direct receptor/binding evidence in mouse liver membranes (Hepatic binding of human and bovine growth hormones and ovine prolactin in the dwarf [source: PMID:6303755 "little"] mouse., [source: PMID:6303755 "GH receptors were at normal levels in lit/lit mice despite their deficiency of pituitary and serum GH."]).
 - GH induces STAT5 association with GHR in mouse cells, making the JAK-STAT branch the strongest directly supported signaling output in mouse [source: PMID:8702683 "GH-induced tyrosine phosphorylation of STAT5 and the interaction of STAT5 with GHR can be observed in mouse 3T3-F442A cells which express endogenous mouse GHR."] (Growth hormone promotes the association of transcription factor STAT5 with the growth hormone receptor).
 - The embryo staining paper reports mainly nuclear signal in cleavage-stage embryos but membrane signal in blastocysts, so nuclear localization should be treated as developmental/context-specific rather than the default location [source: PMID:9144201 "In cleavage-stage embryos this immunoreactivity was localized mainly to the nucleus, but clear evidence of membrane labeling was apparent in blastocysts."] (Functional growth hormone (GH) receptors and GH are expressed by preimplantation mouse embryos: a role for GH in early embryogenesis?).
 
