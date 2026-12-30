@@ -2,7 +2,7 @@
 
 ## Promoter recognition and transcriptional direction
 
-A human placental library screen recovered MSX2 using a consensus DNA probe. The screen identifies an intrinsic binding property, whereas human stem-cell experiments establish native target promoters. [PMID:9073066, “We have carried out a DNA binding site screen of a 32-week human placental cDNA library using a consensus homeodomain binding site as a probe.”] [PMID:9073066, “We have shown that three homeobox genes known to be expressed in the embryo, HB24, GAX and MSX2 are also expressed in the placenta.”]
+The authors describe a consensus-probe screen of a human placental cDNA library and report MSX2 expression in placenta. The attribution of a binding result to MSX2 in this experiment comes from the imported IDA annotation. [PMID:9073066, “We have carried out a DNA binding site screen of a 32-week human placental cDNA library using a consensus homeodomain binding site as a probe.”] [PMID:9073066, “We have shown that three homeobox genes known to be expressed in the embryo, HB24, GAX and MSX2 are also expressed in the placenta.”]
 
 Human MSX2 directly represses SOX2 and activates NODAL during mesendoderm induction. [PMID:26427715, “Furthermore, MSX2 destabilizes the pluripotency circuitry through direct binding to the SOX2 promoter and repression of SOX2 transcription, while MSX2 controls mesendoderm lineage commitment by simultaneous suppression of SOX2 and induction of NODAL expression through direct binding and activation of the Nodal promoter.”] [PMID:26427715, “Enforced expression of MSX2 suffices to abolish pluripotency and induce directed mesendoderm differentiation of hPSCs, while MSX2 depletion impairs mesendoderm induction.”]
 
@@ -19,6 +19,8 @@ The matched JASPAR motif record reads “MA0708.1 | MSX2 | P35548 | HT-SELEX | H
 The QuickGO comparator check for GO:0001228 included descendants. Human MSX1 (P28360) carried one IEA, NKX2-5 (P52952) carried three annotations including an IDA, and HOXD4 (P09016) carried experimental annotations. The query returned none for MSX2. The proposed new row uses the MSX2 promoter experiments above.
 
 In human trophoblast stem cells, depletion and forced expression have reciprocal effects on the syncytiotrophoblast program. MSX2 associates with cBAF components at developmental genes. The evidence distinguishes these assemblies from constitutive membership in the cBAF core. [PMID:34507999, “Here, we discovered msh homeobox 2 (MSX2) as a key transcriptional regulator of trophoblast identity using the human trophoblast stem cell model.”] [PMID:34507999, “Depletion of MSX2 resulted in activation of the syncytiotrophoblast transcriptional program, while forced expression of MSX2 blocked it.”] [PMID:34507999, “MSX2 cooperated specifically with the SWI/SNF canonical BAF (cBAF) subcomplex and cooccupied, together with H3K27ac, a number of differentiation genes.”]
+
+MSX2 induction also increased endogenous NODAL expression in human embryonic stem cells. This perturbation supports the positive transcriptional process in addition to the promoter-binding and reporter assays. [PMID:26427715, “Indeed, MSX2 overexpression upregulated NODAL at both the mRNA and protein levels in hESCs ( Figure 7B , Supplementary information, Figure S7B ).”]
 
 ## Cranial development and ortholog evidence
 
