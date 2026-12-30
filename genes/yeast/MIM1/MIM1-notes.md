@@ -225,6 +225,9 @@ space, `to\xa0accept`. Use
 `"Free MIM complexes insert single-spanning proteins that are\nimported in a Tom70-independent manner."`
 instead, which verifies.
 
+Update, 2026-12-30: the quote check now reads a non-breaking space as a space, so the sentence in
+§4 verifies as well.
+
 **Correction B — topology is not fully settled.** [PMID:15326197], using a C-terminally
 tagged allele, states "These results indicate that Tom13 and Tom38 are an integral membrane
 protein and a peripheral membrane protein, respectively, of the mitochondrial outer membrane
