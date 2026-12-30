@@ -16,6 +16,7 @@ from ai_gene_review.validation.viral_host_terms import (
     ViralLookup,
     check_viral_host_terms,
     find_viral_host_findings,
+    verify_lookup,
 )
 from ai_gene_review.validation.validation_report import ValidationReport
 
@@ -136,6 +137,53 @@ def test_validator_is_silent_without_the_ontology(tmp_path):
         {"existing_annotations": [row(CYTOPLASM, "NEW")]}, report, review, None
     )
     assert not [i for i in report.issues if i.check_type == CHECK_TYPE]
+
+
+def never_built() -> ViralLookup:
+    """A lookup factory that fails the test if the check builds it."""
+    raise AssertionError("the GO lookup was built for a non-viral review")
+
+
+@pytest.mark.parametrize("oc_line", ["OC   Eukaryota; Metazoa;", "OC   Bacteria;"])
+def test_the_go_lookup_is_built_only_for_viral_reviews(tmp_path, oc_line):
+    """Every `just validate` passes the factory; only a viral review should pay for it."""
+    review = write_review(tmp_path / "N", oc_line)
+    report = ValidationReport(file_path=review, is_valid=True)
+    data = {"existing_annotations": [row(CYTOPLASM, "ACCEPT")]}
+    check_viral_host_terms(data, report, review, never_built)
+    assert not [i for i in report.issues if i.check_type == CHECK_TYPE]
+
+
+def test_a_viral_review_builds_the_lookup_from_the_factory(tmp_path):
+    review = write_review(tmp_path / "F", "OC   Viruses; Riboviria;")
+    report = ValidationReport(file_path=review, is_valid=True)
+    check_viral_host_terms(
+        {"existing_annotations": [row(CYTOPLASM, "NEW")]},
+        report,
+        review,
+        lambda: LOOKUP,
+    )
+    (issue,) = [i for i in report.issues if i.check_type == CHECK_TYPE]
+    assert HOST_CYTOPLASM in issue.message
+
+
+@pytest.mark.parametrize(
+    "lookup",
+    [
+        # GO stopped restricting cytoplasm: every viral row would silently pass.
+        ViralLookup(lambda t: False, {CYTOPLASM: HOST_CYTOPLASM}.get),
+        # The host-cell counterparts stopped resolving.
+        ViralLookup(lambda t: t == CYTOPLASM, lambda t: None),
+    ],
+)
+def test_a_lookup_that_has_lost_the_axiom_fails_loudly(lookup):
+    """A broken GO snapshot must not turn the check into a silent no-op."""
+    with pytest.raises(RuntimeError, match="GO:0005737"):
+        verify_lookup(lookup)
+
+
+def test_a_sound_lookup_passes_verification():
+    assert verify_lookup(LOOKUP) is LOOKUP
 
 
 @pytest.mark.integration

@@ -11,7 +11,10 @@ axiom. GO states where a viral protein is with the host-cell terms under
 policy is in ``projects/CYTOPLASM.md`` ("Viruses").
 
 This is a deterministic rule: the lineage is the first ``OC`` line of the UniProt
-record beside the review, and the restriction is GO's own taxon constraint.
+record beside the review, and the restriction is GO's own taxon constraint. The GO
+lookup is built only for a viral review, and it is verified when built
+(:func:`verify_lookup`): if the GO snapshot no longer restricts cytoplasm or names
+its host-cell counterpart, validation fails instead of passing every row.
 
 What is flagged (WARNING, ``check_type: viral_host_terms``), for viral entries only,
 on cellular-component terms restricted to cellular organisms:
@@ -41,7 +44,7 @@ import sys
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Callable, Dict, Iterator, List, Optional
+from typing import Any, Callable, Dict, Iterator, List, Optional, Union
 
 from ai_gene_review.validation.cytoplasm_policy import (
     ASSERTING_ACTIONS,
@@ -175,15 +178,22 @@ def check_viral_host_terms(
     data: Dict[str, Any],
     report: Any,
     yaml_file: Optional[Path],
-    lookup: Optional[ViralLookup],
+    lookup: Optional[Union[ViralLookup, Callable[[], ViralLookup]]],
 ) -> None:
-    """Add a ``viral_host_terms`` warning for each finding in a viral review."""
+    """Add a ``viral_host_terms`` warning for each finding in a viral review.
+
+    *lookup* may be a factory such as :func:`go_viral_lookup`. It is called only once
+    the review is known to be viral, so validating any other review never builds it.
+    """
     from ai_gene_review.validation.validation_report import ValidationSeverity
 
     if yaml_file is None or lookup is None:
         return
     domain = domain_for_review(Path(yaml_file))
-    for finding in find_viral_host_findings(data, domain, lookup):
+    if domain != VIRUSES:
+        return
+    resolved = lookup if isinstance(lookup, ViralLookup) else lookup()
+    for finding in find_viral_host_findings(data, domain, resolved):
         message, suggestion = _message(finding)
         report.add_issue(
             ValidationSeverity.WARNING,
@@ -195,9 +205,43 @@ def check_viral_host_terms(
         )
 
 
+#: A known case the lookup must get right: cytoplasm is cells-only, and its host-cell
+#: counterpart is host cell cytoplasm.
+PROBE = ("GO:0005737", "GO:0030430")
+
+
+def verify_lookup(lookup: ViralLookup) -> ViralLookup:
+    """Return *lookup* if it gets :data:`PROBE` right; raise otherwise.
+
+    The check rests on GO's ``RO:0002162`` axioms and its "host cell" naming. If a
+    GO snapshot stopped exposing either, every viral row would pass silently, a
+    confident and entirely false result. This fails loudly instead, in the manner of
+    ``action_consistency.GoAncestors.load``.
+
+    >>> sound = ViralLookup(lambda t: t == "GO:0005737", {"GO:0005737": "GO:0030430"}.get)
+    >>> verify_lookup(sound) is sound
+    True
+    """
+    term, host_term = PROBE
+    if not lookup.cellular_only(term):
+        raise RuntimeError(
+            f"viral host-term lookup is broken: GO no longer restricts {term} to "
+            f"cellular organisms ({IN_TAXON} {CELLULAR_ORGANISMS})"
+        )
+    if lookup.host_counterpart(term) != host_term:
+        raise RuntimeError(
+            f"viral host-term lookup is broken: the host-cell counterpart of {term} "
+            f"is {lookup.host_counterpart(term)}, not {host_term}"
+        )
+    return lookup
+
+
 @lru_cache(maxsize=1)
 def go_viral_lookup() -> ViralLookup:
-    """The shared lookup over the local GO sqlite (oaklib), cached per process."""
+    """The shared lookup over the local GO sqlite (oaklib), cached per process.
+
+    Verified against :data:`PROBE` before it is returned.
+    """
     from ai_gene_review.validation.decomposition import _go_adapter
 
     adapter = _go_adapter()
@@ -229,7 +273,7 @@ def go_viral_lookup() -> ViralLookup:
         label = (adapter.label(term_id) or "").lower()
         return by_label.get(f"host cell {label}") or by_label.get(f"host {label}")
 
-    return ViralLookup(cellular_only, host_counterpart)
+    return verify_lookup(ViralLookup(cellular_only, host_counterpart))
 
 
 AUDIT_HEADER = ["file", "path", "where", "action", "term_id", "host_counterpart"]
