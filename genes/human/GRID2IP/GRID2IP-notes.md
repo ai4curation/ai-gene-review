@@ -45,3 +45,13 @@ The purified human FH1–FH2 fragment accelerated assembly and inhibited seeded 
 PANTHER v19.0 places human A4D2P6 and mouse Q0QWG9 in SF3. The comparative TSV lists all 27 leaves below PTN008696646, with the subfamily recorded for each leaf. The entries CSV intersects reviewed UniProt accessions carrying the PTHR45725 cross-reference with exact UniProt leaf identifiers in the pinned PANTHER tree. The PAINT table selects IBD.gaf entries by the persistent node IDs actually present in this tree (PAINT 19.0, 2026-08-28). This prevents a cross-reference to a multidomain protein from importing annotations from a different tree. The four PAINT nodes in this tree lie outside the focal human lineage.
 
 The mouse SynGO measurements support the postsynaptic location and establish a change in the calcium requirement for LTD. The mouse UniProt and Ensembl identifiers on the projected rows identify one donor. The ProfAff measurements are not measurements of endogenous multi-protein assemblies.
+
+## Splice products, affinity limits and plasticity
+
+Human RefSeq lists three delphilin translations. NP_001138590.1 (1,211 residues) matches the displayed A4D2P6 product. NP_001375332.1 (1,020 residues) matches ENSP00000397887 and starts with the same MSCLG sequence as mouse S-delphilin. NP_001381710.1 starts like mouse beta-delphilin and differs in length by one residue from the corresponding Ensembl translation. The accompanying isoform table gives the versioned accessions. The 1,020-residue human form has a single PDZ domain [PMID:14612983]. The S/L localization and receptor-trafficking experiments [PMID:16835239] establish a functional distinction in the tested constructs. The equivalent human proteins still need a direct functional comparison.
+
+A zero ProfAff composite score leaves the affinity unquantified. The reported detection limits matter when interpreting individual peptide pairs [PMID:36115835].
+
+The targeted mouse knockout facilitated LTD induction at parallel fiber–Purkinje cell synapses [PMID:18509461]. This supports regulation of long-term synaptic depression (GO:1900452) in mouse. Its contribution in human Purkinje cells and the link between the mouse phenotype and the receptor-binding or actin-assembly activity remain unresolved. The human review retains this as a physiological finding.
+
+> However, LTD induction was facilitated at PF-PC synapses in Delphilin mutant mice. [PMID:18509461]
