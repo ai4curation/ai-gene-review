@@ -1,7 +1,7 @@
 # AP5B1 (human, Q2VPB7) — review notes
 
 Curation journal for the PAINT/affinage review wave. Provenance is inline as
-`[PMID:NNNNN "verbatim quote"]`. Everything asserted here was checked against the cited
+`[source: PMID:NNNNN "verbatim quote"]`. Everything asserted here was checked against the cited
 source; anything I could not check is flagged as such.
 
 ## 0. Inputs and identity check

@@ -1,7 +1,7 @@
 # FTO (human, Q9C0B1) — curation journal
 
 Reviewer notes for `FTO-ai-review.yaml`. Provenance is inline as
-`[PMID:xxxxx "<verbatim supporting text>"]`.
+`[source: PMID:xxxxx "<verbatim supporting text>"]`.
 
 ## 1. What the protein is
 

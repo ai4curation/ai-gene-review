@@ -8,9 +8,7 @@ causes primary hyperoxaluria type 1 (PH1, MIM:259900).
 - Peroxisomal aminotransferase that transaminates glyoxylate to glycine
   (glyoxylate + L-alanine -> glycine + pyruvate; EC 2.6.1.44) and thereby
   detoxifies glyoxylate, preventing its oxidation to oxalate
-  [UniProt P21549 FUNCTION; PMID:23229545 "Failure to transaminate glyoxylate
-  to glycine within the peroxisomes, allows glyoxylate to diffuse into the
-  cytosol where it is oxidized to the metabolic end product oxalate"].
+  [source: PMID:23229545 "Failure to transaminate glyoxylate to glycine within the peroxisomes, allows glyoxylate to diffuse into the cytosol where it is oxidized to the metabolic end product oxalate"] (UniProt P21549 FUNCTION).
 - Also catalyses serine:pyruvate transamination (EC 2.6.1.51; L-serine +
   pyruvate = 3-hydroxypyruvate + L-alanine) contributing to serine metabolism /
   gluconeogenesis [PMID:10347152].

@@ -287,8 +287,8 @@ rather than the core function of a ubiquitously expressed adaptor subunit
 
 The same reasoning covers GO:0098884 (postsynaptic neurotransmitter receptor
 internalization, ComplexPortal NAS), which has real experimental grounding on the rat
-ortholog [rat P62744 carries GO:0098884 IDA/EXP from PMID:17289840, "Molecular determinants
-for the interaction between AMPA receptors and the clathrin adaptor complex AP-2"], and the
+ortholog (rat P62744 carries GO:0098884 IDA/EXP from "Molecular determinants
+for the interaction between AMPA receptors and the clathrin adaptor complex AP-2" (PMID:17289840)), and the
 two GOC term-relationship IEAs it and GO:0048488 generate (GO:0098793 presynapse from
 GO:0048488; GO:0098794 postsynapse from GO:0098884).
 

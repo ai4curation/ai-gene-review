@@ -1,7 +1,7 @@
 # AP4S1 (human, Q9Y587) — review notes
 
 Working notes for the GO annotation review. Inline provenance as
-`[PMID:NNNN "verbatim quote"]`. 144 aa, chromosome 14, HGNC:575, PANTHER PTHR11753.
+`[source: PMID:NNNN "verbatim quote"]`. 144 aa, chromosome 14, HGNC:575, PANTHER PTHR11753.
 
 ## 0. Identity check
 

@@ -1,7 +1,7 @@
 # AHNAK2 (human, Q8IVF2) — review notes
 
 Journal for the GO annotation review. Provenance is recorded inline as
-`[PMID:x "quote"]`. The reproducible checks live in `AHNAK2-bioinformatics/`
+`[source: PMID:x "quote"]`. The reproducible checks live in `AHNAK2-bioinformatics/`
 and their findings are written up in that folder's `RESULTS.md`.
 
 ## The one-line finding

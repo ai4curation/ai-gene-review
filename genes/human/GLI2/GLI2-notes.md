@@ -1,7 +1,7 @@
 # GLI2 curation notes
 
 Working journal for the GO annotation review of human GLI2 (UniProt P10070, HGNC:4318).
-Provenance convention: `[PMID:xxxxx "verbatim supporting text"]`. Quotes are taken from
+Provenance convention: `[source: PMID:xxxxx "verbatim supporting text"]`. Quotes are taken from
 the cached records under `publications/`; where a cache is abstract-only this is stated
 explicitly, because a quote that is not in the cache cannot be used as `supporting_text`.
 

@@ -4,7 +4,7 @@
 402 Payment Required; Perplexity not configured). This notes file is my own literature
 synthesis, written from the cached publications in `publications/` and the UniProt record
 (`CASP1-uniprot.txt`), and replaces the usual `*-deep-research-<provider>.md` file. Every
-assertion carries inline provenance as `[PMID:NNN "quote"]`. No PMID is cited from memory;
+assertion carries inline provenance as `[source: PMID:NNN "quote"]`. No PMID is cited from memory;
 each cited title was checked against the cached `publications/PMID_*.md` record.
 
 ## Identity and architecture

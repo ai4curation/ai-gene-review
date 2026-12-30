@@ -1,7 +1,7 @@
 # AP5S1 (sigma-5) — research notes
 
 Working notes for the review of human AP5S1 (UniProt Q9NUS5). Provenance is inline as
-`[PMID:NNNN "verbatim quote"]`; structural measurements made for this review are cited as
+`[source: PMID:NNNN "verbatim quote"]`; structural measurements made for this review are cited as
 `file:human/AP5S1/AP5S1-bioinformatics/RESULTS.md`.
 
 ## 1. Identity, and what the record actually says

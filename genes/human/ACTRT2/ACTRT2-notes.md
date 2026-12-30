@@ -508,7 +508,7 @@ Three further reasons the reversal is right, not merely conceded:
 2. Two more independent sources prefer the parent: PAINT substituted `GO:0005198` at the adjacent
    node `PTN008986528` on the same day it rejected the child, and the affinage record's own GO
    grounding also lands on `GO:0005198`
-   `[source: file:human/ACTRT2/ACTRT2-deep-research-affinage.md "**molecular_activity:** GO:0005198 structural molecule activity, GO:0008092 cytoskeletal protein binding"]`. (The second half of
+   [source: file:human/ACTRT2/ACTRT2-deep-research-affinage.md "**molecular_activity:** GO:0005198 structural molecule activity, GO:0008092 cytoskeletal protein binding"]. (The second half of
    that line is a fold-to-activity leap and is not adopted; the ACTL7B review flagged the identical
    proposal for its gene.)
 3. Nothing real is lost. `GO:0005198` plus `GO:0033011` — a `GO:0005856` descendant — already

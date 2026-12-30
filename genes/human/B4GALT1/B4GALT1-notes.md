@@ -16,7 +16,7 @@
 
 - Transfers galactose from UDP-alpha-D-galactose in beta(1->4) linkage to non-reducing
   terminal GlcNAc of complex N-glycans and glycolipids, forming Galbeta1-4GlcNAc
-  (type-2 N-acetyllactosamine, LacNAc). [UniProt P15291 FUNCTION; PMID:16157350 "beta-1,4-Galactosyltransferase-I (beta4Gal-T1) transfers galactose from UDP-galactose to N-acetylglucosamine (GlcNAc) residues of the branched N-linked oligosaccharide chains of glycoproteins"]
+  (type-2 N-acetyllactosamine, LacNAc). [source: PMID:16157350 "beta-1,4-Galactosyltransferase-I (beta4Gal-T1) transfers galactose from UDP-galactose to N-acetylglucosamine (GlcNAc) residues of the branched N-linked oligosaccharide chains of glycoproteins"] (UniProt P15291 FUNCTION)
 - Branch specificity: prefers the 1,2-1,6-arm GlcNAc of biantennary N-glycans
   (~10-fold lower Km than the 1,3-arm). [source: PMID:16157350 "the K(m) of 1,2-1,6-arm is approximately tenfold lower than for 1,2-1,3-arm and 1,4-1,3-arm"]
 - Mn2+ is a required cofactor (crystallized with Mn2+ and GlcNAc/UDP). [UniProt CC COFACTOR; PMID:16157350]

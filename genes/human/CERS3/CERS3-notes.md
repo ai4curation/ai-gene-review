@@ -13,9 +13,7 @@ dihydroceramide/ceramide, at the ER membrane.
 
 - Among the six mammalian CerS, CERS3 is distinguished by high selectivity for
   **very-long- and ultra-long-chain (≥C22, up to ≥C26/C28) acyl-CoAs**
-  [UniProt FUNCTION; PMID:22038835 "we identified human and mouse ceramide
-  synthase 3 (CerS3), among ... to be exclusively required for the ULC-Cer
-  synthesis in vitro"].
+  [source: PMID:22038835 "we identified human and mouse ceramide synthase 3 (CerS3), among ... to be exclusively required for the ULC-Cer synthesis in vitro"] (UniProt FUNCTION).
 - CerS family members display "a high specificity towards acyl CoAs of different
   chain lengths"; K(m) toward sphinganine determined [PMID:17977534].
 - CERS3 is crucial for synthesis of ultra-long-chain ceramides (including

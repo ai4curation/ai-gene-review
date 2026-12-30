@@ -1,7 +1,7 @@
 # ARHGAP23 (Q9P227) — curation notes
 
 Working journal for the PAINT-campaign review. Provenance is recorded inline as
-`[PMID:NNNN "verbatim quote"]`. Quotes marked as coming from a cached publication were
+`[source: PMID:NNNN "verbatim quote"]`. Quotes marked as coming from a cached publication were
 checked as verbatim substrings of `publications/PMID_NNNN.md`; quotes from publisher
 supplementary files are reproduced by the committed script
 `ARHGAP23-bioinformatics/analyze_arhgap23.py`, which parses them rather than transcribing.

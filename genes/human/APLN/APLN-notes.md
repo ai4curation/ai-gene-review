@@ -1,7 +1,7 @@
 # APLN (apelin, Q9ULZ1) — review notes
 
 Working notes for the GO annotation review of human APLN. Inline provenance throughout:
-`[PMID:NNNN "verbatim quote"]`. Everything numeric that could be counted was counted, by
+`[source: PMID:NNNN "verbatim quote"]`. Everything numeric that could be counted was counted, by
 the scripts in `APLN-bioinformatics/` (see its `RESULTS.md`); nothing here is a
 recollection of a number.
 

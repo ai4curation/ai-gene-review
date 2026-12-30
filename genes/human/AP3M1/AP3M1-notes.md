@@ -1,7 +1,7 @@
 # AP3M1 (human, Q9Y2T2) — curation notes
 
 Reviewer journal for the PAINT/affinage wave-B review. Provenance is inline as
-`[PMID:NNNN "verbatim quote"]`. Everything asserted here is either quoted, computed in
+`[source: PMID:NNNN "verbatim quote"]`. Everything asserted here is either quoted, computed in
 `AP3M1-bioinformatics/`, or fetched from a named API during this session.
 
 ---

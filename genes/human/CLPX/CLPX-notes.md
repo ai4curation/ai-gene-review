@@ -45,8 +45,7 @@ protein quality control).
 
 - Mitochondrial ClpX activates δ-aminolevulinate synthase (ALAS), the first/rate-limiting enzyme of
   heme synthesis, by accelerating incorporation of the pyridoxal 5'-phosphate (PLP) cofactor
-  [UniProt FUNCTION; PMID:25957689 (Kardon et al. 2015, "Mitochondrial ClpX activates a key enzyme for
-  heme biosynthesis and erythropoiesis")]. UniProt: "Thanks to its chaperone activity, it also functions
+  (UniProt FUNCTION; Kardon et al. 2015, "Mitochondrial ClpX activates a key enzyme for heme biosynthesis and erythropoiesis" (PMID:25957689)). UniProt: "Thanks to its chaperone activity, it also functions
   in the incorporation of the pyridoxal phosphate cofactor into 5-aminolevulinate synthase, thereby
   activating 5-aminolevulinate (ALA) synthesis, the first step in heme biosynthesis."
 - CLPX also mediates heme-induced turnover of ALAS (degradation); the balance of activation vs.

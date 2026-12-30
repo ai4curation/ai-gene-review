@@ -20,7 +20,7 @@ Human CDC25 rescues a fission-yeast cdc25ts mutant (functional orthology).
 ## Activation / positive feedback
 Multisite phosphorylation by CDK1 (Thr48, Thr67, Ser122, Thr130, Ser168, Ser214) and PLK1
 converts CDC25C from an interphase-inhibited to a mitotically active state (positive feedback).
-[UniProt PTM; PMID:8119945 "only the phosphorylated form of cdc25 is highly effective in activating G2 cells into premature prophase"]
+[source: PMID:8119945 "only the phosphorylated form of cdc25 is highly effective in activating G2 cells into premature prophase"] (UniProt PTM)
 PLK1 docks on Cdc25C via its polo-box domain after Thr130 priming phosphorylation.
 [source: PMID:17307877 "Plk1 recognizes this region of Cdc25C upon Thr-130 phosphorylation"] [source: PMID:19597481 "the interaction between Plk1 PBD and its physiological binding target, phospho-Cdc25C"]
 PLK3 phosphorylates Ser191 to promote nuclear translocation.

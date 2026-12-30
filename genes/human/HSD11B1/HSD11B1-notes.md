@@ -12,7 +12,7 @@
 - Interconverts inactive cortisone <-> active cortisol (and 11-dehydrocorticosterone <->
   corticosterone). Bidirectional in vitro, but predominantly a REDUCTASE in vivo (cortisone
   -> cortisol), amplifying local glucocorticoid concentrations = "pre-receptor" glucocorticoid
-  activation [UniProt FUNCTION; PMID:15152005 "pre-receptor function"].
+  activation [source: PMID:15152005 "pre-receptor function"] (UniProt FUNCTION).
 - Directionality is set by NADPH supply: ER-lumenal hexose-6-phosphate dehydrogenase (H6PD)
   regenerates NADPH and drives HSD11B1 as an oxoreductase; the G6P transporter supplies H6PD
   substrate [UniProt ACTIVITY REGULATION; PMID:15280030 (Atanasov 2004), PMID:17593962].

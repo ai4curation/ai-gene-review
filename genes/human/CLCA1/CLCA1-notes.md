@@ -1,7 +1,7 @@
 # CLCA1 (human, UniProtKB:A8K7I4) — review notes
 
 Reviewer working notes for `CLCA1-ai-review.yaml`. Provenance is given inline as
-`[PMID:nnnn "verbatim text"]`. Everything quoted here was read from the cached
+`[source: PMID:nnnn "verbatim text"]`. Everything quoted here was read from the cached
 `publications/PMID_*.md` entry or the local file named.
 
 ## 1. What the protein is

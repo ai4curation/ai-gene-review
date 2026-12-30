@@ -9,7 +9,7 @@
 ## Verified function (grounded in UniProt Q9UJM8 + cached PMIDs)
 - Broad-specificity **(S)-2-hydroxy-acid oxidase** that **preferentially oxidises glycolate -> glyoxylate**,
   using O2 as physiological electron acceptor and producing **H2O2** (EC 1.1.3.15; RHEA:16789 / RHEA:25311).
-  [UniProt FUNCTION; PMID:10777549 abstract "most active on the two-carbon substrate, glycolate"].
+  [source: PMID:10777549 "most active on the two-carbon substrate, glycolate"] (abstract) (UniProt FUNCTION).
 - Also oxidises long-chain 2-hydroxy fatty acids (2-hydroxyhexadecanoate, 2-hydroxyoctanoate) with much
   lower efficiency -> contributes to fatty-acid alpha-oxidation [PMID:10777549; PMID:18215067].
 - Can also oxidise glyoxylate -> oxalate (EC 1.2.3.5) in vitro, but PMID:18215067 explicitly states this

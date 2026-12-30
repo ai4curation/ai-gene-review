@@ -3,7 +3,7 @@
 > The historical notes below are retained as a journal. The [2026-09-26 re-review](#2026-09-26-clingen-mendelian-re-review) supersedes the earlier action tally and the categorical peptide, extracellular-localization, unmapped-HP1-interface and disputed-Wnt conclusions in sections 2, 4–7 and 10. Current decisions are in the review YAML.
 
 Working journal for the PAINT + affinage review. Provenance is inline as
-`[PMID:xxxx "verbatim quote"]`.
+`[source: PMID:xxxx "verbatim quote"]`.
 
 ## 1. What the gene actually is
 

@@ -1,7 +1,7 @@
 # AHNAK (Q09666) — review notes
 
 Working journal for the GO annotation review. Provenance is given inline as
-`[PMID:xxxx "verbatim text"]` or as the query that produced a number.
+`[source: PMID:xxxx "verbatim text"]` or as the query that produced a number.
 
 ## What AHNAK is
 

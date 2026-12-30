@@ -1,7 +1,7 @@
 # AEBP2 — review notes
 
 Working journal for the PAINT + affinage review of human **AEBP2** (`UniProtKB:Q6ZN18`,
-`HGNC:24051`, 12p12.3). Provenance is recorded inline as `[PMID:x "quote"]`. Everything
+`HGNC:24051`, 12p12.3). Provenance is recorded inline as `[source: PMID:x "quote"]`. Everything
 numeric here is computed by `AEBP2-bioinformatics/analyze_aebp2.py`; see
 `AEBP2-bioinformatics/RESULTS.md` for the tables, which are the claims.
 

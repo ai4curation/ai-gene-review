@@ -18,10 +18,7 @@ doing any research; retrying does not help. Per project policy I did NOT fabrica
 
 - **Cystathionine gamma-lyase**: catalyses the LAST/second step of the transsulfuration
   pathway (methionine -> cysteine), cleaving L,L-cystathionine into L-cysteine, NH4+ and
-  2-oxobutanoate. PLP (pyridoxal-5'-phosphate)-dependent. [UniProt FUNCTION;
-  PMID:10212249 abstract "high gamma-lyase activity toward L-cystathionine (Km = 0.5 mM,
-  Vmax = 2.5 units/mg) with an optimum pH of 8.2"; PMID:19428278 "the enzyme that
-  catalyzes the conversion of cystathionine to cysteine, ammonia, and 2-oxobutyrate"].
+  2-oxobutanoate. PLP (pyridoxal-5'-phosphate)-dependent. [source: PMID:10212249 "high gamma-lyase activity toward L-cystathionine (Km = 0.5 mM, Vmax = 2.5 units/mg) with an optimum pH of 8.2"] (abstract) [source: PMID:19428278 "the enzyme that catalyzes the conversion of cystathionine to cysteine, ammonia, and 2-oxobutyrate"] (UniProt FUNCTION).
 - **H2S biosynthesis (second physiological function)**: uses L-cysteine and
   L-homocysteine (at lower rates) to generate the gasotransmitter hydrogen sulfide.
   [source: PMID:19019829 "an enzyme responsible for the production of H(2)S"] (title) [PMID:22169477; not found word for word in our copy: cystathionine-γ-lyase (CSE) ... largely responsible for the production of H(2)S in mammals]. UniProt lists CATALYTIC ACTIVITY reactions for L-cysteine ->
