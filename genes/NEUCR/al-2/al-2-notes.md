@@ -45,8 +45,7 @@
   [source: file:NEUCR/al-2/al-2-uniprot.txt "Reaction=2 (2E,6E,10E)-geranylgeranyl diphosphate = 15-cis-phytoene + 2"].
 - all-trans-lycopene = gamma-carotene (RHEA:32219); gamma-carotene =
   all-trans-beta-carotene (RHEA:32239); both EC 5.5.1.19
-  [file:...uniprot.txt "Reaction=all-trans-lycopene = gamma-carotene";
-  "Reaction=gamma-carotene = all-trans-beta-carotene"].
+  [source: file:NEUCR/al-2/al-2-uniprot.txt "Reaction=all-trans-lycopene = gamma-carotene"] [source: file:NEUCR/al-2/al-2-uniprot.txt "Reaction=gamma-carotene = all-trans-beta-carotene"].
 - Native flux: al-2 phytoene synthase -> al-1 desaturations -> al-2 cyclase forms
   torulene (from 3,4-didehydrolycopene) / gamma-carotene; cao-2 cleaves, ylo-1
   oxidizes to neurosporaxanthin [source: file:NEUCR/al-2/al-2-uniprot.txt "Torulene is the substrate of the dioxidase cao-2"] (deep-research pathway section). Single cyclizations

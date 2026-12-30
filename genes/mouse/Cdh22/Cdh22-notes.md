@@ -20,7 +20,9 @@ online 2026-11-26); cited by DOI, cached at `publications/DOI_10.1038_s41593-026
 
 ### New finding (Kroon et al. 2026): CDH22 is the FEZF2 effector for PV+ perisomatic inhibition
 - CDH22 is one of three top-ranked cell-surface molecules (with Cntn6, Igsf21) downregulated
-  when L5 ET neuron activity is lowered [source: DOI:10.1038/s41593-026-02515-6 "the three top-ranked genes downregulated by a reduction in the activity of L5 ET neurons, Cdh22, Cntn6 and Igsf21, encode cell-surface molecules"]. It functions **downstream of the transcription factor FEZF2**
+  when L5 ET neuron activity is lowered [DOI:10.1038/s41593-026-02515-6 "the three top-ranked
+  genes downregulated by a reduction in the activity of L5 ET neurons, Cdh22, Cntn6 and Igsf21,
+  encode cell-surface molecules"]. It functions **downstream of the transcription factor FEZF2**
   in an activity-dependent manner [... "the cell-surface molecule CDH22 functions downstream of
   FEZF2 in L5 ET pyramidal cells in an activity-dependent manner"]: FEZF2 overexpression raises
   Cdh22 (+22%) [... "overexpression of Fezf2 increases Cdh22 expression"], shFezf2 abolishes the

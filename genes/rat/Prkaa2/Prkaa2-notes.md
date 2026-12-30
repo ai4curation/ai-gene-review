@@ -34,7 +34,7 @@ New evidence: AMPK may actually suppress autophagy under certain conditions, par
 
 AMPK α2 responds to:
 1. **AMP:ATP ratio changes**: Primary activation mechanism
-2. **Upstream kinases**: LKB1 complex "Complexes between the LKB1 tumor suppressor, STRAD alpha/beta and MO25 alpha/beta are upstream kinases in the AMP-activated protein kinase cascade." (PMID:14511394)
+2. **Upstream kinases**: LKB1 complex [source: PMID:14511394 "Complexes between the LKB1 tumor suppressor, STRAD alpha/beta and MO25 alpha/beta are upstream kinases in the AMP-activated protein kinase cascade."]
 3. **Calcium signaling**: [PMID:25788287 studies show calcium-dependent activation]
 4. **Pharmacological activators**: Caffeine [PMID:19608206], AICAR, metformin
 

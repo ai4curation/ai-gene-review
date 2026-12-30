@@ -14,7 +14,7 @@
 
 ## ISO donor-trace conclusions
 
-- Every mouse ISO annotation in `Ghr-goa.tsv` traces to either human `UniProtKB:P10912` or rat `RGD:2687`/`UniProtKB:P16310` [file:mouse/Ghr/Ghr-goa.tsv; not found word for word: ISO rows use WITH/FROM values pointing to human P10912 or rat RGD:2687.].
+- Every mouse ISO annotation in `Ghr-goa.tsv` traces to either human `UniProtKB:P10912` or rat `RGD:2687`/`UniProtKB:P16310` [file:mouse/Ghr/Ghr-goa.tsv: ISO rows use WITH/FROM values pointing to human P10912 or rat RGD:2687.].
 - The detailed donor trace is in [file:mouse/Ghr/Ghr-iso-donor-trace.md; not found word for word: Current donor tracing distinguishes direct donor experiments from circular or stale ISO chains.].
 - Rat donor `P16310` is the main circularity problem: it has genuine direct experimental support for JAK2/STAT5-oriented terms, but several rat donor annotations are themselves ISO from human GHR, and rat also carries NOT annotations for receptor internalization and cycloheximide response [file:mouse/Ghr/Ghr-iso-donor-trace.md; not found word for word: Rat donor P16310 carries direct JAK2/STAT5 experiments but also multiple ISO-from-human terms and NOT annotations for GO:0031623 and GO:0046898.].
 - Broad cytokine-family IBA terms need extra skepticism. The mouse UniProt record places GHR in PANTHER subfamily `PTHR23037:SF46 INTERLEUKIN 5 RECEPTOR SUBUNIT ALPHA`, which is a clear warning sign for paralog-driven over-transfer of generic cytokine receptor terms [file:mouse/Ghr/Ghr-uniprot.txt, "PANTHER; PTHR23037:SF46; INTERLEUKIN 5 RECEPTOR SUBUNIT ALPHA; 1."].

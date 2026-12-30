@@ -4,7 +4,7 @@
 - **UniProt Accession:** `A0A0H2M2E3` (`A0A0H2M2E3_VARPD`, unreviewed TrEMBL, 232 aa)
 - **Gene Symbol / Locus Tag:** `tonB` / `VPARA_25820`
 - **Organism:** *Variovorax paradoxus* strain TBEA6 (`NCBITaxon:34073`)
-- **Genomic Neighborhood:** Encoded on contig `JZWI01000012` (`KLN56276.1`) immediately upstream of the outer-membrane TonB-dependent ferric-siderophore receptor `bfrD1` (`VPARA_25830`, `KLN56277.1`, `A0A0H2M677`) [source: file:VARPD/tonB/tonB-uniprot.txt "DE SubName: Full=Gram-negative bacterial tonB protein {ECO:0000313|EMBL:KLN56276.1};"].
+- **Genomic Neighborhood:** Encoded on contig `JZWI01000012` (`KLN56276.1`) immediately upstream of the outer-membrane TonB-dependent ferric-siderophore receptor `bfrD1` (`VPARA_25830`, `KLN56277.1`, `A0A0H2M677`) [source: file:VARPD/tonB/tonB-uniprot.txt "SubName: Full=Gram-negative bacterial tonB protein {ECO:0000313|EMBL:KLN56276.1};"].
 - **Domain Architecture:**
   - Residues 18–35: N-terminal inner-membrane transmembrane helix (`SAM:Phobius`)
   - Residues 58–143: Proline-rich periplasmic linker (`COMPBIAS` Pro residues at 59–87 and 95–135)
@@ -12,7 +12,7 @@
 
 ## 2. Pathway Context & Module Linkage
 - **Pathway Module:** [`modules/bacterial_tonb_siderophore_import.yaml`](file:///Users/cjm/orca/workspaces/ai-gene-review/aigr-variovorax/modules/bacterial_tonb_siderophore_import.yaml) (`MODULE:bacterial_tonb_siderophore_import`).
-- **Role in Module:** Step 1 inner-membrane proton-motive-force energy transducer (`tonB`) within the TonB–ExbB–ExbD complex (`GO:0098797`), extending across the periplasm (`GO:0030288`) to engage the TonB box of outer-membrane TonB-dependent ferric-siderophore receptors such as `bfrD1` (`VPARA_25830`) [PMID:20420522; quoted from the paper, not in our copy: The C-terminal domain of TonB (residues ~150-239 in E. coli) crosses the periplasm to bind the TonB box of ligand-loaded TBDTs, mechanically pulling or partially unfolding the plug domain to open a translocation channel for the ferric-siderophore across the outer membrane.].
+- **Role in Module:** Step 1 inner-membrane proton-motive-force energy transducer (`tonB`) within the TonB–ExbB–ExbD complex (`GO:0098797`), extending across the periplasm (`GO:0030288`) to engage the TonB box of outer-membrane TonB-dependent ferric-siderophore receptors such as `bfrD1` (`VPARA_25830`) [PMID:20420522; not found word for word in our copy: The C-terminal domain of TonB (residues ~150-239 in E. coli) crosses the periplasm to bind the TonB box of ligand-loaded TBDTs, mechanically pulling or partially unfolding the plug domain to open a translocation channel for the ferric-siderophore across the outer membrane.].
 
 ## 3. Review of Existing GOA Annotations
 - **`GO:0031992` (`energy transducer activity`, IEA) -> `ACCEPT`:** Core molecular function.

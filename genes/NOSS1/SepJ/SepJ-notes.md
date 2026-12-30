@@ -6,7 +6,7 @@ proteins of filamentous, heterocyst-forming cyanobacteria.
 
 ## Discovery and naming
 - The gene was identified independently and near-simultaneously by two groups. Flores et al.
-  named it *sepJ* for its **sep**tal localization [PMID:17369306; quoted from the paper, not in our copy: the sepJ gene (open reading frame alr2338 of the Anabaena sp. genome)], while Nayar et al. named it *fraG* from a
+  named it *sepJ* for its **sep**tal localization [PMID:17369306; not found word for word in our copy: the sepJ gene (open reading frame alr2338 of the Anabaena sp. genome)], while Nayar et al. named it *fraG* from a
   filament-fragmentation screen [PMID:17259632 "The gene alr2338 (designated fraG herein),
   located immediately upstream of the master regulator of differentiation hetR"]. The two
   names refer to the same locus; *sepJ* is the more widely used designation.

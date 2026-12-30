@@ -5,8 +5,7 @@
 The KT2440 DsbB1 function and localization statements are explicitly marked
 "By similarity" and the entry has protein-existence level 3. The review
 therefore describes this paralog as predicted rather than directly assayed
-[file:genes/PSEPK/dsbB1/dsbB1-uniprot.txt, "Acts by oxidizing the DsbA protein
-(By similarity)."].
+[source: file:PSEPK/dsbB1/dsbB1-uniprot.txt "Acts by oxidizing the DsbA protein (By similarity)."].
 
 The official GO definition for GO:0015035 is "Catalysis of the reaction: a
 protein with reduced sulfide groups = a protein with oxidized disulfide bonds."
@@ -31,6 +30,6 @@ Official QuickGO defines GO:0015035 as “Catalysis of the reaction: a protein w
 
 The exact target is P59345, Pseudomonas putida KT2440, with locus PP_0809. PMID:24327342 uses P. aeruginosa PA14 and is comparative evidence, not a KT2440 experiment. No equivalence of numbered paralogs, substrate list, physiological redundancy, or quantitative catalytic rates is inferred from matching symbols.
 
-The reviewed sequence belongs to the DsbB family, carries the HAMAP MF_00286 signature, and has four membrane helices plus two conserved redox cysteine pairs. These independent features support transfer of the sulfur-donor/quinone-acceptor catalytic mechanism [PMID:12853466, PMID:24327342; quoted from the paper, not in our copy: both PaDsbB1 and PaDsbB2 shuttle electrons from PaDsbA1 to membrane-bound quinones.]. A NEW IC GO:0016672 records this inferred MF because the five historical rows contain no GO:0016491/GO:0016667 ancestor to refine, and GO:0015035 and GO:0009055 are not its ancestors or descendants. This is not a new process assertion or a target-specific enzyme assay. The proposed native roles of the two KT2440 paralogs remain unresolved.
+The reviewed sequence belongs to the DsbB family, carries the HAMAP MF_00286 signature, and has four membrane helices plus two conserved redox cysteine pairs. These independent features support transfer of the sulfur-donor/quinone-acceptor catalytic mechanism [source: PMID:24327342 "both PaDsbB1 and PaDsbB2 shuttle electrons from PaDsbA1 to membrane-bound quinones."] (PMID:12853466). A NEW IC GO:0016672 records this inferred MF because the five historical rows contain no GO:0016491/GO:0016667 ancestor to refine, and GO:0015035 and GO:0009055 are not its ancestors or descendants. This is not a new process assertion or a target-specific enzyme assay. The proposed native roles of the two KT2440 paralogs remain unresolved.
 
 Current action counts: {"ACCEPT": 4, "MODIFY": 1, "NEW": 1}.

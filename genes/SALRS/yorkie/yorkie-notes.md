@@ -42,9 +42,9 @@ our own sequence analysis in `yorkie-bioinformatics/` (RESULTS.md).
 
 ## Experimental findings (Combredet & Brunet preprint, full text cached)
 
-- [source: DOI:10.1101/2024.07.13.603360 "Growth curves indicated that yorkiepac1 KO cells proliferated at a similar rate to the wild type"]
+- [DOI:10.1101/2024.07.13.603360 "Growth curves indicated that yorkiepac1 KO cells proliferated at a similar rate to the wild type"]
   (doubling about 8.5 h versus 8.1 h).
-- [source: DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type (11.6 ± 1.7 cells and 9.8 ± 3.1 cells"].
+- [DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type (11.6 ± 1.7 cells and 9.8 ± 3.1 cells"].
 - [PMID:41037400 "RNA sequencing revealed that Warts and Yorkie regulated several extracellular matrix genes involved in multicellularity (including couscous)"] - direction of regulation not in the abstract.
 
 ## Review decisions (summary)

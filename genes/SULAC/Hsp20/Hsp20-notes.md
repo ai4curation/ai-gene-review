@@ -22,7 +22,7 @@ Key findings:
 "Archaeal Hsp14 drives substrate shuttling between small heat shock proteins and thermosome"
 
 Key findings relevant to Hsp20:
-- Hsp20 forms hetero-oligomers with Hsp14 at 50-70 degrees C [source: PMID:34637594 "hetero-oligomer formation only at higher temperatures (50 °C-70"]
+- Hsp20 forms hetero-oligomers with Hsp14 at 50-70 degrees C [source: PMID:34637594 "hetero-oligomer formation only at higher temperatures (50 °C-70 °C)."]
 - Hsp20-captured substrates can be transferred via Hsp14 to the thermosome [PMID:34637594 "Hsp14 could transfer sHsp-captured substrate proteins to Hsp60"]
 
 ### PMID:37516156 - Bhowmick et al. (2023) Res Microbiol

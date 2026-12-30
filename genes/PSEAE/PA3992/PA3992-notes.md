@@ -10,7 +10,7 @@ name in UniProt; folder and symbol use the locus tag. PMID:27035839 cached with 
 
 - Lee et al. 2016 (PMID:27035839, full text): [PMID:27035839 "We describe here the properties of SltB3 (also referred to as SltH; the gene for which is annotated as PA3992), a soluble LT of P."]
   SltB3 is exolytic: [PMID:27035839 "The ultimate product of the reaction is N-acetylglucosamine-1,6-anhydro-N-acetylmuramic acid."]
-  Kinetics on a synthetic tetrasaccharide-pentapeptide substrate: [source: PMID:27035839 "The purified recombinant SltB3 turned over 1 (Figure 2B), with the following kinetics parameters: kcat = 19.9"]
+  Kinetics on a synthetic tetrasaccharide-pentapeptide substrate: [source: PMID:27035839 "The purified recombinant SltB3 turned over 1 (Figure 2B), with the following kinetics parameters: kcat = 19.9 ± 0.8 s−1"]
   It also processes a 20-sugar peptidoglycan strand; X-ray structures (5ANZ, 5AO7, 5AO8) show four
   domains in an annulus through which the glycan strand threads.
 - UniProt predicts a lipobox (PRU00303, Cys31), but the paper calls SltB3 a soluble LT and

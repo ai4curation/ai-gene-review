@@ -5,7 +5,7 @@
   water to acetaldehyde plus phosphate [source: file:PSEPK/phnX/phnX-uniprot.txt "Reaction=phosphonoacetaldehyde + H2O = acetaldehyde + phosphate + H(+);"]
 - The specific family evidence is concordant across HAMAP MF_01375, InterPro
   IPR006323, NCBIfam TIGR01422, and PANTHER PTHR43434:SF19
-  [source: file:PSEPK/phnX/phnX-uniprot.txt "DR InterPro; IPR006323; Phosphonoacetald_hydro."].
+  [source: file:PSEPK/phnX/phnX-uniprot.txt "InterPro; IPR006323; Phosphonoacetald_hydro."].
 - The TreeGrafter phosphoglycolate-phosphatase and DNA-repair annotations are
   inconsistent with the exact PhnX subfamily and reaction and are removed.
 - Direct 2-aminoethylphosphonate:pyruvate aminotransferase and phosphonatase

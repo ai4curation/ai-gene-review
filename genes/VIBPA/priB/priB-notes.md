@@ -17,7 +17,7 @@ No direct experimental characterization exists for the *V. parahaemolyticus* Pri
 
 ## Key Molecular Function
 
-- **ssDNA binding**: PriB binds ssDNA via its OB-fold. Binding is cooperative and salt-sensitive [PMID:16935876; quoted from the paper, not in our copy: PriB–ssDNA binding can be cooperative and salt-sensitive]. Key residues in *E. coli* include Phe42, Trp47, and Lys82 (L45 loop) [PMID:15350383; quoted from the paper, not in our copy: WT Kd = 34.6 nM]. PriB uses a binding mode distinct from tetrameric SSB despite structural similarity.
+- **ssDNA binding**: PriB binds ssDNA via its OB-fold. Binding is cooperative and salt-sensitive [source: file:VIBPA/priB/priB-deep-research-falcon.md "PriB–ssDNA binding can be cooperative and salt-sensitive"] (PMID:16935876). Key residues in *E. coli* include Phe42, Trp47, and Lys82 (L45 loop) [PMID:15350383; quoted from the paper, not in our copy: WT Kd = 34.6 nM]. PriB uses a binding mode distinct from tetrameric SSB despite structural similarity.
 
 - **Scaffolding/adapter function**: PriB stabilizes PriA on DNA and facilitates DnaT recruitment. It is not an enzyme - it functions through protein-protein and protein-DNA interactions [PMID:16935876, PMID:28096444].
 

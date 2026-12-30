@@ -26,7 +26,7 @@ This means Ifi204 is NOT a simple 1:1 ortholog of human IFI16 -- it is a product
 
 ### 1. Cytosolic DNA sensor / Innate immune signaling
 - Cooperates with cGAS to sense dsDNA and activate STING-dependent type I IFN pathway [PMID:25710914, "cGAS and Ifi204 cooperate to produce type I IFNs in response to Francisella infection"]
-- Gets acetylated upon bacterial infection, translocates from nucleus to cytoplasm, recruits STING for TBK1-IRF3 activation and IFN-beta release "The Central Role of IFI204 in IFN-β Release and Autophagy Activation during Mycobacterium bovis Infection." (PMID:28529930)
+- Gets acetylated upon bacterial infection, translocates from nucleus to cytoplasm, recruits STING for TBK1-IRF3 activation and IFN-beta release [source: PMID:28529930 "The Central Role of IFI204 in IFN-β Release and Autophagy Activation during Mycobacterium bovis Infection."]
 - IFI204 KO mice show increased susceptibility to S. aureus pulmonary infection, with decreased inflammatory cytokines, impaired STING-IRF3 and NF-kB pathways, and defective extracellular trap formation [PMID:30936875, "DNA Sensor IFI204 Contributes to Host Defense Against Staphylococcus aureus Infection in Mice"]
 - Crystal structure of HINab:dsDNA complex reveals non-sequence-specific binding mode via alpha-2 helices and linker [PMID:33619523, "Structural mechanism of DNA recognition by the p204 HIN domain"]
 

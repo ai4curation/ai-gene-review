@@ -26,7 +26,7 @@
   artifact from which those calculations can be reproduced.
 - OpenScientist proposed PP_3298/Q88HQ5 as a second PncC. Direct UniProt review
   confirms a 167-aa TIGR00199/IPR008136/PF02464 protein but no EC, GO activity,
-  PncC name, or experiment [source: file:PSEPK/PP_3298/PP_3298-uniprot.txt "SubName: Full=CinA domain protein"].
+  PncC name, or experiment [UniProtKB:Q88HQ5; not found word for word: SubName: Full=CinA domain protein].
   It is included as a hole-filled, unresolved family paralog, not as a
   replacement for the better-annotated Q88ME5 or as a catalytic module member.
 - PncA gap: exact searches of proteome UP000000556 found no `pncA`, EC 3.5.1.19,

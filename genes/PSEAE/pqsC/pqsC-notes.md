@@ -15,14 +15,14 @@ in the *pqs* quorum-sensing pathway.
   coupling of 2-ABA to an octanoyl group carried on PqsC** to give
   **2-heptyl-4(1H)-quinolone (HHQ)**, the direct precursor of PQS
   (2-heptyl-3-hydroxy-4(1H)-quinolone; PqsH then adds the 3-OH).
-  [source: PMID:24239007 "PqsD enzyme mediates the synthesis of 2-aminobenzoylacetate (2-ABA) from anthraniloyl-CoA and malonyl-CoA, then (2) the decarboxylating coupling of 2-ABA to an octanoate group linked to PqsC produces HHQ. PqsB is tightly associated with PqsC and required for the second step.Our"]
+  [source: PMID:24239007 "PqsD enzyme mediates the synthesis of 2-aminobenzoylacetate (2-ABA) from anthraniloyl-CoA and malonyl-CoA, then (2) the decarboxylating coupling of 2-ABA to an octanoate group linked to PqsC produces HHQ. PqsB is tightly associated with PqsC and required for the second step.Our findings rule out the long standing hypothesis that 3-ketofatty"]
 - **EC 2.3.1.230** "2-heptyl-4(1H)-quinolone synthase": reaction
   `(2-aminobenzoyl)acetate + octanoyl-CoA + H+ = 2-heptyl-4(1H)-quinolone + CO2 + CoA`
   (UniProt Q9I4X1; ECO:0000269|PMID:24239007, ECO:0000269|PMID:26811339).
 - **Crystal structure (PDB 5DWZ)**: PqsBC is an obligate **heterodimer**; PqsC
   carries the catalytic active site **Cys-129 / His-269**; PqsB lacks these
   catalytic residues and is the non-catalytic partner.
-  [PMID:26811339; quoted from the paper, not in our copy: unique for its heterodimeric arrangement and an active site composed of Cys-129 and His-269]
+  [PMID:26811339; not found word for word in our copy: unique for its heterodimeric arrangement and an active site composed of Cys-129 and His-269]
 
 ## Annotation issues identified
 

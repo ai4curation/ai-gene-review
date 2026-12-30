@@ -71,7 +71,10 @@ settled it:
   [PMID:21454481 "PhzE utilizes chorismate and glutamine to synthesize
   2-amino-2-desoxyisochorismate (ADIC) in the first step of phenazine
   biosynthesis"], and the distinction has been checked against a close homologue
-  [source: PMID:18646313 "PhzE has the sequence signature of an anthranilate synthase, but recent evidence indicates that it catalyzes the production of 2-amino-2-deoxyisochorismate [corrected] (ADIC), an intermediate in the two-step anthranilate synthase reaction, not anthranilate"].
+  [PMID:18646313 "PhzE has the sequence signature of an anthranilate synthase,
+  but recent evidence indicates that it catalyzes the production of
+  2-amino-2-deoxyisochorismate [corrected] (ADIC), an intermediate in the
+  two-step anthranilate synthase reaction, not anthranilate"].
 - UniProt's current FUNCTION line says the same thing, with experimental evidence
   codes: PhnAB makes "anthranilate, a precursor for Pseudomonas quinolone signal
   (2-heptyl-3-hydroxy-4-quinolone; PQS) production which is required to induce

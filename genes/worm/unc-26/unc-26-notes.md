@@ -30,7 +30,7 @@ modules/synaptic_vesicle_endocytosis.yaml (GO:0004439 -> GO:0016191).
 - [PMID:29962934 "Endophilin A and synaptojanin were not absolutely required for the ultrafast/bulk endocytosis step at the PM, because in unc-26 (encoding synaptojanin) and unc-57 mutants, LVs/endosomes were still formed after optogenetic stimulation."]
 - [PMID:29962934 "At the same time, the breakdown of these LVs into new SVs was strongly attenuated in both unc-26 and unc-57 mutants, arguing that the two proteins act at the step of SV formation from the endosome."]
 - PUFA dependence of synaptic UNC-26
-  [source: PMID:18094048 "The levels of GFP::UNC-26 fluorescence detected in the dorsal nerve cord were drastically reduced in fat-3(wa22) mutants in comparison to WT animals (26.9"]
+  [source: PMID:18094048 "The levels of GFP::UNC-26 fluorescence detected in the dorsal nerve cord were drastically reduced in fat-3(wa22) mutants in comparison to WT animals (26.9 ± 2.9%"]
 - PIP2 homeostasis / ttx-7 suppression
   [PMID:22446320 "The unc-26 mutation substantially suppressed the localization defects of synaptic proteins in ttx-7 mutants (Figure 4 and Table1)."]
 

@@ -38,7 +38,8 @@ MCP returned no PMC full text for PMC4553816 beyond the abstract and Significanc
   crystallographic structure of the catalytic domain of A-PGS from the opportunistic human pathogen
   Pseudomonas aeruginosa."]; [PMID:26261323 "Substrate recognition of A-PGS versus L-PGS was investigated
   using misacylated tRNA variants."]. "Lipid homeostasis" appears only in the general framing
-  [source: PMID:26261323 "Lipid homeostasis is a fundamental process for understanding antimicrobial susceptibility."]; the paper does not measure lipid levels or their maintenance in cells.
+  [PMID:26261323 "Lipid homeostasis is a fundamental process for understanding antimicrobial
+  susceptibility."]; the paper does not measure lipid levels or their maintenance in cells.
 - Specificity: P. aeruginosa naturally makes A-PG, not L-PG [PMID:22267511 "chimeric mutant strains
   producing lysyl-phosphatidylglycerol (L-PG) instead of the naturally occurring alanyl-phosphatidylglycerol
   (A-PG)"]. A-PGS and L-PGS specificity is not encoded in an obvious motif [PMID:22267511 "the specificity of

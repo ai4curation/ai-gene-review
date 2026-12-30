@@ -59,7 +59,7 @@ The authoritative review is O'Leary, Park & Plaxton 2011 [PMID:21524275]:
 - The well-studied role of PEPC in photosynthesis is restricted to the dedicated C4/CAM
   isoforms; PEPC ALSO does a broad set of NON-photosynthetic jobs, dominated by
   anaplerosis:
-  [source: PMID:21524275 "The critical role of PEPC in assimilating atmospheric CO(2) during C(4) and Crassulacean acid metabolism photosynthesis has been studied extensively. PEPC also fulfils a broad spectrum of non-photosynthetic functions, particularly the anaplerotic replenishment of tricarboxylic acid cycle intermediates"]
+  [source: PMID:21524275 "The critical role of PEPC in assimilating atmospheric CO(2) during C(4) and Crassulacean acid metabolism photosynthesis has been studied extensively. PEPC also fulfils a broad spectrum of non-photosynthetic functions, particularly the anaplerotic replenishment of tricarboxylic acid cycle intermediates consumed during biosynthesis and nitrogen assimilation."]
 
 C4/CAM photosynthetic PEPC isoforms evolved repeatedly and independently from
 non-photosynthetic C3 progenitor genes by gene duplication and acquisition of

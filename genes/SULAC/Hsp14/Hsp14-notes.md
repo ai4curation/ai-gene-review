@@ -12,7 +12,7 @@ Hsp14 is a small heat shock protein (sHSP) of the alpha-crystallin/Hsp20 family 
 Key findings:
 - Hsp14 dimer is the active form; forms oligomeric storage form at higher temperature [PMID:34637594 "the dimer is the active form of Hsp14, and it forms an oligomeric storage form at a higher temperature"]
 - Rapid subunit exchange between dimeric states; rate increases with temperature [PMID:34637594 "the dynamics of the Hsp14 oligomer are maintained by rapid subunit exchange between the dimeric states"]
-- Forms hetero-oligomers with Hsp20 at 50-70 degrees C via subunit exchange [source: PMID:34637594 "hetero-oligomer formation only at higher temperatures (50 °C-70"]
+- Forms hetero-oligomers with Hsp20 at 50-70 degrees C via subunit exchange [source: PMID:34637594 "hetero-oligomer formation only at higher temperatures (50 °C-70 °C)."]
 - Direct physical interaction between Hsp14 and Hsp60 (thermosome), enthalpy-driven [PMID:34637594 "an enthalpy-driven direct physical interaction between Hsp14 and Hsp60"]
 - Hsp14 transfers sHsp-captured substrate proteins to Hsp60 for refolding [PMID:34637594 "Hsp14 could transfer sHsp-captured substrate proteins to Hsp60, which then refolds them back to their active form"]
 - Fills the substrate transfer role normally played by Hsp70 in other organisms [PMID:34637594 "In the absence of Hsp70, how aggregating protein substrates are transferred to Hsp60 for refolding remains elusive"]

@@ -5,7 +5,7 @@ nhr-80 (H10E21.3) encodes a nuclear hormone receptor in C. elegans, homologous t
 
 ## Core Pathway: LIPL-4 → LBP-8 → NHR-80
 
-NHR-80 is the downstream nuclear receptor in the lysosome-to-nucleus retrograde lipid signaling pathway [source: PMID:25554789 "directly bound to LBP-8 and NHR-80 proteins, activated transcription of target genes of NHR-49 and NHR-80, and promoted longevity"].
+NHR-80 is the downstream nuclear receptor in the lysosome-to-nucleus retrograde lipid signaling pathway [source: PMID:25554789 "Among them, oleoylethanolamide directly bound to LBP-8 and NHR-80 proteins, activated transcription of target genes of NHR-49 and NHR-80, and promoted longevity"].
 
 ## OEA Receptor Function
 - OEA directly binds NHR-80 (Kd ~7.8 µM) measured by intrinsic fluorescence [PMID:25554789 "OEA binding significantly decreased the fluorescence intensity of the NHR-80 fusion protein in a dose-dependent manner"]

@@ -58,8 +58,8 @@ from FLS2/EFR and it matters for term choice (see "Ontology notes" below).
 - PEPR1 interacts specifically with the receptor-like cytoplasmic kinases BIK1 and PBL1 and
   phosphorylates BIK1 in response to Pep1
   [source: PMID:23431184 "PEPR1 specifically interacts with receptor-like cytoplasmic kinases botrytis-induced kinase 1 (BIK1) and PBS1-like 1 (PBL1) to mediate Pep1-induced defenses"].
-  The same paper places PEPRs/BIK1 in ethylene-amplified immunity: "ET-induced \nexpression of
-  defense genes and resistance to Botrytis cinerea were compromised \nin pepr1/pepr2 and bik1
+  The same paper places PEPRs/BIK1 in ethylene-amplified immunity: "ET-induced expression of
+  defense genes and resistance to Botrytis cinerea were compromised in pepr1/pepr2 and bik1
   mutants".
 - The isolated cytoplasmic domain autophosphorylates on Thr and strongly on Tyr; Tyr995 is the
   major in-vitro Tyr autophosphorylation site, and PEPR1(Y995F)/PEPR1(Y995D) transgenics in the

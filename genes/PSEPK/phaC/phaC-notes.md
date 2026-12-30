@@ -2,7 +2,7 @@
 
 ## Identity
 
-- UniProt Q88D23 is the KT2440 entry for `phaC-II`, locus `PP_5005` [file:PSEPK/phaC/phaC-uniprot.txt; not found word for word: GN Name=phaC-II {ECO:0000313|EMBL:AAN70571.1}; OrderedLocusNames=PP_5005 {ECO:0000313|EMBL:AAN70571.1};].
+- UniProt Q88D23 is the KT2440 entry for `phaC-II`, locus `PP_5005` [source: file:PSEPK/phaC/phaC-uniprot.txt "Name=phaC-II {ECO:0000313|EMBL:AAN70571.1}; OrderedLocusNames=PP_5005 {ECO:0000313|EMBL:AAN70571.1};"].
 - The deep-research output consistently maps the requested `phaC` review target to `phaC-II/phaC2` rather than a distinct `phaC` exact symbol entry [file:PSEPK/phaC/phaC-deep-research-openai.md, "The gene **phaC-II** (UniProt Q88D23) in *P. putida* KT2440 encodes **poly(3-hydroxyalkanoate) synthase 2**"].
 
 ## Functional Summary

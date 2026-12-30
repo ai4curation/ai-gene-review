@@ -2,7 +2,7 @@
 
 ## Gene Overview
 
-nhr-49 (K10C3.6) encodes a nuclear hormone receptor in C. elegans (UniProt: O45666), classified as an orphan receptor belonging to the HNF4 (hepatocyte nuclear factor 4) family [PMID:15719061 "Despite its sequence relationship with the mammalian hepatocyte nuclear factor 4 receptor, the biological activities of nhr-49 were most similar to those of the mammalian PPARs"]. NHR-49 is a central regulator of lipid metabolism, functioning analogously to mammalian PPARalpha in controlling fatty acid beta-oxidation and desaturation [PMID:15719061 "nhr-49 served as a key regulator of fat usage, modulating pathways that control the consumption of fat and maintain a normal balance of fatty acid saturation"]. The protein contains a C4-type zinc finger DNA-binding domain (aa 8-83), a nuclear receptor ligand-binding domain (aa 157-422), and a 9aaTAD transactivation motif (aa 413-421). Four isoforms (a-d) are produced by alternative splicing. NHR-49 acts as a hub nuclear receptor that partners with distinct co-factors (NHR-80, NHR-66, NHR-13) to regulate separate branches of lipid metabolism [source: PMID:22511885 "NHR-49 regulates distinct subsets of its target genes by partnering with at least two other"].
+nhr-49 (K10C3.6) encodes a nuclear hormone receptor in C. elegans (UniProt: O45666), classified as an orphan receptor belonging to the HNF4 (hepatocyte nuclear factor 4) family [PMID:15719061 "Despite its sequence relationship with the mammalian hepatocyte nuclear factor 4 receptor, the biological activities of nhr-49 were most similar to those of the mammalian PPARs"]. NHR-49 is a central regulator of lipid metabolism, functioning analogously to mammalian PPARalpha in controlling fatty acid beta-oxidation and desaturation [PMID:15719061 "nhr-49 served as a key regulator of fat usage, modulating pathways that control the consumption of fat and maintain a normal balance of fatty acid saturation"]. The protein contains a C4-type zinc finger DNA-binding domain (aa 8-83), a nuclear receptor ligand-binding domain (aa 157-422), and a 9aaTAD transactivation motif (aa 413-421). Four isoforms (a-d) are produced by alternative splicing. NHR-49 acts as a hub nuclear receptor that partners with distinct co-factors (NHR-80, NHR-66, NHR-13) to regulate separate branches of lipid metabolism [source: PMID:22511885 "NHR-49 regulates distinct subsets of its target genes by partnering with at least two other distinct nuclear receptors."].
 
 ## Core Pathway: LIPL-4 -> LBP-8 -> NHR-49/NHR-80
 
@@ -16,11 +16,11 @@ Key details of NHR-49's role in this pathway:
 
 ## Heterodimerization Partners
 
-NHR-49 forms a homodimer and physically interacts with distinct partner NHRs to regulate separate metabolic programs [source: PMID:22511885 "NHR-49 regulates distinct subsets of its target genes by partnering with at least two other"].
+NHR-49 forms a homodimer and physically interacts with distinct partner NHRs to regulate separate metabolic programs [source: PMID:22511885 "NHR-49 regulates distinct subsets of its target genes by partnering with at least two other distinct nuclear receptors."].
 
 ### NHR-80: Fatty acid desaturation
 - NHR-49 and NHR-80 directly interact, demonstrated by GST pull-down assays and yeast two-hybrid [source: PMID:22511885 "GST-NHR-49 successfully formed a homodimer with radiolabeled NHR-49 (Figure 3B). In addition, it was also able to interact directly with NHR-66 and NHR-80."]
-- The NHR-49/NHR-80 partnership regulates delta-9 desaturase genes (fat-5, fat-6, fat-7) [PMID:22511885; quoted from the paper, not in our copy: NHR-49 partners with...NHR-80 to regulate genes encoding fatty acid desaturases]
+- The NHR-49/NHR-80 partnership regulates delta-9 desaturase genes (fat-5, fat-6, fat-7) [PMID:22511885; not found word for word in our copy: NHR-49 partners with...NHR-80 to regulate genes encoding fatty acid desaturases]
 - Loss of NHR-80 reduces lifespan to 13.19+/-0.38 days vs. 17.35+/-0.34 days in wild-type [PMID:22511885]
 - nhr-80;nhr-13 double mutants have lifespan (12.29+/-0.37 days) approaching nhr-49 mutant lifespan (9.52+/-0.23 days) [PMID:22511885]
 - Both NHR-49 and NHR-80 are derived from the same HNF4 ancestral gene [PMID:16839188 "Both of these transcription factors are proposed to be derived from the same ancestral gene that also is the progenitor of the mammalian gene encoding hepatocyte nuclear factor 4"]
@@ -54,7 +54,7 @@ NHR-49 regulates two distinct branches of fatty acid metabolism:
 - NHR-49 may form a negative feedback loop with fat-7: NHR-49 stimulates fat-7 and acs-2 expression, and fat-7 indirectly inhibits acs-2 and other beta-oxidation genes (UniProt, PMID:15719061)
 
 ### ACDH-11 and heat adaptation
-- ACDH-11 (acyl-CoA dehydrogenase) sequesters medium-chain fatty acids (C11, C12). Loss of acdh-11 releases these fatty acids, which activate fat-7 expression through NHR-49 "Acyl-CoA dehydrogenase drives heat adaptation by sequestering fatty acids" (PMID:25981666)
+- ACDH-11 (acyl-CoA dehydrogenase) sequesters medium-chain fatty acids (C11, C12). Loss of acdh-11 releases these fatty acids, which activate fat-7 expression through NHR-49 [PMID:25981666 "Acyl-CoA dehydrogenase drives heat adaptation by sequestering fatty acids"]
 - NHR-49 RNAi eliminates the effect of C11 or C12 chain fatty acids in activating fat-7 and blocks fat-7 overexpression in acdh-11 mutants (UniProt, PMID:25981666)
 
 ## Longevity Function

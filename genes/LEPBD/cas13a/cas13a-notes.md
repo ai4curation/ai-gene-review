@@ -63,7 +63,7 @@ rather than one site with two substrate preferences:
   attenuated pre-crRNA processing activity (Fig. 3c). This C2c2 mutant enzyme retained crRNA-binding
   ability as well as RNA target cleavage activity"]
 - conclusion stated explicitly:
-  [source: PMID:27669025 "Taken together, our results show that distinct active sites within the C2c2 protein catalyze pre-crRNA processing and RNA-directed RNA"] (quotation truncated at a page break in the cached text)
+  [source: PMID:27669025 "Taken together, our results show that distinct active sites within the C2c2 protein catalyze pre-crRNA processing and RNA-directed RNA cleavage."] (quotation truncated at a page break in the cached text)
 
 Target binding then unleashes indiscriminate cleavage of bystander RNA, with enormous turnover:
 [PMID:27669025 "the activation of C2c2 to cleave thousands of trans-RNAs for every target RNA

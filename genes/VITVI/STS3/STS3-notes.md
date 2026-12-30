@@ -49,7 +49,7 @@ and STS."] — this is the "aldol switch" study; an "aldol switch" hydrogen-bond
 network (the "thioesterase-like" pocket) in STS reorients the terminal carbonyl to
 favor aldol over Claisen cyclization.
 
-[source: PMID:10926848 "Chalcone synthase (CHS) and stilbene synthase (STS) catalyse condensation reactions of p-coumaroyl-CoA and three C(2) units from malonyl-CoA up to a common tetraketide intermediate but then catalyse different cyclization reactions to produce naringenin chalcone and resveratrol respectively. On the basis"]
+[source: PMID:10926848 "Chalcone synthase (CHS) and stilbene synthase (STS) catalyse condensation reactions of p-coumaroyl-CoA and three C(2) units from malonyl-CoA up to a common tetraketide intermediate but then catalyse different cyclization reactions to produce naringenin chalcone and resveratrol respectively. On the basis of sequence alignment with other condensing enzymes including 3-ketoacyl-(acyl carrier"]
 Note: STS3 contains the FGPG loop (sequence ...LFGFGPGLTIE... near residues 367–377).
 
 STS arose from CHS by convergent evolution multiple independent times across
@@ -107,7 +107,8 @@ in response to biotic and abiotic stress.
   whole defense program.
 - STS expression is governed by defense-associated transcription factors, notably
   **MYB14/MYB15**, downstream of oxidative burst, Ca2+ influx, MAPK and jasmonate
-  signaling [source: PMID:26842984 "a RboH-dependent oxidative burst, calcium influx, a MAPK cascade, and jasmonate activated the MYB14 promoter"].
+  signaling [PMID:26842984 "a RboH-dependent oxidative burst, calcium influx, a MAPK
+  cascade, and jasmonate activated the MYB14 promoter"].
 
 ### Key curation point — "defense response" (GO:0006952) is process-conflation
 

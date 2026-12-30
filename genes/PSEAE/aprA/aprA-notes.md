@@ -25,7 +25,8 @@ host epithelial physiology.
 
 - Catalytic Zn²⁺: coordinated by His185, His189, His195; catalytic Glu186
   (active site His-Glu-X-X-His … His "zincin/metzincin" motif). [UniProt Q03023
-  FT ACT_SITE 186; BINDING 185/189/195 Zn] "two-domain protein with a calcium binding parallel beta roll motif" (PMID:8253063) (EMBO J 1993, crystal structure)
+  FT ACT_SITE 186; BINDING 185/189/195 Zn] [PMID:8253063 EMBO J 1993, crystal
+  structure: "two-domain protein with a calcium binding parallel beta roll motif"]
 - Binds 8 Ca²⁺ per subunit and 1 Zn²⁺ per subunit. [UniProt Q03023 COFACTOR]
 - C-terminal β-roll formed by hemolysin-type (RTX) Ca-binding repeats (FT REPEAT
   341–354, 355–367, 368–385; PROSITE PS00330 HEMOLYSIN_CALCIUM). The Ca²⁺-loaded

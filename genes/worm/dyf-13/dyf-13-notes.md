@@ -64,8 +64,9 @@ et al. 1995 dye-filling-defective screen.
 
 ### Dye-filling / sensory phenotype and X-box regulation
 - Named for the Dyf (dye-filling defective) phenotype indicative of general cilium structural
-  defects; part of the dyf-1..dyf-13 class: [source: PMID:16957054 "this class of ciliary mutants, which is comprised of 13 members, dyf-1 to dyf-13."] dyf-13 is a DAF-19/RFX X-box-regulated ciliary
-  gene, cloned via the X-box motif: [source: PMID:16957054 "dyf-1 , dyf-3 and dyf-13 ) were cloned and their importance for the development of cilia has been demonstrated"].
+  defects; part of the dyf-1..dyf-13 class: [PMID:16957054 "this class of ciliary mutants, which
+  is comprised of 13 members, dyf-1 to dyf-13."] dyf-13 is a DAF-19/RFX X-box-regulated ciliary
+  gene, cloned via the X-box motif: [source: PMID:16957054 "Recently, three dyf genes ( dyf-1 , dyf-3 and dyf-13 ) were cloned and their importance for the development of cilia has been demonstrated"].
 - Conserved IFT component enriched in the Chlamydomonas flagellar proteome:
   [PMID:18369462 "several other proteins associated with and necessary for the function of the IFT
   machinery and cilium formation have been discovered in C. elegans , namely DYF-1 [32] DYF-2 [33],

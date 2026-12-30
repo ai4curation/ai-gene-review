@@ -32,7 +32,7 @@ interactions with crRNA, causing the 8 nt of crRNA at its 5′ terminus to displ
 Cas5f and Cas8f"].
 
 **Contributes a thumb to the target-duplex pocket.**
-[source: PMID:28985564 "the duplex region of the target DNA (including the G-C/G-C PAM) is sandwiched between the Cas8f N-terminal hook domain (residues 1-166), the Cas5f thumb domain (residues 48-109), and Cas7.6f"], with one Cas5f residue in the pocket:
+[source: PMID:28985564 "the duplex region of the target DNA (including the G-C/G-C PAM) is sandwiched between the Cas8f N-terminal hook domain (residues 1-166), the Cas5f thumb domain (residues 48-109), and Cas7.6f subunit"], with one Cas5f residue in the pocket:
 [PMID:28985564 "Numerous positively charged residues line this DNA binding pocket,
 including residues from Cas7.6f (K299), the Cas5f thumb (R90), and especially the Cas8f
 hook (R24, K28, K31, R59, K71 and R78)"]. Note the "especially": the DNA contacts are

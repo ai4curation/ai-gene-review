@@ -17,16 +17,11 @@
 - A KT2440 glucose-metabolism review/experimental study describes 6PG entering
   the ED route by conversion to KDPG through Edd and includes `edd (PP1010,
   6-phosphogluconate dehydratase)` among the glucose-catabolic mutants and
-  enzyme assays. [PMID:26350459 Pseudomonas putida KT2440 strain metabolizes
-  glucose through a cycle formed by enzymes of the Entner-Doudoroff,
-  Embden-Meyerhof-Parnas, and pentose phosphate pathways, "6PG...is first
-  converted into 2-keto-3-deoxy-6-phosphogluconate (KDPG) by the Edd enzyme";
-  "edd (PP1010, 6-phosphogluconate dehydratase)"; "Specific (Sp) enzymatic
-  activities of Edd"]
+  enzyme assays. [source: file:PSEPK/edd/edd-deep-research-falcon.md "6PG...is first converted into 2-keto-3-deoxy-6-phosphogluconate (KDPG) by the Edd enzyme"] (Pseudomonas putida KT2440 strain metabolizes glucose through a cycle formed by enzymes of the Entner-Doudoroff, Embden-Meyerhof-Parnas, and pentose phosphate pathways) (PMID:26350459) [PMID:26350459; quoted from the paper, not in our copy: edd (PP1010, 6-phosphogluconate dehydratase)] [source: file:PSEPK/edd/edd-deep-research-falcon.md "Specific (Sp) enzymatic activities of Edd"] (PMID:26350459)
 
 - Earlier KT2440 work on compartmentalized glucose metabolism likewise describes
   Edd as the enzyme that converts 6PG to KDPG in the ED branch of the network.
-  [PMID:20971912, Compartmentalized Glucose Metabolism in Pseudomonas putida Is Controlled by the PtxS Repressor; quoted from the paper, not in our copy: 6PG...enters the Entner-Doudoroff route, where it is first converted into 2-keto-3-deoxy-6-phosphogluconate (KDPG) by the Edd enzyme]
+  [source: file:PSEPK/edd/edd-deep-research-falcon.md "6PG...enters the Entner-Doudoroff route, where it is first converted into 2-keto-3-deoxy-6-phosphogluconate (KDPG) by the Edd enzyme"] (Compartmentalized Glucose Metabolism in Pseudomonas putida Is Controlled by the PtxS Repressor) (PMID:20971912)
 
 - KT2440 relies strongly on ED catabolism rather than a canonical EMP glycolytic
   route; pathway-level studies connect this organization to redox balance and

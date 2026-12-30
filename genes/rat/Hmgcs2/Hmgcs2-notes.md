@@ -31,7 +31,7 @@ decreases succinylation to <10%, activating the enzyme.
 Insulin inhibits HMGCS2 gene expression through the forkhead transcription
 factor FKHRL1 (FOXO3a). An FKHRL1-responsive element (AAAAATA) at -211 bp
 mediates transcriptional repression.
-- [source: PMID:12027802 "stimulates transcription from transfected 3-hydroxy-3-methylglutaryl-CoA synthase promoter-luciferase reporter constructs, and that this stimulation is repressed by insulin."]
+- [source: PMID:12027802 "(FKHR) subclass of the Fox family of transcription factors, stimulates transcription from transfected 3-hydroxy-3-methylglutaryl-CoA synthase promoter-luciferase reporter constructs, and that this stimulation is repressed by insulin."]
 
 ### Starvation, fat feeding, diabetes
 Protein rapidly increases in response to cAMP, dexamethasone, starvation, fat

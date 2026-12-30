@@ -123,10 +123,17 @@ RVFV rows on this axis as MODIFY-to-NTR rather than as errors of the annotators.
 
 ## Mechanism 3 — PKR degradation
 
-- NSs induces specific degradation of PKR "NSs protein of rift valley fever virus induces the specific degradation of the double-stranded RNA-dependent protein kinase" (PMID:19211744) (title) and thereby blocks eIF2α phosphorylation "Rift Valley fever virus NSs protein promotes post-transcriptional downregulation of protein kinase PKR and inhibits eIF2alpha phosphorylation" (PMID:19197350) (titles taken from the UniProt reference
+- NSs induces specific degradation of PKR [PMID:19211744 title: "NSs protein of rift
+  valley fever virus induces the specific degradation of the double-stranded RNA-dependent
+  protein kinase"] and thereby blocks eIF2α phosphorylation [PMID:19197350 "Rift Valley
+  fever virus NSs protein promotes post-transcriptional downregulation of protein kinase
+  PKR and inhibits eIF2alpha phosphorylation"] (titles taken from the UniProt reference
   block; these papers are not separately cached).
-- The responsible ligase is SCF^FBXW11 "Protein Kinase R degradation is essential for Rift valley fever Virus infection and is regulated by SKP1-CUL1-F-box (SCF)FBXW11-NSs E3 ligase" (PMID:26837067) (title), and transcription inhibition is separable from PKR
-  degradation "Rift Valley fever virus NSs inhibits host transcription independently of the degradation of dsRNA-dependent protein kinase PKR" (PMID:23063407) (title).
+- The responsible ligase is SCF^FBXW11 [PMID:26837067 title "Protein Kinase R degradation
+  is essential for Rift valley fever Virus infection and is regulated by SKP1-CUL1-F-box
+  (SCF)FBXW11-NSs E3 ligase"], and transcription inhibition is separable from PKR
+  degradation [PMID:23063407 title "Rift Valley fever virus NSs inhibits host
+  transcription independently of the degradation of dsRNA-dependent protein kinase PKR"].
 - Note on the molecular function: the mechanism is **degradation**, not occupancy-based
   inhibition of the kinase active site. The UniProt keyword `KW-1102 Inhibition of host
   PKR by virus` maps to `GO:0030291 protein serine/threonine kinase inhibitor activity`

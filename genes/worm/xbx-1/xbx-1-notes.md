@@ -40,7 +40,7 @@ Human ortholog: **DYNC2LI1 / D2LIC** (UniProt Q8TCX1); PANTHER family **PTHR1323
   IFT-A cargo.
 
 **Localization — ciliary base/basal body and the axoneme, moving bidirectionally.**
-- "XBX-1 localizes to the base of the cilia and undergoes anterograde and \nretrograde movement along
+- "XBX-1 localizes to the base of the cilia and undergoes anterograde and retrograde movement along
   the axoneme" [PMID:12802075]. (Note: the anterograde run reflects the motor being carried as
   inactive cargo by kinesin-2 to the ciliary tip, then powering the retrograde run.)
 - Restated in later work: "The dynein light intermediate chain protein XBX-1 localizes to the basal
@@ -57,8 +57,8 @@ Human ortholog: **DYNC2LI1 / D2LIC** (UniProt Q8TCX1); PANTHER family **PTHR1323
   these IDA calls read the full text.
 
 **Transcriptional regulation.**
-- xbx-1 is part of the DAF-19 (RFX) ciliary gene battery: "xbx-1 \nexpression in ciliated sensory
-  neurons is regulated by the transcription factor \nDAF-19" [PMID:12802075]. (This is regulation OF
+- xbx-1 is part of the DAF-19 (RFX) ciliary gene battery: "xbx-1 expression in ciliated sensory
+  neurons is regulated by the transcription factor DAF-19" [PMID:12802075]. (This is regulation OF
   xbx-1, not a molecular function of the protein — informative for the gene's identity as an X-box
   ciliary gene, but not a GO MF/BP annotation for the protein.)
 

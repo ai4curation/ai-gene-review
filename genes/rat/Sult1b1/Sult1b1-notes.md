@@ -22,7 +22,7 @@ No existing action changed.
 
 **UniProt refresh.** The P52847 FUNCTION text was rewritten. The old quote ("...to catalyze
 sulfate conjugation of dopamine, small phenols and thyroid hormones.") no longer exists; all
-16 occurrences were replaced with the current verbatim text [source: file:rat/Sult1b1/Sult1b1-uniprot.txt "Sulfotransferase that utilizes 3'-phospho-5'-adenylyl sulfate (PAPS) as sulfonate donor to catalyze the sulfate conjugation of dopamine, small phenols such as 1-naphthol and p-nitrophenol and thyroid hormones, including 3,3'-diiodothyronine, triidothyronine (T3) and reverse triiodothyronine (rT3) (P"]. 0 stale remaining. status COMPLETE.
+16 occurrences were replaced with the current verbatim text [source: file:rat/Sult1b1/Sult1b1-uniprot.txt "Sulfotransferase that utilizes 3'-phospho-5'-adenylyl sulfate (PAPS) as sulfonate donor to catalyze the sulfate conjugation of dopamine, small phenols such as 1-naphthol and p-nitrophenol and thyroid hormones, including 3,3'-diiodothyronine, triidothyronine (T3) and reverse triiodothyronine (rT3) (PubMed:12773305, PubMed:8530477)"]. 0 stale remaining. status COMPLETE.
 
 **Open questions.** RGD:12388849 is a rat RGD identifier used as an ISO donor into rat
 Sult1b1; a curator may wish to confirm which rat gene/paralog it denotes.

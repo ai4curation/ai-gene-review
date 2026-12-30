@@ -15,15 +15,15 @@ AlgA is a bifunctional enzyme with two clearly supported catalytic activities:
 1. Mannose-6-phosphate isomerase activity, converting mannose-6-phosphate and fructose-6-phosphate [file:PSEPK/algA/algA-uniprot.txt "RecName: Full=Mannose-6-phosphate isomerase; EC=5.3.1.8"]
 2. Mannose-1-phosphate guanylyltransferase activity, converting mannose-1-phosphate and GTP to GDP-mannose [file:PSEPK/algA/algA-uniprot.txt "RecName: Full=Mannose-1-phosphate guanylyltransferase; EC=2.7.7.13"]
 
-These two activities explain the strongest GO molecular function terms in the current GOA file: GO:0004475 and GO:0004476 [source: file:PSEPK/algA/algA-goa.tsv "GO:0004475	mannose-1-phosphate guanylyltransferase (GTP) activity"] [source: file:PSEPK/algA/algA-goa.tsv "GO:0004476	mannose-6-phosphate isomerase activity"].
+These two activities explain the strongest GO molecular function terms in the current GOA file: GO:0004475 and GO:0004476 [file:PSEPK/algA/algA-goa.tsv: GO:0004475\tmannose-1-phosphate guanylyltransferase (GTP) activity] [file:PSEPK/algA/algA-goa.tsv: GO:0004476\tmannose-6-phosphate isomerase activity].
 
 ## Process-Level Interpretation
 
 UniProt places AlgA directly in GDP-mannose precursor synthesis rather than a generic polysaccharide pathway step [file:PSEPK/algA/algA-uniprot.txt "PATHWAY: Nucleotide-sugar biosynthesis; GDP-alpha-D-mannose biosynthesis; GDP-alpha-D-mannose from alpha-D-mannose 1-phosphate (GTP route): step 1/1"] [file:PSEPK/algA/algA-uniprot.txt "PATHWAY: Nucleotide-sugar biosynthesis; GDP-alpha-D-mannose biosynthesis; alpha-D-mannose 1-phosphate from D-fructose 6-phosphate: step 1/2"].
 
-The GOA annotation to `GDP-mannose biosynthetic process` is therefore the most direct biological process term [source: file:PSEPK/algA/algA-goa.tsv "GO:0009298	GDP-mannose biosynthetic process"].
+The GOA annotation to `GDP-mannose biosynthetic process` is therefore the most direct biological process term [file:PSEPK/algA/algA-goa.tsv: GO:0009298\tGDP-mannose biosynthetic process].
 
-By contrast, the generic `polysaccharide biosynthetic process` and `polysaccharide metabolic process` terms look broader than the immediate evidence warrants. AlgA supplies GDP-mannose, which can feed alginate and potentially other mannose-containing glycans, so those high-level polysaccharide terms are best treated as over-annotation rather than core function [source: file:PSEPK/algA/algA-goa.tsv "GO:0000271	polysaccharide biosynthetic process"] [source: file:PSEPK/algA/algA-goa.tsv "GO:0005976	polysaccharide metabolic process"].
+By contrast, the generic `polysaccharide biosynthetic process` and `polysaccharide metabolic process` terms look broader than the immediate evidence warrants. AlgA supplies GDP-mannose, which can feed alginate and potentially other mannose-containing glycans, so those high-level polysaccharide terms are best treated as over-annotation rather than core function [file:PSEPK/algA/algA-goa.tsv: GO:0000271\tpolysaccharide biosynthetic process] [file:PSEPK/algA/algA-goa.tsv: GO:0005976\tpolysaccharide metabolic process].
 
 ## Alginate Connection
 
