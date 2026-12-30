@@ -201,15 +201,25 @@ Proposed, all ISS from the 1:1 mouse ortholog:
 | --- | --- | --- |
 | GO:0014069 postsynaptic density | CC | Frmpd3/PSD-95 co-staining in mouse CA1 (PMID:40699624) |
 | GO:0035255 ionotropic glutamate receptor binding | MF | Frmpd3–GluA2 co-IP from mouse hippocampus (PMID:40699624) |
-| GO:0098696 regulation of neurotransmitter receptor localization to postsynaptic specialization membrane | BP | surface GluA2 falls on knockdown, total GluA2 unchanged (PMID:40699624) |
+| GO:0099645 neurotransmitter receptor localization to postsynaptic specialization membrane | BP | surface GluA2 falls on knockdown, total GluA2 unchanged (PMID:40699624) |
 | GO:0048813 dendrite morphogenesis | BP | reduced dendritic length/complexity in cultured knockout neurons (PMID:43097235) |
 
 Comparator check (QuickGO by term id, 2026-12-30, human, exact usage — each query returned
 a non-zero count, so the cohort is annotatable and an absence would mean something):
 GO:0035255 has 55 human annotations including SHANK3, SHISA7 and CACNG8, i.e. scaffolds
-and auxiliary subunits in the same role as FRMPD3; GO:0098696 has 28 including ADAM10 and
-GPC4; GO:0014069 has 785; GO:0048813 has 27. None of the four is a convention FRMPD3 would
-be breaking.
+and auxiliary subunits in the same role as FRMPD3; GO:0099645 has 26, which are the same
+kind of entity again (DLG4, DLG1, DLG2, CACNG2, CACNG3, CACNG7, CNIH3, LHFPL4, GPHN, RAPSN,
+NETO1, NETO2); GO:0014069 has 785; GO:0048813 has 27. None of the four is a convention
+FRMPD3 would be breaking.
+
+The BP term was first drafted as the regulation parent GO:0098696 and corrected to the
+non-regulation sibling GO:0099645 on review. The comparator split is what decides it:
+GO:0098696's 28 human annotations are extrinsic regulators — ADAM10 (sheddase), GPC4/GPC6
+(secreted proteoglycans), HRAS/RAP1A/MAP2K1 (signalling), IQSEC2 (a GEF) — which act on
+receptor localisation from outside the complex, whereas FRMPD3 binds GluA2 and GRIP1
+directly and so does part of the localisation itself. GO:0099645 is a leaf with no signed
+children, so the known positive direction costs no specificity. The partner GRIP1 carries
+the cognate transport term GO:0098887 (IBA), which is the same reading of the pathway.
 
 Deliberately **not** proposed:
 
