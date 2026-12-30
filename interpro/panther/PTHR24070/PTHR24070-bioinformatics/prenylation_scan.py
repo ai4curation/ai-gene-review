@@ -102,6 +102,9 @@ def motif(seq: str) -> str | None:
     return None
 
 
+MOTIF_KINDS = ("CaaX", "CC", "CXC")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -172,14 +175,23 @@ def main() -> int:
         scored = sum(kinds.values())
         anchored = scored - kinds["none"]
         pct = f"{100 * anchored / scored:.0f}%" if scored else "n/a"
-        print(f"  {ptn}: {len(leaves)} leaves, {anchored}/{scored} with a signal ({pct})")
+        motifs = sum(v for k, v in kinds.items() if k in MOTIF_KINDS)
+        mpct = f"{100 * motifs / scored:.0f}%" if scored else "n/a"
+        print(f"  {ptn}: {len(leaves)} leaves, {anchored}/{scored} with a signal ({pct}), "
+              f"of which {motifs}/{scored} a motif ({mpct})")
         print(f"      {dict(sorted(kinds.items()))}" + (f"  [no sequence: {missing}]" if missing else ""))
     print()
     total = sum(overall.values())
     anchored = total - overall["none"]
+    motifs = sum(v for k, v in overall.items() if k in MOTIF_KINDS)
     print(f"Family-wide: {anchored}/{total} leaves carry a C-terminal signal "
-          f"({100 * anchored / total:.0f}%)")
+          f"({100 * anchored / total:.0f}%), of which {motifs}/{total} a motif "
+          f"({100 * motifs / total:.0f}%)")
     print(f"  {dict(sorted(overall.items()))}")
+    print()
+    print("A signal is any cysteine in the last five residues; a motif is one that fits")
+    print("CaaX, CC or CXC. The difference is the C-near-terminus count, which is")
+    print("suggestive and not a prenylation motif, so the two figures are reported apart.")
     return 0
 
 
