@@ -101,9 +101,8 @@ uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'   # PyPI release; provi
 - `reference_id` + `excerpt`: copy the excerpt verbatim from the source. Do not
   paraphrase, tidy or join sentences, and never use a title as the excerpt.
 - `file_path` + `line` + `excerpt`: a real path, line number and the line's text, so
-  the receipt still checks if a refetch moves the line. Nothing in the repo checks
-  excerpts for you (`just validate-quotes` reads only `supporting_text`): copy tabs
-  as tabs.
+  the receipt still checks if a refetch moves the line. `just validate-quotes FILE`
+  checks every excerpt against its source; copy tabs as tabs.
 - `command` + `output_digest`: a command you actually ran and part of its real output.
 - `entity_id` + `entity_label`: the label as the source gives it.
 

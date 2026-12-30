@@ -436,3 +436,16 @@ def test_changed_source_rechecks_markdown_page(tmp_path: Path):
         citing_files=[page],
     )
     assert [i.result.quote.text for i in _only_quote_results(issues)] == ["the old words"]
+
+
+@pytest.mark.parametrize("key,prefix", [("reference_id", "file:"), ("file_path", "")])
+def test_changed_notes_recheck_the_checklist_that_quotes_them(tmp_path: Path, key, prefix):
+    notes = _write_text(tmp_path / "genes/human/X/X-notes.md", "The new words.")
+    evidence = [{key: f"{prefix}genes/human/X/X-notes.md", "excerpt": "the old words"}]
+    checklist = _write_yaml(tmp_path / "rubrics/checklists/x.yaml", {"check": {"evidence": evidence}})
+    issues = check_incoming_quotes(
+        [SourceChange("M", notes.relative_to(tmp_path))],
+        project_root=tmp_path,
+        citing_files=[checklist],
+    )
+    assert [i.result.quote.text for i in _only_quote_results(issues)] == ["the old words"]

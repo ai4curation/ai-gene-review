@@ -275,3 +275,14 @@ def test_older_quote_form_is_allowed_only_in_gene_notes():
     text = '[PMID:1 "words"]'
     assert check_markdown(text).marker_errors
     assert not check_markdown(text, old_form=False).marker_errors
+
+
+@pytest.mark.parametrize(
+    "source",
+    [{"reference_id": TP53}, {"file_path": "genes/human/TP53/TP53-uniprot.txt", "line": 1}],
+)
+@pytest.mark.parametrize("excerpt,status", [("Nucleus. Cytoplasm.", 0), ("no such words", 1)])
+def test_main_checks_checklist_excerpts(tmp_path: Path, source, excerpt, status):
+    path = tmp_path / "x.checklist.yaml"
+    path.write_text(yaml.safe_dump({"check": {"evidence": [{**source, "excerpt": excerpt}]}}))
+    assert main([str(path)]) == status
