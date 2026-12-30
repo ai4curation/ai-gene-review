@@ -1,0 +1,85 @@
+"""Find the quotes in a markdown page.
+
+A quote is written with the marker that linkml-reference-validator (LRV) uses for
+markdown reports, on one line and without a double quote inside the excerpt::
+
+    PTEN lowers AKT signalling [source: PMID:12345 "the exact words of the paper"].
+
+``quote_check`` checks each marker like any ``supporting_text``. LRV can check a page on
+its own with the same pattern (``MARKER``)::
+
+    linkml-reference-validator validate text-file PAGE.md --ref-group 1 --text-group 2 \\
+      --regex '\\[source:[ \\t]*(\\S+)[ \\t]+["“]([^"“”\\n]+)["”]\\]'
+
+LRV passes over a marker its pattern does not match, so ``malformed_markers`` reports
+those, together with a source and quote written in the older ``[PMID:12345 "words"]`` form.
+"""
+
+import re
+from typing import Iterator, List, Tuple
+
+#: Group 1 is the source, group 2 the excerpt.
+MARKER = re.compile(r'\[source:[ \t]*(\S+)[ \t]+["“]([^"“”\n]+)["”]\]')
+
+_MARKER_START = re.compile(r"\[source:")
+_OLD_FORM = re.compile(
+    r'\[(?:PMID|DOI|PMC|Reactome|file|url):[^\]\[\n"“]*\s["“]', re.IGNORECASE
+)
+#: Fenced blocks and inline code show syntax; they do not quote anything.
+_CODE = re.compile(r"^([ \t]*(?:```|~~~)).*?^\1|(`+)[^`\n]+?\2", re.M | re.S)
+
+
+def _without_code(text: str) -> str:
+    """Blank out code, keeping every line number.
+
+    >>> _without_code("a `b` c")
+    'a     c'
+    >>> _without_code("```\\nx\\n```\\nd").count("\\n")
+    3
+    """
+    return _CODE.sub(lambda m: re.sub(r"[^\n]", " ", m.group()), text)
+
+
+def iter_markdown_quotes(text: str) -> Iterator[Tuple[int, str, str]]:
+    """Yield ``(line, source, excerpt)`` for every marker.
+
+    >>> list(iter_markdown_quotes('One.\\nTwo [source: PMID:1 "exact words"].'))
+    [(2, 'PMID:1', 'exact words')]
+    >>> list(iter_markdown_quotes('Write `[source: PMID:1 "words"]`.'))
+    []
+    """
+    body = _without_code(text)
+    for m in MARKER.finditer(body):
+        yield body.count("\n", 0, m.start()) + 1, m.group(1), m.group(2)
+
+
+def malformed_markers(text: str) -> List[str]:
+    """Say where a source and quote are written in a form the check cannot read.
+
+    >>> malformed_markers('ok [source: PMID:1 "words"] and [PMID:1] and [a link](x)')
+    []
+    >>> malformed_markers('[source: PMID:1 "two\\nlines"]')
+    ['line 1: write the marker on one line, as [source: ID "exact words"], with no double quote inside the excerpt']
+    >>> malformed_markers('\\n[PMID:1 "words"]')
+    ['line 2: write [source: PMID:1 "..."], not [PMID:1 "..."]']
+    """
+    body = _without_code(text)
+    good = {m.start() for m in MARKER.finditer(body)}
+    problems = [
+        (
+            m.start(),
+            'write the marker on one line, as [source: ID "exact words"], '
+            "with no double quote inside the excerpt",
+        )
+        for m in _MARKER_START.finditer(body)
+        if m.start() not in good
+    ]
+    for m in _OLD_FORM.finditer(body):
+        source = m.group()[1:-1].split()[0].rstrip(",;")
+        problems.append(
+            (m.start(), f'write [source: {source} "..."], not [{source} "..."]')
+        )
+    return [
+        f"line {body.count(chr(10), 0, at) + 1}: {problem}"
+        for at, problem in sorted(problems)
+    ]

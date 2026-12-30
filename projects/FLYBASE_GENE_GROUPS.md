@@ -40,7 +40,7 @@ This differs from the PANTHER families we use in modules. A FlyBase group
 records a curator's decision about which genes form one unit, including
 functional sets that share no common ancestor. The GLUE group is an example: its
 members are "apparently unrelated proteins" by sequence
-[PMID:30696414 "The glue is a mixture of apparently unrelated proteins"].
+[source: PMID:30696414 "The glue is a mixture of apparently unrelated proteins"].
 
 ## Landscape (computed)
 
@@ -82,8 +82,7 @@ covered (5 of 8 reviewed).
 
 At the end of the third larval instar, the salivary glands make a glycoprotein
 glue. The larva expectorates it at pupariation, and it fixes the puparium to the
-substrate [PMID:825230 "These glands synthesize and secrete massive amounts of a
-glue which attaches the pupae to the substrate during metamorphosis."]. The glue
+substrate [source: PMID:825230 "These glands synthesize and secrete massive amounts of a glue which attaches the pupae to the substrate during metamorphosis."]. The glue
 is not essential in the laboratory, but it is strong. One study measured a mean
 pull-off force of 217 mN, about 15,500 times the weight of the pupa
 [PMID:32165432]. The glue genes are among the most highly expressed genes in the
@@ -116,20 +115,18 @@ Every Sgs gene also has an extracellular-region annotation (IDA, PMID:825230).
 2. **Nearly all of the experimental support is one 1976 paper.** Six of the
    seven MF annotations cite Beckendorf & Kafatos (1976). That paper identified
    the glue proteins by SDS-PAGE and followed when they appear during
-   development [PMID:825230 "We find six major proteins in this glue."]. It
+   development [source: PMID:825230 "We find six major proteins in this glue."]. It
    shows that these proteins are in the glue. It does not test whether any one
    of them is adhesive. Gene-level adhesion tests now exist: the Courtier-Orgogozo
    lab's pull-off assay [PMID:32165432; PMID:39370426] and natural variation
-   across strains [PMID:34788814 "We observe a three-fold difference in glue
-   adhesion between the least and the most adhesive D. melanogaster strain"].
+   across strains [source: PMID:34788814 "We observe a three-fold difference in glue adhesion between the least and the most adhesive D. melanogaster strain"].
    These are the right kind of evidence to confirm the `EXP` rows, or to replace
    them with a more specific code. Following `CLAUDE.md`, we would not remove
    these rows on the abstract alone. They are good candidates for `UNDECIDED` or
    `ACCEPT` with a note.
 
 3. **Eig71Ee is in the group but lacks the MF term.** The gp150 mucin is a
-   known glue component [PMID:15544943 "we identified gp150 as the previously
-   described I71-7, an ecdysone-induced salivary glue protein"]. It also works
+   known glue component [source: PMID:15544943 "we identified gp150 as the previously described I71-7, an ecdysone-induced salivary glue protein"]. It also works
    in hemolymph clotting. It is the one group member without `GO:0140073`. Before
    proposing it as `NEW`, run the comparator check: is the MF withheld because
    Eig71Ee's adhesive role was never tested, or because FlyBase deliberately

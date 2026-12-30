@@ -41,9 +41,9 @@ Drawn at random (draw 6, seed 20260928) from the 778 clean 1:1 `TGD_tree` pairs
 
 **Literature.** A synteny and phylogeny study of teleost SMAD3 genes independently supports a
 TGD origin:
-[PMID:27703851 "confirmed that smad3a/3b most likely originated from the teleost-specific WGD"]
-[PMID:27703851 "Teleost SMAD3 genes could be clearly divided into two well-conserved clusters, i.e., smad3a and smad3b, whereas spotted gar SMAD3 occupied a separate clade."]
-[PMID:27703851 "According to the chromosomal synteny dot plot (Fig. 5), the human SMAD3 region showed double conserved synteny with green spotted puffer chromosomes Tni5 and Tni13."]
+[source: PMID:27703851 "confirmed that smad3a/3b most likely originated from the teleost-specific WGD"]
+[source: PMID:27703851 "Teleost SMAD3 genes could be clearly divided into two well-conserved clusters, i.e., smad3a and smad3b, whereas spotted gar SMAD3 occupied a separate clade."]
+[source: PMID:27703851 "According to the chromosomal synteny dot plot (Fig. 5), the human SMAD3 region showed double conserved synteny with green spotted puffer chromosomes Tni5 and Tni13."]
 
 **Status.** TGD origin is established: the PANTHER tree places the duplication on the TGD
 branch, and the published trees and double-conserved synteny agree. That paper also calls
@@ -62,8 +62,8 @@ Source: [annotation-comparison.md](annotation-comparison.md) and
   positions and 84.2% of linker positions are identical. smad3b carries most of the change: its
   linker is 82.3% identical to human, against 92.7% for smad3a, and it has a 2-residue linker
   deletion. This fits the published trees:
-  [PMID:27703851 "Moreover, the branch length of smad3b cluster was longer than smad3a"]
-  [PMID:27703851 "Five candidate positive selected sites were identified, two of which were significantly positively selected (219L**, 221L**, posterior probability > 0.99) in smad3b."]
+  [source: PMID:27703851 "Moreover, the branch length of smad3b cluster was longer than smad3a"]
+  [source: PMID:27703851 "Five candidate positive selected sites were identified, two of which were significantly positively selected (219L**, 221L**, posterior probability > 0.99) in smad3b."]
   These positively selected sites were found in flounder numbering. I did not map them to zebrafish.
 - **Functional residues.** Both copies keep the MH1 Zn-binding residues (C64, C109, C121,
   H126), K40 and K41, the linker phosphosites T8, T179, S204, S208 and S213, K378, S416 and the
@@ -72,19 +72,19 @@ Source: [annotation-comparison.md](annotation-comparison.md) and
   untested.
 - **Side-by-side functional comparisons.**
   - A Smad3 reporter responds to both proteins:
-    [PMID:25286120 "Reporter fluorescence is activated in phospho-Smad3 positive cells and is responsive to both Smad3 isoforms, Smad3a and 3b."]
+    [source: PMID:25286120 "Reporter fluorescence is activated in phospho-Smad3 positive cells and is responsive to both Smad3 isoforms, Smad3a and 3b."]
   - Constitutively active forms of both raise cardiomyocyte proliferation and Smad3 target genes,
     Smad3a more strongly:
-    [PMID:29196619 "whereas both caSmad3a and caSmad3b expression resulted in a 70% (±18% s.e.m.) and 31% (±12% s.e.m.) increase in EdU incorporation, respectively"]
-    [PMID:29196619 "an upregulation in Smad3 target gene expression in caSmad3a and caSmad3b hearts"]
+    [source: PMID:29196619 "whereas both caSmad3a and caSmad3b expression resulted in a 70% (±18% s.e.m.) and 31% (±12% s.e.m.) increase in EdU incorporation, respectively"]
+    [source: PMID:29196619 "an upregulation in Smad3 target gene expression in caSmad3a and caSmad3b hearts"]
   - On the myf5 promoter, overexpressed Smad3a is active and Smad3b is not:
-    [PMID:21159776 "Using a luciferase assay to detect myf5 promoter activity when smad2 , smad3a , smad3b , or smad4 mRNAs were overexpressed, we found that excessive smad2 and smad3a showed enhanced myf5 promoter activity but not excessive smad3b or smad4 mRNA."]
-    [PMID:21159776 "However, the proportion of defects that could be attributed to DN-Smad2 and DN-Smad3a was higher than the proportion of defects attributed to DN-Smad3b."]
+    [source: PMID:21159776 "Using a luciferase assay to detect myf5 promoter activity when smad2 , smad3a , smad3b , or smad4 mRNAs were overexpressed, we found that excessive smad2 and smad3a showed enhanced myf5 promoter activity but not excessive smad3b or smad4 mRNA."]
+    [source: PMID:21159776 "However, the proportion of defects that could be attributed to DN-Smad2 and DN-Smad3a was higher than the proportion of defects attributed to DN-Smad3b."]
   - Overexpressed Smad3b induces mesoderm and organizer genes:
-    [PMID:12112463 "We show that zebrafish Smad3b, in contrast to the related zebrafish Smad2, can induce mesoderm independently of TGF-beta signaling."]
+    [source: PMID:12112463 "We show that zebrafish Smad3b, in contrast to the related zebrafish Smad2, can induce mesoderm independently of TGF-beta signaling."]
   - Dominant-negative forms of each copy block nodal-induced mesendoderm:
-    [PMID:18025082 "We generated potent and specific dominant-negative forms of zebrafish Smad2, Smad3a, and Smad3b by mutating multiple amino acids."]
-    [PMID:18025082 "Overexpression of these mutants abolished mesendoderm induction by ectopic Nodal signaling in zebrafish embryos."]
+    [source: PMID:18025082 "We generated potent and specific dominant-negative forms of zebrafish Smad2, Smad3a, and Smad3b by mutating multiple amino acids."]
+    [source: PMID:18025082 "Overexpression of these mutants abolished mesendoderm induction by ectopic Nodal signaling in zebrafish embryos."]
 
 **Does each copy keep the ancestral molecular function?** Yes. Both are receptor-regulated SMAD
 transcription factors that activate SMAD-responsive transcription. The quantitative differences
@@ -95,26 +95,26 @@ stability. No equal-protein comparison has been made.
 ## 3. Expression
 
 - **Both maternal and broadly expressed early.**
-  [PMID:28687631 "First, we showed that the smad3a gene is maternally expressed, and its transcripts are ubiquitously distributed during early embryonic development"]
+  [source: PMID:28687631 "First, we showed that the smad3a gene is maternally expressed, and its transcripts are ubiquitously distributed during early embryonic development"]
   ZFIN has smad3b in situ rows at the 4-cell and sphere stages (from PMID:12112463; see
   `output.txt`).
 - **Somitogenesis.** Both are broad. smad3a is stronger in new somites, and smad3b in eyes and tail:
-  [PMID:21159776 "Although smad genes were expressed in most cells, we found that smad3a and smad4 expressions were stronger in the newly formed somites where myf5 was highly expressed."]
-  [PMID:21159776 "smad3b expressed in the whole embryonic body but with stronger expression in eyes and tail ( supplemental Fig."]
+  [source: PMID:21159776 "Although smad genes were expressed in most cells, we found that smad3a and smad4 expressions were stronger in the newly formed somites where myf5 was highly expressed."]
+  [source: PMID:21159776 "smad3b expressed in the whole embryonic body but with stronger expression in eyes and tail ( supplemental Fig."]
 - **Circadian regulation of smad3a only.**
-  [PMID:29940038 "In contrast to Smad3a, another zebrafish paralog of Smad3, Smad3b, did not show any time- or light-dependent expression pattern"]
-  [PMID:28687631 "Mechanistically, Clock1a activates the smad3a promoter via its E-box1 element (CAGATG)."]
+  [source: PMID:29940038 "In contrast to Smad3a, another zebrafish paralog of Smad3, Smad3b, did not show any time- or light-dependent expression pattern"]
+  [source: PMID:28687631 "Mechanistically, Clock1a activates the smad3a promoter via its E-box1 element (CAGATG)."]
 - **Bgee and ZFIN** (RESULTS.md). 19 anatomical entities are shared. smad3a scores highest in
   presomitic and paraxial mesoderm, somite, caudal fin and retina. smad3b scores highest in heart,
   muscle, gill, eye and liver. The smad3b-only brain subregions all come from one in situ study
   of smad3b (PMID:12112463). smad3a has had no study at that resolution, so these domains are not
   evidence of a partition.
 - **Adult heart.** smad3a is induced after ventricle ablation:
-  [PMID:33816481 "Similarly, the gene expressions of TGF-β receptors alk5a, alk5b, and cofactor smad3a were also dramatically upregulated in the ablated hearts (Figures 1E–G′)."]
+  [source: PMID:33816481 "Similarly, the gene expressions of TGF-β receptors alk5a, alk5b, and cofactor smad3a were also dramatically upregulated in the ablated hearts (Figures 1E–G′)."]
   smad3b was not reported in that experiment.
 - **Another teleost.** In adult flounder both copies are expressed in every organ tested, at
   different levels:
-  [PMID:27703851 "The smad3a and smad3b genes were expressed in all organs with different expression levels in specific organs."]
+  [source: PMID:27703851 "The smad3a and smad3b genes were expressed in all organs with different expression levels in specific organs."]
 - **Pre-duplication state.** I found no gar SMAD3 expression data. Mammalian SMAD3 is broadly
   expressed, which fits the broad overlap seen here.
 
@@ -136,21 +136,21 @@ smad3a has. No domain has been shown to express one copy and lack the other.
 **Loss of function**
 
 - Each knockdown affects neural differentiation in the same direction:
-  [PMID:25286120 "Similarly, smad3a and 3b knock-down alter neural differentiation showing that both paralogues play a positive role in neural differentiation."]
+  [source: PMID:25286120 "Similarly, smad3a and 3b knock-down alter neural differentiation showing that both paralogues play a positive role in neural differentiation."]
 - The double knockout has an aortic phenotype and survives:
-  [PMID:42584512 "We found an increased diameter of the ventral aorta in smad3a-/-;smad3b-/- double knockout (smad3a/b DKO) zebrafish larvae"]
-  [PMID:42584512 "Smad3a/b DKO survive normally to adulthood"]
-  [PMID:42584512 "Surprisingly, the smad3a-/-;smad3b-/-;smad6a-/-;smad6b-/- quadruple knockout (qKO) zebrafish model has normal survival and a milder vascular phenotype compared to the smad6a/b DKO."]
+  [source: PMID:42584512 "We found an increased diameter of the ventral aorta in smad3a-/-;smad3b-/- double knockout (smad3a/b DKO) zebrafish larvae"]
+  [source: PMID:42584512 "Smad3a/b DKO survive normally to adulthood"]
+  [source: PMID:42584512 "Surprisingly, the smad3a-/-;smad3b-/-;smad6a-/-;smad6b-/- quadruple knockout (qKO) zebrafish model has normal survival and a milder vascular phenotype compared to the smad6a/b DKO."]
 - The same group explains the double targeting by redundancy:
-  [PMID:40066353 "To be able to study the function of SMAD3 and SMAD6 in zebrafish, both the smad3a and smad3b as well as the smad6a and smad6b ohnologs, which are the result of the whole genome duplication which occurred in the common ancestor of the teleost fish lineage (40), needed to be targeted due to their respective redundancy."]
-  [PMID:40066353 "Since many of the zebrafish ohnologues have redundant functionality, they would need to both be targeted to elicit the desired phenotype in zebrafish, as we experienced for the smad3a/b and smad6a/b genes."]
+  [source: PMID:40066353 "To be able to study the function of SMAD3 and SMAD6 in zebrafish, both the smad3a and smad3b as well as the smad6a and smad6b ohnologs, which are the result of the whole genome duplication which occurred in the common ancestor of the teleost fish lineage (40), needed to be targeted due to their respective redundancy."]
+  [source: PMID:40066353 "Since many of the zebrafish ohnologues have redundant functionality, they would need to both be targeted to elicit the desired phenotype in zebrafish, as we experienced for the smad3a/b and smad6a/b genes."]
   The single-mutant data behind this are not in the cached texts. PMID:42584512 is abstract-only
   and PMID:40066353 is a review.
 
 **Gain of function and rescue**
 
 - smad3a mRNA restores mesoderm and scl markers in clock1a morphants:
-  [PMID:28687631 "These effects were largely compromised by co-injection of smad3a- mRNA."]
+  [source: PMID:28687631 "These effects were largely compromised by co-injection of smad3a- mRNA."]
   smad3b was not tested in that assay.
 
 **Dominant-negative data.** These block Smad2/3 signalling in general, so they do not separate

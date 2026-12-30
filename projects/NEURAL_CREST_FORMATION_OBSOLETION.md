@@ -317,10 +317,8 @@ Last updated: 2026-11-07
 The four rows whose papers contain no crest experiments (KLHL12, PEF1, PDCD6,
 Chrd) were plain REMOVEs. They are now marked `source_defect_cause:
 BACKGROUND_CLAIM_CURATED`. Their quote is the background sentence the
-annotation rests on, which sits in each abstract: "The ubiquitin ligase CUL3 is
-an essential regulator of neural crest specification" [PMID:27716508] and
-"Genetic inactivation of Chordin ... results in neural crest defects affecting
-heart and neck organs" [PMID:17685487]. The hes4-a NOT row carries a
+annotation rests on, which sits in each abstract: [source: PMID:27716508 "The ubiquitin ligase CUL3 is an essential regulator of neural crest specification"] and
+[source: PMID:17685487 "Genetic inactivation of Chordin ... results in neural crest defects affecting heart and neck organs"]. The hes4-a NOT row carries a
 `source_defects` entry (WRONG_QUALIFIER, cause OVERINTERPRETED_RESULT) in its
 gene review, and `merge_remap.py` copies the cause into the table. These five
 are the first entries for a report to UniProt and MGI. Only the hes4-a case
@@ -408,8 +406,7 @@ obsoletion. One suggested GO:0019827 with an extension instead of
 definition ("kept in an undifferentiated, proliferative and multipotent
 state until neural crest specification") already says nothing about whether
 the blastula program is retained or re-activated, which is still open
-[PMID:35534333 "This suggests that neural crest cells either retain or
-re-activate a pluripotency GRN from the blastula"]. New evidence for the
+[source: PMID:35534333 "This suggests that neural crest cells either retain or re-activate a pluripotency GRN from the blastula"]. New evidence for the
 border/specifier split: pax3 and zic1 "initially promote neural crest gene
 activation but are downregulated as neural crest identity emerges"
 (Montequin & LaBonne 2026, PMID:41718037; PubMed-verified and cached 2026-10-12).

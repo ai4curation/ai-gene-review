@@ -62,8 +62,7 @@ had to use.
 
 The defining feature is **heme packing, not sequence**. Baquero et al. 2023
 solved two archaeal extracellular cytochrome nanowires (ECNs) and found that
-"the ECN protein subunits lack similarities in their folds; however, they share a
-common heme arrangement" (PMID:37290436). The same paper reports homologs across
+[source: PMID:37290436 "the ECN protein subunits lack similarities in their folds; however, they share a common heme arrangement"]. The same paper reports homologs across
 methane-oxidising Methanoperedenaceae, alkane-degrading Syntrophoarchaeales and
 the giant extrachromosomal Borg elements, concluding that such filaments "may be
 a common and widespread mechanism for long-range electron transfer in both
@@ -71,8 +70,7 @@ prokaryotic domains of life".
 
 Wang et al. reached the same conclusion from the bacterial side when they solved
 OmcE: it and OmcS have "no overall sequence or structural similarities" yet both
-polymerise into filaments "that share a conserved haem packing arrangement in
-which haems are coordinated by histidines in adjacent subunits" (PMID:35798889),
+polymerise into filaments [source: PMID:35798889 "that share a conserved haem packing arrangement in which haems are coordinated by histidines in adjacent subunits"],
 and they proposed "a broad class of conductive bacterial appendages with
 conserved haem packing (rather than sequence homology)".
 

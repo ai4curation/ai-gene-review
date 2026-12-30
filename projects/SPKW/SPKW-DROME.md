@@ -90,7 +90,7 @@ Unlike S. pombe where ATG genes were wrongly annotated, D. mel meiotic annotatio
 **Review decision:** **MODIFY** → GO:0043066 (negative regulation of apoptotic process)
 
 **Analysis:** Buffy REGULATES apoptosis (as a Bcl-2 family member), it doesn't participate in or execute apoptosis. The SPKW annotation conflates regulatory role with process membership. Key evidence:
-- "Buffy, the second Drosophila Bcl-2-like protein, is a pro-survival protein" (PMID:12853472)
+- [source: PMID:12853472 "Buffy, the second Drosophila Bcl-2-like protein, is a pro-survival protein"]
 - Overexpression inhibits developmental and irradiation-induced apoptosis
 - Localizes to ER (not mitochondria like Debcl)
 

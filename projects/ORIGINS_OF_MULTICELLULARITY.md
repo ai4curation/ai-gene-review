@@ -68,12 +68,12 @@ multicellularity is the best studied of these, and comparative genomics of its
 closest unicellular relatives has changed the question. The
 choanoflagellate genome showed that cadherins, tyrosine kinases and other
 "animal" signalling and adhesion families were already present before animals
-[PMID:18273011 "The genome of the choanoflagellate Monosiga brevicollis and the origin of metazoans"].
+"The genome of the choanoflagellate Monosiga brevicollis and the origin of metazoans" (PMID:18273011).
 *Capsaspora* carries an integrin adhesome and many animal-type transcription
-factors [PMID:23942320 "The Capsaspora genome reveals a complex unicellular prehistory of animals"; PMID:20479219 "Ancient origin of the integrin-mediated adhesion and signaling machinery"].
+factors "The Capsaspora genome reveals a complex unicellular prehistory of animals" (PMID:23942320) "Ancient origin of the integrin-mediated adhesion and signaling machinery" (PMID:20479219).
 Gene-family reconstructions of the animal stem lineage separate what was
 co-opted from what was new
-[PMID:29848444 "Gene family innovation, conservation and loss on the animal stem lineage"].
+"Gene family innovation, conservation and loss on the animal stem lineage" (PMID:29848444).
 The origin of animal multicellularity is therefore largely a story of
 **co-option**: ancestral proteins with unicellular functions (prey capture,
 substrate adhesion, environmental sensing) taking on roles in a multicellular
@@ -123,20 +123,20 @@ graph LR
 
 Branching among the early animal lineages is drawn as a polytomy. Chromosome-scale
 synteny supports ctenophores as sister to all other animals
-[PMID:37198475 "Ancient gene linkages support ctenophores as sister to other animals"],
+"Ancient gene linkages support ctenophores as sister to other animals" (PMID:37198475),
 but this project does not depend on resolving that question. Reviews
 summarising the unicellular-to-multicellular transition:
-[PMID:29065305 "The Origin of Animal Multicellularity and Cell Differentiation"],
-[PMID:28479598 "The origin of Metazoa: a unicellular perspective"],
-[PMID:33622103 "The origin of animals: an ancestral reconstruction of the unicellular-to-multicellular transition"].
+"The Origin of Animal Multicellularity and Cell Differentiation" (PMID:29065305),
+"The origin of Metazoa: a unicellular perspective" (PMID:28479598),
+"The origin of animals: an ancestral reconstruction of the unicellular-to-multicellular transition" (PMID:33622103).
 
 Multicellularity modes in the unicellular relatives:
 
 | Lineage | Organism | Multicellular stage | Mode |
 |---|---|---|---|
-| Choanoflagellata | *Salpingoeca rosetta* | Rosette colonies, induced by a bacterial sulfonolipid [PMID:23066504 "A bacterial sulfonolipid triggers multicellular development in the closest living relatives of animals"] | Clonal (incomplete cytokinesis) |
-| Choanoflagellata | *Choanoeca flexa* | Cup-shaped colonies that invert their curvature in response to light, via a rhodopsin-cGMP pathway and actomyosin contractility [PMID:31624206 "Light-regulated collective contractility in a multicellular choanoflagellate"] | Colonial (mode to check in full text) |
-| Filasterea | *Capsaspora owczarzaki* | Adherent, cystic and aggregative life stages [PMID:32857975 "the life cycle of C. owczarzaki (hereafter, Capsaspora) includes three distinct life stages: adherent; cystic; and aggregative"]; life-stage transitions track changes in chromatin and cis-regulation [PMID:27114036 "The Dynamic Regulatory Genome of Capsaspora and the Origin of Animal Multicellularity"] | Aggregative |
+| Choanoflagellata | *Salpingoeca rosetta* | Rosette colonies, induced by a bacterial sulfonolipid "A bacterial sulfonolipid triggers multicellular development in the closest living relatives of animals" (PMID:23066504) | Clonal (incomplete cytokinesis) |
+| Choanoflagellata | *Choanoeca flexa* | Cup-shaped colonies that invert their curvature in response to light, via a rhodopsin-cGMP pathway and actomyosin contractility "Light-regulated collective contractility in a multicellular choanoflagellate" (PMID:31624206) | Colonial (mode to check in full text) |
+| Filasterea | *Capsaspora owczarzaki* | Adherent, cystic and aggregative life stages [source: PMID:32857975 "the life cycle of C. owczarzaki (hereafter, Capsaspora) includes three distinct life stages: adherent; cystic; and aggregative"]; life-stage transitions track changes in chromatin and cis-regulation "The Dynamic Regulatory Genome of Capsaspora and the Origin of Animal Multicellularity" (PMID:27114036) | Aggregative |
 | (outgroup, Amoebozoa) | *Dictyostelium discoideum* | Fruiting body | Aggregative, independent origin; see [DICTYOSTELIUM_DEVELOPMENT](DICTYOSTELIUM_DEVELOPMENT.md) |
 
 ## Annotation census
@@ -151,9 +151,9 @@ raw output in
 |---|---|---:|---|
 | Ichthyosporea | 127916 | 0 | none |
 | Filasterea | 2687318 | 4 | all on one *Capsaspora* macroH2A histone (A0A0D2UG83), PMID:34887560 |
-| Choanoflagellata | 28009 | 2 | `GO:0005515` protein binding (IPI) for two *M. brevicollis* proteins (A9V7T9, A9VAD3) from a cross-species bZIP interaction screen [PMID:23661758 "Networks of bZIP protein-protein interactions diversified over a billion years of evolution"] |
+| Choanoflagellata | 28009 | 2 | `GO:0005515` protein binding (IPI) for two *M. brevicollis* proteins (A9V7T9, A9VAD3) from a cross-species bZIP interaction screen "Networks of bZIP protein-protein interactions diversified over a billion years of evolution" (PMID:23661758) |
 | Ctenophora | 10197 | 0 | none |
-| Porifera | 6040 | 16 | *Oscarella pearsei* vinculin VIN1 and talin TLN [PMID:29880641 "Analysis of a vinculin homolog in a sponge (phylum Porifera) reveals that vertebrate-like cell adhesions emerged early in animal evolution"]; a *Chondrilla* galactose-binding lectin; an *Amphimedon* PI5P 4-kinase; a *Suberites* silicatein |
+| Porifera | 6040 | 16 | *Oscarella pearsei* vinculin VIN1 and talin TLN "Analysis of a vinculin homolog in a sponge (phylum Porifera) reveals that vertebrate-like cell adhesions emerged early in animal evolution" (PMID:29880641); a *Chondrilla* galactose-binding lectin; an *Amphimedon* PI5P 4-kinase; a *Suberites* silicatein |
 | Placozoa | 10226 | 0 | none |
 | Cnidaria | 6073 | 319 | mostly *Nematostella* and corals (toxins, cGAS/STING) |
 | Metazoa (all) | 33208 | 951,791 | |
@@ -162,20 +162,20 @@ Two notes from the census:
 
 - The only sponge row for `GO:0098630` aggregation of unicellular organisms is
   on the *Chondrilla* lectin (C0HLX7). Its source reports agglutination of
-  *Staphylococcus* and *E. coli* [PMID:29175164 "Antibacterial activity of a new lectin isolated from the marine sponge Chondrilla caribensis"],
+  *Staphylococcus* and *E. coli* "Antibacterial activity of a new lectin isolated from the marine sponge Chondrilla caribensis" (PMID:29175164),
   so the aggregating organisms are bacteria, not sponge cells. This row says
   nothing about sponge multicellularity.
 - The sponge vinculin paper is the one experimental entry point for the
   adhesome in an early-branching animal, and it pairs naturally with the
   *Capsaspora* integrin work
-  [PMID:32857975 "Integrin-Mediated Adhesion in the Unicellular Holozoan Capsaspora owczarzaki"].
+  "Integrin-Mediated Adhesion in the Unicellular Holozoan Capsaspora owczarzaki" (PMID:32857975).
 
 ## Work plan
 
 ### Track A: unicellular-relative genes with direct genetic evidence
 
 Forward and reverse genetics in *S. rosetta* now exist
-[PMID:25299189 "The Rosetteless gene controls development in the choanoflagellate S. rosetta."; PMID:32496191 "Genome editing enables reverse genetics of multicellular development in the choanoflagellate Salpingoeca rosetta."].
+"The Rosetteless gene controls development in the choanoflagellate S. rosetta." (PMID:25299189) "Genome editing enables reverse genetics of multicellular development in the choanoflagellate Salpingoeca rosetta." (PMID:32496191).
 The genes below have phenotypes but, as of the census, no experimental GO
 annotations. Accessions were resolved from the locus tags and GenBank
 accessions given in the papers.
@@ -183,14 +183,14 @@ accessions given in the papers.
 | Priority | Gene | Organism | UniProt | Evidence | Current UniProt name / GOA | Notes |
 |---|---|---|---|---|---|---|
 | 1 | rosetteless (*rtls*) | SALRS | F2U5Y1 (PTSG_03555) | Forward genetic screen; essential for rosette development; the protein forms an extracellular layer that coats and connects the basal poles of rosette cells [PMID:25299189] | "Lung surfactant protein A"; no GOA rows | C-type lectin domain (PF00059), signal peptide. The UniProt name is a similarity-derived label and looks like a naming error to report |
-| 2 | jumble (*jmbl*) | SALRS | F2TWH0 (PTSG_00436; EGD72416) | Forward genetics; mutant cells aggregate into amorphous clumps instead of rosettes, with aberrant glycosylation of the basal ECM [PMID:30556809 "Predicted glycosyltransferases promote development and prevent spurious cell clumping in the choanoflagellate S. rosetta"] | "Uncharacterized protein"; no GOA rows | Predicted glycosyltransferase, one N-terminal TM helix |
+| 2 | jumble (*jmbl*) | SALRS | F2TWH0 (PTSG_00436; EGD72416) | Forward genetics; mutant cells aggregate into amorphous clumps instead of rosettes, with aberrant glycosylation of the basal ECM "Predicted glycosyltransferases promote development and prevent spurious cell clumping in the choanoflagellate S. rosetta" (PMID:30556809) | "Uncharacterized protein"; no GOA rows | Predicted glycosyltransferase, one N-terminal TM helix |
 | 3 | couscous (*cous*) | SALRS | F2UJ78 (PTSG_07368; EGD77026) | Forward genetics, same study [PMID:30556809] | "Apple domain-containing protein"; 7 IEA rows incl. `GO:0000026` alpha-1,2-mannosyltransferase activity | PF11051 mannosyltransferase plus PAN/apple domain; IEA MF is plausible, check the Golgi and "mannan biosynthesis"-type process IEAs |
-| 4 | *hippo*, *warts* and *yorkie* (Hippo pathway) | SALRS | F2UQC7 (PTSG_10780), F2U943 (PTSG_04961), F2UDK1 (PTSG_06057), from the bioRxiv preprint DOI:10.1101/2024.07.13.603360 | CRISPR knockouts; warts-KO rosettes are larger than wild type, and Warts and Yorkie regulate ECM genes including couscous [PMID:41037400 "A selection-based knockout approach for a choanoflagellate reveals regulation of multicellular development by Hippo signaling."] | | Pairs with the premetazoan Hippo pathway in *Capsaspora* [PMID:22832104 "Premetazoan origin of the hippo signaling pathway"] |
-| 5 | SrSeptin2, SrSeptin6 | SALRS | F2UEE2 (PTSG_07215, Group 4 Cdc12-like), F2UDE9 (PTSG_06009, Group 1B SEPT6-like) | Tagged septins localise to the basal poles of single cells and rosettes [PMID:30281390 "Transfection of choanoflagellates illuminates their cell biology and the ancestry of animal septins."] | | Localisation only; a role in rosette development is a hypothesis, so CC terms at most |
+| 4 | *hippo*, *warts* and *yorkie* (Hippo pathway) | SALRS | F2UQC7 (PTSG_10780), F2U943 (PTSG_04961), F2UDK1 (PTSG_06057), from the bioRxiv preprint DOI:10.1101/2024.07.13.603360 | CRISPR knockouts; warts-KO rosettes are larger than wild type, and Warts and Yorkie regulate ECM genes including couscous "A selection-based knockout approach for a choanoflagellate reveals regulation of multicellular development by Hippo signaling." (PMID:41037400) | | Pairs with the premetazoan Hippo pathway in *Capsaspora* "Premetazoan origin of the hippo signaling pathway" (PMID:22832104) |
+| 5 | SrSeptin2, SrSeptin6 | SALRS | F2UEE2 (PTSG_07215, Group 4 Cdc12-like), F2UDE9 (PTSG_06009, Group 1B SEPT6-like) | Tagged septins localise to the basal poles of single cells and rosettes "Transfection of choanoflagellates illuminates their cell biology and the ancestry of animal septins." (PMID:30281390) | | Localisation only; a role in rosette development is a hypothesis, so CC terms at most |
 | 6 | integrin β2 (coITGB2) and vinculin (coVIN) | CAPO3 | A0A0D2WRB3 (CAOG_05058; = D7PE19, GenBank GU320673) and A0A0D2WSN3 (CAOG_05123), both named in the methods of the preprint DOI:10.1101/2020.02.27.967653 | Adherent cells attach through actin-dependent filopodia, where integrin β2 and vinculin localise as patches [PMID:32857975] | | Map the paper's "integrin β2" to a UniProt accession from its methods before fetching |
-| 7 | Brachyury (CoBra) | CAPO3 | A0A0D2VUC6 (CAOG_005512), our assignment by T-subfamily similarity plus the Brachyury-specific Arg ([capsaspora-tbox](ORIGINS_OF_MULTICELLULARITY/capsaspora-tbox/RESULTS.md)) | Functional conservation shown in *Xenopus*; DNA-binding motif similar to metazoan Brachyury [PMID:24043797 "Early evolution of the T-box transcription factor family"] | | Premetazoan T-box factor; the paper argues metazoan-specific specificity arose later |
+| 7 | Brachyury (CoBra) | CAPO3 | A0A0D2VUC6 (CAOG_005512), our assignment by T-subfamily similarity plus the Brachyury-specific Arg ([capsaspora-tbox](ORIGINS_OF_MULTICELLULARITY/capsaspora-tbox/RESULTS.md)) | Functional conservation shown in *Xenopus*; DNA-binding motif similar to metazoan Brachyury "Early evolution of the T-box transcription factor family" (PMID:24043797) | | Premetazoan T-box factor; the paper argues metazoan-specific specificity arose later |
 | 8 | VIN1 / TLN | OSCPE | A0A3B6UES5 / A0A3G2LGI8 | [PMID:29880641] | 5 experimental rows | Reviewed (DRAFT) |
-| 9 | coHpo, coWts, coYki (Hippo pathway) | CAPO3 | A0A0D2WLF3 (CAOG_01932), A0A0D2VGR4 (CAOG_00619), A0A0D2WY30 (CAOG_07866) | Knockouts: coHpo and coWts mutants have nuclear coYki, elongated contractile cells and denser aggregates; coYki mutants bleb and make flatter aggregates; no proliferation effect [PMID:35659869 "Genome editing in the unicellular holozoan Capsaspora owczarzaki suggests a premetazoan role for the Hippo pathway in multicellular morphogenesis."; PMID:38517944 "The Hippo kinase cascade regulates a contractile cell behavior and cell density in a close unicellular relative of animals."] | IEA only | Reviewed (DRAFT); locus IDs from the key resources table of PMID:38517944 |
+| 9 | coHpo, coWts, coYki (Hippo pathway) | CAPO3 | A0A0D2WLF3 (CAOG_01932), A0A0D2VGR4 (CAOG_00619), A0A0D2WY30 (CAOG_07866) | Knockouts: coHpo and coWts mutants have nuclear coYki, elongated contractile cells and denser aggregates; coYki mutants bleb and make flatter aggregates; no proliferation effect "Genome editing in the unicellular holozoan Capsaspora owczarzaki suggests a premetazoan role for the Hippo pathway in multicellular morphogenesis." (PMID:35659869) "The Hippo kinase cascade regulates a contractile cell behavior and cell density in a close unicellular relative of animals." (PMID:38517944) | IEA only | Reviewed (DRAFT); locus IDs from the key resources table of PMID:38517944 |
 
 ### Track B: the animal toolkit, reviewed with premetazoan evidence in mind
 
@@ -311,7 +311,7 @@ review YAML, not free text:
   non-animals before using them, and draft an NTR only if nothing fits.
 - Is bacterial induction of development (RIF-1 sulfonolipid
   [PMID:23066504]; the chondroitinase that induces mating
-  [PMID:28867285 "Mating in the Closest Living Relatives of Animals Is Induced by a Bacterial Chondroitinase."])
+  "Mating in the Closest Living Relatives of Animals Is Induced by a Bacterial Chondroitinase." (PMID:28867285))
   representable on the choanoflagellate side, or only as a process of the
   bacterium?
 
@@ -387,7 +387,7 @@ so the 2025 knockout phenotypes are not yet captured). Findings:
 - **couscous**: 7 IEA rows. Accepted alpha-1,2-mannosyltransferase activity,
   glycosyltransferase activity, glycoprotein biosynthetic process and
   membrane. Golgi apparatus and Golgi membrane left UNDECIDED, because the
-  tagged protein was "clearly not localized to the Golgi" (PMID:30556809).
+  tagged protein was [source: PMID:30556809 "clearly not localized to the Golgi"].
   Removed mannan biosynthetic process.
 - None of the three was given a rosette-development process term: jumble and
   couscous fail the participation test (necessity only, targets unknown), and

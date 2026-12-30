@@ -57,9 +57,9 @@ strong independent support for, a whole-genome rather than a local duplication.
   C-terminal (EBH) domain (81.7% and 80.3%) and an acidic tail ending in an aromatic residue (mapre3a ...QDEY,
   mapre3b ...QEEY; human ...QDEY). Most differences between the copies are in the linker between the two domains.
   These are the parts that do the work in mammalian EBs:
-  [PMID:19255245 "Furthermore, we demonstrated in vitro and in cells that the EB plus-end tracking behavior depends on the calponin homology domain but does not require dimer formation."]
-  [PMID:19255245 "In contrast, dimerization is necessary for the EB anti-catastrophe activity in cells"]
-  [PMID:19255245 "EBs terminate with a flexible acidic tail containing the C-terminal EEY/F sequence, which is important for self-inhibition and binding to various partners"]
+  [source: PMID:19255245 "Furthermore, we demonstrated in vitro and in cells that the EB plus-end tracking behavior depends on the calponin homology domain but does not require dimer formation."]
+  [source: PMID:19255245 "In contrast, dimerization is necessary for the EB anti-catastrophe activity in cells"]
+  [source: PMID:19255245 "EBs terminate with a flexible acidic tail containing the C-terminal EEY/F sequence, which is important for self-inhibition and binding to various partners"]
 - **Rate.** With gar as outgroup, 14 changes are unique to mapre3a and 17 to mapre3b (chi2 = 0.29, not
   significant).
 - **Biochemistry and cross-rescue.** None for either zebrafish protein.
@@ -86,7 +86,7 @@ All expression data come from my queries of public resources
   liver, gill, intestine and ovary. The broad mapre3b profile resembles it; mapre3a looks like a narrower, mostly
   neural subset. Whether gar MAPRE3 is maternally loaded is not known from these data.
 - **Tetrapod context.** Mammalian EB3 is brain-enriched:
-  [PMID:10644998 "The full-length cDNA of this novel homologue of EB1, named EB3, encoded a protein of 282 amino acids with 54% identity to EB1, and it was expressed preferentially in brain tissue on Northern blots."]
+  [source: PMID:10644998 "The full-length cDNA of this novel homologue of EB1, named EB3, encoded a protein of 282 amino acids with 54% identity to EB1, and it was expressed preferentially in brain tissue on Northern blots."]
 
 **Shared vs copy-specific.** Brain and retina are shared. Maternal/early-embryo expression and most non-neural
 adult tissues are mapre3b-only in these data. No domain was found that is mapre3a-only apart from marginal calls
@@ -96,9 +96,9 @@ adult tissues are mapre3b-only in these data. No domain was found that is mapre3
 
 - **mapre3a:** none. The only zebrafish paper naming it lists it among genes near CpGs that become hypermethylated
   after developmental glucocorticoid exposure:
-  [PMID:38989456 "In addition, we found hypermethylated CpGs in genomic regions associated with hdGC-primed genes, auts2a, mapre3a, igfbp5a, and pde4cb, which overlapped with identified GC-primed DEGs in in vitro dexamethasone-treated human neurons13 (Table S8)."]
+  [source: PMID:38989456 "In addition, we found hypermethylated CpGs in genomic regions associated with hdGC-primed genes, auts2a, mapre3a, igfbp5a, and pde4cb, which overlapped with identified GC-primed DEGs in in vitro dexamethasone-treated human neurons13 (Table S8)."]
 - **mapre3b:** none. It was one of the genes knocked down in a thrombocyte screen
-  [PMID:39939668 "This study employed a comprehensive screening approach through a piggyback knockdown strategy targeting 394 protein-encoding genes expressed explicitly in young thrombocytes."]
+  [source: PMID:39939668 "This study employed a comprehensive screening approach through a piggyback knockdown strategy targeting 394 protein-encoding genes expressed explicitly in young thrombocytes."]
   and is not among the eight hits. A negative screen result is not evidence of redundancy.
 - **Both:** no mutants, morphants, double mutants or cross-rescue. Most zebrafish papers on "EB3" use tagged
   mammalian EB3 as a reporter of microtubule growth, which does not bear on these genes.

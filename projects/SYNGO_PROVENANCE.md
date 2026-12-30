@@ -31,9 +31,7 @@ report confirmed cases to SynGO in one batch.
 Many SynGO rows on human genes carry IDA or IMP evidence from rat or mouse experiments.
 That is SynGO's stated method:
 
-> "For any given study, annotations were made for the species used and these were
-> subsequently mapped to the consensus human ortholog using HUGO Gene Nomenclature
-> Committee (HGNC) data resource" (PMID:31171447)
+> [source: PMID:31171447 "For any given study, annotations were made for the species used and these were subsequently mapped to the consensus human ortholog using HUGO Gene Nomenclature Committee (HGNC) data resource"]
 
 Whether experimental codes should carry over to the human ortholog, or the transfer be
 coded ISO (inferred from sequence orthology; see the

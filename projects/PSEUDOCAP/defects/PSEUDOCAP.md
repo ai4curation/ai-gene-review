@@ -1363,7 +1363,7 @@ The abstract of PMID:16824107 (Feissner et al. 2006, Kranz lab) describes a bioc
 - **Change:** delete the record asserting GO:0004096
 - **Recorded in:** `genes/PSEAE/ccmC/ccmC-ai-review.yaml`
 
-enables GO:0004096 catalase activity (IMP) on PA1477 ccmC records the mutant phenotype "catalase production was undetectable" (PMID:18174132) as a molecular function of CcmC. CcmC is a heme-handling subunit of the cytochrome c maturation complex, not a catalase. Please delete this row. It is the sole seed of the PAINT IBD at PTN001247822, which propagates catalase activity to about 143 proteins.
+enables GO:0004096 catalase activity (IMP) on PA1477 ccmC records the mutant phenotype [source: PMID:18174132 "catalase production was undetectable"] as a molecular function of CcmC. CcmC is a heme-handling subunit of the cytochrome c maturation complex, not a catalase. Please delete this row. It is the sole seed of the PAINT IBD at PTN001247822, which propagates catalase activity to about 143 proteins.
 
 ## 110. WRONG_REFERENCE (PROBABLE, NOT_REPORTED)
 

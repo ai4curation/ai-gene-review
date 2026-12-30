@@ -126,8 +126,7 @@ existing review).
 - **The dispute, head to head in the same year:**
   - Ren and Mindell labs: *"TMEM175 does not function as a proton-selective ion channel to
     prevent lysosomal over-acidification"* — in lysosomes it predominantly conducts K⁺, and the
-    native lysosomal H⁺ leak is ~0.02 fA, "strongly arguing against major contributions from an
-    ion channel" (PMID:41134537, *J Cell Biol* 2026,
+    native lysosomal H⁺ leak is ~0.02 fA, [source: PMID:41134537 "strongly arguing against major contributions from an ion channel"] (*J Cell Biol* 2026,
     [DOI](https://doi.org/10.1083/jcb.202501145)).
   - Rauh/Grimm/Thiel: *"Proton-selective conductance and gating of the lysosomal cation channel
     TMEM175"* (PMID:41533442, *PNAS* 2026, [DOI](https://doi.org/10.1073/pnas.2503909123)).
@@ -236,8 +235,7 @@ a mapping artifact**, while a large disease literature continues to build on it.
 
 - **FTO** — a 2025 *Nucleic Acids Res* study finds human FTO *"catalyses hydroxylation of
   N6-methyladenosine without direct formation of a demethylated product"*, unlike ALKBH5/2/3, and
-  notes "conflicting reports concerning the FTO products" (PMID:40874592,
-  [DOI](https://doi.org/10.1093/nar/gkaf813)). A Jaffrey-lab preprint reports FTO depletion does
+  notes [source: PMID:40874592 "conflicting reports concerning the FTO products"] ([DOI](https://doi.org/10.1093/nar/gkaf813)). A Jaffrey-lab preprint reports FTO depletion does
   not alter mRNA m⁶A stoichiometry by direct nanopore sequencing, with FTO loss instead raising
   snRNA m⁶Am (PMID:41279954, *bioRxiv* 2025 — **preprint**,
   [DOI](https://doi.org/10.1101/2025.10.22.681652)). GOA carries `GO:1990931` mRNA
@@ -252,7 +250,7 @@ a mapping artifact**, while a large disease literature continues to build on it.
   tRNA (IBA). The 2025-2026 disease literature does not engage the dispute at all (e.g.
   PMID:42592486, PMID:42315153).
 - **TRMT61A** — *"Validation of the mRNA epitranscriptome: SCARPET reveals that mapped m1A sites
-  are inosine"*, concluding mRNA m1A "is extremely rare" (PMID:42337368, *EMBO Rep* 2026,
+  are inosine"*, concluding mRNA m1A [source: PMID:42337368 "is extremely rare"] (*EMBO Rep* 2026,
   [DOI](https://doi.org/10.1038/s44319-026-00840-2)), against a stream of TRMT6/TRMT61A mRNA-m1A
   cancer papers (PMID:42003777, PMID:41103012). GOA carries `GO:0061953` mRNA
   (adenine-N1-)-methyltransferase activity with **IDA**.
@@ -266,8 +264,7 @@ a mapping artifact**, while a large disease literature continues to build on it.
   first implied it was.
 - **ALKBH1** — its `GO:0141131` DNA N6-methyladenine demethylase activity has an **EXP** code,
   but a 2025 *Nat Genet* survey concludes robust 6mA occurs only in AMT1-encoding unicellular
-  lineages and attributes mammalian reports to "methodological artifacts" (PMID:41254163,
-  [DOI](https://doi.org/10.1038/s41588-025-02409-6)). The same question undercuts **YTHDF3** as a
+  lineages and attributes mammalian reports to [source: PMID:41254163 "methodological artifacts"] ([DOI](https://doi.org/10.1038/s41588-025-02409-6)). The same question undercuts **YTHDF3** as a
   DNA-6mA reader (PMID:40715766, *EMBO J* 2025,
   [DOI](https://doi.org/10.1038/s44318-025-00512-2)).
 - **NSUN2** — `GO:0062152` mRNA (cytidine-5-)-methyltransferase activity carries EXP, IBA, IDA
@@ -294,9 +291,7 @@ the six would be more valuable than six independent calls.
   the other gasdermins is what makes it oligomerize and kill (PMID:40701157, *Immunity* 2025,
   [DOI](https://doi.org/10.1016/j.immuni.2025.06.018)).
 - **Position B — nuclear chromatin scaffold:** GSDMC translocates to the nucleus via
-  IPO7-KPNB1-NUP93 and "functions as a scaffold molecule, recruiting NAT10 to mediate histone H3
-  acetylation and recruiting BAZ1B/SMARCA5 to modulate chromatin remodeling" (PMID:42176271,
-  *Cell Rep* 2026, [DOI](https://doi.org/10.1016/j.celrep.2026.117427)).
+  IPO7-KPNB1-NUP93 and [source: PMID:42176271 "functions as a scaffold molecule, recruiting NAT10 to mediate histone H3 acetylation and recruiting BAZ1B/SMARCA5 to modulate chromatin remodeling"] (*Cell Rep* 2026, [DOI](https://doi.org/10.1016/j.celrep.2026.117427)).
 - **Position C — classical pyroptotic executioner:** granzyme-B-cleaved GSDMC executes
   pyroptosis in melanoma cells, shown via a compound (DdBIC) acting through the nuclear receptor
   Nur77 (PMID:41407678, *Signal Transduct Target Ther* 2025,
@@ -434,7 +429,7 @@ Not a literature controversy so much as an internal inconsistency the controvers
 - **Contested and absent deorphanizations.** **GPR50**: L-LEN proposed as endogenous ligand
   (PMID:41495223, *Nat Chem Biol* 2026, [DOI](https://doi.org/10.1038/s41589-025-02098-6)) while
   a cryo-EM structure the following month reports the receptor ligand-free and states
-  "endogenous agonists have not been characterized" (PMID:41666959, *Mol Cells* 2026,
+  [source: PMID:41666959 "endogenous agonists have not been characterized"] (*Mol Cells* 2026,
   [DOI](https://doi.org/10.1016/j.mocell.2026.100331)). **GPR37**: prosaposin, protectin D1 and
   now osteocalcin all asserted concurrently (PMID:41679312; PMID:42649016; PMID:42144155); GOA
   carries `GO:0036505` prosaposin receptor activity with IDA. **GPR158**: osteocalcin receptor vs

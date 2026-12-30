@@ -59,19 +59,19 @@ supported.
 - **Phosphatase domain.** The FCP1-homology domain (human 283-442) is 97.5% (ctdspl2a) and 96.2% (ctdspl2b) identical
   to human; gar is 98.8%. Most of the difference between the copies is in the disordered N-terminal region (47-52%
   identical to human), which in the human protein carries the nuclear localization sequences:
-  [PMID:35021089 "This result suggests that a function of the SCP4 N-terminal segment is to promote nuclear localization of the full-length protein."]
+  [source: PMID:35021089 "This result suggests that a function of the SCP4 N-terminal segment is to promote nuclear localization of the full-length protein."]
 - **Catalytic motif (DXDX(T/V)).** Human CTDSPL2 uses two aspartates in this motif:
-  [PMID:35021089 "In addition, we cloned point mutations of SCP4 that changed aspartate residues in the putative DxDx(V/T) catalytic motif to alanine."]
-  [PMID:35021089 "Despite similar expression levels to the wild-type protein, SCP4D293A, SCP4D295A, and SCP4D293A/D295A mutants were unable to support MOLM-13 growth (Figures 3G and 3H)."]
+  [source: PMID:35021089 "In addition, we cloned point mutations of SCP4 that changed aspartate residues in the putative DxDx(V/T) catalytic motif to alanine."]
+  [source: PMID:35021089 "Despite similar expression levels to the wild-type protein, SCP4D293A, SCP4D295A, and SCP4D293A/D295A mutants were unable to support MOLM-13 growth (Figures 3G and 3H)."]
   Changing D295 to N makes the enzyme phosphatase-dead:
-  [PMID:42315649 "doxycycline (Dox)-inducible expression of wild-type SCP4 (SCP4-WT) in HeLa cells reduced H3pT3 levels, whereas a phosphatase-dead mutant (SCP4-DN, with a D295N substitution in the catalytic loop) had no effect"]
+  [source: PMID:42315649 "doxycycline (Dox)-inducible expression of wild-type SCP4 (SCP4-WT) in HeLa cells reduced H3pT3 levels, whereas a phosphatase-dead mutant (SCP4-DN, with a D295N substitution in the catalytic loop) had no effect"]
   - Both zebrafish copies have the same motif, DLDET: ctdspl2a at 296-300 and ctdspl2b at 287-291.
   - Each aligns exactly to human D293-L294-D295-E296-T297.
   - Gar CTDSPL2 also has DLDET
     ([RESULTS.md](../../../../genes/DANRE/ctdspl2a/ctdspl2a-bioinformatics/RESULTS.md)).
 - **Rates.** With gar as the outgroup, 38 changes are unique to each copy (chi2 = 0).
 - **Biochemistry.** No zebrafish protein has been assayed. Human CTDSPL2 dephosphorylates the Pol II CTD in vitro:
-  [PMID:26920047 "SCP4 exhibited Ser5-preferential CTD phosphatase activity in vitro, while small interfering RNA-mediated SCP4 knockdown in HeLa cells increased phosphorylation levels of Pol II at Ser5 and Ser7, but not at Ser2."]
+  [source: PMID:26920047 "SCP4 exhibited Ser5-preferential CTD phosphatase activity in vitro, while small interfering RNA-mediated SCP4 knockdown in HeLa cells increased phosphorylation levels of Pol II at Ser5 and Ser7, but not at Ser2."]
 
 **Does each copy keep the ancestral molecular function?** Probably yes for both. The catalytic motif is intact and the
 phosphatase domain is nearly invariant, so there is no sign of pseudoenzyme decay in either copy. Whether the
@@ -101,9 +101,9 @@ show up in these data.
 - **Zebrafish.** No mutant, morphant, rescue or overexpression data exist for either copy.
 - **Mammals (context for the shared annotations).**
   - SCP4 dephosphorylates FoxO1/3a and promotes gluconeogenesis; knockout neonates are hypoglycemic:
-    [PMID:28851713 "Moreover, we demonstrated that gene ablation of SCP4 led to hypoglycemia in neonatal mice."]
+    [source: PMID:28851713 "Moreover, we demonstrated that gene ablation of SCP4 led to hypoglycemia in neonatal mice."]
   - SCP4 also acts on Smad1/5/8 in BMP signalling:
-    [PMID:28506762 "We identified that SCP4 not only dephosphorylated Smad1/5, but also influenced FoxOs’ phosphorylation status."]
+    [source: PMID:28506762 "We identified that SCP4 not only dephosphorylated Smad1/5, but also influenced FoxOs’ phosphorylation status."]
 
 ## 5. Fate classification
 

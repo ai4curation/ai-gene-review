@@ -125,8 +125,7 @@ read a retired row. It no longer runs on retired rows.
 ### Where they disagree, and why
 
 - **pyrC′ dihydroorotase: ABOVE_TC (864.7 / 644), but REMOVE.** PyrC′ is a pseudoenzyme
-  that "lacks specific histidyl residues thought to be critical for DHOase enzymatic
-  function" [PMID:7896697]. Family membership is real; catalysis is lost. This is
+  that [source: PMID:7896697 "lacks specific histidyl residues thought to be critical for DHOase enzymatic function"]. Family membership is real; catalysis is lost. This is
   Schnoes's step 3 (functional residues), which this check does not perform. Use
   `family_residue_validator` and the [Pseudoenzymes](../../PSEUDOENZYMES.md) workflow.
 - **metXS homoserine O-acetyltransferase: ABOVE_TC, but REMOVE.** The protein passes

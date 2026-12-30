@@ -117,6 +117,6 @@ copy; how IBA/ISO propagation treats the pair.
 ## 7. Open questions
 
 ## References
-Every factual claim carries [PMID:N "verbatim quote"] (checked with
-scripts/check_quotes.py) or points to a file.
+Every factual claim carries [source: PMID:N "verbatim quote"] (checked with
+`just validate-quotes`) or points to a file.
 ```

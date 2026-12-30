@@ -181,12 +181,10 @@ Both modules are drafts, and their GO-CAM checks are described above.
    systematic comparison of 16 CCC resources and 7 methods found "few unique
    interactions, a varying degree of overlap, and an uneven coverage of specific
    pathways and tissue-enriched proteins", and showed that the choice of method and
-   resource both "strongly influence the predicted intercellular interactions"
-   [PMID:35680885]. A curated, citable reference for a subset of pathways is a way to
+   resource both [source: PMID:35680885 "strongly influence the predicted intercellular interactions"]. A curated, citable reference for a subset of pathways is a way to
    score those resources rather than just compare them with each other.
 2. **Subunit and alternative structure matters, and modules already encode it.**
-   CellPhoneDB was built to take "into account the subunit architecture of both ligands
-   and receptors, representing heteromeric complexes accurately" [PMID:32103204]. Our
+   CellPhoneDB was built to take [source: PMID:32103204 "into account the subunit architecture of both ligands and receptors, representing heteromeric complexes accurately"]. Our
    modules represent the same thing more generally: an AND over required parts (the
    MIF module's receptor step is the CD74-CD44 complex, since neither subunit signals
    alone), and an OR over interchangeable variants (MIF or DDT as ligand).

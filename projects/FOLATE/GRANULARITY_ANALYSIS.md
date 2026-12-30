@@ -89,13 +89,9 @@ in supplements and fortified food because it is stable. It is not an
 intermediate of folate biosynthesis (the de novo pathway makes dihydropteroate
 and then dihydrofolate) and it is not a cellular folate.
 
-- "The parent structure is folic acid, a pharmacologic agent not found in
-  nature." [PMID:19173758]
-- "Folic acid is a synthetic oxidized form not significantly found in fresh
-  natural foods; to be used it must be converted to tetrahydrofolate by
-  dihydrofolate reductase (DHFR)." [PMID:19706381]
-- "The predominant natural folate in the diet and blood of humans and rodents
-  is 5-methylTHF" [PMID:19173758]; dietary folates are mainly 5-methyl-THF
+- [source: PMID:19173758 "The parent structure is folic acid, a pharmacologic agent not found in nature."]
+- [source: PMID:19706381 "Folic acid is a synthetic oxidized form not significantly found in fresh natural foods; to be used it must be converted to tetrahydrofolate by dihydrofolate reductase (DHFR)."]
+- [source: PMID:19173758 "The predominant natural folate in the diet and blood of humans and rodents is 5-methylTHF"]; dietary folates are mainly 5-methyl-THF
   polyglutamates, hydrolysed to monoglutamates before absorption
   [PMID:19173758].
 
@@ -107,8 +103,7 @@ something that happens only where a synthetic vitamer has been supplied.
 - **In vivo ligand**: plasma 5-methyl-THF (monoglutamate); folic acid only
   after supplementation.
 - **Discrimination**: real, but inside the class and not in favour of folic
-  acid specifically. FRs bind folic acid very tightly ("FRs have high affinity
-  for folic acid (Kd 1–10 nM)" [PMID:19173758]), and the folic acid complex is
+  acid specifically. FRs bind folic acid very tightly ([source: PMID:19173758 "FRs have high affinity for folic acid (Kd 1–10 nM)"]), and the folic acid complex is
   what was crystallised [PMID:23851396]. FRα and FRβ differ in stereospecificity
   and affinity for reduced folates: FRβ binds (6S)-5-methyl-THF about 50-fold
   less well than FRα, attributable to three residues
@@ -127,8 +122,7 @@ something that happens only where a synthetic vitamer has been supplied.
   cyclic dinucleotides [PMID:31511694, PMID:31126740].
 - **Discrimination**: strong, **against** folic acid. "The Km for
   5-methylTHF, 5-formylTHF, and MTX influx mediated by RFC is in the 3–7 µM
-  range" while "RFC has a very low affinity for folic acid (Ki ∼ 150–200 µM)"
-  [PMID:19173758].
+  range" while [source: PMID:19173758 "RFC has a very low affinity for folic acid (Ki ∼ 150–200 µM)"].
 - **Granularity verdict**: annotating RFC to "folic acid binding" or "folic
   acid transmembrane transporter activity" reverses its specificity. The right
   terms are the class-level ones (GO:0098838 folate transmembrane transport,
@@ -145,7 +139,7 @@ something that happens only where a synthetic vitamer has been supplied.
 - **Discrimination**: little between folic acid and reduced folates; PCFT is
   "a high-affinity folate transporter with a low pH optimum", with "a Km for
   folic acid at or below 1µM", and folic acid and 5-methyl-THF have
-  "comparable affinities" [PMID:19173758].
+  [source: PMID:19173758 "comparable affinities"].
 - **Granularity verdict**: class-level transporter. Because it happens to
   carry folic acid well, a folic acid annotation here is not wrong, but it is
   not more specific either; GO:0140211 "folic acid:proton symporter activity"
@@ -166,9 +160,7 @@ something that happens only where a synthetic vitamer has been supplied.
 ### 5. Plant and bacterial folate transporters
 
 - The Arabidopsis plastid envelope BT1-family protein At2g32040 and its
-  Synechocystis homologue let *E. coli* folate mutants grow "on
-  5-formyltetrahydrofolate or folic acid but not on 5-formyltetrahydrofolate
-  triglutamate" [PMID:16162503]. So they discriminate **monoglutamate vs
+  Synechocystis homologue let *E. coli* folate mutants grow [source: PMID:16162503 "on 5-formyltetrahydrofolate or folic acid but not on 5-formyltetrahydrofolate triglutamate"]. So they discriminate **monoglutamate vs
   polyglutamate**, not oxidised vs reduced; knocking out At2g32040 changed the
   plastid 5-methyl-THF proportion [PMID:16162503].
 - Bacterial ECF-FolT binds folate in a high-affinity S-component site
@@ -184,8 +176,7 @@ something that happens only where a synthetic vitamer has been supplied.
 ### 6. Polyglutamylation and its reversal: FPGS/FolC and gamma-glutamyl hydrolase
 
 - FPGS strongly discriminates oxidation and substitution state:
-  "Tetrahydrofolate and dihydrofolate were the most effective substrates, while
-  5-substituted folates were poor substrates" [PMID:8662720]; folic acid
+  [source: PMID:8662720 "Tetrahydrofolate and dihydrofolate were the most effective substrates, while 5-substituted folates were poor substrates"]; folic acid
   itself is a weaker substrate than its dideaza analogues
   [PMID:2904278]. Because 5-methyl-THF is a very poor substrate, the
   circulating folate must be demethylated by methionine synthase before it can
@@ -203,9 +194,7 @@ something that happens only where a synthetic vitamer has been supplied.
 - DHFR's physiological reaction is DHF → THF. It *also* reduces folic acid to
   DHF (GO:0033560 folate reductase activity, which is correctly a
   molecule-level MF). In human liver this is "extremely slow", under 2% of the
-  rat rate [PMID:19706381]. Bacterial DHFR is much worse: avian DHFR "is 400
-  times more specific for folate than the Escherichia coli reductase"
-  [PMID:8634297].
+  rat rate [PMID:19706381]. Bacterial DHFR is much worse: avian DHFR [source: PMID:8634297 "is 400 times more specific for folate than the Escherichia coli reductase"].
 - **Granularity verdict**: folate reductase activity is the one place where
   the specific molecule is the right term, because the reaction really is on
   folic acid. It is a vertebrate secondary activity relevant to supplementation
@@ -217,8 +206,7 @@ something that happens only where a synthetic vitamer has been supplied.
 ### 8. Tetrahydrofolate one-carbon enzymes (SHMT, MTHFD1/FolD, MTHFR, ALDH1L1, MTHFS, TYMS, MTR, ADE3/MIS1)
 
 - All act on THF or a one-carbon THF, mostly as polyglutamates
-  ("The folate polyglutamate derivatives are, with few exceptions, the
-  preferred substrates for one-carbon transfer reactions" [PMID:19173758]).
+  ([source: PMID:19173758 "The folate polyglutamate derivatives are, with few exceptions, the preferred substrates for one-carbon transfer reactions"]).
   Each enzyme is highly specific for **its** one-carbon form, and that
   specificity is already in the MF term (e.g. GO:0004489
   methylenetetrahydrofolate reductase activity).
@@ -250,12 +238,9 @@ something that happens only where a synthetic vitamer has been supplied.
   glutamate, and AbgT takes it up, enabling pABA auxotrophs to grow on it
   [PMID:17307853]. The authors note that the true physiological substrate may be
   a related molecule.
-- The purified AbgAB enzyme barely touches folic acid: "Folic acid and a
-  variety of dipeptides served as poor substrates of PGH" [PMID:20190044]. The
+- The purified AbgAB enzyme barely touches folic acid: [source: PMID:20190044 "Folic acid and a variety of dipeptides served as poor substrates of PGH"]. The
   *E. coli* selection that first found abgT was a selection for growth "on folic
-  acid", and "Supplementation was shown to be due to p-aminobenzoyl-glutamate
-  present as a breakdown product in commercial folic acid preparations"
-  [PMID:9829935], a cautionary case for folic-acid-based assays.
+  acid", and [source: PMID:9829935 "Supplementation was shown to be due to p-aminobenzoyl-glutamate present as a breakdown product in commercial folic acid preparations"], a cautionary case for folic-acid-based assays.
 - The PTHR30575 root node (PTN000778600) carries GO:0046657 and GO:0071713
   seeded by AbgA/AbgB, and also a dipeptidase IBD seeded only by mammalian
   PM20D2, a β-alanyl-lysine dipeptidase [PMID:24891507]. PAINT blocks the folate

@@ -738,12 +738,12 @@ stage rows, now folded into rule 11 with the other lessons.
 | GRIN2B | late endosome (IEA, ISS) KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED; WRONG_STATEMENT CHECK on the mouse UniProt item | full text of the donor (PMID:31424425): overexpressed SEP-NR2B beside TMEM25 with LAMP2 in HEK293; the late-endosome markers were on TMEM25; GRIN2B's only endosome rows, so not MODIFY to the root |
 | RUBCN | early and late endosome (IBA, IEA, EXP, IDA) ACCEPT to KEEP_AS_NON_CORE; WRONG_QUALIFIER CHECKs on both IBAs; no locations left in core_functions | deference to abstract-only curated papers (PMID:20974968, PMID:19270696); the readable line is overexpressed Rubicon on vacuoles it enlarges (PMID:19270693) |
 | RAB9A | late endosome stays ACCEPT (core); WRONG_EVIDENCE_CODE CHECK on the MGI IDA | Rab9 is itself the marker; PMID:8440258 places most rab9 on late endosomes and measures transport there |
-| UVRAG | late endosome stays ACCEPT (core); early endosome ACCEPT to KEEP_AS_NON_CORE; GO:0000323 lytic vacuole MODIFY to KEEP_AS_NON_CORE with a WRONG_QUALIFIER CHECK; GO:0031410 replacements drop early endosome | "UVRAG primarily associates with Rab9-positive endosomes" (PMID:18843052); fusion activity at late endosomes (PMID:18552835); no early-endosome marker named |
+| UVRAG | late endosome stays ACCEPT (core); early endosome ACCEPT to KEEP_AS_NON_CORE; GO:0000323 lytic vacuole MODIFY to KEEP_AS_NON_CORE with a WRONG_QUALIFIER CHECK; GO:0031410 replacements drop early endosome | [source: PMID:18843052 "UVRAG primarily associates with Rab9-positive endosomes"]; fusion activity at late endosomes (PMID:18552835); no early-endosome marker named |
 | ACE | IDA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | ACE-GFP enters endosomes only beside overexpressed B2 after the B2 agonist (PMID:17077303, full text); PMID:20022959 tracks exogenous ACE as cargo |
 | AVPR1A | IDA and TAS stay KEEP_AS_NON_CORE | wild-type HA-V1aR internalised by its own agonist and recycled in HEK293T (PMID:14757828, full text) |
 | CBLIF | IDA stays KEEP_AS_NON_CORE | deference: immunoEM on "endocytic and apical membranes" of parietal cells (PMID:8886952, abstract) |
 | EZR | IDA stays ACCEPT (core) | endogenous immunogold on morphology-defined endosomes, with the HOPS/Rab7 role read out at endosomes after ERM depletion (PMID:21148287, full text); KEEP_AS_NON_CORE is the alternative |
-| GIGYF2 | IDA stays KEEP_AS_NON_CORE | deference: "present in endosomes immunopositive for Rab4" (PMID:20670374, abstract) |
+| GIGYF2 | IDA stays KEEP_AS_NON_CORE | deference: [source: PMID:20670374 "present in endosomes immunopositive for Rab4"] (abstract) |
 | IL15 | two TAS ACCEPT to KEEP_AS_NON_CORE | cargo of IL15RA trans-endosomal recycling (PMID:12433361; the Reactome summary repeats that abstract); early endosomes of CD34+ cells (PMID:10851076) |
 | LRBA | the review's own NEW IDA row stands | endogenous LRBA on Rab4+ endosomes in HeLa (PMID:39325073, full text) and in early and late endosomes of phagocytes (PMID:31883622); the stages disagree |
 | RHOA | IMP KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | constitutively active RhoA G14V only on compartments induced by co-expressed SseJ; wild-type RhoA negative (PMID:19887681, full text) |
@@ -791,7 +791,7 @@ into rule 11.
 | ATP6V1E1 | root; ISS stays ACCEPT (core) | the bovine donor no longer carries the term; V-ATPase membership and endosome acidification carry it (PMID:28065471, PMID:33065002) |
 | BACE2 | root; IBA and IEA stay ACCEPT (core) | PMEL cleavage in endosomal melanosome precursors (PMID:23754390); the UniProt Endosome item is untagged |
 | BIN1 | root; IEA and ISS ACCEPT to KEEP_AS_NON_CORE; isoform CHECK | mouse donor (PMID:12668730); a recruited BAR adaptor; the RIN3 data are on overexpression-enlarged vesicles (PMID:32552912) |
-| BIRC6 | root; IEA and IDA ACCEPT to KEEP_AS_NON_CORE | curator deference to an abstract that says only "vesicular system" (PMID:18329369) |
+| BIRC6 | root; IEA and IDA ACCEPT to KEEP_AS_NON_CORE | curator deference to an abstract that says only [source: PMID:18329369 "vesicular system"] |
 | C9orf72 | root; IBA, IDA and IEA UNDECIDED to KEEP_AS_NON_CORE; WRONG_QUALIFIER and WRONG_REFERENCE CHECKs | endogenous C9ORF72 with a knockdown-checked antibody in RAB5/EEA1 endosomes of iPSC motor neurons (PMID:29400714); the cited antibody failed a knockout test (PMID:30075745); no stage row, because HEK293FT data disagree |
 | CDK2 | root; IEA and IDA stay KEEP_AS_NON_CORE | hepatic endosome fractions with no stated controls (PMID:21262353, abstract); deference |
 | CDKN1B | root; IEA stays KEEP_AS_NON_CORE | mouse donor: purified endosomal fractions and EEA1 colocalisation (PMID:20228253, abstract); a degradation-route pool seen unperturbed |
@@ -947,7 +947,7 @@ about SFT2D3 itself.
 | SYNE1 | root; IDA and IEA stay KEEP_AS_NON_CORE | endogenous Syne-1 with p58 and beta-COP, dispersed by brefeldin A (PMID:12808039, full text); recruited pool, core at the nuclear envelope; SUSPECTED isoform source defect (CHECK) because UniProt limits the item to GSRP-56 |
 | TBC1D14 | root; IDA and IEA stay ACCEPT | endogenous TBC1D14 with GM130 and TGN46 (PMID:22613832); it works with TRAPPII and RAB1B at the Golgi (PMID:26711178); markers span compartments, so no sub-compartment row |
 | TCP1 | root; IEA MARK_AS_OVER_ANNOTATED to UNDECIDED | Ensembl projection of a mouse IDA from PMID:2655925 (abstract-only, claims the cytoplasmic face of the TGN); a later same-lab abstract calls native TCP1 cytosolic without addressing the Golgi (PMID:1630492) |
-| TLR1 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: ligand-recruited TLR2 clusters "are targeted to the Golgi apparatus" (PMID:16880211); curator deference; same paper and call as CD14 (batch 1) and TLR6 |
+| TLR1 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: ligand-recruited TLR2 clusters [source: PMID:16880211 "are targeted to the Golgi apparatus"]; curator deference; same paper and call as CD14 (batch 1) and TLR6 |
 | TLR6 | root; IDA and IEA stay KEEP_AS_NON_CORE | as TLR1 |
 | UBA5 | root; IEA and EXP stay KEEP_AS_NON_CORE | endogenous UBA5 with GM130 beside a mainly cytoplasmic signal (PMID:26872069, full text); no UFMylation step shown at the Golgi; consistent with UFL1, UFSP2 and DDRGK1 |
 | VEGFA | root; IEA stays KEEP_AS_NON_CORE | curated L-VEGF189 item from an abstract-only paper (PMID:11731620, deference); tagged VEGF165 shows "clear Golgi localization" with no named marker (PMID:24501421); biosynthetic transit; matches its ER row |
@@ -996,19 +996,19 @@ could not be read.
 | LDLR | root; IDA and IEA stay KEEP_AS_NON_CORE | PMID:17461796 (abstract-only): PCSK9 sorts to the Golgi in hepatocytes and colocalizes with LDLR; biosynthetic and PCSK9-routing pool |
 | LRP2 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | the only donor is the unreadable cubilin paper (PMID:15616221) behind the LRP2 ER row, already UNDECIDED |
 | LYN | root; three IDA and one IEA ACCEPT to KEEP_AS_NON_CORE | endogenous LYN with GalT, dispersed by brefeldin A; cycloheximide and FRAP show newly made LYN in transit to the plasma membrane (PMID:15173188) |
-| MAPK1 | root; IEA and TAS stay MARK_AS_OVER_ANNOTATED, reasons rewritten | the marker study says ERK1/2 "were not found to be associated with the fragmented Golgi" (PMID:16533948); phosphorylating GRASP55 is a Golgi substrate, not a location |
+| MAPK1 | root; IEA and TAS stay MARK_AS_OVER_ANNOTATED, reasons rewritten | the marker study says ERK1/2 [source: PMID:16533948 "were not found to be associated with the fragmented Golgi"]; phosphorylating GRASP55 is a Golgi substrate, not a location |
 | MAPK3 | root; IEA and TAS MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE | endogenous ERK1c, an ERK1 splice form, sits with GM130 and p58 in mitotic HeLa cells (isoform-specific antibody, lost on siRNA; PMID:16533948); canonical ERK1 is absent; isoform source defect (CHECK) |
-| MS4A4A | root; IBA and IDA ACCEPT to MARK_AS_OVER_ANNOTATED; Golgi and ER out of core_functions and description; the ER IDA from the same paper also moved | the cited paper says TREM2 partly colocalizes with KDEL and giantin, "In contrast, MS4A4A did not colocalize with these intracellular markers" (PMID:31413141); WRONG_GENE_PRODUCT query (CHECK, candidate TREM2); the IBD's only seed is this row |
+| MS4A4A | root; IBA and IDA ACCEPT to MARK_AS_OVER_ANNOTATED; Golgi and ER out of core_functions and description; the ER IDA from the same paper also moved | the cited paper says TREM2 partly colocalizes with KDEL and giantin, [source: PMID:31413141 "In contrast, MS4A4A did not colocalize with these intracellular markers"]; WRONG_GENE_PRODUCT query (CHECK, candidate TREM2); the IBD's only seed is this row |
 | MSLN | root; IEA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | untagged UniProt item; no Golgi marker or brefeldin A data for mesothelin; transit only, matching its ER lumen row |
 | MYH9 | root; IEA stays KEEP_AS_NON_CORE | the mouse donor (PMID:14617807, TGN) is unreadable, but a readable human paper puts endogenous NMIIA at giantin-marked stacks and needs it for Golgi-to-ER return (PMID:22525330); recruited motor |
 | NEDD9 | root; EXP and IEA stay KEEP_AS_NON_CORE | curated item from PMID:8668148 (abstract-only, mentions only periphery and nucleus); curator deference |
 | NTN3 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | Ensembl projection of a mouse IDA from PMID:10381568, unreadable and silent on the Golgi; no UniProt Golgi item |
-| P3H2 | root; two IDA and one IEA stay KEEP_AS_NON_CORE | curated item from an abstract-only paper titled "ER and Golgi resident" (PMID:15063763), plus HPA endogenous staining (pattern-based, no Golgi marker) |
+| P3H2 | root; two IDA and one IEA stay KEEP_AS_NON_CORE | curated item from an abstract-only paper titled [source: PMID:15063763 "ER and Golgi resident"], plus HPA endogenous staining (pattern-based, no Golgi marker) |
 | PCSK9 | root; IDA and IEA ACCEPT to KEEP_AS_NON_CORE | immunogold EM of endogenous PCSK9 in human hepatocyte Golgi and golgin-97 colocalization in HepG2 (PMID:27280970); a biosynthetic and sorting pool of a secreted protein; no TGN row (one laboratory, one paper) |
-| PICALM | root; IEA and EXP ACCEPT to MARK_AS_OVER_ANNOTATED; Golgi out of core_functions and description | full text: only highly overexpressed GFP-CALM appears in a clathrin-defined "Golgi area", and the authors write "Endogenous CALM is located only in endocytic-coated pits" (PMID:10436022) |
+| PICALM | root; IEA and EXP ACCEPT to MARK_AS_OVER_ANNOTATED; Golgi out of core_functions and description | full text: only highly overexpressed GFP-CALM appears in a clathrin-defined "Golgi area", and the authors write [source: PMID:10436022 "Endogenous CALM is located only in endocytic-coated pits"] |
 | PRAME | root; EXP and IEA stay KEEP_AS_NON_CORE | endogenous PRAME with the 58K Golgi marker in HL60 cells only after LPS or PGN with IFN-gamma (PMID:23460923); regulated recruited pool |
 | PRNP | root; IEA and ISS stay KEEP_AS_NON_CORE | by similarity to mouse (donor PMID:11756421 unreadable); copper and zinc move surface PrPC to early endosomes and Golgi compartments (PMID:14511113, abstract); a ligand-driven retrograde pool |
-| RP2 | root; IEA stays KEEP_AS_NON_CORE | mouse IDA from an abstract that says RP2 "also localized to the Golgi" (PMID:20106869); a lipidated soluble protein cannot be in transit; curator deference |
+| RP2 | root; IEA stays KEEP_AS_NON_CORE | mouse IDA from an abstract that says RP2 [source: PMID:20106869 "also localized to the Golgi"]; a lipidated soluble protein cannot be in transit; curator deference |
 | RSAD2 | root; three EXP and one IEA stay KEEP_AS_NON_CORE | EGFP-viperin alone is not with a Golgi marker and reaches the Golgi only with HSV-1 gD (PMID:31921110); HCMV moves endogenous viperin from ER to Golgi (PMID:11752458); kept as an infection-induced pool of an antiviral effector |
 
 Lessons, adding to batches 1 and 2:
@@ -1110,7 +1110,7 @@ to UNDECIDED, because the donor or source paper could not be read.
 | CHRNA3 | root; IEA and ISS ACCEPT to UNDECIDED | by similarity to rat, whose EXP row is from PMID:19474315 (unreadable); its abstract puts the partner UBXD4, not alpha3, in ER and cis-Golgi; the channel acts at the plasma membrane either way |
 | CLU | root; ISS ACCEPT to UNDECIDED | the dog donor IDA (PMID:10837345, abstract-only) does not mention the Golgi; the "probably within the Golgi lumen" cleavage note cites a plasma purification |
 | COQ6 | root; IEA MARK_AS_OVER_ANNOTATED kept, reason rewritten | a HAMAP rule spreads one rat podocyte staining (PMID:21540551) to every COQ6; COQ6 has a transit peptide and sits in the inner membrane with the CoQ complex (PMID:27499296) |
-| CSNK1D | root; IEA and IDA stay ACCEPT | abstract-only IDA: CK1delta "specifically interacts with the trans Golgi network" (PMID:10826492); CK1delta and its AKAP450 binding site are needed for Golgi microtubule nucleation and Golgi integrity (PMID:24648492); one line for the TGN, so no TGN row |
+| CSNK1D | root; IEA and IDA stay ACCEPT | abstract-only IDA: CK1delta [source: PMID:10826492 "specifically interacts with the trans Golgi network"]; CK1delta and its AKAP450 binding site are needed for Golgi microtubule nucleation and Golgi integrity (PMID:24648492); one line for the TGN, so no TGN row |
 | CUL3 | root; IEA and IDA stay KEEP_AS_NON_CORE | FLAG-CUL3 reaches the Golgi with GCC185 only when RhoBTB3 is co-transfected (PMID:24145166); the UniProt item cites an abstract-only paper (PMID:10500095); an adaptor-recruited pool |
 | DNM1L | root; EXP UNDECIDED to KEEP_AS_NON_CORE, three rows stay | the Golgi claim rests on PMID:20688057 ("in some but not all cell lines") and PMID:9570752, both abstract-only and kept on deference; PMID:9348079's abstract says tagged DVLP was not on Golgi markers, recorded as a SUSPECTED WRONG_REFERENCE defect (CHECK) |
 | DPAGT1 | root; IEA UNDECIDED to MARK_AS_OVER_ANNOTATED | the Ensembl projection traces to an MGI IPI with Lyset from PMID:36074821, a paper about GNPTAB that never names Dpagt1; the shared old symbol Gnpta suggests a mix-up, recorded as a PROBABLE WRONG_GENE_PRODUCT defect for MGI (candidate Q69ZN6); DPAGT1 acts on the ER membrane |
@@ -1180,9 +1180,9 @@ ten Golgi rows on seven genes changed action.
 | ANGPTL3 | root; IEA stays KEEP_AS_NON_CORE | the mouse IDA rests on transient ANGPTL3-V5 with GM130, data not shown (PMID:23918928); tagged human ANGPTL3 sits with YFP-GalT (PMID:37634084) |
 | AP3B1 | root; IEA and TAS ACCEPT to KEEP_AS_NON_CORE; Golgi out of core_functions | endogenous AP-3 in the Golgi region, brefeldin A-sensitive but distinct from TGN markers (PMID:9151686); neuronal AP-3 on TGN buds by immuno-EM (PMID:8666661); no AP-3 on the TGN in HepG2, where it acts on early-endosome tubules (PMID:15051738) |
 | AP3B2 | root; IEA ACCEPT to KEEP_AS_NON_CORE | by similarity; the neuronal TGN immuno-EM (PMID:8666661) is contradicted by the marker and HepG2 EM data, so no TGN row |
-| AP3S1 | root; KEEP_AS_NON_CORE confirmed | same sources as AP3B1, plus "in the area of the TGN" (PMID:9118953) |
+| AP3S1 | root; KEEP_AS_NON_CORE confirmed | same sources as AP3B1, plus [source: PMID:9118953 "in the area of the TGN"] |
 | AP3S2 | root; IEA ACCEPT to KEEP_AS_NON_CORE; Golgi out of core_functions | the old reason read the vesicle items' ECO:0000250 tag as the Golgi item's; same sources as AP3S1 |
-| APC2 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: endogenous APC2 "colocalizes with both the Golgi apparatus" (PMID:11691822); curator deference |
+| APC2 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: endogenous APC2 [source: PMID:11691822 "colocalizes with both the Golgi apparatus"]; curator deference |
 | APLP1 | root; IBA and IEA stay KEEP_AS_NON_CORE | both rows rest on a 1992 mouse IDA describing "a pattern reminiscent of Golgi staining" without a marker (PMID:1279693); live imaging puts APLP1 mainly at the surface (PMID:19126676) |
 | ATP1A1 | root; ISS KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | the same rat source as the ER row measures ER-to-Golgi transit with reporters; alpha1 is never shown in a marker-defined Golgi compartment (PMID:18768923); matches the ER batch 1 call |
 | BICD2 | root; all five rows stay ACCEPT | endogenous BICD2 enriched at the Golgi with p230 and MG160 in fibroblasts (PMID:23664116); stabilises RAB6-GTP on Golgi membranes (PMID:25962623); Rab-dependent docking, so no sub-compartment |
@@ -1191,7 +1191,7 @@ ten Golgi rows on seven genes changed action.
 | CBL | root; IDA and IEA stay KEEP_AS_NON_CORE | GFP-c-Cbl and endogenous c-Cbl with GM130 in NIH3T3 cells (PMID:29237719); soluble recruited E3 ligase, no activity shown at the Golgi |
 | CD14 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: CD14-containing TLR2 clusters are targeted to the Golgi after ligand (PMID:16880211); curator deference; GPI-anchored, so a trafficking destination |
 | CD247 | root; IEA stays UNDECIDED | the mouse donor paper is abstract-only (PMID:24638062): newly synthesised CD3 zeta and a Golgi-localising mutant suggest transit, but LAPTM5 targeting zeta in the Golgi is a sorting step there; rule 7's unreadable-donor line applies |
-| CEP83 | root; IBA and IDA stay KEEP_AS_NON_CORE | abstract-only: "a pool of CCDC41 colocalizes with ... IFT20 ... at the Golgi complex" (PMID:23530209); activity at the mother centriole |
+| CEP83 | root; IBA and IDA stay KEEP_AS_NON_CORE | abstract-only: [source: PMID:23530209 "a pool of CCDC41 colocalizes with ... IFT20 ... at the Golgi complex"]; activity at the mother centriole |
 | CEPT1 | root; IBA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | the PAINT Golgi IBD is seeded only by the CHPT1 lineage; brefeldin A moves CPT1 but not CEPT1, which sits in the ER and nuclear membranes (PMID:12221122); the ZDHHC23 pattern |
 
 Lessons for a Golgi rule (to write up after more batches):
@@ -1286,7 +1286,7 @@ claim on three non-ER rows.
 | SRP68 | root; rows stay ACCEPT | tagged SRP68 co-stains with an ER marker and a point mutant loses it (PMID:28369529); core because SRP hands over at the ER |
 | SRP72 | root; rows stay ACCEPT | GFP-SRP72 co-localises with ER-Tracker (PMID:28369529); soluble SRP subunit on the cytosolic face |
 | STAU2 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | by similarity only; mouse donor's abstract calls wild-type Stau2 mostly cytosolic (PMID:15166236) |
-| TMF1 | root; rows stay MARK_AS_OVER_ANNOTATED | the sole mouse source calls TMF/ARA160 "a Golgi-associated protein" (PMID:23000399); human TMF1 at Golgi cisternal tips (PMID:17698061) |
+| TMF1 | root; rows stay MARK_AS_OVER_ANNOTATED | the sole mouse source calls TMF/ARA160 [source: PMID:23000399 "a Golgi-associated protein"]; human TMF1 at Golgi cisternal tips (PMID:17698061) |
 | TP53 | root; IEA ACCEPT to KEEP_AS_NON_CORE | Synoviolin sequesters p53 at the ER (PMID:17170702); wild-type p53 at ER and MAM binding SERCA (PMID:25624484); recruited pool of a nuclear factor |
 | TRAPPC1 | root; row stays ACCEPT | TRAPP acts at ER exit sites or ERGIC (PMID:21525244); support is at complex level |
 | TRAPPC3 | root; NEW GO:0070971 ER exit site (IC) | endogenous mammalian Bet3 on Sec31-marked transitional ER, 7.6-22-fold enriched there by immuno-EM (PMID:16880271); binds SEC23 |
@@ -1327,7 +1327,7 @@ and the ER calls were kept consistent with them.
 | LRP2 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | sole mouse donor is a cubilin paper, abstract-only, with no ER result (PMID:15616221) |
 | LRP5 | root | curated from an abstract-only variant paper (PMID:25920554); MESD is its ER chaperone (PMID:12581525); receptor in transit |
 | LRP6 | root | GRP94-dependent ER exit (PMID:23572575) and MESD chaperoning show a wild-type transit pool; the curated line comes from a variant paper (PMID:26387593) |
-| human/MTMR9 | root | "Partially localizes to the endoplasmic reticulum" (PMID:19038970), curator deference; soluble pseudophosphatase |
+| human/MTMR9 | root | UniProt, citing PMID:19038970: [source: file:human/MTMR9/MTMR9-uniprot.txt "Partially localizes to the endoplasmic reticulum"], curator deference; soluble pseudophosphatase |
 | NENF | root; IBA, IEA and IDA ACCEPT to KEEP_AS_NON_CORE | endogenous protein in a marker-controlled ER fraction (PMID:31536960); secreted, no retention motif, so a transit pool |
 | NLRP3 | root | mouse NLRP3 on the ER with ASC brought from mitochondria (PMID:23502856); soluble NLR bound to membranes by a polybasic linker (PMID:34861190) |
 | NPHS2 | root; isoform `source_defects` | ER location is for the Pod-short isoform retained in the ER (PMID:23648087); canonical podocin is at the plasma membrane |
@@ -1337,7 +1337,7 @@ and the ER calls were kept consistent with them.
 | human/PCK1 | root | AKT-phosphorylated PCK1 moves to the ER (PMID:32322062); recruited cytosolic enzyme |
 | PGRMC2 | root; NEW GO:0005789 ER membrane (IC) | single predicted TM and no signal peptide; endogenous staining of central ER and nuclear envelope in three cell types (PMID:27754849), no named ER marker |
 | PINK1 | root | endogenous PINK1 in marker-controlled ER fractions (PMID:31536960); the IEA's ARBA source is no longer in UniProt |
-| POFUT1 | root; NEW GO:0005788 ER lumen (IC) | signal peptide, no TM, C-terminal RDEF retention motif; "soluble protein ... retained in the ER by a KDEL-like sequence" (PMID:15653671) |
+| POFUT1 | root; NEW GO:0005788 ER lumen (IC) | signal peptide, no TM, C-terminal RDEF retention motif; [source: PMID:15653671 "soluble protein ... retained in the ER by a KDEL-like sequence"] |
 | PRDX4 | root; NEW GO:0005788 ER lumen (IC) | cleaved signal peptide; protease-protected like calnexin's lumenal domain and retained without a motif (PMID:18052930); removes Ero1-derived H2O2 (PMID:20627953) |
 | PYCARD | root | activation-induced move to perinuclear ER/mitochondria clusters (PMID:21124315); recruited adaptor |
 | RIPK2 | root; EXP and IEA ACCEPT to KEEP_AS_NON_CORE | endogenous RIPK2 in a PDI-positive ER fraction where ZNRF4 degrades it (PMID:28656966); a regulatory recruited pool |
@@ -1453,7 +1453,7 @@ constructs can be retained artefactually.
 | AHSA1 | root | curated from an abstract that calls the transient ER association "preliminary" (PMID:11554768) |
 | AIMP1 | root | HeLa staining with calnexin and GM130 markers (PMID:17525271); route to luminal gp96 unresolved |
 | AMBRA1 | root; rows stay ACCEPT | moves from dynein to calnexin-positive ER on starvation, where it nucleates autophagosomes (PMID:20921139); recruited, so no membrane term |
-| APEX1 | root | SET complex "associated with the endoplasmic reticulum" (PMID:12524539); minor pool of a nuclear enzyme |
+| APEX1 | root | SET complex [source: PMID:12524539 "associated with the endoplasmic reticulum"]; minor pool of a nuclear enzyme |
 | ASB11 | root; rows stay ACCEPT | ER-associated E3 whose substrates (ribophorin 1, BIK) are ER membrane proteins (PMID:24337577, abstract only) |
 | ATP1A1 | root; ISS KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | rat source paper shows assembly in transit and retention only when export is blocked (PMID:18768923) |
 | ATP1A2 | root; IEA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | mouse source: overexpressed wild-type "slightly" ER, FHM2 mutant retained and degraded (PMID:21731499) |
@@ -1514,7 +1514,7 @@ peptides and for signalling genes recruited to the surface.
 | <gene species="human" symbol="MT-RNR2__Q8IVG9">MT-RNR2 (humanin)</gene> | root; 3 IDA and IEA ACCEPT to KEEP_AS_NON_CORE | organelle-level co-staining and uptake; activities are as an extracellular ligand and BAX sequestration in the cytosol |
 | MYL10 | root | IBA rests on a LIFEdb GFP fusion; mouse MitoCarta HDA is independent |
 | NENF | root; IEA and IDA ACCEPT to KEEP_AS_NON_CORE | fractionation with mito, ER and MAM markers (PMID:31536960); soluble secreted protein, so no MAM membrane term |
-| NLRP3 | root | recruited via MAVS on activation; the authors call it a "mitochondrial/MAM fraction" (PMID:23582325) |
+| NLRP3 | root | recruited via MAVS on activation; the authors call it a [source: PMID:23582325 "mitochondrial/MAM fraction"] |
 | PFDN2 | root | UniProt curation from an abstract-only paper that names only URI; deferred; HPA is a second line |
 | PFDN4 | root | same URI paper (PMID:17936702) as PFDN2; deferred to the curator |
 | PNPO | root; IBA and HTP MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE | MitoCoP (human, PMID:34800366) and MitoCarta3.0; PAINT seeds are plant and yeast mitochondrial orthologues; matrix vs IMS disagree |

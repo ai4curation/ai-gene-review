@@ -163,8 +163,7 @@ how many annotations the term holds at GOA scale — only that the term should n
 
 ATG14's six `GO:0034045` annotations were the last ones sitting at `ACCEPT`, held over from the
 first pass. They moved to `GO:0061908` phagophore rather than `GO:0000407`, because the
-evidence is about the isolation membrane — "Atg14 is present on autophagic isolation membranes"
-(PMID:18843052) — and *isolation membrane* is a related synonym of `GO:0061908`, not of the
+evidence is about the isolation membrane — [source: PMID:18843052 "Atg14 is present on autophagic isolation membranes"] — and *isolation membrane* is a related synonym of `GO:0061908`, not of the
 assembly site. Generalizing to `GO:0000407` would also have been redundant: ATG14 already
 carries it from an IDA (PMID:20713597).
 
@@ -250,8 +249,7 @@ never shown to be on.
 
 **STBD1** confirms the triage table's *"no evident support — review for removal"* reading,
 which is the opposite outcome to the Rab7 correction above. The primary text places STBD1 at
-"enlarged perinuclear structures, co-localized with glycogen, the late endosomal/lysosomal
-marker LAMP1 and the autophagy protein GABARAPL1" (PMID:20810658) — and `GO:0048471` and
+[source: PMID:20810658 "enlarged perinuclear structures, co-localized with glycogen, the late endosomal/lysosomal marker LAMP1 and the autophagy protein GABARAPL1"] — and `GO:0048471` and
 `GO:0005789` already carry that. There is nothing left for a phagophore term to record, so
 both assertions are `MARK_AS_OVER_ANNOTATED` with **no replacement proposed**. Not every
 defective annotation needs a destination.

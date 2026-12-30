@@ -157,7 +157,7 @@ Each gap is a small, defensible scholarly object. Required elements:
   uncurated. The gold standard is the field's own admissions: primary-literature hedges
   ("remains to be determined", "the precise role is unknown"), "domain of unknown function"
   names, and a literature *trajectory* that confirms-but-never-mechanizes. Cited with the same
-  `[PMID:xxxx "supporting text"]` discipline this repo uses for positive claims.
+  `[source: PMID:xxxx "supporting text"]` discipline this repo uses for positive claims.
 - **Type judgment** — biology / curation / ontology (or blend), per the taxonomy.
 - **Significance** — why closing it matters.
 - **What would resolve it** — the experiment, ontology term, or curation action.
@@ -399,7 +399,7 @@ rather than to an unverified PMID (see the KCTD14 caution).
   entire molecular-function content is five `protein binding` (GO:0005515, IPI) rows plus one
   electronic protein-homooligomerization term (GO:0051260, IEA), with no IDA/IMP/IGI evidence for
   any specific activity, substrate, or process. Combined with the family review's explicit
-  "mostly unknown functions" (PMID:24268103), this establishes an unfilled molecular-function gap
+  [source: PMID:24268103 "mostly unknown functions"], this establishes an unfilled molecular-function gap
   rather than mere under-curation.
 - **Type:** biology gap (primary; no experiment defines its activity) + curation gap (the
   high-throughput interactors behind the `protein binding` rows are uninformative and no specific MF

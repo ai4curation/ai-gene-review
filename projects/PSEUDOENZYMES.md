@@ -338,7 +338,7 @@ From the BGC project (`BGC.md`); review at `genes/SACEN/eryCII/`.
 |---------|---------|
 | **Family** | Cytochrome P450 by sequence (DesVIII/EryCII family of GT auxiliary activators; ≥12 members) |
 | **Defect** | Lacks the conserved heme-ligating cysteine and the heme group; the P450 heme pocket is empty/disordered. PDB **2YJN is apo** (no heme ligand) |
-| **Evidence (beyond assertion)** | Structure-based alignment vs P450 CYP125 shows the conserved Cys absent → *"thus, they are not active P450 enzymes"*; "lost the heme group in the central core" (PMID:22056329). UniProt CAUTION (ECO:0000305): "lacks the heme-binding sites" |
+| **Evidence (beyond assertion)** | Structure-based alignment vs P450 CYP125 shows the conserved Cys absent → *"thus, they are not active P450 enzymes"*; [source: PMID:22056329 "lost the heme group in the central core"]. UniProt CAUTION (ECO:0000305): "lacks the heme-binding sites" |
 | **Actual function** | Allosteric activator + stabilizer of the desosaminyl glycosyltransferase EryCIII; forms an α2β2 EryCII-EryCIII heterotetramer; **EryCIII is inactive without it** |
 | **Type** | Type 1 (allosteric activator) — with a twist: it activates a **non-homologous** partner (a GT-B glycosyltransferase), unlike the classic pseudokinase-activates-kinase case |
 | **Annotations removed** | GO:0004497 monooxygenase, GO:0016705 oxidoreductase (paired donors, O2), GO:0005506 iron ion binding, GO:0020037 heme binding |
