@@ -24,7 +24,8 @@ Supporting material for the [InterPro Mapping Review project](../INTERPRO.md).
 - `interpro2go.sssom.yaml` — canonical SSSOM mapping set: the per-(entry, GO term) verdicts
   expressed as proposed edits to InterPro2GO (one row per reviewed `(InterPro entry, GO term)`;
   `exactMatch` = sound, `broadMatch` = over-broad/demote, `exactMatch` + `predicate_modifier: Not`
-  = remove). Source of truth.
+  = remove, whether because the term is wrong for the entry or because it is a true ancestor of a
+  more specific term the same entry already maps; the row's comment says which). Source of truth.
 - `interpro2go.terms.yaml` — **generated** nested term-tuple form (do not edit by hand) for GO
   label validation.
 - `sssom_to_terms.py` — regenerates the `.terms.yaml` from the `.sssom.yaml`.

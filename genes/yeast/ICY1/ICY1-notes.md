@@ -109,3 +109,5 @@ NOT known (knowledge gaps — the real deliverable):
 ## ND literature-search citations (2026-11-06)
 
 - `existing_annotations[3]` GO:0008150 biological_process (ND) may be stale. The search record above cites S. cerevisiae ICY1 literature with mutant phenotypes tied to specific processes: icy1 deletion cells cannot grow without mtDNA and ICY1 is a high-copy suppressor of tim18 petite-negativity [PMID:14504216], and icy1 deletion gives an invasive-growth defect with elongated morphology [PMID:12673624]. A curator should decide whether either supports a process annotation (e.g. invasive growth) before the ND is kept as accepted; the row action is unchanged.
+
+- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. PMID:14504216 is a high-copy suppressor screen whose deletion phenotype (petite-negativity) the authors explain only speculatively [PMID:14504216 "We speculate that loss of mtDNA leads to a lowered inner membrane potential"]; PMID:12673624 is a transposon screen for invasive growth. SGD has no GO annotation from either.

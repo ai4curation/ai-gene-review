@@ -32,3 +32,13 @@
 - UNDECIDED: GO:0043517 (p53 DNA damage response) ISS/IEA - cited abstract (PMID:20736167) has no p53 content; cannot see full text.
 - High-throughput 'protein binding' rows REMOVE per repo policy (removal does not mean interaction false). NBR1 IPI also REMOVE as bare protein binding; biology captured by NEW GO:0040037.
 - No NOT (negated) annotations exist for SPRED2.
+
+## 2026-12-07: small-GTPase BP branch rework
+
+Under cmungall's practical option-C policy for go-ontology#20864, the proposed
+`GO:0046580 negative regulation of Ras protein signal transduction` row is no longer
+needed and the broad `GO:0009966 regulation of signal transduction` InterPro row now
+refines to `GO:0070373 negative regulation of ERK1 and ERK2 cascade` instead of the
+family-level Ras bucket. SPRED2 truly recruits NF1 and lowers Ras-GTP upstream of ERK,
+but the concrete ERK output carries the BP annotation while the Ras step remains in the
+protein-membrane adaptor core-function prose.

@@ -2,8 +2,8 @@
 
 Mitochondrial aspartate aminotransferase; = classical glu1 (glutamate-requiring) locus.
 
-- Reaction (by similarity to S. cerevisiae Aat1 Q01802): [UniProt:O94320 "Reaction=L-aspartate + 2-oxoglutarate = oxaloacetate + L-glutamate;"]
-- Location: [UniProt:O94320 "SUBCELLULAR LOCATION: Mitochondrion matrix"] (ECO:0000269, PMID:16823372); predicted N-terminal transit peptide.
+- Reaction (by similarity to S. cerevisiae Aat1 Q01802): [source: file:SCHPO/maa1/maa1-uniprot.txt "Reaction=L-aspartate + 2-oxoglutarate = oxaloacetate + L-glutamate;"]
+- Location: [source: file:SCHPO/maa1/maa1-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion matrix"] (ECO:0000269, PMID:16823372); predicted N-terminal transit peptide.
 - Kitamura 2024 (full text cached): [PMID:39502420 "maa1 , encoding a mitochondrial aspartate aminotransferase, is the causative"] gene of glu1; glu1-NS176 is an R176 opal nonsense allele, rescued by integrated maa1+ and by sup3-5 suppressor; multicopy yhm2 (mitochondrial 2-oxoglutarate carrier) weakly suppresses; caa1+ does not.
   - Direction: [PMID:39502420 "However, mitochondrial Maa1 has a pivotal role in glutamate synthesis by promoting the reaction in an opposite direction"]; [PMID:39502420 "Since this reaction can proceed in both directions, the same enzyme also supplies glutamate by catalyzing the reverse reaction."]
   - [PMID:39502420 "growth defects in this mutant may be related to glutamate, but not aspartate, shortage."]

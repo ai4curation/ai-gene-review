@@ -1,0 +1,23 @@
+# ATP2A3 (UniProtKB:Q93084) Curation Notes
+
+## Identity & Clade Placement (`PANTHER:PTHR42861:SF6`)
+- **Gene / Protein**: Human `ATP2A3` (`SERCA3`, sarcoplasmic/endoplasmic reticulum calcium ATPase 3; `UniProtKB:Q93084`, sequence version 3, canonical displayed isoform `SERCA3A` / `Q93084-2` of 999 aa; largest splice variant `SERCA3B` `Q93084-1` of 1,043 aa; EC `7.2.2.10`).
+- **Phylogenetic placement**: Vertebrate-specific paralog clade `PANTHER:PTHR42861:SF6` inside the jawed-vertebrate SERCA radiation (`ATP2A1` `SF24`, `ATP2A2` `SF18`, `ATP2A3` `SF6`) descending from the eukaryotic dual-site class P2A SERCA clade `PTN000643382`.
+- **Conserved catalytic and dual-Ca2+ site architecture (`UniProtKB:Q93084`, v3)**:
+  - P-type catalytic core (`ptype_catalytic_core`): A-domain `TGES` `Glu183`, P-domain `DKTGTLT` phosphorylation `Asp351` and `Thr357`, and P-domain `TGDGVND` Mg2+-coordinating `Asp703` and `Asp707`.
+  - High-affinity Ca2+ Site II (`p2a_ca_site2_pocket`): TM4 `PEGLP` `Glu309`, TM6 `Asn796`, and TM6 `Asp800`.
+  - SERCA-diagnostic Ca2+ Site I (`serca_site1_dual_ca`): TM5 `Glu771`, TM6 `Thr799`, and TM8 `Glu908` (contrasting with single-site Golgi SPCA pumps `ATP2C1`/`ATP2C2`/`PMR1`).
+
+## Key Functional Distinctions from SERCA1 (`ATP2A1`) and SERCA2 (`ATP2A2`)
+1. **Non-muscle tissue restriction**: Despite retaining the historical family prefix "sarcoplasmic/endoplasmic reticulum calcium ATPase 3", `ATP2A3` is expressed in non-muscle lineages—most abundantly in platelets (dense tubular system), lymphoid cells, mast cells, vascular endothelial cells, gastrointestinal and tracheal epithelia, salivary glands, cerebellar Purkinje neurons, and pancreatic islet beta-cells—and is absent from adult skeletal and cardiac muscle (PMID:8809064; PMID:9843705; PMID:11956212; PMID:15028735; PMID:18068335).
+2. **Lower apparent Ca2+ affinity (`K0.5` ~ 1.1–1.8 uM)**: Human SERCA3 splice variants (`SERCA3a`–`SERCA3f`) display an apparent cytosolic Ca2+ affinity roughly 0.5 pCa unit lower than SERCA1a and SERCA2b (PMID:9843705; PMID:11956212; PMID:15028735), tuning SERCA3 to clear elevated cytosolic Ca2+ spikes during agonist-evoked signaling rather than setting low resting cytosolic Ca2+ levels.
+3. **Extensive C-terminal alternative splicing**: Alternative splicing at the 3' end of `ATP2A3` generates at least six characterized human isoforms (`SERCA3a`–`SERCA3f`) that localize to the endoplasmic reticulum membrane and contiguous nuclear envelope (PMID:9843705; PMID:11956212; PMID:15028735; PMID:16725111) and share the platelet dense tubular network with SERCA2b (PMID:18068335).
+
+## Database & Provider Source Defects Identified
+- **UniProtKB (`Q93084`)**: `CC:FUNCTION` asserts "Contributes to calcium sequestration involved in muscular excitation/contraction" citing PMID:11956212 and PMID:15028735, and `CC:SUBCELLULAR LOCATION` asserts "Sarcoplasmic reticulum membrane" citing PMID:15028735. Neither study examined muscle or sarcoplasmic reticulum (both assayed HEK-293, HeLa, Jurkat, and platelet/non-muscle membranes), and `CC:TISSUE SPECIFICITY` in the same record notes non-muscle hematopoietic and epithelial expression. Accordingly, `GO:0016529` (`sarcoplasmic reticulum`) and `GO:0033017` (`sarcoplasmic reticulum membrane`) are removed.
+- **Affinage (`ATP2A3-deep-research-affinage.md`)**: Its `molecular_activity` profile lists only generic `GO:0140657 ATP-dependent activity, GO:0005215 transporter activity, GO:0016787 hydrolase activity`, omitting the core `GO:0005388` (`P-type calcium transporter activity`) term, and lists `Reactome: *(none)*` despite `R-HSA-418365` (platelet dense tubular network Ca2+ transport) and `R-HSA-427910` (ER Ca2+ transport) both genuinely applying to `ATP2A3`.
+- **GOA / Reactome over-annotations**:
+  - `GO:0005246` (`calcium channel regulator activity`, PMID:18068335 / ARBA): TBHQ inhibition of SERCA3 depletes agonist-sensitive platelet Ca2+ stores and indirectly enhances STIM1/ORAI1 SOCE; SERCA3 is an ER Ca2+ pump, not a direct channel regulator (`REMOVE`).
+  - `GO:0008656` (`cysteine-type endopeptidase activator activity involved in apoptotic process`, PMID:16725111): Overexpression of SERCA3f in HEK-293 cells triggers ER stress and downstream caspase-3 activation; SERCA3 is not a direct caspase activator (`REMOVE`).
+  - `GO:0150104` (`transport across blood-brain barrier`, NAS PMID:30280653): Misannotation from a general BBB review; SERCA3 pumps Ca2+ across the intracellular ER membrane, not solutes across the blood-brain barrier (`REMOVE`).
+  - `GO:1903779` (`regulation of cardiac conduction`, Reactome `R-HSA-5578775` / ARBA): False propagation from the umbrella Reactome `Ion homeostasis` pathway onto non-muscle SERCA3 (`REMOVE`).

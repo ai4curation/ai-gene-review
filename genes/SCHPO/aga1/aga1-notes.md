@@ -1,11 +1,11 @@
 # aga1 (SPBC1271.14, UniProt O94346) notes
 
 ## Identity
-- ArgJ-family bifunctional protein, ortholog of S. cerevisiae ARG7 (PTHR23100:SF0, TIGR00120) [UniProt:O94346 "Belongs to the ArgJ family."]. UniProt has no gene name (ORFNames only); fetched with `-u O94346`.
-- Precursor autoproteolytically split into alpha/beta chains (CHAIN 1..225, 226..445; ACT_SITE 226) [UniProt:O94346 "The alpha and beta chains are autoproteolytically processed from a"].
+- ArgJ-family bifunctional protein, ortholog of S. cerevisiae ARG7 (PTHR23100:SF0, TIGR00120) [source: file:SCHPO/aga1/aga1-uniprot.txt "Belongs to the ArgJ family."]. UniProt has no gene name (ORFNames only); fetched with `-u O94346`.
+- Precursor autoproteolytically split into alpha/beta chains (CHAIN 1..225, 226..445; ACT_SITE 226) [source: file:SCHPO/aga1/aga1-uniprot.txt "The alpha and beta chains are autoproteolytically processed from a"].
 
 ## Activity (inferred, not assayed in S. pombe)
-- Ornithine acetyltransferase EC 2.3.1.35 [UniProt:O94346 "Reaction=N(2)-acetyl-L-ornithine + L-glutamate = N-acetyl-L-glutamate +"] and family-level EC 2.3.1.1 [UniProt:O94346 "Reaction=L-glutamate + acetyl-CoA = N-acetyl-L-glutamate + CoA + H(+);"]; both HAMAP-rule based.
+- Ornithine acetyltransferase EC 2.3.1.35 [source: file:SCHPO/aga1/aga1-uniprot.txt "Reaction=N(2)-acetyl-L-ornithine + L-glutamate = N-acetyl-L-glutamate +"] and family-level EC 2.3.1.1 [source: file:SCHPO/aga1/aga1-uniprot.txt "Reaction=L-glutamate + acetyl-CoA = N-acetyl-L-glutamate + CoA + H(+);"]; both HAMAP-rule based.
 - Anaplerotic NAGS in S. pombe is arg6 (module fungal_nags variant), so GO:0004042 kept as non-core (matches ARG7 review).
 
 ## Localisation / phenotype

@@ -38,11 +38,11 @@ term exists in GO for this).
 ### Enzymatic evidence (EXP/IDA)
 - Kitazawa et al. 2009 (PMID:19575253): Unifilter-96 GF/C assay; recombinant human ELOVL1,-2,-3,-5,-6;
   "ELOVL1, -3 and -6 preferably elongated the saturated fatty acyl-CoAs"
-  [PMID:19575253 "ELOVL1, -3 and -6\npreferably elongated the saturated fatty acyl-CoAs"].
+  [source: PMID:19575253 "ELOVL1, -3 and -6 preferably elongated the saturated fatty acyl-CoAs"].
   UniProt cites this for CATALYTIC ACTIVITY (EC 2.3.1.199) and for several Rhea reactions.
 - Ohno et al. 2010 (PMID:20937905): "we determined the precise substrate specificities of all the
   ELOVLs by in vitro analyses"
-  [PMID:20937905 "we determined the precise substrate specificities of all the\nELOVLs by in vitro analyses"].
+  [source: PMID:20937905 "we determined the precise substrate specificities of all the ELOVLs by in vitro analyses"].
   Abstract foregrounds ELOVL1, but the full text characterizes every ELOVL including ELOVL3; UniProt
   cites this paper for ELOVL3 FUNCTION, CATALYTIC ACTIVITY, PATHWAY, SUBCELLULAR LOCATION, GLYCOSYLATION,
   and TISSUE SPECIFICITY. UniProt records ELOVL3 catalytic activity on C16:0, C18:0, C18:1, C18:2, C18:3,
@@ -65,9 +65,7 @@ N-glycosylated (Asn6, Asn110) [file:human/ELOVL3/ELOVL3-uniprot.txt "N-Glycosyla
   GO:0042761, GO:0019367, GO:0034625, GO:0034626.
 - Cold-induced thermogenesis / brown adipose tissue: mouse Elovl3 mRNA is elevated >200-fold in
   cold-stressed mice; Elovl3-ablated mice cannot hyperrecruit brown adipose tissue and have an
-  impaired skin barrier [PMID:16326704 "the mRNA level of the\nfatty acyl chain elongase Elovl3 is
-  elevated more than 200-fold in cold-stressed\nmice"] [PMID:16326704 "they were unable to
-  hyperrecruit their brown adipose\ntissue"]. Human GO:0120162 (positive regulation of cold-induced
+  impaired skin barrier [source: PMID:16326704 "the mRNA level of the fatty acyl chain elongase Elovl3 is elevated more than 200-fold in cold-stressed mice"] [source: PMID:16326704 "they were unable to hyperrecruit their brown adipose tissue"]. Human GO:0120162 (positive regulation of cold-induced
   thermogenesis) is ISS/IEA from mouse Elovl3 (O35949) — kept as non-core (regulatory/physiological
   outcome, not the enzyme's molecular activity).
 - Human ELOVL3 tissue: UniProt TISSUE SPECIFICITY says Testis (PMID:20937905)
@@ -114,5 +112,38 @@ N-glycosylated (Asn6, Asn110) [file:human/ELOVL3/ELOVL3-uniprot.txt "N-Glycosyla
 - GO:0006636 unsaturated fatty acid biosynthetic process (IEA), and PATHWAY "polyunsaturated fatty
   acid biosynthesis": ELOVL3 does elongate some unsaturated acyl-CoAs, but its higher activity is on
   saturated C18:0; kept as non-core/general.
-</content>
-</invoke>
+
+## Correction block (2026-12-16 compliance follow-up)
+
+Appended, not rewritten: these notes are an append-only journal, so the passages above are
+left as written and corrected here.
+
+- **HELO1 is ELOVL5, not ELOVL2.** The "Reactome / TAS annotations" bullet above says
+  PMID:10970790 "describes cloning of HELO1 (=ELOVL2, elongating long-chain PUFAs, on
+  chromosome 6)". The paralog identification is wrong: HELO1 is **ELOVL5** (Q9NYP7). The paper
+  reports 299 amino acids [PMID:10970790 "sequence, termed HELO1, consisted of 897 bp, which
+  encoded 299 amino acids."] and chromosome 6 [PMID:10970790 "the HELO1 gene is located on
+  chromosome 6, best known for"], matching ELOVL5 at 299 AA
+  [file:human/ELOVL5/ELOVL5-uniprot.txt "ELOV5_HUMAN             Reviewed;         299 AA."],
+  whose entry cites this PMID as its own cloning and characterisation reference
+  [file:human/ELOVL5/ELOVL5-uniprot.txt "PubMed=10970790; DOI=10.1042/bj3500765;"]. Human
+  ELOVL2 is a separate, 296-AA entry
+  [file:human/ELOVL2/ELOVL2-uniprot.txt "ELOV2_HUMAN             Reviewed;         296 AA."].
+  The confusion comes from the historical synonym carried on the ELOVL5 entry
+  [file:human/ELOVL5/ELOVL5-uniprot.txt "Name=ELOVL5 {ECO:0000255|HAMAP-Rule:MF_03205}; Synonyms=ELOVL2;"].
+  The `reference_review` in `ELOVL3-ai-review.yaml` has it right; this journal did not.
+- **The CERS2 row is now REMOVE, not over-annotation.** The IPI bullet above says the
+  ELOVL3-CERS2 bare protein-binding row "is treated as over-annotation (kept, not removed, per
+  policy)". The 2026-12-05 compliance pass changed it to `REMOVE`, which is what the bare
+  `GO:0005515` protein-binding policy prescribes; removal there is not a claim that the
+  interaction is false.
+- **The ER location is not a "less informative parent".** The "Redundancy / over-annotation
+  summary" above calls `GO:0005783` endoplasmic reticulum a less informative parent of the ER
+  membrane term. That is the reasoning `projects/ORGANELLES.md` rejects: a root organelle term
+  is informative in its own right and is never `TOO_GENERAL`, and this pass correctly moved the
+  row to `ACCEPT` on the basis of ER residence (seven TM segments, no signal peptide, and a
+  di-lysine ER-retention motif) rather than transit.
+- **`GO:0030497` is now ACCEPT, not non-core.** The same summary records fatty acid elongation
+  as "correct but general; kept as non-core". Fatty acid elongation is ELOVL3's core process
+  rather than a peripheral one, so the row is accepted as a grouping term, matching the other
+  human ELOVL reviews.

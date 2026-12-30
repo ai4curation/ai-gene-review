@@ -19,11 +19,11 @@
 - UniProt also annotates Golgi apparatus membrane (by similarity, type II membrane protein) — typical for GT31 family. Note PMID:23453667 discusses that O-mannosylation occurs in the ER and that some GalNAc transferases can be ER-located, "which appears to be the case for B3GALNT2." So ER is the experimentally supported compartment for the alpha-DG function; Golgi membrane is the family-default/IBA location.
 
 ## Disease
-- Biallelic loss-of-function/missense mutations cause muscular dystrophy-dystroglycanopathy congenital with brain and eye anomalies, type A11 (MDDGA11; MIM:615181), spectrum from severe Walker-Warburg syndrome to milder MEB/FCMD-like. A secondary congenital disorder of glycosylation (CDG) / dystroglycanopathy. [PMID:23453667 "mutations in B3GALNT2 can cause dystroglycanopathy with muscle and brain involvement."]
+- Biallelic loss-of-function/missense mutations cause muscular dystrophy-dystroglycanopathy congenital with brain and eye anomalies, type A11 (MDDGA11; MIM:615181), spectrum from severe Walker-Warburg syndrome to milder MEB/FCMD-like. A secondary congenital disorder of glycosylation (CDG) / dystroglycanopathy. [source: PMID:23453667 "B3GALNT2 mutations can cause dystroglycanopathy with muscle and brain involvement."]
 - Mechanism: hypoglycosylation of alpha-DG -> reduced laminin/ECM binding. Zebrafish b3galnt2 knockdown recapitulates muscle + brain phenotype and reduced functional alpha-DG glycosylation. [PMID:23453667]
 
 ## Interactions
-- High-throughput binary interactome (HuRI/Y2H) reports interaction with TMBIM1 (Q969X1). [PMID:32296183; UniProt INTERACTION "Q8NCR0; Q969X1: TMBIM1; NbExp=3"]. This is a generic "protein binding" (GO:0005515) IPI — not informative of catalytic function; no evidence it is functionally relevant to the alpha-DG pathway.
+- High-throughput binary interactome (HuRI/Y2H) reports interaction with TMBIM1 (Q969X1). [source: file:human/B3GALNT2/B3GALNT2-uniprot.txt "Q8NCR0; Q969X1: TMBIM1; NbExp=3"] (UniProt INTERACTION) (PMID:32296183). This is a generic "protein binding" (GO:0005515) IPI — not informative of catalytic function; no evidence it is functionally relevant to the alpha-DG pathway.
 
 ## Tissue expression
 - Expressed broadly; highest in testis, adipose tissue, skeletal muscle, ovary. [PMID:14724282]

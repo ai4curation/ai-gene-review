@@ -75,8 +75,7 @@ only with `contributes_to` (PMID:16183645, IMP), which is appropriate.
 ## Localization
 
 Cytosol. Reactome TAS annotations to GO:0005829 (cytosol) via R-HSA-174367, R-HSA-5602892,
-R-HSA-9760125; also a NAS from PMID:9895302 [file:human/GCLM/GCLM-uniprot.txt: "DR GO; GO:0005829;
-C:cytosol; TAS:Reactome"].
+R-HSA-9760125; also a NAS from PMID:9895302 [file:human/GCLM/GCLM-uniprot.txt: DR GO; GO:0005829; C:cytosol; TAS:Reactome].
 
 ## Protein-interaction (IPI GO:0005515) annotations
 

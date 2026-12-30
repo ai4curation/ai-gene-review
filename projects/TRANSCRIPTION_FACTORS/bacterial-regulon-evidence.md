@@ -3,8 +3,8 @@
 Parent: [Transcription Factor Annotation Review Project](../TRANSCRIPTION_FACTORS.md).
 Pilot: [P. putida KT2440 (PSEPK)](../P_PUTIDA.md).
 Status: provisional census, membership/weight importer repair and 20 scoped calibration
-assessments complete; first four full GO reviews and 12 regulatory relationships curated.
-Last updated: 2026-11-08.
+assessments complete; fifteen calibration cases with merged, validated full GO reviews and 26 regulatory relationships curated.
+Last updated: 2026-12-17.
 
 The first [KT2440 coverage report](../P_PUTIDA/tf_census/data/coverage.md) and
 [prioritized inventory](../P_PUTIDA/tf_census/data/candidates.tsv) are available,
@@ -83,6 +83,18 @@ analysis but do not become experiments on the KT2440 protein.
 [iRegulon](https://pubmed.ncbi.nlm.nih.gov/25058159/) is a different motif/track
 enrichment tool, originally supporting human, mouse and Drosophila. No iRegulon
 integration was found in this repository; it is outside the KT2440 pilot.
+
+### Candidate fungal sources (outside the KT2440 pilot)
+
+Recorded for a possible future yeast/*Candida* pilot under the same three-layer
+rules. Checked 2026-12-23; nothing has been imported, and the counts below are
+source-record counts, not evidence counts.
+
+| Source | Possible use | Evidence and acquisition notes |
+|---|---|---|
+| [YEASTRACT+](https://yeastract-plus.org/) (YEASTRACT, [PathoYeastract](https://yeastract-plus.org/pathoyeastract/index.php)) | Regulatory relationships for *S. cerevisiae* and 12 other yeasts, including *C. albicans*, *C. glabrata*, *C. auris*, *C. parapsilosis*, *C. tropicalis* and *Cryptococcus neoformans* | Per-species regulation flat files (dated 2026-10-28) are listed on the [YEASTRACT download page](https://yeastract-plus.org/yeastract/scerevisiae/download.php); the PathoYeastract download link itself returned 404. Columns: TF, target, PMID, strain, `EvidenceCode` (Direct/Indirect), experiment, sign, environmental condition, log2FC. The *C. albicans* SC5314 file has 332,366 rows (148 TFs, 694 PMIDs); 17,567 are Direct. "Direct" denotes binding evidence (e.g. ChIP), not a validated functional site; "Indirect" rows are expression changes in deletion or overexpression strains, and sign comes from those. A single genome-wide screen contributes thousands of rows, so group by PMID and experiment before weighing. Motif-based "potential" regulations are predictions. No licence statement was found. Cite primary publications. |
+| [SGD](https://www.yeastgenome.org/) regulation data | *S. cerevisiae* regulator–target relationships | Locus regulation pages refused automated fetches; the backend endpoint `/backend/locus/<gene>/regulation_details` returns JSON with regulator, target, `regulation_of`, direction, evidence (ECO label), experiment, strain, condition (`happens_during`), `annotation_type` (high-throughput or manually curated) and reference. GCN4 has 1,760 records (1,735 high-throughput; direction null in 1,523). SGD documents importing YEASTRACT data and suppressing duplicates of its own curation, but the endpoint exposes no origin field, so reused assertions must be grouped by PMID. Bulk access is via YeastMine. |
+| [CGD](https://www.candidagenome.org/) | *Candida* GO, phenotype, expression and interaction context; TF identity | Actively maintained (download files dated through December 2026), but no structured regulation layer: the EFG1 locus page has GO, phenotype, expression, interaction and literature tabs, and target statements appear only in cited free-text descriptions and locus summary notes (EFG1 notes last updated 2011-03-29). Use these as literature leads, not as relationship records. |
 
 ## Existing implementation and prerequisites
 
@@ -191,9 +203,52 @@ apply the participation and comparator checks before proposing a process term.
 - [x] Repair the membership/weight importer and check all 84 PRECISE321 modules.
 - [x] Review BenR, HexR, PtxS and CbrB GO annotations; capture 12 supported regulatory relationships and pathway context in [validated sidecars](../P_PUTIDA/tf_census/regulatory-evidence.md).
 - [ ] Acquire remaining evidence sources and curate structured experimental relationships.
-- [ ] Complete the remaining 16 calibration GO reviews, then regulatory-system and family batches.
+- [x] Complete all 20 calibration GO reviews, including RsmE/PP_3832, CheY, FlgM, KsgA/PP_0401 and plasmid XylR. Preserve the non-TF and out-of-proteome control classifications.
+- [ ] Continue regulatory-system and family batches beyond the completed calibration set.
+
+## Current merged status — 2026-12-23
+
+All **20 calibration cases** have validated full GO reviews. The census still
+contains **647 candidates**, of which **67** have an accession-matched review file;
+file presence is not validation. [Boundary batch 7](../P_PUTIDA/batches/tf_boundaries_07.md)
+and [calibration batch 8](../P_PUTIDA/batches/tf_calibration_08.md) complete the
+calibration set while retaining the controls' distinct biological roles.
+[Sigma-factor batch 6](../P_PUTIDA/batches/tf_sigma_06.md), covering RpoD, RpoH
+and FliA, merged as [PR #8807](https://github.com/ai4curation/ai-gene-review/pull/8807)
+on 2026-12-19 and is included in the current census. Nitrogen, aromatic and
+carbon batches 9–11 have also merged. See the [project checklist](../P_PUTIDA.md)
+and [census README](../P_PUTIDA/tf_census/README.md) for the reconciled inventory.
+The dated notes below are historical snapshots, including the then-pending PRs
+and counts; they do not describe the current state.
 
 ## Notes
+
+### 2026-12-17 — merged-batch reconciliation
+
+[Batches 3](../P_PUTIDA/batches/tf_dna_damage_03.md),
+[4](../P_PUTIDA/batches/tf_unnamed_04.md) and
+[5](../P_PUTIDA/batches/tf_sigma_nucleoid_05.md) have merged as
+[PR #8464](https://github.com/ai4curation/ai-gene-review/pull/8464),
+[PR #8487](https://github.com/ai4curation/ai-gene-review/pull/8487) and
+[PR #8489](https://github.com/ai4curation/ai-gene-review/pull/8489).
+Fifteen of twenty calibration cases now have validated full reviews. The eleven
+merged regulatory sidecars contain 26 relationships, including TurB control of
+the pCAR1 car cluster with unresolved physical directness. The unchanged census
+membership is 647 candidates; 64 have an accession-matched review file. File
+presence is distinct from a completed calibration review. The pending sigma-factor
+PR #8807 is excluded from these merged counts. Historical notes below retain
+their original dates and counts.
+
+### 2026-12-13 — DNA-damage regulation
+
+[Batch 3](../P_PUTIDA/batches/tf_dna_damage_03.md) re-reviews Ada and reuses the
+completed LexA2 ImuABC review, adding three promoter relationships. Ada activation
+is demonstrated in PaW85 (KT2440-isogenic); physical binding remains unresolved.
+LexA2 directly represses its own cassette and PP_3901. Including the four reviews
+and ten relationships in [batch 2](../P_PUTIDA/batches/tf_signaling_rna_02.md), ten
+of the twenty calibration cases now have validated full reviews and the sidecars
+contain 25 relationships. These counts include separately classified sigma/RNA
+regulators and measure calibration progress, not completion of the TF census.
 
 ### 2026-11-08 — first full GO-review batch
 

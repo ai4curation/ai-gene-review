@@ -41,7 +41,7 @@ and proposed_new_terms.
 - FUNCTION (Wnt): "Involved in the transcriptional activation of target genes in the Wnt/CTNNB1
   pathway. Functions as a secondary coactivator in LEF1-mediated transcriptional activation via
   its interaction with CTNNB1."
-  [file:human/CALCOCO1/CALCOCO1-uniprot.txt "Involved in the\nCC       transcriptional activation of target genes in the Wnt/CTNNB1"]
+  [source: file:human/CALCOCO1/CALCOCO1-uniprot.txt "Involved in the transcriptional activation of target genes in the Wnt/CTNNB1"]
 - FUNCTION (calphoglin): "Seems to enhance inorganic pyrophosphatase thus activating
   phosphogluomutase (PMG). Probably functions as a component of the calphoglin complex"
   [file:human/CALCOCO1/CALCOCO1-uniprot.txt "Seems to enhance inorganic pyrophosphatase thus activating"]
@@ -62,7 +62,7 @@ experimental (ECO:0000269|PubMed:24245781).
 - "another component of the p160 nuclear receptor coactivator complex, the coiled-coil
   coactivator (CoCoA), directly binds to and cooperates synergistically with beta-catenin as a
   coactivator for AR and TCF/LEF."
-  [PMID:16344550 "directly binds to and cooperates \nsynergistically with \nbeta-catenin as a coactivator for AR and TCF/LEF"]
+  [source: PMID:16344550 "directly binds to and cooperates synergistically with beta-catenin as a coactivator for AR and TCF/LEF"]
 - "CoCoA associated specifically with the promoters of transiently transfected and endogenous
   target genes of TCF/LEF, and reduction of the endogenous CoCoA level decreased the ability of
   TCF/LEF and beta-catenin to activate transcription"

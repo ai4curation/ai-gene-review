@@ -33,8 +33,7 @@
   this interaction is dependent on the SH3 domains of Grb2."; "the apparent binding affinity of hSos2 for
   Grb2 is significantly higher relative to that of hSos1 both in vitro and in vivo"].
 - Other IPI partners are all SH3-domain proteins (NCK1, CRK, PLCG1, ABL1, PACSIN3, SNX9), identified in
-  SH3/proline-peptide screens [PMID:17474147; PMID:14679214 "The proline-rich Sos peptide retrieved only
-  SH3 domain containing proteins as specific binding partners."]. All GO:0005515 rows -> MODIFY to
+  SH3/proline-peptide screens [source: PMID:14679214 "The proline-rich Sos peptide retrieved only SH3 domain containing proteins as specific binding partners."] (PMID:17474147). All GO:0005515 rows -> MODIFY to
   GO:0017124 SH3 domain binding.
 
 ## Localization
@@ -63,6 +62,16 @@
   heterodimerization activity with another protein.
 - PMID:19593445 (known batch miscitation) is not present in the SOS2 GOA set.
 
+## 2026-12 small-GTPase BP branch rework
+
+- GO has not obsoleted GO:0007264 or GO:0007265 yet; the changes in this review record the
+  project-local option-C cleanup in `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md` to
+  stop keeping generic family-level small-GTPase BP branch terms as companions to GEF molecular functions.
+- SOS2 keeps a direct `GO:0070374` positive regulation of ERK1 and ERK2 cascade row, supported by
+  Noonan syndrome gain-of-function mutants that constitutively up-regulate MEK and ERK activity,
+  while InterPro and PAINT rows to the family-level GO:0007264/GO:0007265 buckets are marked
+  over-annotated rather than modified by borrowing the Noonan paper.
+
 ## Earlier independent review on main (commit fda391d9a)
 
 SOS2 was reviewed independently on main (commit fda391d9a) while this review was in progress. When PR #3381 was merged with main (2026-10-08), this review was kept as canonical because it is COMPLETE and re-types bare protein-binding rows to informative terms where the other review removed them; what the other review added that this one lacked was ported: the NEW EGFR signaling pathway row from PMID:30181243 and two open questions. Its notes are preserved below for provenance; its deep-research file is in git history at fda391d9a.
@@ -90,7 +99,7 @@ Context: reviewed as the SOS2 paralog variant of the Ras GEF step in the FGFR si
 ##### SOS2 vs SOS1 (redundancy)
 - Sos2-null mice are normal: [PMID:10938118 "Our results show that unlike the case for sos1, sos2 gene function is dispensable for normal mouse development, growth, and fertility."]
 - Short- vs long-term signaling (mouse cells): [PMID:10675333 "We conclude that Sos1 participates in both short- and long-term signaling, while Sos2-dependent signals are predominantly short-term."]
-- Ancillary role: [PMID:34205562 "the defective phenotypes observed in SOS1/2-DKO samples are always much stronger than in single SOS1-KO cells, while undetectable in single SOS2-KO contexts, suggesting a specific, ancillary role of SOS2 that only becomes easily visible in the absence of SOS1"]
+- Ancillary role: [source: PMID:34205562 "the defective cellular phenotypes observed in SOS1/2-DKO samples are always much stronger than in single SOS1-KO cells, while undetectable in single SOS2-KO contexts, suggesting a specific, ancillary role of SOS2 that only becomes easily visible in the absence of SOS1"]
 - PI3K-AKT bias: [PMID:34205562 "dominant contribution of SOS1 to the RAS–ERK axis and SOS2 to the RAS–PI3K/AKT axis"]
 - Rac-GEF role unproven for SOS2: [PMID:34205562 "So far, only SOS1 has been formally demonstrated to act as a bona fide Rac-GEF [13,58], and the hypothetical function of SOS2 as an Rac-GEF awaits future, stronger experimental evidence."]
   Consequence: no Rac process term proposed for SOS2 (SOS1 has GO:0035022; SOS2 does not get it).

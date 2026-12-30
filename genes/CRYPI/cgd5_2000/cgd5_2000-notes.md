@@ -1,0 +1,17 @@
+# cgd5_2000 and small ribosomal subunit maturation
+
+## Iowa II assignment
+
+The Iowa II kinome survey identifies cgd5_2000 and cgd7_440 as two RIO-family proteins by sequence comparison. Q5CRP5 (cgd5_2000) belongs to PTHR45723 and OrthoDB group 205248at2759 with yeast Rio1 and human RIOK1 and RIOK3. The other Iowa II protein, Q5CYZ6, belongs to the separate RIO2 family PTHR45852. Thus the best comparison for Q5CRP5 is to the ancestral Rio1/Rio3 branch. A one-to-one assignment to either human paralog would require finer placement. A Europe PMC search on 20 December 2026 for `"cgd5_2000" OR "Q5CRP5" OR (TITLE_ABS:Cryptosporidium AND TITLE_ABS:Rio1)` returned the kinome survey. It supplies a family assignment but no assay of this protein's substrate or location. [PMID:21962082](https://pubmed.ncbi.nlm.nih.gov/21962082/), [Q5CRP5](https://www.uniprot.org/uniprotkb/Q5CRP5/entry), [PTHR45723](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR45723)
+
+## ATP turnover and protein phosphorylation
+
+Ferreira-Cerca and colleagues observed a phosphoaspartate in human Rio1 and connected ATP turnover to association and release of yeast Rio1 during small-subunit maturation. In a separate yeast study, Parker and colleagues showed that Rio1 releases Nob1 and Pno1 from nascent subunits. Human Rio1 and Rio3 both associate with pre-40S particles. The Iowa II assignment supports a predicted ATPase involved in small-subunit maturation. The identities and order of release of its partners have not been established in Iowa II. [PMID:24948609](https://pubmed.ncbi.nlm.nih.gov/24948609/), [PMID:31834877](https://pubmed.ncbi.nlm.nih.gov/31834877/), [PMID:22072790](https://pubmed.ncbi.nlm.nih.gov/22072790/)
+
+The EC 2.7.11.1 label on Q5CRP5 is an automated prediction from ARBA00012513 (ECO:0000256). The kinase annotation also has experimental precedent in other species. Archaeal Rio1 autophosphorylates a serine and transfers phosphate to protein substrates in vitro. Human Rio1 also autophosphorylates in vitro. Neither observation identifies protein serine/threonine phosphorylation as the reaction that the Iowa II protein performs on a preribosome. An aspartyl-phosphate intermediate in ATP hydrolysis is chemically distinct from phosphorylation of a protein serine. [PMID:16008568](https://pubmed.ncbi.nlm.nih.gov/16008568/), [PMID:22072790](https://pubmed.ncbi.nlm.nih.gov/22072790/), [PMID:24948609](https://pubmed.ncbi.nlm.nih.gov/24948609/)
+
+## PAINT placement
+
+The PANTHER reference tree separates the two human paralogs at the opisthokont duplication PTN002906147. The sampled Plasmodium leaf PF3D7_1230900 branches outside that duplication, under the alveolate node PTN000063831. There is no Cryptosporidium leaf in PTHR45723, and none of the three Iowa II GOA rows supplies a TreeGrafter node. The Plasmodium leaf therefore provides a taxonomic comparison only. [PANTHER topology](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR45723)
+
+The August 2026 PAINT IBD file places the protein serine/threonine kinase gain at the eukaryotic node PTN002471926 with the single human RIOK3 seed O14730. Gains for small-subunit rRNA maturation and pre-40S membership lie at the narrower unikont node PTN000063734. Budding yeast Rio1 and both human paralogs seed the process gain, and both human paralogs seed the component gain. A direct Iowa II placement would clarify how far these activities extend beyond the sampled unikonts. [PAINT IBD assertions](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf)

@@ -83,8 +83,5 @@ def test_main_preserves_codex_in_output_filename(
 def test_public_codex_recipe_passes_canonical_provider() -> None:
     recipe_text = (ROOT / "project.justfile").read_text()
 
-    assert (
-        'term-deep-research-codex concept *args="":\n'
-        '    uv run python scripts/concept_deep_research_wrapper.py "{{concept}}" codex {{args}}'
-        in recipe_text
-    )
+    body = recipe_text.split("\nterm-deep-research-codex ", 1)[1].split("\n\n", 1)[0]
+    assert 'scripts/concept_deep_research_wrapper.py "$1" codex "${@:2}"' in body

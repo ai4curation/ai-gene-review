@@ -15,8 +15,7 @@ from the gene symbol) and its notes at `genes/human/BICD1/BICD1-notes.md`.
 
 ## The gene in one line
 
-UniProt: BICD1 "regulates COPI-independent Golgi-ER transport by recruiting the
-dynein–dynactin motor complex" and interacts with RAB6A/RAB6B
+UniProt: BICD1 "regulates COPI-independent Golgi-ER transport by recruiting the dynein–dynactin motor complex" (PMID:12447383) and interacts with RAB6A/RAB6B
 [PMID:12447383, PMID:20089649].
 
 ## Starting state (GOA, 54 rows)

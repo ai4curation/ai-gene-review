@@ -62,4 +62,11 @@ Complex I-20kD). 213 aa precursor; mitochondrial transit peptide 1-38, mature ch
   GO:0009060 aerobic respiration (IBA/NAS) and GO:0015990 electron transport coupled proton transport
   (IBA) — accept but broader/non-core. GO:0042776 proton motive force-driven ATP synthesis (NAS) —
   downstream/indirect; complex I contributes to the pmf, not ATP synthesis per se; mark over-annotated.
-</content>
+
+## 2026-12-15 PANTHER 19.0 IBA Phylogenetic Context Audit
+- Generated `NDUFS7-phylo.yaml` (`PANTHER:PTHR11995`, 225 leaves across 120 species; `NDUFS7` / `UniProtKB:O75251` at leaf `PTN002485629` in `PTHR11995:SF22`, 23 steps below LUCA family root `PTN000242188` across endosymbiotic horizontal transfer `PTN004331899` and primate duplication `PTN004331900`, path length 1.997).
+- Restored `supporting_entities` from `NDUFS7-goa.tsv` and added structured `propagation_review` + verbatim `NDUFS7-phylo.yaml` quotes (cross-referencing `interpro/panther/PTHR11995/PTHR11995-review.yaml`) on all 4 GOA `IBA` rows:
+  - `GO:0009060` (`aerobic respiration`, `PTN000242188`, 3 seeds: self `UniProtKB:O75251`, `FB:FBgn0030718` at 81% identity, and *E. coli* `UniProtKB:P0AFC7` `nuoB` at 51% identity): `KEEP_AS_NON_CORE` (`NO_FAILURE_NON_CORE`).
+  - `GO:0045271` (`respiratory chain complex I`, `PTN000242188`, 6 seeds: self `UniProtKB:O75251`, bovine `UniProtKB:P42026` at 96% identity, mouse `MGI:MGI:1922656` at 92% identity, fly `FB:FBgn0030718`/`FB:FBgn0039669` at 81% identity, and *E. coli* `UniProtKB:P0AFC7` at 51% identity): `ACCEPT` (`NO_FAILURE_CORE`; needs pruning on plastid `NdhK` branches per `PTHR11995-review.yaml` but sound for mitochondrial `NDUFS7`).
+  - `GO:0008137` (`NADH dehydrogenase (ubiquinone) activity`, `PTN000242188`, sole seed `UniProtKB:O75251`, the target itself, 23 steps below LUCA root): `ACCEPT` (`NO_FAILURE_CORE`; self-seed marks direct experimental grounding on human `NDUFS7` via `IMP` `PMID:17275378` while `PTN000242188` encodes phylogenetic inheritance across respiratory Complex I subunits).
+  - `GO:0015990` (`electron transport coupled proton transport`, `PTN000242188`, single bacterial seed `UniProtKB:P0AFC7` *E. coli* `nuoB` at `PTN000242265`, 5 steps below LUCA root, 51% identity over 157 aligned columns): `KEEP_AS_NON_CORE` (`NO_FAILURE_NON_CORE`; coupled redox-driven proton pumping is conserved family-wide, `SOUND` in `PTHR11995-review.yaml`).

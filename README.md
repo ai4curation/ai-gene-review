@@ -90,6 +90,7 @@ just stats-open           # Generate and open in browser
 
 - **Voting System Guide**: Learn how to provide feedback on AI curation decisions
 - **Evaluation Form Guide**: Comprehensive guide for detailed gene review evaluation
+- **[Annotation Review Sheets](docs/annotation_review_sheet.md)**: export proposed REMOVE/MODIFY/over-annotation actions as GO annotation-review ticket spreadsheets (`just export-annotation-review-sheet`)
 - **GitHub Issues**: [Report bugs and feature requests](https://github.com/monarch-initiative/ai-gene-review/issues)
 
 ## Gene Review Structure

@@ -49,3 +49,12 @@ The six bacterial succinyl-CoA synthetase reviews (PSEAE, PSEPK and ECOLI sucC a
 - Seed assessment above: Q51567 is also a seed of the GO:0004776 IBD at PTN000122012, through the UniProt EXP row from PMID:10671455 (it is in the WITH/FROM of this gene's GO:0004776 IBA). That seed row is sound: GTP formation from GDP by the reconstituted enzyme was shown directly. "No node defect to record" is superseded by the family review, interpro/panther/PTHR11117/PTHR11117-review.yaml, which names leaves that should not inherit the node terms (for example Aquifex aeolicus O67729); that does not concern Q51567.
 - Action counts are now ACCEPT 11, MARK_AS_OVER_ANNOTATED 1, KEEP_AS_NON_CORE 1, TOO_GENERAL 1, NEW 1.
 - Not done here: the family reviews and modules/tca_cycle.yaml do not yet cite this review; that is outside this change.
+
+
+## 2026-12-14 PANTHER 19.0 IBA phylogenetic audit
+
+- Generated `sucD-phylo.yaml` (`PTHR11117:SF2`, leaf `PTN002254993`, 295 aa).
+- Audited all 4 GOA `IBA` rows at LUCA speciation node `PTN000122012` (6 steps, 0 duplications, 2 horizontal-transfer nodes, path length 0.808) and aligned `propagation_review` with `interpro/panther/PTHR11117/PTHR11117-review.yaml`:
+  - `GO:0004775` (`succinate-CoA ligase (ADP-forming) activity`) and `GO:0004776` (`succinate-CoA ligase (GDP-forming) activity`): `ACCEPT` (`NO_FAILURE_CORE`), both self-seeded by *P. aeruginosa* `SucD` (`UniProtKB:Q51567`, `SUPPORTS_TRANSFER`, `PMID:10671455`) alongside Gammaproteobacteria ortholog *E. coli* `SucD` (`UniProtKB:P0AGE9`, joining at `PTN000122102`, 87.7% identity over 285 aligned columns) and eukaryotic alpha subunits.
+  - `GO:0006099` (`tricarboxylic acid cycle`): `ACCEPT` (`NO_FAILURE_CORE`), seeded by 6 eukaryotic alpha subunits in `PTN000122014` (nearest tomato `SCOA` `UniProtKB:Q8GTQ9`, 67.0% identity over 285 columns).
+  - `GO:0009361` (`succinate-CoA ligase complex (ADP-forming)`): `ACCEPT` (`NO_FAILURE_CORE`), sole seed *E. coli* `SucD` (`UniProtKB:P0AGE9`, 87.7% identity over 285 columns).

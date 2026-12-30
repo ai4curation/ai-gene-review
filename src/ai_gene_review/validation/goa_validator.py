@@ -11,7 +11,7 @@ from typing import Any, Dict, Iterable, List, Optional, Set, Tuple
 import requests
 import yaml
 
-from ai_gene_review.tools.backfill_record_sections import load_marked
+from ai_gene_review.validation.marked_yaml import load_marked
 
 from ai_gene_review.evidence import (
     EXPERIMENTAL_EVIDENCE_CODES as EXPERIMENTAL_EVIDENCE_CODES,
@@ -192,8 +192,8 @@ class GOAValidator:
     Example:
         >>> validator = GOAValidator()
         >>> result = validator.validate_against_goa(
-        ...     yaml_file=Path("genes/human/CFAP300/CFAP300-ai-review.yaml"),
-        ...     goa_file=Path("genes/human/CFAP300/CFAP300-goa.tsv")
+        ...     yaml_file=Path("tests/data/frozen_repo/genes/human/CFAP300/CFAP300-ai-review.yaml"),
+        ...     goa_file=Path("tests/data/frozen_repo/genes/human/CFAP300/CFAP300-goa.tsv")
         ... )
         >>> if result.is_valid:
         ...     print("Annotations match!")

@@ -39,7 +39,7 @@ record and PubMed searches. Most cached papers are abstract-only.
 
 ## Biological roles
 
-- Holt-Oram syndrome (heart-hand): TBX5 haploinsufficiency [PMID:8988164; PMID:8988165 "We conclude that TBX5 is critical for limb and heart development and suggest that haploinsufficiency of TBX5 causes Holt-Oram syndrome"].
+- Holt-Oram syndrome (heart-hand): TBX5 haploinsufficiency [source: PMID:8988165 "We conclude that TBX5 is critical for limb and heart development and suggest that haploinsufficiency of TBX5 causes Holt-Oram syndrome"] (PMID:8988164).
   Strict criteria require preaxial radial-ray defects [PMID:16183809].
 - Forelimb: mouse Tbx5 null embryos lack forelimb buds; Tbx5 directly activates Fgf10
   [PMID:12490567 "Tbx5 directly activates the Fgf10 gene via a conserved binding site, providing a simple and direct mechanism for limb bud initiation"];

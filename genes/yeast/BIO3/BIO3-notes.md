@@ -2,7 +2,7 @@
 
 ## Identity
 - Adenosylmethionine-8-amino-7-oxononanoate aminotransferase (DAPA aminotransferase, BioA), EC 2.6.1.62; class-III PLP-dependent aminotransferase, BioA subfamily; 480 aa, single Aminotran_3 (PF00202) domain, PANTHER PTHR42684 [UniProt:P50277].
-- Uses SAM as amino donor to convert KAPA (8-amino-7-oxononanoate) to DAPA [UniProt:P50277 "It is the only aminotransferase known to utilize SAM as an amino donor"].
+- Uses SAM as amino donor to convert KAPA (8-amino-7-oxononanoate) to DAPA [source: file:yeast/BIO3/BIO3-uniprot.txt "It is the only aminotransferase known to utilize SAM as an amino donor"].
 - Clustered with BIO4 (DTBS) and BIO5 (KAPA/DAPA permease) on chromosome XIV [PMID:10333520 "This mutant allowed the characterization of a bio cluster (BIO3-4-5)."].
 
 ## Evidence

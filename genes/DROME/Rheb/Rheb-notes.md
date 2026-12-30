@@ -51,3 +51,22 @@ The GO:0016239 positive regulation of macroautophagy IMP row (PMID:22952930) is 
 replacement term, matching its DELETE_ROW source defect. The non-significant p62 result cannot support
 either sign, and negative regulation of macroautophagy (GO:0016242) is already annotated from
 PMID:18474623.
+
+## 2026-12-09 small-GTPase BP branch rework
+
+Applied cmungall's practical option-C policy for go-ontology#20864. The
+InterPro-derived `GO:0007165 signal transduction` row now refines directly to
+`GO:1904263 positive regulation of TORC1 signaling`, and the PAINT
+family-root `GO:0007264 small GTPase-mediated signal transduction` row now
+points at the same concrete TORC1 output already asserted by the Rheb-subfamily
+PAINT node. The core TORC1-activator function no longer lists the retired
+family-level BP bucket, and the intrinsic GTPase core keeps only the switch-off
+molecular activity because GTP hydrolysis inactivates Rheb rather than driving
+the positive TORC1 output.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- Plasma membrane IBA stays over-annotated, but one of its 34 seeds is the one-to-one ortholog, yeast RHB1. Mammalian
+  Rheb lacks the targeting signals of Ras [PMID:16046393 "Rheb is confined to the endomembranes"].
+- Lipid homeostasis is now KEEP_AS_NON_CORE [PMID:28302666 "also accumulate large lipid droplets via a mechanism involving Rheb"].
+- Row for PMID:25977367 (aPKC in tracheal terminal cells) left unchanged. Its full text could not be retrieved in this audit.

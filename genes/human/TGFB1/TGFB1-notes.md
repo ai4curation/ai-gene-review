@@ -47,3 +47,16 @@ expression, and ECM deposition. The force-transducing receptors and tethers do
 the mechanical activation; TGFB1 supplies the latent ligand and active cytokine.
 The existing `GO:0071260` cellular response to mechanical stimulus row therefore
 stays non-core, and no direct `detection of mechanical stimulus` term is added.
+
+
+## 2026-12-10 LIGANDS_IN_SIGNALING batch 7
+
+Applied decision 4 of the LIGANDS_IN_SIGNALING project. Ten rows are MODIFYed to GO:0048018 receptor ligand activity, because cytokine activity (GO:0005125) is asserted on its own rows. They are the GO:0005114 type II TGF-beta receptor binding rows, the GO:0005160 TGF-beta receptor binding row, and the GO:0034713/GO:0034714 type I/III receptor binding rows. The two receptor-binding cores are merged into one core on GO:0005125 cytokine activity (a child of GO:0048018). It keeps directly_involved_in GO:0007179 and GO:0060391 and both supporting quotes. The receptor-partner protein-binding rows remain REMOVE under the protein-binding policy.
+
+Review follow-up on the same day. Each of the seven TGFBR1/TGFBR2 MODIFY rows now opens with a sentence specific to its evidence and quotes its own source: the abstract (only abstracts are cached) or the curated UniProt function statement for the ARBA rows. The three GO:0034714 type III receptor (betaglycan) rows are kept as KEEP_AS_NON_CORE rather than modified. Betaglycan lacks a signaling domain and presents ligand to TGFBR2 [PMID:10092230 "The type III receptor (TBRIII) lacks a recognizable signaling domain"]. TGF-beta1 binding to it therefore does not change a receptor's activity in the sense of GO:0048018, and the specific binding term is the accurate one.
+
+Second review round: the betaglycan rows now cite the TGFBR3 UniProt record (mature TGFB1 among its ligands) and PMID:23826237 on ligand presentation. The earlier TGFB1 UniProt quote came from the LAP-chain block, so it was replaced. Two quotes about TGF-beta2 were removed from the IDA type II row and the IMP type I row; the type I row now cites PMID:1333888.
+
+## Matrix prestrain and latent TGF-β1 availability
+
+Klingberg et al. stretched decellularized, fibroblast-derived matrix before human dermal myofibroblasts contracted on it. Prior matrix strain increased release of active TGF-β1 during the subsequent contraction (Figure 7) [PMID:25332161 "prestraining ECM alone is sufficient to increase the release of active TGF-β1 by subsequent hDMf contraction"]. In a separate cell-free assay, sufficiently large imposed strain released active ligand from the matrix [PMID:25332161 "high strain is able to mechanically open the latent complex for active TGF-β1 release even in the absence of cells"]. The measured output was availability of the stored cytokine; the experiment did not measure a change in TGFB1 transcription.

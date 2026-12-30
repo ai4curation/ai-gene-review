@@ -33,3 +33,13 @@
   reporter result is real and the term over-reads it, the same judgement as on the locomotion and neuron
   projection rows of this paper [PMID:22363657 "we examined the ability of transiently expressed rhgf-2 to
   activate RhoA by monitoring SRE activation"].
+
+## 2026-12-18 small-GTPase review
+
+The direct exchange assay identifies RHO-1 as the substrate of RHGF-2. In a separate experiment,
+rhgf-2 deletion arrested elongation at the 1.5-fold stage. The GEF activity now pairs RHO-1
+with embryonic body morphogenesis (GO:0010172), and the existing IMP row records the mutant phenotype.
+These annotations supersede the earlier acceptance of the family-level Rho signaling row.
+Lateral epidermal expression supports elongation, and genetic evidence places RHGF-2 upstream
+of LET-502. [Lin et al.](https://doi.org/10.1371/journal.pone.0031499)
+[Chan et al.](https://doi.org/10.1016/j.ydbio.2015.07.010)

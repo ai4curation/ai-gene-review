@@ -53,3 +53,11 @@ C-terminal half of EGL-1 is necessary and sufficient for binding to CED-9"].
   EGL-1 localization rows [PMID:9837929]. The cached miRNA enhancer abstract
   establishes a non-apoptotic CED-3 heterochronic pathway but does not show
   whether EGL-1 participates directly upstream [PMID:25432023].
+
+## Session 2026-12-26 (claude-code): re-check of the REMOVE and over-annotated rows
+
+Scope: every non-`protein binding` row that this review rejected, checked against the GOA row, the
+way the resource annotated the whole paper (QuickGO by reference), and the paper itself.
+
+Changed for consistency with ced-3 and ced-4:
+- GO:0050829 defense response to Gram-negative bacterium: over-annotated -> KEEP_AS_NON_CORE. Loss of egl-1 has the same effect as loss of ced-3 or ced-4 in PMID:11226309 (fewer infection-induced germline deaths, faster killing).

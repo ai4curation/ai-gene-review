@@ -1,7 +1,7 @@
 # PGM2 / GAL5 (YMR105C, P37012) notes
 
 ## Activity
-- Major phosphoglucomutase isozyme [UniProt:P37012 "Major phosphoglucomutase isozyme that catalyzes the"]; ~80-90% of cellular PGM activity [UniProt:P37012 "Constitutes about 80-90%"].
+- Major phosphoglucomutase isozyme [source: file:yeast/PGM2/PGM2-uniprot.txt "Major phosphoglucomutase isozyme that catalyzes the"]; ~80-90% of cellular PGM activity [source: file:yeast/PGM2/PGM2-uniprot.txt "Constitutes about 80-90%"].
 - Purification of the major isozyme (Fleischmann's yeast), Mg2+ (or Zn2+) dependent, ping-pong kinetics [PMID:1100398 "A procedure has been described for the purification of the major isozyme of yeast phosphoglucomutase of highest known specific activity."; "Enzyme exhibited \"ping-pong\" kinetics rather than \"random sequential\"."].
 - Pgm2 strongly prefers Glc-1-P over Rib-1-P compared with Pgm3 [PMID:23103740 "Pgm2 had a 2000 times higher preference for glucose-1-phosphate when compared to Pgm3"].
 - GAL5 = PGM2, galactose-inducible via GAL4/GAL80/GAL3 [PMID:2138705 "The Saccharomyces cerevisiae GAL5 (PGM2) gene was isolated and shown to encode the major isozyme of phosphoglucomutase."; "The galactose inducibility of GAL5 was found to be under the control of the GAL4, GAL80, and GAL3 genes."].

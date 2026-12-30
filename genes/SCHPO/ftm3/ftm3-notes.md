@@ -100,4 +100,5 @@ CLAUDE.md fallback guidance; no fabricated content.
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[3], GO:0008150 biological_process (ND, ACCEPT): may be stale. PomBase carries GO:0042149 cellular response to glucose starvation (RNA level decreased) for ftm3 from the genome-wide RNA-seq study PMID:34460892 (Tarhan and Cakir 2021). That is an expression-based process annotation from S. pombe literature, so the root BP ND may be stale, although it is transcript-level only and the paper text does not name ftm3. Action left unchanged pending curator review.
+- Resolution (2026-12-13): NOT STALE, ACCEPT kept (nd_case TRUE_GAP, matching the BP_DARK BIOLOGY gap). PMID:34460892 is a genome-wide RNA-seq profile ["we performed a genome-wide mRNA expression profiling (RNA-seq) analysis in wild-type Schizosaccharomyces pombe"] that never names ftm3; PomBase's GO:0042149 row from it records only an RNA-level decrease, an expression change that does not identify a process ftm3 participates in.
 - existing_annotations[2], GO:0003674 molecular_function: cited to ftm3-notes.md (molecular function unknown).

@@ -54,3 +54,58 @@ modules/synaptic_vesicle_endocytosis.yaml (GO:0004439 -> GO:0016191).
   REMOVE. It is the automatic projection (GO_REF:0000108) of the GO:0043813 phosphatidylinositol-3,5-bisphosphate
   5-phosphatase activity row, which is kept as non-core, so it takes its standing from that row. No in vivo
   evidence that UNC-26 produces PI3P has been found.
+
+## Session 2026-12-26 (claude-code): re-check of the REMOVE and over-annotated rows
+
+Scope: every non-`protein binding` row that this review rejected, checked against the GOA row, the
+way the resource annotated the whole paper (QuickGO by reference), and the paper itself.
+
+Changed:
+- GO:0048489 synaptic vesicle transport: over-annotated -> KEEP_AS_NON_CORE. The old reason said the paper only looked at vesicle tethering. It tested transport from the cell body [PMID:10931870 "These data suggest that in some cells, synaptic vesicle precursors are not transported as efficiently in the synaptojanin mutant. However, in most cells, transport of synaptic vesicle proteins was normal"].
+- GO:0052658 inositol-1,4,5-trisphosphate 5-phosphatase activity (IBA): over-annotated -> KEEP_AS_NON_CORE. All seeds are synaptojanin orthologs and unc-26 is inside their clade. Fly Synj has the same verdict.
+
+Upheld: the other six over-annotated rows.
+
+## Session 2026-12-29 (claude-code): review feedback on PR 10440
+
+Expanded the GO:0052658 reason after the PR review asked which promiscuous-activity tier
+applies. It is tier 1 in `projects/ENZYME_SPECIFICITY.md`, a genuine secondary activity: human
+SYNJ1 hydrolyses the soluble substrate in direct assays (PMID:33349335, PMID:40969890), and the
+catalytic domain is intact in UNC-26. Tier 3, which would be REMOVE, needs a dedicated enzyme for
+the reaction in the same organism; the worm candidates ipp-5 (Q17848) and inpp-5K (P34370) carry
+the term only by IEA and IBA, so none is established (QuickGO by term id and taxon 6239: 3 worm
+annotations, all inferred; the same query returns 50 human annotations, so it can return a
+positive).
+
+The reviewer also said the "as for fly Synj" comparison was uncited and that fly Synj has no review
+here. That is not so: `genes/DROME/Synj/Synj-ai-review.yaml` keeps this term as non-core on the same
+PAINT node, which is why the comparison was drawn. The reason now says so explicitly.
+
+### Follow-up, same day: second review round
+
+Reworked the GO:0052658 justification after the second review round. The reviewer was right
+that the previous sentence overstated its citations: PMID:33349335 was not cached, and the cached
+PMID:40969890 abstract describes the domain on lipids, not on the soluble substrate the term names.
+
+PMID:33349335 is now cached, and it carries the measurement the claim needed: a steady-state kinetic
+series on the human Synj1 5-phosphatase domain [PMID:33349335 "Based on the overall specificity
+constant (kcat/KM) the following order in substrate preference is observed: diC8-PI(4,5)P2 ≈
+diC8-PI(3,4,5)P3 > IP3 >> diC8-PI(5)P ≈ diC8-PI(3,5)P2"], with IP3 at kcat/KM 171 × 10³ M⁻¹s⁻¹
+against 2171 for diC8-PI(4,5)P2 and 0.62–1.45 for the poorest substrates [PMID:33349335
+"diC8-PI(4,5)P2 has a nearly 13-fold higher kcat/KM value than IP3"]. So the soluble substrate is
+genuinely turned over, about 13-fold below the preferred lipid and more than two orders of magnitude above
+the dregs (118-fold over diC8-PI(5)P and 276-fold over diC8-PI(3,5)P2). PMID:40969890 is dropped from the claim.
+
+The reviewer was also right that the tier label did not fit. Tier 1 wants efficiency **and** a
+plausible physiological substrate or an in vivo phenotype, and the worm genetic study points the
+other way; tier 2 wants no other enzyme nameable, and ipp-5 and inpp-5K are nameable though only
+inferred. The reason now says that neither tier fits and rests the verdict on what is settled: the
+capability is inherited and intact, nothing shows it is used in the worm, and the physiological role
+is PI(4,5)P2 at synaptic membranes. The kinetics are from the human protein, so they speak for the
+family capability the IBA transfers, not for UNC-26 itself.
+
+Corrected the same day, third review round: the first version of this paragraph and of the review's
+reason said "three orders of magnitude above its poorest substrates", which overstates Table 2.
+171/1.45 = 118 and 171/0.62 = 276, so it is more than two orders, not three. The reviewer caught it
+and was right; the figures were in the paragraph above all along, so the wrong magnitude was a
+wording slip over data that was already correct. Both files now give the fold range explicitly.

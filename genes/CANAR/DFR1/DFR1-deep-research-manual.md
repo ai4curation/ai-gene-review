@@ -1,0 +1,3 @@
+# Literature check for B8441 dihydrofolate reductase
+
+I searched Europe PMC for “Candida auris” and “dihydrofolate reductase” in titles or abstracts, and for “B9J08_02814” with mitochondrial, cytosol or localization. Kirkman et al. report enzyme activity and cofactor binding for the recombinant C. auris protein. The structures establish ligand occupancy in the isolated enzyme. The search did not identify a native localization measurement for B8441 Dfr1. The holoenzyme sequence comparison is recorded in RESULTS.md. [Kirkman et al.](https://pubmed.ncbi.nlm.nih.gov/37428844/) · [Sequence comparison](DFR1-bioinformatics/RESULTS.md)

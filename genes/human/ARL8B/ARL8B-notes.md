@@ -6,7 +6,7 @@
 
 ## Proteostasis PN review
 
-Fetched human ARL8B on 2026-06-03 and reviewed it in the Proteostasis PN batch. The PN projection proposes `GO:0061906 autophagosome localization` from the Autophagy-Lysosome Pathway node "HOPS-BORC complex bridging" [file:projects/PROTEOSTASIS/reports/pn_projection/pn_projected_candidate_additions.tsv "ARL8B\t\tGO:0061906\tautophagosome localization\tnew_to_goa"].
+Fetched human ARL8B on 2026-06-03 and reviewed it in the Proteostasis PN batch. The PN projection proposes `GO:0061906 autophagosome localization` from the Autophagy-Lysosome Pathway node "HOPS-BORC complex bridging" [source: file:projects/PROTEOSTASIS/reports/pn_projection/pn_projected_candidate_additions.tsv "ARL8B		GO:0061906	autophagosome localization	new_to_goa"].
 
 I treated that projection conservatively. The direct ARL8B literature strongly supports lysosomal/endolysosomal membrane localization, lysosome positioning, HOPS-linked cargo delivery to lysosomes, and autophagosome-lysosome fusion. It does not clearly show that ARL8B directly localizes autophagosomes as the transported organelle. The strongest autophagy-related ARL8B evidence is that PLEKHM1 connects ARL8B with HOPS at lysosomal contact/fusion sites and that ARL8B binding is needed for lysosomal degradation of autophagic cargo [PMID:28325809 "Arl8b mediates recruitment of HOPS complex to PLEKHM1-positive vesicle contact sites"; PMID:28325809 "Arl8b binding is crucial for PLEKHM1 to promote lysosomal degradation of endocytic and autophagic cargo"].
 

@@ -11,10 +11,10 @@ sulfur-amino-acid (cysteine/methionine) catabolism. It oxidises sulfite to sulfa
 passing electrons to cytochrome c.
 
 - EC 1.8.3.1; reaction sulfite + O2 + H2O = sulfate + H2O2
-  [file:human/SUOX/SUOX-uniprot.txt: "Reaction=sulfite + O2 + H2O = sulfate + H2O2"].
+  [source: file:human/SUOX/SUOX-uniprot.txt "Reaction=sulfite + O2 + H2O = sulfate + H2O2"].
 - Terminal step of sulfur amino acid degradation
-  [file:human/SUOX/SUOX-uniprot.txt: "Catalyzes the oxidation of sulfite to sulfate, the terminal"]
-  [file:human/SUOX/SUOX-uniprot.txt: "reaction in the oxidative degradation of sulfur-containing amino acids"].
+  [source: file:human/SUOX/SUOX-uniprot.txt "Catalyzes the oxidation of sulfite to sulfate, the terminal"]
+  [source: file:human/SUOX/SUOX-uniprot.txt "reaction in the oxidative degradation of sulfur-containing amino acids"].
 - Confirmed independently in the Kisker 1997 structure paper (chicken orthologue, but
   the paper explicitly frames the human enzyme and human deficiency):
   [PMID:9428520 "sulfite oxidase catalyzes the conversion of sulfite to sulfate, the terminal step in the oxidative degradation of cysteine and methionine"].
@@ -26,12 +26,12 @@ passing electrons to cytochrome c.
 ## Cofactors and domains (two-cofactor, homodimeric enzyme)
 
 - Heme b (cytochrome b5-type domain, res 82–161), bound non-covalently, 1 per subunit
-  [file:human/SUOX/SUOX-uniprot.txt: "Binds 1 heme b (iron(II)-protoporphyrin IX) group non-covalently"].
+  [source: file:human/SUOX/SUOX-uniprot.txt "Binds 1 heme b (iron(II)-protoporphyrin IX) group non-covalently"].
   Heme axial residues His118/His143 resolved in the 1.2 Å crystal structure of the human
-  cytochrome b5 domain (PDB 1MJ4) [file:human/SUOX/SUOX-uniprot.txt: "X-RAY CRYSTALLOGRAPHY (1.2 ANGSTROMS) OF 79-160 IN COMPLEX WITH HEME"].
+  cytochrome b5 domain (PDB 1MJ4) [source: file:human/SUOX/SUOX-uniprot.txt "X-RAY CRYSTALLOGRAPHY (1.2 ANGSTROMS) OF 79-160 IN COMPLEX WITH HEME"].
 - Molybdenum cofactor (Mo-molybdopterin, Mo-MPT), Moco domain (res 175–401), 1 per subunit
-  [file:human/SUOX/SUOX-uniprot.txt: "Binds 1 Mo-molybdopterin (Mo-MPT) cofactor per subunit"].
-- Homodimer [file:human/SUOX/SUOX-uniprot.txt: "Homodimer."] with a C-terminal
+  [source: file:human/SUOX/SUOX-uniprot.txt "Binds 1 Mo-molybdopterin (Mo-MPT) cofactor per subunit"].
+- Homodimer [source: file:human/SUOX/SUOX-uniprot.txt "Homodimer."] with a C-terminal
   dimerization region (res 402–538).
 - Domain architecture: N-terminal cytochrome b5 heme domain + central Moco/oxidoreductase
   domain + C-terminal dimerization (E-set/Ig) domain (InterPro IPR001199, IPR005066,
@@ -40,7 +40,7 @@ passing electrons to cytochrome c.
 ## Localization
 
 - **Mitochondrial intermembrane space** (IMS)
-  [file:human/SUOX/SUOX-uniprot.txt: "Mitochondrion intermembrane space"], imported via
+  [source: file:human/SUOX/SUOX-uniprot.txt "Mitochondrion intermembrane space"], imported via
   an N-terminal mitochondrial transit peptide (res 1–79).
 - GOA also carries an ISS `mitochondrial inner membrane` (GO:0005743) transferred from
   the chicken orthologue Q07116, and a Reactome TAS `mitochondrial matrix` (GO:0005759).
@@ -52,7 +52,7 @@ passing electrons to cytochrome c.
 ## Secondary / proposed activity: nitrite reductase
 
 - Under hypoxia/ischemia SUOX can run in reverse and reduce nitrite to nitric oxide (NO)
-  [file:human/SUOX/SUOX-uniprot.txt: "Can run in reverse direction and reduce nitrite to"].
+  [source: file:human/SUOX/SUOX-uniprot.txt "Can run in reverse direction and reduce nitrite to"].
 - Demonstrated electrochemically for human SUOX (HSO):
   [PMID:41337830 "The Mo-dependent enzyme human sulfite oxidase (HSO)"]
   [PMID:41337830 "HSO can act as an effective nitrite reductase with a KM"] (KM 3.5 mM, pH 7;
@@ -66,7 +66,7 @@ passing electrons to cytochrome c.
 - Isolated sulfite oxidase deficiency (ISOD; MIM:272300): autosomal recessive, severe
   neonatal encephalopathy, intractable seizures, ectopia lentis, early death; clinically
   overlaps molybdenum cofactor deficiency
-  [file:human/SUOX/SUOX-uniprot.txt: "Sulfite oxidase deficiency, isolated (ISOD)"].
+  [source: file:human/SUOX/SUOX-uniprot.txt "Sulfite oxidase deficiency, isolated (ISOD)"].
 - Many missense variants characterized (R160Q/Arg-217 numbering in precursor, etc.),
   several at the Mo/substrate site (Kisker 1997, PMID:9428520).
 

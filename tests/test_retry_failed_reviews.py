@@ -25,6 +25,7 @@ def run(**overrides):
         "status": "completed",
         "conclusion": "failure",
         "head_sha": "abc",
+        "head_branch": "feature",
         "run_attempt": 1,
         "pull_requests": [{"number": 7}],
         "created_at": (NOW - timedelta(hours=5)).isoformat(),
@@ -120,12 +121,24 @@ def test_missing_or_wrong_repository_metadata_fails_closed():
     assert reason(pull=pr(head=pr()["head"] | {"repo": None}))
 
 
+def open_pulls(numbers=range(1, 100)):
+    """A paginated open-PR listing; every fixture PR is open unless narrowed."""
+    return lambda path, *args: (
+        [{"number": number, "head": {"ref": "feature"}} for number in numbers]
+        if path.endswith("/pulls?state=open")
+        else []
+    )
+
+
 def harness(monkeypatch, rows=None, current=None, reviews=None, fresh=None):
     rows = rows or [run()]
     writes = []
     monkeypatch.setenv("GH_RETRY_TOKEN", "writer")
     monkeypatch.setattr(retry, "workflow_runs", lambda *args: list(rows))
-    monkeypatch.setattr(retry, "pages", lambda *args: reviews or [])
+    listing = open_pulls()
+    monkeypatch.setattr(
+        retry, "pages", lambda path, *args: listing(path) or reviews or []
+    )
 
     def read(path):
         if "/actions/runs/" in path:
@@ -184,7 +197,9 @@ def test_current_verdict_does_not_strand_failed_check(
 def test_recovery_does_not_depend_on_formal_review_lookup(monkeypatch):
     writes = harness(monkeypatch)
 
-    def unavailable(*args):
+    def unavailable(path, *args):
+        if path.endswith("/pulls?state=open"):
+            return [{"number": 7, "head": {"ref": "feature"}}]
         raise subprocess.CalledProcessError(1, ["gh", "api", "reviews"])
 
     monkeypatch.setattr(retry, "pages", unavailable)
@@ -239,8 +254,12 @@ def test_read_failure_does_not_retry(monkeypatch):
 
     monkeypatch.setattr(retry, "api", fail)
     rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    # One transient failure in a one-PR sweep is not an outage.
+    assert not writes and errors == 0
+    assert "warning; lookup failed (CalledProcessError)" in rows[0]
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False, specific_pr=7)
     assert not writes and errors == 1
-    assert "error" in rows[0]
+    assert rows[-1].startswith("PR lookups failed for 1 of 1 candidate PRs")
 
 
 @pytest.mark.parametrize("field,error", [("base", "AttributeError"), ("head", "TypeError")])
@@ -265,6 +284,7 @@ def test_null_pr_metadata_does_not_abort_other_prs(monkeypatch, field, error, re
 
     monkeypatch.setattr(retry, "api", read)
     rows, errors = retry.sweep("owner/repo", NOW, limit=1, dry_run=False)
+    # A malformed payload is a bug, not a transient read failure.
     assert errors == 1
     assert f"PR #8, run 10: error ({error}); no further action on this PR." in rows
     assert len(writes) == 1 and writes[0][0][2] == "20"
@@ -769,3 +789,163 @@ def test_execute_cli_uses_explicit_live_mode(monkeypatch):
     writes = harness(monkeypatch)
     assert retry.main(["--repo", "owner/repo", "--execute", "--min-delay-hours", "0"]) == 0
     assert len(writes) == 1
+
+
+# --- #9340: lookup failures are per-PR warnings, and lookups are bounded ---
+
+
+def failing_prs(monkeypatch, failing, stderr="gh: API rate limit exceeded (HTTP 403)"):
+    """Make every read of the given PR numbers fail as gh does."""
+    original = retry.api
+
+    def read(path):
+        if any(path.endswith(f"/pulls/{number}") for number in failing):
+            raise subprocess.CalledProcessError(1, ["gh", "api", path], stderr=stderr)
+        return original(path)
+
+    monkeypatch.setattr(retry, "api", read)
+
+
+def candidates(*numbers):
+    return [
+        run(
+            id=100 + number,
+            pull_requests=[{"number": number}],
+            updated_at=(NOW - timedelta(hours=2 + number)).isoformat(),
+        )
+        for number in numbers
+    ]
+
+
+def test_one_failed_pr_lookup_is_a_warning_and_others_are_retried(monkeypatch):
+    writes = harness(monkeypatch, rows=candidates(1, 2, 3))
+    failing_prs(monkeypatch, {2})
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    assert errors == 0
+    assert sorted(w[0][2] for w in writes) == ["101", "103"]
+    assert (
+        "PR #2, run 102: warning; lookup failed (CalledProcessError: gh - API rate "
+        "limit exceeded (HTTP 403)); skipped this sweep."
+    ) in rows
+
+
+def test_most_pr_lookups_failing_fails_the_job(monkeypatch):
+    writes = harness(monkeypatch, rows=candidates(1, 2, 3, 4))
+    failing_prs(monkeypatch, {1, 2, 3})
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    assert errors == 1
+    assert [w[0][2] for w in writes] == ["104"]
+    assert "PR lookups failed for 3 of 4 candidate PRs" in rows[-1]
+
+
+def test_specific_pr_lookup_failure_fails_the_job(monkeypatch):
+    harness(monkeypatch, rows=candidates(1, 2))
+    failing_prs(monkeypatch, {2})
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False, specific_pr=2)
+    assert errors == 1
+
+
+def test_closed_prs_are_dropped_without_per_pr_reads(monkeypatch):
+    writes = harness(monkeypatch, rows=candidates(1, 2, 3))
+    listing = open_pulls([3])
+    monkeypatch.setattr(retry, "pages", lambda path, *args: listing(path))
+    reads = []
+    original = retry.api
+
+    def read(path):
+        reads.append(path)
+        return original(path)
+
+    monkeypatch.setattr(retry, "api", read)
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    assert errors == 0
+    assert [w[0][2] for w in writes] == ["103"]
+    assert not any(p.endswith(("/pulls/1", "/pulls/2", "/runs/101", "/runs/102")) for p in reads)
+    assert "Failed review runs of PRs that are no longer open, not retried: 2." in rows
+
+
+def test_comment_run_with_run_name_resolves_without_jobs_or_logs(monkeypatch):
+    def unexpected(*args, **kwargs):
+        pytest.fail("jobs or logs were read for a comment run with a trusted run-name")
+
+    monkeypatch.setattr(retry, "pages", unexpected)
+    monkeypatch.setattr(retry, "gh", unexpected)
+    comment = run(
+        event="issue_comment",
+        pull_requests=[],
+        display_title="Review PR #8891",
+        created_at="2026-12-19T05:23:24+00:00",
+    )
+    assert retry.run_pr(comment, "o/r") == 8891
+
+
+def test_comment_run_before_run_name_still_reads_logs(monkeypatch):
+    calls = []
+    monkeypatch.setattr(
+        retry, "pages",
+        lambda *args: [{"id": 99, "name": "claude-review", "status": "completed"}],
+    )
+
+    def log(*args):
+        calls.append(args)
+        return "2026-09-06T12:00:00Z   PR_NUMBER: 2804"
+
+    monkeypatch.setattr(retry, "gh", log)
+    comment = run(
+        event="issue_comment",
+        pull_requests=[],
+        display_title="Review PR #999",
+        created_at="2026-09-27T12:00:00+00:00",
+    )
+    assert retry.run_pr(comment, "o/r") == 2804
+    # gh >= 2.101 exits 1 on job logs (ANSI colour) without this flag.
+    assert calls == [("api", "--allow-escape-sequences", "repos/o/r/actions/jobs/99/logs")]
+
+
+def test_describe_keeps_both_ends_of_long_stderr():
+    stderr = "gh: https://api.github.com/" + "x" * 400 + " (HTTP 403) rate limit"
+    text = retry.describe(subprocess.CalledProcessError(1, ["gh"], stderr=stderr))
+    assert text.startswith("CalledProcessError: gh - https://api.github.com/")
+    assert text.endswith("(HTTP 403) rate limit")
+    assert len(text) < 240 and "\n" not in text
+
+
+def test_stderr_cannot_reroute_a_warning_row():
+    row = (
+        "PR #2, run 102: warning; lookup failed (CalledProcessError: x - "
+        "retried failed jobs); skipped this sweep."
+    )
+    assert retry.row_group(row) == "Warnings"
+    summary = retry.render_summary("owner/repo", [row], False, 5)
+    assert "### Warnings (1)" in summary
+    assert "Live run: 0 rerun requests accepted" in summary
+
+
+def test_main_exits_zero_and_annotates_isolated_lookup_warning(monkeypatch, capsys):
+    row = "PR #2, run 102: warning; lookup failed (CalledProcessError); skipped this sweep."
+    monkeypatch.setattr(retry, "sweep", lambda *args: ([row], 0))
+    assert retry.main(["--repo", "owner/repo"]) == 0
+    assert f"::warning title=retry-reviews::{row}" in capsys.readouterr().out
+
+
+def test_finished_pr_runs_on_closed_branches_are_not_resolved(monkeypatch):
+    writes = harness(monkeypatch)
+    merged = run(id=40, pull_requests=[], head_branch="merged-branch")
+    active = run(
+        id=41, pull_requests=[], head_branch="merged-branch", status="queued", conclusion=None
+    )
+    resolved = []
+    monkeypatch.setattr(retry, "workflow_runs", lambda *args: [run(), merged, active])
+    original = retry.resolve_run
+    monkeypatch.setattr(
+        retry, "resolve_run", lambda r, repo: resolved.append(r["id"]) or original(r, repo)
+    )
+    monkeypatch.setattr(retry, "run_pr", lambda r, repo: 7 if r["id"] == 20 else None)
+    monkeypatch.setattr(
+        retry, "unassociated_active_disposition", lambda *args: (True, "Run 41: ignored.")
+    )
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    # The finished run is dropped unread; an active one is still checked.
+    assert sorted(resolved) == [20, 41]
+    assert "Finished review runs on branches with no open PR, not resolved: 1." in rows
+    assert errors == 0 and len(writes) == 1

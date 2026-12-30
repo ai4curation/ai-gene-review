@@ -52,3 +52,13 @@ The six bacterial succinyl-CoA synthetase reviews (PSEAE, PSEPK and ECOLI sucC a
 - A duplicated UniProt entry in references was deleted.
 - Seed assessment above: the verdicts on this gene's two seed rows stand. The statement that the term suits the whole SCS-beta clade is superseded by the family review, interpro/panther/PTHR11815/PTHR11815-review.yaml, which sets GO:0042709 and GO:0004775 at PTN000212531 to NEEDS_PRUNING for another leaf (Aquifex aeolicus O67330, a citryl-CoA synthetase subunit ortholog). That does not concern P53593.
 - Not done here: the family reviews and modules/tca_cycle.yaml do not yet cite this review; that is outside this change.
+
+
+## 2026-12-14 PANTHER 19.0 IBA phylogenetic audit
+
+- Generated `sucC-phylo.yaml` (`PTHR11815:SF10`, leaf `PTN002273944`, 388 aa; `S20` at `PANTHER:PTHR11815#nucleotide_base_position_20`).
+- Audited all 5 GOA `IBA` rows and aligned `propagation_review` with `interpro/panther/PTHR11815/PTHR11815-review.yaml`:
+  - `GO:0004775` (`succinate-CoA ligase (ADP-forming) activity`, `PTN000212531` LUCA root, 4 steps, path length 0.808) and `GO:0042709` (`succinate-CoA ligase complex`, `PTN000212531`): `ACCEPT` (`NO_FAILURE_CORE`), both self-seeded by *P. aeruginosa* `SucC` (`UniProtKB:P53593`, `SUPPORTS_TRANSFER`, `PMID:10671455`) alongside 1:1 Gammaproteobacteria ortholog *E. coli* `SucC` (`UniProtKB:P0A836`, 76.8% identity over 384 columns) and eukaryotic beta subunits.
+  - `GO:0005829` (`cytosol`, `PTN000212645` Eubacteria speciation node, 3 steps, path length 0.649): `ACCEPT` (`NO_FAILURE_CORE`), sole seed 1:1 ortholog *E. coli* `SucC` (`UniProtKB:P0A836`, 76.8% identity).
+  - `GO:0006099` (`tricarboxylic acid cycle`, `PTN000212531`): `ACCEPT` (`NO_FAILURE_CORE`), nearest seed 1:1 ortholog *E. coli* `SucC` (`UniProtKB:P0A836`, 76.8% identity).
+  - `GO:0006104` (`succinyl-CoA metabolic process`, `PTN000212531`): `ACCEPT` (`NO_FAILURE_CORE`), seeded by 4 eukaryotic orthologs in `PTN000212530` (nearest tomato `SUCB` `UniProtKB:Q84LB6`, 47.0% identity over 383 columns).

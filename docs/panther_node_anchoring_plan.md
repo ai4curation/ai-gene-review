@@ -81,6 +81,8 @@ an unversioned cache. Once PAINT moved to 20, a family review could have combine
 First run (2026-11-15): "PANTHER 20.0 family classifications are published; PAINT
 and the tree API may not serve it yet". No stale pins.
 
+After PANTHER 20.0 (2026-12-15) the live API serves 20, and `archive.pantherdb.org` serves 19. `PANTHER_API_ROOT` (in `etl/panther_families.py`) points the tree API and the version probe at the archive host until the bump; point it back at `LIVE_API_ROOT` in item 2.1. Nine standalone scripts that cannot import the constant carry the archive host and the comment `keep in step with ai_gene_review.etl.panther_families.PANTHER_API_ROOT` (`git grep -l` that phrase): `scripts/fetch_family_msa.py`, `interpro/panther/tree_check.py`, `interpro/panther/clade_leaves.py`, and in `projects/`: `PSEUDOCAP/panther_tree.py`, `TREEGRAFTER/trace_graft_paths.py`, `EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.py`, `BGEEDB_EXPRESSION/scripts/paralogs.py`, `CONSERVED_FUNCTION_RECOVERY/f_type_atp_synthase/{node_placement,mito_synthesis_node}.py`. `tests/test_panther_api_root.py` fails until they follow the constant. Per-family and per-module-audit scripts are historical records and keep the host they ran against. PAINT's `20.0/2026-12-15/` folder is interim (a TreeGrafter file forwarded from 19.0, no `IBD.gaf`), and `check-panther-release` says so. The PAINT-19 state of the gene reviews' IBA rows is tagged `panther19-baseline` (#9360).
+
 ## Phase 1: prefer PTNs for new claims
 
 Modules can cite PTNs today only through `FamilyDescriptor.ancestral_nodes`. That
@@ -93,7 +95,7 @@ occurrences under `modules/`): 1,771 SF, 1,567 family, 1,231 PTN.
 | Item | Change | Status |
 |---|---|---|
 | 1.1 | Guidance: one line in the PANTHER section of `CLAUDE.md`. | Done |
-| 1.2 | `clade_nodes` slot on `FamilyDescriptor`, meaning "the clade rooted at this PTN", with no claim that a function arose there. Validated against the release-matched tree: the node is in the declared family and the representative members are below it. No IBD needed. | Deferred until a module needs it |
+| 1.2 | `clade_nodes` slot on `FamilyDescriptor`, meaning "the clade rooted at this PTN", with no claim that a function arose there. Validated against the release-matched tree: the node is in the declared family and the representative members are below it. No IBD needed. | Done (2026-12-24): `CladeNodeDescriptor`, checked by `validation/module_clade_nodes.py`; first used in `modules/bacterial_flagellar_assembly_export.yaml`. The PANTHER API already serves release 20, so with the pin at 19 the tree is refused and the check only warns until Phase 2. |
 | 1.3 | Tool mapping each SF to the PTN at its root. | Deferred; only needed if anchors are converted |
 
 If 1.3 is ever needed after the switch, the version 19 mapping can be rebuilt from

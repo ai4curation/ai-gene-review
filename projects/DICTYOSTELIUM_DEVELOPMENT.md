@@ -366,4 +366,4 @@ Ras/Rap members, dhk/grl family members, ecm/cot paralogs, statB/statD.
 
 Seed the literature at review time; canonical entry points include the
 *Dictyostelium* developmental cell-signaling reviews and dictyBase gene pages.
-Record provenance per gene as `[PMID:xxxx "supporting text"]` in the gene notes.
+Record provenance per gene as `[source: PMID:xxxx "supporting text"]` in the gene notes.

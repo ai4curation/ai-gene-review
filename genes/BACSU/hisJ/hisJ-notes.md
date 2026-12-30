@@ -26,3 +26,7 @@ biosynthesis); loss of the gene removes detectable HolPase activity from extract
 significant backup enzyme under the conditions tested. The cached abstract does not report kinetics,
 metal requirements or localization. No GO cellular-component annotation exists; the enzyme is
 presumably cytosolic, but no direct evidence was found, so no NEW CC row was proposed.
+
+## 2026-12-15 PANTHER 19.0 IBA Phylogenetic Context Audit
+- Generated `hisJ-phylo.yaml` (`PANTHER:PTHR21039`, 28 leaves across 27 species in single subfamily `PTHR21039:SF0`; `hisJ` / `UniProtKB:O34411` at leaf `PTN000471377`, 5 steps below LUCA family root `PTN000471366` across 0 duplications, path length 2.68).
+- Added structured `propagation_review` (`NO_FAILURE_CORE`) and verbatim `hisJ-phylo.yaml` quotes (cross-referencing `interpro/panther/PTHR21039/PTHR21039-review.yaml`) on both GOA `IBA` rows (`GO:0000105` `L-histidine biosynthetic process` and `GO:0004401` `histidinol-phosphatase activity`, each seeded by single 1:1 yeast ortholog `SGD:S000001921` `HIS2` at `PTN000471370`, 10 steps below LUCA root, 22% identity over 249 aligned columns spanning 93% of `hisJ`), and upgraded `GO:0000105` (`IEA`) `supported_by` from `DR:InterPro` to `CC:PATHWAY`.

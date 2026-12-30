@@ -53,3 +53,7 @@
 - Motility suppression, cardiac progenitor differentiation, and mouse injury/development phenotypes are important bounded outputs, not additional receptor molecular activities.
 - RAMP1/2/3 are high-throughput interaction candidates. Functional consequences and endogenous human complexes remain open questions.
 - No reviewed isoform-specific function or experimentally reconciled functional variant was found; historical nucleotide-receptor names and sequence conflicts should not be overinterpreted.
+
+## Rho-dependent processes
+
+The review records neurite retraction, cell aggregation and cadherin-dependent adhesion in rat B103 cells expressing LPAR4 (PMID:17172642), and stress fiber formation in a receptor-expression assay (PMID:17166850). Withdrawing the GO:0035025 proposal leaves these results in the cited findings. Assigning any one of them as the physiological output of endogenous human LPAR4 would require evidence in the corresponding human cell context.

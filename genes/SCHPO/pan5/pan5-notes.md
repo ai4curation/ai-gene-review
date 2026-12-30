@@ -4,7 +4,7 @@ Role: ketopantoate reductase PanE (EC 1.1.1.169); module `coenzyme_a_biosynthesi
 Fetch: `just fetch-gene SCHPO pan5` FAILED (no UniProt gene name: "PomBase; SPBPB2B2.09c; -."); refetched with `-u Q9HDU6`.
 
 ## Evidence
-- [UniProt:Q9HDU6 "FUNCTION: Catalyzes the NADPH-dependent reduction of ketopantoate into"] (by similarity). No S. pombe experimental data on activity.
+- [source: file:SCHPO/pan5/pan5-uniprot.txt "FUNCTION: Catalyzes the NADPH-dependent reduction of ketopantoate into"] (by similarity). No S. pombe experimental data on activity.
 - S. pombe ORFeome: cytosol and nucleus (HDA, PMID:16823372). No transit peptide.
 - S. cerevisiae PAN5 deletion still prototrophic [PMID:19266201 "loss of PAN5 (related to panE from E. coli) still allows prototrophic growth"].
 

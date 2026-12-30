@@ -1,6 +1,6 @@
 """Tests for checks on what kind of UniProt statement a supporting_text quotes.
 
-Run against real UniProt flat files in the repository: P. putida serA (an
+Run against frozen copies of real UniProt flat files: P. putida serA (an
 unreviewed entry whose name, function, pathway and keywords are ARBA-assigned),
 M. extorquens serA (GO cross-references from ARBA and InterPro), P. putida gyrA
 (function from a curated HAMAP rule, which is not flagged), mouse Abi2 (curated by-similarity and
@@ -16,6 +16,7 @@ import pytest
 import yaml
 
 from ai_gene_review.validation import ValidationSeverity, validate_gene_review
+from ai_gene_review.validation.validation_report import ValidationReport
 from ai_gene_review.validation.uniprot_quote_source import (
     UNVETTED_CHECK,
     _part_variants,
@@ -25,11 +26,16 @@ from ai_gene_review.validation.uniprot_quote_source import (
     DR_FAMILY_CHECK,
     DR_GO_CHECK,
     FIELD_CHECK,
-    PROJECT_ROOT,
+    LABEL_ONLY_CHECK,
+    label_only_support_findings,
     locate_quote,
     parse_uniprot_statements,
     quote_source_findings,
+    validate_uniprot_quote_sources,
 )
+from tests.frozen_repo import FROZEN_REPO
+
+pytestmark = pytest.mark.usefixtures("frozen_local_sources")
 
 SERA_PSEPK = "file:PSEPK/serA/serA-uniprot.txt"
 SERA_METEA = "file:METEA/serA/serA-uniprot.txt"
@@ -46,7 +52,7 @@ STK36 = "file:human/STK36/STK36-uniprot.txt"
 
 
 def _path(reference_id: str) -> Path:
-    return PROJECT_ROOT / "genes" / reference_id.split(":", 1)[1]
+    return FROZEN_REPO / "genes" / reference_id.split(":", 1)[1]
 
 
 @pytest.mark.parametrize(
@@ -122,6 +128,28 @@ def test_ambiguous_quote_is_flagged_only_if_every_occurrence_is():
     assert not restating
 
     assert locate_quote("text that is not in the record at all", _path(TP53)) == []
+
+
+@pytest.mark.parametrize("quote,expected", [
+    # the EC number is also in the CATALYTIC ACTIVITY comments, where it says no more
+    ("EC=1.1.1.95", [FIELD_CHECK]),
+    ("EC=1.1.1.95;", [FIELD_CHECK]),
+    ("1.1.1.95", [FIELD_CHECK]),
+    ("RecName: Full=D-3-phosphoglycerate dehydrogenase ... EC=1.1.1.95", [FIELD_CHECK]),
+    # the reaction with that EC number is a curated statement, not a name
+    ("Reaction=(2R)-3-phosphoglycerate + NAD(+) = 3-phosphooxypyruvate + NADH + H(+)", []),
+    # words from a name that are not the whole name are judged by where they occur
+    ("dehydrogenase", []),
+])
+def test_name_or_ec_number_is_a_label_wherever_else_it_occurs(quote, expected):
+    found = quote_source_findings(_review([{"reference_id": SERA_METEA, "supporting_text": quote}]))
+    assert [f.check_type for f in found if f.check_type == FIELD_CHECK] == expected
+
+
+def test_ec_number_also_in_a_comment_does_not_support_a_claim_alone():
+    ec = {"reference_id": SERA_METEA, "supporting_text": "EC=1.1.1.95"}
+    assert _label_only(_review([ec])) == ["core_functions[0].supported_by"]
+    assert _label_only(_review([ec, PAPER])) == []
 
 
 def test_feature_evidence_is_read_from_evidence_qualifier():
@@ -445,14 +473,137 @@ def test_dr_go_quote_is_an_error_whatever_it_supports():
     assert [f.check_type for f in quote_source_findings(data)] == [DR_GO_CHECK]
 
 
-def test_baselined_dr_go_quote_is_a_warning():
-    """DR GO quotes that predate the check are listed in the local-quote baseline and only warn.
+# --- label-only support: a claim whose every supporting quote is a label or prediction ---
 
-    If CASP5's DR GO quotes are fixed and pruned, pin another listed review.
-    """
-    review = PROJECT_ROOT / "genes" / "POPTR" / "CASP5" / "CASP5-ai-review.yaml"
-    report = validate_gene_review(review, check_goa=False, check_supporting_text=False)
-    issues = [i for i in report.issues if i.check_type == DR_GO_CHECK]
-    assert issues, f"{review} no longer quotes a DR GO line; pin another baselined review"
-    assert {i.severity for i in issues} == {ValidationSeverity.WARNING.value}
-    assert all("known failure" in i.message for i in issues)
+SERA_NAME = {"reference_id": SERA_PSEPK, "supporting_text": "RecName: Full=D-3-phosphoglycerate dehydrogenase"}
+TP53_FUNCTION = {"reference_id": TP53, "supporting_text": "Multifunctional transcription factor that induces cell cycle"}
+PAPER = {"reference_id": "PMID:1", "supporting_text": "an experiment on this protein"}
+
+
+def _row(supported_by: list, evidence_type: str = "IEA", action: str = "ACCEPT") -> dict:
+    return {
+        "term": {"id": "GO:0004617", "label": "phosphoglycerate dehydrogenase activity"},
+        "evidence_type": evidence_type,
+        "review": {"summary": "x", "action": action, "reason": "x", "supported_by": supported_by},
+    }
+
+
+@pytest.fixture
+def dr_go_report(tmp_path):
+    gene_dir = tmp_path / "genes" / "human" / "TEST"
+    gene_dir.mkdir(parents=True)
+    reference = "file:human/TEST/TEST-uniprot.txt"
+    quote = "DR   GO; GO:0004617; F:phosphoglycerate dehydrogenase activity; IEA:InterPro."
+    (gene_dir / "TEST-uniprot.txt").write_text(quote + "\n")
+
+    review = gene_dir / "TEST-ai-review.yaml"
+    data = _review([])
+    data["existing_annotations"] = [_row([{"reference_id": reference, "supporting_text": quote}])]
+    review.write_text(yaml.safe_dump(data))
+
+    report = ValidationReport(file_path=review, is_valid=True)
+    validate_uniprot_quote_sources(
+        yaml.safe_load(review.read_text()), report, project_root=tmp_path
+    )
+    return report
+
+
+def test_dr_go_quote_is_an_error(dr_go_report):
+    issues = [i for i in dr_go_report.issues if i.check_type == DR_GO_CHECK]
+    assert [i.severity for i in issues] == [ValidationSeverity.ERROR.value]
+
+
+def _label_only(data: dict) -> list:
+    return label_only_support_findings(data, quote_source_findings(data))
+
+
+@pytest.mark.parametrize("supported_by,expected", [
+    # every item is a label or an unvetted prediction: the claim rests on nothing
+    ([SERA_NAME], ["existing_annotations[0].review.supported_by"]),
+    ([SERA_NAME, {"reference_id": TP53, "supporting_text": TP53_DR_GO_SUBCELL}],
+     ["existing_annotations[0].review.supported_by"]),
+    # one real item is enough; the flagged item stays a warning
+    ([SERA_NAME, PAPER], []),
+    ([SERA_NAME, TP53_FUNCTION], []),
+    # nothing cited at all is a different question
+    ([], []),
+])
+def test_label_only_annotation_row(supported_by, expected):
+    data = _review([])
+    data["existing_annotations"] = [_row(supported_by)]
+    assert _label_only(data) == expected
+
+
+@pytest.mark.parametrize("action", ["ACCEPT", "KEEP_AS_NON_CORE", "MARK_AS_OVER_ANNOTATED", "REMOVE", "UNDECIDED", "NEW"])
+def test_label_only_applies_whatever_the_action(action):
+    data = _review([])
+    data["existing_annotations"] = [_row([SERA_NAME], action=action)]
+    assert _label_only(data) == ["existing_annotations[0].review.supported_by"]
+
+
+def test_label_only_exempts_nd_rows():
+    """An ND row cites the literature search, which the ND policy checks separately."""
+    data = _review([])
+    data["existing_annotations"] = [_row([SERA_NAME], evidence_type="ND")]
+    assert _label_only(data) == []
+
+
+def test_label_only_core_function():
+    assert _label_only(_review([SERA_NAME])) == ["core_functions[0].supported_by"]
+    assert _label_only(_review([SERA_NAME, PAPER])) == []
+
+
+def test_label_only_ignores_reference_findings():
+    data = _review([])
+    data["references"] = [{"id": SERA_PSEPK, "title": "x", "findings": [
+        {"statement": "x", "supporting_text": SERA_NAME["supporting_text"]}]}]
+    assert _label_only(data) == []
+
+
+def test_label_only_support_is_an_error(tmp_path):
+    data = _review([])
+    data["existing_annotations"] = [_row([SERA_NAME]), _row([SERA_NAME, PAPER])]
+    path = tmp_path / "TEST-ai-review.yaml"
+    path.write_text(yaml.safe_dump(data, sort_keys=False))
+    report = validate_gene_review(path, check_best_practices=True, check_goa=False, check_supporting_text=False)
+    errors = [i for i in report.issues if i.check_type == LABEL_ONLY_CHECK]
+    assert [(i.path, i.severity) for i in errors] == [
+        ("existing_annotations[0].review.supported_by", ValidationSeverity.ERROR.value)]
+    assert not report.is_valid
+    # the per-quote warnings are unchanged
+    assert any(i.check_type == FIELD_CHECK and i.severity == ValidationSeverity.WARNING.value
+               for i in report.issues)
+
+
+@pytest.mark.parametrize("action,expected", [
+    # protein existence cannot support accepting a function: alone, it is no evidence
+    ("ACCEPT", ["existing_annotations[0].review.supported_by"]),
+    ("NEW", ["existing_annotations[0].review.supported_by"]),
+    # arguing that an annotation rests on prediction is a fair use of PE
+    ("MARK_AS_OVER_ANNOTATED", []),
+    ("KEEP_AS_NON_CORE", []),
+])
+def test_label_only_counts_protein_existence_where_it_supports_acceptance(action, expected):
+    assert _label_only(_annotation(action)) == expected
+
+
+def test_label_only_protein_existence_core_function():
+    data = _review([{"reference_id": FBL22, "supporting_text": "PE   4: Predicted;"}])
+    assert _label_only(data) == ["core_functions[0].supported_by"]
+
+
+def test_label_only_ignores_source_defect_support():
+    """In a WRONG_WITH_FROM defect the donor's name and species are the evidence."""
+    data = _review([])
+    row = _row([PAPER], action="MARK_AS_OVER_ANNOTATED")
+    row["review"]["source_defects"] = [{"defect_type": "WRONG_WITH_FROM", "supported_by": [SERA_NAME]}]
+    data["existing_annotations"] = [row]
+    assert FIELD_CHECK in [f.check_type for f in quote_source_findings(data)]
+    assert _label_only(data) == []
+
+
+def test_claim_with_only_a_label_is_an_error(dr_go_report):
+    by_check = {i.check_type: i for i in dr_go_report.issues}
+    assert by_check[LABEL_ONLY_CHECK].severity == ValidationSeverity.ERROR.value
+    assert by_check[LABEL_ONLY_CHECK].path == "existing_annotations[0].review.supported_by"
+    assert not dr_go_report.is_valid

@@ -131,6 +131,32 @@ is too rare to fill from the main window.
   candidate genes with the normal review workflow, then builds from those
   reviews.
 
+Either mode can add `positive_controls`: fixed protein and term pairs, each
+with a baseline experimental row for the term or a descendant, which become
+targets with `control: true` and `source: BASELINE_CONTROL`. They are known at
+baseline by design, so the novelty check reports them as INFO, and they are not
+subject to `target_filters` or `size`. Pair each NOT target on a pseudoenzyme
+with an active family member (`paired_with`), so that a predictor that answers
+no to every catalytic claim scores badly on the controls, while one that copies
+the family activity scores badly on the NOT targets. `paired_with` must name a
+protein with an item, and a new control item takes that item's split. The novelty
+check verifies a control the other way round (FAIL if it is *not* known at
+baseline), and `date_window` and `reference_recency` report controls as INFO
+(`reference_recency` still states the date against each cutoff). A control's
+evidence row is the strongest available: direct assays (EXP, IDA, HDA) first,
+then mutant-phenotype and expression inferences (IMP, IGI, IEP and their
+high-throughput forms), which do not isolate the activity, then IPI, TAS and
+NAS, and IC last, so a control rests on a direct assay where one exists. Give each control a
+`description` naming the pair and any substitution, since it is the only
+rationale that survives in the built benchmark.
+Controls are scored as ordinary targets, so read scores per `target.control`
+(add it to `stratify_by`, or define a stratum) rather than as one headline
+number. Treat NOT targets that `opposite_polarity_current` WARNs on the same
+way: a yes there agrees with a curated experiment that the source review may
+have left standing, so report the NOT-target score with and without them. Duplicate entries are added once, `excluded_terms` does not apply to
+controls, and a control's `supporting_references` span the term and its
+descendants.
+
 Both modes pin each item's UniProt sequence and sequence version, record
 PubMed publication dates, attach the review action when the gene has a review,
 measure and grade every target (see Prior-knowledge measures), and draw decoys.
@@ -146,6 +172,7 @@ review-derived benchmark is held to the same tests as a drawn one.
 | `novelty` | no baseline experimental row for the term, a descendant, or an alt_id or obsolete id the current ontology maps onto them; for NOT targets, no baseline NOT row to the term or an ancestor (FAIL) |
 | `present_in_current` | the row is in the current release (FAIL for GOA targets) |
 | `date_window` | the GAF date is on or after the cutoff (WARN only; see below) |
+| `opposite_polarity_current` | for a NOT target, positive rows for the term or a descendant in the current release: WARN when any is experimental (a yes then agrees with a curated experiment), INFO when all are predictions |
 | `prior_prediction` | the term or a descendant was predicted on the protein at baseline (IBA/PAN-GO, IEA, ISS, ...) |
 | `homolog_leakage` | the `homolog` measure: the term or a descendant was experimentally annotated at baseline on a same-subfamily PANTHER homolog in any species read (WARN), only elsewhere in the family (INFO), on no member checked (PASS), or nothing could be checked (INFO) |
 | `near_duplicate` | the closest baseline experimental term in the same aspect has Lin similarity at or above the threshold (IC from baseline annotation frequencies; INFO when there is no baseline term to compare) |
@@ -356,7 +383,9 @@ under `probes/`; `just validate-benchmarks` checks them as `ProbeSet`.
   current UniProt (release recorded), not from the baseline date.
 - A decoy is a term the protein is not annotated to, not one it is known to
   lack, so a yes on a decoy is not necessarily wrong.
-- `min_reference_date` and `reference_recency` use the PubMed record date. A
+- `min_reference_date` and `reference_recency` use the PubMed publication date,
+  the earlier of `sortpubdate` and `epubdate`: `sortpubdate` follows the issue
+  date, which for an article online ahead of print can be months later. A
   preprint, accepted manuscript or author copy may have been readable, and in a
   model's training data, a year earlier. A preprint-date lookup would tighten
   both.

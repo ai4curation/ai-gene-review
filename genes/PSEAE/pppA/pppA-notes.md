@@ -34,3 +34,9 @@ PppA; it is appropriate for PppA as well.
 - GO:0046872 IEA: MODIFY to GO:0030145 manganese ion binding (structure).
 - GO:0050709 IMP: ACCEPT; no T6SS-specific regulation term exists.
 - ppkA (partner kinase) is reviewed in a later batch; check consistency there.
+
+
+## 2026-12-13 IBA propagation audit (Batch L)
+- Generated `pppA-phylo.yaml` (PANTHER 19.0, `PTHR13832`, LUCA root `PTN000352745`, 1,991 leaves).
+- Replaced the `DR:InterPro`-only UniProt quote on `GO:0004722` `IEA` with `FT:DOMAIN` (`PROSITE:PS51746` PPM-type phosphatase domain 8–241) and [PMID:31208722].
+- Reclassified `GO:0007165` (`signal transduction`, `IBA`) from `ACCEPT` to `KEEP_AS_NON_CORE` (`NO_FAILURE_NON_CORE`): all 10 experimental seeds sit in the eukaryotic PP2C duplication clade `PTN000352744` (nearest seed mouse `Ppm1l` `MGI:2139740` at tree distance 3.804, 24.4% identity) with zero bacterial seeds; while PppA genuinely terminates the transmembrane PpkA–Fha1 threonine-phosphorylation switch [PMID:17558395], `GO:0050709` (`negative regulation of protein secretion`) is its core physiological process.

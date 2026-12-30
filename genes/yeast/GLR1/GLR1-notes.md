@@ -1,6 +1,6 @@
 # GLR1 notes (YPL091W, P41921)
 
-- Glutathione reductase EC 1.8.1.7, FAD, homodimer [UniProt:P41921 "Reaction=2 glutathione + NADP(+) = glutathione disulfide + NADPH +"]; two isoforms by alternative initiation [UniProt:P41921 "Event=Alternative initiation; Named isoforms=2;"].
+- Glutathione reductase EC 1.8.1.7, FAD, homodimer [source: file:yeast/GLR1/GLR1-uniprot.txt "Reaction=2 glutathione + NADP(+) = glutathione disulfide + NADPH +"]; two isoforms by alternative initiation [source: file:yeast/GLR1/GLR1-uniprot.txt "Event=Alternative initiation; Named isoforms=2;"].
 - Cloning: [PMID:7737505 "Yeast cells transformed with a multicopy plasmid containing the genomic clone overproduced GR activity sixfold."]
 - Cytosolic redox: [PMID:23242256 "we identify Trx2 and Grx2 as efficient backup systems to glutathione reductase for cytosolic GSSG reduction."]
 - Stationary phase / Yap1: [PMID:8951820 "a yeast strain deleted for GLR1, encoding glutathione reductase, shows an elevated sensitivity to H2O2 challenge during stationary phase."]

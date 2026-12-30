@@ -24,7 +24,7 @@ energy-sensing scaffold function.
 The positive regulation of cold-induced thermogenesis rows trace to mouse AMPK
 beta-1/beta-2 adipocyte knockouts. The phenotype is real: deleting both beta
 subunits in adipocytes produced cold intolerance and a brown-adipose defect
-[PMID:27411013, "found that iβ1β2AKO mice\nwere cold intolerant and resistant to β-adrenergic activation of BAT and beiging"].
+[source: PMID:27411013 "found that iβ1β2AKO mice were cold intolerant and resistant to β-adrenergic activation of BAT and beiging"].
 This is a tissue-level role of beta-containing AMPK complexes rather than a
 separate core molecular function of PRKAB1.
 

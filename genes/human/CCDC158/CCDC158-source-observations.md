@@ -1,0 +1,45 @@
+# CCDC158 source records
+
+UniProt location mappings from GO external2go, uniprotkb_sl2go (https://current.geneontology.org/ontology/external2go/uniprotkb_sl2go), retrieved 2026-12-26.
+
+UniProtKB-SubCell:SL-0070 Clathrin-coated vesicle > GO:clathrin-coated vesicle ; GO:0030136
+
+UniProtKB-SubCell:SL-0094 Early endosome > GO:early endosome ; GO:0005769
+
+PANTHER 19.0 has 19 reference leaves under the Deuterostomia root PTN002295787.
+
+| Leaf | Reference gene and accession | Subfamily |
+| --- | --- | --- |
+| PTN002490867 | HUMAN / HGNC=26374 / UniProtKB=Q5M9N0 | PTHR47615:SF1 |
+| PTN000993746 | PANTR / Ensembl=ENSPTRG00000016189.7 / UniProtKB=H2QPQ9 | PTHR47615:SF1 |
+| PTN002889777 | GORGO / Ensembl=ENSGGOG00000007500.3 / UniProtKB=G3QX21 | PTHR47615:SF1 |
+| PTN002889778 | MACMU / Ensembl=ENSMMUG00000020916.4 / UniProtKB=F7H4V6 | PTHR47615:SF1 |
+| PTN002889780 | MOUSE / MGI=MGI=2444555 / UniProtKB=Q8CDI6 | PTHR47615:SF1 |
+| PTN002889781 | RAT / RGD=1308523 / UniProtKB=D3ZHH5 | PTHR47615:SF1 |
+| PTN001407296 | BOVIN / Ensembl=ENSBTAG00000012157.5 / UniProtKB=E1BI42 | PTHR47615:SF1 |
+| PTN001407297 | PIG / Ensembl=ENSSSCG00000008983.5 / UniProtKB=F1RYS8 | PTHR47615:SF1 |
+| PTN002889782 | HORSE / Ensembl=ENSECAG00000019478.4 / UniProtKB=F7DF27 | PTHR47615:SF1 |
+| PTN008239136 | FELCA / Ensembl=ENSFCAG00000042711.2 / UniProtKB=A0A2I2UDY5 | PTHR47615:SF1 |
+| PTN001407299 | CANLF / Ensembl=ENSCAFG00845030219.1 / UniProtKB=A0A8I3Q8Z0 | PTHR47615:SF1 |
+| PTN002935162 | MONDO / Ensembl=ENSMODG00000019307.4 / UniProtKB=F7BDU1 | PTHR47615:SF1 |
+| PTN002935165 | ORNAN / Ensembl=ENSOANG00000003480.3 / UniProtKB=A0A6I8P9A7 | PTHR47615:SF1 |
+| PTN009211383 | XENLA / Gene=LOC108711175 / UniProtKB=A0A1L8HVD0 | PTHR47615:SF1 |
+| PTN002844460 | LEPOC / Ensembl=ENSLOCG00000003834.1 / UniProtKB=W5M891 | PTHR47615:SF1 |
+| PTN001774276 | CIOIN / Ensembl=ENSCING00000010545.3 / UniProtKB=F6VP69 | PTHR47615:SF1 |
+| PTN009211384 | BRAFL / Gene=LOC118419473 / UniProtKB=A0A9J7LFZ7 | PTHR47615:SF1 |
+| PTN008718278 | STRPU / EnsemblGenome=LOC105440229 / UniProtKB=A0A7M7NKY9 | PTHR47615:SF1 |
+| PTN008718279 | STRPU / EnsemblGenome=LOC592956 / UniProtKB=A0A7M7HHT6 | PTHR47615:SF1 |
+
+## Reviewed mouse entry
+
+UniProtKB:Q8CDI6, retrieved 2026-12-26. The FUNCTION, SUBUNIT and SUBCELLULAR LOCATION comments all cite human Q5M9N0 by similarity.
+
+CC   -!- FUNCTION: Plays a role in receptor-mediated endocytosis in proximal
+CC       tubular cells of the kidney. {ECO:0000250|UniProtKB:Q5M9N0}.
+
+CC   -!- SUBUNIT: Interacts with clathrin and RAB5.
+CC       {ECO:0000250|UniProtKB:Q5M9N0}.
+
+CC   -!- SUBCELLULAR LOCATION: Cytoplasmic vesicle, clathrin-coated vesicle
+CC       {ECO:0000250|UniProtKB:Q5M9N0}. Early endosome
+CC       {ECO:0000250|UniProtKB:Q5M9N0}.

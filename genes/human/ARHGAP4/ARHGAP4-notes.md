@@ -250,7 +250,7 @@ Affinage cites `PMID:40817404` (NPJ Precis Oncol 2025) for the MYH9/β-catenin/c
 result. An earlier version of the same work, `PMID:40553870`, is **WITHDRAWN** from
 *Int J Biol Macromol* — "withdrawn at the request of the author(s) and/or editor due to
 an error in the publishing process", i.e. a publishing error, not a data retraction. The
-republished version stands, but the pair is worth flagging.
+later paper has its own DOI and PMID. Neither the withdrawal notice nor the Crossref records link the two as an official replacement.
 
 Affinage's record passed its trust gates (accession `P98171`, no non-human organism
 token, `self_evaluation_pairwise: win`, `faith_pct: 100`) and its narrative is accurate

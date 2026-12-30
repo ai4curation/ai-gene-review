@@ -50,3 +50,8 @@ cautious. The PMID:16485033 RNAi screen abstract supports Dark/Dronc as
 rate-limiting in several in vivo apoptosis paradigms but not the exact
 salivary-gland and retinal-cell rows; PMID:16980964 does not expose
 Dark-specific evidence for dendrite engulfment.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- CNS formation (PMID:16533943) is now MODIFY to central nervous system development, which is the term Dronc carries.
+- Neuron cellular homeostasis (PMID:22153373): the direction is the opposite of the term. Loss of dark protects synapses.

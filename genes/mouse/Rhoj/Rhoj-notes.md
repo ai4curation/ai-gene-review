@@ -76,7 +76,11 @@ Shown with human RHOJ/TCL in human cells (transferred to mouse by orthology):
 - BP: Rho protein signal transduction, actin cytoskeleton/filament organization,
   regulation of EC migration, positive regulation of cell migration involved in
   sprouting angiogenesis, and regulation of sprouting angiogenesis are ACCEPTED.
-  Signal transduction is TOO_GENERAL. Endocytosis, establishment of cell polarity,
+  The general signal transduction IBA is KEEP_AS_NON_CORE. Endocytosis, establishment of cell polarity,
   regulation of cell shape and retina vasculature morphogenesis are KEEP_AS_NON_CORE.
 - No NEW annotations are proposed. Early/sorting endosome and focal adhesion have only
   human-cell evidence, so they are raised as questions instead.
+
+## 2026-12-20 · Mouse TCL and dorsal actin ruffles
+
+The decision drops the family-level Rho process. G protein activity and the two same-study actin cytoskeleton organization IDAs retain the switch and its measured output. The first IDA records both dorsal ruffling and its dependence on Rac1 and Cdc42. The general PAINT signaling assignment is retained as non-core. [Mouse TCL study](https://pubmed.ncbi.nlm.nih.gov/10967094/)

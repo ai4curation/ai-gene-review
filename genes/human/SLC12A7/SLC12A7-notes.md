@@ -31,8 +31,7 @@ backfill batch 4 (SLC12 family).
 
 ## Localization
 
-- Plasma / cell membrane (multi-pass), direct EXP [PMID:10913127, UniProt
-  SUBCELLULAR LOCATION "Cell membrane {ECO:0000269|PubMed:10913127}"].
+- Plasma / cell membrane (multi-pass), direct EXP [source: file:human/SLC12A7/SLC12A7-uniprot.txt "Cell membrane {ECO:0000269|PubMed:10913127}"] (UniProt SUBCELLULAR LOCATION) (PMID:10913127).
 - Apical plasma membrane IBA is a family-level (PAINT) call; KCC4's best
   characterized renal role is BASOLATERAL Cl- extrusion in proximal tubule
   (UniProt: "May be required for basolateral Cl(-) extrusion in the kidney and

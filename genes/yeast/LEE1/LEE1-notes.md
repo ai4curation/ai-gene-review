@@ -174,3 +174,16 @@ abstract-only record. These findings inform the description prose and knowledge_
 ## ND literature-search citations (2026-11-06)
 
 - `existing_annotations[6]` GO:0005575 cellular_component (ND) may be stale. These notes record that SGD reports cytoplasmic localization for LEE1/YPL054W from the Huh et al. 2003 genome-wide GFP localization study [PMID:14562095], which is literature on this gene product in this species identifying a location. The row action is unchanged pending curator review.
+
+### Resolution (2026-12-13)
+
+Checked the per-gene calls of the two genome-wide GFP studies. Huh et al. 2003
+[PMID:14562095], yeastgfp dataset (https://yeastgfp.yeastgenome.org/allOrfData.txt), row for
+YPL054W: `tagged / not visualized / not TAP visualized / abundance: not visualized`, with an empty
+localization summary. The earlier claim (SGD/falcon) of a Huh 2003 cytoplasmic call is wrong.
+Weill et al. 2018 [PMID:29988094], Supplementary table 1 (Europe PMC supplementary files for
+PMC6076999), row for YPL054W: NOP1pr-GFP `cytosol`, TEF2pr-mCherry `cytosol`, NATIVEpr-GFP
+`below threshold`, known C' localization `cytosol`. SGD has no CC annotation from either paper.
+Deciding sentence: LEE1 was not visualized in Huh 2003 and was below threshold when expressed
+from its native promoter in Weill 2018; the only call is cytosol from overexpressed N-terminal fusions.
+The CC ND stays ACCEPT (not stale), nd_case TRUE_GAP.

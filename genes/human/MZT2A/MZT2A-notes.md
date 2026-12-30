@@ -1,0 +1,7 @@
+# MZT2A evidence notes
+
+The centrosome IDA is supported by the FAM128A-specific entry in Supplemental Table 4. The spindle ISS and Swiss-Prot assignments trace to MZT2B. The single DDX3X IPI is supported by IntAct two-hybrid records and provides no more specific physiological role. [Jakobsen et al., PMID:21399614](https://pubmed.ncbi.nlm.nih.gov/21399614/) · [Interaction map, PMID:32814053](https://pubmed.ncbi.nlm.nih.gov/32814053/)
+
+Each original annotation was checked against QuickGO. The individual IntAct records are in MZT2A-intact-records.tsv. Selected structural entities, the proteomic supplement, Figure 5 caption, Reactome inputs, and the antibody assignments are in the PTHR28578 family evidence table. The functional depletion assays target both paralogs. The Falcon and Perplexity providers were unavailable; the gene-specific manual research report records the primary evidence.
+
+The spindle location assignments are transfers from tagged MZT2B. The validator groups all GO:0005819 rows together. The PAINT row asserts activity at the spindle. Its experimental seed measures location, and the GCP8 depletion experiment found that γ-tubulin still localized to mitotic spindle microtubules. The activity claim therefore carries a different assessment. [Hutchins et al., Figure 5D](https://pubmed.ncbi.nlm.nih.gov/20360068/) · [Teixidó-Travesa et al., Figure 5B](https://pubmed.ncbi.nlm.nih.gov/20861304/)

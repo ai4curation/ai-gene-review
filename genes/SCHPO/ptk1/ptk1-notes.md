@@ -6,7 +6,7 @@ Naming trap: S. cerevisiae PTK1 (YKL198C) is an unrelated polyamine-transport pr
 
 ## Evidence
 - [PMID:23091701 "For comparison, the genes for SPBC4B4.01c/Ptk1 (designated Ptk1, PANK)"]; no direct activity assay in S. pombe.
-- [UniProt:O74962 "SIMILARITY: Belongs to the type II pantothenate kinase family."]
+- [source: file:SCHPO/ptk1/ptk1-uniprot.txt "SIMILARITY: Belongs to the type II pantothenate kinase family."]
 - Localisation whole cell [PMID:23091701 "The GFP signals of both Ppc1 and Ptk1 were observed in the whole cell (figure 4e), whereas Acs1 was enriched in the nuclear chromatin."]
 - PANTHER: UniProt assigns PTHR12280:SF20 whose name is "4'-PHOSPHOPANTETHEINE PHOSPHATASE" (PANK4-type name); S. cerevisiae CAB1 is in the same subfamily, and ptk1 (403 aa) lacks the PANK4 C-terminal DUF89 phosphatase domain, so this is a subfamily-naming quirk, not evidence of phosphatase function.
 

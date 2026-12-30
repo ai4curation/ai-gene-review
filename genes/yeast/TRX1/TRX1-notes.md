@@ -1,7 +1,7 @@
 # TRX1 (P22217, YLR043C) notes
 
 ## Identity and activity
-- Cytoplasmic thioredoxin; paralog TRX2; mitochondrial TRX3 separate [UniProt:P22217 "Yeast has two cytoplasmic thioredoxins, TRX1 and TRX2, and one mitochondrial, TRX3."]
+- Cytoplasmic thioredoxin; paralog TRX2; mitochondrial TRX3 separate [source: file:yeast/TRX1/TRX1-uniprot.txt "Yeast has two cytoplasmic thioredoxins, TRX1 and TRX2, and one mitochondrial, TRX3."]
 - TRX1/TRX2 78% identical, CGPC active site [PMID:1988444 "Thioredoxins I and II show 78% amino acid sequence identity"]
 - Reduced thioredoxin is the cosubstrate of PAPS reductase [PMID:3060034 "Reduced thioredoxin is required as cosubstrate"]
 - trx1 trx2 double mutant: methionine auxotroph, long S phase [PMID:2026619 "Surprisingly, the loss of both thioredoxins also leads to methionine auxotrophy"]

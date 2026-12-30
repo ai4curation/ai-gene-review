@@ -22,8 +22,7 @@ LMBRD1 encodes LMBD1 (Lysosomal cobalamin transport escort protein LMBD1), a 540
 
 - **ABCD4 escort/targeting**: LMBD1 interacts with the half-ABC transporter ABCD4 (O14678) on the ER
   membrane and is required to translocate ABCD4 from the ER to lysosomes; loss of LMBD1 lysosomal
-  targeting mislocalizes ABCD4. [PMID:27456980 "the translocation of ABCD4 from the endoplasmic
-  reticulum to lysosomes requires, at least in part, the lysosomal membrane protein LMBD1"]. Confirmed
+  targeting mislocalizes ABCD4. [source: PMID:27456980 "the translocation of ABCD4 from the ER to lysosomes requires, at least in part, the lysosomal membrane protein LMBD1."]. Confirmed
   by FRET / rescue in [PMID:28572511 "ABCD4 lysosomal targeting depends on co-expression of, and
   interaction with, LMBD1"].
 - **Complex with ABCD4 + MMACHC** for vectorial handoff of lysosomal B12 to the cytosolic processing

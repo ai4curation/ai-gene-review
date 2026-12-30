@@ -19,7 +19,7 @@ accept-state facets) without data leakage, `extract_annotation_case` strips:
   `proposed_new_terms`, `suggested_questions`, `suggested_experiments`,
   `knowledge_gaps`, `status`, and `functional_isoforms`
 - Reviewer-authored fields on `references[]`: `findings`, `reference_review`,
-  `full_text_unavailable`, and `is_invalid`
+  and `is_invalid` (and the retired `full_text_unavailable`, in older files)
 """
 
 from __future__ import annotations
@@ -147,8 +147,8 @@ def _collapse_sibling_rows(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
 def _strip_reference_metadata(ref: Mapping[str, Any]) -> dict[str, Any]:
     """Return only non-leaky publication metadata for a reference entry.
 
-    Reviewer-authored flags (`is_invalid`, `full_text_unavailable`, `findings`,
-    `reference_review`) are excluded to prevent leaking `UNDECIDED`/`REMOVE`.
+    Reviewer-authored flags (`is_invalid`, `findings`, `reference_review`, and the
+    retired `full_text_unavailable` in older files) are excluded to prevent leaking `UNDECIDED`/`REMOVE`.
     """
     cleaned: dict[str, Any] = {}
     for field in (

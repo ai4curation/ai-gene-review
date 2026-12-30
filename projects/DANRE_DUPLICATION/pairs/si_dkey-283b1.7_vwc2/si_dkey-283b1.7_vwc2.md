@@ -46,7 +46,7 @@ separate gene and not part of this pair.
   paralogs" at the Bilateria level. vwc2 itself has one-to-one orthologs in gar and human.
 - **No double-conserved synteny.** Within +/- 1.5 Mb, the vwc2 region (chr 13) shares fignl1, ikzf1 and
   the SPMIP7 ortholog with the gar vwc2 region (LG11). This fits the published vwc2 synteny:
-  [PMID:28448525 "Zebrafish brorin is closely linked to the ikzf1 and fingl1 genes on chromosome 13, while mouse Brorin is closely linked to the Ikzf1 and Fingl1 genes at A2 on chromosome 2 (Fig 1B)."]
+  [source: PMID:28448525 "Zebrafish brorin is closely linked to the ikzf1 and fingl1 genes on chromosome 13, while mouse Brorin is closely linked to the Ikzf1 and Fingl1 genes at A2 on chromosome 2 (Fig 1B)."]
   None of the 51 gar-orthologous genes near si:dkey-283b1.7 (chr 3) maps to the gar vwc2 region, and no gene
   has orthologs in both zebrafish windows.
 - **Literature.** No paper mentions si:dkey-283b1.7. The vwc2 paper establishes vwc2 as the Brorin
@@ -67,7 +67,7 @@ Source: [RESULTS.md](../../../../genes/DANRE/si_dkey-283b1.7/si_dkey-283b1.7-bio
   in the project so far. It reflects different architecture as well as sequence divergence.
 - **Architecture.** Both proteins have a signal peptide and the two VWFC (chordin-like) cysteine-rich
   domains. vwc2 keeps a VWC2-type N-terminal region, divergent in sequence as the authors note:
-  [PMID:28448525 "While the 127-amino acid sequence of the amino-terminal region shares less similarity with that of mouse Brorin, the other regions of zebrafish Brorin and mouse Brorin are highly similar (~82% identity) (Fig 1A) [16]."]
+  [source: PMID:28448525 "While the 127-amino acid sequence of the amino-terminal region shares less similarity with that of mouse Brorin, the other regions of zebrafish Brorin and mouse Brorin are highly similar (~82% identity) (Fig 1A) [16]."]
   si:dkey-283b1.7 lacks that region almost entirely: 26 residues align to human VWC2 28-152, against 94 for
   vwc2. In length it resembles VWC2L (222-229 aa).
 - **Core.** Both keep all 20 core cysteines of human VWC2. The vwc2 core is 83.6% identical to human VWC2
@@ -75,10 +75,10 @@ Source: [RESULTS.md](../../../../genes/DANRE/si_dkey-283b1.7/si_dkey-283b1.7-bio
   VWC2L, and 71.3% to its medaka ortholog. It is a fast-evolving lineage shared by zebrafish and medaka.
 - **Biochemistry.** Only vwc2 has been tested. Injected brorin mRNA suppresses BMP signalling in the
   embryo:
-  [PMID:28448525 "These results indicate that the overexpression of brorin leads to the inactivation of Bmp signaling."]
-  [PMID:28448525 "These results indicate that Brorin inhibits Bmp signaling, but not canonical Wnt signaling."]
+  [source: PMID:28448525 "These results indicate that the overexpression of brorin leads to the inactivation of Bmp signaling."]
+  [source: PMID:28448525 "These results indicate that Brorin inhibits Bmp signaling, but not canonical Wnt signaling."]
   The authors place the function in the core:
-  [PMID:28448525 "Our results suggested that the functional region of Brorin was located in the core region containing the two cysteine-rich domains."]
+  [source: PMID:28448525 "Our results suggested that the functional region of Brorin was located in the core region containing the two cysteine-rich domains."]
 
 **Does each copy keep the ancestral molecular function?** vwc2: yes, shown in vivo. si:dkey-283b1.7:
 the core, which carries the activity, is intact in its cysteine framework but divergent in sequence.
@@ -87,14 +87,14 @@ Whether it antagonizes BMP is untested.
 ## 3. Expression
 
 - **vwc2** is expressed predominantly in the developing nervous system, from 16 hpf:
-  [PMID:28448525 "A low level of brorin expression was initially observed in the diencephalon primordium at 16 hpf (Fig 2B)."]
-  [PMID:28448525 "At 36 hpf, brorin expression was detected in the ventral telencephalon, prethalamic/alar hypothalamic region, olfactory placode, hindbrain, and spinal cord (Fig 2H and 2I and data not shown)."]
+  [source: PMID:28448525 "A low level of brorin expression was initially observed in the diencephalon primordium at 16 hpf (Fig 2B)."]
+  [source: PMID:28448525 "At 36 hpf, brorin expression was detected in the ventral telencephalon, prethalamic/alar hypothalamic region, olfactory placode, hindbrain, and spinal cord (Fig 2H and 2I and data not shown)."]
   Bgee RNA-Seq also calls it in brain (the highest), head, larva, testis and bone.
 - **si:dkey-283b1.7** has no in situ or published data. Bgee RNA-Seq calls it in retina (61.2), brain
   (58.2) and larva only.
 - **Gar vwc2** (single copy) has RNA-Seq calls in eye (63.3), brain, mesonephros, liver and larva. Mouse
   Brorin is neural:
-  [PMID:17400546 "Mouse Brorin was predominantly expressed in neural tissues in embryos and also predominantly expressed in the adult brain."]
+  [source: PMID:17400546 "Mouse Brorin was predominantly expressed in neural tissues in embryos and also predominantly expressed in the adult brain."]
 - **Overlap.** Both zebrafish genes are called in brain and larva. Retina is called for si:dkey-283b1.7
   only, while gar vwc2 is expressed in the eye. That would fit an eye/retina domain retained by
   si:dkey-283b1.7, but a single present/absent call difference is too thin to call a partition, and
@@ -104,14 +104,14 @@ Whether it antagonizes BMP is untested.
 
 **vwc2** (PMID:28448525; two non-overlapping splice-blocking morpholinos, mRNA rescue; no mutant):
 
-- [PMID:28448525 "In brorin morphants, pSmad was increased in the dorsal region of the brain (MO1, n = 11/11 and MO2, n = 18/18)"]
-- [PMID:28448525 "These results indicate that brorin is required for the development of the subpallial telencephalon."]
-- [PMID:28448525 "We found that the co-injection of brorin RNA with brorin MO1 prevented the development of brain defects caused by brorin MO1 (n = 11/12) (Fig 3G)."]
-- [PMID:28448525 "These results indicate that the knockdown of brorin affects axon guidance in the forebrain."]
+- [source: PMID:28448525 "In brorin morphants, pSmad was increased in the dorsal region of the brain (MO1, n = 11/11 and MO2, n = 18/18)"]
+- [source: PMID:28448525 "These results indicate that brorin is required for the development of the subpallial telencephalon."]
+- [source: PMID:28448525 "We found that the co-injection of brorin RNA with brorin MO1 prevented the development of brain defects caused by brorin MO1 (n = 11/12) (Fig 3G)."]
+- [source: PMID:28448525 "These results indicate that the knockdown of brorin affects axon guidance in the forebrain."]
 - Both morpholinos match vwc2 perfectly and have 9-10 mismatches to si:dkey-283b1.7 (RESULTS.md), so they
   did not knock down the paralog.
 - The authors discuss redundancy only with vwc2l, not with si:dkey-283b1.7:
-  [PMID:28448525 "However, brorin and brorin-like may in part function redundantly during forebrain development."]
+  [source: PMID:28448525 "However, brorin and brorin-like may in part function redundantly during forebrain development."]
 
 **si:dkey-283b1.7:** no data of any kind (no mutant, morphant, overexpression or ZFIN phenotype).
 
@@ -153,9 +153,9 @@ forebrain development (PMID:28448525) was accepted. It should not be propagated 
 
 **Probably mis-assigned.** nervous system development (IMP, PMID:19852960) on vwc2 comes from the
 Brorin-like (vwc2l) paper. The abstract describes knockdown of Brorin-like:
-[PMID:19852960 "The inhibition of Brorin-like functions in zebrafish resulted in the impairment of neural development."]
+[source: PMID:19852960 "The inhibition of Brorin-like functions in zebrafish resulted in the impairment of neural development."]
 The same group later wrote that brorin's role had not been studied:
-[PMID:28448525 "However, the role of Brorin in early neural development has not yet been elucidated."]
+[source: PMID:28448525 "However, the role of Brorin in early neural development has not yet been elucidated."]
 I marked it UNDECIDED rather than REMOVE because the full text is not available. It is worth a
 question to ZFIN.
 

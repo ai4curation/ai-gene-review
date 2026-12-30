@@ -6,10 +6,10 @@ UniProt: O15244 (S22A2_HUMAN), 555 aa, HGNC:10966. Gene synonym OCT2.
 
 SLC22A2 encodes **organic cation transporter 2 (OCT2)**, a 12-transmembrane-domain
 member of the SLC22 family within the major facilitator superfamily
-[UniProtKB:O15244 CC:SIMILARITY, "Belongs to the major facilitator (TC 2.A.1) superfamily. Organic cation transporter (TC 2.A.1.19) family."].
+[source: file:human/SLC22A2/SLC22A2-uniprot.txt "Belongs to the major facilitator (TC 2.A.1) superfamily. Organic cation transporter (TC 2.A.1.19) family."] (CC:SIMILARITY).
 It is an **electrogenic, Na+-independent, membrane-potential-driven, bidirectional
 (facilitated) polyspecific organic-cation uniporter** — NOT a coupled symporter
-[UniProtKB:O15244 CC:FUNCTION, "Electrogenic voltage-dependent uniporter that mediates the transport of a variety of organic cations such as endogenous bioactive amines, cationic drugs and xenobiotics"; "Functions as a Na(+)-independent, bidirectional uniporter"; "Cation cellular uptake or release is driven by the electrochemical potential, i.e. membrane potential and concentration gradient"].
+[source: file:human/SLC22A2/SLC22A2-uniprot.txt "Electrogenic voltage-dependent uniporter that mediates the transport of a variety of organic cations such as endogenous bioactive amines, cationic drugs and xenobiotics"] (CC:FUNCTION) [source: file:human/SLC22A2/SLC22A2-uniprot.txt "Functions as a Na(+)-independent, bidirectional uniporter"] [source: file:human/SLC22A2/SLC22A2-uniprot.txt "Cation cellular uptake or release is driven by the electrochemical potential, i.e. membrane potential and concentration gradient"].
 Cloning/characterisation showed "cation transport by hOCT2 was pH independent,
 electrogenic, and polyspecific" [PMID:9260930].
 
@@ -19,7 +19,7 @@ electrogenic, and polyspecific" [PMID:9260930].
 predominantly expressed on the **basolateral membrane of the renal proximal
 tubule**, where it carries out the **first step of tubular secretion of organic
 cations** from blood into the tubular cell
-[PMID:12395288 "The electrogenic cation transporters OCT1 and OCT2 in the basolateral membrane of renal proximal tubules mediate the first step during secretion of organic cations"; UniProtKB:O15244 CC:FUNCTION "Predominantly expressed at the basolateral membrane of hepatocytes and proximal tubules and involved in the uptake and disposition of cationic compounds by hepatic and renal clearance from the blood flow"]. (Separately, PMID:9260930 reports a distal-tubule role — "hOCT2 mediates the first step in cation reabsorption" — i.e. reabsorption rather than secretion; that observation is about a different nephron segment and direction and is not the basis for the proximal-tubule secretion claim above.) Endogenous
+[source: PMID:12395288 "The electrogenic cation transporters OCT1 and OCT2 in the basolateral membrane of renal proximal tubules mediate the first step during secretion of organic cations"] [source: file:human/SLC22A2/SLC22A2-uniprot.txt "Predominantly expressed at the basolateral membrane of hepatocytes and proximal tubules and involved in the uptake and disposition of cationic compounds by hepatic and renal clearance from the blood flow"] (CC:FUNCTION). (Separately, PMID:9260930 reports a distal-tubule role — "hOCT2 mediates the first step in cation reabsorption" — i.e. reabsorption rather than secretion; that observation is about a different nephron segment and direction and is not the basis for the proximal-tubule secretion claim above.) Endogenous
 renal substrates include **creatinine** (clinically important — basis of
 drug–creatinine interactions) [PMID:15212162 "only hOCT2 stimulated creatinine uptake when expressed in HEK293 cells"; "hOCT2, but not hOCT1, is responsible for the basolateral membrane transport of creatinine in the human kidney"], N-1-methylnicotinamide
 (NMN), TEA and MPP+ [PMID:9260930 "hOCT1 and hOCT2 mediate tracer influx of N-1-methylnicotinamide (NMN), tetraethylammonium (TEA), and 1-methyl-4-phenylpyridinium (MPP)"].

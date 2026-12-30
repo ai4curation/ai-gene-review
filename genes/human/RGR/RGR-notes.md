@@ -38,27 +38,19 @@ for GO:0001523 retinoid metabolic process. Human RPE cells and knock-out mice we
 
 - RGR-opsin mediates **light-dependent mobilization of all-trans-retinyl esters** in RPE cells;
   RNAi knockdown of RGR in human RPE cells abolishes the light-dependent depletion of
-  all-trans-REs [PMID:18474598 "these data suggest that RGR-opsin mediates light-dependent
-  mobilization of\n all- trans- REs by RPE cells"] (verbatim in full text: "RGR-opsin mediates
+  all-trans-REs [source: PMID:18474598 "these data suggest that RGR-opsin mediates light-dependent mobilization of all- trans- REs by RPE cells"] (verbatim in full text: "RGR-opsin mediates
   light-dependent mobilization of").
 - Genetic epistasis: light-dependent all-trans-RE mobilization seen in rpe65-/- mice is
-  abolished in rpe65-/-,rgr-/- double knockouts [PMID:18474598 "the light-dependent depletion of
-  all- trans- REs seen in rpe65 - / - mice was\n abolished in rpe65 - / - , rgr - / - mice"].
+  abolished in rpe65-/-,rgr-/- double knockouts [source: PMID:18474598 "the light-dependent depletion of all- trans- REs seen in rpe65 - / - mice was abolished in rpe65 - / - , rgr - / - mice"].
 - Proposed mechanism: RGR-opsin translocates all-trans-retinyl esters from a lipid-droplet
   storage pool to an "isomerase pool" in ER membranes, where they are used as substrate for
-  synthesis of new visual chromophore [PMID:18474598 "RGR-opsin mediates light-dependent
-  translocation of\n all- trans- retinyl esters from a storage pool in lipid droplets to an\n
-  isomerase pool in membranes\n of the endoplasmic reticulum"].
+  synthesis of new visual chromophore [source: PMID:18474598 "RGR-opsin mediates light-dependent translocation of all- trans- retinyl esters from a storage pool in lipid droplets to an ... in membranes of the endoplasmic reticulum"].
 - In the dark, RGR-opsin inhibits LRAT (lecithin:retinol acyltransferase) and all-trans-retinyl
-  ester hydrolase in vitro; inhibition is released on light exposure [PMID:18474598 "in the dark,
-  RGR-opsin inhibits lecithin:retinol\n acyltransferase\n and all- trans- retinyl ester hydrolase
-  in vitro and that this\n inhibition is released upon exposure to light"].
+  ester hydrolase in vitro; inhibition is released on light exposure [source: PMID:18474598 "in the dark, RGR-opsin inhibits lecithin:retinol acyltransferase and all- trans- retinyl ester hydrolase in vitro and that this inhibition is released upon exposure to light"].
 - Reduced isomerase activity (~3-fold) in rgr-/- RPE, explaining slower rhodopsin regeneration
-  [PMID:18474598 "Isomerase\n activity was ...3-fold lower in the rgr - / - versus wild-type
-  homogenates"].
+  [source: PMID:18474598 "Isomerase activity was ...3-fold lower in the rgr - / - versus wild-type homogenates"].
 - The paper explicitly states RGR functions as a **photoisomerase**, independent of RPE65:
-  [PMID:18474598 "RGR does not require Rpe65 for\n synthesis of its chromophore because RGR
-  functions as a photoisomerase"].
+  [source: PMID:18474598 "RGR does not require Rpe65 for synthesis of its chromophore because RGR functions as a photoisomerase"].
 
 ## G-protein signalling: NOT well supported
 
@@ -68,7 +60,7 @@ Although structurally a class-A GPCR opsin, RGR is not a canonical signalling GP
   "GPCR-family opsin, there is no consistent evidence that RGR activates G proteins or initiates
   a canonical second-messenger signaling cascade".
 - The paper notes RGR has variant, non-canonical G-protein-coupling motifs: it "contains the
-  variant\n motifs GRY and NA XX Y" (vs the canonical D(E)RY / NPxxY), i.e. impaired canonical
+  variant motifs GRY and NA XX Y" (vs the canonical D(E)RY / NPxxY), i.e. impaired canonical
   G-protein coupling [PMID:18474598].
 - Consequence: GPCR-signalling / phototransduction annotations (GO:0007186, GO:0007602,
   GO:0004930, GO:0008020) are best treated as family-level electronic/phylogenetic
@@ -80,8 +72,8 @@ Although structurally a class-A GPCR opsin, RGR is not a canonical signalling GP
 - SUBCELLULAR LOCATION: "Membrane; Multi-pass membrane protein"
   [file:human/RGR/RGR-uniprot.txt "Membrane"]. Functionally RGR is an ER/microsomal (RPE
   endoplasmic-reticulum) membrane protein; PMID:18474598 lists RGR-opsin among ER-associated
-  retinoid-processing proteins ("Several retinoid-processing\n proteins are associated with the
-  ER, including LRAT\n ..., 11- cis- RDH\n ..., RGR-opsin"). The GOA "plasma membrane" (IBA/TAS)
+  retinoid-processing proteins ("Several retinoid-processing proteins are associated with the
+  ER, including LRAT ..., 11- cis- RDH ..., RGR-opsin"). The GOA "plasma membrane" (IBA/TAS)
   annotations are phylogenetic transfers from signalling opsins and are not the biologically
   demonstrated location; "membrane" (GO:0016020) is defensible but non-specific.
 
@@ -95,9 +87,7 @@ Although structurally a class-A GPCR opsin, RGR is not a canonical signalling GP
 ## Disease
 
 - Mutations cause **Retinitis pigmentosa 44 (RP44)** [MIM:613769]; variant Ser66Arg (VAR_017034)
-  reported in RP patients [file:human/RGR/RGR-uniprot.txt "Retinitis pigmentosa 44 (RP44)";
-  PMID:10581022 "Mutations in RGR, encoding a light-sensitive opsin homologue, in patients with
-  retinitis pigmentosa"].
+  reported in RP patients [source: file:human/RGR/RGR-uniprot.txt "Retinitis pigmentosa 44 (RP44)"] [source: file:human/RGR/RGR-uniprot.txt "Mutations in RGR, encoding a light-sensitive opsin homologue, in patients with retinitis pigmentosa"] (PMID:10581022).
 
 ## Protein interaction (PMID:16189514) — abstract-only
 

@@ -43,3 +43,11 @@ supply phenotype, not participation.
   GTP/UTP/CTP biosynthetic terms).
 - GO:0042121 alginic acid biosynthetic process IDA: REMOVE, PSEUDOCAP WRONG_TERM defect,
   PROBABLE (not a seed).
+
+
+## PANTHER 19.0 IBA phylogenetic audit (2026-12-15)
+
+- **Tree placement (`ndk-phylo.yaml`)**: *P. aeruginosa* `ndk` (`UniProtKB:Q59636`, `PA3807`) is leaf `PTN002260161` in `PTHR11349:SF91` (`NUCLEOSIDE DIPHOSPHATE KINASE`), 4 speciation steps (`0` duplications, path length `0.847`) below the `LUCA` family root `PTN000887110` (`412` leaves in `137` species across `20` subfamilies). All three root assertions (`GO:0004550`, `GO:0005737`, `GO:0009142`) are assessed `SOUND` in `PTHR11349-review.yaml`.
+- **`GO:0004550` (`nucleoside diphosphate kinase activity`, `ACCEPT`, `NO_FAILURE_CORE`)**: 20 of 21 seeds resolve (`ZFIN:ZDB-GENE-000210-32` marked `UNRESOLVED`), spanning both primary branches and including self-seed `UniProtKB:Q59636` ([PMID:8809750]) and 1:1 Gammaproteobacteria ortholog *E. coli* `ndk` (`UniProtKB:P0A763`, `62%` identity over `137` aligned columns, `96%` coverage).
+- **`GO:0005737` (`cytoplasm`, `ACCEPT`, `NO_FAILURE_CORE`)**: 18 of 18 seeds resolve across both branches, including self-seed `UniProtKB:Q59636` and 1:1 ortholog `UniProtKB:P0A763`, matching direct cytoplasmic fractionation of the 16-kDa enzyme ([PMID:8606147], [PMID:8809750]).
+- **`GO:0009142` (`nucleoside triphosphate biosynthetic process`, `TOO_GENERAL`, `TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`)**: 13 of 14 seeds resolve under `Eukaryota` node `PTN000142925` (`ZFIN:ZDB-GENE-000210-32` `UNRESOLVED`; nearest resolved seed *Dictyostelium* `DDB_G0273069` at `47%` identity over `137` columns); biologically sound (`PTHR11349-review.yaml`), marked `TOO_GENERAL` because specific child processes `GO:0006183`, `GO:0006228`, and `GO:0006241` are accepted.

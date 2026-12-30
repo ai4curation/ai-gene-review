@@ -1,0 +1,21 @@
+# Human UBLCP1
+
+Human UBLCP1 dephosphorylates GST-CTD in vitro. Its physiological nuclear polymerase substrate remains unresolved. [PMID:15883030] “Significantly, UBLCP1 could dephosphorylate GST-CTD in vitro.”
+
+Loss of UBLCP1 promotes nuclear proteasome assembly and activity. [PMID:21949367] “Knockdown of UBLCP1 in cells promotes 26S proteasome assembly and selectively enhances nuclear proteasome activity.”
+
+The UBL domain of human UBLCP1 recognizes Rpn1. [PMID:23667555] “The positively charged residues of the β3-α2 loop are involved in interacting with the C-terminal leucine-rich repeat-like domain of Rpn1.”
+
+UBLCP1 catalytic activity limits regulatory particle binding to the core particle. [PMID:28539385] “We found that pre-incubation with recombinant GST-UBLCP1 disabled RP to bind and activate CP, while RP pretreated with phosphatase-dead GST-DDAA retained its ability to activate CP in degradation of artificial substrate Suc-LLVY-AMC (figure 2c).”
+
+UBLCP1 regulates phosphorylation of Rpn1 Ser361. [PMID:31843888] “A screen of the human kinome identified several kinases including PIM1/2/3 that catalyze S361 phosphorylation, while its level is reversibly controlled by the proteasome-resident phosphatase, UBLCP1.”
+
+UBLCP1 increases peptide hydrolysis by assembled proteasomes in vitro. This outcome is compatible with inhibition of assembly in cells. [PMID:32071216] “All seven Ubl-containing proteins tested-the shuttling factors Rad23A, Rad23B, and Ddi2; the deubiquitylase Usp7, the ubiquitin ligase Parkin, the cochaperone Bag6, and the protein phosphatase UBLCP1-stimulated peptide hydrolysis two- to fivefold.”
+
+Fibroblasts carrying a truncating UBLCP1 variant showed increased proteasome activity. [PMID:38129378] “The truncated UBLCP1 protein results in increased proteasome activity decreased ubiquitinated protein levels, and downregulation in expression of other proteasome subunits in samples from the affected compared to controls.”
+
+The human clone was tested in a heterologous localization assay. [PMID:15883030] “In this study, we isolated a novel phosphatase gene by large-scale sequencing analysis of a human fetal brain cDNA library.” [PMID:15883030] “Transient transfection experiment suggested that UBLCP1 was localized in the nucleus of COS-7 cells.” Human cell experiments independently locate tagged UBLCP1 and connect it to proteasome activity in nuclear fractions. [PMID:28539385] “Immunofluorescence staining of transfected HA-UBLCP1 in HeLa cells confirmed that UBLCP1 is a nuclear protein (electronic supplementary material, figure S1b), implying that UBLCP1 might regulate proteasome activity in the nucleus.” [PMID:28539385] “Conversely, UBLCP1 knockdown by short interference RNA (siRNA) promotes Suc-LLVY-AMC cleavage by nuclear lysates fractionated from HEK293T cells (electronic supplementary material, figure S1c).”
+
+Rpn1 recruits the phosphatase, and Rpt1 is an ATPase substrate. [PMID:28539385] “We observed an interaction between endogenous UBLCP1 and Rpn1 in HEK293T cells (figure 1c, lane 3), indicating that UBLCP1 interacts with Rpn1 under physiological conditions.” [PMID:28539385] “We purified FLAG-tagged Rpt1 from HEK293T cells stably overexpressing UBLCP1 or DDAA and performed ATPase activity assay.” [PMID:28539385] “As shown in figure 6e, overexpression of UBCLP1, but not the DDAA mutant, inhibited Rpt1 ATPase activity.”
+
+Control human fibroblasts also have a diffuse cytoplasmic pool. The endogenous mouse brain signal includes neuronal nucleoplasm and fibrillarin-positive nucleoli. [PMID:38129378] “Immunostaining of fibroblasts showed that UBLCP1 localized mostly to the nucleus in control fibroblasts and exhibited a diffuse distribution in the cytoplasm (Fig. 4d, upper panel), whereas mutant UBLCP1 had a marked reduction in expression in fibroblasts from the ASD patient (Fig. 4d, lower panel).” [PMID:38129378] “UBLCP1 expression was detected in early post-natal brain (post-natal day 4) (Fig. 3a) and in adult mouse brain (Fig. 3b) by immunohistochemical staining.” [PMID:38129378] “Neuronal cells display additional expression of UBLCP1 in the nucleoplasm (Fig. 3d).” [PMID:38129378] “UBLCP1 colocalized with the nucleolar protein fibrillarin in neurons, a component of the small nuclear ribonucleoprotein complex required for processing of pre-rRNA molecules [33] (Fig. 3e).”

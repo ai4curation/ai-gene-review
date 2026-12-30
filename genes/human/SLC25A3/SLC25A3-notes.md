@@ -32,7 +32,7 @@ characterized activity is mitochondrial copper import required for cytochrome c 
   across the mitochondrial inner membrane into the matrix compartment ... Mediates
   proton-coupled symport of phosphate ions necessary for mitochondrial oxidative
   phosphorylation of ADP to ATP"
-  [file:human/SLC25A3/SLC25A3-uniprot.txt, "Mediates\n     proton-coupled symport of phosphate ions necessary for\n     mitochondrial oxidative phosphorylation of ADP to ATP"].
+  [source: file:human/SLC25A3/SLC25A3-uniprot.txt "Mediates proton-coupled symport of phosphate ions necessary for mitochondrial oxidative phosphorylation of ADP to ATP"].
 - UniProt CATALYTIC ACTIVITY: "phosphate(in) + H(+)(in) = phosphate(out) + H(+)(out)"
   (Rhea RHEA:29939; PhysiologicalDirection right-to-left, i.e. Pi + H+ import), evidence
   by similarity to UniProtKB:P12234 (bovine PiC)
@@ -63,7 +63,7 @@ GO MF term choices:
 - The transported Pi feeds ATP synthesis / oxidative phosphorylation (GO:0006119). PiC is
   one of the three nuclear-encoded carriers (with ANT and ATP synthase) that catalyze the
   terminal steps of OXPHOS
-  [PMID:8168843, "The terminal steps of oxidative \nphosphorylation include transport of phosphate \nand ADP into the mitochondrial matrix, synthesis of ATP in the matrix"].
+  [source: PMID:8168843 "The terminal steps of oxidative phosphorylation include transport of phosphate and ADP into the mitochondrial matrix, synthesis of ATP in the matrix"].
 - Proton transmembrane transport (GO:1902600) is annotated by inter-ontology inference
   (GOC) from the phosphate:proton symporter activity — it reflects the co-transported H+,
   not an independent proton-pumping function. Non-core.
@@ -91,14 +91,14 @@ GO MF term choices:
 
 - SLC25A3 also transports copper ions into the matrix to supply the mitochondrial matrix
   copper pool for cytochrome c oxidase (Complex IV) assembly
-  [file:human/SLC25A3/SLC25A3-uniprot.txt, "Transports copper ions probably in the form of\n     anionic copper(I) complexes to maintain mitochondrial matrix copper\n     pool and to supply copper for cytochrome C oxidase complex assembly"].
+  [source: file:human/SLC25A3/SLC25A3-uniprot.txt "Transports copper ions probably in the form of anionic copper(I) complexes to maintain mitochondrial matrix copper pool and to supply copper for cytochrome C oxidase complex assembly"].
 - Kinetic parameters for copper are given for both isoforms (KM 15 uM / Vmax 25 for
   isoform A; KM 11 uM / Vmax 30 for isoform B) from PMID:29237729 (not cached; Boulet et
   al. 2018, J Biol Chem).
 - PMID:40652815 (HCMV UL13): UL13 associates with SLC25A3 at the inner membrane and drives
   excessive mitochondrial copper accumulation → cuproptosis; SLC25A3 knockout abrogates
   UL13-induced DLAT oligomerization
-  [PMID:40652815, "it \nassociates with the inner mitochondrial membrane copper transporter SLC25A3, \nleading to an excessive accumulation of mitochondrial copper. Knockout of \nSLC25A3 abrogates UL13-induced DLAT oligomerization"].
+  [source: PMID:40652815 "it associates with the inner mitochondrial membrane copper transporter SLC25A3, leading to an excessive accumulation of mitochondrial copper. Knockout of SLC25A3 abrogates UL13-induced DLAT oligomerization"].
 - The copper-transport function is not currently reflected in the GOA existing_annotations
   (all MF/BP annotations concern phosphate/proton). It is documented here for completeness
   and could support future copper-transport annotations, but no such GOA term exists to
@@ -109,7 +109,7 @@ GO MF term choices:
 - Mitochondrial phosphate carrier deficiency (MPCD; MIM:610773): autosomal recessive
   disorder of oxidative phosphorylation with lactic acidosis, hypertrophic cardiomyopathy
   and muscular hypotonia, death within the first year of life; caused by the Gly72Glu
-  variant [file:human/SLC25A3/SLC25A3-uniprot.txt, "Mitochondrial phosphate carrier deficiency (MPCD)"; PMID:17273968 (not cached), "Mitochondrial phosphate-carrier deficiency: a novel disorder of oxidative phosphorylation"].
+  variant [source: file:human/SLC25A3/SLC25A3-uniprot.txt "Mitochondrial phosphate carrier deficiency (MPCD)"] [source: file:human/SLC25A3/SLC25A3-uniprot.txt "Mitochondrial phosphate-carrier deficiency: a novel disorder of oxidative phosphorylation"] ((not cached)) (PMID:17273968).
 
 ## Isoforms
 
@@ -117,7 +117,7 @@ GO MF term choices:
   encoding part of the first transmembrane region (aa 54–83; VSP_003269). Isoform A
   (Q00325-1) and isoform B (Q00325-2) are tissue-differentially expressed (A high in
   heart/liver/muscle; B high in lung); both transport phosphate and copper
-  [PMID:8144629, "two exons, named \nIIIA and IIIB, are closely related, and they appear to the alternatively \nspliced"; file:human/SLC25A3/SLC25A3-uniprot.txt kinetic parameters for both isoforms].
+  [source: PMID:8144629 "two exons, named IIIA and IIIB, are closely related, and they appear to the alternatively spliced"] (file:human/SLC25A3/SLC25A3-uniprot.txt kinetic parameters for both isoforms).
 
 ## Annotation-specific notes
 

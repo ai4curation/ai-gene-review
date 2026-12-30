@@ -14,9 +14,9 @@ review is grounded in the UniProt record, the seeded GOA, and the 18 cached
   - adenosine + H2O + H+ -> inosine + NH4+ (RHEA:24408)
   - 2'-deoxyadenosine + H2O + H+ -> 2'-deoxyinosine + NH4+ (RHEA:28190)
   - also deaminates cordycepin (3'-deoxyadenosine) and the drug ribavirin (Reactome:R-HSA-9754964).
-  [file:P00813 UniProt "Catalyzes the hydrolytic deamination of adenosine and 2-deoxyadenosine"]
+  [source: file:human/ADA/ADA-uniprot.txt "Catalyzes the hydrolytic deamination of adenosine and 2-deoxyadenosine"] (UniProt)
 - Binds 1 catalytic Zn2+ per subunit (His15, His17, His214, Asp295; active-site His217 proton donor).
-  [file:P00813 UniProt "Binds 1 zinc ion per subunit"]
+  [source: file:human/ADA/ADA-uniprot.txt "Binds 1 zinc ion per subunit"] (UniProt)
 - Central to purine catabolism / adenosine homeostasis. Loss causes toxic accumulation of
   (deoxy)adenosine and dATP; disease = ADA-SCID (T-B-NK- SCID), OMIM 102700.
   [PMID:9361033 "directly with the accumulation of the toxic metabolites deoxyATP and deoxyadenosine"]

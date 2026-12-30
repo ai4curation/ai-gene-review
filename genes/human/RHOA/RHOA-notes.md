@@ -45,3 +45,11 @@ publications and the UniProt record.
   the only endosome claim). The GO:0031982 vesicle IDA row from the same paper kept its action,
   but its reason no longer cites an endosomal localization; it may deserve the same scrutiny in
   a vesicle pass.
+
+## Endothelial RHOA activation by tension on JAM-A
+
+Scott et al. used a magnet to pull on anti-JAM-A beads attached to human umbilical vein endothelial cells. After three minutes, a Rhotekin RBD pull-down showed an increase in active RHOA relative to beads alone (Figure 2A–D) [PMID:26985018 "Tension on anti–JAM-A coated beads increased RhoA activity, whereas addition of beads alone had no effect"]. Force on poly-L-lysine beads provided a control for pulling elsewhere on the cell surface [PMID:26985018 "tension on poly-l-lysine (PLL)–coated beads did not activate RhoA"].
+
+Figure 5A–B places GEF-H1 and p115 RhoGEF between receptor loading and RHOA activation. Each single knockdown preserved the response [PMID:26985018 "However, knockdown of both GEFs concomitantly prevented RhoA activation in this system."]. Figure 2E–G separately measured stiffening during successive force pulses. C3 transferase and the ROCK inhibitor Y-27632 suppressed stiffening. Those inhibitor data establish pathway dependence and leave the individual ROCK isoforms unresolved.
+
+The receptor bears the applied load. RHOA participates in the response as a downstream GTPase switch, consistent with the nucleotide-exchange and ROCK-output steps of the [Rho protein signal transduction module](../../../modules/rho_gprotein_signaling.yaml).

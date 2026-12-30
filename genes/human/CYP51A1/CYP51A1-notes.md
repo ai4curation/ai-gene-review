@@ -14,11 +14,11 @@ In mammals CYP51 also produces meiosis-activating sterols [PMID:20149798 "import
 ## Evidence highlights
 - Purified human liver P450 catalysing lanosterol 14alpha-demethylation; demethylated 24,25-dihydrolanosterol
   and its oxygenated intermediates (32-OH, 32-oxo) to 4,4-dimethylcholesta-8,14-dien-3beta-ol
-  [PMID:8399332 "catalyzing lanosterol 14 alpha-demethylation was \npurified from human liver"].
+  [source: PMID:8399332 "catalyzing lanosterol 14 alpha-demethylation was purified from human liver"].
 - cDNA cloned; E. coli expression confers lanosterol 14alpha-demethylase activity; expression regulated by
-  oxysterols (SREBP-type sterol feedback) [PMID:8619637 "the cDNA encodes an enzyme having lanosterol 14 alpha-demethylase \nactivity"].
+  oxysterols (SREBP-type sterol feedback) [source: PMID:8619637 "the cDNA encodes an enzyme having lanosterol 14 alpha-demethylase activity"].
 - Crystal structures (ligand-free + ketoconazole/econazole) confirm heme cofactor and monooxygenase mechanism;
-  target of azole antifungals [PMID:20149798 "Three crystal structures of \nhuman CYP51"].
+  target of azole antifungals [source: PMID:20149798 "Three crystal structures of human CYP51"].
 - ER membrane, single-pass membrane protein (TM 30-50) [file:human/CYP51A1/CYP51A1-uniprot.txt "Endoplasmic reticulum membrane"].
 - Post-translationally regulated by MARCHF6 E3 ligase ubiquitination -> proteasomal degradation
   (PubMed:31904814; abstract not cached).

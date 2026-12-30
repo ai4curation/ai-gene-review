@@ -33,3 +33,13 @@ DONKEY40 cohort review (ProtNLM2 evaluation). Unreviewed TrEMBL entry from the E
 ## 2026-12-04 GTPase branch policy follow-up
 
 This row-rework batch applies cmungall's option-C small-GTPase ruling locally to donkey RASGEF1A: the Ras-subfamily and substrate-agnostic small-GTPase BP rows are left undecided until the physiological substrate and downstream output are known. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
+
+## 2026-12-25 · Donkey RASGEF1A pathway transfers
+
+This reassessment supersedes the three UNDECIDED process verdicts recorded on 2026-12-04.
+
+The TreeGrafter WITH/FROM, PTN001500407, identifies horse RASGEF1A. That leaf inherits the Ras pathway label from PTN000560991. The InterPro, PANTHER and Ensembl family-level process rows are now marked over-annotated. GO:0005085 carries the exchange activity. GO:0016477 carries the separately transferred migration observation.
+
+Ura et al. reported increased Ras activity [PMID:17121879, “Consistently, exogenous RASGEF1A expression increased the activity of Ras.”] and a motility phenotype [PMID:17121879, “Interestingly, COS7 cells expressing exogenous RASGEF1A showed enhanced cellular motility in Transwell and wound-healing assays.”]. The experiments leave open which GTPase mediates migration in donkey.
+
+QuickGO’s 2026-12-16 release gives GO:0032486 and GO:0007265 the same direct parent, GO:0007264. Neither term occurs among the other’s is_a or part_of ancestors. [Direct child relations](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0007264) · [Rap ancestors](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0032486/ancestors?relations=is_a,part_of) · [Ras ancestors](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0007265/ancestors?relations=is_a,part_of)

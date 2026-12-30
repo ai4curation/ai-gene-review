@@ -48,7 +48,7 @@
   experimental studies outweigh a structural inference, but flagged as a question. Only abstracts
   of PMID:11557775, PMID:12244127 and PMID:35506766 were available.
 - **Membrane bending (with Vps5).** The purified Vps5-Vps17 heterodimer tubulates PI3P membranes
-  [PMID:28100638; PMID:30188774 "we added either GFP-tagged or untagged complex to PI-3-P containing membranes, which resulted in a dose-dependent increase in observable tubules emanating from the GUV surface"]
+  [source: PMID:30188774 "we added either GFP-tagged or untagged complex to PI-3-P containing membranes, which resulted in a dose-dependent increase in observable tubules emanating from the GUV surface"] (PMID:28100638)
   and constricts tubes [PMID:36644906]. No experiment tests Vps17 without Vps5, so Vps17 gets
   contributes_to GO:0180020.
 - **Protein-membrane adaptor (contributes_to).** SGD's IMP row (PMID:12181349). The

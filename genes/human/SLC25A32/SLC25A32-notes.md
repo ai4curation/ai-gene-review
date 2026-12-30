@@ -73,3 +73,58 @@ UniProt: Q9H2D1 (S2532_HUMAN). Gene symbol SLC25A32; synonyms MFT, MFTC. Human, 
 - Reactome R-HSA-200680 / R-HSA-200720 model SLC25A32 as reversible THF transporter between cytosol and
   matrix (curator TAS); folic acid transporter activity + IMM location. Historical/consensus folate model —
   keep as non-core.
+
+## 2026-12-12 — re-action of the generic nucleotide rows, and what the IEA mappings actually are
+
+Recording two corrections to the entries above, so the earlier text is not read as current.
+
+**GO:0006862 / GO:0015215 are now TOO_GENERAL, not MARK_AS_OVER_ANNOTATED.** The "Function" section
+above still reads "MARK_AS_OVER_ANNOTATED" for these two. That was wrong, and the review now marks
+both `TOO_GENERAL`: the terms are true of this gene, just uninformative once the specific activity is
+asserted. The entailment is strict and stays within one aspect each, checked against the ontology
+(OLS, 2026-12-12):
+
+- biological_process: `GO:1990548` *is_a* `GO:0035350` FAD transmembrane transport *is_a* `GO:1901679`
+  nucleotide transmembrane transport *is_a* `GO:0006862` nucleotide transport (and `GO:1901679` *is_a*
+  `GO:0055085`, which covers the two transmembrane-transport rows).
+- molecular_function: `GO:0015230` *is_a* `GO:0015215`, directly.
+
+An earlier draft of the review claimed `GO:0015230` had `GO:0006862` among its ancestors. It cannot:
+`GO:0015230` is MF and `GO:0006862` is BP, and GO's aspects are disjoint under *is_a*/*part_of*. FAD
+being a flavin **di**nucleotide is what puts the FAD terms under the nucleotide terms within each
+aspect; it does not link across them.
+
+**The IEA mappings are not the ones the review first named.** Read off the `WITH/FROM` column of
+`SLC25A32-goa.tsv`:
+
+| row | actual WITH/FROM |
+|---|---|
+| `GO:0006862` IEA GO_REF:0000002 | `InterPro:IPR044712` only |
+| `GO:0055085` IEA GO_REF:0000002 | `InterPro:IPR002067` + `InterPro:IPR044712` |
+| `GO:0015215` IEA GO_REF:0000117 | `ARBA:ARBA00027812` |
+| `GO:0005739` IEA GO_REF:0000120 | `ARBA:ARBA00026962` + `UniProtKB:Q8BMG8` + `ensembl:ENSMUSP00000022908` |
+| `GO:0005743` IEA GO_REF:0000044 | `UniProtKB-SubCell:SL-0168` |
+
+`IPR018108` is cited by no row for this gene at all. Two consequences worth keeping:
+
+1. The `GO:0006862` row rests on **IPR044712, the substrate-specific SLC25A32-like signature** — not on
+   a generic carrier signature. So InterPro2GO is taking a family-specific signature and emitting a
+   generic *nucleotide transport* term when it had the information to be specific. That is a reportable
+   InterPro2GO mapping defect rather than a limitation of the evidence on this gene.
+2. The `GO:0005739` GO_REF:0000120 row rests on an **ARBA rule plus the mouse ortholog**, not on the
+   UniProt Mitochondrion keyword (that is the separate GO_REF:0000044 row). Per CLAUDE.md an ARBA
+   association is an unvetted prediction, so that row is kept on the gene's own IDA/HTP evidence and
+   UniProt's curated location, not on the strength of its mapping.
+
+**One line of evidence, not two, for the inner membrane by similarity.** The `GO:0005743` ISS row
+(`GO_REF:0000024`) and the `GO:0005743` IGI row both carry `UniProtKB:Q6IZB5` as `WITH/FROM` and both
+trace to PMID:15140890. The "Localization" section above lists IGI and ISS separately, which is right
+as a list of rows but should not be read as two independent confirmations.
+
+**Still open.** The two `GO:0008517` folate-transporter-activity TAS rows remain `KEEP_AS_NON_CORE`.
+The case for `MARK_AS_OVER_ANNOTATED` under `projects/ENZYME_SPECIFICITY.md` is real — the mouse study
+found mitochondrial folate uptake intact in *every* `Slc25a32` mutant [PMID:35727412 "None of the
+Slc25a32 mutations hindered the mitochondrial uptake of folate."], and UniProt's CAUTION calls the
+folate effect indirect — and it is flagged in the row's `reason` for a curator rather than decided
+here. Either way the UniProt CAUTION is evidence *against* a core folate role and must not be read as
+support for the activity; both `GO:0008517` rows would have to flip together.

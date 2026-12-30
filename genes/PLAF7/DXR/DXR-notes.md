@@ -1,0 +1,13 @@
+# DXR in the 3D7 MEP pathway
+
+PF3D7_1467300 (also PF14_0641, UniProt Q8IKG4) encodes canonical DXP reductoisomerase, the enzyme at `dxr_activity` in the MEP pathway module. DXS makes DXP. DXR then converts DXP to MEP using NADPH. This is the first committed reaction of the pathway and the second reaction when counting from pyruvate and glyceraldehyde 3-phosphate. UniProt gives the physiological direction as RHEA:13719. PfDXR kinetics were measured in an NADPH-dependent assay. [MEP pathway module](../../../modules/mep_isoprenoid_precursor_biosynthesis.yaml) · [PfDXR kinetic characterization](https://pubmed.ncbi.nlm.nih.gov/22894148/) · [Directional reaction](https://www.rhea-db.org/rhea/13719)
+
+The two publications behind the experimental catalytic annotations report enzyme inhibition and structures with bound inhibitors. Their cached abstracts identify the enzyme. The net reaction and the direction of NADPH use are documented separately in the curated catalytic record and kinetic study. Figure 2B of the localization study compares native PfDxr staining with the apicoplast marker PfACP. This supports localization at the organelle level. [Chofor et al.](https://pubmed.ncbi.nlm.nih.gov/25781377/) · [Sooriyaarachchi et al.](https://pubmed.ncbi.nlm.nih.gov/27487410/) · [Localization, Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC3087763/#pone-0019334-g002)
+
+## Bound metal and biological assembly
+
+PDB 5JAZ identifies manganese in the deposited PfDXR complex. Biological assembly 1 is an author- and software-assigned homodimer (A2). Both protein chains map to 3D7 DXR, UniProt Q8IKG4. Assembly stoichiometry supports a gene-level Dxr complex annotation. The structure establishes a bound Mn(II) ion under the crystallographic conditions. It does not establish which divalent ion occupies the active site in living parasites. Swiss-Prot assigns magnesium binding by similarity to the HB3 enzyme. [5JAZ structure](https://www.rcsb.org/structure/5JAZ) · [Assembly 1](https://data.rcsb.org/rest/v1/core/assembly/5JAZ/1) · [Protein entity](https://data.rcsb.org/rest/v1/core/polymer_entity/5JAZ/1)
+
+## PAINT follow-up
+
+The 3D7 enzyme already receives GO:0030604 from PTN000776155 in PTHR30525. Its experimental activity is one of the four seeds for that family-root assertion. The distinct GO:1990065 complex assertion sits at PTN000776172 on a proteobacterial branch. The 3D7 leaf PTN001253978 falls outside that branch. Candidate PAINT request: assess a eukaryotic placement for Dxr complex membership using the 3D7 biological assembly as evidence, and check other members independently before moving the assertion deeper. [Family review](../../../interpro/panther/PTHR30525/PTHR30525-review.yaml) · [3D7 phylogenetic context](DXR-phylo.yaml)

@@ -25,3 +25,10 @@
 - Neuron apoptosis ISO: muscle protein acting non-cell-autonomously via retrograde signalling;
   over-annotated.
 - No NEW rows.
+
+## 2026-12-14 small-GTPase review
+
+GO:0035022 remains in GO. Under the project’s option-C decision, the Rac row from mouse Musk
+maps to the existing skeletal muscle acetylcholine-gated channel clustering term (GO:0071340).
+The donor study measured agrin-induced receptor clustering in muscle cells. Its separate Rac1
+mechanism is retained with FNTA in the receptor kinase core function. [PMID:14622576]

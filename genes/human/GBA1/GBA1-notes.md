@@ -16,15 +16,12 @@ incorporate into this review.
 GBA1 encodes lysosomal acid glucosylceramidase. The UniProt record summarizes the
 core activity as lysosomal hydrolysis of glucosylceramides to ceramides and glucose,
 with a pH optimum in the acidic lysosomal range and activation by saposins A/C
-[UniProt:P04062 "Glucosylceramidase that catalyzes, within the lysosomal compartment,
-the hydrolysis of glucosylceramides/GlcCers ... into free ceramides ... and glucose"].
+[source: file:human/GBA1/GBA1-uniprot.txt "Glucosylceramidase that catalyzes, within the lysosomal compartment, the hydrolysis of glucosylceramides/GlcCers ... into free ceramides ... and glucose"].
 
 The glucosylceramide catabolic role is repeatedly supported by experimental papers:
 saposin A/C assays state that glucosylceramide degradation in lysosomes is accomplished
 by glucosylceramidase and that saposin C promotes membrane binding of GCase
-[PMID:9201993 "The degradation of glucosylceramide in lysosomes is accomplished by
-glucosylceramidase"; PMID:9201993 "saposin C is responsible for the membrane binding
-of glucosylceramidase"]. Disease-variant and substrate assays also support
+[source: PMID:9201993 "The degradation of glucosylceramide in lysosomes is accomplished by glucosylceramidase"] [source: PMID:9201993 "Sap C is responsible for the membrane binding of glucosylceramidase"]. Disease-variant and substrate assays also support
 glucosylceramidase activity and glucosylceramide catabolism [PMID:16293621
 "Analyses of variant acid beta-glucosidases"; PMID:15916907 "Use of fluorescent
 substrates for characterization of Gaucher disease mutations"; PMID:24022302
@@ -67,10 +64,7 @@ GBA1 has direct but non-core side activities. It can hydrolyze bile-acid glucosi
 and therefore has a beta-glucosidase side activity [PMID:22659419 "GBA1 also
 hydrolyses BG"; PMID:22659419 "GBA1 as a bile acid beta-glucosidase"]. It can also
 catalyze cholesterol glucosylation by transglucosylation and hydrolyze glucosylated
-cholesterol [PMID:24211208 "GBA1 was found to be the responsible enzyme for
-cholesterol glucosylation activity"; PMID:26724485 "GBA is able to form GlcChol by
-transglucosylation of cholesterol"; PMID:26724485 "GlcChol is ... also an excellent
-substrate for hydrolysis by GBA"]. These support non-core cholesterol metabolism,
+cholesterol [PMID:24211208; quoted from the paper, not in our copy: GBA1 was found to be the responsible enzyme for cholesterol glucosylation activity] [source: PMID:26724485 "GBA is able to form GlcChol by transglucosylation of cholesterol"] [source: PMID:26724485 "GlcChol is ... also an excellent substrate for hydrolysis by GBA"]. These support non-core cholesterol metabolism,
 glycolipid biosynthesis, glucosyltransferase, and steryl-beta-glucosidase annotations.
 
 Ceramide, sphingosine, inflammatory, MAPK, and IL-6 annotations are downstream
@@ -155,3 +149,17 @@ GO:0042176 regulation of protein catabolic process (TOO_GENERAL here);
 GO:1904457 positive regulation of neuronal action potential (UNDECIDED here).
 For a lysosomal hydrolase the hormone-response and TOR-signalling rows are typical
 indirect over-annotations, so these are candidates for a later re-check.
+
+## 2026-12-08 correction: ALR proposed term (moved here from the generated PN notes)
+
+`GBA1-pn-notes.md` claims this review carries a `proposed_new_terms` entry for autophagic
+lysosome reformation (ALR), and one for lysosomal glucosylceramide catabolic process. It
+carries neither, and that is deliberate. It raises ALR only as a suggested question, and its
+GO:0007040 row says "No new reformation-specific term is asserted." PMID:27378698 shows that
+loss of GCase activity impairs ALR (reduced phospho-S6K, Rab7 accumulation, rescue by
+recombinant GCase). That is necessity evidence, not evidence that GCase does a step of
+lysosome regeneration, so under the participation rule GBA1 would not take an ALR term even
+once GO creates one. The ALR term request belongs with the ALR machinery reviews (AP5M1,
+ZFYVE26, SPG11, PIP5K1B), which already make it. The same correction is appended to the
+generated PN notes file. This file is the durable copy, because that one is regenerated
+from the PN dossier.

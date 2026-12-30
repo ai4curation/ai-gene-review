@@ -1,5 +1,7 @@
 # FLNA source and context guide
-The review preserves 150 genuine seed rows covering 151 TSV rows and all 152 original QuickGO contexts. Stored decisions are 25 ACCEPT, 100 KEEP_AS_NON_CORE, 11 MODIFY, 7 UNDECIDED, 2 MARK_AS_OVER_ANNOTATED and 5 TOO_GENERAL. Original-context counts are 26 ACCEPT, 101 KEEP_AS_NON_CORE, 11 MODIFY, 7 UNDECIDED, 2 MARK_AS_OVER_ANNOTATED and 5 TOO_GENERAL. There are three unchanged natural products, two cores, and no NEW annotations or supporting-text quotations. [Evidence synthesis](FLNA-source-evidence.md) records biological and access boundaries.
+The original review preserved 150 genuine seed rows covering 151 TSV rows and all 152 original QuickGO contexts. Stored decisions are 25 ACCEPT, 100 KEEP_AS_NON_CORE, 11 MODIFY, 7 UNDECIDED, 2 MARK_AS_OVER_ANNOTATED and 5 TOO_GENERAL. Original-context counts are 26 ACCEPT, 101 KEEP_AS_NON_CORE, 11 MODIFY, 7 UNDECIDED, 2 MARK_AS_OVER_ANNOTATED and 5 TOO_GENERAL. There are three unchanged natural products, two cores, and no NEW annotations or supporting-text quotations. [Evidence synthesis](FLNA-source-evidence.md) records biological and access boundaries.
+The December force-transmission revision represents the two actin-organization assignments separately. The counts and stored indices below describe the original projection.
+
 ## Deterministic projection
 Two source collapses are retained rather than repaired by hand. The source TSV and seeded machine fields are not edited. The original JSON contexts remain in the reproducible private projection proof; their original identifiers, assigners and extension differences are preserved below.
 | Stored index (zero-based) | Raw index | QuickGO ID | Assigning database | Reference | Extensions |

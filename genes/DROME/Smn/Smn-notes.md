@@ -54,3 +54,10 @@
 ## 2026-10-28 review fixes
 
 Removed the restating manual-file quote from the NEW GO:0140597 row (PMID:18621711 covers it); cited the manual's synthesis of the conflicting minor-intron splicing reports on the PMID:22813737 splicing row instead.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- RNA binding is now KEEP_AS_NON_CORE. Human, zebrafish and C. elegans SMN bind RNA directly (PMID:9668169,
+  PMID:10196366, abstracts). No assay of the fly protein was found.
+- Cholinergic transmission rows stay over-annotated because cholinergic transmission was never recorded.
+- Receptor clustering is reduced by neuronal or by muscle Smn knockdown (PMID:18791638), so it is not only non-autonomous.

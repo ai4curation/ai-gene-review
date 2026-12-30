@@ -69,3 +69,13 @@ nucleoplasm -> KEEP_AS_NON_CORE (genuine, tied to transcriptional moonlighting).
 - E2 binding / ligase complex -> ACCEPT (support core).
 - AR/Wnt/transcription/nucleus -> KEEP_AS_NON_CORE (moonlighting).
 - protein binding IPI, zinc ion binding -> KEEP_AS_NON_CORE.
+
+## 2026-12-08 correction: PMID:27863242 is a mis-keyed reference
+
+The GOA IDA rows citing PMID:27863242 (Shao et al. 2016, cryo-EM of translational
+GTPase complexes) do not come from that paper: its full text (PMC5119991) never
+mentions RNF14, RNF25 or GCN1. They record findings of PMID:36638793 (Oltion et al.
+2023), which the UniProt entry cites. The earlier notes line listing "GO:0085020
+protein K6-linked ubiquitination (IDA PMID:27863242, ...)" should be read with that
+correction; the K6 claim is supported by PMID:36638793 and PMID:37951216. The review
+now carries a WRONG_REFERENCE source defect on each affected row.

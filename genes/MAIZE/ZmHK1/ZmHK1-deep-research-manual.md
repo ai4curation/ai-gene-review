@@ -26,7 +26,7 @@ from cached publications (publications/PMID_*.md) and PubMed searches
   binds iP best, tZ and cZ nearly equally, DZ poorly, adenine not at all
   [PMID:21778179 "ZmHK1 bound tZ and cZ almost equally well with moderate affinity"].
 - Plant membrane assay (transient expression in N. benthamiana): free bases are the active
-  ligands, ribosides bind weakly; ZmHK1 binding is strongly pH-dependent, maximal at pH 9
+  ligands, ribosides bind weakly; ZmHK1 binding is strongly pH-dependent, maximal at pH 9.5
   [PMID:25609827 "Thus ZmHK1 has a unique property: unlike the other receptors, it binds with
   equal affinity the trans- and cis-isomer of zeatin."].
 - Additional ligand-profiling studies with ZmHK1 in the bacterial assay: topolins

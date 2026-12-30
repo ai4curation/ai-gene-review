@@ -1,0 +1,5 @@
+# Human TRMT2A evidence notes
+
+Carter et al. mapped the catalytic contact to U54 in cytosolic tRNAs. In the HeLa interactome study, the purification targets polyadenylated RNA. Dai et al. separately validated TRMT2A interaction with mRNA by crosslinking and immunoblot. Those two approaches support specific mRNA binding, independently of the tRNA contacts. [FICC-Seq](https://pubmed.ncbi.nlm.nih.gov/31361898/) · [mRNA interactome](https://pubmed.ncbi.nlm.nih.gov/22658674/) · [TRMT2A immunoblot](https://pubmed.ncbi.nlm.nih.gov/34556860/)
+
+The two C-methyltransferase rows derive from studies that measured mRNA-associated m5U. Reciprocal perturbation changed the m5U signal in purified mRNA, and deletion reduced the signal in a second enriched mRNA preparation. The measurements support a secondary substrate class. Neither study mapped a specific modified uridine in an endogenous mRNA. [Perturbation and mass spectrometry](https://pubmed.ncbi.nlm.nih.gov/34123281/) · [Independent knockout](https://pubmed.ncbi.nlm.nih.gov/34556860/)

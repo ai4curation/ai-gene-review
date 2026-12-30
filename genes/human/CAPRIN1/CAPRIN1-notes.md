@@ -26,8 +26,7 @@ A discrete G3BP1-binding region is annotated at residues 360-381
 
 The old names in the record — "GPI-anchored protein p137", "membrane component chromosome
 11 surface marker 1" — are historical and wrong. UniProt carries an explicit caution:
-[UniProtKB:Q14444 CC CAUTION, "Was originally thought to be a GPI-anchored membrane
-protein."]. There is no transmembrane segment, signal peptide or lipid-anchor feature in
+[source: file:human/CAPRIN1/CAPRIN1-uniprot.txt "Was originally thought to be a GPI-anchored membrane protein."] (CC CAUTION). There is no transmembrane segment, signal peptide or lipid-anchor feature in
 the record. This matters for the review, because GOA still carries a `GO:0016020 membrane`
 row from an NK-cell membrane-fraction proteomics screen (PMID:19946888).
 
@@ -51,9 +50,7 @@ so their own evidence is mRNA-specific rather than generic RNA binding.
 found in stress granules, P bodies, and messenger RNA transport granules, we have developed
 and applied a variety of NMR methods for studies of condensed IDR states to provide insights
 into interactions driving and modulating phase separation."] UniProt's DOMAIN block states
-it directly: [UniProtKB:Q14444 CC DOMAIN, "The C-terminal disordered region undergoes
-liquid-liquid phase separation (LLPS) for the formation of a membraneless compartment that
-concentrates mRNAs with associated regulatory factors"].
+it directly: [source: file:human/CAPRIN1/CAPRIN1-uniprot.txt "The C-terminal disordered region undergoes liquid-liquid phase separation (LLPS) for the formation of a membraneless compartment that concentrates mRNAs with associated regulatory factors"] (CC DOMAIN).
 
 **ATP as a modulator of that condensation, not a catalytic cofactor.**
 [PMID:36040869 "Upon phase separation, CAPRIN1 molecules in the condensed phase are neutral
@@ -69,8 +66,7 @@ phosphorylation patterns control phase separation propensity with RNA, including
 subcompartmentalization, and tune deadenylation and translation rates in vitro."] UniProt
 records the tyrosine kinase and the recruited enzyme: nine `MOD_RES ... Phosphotyrosine; by
 EPHA4` sites (625, 636, 639, 651, 662, 665, 670) with evidence `ECO:0000269|PubMed:31439799`,
-and [UniProtKB:Q14444 CC FUNCTION, "In these cytoplasmic ribonucleoprotein granules, CAPRIN1
-mediates recruitment of CNOT7 deadenylase, leading to mRNA deadenylation and degradation"].
+and [source: file:human/CAPRIN1/CAPRIN1-uniprot.txt "In these cytoplasmic ribonucleoprotein granules, CAPRIN1 mediates recruitment of CNOT7 deadenylase, leading to mRNA deadenylation and degradation"] (CC FUNCTION).
 This is modelled as a production GO-CAM, `gomodel:63894f2500001378` ("FMR1 and CAPRIN1
 undergo liquid-liquid phase separation following phosphorylation, leading to formation of
 non-membrane-bounded organelle that prevent mRNA translation"), whose CAPRIN1 nodes are

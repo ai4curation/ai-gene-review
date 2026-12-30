@@ -49,8 +49,7 @@
   process [Eur Biophys J 2010, s00249-010-0600-4].
 - The octamer can simultaneously bind two membranes and promote cardiolipin-dependent lipid transfer between liposomes
   mimicking contact-site composition (≈30 mol% cardiolipin); transfer is lost when cardiolipin is replaced by
-  phosphatidylglycerol [PMC1697860 "Novel Lipid Transfer Property of Two Mitochondrial Proteins that Bridge the Inner
-  and Outer Membranes"].
+  phosphatidylglycerol [PMC1697860; quoted from the paper, not in our copy: Novel Lipid Transfer Property of Two Mitochondrial Proteins that Bridge the Inner and Outer Membranes].
 
 ## Functional coupling to ANT / VDAC and the phosphocreatine shuttle
 

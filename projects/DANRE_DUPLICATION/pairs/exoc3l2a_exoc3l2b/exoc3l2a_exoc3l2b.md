@@ -69,7 +69,7 @@ tnfaip2b and exoc3l1 genes, each only about 17-22% identical to either copy. Gar
 pattern, and the exoc3l2a neighbourhood maps to the EXOC3L2 region of human chromosome 19, not to EXOC3L4 or TNFAIP2
 on chromosome 14 ([RESULTS.md](../../../../genes/DANRE/exoc3l2a/exoc3l2a-bioinformatics/RESULTS.md)). ZFIN's
 names are right; the PANTHER orthology call is not. Mouse work lists these paralogs as separate vertebrate genes:
-[PMID:36362885 "Notably, Exoc3 has four homologous genes, called Exoc3-like 1 (Exoc3l1), Exoc3-like 2 (Exoc3l2), Exoc2-like 3 (Exoc3l3, also called tumor necrosis factor, alpha-induced protein 2, Tnfaip2) and Exoc3-like 4 (Exoc3l4) in vertebrates."]
+[source: PMID:36362885 "Notably, Exoc3 has four homologous genes, called Exoc3-like 1 (Exoc3l1), Exoc3-like 2 (Exoc3l2), Exoc2-like 3 (Exoc3l3, also called tumor necrosis factor, alpha-induced protein 2, Tnfaip2) and Exoc3-like 4 (Exoc3l4) in vertebrates."]
 
 **Identity.** 50.9% identity, 63.6% similarity over 992 columns
 ([annotation-comparison.md](annotation-comparison.md)). The whole EXOC3L2 lineage evolves fast: neither copy nor gar is more than 39% identical to human EXOC3L2.
@@ -83,9 +83,9 @@ and the N-terminal region (43.5% and 43.1%). Neither copy is truncated
 This fits relaxed constraint or adaptive change in exoc3l2a, but does not show a change in function.
 
 **Biochemistry.** None for either zebrafish protein. For human EXOC3L2:
-[PMID:21566143 "Myc-tagged EXOC3L2 co-precipitates with the exocyst protein EXOC4, and immunofluorescence detection of EXOC3L2 shows partial subcellular colocalization with EXOC4 and EXOC7."]
+[source: PMID:21566143 "Myc-tagged EXOC3L2 co-precipitates with the exocyst protein EXOC4, and immunofluorescence detection of EXOC3L2 shows partial subcellular colocalization with EXOC4 and EXOC7."]
 Whether EXOC3L2 replaces EXOC3 in the complex or acts separately is open:
-[PMID:30086153 "Therefore, it will be relevant to determine whether EXOC3 paralogs, particularly M-Sec and EXOC3L2, are interchangeable subunits that are selectively assembled into different functional variants of the exocyst complex, or independent operators."]
+[source: PMID:30086153 "Therefore, it will be relevant to determine whether EXOC3 paralogs, particularly M-Sec and EXOC3L2, are interchangeable subunits that are selectively assembled into different functional variants of the exocyst complex, or independent operators."]
 
 **Does each copy keep the ancestral molecular function?** Probably. Both keep the domains of the family, but no
 activity has been measured for either, and the ancestral molecular function of EXOC3L2 is itself not established.
@@ -94,15 +94,15 @@ activity has been measured for either, and the ancestral molecular function of E
 
 **exoc3l2a: endothelium.** An endothelial TRAP-seq screen found exoc3l2a enriched, and whole-mount in situ
 hybridization confirmed it:
-[PMID:40613926 "In situ hybridization for three of these genes– exoc3l2a, slc22a7b.1, and bpifc–, confirmed their endothelial-specific expression pattern"]
-[PMID:40613926 "Whole mount in situ hybridization of 24 hpf wild type zebrafish probed for exoc312a"] (the legend's
+[source: PMID:40613926 "In situ hybridization for three of these genes– exoc3l2a, slc22a7b.1, and bpifc–, confirmed their endothelial-specific expression pattern"]
+[source: PMID:40613926 "Whole mount in situ hybridization of 24 hpf wild type zebrafish probed for exoc312a"] (the legend's
 spelling). It is also part of the endothelial signature of the caudal hematopoietic tissue niche:
-[PMID:37119815 "There are numerous genes identified by this study that were not previously associated with the HSPC niche, including several with activities related to endocytosis and membrane trafficking: ap1b1, dab2, pxk, exoc3l2a and snx8."]
+[source: PMID:37119815 "There are numerous genes identified by this study that were not previously associated with the HSPC niche, including several with activities related to endocytosis and membrane trafficking: ap1b1, dab2, pxk, exoc3l2a and snx8."]
 
 **exoc3l2b: neural crest, dorsal hindbrain, pharyngeal arches.** The only curated in situ data come from a study of
 Ovo1 that calls the gene "sec6". ZFIN assigns these data to exoc3l2b (ZDB-PUB-100518-8; RESULTS.md, section 6).
-[PMID:20463035 "Surprisingly, we found that rab3c, rab12, rab11fip2 and sec6 were all highly enriched in premigratory NC cells at 12 hpf, the same stage at which we performed the microarray and first detected the Ovo1 morphant phenotype ( Fig. 5B-E )."]
-[PMID:20463035 "At earlier stages, expression of all four genes was ubiquitous throughout the embryo but later became enriched in the NC at 12 hpf and in the dorsal hindbrain and pharyngeal arches at 24-72 hpf (data not shown)."]
+[source: PMID:20463035 "Surprisingly, we found that rab3c, rab12, rab11fip2 and sec6 were all highly enriched in premigratory NC cells at 12 hpf, the same stage at which we performed the microarray and first detected the Ovo1 morphant phenotype ( Fig. 5B-E )."]
+[source: PMID:20463035 "At earlier stages, expression of all four genes was ubiquitous throughout the embryo but later became enriched in the NC at 12 hpf and in the dorsal hindbrain and pharyngeal arches at 24-72 hpf (data not shown)."]
 The later-stage pattern was not shown. I have not seen the probe sequence, so I cannot confirm it is specific to
 exoc3l2b rather than exoc3 or exoc3l2a.
 
@@ -117,8 +117,8 @@ mesonephros, spleen and ovary. Gar exoc3l2 is called in a similar broad set of t
 resolved ([RESULTS.md](../../../../genes/DANRE/exoc3l2a/exoc3l2a-bioinformatics/RESULTS.md)).
 
 **Pre-duplication state.** Mouse Exoc3l2 is expressed in both of the tissues the zebrafish copies are reported in:
-[PMID:21566143 "The brain sections were stained for EXOC3l2 together with PECAM and expression of EXOC3l2 was detected in endothelial cells, particularly in the larger vessels"]
-[PMID:36362885 "GFP expression was also observed in non-endothelial cells, which are most likely cranial neural crest cells (Figure 1c)."]
+[source: PMID:21566143 "The brain sections were stained for EXOC3l2 together with PECAM and expression of EXOC3l2 was detected in endothelial cells, particularly in the larger vessels"]
+[source: PMID:36362885 "GFP expression was also observed in non-endothelial cells, which are most likely cranial neural crest cells (Figure 1c)."]
 If endothelium plus cranial neural crest is the ancestral pattern, the zebrafish reports fit a split of those two
 domains between the copies. No cell-resolved gar data exist to test this, and the zebrafish evidence is two
 single-copy studies, one of them with a probe I cannot check.
@@ -128,18 +128,18 @@ single-copy studies, one of them with a probe I cannot check.
 **Zebrafish:** none for either copy. No mutant, morphant or overexpression study of exoc3l2a or exoc3l2b has been
 published. In the Ovo1 study, "sec6" (exoc3l2b per ZFIN) was only measured as a target gene, up-regulated in Ovo1
 morphants and after blocking Wnt/Tcf:
-[PMID:20463035 "Interestingly, we also found significant upregulation of rab3c, rab11fip2 and sec6 in embryos overexpressing the dnTcf3 transgene when compared with wild-type controls ( Fig. 5F )."]
+[source: PMID:20463035 "Interestingly, we also found significant upregulation of rab3c, rab11fip2 and sec6 in embryos overexpressing the dnTcf3 transgene when compared with wild-type controls ( Fig. 5F )."]
 Its function was not tested.
 
 **Mammalian single-copy ortholog (context).**
 
-- Human endothelial cells: [PMID:21566143 "Finally, we show that exoc3l2 silencing inhibits VEGF receptor 2 phosphorylation and VEGFA-directed migration of cultured endothelial cells."]
-- Mouse knockout: [PMID:36362885 "Most of the Exoc3l2 KO embryos died in utero and showed hemorrhage, abnormal heart and brain development."]
+- Human endothelial cells: [source: PMID:21566143 "Finally, we show that exoc3l2 silencing inhibits VEGF receptor 2 phosphorylation and VEGFA-directed migration of cultured endothelial cells."]
+- Mouse knockout: [source: PMID:36362885 "Most of the Exoc3l2 KO embryos died in utero and showed hemorrhage, abnormal heart and brain development."]
   Deletion in the endothelial and hematopoietic lineages reproduces this:
-  [PMID:36362885 "Conditional KO animals lacking Exoc3l2 in hematopoietic and endothelial lineages showed similar phenotypes, such as hemorrhage and heart defects, indicating that Exoc3l2 in hematopoietic and endothelial lineages is responsible for normal cardiovascular development."]
+  [source: PMID:36362885 "Conditional KO animals lacking Exoc3l2 in hematopoietic and endothelial lineages showed similar phenotypes, such as hemorrhage and heart defects, indicating that Exoc3l2 in hematopoietic and endothelial lineages is responsible for normal cardiovascular development."]
   It is not needed for postnatal retinal angiogenesis:
-  [PMID:36362885 "Inducible KO in endothelial cells during postnatal retinal development resulted in normal angiogenesis in the retina, indicating that Exoc3l2 is dispensable for postnatal angiogenesis in the retina."]
-- Human patients: [PMID:30327448 "We propose that biallelic EXOC3L2 mutations lead to a novel syndrome that affects hindbrain development, kidney and possibly the bone marrow."]
+  [source: PMID:36362885 "Inducible KO in endothelial cells during postnatal retinal development resulted in normal angiogenesis in the retina, indicating that Exoc3l2 is dispensable for postnatal angiogenesis in the retina."]
+- Human patients: [source: PMID:30327448 "We propose that biallelic EXOC3L2 mutations lead to a novel syndrome that affects hindbrain development, kidney and possibly the bone marrow."]
 
 These show what the ancestral gene did in mammals, not how the work is divided between the zebrafish copies.
 

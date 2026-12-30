@@ -52,8 +52,7 @@ resides in the apical membrane" (UniProt SUBCELLULAR LOCATION note; PMID:1550159
 - Apical/luminal in human brain capillary endothelium, plus pyramidal neurons [PMID:15501592
   "...localized by confocal laser scanning microscopy to the luminal side of brain capillary
   endothelial cells"; "MRP5 protein was present in pyramidal neurons"].
-- RPE: present on both apical and basolateral surfaces of human fetal RPE [PMID:28112518;
-  PMID:31791063 "Most drug transporters showed similar abundance on both RPE surfaces"].
+- RPE: present on both apical and basolateral surfaces of human fetal RPE [source: PMID:31791063 "Most drug transporters showed similar abundance on both RPE surfaces"] (PMID:28112518).
 - Rat BBB study found Mrp5 NOT on the microvessel luminal surface, but in ependymal cells
   [PMID:18619525 "...Mrp5 (Abcc5) were not detected on the luminal surface using either method";
   "Mrp5...detected in the ependymal cells lining the ventricle"]. Localization is thus

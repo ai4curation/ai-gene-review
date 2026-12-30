@@ -29,3 +29,7 @@ returned the 2026-05-30 GO Central IBA and a 2013 SGD IMP from PMID:15772085 for
 `GO:0030163` on S. cerevisiae `CYM1`; its query for the second PAINT donor,
 `UniProtKB:Q76NL8`, returned the same 2026-05-30 PAINT IBA and a direct GeneDB
 IDA row to `GO:0042540 hemoglobin catabolic process`.
+
+## Submitochondrial localization
+
+The intermembrane-space transfer originally had a published basis in budding yeast. [PMID:15772085 "Here we describe the identification of Mop112, a novel metallopeptidase of the pitrilysin family M16 localized in the intermembrane space of yeast mitochondria."] The follow-up placed endogenous Cym1 in the matrix. [PMID:21621546 "Revisiting the submitochondrial localization of Cym1 revealed that endogenous Cym1/Mop112 is localized to the matrix space, as has been previously reported for the plant and human homologues."] The fission yeast screen used YFP fusions and resolves organelle localization only. [PMID:16823372 "Next, we determined the localization of 4,431 proteins, corresponding to approximately 90% of the fission yeast proteome, by tagging each ORF with the yellow fluorescent protein."] The imported intermembrane-space ISS row therefore lacks a current donor basis. The existence of a second pool in fission yeast remains an experimental question.

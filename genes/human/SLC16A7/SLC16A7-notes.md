@@ -7,7 +7,7 @@ UniProt: O60669 (MOT2_HUMAN). HGNC:10928. Gene **SLC16A7**, protein **Monocarbox
 MCT2 is a **proton-coupled (H+-linked), high-affinity monocarboxylate (L-lactate / pyruvate / ketone body) transporter** of the plasma membrane, i.e. an electroneutral 1:1 H+:monocarboxylate symporter.
 
 - UniProt curated FUNCTION: "Proton-coupled monocarboxylate symporter." and catalyzes transport of "monocarboxylates such as L-lactate, pyruvate and ketone bodies, acetoacetate, beta-hydroxybutyrate and acetate" [file:human/SLC16A7/SLC16A7-uniprot.txt "Proton-coupled monocarboxylate symporter"].
-- **Highest pyruvate affinity of the MCTs.** The cloning/characterization paper established MCT2 as an H+/monocarboxylate transporter whose "unique biochemical feature ... is its high affinity for the transport of pyruvate (apparent Km of 25 microM), implying that it is a primary pyruvate transporter in man" [PMID:9786900 "the unique biochemical feature of human MCT2 is its high affinity for the transport of pyruvate (apparent Km of 25 microM)"]. The same paper states the kinetic properties "fulfill the criteria to establish it as a H+/monocarboxylate transporter" [PMID:9786900 "fulfill\nthe criteria to establish it as a H+/monocarboxylate transporter"].
+- **Highest pyruvate affinity of the MCTs.** The cloning/characterization paper established MCT2 as an H+/monocarboxylate transporter whose "unique biochemical feature ... is its high affinity for the transport of pyruvate (apparent Km of 25 microM), implying that it is a primary pyruvate transporter in man" [PMID:9786900 "the unique biochemical feature of human MCT2 is its high affinity for the transport of pyruvate (apparent Km of 25 microM)"]. The same paper states the kinetic properties "fulfill the criteria to establish it as a H+/monocarboxylate transporter" [source: PMID:9786900 "fulfill the criteria to establish it as a H+/monocarboxylate transporter"].
 - **Proton coupling is direct and experimentally localized.** The cryo-EM/functional study directly demonstrated H+-coupled transport: pyruvate influx is reciprocal to intracellular acidification, and the conserved Asp293 is required for proton coupling (D293N reduces proton-dependent symport but not substrate counterflow) [PMID:32415067 "These data confirm an H+-coupled pyruvate transport of MCT2"] [PMID:32415067 "Asp293 is strictly conserved in all identified proton-linked monocarboxylate transporters"].
 
 ## Molecular function GO terms (verified via QuickGO)
@@ -21,7 +21,7 @@ MCT2 is a **proton-coupled (H+-linked), high-affinity monocarboxylate (L-lactate
 
 ## Homodimer and cooperative transport
 
-MCT2 is a functional homodimer; dimerization is required for cooperative transport (positive cooperativity, Hill coefficient ~1.6) [PMID:32415067 "MCT2 exists as a homodimer"] [PMID:32415067 "dimerization is\nfunctionally required and both subunits work cooperatively in transporting\nsubstrate"]. This supports **GO:0042802 identical protein binding** (IDA), which is informative (self-association) and is retained; it is not reduced to bare protein binding.
+MCT2 is a functional homodimer; dimerization is required for cooperative transport (positive cooperativity, Hill coefficient ~1.6) [PMID:32415067 "MCT2 exists as a homodimer"] [source: PMID:32415067 "dimerization is functionally required and both subunits work cooperatively in transporting substrate"]. This supports **GO:0042802 identical protein binding** (IDA), which is informative (self-association) and is retained; it is not reduced to bare protein binding.
 
 ## Ancillary subunit EMBIGIN (chaperone / complex membership)
 
@@ -53,7 +53,7 @@ Caveat (debated necessity): the human cryo-EM study found that mEGFP-MCT2 locali
 
 ## Tissue expression
 
-High in testis; moderate-to-low in spleen, heart, kidney, pancreas, skeletal muscle, brain, leukocytes; restricted in normal tissues but widely expressed in cancer cells [file:human/SLC16A7/SLC16A7-uniprot.txt "High expression in"] testis [PMID:9786900 "Human MCT2 mRNA expression was restricted in normal human tissues but widely\nexpressed in cancer cell lines"].
+High in testis; moderate-to-low in spleen, heart, kidney, pancreas, skeletal muscle, brain, leukocytes; restricted in normal tissues but widely expressed in cancer cells [file:human/SLC16A7/SLC16A7-uniprot.txt "High expression in"] testis [source: PMID:9786900 "Human MCT2 mRNA expression was restricted in normal human tissues but widely expressed in cancer cell lines"].
 
 ## Action summary
 

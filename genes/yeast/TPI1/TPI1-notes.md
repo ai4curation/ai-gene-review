@@ -1,7 +1,7 @@
 # TPI1 notes (P00942, YDR050C)
 
-- Sole triose-phosphate isomerase in S. cerevisiae, EC 5.3.1.1 [UniProt:P00942 "Reaction=D-glyceraldehyde 3-phosphate = dihydroxyacetone phosphate;"]; homodimer [UniProt:P00942 "SUBUNIT: Homodimer."].
-- Glycolysis and gluconeogenesis pathway assignments [UniProt:P00942 "PATHWAY: Carbohydrate biosynthesis; gluconeogenesis."].
+- Sole triose-phosphate isomerase in S. cerevisiae, EC 5.3.1.1 [source: file:yeast/TPI1/TPI1-uniprot.txt "Reaction=D-glyceraldehyde 3-phosphate = dihydroxyacetone phosphate;"]; homodimer [source: file:yeast/TPI1/TPI1-uniprot.txt "SUBUNIT: Homodimer."].
+- Glycolysis and gluconeogenesis pathway assignments [source: file:yeast/TPI1/TPI1-uniprot.txt "PATHWAY: Carbohydrate biosynthesis; gluconeogenesis."].
 - Null phenotype [PMID:11329176 "The Deltatpi1 null mutant was unable to grow on glucose as the sole carbon source."]; DHAP accumulation and switch to glycerol [PMID:11329176 "causes an accumulation of only one of the two trioses, dihydroxyacetone phosphate, and this produces a shift in the final product of glucose catabolism from ethanol to glycerol"].
 - Purified yeast TIM [PMID:236471 "Triosephosphate isomerase from yeast."] (title only cached).
 - Cytosolic GFP signal [PMID:27385335 "exhibited a very prominent cytosolic distribution"].

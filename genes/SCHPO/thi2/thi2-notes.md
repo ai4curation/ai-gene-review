@@ -7,10 +7,10 @@ Fetch check: `just fetch-gene SCHPO thi2` fetched `AC   P40998; O74785;` (THI4_S
 - Historical: Schweingruber 1991 defined complementation groups thi2, thi3 (=nmt1) and thi4 [PMID:1868574 "The genes thi2, thi3 and thi4 control thiamine biosynthesis and probably code for thiamine biosynthetic enzymes."].
 
 ## Evidence
-- UniProt (HAMAP MF_03158): single-turnover ADP-thiazole synthase using NAD+ and glycine, sulfur from own cysteine (Cys-215 in pombe), Fe-dependent, homo-octamer [UniProt:P40998 "Catalyzes the conversion of NAD and glycine to adenosine diphosphate 5-"].
+- UniProt (HAMAP MF_03158): single-turnover ADP-thiazole synthase using NAD+ and glycine, sulfur from own cysteine (Cys-215 in pombe), Fe-dependent, homo-octamer [source: file:SCHPO/thi2/thi2-uniprot.txt "Catalyzes the conversion of NAD and glycine to adenosine diphosphate 5-"].
 - nmt2 disruption causes thiamine auxotrophy; thiamine-repressible, co-regulated with nmt1 [PMID:7992507 "Disruption of nmt2 also resulted in thiamine auxotrophy, indicating a role for the nmt2 gene product in thiamine biosynthesis."]. Abstract-only.
 - PomBase IMP to thiazole biosynthetic process from PMID:1868574 (abstract-only; abstract assigns thi3 to the pyrimidine branch; the thiazole assignment of thi2 presumably comes from the full text, e.g. supplementation tests). Defer to curator.
-- ORFeome YFP: cytoplasm and nucleus (PomBase HDA cytosol + nucleus) [UniProt:P40998 "ECO:0000269|PubMed:16823372}. Nucleus"].
+- ORFeome YFP: cytoplasm and nucleus (PomBase HDA cytosol + nucleus) [source: file:SCHPO/thi2/thi2-uniprot.txt "ECO:0000269|PubMed:16823372}. Nucleus"].
 - PomBase phenotype: thiamine auxotroph (PomBase API).
 - Ortholog biochemistry (S. cerevisiae THI4): suicide enzyme, iron-dependent sulfide transfer [PMID:22031445 "These observations suggested that the THI4p catalyzed sulfur incorporation reactions are iron-dependent."].
 

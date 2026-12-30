@@ -1,7 +1,9 @@
 ---
 title: "AlphaFold Database Integration for Gene Annotation Review"
-maturity: SCOPING
+maturity: IN_PROGRESS
 tags: [PIPELINE]
+# BGC enzyme abbreviations ("act KS-CLF", "EryCII-CIII"), not gene symbols.
+autolink_exclude: [act, CLF, cIII]
 sidecars:
   slide_charts:
     - ALPHAFOLD/slides/afdb-workflow.svg
@@ -17,18 +19,25 @@ manifest:
 
 # AlphaFold Database Integration for Gene Annotation Review
 
-**Bottom line:** Scoped, not yet started as a pipeline. The AlphaFold Database
-now holds predicted protein complexes as well as monomers, which could serve as
-computational evidence when reviewing GO annotations and ARBA rules: checking
-whether a claimed binding pocket, active site, transmembrane segment or complex
-interface is actually present. This page sets out five use cases and a
-four-step workflow (fetch the model by UniProt accession, extract features,
-compare with the GO terms, flag mismatches). None of the six action items is
-done: there is no AFDB fetch step in the review pipeline and no schema field for
-structural evidence. The one worked use is in the [BGC project](BGC.md), where
-predicted complexes from a published AF3 screen corroborated three
-experimentally known enzyme complexes; AlphaFold models also appear ad hoc in a
-few per-gene bioinformatics analyses.
+**Bottom line:** A monomer pipeline exists and has been piloted; the complex half
+and the schema question are still open. `ai-gene-review alphafold` fetches a
+gene's AFDB model by UniProt accession and reports how confidently the model
+places each curated feature a GO claim might rest on — an active site, a binding
+residue, a transmembrane helix, a domain. The
+[ten-gene pilot](ALPHAFOLD/plddt-placement-pilot.md) answers this page's third
+action item: on ten reviews picked because the call turned on such a feature, the
+report **changed no annotation action**. It corroborated two, was silent on six,
+raised one hypothesis, and on a pseudogene-derived ORF (ATP6AP1L, `PE 2`) a
+confident model pointed the wrong way. The limit is systematic rather than
+incidental — pLDDT cannot distinguish a dead active site from a live one, and a
+substituted catalytic residue is no longer annotated as an active site, so a
+feature-driven check never looks at it. Claims about **architecture** (a truncated
+kinase domain, a transmembrane helix present or absent) are the ones it does
+address. Still undone: predicted complexes, rule-review coverage, and any schema
+field for structural evidence. The one worked complex use is in the
+[BGC project](BGC.md), where predicted complexes from a published AF3 screen
+corroborated three experimentally known enzyme complexes; AlphaFold models also
+appear ad hoc in a few per-gene bioinformatics analyses.
 
 We want this because predicted structures could test annotation claims on the
 genes that have no experimental structure (1,580 of 2,529 pipeline genes in the
@@ -120,6 +129,31 @@ For each gene in an ARBA rule review:
 3. **Compare against GO terms** being assigned by the rule
 4. **Flag mismatches** in the review output
 
+### What is implemented (`ai-gene-review alphafold`)
+
+Steps 1 and 2 exist for monomers, over a gene folder's cached UniProt record
+(`src/ai_gene_review/alphafold/`):
+
+```bash
+uv run ai-gene-review alphafold fetch human PTEN     # cache the prediction record + PDB model
+uv run ai-gene-review alphafold report human PTEN    # YAML report, cache-only
+uv run ai-gene-review alphafold cache-status human PTEN
+```
+
+The report gives the model-wide mean pLDDT and AFDB band fractions, the ordered
+and low-confidence spans, and one row per curated feature — `ACT_SITE`,
+`BINDING`, `SITE`, `DNA_BIND`, `ZN_FING`, `DOMAIN`, `MOTIF`, `COILED`,
+`TRANSMEM`, `INTRAMEM`, `SIGNAL`, `TRANSIT`, `PROPEP`, `CHAIN`, `REGION` — with a
+`well_ordered` / `partly_ordered` / `likely_disordered` verdict. Caveats are
+emitted for an AFDB fragment, a model built on another sequence version or
+isoform, cleaved segments, and an entry below `PE 1`.
+
+Steps 3 and 4 are deliberately **not** automated. The pilot's reading is that a
+verdict means different things for different feature types — `likely_disordered`
+is a red flag on a domain and the expected state for a linear motif or a protease
+cleavage site — so the report is an input a reviewer reads, never an annotation
+action. Nothing in it belongs in a review YAML as evidence on its own.
+
 ### Evidence Type
 
 AFDB-derived evidence would be classified as:
@@ -136,9 +170,17 @@ AFDB-derived evidence would be classified as:
 
 ## Action Items
 
-- [ ] Add AFDB lookup to the gene review bioinformatics pipeline (fetch structure per UniProt ID)
-- [ ] Create a skill or script that extracts structural features relevant to GO term validation
-- [ ] Pilot on 5-10 ARBA rule reviews: does structural evidence change the review outcome?
+Tracker: issue 3959.
+
+- [x] Add AFDB lookup to the gene review bioinformatics pipeline (fetch structure per UniProt ID) — `ai-gene-review alphafold fetch`
+- [x] Create a skill or script that extracts structural features relevant to GO term validation — `ai-gene-review alphafold report`
+- [x] Pilot: does structural evidence change the review outcome? — [ten gene reviews](ALPHAFOLD/plddt-placement-pilot.md); it changed none. Still to do on **ARBA/UniRule** cases, which first needs the CLI to accept a bare accession rather than a gene folder.
 - [ ] Explore using AFDB quaternary structures for complex membership validation
-- [ ] Evaluate whether pLDDT-based disorder prediction adds value for flagging incorrect domain annotations
-- [ ] Consider adding structural evidence as a field in the gene review YAML schema
+- [x] Evaluate whether pLDDT-based disorder prediction adds value for flagging incorrect domain annotations — yes, but narrowly: it separates ordered modules from disordered context (ATXN7L3B) and mature chains from pro-regions (ARTN), and says nothing about whether a confidently folded domain is active
+- [ ] Consider adding structural evidence as a field in the gene review YAML schema — the pilot argues against a field for now: nothing in the report supports an annotation on its own
+
+Opened by the pilot:
+
+- [ ] Accept a bare UniProt accession, so rule members outside `genes/` can be reported on
+- [ ] Catalytic-site **geometry**, not just confidence — the check every pseudoenzyme case needed and none got (active-site distances, or Foldseek against a characterised active homolog)
+- [ ] Place `DISULFID` pairings by Cα–Cα distance (ARTN's cystine knot is the worked case)

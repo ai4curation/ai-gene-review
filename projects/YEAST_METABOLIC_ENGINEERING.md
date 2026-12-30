@@ -3,6 +3,7 @@ title: "Yeast Metabolic Engineering & Bioproduction"
 maturity: MATURE
 tags: [BIOLOGY_DOMAIN, FLAGSHIP, PIPELINE, EVALUATION]
 species: [yeast]
+collections: [MODELS]
 genes: [PDC1, ADH1, ADH2, GPD1, GPD2, HXK1, HXK2, GLK1, PFK1, PFK2, PYC1, PYC2, TDH1, TDH2, TDH3, ZWF1, BNA3, BNA7, DAL3, "DUR1,2", ERG26, FOX2, PHS1, ERG10]
 last_reviewed: '2026-11-24'
 autolink_gene_symbols: false
@@ -10,6 +11,10 @@ manifest:
   slides:
     - href: YEAST_METABOLIC_ENGINEERING/slides/YEAST_METABOLIC_ENGINEERING-slides.html
       description: Yeast metabolic engineering slides
+  artifacts:
+    - href: https://claude.ai/artifact/118EypZUrfPk5aPhrLoTGV
+      title: Flux Models Meet Curation
+      description: AI generated
 index_group: YEAST
 ---
 
