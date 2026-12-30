@@ -1,5 +1,5 @@
 ---
-title: "cGAS-STING: a scoped pathway project"
+title: "cGAS-STING: a reviewed pathway project"
 marp: true
 theme: default
 paginate: true
@@ -26,7 +26,7 @@ style: |
 
 # cGAS-STING cytosolic DNA sensing
 
-A scoped project: ten candidate genes, three already reviewed
+Ten candidate genes, all reviewed, plus a four-step signaling module
 
 <span class="small">AI Gene Review · projects/CGAS_STING_PATHWAY · 2026</span>
 
@@ -37,8 +37,8 @@ A scoped project: ten candidate genes, three already reviewed
 ## Bottom line
 
 - **cGAS** senses cytosolic DNA and makes **2'3'-cGAMP**; **STING1** then recruits **TBK1** to activate **IRF3** and type I interferon.
-- **Scoped, not yet started**: no project-specific review work has been done.
-- **3 of 10** candidates already have complete reviews from other projects (STING1, TBK1, IFI16; 529 annotations). **CGAS** and six others have no gene folder.
+- **10 of 10** candidates reviewed: **1,352** existing GO annotations plus 3 NEW rows — 816 ACCEPT, 249 non-core, 97 REMOVE (93 of them generic <code>protein binding</code>), 96 MODIFY, 45 over-annotated, 26 UNDECIDED, 23 TOO_GENERAL.
+- A four-step **cGAS-STING signaling module** spans sensor → STING → TBK1-family kinase → transcriptional output, with Drosophila variants where the fly has no counterpart.
 
 ---
 
@@ -56,11 +56,19 @@ A scoped project: ten candidate genes, three already reviewed
 
 ---
 
-## An existing review: STING1
+## The largest review: STING1
 
 ![h:430](sting1-review-table.jpg)
 
-<span class="small">STING1 (251 annotations, COMPLETE): 165 ACCEPT, 31 MODIFY, 26 REMOVE (25 of them generic <code>protein binding</code>).</span>
+<span class="small">STING1, 250 existing rows plus 1 NEW: 163 ACCEPT, 33 MODIFY, 25 REMOVE (all generic <code>protein binding</code>), 15 over-annotated, 13 non-core, 1 UNDECIDED. The NEW row is GO:0005546 phosphatidylinositol-4,5-bisphosphate binding (IDA). The screenshot is an earlier snapshot of the same review; the caption counts are current.</span>
+
+---
+
+## What the reviews changed
+
+- **TREX1** gained a DNase-independent role: its C-terminus binds the oligosaccharyltransferase complex via DDOST and RPN1 and restrains lipid-linked oligosaccharide hydrolysis.
+- **SAMHD1** is split into three core functions — the dNTP triphosphohydrolase, a catalysis-independent nuclease activator at stressed forks (GO:0170053), and LINE-1 ORF2p restriction (NEW: GO:0010526, GO:0005525).
+- **TREX1** proposes a new GO term, `mitotic micronucleus`.
 
 ---
 
@@ -68,10 +76,11 @@ A scoped project: ten candidate genes, three already reviewed
 
 | Gene | State |
 |---|---|
-| STING1, TBK1, IFI16 | Reviewed (COMPLETE), from other projects |
-| CGAS, IRF3, TREX1, ENPP1, SAMHD1, IRF7, IFNB1 | No gene folder |
+| All ten candidates | Reviewed |
+| cGAS-STING signaling module | Built, 4 steps, `DRAFT` |
 
-- ⬜ `just fetch-gene human <GENE>` for the seven missing genes, starting with **CGAS**.
-- ⬜ Review, then consider a cytosolic DNA sensing module.
+- ⬜ Model the negative-regulator arm (TREX1, SAMHD1, ENPP1) and the IRF7/IFNB1 amplification loop, or decide they belong elsewhere.
+- ⬜ Obtain full text for the 21 **ENPP1** UNDECIDED rows.
+- ⬜ Submit `mitotic micronucleus` to GO.
 
 **Read more:** `projects/CGAS_STING_PATHWAY.md`

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Guard: the committed term-validator caches must be sorted by CURIE and deduplicated.
 
-``linkml-term-validator`` writes every cache (label caches ``cache/**/terms.csv``,
-the ontology label table ``cache/ontologies/go.tsv``, and the dynamic-enum caches
-``cache/enums/*.csv``) sorted by their first column (CURIE) with one row per CURIE.
+``linkml-term-validator`` writes label caches ``cache/**/terms.csv`` and
+dynamic-enum caches ``cache/enums/*.csv``. The separate repository tool
+``ai_gene_review.tools.build_ontology_cache`` writes ``cache/ontologies/go.tsv``.
+All these caches must be sorted by their first column (CURIE), one row per CURIE.
 Older / mixed tool versions used to *append* new entries to the tail instead, which
 left the files unsorted and occasionally duplicated. That drift is invisible day to
 day but makes git's line-based 3-way merge mis-align and silently duplicate rows on
@@ -47,7 +48,7 @@ def _delimiter(path: Path) -> str:
 
 
 def _read(path: Path) -> tuple[list[str], list[list[str]]]:
-    with path.open(newline="") as f:
+    with path.open(newline="", encoding="utf-8") as f:
         rows = list(csv.reader(f, delimiter=_delimiter(path)))
     if not rows:
         return [], []
@@ -82,7 +83,7 @@ def normalize_file(path: Path) -> bool:
     if ordered == data:
         return False
     delim = _delimiter(path)
-    with path.open("w", newline="") as f:
+    with path.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, delimiter=delim, lineterminator="\n")
         if header:
             w.writerow(header)

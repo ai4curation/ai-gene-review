@@ -142,3 +142,22 @@ def test_render_html_defaults_served_path_to_output_path() -> None:
     data = {"root_codes": [], "tree": [], "summary": {}}
     html = browser.render_html(data, Path("projects/PROTEOSTASIS/pn.html"))
     assert 'const REPO_ROOT_HREF = "../../";' in html
+
+
+def test_render_html_includes_reader_explainer() -> None:
+    """The page opens with a plain-language explainer linking the project page.
+
+    Every project-page placeholder must be substituted, including the one in
+    the explainer, so the explainer link resolves from the deployed location.
+    """
+    data = {"root_codes": [], "tree": [], "summary": {}}
+    html = browser.render_html(
+        data,
+        Path("projects/PROTEOSTASIS/pn.html"),
+        served_path=Path("pages/projects/PROTEOSTASIS/pn.html"),
+    )
+    assert '<details class="help-panel" open>' in html
+    assert "How to read this page" in html
+    assert "contains no Gene Ontology (GO) terms" in html
+    assert "__PROJECT_PAGE_HREF__" not in html
+    assert html.count('href="../PROTEOSTASIS.html"') == 2

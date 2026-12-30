@@ -72,3 +72,39 @@ Asp152 (proton donor) by similarity to UniProtKB:O06543. Monomer [PMID:7649182 "
   specific GO:0008111 supersedes it → MARK_AS_OVER_ANNOTATED.
 </content>
 </invoke>
+
+## 2026-10-20 ORGANELLES batch 1 (mitochondrion rows)
+
+- GO:0005739 rows: IBA, IEA, EXP and 3x IDA were already ACCEPT and stay ACCEPT. The HTP row stays UNDECIDED, which was the earlier action, so the validator's inconsistent-actions warning was already there before this batch. The IBA now has a propagation_review: PTN007717897 (PTHR48228, Bilateria) is seeded by rat Amacr RGD:3048 and AMACR itself, so the result is NO_FAILURE_CORE.
+- NEW GO:0005759 mitochondrial matrix (IC):
+  - function: [PMID:11060359 "the mitochondrial enzyme plays a crucial role in the mitochondrial beta-oxidation of the breakdown products of pristanic acid"]. That substrate is made in the matrix.
+  - soluble monomer with no TM segment [PMID:7649182 "It is a monomer of 47 kDa"].
+  - N-terminal import signal [PMID:11060344 "mitochondrial targeting information is localized between amino acids 22 and 85"].
+  - mouse immuno-EM [PMID:10770938 "Immunoelectron microscopy and subcellular fractionation located racemase to mitochondria and peroxisomes."].
+- Caveat: the signal is not cleaved in mouse [PMID:10770938 "the noncleavable N-terminal sequence of the polypeptide acts as a weak mitochondrial"]. No sub-mitochondrial assay exists, so the row is IC.
+- New cached paper: PMID:10770938.
+- core_functions locations left as peroxisomal matrix + mitochondrion. The matrix site of the mitochondrial activity is inferred, not shown (MMADHC lesson).
+
+## 2026-10-24 correction (after PR #5223 review)
+
+- The HTP GO:0005739 row (MitoCoP proteome) changed UNDECIDED -> ACCEPT in PR #5223, in deference to the curator and for consistency with the EXP, IDA, IBA and IEA rows on the same term; the per-protein call is in uncached supplementary tables. The entry above did not record this. The action-consistency warning it caused is gone.
+
+## ClinGen review update — 2026-12-29
+
+The native refresh preserves 39 GOA contexts and 4 alternative products. All 39 contexts were independently assessed in two annotation batches and integrated by the sole writer. The previous authored NEW mitochondrial-matrix proposal is withdrawn, without changing any native assertion or claiming that matrix residence is false. The direct human evidence and retained MitoCoP Table S1 resolve mitochondrial localization but do not settle sub-mitochondrial topology. The workbook source URL, exact SHA256, target cells and limitations are recorded in AMACR-deep-research-manual.md; no source workbook was copied into this review.
+
+Earlier broad statements excluding all linear-chain acyl-CoA chemistry and implying only one transcript are superseded. [PMID:20442897](https://pubmed.ncbi.nlm.nih.gov/20442897/) demonstrates human AMACR1A alpha-proton exchange on straight-chain acyl-CoAs in vitro, and [PMID:15880524](https://pubmed.ncbi.nlm.nih.gov/15880524/) describes an alternative product lacking the main PTS1. No new physiological linear-fatty-acid pathway or activity of untested products is asserted. [PMID:19156321](https://pubmed.ncbi.nlm.nih.gov/19156321/) supports reversible chemistry but has a correction, so unverified kinetic constants are omitted. [PMID:12512044](https://pubmed.ncbi.nlm.nih.gov/12512044/) adds neonatal liver disease to the biological summary.
+
+Core function remains one racemase activity with peroxisomal and mitochondrial pools. Peroxisomal oxidase-dependent beta-oxidation is not assigned to the mitochondrial dehydrogenase route. The generic catalytic-activity and cytoplasm rows become TOO_GENERAL; the two cytosol import contexts remain non-core. Cargo binding to PEX5 is not an import-receptor function or signaling-receptor mechanism, and no missing GO:0005102 row is manufactured. Retained PAINT IBD/source records are inspected, but full topology/MSA inspection is not claimed.
+
+Reactome R-HSA-193763 currently returns HTTP 404 for both stable and numeric queries while a neighboring positive control succeeds. The original identifier and unresolved machine-fetched title placeholder are preserved; this is an access/version limitation, not a deletion or miscitation verdict. [PMID:20102405](https://pubmed.ncbi.nlm.nih.gov/20102405/) lacks accessible assay text. Their established activity/location claims are retained on independent evidence with explicit provenance limits. Canonical quotations come from the retained source bytes, and three new native Reactome entity/set records distinguish curated location/import assignments from experimental corroboration.
+
+The current Falcon request failed authentication and its Perplexity fallback exhausted quota; the manual research file is explicitly authored. Native history, schema, references, GOA coverage, term branches and quotations are validated separately before publication.
+
+A direct topology assay is not required in principle; matrix is withheld here because two independent matrix-resolving lines have not been established, and MitoCarta's integrative label is not demonstrated to be independent of the same functional/localization inference.
+
+## PR review corrections — 2026-12-29
+
+Correction to the matrix assessment: reinstate GO:0005759 mitochondrial matrix as NEW/IC. The earlier withdrawal gave insufficient weight to the original combination of matrix-side substrate chemistry and independent targeting/solubility evidence. Rat LCAD in the coupled assay limits the assay claim, not the compartmental logic. A noncleaved targeting region and possible matrix-facing peripheral association do not contradict matrix residence. Retain all existing mitochondrion annotations and keep the current core-function location scope. The remaining processing and physical-partition questions are suitable for targeted validation; this review does not establish a field-wide BIOLOGY gap in matrix localization.
+
+Straight-chain alpha-proton exchange is distinct from racemization of chiral alpha-methyl-branched substrates; the two observations are compatible. Add patient stereochemistry from [PMID:11893780](https://pubmed.ncbi.nlm.nih.gov/11893780/) and a narrowly supported IBLi/Q9UHK6-2 functional knowledge gap from [PMID:21195844](https://pubmed.ncbi.nlm.nih.gov/21195844/), with matched experiments. The IBLi question does not generalize to every alternative product. Positive HPA findings are in the annotation reason; open requests now ask for specific image or source inspection. Readability corrections preserve existing identifiers, source titles and quotations. The previously published history record remains immutable; the new native history record records this correction.

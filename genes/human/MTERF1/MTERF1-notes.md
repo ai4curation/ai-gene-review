@@ -1,0 +1,5 @@
+# MTERF1 curation notes
+
+The two duplex-binding rows can be refined because both source publications identify the terminator sequence in their own experiments. The fly-derived specificity row independently retains the motif-recognition claim. The original study distinguished activity of the native fraction from that of its expressed protein, which still produced a footprint. Fully recombinant human MTERF1 subsequently showed strong termination. [Early footprint](https://pubmed.ncbi.nlm.nih.gov/9118945/) · [Structure](https://pubmed.ncbi.nlm.nih.gov/20550934/) · [Reconstitution](https://pubmed.ncbi.nlm.nih.gov/15899902/)
+
+The replication fork arrest proposal relies on a polarity-controlled helicase assay and cellular fork evidence. The RNA-binding observation is separate and comes from the HEK293 RNA interactome. The mechanistic outcome of an MTERF1–RNA contact remains open. [Fork pausing](https://pubmed.ncbi.nlm.nih.gov/27112570/) · [RNA interactome](https://pubmed.ncbi.nlm.nih.gov/22681889/)

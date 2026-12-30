@@ -491,4 +491,4 @@ def test_publication_does_not_run_biological_validation():
     assert not any('validate-modules' in step.get('run', '') for step in workflow['jobs']['generate-pages']['steps'])
     assert 'validate-modules' not in (ROOT / 'project.justfile').read_text().split('build-pages:', 1)[1].splitlines()[0]
     ci = _workflow(ROOT / '.github/workflows/main.yaml')
-    assert _step(ci['jobs']['test'], 'Validate modules (scoped)')['run'] == 'just validate-modules'
+    assert 'just validate-modules\n' in _step(ci['jobs']['test'], 'Validate modules (scoped)')['run']
