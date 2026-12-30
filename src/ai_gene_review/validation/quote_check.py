@@ -40,6 +40,7 @@ exactly when it would pass in a gene review.
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from collections import Counter
 from dataclasses import dataclass
@@ -84,16 +85,23 @@ DEFAULT_GLOBS = (
     "rules/**/*.yaml",
     "models/**/*.yaml",
     "projects/**/*.yaml",
-    "genes/*/*/*-predictions-review.yaml",
-    "genes/*/*/*-regulatory-evidence.yaml",
-    "genes/*/*/*-reference-findings.yaml",
     "issues/*/*/issue.yaml",
     "src/ai_gene_review/data/imodulon_assays/*.yaml",
+)
+
+#: Evidence files kept beside a gene or family review, under any name. Most YAML there is
+#: fetched or computed, so only the files that hold a quote or a title are read.
+SIDECAR_GLOBS = (
+    "genes/*/*/*.yaml",
+    "genes/*/*/*-bioinformatics/**/*.yaml",
+    "interpro/*/*/*.yaml",
 )
 
 #: Directories excluded from the default scope: frozen experiment snapshots whose
 #: ``file:`` ids were written relative to a copied tree, not to this repository.
 EXCLUDED_PARTS = ("recapitulation-experiment",)
+
+_HOLDS_QUOTES = re.compile(rb"supporting_text|title:")
 
 #: Keys that name the source of the ``supporting_text`` beside them, in priority order.
 REFERENCE_KEYS = ("reference_id", "source_id", "reference")
@@ -286,6 +294,12 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
         for path in project_root.glob(pattern)
         if not any(part in EXCLUDED_PARTS for part in path.parts)
     }
+    files.update(
+        path
+        for pattern in SIDECAR_GLOBS
+        for path in project_root.glob(pattern)
+        if not path.name.endswith("-ai-review.yaml") and _HOLDS_QUOTES.search(path.read_bytes())
+    )
     return sorted(files)
 
 

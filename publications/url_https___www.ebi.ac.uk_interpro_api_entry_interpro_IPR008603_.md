@@ -1,0 +1,13 @@
+---
+reference_id: url:https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR008603/
+extractor_version: 1
+url_source_version: 2
+title: "https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR008603/"
+content_type: url
+---
+
+# https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR008603/
+
+## Content
+
+{"metadata":{"accession":"IPR008603","entry_id":null,"type":"family","go_terms":[{"identifier":"GO:0005869","name":"dynactin complex","category":{"code":"C","name":"cellular_component"}}],"source_database":"interpro","member_databases":{"pfam":{"PF05502":"Dynactin p62 family"},"panther":{"PTHR13034":"DYNACTIN P62 SUBUNIT"}},"integrated":null,"hierarchy":{"accession":"IPR008603","name":"Dynactin subunit 4","type":"Family","children":[]},"name":{"name":"Dynactin subunit 4","short":"DCTN4"},"description":[{"text":"<p>DCTN4 (also known as dynactin subunit p62) is a subunit of the dynactin that may have a dual role in dynein targeting and in ACTR1A/Arp1 subunit of dynactin pointed-end capping. It could be involved in ACTR1A pointed-end binding and in additional roles in linking dynein and dynactin to the cortical cytoskeleton [[cite:PUB00011592]]. It also interacts with the N terminus of P-type ATPase ATP7B [[cite:PUB00071561]].</p>","llm":false,"checked":false,"updated":false}],"wikipedia":null,"literature":{"PUB00071561":{"PMID":16554302,"ISBN":null,"volume":"281","issue":"20","year":2006,"title":"Copper-dependent interaction of dynactin subunit p62 with the N terminus of ATP7B but not ATP7A.","URL":null,"raw_pages":"14006-14","medline_journal":"J Biol Chem","ISO_journal":"J. Biol. Chem.","authors":["Lim CM","Cater MA","Mercer JF","La Fontaine S."],"DOI_URL":"http://dx.doi.org/10.1074/jbc.M512745200"},"PUB00011592":{"PMID":10607597,"ISBN":null,"volume":"9","issue":"24","year":1999,"title":"Interaction of the p62 subunit of dynactin with Arp1 and the cortical actin cytoskeleton.","URL":null,"raw_pages":"1497-500","medline_journal":"Curr Biol","ISO_journal":"Curr. Biol.","authors":["Garces JA","Clark IB","Meyer DI","Vallee RB."],"DOI_URL":"http://dx.doi.org/10.1016/S0960-9822(00)80122-0"}},"set_info":null,"overlaps_with":null,"counters":{"subfamilies":0,"domain_architectures":49,"interactions":0,"matches":3746,"pathways":19,"proteins":3597,"proteomes":2862,"sets":0,"structural_models":{"alphafold":3004},"structures":19,"taxa":7525},"entry_annotations":{"alignment:seed":21,"alignment:full":5327},"cross_references":{},"is_llm":false,"is_reviewed_llm":false,"is_updated_llm":false,"representative_structure":null}}

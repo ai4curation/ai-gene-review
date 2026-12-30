@@ -19,12 +19,12 @@ import yaml
 
 from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.quote_check import (
-    DEFAULT_GLOBS,
     EXCLUDED_PARTS,
     Outcome,
     Quote,
     QuoteResult,
     check_quote,
+    default_files,
     iter_quotes,
 )
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
@@ -172,12 +172,7 @@ def reference_ids_for_source(path: Path, project_root: Path = PROJECT_ROOT) -> s
 
 def default_citing_files(project_root: Path = PROJECT_ROOT) -> list[Path]:
     """Return curated YAML files whose quotes are checked by repo validators."""
-    files = {
-        path
-        for pattern in DEFAULT_GLOBS
-        for path in project_root.glob(pattern)
-        if not _excluded(path)
-    }
+    files = set(default_files(project_root))
     files.update(
         path
         for path in project_root.glob("genes/*/*/*-ai-review.yaml")

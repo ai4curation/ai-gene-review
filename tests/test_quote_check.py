@@ -163,6 +163,26 @@ def test_default_scope_covers_every_non_gene_review_kind():
     assert "genes/PSEPK/BenR/BenR-regulatory-evidence.yaml" in rel
 
 
+def test_default_scope_reads_evidence_files_whatever_their_name(tmp_path: Path):
+    quoted, plain = "supporting_text: q\n", "rows: []\n"
+    for name, text in {
+        "genes/human/X/X-any-name.yaml": quoted,
+        "genes/human/X/X-titles.yaml": "references:\n- id: PMID:1\n  title: t\n",
+        "genes/human/X/X-bioinformatics/results/y.yaml": quoted,
+        "interpro/panther/F/F-notes.yaml": quoted,
+        "genes/human/X/X-phylo.yaml": plain,
+        "genes/human/X/X-ai-review.yaml": quoted,
+    }.items():
+        (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / name).write_text(text)
+    assert [p.relative_to(tmp_path).as_posix() for p in default_files(tmp_path)] == [
+        "genes/human/X/X-any-name.yaml",
+        "genes/human/X/X-bioinformatics/results/y.yaml",
+        "genes/human/X/X-titles.yaml",
+        "interpro/panther/F/F-notes.yaml",
+    ]
+
+
 def test_main_reports_unparseable_yaml_and_fails(tmp_path: Path, capsys):
     bad = tmp_path / "broken.yaml"
     bad.write_text("key: [unclosed\n")
