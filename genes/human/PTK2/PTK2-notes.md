@@ -74,12 +74,11 @@ record, the cached publications in `publications/` (abstract-only for many; see
 `gocams/index.tsv` has PTK2 in two models, both with GO:0004715 non-membrane spanning protein
 tyrosine kinase activity:
 - 682fbcd000002551 (FAISL): part of GO:0051894 positive regulation of focal adhesion assembly.
-- In model 689e7a5d00003515, FAK kinase activity at the focal adhesion is part of GO:0022409,
-  positive regulation of cell-cell adhesion. The current index records the model assignment.
-  The PMID:10655584 abstract reports integrin inhibition and FAK dephosphorylation after EphA2
-  stimulation. It leaves the proposed positive cell–cell effect of FAK unresolved. [PMID:10655584, abstract, “Here we show that activation of endogenous EphA2 kinase induces an inactive conformation of integrins and inhibits cell spreading, migration and integrin-mediated adhesion.” “Within one minute after stimulation of EphA2 with its ligand, ephrin-A1, the protein tyrosine phosphatase SHP2 is recruited to EphA2; this is followed by dephosphorylation of FAK and paxillin, and dissociation of the FAK-EphA2 complex.”]
-  QuickGO, checked 2026-12-30, marks both the imported GO:0033634 and its former proposed
-  replacement GO:0033630 obsolete. The IDA is marked over-annotated.
+- In model 689e7a5d00003515, FAK kinase activity at a focal adhesion is part of GO:0022409, positive regulation of cell-cell adhesion. The model records the automated replacement of GO:0033634 by GO:0022409. Both terms specify adhesion between cells. The model represents the pathway interpretation for both IDAs.
+
+Miao et al. activated EphA2 with ephrin-A1–Fc in PC-3 prostate cells. Figure 2 measured attachment to extracellular matrix. Figure 3 used immobilized ligand to simulate cell contact. The FAK-specific assay in Figure 4 measured the kinase activity of immunoprecipitated FAK. [PMID:10655584, Results, Figure 2a,b and Figure 4b legend, “Indeed, EphA2-kinase activation inhibited cell adhesion to fibronectin (Fig. 2a) and laminin (Fig. 2b).” “FAK from ephrin-A1-stimulated cells exhibited reduced autophosphorylation activity.”](https://www.nature.com/articles/ncb0200_62)
+
+In Figure 5 the phosphatase inhibitor preserved FAK and paxillin phosphorylation and cell spreading. This supports a contribution of FAK inactivation to the inhibitory response and leaves the individual contribution of active FAK unresolved. The GO:0033629 IDA assigns the inhibitory direction to FAK, while the GO:0033634 IDA specifies an intercellular adhesion assay. Both are marked over-annotated on those distinct grounds. QuickGO, checked 2026-12-30, maps obsolete GO:0033630 to GO:0045785, positive regulation of cell adhesion. Its scope includes matrix adhesion, but the phosphatase intervention cannot isolate FAK well enough to propose that replacement as an IDA. [PMID:10655584, Figures 2–5](https://www.nature.com/articles/ncb0200_62)
 
 ## 2026-11-29 mechanobiology alignment
 
