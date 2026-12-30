@@ -155,9 +155,16 @@ It falsified one rule, confirmed another, and exposed two bugs in this script.
 
 The paper states the CXXCH count for all four *P. calidifontis* proteins that have more
 than two: `A3MW89` 4, `A3MW92` 3, `A3MW94` 8, `A3MW99` 8. Running `heme_motifs()` on
-those four sequences reproduces **4, 3, 8, 8 exactly**, and the proteome-wide screen
+those four sequences reproduced **4, 3, 8, 8 exactly**, and the proteome-wide screen
 reproduces the paper's own "only four proteins with more than two motifs" exactly (4 = 4).
-That is an independent check on the counter against numbers nobody here chose.
+That was an independent check on the counter against numbers nobody here chose.
+
+**It now returns 4, 4, 8, 8, and that is intended.** The `CXCH` finding below showed the
+paper's 3 for `A3MW92` counts *canonical* CXXCH while the structure shows a `CXCH` serving
+its fourth heme, so the counter deliberately exceeds the paper on that one protein. The
+validation claim is therefore the narrower one: the counter reproduces the paper's canonical
+CXXCH counts, and departs from them only where the record documents a non-canonical motif the
+paper did not count.
 
 It does not reproduce the second screen: the paper reports 17 *A. veneficus* proteins with
 three or more CXXCH motifs, where this script finds 13. The gap is **not** a counting
@@ -281,8 +288,10 @@ below, which is InterPro's classification moving, not this screen changing):
 
 **14 / 14 recall**, across two domains of life, at 142–2151× reduction. The
 *D. soudanensis* row was added last, after a third solved filament turned up during the
-geometry work — the bundled antiparallel ECN of PDB `9YUQ` (`A0A0M4DKA8`, which UniProt
-names `omcE`). That gene name is not evidence of family, and the checkable signature is
+geometry work — the bundled antiparallel ECN of PDB
+[`9YUQ`](https://www.rcsb.org/structure/9YUQ) (`A0A0M4DKA8`, which UniProt names `omcE`),
+deposited as "A Bundled Antiparallel Cytochrome Nanowire Produced by *Desulfuromonas
+soudanensis* WTL", 64 hemes over 16 chains by electron microscopy. That gene name is not evidence of family, and the checkable signature is
 better: `A0A0M4DKA8` carries `IPR036280`, the same multiheme cytochrome homologous superfamily
 as all five other solved subunits — read from UniProt online on 2026-12-30, not from a cached
 record, since this accession has no gene folder here and so, unlike the other five, is not
@@ -361,13 +370,27 @@ UniProt record the review already leans on. Grouping that record's `BINDING` fea
 
 | heme | residues (all `ECO:0007829|PDB:8E5F`) |
 |---|---|
-| 1 | H30, C88 `covalent`, H89 `covalent`+`axial` |
-| 2 | C34 `covalent`, C37 `covalent`, H38, H120 |
-| **3** | **C113 `covalent`, C115 `covalent`, H116 `covalent`+`axial`**, H73 (from the neighbour) |
-| 4 | H104, C307 `covalent`, H308 `covalent`+`axial` |
+| 1 | H30 `axial`+`covalent`, C88 `covalent`, H89 `axial`+`covalent`, R234 (no note) |
+| 2 | C34 `covalent`, C37 `covalent`, H38 `axial`+`covalent`, W82 (no note), H120 `axial`+`covalent` |
+| **3** | H73 `axial`+`covalent` (the neighbour's), **C113 `covalent`, C115 `covalent`**, H116 `axial`+`covalent` |
+| 4 | H104 `axial`+`covalent`, K152 (no note), C307 `covalent`, H308 `axial`+`covalent` |
+
+Every position in the record's heme groups is shown, with its notes, so the grouping can be
+checked rather than taken from this table. The three carrying no note are R234, W82 and K152 —
+arginine, tryptophan and lysine, so not ligating residues; heme 3 has none.
 
 The sequence at 113 reads `C-A-C-H`: a **`CXCH`**, one residue shorter than canonical, whose
-histidine is exactly the proximal ligand the paper names. So the attachment is intra-subunit
+histidine is exactly the proximal ligand the paper names.
+
+**Read the `covalent` note carefully, because on its own it proves nothing.** In this record
+every one of the eight histidines (30, 38, **73**, 89, 104, 116, 120, 308) carries both
+`axial binding residue` and `covalent`, and every one of the six cysteines (34, 37, 88, 113,
+115, 307) carries `covalent` alone. So `covalent` on a His marks the modelled Fe–N bond, not a
+thioether — including on His73, the residue the paper places on the *neighbouring* subunit.
+The thioether evidence is the two cysteines, and the conclusion rests on them: Cys113 and
+Cys115 are intra-subunit, so the covalent attachment is, whatever the His annotations say.
+`F2KMU8` annotates identically, 8/8 and 6/6, which is why His165 can be the distal ligand
+there and still carry `covalent`. So the attachment is intra-subunit
 and fully in the sequence; only the *distal* axial ligand H73 comes from the next subunit.
 
 That changes the lesson, not the result. The screen's pattern set covered `CXXCH`, `CXXXCH`
@@ -375,11 +398,15 @@ and `C.{4,20}CH` — everything longer than canonical and nothing shorter — so
 the vocabulary, not in what sequence can express. `CXCH` is now in the set, tried after
 `CXXCH` so it cannot claim a canonical motif's residues.
 
-Measured before adopting it, because a pattern change could have moved every table: it moves
-**no proteome's 3–8 window** and changes **one count anywhere**, `A3MW92`'s own, from 3 to 4.
-That single change is enough to make a floor of 4 return the PcECN instead of nothing. The
-floor stays at 3, which is the safe setting and loses nothing, but the published reason for
-lowering it was wrong.
+Measured before adopting it, because a pattern change could have moved every table. What it
+does **not** move is the load-bearing part: no proteome's 3–8 window (45/36/36/4/10/22 either
+way), no candidate count, no recall figure. What it does move is 24 of the 18,927 proteins
+across the six proteomes — 3, 3, 7, 2, 4, 5 respectively — which is what a motif this common
+should do; an earlier revision of this section said "one count anywhere", which was wrong and
+came from checking only the known positives. The count that matters is `A3MW92`'s own, 3 → 4,
+and that alone is enough to make a floor of 4 return the PcECN instead of nothing. The floor
+stays at 3, which is conservative and loses nothing, but the published reason for lowering it
+was wrong.
 
 **AvECN is the contrast that makes this interesting.** Its record groups the same way, and all
 four of its hemes use canonical motifs (`CEKCH`, `CGECH`, `CMACH`, `CIACH`); the paper's

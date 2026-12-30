@@ -352,8 +352,11 @@ considered in each proteome and why they rejected it** — the only published ne
 reasoning for this class, and so the sharpest available test.
 
 It began by validating the tool: the paper's CXXCH counts for the four *P. calidifontis*
-multiheme proteins are 4, 3, 8, 8, and the script reproduces them exactly, as it does
-the paper's proteome-wide screen size (4 = 4). That validation then **caught a bug** —
+multiheme proteins are 4, 3, 8, 8, and the script reproduced them exactly, as it does
+the paper's proteome-wide screen size (4 = 4). It now returns 4, 4, 8, 8 by design: the
+`CXCH` finding below showed the paper's 3 counts canonical motifs where the structure shows a
+shorter one, so the counter departs from the paper exactly where the record documents a motif
+the paper did not count. That validation then **caught a bug** —
 `A3MW92` came out at 4 motifs against the paper's 3, because a long-linker match was
 being counted on a histidine already used by a shorter motif. Measured consequences, not
 assumed: 20 of 3,402 *G. sulfurreducens* proteins mis-counted, no known positive or

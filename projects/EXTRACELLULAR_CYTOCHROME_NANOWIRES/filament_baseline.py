@@ -21,8 +21,10 @@ KNOWN, so recall and the character of the false positives can both be read off d
 
 Two of the opening conditions were later measured to be wrong:
 
-  * a floor of four heme motifs loses the P. calidifontis filament entirely, which binds
-    four hemes through only three motifs. The default floor is therefore now 3.
+  * a floor of four heme motifs lost the P. calidifontis filament, which the paper scores
+    at three canonical CXXCH motifs. The default floor is therefore 3. The stated cause was
+    wrong: its fourth heme uses a CXCH, which the pattern set now includes, and with it a
+    floor of 4 finds the filament too. 3 is kept as the conservative setting.
   * the signal-peptide requirement cost a real positive and excluded no known negative.
     It is still ON by default, so that the funnel documented in BASELINE.md reproduces
     exactly; --no-require-signal turns it off and is the recommended setting.
@@ -71,9 +73,11 @@ CXXCH = re.compile(r"C..CH")
 #: One residue shorter than canonical, and a real attachment motif rather than a decoy:
 #: PcECN's heme 3 is attached through CACH at 113-116, with Cys113 and Cys115 both
 #: annotated `covalent` from PDB 8E5F and His116 both covalent and axial. Tried after
-#: CXXCH so it cannot claim a canonical motif's residues. Adding it moved no proteome's
-#: 3-8 window and changed only A3MW92's own count, 3 -> 4, which is enough to make a
-#: floor of 4 find the PcECN instead of losing it. See BASELINE.md.
+#: CXXCH so it cannot claim a canonical motif's residues. Measured before adopting it:
+#: it moves no proteome's 3-8 window (45/36/36/4/10/22 either way) and no candidate count
+#: or recall figure, and it changes 24 of 18,927 proteins' motif counts across the six
+#: proteomes (3, 3, 7, 2, 4, 5). The one that matters is A3MW92's own, 3 -> 4, which is
+#: enough to make a floor of 4 find the PcECN instead of losing it. See BASELINE.md.
 CXCH = re.compile(r"C.CH")
 CXXXCH = re.compile(r"C...CH")
 LONG_LINKER = re.compile(r"C.{4,20}CH")
@@ -285,8 +289,11 @@ def heme_motifs(seq: str) -> int:
     long-linker match that would consume the same residues. A candidate is
     rejected if its span overlaps an accepted one *anywhere* -- testing only
     whether the start is inside an accepted span double-counts a long-linker
-    match that ends on a His already used by a shorter motif, which inflated
-    *P. calidifontis* A3MW92 from 3 to 4. See BASELINE.md.
+    match that ends on a His already used by a shorter motif. Note for anyone
+    re-validating against the paper's counts: **4 is now the expected value for
+    *P. calidifontis* A3MW92**, from the CXCH added above, not the double-count this
+    overlap test prevents. The paper counts 3 because it counts canonical CXXCH; the
+    structure shows a CXCH at 113-116. See BASELINE.md.
     """
     spans: list[tuple[int, int]] = []
     for pattern in (CXXCH, CXCH, CXXXCH, LONG_LINKER):
@@ -306,9 +313,11 @@ def main(argv: list[str] | None = None) -> int:
         type=int,
         default=3,
         help=(
-            "lower bound on heme motifs. 3, not 4: the P. calidifontis filament "
-            "carries four hemes per subunit but only three CXXCH motifs, so a floor "
-            "of 4 loses it entirely. See BASELINE.md"
+            "lower bound on heme motifs. 3 is the safe setting. It was adopted because "
+            "a floor of 4 lost the P. calidifontis filament, which the paper scores at "
+            "three canonical CXXCH motifs; with CXCH in the pattern set a floor of 4 "
+            "finds it after all, so the floor is conservative rather than required. "
+            "See BASELINE.md"
         ),
     )
     p.add_argument(
