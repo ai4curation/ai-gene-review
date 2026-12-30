@@ -70,6 +70,16 @@ recombinase activity), both by `is_a`. So:
 
 ## Curation follow-up, and what it has to clear
 
+**Done 2026-12-30.** `genes/ECOLI/ygbT` now carries `GO:0008907` as a `NEW` row (IDA, PMID:25707795) beside
+its nuclease rows, the draft above has `GO:0008907` as its `proposed_parent`, and the review's own
+justification no longer claims the term is superfamily-scoped. Two further things changed with it: the
+`GO:0004520` `ACCEPT` row's reason said "the joining half has no GO term", which is no longer true and now
+points at the new row; and `core_functions.molecular_function` moved from `GO:0004520` to `GO:0008907`,
+because the core function as written is strand transfer and `GO:0004520` was being held there only as the
+"true but partial statement" the mistaken parentage argument forced. The existing nuclease rows were not
+touched. **Outstanding:** the Cas1 annoton in `modules/crispr_cas_adaptive_immunity.yaml` still types the
+activity as `GO:0004520`; that is a module-slice change, not a gene-review one.
+
 The earlier wording here — that the Cas1 review "should be revisited to use `GO:0008907` rather than resting
 on `GO:0004520`" — was wrong in two ways, and both matter for whoever picks it up.
 

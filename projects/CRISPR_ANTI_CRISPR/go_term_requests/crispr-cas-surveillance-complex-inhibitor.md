@@ -70,5 +70,7 @@ The missing parent on the JBD30_035 draft is supplied from the DMS3-30 draft: `G
 
 ## Drafted in
 
-`genes/9CAUD/DMS3-30`, `genes/9CAUD/JBD30_035`. Both reviews should be revisited to carry the reconciled
-definition and the parent; that is a curation follow-up listed on the index page, not a condition of filing.
+`genes/9CAUD/DMS3-30`, `genes/9CAUD/JBD30_035`. **Both reviews now carry the reconciled definition
+verbatim, and the JBD30_035 draft has the parent** (2026-12-30). Each review's `justification` records which
+side of the conflict it was on and why the other side needs no term, so the reconciliation is auditable from
+the gene reviews and not only from this page.
