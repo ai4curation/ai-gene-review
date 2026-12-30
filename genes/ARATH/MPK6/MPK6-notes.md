@@ -4,7 +4,7 @@
 - Arabidopsis mitogen-activated protein kinase 6; CMGC/MAPK family, TEY-motif (TXY motif at 221-223). EC 2.7.11.24. Kinase domain residues 63-348; ATP-binding K92 (invariant Lys) essential.
 - Core MF = MAP kinase activity (GO:0004707) / protein serine/threonine kinase activity. Activated by dual phosphorylation on Thr221/Tyr223 [PMID:10713056 "AtMPK6 is phosphorylated on threonine and tyrosine residues in elicited cells"].
 - Substrate consensus is proline-directed L/P-x-S/T-P-R/K [PMID:22631074 "a preference towards the sequence L/P-P/X-S-P-R/K for both kinases"].
-- K92M/K93M abolish kinase activity (UniProt MUTAGEN) [PMID:11875555; quoted from the paper, not in our copy: MUTAGENESIS OF LYS-92 AND LYS-93]. Crystal structures 5CI6, 6DTL.
+- K92M/K93M abolish kinase activity (UniProt MUTAGEN) [source: file:ARATH/MPK6/MPK6-uniprot.txt "MUTAGENESIS OF LYS-92 AND LYS-93"] (PMID:11875555). Crystal structures 5CI6, 6DTL.
 
 ## Upstream activators (MAPKKs) — these are the IPI "protein binding" partners
 - MKK2 (Q9S7U9), MKK4 (O80397), MKK5 (Q8RXG3), MKK6 (Q9FJV0); also MKK3, MKK7, MKK9. MAPKKKs: MEKK1, YODA, ANP1, MKKK20.

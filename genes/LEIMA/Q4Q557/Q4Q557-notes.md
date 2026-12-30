@@ -1,6 +1,6 @@
 # Leishmania major eIF3k (Q4Q557)
 
-Rezende et al. assign LmjF.32.2180 to the k subunit. [source: PMID:25539953 "eIF3k | LmjF.32.2180 | 233 (26.3) | 28 (39) | 59 | Hypothetical protein, conserved"] (Table 2) The published table is [available here](https://link.springer.com/article/10.1186/1471-2164-15-1175/tables/2).
+Rezende et al. assign LmjF.32.2180 to the k subunit. [PMID:25539953, Table 2, “eIF3k | LmjF.32.2180 | 233 (26.3) | 28 (39) | 59 | Hypothetical protein, conserved”] The published table is [available here](https://link.springer.com/article/10.1186/1471-2164-15-1175/tables/2).
 
 The independent native complex purification used L. infantum cytoplasmic extract. [PMID:25539953, “IP reactions were set up using total L. infantum cytoplasmic extract and the affinity purified antibodies directed against Leishmania EIF3E, as well as the respective pre-immune control serum (IP Control).”] The Leishmania study also recovered the eIF3 complex with tagged eIF3e. [PMID:26092695, “To verify our bioinformatics results and to identify other interactors of the Leishmania eIF3 complex, we performed a series of in vivo pull-down experiments in which the relatively conserved eIF3e subunit was SBP-tagged at the C-terminus, using the pX-H-SBP-H vector cassette (35).”] [PMID:26092695, “Here, we identify 12 subunits that comprise the Leishmania eIF3 complex (LeishIF3a-l) by combining bioinformatics with affinity purification and mass spectrometry analyses.”]
 

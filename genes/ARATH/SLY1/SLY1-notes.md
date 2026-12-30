@@ -10,7 +10,7 @@
 - Direct DELLA binding via GRAS domain [PMID:15155881 "SLY1 interacts directly with RGA and GA INSENSITIVE (GAI, a closely related DELLA protein) via their C-terminal GRAS domain"]; nuclear [PMID:15155881 "SLY1 is a nuclear-localized F-box component of the SCF SLY1 E3 ubiquitin ligase"].
 - SCF composition and substrate specificity [PMID:15161962 "SLY1 is a subunit of an Arabidopsis SCF SLY1 E3 ubiquitin ligase complex that contains the highly conserved ASK1/2 and AtCUL1 subunits"; "SLY1 (the wild-type form) and sly1gar2-1 both confer substrate specificity on this complex via specific binding to the DELLA proteins"].
 - GA-GID1 promotes RGA-SLY1 interaction [PMID:17194763 "the GA-GID1 complex promotes the interaction between RGA and the F-box protein SLY1"].
-- SNE/SLY2 paralog partially redundant [PMID:15308775, PMID:21163960; quoted from the paper, not in our copy: The FLAG-SLY1 fusion protein was found to coimmunoprecipitate with the GA receptor HA-GA-INSENSITIVE DWARF1b (GID1b)].
+- SNE/SLY2 paralog partially redundant [source: PMID:21163960 "The FLAG-SLY1 fusion protein was found to coimmunoprecipitate with the GA receptor HA-GA-INSENSITIVE DWARF1b (GID1b)"] (PMID:15308775).
 - Cryo-EM: [PMID:40542507 "RGA interacts with GID1A and SLY1 through nonoverlapping binding surfaces"]; [PMID:40768360 "Contrary to prior models, SLY1 binds the GRAS domain"].
 - Seed dormancy/germination: [PMID:17384169 "Unlike ga1-3, the GA-insensitive sly1 mutants show variable seed dormancy"].
 - Falcon report (SLY1-deep-research-falcon.md) concurs: "SLY1 is a substrate-recognition adaptor, not a gibberellin-metabolizing enzyme or transporter".

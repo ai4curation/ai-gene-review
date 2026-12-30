@@ -14,7 +14,7 @@ The yeast NIP7 gene was first characterized by Zanchin et al. (1997). NIP7 is es
 
 ### Nip7p protein interactions
 
-Zanchin and Goldfarb (1999) identified two Nip7p-interacting proteins by yeast two-hybrid: Rrp43p (an exosome subunit) and Nop8p (a nucleolar protein also required for 60S biogenesis) [PMID:9891085, "Rrp43p and a second essential protein, Nop8p, were identified in a two-hybrid screen as Nip7p-interacting proteins"]. Physical interaction was confirmed by copurification [source: PMID:9891085 "Nip7p was present in IgG-Sepharose column eluates from whole-cell extracts containing either PrtA-Rrp43p or PrtA-Nop8p but not from control extract"]. The authors concluded that these proteins form a dynamic complex essential for 60S biogenesis [source: PMID:9891085 "Nip7p, Rrp43p, and Nop8p are subunits of a dynamic complex with essential roles in 60S subunit biogenesis"].
+Zanchin and Goldfarb (1999) identified two Nip7p-interacting proteins by yeast two-hybrid: Rrp43p (an exosome subunit) and Nop8p (a nucleolar protein also required for 60S biogenesis) [PMID:9891085, "Rrp43p and a second essential protein, Nop8p, were identified in a two-hybrid screen as Nip7p-interacting proteins"]. Physical interaction was confirmed by copurification [PMID:9891085, "Nip7p was present in IgG-Sepharose column eluates from whole-cell extracts containing either PrtA-Rrp43p or PrtA-Nop8p but not from control extract"]. The authors concluded that these proteins form a dynamic complex essential for 60S biogenesis [PMID:9891085, "Nip7p, Rrp43p, and Nop8p are subunits of a dynamic complex with essential roles in 60S subunit biogenesis"].
 
 ### PUA domain structure and RNA binding
 

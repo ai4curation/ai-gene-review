@@ -53,7 +53,7 @@ residue numbers for this reason.
   [PMID:36732469 "We found that purified OzpA cleaves both native and recombinant OmcZ50 into OmcZ30 which then self-assembled into nanowires"].
 - AlphaFold models of the cleaved C-terminal region show Ig-like beta-sandwich domains
   (two in OmcZ of G. sulfurreducens), which agrees with the Pfam IPT/TIG hit at 392-455
-  [source: DOI:10.1038/s41467-026-78976-x "the cleaved C-terminal regions adopt β-sandwich folds resembling immunoglobulin-like domains, with three such domains in OmcZ2Mv and two in OmcZGs"].
+  [DOI:10.1038/s41467-026-78976-x "the cleaved C-terminal regions adopt β-sandwich folds resembling immunoglobulin-like domains, with three such domains in OmcZ2Mv and two in OmcZGs"].
   Gu 2023 describes the same extra domain as resembling a sugar-binding domain and
   proposes that it blocks polymerization until it is removed.
 
@@ -71,7 +71,7 @@ residue numbers for this reason.
   lowers the rate of electron transfer to extracellular acceptors (PMID:36732469).
 - Both structures were solved at pH 10.5 in ethanolamine buffer to stop the filaments
   aggregating; the archaeal OmcZ2 structure in Wissink 2026 was the first one solved
-  at near-neutral pH [source: DOI:10.1038/s41467-026-78976-x "Previous structural studies of OmcZGs required alkaline conditions (ethanolamine buffer, pH 10.5) to prevent extensive filament aggregation in vitro27,28."].
+  at near-neutral pH [DOI:10.1038/s41467-026-78976-x "Previous structural studies of OmcZGs required alkaline conditions (ethanolamine buffer, pH 10.5) to prevent extensive filament aggregation in vitro27,28."].
   Gu 2023 report that CD spectra at pH 7 and pH 10.5 are similar.
 
 ### Function: long-range electron transfer to electrodes

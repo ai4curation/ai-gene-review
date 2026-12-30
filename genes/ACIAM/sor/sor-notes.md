@@ -53,7 +53,7 @@ and PMID:36191023 (cryo-EM, 2022) have full text.
 ## Quaternary structure / localization
 
 - Icosatetramer, 432 symmetry, hollow sphere with internal nanocompartment
-  [PMID:15698962, PMID:16484493; quoted from the paper, not in our copy: Twenty-four monomers form a large hollow sphere enclosing a positively charged nanocompartment.].
+  [source: PMID:16484493 "Twenty-four monomers form a large hollow sphere enclosing a positively charged nanocompartment."] (PMID:15698962).
 - Cytoplasmic: [PMID:21747782 "The spherical, hollow, cytoplasmic enzyme is composed of 24
   identical subunits"]. Kletzin 1989 called it a "soluble" enzyme [PMID:2493451]. Note that
   in *Acidianus tengchongensis* the orthologous SOR was also found associated with the

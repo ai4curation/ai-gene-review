@@ -8,7 +8,7 @@ Key evidence
 - Cloned as a nuclear-migration (nud) gene; ~42% identical to human LIS1 [PMID:7612965 "we cloned a gene, nudF, which is required for nuclear migration during vegetative growth as well as development"].
 - Dynein pathway: dynein heavy-chain (nudA/snfC) alleles bypass nudF6 [PMID:9236777 "our data suggests that NUDF affects nuclear migration by acting on the dynein motor system"].
 - NudE is a multicopy suppressor of nudF7 and binds NudF via its coiled coil [PMID:10931877 "NUDF protein interacts with the Aspergillus NUDE coiled-coil in a yeast two-hybrid system"].
-- Plus-end comets; recruited by ClipA and NudE [PMID:12686603, PMID:16467375; quoted from the paper, not in our copy: we suggest that CLIPA and NUDE both recruit NUDF to the microtubule plus end].
+- Plus-end comets; recruited by ClipA and NudE [source: PMID:16467375 "we suggest that CLIPA and NUDE both recruit NUDF to the microtubule plus end"] (PMID:12686603).
 - SPB localization independent of MTs/dynein; needed for dynein SPB targeting [PMID:15930134 "the spindle pole localization of dynein is positively regulated by NUDF"]; complex with NudC and BnfA at SPBs [PMID:18390647].
 - Early endosome/peroxisome transport initiation [PMID:22711696 "In the absence of Lis1, endosomes and peroxisomes accumulate at hyphal tips, and retrograde movements are quite rare"].
 - Mechanism: relieves dynein phi autoinhibition; required for HookA-mediated activation [PMID:31562232 "promotes the switch of dynein from the autoinhibited state to an open state to facilitate dynein activation"].

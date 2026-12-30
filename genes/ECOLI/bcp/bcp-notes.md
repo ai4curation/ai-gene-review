@@ -11,7 +11,7 @@
 
 ## Peroxiredoxin Family Classification
 
-BCP belongs to the BCP/PrxQ subfamily of peroxiredoxins. Based on PubMed article retrieval, Nelson et al. (2011) [source: PMID:21287625 "existence and location of the resolving cysteine vary in some subfamilies (e.g., Prx5) to a greater degree than previously appreciated"] established the PREX classification system defining six Prx subfamilies: AhpC/Prx1, BCP/PrxQ, Prx5, Prx6, Tpx, and AhpE. E. coli BCP is a founding member of the BCP/PrxQ subfamily.
+BCP belongs to the BCP/PrxQ subfamily of peroxiredoxins. Based on PubMed article retrieval, Nelson et al. (2011) [PMID:21287625 "existence and location of the resolving cysteine vary in some subfamilies (e.g., Prx5) to a greater degree than previously appreciated"] established the PREX classification system defining six Prx subfamilies: AhpC/Prx1, BCP/PrxQ, Prx5, Prx6, Tpx, and AhpE. E. coli BCP is a founding member of the BCP/PrxQ subfamily.
 
 Note on nomenclature: UniProt states "Belongs to the peroxiredoxin family. BCP/PrxQ subfamily." The PREX database (Soito et al. 2011, PMID:21036863) formally classifies Prx subfamilies. BCP/PrxQ is distinct from Prx5, though both can function as atypical 2-Cys Prxs.
 

@@ -20,7 +20,7 @@ NifA is a σ54-dependent transcriptional activator that is central to nitrogen f
 ### Key Features:
 - ATP binding sites at positions 239-246 and 302-311 [UniProt structural annotation]
 - Conserved ATP binding consensus sequence [PMID:2840552; quoted from the paper, not in our copy: conserved regions with consensus ATP binding site]
-- DNA binding HTH motif for promoter recognition [source: PMID:2840552 "DNA binding site"]
+- DNA binding HTH motif for promoter recognition [source: PMID:2840552 "have a consensus ATP binding site and a consensus DNA binding site"]
 
 ## Molecular Mechanism
 

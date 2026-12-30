@@ -5,7 +5,7 @@ Research journal for the GO annotation review of *Arabidopsis thaliana* BIK1. Pr
 ## Identity and architecture
 
 - BIK1 is a receptor-like cytoplasmic kinase (RLCK, subfamily VII) — a genuine, catalytically active Ser/Thr (dual-specificity) protein kinase. UniProt: "RecName: Full=Serine/threonine-protein kinase BIK1"; EC=2.7.11.1; 395 AA; Protein kinase domain 67-356; ATP-binding Lys-105; active-site (proton acceptor) Asp-202.
-- Lipid-anchored at the plasma membrane: N-myristoyl Gly-2 and S-palmitoyl Cys-4. Gly-2 mutations mislocalize the protein [PMID:26021844, myristoylation at Gly-2; G->S; quoted from the paper, not in our copy: Drastic reduction of plasma membrane localization and strong increase of cytoplasmic localization.].
+- Lipid-anchored at the plasma membrane: N-myristoyl Gly-2 and S-palmitoyl Cys-4. Gly-2 mutations mislocalize the protein [source: file:ARATH/BIK1/BIK1-uniprot.txt "Drastic reduction of plasma membrane localization and strong increase of cytoplasmic localization."] (myristoylation at Gly-2; G->S) (PMID:26021844).
 - Dual-specificity kinase: [PMID:24104392 "we identified nineteen in vitro autophosphorylation sites of BIK1 including three phosphotyrosine sites, thereby proving BIK1 is a dual-specificity kinase for the first time."]. Catalytic activity (EC 2.7.11.1) experimentally established [PMID:24104392, PMID:32846426].
 
 ## Core function: immune signaling hub downstream of cell-surface PRRs

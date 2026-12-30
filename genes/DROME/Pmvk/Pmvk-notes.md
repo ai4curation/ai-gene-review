@@ -47,7 +47,9 @@
      PTN000825262) and Mvd (IEA, UniPathway UPA00063) carry the term in fly. Fly Hmgcr does not.
      The same over-propagation affects fly Mvk through PTHR43290.
 3. Peroxisome (ISS, PMID:22758915): Faust et al. listed fly homologs of human proteins annotated
-   as peroxisomal in UniProt, found by BLAST [source: PMID:22758915 "Each human protein was used to query the Drosophila proteome at FlyBase (23) using the BLAST algorithm (24)."] (full text PMC3443258, read during this review; the committed cache is abstract only). Pmvk is not discussed
+   as peroxisomal in UniProt, found by BLAST [PMID:22758915, full text PMC3443258, read during
+   this review; the committed cache is abstract only: "Each human protein was used to query the
+   Drosophila proteome at FlyBase (23) using the BLAST algorithm (24)."]. Pmvk is not discussed
    in the main text and its localization was not tested. The donor's peroxisomal claim was later
    refuted: human PMVK is cytosolic (PMID:14729858; NOT peroxisome IDA in the human review; UniProt
    CAUTION "Was originally thought to be located in the peroxisome"). Fly Pmvk ends in ...LDRLQLQYR,

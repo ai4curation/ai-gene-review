@@ -80,7 +80,7 @@ well supported (PMID:16330762, PMID:17720867), so this is consistent/corroborati
   [PMID:22988111 "C27 is both necessary and sufficient for the interaction of UVR8 with the WD40 domain of COP1"].
 - RUP1/RUP2 interaction (negative feedback, redimerization).
   [PMID:21041653 "REPRESSOR OF UV-B PHOTOMORPHOGENESIS 1 (RUP1) and RUP2, that interact directly with UVR8 as potent repressors of UV-B signaling"];
-  [source: PMID:23277547 "the UVR8-interacting proteins ... RUP1 and RUP2 mediate UVR8 redimerization independently of COP1"].
+  [PMID:23277547 "the UVR8-interacting proteins ... RUP1 and RUP2 mediate UVR8 redimerization independently of COP1"].
 - Histone H2B / chromatin binding.
   [PMID:16330762 "UVR8 expressed in E. coli bound strongly to a histone-agarose column"];
   [PMID:16330762 "GFP-UVR8 associated with a chromatin fragment containing the HY5 promoter ... but not with control ACTIN2 gene DNA"];

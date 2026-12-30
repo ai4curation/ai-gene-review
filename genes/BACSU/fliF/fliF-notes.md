@@ -10,7 +10,11 @@ else is built — the C-ring switch on its cytoplasmic face, the export apparatu
 within it, the rod on its outer face through FliE. The screen puts it in the set of
 nine proteins **strictly** required for FlgM secretion, alongside the rotor and the
 export apparatus and against the merely-enhancing structural parts
-[source: PMID:25313396 "nine gene products, including the flagellar baseplate FliF, the flagellar rotor FliG, the flagellar type III export apparatus components FliO, FliP, FliQ, FliR, FlhB, and FlhA, and the substrate specificity switch mediator FliK constituted the minimal set of proteins strictly required to secrete FlgM."] (— full text, not cacheable). So the assembly row is not a downstream consequence here: the
+[PMID:25313396 "nine gene products, including the flagellar baseplate FliF, the
+flagellar rotor FliG, the flagellar type III export apparatus components FliO, FliP,
+FliQ, FliR, FlhB, and FlhA, and the substrate specificity switch mediator FliK
+constituted the minimal set of proteins strictly required to secrete FlgM" — full
+text, not cacheable]. So the assembly row is not a downstream consequence here: the
 export machinery itself does not work without this ring.
 
 It was also identified in this organism's purified basal body as its 82 kDa major

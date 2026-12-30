@@ -16,7 +16,7 @@ This is the one place where NMR-specific, on-the-protein evidence exists, and it
 Tian et al. 2013 blocked CD44 on intact NMR cells with an antibody and got a
 proliferation phenotype:
 
-> [source: PMID:23783513 "To confirm that HA signaling triggers ECI via the CD44 receptor we cultured naked mole-rat cells in the presence of a CD44-blocking antibody. Naked mole-rat cells grown with CD44 antibodies reached a higher cell density (Figure 3b) indicating that the ECI signal from HMW-HA is in part"]
+> [source: PMID:23783513 "To confirm that HA signaling triggers ECI via the CD44 receptor we cultured naked mole-rat cells in the presence of a CD44-blocking antibody. Naked mole-rat cells grown with CD44 antibodies reached a higher cell density (Figure 3b) indicating that the ECI signal from HMW-HA is in part transmitted via the CD44 receptor."]
 
 The same blockade removes the transformation barrier:
 

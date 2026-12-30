@@ -5,7 +5,7 @@
 - P13061 (`PHNS_DESDA`, Swiss-Prot) is the small (beta) subunit of the periplasmic
   [NiFe] hydrogenase of *Desulfovibrio desulfuricans* ATCC 27774 / DSM 6949 / MB
   (NCBITaxon:525146), locus `Ddes_1039`, 315 aa precursor with a Tat signal peptide
-  (1–49) and mature chain 50–315 [source: file:DESDA/hydA/hydA-uniprot.txt "Tat-type signal"] (`FT SIGNAL 1..49 /note=) (`).
+  (1–49) and mature chain 50–315 [source: file:DESDA/hydA/hydA-uniprot.txt "Tat-type signal"] (`FT SIGNAL 1..49 /note=).
 - The large (alpha) catalytic subunit reviewed alongside it is
   UniProtKB:Q9L868 (`Q9L868_DESDE`, TrEMBL, `genes/DESDE/Q9L868/`).
 

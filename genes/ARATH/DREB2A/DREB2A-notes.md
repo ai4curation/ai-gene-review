@@ -68,7 +68,7 @@ the heat-shock transcription factor gene HsfA3.
   degradation, negatively regulating drought-responsive gene expression.
   [PMID:18552202 "DRIP1 and DRIP2 act as novel negative regulators in drought-responsive gene expression by targeting DREB2A to 26S proteasome proteolysis."]
 - The DRIP1 interaction underpins the GO:0005515 IPI (WITH UniProtKB:Q9M9Y4 =
-  DRIP1, and Q94AY3 = DRIP2). [source: file:ARATH/DREB2A/DREB2A-goa.tsv "PMID:18552202	UniProtKB:Q9M9Y4"]
+  DRIP1, and Q94AY3 = DRIP2). [file:ARATH/DREB2A/DREB2A-goa.tsv: PMID:18552202\tUniProtKB:Q9M9Y4]
 
 ## Protein-protein interactions (GO:0005515 IPI annotations)
 

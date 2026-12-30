@@ -34,7 +34,7 @@ antimicrobial peptide (AMP) and antiviral gene expression.
 - In the adult brain, Zika-virus-induced NF-kB signaling induces dSTING, which restricts infection by inducing autophagy: [source: PMID:29934091 "dSTING protects against ZIKV by inducing autophagy in the brain."]
 
 ### Localization
-- Endoplasmic reticulum membrane, multi-pass membrane protein: [PMID:30119996; quoted from the paper, not in our copy: FUNCTION, SUBCELLULAR LOCATION] (UniProt SUBCELLULAR LOCATION: "Endoplasmic reticulum membrane {ECO:0000269|PubMed:30119996}").
+- Endoplasmic reticulum membrane, multi-pass membrane protein: [source: file:DROME/Sting/Sting-uniprot.txt "FUNCTION, SUBCELLULAR LOCATION"] (PMID:30119996) (UniProt SUBCELLULAR LOCATION: "Endoplasmic reticulum membrane {ECO:0000269|PubMed:30119996}").
 
 ## Curation implications
 - The IEA `GO:0032481 positive regulation of type I interferon production` (InterPro2GO from IPR029158)

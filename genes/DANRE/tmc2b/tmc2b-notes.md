@@ -7,7 +7,7 @@ instructions; literature searched by hand via Europe PMC. Most shared pair liter
 recorded in `../tmc2a/tmc2a-notes.md` and `../tmc2a/tmc2a-bioinformatics/RESULTS.md`.
 
 Accession F1QZE9 (Swiss-Prot TMC2B_DANRE, 892 aa), ZFIN:ZDB-GENE-060526-262, Ensembl ENSDARG00000030311,
-chr5:25.62 Mb, adjacent to tmc1: [source: PMID:32371604 "High-frequency homologous recombination of tmc2a and tight linkage of the tmc1 and tmc2b genes (5 kb apart) allowed us to produce the double-mutant combination tmc1 Ex3 , + 1bp(1) / tmc2b sa8817 from the tmc1 Ex3 , + 1bp(1) / tmc2a Ex4 , − 23bp"]
+chr5:25.62 Mb, adjacent to tmc1: [source: PMID:32371604 "High-frequency homologous recombination of tmc2a and tight linkage of the tmc1 and tmc2b genes (5 kb apart) allowed us to produce the double-mutant combination tmc1 Ex3 , + 1bp(1) / tmc2b sa8817 from the tmc1 Ex3 , + 1bp(1) / tmc2a Ex4 , − 23bp / tmc2b sa8817 line."]
 
 ### Expression
 - Neuromasts: [PMID:25114259 "In the lateral-line neuromasts, only tmc2b was robustly detected by in situ hybridization"]

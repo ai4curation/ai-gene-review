@@ -22,11 +22,11 @@ The protein functions as a **homodimer** and contains a covalently-linked **phyt
 - Controls stomatal development and function [PMID:19363093]
 
 ### 2. Flowering Time Regulation
-- Regulates photoperiodic flowering [PMID:22904146; quoted from the paper, not in our copy: interacts with VOZ1/VOZ2 to regulate flowering]
+- Regulates photoperiodic flowering [PMID:22904146; not found word for word in our copy: interacts with VOZ1/VOZ2 to regulate flowering]
 - Interacts with CONSTANS (CO) through PHL [PMID:24127609]
 
 ### 3. Circadian Clock Regulation
-- Controls circadian phase [PMID:12177480; quoted from the paper, not in our copy: oop1 mutant has altered circadian timing]
+- Controls circadian phase [PMID:12177480; not found word for word in our copy: oop1 mutant has altered circadian timing]
 - Regulates circadian calcium oscillations [PMID:17982000]
 
 ### 4. Temperature Sensing

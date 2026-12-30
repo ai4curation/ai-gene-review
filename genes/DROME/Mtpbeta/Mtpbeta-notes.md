@@ -71,7 +71,10 @@ C-acyltransferase, EC 2.3.1.16.
 
 ## Additional fly phenotype literature (not in GOA; notes only)
 
-- Neuron-specific dHADHB knockdown: "Neuron-specific knockdown of Drosophila HADHB induces a shortened lifespan, deficient locomotive ability, abnormal motor neuron terminal morphology and learning disability" (PMID:30953623) (Kishita/Aigaki et al 2019) (— title from PubMed via WebSearch). Pan-neuronal dHADHB knockdown shortened lifespan,
+- Neuron-specific dHADHB knockdown: [PMID:30953623 Kishita/Aigaki et al 2019,
+  "Neuron-specific knockdown of Drosophila HADHB induces a shortened lifespan, deficient
+  locomotive ability, abnormal motor neuron terminal morphology and learning disability"
+  — title from PubMed via WebSearch]. Pan-neuronal dHADHB knockdown shortened lifespan,
   reduced locomotor/learning ability, caused abnormal NMJ synapse morphology and reduced
   CNS ATP/ROS. This paper is the likely basis of the FlyBase IMP GO:0008340 "determination
   of adult lifespan" annotation that appears in the UniProt GO cross-refs (uniprot.txt

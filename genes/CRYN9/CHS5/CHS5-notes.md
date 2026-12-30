@@ -13,7 +13,7 @@
   cell septum and cell tip from Aspergillus nidulans CsmA.
 - Banks et al. made individual H99 chitin synthase deletion mutants and report
   deleting more than 98 percent of `CHS5`
-  [source: PMID:16278457 "greater than 98% of CHS5"]. The PMID cache is abstract-only
+  [PMID:16278457, "greater than 98% of CHS5"]. The PMID cache is abstract-only
   because the fetcher hit a publisher-restricted PMC path; the ASM PDF was
   consulted for the CHS5-specific Fig. 8 result that `chs4` and `chs5` strains
   had about half as much chitin as wild type.

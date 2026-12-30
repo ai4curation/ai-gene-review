@@ -33,7 +33,7 @@ isoform/related entry A4UZ54. No ProtNLM2 output or prediction-evidence file was
 ### Experimentally established in Drosophila
 - PLD activity: transphosphatidylation by expressed Pld, abolished by the H1095N HKD mutation and
   stimulated by ARF1 [PMID:17156430 "Taken together, these findings demonstrate that Pld is a bona fide PLD and can be regulated by ARF GTPases"].
-  In vivo, dPLD3.1 flies make no PEth and have less PA [source: PMID:27848911 "Under these conditions, multiple species of PEth were detected in wild-type flies, no PEth could be detected in dPLD3.1"].
+  In vivo, dPLD3.1 flies make no PEth and have less PA [source: PMID:27848911 "Under these conditions, multiple species of PEth were detected in wild-type flies, no PEth could be detected in dPLD3.1 extracts under the equivalent conditions"].
 - Localization: small cytoplasmic vesicles in embryos (endogenous protein). In photoreceptors it sits at
   the base of the rhabdomere microvilli; whether it is on the SMC or the plasma membrane is unresolved
   [PMID:30369483 "Presently it is unclear if dPLD is localized to the membrane of the SMC or to the microvillar plasma membrane in this area"].

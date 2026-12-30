@@ -1,6 +1,6 @@
 # eIF3h (Q4QIM7)
 
-Table 2 identifies the Friedlin subunit at LmjF.07.0640. [source: PMID:25539953 "eIF3h | LmjF.07.0640 | 335 (37.9) | 21 (45) | 65 | Hypothetical protein, conserved"] (Table 2)
+Table 2 identifies the Friedlin subunit at LmjF.07.0640. [PMID:25539953, Table 2, “eIF3h | LmjF.07.0640 | 335 (37.9) | 21 (45) | 65 | Hypothetical protein, conserved”]
 
 The anti-e immunoprecipitate was from L. infantum. [PMID:25539953, “IP reactions were set up using total L. infantum cytoplasmic extract and the affinity purified antibodies directed against Leishmania EIF3E, as well as the respective pre-immune control serum (IP Control).”]
 

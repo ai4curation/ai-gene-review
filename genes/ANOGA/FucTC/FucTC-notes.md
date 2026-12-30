@@ -26,7 +26,7 @@ The expression host was Pichia pastoris GS115, and AgFucTC was purified from the
 
 ## LacNAc as a secondary acceptor
 
-Table I reports relative conversion of the two antennal substrates by purified AgFucTC. The column order is AgFucTA, AgFucT6, AgFucTC. [PMID:26617287, Table I; quoted from the paper, not in our copy: GalGal ND 1% 59% (1F) βGNβGN 1% 1% 70% (2F)]. The 59% LacNAc conversion and the much lower activity of the core enzymes on that acceptor support a genuine secondary activity. The percentages describe product formation at the assay endpoint.
+Table I reports relative conversion of the two antennal substrates by purified AgFucTC. The column order is AgFucTA, AgFucT6, AgFucTC. [PMID:26617287, Table I; not found word for word in our copy: GalGal ND 1% 59% (1F) βGNβGN 1% 1% 70% (2F)]. The 59% LacNAc conversion and the much lower activity of the core enzymes on that acceptor support a genuine secondary activity. The percentages describe product formation at the assay endpoint.
 
 UniProt Q7QF91 also records the experimental EC assignment in its description, `DE            EC=2.4.1.152 {ECO:0000269|PubMed:26617287};`. The FUNCTION and CATALYTIC ACTIVITY passages give the corresponding substrate and reaction.
 

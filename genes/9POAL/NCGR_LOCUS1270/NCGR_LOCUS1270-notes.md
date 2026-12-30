@@ -15,9 +15,9 @@
 
 Chloroplastic FBPase (cpFBPase, also called cFBP1) catalyzes the irreversible hydrolysis of fructose-1,6-bisphosphate (FBP) to fructose-6-phosphate (F6P) and inorganic phosphate within the Calvin-Benson-Bassham (CBB) cycle. This is one of two irreversible phosphatase reactions in the CBB cycle (the other being catalyzed by sedoheptulose-1,7-bisphosphatase, SBPase).
 
-cpFBPase occupies a critical branch point in the CBB cycle: it controls the partitioning of carbon between RuBP regeneration and output of fixed carbon (as starch within the chloroplast or as triose-phosphate exported for sucrose synthesis in the cytosol) [PMID:16415064 "FBPase contributes to the partitioning of the fixed carbon for RuBP regeneration or starch synthesis"]. Overexpression of cyanobacterial FBPase/SBPase in tobacco chloroplasts increased photosynthetic CO2 fixation 1.24-fold and dry matter 1.5-fold [source: PMID:11581664 "expression of a single plastid-targeted enzyme has been shown to improve carbon fixation and growth in transgenic plants"]. Transgenic plants with enhanced chloroplastic FBPase showed increased starch in source leaves and higher RuBP levels [PMID:16415064; quoted from the paper, not in our copy: TpF-11 plants with 2.3-fold higher FBPase activity... the amount of final dry matter was approximately 1.3-fold higher].
+cpFBPase occupies a critical branch point in the CBB cycle: it controls the partitioning of carbon between RuBP regeneration and output of fixed carbon (as starch within the chloroplast or as triose-phosphate exported for sucrose synthesis in the cytosol) [PMID:16415064 "FBPase contributes to the partitioning of the fixed carbon for RuBP regeneration or starch synthesis"]. Overexpression of cyanobacterial FBPase/SBPase in tobacco chloroplasts increased photosynthetic CO2 fixation 1.24-fold and dry matter 1.5-fold [PMID:11581664 "expression of a single plastid-targeted enzyme has been shown to improve carbon fixation and growth in transgenic plants"]. Transgenic plants with enhanced chloroplastic FBPase showed increased starch in source leaves and higher RuBP levels [PMID:16415064; quoted from the paper, not in our copy: TpF-11 plants with 2.3-fold higher FBPase activity... the amount of final dry matter was approximately 1.3-fold higher].
 
-The enzyme is essential for photoautotrophic growth. In cyanobacteria, mutants lacking the combined SBP/FBPase protein cannot grow photoautotrophically [source: PMID:36518499 "Mutants lacking the gene coding for SBP/FBPase protein are not able to grow photoautotrophically and require glucose to survive"]. Antisense reduction of chloroplastic FBPase in potato resulted in reduced photosynthetic assimilation rates, with saturation at much lower light intensities [source: PMID:10467036 "assimilation rates of the FBPase antisense plants were significantly reduced as compared to the wild type. Saturation of assimilation rates in transgenic plants occurred at a photon flux density of 200 micromol m(-2) s(-1)"].
+The enzyme is essential for photoautotrophic growth. In cyanobacteria, mutants lacking the combined SBP/FBPase protein cannot grow photoautotrophically [PMID:36518499 "Mutants lacking the gene coding for SBP/FBPase protein are not able to grow photoautotrophically and require glucose to survive"]. Antisense reduction of chloroplastic FBPase in potato resulted in reduced photosynthetic assimilation rates, with saturation at much lower light intensities [source: PMID:10467036 "assimilation rates of the FBPase antisense plants were significantly reduced as compared to the wild type. Saturation of assimilation rates in transgenic plants occurred at a photon flux density of 200 micromol m(-2) s(-1)"].
 
 ## 2. Chloroplastic vs. Cytosolic FBPase: Different Genes, Regulation, Pathways
 
@@ -58,7 +58,7 @@ cpFBPase is localized to the **chloroplast stroma**. This has been demonstrated 
 - The UniProt entry states "Plastid, chloroplast" (ECO:0000256, ARBA:ARBA00004229)
 - The N-terminal sequence (residues ~1-60 of this 411 AA protein) contains a predicted chloroplast transit peptide, consistent with stromal targeting
 - Immunolocalization experiments on cpFBPaseII (a related chloroplastic isoform) confirmed stromal localization [PMID:19220782 "Immunolocalization experiments and chloroplast isolation confirmed that the new isoenzyme is located in the stroma"]
-- The enzyme responds to stromal pH changes from ~7 (dark) to ~8 (light) which regulate its activity [source: PMID:6096140 "Since illumination brings about a pH rise of chloroplastic stroma from 7 to 8, the above results suggest that light activation of fructose bisphosphatase is at least in part due to a slow conformation change"]
+- The enzyme responds to stromal pH changes from ~7 (dark) to ~8 (light) which regulate its activity [PMID:6096140 "Since illumination brings about a pH rise of chloroplastic stroma from 7 to 8, the above results suggest that light activation of fructose bisphosphatase is at least in part due to a slow conformation change"]
 - A recent study showed that active cFBP1 functions as a dimer specifically at the alkaline pH values that occur in illuminated chloroplast stroma [PMID:40485148 "active cFBP1 is strictly dimeric at pH values occurring in illuminated chloroplasts"]
 
 The most specific GO CC term should be **GO:0009570 (chloroplast stroma)**, not just GO:0009507 (chloroplast).
@@ -91,7 +91,7 @@ The cytosol annotation from TreeGrafter (GO_REF:0000118) is an error from automa
 
 ### Thioredoxin-mediated redox regulation (primary mechanism)
 
-cpFBPase is one of the best-characterized targets of the ferredoxin/thioredoxin (Fd/Trx) system in chloroplasts [source: PMID:18377232 "Forty years ago, ferredoxin (Fdx) was shown to activate fructose 1,6-bisphosphatase in illuminated chloroplast preparations, thereby laying the foundation for the field now known as ..."].
+cpFBPase is one of the best-characterized targets of the ferredoxin/thioredoxin (Fd/Trx) system in chloroplasts [source: PMID:18377232 "Forty years ago, ferredoxin (Fdx) was shown to activate fructose 1,6-bisphosphatase in illuminated chloroplast preparations, thereby laying the foundation for the field now known as"].
 
 The regulatory mechanism:
 1. Light drives photosynthetic electron transport
@@ -100,15 +100,15 @@ The regulatory mechanism:
 4. Thioredoxin f reduces the regulatory disulfide bridge in cpFBPase (Cys153-Cys173 in pea)
 5. Reduction activates the enzyme
 
-In darkness, cpFBPase is oxidized (disulfide formed) and inactive, preventing futile cycling with phosphofructokinase [source: PMID:6260483 "Activation by light of spinach fructose-1,6-bisphosphatase is mimicked by dithiothreitol. This process of activation by dithiothreitol implies the specific reduction of two disulfide bridges and a conformation change"].
+In darkness, cpFBPase is oxidized (disulfide formed) and inactive, preventing futile cycling with phosphofructokinase [PMID:6260483 "Activation by light of spinach fructose-1,6-bisphosphatase is mimicked by dithiothreitol. This process of activation by dithiothreitol implies the specific reduction of two disulfide bridges and a conformation change"].
 
 The type-f thioredoxins are the primary reductants for cpFBPase. In Arabidopsis trxf1f2 double mutants, FBPase showed "retarded and incomplete reduction... upon illumination" and carbon fixation activation was delayed [source: PMID:26842981 "fructose 1,6-bisphosphatase (FBPase) and Rubisco activase, showed retarded and incomplete reduction in the double mutant upon illumination"].
 
-The redox states of FBPase and SBPase are linearly correlated with photosynthetic electron transport rates [source: PMID:38305687 "the redox states of FBPase and SBPase were linearly correlated with electron transport rates"].
+The redox states of FBPase and SBPase are linearly correlated with photosynthetic electron transport rates [PMID:38305687 "the redox states of FBPase and SBPase were linearly correlated with electron transport rates"].
 
 ### S-nitrosylation
 
-cpFBPase is also regulated by S-nitrosylation in pea, specifically at Cys153. This occurs during the light period and triggers formation of the regulatory disulfide, providing an additional layer of redox regulation [source: PMID:29059554 "cFBP1 S-nitrosylation only occurs during the light period and we have elucidated by activity assays with Cys-to-Ser mutants that this enzyme may be inactivated through the S-nitrosylation of Cys153"].
+cpFBPase is also regulated by S-nitrosylation in pea, specifically at Cys153. This occurs during the light period and triggers formation of the regulatory disulfide, providing an additional layer of redox regulation [PMID:29059554 "cFBP1 S-nitrosylation only occurs during the light period and we have elucidated by activity assays with Cys-to-Ser mutants that this enzyme may be inactivated through the S-nitrosylation of Cys153"].
 
 ### 2-Cys peroxiredoxin modulation
 
@@ -132,7 +132,7 @@ In maize, chloroplastic FBPase is **primarily located in bundle sheath cells**, 
 
 ### C4 models and Miscanthus
 
-Miscanthus x giganteus and related species (including M. lutarioriparius) are NADP-malic enzyme subtype C4 grasses [source: PMID:20693355 "S. viridis uses an NADP-malic enzyme subtype C(4) photosynthetic system to fix carbon"]. The C4 photosynthesis model has been parameterized for this group [source: PMID:34173821 "C4 crops such as maize and sorghum are major contributors to food production... the C4 grasses sugarcane, miscanthus, and switchgrass are major plant sources of bioenergy"].
+Miscanthus x giganteus and related species (including M. lutarioriparius) are NADP-malic enzyme subtype C4 grasses [source: PMID:20693355 "S. viridis uses an NADP-malic enzyme subtype C(4) photosynthetic system to fix carbon"]. The C4 photosynthesis model has been parameterized for this group [PMID:34173821 "C4 crops such as maize and sorghum are major contributors to food production... the C4 grasses sugarcane, miscanthus, and switchgrass are major plant sources of bioenergy"].
 
 Photosynthetic efficiency in Miscanthus has been studied in the context of chilling tolerance, light responses, and bundle sheath conductance [PMID:26714623, PMID:22812384], though these studies focused on PEPCase, Rubisco, and PPDK rather than cpFBPase specifically.
 

@@ -38,7 +38,7 @@ and cached via `just fetch-gene-pmids` (17849712, 17153926, 14769793, 12736265,
   decrease or abolish the protein's affinity for (GlcNAc)6 do not individually affect
   recognition by Cf-4 if they do not perturb the stability of the protein"
   [PMID:30148881].
-- Virulent strains make protease-sensitive isoforms [PMID:9090881, PMID:12736265; quoted from the paper, not in our copy: These natural Cys to Tyr mutant AVR4 proteins did retain their chitin binding ability].
+- Virulent strains make protease-sensitive isoforms [source: PMID:12736265 "These natural Cys to Tyr mutant AVR4 proteins did retain their chitin binding ability"] (PMID:9090881).
 
 ### GO term decisions
 - GO:0140320 PAMP receptor decoy activity — definition is "Binding and sequestering PAMP

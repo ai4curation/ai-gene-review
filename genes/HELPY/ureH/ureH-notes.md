@@ -21,7 +21,7 @@ urease activity in the E. coli reconstitution [PMID:1313413].
 
 Two strands of family-level evidence keep `GO:0016151` alive as a non-core property:
 
-- K. aerogenes MBP-UreD binds divalent metals [source: PMID:22369361 "MBP-UreD binds divalent metal ions (~2.5 Ni per protomer, Kd ~50 μM; ~4 Zn per protomer, Kd ~5"] - note zinc binds
+- K. aerogenes MBP-UreD binds divalent metals [source: PMID:22369361 "MBP-UreD binds divalent metal ions (~2.5 Ni per protomer, Kd ~50 μM; ~4 Zn per protomer, Kd ~5 μM)."] - note zinc binds
   more tightly than nickel.
 - A buried channel runs from the UreG metal site through UreF and out of UreH
   [PMID:26401965 "Prior in silico analysis of the homologous, structurally characterized

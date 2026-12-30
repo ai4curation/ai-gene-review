@@ -77,7 +77,7 @@ gene symbol used in this repository stays `ygiQ` for now.
   activity [PMID:41380683 "Regarding SAM recognition, the side chain of E525 directly
   interacts with the ribose of SAM (Figure S5E). E525A mutation"].
 - In vivo the modifications require ferric iron and cobalamin in the medium
-  [source: PMID:41380683 "rRNA methylations require both ferric ions and Cbl."].
+  [source: PMID:41380683 "These findings demonstrate that the hypoxiainduced rRNA methylations require both ferric ions and Cbl."].
 
 ### The RlmX-specific Cys cluster is NOT a second [4Fe-4S] cluster
 
