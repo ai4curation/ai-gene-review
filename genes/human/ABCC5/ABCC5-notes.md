@@ -55,7 +55,7 @@ domains + two NBDs with Walker A/B ATP-binding motifs [source: PMID:9325169 "...
 
 - **Hyaluronan**: HA export by ABCC5 rests on a single-lab inhibitor study [PMID:15345330] and
   mouse ortholog propagation; it is contested — HA synthases (HAS1/2/3) are now thought to
-  extrude their own product, and Reactome itself hedges [source: Reactome:R-HSA-2142859 "there is evidence that silencing of the ABC transporter C5 (ABCC5)...affects HA export"] [source: Reactome:R-HSA-2142859 "HA is produced by HA synthases (HAS) 1,2,3 in a combined process of synthesis and membrane translocation"] (but). The two `GO:0030213 hyaluronan biosynthetic process` rows are marked
+  extrude their own product, and Reactome itself hedges [source: Reactome:R-HSA-2142859 "there is evidence that silencing of the ABC transporter C5 (ABCC5)...affects HA export"] but [source: Reactome:R-HSA-2142859 "HA is produced by HA synthases (HAS) 1,2,3 in a combined process of synthesis and membrane translocation"]. The two `GO:0030213 hyaluronan biosynthetic process` rows are marked
   MARK_AS_OVER_ANNOTATED (a pure transporter does no biosynthesis); the HA-transport term
   `GO:1901264 carbohydrate derivative transport` (Reactome TAS) is kept KEEP_AS_NON_CORE.
 - **Generic membrane rows** (`GO:0016020`) are MODIFIED to `GO:0005886 plasma membrane` per

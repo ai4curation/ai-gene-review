@@ -55,7 +55,7 @@ path, dropping only the `taxonName` include field and filling "Homo sapiens" for
 
 ## In vivo requirement (mouse)
 
-- [source: PMID:11498050 "This demonstrates that GABA(B(1)) is an essential component of pre- and postsynaptic GABA(B) receptors"] [source: PMID:11498050 "exhibit spontaneous seizures, hyperalgesia, hyperlocomotor activity, and memory impairment"] (null mice). SynGO annotated mouse Gabbr1 from this
+- [source: PMID:11498050 "This demonstrates that GABA(B(1)) is an essential component of pre- and postsynaptic GABA(B) receptors"]; null mice [source: PMID:11498050 "exhibit spontaneous seizures, hyperalgesia, hyperlocomotor activity, and memory impairment"]. SynGO annotated mouse Gabbr1 from this
   paper (GPCR neurotransmitter receptor activity at GABAergic and Schaffer collateral-CA1
   synapses); human GABBR1 carries Ensembl projections of those rows, which are
   biologically sound.

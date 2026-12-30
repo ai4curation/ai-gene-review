@@ -67,7 +67,7 @@ folding, retains misfolded glycoproteins for ER quality control, and binds calci
 
 ## Calcium
 - Ca2+ binding (IBA, IEA, TAS PMID:8136357): supported; calnexin contributes to ER Ca2+
-  via high-capacity Ca2+ binding in its acidic regions. Core ER property. [source: PMID:8136357 "identification of potential calcium binding motifs"] (cDNA cloning)
+  via high-capacity Ca2+ binding in its acidic regions. Core ER property. (cDNA cloning [source: PMID:8136357 "identification of potential calcium binding motifs"])
 
 ## Summary of core functions
 1. MF: carbohydrate (monoglucosylated N-glycan) binding lectin / unfolded protein binding

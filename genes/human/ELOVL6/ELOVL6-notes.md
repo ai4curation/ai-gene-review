@@ -31,7 +31,7 @@ tissue expression per UniProt.
 
 The elongation-cycle enzymes act as a coordinated machinery. KAR (3-ketoacyl-CoA reductase,
 = HSD17B12/second step) stimulates ELOVL6 ~3-fold independent of KAR catalysis (physical
-interaction) and further in a catalysis-dependent manner [source: PMID:25003994 "Activity of purified ELOVL6 was enhanced by"] [source: file:human/ELOVL6/ELOVL6-uniprot.txt "stimulated by the presence of HSD17B12"] (and see abstract) (PMID:25003994). UniProt ACTIVITY REGULATION:
+interaction) and further in a catalysis-dependent manner [source: PMID:25003994 "Activity of purified ELOVL6 was enhanced by"]; and see abstract [source: file:human/ELOVL6/ELOVL6-uniprot.txt "stimulated by the presence of HSD17B12"] (PMID:25003994). UniProt ACTIVITY REGULATION:
 [source: file:human/ELOVL6/ELOVL6-uniprot.txt "The reaction is stimulated by the presence of"] HSD17B12.
 This underlies the GO:0009923 "fatty acid elongase complex" IDA (part_of) annotation.
 

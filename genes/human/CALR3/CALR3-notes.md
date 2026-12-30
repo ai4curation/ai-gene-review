@@ -14,7 +14,7 @@ UniProt: Q96L12 (CALR3_HUMAN), 384 aa, gene CALR3 (synonym CRT2), HGNC:20407, ch
   The PMID:21590275 paper uses "CRT-2".
 
 ## Tissue specificity / expression
-- Testis-specific / testis-enriched expression. [source: file:human/CALR3/CALR3-uniprot.txt "Testis specific. {ECO:0000269|PubMed:12384296}"] (TISSUE SPECIFICITY) [source: file:human/CALR3/CALR3-uniprot.txt "Tissue enriched (testis)"] (HPA)
+- Testis-specific / testis-enriched expression. [source: file:human/CALR3/CALR3-uniprot.txt "Testis specific. {ECO:0000269|PubMed:12384296}"] (TISSUE SPECIFICITY); HPA [source: file:human/CALR3/CALR3-uniprot.txt "Tissue enriched (testis)"]
 - Originally identified as a novel testis calreticulin isoform.
   "Identification of a novel calreticulin isoform (Crt2) in human and mouse" (PMID:12384296)
 

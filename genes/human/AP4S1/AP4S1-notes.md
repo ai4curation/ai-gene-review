@@ -110,7 +110,7 @@ the difference is instructive:
   companion GST pull-down is weaker still for AP-4, because the input preparation
   "contained large quantities of AP-1 and AP-2, moderate quantities of AP-3, and traces of
   AP-4" — an AP-4 negative from a prep containing traces of AP-4 is close to uninformative.
-  The paper says so itself in the discussion [source: PMID:14691137 "In particular, it will be of interest to determine whether other"] [source: PMID:14691137 "are recognized by α–σ2 or ɛ–σ4, which tested negative in our assays despite having structures similar to γ1–σ1 and δ–σ3."] (signals).
+  The paper says so itself in the discussion [source: PMID:14691137 "In particular, it will be of interest to determine whether other"]... signals [source: PMID:14691137 "are recognized by α–σ2 or ɛ–σ4, which tested negative in our assays despite having structures similar to γ1–σ1 and δ–σ3."].
   On this paper alone, sigma4 would be an *untested-beyond-two-signals* non-binder, not a
   verified one.
 - PMID:21097499 (Mattera 2011) is the load-bearing citation. It tested three signals

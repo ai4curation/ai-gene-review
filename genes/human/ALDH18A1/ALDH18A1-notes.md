@@ -16,7 +16,7 @@ ornithine biosynthesis from L-glutamate:
   L-glutamate 5-semialdehyde (which cyclizes non-enzymatically to P5C). EC 1.2.1.41
   (Rhea:19541). GO:0004350.
 
-[source: file:human/ALDH18A1/ALDH18A1-uniprot.txt "Glutamate 5-kinase"] (REGION 1..361) [source: file:human/ALDH18A1/ALDH18A1-uniprot.txt "Gamma-glutamyl phosphate reductase"] (REGION 362..795) (EC=2.7.2.11 and EC=1.2.1.41 both ECO:0000269|PubMed:26297558).
+(REGION 1..361 [source: file:human/ALDH18A1/ALDH18A1-uniprot.txt "Glutamate 5-kinase"]; REGION 362..795 [source: file:human/ALDH18A1/ALDH18A1-uniprot.txt "Gamma-glutamyl phosphate reductase"] EC=2.7.2.11 and EC=1.2.1.41 both ECO:0000269|PubMed:26297558).
 
 FUNCTION (UniProt): "Bifunctional enzyme that converts glutamate to glutamate 5-
 semialdehyde, an intermediate in the biosynthesis of proline, ornithine and arginine"
