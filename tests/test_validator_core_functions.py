@@ -3,7 +3,8 @@
 import tempfile
 from pathlib import Path
 import yaml
-from linkml.validator import validate as linkml_validate
+from linkml.validator import Validator
+from linkml.validator.plugins import JsonschemaValidationPlugin
 
 from ai_gene_review.validation import validate_gene_review
 from ai_gene_review.validation.validation_report import ValidationSeverity
@@ -258,7 +259,8 @@ def test_proposed_molecular_function_matching_a_proposed_new_term_is_valid():
 
     # The slot must also be accepted by the LinkML schema itself.
     schema = Path(__file__).parent.parent / "src/ai_gene_review/schema/gene_review.yaml"
-    report = linkml_validate(data, str(schema), target_class="GeneReview", strict=True)
+    validator = Validator(str(schema), [JsonschemaValidationPlugin(closed=True)], strict=True)
+    report = validator.validate(data, "GeneReview")
     assert not report.results, [r.message for r in report.results]
 
 

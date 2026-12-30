@@ -27,3 +27,29 @@ induction of dnaN [PMID:2515428 "the mitomycin C induction of dnaN and dnaQ is n
 lexA-regulated process"], and dnaN is listed among DNA damage-inducible replication genes
 [PMID:7476872 "In contrast to other DNA damage-inducible replication genes, such as dnaA, dnaN,
 dnaQ, and polA"]. The expression response is peripheral to clamp function, hence non-core.
+
+## 2026-12-29: five protein-binding rows changed from REMOVE to MODIFY
+
+GO:0005515 rows from three focused studies of the Pol III-clamp complex now have the replacement
+GO:0030337 DNA polymerase processivity factor activity, as the PMID:2040637 row already did:
+
+- Partner alpha (P10443): PMID:23435564, PMID:23549287, PMID:26499492.
+- Partner epsilon (P03007): PMID:23435564, PMID:23549287. The epsilon contact helps hold the
+  polymerase on the clamp [PMID:23435564 "When the ε–β interaction is strengthened, the replicase therefore spends a greater proportion of time in the active mode, leading to increased rate and processivity."].
+
+The Pol IV row from PMID:23549287 stays REMOVE: that paper shows epsilon keeping Pol IV off the
+clamp, not the clamp making Pol IV processive. The other protein-binding rows were not changed.
+
+The two remaining alpha (P10443) rows also stay REMOVE, for reasons of their own rather than by
+oversight:
+
+- PMID:9545254 is about the psi subunit of the clamp loader contacting SSB, not about the clamp
+  holding alpha. Its title names processive elongation, but the processivity it measures is that
+  of the holoenzyme when psi contacts SSB-coated ssDNA
+  [PMID:9545254 "These results establish a role for the psi subunit in contacting SSB, thus enhancing the clamp loading and processivity of synthesis of the holoenzyme"],
+  and the beta clamp appears only as background. The record is
+  abstract-only in the cache, so nothing in it shows this beta-alpha contact conferring
+  processivity; the same reading is recorded for this paper in `holC-notes.md`. If the full text
+  does assay the contact, the row should become MODIFY to GO:0030337 like the other three.
+- PMID:24561554 is the binary interaction landscape screen, which the review treats as a partner
+  list rather than a focused assay.
