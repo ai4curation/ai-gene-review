@@ -1,5 +1,7 @@
 """Check every ``supporting_text`` quote in a YAML document, whatever its kind.
 
+Markdown pages are checked too: see ``markdown_quotes`` for how they write a quote.
+
 Each validator used to decide for itself which quotes to look at, so a gap in any
 one of them stayed invisible to the others (issue #6021):
 
@@ -40,15 +42,20 @@ exactly when it would pass in a gene review.
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from enum import Enum
 from pathlib import Path
 from typing import Any, Iterator, List, Optional, Sequence, Union
 
 import yaml
 
+from ai_gene_review.validation.markdown_quotes import (
+    iter_markdown_quotes,
+    malformed_markers,
+)
 from ai_gene_review.validation.parallel import ordered_map
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
@@ -70,7 +77,10 @@ from ai_gene_review.validation.supporting_text import (
     build_supporting_text_validator,
     is_unfetchable,
 )
-from ai_gene_review.validation.validation_report import ValidationReport, ValidationSeverity
+from ai_gene_review.validation.validation_report import (
+    ValidationReport,
+    ValidationSeverity,
+)
 from ai_gene_review.yaml_utils import safe_load
 
 #: Document kinds checked by ``just validate-quotes``: every committed YAML that
@@ -84,16 +94,28 @@ DEFAULT_GLOBS = (
     "rules/**/*.yaml",
     "models/**/*.yaml",
     "projects/**/*.yaml",
-    "genes/*/*/*-predictions-review.yaml",
-    "genes/*/*/*-regulatory-evidence.yaml",
-    "genes/*/*/*-reference-findings.yaml",
     "issues/*/*/issue.yaml",
     "src/ai_gene_review/data/imodulon_assays/*.yaml",
 )
 
+#: Evidence files kept beside a gene or family review, under any name. Most YAML there is
+#: fetched or computed, so only the files that hold a quote or a title are read. Snapshots
+#: of finished audits, under ``analysis/`` and ``genes/*/*/*-source-analysis/``, are not
+#: read yet: other files pin their hashes, so their quotes cannot be repaired in place.
+SIDECAR_GLOBS = (
+    "genes/*/*/*.yaml",
+    "genes/*/*/*-bioinformatics/**/*.yaml",
+    "interpro/*/*/*.yaml",
+)
+
+#: Pages whose quotes are ``[source: ID "exact words"]`` markers (``markdown_quotes``).
+MARKDOWN_GLOBS = ("projects/**/*.md",)
+
 #: Directories excluded from the default scope: frozen experiment snapshots whose
 #: ``file:`` ids were written relative to a copied tree, not to this repository.
 EXCLUDED_PARTS = ("recapitulation-experiment",)
+
+_HOLDS_QUOTES = re.compile(rb"supporting_text|title:")
 
 #: Keys that name the source of the ``supporting_text`` beside them, in priority order.
 REFERENCE_KEYS = ("reference_id", "source_id", "reference")
@@ -211,32 +233,47 @@ def check_quote(
     if local_prefix(ref) is not None:
         source = resolve_local_source(ref, project_root)
         if source is None:
-            return QuoteResult(quote, Outcome.UNRESOLVED, f"{ref} does not resolve to a file")
+            return QuoteResult(
+                quote, Outcome.UNRESOLVED, f"{ref} does not resolve to a file"
+            )
         if not quote_matches(quote.text, source):
-            return QuoteResult(quote, Outcome.NOT_FOUND, f"not a verbatim substring of {ref}")
-        if is_uniprot_source(source) and cross_reference_check(quote.text, source) == DR_GO_CHECK:
+            return QuoteResult(
+                quote, Outcome.NOT_FOUND, f"not a verbatim substring of {ref}"
+            )
+        if (
+            is_uniprot_source(source)
+            and cross_reference_check(quote.text, source) == DR_GO_CHECK
+        ):
             message, suggestion = CROSS_REFERENCE_MESSAGES[DR_GO_CHECK]
             return QuoteResult(quote, Outcome.DR_GO_ONLY, f"{message}. {suggestion}")
         return QuoteResult(quote, Outcome.VERIFIED)
     if reads(ref):
         if validator is None:
-            validator, _ = build_supporting_text_validator(project_root / "publications")
+            validator, _ = build_supporting_text_validator(
+                project_root / "publications"
+            )
         if validator is None:
             raise RuntimeError("linkml_reference_validator is not installed")
         try:
             result = validator.validate(quote.text, ref)
         except Exception as exc:  # noqa: BLE001 - external publication service
             return QuoteResult(
-                quote, Outcome.UNRESOLVED, f"could not check {ref}: {type(exc).__name__}: {exc}"
+                quote,
+                Outcome.UNRESOLVED,
+                f"could not check {ref}: {type(exc).__name__}: {exc}",
             )
         if result.is_valid:
             return QuoteResult(quote, Outcome.VERIFIED)
         message = str(getattr(result, "message", "") or "")
         if is_unfetchable(message):
-            return QuoteResult(quote, Outcome.UNRESOLVED, f"{ref} is not cached: {message}")
+            return QuoteResult(
+                quote, Outcome.UNRESOLVED, f"{ref} is not cached: {message}"
+            )
         return QuoteResult(quote, Outcome.NOT_FOUND, f"{ref}: {message}")
     return QuoteResult(
-        quote, Outcome.NO_SOURCE, f"{ref} has no cached source this quote can be checked against"
+        quote,
+        Outcome.NO_SOURCE,
+        f"{ref} has no cached source this quote can be checked against",
     )
 
 
@@ -279,14 +316,28 @@ def format_result(path: Path, result: QuoteResult) -> str:
 
 
 def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
-    """The files ``just validate-quotes`` checks when none are given."""
-    files = {
+    """The YAML files ``just validate-quotes`` checks when none are given."""
+    files = {path for pattern in DEFAULT_GLOBS for path in project_root.glob(pattern)}
+    files.update(
         path
-        for pattern in DEFAULT_GLOBS
+        for pattern in SIDECAR_GLOBS
+        for path in project_root.glob(pattern)
+        if not path.name.endswith("-ai-review.yaml")
+        and _HOLDS_QUOTES.search(path.read_bytes())
+    )
+    return sorted(
+        p for p in files if not any(part in EXCLUDED_PARTS for part in p.parts)
+    )
+
+
+def default_markdown_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
+    """The markdown pages ``just validate-quotes`` checks when no files are given."""
+    return sorted(
+        path
+        for pattern in MARKDOWN_GLOBS
         for path in project_root.glob(pattern)
         if not any(part in EXCLUDED_PARTS for part in path.parts)
-    }
-    return sorted(files)
+    )
 
 
 @dataclass(frozen=True)
@@ -295,10 +346,35 @@ class FileResult:
 
     quotes: List[QuoteResult]
     title_errors: List[str]
+    marker_errors: List[str] = field(default_factory=list)
+
+
+def markdown_quotes(text: str) -> List[Quote]:
+    """The quotes of a markdown page.
+
+    >>> markdown_quotes('A claim [source: PMID:1 "exact words"].')
+    [Quote(path='line 1', reference_id='PMID:1', text='exact words')]
+    """
+    return [
+        Quote(f"line {line}", source, excerpt)
+        for line, source, excerpt in iter_markdown_quotes(text)
+    ]
+
+
+def check_markdown(text: str) -> FileResult:
+    """Check every ``[source: ID "exact words"]`` marker of a markdown page.
+
+    >>> check_markdown('No quotes here, only [a link](x.md).')
+    FileResult(quotes=[], title_errors=[], marker_errors=[])
+    """
+    quotes = [check_quote(quote) for quote in markdown_quotes(text)]
+    return FileResult(quotes, [], malformed_markers(text))
 
 
 def _check_file(path: Path) -> Union[FileResult, str]:
     """Check one file, or return the YAML error text if it cannot be parsed."""
+    if path.suffix == ".md":
+        return check_markdown(path.read_text())
     try:
         data = safe_load(path.read_text())
     except yaml.YAMLError as exc:  # reported by main, which keeps checking the rest
@@ -307,26 +383,34 @@ def _check_file(path: Path) -> Union[FileResult, str]:
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    """Check quotes and reference titles in the given YAML files; exit 1 on failure.
+    """Check quotes and reference titles in the given files; exit 1 on failure.
 
     Without files, checks the default scope.
     """
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("files", nargs="*", type=Path)
     args = parser.parse_args(argv)
-    files = args.files or default_files()
+    files = args.files or [*default_files(), *default_markdown_files()]
 
     totals: Counter = Counter()
     titles = 0
+    markers = 0
     unparseable: List[Path] = []
-    for path, checked in zip(files, ordered_map(_check_file, files, build_supporting_text_validator)):
+    for path, checked in zip(
+        files, ordered_map(_check_file, files, build_supporting_text_validator)
+    ):
         if isinstance(checked, str):
-            print(f"❌ ERROR {path}: not valid YAML, so its quotes cannot be checked: {checked}")
+            print(
+                f"❌ ERROR {path}: not valid YAML, so its quotes cannot be checked: {checked}"
+            )
             unparseable.append(path)
             continue
         shown = Path(repo_path(path) or path)
         for error in checked.title_errors:
             titles += 1
+            print(f"❌ ERROR {shown}: {error}")
+        for error in checked.marker_errors:
+            markers += 1
             print(f"❌ ERROR {shown}: {error}")
         for result in checked.quotes:
             totals[result.outcome.value] += 1
@@ -339,11 +423,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         f"{totals['no_source']} citing something that cannot be read and "
         f"{totals['dr_go_only']} citing only UniProt DR GO lines; "
         f"{titles} reference title{'' if titles == 1 else 's'} not matching the cited paper; "
+        f"{markers} malformed markdown marker{'' if markers == 1 else 's'}; "
         f"{len(unparseable)} unparseable file{'' if len(unparseable) == 1 else 's'}; "
         f"{len(files)} files"
     )
     failed = totals.total() > totals[Outcome.VERIFIED.value]
-    return 1 if failed or titles or unparseable else 0
+    return 1 if failed or titles or markers or unparseable else 0
 
 
 if __name__ == "__main__":

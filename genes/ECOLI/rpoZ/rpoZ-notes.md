@@ -34,3 +34,16 @@ E. coli K-12 and P. putida KT2440 (see projects/PROTEIN_COMPLEX_FUNCTIONS.md):
 Omega-specific: GO:0030880 RNA polymerase complex is MODIFY to GO:0000345.
 GO:0001000 (IBA, IMP) and GO:0065003 (IDA) are accepted as core
 [PMID:11531998 "omega binds only the intact beta' subunit"].
+
+## 2026-12-27 Re-check of over-annotated calls
+- GO:0008023 transcription elongation factor complex: changed from MARK_AS_OVER_ANNOTATED
+  to REMOVE. The term is defined for RNA polymerase II and GO restricts it to Eukaryota;
+  the earlier reason quoted the definition without "II". The row comes from Complex Portal
+  CPX-5674, recorded as a source defect.
+- GO:2000142 regulation of initiation (3 rows): changed from MARK_AS_OVER_ANNOTATED to
+  KEEP_AS_NON_CORE. The earlier reason said the core subunit is directed, not a regulator.
+  Omega forms part of the ppGpp site [PMID:23623682 "ppGpp binding site on E. coli RNAP at the
+  interface of the β′ and ω subunits"] and is needed for the response in vitro
+  [PMID:16204187 "purified RNAP lacking omega does not respond in vitro"]. DksA bypasses this
+  need, so the role is non-core.
+- To consider: no RNAP review has GO:0097216 guanosine tetraphosphate binding.

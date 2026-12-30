@@ -44,10 +44,10 @@ assembly state and order of addition, and those vary between the exemplars.
 
 ## References
 
-- PMID:28448066 — "AcrIIA4 inhibits SpyCas9 activity by structurally mimicking the PAM to occupy the PAM-interacting site in the PAM-interacting domain, thereby blocking recognition of double-stranded DNA substrates by SpyCas9."
-- PMID:29497118 — "It has been suggested that the negatively charged patches mimic the phosphate groups of nucleic acids that associate with the PAM interaction site of SpyCas9"; "which was also found in AcrF2 proteins inhibiting the subtype I-F effector complex"
-- PMID:28340349 — "these results suggest that AcrF2 is a double-stranded DNA mimic that blocks target recognition by competing for a critical DNA binding site"; "we did noticed a pseudo-helical display of acidic residues on the surface of AcrF2 mimics the negative charge distribution on the helical backbone of a DNA duplex"
-- PMID:30606466 — "phage-encoded AcrIIA2 appears to act as a DNA mimic that blocks subsequent dsDNA binding by virtue of its highly acidic residues, disabling bacterial Cas9 by competing with target dsDNA binding with a binding motif distinct from AcrIIA4"
+- PMID:28448066 — [source: PMID:28448066 "AcrIIA4 inhibits SpyCas9 activity by structurally mimicking the PAM to occupy the PAM-interacting site in the PAM-interacting domain, thereby blocking recognition of double-stranded DNA substrates by SpyCas9."]
+- PMID:29497118 — [source: PMID:29497118 "It has been suggested that the negatively charged patches mimic the phosphate groups of nucleic acids that associate with the PAM interaction site of SpyCas9"]; [source: PMID:29497118 "which was also found in AcrF2 proteins inhibiting the subtype I-F effector complex"]
+- PMID:28340349 — [source: PMID:28340349 "these results suggest that AcrF2 is a double-stranded DNA mimic that blocks target recognition by competing for a critical DNA binding site"]; [source: PMID:28340349 "we did noticed a pseudo-helical display of acidic residues on the surface of AcrF2 mimics the negative charge distribution on the helical backbone of a DNA duplex"]
+- PMID:30606466 — [source: PMID:30606466 "phage-encoded AcrIIA2 appears to act as a DNA mimic that blocks subsequent dsDNA binding by virtue of its highly acidic residues, disabling bacterial Cas9 by competing with target dsDNA binding with a binding motif distinct from AcrIIA4"]
 
 ## Drafted in
 

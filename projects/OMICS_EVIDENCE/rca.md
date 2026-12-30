@@ -209,8 +209,7 @@ same step is probably more defensible here, but none of these rows has been revi
 TAIR made 627 `NOT|located_in` rows from two Arabidopsis fraction proteomes (2011–2012,
 before the high-throughput evidence codes existed):
 
-- **PMID:21166475** (436 rows, NOT cytosol). The paper reports a "robust set of 1071
-  cytosolic proteins". The 436 NOT rows are a specific list, not every protein missing
+- **PMID:21166475** (436 rows, NOT cytosol). The paper reports a [source: PMID:21166475 "robust set of 1071 cytosolic proteins"]. The 436 NOT rows are a specific list, not every protein missing
   from that set, so they are presumably proteins the authors excluded from the cytosol.
   The abstract does not say on what basis, and the full text is not openly available.
 - **PMID:22430844** (191 rows, NOT Golgi apparatus). The paper's composition analysis

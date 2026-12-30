@@ -126,8 +126,7 @@ existing review).
 - **The dispute, head to head in the same year:**
   - Ren and Mindell labs: *"TMEM175 does not function as a proton-selective ion channel to
     prevent lysosomal over-acidification"* — in lysosomes it predominantly conducts K⁺, and the
-    native lysosomal H⁺ leak is ~0.02 fA, "strongly arguing against major contributions from an
-    ion channel" (PMID:41134537, *J Cell Biol* 2026,
+    native lysosomal H⁺ leak is ~0.02 fA, [source: PMID:41134537 "strongly arguing against major contributions from an ion channel"] (*J Cell Biol* 2026,
     [DOI](https://doi.org/10.1083/jcb.202501145)).
   - Rauh/Grimm/Thiel: *"Proton-selective conductance and gating of the lysosomal cation channel
     TMEM175"* (PMID:41533442, *PNAS* 2026, [DOI](https://doi.org/10.1073/pnas.2503909123)).
@@ -164,9 +163,7 @@ existing review).
 - **What GO says now — and this is the interesting part:** GOA has already sided against the
   channel. `GO:0005216` monoatomic ion channel activity appears three times, every one of them
   **`NOT|enables`**: IMP from PMID:34374645 (*"TMEM120A is a coenzyme A-binding membrane protein
-  with structural similarities to ELO..."*, eLife 2021), IDA from PMID:34409941 (*"TMEM120A
-  contains a specific coenzyme A-binding site and **might not mediate poking- or
-  stretch-induced channel activities**"*, eLife 2021) and IDA from PMID:34465718 (Cell Discov
+  with structural similarities to ELO..."*, eLife 2021), IDA from PMID:34409941 (*"TMEM120A contains a specific coenzyme A-binding site and might not mediate poking- or stretch-induced channel activities" (PMID:34409941)*, eLife 2021) and IDA from PMID:34465718 (Cell Discov
   2021 cryo-EM). `GO:0120225` coenzyme A binding is positively annotated, IDA from
   PMID:34374645.
 - **The residual problem:** one positive `enables GO:0005216` **ISS** survives, projected from
@@ -213,7 +210,7 @@ This is the cleanest three-way conflict found, and GOA encodes it directly.
   counterions (non-selective). The second demotes Na+ rather than refuting it. Against both,
   PMID:28130126 mapped distinct Na+- and Li+-selective residues in the NCLX transport site by
   mutagenesis — positive functional evidence the structural "no Na+ sites" argument has to answer.
-- **The field has noticed:** *"Mitochondrial sodium-calcium exchange — Can TMEM65 do it alone?"*
+- **The field has noticed:** *"Mitochondrial sodium-calcium exchange — Can TMEM65 do it alone?" (PMID:41061666)*
   (PMID:41061666, *Cell Metab* 2025, [DOI](https://doi.org/10.1016/j.cmet.2025.09.005)).
 - **What GO says now:** the contradiction is recorded verbatim. On **TMEM65**, `GO:0005432`
   calcium:sodium antiporter activity appears **twice**: `enables`/IDA citing PMID:40691517
@@ -236,8 +233,7 @@ a mapping artifact**, while a large disease literature continues to build on it.
 
 - **FTO** — a 2025 *Nucleic Acids Res* study finds human FTO *"catalyses hydroxylation of
   N6-methyladenosine without direct formation of a demethylated product"*, unlike ALKBH5/2/3, and
-  notes "conflicting reports concerning the FTO products" (PMID:40874592,
-  [DOI](https://doi.org/10.1093/nar/gkaf813)). A Jaffrey-lab preprint reports FTO depletion does
+  notes [source: PMID:40874592 "conflicting reports concerning the FTO products"] ([DOI](https://doi.org/10.1093/nar/gkaf813)). A Jaffrey-lab preprint reports FTO depletion does
   not alter mRNA m⁶A stoichiometry by direct nanopore sequencing, with FTO loss instead raising
   snRNA m⁶Am (PMID:41279954, *bioRxiv* 2025 — **preprint**,
   [DOI](https://doi.org/10.1101/2025.10.22.681652)). GOA carries `GO:1990931` mRNA
@@ -252,7 +248,7 @@ a mapping artifact**, while a large disease literature continues to build on it.
   tRNA (IBA). The 2025-2026 disease literature does not engage the dispute at all (e.g.
   PMID:42592486, PMID:42315153).
 - **TRMT61A** — *"Validation of the mRNA epitranscriptome: SCARPET reveals that mapped m1A sites
-  are inosine"*, concluding mRNA m1A "is extremely rare" (PMID:42337368, *EMBO Rep* 2026,
+  are inosine"*, concluding mRNA m1A [source: PMID:42337368 "is extremely rare"] (*EMBO Rep* 2026,
   [DOI](https://doi.org/10.1038/s44319-026-00840-2)), against a stream of TRMT6/TRMT61A mRNA-m1A
   cancer papers (PMID:42003777, PMID:41103012). GOA carries `GO:0061953` mRNA
   (adenine-N1-)-methyltransferase activity with **IDA**.
@@ -266,8 +262,7 @@ a mapping artifact**, while a large disease literature continues to build on it.
   first implied it was.
 - **ALKBH1** — its `GO:0141131` DNA N6-methyladenine demethylase activity has an **EXP** code,
   but a 2025 *Nat Genet* survey concludes robust 6mA occurs only in AMT1-encoding unicellular
-  lineages and attributes mammalian reports to "methodological artifacts" (PMID:41254163,
-  [DOI](https://doi.org/10.1038/s41588-025-02409-6)). The same question undercuts **YTHDF3** as a
+  lineages and attributes mammalian reports to [source: PMID:41254163 "methodological artifacts"] ([DOI](https://doi.org/10.1038/s41588-025-02409-6)). The same question undercuts **YTHDF3** as a
   DNA-6mA reader (PMID:40715766, *EMBO J* 2025,
   [DOI](https://doi.org/10.1038/s44318-025-00512-2)).
 - **NSUN2** — `GO:0062152` mRNA (cytidine-5-)-methyltransferase activity carries EXP, IBA, IDA
@@ -294,9 +289,7 @@ the six would be more valuable than six independent calls.
   the other gasdermins is what makes it oligomerize and kill (PMID:40701157, *Immunity* 2025,
   [DOI](https://doi.org/10.1016/j.immuni.2025.06.018)).
 - **Position B — nuclear chromatin scaffold:** GSDMC translocates to the nucleus via
-  IPO7-KPNB1-NUP93 and "functions as a scaffold molecule, recruiting NAT10 to mediate histone H3
-  acetylation and recruiting BAZ1B/SMARCA5 to modulate chromatin remodeling" (PMID:42176271,
-  *Cell Rep* 2026, [DOI](https://doi.org/10.1016/j.celrep.2026.117427)).
+  IPO7-KPNB1-NUP93 and [source: PMID:42176271 "functions as a scaffold molecule, recruiting NAT10 to mediate histone H3 acetylation and recruiting BAZ1B/SMARCA5 to modulate chromatin remodeling"] (*Cell Rep* 2026, [DOI](https://doi.org/10.1016/j.celrep.2026.117427)).
 - **Position C — classical pyroptotic executioner:** granzyme-B-cleaved GSDMC executes
   pyroptosis in melanoma cells, shown via a compound (DdBIC) acting through the nuclear receptor
   Nur77 (PMID:41407678, *Signal Transduct Target Ther* 2025,
@@ -318,8 +311,7 @@ the six would be more valuable than six independent calls.
   annotations) is built on the canonical model: RhoA inactivation → loss of PKN1/2
   phosphorylation → 14-3-3 release → inflammasome assembly.
 - **What changed:** three simultaneous *Sci Immunol* papers (2026) plus a commentary identify
-  **CDC42 as a direct ligand of the pyrin B30.2/SPRY domain**, i.e. "dual regulation of pyrin by
-  two RHO family GTPases" — a molecular function (small-GTPase binding) the canonical model does
+  **CDC42 as a direct ligand of the pyrin B30.2/SPRY domain**, i.e. [source: PMID:42566498 "dual regulation of pyrin by two RHO family GTPases"] — a molecular function (small-GTPase binding) the canonical model does
   not contain (PMID:42566498, [DOI](https://doi.org/10.1126/sciimmunol.aea0515); PMID:42566497;
   PMID:42566500, [DOI](https://doi.org/10.1126/sciimmunol.aea0705), a genotype-first screen of
   265 MEFV variants finding classical FMF variants bind CDC42 tightly while certain non-FMF
@@ -355,8 +347,7 @@ Not a literature controversy so much as an internal inconsistency the controvers
 - The repo review (1443 lines, no PENDING) states in its `description` that SLC7A11 has
   *"novel lysosomal proton channel activity"* (line 17) and repeats it at line 152.
 - The verbatim `supporting_text` it quotes from the same source says something materially
-  weaker: SLC7A11 *"mediates a slow lysosomal H+ leak **through downward flux of cystine and
-  glutamate**"* (PMID:40280132, *Cell* 2025, [DOI](https://doi.org/10.1016/j.cell.2025.04.004)).
+  weaker: SLC7A11 *[source: PMID:40280132 "mediates a slow lysosomal H+ leak through downward flux of cystine and glutamate"]* (PMID:40280132, *Cell* 2025, [DOI](https://doi.org/10.1016/j.cell.2025.04.004)).
   That is antiport-coupled H⁺ movement, not channel activity.
 - The distinction matters more now that PMID:41134537 argues the native lysosomal H⁺ leak is
   ~0.02 fA and unlikely to be channel-mediated at all.
@@ -381,8 +372,7 @@ Not a literature controversy so much as an internal inconsistency the controvers
   `GO:7770073` left-handed Z-RNA immune receptor activity as **ISS**.
 - **GRID1 (GluD1)** — *"GluD1 is localized at cholinergic synapses and is an acetylcholine
   receptor"* (PMID:42270762, *Mol Psychiatry* 2026,
-  [DOI](https://doi.org/10.1038/s41380-026-03675-4)) against a review asserting GluD1's "lack of
-  classical ion channel activity" and recasting it as a non-ionotropic scaffold (PMID:41345253,
+  [DOI](https://doi.org/10.1038/s41380-026-03675-4)) against a review asserting GluD1's [source: PMID:41345253 "lack of classical ion channel activity"] and recasting it as a non-ionotropic scaffold (PMID:41345253,
   [DOI](https://doi.org/10.1038/s41401-025-01696-3)). GOA is already incoherent here, carrying
   `GO:0016917` **GABA receptor activity** (IDA), `GO:0004971` AMPA glutamate receptor activity
   (IBA) and `GO:0099530` GPCR activity in one MF set.
@@ -407,8 +397,8 @@ Not a literature controversy so much as an internal inconsistency the controvers
 - **LRRC8A** — **Correction after review: this entry was wrong, and the review found it by reading
   the full text.** The row above originally asked whether cGAMP transport was "physiological or an
   overexpression artifact". PMID:41419196 makes no artifact claim. At endogenous expression it
-  states *"We conclude that VRAC is the dominant PM cGAMP transporter of MC38 cells"* and
-  *"MC38 cells produce cGAMP endogenously and use VRAC as the dominant cGAMP transporter"*. What
+  states *[source: PMID:41419196 "We conclude that VRAC is the dominant PM cGAMP transporter of MC38 cells"]* and
+  *[source: PMID:41419196 "MC38 cells produce cGAMP endogenously and use VRAC as the dominant cGAMP transporter"]*. What
   it refutes is the **requirement**: tumour growth and the cGAMP-mediated antitumour response were
   independent of VRAC, and the authors bound their own claim to *"at least in our model"*, also
   reporting that B16-F10 cells barely use VRAC.
@@ -434,7 +424,7 @@ Not a literature controversy so much as an internal inconsistency the controvers
 - **Contested and absent deorphanizations.** **GPR50**: L-LEN proposed as endogenous ligand
   (PMID:41495223, *Nat Chem Biol* 2026, [DOI](https://doi.org/10.1038/s41589-025-02098-6)) while
   a cryo-EM structure the following month reports the receptor ligand-free and states
-  "endogenous agonists have not been characterized" (PMID:41666959, *Mol Cells* 2026,
+  [source: PMID:41666959 "endogenous agonists have not been characterized"] (*Mol Cells* 2026,
   [DOI](https://doi.org/10.1016/j.mocell.2026.100331)). **GPR37**: prosaposin, protectin D1 and
   now osteocalcin all asserted concurrently (PMID:41679312; PMID:42649016; PMID:42144155); GOA
   carries `GO:0036505` prosaposin receptor activity with IDA. **GPR158**: osteocalcin receptor vs
@@ -542,8 +532,7 @@ is false. Three were found in a sample of ~55 genes, which suggests the rate is 
 **ALKBH1** carries `GO:0042056` chemoattractant activity and `GO:0050918` positive chemotaxis —
 incoherent for a matrix-targeted mitochondrial 2-oxoglutarate dioxygenase with no signal peptide.
 The IEA derives from mouse ALKBH1 via PMID:16860792, whose own abstract explains the problem:
-*"The Nrp gene is encoded as a forward frameshift to the hypothetical alkylated DNA repair protein
-AlkB."* NRP is a secreted, SDF-1-like factor translated from a **different reading frame of the
+*[source: PMID:16860792 "The Nrp gene is encoded as a forward frameshift to the hypothetical alkylated DNA repair protein AlkB."]* NRP is a secreted, SDF-1-like factor translated from a **different reading frame of the
 same locus**. Its chemoattractant activity was annotated onto the dioxygenase. The mouse
 annotation likely warrants MGI's attention as well.
 

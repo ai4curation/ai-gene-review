@@ -37,17 +37,17 @@ roles of the single mammalian Sox9. No cross-rescue experiment has been done, so
   zebrafish-only duplication.
 - **Medaka has two copies after all.** Medaka does have two Sox9 genes; the
   second was cloned later, and mapping supports co-orthology:
-  [PMID:15818483 "Sequence analysis, phylogenetic data, linkage mapping as well as expression pattern all together suggest that the medaka Sox9a and Sox9b are co-orthologs."]
+  [source: PMID:15818483 "Sequence analysis, phylogenetic data, linkage mapping as well as expression pattern all together suggest that the medaka Sox9a and Sox9b are co-orthologs."]
   So PANTHER's single medaka co-ortholog more likely reflects gene-model or tree
   resolution than true loss.
 - **Synteny (zebrafish).** The two zebrafish loci lie on duplicated chromosome
   segments:
-  [PMID:11180959 "Genetic mapping showed that these two loci reside on chromosome segments that were apparently duplicated in a large-scale genomic duplication event in ray fin fish phylogeny."]
+  [source: PMID:11180959 "Genetic mapping showed that these two loci reside on chromosome segments that were apparently duplicated in a large-scale genomic duplication event in ray fin fish phylogeny."]
 - **Phylogeny and synteny across teleosts.** A larger study found separate
   Sox9a and Sox9b clades, only in teleosts:
-  [PMID:27196604 "An exclusive Sox9 phylogeny was generated and clearly showed three main clades, corresponding to Sox9, Sox9a and Sox9b, and only the teleost species exhibited the duplicate copies"]
+  [source: PMID:27196604 "An exclusive Sox9 phylogeny was generated and clearly showed three main clades, corresponding to Sox9, Sox9a and Sox9b, and only the teleost species exhibited the duplicate copies"]
   and
-  [PMID:27196604 "We observed Sstr2 as the common genetic marker of the Sox9 single and duplicate copies in all the vertebrate groups analyzed, and Rasd1 and Adap1 as the specific markers of Sox9a and Sox9b in almost all the teleost groups analyzed."]
+  [source: PMID:27196604 "We observed Sstr2 as the common genetic marker of the Sox9 single and duplicate copies in all the vertebrate groups analyzed, and Rasd1 and Adap1 as the specific markers of Sox9a and Sox9b in almost all the teleost groups analyzed."]
 - **Established:** the pair came from a teleost-lineage duplication. Duplicated
   syntenic segments are shared across teleosts, and two copies are present in
   zebrafish, medaka and stickleback.
@@ -67,14 +67,14 @@ roles of the single mammalian Sox9. No cross-rescue experiment has been done, so
 - **Domains.** Both have Sox_N and the HMG box (UniProt/InterPro) and are in the
   same PANTHER subfamily (PTHR45803:SF1).
 - **Biochemistry.** Both bind DNA and carry a transactivation domain:
-  - [PMID:11180959 "Both Sox9a and Sox9b proteins bind to the HMG consensus DNA sequences in vitro."]
-  - [PMID:11180959 "We tested different domains for transactivation potential and identified a potential activation domain located in the middle of both Sox9a and Sox9b."]
+  - [source: PMID:11180959 "Both Sox9a and Sox9b proteins bind to the HMG consensus DNA sequences in vitro."]
+  - [source: PMID:11180959 "We tested different domains for transactivation potential and identified a potential activation domain located in the middle of both Sox9a and Sox9b."]
 - **Shared target in vivo.** Both copies regulate the same cartilage target
   where they are expressed:
-  [PMID:19210963 "After the sox9 gene duplication event, regulatory elements controlling the expression of sox9 co-orthologs apparently partitioned in a tissue-specific fashion, but the Sox9 proteins encoded by sox9a and sox9b retained the ability to regulate col11a2, presumably by binding to regulatory sites for the col11a2 gene."]
+  [source: PMID:19210963 "After the sox9 gene duplication event, regulatory elements controlling the expression of sox9 co-orthologs apparently partitioned in a tissue-specific fashion, but the Sox9 proteins encoded by sox9a and sox9b retained the ability to regulate col11a2, presumably by binding to regulatory sites for the col11a2 gene."]
 - **Candidate sites of protein divergence.** Coevolution analysis points to the
   dimerization and transactivation domains:
-  [PMID:27196604 "We also suggest that DIM and TADs are candidates for functional modulation and variability of the Sox9 single and duplicate copies (Sox9a and Sox9b) in vertebrates"]
+  [source: PMID:27196604 "We also suggest that DIM and TADs are candidates for functional modulation and variability of the Sox9 single and duplicate copies (Sox9a and Sox9b) in vertebrates"]
   This is a sequence-based hypothesis, not a measured difference.
 - **Not tested.** No cross-rescue (sox9a coding sequence in the sox9b domain, or
   the reverse) and no quantitative side-by-side transactivation assay. Both
@@ -85,29 +85,29 @@ roles of the single mammalian Sox9. No cross-rescue experiment has been done, so
 
 - **Distinct, with overlap.** The two patterns are distinct but overlap in
   places:
-  - [PMID:11180959 "During embryogenesis, sox9a and sox9b expression patterns are distinct but overlap in some regions of the brain, head skeleton, and fins."]
-  - [PMID:11180959 "In the adults, sox9a is expressed in many tissues including brain, muscle, fin, and testis, whereas sox9b expression is restricted to previtellogenic oocytes of the ovary."]
+  - [source: PMID:11180959 "During embryogenesis, sox9a and sox9b expression patterns are distinct but overlap in some regions of the brain, head skeleton, and fins."]
+  - [source: PMID:11180959 "In the adults, sox9a is expressed in many tissues including brain, muscle, fin, and testis, whereas sox9b expression is restricted to previtellogenic oocytes of the ovary."]
 - **Together they cover the mammalian pattern.** The sum of the two patterns
   resembles the single-copy mouse gene:
-  [PMID:19210963 "The expression patterns of sox9a and sox9b overlap in some regions and are gene-specific in other domains, and the sum of their expression patterns is similar to the mouse Sox9 expression pattern"]
+  [source: PMID:19210963 "The expression patterns of sox9a and sox9b overlap in some regions and are gene-specific in other domains, and the sum of their expression patterns is similar to the mouse Sox9 expression pattern"]
 - **Pharyngeal arches.**
-  [PMID:19210963 "wild-type pharyngeal arches express both sox9a and sox9b, with sox9a in the mesenchyme and sox9b in the epithelium"]
+  [source: PMID:19210963 "wild-type pharyngeal arches express both sox9a and sox9b, with sox9a in the mesenchyme and sox9b in the epithelium"]
 - **Pectoral girdle.** Mainly sox9a:
-  [PMID:19210963 "In the wild-type pectoral apparatus, sox9a is expressed strongly in the scapulocoracoid of the pectoral girldle but was weaker in the blade of the fin bud and did not appear in the cleithrum of the pectoral girdle."]
+  [source: PMID:19210963 "In the wild-type pectoral apparatus, sox9a is expressed strongly in the scapulocoracoid of the pectoral girldle but was weaker in the blade of the fin bud and did not appear in the cleithrum of the pectoral girdle."]
 - **Gonad.** Expression is complementary:
-  [PMID:15939378 "testes expressed amh and sox9a, but not cyp19a1a, while ovaries expressed cyp19a1a and sox9b, but not amh."]
+  [source: PMID:15939378 "testes expressed amh and sox9a, but not cyp19a1a, while ovaries expressed cyp19a1a and sox9b, but not amh."]
 - **Digestive organs.** sox9b only:
-  [PMID:22719264 "As in wild-type, sox9a expression appears to be excluded from the digestive organs in sox9bfh313 mutants, suggesting that sox9a expression does not compensate for the reduction of Sox9b function in these mutants."]
+  [source: PMID:22719264 "As in wild-type, sox9a expression appears to be excluded from the digestive organs in sox9bfh313 mutants, suggesting that sox9a expression does not compensate for the reduction of Sox9b function in these mutants."]
 - **Heart.** sox9b is expressed in the myocardium:
-  [PMID:23775563 "In these experiments, it was apparent that sox9b is expressed in myocardial cells, especially in the ventricle."]
+  [source: PMID:23775563 "In these experiments, it was apparent that sox9b is expressed in myocardial cells, especially in the ventricle."]
 - **Hindbrain glial progenitors.** Both copies:
-  [PMID:20023158 "although sox9a was delayed relative to sox9b , both genes were expressed in rhombomere centres"]
+  [source: PMID:20023158 "although sox9a was delayed relative to sox9b , both genes were expressed in rhombomere centres"]
 - **Different upstream regulation in the otic region.**
-  [PMID:12668634 "Expression of sox9a but not dlx3b, dlx4b or sox9b requires Fgf3 and Fgf8."]
+  [source: PMID:12668634 "Expression of sox9a but not dlx3b, dlx4b or sox9b requires Fgf3 and Fgf8."]
 - **Other teleost lineages.** Stickleback and medaka comparisons disagree on
   *when* the partition happened:
-  - Stickleback vs zebrafish: [PMID:14579386 "Most expression domains appear to have been partitioned between Sox9a and Sox9b before the divergence of stickleback and zebrafish lineages, but some ancestral expression domains were distributed differentially in each lineage."]
-  - Medaka vs zebrafish: [PMID:15818483 "We conclude that Sox9 regulatory subfunctions were not partitioned before divergence of the teleosts and evolved to lineage-specific expression domains."]
+  - Stickleback vs zebrafish: [source: PMID:14579386 "Most expression domains appear to have been partitioned between Sox9a and Sox9b before the divergence of stickleback and zebrafish lineages, but some ancestral expression domains were distributed differentially in each lineage."]
+  - Medaka vs zebrafish: [source: PMID:15818483 "We conclude that Sox9 regulatory subfunctions were not partitioned before divergence of the teleosts and evolved to lineage-specific expression domains."]
   Both agree that the split is partly lineage-specific.
 - **Pre-duplication state.** No gar or other non-teleost fish expression data are
   cached. The "ancestral" pattern is therefore inferred from mouse, which is
@@ -118,36 +118,36 @@ roles of the single mammalian Sox9. No cross-rescue experiment has been done, so
 **sox9a**
 - **Alleles.** Classic *jellyfish* alleles are an ENU splice-site mutation and a
   retroviral insertion into the DNA-binding domain:
-  [PMID:12397114 "A retrovirus insertion into sox9a disrupted its DNA-binding domain."]
+  [source: PMID:12397114 "A retrovirus insertion into sox9a disrupted its DNA-binding domain."]
 - **Phenotype.** Cartilage differentiation and condensation morphogenesis fail:
-  [PMID:12397114 "These studies show that jef (sox9a) is essential for both morphogenesis of condensations and overt cartilage differentiation."]
+  [source: PMID:12397114 "These studies show that jef (sox9a) is essential for both morphogenesis of condensations and overt cartilage differentiation."]
 - **Glia.** Required in the hindbrain; sox9b partly compensates:
-  [PMID:20023158 "residual expression of glial markers in these mutants is probably due to the sox9b co-orthologue, which has an overlapping expression profile."]
+  [source: PMID:20023158 "residual expression of glial markers in these mutants is probably due to the sox9b co-orthologue, which has an overlapping expression profile."]
 - **Heart.** Not required:
-  [PMID:23775563 "Knock down of sox9a expression did not cause cardiac malformations, or defects in epicardium development."]
+  [source: PMID:23775563 "Knock down of sox9a expression did not cause cardiac malformations, or defects in epicardium development."]
 - **Retina.** Not required:
-  [PMID:19210963 "In contrast, sox9a mutant retinas had no obvious defects, even though sox9a is expressed in the inner nuclear layer at 68 hpf"]
+  [source: PMID:19210963 "In contrast, sox9a mutant retinas had no obvious defects, even though sox9a is expressed in the inner nuclear layer at 68 hpf"]
 
 **sox9b**
 - **Allele caveat.** The original b971 allele is a multi-gene deletion:
-  [PMID:22719264 "the chromosomal deletion which underlies the b971 lesion removes eleven other genes, greatly limiting the use of this allele to study the function of Sox9b."]
+  [source: PMID:22719264 "the chromosomal deletion which underlies the b971 lesion removes eleven other genes, greatly limiting the use of this allele to study the function of Sox9b."]
   b971 phenotypes were supported by morpholino phenocopy:
-  [PMID:19210963 "Because the morpholino knock down of sox9b phenocopies the sox9b971 defects, the phenotype observed in sox9b971 at this developmental stage is due solely to loss of sox9b function"]
+  [source: PMID:19210963 "Because the morpholino knock down of sox9b phenocopies the sox9b971 defects, the phenotype observed in sox9b971 at this developmental stage is due solely to loss of sox9b function"]
   The later point mutant fh313 truncates the protein before the HMG box (a PTC
   allele) and confirms the ductal roles:
-  [PMID:22719264 "Strikingly, sox9b(fh313) homozygous mutants survive to adulthood and exhibit cholestasis associated with hepatic and pancreatic duct proliferation, cyst formation, and fibrosis."]
+  [source: PMID:22719264 "Strikingly, sox9b(fh313) homozygous mutants survive to adulthood and exhibit cholestasis associated with hepatic and pancreatic duct proliferation, cyst formation, and fibrosis."]
 - **Endocrine progenitors.**
-  [PMID:22537488 "Finally, we show that sox9b is essential for endocrine cell formation from the pancreatic ducts and for beta cell regeneration."]
+  [source: PMID:22537488 "Finally, we show that sox9b is essential for endocrine cell formation from the pancreatic ducts and for beta cell regeneration."]
 - **Heart.**
-  - [PMID:23775563 "Furthermore, sox9b is required for PE, epicardium, and valve formation."]
+  - [source: PMID:23775563 "Furthermore, sox9b is required for PE, epicardium, and valve formation."]
   - A cardiomyocyte-restricted dominant-negative construct was also used:
-    [PMID:30224706 "We generated a dominant-negative sox9b (dnsox9b) to inhibit sox9b target gene expression and used the Gal4/UAS system to drive dnsox9b specifically in cardiomyocytes."]
+    [source: PMID:30224706 "We generated a dominant-negative sox9b (dnsox9b) to inhibit sox9b target gene expression and used the Gal4/UAS system to drive dnsox9b specifically in cardiomyocytes."]
     A truncated HMG-box dominant negative could also block Sox9a, so this
     experiment alone does not show copy specificity. The morpholino data above do.
 - **Retina.**
-  [PMID:19210963 "Considering the expression pattern of sox9b, the expression of candidate genes in sox9b mutants, and the phenotype observed in the retina of sox9b mutants, we conclude that sox9b is essential for retinal development."]
+  [source: PMID:19210963 "Considering the expression pattern of sox9b, the expression of candidate genes in sox9b mutants, and the phenotype observed in the retina of sox9b mutants, we conclude that sox9b is essential for retinal development."]
 - **Dosage sensitivity.**
-  [PMID:18784347 "Loss of a single copy of the sox9b gene in sox9b(+/-) heterozygotes increased sensitivity to jaw malformation by TCDD."]
+  [source: PMID:18784347 "Loss of a single copy of the sox9b gene in sox9b(+/-) heterozygotes increased sensitivity to jaw malformation by TCDD."]
 - **Conflicting cartilage result.** A 2021 CRISPR study (Lin et al.,
   *Aquaculture and Fisheries*, doi:10.1016/j.aaf.2019.12.009) is not indexed in
   PubMed or Europe PMC. It is known here only through the deep-research summary
@@ -161,15 +161,15 @@ roles of the single mammalian Sox9. No cross-rescue experiment has been done, so
 
 **Double mutants and redundancy**
 - **Additive or synergistic.**
-  [PMID:15689370 "The double mutant phenotype is additive or synergistic."]
-- **Ear.** [PMID:15689370 "Ears are somewhat reduced in each single mutant but are mostly absent in the double mutant."]
+  [source: PMID:15689370 "The double mutant phenotype is additive or synergistic."]
+- **Ear.** [source: PMID:15689370 "Ears are somewhat reduced in each single mutant but are mostly absent in the double mutant."]
 - **Chondrocytes.** Each copy has its own role:
-  [PMID:15689370 "Chondrocytes failed to stack in sox9a mutants, failed to attain proper numbers in sox9b mutants and failed in both morphogenetic processes in double mutants."]
+  [source: PMID:15689370 "Chondrocytes failed to stack in sox9a mutants, failed to attain proper numbers in sox9b mutants and failed in both morphogenetic processes in double mutants."]
 - **Otic placode**, together with dlx3b/dlx4b:
-  [PMID:12668634 "These cells fail to form if sox9b function is also blocked."]
+  [source: PMID:12668634 "These cells fail to form if sox9b function is also blocked."]
 - **No cross-regulation or compensation found.** Overexpressing Sox9b did not
   change sox9a levels:
-  [PMID:27565026 "However, over expression of neither full length nor truncated Sox9b affected sox9a expression levels"]
+  [source: PMID:27565026 "However, over expression of neither full length nor truncated Sox9b affected sox9a expression levels"]
   and sox9a is not induced in sox9b mutant digestive organs (quote in section 3).
   Neither result tests transcriptional adaptation in the CRISPR alleles
   specifically.
@@ -182,9 +182,9 @@ protein-level divergence.
 
 **Evidence for partition**
 - The authors of the key double-mutant study reached this conclusion:
-  [PMID:15689370 "Analysis of mutant phenotypes strongly supports the interpretation that ancestral gene functions partitioned spatially and temporally between Sox9 co-orthologs."]
+  [source: PMID:15689370 "Analysis of mutant phenotypes strongly supports the interpretation that ancestral gene functions partitioned spatially and temporally between Sox9 co-orthologs."]
 - Each copy has single-mutant phenotypes in its own domains:
-  [PMID:15689370 "Distinct subsets of the craniofacial skeleton, otic placode and pectoral appendage express each gene, and are defective in each single mutant."]
+  [source: PMID:15689370 "Distinct subsets of the craniofacial skeleton, otic placode and pectoral appendage express each gene, and are defective in each single mutant."]
 - Together, the two expression patterns approximate that of mouse Sox9 (section 3).
 
 **Why not innovation**
@@ -192,7 +192,7 @@ protein-level divergence.
   retina) are all known SOX9 roles in mammals, so they are partitioned ancestral
   functions, not new ones. For the ducts, sox9b was chosen because it mirrors
   mouse Sox9:
-  [PMID:22719264 "We first show that zebrafish sox9b recapitulates the expression pattern of mouse Sox9 in the pancreaticobiliary ductal system"]
+  [source: PMID:22719264 "We first show that zebrafish sox9b recapitulates the expression pattern of mouse Sox9 in the pancreaticobiliary ductal system"]
 - Oocyte-restricted adult expression of sox9b could be a lineage-specific
   domain. Without gar data it cannot be called neofunctionalization.
 
@@ -290,7 +290,7 @@ See [annotation-comparison.md](annotation-comparison.md).
 
 ## References
 
-All quotes above are checked with `scripts/check_quotes.py` against the cached
+All quotes above are checked with `just validate-quotes` against the cached
 `publications/PMID_*.md` files. Other sources:
 
 - Gene reviews: `genes/DANRE/sox9a/sox9a-ai-review.yaml`, `genes/DANRE/sox9b/sox9b-ai-review.yaml`.

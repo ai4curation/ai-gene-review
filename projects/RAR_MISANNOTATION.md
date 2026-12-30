@@ -15,14 +15,14 @@ index_group: CROSS_CUTTING
 **Bottom line:** Wei *et al.* (2020) flagged 190 GO annotations in UniProt-GOA
 2019-06-03 and 250 in 2018-11-06 as probable misannotations, using taxon-specific
 annotation-rate ratios (RAR) followed by manual review
-[PMID:32470107 "Detecting Gene Ontology misannotations using taxon-specific rate ratio comparisons."].
+"Detecting Gene Ontology misannotations using taxon-specific rate ratio comparisons." (PMID:32470107).
 We rebuilt their complete case list from the supplement and checked every
 protein–term pair against current GOA. Of the 290 distinct pairs, **216 are gone
 from GOA**, 36 more vanished with their UniProt entry, and **38 persist**. Most of
 the paper's calls therefore hold up and have been acted on. The survivors contain
 one clear error by the paper: plant **lipid A biosynthesis** (25 of the 38 pairs),
 which experimental work shows Arabidopsis really has
-[PMID:21709257 "our work demonstrates that plants synthesize lipid A precursors using the same enzymatic pathway present in E. coli"].
+[source: PMID:21709257 "our work demonstrates that plants synthesize lipid A precursors using the same enzymatic pathway present in E. coli"].
 They also contain one moot case (a GO term since renamed to a general meaning)
 and a handful of animal annotations that still look wrong. The paper's two
 best-known IBA case studies were right on the facts, but its reasoning for one of
@@ -78,7 +78,7 @@ vacuole membrane` and `cell wall mannoprotein biosynthetic process`, fly
 
 | Term | Proteins (taxon, evidence) | Verdict on the paper's flag |
 |---|---|---|
-| `GO:0009245` lipid A biosynthetic process | 25 Arabidopsis and Selaginella proteins (IBA from E. coli LpxA/LpxB/LpxD nodes; InterPro2GO IEA) | **Paper wrong.** Arabidopsis has LpxA, LpxC, LpxD, LpxB, LpxK and KdtA orthologs. Knocking them out shifts the expected lipid A precursors, and the enzymes are targeted to mitochondria [PMID:21709257 "the Lpx and KdtA proteins are expressed and targeted to mitochondria"]. AtLpxA complements an E. coli *lpxA* mutant [PMID:22545860 "A. thaliana lpxA complements an E. coli mutant lacking the chromosomal lpxA"]. A low RAR reflected curation density, not absence. |
+| `GO:0009245` lipid A biosynthetic process | 25 Arabidopsis and Selaginella proteins (IBA from E. coli LpxA/LpxB/LpxD nodes; InterPro2GO IEA) | **Paper wrong.** Arabidopsis has LpxA, LpxC, LpxD, LpxB, LpxK and KdtA orthologs. Knocking them out shifts the expected lipid A precursors, and the enzymes are targeted to mitochondria [source: PMID:21709257 "the Lpx and KdtA proteins are expressed and targeted to mitochondria"]. AtLpxA complements an E. coli *lpxA* mutant [source: PMID:22545860 "A. thaliana lpxA complements an E. coli mutant lacking the chromosomal lpxA"]. A low RAR reflected curation density, not absence. |
 | `GO:0001216` | 5 (human ZNF341 IDA, mouse Znf341 IEA, 3 Arabidopsis IDA/IMP) | **Moot.** In 2019 the term was "bacterial-type RNA polymerase transcriptional activator activity, sequence-specific DNA binding"; it is now the general "DNA-binding transcription activator activity". The flag was right against the old label; the current rows are fine. |
 | `GO:0021987` cerebral cortex development | 4 chicken (BTBD3 IBA, NTRK2 ISS, two Ensembl IEA) | **Open.** Whether "cerebral cortex" ("the outer layered region of the telencephalon") applies to the avian pallium is a homology question, not a clear error. |
 | `GO:0030907` MBF transcription complex | worm cec-10 (Q9N4L7), IBA from PTN000917496 seeded by fission yeast Res2 | **Flag holds (provisionally).** MBF is the fungal G1/S complex; cec-10 is a chromodomain protein. Needs a family-level check of the node. |
@@ -92,12 +92,12 @@ The paper said At3g08840 cannot do peptidoglycan biosynthesis because plant cell
 walls are cellulose. That misses the point: the question is the plastid, not the
 cell wall. Moss chloroplasts do have a peptidoglycan wall, and moss *ddl*
 knockouts give giant chloroplasts that D-Ala-D-Ala rescues
-[PMID:27325639 "moss chloroplasts are completely surrounded by peptidoglycan"].
+[source: PMID:27325639 "moss chloroplasts are completely surrounded by peptidoglycan"].
 So the PAINT node uniting bacterial and plant Ddl is defensible for land plants
 as a group. What makes the Arabidopsis annotation doubtful is lineage-specific
-loss: Arabidopsis has no Pbp gene [PMID:16618924 "no Pbp gene was found in A. thaliana"],
+loss: Arabidopsis has no Pbp gene [source: PMID:16618924 "no Pbp gene was found in A. thaliana"],
 and its *ddl* mutants have no plastid phenotype
-[PMID:27325639 "no plastid phenotypes were observed in the T-DNA tagged ddl mutant lines of Arabidopsis thaliana"].
+[source: PMID:27325639 "no plastid phenotypes were observed in the T-DNA tagged ddl mutant lines of Arabidopsis thaliana"].
 Current GOA has dropped the BP IBA but kept the MF IBA `D-alanine-D-alanine
 ligase activity`, which is untested for the Arabidopsis protein. This is the
 same "inside the clade, lost the function" question IBA_REVIEW asks, and is a

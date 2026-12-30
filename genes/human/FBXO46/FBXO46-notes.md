@@ -1,0 +1,11 @@
+# Human FBXO46
+
+The human HEK-293T binding experiment paired tagged FBXO46 and FBXO31. [PMID:30171069] “Myc-FBXO46 was co-transfected either with an empty vector or FLAG–FBXO31 in HEK-293T cells.”
+
+FBXO46 retained substrate binding when F-box-dependent SCF assembly failed. [PMID:30171069] “The results revealed that Myc-ΔF-FBXO46 efficiently interacts with FBXO31 but fails to form the SCF complex (Fig. 3D).” The authors attributed FBXO31 turnover to Lys-48-linked ubiquitination. [PMID:30171069] “Thus, results taken together suggest that FBXO46 interacts with FBXO31, promotes Lys-48–linked polyubiquitination, and thereby facilitates proteasomal degradation through the 26S proteasome.”
+
+The MDM2 interaction has a different outcome. [PMID:39548735] “By performing a co-immunoprecipitation assay with anti-Mdm2 antibody, we further verified the interaction between endogenous FBXO46 and Mdm2 in HepG2 cells (Fig. 1E).” [PMID:39548735] “Here, we report that F-box only protein 46 (FBXO46) directly binds to Mdm2 and inhibits its self-ubiquitination and degradation, leading to Mdm2 stabilization and subsequent Mdm2-mediated ubiquitination and degradation of p53.”
+
+Two production GO-CAMs index FBXO46 adaptor activity (gomodel:6796b94c00006392 and gomodel:6796b94c00006325). The first models FBXO31 degradation during basal growth; the second includes the reciprocal stress-response relationship. [PMID:30171069] “They further indicate that FBXO46-mediated regulation of FBXO31 is abrogated following genotoxic stress to promote increased FBXO31 levels for maintenance of genomic stability.”
+
+The tagged ubiquitination assay separates wild-type MDM2 from its ligase-inactive mutant. [PMID:39548735] “HEK293T cells were transfected with HA-Mdm2, Flag-FBXO46, and His-ub in the indicated combinations (D).” [PMID:39548735] “The results revealed that FBXO46 was able to reduce the ubiquitination of wild-type Mdm2, but not the Mdm2-C464A mutant (Fig. 2D).” Endogenous MDM2 responded in both directions upon changing FBXO46 abundance. [PMID:39548735] “In addition, ectopic expression of FBXO46 in HepG2 cells greatly decreased the ubiquitination of endogenous Mdm2, whereas FBXO46 knockdown had the opposite effect (Fig. 2F,G).”

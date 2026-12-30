@@ -590,6 +590,24 @@ test-aigr-benchmark-isolated:
     (cd packages/aigr-benchmark && "$work/venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests)
     "$work/venv/bin/aigr-benchmark" validate benchmarks/human-goa-2025-06/human-goa-2025-06.yaml --class Benchmark
 
+# Build aigr-bio, install the wheel alone in fresh environments, and run its tests and
+# doctests there, on the oldest Python it supports and on this repository's.
+test-aigr-bio-isolated:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    work="$(mktemp -d)"
+    trap 'rm -rf "$work"' EXIT
+    uv build --package aigr-bio --wheel --out-dir "$work/dist"
+    for version in 3.10 3.12; do
+        venv="$work/venv-$version"
+        uv venv -q --python "$version" "$venv"
+        uv pip install -q --python "$venv" "$work"/dist/*.whl pytest
+        if "$venv/bin/python" -c "import ai_gene_review" 2>/dev/null; then
+            echo "aigr-bio pulled in ai-gene-review" >&2; exit 1
+        fi
+        (cd packages/aigr-bio && "$venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests --pyargs aigr_bio)
+    done
+
 # Regenerate the benchmark schema's JSON Schema and Pydantic model (commit both).
 # Run from the package's src/ so the recorded source_file does not depend on the checkout.
 gen-benchmark-models:
@@ -1806,8 +1824,9 @@ validate-changed *files:
     echo "✓ All changed files passed validation."
 
 # Check every supporting_text quote outside gene reviews against its source
-# (modules, family reviews, GO-CAM reviews, rules, projects; see
-# ai_gene_review.validation.quote_check). Every failure is an error. Pass files to narrow it.
+# (modules, family reviews, GO-CAM reviews, rules, projects, evidence files), and every
+# [source: ID "exact words"] marker in project pages; see
+# ai_gene_review.validation.quote_check. Every failure is an error. Pass files to narrow it.
 # Example: just validate-quotes
 #          just validate-quotes modules/notch_signaling.yaml
 [group('QC')]

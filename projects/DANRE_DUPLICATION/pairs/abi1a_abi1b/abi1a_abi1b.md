@@ -58,7 +58,7 @@ as a one-to-many ortholog of both (queried 2026-09-28; recorded in the gene note
 
 **Literature.** One paper mentions that zebrafish has two ABI1 copies, without an origin
 analysis:
-[PMID:32368696 "Zebrafish, unlike mouse or human, have 2 orthologs for ABI1 (abi1a and abi1b) with abi1b likely compensating to maintain normal cardiac development."]
+[source: PMID:32368696 "Zebrafish, unlike mouse or human, have 2 orthologs for ABI1 (abi1a and abi1b) with abi1b likely compensating to maintain normal cardiac development."]
 
 **Status.** TGD origin is supported by two independent gene-tree methods. No published synteny
 study covers the pair.
@@ -81,11 +81,11 @@ and [annotation-comparison.md](annotation-comparison.md).
 
   Tyrosines at human Y53, Y213 (the ABL phosphorylation site) and Y455 are kept in both.
 - **What these regions do in mammals.** The N-terminus binds WAVE and builds the complex:
-  [PMID:15048123 "Abi1 interacts directly with the WHD domain of WAVE2, increases WAVE2 actin polymerization activity and mediates the assembly of a WAVE2-Abi1-Nap1-PIR121 complex."]
+  [source: PMID:15048123 "Abi1 interacts directly with the WHD domain of WAVE2, increases WAVE2 actin polymerization activity and mediates the assembly of a WAVE2-Abi1-Nap1-PIR121 complex."]
   In the structure, the Abi N-terminal helices form a four-helix bundle with WAVE and HSPC300:
-  [PMID:21107423 "A long four-helix bundle created by a helix from HSPC300 (residues 14-68), two helices from Abi2 (residues 1-39 and 43-112) and a helix from WAVE1 (residues 26-81) contacts Sra1 extensively and is aligned roughly parallel to the long axis of the dimer (Supplementary Figs."]
+  [source: PMID:21107423 "A long four-helix bundle created by a helix from HSPC300 (residues 14-68), two helices from Abi2 (residues 1-39 and 43-112) and a helix from WAVE1 (residues 26-81) contacts Sra1 extensively and is aligned roughly parallel to the long axis of the dimer (Supplementary Figs."]
   The SH3 domain binds Abl:
-  [PMID:7590237 "The protein exhibits sequence similarity to homeotic genes, contains several polyproline stretches, and includes a src homology 3 (SH3) domain at its very carboxyl terminus that is required for binding to Abl proteins."]
+  [source: PMID:7590237 "The protein exhibits sequence similarity to homeotic genes, contains several polyproline stretches, and includes a src homology 3 (SH3) domain at its very carboxyl terminus that is required for binding to Abl proteins."]
 - **Differences.** Divergence is concentrated in the disordered middle. abi1b's predicted isoform
   has a 13-residue N-terminal extension that has not been checked against cDNA.
 - **Rates.** With gar as outgroup, 17 changes are unique to abi1a and 28 to abi1b (chi2 = 2.69,
@@ -120,16 +120,16 @@ public RNA-seq ([RESULTS.md](../../../../genes/DANRE/abi1a/abi1a-bioinformatics/
 - **Pre-duplication state.** Gar ABI1 has 14 Bgee expressed calls (skin, eye, liver, kidney,
   testis, intestine, brain, bone, heart, embryo, ovary, gill, muscle, larva). Mammalian
   Abi1 is also broadly expressed:
-  [PMID:7590237 "The gene is widely expressed in the mouse, with highest levels of mRNA found in the bone marrow, spleen, brain, and testes."]
+  [source: PMID:7590237 "The gene is widely expressed in the mouse, with highest levels of mRNA found in the bone marrow, spleen, brain, and testes."]
   So broad adult expression is ancestral, and abi1a resembles the ancestor in breadth. Whether
   the ancestor was also maternally loaded is unknown: the gar data have no cleavage-stage samples.
 
 ## 4. Experimental evidence of function
 
 **abi1a.** One test only: a mosaic F0 CRISPR knockdown in a congenital-heart-disease follow-up.
-- [PMID:32368696 "Briefly, wild-type AB strain zebrafish embryos were injected at the 1- to 2-cell stage with zebrafish-optimized Cas9 protein and CRISPR RNAs targeting abi1, brk1, cyfip1 cul3a, nckap1, racgap1, or wasf2."]
+- [source: PMID:32368696 "Briefly, wild-type AB strain zebrafish embryos were injected at the 1- to 2-cell stage with zebrafish-optimized Cas9 protein and CRISPR RNAs targeting abi1, brk1, cyfip1 cul3a, nckap1, racgap1, or wasf2."]
 - The result was no cardiac phenotype:
-  [PMID:32368696 "Finally, loss of cyfip1 and abi1a, unlike the other WAVE2 complex genes, was not found to impact zebrafish heart development."]
+  [source: PMID:32368696 "Finally, loss of cyfip1 and abi1a, unlike the other WAVE2 complex genes, was not found to impact zebrafish heart development."]
 - This is not a germline allele. The table reports 1/72 embryos with reversed looping, and no
   allele type or mRNA-decay data are given.
 
@@ -140,9 +140,9 @@ public RNA-seq ([RESULTS.md](../../../../genes/DANRE/abi1a/abi1a-bioinformatics/
 
 **Mammalian context, for what a loss might look like.** Mouse Abi1 knockouts die at mid-gestation
 with heart and brain defects:
-[PMID:21482783 "Thus, Abi1-signaling events are not required for gastrulation but are critical during brain and heart development."]
+[source: PMID:21482783 "Thus, Abi1-signaling events are not required for gastrulation but are critical during brain and heart development."]
 The mouse paralog Abi2 does not rescue this:
-[PMID:21482783 "This finding suggests that the presence of Abi1 is critical for the integrity and stability of WAVE complex and that Abi2 levels are not sufficiently increased to compensate fully for the loss of Abi1 in KO cells and to restore the integrity and function of the WAVE complex."]
+[source: PMID:21482783 "This finding suggests that the presence of Abi1 is critical for the integrity and stability of WAVE complex and that Abi2 levels are not sufficiently increased to compensate fully for the loss of Abi1 in KO cells and to restore the integrity and function of the WAVE complex."]
 A normal heart after mosaic abi1a knockdown is therefore uninformative. Maternal abi1b, zygotic
 abi1b, or incomplete mosaic loss could each explain it.
 

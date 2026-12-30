@@ -70,8 +70,8 @@ side; this draft makes no claim about which other systems qualify, since none ha
 
 ## References
 
-- PMID:31142834 — "Here we show that trans-cleavage of transcripts halts the growth of the host cell and is sufficient to abort the infectious cycle."; "we believe that the fundamental feature of type VI-A immunity is the dormancy of the host cell produced by the destruction of host transcripts. This is similar to other phage defense strategies known as abortive infection"
-- PMID:27669025 — "the activation of C2c2 to cleave thousands of trans-RNAs for every target RNA detected enables potent signal amplification"
+- PMID:31142834 — [source: PMID:31142834 "Here we show that trans-cleavage of transcripts halts the growth of the host cell and is sufficient to abort the infectious cycle."]; [source: PMID:31142834 "we believe that the fundamental feature of type VI-A immunity is the dormancy of the host cell produced by the destruction of host transcripts. This is similar to other phage defense strategies known as abortive infection"]
+- PMID:27669025 — [source: PMID:27669025 "the activation of C2c2 to cleave thousands of trans-RNAs for every target RNA detected enables potent signal amplification"]
 
 ## Drafted in
 

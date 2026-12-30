@@ -42,7 +42,7 @@ strip from GOA. This is a point in Affinage's favor.
 
 | PMID | Supports | How used |
 |---|---|---|
-| PMID:26490168 | GO:1990918 double-strand break repair involved in meiotic recombination (IBA, KEEP_AS_NON_CORE) | Added to `references` with `reference_review` (relevance MEDIUM, correctness VERIFIED); attached two verbatim `supported_by` snippets ("indicative of increased DSB repair via CO"; "MLH1 focus frequency is increased in Fancj (GT/GT) males") to an annotation that previously had none, and expanded the summary to note the ortholog-level meiotic evidence. |
+| PMID:26490168 | GO:1990918 double-strand break repair involved in meiotic recombination (IBA, KEEP_AS_NON_CORE) | Added to `references` with `reference_review` (relevance MEDIUM, correctness VERIFIED); attached two verbatim `supported_by` snippets ([source: PMID:26490168 "indicative of increased DSB repair via CO"]; [source: PMID:26490168 "MLH1 focus frequency is increased in Fancj (GT/GT) males"]) to an annotation that previously had none, and expanded the summary to note the ortholog-level meiotic evidence. |
 
 - **NEW annotations added:** 0 (the well-supported functions Affinage foregrounds
   are already represented by existing `core_functions` / process terms; no

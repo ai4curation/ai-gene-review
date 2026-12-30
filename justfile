@@ -43,7 +43,7 @@ test-full: test pytest-integration test-examples
 pytest_workers := if env("CI", "") == "" { "" } else { "-n logical --dist loadfile" }
 
 pytest:
-  uv run pytest {{pytest_workers}} --durations=25 tests packages/aigr-benchmark/tests
+  uv run pytest {{pytest_workers}} --durations=25 tests packages/aigr-benchmark/tests packages/aigr-bio/tests
 
 # Run the Node tests for the GitHub Actions guard scripts (.github/scripts/).
 # Kept out of `just test` so a missing node does not break the Python workflow;
@@ -64,10 +64,10 @@ rerecord-cassettes:
 	uv run pytest -m integration --vcr-record=all -x -v
 
 doctest:
-  uv run pytest {{pytest_workers}} --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
+  uv run pytest {{pytest_workers}} --doctest-modules src packages/aigr-benchmark/src packages/aigr-bio/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
 
 mypy:
-  uv run mypy src tests packages/aigr-benchmark/src packages/aigr-benchmark/tests --exclude "src/ai_gene_review/(datamodel|tools|export)/" --exclude "packages/aigr-benchmark/src/aigr_benchmark/datamodel/"
+  uv run mypy src tests packages/aigr-benchmark/src packages/aigr-benchmark/tests packages/aigr-bio/src packages/aigr-bio/tests --exclude "src/ai_gene_review/(datamodel|tools|export)/" --exclude "packages/aigr-benchmark/src/aigr_benchmark/datamodel/"
 
 format:
 	uv run ruff check .

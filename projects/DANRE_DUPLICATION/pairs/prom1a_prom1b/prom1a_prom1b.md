@@ -46,7 +46,7 @@ ldb2a/b and qdpra/qdprb.1 ([output.txt](../../../../genes/DANRE/prom1a/prom1a-bi
 from prom1b finds the same six pairs, so the two copies sit in a duplicated block. I did not check the gar side.
 
 **Literature.** The duplication is described but not dated:
-[PMID:21407811 "In contrast to other vertebrates, the zebrafish prominin-1 gene is duplicated and consequently, both co-orthologues of mammalian prominin-1 are referred as to prominin-1a and b [27]."]
+[source: PMID:21407811 "In contrast to other vertebrates, the zebrafish prominin-1 gene is duplicated and consequently, both co-orthologues of mammalian prominin-1 are referred as to prominin-1a and b [27]."]
 
 **Status.** TGD origin well supported: PANTHER `TGD_tree`, Compara at the teleost node with a single gar
 ortholog and two medaka orthologs, and a duplicated block of six neighbouring gene pairs retained in both copies.
@@ -60,9 +60,9 @@ ortholog and two medaka orthologs, and a duplicated block of six neighbouring ge
   cytoplasmic loops are the most conserved segments. Each keeps 15 of 22 human cysteines and three of the eight
   annotated human N-glycosylation sites (different subsets). The C-terminal tail aligns poorly in both zebrafish
   proteins; the fish genes have many splice variants:
-  [PMID:21407811 "In fish, in addition to the prominin-1a splice variant s11, three new variants (designated as s18-20) were amplified from cDNA templates derived from either adult zebrafish retina or brain (for details see Table S3; GenBank entries: HQ386793-96)."]
+  [source: PMID:21407811 "In fish, in addition to the prominin-1a splice variant s11, three new variants (designated as s18-20) were amplified from cDNA templates derived from either adult zebrafish retina or brain (for details see Table S3; GenBank entries: HQ386793-96)."]
 - **Biochemistry and cross-rescue.** None. Prom1b-GFP localizes to the apical membrane of retinal neuroepithelia:
-  [PMID:22492354 "We also generated a transgenic line in which GFP is fused with Prominin1b (Prom1b-GFP), a cholesterol-interacting pentaspan membrane protein that is enriched at the apical region of polarized cells, including retinal neuroepithelia ( Fig. 6B )"]
+  [source: PMID:22492354 "We also generated a transgenic line in which GFP is fused with Prominin1b (Prom1b-GFP), a cholesterol-interacting pentaspan membrane protein that is enriched at the apical region of polarized cells, including retinal neuroepithelia ( Fig. 6B )"]
 
 **Does each copy keep the ancestral molecular function?** Structurally, yes: no copy-specific loss of a conserved
 landmark is visible. Prominins have no well-defined biochemical activity, and neither zebrafish protein has been
@@ -71,19 +71,19 @@ tested for one.
 ## 3. Expression
 
 - **Embryo.** Whole-mount in situ hybridization found both overlapping and complementary domains:
-  [PMID:20503380 "prominin1a and b show novel complementary and overlapping patterns of expression in proliferating zones in the developing sensory organs and central nervous system."]
+  [source: PMID:20503380 "prominin1a and b show novel complementary and overlapping patterns of expression in proliferating zones in the developing sensory organs and central nervous system."]
 - **Timing (E-ERAD-475).** prom1a is maternal (11-12 TPM from 2-cell to dome) and zygotic throughout; prom1b is
   absent before segmentation and rises to 26-49 TPM at 3-5 dpf, above prom1a
   ([RESULTS.md](../../../../genes/DANRE/prom1a/prom1a-bioinformatics/RESULTS.md)).
 - **Adult brain.** Mostly complementary along the ventricular system:
-  [PMID:23723983 "Distribution of the two molecules (prominin-1a and prominin-1b) along the rostro-caudal axis of the ventricle system of the zebrafish brain displays a fairly complementary pattern with only a low-degree of overlapping."]
-  [PMID:23723983 "Note that major sites of expression of prominin-1a are mainly located in the prosencephalic (rostral) and dorsal mesencephalic (tectal) domain (A), whereas prominin-1b is predominantly found in the rhombencephalic brainstem (caudal) domain (B)."]
-  [PMID:23723983 "The combined expression of prominin-1a and b mimics the distribution of musashi-1 in adult zebrafish brain."]
+  [source: PMID:23723983 "Distribution of the two molecules (prominin-1a and prominin-1b) along the rostro-caudal axis of the ventricle system of the zebrafish brain displays a fairly complementary pattern with only a low-degree of overlapping."]
+  [source: PMID:23723983 "Note that major sites of expression of prominin-1a are mainly located in the prosencephalic (rostral) and dorsal mesencephalic (tectal) domain (A), whereas prominin-1b is predominantly found in the rhombencephalic brainstem (caudal) domain (B)."]
+  [source: PMID:23723983 "The combined expression of prominin-1a and b mimics the distribution of musashi-1 in adult zebrafish brain."]
 - **Adult retina.** Both in photoreceptors, split in the inner nuclear layer:
-  [PMID:21407811 "Within the ONL of three month-old fish, both prominin-1 molecules were detected (Fig."]
-  [PMID:21407811 "Of the two prominin-1 paralogues, expression of prominin-1b appeared to be more robust in line with gene expression profiling reported earlier on embryonic retina [33]."]
-  [PMID:21407811 "Prominin-1a was strongly expressed along the vitreal side of the INL (Fig."]
-  [PMID:21407811 "In contrast, prominin-1b was weakly, but reproducibly, detected at the scleral, but not the vitreal, side of the INL (Fig."]
+  [source: PMID:21407811 "Within the ONL of three month-old fish, both prominin-1 molecules were detected (Fig."]
+  [source: PMID:21407811 "Of the two prominin-1 paralogues, expression of prominin-1b appeared to be more robust in line with gene expression profiling reported earlier on embryonic retina [33]."]
+  [source: PMID:21407811 "Prominin-1a was strongly expressed along the vitreal side of the INL (Fig."]
+  [source: PMID:21407811 "In contrast, prominin-1b was weakly, but reproducibly, detected at the scleral, but not the vitreal, side of the INL (Fig."]
 - **Photoreceptor single-cell data (my reanalysis of GSE175929).** Both copies are in rods and all four cone types;
   prom1b is 3-4 times more abundant (rods 6.5 vs 1.7 CP10K) and both are rod-enriched
   ([scrna_output.txt](../../../../genes/DANRE/prom1a/prom1a-bioinformatics/scrna_output.txt)).
@@ -93,7 +93,7 @@ tested for one.
 - **Pre-duplication state.** Spotted gar PROM1 has Bgee RNA-seq calls in eye, ovary, brain, embryo, testis,
   mesonephros, skin, muscle, liver, intestine and heart ([output.txt](../../../../genes/DANRE/prom1a/prom1a-bioinformatics/output.txt),
   section 5). Human PROM1 is likewise expressed in stem cells, epithelia and photoreceptors:
-  [PMID:32201384 "Human PROM1 (CD133) is detected in both somatic and cancer stem cells and is also expressed in terminally differentiated epithelial and photoreceptor cells."]
+  [source: PMID:32201384 "Human PROM1 (CD133) is detected in both somatic and cancer stem cells and is also expressed in terminally differentiated epithelial and photoreceptor cells."]
   So the ancestral gene was broad, as prom1a is; prom1b kept the retina and part of the brain.
 
 Summary: prom1a retains most of the ancestral breadth including maternal and epithelial expression; prom1b is
@@ -112,14 +112,14 @@ photoreceptors and partly in the embryonic nervous system.
 **prom1b**
 
 - Outer-segment morphogenesis fails; cones degenerate early, rods survive with abnormal outer segments:
-  [PMID:31362982 "Loss of prom1b disrupted OS morphogenesis, with rods and cones exhibiting differences in impairment: cones degenerated at an early age, whereas rods remained viable but with an abnormal OS, even at 9 months postfertilization."]
+  [source: PMID:31362982 "Loss of prom1b disrupted OS morphogenesis, with rods and cones exhibiting differences in impairment: cones degenerated at an early age, whereas rods remained viable but with an abnormal OS, even at 9 months postfertilization."]
 - Prph2 is mislocalized:
-  [PMID:31362982 "Moreover, we found that Prom1b deletion causes mislocalization of Prph2 and disrupts its oligomerization."]
+  [source: PMID:31362982 "Moreover, we found that Prom1b deletion causes mislocalization of Prph2 and disrupts its oligomerization."]
 
 **prom1a**
 
 - The same study made a prom1a mutant and concluded:
-  [PMID:31362982 "The Prom1 orthologs in zebrafish include prom1a and prom1b, and our results showed that prom1b, rather than prom1a, plays an important role in zebrafish photoreceptors."]
+  [source: PMID:31362982 "The Prom1 orthologs in zebrafish include prom1a and prom1b, and our results showed that prom1b, rather than prom1a, plays an important role in zebrafish photoreceptors."]
   The full text (not cached) reports normal outer nuclear layer and outer-segment thickness in prom1a mutants up to
   11 months ([prom1a-notes.md](../../../../genes/DANRE/prom1a/prom1a-notes.md)). No phenotype outside the retina
   was reported.

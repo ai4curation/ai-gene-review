@@ -197,8 +197,8 @@ REMOVE rows use the hand classification; other rows use the keyword heuristic.
 
 - PSEPK/pyrC' · hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amides (REMOVE): The direct genetic and sequence evidence establishes loss of dihydroorotase catalysis.
 - PSEPK/recC · catalytic activity, acting on DNA (REMOVE): RecC recognizes DNA and stimulates RecB helicase processivity, whereas RecB and RecD supply motor activity and RecB supplies nuclease catalysis. A generic catalytic-DNA term therefore misrepresents RecC's direct role.
-- human/ASAH2B · sphingosine biosynthetic process (REMOVE): [file:human/ASAH2B/ASAH2B-bioinformatics/RESULTS.md "Active site ASAH2 S354 (Nucleophile): outside aligned region"] [file:human/ASAH2B/ASAH2B-uniprot.txt "DE RecName: Full=Putative inactive neutral ceramidase B {ECO:0000
-- human/ASAH2B · ceramide biosynthetic process (REMOVE): [file:human/ASAH2B/ASAH2B-bioinformatics/RESULTS.md "Active site ASAH2 S354 (Nucleophile): outside aligned region"] [file:human/ASAH2B/ASAH2B-uniprot.txt "DE RecName: Full=Putative inactive neutral ceramidase B {ECO:0000
+- human/ASAH2B · sphingosine biosynthetic process (REMOVE): Active site ASAH2 S354 (Nucleophile): outside aligned region; DE RecName: Full=Putative inactive neutral ceramidase B {ECO:0000305};
+- human/ASAH2B · ceramide biosynthetic process (REMOVE): Active site ASAH2 S354 (Nucleophile): outside aligned region; DE RecName: Full=Putative inactive neutral ceramidase B {ECO:0000305};
 
 ### WRONG_DIRECTION
 

@@ -27,7 +27,7 @@ annotations blur it.
 
 Gans and Northcutt proposed that the vertebrate "new head" was built from two
 embryonic novelties, the neural crest and the cranial placodes
-[PMID:17732898 "Neural crest and the origin of vertebrates: a new head"].
+"Neural crest and the origin of vertebrates: a new head" (PMID:17732898).
 Forty years later the question has become one of gene regulation. Which parts
 of the neural crest gene regulatory network (GRN) were already present in the
 invertebrate chordate ancestor, and which were added at the base of vertebrates?
@@ -36,28 +36,28 @@ The evidence so far, from the outgroups:
 
 | Lineage | Key observation | Reference |
 |---|---|---|
-| Lamprey (jawless vertebrate) | Most of the gnathostome NC GRN is already deployed in lamprey, so the network is at least as old as crown vertebrates | [PMID:17765683 "Ancient evolutionary origin of the neural crest gene regulatory network"], [PMID:19104059] |
-| Lamprey | Lamprey cranial NC lacks most of the amniote cranial-specific transcriptional circuit [PMID:27339986] and resembles amniote trunk NC; that circuit was added gradually in gnathostomes, so the ancestral NC was trunk-like | [PMID:31645763 "Evolution of the new head by gradual acquisition of neural crest regulatory circuits"] |
+| Lamprey (jawless vertebrate) | Most of the gnathostome NC GRN is already deployed in lamprey, so the network is at least as old as crown vertebrates | "Ancient evolutionary origin of the neural crest gene regulatory network" (PMID:17765683), [PMID:19104059] |
+| Lamprey | Lamprey cranial NC lacks most of the amniote cranial-specific transcriptional circuit [PMID:27339986] and resembles amniote trunk NC; that circuit was added gradually in gnathostomes, so the ancestral NC was trunk-like | "Evolution of the new head by gradual acquisition of neural crest regulatory circuits" (PMID:31645763) |
 | Lamprey | SoxE paralog duplication and subfunctionalisation in the branchial skeleton | [PMID:21889937] |
-| Lamprey | NC and blastula pluripotency networks share regulatory factors as far back as the vertebrate ancestor. Lamprey *pou5* is expressed in animal pole cells but not in NC, yet lamprey and *Xenopus* pou5 both promote NC formation | [PMID:39060477 "Shared features of blastula and neural crest stem cells evolved at the base of vertebrates"] |
-| Amphioxus (cephalochordate) | The genome has homologs of most NC GRN genes. Border patterning genes and their BMP responsiveness are conserved, but many NC specifier genes are not expressed at the neural plate border. The AmphiFoxD regulatory region drives mesoderm, not NC, reporter expression in chick | [PMID:18562679 "Insights from the amphioxus genome on the origin of vertebrate neural crest"], [PMID:12397104], [PMID:14651928] |
-| Amphioxus / vertebrates | Amphioxus FoxD and vertebrate FoxD3 are both repressors with similar DNA binding, but only FoxD3 induces ectopic NC in chick, through a vertebrate-specific N-terminal motif. Protein evolution, not only *cis*-regulatory change, contributed | [PMID:24252777 "A novel N-terminal motif is responsible for the evolution of neural crest-specific gene-regulatory activity in vertebrate FoxD3"] |
-| *Ciona* (tunicate, sister group of vertebrates) | The cephalic melanocyte lineage (a9.49) is a "rudimentary neural crest"; targeted misexpression of Twist (Ci-Twist-like-2) reprograms it into migrating ectomesenchyme | [PMID:23135395 "Identification of a rudimentary neural crest in a non-vertebrate chordate"] |
-| *Ciona* | Migratory bipolar tail neurons arise from the neural plate border | [PMID:26524532 "Migratory neuronal progenitors arise from the neural plate borders in tunicates"] |
-| *Ciona* | Neural crest and cranial placodes share an evolutionary origin in a border cell population | [PMID:30069052 "Shared evolutionary origin of vertebrate neural crest and cranial placodes"], [PMID:26258298] |
-| Lamprey / jawed vertebrates | Neofunctionalisation of the endothelin pathway drove NC diversification into skeletal cell types | [PMID:32939088 "Evolution of the endothelin pathway drove neural crest cell diversification"] |
+| Lamprey | NC and blastula pluripotency networks share regulatory factors as far back as the vertebrate ancestor. Lamprey *pou5* is expressed in animal pole cells but not in NC, yet lamprey and *Xenopus* pou5 both promote NC formation | "Shared features of blastula and neural crest stem cells evolved at the base of vertebrates" (PMID:39060477) |
+| Amphioxus (cephalochordate) | The genome has homologs of most NC GRN genes. Border patterning genes and their BMP responsiveness are conserved, but many NC specifier genes are not expressed at the neural plate border. The AmphiFoxD regulatory region drives mesoderm, not NC, reporter expression in chick | "Insights from the amphioxus genome on the origin of vertebrate neural crest" (PMID:18562679), [PMID:12397104], [PMID:14651928] |
+| Amphioxus / vertebrates | Amphioxus FoxD and vertebrate FoxD3 are both repressors with similar DNA binding, but only FoxD3 induces ectopic NC in chick, through a vertebrate-specific N-terminal motif. Protein evolution, not only *cis*-regulatory change, contributed | "A novel N-terminal motif is responsible for the evolution of neural crest-specific gene-regulatory activity in vertebrate FoxD3" (PMID:24252777) |
+| *Ciona* (tunicate, sister group of vertebrates) | The cephalic melanocyte lineage (a9.49) is a "rudimentary neural crest"; targeted misexpression of Twist (Ci-Twist-like-2) reprograms it into migrating ectomesenchyme | "Identification of a rudimentary neural crest in a non-vertebrate chordate" (PMID:23135395) |
+| *Ciona* | Migratory bipolar tail neurons arise from the neural plate border | "Migratory neuronal progenitors arise from the neural plate borders in tunicates" (PMID:26524532) |
+| *Ciona* | Neural crest and cranial placodes share an evolutionary origin in a border cell population | "Shared evolutionary origin of vertebrate neural crest and cranial placodes" (PMID:30069052), [PMID:26258298] |
+| Lamprey / jawed vertebrates | Neofunctionalisation of the endothelin pathway drove NC diversification into skeletal cell types | "Evolution of the endothelin pathway drove neural crest cell diversification" (PMID:32939088) |
 
 A second line of work concerns *potency*. Neural crest cells share a regulatory
 programme with pluripotent blastula cells (Pou5f3/Oct25/Oct60, Ventx, Sox2/3,
 Snail, Id3, Myc, Sox5, FoxD3 [PMID:25931449]; Lin28 is linked to the crest
 separately, from chick and lamprey work [PMID:30520734, PMID:39060477]). This suggests the crest kept, or reacquired, blastula-stage
 potential, and that this may be the true vertebrate innovation
-[PMID:25931449 "Shared regulatory programs suggest retention of blastula-stage potential in neural crest cells"],
-[PMID:33542111 "Reactivation of the pluripotency program precedes formation of the cranial neural crest"],
-[PMID:36182685 "Pluripotency factors are repurposed to shape the epigenomic landscape of neural crest cells"],
-[PMID:30144418]. Reviews: [PMID:25903629 "Evolution of vertebrates as viewed from the crest"],
-[PMID:25564621 "Establishing neural crest identity: a gene regulatory recipe"],
-[PMID:31619682 "A genome-wide assessment of the ancestral neural crest gene regulatory network"].
+"Shared regulatory programs suggest retention of blastula-stage potential in neural crest cells" (PMID:25931449),
+"Reactivation of the pluripotency program precedes formation of the cranial neural crest" (PMID:33542111),
+"Pluripotency factors are repurposed to shape the epigenomic landscape of neural crest cells" (PMID:36182685),
+[PMID:30144418]. Reviews: "Evolution of vertebrates as viewed from the crest" (PMID:25903629),
+"Establishing neural crest identity: a gene regulatory recipe" (PMID:25564621),
+"A genome-wide assessment of the ancestral neural crest gene regulatory network" (PMID:31619682).
 
 ## Why this is a GO curation problem
 
