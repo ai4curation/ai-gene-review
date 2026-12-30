@@ -12,17 +12,17 @@ in `GLDC-uniprot.txt`, seeded GOA, and cached `publications/PMID_*.md`.
   L=DLD. Catalyses the first, committed step of glycine catabolism.
 - PLP-dependent (pyridoxal-5'-phosphate) enzyme; PLP is covalently bound as
   N6-(pyridoxal phosphate)lysine at Lys754 (FT MOD_RES 754; ISS from P15505).
-  [file:human/GLDC/GLDC-uniprot.txt "N6-(pyridoxal phosphate)lysine"]
+  [source: file:human/GLDC/GLDC-uniprot.txt "N6-(pyridoxal phosphate)lysine"]
 - Reaction: decarboxylates glycine (releases CO2) and transfers the residual aminomethyl
   moiety to the lipoyl (lipoamide) arm of the H-protein (GCSH).
-  UniProt FUNCTION: [file:human/GLDC/GLDC-uniprot.txt "The P protein (GLDC) binds the alpha-amino group of glycine"]
+  UniProt FUNCTION: [source: file:human/GLDC/GLDC-uniprot.txt "The P protein (GLDC) binds the alpha-amino group of glycine"]
   and "CO(2) is released"; "remaining methylamine moiety is then transferred to the lipoamide".
 - Mechanism paper PMID:24467211 (Go et al 2014, Biochemistry, abstract only): GLDC is an
   "unusual PLP-containing alpha-amino acid decarboxylase" that removes CO2 without releasing free
   methylamine; "aminomethyl moiety is instead transferred to an accessory H-protein"; the GCS
   "couples the decarboxylation of glycine to the biosynthesis of serine". Also frames GLDC as a
   metabolic oncogene, but that is tumour context, not the core catalytic function.
-- Homodimer; interacts with GCSH (By similarity). [file: "Homodimer (By similarity)"]
+- Homodimer; interacts with GCSH (By similarity). [source: file:human/GLDC/GLDC-uniprot.txt "Homodimer (By similarity)"] (file)
 - Localisation: mitochondrion / mitochondrial matrix. UniProt SUBCELLULAR LOCATION: Mitochondrion
   (ECO:0000269|PubMed:28244183). Reactome places reaction in mitochondrial matrix. HPA IDA
   (GO_REF:0000052) and HTP mito-proteome (PMID:34800366) both localise to mitochondrion.

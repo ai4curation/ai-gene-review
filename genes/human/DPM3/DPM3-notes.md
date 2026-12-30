@@ -12,29 +12,22 @@ dolichol-phosphate mannose (Dol-P-Man / DPM) synthase complex (DPM1/DPM2/DPM3). 
 **non-catalytic** — its function is structural/anchoring, not enzymatic.
 
 - The catalytic subunit DPM1 lacks a transmembrane domain; DPM3 tethers DPM1 to the ER
-  membrane. [file:human/DPM3/DPM3-uniprot.txt "Stabilizer subunit of the dolichol-phosphate
-  mannose (DPM)"; "synthase complex; tethers catalytic subunit DPM1 to the endoplasmic";
-  "reticulum. {ECO:0000269|PubMed:10835346}."]
+  membrane. [source: file:human/DPM3/DPM3-uniprot.txt "Stabilizer subunit of the dolichol-phosphate mannose (DPM)"] [source: file:human/DPM3/DPM3-uniprot.txt "synthase complex; tethers catalytic subunit DPM1 to the endoplasmic"] [source: file:human/DPM3/DPM3-uniprot.txt "reticulum. {ECO:0000269|PubMed:10835346}."]
 - Within the complex, DPM3 associates with DPM1 via its C-terminal domain and with DPM2 via
-  its N-terminal portion. [PMID:10835346 "The third subunit, DPM3, comprises 92 amino acids
-  associated with DPM1"; "via its C-terminal domain and with DPM2 via its N-terminal portion."]
-  [file:human/DPM3/DPM3-uniprot.txt "complex composed of DPM1, DPM2 and DPM3; within the
-  complex, associates"; "with DPM1 via its C-terminal domain and with DPM2 via its N-terminal"]
+  its N-terminal portion. [source: PMID:10835346 "The third subunit, DPM3, comprises 92 amino acids associated with DPM1"] [source: PMID:10835346 "via its C-terminal domain and with DPM2 via its N-terminal portion."]
+  [source: file:human/DPM3/DPM3-uniprot.txt "complex composed of DPM1, DPM2 and DPM3; within the complex, associates"] [source: file:human/DPM3/DPM3-uniprot.txt "with DPM1 via its C-terminal domain and with DPM2 via its N-terminal"]
 - Stability chain: DPM2 stabilizes DPM3; DPM3 stabilizes/directly stabilizes DPM1.
   Overexpression of DPM3 in Lec15 (DPM2-null) cells restored DPM biosynthesis with an increase
-  in DPM1, i.e. DPM3 directly stabilizes DPM1. [PMID:10835346 "overexpression of DPM3 in";
-  "restored the biosynthesis of DPM with an"; "indicating that DPM3 directly stabilized DPM1."]
+  in DPM1, i.e. DPM3 directly stabilizes DPM1. [source: PMID:10835346 "overexpression of DPM3 in"] [source: PMID:10835346 "restored the biosynthesis of DPM with an"] [source: PMID:10835346 "indicating that DPM3 directly stabilized DPM1."]
 - The DPM synthase makes dolichol-phosphate-mannose (Dol-P-Man / DOLPman), the mannosyl donor
   used for GPI-anchor biosynthesis, N-glycan precursor assembly, and protein O- and
-  C-mannosylation. [PMID:10835346 "Dolichol-phosphate-mannose (DPM) synthase generates mannosyl
-  donors for"; "N-glycan and protein O- and C-mannosylation."]
+  C-mannosylation. [source: PMID:10835346 "Dolichol-phosphate-mannose (DPM) synthase generates mannosyl donors for"] [source: PMID:10835346 "N-glycan and protein O- and C-mannosylation."]
 - UniProt pathway: Protein modification; protein glycosylation.
-  [file:human/DPM3/DPM3-uniprot.txt "Protein modification; protein glycosylation."]
+  [source: file:human/DPM3/DPM3-uniprot.txt "Protein modification; protein glycosylation."]
 
 ## Localization
 
-ER membrane, multi-pass membrane protein. [file:human/DPM3/DPM3-uniprot.txt "Endoplasmic
-reticulum membrane; Multi-pass"] IDA localization to ER / ER membrane from PMID:10835346.
+ER membrane, multi-pass membrane protein. [source: file:human/DPM3/DPM3-uniprot.txt "Endoplasmic reticulum membrane; Multi-pass"] IDA localization to ER / ER membrane from PMID:10835346.
 Reactome (TAS) also places the reaction and complex in the ER membrane. The HDA "membrane"
 (GO:0016020) call comes from a large-scale NK-cell membrane-proteome MS study
 (PMID:19946888), a generic membrane term subsumed by the ER-membrane annotations.
@@ -44,14 +37,11 @@ Reactome (TAS) also places the reaction and complex in the ER membrane. The HDA 
 DPM3-CDG (congenital disorder of glycosylation type Io) — an
 alpha-dystroglycanopathy-type muscular dystrophy. UniProt records two OMIM disease entries:
 - MDDGC15 (limb-girdle, MIM:612937): muscle weakness, increased serum CK, dystrophic muscle
-  biopsy, reduced O-mannosylation of alpha-dystroglycan. [file:human/DPM3/DPM3-uniprot.txt
-  "MDDGC15 patients have muscle"; "weakness, increased serum creatine kinase, dystrophic
-  changes on muscle"; "reduced O-mannosylation of alpha-dystroglycan."]
+  biopsy, reduced O-mannosylation of alpha-dystroglycan. [source: file:human/DPM3/DPM3-uniprot.txt "MDDGC15 patients have muscle"] [source: file:human/DPM3/DPM3-uniprot.txt "weakness, increased serum creatine kinase, dystrophic changes on muscle"] [source: file:human/DPM3/DPM3-uniprot.txt "reduced O-mannosylation of alpha-dystroglycan."]
 - MDDGB15 (congenital with impaired intellectual development, MIM:618992).
 The L85S variant reduces DPM1 binding and DPM synthase activity (Lefeber et al. 2009,
 PMID:19576565, characterized in UniProt VARIANT feature). DPM1-CDG patients also show reduced
-DPM1-DPM3 binding as the pathogenic mechanism. [PMID:23856421 "reduced binding to DPM3, an
-essential,"; "non-catalytic subunit of the DPM complex"]
+DPM1-DPM3 binding as the pathogenic mechanism. [source: PMID:23856421 "reduced binding to DPM3, an essential,"] [source: PMID:23856421 "non-catalytic subunit of the DPM complex"]
 
 ## GOA annotation assessment (summary)
 

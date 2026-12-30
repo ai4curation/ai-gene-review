@@ -47,10 +47,8 @@ receptor binding, extracellular region) and `PTN002618644` (the immune-process r
 
 - 187-aa precursor: a 21-residue signal peptide plus a 166-residue secreted chain
   [UniProt P01574, "SIGNAL 1..21"; "CHAIN 22..187"]. The cloning paper states the
-  same: [PMID:6157094 "The protein is 166 amino acids long and is preceded by a
-  21-amino acid signal sequence."]
-- Single-copy, intronless gene on chromosome 9p21 [PMID:6164984 title "Human
-  fibroblast interferon gene lacks introns."], originally characterised as
+  same: [source: PMID:6157094 "The protein is 166 amino acids long and is preceded by a 21-amino acid signal sequence."]
+- Single-copy, intronless gene on chromosome 9p21 "Human fibroblast interferon gene lacks introns." (PMID:6164984) (title), originally characterised as
   "fibroblast interferon" [UniProt `DE AltName: Full=Fibroblast interferon`].
 - Classic four-helix-bundle cytokine fold, solved at 2.2 Å [UniProt `DR PDB; 1AU1`;
   PMID:9342320], a **monomer** [UniProt "SUBUNIT: Monomer."], N-glycosylated at
@@ -73,17 +71,11 @@ IFNAR1 chain to assemble a ternary signalling complex:
   low-affinity (IFNAR1) heterodimeric receptor, activating the canonical Jak-STAT
   signaling pathway" [UniProt `CC FUNCTION`].
 - Direct interaction evidence on the human protein: cross-linking to IFNAR1
-  [PMID:7813427 "The IFNAR chain interacts with both IFN-alpha 2 and IFN-beta, as
-  demonstrated by cross-linking."], and IFNAR2 identified as the IFN-beta-specific
-  receptor-associated phosphoprotein [PMID:8969169 "IFNAR2.2 is present in Daudi
-  cells as a cell surface protein of approximately 90-100 kDa, which is
-  tyrosine-phosphorylated and associated with IFNAR1, upon stimulation of cells with
-  IFN-beta."].
+  [source: PMID:7813427 "The IFNAR chain interacts with both IFN-alpha 2 and IFN-beta, as demonstrated by cross-linking."], and IFNAR2 identified as the IFN-beta-specific
+  receptor-associated phosphoprotein [source: PMID:8969169 "IFNAR2.2 is present in Daudi cells as a cell surface protein of approximately 90-100 kDa, which is tyrosine-phosphorylated and associated with IFNAR1, upon stimulation of cells with IFN-beta."].
 - Purified-protein biophysics on the IFNAR2 interface, including the point that
   IFN-alpha2 and IFN-beta compete for the same epitope but with distinct binding
-  centres [PMID:10556041 "Although IFNalpha2 and IFNbeta bind competitively to the
-  same functional epitope, mutational analysis revealed distinct centers of binding
-  for these IFNs on ifnar2."].
+  centres [source: PMID:10556041 "Although IFNalpha2 and IFNbeta bind competitively to the same functional epitope, mutational analysis revealed distinct centers of binding for these IFNs on ifnar2."].
 
 So the informative MF term is `GO:0005132` type I interferon receptor binding, not the
 parent `GO:0005126` cytokine receptor binding: the three IPI rows name IFNAR1
@@ -97,52 +89,34 @@ A recurring theme in the cited 1994–1999 papers is that IFN-beta is not
 interchangeable with IFN-alpha even though both use IFNAR1/IFNAR2:
 
 - IFN-beta, but not IFN-alpha or IFN-omega, drives tyrosine phosphorylation of a
-  ~100 kDa IFNAR1-associated protein [PMID:8027027 "IFN-beta, but not IFN-alpha or
-  IFN-omega, induced tyrosine phosphorylation of an alpha subunit-associated protein
-  with an apparent molecular mass of approximately 100 kDa (p100)."].
+  ~100 kDa IFNAR1-associated protein [source: PMID:8027027 "IFN-beta, but not IFN-alpha or IFN-omega, induced tyrosine phosphorylation of an alpha subunit-associated protein with an apparent molecular mass of approximately 100 kDa (p100)."].
 - That p100 is IFNAR2L, and IFN-beta selectively induces the IFNAR1–IFNAR2L
-  association [PMID:8798579 "IFNbeta selectively induces the association of the alpha
-  subunit of the Type I IFNR with p100, a tyrosyl phosphoprotein, to transduce
-  IFNbeta-specific signals."].
+  association [source: PMID:8798579 "IFNbeta selectively induces the association of the alpha subunit of the Type I IFNR with p100, a tyrosyl phosphoprotein, to transduce IFNbeta-specific signals."].
 - The ratio of the beta-specific phosphoprotein to IFNAR1 phosphorylation is much
-  higher with IFN-beta [PMID:7813427 "The ratio of beta-PTyr to IFNAR tyrosine
-  phosphorylation is much higher with IFN-beta than with IFN-alpha 2 or 8."].
+  higher with IFN-beta [source: PMID:7813427 "The ratio of beta-PTyr to IFNAR tyrosine phosphorylation is much higher with IFN-beta than with IFN-alpha 2 or 8."].
 - Functionally, Ewing sarcoma lines are far more sensitive to IFN-beta, which alone
   adds Ser727 phosphorylation of STAT1 via p38 and induces apoptosis
-  [PMID:10918594 "All four cell lines were much more sensitive to the
-  antiproliferative effects of IFN-beta than of IFN-alpha."].
+  [source: PMID:10918594 "All four cell lines were much more sensitive to the antiproliferative effects of IFN-beta than of IFN-alpha."].
 
 The downstream cascade is JAK-STAT: TYK2 and JAK1 plus the ISGF3 components are
-phosphorylated on IFN-beta treatment [PMID:8027027 "All Type I IFNs studied were
-found to induce tyrosine phosphorylation of the alpha subunit of the Type I IFN
-receptor, the p135tyk2 and JAK-1 tyrosine kinases, and the ISGF3 alpha components."].
+phosphorylated on IFN-beta treatment [source: PMID:8027027 "All Type I IFNs studied were found to induce tyrosine phosphorylation of the alpha subunit of the Type I IFN receptor, the p135tyk2 and JAK-1 tyrosine kinases, and the ISGF3 alpha components."].
 
 ## Antiviral role
 
 - Type I IFN blocks HPV DNA replication through the induced ISG IFIT1/P56
-  [PMID:19008854 "Ectopic expression of P56 inhibited HPV DNA replication and its
-  ablation in IFN-treated cells alleviated the inhibitory effect of IFN on HPV DNA
-  replication."]. IFN-beta is the regulator here, not the effector: P56 does the
+  [source: PMID:19008854 "Ectopic expression of P56 inhibited HPV DNA replication and its ablation in IFN-treated cells alleviated the inhibitory effect of IFN on HPV DNA replication."]. IFN-beta is the regulator here, not the effector: P56 does the
   work. `GO:0045071` negative regulation of viral genome replication is a regulation
   term, so it fits the ligand.
 - In MS patients, IFN-beta-1a treatment lowered HHV-6 replication in vivo
-  [PMID:12120696 "The findings indicated that IFN beta treatment significantly
-  reduced HHV-6 replication as evident by decreased cell-free DNA in treated MS
-  specimens."].
+  [source: PMID:12120696 "The findings indicated that IFN beta treatment significantly reduced HHV-6 replication as evident by decreased cell-free DNA in treated MS specimens."].
 - IFN-beta transduction of macrophages confers HIV-1 resistance
-  [PMID:10640778 "This results in resistance to infection by a macrophage-tropic HIV
-  type 1, as shown by the drastic reduction in the HIV DNA copy number per cell and
-  in p24 release."].
+  [source: PMID:10640778 "This results in resistance to infection by a macrophage-tropic HIV type 1, as shown by the drastic reduction in the HIV DNA copy number per cell and in p24 release."].
 - IFN-beta production is itself the output of innate sensing — RIG-I/MAVS
-  [PMID:31390091 "RIG-I-MAVS antiviral signaling represents an important pathway to
-  stimulate interferon production and confer innate immunity to the host."] and
-  TLR3 after poly(I:C) uptake [PMID:21266579 "When Raftlin was silenced, poly(I:C)
-  failed to enter cells and induction of IFN-β production was inhibited."], and is
+  [source: PMID:31390091 "RIG-I-MAVS antiviral signaling represents an important pathway to stimulate interferon production and confer innate immunity to the host."] and
+  TLR3 after poly(I:C) uptake [source: PMID:21266579 "When Raftlin was silenced, poly(I:C) failed to enter cells and induction of IFN-β production was inhibited."], and is
   held in check by negative feedback at the translational level
-  [PMID:33581076 "4EHP suppresses IFN-β production by effecting the
-  miR-34a-induced translational silencing of Ifnb1 mRNA."] and by ISG56
-  [PMID:19416887 "Overexpression of ISG56 inhibited Sendai virus-triggered
-  activation of IRF3, NF-kappaB, and the IFN-beta promoter"].
+  [source: PMID:33581076 "4EHP suppresses IFN-β production by effecting the miR-34a-induced translational silencing of Ifnb1 mRNA."] and by ISG56
+  [source: PMID:19416887 "Overexpression of ISG56 inhibited Sendai virus-triggered activation of IRF3, NF-kappaB, and the IFN-beta promoter"].
 
 The rows that record *induction* of IFNB1 (`GO:0043330`, `GO:0071360`, `GO:0098586`)
 describe the gene as the regulated output of sensing rather than as the agent of the
@@ -151,28 +125,22 @@ response, so they are kept as non-core rather than accepted as the core function
 ## Immunomodulatory outputs (real, but not the core function)
 
 - B cells / plasma cells: pDC-derived type I IFN plus IL-6 drives plasma-cell
-  differentiation [PMID:12932356 "Two pDC cytokines act sequentially, with
-  IFN-alphabeta generating non-Ig-secreting plasma blasts and IL-6 inducing their
-  differentiation into Ig-secreting plasma cells."].
+  differentiation [source: PMID:12932356 "Two pDC cytokines act sequentially, with IFN-alphabeta generating non-Ig-secreting plasma blasts and IL-6 inducing their differentiation into Ig-secreting plasma cells."].
 - B-cell proliferation is **bidirectionally** modulated, so the bare process term
   `GO:0042100` is the wrong shape and should be a regulation term: interferons
   "enhance human B-cell proliferation induced by cross-linking of surface Ig" yet
   "INF-alpha and -beta but not IFN-gamma inhibit phorbol myristate acetate-mediated
   B-cell mitogenesis" [PMID:3135963].
 - Th2: type I IFN reverses human Th2 commitment by suppressing GATA3
-  [PMID:20554961 "IFN-alpha/beta blocked Th2 cytokine secretion through the
-  inhibition of GATA3 during Th2 development and in fully committed Th2 cells."];
+  [source: PMID:20554961 "IFN-alpha/beta blocked Th2 cytokine secretion through the inhibition of GATA3 during Th2 development and in fully committed Th2 cells."];
   explicitly human-specific ("operative in human but not mouse CD4(+) T cells").
 - NK cells: reviewed for LCMV, where type I IFN is required for NK cytotoxicity
-  [PMID:11987821 "the importance of IFN-alpha/beta for induction of NK cell
-  cytotoxicity"].
+  [source: PMID:11987821 "the importance of IFN-alpha/beta for induction of NK cell cytotoxicity"].
 - MHC class I: RSV-induced IFN-beta raises class I MHC on respiratory epithelium
-  [PMID:8805651 "The class I MHC increasing activity within supernatants from A549
-  cells was due, in large part, to IFN-beta, and to a lesser extent to IL-1 alpha."].
+  [source: PMID:8805651 "The class I MHC increasing activity within supernatants from A549 cells was due, in large part, to IFN-beta, and to a lesser extent to IL-1 alpha."].
 - Antiproliferative/apoptotic action on tumour cells runs through induced
   effectors — IRF-1 and caspase-7 [PMID:10918594], and IP6K2
-  [PMID:11337497 "IP6K2 is post-transcriptionally induced by IFN-beta in ovarian
-  carcinoma cells."].
+  [source: PMID:11337497 "IP6K2 is post-transcriptionally induced by IFN-beta in ovarian carcinoma cells."].
 - Neuronal homeostasis, autophagy and Lewy-body suppression are transferred by ISS
   from mouse Ifnb1 (UniProtKB:P01575) and are described in UniProt as "By
   similarity" [UniProt `CC FUNCTION` "Plays a role in neuronal homeostasis by
@@ -186,8 +154,7 @@ response, so they are kept as non-core rather than accepted as the core function
    four-helix cytokine with no EC number and no acyltransferase domain on its UniProt
    record; EC 2.3.1.28 is a bacterial drug-resistance enzyme. The cited paper is
    about bICP0 inhibiting IRF7 trans-activation of the **IFN-beta promoter**
-   [PMID:19176627 "bICP0 inhibits the ability of IRF7 to trans-activate the IFN-beta
-   promoter in the absence of IRF3 expression."], i.e. a promoter-reporter
+   [source: PMID:19176627 "bICP0 inhibits the ability of IRF7 to trans-activate the IFN-beta promoter in the absence of IRF3 expression."], i.e. a promoter-reporter
    experiment. The most likely mechanism is that a CAT reporter driven by the IFNB1
    promoter was read as an activity of IFNB1 itself; I have not read the full text,
    so the reporter identity is a candidate explanation and not an established one.
@@ -214,9 +181,7 @@ correction, and the row is accepted.
 
 The `GO:0005515` protein binding IPI row (PEX19, PMID:32296183) is removed under the
 project's protein-binding policy. Worth noting for the record that HuRI is a
-yeast two-hybrid map [PMID:32296183 "yeast two-hybrid (Y2H) represents the only
-binary PPI assay that can be operated at sufficient throughput to systematically
-screen the human proteome for binary PPIs."] and PEX19 is a cytosolic peroxisomal
+yeast two-hybrid map [source: PMID:32296183 "yeast two-hybrid (Y2H) represents the only binary PPI assay that can be operated at sufficient throughput to systematically screen the human proteome for binary PPIs."] and PEX19 is a cytosolic peroxisomal
 chaperone, so the pairing with a secreted cytokine is unlikely to be physiological;
 removal of the uninformative term does not turn on that, however.
 

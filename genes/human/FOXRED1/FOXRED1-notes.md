@@ -17,10 +17,8 @@ unknown.
 
 ### Molecular identity / cofactor
 - Named "FAD-dependent oxidoreductase domain-containing protein 1"; EC=1.-.-.- (an
-  oxidoreductase of undefined sub-subclass). [file:human/FOXRED1/FOXRED1-uniprot.txt
-  "RecName: Full=FAD-dependent oxidoreductase domain-containing protein 1"]
-- Carries an **FAD** cofactor (by similarity, ECO:0000250). [file:human/FOXRED1/FOXRED1-uniprot.txt
-  "Name=FAD; Xref=ChEBI:CHEBI:57692; Evidence={ECO:0000250}"]
+  oxidoreductase of undefined sub-subclass). [source: file:human/FOXRED1/FOXRED1-uniprot.txt "RecName: Full=FAD-dependent oxidoreductase domain-containing protein 1"]
+- Carries an **FAD** cofactor (by similarity, ECO:0000250). [source: file:human/FOXRED1/FOXRED1-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692; Evidence={ECO:0000250}"]
 - Keywords: FAD; Flavoprotein; Oxidoreductase; Electron transport; Respiratory chain.
   [file:human/FOXRED1/FOXRED1-uniprot.txt]
 - Domain architecture (InterPro/Pfam): DAO (PF01266) FAD-dependent oxidoreductase domain;
@@ -32,10 +30,8 @@ unknown.
 
 ### Function: complex I assembly factor
 - Required for assembly of the mitochondrial membrane respiratory chain NADH dehydrogenase
-  (complex I). [file:human/FOXRED1/FOXRED1-uniprot.txt "Required for the assembly of the
-  mitochondrial membrane"]
-- Acts at **mid-late stages** of complex I assembly. [file:human/FOXRED1/FOXRED1-uniprot.txt
-  "Involved in mid-late stages of complex I assembly"]
+  (complex I). [source: file:human/FOXRED1/FOXRED1-uniprot.txt "Required for the assembly of the mitochondrial membrane"]
+- Acts at **mid-late stages** of complex I assembly. [source: file:human/FOXRED1/FOXRED1-uniprot.txt "Involved in mid-late stages of complex I assembly"]
 - Formosa et al. 2015 (PMID:25678554, IMP; abstract-only): "we demonstrate that FOXRED1 is
   involved in mid-late stages of complex I assembly." In FOXRED1-null HEK293T cells, complex
   I drops to ~10%, complex I activity is reduced, and cells cannot grow on galactose. An
@@ -55,24 +51,21 @@ unknown.
 
 ### Subunit / association
 - Associates with components of the mitochondrial respiratory chain complex I (SUBUNIT,
-  ECO:0000269|PubMed:25678554). [file:human/FOXRED1/FOXRED1-uniprot.txt "Associates with
-  components of the mitochondrial respiratory"]
+  ECO:0000269|PubMed:25678554). [source: file:human/FOXRED1/FOXRED1-uniprot.txt "Associates with components of the mitochondrial respiratory"]
 - This association reflects transient interaction with assembly intermediates, not
   membership of the mature holoenzyme (the 44-subunit complex I does not include FOXRED1).
 
 ### Localization
 - Mitochondrion inner membrane (EXP/IDA, PMID:20858599, PMID:25678554).
-  [file:human/FOXRED1/FOXRED1-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]
+  [source: file:human/FOXRED1/FOXRED1-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]
 - Predicted single-pass membrane protein (one TM helix, residues 62-82, ECO:0000255), though
-  one report places it on the matrix face without a TM region. [file:human/FOXRED1/FOXRED1-uniprot.txt
-  "Single-pass"; "associated with the matrix face of the mitochondrial inner membrane"]
+  one report places it on the matrix face without a TM region. [source: file:human/FOXRED1/FOXRED1-uniprot.txt "Single-pass"] [source: file:human/FOXRED1/FOXRED1-uniprot.txt "associated with the matrix face of the mitochondrial inner membrane"]
 - HTP mitochondrial proteome (PMID:34800366) confirms mitochondrial localization (general).
 
 ### Disease
 - Biallelic FOXRED1 variants cause **mitochondrial complex I deficiency, nuclear type 19
   (MC1DN19; MIM:618241)**, autosomal recessive; infantile-onset encephalomyopathy / Leigh-like
-  phenotypes. [file:human/FOXRED1/FOXRED1-uniprot.txt "Mitochondrial complex I deficiency,
-  nuclear type 19 (MC1DN19)"]
+  phenotypes. [source: file:human/FOXRED1/FOXRED1-uniprot.txt "Mitochondrial complex I deficiency, nuclear type 19 (MC1DN19)"]
 - Disease variants: p.R352W (Fassone 2010, PMID:20858599), p.N430S and 232-486 del (Calvo
   2010, PMID:20818383). Formosa 2015 characterized R352W/N430S as hypomorphic in vitro; over-
   expressing patient-mutant FOXRED1 could still rescue complex I assembly. [file:...uniprot.txt]

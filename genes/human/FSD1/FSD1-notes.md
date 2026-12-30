@@ -4,9 +4,9 @@
 - Key evidence: PMID:12154070 and PMID:12445389 (abstract only in cache), PMID:30538248
   (full text). See FSD1-deep-research-manual.md for quotes.
 - Core picture: brain-enriched centrosome/microtubule-associated protein. SPRY domain binds
-  microtubules directly [PMID:30538248 "indicating that FSD1 directly binds to MTs through its SPRY domain"];
+  microtubules directly [source: PMID:30538248 "indicating that FSD1 directly binds to MTs through its SPRY domain"];
   coiled coil targets the centrosome; FSD1 anchors interphase MT asters at mother centrioles
-  [PMID:30538248 "FSD1 promotes the anchoring of MT asters at centrosomes by directly binding MTs"].
+  [source: PMID:30538248 "FSD1 promotes the anchoring of MT asters at centrosomes by directly binding MTs"].
 - Cell-division / mitotic spindle / cytokinesis rows rest on overexpression phenotypes
   (PMID:12445389 "ectopic expression of GLFND inhibits cell division and cytokinesis in CHO cells");
   marked as over-annotations. IBA rows for those terms are seeded from the same human data.

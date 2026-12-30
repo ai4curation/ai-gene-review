@@ -70,14 +70,8 @@ or annotation-wide absence.
 
 The mechanism was published, and it converges on exactly the same clade:
 
-- [PMID:31945134 "Tripartite factors leading to molecular divergence between human and murine
-  smooth muscle", "The mouse locus corresponding to human ADIRF harbors a deletion of close
-  to 43 kb (Fig 5A). This deletion is predicted to remove the promoter and first exon of
-  ADIRF, a sequence that encodes the first 42 amino acids of the 76 amino acid gene
-  product."]
-- and it places the event in the Muroid ancestor: [PMID:31945134 "deletion of this segment
-  (and loss of ADIRF expression) occurred in the evolutionary predecessor to mouse, rat, and
-  hamster."]
+- "Tripartite factors leading to molecular divergence between human and murine smooth muscle" (PMID:31945134) [source: PMID:31945134 "The mouse locus corresponding to human ADIRF harbors a deletion of close to 43 kb (Fig 5A). This deletion is predicted to remove the promoter and first exon of ADIRF, a sequence that encodes the first 42 amino acids of the 76 amino acid gene product."]
+- and it places the event in the Muroid ancestor: [source: PMID:31945134 "deletion of this segment (and loss of ADIRF expression) occurred in the evolutionary predecessor to mouse, rat, and hamster."]
 
 **Where I disagree with that paper — and the first version of this argument was bad.** It
 also states ADIRF "is absent in several other vertebrate species (rat, zebrafish, lamprey)".
@@ -131,17 +125,14 @@ ADIRF is *required* for adipogenesis in a cell that has the gene. That is why th
 ACCEPTed and the requirement claim is filed as a knowledge gap rather than asserted.
 
 It also explains why the gene is dark: the dominant model organism for adipose biology
-cannot be used, and [PMID:31945134 "The chances that ADIRF could result in functional
-changes is increased because it appears to encode a protein with no clear paralogs."] — no
+cannot be used, and [source: PMID:31945134 "The chances that ADIRF could result in functional changes is increased because it appears to encode a protein with no clear paralogs."] — no
 paralogue can substitute either. I confirmed the no-paralogue point: the only other human
 `PTHR39227` entry, `Q5TBU5`, is an **unreviewed TrEMBL duplicate with the byte-identical
 76-aa sequence** (Celera ORF `hCG_1773630`), not a paralogue.
 
 ## The GO record says "adipose"; the expression data say "artery"
 
-[PMID:31945134 "The ADIRF gene is relatively highly expressed (over 700 RKMP in tibial
-artery in GTEx [Release V6]) and more abundant in arterial than adipose tissue where it was
-initially characterized."] HPA independently calls the gene *Tissue enhanced (adipose
+[source: PMID:31945134 "The ADIRF gene is relatively highly expressed (over 700 RKMP in tibial artery in GTEx [Release V6]) and more abundant in arterial than adipose tissue where it was initially characterized."] HPA independently calls the gene *Tissue enhanced (adipose
 tissue, blood vessel)*.
 
 Yet **all 11 GOA rows are adipogenesis or localisation; not one is vascular.** UniProt's
@@ -151,8 +142,7 @@ which it was *first* found, not the tissue in which it is most abundant. Filed a
 curation gap and a UniProt correction request, not as a GO action — there is no functional
 vascular experiment to annotate.
 
-Note the same paper supplies a clean antibody control: [PMID:31945134 "Finally, mouse did
-not stain for LPHN2/ADGRL2 in lung non-vascular SMC or for ADIRF in any tissue."] The
+Note the same paper supplies a clean antibody control: [source: PMID:31945134 "Finally, mouse did not stain for LPHN2/ADGRL2 in lung non-vascular SMC or for ADIRF in any tissue."] The
 antibody used was **Sigma HPA026810** — the *same* antibody behind HPA's immunofluorescence
 call, hence behind the `GO:0005654` IDA row. An antibody that stains human smooth muscle and
 gives no signal in the species that lacks the gene is about as good a specificity control as
@@ -163,18 +153,14 @@ a localisation annotation can have. This *strengthens* row 6.
 All three `PMID:23239344` rows are coded **IDA**, and for the two process rows that is
 wrong. The abstract states the assay outright:
 
-[PMID:23239344 "Over-expression studies in 3T3-L1 cells indicated that it up-regulates the
-levels of CCAAT/enhancer binding protein α (C/EBPα) and PPARγ and promotes adipogenic
-differentiation starting from the early stage of adipogenesis."]
+[source: PMID:23239344 "Over-expression studies in 3T3-L1 cells indicated that it up-regulates the levels of CCAAT/enhancer binding protein α (C/EBPα) and PPARγ and promotes adipogenic differentiation starting from the early stage of adipogenesis."]
 
 GO's `IMP` definition explicitly covers over-expression and ectopic expression of wild-type
 genes; `IDA` is for a direct assay of the gene product's own activity or location. So
 `GO:0045600` and `GO:0045944` should be **IMP**, not IDA. This is decidable from the
 abstract alone and needs no full text (which is not available: `full_text_available: false`).
 
-The localisation row is different and stays IDA legitimately — [PMID:23239344 "Our data
-demonstrated that C10orf116 is highly expressed in adipose tissue and is localized primarily
-within the nucleus."] is a direct observation, and it is independently corroborated by HPA.
+The localisation row is different and stays IDA legitimately — [source: PMID:23239344 "Our data demonstrated that C10orf116 is highly expressed in adipose tissue and is localized primarily within the nucleus."] is a direct observation, and it is independently corroborated by HPA.
 
 I did **not** downgrade the *terms*. UniProt's curator read the full text and wrote
 "stimulates transcription initiation of master adipogenesis factors like PPARG and CEBPA",
@@ -328,8 +314,7 @@ opossum ADIRF protein should be added to the reference proteome.
 IntAct returns **one** interaction record for the pair — `EBI-11784632`, `PMID:32296183`,
 MI-score 0.56 — logged under **three sub-methods**: `two hybrid array`,
 `two hybrid prey pooling approach` and `validated two hybrid`. The source paper says so
-itself: [PMID:32296183 "We screened this search space a total of nine times with a panel of
-three Y2H assay versions"]. So `NbExp=3` counts assay *versions* of one HuRI screen, not
+itself: [source: PMID:32296183 "We screened this search space a total of nine times with a panel of three Y2H assay versions"]. So `NbExp=3` counts assay *versions* of one HuRI screen, not
 three experiments. Neither ADIRF nor IL18 is named anywhere in the paper's text; the pair
 comes from the supplementary interaction list.
 
@@ -344,13 +329,9 @@ entities and `PMID:19056867` **1016**, each with the single term `GO:0070062`, a
 assigned by UniProt. ADIRF is named in neither paper's narrative; both rows come from
 supplementary identification lists. The 23533145 authors flag the risk themselves:
 
-[PMID:23533145 "Certainly the presence of high abundant contaminating proteins, in exosome
-preparations from cancer-related biofluids such as EPS-urine, must be taken into account and
-further verified before generalizing their presence to a clinical association with the
-cancerous condition."]
+[source: PMID:23533145 "Certainly the presence of high abundant contaminating proteins, in exosome preparations from cancer-related biofluids such as EPS-urine, must be taken into account and further verified before generalizing their presence to a clinical association with the cancerous condition."]
 
-**Unreconciled count.** That paper's text says [PMID:23533145 "in total, close to 900
-proteins were identified in the two EPS-urine exosome pools"] while GOA imported 1046
+**Unreconciled count.** That paper's text says [source: PMID:23533145 "in total, close to 900 proteins were identified in the two EPS-urine exosome pools"] while GOA imported 1046
 entities from it. I could not resolve the difference: the identifications live in
 Supplemental Table 2, which is not in the cached text. Recording it as unresolved rather
 than inventing a reconciliation.
@@ -358,16 +339,12 @@ than inventing a reconciliation.
 **But the extracellular localisation is independently real, and better supported than the
 exosome rows themselves.** Three routes, none in GOA and none in the affinage record:
 
-1. **Serum ELISA at µg/mL.** [PMID:33737617 "cut-off value was determined as 18.7 µg/mL,
-   with a sensitivity and specificity of 84.0% and 71.7%, respectively"], measured in
+1. **Serum ELISA at µg/mL.** [source: PMID:33737617 "cut-off value was determined as 18.7 µg/mL, with a sensitivity and specificity of 84.0% and 71.7%, respectively"], measured in
    71 + 54 HCC and 14 gastric-cancer patients with
    anti-APM2 ab79579. Note the authors *assume* the route rather than show it:
-   [PMID:33737617 "To determine serum APM2 concentration as a potential biomarker of CDDP
-   sensitivity, as it is secreted into the blood stream, the APM2 serum level was tested with
-   ELISA in 71 HCC patients who were treated with CDDP intra-arterial infusion"] — "as it is
+   [source: PMID:33737617 "To determine serum APM2 concentration as a potential biomarker of CDDP sensitivity, as it is secreted into the blood stream, the APM2 serum level was tested with ELISA in 71 HCC patients who were treated with CDDP intra-arterial infusion"] — "as it is
    secreted" is a premise, not a result.
-2. **Lipoaspirate fluid, intact protein by top-down MS.** [PMID:26719138 "adipogenesis
-   regulatory factor, perilipin-1 fragments, and S100A6, along with their PTMs"].
+2. **Lipoaspirate fluid, intact protein by top-down MS.** [source: PMID:26719138 "adipogenesis regulatory factor, perilipin-1 fragments, and S100A6, along with their PTMs"].
 3. The two exosome proteomes above.
 
 **Why I did not propose `GO:0005576 extracellular region`.** I verified against QuickGO that

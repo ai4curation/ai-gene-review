@@ -11,15 +11,15 @@ UniProt (P31327), seeded GOA, cached publications, and the dismech CPS1D disorde
 - Glutamine-INDEPENDENT (ammonia-dependent). "Glutamine is utilized as the endogenous source of
   ammonia by all types of CPS except CPS1. The inability of human CPS1 to use glutamine is explained
   by the replacement by serine (Ser294) in this enzyme of the key catalytic cysteine of the catalytic
-  triad." [PMID:26592762 "Glutamine is utilized as the endogenous source of ammonia by all types of CPS31464748 except CPS12"]
+  triad." [source: PMID:26592762 "Glutamine is utilized as the endogenous source of ammonia by all types of CPS31464748 except CPS12"]
   UniProt: "The type-1 glutamine amidotransferase domain is defective."
 - ABSOLUTE requirement for the allosteric activator N-acetyl-L-glutamate (NAG). Without NAG, activity
-  is <=2% of NAG-saturated. [PMID:26592762 "in its absence CPS1 exhibits ≤2% of the activity at NAG saturation"]
+  is <=2% of NAG-saturated. [source: PMID:26592762 "in its absence CPS1 exhibits ≤2% of the activity at NAG saturation"]
   NAG binds the C-terminal L4 (MGS-like) domain. [UniProt BINDING 1391..1449 N-acetyl-L-glutamate]
 - Ionic activators: potassium and magnesium; K+ coordinated in L1 K-loop, Mg2+ coordinates ADP.
-  [PMID:26802762... PMID:26592762 "having at its center a coordinated potassium ion (thus the name K-loop)"; "CPS1 affinities for its essential ionic activators potassium and magnesium are increased importantly by NAG"]
+  [source: PMID:26592762 "having at its center a coordinated potassium ion (thus the name K-loop)"] (PMID:26802762) [source: PMID:26592762 "CPS1 affinities for its essential ionic activators potassium and magnesium are increased importantly by NAG"] (PMID:26802762)
 - Location: mitochondrial matrix. [UniProt SUBCELLULAR LOCATION Mitochondrion; PMID:22002106; TRANSIT 1..38 Mitochondrion]
-- Quaternary: monomer-dimer equilibrium, monomer predominant. [PMID:26592762 "behavior of human CPS1 in solution as a monomer-dimer system in rapid equilibrium in which the monomer predominates"; PMID:6249820 native MW ~190k, monomer ~165k]
+- Quaternary: monomer-dimer equilibrium, monomer predominant. [source: PMID:26592762 "behavior of human CPS1 in solution as a monomer-dimer system in rapid equilibrium in which the monomer predominates"] (PMID:6249820 native MW ~190k, monomer ~165k)
 - Km values: ATP 0.47 mM, HCO3- 4 mM, NH4+ 1 mM (recombinant) [PMID:23649895]; NAG Km ~0.1 mM [PMID:6249820]
 - Tissue: primarily liver and small intestine. [UniProt TISSUE SPECIFICITY]
 - Disease: CPS1 deficiency (CPS1D), autosomal recessive urea-cycle disorder, severe neonatal
@@ -45,18 +45,18 @@ UniProt (P31327), seeded GOA, cached publications, and the dismech CPS1D disorde
   L-citrulline biosynthetic process (NAS) all from PMID:14718356: a T1405N-polymorphism genotype-
   association study of NO metabolites/forearm blood flow. Indirect downstream physiology (CPS1 ->
   carbamoyl-P -> citrulline -> arginine -> NO), not a direct CPS1 function. Over-annotation.
-  [PMID:14718356 "a polymorphism in the gene encoding carbamoyl-phosphate synthetase 1 influences nitric oxide production as well as vascular smooth muscle reactivity"]
+  [source: PMID:14718356 "a polymorphism in the gene encoding carbamoyl-phosphate synthetase 1 influences nitric oxide production as well as vascular smooth muscle reactivity"]
 - GO:0050667 homocysteine metabolic process (IDA) and GO:0072341 modified amino acid binding (IDA)
   from PMID:20031578: this is a GWAS SNP-plasma-homocysteine association (rs7422339), NOT an IDA of
   direct binding or metabolism. The evidence code is misapplied. However GO:0072341 modified amino
   acid binding IS actually correct for CPS1 for a different reason: it binds N-acetyl-L-glutamate (a
-  modified amino acid). [PMID:20031578 "novel associations with CPS1 (2q34; rs7422339..."]
+  modified amino acid). [source: PMID:20031578 "novel associations with CPS1 (2q34; rs7422339..."]
 - GO:0019433 triglyceride catabolic process (IMP PMID:9711878): the cited paper is a prenatal
   diagnosis of CPS1D by a missense mutation; NO triglyceride content. Misassigned. REMOVE.
 - GO:0032496 response to LPS (IDA PMID:15897806): CPS1 is released/fragmented into circulation under
   septic (LPS) conditions as a biomarker of hepatic mitochondrial injury; CPS1 is not a participant
   in the LPS-response process. Over-annotation of a downstream biomarker phenomenon.
-  [PMID:15897806 "circulating CPS-1 might serve as a novel serum marker indicating mitochondrial impairment"]
+  [source: PMID:15897806 "circulating CPS-1 might serve as a novel serum marker indicating mitochondrial impairment"]
 - GO:0042645 mitochondrial nucleoid (IDA PMID:18063578): CPS1 co-purifies with native mtDNA nucleoids
   as an abundant matrix protein; the paper explicitly notes several metabolic proteins "were not
   observed to cross-link to mtDNA." Likely co-purification, not a genuine nucleoid localization.
@@ -82,7 +82,7 @@ This dated assessment supersedes incompatible interpretations in the preserved e
 
 ### Catalysis and products
 
-CPS1 performs ammonia-dependent carbamoyl-phosphate synthesis, with two ATP-dependent phosphorylation steps, NAG activation and catalytic Mg/K. The compact functional synthesis is one GO:0004087 core in mitochondrial matrix, linked to carbamoyl-phosphate biosynthesis and the urea cycle. The structures contain ADP rather than directly imaged ATP. [PMID:26592762, "N-acetyl-L-glutamate (NAG) as essential activator"](https://pmc.ncbi.nlm.nih.gov/articles/PMC4655335/)
+CPS1 performs ammonia-dependent carbamoyl-phosphate synthesis, with two ATP-dependent phosphorylation steps, NAG activation and catalytic Mg/K. The compact functional synthesis is one GO:0004087 core in mitochondrial matrix, linked to carbamoyl-phosphate biosynthesis and the urea cycle. The structures contain ADP rather than directly imaged ATP. [source: PMID:26592762 "N-acetyl-L-glutamate (NAG) as essential activator"] ([link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4655335/))
 
 The [2013 original author-uploaded paper](https://www.researchgate.net/publication/236643612_Molecular_Characterization_of_Carbamoyl-Phosphate_Synthetase_CPS1_Deficiency_Using_Human_Recombinant_CPS1_as_a_Key_Tool) describes residues 40–1500 plus a 28-residue His tag; the 2015 construct deletes residues 1–37. Neither is silently equated with the official alternative products. The listed 2013 corrigendum, PMID:30740827, is authenticated but its operative text remains inaccessible. Native-human and independent 2015 evidence also support the reaction. Full Methods for PMID:24813853 and PMID:6249820 remain unavailable; their positive experimental claims are retained with explicit curator deference.
 
@@ -96,7 +96,7 @@ The glutamine-hydrolyzing MF is refined to the established ammonia reaction, exp
 
 ### Cancer metabolism and the operative correction
 
-In KRAS/LKB1-mutant lung-cancer cells, CPS1 depletion/rescue and isotope tracing support a context-dependent contribution of ammonia nitrogen to pyrimidines. [PMID:28538732, "from ammonia into pyrimidines"](https://pmc.ncbi.nlm.nih.gov/articles/PMC5472349/)
+In KRAS/LKB1-mutant lung-cancer cells, CPS1 depletion/rescue and isotope tracing support a context-dependent contribution of ammonia nitrogen to pyrimidines. [source: PMID:28538732 "from ammonia into pyrimidines"] ([link](https://pmc.ncbi.nlm.nih.gov/articles/PMC5472349/))
 
 The [operative Nature correction](https://www.nature.com/articles/s41586-019-1133-3) must accompany that interpretation: the reported m/z 140/79 signal "was phosphorylethanolamine, not carbamoyl phosphate" [PMID:31043737]. Carbamoyl phosphate was below the assay threshold, and the original Letter was not corrected online. The correction does not withdraw the separate pyrimidine tracing and dependency results. No measured carbamoyl-phosphate accumulation is used here.
 
@@ -148,7 +148,7 @@ For stable navigation to the previously read originals, use [PMID:18063578 DOI](
 
 ## 2026-10-12: association scope and inspectable source text
 
-The homocysteine-process judgment is now MARK_AS_OVER_ANNOTATED, superseding the earlier UNDECIDED call. The complete available Results in [PMID:20031578](https://doi.org/10.1161/CIRCGENETICS.108.829804) establish a replicated, female-specific genotype–plasma-homocysteine association. Its Discussion explicitly leaves the mechanism open [PMID:20031578 "further biological experiments are needed"]. This is positive evidence of the reported study's scope: it does not identify a CPS1-performed homocysteine reaction or pathway step. Full Methods remain unrecovered; the judgment does not assert that all possible experiments were excluded or that the association is false. The preserved IDA code is not rewritten.
+The homocysteine-process judgment is now MARK_AS_OVER_ANNOTATED, superseding the earlier UNDECIDED call. The complete available Results in [PMID:20031578](https://doi.org/10.1161/CIRCGENETICS.108.829804) establish a replicated, female-specific genotype–plasma-homocysteine association. Its Discussion explicitly leaves the mechanism open [source: PMID:20031578 "further biological experiments are needed"]. This is positive evidence of the reported study's scope: it does not identify a CPS1-performed homocysteine reaction or pathway step. Full Methods remain unrecovered; the judgment does not assert that all possible experiments were excluded or that the association is false. The preserved IDA code is not rewritten.
 
 The distinct [PMID:14718356](https://doi.org/10.1161/01.HYP.0000112424.06921.52) abstract reports real vascular challenge responses and nitric-oxide metabolite measurements. Its vasodilation and nitric-oxide-process assertions remain UNDECIDED because the performed pathway contribution is unresolved at the accessed scope. A precursor-synthesis role and an indirect genotype association are not interchangeable, and no universal genotype-association rule is applied.
 

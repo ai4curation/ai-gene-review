@@ -16,8 +16,7 @@ It transfers glucose from dolichyl-phosphate-glucose (Dol-P-Glc; NOT UDP-Glc) on
 Glc2Man9GlcNAc2-PP-dolichol intermediate to give the mature, fully assembled
 Glc3Man9GlcNAc2-PP-dolichol precursor.
 
-[file:human/ALG10/ALG10-uniprot.txt "adds the third and last glucose residue from
-dolichyl phosphate glucose"] ... "Glc(2)Man(9)GlcNAc(2)-PP-Dol to produce
+[source: file:human/ALG10/ALG10-uniprot.txt "adds the third and last glucose residue from dolichyl phosphate glucose"] ... "Glc(2)Man(9)GlcNAc(2)-PP-Dol to produce
 Glc(3)Man(9)GlcNAc(2)-PP-Dol."
 
 The mature Glc3Man9GlcNAc2 glycan is transferred en bloc by the oligosaccharyltransferase
@@ -26,8 +25,7 @@ terminal alpha-1,2-linked glucose that ALG10 adds is the key recognition determi
 efficient OST transfer, and after transfer the glucoses are trimmed by glucosidases I/II,
 feeding the calnexin/calreticulin glycoprotein quality-control cycle.
 
-UniProt FUNCTION: [file:human/ALG10/ALG10-uniprot.txt "operates in the biosynthetic
-pathway of"] dolichol-linked oligosaccharides ... "Once assembled, the oligosaccharide is
+UniProt FUNCTION: [source: file:human/ALG10/ALG10-uniprot.txt "operates in the biosynthetic pathway of"] dolichol-linked oligosaccharides ... "Once assembled, the oligosaccharide is
 transferred from the lipid to nascent proteins by oligosaccharyltransferases."
 
 Catalytic activity Rhea:RHEA:29543; PhysiologicalDirection left-to-right (RHEA:29544).
@@ -43,7 +41,7 @@ on the lumenal face of the ER (LLO glucosylation is a lumenal step). GO:0005789
 ## Family / paralog
 
 Belongs to the ALG10 glucosyltransferase family
-[file:human/ALG10/ALG10-uniprot.txt "Belongs to the ALG10 glucosyltransferase family."].
+[source: file:human/ALG10/ALG10-uniprot.txt "Belongs to the ALG10 glucosyltransferase family."].
 Human has a paralog ALG10B (ALG10-B). ALG10 has additionally been reported to modulate the
 Kv1.1 (KCNA1) voltage-gated potassium channel (not part of the LLO/N-glycosylation core
 function; not annotated in this GOA snapshot).

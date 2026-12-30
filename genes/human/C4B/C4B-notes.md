@@ -9,16 +9,16 @@ second batch of gene reviews for the `complement_activation` module.
 
 C4B is one of the two isotypes of complement C4. Cleavage by C1s, MASP-2 or granzyme K exposes an
 internal thioester
-[PMID:8538770 "Proteolytic activation of these proteins results in a conformational change, and an internal thioester is exposed which reacts with amino or hydroxyl groups on the target surface to form amide or ester bonds, or is hydrolysed."],
+[source: PMID:8538770 "Proteolytic activation of these proteins results in a conformational change, and an internal thioester is exposed which reacts with amino or hydroxyl groups on the target surface to form amide or ester bonds, or is hydrolysed."],
 and the isotype decides the chemistry: C4B uses a two-step mechanism through His1106 and forms
 ester bonds with carbohydrate, where C4A forms amide bonds with protein antigens
-[file:human/C4B/C4B-uniprot.txt "Complement C4b-B isotype catalyzes the transacylation of the thioester carbonyl group to form ester bonds with carbohydrate antigens, while C4b-A isotype is responsible for effective binding to form amide bonds with immune aggregates or protein antigens"].
+[source: file:human/C4B/C4B-uniprot.txt "Complement C4b-B isotype catalyzes the transacylation of the thioester carbonyl group to form ester bonds with carbohydrate antigens, while C4b-A isotype is responsible for effective binding to form amide bonds with immune aggregates or protein antigens"].
 One residue accounts for most of it
-[PMID:2395880 "the single substitution of aspartic acid for histidine at position 1106 largely accounted for the change in functional activity and nature of the chemical bond formed (ester vs. amide)"],
+[source: PMID:2395880 "the single substitution of aspartic acid for histidine at position 1106 largely accounted for the change in functional activity and nature of the chemical bond formed (ester vs. amide)"],
 and the isotype difference is measurable in haemolysis
-[PMID:2395880 "The C4B isotype of the fourth component of human complement (C4) displays 3- to 4-fold greater hemolytic activity than does its other isotype C4A."].
+[source: PMID:2395880 "The C4B isotype of the fourth component of human complement (C4) displays 3- to 4-fold greater hemolytic activity than does its other isotype C4A."].
 Attached C4b opsonises the surface and recruits C2
-[file:human/C4B/C4B-uniprot.txt "It then recruits the serine protease complement C2b to form the C3 and C5 convertases, which cleave and activate C3 and C5, respectively, the next components of the complement pathways"].
+[source: file:human/C4B/C4B-uniprot.txt "It then recruits the serine protease complement C2b to form the C3 and C5 convertases, which cleave and activate C3 and C5, respectively, the next components of the complement pathways"].
 
 ## Decisions worth flagging
 
@@ -46,7 +46,7 @@ specificity is real and is what distinguishes the isotype, so the row is retaine
 removed, and whether GO:0030246 is the right term is raised as a suggested question.
 
 **`GO:0006954` inflammatory response is marked over-annotated** on UniProt's own caution
-[file:human/C4B/C4B-uniprot.txt "Was reported to act as a mediator of local inflammatory process; however these effects were probably due to contamination with C3a and/C5a anaphylatoxins in biological assays."],
+[source: file:human/C4B/C4B-uniprot.txt "Was reported to act as a mediator of local inflammatory process; however these effects were probably due to contamination with C3a and/C5a anaphylatoxins in biological assays."],
 and `GO:0032490` detection of a molecule of bacterial origin likewise: C4b ends up on bacteria but
 does not detect them, and the deposition result is kept through the opsonization and
 symbiont-cell-surface rows.

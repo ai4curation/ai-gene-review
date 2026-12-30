@@ -27,26 +27,19 @@ cached in `publications/` and the curated UniProt entry.
 
 ### Experimentally established in human (this species)
 - SCF membership and substrate-adaptor activity: the F-box is needed for SKP1-CUL1 assembly and
-  for substrate ubiquitination; the Kelch domain binds substrates [PMID:21127074 "JFK
-  destabilizes p53 through the assembly of a Skp1-Cul1-F-box complex"; PMID:36129980 "The FBXO42
-  F-box domain, which links FBXO42 to other components in the SCF complex, was required for RBPJ
-  polyubiquitination"].
+  for substrate ubiquitination; the Kelch domain binds substrates [source: PMID:21127074 "JFK destabilizes p53 through the assembly of a Skp1-Cul1-F-box complex"] [source: PMID:36129980 "The FBXO42 F-box domain, which links FBXO42 to other components in the SCF complex, was required for RBPJ polyubiquitination"].
 - p53: recognised after CSN-associated kinase phosphorylation, then ubiquitinated and degraded.
   JFK/FBXO42 is itself a p53 target gene, which forms a feedback loop (PMID:19509332,
   PMID:21127074). PMID:19509332 has a 2025 erratum that I could not read.
 - PP2Ac: degraded by SCF(FBXO42) when CCDC6 presents it. Shown by cryo-EM, in vitro
   ubiquitination with purified components, and a half-life that rises from about 36 h to about
-  60 h on depletion [PMID:41986709 "Under normal conditions in HOP-62 cells, the PP2Ac half-life
-  is approximately 36 h; FBXO42 depletion extends the PP2Ac half-life to nearly 60 h"]. The
+  60 h on depletion [source: PMID:41986709 "Under normal conditions in HOP-62 cells, the PP2Ac half-life is approximately 36 h; FBXO42 depletion extends the PP2Ac half-life to nearly 60 h"]. The
   methylated C-terminal tail of PP2Ac binds in the pore of the Kelch domain; W192 and G284 make
   contact with it.
 - RBPJ: K63-linked, non-degradative ubiquitination at K175, which promotes chromatin binding and
-  Notch target activation [PMID:36129980 "K175 ubiquitination did not affect the turnover rate
-  of RBPJ, indicating that it does not mediate RBPJ proteolytic degradation"].
+  Notch target activation [source: PMID:36129980 "K175 ubiquitination did not affect the turnover rate of RBPJ, indicating that it does not mediate RBPJ proteolytic degradation"].
 - PP4: FBXO42 ubiquitinates PP4C, PP4R2, PP4R3A and PP4R3B. The chains are mostly
-  non-degradative and prefer K33 linkage, and they restrain PP4 activity [PMID:41484364
-  "However, the finding supports the idea that FBXO42 catalyses non-degradative ubiquitin
-  chains."]. **Discrepancy:** the UniProt FUNCTION text says FBXO42 mediates "'Lys-48'-linked
+  non-degradative and prefer K33 linkage, and they restrain PP4 activity [source: PMID:41484364 "However, the finding supports the idea that FBXO42 catalyses non-degradative ubiquitin chains."]. **Discrepancy:** the UniProt FUNCTION text says FBXO42 mediates "'Lys-48'-linked
   polyubiquitination and proteasomal degradation of components of the PP4 phosphatase complex"
   and cites this paper, but the paper reports unchanged half-lives and non-degradative
   ubiquitination. Consider reporting this to UniProt.

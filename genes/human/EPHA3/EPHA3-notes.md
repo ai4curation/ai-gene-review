@@ -16,28 +16,22 @@ hand:
 
 ## Ligand class
 
-- Ephrin-A5 is the preferred high-affinity ligand [PMID:9195962 "Our results indicate that
-  AL1/LERK7 is the preferred high-affinity ligand for HEK, forming a stable 1:1 complex with a
-  dissociation constant of 12 nM"]. Ephrin-A5 clustering activates EPHA3 kinase and
-  CrkII/RhoA-driven de-adhesion [PMID:11870224 "ephrin-A5-mediated receptor clustering and EphA3
-  tyrosine kinase activity are essential for this response"].
+- Ephrin-A5 is the preferred high-affinity ligand [source: PMID:9195962 "Our results indicate that AL1/LERK7 is the preferred high-affinity ligand for HEK, forming a stable 1:1 complex with a dissociation constant of 12 nM"]. Ephrin-A5 clustering activates EPHA3 kinase and
+  CrkII/RhoA-driven de-adhesion [source: PMID:11870224 "ephrin-A5-mediated receptor clustering and EphA3 tyrosine kinase activity are essential for this response"].
 - GO:0005004 IDA (PMID:11870224) is ACCEPTED.
 - GO:0005005 transmembrane-ephrin receptor activity IBA: PAINT node PTN000699977 (Bilateria),
   seeds mouse Epha4, mouse Ephb2, EPHB1, EPHA10, all paralogs. EPHA3 is inside the seed clade, but
   that clade is the vertebrate duplication covering all EphA and EphB receptors. The only
-  ephrin-B evidence for EPHA3 is binding of ephrin-B3 in lung cancer cells [PMID:27533087 "We
-  demonstrate that Ephrin B3 directly binds the EphAs EphA2, EphA3, EphA4, and EphA5"], without
+  ephrin-B evidence for EPHA3 is binding of ephrin-B3 in lung cancer cells [source: PMID:27533087 "We demonstrate that Ephrin B3 directly binds the EphAs EphA2, EphA3, EphA4, and EphA5"], without
   shown ephrin-B-driven EPHA3 forward signalling. MARK_AS_OVER_ANNOTATED.
 - The ARUK-UCL IPI row with ephrin-B3 (PMID:11519828) is UNDECIDED for the same reason.
 
 ## Wrong gene product: PMID:11877430 (Etk/BMX)
 
-- The abstract defines the kinase studied as Etk/BMX [PMID:11877430 "Etk/BMX tyrosine kinase is
-  involved in regulation of various cellular processes including proliferation, differentiation,
-  motility, and apoptosis"]. EPHA3 carries the legacy synonyms ETK and ETK1 (UniProt GN line:
+- The abstract defines the kinase studied as Etk/BMX [source: PMID:11877430 "Etk/BMX tyrosine kinase is involved in regulation of various cellular processes including proliferation, differentiation, motility, and apoptosis"]. EPHA3 carries the legacy synonyms ETK and ETK1 (UniProt GN line:
   "Synonyms=ETK, ETK1, HEK, TYRO4"; DE: "Tyrosine-protein kinase receptor ETK1"), and ETK is the exact
   name in the paper title. Independently of the alias, the abstract says Etk binds RUFY1 through its
-  SH3 and SH2 domains [PMID:11877430 "Etk interacts with RUFY1 through its SH3 and SH2 domains"];
+  SH3 and SH2 domains [source: PMID:11877430 "Etk interacts with RUFY1 through its SH3 and SH2 domains"];
   EPHA3 has neither (UniProt domains: Eph LBD, two fibronectin type-III, protein kinase, SAM).
 - QuickGO by reference: the five rows from this paper sit on EPHA3 (P29320) and the reciprocal
   RUFY1/RUFY2 rows carry P29320 in With/From; BMX (P51813) has none.

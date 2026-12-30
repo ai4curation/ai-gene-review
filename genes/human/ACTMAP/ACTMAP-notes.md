@@ -16,9 +16,9 @@ N-terminal maturation. The initiator methionine of cytoplasmic actin is *not* re
 co-translationally by methionine aminopeptidase; it is Nt-acetylated and then excised, as a whole
 Nα-acetyl-methionine, by ACTMAP:
 
-- [PMID:36173861 "Protein synthesis generally starts with a methionine that is removed during translation. However, cytoplasmic actin defies this rule because its synthesis involves noncanonical excision of the acetylated methionine by an unidentified enzyme after translation."]
-- [PMID:36173861 "Here, we identified C19orf54, named ACTMAP (actin maturation protease), as this enzyme."]
-- [PMID:42159598 "ACTMAP is a ∼45 kDa cytosolic protein identified in a haploid genetic screen to function as a protease that post-translationally cleaves the N-terminally acetylated methionine from β- and γ-actin, which are then reacetylated by N-acetyltransferase NAA80 to generate mature actins."]
+- [source: PMID:36173861 "Protein synthesis generally starts with a methionine that is removed during translation. However, cytoplasmic actin defies this rule because its synthesis involves noncanonical excision of the acetylated methionine by an unidentified enzyme after translation."]
+- [source: PMID:36173861 "Here, we identified C19orf54, named ACTMAP (actin maturation protease), as this enzyme."]
+- [source: PMID:42159598 "ACTMAP is a ∼45 kDa cytosolic protein identified in a haploid genetic screen to function as a protease that post-translationally cleaves the N-terminally acetylated methionine from β- and γ-actin, which are then reacetylated by N-acetyltransferase NAA80 to generate mature actins."]
   (The "∼45 kDa" is an apparent mass; UniProt computes **37,779 Da** for the 351-residue canonical
   form, so the review quotes this sentence only from "protein identified in a haploid genetic
   screen…" onward and does not import the mass figure.)
@@ -30,27 +30,27 @@ Met *is* removed canonically and ACTMAP then removes the acetylated Cys.
 UniProt records four Rhea reactions for this, all of which release a **substituted** amino acid,
 not a free one:
 
-- [file:human/ACTMAP/ACTMAP-uniprot.txt "Reaction=N-terminal N(alpha)-acetyl-L-methionyl-L-aspartyl-[protein] +"] → `N-acetyl-L-methionine` (Rhea:74571)
+- [source: file:human/ACTMAP/ACTMAP-uniprot.txt "Reaction=N-terminal N(alpha)-acetyl-L-methionyl-L-aspartyl-[protein] +"] → `N-acetyl-L-methionine` (Rhea:74571)
 - plus the Glu2 variant (Rhea:74575), and the acetyl-Cys/Asp and acetyl-Cys/Glu variants (Rhea:74579, 74583) for muscle α-actins.
 
 UniProt's own EC assignment is deliberately unspecific:
-[file:human/ACTMAP/ACTMAP-uniprot.txt "EC=3.4.11.- {ECO:0000269|PubMed:36173861}"] — i.e. **not**
+[source: file:human/ACTMAP/ACTMAP-uniprot.txt "EC=3.4.11.- {ECO:0000269|PubMed:36173861}"] — i.e. **not**
 EC 3.4.11.18.
 
 ## 2. The activity claim rests on a tested catalytic residue, not on a domain name
 
-- UniProt annotates a `REGION 124..244` [file:human/ACTMAP/ACTMAP-uniprot.txt "/note=\"Peptidase C39-like\""] and `ACT_SITE 132`.
-- The residue was tested: [file:human/ACTMAP/ACTMAP-uniprot.txt "C->A: Catalytically inactive, disrupts N-terminal"] cleavage of immature actin (`ECO:0000269|PubMed:36173861`).
+- UniProt annotates a `REGION 124..244` [source: file:human/ACTMAP/ACTMAP-uniprot.txt "/note= ... Peptidase C39-like"] and `ACT_SITE 132`.
+- The residue was tested: [source: file:human/ACTMAP/ACTMAP-uniprot.txt "C->A: Catalytically inactive, disrupts N-terminal"] cleavage of immature actin (`ECO:0000269|PubMed:36173861`).
 - Independently re-tested four years later with covalent chemistry:
-  [PMID:42159598 "AlphaFold predictions revealed that ACTMAP has structural similarity to bacterial cysteine proteases with C132 representing the catalytic nucleophile."]
-  [PMID:42159598 "we confirmed the stereoselective reactivity of WX-02-570 with recombinant WT-ACTMAP, but not a C132A mutant, both in HEK293T cells and in cell lysates by gel-ABPP"]
+  [source: PMID:42159598 "AlphaFold predictions revealed that ACTMAP has structural similarity to bacterial cysteine proteases with C132 representing the catalytic nucleophile."]
+  [source: PMID:42159598 "we confirmed the stereoselective reactivity of WX-02-570 with recombinant WT-ACTMAP, but not a C132A mutant, both in HEK293T cells and in cell lysates by gel-ABPP"]
   with the specificity control that other cysteines are not the reactive site:
-  [PMID:42159598 "Other representative cysteine mutants of ACTMAP (C119A and C271A) retained reactivity with WX-02-570"]
+  [source: PMID:42159598 "Other representative cysteine mutants of ACTMAP (C119A and C271A) retained reactivity with WX-02-570"]
   and an orthogonal thermal-stability readout:
-  [PMID:42159598 "in the thermal stability of WT-, but not C132A-ACTMAP (Figure S6D,E), further supporting that tryptoline butynamides react with the cysteine nucleophile of ACTMAP."]
+  [source: PMID:42159598 "in the thermal stability of WT-, but not C132A-ACTMAP (Figure S6D,E), further supporting that tryptoline butynamides react with the cysteine nucleophile of ACTMAP."]
 - Chemical inhibition reproduces the genetic phenotype in human cells:
-  [PMID:42159598 "which produced a concentration-dependent increase in immature β-actin"] after
-  [PMID:42159598 "genetic disruption of ACTMAP by CRISPR/Cas9 gene editing resulted in substantial accumulation of immature actin"].
+  [source: PMID:42159598 "which produced a concentration-dependent increase in immature β-actin"] after
+  [source: PMID:42159598 "genetic disruption of ACTMAP by CRISPR/Cas9 gene editing resulted in substantial accumulation of immature actin"].
 
 Conclusion: the protease call is **not** domain-name-derived. It is a mutated-residue call
 supported twice by independent labs and methods. `GO:0070005 cysteine-type aminopeptidase
@@ -161,21 +161,21 @@ cells. Profilin appears nowhere in the IntAct set.
 
 GO has imported none of this, which is the right call. The **profilin** interaction, by contrast, is
 from the primary paper and is well supported:
-[file:human/ACTMAP/ACTMAP-uniprot.txt "Interacts (via N-terminus) with PFN2 isoforms IIa and IIb; the"]
-… [file:human/ACTMAP/ACTMAP-uniprot.txt "interactions may facilitate efficient cleavage of the acetylated N-"]terminus of
-immature actin, and [file:human/ACTMAP/ACTMAP-uniprot.txt "Interacts with PFN1"]; the binding
-surface is mapped to [file:human/ACTMAP/ACTMAP-uniprot.txt "The N-terminal proline-rich disordered region contributes to"]
+[source: file:human/ACTMAP/ACTMAP-uniprot.txt "Interacts (via N-terminus) with PFN2 isoforms IIa and IIb; the"]
+… [source: file:human/ACTMAP/ACTMAP-uniprot.txt "interactions may facilitate efficient cleavage of the acetylated N-"]terminus of
+immature actin, and [source: file:human/ACTMAP/ACTMAP-uniprot.txt "Interacts with PFN1"]; the binding
+surface is mapped to [source: file:human/ACTMAP/ACTMAP-uniprot.txt "The N-terminal proline-rich disordered region contributes to"]
 the interaction with PFN2. Corroborated independently:
-[PMID:42159598 "These IP-MS experiments also revealed stereoselective reductions in the enrichment of established ACTMAP-interacting proteins, such as profilin 1 and 2 (PFN1/2)"].
+[source: PMID:42159598 "These IP-MS experiments also revealed stereoselective reductions in the enrichment of established ACTMAP-interacting proteins, such as profilin 1 and 2 (PFN1/2)"].
 `GO:0005522 profilin binding` exists and is informative, and GOA has no interaction annotation at
 all — so this is a concrete, fillable gap. Note the caveat: the "may facilitate efficient cleavage"
 mechanism is UniProt's hypothesis, so annotate the *binding*, not a substrate-delivery function.
 
 ## 7. Mouse phenotype, and the MGI gap
 
-[PMID:36173861 "Its ablation resulted in viable mice in which the cytoskeleton was composed of immature actin molecules across all tissues."]
-[PMID:36173861 "However, in skeletal muscle, the lengths of sarcomeric actin filaments were shorter, muscle function was decreased, and centralized nuclei, a common hallmark of myopathies, progressively accumulated."]
-[PMID:36173861 "Thus, ACTMAP encodes the missing factor required for the synthesis of mature actin and regulates specific actin-dependent traits in vivo."]
+[source: PMID:36173861 "Its ablation resulted in viable mice in which the cytoskeleton was composed of immature actin molecules across all tissues."]
+[source: PMID:36173861 "However, in skeletal muscle, the lengths of sarcomeric actin filaments were shorter, muscle function was decreased, and centralized nuclei, a common hallmark of myopathies, progressively accumulated."]
+[source: PMID:36173861 "Thus, ACTMAP encodes the missing factor required for the synthesis of mature actin and regulates specific actin-dependent traits in vivo."]
 
 Despite that knockout being in the same paper, MGI still carries root `ND` (no data) annotations for
 mouse Actmap in all three aspects (`GO:0003674`, `GO:0008150`, `GO:0005575`, `GO_REF:0000015`). The
@@ -218,8 +218,8 @@ already set one step downstream: **NAA80 carries `GO:0030047` by IDA from three 
 (`PMID:29581253`, `PMID:29581307`, `PMID:30028079`; verified via QuickGO for `Q93015`), alongside
 `GO:0017190` and `GO:0018002` for the N-terminal Asp/Glu acetylation it performs. Human evidence for
 ACTMAP is loss-of-function and directly quotable, hence **IMP**:
-[PMID:42159598 "genetic disruption of ACTMAP by CRISPR/Cas9 gene editing resulted in substantial accumulation of immature actin as measured by Western blotting with an antibody recognizing the N-terminus of β-actin"]
-and [PMID:42159598 "which produced a concentration-dependent increase in immature β-actin"] on
+[source: PMID:42159598 "genetic disruption of ACTMAP by CRISPR/Cas9 gene editing resulted in substantial accumulation of immature actin as measured by Western blotting with an antibody recognizing the N-terminus of β-actin"]
+and [source: PMID:42159598 "which produced a concentration-dependent increase in immature β-actin"] on
 covalent Cys132 engagement.
 
 **Withdrawn after review (see §14).** Two objections, and the second is decisive:

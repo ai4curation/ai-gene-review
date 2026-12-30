@@ -16,7 +16,7 @@ Genuine native refresh has reconciled the 197 original rows, 196 parser keys, bo
 
 ## 2026-11-04 — primary evidence made explicit
 
-GATA3 couples sequence recognition to transcriptional output: the original source reports that it [PMID:2017177 "can activate transcription through a tissue-specific GATA-binding site"]. Nucleosome engagement is separately measured by the human zinc-finger fragment, which [PMID:32811816 "specifically binds the 5′-GAT-3′ sequences within the model nucleosome"]. This supports direct chromatin recognition without assigning GATA3 the ATP-dependent remodeling chemistry of CHD4 or assuming that every binding event opens chromatin.
+GATA3 couples sequence recognition to transcriptional output: the original source reports that it [source: PMID:2017177 "can activate transcription through a tissue-specific GATA-binding site"]. Nucleosome engagement is separately measured by the human zinc-finger fragment, which [source: PMID:32811816 "specifically binds the 5′-GAT-3′ sequences within the model nucleosome"]. This supports direct chromatin recognition without assigning GATA3 the ATP-dependent remodeling chemistry of CHD4 or assuming that every binding event opens chromatin.
 
 The [selected external evidence](GATA3-external-evidence.md) now exposes the original interaction-table target cells, SELEX construct and model locators, and the ECM1/GATA3 experimental distinction. These primary observations preserve positive GATA3 interactions and regulatory functions while separating them from unsupported receptor-binding, viral-stimulus or gonadal claims. The IL-2-receptor row contains the short exact cached abstract anchor; the source-defect entries request the relevant upstream checks without inventing a corrected accession or term.
 

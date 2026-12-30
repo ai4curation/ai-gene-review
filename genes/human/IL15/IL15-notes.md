@@ -12,8 +12,7 @@
 - Two GO:0005768 endosome rows, both TAS: Reactome R-HSA-8983335 and PMID:10851076 (PINC).
   No stage rows.
 - Reactome's event summary repeats the abstract of Dubois et al. 2002 (fetched as
-  PMID:12433361, abstract only; the summary dates it 2000): [PMID:12433361 "The formation of
-  IL-15/IL-15Ralpha complexes on cell surfaces induces a trans-endosomal recycling of IL-15"].
+  PMID:12433361, abstract only; the summary dates it 2000): [source: PMID:12433361 "The formation of IL-15/IL-15Ralpha complexes on cell surfaces induces a trans-endosomal recycling of IL-15"].
   PMID:10851076 (abstract only) sees IL15 in early endosomes of CD34+ progenitors by confocal
   microscopy, with no marker named.
 - Verdict: both rows ACCEPT to KEEP_AS_NON_CORE. The root holds on two independent lines, but

@@ -11,12 +11,12 @@
 ATP7B is a P1B-type copper-transporting ATPase predominantly expressed in liver hepatocytes. Its two main physiological roles are:
 
 1. **Copper incorporation into ceruloplasmin** at the TGN [PMID:12763797; quoted from the paper, not in our copy: copper is incorporated into various cuproenzymes such as ceruloplasmin in hepatocytes (mediated by ATP7B)]
-2. **Biliary copper excretion** via vesicular sequestration and exocytosis [PMID:16472602 "the primary mechanism of biliary copper excretion involves ATP7B-mediated vesicular sequestration of copper rather than direct copper translocation across the canalicular membrane"]
+2. **Biliary copper excretion** via vesicular sequestration and exocytosis [source: PMID:16472602 "the primary mechanism of biliary copper excretion involves ATP7B-mediated vesicular sequestration of copper rather than direct copper translocation across the canalicular membrane"]
 
 ## Key Structural Features
 
-- Six N-terminal heavy metal-associated (HMA) domains, each with a GMXCXXC copper-binding motif [PMID:14709553 "six soluble N-terminal metal-binding domains containing a conserved CXXC metal-binding motif"]
-- Eight transmembrane domains with a conserved CPC (Cys-Pro-Cys) motif essential for copper transport [PMID:9837819 "Mutation of the CPC motif resulted in a nonfunctional protein, which demonstrates that this motif is essential for copper transport by ATP7B"]
+- Six N-terminal heavy metal-associated (HMA) domains, each with a GMXCXXC copper-binding motif [source: PMID:14709553 "six soluble N-terminal metal-binding domains containing a conserved CXXC metal-binding motif"]
+- Eight transmembrane domains with a conserved CPC (Cys-Pro-Cys) motif essential for copper transport [source: PMID:9837819 "Mutation of the CPC motif resulted in a nonfunctional protein, which demonstrates that this motif is essential for copper transport by ATP7B"]
 - Nucleotide-binding (N) domain, phosphorylation domain (DKTGTIT), phosphatase domain (TGE) [PMID:16567646]
 - Can bind ~5.5 copper atoms per molecule [UniProt, PMID:20032459]
 
@@ -24,7 +24,7 @@ ATP7B is a P1B-type copper-transporting ATPase predominantly expressed in liver 
 
 ATP7B undergoes copper-responsive subcellular trafficking:
 - **Low copper:** Resides at the TGN [source: PMID:16939419 "(ATP7B) is a copper-translocating P-type ATPase that mediates the excretion of excess copper from hepatocytes into bile. Excess copper causes the protein to traffic from the TGN (trans-Golgi network) to subapical vesicles."]
-- **High copper:** Redistributes to cytoplasmic/pericanalicular vesicles [PMID:16472602 "elevated copper levels stimulated trafficking of ATP7B to pericanalicular vesicles and not to the canalicular membrane"]
+- **High copper:** Redistributes to cytoplasmic/pericanalicular vesicles [source: PMID:16472602 "elevated copper levels stimulated trafficking of ATP7B to pericanalicular vesicles and not to the canalicular membrane"]
 - **Copper removal:** Returns to TGN [UniProt CC, PMID:10942420]
 - Trafficking is coupled to catalytic cycle: acyl-phosphorylation required for anterograde trafficking, dephosphorylation for TGN retrieval [PMID:16939419]
 
@@ -32,7 +32,7 @@ ATP7B undergoes copper-responsive subcellular trafficking:
 
 There is a genuine controversy about the steady-state localization of ATP7B:
 - **TGN model (majority view):** Most studies report TGN localization at basal copper, with copper-induced trafficking to vesicles [PMID:9837819, PMID:16472602, PMID:16939419, PMID:17919502]
-- **Late endosome model (Harada group):** Harada et al. consistently report late endosome localization with Rab7 and NPC1 co-localization, arguing ATP7B is NOT a Golgi resident [PMID:15681833 "ATP7B is a late endosome-associated membrane protein...not a Golgi resident protein"]
+- **Late endosome model (Harada group):** Harada et al. consistently report late endosome localization with Rab7 and NPC1 co-localization, arguing ATP7B is NOT a Golgi resident [source: PMID:15681833 "ATP7B is a late endosome-associated membrane protein...not a Golgi resident protein"]
 - **Resolution:** The late endosome data may represent a post-Golgi compartment that ATP7B traffics through. The TGN model is more widely accepted and consistent with ceruloplasmin biosynthesis role.
 
 ## Important: ATP7B is NOT a Plasma Membrane Transporter
@@ -75,23 +75,12 @@ Falcon deep research was added as `ATP7B-deep-research-falcon.md` and supports
 the same core curation model: ATP7B is a P1B-type ATP-dependent Cu(I) transporter
 whose central biology is copper export into the TGN and copper-induced
 vesicular/pericanalicular trafficking for detoxification and biliary excretion
-[file:human/ATP7B/ATP7B-deep-research-falcon.md "ATP7B encodes the Wilson disease
-copper transporter, a **P1B-type (P-type) Cu(I)-transporting ATPase** whose
-well-supported GO-relevant biology centers on: (i) **ATP-driven Cu(I) export from
-the cytosol into the trans-Golgi network (TGN) lumen** for metallation of secretory
-cuproproteins, and (ii) **copper-induced trafficking** to post-Golgi
-vesicles/pericanalicular compartments to enable **cellular copper detoxification
-and biliary copper excretion** in hepatocytes."].
+[source: file:human/ATP7B/ATP7B-deep-research-falcon.md "ATP7B encodes the Wilson disease copper transporter, a **P1B-type (P-type) Cu(I)-transporting ATPase** whose well-supported GO-relevant biology centers on: (i) **ATP-driven Cu(I) export from the cytosol into the trans-Golgi network (TGN) lumen** for metallation of secretory cuproproteins, and (ii) **copper-induced trafficking** to post-Golgi vesicles/pericanalicular compartments to enable **cellular copper detoxification and biliary copper excretion** in hepatocytes."].
 
 The Falcon report also reinforces the key caveats already captured in the YAML:
-ATP7B is not a copper importer [file:human/ATP7B/ATP7B-deep-research-falcon.md
-"The supported directionality is **export from cytosol into TGN/vesicle lumen and
-ultimately bile**, not import into cytosol."] and constitutive plasma membrane
+ATP7B is not a copper importer [source: file:human/ATP7B/ATP7B-deep-research-falcon.md "The supported directionality is **export from cytosol into TGN/vesicle lumen and ultimately bile**, not import into cytosol."] and constitutive plasma membrane
 annotation should be avoided in favor of condition-dependent TGN-to-vesicle or
-apical/canalicular-associated trafficking [file:human/ATP7B/ATP7B-deep-research-falcon.md
-"A cautious annotation should emphasize **copper-induced apical/canalicular-associated
-trafficking** and/or “TGN → pericanalicular vesicles” rather than constitutive
-“plasma membrane.”"].
+apical/canalicular-associated trafficking [source: file:human/ATP7B/ATP7B-deep-research-falcon.md "A cautious annotation should emphasize **copper-induced apical/canalicular-associated trafficking** and/or ... TGN → pericanalicular vesicles ... rather than constitutive ... plasma membrane."].
 
 
 ---
@@ -238,7 +227,7 @@ The independently reviewed source-restoration proposal above is now applied loca
 ## 2026-10-24 ORGANELLES batch 2 (mitochondrion rows)
 
 - Rows: GO:0005739 IEA (GO_REF:0000044, SL-0173) KEEP_AS_NON_CORE; GO:0005739 HTP (PMID:34800366, MitoCoP) UNDECIDED. No sub-compartment rows exist. Actions unchanged; reasons extended to record the check.
-- IEA: SL-0173 is the UniProt location of the processed WND/140 kDa chain [file:human/ATP7B/ATP7B-uniprot.txt "[WND/140 kDa]: Mitochondrion"], which rests on PMID:9600907 [PMID:9600907 "The mitochondrial location for the 140-kDa WND product was confirmed by membrane fractionation and by analysis of purified human mitochondria"]. The mapping's assumed feature is present, so the organelle claim stands for that product (non-core; the transport core is TGN/vesicular).
+- IEA: SL-0173 is the UniProt location of the processed WND/140 kDa chain [source: file:human/ATP7B/ATP7B-uniprot.txt "[WND/140 kDa]: Mitochondrion"], which rests on PMID:9600907 [source: PMID:9600907 "The mitochondrial location for the 140-kDa WND product was confirmed by membrane fractionation and by analysis of purified human mitochondria"]. The mapping's assumed feature is present, so the organelle claim stands for that product (non-core; the transport core is TGN/vesicular).
 - HTP: the cached MitoCoP text does not mention ATP7B or P35670 (grep), so the target entry and its evidence pool still cannot be verified; kept UNDECIDED as the earlier review decided. This leaves the pre-existing KEEP_AS_NON_CORE/UNDECIDED inconsistency warning on GO:0005739 (unchanged by this edit).
 - Rule 4: one line only. ATP7B has eight curated TM segments, so the 140-kDa product is presumably membrane-embedded, but no cached study did mitoplasting, protease protection or sub-mitochondrial fractionation, so neither inner nor outer membrane is supported over the other. Stays at the root; core_functions untouched.
 - Follow-up (2026-10-24, coordinator): the MitoCoP HTP row (PMID:34800366) changed UNDECIDED -> KEEP_AS_NON_CORE, deferring to the curator for the uncached supplementary call, matching the IEA row's action on GO:0005739 (same precedent as AMACR in batch 1). This clears the inconsistent-actions warning.

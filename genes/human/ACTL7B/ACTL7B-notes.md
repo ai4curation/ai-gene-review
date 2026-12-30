@@ -16,7 +16,7 @@ so the protein is detected; what is missing is *functional* characterisation of 
 protein, not detection.
 
 The gene arose with its paralogue ACTL7A in a head-to-head intronless pair
-[PMID:10373328 "Genomic analysis revealed ACTL7A and ACTL7B to be intronless genes contained on a common 8-kb HindIII fragment in a \"head-to-head\" orientation."],
+[source: PMID:10373328 "Genomic analysis revealed ACTL7A and ACTL7B to be intronless genes contained on a common 8-kb HindIII fragment in a ... head-to-head ... orientation."],
 and the paralogues differ in expression: ACTL7B "was detected only in the testis and, to a
 lesser extent, in the prostate." whereas "ACTL7A is expressed in a wide variety of adult tissues"
 [PMID:10373328]. In mouse the two proteins were originally described as T-ACTIN 1
@@ -82,8 +82,7 @@ in ACTL7B (65%), versus 90–100% for conventional actins, 85% for Arp2, 70% for
 35–50% for the nuclear ARPs. ACTL7B keeps the P-loop core (S14→S58, K18→K62), the catalytic
 Gln137 (→Q181), the 156/158/159 glycine-rich loop, K213 and K336; it loses G15→Q59 (bulk
 introduced into P-loop 1), D157→H201, R210→E253 (charge reversal), T303→C345 and Y306→L348
-[file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md
-"Per-position nucleotide contacts in ACTL7B (8A2S numbering -> ACTL7B): G13->G57, S14->S58, G15->Q59, L16->Y60, K18->K62, Q137->Q181"].
+[source: file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md "Per-position nucleotide contacts in ACTL7B (8A2S numbering -> ACTL7B): G13->G57, S14->S58, G15->Q59, L16->Y60, K18->K62, Q137->Q181"].
 **Conclusion: nucleotide binding is untested, and cannot be either assumed or excluded.**
 Note that GOA does *not* annotate ATP binding for ACTL7B, so nothing here needs correcting;
 this is the control that stops the review from asserting "fold without function".
@@ -91,16 +90,14 @@ this is the control that stops the review from asserting "fold without function"
 **Polymerisation interface — not conserved.** Of the 74 positions that the middle protomer
 of the 8A2S filament uses to contact its neighbours, only 26 are identical in ACTL7B and 34
 differ non-conservatively
-[file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md
-"| ACTL7B (Homo sapiens) | query (human ACTL7B) | 42.9 | 26 | 13 | 34 | 1 | 35.1 | 52.7 |"].
+[source: file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md "| ACTL7B (Homo sapiens) | query (human ACTL7B) | 42.9 | 26 | 13 | 34 | 1 | 35.1 | 52.7 |"].
 35% identity puts ACTL7B alongside Arp2 (43%
-[file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md
-"| ACTR2 (Homo sapiens) | cytoplasmic ARP (Arp2/3 complex) | 48.3 | 32 | 11 | 31 | 0 | 43.2 | 58.1 |"])
+[source: file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md "| ACTR2 (Homo sapiens) | cytoplasmic ARP (Arp2/3 complex) | 48.3 | 32 | 11 | 31 | 0 | 43.2 | 58.1 |"])
 and the nuclear ARPs (20–41%), and nowhere near any conventional actin (84–100%). The
 decisive detail is the largest contact segment, actin 38–45 — the DNase-I-binding "D-loop",
 the principal longitudinal inter-protomer contact — which is **entirely replaced**:
 `PRHQGVMV` → `RCPEAADA`, 0/8 identical, against 8/8 for ACTB
-[file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md "| 38-45 | 8 | PRHQGVMV | RCPEAADA | 0/8 | 1/8 | 8/8 |"].
+[source: file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md "| 38-45 | 8 | PRHQGVMV | RCPEAADA | 0/8 | 1/8 | 8/8 |"].
 The adjacent 60–66 segment is 1/7 and the hydrophobic-plug segment 267–270 is 1/4.
 
 So ACTL7B is an actin-*fold* protein that has lost the actin polymerisation surface. It
@@ -134,7 +131,7 @@ propagation or in the term, not in the source.
   this review: node PTN000940351 carries `GO:0005200` IBD seeded from conventional actins and
   Arp2/Arp3, and node PTN008986528 (ancestral to ACTL7B) carries `GO:0005198` IBA *plus*
   `GO:0005200` as an **IRD with `negated=true`**
-  [file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md "| PTN008986528 | GO:0005200 | F | IRD (NEGATED) | PANTHER:PTN000940351 |"].
+  [source: file:human/ACTL7B/ACTL7B-bioinformatics/RESULTS.md "| PTN008986528 | GO:0005200 | F | IRD (NEGATED) | PANTHER:PTN000940351 |"].
   PAINT curators deliberately refused to propagate "structural constituent of cytoskeleton"
   into this clade and let only the generic parent through. My structural analysis reaches the
   same verdict independently.

@@ -2,7 +2,7 @@
 
 ## Identity
 - Auxilin (auxilin-1); DnaJ homolog subfamily C member 6. 913 aa.
-- Domains: N-terminal tensin-type phosphatase (PTEN-like) domain (aa 55-222) + C2 tensin-type domain (228-366) [PTEN/C2 module]; long disordered clathrin-binding middle region; C-terminal J domain (aa 849-913) [file:human/DNAJC6/DNAJC6-uniprot.txt "DOMAIN 849..913 /note=\"J\""].
+- Domains: N-terminal tensin-type phosphatase (PTEN-like) domain (aa 55-222) + C2 tensin-type domain (228-366) [PTEN/C2 module]; long disordered clathrin-binding middle region; C-terminal J domain (aa 849-913) [source: file:human/DNAJC6/DNAJC6-uniprot.txt "DOMAIN 849..913 /note= ... J"].
 - Neuronal-specific (brain/retina enriched); cyclin-G-associated kinase GAK is the ubiquitous homolog.
 
 ## Function (UniProt FUNCTION + PMID:18489706, 20160091)

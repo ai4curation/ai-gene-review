@@ -67,10 +67,10 @@ warnings present.
 rationales hedge about which pages were inspected. Both hold:
 - `GO:0004402` histone acetyltransferase activity — its quote is verbatim in
   PMID:24036077, which **does** have full text cached
-  [PMID:24036077 "Purified CIITA retains its HAT activity"].
+  [source: PMID:24036077 "Purified CIITA retains its HAT activity"].
 - `GO:0005525` GTP binding — its quote is verbatim in PMID:10464099, which is
   abstract-only, but the paper's own title asserts the finding
-  [PMID:10464099 "GTP binding by class II transactivator: role in nuclear import."],
+  "GTP binding by class II transactivator: role in nuclear import." (PMID:10464099),
   and a cached title is checkable text for quote validation.
 
 **`CIITA-phylo.yaml` was generated** (`just phylo human CIITA`); it was absent before.

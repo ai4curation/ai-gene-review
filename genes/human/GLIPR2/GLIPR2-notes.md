@@ -19,41 +19,24 @@ it has no signal peptide and is not routed through the secretory pathway. The
 original localization study states that it "localizes to the cytosolic site of
 the endomembrane system in mammalian cells" and identifies myristoylation plus
 electrostatic/protein interactions as the basis of strong Golgi-membrane
-association [PMID:11865038, "Here we report the identification of a novel family
-member that localizes to the cytosolic site of the endomembrane system in
-mammalian cells."] [PMID:11865038, "Myristoylation, together with protein-protein
-or electrostatic interactions at physiological pH owing to the highly basic pI
-of GAPR-1 (pI 9.4) could explain the strong membrane association of GAPR-1."]
+association [source: PMID:11865038 "Here we report the identification of a novel family member that localizes to the cytosolic site of the endomembrane system in mammalian cells."] [source: PMID:11865038 "Myristoylation, together with protein-protein or electrostatic interactions at physiological pH owing to the highly basic pI of GAPR-1 (pI 9.4) could explain the strong membrane association of GAPR-1."]
 
 The protein forms homodimers in vitro and in vivo, and negatively charged lipids
-favor a dimer conformation that tethers liposomes [PMID:15123429, "Here we report
-that GAPR-1 may form dimers in vitro and in vivo, as determined by yeast
-two-hybrid screening, biochemical and biophysical assays."] [PMID:22560898, "In
-the presence of negatively charged lipids, GAPR-1 caused a rapid and stable
-tethering of liposomes."]
+favor a dimer conformation that tethers liposomes [source: PMID:15123429 "Here we report that GAPR-1 may form dimers in vitro and in vivo, as determined by yeast two-hybrid screening, biochemical and biophysical assays."] [source: PMID:22560898 "In the presence of negatively charged lipids, GAPR-1 caused a rapid and stable tethering of liposomes."]
 
 ## Core molecular function: inhibition of autophagy-initiating class III PI3K
 
 The Tat-BECN1 study identified endogenous GLIPR2 as a BECN1-binding protein and
 showed that knockdown increases autophagic flux. It further proposed that
-Golgi-bound GLIPR2 tethers inactive BECN1 at the Golgi [PMID:23364696, "Taken
-together, our data indicate that GAPR-1 is a beclin 1-interacting protein that
-negatively regulates autophagy."] [PMID:23364696, "Thus, GAPR-1 may function to
-tether beclin 1 in the Golgi apparatus (where it is inactive in autophagy), and
-the Tat–beclin 1 peptide may promote the release of beclin 1 from the Golgi,
-resulting in enhanced early autophagosome formation."]
+Golgi-bound GLIPR2 tethers inactive BECN1 at the Golgi [source: PMID:23364696 "Taken together, our data indicate that GAPR-1 is a beclin 1-interacting protein that negatively regulates autophagy."] [source: PMID:23364696 "Thus, GAPR-1 may function to tether beclin 1 in the Golgi apparatus (where it is inactive in autophagy), and the Tat–beclin 1 peptide may promote the release of beclin 1 from the Golgi, resulting in enhanced early autophagosome formation."]
 
 The later definitive study used three independent CRISPR GLIPR2-null HeLa lines,
 wild-type rescue, multiple flux assays, purified proteins, and Glipr2-null mice.
 It showed that GLIPR2 directly binds the ATG14-containing class III
 phosphatidylinositol 3-kinase complex I (PtdIns3K-C1), lowers its membrane
 association and lipid kinase activity, and restrains basal macroautophagy
-[PMID:33222586, "GLIPR2 binds to purified PtdIns3K-C1 and inhibits its in vitro
-lipid kinase activity."] [PMID:33222586, "Thus, using four independent assays, we
-demonstrate that GLIPR2 negatively regulates autophagy in cultured cells."]
-[PMID:33222586, "Taken together, these data reveal increased autophagic flux and
-PtdIns3K-C1 activity in glipr2-/-mice, providing evidence that GLIPR2 functions
-as a negative regulator of autophagy in vivo."]
+[source: PMID:33222586 "GLIPR2 binds to purified PtdIns3K-C1 and inhibits its in vitro lipid kinase activity."] [source: PMID:33222586 "Thus, using four independent assays, we demonstrate that GLIPR2 negatively regulates autophagy in cultured cells."]
+[source: PMID:33222586 "Taken together, these data reveal increased autophagic flux and PtdIns3K-C1 activity in glipr2-/-mice, providing evidence that GLIPR2 functions as a negative regulator of autophagy in vivo."]
 
 QuickGO defines GO:0141039, phosphatidylinositol 3-kinase inhibitor activity, as
 "Binds to and decreases the activity of a phosphatidylinositol 3-kinase
@@ -64,22 +47,16 @@ biological-process term is GO:0016242, negative regulation of macroautophagy.
 
 In HK-2 human proximal-tubule cells, forced GLIPR2 expression increased
 phospho-ERK1/2, EMT markers, and migration; a non-myristoylated construct lacked
-these effects [PMID:23516513, "The GLIPR-2-transfected HK-2 cells had an increased
-level of phospho-ERK1/2."] [PMID:23516513, "However, p-ERK1/2 and EMT markers did
-not change in the non-myr GLIPR-2-transfected HK-2 cells."] A second study in
+these effects [source: PMID:23516513 "The GLIPR-2-transfected HK-2 cells had an increased level of phospho-ERK1/2."] [source: PMID:23516513 "However, p-ERK1/2 and EMT markers did not change in the non-myr GLIPR-2-transfected HK-2 cells."] A second study in
 human hepatocellular-carcinoma lines combined overexpression and knockdown and
 found that loss of GLIPR2 attenuated hypoxia-associated ERK activation, EMT,
-migration, and invasion [PMID:24204846, "These results revealed that suppression
-of GLIPR-2 expression in human HCC cells attenuated ERK1/2 activation and EMT-like
-process following by migration and invasion in response to hypoxia."] These are
+migration, and invasion [source: PMID:24204846 "These results revealed that suppression of GLIPR-2 expression in human HCC cells attenuated ERK1/2 activation and EMT-like process following by migration and invasion in response to hypoxia."] These are
 valid direct annotations but are disease/cell-culture contexts rather than the
 best definition of the protein's core biochemical function.
 
 An abstract-only study reports that IRAK1 phosphorylation of GAPR-1 promotes its
 interaction with TMED7 and enhances TLR4-induced type-I-interferon/IL10 output
-[PMID:26678074, "The phosphorylation of GAPR-1 promoted its interaction with
-TRAM-TRIF dependent inhibitor TMED7, and impaired TMED7-mediated disruption of
-the TRAM-TRIF complex to trigger IFN-β and the IL10 secretion."] This mechanism
+[source: PMID:26678074 "The phosphorylation of GAPR-1 promoted its interaction with TRAM-TRIF dependent inhibitor TMED7, and impaired TMED7-mediated disruption of the TRAM-TRIF complex to trigger IFN-β and the IL10 secretion."] This mechanism
 is relevant but the full text was unavailable, so no new GO annotation is
 proposed from it.
 
@@ -122,10 +99,7 @@ amyloid-like assemblies observed in vitro have a physiological role.
 
 Two recent yeast overexpression studies provide useful but limited context:
 human GAPR-1 forms dynamic reversible inclusions, and its known BECN1-binding
-surface suppresses co-expressed human BECN1 condensates [PMID:34298062,
-"These cytosolic inclusions are dynamic and reversible organelles that gradually
-increase during time of overexpression and decrease after promoter shut-off."]
-[PMID:36586462, "Surprisingly, co-expression of hGAPR-1-GFP and hBeclin 1-mCherry
-results in a strong reduction of hBeclin 1 condensates."] Because both proteins
+surface suppresses co-expressed human BECN1 condensates [source: PMID:34298062 "These cytosolic inclusions are dynamic and reversible organelles that gradually increase during time of overexpression and decrease after promoter shut-off."]
+[source: PMID:36586462 "Surprisingly, co-expression of hGAPR-1-GFP and hBeclin 1-mCherry results in a strong reduction of hBeclin 1 condensates."] Because both proteins
 were overexpressed in *Saccharomyces cerevisiae*, these results do not establish
 an endogenous condensate mechanism in human cells.

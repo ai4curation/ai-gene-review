@@ -10,9 +10,8 @@ primary papers already present under `publications/`. Transferred PTHR10614 IBA 
 ## Curation summary
 
 IRS4 is the smaller, membrane-associated IRS paralog. Human HEK293 evidence localizes a large IRS4 pool to the
-cytoplasmic side of the plasma membrane [PMID:9553137, "a large portion of the IRS-4 was located at the cytoplasmic
-surface of the plasma membrane"], and insulin stimulation makes IRS4 the predominant phosphotyrosine protein in those
-cells [PMID:9553137, "IRS-4 was the predominant insulin-elicited phosphotyrosine protein in these cells."]. The direct
+cytoplasmic side of the plasma membrane [source: PMID:9553137 "a large portion of the IRS-4 was located at the cytoplasmic surface of the plasma membrane"], and insulin stimulation makes IRS4 the predominant phosphotyrosine protein in those
+cells [source: PMID:9553137 "IRS-4 was the predominant insulin-elicited phosphotyrosine protein in these cells."]. The direct
 insulin-receptor-binding row is still unresolved because the cached evidence supports insulin responsiveness but not a
 direct IRS4-INSR binding assay.
 

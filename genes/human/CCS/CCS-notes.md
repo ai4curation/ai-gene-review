@@ -10,13 +10,10 @@ manual notes are the literature trail for the first CCS review.
 
 CCS is the cytosolic and mitochondrial intermembrane-space copper chaperone that
 matures SOD1. Human CCS and SOD1 directly interact in vitro and in vivo
-[PMID:9726962 "CCS and SOD1 directly interact in vitro and in vivo"], and a
+[source: PMID:9726962 "CCS and SOD1 directly interact in vitro and in vivo"], and a
 mechanistic human study of Ctr1-to-CCS-to-SOD1 copper transfer describes CCS as
 providing SOD1's catalytic copper ion and helping form the SOD1 intra-subunit
-disulfide [PMID:31292775 "Ccs proteins consist of three conserved domains that
-are essential for target recognition and copper ion delivery"; PMID:31292775
-"Unlike other copper chaperones, Ccs also plays a crucial role in the formation
-of an intra-subunit disulfide bond within Sod1"].
+disulfide [source: PMID:31292775 "Ccs proteins consist of three conserved domains that are essential for target recognition and copper ion delivery"] [source: PMID:31292775 "Unlike other copper chaperones, Ccs also plays a crucial role in the formation of an intra-subunit disulfide bond within Sod1"].
 
 CCS itself belongs to the Cu/Zn superoxide dismutase fold family but is not the
 superoxide dismutase enzyme. The local PANTHER review records a PAINT IRD at
@@ -27,9 +24,7 @@ superoxide.
 CCS has two well-supported active compartments. A Nat Commun study reports that
 human CCS1 and SOD1 localize to both cytosol and mitochondrial intermembrane
 space and that CCS import into mitochondria depends on its Cys141/Cys144/Cys227
-oxidation cycle [PMID:24026195 "both localize to the cytosol and the
-mitochondrial intermembrane space"; PMID:24026195 "CCS1 import parallels SOD1
-import that also depends on CCS1"].
+oxidation cycle [source: PMID:24026195 "both localize to the cytosol and the mitochondrial intermembrane space"] [source: PMID:24026195 "CCS1 import parallels SOD1 import that also depends on CCS1"].
 
 ## Annotation decisions
 

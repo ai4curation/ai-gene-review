@@ -18,14 +18,11 @@ human data. See `projects/MITO_INTERACTOME.md`.
 - Twin CX9C protein: CHCH domain at 31–72, Cx9C motif 1 at 34–44, Cx9C motif 2 at 54–64,
   disulfides 34↔64 and 44↔54 (UniProt Q9NYJ1, `ECO:0000305|PubMed:23676665`).
 - Twin CX9C proteins are imported into the intermembrane space by the MIA40/CHCHD4–ALR
-  disulfide relay [PMID:19703468 "which we demonstrated to be dependent for import"]. Yeast Coa4 is Cmc3 in that nomenclature.
-- Localization in yeast: IMS, associated with the inner membrane [PMID:20624914 "Coa4 is a twin
-  CX 9 C motif mitochondrial protein localized in the intermembrane space and associated with
-  the inner membrane"].
+  disulfide relay [source: PMID:19703468 "which we demonstrated to be dependent for import"]. Yeast Coa4 is Cmc3 in that nomenclature.
+- Localization in yeast: IMS, associated with the inner membrane [source: PMID:20624914 "Coa4 is a twin CX 9 C motif mitochondrial protein localized in the intermembrane space and associated with the inner membrane"].
 - **Not a copper metallochaperone.** COA4 lacks the copper-binding cysteine motif of COX17, and
   its loss gives a far milder phenotype than deletion of the bona fide chaperones
-  [PMID:35666203 "Importantly, Coa4 lacks the copper-binding cysteine motif that is found in
-  Cox17, further negating its metallochaperone role"]. This matters: do **not** annotate
+  [source: PMID:35666203 "Importantly, Coa4 lacks the copper-binding cysteine motif that is found in Cox17, further negating its metallochaperone role"]. This matters: do **not** annotate
   `copper chaperone activity` (GO:0016531) or copper binding.
 
 ## Yeast Coa4 — the prior evidence chain
@@ -44,9 +41,7 @@ Shy1 Leigh-syndrome mutant; renamed Coa4. Key phenotypes [PMID:20624914]:
 
 **ROS confound (2013).** coa4Δ respiratory growth is rescued by DTT/GSH/ascorbate *without*
 restoring CcO assembly — the growth defect is largely H₂O₂ from partially assembled CcO
-intermediates, not the assembly defect itself [PMID:23198688 "Interestingly, the presence of the
-reductants does not suppress these assembly defects and the levels of cytochrome c oxidase remain
-reduced"]. Important caveat when reading respiratory-growth rescue as evidence of restored assembly.
+intermediates, not the assembly defect itself [source: PMID:23198688 "Interestingly, the presence of the reductants does not suppress these assembly defects and the levels of cytochrome c oxidase remain reduced"]. Important caveat when reading respiratory-growth rescue as evidence of restored assembly.
 
 **Genetic placement in the copper pathway (2022).** Targeted suppressor screen [PMID:35666203]:
 - COX11 overexpression restores Cox1 abundance, CcO assembly and respiration in coa4Δ.

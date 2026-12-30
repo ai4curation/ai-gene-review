@@ -28,9 +28,9 @@ knockout). On AHI1 it is not in a proposed row — **it is in the shipped GOA**.
 `publications/PMID_21959375.md` has `full_text_available: true`. Its Methods name every
 experimental system, and **none of them is human**:
 
-- zebrafish morpholino knockdown — [PMID:21959375 "Splice (5′-CCACACTCTGAAAGGGAAAAACATT-3′) and translation (5′-GAGTCATTAGCAGCTTTGTTTTTCC-3′) blocking antisense morpholino oligonucleotides (MOs) were designed (Gene Tools, Philomath, Oregon, USA) to target zebrafish ahi1"]
-- mouse renal epithelial cells — [PMID:21959375 "Mouse inner medullary collecting duct (IMCD3) cells were cultured in DMEM/Ham’s F12 supplemented with 10% fetal calf serum (Sigma-Aldrich, UK)."]
-- siRNA directed at the **mouse** gene — [PMID:21959375 "of each of four siRNA duplexes (OnTargetPlus SMARTpool, Dharmacon) against mouse Ahi1"]
+- zebrafish morpholino knockdown — [source: PMID:21959375 "Splice (5′-CCACACTCTGAAAGGGAAAAACATT-3′) and translation (5′-GAGTCATTAGCAGCTTTGTTTTTCC-3′) blocking antisense morpholino oligonucleotides (MOs) were designed (Gene Tools, Philomath, Oregon, USA) to target zebrafish ahi1"]
+- mouse renal epithelial cells — [source: PMID:21959375 "Mouse inner medullary collecting duct (IMCD3) cells were cultured in DMEM/Ham’s F12 supplemented with 10% fetal calf serum (Sigma-Aldrich, UK)."]
+- siRNA directed at the **mouse** gene — [source: PMID:21959375 "of each of four siRNA duplexes (OnTargetPlus SMARTpool, Dharmacon) against mouse Ahi1"]
   (the full sentence contains a non-breaking space in "100 pmol", so the quotable
   fragment starts after it)
 
@@ -53,7 +53,7 @@ from one siRNA pool against mouse Ahi1.
 
 The **term is right** for human AHI1; it is the evidence code/reference pairing that is
 wrong. Independent *human* support exists in a different paper: JBTS patient dermal
-fibroblasts, [PMID:23532844 "Fibroblasts from individuals with JBTS showed an ∼50% decrease in primary cilia formation ( p < 0.005; Fig. 1 , A and B )."] with the genotypes given in
+fibroblasts, [source: PMID:23532844 "Fibroblasts from individuals with JBTS showed an ∼50% decrease in primary cilia formation ( p < 0.005; Fig. 1 , A and B )."] with the genotypes given in
 Methods. So the row should be ACCEPTed on the term and the defect reported: either
 recode to `ISS`/`ISO` with `UniProtKB:Q8K3E5` as the source, or re-reference to
 PMID:23532844 where the assay was human.
@@ -66,12 +66,12 @@ by construction — an IC is only as species-correct as the annotation it is inf
 `full_text_available: false`, so this rests on what the abstract states **explicitly**
 (the exception CLAUDE.md names). The abstract assigns a cell system to each localisation:
 
-- [PMID:18633336 "Jouberin is expressed at cell-cell junctions, primary cilia and basal"] /
-  [PMID:18633336 "body of mIMCD3 cells while a Jouberin-GFP construct localized to centrosomes in"] —
+- [source: PMID:18633336 "Jouberin is expressed at cell-cell junctions, primary cilia and basal"] /
+  [source: PMID:18633336 "body of mIMCD3 cells while a Jouberin-GFP construct localized to centrosomes in"] —
   mIMCD3 is **mouse**. Supplies `GO:0005911`, `GO:0005912`, `GO:0005929`, `GO:0036064`.
-- [PMID:18633336 "subconfluent and dividing MDCK cells. Our results suggest that Jouberin is a"] —
+- [source: PMID:18633336 "subconfluent and dividing MDCK cells. Our results suggest that Jouberin is a"] —
   MDCK is **canine**, and the protein is an overexpressed GFP fusion. Supplies `GO:0005813`.
-- [PMID:18633336 "was confirmed by exogenous and endogenous co-immunoprecipitation in HEK293"] —
+- [source: PMID:18633336 "was confirmed by exogenous and endogenous co-immunoprecipitation in HEK293"] —
   HEK293 is **human**, and the co-IP was *endogenous*. This one row is strong human evidence.
 
 I did **not** REMOVE any of these. Four of the five localisations have independent
@@ -85,9 +85,9 @@ Independent human support for the same locations:
   `Subcellular additional location: ['Primary cilium']`. This, not the MDCK experiment,
   is the human evidence for centrosome.
 - `GO:0036064 ciliary basal body` — human AHI1 constructs (V443D and R351L are human
-  numbering) localise to the basal body in [PMID:23532844 "These results showed that ∼80% of the cells expressing the wild type AHI1 (AHI1-WT) protein had AHI1 at the basal body of the primary cilium"].
+  numbering) localise to the basal body in [source: PMID:23532844 "These results showed that ∼80% of the cells expressing the wild type AHI1 (AHI1-WT) protein had AHI1 at the basal body of the primary cilium"].
 - `GO:0005911`/`GO:0005912` junctions — same paper, human constructs:
-  [PMID:23532844 "whereas more than 60% of the cells expressing AHI1-WT had AHI1 localized to the cell junctions of IMCD3 cells"].
+  [source: PMID:23532844 "whereas more than 60% of the cells expressing AHI1-WT had AHI1 localized to the cell junctions of IMCD3 cells"].
 
 ## Complex-to-subunit projection: PMID:22179047 / ComplexPortal
 
@@ -113,8 +113,8 @@ perturbed gene?) answers cleanly here: the **membership** term `GO:0036038` carr
 IDA annotations including mouse Ahi1's own (`Q8K3E5`, `GO:0036038` IDA PMID:22179047,
 assigned by both UniProt and MGI), so complex membership was measured. The **process**
 term `GO:1904491` carries none anywhere. Chih et al.'s own knockouts were of *B9d1* and
-*Tmem231*, not *Ahi1* — [PMID:22179047 "Mouse knockouts of B9D1"] …
-[PMID:22179047 "and TMEM231 have identical defects in Sonic hedgehog (Shh) signalling and"]
+*Tmem231*, not *Ahi1* — [source: PMID:22179047 "Mouse knockouts of B9D1"] …
+[source: PMID:22179047 "and TMEM231 have identical defects in Sonic hedgehog (Shh) signalling and"]
 
 So: `GO:0036038` and `GO:0035869` kept; `GO:1904491` marked over-annotated with a
 `propagation_review`.
@@ -165,7 +165,7 @@ WITH/FROM: `PANTHER:PTN002893387|ZFIN:ZDB-GENE-060803-1`. Resolving both:
 
 So the sole non-self donor is a morphant phenotype in a transient embryonic motile-cilium
 organ. Human AHI1's entire experimental record is the **primary, non-motile** cilium, and
-UniProt says so: [file:human/AHI1/AHI1-uniprot.txt "ciliogenesis, formation of primary non-motile cilium, and recruitment"].
+UniProt says so: [source: file:human/AHI1/AHI1-uniprot.txt "ciliogenesis, formation of primary non-motile cilium, and recruitment"].
 Human AHI1 already carries `GO:0060271 cilium assembly`, the parent that covers both, and
 separately carries `GO:0097730 non-motile cilium`. `GO:0044458` is a specificity claim in
 the wrong direction → MARK_AS_OVER_ANNOTATED.
@@ -272,9 +272,9 @@ Two provider traps present:
 2. **Recall failure on the single most-cited functional story about this gene.** The
    report's 31 findings never mention Wnt, β-catenin, or CTNNB1 — yet UniProt's own
    FUNCTION block ends with
-   [file:human/AHI1/AHI1-uniprot.txt "in neuronal differentiation. As a positive modulator of classical Wnt"]
+   [source: file:human/AHI1/AHI1-uniprot.txt "in neuronal differentiation. As a positive modulator of classical Wnt"]
    citing PubMed:21623382 at `ECO:0000269`, and the SUBUNIT block lists
-   [file:human/AHI1/AHI1-uniprot.txt "Interacts with CTNNB1/beta-catenin (PubMed:21623382)."]
+   [source: file:human/AHI1/AHI1-uniprot.txt "Interacts with CTNNB1/beta-catenin (PubMed:21623382)."]
    Three papers carry it (PMID:19718039, PMID:21602792, PMID:21623382) and none is in the
    affinage citation list. Consistent with the campaign's measured finding that the
    decisive paper is usually titled for something else: two of the three are titled for
@@ -299,9 +299,9 @@ asserts the experiment was done *in the annotated organism*):
   rescue). The human material is fetal MRI — imaging, not molecular.
 - Its **molecular** experiments used human AHI1 constructs carrying human JBTS mutations
   in human numbering (V443D, R723Q, H896R against a 1196-aa protein; mouse Ahi1 is 1047
-  aa), expressed in 293T: [PMID:21623382 "These disease mutations each exhibited comparable protein expression levels to wild-type Jbn in 293T cells"].
+  aa), expressed in 293T: [source: PMID:21623382 "These disease mutations each exhibited comparable protein expression levels to wild-type Jbn in 293T cells"].
 - The β-catenin co-IP and the TOPFlash assay are overexpression experiments, and the
-  reporter effect is modest: [PMID:21623382 "Overexpression of wild-type Jbn in these cells resulted in a 1.6-fold increase in reporter activity over vector control"].
+  reporter effect is modest: [source: PMID:21623382 "Overexpression of wild-type Jbn in these cells resulted in a 1.6-fold increase in reporter activity over vector control"].
 
 ## Molecular function: what has actually been measured
 
@@ -313,13 +313,13 @@ interaction modules, and neither implies a catalytic activity to withhold.
 
 Measured molecular properties, all in human cells with human protein:
 
-- **Self-association.** [PMID:23532844 "These results demonstrate that AHI1 is capable of self-association; however, the V443D mutation in AHI1 did not disrupt the self-association of AHI1 ( Fig. 14 )."]
+- **Self-association.** [source: PMID:23532844 "These results demonstrate that AHI1 is capable of self-association; however, the V443D mutation in AHI1 did not disrupt the self-association of AHI1 ( Fig. 14 )."]
   Already annotated as `GO:0042802`.
 - **Defined-stoichiometry heterocomplexes with two different partners through two
   different regions.** NPHP1 through the WD40 repeats:
-  [PMID:23532844 "AHI1-WT and NPHP1 co-migrated in two different size complexes, corresponding to molecular masses of 430 and 210 kDa, which possibly represent a heterotetramer (AHI1 2 -NPHP1 2 ) and a heterodimer (AHI1-NPHP1) ( Fig. 3 B )."]
+  [source: PMID:23532844 "AHI1-WT and NPHP1 co-migrated in two different size complexes, corresponding to molecular masses of 430 and 210 kDa, which possibly represent a heterotetramer (AHI1 2 -NPHP1 2 ) and a heterodimer (AHI1-NPHP1) ( Fig. 3 B )."]
   HAP1 through a region *between* the coiled coil and the WD40 repeats:
-  [PMID:23532844 "We determined that a smaller region of AHI1-F2, denoted as AHI1-F3 (141–434 aa), is still able to bind HAP1 ( Fig. 7 , A and G )."]
+  [source: PMID:23532844 "We determined that a smaller region of AHI1-F2, denoted as AHI1-F3 (141–434 aa), is still able to bind HAP1 ( Fig. 7 , A and G )."]
 
 This is the architecture of a scaffold, and `protein binding` says none of it. Whether it
 licenses `GO:0060090 molecular adaptor activity` / `GO:0030674 protein-macromolecule
@@ -366,7 +366,7 @@ paper's experimental reach simply does not include this gene, for either term.
 
 "AHI1 is a scaffolding protein" is asserted throughout the literature from its domain
 content alone. In PMID:19625297 it is an Introduction sentence citing somebody else's
-review — [PMID:19625297 "Given these domains, it is presumed that AHI1 acts as a scaffolding protein ( 31 )."]
+review — [source: PMID:19625297 "Given these domains, it is presumed that AHI1 acts as a scaffolding protein ( 31 )."]
 — not a result. A domain's name is not an activity, and the same applies to a domain's
 reputation.
 
@@ -374,19 +374,19 @@ The distinguishing test for adaptor activity is a **dependency with a reciprocal
 control**: partner A and partner B associate only when the adaptor is present, and
 losing B does not abolish A's binding to the adaptor. Exactly one study does this:
 
-- [PMID:35821088 "but affected the interaction between OTUD1 and Tyk2, as shown by the abolishment of the OTUD1-Tyk2 interaction upon AHI1 knockout in primary macrophages"]
-- [PMID:35821088 "However, OTUD1 deficiency did not strongly affect the AHI1-Tyk2 interaction"]
+- [source: PMID:35821088 "but affected the interaction between OTUD1 and Tyk2, as shown by the abolishment of the OTUD1-Tyk2 interaction upon AHI1 knockout in primary macrophages"]
+- [source: PMID:35821088 "However, OTUD1 deficiency did not strongly affect the AHI1-Tyk2 interaction"]
 
 The assay is in **mouse** peritoneal macrophages —
-[PMID:35821088 "g Immunoprecipitation analysis of the interaction between endogenous OTUD1 and Tyk2 in Ahi1+/+ and Ahi1"]
+[source: PMID:35821088 "g Immunoprecipitation analysis of the interaction between endogenous OTUD1 and Tyk2 in Ahi1+/+ and Ahi1"]
 — and the paper's human material (A549, patient PBMCs) supports only the binary
 interactions. Hence `GO:0030674` is proposed as **ISS**, not IDA.
 
 Two candidates were checked and rejected:
 
 1. **AHI-1/BCR-ABL/JAK2.** The interaction is genuinely human and endogenous —
-   [PMID:18936234 "We demonstrated a direct interaction between AHI-1 and BCR-ABL at endogenous levels by detection of BCR-ABL in human CML cells (K562) after IP with a human AHI-1 antibody"]
-   and [PMID:18936234 "We determined that JAK2 was associated with this protein interaction complex, as AHI-1 could be detected by an anti"]
+   [source: PMID:18936234 "We demonstrated a direct interaction between AHI-1 and BCR-ABL at endogenous levels by detection of BCR-ABL in human CML cells (K562) after IP with a human AHI-1 antibody"]
+   and [source: PMID:18936234 "We determined that JAK2 was associated with this protein interaction complex, as AHI-1 could be detected by an anti"]
    — but nothing tests whether BCR-ABL and JAK2 need AHI-1 to associate. A ternary
    complex is not an adaptor demonstration.
 2. **AHI1–RAB8A.** Stabilisation and localisation, not bridging, and measured with mouse
@@ -397,7 +397,7 @@ Two candidates were checked and rejected:
 The sharpest single sentence found in this review, and the reason UniProt's `RAB8A
 (By similarity)` coding is right:
 
-[PMID:19625297 "Since our mouse Ahi1 antibody cannot recognize human AHI1 in HEK293 cells, we used this cell line for testing whether Ahi1 and Rab8a form a complex."]
+[source: PMID:19625297 "Since our mouse Ahi1 antibody cannot recognize human AHI1 in HEK293 cells, we used this cell line for testing whether Ahi1 and Rab8a form a complex."]
 
 HEK293 is a human line, so the interaction *looks* human at a glance — but the human
 protein was deliberately invisible, and what was assayed was transfected **mouse** Ahi1
@@ -411,8 +411,8 @@ within-block discrimination is what the `GO:0008013` proposal defers to.
 Two sentences adjacent to the quotes that support `GO:0090263` qualify it, and both are
 carried into the review rather than dropped:
 
-- [PMID:19718039 "HEK293T cells transfected with this construct and Jbn alone did not show activation of the Wnt pathway, indicating that Jbn is not an activator of the pathway"]
-- the effect size is modest — [PMID:21623382 "Overexpression of wild-type Jbn in these cells resulted in a 1.6-fold increase in reporter activity over vector control"]
+- [source: PMID:19718039 "HEK293T cells transfected with this construct and Jbn alone did not show activation of the Wnt pathway, indicating that Jbn is not an activator of the pathway"]
+- the effect size is modest — [source: PMID:21623382 "Overexpression of wild-type Jbn in these cells resulted in a 1.6-fold increase in reporter activity over vector control"]
 
 So jouberin is an **amplifier of an already-initiated response**, not an initiator.
 `GO:0090263`'s definition ("increases the rate, frequency, or extent") accommodates that;
@@ -423,15 +423,15 @@ a term implying initiation would not.
 Two independently derived Ahi1-null mouse lines contradict each other on ciliogenesis,
 in the same cell type, in the same year:
 
-- [PMID:19625297 "However, there was a significant reduction in ciliated MEFs cultured from Ahi1"] (10% vs 57%)
-- [PMID:19718039 "We therefore concluded that Jbn is not necessary for proper ciliogenesis, suggesting alternative mechanisms for the defects in these mice."]
+- [source: PMID:19625297 "However, there was a significant reduction in ciliated MEFs cultured from Ahi1"] (10% vs 57%)
+- [source: PMID:19718039 "We therefore concluded that Jbn is not necessary for proper ciliogenesis, suggesting alternative mechanisms for the defects in these mice."]
 - and the same group again in cerebellar granule neurons —
-  [PMID:21623382 "CGNs isolated from Ahi1 null and control littermates exhibited indistinguishable number of cilia and morphology"]
+  [source: PMID:21623382 "CGNs isolated from Ahi1 null and control littermates exhibited indistinguishable number of cilia and morphology"]
 
 The human patient-fibroblast result falls on the "required" side
-([PMID:23532844 "Fibroblasts from individuals with JBTS showed an"] ~50% decrease), and
+([source: PMID:23532844 "Fibroblasts from individuals with JBTS showed an"] ~50% decrease), and
 PMID:23532844 itself notes the discrepancy —
-[PMID:23532844 "Our data from JBTS patient cells and Ahi1 knock-out mice showing impairments in primary cilia formation"]
+[source: PMID:23532844 "Our data from JBTS patient cells and Ahi1 knock-out mice showing impairments in primary cilia formation"]
 — attributing it to strain background. Recorded as a `knowledge_gap` on the GO:0060271
 row rather than resolved, and it is a further argument for anchoring the human annotation
 to human cells.
@@ -515,7 +515,7 @@ shape: **I reported the authors' interpretation as their result.**
 **The oligomeric state is hedged, and I had asserted it.** I wrote that gel filtration
 "resolves AHI1 dimers and tetramers as discrete species". What PMID:23532844 says is:
 
-[PMID:23532844 "which could correspond to an AHI1 homodimer. However, the molecular weight of the peak is smaller than the expected weight of the dimer"]
+[source: PMID:23532844 "which could correspond to an AHI1 homodimer. However, the molecular weight of the peak is smaller than the expected weight of the dimer"]
 
 — a hedge *followed by an argument against itself*. And the "tetramers and dimers of
 AHI1" phrase I had leaned on occurs in the **V443D mutant** lane, not the wild-type one.
@@ -532,7 +532,7 @@ validates a quote against its *source* and none validates it against the *claim*
 with the sentence that actually carries the point, which also carries the separability
 argument:
 
-[PMID:23532844 "These results demonstrate that AHI1 is capable of self-association; however, the V443D mutation in AHI1 did not disrupt the self-association of AHI1"]
+[source: PMID:23532844 "These results demonstrate that AHI1 is capable of self-association; however, the V443D mutation in AHI1 did not disrupt the self-association of AHI1"]
 
 **"Retained" asserted a mechanism the data does not distinguish.** I had written that AHI1
 is required for RAB8A "to be retained" at the basal body. PMID:19625297 reports that

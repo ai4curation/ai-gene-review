@@ -33,8 +33,7 @@ UniProt DR lines — the two lists agree, which matters for the ARBA analysis in
 AP-3 is a heterotetramer. UniProt:
 `AP3B1 or AP3B2), a medium adaptin (mu-type subunit AP3M1 or AP3M2) and` — i.e. two of the
 four subunits come in ubiquitous and neuronal isoforms. Simpson et al. named them when they
-characterised the complex: [PMID:9151686 "p47 exists as two isoforms: p47A, which is
-expressed ubiquitously, and p47B, which is specifically expressed in neuronal tissues"]
+characterised the complex: [source: PMID:9151686 "p47 exists as two isoforms: p47A, which is expressed ubiquitously, and p47B, which is specifically expressed in neuronal tissues"]
 (p47A = mu3A = AP3M1; p47B = mu3B = AP3M2).
 
 The ComplexPortal web service (queried this session) makes the pairing explicit. AP3M1 is a
@@ -61,54 +60,33 @@ GO has no term for either variant: `GO:0030123` "AP-3 adaptor complex" has **no 
 This is the part of AP3M1's biology that GOA does not capture at all, and it is the
 best-evidenced thing about the protein.
 
-The general principle was established for the family: [PMID:9151686 "The presence of a μ
-subunit in the complex indicates that it plays a role in the sorting of proteins containing
-tyrosine-based signals (Ohno et al."] and, in the same paper,
-[PMID:9151686 "and recently μ3 has also been shown to bind such sequences (Dell Angelica et
-al."].
+The general principle was established for the family: [source: PMID:9151686 "The presence of a μ subunit in the complex indicates that it plays a role in the sorting of proteins containing tyrosine-based signals (Ohno et al."] and, in the same paper,
+[source: PMID:9151686 "and recently μ3 has also been shown to bind such sequences (Dell Angelica et al."].
 
 Direct evidence on mu3A itself, four independent lines:
 
-1. **TGN38 YQRL.** [PMID:9118953 "Like other members of the medium-chain family, the p47A
-   chain is capable of interacting with the tyrosine-based sorting signal YQRL from
-   TGN38."] p47A is AP3M1.
-2. **Combinatorial specificity.** [PMID:9748267 "We have analyzed the selectivity of
-   interaction between YXXO signals and the mu1, mu2, and mu3 (A or B) subunits of the AP-1,
-   AP-2, and AP-3 complexes, respectively, by screening a combinatorial XXXYXXO library
-   using the yeast two-hybrid system."] and [PMID:9748267 "each medium subunit favored
-   specific sets of residues at the X and O positions; these preferences were consistent
-   with the proposed roles of the different adaptor complexes in rapid endocytosis and
-   lysosomal targeting."]
-3. **Selectivity for a lysosomal membrane protein.** [PMID:9794796 "we show that the
-   cytosolic domain of lgp120 interacts almost exclusively with mu3A."] lgp120 is LAMP1.
+1. **TGN38 YQRL.** [source: PMID:9118953 "Like other members of the medium-chain family, the p47A chain is capable of interacting with the tyrosine-based sorting signal YQRL from TGN38."] p47A is AP3M1.
+2. **Combinatorial specificity.** [source: PMID:9748267 "We have analyzed the selectivity of interaction between YXXO signals and the mu1, mu2, and mu3 (A or B) subunits of the AP-1, AP-2, and AP-3 complexes, respectively, by screening a combinatorial XXXYXXO library using the yeast two-hybrid system."] and [source: PMID:9748267 "each medium subunit favored specific sets of residues at the X and O positions; these preferences were consistent with the proposed roles of the different adaptor complexes in rapid endocytosis and lysosomal targeting."]
+3. **Selectivity for a lysosomal membrane protein.** [source: PMID:9794796 "we show that the cytosolic domain of lgp120 interacts almost exclusively with mu3A."] lgp120 is LAMP1.
    The same paper reports the AP-4 medium subunit behaving differently
-   [PMID:9794796 "We also show that the newly identified mu-adaptin-related protein 2 (mu4)
-   only interacts weakly with tyrosine-based sorting motifs."]
+   [source: PMID:9794796 "We also show that the newly identified mu-adaptin-related protein 2 (mu4) only interacts weakly with tyrosine-based sorting motifs."]
 4. **Structure.** The 2024 human AP-3 cryo-EM series (PDB 9C58–9C5C, all cross-referenced
    from Q9Y2T2 with chain M = 1–418) resolves a LAMP1 YQTI peptide in the mu3 pocket:
-   [PMID:39705307 "There is also clear density for the LAMP1 cargo motif in the μ3-CTD
-   tyrosine cargo-binding pocket, unambiguously showing that this complex represents the
-   cargo-engaged state of AP-3 (Fig."]
+   [source: PMID:39705307 "There is also clear density for the LAMP1 cargo motif in the μ3-CTD tyrosine cargo-binding pocket, unambiguously showing that this complex represents the cargo-engaged state of AP-3 (Fig."]
 
 Note how well 3 and 4 agree: Stephens & Banting's lgp120 tail and Begley's LAMP1 peptide are
 the same YQTI motif on the same protein, twenty-six years apart.
 
-A fifth, independent line comes from virology: [PMID:29028839 "Here, we show that HRSV
-Matrix (M) protein interacts with the cellular adaptor protein complex 3 specifically via
-its medium subunit (AP-3Mu3A)."] with the motif identified —
-[PMID:29028839 "This novel interaction is further substantiated by the presence of a known
-tyrosine-based adaptor protein MU subunit sorting signal sequence, YXXФ: where Ф is a bulky
-hydrophobic residue, which is conserved across the related RSV M proteins."]
+A fifth, independent line comes from virology: [source: PMID:29028839 "Here, we show that HRSV Matrix (M) protein interacts with the cellular adaptor protein complex 3 specifically via its medium subunit (AP-3Mu3A)."] with the motif identified —
+[source: PMID:29028839 "This novel interaction is further substantiated by the presence of a known tyrosine-based adaptor protein MU subunit sorting signal sequence, YXXФ: where Ф is a bulky hydrophobic residue, which is conserved across the related RSV M proteins."]
 
 **GOA carries none of this.** The only molecular function on AP3M1 in the GOA file is
 `GO:0035615` (IBA, seeded from AP-1/AP-2 donors) plus `GO:0031267` and 23 bare
 `GO:0005515` rows. The obvious comparator is the paralogue: human AP2M1 (Q96CW1) carries
 `GO:0005048` "signal sequence receptor activity" with **IDA** evidence from PMID:8918456
 (QuickGO, queried this session), which is exactly the mu-chain YxxΦ activity —
-[PMID:8918456 "We recently determined that fusion proteins containing tyrosine-based
-endocytic signals bind to the mu 2 subunit of AP-2"], measured
-[PMID:8918456 "Here we analyze the selectivity of peptide recognition by mu 2 and by AP-2
-using combinatorial selection methods and surface plasmon resonance"]. That paper is now
+[source: PMID:8918456 "We recently determined that fusion proteins containing tyrosine-based endocytic signals bind to the mu 2 subunit of AP-2"], measured
+[source: PMID:8918456 "Here we analyze the selectivity of peptide recognition by mu 2 and by AP-2 using combinatorial selection methods and surface plasmon resonance"]. That paper is now
 cached so the precedent is checkable from the repository and not only from a live query. So GO already
 has a term and a curation precedent for this on the sister subunit, and AP3M1 simply lacks
 the row. That is the main `NEW` recommendation of this review.
@@ -152,20 +130,14 @@ times: `GO:0030131` "clathrin adaptor complex" (IEA, InterPro2GO), `GO:0035615`
 loading, AP-3-mediated" (NAS, ComplexPortal).
 
 The history: Simpson's group described AP-3 as a non-clathrin coat
-[PMID:9151686 "The AP-3 complex is not clathrin associated (Simpson et al."], and UniProt
+[source: PMID:9151686 "The AP-3 complex is not clathrin associated (Simpson et al."], and UniProt
 still records that view (`not clathrin-associated. The complex is associated with the
-Golgi`). Dell'Angelica then reported the opposite [PMID:9545220 "In vitro binding assays
-showed that mammalian AP-3 did associate with clathrin by interaction of the appendage
-domain of its beta3 subunit with the amino-terminal domain of the clathrin heavy chain."]
+Golgi`). Dell'Angelica then reported the opposite [source: PMID:9545220 "In vitro binding assays showed that mammalian AP-3 did associate with clathrin by interaction of the appendage domain of its beta3 subunit with the amino-terminal domain of the clathrin heavy chain."]
 — note that this is a **beta3** activity, not a mu3A one. The 2024 structural review of the
-field states the dispute as unresolved: [PMID:39705307 "AP-3 has been reported to have both
-clathrin-dependent (21, 22) and -independent functions (23–25) and is found to only
-partially colocalize with clathrin in vivo (26, 27)."]
+field states the dispute as unresolved: [source: PMID:39705307 "AP-3 has been reported to have both clathrin-dependent (21, 22) and -independent functions (23–25) and is found to only partially colocalize with clathrin in vivo (26, 27)."]
 
-The 2026 cryo-ET reconstitution settles the coat question: [PMID:42139345 "By demonstrating
-that AP3:ARF1 can generate carriers without using a clathrin lattice, we explain the
-clathrin independence of AP3-mediated trafficking."] and the same paper places the complex
-[PMID:42139345 "Mammalian AP3 (subunits δ, β3, μ3, and σ3) (Fig."] … on early/tubular
+The 2026 cryo-ET reconstitution settles the coat question: [source: PMID:42139345 "By demonstrating that AP3:ARF1 can generate carriers without using a clathrin lattice, we explain the clathrin independence of AP3-mediated trafficking."] and the same paper places the complex
+[source: PMID:42139345 "Mammalian AP3 (subunits δ, β3, μ3, and σ3) (Fig."] … on early/tubular
 endosomes.
 
 Ontology check (QuickGO, this session): `GO:0030131` "clathrin adaptor complex" (def: "A
@@ -243,32 +215,22 @@ Q9JKC8 (31 annotations) gives the experimental originals:
 | GO:0098837 postsynaptic recycling endosome | IDA ×3 (SynGO) | PMID:27568566 |
 
 **PMID:21998198** (Larimore et al., MBoC 2011) is the source of both "anterograde" rows. Its
-AP-3 genetics are entirely the *mocha* delta allele: [PMID:21998198 "the AP-3–deficient
-allele mocha (Ap3d1mh/mh; Kantheti et al."], and the phenotype is
-[PMID:21998198 "PI4KIIα was targeted to processes in wild-type primary cultured cortical
-neurons and PC12 cells but failed to reach neurites in cells lacking either AP-3 or
-BLOC-1."]. Searching the cached full text, the strings `Ap3m1`, `mu3A` and `AP3M` do not
+AP-3 genetics are entirely the *mocha* delta allele: [source: PMID:21998198 "the AP-3–deficient allele mocha (Ap3d1mh/mh; Kantheti et al."], and the phenotype is
+[source: PMID:21998198 "PI4KIIα was targeted to processes in wild-type primary cultured cortical neurons and PC12 cells but failed to reach neurites in cells lacking either AP-3 or BLOC-1."]. Searching the cached full text, the strings `Ap3m1`, `mu3A` and `AP3M` do not
 occur; `μ3` occurs twice, both in the introductory sentence naming the heterotetramer's
 subunits. So mu3A is never perturbed or assayed — the evidence is complex-level, and since
 delta is shared by the ubiquitous and the neuronal complex (§2), the phenotype cannot even
 be assigned to AP-3A. Kept, but as non-core, with `SOURCE_WEAK_OR_INFERRED`.
 
 That reading is reinforced by the genetics that *do* separate the two complexes:
-[PMID:15537701 "Neurons express adaptor (AP)-3 complexes assembled with either ubiquitous
-(beta3A) or neuronal-specific (beta3B) beta3 isoforms."],
-[PMID:15537701 "beta3B-containing AP-3 complexes were preferentially targeted to neuronal
-processes."] and [PMID:15537701 "Consistently, beta3B deficiency compromised synaptic zinc
-stores assessed by Timm's staining and the synaptic vesicle targeting of membrane proteins
-involved in zinc uptake (ZnT3 and ClC-3)."] — with the ubiquitous complex going the other
-way: [PMID:15537701 "Surprisingly, despite the lack of neurological symptoms,
-beta3A-deficient mouse brain possessed significantly increased synaptic zinc stores and
-synaptic vesicle content of ZnT3 and ClC-3."]. The synaptic-vesicle cargo job belongs
+[source: PMID:15537701 "Neurons express adaptor (AP)-3 complexes assembled with either ubiquitous (beta3A) or neuronal-specific (beta3B) beta3 isoforms."],
+[source: PMID:15537701 "beta3B-containing AP-3 complexes were preferentially targeted to neuronal processes."] and [source: PMID:15537701 "Consistently, beta3B deficiency compromised synaptic zinc stores assessed by Timm's staining and the synaptic vesicle targeting of membrane proteins involved in zinc uptake (ZnT3 and ClC-3)."] — with the ubiquitous complex going the other
+way: [source: PMID:15537701 "Surprisingly, despite the lack of neurological symptoms, beta3A-deficient mouse brain possessed significantly increased synaptic zinc stores and synaptic vesicle content of ZnT3 and ClC-3."]. The synaptic-vesicle cargo job belongs
 mostly to the neuronal complex, which does not contain AP3M1.
 
 **PMID:27568566** (Steinmetz et al., Cell Reports 2016) is the one paper that studies mu3A
-itself in neurons, in mouse: [PMID:27568566 "As expected, immunohistochemistry localized μ3
-to a number of endosomal compartments within pyramidal neurons (Fig."] and
-[PMID:27568566 "Knockdown of μ3A prevented"] synaptic scaling. Two caveats worth recording:
+itself in neurons, in mouse: [source: PMID:27568566 "As expected, immunohistochemistry localized μ3 to a number of endosomal compartments within pyramidal neurons (Fig."] and
+[source: PMID:27568566 "Knockdown of μ3A prevented"] synaptic scaling. Two caveats worth recording:
 the sufficiency experiments are overexpression, and the paper's own conclusion is that the
 effect is AP-3-independent ("excess μ3A acts independently of the AP-3A complex"). Kept as
 non-core; SynGO curators read the full text and I am not second-guessing the IDA.
@@ -312,22 +274,16 @@ the *mocha*-derived one. Kept as non-core, flagged as inherited.
 | PMID:19010779 (mouse IDA) | 35 | 26 |
 
 `PMID:17897319` is a 242-entity placental-lysosome membrane proteome
-[PMID:17897319 "We report on additional 86 proteins that were significantly enriched in the
-lysosomal membrane fraction."]; a cytosolic coat co-purifying with that fraction is
+[source: PMID:17897319 "We report on additional 86 proteins that were significantly enriched in the lysosomal membrane fraction."]; a cytosolic coat co-purifying with that fraction is
 expected and non-core. `PMID:22511774` and `PMID:19116314` project over 7 and 4 entities
 respectively — small, complex-scoped, and consistent with the papers' claims
-([PMID:22511774 "BLOC-2, AP-3, and AP-1 coimmunoprecipitated with Rab38 and Rab32 from MNT-1
-melanocytic cell extracts."]). Neither is a mass projection.
+([source: PMID:22511774 "BLOC-2, AP-3, and AP-1 coimmunoprecipitated with Rab38 and Rab32 from MNT-1 melanocytic cell extracts."]). Neither is a mass projection.
 
 `PMID:10024875` deserves a note: the two TAS rows exist on AP3M1 and on no other protein in
 GOA, even though the paper is about beta3A mutations in Hermansky-Pudlak syndrome. The
-reason the curator chose mu3A is in the abstract — [PMID:10024875 "These differential
-effects are consistent with the preferential interaction of the AP-3 mu 3A subunit with
-tyrosine-based signals involved in lysosomal targeting."] — so the process row
+reason the curator chose mu3A is in the abstract — [source: PMID:10024875 "These differential effects are consistent with the preferential interaction of the AP-3 mu 3A subunit with tyrosine-based signals involved in lysosomal targeting."] — so the process row
 (`GO:0006622`) is well placed. The location row (`GO:0005764` lysosome) is not: the paper
-shows AP-3 sorts cargo *to* lysosomes [PMID:10024875 "The AP-3 deficiency results in
-increased surface expression of the lysosomal membrane proteins CD63, lamp-1, and lamp-2,
-but not of nonlysosomal proteins."], which is a process, not residence in the organelle.
+shows AP-3 sorts cargo *to* lysosomes [source: PMID:10024875 "The AP-3 deficiency results in increased surface expression of the lysosomal membrane proteins CD63, lamp-1, and lamp-2, but not of nonlysosomal proteins."], which is a process, not residence in the organelle.
 
 ## 9. The bare `protein binding` rows
 
@@ -343,13 +299,9 @@ adds nothing that the informative MF row proposed in §3 does not say better.
 
 The twenty-third (`UniProtKB:Q04671` = OCA2, PMID:19116314, assigned by UniProt rather than
 IntAct) is a genuine low-throughput result, but the abstract is all the cache has and the
-motifs assayed are **dileucine**, not tyrosine: [PMID:19116314 "The two dileucine signals
-physically interact in a differential manner with cytoplasmic adaptors known to function in
-trafficking other proteins to melanosomes."]. Acidic dileucine signals are read by the
+motifs assayed are **dileucine**, not tyrosine: [source: PMID:19116314 "The two dileucine signals physically interact in a differential manner with cytoplasmic adaptors known to function in trafficking other proteins to melanosomes."]. Acidic dileucine signals are read by the
 sigma3/delta hemicomplex, not by the mu3A tyrosine pocket
-([PMID:39705307 "This closed form of the complex occludes the two known binding sites for
-transmembrane cargo: tyrosine-based YxxΦ motifs (where x is any amino acid and Φ is a bulky,
-hydrophobic amino acid) on the μ subunit (12, 13)"] — the dileucine site is on sigma). With
+([source: PMID:39705307 "This closed form of the complex occludes the two known binding sites for transmembrane cargo: tyrosine-based YxxΦ motifs (where x is any amino acid and Φ is a bulky, hydrophobic amino acid) on the μ subunit (12, 13)"] — the dileucine site is on sigma). With
 the full text unavailable I cannot tell which construct was used, so this stays as an
 over-annotated bare binding row rather than being converted to a cargo-recognition MF.
 
@@ -361,9 +313,7 @@ kept as non-core.
 
 `AP3M1-deep-research-affinage.md` has `self_evaluation_pairwise: loss`, `faith_pct: 50.0`,
 `n_discoveries: 1`, `citation_count: 1`, and `.affinage.log` reports the trust gate tripped.
-Its entire content is one 2017 proteomics correlation — [PMID:29032074 "We identified 48
-such rate-limiting interactions and experimentally confirmed our predictions on the
-interactions of AP3B1 with AP3M1 and GTF2E2 with GTF2E1."] — i.e. that AP3B1 depletion
+Its entire content is one 2017 proteomics correlation — [source: PMID:29032074 "We identified 48 such rate-limiting interactions and experimentally confirmed our predictions on the interactions of AP3B1 with AP3M1 and GTF2E2 with GTF2E1."] — i.e. that AP3B1 depletion
 lowers AP3M1 abundance. That is a real and correctly-cited observation about complex
 stoichiometry, and it is the only thing in the record; its own summary concedes "no further
 mechanistic detail for AP3M1 has been characterized in the available corpus", which is
@@ -382,15 +332,10 @@ matrix interaction (PMID:29028839) that UniProt itself cites as reference [6]. M
 
 - Is human AP3M1 associated with any disease? Searches on `"AP3M1" AND (mutation OR variant
   OR patient)` (143 hits) returned no Mendelian AP3M1 disorder; the human AP-3 diseases are
-  HPS2 (`AP3B1`) and HPS10 (`AP3D1`) [PMID:31898847 "The adaptor protein-3 (AP-3) complex
-  consist of 4 subunits and includes the protein products of AP3B1, which is mutated in
-  HPS-2"], and the 2020 HPS mutation update states that all ten subtypes have an assigned
-  gene [PMID:31898847 "The ten described human HPS subtypes (HPS-1 through HPS-10), are each
-  associated with a specific gene defect"]. The string `AP3M1` does not occur anywhere in
+  HPS2 (`AP3B1`) and HPS10 (`AP3D1`) [source: PMID:31898847 "The adaptor protein-3 (AP-3) complex consist of 4 subunits and includes the protein products of AP3B1, which is mutated in HPS-2"], and the 2020 HPS mutation update states that all ten subtypes have an assigned
+  gene [source: PMID:31898847 "The ten described human HPS subtypes (HPS-1 through HPS-10), are each associated with a specific gene defect"]. The string `AP3M1` does not occur anywhere in
   that review's cached full text. AP3M1 shares a bidirectional CpG-island promoter with
-  adenosine kinase [PMID:14575525 "These mutants should prove useful in elucidating the role
-  of AP-3 mu3A in vesicle-mediated protein sorting--a process that is altered in
-  Hermansky-Pudlak syndrome."], which is a plausible reason large ADK-region deletions could
+  adenosine kinase [source: PMID:14575525 "These mutants should prove useful in elucidating the role of AP-3 mu3A in vesicle-mediated protein sorting--a process that is altered in Hermansky-Pudlak syndrome."], which is a plausible reason large ADK-region deletions could
   take AP3M1 with them, but no human case has been reported.
 - Whether mu3A and mu3B genuinely partition with beta3A and beta3B respectively, or "mix and
   match", was an open question when AP-3 was characterised and I found nothing settling it

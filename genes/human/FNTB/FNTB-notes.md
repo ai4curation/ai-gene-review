@@ -8,7 +8,7 @@ Gene on chromosome 14. HGNC:3785.
 FNTB is the **beta (catalytic) subunit** of **protein farnesyltransferase (FTase)**, a
 zinc-dependent heterodimeric CaaX prenyltransferase. FTase is a heterodimer of the alpha
 subunit **FNTA** (shared with GGTase-I) and the beta subunit **FNTB**
-[file:human/FNTB/FNTB-uniprot.txt "SUBUNIT: Heterodimer of FNTA and FNTB"].
+[source: file:human/FNTB/FNTB-uniprot.txt "SUBUNIT: Heterodimer of FNTA and FNTB"].
 
 Function: "Essential subunit of the farnesyltransferase complex. Catalyzes the transfer of
 a farnesyl moiety from farnesyl diphosphate to a cysteine at the fourth position from the
@@ -28,17 +28,17 @@ C299 H362`; UniProt's BINDING features give the positions only)
 FPP substrate binding is mediated by the beta subunit: neither FNTA nor FNTB alone binds
 isoprenoid, but "a radiolabeled farnesyl diphosphate analog could be specifically
 photo-cross-linked to the beta subunit of FPTase holoenzyme"
-[PMID:8494894 "photo-cross-linked to the beta subunit of FPTase holoenzyme"].
+[source: PMID:8494894 "photo-cross-linked to the beta subunit of FPTase holoenzyme"].
 
 ### Substrate proteins / biological role
 FTase farnesylates >60 CaaX proteins involved in signal transduction, notably H/N/K-Ras
 and other Ras-superfamily GTPases, nuclear lamins, and centromeric proteins:
 "FTase catalyzes the transfer of a 15-carbon isoprenoid lipid moiety to the C terminus of
 more than 60 signal transduction proteins in the eukaryotic cell, including members of the
-Rho and Ras superfamily of G proteins" [PMID:19246009 "more than 60 signal transduction proteins in the eukaryotic cell"].
+Rho and Ras superfamily of G proteins" [source: PMID:19246009 "more than 60 signal transduction proteins in the eukaryotic cell"].
 Substrate set includes "members of the Ras superfamily, heterotrimeric G-proteins,
 centromeric proteins, and a number of proteins involved in nuclear integrity"
-[PMID:16893176 "members of the Ras superfamily, heterotrimeric G-proteins, centromeric proteins, and a number of proteins involved in nuclear integrity"].
+[source: PMID:16893176 "members of the Ras superfamily, heterotrimeric G-proteins, centromeric proteins, and a number of proteins involved in nuclear integrity"].
 This is why FTase is a major anticancer drug target (FTIs: Lonafarnib/Tipifarnib) and a
 Hutchinson-Gilford progeria therapeutic target — the UniProt DrugBank cross-references list
 Lonafarnib, Tipifarnib, BMS-214662, etc. [file:human/FNTB/FNTB-uniprot.txt DR DrugBank].
@@ -50,7 +50,7 @@ binding. Reduces farnesyltransferase activity and confers geranylgeranyltransfer
 [file:human/FNTB/FNTB-uniprot.txt FT MUTAGEN 102]. This is the subject of PMID:16893176
 ("Conversion of protein farnesyltransferase to a geranylgeranyltransferase"; specificity
 "dependent upon two enzyme residues in the beta subunits ... W102beta and Y365beta in FTase")
-[PMID:16893176 "W102beta and Y365beta in FTase"].
+[source: PMID:16893176 "W102beta and Y365beta in FTase"].
 
 ## Structural / catalytic references (X-ray, in complex with Zn, FNTA, FPP, inhibitors)
 - PMID:11687658 — first human FTase crystal structure, basis for CaaX-mimetic inhibition; in

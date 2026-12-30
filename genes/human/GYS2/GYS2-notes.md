@@ -13,10 +13,7 @@ GYS2 is the **liver isoform of glycogen synthase** (EC 2.4.1.11), the committed,
 rate-limiting enzyme of hepatic glycogen chain elongation. It uses **UDP-glucose** as the
 glucosyl donor and adds glucose units in **alpha-1,4 linkage** to the non-reducing ends of
 a growing glycogen chain that has been primed by glycogenin (GYG1/GYG2); the branching
-enzyme GBE1 introduces the alpha-1,6 branch points [file:human/GYS2/GYS2-uniprot.txt
-"Extends the primer composed of a few glucose units formed by glycogenin by adding new
-glucose units to it"; "transfers the glycosyl residue from UDP-Glc to the non-reducing end
-of alpha-1,4-glucan"].
+enzyme GBE1 introduces the alpha-1,6 branch points [source: file:human/GYS2/GYS2-uniprot.txt "Extends the primer composed of a few glucose units formed by glycogenin by adding new glucose units to it"] [source: file:human/GYS2/GYS2-uniprot.txt "transfers the glycosyl residue from UDP-Glc to the non-reducing end of alpha-1,4-glucan"].
 
 Catalytic reaction (Rhea:RHEA:18549):
 `[(1->4)-alpha-D-glucosyl](n) + UDP-alpha-D-glucose = [(1->4)-alpha-D-glucosyl](n+1) + UDP + H(+)`
@@ -25,9 +22,7 @@ Catalytic reaction (Rhea:RHEA:18549):
 ### Regulation
 - **Allosterically activated by glucose-6-phosphate**; **phosphorylation is inhibitory**
   (reduces activity toward UDP-glucose). When non-phosphorylated the enzyme does not
-  require G6P; when phosphorylated it does [file:human/GYS2/GYS2-uniprot.txt "Allosteric
-  activation by glucose-6-phosphate"; "Phosphorylation reduces the activity towards
-  UDP-glucose"].
+  require G6P; when phosphorylated it does [source: file:human/GYS2/GYS2-uniprot.txt "Allosteric activation by glucose-6-phosphate"] [source: file:human/GYS2/GYS2-uniprot.txt "Phosphorylation reduces the activity towards UDP-glucose"].
 - Multisite inhibitory phosphorylation by GSK3A/GSK3B (Ser-641/645/649/653), primed by
   CK2 at Ser-657; dephosphorylation by PP1 activates the enzyme (by similarity to muscle
   GYS1/P13807, P13834).

@@ -1,12 +1,12 @@
 # INHBC (inhibin beta C chain / activin beta-C, P55103) — curation notes
 
 ## Identity / architecture
-- UniProt P55103, 352 aa precursor; signal peptide (1-18), propeptide (19-236), mature **inhibin beta C chain** (237-352). TGF-beta family cystine-knot cytokine (IPR001318 Inhibin_betaC, IPR029034, Pfam PF00019) [file:human/INHBC/INHBC-uniprot.txt "Belongs to the TGF-beta family"].
+- UniProt P55103, 352 aa precursor; signal peptide (1-18), propeptide (19-236), mature **inhibin beta C chain** (237-352). TGF-beta family cystine-knot cytokine (IPR001318 Inhibin_betaC, IPR029034, Pfam PF00019) [source: file:human/INHBC/INHBC-uniprot.txt "Belongs to the TGF-beta family"].
 - PANTHER PTHR11848:SF130 INHIBIN BETA C CHAIN.
-- Cloned from human **liver**; ~53% identity to activin beta-B, 51% to beta-A [PMID:7826378 "53% amino acid identity to the activin beta B and 51% identity to the activin beta A chain"]. Tissue-enriched in liver (HPA); also expressed in benign prostatic hyperplasia [file:human/INHBC/INHBC-uniprot.txt "Expressed in benign prostatic hyperplasia"].
+- Cloned from human **liver**; ~53% identity to activin beta-B, 51% to beta-A [source: PMID:7826378 "53% amino acid identity to the activin beta B and 51% identity to the activin beta A chain"]. Tissue-enriched in liver (HPA); also expressed in benign prostatic hyperplasia [source: file:human/INHBC/INHBC-uniprot.txt "Expressed in benign prostatic hyperplasia"].
 
 ## Core biology — poorly characterised
-INHBC is a **beta subunit**: homodimer = **activin C**; can heterodimerise (e.g. activin AC, BC) [file:human/INHBC/INHBC-uniprot.txt "Activins are homo- or heterodimers of beta subunits only"]. Its signalling role is **poorly defined and partly antagonistic to activin A**. Homodimeric activin C has weak/unclear receptor-activating activity; activin AC heterodimer can signal through ALK4 and ALK7 [PMID:38533769 "ActAC, can signal through both ALK4 and ALK7"], and the related ActC/ActE homodimers are resistant to follistatin [PMID:38533769 "we established that ActC and ActE are resistant to antagonism by follistatin family antagonists"].
+INHBC is a **beta subunit**: homodimer = **activin C**; can heterodimerise (e.g. activin AC, BC) [source: file:human/INHBC/INHBC-uniprot.txt "Activins are homo- or heterodimers of beta subunits only"]. Its signalling role is **poorly defined and partly antagonistic to activin A**. Homodimeric activin C has weak/unclear receptor-activating activity; activin AC heterodimer can signal through ALK4 and ALK7 [source: PMID:38533769 "ActAC, can signal through both ALK4 and ALK7"], and the related ActC/ActE homodimers are resistant to follistatin [source: PMID:38533769 "we established that ActC and ActE are resistant to antagonism by follistatin family antagonists"].
 - We have **no dedicated functional paper** establishing a receptor-activating (agonist) role for homodimeric activin C in humans; only a cloning paper [PMID:7826378] and tissue-expression data [file:human/INHBC/INHBC-uniprot.txt]. Per campaign guidance, do NOT assert cytokine/receptor-ligand activity as a CORE function.
 
 ## Annotation decisions

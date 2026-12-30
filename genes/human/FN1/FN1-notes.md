@@ -145,9 +145,9 @@ The two `GO:0042802` identical protein binding IPI rows supported by PMID:179149
 
 ## Fibril strain and collagen I binding
 
-Kubow et al. drew fibres from purified fibronectin [PMID:26272817 "Fn was isolated from human plasma"]. In Figure 7 they varied fibre extension and measured the binding of a fluorescent peptide from the fibronectin-binding region of the collagen I α1 chain. Binding decreased as strain increased [PMID:26272817 "all three experiments show a significant overall decrease in CLP binding at high strains"]. This provides a ligand-specific example of how stretch changes the function of the assembled scaffold.
+Kubow et al. drew fibres from purified fibronectin [source: PMID:26272817 "Fn was isolated from human plasma"]. In Figure 7 they varied fibre extension and measured the binding of a fluorescent peptide from the fibronectin-binding region of the collagen I α1 chain. Binding decreased as strain increased [source: PMID:26272817 "all three experiments show a significant overall decrease in CLP binding at high strains"]. This provides a ligand-specific example of how stretch changes the function of the assembled scaffold.
 
-In Figure 6, the authors supplied FRET-labelled human fibronectin to mouse NIH 3T3 fibroblasts and imaged the deposited matrix. Collagen I staining was enriched on lower-strain fibronectin [PMID:26272817 "collagen co-localized preferentially with Fn fibrils in a relaxed conformation"]. That experiment establishes a spatial association in a mixed-species culture. The defined-strain assay measures peptide binding directly. Together they support the existing collagen-binding and matrix-scaffold functions.
+In Figure 6, the authors supplied FRET-labelled human fibronectin to mouse NIH 3T3 fibroblasts and imaged the deposited matrix. Collagen I staining was enriched on lower-strain fibronectin [source: PMID:26272817 "collagen co-localized preferentially with Fn fibrils in a relaxed conformation"]. That experiment establishes a spatial association in a mixed-species culture. The defined-strain assay measures peptide binding directly. Together they support the existing collagen-binding and matrix-scaffold functions.
 
 ## 2026-12-30 — Fibronectin binding during matrix assembly
 

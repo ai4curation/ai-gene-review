@@ -16,9 +16,7 @@ functional side cleanly for MCL1: a Bim-derived BH3 ligand can antagonize MCL1
 without driving MCL1 degradation, showing that "ligands that merely engage its
 hydrophobic groove with high affinity are sufficient" [PMID:18209102]. Fire et
 al. also solved the human MCL1-human BIM BH3 peptide structure and frame BIM
-as the BH3 peptide ligand bound in the receptor groove [PMID:20066663,
-"We report the crystal structure of human Mcl-1 bound to a BH3 peptide derived
-from human Bim"]. Generic `GO:0005515` rows on BIM for these anti-apoptotic
+as the BH3 peptide ligand bound in the receptor groove [source: PMID:20066663 "We report the crystal structure of human Mcl-1 bound to a BH3 peptide derived from human Bim"]. Generic `GO:0005515` rows on BIM for these anti-apoptotic
 partners should therefore not be mapped to BH3-domain binding.
 
 BIM is also a direct activator BH3-only protein. Marani et al. found human BIM
@@ -47,8 +45,7 @@ removed rather than retained as a response-to-ER-stress annotation.
 
 The RACK1/CIS paper shows non-core regulation of BimEL degradation in cancer
 cells; the RACK1-BIM interaction itself should not stay as generic protein
-binding [PMID:18420585, "RACK1 formed a complex with DLC1 and Bim,
-specifically BimEL, in the presence of apoptotic agents"]. Large interactome
+binding [source: PMID:18420585 "RACK1 formed a complex with DLC1 and Bim, specifically BimEL, in the presence of apoptotic agents"]. Large interactome
 imports from HuRI, cell-specific interactome maps, neurodegenerative-disease
 interactome mapping, and the 2025 multimodal cell maps are lower-value
 duplicates or off-pathway edges for BCL2L11 and should be removed instead of

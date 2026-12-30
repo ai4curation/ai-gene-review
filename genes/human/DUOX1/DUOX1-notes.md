@@ -19,7 +19,7 @@ From [PMID:33420071](https://pubmed.ncbi.nlm.nih.gov/33420071/):
 
 ## Evidence inventory
 
-- [PMID:19460756: Caenorhabditis elegans and human dual oxidase 1 (DUOX1) "peroxidase" domains: insights into heme binding and catalytic activity.](https://pubmed.ncbi.nlm.nih.gov/19460756/). [DOI:10.1074/jbc.M109.013581](https://doi.org/10.1074/jbc.M109.013581). The repository cache contains the abstract; source-specific claims beyond it remain unresolved.
+- [source: PMID:19460756 "peroxidase"] (Caenorhabditis elegans and human dual oxidase 1 (DUOX1)) (PMID:19460756:) (domains: insights into heme binding and catalytic activity.). [DOI:10.1074/jbc.M109.013581](https://doi.org/10.1074/jbc.M109.013581). The repository cache contains the abstract; source-specific claims beyond it remain unresolved.
 - [PMID:33420071: Structures of human dual oxidase 1 complex in low-calcium and high-calcium states.](https://pubmed.ncbi.nlm.nih.gov/33420071/). [DOI:10.1038/s41467-020-20466-9](https://doi.org/10.1038/s41467-020-20466-9). Full text is available in the repository cache.
 - [PMID:25761904: When an Intramolecular Disulfide Bridge Governs the Interaction of DUOX2 with Its Partner DUOXA2.](https://pubmed.ncbi.nlm.nih.gov/25761904/). [DOI:10.1089/ars.2015.6265](https://doi.org/10.1089/ars.2015.6265). The repository cache contains the abstract; source-specific claims beyond it remain unresolved.
 
@@ -44,8 +44,7 @@ PANTHER/PAINT evidence. No ProtNLM2 output was opened or used.
 Q9NRD9 is the canonical, reviewed UniProt entry for human DUOX1 (DUOX1_HUMAN, 1551 aa,
 `Flags: Precursor`), the same product this folder is keyed to. It is not a fragment, an
 isoform or an alternative gene model: the length matches the 1551-residue ThOX1 ORF
-reported at cloning [PMID:10806195 "open reading frames of 1551 (ThOX1) and 1548 amino
-acids (ThOX2)"], and all catalytic machinery is present — three EF-hand domains
+reported at cloning [source: PMID:10806195 "open reading frames of 1551 (ThOX1) and 1548 amino acids (ThOX2)"], and all catalytic machinery is present — three EF-hand domains
 (815-850, 851-886, 895-930), the ferric-oxidoreductase domain (1096-1236), the FAD-binding
 FR-type domain (1270-1376), seven transmembrane segments in the record's feature table,
 and heme, FAD, NADPH and Ca(2+) ligand sites. A second splice isoform (Q9NRD9-2,
@@ -70,11 +69,7 @@ that the GOA rows conflate:
 
 That is a deliberate curatorial split, and it matches the biochemistry: the mature thyroid
 oxidase releases H2O2 rather than superoxide, and superoxide is seen only from the immature
-ER form or when the DUOXA N-terminus is altered [PMID:15972824 "it was shown that mature
-thyroid NADPH oxidase does not release O2*- but H2O2"; "the partially glycosylated form of
-Duox2, located in the endoplasmic reticulum, generates superoxide in a calcium-dependent
-manner"], with the DUOXA1 C-terminus directing DUOX1 output to H2O2 [PMID:22814254 "the
-COOH-terminal end of DUOXA1 is responsible for DUOX1-dependent H(2)O(2) generation"].
+ER form or when the DUOXA N-terminus is altered [source: PMID:15972824 "it was shown that mature thyroid NADPH oxidase does not release O2*- but H2O2"] [source: PMID:15972824 "the partially glycosylated form of Duox2, located in the endoplasmic reticulum, generates superoxide in a calcium-dependent manner"], with the DUOXA1 C-terminus directing DUOX1 output to H2O2 [source: PMID:22814254 "the COOH-terminal end of DUOXA1 is responsible for DUOX1-dependent H(2)O(2) generation"].
 Both superoxide rows were therefore MODIFYed to their H2O2 counterparts, with a
 `propagation_review` recording the node inspection, rather than removed.
 
@@ -83,36 +78,28 @@ Both superoxide rows were therefore MODIFYed to their H2O2 counterparts, with a
 - ACCEPT 42, KEEP_AS_NON_CORE 19, MODIFY 11, REMOVE 2, TOO_GENERAL 1, UNDECIDED 0
   (the previous pass left 20 rows UNDECIDED; every one is now decided).
 - **REMOVE `GO:0042335` cuticle development (IMP, PMID:11514595).** The phenotype is a
-  *C. elegans* RNAi result [PMID:11514595 "Ce-Duox1 is expressed in hypodermal cells
-  underlying the cuticle of larval animals."; "Thus, Ce-Duox catalyzes the cross-linking of
-  tyrosine residues involved in the stabilization of cuticular extracellular matrix."].
+  *C. elegans* RNAi result [source: PMID:11514595 "Ce-Duox1 is expressed in hypodermal cells underlying the cuticle of larval animals."] [source: PMID:11514595 "Thus, Ce-Duox catalyzes the cross-linking of tyrosine residues involved in the stabilization of cuticular extracellular matrix."].
   The paper's human work is a separate in vitro experiment on the expressed peroxidase
   domain. bli-3 is in subfamily SF175, not SF75, and its peroxidase-homology domain binds
-  heme covalently while the human one does not [PMID:19460756 "In contrast, CeDUOX1(1-589)
-  binds heme covalently, exhibits a modest peroxidase activity, but does not oxidize
-  bromide ion."], so neither the phylogeny nor the chemistry licenses the transfer.
+  heme covalently while the human one does not [source: PMID:19460756 "In contrast, CeDUOX1(1-589) binds heme covalently, exhibits a modest peroxidase activity, but does not oxidize bromide ion."], so neither the phylogeny nor the chemistry licenses the transfer.
 - **REMOVE `GO:0006979` response to oxidative stress (IEA, InterPro IPR010255).** The
   signature that triggers it is the peroxidase-homology domain, which in human DUOX1 binds
-  no heme [PMID:33420071 "key residues for heme binding, such as the heme ligand histidine,
-  are missing in the PHD of hDUOX1"], and the mapping inverts the biology: DUOX1 makes
+  no heme [source: PMID:33420071 "key residues for heme binding, such as the heme ligand histidine, are missing in the PHD of hDUOX1"], and the mapping inverts the biology: DUOX1 makes
   reactive oxygen rather than responding to it.
 - **MODIFY the five bare `GO:0005515` rows to `GO:0046982`** protein heterodimerization
   activity (partners DUOXA1 Q1HG43 and DUOXA2 Q1HG44), per the repo protein-binding policy.
 - **MODIFY `GO:0019221` cytokine-mediated signaling pathway to `GO:0071345`.** The cited
-  experiment measured transcript induction [PMID:16111680 "Duox1 expression was increased
-  several-fold by treatment with the Th2 cytokines IL-4 and IL-13"]; DUOX1 is a target of
+  experiment measured transcript induction [source: PMID:16111680 "Duox1 expression was increased several-fold by treatment with the Th2 cytokines IL-4 and IL-13"]; DUOX1 is a target of
   cytokine signalling, not a transducer within the pathway.
 - **MODIFY `GO:0050661` NADP binding to `GO:0070402` NADPH binding** (descendant already
   carried, resolved in the structure).
 - **TOO_GENERAL for `GO:0009615`** response to virus: `GO:0140374` antiviral innate immune
   response, kept here, is its descendant and is what the evidence shows.
 - `GO:0051591` response to cAMP kept (non-core) with a recorded caveat: the IDA's own source
-  reports the opposite of what it is cited for [PMID:15062544 "functional studies show that
-  both hThOX promoters are not positively controlled by cAMP"]; the term survives on the
+  reports the opposite of what it is cited for [source: PMID:15062544 "functional studies show that both hThOX promoters are not positively controlled by cAMP"]; the term survives on the
   curated UniProt induction statement ("INDUCTION: By forskolin (at protein level).").
 - The NOT `GO:0004601` row is kept, now with independent structural support
-  [PMID:33420071 "we did not observe any heme density in the structure of hDUOX1 PHD,
-  suggesting PHD is probably not enzymatic functional in term of peroxidase activity"],
+  [source: PMID:33420071 "we did not observe any heme density in the structure of hDUOX1 PHD, suggesting PHD is probably not enzymatic functional in term of peroxidase activity"],
   and with the conflicting PMID:11514595 report recorded in that paper's `reference_review`
   (correctness: DISPUTED) rather than ignored.
 - `description` rewritten as a project-independent summary; one `core_function`
@@ -155,8 +142,7 @@ for it. None created.
 Mouse Duox1 (UniProtKB:A2AQ92, MGI:2139422, 1551 aa, PTHR11972:SF75 — the same subfamily),
 the true ortholog and the donor of the ISS (GO_REF:0000024) and Ensembl Compara
 (GO_REF:0000107) rows on this gene, and the organism in which the in vivo antiviral
-phenotype was established [PMID:34168077 "Upon influenza airway challenge, Duox1-/- mice
-have enhanced mortality, morbidity, and impaired lung viral clearance."]. There is no
+phenotype was established [source: PMID:34168077 "Upon influenza airway challenge, Duox1-/- mice have enhanced mortality, morbidity, and impaired lung viral clearance."]. There is no
 `genes/mouse/Duox1/` folder, so it needs a review.
 
 ## 2026-10-27 — Mouse ortholog (`genes/mouse/Duox1/`), `PTHR11972` family update, and mucosal DUOX1–LPO module

@@ -23,59 +23,34 @@ provenance, and the PubMed queries run. No file in this folder is provider outpu
   IGF1R. Like them it is made as a single precursor cleaved into alpha and beta chains that
   form a disulfide-linked (alpha-beta)2 receptor: UniProt "Probable tetramer of 2 alpha and
   2 beta chains linked by disulfide bonds".
-- It was long an orphan receptor: [PMID:21641549 "none of the known IR or IGF-IR ligands
-  can activate IRR"]; insulin activates IR strongly and IGF-IR weakly [PMID:21641549
-  "Whereas insulin produced a strong autophosphorylation response in IR and a weaker one in
-  IGF-IR (Figure 3A, central and right sections), but not in IRR"].
-- It is activated by mildly alkaline extracellular pH [PMID:21641549 "an orphan receptor
-  tyrosine kinase of the insulin receptor family, can be activated by alkaline media both
-  in vitro and in vivo at pH >7.9"]. The activation is specific, dose-dependent, reversible
-  and positively cooperative, and is set by the L1F ectodomain [PMID:21641549 "The pH
-  sensitivity of IRR is primarily defined by its L1F extracellular domains"]. A tyrosine
+- It was long an orphan receptor: [source: PMID:21641549 "none of the known IR or IGF-IR ligands can activate IRR"]; insulin activates IR strongly and IGF-IR weakly [source: PMID:21641549 "Whereas insulin produced a strong autophosphorylation response in IR and a weaker one in IGF-IR (Figure 3A, central and right sections), but not in IRR"].
+- It is activated by mildly alkaline extracellular pH [source: PMID:21641549 "an orphan receptor tyrosine kinase of the insulin receptor family, can be activated by alkaline media both in vitro and in vivo at pH >7.9"]. The activation is specific, dose-dependent, reversible
+  and positively cooperative, and is set by the L1F ectodomain [source: PMID:21641549 "The pH sensitivity of IRR is primarily defined by its L1F extracellular domains"]. A tyrosine
   double mutant of the activation loop (UniProt MUTAGEN 1145-1146 YY->FF) abolishes the
-  alkali-induced phosphorylation [PMID:21641549 "No tyrosine phosphorylation of the mutant
-  was observed upon alkali treatment"].
-- Mechanism: L1C and L2 regions plus five IRR-specific residues contribute [PMID:24121506
-  "IRR activation is not based on a single residue deprotonation in the IRR ectodomain but
-  rather involves synergistic conformational changes at multiple points"]. Cryo-EM of the
-  human IRR ectodomain at pH 7 and pH 9 [PMID:37055497 "upon pH increase, electrostatic
-  repulsion of the pH-sensitive motifs of IRR disrupts its autoinhibited state and promotes
-  a scissor-like rotation between two protomers, leading to a T-shaped active
-  conformation"].
+  alkali-induced phosphorylation [source: PMID:21641549 "No tyrosine phosphorylation of the mutant was observed upon alkali treatment"].
+- Mechanism: L1C and L2 regions plus five IRR-specific residues contribute [source: PMID:24121506 "IRR activation is not based on a single residue deprotonation in the IRR ectodomain but rather involves synergistic conformational changes at multiple points"]. Cryo-EM of the
+  human IRR ectodomain at pH 7 and pH 9 [source: PMID:37055497 "upon pH increase, electrostatic repulsion of the pH-sensitive motifs of IRR disrupts its autoinhibited state and promotes a scissor-like rotation between two protomers, leading to a T-shaped active conformation"].
 
 ## Where it acts and what it does in vivo
 
 - Expression is restricted: kidney beta-intercalated cells, gastric enterochromaffin-like
-  cells, pancreatic islet cells, and some neurons that co-express TrkA [PMID:21641549
-  "Largest concentrations of IRR are found in the kidney where it is restricted to B type
-  intercalated tubular cells (β-IC)"].
+  cells, pancreatic islet cells, and some neurons that co-express TrkA [source: PMID:21641549 "Largest concentrations of IRR are found in the kidney where it is restricted to B type intercalated tubular cells (β-IC)"].
 - Physiology: Insrr-null mice fail to excrete a bicarbonate load promptly and develop a
   more severe metabolic alkalosis, with lower pendrin and V-ATPase B1 abundance
-  [PMID:21641549 "IRR disruption impaired renal adaptation to alkali loading since IRR−/−
-  mice developed metabolic alkalosis in response to this challenge"]; [PMID:22649711
-  "Higher concentrations of bicarbonate and CO(2)were found in the blood ofinsrr knockout
-  mice in response to metabolic alkalosis"]. Review: PMID:23220417.
+  [source: PMID:21641549 "IRR disruption impaired renal adaptation to alkali loading since IRR−/− mice developed metabolic alkalosis in response to this challenge"]; [source: PMID:22649711 "Higher concentrations of bicarbonate and CO(2)were found in the blood ofinsrr knockout mice in response to metabolic alkalosis"]. Review: PMID:23220417.
 - Signalling: alkali-activated IRR phosphorylates IRS-1; AKT phosphorylation was seen with
-  overexpressed IRR in CHO cells but ERK1/2 was not changed [PMID:21641549 "no change of
-  ERK 1,2 basal phosphorylation level in each of three cell lines was detected in response
-  to alkaline stimulation"]. With endogenous IRR in MIN6 beta cells, alkali induced
+  overexpressed IRR in CHO cells but ERK1/2 was not changed [source: PMID:21641549 "no change of ERK 1,2 basal phosphorylation level in each of three cell lines was detected in response to alkaline stimulation"]. With endogenous IRR in MIN6 beta cells, alkali induced
   linsitinib-sensitive IRS-1 phosphorylation and actin remodelling but no AKT
-  phosphorylation [PMID:28438671 "However, in contrast with insulin stimulation, no protein
-  kinase B (Akt/PKB) phosphorylation was detected as a result of alkali treatment"].
+  phosphorylation [source: PMID:28438671 "However, in contrast with insulin stimulation, no protein kinase B (Akt/PKB) phosphorylation was detected as a result of alkali treatment"].
 - A yeast two-hybrid study found no binding of the IRR intracellular domain to IR/IGF1R
-  partners [PMID:15629149 "Using the intracellular part of the IRR we found no association
-  with any of the tested signaling molecules"]. This conflicts with the IRS-1
+  partners [source: PMID:15629149 "Using the intracellular part of the IRR we found no association with any of the tested signaling molecules"]. This conflicts with the IRS-1
   phosphorylation data; the IRR juxtamembrane region carries an NPEY motif (residues
   957-960 of P14616, read from the UniProt sequence), the IRS/PTB-docking motif of INSR,
   while the C-terminal tail has no YxxM motif (the INSR p85-binding motif type).
-- Glucose homeostasis and beta-cell function are normal without IRR [PMID:11463843
-  "islet morphology, beta-cell mass, and secretory function are not affected in
-  IRR-deficient mice"]. The same paper notes heterodimer formation with IR or IGF-1R
-  [PMID:11463843 "it has been shown to engage in heterodimer formation with insulin or
-  IGF-1 receptors"].
+- Glucose homeostasis and beta-cell function are normal without IRR [source: PMID:11463843 "islet morphology, beta-cell mass, and secretory function are not affected in IRR-deficient mice"]. The same paper notes heterodimer formation with IR or IGF-1R
+  [source: PMID:11463843 "it has been shown to engage in heterodimer formation with insulin or IGF-1 receptors"].
 - Redundant developmental role: Ir/Igf1r/Irr triple mutant XY mice show sex reversal
-  [PMID:14628051 "XY mice that are mutant for all three receptors develop ovaries and show
-  a completely female phenotype"]. This is a redundancy finding about the family; it is
+  [source: PMID:14628051 "XY mice that are mutant for all three receptors develop ovaries and show a completely female phenotype"]. This is a redundancy finding about the family; it is
   recorded as a question, not an annotation.
 
 ## Phylogeny and PAINT
@@ -83,8 +58,7 @@ provenance, and the PubMed queries run. No file in this folder is provider outpu
 - PANTHER 19.0 places INSRR (PTHR24416:SF338) below the IR-clade node PTN000699611
   (Bilateria) and as sister to tetrapod IGF1R at PTN002400529 (duplication after
   Euteleostomi, before Tetrapoda). The INSRR clade node is PTN008618303 (Tetrapoda, 18
-  leaves), consistent with [PMID:23220417 "IRR is highly conserved since its divergence from
-  the insulin and insulin-like growth factor receptors in amphibia"].
+  leaves), consistent with [source: PMID:23220417 "IRR is highly conserved since its divergence from the insulin and insulin-like growth factor receptors in amphibia"].
 - PAINT IRDs at PTN008618303 already block GO:0042593, GO:0043410, GO:0051897 (from
   PTN000699611) and GO:0046328, GO:0048009 (from PTN002814784). None of these terms is on
   the INSRR GOA file (the IRDs are working), so no existing row carries a

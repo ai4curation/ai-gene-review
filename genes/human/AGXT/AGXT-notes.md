@@ -115,8 +115,7 @@ abstracts are not used to claim wrong genes or absent experiments.
 ### Catalytic participation and substrate scope
 
 AGXT directly converts both substrates of its principal reaction: glyoxylate to
-glycine and L-alanine to pyruvate [PMID:17696873, "the enzyme is highly specific
-for catalysing glyoxylate to glycine processing"; cached UniProt RHEA:24248]. Thus
+glycine and L-alanine to pyruvate [source: PMID:17696873 "the enzyme is highly specific for catalysing glyoxylate to glycine processing"] (cached UniProt RHEA:24248). Thus
 glycine synthesis, glyoxylate catabolism and alanine catabolism are three views of
 one catalytic event, consolidated into one PLP-dependent, homodimeric matrix core.
 No assertion that AGXT dominates total hepatic alanine disposal is needed.
@@ -161,7 +160,7 @@ reaction, while the reverse serine pair is covered by the specific serine MF.
 ### Localization, complexes and propagation
 
 Direct normal-human-liver immunogold microscopy supports matrix localization
-[PMID:3418107, "randomly dispersed throughout the peroxisomal matrix"]. Broad
+[source: PMID:3418107 "randomly dispersed throughout the peroxisomal matrix"]. Broad
 peroxisome annotations remain valid at their source resolution. Cytoplasm
 includes organelles and is not synonymous with cytosol, so the ARBA cytoplasm
 annotation is accepted without inventing a default-localization mechanism.

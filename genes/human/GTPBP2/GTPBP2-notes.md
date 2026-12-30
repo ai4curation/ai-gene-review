@@ -9,14 +9,14 @@ the n-Tr20 tRNA mutation in the *nmf205* mouse) causes ribosome stalling and neu
 (Ishimura et al. 2014, Science). In humans, GTPBP2 loss-of-function causes Jaberi-Elahi syndrome
 (neurodegeneration with developmental delay, cerebellar atrophy).
 
-- [file:human/GTPBP2/GTPBP2-uniprot.txt "Involved in the rescue of ribosome stalling due to the presence of non-functional tRNA"]
-- [file:human/GTPBP2/GTPBP2-uniprot.txt "Interacts with PELO"]
-- [file:human/GTPBP2/GTPBP2-uniprot.txt "Has very low GTP-binding activity"]
+- [source: file:human/GTPBP2/GTPBP2-uniprot.txt "Involved in the rescue of ribosome stalling due to the presence of non-functional tRNA"]
+- [source: file:human/GTPBP2/GTPBP2-uniprot.txt "Interacts with PELO"]
+- [source: file:human/GTPBP2/GTPBP2-uniprot.txt "Has very low GTP-binding activity"]
 
 ## Distinct from GTPBP1 (PMID:30108131)
 Unlike GTPBP1, GTPBP2 **lacks eEF1A-like elongation activity** and did not stimulate exosomal
 degradation; its GTP binding is weak though stimulated by Phe-tRNA.
-- [PMID:30108131 "GTPBP2 lacked elongation activity and did not stimulate exosomal degradation, indicating that GTPBP1 and GTPBP2 have"]
+- [source: PMID:30108131 "GTPBP2 lacked elongation activity and did not stimulate exosomal degradation, indicating that GTPBP1 and GTPBP2 have"]
 - The GOA has a NEGATED IDA annotation GO:0003746 translation elongation factor activity (PMID:30108131) — correct: GTPBP2 does NOT have elongation factor activity.
 
 ## Annotations

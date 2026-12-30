@@ -8,20 +8,20 @@ co-translational mRNA decay module together with the non-canonical cap-binding p
 4EHP/EIF4E2, the DEAD-box helicase DDX6, and the collision sensor E3 ligase ZNF598.
 
 - The 4EHP-GIGYF1/2 complex triggers co-translational mRNA decay on transcripts with
-  ribosome pausing/stalling: [PMID:33053355 "Here, we show that 4EHP-GIGYF1/2 complexes trigger co-translational mRNA decay. Human cells lacking these proteins accumulate mRNAs with prominent ribosome pausing."] and [PMID:33053355 "4EHP-GIGYF1/2 complexes fail to reduce mRNA levels in the absence of ribosome stalling or upon disruption of their interaction with the cap structure, DDX6, and ZNF598."]
+  ribosome pausing/stalling: [source: PMID:33053355 "Here, we show that 4EHP-GIGYF1/2 complexes trigger co-translational mRNA decay. Human cells lacking these proteins accumulate mRNAs with prominent ribosome pausing."] and [source: PMID:33053355 "4EHP-GIGYF1/2 complexes fail to reduce mRNA levels in the absence of ribosome stalling or upon disruption of their interaction with the cap structure, DDX6, and ZNF598."]
 - Co-translational binding of GIGYF1/2 marks transcripts with perturbed elongation for decay:
-  [PMID:33053355 "co-translational binding of GIGYF1/2 to the mRNA marks transcripts with perturbed elongation to decay."]
+  [source: PMID:33053355 "co-translational binding of GIGYF1/2 to the mRNA marks transcripts with perturbed elongation to decay."]
 - GIGYF proteins have an N-terminal 4EHP-binding region and a central GYF domain that mediates
-  interaction with ZNF598, TTP, or TNRC6 proteins: [PMID:31439631 "These proteins possess an N-terminal 4EHP-binding region (4EHP-BR) and a central compacted GYF domain ... that mediates the interaction with ZNF598, tristetraprolin (TTP), or the microRNA (miRNA)-induced silencing complex-associated TNRC6 proteins"]
+  interaction with ZNF598, TTP, or TNRC6 proteins: [source: PMID:31439631 "These proteins possess an N-terminal 4EHP-binding region (4EHP-BR) and a central compacted GYF domain ... that mediates the interaction with ZNF598, tristetraprolin (TTP), or the microRNA (miRNA)-induced silencing complex-associated TNRC6 proteins"]
 - GIGYF contains a motif necessary and sufficient for direct interaction with Me31B/DDX6;
   4EHP-GIGYF-DDX6 assembly is required for TTP-mediated repression of an AU-rich mRNA:
-  [PMID:31439631 "we report that GIGYF contains a motif necessary and sufficient for direct interaction with Me31B/DDX6" ; "4EHP-GIGYF-DDX6 complex assembly is required for tristetraprolin-mediated down-regulation of an AU-rich mRNA"]
+  [source: PMID:31439631 "we report that GIGYF contains a motif necessary and sufficient for direct interaction with Me31B/DDX6"] [source: PMID:31439631 "4EHP-GIGYF-DDX6 complex assembly is required for tristetraprolin-mediated down-regulation of an AU-rich mRNA"]
 - DDX6 interaction confirmed for GIGYF1 with mutagenesis of W294/F306/F312 abolishing it
   (UniProt, PMID:31439631).
 
 ## IGF/GRB10 signaling (legacy function)
 Originally identified via GRB10 as a modulator of IGF-I receptor signaling
-[PMID:12771153 "Two novel proteins that are linked to insulin-like growth factor (IGF-I) receptors by the Grb10 adapter and modulate IGF-I signaling."]. UniProt FUNCTION: "May act
+"Two novel proteins that are linked to insulin-like growth factor (IGF-I) receptors by the Grb10 adapter and modulate IGF-I signaling." (PMID:12771153). UniProt FUNCTION: "May act
 cooperatively with GRB10 to regulate tyrosine kinase receptor signaling. May increase IGF1
 receptor phosphorylation". This is the basis of the IBA GO:0048009 (IGF receptor signaling)
 annotation. It is a real but secondary/less-characterized role relative to the translational

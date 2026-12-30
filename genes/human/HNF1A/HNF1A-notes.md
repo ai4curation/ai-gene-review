@@ -22,11 +22,11 @@ was checked against this review on 2026-10-11.
   activation region in vitro, which does not establish functional condensates in human beta cells.
   Nothing in this review annotates that.
 
-- Homeodomain/POU-like TF binding GTTAATNATTAAC as dimer [PMID:12453420 "Two identical protein molecules are bound to the"];
-  coactivator DCoH/PCBD1 [PMID:10966642 "which binds the coactivator, dimerization cofactor of HNF-1 (DCoH)"].
-- Renal SGLT2/glucose reabsorption [PMID:11269503 "MODY3 patients are also characterized by a"].
-- PMID:1989880 is the TCF-1 (TCF7, HMG-box, T-cell) cloning paper [PMID:1989880 "TCF-1 contained a single"]; the three
+- Homeodomain/POU-like TF binding GTTAATNATTAAC as dimer [source: PMID:12453420 "Two identical protein molecules are bound to the"];
+  coactivator DCoH/PCBD1 [source: PMID:10966642 "which binds the coactivator, dimerization cofactor of HNF-1 (DCoH)"].
+- Renal SGLT2/glucose reabsorption [source: PMID:11269503 "MODY3 patients are also characterized by a"].
+- PMID:1989880 is the TCF-1 (TCF7, HMG-box, T-cell) cloning paper [source: PMID:1989880 "TCF-1 contained a single"]; the three
   HNF1A IDA annotations citing it (DNA binding, DNA-binding TF activity, positive regulation of transcription) are
   likely alias (TCF1) confusion -> UNDECIDED, reference_review MISCITED. Activities themselves are correct for HNF1A.
-- HI link is weaker than for HNF4A: [PMID:17407387 "Birthweight and prevalence of neonatal hypoglycaemia were not increased in HNF1A-mutation carriers."]
+- HI link is weaker than for HNF4A: [source: PMID:17407387 "Birthweight and prevalence of neonatal hypoglycaemia were not increased in HNF1A-mutation carriers."]
 - insulin secretion (InterPro2GO) MARK_AS_OVER_ANNOTATED; positive regulation of insulin secretion kept NON-CORE.

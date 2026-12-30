@@ -16,7 +16,7 @@
 
 - The Proteostasis PN projection proposes ATAD3A -> GO:0000423 mitophagy from the "Autophagy-Lysosome Pathway|Autophagy substrate selection|Marking substrates for selective autophagy|Mitophagy|PINK/PRKN pathway" category in `projects/PROTEOSTASIS/reports/pn_projection/pn_projected_annotations.tsv`.
 - I did not add GO:0000423 mitophagy. The available ATAD3A literature supports mitochondrial morphology, mtDNA/nucleoid organization, mitochondrial protein synthesis, mitochondrial contact-site signaling, and secondary stress responses. I did not find direct evidence that endogenous ATAD3A marks mitochondrial cargo, recruits PINK1/PRKN machinery, functions as a mitophagy receptor, or otherwise executes mitophagy.
-- The neurodegeneration paper mentions mutant/pathology-linked mitochondrial fragmentation and mitophagy context, but its direct ATAD3A evidence is Drp1 interaction, ATAD3A oligomerization, fragmentation, mtDNA lesion, and bioenergetic defects [PMID:30914652 "ATAD3A plays a key role in neurodegeneration by linking Drp1-induced mitochondrial fragmentation to defective mtDNA maintenance"]. This is insufficient for a direct mitophagy process annotation.
+- The neurodegeneration paper mentions mutant/pathology-linked mitochondrial fragmentation and mitophagy context, but its direct ATAD3A evidence is Drp1 interaction, ATAD3A oligomerization, fragmentation, mtDNA lesion, and bioenergetic defects [source: PMID:30914652 "ATAD3A plays a key role in neurodegeneration by linking Drp1-induced mitochondrial fragmentation to defective mtDNA maintenance"]. This is insufficient for a direct mitophagy process annotation.
 
 ## Annotation review notes
 

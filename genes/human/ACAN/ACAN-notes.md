@@ -12,16 +12,16 @@ G1 (Ig + two Link modules) that binds hyaluronan, a G2 (two further Link modules
 keratan-sulfate/chondroitin-sulfate attachment region, and a C-terminal G3 (EGF + C-type lectin +
 CCP/Sushi).
 
-[file:human/ACAN/ACAN-uniprot.txt "CC   -!- DOMAIN: Two globular domains, G1 and G2, comprise the N-terminus of the"]
+[source: file:human/ACAN/ACAN-uniprot.txt "DOMAIN: Two globular domains, G1 and G2, comprise the N-terminus of the"]
 
-[file:human/ACAN/ACAN-uniprot.txt "CC   -!- FUNCTION: This proteoglycan is a major component of extracellular"]
-[file:human/ACAN/ACAN-uniprot.txt "CC       resist compression in cartilage. It binds avidly to hyaluronic acid via"]
+[source: file:human/ACAN/ACAN-uniprot.txt "FUNCTION: This proteoglycan is a major component of extracellular"]
+[source: file:human/ACAN/ACAN-uniprot.txt "resist compression in cartilage. It binds avidly to hyaluronic acid via"]
 
 Secreted; UniProt subcellular location is extracellular matrix, and expression is essentially
 restricted to cartilage plus a distinct CNS pool in perineuronal nets.
 
-[file:human/ACAN/ACAN-uniprot.txt "CC   -!- SUBCELLULAR LOCATION: Secreted, extracellular space, extracellular"]
-[file:human/ACAN/ACAN-uniprot.txt "CC       (PubMed:36213313). Restricted to cartilage (PubMed:7524681)."]
+[source: file:human/ACAN/ACAN-uniprot.txt "SUBCELLULAR LOCATION: Secreted, extracellular space, extracellular"]
+[source: file:human/ACAN/ACAN-uniprot.txt "(PubMed:36213313). Restricted to cartilage (PubMed:7524681)."]
 
 ## Core biology
 
@@ -30,50 +30,50 @@ through G1, each junction stabilised by a HAPLN link protein, generating >200 MD
 dense negative charge of the ~100 chondroitin-sulfate chains draws in water; the resulting swelling
 pressure, restrained by the collagen II network, is what makes cartilage resist compression.
 
-[PMID:25701227 "is the principal load-bearing proteoglycan of cartilage"]
-[PMID:25701227 "These large aggregates generate a densely-packed, hydrated gel enmeshed in a network of reinforcing collagen fibrils and other proteoglycans"]
-[PMID:25701227 "The G1/hyaluronan/link protein ternary complex is very stable thereby immobilizing the aggrecan into enormous complexes that maintain a stable network and provide mechanical properties to cartilage."]
-[PMID:27068509 "Negatively charged glycans on the surface of aggrecan attract water and therefore confer resistance to compression."]
+[source: PMID:25701227 "is the principal load-bearing proteoglycan of cartilage"]
+[source: PMID:25701227 "These large aggregates generate a densely-packed, hydrated gel enmeshed in a network of reinforcing collagen fibrils and other proteoglycans"]
+[source: PMID:25701227 "The G1/hyaluronan/link protein ternary complex is very stable thereby immobilizing the aggrecan into enormous complexes that maintain a stable network and provide mechanical properties to cartilage."]
+[source: PMID:27068509 "Negatively charged glycans on the surface of aggrecan attract water and therefore confer resistance to compression."]
 
 **Hyaluronan binding is now structurally and biophysically nailed down for the human protein.**
 Otsuka et al. 2025 solved the cocrystal structure of the human ACAN G1 region with an HA
 decasaccharide and measured the affinity by biolayer interferometry. This matters for curation:
 GOA still carries hyaluronic acid binding only as an InterPro IEA.
 
-[PMID:40273987 "Amino acid numbering corresponds to human ACAN (UniProt ID# P16112)"]
-[PMID:40273987 "We demonstrate that the single immunoglobulin domain and the two Link modules that comprise the G1 region form a single structural unit, and that HA is clamped inside a groove that spans the length of the tandem Link domains."]
-[PMID:40273987 "In these experiments, ACAN binds to immobilized HA with an affinity of 234 nM, which is consistent with the value of 226 nM reported in an earlier study using surface plasmon resonance"]
+[source: PMID:40273987 "Amino acid numbering corresponds to human ACAN (UniProt ID# P16112)"]
+[source: PMID:40273987 "We demonstrate that the single immunoglobulin domain and the two Link modules that comprise the G1 region form a single structural unit, and that HA is clamped inside a groove that spans the length of the tandem Link domains."]
+[source: PMID:40273987 "In these experiments, ACAN binds to immobilized HA with an affinity of 234 nM, which is consistent with the value of 226 nM reported in an earlier study using surface plasmon resonance"]
 
 **The G3 C-type lectin binds other matrix proteins.** Tenascins, fibulins, sulfated glycolipids.
 Human missense variants in this repeat cause familial osteochondritis dissecans and both reduce
 secretion and reduce ligand binding.
 
-[PMID:25701227 "Moreover, the G3 domain of aggrecan interacts with tenascins, fibulins and sulfated glycolipids"]
-[PMID:20137779 "Binding studies with recombinant mutated and wild-type G3 proteins showed loss of fibulin-1, fibulin-2, and tenascin-R interactions for the V2303M protein."]
-[PMID:35338222 "The variant proteins also showed decreased binding to known cartilage extracellular matrix ligands."]
-[PMID:35338222 "Functional studies showed that neither recombinant variant proteins, nor full-length variant aggrecan proteoglycan from heterozygous patient cartilage, were secreted to the same level as wild-type aggrecan."]
+[source: PMID:25701227 "Moreover, the G3 domain of aggrecan interacts with tenascins, fibulins and sulfated glycolipids"]
+[source: PMID:20137779 "Binding studies with recombinant mutated and wild-type G3 proteins showed loss of fibulin-1, fibulin-2, and tenascin-R interactions for the V2303M protein."]
+[source: PMID:35338222 "The variant proteins also showed decreased binding to known cartilage extracellular matrix ligands."]
+[source: PMID:35338222 "Functional studies showed that neither recombinant variant proteins, nor full-length variant aggrecan proteoglycan from heterozygous patient cartilage, were secreted to the same level as wild-type aggrecan."]
 
 **COMP is a validated partner.** Solid-phase binding, calcium-dependent on COMP's side, mediated
 partly through aggrecan's GAG chains.
 
-[PMID:17588949 "Using a solid-phase binding assay, we have shown that COMP/TSP5 can bind aggrecan."]
-[PMID:17588949 "Soluble glycosaminoglycans (GAGs) partially inhibited binding, suggesting that the interaction was mediated in part through aggrecan GAG side chains."]
+[source: PMID:17588949 "Using a solid-phase binding assay, we have shown that COMP/TSP5 can bind aggrecan."]
+[source: PMID:17588949 "Soluble glycosaminoglycans (GAGs) partially inhibited binding, suggesting that the interaction was mediated in part through aggrecan GAG side chains."]
 
 **The CNS pool is perineuronal nets.** Aggrecan is the lectican most specific to PNNs, and human
 G1 and G1-G2 fragments bind PNNs on cortical neurons. Notably, HA binding contributes to but is not
 required for PNN incorporation, so there is a second, still-unidentified anchoring activity.
 
-[PMID:25701227 "Aggrecan is also expressed in the brain, and unlike other hyalectans, is expressed primarily in the perineuronal nets"]
-[PMID:40273987 "both fragments of ACAN bound highly and very specifically to PNNs on cultured cortical neurons"]
-[PMID:40273987 "Thus, these results suggest that ACAN can be recruited into PNNs independently of its HA-binding activity."]
+[source: PMID:25701227 "Aggrecan is also expressed in the brain, and unlike other hyalectans, is expressed primarily in the perineuronal nets"]
+[source: PMID:40273987 "both fragments of ACAN bound highly and very specifically to PNNs on cultured cortical neurons"]
+[source: PMID:40273987 "Thus, these results suggest that ACAN can be recruited into PNNs independently of its HA-binding activity."]
 
 **Aggrecan is a protease substrate, not a protease.** The interglobular domain between G1 and G2
 carries the aggrecanase (ADAMTS4/5) site; cleavage at Glu373-Ala374 releases the GAG-bearing bulk of
 the molecule into synovial fluid in osteoarthritis, leaving the G1 tethered to hyaluronan.
 
-[PMID:1569188 "This NH2 terminus results from cleavage of the human aggrecan core protein at the Glu 373-Ala 374 bond within the interglobular domain between the G1 and G2 domains."]
-[PMID:25701227 "An interglobular region, between G1 and G2, has a rod-like structure and harbors several protease-sensitive sites involved in the partial degradation of aggrecan in arthritis and other inflammatory diseases."]
-[file:human/ACAN/ACAN-uniprot.txt "CC       stages of human osteoarthritis is the result of cleavage by"]
+[source: PMID:1569188 "This NH2 terminus results from cleavage of the human aggrecan core protein at the Glu 373-Ala 374 bond within the interglobular domain between the G1 and G2 domains."]
+[source: PMID:25701227 "An interglobular region, between G1 and G2, has a rod-like structure and harbors several protease-sensitive sites involved in the partial degradation of aggrecan in arthritis and other inflammatory diseases."]
+[source: file:human/ACAN/ACAN-uniprot.txt "stages of human osteoarthritis is the result of cleavage by"]
 
 ## WITH/FROM resolution (the highest-yield check)
 

@@ -12,42 +12,27 @@ provider-named deep-research file was written manually.
 Core biology: APOE encodes apolipoprotein E, a secreted exchangeable
 apolipoprotein whose primary function is lipid and lipoprotein transport.
 ABCA1-dependent APOE lipidation supports cholesterol and phospholipid efflux
-[PMID:11162594 "ApoA-I and all of the other exchangeable apolipoproteins tested
-(apoA-II, apoA-IV, apoC-I, apoC-II, apoC-III, apoE) showed greater than a
-threefold increase in cholesterol and phospholipid efflux from ABCAI-GFP
-transfected cells compared to control cells."]. The C-terminal lipid-binding
+[source: PMID:11162594 "ApoA-I and all of the other exchangeable apolipoproteins tested (apoA-II, apoA-IV, apoC-I, apoC-II, apoC-III, apoE) showed greater than a threefold increase in cholesterol and phospholipid efflux from ABCAI-GFP transfected cells compared to control cells."]. The C-terminal lipid-binding
 domain is sufficient for ABCA1 lipid efflux and HDL particle assembly
-[PMID:17305370 "the CT lipid-binding domain of apoE encompassing amino acids
-222-299 is necessary and sufficient for mediating ABCA1 lipid efflux and HDL
-particle assembly."].
+[source: PMID:17305370 "the CT lipid-binding domain of apoE encompassing amino acids 222-299 is necessary and sufficient for mediating ABCA1 lipid efflux and HDL particle assembly."].
 
 Lipoprotein clearance: APOE acts as a receptor/proteoglycan ligand on
 lipoprotein particles. LRP mediates uptake and lysosomal hydrolysis of
-cholesteryl esters in apoE-enriched lipoproteins [PMID:2762297 "We conclude
-that LRP can mediate the cellular uptake and lysosomal hydrolysis of cholesteryl
-esters contained in lipoproteins that are enriched in apo E."]. Hepatic HSPG
+cholesteryl esters in apoE-enriched lipoproteins [source: PMID:2762297 "We conclude that LRP can mediate the cellular uptake and lysosomal hydrolysis of cholesteryl esters contained in lipoproteins that are enriched in apo E."]. Hepatic HSPG
 clearance of triglyceride-rich lipoproteins is mediated in part by ApoE
-[PMID:23676495 "We conclude that clearance of TRLs by hepatic HSPGs is
-atheroprotective and mediated by multivalent binding to ApoE and ApoAV."].
+[source: PMID:23676495 "We conclude that clearance of TRLs by hepatic HSPGs is atheroprotective and mediated by multivalent binding to ApoE and ApoAV."].
 
 CNS context: APOE also mediates glial/CNS lipid transport. Astrocytes expressing
 human APOE isoforms release cholesterol and phospholipids into HDL-like
-particles [PMID:12042316 "Cholesterol and phospholipids were released into the
-culture media, resulting in the generation of two types of high density
-lipoprotein (HDL)-like particles; one was associated with apoE and the other
-with apoJ."]. This supports retaining CNS lipid-transport annotations while
+particles [source: PMID:12042316 "Cholesterol and phospholipids were released into the culture media, resulting in the generation of two types of high density lipoprotein (HDL)-like particles; one was associated with apoE and the other with apoJ."]. This supports retaining CNS lipid-transport annotations while
 keeping downstream synaptic, neurite, and behavior annotations as non-core
 phenotypes.
 
 Amyloid and immune interactions: APOE has credible Alzheimer-relevant
 interactions with amyloid-beta, tau, TREM2/LILRB4, extracellular vesicles, and
 other partners, but these should not displace the core lipid/lipoprotein
-function. ApoE affects amyloid-beta oligomer/fibril growth [PMID:25207746 "apoE
-binds primarily to and affects the growth of oligomers that lead to the nuclei
-required for fibril growth."] and APOE-containing lipoprotein particles can act
-as TREM2 ligands [PMID:27477018 "we identified a set of lipoprotein particles
-(including LDL) and apolipoproteins (including CLU/APOJ and APOE) as ligands of
-TREM2."]. These were retained as non-core or marked over-annotated when the term
+function. ApoE affects amyloid-beta oligomer/fibril growth [source: PMID:25207746 "apoE binds primarily to and affects the growth of oligomers that lead to the nuclei required for fibril growth."] and APOE-containing lipoprotein particles can act
+as TREM2 ligands [source: PMID:27477018 "we identified a set of lipoprotein particles (including LDL) and apolipoproteins (including CLU/APOJ and APOE) as ligands of TREM2."]. These were retained as non-core or marked over-annotated when the term
 was only generic `protein binding`.
 
 Knowledge gaps to curate:

@@ -11,34 +11,34 @@ G1, relieving their repression of E2F and driving the G1/S transition.
 - UniProt FUNCTION: "Ser/Thr-kinase component of cyclin D-CDK4 (DC) complexes that
   phosphorylate and inhibit members of the retinoblastoma (RB) protein family including
   RB1 and regulate the cell-cycle during G(1)/S transition." [file:human/CDK4/CDK4-uniprot.txt]
-- [PMID:19237555 "Cyclin-dependent kinase 4 (CDK4)/cyclin D complexes are expressed early in the G(1) phase of the cell cycle and stimulate the expression of genes required for G(1) progression by phosphorylation of the product of the retinoblastoma gene, pRb."]
-- [PMID:22094256 "These complexes promote G1-S transition in cancer cells by phosphorylating critical substrates, of which the Retinoblastoma tumor suppressor protein, RB1, as well as the related family members, RBL1 (p107) and RBL2 (p130), remain best characterized."]
-- [PMID:19237565 "The cyclin D1-cyclin-dependent kinase 4 (CDK4) complex is a key regulator of the transition through the G(1) phase of the cell cycle."]
+- [source: PMID:19237555 "Cyclin-dependent kinase 4 (CDK4)/cyclin D complexes are expressed early in the G(1) phase of the cell cycle and stimulate the expression of genes required for G(1) progression by phosphorylation of the product of the retinoblastoma gene, pRb."]
+- [source: PMID:22094256 "These complexes promote G1-S transition in cancer cells by phosphorylating critical substrates, of which the Retinoblastoma tumor suppressor protein, RB1, as well as the related family members, RBL1 (p107) and RBL2 (p130), remain best characterized."]
+- [source: PMID:19237565 "The cyclin D1-cyclin-dependent kinase 4 (CDK4) complex is a key regulator of the transition through the G(1) phase of the cell cycle."]
 
 ## Activation and regulation
 
 - Requires BOTH binding of a D-type cyclin (CCND1/2/3) AND activation-loop phosphorylation
   at Thr172 (UniProt ACTIVITY REGULATION; MOD_RES 172 phosphothreonine).
 - Cyclin binding is obligatory and is the meaningful MF underlying the many D-cyclin
-  "protein binding" rows. [PMID:11896535 "immune complexes consisting of cyclin D2 and cdk4 or cyclin D3 and cdk4 were both functional and phosphorylated the RB protein in vitro."]
+  "protein binding" rows. [source: PMID:11896535 "immune complexes consisting of cyclin D2 and cdk4 or cyclin D3 and cdk4 were both functional and phosphorylated the RB protein in vitro."]
 - CIP/KIP proteins (p21/CDKN1A, p27/CDKN1B, p57/CDKN1C) both promote assembly and, at
   higher stoichiometry, inhibit; they are assembly factors, not only inhibitors.
-  [PMID:9106657 "the CDK inhibitors p21(CIP), p27(KIP), and p57(KIP2) all promote the association of cdk4 with the D-type cyclins."]
+  [source: PMID:9106657 "the CDK inhibitors p21(CIP), p27(KIP), and p57(KIP2) all promote the association of cdk4 with the D-type cyclins."]
 - INK4 proteins (p16/CDKN2A, p15/CDKN2B, p18/CDKN2C, p19/CDKN2D) specifically bind and
   inhibit CDK4/6.
-  [PMID:8259215 "p16 binds to CDK4 and inhibits the catalytic activity of the CDK4/cyclin D enzymes."]
-  [PMID:7603984 "p16ink4 specifically binds and inhibits the cyclin-dependent kinases 4 and 6."]
+  [source: PMID:8259215 "p16 binds to CDK4 and inhibits the catalytic activity of the CDK4/cyclin D enzymes."]
+  [source: PMID:7603984 "p16ink4 specifically binds and inhibits the cyclin-dependent kinases 4 and 6."]
 - Hsp90-Cdc37 chaperone stabilizes/matures CDK4 before complex assembly.
-  [PMID:9150368 "Cdc37 protein specifically interacts with Cdk4 and Cdk6, but not with Cdc2, Cdk2, Cdk3, Cdk5"]
-  [PMID:27339980 "cryo-electron microscopy structure of the Hsp90-Cdc37-Cdk4 kinase complex."]
+  [source: PMID:9150368 "Cdc37 protein specifically interacts with Cdk4 and Cdk6, but not with Cdc2, Cdk2, Cdk3, Cdk5"]
+  [source: PMID:27339980 "cryo-electron microscopy structure of the Hsp90-Cdc37-Cdk4 kinase complex."]
 
 ## Localization
 
 Cytoplasmic when uncomplexed; cyclin D-CDK4 assembles in the cytoplasm, accumulates at
 the nuclear membrane and enters the nucleus at the G1→S transition, colocalizing with RB1.
 Also present in nucleoli and heterochromatin lumps.
-[PMID:18827403 "They accumulated on the cytosolic surfaces of the nuclear pores and then were arrested at the nuclear membrane"]
-[PMID:18827403 "the complex was released into the nucleus and colocalized with pRb there, which led to pRb phosphorylation and DNA synthesis."]
+[source: PMID:18827403 "They accumulated on the cytosolic surfaces of the nuclear pores and then were arrested at the nuclear membrane"]
+[source: PMID:18827403 "the complex was released into the nucleus and colocalized with pRb there, which led to pRb phosphorylation and DNA synthesis."]
 Core functional location = nucleus/nucleoplasm (site of RB phosphorylation); cytosol =
 resting/assembly pool.
 

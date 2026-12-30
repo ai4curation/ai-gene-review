@@ -19,14 +19,14 @@ factor receptor Kit; SCFR / c-Kit / CD117). All assertions carry inline provenan
   SCF binding drives receptor homodimerization, relieving juxtamembrane autoinhibition and
   enabling reciprocal trans-autophosphorylation, which activates the kinase and creates
   phosphotyrosine docking sites for SH2/PTB effectors
-  [PMID:17662946 "KIT dimerization is driven by SCF binding whose sole role is to bring two KIT molecules together"].
+  [source: PMID:17662946 "KIT dimerization is driven by SCF binding whose sole role is to bring two KIT molecules together"].
 - Ligand-independent constitutive kinase activation is the disease mechanism (D816V, JM
   ITDs)
-  [PMID:21640708 "induced constitutive activation of c-KIT kinase in the absence of ligand"].
+  [source: PMID:21640708 "induced constitutive activation of c-KIT kinase in the absence of ligand"].
 - KIT has intrinsic catalytic activity increased by ligand-induced dimerization
-  [PMID:20100931 "Unlike the BCR, KIT possesses inherent catalytic activity which is increased upon SCF-induced KIT dimerization"].
+  [source: PMID:20100931 "Unlike the BCR, KIT possesses inherent catalytic activity which is increased upon SCF-induced KIT dimerization"].
 - Early demonstration of ligand-induced dimerization coupled to kinase activation
-  [PMID:1721869 "dimerization of the receptor is correlated with activation of its kinase"].
+  [source: PMID:1721869 "dimerization of the receptor is correlated with activation of its kinase"].
 
 ## Downstream signaling (the Kit signaling pathway, GO:0038109)
 
@@ -36,8 +36,8 @@ factor receptor Kit; SCFR / c-Kit / CD117). All assertions carry inline provenan
   pathway by phosphorylation of PIK3R1"; "Promotes activation of STAT family members
   STAT1, STAT3, STAT5A and STAT5B".
 - STAT activation downstream of KIT is experimentally established
-  [PMID:21135090 "STAT1, -3, and -5 proteins are activated downstream of the KIT-Asp(816) mutant"];
-  [PMID:21135090 "can directly phosphorylate STATs on the activation-specific tyrosine residues in vitro"].
+  [source: PMID:21135090 "STAT1, -3, and -5 proteins are activated downstream of the KIT-Asp(816) mutant"];
+  [source: PMID:21135090 "can directly phosphorylate STATs on the activation-specific tyrosine residues in vitro"].
 - Effector recruitment: KIT phosphotyrosines are bound by SH2-domain proteins GRB2/GRB7
   (PMID:10377264), PI3K regulatory subunit PIK3R1 (PMID:1382595, PMID:7537096,
   PMID:25241761), PLCG1, SHP2/PTPN11 (PMID:7523381), SHP1/PTPN6, PTPRU (PMID:10397721),
@@ -56,19 +56,19 @@ factor receptor Kit; SCFR / c-Kit / CD117). All assertions carry inline provenan
   gain of function → GIST, mastocytosis (D816V), subsets of AML, germ-cell tumors,
   melanoma (UniProt variants; PMID:9990072 D816V mastocytosis).
 - Mast-cell effector responses shown to be KIT/SCF dependent (in a CD72 study)
-  [PMID:20100931 "significantly reducing SCF-induced human mast cell chemotaxis"].
+  [source: PMID:20100931 "significantly reducing SCF-induced human mast cell chemotaxis"].
 - SCF-activated KIT induces actin reorganization and chemotaxis
-  [PMID:1721869 "induce circular actin reorganization"].
+  [source: PMID:1721869 "induce circular actin reorganization"].
 
 ## Localization
 
 - Mature full-length KIT functions at the **plasma membrane** (type I topology: ectodomain
   external, kinase domain cytoplasmic) (UniProt SUBCELLULAR LOCATION; deep-research).
 - The KIT ectodomain is shed by TACE/ADAM17, producing a soluble extracellular form
-  [PMID:14625290 "release of c-Kit ectodomain"].
+  [source: PMID:14625290 "release of c-Kit ectodomain"].
 - TR-KIT, a truncated intracellular isoform (P10721-4), is cytoplasmic and expressed in
   haploid germ cells / spermatozoa
-  [PMID:20601678 "localized both in the equatorial segment and in the sub-acrosomal region"].
+  [source: PMID:20601678 "localized both in the equatorial segment and in the sub-acrosomal region"].
 
 ## Points relevant to specific annotations
 
@@ -84,6 +84,6 @@ factor receptor Kit; SCFR / c-Kit / CD117). All assertions carry inline provenan
   UNDECIDED.
 - GO:1905065 vSMC differentiation (IDA PMID:19088079): paper foregrounds miR-221/PDGF; KIT
   is a downregulated target whose loss shifts vSMC to a less contractile phenotype
-  [PMID:19088079 "down-regulation of the targets c-Kit and p27Kip1"] — peripheral, non-core.
+  [source: PMID:19088079 "down-regulation of the targets c-Kit and p27Kip1"] — peripheral, non-core.
 - Plasma membrane (GO:0005886) has one IBA/IDA/IEA plus a large block of Reactome TAS rows;
   all ACCEPT (correct core location).

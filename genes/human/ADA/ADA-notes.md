@@ -19,11 +19,11 @@ review is grounded in the UniProt record, the seeded GOA, and the 18 cached
   [source: file:human/ADA/ADA-uniprot.txt "Binds 1 zinc ion per subunit"] (UniProt)
 - Central to purine catabolism / adenosine homeostasis. Loss causes toxic accumulation of
   (deoxy)adenosine and dATP; disease = ADA-SCID (T-B-NK- SCID), OMIM 102700.
-  [PMID:9361033 "directly with the accumulation of the toxic metabolites deoxyATP and deoxyadenosine"]
+  [source: PMID:9361033 "directly with the accumulation of the toxic metabolites deoxyATP and deoxyadenosine"]
 
 ## Localization
 - Predominantly cytosolic. Also lysosomal (~10% of activity in fibroblast lysosomes)
-  [PMID:8452534 "adenosine deaminase (ADA) activity that accounts for approximately 10% of the total ADA activity"].
+  [source: PMID:8452534 "adenosine deaminase (ADA) activity that accounts for approximately 10% of the total ADA activity"].
 - Ecto-ADA: a genuine second localization/role at the cell surface, tethered by CD26/DPP4
   (peripheral membrane, extracellular side). Ecto-ADA/CD26 catabolizes extracellular adenosine
   (endothelium under hypoxia), acts as a T-cell costimulatory molecule, and regulates
@@ -209,4 +209,4 @@ advisories persist; cache recovery alone does not resolve those advisory scopes.
 
 ## 2026-11-21 ORGANELLES peroxisome/lysosome batch 1
 
-- Lysosome (IDA PMID:8452534, IEA SL-0158 from the same UniProt line): KEEP_AS_NON_CORE kept, reasons extended. The activity itself is measured in Percoll-purified fibroblast lysosomes and is ADA1-like (deoxycoformycin- and EHNA-sensitive, neutral pH optimum) [PMID:8452534 "Human fibroblast lysosomes, purified on Percoll density gradients, contain an adenosine deaminase (ADA) activity that accounts for approximately 10% of the total ADA activity"]. The authors propose a function for the lysosomal pool rather than autophagic turnover, unlike the SOD1 rat study. PMC1132295 returned no full text (2026-11-21), so marker controls and latency were not read. No lumen row (no signal peptide or M6P route; one line). Open question: cargo versus resident, testable by blocking autophagy.
+- Lysosome (IDA PMID:8452534, IEA SL-0158 from the same UniProt line): KEEP_AS_NON_CORE kept, reasons extended. The activity itself is measured in Percoll-purified fibroblast lysosomes and is ADA1-like (deoxycoformycin- and EHNA-sensitive, neutral pH optimum) [source: PMID:8452534 "Human fibroblast lysosomes, purified on Percoll density gradients, contain an adenosine deaminase (ADA) activity that accounts for approximately 10% of the total ADA activity"]. The authors propose a function for the lysosomal pool rather than autophagic turnover, unlike the SOD1 rat study. PMC1132295 returned no full text (2026-11-21), so marker controls and latency were not read. No lumen row (no signal peptide or M6P route; one line). Open question: cargo versus resident, testable by blocking autophagy.

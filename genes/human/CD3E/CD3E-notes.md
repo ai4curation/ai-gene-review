@@ -40,7 +40,7 @@ Report: CD3E-deep-research-falcon.md. It is mostly built on reviews (Mariuzza 20
 Note: core function 1 is now GO:0030159 signaling receptor complex adaptor activity, contributing to GO:0004888. This follows the CD3D/CD3E/CD3G harmonisation and replaces the older "Core functions" list above. The report has no evidence that conflicts with that change, or with the MARK_AS_OVER_ANNOTATED call on the contributes_to MHC class II receptor activity row.
 
 ### Claims adopted
-- CD3E is the main LCK-recruiting CD3 chain, through ionic binding of its BRS to the LCK Unique domain [PMID:28659468 "CD3ε is the only CD3 chain that can efficiently interact with Lck"]. Added to the description, the core function 2 (GO:1990782) description and its supported_by, and the supported_by of the GO:0019901 MODIFY row. The action is unchanged.
+- CD3E is the main LCK-recruiting CD3 chain, through ionic binding of its BRS to the LCK Unique domain [source: PMID:28659468 "CD3ε is the only CD3 chain that can efficiently interact with Lck"]. Added to the description, the core function 2 (GO:1990782) description and its supported_by, and the supported_by of the GO:0019901 MODIFY row. The action is unchanged.
 - Ligation exposes an RK motif that binds the LCK SH3 domain [PMID:32690949, abstract only]. Added to the description and to core function 2.
 - CD3E recruits LCK and NCK before ITAM phosphorylation [PMID:38779683]. Added to core function 2 supported_by.
 - Mono-phosphorylated CD3E ITAMs recruit the inhibitory kinase CSK [PMID:32730808, abstract only]. Added to the description and core function 2. CSK is a tyrosine kinase, so this falls within GO:1990782 and needs no new term.

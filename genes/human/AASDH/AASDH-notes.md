@@ -16,14 +16,11 @@ malonate and methylmalonate". Fatty acid metabolism is correct *for ACSF3*.
 
 AASDH is not that enzyme. It is a **β-alanine-activating enzyme**:
 
-- [PMID:24467666, "We conclude that ACSF4-U26 is a β-alanine-activating enzyme"]
+- [source: PMID:24467666 "We conclude that ACSF4-U26 is a β-alanine-activating enzyme"]
 - Near-absolute specificity —
-  [PMID:24467666, "Competition experiments with various amino acids indicated that the reaction was
-  almost specific for β-alanine, and a KM of ~ 5 μm was calculated for this
-  reaction."]
+  [source: PMID:24467666 "Competition experiments with various amino acids indicated that the reaction was almost specific for β-alanine, and a KM of ~ 5 μm was calculated for this reaction."]
 - Mechanism requires the phosphopantetheine arm —
-  [PMID:24467666, "The bond was
-  not formed in a point mutant lacking the phosphopantetheine attachment site."]
+  [source: PMID:24467666 "The bond was not formed in a point mutant lacking the phosphopantetheine attachment site."]
 
 **β-alanine is a β-amino acid, not a fatty acid.** So the one annotation this gene has
 describes its paralog's substrate, not its own. The shared basis is the ATP-dependent
@@ -45,13 +42,13 @@ Established biochemistry (mouse recombinant enzyme, PMID:24467666):
 
 1. ATP-dependent activation of β-alanine → covalent thioester with the enzyme's own
    phosphopantetheine group. UniProt states it directly
-   [file:human/AASDH/AASDH-uniprot.txt, "CC   -!- FUNCTION: Covalently binds beta-alanine in an ATP-dependent manner to"].
+   [source: file:human/AASDH/AASDH-uniprot.txt "FUNCTION: Covalently binds beta-alanine in an ATP-dependent manner to"].
 2. Domain architecture matches: an adenylation domain plus a **Carrier domain (553–630)** —
    the phosphopantetheine attachment point — plus ATP-binding sites.
 
 What is **not** known, and must not be invented: the physiological acceptor. The paper is
 careful about this — transfer onto thiols was observed but judged
-[PMID:24467666, "physiologically irrelevant"], and UniProt says the product is transferred "to
+[source: PMID:24467666 "physiologically irrelevant"], and UniProt says the product is transferred "to
 an, as yet, unknown acceptor". So no downstream pathway or process annotation is proposed beyond
 β-alanine metabolism itself.
 

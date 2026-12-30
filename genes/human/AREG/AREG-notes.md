@@ -19,41 +19,41 @@ Newly cached: PMID:17607000, 2325643, 1333777, 24315098, 26317471, 18946024, 276
 ## Gene product
 
 - 252-residue type I transmembrane precursor; mature growth factor is residues 101-187 with
-  an EGF-like domain (UniProt). [PMID:2325643 "The 84-amino-acid mature protein is embedded within a 252-amino-acid transmembrane precursor"]
+  an EGF-like domain (UniProt). [source: PMID:2325643 "The 84-amino-acid mature protein is embedded within a 252-amino-acid transmembrane precursor"]
 - First purified from conditioned medium of PMA-treated MCF-7 cells.
-  [PMID:3413110 "It has been purified to apparent homogeneity from serum-free conditioned medium of MCF-7 human breast carcinoma cells"]
+  [source: PMID:3413110 "It has been purified to apparent homogeneity from serum-free conditioned medium of MCF-7 human breast carcinoma cells"]
 - Bifunctional: stimulates normal epithelial cells and fibroblasts, inhibits some carcinoma lines.
-  [PMID:2325643 "it interacts with the EGF/TGF-alpha receptor to promote the growth of normal epithelial cells"]
+  [source: PMID:2325643 "it interacts with the EGF/TGF-alpha receptor to promote the growth of normal epithelial cells"]
 
 ## Molecular function: EGFR ligand
 
-- Binds EGFR, less well than EGF. [PMID:2466334 "Amphiregulin binds to the EGF receptor but not as well as EGF does."]
-- Low-affinity ligand class. [PMID:27635238 "In particular, AREG is often regarded as a low-affinity ligand for the EGFR."]
-- Activates EGFR kinase. [PMID:1333777 "AR, like EGF or TGF-alpha stimulated the phosphorylation of the epidermal growth factor receptor (EGF-R) on tyrosine residues."]
+- Binds EGFR, less well than EGF. [source: PMID:2466334 "Amphiregulin binds to the EGF receptor but not as well as EGF does."]
+- Low-affinity ligand class. [source: PMID:27635238 "In particular, AREG is often regarded as a low-affinity ligand for the EGFR."]
+- Activates EGFR kinase. [source: PMID:1333777 "AR, like EGF or TGF-alpha stimulated the phosphorylation of the epidermal growth factor receptor (EGF-R) on tyrosine residues."]
 - Couples through EGFR to ERBB2/3/4 in Ba/F3 panels.
-  [PMID:8702723 "EGF, TGF-alpha, AR, and HB-EGF all stimulated qualitatively similar patterns of erbB family receptor tyrosine phosphorylation and coupling to physiologic responses."]
-- Keratinocyte mitogen. [PMID:2466334 "Amphiregulin fully supplants the requirement for EGF or transforming growth factor-alpha in murine keratinocyte growth"]
+  [source: PMID:8702723 "EGF, TGF-alpha, AR, and HB-EGF all stimulated qualitatively similar patterns of erbB family receptor tyrosine phosphorylation and coupling to physiologic responses."]
+- Keratinocyte mitogen. [source: PMID:2466334 "Amphiregulin fully supplants the requirement for EGF or transforming growth factor-alpha in murine keratinocyte growth"]
 
 Decision: core MF growth factor activity (GO:0008083); second core GO:0030297. EGFR-binding rows
 (IBA, IEA) MODIFY to GO:0048018 per decision 4. The AREG IPI partners are S100A4 (twice), CYSRT1
 and KRTAP10-8; none is the signalling receptor, so all four protein-binding rows are REMOVE under the
 protein-binding policy, not MODIFY.
 
-- S100A4 binds AREG with high affinity. [PMID:19740107 "S100A4 selectively interacted with a number of epidermal growth factor receptor (EGFR) ligands, demonstrating highest affinity for amphiregulin."]
+- S100A4 binds AREG with high affinity. [source: PMID:19740107 "S100A4 selectively interacted with a number of epidermal growth factor receptor (EGFR) ligands, demonstrating highest affinity for amphiregulin."]
   S100A4 is a modulator, not a co-receptor, so the betaglycan-type carve-out does not obviously apply
   either. Raised as a suggested question.
 
 ## Processing, shedding and location
 
 - Cell-surface proAR; TACE shedding after GPCR stimulation (full text cached).
-  [PMID:12743035 "Moreover, the expression and cell surface localization of these ligands were confirmed by flow cytometry using ectodomain-specific antibodies"]
-  [PMID:12743035 "stimulation with the GPCR agonists LPA or carbachol specifically results in metalloprotease cleavage and release of amphiregulin (AR)"]
+  [source: PMID:12743035 "Moreover, the expression and cell surface localization of these ligands were confirmed by flow cytometry using ectodomain-specific antibodies"]
+  [source: PMID:12743035 "stimulation with the GPCR agonists LPA or carbachol specifically results in metalloprotease cleavage and release of amphiregulin (AR)"]
 - AREG is required for GPCR-induced EGFR signalling and proliferation.
-  [PMID:12743035 "AR gene silencing by siRNA or inhibition of AR biological activity by neutralizing antibodies and heparin prevents GPCR-induced EGFR tyrosine phosphorylation, downstream mitogenic signalling events, cell proliferation, migration and activation of the survival mediator Akt/PKB."]
+  [source: PMID:12743035 "AR gene silencing by siRNA or inhibition of AR biological activity by neutralizing antibodies and heparin prevents GPCR-induced EGFR tyrosine phosphorylation, downstream mitogenic signalling events, cell proliferation, migration and activation of the survival mediator Akt/PKB."]
 - ER exit via the cornichon cargo receptor; transit, not residence.
-  [PMID:17607000 "Human CNIH and Drosophila Cni are primarily localized in the endoplasmic reticulum and associate with immature TGFalpha family proteins."]
+  [source: PMID:17607000 "Human CNIH and Drosophila Cni are primarily localized in the endoplasmic reticulum and associate with immature TGFalpha family proteins."]
 - Endocytosis of unshed proAR and inner nuclear membrane targeting.
-  [PMID:18946024 "ProAR translocates from the plasma membrane to the inner nuclear membrane"]
+  [source: PMID:18946024 "ProAR translocates from the plasma membrane to the inner nuclear membrane"]
 
 Decisions: GOA has no plasma membrane row; added NEW GO:0005886 (IDA, PMID:12743035) because TM segment
 plus surface flow cytometry agree. Membrane (SubCell IEA) TOO_GENERAL; cytoplasm (mouse IEA) TOO_GENERAL
@@ -64,9 +64,9 @@ membrane as the translated product; treated like the other transit rows.
 
 ## Physiology (mouse)
 
-- Mammary ductal outgrowth. [PMID:10331984 "specific loss of AR severely stunted ductal outgrowth during puberty"]
-- Treg-derived AREG in tissue repair. [PMID:26317471 "selective Treg cell deficiency in amphiregulin leads to severe acute lung damage"]
-  [PMID:24315098 "Muscle Treg cells expressed the growth factor Amphiregulin, which acted directly on muscle satellite cells in vitro and improved muscle repair in vivo"]
+- Mammary ductal outgrowth. [source: PMID:10331984 "specific loss of AR severely stunted ductal outgrowth during puberty"]
+- Treg-derived AREG in tissue repair. [source: PMID:26317471 "selective Treg cell deficiency in amphiregulin leads to severe acute lung damage"]
+  [source: PMID:24315098 "Muscle Treg cells expressed the growth factor Amphiregulin, which acted directly on muscle satellite cells in vitro and improved muscle repair in vivo"]
 
 None of these are in GOA for human AREG. I did not propose NEW process rows: they are mouse data and
 the processes (mammary gland development, tissue repair) are organ-level outcomes of EGFR activation.

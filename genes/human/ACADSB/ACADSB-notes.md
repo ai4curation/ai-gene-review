@@ -8,24 +8,24 @@ transit peptide (residues 1..33) cleaved to give the mature matrix enzyme.
 ## Identity and family
 
 - Member of the acyl-CoA dehydrogenase (ACAD) family: "Belongs to the acyl-CoA
-  dehydrogenase family." [file:human/ACADSB/ACADSB-uniprot.txt "Belongs to the acyl-CoA dehydrogenase family."].
+  dehydrogenase family." [source: file:human/ACADSB/ACADSB-uniprot.txt "Belongs to the acyl-CoA dehydrogenase family."].
 - FAD-dependent flavoprotein oxidoreductase; EC 1.3.8.1 (short-chain acyl-CoA:ETF
   oxidoreductase) and EC 1.3.8.5 (2-methylbutanoyl-CoA:ETF oxidoreductase). Recombinant
   human SBCAD was originally isolated as "a novel member (gene symbol ACADSB) of the ACD
   gene family" with "significant sequence similarity to other members of the acyl-CoA
   dehydrogenase family, with the greatest homology (38%) to the short chain acyl-CoA
-  dehydrogenase" [PMID:7698750 "with the greatest homology (38%) to the short"].
+  dehydrogenase" [source: PMID:7698750 "with the greatest homology (38%) to the short"].
 
 ## Molecular function (core)
 
 - Catalyzes the FAD-dependent, ETF-coupled alpha,beta-dehydrogenation of acyl-CoA
   thioesters. UniProt: "catalyzes the proR-proR stereospecific alpha,beta-dehydrogenation
   of fatty acyl-CoA thioesters using the electron transfer flavoprotein (ETF) as their
-  physiologic electron acceptor" [file:human/ACADSB/ACADSB-uniprot.txt "physiologic electron acceptor"].
+  physiologic electron acceptor" [source: file:human/ACADSB/ACADSB-uniprot.txt "physiologic electron acceptor"].
 - Substrate specificity: short and branched chain acyl-CoAs. Recombinant human protein has
   "activity toward the short branched chain acyl-CoA derivatives ((S)-2-methylbutyryl-CoA,
   isobutyryl-CoA, and 2-methylhexanoyl-CoA), as well as toward the short straight chain
-  acyl-CoAs (butyryl-CoA and hexanoyl-CoA)" [PMID:7698750 "((S)-2-methylbutyryl-CoA, isobutyryl-CoA, and 2-methylhexanoyl-CoA)"].
+  acyl-CoAs (butyryl-CoA and hexanoyl-CoA)" [source: PMID:7698750 "((S)-2-methylbutyryl-CoA, isobutyryl-CoA, and 2-methylhexanoyl-CoA)"].
 - The physiologically important reaction is dehydrogenation of (S)-2-methylbutyryl-CoA to
   tiglyl-CoA in isoleucine catabolism. Reactome: "Mitochondrial 2-methyl branched-chain
   acyl-CoA dehydrogenase (ACADSB) catalyzes the reaction of alpha-methylbutyryl-CoA and FAD
@@ -34,7 +34,7 @@ transit peptide (residues 1..33) cleaved to give the mature matrix enzyme.
   (BINDING 174..183, 207..209, 319, 330, 387..391, 416..418) established by the 2JIF crystal
   structure. FAD binding is a core molecular function (GO:0050660), consistent with the
   flavoprotein family assignment.
-- Homotetramer: "Homotetramer." [file:human/ACADSB/ACADSB-uniprot.txt "Homotetramer."], confirmed
+- Homotetramer: "Homotetramer." [source: file:human/ACADSB/ACADSB-uniprot.txt "Homotetramer."], confirmed
   by the crystal structure (2JIF; SGC) and by PMID:11013134 ("both wild-type proteins are
   imported into mitochondria and form tetramers"). This is the basis of the GO:0042802
   identical protein binding IDA annotation (self-association into the homotetramer).
@@ -51,8 +51,7 @@ transit peptide (residues 1..33) cleaved to give the mature matrix enzyme.
   activity" IEA from the hexanoyl-CoA reaction (RHEA:43464). This is a real in vitro activity
   but not the biological role of the enzyme (over-annotation of substrate breadth).
 - Valproyl-CoA: SBCAD is "the most probable candidate for the first dehydrogenation step of
-  VPA beta-oxidation" and is competitively inhibited by valproyl-CoA [PMID:21430231 "the first
-  dehydrogenation step of VPA"; "did inhibit SBCAD activity by a purely competitive mechanism"].
+  VPA beta-oxidation" and is competitively inhibited by valproyl-CoA [source: PMID:21430231 "the first dehydrogenation step of VPA"] [source: PMID:21430231 "did inhibit SBCAD activity by a purely competitive mechanism"].
   Xenobiotic/drug metabolism, not a distinct GO function beyond the dehydrogenase activity.
 
 ## Biological process (core)
@@ -60,21 +59,20 @@ transit peptide (residues 1..33) cleaved to give the mature matrix enzyme.
 - L-isoleucine catabolism. UniProt PATHWAY "Amino-acid degradation; L-isoleucine degradation"
   and FUNCTION: "Plays an important role in the metabolism of L-isoleucine by catalyzing the
   dehydrogenation of 2-methylbutyryl-CoA, one of the steps of the L-isoleucine catabolic
-  pathway" [file:human/ACADSB/ACADSB-uniprot.txt "one of the steps of the L-isoleucine catabolic"].
+  pathway" [source: file:human/ACADSB/ACADSB-uniprot.txt "one of the steps of the L-isoleucine catabolic"].
 - Genetic evidence for the isoleucine-specific role: a patient with isolated
   2-methylbutyrylglycinuria had a homozygous SBCAD exon-10-skipping mutation, and study showed
-  "it results in an isolated defect in isoleucine catabolism" [PMID:11013134 "an isolated defect
-  in isoleucine catabolism"]. This paper also distinguishes SBCAD (isoleucine) from ACAD8/IBD
+  "it results in an isolated defect in isoleucine catabolism" [source: PMID:11013134 "an isolated defect in isoleucine catabolism"]. This paper also distinguishes SBCAD (isoleucine) from ACAD8/IBD
   (valine): "indicate that ACAD-8 is a mitochondrial enzyme that functions in valine metabolism".
 - Fatty acid metabolic process: SBCAD also acts on short straight-chain acyl-CoAs (butyryl-CoA,
   hexanoyl-CoA); UniProt also lists PATHWAY "Lipid metabolism; mitochondrial fatty acid
-  beta-oxidation" [file:human/ACADSB/ACADSB-uniprot.txt "mitochondrial fatty acid beta-oxidation"].
+  beta-oxidation" [source: file:human/ACADSB/ACADSB-uniprot.txt "mitochondrial fatty acid beta-oxidation"].
   This is a genuine but secondary/non-core contribution relative to isoleucine catabolism.
 
 ## Cellular location (core)
 
 - Mitochondrial matrix. UniProt SUBCELLULAR LOCATION "Mitochondrion matrix"
-  [file:human/ACADSB/ACADSB-uniprot.txt "Mitochondrion matrix"]. Consistent with the cleaved
+  [source: file:human/ACADSB/ACADSB-uniprot.txt "Mitochondrion matrix"]. Consistent with the cleaved
   N-terminal transit peptide (1..33) and with IDA mitochondrial localization (PMID:11013134),
   HPA IDA (GO_REF:0000052), and mitochondrial proteome MS (PMID:34800366). Reactome TAS
   annotations place it in the mitochondrial matrix (GO:0005759).
@@ -84,8 +82,7 @@ transit peptide (residues 1..33) cleaved to give the mature matrix enzyme.
 - Short/branched-chain acyl-CoA dehydrogenase deficiency (SBCADD; 2-methylbutyryl-CoA
   dehydrogenase deficiency), MIM:610006, autosomal recessive. UniProt DISEASE: "a defect in
   catabolism of L-isoleucine which is characterized by an increase of 2-methylbutyrylglycine
-  and 2-methylbutyrylcarnitine in blood and urine" [file:human/ACADSB/ACADSB-uniprot.txt
-  "2-methylbutyrylglycine and 2-methylbutyrylcarnitine in"]. First case: PMID:10832746
+  and 2-methylbutyrylcarnitine in blood and urine" [source: file:human/ACADSB/ACADSB-uniprot.txt "2-methylbutyrylglycine and 2-methylbutyrylcarnitine in"]. First case: PMID:10832746
   (L222F variant; "absence of enzyme activity for the 2-MBCDase protein expressed in
   Escherichia coli"). Molecular basis / first gene mutation: PMID:11013134. Detected on
   newborn screening as elevated C5 (2-methylbutyryl) acylcarnitine; frequently benign and
@@ -126,7 +123,7 @@ The default genuine Falcon attempt ran with a 1200-second requested timeout and 
 
 ### Core chemistry and substrate scope
 
-The principal physiological reaction is (S)-2-methylbutyryl-CoA to tiglyl-CoA in isoleucine degradation. The human recombinant-enzyme study explicitly reports branched and straight-chain substrates [PMID:7698750, cached abstract; "activity toward the short branched chain acyl-CoA derivatives"]. Human patient studies independently identify this particular metabolic block [PMID:10832746, cached abstract; "2-methylbutyryl-CoA dehydrogenase"; PMID:11013134, abstract and accessible methods/figures, [PubMed](https://pubmed.ncbi.nlm.nih.gov/11013134/)]. ACADSB itself performs the dehydrogenation, so its existing isoleucine process annotation is supported by participation as well as perturbation. The reaction is one step of the pathway; the earlier unsupported wording calling it the committed step was removed.
+The principal physiological reaction is (S)-2-methylbutyryl-CoA to tiglyl-CoA in isoleucine degradation. The human recombinant-enzyme study explicitly reports branched and straight-chain substrates [source: PMID:7698750 "activity toward the short branched chain acyl-CoA derivatives"] (cached abstract). Human patient studies independently identify this particular metabolic block [source: PMID:10832746 "2-methylbutyryl-CoA dehydrogenase"] (cached abstract; also PMID:11013134, abstract and accessible methods/figures). ACADSB itself performs the dehydrogenation, so its existing isoleucine process annotation is supported by participation as well as perturbation. The reaction is one step of the pathway; the earlier unsupported wording calling it the committed step was removed.
 
 Two ontology distinctions materially change the earlier interpretation:
 

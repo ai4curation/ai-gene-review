@@ -10,7 +10,7 @@ UniProtKB: Q96C23; HGNC:24063; EC 5.1.3.3; 342 aa; PDB 1SNZ/1SO0.
   [UniProt FUNCTION: "Mutarotase that catalyzes the interconversion of beta-D-galactose and alpha-D-galactose during galactose metabolism (PubMed:12753898)... Involved in the maintenance of the equilibrium between the beta- and alpha-anomers of galactose, therefore ensuring a sufficient supply of the alpha-anomer for GALK1"]
 - Leloir pathway enzymes: GALM, GALK1, GALT, GALE [UniProt FUNCTION, PMID:30451973].
 - Also active on D-glucose (α-D-glucose ⇌ β-D-glucose) but prefers galactose over glucose
-  [PMID:12753898 abstract: "the protein has aldose 1-epimerase activity and exhibits a preference for galactose over glucose"; UniProt KM=37 mM galactose vs 54 mM glucose; kcat 12000 vs 4900 s^-1].
+  [source: PMID:12753898 "the protein has aldose 1-epimerase activity and exhibits a preference for galactose over glucose"] (abstract) (UniProt KM=37 mM galactose vs 54 mM glucose; kcat 12000 vs 4900 s^-1).
 - Catalytic residues: His-176 (proton donor / ACT_SITE), Glu-307 (proton acceptor / ACT_SITE), His-107.
   Mutagenesis: H176A -300x, E307A loss of activity, H107A -5x [UniProt FEATURES / PMID:12753898].
 - **Monomer** (SUBUNIT: Monomer, PMID:12753898 + PMID:15026423). GOA carries a NOT protein

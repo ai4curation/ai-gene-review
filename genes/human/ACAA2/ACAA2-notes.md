@@ -27,10 +27,10 @@ synthesis/cleavage reaction), and EC 3.1.2.1 / 3.1.2.- (acyl-CoA hydrolase side 
 ## Structure and mechanism (PMID:25478839, Kiema et al. 2014, abstract-only)
 
 The crystal structure (PDB 4C2J/4C2K, 2.0 Å) of human mitochondrial T1 (hT1 = ACAA2):
-- [PMID:25478839 "The structures confirm the tetrameric quaternary structure of this degradative thiolase."]
-- Active site resembles a biosynthetic tetrameric thiolase rather than the peroxisomal dimeric degradative thiolase: [PMID:25478839 "The active site is surprisingly similar to the active site of the Zoogloea ramigera biosynthetic tetrameric thiolase ... and different from the active site of the peroxisomal dimeric degradative thiolase"]
-- Intrinsic thioesterase/hydrolase activity confirmed: [PMID:25478839 "Soaking of the apo hT1 crystals with octanoyl-CoA resulted in a crystal structure in complex with CoA owing to the intrinsic acyl-CoA thioesterase activity of hT1. Solution studies confirm that hT1 has low acyl-CoA thioesterase activity for fatty acyl-CoA substrates. The fastest rate is observed for the hydrolysis of butyryl-CoA."]
-- Biosynthetic (acetoacetyl-CoA-forming) activity: [PMID:25478839 "It is also shown that T1 has significant biosynthetic thiolase activity, which is predicted to be of physiological importance."]
+- [source: PMID:25478839 "The structures confirm the tetrameric quaternary structure of this degradative thiolase."]
+- Active site resembles a biosynthetic tetrameric thiolase rather than the peroxisomal dimeric degradative thiolase: [source: PMID:25478839 "The active site is surprisingly similar to the active site of the Zoogloea ramigera biosynthetic tetrameric thiolase ... and different from the active site of the peroxisomal dimeric degradative thiolase"]
+- Intrinsic thioesterase/hydrolase activity confirmed: [source: PMID:25478839 "Soaking of the apo hT1 crystals with octanoyl-CoA resulted in a crystal structure in complex with CoA owing to the intrinsic acyl-CoA thioesterase activity of hT1. Solution studies confirm that hT1 has low acyl-CoA thioesterase activity for fatty acyl-CoA substrates. The fastest rate is observed for the hydrolysis of butyryl-CoA."]
+- Biosynthetic (acetoacetyl-CoA-forming) activity: [source: PMID:25478839 "It is also shown that T1 has significant biosynthetic thiolase activity, which is predicted to be of physiological importance."]
 - Active-site residues: Cys92 (acyl-thioester intermediate nucleophile) and Cys382 (proton donor/acceptor); mutagenesis of C92 and C382 decreased acyl-CoA hydrolase activity (UniProt FT MUTAGEN).
 - Kinetics (UniProt, from PMID:25478839): KM 9.2 uM acetoacetyl-CoA; KM 250 uM acetyl-CoA; KM 35 uM octanoyl-CoA; kcat 14.8 s^-1 for acetoacetyl-CoA degradation, 1.4 s^-1 for acetoacetyl-CoA synthesis, 0.02 s^-1 for octanoyl-CoA hydrolysis (hydrolysis is a very slow side reaction).
 
@@ -43,10 +43,10 @@ GO:0003986 acetyl-CoA hydrolase activity and GO:0047617 fatty acyl-CoA hydrolase
 ## BNIP3 interaction and apoptosis (PMID:18371312, Cao et al. 2008, abstract-only)
 
 ACAA2 was identified as a BNIP3-binding partner in a membrane yeast two-hybrid screen:
-- [PMID:18371312 "a modified split-ubiquitin membrane yeast two-hybrid system was constructed and used to identify acetyl-Coenzyme A acyltransferase 2 (ACAA2) as a new BNIP3 binding partner."]
-- [PMID:18371312 "The interaction between BNIP3 and ACAA2 was confirmed by pull-down and co-immunoprecipitation assays. ACAA2 was also found to co-localize with BNIP3 in mitochondria."]
-- [PMID:18371312 "the apoptosis induced by over-expressed BNIP3 via transfection or hypoxia treatment was abolished by ACAA2 in human hepatocellular carcinoma HepG2 cells and osteosarcoma U-2 OS cells."]
-- [PMID:18371312 "These results strongly suggest that ACAA2 be a functional BNIP3 binding partner and provide a possible linkage between fatty acid metabolism and apoptosis of cells."]
+- [source: PMID:18371312 "a modified split-ubiquitin membrane yeast two-hybrid system was constructed and used to identify acetyl-Coenzyme A acyltransferase 2 (ACAA2) as a new BNIP3 binding partner."]
+- [source: PMID:18371312 "The interaction between BNIP3 and ACAA2 was confirmed by pull-down and co-immunoprecipitation assays. ACAA2 was also found to co-localize with BNIP3 in mitochondria."]
+- [source: PMID:18371312 "the apoptosis induced by over-expressed BNIP3 via transfection or hypoxia treatment was abolished by ACAA2 in human hepatocellular carcinoma HepG2 cells and osteosarcoma U-2 OS cells."]
+- [source: PMID:18371312 "These results strongly suggest that ACAA2 be a functional BNIP3 binding partner and provide a possible linkage between fatty acid metabolism and apoptosis of cells."]
 
 This is the basis for the BHF-UCL/UniProt process annotations: GO:0005515 protein binding
 (IPI with BNIP3 = UniProtKB:Q12983), GO:0071456 cellular response to hypoxia,
@@ -60,7 +60,7 @@ catalytic function. Should be KEPT but as non-core where applicable.
 
 High-throughput mRNA-interactome capture in HeLa cells. ACAA2 was among proteins
 crosslinked to poly(A) RNA:
-- [PMID:22658674 "We identify 860 proteins that qualify as RBPs by biochemical and statistical criteria ... shedding light on ... RNA-binding enzymes of intermediary metabolism"]
+- [source: PMID:22658674 "We identify 860 proteins that qualify as RBPs by biochemical and statistical criteria ... shedding light on ... RNA-binding enzymes of intermediary metabolism"]
 This is a proteome-wide HDA "moonlighting"-type detection, no gene-specific functional
 follow-up for ACAA2. GO:0003723 RNA binding rests on an orthogonal high-throughput
 screen; keep as non-core (not a characterized ACAA2 function).
@@ -68,7 +68,7 @@ screen; keep as non-core (not a characterized ACAA2 function).
 ## Cloning / cholesterol biosynthesis NAS (PMID:8241273, Abe et al. 1993, abstract-only)
 
 Original cDNA cloning paper:
-- [PMID:8241273 "The cDNA sequence of human mitochondrial 3-oxoacyl-CoA thiolase was determined ... encodes an amino acid sequence of 397 residues which exhibits 86.6% homology with that of the rat enzyme."]
+- [source: PMID:8241273 "The cDNA sequence of human mitochondrial 3-oxoacyl-CoA thiolase was determined ... encodes an amino acid sequence of 397 residues which exhibits 86.6% homology with that of the rat enzyme."]
 The abstract describes only cloning/sequencing and Northern expression in liver,
 fibroblasts, muscle. It does NOT mention cholesterol biosynthesis. The NAS
 GO:0006695 cholesterol biosynthetic process annotation is not supported by this

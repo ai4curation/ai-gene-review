@@ -23,8 +23,7 @@ carboxylation of acetyl-CoA to malonyl-CoA.
   carrying the covalently attached biotin cofactor (N6-biotinyllysine at Lys-786).
 - Confirmed by structural work: "Acetyl-CoA carboxylase catalyses the ATP-dependent
   carboxylation of acetyl-CoA, a rate-limiting step in fatty acid biosynthesis"
-  [PMID:29899443 "Acetyl-CoA carboxylase catalyses the ATP-dependent carboxylation of
-  acetyl-CoA, a rate-limiting step in fatty acid biosynthesis"].
+  [source: PMID:29899443 "Acetyl-CoA carboxylase catalyses the ATP-dependent carboxylation of acetyl-CoA, a rate-limiting step in fatty acid biosynthesis"].
 
 ## Domain architecture (UniProt FT)
 
@@ -54,8 +53,7 @@ carboxylation of acetyl-CoA to malonyl-CoA.
   The mitochondrion-anchored isozyme is ACC2/ACACB (Q13085 is the cytosolic ACC1). Per
   UniProt/Hunkeler 2018: "the metabolic, cytosolic ACC1, and ACC2, which is anchored to
   the outer mitochondrial membrane and controls fatty acid β-oxidation"
-  [PMID:29899443 "the metabolic, cytosolic ACC1, and ACC2, which is anchored to the
-  outer mitochondrial membrane"]. ACC1 acts in the cytosol; the mitochondrial
+  [source: PMID:29899443 "the metabolic, cytosolic ACC1, and ACC2, which is anchored to the outer mitochondrial membrane"]. ACC1 acts in the cytosol; the mitochondrial
   annotation reflects the ACC family phylogenetic node including ACC2 orthologs.
 
 ## Regulation (activity regulation)
@@ -63,13 +61,11 @@ carboxylation of acetyl-CoA to malonyl-CoA.
 Highly regulated enzyme:
 - Inhibited by AMPK phosphorylation: "Phosphorylation at Ser-80 by AMPK inactivates
   enzyme activity" [file:human/ACACA/ACACA-uniprot.txt CC PTM]. Also
-  [PMID:38892011 "Active AMPK inactivates ACC1, which inhibits the de novo synthesis of
-  fatty acids"].
+  [source: PMID:38892011 "Active AMPK inactivates ACC1, which inhibits the de novo synthesis of fatty acids"].
 - Citrate-induced polymerization into active filaments: "Citrate promotes
   oligomerization of the protein into filaments that correspond to the most active form
   of the carboxylase" [file:human/ACACA/ACACA-uniprot.txt CC ACTIVITY REGULATION];
-  [PMID:20457939 "Polymerization of ACC increases enzymatic activity and is induced in
-  vitro by supraphysiological concentrations of citrate"].
+  [source: PMID:20457939 "Polymerization of ACC increases enzymatic activity and is induced in vitro by supraphysiological concentrations of citrate"].
 - Inhibited by long-chain acyl-CoA (palmitoyl-CoA)
   [file:human/ACACA/ACACA-uniprot.txt CC ACTIVITY REGULATION].
 - MID1IP1/MIG12 promotes oligomerization and activity: "recombinant MIG12 induced
@@ -136,9 +132,8 @@ Checked the PAINT seed in interpro/panther/PTHR45728/PTHR45728-paint.tsv: node
 PTN000429607, GO:0005739 IBD, evidence MGI:MGI:2140940 | RGD:620500 |
 SGD:S000004820 | UniProtKB:O00763, i.e. mouse and rat Acacb, human ACACB and yeast
 HFA1, all of the mitochondrial-isozyme lineage. No ACC1 ortholog seeds the node.
-ACC1's own curated location is cytosol [file:human/ACACA/ACACA-uniprot.txt
-"SUBCELLULAR LOCATION: Cytoplasm, cytosol"], and the isozyme split is stated in
-[PMID:29899443 "the metabolic, cytosolic ACC1, and ACC2, which is anchored to the"]
+ACC1's own curated location is cytosol [source: file:human/ACACA/ACACA-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytosol"], and the isozyme split is stated in
+[source: PMID:29899443 "the metabolic, cytosolic ACC1, and ACC2, which is anchored to the"]
 (outer mitochondrial membrane).
 
 Outcome: root; MARK_AS_OVER_ANNOTATED kept, with a reason recording the PAINT-seed

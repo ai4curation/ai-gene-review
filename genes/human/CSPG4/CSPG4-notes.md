@@ -16,8 +16,7 @@ publications.
 ## Functions
 - Coreceptor/signalling platform: ectodomain binds collagen V/VI, tenascin, laminin, FGF2, PDGF-AA,
   plasminogen, MMP16, galectin-3, and integrins (ITGA4 via the CS chain).
-- Signalling: [PMID:10587647 "MCSP stimulation also results in a pronounced activation and recruitment of
-  the Rho-family GTPase Cdc42"], requiring ACK1 and p130Cas tyrosine phosphorylation for spreading.
+- Signalling: [source: PMID:10587647 "MCSP stimulation also results in a pronounced activation and recruitment of the Rho-family GTPase Cdc42"], requiring ACK1 and p130Cas tyrosine phosphorylation for spreading.
 - Cytoplasmic tail binds PDZ proteins (MPDZ first PDZ domain, GRIP1/2) — confirmed en masse by PDZ
   fragmentomics [PMID:36115835].
 

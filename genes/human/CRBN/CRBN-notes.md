@@ -16,8 +16,7 @@ bound via the N-terminal region [PMID:25108355].
 ## E3 ligase / substrate receptor role (core)
 
 - CRBN forms a DCX (DDB1-CUL4-X-box) / CRL4(CRBN) E3 ubiquitin ligase with DDB1, CUL4A and
-  RBX1 [PMID:20223979 "CRBN forms an E3 ubiquitin ligase complex with damaged DNA binding
-  protein 1 (DDB1) and Cul4A"]. ComplexPortal records both CUL4A (CPX-2759) and CUL4B
+  RBX1 [source: PMID:20223979 "CRBN forms an E3 ubiquitin ligase complex with damaged DNA binding protein 1 (DDB1) and Cul4A"]. ComplexPortal records both CUL4A (CPX-2759) and CUL4B
   (CPX-2762) variants (UniProt DR lines), supporting part_of both Cul4A-RING and Cul4B-RING
   E3 ubiquitin ligase complex.
 - The complex is "important for limb outgrowth and expression of the fibroblast growth
@@ -31,13 +30,10 @@ bound via the N-terminal region [PMID:25108355].
 ## IMiD / molecular-glue neosubstrate biology (drug-induced, not endogenous)
 
 - Thalidomide, lenalidomide, pomalidomide (IMiDs) bind the CRBN CULT/thalidomide-binding
-  domain [PMID:25108355 "These drugs directly bind Cereblon (CRBN)"; binding residues
-  His378/His380/Trp386, Zn at 323/326/391/394 from UniProt FT]. Drug binding reprograms
+  domain [source: PMID:25108355 "These drugs directly bind Cereblon (CRBN)"] (binding residues His378/His380/Trp386, Zn at 323/326/391/394 from UniProt FT). Drug binding reprograms
   ("molecular glue") substrate specificity to recruit neosubstrates such as IKZF1 (Ikaros),
   IKZF3 (Aiolos), and CK1α (CSNK1A1) for ubiquitination/degradation
-  [PMID:25108355; PMID:26131937 "lenalidomide induces the ubiquitination of casein kinase
-  1A1 (CK1α) by the E3 ubiquitin ligase CUL4-RBX1-DDB1-CRBN"; PMID:26909574 "CK1α binding
-  to CRL4(CRBN) is strictly dependent on the presence of an IMiD"].
+  [source: PMID:26131937 "lenalidomide induces the ubiquitination of casein kinase 1A1 (CK1α) by the E3 ubiquitin ligase CUL4-RBX1-DDB1-CRBN"] (PMID:25108355) [source: PMID:26909574 "CK1α binding to CRL4(CRBN) is strictly dependent on the presence of an IMiD"].
 - CK1α and IKZF1 recruitment is STRICTLY IMiD-dependent [PMID:26909574] — so neosubstrate
   recruitment is a pharmacological gain-of-function, not the endogenous function. Provenance
   for the molecular-glue mechanism is the IMiD literature; endogenous human substrate
@@ -50,8 +46,7 @@ bound via the N-terminal region [PMID:25108355].
 - PMID:34489457 reports that Wnt promotes CRBN-dependent degradation of CK1α (a negative
   regulator of Wnt) in an IMiD-INDEPENDENT manner; CRBN is required for physiological Wnt
   signaling, and modulation in zebrafish and Drosophila yields Wnt phenotypes
-  [PMID:34489457 "CRBN is required for physiological Wnt signaling ... modulation of CRBN in
-  zebrafish and Drosophila yields Wnt-driven phenotypes"]. This supports positive regulation
+  [source: PMID:34489457 "CRBN is required for physiological Wnt signaling ... modulation of CRBN in zebrafish and Drosophila yields Wnt-driven phenotypes"]. This supports positive regulation
   of Wnt signaling pathway (IMP, source FlyBase). The IBA transfer to the same term derives
   from the same lineage of evidence (fly FBgn0037780). Reasonable to keep as a non-core
   regulatory process.

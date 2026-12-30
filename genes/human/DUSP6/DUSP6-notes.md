@@ -8,18 +8,18 @@ negative-feedback step (`mapk_negative_regulation` / `dusp_role`) in
 
 ### Core biology
 
-- ERK-selective dual-specificity MKP. [PMID:8670865 "Like CL100/ MKP-1, Pyst1 dephosphorylates and inactivates MAP kinase in vitro and in vivo."]
-  and [PMID:8670865 "Pyst1 displays very low activity towards the stress-activated protein kinases (SAPKs) or RK/p38 in vitro, indicating that these kinases are not physiological substrates for Pyst1"].
-- ERK2 docking activates the enzyme. [PMID:11239467 "MKP-3, a prototypical MKP, achieves substrate specificity through its N-terminal domain binding to the MAPK ERK2, resulting in the activation of its C-terminal phosphatase domain."]
+- ERK-selective dual-specificity MKP. [source: PMID:8670865 "Like CL100/ MKP-1, Pyst1 dephosphorylates and inactivates MAP kinase in vitro and in vivo."]
+  and [source: PMID:8670865 "Pyst1 displays very low activity towards the stress-activated protein kinases (SAPKs) or RK/p38 in vitro, indicating that these kinases are not physiological substrates for Pyst1"].
+- ERK2 docking activates the enzyme. [source: PMID:11239467 "MKP-3, a prototypical MKP, achieves substrate specificity through its N-terminal domain binding to the MAPK ERK2, resulting in the activation of its C-terminal phosphatase domain."]
 - Cytoplasmic via CRM1-dependent NES; shuttles; anchors ERK2 in cytoplasm.
-  [PMID:15269220 "the cytoplasmic localization of MKP-3 is mediated by a chromosome region maintenance-1 (CRM1)-dependent nuclear export pathway"];
-  [PMID:15269220 "the ability of MKP-3 to cause the cytoplasmic retention of ERK2 requires both a functional kinase interaction motif and NES"].
+  [source: PMID:15269220 "the cytoplasmic localization of MKP-3 is mediated by a chromosome region maintenance-1 (CRM1)-dependent nuclear export pathway"];
+  [source: PMID:15269220 "the ability of MKP-3 to cause the cytoplasmic retention of ERK2 requires both a functional kinase interaction motif and NES"].
 - ERK-driven feedback: FGF/ERK/Ets induce transcription.
-  [PMID:18321244 "ERK signalling activates DUSP6/MKP-3 transcription to deliver ERK1/2-specific negative-feedback control of FGF signalling"];
-  mouse knockout [PMID:17164422 "Targeted inactivation of Dusp6 increases levels of phosphorylated ERK"].
-- Endogenous human knockdown (IMP): [PMID:18771677 "knockdown of MKP-3, via siRNA, increased ERK1/2 phosphorylation"].
+  [source: PMID:18321244 "ERK signalling activates DUSP6/MKP-3 transcription to deliver ERK1/2-specific negative-feedback control of FGF signalling"];
+  mouse knockout [source: PMID:17164422 "Targeted inactivation of Dusp6 increases levels of phosphorylated ERK"].
+- Endogenous human knockdown (IMP): [source: PMID:18771677 "knockdown of MKP-3, via siRNA, increased ERK1/2 phosphorylation"].
 - ERK phosphorylates DUSP6 (Ser159/Ser197) promoting degradation:
-  [PMID:15632084 "ERK1/2 exert a positive feedback loop on their own activity by promoting the degradation of MKP-3, one of their major inactivators in the cytosol"].
+  [source: PMID:15632084 "ERK1/2 exert a positive feedback loop on their own activity by promoting the degradation of MKP-3, one of their major inactivators in the cytosol"].
 - Deep research (falcon) also notes 2024 HER2 Y877 dephosphorylation in PDAC models
   (Bulle et al. 2024, not cached, not used for annotation) and BCI inhibitor non-selectivity.
 

@@ -20,19 +20,19 @@ Target validation and strict GOA matching passed. The family cross-check at base
 
 ## Biological synthesis and source boundaries, 2026-11-07
 
-Human Gβ2 was cloned as a 340-residue protein with repeated sequence elements [PMID:3108879 "repetitive homologous segments"].
+Human Gβ2 was cloned as a 340-residue protein with repeated sequence elements [source: PMID:3108879 "repetitive homologous segments"].
 
 The reviewed canonical product contains seven WD repeats, consistent with the Gβ propeller architecture [UniProt:P62879; Reactome:R-HSA-6814120].
 
-Gβγ is the mature signaling unit. Mammalian Gβ folding and Gγ association depend on the N-terminal coiled-coil region [PMID:11238401 "essential for mammalian Gbeta folding"]. That paper directly studies atypical fission-yeast Git5; its organism-specific architecture is not assigned to human Gβ2.
+Gβγ is the mature signaling unit. Mammalian Gβ folding and Gγ association depend on the N-terminal coiled-coil region [source: PMID:11238401 "essential for mammalian Gbeta folding"]. That paper directly studies atypical fission-yeast Git5; its organism-specific architecture is not assigned to human Gβ2.
 
-The receptor-triggered cycle involves nucleotide exchange and effector regulation [PMID:31300275 "promoting the exchange of GDP for GTP"]. Gα performs hydrolysis [PMID:19255495].
+The receptor-triggered cycle involves nucleotide exchange and effector regulation [source: PMID:31300275 "promoting the exchange of GDP for GTP"]. Gα performs hydrolysis [PMID:19255495].
 
-β2/γ2 experiments connect altered GIRK regulation to familial conduction disease [PMID:28219978 "sinus node dysfunction"].
+β2/γ2 experiments connect altered GIRK regulation to familial conduction disease [source: PMID:28219978 "sinus node dysfunction"].
 
 Reactome places Gβ2 inside CCT/PDCL-assisted assembly intermediates; CCT supplies ATP-dependent folding, while Gβ2 is the client [Reactome:R-HSA-6814120; Reactome:R-HSA-6814121]. These contextual locations do not assign chaperone activity to Gβ2.
 
-The first Gly77Arg case linked GNB2 to developmental delay [PMID:31698099 "a de novo GNB2 variant"]. An independent Gly77Trp case strengthened that association [PMID:33971351 "the same codon"]. The subsequent cohort reported recurrent variants near the Gα interface [PMID:34183358 "12 unrelated individuals with five de novo missense"]. Its proposed interface weakening came from modeling, not a directly measured shared mechanism. These findings support disease association without establishing which developmental steps Gβ2 itself performs; no NEW developmental process follows from phenotype alone.
+The first Gly77Arg case linked GNB2 to developmental delay [source: PMID:31698099 "a de novo GNB2 variant"]. An independent Gly77Trp case strengthened that association [source: PMID:33971351 "the same codon"]. The subsequent cohort reported recurrent variants near the Gα interface [source: PMID:34183358 "12 unrelated individuals with five de novo missense"]. Its proposed interface weakening came from modeling, not a directly measured shared mechanism. These findings support disease association without establishing which developmental steps Gβ2 itself performs; no NEW developmental process follows from phenotype alone.
 
 ## Native follow-up completed, 2026-11-07
 

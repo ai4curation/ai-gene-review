@@ -10,8 +10,7 @@ PAR4 is the second of the two thrombin receptors that signal in human platelets.
 feature is what it *lacks*: the hirudin-like binding sequence that gives PAR1 high thrombin affinity. So
 PAR4 needs more thrombin and responds more slowly, but sustains signalling longer — together the two give
 platelets a biphasic response. It is also activated by trypsin, by mucunain (the cowhage spicule protease
-behind non-histaminergic itch), and by cathepsin G [PMID:10702240 "Cathepsin G activates
-protease-activated receptor-4 in human platelets."].
+behind non-histaminergic itch), and by cathepsin G "Cathepsin G activates protease-activated receptor-4 in human platelets." (PMID:10702240).
 
 ## The row that makes F2RL2's error visible
 

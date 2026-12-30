@@ -31,7 +31,7 @@ inhibiting and ADP activating, leucine activating) and adds four points worth re
 - **Function.** "Mitochondrial glutamate dehydrogenase that catalyzes the conversion of
   L-glutamate into alpha-ketoglutarate. Plays a key role in glutamine anaplerosis by
   producing alpha-ketoglutarate, an important intermediate in the tricarboxylic acid
-  cycle" [file:human/GLUD1/GLUD1-uniprot.txt "Mitochondrial glutamate dehydrogenase that catalyzes the"].
+  cycle" [source: file:human/GLUD1/GLUD1-uniprot.txt "Mitochondrial glutamate dehydrogenase that catalyzes the"].
   Also "Plays a role in insulin homeostasis" and "May be involved in learning and memory
   reactions by increasing the turnover of the excitatory neurotransmitter glutamate (By
   similarity)".
@@ -44,18 +44,18 @@ inhibiting and ADP activating, leucine activating) and adds four points worth re
   with comparable efficacy".
 - **Reaction direction / reversibility.** Fang et al.: "Glutamate dehydrogenase (GDH)
   catalyses the reversible oxidative deamination of l-glutamate to 2-oxoglutarate in the
-  mitochondrial matrix" [PMID:11903050 "catalyses the reversible oxidative deamination of l-glutamate to 2-oxoglutarate in the mitochondrial matrix"].
+  mitochondrial matrix" [source: PMID:11903050 "catalyses the reversible oxidative deamination of l-glutamate to 2-oxoglutarate in the mitochondrial matrix"].
   Reactome models both directions (R-HSA-70600 forward, R-HSA-70589 reverse).
 - **Allosteric regulation.** "Subject to allosteric regulation. Activated by ADP
   (PubMed:11903050). Inhibited by GTP and ATP ... ADP can occupy the NADH binding site and
   activate the enzyme (PubMed:16023112). Inhibited by SIRT4 (PubMed:16959573)"
   [file:human/GLUD1/GLUD1-uniprot.txt]. Leucine is an allosteric activator; ADP sensitizes
-  the enzyme to leucine [PMID:11032875 "the presence of ADP (10-50 microM:) sensitized the two isoenzymes to"].
+  the enzyme to leucine [source: PMID:11032875 "the presence of ADP (10-50 microM:) sensitized the two isoenzymes to"].
   Nonactivated GLUD1 is potently inhibited by GTP (IC50 = 0.20 microM)
-  [PMID:11032875 "Nonactivated GLUD1 GDH was markedly inhibited"].
-- **Quaternary structure.** Homohexamer [file:human/GLUD1/GLUD1-uniprot.txt "Homohexamer (By similarity)"];
+  [source: PMID:11032875 "Nonactivated GLUD1 GDH was markedly inhibited"].
+- **Quaternary structure.** Homohexamer [source: file:human/GLUD1/GLUD1-uniprot.txt "Homohexamer (By similarity)"];
   ADP-ribosylation occurs on one subunit per catalytically active homohexamer
-  [PMID:16023112 "a modification of one subunit per catalytically active homohexamer"].
+  [source: PMID:16023112 "a modification of one subunit per catalytically active homohexamer"].
 - **PTM / SIRT4.** "SIRT4 is a mitochondrial enzyme that uses NAD to ADP-ribosylate and
   downregulate glutamate dehydrogenase (GDH) activity" [source: PMID:16959573 "uses NAD to ADP-ribosylate and downregulate glutamate dehydrogenase (GDH) activity"].
   ADP-ribosylation site is Cys172 in the mature-numbering UniProt feature (paper identifies
@@ -65,21 +65,21 @@ inhibiting and ADP activating, leucine activating) and adds four points worth re
 
 - Mitochondrion + endoplasmic reticulum. UniProt SUBCELLULAR LOCATION: "Mostly translocates
   into the mitochondria, only a small amount of the protein localizes to the endoplasmic
-  reticulum" [file:human/GLUD1/GLUD1-uniprot.txt "only a small amount of the protein"].
+  reticulum" [source: file:human/GLUD1/GLUD1-uniprot.txt "only a small amount of the protein"].
   Experimental basis PMID:19448744: "while most of the hGDHs translocate into the
   mitochondria (a process associated with cleavage of the signal sequence), part of the
-  protein localizes to the endoplasmic reticulum" [PMID:19448744 "part of the protein localizes to the endoplasmic reticulum"].
+  protein localizes to the endoplasmic reticulum" [source: PMID:19448744 "part of the protein localizes to the endoplasmic reticulum"].
 - Reactome places the active enzyme in the mitochondrial matrix (GO:0005759).
 - Cytoplasm (GO:0005737, IDA PMID:18688271): Rosso et al. showed "GLUD1 localizes to the
   mitochondria as well as the cytoplasm" whereas GLUD2 is mitochondria-specific
-  [PMID:18688271 "GLUD1 localizes to the mitochondria as well as the cytoplasm"]. This is a
+  [source: PMID:18688271 "GLUD1 localizes to the mitochondria as well as the cytoplasm"]. This is a
   minor pool; the mitochondrial matrix is the primary site of function.
 
 ## Disease
 
 - **Hyperinsulinemic hypoglycemia, familial, 6 (HHF6 / HI/HA syndrome; MIM:606762).** Autosomal
   dominant, "hypoglycemia due to congenital hyperinsulinism combined with persistent
-  hyperammonemia" [file:human/GLUD1/GLUD1-uniprot.txt "combined with"]. Caused by gain-of-function
+  hyperammonemia" [source: file:human/GLUD1/GLUD1-uniprot.txt "combined with"]. Caused by gain-of-function
   regulatory mutations that desensitize GDH to GTP inhibition: "Mutations of glutamate
   dehydrogenase cause the hyperinsulinism/hyperammonemia syndrome by desensitizing glutamate
   dehydrogenase to allosteric inhibition by GTP" [source: PMID:11502802 "by desensitizing glutamate dehydrogenase to allosteric inhibition by GTP"]. Loss of GTP inhibition leaves leucine
@@ -90,7 +90,7 @@ inhibiting and ADP activating, leucine activating) and adds four points worth re
 
 - KLHL22 (Q53GT1): cryo-EM structure of CUL3(KLHL22)-RBX1 bound to a GDH1 hexamer;
   "CULLIN3KLHL22-RBX1 ligase mediated the polyubiquitination of GDH1 in vitro"
-  [PMID:37788672 "CULLIN3KLHL22-RBX1 ligase mediated the polyubiquitination of GDH1 in vitro"].
+  [source: PMID:37788672 "CULLIN3KLHL22-RBX1 ligase mediated the polyubiquitination of GDH1 in vitro"].
   So KLHL22 is a CUL3 substrate-adapter that ubiquitinates GDH1. UniProt records this
   IntAct interaction (NbExp=10).
 - GLUD2 (P49448): paralog; recorded IntAct interaction.
@@ -123,6 +123,6 @@ inhibiting and ADP activating, leucine activating) and adds four points worth re
 Rows: GO:0005783 IEA (GO_REF:0000044, SL-0095) and IDA (PMID:19448744), both located_in; no ER sub-compartment rows; no is_active_in.
 
 - UniProt: "Endoplasmic reticulum {ECO:0000269|PubMed:19448744}" with note "Mostly translocates into the mitochondria, only a small amount of the protein localizes to the endoplasmic reticulum." So the IEA and IDA rows carry one claim.
-- PMID:19448744 (abstract only, no PMC): hGDH1-EGFP overexpressed in COS 7, HeLa, CHO, HEK293, SH-SY5Y; [PMID:19448744 "colocalized with the mitochondrial marker DsRed2-Mito and to a lesser extent with the endoplasmic reticulum marker DsRed2-ER"]; the ~95 kDa full-length (unprocessed) band was in the ER-containing cytosol fraction.
+- PMID:19448744 (abstract only, no PMC): hGDH1-EGFP overexpressed in COS 7, HeLa, CHO, HEK293, SH-SY5Y; [source: PMID:19448744 "colocalized with the mitochondrial marker DsRed2-Mito and to a lesser extent with the endoplasmic reticulum marker DsRed2-ER"]; the ~95 kDa full-length (unprocessed) band was in the ER-containing cytosol fraction.
 - Topology: FT TRANSIT 1..53 (mitochondrion); no ER signal peptide, TM or retention motif, so any ER pool is cytosolic-face; stays at root.
 - Outcome: both rows stay KEEP_AS_NON_CORE (precedent AHCY, ER batch 1: overexpressed fusion against an ER marker); reasons added (rows previously had none) and UniProt + abstract quotes added. Close call with MARK_AS_OVER_ANNOTATED (tagged, overexpressed, unprocessed precursor), stated in the reasons.

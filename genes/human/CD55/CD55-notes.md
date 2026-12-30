@@ -9,19 +9,19 @@ second batch of gene reviews for the `complement_activation` module.
 
 CD55, decay-accelerating factor, is GPI-anchored on host cells and stops complement amplifying on
 them
-[file:human/CD55/CD55-uniprot.txt "Interaction of daf with cell-associated C4b and C3b polypeptides interferes with their ability to catalyze the conversion of C2 and factor B to enzymatically active C2a and Bb and thereby prevents the formation of C4b2a and C3bBb, the amplification convertases of the complement cascade"].
+[source: file:human/CD55/CD55-uniprot.txt "Interaction of daf with cell-associated C4b and C3b polypeptides interferes with their ability to catalyze the conversion of C2 and factor B to enzymatically active C2a and Bb and thereby prevents the formation of C4b2a and C3bBb, the amplification convertases of the complement cascade"].
 The mechanism is dissociation, not cleavage
-[PMID:2445886 "DAF, which associates with C4b and C3b in the membrane, acts on C2a and Bb, but not on intact C2 and B, and dissociates them rapidly from the binding sites, thereby preventing the assembly of the classical and alternative pathways C3 convertases."],
+[source: PMID:2445886 "DAF, which associates with C4b and C3b in the membrane, acts on C2a and Bb, but not on intact C2 and B, and dissociates them rapidly from the binding sites, thereby preventing the assembly of the classical and alternative pathways C3 convertases."],
 and it works the same way on both convertases
-[PMID:2445886 "we found that DAF functions on the alternative pathway C3 convertase, C3bBb in the same manner"].
+[source: PMID:2445886 "we found that DAF functions on the alternative pathway C3 convertase, C3bBb in the same manner"].
 Human loss of function is a complement-driven disease
-[PMID:28657829 "We studied 11 patients with abdominal pain and diarrhea caused by early-onset protein-losing enteropathy with primary intestinal lymphangiectasia"].
+[source: PMID:28657829 "We studied 11 patients with abdominal pain and diarrhea caused by early-onset protein-losing enteropathy with primary intestinal lymphangiectasia"].
 It has real second jobs: enterovirus receptor
-[PMID:7525274 "Mouse cells transfected with the CD55 clone bind echovirus 7, and this binding is blocked by the anti-receptor mAb."],
+[source: PMID:7525274 "Mouse cells transfected with the CD55 clone bind echovirus 7, and this binding is blocked by the anti-receptor mAb."],
 lipid A binding in an LPS receptor complex
-[PMID:12731067 "Our results imply a new functional role of CD55 as a member of a multimeric LPS receptor complex."],
+[source: PMID:12731067 "Our results imply a new functional role of CD55 as a member of a multimeric LPS receptor complex."],
 and CD97-mediated T cell costimulation
-[PMID:16818763 "we show that direct stimulation of CD55 on CD4(+) T cells with CD97 can modulate T cell activation but does not interfere with CD55-mediated complement regulation"].
+[source: PMID:16818763 "we show that direct stimulation of CD55 on CD4(+) T cells with CD97 can modulate T cell activation but does not interfere with CD55-mediated complement regulation"].
 
 ## Decisions worth flagging
 

@@ -7,18 +7,17 @@ Deep research: falcon OUT OF CREDITS (HTTP 402) — no `-deep-research-falcon.md
 ## Core biology
 
 - Class-I fructose-bisphosphate aldolase; homotetramer; Schiff-base (lysine) mechanism
-  [file:human/ALDOA/ALDOA-uniprot.txt "Belongs to the class I fructose-bisphosphate aldolase family";
-   "Schiff-base intermediate with dihydroxyacetone-P" (ACT_SITE 230); KW "Schiff base"].
+  [source: file:human/ALDOA/ALDOA-uniprot.txt "Belongs to the class I fructose-bisphosphate aldolase family"] [source: file:human/ALDOA/ALDOA-uniprot.txt "Schiff-base intermediate with dihydroxyacetone-P"] [source: file:human/ALDOA/ALDOA-uniprot.txt "Schiff base"] ((ACT_SITE 230); KW).
 - Reversible aldol cleavage of beta-D-fructose 1,6-bisphosphate -> dihydroxyacetone phosphate (DHAP)
   + D-glyceraldehyde 3-phosphate (G3P); EC 4.1.2.13; RHEA:14729
-  [file:human/ALDOA/ALDOA-uniprot.txt "beta-D-fructose 1,6-bisphosphate = D-glyceraldehyde 3-phosphate + dihydroxyacetone phosphate"].
+  [source: file:human/ALDOA/ALDOA-uniprot.txt "beta-D-fructose 1,6-bisphosphate = D-glyceraldehyde 3-phosphate + dihydroxyacetone phosphate"].
 - Fourth step of glycolysis (step 4/4 to make triose phosphates); reverse aldol condensation in gluconeogenesis
-  [file:human/ALDOA/ALDOA-uniprot.txt "plays a key role in glycolysis and gluconeogenesis"; PATHWAY "glycolysis; ... step 4/4"].
+  [source: file:human/ALDOA/ALDOA-uniprot.txt "plays a key role in glycolysis and gluconeogenesis"] [source: file:human/ALDOA/ALDOA-uniprot.txt "glycolysis; ... step 4/4"] (PATHWAY).
 - Kinetics: KM ~52 uM (30C) or 24 uM for F1,6BP [PMID:14766013; PMID:2204832].
 - Structures solved (1ALD, 5KY6, 6XMH etc.); C-terminal region flexibility governs substrate entry/release
   [PMID:14766013 abstract; PMID:10048322 abstract].
 - Three vertebrate isozymes: A (muscle), B (liver), C (brain)
-  [file:human/ALDOA/ALDOA-uniprot.txt "aldolase A in muscle, aldolase B in liver and aldolase C in brain"].
+  [source: file:human/ALDOA/ALDOA-uniprot.txt "aldolase A in muscle, aldolase B in liver and aldolase C in brain"].
   Paralog ALDOB already reviewed (fructolysis). Shared PANTHER PTHR11627.
 - Tissue: HPA "Group enriched (skeletal muscle, tongue)"; abundant in RBC and muscle.
 
@@ -26,17 +25,16 @@ Deep research: falcon OUT OF CREDITS (HTTP 402) — no `-deep-research-falcon.md
 
 - Glycogen storage disease 12 (GSD12) / ALDOA deficiency [MIM:611881]: hereditary nonspherocytic
   hemolytic anemia, myopathy with exercise intolerance and rhabdomyolysis (often febrile-triggered).
-  [file:human/ALDOA/ALDOA-uniprot.txt "hemolytic anemia. It may lead to myopathy with exercise intolerance and rhabdomyolysis"].
+  [source: file:human/ALDOA/ALDOA-uniprot.txt "hemolytic anemia. It may lead to myopathy with exercise intolerance and rhabdomyolysis"].
   Patient variants: Arg303X/Cys338Tyr compound het (severe: anemia + rhabdomyolysis, death age 4)
-  [PMID:14615364 "Hemolytic anemia and severe rhabdomyolysis caused by compound heterozygous mutations"];
+  "Hemolytic anemia and severe rhabdomyolysis caused by compound heterozygous mutations" (PMID:14615364);
   Glu206Lys, Gly346Ser, etc [PMID:14766013].
 
 ## Moonlighting (real but non-core)
 
 - Actin/cytoskeleton binding: all 3 isozymes bind actin-containing filaments; aldolase A binds skeletal-muscle
   cytoskeleton most tightly; binding inhibited by F1,6BP and F1P; reversibly regulates cell contraction / stress fibers.
-  [PMID:9244396 "bound more tightly to the skeletal muscle cytoskeleton"; "aldolase A associated with the cytoskeleton";
-   "reversibly inhibited the contraction of MRC-5 cells"].
+  [source: PMID:9244396 "bound more tightly to the skeletal muscle cytoskeleton"] [source: PMID:9244396 "aldolase A associated with the cytoskeleton"] [source: PMID:9244396 "reversibly inhibited the contraction of MRC-5 cells"].
 - F-actin paracrystal formation [PMID:1008835].
 - WASP (Wiskott-Aldrich syndrome protein) binding via hydrophobic active-site pocket; competitive with substrate
   and actin/cortactin; "aldolase exists in distinct forms that regulate glycolysis or actin dynamics" [PMID:17329259].

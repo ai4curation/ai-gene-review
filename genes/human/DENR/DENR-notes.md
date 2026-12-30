@@ -5,8 +5,8 @@ UniProt O43583. 198 aa. Contains a C-terminal SUI1 domain (eIF1-like). Member of
 ## Core function
 DENR forms a heterodimer with MCTS1; the MCTS1–DENR complex is a non-canonical translation (re)initiation and 40S recycling factor. It is the functional equivalent of eIF2D split into two polypeptides.
 
-- [PMID:20713520 "the oncogene MCT-1 and DENR, which are homologous to N-terminal and C-terminal regions of Ligatin, respectively) promote efficient eIF2-independent recruitment of Met-tRNA(Met)(i) to 40S/mRNA complexes, if attachment of 40S subunits to the mRNA places the initiation codon directly in the P site"]
-- [PMID:20713520 "Ligatin and MCT-1/DENR can promote release of deacylated tRNA and mRNA from recycled 40S subunits after ABCE1-mediated dissociation of post-termination ribosomes"]
+- [source: PMID:20713520 "the oncogene MCT-1 and DENR, which are homologous to N-terminal and C-terminal regions of Ligatin, respectively) promote efficient eIF2-independent recruitment of Met-tRNA(Met)(i) to 40S/mRNA complexes, if attachment of 40S subunits to the mRNA places the initiation codon directly in the P site"]
+- [source: PMID:20713520 "Ligatin and MCT-1/DENR can promote release of deacylated tRNA and mRNA from recycled 40S subunits after ABCE1-mediated dissociation of post-termination ribosomes"]
 - UniProt FUNCTION: "Translation regulator forming a complex with MCTS1 to promote translation reinitiation ... Firstly, the dissociation of deacylated tRNAs from post-termination 40S ribosomal complexes during ribosome recycling. Secondly, the recruitment in an EIF2-independent manner of aminoacylated initiator tRNA to P site of 40S ribosomes for a new round of translation."
 - DENR–MCTS1 heterodimerization and tRNA recruitment are required for translation reinitiation [PMID:29889857 title]. DENR contributes the SUI1 (PUA-interacting) module; MCTS1 PUA domain binds DENR.
 - MCTS1-dependent reinitiation translates specific mRNAs incl. JAK2; essential for IFN-γ immunity [PMID:37875108 title].

@@ -12,9 +12,7 @@ no `-deep-research-*.md` generated. Grounded in UniProt (Q02318), seeded GOA, an
   [adrenodoxin]" as electron donor.
 - Catalyzes regio-/stereospecific hydroxylation of the sterol side chain at C27 (C26),
   and further oxidizes the C26/C27 alcohol to aldehyde and then to carboxylic acid
-  (R-CH3 -> R-CH2OH -> R-CHO -> R-COOH) [PMID:1708392 "the expression of active enzyme
-  capable of catalyzing multiple oxidation reactions (R-CH3----R-CH2OH----R-COOH) at
-  carbon 27 of sterol intermediates of the bile acid synthesis pathway."].
+  (R-CH3 -> R-CH2OH -> R-CHO -> R-COOH) [source: PMID:1708392 "the expression of active enzyme capable of catalyzing multiple oxidation reactions (R-CH3----R-CH2OH----R-COOH) at carbon 27 of sterol intermediates of the bile acid synthesis pathway."].
 - Bile-acid biosynthesis: initiates side-chain oxidation of 5-beta-cholestane
   intermediates (e.g. 5beta-cholestane-3a,7a,12a-triol -> THCA) — this is the
   EC 1.14.15.15 / RHEA:34631 reaction, captured in GOA as GO:0047748 (label
@@ -22,10 +20,7 @@ no `-deep-research-*.md` generated. Grounded in UniProt (Q02318), seeded GOA, an
   26-hydroxylase reaction). [PMID:1708392 abstract; UniProt CATALYTIC ACTIVITY].
 - Acidic (alternative) bile-acid pathway: converts cholesterol -> 27-hydroxycholesterol
   (first step), and can further oxidize it to 3beta-hydroxy-5-cholestenoic acid
-  [PMID:9660774 "alternative pathways of bile acid synthesis which begin with
-  27-hydroxylation of cholesterol catalyzed by P450c27"; "recombinant human P450c27 is
-  also able to further oxidize 27-hydroxycholesterol giving first an aldehyde and then
-  3beta-hydroxy-5-cholestenoic acid."]. GO:0031073 (cholesterol 26-hydroxylase activity)
+  [source: PMID:9660774 "alternative pathways of bile acid synthesis which begin with 27-hydroxylation of cholesterol catalyzed by P450c27"] [source: PMID:9660774 "recombinant human P450c27 is also able to further oxidize 27-hydroxycholesterol giving first an aldehyde and then 3beta-hydroxy-5-cholestenoic acid."]. GO:0031073 (cholesterol 26-hydroxylase activity)
   is this cholesterol->26/27-OH step.
 - Regioselectivity determined by helix F residues (F215K/I211K mutants change product
   pattern, confer C-C cleavage) [PMID:11412116].

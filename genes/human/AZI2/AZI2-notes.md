@@ -7,33 +7,28 @@ domain). Cytoplasmic. Subject to K48-linked polyubiquitination by TRIM38 (by sim
 
 ## Core function: adapter/positive regulator of TBK1 and IKKε
 
-[PMID:14560022 "we identify NAP1 (for NAK-associated protein 1), a protein that interacts with
-NAK and its relative IKK epsilon (also known as IKKi). NAP1 activates NAK and facilitates its
-oligomerization."] — This is the foundational identification. NAP1 binds TBK1 (NAK) and IKBKE
+[source: PMID:14560022 "we identify NAP1 (for NAK-associated protein 1), a protein that interacts with NAK and its relative IKK epsilon (also known as IKKi). NAP1 activates NAK and facilitates its oligomerization."] — This is the foundational identification. NAP1 binds TBK1 (NAK) and IKBKE
 (IKKε), activates TBK1, facilitates its oligomerization, and the NAK-NAP1 complex phosphorylates
 Ser536 of p65/RELA. NAP1 enhances NF-κB-dependent reporter activation; depletion reduces it.
-[PMID:14560022 "Depletion of NAP1 reduced NF-kappaB-dependent reporter gene expression"].
+[source: PMID:14560022 "Depletion of NAP1 reduced NF-kappaB-dependent reporter gene expression"].
 UniProt FUNCTION: "Adapter protein which binds TBK1 and IKBKE playing a role in antiviral innate
 immunity. Activates serine/threonine-protein kinase TBK1 and facilitates its oligomerization.
 Enhances the phosphorylation of NF-kappa-B p65 subunit RELA by TBK1."
 
 ## Innate antiviral immunity / type I IFN
 
-[PMID:17142768 (Sasai et al., abstract-only in cache) "NAK-associated protein 1 participates in
-both the TLR3 and the cytoplasmic pathways in type I IFN induction"] — NAP1 is a shared adaptor
+"NAK-associated protein 1 participates in both the TLR3 and the cytoplasmic pathways in type I IFN induction" (PMID:17142768) ((Sasai et al., abstract-only in cache)) — NAP1 is a shared adaptor
 downstream of TLR3 (via TICAM1/TRIF) and the cytoplasmic RIG-I/MDA5 pathway feeding IRF3
 activation and type I IFN (IFN-β). This paper is the ComplexPortal source for the NAS annotations:
 defense response to virus (GO:0051607), type I IFN-mediated signaling (GO:0060337), and
 serine/threonine protein kinase complex (GO:1902554, the TBK1/IKKε-NAP1 complex CPX-6038).
 
 NAP1 also participates in IFN-β promoter activation via TICAM1/TRIF (UniProt FUNCTION,
-PubMed:15611223 — not in cache, abstract elsewhere). [PMID:21931631 "Functional dissection of the
-TBK1 molecular network"] confirms NAP1 in the TBK1 interactome and functional network.
+PubMed:15611223 — not in cache, abstract elsewhere). "Functional dissection of the TBK1 molecular network" (PMID:21931631) confirms NAP1 in the TBK1 interactome and functional network.
 
 ## Selective autophagy adaptor link
 
-[PMID:30459273 "Mechanistic insights into the interactions of NAP1 with the SKICH domains of NDP52
-and TAX1BP1"] — Crystal structures (5Z7G, 5Z7L) of NAP1 33-75 bound to the SKICH domains of the
+"Mechanistic insights into the interactions of NAP1 with the SKICH domains of NDP52 and TAX1BP1" (PMID:30459273) — Crystal structures (5Z7G, 5Z7L) of NAP1 33-75 bound to the SKICH domains of the
 autophagy receptors NDP52 (CALCOCO2) and TAX1BP1 (TAXBP1). NAP1 (and its paralog SINTBAD) bridge
 these cargo receptors to TBK1, recruiting/activating TBK1 at autophagic cargo. This places NAP1 in
 the selective-autophagy axis as a TBK1-recruiting adaptor.

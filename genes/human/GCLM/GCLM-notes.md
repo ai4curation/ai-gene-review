@@ -11,7 +11,7 @@ L-cysteine to form L-γ-glutamyl-L-cysteine (γ-glutamylcysteine).
 
 - UniProt RecName: "Glutamate--cysteine ligase regulatory subunit"; AltNames include "GCS light
   chain", "Gamma-ECS regulatory subunit", "Glutamate--cysteine ligase modifier subunit"
-  [file:human/GCLM/GCLM-uniprot.txt "RecName: Full=Glutamate--cysteine ligase regulatory subunit"].
+  [source: file:human/GCLM/GCLM-uniprot.txt "RecName: Full=Glutamate--cysteine ligase regulatory subunit"].
 - PATHWAY: "Sulfur metabolism; glutathione biosynthesis; glutathione from L-cysteine and
   L-glutamate: step 1/2." [file:human/GCLM/GCLM-uniprot.txt].
 - SUBUNIT: "Heterodimer of a catalytic heavy chain and a regulatory light chain."
@@ -32,17 +32,12 @@ increasing GSH-synthesis efficiency under physiological conditions.
 - Reconstitution: adding recombinant GCLM (GCSl) to HeLa extracts increased GCS activity 2–3-fold;
   transient GCSl transfection increased GCS activity ~2-fold and modestly raised GSH; a stable
   GCSl-overexpressing line had ~2-fold higher GCS activity and regenerated GSH faster after
-  depletion [PMID:9895302 "Addition of recombinant GCSl to HeLa cell extracts in vitro was found
-  to result in an increase in GCS activity of between 2- and 3-fold"].
+  depletion [source: PMID:9895302 "Addition of recombinant GCSl to HeLa cell extracts in vitro was found to result in an increase in GCS activity of between 2- and 3-fold"].
 - Heterodimer assembly increases holoenzyme activity: incubating wild-type GCLC with GCLR
-  increased GCL activity by 110% [PMID:9841880 "increased by 110% after wild-type hGLCLC was
-  incubated with hGLCLR for 10 min"]; the study also localizes GCLC Cys-553 to the GCLC–GCLR
-  heterodimer interface [PMID:9841880 "cysteine-553 in hGLCLC is involved in heterodimer formation
-  between hGLCLC and hGLCLR"].
+  increased GCL activity by 110% [source: PMID:9841880 "increased by 110% after wild-type hGLCLC was incubated with hGLCLR for 10 min"]; the study also localizes GCLC Cys-553 to the GCLC–GCLR
+  heterodimer interface [source: PMID:9841880 "cysteine-553 in hGLCLC is involved in heterodimer formation between hGLCLC and hGLCLR"].
 - Recombinant human holoenzyme (GCLC+GCLM co-expressed) is fully active and behaves like native
-  enzyme (feedback-inhibited by GSH, inhibited by BSO) [PMID:9675072 "coexpression in Escherichia
-  coli ... of the human gamma-GCS catalytic (heavy) subunit and regulatory (light) subunit";
-  "is feedback inhibited by glutathione and is potently inhibited by buthionine sulfoximine"].
+  enzyme (feedback-inhibited by GSH, inhibited by BSO) [source: PMID:9675072 "coexpression in Escherichia coli ... of the human gamma-GCS catalytic (heavy) subunit and regulatory (light) subunit"] [source: PMID:9675072 "is feedback inhibited by glutathione and is potently inhibited by buthionine sulfoximine"].
 
 This is exactly what GO models with GO:1990609 "glutamate-cysteine ligase regulator activity"
 (MF, "Binds to and modulates the activity of glutamate-cysteine ligase") and GO:0035226
@@ -54,22 +49,14 @@ only with `contributes_to` (PMID:16183645, IMP), which is appropriate.
 
 - Both subunits are essential for neuron survival: shRNA knockdown of either GCLC or GCLM in
   primary cortical neurons disrupted GCL (activity + GSH) and caused apoptotic death rescued by
-  γ-glutamylcysteine/GSH ethyl ester [PMID:16183645 "both catalytic and modulatory subunits are
-  essential for the survival of primary neurons"; "Independent targeting of the catalytic and
-  modulatory subunits by shRNA caused disruption of GCL as assessed by ... enzyme activity, and
-  glutathione concentrations"]. Note: overexpressing the catalytic (but not modulatory) subunit
+  γ-glutamylcysteine/GSH ethyl ester "both catalytic and modulatory subunits are essential for the survival of primary neurons" (PMID:16183645) [source: PMID:16183645 "Independent targeting of the catalytic and modulatory subunits by shRNA caused disruption of GCL as assessed by ... enzyme activity, and glutathione concentrations"]. Note: overexpressing the catalytic (but not modulatory) subunit
   alone raised activity/GSH — GCLM is rate-optimizing but GCLC carries catalysis.
 - Transcriptional regulation: GCLM (GLCLR) promoter is oxidant-inducible; sodium nitroprusside
   raised GSH ~2-fold, GCS activity ~6-fold, and GLCLR transcription ~2.5-fold in HepG2/HT29
-  [PMID:10395918 "increase glutathione levels by 2-fold, as well as GCS activity by 6-fold";
-  "transcriptional activity of the GLCLR gene was increased by approximately 2.5-fold"]. GCLM is
+  [source: PMID:10395918 "increase glutathione levels by 2-fold, as well as GCS activity by 6-fold"] [source: PMID:10395918 "transcriptional activity of the GLCLR gene was increased by approximately 2.5-fold"]. GCLM is
   an NFE2L2 (NRF2)/ARE target (Reactome R-HSA-9760125).
 - Human genetics: the GCLM promoter -588C/T polymorphism (T = lower oxidant-inducible promoter
-  activity, lower plasma GSH) is a risk factor for myocardial infarction [PMID:12081989 "the T
-  allele showed lower promoter activity ... in response to oxidants"; "genetic risk factor for
-  MI"] and is associated with impaired NO-mediated coronary vasomotor function [PMID:12975258
-  "causes a decrease in endothelial NO bioactivity, leading to impairment of endothelium-dependent
-  vasomotor function"]. These support downstream physiology (oxidative-stress defense; vascular NO
+  activity, lower plasma GSH) is a risk factor for myocardial infarction [source: PMID:12081989 "the T allele showed lower promoter activity ... in response to oxidants"] [source: PMID:12081989 "genetic risk factor for MI"] and is associated with impaired NO-mediated coronary vasomotor function [source: PMID:12975258 "causes a decrease in endothelial NO bioactivity, leading to impairment of endothelium-dependent vasomotor function"]. These support downstream physiology (oxidative-stress defense; vascular NO
   tone) but are genetic-association/promoter data, not direct molecular function.
 
 ## Localization

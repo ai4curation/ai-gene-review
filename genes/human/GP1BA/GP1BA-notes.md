@@ -19,9 +19,7 @@ What it does do is *bind* thrombin, which the record states —
 [source: file:human/GP1BA/GP1BA-uniprot.txt "Binding sites for vWF and thrombin are in this part of the protein."] — and which the
 cited structural paper establishes beyond doubt:
 
-[PMID:12855810 "We have determined the structure of platelet glycoprotein Ibalpha (GpIbalpha) bound to
-thrombin at 2.3 angstrom resolution and defined two sites in GpIbalpha that bind to exosite II and exosite
-I of two distinct alpha-thrombin molecules, respectively."]
+[source: PMID:12855810 "We have determined the structure of platelet glycoprotein Ibalpha (GpIbalpha) bound to thrombin at 2.3 angstrom resolution and defined two sites in GpIbalpha that bind to exosite II and exosite I of two distinct alpha-thrombin molecules, respectively."]
 
 So the evidence is for binding and the term is for a receptor mechanism this protein lacks. `MODIFY` to
 `GO:0002020` protease binding — the most specific available, since **GO has no thrombin binding term**
@@ -35,9 +33,7 @@ here it is wrong about the entire receptor class.
 
 `GO:0042730` **fibrinolysis** (IDA) comes from that same paper. Its closing sentence:
 
-[PMID:12855810 "These interactions may modulate alpha-thrombin function by mediating GpIbalpha clustering
-and cleavage of protease-activated receptors, which promote platelet activation, while limiting fibrinogen
-clotting through blockade of exosite I."]
+[source: PMID:12855810 "These interactions may modulate alpha-thrombin function by mediating GpIbalpha clustering and cleavage of protease-activated receptors, which promote platelet activation, while limiting fibrinogen clotting through blockade of exosite I."]
 
 **Limiting fibrinogen clotting** is restraint of coagulation — occupying thrombin's exosite I leaves less
 thrombin able to make fibrin. Fibrinolysis is the degradation of fibrin *after* it forms, a different

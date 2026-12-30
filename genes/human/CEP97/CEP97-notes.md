@@ -4,12 +4,12 @@
 - `just deep-research-falcon human CEP97` was attempted (first with `--fallback perplexity-lite`, unavailable here; then `--timeout 2400`, which was killed with exit code 137). See the end of this file for the final outcome. The review was written from the cached primary literature.
 
 ## Key findings (with provenance)
-- Identified in CP110 complexes; recruits CP110 to centrosomes [PMID:17719545 "identified a previously uncharacterized protein, Cep97, that recruits CP110 to centrosomes"]
-- Loss causes CP110 loss, spindle defects, polyploidy [PMID:17719545 "Depletion of Cep97 or expression of dominant-negative mutants results in CP110 disappearance from centrosomes, spindle defects, and polyploidy."]
-- Suppresses ciliogenesis with CP110 [PMID:17719545 "loss of Cep97 or CP110 promotes primary cilia formation in growing cells"]
-- MPHOSPH9 binds CEP97 directly to anchor the cap [PMID:30375385 "recruits CP110-CEP97 by directly binding CEP97"]
-- CEP97 does not bind microtubules (unlike CP110) [PMID:39847124 "We found that whereas CEP97 does not bind to microtubules directly, CP110 autonomously binds microtubule plus ends, blocks their growth, and inhibits depolymerization."]
-- Also required for early stages of cilia formation in some contexts [PMID:39847124 "CP110 and CEP97 are also required for early stages of cilia formation"]
+- Identified in CP110 complexes; recruits CP110 to centrosomes [source: PMID:17719545 "identified a previously uncharacterized protein, Cep97, that recruits CP110 to centrosomes"]
+- Loss causes CP110 loss, spindle defects, polyploidy [source: PMID:17719545 "Depletion of Cep97 or expression of dominant-negative mutants results in CP110 disappearance from centrosomes, spindle defects, and polyploidy."]
+- Suppresses ciliogenesis with CP110 [source: PMID:17719545 "loss of Cep97 or CP110 promotes primary cilia formation in growing cells"]
+- MPHOSPH9 binds CEP97 directly to anchor the cap [source: PMID:30375385 "recruits CP110-CEP97 by directly binding CEP97"]
+- CEP97 does not bind microtubules (unlike CP110) [source: PMID:39847124 "We found that whereas CEP97 does not bind to microtubules directly, CP110 autonomously binds microtubule plus ends, blocks their growth, and inhibits depolymerization."]
+- Also required for early stages of cilia formation in some contexts [source: PMID:39847124 "CP110 and CEP97 are also required for early stages of cilia formation"]
 
 ## Curation decisions (summary)
 - 16 protein binding IPIs: REMOVE (uninformative). The CP110-recruiting function is captured by protein-macromolecule adaptor activity (IDA, ACCEPT).

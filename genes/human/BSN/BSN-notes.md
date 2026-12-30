@@ -10,8 +10,7 @@ statement in a human-sequence paper. The review therefore turns almost entirely 
 ## Orthology and family context
 
 PANTHER family PTHR14113 (Bassoon/Piccolo). The local InterPro member inventory
-[file:interpro/panther/PTHR14113/PTHR14113-entries.csv,
-"Q9UPA5,Protein bassoon,protein,9606,Homo sapiens,Homo sapiens (Human),BSN,3926,PTHR14113:SF1,PROTEIN BASSOON,False"]
+[source: file:interpro/panther/PTHR14113/PTHR14113-entries.csv "Q9UPA5,Protein bassoon,protein,9606,Homo sapiens,Homo sapiens (Human),BSN,3926,PTHR14113:SF1,PROTEIN BASSOON,False"]
 places human BSN, mouse O88737 (3942 aa) and rat O88778 (3938 aa) in the **same subfamily**
 PTHR14113:SF1 "PROTEIN BASSOON", with the piccolo proteins (human PCLO Q9Y6V0, mouse
 Q9QYX7, rat Q9JKS6) in a separate subfamily SF6. This is a representative-entry subset, so
@@ -28,66 +27,43 @@ are **not** asserted anywhere in the review.
 
 ## What rodent bassoon does (primary literature)
 
-- **Discovery / CAZ cytoskeleton.** [PMID:9679147 "Here we show that Bassoon, a novel
-  protein of >400,000 Mr, is a new component of the presynaptic cytoskeleton."] and
+- **Discovery / CAZ cytoskeleton.** [source: PMID:9679147 "Here we show that Bassoon, a novel protein of >400,000 Mr, is a new component of the presynaptic cytoskeleton."] and
   ["At the ultrastructural level, Bassoon is detected in axon terminals of hippocampal
   neurons where it is highly concentrated in the vicinity of the active zone."] Immunogold
   of synaptosomes put it ["associated with material interspersed between clear synaptic
   vesicles, and biochemical studies suggest a tight association with cytoskeletal
   structures"] — i.e. cytomatrix, not vesicle membrane.
-- **Both synapse classes (rat brain).** [PMID:10340516 "Immunoelectron microscopy showed
-  that Bassoon immunoreactivity is found in both asymmetric type 1 and symmetric type 2
-  synapses."] and, decisively for the postsynaptic-density question, ["Within synaptic
+- **Both synapse classes (rat brain).** [source: PMID:10340516 "Immunoelectron microscopy showed that Bassoon immunoreactivity is found in both asymmetric type 1 and symmetric type 2 synapses."] and, decisively for the postsynaptic-density question, ["Within synaptic
   terminals, Bassoon appears highly concentrated at sites opposite to postsynaptic
   densities."]
-- **Retina (rat, rabbit).** [PMID:10564375 "bassoon was localized in the outer plexiform
-  layer at ribbon synapses formed by rods and cones but was absent from basal synaptic
-  contacts formed by cones"] and ["As in the brain, bassoon was found at conventional
+- **Retina (rat, rabbit).** [source: PMID:10564375 "bassoon was localized in the outer plexiform layer at ribbon synapses formed by rods and cones but was absent from basal synaptic contacts formed by cones"] and ["As in the brain, bassoon was found at conventional
   inhibitory GABAergic synapses, made by amacrine cells, but it was absent from the
   bipolar cell ribbon synapses."] Amacrine cells make presynaptic terminals on dendritic
   processes, which is the one honest route to a "dendrite" annotation (see below).
-- **Release-site organisation (mouse hair cells).** [PMID:21092861 "we studied structure
-  and function of hair cell ribbon synapses following genetic disruption of the
-  presynaptic scaffold protein Bassoon"]; Ca2+ channels fewer and mis-clustered, fast and
+- **Release-site organisation (mouse hair cells).** [source: PMID:21092861 "we studied structure and function of hair cell ribbon synapses following genetic disruption of the presynaptic scaffold protein Bassoon"]; Ca2+ channels fewer and mis-clustered, fast and
   sustained exocytosis reduced, replenishment slightly impaired.
-- **Vesicle reloading (mouse cerebellum).** [PMID:21092860 "our data show that the
-  cytomatrix protein Bassoon speeds the reloading of vesicles to release sites at a
-  central excitatory synapse"]. Note ["short-term synaptic depression is enhanced in
+- **Vesicle reloading (mouse cerebellum).** [source: PMID:21092860 "our data show that the cytomatrix protein Bassoon speeds the reloading of vesicles to release sites at a central excitatory synapse"]. Note ["short-term synaptic depression is enhanced in
   Bassoon knockout mice during sustained high-frequency trains but basal synaptic
   transmission is unaffected"] — basal transmission is normal.
-- **Vesicle clustering, not release (mouse).** [PMID:20332206 "we propose that piccolo and
-  bassoon play a redundant role in synaptic vesicle clustering in nerve terminals without
-  directly participating in neurotransmitter release"], from EM of double-deficient
+- **Vesicle clustering, not release (mouse).** [source: PMID:20332206 "we propose that piccolo and bassoon play a redundant role in synaptic vesicle clustering in nerve terminals without directly participating in neurotransmitter release"], from EM of double-deficient
   synapses.
-- **Active-zone precursor vesicles (rat).** [PMID:22875941 "Our studies show that Piccolo,
-  Bassoon, and ELKS2/CAST exit the trans-Golgi network on a common vesicle that requires
-  Piccolo and Bassoon for its proper assembly"], in ["dissociated hippocampal neurons of
+- **Active-zone precursor vesicles (rat).** [source: PMID:22875941 "Our studies show that Piccolo, Bassoon, and ELKS2/CAST exit the trans-Golgi network on a common vesicle that requires Piccolo and Bassoon for its proper assembly"], in ["dissociated hippocampal neurons of
   Rattus norvegicus"].
-- **Cargo adapter for PTV transport (rat).** [PMID:19380881 "we report the direct
-  interaction of Bassoon with dynein light chains (DLCs) DLC1 and DLC2"] and ["Bassoon
+- **Cargo adapter for PTV transport (rat).** [source: PMID:19380881 "we report the direct interaction of Bassoon with dynein light chains (DLCs) DLC1 and DLC2"] and ["Bassoon
   functions as a cargo adapter for retrograde transport"].
-- **Domain dissection (rat constructs).** [PMID:12812759 "An N-terminal region harbors a
-  distinct capacity for N-myristoylation-dependent targeting to synaptic vesicle clusters,
-  but is not incorporated into the CAZ."] This separates the vesicle-cluster association
+- **Domain dissection (rat constructs).** [source: PMID:12812759 "An N-terminal region harbors a distinct capacity for N-myristoylation-dependent targeting to synaptic vesicle clusters, but is not incorporated into the CAZ."] This separates the vesicle-cluster association
   from CAZ incorporation and is the reason the synaptic-vesicle row is kept non-core.
-- **E3 ligase restraint (rat).** [PMID:23403927 "This phenotype is mediated in part by the
-  E3 ubiquitin ligase Siah1, an interacting partner of Bassoon and Piccolo whose activity
-  is negatively regulated by their conserved zinc finger domains."] This also shows the
+- **E3 ligase restraint (rat).** [source: PMID:23403927 "This phenotype is mediated in part by the E3 ubiquitin ligase Siah1, an interacting partner of Bassoon and Piccolo whose activity is negatively regulated by their conserved zinc finger domains."] This also shows the
   zinc fingers are functional modules, not just signature matches.
-- **Presynaptic autophagy restraint (mouse).** [PMID:32364493 "Bassoon knockout neurons
-  show an accumulation of autophagic vacuoles in presynaptic terminals and an
-  autophagy-dependent decrease in SV numbers"]; rescue by re-expressing the N-terminal
+- **Presynaptic autophagy restraint (mouse).** [source: PMID:32364493 "Bassoon knockout neurons show an accumulation of autophagic vacuoles in presynaptic terminals and an autophagy-dependent decrease in SV numbers"]; rescue by re-expressing the N-terminal
   zinc-finger fragment ["In Bsn KO neurons, the introduction of FU-Bsn609-eGFP reduces the
   number of RFP-LC3 puncta per axon unit length back to WT levels"] and by Parkin
   knockdown. Strain: ["Strain, strain background Mus musculus both sexes)Bassoon knockout
   mice"]. The Affinage file cites the 2020 *Autophagy* commentary (PMID:32718208) on this
   study; the primary paper is PMID:32364493 and is what the review quotes.
-- **Synapse-to-nucleus signalling (rat).** [PMID:25652077 "we show that CtBP1 is targeted
-  and/or anchored to presynapses by direct interaction with the active zone scaffolding
-  proteins Bassoon and Piccolo"], which ["restrains the size of the CtBP1 pool available
+- **Synapse-to-nucleus signalling (rat).** [source: PMID:25652077 "we show that CtBP1 is targeted and/or anchored to presynapses by direct interaction with the active zone scaffolding proteins Bassoon and Piccolo"], which ["restrains the size of the CtBP1 pool available
   for nuclear import"]. Bassoon stays presynaptic in this model; it is CtBP1 that moves.
-- **D-amino acid oxidase inhibition (rat).** [PMID:21700703 "DAO enzymatic activity was
-  significantly inhibited as a result of its interaction with BSN"], co-localised ["in
+- **D-amino acid oxidase inhibition (rat).** [source: PMID:21700703 "DAO enzymatic activity was significantly inhibited as a result of its interaction with BSN"], co-localised ["in
   cultured cerebellar granule cells and in synaptic junction membrane protein fractions
   derived from rat cerebellum"]. This is the sole basis of the human `GO:0004857` and
   `GO:0050804` ISS rows.
@@ -100,9 +76,7 @@ are **not** asserted anywhere in the review.
   (rodent) protein carried over to the human gene paper. [PMID:9806829] cloned the same
   cDNA as *ZNF231* and reported brain- and neuron-restricted expression.
 - **Human genetics.** Heterozygous protein-truncating / predicted loss-of-function
-  variants cause adult-onset, non-syndromic obesity [PMID:37865656 "rare heterozygous
-  predicted loss of function (pLoF) variants in BSN are associated with higher BMI";
-  PMID:38575728]. The *Nature Genetics* study also ["explored the plasma proteomic
+  variants cause adult-onset, non-syndromic obesity [source: PMID:37865656 "rare heterozygous predicted loss of function (pLoF) variants in BSN are associated with higher BMI"] (PMID:38575728). The *Nature Genetics* study also ["explored the plasma proteomic
   signatures of BSN PTV carriers as well as the functional consequences of BSN deletion in
   human induced pluripotent stem cell-derived hypothalamic neurons"] and concludes that
   ["findings implicate degenerative processes in synaptic function in the etiology of

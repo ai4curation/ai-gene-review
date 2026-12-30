@@ -25,10 +25,8 @@ assemble into an SCF. Both rows ACCEPT.
   Falcon report's paraphrase of "Morohoshi et al. 2020" for the knockout result. That paper
   is PMID:31961863 (PLoS Genet, full text cached here now), and it is a direct test of the
   two ComplexPortal NAS rows that come from the cryo-EM structure:
-  [PMID:31961863 "Taken together, these results indicate that Fbxl13 is not essential for
-  male fertility, sperm formation, or sperm motility."] and
-  [PMID:31961863 "These data indicate that motile cilia can form in the Fbxl13-/-
-  trachea."]. VAP, VSL and VCL were all normal. The same study's Drc7 knockout *is*
+  [source: PMID:31961863 "Taken together, these results indicate that Fbxl13 is not essential for male fertility, sperm formation, or sperm motility."] and
+  [source: PMID:31961863 "These data indicate that motile cilia can form in the Fbxl13-/- trachea."]. VAP, VSL and VCL were all normal. The same study's Drc7 knockout *is*
   infertile, so the assay can detect an N-DRC phenotype.
   - `GO:0030317` flagellated sperm motility: KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED.
     Complex membership is real; the step from membership to participation in sperm motility

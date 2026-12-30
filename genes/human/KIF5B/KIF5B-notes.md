@@ -13,8 +13,8 @@ KIF5B encodes the ubiquitous kinesin-1 heavy chain. The core gene product role i
 plus-end-directed, ATP-dependent movement on microtubules as part of the kinesin-1
 motor complex, with broad cargo transport roles. Early cloning and localization work
 showed human kinesin heavy chain coaligned with microtubules in transfected cells
-[PMID:1607388 "Cloning and expression of a human kinesin heavy chain gene: interaction of the COOH-terminal domain with cytoplasmic microtubules in transfected CV-1 cells."], and structural work on the human kinesin motor domain supports the conserved ATPase motor mechanism
-[PMID:8606779 "Crystal structure of the kinesin motor domain reveals a structural similarity to myosin."].
+"Cloning and expression of a human kinesin heavy chain gene: interaction of the COOH-terminal domain with cytoplasmic microtubules in transfected CV-1 cells." (PMID:1607388), and structural work on the human kinesin motor domain supports the conserved ATPase motor mechanism
+"Crystal structure of the kinesin motor domain reveals a structural similarity to myosin." (PMID:8606779).
 
 KIF5B is pleiotropic because kinesin-1 transports many cargos. The best-supported
 process-level abstraction for the canonical role is vesicle/organelle transport along
@@ -32,10 +32,10 @@ tubulation factor in the same way as a dedicated ALR machinery component.
 
 The direct lysosome evidence is that Arl8/SKIP recruits kinesin-1 to lysosomes and
 that KIF5B knockdown causes lysosomes to cluster near the microtubule-organizing
-center [PMID:22172677 "Arl8 and SKIP act together to link lysosomes to kinesin-1."].
+center "Arl8 and SKIP act together to link lysosomes to kinesin-1." (PMID:22172677).
 In NK cells, Arl8b identifies KIF5B as a binding partner and KIF5B silencing blocks
 MTOC-lytic granule polarization and reduces cytotoxicity
-[PMID:24088571 "Arf-like GTPase Arl8b regulates lytic granule polarization and natural killer cell-mediated cytotoxicity."].
+"Arf-like GTPase Arl8b regulates lytic granule polarization and natural killer cell-mediated cytotoxicity." (PMID:24088571).
 
 ## Annotation decisions
 
@@ -66,5 +66,5 @@ The YAML `description` field was revised to keep it as a standalone biological s
 
 - Row: GO:0005739 IEA (GO_REF:0000107, Ensembl projection from mouse Q61768), located_in, stays KEEP_AS_NON_CORE.
 - Source check (QuickGO, 2026-10-25): mouse Kif5b's only GO:0005739 (or descendant) annotation is an MGI IDA from PMID:34048705 (mitocytosis). Not circular; no NOT row dropped. The cached copy of that paper is abstract-only and does not name Kif5b, so the assay is deferred to the curator.
-- Consistent with curated function [file:human/KIF5B/KIF5B-uniprot.txt "Microtubule-dependent motor required for normal distribution of mitochondria and lysosomes."] and [file:human/KIF5B/KIF5B-uniprot.txt "Found in a complex with OGT, RHOT1, RHOT2 and TRAK1 (PubMed:24995978)."].
+- Consistent with curated function [source: file:human/KIF5B/KIF5B-uniprot.txt "Microtubule-dependent motor required for normal distribution of mitochondria and lysosomes."] and [source: file:human/KIF5B/KIF5B-uniprot.txt "Found in a complex with OGT, RHOT1, RHOT2 and TRAK1 (PubMed:24995978)."].
 - Soluble motor, no transit peptide or TM; binds the mitochondrial surface through Miro/TRAK adaptors (cargo association). Stays at the root; no GO:0005741.

@@ -24,9 +24,7 @@ Two opposite errors were available and both were avoided deliberately:
   happens when it is mutated. Kept separate throughout: the protein's function is to be the
   thin-filament actin of visceral smooth muscle; the diseases are the consequence of losing it.
   Note the mechanism is explicitly **dominant-negative, not loss of function**
-  [PMID:38820162 "These mutations are thought to cause disease through dominant-negative rather
-  than loss-of-function mechanisms since heterozygous ACTG2 truncations and frameshifts have
-  been documented in healthy individuals"], which is itself a reason not to convert disease
+  [source: PMID:38820162 "These mutations are thought to cause disease through dominant-negative rather than loss-of-function mechanisms since heterozygous ACTG2 truncations and frameshifts have been documented in healthy individuals"], which is itself a reason not to convert disease
   phenotypes into gene-level process annotations wholesale.
 
 ## 1. The headline finding: `GO:0005884 actin filament` never reaches the smooth muscle actins
@@ -65,19 +63,16 @@ the AADACL2/3/4 finding ("right term, wrong node"), and fixable in one edit for 
 human cells:
 
 - purified WT ACTG2 polymerises in a pyrene-actin assay, with a measured rate and critical
-  concentration [PMID:38820162 "WT ACTG2 exhibited slower polymerization compared to"];
-- three cryo-EM helical reconstructions of ACTG2 filaments at 2.45–2.72 Å [PMID:38820162
-  "structures of WT ACTG2, R40C, and R257C filaments using helical reconstruction"] —
+  concentration [source: PMID:38820162 "WT ACTG2 exhibited slower polymerization compared to"];
+- three cryo-EM helical reconstructions of ACTG2 filaments at 2.45–2.72 Å [source: PMID:38820162 "structures of WT ACTG2, R40C, and R257C filaments using helical reconstruction"] —
   PDB 8V2O (WT), 8V2Z (R257C), 8V30 (R40C);
 - every protomer of every structure carries **Mg-ADP**, and the paper states the hydrolysis
-  happened in the tube [PMID:38820162 "release occurred during sample preparation, before
-  vitrification, resulting in all three structures containing Mg"];
+  happened in the tube [source: PMID:38820162 "release occurred during sample preparation, before vitrification, resulting in all three structures containing Mg"];
 - ACTG2 filaments are propelled by smooth muscle myosin in a gliding assay, at a velocity
-  indistinguishable from alpha-actin [PMID:38820162 "The filament gliding velocity was similar
-  for"];
+  indistinguishable from alpha-actin [source: PMID:38820162 "The filament gliding velocity was similar for"];
 - the structures also resolve `HIC` (4-methyl-histidine) in every protomer, independently
   corroborating UniProt's experimentally-evidenced His-74 SETD3 methylation
-  [file:human/ACTG2/ACTG2-uniprot.txt "CC   -!- PTM: Methylated at His-74 by SETD3."].
+  [source: file:human/ACTG2/ACTG2-uniprot.txt "PTM: Methylated at His-74 by SETD3."].
 
 Computed independently in `ACTG2-bioinformatics/`: the 38 protomer-interface positions of
 F-actin (PDB 6DJO chain C, 4.0 Å) are **38/38 identical** in ACTG2 and in ACTA2, tying ACTA1 and
@@ -91,10 +86,9 @@ Six of ACTG2's 27 rows (`GO:0005737`, `GO:0010628`, `GO:0030027`, `GO:0030175`, 
 `GO:0090131`) are ISS from `UniProtKB:P08023`. Resolved: that is **chicken ACTA2**, "Actin,
 aortic smooth muscle". Every one of its six source annotations comes from a single reference,
 `PMID:10633868`, which is titled and framed for alpha-smooth-muscle actin
-[PMID:10633868 "alpha-Smooth-muscle actin (SMA) is the major isoform of adult vascular tissues."]
+[source: PMID:10633868 "alpha-Smooth-muscle actin (SMA) is the major isoform of adult vascular tissues."]
 and studies chick atrioventricular endocardial cushion endothelial-to-mesenchymal
-transformation [PMID:10633868 "distributed in a punctate manner in the lamellipodia/filopodia of
-invading mesenchymal cells"].
+transformation [source: PMID:10633868 "distributed in a punctate manner in the lamellipodia/filopodia of invading mesenchymal cells"].
 
 Three things make this a paralog transfer rather than an ortholog one:
 
@@ -104,14 +98,12 @@ Three things make this a paralog transfer rather than an ortholog one:
    `GO:0010628`, `GO:0030027`, `GO:0030175`, `GO:0044297` and `GO:0090131` ISS from the very same
    `UniProtKB:P08023`.
 3. **The cell type is wrong for ACTG2.** ACTG2 is enteric
-   [file:human/ACTG2/ACTG2-uniprot.txt "CC   -!- TISSUE SPECIFICITY: In the intestine, abundantly expressed in smooth"],
+   [source: file:human/ACTG2/ACTG2-uniprot.txt "TISSUE SPECIFICITY: In the intestine, abundantly expressed in smooth"],
    not cardiac-cushion mesenchyme.
 
 `GO:0010628 positive regulation of gene expression` deserves a separate note: the paper's SMA is
 the *target* of TGF-beta-dependent induction and of antisense knockdown
-[PMID:10633868 "Antisense oligodeoxynucleotide (ODNs) specific for SMA reduced both SMA
-expression and mesenchymal formation in AV endothelial cells cultured with myocardium on a
-collagen gel lattice."]; nothing in the abstract has SMA regulating any other gene's expression.
+[source: PMID:10633868 "Antisense oligodeoxynucleotide (ODNs) specific for SMA reduced both SMA expression and mesenchymal formation in AV endothelial cells cultured with myocardium on a collagen gel lattice."]; nothing in the abstract has SMA regulating any other gene's expression.
 I have only the abstract, so the AgBase IDA on chicken ACTA2 is flagged as a question for AgBase
 rather than declared wrong; the human ISS row is removed on the paralog/cell-type grounds above,
 which do not depend on it.
@@ -121,9 +113,7 @@ which do not depend on it.
 Row 10 is ISS from `UniProtKB:F1P476`, an **unreviewed TrEMBL** chicken ACTA2 entry (a second
 copy of the same paralog), whose IDA comes from `PMID:8006065`, "Actin isoform compartments in
 chicken gizzard smooth muscle cells". The sentence behind it says
-[PMID:8006065 "Using an antibody specific only for muscle actin, labelling was found generally
-around the myosin filaments of the contractile apparatus, but was absent from the core of the
-dense bodies that contained beta-actin."].
+[source: PMID:8006065 "Using an antibody specific only for muscle actin, labelling was found generally around the myosin filaments of the contractile apparatus, but was absent from the core of the dense bodies that contained beta-actin."].
 
 *Around* the myosin filaments, not in them. `GO:0032982` is defined as "A supramolecular fiber
 containing myosin heavy chains, plus associated light chains and other proteins, in which the
@@ -133,8 +123,7 @@ correct compartment for the observation is `GO:0030485 smooth muscle contractile
 Unusually for this row's donor, the underlying biology is *better* founded for ACTG2 than for
 ACTA2: chicken gizzard is enteric smooth muscle, the antibody was pan-muscle-actin rather than
 alpha-specific, and the paper says both muscle actins are present
-[PMID:8006065 "Differentiated smooth muscle cells typically contain a mixture of muscle (alpha
-and gamma) and cytoplasmic (beta and gamma) actin isoforms."]. So this row is repaired
+[source: PMID:8006065 "Differentiated smooth muscle cells typically contain a mixture of muscle (alpha and gamma) and cytoplasmic (beta and gamma) actin isoforms."]. So this row is repaired
 (MODIFY to `GO:0030485`) rather than removed.
 
 ## 5. The rat Ensembl-Compara rows are alpha-SMA liver-fibrosis marker measurements
@@ -145,11 +134,11 @@ Rows 6–8 (`GO:0045471` response to ethanol, `GO:0071354` cellular response to 
 
 - `PMID:21294755`, "Leptin and acetaldehyde synergistically promotes **alphaSMA** expression in
   hepatic stellate cells by an interleukin 6-dependent mechanism"
-  [PMID:21294755 "an activation marker of HSCs"]. Reference-projection check: 8 annotations over
+  [source: PMID:21294755 "an activation marker of HSCs"]. Reference-projection check: 8 annotations over
   **6 entities** (Col1a1, Tgfb1, Il6, Timp1, Actg2, Mapk14), with `GO:1905641` on **6 of 6** —
   a marker panel measured in one experiment, with the term spreading across the whole set.
 - `PMID:28320086`, ethanol liver fibrosis in rats
-  [PMID:28320086 "as denoted by reducing a-smooth muscle actin (a-SMA) expression in the liver"].
+  [source: PMID:28320086 "as denoted by reducing a-smooth muscle actin (a-SMA) expression in the liver"].
   3 annotations over 3 entities (Tgfb1, Il6, Actg2), all IEP.
 
 Both papers measure **alpha-SMA**, the canonical activated-hepatic-stellate-cell marker, i.e. the
@@ -175,8 +164,7 @@ cross-check against the parallel ACTA2 review caught it.
 - **No non-IBA evidence for the exact term exists in the chain.** Rat Acta2's only non-IBA
   annotation anywhere under `GO:0005576` is `GO:0005604 basement membrane` IDA from
   `PMID:30476341`, a fetal-rat-testis retinoic-acid/phthalate toxicology study
-  [PMID:30476341 "Humans are universally exposed to low levels of phthalate esters (phthalates),
-  which are used to plasticize polyvinyl chloride."]. The PAINT table records which *gene* seeded
+  [source: PMID:30476341 "Humans are universally exposed to low levels of phthalate esters (phthalates), which are used to plasticize polyvinyl chloride."]. The PAINT table records which *gene* seeded
   an IBD, not which of its annotations justified it, so identifying that IDA as the underlying
   basis is an inference — the only candidate, but an inference.
 - **That IDA reaches human by a different route, and not to ACTG2.** Human ACTA2 carries

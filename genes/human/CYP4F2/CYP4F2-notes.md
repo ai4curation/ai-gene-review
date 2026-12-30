@@ -11,31 +11,22 @@ very-long-chain fatty acids and fatty-acid-like side chains, with electrons from
 NADPH--cytochrome P450 reductase.
 
 - **20-HETE synthesis.** Converts arachidonate to 20-HETE; the main 20-HETE source of human
-  liver and, with CYP4A11, of kidney [PMID:9618440 "CYP4F2 underlies most 20-HETE formation
-  occurring at relevant AA concentrations"], [PMID:10660572 "CYP4F2 and CYP4A11 underlie
-  conversion of AA to 20-HETE ... in human kidney"]. Kidney microsomes make 20-HETE but not
-  epoxides [PMID:10660572 "failed to catalyze AA epoxygenation and midchain hydroxylation"].
-- **Eicosanoid inactivation.** Principal hepatic LTB4 omega-hydroxylase [PMID:9799565 "CYP4F2
-  is the principle LTB4 omega-hydroxylating enzyme expressed in human liver"]; also
+  liver and, with CYP4A11, of kidney [source: PMID:9618440 "CYP4F2 underlies most 20-HETE formation occurring at relevant AA concentrations"], [source: PMID:10660572 "CYP4F2 and CYP4A11 underlie conversion of AA to 20-HETE ... in human kidney"]. Kidney microsomes make 20-HETE but not
+  epoxides [source: PMID:10660572 "failed to catalyze AA epoxygenation and midchain hydroxylation"].
+- **Eicosanoid inactivation.** Principal hepatic LTB4 omega-hydroxylase [source: PMID:9799565 "CYP4F2 is the principle LTB4 omega-hydroxylating enzyme expressed in human liver"]; also
   omega-hydroxylates lipoxin A4, HETEs, 12-hydroxystearate [PMID:10833273].
-- **Vitamin K catabolism.** Vitamin K1 oxidase [PMID:19297519 "CYP4F2 is a vitamin K(1)
-  oxidase"]; omega-hydroxylates MK-4 and carries it to the omega-acid [PMID:24138531 "CYP4F2,
-  but not CYP4F11, catalyzed sequential metabolism of MK4 to the ω-acid without apparent
-  release of the intermediate aldehyde"]. The V433M (rs2108622) variant lowers hepatic CYP4F2
+- **Vitamin K catabolism.** Vitamin K1 oxidase [source: PMID:19297519 "CYP4F2 is a vitamin K(1) oxidase"]; omega-hydroxylates MK-4 and carries it to the omega-acid [source: PMID:24138531 "CYP4F2, but not CYP4F11, catalyzed sequential metabolism of MK4 to the ω-acid without apparent release of the intermediate aldehyde"]. The V433M (rs2108622) variant lowers hepatic CYP4F2
   and raises warfarin dose — the mechanism behind the GO:0006805 "xenobiotic" annotation,
   which is really vitamin-K catabolism.
 - **Vitamin E catabolism.** The only human P450 shown to omega-hydroxylate tocopherols
-  [PMID:11997390 "tocopherol-omega-hydroxylase activity was associated only with CYP4F2"],
+  [source: PMID:11997390 "tocopherol-omega-hydroxylase activity was associated only with CYP4F2"],
   gamma > alpha.
 - **VLCFA omega-oxidation (the subject of the term requests).** Omega-hydroxylates C24/C26
-  [PMID:16547005 "CYP4F2 and CYP4F3B, participate in the omega-hydroxylation of VLCFAs"], then
+  [source: PMID:16547005 "CYP4F2 and CYP4F3B, participate in the omega-hydroxylation of VLCFAs"], then
   carries the omega-hydroxy product on to the aldehyde and the dicarboxylic acid
-  [PMID:18182499 "all enzymes are present for the complete conversion of VLCFAs to their
-  corresponding very-long-chain dicarboxylic acids"; "The second pathway involves the
-  NADPH-dependent hydroxylation of omega-hydroxy-VLCFAs by CYP4F2, CYP4F3B, or CYP4F3A"]. In
+  [source: PMID:18182499 "all enzymes are present for the complete conversion of VLCFAs to their corresponding very-long-chain dicarboxylic acids"] [source: PMID:18182499 "The second pathway involves the NADPH-dependent hydroxylation of omega-hydroxy-VLCFAs by CYP4F2, CYP4F3B, or CYP4F3A"]. In
   human liver microsomes the NAD+-dependent ADH/ALDH3A2 route predominates for step 2/3
-  [PMID:18182499 "oxidation of omega-hydroxy-VLCFAs occurs predominantly via the NAD(+)-dependent
-  route"], so the P450-mediated steps are kept as non-core NEW/core activities tied to the
+  [source: PMID:18182499 "oxidation of omega-hydroxy-VLCFAs occurs predominantly via the NAD(+)-dependent route"], so the P450-mediated steps are kept as non-core NEW/core activities tied to the
   proposed terms, not as the dominant route.
 
 ## The two proposed terms (RHEA batch 8)

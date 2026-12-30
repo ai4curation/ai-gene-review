@@ -22,9 +22,8 @@ Sources read:
   GO:0045471 and GO:0097305; GO:0001659 under GO:0042592; GO:0050709 under GO:1903530; GO:2000987 under GO:0051240).
 
 Key findings:
-- Core: Gi/Go-coupled dopamine receptor at the plasma membrane; agonist-bound DRD2-Gi structures [PMID:32528175
-  "leading to stimulation of Gi and inhibition of adenylyl cyclase"; PMID:33571431] and cAMP inhibition in HEK293
-  cells [PMID:8666994 "D2 receptors inhibit prostaglandin E1-stimulated cyclic AMP levels by >90%"; PMID:26554819].
+- Core: Gi/Go-coupled dopamine receptor at the plasma membrane; agonist-bound DRD2-Gi structures [source: PMID:32528175 "leading to stimulation of Gi and inhibition of adenylyl cyclase"] (PMID:33571431) and cAMP inhibition in HEK293
+  cells [source: PMID:8666994 "D2 receptors inhibit prostaglandin E1-stimulated cyclic AMP levels by >90%"] (PMID:26554819).
 - Surface expression needs C443 palmitoylation; the Golgi rows rest on a palmitoylation-deficient mutant that is
   retained in the Golgi [PMID:26535572], so they are marked over-annotated (transit/mutant retention, not residence).
 - Primary cilium location real but non-core [PMID:20531939; PMID:28154160 short isoform only].

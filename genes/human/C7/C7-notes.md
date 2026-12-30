@@ -2,11 +2,11 @@
 
 C7 is the subunit that makes the complex membrane-binding. Adding C7 to C5b6 exposes a
 hydrophobic region and converts a soluble complex into a membrane-anchored one
-[PMID:3335508 "Thus, C7 plays a major role in bringing about the hydrophilic-amphiphilic transition during the formation of the membrane attack complex, and it serves as a membrane anchor for the C5b-7 complex."].
+[source: PMID:3335508 "Thus, C7 plays a major role in bringing about the hydrophilic-amphiphilic transition during the formation of the membrane attack complex, and it serves as a membrane anchor for the C5b-7 complex."].
 On bacteria the timing of that step decides the outcome: C7 has to reach C5b6 before it
-is shed from the surface [PMID:32569291 "Here, we show that rapid interaction of C7 with C5b6 is required to form bactericidal MAC pores on Escherichia coli."].
+is shed from the surface [source: PMID:32569291 "Here, we show that rapid interaction of C7 with C5b6 is required to form bactericidal MAC pores on Escherichia coli."].
 Like C6, C7 engages the outer leaflet rather than crossing the bilayer
-[PMID:30552328 "Whereas C6 and C7 associate with the outer leaflet and reduce the energy for membrane bending, C8 and C9 traverse the bilayer increasing membrane rigidity."].
+[source: PMID:30552328 "Whereas C6 and C7 associate with the outer leaflet and reduce the energy for membrane bending, C8 and C9 traverse the bilayer increasing membrane rigidity."].
 
 ## Sources used
 

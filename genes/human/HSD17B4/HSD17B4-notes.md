@@ -9,14 +9,14 @@ steps 2 and 3 of peroxisomal fatty-acid beta-oxidation with **D (R) stereochemis
 
 The protein is multidomain (UniProt P51659 FT):
 - N-terminal **(3R)-hydroxyacyl-CoA dehydrogenase** domain (aa 1–305; SDR/Rossmann fold, NAD+
-  binding), historically the "17β-HSD" part [file:human/HSD17B4/HSD17B4-uniprot.txt "REGION          1..305 /note=\"(3R)-hydroxyacyl-CoA dehydrogenase\""].
+  binding), historically the "17β-HSD" part [source: file:human/HSD17B4/HSD17B4-uniprot.txt "REGION 1..305 /note= ... (3R)-hydroxyacyl-CoA dehydrogenase"].
 - Central **enoyl-CoA hydratase 2** / D-3-hydroxyacyl-CoA dehydratase domain (aa 322–622;
-  MaoC-like hot-dog fold) [file:human/HSD17B4/HSD17B4-uniprot.txt "REGION          322..622 /note=\"Enoyl-CoA hydratase 2\""].
+  MaoC-like hot-dog fold) [source: file:human/HSD17B4/HSD17B4-uniprot.txt "REGION 322..622 /note= ... Enoyl-CoA hydratase 2"].
 - C-terminal **SCP2 sterol-carrier / lipid-transfer** domain (aa 624–736)
-  [file:human/HSD17B4/HSD17B4-uniprot.txt "DOMAIN          624..736 /note=\"SCP2\""].
+  [source: file:human/HSD17B4/HSD17B4-uniprot.txt "DOMAIN 624..736 /note= ... SCP2"].
 
 The mature protein carries a C-terminal peroxisomal targeting motif (aa 734–736, "AKL")
-[file:human/HSD17B4/HSD17B4-uniprot.txt "MOTIF           734..736 /note=\"Microbody targeting signal\""] and is imported
+[source: file:human/HSD17B4/HSD17B4-uniprot.txt "MOTIF 734..736 /note= ... Microbody targeting signal"] and is imported
 into the peroxisomal matrix. In vivo it is processed by the peroxisomal protease TYSND1 into
 separate dehydrogenase and hydratase chains (PRO_0000400082 aa 1–311, PRO_0000400083 aa
 312–736), but the full-length protein is bifunctional [PMID:9089413].
@@ -30,21 +30,21 @@ cycle, in D/R stereochemistry:
    reaction; EC 4.2.1.107 for the THCA-CoA bile-acid substrate): (2E)-enoyl-CoA + H2O ⇌
    (3R)-3-hydroxyacyl-CoA. UniProt CATALYTIC ACTIVITY: "a (3R)-3-hydroxyacyl-CoA = a
    (2E)-enoyl-CoA + H2O; ... EC=4.2.1.119"
-   [file:human/HSD17B4/HSD17B4-uniprot.txt "EC=4.2.1.119"].
+   [source: file:human/HSD17B4/HSD17B4-uniprot.txt "EC=4.2.1.119"].
 2. **(3R)-3-hydroxyacyl-CoA dehydrogenase (NAD+)** (EC 1.1.1.n12): (3R)-3-hydroxyacyl-CoA +
    NAD+ ⇌ 3-oxoacyl-CoA + NADH + H+. UniProt CATALYTIC ACTIVITY: "a (3R)-3-hydroxyacyl-CoA +
    NAD(+) = a 3-oxoacyl-CoA + NADH + H(+); ... EC=1.1.1.n12"
-   [file:human/HSD17B4/HSD17B4-uniprot.txt "EC=1.1.1.n12"].
+   [source: file:human/HSD17B4/HSD17B4-uniprot.txt "EC=1.1.1.n12"].
 
 The 3-oxoacyl-CoA product is handed to the peroxisomal thiolase step (SCPx/ACAA1) to complete
 the cycle. UniProt FUNCTION: "Catalyzes two of the four reactions in fatty acid degradation:
 hydration of 2-enoyl-CoA (trans-2-enoyl-CoA) to produce (3R)-3-hydroxyacyl-CoA, and
 dehydrogenation of (3R)-3-hydroxyacyl-CoA to produce 3-ketoacyl-CoA (3-oxoacyl-CoA), which is
-further metabolized by SCPx." [file:human/HSD17B4/HSD17B4-uniprot.txt "Catalyzes two of the four reactions in fatty"].
+further metabolized by SCPx." [source: file:human/HSD17B4/HSD17B4-uniprot.txt "Catalyzes two of the four reactions in fatty"].
 
 The bifunctional purified enzyme has both activities; a proteolytic C-terminal fragment
-retains only the dehydratase [PMID:9089413 "The protein expressed by the cDNA with the entire coding region exhibited both the dehydratase and dehydrogenase activities, and that expressed by a truncated version covering the carboxyl-terminal side exhibited only the dehydratase activity"].
-Original cloning identified the cDNA as identical to 17β-HSD IV [PMID:9089413 "The cloned cDNA was identical to the human 17 beta-hydroxysteroid dehydrogenase IV cDNA"].
+retains only the dehydratase [source: PMID:9089413 "The protein expressed by the cDNA with the entire coding region exhibited both the dehydratase and dehydrogenase activities, and that expressed by a truncated version covering the carboxyl-terminal side exhibited only the dehydratase activity"].
+Original cloning identified the cDNA as identical to 17β-HSD IV [source: PMID:9089413 "The cloned cDNA was identical to the human 17 beta-hydroxysteroid dehydrogenase IV cDNA"].
 
 ## Physiological substrates: fatty acids, not steroids
 
@@ -52,17 +52,17 @@ Although first characterized as a 17β-hydroxysteroid dehydrogenase (from a porc
 17β-estradiol dehydrogenase probe), DBP's physiological substrates are **fatty acyl-CoAs**,
 not steroids. It is the **main** bifunctional enzyme for:
 - **Very-long-chain fatty acids (VLCFAs)** — DBP deficiency accumulates straight-chain VLCFA
-  [PMID:9482850 "it is very striking that this patient, who is deficient in d -bifunctional enzyme, accumulates straight-chain fatty acids (VLCFA) both in plasma and fibroblasts"];
-  the D enzyme is suspected to be the main VLCFA beta-oxidation enzyme [PMID:9482850 "it might well be that the d -specific enzyme is also the main enzyme involved in the β-oxidation of very-long-chain fatty acids"].
+  [source: PMID:9482850 "it is very striking that this patient, who is deficient in d -bifunctional enzyme, accumulates straight-chain fatty acids (VLCFA) both in plasma and fibroblasts"];
+  the D enzyme is suspected to be the main VLCFA beta-oxidation enzyme [source: PMID:9482850 "it might well be that the d -specific enzyme is also the main enzyme involved in the β-oxidation of very-long-chain fatty acids"].
 - **2-methyl-branched-chain (pristanic) acids and C27 bile-acid intermediates (DHCA/THCA)**
-  [PMID:9482850 "primarily reacting with alpha-methyl fatty acids like pristanic acid and di- and trihydroxycholestanoic acid"].
+  [source: PMID:9482850 "primarily reacting with alpha-methyl fatty acids like pristanic acid and di- and trihydroxycholestanoic acid"].
 - **Long-chain dicarboxylic acids** — DBP is among the main beta-oxidation enzymes for C16DCA
-  [PMID:15060085 "the main enzymes involved in beta-oxidation of C16DCA are SCOX, both LBP and DBP, and sterol carrier protein X"].
+  [source: PMID:15060085 "the main enzymes involved in beta-oxidation of C16DCA are SCOX, both LBP and DBP, and sterol carrier protein X"].
 - **DHA (C22:6n-3) biosynthesis** — peroxisomal beta-oxidation of C24:6n-3 to C22:6n-3 needs DBP
-  [PMID:11734571 "the main enzymes involved in beta-oxidation of C24:6n-3 to C22:6n-3 are SCOX, DBP, and both 3-ketoacyl-CoA thiolase and SCPx"].
+  [source: PMID:11734571 "the main enzymes involved in beta-oxidation of C24:6n-3 to C22:6n-3 are SCOX, DBP, and both 3-ketoacyl-CoA thiolase and SCPx"].
 
 The 1995 cloning paper reports only a "specific unidirectional oxidative 17β-HSD activity"
-when over-expressed [PMID:7487879 "the human 17 beta-HSD IV enzyme displays a specific unidirectional oxidative 17 beta-HSD activity"];
+when over-expressed [source: PMID:7487879 "the human 17 beta-HSD IV enzyme displays a specific unidirectional oxidative 17 beta-HSD activity"];
 this is the source of the estradiol/androgen/estrogen-dehydrogenase annotations. Physiologically
 these steroid activities are minor/secondary side reactions of the fatty-acid oxidoreductase;
 UniProt's RecName is "Peroxisomal multifunctional enzyme type 2", and the FUNCTION section
@@ -74,7 +74,7 @@ removed per curation policy.
 ## Localization
 
 Peroxisome / peroxisomal matrix. UniProt: "SUBCELLULAR LOCATION: Peroxisome"
-[file:human/HSD17B4/HSD17B4-uniprot.txt "SUBCELLULAR LOCATION: Peroxisome"]. Supported by IDA
+[source: file:human/HSD17B4/HSD17B4-uniprot.txt "SUBCELLULAR LOCATION: Peroxisome"]. Supported by IDA
 immunofluorescence (PMID:15599942, HPA GO_REF:0000052), Reactome peroxisomal-matrix TAS, and
 the C-terminal PTS1-like microbody targeting signal. Cytosol/membrane/peroxisomal-membrane
 annotations reflect the import route (PTS1 cargo transits cytosol before import; Reactome
@@ -83,10 +83,10 @@ functional site of catalysis.
 
 ## Structure / subunit
 
-Homodimer [file:human/HSD17B4/HSD17B4-uniprot.txt "SUBUNIT: Homodimer"]. Crystal structures
+Homodimer [source: file:human/HSD17B4/HSD17B4-uniprot.txt "SUBUNIT: Homodimer"]. Crystal structures
 solved for each domain: SCP2-like domain (1IKT), hydratase 2 (1S9C), dehydrogenase+NAD (1ZBQ).
 The hydratase-2 crystal structure shows a hot-dog-fold dimer able to accommodate bulky C26,
-pristanic and DHCA/THCA CoA esters [PMID:15644212 "The ability of human hydratase 2 to utilize such bulky compounds ... e.g. CoA esters of C26 fatty acids, pristanic acid and di/trihydroxycholestanoic acids"].
+pristanic and DHCA/THCA CoA esters [source: PMID:15644212 "The ability of human hydratase 2 to utilize such bulky compounds ... e.g. CoA esters of C26 fatty acids, pristanic acid and di/trihydroxycholestanoic acids"].
 Homodimerization annotations (GO:0042803) are IDA-supported (PMID:15644212, PMID:9089413).
 
 ## Disease
@@ -95,10 +95,10 @@ Homodimerization annotations (GO:0042803) are IDA-supported (PMID:15644212, PMID
   peroxisomal beta-oxidation disorder; Zellweger-like neonatal presentation. Caused by
   variants in either the dehydrogenase domain (e.g. Gly16Ser, abolishes dehydrogenase activity
   [PMID:9482850]) or the hydratase domain (e.g. Asn457Tyr, isolated hydratase deficiency,
-  unstable protein [PMID:10400999]) [file:human/HSD17B4/HSD17B4-uniprot.txt "D-bifunctional protein deficiency (DBPD) [MIM:261515]"].
+  unstable protein [PMID:10400999]) [source: file:human/HSD17B4/HSD17B4-uniprot.txt "D-bifunctional protein deficiency (DBPD) [MIM:261515]"].
 - **Perrault syndrome 1 (PRLTS1; MIM 233400)** — a milder allelic phenotype: sensorineural
   deafness + ovarian dysgenesis (Tyr217Cys) [PMID:20673864 via UniProt]
-  [file:human/HSD17B4/HSD17B4-uniprot.txt "Perrault syndrome 1 (PRLTS1) [MIM:233400]"].
+  [source: file:human/HSD17B4/HSD17B4-uniprot.txt "Perrault syndrome 1 (PRLTS1) [MIM:233400]"].
 
 ## Non-core / incidental annotations to flag
 
@@ -134,7 +134,7 @@ GO:0005782 peroxisomal matrix.
   GO:0140493 (very long-chain fatty acid beta-oxidation) as directly_involved_in, each added as a
   NEW annotation. Mouse Hsd17b4 carries GO:0033540 by IMP (QuickGO, P51660); the human gene had
   only the generic GO:0006635. DBP catalyzes steps 2-3 of the spiral, so this is participation
-  [PMID:9482850 "plays an essential role in the peroxisomal β-oxidation pathway"].
+  [source: PMID:9482850 "plays an essential role in the peroxisomal β-oxidation pathway"].
 - Bile acid biosynthetic process (GO:0006699) was considered but not proposed: no HSD17B4
   ortholog in human/mouse/rat carries it in QuickGO, and the bile-acid branch is represented by
   the substrate-specific MF GO:0033989 (kept non-core) and Reactome TAS rows.

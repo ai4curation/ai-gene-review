@@ -33,14 +33,11 @@ prosthetic group** on the alpha chain.
 - COFACTOR: "Name=pyruvate ... Binds 1 pyruvoyl group covalently per subunit"
   [file:human/AMD1/AMD1-uniprot.txt] (ECO:0000269|PubMed:11583147).
 - Cleavage site Glu67/Ser68 and pyruvate formation at Ser-68:
-  [PMID:2687270 "results indicated that the bond between glutamic acid 67 and serine 68 was
-  the site of cleavage"] and [PMID:2687270 "changing serine at position 68 to alanine
-  completely prevented both processing and activity"]. Ser-68 is "the residue which is
+  [source: PMID:2687270 "results indicated that the bond between glutamic acid 67 and serine 68 was the site of cleavage"] and [source: PMID:2687270 "changing serine at position 68 to alanine completely prevented both processing and activity"]. Ser-68 is "the residue which is
   converted to the pyruvate prosthetic group".
 - Processing mechanism / ester intermediate; Ser-229 and His-243 needed for processing:
-  [PMID:10574985 "Mutant S229A failed to process"] and His-243 acts as the base extracting
-  the alpha-carbon hydrogen of Ser-68 [PMID:10574985 "His-243 may therefore act as the basic
-  residue that extracts the hydrogen of the alpha-carbon of Ser-68"].
+  [source: PMID:10574985 "Mutant S229A failed to process"] and His-243 acts as the base extracting
+  the alpha-carbon hydrogen of Ser-68 [source: PMID:10574985 "His-243 may therefore act as the basic residue that extracts the hydrogen of the alpha-carbon of Ser-68"].
 - Mature enzyme quaternary structure — UniProt SUBUNIT: "Heterotetramer of two alpha and
   two beta chains" [file:human/AMD1/AMD1-uniprot.txt] (ECO:0000269|PubMed:11583147). Note the
   crystallography paper describes one putrescine and an alpha/beta arrangement per monomer.
@@ -48,19 +45,14 @@ prosthetic group** on the alpha chain.
 ## Catalytic mechanism (Schiff base, key residues)
 
 - The pyruvoyl group forms a Schiff base with SAM, facilitating CO2 release:
-  [PMID:10029540 "The enzyme forms a Schiff base with substrate, S-adenosylmethionine,
-  through the pyruvoyl moiety. This facilitates the release of CO2 from the substrate"].
+  [source: PMID:10029540 "The enzyme forms a Schiff base with substrate, S-adenosylmethionine, through the pyruvoyl moiety. This facilitates the release of CO2 from the substrate"].
 - Cys-82 is the likely proton donor of the decarboxylation:
-  [PMID:10029540 "it was postulated that residue Cys-82 may be the proton donor of the
-  decarboxylation reaction catalyzed by S-adenosylmethionine decarboxylase"].
+  [source: PMID:10029540 "it was postulated that residue Cys-82 may be the proton donor of the decarboxylation reaction catalyzed by S-adenosylmethionine decarboxylase"].
 - Glu8, Glu11, Cys82 essential for catalysis; Glu11 also essential for putrescine
-  stimulation of processing: [PMID:1917972 "Glu8, Glu11, and Cys82 are essential for
-  catalytic activity, with Glu11 also being essential for the putrescine stimulation of
-  AdoMet decarboxylase proenzyme processing"].
+  stimulation of processing: [source: PMID:1917972 "Glu8, Glu11, and Cys82 are essential for catalytic activity, with Glu11 also being essential for the putrescine stimulation of AdoMet decarboxylase proenzyme processing"].
 - Structural basis / substrate binding and inhibition; four-layer αββα sandwich; conserved
   Phe7, Phe223, Glu247, Leu65 position ligand; catalytic Cys82, Ser229, His243 near the
-  methionyl group: [PMID:11583147 "The catalytically important residues Cys82, Ser229, and
-  His243 are positioned near the methionyl group of the substrate"]. This paper is the source
+  methionyl group: [source: PMID:11583147 "The catalytically important residues Cys82, Ser229, and His243 are positioned near the methionyl group of the substrate"]. This paper is the source
   of the human AdoMetDC crystal structures and is cited for the IDA MF annotation.
 
 ## Allosteric activation by putrescine (regulation)
@@ -70,9 +62,7 @@ prosthetic group** on the alpha chain.
   Catalytic activity is inhibited by iodoacetic acid." [file:human/AMD1/AMD1-uniprot.txt]).
 - One putrescine binds per monomer, between the two beta-sheets but far from the active site;
   activation likely conformational/electrostatic:
-  [PMID:11583147 "One molecule of putrescine per monomer is observed between the two
-  beta-sheets but far away from the active site. The activating effects of putrescine may be
-  due to conformational changes in the enzyme, to electrostatic effects, or both"].
+  [source: PMID:11583147 "One molecule of putrescine per monomer is observed between the two beta-sheets but far away from the active site. The activating effects of putrescine may be due to conformational changes in the enzyme, to electrostatic effects, or both"].
 - This experimentally supports the IBA "putrescine binding" (GO:0019810) function seen in
   the UniProt DR GO block (IBA:GO_Central) — though putrescine binding is regulatory, not the
   core catalytic MF.
@@ -85,10 +75,7 @@ prosthetic group** on the alpha chain.
 ## Cloning / expression history
 
 - Human and rat cDNAs cloned; 334-aa human proenzyme; proenzyme processed to ~32k and ~6k
-  polypeptides generating pyruvate: [PMID:2460457 "the human proenzyme for this protein
-  contains 334 amino acids"] and [PMID:2460457 "the proenzyme is converted to two
-  polypeptides of molecular weights about 32,000 and 6,000 in a processing reaction which
-  generates the prosthetic pyruvate group"]. This paper (and 2687270, 10029540, 10574985,
+  polypeptides generating pyruvate: [source: PMID:2460457 "the human proenzyme for this protein contains 334 amino acids"] and [source: PMID:2460457 "the proenzyme is converted to two polypeptides of molecular weights about 32,000 and 6,000 in a processing reaction which generates the prosthetic pyruvate group"]. This paper (and 2687270, 10029540, 10574985,
   1917972, 11583147) all directly assay/establish AdoMetDC catalytic activity — hence the
   cluster of EXP/IDA/TAS GO:0004014 annotations.
 

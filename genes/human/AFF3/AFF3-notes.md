@@ -8,7 +8,7 @@ to `main` while this review was being written.
 
 AFF3 / LAF4 is a 1226-residue, almost entirely intrinsically disordered nuclear protein
 of the AF4/FMR2 (ALF) family — `PTHR10528`, subfamily `PTHR10528:SF16`
-[file:human/AFF3/AFF3-uniprot.txt "DR   PANTHER; PTHR10528:SF16; AF4_FMR2 FAMILY MEMBER 3; 1."].
+[source: file:human/AFF3/AFF3-uniprot.txt "PANTHER; PTHR10528:SF16; AF4_FMR2 FAMILY MEMBER 3; 1."].
 It is the scaffolding subunit of **SEC-L3**, one of the four paralogous super elongation
 complexes: PMID:22547686 reports
 "biochemical isolation of SEC-like 2 (SEC-L2) and SEC-like 3 (SEC-L3) containing AFF2 and
@@ -501,7 +501,7 @@ to *stop* over-reading the human evidence — changed "named partly for horsesho
 "horseshoe **or hypoplastic** kidney". The reviewer is right that `PMID:33961779` spells the
 acronym "KI for horseshoe kidney" and never says hypoplastic. But the phrase is not unsourced:
 UniProt's DISEASE line for KINSSHIP reads
-[file:human/AFF3/AFF3-uniprot.txt "facial features, horseshoe or hypoplastic kidney, and failure to"].
+[source: file:human/AFF3/AFF3-uniprot.txt "facial features, horseshoe or hypoplastic kidney, and failure to"].
 So the defect was **attribution, not fabrication** — the phrase sat next to a PMID quote and read
 as the paper's. It is now attributed to UniProt explicitly on both surfaces. The lesson is still
 the reviewer's, and sharper for being narrower: a commit that tightens a claim can loosen it in

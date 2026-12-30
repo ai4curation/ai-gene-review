@@ -24,15 +24,10 @@ on purified recombinant protein.
 ### Dictyostelium: the origin of the phylogenetic annotation
 
 cosA was found in a chemotaxis screen. cosA-null cells move slower but steer normally
-[PMID:20940261 "Analysis of cell motion in cAMP gradients revealed decreased speed but
-wild-type-like directional persistence of cosA(-) cells, suggesting a defect in the cellular
-machinery for motility rather than for chemotactic orientation."], and their actin cytoskeleton
-is disturbed [PMID:20940261 "cosA(-) cells exhibited changes in the actin cytoskeleton, showing
-aberrant distribution of F-actin in fluorescence cell staining and an increased amount of
-cytoskeleton-associated actin."].
+[source: PMID:20940261 "Analysis of cell motion in cAMP gradients revealed decreased speed but wild-type-like directional persistence of cosA(-) cells, suggesting a defect in the cellular machinery for motility rather than for chemotactic orientation."], and their actin cytoskeleton
+is disturbed [source: PMID:20940261 "cosA(-) cells exhibited changes in the actin cytoskeleton, showing aberrant distribution of F-actin in fluorescence cell staining and an increased amount of cytoskeleton-associated actin."].
 
-The decisive point for the IBA is functional complementation: [PMID:20940261 "Expressing cosA
-or its human counterpart mCostars eliminated abnormalities of cosA(-) cells."] The human
+The decisive point for the IBA is functional complementation: [source: PMID:20940261 "Expressing cosA or its human counterpart mCostars eliminated abnormalities of cosA(-) cells."] The human
 protein does the Dictyostelium protein's job in Dictyostelium cells. That is a stronger basis
 for an ortholog transfer than sequence identity alone.
 
@@ -41,36 +36,25 @@ for an ortholog transfer than sequence identity alone.
 All from PMID:33670794 (Hsiao et al. 2021, full text available):
 
 - Direct, weak F-actin binding by purified untagged recombinant protein in a co-sedimentation
-  assay: [PMID:33670794 "These results indicated that purified recombinant ABRACL bound to
-  F-actin, although very weakly, under the in vitro experimental conditions."]
+  assay: [source: PMID:33670794 "These results indicated that purified recombinant ABRACL bound to F-actin, although very weakly, under the in vitro experimental conditions."]
 - Colocalisation of endogenous protein with F-actin at the leading edge:
-  [PMID:33670794 "fluorescence signals for endogenous ABRACL and F-actin were colocalized at the
-  leading edge of lamellipodia"]
+  [source: PMID:33670794 "fluorescence signals for endogenous ABRACL and F-actin were colocalized at the leading edge of lamellipodia"]
 - Cofilin interaction in cells, three ways — colocalisation especially at lamellipodia,
   proximity ligation that disappears on knockdown of either partner, and co-IP:
-  [PMID:33670794 "Fluorescence PLA signals were detected in the control cells but greatly
-  diminished in ABRACL- or cofilin-knockdown cells"] and [PMID:33670794 "endogenous cofilin was
-  detected together with the immunoprecipitated ABRACL-Myc-His"]
-- The functional interaction, on purified proteins: [PMID:33670794 "the addition of ABRACL in
-  the reaction blunted this effect of cofilin in a dose-dependent manner"], and the necessary
-  control ruling out simple displacement: [PMID:33670794 "We found that ABRACL did not inhibit
-  the co-sedimentation of cofilin with F-actin"]
-- Loss-of-function: [PMID:33670794 "All five ABRACL-knockout clones examined displayed
-  significantly reduced migration in the Transwell assay"]
+  [source: PMID:33670794 "Fluorescence PLA signals were detected in the control cells but greatly diminished in ABRACL- or cofilin-knockdown cells"] and [source: PMID:33670794 "endogenous cofilin was detected together with the immunoprecipitated ABRACL-Myc-His"]
+- The functional interaction, on purified proteins: [source: PMID:33670794 "the addition of ABRACL in the reaction blunted this effect of cofilin in a dose-dependent manner"], and the necessary
+  control ruling out simple displacement: [source: PMID:33670794 "We found that ABRACL did not inhibit the co-sedimentation of cofilin with F-actin"]
+- Loss-of-function: [source: PMID:33670794 "All five ABRACL-knockout clones examined displayed significantly reduced migration in the Transwell assay"]
 
 ### The sign problem — why the vague GO term is the right one
 
 Three lines of evidence disagree about which way ABRACL pushes the F-/G-actin balance.
 
 1. Losing the Dictyostelium ortholog *raises* cytoskeleton-associated actin
-   [PMID:20940261 "an increased amount of cytoskeleton-associated actin"].
-2. Losing human ABRACL *lowers* it [PMID:33670794 "both ABRACL-knockdown and ABRACL-knockout
-   cells displayed lower cellular F-/G-actin ratios compared to the control cells"].
-3. Purified ABRACL on its own *inhibits* polymerisation [PMID:33670794 "the results showed that
-   ABRACL inhibited actin polymerization in a dose-dependent manner"], which the authors
-   themselves flag as inconsistent with (2) [PMID:33670794 "These in vitro results appeared to
-   contradict the above-mentioned finding of decreased F/G-actin ratios in cells lacking
-   ABRACL"].
+   [source: PMID:20940261 "an increased amount of cytoskeleton-associated actin"].
+2. Losing human ABRACL *lowers* it [source: PMID:33670794 "both ABRACL-knockdown and ABRACL-knockout cells displayed lower cellular F-/G-actin ratios compared to the control cells"].
+3. Purified ABRACL on its own *inhibits* polymerisation [source: PMID:33670794 "the results showed that ABRACL inhibited actin polymerization in a dose-dependent manner"], which the authors
+   themselves flag as inconsistent with (2) [source: PMID:33670794 "These in vitro results appeared to contradict the above-mentioned finding of decreased F/G-actin ratios in cells lacking ABRACL"].
 
 Only in the presence of cofilin does ABRACL clearly favour F-actin. So `GO:0030835 negative
 regulation of actin filament depolymerization` and `GO:0030837 negative regulation of actin
@@ -89,11 +73,9 @@ subcellular-location line `Cell projection, cilium {ECO:0000305|PubMed:37759737}
 2. **UniProt** flags its own statement ECO:0000305 (curator inference, not observation).
 3. **PMID:37759737** is an *expression* study of mouse and cat embryonic telencephalon. It
    reports no ciliary localisation of its own. It says only:
-   [PMID:37759737 "a high-throughput proteomics study in non-neuronal cell lines has shown that
-   Abracl is associated with the primary cilia"] — a citation of somebody else's work. In the
+   [source: PMID:37759737 "a high-throughput proteomics study in non-neuronal cell lines has shown that Abracl is associated with the primary cilia"] — a citation of somebody else's work. In the
    same paragraph it reports data pointing the other way:
-   [PMID:37759737 "our results show that neither Abracl mRNA nor Abracl were expressed in the
-   VZ"] — the ventricular zone being where the ciliated progenitors are.
+   [source: PMID:37759737 "our results show that neither Abracl mRNA nor Abracl were expressed in the VZ"] — the ventricular zone being where the ciliated progenitors are.
 4. That "high-throughput proteomics study" is PMID:26638075, the Gupta et al. centrosome-cilium
    BioID interactome. It is the *only* source of physical-interaction data for ABRACL in IntAct:
    five proximity-labelling hits, one publication, one detection method, with baits SASS6,

@@ -43,56 +43,34 @@ unambiguous I did not assert one.
 Three independent groups converge, which is unusual for this gene:
 
 - Lieberman lab, *Sci Immunol* 2023 (PMID:37115914, full text):
-  [PMID:37115914 "Cleaved N-terminal (NT) fragments of GSDMB isoforms 3 and 4 caused
-  pyroptosis, but isoforms 1, 2, and 5 did not."] with the structural reason
-  [PMID:37115914 "The nonfunctional isoforms have a deleted or modified exon 6 and
-  therefore lack a stable belt motif."] and the cell-biological consequence under real
-  killer-cell attack [PMID:37115914 "Upon natural killer (NK) cell attack,
-  GSDMB3-expressing cells died by pyroptosis, whereas GSDMB4-expressing cells died by mixed
-  pyroptosis and apoptosis, and GSDMB1/2-expressing cells died only by apoptosis."]. Note
-  the additional refinement [PMID:37115914 "GSDMB4 partially resisted NK cell-triggered
-  cleavage, suggesting that only GSDMB3 is fully functional."]
+  [source: PMID:37115914 "Cleaved N-terminal (NT) fragments of GSDMB isoforms 3 and 4 caused pyroptosis, but isoforms 1, 2, and 5 did not."] with the structural reason
+  [source: PMID:37115914 "The nonfunctional isoforms have a deleted or modified exon 6 and therefore lack a stable belt motif."] and the cell-biological consequence under real
+  killer-cell attack [source: PMID:37115914 "Upon natural killer (NK) cell attack, GSDMB3-expressing cells died by pyroptosis, whereas GSDMB4-expressing cells died by mixed pyroptosis and apoptosis, and GSDMB1/2-expressing cells died only by apoptosis."]. Note
+  the additional refinement [source: PMID:37115914 "GSDMB4 partially resisted NK cell-triggered cleavage, suggesting that only GSDMB3 is fully functional."]
 - Moreno-Bueno/Sarrio lab, *Cell Death Differ* 2023 (PMID:36899106, full text):
-  [PMID:36899106 "we here prove that exon 6 translation is essential for GSDMB mediated
-  pyroptosis, and therefore, GSDMB isoforms lacking this exon (GSDMB1-2) cannot provoke
-  cancer cell death."]
-- Shao/Ding lab, *Nature* 2023 (PMID:36991125): [PMID:36991125 "Presence of exon 6 in the
-  isoforms dictates the pore-forming, pyroptotic activity in GSDMB."], with the structure to
-  explain it: [PMID:36991125 "We determine the cryo-electron microscopy structure of the
-  27-fold-symmetric GSDMB pore and depict conformational changes that drive pore
-  formation."] and [PMID:36991125 "The structure uncovers an essential role for
-  exon-6-derived elements in pore assembly"]. Ruan lab, *Nature* 2023 (PMID:36991122,
+  [source: PMID:36899106 "we here prove that exon 6 translation is essential for GSDMB mediated pyroptosis, and therefore, GSDMB isoforms lacking this exon (GSDMB1-2) cannot provoke cancer cell death."]
+- Shao/Ding lab, *Nature* 2023 (PMID:36991125): [source: PMID:36991125 "Presence of exon 6 in the isoforms dictates the pore-forming, pyroptotic activity in GSDMB."], with the structure to
+  explain it: [source: PMID:36991125 "We determine the cryo-electron microscopy structure of the 27-fold-symmetric GSDMB pore and depict conformational changes that drive pore formation."] and [source: PMID:36991125 "The structure uncovers an essential role for exon-6-derived elements in pore assembly"]. Ruan lab, *Nature* 2023 (PMID:36991122,
   full text) reaches the same conclusion from an independent cryo-EM structure:
-  [PMID:36991122 "GSDMB isoforms with a canonical interdomain linker exhibit normal
-  pyroptotic activity whereas other isoforms exhibit attenuated or no pyroptotic activity."]
+  [source: PMID:36991122 "GSDMB isoforms with a canonical interdomain linker exhibit normal pyroptotic activity whereas other isoforms exhibit attenuated or no pyroptotic activity."]
 
 So the answer is: **granzyme-A-triggered pyroptosis is not a general GSDMB property.**
 Crucially, the restriction is *not* at the level of cleavage. GZMA cleaves every isoform;
 what differs is what the freed N-terminal fragment can then do:
-[PMID:36899106 "Thus, immunocyte-derived Granzyme-A can cleave all GSDMB isoforms, but in
-only those containing exon 6, this processing results in pyroptosis induction."]
+[source: PMID:36899106 "Thus, immunocyte-derived Granzyme-A can cleave all GSDMB isoforms, but in only those containing exon 6, this processing results in pyroptosis induction."]
 
 This also retro-explains a chunk of the "GSDMB is not a pore-former" literature -
-[PMID:36991125 "The structure uncovers an essential role for exon-6-derived elements in pore
-assembly"] is offered by its authors as the explanation for pyroptosis deficiency in the
+[source: PMID:36991125 "The structure uncovers an essential role for exon-6-derived elements in pore assembly"] is offered by its authors as the explanation for pyroptosis deficiency in the
 non-canonical splicing isoform used in earlier studies. And it makes isoform composition a
-real biological variable: [PMID:36991125 "Different cancer cell lines have markedly
-different isoform compositions, correlating with the onset and extent of pyroptosis
-following GZMA stimulation."]
+real biological variable: [source: PMID:36991125 "Different cancer cell lines have markedly different isoform compositions, correlating with the onset and extent of pyroptosis following GZMA stimulation."]
 
-Protease selectivity adds a second layer: [PMID:36899106 "By contrast, the cleavage of
-GSDMB isoforms by Neutrophil Elastase or caspases produces short N-terminal fragments with
-no cytotoxic activity, thus suggesting that these proteases act as inhibitory mechanisms of
-pyroptosis."]
+Protease selectivity adds a second layer: [source: PMID:36899106 "By contrast, the cleavage of GSDMB isoforms by Neutrophil Elastase or caspases produces short N-terminal fragments with no cytotoxic activity, thus suggesting that these proteases act as inhibitory mechanisms of pyroptosis."]
 
 ## How granzyme A recognizes GSDMB (2026)
 
 *Immunity* 2026 (PMID:41592574, abstract only in cache) gives the recognition mechanism:
-[PMID:41592574 "This binding requires the dimerization of GZMA, a unique property among
-human granzymes."] and [PMID:41592574 "The exosite engages a two-loop-organized site in the
-GSDMB-C domain, rendering a functional cleavage at Lys244 in GSDMB."] with a species caveat
-that matters for interpreting mouse work: [PMID:41592574 "Mouse GZMA (mGZMA) adopts a
-similar dimer structure, but its exosite is less efficient in engaging GSDMB."]
+[source: PMID:41592574 "This binding requires the dimerization of GZMA, a unique property among human granzymes."] and [source: PMID:41592574 "The exosite engages a two-loop-organized site in the GSDMB-C domain, rendering a functional cleavage at Lys244 in GSDMB."] with a species caveat
+that matters for interpreting mouse work: [source: PMID:41592574 "Mouse GZMA (mGZMA) adopts a similar dimer structure, but its exosite is less efficient in engaging GSDMB."]
 
 Combined with GSDMB having no rodent ortholog, this means mouse transgenic experiments test
 a pairing (mouse GZMA on human GSDMB) that is intrinsically inefficient.
@@ -122,25 +100,14 @@ erratum does not put any existing annotation at risk either.
 ## The second, competing GSDMB story: bactericidal, not cytolytic
 
 Hansen et al., *Cell* 2021 (PMID:34022140, full text) reported the opposite of pyroptosis:
-[PMID:34022140 "This virulence strategy protects Shigella from the bacteriocidic activity of
-natural killer cells by suppressing granzyme-A-mediated activation of GSDMB."] and, flatly,
-[PMID:34022140 "In contrast to the canonical function of most gasdermin family members,
-GSDMB does not inhibit Shigella by lysing host cells. Rather, it exhibits direct
-microbiocidal activity through recognition of phospholipids found on Gram-negative bacterial
-membranes."] with the lipid specificity [PMID:34022140 "Rather, GSDMB binds and forms pores
-in membranes enriched in cardiolipin and other bacterial lipids including
-phosphatidylglycerol and lipid A"]. They conclude [PMID:34022140 "These findings place GSDMB
-as a central executioner of intracellular bacterial killing and reveal a mechanism employed
-by pathogens to counteract this host defense system."]
+[source: PMID:34022140 "This virulence strategy protects Shigella from the bacteriocidic activity of natural killer cells by suppressing granzyme-A-mediated activation of GSDMB."] and, flatly,
+[source: PMID:34022140 "In contrast to the canonical function of most gasdermin family members, GSDMB does not inhibit Shigella by lysing host cells. Rather, it exhibits direct microbiocidal activity through recognition of phospholipids found on Gram-negative bacterial membranes."] with the lipid specificity [source: PMID:34022140 "Rather, GSDMB binds and forms pores in membranes enriched in cardiolipin and other bacterial lipids including phosphatidylglycerol and lipid A"]. They conclude [source: PMID:34022140 "These findings place GSDMB as a central executioner of intracellular bacterial killing and reveal a mechanism employed by pathogens to counteract this host defense system."]
 
 This was read at the time as contradicting the pyroptosis model, and it produced a direct
 published dispute. Chao et al., *PNAS* 2017 had found the opposite lipid profile:
-[PMID:28154144 "We show that both full-length GSDMB and the N-terminal domain bind to
-nitrocellulose membranes immobilized with phosphoinositides or sulfatide, but not with
-cardiolipin."] Gong et al., *Genes Dis* 2022 (PMID:36157507, full text) tested the
+[source: PMID:28154144 "We show that both full-length GSDMB and the N-terminal domain bind to nitrocellulose membranes immobilized with phosphoinositides or sulfatide, but not with cardiolipin."] Gong et al., *Genes Dis* 2022 (PMID:36157507, full text) tested the
 prediction directly and found the plasma membrane, not mitochondria:
-[PMID:36157507 "an obvious GSDMB-NT localization at plasma membrane was observed after 1, 2
-and 4 h of transfection with GZMA"]. They also flagged the likely resolution in their own
+[source: PMID:36157507 "an obvious GSDMB-NT localization at plasma membrane was observed after 1, 2 and 4 h of transfection with GZMA"]. They also flagged the likely resolution in their own
 discussion - that Hansen used a different isoform from the 416-residue one they used.
 
 **The isoform framework resolves this.** UniProt now curates the two profiles as isoform

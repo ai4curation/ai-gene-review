@@ -7,20 +7,16 @@ membrane / microsome membrane.
 
 ## Core function: ER-membrane BiP (HSPA5) co-chaperone + ribosome-associated translation regulator
 - [UniProt FUNCTION "May modulate protein synthesis."] (sparse; By similarity).
-- J domain (lumenal) stimulates BiP/HSPA5 ATPase: [PMID:14668352 "its lumenal J-domain stimulates the
-  ATPase activity of the molecular chaperone BiP/GRP78"] (citing Chevalier 2000). => GO:0001671 ATPase
+- J domain (lumenal) stimulates BiP/HSPA5 ATPase: [source: PMID:14668352 "its lumenal J-domain stimulates the ATPase activity of the molecular chaperone BiP/GRP78"] (citing Chevalier 2000). => GO:0001671 ATPase
   activator activity TAS PMID:14668352. CORE MF.
 - Cytosolic domain interacts with ribosomes (By similarity) — basis of translation/protein-synthesis
   modulation (ERdj1/MTJ1 is the classic ribosome-associated ER membrane J-protein). UniProt SUBUNIT
   "Interacts (via cytosolic domain) with ribosomes (By similarity)."
 
 ## SANT2 domain functions (serpin/protease regulation)
-- [PMID:14668352 "The second SANT domain of HTJ1 (SANT2) was found to be sufficient for binding to
-  ACT... Preincubation of ACT with... SANT2 wild-type... results in an apparent loss of ACT inhibitory
-  activity toward chymotrypsin."] SERPINA3/ACT (P01011). => GO:0045861 negative regulation of
+- [source: PMID:14668352 "The second SANT domain of HTJ1 (SANT2) was found to be sufficient for binding to ACT... Preincubation of ACT with... SANT2 wild-type... results in an apparent loss of ACT inhibitory activity toward chymotrypsin."] SERPINA3/ACT (P01011). => GO:0045861 negative regulation of
   proteolysis TAS; GO:0050708 regulation of protein secretion IDA PMID:14668352.
-- [PMID:16271702 "BIP co-chaperone MTJ1/ERDJ1 interacts with inter-alpha-trypsin inhibitor heavy
-  chain 4"] ITIH4 (Q14624); SANT2 protects ITIH4 from kallikrein cleavage. Protein binding IPI.
+- "BIP co-chaperone MTJ1/ERDJ1 interacts with inter-alpha-trypsin inhibitor heavy chain 4" (PMID:16271702) ITIH4 (Q14624); SANT2 protects ITIH4 from kallikrein cleavage. Protein binding IPI.
 
 ## Localization
 - ER membrane (single-pass type I) — CORE. Nuclear membrane, microsome membrane (UniProt). ISS ER.

@@ -9,8 +9,7 @@ organic anion transporter ABCA8". ABCA6-like subgroup of the ABCA family.
   N-glycosylated (16 predicted sites; Asn-84 glycosylation shown by liver
   glycoproteomics, PMID:19159218).
 - Two ABC transporter domains (480-715 and 1285-1518) each with a Walker-A
-  ATP-binding P-loop (BINDING 516-523 and 1323-1330) [file:human/ABCA8/ABCA8-uniprot.txt
-  "ABC transporter 1"]. "Belongs to the ABC transporter superfamily. ABCA family."
+  ATP-binding P-loop (BINDING 516-523 and 1323-1330) [source: file:human/ABCA8/ABCA8-uniprot.txt "ABC transporter 1"]. "Belongs to the ABC transporter superfamily. ABCA family."
 - EC assigned 7.6.2.- (translocase) [ECO:0000269|PubMed:12379217].
 
 ## Function

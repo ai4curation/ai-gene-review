@@ -25,45 +25,45 @@ agrees, writing "ACTRT3 (ARPM1/ACTRT3)".)
 Heid et al. 2002 purified the calyx from bull sperm and found ARP-T1/ARP-T2 as **major**
 components — not trace constituents:
 
-- [PMID:12243744 "In our calyx preparations from bull spermatozoa we have noted two major acidic"]
-- [PMID:12243744 "components which upon partial amino acid sequencing have been identified as"]
-- [PMID:12243744 "novel members of the subfamily of actin-related proteins (Arps). Antibodies"]
-- [PMID:12243744 "raised against the corresponding human proteins, termed Arp-T1 and Arp-T2, have"]
-- [PMID:12243744 "been used to detect the proteins by immunoblotting and immunofluorescence"]
-- [PMID:12243744 "microscopy, demonstrating their specific synthesis in the testis, late in"]
-- [PMID:12243744 "spermatid differentiation, and their localization in the calyx."]
+- [source: PMID:12243744 "In our calyx preparations from bull spermatozoa we have noted two major acidic"]
+- [source: PMID:12243744 "components which upon partial amino acid sequencing have been identified as"]
+- [source: PMID:12243744 "novel members of the subfamily of actin-related proteins (Arps). Antibodies"]
+- [source: PMID:12243744 "raised against the corresponding human proteins, termed Arp-T1 and Arp-T2, have"]
+- [source: PMID:12243744 "been used to detect the proteins by immunoblotting and immunofluorescence"]
+- [source: PMID:12243744 "microscopy, demonstrating their specific synthesis in the testis, late in"]
+- [source: PMID:12243744 "spermatid differentiation, and their localization in the calyx."]
 
 Two things to be careful about here. The **calyx preparations were from bull**; the antibodies
 were raised against the human proteins, but the abstract does not state which species was used
 for immunofluorescence, so the human localisation claim rests on ortholog transfer rather than
 on a stated human observation in this paper. And the calyx's stated composition is
 `"basic proteins calicin, cylicin I and II, and two major actin-capping proteins"`
-[PMID:12243744 "basic proteins calicin, cylicin I and II, and two major actin-capping proteins."]
+[source: PMID:12243744 "basic proteins calicin, cylicin I and II, and two major actin-capping proteins."]
 — the Arp-Ts being the *new* additions to that inventory.
 
 The authors' own reading of their result points **away** from actin-like behaviour, and this is
 worth quoting because it is the opposite of what a fold-based annotation would assume:
 
-- [PMID:12243744 "two novel Arps as major components in a cytoskeletal, nonmotile structure of"]
-- [PMID:12243744 "mammalian spermatozoa suggests that certain members of this family of proteins"]
-- [PMID:12243744 "may serve functions other than nucleation of actin filaments, and possible"]
+- [source: PMID:12243744 "two novel Arps as major components in a cytoskeletal, nonmotile structure of"]
+- [source: PMID:12243744 "mammalian spermatozoa suggests that certain members of this family of proteins"]
+- [source: PMID:12243744 "may serve functions other than nucleation of actin filaments, and possible"]
 
 ### 2. It is a member of a multimeric perinuclear-theca ARP complex (mouse)
 
-- [PMID:35616329 "Here, we reveal that ACTRT1, ACTRT2, ACTL7A and ACTL9 proteins"]
-- [PMID:35616329 "interact to form a multimeric complex and localize to the subacrosomal region of"]
-- [PMID:35616329 "spermatids."]
-- [PMID:35616329 "that the sperm PT-specific ARP complex mediates the acrosome-nucleus connection."]
+- [source: PMID:35616329 "Here, we reveal that ACTRT1, ACTRT2, ACTL7A and ACTL9 proteins"]
+- [source: PMID:35616329 "interact to form a multimeric complex and localize to the subacrosomal region of"]
+- [source: PMID:35616329 "spermatids."]
+- [source: PMID:35616329 "that the sperm PT-specific ARP complex mediates the acrosome-nucleus connection."]
 
 ACTRT3 was added to the complex four years later, again by co-immunoprecipitation:
 
-- [PMID:41668650 "interaction of ACTRT3 with the PT proteins ACTRT1, ACTRT2, ACTL7A, SPEM2 and the"]
-- [PMID:41668650 "sperm surface protein ZPBP. This suggested that ACTRT3 is a part of the complex"]
+- [source: PMID:41668650 "interaction of ACTRT3 with the PT proteins ACTRT1, ACTRT2, ACTL7A, SPEM2 and the"]
+- [source: PMID:41668650 "sperm surface protein ZPBP. This suggested that ACTRT3 is a part of the complex"]
 
 Note the **subacrosomal** location here, versus the **calyx** (posterior) location in Heid 2002.
 Both are the perinuclear theca; they are different subdomains of it. Calicin behaves the same
 way — first around the acrosome, later postacrosomal
-[PMID:35793634 "Calicin is detectable first when surrounding the acrosome, then detected around"]
+[source: PMID:35793634 "Calicin is detectable first when surrounding the acrosome, then detected around"]
 — so redistribution during spermiogenesis is the norm for this protein set, not a discrepancy.
 This is the reason `GO:0033011 perinuclear theca` is the correct term and not an
 under-specification: it is the least common ancestor of ACTRT2's two reported subdomains.
@@ -73,13 +73,13 @@ under-specification: it is the least common ancestor of ACTRT2's two reported su
 Mouse Actrt2's own `GO:0033011` IDA and its `GO:0005515` IPI both come from the calicin paper
 (QuickGO, `UniProtKB:Q9D9L5`; the IPI partner resolves to `Q8CDE2` = mouse Calicin/Ccin):
 
-- [PMID:35793634 "We show that Calicin interacts with itself and many other PT"]
-- [PMID:35793634 "components, indicating it may serve as an organizing center of the PT assembly."]
+- [source: PMID:35793634 "We show that Calicin interacts with itself and many other PT"]
+- [source: PMID:35793634 "components, indicating it may serve as an organizing center of the PT assembly."]
 
 ### 4. Human sperm localisation and an abundance change in asthenozoospermia
 
-- [PMID:25293813 "is localized in the acrosome region, neck and principal piece of human spermatozoa, whereas ACTRT2"]
-- [PMID:25293813 "is localized in the post-acrosomal region and middle piece."]
+- [source: PMID:25293813 "is localized in the acrosome region, neck and principal piece of human spermatozoa, whereas ACTRT2"]
+- [source: PMID:25293813 "is localized in the post-acrosomal region and middle piece."]
 
 This is the only **human** protein-level localisation for ACTRT2. Note that "middle piece" is
 not a perinuclear-theca compartment, so the human immunofluorescence reports a PT pool *and*
@@ -88,10 +88,10 @@ finding is correlative.
 
 ### 5. A mouse knockout with a spermatogenesis phenotype, and a ferroptosis claim
 
-- [PMID:40811009 "study, we found that the actin-related protein T2 (ACTRT2) is specifically"]
-- [PMID:40811009 "expressed in testicular tissue and is associated with spermatogenesis. In vitro,"]
-- [PMID:40811009 "ACTRT2-/- mice were significantly shrunken. In addition, after being treated"]
-- [PMID:40811009 "with busulfan, spermatogenesis in ACTRT2+/- mice decreased significantly"]
+- [source: PMID:40811009 "study, we found that the actin-related protein T2 (ACTRT2) is specifically"]
+- [source: PMID:40811009 "expressed in testicular tissue and is associated with spermatogenesis. In vitro,"]
+- [source: PMID:40811009 "ACTRT2-/- mice were significantly shrunken. In addition, after being treated"]
+- [source: PMID:40811009 "with busulfan, spermatogenesis in ACTRT2+/- mice decreased significantly"]
 
 Treat the ferroptosis mechanism cautiously. It is a single paper; the in vivo busulfan
 comparison uses **heterozygotes**, not nulls; and the mechanism is read out as expression
@@ -102,12 +102,12 @@ stages earlier. The shrunken-tubule phenotype of the null is the solid part.
 
 ### 6. The 2001 cloning paper, and a claim worth testing rather than repeating
 
-- [PMID:11750065 "We identified two cDNAs coding for the novel human actin-related proteins (Arps)"]
-- [PMID:11750065 "hArpM1 and hArpM2. Both of them show remarkable similarity to conventional"]
-- [PMID:11750065 "actin, and the ATP-binding motif and nuclear-export signals of actin are highly"]
-- [PMID:11750065 "conserved. Their mRNAs are expressed in all tested human tissues, but in smaller"]
-- [PMID:11750065 "amounts than that of actin. These features suggest that hArpM1 and M2 are"]
-- [PMID:11750065 "involved in cytoskeletal organization like other cytoplasmic Arp subfamilies."]
+- [source: PMID:11750065 "We identified two cDNAs coding for the novel human actin-related proteins (Arps)"]
+- [source: PMID:11750065 "hArpM1 and hArpM2. Both of them show remarkable similarity to conventional"]
+- [source: PMID:11750065 "actin, and the ATP-binding motif and nuclear-export signals of actin are highly"]
+- [source: PMID:11750065 "conserved. Their mRNAs are expressed in all tested human tissues, but in smaller"]
+- [source: PMID:11750065 "amounts than that of actin. These features suggest that hArpM1 and M2 are"]
+- [source: PMID:11750065 "involved in cytoskeletal organization like other cytoplasmic Arp subfamilies."]
 
 Two notes. First, the apparent conflict with testis specificity is not a conflict: Harata
 measured **mRNA** ("Their mRNAs are expressed in all tested human tissues, but in smaller
@@ -159,18 +159,18 @@ review made.
 
 Actin's ATPase is coupled to filament incorporation, and the coupling runs through His161:
 
-- [PMID:37009486 "Upon polymerization, actin undergoes a conformational change from the monomeric G-form to the fibrous F-form, which is associated with the flipping of the side chain of His161 toward ATP."]
-- [PMID:37009486 "His161 flipping from the gauche-minus to gauche-plus conformation leads to a rearrangement of the active site water molecules, including ATP attacking water (W1), into an orientation capable of hydrolysis."]
-- [PMID:37009486 "Gln137 and His161 have been shown to be involved in the hydrolysis of actin from G-actin crystal structures (Vorobiev et al., 2003)."]
-- [PMID:37009486 "our results support the hypothesis that the rotameric conformation of His161, which is a key determinant of the configuration of the active site water molecules that catalyze hydrolysis, is governed by the Pro-rich loop."]
-- [PMID:36252034 "This mechanical work is driven by the ATPase activity at the catalytic site in the F-form."]
+- [source: PMID:37009486 "Upon polymerization, actin undergoes a conformational change from the monomeric G-form to the fibrous F-form, which is associated with the flipping of the side chain of His161 toward ATP."]
+- [source: PMID:37009486 "His161 flipping from the gauche-minus to gauche-plus conformation leads to a rearrangement of the active site water molecules, including ATP attacking water (W1), into an orientation capable of hydrolysis."]
+- [source: PMID:37009486 "Gln137 and His161 have been shown to be involved in the hydrolysis of actin from G-actin crystal structures (Vorobiev et al., 2003)."]
+- [source: PMID:37009486 "our results support the hypothesis that the rotameric conformation of His161, which is a key determinant of the configuration of the active site water molecules that catalyze hydrolysis, is governed by the Pro-rich loop."]
+- [source: PMID:36252034 "This mechanical work is driven by the ATPase activity at the catalytic site in the F-form."]
 
 ACTRT2 has **H161→C** — the trigger itself. It has also lost both Pro-rich loop residues
 (A108→P, P109→S), but a second correction from the reviewer applies here, and reading the cached
 full text confirms it: the actin mutants A108G and P109A
-[PMID:37009486 "These mutants polymerize into filaments similar to wild-type actin (WT), which were examined using a conventional electron microscope."]
+[source: PMID:37009486 "These mutants polymerize into filaments similar to wild-type actin (WT), which were examined using a conventional electron microscope."]
 and
-[PMID:37009486 "The ATPase activities of A108G and P109A, which were estimated from the rate of Pi release, were similar to that of the wild type (Iwasa et al."]
+[source: PMID:37009486 "The ATPase activities of A108G and P109A, which were estimated from the rate of Pi release, were similar to that of the wild type (Iwasa et al."]
 — so substituting those residues does **not** abolish polymerisation or hydrolysis. The Pro-rich
 loop *modulates the His161 rotamer*; it does not gate hydrolysis. The earlier framing, which
 grouped all three residues together as jointly coupling filament incorporation to hydrolysis,
@@ -508,8 +508,7 @@ Three further reasons the reversal is right, not merely conceded:
 2. Two more independent sources prefer the parent: PAINT substituted `GO:0005198` at the adjacent
    node `PTN008986528` on the same day it rejected the child, and the affinage record's own GO
    grounding also lands on `GO:0005198`
-   `[file:human/ACTRT2/ACTRT2-deep-research-affinage.md "**molecular_activity:** GO:0005198
-   structural molecule activity, GO:0008092 cytoskeletal protein binding"]`. (The second half of
+   `[source: file:human/ACTRT2/ACTRT2-deep-research-affinage.md "**molecular_activity:** GO:0005198 structural molecule activity, GO:0008092 cytoskeletal protein binding"]`. (The second half of
    that line is a fold-to-activity leap and is not adopted; the ACTL7B review flagged the identical
    proposal for its gene.)
 3. Nothing real is lost. `GO:0005198` plus `GO:0033011` — a `GO:0005856` descendant — already

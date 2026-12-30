@@ -32,21 +32,16 @@ points: 674..675 by the foot-and-mouth disease virus leader protease and
 eIF3/eIF4A-binding region and downstream of the eIF4E site, which is why
 cleavage splits the cap end from the ribosome end.
 
-- PABP binding maps to the newly extended N-terminus: [PMID:9857202 "a 29 amino
-  acid sequence in the new N-terminal region as the PABP-binding site"], and
-  [PMID:9857202 "Co-immunoprecipitation experiments showed that the extended
-  eIF4GI binds PABP"].
-- Two independent eIF4A sites: [PMID:9372926 "human eIF4G possesses two separate
-  eIF4A binding domains in the middle third"]; the C-terminal one is absent from
+- PABP binding maps to the newly extended N-terminus: [source: PMID:9857202 "a 29 amino acid sequence in the new N-terminal region as the PABP-binding site"], and
+  [source: PMID:9857202 "Co-immunoprecipitation experiments showed that the extended eIF4GI binds PABP"].
+- Two independent eIF4A sites: [source: PMID:9372926 "human eIF4G possesses two separate eIF4A binding domains in the middle third"]; the C-terminal one is absent from
   yeast.
 - eIF3 contact resolved to subunits c, d and e, in two sub-domains, both needed:
-  [PMID:24092755 "eIF4G contains two distinct eIF3-binding subdomains"] and
-  [PMID:24092755 "both of these subdomains are required for efficient mRNA
-  recruitment to the ribosome and stimulate translation"].
+  [source: PMID:24092755 "eIF4G contains two distinct eIF3-binding subdomains"] and
+  [source: PMID:24092755 "both of these subdomains are required for efficient mRNA recruitment to the ribosome and stimulate translation"].
 - MKNK1/MKNK2 dock on the C-terminus, which is how eIF4E gets phosphorylated;
   adenovirus 100K protein evicts MNK1 from that same site
-  [PMID:10880459 "Adenovirus 100k protein is shown to bind the C-terminus of
-  eIF4G in vivo and in vitro, the same region bound by Mnk1"].
+  [source: PMID:10880459 "Adenovirus 100k protein is shown to bind the C-terminus of eIF4G in vivo and in vitro, the same region bound by Mnk1"].
 
 UniProt records eight isoforms arising from both alternative initiation (B, C, D,
 E from Met-41, Met-88, Met-165, Met-197 of isoform A) and alternative splicing
@@ -57,31 +52,21 @@ review makes no isoform-specific claims.
 ## Core activity
 
 eIF4G1 is the scaffold subunit of eIF4F. UniProt states the complex's job
-directly: [file:human/EIF4G1/EIF4G1-uniprot.txt "Component of the protein
-complex eIF4F, which is involved in the recognition of the mRNA cap,
-ATP-dependent unwinding of 5'-terminal secondary structure and recruitment of
-mRNA to the ribosome"]. The textbook account of where it sits is
-[PMID:19239892 "A preassem-bled 43S PIC containing Met-tRNAi and eIFs 1, 1A, 2,
-3, and 5 is recruited to the capped 5' end of mRNA, which is facilitated by the
-cap-binding factor eIF4E and its partners, eIF4G and eIF4A, in the eIF4F
-complex"] and [PMID:19239892 "At least in mammals, eIF3 also forms a protein
-bridge to the mRNA by interacting with eIF4G"].
+directly: [source: file:human/EIF4G1/EIF4G1-uniprot.txt "Component of the protein complex eIF4F, which is involved in the recognition of the mRNA cap, ATP-dependent unwinding of 5'-terminal secondary structure and recruitment of mRNA to the ribosome"]. The textbook account of where it sits is
+[source: PMID:19239892 "A preassem-bled 43S PIC containing Met-tRNAi and eIFs 1, 1A, 2, 3, and 5 is recruited to the capped 5' end of mRNA, which is facilitated by the cap-binding factor eIF4E and its partners, eIF4G and eIF4A, in the eIF4F complex"] and [source: PMID:19239892 "At least in mammals, eIF3 also forms a protein bridge to the mRNA by interacting with eIF4G"].
 
 Two activities are worth separating from "is a subunit of eIF4F":
 
 1. **Adaptor/scaffold.** It physically bridges macromolecules that otherwise do
    not touch: the cap (via eIF4E), the poly(A) tail (via PABPC1), the helicase
-   (eIF4A) and the 40S-bound eIF3. [PMID:25255371 "serving as a scaffolding
-   protein binding several other initiation factors, other proteins, and RNA"].
+   (eIF4A) and the 40S-bound eIF3. [source: PMID:25255371 "serving as a scaffolding protein binding several other initiation factors, other proteins, and RNA"].
    This is why the review moves the existing `molecular adaptor activity`
    (GO:0060090) row down to `protein-macromolecule adaptor activity`
    (GO:0030674), whose definition covers bringing a protein together with
    "another macromolecule such as a lipid or a nucleic acid".
 2. **Setting the initiation mode.** eIF4G1 does not simply hand mRNA over; which
    partner occupies its common binding site decides how the start codon is
-   found. [PMID:29987188 "We report that eIF4G1 exists in two complexes, either
-   with eIF4E or with eIF1"], and [PMID:29987188 "eIF4G1 also associates with
-   eIF1, and both promote scanning and AUG selection"]. eIF4E-eIF4G1 antagonises
+   found. [source: PMID:29987188 "We report that eIF4G1 exists in two complexes, either with eIF4E or with eIF1"], and [source: PMID:29987188 "eIF4G1 also associates with eIF1, and both promote scanning and AUG selection"]. eIF4E-eIF4G1 antagonises
    eIF1-driven scanning and is what TISU-element mRNAs need. This is the reason
    the review keeps `translational initiation` (GO:0006413) as a core claim
    alongside the more specific `cap-dependent translational initiation`
@@ -89,9 +74,7 @@ Two activities are worth separating from "is a subunit of eIF4F":
 
 eIF4G1 also *activates* eIF4A rather than merely binding it — the MIF4G contact
 locks the helicase's two lobes in the productive arrangement
-[PMID:19239892 "Binding to eIF4G helps to hold the two lobes of eIF4A together
-and align the DEAD-box motifs in the orientation required for ATP-dependent
-helicase activity"]. No GO row captures this, and no good term exists: a
+[source: PMID:19239892 "Binding to eIF4G helps to hold the two lobes of eIF4A together and align the DEAD-box motifs in the orientation required for ATP-dependent helicase activity"]. No GO row captures this, and no good term exists: a
 QuickGO query on 2026-11-30 found `GO:1902280 regulation of RNA helicase
 activity` carries exactly one annotation in human (CASC3), so there is no
 convention to join and no positive-regulation child at all. Recorded as a
@@ -104,18 +87,12 @@ It is a good paper and the experiments are sound; the question for this review i
 which of its readouts are things eIF4G1 *does*.
 
 What it actually shows: depletion is only mildly global
-[PMID:18426977 "protein synthesis rates in eIF4GI-silenced cells were decreased
-by only 20% compared with control cells"], elongation is untouched
-[PMID:18426977 "ribosome half-transit times were similar in control and
-eIF4GI-depleted cells"], but the cap complex does not form
-[PMID:18426977 "silencing of eIF4GI largely blocked assembly of eIF4F
-cap-initiation complexes"]. Selectivity runs through uORF-containing, low-
+[source: PMID:18426977 "protein synthesis rates in eIF4GI-silenced cells were decreased by only 20% compared with control cells"], elongation is untouched
+[source: PMID:18426977 "ribosome half-transit times were similar in control and eIF4GI-depleted cells"], but the cap complex does not form
+[source: PMID:18426977 "silencing of eIF4GI largely blocked assembly of eIF4F cap-initiation complexes"]. Selectivity runs through uORF-containing, low-
 abundance messages, Skp2 being the worked example
-[PMID:18426977 "eIF4GI depletion blocks Skp2 mRNA translation"]. The
-physiological consequences follow from that: [PMID:18426977 "eIF4GI depletion
-impairs cell proliferation, bioenergetics, and mitochondrial activity, thereby
-promoting autophagy"], and [PMID:18426977 "consistent with autophagy induction
-by eIF4GI depletion"].
+[source: PMID:18426977 "eIF4GI depletion blocks Skp2 mRNA translation"]. The
+physiological consequences follow from that: [source: PMID:18426977 "eIF4GI depletion impairs cell proliferation, bioenergetics, and mitochondrial activity, thereby promoting autophagy"], and [source: PMID:18426977 "consistent with autophagy induction by eIF4GI depletion"].
 
 So the chain is: lose eIF4G1 -> lose eIF4F -> lose translation of a specific
 mRNA class -> lose Skp2/bioenergetic proteins -> G1 arrest, low ATP, autophagy.
@@ -125,7 +102,7 @@ machinery. Those rows are therefore marked over-annotated, not removed — the
 experiments stand, the participation claim does not.
 
 The localisation rows from the same paper rest on a real figure:
-[PMID:18426977 "in both the nucleus and cytoplasm"] (Fig. S1 C-D,
+[source: PMID:18426977 "in both the nucleus and cytoplasm"] (Fig. S1 C-D,
 immunofluorescence with knockdown as the specificity control), which is why the
 nucleus row is kept as non-core rather than doubted. `GO:0005840 ribosome
 located_in`, by contrast, has no support anywhere in the paper: grepping the
@@ -165,12 +142,9 @@ does not propose `GO:0097010` as a replacement, for the same reason.
 ## Stress granules: a passenger, not a nucleator
 
 eIF4G1 is a canonical stress-granule component, by IDA and by the UniProt
-subcellular-location keyword: [PMID:17984221 "Most components of the
-preinitiation complex, such as eIF3, eIF4A, eIF4E, eIF4G, and poly(A)-binding
-protein, congregate into SGs under stress conditions"]. In that paper the gene
+subcellular-location keyword: [source: PMID:17984221 "Most components of the preinitiation complex, such as eIF3, eIF4A, eIF4E, eIF4G, and poly(A)-binding protein, congregate into SGs under stress conditions"]. In that paper the gene
 doing the work is DAZAP2/PRTB, which binds eIF4G and drives granule formation
-[PMID:17984221 "PRTB was recruited to SG under sodium arsenite and heat stress
-conditions"].
+[source: PMID:17984221 "PRTB was recruited to SG under sodium arsenite and heat stress conditions"].
 
 A `NEW GO:0034063 cytoplasmic stress granule assembly` row was considered and
 rejected. QuickGO, 2026-11-30, `goId=GO:0034063&taxonId=9606&goUsage=exact`: 87
@@ -190,20 +164,15 @@ Two independent IF studies put eIF4G1 in the nucleus ([PMID:17984221],
 [PMID:18426977]) and UniProt carries the `Nucleus` location. What it does there
 is not established. [PMID:15361857] reports eIF4G is required for the pioneer
 round of translation, and [PMID:19648179] describes the CBP80/20-dependent
-initiation pathway that the pioneer round uses — [PMID:19648179 "After
-CBP80/20-dependent translation, CBP80/20 is replaced by cytoplasmic cap-binding
-protein eIF4E, which directs steady-state translation"] — but that pathway is
+initiation pathway that the pioneer round uses — [source: PMID:19648179 "After CBP80/20-dependent translation, CBP80/20 is replaced by cytoplasmic cap-binding protein eIF4E, which directs steady-state translation"] — but that pathway is
 built around CTIF and CBP80, not eIF4G1. Kept as a non-core location and
 recorded as a knowledge gap.
 
 ## Viral cleavage and the C-terminal fragment
 
 Enterovirus/rhinovirus 2A and aphthovirus L proteases cut eIF4G1, separating the
-cap-binding end from the rest: [PMID:8961935 "Cleavage of eIF4G results in the
-separation of the eIF4E-binding domain from the ribosome- and helicase-binding
-domains of the factor"]. The cleavage site can be mutated without loss of
-function [PMID:8961935 "Alteration of the cleavage site had no effect on factor
-activity"], which is the cleanest demonstration that host shut-off is caused by
+cap-binding end from the rest: [source: PMID:8961935 "Cleavage of eIF4G results in the separation of the eIF4E-binding domain from the ribosome- and helicase-binding domains of the factor"]. The cleavage site can be mutated without loss of
+function [source: PMID:8961935 "Alteration of the cleavage site had no effect on factor activity"], which is the cleanest demonstration that host shut-off is caused by
 the proteolysis itself. The liberated C-terminal fragment still supports
 IRES-driven translation; this review does not add a host-virus-interaction row
 (no GOA row asserts one and the annotations would belong to the viral protease),
@@ -234,8 +203,7 @@ of cells to rapidly and dynamically respond to stress"), which is why
 
 `GO:0005524 ATP binding` is an IDA from [PMID:25255371], an NMR study reporting
 "a low-affinity ATP binding site facing the ATP-binding cleft of eIF4A". The
-authors' own framing is a hypothesis: [PMID:25255371 "suggesting that regulation
-of the local ATP concentration may be an additional"] reason for the activity
+authors' own framing is a hypothesis: [source: PMID:25255371 "suggesting that regulation of the local ATP concentration may be an additional"] reason for the activity
 enhancement. eIF4G1 has no nucleotide-binding fold, no `FT BINDING` feature for
 ATP in UniProt, and nothing downstream requires the site. Real measurement,
 unestablished relevance — marked over-annotated per the project's

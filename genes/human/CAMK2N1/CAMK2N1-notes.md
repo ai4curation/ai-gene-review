@@ -28,13 +28,8 @@ From `CAMK2N1-uniprot.txt` (release 2026_04, entry version 143):
 ## 2. The retraction, which is the central fact about this gene
 
 The only paper that ever characterised the **human** protein —
-[PMID:18305109 "A novel endogenous human CaMKII inhibitory protein suppresses tumor
-growth by inducing cell cycle arrest via p27 stabilization", "we report the
-characterization of a novel human endogenous CaMKII inhibitor, human CaMKII
-inhibitory protein alpha (hCaMKIINalpha), which directly interacts with activated
-CaMKII and effectively inhibits CaMKII activity"] — was **retracted** in 2021
-([PMID:34237910 "Withdrawal: A novel endogenous human CaMKII inhibitory protein
-suppresses tumor growth by inducing cell cycle arrest via p27 stabilization"]).
+"A novel endogenous human CaMKII inhibitory protein suppresses tumor growth by inducing cell cycle arrest via p27 stabilization" (PMID:18305109) [source: PMID:18305109 "we report the characterization of a novel human endogenous CaMKII inhibitor, human CaMKII inhibitory protein alpha (hCaMKIINalpha), which directly interacts with activated CaMKII and effectively inhibits CaMKII activity"] — was **retracted** in 2021
+("Withdrawal: A novel endogenous human CaMKII inhibitory protein suppresses tumor growth by inducing cell cycle arrest via p27 stabilization" (PMID:34237910)).
 NCBI esummary lists PMID:18305109 with `pubtype: ['Journal Article', "Research
 Support, Non-U.S. Gov't", 'Retracted Publication']` and PMID:34237910 as a
 `Retraction Notice`; an expression of concern preceded it (J Biol Chem 2020;295:8878).
@@ -60,8 +55,7 @@ CAMK2 inhibitory domain (41–68) there is a single difference, at residue 41;
 residues 42–68 are identical in all three.
 
 **PDB 3KL8** (PDBe API: title "CaMKIINtide Inhibitor Complex", publication
-[PMID:20139983 Chao et al., Nat Struct Mol Biol 2010, "Intersubunit capture of
-regulatory segments is a component of cooperative CaMKII activation"]) contains two
+"Intersubunit capture of regulatory segments is a component of cooperative CaMKII activation" (PMID:20139983) (Chao et al., Nat Struct Mol Biol 2010)) contains two
 chains: a *Caenorhabditis elegans* CaMKII kinase domain and a *Rattus norvegicus*
 "Calcium/calmodulin-dependent protein kinase II inhibitor 1" peptide with sequence
 `KRPPKLGQIGRSKRVVIA`. That peptide matches **rat CAMK2N1 residues 42–58 exactly**

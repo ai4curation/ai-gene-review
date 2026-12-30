@@ -61,12 +61,9 @@ exactly.
 `GO:0071451 cellular response to superoxide` sits on ADPRS three times (IMP, IBA, ARBA
 IEA). **Every experiment behind it used hydrogen peroxide.**
 
-- Human IMP: [PMID:30401461 "cell viability was reduced upon hydrogen peroxide exposure,
-  although it was rescued by expression of wild-type ADPRHL2 mRNA as well as treatment
-  with a PARP1 inhibitor"]. Superoxide is not mentioned anywhere in the record.
+- Human IMP: [source: PMID:30401461 "cell viability was reduced upon hydrogen peroxide exposure, although it was rescued by expression of wild-type ADPRHL2 mRNA as well as treatment with a PARP1 inhibitor"]. Superoxide is not mentioned anywhere in the record.
 - The IBA's donor is mouse Adprs (`MGI:MGI:2140364` = `Q8CG72`), whose `GO:0071451` IMP
-  cites [PMID:24191052 "PARG and ARH3, acting in tandem, regulate nuclear and cytoplasmic
-  PAR degradation following hydrogen peroxide (H2O2) exposure"].
+  cites [source: PMID:24191052 "PARG and ARH3, acting in tandem, regulate nuclear and cytoplasmic PAR degradation following hydrogen peroxide (H2O2) exposure"].
 
 `GO:0071451` and `GO:0070301 cellular response to hydrogen peroxide` are **siblings**
 under `GO:0034614 cellular response to reactive oxygen species` — verified by fetching
@@ -88,12 +85,8 @@ mouse row is an IDA from `PMID:30830864`.
 receptor-interacting serine/threonine-protein kinase 1 and/or 3 (RIPK1/3 …) and …
 critical dependence on mixed lineage kinase domain-like (MLKL)"*. What ARH3 restrains
 is **parthanatos**, which uses none of those:
-[PMID:34479984 "removal of PAR prevents excessive PAR accumulation which can lead to free
-PAR formation, release of apoptosis inducing factor (AIF) from mitochondria, and
-induction of cell death via the parthanatos pathway"], and
-[PMID:24191052 "A protective effect of ARH3 results from its lowering of PAR levels in the
-nucleus and the cytoplasm, thereby preventing release of AIF from mitochondria and its
-accumulation in the nucleus"].
+[source: PMID:34479984 "removal of PAR prevents excessive PAR accumulation which can lead to free PAR formation, release of apoptosis inducing factor (AIF) from mitochondria, and induction of cell death via the parthanatos pathway"], and
+[source: PMID:24191052 "A protective effect of ARH3 results from its lowering of PAR levels in the nucleus and the cytoplasm, thereby preventing release of AIF from mitochondria and its accumulation in the nucleus"].
 
 GO itself records the ambiguity rather than asserting the identity — the comment on
 `GO:0097527 necroptotic signaling pathway` says PARP-dependent cell death *"is sometimes
@@ -108,8 +101,7 @@ removal, with a GO term request for `parthanatos` filed alongside.
 `GO:0004649 poly(ADP-ribose) glycohydrolase activity` IMP `PMID:33769608`. Reading the
 full text: the paper synthesises **mono**-ADP-ribosylated Ser/Thr/Cys peptides and asks
 which hydrolase reverses each linkage. The only ARH3 result is
-[PMID:33769608 "We found that ARH3, but not its catalytic mutants D77 N or D78 N, is
-capable of hydrolysing the glycosidic linkage in 24 (Ser) and 27 (Thr)"]. No polymer is
+[source: PMID:33769608 "We found that ARH3, but not its catalytic mutants D77 N or D78 N, is capable of hydrolysing the glycosidic linkage in 24 (Ser) and 27 (Thr)"]. No polymer is
 used anywhere.
 
 `GO:0004649` is correct for this gene from eleven other rows; this citation does not
@@ -164,8 +156,7 @@ nitrogen, so its placement is right. The serine and glutamate terms share that p
 while their acceptor atoms are oxygens, and UniProt/RHEA name the substrates
 `O-(ADP-D-ribosyl)-L-seryl-[protein]` (RHEA:58256) and
 `5-O-(ADP-D-ribosyl)-L-glutamyl-[protein]`. The literature is explicit:
-[PMID:29907568 "ARH3 preferentially hydrolyzes O-linkages attached to the anomeric C1″ of
-ADP-ribose"].
+[source: PMID:29907568 "ARH3 preferentially hydrolyzes O-linkages attached to the anomeric C1″ of ADP-ribose"].
 
 Practical consequence on this gene: `GO:0004553` is annotated from `PMID:30045870`, which
 measured only serine-linked hydrolysis, and because the two terms sit in disjoint
@@ -262,8 +253,7 @@ files", and that warning is left standing deliberately.
 Also raised as questions rather than proposed, because each turns on a curation
 convention rather than on missing data: whether `GO:0072570 ADP-D-ribose binding` should
 be annotated (measured micromolar affinity —
-[PMID:17015823 "Recombinant hARH3 binds free ADP-ribose with micromolar affinity and
-efficiently de-ADP-ribosylates poly- but not monoADP-ribosylated proteins."] — nine
+[source: PMID:17015823 "Recombinant hARH3 binds free ADP-ribose with micromolar affinity and efficiently de-ADP-ribosylates poly- but not monoADP-ribosylated proteins."] — nine
 ADP-ribose co-crystals, and recruitment to lesions depending on it, against the
 convention that an enzyme is not annotated to binding its own product); and whether the
 α-NAD+ hydrolase activity (RHEA:68792) needs an anomer-specific term, since `GO:0003953
@@ -274,8 +264,7 @@ explicitly not β-NAD+.
 
 The 2006 structure paper states that hARH3 *"efficiently de-ADP-ribosylates poly- but not
 monoADP-ribosylated proteins"* (`PMID:17015823`). That was overturned in 2017 —
-[PMID:28650317 "we identified ARH3/ADPRHL2 as capable of efficiently and specifically
-removing Ser-ADPr of histones and other proteins"] — and the two results are compatible
+[source: PMID:28650317 "we identified ARH3/ADPRHL2 as capable of efficiently and specifically removing Ser-ADPr of histones and other proteins"] — and the two results are compatible
 once the substrate is specified: the 2006 assay used **arginine**-linked mono-ADP-ribose,
 on which ARH3 genuinely is inactive — UniProt's FUNCTION comment states that it does not
 hydrolyse ADP-ribosyl-arginine, -cysteine, -diphthamide or -asparagine bonds, citing
@@ -369,12 +358,9 @@ claim.
 
 `core_functions` said the O-acetyl-ADP-ribose rate exceeds the poly(ADP-ribose) rate "by
 orders of magnitude". `PMID:17075046` says only
-[PMID:17075046 "ARH3-catalyzed generation of ADP-ribose from O-acetyl-ADP-ribose was
-significantly faster than from poly(ADP-ribose)."] The 250-fold figure in the same
+[source: PMID:17075046 "ARH3-catalyzed generation of ADP-ribose from O-acetyl-ADP-ribose was significantly faster than from poly(ADP-ribose)."] The 250-fold figure in the same
 abstract is a **different comparison** —
-[PMID:17075046 "The rate of O-acetyl-ADP-ribose hydrolysis by recombinant ARH3 was
-250-fold that observed with ARH1; ARH2 and poly(ADP-ribose) glycohydrolase were
-inactive."] — ARH3 against **ARH1**, not against PAR.
+[source: PMID:17075046 "The rate of O-acetyl-ADP-ribose hydrolysis by recombinant ARH3 was 250-fold that observed with ARH1; ARH2 and poly(ADP-ribose) glycohydrolase were inactive."] — ARH3 against **ARH1**, not against PAR.
 
 The affinage record makes exactly that conflation: *"at a rate 250-fold faster than its
 hydrolysis of poly(ADP-ribose)"*. So this is a provider error that reached the review

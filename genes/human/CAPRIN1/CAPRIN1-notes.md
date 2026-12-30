@@ -36,9 +36,7 @@ paralog RNG140 is Caprin2.
 ## Core molecular activities
 
 **Selective mRNA binding through C-terminal RGG motifs.**
-[PMID:17210633 "The carboxy-terminal region of Caprin-1 selectively bound mRNA for c-Myc
-or cyclin D2, this binding being diminished by mutation of the three RGG motifs and
-abolished by deletion of the RGG-rich region."] The curated UniProt FUNCTION adds the
+[source: PMID:17210633 "The carboxy-terminal region of Caprin-1 selectively bound mRNA for c-Myc or cyclin D2, this binding being diminished by mutation of the three RGG motifs and abolished by deletion of the RGG-rich region."] The curated UniProt FUNCTION adds the
 neuronal targets: "In neuronal cells, directly binds to several mRNAs associated with RNA
 granules, including BDNF, CAMK2A, CREB1, MAP2, NTRK2 mRNAs, as well as to GRIN1 and KPNB1
 mRNAs, but not to rRNAs (PubMed:17210633)." The two human mRNA-interactome-capture screens
@@ -46,24 +44,16 @@ that annotate CAPRIN1 (PMID:22658674, PMID:22681889) are oligo(dT)-based poly(A)
 so their own evidence is mRNA-specific rather than generic RNA binding.
 
 **Condensate scaffolding by the C-terminal IDR.**
-[PMID:34074792 "Using the C-terminal IDR (607 to 709) of CAPRIN1, an RNA-binding protein
-found in stress granules, P bodies, and messenger RNA transport granules, we have developed
-and applied a variety of NMR methods for studies of condensed IDR states to provide insights
-into interactions driving and modulating phase separation."] UniProt's DOMAIN block states
+[source: PMID:34074792 "Using the C-terminal IDR (607 to 709) of CAPRIN1, an RNA-binding protein found in stress granules, P bodies, and messenger RNA transport granules, we have developed and applied a variety of NMR methods for studies of condensed IDR states to provide insights into interactions driving and modulating phase separation."] UniProt's DOMAIN block states
 it directly: [source: file:human/CAPRIN1/CAPRIN1-uniprot.txt "The C-terminal disordered region undergoes liquid-liquid phase separation (LLPS) for the formation of a membraneless compartment that concentrates mRNAs with associated regulatory factors"] (CC DOMAIN).
 
 **ATP as a modulator of that condensation, not a catalytic cofactor.**
-[PMID:36040869 "Upon phase separation, CAPRIN1 molecules in the condensed phase are neutral
-(ϕENS [Formula: see text] 0 mV), with ∼five molecules of ATP associated with each CAPRIN1
-chain."] and [PMID:34074792 "We identify ATP interactions with CAPRIN1 that can enhance or
-reduce phase separation."] CAPRIN1 has no Walker motif or nucleotide-binding fold; the ATP
+[source: PMID:36040869 "Upon phase separation, CAPRIN1 molecules in the condensed phase are neutral (ϕENS [Formula: see text] 0 mV), with ∼five molecules of ATP associated with each CAPRIN1 chain."] and [source: PMID:34074792 "We identify ATP interactions with CAPRIN1 that can enhance or reduce phase separation."] CAPRIN1 has no Walker motif or nucleotide-binding fold; the ATP
 association is a direct but low-specificity electrostatic/hydrotropic interaction that tunes
 LLPS. Real binding, peripheral function — reviewed as `KEEP_AS_NON_CORE`.
 
 **Phospho-dependent co-condensation with FMRP, and recruitment of the CCR4-NOT deadenylase.**
-[PMID:31439799 "We found that different FMRP serine/threonine and CAPRIN1 tyrosine
-phosphorylation patterns control phase separation propensity with RNA, including
-subcompartmentalization, and tune deadenylation and translation rates in vitro."] UniProt
+[source: PMID:31439799 "We found that different FMRP serine/threonine and CAPRIN1 tyrosine phosphorylation patterns control phase separation propensity with RNA, including subcompartmentalization, and tune deadenylation and translation rates in vitro."] UniProt
 records the tyrosine kinase and the recruited enzyme: nine `MOD_RES ... Phosphotyrosine; by
 EPHA4` sites (625, 636, 639, 651, 662, 665, 670) with evidence `ECO:0000269|PubMed:31439799`,
 and [source: file:human/CAPRIN1/CAPRIN1-uniprot.txt "In these cytoplasmic ribonucleoprotein granules, CAPRIN1 mediates recruitment of CNOT7 deadenylase, leading to mRNA deadenylation and degradation"] (CC FUNCTION).
@@ -77,34 +67,22 @@ non-membrane-bounded organelle that prevent mRNA translation"), whose CAPRIN1 no
 CAPRIN1 is one of the two mutually exclusive partners of the G3BP1 NTF2-like domain, and the
 one that pushes the switch towards assembly.
 
-- [PMID:17210633 "Caprin-1 exhibits a highly conserved motif, F(M/I/L)Q(D/E)Sx(I/L)D that
-  binds to the NTF-2-like domain of G3BP-1."]
-- [PMID:27022092 "Caprin1/USP10 binding to G3BP is mutually exclusive: Caprin binding
-  promotes, but USP10 binding inhibits, SG formation."]
-- [PMID:32302571 "Further regulation of SG assembly arises through positive or negative
-  cooperativity by extrinsic G3BP1-binding factors that strengthen or weaken, respectively,
-  the core SG network."]
-- [PMID:17210633 "Overexpression of Caprin-1 induced the formation of cytoplasmic stress
-  granules (SG). Its ability to bind RNA was required to induce SG formation but not
-  necessarily its ability to enter SG."]
+- [source: PMID:17210633 "Caprin-1 exhibits a highly conserved motif, F(M/I/L)Q(D/E)Sx(I/L)D that binds to the NTF-2-like domain of G3BP-1."]
+- [source: PMID:27022092 "Caprin1/USP10 binding to G3BP is mutually exclusive: Caprin binding promotes, but USP10 binding inhibits, SG formation."]
+- [source: PMID:32302571 "Further regulation of SG assembly arises through positive or negative cooperativity by extrinsic G3BP1-binding factors that strengthen or weaken, respectively, the core SG network."]
+- [source: PMID:17210633 "Overexpression of Caprin-1 induced the formation of cytoplasmic stress granules (SG). Its ability to bind RNA was required to induce SG formation but not necessarily its ability to enter SG."]
 
 The mechanism is not simply "Caprin-1 glues G3BP1 together": the two halves of the protein
-pull in opposite directions. [PMID:36279435 "The C-terminal domain of Caprin-1 underwent
-spontaneous LLPS, whereas the N-terminal domain and GIM of Caprin-1 suppressed LLPS of
-G3BP1."] The net cellular effect of full-length Caprin-1 is still positive, which is what
+pull in opposite directions. [source: PMID:36279435 "The C-terminal domain of Caprin-1 underwent spontaneous LLPS, whereas the N-terminal domain and GIM of Caprin-1 suppressed LLPS of G3BP1."] The net cellular effect of full-length Caprin-1 is still positive, which is what
 the five IDA `GO:0062029` rows record.
 
-Disease genetics reinforce the SG role from the other direction. [PMID:35977029 "We validated
-that NDD-related de novo variants in newly implicated and known NDD genes, such as CAPRIN1,
-disrupt the interaction of the core SG network and interfere with SG formation."]
+Disease genetics reinforce the SG role from the other direction. [source: PMID:35977029 "We validated that NDD-related de novo variants in newly implicated and known NDD genes, such as CAPRIN1, disrupt the interaction of the core SG network and interfere with SG formation."]
 
 ## Translation repression is selective, not global
 
 This is the point most likely to be mis-annotated. Overexpression does inhibit bulk
 synthesis, but loss of the protein does not:
-[PMID:17210633 "However, cells lacking Caprin-1 exhibited no changes in global rates of
-protein synthesis, suggesting that physiologically, the effects of Caprin-1 on translation
-were limited to restricted subsets of mRNAs."] So `GO:0017148 negative regulation of
+[source: PMID:17210633 "However, cells lacking Caprin-1 exhibited no changes in global rates of protein synthesis, suggesting that physiologically, the effects of Caprin-1 on translation were limited to restricted subsets of mRNAs."] So `GO:0017148 negative regulation of
 translation` is correct, but it is target-mRNA-selective repression inside condensates, not
 a global shutdown, and the eIF2-alpha phosphorylation seen on overexpression in that paper
 should not be read as CAPRIN1 being an ISR kinase activator.
@@ -112,9 +90,7 @@ should not be read as CAPRIN1 being an ISR kinase activator.
 ## Neuronal mRNA transport (basis for the one NEW row)
 
 The rodent ortholog RNG105 is the founding dendritic RNA-granule protein, and the knockout
-shows the transport defect directly: [PMID:20861386 "Here, we demonstrate that RNG105
-knock-out in mice reduces the dendritic localization of mRNAs for Na+/K+ ATPase (NKA)
-subunit isoforms (i.e., α3, FXYD1, FXYD6, and FXYD7)."] Mouse Caprin1 (Q60865) accordingly
+shows the transport defect directly: [source: PMID:20861386 "Here, we demonstrate that RNG105 knock-out in mice reduces the dendritic localization of mRNAs for Na+/K+ ATPase (NKA) subunit isoforms (i.e., α3, FXYD1, FXYD6, and FXYD7)."] Mouse Caprin1 (Q60865) accordingly
 carries `GO:0008298 intracellular mRNA localization` by IMP from that paper (MGI), but human
 CAPRIN1 has no row for it, even though Ensembl Compara (`GO_REF:0000107`) transferred the
 neighbouring `GO:0050775` and `GO:0061003` rows from the same mouse gene.
@@ -127,14 +103,9 @@ do carry the term: STAU1 and STAU2 (IBA), PUM2 (IEA), QKI (IDA, PMID:37379838), 
 binds the cargo mRNAs itself and is the granule component that carries them. Proposed as a
 `NEW` ISS row from the mouse IMP, not as an experimental human claim.
 
-The human phenotype is consistent: [PMID:35979925 "CAPRIN1 encodes a ubiquitous protein that
-regulates the transport and translation of neuronal mRNAs critical for synaptic plasticity,
-as well as mRNAs encoding proteins important for cell proliferation and migration in multiple
-cell types."] Two Mendelian disorders are recorded in UniProt — NEDLAAD from haploinsufficiency
+The human phenotype is consistent: [source: PMID:35979925 "CAPRIN1 encodes a ubiquitous protein that regulates the transport and translation of neuronal mRNAs critical for synaptic plasticity, as well as mRNAs encoding proteins important for cell proliferation and migration in multiple cell types."] Two Mendelian disorders are recorded in UniProt — NEDLAAD from haploinsufficiency
 (PMID:35979925) and CONDCAC from the aggregation-prone P512L allele
-[PMID:36136249 "Indeed, overexpressed CAPRIN1P512L forms insoluble ubiquitinated aggregates,
-sequestrating proteins associated with neurodegenerative disorders (ATXN2, GEMIN5, SNRNP200
-and SNCA)."].
+[source: PMID:36136249 "Indeed, overexpressed CAPRIN1P512L forms insoluble ubiquitinated aggregates, sequestrating proteins associated with neurodegenerative disorders (ATXN2, GEMIN5, SNRNP200 and SNCA)."].
 
 ## Annotation decisions worth recording
 

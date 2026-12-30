@@ -2,23 +2,23 @@
 
 ## Substrates and location
 
-Human and fly Mesh1 hydrolyze ppGpp. [PMID:20818390, “Consistent with these structural data, Mesh1 efficiently catalyzes hydrolysis of guanosine 3',5'-diphosphate (ppGpp) both in vitro and in vivo.”]
+Human and fly Mesh1 hydrolyze ppGpp. [source: PMID:20818390 "Consistent with these structural data, Mesh1 efficiently catalyzes hydrolysis of guanosine 3',5'-diphosphate (ppGpp) both in vitro and in vivo."]
 
-Endogenous ppGpp has been detected in human cells. The mutant and accumulation experiments were in flies. [PMID:33188280, “Here, we report the detection of ppGpp in Drosophila and human cells and demonstrate that ppGpp accumulation induces metabolic changes, cell death, and eventually lethality in Drosophila.”]
+Endogenous ppGpp has been detected in human cells. The mutant and accumulation experiments were in flies. [source: PMID:33188280 "Here, we report the detection of ppGpp in Drosophila and human cells and demonstrate that ppGpp accumulation induces metabolic changes, cell death, and eventually lethality in Drosophila."]
 
-The cytosolic reaction yields NADH. [PMID:32462112, “Furthermore, mass spectrometry analysis revealed a peak at m/z 664.141 as [M-H]−, verifying the product as NADH (Fig. 1d).”]
+The cytosolic reaction yields NADH. [source: PMID:32462112 "Furthermore, mass spectrometry analysis revealed a peak at m/z 664.141 as [M-H]−, verifying the product as NADH (Fig. 1d)."]
 
-One coupled assay did not detect NADPH hydrolysis. Differences between assay conditions remain relevant when comparing substrates. [PMID:33193211, “As demonstrated in Figure 6, we did not detect any NADPH hydrolysis, neither by the human MESH1 enzyme, nor D. melanogaster Mesh1 and SAHMex.”]
+One coupled assay did not detect NADPH hydrolysis. Differences between assay conditions remain relevant when comparing substrates. [source: PMID:33193211 "As demonstrated in Figure 6, we did not detect any NADPH hydrolysis, neither by the human MESH1 enzyme, nor D. melanogaster Mesh1 and SAHMex."]
 
-The catalytic control links MESH1 to cellular CoA turnover. [PMID:42033660, “We found that WT- MESH1, but not the catalytically inactive mutant (MESH1-E65A), significantly increased the dp-CoA/CoA ratio, as determined by mass spectrometry, suggesting that MESH1 enzymatic activity catalyzes CoA dephosphorylation and degradation in HEK293T cells (Figure 2A).”]
+The catalytic control links MESH1 to cellular CoA turnover. [source: PMID:42033660 "We found that WT- MESH1, but not the catalytically inactive mutant (MESH1-E65A), significantly increased the dp-CoA/CoA ratio, as determined by mass spectrometry, suggesting that MESH1 enzymatic activity catalyzes CoA dephosphorylation and degradation in HEK293T cells (Figure 2A)."]
 
-Recombinant human MESH1 hydrolyzes PAPS. [PMID:41963701, “Supporting this prediction, incubation of PAPS with recombinant human MESH1 (hMESH1) protein led to the release of inorganic phosphate, as indicated by a colorimetric change in the Malachite Green assay (Fig. 1b).”]
+Recombinant human MESH1 hydrolyzes PAPS. [source: PMID:41963701 "Supporting this prediction, incubation of PAPS with recombinant human MESH1 (hMESH1) protein led to the release of inorganic phosphate, as indicated by a colorimetric change in the Malachite Green assay (Fig. 1b)."]
 
-The Golgi localization in SW1353 cells was checked by knockdown. [PMID:41963701, “MESH1 knockdown confirmed the co-localization of MESH1 with Golgi (GM130) in SW1353 cells.”]
+The Golgi localization in SW1353 cells was checked by knockdown. [source: PMID:41963701 "MESH1 knockdown confirmed the co-localization of MESH1 with Golgi (GM130) in SW1353 cells."]
 
-MESH1 catalytic activity sensitizes cells to ferroptosis under erastin treatment. [PMID:32462112, “Overexpression of wild-type hMESH1 (MESH1-WT), but not the catalytically deficient mutant (MESH1-E65A), significantly lowered the intracellular NADP(H) level (Extended Data Fig. 3c) and sensitized cells to ferroptosis upon erastin treatment (Extended Data Fig. 3d).”]
+MESH1 catalytic activity sensitizes cells to ferroptosis under erastin treatment. [source: PMID:32462112 "Overexpression of wild-type hMESH1 (MESH1-WT), but not the catalytically deficient mutant (MESH1-E65A), significantly lowered the intracellular NADP(H) level (Extended Data Fig. 3c) and sensitized cells to ferroptosis upon erastin treatment (Extended Data Fig. 3d)."]
 
-Fly Mesh1 also hydrolyzes NADPH. [PMID:43061389, “We found that Drosophila Mesh1 dephosphorylates NADPH but not NADP+ in vitro.”]
+Fly Mesh1 also hydrolyzes NADPH. [source: PMID:43061389 "We found that Drosophila Mesh1 dephosphorylates NADPH but not NADP+ in vitro."]
 
 ## Annotation and family checks
 

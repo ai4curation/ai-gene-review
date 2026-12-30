@@ -19,18 +19,18 @@ mature monomer.
 - Reaction / linkage to respiratory chain:
   [source: file:human/ETFDH/ETFDH-uniprot.txt "Links fatty acid beta-oxidation and amino acid catabolism to the respiratory chain by transferring electrons from the electron transfer flavoprotein (ETF) to ubiquinone."] (Q16134 FUNCTION)
 - Inner membrane localization & mechanism (both cofactors in 64-kDa monomer):
-  [PMID:8306995 "Electron-transfer flavoprotein-ubiquinone oxidoreductase (ETF-QO) in the inner mitochondrial membrane accepts electrons from electron-transfer flavoprotein which is located in the mitochondrial matrix and reduces ubiquinone in the mitochondrial membrane. The two redox centers in the protein, FAD and a [4Fe4S]+2,+1 cluster, are present in a 64-kDa monomer."]
+  [source: PMID:8306995 "Electron-transfer flavoprotein-ubiquinone oxidoreductase (ETF-QO) in the inner mitochondrial membrane accepts electrons from electron-transfer flavoprotein which is located in the mitochondrial matrix and reduces ubiquinone in the mitochondrial membrane. The two redox centers in the protein, FAD and a [4Fe4S]+2,+1 cluster, are present in a 64-kDa monomer."]
 - Component of electron-transfer system linking 10 dehydrogenases to bc1:
-  [PMID:12049629 "Electron transfer flavoprotein-ubiquinone oxidoreductase (ETF-QO) is an iron-sulphur flavoprotein and a component of an electron-transfer system that links 10 different mitochondrial flavoprotein dehydrogenases to the mitochondrial bc1 complex via electron transfer flavoprotein (ETF) and ubiquinone."]
+  [source: PMID:12049629 "Electron transfer flavoprotein-ubiquinone oxidoreductase (ETF-QO) is an iron-sulphur flavoprotein and a component of an electron-transfer system that links 10 different mitochondrial flavoprotein dehydrogenases to the mitochondrial bc1 complex via electron transfer flavoprotein (ETF) and ubiquinone."]
 - Quinone/ubiquinone binding, single site per monomer:
-  [PMID:14640977 "consistent with one ubiquinone-binding site per ETF-QO monomer"]
+  [source: PMID:14640977 "consistent with one ubiquinone-binding site per ETF-QO monomer"]
 - 4Fe-4S flavoprotein, inner membrane, catalyzes UQ reduction by ETF:
-  [PMID:17050691 "Electron transfer flavoprotein-ubiquinone oxidoreductase (ETF-QO) is a 4Fe4S flavoprotein located in the inner mitochondrial membrane. It catalyzes ubiquinone (UQ) reduction by ETF, linking oxidation of fatty acids and some amino acids to the mitochondrial respiratory chain."]
+  [source: PMID:17050691 "Electron transfer flavoprotein-ubiquinone oxidoreductase (ETF-QO) is a 4Fe4S flavoprotein located in the inner mitochondrial membrane. It catalyzes ubiquinone (UQ) reduction by ETF, linking oxidation of fatty acids and some amino acids to the mitochondrial respiratory chain."]
 - Single [4Fe-4S] and one FAD per monomer, links primary flavoprotein dehydrogenases with
   main respiratory chain:
-  [PMID:18037314 "Human, porcine, and Rhodobacter sphaeroides ETF-QO each contain a single [4Fe-4S](2+,1+) cluster and one equivalent of FAD"]
+  [source: PMID:18037314 "Human, porcine, and Rhodobacter sphaeroides ETF-QO each contain a single [4Fe-4S](2+,1+) cluster and one equivalent of FAD"]
 - MADD / secondary CoQ10 deficiency (disease → beta-oxidation involvement):
-  [PMID:17412732 "All of our patients carried autosomal recessive mutations in ETFDH, suggesting that ETFDH deficiency leads to a secondary CoQ10 deficiency."]
+  [source: PMID:17412732 "All of our patients carried autosomal recessive mutations in ETFDH, suggesting that ETFDH deficiency leads to a secondary CoQ10 deficiency."]
 
 ## Disease
 

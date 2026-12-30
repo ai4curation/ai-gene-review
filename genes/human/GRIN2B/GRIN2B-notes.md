@@ -18,9 +18,7 @@
 - The exceptionally long GluN2B C-terminal tail is a scaffolding hub: CaMKII docks on it [PMID:28130356];
   PSD-95/DLG-family PDZ scaffolds anchor the receptor; DAPK1 phosphorylates Ser1303 in excitotoxicity.
 - Disease: de novo/inherited GRIN2B variants cause autosomal-dominant ID with/without seizures and
-  developmental-and-epileptic encephalopathy; West-syndrome GoF variants [PMID:24272827 "Mutations
-  p.Asn615Ile and p.Val618Gly cause a significantly reduced Mg(2+) block and higher Ca(2+) permeability,
-  leading to a dramatically increased Ca(2+) influx"].
+  developmental-and-epileptic encephalopathy; West-syndrome GoF variants [source: PMID:24272827 "Mutations p.Asn615Ile and p.Val618Gly cause a significantly reduced Mg(2+) block and higher Ca(2+) permeability, leading to a dramatically increased Ca(2+) influx"].
 
 ## Key review decisions
 - Channel MF cluster (GO:0004972 etc.): ACCEPT. GO:0016595 glutamate binding (ISS) ACCEPT as core GluN2

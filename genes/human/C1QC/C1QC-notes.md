@@ -10,32 +10,32 @@ second batch of gene reviews for the `complement_activation` module.
 C1QC is the C chain of complement C1q, the recognition subunit of C1. Three C1QA, three C1QB
 and three C1QC chains make six collagen-like triple helices, each capped by a globular head
 built from the C-terminal halves of one A, one B and one C chain
-[file:human/C1QC/C1QC-uniprot.txt "The C1Q subcomplex is composed 18 subunits: 3 chains of C1QA, C1QB, and C1QC trimerize to form 6 collagen-like triple helices"].
+[source: file:human/C1QC/C1QC-uniprot.txt "The C1Q subcomplex is composed 18 subunits: 3 chains of C1QA, C1QB, and C1QC trimerize to form 6 collagen-like triple helices"].
 C1q plus the C1r2C1s2 protease tetramer is C1
-[PMID:34155115 "The C1 complex (C1qr2s2) consists of the large recognition protein C1q and a heterotetramer of proteases C1r and C1s (C1r2s2)."],
+[source: PMID:34155115 "The C1 complex (C1qr2s2) consists of the large recognition protein C1q and a heterotetramer of proteases C1r and C1s (C1r2s2)."],
 and the C-chain stem contributes a specific contact to the proteases
-[PMID:23650384 "demonstrates that LysB61 and LysC58 each play a key role in the interaction with C1s-C1r-C1r-C1s"].
+[source: PMID:23650384 "demonstrates that LysB61 and LysC58 each play a key role in the interaction with C1s-C1r-C1r-C1s"].
 
 The heads read antibody on a target
-[PMID:12847249 "The first step in the activation of the classical complement pathway, by immune complexes, involves the binding of the globular heads of C1q to the Fc regions of aggregated IgG or IgM."],
+[source: PMID:12847249 "The first step in the activation of the classical complement pathway, by immune complexes, involves the binding of the globular heads of C1q to the Fc regions of aggregated IgG or IgM."],
 and the chains are not interchangeable: the isolated C-chain head prefers IgM where the B-chain
 head prefers IgG
-[PMID:12847249 "the MBP-ghC showed a preference for IgM and the HTLV-I gp21 peptide"].
+[source: PMID:12847249 "the MBP-ghC showed a preference for IgM and the HTLV-I gp21 peptide"].
 Binding condenses the arms and rearranges the proteases
-[PMID:29449492 "Upon antibody binding, the C1q arms condense, inducing rearrangements of the C1r2s2 proteases and tilting C1q's cone-shaped stalk."],
+[source: PMID:29449492 "Upon antibody binding, the C1q arms condense, inducing rearrangements of the C1r2s2 proteases and tilting C1q's cone-shaped stalk."],
 and antigen-bound IgG hexamers are the physiological trigger
-[PMID:24626930 "These hexamers recruited and activated C1, the first component of complement, thereby triggering the complement cascade."].
+[source: PMID:24626930 "These hexamers recruited and activated C1, the first component of complement, thereby triggering the complement cascade."].
 C1q also binds phosphatidylserine on apoptotic cells
-[PMID:18250442 "C1q binding and phosphatidylserine (PS) exposure, as measured by annexin V labeling, proceeded concomitantly, and annexin V inhibited C1q binding in a dose-dependent manner."].
+[source: PMID:18250442 "C1q binding and phosphatidylserine (PS) exposure, as measured by annexin V labeling, proceeded concomitantly, and annexin V inhibited C1q binding in a dose-dependent manner."].
 
 ## Decisions worth flagging
 
 **Two rows look like they belong to adiponectin, not C1q.** `GO:0030853` negative regulation of
 granulocyte differentiation and `GO:0045650` negative regulation of macrophage differentiation are
 both IDA from PMID:10961870, a paper whose subject is adiponectin
-[PMID:10961870 "We investigated the functions of adiponectin, an adipocyte-specific secretory protein and a new member of the family of soluble defense collagens, in hematopoiesis and immune responses."]
+[source: PMID:10961870 "We investigated the functions of adiponectin, an adipocyte-specific secretory protein and a new member of the family of soluble defense collagens, in hematopoiesis and immune responses."]
 and whose colony-suppression result is adiponectin's
-[PMID:10961870 "Adiponectin suppressed colony formation from colony-forming units (CFU)-granulocyte-macrophage, CFU-macrophage, and CFU-granulocyte"].
+[source: PMID:10961870 "Adiponectin suppressed colony formation from colony-forming units (CFU)-granulocyte-macrophage, CFU-macrophage, and CFU-granulocyte"].
 Adiponectin (ADIPOQ) carries a C1q domain and belongs to the same soluble-defense-collagen family,
 which is a plausible route to a mis-assignment, and neither C1QA nor C1QB carries either row.
 The paper is abstract-only in this cache, so the repository rule against overruling an experimental

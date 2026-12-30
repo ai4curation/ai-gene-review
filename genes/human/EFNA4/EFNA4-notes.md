@@ -10,18 +10,18 @@ Signal peptide 1-25, mature chain 26-170, GPI-anchor site at residue 170 with th
 propeptide 171-201 removed. There is no transmembrane segment: the mature protein sits on
 the **outer leaflet of the plasma membrane**, fully extracellular apart from the lipid
 anchor.
-[file:human/EFNA4/EFNA4-uniprot.txt "Cell surface GPI-bound ligand for Eph receptors, a family of receptor tyrosine kinases which are crucial for migration, repulsion and adhesion during neuronal, vascular and epithelial development."]
-[file:human/EFNA4/EFNA4-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 1]: Cell membrane; Lipid-anchor, GPI-anchor."]
+[source: file:human/EFNA4/EFNA4-uniprot.txt "Cell surface GPI-bound ligand for Eph receptors, a family of receptor tyrosine kinases which are crucial for migration, repulsion and adhesion during neuronal, vascular and epithelial development."]
+[source: file:human/EFNA4/EFNA4-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 1]: Cell membrane; Lipid-anchor, GPI-anchor."]
 
 Isoform 2 is secreted, which is the basis of the extracellular-region annotation.
-[file:human/EFNA4/EFNA4-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 2]: Secreted"]
+[source: file:human/EFNA4/EFNA4-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 2]: Secreted"]
 
 ## Function
 
 Promiscuous binding to EphA receptors, with contact-dependent bidirectional signalling.
 Surface plasmon resonance shows EphA4 binds ephrin-A4 with the highest affinity of the
 ephrins tested.
-[PMID:19836338 "We find that EphA4 has greatest affinity for ephrinA4 (KD = 36 nM)"]
+[source: PMID:19836338 "We find that EphA4 has greatest affinity for ephrinA4 (KD = 36 nM)"]
 EphA1 also binds A-type ligands including ephrin-A4 (PMID:11519828), and EphA10 binds
 mainly ephrin-A ligands (PMID:15777695).
 

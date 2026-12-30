@@ -11,7 +11,7 @@ source; anything I could not check is flagged as such.
   accessions A1L0S6, H6WUK2, Q0D2Q2, Q8N3J7, Q8WYH6.
 - 878 aa, 93,949 Da. This matters historically: the sequence in the databases in 2011 was
   57 residues short at the N terminus, and Hirst et al. corrected it —
-  [PMID:22022230 "The corrected full-length sequence of human DKFZp761E198 is 878 amino acids long, corresponding to a predicted protein size of 94 kD"].
+  [source: PMID:22022230 "The corrected full-length sequence of human DKFZp761E198 is 878 amino acids long, corresponding to a predicted protein size of 94 kD"].
   The current record matches the corrected length exactly.
 - Aliases that matter for literature searching: **beta-5 / β5** (the name proposed in 2011),
   **DKFZp761E198** (the clone name used throughout Hirst et al. 2011), ORF name **PP1030**.
@@ -36,15 +36,15 @@ AP5B1 is the **beta subunit of AP-5**, the fifth and most recently discovered he
 adaptor protein complex. The complex was defined in one paper: μ5 (C14orf108/AP5M1) was found
 in a yeast two-hybrid screen to bind an uncharacterised protein, DKFZp761E198, whose closest
 relatives are the beta adaptins —
-[PMID:22022230 "When the sequence of DKFZp761E198 was analysed using an iterative PSI-BLAST search, the top hits (apart from DKFZp761E198 homologues in other organisms) were all β-adaptins, and HHpred searches also pulled out β-adaptin as the top hit"]
+[source: PMID:22022230 "When the sequence of DKFZp761E198 was analysed using an iterative PSI-BLAST search, the top hits (apart from DKFZp761E198 homologues in other organisms) were all β-adaptins, and HHpred searches also pulled out β-adaptin as the top hit"]
 — and the pair were renamed on that basis:
-[PMID:22022230 "Therefore, we suggest that C14orf108 and DKFZp761E198 should be renamed μ5 and β5, respectively, and that the complex that they form should be called AP-5."].
+[source: PMID:22022230 "Therefore, we suggest that C14orf108 and DKFZp761E198 should be renamed μ5 and β5, respectively, and that the complex that they form should be called AP-5."].
 The other two subunits, ζ (AP5Z1/KIAA0415) and σ5 (AP5S1/C20orf29), came from an independent
 proteomics study published the year before [PMID:20613862].
 
 **Architecture.** β5 has the beta-adaptin layout — N-terminal alpha-solenoid trunk, then a
 C-terminal appendage — but with two differences the 2011 paper called out:
-[PMID:22022230 "although DKFZp761E198 lacks a long unstructured linker separating the solenoid and appendage domains, its appendage domain contains both the β-sandwich subdomain and the α/β platform domain"].
+[source: PMID:22022230 "although DKFZp761E198 lacks a long unstructured linker separating the solenoid and appendage domains, its appendage domain contains both the β-sandwich subdomain and the α/β platform domain"].
 So it is *more* complete than β4 in its appendage and *less* flexible than β1/β2 in its hinge.
 The cryo-EM structure of the whole assembly (PDB 8YAB/8YAH, chain B = AP5B1 1-878) resolves
 helices from residue 10 to 629, i.e. the solenoid; UniProt annotates only one disordered
@@ -53,8 +53,8 @@ region in the whole protein, `FT   REGION          234..260`.
 **No clathrin apparatus.** This is the single most informative negative about β5, and I
 re-tested it rather than repeating it — see `AP5B1-bioinformatics/RESULTS.md`. The 2011
 statements were:
-[PMID:22022230 "it also lacks two other clathrin-binding motifs, LLDLL and YQW"] and
-[PMID:22022230 "DKFZp761E198 does contain a copy of the fourth clathrin-binding motif, WDW; however, this sequence is in the middle of the α-helical solenoid and is therefore unlikely to interact with clathrin."].
+[source: PMID:22022230 "it also lacks two other clathrin-binding motifs, LLDLL and YQW"] and
+[source: PMID:22022230 "DKFZp761E198 does contain a copy of the fourth clathrin-binding motif, WDW; however, this sequence is in the middle of the α-helical solenoid and is therefore unlikely to interact with clathrin."].
 My re-test on the current UniProt sequences and current Pfam boundaries:
 
 - `LLDLL` and `YQW` are absent — confirmed.
@@ -62,7 +62,7 @@ My re-test on the current UniProt sequences and current Pfam boundaries:
   PF21590 domain**. In AP1B1 and AP2B1 the same consensus matches once each (`LLNLD`@632,
   `LLNLD`@631) and both sit in the long unstructured hinge — the position where the motif
   actually works. So
-  [file:human/AP5B1/AP5B1-bioinformatics/RESULTS.md "AP5B1 has no clathrin box in an accessible linker"].
+  [source: file:human/AP5B1/AP5B1-bioinformatics/RESULTS.md "AP5B1 has no clathrin box in an accessible linker"].
   Caveat I would rather state than bury, since the same structural test decides the `WDW`
   question below: residue 841 is **not** modelled in 8YAB chain B (span 7-631), so the
   "buried in a folded domain" call rests on the Pfam assignment alone, and an unmodelled
@@ -70,7 +70,7 @@ My re-test on the current UniProt sequences and current Pfam boundaries:
   boxes are not merely unstructured but sit in a linker three times longer, and AP-5's
   clathrin independence is a biochemical result.
 - The trunk-to-appendage linker is 62 aa in AP5B1 against 187 in AP1B1 and 178 in AP2B1;
-  [file:human/AP5B1/AP5B1-bioinformatics/RESULTS.md "AP5B1's is the shortest, and by a factor of ~3 against the two clathrin-dependent beta subunits."]
+  [source: file:human/AP5B1/AP5B1-bioinformatics/RESULTS.md "AP5B1's is the shortest, and by a factor of ~3 against the two clathrin-dependent beta subunits."]
   This confirms the "no long hinge" claim quantitatively.
 - **The `WDW` at 223-225 is in the solenoid, and the 2011 reading holds.** My first pass got
   this wrong and the PR review caught it, so the correction is recorded here rather than
@@ -86,9 +86,9 @@ My re-test on the current UniProt sequences and current Pfam boundaries:
   solenoid, not an exposed hinge. The apparent inter-domain position is a Pfam
   family-model coverage gap (105-262) and nothing more. Independently of where it sits, it
   is not a clathrin motif:
-  [file:human/AP5B1/AP5B1-bioinformatics/RESULTS.md "the validated W-box consensus is `PWxxW`, and **`PWxxW` is absent from AP5B1**"],
+  [source: file:human/AP5B1/AP5B1-bioinformatics/RESULTS.md "the validated W-box consensus is `PWxxW`, and **`PWxxW` is absent from AP5B1**"],
   and the cell biology never depended on the sequence argument:
-  [PMID:22022230 "AP-5 does not associate with clathrin and is insensitive to brefeldin A."].
+  [source: PMID:22022230 "AP-5 does not associate with clathrin and is insensitive to brefeldin A."].
 
 **Family placement.** UniProt puts AP5B1 in `DR   PANTHER; PTHR34033; AP-5 COMPLEX SUBUNIT BETA-1; 1.`
 and `DR   PANTHER; PTHR34033:SF1; AP-5 COMPLEX SUBUNIT BETA-1; 1.` — *not* in the beta-adaptin
@@ -98,7 +98,7 @@ members: the human, mouse, rat, bovine and Xenopus AP5B1 orthologues
 (`interpro/panther/PTHR34033/PTHR34033-entries.csv`). The practical consequence for this
 review is that the PAINT route by which AP-1/2/3/4 beta-subunit terms could leak onto AP5B1
 **does not exist** —
-[file:human/AP5B1/AP5B1-bioinformatics/RESULTS.md "PAINT therefore cannot leak AP-1/2/3/4 beta-subunit terms onto AP5B1 through the family tree."]
+[source: file:human/AP5B1/AP5B1-bioinformatics/RESULTS.md "PAINT therefore cannot leak AP-1/2/3/4 beta-subunit terms onto AP5B1 through the family tree."]
 The two IBAs on this gene are therefore not a family-transfer risk; they are something else
 entirely, discussed in §4.
 
@@ -112,18 +112,18 @@ in humans consists of beta5, zeta, mu5 and sigma5 subunits and is found associat
 membranes in the endosomes; it is not clear whether AP-5 forms clathrin coats in vivo."
 ComplexPortal CPX-5181, 1:1:1:1, which is what the UniProt record cites
 (`DR   ComplexPortal; CPX-5181; AP-5 Adaptor complex.`).
-[PMID:26085577 "AP-5, similar to the other APs, comprises a core of four proteins, namely, ζ, β5, µ5 and σ5 subunits, which share structural similarity to corresponding subunits in other AP complexes."]
+[source: PMID:26085577 "AP-5, similar to the other APs, comprises a core of four proteins, namely, ζ, β5, µ5 and σ5 subunits, which share structural similarity to corresponding subunits in other AP complexes."]
 
 **AP-5/SPG11/SPG15 (hexamer)** = AP-5 core + spatacsin (SPG11) + spastizin (ZFYVE26/SPG15),
 stoichiometric:
-[PMID:23825025 "we show that the four AP-5 subunits can be coimmunoprecipitated with SPG11 and SPG15, both from cytosol and from detergent-extracted membranes, with a stoichiometry of ∼1:1:1:1:1:1"].
+[source: PMID:23825025 "we show that the four AP-5 subunits can be coimmunoprecipitated with SPG11 and SPG15, both from cytosol and from detergent-extracted membranes, with a stoichiometry of ∼1:1:1:1:1:1"].
 This is the form the complex is thought to take natively —
-[PMID:29381698 "However, AP-5 is predicted to be structurally very similar to APs 1-4, even though in its native form it exists as a heterohexamer rather than a heterotetramer."].
+[source: PMID:29381698 "However, AP-5 is predicted to be structurally very similar to APs 1-4, even though in its native form it exists as a heterohexamer rather than a heterotetramer."].
 The division of labour proposed in 2013:
-[PMID:23825025 "We propose that AP-5, SPG15, and SPG11 form a coat-like complex, with AP-5 involved in protein sorting, SPG15 facilitating the docking of the coat onto membranes by interacting with PI3P via its FYVE domain, and SPG11 (possibly together with SPG15) forming a scaffold."]
+[source: PMID:23825025 "We propose that AP-5, SPG15, and SPG11 form a coat-like complex, with AP-5 involved in protein sorting, SPG15 facilitating the docking of the coat onto membranes by interacting with PI3P via its FYVE domain, and SPG11 (possibly together with SPG15) forming a scaffold."]
 The 2025 cryo-EM structure supports it:
-[PMID:40175557 "the N-terminal region of SPG11 is required for AP5 complex interaction and assembly"] and
-[PMID:40175557 "The AP5 complex is in a super-open conformation."]
+[source: PMID:40175557 "the N-terminal region of SPG11 is required for AP5 complex interaction and assembly"] and
+[source: PMID:40175557 "The AP5 complex is in a super-open conformation."]
 
 **GO has no term for the hexamer.** I checked: QuickGO ontology search for "spatacsin" and
 for "SPG11" returns nothing; OLS search of GO for "spastizin spatacsin complex" returns
@@ -146,20 +146,20 @@ here: ComplexPortal also lists CPX-13475 "CDC123:AP5B1" and CPX-19795, both putt
 **Assembly evidence specific to AP5B1** (i.e. not just "AP-5 does X"):
 
 - β5 binds μ5 directly, and the site is mapped:
-  [PMID:22022230 "Two clones encoding residues 16–229 of DKFZp761E198, isolated from a human placental cDNA library screen using C14orf108 as bait, were tested for specificity."]
-  [PMID:22022230 "The mapping of the binding site on DKFZp761E198 for C14orf108 to residues 16–229 is also consistent with a β-μ-like interaction"]
+  [source: PMID:22022230 "Two clones encoding residues 16–229 of DKFZp761E198, isolated from a human placental cDNA library screen using C14orf108 as bait, were tested for specificity."]
+  [source: PMID:22022230 "The mapping of the binding site on DKFZp761E198 for C14orf108 to residues 16–229 is also consistent with a β-μ-like interaction"]
   This is the canonical beta-mu arrangement of AP-1/AP-2 reproduced in AP-5.
 - β5 is required for μ5 stability, the classic beta-subunit behaviour:
-  [PMID:22022230 "knocking down DKFZp761E198 also decreased the intensity of the C14orf108 band"].
+  [source: PMID:22022230 "knocking down DKFZp761E198 also decreased the intensity of the C14orf108 band"].
 - β5 was itself used as a bait in the study that found ζ and σ5:
-  [PMID:20613862 "Glycine eluates from KIAA0415-LAP, KIAA0415-NFLAP, SPG11-LAP, and DKFZp761E198-LAP immunopurifications were used for in-solution digestion and analyzed by shotgun-LC-MS/MS"],
-  [PMID:20613862 "Reciprocal immunoprecipitation experiments followed by mass spectrometry analyses of in-gel and in-solution digests confirmed the existence of a protein complex, which consists of at least five core proteins: KIAA0415, SPG11, SPG15, C20orf29, and DKFZp761E198"].
+  [source: PMID:20613862 "Glycine eluates from KIAA0415-LAP, KIAA0415-NFLAP, SPG11-LAP, and DKFZp761E198-LAP immunopurifications were used for in-solution digestion and analyzed by shotgun-LC-MS/MS"],
+  [source: PMID:20613862 "Reciprocal immunoprecipitation experiments followed by mass spectrometry analyses of in-gel and in-solution digests confirmed the existence of a protein complex, which consists of at least five core proteins: KIAA0415, SPG11, SPG15, C20orf29, and DKFZp761E198"].
   So the AP5B1 IPI rows attributed to PMID:20613862 are bait-side as well as prey-side.
 - AP5B1 is named as a component of the assembled complex a decade later:
-  [PMID:33464297 "The SPG15-GFP construct assembles into a complex containing SPG11 and the four subunits of AP-5 (AP5Z1, AP5B1, AP5M1, and AP5S1"].
+  [source: PMID:33464297 "The SPG15-GFP construct assembles into a complex containing SPG11 and the four subunits of AP-5 (AP5Z1, AP5B1, AP5M1, and AP5S1"].
 - A measured negative worth recording: β5 was used as bait in a yeast two-hybrid library
   screen looking for a second large subunit and found none —
-  [PMID:22022230 "we carried out a yeast two-hybrid library screen using β5 as bait, but did not find any candidates for another adaptin"].
+  [source: PMID:22022230 "we carried out a yeast two-hybrid library screen using β5 as bait, but did not find any candidates for another adaptin"].
   ζ was found by proteomics, not by two-hybrid.
 
 ## 3. Function
@@ -167,27 +167,27 @@ here: ComplexPortal also lists CPX-13475 "CDC123:AP5B1" and CPX-19795, both putt
 **Endosome-to-Golgi retrieval.** The AP5B1-specific evidence is the knockdown phenotype. β5
 siRNA phenocopies μ5 siRNA: the cation-independent mannose 6-phosphate receptor and the
 retromer subunit Vps26 accumulate in enlarged perinuclear puncta —
-[PMID:22022230 "Double labelling for the CIMPR and the retromer subunit Vps26 in control cells (a), cells depleted of C14orf108 (b), and cells depleted of DKFZp761E198 (c)."],
-[PMID:22022230 "The finding that the DKFZp761E198 knockdown phenocopies the C14orf108 knockdown provides further evidence not only that the knockdown phenotypes are specific, but also that the interaction between C14orf108 and DKFZp761E198 is physiologically relevant."],
+[source: PMID:22022230 "Double labelling for the CIMPR and the retromer subunit Vps26 in control cells (a), cells depleted of C14orf108 (b), and cells depleted of DKFZp761E198 (c)."],
+[source: PMID:22022230 "The finding that the DKFZp761E198 knockdown phenocopies the C14orf108 knockdown provides further evidence not only that the knockdown phenotypes are specific, but also that the interaction between C14orf108 and DKFZp761E198 is physiologically relevant."],
 and at the complex level
-[PMID:22022230 "Knocking down AP-5 subunits interferes with the trafficking of the cation-independent mannose 6-phosphate receptor and causes the cell to form swollen endosomal structures with emanating tubules."].
+[source: PMID:22022230 "Knocking down AP-5 subunits interferes with the trafficking of the cation-independent mannose 6-phosphate receptor and causes the cell to form swollen endosomal structures with emanating tubules."].
 The direction of the defect was not resolved in 2011 and the 2011 GO annotation reflects that
 (GO:0016197 endosomal transport, IMP). It was resolved in 2018 by CRISPR knockout of AP5Z1
 plus spatial proteomics:
-[PMID:29381698 "Immunolocalisation showed that loss of AP-5 led to impaired retrieval of the cation-independent mannose 6-phosphate receptor (CIMPR), GOLIM4, and GOLM1 from endosomes back to the Golgi region."],
-[PMID:29381698 "Together, our findings suggest that AP-5 functions in a novel sorting step out of late endosomes, acting as a backup pathway for retromer."].
+[source: PMID:29381698 "Immunolocalisation showed that loss of AP-5 led to impaired retrieval of the cation-independent mannose 6-phosphate receptor (CIMPR), GOLIM4, and GOLM1 from endosomes back to the Golgi region."],
+[source: PMID:29381698 "Together, our findings suggest that AP-5 functions in a novel sorting step out of late endosomes, acting as a backup pathway for retromer."].
 Six knockdowns (four AP-5 subunits plus SPG11 and SPG15) give the same CIMPR phenotype:
-[PMID:23825025 "Knockdowns of SPG11 or SPG15 phenocopy knockdowns of AP-5 subunits: all six knockdowns cause the cation-independent mannose 6-phosphate receptor to become trapped in clusters of early endosomes."].
+[source: PMID:23825025 "Knockdowns of SPG11 or SPG15 phenocopy knockdowns of AP-5 subunits: all six knockdowns cause the cation-independent mannose 6-phosphate receptor to become trapped in clusters of early endosomes."].
 Together this is why `GO:0016197 endosomal transport` (IMP) should become
 `GO:0042147 retrograde transport, endosome to Golgi` — a descendant of GO:0016197 (verified
 via the QuickGO ancestors endpoint), so this is a refinement, not a change of claim.
 
 **The cargo question is open, and the field says so.** AP-5's own cargo-binding activity has
 never been demonstrated:
-[PMID:29381698 "The AP-5 adaptor protein complex is presumed to function in membrane traffic, but so far nothing is known about its pathway or its cargo."],
+[source: PMID:29381698 "The AP-5 adaptor protein complex is presumed to function in membrane traffic, but so far nothing is known about its pathway or its cargo."],
 and even after identifying the pathway the cargo link is a proposal routed through a partner
 subunit, not through AP-5:
-[PMID:29381698 "we propose that sortilin may act as a link between Golgi proteins and the AP-5/SPG11/SPG15 complex"].
+[source: PMID:29381698 "we propose that sortilin may act as a link between Golgi proteins and the AP-5/SPG11/SPG15 complex"].
 This is why I did **not** add `GO:0140312 cargo adaptor activity` as a NEW row or as
 `contributes_to_molecular_function`: its definition requires bridging membrane, cargo receptor
 and deformation machinery, and the cargo-receptor half of that has not been shown for AP-5.
@@ -195,13 +195,13 @@ It is recorded as an MF knowledge gap instead.
 
 **Recruitment.** Coincidence detection of PI3P and Rag GTPases, with PI3P read by the SPG15
 FYVE domain, so the membrane-binding determinant is on a partner rather than on β5:
-[PMID:33464297 "recruitment of AP-5/SPG11/SPG15 is enhanced in starved cells and occurs by coincidence detection, requiring both phosphatidylinositol 3-phosphate (PI3P) and Rag GTPases"],
-[PMID:33464297 "GDP-locked RagC promotes recruitment of AP-5/SPG11/SPG15, while GTP-locked RagA prevents its recruitment."]
+[source: PMID:33464297 "recruitment of AP-5/SPG11/SPG15 is enhanced in starved cells and occurs by coincidence detection, requiring both phosphatidylinositol 3-phosphate (PI3P) and Rag GTPases"],
+[source: PMID:33464297 "GDP-locked RagC promotes recruitment of AP-5/SPG11/SPG15, while GTP-locked RagA prevents its recruitment."]
 
 **Membrane remodelling and lysosome reformation.** The 2025 structural work adds an in vitro
 activity for the assembled hexamer:
-[PMID:40175557 "Our findings reveal that the AP5-SPG11-SPG15 complex can bind PI3P molecules, sense membrane curvature and drive membrane remodeling in vitro."],
-[PMID:40175557 "These studies provide insights into the structure and function of the spastic paraplegia AP5-SPG11-SPG15 complex, which is essential for the initiation of autolysosome tubulation."].
+[source: PMID:40175557 "Our findings reveal that the AP5-SPG11-SPG15 complex can bind PI3P molecules, sense membrane curvature and drive membrane remodeling in vitro."],
+[source: PMID:40175557 "These studies provide insights into the structure and function of the spastic paraplegia AP5-SPG11-SPG15 complex, which is essential for the initiation of autolysosome tubulation."].
 Note: that paper's cache entry is abstract-only (`full_text_available: false`), so I have not
 been able to see which subunit contributes the curvature-sensing surface — and the abstract
 also says the authors solved SPG11-SPG15 on its own, so I cannot even establish that AP-5 is
@@ -212,43 +212,43 @@ exactly what the accompanying knowledge gap declares undetermined, and would hav
 to GO:0044599, the tetramer, when the measurement was on the hexamer. The gap is the honest
 record; the slot is left empty.
 The loss-of-function counterpart is a storage phenotype:
-[PMID:26085577 "Loss of AP-5 results in accumulation of aberrant endolysosomes: defining a new type of lysosomal storage disease."]
+"Loss of AP-5 results in accumulation of aberrant endolysosomes: defining a new type of lysosomal storage disease." (PMID:26085577)
 
 **Localisation.** Three independent lines, spanning 18 years:
 - Placental lysosomal-membrane proteomics found it before anyone knew what it was —
-  [PMID:17897319 "In membranes purified from placental lysosomes, we identified 58 proteins, known to reside at least partially in the lysosomal membrane."],
-  [PMID:17897319 "Among these, 12 novel proteins of unknown functions were found."].
+  [source: PMID:17897319 "In membranes purified from placental lysosomes, we identified 58 proteins, known to reside at least partially in the lysosomal membrane."],
+  [source: PMID:17897319 "Among these, 12 novel proteins of unknown functions were found."].
 - The complex colocalises on a late endosomal/lysosomal compartment —
-  [PMID:23825025 "In addition, AP-5, SPG11, and SPG15 colocalize on a late endosomal/lysosomal compartment."];
+  [source: PMID:23825025 "In addition, AP-5, SPG11, and SPG15 colocalize on a late endosomal/lysosomal compartment."];
   in 2011 the compartment was identified through μ5, because tagged β5 could not be localised —
-  [PMID:22022230 "substantial colocalisation can be seen between tagged C14orf108 and LAMP1, a protein associated with late endosomes and lysosomes"].
+  [source: PMID:22022230 "substantial colocalisation can be seen between tagged C14orf108 and LAMP1, a protein associated with late endosomes and lysosomes"].
 - **AP5B1 protein itself** was finally imaged in 2025, in human RPE, with an anti-AP5B1
-  antibody — [PMID:40081374 "Immunofluorescence imaging of those sections confirmed the punctate staining patterns of AP5Z1, AP5M1, and AP5B1, revealing their strongest co-localization with Rab7, a marker of late endosomes, and partial overlap with TGN46-positive Golgi-derived vesicles"].
+  antibody — [source: PMID:40081374 "Immunofluorescence imaging of those sections confirmed the punctate staining patterns of AP5Z1, AP5M1, and AP5B1, revealing their strongest co-localization with Rab7, a marker of late endosomes, and partial overlap with TGN46-positive Golgi-derived vesicles"].
   This is the first direct, subunit-specific localisation of AP5B1 and it agrees with the
   complex-level NAS annotations from ComplexPortal.
 
 **Human genetics.** AP5B1 is a macular dystrophy gene, established in 2025-2026 across three
 independent cohorts. This is *new since the GOA snapshot* and none of it is annotated:
-[PMID:40081374 "New WES, new WGS screening, or a reanalysis of previous sequencing data by using a customized analytical pipeline led to the identification of assortments of bi-allelic variants in AP5Z1 (14 families), AP5M1 (three families), and AP5B1 (two families)"],
-[PMID:41830174 "Five unrelated patients from Europe and Iran were identified with a distinctive macular degeneration associated with bi-allelic variants in AP5Z1 (HGNC: 22197) and AP5B1 (HGNC: 25104), subunits of the vesicular fifth adaptor protein (AP-5) complex."],
-[PMID:42568187 "Here, we describe 22 affected individuals from 20 families with AP5B1-associated IRD, all carrying the recurrent missense variant c.2354T>C"].
+[source: PMID:40081374 "New WES, new WGS screening, or a reanalysis of previous sequencing data by using a customized analytical pipeline led to the identification of assortments of bi-allelic variants in AP5Z1 (14 families), AP5M1 (three families), and AP5B1 (two families)"],
+[source: PMID:41830174 "Five unrelated patients from Europe and Iran were identified with a distinctive macular degeneration associated with bi-allelic variants in AP5Z1 (HGNC: 22197) and AP5B1 (HGNC: 25104), subunits of the vesicular fifth adaptor protein (AP-5) complex."],
+[source: PMID:42568187 "Here, we describe 22 affected individuals from 20 families with AP5B1-associated IRD, all carrying the recurrent missense variant c.2354T>C"].
 The AP5B1 alleles in the 2025 cohort are truncating —
-[PMID:40081374 "they all remove more than two-thirds of the protein's full sequence and are therefore extremely likely to represent full LoF alleles"] —
+[source: PMID:40081374 "they all remove more than two-thirds of the protein's full sequence and are therefore extremely likely to represent full LoF alleles"] —
 and p.Leu785Pro is a founder allele —
-[PMID:42568187 "These findings further support AP5B1 as a cause of macular dystrophy, identify p.Leu785Pro as a relatively frequent pathogenic allele in individuals of European and Ashkenazi Jewish ancestry"].
+[source: PMID:42568187 "These findings further support AP5B1 as a cause of macular dystrophy, identify p.Leu785Pro as a relatively frequent pathogenic allele in individuals of European and Ashkenazi Jewish ancestry"].
 Note that Leu785 falls inside PF21590 (781-873), the C-terminal appendage domain, per the
 bioinformatics run. Unlike AP5Z1 (spastic paraplegia SPG48), AP5B1 has not been reported as an
 HSP gene; the phenotype reported for AP5B1 is retinal.
 
 **A measured negative.** The paper that discovered AP5Z1 came out of a DNA-repair RNAi screen,
 and three of the five complex members scored in it — but β5 did not:
-[PMID:20613862 "Knockdown of SPG11 and DKFZp761E198, however, did no have an effect on the percentage of GFP positive cells"]
+[source: PMID:20613862 "Knockdown of SPG11 and DKFZp761E198, however, did no have an effect on the percentage of GFP positive cells"]
 (the "did no have" typo is in the source and is reproduced verbatim). There is no DNA-repair
 annotation on AP5B1 in GOA, so there is nothing to remove; recorded so that a future reviewer
 reading the title of PMID:20613862 does not add one.
 
 **Not annotated, and deliberately so.** HIV-2 Gag particle release depends on AP-5 while
-HIV-1's does not — [PMID:27392064 "HIV-2 particle release was dependent on the adaptor protein complex AP-3 and the newly identified AP-5 complex, but much less so on AP-1."] —
+HIV-1's does not — [source: PMID:27392064 "HIV-2 particle release was dependent on the adaptor protein complex AP-3 and the newly identified AP-5 complex, but much less so on AP-1."] —
 but the siRNA used there targets AP5M1 ("AP-5μ ON-TARGETplus AP5M1 J-015523-09"), not AP5B1,
 and viral hijacking of a trafficking route is not a function of the host gene. No row.
 
@@ -276,8 +276,8 @@ receives. That is not circular and the short donor list is not weak. What the IB
 the IDA/IMP is a phylogenetic statement: the curator judged this function to be ancestral to
 the whole eukaryotic AP5B1 clade rather than lineage-specific — a judgement that the
 comparative genomics in the same paper supports
-([PMID:22022230 "AP-5 subunits can be found in all five eukaryotic supergroups, but they have been co-ordinately lost in many organisms."],
-[PMID:22022230 "Thus, AP-5 is an evolutionarily ancient complex, which is involved in endosomal sorting, and which has links with hereditary spastic paraplegia."]).
+([source: PMID:22022230 "AP-5 subunits can be found in all five eukaryotic supergroups, but they have been co-ordinately lost in many organisms."],
+[source: PMID:22022230 "Thus, AP-5 is an evolutionarily ancient complex, which is involved in endosomal sorting, and which has links with hereditary spastic paraplegia."]).
 `root_cause: NO_FAILURE_CORE` for both, `source_status: SUPPORTS_TRANSFER` for both entries.
 Human AP5B1 is trivially inside the inheriting clade (it *is* the seed), there is no IRD/IKR
 anywhere in the family, and the family index shows the four other reviewed members are all
@@ -321,8 +321,8 @@ annotations):
 | PMID:23825025 (Hirst 2013) | 8 | 4 |
 
 The two proteome-scale screens are what they look like: 937- and 2,196-entity projections
-([PMID:25416956 "While currently available information is highly biased and only covers a relatively small portion of the proteome, our systematic map appears strikingly more homogeneous"],
-[PMID:33961781 "Through affinity-purification mass spectrometry, we have created two proteome-scale, cell-line-specific interaction networks."]).
+([source: PMID:25416956 "While currently available information is highly biased and only covers a relatively small portion of the proteome, our systematic map appears strikingly more homogeneous"],
+[source: PMID:33961781 "Through affinity-purification mass spectrometry, we have created two proteome-scale, cell-line-specific interaction networks."]).
 CAMK2B and NIF3L1 come only from those two and have no functional follow-up anywhere in the
 AP-5 literature, so both go to `MARK_AS_OVER_ANNOTATED`. Note the trap: CAMK2B appears in both
 screens and the UniProt IntAct block reads

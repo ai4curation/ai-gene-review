@@ -2,7 +2,7 @@
 
 ## Identity
 - DnaJ homolog subfamily C member 5; cysteine string protein alpha (CSPalpha/CSP); CLN4.
-- 198 aa. J domain (aa 13-82) [file:human/DNAJC5/DNAJC5-uniprot.txt "DOMAIN 13..82 /note=\"J\""].
+- 198 aa. J domain (aa 13-82) [source: file:human/DNAJC5/DNAJC5-uniprot.txt "DOMAIN 13..82 /note= ... J"].
 - Cysteine-string domain (aa ~113-136), heavily palmitoylated, mediates membrane attachment [uniprot PTM "Palmitoylated... Palmitoylation occurs probably in the cysteine-rich domain and regulates DNAJC5 membrane attachment"].
 
 ## Function (UniProt FUNCTION, By similarity)

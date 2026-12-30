@@ -27,8 +27,7 @@ Checked directly in `HNRNPA2B1-goa.tsv`:
 
 No 2025-26 paper independently re-tests the DNA-sensor claim. What exists builds on it rather than
 testing it: PMID:41134667 (Cell Rep 2025, U1 snRNA promotes hnRNPA2B1 dimerisation —
-[PMID:41134667 "U1 interacts with the nuclear DNA sensor hnRNPA2B1 to facilitate its dimerization,
-nucleocytoplasmic translocation, and downstream TBK1-IRF3 signaling activation"]) and PMID:40689679
+[source: PMID:41134667 "U1 interacts with the nuclear DNA sensor hnRNPA2B1 to facilitate its dimerization, nucleocytoplasmic translocation, and downstream TBK1-IRF3 signaling activation"]) and PMID:40689679
 (mBio 2025, mtDNA sensing during SFTSV infection). Both assume the role. The 2019 paper is not
 retracted and carries no notice in its PubMed record; I have marked its `reference_review.correctness`
 as `UNVERIFIED` rather than `VERIFIED`, because I could confirm the identifier and title but not an
@@ -41,25 +40,19 @@ independent replication of the central claim.
 Verified on PubMed; DOI 10.1080/15476286.2026.2627781; full text cached. MD simulation plus
 microscale thermophoresis, using the RRM1-RRM2 fusion construct from Wu et al.
 
-[PMID:41662154 "the binding affinity is nearly identical and slightly less favourable to the
-unmodified sequence"] and, on the mechanism,
-[PMID:41662154 "This can be attributed to the strong interactions conferred by AGG and UAG motifs
-rather than adenine or m6A in the GGACU motif"], with the bottom line
-[PMID:41662154 "Our study suggests that HNRNPA2B1 is not a (selective) reader but has high affinity
-for m6A in a sequence-dependent manner."] In the discussion:
-[PMID:41662154 "either adenine or m6A at the fifth position, irrespective of their conformations with
-respect to the protein, do not contribute much to the binding"]. The experimental leg:
-[PMID:41662154 "bind with nearly equal affinity to the RRM domains of HNRNPA2B1"] (~10 nM difference,
+[source: PMID:41662154 "the binding affinity is nearly identical and slightly less favourable to the unmodified sequence"] and, on the mechanism,
+[source: PMID:41662154 "This can be attributed to the strong interactions conferred by AGG and UAG motifs rather than adenine or m6A in the GGACU motif"], with the bottom line
+[source: PMID:41662154 "Our study suggests that HNRNPA2B1 is not a (selective) reader but has high affinity for m6A in a sequence-dependent manner."] In the discussion:
+[source: PMID:41662154 "either adenine or m6A at the fifth position, irrespective of their conformations with respect to the protein, do not contribute much to the binding"]. The experimental leg:
+[source: PMID:41662154 "bind with nearly equal affinity to the RRM domains of HNRNPA2B1"] (~10 nM difference,
 < 0.1 kcal/mol, the methylated one slightly worse).
 
 ### This is not a lone 2026 paper
 
 Following its reference [5] led to Wu et al., *Nat Commun* 9:420 (2018), PMID:29379020, verified —
 crystal structures of the tandem RRMs on several RNA substrates:
-[PMID:29379020 "elucidating specific recognitions of AGG and UAG motifs by RRM1 and RRM2 domains,
-respectively"] and the explicit conclusion
-[PMID:29379020 "our studies in combination with bioinformatic analysis suggest that hnRNP A2/B1 may
-mediate effects of m6A through a"] ... [PMID:29379020 "instead of acting as a direct"] "reader" of m6A
+[source: PMID:29379020 "elucidating specific recognitions of AGG and UAG motifs by RRM1 and RRM2 domains, respectively"] and the explicit conclusion
+[source: PMID:29379020 "our studies in combination with bioinformatic analysis suggest that hnRNP A2/B1 may mediate effects of m6A through a"] ... [source: PMID:29379020 "instead of acting as a direct"] "reader" of m6A
 modification (the quoted words in the original are typeset with curly quotes around "m6A switch" and
 "reader", so the verbatim span is broken around them).
 
@@ -68,9 +61,8 @@ Two independent methods, eight years apart, reach the same conclusion.
 ### What the original annotation rests on
 
 PMID:26321680 (Alarcón et al., Cell 2015, verified) is the IDA:
-[PMID:26321680 "We find that the RNA-binding protein HNRNPA2B1 binds m(6)A-bearing RNAs in vivo and in
-vitro and its biochemical footprint matches the m(6)A consensus motif."] and
-[PMID:26321680 "We propose HNRNPA2B1 to be a nuclear reader of the m(6)A mark"].
+[source: PMID:26321680 "We find that the RNA-binding protein HNRNPA2B1 binds m(6)A-bearing RNAs in vivo and in vitro and its biochemical footprint matches the m(6)A consensus motif."] and
+[source: PMID:26321680 "We propose HNRNPA2B1 to be a nuclear reader of the m(6)A mark"].
 
 Note the logic: the CLIP footprint *matching* the m6A consensus is the evidence for reading. But the
 METTL3 consensus GGAC overlaps the AGG/UAG motifs HNRNPA2B1 prefers on sequence grounds alone, so the
@@ -99,22 +91,17 @@ separating the MF from the BP.
   no signal peptide; an abundant phase-separating RBP in a membrane fraction is a preparation artefact.
 - `GO:0032392 DNA geometric change` (ISS) → **MARK_AS_OVER_ANNOTATED**. The term asserts an induced
   change in twist or writhe of duplex DNA. What was observed is that hnRNP A2 binds ssDNA and protects
-  the telomeric repeat from nuclease: [PMID:15659580 "hnRNP A2 protected the telomeric repeat sequence,
-  but not the complementary sequence, against DNase digestion"]. Binding is not a topological activity.
+  the telomeric repeat from nuclease: [source: PMID:15659580 "hnRNP A2 protected the telomeric repeat sequence, but not the complementary sequence, against DNase digestion"]. Binding is not a topological activity.
 - The telomere cluster (`GO:0043047`, `GO:0098505`, `GO:0000781`, `GO:1904358`, `GO:0070182`) →
   **KEEP_AS_NON_CORE**. Real, and mechanistically coherent — the ssDNA telomere repeat matches the same
-  consensus as the A2RE RNA element [PMID:15659580 "Both the hnRNP A2-binding cis-acting element for
-  the cytoplasmic RNA trafficking element, A2RE, and the ssDNA telomere repeat match a consensus
-  sequence for binding to a second sequence-specific site identified by mutational analysis."] — but
+  consensus as the A2RE RNA element [source: PMID:15659580 "Both the hnRNP A2-binding cis-acting element for the cytoplasmic RNA trafficking element, A2RE, and the ssDNA telomere repeat match a consensus sequence for binding to a second sequence-specific site identified by mutational analysis."] — but
   demonstrated largely in rat brain protein and peripheral to the hnRNP function.
 - `GO:0070182 DNA polymerase binding` (ISS) is the weakest annotation on the gene; kept rather than
   removed because a curator made the similarity judgment and I did not inspect the source, but
   explicitly excluded from core.
 - Bare `GO:0005515 protein binding` (16 IPI rows) → **MARK_AS_OVER_ANNOTATED**.
 - `GO:0140693 molecular condensate scaffold activity` (IDA, PMID:29358076) → **ACCEPT**, core. The LC
-  domain is the disease-relevant module: [PMID:23455423 "Wild-type hnRNPA2 (the most abundant isoform
-  of hnRNPA2B1) and hnRNPA1 show an intrinsic tendency to assemble into self-seeding fibrils, which is
-  exacerbated by the disease mutations."]
+  domain is the disease-relevant module: [source: PMID:23455423 "Wild-type hnRNPA2 (the most abundant isoform of hnRNPA2B1) and hnRNPA1 show an intrinsic tendency to assemble into self-seeding fibrils, which is exacerbated by the disease mutations."]
 
 ## Core functions asserted
 

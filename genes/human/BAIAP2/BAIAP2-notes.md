@@ -11,25 +11,25 @@ IRSp53 is a curvature-sensitive membrane–actin adaptor. Three modules, three j
   curvature. Mattila et al. mapped the PI(4,5)P2-binding site and showed its geometry is
   inverted relative to classical BAR domains, so the domain binds the *interior* of a
   tubule
-  [PMID:17371834 "because of a difference in the geometry of the PI(4,5)P(2)-binding site, IMDs"].
+  [source: PMID:17371834 "because of a difference in the geometry of the PI(4,5)P(2)-binding site, IMDs"].
   That single structural fact explains why I-BAR proteins make protrusions where BAR
   proteins make invaginations. The same domain binds and bundles F-actin
-  [PMID:14752106 "The IMD alone, derived from either IRSp53 or MIM, induced filopodia in HeLa cells and the formation of tightly packed parallel F-actin bundles in vitro"].
+  [source: PMID:14752106 "The IMD alone, derived from either IRSp53 or MIM, induced filopodia in HeLa cells and the formation of tightly packed parallel F-actin bundles in vitro"].
 - **Central partial-CRIB / proline-rich region** — receives activated Cdc42 and Rac1
-  [PMID:11130076 "Activated Rac binds to the amino terminus of IRSp53"]. It also carries
+  [source: PMID:11130076 "Activated Rac binds to the amino terminus of IRSp53"]. It also carries
   the phosphorylation sites through which 14-3-3 holds the protein autoinhibited.
 - **C-terminal SH3** — recruits the effectors that actually polymerize and bundle actin:
   WAVE2, N-WASP, Eps8, Mena/VASP
-  [PMID:11696321 "Cdc42 induces filopodia by promoting the formation of an IRSp53:Mena complex."].
+  "Cdc42 induces filopodia by promoting the formation of an IRSp53:Mena complex." (PMID:11696321).
 
 In neurons the same adaptor logic operates postsynaptically, via PSD-95/PSD-93 and the
 Shank family
-[PMID:15673667 "(IRSp53), which is highly expressed in the postsynaptic density (PSD), is known"].
+[source: PMID:15673667 "(IRSp53), which is highly expressed in the postsynaptic density (PSD), is known"].
 
 A point worth carrying forward, because it cuts against the obvious reading of the
 bundling annotations: Mattila et al. found the filopodia-forming activity of the IMD to
 depend on membrane deformation *rather than* on F-actin bundling or GTPase binding
-[PMID:17371834 "that the membrane-deforming activity of IMDs, instead of the previously proposed"].
+[source: PMID:17371834 "that the membrane-deforming activity of IMDs, instead of the previously proposed"].
 Actin binding is a real property of the domain but not the mechanism by which protrusions
 are built, and `core_functions` orders the four entries accordingly.
 
@@ -115,7 +115,7 @@ both are SynGO IDAs.
 
 `GO:0005874 microtubule` is the one where the verdict survives in spirit but the reasoning
 did not: it is a genuine rat immunogold EM observation
-[PMID:24639075 "and large dendritic shafts, where it was typically associated with microtubules"],
+[source: PMID:24639075 "and large dendritic shafts, where it was typically associated with microtubules"],
 not an ortholog artefact — but proximity is not function, so it is non-core rather than
 dismissed.
 
@@ -158,7 +158,7 @@ carries `GO:0051017` and `GO:0051764` as processes but had **no actin-binding mo
 function anywhere in GOA**, so the activity producing those processes was unrepresented.
 The evidence is in vitro on purified IMD and purified actin (PMID:14752106), with the
 residues mapped
-[PMID:15635447 "Mutagenesis of conserved basic residues at the extreme ends of the dimer abrogated actin bundling in vitro and filopodia formation in vivo"].
+[source: PMID:15635447 "Mutagenesis of conserved basic residues at the extreme ends of the dimer abrogated actin bundling in vitro and filopodia formation in vivo"].
 Comparator: MTSS1 carries GO:0003779 by IDA (PMID:12570871) and IBA, MTSS2 by IEA and
 IBA, so there is no convention against the family. Their IBA sits on node PTN004481656,
 not BAIAP2's PTN001022094, which is why it has not propagated — the argument here is

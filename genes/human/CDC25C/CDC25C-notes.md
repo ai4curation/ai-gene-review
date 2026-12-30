@@ -10,31 +10,31 @@ Divergent, disordered N-terminal regulatory region carrying the phospho-sites.
 ## Core biochemistry
 Cysteine-dependent dual-specificity phosphatase; removes inhibitory phosphates from CDK1
 (Cdc2) Thr14 and Tyr15, reversing WEE1/PKMYT1 and activating cyclin B–CDK1 at mitotic entry.
-[PMID:8119945 "Human cdc25C protein, a specific tyrosine phosphatase that activates the p34cdc2 protein kinase at mitosis"]
-[PMID:1828290 "We propose that the cdc25+ gene product directly activates the p34cdc2-cyclin B complex"]
+[source: PMID:8119945 "Human cdc25C protein, a specific tyrosine phosphatase that activates the p34cdc2 protein kinase at mitosis"]
+[source: PMID:1828290 "We propose that the cdc25+ gene product directly activates the p34cdc2-cyclin B complex"]
 Physiological preference is CDK1-pThr14/pTyr15–cyclin B; weak/absent on CDK2–cyclin A
 (contrast CDC25A). [falcon §2.2; rudolph2001]
 Human CDC25 rescues a fission-yeast cdc25ts mutant (functional orthology).
-[PMID:2195549 "The human CDC25 gene rescues the defect of a fission yeast temperature-sensitive (ts) cdc25ts mutant that is unable to initiate mitosis"]
+[source: PMID:2195549 "The human CDC25 gene rescues the defect of a fission yeast temperature-sensitive (ts) cdc25ts mutant that is unable to initiate mitosis"]
 
 ## Activation / positive feedback
 Multisite phosphorylation by CDK1 (Thr48, Thr67, Ser122, Thr130, Ser168, Ser214) and PLK1
 converts CDC25C from an interphase-inhibited to a mitotically active state (positive feedback).
 [UniProt PTM; PMID:8119945 "only the phosphorylated form of cdc25 is highly effective in activating G2 cells into premature prophase"]
 PLK1 docks on Cdc25C via its polo-box domain after Thr130 priming phosphorylation.
-[PMID:17307877 "Plk1 recognizes this region of Cdc25C upon Thr-130 phosphorylation"; PMID:19597481 "the interaction between Plk1 PBD and its physiological binding target, phospho-Cdc25C"]
+[source: PMID:17307877 "Plk1 recognizes this region of Cdc25C upon Thr-130 phosphorylation"] [source: PMID:19597481 "the interaction between Plk1 PBD and its physiological binding target, phospho-Cdc25C"]
 PLK3 phosphorylates Ser191 to promote nuclear translocation.
-[PMID:14968113 "polo-like kinase 3 (Plk3) is able to phosphorylate Cdc25C primarily on S191"; "the S191D Cdc25C mutant leads to an enhanced accumulation of Cdc25C in the nucleus"]
+[source: PMID:14968113 "polo-like kinase 3 (Plk3) is able to phosphorylate Cdc25C primarily on S191"] [source: PMID:14968113 "the S191D Cdc25C mutant leads to an enhanced accumulation of Cdc25C in the nucleus"]
 
 ## Inhibitory checkpoint regulation (Ser216 / 14-3-3)
 CHEK1/CHEK2/MARK3(C-TAK1)/MAPK14 phosphorylate Ser216 (interphase, DNA-damage checkpoint),
 creating a 14-3-3 binding site that sequesters CDC25C in the cytoplasm and impedes nuclear import.
-[PMID:9543386 "Serine 216 phosphorylation mediates the binding of 14-3-3 protein to Cdc25C"]
-[PMID:12941695 "Disruption of the Cdc25C-C-TAK1 interaction resulted in reduced 14-3-3-binding site phosphorylation and nuclear accumulation of Cdc25C in interphase cells"]
+[source: PMID:9543386 "Serine 216 phosphorylation mediates the binding of 14-3-3 protein to Cdc25C"]
+[source: PMID:12941695 "Disruption of the Cdc25C-C-TAK1 interaction resulted in reduced 14-3-3-binding site phosphorylation and nuclear accumulation of Cdc25C in interphase cells"]
 Specific isoform contacts: 14-3-3epsilon (F135 pocket) and 14-3-3gamma.
-[PMID:19331823 "Cdc25C function is inhibited by complex formation with two 14-3-3 isoforms, 14-3-3epsilon and 14-3-3gamma"]
+[source: PMID:19331823 "Cdc25C function is inhibited by complex formation with two 14-3-3 isoforms, 14-3-3epsilon and 14-3-3gamma"]
 BRCA1 governs the checkpoint upstream, controlling Cdc25C expression/localization and 14-3-3.
-[PMID:11836499 "the 14-3-3 family of proteins that sequesters phosphorylated Cdc25C and Cdc2/cyclin B kinase in the cytoplasm"]
+[source: PMID:11836499 "the 14-3-3 family of proteins that sequesters phosphorylated Cdc25C and Cdc2/cyclin B kinase in the cytoplasm"]
 
 ## Localization
 UniProt subcellular location: Nucleus. CDC25C is a nucleocytoplasmic shuttling protein,

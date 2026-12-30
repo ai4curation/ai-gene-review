@@ -3,9 +3,9 @@
 UniProt O00418. Alpha-kinase (NOT classical eukaryotic protein-kinase superfamily fold); calcium/calmodulin-dependent.
 
 ## Core function
-- [PMID:9144159 "we report the existence and wide occurrence in eukaryotes of a protein kinase with a completely different structure ... eEF-2 kinase ... do not contain any sequence motifs characteristic of the eukaryotic protein kinase superfamily ... homologous to the catalytic domain of the recently described myosin heavy chain kinase A (MHCK A)"]
+- [source: PMID:9144159 "we report the existence and wide occurrence in eukaryotes of a protein kinase with a completely different structure ... eEF-2 kinase ... do not contain any sequence motifs characteristic of the eukaryotic protein kinase superfamily ... homologous to the catalytic domain of the recently described myosin heavy chain kinase A (MHCK A)"]
 - UniProt FUNCTION: "Threonine kinase that regulates protein synthesis by controlling the rate of peptide chain elongation. Upon activation ... phosphorylates the elongation factor EEF2 at a single site, renders it unable to bind ribosomes and thus inactive. In turn, the rate of protein synthesis is reduced."
-- Catalytic activity: eEF2 + ATP -> eEF2-phosphate + ADP; EC=2.7.11.20 [PMID:11015200, PMID:9144159]. Phosphorylates eEF2 on Thr56 [PMID:23184662 "phosphorylation of eukaryotic elongation factor 2 (eEF2) on threonine 56 (T56) by eEF2 kinase (eEF2K)"].
+- Catalytic activity: eEF2 + ATP -> eEF2-phosphate + ADP; EC=2.7.11.20 [PMID:11015200, PMID:9144159]. Phosphorylates eEF2 on Thr56 [source: PMID:23184662 "phosphorylation of eukaryotic elongation factor 2 (eEF2) on threonine 56 (T56) by eEF2 kinase (eEF2K)"].
 - CaM strictly required [PMID:11015200]. Autophosphorylates (Thr348 major; Thr-348/Thr-56? autophos at multiple residues).
 
 So core MF: elongation factor-2 kinase activity (GO:0004686). Core BP: negative regulation of translational elongation.

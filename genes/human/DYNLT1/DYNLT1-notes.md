@@ -17,31 +17,31 @@
 ## Dynein light chain
 
 - Recombinant human dynein-1 reconstitution includes DYNLT1
-  [PMID:24986880 "We co-expressed genes for all six dynein subunits—DYNC1H1 (DHC), DYNC1I2 (DIC), DYNC1LI2 (DLIC), DYNLT1 (Tctex), DYNLRB1 (Robl) and DYNLL1 (LC8)—from a single baculovirus in Sf9 cells."].
+  [source: PMID:24986880 "We co-expressed genes for all six dynein subunits—DYNC1H1 (DHC), DYNC1I2 (DIC), DYNC1LI2 (DLIC), DYNLT1 (Tctex), DYNLRB1 (Robl) and DYNLL1 (LC8)—from a single baculovirus in Sf9 cells."].
 - Homo/heterodimers; homodimers bind all intermediate chains
-  [PMID:17965411 "Yeast two-hybrid and co-immunoprecipitation assays demonstrate that both members of the DYNLT family are capable of forming homodimers and heterodimers."];
-  [PMID:17965411 "In addition, both homodimers of the DYNLT family bind all six intermediate chain isoforms."];
-  DYNLT associates exclusively with dynein [PMID:17965411 "The DYNLT light chains, but not DYNLL light chains, associate exclusively with the dynein complex."].
-- Dynein-2: co-isolates with WDR34 [PMID:25205765 "Here, all known dynein-1 light chain isoforms (LC8-1 and LC8-2, Tctex-1 and Tctex-3, and roadblock-1 and roadblock-2) were identified in association with mGFP–WDR34."];
-  in the dynein-2 structure as TCTEX-TCTEX1D2 dimer [PMID:31451806 "4) to the TCTEX-TCTEX1D2 dimer identified in biochemical studies38."].
-- Cilium length: [PMID:21700358 "We identify the dynein light chain Tctex-1 as a key modulator of cilia length control; depletion of Tctex-1 results in longer cilia"];
-  [PMID:21700358 "Our data show that Tctex-1 is a key regulator of cilia length and most likely functions as part of dynein-2."].
+  [source: PMID:17965411 "Yeast two-hybrid and co-immunoprecipitation assays demonstrate that both members of the DYNLT family are capable of forming homodimers and heterodimers."];
+  [source: PMID:17965411 "In addition, both homodimers of the DYNLT family bind all six intermediate chain isoforms."];
+  DYNLT associates exclusively with dynein [source: PMID:17965411 "The DYNLT light chains, but not DYNLL light chains, associate exclusively with the dynein complex."].
+- Dynein-2: co-isolates with WDR34 [source: PMID:25205765 "Here, all known dynein-1 light chain isoforms (LC8-1 and LC8-2, Tctex-1 and Tctex-3, and roadblock-1 and roadblock-2) were identified in association with mGFP–WDR34."];
+  in the dynein-2 structure as TCTEX-TCTEX1D2 dimer [source: PMID:31451806 "4) to the TCTEX-TCTEX1D2 dimer identified in biochemical studies38."].
+- Cilium length: [source: PMID:21700358 "We identify the dynein light chain Tctex-1 as a key modulator of cilia length control; depletion of Tctex-1 results in longer cilia"];
+  [source: PMID:21700358 "Our data show that Tctex-1 is a key regulator of cilia length and most likely functions as part of dynein-2."].
 
 ## Dynein-independent functions
 
 - Gbetagamma effector, neurite outgrowth
-  [PMID:17491591 "Tctex-1, a light-chain component of the cytoplasmic dynein motor complex, can function independently of dynein to regulate multiple steps in neuronal development."];
-  [PMID:17491591 "Furthermore, Gbeta competes with the dynein intermediate chain for binding to Tctex-1, regulating assembly of Tctex-1 into the dynein motor complex."].
-- Rab3D binding in osteoclasts [PMID:21262767 "We demonstrate that Tctex-1 binds specifically to Rab3D in a GTP-dependent manner and co-occupies Rab3D-bearing vesicles in bone-resorbing osteoclasts."].
+  [source: PMID:17491591 "Tctex-1, a light-chain component of the cytoplasmic dynein motor complex, can function independently of dynein to regulate multiple steps in neuronal development."];
+  [source: PMID:17491591 "Furthermore, Gbeta competes with the dynein intermediate chain for binding to Tctex-1, regulating assembly of Tctex-1 into the dynein motor complex."].
+- Rab3D binding in osteoclasts [source: PMID:21262767 "We demonstrate that Tctex-1 binds specifically to Rab3D in a GTP-dependent manner and co-occupies Rab3D-bearing vesicles in bone-resorbing osteoclasts."].
 - Viral Gag targeting (M-PMV) [PMID:18647839].
 
 ## Ciliary resorption (module role)
 
-- [PMID:21394082 "We show that Tctex-1 phosphorylated at Thr 94 is recruited to ciliary transition zones before S-phase entry and has a pivotal role in both ciliary disassembly and cell cycle progression."]
-- [PMID:21394082 "Exogenously adding a phospho-mimic Tctex-1(T94E) mutant accelerates cilium disassembly and S-phase entry."]
-- Mechanism involves actin dynamics [PMID:21394082 "Mechanistic studies show the involvement of actin dynamics in Tctex-1-regulated cilium resorption."].
+- [source: PMID:21394082 "We show that Tctex-1 phosphorylated at Thr 94 is recruited to ciliary transition zones before S-phase entry and has a pivotal role in both ciliary disassembly and cell cycle progression."]
+- [source: PMID:21394082 "Exogenously adding a phospho-mimic Tctex-1(T94E) mutant accelerates cilium disassembly and S-phase entry."]
+- Mechanism involves actin dynamics [source: PMID:21394082 "Mechanistic studies show the involvement of actin dynamics in Tctex-1-regulated cilium resorption."].
 - Upstream: IGF-1R -> AGS3-regulated Gbetagamma -> recruits pT94-Tctex-1 to the transition zone
-  [PMID:23954591 "At the base of the cilium, phosphorylated IGF-1R activates an AGS3-regulated Gβγ signaling pathway that subsequently recruits phospho(T94)Tctex-1 to the transition zone."].
+  [source: PMID:23954591 "At the base of the cilium, phosphorylated IGF-1R activates an AGS3-regulated Gβγ signaling pathway that subsequently recruits phospho(T94)Tctex-1 to the transition zone."].
 - Note the apparent paradox: Tctex-1 depletion lengthens cilia [PMID:21700358], consistent with
   both a dynein-2 role in length control and the resorption role. The two papers use different
   readouts (steady-state length vs. serum-induced resorption).
@@ -52,9 +52,9 @@
 
 ## Mechanism of resorption (Saito et al. 2017; from deep research, verified in cached full text)
 
-- [PMID:28607034 "Tctex-1, originally identified as a cytoplasmic dynein light chain, has a dynein-independent role in ciliary resorption upon phosphorylation at Thr94."]
-- [PMID:28607034 "Phospho(T94)Tctex-1 is required for Cdc42 activation before the onset of ciliary resorption."]
-- [PMID:28607034 "our results support a model in which phospho(T94)Tctex-1-regulated actin polymerization and periciliary endocytosis play an active role in orchestrating the initial phase of ciliary resorption."]
+- [source: PMID:28607034 "Tctex-1, originally identified as a cytoplasmic dynein light chain, has a dynein-independent role in ciliary resorption upon phosphorylation at Thr94."]
+- [source: PMID:28607034 "Phospho(T94)Tctex-1 is required for Cdc42 activation before the onset of ciliary resorption."]
+- [source: PMID:28607034 "our results support a model in which phospho(T94)Tctex-1-regulated actin polymerization and periciliary endocytosis play an active role in orchestrating the initial phase of ciliary resorption."]
 - Deep research also reports the purified DYNLT1-DYNLT2B heterodimer (SEC-MALS 28.1 kDa, 2 Å
   crystal structure; Mukhopadhyay et al. 2024, not cached here), plus OX1R and KIM-1 interactions
   (not curated: no GOA rows, cell-model evidence).

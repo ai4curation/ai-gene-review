@@ -10,7 +10,7 @@ palmitoyl-CoA and precedes N-acylation by the ceramide synthases (CERS).
 - EC 1.1.1.102; RHEA:22640; the physiological direction is reduction (right-to-left in the UniProt
   Rhea reaction `sphinganine + NADP(+) = 3-oxosphinganine + NADPH + H(+)`).
 - The only KDS reductase in mammals; silencing directly reduces cellular reductase activity
-  [PMID:19141869 "FVT1 is the principal 3-ketosphinganine reductase in mammalian cells"].
+  [source: PMID:19141869 "FVT1 is the principal 3-ketosphinganine reductase in mammalian cells"].
 - Human FVT-1 rescues TSC10-null yeast and purified recombinant hFVT-1 has NADPH-dependent KDS
   reductase activity in vitro [PMID:15328338].
 

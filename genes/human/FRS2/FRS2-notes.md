@@ -7,34 +7,15 @@
   PTHR21258:SF40 (DOK-related docking proteins).
 
 ## Core biology (with provenance)
-- Discovery as lipid-anchored docking protein: [PMID:9182757 "FRS2 functions as a lipid-anchored docking
-  protein that targets signaling molecules to the plasma membrane in response to FGF stimulation to link
-  receptor activation with the MAPK and other signaling pathways essential for cell growth and
-  differentiation"]; myristoylation needed [PMID:9182757 "We find that FRS2 is myristylated and that this
-  modification is essential for membrane localization, tyrosine phosphorylation, Grb2/Sos recruitment, and
-  MAPK activation"].
-- Direct PTB-domain binding to FGFR1 juxtamembrane (non-pY motif): [PMID:9660748 "we show that FRS2/SNT-1
-  and a newly isolated SNT-2 protein directly bind to FGF receptor-1 (FGFR-1)"]; constitutive for FGFR1 but
-  activation-dependent for TrkA [PMID:10629055 "While FGFR1 interacts with FRS2 constitutively, independent
-  of ligand stimulation and tyrosine phosphorylation, NGF receptor (TrkA) binding to FRS2 is strongly
-  dependent on receptor activation"]; NMR structural basis [PMID:11090629 "The SNT-1 phosphotyrosine binding
-  (PTB) domain recognizes activated TRKs at a canonical NPXpY motif and, atypically, binds to
-  nonphosphorylated FGFRs in a region lacking tyrosine or asparagine"].
-- Effector recruitment: SHP2 via N-SH2 [PMID:9632781 "we demonstrate that FRS2 forms a complex with the
-  N-terminal SH2 domain of the protein tyrosine phosphatase Shp2 in response to FGF stimulation"]; GRB2
-  direct and indirect [PMID:9632781 "These experiments demonstrate that FRS2 recruits Grb2 molecules both
-  directly and indirectly via complex formation with Shp2"]; PI3K via GRB2-GAB1 [PMID:11353842 "we
-  demonstrate that tyrosine phosphorylation of FRS2alpha leads to Grb2-mediated complex formation with the
-  docking protein Gab1 and its tyrosine phosphorylation, resulting in the recruitment and activation of
-  PI3-kinase"].
-- Other RTKs: TrkA/Trk family (PTB binds NPXpY, competes with SHC) [PMID:10092678 "we demonstrate that the
-  phosphotyrosine binding domain of FRS-2 directly binds the Trk receptors at the same phosphotyrosine
-  residue that binds the signaling adapter Shc"], with functional rescue of NGF differentiation
-  [PMID:10092678]; ALK [PMID:17274988 "Shc and FRS2 adaptors were recruited and phosphorylated following
-  antibody-based ALK activation"]; EGFR in A-431 cells [PMID:12974390]; RET per UniProt "Binds RET (By
+- Discovery as lipid-anchored docking protein: [source: PMID:9182757 "FRS2 functions as a lipid-anchored docking protein that targets signaling molecules to the plasma membrane in response to FGF stimulation to link receptor activation with the MAPK and other signaling pathways essential for cell growth and differentiation"]; myristoylation needed [source: PMID:9182757 "We find that FRS2 is myristylated and that this modification is essential for membrane localization, tyrosine phosphorylation, Grb2/Sos recruitment, and MAPK activation"].
+- Direct PTB-domain binding to FGFR1 juxtamembrane (non-pY motif): [source: PMID:9660748 "we show that FRS2/SNT-1 and a newly isolated SNT-2 protein directly bind to FGF receptor-1 (FGFR-1)"]; constitutive for FGFR1 but
+  activation-dependent for TrkA [source: PMID:10629055 "While FGFR1 interacts with FRS2 constitutively, independent of ligand stimulation and tyrosine phosphorylation, NGF receptor (TrkA) binding to FRS2 is strongly dependent on receptor activation"]; NMR structural basis [source: PMID:11090629 "The SNT-1 phosphotyrosine binding (PTB) domain recognizes activated TRKs at a canonical NPXpY motif and, atypically, binds to nonphosphorylated FGFRs in a region lacking tyrosine or asparagine"].
+- Effector recruitment: SHP2 via N-SH2 [source: PMID:9632781 "we demonstrate that FRS2 forms a complex with the N-terminal SH2 domain of the protein tyrosine phosphatase Shp2 in response to FGF stimulation"]; GRB2
+  direct and indirect [source: PMID:9632781 "These experiments demonstrate that FRS2 recruits Grb2 molecules both directly and indirectly via complex formation with Shp2"]; PI3K via GRB2-GAB1 [source: PMID:11353842 "we demonstrate that tyrosine phosphorylation of FRS2alpha leads to Grb2-mediated complex formation with the docking protein Gab1 and its tyrosine phosphorylation, resulting in the recruitment and activation of PI3-kinase"].
+- Other RTKs: TrkA/Trk family (PTB binds NPXpY, competes with SHC) [source: PMID:10092678 "we demonstrate that the phosphotyrosine binding domain of FRS-2 directly binds the Trk receptors at the same phosphotyrosine residue that binds the signaling adapter Shc"], with functional rescue of NGF differentiation
+  [PMID:10092678]; ALK [source: PMID:17274988 "Shc and FRS2 adaptors were recruited and phosphorylated following antibody-based ALK activation"]; EGFR in A-431 cells [PMID:12974390]; RET per UniProt "Binds RET (By
   similarity)" (not independently verified here - no RET paper cached).
-- Negative feedback: [PMID:12974390 "activated ERK1/2 phosphorylates FRS2 on serine/threonine residues
-  thereby down-regulating its tyrosine phosphorylation"].
+- Negative feedback: [source: PMID:12974390 "activated ERK1/2 phosphorylates FRS2 on serine/threonine residues thereby down-regulating its tyrosine phosphorylation"].
 
 ## Localization
 - Cytoplasmic face of the plasma membrane via myristoylation [PMID:9182757]. Reactome places FRS2 in cytosol

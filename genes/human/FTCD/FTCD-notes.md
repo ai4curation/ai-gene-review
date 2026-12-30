@@ -10,21 +10,21 @@ FTCD is a **bifunctional enzyme** ("Multifunctional enzyme" keyword) that cataly
 the last two steps of L-histidine catabolism, channeling the histidine-derived
 one-carbon (formimino) unit into the folate one-carbon pool.
 
-UniProt names two catalytic activities [file:human/FTCD/FTCD-uniprot.txt "Formimidoyltransferase-cyclodeaminase"]:
+UniProt names two catalytic activities [source: file:human/FTCD/FTCD-uniprot.txt "Formimidoyltransferase-cyclodeaminase"]:
 
 1. **Glutamate formimidoyltransferase** (EC 2.1.2.5), N-terminal domain:
-   [file:human/FTCD/FTCD-uniprot.txt "Reaction=5-formimidoyltetrahydrofolate + L-glutamate = N-formimidoyl-L-"]
+   [source: file:human/FTCD/FTCD-uniprot.txt "Reaction=5-formimidoyltetrahydrofolate + L-glutamate = N-formimidoyl-L-"]
    i.e. transfers the formimino group between N-formimidoyl-L-glutamate and
    tetrahydrofolate. The physiological direction produces L-glutamate +
    5-formimino-THF from N-formimino-L-glutamate + THF. → GO:0030409.
 2. **Formimidoyltetrahydrofolate cyclodeaminase** (EC 4.3.1.4), C-terminal domain:
-   [file:human/FTCD/FTCD-uniprot.txt "Reaction=5-formimidoyltetrahydrofolate + 2 H(+) = (6R)-5,10-"]
+   [source: file:human/FTCD/FTCD-uniprot.txt "Reaction=5-formimidoyltetrahydrofolate + 2 H(+) = (6R)-5,10-"]
    converts 5-formimino-THF to 5,10-methenyl-THF, releasing NH4+. → GO:0030412.
 
-FUNCTION summary: [file:human/FTCD/FTCD-uniprot.txt "Folate-dependent enzyme, that displays both transferase and"]
-[file:human/FTCD/FTCD-uniprot.txt "formiminoglutamate to the folate pool."]
+FUNCTION summary: [source: file:human/FTCD/FTCD-uniprot.txt "Folate-dependent enzyme, that displays both transferase and"]
+[source: file:human/FTCD/FTCD-uniprot.txt "formiminoglutamate to the folate pool."]
 
-PATHWAY: [file:human/FTCD/FTCD-uniprot.txt "Amino-acid degradation; L-histidine degradation into L-"]
+PATHWAY: [source: file:human/FTCD/FTCD-uniprot.txt "Amino-acid degradation; L-histidine degradation into L-"]
 (UniPathway UPA00379/UER00555; Reactome R-HSA-70921 Histidine catabolism, and the
 FTCD reaction R-HSA-70920).
 
@@ -40,14 +40,14 @@ ring-shaped structure") — supports folic-acid (polyglutamate) binding, GO:0005
 
 ## Localization
 
-Primary: **cytosol** — [file:human/FTCD/FTCD-uniprot.txt "Cytoplasm, cytosol"].
+Primary: **cytosol** — [source: file:human/FTCD/FTCD-uniprot.txt "Cytoplasm, cytosol"].
 This is where catalysis occurs (Reactome "Cytosolic formimidoyltransferase-cyclodeaminase (FTCD)").
 Human IDA support: PMID:14697341 reports the antigen "free in the cytosol and
 associated with the Golgi membranes".
 
 Secondary, genuine localizations:
 - **Golgi apparatus / Golgi membrane** — the historical "58K Golgi protein" is FTCD.
-  [file:human/FTCD/FTCD-uniprot.txt "Golgi apparatus"]. Human data: PMID:14697341
+  [source: file:human/FTCD/FTCD-uniprot.txt "Golgi apparatus"]. Human data: PMID:14697341
   "The human formiminotransferase-cyclodeaminase binds reversibly to the Golgi
   membranes". Reversible association, not the catalytic compartment → non-core.
 - **Centrosome / centriole** — [source: file:human/FTCD/FTCD-uniprot.txt "microtubule ... organizing center, centrosome, centriole"] from PubMed:16534631
@@ -60,8 +60,8 @@ Secondary, genuine localizations:
 ## Cytoskeleton / vimentin — treat with caution for human
 
 UniProt FUNCTION (by similarity to mouse O88618):
-[file:human/FTCD/FTCD-uniprot.txt "Binds and promotes bundling of vimentin filaments originating"]
-[file:human/FTCD/FTCD-uniprot.txt "from the Golgi."]
+[source: file:human/FTCD/FTCD-uniprot.txt "Binds and promotes bundling of vimentin filaments originating"]
+[source: file:human/FTCD/FTCD-uniprot.txt "from the Golgi."]
 This underlies the microtubule-binding (GO:0008017), cytoskeleton-organization
 (GO:0007010) annotations, all transferred by ISS/IEA from the rat/mouse ortholog.
 
@@ -79,23 +79,16 @@ core, but retain (do not delete experimental annotations).
 
 **Glutamate formiminotransferase deficiency** (FIGLU-URIA, MIM:229100), autosomal
 recessive; second most common inborn error of folate metabolism.
-[PMID:12815595 "Glutamate formiminotransferase deficiency, an autosomal recessive
-disorder and the second most common inborn error of folate metabolism, is presumed to
-be due to defects in the bifunctional enzyme glutamate formiminotransferase-
-cyclodeaminase (FTCD)"]. Hallmark: urinary FIGLU excretion on histidine loading;
+[source: PMID:12815595 "Glutamate formiminotransferase deficiency, an autosomal recessive disorder and the second most common inborn error of folate metabolism, is presumed to be due to defects in the bifunctional enzyme glutamate formiminotransferase- cyclodeaminase (FTCD)"]. Hallmark: urinary FIGLU excretion on histidine loading;
 severe form has megaloblastic anemia + intellectual disability. Disease variants
 R135C and R299P reduce formiminotransferase activity to 61% and 57% of wild-type
-respectively in porcine-FTCD mutagenesis [PMID:12815595 "the R135C mutation reduced
-formiminotransferase activity to 61% of wild-type, whereas the R299P mutation reduced
-this activity to 57% of wild-type"]. This is the experimental basis of the
+respectively in porcine-FTCD mutagenesis [source: PMID:12815595 "the R135C mutation reduced formiminotransferase activity to 61% of wild-type, whereas the R299P mutation reduced this activity to 57% of wild-type"]. This is the experimental basis of the
 GO:0030409 IDA.
 
 ## Autoantigen note (not a molecular function)
 
 FTCD is the **LC1 autoantigen** in type 2 autoimmune hepatitis
-[PMID:10029623 "This enzyme is a liver-specific antigen recognized by the sera of
-patients with autoimmune hepatitis"; PMID:14697341 "hFTCD is the autoantigen
-recognized by anti-liver cytosol type 1 (LC1) autoantibodies"]. Liver-enriched
+[source: PMID:10029623 "This enzyme is a liver-specific antigen recognized by the sera of patients with autoimmune hepatitis"] [source: PMID:14697341 "hFTCD is the autoantigen recognized by anti-liver cytosol type 1 (LC1) autoantibodies"]. Liver-enriched
 expression (UniProt HPA "Tissue enriched (liver)"). This is a disease/immunology
 observation, not a GO molecular function.
 

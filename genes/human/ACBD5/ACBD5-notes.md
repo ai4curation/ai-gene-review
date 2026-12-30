@@ -21,10 +21,7 @@ their text and the UniProt/GOA snapshots were not manually edited.
 
 Human patient-derived fibroblasts and ACBD5-knockout HeLa cells establish impaired
 VLCFA metabolism. Yagita et al. also used complementation, membrane targeting/domain
-deletions and direct biochemical binding assays [PMID:27899449, *Deficiency of a
-Retinal Dystrophy Protein, Acyl-CoA Binding Domain-containing 5 (ACBD5), Impairs
-Peroxisomal β-Oxidation of Very-long-chain Fatty Acids*, “binds very-long-chain fatty
-acyl-CoAs (VLC-CoAs).”]. The native cache contains the abstract; the primary
+deletions and direct biochemical binding assays [source: PMID:27899449 "binds very-long-chain fatty acyl-CoAs (VLC-CoAs)."] (*Deficiency of a Retinal Dystrophy Protein, Acyl-CoA Binding Domain-containing 5 (ACBD5), Impairs Peroxisomal β-Oxidation of Very-long-chain Fatty Acids*). The native cache contains the abstract; the primary
 [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5241743/) was also inspected.
 Fig. 8 tests C16-CoA binding and C24-CoA competition; the Discussion's C26 wording
 must not replace the actual experimental substrate. The work labels the tested
@@ -40,17 +37,13 @@ being the substrate consumed by the pathway: the protein supplies acyl-CoA-bindi
 capacity on the cytosolic face of the peroxisomal membrane.
 
 The HEK293 complementation study separates this role from tethering
-[PMID:37414147, *Differential roles for ACBD4 and ACBD5 in peroxisome-ER interactions
-and lipid metabolism*, “the tethering function of ACBD5 is not required to restore
-VLCFA processing in an ACBD5 KO HEK293 cell line.”]. This is a system-specific
+[source: PMID:37414147 "the tethering function of ACBD5 is not required to restore VLCFA processing in an ACBD5 KO HEK293 cell line."] (*Differential roles for ACBD4 and ACBD5 in peroxisome-ER interactions and lipid metabolism*). This is a system-specific
 separation of functions, not proof that contacts never influence metabolism.
 
 ### Membrane tether activity
 
 Direct recombinant ACBD5–VAPB binding, FFAT-motif mutants and quantitative
-membrane-contact experiments support physical tethering [PMID:28108524, *ACBD5
-and VAPB mediate membrane associations between peroxisomes and the ER*, “We conclude
-that VAPB and ACBD5 interact directly via the ACBD5 FFAT-like motif”]. The discovery
+membrane-contact experiments support physical tethering [source: PMID:28108524 "We conclude that VAPB and ACBD5 interact directly via the ACBD5 FFAT-like motif"] (*ACBD5 and VAPB mediate membrane associations between peroxisomes and the ER*). The discovery
 and cellular experiments include human HepG2 and COS-7 systems; they are not all
 human-cell experiments. Hua et al. independently establish VAPA/VAPB-mediated
 tethering and associated membrane-growth/lipid-homeostasis effects
@@ -77,9 +70,7 @@ do not directly demonstrate transport or enzymatic lipid transfer by ACBD5.
 ### Pexophagy: preserve the disagreement
 
 Nazarko et al. really tested human ACBD5 in HeLa and Ntera-2 cells, in addition to
-yeast Atg37 [PMID:24535825, *Peroxisomal Atg37 binds Atg30 or palmitoyl-CoA to
-regulate phagophore formation during pexophagy*, “ACBD5 is required for the
-autophagic delivery of peroxisomes to the lysosomes.”]. Fig. 9 and supplementary
+yeast Atg37 [source: PMID:24535825 "ACBD5 is required for the autophagic delivery of peroxisomes to the lysosomes."] (*Peroxisomal Atg37 binds Atg30 or palmitoyl-CoA to regulate phagophore formation during pexophagy*). Fig. 9 and supplementary
 experiments support the tested human depletion phenotype. Their separate human
 peroxisome-localization evidence is retained. The yeast Atg30/Atg11 mechanism is
 not transferred to human ACBD5, and these experiments do not establish ACBD5 as a
@@ -89,9 +80,7 @@ Ferdinandusse et al. report “No effect on pexophagy was found.” [PMID:277994
 The abstract is sufficient for this bounded statement; no detailed assay protocol
 is inferred from it. Barone et al. additionally find that ACBD5 depletion does not
 block induced pexophagy in human hTERT-RPE1 Keima-SKL cells, using MLN4924
-(Fig. 2) or CMPD-39 (Fig. 4) [PMID:36810161, *Segregation of pathways leading to
-pexophagy*, “The increased pexophagy after CMPD-39 is insensitive to BNIP3/NIX or
-ACBD5 depletion”]. Basal versus induced conditions and cell context remain relevant
+(Fig. 2) or CMPD-39 (Fig. 4) [source: PMID:36810161 "The increased pexophagy after CMPD-39 is insensitive to BNIP3/NIX or ACBD5 depletion"] (*Segregation of pathways leading to pexophagy*). Basal versus induced conditions and cell context remain relevant
 differences. Both native pexophagy rows therefore remain UNDECIDED. The narrow original
 observation is preserved separately from the authors' generalized requirement
 interpretation, which carries a DISPUTED assessment linked to the later evidence.

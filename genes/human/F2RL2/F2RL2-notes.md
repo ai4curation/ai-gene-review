@@ -12,7 +12,7 @@ PAR3 is a seven-transmembrane receptor; it has no domain that could do that chem
 
 What the cited paper actually says:
 
-[PMID:9087410 "PAR3 can mediate thrombin-triggered phosphoinositide hydrolysis"]
+[source: PMID:9087410 "PAR3 can mediate thrombin-triggered phosphoinositide hydrolysis"]
 
 *Mediate*, not catalyse. UniProt keeps the distinction too — [source: file:human/F2RL2/F2RL2-uniprot.txt "FUNCTION: Receptor for activated thrombin coupled to G proteins that stimulate phosphoinositide hydrolysis."] — a receptor
 *coupled to G proteins that stimulate* the hydrolysis. The annotation collapses that coupling into

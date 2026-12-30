@@ -19,39 +19,39 @@ hub of the core complex.
 ## Key provenance
 
 ### Positional cloning / identity
-- [PMID:8896564 "The gene encodes a protein of 1,455 amino acids that has no significant homology to any other known proteins, and may therefore represent a new class of genes associated with the prevention or repair of DNA damage."]
+- [source: PMID:8896564 "The gene encodes a protein of 1,455 amino acids that has no significant homology to any other known proteins, and may therefore represent a new class of genes associated with the prevention or repair of DNA damage."]
 
 ### Nuclear complex membership (GO:0043240)
-- [PMID:9398857 "we demonstrate the FAA and FAC bind each other and form a complex"] and
-  [PMID:9398857 "the FAA-FAC complex is found in similar abundance in both cytoplasm and nucleus"]
-- [PMID:11063725 "FANCF was found predominantly in the nucleus, where it complexes with FANCA, FANCC and FANCG"]
-- [PMID:12649160 "The FANCA, FANCC, FANCE, FANCF, and FANCG proteins form a nuclear complex required for the monoubiquination of the FANCD2 protein"]
-- [PMID:22343915 "We show that FAAP20 is an integral component of the FA nuclear core complex. We identify a region on FANCA that physically interacts with FAAP20, and show that FANCA regulates stability of this protein."]
-- [PMID:22266823 "We identified Fanconi anemia-associated protein (FAAP20), an integral subunit of the multisubunit Fanconi anemia core complex. FAAP20 binds to FANCA subunit and is required for stability of the complex and monoubiquitination of FANCD2."]
+- [source: PMID:9398857 "we demonstrate the FAA and FAC bind each other and form a complex"] and
+  [source: PMID:9398857 "the FAA-FAC complex is found in similar abundance in both cytoplasm and nucleus"]
+- [source: PMID:11063725 "FANCF was found predominantly in the nucleus, where it complexes with FANCA, FANCC and FANCG"]
+- [source: PMID:12649160 "The FANCA, FANCC, FANCE, FANCF, and FANCG proteins form a nuclear complex required for the monoubiquination of the FANCD2 protein"]
+- [source: PMID:22343915 "We show that FAAP20 is an integral component of the FA nuclear core complex. We identify a region on FANCA that physically interacts with FAAP20, and show that FANCA regulates stability of this protein."]
+- [source: PMID:22266823 "We identified Fanconi anemia-associated protein (FAAP20), an integral subunit of the multisubunit Fanconi anemia core complex. FAAP20 binds to FANCA subunit and is required for stability of the complex and monoubiquitination of FANCD2."]
 - UniProt SUBUNIT: "Belongs to the multisubunit FA complex composed of FANCA, FANCB, FANCC, FANCE, FANCF, FANCG, FANCL/PHF9 and FANCM."
 
 ### Interstrand cross-link repair (GO:0036297) / DNA repair (GO:0006281)
-- [PMID:19965384 "A central event in the activation of the Fanconi anemia pathway is the mono-ubiquitylation of the FANCI-FANCD2 complex"] — FANCA is a core-complex subunit required for this activation.
-- [PMID:22266823 "the FA proteins cooperate in a DNA damage response (DDR) pathway required for DNA interstrand crosslink repair"] and
-  [PMID:22266823 "Eight of the FA proteins comprise the FA core complex, a multisubunit complex required for DNA damage recognition at a stalled replication fork"]
+- [source: PMID:19965384 "A central event in the activation of the Fanconi anemia pathway is the mono-ubiquitylation of the FANCI-FANCD2 complex"] — FANCA is a core-complex subunit required for this activation.
+- [source: PMID:22266823 "the FA proteins cooperate in a DNA damage response (DDR) pathway required for DNA interstrand crosslink repair"] and
+  [source: PMID:22266823 "Eight of the FA proteins comprise the FA core complex, a multisubunit complex required for DNA damage recognition at a stalled replication fork"]
 
 ### Subcellular location
 - Nucleus (major functional form) and cytoplasm (minor form):
   UniProt SUBCELLULAR LOCATION "Nucleus. Cytoplasm. Note=The major form is nuclear. The minor form is cytoplasmic."
-- [PMID:9398857 "Although unbound FAA and FAC localize predominantly to the cytoplasm, the FAA-FAC complex is found in similar abundance in both cytoplasm and nucleus"]
+- [source: PMID:9398857 "Although unbound FAA and FAC localize predominantly to the cytoplasm, the FAA-FAC complex is found in similar abundance in both cytoplasm and nucleus"]
 - Nuclear localization + phosphorylation required for function (UniProt refs PMID:9742112, PMID:9789045; NLS motif 18-34).
-- Chromatin loading is DNA-damage-induced: [PMID:22343915 "the FAAP20-UBZ domain ... is required for DNA-damage-induced chromatin loading of FANCA and the functional integrity of the FA pathway"]
+- Chromatin loading is DNA-damage-induced: [source: PMID:22343915 "the FAAP20-UBZ domain ... is required for DNA-damage-induced chromatin loading of FANCA and the functional integrity of the FA pathway"]
 
 ### Protein interactions (all GO:0005515 protein binding — uninformative MF; scaffold/hub role)
 FANCA is the central interaction hub of the core complex. Verified partners in cached lit:
-- FANCG (O15287): [PMID:10627486 "found a strong interaction between FANCA and FANCG proteins"];
-  [PMID:10652215 "a high level of activation was found when FANCA was co-expressed with FANCG, indicating strong, direct interaction between these proteins"];
-  [PMID:12649160 "FANCG was shown to interact with both the amino-terminus of FANCA"]
-- FANCF (Q9NPI8): [PMID:11063725 "complexes with FANCA, FANCC and FANCG"]
-- FAAP24 (via FANCM), FAAP100 (Q0VG06): [PMID:17396147 "FAAP100 is essential for activation of the Fanconi anemia-associated DNA damage response pathway"]; [PMID:17289582] FAAP24 targets FANCM.
-- FAAP20/C1orf86 (Q6NZ36): [PMID:22343915], [PMID:22705371 "FAAP20, a component of the FA core complex"], [PMID:22266823 "FAAP20 binds to FANCA subunit"]
-- SMARCA4/BRG1 (P51532), SWI/SNF: [PMID:11726552 "We identified an interaction between the FA protein, FANCA and brm-related gene 1 (BRG1) product"]; [PMID:11726552 "we demonstrated co-localization in the nucleus between transfected FANCA and BRG1"]
-- ERCC4/XPF (Q92889) + nonerythroid αII-spectrin: [PMID:12571280 "alphaSpIISigma*, FANCA and XPF co-immunoprecipitate with each other from normal human nuclear proteins"]
+- FANCG (O15287): [source: PMID:10627486 "found a strong interaction between FANCA and FANCG proteins"];
+  [source: PMID:10652215 "a high level of activation was found when FANCA was co-expressed with FANCG, indicating strong, direct interaction between these proteins"];
+  [source: PMID:12649160 "FANCG was shown to interact with both the amino-terminus of FANCA"]
+- FANCF (Q9NPI8): [source: PMID:11063725 "complexes with FANCA, FANCC and FANCG"]
+- FAAP24 (via FANCM), FAAP100 (Q0VG06): "FAAP100 is essential for activation of the Fanconi anemia-associated DNA damage response pathway" (PMID:17396147); [PMID:17289582] FAAP24 targets FANCM.
+- FAAP20/C1orf86 (Q6NZ36): [PMID:22343915], [source: PMID:22705371 "FAAP20, a component of the FA core complex"], [source: PMID:22266823 "FAAP20 binds to FANCA subunit"]
+- SMARCA4/BRG1 (P51532), SWI/SNF: [source: PMID:11726552 "We identified an interaction between the FA protein, FANCA and brm-related gene 1 (BRG1) product"]; [source: PMID:11726552 "we demonstrated co-localization in the nucleus between transfected FANCA and BRG1"]
+- ERCC4/XPF (Q92889) + nonerythroid αII-spectrin: [source: PMID:12571280 "alphaSpIISigma*, FANCA and XPF co-immunoprecipitate with each other from normal human nuclear proteins"]
 - GRB2 (P62993): SH3 peptide-array screen [PMID:17474147] — high-throughput, peripheral.
 - Large-scale interactome / proteomics screens (FANCG or FAAP100 baits): PMID:16189514, PMID:28514442, PMID:32814053, PMID:33961781, PMID:35271311, PMID:37398436, PMID:40205054 — high-throughput, uninformative.
 

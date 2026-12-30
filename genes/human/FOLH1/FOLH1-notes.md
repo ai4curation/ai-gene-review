@@ -8,10 +8,10 @@ publications, the UniProt record and PubMed.
 PSMA / glutamate carboxypeptidase II is a **type II** single-pass membrane protein: short
 cytoplasmic N-terminus, one transmembrane helix, and a large glycosylated extracellular
 catalytic domain that homodimerises.
-[PMID:12949938 "PSMA is a type II membrane glycoprotein with a short cytoplasmic N-terminal region, a transmembrane domain, and a 701 amino acid extracellular portion with 10 potential N-linked glycosylation sites."]
-[file:human/FOLH1/FOLH1-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane {ECO:0000269|PubMed:9809977}; Single-pass type II membrane protein"]
+[source: PMID:12949938 "PSMA is a type II membrane glycoprotein with a short cytoplasmic N-terminal region, a transmembrane domain, and a 701 amino acid extracellular portion with 10 potential N-linked glycosylation sites."]
+[source: file:human/FOLH1/FOLH1-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane {ECO:0000269|PubMed:9809977}; Single-pass type II membrane protein"]
 The alternatively spliced PSMA-prime form is cytoplasmic.
-[file:human/FOLH1/FOLH1-uniprot.txt "SUBCELLULAR LOCATION: [Isoform PSMA']: Cytoplasm"]
+[source: file:human/FOLH1/FOLH1-uniprot.txt "SUBCELLULAR LOCATION: [Isoform PSMA']: Cytoplasm"]
 
 Localization conclusion: **plasma membrane, catalytic ectodomain extracellular and
 surface-accessible** (the basis of PSMA imaging and radioligand therapy). The two
@@ -20,10 +20,10 @@ refined to plasma membrane.
 
 ## Function
 
-[file:human/FOLH1/FOLH1-uniprot.txt "Has both folate hydrolase and N-acetylated-alpha-linked- acidic dipeptidase (NAALADase) activity."]
-[file:human/FOLH1/FOLH1-uniprot.txt "Release of an unsubstituted, C-terminal glutamyl residue, typically from Ac-Asp-Glu or folylpoly-gamma-glutamates."]
-[file:human/FOLH1/FOLH1-uniprot.txt "Note=Binds 2 Zn(2+) ions per subunit. Required for NAALADase activity."]
-[file:human/FOLH1/FOLH1-uniprot.txt "In the intestine, required for the uptake of folate."]
+[source: file:human/FOLH1/FOLH1-uniprot.txt "Has both folate hydrolase and N-acetylated-alpha-linked- acidic dipeptidase (NAALADase) activity."]
+[source: file:human/FOLH1/FOLH1-uniprot.txt "Release of an unsubstituted, C-terminal glutamyl residue, typically from Ac-Asp-Glu or folylpoly-gamma-glutamates."]
+[source: file:human/FOLH1/FOLH1-uniprot.txt "Note=Binds 2 Zn(2+) ions per subunit. Required for NAALADase activity."]
+[source: file:human/FOLH1/FOLH1-uniprot.txt "In the intestine, required for the uptake of folate."]
 
 ## Review decisions
 

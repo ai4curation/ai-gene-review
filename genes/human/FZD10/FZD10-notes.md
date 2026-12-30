@@ -14,7 +14,7 @@
 
 ## Localization (cell-surface benchmark)
 - Cell surface, ECD exposed: an anti-ECD antibody mediated ADCC on synovial sarcoma cells
-  [PMID:16007199 "a polyclonal antibody specifically recognizing the extracellular domain (ECD) of FZD 10"];
+  [source: PMID:16007199 "a polyclonal antibody specifically recognizing the extracellular domain (ECD) of FZD 10"];
   "MAb 92‐13 bound to cell surfaces of four FZD10‐overexpressing synovial sarcoma cell lines" and is
   internalized after binding [PMID:18271942].
 - Conclusion: plasma membrane, extracellular CRD exposed at the cell surface; internalizes on antibody binding.

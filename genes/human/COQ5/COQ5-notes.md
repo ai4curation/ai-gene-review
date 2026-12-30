@@ -8,20 +8,20 @@ COQ5 is the mitochondrial **2-methoxy-6-polyprenyl-1,4-benzoquinol methylase** (
 
 - UniProt RecName / EC: "2-methoxy-6-polyprenyl-1,4-benzoquinol methylase, mitochondrial ... EC=2.1.1.201" [file:human/COQ5/COQ5-uniprot.txt].
 - Catalytic activity (UniProt): "Reaction=2-methoxy-6-(all-trans-decaprenyl)benzene-1,4-diol + S-adenosyl-L-methionine = 5-methoxy-2-methyl-3-(all-trans-decaprenyl)benzene-1,4-diol + S-adenosyl-L-homocysteine + H(+)" [file:human/COQ5/COQ5-uniprot.txt].
-- "Coq5 catalyzes the only C-methylation involved in the biosynthesis of coenzyme Q (Q or ubiquinone) in humans and yeast Saccharomyces cerevisiae" [PMID:25152161 "catalyzes the only C-methylation involved in the biosynthesis of coenzyme Q"].
+- "Coq5 catalyzes the only C-methylation involved in the biosynthesis of coenzyme Q (Q or ubiquinone) in humans and yeast Saccharomyces cerevisiae" [source: PMID:25152161 "catalyzes the only C-methylation involved in the biosynthesis of coenzyme Q"].
 - In vitro reconstitution confirmed COQ5 performs the C2 methylation of substrate 4b using SAM (kcat 2.4 min⁻¹, KM 444 µM): "The remaining enzymatic steps include C2 methylation of 4b by COQ5 ... COQ5 was incubated overnight at 30 °C with SAM and its substrate, 4b; GC/MS analysis confirmed enzymatic activity and production of 5" [PMID:38425362].
 
 ## Pathway
 
 Ubiquinone (coenzyme Q10) biosynthesis; UniPathway UPA00232; Reactome R-HSA-2142789 (Ubiquinol biosynthesis).
 - UniProt: "PATHWAY: Cofactor biosynthesis; ubiquinone biosynthesis" [file:human/COQ5/COQ5-uniprot.txt].
-- The head-group modification pathway is carried out by the COQ metabolon (COQ3, COQ4, COQ5, COQ6, COQ7, COQ9), assembled on the matrix side of the inner mitochondrial membrane [PMID:38425362 "a composite of COQ proteins bands together on the matrix side of the inner mitochondrial membrane to build the final aromatic ring of CoQ. These include COQ3, COQ4, COQ5, COQ6, COQ7 and COQ9"].
+- The head-group modification pathway is carried out by the COQ metabolon (COQ3, COQ4, COQ5, COQ6, COQ7, COQ9), assembled on the matrix side of the inner mitochondrial membrane [source: PMID:38425362 "a composite of COQ proteins bands together on the matrix side of the inner mitochondrial membrane to build the final aromatic ring of CoQ. These include COQ3, COQ4, COQ5, COQ6, COQ7 and COQ9"].
 
 ## Subcellular localization
 
 Mitochondrial inner membrane, peripheral (extrinsic) membrane protein on the **matrix side**; also annotated as mitochondrial matrix.
 - UniProt: "SUBCELLULAR LOCATION: Mitochondrion inner membrane ... Peripheral membrane protein ... Matrix side" [file:human/COQ5/COQ5-uniprot.txt].
-- "the COQ5 polypeptide is associated with the mitochondrial inner membrane on the matrix side" [PMID:25152161 "associated with the mitochondrial inner membrane on the matrix side"].
+- "the COQ5 polypeptide is associated with the mitochondrial inner membrane on the matrix side" [source: PMID:25152161 "associated with the mitochondrial inner membrane on the matrix side"].
 - N-terminome / mass-spec studies confirm mitochondrial localization (PMID:25944712 in UniProt; HPA IDA GO:0005739; FlyBase HTP PMID:34800366).
 
 ## Complex / interactions (COQ synthome / COQ metabolon)
@@ -30,7 +30,7 @@ COQ5 is a component of the multi-subunit COQ enzyme complex (CoQ synthome), comp
 - UniProt: "SUBUNIT: Component of a multi-subunit COQ enzyme complex, composed of at least COQ3, COQ4, COQ5, COQ6, COQ7 and COQ9 (PubMed:27499296). Interacts with PYURF; the interaction is direct, stabilizes COQ5 protein and associates PYURF with COQ enzyme complex (PubMed:35614220)" [file:human/COQ5/COQ5-uniprot.txt].
 - IntAct binary interactions in UniProt: COQ3 (Q9NZJ6), COQ4 (Q9Y3A0), COQ6 (Q9Y2Z9), COQ7 (Q99807), COQ9 (O75208).
 - PYURF is Q96I23 (IPI PMID:35614220 with:from UniProtKB:Q96I23).
-- COQ4 co-IP: "immune-precipitation of COQ4-V5 captures COQ5-myc and vice versa, indicating that these COQ proteins physically associate in a complex in human cells" [PMID:25152161 "physically associate in a complex in human cells"].
+- COQ4 co-IP: "immune-precipitation of COQ4-V5 captures COQ5-myc and vice versa, indicating that these COQ proteins physically associate in a complex in human cells" [source: PMID:25152161 "physically associate in a complex in human cells"].
 
 ## Family / domain
 

@@ -30,7 +30,7 @@ E-utilities (`esearch`/`esummary`) instead.
 APPL2 is one of two mammalian BAR-PH-PTB adaptors, the other being APPL1. UniProt assigns
 the domains as BAR 3-268, PH 277-375, PID(PTB) 488-637, with a disordered C-terminal tail
 (643-664) and no catalytic residues of any kind — it is a scaffold, not an enzyme
-[file:human/APPL2/APPL2-uniprot.txt "DOMAIN 3..268 /note="BAR""]. Two crystal structures
+[source: file:human/APPL2/APPL2-uniprot.txt "DOMAIN 3..268 /note= ... BAR"]. Two crystal structures
 exist, both of the N-terminal half: 4H8S (residues 2-384) and 5C5B (1-375).
 
 I measured the sequence relationships directly rather than repeating numbers from reviews
@@ -39,7 +39,7 @@ I measured the sequence relationships directly rather than repeating numbers fro
 - human APPL2 vs mouse Appl2 (Q8K3G9): **92.7%** identity, 614/662 aligned columns
 - human APPL1 vs mouse Appl1: 98.3%
 - human APPL2 vs human APPL1: **53.9%** (matching the "52% by ClustalW" of
-  [PMID:23055524 "share 52% sequence identity by ClustalW pair-wise alignment"])
+  [source: PMID:23055524 "share 52% sequence identity by ClustalW pair-wise alignment"])
 
 That pair of numbers sets up the whole review. The mouse-to-human transfer is safe — the
 orthology is 1:1 and 93% identical, so the 24 ISS rows and 19 orthology-based IEA rows do
@@ -77,9 +77,7 @@ Tetrapoda inside the APPL1 (SF3) lineage, and APPL2 is **not** a descendant of i
 is why APPL2 receives no IBA for protein kinase B binding or insulin receptor signalling.
 
 That restraint is correct, and there is direct human evidence for it:
-[PMID:17030088 "Though APPL1 and APPL2 show some similarity in primary sequence, APPL1
-associates with Akt2, whereas APPL2 does not. This is the first documented difference in
-function between APPL1 and APPL2."] A PAINT curator who had placed AKT binding at the
+[source: PMID:17030088 "Though APPL1 and APPL2 show some similarity in primary sequence, APPL1 associates with Akt2, whereas APPL2 does not. This is the first documented difference in function between APPL1 and APPL2."] A PAINT curator who had placed AKT binding at the
 Bilateria node would have produced a false APPL2 annotation; placing it one node down
 avoided that. This is worth recording as a case where the phylogenetic judgment behind an
 IBD was made at the right depth.
@@ -104,14 +102,9 @@ circularity.
 This is the flagged risk for this gene, and it resolves cleanly.
 
 APPL2 is a **negative** regulator of adiponectin signalling, the mirror image of APPL1:
-[PMID:19661063 "APPL2, an isoform of APPL1 that forms a dimer with APPL1, can interacts
-with both AdipoR1 and AdipoR2 and acts as a negative regulator of adiponectin signaling in
-muscle cells"], and mechanistically [PMID:19661063 "In addition to targeting directly to
-and competing with APPL1 in binding with the adiponectin receptors, APPL2 also suppresses
-adiponectin and insulin signaling by sequestrating APPL1 from these two pathways"]. The
+[source: PMID:19661063 "APPL2, an isoform of APPL1 that forms a dimer with APPL1, can interacts with both AdipoR1 and AdipoR2 and acts as a negative regulator of adiponectin signaling in muscle cells"], and mechanistically [source: PMID:19661063 "In addition to targeting directly to and competing with APPL1 in binding with the adiponectin receptors, APPL2 also suppresses adiponectin and insulin signaling by sequestrating APPL1 from these two pathways"]. The
 perturbation runs in both directions: overexpression inhibits the APPL1-AdipoR1 interaction
-and down-regulates signalling, while [PMID:19661063 "suppressing APPL2 expression by RNAi
-significantly enhances adiponectin-stimulated glucose uptake and fatty acid oxidation"].
+and down-regulates signalling, while [source: PMID:19661063 "suppressing APPL2 expression by RNAi significantly enhances adiponectin-stimulated glucose uptake and fatty acid oxidation"].
 
 The transferred term is `GO:0033211 adiponectin-activated signaling pathway`, which is
 **sign-neutral** — "The series of molecular signals initiated by adiponectin binding to its
@@ -132,13 +125,9 @@ parent rather than stated outright.
 ## 4. Rab effector status and compartment specificity
 
 APPL1 and APPL2 were identified together as Rab5 effectors on a distinct endosome
-subpopulation [PMID:15016378 "This pathway operates via APPL1 and APPL2, two Rab5
-effectors, which reside on a subpopulation of endosomes"]. The compartment is a real
+subpopulation [source: PMID:15016378 "This pathway operates via APPL1 and APPL2, two Rab5 effectors, which reside on a subpopulation of endosomes"]. The compartment is a real
 subpopulation of early endosomes, not a separate organelle:
-[PMID:21645192 "APPL endosomes are a recently identified subpopulation of early endosomes
-characterized by the presence of two homologous Rab5 effector proteins APPL1 and APPL2.
-They exhibit only limited colocalization with EEA1, another Rab5 effector and a marker of
-the canonical early endosomes."]
+[source: PMID:21645192 "APPL endosomes are a recently identified subpopulation of early endosomes characterized by the presence of two homologous Rab5 effector proteins APPL1 and APPL2. They exhibit only limited colocalization with EEA1, another Rab5 effector and a marker of the canonical early endosomes."]
 
 **There is no GO term for "APPL endosome."** GO's available compartments are
 `GO:0010008 endosome membrane` (the IBA and two IDAs) and `GO:0031901 early endosome
@@ -150,14 +139,10 @@ correction here — it produces a `proposed_new_terms` entry.
 
 APPL2's Rab repertoire is **not** APPL1's, which matters for how the protein-binding rows
 should be re-termed. A yeast two-hybrid screen against 46 Rabs found
-[PMID:23055524 "For APPL2, the yeast two-hybrid screen revealed interactions with Rabs 5,
-22a, 24, and 31"] and [PMID:23055524 "APPL2 did not bind the APPL1 partners Rab21 and none
-of the novel APPL2-interacting Rabs were found to interact with APPL1."] The Rab31
-interaction was then measured: [PMID:23055524 "ITC and found that two Rab31 molecules bind
-one hAPPL2 BARPH dimer ( n = 0.98 ± 0.01) with a binding affinity, K d , of 140 ± 30 n m"].
+[source: PMID:23055524 "For APPL2, the yeast two-hybrid screen revealed interactions with Rabs 5, 22a, 24, and 31"] and [source: PMID:23055524 "APPL2 did not bind the APPL1 partners Rab21 and none of the novel APPL2-interacting Rabs were found to interact with APPL1."] The Rab31
+interaction was then measured: [source: PMID:23055524 "ITC and found that two Rab31 molecules bind one hAPPL2 BARPH dimer ( n = 0.98 ± 0.01) with a binding affinity, K d , of 140 ± 30 n m"].
 In macrophages the same pairing is seen at the protein level, with a direct GTP preference
-[PMID:25568335 "Moreover, APPL2 showed a preference for binding to GTP-loaded Rab31
-compared with its GDP-bound form (Figure 5A)."] and a threefold preference over Rab5a.
+[source: PMID:25568335 "Moreover, APPL2 showed a preference for binding to GTP-loaded Rab31 compared with its GDP-bound form (Figure 5A)."] and a threefold preference over Rab5a.
 
 So the four GOA `protein binding` IPI rows whose partners are RAB5A, RAB5C, RAB22A and
 RAB31 are all instances of one informative molecular function. The current term for it is
@@ -167,8 +152,7 @@ merged into small GTPase binding**, not obsoleted without replacement. GO:003126
 to use.
 
 A compartment caveat worth recording: in macrophages APPL2 is *not* on endosomes.
-[PMID:25568335 "This contrasts with the predominant and stronger labeling of
-mCherry-APPL2 on phagosomes and its general absence from endosomes (Figure 7A)."] The
+[source: PMID:25568335 "This contrasts with the predominant and stronger labeling of mCherry-APPL2 on phagosomes and its general absence from endosomes (Figure 7A)."] The
 endosomal localisation is real but cell-type dependent, which is consistent with UniProt's
 own "Absent of endosome in macrophage" note.
 
@@ -180,33 +164,18 @@ its own. The answers split three ways.
 **APPL2-specific perturbation exists (rows are sound):**
 
 - *Insulin-stimulated glucose uptake / GLUT4.* Both directions, plus a tissue-specific
-  knockout: [PMID:24879834 "insulin-evoked plasma membrane recruitment of GLUT4 and glucose
-  uptake are impaired by APPL2 overexpression but enhanced by APPL2 knockdown. Likewise,
-  conditional deletion of APPL2 in skeletal muscles enhances insulin sensitivity, leading to
-  an improvement in glucose tolerance."] and the mechanism is a specific, mapped interaction:
-  [PMID:24879834 "Insulin stimulates TBC1D1 phosphorylation on serine 235, leading to
-  enhanced interaction with the BAR domain of APPL2, which in turn suppresses insulin-evoked
-  TBC1D1 phosphorylation on threonine 596"]. This is the best-evidenced single function of
+  knockout: [source: PMID:24879834 "insulin-evoked plasma membrane recruitment of GLUT4 and glucose uptake are impaired by APPL2 overexpression but enhanced by APPL2 knockdown. Likewise, conditional deletion of APPL2 in skeletal muscles enhances insulin sensitivity, leading to an improvement in glucose tolerance."] and the mechanism is a specific, mapped interaction:
+  [source: PMID:24879834 "Insulin stimulates TBC1D1 phosphorylation on serine 235, leading to enhanced interaction with the BAR domain of APPL2, which in turn suppresses insulin-evoked TBC1D1 phosphorylation on threonine 596"]. This is the best-evidenced single function of
   the gene.
-- *FcγR-mediated phagocytosis.* APPL2 siRNA alone: [PMID:25568335 "siRNA depletion of either
-  Rab31 or APPL2 reduces FcγR-mediated phagocytosis"], with localisation to match
-  [PMID:25568335 "APPL2 was immunolabeled in the cytoplasm, on cell surface ruffles, and on
-  early, actin-rich phagosomes (Figure 5, C and D)"].
-- *Innate immune restraint.* An Appl2 knockout mouse: [PMID:25328665 "When challenged with
-  lipopolysaccharides (LPS), Appl2 KO mice exhibited more severe symptoms of endotoxin shock,
-  accompanied by increased production of proinflammatory cytokines."]
+- *FcγR-mediated phagocytosis.* APPL2 siRNA alone: [source: PMID:25568335 "siRNA depletion of either Rab31 or APPL2 reduces FcγR-mediated phagocytosis"], with localisation to match
+  [source: PMID:25568335 "APPL2 was immunolabeled in the cytoplasm, on cell surface ruffles, and on early, actin-rich phagosomes (Figure 5, C and D)"].
+- *Innate immune restraint.* An Appl2 knockout mouse: [source: PMID:25328665 "When challenged with lipopolysaccharides (LPS), Appl2 KO mice exhibited more severe symptoms of endotoxin shock, accompanied by increased production of proinflammatory cytokines."]
 - *TLR4 signalling / cytokine output.* Single-adaptor depletions:
-  [PMID:27219021 "By depleting cells of each adaptor respectively we show separate and
-  opposing functions for APPL1 and 2 in Akt and MAPK signaling. Specifically, APPL2 has a
-  dominant role in nuclear translocation of NF-KB p65 and it serves to constrain the
-  secretion of pro- and anti-inflammatory cytokines."]
+  [source: PMID:27219021 "By depleting cells of each adaptor respectively we show separate and opposing functions for APPL1 and 2 in Akt and MAPK signaling. Specifically, APPL2 has a dominant role in nuclear translocation of NF-KB p65 and it serves to constrain the secretion of pro- and anti-inflammatory cytokines."]
 - *Adaptive thermogenesis.* A conditional, neuron-restricted deletion:
-  [PMID:29467283 "Genetic ablation of APPL2 in RIP-Cre neurons diminishes beiging in sWAT
-  without affecting BAT, leading to cold intolerance and obesity in mice."]
+  [source: PMID:29467283 "Genetic ablation of APPL2 in RIP-Cre neurons diminishes beiging in sWAT without affecting BAT, leading to cold intolerance and obesity in mice."]
 - *HGF response and fibroblast migration.* I initially read this as a double-knockout-only
-  result from the title, and it is not: [PMID:26445298 "Interestingly, Appl1 KO, Appl2 KO,
-  and especially Appl1/2 DKO MEFs showed consistently decreased Akt activation upon
-  stimulation with HGF (Fig."] The single Appl2 KO has the phenotype. The migration and
+  result from the title, and it is not: [source: PMID:26445298 "Interestingly, Appl1 KO, Appl2 KO, and especially Appl1/2 DKO MEFs showed consistently decreased Akt activation upon stimulation with HGF (Fig."] The single Appl2 KO has the phenotype. The migration and
   invasion assays are reported for "Appl-deficient MEFs" collectively, so the Akt result is
   the APPL2-specific anchor and the migration row inherits a little of the ambiguity.
 
@@ -215,9 +184,7 @@ its own. The answers split three ways.
 - *TGFβ receptor signalling and nuclear transport of TβRI-ICD.* Every functional experiment
   in this paper silences both adaptors at once — "siRNA-mediated silencing of APPL1 and
   APPL2", "treated, or not, with APPL1 and APPL2 siRNA" — and the physical interaction work
-  is on APPL1 alone: [PMID:26583432 "In this report, we identify APPL1 as a TβRI- and PKCζ-
-  associated protein and show that APPL1 and APPL2 are required for the nuclear translocation
-  of TβRI-ICD, and thereby promote progression of prostate cancer cells."] APPL2's individual
+  is on APPL1 alone: [source: PMID:26583432 "In this report, we identify APPL1 as a TβRI- and PKCζ- associated protein and show that APPL1 and APPL2 are required for the nuclear translocation of TβRI-ICD, and thereby promote progression of prostate cancer cells."] APPL2's individual
   contribution is unresolved. The gene is genuinely required in combination, so this is not a
   removal — but it is not a core function either. Both the `GO:0007179` IMP and the
   `GO:0006606` IDA rest on this design.
@@ -225,10 +192,8 @@ its own. The answers split three ways.
 **Gain-of-function-weighted (rows keep a caveat):**
 
 - *Neurogenesis.* The in vivo evidence is an APPL2 **transgenic overexpression** mouse, not a
-  loss-of-function: [PMID:28965332 "APPL2 Tg mice had decreased hippocampal neurogenesis that
-  was reversed by GR antagonist RU486."] A matching loss-of-function exists only in vitro:
-  [PMID:32468397 "APPL2 overexpression resulted in NSCs switching from neuronal
-  differentiation to gliogenesis while APPL2 knockdown promoted neurogenesis."] Both
+  loss-of-function: [source: PMID:28965332 "APPL2 Tg mice had decreased hippocampal neurogenesis that was reversed by GR antagonist RU486."] A matching loss-of-function exists only in vitro:
+  [source: PMID:32468397 "APPL2 overexpression resulted in NSCs switching from neuronal differentiation to gliogenesis while APPL2 knockdown promoted neurogenesis."] Both
   directions therefore exist, but the animal-level claim is driven by overexpression.
 
 ## 6. A homotetramer that the paper does not report
@@ -236,21 +201,15 @@ its own. The answers split three ways.
 `GO:0051289 protein homotetramerization` is annotated IDA to PMID:23055524, and UniProt
 likewise states "Homotetramer (PubMed:23055524)". The word "tetramer" does not occur
 anywhere in the full text of that paper. What the paper reports is a crystallographic
-observation — [PMID:23055524 "hAPPL2 BARPH crystallized in the P 2 1 2 1 2 1 space group
-with two dimers in the asymmetric unit."] — and every solution measurement it makes says
-**dimer**: [PMID:23055524 "Chemical cross-linking performed using bis(sulfosuccinimidyl)
-suberate suggested that hAPPL2 BARPH is predominantly a dimer in solution (data not
-shown)."] and, by light scattering, [PMID:23055524 "95.1 kDa ± 2.0% for hAPPL2 BARPH
-(theoretical mass of 92.1 for dimer)"]. Two dimers in an asymmetric unit is a statement
+observation — [source: PMID:23055524 "hAPPL2 BARPH crystallized in the P 2 1 2 1 2 1 space group with two dimers in the asymmetric unit."] — and every solution measurement it makes says
+**dimer**: [source: PMID:23055524 "Chemical cross-linking performed using bis(sulfosuccinimidyl) suberate suggested that hAPPL2 BARPH is predominantly a dimer in solution (data not shown)."] and, by light scattering, [source: PMID:23055524 "95.1 kDa ± 2.0% for hAPPL2 BARPH (theoretical mass of 92.1 for dimer)"]. Two dimers in an asymmetric unit is a statement
 about crystal packing, not about the assembly state of the protein.
 
 The only tetramer in the paper is a **hetero**tetramer with the Rab: "the formation of a
 complex comprising an hAPPL2 BARPH dimer and two Rab31-Gpp(NH)p monomers", which is not
 homotetramerization either. The row is therefore a misreading of the asymmetric unit, and
 the well-supported claim in its place is homodimerization — which is independently
-established by two methods in a different paper [PMID:18034774 "Results of these experiments
-demonstrated that the APPL minimal BAR domains were necessary and sufficient for mediating
-APPL1-APPL1, APPL2-APPL2 and APPL1-APPL2 interactions in the yeast two-hybrid system"] and
+established by two methods in a different paper [source: PMID:18034774 "Results of these experiments demonstrated that the APPL minimal BAR domains were necessary and sufficient for mediating APPL1-APPL1, APPL2-APPL2 and APPL1-APPL2 interactions in the yeast two-hybrid system"] and
 already annotated as `GO:0042803` and `GO:0042802`. I propose `GO:0051260 protein
 homooligomerization` as the replacement rather than deleting the row, since the BAR domain
 does oligomerize and the paper's own conclusion is a defined dimer.
@@ -263,21 +222,17 @@ unit rather than about biology I cannot see.
 ## 7. Membrane binding: what is full-length and what is an isolated domain
 
 `GO:0035091 phosphatidylinositol binding` is solid for the intact protein:
-[PMID:18034774 "APPL1 and APPL2 full-length proteins, isolated PH domains and isolated PTB
-domains all bound to membrane-immobilized PtdIns(3)P, PtdIns(4)P, PtdIns(5)P, PtdIns(3,4)P 2
-and PtdIns(3,5)P 2 ( Figure 4A )."] The three PH-domain residues the structure paper
+[source: PMID:18034774 "APPL1 and APPL2 full-length proteins, isolated PH domains and isolated PTB domains all bound to membrane-immobilized PtdIns(3)P, PtdIns(4)P, PtdIns(5)P, PtdIns(3,4)P 2 and PtdIns(3,5)P 2 ( Figure 4A )."] The three PH-domain residues the structure paper
 nominates as the contact surface are present and conserved (§9).
 
 `GO:0001786 phosphatidylserine binding` is weaker and is specifically an isolated-domain
-result: [PMID:18034774 "APPL isolated PTB domains also bound to membrane-immobilized
-phosphatidylserine (PS, spot 15)."] — the full-length protein did not, and the authors
+result: [source: PMID:18034774 "APPL isolated PTB domains also bound to membrane-immobilized phosphatidylserine (PS, spot 15)."] — the full-length protein did not, and the authors
 themselves flag the discrepancy ("It is possible that APPL-APPL interactions and/or the
 overall conformation of the full-length proteins may inhibit PTB domain-mediated PS
 binding"). Real activity of the domain; not established for the protein. Non-core.
 
 Similarly `GO:0005886 plasma membrane` IDA rests on overexpressed isolated domains
-[PMID:18034774 "We found that APPL1 and APPL2 isolated PH domains localized to the plasma
-membrane, cytosolic vesicles and distinct nuclear and perinuclear structures"], i.e. ectopic
+[source: PMID:18034774 "We found that APPL1 and APPL2 isolated PH domains localized to the plasma membrane, cytosolic vesicles and distinct nuclear and perinuclear structures"], i.e. ectopic
 fragments, not the native protein. The endogenous-protein localisation evidence is
 endosomal, nuclear and (in macrophages) phagosomal.
 
@@ -315,13 +270,11 @@ Run in `APPL2-bioinformatics/appl_orthology.py`, all against live UniProt sequen
 lengths asserted first:
 
 - The three PH-domain residues King et al. nominate as the candidate non-canonical
-  inositol-phosphate contact surface — [PMID:23055524 "hAPPL2 BARPH has Lys-289, Arg-287,
-  and Trp-297"] — are **present at exactly those positions** in Q8NEU8 (R287, K289, W297),
+  inositol-phosphate contact surface — [source: PMID:23055524 "hAPPL2 BARPH has Lys-289, Arg-287, and Trp-297"] — are **present at exactly those positions** in Q8NEU8 (R287, K289, W297),
   all inside the UniProt PH span 277-375, and all conserved in mouse Appl2. They are
   *equally* conserved in human APPL1, so this patch does not distinguish the paralogs and
   must not be used to argue that lipid binding is APPL2-specific.
-- The putative NLS quoted for APPL2 — [PMID:23055524 "a putative nuclear localization
-  sequence has been identified in the APPL2 sequence 151 PKKKENE 157"] — is present
+- The putative NLS quoted for APPL2 — [source: PMID:23055524 "a putative nuclear localization sequence has been identified in the APPL2 sequence 151 PKKKENE 157"] — is present
   verbatim at 151-157, lies inside the BAR domain, and is conserved in mouse Appl2
   (PKKKENE) but **diverges in human APPL1**, whose aligned span is SKKREND. This is one of
   the few positions examined where the paralogs genuinely differ, and the crystal structure
@@ -392,18 +345,13 @@ Four IEA pipelines contribute 38 rows.
 ## 12. Open questions
 
 - The PI3K/Akt sign problem. Appl2 KO macrophages show **increased** Akt phosphorylation
-  after LPS [PMID:25328665 "phosphorylation of Akt and its downstream effector NF-κB was
-  significantly enhanced"], while APPL2-depleted macrophages show **reduced** Akt
-  recruitment and phosphorylation after FcγR engagement [PMID:25568335 "The reduced
-  recruitment of Akt is thus in keeping with reduced levels of PI(3,4,5)P3 and a reduction
-  in phosphorylated Akt during FcγR signaling."] Same cell type, opposite sign, different
+  after LPS [source: PMID:25328665 "phosphorylation of Akt and its downstream effector NF-κB was significantly enhanced"], while APPL2-depleted macrophages show **reduced** Akt
+  recruitment and phosphorylation after FcγR engagement [source: PMID:25568335 "The reduced recruitment of Akt is thus in keeping with reduced levels of PI(3,4,5)P3 and a reduction in phosphorylated Akt during FcγR signaling."] Same cell type, opposite sign, different
   receptor. No annotation can capture this and neither paper reconciles it.
 - Whether APPL2 recruits a PI3K directly is explicitly unresolved:
-  [PMID:25568335 "It is not known whether these or any other PI3K subunits are recruited or
-  regulated by APPL2, and this remains to be elucidated in future studies."]
+  [source: PMID:25568335 "It is not known whether these or any other PI3K subunits are recruited or regulated by APPL2, and this remains to be elucidated in future studies."]
 - Whether the 151-PKKKENE-157 NLS is functional has never been tested:
-  [PMID:26583432 "A possible nuclear localization signal in APPL2 has recently been observed
-  in silico [43], but its functional role has not been tested experimentally."]
+  [source: PMID:26583432 "A possible nuclear localization signal in APPL2 has recently been observed in silico [43], but its functional role has not been tested experimentally."]
 - APPL2's individual contribution to TGFβ-driven TβRI-ICD nuclear transport is unknown
   because the only experiments are double knockdowns (§5).
 - PMID:18034774 carries an erratum (Traffic 2008;9(4):623-4) whose content is not in the

@@ -13,39 +13,25 @@ a homeodomain (DNA_BIND 754..814, PROSITE PS50071), and a single C-terminal PxVx
 Its defining activity is as the sequence-specific DNA-binding and assembling subunit of
 the **ChAHP** complex:
 
-[PMID:29795351 "ADNP interacts with the chromatin remodeller CHD4 and the chromatin
-architectural protein HP1 to form a stable complex, which we refer to as ChAHP."]
+[source: PMID:29795351 "ADNP interacts with the chromatin remodeller CHD4 and the chromatin architectural protein HP1 to form a stable complex, which we refer to as ChAHP."]
 
-[PMID:29795351 "Besides mediating complex assembly, ADNP recognizes DNA motifs that
-specify binding of ChAHP to euchromatin."]
+[source: PMID:29795351 "Besides mediating complex assembly, ADNP recognizes DNA motifs that specify binding of ChAHP to euchromatin."]
 
 Repression by ChAHP is **not** classical HP1 heterochromatin silencing:
 
-[PMID:29795351 "ChAHP-mediated repression, however, acts in a locally restricted manner
-by establishing inaccessible chromatin around its DNA-binding sites and does not depend
-on H3K9me3-modified nucleosomes."]
+[source: PMID:29795351 "ChAHP-mediated repression, however, acts in a locally restricted manner by establishing inaccessible chromatin around its DNA-binding sites and does not depend on H3K9me3-modified nucleosomes."]
 
 Three later papers extend and sharpen this:
 
-- [PMID:31491387 "we demonstrate that the ChAHP complex (CHD4, ADNP, HP1) competes with
-  CTCF for a common set of binding motifs"] — so ADNP occupancy also shapes local loop
+- [source: PMID:31491387 "we demonstrate that the ChAHP complex (CHD4, ADNP, HP1) competes with CTCF for a common set of binding motifs"] — so ADNP occupancy also shapes local loop
   boundaries, and ChAHP sites sit mostly in SINE B2 elements.
-- [PMID:42413491 "Our findings support a model in which ADNP recruits chromatin-remodeling
-  activity in a sequence-specific manner, enabling transcriptional control and local
-  modulation of chromatin architecture."] and, importantly for how much weight HP1
-  deserves: [PMID:42413491 "we demonstrate in mouse embryonic stem cells that the CHD4
-  subunit is essential for antagonizing CTCF and silencing the transcription of
-  transposons, whereas HP1 proteins are dispensable"].
-- [PMID:42413492 "Instead, we identify the ChAHP complex as a key repressor of SINE B2
-  elements. ChAHP directly inhibits POL III transcription by blocking TFIIIB recruitment
-  without affecting TFIIIC binding."] — mechanism resolved, and it is *not* heterochromatin:
-  [PMID:42413492 "Although DNA methylation and heterochromatin formation have been
-  implicated in their repression, we find that these pathways play only a minor role in
-  mouse embryonic stem cells."]
+- [source: PMID:42413491 "Our findings support a model in which ADNP recruits chromatin-remodeling activity in a sequence-specific manner, enabling transcriptional control and local modulation of chromatin architecture."] and, importantly for how much weight HP1
+  deserves: [source: PMID:42413491 "we demonstrate in mouse embryonic stem cells that the CHD4 subunit is essential for antagonizing CTCF and silencing the transcription of transposons, whereas HP1 proteins are dispensable"].
+- [source: PMID:42413492 "Instead, we identify the ChAHP complex as a key repressor of SINE B2 elements. ChAHP directly inhibits POL III transcription by blocking TFIIIB recruitment without affecting TFIIIC binding."] — mechanism resolved, and it is *not* heterochromatin:
+  [source: PMID:42413492 "Although DNA methylation and heterochromatin formation have been implicated in their repression, we find that these pathways play only a minor role in mouse embryonic stem cells."]
 
 The paralogue ADNP2 forms ChAHP2 and covers a different transposon class
-[PMID:38960717 "Genetic ablation of ADNP2 alleviates ERV and LINE1 repression, which is
-synthetically exacerbated by additional depletion of ADNP."].
+[source: PMID:38960717 "Genetic ablation of ADNP2 alleviates ERV and LINE1 repression, which is synthetically exacerbated by additional depletion of ADNP."].
 
 ## 2. The headline finding: an eight-residue peptide's pharmacology became the protein's GO record
 
@@ -75,23 +61,18 @@ The worst cases, in ascending order of how obviously wrong they are:
 | `GO:0050805` neg. reg. synaptic transmission | PMID:15963648 | **D-NAPVSIPQ**, the all-D enantiomer |
 
 **The decisive single case is `GO:0050805`.** The molecule is an all-D-amino-acid octapeptide,
-which no gene can encode [PMID:15963648 "Ethanol also inhibits L1-mediated cell adhesion in a
-manner that is prevented by an octapeptide, D-NAPVSIPQ (D-NAP), as well as long chain alcohols
-such as 1-octanol."], and the paper's own control says it did nothing on its own
-[PMID:15963648 "Application of D-NAP alone had no effect on LTP induction or expression."].
+which no gene can encode [source: PMID:15963648 "Ethanol also inhibits L1-mediated cell adhesion in a manner that is prevented by an octapeptide, D-NAPVSIPQ (D-NAP), as well as long chain alcohols such as 1-octanol."], and the paper's own control says it did nothing on its own
+[source: PMID:15963648 "Application of D-NAP alone had no effect on LTP induction or expression."].
 The suppression required co-application with 50 mM ethanol. The donor evidence code is IMP,
 which normally implies a perturbation of the gene; there was none.
 
 **Second decisive case: `GO:0046068` / `GO:0080164`.** The paper is titled for vasoactive
 intestinal peptide, and ADNP is not manipulated anywhere in it
-[PMID:11438390 "In rat cerebral cortical cultures, 10(-16)-10(-7) M NAP increased intracellular
-cyclic guanosine monophosphate (cGMP) (2.5-4-fold) and 10(-10) M NAP increased extracellular
-nitric oxide (NO) by 60%."]. The authors themselves decouple the doses
-[PMID:11438390 "However, the concentrations of NAP, SNV and VIP affecting NO production did not
-match the neuro-protective doses."].
+[source: PMID:11438390 "In rat cerebral cortical cultures, 10(-16)-10(-7) M NAP increased intracellular cyclic guanosine monophosphate (cGMP) (2.5-4-fold) and 10(-10) M NAP increased extracellular nitric oxide (NO) by 60%."]. The authors themselves decouple the doses
+[source: PMID:11438390 "However, the concentrations of NAP, SNV and VIP affecting NO production did not match the neuro-protective doses."].
 
 **`GO:0042277` peptide binding — the argument I first gave was wrong; the verdict is not.**
-The binding measured is [PMID:14706557 "Further assays showed biotin-NAP binding to Abeta."],
+The binding measured is [source: PMID:14706557 "Further assays showed biotin-NAP binding to Abeta."],
 so the entity that binds is the synthetic eight-residue NAP peptide. REMOVE rests on **entity
 identity alone**: no experiment shows that sequence is released from ADNP, so nothing measured
 here is a molecular function of the gene product. `PMID:14706557` annotates exactly one entity
@@ -115,23 +96,18 @@ stated limitation: a paraphrase avoiding all five tokens would pass, so the pros
 human re-reading.
 
 **Two of the peptides are not even ADNP fragments.** ADNF-9 is the active site of a different
-protein [PMID:15800376 "The active site for ADNF function is localized to a 9-amino-acid stretch
-(SALLRSIPA; ADNF-9)."], yet PMID:16938277 (ADNF-9 + NAP, i.p.) supplies two human IEA rows.
+protein [source: PMID:15800376 "The active site for ADNF function is localized to a 9-amino-acid stretch (SALLRSIPA; ADNF-9)."], yet PMID:16938277 (ADNF-9 + NAP, i.p.) supplies two human IEA rows.
 
 **`GO:0043524` reaches human twice and both chains end in peptide.** The rat donor is
 PMID:16938277; the mouse donor is the 1999 cloning paper
-[PMID:10037502 "In mixed neuron-astrocyte cultures, NAPVSIPQ provided neuroprotection at
-subfemtomolar concentrations against toxicity associated with tetrodotoxin (electrical
-blockade), the beta-amyloid peptide (the Alzheimer's disease neurotoxin), N-methyl-D-aspartate
-(excitotoxicity), and the human immunodeficiency virus envelope protein."]. Checking the
+[source: PMID:10037502 "In mixed neuron-astrocyte cultures, NAPVSIPQ provided neuroprotection at subfemtomolar concentrations against toxicity associated with tetrodotoxin (electrical blockade), the beta-amyloid peptide (the Alzheimer's disease neurotoxin), N-methyl-D-aspartate (excitotoxicity), and the human immunodeficiency virus envelope protein."]. Checking the
 *other* rodent source is what turned a suspicion into a verdict.
 
 ### The scoping bug in my own classifier
 
 First pass called `GO:0045773` MIXED, because PMID:19047645's abstract contains an siRNA. Reading
 it: the siRNA is against **Fyn kinase**, not ADNP
-[PMID:19047645 "Pharmacological inhibition of Fyn kinase or expression of a Fyn kinase siRNA
-abolished NAP-mediated axon outgrowth."]. Fixed by scoping protein-perturbation markers to
+[source: PMID:19047645 "Pharmacological inhibition of Fyn kinase or expression of a Fyn kinase siRNA abolished NAP-mediated axon outgrowth."]. Fixed by scoping protein-perturbation markers to
 sentences that name ADNP. That changed the call on three references (PMID:15800376,
 PMID:15963648, PMID:19047645) and is recorded in `RESULTS.md`. The self-test that encodes this
 shape then caught a *second* defect in my own patterns: a bare `\bdisrupt` matched the title
@@ -156,9 +132,7 @@ gene product. Narrowed to require ADNP to be named as the thing lost.
   and would need a Crossref `relation`/`update-to` lookup.
 - **Four rat rows survive the check.** `GO:0030424` axon, `GO:0030425` dendrite, `GO:0043025`
   neuronal cell body and `GO:0005576` extracellular region rest on genuine immunodetection of the
-  ADNP protein [PMID:19130308 "The dentate gyrus (DG) of the normal rat brain contains
-  activity-dependent neuroprotective protein (ADNP) which is widely distributed in the cytoplasm
-  of neurons and astrocytes."]. Not everything in the block is an artefact, and saying so is part
+  ADNP protein [source: PMID:19130308 "The dentate gyrus (DG) of the normal rat brain contains activity-dependent neuroprotective protein (ADNP) which is widely distributed in the cytoplasm of neurons and astrocytes."]. Not everything in the block is an artefact, and saying so is part
   of the finding.
 
 ## 3. `GO:0044849` estrous cycle — decided from the definition, not the label
@@ -168,18 +142,13 @@ females, where the **endometrium is resorbed** if pregnancy does not occur." Hum
 catarrhines menstruate — the endometrium is shed. The formal taxon constraint is
 `only_in_taxon Theria`, which humans satisfy, **so the constraint does not block the annotation
 but the differentia in the definition does.** The rat annotation is separately weak: an IEP
-recording mRNA oscillation [PMID:16023261 "Significant increases in the expression of the VIP
-receptor type 2 (VPAC2) mRNA and parallel increases in a novel VIP responsive gene,
-activity-dependent neuroprotective protein (ADNP) mRNA were detected in the rat vagina during
-the estrus phase."]. REMOVE for human; the rat row is fine for rat, which is why
+recording mRNA oscillation [source: PMID:16023261 "Significant increases in the expression of the VIP receptor type 2 (VPAC2) mRNA and parallel increases in a novel VIP responsive gene, activity-dependent neuroprotective protein (ADNP) mRNA were detected in the rat vagina during the estrus phase."]. REMOVE for human; the rat row is fine for rat, which is why
 `source_status` is `SUPPORTS_SOURCE_BUT_NOT_TARGET` rather than `SOURCE_BAD`.
 
 ## 4. `GO:0009743` response to carbohydrate — an honest non-determination
 
 The rat IEP cites PMID:19130308, whose abstract describes L-NAME, 7-nitroindazole, ODQ and
-kainic acid — no carbohydrate [PMID:19130308 "Treatment with nitric oxide (NO) synthase (NOS)
-inhibitor N(G)-nitro-L: -arginine methyl ester (L: -NAME) caused a decrease in ADNP expression
-in granule cells which persisted 3 days post-treatment."]. The cached record has
+kainic acid — no carbohydrate [source: PMID:19130308 "Treatment with nitric oxide (NO) synthase (NOS) inhibitor N(G)-nitro-L: -arginine methyl ester (L: -NAME) caused a decrease in ADNP expression in granule cells which persisted 3 days post-treatment."]. The cached record has
 `full_text_available: false`. **I am not asserting the rat annotation is wrong** — the supporting
 experiment may be in the full text. I am declining to propagate an IEP across species, which is
 a claim about the human row only. MARK_AS_OVER_ANNOTATED, `root_cause: SOURCE_WEAK_OR_INFERRED`.
@@ -187,15 +156,11 @@ a claim about the human row only. MARK_AS_OVER_ANNOTATED, `root_cause: SOURCE_WE
 ## 5. `GO:0005576` extracellular region — a real measurement that still should not travel
 
 Unlike the rest of the rat block this is a genuine protein measurement
-[PMID:16845437 "In addition, ADNP-like immunoreactivity in the extracellular milieu of astrocytes
-increased by approximately 1.4 fold after incubation of the astrocytes with VIP."]. Three things
+[source: PMID:16845437 "In addition, ADNP-like immunoreactivity in the extracellular milieu of astrocytes increased by approximately 1.4 fold after incubation of the astrocytes with VIP."]. Three things
 hold it back: human ADNP has **no SIGNAL feature** (the FT table runs `CHAIN 1..1102` with no
 cleaved leader) and no non-classical secretion route has been proposed; UniProt lists only
 Nucleus and Chromosome; and the antibody was raised against the NAP epitope
-[PMID:16845437 "Here, we investigate the subcellular localization of ADNP through cell
-fractionation, gel electrophoresis, immunoblotting and immunocytochemistry using alpha-CNAP, an
-antibody directed to the neuroprotective NAP fragment that constitutes part of an N-terminal
-epitope of ADNP."], so it cannot distinguish full-length ADNP from a NAP-containing fragment in
+[source: PMID:16845437 "Here, we investigate the subcellular localization of ADNP through cell fractionation, gel electrophoresis, immunoblotting and immunocytochemistry using alpha-CNAP, an antibody directed to the neuroprotective NAP fragment that constitutes part of an N-terminal epitope of ADNP."], so it cannot distinguish full-length ADNP from a NAP-containing fragment in
 conditioned medium. MARK_AS_OVER_ANNOTATED, not REMOVE.
 
 Housekeeping: this row is the successor of `GO:0005615 extracellular space`, obsoleted
@@ -207,9 +172,7 @@ the GOA TSV has migrated — a harmless lag, noted so nobody reads it as a discr
 The campaign's standing lead is "a homeobox does not establish sequence-specific DNA binding".
 For ADNP it fails, and that is worth as much as a finding. The ISS/IEA route to `GO:0000977` and
 `GO:0000981` runs through mouse PMID:17222401, a ChIP at promoters
-[PMID:17222401 "The pluripotent P19 cells were used for ADNP-chromatin-immunoprecipitation,
-showing direct interactions with multiple relevant gene promoters including members of the
-up-regulated as well as the down-regulated gene clusters."] — and ChIP occupancy alone genuinely
+[source: PMID:17222401 "The pluripotent P19 cells were used for ADNP-chromatin-immunoprecipitation, showing direct interactions with multiple relevant gene promoters including members of the up-regulated as well as the down-regulated gene clusters."] — and ChIP occupancy alone genuinely
 would not distinguish direct recognition from tethering. Note **MGI read that same paper more
 conservatively as `GO:0003682` chromatin binding while ARUK-UCL read it as `GO:0000977` +
 `GO:0000981`**. The later ChAHP work vindicates the stronger reading independently of the paper
@@ -231,10 +194,8 @@ proxy; the reference-level count is the meaningful one.
 
 MODIFY targets:
 - HP1 rows → `GO:0070087 chromo shadow domain binding`. Proteins engage HP1 through PxVxL
-  docking on the chromo shadow domain [PMID:20562864 "Proteins generally interact with HP1
-  through a PxVxL (where x is any amino-acid residue) motif"], and ADNP's is conserved
-  [PMID:38960717 "the C-terminal HP1 interaction motif (PxVxL) (Thiru et al. 2004; Mosch et al.
-  2011) is well conserved"]. The scan is committed (`analyze_compara_donors.py`, `pxvxl_scan`,
+  docking on the chromo shadow domain [source: PMID:20562864 "Proteins generally interact with HP1 through a PxVxL (where x is any amino-acid residue) motif"], and ADNP's is conserved
+  [source: PMID:38960717 "the C-terminal HP1 interaction motif (PxVxL) (Thiru et al. 2004; Mosch et al. 2011) is well conserved"]. The scan is committed (`analyze_compara_donors.py`, `pxvxl_scan`,
   which also asserts Q9H2P0 is still 1102 aa before trusting any position): the single
   `P.V.[LMIV]` match is **PGVLL at 820–824**, immediately C-terminal to the homeobox — **but the
   same function reports 0.76 matches expected by chance** under the protein's own residue
@@ -283,15 +244,12 @@ no annotation here rests on the provider record.
 ## 10. Unresolved and recorded, not adjudicated
 
 - **Wnt direction.** PMID:32533114 has ADNP stabilising beta-catenin
-  [PMID:32533114 "Mechanistically, ADNP functions to stabilize β-Catenin through binding to its
-  armadillo domain which prevents its association with key components of the degradation complex:
-  Axin and APC."]; PMID:27903678 has ADNP repressing WNT in colorectal cancer. Both marked
+  [source: PMID:32533114 "Mechanistically, ADNP functions to stabilize β-Catenin through binding to its armadillo domain which prevents its association with key components of the degradation complex: Axin and APC."]; PMID:27903678 has ADNP repressing WNT in colorectal cancer. Both marked
   `DISPUTED`; GOA carries only the positive term.
 - **Neurite direction.** NAP promotes neurite outgrowth in culture, but Adnp knockdown in cortical
   pyramidal neurons *increases* basal dendrite number and axon length (PMID:36631597). Feeds the
   MARK_AS_OVER_ANNOTATED on `GO:0010976`/`GO:0045773`.
-- **Methyltransferase.** [PMID:41174994 "Immunoprecipitated fractions containing wild-type ADNP
-  exhibited methyltransferase activity, which was reduced by nonsense variants."] Overexpression
+- **Methyltransferase.** [source: PMID:41174994 "Immunoprecipitated fractions containing wild-type ADNP exhibited methyltransferase activity, which was reduced by nonsense variants."] Overexpression
   plus immunoprecipitate — a co-purifying enzyme is not excluded. No GO term proposed; reference
   flagged `LOW_QUALITY` for this claim specifically.
 - **ADNP2 has no review in this repo** (`genes/human/ADNP2/` absent from main), so the

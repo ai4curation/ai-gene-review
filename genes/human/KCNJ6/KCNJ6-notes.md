@@ -18,65 +18,35 @@
 ### What the protein is
 
 - Pore-forming subunit of G protein-gated inward rectifier K+ channels. Human Kir3.2 gives inward
-  rectifier currents in oocytes alone or with Kir3.1 [PMID:10659995 "homomeric Kir3.2c and
-  heteromeric Kir3.1/3.2c channels mediate, in our studies, inward currents with largest amplitude of
-  any other Kir3.0 channel combinations"].
-- G protein gating shown for the human islet clone [PMID:7592809 "co-injection of CIR plus GIRK2
-  along with M2 resulted in expression of carbachol-activated strong inwardly rectifying currents"].
-  It is not a KATP subunit [PMID:7592809 "Activators of KATP channels failed to elicit currents in
-  the presence or absence of co-expressed sulfonylurea receptor"], despite the cloning-era name
-  KATP-2 [PMID:7796919 "cloning of the gene (KCNJ6) encoding a putative subunit of a human
-  ATP-sensitive K-channel expressed in brain and beta-cells"].
+  rectifier currents in oocytes alone or with Kir3.1 [source: PMID:10659995 "homomeric Kir3.2c and heteromeric Kir3.1/3.2c channels mediate, in our studies, inward currents with largest amplitude of any other Kir3.0 channel combinations"].
+- G protein gating shown for the human islet clone [source: PMID:7592809 "co-injection of CIR plus GIRK2 along with M2 resulted in expression of carbachol-activated strong inwardly rectifying currents"].
+  It is not a KATP subunit [source: PMID:7592809 "Activators of KATP channels failed to elicit currents in the presence or absence of co-expressed sulfonylurea receptor"], despite the cloning-era name
+  KATP-2 [source: PMID:7796919 "cloning of the gene (KCNJ6) encoding a putative subunit of a human ATP-sensitive K-channel expressed in brain and beta-cells"].
 - Structures (mouse GIRK2, numbering = human + 2): PIP2 couples the G-loop and inner-helix gates
-  [PMID:21962516 "in the presence of PIP(2) the G loop gate and a second inner helix gate become
-  coupled, so that both gates open"]; an intracellular Na+ site [PMID:21962516 "We also identify a
-  strategically located Na(+) ion-binding site, which would allow intracellular Na(+) to modulate
-  GIRK channel activity"]; four G beta-gamma bind between subunits [PMID:23739333 "Short-range
-  atomic and long-range electrostatic interactions stabilize four βγ G-protein subunits at the
-  interfaces between four K(+) channel subunits, inducing a pre-open state of the channel"]; PIP2
-  docks the cytoplasmic domain [PMID:32844743 "In GIRK channels, they prepare the channel for
-  activation by Gβγ"].
-- Physiology: postsynaptic, not presynaptic, inhibition in hippocampus [PMID:9331358 "The outward
-  currents evoked by agonists for GABA(B) receptors, 5HT1A receptors, and adenosine A1 receptors
-  were essentially absent in mutant mice"]; GIRK2 homomers in nigral dopamine neurons
-  [PMID:16339040 "this current was completely absent in neurons from GIRK2 knock-out mice";
-  PMID:9920664 "The channels were localized specifically at the postsynaptic membrane on the
-  dendrites of dopaminergic neurons"]; analgesia [PMID:12493843 "opioid, alpha adrenergic,
-  muscarinic cholinergic, gamma-aminobutyric acid-B, and cannabinoid receptors are coupled with
-  postsynaptic GIRK2 channels in vivo"]; islets [PMID:18523799 "GIRK channels are responsible for a
-  major part of the electrical response to adrenaline in islet cells"].
-- Trafficking: SNX27 binds the C-terminal PDZ motif [PMID:17828261 "associating with the
-  C-terminal end of Kir3.3 and Kir3.2c (-ESKV)"]. The human canonical sequence ends in ESKV, so
+  [source: PMID:21962516 "in the presence of PIP(2) the G loop gate and a second inner helix gate become coupled, so that both gates open"]; an intracellular Na+ site [source: PMID:21962516 "We also identify a strategically located Na(+) ion-binding site, which would allow intracellular Na(+) to modulate GIRK channel activity"]; four G beta-gamma bind between subunits [source: PMID:23739333 "Short-range atomic and long-range electrostatic interactions stabilize four βγ G-protein subunits at the interfaces between four K(+) channel subunits, inducing a pre-open state of the channel"]; PIP2
+  docks the cytoplasmic domain [source: PMID:32844743 "In GIRK channels, they prepare the channel for activation by Gβγ"].
+- Physiology: postsynaptic, not presynaptic, inhibition in hippocampus [source: PMID:9331358 "The outward currents evoked by agonists for GABA(B) receptors, 5HT1A receptors, and adenosine A1 receptors were essentially absent in mutant mice"]; GIRK2 homomers in nigral dopamine neurons
+  [source: PMID:16339040 "this current was completely absent in neurons from GIRK2 knock-out mice"] [source: PMID:9920664 "The channels were localized specifically at the postsynaptic membrane on the dendrites of dopaminergic neurons"]; analgesia [source: PMID:12493843 "opioid, alpha adrenergic, muscarinic cholinergic, gamma-aminobutyric acid-B, and cannabinoid receptors are coupled with postsynaptic GIRK2 channels in vivo"]; islets [source: PMID:18523799 "GIRK channels are responsible for a major part of the electrical response to adrenaline in islet cells"].
+- Trafficking: SNX27 binds the C-terminal PDZ motif [source: PMID:17828261 "associating with the C-terminal end of Kir3.3 and Kir3.2c (-ESKV)"]. The human canonical sequence ends in ESKV, so
   P48051 corresponds to the GIRK2c splice form. UniProt lists no alternative products for P48051;
   GIRK2a (shorter, no PDZ motif) is described in rodents [PMID:28487514].
-- Loss of function in mouse: viable, normal cerebellum, seizures [PMID:9023358 "They also develop
-  spontaneous seizures and are more susceptible to pharmacologically induced seizures using a
-  gamma-aminobutyric acid antagonist"].
+- Loss of function in mouse: viable, normal cerebellum, seizures [source: PMID:9023358 "They also develop spontaneous seizures and are more susceptible to pharmacologically induced seizures using a gamma-aminobutyric acid antagonist"].
 
 ### Disease mechanism (carried into the dismech Keppen-Lubinsky entry)
 
-- Variants: p.Thr152del (two individuals) and p.Gly154Ser [PMID:25620207 "de novo heterozygous
-  mutations in KCNJ6 (GIRK2), which encodes an inwardly rectifying potassium channel"];
+- Variants: p.Thr152del (two individuals) and p.Gly154Ser [source: PMID:25620207 "de novo heterozygous mutations in KCNJ6 (GIRK2), which encodes an inwardly rectifying potassium channel"];
   p.Gly154Ser again with infantile spasms [PMID:41523402]; p.Gly154Cys, mild [PMID:36071510];
   p.Gly154Arg [PMID:34964963]; p.Leu171Arg, hyperkinetic movement disorder without lipodystrophy
   [PMID:29852244].
 - Mechanism class: altered function (toxic gain of function with a dominant-negative component),
   not haploinsufficiency.
-  - weaver G156S (= human G154S): [PMID:8630252 "the mutation leads to constitutive activation,
-    loss of monovalent cation selectivity, and increased sensitivity to three channel blockers"];
-    Na+ and Ca2+ permeable [PMID:8986828]; the null is not weaver-like [PMID:9023358 "the weaver
-    phenotypes arise from a gain-of-function mutation of GIRK2"].
-  - human G154C: [PMID:43080660 "loss of potassium selectivity, aberrant sodium permeation, and
-    loss of inward rectification, indicating a severe gain-of-function phenotype"].
+  - weaver G156S (= human G154S): [source: PMID:8630252 "the mutation leads to constitutive activation, loss of monovalent cation selectivity, and increased sensitivity to three channel blockers"];
+    Na+ and Ca2+ permeable [PMID:8986828]; the null is not weaver-like [source: PMID:9023358 "the weaver phenotypes arise from a gain-of-function mutation of GIRK2"].
+  - human G154C: [source: PMID:43080660 "loss of potassium selectivity, aberrant sodium permeation, and loss of inward rectification, indicating a severe gain-of-function phenotype"].
   - L171R (mouse L173R): constitutive non-selective current, Ca2+ entry, no G protein activation;
-    heteromers silent [PMID:29852244 "Expression of a tandem dimer containing GIRK1 and
-    GIRK2(p.Leu171Arg) did not lead to any currents, suggesting heterotetramers are not functional"].
-  - human G154S: [PMID:35411015 "We observe mutation-induced loss of selectivity, changes in ion
-    occupancy and altered filter geometry"; "We further present a functional characterization of
-    the human GIRK2G154S mutant validating our computational findings"].
-  - T152del: assayed as mouse Kir3.2 T154del among the selectivity-loss mutants [PMID:34881429
-    "Kir3.2 G156S permeates Li+ better than Rb+ , while T154del or L173R of Kir3.2 and T158A of
-    Kir3.4 permeate Rb+ better than Li+"]. That paper also reports a second, blocker-resistant
+    heteromers silent [source: PMID:29852244 "Expression of a tandem dimer containing GIRK1 and GIRK2(p.Leu171Arg) did not lead to any currents, suggesting heterotetramers are not functional"].
+  - human G154S: [source: PMID:35411015 "We observe mutation-induced loss of selectivity, changes in ion occupancy and altered filter geometry"] [source: PMID:35411015 "We further present a functional characterization of the human GIRK2G154S mutant validating our computational findings"].
+  - T152del: assayed as mouse Kir3.2 T154del among the selectivity-loss mutants [source: PMID:34881429 "Kir3.2 G156S permeates Li+ better than Rb+ , while T154del or L173R of Kir3.2 and T158A of Kir3.4 permeate Rb+ better than Li+"]. That paper also reports a second, blocker-resistant
     Li+-permeable route specific to G156S.
   - No functional data were found for p.Gly154Arg; its mechanism is inferred from position (see
     bioinformatics results).
@@ -145,13 +115,9 @@ evidence, not independent evidence.
   pattern, and proposes the same two term changes made in this review (GO:0008076 to GO:1902937;
   GO:1990573 to a non-directional or export term).
 - Adopted after checking the papers: Ca2+ permeability is not a general property of the variant
-  channels. Weaver GIRK2 is Ca2+-impermeable in mammalian cells [PMID:10794678 "when recombinant
-  GIRK2wv is expressed in mammalian cells it is impermeable to Ca(2+)"], and in weaver dopamine
-  neurons Ca2+ enters indirectly [PMID:15240766 "they mediate membrane depolarization and an
-  indirect Ca2+ influx through VGCC rather than via wvGIRK2 channels"]. Direct Ca2+ permeability is
-  reported for L171R on heterologous expression [PMID:29852244 "lost K+ selectivity and gained
-  Ca2+ permeability"] and for weaver in oocytes [PMID:8986828 "We also show that the wvGIRK2
-  channel is permeable to Ca2+"]. The difference may follow the expression system and not the
+  channels. Weaver GIRK2 is Ca2+-impermeable in mammalian cells [source: PMID:10794678 "when recombinant GIRK2wv is expressed in mammalian cells it is impermeable to Ca(2+)"], and in weaver dopamine
+  neurons Ca2+ enters indirectly [source: PMID:15240766 "they mediate membrane depolarization and an indirect Ca2+ influx through VGCC rather than via wvGIRK2 channels"]. Direct Ca2+ permeability is
+  reported for L171R on heterologous expression [source: PMID:29852244 "lost K+ selectivity and gained Ca2+ permeability"] and for weaver in oocytes [source: PMID:8986828 "We also show that the wvGIRK2 channel is permeable to Ca2+"]. The difference may follow the expression system and not the
   variant; the L171R result has not been tested in native tissue. The review
   description was narrowed accordingly.
 - Lead, not verified here: GTEx v8 median expression of KCNJ6 is reported as 0.025 TPM in
@@ -181,8 +147,7 @@ The local bioinformatics results were not given to it and are not quoted in it.
 - Own reading: the expression argument is the relevant one. A toxic cation leak can only harm cells
   that express the channel, so near-absent adipocyte expression argues for a neurally relayed
   origin (hypothalamic or autonomic), in line with GIRK2 in AgRP neurons controlling adiposity in
-  mice [PMID:37594983 "NPY/AgRP neuron-selective deletion of the GIRK2 subunit results in a
-  persistently increased excitability of the NPY/AgRP neurons"]. The IMPC null result is weak evidence either way, because the disease
+  mice [source: PMID:37594983 "NPY/AgRP neuron-selective deletion of the GIRK2 subunit results in a persistently increased excitability of the NPY/AgRP neurons"]. The IMPC null result is weak evidence either way, because the disease
   alleles are gain of function and the null is not a model of them.
 - Effect on the review: none yet. The knowledge gap (mechanism of the lipodystrophy) stands: the
   report narrows where to look but no experiment shows the route. If the expression figures are
@@ -192,8 +157,7 @@ The local bioinformatics results were not given to it and are not quoted in it.
 
 - Description: the Ca2+ statement now attributes the difference to the expression system (oocytes
   versus mammalian cells and native neurons), not to the variant, and notes that the L171R
-  case was reported without lipodystrophy [PMID:29852244 "similar to the Keppen-Lubinsky
-  syndrome but without lipodystrophy"].
+  case was reported without lipodystrophy [source: PMID:29852244 "similar to the Keppen-Lubinsky syndrome but without lipodystrophy"].
 - Both OpenScientist reports are now `file:` references in the review, with findings and a
   `reference_review` (correctness UNVERIFIED, since their figures were not re-derived).
 - Not done: pruning the 1.6 MB single-cell panel among the adipose report's artifacts. Provider
@@ -226,8 +190,7 @@ for the annotation decisions.
   without qualification. The review keeps the narrower statement by expression system
   [PMID:8986828, PMID:10794678, PMID:15240766].
 - New to this review, not adopted as annotations: an acrosomal plasma membrane pool in mouse and boar
-  sperm [PMID:22054410 "localized the GIRK2 K(+) containing channels to the acrosomal region of the
-  sperm plasma membrane"], which is ortholog evidence; R7-RGS/Gbeta5 deactivation kinetics; Ts65Dn
+  sperm [source: PMID:22054410 "localized the GIRK2 K(+) containing channels to the acrosomal region of the sperm plasma membrane"], which is ortholog evidence; R7-RGS/Gbeta5 deactivation kinetics; Ts65Dn
   dosage data.
 - Checked: PMID:42926686, PMID:41279669, PMID:39493862 and PMID:22054410 resolve in PubMed to the
   papers the report describes (the first two are bioRxiv preprints).
@@ -248,8 +211,6 @@ for the annotation decisions.
   already asserts gating by G beta-gamma, so a second core function on the binding term would restate
   it, and the term stays as its own annotation row.
 - Adopted from the same exchange: the core function description now says that the G beta-gamma site
-  and the selectivity filter are allosterically coupled [PMID:35411015 "This study identifies an
-  allosteric connection between the SF and a crucial activator binding site"]. The publication cache was
+  and the selectivity filter are allosterically coupled [source: PMID:35411015 "This study identifies an allosteric connection between the SF and a crucial activator binding site"]. The publication cache was
   refreshed to full text for this; the experimental half of the claim is the Ba2+ block result on
-  wild-type human GIRK2 [PMID:35411015 "In the presence of Gβγ, the affinity of block was about 2.5
-  times lower"], the other half is MD simulation.
+  wild-type human GIRK2 [source: PMID:35411015 "In the presence of Gβγ, the affinity of block was about 2.5 times lower"], the other half is MD simulation.

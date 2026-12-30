@@ -95,13 +95,9 @@ Checked:
   projection is grounded in experiment, not circular.
 - PMID:19797704 (full text): the mitochondrial forms are short intra-exonic splice
   (IES) products (SUR2A-55, SUR2B-55), shown by GFP/MitoTracker overlap
-  [PMID:19797704 "Like the positive control mitoGFP, green signals in the SUR2 IES
-  variant-GFP fusions overlapped with MitoTracker staining, suggesting that both
-  variants were localized to mitochondria."]. The paper isolated mitochondrial
+  [source: PMID:19797704 "Like the positive control mitoGFP, green signals in the SUR2 IES variant-GFP fusions overlapped with MitoTracker staining, suggesting that both variants were localized to mitochondria."]. The paper isolated mitochondrial
   membranes but does not report a sub-mitochondrial assay; the inner-membrane
-  location appears only as background on mitoKATP [PMID:19797704 "In addition to a
-  sarcolemmal location,13 KATP is present in the inner membrane of mitochondria
-  (mitoKATP)."].
+  location appears only as background on mitoKATP [source: PMID:19797704 "In addition to a sarcolemmal location,13 KATP is present in the inner membrane of mitochondria (mitoKATP)."].
 - UniProt O60706: no mitochondrial location in the curated SUBCELLULAR LOCATION
   (Membrane, multi-pass); the canonical isoforms are plasma-membrane KATP subunits.
 

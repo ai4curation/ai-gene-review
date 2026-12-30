@@ -12,13 +12,13 @@ catabolic pathway: hydrolysis of 4-fumarylacetoacetate to fumarate + acetoacetat
 - Cytosolic; mainly expressed in liver and kidney [UniProt TISSUE SPECIFICITY: "Mainly expressed in liver and kidney. Lower levels are also detected in many other tissues."].
 
 ### Direct experimental support for catalysis (human enzyme)
-[PMID:1998338 "Transient expression of this FAH cDNA in transfected CV-1 mammalian cells resulted in the synthesis of an immunoreactive protein comigrating with purified human liver FAH on SDS-PAGE and having enzymatic activity as shown by the hydrolysis of the natural substrate fumarylacetoacetate."] — TAS annotation to GO:0004334 (PINC). This is the human FAH cloning/expression paper; abstract-only cache but establishes human FAH catalyzes the FAA hydrolysis reaction and that the in vivo dimer is a homodimer.
+[source: PMID:1998338 "Transient expression of this FAH cDNA in transfected CV-1 mammalian cells resulted in the synthesis of an immunoreactive protein comigrating with purified human liver FAH on SDS-PAGE and having enzymatic activity as shown by the hydrolysis of the natural substrate fumarylacetoacetate."] — TAS annotation to GO:0004334 (PINC). This is the human FAH cloning/expression paper; abstract-only cache but establishes human FAH catalyzes the FAA hydrolysis reaction and that the in vivo dimer is a homodimer.
 
 ## Pathway placement / BP
 
 - UniProt PATHWAY: "Amino-acid degradation; L-phenylalanine degradation; acetoacetate and fumarate from L-phenylalanine: step 6/6." (UniPathway UPA00139/UER00341). L-Phe is first converted to L-Tyr (PAH), so FAH is the terminal step of both Tyr and Phe catabolism.
 - Reactome R-HSA-71181 "FAH cleaves 4FAA": "This is the final step of tyrosine degradation."
-- Tyrosine catabolic pathway (last enzyme): [PMID:9305902 "HT1 is due to mutations in the fumarylacetoacetate hydrolase gene Fah, encoding the last enzyme in the tyrosine catabolic pathway."] — supports GO:0006572 (TAS).
+- Tyrosine catabolic pathway (last enzyme): [source: PMID:9305902 "HT1 is due to mutations in the fumarylacetoacetate hydrolase gene Fah, encoding the last enzyme in the tyrosine catabolic pathway."] — supports GO:0006572 (TAS).
 
 ### Homogentisate catabolic process (GO:1902000, IBA)
 Homogentisate (2,5-dihydroxyphenylacetate) is the intermediate produced by HPD from
@@ -39,7 +39,7 @@ necrosis/cirrhosis, hepatocellular carcinoma risk, and renal tubular dysfunction
 with nitisinone (NTBC, an HPD inhibitor blocking the pathway upstream) plus Tyr/Phe-restricted
 diet.
 - dismech Tyrosinemia_Type_I.yaml: "FAH deficiency leads to accumulation of toxic intermediates including fumarylacetoacetate (FAA), maleylacetoacetate (MAA), and succinylacetone (SA). FAA directly injures hepatocytes through mitochondrial cytochrome c release with caspase-mediated apoptosis."
-- Apoptosis mechanism [PMID:9305902 "accumulation of fumarylacetoacetate, maleylacetoacetate, or succinylacetone seems to trigger the endogenous process of apoptosis in hepatocytes that lack fumarylacetoacetate hydrolase activity."]
+- Apoptosis mechanism [source: PMID:9305902 "accumulation of fumarylacetoacetate, maleylacetoacetate, or succinylacetone seems to trigger the endogenous process of apoptosis in hepatocytes that lack fumarylacetoacetate hydrolase activity."]
 - Many disease-causing loss-of-activity missense variants documented (e.g. N16I, A134D, C193R, D233V, W234G, R381G) [UniProt VARIANT features].
 
 ## Annotation-by-annotation reasoning

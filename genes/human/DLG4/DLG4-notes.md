@@ -31,6 +31,6 @@ The current official GO:0099562 definition says presynaptic despite its postsyna
 Rows: GO:0005783 IEA (GO_REF:0000107, from mouse Q62108) and ISS (GO_REF:0000024, mouse Q62108), both `located_in`; no ER sub-compartment rows.
 
 - QuickGO: the only GO:0005783 annotation on mouse Q62108 is IDA from PMID:16814779 (Miyazaki et al. 2006, BSRP knockout; abstract only, no PMC id).
-- The abstract is about BSRPs: [PMID:16814779 "BSRPs were predominantly expressed in the soma and dendrites of neurons and localized in the endoplasmic reticulum (ER)."] It does not say what the PSD-95 experiment was (an ER-localized protein, or a synaptic comparator).
+- The abstract is about BSRPs: [source: PMID:16814779 "BSRPs were predominantly expressed in the soma and dendrites of neurons and localized in the endoplasmic reticulum (ER)."] It does not say what the PSD-95 experiment was (an ER-localized protein, or a synaptic comparator).
 - PSD-95 is a cytosolic palmitoylated scaffold with no signal peptide or TM; any ER pool would be at the root.
 - Outcome: both rows stay UNDECIDED (cannot read the source). If the full text shows PSD-95 only as a marker of another compartment, MARK_AS_OVER_ANNOTATED.

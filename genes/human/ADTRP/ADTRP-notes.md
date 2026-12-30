@@ -49,16 +49,9 @@ negative and is worth recording as such.
 Measured, in `PMID:27018888` (cached with `full_text_available: true`, read in full):
 
 - ADTRP-transfected HEK293T membrane lysates hydrolyse FAHFAs and *not* other lipid classes —
-  [PMID:27018888 "The membrane lysates of hAIG1- and hADTRP-transfected HEK293T cells showed
-  negligible hydrolytic activity above a mock-transfected control proteome with the majority of
-  tested lipid substrates, including common classes of (lyso)-phospholipids and neutral lipids"]
-- both catalytic residues are required — [PMID:27018888 "The FAHFA hydrolase activities of AIG1
-  and ADTRP were abolished by mutating their putative catalytic nucleophilic residues Thr-43 and
-  Thr-47, respectively"] and [PMID:27018888 "We also tested the H134A mutant of AIG1 and H131A
-  mutant of ADTRP and found that these proteins showed no detectable FAHFA hydrolase activity
-  above a mock-transfected control"]
-- substrate preference — [PMID:27018888 "AIG1 and ADTRP displayed a preference for FAHFAs with
-  branching distal from the carboxylate head group of the lipids"]
+  [source: PMID:27018888 "The membrane lysates of hAIG1- and hADTRP-transfected HEK293T cells showed negligible hydrolytic activity above a mock-transfected control proteome with the majority of tested lipid substrates, including common classes of (lyso)-phospholipids and neutral lipids"]
+- both catalytic residues are required — [source: PMID:27018888 "The FAHFA hydrolase activities of AIG1 and ADTRP were abolished by mutating their putative catalytic nucleophilic residues Thr-43 and Thr-47, respectively"] and [source: PMID:27018888 "We also tested the H134A mutant of AIG1 and H131A mutant of ADTRP and found that these proteins showed no detectable FAHFA hydrolase activity above a mock-transfected control"]
+- substrate preference — [source: PMID:27018888 "AIG1 and ADTRP displayed a preference for FAHFAs with branching distal from the carboxylate head group of the lipids"]
 
 The residues are in the UniProt feature table with experimental evidence, so the mechanism can be
 cited from UniProt rather than from a provider narrative:
@@ -106,9 +99,7 @@ It reaches 86 gene products: 40 Vertebrata, 25 invertebrate Metazoa, 14 Fungi, 5
 My first reading was that clade **heterogeneity** justified the general MF and therefore made the
 specific BP unwarranted. That reasoning does not survive measurement.
 
-Prompted by a sentence in the very paper I was citing — [PMID:27018888 "The HHpred search results,
-however, uncovered a distinct set of uncharacterized AIG1/ADTRP-like proteins that possess the
-conserved Thr and His residues and are found in non-mammalian eukaryotic organisms"] — I aligned
+Prompted by a sentence in the very paper I was citing — [source: PMID:27018888 "The HHpred search results, however, uncovered a distinct set of uncharacterized AIG1/ADTRP-like proteins that possess the conserved Thr and His residues and are found in non-mammalian eukaryotic organisms"] — I aligned
 all 85 other recipients to ADTRP, requiring the aligned column to land on ADTRP's own annotated
 SITE positions:
 
@@ -211,9 +202,7 @@ Nothing on this gene earns a `REMOVE`. To be explicit about which category each 
 
 `PMID:28341552` is annotated `GO:2000402 negative regulation of lymphocyte migration` (IMP,
 BHF-UCL). Cell-type words in the cached abstract: **monocyte 4, lymphocyte 0, leukocyte 0**. The
-phenotype is [PMID:28341552 "Knockdown of ADTRP expression by siRNA promoted oxidized-LDL-mediated
-monocyte adhesion to ECs and transendothelial migration of monocytes, inhibited EC proliferation
-and migration, and increased apoptosis"].
+phenotype is [source: PMID:28341552 "Knockdown of ADTRP expression by siRNA promoted oxidized-LDL-mediated monocyte adhesion to ECs and transendothelial migration of monocytes, inhibited EC proliferation and migration, and increased apoptosis"].
 
 Both closures were fetched before calling this a granularity problem:
 
@@ -244,8 +233,7 @@ pattern so a zero cannot be a broken scan:
 | `localization` | 0 | | `fahfa` | 67 |
 
 What that paper shows is recovery in the membrane fraction plus six topology predictors —
-[PMID:27018888 "and found that these programs consistently predicted that both the conserved Thr
-and His residues of AIG1 and ADTRP were located within transmembrane domains of these proteins"].
+[source: PMID:27018888 "and found that these programs consistently predicted that both the conserved Thr and His residues of AIG1 and ADTRP were located within transmembrane domains of these proteins"].
 That supports `GO:0016020 membrane`, which the same paper is separately and correctly cited for by
 IDA — not `GO:0005886`.
 
@@ -309,9 +297,7 @@ it provided is cited alongside the primary `PMID:32445923` quotes, which carry t
 ## What TFPI regulation is, mechanistically — so no MF is inferred from it
 
 `PMID:32445923` resolves it: the DNA-binding protein is **POU1F1**, not ADTRP —
-[PMID:32445923 "Deletion of POU1F1-binding site or knockdown of POU1F1 expression abolished
-ADTRP-mediated transcription of TFPI."] and [PMID:32445923 "ChIP and EMSA demonstrated that POU1F1
-binds to the ADTRP response element."]. ADTRP sits upstream of a transcription factor. That is why
+[source: PMID:32445923 "Deletion of POU1F1-binding site or knockdown of POU1F1 expression abolished ADTRP-mediated transcription of TFPI."] and [source: PMID:32445923 "ChIP and EMSA demonstrated that POU1F1 binds to the ADTRP response element."]. ADTRP sits upstream of a transcription factor. That is why
 `GO:0010628` is retained as a process and **no DNA-binding or transcription-factor molecular
 function is proposed**.
 

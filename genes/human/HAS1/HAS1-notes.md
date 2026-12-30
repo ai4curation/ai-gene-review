@@ -11,11 +11,11 @@ the cached primary publications.
 HAS1 is a processive plasma-membrane hyaluronan synthase. Reactome summarizes the
 human paralogs as integral membrane dual-action glycosyltransferases that use
 UDP-GlcA and UDP-GlcNAc to polymerize HA and extrude it from the cell
-`[Reactome:R-HSA-2160851]`. The original HAS1 cDNA cloning paper established that
+[Reactome:R-HSA-2160851]. The original HAS1 cDNA cloning paper established that
 human HAS1 expression increases hyaluronan production in transfected cells and
-confers hyaluronan-dependent CD44 adhesiveness `[PMID:8798544]`. Spicer et al.
+confers hyaluronan-dependent CD44 adhesiveness [PMID:8798544]. Spicer et al.
 reported that the three human/mouse HAS genes encode predicted plasma-membrane
-proteins with multiple transmembrane domains `[PMID:9169154]`.
+proteins with multiple transmembrane domains [PMID:9169154].
 
 The PAINT family review keeps the broad root `GO:0000271` polysaccharide
 biosynthetic process placement because it is sound for processive polymer
@@ -30,14 +30,14 @@ from the LUCA root to the vertebrate HAS clade.
 Fluorescence resonance energy transfer and proximity ligation assays showed that
 human HAS1, HAS2 and HAS3 form homomeric and heteromeric complexes with each other
 and that HAS-containing complexes are detected in both Golgi apparatus and plasma
-membrane `[PMID:25795779]`. I kept the complex and Golgi rows as supported but
+membrane [PMID:25795779]. I kept the complex and Golgi rows as supported but
 non-core because they describe assembly or trafficking pools around the core
 plasma-membrane polymerase.
 
 The PDGF response row is kept as a non-core stimulus response: PDGF-BB induced
-HAS1 and HAS2-linked hyaluronan synthesis in fibroblasts `[PMID:17324121]`. The
+HAS1 and HAS2-linked hyaluronan synthesis in fibroblasts [PMID:17324121]. The
 cell-adhesion TAS row from the original HAS1 cloning paper was marked
 over-annotated because HAS1 produces the HA matrix ligand rather than itself
-performing cell adhesion `[PMID:8798544]`. The fibrosarcoma migration row from
+performing cell adhesion [PMID:8798544]. The fibrosarcoma migration row from
 `PMID:19577615` was generalized away from fibroblast migration because the
 abstract supports HT1080 motility, not normal fibroblast identity.

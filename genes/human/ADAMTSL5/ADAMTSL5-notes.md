@@ -17,8 +17,8 @@ disordered segment (331–361).
 The campaign brief flagged "the ADAMTSL proteins lack the catalytic metalloprotease
 domain" as a lead to establish. It holds for ADAMTSL5, on three independent lines:
 
-- UniProt CAUTION: [file:human/ADAMTSL5/ADAMTSL5-uniprot.txt "lacks the metalloprotease and disintegrin-like domains which are typical of that family"]
-- The gene's own primary paper: [PMID:23010571 "In contrast to ADAMTS proteases, ADAMTSLs lack a catalytic domain and thus have no proteolytic activity."]
+- UniProt CAUTION: [source: file:human/ADAMTSL5/ADAMTSL5-uniprot.txt "lacks the metalloprotease and disintegrin-like domains which are typical of that family"]
+- The gene's own primary paper: [source: PMID:23010571 "In contrast to ADAMTS proteases, ADAMTSLs lack a catalytic domain and thus have no proteolytic activity."]
 - Sequence scan (this review): the zinc-binding signature `HExxHxxGxxHD` is absent, and
   there is **no `HExxH` substring at all** in the 481-residue sequence. Its InterPro
   match set contains no peptidase/reprolysin (M12B) signature.
@@ -44,13 +44,13 @@ UniProt-assigned) into one. Restored to 12 so every row gets its own verdict.
 `GO:0031012 extracellular matrix` IDA ×2, `GO:0005576 extracellular region` IDA.
 
 Heparin binding is well documented and localised to the NTR module:
-[PMID:23010571 "only the C-terminal fragment containing the NTR-module was retained by the heparin matrix"],
+[source: PMID:23010571 "only the C-terminal fragment containing the NTR-module was retained by the heparin matrix"],
 with the interaction shown to be ionic
-[PMID:23010571 "0.5 and 1M NaCl substantially eluted the bound proteins, indicative of an ionic interaction between ADAMTSL5 and heparin"].
+[source: PMID:23010571 "0.5 and 1M NaCl substantially eluted the bound proteins, indicative of an ionic interaction between ADAMTSL5 and heparin"].
 
 Microfibril binding rests on direct affinity co-isolation with both fibrillins plus
 colocalisation:
-[PMID:23010571 "Taken together, the findings are consistent with specific binding of ADAMTSL5 to fibrillin-1 and fibrillin-2 and to their macromolecular assemblies, i.e., fibrillin microfibrils."]
+[source: PMID:23010571 "Taken together, the findings are consistent with specific binding of ADAMTSL5 to fibrillin-1 and fibrillin-2 and to their macromolecular assemblies, i.e., fibrillin microfibrils."]
 `GO:0050436` is_a `GO:0050840 extracellular matrix binding`, and there is **no
 "fibrillin binding" term in GO** (OLS returns nothing), so `GO:0050436` is the most
 specific molecular function available.
@@ -60,7 +60,7 @@ added to fibroblast cultures rather than native protein, which by the campaign's
 of thumb leans toward IMP. I did not overturn the curators' IDA calls — for a secreted
 protein this is standard practice, and the authors ran a non-permeabilised staining
 control confirming the signal was extracellular
-[PMID:23010571 "suggesting that the stained structures were extracellular and corresponded to fibrillin-1 containing microfibrils in ECM"].
+[source: PMID:23010571 "suggesting that the stained structures were extracellular and corresponded to fibrillin-1 containing microfibrils in ECM"].
 
 ### ACCEPT — `GO:0031012` IBA, and it is unusually well founded
 
@@ -95,7 +95,7 @@ Two independent legs:
    familiar "a domain's name is not an activity" failure moved one aspect over: **a
    family signature too broad to carry a process**.
 2. **The only direct test of it was negative.**
-   [PMID:23010571 "However, comparison of microfibril density in fBNL cell cultures grown in the presence of ADAMTSL5 or vector conditioned medium, did not identify a consistent difference (data not shown)."]
+   [source: PMID:23010571 "However, comparison of microfibril density in fBNL cell cultures grown in the presence of ADAMTSL5 or vector conditioned medium, did not identify a consistent difference (data not shown)."]
    The abstract puts it as colocalisation "but without discernible effect on microfibril
    assembly". Direct binding to fibronectin was also not supported.
 
@@ -205,17 +205,17 @@ with elastin" — and contradicts the ciliary zonule, a fibrillin-microfibril st
 essentially devoid of elastin (the reason FBN1 mutations cause ectopia lentis).
 ADAMTSL5's own expression pattern is a further mismatch: cartilage and bone are not
 elastic-fibre tissues
-[PMID:23010571 "Immunostaining during mouse organogenesis identified ADAMTSL5 in musculoskeletal tissues such as skeletal muscle, cartilage and bone, as well as in many epithelia."]
+[source: PMID:23010571 "Immunostaining during mouse organogenesis identified ADAMTSL5 in musculoskeletal tissues such as skeletal muscle, cartilage and bone, as well as in many epithelia."]
 
 ## Non-GO biology (informs `description`, not annotations)
 
 - **Psoriasis autoantigen.** ADAMTSL5 is an HLA-C\*06:02-presented melanocyte
-  autoantigen [PMID:26621454 "we identified ADAMTS-like protein 5 (ADAMTSL5) as an HLA-C*06:02-presented melanocytic autoantigen of the Vα3S1/Vβ13S1 TCR"].
+  autoantigen [source: PMID:26621454 "we identified ADAMTS-like protein 5 (ADAMTSL5) as an HLA-C*06:02-presented melanocytic autoantigen of the Vα3S1/Vβ13S1 TCR"].
   The recognised peptide `VRSRRCLRL` maps to **residues 67–75**, inside the TSP type-1
   domain (verified against the UniProt sequence). This is a property of the peptide in
   an MHC groove, not a molecular function of the secreted protein, so it generates no
   GO annotation.
-- **Hepatocellular carcinoma.** [PMID:33197513 "ADAMTSL5 targeting interfered with tumorigenic properties of HCC cells in vitro and in vivo, whereas ADAMTSL5 overexpression conferred tumorigenicity to pre-tumoural hepatocytes sensitized to transformation by a modest level of MET receptor expression."]
+- **Hepatocellular carcinoma.** [source: PMID:33197513 "ADAMTSL5 targeting interfered with tumorigenic properties of HCC cells in vitro and in vivo, whereas ADAMTSL5 overexpression conferred tumorigenicity to pre-tumoural hepatocytes sensitized to transformation by a modest level of MET receptor expression."]
   Knockdown/overexpression in a cancer context; I did not propose a signalling GO term
   from it, since the RTK effects are downstream and the mechanism connecting a secreted
   ECM protein to receptor levels is not established.

@@ -3,7 +3,7 @@
 UniProt: Q96J66 (MRP8_HUMAN). HGNC:14639. Chromosome 16q12.1, tandemly duplicated with ABCC12.
 NCBI Gene 85320. 1382 aa, full-length ABCC/MRP topology (two TMD-NBD halves; 12 TM helices
 predicted; two Walker-A ATP-binding sites at 544-551 and 1175-1182). No rodent ortholog
-[file:human/ABCC11/ABCC11-uniprot.txt "This protein has no ortholog in rodents"].
+[source: file:human/ABCC11/ABCC11-uniprot.txt "This protein has no ortholog in rodents"].
 
 ## Core biology
 
@@ -16,29 +16,29 @@ It belongs to the ABC transporter superfamily, ABCC family, conjugate transporte
 
 - Cyclic nucleotide efflux: ectopic MRP8 lowers basal cAMP/cGMP and enhances cyclic
   nucleotide extrusion; competent in in vitro cAMP and cGMP transport
-  [PMID:12764137 "ectopic expression of MRP8 reduces basal intracellular levels of cAMP and cGMP and enhances cellular extrusion of cyclic nucleotides"]
-  [PMID:12764137 "MRP8 is an amphipathic anion transporter that is able to efflux cAMP and cGMP"]
-  [PMID:15537867 "MRP8 is competent in the in vitro transport of cAMP and cGMP"].
+  [source: PMID:12764137 "ectopic expression of MRP8 reduces basal intracellular levels of cAMP and cGMP and enhances cellular extrusion of cyclic nucleotides"]
+  [source: PMID:12764137 "MRP8 is an amphipathic anion transporter that is able to efflux cAMP and cGMP"]
+  [source: PMID:15537867 "MRP8 is competent in the in vitro transport of cAMP and cGMP"].
 - Glutathione S-conjugates (LTC4, DNP-SG), steroid sulfates (DHEAS, estrone-3-sulfate),
   glucuronide E217betaG, monoanionic bile acids (glycocholate, taurocholate), methotrexate
-  [PMID:15537867 "the glutathione S-conjugates leukotriene C4 and dinitrophenyl S-glutathione, steroid sulfates such as dehydroepiandrosterone 3-sulfate (DHEAS) and estrone 3-sulfate, glucuronides such as estradiol 17-beta-D-glucuronide"].
+  [source: PMID:15537867 "the glutathione S-conjugates leukotriene C4 and dinitrophenyl S-glutathione, steroid sulfates such as dehydroepiandrosterone 3-sulfate (DHEAS) and estrone 3-sulfate, glucuronides such as estradiol 17-beta-D-glucuronide"].
   Kinetics: DHEAS Km 13 uM; E217betaG Km 62.9 uM; methotrexate Km 957 uM (PMID:15537867).
 - Apical efflux pump for steroid sulfates; axonal protein; ATP-dependent DHEAS transport
   Km 21 uM in inside-out plasma membrane vesicles
-  [PMID:16359813 "an apical efflux pump for steroid sulfates"]
-  [PMID:16359813 "Inside-out plasma membrane vesicles containing recombinant ABCC11 mediated ATP-dependent transport of dehydroepiandrosterone 3-sulfate with a Km value of 21 microM"].
+  [source: PMID:16359813 "an apical efflux pump for steroid sulfates"]
+  [source: PMID:16359813 "Inside-out plasma membrane vesicles containing recombinant ABCC11 mediated ATP-dependent transport of dehydroepiandrosterone 3-sulfate with a Km value of 21 microM"].
 - Xenobiotic/drug efflux and resistance: confers resistance to 5-FU, 5-FdUR, ddC, PMEA by
   transporting the active metabolite 5-FdUMP
-  [PMID:12764137 "MRP8 is able to confer resistance to fluoropyrimidines by mediating the MgATP-dependent transport of 5'-fluoro-2'-deoxyuridine monophosphate"]
-  [PMID:25896536 "an efflux transporter for anionic lipophilic compounds, conferring resistance to antiviral and anticancer agents like 5-fluorouracil (5-FU)"].
+  [source: PMID:12764137 "MRP8 is able to confer resistance to fluoropyrimidines by mediating the MgATP-dependent transport of 5'-fluoro-2'-deoxyuridine monophosphate"]
+  [source: PMID:25896536 "an efflux transporter for anionic lipophilic compounds, conferring resistance to antiviral and anticancer agents like 5-fluorouracil (5-FU)"].
   T546M variant markedly reduces 5-FdUMP transport
-  [PMID:25896536 "exhibiting markedly reduced transport function of 5-FdUMP, the active cytotoxic metabolite of 5-FU"].
+  [source: PMID:25896536 "exhibiting markedly reduced transport function of 5-FdUMP, the active cytotoxic metabolite of 5-FU"].
 
 ### Localization
 
 - Plasma/cell membrane (polytopic integral membrane protein); apical cell membrane in
   polarized MDCK cells; axonal membranes of CNS/PNS (PMID:16359813).
-  [PMID:16359813 "ABCC11 was expressed in polarized Madin-Darby canine kidney cells where it was sorted to the apical membrane"].
+  [source: PMID:16359813 "ABCC11 was expressed in polarized Madin-Darby canine kidney cells where it was sorted to the apical membrane"].
 - Intracellular granules / large vacuoles and luminal membrane in cerumen gland secretory
   cells (PMID:19383836); cytoplasmic vesicle membrane (PMID:25896536) — intracellular
   trafficking/storage pools, non-core.
@@ -50,7 +50,7 @@ It belongs to the ABC transporter superfamily, ABCC family, conjugate transporte
 - Earwax type and axillary odor: SNP 538G>A (Gly180Arg) determines dry (recessive) vs wet
   earwax; the Arg180 variant lacks N-glycosylation, is recognized as misfolded in the ER
   and undergoes proteasomal degradation
-  [PMID:19383836 "This SNP variant lacking N-linked glycosylation is recognized as a misfolded protein in the endoplasmic reticulum and readily undergoes ubiquitination and proteasomal degradation, which determines the dry type of earwax as a mendelian trait with a recessive phenotype"].
+  [source: PMID:19383836 "This SNP variant lacking N-linked glycosylation is recognized as a misfolded protein in the endoplasmic reticulum and readily undergoes ubiquitination and proteasomal degradation, which determines the dry type of earwax as a mendelian trait with a recessive phenotype"].
 - Apocrine odorant-precursor secretion (glutamine and Cys-Gly-S conjugates of
   3-methyl-3-sulfanylhexanol) per UniProt FUNCTION (PMID:19710689, not in cache).
 
@@ -78,9 +78,7 @@ It belongs to the ABC transporter superfamily, ABCC family, conjugate transporte
 
 Steroid-sulfate (DHEAS) efflux is ABCC11's highest-affinity characterized endogenous activity
 (DHEAS Km ~21 µM; also estrone 3-sulfate) and the basis of its description as "an apical efflux
-pump for steroid sulfates" [PMID:16359813 "an ATP-dependent efflux pump for steroid sulfates,
-including dehydroepiandrosterone 3-sulfate"; "mediated ATP-dependent transport of
-dehydroepiandrosterone 3-sulfate with a Km value of 21 microM"]. GO has no current
+pump for steroid sulfates" [source: PMID:16359813 "an ATP-dependent efflux pump for steroid sulfates, including dehydroepiandrosterone 3-sulfate"] [source: PMID:16359813 "mediated ATP-dependent transport of dehydroepiandrosterone 3-sulfate with a Km value of 21 microM"]. GO has no current
 molecular-function (or biological-process) term for ABC-type steroid sulfate transport — the
 fitting terms are obsolete — so this activity is captured as a core function via
 `proposed_molecular_function` pointing to a new `proposed_new_terms` entry ("ABC-type steroid

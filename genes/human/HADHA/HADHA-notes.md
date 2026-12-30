@@ -23,42 +23,24 @@ trifunctional enzyme subunit beta/HADHB bears the 3-ketoacyl-CoA thiolase activi
 ## Key experimental evidence
 
 Subunit-specific activity assignment — the definitive paper:
-[PMID:8135828 "Expression of this cDNA in mammalian cells yielded a polypeptide with the
-long-chain enoyl-CoA hydratase and long-chain 3-hydroxyacyl-CoA dehydrogenase activities."
-(alpha-subunit); and beta-subunit cDNA "yielded a polypeptide with the long-chain
-3-ketoacyl-CoA thiolase activity."] This is the basis for assigning hydratase+dehydrogenase
+[source: PMID:8135828 "Expression of this cDNA in mammalian cells yielded a polypeptide with the long-chain enoyl-CoA hydratase and long-chain 3-hydroxyacyl-CoA dehydrogenase activities."] [source: PMID:8135828 "yielded a polypeptide with the long-chain 3-ketoacyl-CoA thiolase activity."] ((alpha-subunit); and beta-subunit cDNA) This is the basis for assigning hydratase+dehydrogenase
 to HADHA and thiolase to HADHB.
 
 Original multifunctional-enzyme characterization (whole complex, did not separate subunit
 activities; full_text_unavailable):
-[PMID:1550553 "In addition to 3-hydroxyacyl-CoA dehydrogenase activity, the enzyme possesses
-2-enoyl-CoA hydratase and 3-ketoacyl-CoA thiolase activities which cannot be separated from
-the dehydrogenase."] Also: "gives maximum activity with 3-ketoacyl-CoA substrates of C10 to
+[source: PMID:1550553 "In addition to 3-hydroxyacyl-CoA dehydrogenase activity, the enzyme possesses 2-enoyl-CoA hydratase and 3-ketoacyl-CoA thiolase activities which cannot be separated from the dehydrogenase."] Also: "gives maximum activity with 3-ketoacyl-CoA substrates of C10 to
 C16 acyl-chain length" — long-chain specificity.
 
 Catalytic heterogeneity in patient enzymes (full_text_unavailable):
-[PMID:8163672 "We examined the enzyme protein and biosynthesis of human trifunctional protein
-harboring enoyl-CoA hydratase, 3-hydroxyacyl-CoA dehydrogenase, and 3-ketoacyl-CoA thiolase
-activity in cultured skin fibroblasts from two patients with long-chain 3-hydroxyacyl-CoA
-dehydrogenase deficiency."]
+[source: PMID:8163672 "We examined the enzyme protein and biosynthesis of human trifunctional protein harboring enoyl-CoA hydratase, 3-hydroxyacyl-CoA dehydrogenase, and 3-ketoacyl-CoA thiolase activity in cultured skin fibroblasts from two patients with long-chain 3-hydroxyacyl-CoA dehydrogenase deficiency."]
 
 ## Structure / complex / localization
 
 Cryo-EM (full_text_unavailable):
-[PMID:29915090 "The mitochondrial trifunctional protein (TFP) catalyzes three reactions in
-the fatty acid beta-oxidation process." / "Here we report a 4.2-Å cryo-electron microscopy
-α2β2 tetrameric structure of the human TFP." / "A concave surface of the TFP tetramer
-interacts with the detergent molecules in the structure, suggesting that this region is
-involved in associating with the membrane."]
+[source: PMID:29915090 "The mitochondrial trifunctional protein (TFP) catalyzes three reactions in the fatty acid beta-oxidation process."] [source: PMID:29915090 "Here we report a 4.2-Å cryo-electron microscopy α2β2 tetrameric structure of the human TFP."] [source: PMID:29915090 "A concave surface of the TFP tetramer interacts with the detergent molecules in the structure, suggesting that this region is involved in associating with the membrane."]
 
 Crystal structure / metabolon, places active sites (full_text_unavailable):
-[PMID:30850536 "Membrane-bound mitochondrial trifunctional protein (TFP) catalyzes
-β-oxidation of long chain fatty acyl-CoAs, employing 2-enoyl-CoA hydratase (ECH),
-3-hydroxyl-CoA dehydrogenase (HAD), and 3-ketothiolase (KT) activities consecutively." /
-"The biological unit of the protein is α2β2" / "two α-subunits are bound to each side of the
-β2 dimer, creating an arc, which binds on its concave side to the mitochondrial
-innermembrane." / "The catalytic residues in all three active sites are arranged similarly to
-those of the corresponding, soluble monofunctional enzymes."] ECH and HAD active sites are in
+[source: PMID:30850536 "Membrane-bound mitochondrial trifunctional protein (TFP) catalyzes β-oxidation of long chain fatty acyl-CoAs, employing 2-enoyl-CoA hydratase (ECH), 3-hydroxyl-CoA dehydrogenase (HAD), and 3-ketothiolase (KT) activities consecutively."] [source: PMID:30850536 "The biological unit of the protein is α2β2"] [source: PMID:30850536 "two α-subunits are bound to each side of the β2 dimer, creating an arc, which binds on its concave side to the mitochondrial innermembrane."] [source: PMID:30850536 "The catalytic residues in all three active sites are arranged similarly to those of the corresponding, soluble monofunctional enzymes."] ECH and HAD active sites are in
 the alpha subunit; KT in beta.
 
 These two structural papers and ComplexPortal support: located_in mitochondrial inner
@@ -67,18 +49,11 @@ membrane (GO:0005743) and part_of mitochondrial fatty acid beta-oxidation multie
 
 ## Cardiolipin remodeling (independent moonlighting activity of alpha alone)
 
-[PMID:23152787 "We previously identified a human monolysocardiolipin acyltransferase activity
-which remodels CL via acylation of monolysocardiolipin (MLCL) to CL and was identical to the
-alpha subunit of trifunctional protein (αTFP) lacking the first 227 amino acids." / "Purified
-human recombinant αTFP exhibited acyl-CoA acyltransferase activity in the acylation of MLCL to
-CL with linoleoyl-CoA, oleoyl-CoA and palmitoyl-CoA as substrates." / "we provide a link
-between mitochondrial β-oxidation and CL remodeling."] Supports GO:0035965 cardiolipin
+[source: PMID:23152787 "We previously identified a human monolysocardiolipin acyltransferase activity which remodels CL via acylation of monolysocardiolipin (MLCL) to CL and was identical to the alpha subunit of trifunctional protein (αTFP) lacking the first 227 amino acids."] [source: PMID:23152787 "Purified human recombinant αTFP exhibited acyl-CoA acyltransferase activity in the acylation of MLCL to CL with linoleoyl-CoA, oleoyl-CoA and palmitoyl-CoA as substrates."] [source: PMID:23152787 "we provide a link between mitochondrial β-oxidation and CL remodeling."] Supports GO:0035965 cardiolipin
 acyl-chain remodeling (IDA). UniProt assigns EC=2.3.1.- (MLCL acyltransferase) on ECO:0000305.
 
 iPSC cardiomyocyte model confirms requirement for both BOTH beta-oxidation and CL remodeling:
-[PMID:31604922 "HADHA (tri-functional protein alpha), a monolysocardiolipin
-acyltransferase-like enzyme, is required for fatty acid beta-oxidation and cardiolipin
-remodeling, essential for functional mitochondria in human cardiomyocytes."] Supports
+[source: PMID:31604922 "HADHA (tri-functional protein alpha), a monolysocardiolipin acyltransferase-like enzyme, is required for fatty acid beta-oxidation and cardiolipin remodeling, essential for functional mitochondria in human cardiomyocytes."] Supports
 GO:0006635 (IMP) and GO:0035965 (IMP).
 
 ## Questionable / over-annotations identified
@@ -88,8 +63,7 @@ GO:0006635 (IMP) and GO:0035965 (IMP).
    makes NO mention of HADHA/TFP/P40939 anywhere in the abstract or full text. This is a
    wrong-paper attribution; HADHA is not a thioesterase. -> REMOVE; reference flagged
    WRONG_IDENTIFIER/MISCITED for this claim.
-   [PMID:22586271 abstract is entirely about: "a new mammalian mitochondrial thioesterase,
-   Them5"; "Them5 shows strong thioesterase activity with long-chain acyl-CoAs."]
+   [source: PMID:22586271 "a new mammalian mitochondrial thioesterase, Them5"] (abstract is entirely about) [source: PMID:22586271 "Them5 shows strong thioesterase activity with long-chain acyl-CoAs."]
 
 2. GO:0003985 "acetyl-CoA C-acetyltransferase activity" TAS / PMID:8135828. This is the
    THIOLASE activity, which PMID:8135828 explicitly localizes to the BETA subunit (HADHB),
@@ -110,9 +84,7 @@ GO:0006635 (IMP) and GO:0035965 (IMP).
 
 5. GO:0042645 "mitochondrial nucleoid" IDA / PMID:18063578. The paper found metabolic
    proteins in native nucleoid preps but they did NOT cross-link to mtDNA (peripheral
-   association). Keep as non-core. [PMID:18063578 "Several other metabolic proteins and
-   chaperones identified in native nucleoids, including ATAD3, were not observed to
-   cross-link to mtDNA."]
+   association). Keep as non-core. [source: PMID:18063578 "Several other metabolic proteins and chaperones identified in native nucleoids, including ATAD3, were not observed to cross-link to mtDNA."]
 
 6. protein binding (GO:0005515) x7 IPI — generic; KEEP_AS_NON_CORE per curation guidelines
    (avoid endorsing bare protein binding as core). Partners include P55084 (HADHB, the

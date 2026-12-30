@@ -11,9 +11,9 @@ ACADS catalyzes the first, FAD-dependent step of mitochondrial fatty acid beta-o
 - UniProt FUNCTION: "Short-chain specific acyl-CoA dehydrogenase is one of the acyl-CoA dehydrogenases that catalyze the first step of mitochondrial fatty acid beta-oxidation... short-chain specific acyl-CoA dehydrogenase acts specifically on acyl-CoAs with saturated 4 to 6 carbons long primary chains (PubMed:11134486, PubMed:21237683)." [P16219 UniProt CC FUNCTION, ECO:0000269|PubMed:11134486, ECO:0000269|PubMed:21237683]
 - EC 1.3.8.1 with ECO:0000269|PubMed:21237683. Catalytic activity entries (Rhea) for short-chain 2,3-saturated fatty acyl-CoA, butanoyl-CoA, pentanoyl-CoA, hexanoyl-CoA, all left-to-right.
 
-[PMID:3597357 "Short chain acyl-CoA (SCA), medium chain acyl-CoA (MCA), and isovaleryl-CoA (IV) dehydrogenases were purified to homogeneity from human liver"] — original purification of human SCAD. Establishes homotetramer, FAD per subunit, ETF electron acceptor, butyryl-CoA -> crotonyl-CoA product.
-[PMID:3597357 "The products of SCA dehydrogenase/butyryl-CoA, MCA dehydrogenase/octanoyl-CoA, and IV dehydrogenase/isovaleryl-CoA reactions were identified as crotonyl-CoA, 2-octenoyl-CoA, and 3-methylcrotonyl-CoA"] — direct evidence SCAD dehydrogenates butyryl-CoA to crotonyl-CoA.
-[PMID:3597357 "indicating a homotetrameric structure"] and [PMID:3597357 "each contains 1 mol of FAD per subunit"] and [PMID:3597357 "They all utilized electron transfer flavoprotein (ETF) or phenazine methosulfate (PMS) as an electron acceptor"].
+[source: PMID:3597357 "Short chain acyl-CoA (SCA), medium chain acyl-CoA (MCA), and isovaleryl-CoA (IV) dehydrogenases were purified to homogeneity from human liver"] — original purification of human SCAD. Establishes homotetramer, FAD per subunit, ETF electron acceptor, butyryl-CoA -> crotonyl-CoA product.
+[source: PMID:3597357 "The products of SCA dehydrogenase/butyryl-CoA, MCA dehydrogenase/octanoyl-CoA, and IV dehydrogenase/isovaleryl-CoA reactions were identified as crotonyl-CoA, 2-octenoyl-CoA, and 3-methylcrotonyl-CoA"] — direct evidence SCAD dehydrogenates butyryl-CoA to crotonyl-CoA.
+[source: PMID:3597357 "indicating a homotetrameric structure"] and [source: PMID:3597357 "each contains 1 mol of FAD per subunit"] and [source: PMID:3597357 "They all utilized electron transfer flavoprotein (ETF) or phenazine methosulfate (PMS) as an electron acceptor"].
 
 ## Structure / cofactor / quaternary
 
@@ -26,13 +26,13 @@ ACADS catalyzes the first, FAD-dependent step of mitochondrial fatty acid beta-o
 - Mitochondrion matrix (UniProt SUBCELLULAR LOCATION, ECO:0000250|UniProtKB:Q3ZBF6, soluble matrix protein). N-terminal mitochondrial transit peptide cleaved.
 - GOA has mitochondrion (IDA MGI PMID:16729965; IDA HPA; HTP PMID:34800366), mitochondrial matrix (ISS, TAS Reactome), and a spurious nucleus (HDA PMID:21630459, sperm-nucleus proteomics — almost certainly contaminant; soluble matrix enzyme).
 - Note: PMID:16729965 is the OCTN1-to-mitochondria paper (abstract is about OCTN1/SLC22A4, a carnitine transporter). The ACADS mitochondrion IDA from MGI cites this PMID; the curator (MGI) likely used ACADS as a mitochondrial marker/co-stain in that work — abstract-only here, so do not overrule; mitochondrial localization for ACADS is in any case strongly supported by all other evidence. Treat as ACCEPT (location is correct).
-- PMID:34800366 (Morgenstern MitoCoP) high-confidence human mitochondrial proteome: [PMID:34800366 "We classified >8,000 proteins in mitochondrial preparations of human cells and defined a"] (abstract truncated at cache; mitochondrial classification). HTP mitochondrion = correct.
-- Nucleus HDA from PMID:21630459 sperm nucleus proteome: [PMID:21630459 "403 different proteins have been identified from the isolated sperm nuclei. ... More than half (52.6%) of the proteins had not been detected in the previous human whole sperm cell proteome reports."] This is a large-scale dataset; ACADS as a mitochondrial matrix enzyme appearing in a sperm-nucleus prep is best explained as mitochondrial/cytoplasmic carryover. Mark over-annotated (HDA, no functional support for nuclear role).
+- PMID:34800366 (Morgenstern MitoCoP) high-confidence human mitochondrial proteome: [source: PMID:34800366 "We classified >8,000 proteins in mitochondrial preparations of human cells and defined a"] (abstract truncated at cache; mitochondrial classification). HTP mitochondrion = correct.
+- Nucleus HDA from PMID:21630459 sperm nucleus proteome: [source: PMID:21630459 "403 different proteins have been identified from the isolated sperm nuclei. ... More than half (52.6%) of the proteins had not been detected in the previous human whole sperm cell proteome reports."] This is a large-scale dataset; ACADS as a mitochondrial matrix enzyme appearing in a sperm-nucleus prep is best explained as mitochondrial/cytoplasmic carryover. Mark over-annotated (HDA, no functional support for nuclear role).
 
 ## Disease
 
 - Acyl-CoA dehydrogenase short-chain deficiency (ACADSD, MIM 201470): inborn error of mito FAO; acute acidosis and muscle weakness in infants, lipid-storage myopathy in adults; ethylmalonic aciduria. ECO:0000269|PubMed:11134486, PubMed:1692038, PubMed:9499414.
-- Common susceptibility variants c.625G>A (R171W? actually 625G>A is a non-rare variant) and c.511C>T confer susceptibility to ethylmalonic aciduria. [PMID:11134486 "functional SCAD deficiency due to the presence of susceptibility SCAD gene variations, i.e. 625G>A and 511C>T"]
+- Common susceptibility variants c.625G>A (R171W? actually 625G>A is a non-rare variant) and c.511C>T confer susceptibility to ethylmalonic aciduria. [source: PMID:11134486 "functional SCAD deficiency due to the presence of susceptibility SCAD gene variations, i.e. 625G>A and 511C>T"]
 - PMID:11134486 characterized variants and the pathway: GOA uses it for IMP GO:0003995 (R171W has 69% WT activity, G209S 86%; several missense cause loss of acyl-CoA dehydrogenase activity per UniProt VARIANT notes, e.g. G90S, A192V, R325W, S353L, R380W "loss of acyl-CoA dehydrogenase activity"). And IC GO:0006635 fatty acid beta-oxidation (from MF GO:0003995).
 
 ## Annotation-by-annotation reasoning
@@ -46,7 +46,7 @@ MF terms:
 - GO:0005515 protein binding (x2, IPI from BioPlex PMID:28514442 and PMID:33961781; WITH P16444 DPEP1) — high-throughput AP-MS interactome; DPEP1 is a membrane dipeptidase, not an obvious functional partner. Uninformative term; per guidelines do not endorse bare protein binding. MARK_AS_OVER_ANNOTATED (real HT interaction but uninformative; not core).
 
 BP terms:
-- GO:0006635 fatty acid beta-oxidation — IC PMID:11134486 and TAS PMID:8276399. CORE/ACCEPT. Mouse SCAD cloning paper (8276399) explicitly: [PMID:8276399 "Short-chain acyl-CoA dehydrogenase (SCAD) is one of five homologous dehydrogenases that catalyze the first reaction in the beta-oxidation of fatty acids."]
+- GO:0006635 fatty acid beta-oxidation — IC PMID:11134486 and TAS PMID:8276399. CORE/ACCEPT. Mouse SCAD cloning paper (8276399) explicitly: [source: PMID:8276399 "Short-chain acyl-CoA dehydrogenase (SCAD) is one of five homologous dehydrogenases that catalyze the first reaction in the beta-oxidation of fatty acids."]
 - GO:0033539 fatty acid beta-oxidation using acyl-CoA dehydrogenase — IBA + IEA. More specific BP capturing the ACAD-mediated step. ACCEPT (IBA).
 - GO:0046359 butyrate catabolic process — IBA. ACADS optimum substrate is butyryl-CoA (C4). "Butyrate catabolic process" = breakdown of butyrate/butanoate. SCAD's dehydrogenation of butyryl-CoA is the committed step of butyryl-CoA/butanoyl-CoA catabolism. Defensible; KEEP_AS_NON_CORE (it is a substrate-specific framing of the same FAO step). ACCEPT/KEEP.
 

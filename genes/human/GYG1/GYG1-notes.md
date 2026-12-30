@@ -16,7 +16,7 @@ of the mature glycogen granule.
 - Reactions (from UniProt, RHEA:23360 initiation and RHEA:56560 elongation of the
   self-glucosyl chain).
 - Cofactor Mn2+ (CHEBI:29035), required for self-glucosylation
-  [file:human/GYG1/GYG1-uniprot.txt "Required for self-glucosylation. Manganese is"].
+  [source: file:human/GYG1/GYG1-uniprot.txt "Required for self-glucosylation. Manganese is"].
 - Structure: many crystal structures of residues 1–262 with Mn/UDP/UDP-glucose
   (PMID:22160680, PDBs 3Q4S etc.); cryo-EM of the GYS1–GYG1 complex (PMID:35835870,
   PMID:35690592).
@@ -26,9 +26,7 @@ of the mature glycogen granule.
 Part of the GYS1–GYG1 complex, a heterooctamer of a GYS1 tetramer + 2 GYG1 dimers, each
 GYS1 protomer binding one GYG1 subunit via the GYG1 C-terminus
 [file:human/GYG1/GYG1-uniprot.txt]. The GYG1 C-terminal ~33 residues mediate the
-interaction with glycogen synthase [PMID:17055998, "The interaction with glycogenin was
-found to be mediated by the region of glycogenin which contains the 33 COOH-terminal amino
-acid residues."]. GYG1 forms homodimers (IDA, PMID:22160680, PMID:30356213). ComplexPortal
+interaction with glycogen synthase [source: PMID:17055998 "The interaction with glycogenin was found to be mediated by the region of glycogenin which contains the 33 COOH-terminal amino acid residues."]. GYG1 forms homodimers (IDA, PMID:22160680, PMID:30356213). ComplexPortal
 entries CPX-26491 (GYG1-GYS1) and CPX-26492 (GYG1-GYS2).
 
 ## Disease

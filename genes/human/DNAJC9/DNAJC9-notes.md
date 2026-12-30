@@ -7,33 +7,24 @@
 
 ## Dual function (the key point)
 - DNAJC9 is a DUAL histone chaperone AND HSP70 heat-shock co-chaperone.
-  [PMID:33857403 "we identify and characterize a histone chaperone function of DNAJC9, a heat shock
-  co-chaperone that promotes HSP70-mediated catalysis."]
+  [source: PMID:33857403 "we identify and characterize a histone chaperone function of DNAJC9, a heat shock co-chaperone that promotes HSP70-mediated catalysis."]
 - It forms a co-chaperone complex with MCM2 and histone H3-H4 heterodimers and recruits HSP70 via its J
-  domain to fold H3-H4. [PMID:33857403 "We elucidate the structure of DNAJC9, in a histone H3-H4
-  co-chaperone complex with MCM2, revealing how this dual histone and heat shock co-chaperone binds
-  histone substrates. We show that DNAJC9 recruits HSP70-type enzymes via its J domain to fold histone
-  H3-H4 substrates"]
+  domain to fold H3-H4. [source: PMID:33857403 "We elucidate the structure of DNAJC9, in a histone H3-H4 co-chaperone complex with MCM2, revealing how this dual histone and heat shock co-chaperone binds histone substrates. We show that DNAJC9 recruits HSP70-type enzymes via its J domain to fold histone H3-H4 substrates"]
 - Integrates ATP-resourced folding into the histone supply pathway, during replication- and
-  transcription-coupled nucleosome assembly. [PMID:33857403 "DNAJC9 integrates ATP-resourced protein
-  folding into the histone supply pathway to resolve aberrant intermediates throughout the dynamic lives
-  of histones."]
+  transcription-coupled nucleosome assembly. [source: PMID:33857403 "DNAJC9 integrates ATP-resourced protein folding into the histone supply pathway to resolve aberrant intermediates throughout the dynamic lives of histones."]
 - UniProt FUNCTION: "Acts as a dual histone chaperone and heat shock co-chaperone... forms a co-chaperone
   complex with MCM2 and histone H3-H4 heterodimers... may recruit histone chaperones ASF1A, NASP and SPT2
   to histone H3-H4 heterodimers... Also plays a role as co-chaperone of the HSP70 family... Exhibits
   activity to assemble histones onto DNA in vitro." [file:human/DNAJC9/DNAJC9-uniprot.txt]
 
 ## HSP70 co-chaperone activity (original characterization)
-- [PMID:17182002 "HDJC9 can interact with HSP70s and activate the ATPase activity of HSP70s, both of which
-  are dependent on the J domain. Our data suggest that HDJC9 is a novel cochaperone for HSP70s."]
+- [source: PMID:17182002 "HDJC9 can interact with HSP70s and activate the ATPase activity of HSP70s, both of which are dependent on the J domain. Our data suggest that HDJC9 is a novel cochaperone for HSP70s."]
 - J-domain stimulates HSP70 ATPase = ATPase activator activity (GO:0001671). GOA records this as
   GO:0032781 positive regulation of ATP-dependent activity (IDA PMID:17182002) and GO:0031072 HSP binding.
 
 ## Localization
 - Predominantly NUCLEAR under normal conditions; translocates to cytoplasm and plasma membrane after heat
-  shock via a non-classical lipid-dependent pathway. [PMID:17182002 "HDJC9 is mainly localized in cell
-  nuclei under normal culture conditions while it is transported into cytoplasm and plasma membrane upon
-  heat shock stress through a non-classical and lipid-dependent pathway."]
+  shock via a non-classical lipid-dependent pathway. [source: PMID:17182002 "HDJC9 is mainly localized in cell nuclei under normal culture conditions while it is transported into cytoplasm and plasma membrane upon heat shock stress through a non-classical and lipid-dependent pathway."]
 - Plasma membrane / extracellular region (IDA PMID:17182002) reflect the heat-shock translocation, a
   specialized/stress context -> KEEP_AS_NON_CORE.
 

@@ -47,11 +47,10 @@ IMPs and nothing else. Mouse and rat *Agfg2* are themselves IBA recipients, so n
 orthologue in any species carries experimental evidence for any of the three.
 
 For AGFG1 this is an orthologue transfer from a decisive mouse null
-[PMID:11711676 "male mice with a null mutation in Hrb are infertile and display
-round-headed spermatozoa that lack an acrosome"], so the rows stand. For AGFG2 it is a
+[source: PMID:11711676 "male mice with a null mutation in Hrb are infertile and display round-headed spermatozoa that lack an acrosome"], so the rows stand. For AGFG2 it is a
 paralogue transfer. And AGFG2 has its own, unrelated characterised function — knockdown
 in HUVECs halves stimulated von Willebrand factor secretion from Weibel–Palade bodies
-[PMID:34369554 "In AGFG2KD cells, histamine-stimulated secretion of vWF was decreased"],
+[source: PMID:34369554 "In AGFG2KD cells, histamine-stimulated secretion of vWF was decreased"],
 a paper that does not mention AGFG1 at all. So the divergence is real and the node's
 reach is too broad.
 
@@ -97,17 +96,14 @@ The brief flagged `PSEUDOENZYME_OVERANNOTATION` as the shape to look for. ~~It i
 here~~ — **this sentence is the retracted claim; it is present here, see the correction
 below** — and the check is still worth recording because the anchor is published rather than
 remembered: `PMID:18809720` gives the ArfGAP catalytic spacing as
-[PMID:18809720 "They contain a characteristic C4-type zinc finger motif and a conserved
-arginine that is required for activity, within a particular spacing (CX2CX16CX2CX4R)."]
+[source: PMID:18809720 "They contain a characteristic C4-type zinc finger motif and a conserved arginine that is required for activity, within a particular spacing (CX2CX16CX2CX4R)."]
 and names ArfGAP1's residues as Cys22/25/42/45 + Arg50. `arfgap_motif.py` reproduces
 those numbers as a positive control and then finds AGFG1 intact at Cys29/32/49/52 +
 **Arg57**. Both AGFG1 structures resolve the zinc on exactly those four cysteines
 (2.26–2.40 Å), computed from coordinates with the SIFTS numbering offset handled.
 
 But the same paper supplies the disconfirming control for the *opposite* over-reading:
-[PMID:18809720 "Arf GAP activity has been demonstrated in vitro for at least one member
-of each subfamily, with the exception of the ADAPs, which appear to lack in vitro GAP
-activity."] — and ADAP1's CX2CX16CX2CX4R is complete. **An intact apparatus is necessary
+[source: PMID:18809720 "Arf GAP activity has been demonstrated in vitro for at least one member of each subfamily, with the exception of the ADAPs, which appear to lack in vitro GAP activity."] — and ADAP1's CX2CX16CX2CX4R is complete. **An intact apparatus is necessary
 and demonstrably not sufficient.** So the motif result cannot be used to certify
 `GO:0005096` either.
 
@@ -119,8 +115,7 @@ no gate can see it because the quote *is* verbatim. Both clauses are now argued,
 checkable grounds for discounting the blanket clause's AGFG instance: it carries no
 citation while the sentences either side of it do; it is stated at subfamily level and names
 no species, protein or assay; the paper's own AGFG section supplies no measurement; and the
-same paragraph warns that [PMID:18809720 "some ArfGAPs use their GAP domain to bind Arf
-without promoting GTP hydrolysis"], which is precisely what a subfamily-level summary cannot
+same paragraph warns that [source: PMID:18809720 "some ArfGAPs use their GAP domain to bind Arf without promoting GTP hydrolysis"], which is precisely what a subfamily-level summary cannot
 settle. Net effect on the verdict: none — but it does mean the clause raises the *prior* of
 catalytic competence, which is part of why the row is kept rather than marked
 over-annotated.
@@ -128,20 +123,16 @@ over-annotated.
 What tips `GO:0005096` to "keep, non-core" rather than "over-annotated":
 
 * the *Drosophila* orthologue's GAP function is genetically required
-  [PMID:31533044 "Notably, we found that the ArfGAP Drongo and its GTPase-activating
-  function are essential for the initial detachment of the border cell cluster from the
-  basal lamina."] and it acts against a specific Arf class
-  [PMID:31533044 "Moreover, we show that toward the class III Arf, Drongo acts
-  antagonistically to the guanine exchange factor Steppke."];
+  [source: PMID:31533044 "Notably, we found that the ArfGAP Drongo and its GTPase-activating function are essential for the initial detachment of the border cell cluster from the basal lamina."] and it acts against a specific Arf class
+  [source: PMID:31533044 "Moreover, we show that toward the class III Arf, Drongo acts antagonistically to the guanine exchange factor Steppke."];
 * human AGFG1 is placed with ARFs in a human proximity-labelling dataset
-  [PMID:38606629 "AGFG1 was identified with class I classical ARFs (i.e. ARF1 and ARF3),
-  the class III ARF (ARF6), as well as ARL8B and ARL13A."] — absent from GOA and from the
+  [source: PMID:38606629 "AGFG1 was identified with class I classical ARFs (i.e. ARF1 and ARF3), the class III ARF (ARF6), as well as ARL8B and ARL13A."] — absent from GOA and from the
   affinage record;
 * no GAP measurement on the human protein is reported by any source consulted here, and
   none for either human AGFG paralogue - a statement about those sources and about a
   recorded Europe PMC query, not an existence claim. `PMID:18809720`'s own AGFG section
   says only
-  [PMID:18809720 "Much less information is available on AGFG2."] and says nothing about
+  [source: PMID:18809720 "Much less information is available on AGFG2."] and says nothing about
   GAP activity for either.
 
 That was the reasoning for `KEEP_AS_NON_CORE`, and it is superseded by the measurement below.
@@ -149,8 +140,7 @@ That was the reasoning for `KEEP_AS_NON_CORE`, and it is superseded by the measu
 ## The correction: two of three required residues are gone, subfamily-wide
 
 `PMID:23433073` names three catalytically required positions in ASAP3 and states
-[PMID:23433073 "Mutation of any one of these three residues leads to severe loss in Arf GAP
-activity"]. R469 is the arginine finger; D484 contacts the Arf6 catalytic glutamine Q67 and
+[source: PMID:23433073 "Mutation of any one of these three residues leads to severe loss in Arf GAP activity"]. R469 is the arginine finger; D484 contacts the Arf6 catalytic glutamine Q67 and
 stabilises switch 2; W451 sits in the Arf–ArfGAP interface.
 
 Measured in `catalytic_residues.py` with three controls that must all pass first — ASAP3's
@@ -166,18 +156,13 @@ the arginine agreeing with the independent motif scan (8/9 entries):
 | drongo | Y40 | R58 | A72 | 1/3 |
 
 The source paper predicts exactly this from 40 AGFG sequences
-[PMID:23433073 "Only two of the 40 AGFG sequences contain an aspartate at the position
-homologous to D47 in the other subfamilies"] and
-[PMID:23433073 "The AGFG consensus also uniquely lacks W14, which we predict to play a role in
-hydrophobic interactions with Arfs."], and concludes
-[PMID:23433073 "the ArfGAP is a very highly conserved structural domain that is predicted to
-have lost substantial levels of GAP activity in at least one subfamily (AGFG)"].
+[source: PMID:23433073 "Only two of the 40 AGFG sequences contain an aspartate at the position homologous to D47 in the other subfamilies"] and
+[source: PMID:23433073 "The AGFG consensus also uniquely lacks W14, which we predict to play a role in hydrophobic interactions with Arfs."], and concludes
+[source: PMID:23433073 "the ArfGAP is a very highly conserved structural domain that is predicted to have lost substantial levels of GAP activity in at least one subfamily (AGFG)"].
 
 **The reversal resolves the tension in my own evidence rather than creating one.** The ARF
 proximity result had looked like support for catalysis; the same paper says it is not
-[PMID:23433073 "These predicted changes (including complete loss, potentially) in GAP activity
-or its regulation should not be confused with consequent changes in the ability to bind Arf
-family GTPases."]. Binding retained + catalysis lost = an Arf **effector**. And the fly
+[source: PMID:23433073 "These predicted changes (including complete loss, potentially) in GAP activity or its regulation should not be confused with consequent changes in the ability to bind Arf family GTPases."]. Binding retained + catalysis lost = an Arf **effector**. And the fly
 genetics is reinterpreted rather than discarded: drongo scores 1/3 too, and an effector that
 antagonises an Arf-GEF without hydrolysing GTP fits that genetics as well as a GAP does.
 
@@ -196,10 +181,8 @@ exactly one entity in all of GOA, and none exists on the mouse orthologue.
 
 **`GO:0003723` RNA binding → REMOVE.** The direction of the interaction is inverted. The
 cited paper has Rev binding the RNA and hRIP/Rab binding Rev's *protein* activation
-domain [PMID:7634337 "Rab binds the Rev activation domain when Rev is assembled onto its
-RNA target and can significantly enhance Rev activity when overexpressed."], and the
-Rev–AGFG1 contact is not even direct [PMID:18809720 "The Rev–AGFG1 interaction is
-indirect and possibly bridged by the nuclear export receptor CRM1."]. AGFG1 has no
+domain [source: PMID:7634337 "Rab binds the Rev activation domain when Rev is assembled onto its RNA target and can significantly enhance Rev activity when overexpressed."], and the
+Rev–AGFG1 contact is not even direct [source: PMID:18809720 "The Rev–AGFG1 interaction is indirect and possibly bridged by the nuclear export receptor CRM1."]. AGFG1 has no
 RNA-binding module: the only nucleic-acid-suggestive feature is the ArfGAP C4 zinc
 finger, which is buried and structural, and the FG repeats are protein-interaction
 motifs that bind CRM1 and EH domains. UniProt records only a hedge — `FUNCTION: ... May
@@ -211,20 +194,14 @@ binding activity.
 
 **`GO:0005643` nuclear pore → REMOVE.** The term's definition is complex membership — "A
 protein complex providing a discrete opening in the nuclear envelope" — and the cited
-paper claims only sequence resemblance [PMID:7637788 "This hRIP protein has homology with
-nucleoporins, a class of proteins that mediate nucleocytoplasmic transport."]. A primary
-paper says so outright [PMID:10613896 "Second, it is not yet certain whether Hrb is an
-authentic constituent of the nuclear pore complex (Bogerd et al. 1995; Fritz et al.
-1995)."]. UniProt, curating the same two papers, records `Nucleus` and
+paper claims only sequence resemblance [source: PMID:7637788 "This hRIP protein has homology with nucleoporins, a class of proteins that mediate nucleocytoplasmic transport."]. A primary
+paper says so outright [source: PMID:10613896 "Second, it is not yet certain whether Hrb is an authentic constituent of the nuclear pore complex (Bogerd et al. 1995; Fritz et al. 1995)."]. UniProt, curating the same two papers, records `Nucleus` and
 `Cytoplasmic vesicle` and neither nuclear envelope nor nuclear pore. AGFG1 is not a
 nucleoporin by any signature.
 
 **`GO:0006406` mRNA export from nucleus → MODIFY.** The row is not false so much as
 unable to say what it needs to: the evidence is entirely Rev/RRE-dependent *viral* RNA,
-and the same lab later showed host mRNA is untouched [PMID:14701878 "We further show that
-the RNA mislocalization pattern resulting from loss of hRIP activity is highly specific
-to Rev function: the intracellular distribution of cellular poly(A)(+) mRNA, nuclear
-proteins, and, most important, NES-containing proteins, are unaffected."]. The obvious
+and the same lab later showed host mRNA is untouched [source: PMID:14701878 "We further show that the RNA mislocalization pattern resulting from loss of hRIP activity is highly specific to Rev function: the intracellular distribution of cellular poly(A)(+) mRNA, nuclear proteins, and, most important, NES-containing proteins, are unaffected."]. The obvious
 viral term cannot be used: `GO:0046784`'s definition and *all* its synonyms specify
 **intronless** viral mRNA, while Rev exports unspliced and partly spliced (intron-
 retaining) RNA. So the row goes to `GO:0075733 intracellular transport of virus`, whose
@@ -294,9 +271,7 @@ not a basis for new process terms here. Noted as knowledge gaps instead.
 ## An unresolved contradiction in the literature, left unresolved
 
 Two 2008 papers disagree about how general AGFG1's endocytic role is.
-[PMID:18819912 "uptake experiments followed by fluorescence-activated cell sorting showed
-that the endocytosis of fluorescent transferrin and pHLuorin-TI-VAMP is strongly reduced
-in HRB knockdown cells."] argues for a general clathrin-dependent-endocytosis
+[source: PMID:18819912 "uptake experiments followed by fluorescence-activated cell sorting showed that the endocytosis of fluorescent transferrin and pHLuorin-TI-VAMP is strongly reduced in HRB knockdown cells."] argues for a general clathrin-dependent-endocytosis
 requirement; the other reports the opposite for a different cargo — Pryor et al. found
 that depleting Hrb "had no effect on the internalization and intracellular accumulation
 of EGF nor on its degradation", which they read as evidence for a SNARE-*specific*

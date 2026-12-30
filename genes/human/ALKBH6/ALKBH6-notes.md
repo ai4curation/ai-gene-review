@@ -3,7 +3,7 @@
 ## 2026-10-04: PAINT/affinage review
 
 ALKBH6 is an AlkB-family dioxygenase whose substrates are free methylated nucleotides.
-- **Substrates:** [PMID:40885392 "we demonstrate that ALKBH6 effectively demethylates N-7-methyl-GMP, and N-1-methyl-adenosine monophosphate."]
+- **Substrates:** [source: PMID:40885392 "we demonstrate that ALKBH6 effectively demethylates N-7-methyl-GMP, and N-1-methyl-adenosine monophosphate."]
 - **Substrate requirement:** a phosphate group is required, and there is no activity on bases or nucleosides.
 - **2OG turnover:** measured directly (PMID:39845104).
 

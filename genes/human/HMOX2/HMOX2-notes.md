@@ -28,9 +28,7 @@ iron (Fe2+).
 - HO-2 heme oxygenase activity was demonstrated directly for the purified recombinant
   human protein: the tryptic fragment "retained the ability to accept electrons from
   NADPH-cytochrome P-450 reductase and the enzymatic activity for conversion of heme to
-  biliverdin" [PMID:7890772 "retained the ability to accept electrons from
-  NADPH-cytochrome P-450 reductase and the enzymatic activity for conversion of heme to
-  biliverdin"]. The catalytic mechanism is similar to HO-1: "the catalytic mechanism of
+  biliverdin" [source: PMID:7890772 "retained the ability to accept electrons from NADPH-cytochrome P-450 reductase and the enzymatic activity for conversion of heme to biliverdin"]. The catalytic mechanism is similar to HO-1: "the catalytic mechanism of
   heme oxygenase-2 appears to be similar to that of heme oxygenase-1" [PMID:7890772].
 - The E. coli-expressed human HO-2 fusion protein "displayed significant heme oxygenase
   activity, which was inhibited by Zn- and Sn-protoporphyrins, known inhibitors of
@@ -87,9 +85,7 @@ carry a specific HRM/regulatory-heme-binding annotation.
 ### Subcellular location
 
 - Endoplasmic reticulum / microsomal membrane, single-pass type IV membrane protein,
-  cytoplasmic side [file:human/HMOX2/HMOX2-uniprot.txt SUBCELLULAR LOCATION: "Microsome
-  membrane" ... "Endoplasmic reticulum membrane" ... "Single-pass type IV membrane
-  protein" ... "Cytoplasmic side"]. This is the core catalytic location.
+  cytoplasmic side [source: file:human/HMOX2/HMOX2-uniprot.txt "Microsome membrane"] (SUBCELLULAR LOCATION) [source: file:human/HMOX2/HMOX2-uniprot.txt "Endoplasmic reticulum membrane"] [source: file:human/HMOX2/HMOX2-uniprot.txt "Single-pass type IV membrane protein"] [source: file:human/HMOX2/HMOX2-uniprot.txt "Cytoplasmic side"]. This is the core catalytic location.
   GO:0005789 endoplasmic reticulum membrane (ISS, IEA, TAS) — ACCEPT/core.
 - GO:0016020 membrane (HDA, PMID:19946888) — a large-scale NK-cell membrane-proteome MS
   study; correct but generic; kept as non-core.
@@ -104,8 +100,7 @@ carry a specific HRM/regulatory-heme-binding annotation.
 ### S-nitrosylation / post-translational regulation
 
 HO-2 is S-nitrosylated at Cys265 and Cys282 (within/near the HRM region) by BLVRB
-[file:human/HMOX2/HMOX2-uniprot.txt PTM: "S-nitrosylated by BLVRB",
-ECO:0000269|PubMed:38056462]. A soluble form arises by proteolytic removal of the
+[source: file:human/HMOX2/HMOX2-uniprot.txt "S-nitrosylated by BLVRB"] (PTM) (ECO:0000269|PubMed:38056462). A soluble form arises by proteolytic removal of the
 membrane anchor [file:human/HMOX2/HMOX2-uniprot.txt PTM].
 
 ## Protein-binding (IPI) annotations

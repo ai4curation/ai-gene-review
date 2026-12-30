@@ -10,17 +10,14 @@ sufficient to sustain the ER network in triple knockout cells" [PMID:37102997].
 Earlier ER-shaping work supports the shared atlastin role: "ATL is needed to not
 only form, but also maintain, the ER network" [PMID:27619977]. Disease genetics
 also points to ER morphology, with ATL3 enriched at ER branch points and the
-p.Tyr192Cys variant disrupting tubular ER structure [PMID:24459106
-"ATL3 proteins are enriched in three-way junctions, branch points of the
-endoplasmic reticulum that connect membranous tubules to a continuous network"].
+p.Tyr192Cys variant disrupting tubular ER structure [source: PMID:24459106 "ATL3 proteins are enriched in three-way junctions, branch points of the endoplasmic reticulum that connect membranous tubules to a continuous network"].
 
 ## PN proteostasis projection
 
 The local Proteostasis Network projection reports an ATL3 candidate addition to
 GO:0061709 reticulophagy from the PN path
 `Autophagy-Lysosome Pathway|Autophagy substrate selection|Selective autophagy receptor|ERphagy`
-[file:projects/PROTEOSTASIS/reports/pn_projection/pn_projected_annotations.tsv
-"ATL3 ... GO:0061709 reticulophagy ... new_to_goa"]. I reviewed this conservatively.
+[source: file:projects/PROTEOSTASIS/reports/pn_projection/pn_projected_annotations.tsv "ATL3 ... GO:0061709 reticulophagy ... new_to_goa"]. I reviewed this conservatively.
 The seeded GOA and accessible primary sources support ER membrane fusion and ER
 tubular network organization, not a direct GO reticulophagy annotation.
 
@@ -48,6 +45,4 @@ of altered ER morphology.
   informative ER membrane annotations exist.
 - Accepted the NOT annotation to ER-to-Golgi vesicle-mediated transport because
   Rismanchi et al. report that VSVG-GFP trafficking was essentially normal after
-  atlastin perturbation [PMID:18270207 "secretory pathway trafficking as assessed
-  using vesicular stomatitis virus G protein fused to green fluorescent protein
-  (VSVG-GFP) as a reporter was essentially normal"].
+  atlastin perturbation [source: PMID:18270207 "secretory pathway trafficking as assessed using vesicular stomatitis virus G protein fused to green fluorescent protein (VSVG-GFP) as a reporter was essentially normal"].

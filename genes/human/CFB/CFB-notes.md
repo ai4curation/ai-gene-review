@@ -7,10 +7,10 @@ Reviewed 2026-12-22. Status DRAFT. All 55 GOA rows reviewed; rows sharing a term
 Complement factor B, the secreted zymogen carrying the catalytic subunit of the alternative-pathway
 C3 and C5 convertases: three sushi modules, a Mg2+-binding VWA domain and a chymotrypsin-like
 protease domain with the His526-Asp576-Ser699 triad (UniProt FT ACT_SITE).
-[PMID:3638964 "The association of Factor B with C3b (the major fragment of complement component C3) in the presence of Mg2+ results in the formation of a bimolecular zymogen, C3b,B, which is activated by the serine proteinase Factor D, generating the C3 convertase, C3b,Bb (EC 3.4.21.47)."]
-[PMID:9748277 "Factor B and C2 are serine proteases that carry the catalytic sites of the complement C3 and C5 convertases."]
+[source: PMID:3638964 "The association of Factor B with C3b (the major fragment of complement component C3) in the presence of Mg2+ results in the formation of a bimolecular zymogen, C3b,B, which is activated by the serine proteinase Factor D, generating the C3 convertase, C3b,Bb (EC 3.4.21.47)."]
+[source: PMID:9748277 "Factor B and C2 are serine proteases that carry the catalytic sites of the complement C3 and C5 convertases."]
 Surface-bound convertases are what makes the membrane attack complex bactericidal
-[PMID:30643019 "In order to permeabilize both the bacterial outer and inner membrane and thus kill a bacterium, MACs need to be assembled locally by the C5 convertase enzymes."].
+[source: PMID:30643019 "In order to permeabilize both the bacterial outer and inner membrane and thus kill a bacterium, MACs need to be assembled locally by the C5 convertase enzymes."].
 
 ## Sources and limits
 

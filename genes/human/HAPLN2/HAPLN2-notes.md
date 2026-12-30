@@ -9,16 +9,16 @@ credentials in this environment); this is the hand-written substitute, provenanc
 
 A secreted link protein of the CNS: signal peptide 1-26, mature chain 27-340, one
 Ig V-set domain and two link modules
-[file:human/HAPLN2/HAPLN2-uniprot.txt "DOMAIN          148..242"].
+[source: file:human/HAPLN2/HAPLN2-uniprot.txt "DOMAIN 148..242"].
 Its curated activity is to lock versican V2 onto hyaluronan
-[file:human/HAPLN2/HAPLN2-uniprot.txt "FUNCTION: Mediates a firm binding of versican V2 to hyaluronic acid."]
+[source: file:human/HAPLN2/HAPLN2-uniprot.txt "FUNCTION: Mediates a firm binding of versican V2 to hyaluronic acid."]
 and so to build the hyaluronan-associated matrix of the CNS
-[file:human/HAPLN2/HAPLN2-uniprot.txt "May play a pivotal role in the formation of the hyaluronan-associated matrix in the central nervous system (CNS) which facilitates neuronal conduction and general structural stabilization."].
+[source: file:human/HAPLN2/HAPLN2-uniprot.txt "May play a pivotal role in the formation of the hyaluronan-associated matrix in the central nervous system (CNS) which facilitates neuronal conduction and general structural stabilization."].
 Its characteristic compartment is the node of Ranvier (`GO:0033268`, located_in). Expression
 is confined to adult brain
-[file:human/HAPLN2/HAPLN2-uniprot.txt "TISSUE SPECIFICITY: Expressed only in adult brain."],
+[source: file:human/HAPLN2/HAPLN2-uniprot.txt "TISSUE SPECIFICITY: Expressed only in adult brain."],
 consistent with the family paper
-[PMID:12663660 "Two of the four link protein genes (HAPLN2 and HAPLN4) were restricted in expression to the brain/central nervous system, while one of the four genes (HAPLN3) was widely expressed."].
+[source: PMID:12663660 "Two of the four link protein genes (HAPLN2 and HAPLN4) were restricted in expression to the brain/central nervous system, while one of the four genes (HAPLN3) was widely expressed."].
 
 ## Not a proteoglycan, and not in interstitial matrix
 
@@ -28,7 +28,7 @@ The `GO:0140150` gel-phase rows fail twice over.
    kind on Q9GZV7 — no `CARBOHYD` lines at all, and in particular no `O-linked (Xyl...)`
    serine. The absence is informative: UniProt does record such sites with experimental
    evidence when they exist
-   [file:human/ACAN/ACAN-uniprot.txt "/note=\"O-linked (Xyl...) (chondroitin sulfate) serine\""].
+   [source: file:human/ACAN/ACAN-uniprot.txt "/note= ... O-linked (Xyl...) (chondroitin sulfate) serine"].
    HAPLN2 acts *on* a proteoglycan (versican V2) without being one. The PANTHER family
    name "AGGRECAN/VERSICAN PROTEOGLYCAN" and the gene's position beside the brevican gene
    are homology and synteny.

@@ -31,15 +31,12 @@ is based on cached primary literature, found via a Europe PMC title search for
 ### What is experimentally established in human (usable for transfer within SF33)
 
 - **Import receptor (GO:0061608 / GO:0006606).** UBC9 and Y14 import
-  [PMID:11447110 "It accounts for nuclear accumulation of the SUMO-1/sentrin-conjugating
-  enzyme hUBC9 and mediates import of the RBM8 (Y14) protein"]. PAX6, PAX3 and CRX
-  [PMID:15143176 "Ran-dependent import of Pax6 by Kap13 was shown to occur by using a
-  digitonin-permeabilized cells assay"]. NF-YB/NF-YC [PMID:15964792]. CHRAC-15/17
+  [source: PMID:11447110 "It accounts for nuclear accumulation of the SUMO-1/sentrin-conjugating enzyme hUBC9 and mediates import of the RBM8 (Y14) protein"]. PAX6, PAX3 and CRX
+  [source: PMID:15143176 "Ran-dependent import of Pax6 by Kap13 was shown to occur by using a digitonin-permeabilized cells assay"]. NF-YB/NF-YC [PMID:15964792]. CHRAC-15/17
   [PMID:19218565]. Glucocorticoid receptor [PMID:16809634]. Myopodin [PMID:17828378].
   ARX [PMID:20148114].
 - **Export receptor (GO:0005049 / GO:0006611).** eIF1A [PMID:11447110] and
-  [PMID:23435562 "Finally, we demonstrate that Imp13 is able to bind and export eIF1A in
-  vivo and that its function is essential."]. EIF4G2 and HMG20A [PMID:27993670].
+  [source: PMID:23435562 "Finally, we demonstrate that Imp13 is able to bind and export eIF1A in vivo and that its function is essential."]. EIF4G2 and HMG20A [PMID:27993670].
 - **RanGTP binding (GO:0031267).** Human IPO13-RanGTP structure (PDB 2X19,
   PMID:20122403). IPO13-RanGTP-eIF1A structure (PMID:23435562, K_D < 100 nM).
 - The Mago-Y14 cargo complex structure in PMID:20122403 is of *Drosophila* Imp13. The

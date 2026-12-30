@@ -24,33 +24,33 @@ but it is actually a RING-type zinc finger; PHD fingers have no ubiquitin ligase
 ## Key evidence / provenance
 
 - E3 ubiquitin ligase activity; essential for FANCD2 monoubiquitination:
-  [PMID:12973351 "Here we report a new component of a Fanconi anemia protein complex, called PHF9, which possesses E3 ubiquitin ligase activity in vitro and is essential for FANCD2 monoubiquitination in vivo"]. Also defines involvement in FA (disease), catalytic activity, and C307/C310 mutagenesis abolishing activity.
+  [source: PMID:12973351 "Here we report a new component of a Fanconi anemia protein complex, called PHF9, which possesses E3 ubiquitin ligase activity in vitro and is essential for FANCD2 monoubiquitination in vivo"]. Also defines involvement in FA (disease), catalytic activity, and C307/C310 mutagenesis abolishing activity.
 
 - UBE2T is the cognate E2 that binds FANCL (E2/E3 pair):
-  [PMID:16916645 "UBE2T binds to FANCL, the ubiquitin ligase subunit of the Fanconi anemia core complex, and is required for the monoubiquitination of FANCD2 in vivo"]. W341G abolishes UBE2T binding and ligase activity.
+  [source: PMID:16916645 "UBE2T binds to FANCL, the ubiquitin ligase subunit of the Fanconi anemia core complex, and is required for the monoubiquitination of FANCD2 in vivo"]. W341G abolishes UBE2T binding and ligase activity.
 
 - E3 activity determined by chromatin localization, forms active E2/E3 holoenzyme on chromatin:
-  [PMID:17938197 "the actual E3 ligase activity is not determined by the assembly of the FA core complex but rather by its DNA damage-induced localization to chromatin"];
-  [PMID:17938197 "FANCD2 monoubiquitination is therefore not regulated by multiprotein complex assembly but by the formation of an active E2/E3 holoenzyme on chromatin"].
+  [source: PMID:17938197 "the actual E3 ligase activity is not determined by the assembly of the FA core complex but rather by its DNA damage-induced localization to chromatin"];
+  [source: PMID:17938197 "FANCD2 monoubiquitination is therefore not regulated by multiprotein complex assembly but by the formation of an active E2/E3 holoenzyme on chromatin"].
 
 - Minimal reconstitution: Ube2t + FANCL monoubiquitinate FANCD2, stimulated by RWD-like domain; FANCI restricts site-specificity:
-  [PMID:19111657 "we minimally reconstitute this monoubiquitination reaction with Ube2t and the FANCL protein, revealing that monoubiquitination is stimulated by a conserved RWD-like domain in FANCL"];
-  [PMID:19111657 "addition of the FANCI protein enhances monoubiquitination and also restricts it to the in vivo substrate lysine residue on FANCD2"].
+  [source: PMID:19111657 "we minimally reconstitute this monoubiquitination reaction with Ube2t and the FANCL protein, revealing that monoubiquitination is stimulated by a conserved RWD-like domain in FANCL"];
+  [source: PMID:19111657 "addition of the FANCI protein enhances monoubiquitination and also restricts it to the in vivo substrate lysine residue on FANCD2"].
 
 - FANCL also monoubiquitinates FANCI (Lys523):
-  [PMID:19589784 "We also demonstrate that FANCI can be ubiquitinated on Lys-523 by the UBE2T-FANCL pair in vitro"].
+  [source: PMID:19589784 "We also demonstrate that FANCI can be ubiquitinated on Lys-523 by the UBE2T-FANCL pair in vitro"].
 
 - Structure of FANCL RING–Ube2T; specific E3–E2 selection:
-  [PMID:24389026 "Using the Fanconi Anemia pathway exclusive E3-E2 pair, FANCL-Ube2T, we report the atomic structure of the FANCL RING-Ube2T complex"];
-  [PMID:24389026 "these specific interactions are required for selection of Ube2T over other E2s by FANCL"].
+  [source: PMID:24389026 "Using the Fanconi Anemia pathway exclusive E3-E2 pair, FANCL-Ube2T, we report the atomic structure of the FANCL RING-Ube2T complex"];
+  [source: PMID:24389026 "these specific interactions are required for selection of Ube2T over other E2s by FANCL"].
 
 - FA nuclear core complex membership / chromatin:
-  [PMID:22343915 "Fanconi anemia (FA) nuclear core complex is a multiprotein complex required for the functional integrity of the FA-BRCA pathway regulating DNA repair"].
-  [PMID:20347428 "FANCM-MHF associates with the Fanconi anemia (FA) core complex, promotes FANCD2 monoubiquitination in response to DNA damage"].
+  [source: PMID:22343915 "Fanconi anemia (FA) nuclear core complex is a multiprotein complex required for the functional integrity of the FA-BRCA pathway regulating DNA repair"].
+  [source: PMID:20347428 "FANCM-MHF associates with the Fanconi anemia (FA) core complex, promotes FANCD2 monoubiquitination in response to DNA damage"].
   UniProt SUBUNIT: FA complex composed of FANCA, FANCB, FANCC, FANCE, FANCF, FANCG, FANCL/PHF9 and FANCM.
 
 - ICL repair pathway (downstream of FANCD2/FANCI monoubiquitination):
-  [PMID:19965384 "FANCI-FANCD2 is required for replication-coupled ICL repair in S phase"].
+  [source: PMID:19965384 "FANCI-FANCD2 is required for replication-coupled ICL repair in S phase"].
 
 ## Curation decisions
 
@@ -76,10 +76,7 @@ but it is actually a RING-type zinc finger; PHD fingers have no ubiquitin ligase
 - MF `ubiquitin binding` (GO:0043130): NEW (not in GOA). ELF (E2-like fold) domain binds
   free ubiquitin non-covalently via the Ile44 patch; dispensable in vitro but required for
   efficient DNA-damage-induced FANCD2 monoubiquitination in vivo. Regulatory/non-core.
-  [PMID:26149689 "the ELF domain of FANCL is required to mediate a non-covalent interaction
-  between FANCL and ubiquitin"]; [PMID:26149689 "the ELF domain is required to promote
-  efficient DNA damage-induced FANCD2 monoubiquitination in vertebrate cells, suggesting an
-  important function of ubiquitin binding by FANCL in vivo"]. Verified GO:0043130 is a
+  [source: PMID:26149689 "the ELF domain of FANCL is required to mediate a non-covalent interaction between FANCL and ubiquitin"]; [source: PMID:26149689 "the ELF domain is required to promote efficient DNA damage-induced FANCD2 monoubiquitination in vertebrate cells, suggesting an important function of ubiquitin binding by FANCL in vivo"]. Verified GO:0043130 is a
   molecular_function via QuickGO (not obsolete). Added during Affinage reconciliation.
 
 ## Affinage reconciliation (2026-07)

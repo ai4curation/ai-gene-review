@@ -3,7 +3,7 @@
 ## 2026-10-04: PAINT/affinage review
 
 UniProt calls ALLC a "Probable inactive allantoicase". The gene is retained even though the activity is gone:
-- **Activity absent:** [PMID:12036579 "In mammals, as well as in birds and reptiles, the activity of allantoicase is absent; notwithstanding, we recently cloned human and mouse cDNA sequences with high similarity with previously characterized allantoicases."]
+- **Activity absent:** [source: PMID:12036579 "In mammals, as well as in birds and reptiles, the activity of allantoicase is absent; notwithstanding, we recently cloned human and mouse cDNA sequences with high similarity with previously characterized allantoicases."]
 - **Pathway lost:** the uricolytic pathway was dismantled in vertebrates.
 - **Affinage:** only fungal (Neurospora) and Dictyostelium findings, none for mammals.
 

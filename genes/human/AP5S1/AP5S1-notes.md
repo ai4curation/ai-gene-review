@@ -52,21 +52,21 @@ works on AP5Z1 and spastizin. Context, not evidence for this gene.)
 
 Słabicki et al. pulled the complex out of a DNA-repair screen. Tagged KIAA0415 (now
 AP5Z1/SPG48) co-immunoprecipitated four partners
-[PMID:20613862 "Immunoprecipitation experiments followed by spectrometric identification of co-isolated proteins revealed interactions of KIAA0415-LAP with SPG11, SPG15, C20orf29, and DKFZp761E198"],
+[source: PMID:20613862 "Immunoprecipitation experiments followed by spectrometric identification of co-isolated proteins revealed interactions of KIAA0415-LAP with SPG11, SPG15, C20orf29, and DKFZp761E198"],
 and reciprocal pulldowns with three different tagged baits confirmed a five-protein core.
 
 Hirst et al. then argued from structure prediction and knockdown phenotype that C20orf29
 is the small subunit of a fifth AP complex: it is 200 aa, its HHpred hits are σ2 (96.8%),
 ζ-COP (95.9%) and σ1 (95.8%), and
-[PMID:22022230 "C20orf29 has a similar predicted secondary structure to the σ subunits, but with longer loops connecting the folded domains"].
+[source: PMID:22022230 "C20orf29 has a similar predicted secondary structure to the σ subunits, but with longer loops connecting the folded domains"].
 The naming is explicit
-[PMID:22022230 "we are calling the small subunit (C20orf29) σ5"].
+[source: PMID:22022230 "we are calling the small subunit (C20orf29) σ5"].
 
 Three independent lines put σ5 inside the complex:
 
 * **Co-IP from the σ5 side.** GFP-tagged C20orf29 pulls down μ5 and β5
-  [PMID:22022230 "the anti-GFP antibody not only brings down the construct itself, but also C14orf108 and DKFZp761E198"].
-* **Knockdown phenocopy.** [PMID:22022230 "knocking down either KIAA0415/SPG48 or C20orf29 produces the same phenotype as knocking down μ5 or β5"] — the
+  [source: PMID:22022230 "the anti-GFP antibody not only brings down the construct itself, but also C14orf108 and DKFZp761E198"].
+* **Knockdown phenocopy.** [source: PMID:22022230 "knocking down either KIAA0415/SPG48 or C20orf29 produces the same phenotype as knocking down μ5 or β5"] — the
   CIMPR and the retromer subunit Vps26 collapse into larger, brighter, fewer perinuclear
   puncta.
 * **Stoichiometry.** All six proteins co-IP at ~1:1:1:1:1:1 from both cytosol and
@@ -79,9 +79,9 @@ Three independent lines put σ5 inside the complex:
 protein partitions roughly equally between membrane and cytosol and is absent from
 clathrin-coated vesicles. For σ5 specifically the evidence is imaging: GFP-tagged
 C20orf29 overlaps LAMP1
-[PMID:22022230 "0.789±0.003 for C20orf29-GFP and LAMP1"], versus 0.565 for the CIMPR, and
+[source: PMID:22022230 "0.789±0.003 for C20orf29-GFP and LAMP1"], versus 0.565 for the CIMPR, and
 the paper's conclusion for the complex is
-[PMID:22022230 "these observations suggest that the site of action of AP-5 is the late endosome and/or lysosome, as defined by the presence of LAMP1"].
+[source: PMID:22022230 "these observations suggest that the site of action of AP-5 is the late endosome and/or lysosome, as defined by the presence of LAMP1"].
 The GOA IDA rows for lysosome and late endosome, and the HPA IDA for cytosol, all sit on
 that. UniProt's membrane-side statements (late endosome membrane, lysosome membrane,
 peripheral, cytoplasmic side) are `ECO:0000305` — curator inference from the same paper,
@@ -124,12 +124,12 @@ other than conservation scoring, and it does.
 
 The people who discovered AP-5 have said twice that AP-5 cannot be assumed to read the
 canonical signals:
-[PMID:22022230 "In addition, the lack of key residues in μ5 for binding YXXΦ motifs indicates that, if AP-5 is an adaptor, it must be recognising some other type of sorting signal"]
+[source: PMID:22022230 "In addition, the lack of key residues in μ5 for binding YXXΦ motifs indicates that, if AP-5 is an adaptor, it must be recognising some other type of sorting signal"]
 and, a decade later,
-[PMID:33464297 "Even highly conserved regions of the subunits, such as the domains that bind to sorting signals, are different in AP-5, indicating that cargo recognition (assuming it occurs) must be by a different molecular mechanism."]
+[source: PMID:33464297 "Even highly conserved regions of the subunits, such as the domains that bind to sorting signals, are different in AP-5, indicating that cargo recognition (assuming it occurs) must be by a different molecular mechanism."]
 In the same group's 2018 work the cargo-binding capacity in this system is attributed to
 the accessory protein SPG15, not to the heterotetramer
-[PMID:29381698 "The ability of SPG15 to bind cargo supports this possibility, because the only known cargo-binding subunits of COPI are associated with the protocoatomers, not the core heterotetramer"].
+[source: PMID:29381698 "The ability of SPG15 to bind cargo supports this possibility, because the only known cargo-binding subunits of COPI are associated with the protocoatomers, not the core heterotetramer"].
 
 I tested this structurally rather than by sequence
 (`AP5S1-bioinformatics/`, `sigma5_structure.py`). Method: define the dileucine site
@@ -139,7 +139,7 @@ onto σ5 (8YAB chain C) by sequence-independent structural superposition, with t
 σ2 copy as positive control and the β5 solenoid as negative control. Results:
 
 * The fold is there —
-  [file:human/AP5S1/AP5S1-bioinformatics/RESULTS.md "of 19 sigma2 residues that contact the dileucine peptide, 18 have a structurally equivalent position in sigma-5"] —
+  [source: file:human/AP5S1/AP5S1-bioinformatics/RESULTS.md "of 19 sigma2 residues that contact the dileucine peptide, 18 have a structurally equivalent position in sigma-5"] —
   at RMSD 3.66 Å versus 0.03 Å (identical control) and 6.82 Å (unrelated fold).
 * The chemistry is not. Only 3 of the 18 equivalent positions carry the same residue.
   The substitutions are precisely at the functional positions: σ2 V88 → σ5 T143 and σ2
@@ -147,9 +147,9 @@ onto σ5 (8YAB chain C) by sequence-independent structural superposition, with t
   σ2 R15 — the basic patch that reads the acidic residue of the motif, and the FHH3
   hotspot — is σ5 Y25. The functional weight of those particular positions is not my
   inference: they are the ones whose substitution kills binding in the AP-2 co-crystal
-  study [PMID:19140243 "Mutation of a number of these to hydrophilic residues (σ2L65S, σ2V88D, σ2V98S or σ2L103S), or filling in the pocket by replacement of σ2A63 or σ2N92 with tryptophan, strongly inhibited binding of recombinant AP2 core complexes to different dileucine motifs"],
+  study [source: PMID:19140243 "Mutation of a number of these to hydrophilic residues (σ2L65S, σ2V88D, σ2V98S or σ2L103S), or filling in the pocket by replacement of σ2A63 or σ2N92 with tryptophan, strongly inhibited binding of recombinant AP2 core complexes to different dileucine motifs"],
   and Arg15 is the one that carries a Mendelian disease
-  [PMID:23222959 "missense mutations of AP2 σ subunit (AP2S1) affecting Arg15, which forms key contacts with dileucine-based motifs of CCV cargo proteins, result in familial hypocalciuric hypercalcemia type 3 (FHH3)"].
+  [source: PMID:23222959 "missense mutations of AP2 σ subunit (AP2S1) affecting Arg15, which forms key contacts with dileucine-based motifs of CCV cargo proteins, result in familial hypocalciuric hypercalcemia type 3 (FHH3)"].
 * And the surface is not free: three of the equivalent positions (L120, L152, S156) are
   in contact with the ζ N-terminus (ζ residues 1–10) in the assembled core. In AP-2 that
   surface is blocked by the β2 N-terminus in the *closed* state and released on
@@ -180,13 +180,13 @@ it did.
 ## 7. What σ5 *does* contribute, structurally
 
 The same analysis gives a positive result. In 8YAB, σ5 buries
-[file:human/AP5S1/AP5S1-bioinformatics/RESULTS.md "Sigma-5 is the zeta-adaptin partner: it buries 2621.8 A^2 against the zeta trunk over 60 residues, and touches neither beta5 nor mu5."]
+[source: file:human/AP5S1/AP5S1-bioinformatics/RESULTS.md "Sigma-5 is the zeta-adaptin partner: it buries 2621.8 A^2 against the zeta trunk over 60 residues, and touches neither beta5 nor mu5."]
 — so σ5 is the ζ partner in the ζ/σ5 hemicomplex, exactly the position σ1/σ2/σ3 hold in
 their complexes. It additionally contacts the SPG11 WD40-hairpin over 20 residues (755
 Å² buried), which none of the other AP sigma subunits does, because no other AP complex
 has a stable SPG11-like partner. This is the structural counterpart of the biochemistry
 in the 2025 paper, whose abstract states
-[PMID:40175557 "the N-terminal region of SPG11 is required for AP5 complex interaction and assembly"].
+[source: PMID:40175557 "the N-terminal region of SPG11 is required for AP5 complex interaction and assembly"].
 
 So the defensible subunit-level statement is structural, not catalytic or
 cargo-recognising: σ5 is an obligate small subunit that forms the ζ/σ5 hemicomplex and
@@ -212,9 +212,9 @@ from PMID:40175557) is not a stray two-hybrid hit: it is the co-expressed, purif
 AP5S1 carries `GO:0000724` twice, as IMP from PMID:20613862 and as IEA from
 InterPro:IPR029392. The IMP is real and on-target: C20orf29 was not a primary screen hit,
 but when the KIAA0415 interactors were tested in the DR-GFP assay,
-[PMID:20613862 "significant reduction of GFP positive cells were observed upon silencing of C20orf29 and SPG15 with two independent esiRNAs"].
+[source: PMID:20613862 "significant reduction of GFP positive cells were observed upon silencing of C20orf29 and SPG15 with two independent esiRNAs"].
 Two things temper it. Within the same experiment the effect is not a property of the
-complex: [PMID:20613862 "Knockdown of SPG11 and DKFZp761E198, however, did no have an effect on the percentage of GFP positive cells."] (*sic*). And the AP-5 discoverers argued
+complex: [source: PMID:20613862 "Knockdown of SPG11 and DKFZp761E198, however, did no have an effect on the percentage of GFP positive cells."] (*sic*). And the AP-5 discoverers argued
 the phenotype is likely indirect, noting that the screen also returned a Rho GEF and that
 signalling perturbations can affect repair; their own data (endosomal localisation,
 endosomal knockdown phenotypes, no helicase motifs) point away from a nuclear role. In

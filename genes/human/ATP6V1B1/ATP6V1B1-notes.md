@@ -31,7 +31,7 @@ specialized cells, the extracellular space.
   "V-ATPases ... comprised of a cytoplasmic V1 complex for ATP hydrolysis and a
   membrane-embedded Vo complex for proton transfer... The V1 ATPase is composed of
   three copies of subunits A, B, E, and G, and one copy of subunit C, D, F, and H"
-  [PMID:33065002 "The V 1 ATPase is composed of three copies of subunits A, B, E, and G"].
+  [source: PMID:33065002 "The V 1 ATPase is composed of three copies of subunits A, B, E, and G"].
   This is the IDA support for GO:0000221 (V-ATPase V1 domain).
 
 ## Disease and physiology
@@ -208,7 +208,7 @@ The independently reviewed follow-up passed focused validation (`just validate h
 ### Family & Subfamily Architecture (`PANTHER:PTHR43389:SF1`)
 - `ATP6V1B1` (`UniProtKB:P15313`, 513 aa, sequence version 3) sits in vertebrate epithelial subfamily `PANTHER:PTHR43389:SF1` (`PTN009169438`), sister to the ubiquitous vertebrate paralog `ATP6V1B2` (`UniProtKB:P21281`, `PANTHER:PTHR43389:SF5`, `PTN002880542`) below the vertebrate B1/B2 duplication node `PTN000389708` [file:human/ATP6V1B1/ATP6V1B1-phylo.yaml; file:interpro/panther/PTHR43389/PTHR43389-review.yaml].
 - Across `PTHR43389`, subunit B lacks a canonical `GXXXXGKT/S` Walker-A P-loop (`0/205` tree leaves; replaced by the non-catalytic `GLPHN` loop at `His193`–`Asn194` in `P15313`, corresponding to `His180`–`Asn181` in *S. cerevisiae* `Vma2p` `P16140` [PMID:8567653]). Instead, subunit B projects the strictly invariant inter-subunit arginine finger `Arg394` (`Arg381` in `Vma2p`) and a clade-specific `Phe365` (`16/16` `SF1` members, conservative substitution for `Tyr352` in `Vma2p` and `Tyr371` in `ATP6V1B2` [PMID:8567653]) across the catalytic A–B interface to stabilize the ATP hydrolysis transition state on `ATP6V1A`.
-- Placental mammalian `SF1` orthologs (`P15313`, mouse `Q91YH6`) uniquely carry the C-terminal class-I PDZ-binding tetrapeptide `Asp510-Thr511-Ala512-Leu513` (`-DTAL`), which binds `NHERF1` (`SLC9A3R1`) and `NBC3` (`SLC4A7`) to anchor B1-containing pumps at polarized epithelial membranes (`0/189` non-`SF1` leaves carry `-DTAL`; `ATP6V1B2` ends in `-SAKH`) [PMID:12444018, "The 18 amino acid COOH terminus of the 56-kDa subunit of the proton pump bound NHERF-1 and NBC3, but the truncated and modified peptide did not."].
+- Placental mammalian `SF1` orthologs (`P15313`, mouse `Q91YH6`) uniquely carry the C-terminal class-I PDZ-binding tetrapeptide `Asp510-Thr511-Ala512-Leu513` (`-DTAL`), which binds `NHERF1` (`SLC9A3R1`) and `NBC3` (`SLC4A7`) to anchor B1-containing pumps at polarized epithelial membranes (`0/189` non-`SF1` leaves carry `-DTAL`; `ATP6V1B2` ends in `-SAKH`) [source: PMID:12444018 "The 18 amino acid COOH terminus of the 56-kDa subunit of the proton pump bound NHERF-1 and NBC3, but the truncated and modified peptide did not."].
 
 ### Expanded Physiological & Provider Deep-Research Audit
 - **Type A and non-type A intercalated cells**: In addition to driving apical H+ secretion in acid-secreting type A intercalated cells [PMID:9916796; PMID:12414817] and localizing apically in human thick ascending limb and distal convoluted tubule [PMID:29993276], murine `Atp6v1b1-/-` physiology demonstrates that basolateral/apical B1-containing V-ATPases in pendrin-positive non-type A intercalated cells are required for V1–Vo holoenzyme assembly, pendrin Cl-/HCO3- exchange activity, and renal defense against metabolic alkalosis [PMID:37990364].

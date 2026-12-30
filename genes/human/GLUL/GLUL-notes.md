@@ -10,8 +10,8 @@ L-glutamate + ammonium + ATP to give L-glutamine + ADP + phosphate.
 
 - UniProt CATALYTIC ACTIVITY: `Reaction=L-glutamate + NH4(+) + ATP = L-glutamine + ADP + phosphate + H(+)`; `Rhea:RHEA:16169`; `EC=6.3.1.2`; evidence `ECO:0000269|PubMed:16267323, PubMed:30158707, PubMed:36289327` [file:human/GLUL/GLUL-uniprot.txt].
 - FUNCTION line: "Glutamine synthetase that catalyzes the ATP-dependent conversion of glutamate and ammonia to glutamine" [file:human/GLUL/GLUL-uniprot.txt].
-- Reaction proceeds via a gamma-glutamyl phosphate intermediate; requires divalent metal cofactor Mg(2+) or Mn(2+) (UniProt COFACTOR: Mg2+ ECO:0000250|P09606, Mn2+ ECO:0000269|PubMed:18005987; PDB 2QC8 shows bound Mn). Activity inhibited by methionine sulfoximine (MSO) [file:human/GLUL/GLUL-uniprot.txt, "Glutamine synthetase activity is inhibited by"].
-- Structure: decamer composed of two pentamers [file:human/GLUL/GLUL-uniprot.txt, "Decamer; composed of two pentamers"; PMID:18005987 crystal structures of mammalian GS]. Note: human brain GS reported as octamer by [PMID:12387715], but the crystallographic/EM consensus is decameric (two stacked pentamers).
+- Reaction proceeds via a gamma-glutamyl phosphate intermediate; requires divalent metal cofactor Mg(2+) or Mn(2+) (UniProt COFACTOR: Mg2+ ECO:0000250|P09606, Mn2+ ECO:0000269|PubMed:18005987; PDB 2QC8 shows bound Mn). Activity inhibited by methionine sulfoximine (MSO) [source: file:human/GLUL/GLUL-uniprot.txt "Glutamine synthetase activity is inhibited by"].
+- Structure: decamer composed of two pentamers [source: file:human/GLUL/GLUL-uniprot.txt "Decamer; composed of two pentamers"] (PMID:18005987 crystal structures of mammalian GS). Note: human brain GS reported as octamer by [PMID:12387715], but the crystallographic/EM consensus is decameric (two stacked pentamers).
 
 ## Physiological role of the enzymatic activity
 
@@ -21,7 +21,7 @@ carrier, neurotransmitter precursor) biosynthesis.
 - "in the brain, it regulates the levels of toxic ammonia and converts neurotoxic glutamate to harmless glutamine, whereas in the liver, it is one of the enzymes responsible for the removal of ammonia" [file:human/GLUL/GLUL-uniprot.txt].
 - Astrocytic role in the glutamate-glutamine cycle (Reactome R-HSA-210455 "Astrocytic Glutamate-Glutamine Uptake And Metabolism").
 - Reactome R-HSA-70606: "Cytosolic glutamine synthetase (glutamate-ammonia ligase - GLUL) catalyzes the reaction of glutamate, ammonia, and ATP to form glutamine, ADP, and orthophosphate. The enzyme is a decamer" [reactome/R-HSA-70606.md].
-- Liver zonation: GS is perivenous; glutamate is taken up by perivenous hepatocytes and is the main source for glutamine synthesis catalyzed by GS [PMID:21757002 "Glutamate is taken up by perivenous hepatocytes and is the main source for the synthesis of glutamine, catalyzed by glutamine synthase (GS)"].
+- Liver zonation: GS is perivenous; glutamate is taken up by perivenous hepatocytes and is the main source for glutamine synthesis catalyzed by GS [source: PMID:21757002 "Glutamate is taken up by perivenous hepatocytes and is the main source for the synthesis of glutamine, catalyzed by glutamine synthase (GS)"].
 - Broad review context: "Glutamine synthetase plays a major role in ammonia detoxification, interorgan nitrogen flux, acid-base homeostasis, and cell signaling" [PMID:16267323 abstract].
 
 ## Location

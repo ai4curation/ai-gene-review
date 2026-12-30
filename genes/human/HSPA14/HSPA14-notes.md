@@ -8,18 +8,18 @@ ribosome-associated complex (RAC), a heterodimer with the Hsp40/DnaJ-type
 co-chaperone DNAJC2 (MPP11). RAC acts at the ribosomal exit tunnel to assist
 co-translational folding of nascent polypeptides.
 
-- [file:human/HSPA14/HSPA14-uniprot.txt "FUNCTION: Component of the ribosome-associated complex (RAC), a complex involved in folding or maintaining nascent polypeptides in a folding-competent state. In the RAC complex, binds to the nascent polypeptide chain, while DNAJC2 stimulates its ATPase activity."]
-- [file:human/HSPA14/HSPA14-uniprot.txt "SUBUNIT: Component of ribosome-associated complex (RAC), a heterodimer composed of Hsp70/DnaK-type chaperone HSPA14 and Hsp40/DnaJ-type chaperone DNAJC2."]
-- [file:human/HSPA14/HSPA14-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytosol"]
+- [source: file:human/HSPA14/HSPA14-uniprot.txt "FUNCTION: Component of the ribosome-associated complex (RAC), a complex involved in folding or maintaining nascent polypeptides in a folding-competent state. In the RAC complex, binds to the nascent polypeptide chain, while DNAJC2 stimulates its ATPase activity."]
+- [source: file:human/HSPA14/HSPA14-uniprot.txt "SUBUNIT: Component of ribosome-associated complex (RAC), a heterodimer composed of Hsp70/DnaK-type chaperone HSPA14 and Hsp40/DnaJ-type chaperone DNAJC2."]
+- [source: file:human/HSPA14/HSPA14-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytosol"]
 
 ## RAC paper (PMID:16002468, Otto et al. 2005 PNAS)
 Identified the mammalian RAC as MPP11(DNAJC2)/Hsp70L1.
-- [PMID:16002468 "Purification of MPP11 revealed that it forms a stable complex with Hsp70L1, a distantly related homolog of Ssz1p."]
-- [PMID:16002468 "On the sequence level neither peptide binding domain nor ATPase domains of Hsp70L1 are particularly similar to Ssz1p"]
+- [source: PMID:16002468 "Purification of MPP11 revealed that it forms a stable complex with Hsp70L1, a distantly related homolog of Ssz1p."]
+- [source: PMID:16002468 "On the sequence level neither peptide binding domain nor ATPase domains of Hsp70L1 are particularly similar to Ssz1p"]
 - Important nuance: like its yeast counterpart Ssz1p, Hsp70L1 is an ATYPICAL Hsp70. In yeast RAC, Ssz1p/zuotin (RAC) act to stimulate the ATPase of the ribosome-bound Hsp70 Ssb1/2p; RAC itself is the co-chaperone module. So HSPA14's own ATP-hydrolysis "chaperone" role is not a canonical autonomous foldase.
-- [PMID:16002468 "only the complex of zuotin and Ssz1p (RAC) is able to stimulate the ATPase of the yeast ribosome-bound Hsp70 Ssb1/2p"]
+- [source: PMID:16002468 "only the complex of zuotin and Ssz1p (RAC) is able to stimulate the ATPase of the yeast ribosome-bound Hsp70 Ssb1/2p"]
 - HeLa immunofluorescence + rat liver fractionation: cytosolic, ribosome-associated.
-- [PMID:16002468 "Hsp70L1 comigrated with polysomes and ribosomes and was released by high-salt treatment"]
+- [source: PMID:16002468 "Hsp70L1 comigrated with polysomes and ribosomes and was released by high-salt treatment"]
 
 ## GO annotation review notes (goa.tsv)
 - IBA nucleus / plasma membrane: family-level PANTHER transfers from canonical Hsp70s; no experimental support for HSPA14 in nucleus or PM. UniProt SUBCELLULAR LOCATION = cytoplasm/cytosol only. -> MARK_AS_OVER_ANNOTATED.

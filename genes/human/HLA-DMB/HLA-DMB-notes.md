@@ -21,28 +21,21 @@ PMID:22733780 and PMID:19946888 are abstract-only (checked via `full_text_availa
 ## What HLA-DM is, and the beta chain's part in it
 
 A peptide-exchange catalyst, not a peptide-presenting molecule:
-[PMID:23222639 "The non-classical MHCII protein DM (HLA-DM in humans, H-2M or H2-DM in mice) has a
-well-understood function in catalyzing peptide exchange on MHCII proteins"] and
-[PMID:23222639 "DM acts to catalyze exchange of CLIP for endosomal peptides derived from endogenous
-proteins or endocytosed material"]. The catalysis:
-[PMID:7606781 "Here we show that HLA-DM catalyzes the dissociation of CLIP from MHC class II-CLIP
-complexes in vitro and facilitates the binding of antigenic peptides."]. The chaperone face:
-[PMID:9075930 "Thus, DM seems to act as a dedicated class II-specific chaperone."].
+[source: PMID:23222639 "The non-classical MHCII protein DM (HLA-DM in humans, H-2M or H2-DM in mice) has a well-understood function in catalyzing peptide exchange on MHCII proteins"] and
+[source: PMID:23222639 "DM acts to catalyze exchange of CLIP for endosomal peptides derived from endogenous proteins or endocytosed material"]. The catalysis:
+[source: PMID:7606781 "Here we show that HLA-DM catalyzes the dissociation of CLIP from MHC class II-CLIP complexes in vitro and facilitates the binding of antigenic peptides."]. The chaperone face:
+[source: PMID:9075930 "Thus, DM seems to act as a dedicated class II-specific chaperone."].
 
 Two things are specifically the beta chain's:
 
 1. **The sorting motif that gets HLA-DM to its compartment.**
-   [file:human/HLA-DMB/HLA-DMB-uniprot.txt CC DOMAIN "The YXXZ (Tyr-Xaa-Xaa-Zaa, where Zaa is a
-   hydrophobic residue) motif mediates the targeting to the lysosomal compartments."], annotated as
+   [source: file:human/HLA-DMB/HLA-DMB-uniprot.txt "The YXXZ (Tyr-Xaa-Xaa-Zaa, where Zaa is a hydrophobic residue) motif mediates the targeting to the lysosomal compartments."] (CC DOMAIN), annotated as
    `FT MOTIF 248..251`, and in the literature
-   [PMID:22247549 "DM is subject to rapid endocytosis via a tyrosine-based targeting motif YTPL
-   present in the cytoplasmic tail of DMβ (14, 15)."].
+   [source: PMID:22247549 "DM is subject to rapid endocytosis via a tyrosine-based targeting motif YTPL present in the cytoplasmic tail of DMβ (14, 15)."].
 2. **Interface residues with the class II substrate.** The DM–DR1 structure work mutated DMB Glu-26,
    Asp-49, Glu-65 and Leu-69, each changing binding and exchange together —
-   [file:human/HLA-DMB/HLA-DMB-uniprot.txt FT MUTAGEN "E->K: Decreases the interaction with MHCII and
-   peptide exchange."] and, in the activating direction,
-   [file:human/HLA-DMB/HLA-DMB-uniprot.txt FT MUTAGEN "E->Q: Increases the interaction with MHCII and
-   peptide exchange; when associated with N-49."].
+   [source: file:human/HLA-DMB/HLA-DMB-uniprot.txt "E->K: Decreases the interaction with MHCII and peptide exchange."] (FT MUTAGEN) and, in the activating direction,
+   [source: file:human/HLA-DMB/HLA-DMB-uniprot.txt "E->Q: Increases the interaction with MHCII and peptide exchange; when associated with N-49."] (FT MUTAGEN).
 
 ## GO:0042605 peptide antigen binding — the clearest case of the two
 
@@ -67,15 +60,9 @@ Being inside the clade the seeds span is unavoidable when the seeds bracket the 
 family: it says the gene is in the family, not that it does the job. Beta-2-microglobulin is equally
 inside it, and the family review excludes B2M from this term for exactly that kind of reason.
 
-Against it: [PMID:23260142 "DM binds to a lateral surface of the DRα1 domain, close to the
-peptide-binding groove, without contacting the DRβ1 domain or obstructing the open end of the groove
-where peptide N-termini can exit (Figure 1B, E, F)."]; UniProt's FUNCTION locating the peptide
-binding site on the *substrate* [file:human/HLA-DMB/HLA-DMB-uniprot.txt CC FUNCTION "...freeing the
-peptide binding site for acquisition of antigenic peptides."]; and the classical/non-classical
-division stated outright [PMID:23222639 "The mammalian class II major histocompatibility (MHCII)
-locus includes genes for classical MHCII proteins that bind peptide antigens and present them to T
-cells, interspersed with genes for non-classical MHCII proteins that play accessory roles in the
-antigen loading process."].
+Against it: [source: PMID:23260142 "DM binds to a lateral surface of the DRα1 domain, close to the peptide-binding groove, without contacting the DRβ1 domain or obstructing the open end of the groove where peptide N-termini can exit (Figure 1B, E, F)."]; UniProt's FUNCTION locating the peptide
+binding site on the *substrate* [source: file:human/HLA-DMB/HLA-DMB-uniprot.txt "...freeing the peptide binding site for acquisition of antigenic peptides."] (CC FUNCTION); and the classical/non-classical
+division stated outright [source: PMID:23222639 "The mammalian class II major histocompatibility (MHCII) locus includes genes for classical MHCII proteins that bind peptide antigens and present them to T cells, interspersed with genes for non-classical MHCII proteins that play accessory roles in the antigen loading process."].
 
 PAINT's own seed sets separate the roles: GO:0023026 is seeded by the non-classical pairs (HLA-DOA,
 HLA-DOB, HLA-DMA, HLA-DMB), GO:0042605 only by classical chains. The **PTHR19944 family review**
@@ -90,8 +77,7 @@ all nine rows; `PTHR19944-paint.tsv` has no IRD or IKR rows).
 MHC class II alpha and MHC class II beta chain, and with or without a bound peptide or polysaccharide
 antigen." HLA-DMB *is* an MHC class II beta chain (UniProt annotates `FT REGION 19..112 Beta-1` and
 `113..207 Beta-2`, with a Pfam `PF00969 MHC_II_beta` match) paired with the alpha chain
-[file:human/HLA-DMB/HLA-DMB-uniprot.txt CC SUBUNIT "Heterodimer of an alpha chain (DMA) and a beta
-chain (DMB)"]. The clause "with or without a bound peptide" is what makes the term indifferent to
+[source: file:human/HLA-DMB/HLA-DMB-uniprot.txt "Heterodimer of an alpha chain (DMA) and a beta chain (DMB)"] (CC SUBUNIT). The clause "with or without a bound peptide" is what makes the term indifferent to
 whether the groove is functional. GO:0042605 asserts an **activity** DM lacks and that reached it by
 descent; GO:0042613 asserts a **structural composition** DM has, HLA-DMB is itself a seed of its PAINT
 node, and three IDA rows support it. The complex named is the gene product's own dimer, not one it
@@ -100,15 +86,10 @@ merely binds — the complex it binds is GO:0023026.
 ## The four single-paper IMP rows (PMID:8139689)
 
 All four come from one 1994 study of DM-deficient B-lymphoblastoid mutants:
-[PMID:8139689 "In certain B-lymphoblastoid cell mutants, MHC class II molecule-peptide complex
-formation is impaired, resulting in deficient antigen-presenting function."],
-[PMID:8139689 "Here we report that multiple independent mutants with the class II presentation defect
-harbour lesions in HLA-DMB, an MHC-linked gene encoding a class II-like beta-chain."],
-[PMID:8139689 "Expression of DMB complementary DNA in mutants lacking DMB messenger RNA restores the
-wild-type phenotype."], concluding
-[PMID:8139689 "These results establish HLA-DM as a critical regulatory molecule in class
-II-restricted antigen presentation and suggest that it functions at an intracellular site to promote
-class II molecule-peptide association."].
+[source: PMID:8139689 "In certain B-lymphoblastoid cell mutants, MHC class II molecule-peptide complex formation is impaired, resulting in deficient antigen-presenting function."],
+[source: PMID:8139689 "Here we report that multiple independent mutants with the class II presentation defect harbour lesions in HLA-DMB, an MHC-linked gene encoding a class II-like beta-chain."],
+[source: PMID:8139689 "Expression of DMB complementary DNA in mutants lacking DMB messenger RNA restores the wild-type phenotype."], concluding
+[source: PMID:8139689 "These results establish HLA-DM as a critical regulatory molecule in class II-restricted antigen presentation and suggest that it functions at an intracellular site to promote class II molecule-peptide association."].
 
 This is **mutant-and-rescue evidence: it shows HLA-DMB is required**, which is what being upstream
 means. Graded by asking which entity performs each step:
@@ -161,26 +142,18 @@ heterodimerization activity.** The informative content is the obligate heterodim
 something. GO:0046982 is "Binding to a nonidentical protein to form a heterodimer"; the id was checked
 against QuickGO (`isObsolete: false`, `molecular_function`) as well as the offline snapshot. The row's
 own paper co-expressed and purified the two chains as one species
-[PMID:23222639 "To understand the mechanism by which DO inhibits DM, we determined the 3.2 Å crystal
-structure of the DO–DM complex, using DMα, DMβ, DOα-Fc, and DOβ-Fc subunits co-expressed in insect
-cells, with the Fc portions removed before crystallization (see Online Methods) and Table 1."]. The
+[source: PMID:23222639 "To understand the mechanism by which DO inhibits DM, we determined the 3.2 Å crystal structure of the DO–DM complex, using DMα, DMβ, DOα-Fc, and DOβ-Fc subunits co-expressed in insect cells, with the Fc portions removed before crystallization (see Online Methods) and Table 1."]. The
 PTHR19944 family review independently scopes GO:0046982 to a subfamily set that includes SF50.
 
 **AP3M1 partner (Q9Y2T2), PMID:28514442 and PMID:33961781 → `REMOVE` as uninformative.** Both are
 proteome-scale affinity-purification mass-spectrometry interactome maps
-[PMID:28514442 "To address challenges of scale in high-throughput AP-MS, we have established a robust
-AP-MS pipeline capable of targeting up to 500 human open reading frames (ORF's) per month4,
-leveraging the human ORFEOME"] and
-[PMID:33961781 "In contrast, affinity-purification mass spectrometry (AP-MS) enables enrichment and
-detection of even low-abundance proteins, though exogenous expression of tagged baits is required,
-and extensive sample preparation has limited scalability while precluding recovery of transient
-interactions (Gingras et al., 2007)."]. **Neither article's text mentions HLA-DMB or AP3M1 at all**
+[source: PMID:28514442 "To address challenges of scale in high-throughput AP-MS, we have established a robust AP-MS pipeline capable of targeting up to 500 human open reading frames (ORF's) per month4, leveraging the human ORFEOME"] and
+[source: PMID:33961781 "In contrast, affinity-purification mass spectrometry (AP-MS) enables enrichment and detection of even low-abundance proteins, though exogenous expression of tagged baits is required, and extensive sample preparation has limited scalability while precluding recovery of transient interactions (Gingras et al., 2007)."]. **Neither article's text mentions HLA-DMB or AP3M1 at all**
 (checked: zero occurrences in both cached full texts) — the interaction lives in supplementary tables.
 
 The hit is mechanistically plausible and was not dismissed: AP3M1 is the mu subunit of the AP-3
 adaptor complex, which reads tyrosine-based sorting signals, and the HLA-DMB tail carries exactly such
-a motif [file:human/HLA-DMB/HLA-DMB-uniprot.txt CC DOMAIN "The YXXZ (Tyr-Xaa-Xaa-Zaa, where Zaa is a
-hydrophobic residue) motif mediates the targeting to the lysosomal compartments."]. But plausibility
+a motif [source: file:human/HLA-DMB/HLA-DMB-uniprot.txt "The YXXZ (Tyr-Xaa-Xaa-Zaa, where Zaa is a hydrophobic residue) motif mediates the targeting to the lysosomal compartments."] (CC DOMAIN). But plausibility
 is not evidence: writing a sorting-signal binding function from an AP-MS hit would be inventing a
 function from interaction data, which the policy forbids. So the rows are removed (removal does not
 say the interaction is false), and the ITC / two-hybrid / AP-3-null-cell experiment that would settle
@@ -193,11 +166,9 @@ Never `MARK_AS_OVER_ANNOTATED` on a bare protein-binding row, per the policy.
 ## Locations and broad terms
 
 `GO:0005765` and `GO:0031902` → `ACCEPT`.
-[file:human/HLA-DMB/HLA-DMB-uniprot.txt CC SUBCELLULAR LOCATION "Late endosome membrane; Single-pass
-type I membrane protein. Lysosome membrane; Single-pass type I membrane protein."] — and on P28068
+[source: file:human/HLA-DMB/HLA-DMB-uniprot.txt "Late endosome membrane; Single-pass type I membrane protein. Lysosome membrane; Single-pass type I membrane protein."] (CC SUBCELLULAR LOCATION) — and on P28068
 these carry experimental evidence (PubMed:8757605), unlike on P28067. Reactome agrees
-[Reactome:R-HSA-2213244 "In the acidic compartments of MIICs the empty MHC II molecules are protected
-from unfolding and degradation by HLA-DM (DM)."]; the Reactome summaries name the compartment but not
+[source: Reactome:R-HSA-2213244 "In the acidic compartments of MIICs the empty MHC II molecules are protected from unfolding and degradation by HLA-DM (DM)."]; the Reactome summaries name the compartment but not
 the membrane, so the membrane granularity of the TAS rows rests jointly on the UniProt topology. Both
 Reactome entries were confirmed cached (`reactome/R-HSA-2213244.md`, `reactome/R-HSA-2213246.md`)
 before being cited.

@@ -14,19 +14,13 @@ assembly factor**. It is non-catalytic (no canonical copper-binding motif) and a
 as a chaperone-like factor during COX2/MT-CO2 maturation.
 
 - Required for COX assembly. Knockout/ablation in human cells impairs COX assembly;
-  RNAi in C. elegans causes COX deficiency [PMID:29355485 abstract: "its
-  ablation in HEK293 cells impairs COX assembly"; PMID:29381136: "COX16 is required
-  for cytochrome c oxidase biogenesis"].
+  RNAi in C. elegans causes COX deficiency [source: PMID:29355485 "its ablation in HEK293 cells impairs COX assembly"] (abstract) [source: PMID:29381136 "COX16 is required for cytochrome c oxidase biogenesis"] (PMID:29381136:).
 - Implicated in **MT-CO2 maturation / CuA-site (copper) formation**. Interacts
   specifically with newly synthesized COX2 and the copper-delivery machinery SCO1,
-  SCO2, COA6; required for SCO1 (not SCO2) recruitment to COX2 [PMID:29381136: "COX16
-  is required for SCO1 but not SCO2 association with COX2, implicating COX16 in CuA
-  site formation"; PMID:29355485: "involved in copper delivery to COX2"].
+  SCO2, COA6; required for SCO1 (not SCO2) recruitment to COX2 [source: PMID:29381136 "COX16 is required for SCO1 but not SCO2 association with COX2, implicating COX16 in CuA site formation"] (PMID:29381136:) [source: PMID:29355485 "involved in copper delivery to COX2"] (PMID:29355485:).
 - Escorts/merges the COX2 assembly module onto the COX1-containing MITRAC intermediate
-  [PMID:29381136: "COX16 is a constituent of the Copper-insertion machinery and escorts
-  COX2 to the MITRAC-COX1 module"; "merging the COX1 and COX2 assembly lines"]. Does
-  NOT act on respiratory-chain supercomplexes [PMID:29381136: "COX16 does not act on
-  respiratory chain supercomplexes"].
+  [source: PMID:29381136 "COX16 is a constituent of the Copper-insertion machinery and escorts COX2 to the MITRAC-COX1 module"] (PMID:29381136:) [source: PMID:29381136 "merging the COX1 and COX2 assembly lines"] (PMID:29381136:). Does
+  NOT act on respiratory-chain supercomplexes [source: PMID:29381136 "COX16 does not act on respiratory chain supercomplexes"] (PMID:29381136:).
 - Deficiency: autosomal-recessive mitochondrial complex IV deficiency, nuclear type 22
   (MC4DN22; MIM 619355) — a homozygous 82–106 deletion variant [PMID:33169484, not
   cached; recorded in UniProt DISEASE].
@@ -34,8 +28,7 @@ as a chaperone-like factor during COX2/MT-CO2 maturation.
 ## Localization
 
 Mitochondrial inner membrane, single-pass; C-terminus faces the IMS
-[PMID:29381136: "inner mitochondrial membrane protein with its C-terminus facing the
-intermembrane space"; "COX16 was resistant to carbonate extraction"]. IEA
+[source: PMID:29381136 "inner mitochondrial membrane protein with its C-terminus facing the intermembrane space"] (PMID:29381136:) [source: PMID:29381136 "COX16 was resistant to carbonate extraction"] (PMID:29381136:). IEA
 Subcell/InterPro and IDA (both primaries) and HTP mito-proteome all agree.
 
 ## Annotation decisions (summary)

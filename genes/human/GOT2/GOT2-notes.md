@@ -9,12 +9,12 @@ homodimeric, pyridoxal-5'-phosphate (PLP)-dependent class-I aminotransferase. Th
 protein (residues 30–430) follows cleavage of a 29-residue mitochondrial transit peptide.
 
 - RecName / EC: "Aspartate aminotransferase, mitochondrial; Short=mAspAT; EC=2.6.1.1"
-  [file:human/GOT2/GOT2-uniprot.txt "EC=2.6.1.1 {ECO:0000269|PubMed:26902786, ECO:0000269|PubMed:31422819}"].
+  [source: file:human/GOT2/GOT2-uniprot.txt "EC=2.6.1.1 {ECO:0000269|PubMed:26902786, ECO:0000269|PubMed:31422819}"].
 - Core reaction: "Reaction=L-aspartate + 2-oxoglutarate = oxaloacetate + L-glutamate"
-  [file:human/GOT2/GOT2-uniprot.txt "Reaction=L-aspartate + 2-oxoglutarate = oxaloacetate + L-glutamate"].
+  [source: file:human/GOT2/GOT2-uniprot.txt "Reaction=L-aspartate + 2-oxoglutarate = oxaloacetate + L-glutamate"].
 - Cofactor: "Name=pyridoxal 5'-phosphate" [file:human/GOT2/GOT2-uniprot.txt].
   UniProt MOD_RES 279 = "N6-(pyridoxal phosphate)lysine" (the catalytic Schiff-base lysine).
-- Homodimer [file:human/GOT2/GOT2-uniprot.txt "SUBUNIT: Homodimer"].
+- Homodimer [source: file:human/GOT2/GOT2-uniprot.txt "SUBUNIT: Homodimer"].
 - Localization: "Mitochondrion matrix" and "Cell membrane" [file:human/GOT2/GOT2-uniprot.txt].
 - Structures solved: PDB 5AX8 (2.99 Å), 8SKR (EM), 9YB6 (1.50 Å).
 

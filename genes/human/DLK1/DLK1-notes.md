@@ -7,9 +7,7 @@ publications.
 - Single-pass type I membrane protein: signal 1-23, extracellular 24-303 (six EGF-like repeats),
   TM 304-327, cytoplasmic 328-383. UniProt: "SUBCELLULAR LOCATION: Membrane; Single-pass type I membrane
   protein. Cytoplasm (By similarity)".
-- The ectodomain is shed and circulates as fetal antigen 1 [PMID:7925474 "the primary structure,
-  glycosylation and tissue localization of fetal antigen 1 (FA1) isolated from second-trimester human
-  amniotic fluid"], so both a plasma-membrane and a soluble extracellular pool exist.
+- The ectodomain is shed and circulates as fetal antigen 1 [source: PMID:7925474 "the primary structure, glycosylation and tissue localization of fetal antigen 1 (FA1) isolated from second-trimester human amniotic fluid"], so both a plasma-membrane and a soluble extracellular pool exist.
 - Conclusion: plasma membrane with EGF-repeat ectodomain exposed, plus a bona fide secreted form.
 
 ## Functions

@@ -8,21 +8,14 @@
 
 ## Core molecular function
 - Co-chaperone that bridges/regulates HSP70 and HSP90 chaperone machines.
-  [PMID:12853476 "Tpr2 recognizes both Hsp70 and Hsp90 through its TPR domains, and its J domain
-  stimulates ATP hydrolysis and polypeptide binding by Hsp70."] -> J-domain stimulates Hsp70 ATPase
+  [source: PMID:12853476 "Tpr2 recognizes both Hsp70 and Hsp90 through its TPR domains, and its J domain stimulates ATP hydrolysis and polypeptide binding by Hsp70."] -> J-domain stimulates Hsp70 ATPase
   = ATPase activator activity (GO:0001671); TPR domains bind Hsp70 and Hsp90 = heat shock protein binding.
 - Mechanism: mediates retrograde transfer of substrates from Hsp90 back onto Hsp70 ("recycling chaperone").
-  [PMID:12853476 "unlike other co-chaperones, Tpr2 induces ATP-independent dissociation of Hsp90 but not
-  of Hsp70 from chaperone-substrate complexes. ... We propose a novel mechanism in which Tpr2 mediates the
-  retrograde transfer of substrates from Hsp90 onto Hsp70."]
-- Required at a narrowly defined expression level for GR activation [PMID:12853476 "an increase or decrease
-  in Tpr2 expression reduces GR activation, suggesting that Tpr2 is required at a narrowly defined expression
-  level."]
+  [source: PMID:12853476 "unlike other co-chaperones, Tpr2 induces ATP-independent dissociation of Hsp90 but not of Hsp70 from chaperone-substrate complexes. ... We propose a novel mechanism in which Tpr2 mediates the retrograde transfer of substrates from Hsp90 onto Hsp70."]
+- Required at a narrowly defined expression level for GR activation [source: PMID:12853476 "an increase or decrease in Tpr2 expression reduces GR activation, suggesting that Tpr2 is required at a narrowly defined expression level."]
 - Binds Hsp90 and Hsp70 simultaneously, like Hop, but with distinct ATP-dependence; can substitute for
   type I/II J proteins in Hsp90-dependent chaperoning of PR and the kinase Chk1.
-  [PMID:18620420 "Tpr2 can bind Hsp90 and Hsp70 simultaneously, which is also a property of the cochaperone
-  Hop." ; "Tpr2 replaced type I and II J proteins in the Hsp90-dependent chaperoning of the PR and the
-  protein kinase, Chk1."]
+  [source: PMID:18620420 "Tpr2 can bind Hsp90 and Hsp70 simultaneously, which is also a property of the cochaperone Hop."] [source: PMID:18620420 "Tpr2 replaced type I and II J proteins in the Hsp90-dependent chaperoning of the PR and the protein kinase, Chk1."]
 - UniProt FUNCTION: "Acts as a co-chaperone regulating the molecular chaperones HSP70 and HSP90 in folding
   of steroid receptors, such as the glucocorticoid receptor and the progesterone receptor. Proposed to act
   as a recycling chaperone by facilitating the return of chaperone substrates to early stages of chaperoning

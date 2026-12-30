@@ -21,32 +21,21 @@
 
 - Ser/Thr protein kinase activity of recombinant and endogenous human PCTAIRE-1; optimal
   motif needs Pro at +1 and a basic residue at +4; cyclin Y binding increases activity
-  >100-fold [PMID:22796189 "Here we demonstrate that binding of PCTAIRE-1 to cyclin Y
-  increases (> 100-fold) PCTAIRE-1 activity towards PCTAIRE-tide."].
+  >100-fold [source: PMID:22796189 "Here we demonstrate that binding of PCTAIRE-1 to cyclin Y increases (> 100-fold) PCTAIRE-1 activity towards PCTAIRE-tide."].
 - Cyclin Y recruits CDK16 to the plasma membrane in human cells; S153 phosphorylation
-  (PKA site) blocks CCNY binding [PMID:22184064 "a fraction of CDK16-GFP was recruited to
-  the plasma membrane"].
+  (PKA site) blocks CCNY binding [source: PMID:22184064 "a fraction of CDK16-GFP was recruited to the plasma membrane"].
 - Activation requires cyclin Y phosphorylated at S100/S326 bound to 14-3-3
-  [PMID:26205494 "activation of PCTAIRE-1, which is mediated through interaction with the
-  phosphorylated form of cyclin Y in complex with 14-3-3"]; the cryo-EM structure shows
-  CDK16 contacting the CCNY cyclin box and 14-3-3 [PMID:41857027 "CDK16 interacts with
-  the cyclin box of CCNY, while 14-3-3 provides additional contacts, including with the
-  activation segment of CDK16."].
+  [source: PMID:26205494 "activation of PCTAIRE-1, which is mediated through interaction with the phosphorylated form of cyclin Y in complex with 14-3-3"]; the cryo-EM structure shows
+  CDK16 contacting the CCNY cyclin box and 14-3-3 [source: PMID:41857027 "CDK16 interacts with the cyclin box of CCNY, while 14-3-3 provides additional contacts, including with the activation segment of CDK16."].
 - Crystal structures of the isolated kinase domain with inhibitors [PMID:28057719].
-- Substrates in human cells: p27 Ser10 [PMID:25205104 "In vitro kinase assays showed
-  PCTAIRE1 phosphorylates p27 at Ser10."], PRC1 Thr481 [PMID:30992425 "we identified
-  PRC1 as the first substrate of the CDK16/CCNY complex"], CCNY Ser336 [PMID:26205494].
+- Substrates in human cells: p27 Ser10 [source: PMID:25205104 "In vitro kinase assays showed PCTAIRE1 phosphorylates p27 at Ser10."], PRC1 Thr481 [source: PMID:30992425 "we identified PRC1 as the first substrate of the CDK16/CCNY complex"], CCNY Ser336 [PMID:26205494].
 - AMPK phosphorylates CCNY S326 to promote CCNY-CDK16 activation; CCNY/CDK16 is
-  sufficient to promote autophagy in cells [PMID:32098961 "When expressed in cells,
-  Cyclin Y/CDK16 is sufficient to promote autophagy."].
-- Cytoplasmic localisation [PMID:10511311 "Indirect immunofluorescence indicated that
-  PCTAIRE-1 exhibits cytoplasmic distribution throughout the cell cycle."].
+  sufficient to promote autophagy in cells [source: PMID:32098961 "When expressed in cells, Cyclin Y/CDK16 is sufficient to promote autophagy."].
+- Cytoplasmic localisation [source: PMID:10511311 "Indirect immunofluorescence indicated that PCTAIRE-1 exhibits cytoplasmic distribution throughout the cell cycle."].
 - Direct interaction with the COPII subunit SEC23A; depletion or kinase-dead expression
   impairs ER-to-Golgi cargo transport [PMID:16091426].
-- Proliferation/mitosis role is cancer-cell specific [PMID:25205104 "PCTAIRE1 was not
-  similarly involved in proliferation of nontransformed cells"].
-- Candidate X-linked intellectual disability gene, not confirmed [PMID:25644381 "more
-  evidence is required to accept CDK16 as a novel XLID gene"]; patient variants are
+- Proliferation/mitosis role is cancer-cell specific [source: PMID:25205104 "PCTAIRE1 was not similarly involved in proliferation of nontransformed cells"].
+- Candidate X-linked intellectual disability gene, not confirmed [source: PMID:25644381 "more evidence is required to accept CDK16 as a novel XLID gene"]; patient variants are
   inactive and cannot bind CCNY [PMID:26205494].
 
 ### Mouse / rat (ortholog evidence; source of the ISS/IEA/IBA rows)

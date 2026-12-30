@@ -21,7 +21,7 @@ PMID:9632646].
   the unambiguous core function and is supported by EXP/IDA evidence and abundant structural data
   (>30 PDB entries).
 - Tau-protein kinase activity (GO:0050321) is a valid, more specific MF directly shown
-  [PMID:14761950 "Casein kinase 1 delta phosphorylates tau"; PMID:17562708 novel tau sites].
+  [source: PMID:14761950 "Casein kinase 1 delta phosphorylates tau"] (PMID:17562708 novel tau sites).
 
 ### Core biological processes
 - **Circadian rhythm / regulation of circadian rhythm (GO:0042752; GO:0032922 circadian regulation
@@ -83,11 +83,9 @@ membrane (Reactome). Correct localization requires kinase activity [PubMed:11161
 
 ## Provenance for key claims
 - Monomer, constitutively active: PubMed:22168824, PubMed:23106386; UniProt SUBUNIT.
-- FASPS2 disease & migraine, reduced kinase activity of T44A/H46R: [PMID:23636092 "Casein kinase iδ
-  mutations in familial migraine and advanced sleep phase"], [PMID:15800623 FASPS2 A44].
+- FASPS2 disease & migraine, reduced kinase activity of T44A/H46R: "Casein kinase iδ mutations in familial migraine and advanced sleep phase" (PMID:23636092), [PMID:15800623 FASPS2 A44].
 - Autoinhibition by autophosphorylation: UniProt PTM; PMID:9632646.
-- Ciliogenesis mechanism: [PMID:24648492 "CK1δ was required for microtubule nucleation at the Golgi and
-  maintenance of Golgi integrity ... mediates primary ciliogenesis by multiple mechanisms"].
+- Ciliogenesis mechanism: [source: PMID:24648492 "CK1δ was required for microtubule nucleation at the Golgi and maintenance of Golgi integrity ... mediates primary ciliogenesis by multiple mechanisms"].
 
 ## Caveat on PMID:25500533 (GO:0004674 IDA)
 PMID:25500533 (Chia et al.) is primarily about **CK1α/CSNK1A1**, identified by a kinome siRNA screen as
@@ -111,6 +109,6 @@ itself is not wrong (they differ only by reference, not by term).
 - Rows: GO:0005794 IEA (GO_REF:0000044) and IDA (PMID:10826492), both located_in; both stay ACCEPT.
 - The UniProt "Golgi apparatus" location item carries no ECO tag (uncited assertion), so the IEA rests on the IDA row.
 - PMID:10826492 is abstract-only: CK1delta "specifically interacts with the trans Golgi network" in several mammalian cell types; curator deference for the markers.
-- PMID:24648492 (full text, cached): CK1delta and its AKAP450 binding site are required for microtubule nucleation at the GM130-marked Golgi and for Golgi integrity [PMID:24648492 "Our results indicate that CK1δ is required for normal AKAP450 and IFT20 localization and MT nucleation at the Golgi."]. CK1delta itself was not co-stained with a Golgi marker there.
+- PMID:24648492 (full text, cached): CK1delta and its AKAP450 binding site are required for microtubule nucleation at the GM130-marked Golgi and for Golgi integrity [source: PMID:24648492 "Our results indicate that CK1δ is required for normal AKAP450 and IFT20 localization and MT nucleation at the Golgi."]. CK1delta itself was not co-stained with a Golgi marker there.
 - Recruited soluble kinase; stays at the root. ACCEPT kept because the Golgi/AKAP450 role is a core function here; KEEP_AS_NON_CORE is the alternative.
 - No trans-Golgi network row: only one line (the 2000 abstract).

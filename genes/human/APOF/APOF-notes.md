@@ -66,50 +66,31 @@ for this gene has never been used for an annotation, in any species.
 
 ### 1978-1994: an acidic minor apolipoprotein of unknown function
 
-ApoF was isolated from HDL [PMID:204339, title: "Isolation and partial
-characterization of a new acidic apolipoprotein (apolipoprotein F) from high
-density lipoproteins of human plasma."]. Note: this reference is abstract-less in
+ApoF was isolated from HDL "Isolation and partial characterization of a new acidic apolipoprotein (apolipoprotein F) from high density lipoproteins of human plasma." (PMID:204339) (title). Note: this reference is abstract-less in
 PubMed — the cached file has no abstract body at all, only the citation. The
 title is all the text there is.
 
 Koren et al. resolved three apoF-containing particles by sequential
-immunosorption [PMID:6816269, "three different ApoF-containing lipoproteins were
-isolated from normolipidemic fasting human plasma"] — LpF:A-I:A-II, LpF:A-I and
+immunosorption [source: PMID:6816269 "three different ApoF-containing lipoproteins were isolated from normolipidemic fasting human plasma"] — LpF:A-I:A-II, LpF:A-I and
 LpF — and determined their lipid composition by TLC. Their conclusion is
-explicitly speculative and is about the *particles*, not the protein: [PMID:6816269,
-"It is suggested that ApoF-containing lipoproteins may be involved in transport
-and/or esterification of cholesterol."] This one sentence is the source of four
+explicitly speculative and is about the *particles*, not the protein: [source: PMID:6816269 "It is suggested that ApoF-containing lipoproteins may be involved in transport and/or esterification of cholesterol."] This one sentence is the source of four
 GOA rows (lipid carrier activity, lipid transport, cholesterol metabolic process,
 cholesterol binding).
 
-Day et al. cloned it [PMID:8093033, "Apolipoprotein F, with an apparent molecular
-mass of 29 kilodaltons, was purified from human high density lipoproteins using a
-modified two dimensional electrophoresis procedure."] and established the
-precursor relationship [PMID:8093033, "The cDNA encodes apolipoprotein F, which is
-composed of 162 amino acids, and predicts that apolipoprotein F is a proteolytic
-product of a larger protein."] plus liver-restricted expression [PMID:8093033,
-"Northern blot analysis indicates that apolipoprotein F mRNA is detected only in
-liver for the tissues examined."]. Nothing in this paper concerns receptors —
+Day et al. cloned it [source: PMID:8093033 "Apolipoprotein F, with an apparent molecular mass of 29 kilodaltons, was purified from human high density lipoproteins using a modified two dimensional electrophoresis procedure."] and established the
+precursor relationship [source: PMID:8093033 "The cDNA encodes apolipoprotein F, which is composed of 162 amino acids, and predicts that apolipoprotein F is a proteolytic product of a larger protein."] plus liver-restricted expression [source: PMID:8093033 "Northern blot analysis indicates that apolipoprotein F mRNA is detected only in liver for the tissues examined."]. Nothing in this paper concerns receptors —
 which matters for the GO:0005102 row.
 
 ### 1989-1994: LTIP, under a different name
 
 In parallel and without knowing it was the same protein, Nishide et al. purified
-a lipid transfer inhibitor from an HDL subclass [PMID:2715721, "a potent lipid
-transfer inhibitor protein (LTIP) that inhibited cholesteryl ester, triglyceride,
-and phospholipid transfer mediated by the lipid transfer protein, LTP-I"] and
-localised its activity [PMID:2715721, "Assay of ultracentrifugally obtained
-lipoprotein fractions revealed that approximately 85% of the total functional LTIP
-activity was in the d 1.063-1.21 g/ml HDL fraction."]. Apparent mass 29,000, pI
+a lipid transfer inhibitor from an HDL subclass [source: PMID:2715721 "a potent lipid transfer inhibitor protein (LTIP) that inhibited cholesteryl ester, triglyceride, and phospholipid transfer mediated by the lipid transfer protein, LTP-I"] and
+localised its activity [source: PMID:2715721 "Assay of ultracentrifugally obtained lipoprotein fractions revealed that approximately 85% of the total functional LTIP activity was in the d 1.063-1.21 g/ml HDL fraction."]. Apparent mass 29,000, pI
 4.6 — the same protein Day et al. would clone five years later.
 
 Morton and Greene then established the defining property, selectivity among
-lipoprotein pairs [PMID:8071606, "Inhibition followed the order of very low
-density lipoprotein (VLDL)-low density lipoprotein (LDL) transfers > LDL-high
-density lipoprotein (HDL) transfers > VLDL-HDL transfers."], and the consequence
-[PMID:8071606, "By preferentially diminishing transfer events involving LDL,
-especially those between VLDL and LDL, LTIP enhances the ability of LTP to remove
-CE from HDL, and thus alters HDL metabolism."].
+lipoprotein pairs [source: PMID:8071606 "Inhibition followed the order of very low density lipoprotein (VLDL)-low density lipoprotein (LDL) transfers > LDL-high density lipoprotein (HDL) transfers > VLDL-HDL transfers."], and the consequence
+[source: PMID:8071606 "By preferentially diminishing transfer events involving LDL, especially those between VLDL and LDL, LTIP enhances the ability of LTP to remove CE from HDL, and thus alters HDL metabolism."].
 
 ### 1999: the two literatures merge
 
@@ -134,31 +115,17 @@ This is the annotation-relevant paper that GO has never used.
 ### 1999-2011: the mechanism, and what it is not
 
 The crucial mechanistic result is that apoF does **not** change what CETP does; it
-changes which particles CETP acts on [PMID:10073979, "LTIP had no effect on the
-selection of CE or TG by CETP or its mechanism of action."]; and the physiological
+changes which particles CETP acts on [source: PMID:10073979 "LTIP had no effect on the selection of CE or TG by CETP or its mechanism of action."]; and the physiological
 preference of CETP for HDL is an apoF artefact, not a CETP property
-[PMID:10073979, "These data suggest that LTIP is responsible for the preferential
-transfer of CE from HDL that occurs in plasma."].
+[source: PMID:10073979 "These data suggest that LTIP is responsible for the preferential transfer of CE from HDL that occurs in plasma."].
 
-Nor is apoF a pure inhibitor. Within HDL it is bidirectional [PMID:12907677, "In
-contrast, VLDL to HDL3 transfer was stimulated, resulting in a CETP preference for
-HDL3 that was 3-fold greater than that for LDL or HDL2."], and the authors'
-summary is a retargeting one [PMID:12907677, "these results show that LTIP tailors
-CETP-mediated remodeling of HDL3 and HDL2 particles in subclass-specific ways"].
+Nor is apoF a pure inhibitor. Within HDL it is bidirectional [source: PMID:12907677 "In contrast, VLDL to HDL3 transfer was stimulated, resulting in a CETP preference for HDL3 that was 3-fold greater than that for LDL or HDL2."], and the authors'
+summary is a retargeting one [source: PMID:12907677 "these results show that LTIP tailors CETP-mediated remodeling of HDL3 and HDL2 particles in subclass-specific ways"].
 
 The site of action is the lipoprotein surface, not CETP. The 2020 expert review
-is explicit and also explicit about the limits of what is known [PMID:32520778,
-"While much remains to be determined about the mechanism of LTIP's action, the
-data suggest LTIP blocks CETP activity by disrupting and/or preventing the binding
-of CETP to the lipoprotein surface (12, 13)."] and [PMID:32520778, "We hypothesize
-that LTIP binds to the surface of lipoproteins and modifies this molecular
-organization."]. Consistent with a surface-lipid mechanism, activity tracks LDL
-surface chemistry: [PMID:12951364, "Thus, the negative charge of LDL surface
-lipids, but not protein, is an important regulator of CETP and LTIP activity."]
-with binding and activity decoupled [PMID:12951364, "LTIP binding to LDL was not
-decreased by oleate."], and binding tracks LDL composition [PMID:21937674,
-"Compositional changes that reduce the surface-to-core lipid ratio of LDL promote
-LTIP binding and activation."].
+is explicit and also explicit about the limits of what is known [source: PMID:32520778 "While much remains to be determined about the mechanism of LTIP's action, the data suggest LTIP blocks CETP activity by disrupting and/or preventing the binding of CETP to the lipoprotein surface (12, 13)."] and [source: PMID:32520778 "We hypothesize that LTIP binds to the surface of lipoproteins and modifies this molecular organization."]. Consistent with a surface-lipid mechanism, activity tracks LDL
+surface chemistry: [source: PMID:12951364 "Thus, the negative charge of LDL surface lipids, but not protein, is an important regulator of CETP and LTIP activity."]
+with binding and activity decoupled [source: PMID:12951364 "LTIP binding to LDL was not decreased by oleate."], and binding tracks LDL composition [source: PMID:21937674 "Compositional changes that reduce the surface-to-core lipid ratio of LDL promote LTIP binding and activation."].
 
 **No study reports apoF binding CETP.** I searched for one (see §6) and found
 none; the expert review describes the mechanism as substrate-directed and
@@ -169,20 +136,13 @@ terms are admissible (§4).
 
 The apparent contradiction between "apoF is on HDL" (1978, 1982, 1989, 1994) and
 "apoF is almost exclusively on LDL" (1999) is real and was resolved, not
-adjudicated. Plasma contains two apoF pools [PMID:18369235, "Plasma fractionated
-by gel filtration chromatography revealed two LTIP protein peaks, one coeluting
-with LDL, and another of approximately 470 kDa."]. The large one is an HDL-density
-particle [PMID:18369235, "The 470 kDa LTIP complex had a density of 1.134 g/ml,
-indicating approximately 50% lipid content, and contained apolipoprotein A-I."]
-and it is inactive [PMID:18369235, "Unlike LDL-associated LTIP, the 470 kDa LTIP
-complex does not inhibit CETP activity."].
+adjudicated. Plasma contains two apoF pools [source: PMID:18369235 "Plasma fractionated by gel filtration chromatography revealed two LTIP protein peaks, one coeluting with LDL, and another of approximately 470 kDa."]. The large one is an HDL-density
+particle [source: PMID:18369235 "The 470 kDa LTIP complex had a density of 1.134 g/ml, indicating approximately 50% lipid content, and contained apolipoprotein A-I."]
+and it is inactive [source: PMID:18369235 "Unlike LDL-associated LTIP, the 470 kDa LTIP complex does not inhibit CETP activity."].
 
-The review states the proportions [PMID:32520778, "In normolipidemic plasma, more
-than 85% of ApoF is contained in the inactive complex (40)."] and the resolution
-[PMID:32520778, "Most importantly, the ApoF associated with LDL is active in
-regulating CETP, whereas ApoF in the 470kDa complex is inactive (38)."].
-Independently, [PMID:19008531, "greater than 90% of the ApoF in human plasma was
-found on HDL(3), with only a small amount on LDL."].
+The review states the proportions [source: PMID:32520778 "In normolipidemic plasma, more than 85% of ApoF is contained in the inactive complex (40)."] and the resolution
+[source: PMID:32520778 "Most importantly, the ApoF associated with LDL is active in regulating CETP, whereas ApoF in the 470kDa complex is inactive (38)."].
+Independently, [source: PMID:19008531 "greater than 90% of the ApoF in human plasma was found on HDL(3), with only a small amount on LDL."].
 
 So **both** particle assignments are correct: most apoF protein is on HDL, and
 essentially all apoF activity is on LDL. This is not a dispute to be resolved by
@@ -191,9 +151,7 @@ one of the two misrepresents the biology.
 
 VLDL is a different matter. Lagor et al. found none ["Apo F was not detected on
 VLDL or HDL2."], and the review qualifies the later report
-[PMID:32520778, "Although ApoF was not detected on VLDL in that study, a recent
-lipoproteomic analysis showed that ApoF in VLDL is 5-fold lower that than
-associated with LDL (39)."]. UniProt's FUNCTION line nonetheless says apoF "Also
+[source: PMID:32520778 "Although ApoF was not detected on VLDL in that study, a recent lipoproteomic analysis showed that ApoF in VLDL is 5-fold lower that than associated with LDL (39)."]. UniProt's FUNCTION line nonetheless says apoF "Also
 associates to a lesser degree with VLDL, Apo-AI and Apo-AII", citing
 PubMed:9880564, whose abstract does not mention VLDL. **Decision: no VLDL
 particle term.** The direct evidence is one negative result and one secondary
@@ -202,45 +160,29 @@ report of a 5-fold-lower signal; that is not an annotation.
 ### In vivo: the direction of the effect depends on the diet
 
 Mice lack CETP, so the informative in-vivo model is the hamster
-[PMID:31511396, "ApoF knockdown in fat-fed male hamsters created a phenotype in
-which endogenous CETP-mediated CE transfer from HDL to LDL increased up to 2-fold,
-LDL cholesterol increased 40%, HDL declined 25%, LDL and HDL lipid compositions
-were altered, and hepatic LDLR gene expression was decreased."]. This is the
+[source: PMID:31511396 "ApoF knockdown in fat-fed male hamsters created a phenotype in which endogenous CETP-mediated CE transfer from HDL to LDL increased up to 2-fold, LDL cholesterol increased 40%, HDL declined 25%, LDL and HDL lipid compositions were altered, and hepatic LDLR gene expression was decreased."]. This is the
 in-vivo confirmation of the in-vitro inhibition, in the right direction.
 
 But the reverse-cholesterol-transport effect inverts with diet
-[PMID:31511396, "Notably, ApoF knockdown impaired HDL RCT in fat-fed hamsters but
-increased sterol excretion in chow-fed animals."], restated in the review
-[PMID:32520778, "Conversely, ApoF knockdown in chow-fed animals increased reverse
-cholesterol transport."]. **Decision: no reverse-cholesterol-transport term.** A
+[source: PMID:31511396 "Notably, ApoF knockdown impaired HDL RCT in fat-fed hamsters but increased sterol excretion in chow-fed animals."], restated in the review
+[source: PMID:32520778 "Conversely, ApoF knockdown in chow-fed animals increased reverse cholesterol transport."]. **Decision: no reverse-cholesterol-transport term.** A
 process whose sign flips with diet cannot be annotated with a positive- or
 negative-regulation term, and the unsigned parent would say nothing.
 
-Mouse loss-of-function is mild [PMID:22363685, "deletion of ApoF had no
-substantial impact on plasma lipid concentrations, HDL size, lipid or protein
-composition."] with one lipid phenotype [PMID:22363685, "Female ApoF KO mice had
-increased liver cholesteryl ester content relative to wild type controls on a chow
-diet"]. That measurement is the seed of the GO:0008203 IBD (§3).
+Mouse loss-of-function is mild [source: PMID:22363685 "deletion of ApoF had no substantial impact on plasma lipid concentrations, HDL size, lipid or protein composition."] with one lipid phenotype [source: PMID:22363685 "Female ApoF KO mice had increased liver cholesteryl ester content relative to wild type controls on a chow diet"]. That measurement is the seed of the GO:0008203 IBD (§3).
 
 A caveat that must travel with any use of that mouse line: its non-lipid
-phenotypes are confounded by a neighbouring gene [PMID:24529150, "These effects
-were attributable to hypomorphic expression of Stat2 in the ApoF KO mice, a
-critical gene in the Type I IFN pathway that is situated just 425 base pairs
-downstream of ApoF."]. The authors invoke Stat2 for the interferon and macrophage
+phenotypes are confounded by a neighbouring gene [source: PMID:24529150 "These effects were attributable to hypomorphic expression of Stat2 in the ApoF KO mice, a critical gene in the Type I IFN pathway that is situated just 425 base pairs downstream of ApoF."]. The authors invoke Stat2 for the interferon and macrophage
 phenotypes, not for hepatic cholesteryl ester, so this does not void the GO:0008203
 seed — but it does mean the line is not clean, and the 39% lesion reduction in
 ApoF/Ldlr double knockouts should not be read as an apoF lipid effect.
 
-Overexpression, in both species, lowers HDL [PMID:19008531, "Overexpression of
-murine ApoF significantly reduced total cholesterol levels by 28% (P<0.001), HDL
-by 27% (P<0.001), and phospholipid levels by 19% (P<0.001)."] — but this is
+Overexpression, in both species, lowers HDL [source: PMID:19008531 "Overexpression of murine ApoF significantly reduced total cholesterol levels by 28% (P<0.001), HDL by 27% (P<0.001), and phospholipid levels by 19% (P<0.001)."] — but this is
 AAV-driven ectopic expression in a CETP-free animal, so it is IMP-grade at best
 and cannot be transferred to human apoF as a native function.
 
 Finally, the evolutionary point that frames the whole IBA question
-[PMID:22363685, "This lack of a consistent requirement for plasma CE transfer
-activity across species suggests that ApoF has been conserved throughout evolution
-for a purpose distinct from CETP inhibition."]. ApoF is present in mice and rats,
+[source: PMID:22363685 "This lack of a consistent requirement for plasma CE transfer activity across species suggests that ApoF has been conserved throughout evolution for a purpose distinct from CETP inhibition."]. ApoF is present in mice and rats,
 which have no CETP at all. Whatever apoF does in those animals, it is not
 inhibiting CETP.
 
@@ -331,8 +273,7 @@ composition.
 binding assay exists. The cited paper measured the lipid composition of
 immunoaffinity-isolated particles by TLC. What has actually been measured is apoF
 binding to the LDL particle, and the determinant is particle geometry, not
-cholesterol content [PMID:35016907, "Only LDL particle size correlated with ApoF
-binding capacity."]. The bioinformatics analysis adds a mechanistic reason to
+cholesterol content [source: PMID:35016907 "Only LDL particle size correlated with ApoF binding capacity."]. The bioinformatics analysis adds a mechanistic reason to
 doubt a lipid-binding site: apoF has 7.6% strongly amphipathic 18-mer windows
 versus 21-49% for APOA1/APOA2/APOE/APOC3. Note that CETP *does* carry GO:0015485
 by IDA from a direct assay — the term is in use correctly elsewhere in this
@@ -354,7 +295,7 @@ functions are transfer and binding terms. Rejected on the definition.
 low-density lipoprotein particle..." This is the molecular activity that has
 actually been measured, repeatedly, by several groups, in human plasma and with
 recombinant human protein, and it is the activity the inhibition requires
-[PMID:35016907, "This ApoF activity requires that it is bound to LDL."]. This is
+[source: PMID:35016907 "This ApoF activity requires that it is bound to LDL."]. This is
 the correct MF.
 
 **GO:0032375 negative regulation of cholesterol transport** — "Any process that
@@ -478,9 +419,7 @@ N-acetylgalactosaminyltransferase 4 (EC 2.4.1.41), a Golgi membrane enzyme that
 "Catalyzes the initial reaction in O-linked oligosaccharide biosynthesis". ApoF is
 an O-GalNAc glycoprotein (UniProt CARBOHYD 274, experimental) that transits the
 Golgi on its way out of the hepatocyte, and its secreted form is maturely
-glycosylated [PMID:19008531, "Apo F in the media was PNGase F-sensitive but Endo
-H-resistant, indicating that the secreted forms of Apo F are maturely
-glycosylated"]. An AP-MS co-purification between a GalNAc-transferase and one of
+glycosylated [source: PMID:19008531 "Apo F in the media was PNGase F-sensitive but Endo H-resistant, indicating that the secreted forms of Apo F are maturely glycosylated"]. An AP-MS co-purification between a GalNAc-transferase and one of
 its class of substrates is an enzyme-substrate encounter, and a substrate is not
 the agent. Combined with the projection statistics in §1 (2,324 and 4,757 gene
 products from the two BioPlex releases, one interaction reported twice — UniProt
@@ -489,9 +428,7 @@ apoF. Not removed — the interaction is real and may well be the enzyme that pu
 the Thr-274 glycan on — but marked as over-annotation.
 
 Nothing is annotated for the precursor processing or the glycosylation, and
-nothing should be: PCSK7 is the agent of the cleavage [PMID:25349778, "Our present
-results show that PC7 and PC7-R504H exhibit similar processing of transferrin
-receptor-1, proSortilin, and apolipoprotein-F."] and GALNT4 is a candidate agent
+nothing should be: PCSK7 is the agent of the cleavage [source: PMID:25349778 "Our present results show that PC7 and PC7-R504H exhibit similar processing of transferrin receptor-1, proSortilin, and apolipoprotein-F."] and GALNT4 is a candidate agent
 of the glycosylation. A PTM the protein carries is not an activity it has.
 
 ## 9. Validation

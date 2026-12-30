@@ -16,34 +16,21 @@ fructose-2,6-bisphosphate) and treats nuclear HIF repression in ccRCC as seconda
 ## Core biology
 
 - Catalytic activity: fructose 1,6-bisphosphate + H2O -> fructose 6-phosphate + Pi, Mg2+
-  dependent [file:human/FBP1/FBP1-uniprot.txt "Catalyzes the hydrolysis of fructose
-  1,6-bisphosphate to fructose 6-phosphate in the presence of divalent cations, acting as a
-  rate-limiting enzyme in gluconeogenesis."]
+  dependent [source: file:human/FBP1/FBP1-uniprot.txt "Catalyzes the hydrolysis of fructose 1,6-bisphosphate to fructose 6-phosphate in the presence of divalent cations, acting as a rate-limiting enzyme in gluconeogenesis."]
 - Recombinant human liver enzyme is active; Asp118/Asp121 metal-pocket residues are catalytic
-  [PMID:8387495 "Approximately 50% of the expressed human fructose-1,6-bisphosphatase was
-  soluble and enzymatically active"].
+  [source: PMID:8387495 "Approximately 50% of the expressed human fructose-1,6-bisphosphatase was soluble and enzymatically active"].
 - Allosteric inhibition by AMP, competitive inhibition by fructose 2,6-bisphosphate
-  [PMID:8387495 "the human enzyme was more sensitive to inhibition by
-  fructose-2,6-bisphosphate (Ki = 0.3 microM) and AMP (Ki = 12 microM) than the rat liver
-  form"]; homotetramer [PMID:18650089 "In its active form FBPase exists as a homotetramer and
-  is allosterically regulated by AMP."].
-- Cytosolic; gluconeogenesis step [Reactome:R-HSA-70479 "Cytosolic FBP
-  (fructose-1,6-bisphosphatase) tetramers catalyze the physiologically irreversible
-  hydrolysis of F1,6PP"].
-- Hepatic FBP1 required for fructose tolerance [PMID:36964915 "liver-specific deletion of
-  Fbp1 in adult mice leads to fructose intolerance"].
+  [source: PMID:8387495 "the human enzyme was more sensitive to inhibition by fructose-2,6-bisphosphate (Ki = 0.3 microM) and AMP (Ki = 12 microM) than the rat liver form"]; homotetramer [source: PMID:18650089 "In its active form FBPase exists as a homotetramer and is allosterically regulated by AMP."].
+- Cytosolic; gluconeogenesis step [source: Reactome:R-HSA-70479 "Cytosolic FBP (fructose-1,6-bisphosphatase) tetramers catalyze the physiologically irreversible hydrolysis of F1,6PP"].
+- Hepatic FBP1 required for fructose tolerance [source: PMID:36964915 "liver-specific deletion of Fbp1 in adult mice leads to fructose intolerance"].
 - Moonlighting: nuclear FBP1 represses HIF via the HIF inhibitory domain in ccRCC,
-  independent of catalysis [PMID:25043030 "FBP1 restrains cell proliferation, glycolysis and
-  the pentose phosphate pathway in a catalytic-activity-independent manner, by inhibiting
-  nuclear HIF function via direct interaction with the HIF inhibitory domain."]. Kept as
+  independent of catalysis [source: PMID:25043030 "FBP1 restrains cell proliferation, glycolysis and the pentose phosphate pathway in a catalytic-activity-independent manner, by inhibiting nuclear HIF function via direct interaction with the HIF inhibitory domain."]. Kept as
   non-core.
 
 ## Disease
 
 - FBPase deficiency (MIM:229700; MONDO:0009251), autosomal recessive; ClinGen Definitive (AR,
-  2025-11-14). [PMID:25601412 "Disease is mainly revealed by hypoglycemia and lactic
-  acidosis, both symptoms being characteristic for an enzymatic block in the last steps of
-  the gluconeogenesis."]; patient missense proteins inactive [PMID:9382095; PMID:20096900];
+  2025-11-14). [source: PMID:25601412 "Disease is mainly revealed by hypoglycemia and lactic acidosis, both symptoms being characteristic for an enzymatic block in the last steps of the gluconeogenesis."]; patient missense proteins inactive [PMID:9382095; PMID:20096900];
   misfolding class of variants [PMID:37507476].
 
 ## Annotation decisions (summary)

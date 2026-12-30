@@ -59,9 +59,8 @@ Three published records name this same residue in three different numberings, an
 three fall out of the splice-variant arithmetic:
 
 - UniProt canonical isoform 1: **T258**
-- [PMID:33999959 "the site that is structurally equivalent to the arginine finger (Thr227)
-  is shown in blue"] → isoform 2 numbering (`VSP_021358`, −31 → 227)
-- [PMID:25024229 "The replacement of this structural element with a threonine (T246)"] →
+- [source: PMID:33999959 "the site that is structurally equivalent to the arginine finger (Thr227) is shown in blue"] → isoform 2 numbering (`VSP_021358`, −31 → 227)
+- [source: PMID:25024229 "The replacement of this structural element with a threonine (T246)"] →
   mouse canonical numbering (B1AUC7, 590 aa)
 
 ## What the literature says about GAP activity
@@ -69,15 +68,8 @@ three fall out of the splice-variant arithmetic:
 Two primary papers from the ARHGAP36 field state it directly, and both are full-text in
 the cache:
 
-- [PMID:25024229 Rack et al. 2014 PNAS "Arhgap36-dependent activation of Gli transcription
-  factors", "it lacks the “arginine finger” motif that participates in Rho GTPase activity
-  ( 25 ). The replacement of this structural element with a threonine (T246) suggests that
-  catalytic GAP domain function may not be required for Arhgap36-induced Gli activation."]
-- [PMID:33999959 Chen lab 2021 PLoS One, "However, the GAP-like region in ARHGAP36 lacks
-  the “arginine finger” motif conserved in catalytically active homologs [7, 24], and
-  ARHGAP36 has no effect on the activities of Rac1, Cdc42, and Rho A [25]. In addition,
-  ARHGAP36 residues that are structurally equivalent to those previously associated with
-  GTP hydrolysis are not required for ARHGAP36-mediated Gli activation [7]."]
+- "Arhgap36-dependent activation of Gli transcription factors" (PMID:25024229) (Rack et al. 2014 PNAS) [source: PMID:25024229 "it lacks the ... arginine finger ... motif that participates in Rho GTPase activity ( 25 ). The replacement of this structural element with a threonine (T246) suggests that catalytic GAP domain function may not be required for Arhgap36-induced Gli activation."]
+- [source: PMID:33999959 "However, the GAP-like region in ARHGAP36 lacks the ... arginine finger ... motif conserved in catalytically active homologs [7, 24], and ARHGAP36 has no effect on the activities of Rac1, Cdc42, and Rho A [25]. In addition, ARHGAP36 residues that are structurally equivalent to those previously associated with GTP hydrolysis are not required for ARHGAP36-mediated Gli activation [7]."] (Chen lab 2021 PLoS One)
 
 Reference `[25]` in that PLoS One sentence resolves (from the journal's own bibliography
 at journals.plos.org, DOI 10.1371/journal.pone.0251684) to **Müller et al. 2020 Nat Cell
@@ -134,9 +126,7 @@ the corresponding position (supplemental Fig. S1). These proteins have serine, t
 or glutamine instead and thus cannot substitute for the arginine function."
 
 And a third-party restatement, full-text cached:
-[PMID:40378841 Kaelin et al. 2025 Curr Biol, "Arhgap36 functioned not as a Rho GTPase
-inhibitor but as an inhibitor of PKA signaling by directly binding the catalytic subunit
-of PKA (PKAC) and targeting it for lysosomal degradation."]
+[source: PMID:40378841 "Arhgap36 functioned not as a Rho GTPase inhibitor but as an inhibitor of PKA signaling by directly binding the catalytic subunit of PKA (PKAC) and targeting it for lysosomal degradation."] (Kaelin et al. 2025 Curr Biol)
 
 ### MGI has already said the molecular function is unknown
 
@@ -193,9 +183,7 @@ binding claim is not, and is not being removed — there is no such annotation t
 The consistent finding across six primary papers is that ARHGAP36 is a **pseudosubstrate
 inhibitor of the PKA catalytic subunit**, and that this is how it activates Gli.
 
-- [PMID:27713425 Eccles et al. 2016 Nat Commun "Bimodal antagonism of PKA signalling by
-  ARHGAP36", "These experiments demonstrate the direct interaction between ARHGAP36 and
-  PKAC, mediated by a pseudosubstrate motif on ARHGAP36."] The inhibition is measured on
+- "Bimodal antagonism of PKA signalling by ARHGAP36" (PMID:27713425) (Eccles et al. 2016 Nat Commun) [source: PMID:27713425 "These experiments demonstrate the direct interaction between ARHGAP36 and PKAC, mediated by a pseudosubstrate motif on ARHGAP36."] The inhibition is measured on
   purified components: ["First, we performed an in vitro kinase assay with recombinant
   PKAC. Addition of 36i peptide strongly reduced the fraction of phosphorylated PKA
   substrate (Fig. 3a). A similar extent of kinase inhibition was achieved with equal
@@ -206,12 +194,8 @@ inhibitor of the PKA catalytic subunit**, and that this is how it activates Gli.
 - [PMID:25024229] identified Arhgap36 in a genome-scale cDNA screen as a positive
   regulator of the Hh pathway acting Smo-independently, inhibiting Gli repressor formation
   and promoting activation of full-length Gli.
-- [PMID:42405753 eLife 2026, "Arhgap36 depletes the levels of PKA and its catalytic
-  subunit PKAC, both strongly activating Hh signaling and making signal transduction less
-  dependent on regulation via Smoothened."]
-- [PMID:30598432 PNAS 2019, "We find that Patched1 interacts with and stabilizes the PKA
-  negative regulator ArhGAP36 to the centrosome. Activating the Shh pathway results in the
-  removal of ArhGAP36 from the mother centriole and the centrosomal PKA accumulation."]
+- [source: PMID:42405753 "Arhgap36 depletes the levels of PKA and its catalytic subunit PKAC, both strongly activating Hh signaling and making signal transduction less dependent on regulation via Smoothened."] (eLife 2026)
+- [source: PMID:30598432 "We find that Patched1 interacts with and stabilizes the PKA negative regulator ArhGAP36 to the centrosome. Activating the Shh pathway results in the removal of ArhGAP36 from the mother centriole and the centrosomal PKA accumulation."] (PNAS 2019)
 - [PMID:31305241 eLife 2019] places ARHGAP36 downstream of Shh in lateral motor column
   neuron specification.
 - [PMID:40378841] gives the in vivo readout in a non-model organism: melanocyte-specific

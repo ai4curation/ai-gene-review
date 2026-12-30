@@ -20,9 +20,7 @@ folding, retains misfolded glycoproteins for ER quality control, and binds calci
   Ca2+ binding sites at residues 74, 117, 436; alpha-D-glucoside (glycan) binding at
   164, 166, 185, 192, 425. [file:human/CANX/CANX-uniprot.txt]
 
-- Palmitoylation/translocon: [PMID:22314232 "calnexin, a major ER chaperone involved in
-  glycoprotein folding is palmitoylated and that this modification is mediated by the
-  ER palmitoyltransferase DHHC6"] and "palmitoylation mediates the association of calnexin
+- Palmitoylation/translocon: [source: PMID:22314232 "calnexin, a major ER chaperone involved in glycoprotein folding is palmitoylated and that this modification is mediated by the ER palmitoyltransferase DHHC6"] and "palmitoylation mediates the association of calnexin
   with the ribosome-translocon complex (RTC)". When supercomplex formation was disrupted,
   "folding of glycoproteins was impaired." This is direct experimental support for ER
   membrane localization and the glycoprotein-folding core function.
@@ -33,9 +31,7 @@ folding, retains misfolded glycoproteins for ER quality control, and binds calci
 
 - Client-specific chaperone examples (all consistent with the core lectin-chaperone role,
   but client-specific, not the generic function):
-  - CHRNA7/α7 nicotinic receptor assembly via NACHO: [PMID:32783947 "NACHO associates with
-    the ER oligosaccharyltransferase machinery and with calnexin... NACHO-mediated effects
-    on α7 assembly and channel function require N-glycosylation and calnexin chaperone activity."]
+  - CHRNA7/α7 nicotinic receptor assembly via NACHO: [source: PMID:32783947 "NACHO associates with the ER oligosaccharyltransferase machinery and with calnexin... NACHO-mediated effects on α7 assembly and channel function require N-glycosylation and calnexin chaperone activity."]
   - hERG/KCNH2 [PMID:16361248], CFTR [PMID:16546175, 26618866, 31324722, 36012204],
     SERPINA1/SERPINA2 [PMID:23826168], delta opioid receptor [PMID:20528919], NPC2/Nogo-B
     receptor [PMID:19723497].
@@ -71,8 +67,7 @@ folding, retains misfolded glycoproteins for ER quality control, and binds calci
 
 ## Calcium
 - Ca2+ binding (IBA, IEA, TAS PMID:8136357): supported; calnexin contributes to ER Ca2+
-  via high-capacity Ca2+ binding in its acidic regions. Core ER property. [PMID:8136357
-  cDNA cloning "identification of potential calcium binding motifs"]
+  via high-capacity Ca2+ binding in its acidic regions. Core ER property. [source: PMID:8136357 "identification of potential calcium binding motifs"] (cDNA cloning)
 
 ## Summary of core functions
 1. MF: carbohydrate (monoglucosylated N-glycan) binding lectin / unfolded protein binding

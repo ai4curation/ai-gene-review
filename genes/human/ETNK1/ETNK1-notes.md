@@ -15,8 +15,7 @@ UniProt: Q9HBU6 (EKI1_HUMAN). HGNC:24649. EC 2.7.1.82. Gene on chromosome 12.
   [file:human/ETNK1/ETNK1-uniprot.txt]. The primary paper shows EKI1 "has negligible
   choline kinase activity in vitro and does not influence phosphatidylcholine biosynthesis"
   and that "The data demonstrate the existence of separate ethanolamine and choline kinases
-  in mammals" [PMID:11044454 "EKI1 has negligible choline kinase activity in vitro and does
-  not influence phosphatidylcholine biosynthesis"]. This distinguishes ETNK1 from the
+  in mammals" [source: PMID:11044454 "EKI1 has negligible choline kinase activity in vitro and does not influence phosphatidylcholine biosynthesis"]. This distinguishes ETNK1 from the
   choline kinases CHKA/CHKB.
 - **ATP binding.** Uses ATP as phosphate donor (KW ATP-binding; GO:0005524 ATP binding
   IEA:UniProtKB-KW) [file:human/ETNK1/ETNK1-uniprot.txt].

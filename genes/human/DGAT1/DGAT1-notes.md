@@ -6,7 +6,7 @@ UniProt: O75907 (DGAT1_HUMAN), 488 aa. HGNC:2843. EC 2.3.1.20 (DGAT), EC 2.3.1.7
 
 DGAT1 = **diacylglycerol O-acyltransferase 1**, a multi-pass endoplasmic-reticulum membrane enzyme of the **membrane-bound O-acyltransferase (MBOAT) family** (Pfam PF03062 MBOAT; sterol O-acyltransferase / ACAT subfamily) that catalyzes the **terminal and only committed step of triacylglycerol (TAG) synthesis**: acyl-CoA + 1,2-diacyl-sn-glycerol -> triacyl-sn-glycerol + CoA (Rhea:RHEA:10868, EC 2.3.1.20).
 
-- [file:human/DGAT1/DGAT1-uniprot.txt "Catalyzes the terminal and only committed step in"] triacylglycerol synthesis by using diacylglycerol and fatty acyl CoA as substrates (FUNCTION comment; supported by PubMed:16214399, 18768481, 28420705, 32433610, 32433611, 9756920).
+- [source: file:human/DGAT1/DGAT1-uniprot.txt "Catalyzes the terminal and only committed step in"] triacylglycerol synthesis by using diacylglycerol and fatty acyl CoA as substrates (FUNCTION comment; supported by PubMed:16214399, 18768481, 28420705, 32433610, 32433611, 9756920).
 - Original cloning of a DGAT: [source: PMID:9789033 "Acyl CoA:diacylglycerol acyltransferase (DGAT, EC 2.3.1.20) catalyzes the terminal and only committed step in triacylglycerol synthesis, by using diacylglycerol and fatty acyl CoA as substrates."] (mouse ortholog; established the enzyme family; DGAT1 = human ARGP1 from PMID:9756920).
 - Human DGAT1 was originally described as "ACAT-related gene product 1 (ARGP1)": [source: PMID:9756920 "ARGP1, unlike any other member of this multigene family, possesses a predicted diacylglycerol binding motif suggesting that it may perform the last acylation in triglyceride biosynthesis."]
 
@@ -14,22 +14,22 @@ DGAT1 = **diacylglycerol O-acyltransferase 1**, a multi-pass endoplasmic-reticul
 
 Two Nature 2020 cryo-EM structures established the mechanism, topology, and oligomeric state:
 - [source: PMID:32433610 "Each DGAT1 protomer has nine transmembrane helices"] and the MBOAT fold "forms a hollow chamber in the membrane that encloses highly conserved catalytic residues."
-- Active site His415 (and Glu416): [PMID:32433610 "Mutations to active site residues, His415 and Glu416, abolish the enzymatic activities"].
+- Active site His415 (and Glu416): [source: PMID:32433610 "Mutations to active site residues, His415 and Glu416, abolish the enzymatic activities"].
 - Oligomeric state: [source: PMID:32433610 "DGAT1 can exist as either a homodimer or a homotetramer and the two forms have similar enzymatic activity."] Basis for the IPI GO:0042802 identical protein binding annotations (self-interaction, homo-oligomer).
-- [PMID:32433611 "DGAT1 has a broader acyl-acceptor substrate specificity"] than DGAT2 — the molecular basis for DGAT1's secondary acyltransferase activities.
+- [source: PMID:32433611 "DGAT1 has a broader acyl-acceptor substrate specificity"] than DGAT2 — the molecular basis for DGAT1's secondary acyltransferase activities.
 
 ## Broad acyl-acceptor specificity (secondary activities — real but non-core)
 
 DGAT1 esterifies acceptors beyond DAG. These are genuine biochemical activities but are NOT the defining/core physiological function (TAG synthesis):
 
-- **Retinol -> retinyl ester** (ARAT; EC 2.3.1.76, GO:0050252): [PMID:16214399 "DGAT1 appears to have the highest specific activity"] among TAG-synthesis enzymes for the ARAT reaction; "approximately 64% of total retinyl ester formation occurs via DGAT1/ARAT" in Caco-2 cells. In skin, DGAT1 is the major ARAT maintaining retinoid homeostasis (UniProt FUNCTION).
+- **Retinol -> retinyl ester** (ARAT; EC 2.3.1.76, GO:0050252): [source: PMID:16214399 "DGAT1 appears to have the highest specific activity"] among TAG-synthesis enzymes for the ARAT reaction; "approximately 64% of total retinyl ester formation occurs via DGAT1/ARAT" in Caco-2 cells. In skin, DGAT1 is the major ARAT maintaining retinoid homeostasis (UniProt FUNCTION).
 - **Monoacylglycerol acyltransferase (MGAT)** — 2-acylglycerol O-acyltransferase activity (GO:0003846, Rhea:37911/38071). UniProt: "acyl CoA:monoacylglycerol acyltransferase (MGAT)" activity.
 - **Long-chain-alcohol O-fatty-acyltransferase / wax synthase** (GO:0047196, Rhea:38167/38171) — "wax monoester and wax diester synthases (By similarity)".
 - **Ether-lipid (monoalkylglycerol) acylation**: [source: PMID:28420705 "DGAT1 is the predominant enzyme responsible for the intracellular synthesis of MADAG in this model system"] — DGAT1 uses 1-monoalkylglycerol as an acyl acceptor to make monoalkyl-monoacylglycerol/monoalkyl-diacylglycerol. Supports GO:0006640 monoacylglycerol biosynthetic process (IDA).
 
 ## Localization
 
-Endoplasmic reticulum membrane, multi-pass. [file:human/DGAT1/DGAT1-uniprot.txt "Multi-pass membrane protein"]; UniProt SUBCELLULAR LOCATION "Endoplasmic reticulum membrane". 9 TM helices; N-terminus cytosolic, C-terminus luminal (PMID:32433610/32433611). Reactome ER-membrane TAS annotations (R-HSA-1482889, R-HSA-75900) are the correct compartment. GO:0005886 plasma membrane and GO:0035579 specific granule membrane (both Reactome TAS via the "Neutrophil degranulation" bulk proteomic pathway, R-HSA-6799350) are NOT the physiological site of DGAT1 action and are over-annotations of an ER enzyme.
+Endoplasmic reticulum membrane, multi-pass. [source: file:human/DGAT1/DGAT1-uniprot.txt "Multi-pass membrane protein"]; UniProt SUBCELLULAR LOCATION "Endoplasmic reticulum membrane". 9 TM helices; N-terminus cytosolic, C-terminus luminal (PMID:32433610/32433611). Reactome ER-membrane TAS annotations (R-HSA-1482889, R-HSA-75900) are the correct compartment. GO:0005886 plasma membrane and GO:0035579 specific granule membrane (both Reactome TAS via the "Neutrophil degranulation" bulk proteomic pathway, R-HSA-6799350) are NOT the physiological site of DGAT1 action and are over-annotations of an ER enzyme.
 
 ## Physiology / disease
 

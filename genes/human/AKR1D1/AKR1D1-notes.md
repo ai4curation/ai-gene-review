@@ -5,21 +5,19 @@
   4-dehydrogenase; Delta(4)-3-ketosteroid 5-beta-reductase; Delta(4)-3-oxosteroid
   5-beta-reductase; gene synonym SRD5B1. EC 1.3.1.3.
 - 326 aa, cytosolic (SUBCELLULAR LOCATION: Cytoplasm ECO:0000269|PubMed:7508385).
-- Highly expressed in liver; also testis, weakly colon [file:human/AKR1D1/AKR1D1-uniprot.txt
-  "Highly expressed in liver. Expressed in testis and"].
+- Highly expressed in liver; also testis, weakly colon [source: file:human/AKR1D1/AKR1D1-uniprot.txt "Highly expressed in liver. Expressed in testis and"].
 
 ## Core molecular function
 - NADPH-dependent stereospecific reduction of the C4-C5 (Delta4) double bond of
   3-oxo-Delta4 steroids to the 5-beta configuration, producing the A/B cis-ring
   junction characteristic of bile acids.
-  [file:human/AKR1D1/AKR1D1-uniprot.txt "Catalyzes the stereospecific NADPH-dependent reduction of the"
-   ... "C4-C5 double bond of bile acid intermediates and steroid hormones"]
+  [source: file:human/AKR1D1/AKR1D1-uniprot.txt "Catalyzes the stereospecific NADPH-dependent reduction of the"] [source: file:human/AKR1D1/AKR1D1-uniprot.txt "C4-C5 double bond of bile acid intermediates and steroid hormones"]
 - The specific, informative MF term is **GO:0047787 Delta4-3-oxosteroid 5beta-reductase
   activity** (present in GOA as IEA GO_REF:0000120 via EC:1.3.1.3 + RHEA). This is the
   CORE MF. The GOA also carries family-level GO:0004032 aldose reductase (NADPH) activity
   (IBA) — this is an over-annotation / less-informative parent-family activity; human
   AKR1D1 has only 50% identity to aldose reductase and is a 5-beta-reductase, not an
-  aldose reductase [PMID:7508385 abstract: "50% overall identity with ... human aldose reductase"].
+  aldose reductase [source: PMID:7508385 "50% overall identity with ... human aldose reductase"] (abstract).
 - Broad steroid substrate range C18–C27: bile acid intermediates (7alpha-hydroxy- and
   7alpha,12alpha-dihydroxy-cholest-4-en-3-one), and steroid hormones (testosterone,
   cortisol, cortisone, progesterone, androstenedione, aldosterone, corticosterone).
@@ -29,18 +27,17 @@
 - Bile acid biosynthesis (GO:0006699): reduces the CYP7A1/CYP8B1 products
   7alpha-hydroxy-4-cholesten-3-one and 7alpha,12alpha-dihydroxy-4-cholesten-3-one to the
   5beta-cholestan-3-one intermediates, giving bile acids their 5beta (cis) A/B ring.
-  [PMID:7508385 "high activity toward the bile acid intermediates 7 alpha,12 alpha-dihydroxy-4-cholesten-3-one and 7 alpha-hydroxy-4-cholesten-3-one"; "more important for bile acid biosynthesis than for metabolism of steroid hormones"]
+  [source: PMID:7508385 "high activity toward the bile acid intermediates 7 alpha,12 alpha-dihydroxy-4-cholesten-3-one and 7 alpha-hydroxy-4-cholesten-3-one"] [source: PMID:7508385 "more important for bile acid biosynthesis than for metabolism of steroid hormones"]
   Reactome models 6 5beta-reduction steps in bile acid synthesis (R-HSA-192033, -192067,
   -193746, -193755, -193821, -193824) plus 3 pathway-level nodes (R-HSA-193368, -193775,
   -193807).
 - Steroid hormone metabolism (androgen/C21 steroid) — secondary; the human enzyme has a
-  narrower steroid-hormone activity than rat [PMID:7508385 "substrate specificity of the
-  human enzyme is considerably narrower than that of the rat enzyme"].
+  narrower steroid-hormone activity than rat [source: PMID:7508385 "substrate specificity of the human enzyme is considerably narrower than that of the rat enzyme"].
 
 ## Disease
 - Congenital bile acid synthesis defect type 2 (CBAS2, MIM:235555; AKR1D1 deficiency):
   neonatal jaundice, intrahepatic cholestasis, hepatic failure; low chenodeoxycholic and
-  cholic acid. [file:human/AKR1D1/AKR1D1-uniprot.txt "A condition characterized by jaundice, intrahepatic cholestasis and"]
+  cholic acid. [source: file:human/AKR1D1/AKR1D1-uniprot.txt "A condition characterized by jaundice, intrahepatic cholestasis and"]
 
 ## Annotation decisions summary
 - KEEP AS CORE: GO:0047787 (Delta4-3-oxosteroid 5beta-reductase activity, the specific MF);

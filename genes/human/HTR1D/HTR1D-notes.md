@@ -11,8 +11,7 @@ Sources read:
 - No PubMed searches beyond the cached set.
 
 Key findings:
-- Core: Gi/o-coupled serotonin receptor [PMID:1652050 "robust inhibition of forskolin-stimulated cAMP
-  accumulation and formation of a pertussis toxin-sensitive high agonist affinity binding state"]; binds
+- Core: Gi/o-coupled serotonin receptor [source: PMID:1652050 "robust inhibition of forskolin-stimulated cAMP accumulation and formation of a pertussis toxin-sensitive high agonist affinity binding state"]; binds
   sumatriptan [PMID:1565658]; structure with 5-HT and G protein [PMID:33762731].
 - Homodimer / HTR1B heterodimer [PMID:10452531].
 - Ileal circular-muscle contraction attributed to a 5-HT1D-type receptor by antagonist pharmacology

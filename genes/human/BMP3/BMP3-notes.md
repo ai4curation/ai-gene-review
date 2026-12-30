@@ -15,48 +15,30 @@ than the SMAD1/5/8 branch used by osteogenic BMPs.
 
 ## Key references and verbatim provenance
 
-- Cloning / original family placement. [PMID:3201241 Wozney 1988, "Each of the three (BMP-1,
-  BMP-2A, and BMP-3) appears to be independently capable of inducing the formation of cartilage
-  in vivo. Two of the encoded proteins (BMP-2A and BMP-3) are new members of the TGF-beta
-  supergene family"]. This is the source of the old TAS rows (skeletal system development,
+- Cloning / original family placement. [source: PMID:3201241 "Each of the three (BMP-1, BMP-2A, and BMP-3) appears to be independently capable of inducing the formation of cartilage in vivo. Two of the encoded proteins (BMP-2A and BMP-3) are new members of the TGF-beta supergene family"] (Wozney 1988). This is the source of the old TAS rows (skeletal system development,
   signaling receptor binding, cell-cell signaling); it is a cloning/classification paper, not a
   mechanistic receptor-binding study. (The in-vivo "cartilage formation" claim here was later
   overturned: recombinant BMP3 has no osteogenic activity — see Daluiski.)
 
-- **Negative regulator of bone density / antagonist of osteogenic BMPs.** [PMID:11138004
-  Daluiski 2001, "Here we show that BMP3 is an antagonist of osteogenic BMPs: BMP3 dorsalizes
-  Xenopus laevis embryos, inhibits BMP2-mediated induction of Msx2 and blocks BMP2-mediated
-  differentiation of osteoprogenitor cells into osteoblasts. These effects appear to be mediated
-  through activin receptors. Finally, Bmp3(-/-) mice have twice as much trabecular bone as
-  wild-type littermates, indicating that BMP3, the most abundant BMP in adult bone, is a negative
-  determinant of bone density."]. Also: "Recombinant BMP3 (rhBMP3) has no biological activity".
+- **Negative regulator of bone density / antagonist of osteogenic BMPs.** [source: PMID:11138004 "Here we show that BMP3 is an antagonist of osteogenic BMPs: BMP3 dorsalizes Xenopus laevis embryos, inhibits BMP2-mediated induction of Msx2 and blocks BMP2-mediated differentiation of osteoprogenitor cells into osteoblasts. These effects appear to be mediated through activin receptors. Finally, Bmp3(-/-) mice have twice as much trabecular bone as wild-type littermates, indicating that BMP3, the most abundant BMP in adult bone, is a negative determinant of bone density."] (Daluiski 2001). Also: "Recombinant BMP3 (rhBMP3) has no biological activity".
   This is the defining functional paper. Grounds: core role = negative regulation of ossification
   / bone density; the antagonism of BMP signalling (NEW GO:0030514); receptor route = activin
   receptors.
 
-- **Inhibits osteogenic-BMP-induced ossification.** [PMID:15269709 Kang 2004, "BMP-3, a negative
-  regulator of bone formation, was shown to effectively inhibit orthotopic ossification induced
-  by BMP-2, BMP-6, and BMP-7. However, BMP-3 exerted no inhibitory effect on BMP-9-induced bone
-  formation"]. Source of the IDA GO:0030279 negative regulation of ossification row. IDA
+- **Inhibits osteogenic-BMP-induced ossification.** [source: PMID:15269709 "BMP-3, a negative regulator of bone formation, was shown to effectively inhibit orthotopic ossification induced by BMP-2, BMP-6, and BMP-7. However, BMP-3 exerted no inhibitory effect on BMP-9-induced bone formation"] (Kang 2004). Source of the IDA GO:0030279 negative regulation of ossification row. IDA
   (adenoviral BMP3 vs BMP2/6/7 in athymic mice).
 
-- **Receptor identity / ligand activity (structure + SPR).** [PMID:17924656 Allendorph 2007,
-  "BMP-3 binds Activin Receptor type II (ActRII) with Kd approximately 1.8 microM but ActRIIb
-  with 30-fold higher affinity at Kd approximately 53 nM"]. BMP3 is a bona fide ligand that binds
+- **Receptor identity / ligand activity (structure + SPR).** [source: PMID:17924656 "BMP-3 binds Activin Receptor type II (ActRII) with Kd approximately 1.8 microM but ActRIIb with 30-fold higher affinity at Kd approximately 53 nM"] (Allendorph 2007). BMP3 is a bona fide ligand that binds
   the signalling type II receptors ACVR2A/ACVR2B; prefers ActRIIB. Grounds the receptor ligand
   activity (GO:0048018) MODIFY of the receptor-binding rows.
 
-- **ActRIIB-dependent SMAD2 signalling (tumour suppression).** [PMID:31665064 Wen 2019, "These
-  results suggest that BMP3 may bind to ActRIIB at the CRC cell surface to initiate its
-  signaling."] and ["Finally, we revealed a signaling mechanism through which BMP3 ligand bound
+- **ActRIIB-dependent SMAD2 signalling (tumour suppression).** [source: PMID:31665064 "These results suggest that BMP3 may bind to ActRIIB at the CRC cell surface to initiate its signaling."] (Wen 2019) and ["Finally, we revealed a signaling mechanism through which BMP3 ligand bound
   to its receptor ActRIIB to activate SMAD-dependent and SMAD-independent TAK1/JNK pathways to
   suppress CRC development and progression."] Co-localisation + co-IP of BMP3 with ActRIIB (not
   BMPR2); BMP3 raises p-SMAD2 and p-TAK1/p-JNK but not p-SMAD1/5/8. UniProt FUNCTION/SUBUNIT
   (ECO:0000269|PubMed:31665064) records the ACVR2B interaction.
 
-- UniProt CC FUNCTION [file:human/BMP3/BMP3-uniprot.txt, "Growth factor of the TGF-beta
-  superfamily that plays an essential role in developmental process by inducing and patterning
-  early skeletal formation and by negatively regulating bone density."] and ["Initiates signaling
+- UniProt CC FUNCTION [source: file:human/BMP3/BMP3-uniprot.txt "Growth factor of the TGF-beta superfamily that plays an essential role in developmental process by inducing and patterning early skeletal formation and by negatively regulating bone density."] and ["Initiates signaling
   cascades by associating with type II receptor ACVR2B to activate SMAD2-dependent and
   SMAD-independent signaling cascades including TAK1 and JNK pathways"]. SUBCELLULAR LOCATION:
   Secreted. TISSUE SPECIFICITY: adult and fetal cartilage. Homodimer, disulfide-linked

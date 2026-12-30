@@ -12,18 +12,18 @@ degradation of heparan sulfate, dermatan sulfate, chondroitin sulfate, and hyalu
 - SUBUNIT: Homotetramer. SUBCELLULAR LOCATION: Lysosome. `file:human/GUSB/GUSB-uniprot.txt`
 - SIMILARITY: Belongs to the glycosyl hydrolase 2 family. CAZy: GH2. `file:human/GUSB/GUSB-uniprot.txt`
 - Active site Asp451 (proton donor); N-glycosylated (Asn173, 272, 420, 631). PDB 1BHG, 3HN3 (homotetramer). `file:human/GUSB/GUSB-uniprot.txt`
-- Cloned/sequenced from human placenta; EC 3.2.1.31 = beta-D-glucuronoside glucuronosohydrolase [PMID:3468507 "the cDNA sequence for human placental beta-glucuronidase (beta-D-glucuronoside glucuronosohydrolase, EC 3.2.1.31)"].
+- Cloned/sequenced from human placenta; EC 3.2.1.31 = beta-D-glucuronoside glucuronosohydrolase [source: PMID:3468507 "the cDNA sequence for human placental beta-glucuronidase (beta-D-glucuronoside glucuronosohydrolase, EC 3.2.1.31)"].
 
 ## Substrate breadth (glycosaminoglycans)
 
-[PMID:7354065 "Both forms of these enzymes are active on 4-methyl umbelliferyl-beta-D-glucuronide and on the hexasaccharides of chondroitin-6-SO4, chondroitin, and hyaluronic acid"] — purified human placental beta-glucuronidase acts on chondroitin-6-SO4, chondroitin, and hyaluronic acid oligosaccharides. This underpins the chondroitin/dermatan sulfate and hyaluronan catabolic-process annotations, and is the IDA (PMID:7354065, assigned by MGI) support for the catalytic activity and hyaluronan catabolism annotations.
+[source: PMID:7354065 "Both forms of these enzymes are active on 4-methyl umbelliferyl-beta-D-glucuronide and on the hexasaccharides of chondroitin-6-SO4, chondroitin, and hyaluronic acid"] — purified human placental beta-glucuronidase acts on chondroitin-6-SO4, chondroitin, and hyaluronic acid oligosaccharides. This underpins the chondroitin/dermatan sulfate and hyaluronan catabolic-process annotations, and is the IDA (PMID:7354065, assigned by MGI) support for the catalytic activity and hyaluronan catabolism annotations.
 
 ## Disease
 
 Inherited deficiency causes **Mucopolysaccharidosis type VII (Sly syndrome)**, an autosomal
 recessive lysosomal storage disease with GAG accumulation; phenotype ranges from lethal
 hydrops fetalis to mild adult forms. `file:human/GUSB/GUSB-uniprot.txt` (DISEASE: MPS7, MIM:253220);
-also demonstrated in the murine model [PMID:1465145 "An inherited deficiency of beta-glucuronidase in humans, mice and dogs causes mucopolysaccharidosis VII (Sly syndrome), a progressive degenerative disease ... results from lysosomal storage of undegraded glycosaminoglycans"].
+also demonstrated in the murine model [source: PMID:1465145 "An inherited deficiency of beta-glucuronidase in humans, mice and dogs causes mucopolysaccharidosis VII (Sly syndrome), a progressive degenerative disease ... results from lysosomal storage of undegraded glycosaminoglycans"].
 
 ## Notable non-catalytic / peripheral annotations
 

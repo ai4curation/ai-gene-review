@@ -14,9 +14,7 @@ Human dihydrolipoyl dehydrogenase (DLD), the **E3** component. Shared, pleiotrop
   - branched-chain alpha-ketoacid dehydrogenase complex (BCKDH) — GO:0160157
   - glycine cleavage system as the L protein (GCSL / GcvL)
   - Also the 2-oxoadipate dehydrogenase complex (OADH, DHTKD1-E1) — GO:0160167
-    [PMID:37701333 "including pyruvate dehydrogenase (PDH), alpha-ketoglutarate dehydrogenase
-    (KGDH), branched-chain alpha-keto acid dehydrogenase (BCKDH), and 2-oxoadipate
-    dehydrogenase (OADH)"; PMID:29191460 hE1a recruits hE2o and hE3 of OGDHc]
+    [source: PMID:37701333 "including pyruvate dehydrogenase (PDH), alpha-ketoglutarate dehydrogenase (KGDH), branched-chain alpha-keto acid dehydrogenase (BCKDH), and 2-oxoadipate dehydrogenase (OADH)"] (PMID:29191460 hE1a recruits hE2o and hE3 of OGDHc)
 - Localization: mitochondrial matrix (main). Small nuclear fraction (~1-1.6%) as part of
   the nuclear α-KGDH complex that supplies succinyl-CoA to KAT2A for histone H3 succinylation
   [PMID:29211711].

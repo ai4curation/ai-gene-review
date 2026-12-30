@@ -13,8 +13,7 @@ outer-membrane protein, cytoplasmic side. 3 isoforms.
   complex interferes with BCL2 target binding; active form regulates apoptosis [uniprot "Seems to
   act as a chaperone for BCL2, targets it to the mitochondria and modulates its phosphorylation
   state... The active form of FKBP8 may therefore play a role in the regulation of apoptosis"].
-  Disordered/flexible loop of BCL2 mediates the interaction [PMID:15733859 "The flexible loop of
-  Bcl-2 is required for molecular interaction with... FKBP38"] -> GO:0097718 disordered domain
+  Disordered/flexible loop of BCL2 mediates the interaction [source: PMID:15733859 "The flexible loop of Bcl-2 is required for molecular interaction with... FKBP38"] -> GO:0097718 disordered domain
   specific binding (partner P10415=BCL2), GO:0001933 neg reg protein phosphorylation, GO:0032991
   complex.
 - Mitophagy receptor/adapter: regulates mitophagy (IDA PMID:28381481, PMID:31908024); interacts

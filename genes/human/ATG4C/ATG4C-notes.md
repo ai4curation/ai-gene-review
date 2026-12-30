@@ -28,14 +28,14 @@ ATG4C (EQUAS, A0A9L0IIU3). No ProtNLM2 output was opened or used.
 
 ### Experimental evidence in human ATG4C
 - Priming (cysteine-type endopeptidase activity): weak but measurable in vitro
-  [PMID:21177865 "whereas Atg4C and Atg4D had minimal activities as did the catalytic mutant of Atg4B (C74S)"].
+  [source: PMID:21177865 "whereas Atg4C and Atg4D had minimal activities as did the catalytic mutant of Atg4B (C74S)"].
   UniProt records Km 47.5 uM (LC3B) and 12.4 uM (GABARAPL2) and NEM inhibition from
   this paper. In cells ATG4C contributes partially to GABARAPL1/L2 priming
-  [PMID:30661429 "suggests a partial involvement of ATG4C in GABARAPL1/L2 priming"].
+  [source: PMID:30661429 "suggests a partial involvement of ATG4C in GABARAPL1/L2 priming"].
 - Delipidation (protein-PE deconjugating activity): direct biochemical evidence
-  [PMID:29458288 "all 4 ATG4 proteases can be activated to similar enzymatic activities on lipid-attached substrates"];
+  [source: PMID:29458288 "all 4 ATG4 proteases can be activated to similar enzymatic activities on lipid-attached substrates"];
   independently confirmed with full-length mammalian-expressed protein
-  [PMID:33909989 "full-length ATG4C/D are active under these conditions, unlike the bacterially purified proteins"].
+  [source: PMID:33909989 "full-length ATG4C/D are active under these conditions, unlike the bacterially purified proteins"].
   ATG4D, not ATG4C, is the preferred ATG8-PS delipidase.
 - Mitophagy: weakly or not involved in phagophore growth during PINK1/Parkin
   mitophagy, per UniProt's summary of PMID:33773106 (abstract-only in cache).

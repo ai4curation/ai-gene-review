@@ -7,11 +7,11 @@ PMID:19874786, PMID:15173193, PMID:39115447 (all cached).
 
 Key biology (with provenance):
 - p150Glued is the dynein- and microtubule-binding shoulder projection of dynactin
-  [PMID:25814576 "On top sits the shoulder domain (7) from which emerges a long projection, corresponding to dynactin’s largest subunit p150Glued (DCTN1) (8)."].
+  [source: PMID:25814576 "On top sits the shoulder domain (7) from which emerges a long projection, corresponding to dynactin’s largest subunit p150Glued (DCTN1) (8)."].
 - Dynactin plus a cargo adaptor activates processive mammalian dynein
-  [PMID:25035494 "The addition of BicD2 to purified brain dynein did not stimulate processive motility, indicating a requirement for dynactin"].
+  [source: PMID:25035494 "The addition of BicD2 to purified brain dynein did not stimulate processive motility, indicating a requirement for dynactin"].
 - Neuron-specific anti-catastrophe / nucleation activity of the CAP-Gly+basic N-terminus
-  [PMID:23874158 "p150(Glued) is a potent anti-catastrophe factor for microtubules."].
+  [source: PMID:23874158 "p150(Glued) is a potent anti-catastrophe factor for microtubules."].
 - Nuclear envelope pool at prophase (Plk1 pS179) [PMID:20679239].
 - Nucleokinesis: p150 co-precipitates with Syne-1/Syne-2 in embryonic brain [PMID:19874786];
   nesprin-2 SR48-56 binds p150Glued [PMID:39115447].

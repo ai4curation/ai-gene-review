@@ -49,32 +49,23 @@ protein kinases. Checked against the primary papers, that is right, with one imp
 2024 complication.
 
 Stefely 2015, crystal structure of ADCK3/COQ8A
-[PMID:25498144 "we show that UbiB proteins adopt an atypical PKL fold with multiple
-UbiB-specific features positioned to inhibit protein kinase activity"]. The suppressor
-is chemical as well as steric: [PMID:25498144 "Collectively, these results demonstrate
-that ADCK3 A339 inhibits protein kinase activity in vitro."], where A339 is an alanine of
+[source: PMID:25498144 "we show that UbiB proteins adopt an atypical PKL fold with multiple UbiB-specific features positioned to inhibit protein kinase activity"]. The suppressor
+is chemical as well as steric: [source: PMID:25498144 "Collectively, these results demonstrate that ADCK3 A339 inhibits protein kinase activity in vitro."], where A339 is an alanine of
 the UbiB "A-rich loop" that replaces the canonical Gly-rich loop —
-[PMID:25498144 "The A339G and A337G,A339G double mutations both enabled
-autophosphorylation"].
+[source: PMID:25498144 "The A339G and A337G,A339G double mutations both enabled autophosphorylation"].
 
 Stefely 2016 made the negative explicit and extended it to yeast
-[PMID:27499294 "Collectively, these results demonstrate that the enzymatic activities of
-mammalian COQ8A and yeast Coq8p are highly similar, and that neither catalyzes canonical
-protein kinase activity."], with the steric mechanism
-[PMID:27499294 "Even with a nucleotide bound, the KxGQ motif is positioned to occlude the
-typical peptide substrate binding site and preclude in trans protein phosphorylation."].
+[source: PMID:27499294 "Collectively, these results demonstrate that the enzymatic activities of mammalian COQ8A and yeast Coq8p are highly similar, and that neither catalyzes canonical protein kinase activity."], with the steric mechanism
+[source: PMID:27499294 "Even with a nucleotide bound, the KxGQ motif is positioned to occlude the typical peptide substrate binding site and preclude in trans protein phosphorylation."].
 Crucially for ADCK2, the same paper generalises the prediction to the whole family
-[PMID:27499294 "we predict uPKL functionality to be conserved throughout this ancient
-protein family"].
+[source: PMID:27499294 "we predict uPKL functionality to be conserved throughout this ancient protein family"].
 
 Two guards against over-reading that negative:
 
 1. The autophosphorylation that the A-rich loop suppresses is a *cis* activity and is not
-   the gene's function anyway [PMID:27499294 "showing that the autophosphorylation
-   observed in vitro is dispensable for function in vivo"].
+   the gene's function anyway [source: PMID:27499294 "showing that the autophosphorylation observed in vitro is dispensable for function in vivo"].
 2. **The negative has since been partly contested.** A 2024 in vitro reconstitution of the
-   COQ metabolon reports [PMID:38425362 "COQ3, but not COQ6, is phosphorylated by COQ8B at
-   multiple sites"], and GOA now carries `GO:0004672 enables` IDA on COQ8B from that
+   COQ metabolon reports [source: PMID:38425362 "COQ3, but not COQ6, is phosphorylated by COQ8B at multiple sites"], and GOA now carries `GO:0004672 enables` IDA on COQ8B from that
    paper. So COQ8B holds **both** a `NOT|enables` (PMID:27499294) and an `enables`
    (PMID:38425362) for `GO:0004672`, and COQ8A holds a `NOT|enables` IDA
    (PMID:27499294) alongside an `enables` ISS propagated from COQ8B (GO_REF:0000024).
@@ -171,64 +162,45 @@ counterparts line up exactly with the published assignment:
 | COQ8A/COQ8B | PTHR43851 | PTN000059692 | Coq8 |
 
 Kemmerer 2021 makes the same pairing from the biology
-[PMID:34362905 "it will be important to determine if functional conservation exists between
-Cqd1 and Cqd2 and their putative human orthologs, ADCK2 and ADCK1/5, respectively"], and it
+[source: PMID:34362905 "it will be important to determine if functional conservation exists between Cqd1 and Cqd2 and their putative human orthologs, ADCK2 and ADCK1/5, respectively"], and it
 was already implicit in ADCK2's own primary paper, which used YPL109C as the complementation
 host. So **ADCK2's yeast orthologue is Cqd1, and ADCK1's is Cqd2 — two proteins with
-reciprocal effects on CoQ distribution** [PMID:34362905 "we identify two highly conserved
-but poorly characterized mitochondrial proteins, Ypl109c (Cqd1) and Ylr253w (Cqd2), that
-reciprocally affect this process"], [PMID:34362905 "Loss of Cqd1 skews cellular CoQ
-distribution away from mitochondria"]. Anything asserted about ADCK1 does not transfer to
+reciprocal effects on CoQ distribution** [source: PMID:34362905 "we identify two highly conserved but poorly characterized mitochondrial proteins, Ypl109c (Cqd1) and Ylr253w (Cqd2), that reciprocally affect this process"], [source: PMID:34362905 "Loss of Cqd1 skews cellular CoQ distribution away from mitochondria"]. Anything asserted about ADCK1 does not transfer to
 ADCK2, and vice versa; the branches are, if anything, antagonistic.
 
 Cqd1's own activity is inferred, not measured
-[PMID:34362905 "Unlike COQ8, Cqd1 is recalcitrant to recombinant protein purification"],
-but the inference is genetic and specific: rescue [PMID:34362905 "depended on core protein
-kinase-like (PKL) family residues"]. Cqd1 has since been localised to the inner membrane at
-a contact site [PMID:37073556 "we identified a novel mitochondrial contact site in
-Saccharomyces cerevisiae that is formed by the inner membrane protein Cqd1 and the outer
-membrane proteins Por1 and Om14"], with the authors expecting conservation
-[PMID:37073556 "Cqd1 is highly conserved, suggesting that this complex is conserved in form
-and function from yeast to human"] and a second lipid role
-[PMID:37073556 "Our data suggest that Cqd1 is additionally involved in phospholipid
-homeostasis."].
+[source: PMID:34362905 "Unlike COQ8, Cqd1 is recalcitrant to recombinant protein purification"],
+but the inference is genetic and specific: rescue [source: PMID:34362905 "depended on core protein kinase-like (PKL) family residues"]. Cqd1 has since been localised to the inner membrane at
+a contact site [source: PMID:37073556 "we identified a novel mitochondrial contact site in Saccharomyces cerevisiae that is formed by the inner membrane protein Cqd1 and the outer membrane proteins Por1 and Om14"], with the authors expecting conservation
+[source: PMID:37073556 "Cqd1 is highly conserved, suggesting that this complex is conserved in form and function from yeast to human"] and a second lipid role
+[source: PMID:37073556 "Our data suggest that Cqd1 is additionally involved in phospholipid homeostasis."].
 
 ## 5. The human ADCK2 evidence (PMID:31480808), read for what it discriminates
 
-Before this paper the record was empty [PMID:31480808 "no information is available about
-the role of ADCK2 in CoQ biosynthesis"].
+Before this paper the record was empty [source: PMID:31480808 "no information is available about the role of ADCK2 in CoQ biosynthesis"].
 
-*Localisation.* [PMID:31480808 "Immunoblotting in various subcellular fractions of HEK293
-cells showed a distribution of ADCK2 similar to the mitochondrial TOM20 and Mfn2"] and
-[PMID:31480808 "The presence of ADCK2 was not detected in the endoplasmic reticulum and
-cytosolic fraction."]. Protease protection places it inside:
-[PMID:31480808 "consistent with its presence in the mitochondrial matrix or bound to the
-inner mitochondrial membrane"]. Note this is endogenous protein, and it explicitly declines
+*Localisation.* [source: PMID:31480808 "Immunoblotting in various subcellular fractions of HEK293 cells showed a distribution of ADCK2 similar to the mitochondrial TOM20 and Mfn2"] and
+[source: PMID:31480808 "The presence of ADCK2 was not detected in the endoplasmic reticulum and cytosolic fraction."]. Protease protection places it inside:
+[source: PMID:31480808 "consistent with its presence in the mitochondrial matrix or bound to the inner mitochondrial membrane"]. Note this is endogenous protein, and it explicitly declines
 to discriminate matrix from IMM — so it supports `GO:0005739` and is compatible with
 `GO:0016020`, but does **not** license `GO:0005743`.
 
 *CoQ.* Patient (R333*, matching UniProt `VARIANT 333..626 Missing`) fibroblasts
-[PMID:31480808 "The mutation produced a termination codon that led to a significant decrease
-in ADCK2 mRNA and protein levels in dermal fibroblasts"] with reduced CoQ10 rescued by WT
-allele; mouse [PMID:31480808 "Collectively, these results supported the role of
-ADCK2-encoded protein in the biosynthesis of mitochondrial CoQ in"] both species; and — the
+[source: PMID:31480808 "The mutation produced a termination codon that led to a significant decrease in ADCK2 mRNA and protein levels in dermal fibroblasts"] with reduced CoQ10 rescued by WT
+allele; mouse [source: PMID:31480808 "Collectively, these results supported the role of ADCK2-encoded protein in the biosynthesis of mitochondrial CoQ in"] both species; and — the
 decisive cross-species control — heterologous complementation
-[PMID:31480808 "The deletion of YPL109c, the S. cerevisiae homolog of human ADCK2, caused a
-40% decrease in the production of CoQ6"],
-[PMID:31480808 "Transformation of the ΔYPL109c yeast strain with wild type YPL109c or human
-ADCK2 construct rescued CoQ6 biosynthesis"].
+[source: PMID:31480808 "The deletion of YPL109c, the S. cerevisiae homolog of human ADCK2, caused a 40% decrease in the production of CoQ6"],
+[source: PMID:31480808 "Transformation of the ΔYPL109c yeast strain with wild type YPL109c or human ADCK2 construct rescued CoQ6 biosynthesis"].
 
 *The experiment that fixes the GO term.* 3H-mevalonate labelling found total cellular CoQ
 and cholesterol synthesis **unchanged**, with only the mitochondrial fraction depleted
-[PMID:31480808 "which indicated a defect in intracellular trafficking of isoprenoid and
-cholesterol from the cytoplasm"]. So ADCK2 is *not* a step in the biosynthetic pathway; it
+[source: PMID:31480808 "which indicated a defect in intracellular trafficking of isoprenoid and cholesterol from the cytoplasm"]. So ADCK2 is *not* a step in the biosynthetic pathway; it
 governs how much precursor reaches the organelle. This is exactly why
 `GO:0010795 regulation of ubiquinone biosynthetic process` is the right term and
 `GO:0006744 ubiquinone biosynthetic process` (which COQ8A/COQ8B correctly hold) would be
 wrong for ADCK2. The curator's choice is confirmed, not upgraded.
 
-*Fatty acids.* [PMID:31480808 "palmitate-dependent OCR decreased in permeabilized MEFs
-lacking Adck2 compared to WT cells"], with lipid-storage myopathy and hepatic steatosis in
+*Fatty acids.* [source: PMID:31480808 "palmitate-dependent OCR decreased in permeabilized MEFs lacking Adck2 compared to WT cells"], with lipid-storage myopathy and hepatic steatosis in
 patient and mouse. The paper and the later mouse work
 [PMID:35936917], [PMID:39354863] treat the beta-oxidation defect as downstream of the CoQ
 deficit — CoQ10 supplementation partially rescues. **Function versus phenotype:** a
@@ -403,9 +375,9 @@ readout. Both are ADCK1-specific and neither bears on ADCK2.
 
 - All five GO:0005739 rows kept ACCEPT (IBA, IEA, HTP, 2x IDA); the IBA and IEA reasons now record that their sources assert only the organelle.
 - NEW GO:0005743 mitochondrial inner membrane (IC), from three agreeing lines:
-  - one predicted TM helix 103-123 (UniProt, ECO:0000255), placed where COQ8A has its anchor; COQ8A is in the inner membrane [PMID:27499294 "endogenous COQ8A is partially buried in the inner mitochondrial membrane with its C-terminus facing the matrix"];
-  - protease protection of endogenous ADCK2 in intact mitochondria [PMID:31480808 "the inner mitochondrial membrane protein OPA1, the matrix protein ornithine aminotransferase, and ADCK2 were resistant to this treatment"; "consistent with its presence in the mitochondrial matrix or bound to the inner mitochondrial membrane"];
-  - the yeast orthologue Cqd1 is an inner-membrane protein [PMID:37073556 "formed by the inner membrane protein Cqd1"].
+  - one predicted TM helix 103-123 (UniProt, ECO:0000255), placed where COQ8A has its anchor; COQ8A is in the inner membrane [source: PMID:27499294 "endogenous COQ8A is partially buried in the inner mitochondrial membrane with its C-terminus facing the matrix"];
+  - protease protection of endogenous ADCK2 in intact mitochondria [source: PMID:31480808 "the inner mitochondrial membrane protein OPA1, the matrix protein ornithine aminotransferase, and ADCK2 were resistant to this treatment"] [source: PMID:31480808 "consistent with its presence in the mitochondrial matrix or bound to the inner mitochondrial membrane"];
+  - the yeast orthologue Cqd1 is an inner-membrane protein [source: PMID:37073556 "formed by the inner membrane protein Cqd1"].
 - I chose IC rather than IDA because no carbonate extraction or sub-fractionation of human ADCK2 has been done. This adds the term as a separate row. It does not change the GO:0016020 row, whose reason (written earlier) declines to MODIFY membrane to a specific term.
 - core_functions locations stay at mitochondrion. The CoQ-pool role has not been shown to happen at the inner membrane.
 

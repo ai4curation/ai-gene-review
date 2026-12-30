@@ -19,19 +19,13 @@ BCR) RING E3 ubiquitin ligase**. Family: BACURD (BTB/POZ adapters for CUL3).
 ## Substrate-specific outcomes (pleiotropic; non-core)
 
 - **RHOB** — K63-linked polyubiquitination → lysosomal degradation, preserving
-  endothelial barrier function. [PMID:29358211 "RhoB is primarily K63
-  polyubiquitinated and subsequently degraded in lysosomes."; "Cullin-3–Rbx1–
-  KCTD10–mediated RhoB ubiquitination and degradation preserves endothelial
-  barrier function"]
+  endothelial barrier function. [source: PMID:29358211 "RhoB is primarily K63 polyubiquitinated and subsequently degraded in lysosomes."] [source: PMID:29358211 "Cullin-3–Rbx1– KCTD10–mediated RhoB ubiquitination and degradation preserves endothelial barrier function"]
 - **CEP97** — proteasomal degradation upon serum starvation, removing the
   CEP97–CP110 complex from the mother centriole to license **primary cilium
-  formation**. [PMID:30404837 "Cullin-3-KCTD10-mediated CEP97 degradation
-  promotes primary cilium formation."]
+  formation**. "Cullin-3-KCTD10-mediated CEP97 degradation promotes primary cilium formation." (PMID:30404837)
 - **SLC7A11 (xCT)** — destabilization by polyubiquitination → reduced cystine
   uptake and GSH synthesis → **positive regulation of ferroptosis**. The
-  CRL3^KCTD10 E3 is opposed by the deubiquitinase USP18. [PMID:38959043 "KCTD10
-  destabilizes SLC7A11 by promoting its polyubiquitylation for subsequent
-  proteasome degradation, leading to shortened protein half-life."]
+  CRL3^KCTD10 E3 is opposed by the deubiquitinase USP18. [source: PMID:38959043 "KCTD10 destabilizes SLC7A11 by promoting its polyubiquitylation for subsequent proteasome degradation, leading to shortened protein half-life."]
 - **TICAM1/TRIF** — K27-linked polyubiquitination at Lys-523, promoting
   TLR3/4-mediated innate immune signaling [UniProtKB FUNCTION, PMID:31511519].
 - **KCTD13** — degradative ubiquitination controlling neuronal progenitor

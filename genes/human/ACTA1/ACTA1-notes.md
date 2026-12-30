@@ -44,10 +44,10 @@ terms). They come from **isoform substitution**: three independent pipelines tre
 skeletal-muscle-restricted gene.
 
 This matters because ACTA1's tissue restriction is not a soft claim:
-[PMID:16288873 "gestation and is the exclusive isoform expressed in muscle from infancy through"]
+[source: PMID:16288873 "gestation and is the exclusive isoform expressed in muscle from infancy through"]
 — α-skeletal actin is the *exclusive* sarcomeric isoform in skeletal muscle from
 infancy, and α-cardiac actin, not ACTA1, predominates in heart
-[PMID:16288873 "birth. Although alpha-skeletal actin is thought to be the predominant sarcomeric"].
+[source: PMID:16288873 "birth. Although alpha-skeletal actin is thought to be the predominant sarcomeric"].
 
 ### (a) AgBase ISS — a chicken *smooth-muscle* actin donates five terms
 
@@ -58,9 +58,9 @@ muscle, of *Gallus gallus***.
 The donor is not weak — P08023 holds all five terms by its own IDA/IMP — but all five
 come from **one paper**, PMID:10633868, an antisense study of endothelial-mesenchymal
 transformation in chick cardiogenesis:
-[PMID:10633868 "alpha-Smooth-muscle actin (SMA) is the major isoform of adult vascular tissues."],
-[PMID:10633868 "lamellipodia/filopodia of invading mesenchymal cells. Antisense"],
-[PMID:10633868 "oligodeoxynucleotide (ODNs) specific for SMA reduced both SMA expression and"].
+[source: PMID:10633868 "alpha-Smooth-muscle actin (SMA) is the major isoform of adult vascular tissues."],
+[source: PMID:10633868 "lamellipodia/filopodia of invading mesenchymal cells. Antisense"],
+[source: PMID:10633868 "oligodeoxynucleotide (ODNs) specific for SMA reduced both SMA expression and"].
 
 Three things are wrong with the transfer:
 
@@ -99,7 +99,7 @@ Reactome's participant is a generic polymer, `F-actin (all) [cytosol]`, whose
 reference entities are **all six human actins** — ACTB, ACTA2, ACTG1, ACTG2, ACTC1 and
 ACTA1 (checked via `ContentService/data/participants/R-HSA-9934486/referenceEntities`).
 UniProt's own DR block records the consequence:
-[file:human/ACTA1/ACTA1-uniprot.txt "DR   Reactome; R-HSA-9764561; Regulation of CDH1 Function."]
+[source: file:human/ACTA1/ACTA1-uniprot.txt "Reactome; R-HSA-9764561; Regulation of CDH1 Function."]
 
 So skeletal-muscle α-actin is placed in an epithelial adherens junction by set
 membership. The GO term that results, `cytosol`, is bland enough that the error is
@@ -121,11 +121,11 @@ whose over-annotation is upstream of the GO term it produces.
 
 The one row where ACTA1 is the *source* of the problem. `GO:0001725` stress fiber is an
 IDA on ACTA1 from PMID:15198992, whose actin-localisation experiments are
-transfections: [PMID:15198992 "patients. Transfection of C2C12 myoblasts with mutant actin(EGFP) constructs"].
+transfections: [source: PMID:15198992 "patients. Transfection of C2C12 myoblasts with mutant actin(EGFP) constructs"].
 Stress fibers are a property of the undifferentiated C2C12 myoblast host, which
 incorporates any actin; the paper's abstract never mentions stress fibers, and the
 strong result is in patient muscle
-[PMID:15198992 "present within insoluble actin filaments isolated from muscle from two ACTA1 NM"].
+[source: PMID:15198992 "present within insoluble actin filaments isolated from muscle from two ACTA1 NM"].
 By the campaign's own rule, an ectopic-expression readout is IMP, not IDA.
 
 That single datum then fanned out. PAN-GO promoted it to **core**: the PAINT file shows
@@ -195,9 +195,9 @@ meanwhile, records two ACTA1 interactions with **experimental `ECO:0000269` tags
 dedicated studies, and neither has any GO row:
 
 - **TTID / myotilin**
-  [file:human/ACTA1/ACTA1-uniprot.txt "TMSB4X (By similarity). Interacts with TTID (PubMed:10958653)."]
+  [source: file:human/ACTA1/ACTA1-uniprot.txt "TMSB4X (By similarity). Interacts with TTID (PubMed:10958653)."]
 - **USP25**, mapped to a region and with an isoform preference
-  [file:human/ACTA1/ACTA1-uniprot.txt "Interacts (via its C-terminus) with USP25; the interaction occurs for"]
+  [source: file:human/ACTA1/ACTA1-uniprot.txt "Interacts (via its C-terminus) with USP25; the interaction occurs for"]
 
 Queried by PMID in QuickGO: `PMID:10958653` carries **7** annotations in all of GO and
 every one is on MYOT or mouse Myot — including MYOT's own `GO:0051393` alpha-actinin
@@ -217,7 +217,7 @@ binding term available.)
 
 - **DNASE1** (`P24855`, row 49, PMID:12849983): the classic actin–DNase I interaction,
   measured on genuine human skeletal α-actin
-  [PMID:12849983 "similarly to native actin, as shown by DNase I affinity purification, Western"].
+  [source: PMID:12849983 "similarly to native actin, as shown by DNase I affinity purification, Western"].
   I considered and **rejected** upgrading this to `GO:0060703` deoxyribonuclease
   inhibitor activity. Two reasons: the paper demonstrates *affinity purification*, i.e.
   binding, not inhibition; and DNase I is not a physiological partner of sarcomeric
@@ -226,7 +226,7 @@ binding term available.)
   Gam-like inhibitors by IEA; no actin carries it.)
 - **HBHA** (`P9WIP9`, row 24, PMID:18835984): *M. tuberculosis* adhesin binding actin by
   single-molecule force spectroscopy
-  [PMID:18835984 "HBHA is able to specifically bind actin, via both its N-terminal and C-terminal"].
+  [source: PMID:18835984 "HBHA is able to specifically bind actin, via both its N-terminal and C-terminal"].
   Real and specific, but host-pathogen rather than core. Note the abstract never states
   **which** actin isoform was assayed, so the assignment to ACTA1 specifically is
   unverified — a fourth instance of the same generic-actin question. I did not push this
@@ -236,18 +236,18 @@ binding term available.)
 
 `GO:0051371` **muscle alpha-actinin binding** is absent from GOA, yet it is one of
 ACTA1's best-evidenced molecular functions. UniProt maps it to two discrete segments —
-[file:human/ACTA1/ACTA1-uniprot.txt "FT   REGION          112..125"] and
-[file:human/ACTA1/ACTA1-uniprot.txt "FT   REGION          360..372"], both noted
+[source: file:human/ACTA1/ACTA1-uniprot.txt "REGION 112..125"] and
+[source: file:human/ACTA1/ACTA1-uniprot.txt "REGION 360..372"], both noted
 "Interaction with alpha-actinin" — and the affinity has been *measured on actin isolated
-from human muscle*: [PMID:16945537 "isolated from the muscle biopsy and examined by in vitro motility assay. The"],
-[PMID:16945537 "Z-line protein alpha-actinin was reduced 10 fold. This is the first report on a"].
+from human muscle*: [source: PMID:16945537 "isolated from the muscle biopsy and examined by in vitro motility assay. The"],
+[source: PMID:16945537 "Z-line protein alpha-actinin was reduced 10 fold. This is the first report on a"].
 A mutation that reduces the affinity 10-fold presupposes the wild-type affinity.
 Proposed as a `NEW` annotation.
 
 `GO:0006936` muscle contraction (TAS, PMID:10508519) is correct but one level too
 general for a gene whose isoform is skeletal-exclusive; `GO:0003009` skeletal muscle
 contraction is the right term. The cited paper's own framing is skeletal-specific
-[PMID:10508519 "that mutations in the human skeletal muscle alpha-actin gene (ACTA1) are"], and
+[source: PMID:10508519 "that mutations in the human skeletal muscle alpha-actin gene (ACTA1) are"], and
 the exclusivity is established independently [PMID:16288873].
 
 ## Checks that came back negative (recorded so they are not re-run blind)

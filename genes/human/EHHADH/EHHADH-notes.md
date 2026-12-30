@@ -5,7 +5,7 @@
 EHHADH is the human peroxisomal **L-bifunctional protein** (LBP; also "peroxisomal
 bifunctional enzyme", PBE/PBFE; "multifunctional enzyme 1", MFE1). It is a single
 723-residue polypeptide encoded on chromosome 3q26.3-3q28
-[PMID:8188243 "localization of the corresponding gene on chromosome 3q26.3-3q28"].
+[source: PMID:8188243 "localization of the corresponding gene on chromosome 3q26.3-3q28"].
 
 The protein carries two (arguably three) catalytic activities of the peroxisomal
 fatty-acid β-oxidation spiral in one chain:
@@ -16,33 +16,33 @@ fatty-acid β-oxidation spiral in one chain:
 UniProt annotates the domain architecture directly:
 `REGION 1..282 "Enoyl-CoA hydratase / isomerase"` and
 `REGION 283..572 "3-hydroxyacyl-CoA dehydrogenase"`
-[file:human/EHHADH/EHHADH-uniprot.txt "REGION          1..282"],
-[file:human/EHHADH/EHHADH-uniprot.txt "REGION          283..572"].
+[source: file:human/EHHADH/EHHADH-uniprot.txt "REGION 1..282"],
+[source: file:human/EHHADH/EHHADH-uniprot.txt "REGION 283..572"].
 
 UniProt FUNCTION: "Peroxisomal trifunctional enzyme possessing 2-enoyl-CoA
 hydratase, 3-hydroxyacyl-CoA dehydrogenase, and delta 3, delta 2-enoyl-CoA isomerase
 activities. Catalyzes two of the four reactions of the long chain fatty acids
 peroxisomal beta-oxidation pathway"
-[file:human/EHHADH/EHHADH-uniprot.txt "Peroxisomal trifunctional enzyme possessing 2-enoyl-CoA"].
+[source: file:human/EHHADH/EHHADH-uniprot.txt "Peroxisomal trifunctional enzyme possessing 2-enoyl-CoA"].
 
 ## Reaction chemistry (steps 2 and 3 of peroxisomal β-oxidation)
 
 The hydratase step: `a (3S)-3-hydroxyacyl-CoA = a (2E)-enoyl-CoA + H2O` (EC 4.2.1.17,
-RHEA:16105) [file:human/EHHADH/EHHADH-uniprot.txt "a (3S)-3-hydroxyacyl-CoA = a (2E)-enoyl-CoA + H2O"].
+RHEA:16105) [source: file:human/EHHADH/EHHADH-uniprot.txt "a (3S)-3-hydroxyacyl-CoA = a (2E)-enoyl-CoA + H2O"].
 The dehydrogenase step: `a (3S)-3-hydroxyacyl-CoA + NAD(+) = a 3-oxoacyl-CoA + NADH +`
 `H(+)` (EC 1.1.1.35, RHEA:22432)
-[file:human/EHHADH/EHHADH-uniprot.txt "a 3-oxoacyl-CoA + NADH +"].
+[source: file:human/EHHADH/EHHADH-uniprot.txt "a 3-oxoacyl-CoA + NADH +"].
 Note the **L (3S)** stereochemistry: EHHADH generates/uses the (3S)-3-hydroxyacyl-CoA
 intermediate, in contrast to the D-bifunctional protein HSD17B4, which uses the
 opposite chirality: "With HSD17B4, catalyzes the hydration of trans-2-enoyl-CoA and
 the dehydrogenation of 3-hydroxyacyl-CoA, but with opposite chiral specificity"
-[file:human/EHHADH/EHHADH-uniprot.txt "the dehydrogenation of 3-hydroxyacyl-CoA, but with opposite chiral"].
+[source: file:human/EHHADH/EHHADH-uniprot.txt "the dehydrogenation of 3-hydroxyacyl-CoA, but with opposite chiral"].
 
 The enzyme acts on a chain-length range; UniProt lists catalytic activity entries for
 C6 (hexanoyl), C10 (decanoyl), C16 (hexadecanoyl) and the C16 dicarboxylic (hexadecanedioyl)
 series. Kinetic parameters were measured for the dicarboxylic/long-chain substrates:
 `KM=0.3 uM for (2E)-hexadecenedioyl-CoA` and `KM=10.4 uM for (2E)-hexadecenoyl-CoA`
-[file:human/EHHADH/EHHADH-uniprot.txt "KM=0.3 uM for (2E)-hexadecenedioyl-CoA"].
+[source: file:human/EHHADH/EHHADH-uniprot.txt "KM=0.3 uM for (2E)-hexadecenedioyl-CoA"].
 
 ## Direct enzymatic evidence (PMID:15060085, Ferdinandusse et al. 2004)
 
@@ -65,7 +65,7 @@ the defining physiological niche distinguishing EHHADH from HSD17B4/DBP.
 
 Peroxisomal matrix protein; imported via a C-terminal PTS1 (type-1 peroxisomal
 targeting) tripeptide **SKL** at residues 721-723 (`MOTIF 721..723 "Microbody
-targeting signal"`) [file:human/EHHADH/EHHADH-uniprot.txt "Microbody targeting signal"].
+targeting signal"`) [source: file:human/EHHADH/EHHADH-uniprot.txt "Microbody targeting signal"].
 PMID:1651711 demonstrated PTS1-dependent import: "A tripeptide sequence, SKL, located
 at the carboxyl-terminus of human bifunctional enzyme appears to be the targeting
 signal for the peroxisomal importation"
@@ -82,7 +82,7 @@ proximal tubules [source: PMID:2895531 "bifunctional protein (enoyl-CoA hydratas
 Liver and kidney, strongly in terminal proximal tubule segments:
 "Liver and kidney. Strongly expressed in the terminal segments of the proximal tubule.
 Lower amounts seen in the brain"
-[file:human/EHHADH/EHHADH-uniprot.txt "Strongly expressed in the"]. Northern analysis
+[source: file:human/EHHADH/EHHADH-uniprot.txt "Strongly expressed in the"]. Northern analysis
 originally showed highest expression in liver and kidney
 [source: PMID:8188243 "RNA analysis shows one band with highest intensity in liver and kidney"].
 
@@ -93,21 +93,21 @@ variant is not caused by loss of β-oxidation but by **mistargeting** of EHHADH:
 p.E3K variant is "mistargeted to mitochondria; results in impaired mitochondrial
 oxidative phosphorylation and defects in the transport of fluids across the epithelium
 of renal proximal tubular cells"
-[file:human/EHHADH/EHHADH-uniprot.txt "mitochondria; results in impaired mitochondrial oxidative"]. UniProt DISEASE:
+[source: file:human/EHHADH/EHHADH-uniprot.txt "mitochondria; results in impaired mitochondrial oxidative"]. UniProt DISEASE:
 "generalized dysfunction of the proximal kidney tubule resulting in decreased solute
 and water reabsorption ... FRTS3 inheritance is autosomal dominant"
-[file:human/EHHADH/EHHADH-uniprot.txt "generalized"]. (Source PMID:24401050, not in cache.)
+[source: file:human/EHHADH/EHHADH-uniprot.txt "generalized"]. (Source PMID:24401050, not in cache.)
 The enzyme is absent in generalized peroxisome-biogenesis disorders: "Absent in patients
 suffering with peroxisomal disorders such as Zellweger syndrome, neonatal
 adrenoleukodystrophy and infantile Refsum disease"
-[file:human/EHHADH/EHHADH-uniprot.txt "Absent in patients suffering with peroxisomal disorders"].
+[source: file:human/EHHADH/EHHADH-uniprot.txt "Absent in patients suffering with peroxisomal disorders"].
 
 ## Regulation / PTM
 
 Enzyme activity is enhanced by acetylation: "Enzyme activity enhanced by acetylation"
-[file:human/EHHADH/EHHADH-uniprot.txt "Enzyme activity enhanced by acetylation"];
+[source: file:human/EHHADH/EHHADH-uniprot.txt "Enzyme activity enhanced by acetylation"];
 "Acetylated, leading to enhanced enzyme activity"
-[file:human/EHHADH/EHHADH-uniprot.txt "Acetylated, leading to enhanced enzyme activity"]
+[source: file:human/EHHADH/EHHADH-uniprot.txt "Acetylated, leading to enhanced enzyme activity"]
 (sites Lys-165/171/346/584; source PMID:20167786, not in cache). EHHADH is a classic
 PPARα target gene (peroxisome-proliferator inducible), consistent with its being one of
 the four "classic" inducible peroxisomal β-oxidation enzymes, though that regulatory

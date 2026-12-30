@@ -45,9 +45,7 @@ role in N-terminal protein acetylation (see over-annotation note below).
   interaction with YWHAZ considerably increases affinity for arylalkylamines and
   acetyl-CoA and protects the enzyme from dephosphorylation and proteasomal
   degradation." [file:human/AANAT/AANAT-uniprot.txt] (By similarity, ECO:0000250)
-- 14-3-3 binding switch established by Ganguly et al. 2001 [PMID:11427721,
-  abstract: "Results presented here describe a regulatory/binding sequence in AANAT
-  that encodes a cAMP-operated binding switch"]; also cited in UniProt RN[5] for
+- 14-3-3 binding switch established by Ganguly et al. 2001 [source: PMID:11427721 "Results presented here describe a regulatory/binding sequence in AANAT that encodes a cAMP-operated binding switch"] (abstract); also cited in UniProt RN[5] for
   MUTAGEN Thr-31 T->A: "Loss of activation by cAMP."
 
 ## cAMP activation of intracellular AANAT (PMID:11313340)

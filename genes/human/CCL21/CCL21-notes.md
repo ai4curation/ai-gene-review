@@ -18,40 +18,26 @@ P84444 experimental annotations in QuickGO (PMID:12200351, 15845453, 12609829, 2
 ## Ligand and receptor
 
 - Cloned as SLC, a highly basic CC chemokine with a unique C-terminal extension
-  [PMID:9235955 "has a unique carboxyl-terminal extension of about 30 amino acids which contains two
-  extra cysteine residues"]; lymphocyte-specific chemoattractant [PMID:9235955 "this novel chemokine
-  was not chemotactic for monocytes or neutrophils, suggesting that it is specific for lymphocytes"].
-  Independently cloned as Exodus-2 [PMID:9300671 "It selectively stimulated the chemotaxis of
-  T-lymphocytes and was preferentially expressed in lymph node tissue"].
-- High-affinity functional CCR7 ligand [PMID:9507024 "SLC is a high affinity functional ligand for
-  chemokine receptor 7 (CCR7)"]; shares CCR7 with CCL19 [PMID:9507024 "SLC and ELC were essentially
-  equivalent in terms of cross desensitization in calcium mobilization via CCR7"].
-- Human CCL21 is not a CXCR3 ligand (mouse Ccl21 is) [PMID:10201891 "human CC chemokine 6Ckine is not a
-  ligand for the human or mouse CXC chemokine receptor CXCR3"].
+  [source: PMID:9235955 "has a unique carboxyl-terminal extension of about 30 amino acids which contains two extra cysteine residues"]; lymphocyte-specific chemoattractant [source: PMID:9235955 "this novel chemokine was not chemotactic for monocytes or neutrophils, suggesting that it is specific for lymphocytes"].
+  Independently cloned as Exodus-2 [source: PMID:9300671 "It selectively stimulated the chemotaxis of T-lymphocytes and was preferentially expressed in lymph node tissue"].
+- High-affinity functional CCR7 ligand [source: PMID:9507024 "SLC is a high affinity functional ligand for chemokine receptor 7 (CCR7)"]; shares CCR7 with CCL19 [source: PMID:9507024 "SLC and ELC were essentially equivalent in terms of cross desensitization in calcium mobilization via CCR7"].
+- Human CCL21 is not a CXCR3 ligand (mouse Ccl21 is) [source: PMID:10201891 "human CC chemokine 6Ckine is not a ligand for the human or mouse CXC chemokine receptor CXCR3"].
 - Expressed in HEV, T zones and lymphatic endothelium; attracts naive T cells and triggers
-  beta2-integrin firm adhesion [PMID:9419363 "SLC induces firm adhesion of naive T lymphocytes via beta2
-  integrin binding to the counter receptor, intercellular adhesion molecule-1"].
+  beta2-integrin firm adhesion [source: PMID:9419363 "SLC induces firm adhesion of naive T lymphocytes via beta2 integrin binding to the counter receptor, intercellular adhesion molecule-1"].
 - Biased agonism relative to CCL19: equal G protein activation, little desensitization or
-  beta-arrestin recruitment [PMID:15054093 "only activation by CCL19, not CCL21, promotes robust
-  desensitization of endogenous CCR7"].
-- NMR structure: monomer; CCR7 N-terminus binds the chemokine domain [PMID:22221265 "Chemical shift
-  mapping indicates that the CCR7 N-terminus binds to the N-loop and third β-strand of CCL21's chemokine
-  domain"].
-- Atypical receptor ACKR4 (CCX-CKR) binds and scavenges CCL21 [PMID:23341447 "recruitment of β-arrestins
-  to CCX-CKR in response to CCL19, CCL21, and CCL25"].
+  beta-arrestin recruitment [source: PMID:15054093 "only activation by CCL19, not CCL21, promotes robust desensitization of endogenous CCR7"].
+- NMR structure: monomer; CCR7 N-terminus binds the chemokine domain [source: PMID:22221265 "Chemical shift mapping indicates that the CCR7 N-terminus binds to the N-loop and third β-strand of CCL21's chemokine domain"].
+- Atypical receptor ACKR4 (CCX-CKR) binds and scavenges CCL21 [source: PMID:23341447 "recruitment of β-arrestins to CCX-CKR in response to CCL19, CCL21, and CCL25"].
 
 ## Glycosaminoglycan binding (C-terminal tail)
 
-- Human CCL21 binds heparin through its C-terminal extension [PMID:27338641 "Deletion of this extended
-  C-terminus reduces CCL21's affinity for heparin"]; CCL21 binds a sulfated heparin hexasaccharide
-  strongly where CCL19 does not [PMID:18030990 "CCL21) strongly bind to a hexasaccharide containing the
-  GlcNSO3(6-OSO3)-IdoA(2-OSO3) repeating unit, CCL19 does not bind"].
+- Human CCL21 binds heparin through its C-terminal extension [source: PMID:27338641 "Deletion of this extended C-terminus reduces CCL21's affinity for heparin"]; CCL21 binds a sulfated heparin hexasaccharide
+  strongly where CCL19 does not [source: PMID:18030990 "CCL21) strongly bind to a hexasaccharide containing the GlcNSO3(6-OSO3)-IdoA(2-OSO3) repeating unit, CCL19 does not bind"].
 - In mouse skin, interstitial CCL21 is immobilised on heparan sulfate and forms haptotactic gradients
-  guiding DCs to lymphatics [PMID:23329049 "Interstitial CCL21 is immobilized to heparan sulfates"];
+  guiding DCs to lymphatics [source: PMID:23329049 "Interstitial CCL21 is immobilized to heparan sulfates"];
   lymphatic endothelial heparan sulfate is, however, dispensable for gradient shape (PMID:33717158),
   so the in vivo anchor is not settled.
-- Plasmin cleaves the tail, releasing soluble CCL21 [PMID:27301418 "plasmin cleaves surface-bound
-  CCL21 to release the C-terminal peptide responsible for CCL21 binding to glycosaminoglycans"].
+- Plasmin cleaves the tail, releasing soluble CCL21 [source: PMID:27301418 "plasmin cleaves surface-bound CCL21 to release the C-terminal peptide responsible for CCL21 binding to glycosaminoglycans"].
 - Decision: NEW heparin binding (GO:0008201, IDA PMID:27338641) as a core-adjacent molecular function;
   heparan sulfate binding (GO:1904399) is the physiologically relevant term but human data are with
   heparin; mouse in vivo data are not on this gene product.

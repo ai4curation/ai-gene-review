@@ -16,8 +16,7 @@ Sources checked (2026-11-04):
 ## Key findings
 
 - Cloned type I IL-1 receptor: single-pass integral membrane protein, three extracellular Ig-like
-  domains binding IL-1, large cytoplasmic region [PMID:2530587 "Both are integral membrane proteins
-  possessing a single membrane-spanning segment."].
+  domains binding IL-1, large cytoplasmic region [source: PMID:2530587 "Both are integral membrane proteins possessing a single membrane-spanning segment."].
 - Binds both agonists; pro-IL-1alpha binds without processing, pro-IL-1beta does not
   [PMID:2950091].
 - With IL1RAP forms the signalling complex; TIR domains recruit MYD88, IRAK, TOLLIP (UniProt

@@ -9,7 +9,7 @@
 - Reversibly catalyzes transfer of the high-energy phosphoryl between ATP and creatine:
   creatine + ATP = N-phosphocreatine + ADP + H(+) (Rhea:RHEA:17157, EC 2.7.3.2).
 - UniProt FUNCTION: "Reversibly catalyzes the transfer of phosphate between ATP and various phosphogens (e.g. creatine phosphate) (PubMed:8186255). Creatine kinase isoenzymes play a central role in energy transduction in tissues with large, fluctuating energy demands, such as skeletal muscle, heart, brain and spermatozoa."
-- Catalytic residues established by site-directed mutagenesis: Cys-283 and Arg-292 essential for catalysis [PMID:8186255 "The results showed residues Cys-283 and Arg-292 are essential for enzyme catalysis"]; Cys283->Ser/Tyr abolishes activity without affecting dimerization; Asp340->Glu had no effect. This paper grounds GO:0004111 (creatine kinase activity, IDA) and GO:0046314 (phosphocreatine biosynthetic process, IDA).
+- Catalytic residues established by site-directed mutagenesis: Cys-283 and Arg-292 essential for catalysis [source: PMID:8186255 "The results showed residues Cys-283 and Arg-292 are essential for enzyme catalysis"]; Cys283->Ser/Tyr abolishes activity without affecting dimerization; Asp340->Glu had no effect. This paper grounds GO:0004111 (creatine kinase activity, IDA) and GO:0046314 (phosphocreatine biosynthetic process, IDA).
 - Crystal structure of human B-CK with ADP-Mg2+-NO3--creatine transition-state analogue, 2.0 Å (PMID:18977227; PDB 3B6R, 3DRB, 3DRE), confirms active site and dimer.
 
 ## Dimer composition / subunit
@@ -28,9 +28,9 @@
 - Brain: cytosolic B-CK is the dominant cytosolic CK isoform; PCr/CK system supports neuronal/astrocytic energy metabolism.
 
 ## Known interactions / moonlighting roles (most are GO:0005515 protein binding, IPI)
-- SLC12A6 / KCC3 (K-Cl cotransporter 3): CK-B binds the C-terminal domain of KCC3; the interaction (and CK-B kinase activity) is required for KCC3 cotransport activity [PMID:18566107 "the C-terminal domain (CTD) of KCC3... directly interacts with brain-specific creatine kinase (CK-B), an ATP-generating enzyme... CK-B's inhibition by DNFB results in reduction of activity of KCC3"]. CK-B is also a partner of the neuronal KCC2 (PMID:16336223, not in GOA). This is the "ATP-regenerating enzyme coupled to a membrane ATP-consuming transporter" microcompartment paradigm. UniProt records plasma-membrane localization (EXP, PMID:18566107) and the SLC12A6 interaction.
+- SLC12A6 / KCC3 (K-Cl cotransporter 3): CK-B binds the C-terminal domain of KCC3; the interaction (and CK-B kinase activity) is required for KCC3 cotransport activity [source: PMID:18566107 "the C-terminal domain (CTD) of KCC3... directly interacts with brain-specific creatine kinase (CK-B), an ATP-generating enzyme... CK-B's inhibition by DNFB results in reduction of activity of KCC3"]. CK-B is also a partner of the neuronal KCC2 (PMID:16336223, not in GOA). This is the "ATP-regenerating enzyme coupled to a membrane ATP-consuming transporter" microcompartment paradigm. UniProt records plasma-membrane localization (EXP, PMID:18566107) and the SLC12A6 interaction.
 - ASB9 (Q96DX5): substrate-recognition subunit of an ECS(ASB9)/Cullin-RING E3 ligase; CKB is ubiquitinated by ECS(ASB9), leading to proteasomal degradation [UniProt PTM, PMID:33268465]. EM structure of CKB in complex with ASB9-ELOB-ELOC (PMID:32513959, PDB 6V9H). Many IntAct "protein binding" rows (Q96DX5) and the GO:0031625 "ubiquitin protein ligase binding" (IPI, PMID:19725078, with O60260 = Parkin) reflect this E3-ligase/degradation axis. CUL3 (Q13618), CUL5 also recorded.
-- HCV NS4A: CKB interacts with hepatitis C virus NS4A and is recruited to the viral replication complex, upregulating NS3-4A helicase/replicase activity — a host-factor/moonlighting role [PMID:19264780 "CKB interacts with HCV NS4A protein and forms a complex with NS3-4A... important for efficient replication of the viral genome"]. (Q03463 xeno interaction.)
+- HCV NS4A: CKB interacts with hepatitis C virus NS4A and is recruited to the viral replication complex, upregulating NS3-4A helicase/replicase activity — a host-factor/moonlighting role [source: PMID:19264780 "CKB interacts with HCV NS4A protein and forms a complex with NS3-4A... important for efficient replication of the viral genome"]. (Q03463 xeno interaction.)
 - TCF4 (P15884), various high-throughput interactome maps (PMID:16189514, 19060904, 25416956, 28514442, 32296183, 33961781, 35271311, 37207277, 40205054) — generic Y2H/AP-MS "protein binding" hits, low individual functional informativeness.
 
 ## PTMs
@@ -64,8 +64,7 @@ ISS GO_REF:0000024 is_active_in (all from mouse Q04447). No sub-compartment rows
   Ckb-null cells and restored by CKB-WT but not the iMTS-L deletion ("Notably, creatine
   kinase activity was re-established in Ckb−/− adipocyte mitochondria following CKBWT, but
   not CKBΔiMTS-L, expression"). CANX degradation rules out MAM contamination.
-- UniProt [file:human/CKB/CKB-uniprot.txt "Localizes to the mitochondria of thermogenic fat
-  cells via the internal MTS-like signal (iMTS-L) region."] (ECO:0000250 from Q04447).
+- UniProt [source: file:human/CKB/CKB-uniprot.txt "Localizes to the mitochondria of thermogenic fat cells via the internal MTS-like signal (iMTS-L) region."] (ECO:0000250 from Q04447).
 - Outcome: all three rows MARK_AS_OVER_ANNOTATED -> KEEP_AS_NON_CORE (ADO precedent: a
   tissue-restricted, well-evidenced minor pool of a mainly cytosolic protein). Added
   PMID:33597756 to references.

@@ -46,14 +46,12 @@ Domain architecture (`UniProtKB:P54252`, canonical displayed isoform 2 `P54252-2
 ## Molecular function — DUB activity and linkage specificity
 
 - Ataxin-3 is an active DUB: Josephin-domain proteins from many species are
-  active de-ubiquitinating enzymes [PMID:17696782 "Josephin domain-containing
-  proteins from a variety of species are active de-ubiquitination enzymes"].
+  active de-ubiquitinating enzymes "Josephin domain-containing proteins from a variety of species are active de-ubiquitination enzymes" (PMID:17696782).
 - It is a **chain-trimming / editing DUB**, not a broad rescue DUB: it binds
   long polyubiquitin chains and trims them, with weak/no activity on chains of
   4 or fewer ubiquitins (UniProt FUNCTION, from PMID:17696782).
 - **Linkage specificity**: cleaves both **K48-linked** and **K63-linked**
-  chains; VCP/p97 stimulates activity [PMID:22970133 "Valosin-containing
-  protein (VCP/p97) is an activator of wild-type ataxin-3"]. This paper is the
+  chains; VCP/p97 stimulates activity "Valosin-containing protein (VCP/p97) is an activator of wild-type ataxin-3" (PMID:22970133). This paper is the
   IDA source for the K48-linked (GO:1990380) and K63-linked (GO:0061578)
   deubiquitinase-activity terms and their process terms (GO:0070536,
   GO:0071108).
@@ -64,23 +62,20 @@ Domain architecture (`UniProtKB:P54252`, canonical displayed isoform 2 `P54252-2
 
 1. **ERAD / retrotranslocation (endoplasmic-reticulum-associated degradation)**
    Ataxin-3 is a p97/VCP-associated DUB that regulates retrotranslocation of
-   ERAD substrates [PMID:17000876 "Regulation of retrotranslocation by
-   p97-associated deubiquitinating enzyme ataxin-3"]. A later study shows it
+   ERAD substrates "Regulation of retrotranslocation by p97-associated deubiquitinating enzyme ataxin-3" (PMID:17000876). A later study shows it
    negatively regulates retro-translocation of *nonubiquitinated* substrates
    [PMID:24068323]. Supports GO:1904294 (positive regulation of ERAD pathway,
    IMP PMID:17000876) and ER-membrane colocalization (GO:0005789).
 
 2. **Protein quality control / proteasomal degradation**
    Interacts with STUB1/CHIP and the proteasome shuttle factors RAD23A/RAD23B
-   (HHR23A/B) [PMID:10915768 "Ataxin-3 ... interacts with the two human
-   homologs of yeast DNA repair protein RAD23, HHR23A and HHR23B"]. Restricts
+   (HHR23A/B) [source: PMID:10915768 "Ataxin-3 ... interacts with the two human homologs of yeast DNA repair protein RAD23, HHR23A and HHR23B"]. Restricts
    ubiquitin-chain length on CHIP substrates. Supports GO:0006515, GO:0043161.
 
 3. **mTORC1 signaling (amino-acid starvation)**
    Lysosome-localized ataxin-3 deubiquitinates RHEB; amino acids block this
    activity, so RHEB stays polyubiquitinated and mTORC1 is activated
-   [PMID:33157014 "Amino Acids Enhance Polyubiquitination of Rheb and Its
-   Binding to mTORC1 by Blocking Lysosomal ATXN3 Deubiquitinase Activity"].
+   "Amino Acids Enhance Polyubiquitination of Rheb and Its Binding to mTORC1 by Blocking Lysosomal ATXN3 Deubiquitinase Activity" (PMID:33157014).
    Supports GO:1904262 (negative regulation of TORC1 signaling),
    GO:0034198 (cellular response to amino acid starvation), and the
    lysosomal-membrane localization (GO:0005765).
@@ -98,8 +93,7 @@ Domain architecture (`UniProtKB:P54252`, canonical displayed isoform 2 `P54252-2
 
 6. **Cytoskeleton regulation**
    Loss of ataxin-3 causes cytoskeletal disorganization and increased cell
-   death [PMID:20637808 "Absence of ataxin-3 leads to cytoskeletal
-   disorganization and increased cell death"]. Source for the four
+   death "Absence of ataxin-3 leads to cytoskeletal disorganization and increased cell death" (PMID:20637808). Source for the four
    cytoskeleton `acts_upstream_of_or_within` IMP terms (GO:0000226,
    GO:0030036, GO:0045104, GO:0010810). These are downstream/pleiotropic
    phenotypes of a knockdown, best kept as non-core.
@@ -107,9 +101,7 @@ Domain architecture (`UniProtKB:P54252`, canonical displayed isoform 2 `P54252-2
 ## Localization
 
 Predominantly cytoplasmic but shuttles to the nucleus and associates with the
-**nuclear matrix** [PMID:9580663 "Ataxin-3 is transported into the nucleus and
-associates with the nuclear matrix"; PMID:9124802 "Machado-Joseph disease gene
-product is a cytoplasmic protein widely expressed in brain"]. Both cytosol
+**nuclear matrix** "Ataxin-3 is transported into the nucleus and associates with the nuclear matrix" (PMID:9580663) "Machado-Joseph disease gene product is a cytoplasmic protein widely expressed in brain" (PMID:9124802). Both cytosol
 (GO:0005829) and nucleus/nucleoplasm (GO:0005634, GO:0005654) are supported.
 Lysosomal membrane (GO:0005765) is supported in the mTORC1 context
 (PMID:33157014). Nuclear inclusion bodies (GO:0042405) are the pathological

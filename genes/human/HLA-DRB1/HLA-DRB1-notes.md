@@ -53,7 +53,7 @@ Neither abstract mentions HLA, MHC, or chromosome 6.
 P01911 is a 266-residue single-pass type I membrane immunoglobulin-superfamily glycoprotein encoded
 in the MHC on 6p21: signal peptide 1–29, extracellular beta-1 and C1-set Ig-like beta-2 domains
 30–227, transmembrane helix 228–248, short cytoplasmic tail 249–266
-[file:human/HLA-DRB1/HLA-DRB1-uniprot.txt "FT   TRANSMEM        228..248"]. It has no coiled-coil
+[source: file:human/HLA-DRB1/HLA-DRB1-uniprot.txt "TRANSMEM 228..248"]. It has no coiled-coil
 rod, no helix initiation or termination motif, and cannot polymerise into a 10 nm filament. Keratin
 17 is a 432-residue cytosolic, non-membrane type I intermediate-filament protein on 17q. Unrelated in
 sequence, fold, topology, compartment and chromosome.
@@ -250,7 +250,7 @@ sufficient for GlyAg binding." [PMID:21502329] In vivo, kifunensine-treated mice
 GlyAg-specific T cells, and transfer of normally glycosylated APCs rescued them.
 
 So **yes, the gene product binds the polysaccharide**, and HLA-DRB1 contributes both half the groove
-and its own N-glycan at Asn-48 [file:human/HLA-DRB1/HLA-DRB1-uniprot.txt "FT   CARBOHYD        48"].
+and its own N-glycan at Asn-48 [source: file:human/HLA-DRB1/HLA-DRB1-uniprot.txt "CARBOHYD 48"].
 Two qualifications shape the grade:
 
 - complex-level: the ligand is read by the assembled dimer *plus* its glycans, not by either chain;

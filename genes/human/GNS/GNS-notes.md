@@ -21,8 +21,7 @@ UniProtKB: P15586 (GNS_HUMAN). HGNC:4422. Gene on chromosome 12. EC=3.1.6.14.
 - **Catalytic properties.** Human liver enzyme is a highly specific **exo-enzyme** for
   glucosamine-6-sulfate / glucose-6-sulfate residues; forms A and B desulfate keratan-
   sulfate- and heparin-derived substrates; no activity toward internal sulfate ester bonds
-  [PMID:3689315, "Both forms A and B are exo-enzymes, since activity towards internal
-  sulphate ester bonds was not observed."].
+  [source: PMID:3689315 "Both forms A and B are exo-enzymes, since activity towards internal sulphate ester bonds was not observed."].
 - **Biological process.** Acts in the stepwise exolytic lysosomal **catabolism of heparan
   sulfate and keratan sulfate** (glycosaminoglycan catabolism). PMID:1463457:
   "Glucosamine-6-sulphatase is an exo-hydrolase required for the lysosomal degradation of

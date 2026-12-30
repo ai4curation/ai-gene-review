@@ -10,15 +10,15 @@ second batch of gene reviews for the `complement_activation` module.
 C4BPA is the alpha chain of C4b-binding protein, the fluid-phase regulator of the classical and
 lectin pathways. Six or seven alpha chains with usually one beta chain form a spider-like
 molecule whose tentacles each end in a C4b site
-[file:human/C4BPA/C4BPA-uniprot.txt "The central body of the alpha chain homomer supports tentacles, each with the binding site for C4b at the end."].
+[source: file:human/C4BPA/C4BPA-uniprot.txt "The central body of the alpha chain homomer supports tentacles, each with the binding site for C4b at the end."].
 It works two ways at once
-[file:human/C4BPA/C4BPA-uniprot.txt "It binds as a cofactor to C3b/C4b inactivator (C3bINA), which then hydrolyzes the complement fragment C4b. It also accelerates the degradation of the C4bC2a complex (C3 convertase) by dissociating the complement fragment C2a. Alpha chain binds C4b."],
+[source: file:human/C4BPA/C4BPA-uniprot.txt "It binds as a cofactor to C3b/C4b inactivator (C3bINA), which then hydrolyzes the complement fragment C4b. It also accelerates the degradation of the C4bC2a complex (C3 convertase) by dissociating the complement fragment C2a. Alpha chain binds C4b."],
 and both halves are shown directly on a bacterial surface
-[PMID:22333221 "S. aureus-bound C4BP functions as a cofactor for factor I-mediated C4b cleavage to iC4b and C4d."]
-[PMID:22333221 "In the absence of factor I, C4BP decreases classical pathway-mediated deposition of C3b on the S. aureus surface by inhibiting the classical pathway C3-convertase."].
+[source: PMID:22333221 "S. aureus-bound C4BP functions as a cofactor for factor I-mediated C4b cleavage to iC4b and C4d."]
+[source: PMID:22333221 "In the absence of factor I, C4BP decreases classical pathway-mediated deposition of C3b on the S. aureus surface by inhibiting the classical pathway C3-convertase."].
 Pathogens exploit it
-[PMID:22333221 "Clinical S. aureus strains rapidly bind significant amounts of the complement regulator C4BP from serum."]
-[PMID:16330538 "Human C4b-binding protein (C4BP) protects host tissue, and those pathogens able to hijack this plasma glycoprotein, from complement-mediated destruction."].
+[source: PMID:22333221 "Clinical S. aureus strains rapidly bind significant amounts of the complement regulator C4BP from serum."]
+[source: PMID:16330538 "Human C4b-binding protein (C4BP) protects host tissue, and those pathogens able to hijack this plasma glycoprotein, from complement-mediated destruction."].
 
 ## Decisions worth flagging
 

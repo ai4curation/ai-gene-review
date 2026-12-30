@@ -35,10 +35,7 @@ ontology/PubMed lookups.
   BMPR2"; "Upon ligand binding, these receptors phosphorylate intracellular signaling mediators
   SMAD2 and SMAD3, which form a complex with SMAD4, translocate to the nucleus, and regulate
   gene expression"].
-- Recombinant activin B is bioactive: [PMID:2575216 "Purified activin B was shown to elicit FSH
-  release in an in vitro pituitary assay and trigger the accumulation of hemoglobin in K562
-  cells. The potency of activin B in both of these assays (ED50 approximately 2 ng/ml) was
-  indistinguishable from that observed for activin A."].
+- Recombinant activin B is bioactive: [source: PMID:2575216 "Purified activin B was shown to elicit FSH release in an in vitro pituitary assay and trigger the accumulation of hemoglobin in K562 cells. The potency of activin B in both of these assays (ED50 approximately 2 ng/ml) was indistinguishable from that observed for activin A."].
 - Chosen core MF per project decision 4: **GO:0005125 cytokine activity** (mirrors TGFB1).
   Cytokine activity and hormone activity (GO:0005179) are both children of GO:0048018 receptor
   ligand activity (confirmed via OLS); hormone activity is a genuine but secondary facet
@@ -49,9 +46,7 @@ ontology/PubMed lookups.
 
 ## Physiology (downstream, non-core)
 - Classic reproductive feedback: activin B stimulates FSH secretion; inhibin B (alpha:beta-B)
-  suppresses it. [PMID:3122219 "the dimer formed by either two beta A-subunits or two distinct
-  beta A- and two beta B-subunits (homoactivin-A and activin, respectively) possess
-  FSH-stimulating activity"] and [UniProt "Inhibin B ... inhibiting the secretion of
+  suppresses it. [source: PMID:3122219 "the dimer formed by either two beta A-subunits or two distinct beta A- and two beta B-subunits (homoactivin-A and activin, respectively) possess FSH-stimulating activity"] and [UniProt "Inhibin B ... inhibiting the secretion of
   follicle-stimulating hormone (FSH) from the anterior pituitary gland"]. Both the positive
   (GO:0046881, self) and negative (GO:0046882, with INHA) FSH-secretion GOA rows are consistent
   with this.
@@ -66,17 +61,14 @@ ontology/PubMed lookups.
   betaglycan-binding row were ever added. TGFBR3/betaglycan is the inhibin co-receptor; TGFBR3
   lacks a signalling domain (cf. TGFB1 review), so it is a non-signalling co-receptor.
 - Antagonism by extracellular binding proteins: activin B is bound and neutralised by
-  follistatin (FST) and follistatin-like 3 (FSTL3) [PMID:12697670 "Activin B bound to both FS
-  and FSTL-3 at a potency approximately 10-fold lower than that of activin A"]. These are
+  follistatin (FST) and follistatin-like 3 (FSTL3) [source: PMID:12697670 "Activin B bound to both FS and FSTL-3 at a potency approximately 10-fold lower than that of activin A"]. These are
   secreted antagonists, not receptors (the GO:0005515 FST/FSTL3 IPI rows are bare protein
   binding -> REMOVE per the protein-binding policy; the interaction is recorded in reason and
   in UniProt SUBUNIT).
 - Inflammation / wound repair: activin B induced by inflammatory stimuli; role in repair
   [PMID:10320815 review; IEP GO:0009611 response to wounding].
 - Metabolic context: INHBB is highly expressed in human adipocytes, down-regulated by weight
-  loss, correlated with metabolic risk factors [PMID:16650820 "INHBB expression was high in
-  human adipocytes, reduced by weight loss and adipose tissue INHBB mRNA levels correlated to
-  metabolic risk factors"]. Supports the fat-cell / insulin / leptin "cellular response"
+  loss, correlated with metabolic risk factors [source: PMID:16650820 "INHBB expression was high in human adipocytes, reduced by weight loss and adipose tissue INHBB mRNA levels correlated to metabolic risk factors"]. Supports the fat-cell / insulin / leptin "cellular response"
   context rows (all non-core, mostly IEA from rodent orthologs).
 - Activins A/AB/B suppress hepatocyte growth factor synthesis in lung fibroblasts
   [PMID:12419948 IDA GO:0032686; downstream target-cell output, non-core].

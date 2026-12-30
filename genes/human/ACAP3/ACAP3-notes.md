@@ -41,11 +41,11 @@ cells. None of them is cited by UniProt, and none of them has been curated into 
 
 **Mouse, molecular function and neurite outgrowth** — Miura et al. 2016:
 
-- [PMID:27330119 "Ectopically expressed ACAP3 in HEK (human embryonic kidney)-293T cells showed the GAP activity specific to Arf6."]
-- [PMID:27330119 "In primary cultured mouse hippocampal neurons, knockdown of ACAP3 abrogated neurite outgrowth, which was rescued by ectopically expressed wild-type ACAP3, but not by its GAP activity-deficient mutant."]
-- [PMID:27330119 "the level of GTP-bound Arf6 was significantly increased by knockdown of ACAP3 in hippocampal neurons"]
-- [PMID:27330119 "These results demonstrate that ACAP3 positively regulates neurite outgrowth through its GAP activity specific to Arf6."]
-- [PMID:27330119 "Thus cycling between active and inactive forms of Arf6, which is precisely regulated by ACAP3 in concert with a guanine-nucleotide-exchange factor(s), seems to be required for neurite outgrowth of hippocampal neurons."]
+- [source: PMID:27330119 "Ectopically expressed ACAP3 in HEK (human embryonic kidney)-293T cells showed the GAP activity specific to Arf6."]
+- [source: PMID:27330119 "In primary cultured mouse hippocampal neurons, knockdown of ACAP3 abrogated neurite outgrowth, which was rescued by ectopically expressed wild-type ACAP3, but not by its GAP activity-deficient mutant."]
+- [source: PMID:27330119 "the level of GTP-bound Arf6 was significantly increased by knockdown of ACAP3 in hippocampal neurons"]
+- [source: PMID:27330119 "These results demonstrate that ACAP3 positively regulates neurite outgrowth through its GAP activity specific to Arf6."]
+- [source: PMID:27330119 "Thus cycling between active and inactive forms of Arf6, which is precisely regulated by ACAP3 in concert with a guanine-nucleotide-exchange factor(s), seems to be required for neurite outgrowth of hippocampal neurons."]
 
 The last point matters for interpretation: the requirement is for Arf6 *cycling*, not for
 Arf6 being kept off. A GTP-locked and a GDP-locked Arf6 both failed to rescue; only a
@@ -54,17 +54,17 @@ regulator of Arf6" would be a misreading.
 
 **Mouse, in vivo requirement** — Miura & Kanaho 2017:
 
-- [PMID:28919417 "Knockdown of ACAP3 in the developing cortical neurons of mice in utero significantly abrogated neuronal migration in the cortical layer, which was restored by ectopic expression of wild type of ACAP3, but not by its GAP-inactive mutant."]
-- [PMID:28919417 "Furthermore, morphological changes of neurons during migration in the cortical layer were impeded in ACAP3-knocked-down cortical neurons."]
-- [PMID:28919417 "These results provide evidence that ACAP3 plays a crucial role in migration of cortical neurons by regulating their morphological change during development of cerebral cortex."]
+- [source: PMID:28919417 "Knockdown of ACAP3 in the developing cortical neurons of mice in utero significantly abrogated neuronal migration in the cortical layer, which was restored by ectopic expression of wild type of ACAP3, but not by its GAP-inactive mutant."]
+- [source: PMID:28919417 "Furthermore, morphological changes of neurons during migration in the cortical layer were impeded in ACAP3-knocked-down cortical neurons."]
+- [source: PMID:28919417 "These results provide evidence that ACAP3 plays a crucial role in migration of cortical neurons by regulating their morphological change during development of cerebral cortex."]
 
 Both mouse studies are knockdown + rescue with a GAP-dead mutant, i.e. the phenotype is
 attributed to the catalytic activity, not to scaffolding.
 
 **Human, receptor trafficking and tumour suppression** — lung adenocarcinoma, 2026:
 
-- [PMID:41520057 "Mechanically, ACAP3 inhibits epidermal growth factor receptor (EGFR) signalling via impairing EGFR recycling and accelerating lysosome-mediated EGFR degradation in a GTPase-activating protein (GAP) activity-dependent manner."]
-- [PMID:41520057 "ACAP3 significantly suppresses the proliferation of LUAD cells in vitro and in vivo."]
+- [source: PMID:41520057 "Mechanically, ACAP3 inhibits epidermal growth factor receptor (EGFR) signalling via impairing EGFR recycling and accelerating lysosome-mediated EGFR degradation in a GTPase-activating protein (GAP) activity-dependent manner."]
+- [source: PMID:41520057 "ACAP3 significantly suppresses the proliferation of LUAD cells in vitro and in vivo."]
 
 This is the only mechanistic result obtained on the human protein, and it is again
 GAP-activity-dependent. It puts ACAP3 on the endosomal receptor-sorting side of Arf6
@@ -72,8 +72,8 @@ biology, which is where its paralogs ACAP1/ACAP2 act.
 
 **Human, papillary thyroid carcinoma** — 2024:
 
-- [PMID:39098591 "ACAP3 level was downregulated in PTC tissues and cells."]
-- [PMID:39098591 "ACAP3 overexpression (oe-ACAP3) suppressed viability, proliferation, migration and invasion of PTC cells, facilitated apoptosis"]
+- [source: PMID:39098591 "ACAP3 level was downregulated in PTC tissues and cells."]
+- [source: PMID:39098591 "ACAP3 overexpression (oe-ACAP3) suppressed viability, proliferation, migration and invasion of PTC cells, facilitated apoptosis"]
 
 This one is overexpression/knockdown in cell lines with downstream Western-blot readouts
 (p-AKT, p-p53, Bcl-2/Bax, E-/N-cadherin). It supports a growth-suppressive phenotype but
@@ -85,16 +85,16 @@ to annotate.
 ACAP3's paralogs were characterised by the Randazzo lab. This is *family* context, not
 ACAP3 data, and is kept out of ACAP3's core functions:
 
-- [PMID:11062263 "In vitro, ACAP1 and ACAP2 preferred Arf6 as a substrate, rather than Arf1 and Arf5, more so than did ASAP1."]
-- [PMID:11062263 "All contain phosphoinositide-dependent GAP activity."]
-- [PMID:11062263 "ACAP1 and ACAP2 were recruited to peripheral, tubular membranes, where activation of Arf6 occurs to allow membrane recycling back to the plasma membrane."]
-- [PMID:11062263 "The GTP-binding protein ADP-ribosylation factor 6 (Arf6) regulates endosomal membrane trafficking and the actin cytoskeleton in the cell periphery."]
+- [source: PMID:11062263 "In vitro, ACAP1 and ACAP2 preferred Arf6 as a substrate, rather than Arf1 and Arf5, more so than did ASAP1."]
+- [source: PMID:11062263 "All contain phosphoinositide-dependent GAP activity."]
+- [source: PMID:11062263 "ACAP1 and ACAP2 were recruited to peripheral, tubular membranes, where activation of Arf6 occurs to allow membrane recycling back to the plasma membrane."]
+- [source: PMID:11062263 "The GTP-binding protein ADP-ribosylation factor 6 (Arf6) regulates endosomal membrane trafficking and the actin cytoskeleton in the cell periphery."]
 
 The ACAP BAR–PH module has been worked out structurally on ACAP1: it is a dimeric,
 membrane-deforming unit that assembles into a lattice on tubulated membrane.
 
-- [PMID:25284369 "The BAR (Bin-Amphiphysin-Rvs) domain undergoes dimerization to produce a curved protein structure, which superimposes onto membrane through electrostatic interactions to sense and impart membrane curvature."]
-- [PMID:31291238 "Simulation studies then revealed how ACAP1, which dimerizes into a symmetrical structure in solution, is recruited asymmetrically to the membrane through dynamic behavior."]
+- [source: PMID:25284369 "The BAR (Bin-Amphiphysin-Rvs) domain undergoes dimerization to produce a curved protein structure, which superimposes onto membrane through electrostatic interactions to sense and impart membrane curvature."]
+- [source: PMID:31291238 "Simulation studies then revealed how ACAP1, which dimerizes into a symmetrical structure in solution, is recruited asymmetrically to the membrane through dynamic behavior."]
 
 That dimeric BAR–PH module is the natural structural explanation for the one curated
 ACAP3 interaction being ACAP2 (see §5).
@@ -226,8 +226,7 @@ as an ONTOLOGY knowledge gap.
   orthology. Coded ISM rather than an experimental code because the basis is the PROSITE
   ARFGAP profile call (PS50115 / ProRule PRU00288), not a metal-binding measurement on ACAP3;
   the family-level mutational evidence that the motif is functionally required is
-  [PMID:8533093 "The GAP function required an intact zinc finger and additional
-  amino-terminal residues."]. Deliberately left out of `core_functions`: zinc coordination
+  [source: PMID:8533093 "The GAP function required an intact zinc finger and additional amino-terminal residues."]. Deliberately left out of `core_functions`: zinc coordination
   here is a structural requirement of the ArfGAP fold, not a distinct activity of ACAP3.
 - `GO:0030426 growth cone`. On the UniProt entry as
   "DR   GO; GO:0030426; C:growth cone; IEA:Ensembl." and on mouse Acap3 at MGI, but absent

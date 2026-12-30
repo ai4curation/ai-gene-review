@@ -28,9 +28,7 @@ ACTN2 forms an antiparallel dimer with actin-binding domains at its ends, a rod 
 spectrin repeats, and a C-terminal calmodulin-like region. Its principal muscle
 function is structural: crosslinking actin and linking the actin/titin system at
 the Z-disc. The human protein structure and associated biochemical experiments
-support this model directly [PMID:25433700, *The structure and regulation of human
-muscle α-actinin*; "a complete high-resolution structure of the
-200 kDa α-actinin-2 dimer from striated muscle"].
+support this model directly [source: PMID:25433700 "a complete high-resolution structure of the 200 kDa α-actinin-2 dimer from striated muscle"] (*The structure and regulation of human muscle α-actinin*).
 
 The EF-hand-like domains are not sufficient evidence that ACTN2 binds calcium.
 Muscle α-actinin-2 is calcium-insensitive; the original human cloning study

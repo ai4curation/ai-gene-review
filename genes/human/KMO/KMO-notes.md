@@ -10,25 +10,25 @@ KMO is **kynurenine 3-monooxygenase** (a.k.a. kynurenine 3-hydroxylase, K3H), an
 **L-kynurenine to 3-hydroxy-L-kynurenine** using O2 and NADPH.
 
 - Catalytic activity / cofactor / EC, from UniProt:
-  [file:human/KMO/KMO-uniprot.txt "Reaction=L-kynurenine + NADPH + O2 + H(+) = 3-hydroxy-L-kynurenine + NADP(+) + H2O"],
-  [file:human/KMO/KMO-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692"],
-  [file:human/KMO/KMO-uniprot.txt "EC=1.14.13.9"].
+  [source: file:human/KMO/KMO-uniprot.txt "Reaction=L-kynurenine + NADPH + O2 + H(+) = 3-hydroxy-L-kynurenine + NADP(+) + H2O"],
+  [source: file:human/KMO/KMO-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692"],
+  [source: file:human/KMO/KMO-uniprot.txt "EC=1.14.13.9"].
 - Enzyme class described in the original cloning paper:
-  [PMID:9237672 "Kynurenine 3-monooxygenase, an NADPH-dependent flavin monooxygenase, catalyses the hydroxylation of L-kynurenine to L-3-hydroxykynurenine"].
+  [source: PMID:9237672 "Kynurenine 3-monooxygenase, an NADPH-dependent flavin monooxygenase, catalyses the hydroxylation of L-kynurenine to L-3-hydroxykynurenine"].
 - One non-covalently bound FAD per enzyme molecule:
-  [PMID:10672018 "to contain one molecule of non-covalently bound FAD per molecule of enzyme"].
+  [source: PMID:10672018 "to contain one molecule of non-covalently bound FAD per molecule of enzyme"].
 - FAD-dependence and OMM location stated explicitly in the structure paper:
-  [PMID:23575632 "KMO is a flavin adenine dinucleotide (FAD)-dependent monooxygenase and is located in the outer mitochondrial membrane where it converts l-kynurenine to 3-hydroxykynurenine"].
+  [source: PMID:23575632 "KMO is a flavin adenine dinucleotide (FAD)-dependent monooxygenase and is located in the outer mitochondrial membrane where it converts l-kynurenine to 3-hydroxykynurenine"].
 
 ## Subcellular location
 
 Outer mitochondrial membrane, multi-pass membrane protein.
-- [file:human/KMO/KMO-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion outer membrane"] and
-  [file:human/KMO/KMO-uniprot.txt "Multi-pass membrane protein"].
-- Rat-liver-mitochondria basis stated by Reactome: [reactome:R-HSA-71200 "The localization of KMO to the outer mitochondrial membrane is inferred from studies of the enzyme in rat liver mitochondria (Okamoto et al. 1967)"].
+- [source: file:human/KMO/KMO-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion outer membrane"] and
+  [source: file:human/KMO/KMO-uniprot.txt "Multi-pass membrane protein"].
+- Rat-liver-mitochondria basis stated by Reactome: [source: Reactome:R-HSA-71200 "The localization of KMO to the outer mitochondrial membrane is inferred from studies of the enzyme in rat liver mitochondria (Okamoto et al. 1967)"].
 - Note: the Reactome display text confusingly opens with "Cytosolic kynurenine 3-monooxygenase (KMO)" but its own summary then places the enzyme on the outer mitochondrial membrane; the authoritative UniProt/experimental call is OMM.
 - Transmembrane domains (TM 385-404, 425-445) are required for enzymatic activity:
-  [file:human/KMO/KMO-uniprot.txt "Transmembrane domains are required for enzymatic activity"].
+  [source: file:human/KMO/KMO-uniprot.txt "Transmembrane domains are required for enzymatic activity"].
 - Detected in the high-confidence human mitochondrial proteome (HTP): PMID:34800366
   (large quantitative MS dataset; KMO is one of the catalogued mitochondrial proteins — consistent with, but less specific than, the OMM call).
 
@@ -38,13 +38,13 @@ KMO sits at the committed branch of the kynurenine pathway. Its product 3-hydrox
 feeds toward **quinolinate → NAD+** (de novo NAD+ biosynthesis from tryptophan), while the
 competing branch produces the neuroprotective metabolite **kynurenic acid (KYNA)**.
 
-- UniProt pathway: [file:human/KMO/KMO-uniprot.txt "Cofactor biosynthesis; NAD(+) biosynthesis; quinolinate from"] "L-kynurenine: step 1/3" (UPA00253, UER00328).
+- UniProt pathway: [source: file:human/KMO/KMO-uniprot.txt "Cofactor biosynthesis; NAD(+) biosynthesis; quinolinate from"] "L-kynurenine: step 1/3" (UPA00253, UER00328).
 - "Required for synthesis of quinolinic acid, a neurotoxic NMDA receptor antagonist":
-  [file:human/KMO/KMO-uniprot.txt "Required for"] ... "synthesis of quinolinic acid".
+  [source: file:human/KMO/KMO-uniprot.txt "Required for"] ... "synthesis of quinolinic acid".
 - Kmo-knockout mice: kynurenine backs up, flux is diverted to KYNA; KMO is the "gatekeeper":
-  [PMID:26752518 "KMO is normally the predominant pathway for metabolism of kynurenine"],
-  [PMID:26752518 "There is preferential diversion of kynurenine metabolism to kynurenic acid in the Kmonull mice"],
-  [PMID:26752518 "KMO is the key gatekeeper enzyme that determines the metabolic fate of kynurenine"].
+  [source: PMID:26752518 "KMO is normally the predominant pathway for metabolism of kynurenine"],
+  [source: PMID:26752518 "There is preferential diversion of kynurenine metabolism to kynurenic acid in the Kmonull mice"],
+  [source: PMID:26752518 "KMO is the key gatekeeper enzyme that determines the metabolic fate of kynurenine"].
 
 Because loss/inhibition of KMO **raises** KYNA, KMO is NOT itself an enzyme "involved in
 kynurenic acid biosynthesis" — the GOA IEA to GO:0034276 (kynurenic acid biosynthetic
@@ -56,15 +56,15 @@ Under uncoupling (notably in the presence of certain inhibitors or when the subs
 absent/product present), the reduced flavin reacts with O2 to make H2O2 rather than
 hydroxylating substrate — an experimentally documented but non-physiological side reaction,
 not the evolved core function.
-- Uncoupling / peroxide formation: [PMID:10672018 "suggesting an uncoupling effect of"] "3-hydroxykynurenine with peroxide formation".
-- Inhibitor (UPF 648) accelerates H2O2 ~20-fold: [PMID:23575632 "Binding UPF 648 was found to accelerate hydrogen peroxide formation by a factor of ~20-fold compared to reactions in absence of UPF 648"].
+- Uncoupling / peroxide formation: [source: PMID:10672018 "suggesting an uncoupling effect of"] "3-hydroxykynurenine with peroxide formation".
+- Inhibitor (UPF 648) accelerates H2O2 ~20-fold: [source: PMID:23575632 "Binding UPF 648 was found to accelerate hydrogen peroxide formation by a factor of ~20-fold compared to reactions in absence of UPF 648"].
 - The GO:0016174 (NAD(P)H oxidase, H2O2-forming) IDA annotations (PMID:23575632, PMID:29429898)
   capture this real-but-non-core activity → kept as non-core.
 
 ## Structure / mechanism
 
 - FAD/NAD(P)-binding Rossmann fold (Gene3D 3.50.50.60; Pfam PF01494 FAD_binding_3); aromatic-ring
-  hydroxylase family, KMO subfamily [file:human/KMO/KMO-uniprot.txt "Belongs to the aromatic-ring hydroxylase family. KMO"].
+  hydroxylase family, KMO subfamily [source: file:human/KMO/KMO-uniprot.txt "Belongs to the aromatic-ring hydroxylase family. KMO"].
 - PDB 5X68: human KMO 1-374 in complex with FAD; multiple FAD-binding residues and L-kynurenine
   substrate-binding residues annotated (e.g. Arg85/Tyr99 substrate binding; mutation abolishes activity).
 - Active-site mutagenesis (PMID:29208702): R85A/K, Y99A, N363D, Y398A/F abolish KMO activity;
@@ -75,8 +75,8 @@ not the evolved core function.
 Major CNS drug target. KMO inhibition shifts kynurenine flux toward neuroprotective KYNA and
 away from neurotoxic 3-HK/quinolinate; beneficial in Huntington's, Alzheimer's, Parkinson's
 models, cerebral malaria, and acute pancreatitis-associated multi-organ failure.
-- [PMID:23575632 "Inhibition of kynurenine 3-monooxygenase (KMO) ... leads to amelioration of Huntington's-disease-relevant phenotypes in yeast, fruitfly and mouse models, as well as in a mouse model of Alzheimer's disease"].
-- Acute-pancreatitis MODS therapeutic target (GSK180 inhibitor): [PMID:26752518 "kynurenine-3-monooxygenase (KMO), a key enzyme of tryptophan metabolism, is central to the pathogenesis of AP-MODS"].
+- [source: PMID:23575632 "Inhibition of kynurenine 3-monooxygenase (KMO) ... leads to amelioration of Huntington's-disease-relevant phenotypes in yeast, fruitfly and mouse models, as well as in a mouse model of Alzheimer's disease"].
+- Acute-pancreatitis MODS therapeutic target (GSK180 inhibitor): [source: PMID:26752518 "kynurenine-3-monooxygenase (KMO), a key enzyme of tryptophan metabolism, is central to the pathogenesis of AP-MODS"].
 
 ## Annotation-review decisions (summary)
 

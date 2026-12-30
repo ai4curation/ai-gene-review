@@ -31,8 +31,7 @@ The second observation from that pair does stand, and the maintainer agreed with
 (*"However, IEP is a little suspect"*): the direct annotation is coded **IEP** (expression
 pattern), which *understates*
    its own paper. PMID:18634987 is not an expression study: it reports
-   [PMID:18634987, "The AAMP overexpression increases, while both treatment with anti-rAAMP-ab
-   and transfection with siRNA decreases SMC migration."] plus in-vivo antibody blockade
+   [source: PMID:18634987 "The AAMP overexpression increases, while both treatment with anti-rAAMP-ab and transfection with siRNA decreases SMC migration."] plus in-vivo antibody blockade
    reducing neointima formation in apoE−/− mice. That is IMP-grade evidence. Flagged as a
    `suggested_question` for the responsible curator rather than silently re-coded here.
 
@@ -43,15 +42,11 @@ biochemical property (heparin binding). It has **no molecular function connected
 mechanism**, which the modern literature has worked out in some detail:
 
 - **RhoA.** AAMP binds RhoA directly and shields it from degradation
-  [PMID:34901393, "AAMP stabilized RhoA by binding to it and suppressing its SMURF2-mediated
-  ubiquitination and degradation."] — raising the active RhoA pool.
-- **CDC42.** [PMID:33279622, "AAMP interacted with cell division cycle 42 (CDC42) and promoted
-  its activation, resulting in the formation of cellular protrusions."] Affinage adds that this
+  [source: PMID:34901393 "AAMP stabilized RhoA by binding to it and suppressing its SMURF2-mediated ubiquitination and degradation."] — raising the active RhoA pool.
+- **CDC42.** [source: PMID:33279622 "AAMP interacted with cell division cycle 42 (CDC42) and promoted its activation, resulting in the formation of cellular protrusions."] Affinage adds that this
   works by impeding the ARHGAP1–CDC42 interaction.
-- **Pathway context.** [PMID:26350504, "Furthermore, we identified RhoA/Rho kinase signaling as
-  an important factor that contributes to the action of AAMP in regulating endothelial cell
-  migration and angiogenesis."] and, in smooth muscle,
-  [PMID:18634987, "Knockdown of AAMP decreases RhoA activity in the membrane fraction of SMCs."]
+- **Pathway context.** [source: PMID:26350504 "Furthermore, we identified RhoA/Rho kinase signaling as an important factor that contributes to the action of AAMP in regulating endothelial cell migration and angiogenesis."] and, in smooth muscle,
+  [source: PMID:18634987 "Knockdown of AAMP decreases RhoA activity in the membrane fraction of SMCs."]
 
 Three independent groups, two GTPases, two cell types, consistent direction. This supports
 three `NEW` annotations: `GO:0031267 small GTPase binding` (MF), `GO:0050821 protein
@@ -83,7 +78,7 @@ and the pair may yet mean something.
 ## Localisation
 
 Cytosol, cytoplasm, plasma membrane and cell surface are all annotated and all consistent with
-UniProt [file:human/AAMP/AAMP-uniprot.txt, "SUBCELLULAR LOCATION: Cell membrane. Cytoplasm."].
+UniProt [source: file:human/AAMP/AAMP-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane. Cytoplasm."].
 The cell-surface/extracellular pool is genuine and functionally relevant — it is where heparin
 binding and heparin-sensitive cell adhesion happen, and where the blocking antibody acts.
 

@@ -29,15 +29,10 @@ file exists. The review was built from cached primary literature read directly
 
 ### What is experimentally established for human ARL5A itself
 
-- Localisation to trans-Golgi: [PMID:22245584 "Here we show that Arl5a and Arl5b are
-  localised to the trans-Golgi in mammalian cells"] (abstract only cached).
-  [PMID:30478271 "C-terminally GFP-tagged wt, QL and TN mutant forms of Arl5a, Arl5b or
-  mouse Arl5c ... localized to the Golgi, although TN form had reduced Golgi localization
-  with concomitantly increased cytosolic pool"].
+- Localisation to trans-Golgi: [source: PMID:22245584 "Here we show that Arl5a and Arl5b are localised to the trans-Golgi in mammalian cells"] (abstract only cached).
+  [source: PMID:30478271 "C-terminally GFP-tagged wt, QL and TN mutant forms of Arl5a, Arl5b or mouse Arl5c ... localized to the Golgi, although TN form had reduced Golgi localization with concomitantly increased cytosolic pool"].
 - GARP recruitment: Arl5a-GFP rescues GARP (myc-Vps54) TGN targeting after
-  ARL5B knockdown [PMID:25795912 "When Arl5a-GFP was expressed in HeLa cells treated
-  with Arl5b siRNA then it fully restored targeting of myc-Vps54 indicating that both
-  proteins can direct GARP recruitment"]. ARL5A single knockdown had no effect in
+  ARL5B knockdown [source: PMID:25795912 "When Arl5a-GFP was expressed in HeLa cells treated with Arl5b siRNA then it fully restored targeting of myc-Vps54 indicating that both proteins can direct GARP recruitment"]. ARL5A single knockdown had no effect in
   HeLa, attributed to low ARL5A abundance there (ARL5A not detected by proteomics in
   HeLa).
 - ARL5A/ARL5B double KO abolishes GARP at the TGN and impairs TGN46 and STxB
@@ -49,8 +44,7 @@ file exists. The review was built from cached primary literature read directly
   transport. ARL5's role in PI4P synthesis is indirect (effector recruitment).
 - Ragulator: GST-Arl5a pulls down Lamtor1-GFP; single shRNA depletion of Arl5a
   inhibited amino-acid-stimulated endosome-to-Golgi trafficking of CD8a-furin
-  [PMID:30478271 "Single depletion of either Arl5a or Arl5b using alternative shRNAs
-  resulted in similar inhibitory effect"]. Ragulator proposed as ARL5 GEF (not shown).
+  [source: PMID:30478271 "Single depletion of either Arl5a or Arl5b using alternative shRNAs resulted in similar inhibitory effect"]. Ragulator proposed as ARL5 GEF (not shown).
 - Upstream activation: SYS1-ARFRP1 required for ARL5 membrane association
   [PMID:31575603].
 - Structure: crystal structure of human ARL5 with bound GDP3'P [PMID:15896705];

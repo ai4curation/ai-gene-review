@@ -5,8 +5,8 @@
 - Not among the IDA heavy chains assigned in human respiratory axonemes [PMID:37258679: IDAa DNAH12, IDAb/e DNAH7, IDAc DNAH3, IDAd DNAH1, IDAf DNAH2/DNAH10, IDAg DNAH6].
 
 ## Function (single study)
-- [PMID:41686705 "DNAH14 was specifically localized to the midpiece of both human and mouse sperm."]
-- [PMID:41686705 "Dnah14 KO mice exhibited subfertility, characterized by reduced sperm motility, sperm mitochondrial sheath anomaly, annulus mislocalization, and midpiece bending, whereas ciliogenesis in non-reproductive tissues remained unaffected."]
+- [source: PMID:41686705 "DNAH14 was specifically localized to the midpiece of both human and mouse sperm."]
+- [source: PMID:41686705 "Dnah14 KO mice exhibited subfertility, characterized by reduced sperm motility, sperm mitochondrial sheath anomaly, annulus mislocalization, and midpiece bending, whereas ciliogenesis in non-reproductive tissues remained unaffected."]
 - Offspring of KO males: reduced survival and growth [PMID:41686705].
 
 ## Neurodevelopment (candidate, unresolved)

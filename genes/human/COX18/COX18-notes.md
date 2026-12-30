@@ -15,24 +15,24 @@ step. Its molecular function is a membrane insertase / protein-transmembrane-tra
 (translocase) activity, not a purely structural role.
 
 - OXA1/YidC insertase family membership; acts as COX2 assembly factor:
-  [PMID:28330871 "COX18 is an additional COX2 assembly factor that belongs to the"] Oxa1
+  [source: PMID:28330871 "COX18 is an additional COX2 assembly factor that belongs to the"] Oxa1
   family of membrane protein insertases.
 - Mechanism — transient interaction with COX2, translocation of C-tail across IMM:
-  [PMID:28330871 "transiently interacts with COX2 to promote translocation across the inner"]
+  [source: PMID:28330871 "transiently interacts with COX2 to promote translocation across the inner"]
   membrane of the COX2 C-tail that contains the apo-CuA site.
 - Yeast Cox18p inserts Cox2p COOH-tail into IMM (conserved function):
-  [PMID:16212937 "Cox18p catalyses the insertion of Cox2p COOH-tail into the"] mitochondrial
+  [source: PMID:16212937 "Cox18p catalyses the insertion of Cox2p COOH-tail into the"] mitochondrial
   inner membrane.
 - Family members facilitate membrane insertion of hydrophobic proteins; Oxa1 and Cox18
   play successive roles in Cox2 assembly:
-  [PMID:16911509 "Oxa1 and Cox18, which play successive roles"] in Cox2 assembly;
-  [PMID:16911509 "facilitate the membrane insertion of various hydrophobic"] proteins.
+  [source: PMID:16911509 "Oxa1 and Cox18, which play successive roles"] in Cox2 assembly;
+  [source: PMID:16911509 "facilitate the membrane insertion of various hydrophobic"] proteins.
 - Human disease / loss-of-function reduces Complex IV:
-  [PMID:40830826 "translocates the C-terminal tail of MTCO2 across"] the mitochondrial inner
+  [source: PMID:40830826 "translocates the C-terminal tail of MTCO2 across"] the mitochondrial inner
   membrane; mutant "impairs Complex IV assembly and activity";
-  [PMID:40830826 "reduced assembly and activity of Complex IV"];
-  [PMID:40830826 "reduced ability to translocate MTCO2 C-terminus"];
-  the amphipathic/insertase helix is [PMID:40830826 "essential for the insertase function of proteins from the same family"].
+  [source: PMID:40830826 "reduced assembly and activity of Complex IV"];
+  [source: PMID:40830826 "reduced ability to translocate MTCO2 C-terminus"];
+  the amphipathic/insertase helix is [source: PMID:40830826 "essential for the insertase function of proteins from the same family"].
 
 ## Localisation
 Mitochondrion inner membrane, multi-pass (UniProt SUBCELLULAR LOCATION; 3 TM helices,

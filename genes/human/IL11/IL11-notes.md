@@ -6,12 +6,12 @@ Reviewed 2026-12-23. Status DRAFT. All 44 GOA rows reviewed; rows sharing a term
 
 Interleukin-11, a secreted IL-6-family four-helix cytokine (signal peptide 1-21). It binds IL11RA
 (site I) and then two gp130 chains (sites II and III), forming a 2:2:2 hexamer
-[PMID:37985757 "All structures show a hexamer consisting of two copies each of IL-11, IL-11Rα and gp130"],
+[source: PMID:37985757 "All structures show a hexamer consisting of two copies each of IL-11, IL-11Rα and gp130"],
 which activates JAK/STAT and ERK/MAPK signalling
-[PMID:37985757 "Following the formation of the receptor complex, the Janus kinase (JAK)/signal transducer and activator of stat (STAT) and extracellular signal regulated kinase (ERK)/mitogen-activated protein kinase (MAPK) pathways are primarily activated"].
-Classical haematopoietic activities [PMID:2145578 "IL-11 stimulates the T-cell-dependent development of immunoglobulin-producing B cells and synergizes with IL-3 in supporting murine megakaryocyte colony formation"];
+[source: PMID:37985757 "Following the formation of the receptor complex, the Janus kinase (JAK)/signal transducer and activator of stat (STAT) and extracellular signal regulated kinase (ERK)/mitogen-activated protein kinase (MAPK) pathways are primarily activated"].
+Classical haematopoietic activities [source: PMID:2145578 "IL-11 stimulates the T-cell-dependent development of immunoglobulin-producing B cells and synergizes with IL-3 in supporting murine megakaryocyte colony formation"];
 cloned independently as adipogenesis inhibitory factor (PMID:1828438); autocrine hepatocyte
-signalling in NASH [PMID:33397952 "Autocrine IL11 activity causes hepatocyte death through NOX4-derived ROS, activation of ERK, JNK and caspase-3"].
+signalling in NASH [source: PMID:33397952 "Autocrine IL11 activity causes hepatocyte death through NOX4-derived ROS, activation of ERK, JNK and caspase-3"].
 
 ## Sources and limits
 

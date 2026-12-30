@@ -17,11 +17,11 @@ catalytically inert on its own and signals via the **co-receptor RET, a receptor
 tyrosine kinase**. GDF15 is therefore a divergent family member whose signalling
 mechanism is GDNF-like (GFRAL/RET), not TGF-beta-receptor-like.
 
-- [PMID:28846097 "GFRAL is the receptor for GDF15 and the ligand promotes weight loss in mice and nonhuman primates"] (title) and [PMID:28846097 "GDF15 binds with high affinity to GDNF family receptor α-like (GFRAL)"]; [PMID:28846097 "GDF15-induced cell signaling requires the interaction of GFRAL with the coreceptor RET"].
-- [PMID:28846099 "GDF15 binds specifically to GDNF family receptor α-like (GFRAL) with high affinity, and that GFRAL requires association with the coreceptor RET to elicit intracellular signaling in response to GDF15 stimulation"].
-- [PMID:28953886 "we identify glial cell-derived neurotrophic factor (GDNF) receptor alpha-like (GFRAL) as a brainstem-restricted receptor for growth and differentiation factor 15 (GDF15)"].
-- Cryo-EM of the ternary complex: [PMID:31535977 "RET is a receptor tyrosine kinase (RTK)"]; the structures are of "the extracellular region ternary complexes of GDF15/GFRAL/RET", placing GDF15 alongside GDNF/NRTN/ARTN as a RET-activating ligand rather than a TGF-beta-receptor ligand.
-- UniProt SUBUNIT: [file:human/GDF15/GDF15-uniprot.txt "ligand of GFRAL, which mediates GDF15 internalization and cellular signaling through interaction with RET via the formation of a 2:2:2 ternary complex composed of GDF15, GFRAL and RET"].
+- "GFRAL is the receptor for GDF15 and the ligand promotes weight loss in mice and nonhuman primates" (PMID:28846097) (title) and [source: PMID:28846097 "GDF15 binds with high affinity to GDNF family receptor α-like (GFRAL)"]; [source: PMID:28846097 "GDF15-induced cell signaling requires the interaction of GFRAL with the coreceptor RET"].
+- [source: PMID:28846099 "GDF15 binds specifically to GDNF family receptor α-like (GFRAL) with high affinity, and that GFRAL requires association with the coreceptor RET to elicit intracellular signaling in response to GDF15 stimulation"].
+- [source: PMID:28953886 "we identify glial cell-derived neurotrophic factor (GDNF) receptor alpha-like (GFRAL) as a brainstem-restricted receptor for growth and differentiation factor 15 (GDF15)"].
+- Cryo-EM of the ternary complex: [source: PMID:31535977 "RET is a receptor tyrosine kinase (RTK)"]; the structures are of "the extracellular region ternary complexes of GDF15/GFRAL/RET", placing GDF15 alongside GDNF/NRTN/ARTN as a RET-activating ligand rather than a TGF-beta-receptor ligand.
+- UniProt SUBUNIT: [source: file:human/GDF15/GDF15-uniprot.txt "ligand of GFRAL, which mediates GDF15 internalization and cellular signaling through interaction with RET via the formation of a 2:2:2 ternary complex composed of GDF15, GFRAL and RET"].
 
 **Receptor-handling consequence (flagged to coordinator).** The non-signalling
 co-receptor carve-out does NOT apply to GFRAL. That carve-out is reserved for an
@@ -43,8 +43,8 @@ GDF15 is a secreted TGF-beta-superfamily ligand. It was discovered independently
 as a cytokine (MIC-1, macrophage inhibitory cytokine 1) and now functions
 physiologically as a circulating **stress hormone**:
 
-- cytokine: [PMID:9326641 "MIC-1, a novel macrophage inhibitory cytokine, is a divergent member of the TGF-beta superfamily"] (title; TAS GO:0005125). Cytokine activity also has an IDA row (PMID:38092039).
-- hormone: UniProt FUNCTION opens [file:human/GDF15/GDF15-uniprot.txt "Hormone produced in response to various stresses"] — produced peripherally, circulates in plasma, and acts on the distant brainstem GFRAL receptor; hormone activity has IDA rows (PMID:31535977, PMID:38092039).
+- cytokine: "MIC-1, a novel macrophage inhibitory cytokine, is a divergent member of the TGF-beta superfamily" (PMID:9326641) (title; TAS GO:0005125). Cytokine activity also has an IDA row (PMID:38092039).
+- hormone: UniProt FUNCTION opens [source: file:human/GDF15/GDF15-uniprot.txt "Hormone produced in response to various stresses"] — produced peripherally, circulates in plasma, and acts on the distant brainstem GFRAL receptor; hormone activity has IDA rows (PMID:31535977, PMID:38092039).
 
 I treat BOTH **GO:0005125 cytokine activity** and **GO:0005179 hormone activity**
 as core MF (receptor-ligand activities), reflecting GDF15's dual cytokine/hormone
@@ -57,16 +57,16 @@ factor, so I MODIFY it to the generic parent GO:0048018 receptor ligand activity
 ## Physiology / core processes
 
 - Anorexia/weight loss via GFRAL in area postrema + nucleus tractus solitarius:
-  [PMID:28953886 "GDF15 regulates food intake, energy expenditure and body weight in response to metabolic and toxin-induced stresses"]; "It then triggers the activation of neurons localized within the parabrachial nucleus and central amygdala" (emergency/aversion circuit).
-- Reduction of food intake: [PMID:28846097 "recombinant GDF15 induces weight loss in mice fed a high-fat diet and in nonhuman primates with spontaneous obesity"]; [PMID:29046435 "recombinant GDF15 treatments reduced food intake and body weight"]. Negative regulation of appetite is a core process.
-- GDF15-GFRAL signaling pathway (GO:0160144) is the dedicated GO pathway term; IDA rows PMID:28953886/31535977/35177851. [PMID:35177851 "GDNF-family receptor a-like (GFRAL) has been identified as the cognate receptor of growth/differentiation factor 15 (GDF15/MIC-1)"].
+  [source: PMID:28953886 "GDF15 regulates food intake, energy expenditure and body weight in response to metabolic and toxin-induced stresses"]; "It then triggers the activation of neurons localized within the parabrachial nucleus and central amygdala" (emergency/aversion circuit).
+- Reduction of food intake: [source: PMID:28846097 "recombinant GDF15 induces weight loss in mice fed a high-fat diet and in nonhuman primates with spontaneous obesity"]; [source: PMID:29046435 "recombinant GDF15 treatments reduced food intake and body weight"]. Negative regulation of appetite is a core process.
+- GDF15-GFRAL signaling pathway (GO:0160144) is the dedicated GO pathway term; IDA rows PMID:28953886/31535977/35177851. [source: PMID:35177851 "GDNF-family receptor a-like (GFRAL) has been identified as the cognate receptor of growth/differentiation factor 15 (GDF15/MIC-1)"].
 - Downstream of GFRAL/RET: ERK/MAPK and PI3K/AKT activation (RET is an RTK). These are KEEP_AS_NON_CORE downstream branches of the core GDF15-GFRAL pathway (PMID:28953886, PMID:28846099, PMID:28846097).
-- Metformin: GDF15 is induced by metformin and mediates part of its appetite/weight effect: [PMID:31875646 "GDF15 mediates the effects of metformin on body weight and energy balance"] (title); [PMID:32694673 "Metformin-induced increases in GDF15 are important for suppressing appetite and promoting weight loss"] (title). "response to metformin" rows are kept non-core (induction context).
+- Metformin: GDF15 is induced by metformin and mediates part of its appetite/weight effect: "GDF15 mediates the effects of metformin on body weight and energy balance" (PMID:31875646) (title); "Metformin-induced increases in GDF15 are important for suppressing appetite and promoting weight loss" (PMID:32694673) (title). "response to metformin" rows are kept non-core (induction context).
 - Nausea/vomiting of pregnancy: fetal GDF15 drives maternal nausea; hyperemesis gravidarum susceptibility: PMID:38092039 (cytokine/hormone IDA).
 
 ## Intracellular / moonlighting pool (non-canonical)
 
-[PMID:25893289 "full-length NAG-1 is expressed in not only the cytoplasm and ECM, but also in the nucleus"] and [PMID:25893289 "nuclear NAG-1 contributes to inhibition of the Smad pathway by interrupting the Smad complex"]. This full-text IDA study (Min et al., Oncogene 2016) reports a full-length, unprocessed intracellular GDF15 pool in nucleus/cytoplasm that inhibits TGF-beta/SMAD signalling. I keep the nucleus, cytoplasm, negative-regulation-of-TGF-beta-receptor-signaling and negative-regulation-of-SMAD rows as KEEP_AS_NON_CORE (experimental, not overruled; peripheral to the core secreted-ligand function). Cytoplasm is kept non-core per the cytoplasm policy (nuclear/cytoplasmic fractionation does not resolve to cytosol).
+[source: PMID:25893289 "full-length NAG-1 is expressed in not only the cytoplasm and ECM, but also in the nucleus"] and [source: PMID:25893289 "nuclear NAG-1 contributes to inhibition of the Smad pathway by interrupting the Smad complex"]. This full-text IDA study (Min et al., Oncogene 2016) reports a full-length, unprocessed intracellular GDF15 pool in nucleus/cytoplasm that inhibits TGF-beta/SMAD signalling. I keep the nucleus, cytoplasm, negative-regulation-of-TGF-beta-receptor-signaling and negative-regulation-of-SMAD rows as KEEP_AS_NON_CORE (experimental, not overruled; peripheral to the core secreted-ligand function). Cytoplasm is kept non-core per the cytoplasm policy (nuclear/cytoplasmic fractionation does not resolve to cytosol).
 
 ## Localisation
 

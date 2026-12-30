@@ -34,71 +34,36 @@ cross-references, which still carry `F:chloride channel activity` and
 ## 2. The channel story and how it was overturned
 
 **1995-1998, the "CaCC" era.** The founding clone was *bovine*, not human
-[PMID:8537359 "We have isolated and cloned a novel epithelial Cl- channel protein from a
-bovine tracheal cDNA expression library using an antibody probe."]. Human CLCA1 was cloned
-three years later and reported as a channel: [PMID:9828122 "Expression of the
-914-amino-acid hCLCA1 protein in HEK 293 cells yielded a 125-kDa precursor that was
-processed to yield two cell-surface-associated subunits, a 90-kDa protein and a group of
-37- to 41-kDa proteins."] and, critically for the annotations under review,
-[PMID:9828122 "Four transmembrane domains were established within the 90-kDa subunit."].
+[source: PMID:8537359 "We have isolated and cloned a novel epithelial Cl- channel protein from a bovine tracheal cDNA expression library using an antibody probe."]. Human CLCA1 was cloned
+three years later and reported as a channel: [source: PMID:9828122 "Expression of the 914-amino-acid hCLCA1 protein in HEK 293 cells yielded a 125-kDa precursor that was processed to yield two cell-surface-associated subunits, a 90-kDa protein and a group of 37- to 41-kDa proteins."] and, critically for the annotations under review,
+[source: PMID:9828122 "Four transmembrane domains were established within the 90-kDa subunit."].
 That last sentence is the whole basis of the surviving PINC TAS row for
 GO:0005254 chloride channel activity.
 
-**2005, the refutation.** [PMID:15919655 "we used detailed bioinformatics analysis and
-found that no transmembrane domains are predicted in hCLCA1 or mCLCA3 (Gob-5)"],
-[PMID:15919655 "The accumulation in the medium was shown to be brefeldin A-sensitive,
-demonstrating that hCLCA1 is constitutively secreted."] and the title conclusion
-[PMID:15919655 "We conclude that hCLCA1 and mCLCA3 are non-integral membrane proteins and
-therefore cannot be chloride channels in their own right."]. The same paper shows the
-protein is released in vivo: [PMID:15919655 "The N-terminal cleavage products of hCLCA1
-and mCLCA3 could be detected in bronchoalveolar lavage fluid taken from asthmatic subjects
-and ovalbumin-challenged mice, demonstrating release from cells in a physiological
-setting."]. Note that the record of this paper is **abstract-only** in the cache
+**2005, the refutation.** [source: PMID:15919655 "we used detailed bioinformatics analysis and found that no transmembrane domains are predicted in hCLCA1 or mCLCA3 (Gob-5)"],
+[source: PMID:15919655 "The accumulation in the medium was shown to be brefeldin A-sensitive, demonstrating that hCLCA1 is constitutively secreted."] and the title conclusion
+[source: PMID:15919655 "We conclude that hCLCA1 and mCLCA3 are non-integral membrane proteins and therefore cannot be chloride channels in their own right."]. The same paper shows the
+protein is released in vivo: [source: PMID:15919655 "The N-terminal cleavage products of hCLCA1 and mCLCA3 could be detected in bronchoalveolar lavage fluid taken from asthmatic subjects and ovalbumin-challenged mice, demonstrating release from cells in a physiological setting."]. Note that the record of this paper is **abstract-only** in the cache
 (`full_text_available: false`), so every quote above is from the abstract.
 
-**2009, what it does to the current instead.** [PMID:19307298 "hClCa1 is likely to neither
-encode for chloride channels nor alter its opening probability (N unaffected) but instead
-increases the Cl− channel conductance from an estimated 3 pS to values exceeding 10 pS"].
+**2009, what it does to the current instead.** [source: PMID:19307298 "hClCa1 is likely to neither encode for chloride channels nor alter its opening probability (N unaffected) but instead increases the Cl− channel conductance from an estimated 3 pS to values exceeding 10 pS"].
 Full text cached and read; the quote is from the Results.
 
 **2012, the mechanism.** Yurtsever et al. identified the internal zincin metalloprotease
 domain and showed self-cleavage is a prerequisite for CaCC activation. Full text cached and
-read. Results: [PMID:23112050 "Mutations to all predicted active site residues (H156A,
-E157Q, H160A, D167A, E168A) produced only uncleaved, full-length proteins, whereas wild
-type and a mutation outside the active site (Q150A) displayed proteolytic processing"];
-[PMID:23112050 "The addition of the divalent metal cation chelators EDTA and
-1,10-phenanthroline completely abrogated proteolytic activity as they sequester the
-catalytically required zinc."]; [PMID:23112050 "The addition of EDTA abolished protease
-activity, whereas the addition of excess Zn 2+ partially restored activity"];
-[PMID:23112050 "Taken together with the previously presented mutational analysis, these
-data unambiguously demonstrate that the CLCA proteins contain an N-terminal
-metalloprotease domain responsible for self-cleavage."]. The decisive negative for the
-"protease of the channel" model: [PMID:23112050 "This demonstrates that gating of CaCCs by
-the N-terminal fragment of CLCA1 does not involve direct proteolytic clipping of the
-channel and suggests a direct interaction that induces gating."] Its introduction already
-summarised the field: [PMID:23112050 "indicate that CLCA proteins generally lack essential
-features to form ion channels by themselves as they either contain only a single
-transmembrane anchor or are fully released in soluble form"].
+read. Results: [source: PMID:23112050 "Mutations to all predicted active site residues (H156A, E157Q, H160A, D167A, E168A) produced only uncleaved, full-length proteins, whereas wild type and a mutation outside the active site (Q150A) displayed proteolytic processing"];
+[source: PMID:23112050 "The addition of the divalent metal cation chelators EDTA and 1,10-phenanthroline completely abrogated proteolytic activity as they sequester the catalytically required zinc."]; [source: PMID:23112050 "The addition of EDTA abolished protease activity, whereas the addition of excess Zn 2+ partially restored activity"];
+[source: PMID:23112050 "Taken together with the previously presented mutational analysis, these data unambiguously demonstrate that the CLCA proteins contain an N-terminal metalloprotease domain responsible for self-cleavage."]. The decisive negative for the
+"protease of the channel" model: [source: PMID:23112050 "This demonstrates that gating of CaCCs by the N-terminal fragment of CLCA1 does not involve direct proteolytic clipping of the channel and suggests a direct interaction that induces gating."] Its introduction already
+summarised the field: [source: PMID:23112050 "indicate that CLCA proteins generally lack essential features to form ion channels by themselves as they either contain only a single transmembrane anchor or are fully released in soluble form"].
 
-**2015, the target.** [PMID:25781344 "These data indicate that secreted CLCA1 can activate
-ICaCC in a paracrine fashion."]; [PMID:25781344 "These results demonstrate that
-CLCA1-dependent ICaCC in 293T cells are indeed carried by TMEM16A."]; [PMID:25781344
-"These results indicate that exogenous secreted CLCA1 colocalizes with and enhances the
-fraction of TMEM16A located at the cell surface."]; [source: PMID:25781344 "These results indicate that N-CLCA1 engages TMEM16A on the surface of HEK293T cells, and suggests that the enhanced TMEM16A level is a consequence of stabilization by CLCA1.10.7554/eLife.05875.007Figure 5.N-CLCA1"] All human CLCA1
+**2015, the target.** [source: PMID:25781344 "These data indicate that secreted CLCA1 can activate ICaCC in a paracrine fashion."]; [source: PMID:25781344 "These results demonstrate that CLCA1-dependent ICaCC in 293T cells are indeed carried by TMEM16A."]; [source: PMID:25781344 "These results indicate that exogenous secreted CLCA1 colocalizes with and enhances the fraction of TMEM16A located at the cell surface."]; [source: PMID:25781344 "These results indicate that N-CLCA1 engages TMEM16A on the surface of HEK293T cells, and suggests that the enhanced TMEM16A level is a consequence of stabilization by CLCA1.10.7554/eLife.05875.007Figure 5.N-CLCA1"] All human CLCA1
 constructs in HEK293T cells; full text cached and read.
 
-**2017 and 2020, the interacting module.** [PMID:28420732 "the von Willebrand factor type A
-(VWA) domain within the cleaved CLCA1 N-terminal fragment is necessary and sufficient for
-this interaction"], [PMID:28420732 "TMEM16A protein levels on the cell surface were
-increased in HEK293T cells transfected with CLCA1 constructs containing the VWA domain, and
-TMEM16A-like currents were activated."], [PMID:28420732 "consistent with the hypothesis
-that CLCA1 stabilizes TMEM16A at the cell surface by preventing its internalization"] —
+**2017 and 2020, the interacting module.** [source: PMID:28420732 "the von Willebrand factor type A (VWA) domain within the cleaved CLCA1 N-terminal fragment is necessary and sufficient for this interaction"], [source: PMID:28420732 "TMEM16A protein levels on the cell surface were increased in HEK293T cells transfected with CLCA1 constructs containing the VWA domain, and TMEM16A-like currents were activated."], [source: PMID:28420732 "consistent with the hypothesis that CLCA1 stabilizes TMEM16A at the cell surface by preventing its internalization"] —
 **abstract only** in the cache, PMC serves no full text for PMC5454099, so no Results
 claim is made from it here. The crystal structure then put the MIDAS in the engaging
-conformation: [PMID:31995732 "For both molecules in the ASU, the structure reveals the
-MIDAS in the open, high-affinity conformation, with S314, S316, and T383 directly
-coordinating a calcium ion and D312 and D412 indirectly coordinating through a water
-molecule"] (full text cached; Results). Those residue numbers fall inside the entry's own
+conformation: [source: PMID:31995732 "For both molecules in the ASU, the structure reveals the MIDAS in the open, high-affinity conformation, with S314, S316, and T383 directly coordinating a calcium ion and D312 and D412 indirectly coordinating through a water molecule"] (full text cached; Results). Those residue numbers fall inside the entry's own
 VWFA feature at 306..475, so the numbering is on the canonical human sequence.
 
 ## 3. The other half of the protein's job: mucus
@@ -107,56 +72,34 @@ This is the part the Affinage record misses and it is at least as well evidenced
 material as the channel work.
 
 - CLCA1 is one of the most abundant proteins in human colonic mucus
-  [PMID:29885864 "Analysis of the mucus proteome in both mouse and human colon identified
-  calcium-activated chloride channel 1 (CLCA1) to be one of the most abundant proteins in
-  mucus from both species together with albumin, actin, FCGBP and MUC2"], and is in human
-  goblet cells and the mucus they secrete [PMID:29885864 "Human sigmoid colon sections were
-  stained in a similar fashion, and showed a strong staining of CLCA1 in MUC2 containing
-  goblet cells throughout the colonic crypt and could also be observed in the secreted
-  mucus"].
+  [source: PMID:29885864 "Analysis of the mucus proteome in both mouse and human colon identified calcium-activated chloride channel 1 (CLCA1) to be one of the most abundant proteins in mucus from both species together with albumin, actin, FCGBP and MUC2"], and is in human
+  goblet cells and the mucus they secrete [source: PMID:29885864 "Human sigmoid colon sections were stained in a similar fashion, and showed a strong staining of CLCA1 in MUC2 containing goblet cells throughout the colonic crypt and could also be observed in the secreted mucus"].
 - Recombinant **human** CLCA1 expands mucus on **human** tissue
-  [PMID:29885864 "Application of rCLCA1 significantly increased the mucus growth indicating
-  similar effects of rCLCA1 in human and mouse."], and the effect needs the catalytic
-  glutamate [PMID:29885864 "No increase in mucus growth rate was measured upon application
-  of rCLCA1 p.E157Q, adding to the evidence that rCLCA1 acts as a metalloprotease in the
-  mucus"].
+  [source: PMID:29885864 "Application of rCLCA1 significantly increased the mucus growth indicating similar effects of rCLCA1 in human and mouse."], and the effect needs the catalytic
+  glutamate [source: PMID:29885864 "No increase in mucus growth rate was measured upon application of rCLCA1 p.E157Q, adding to the evidence that rCLCA1 acts as a metalloprotease in the mucus"].
 - It is an endopeptidase, not an exopeptidase, and not MMP-like in its inhibitor profile
-  [PMID:29885864 "neither the matrix metalloprotease inhibitor batimastat nor the
-  exopeptidase inhibitor bestatin had any effect on the rCLCA1 treatment, suggesting that
-  CLCA1 is an endo-, rather than exopeptidase."]; and the activity needs Ca2+ and Zn2+
-  [PMID:29885864 "Both EGTA and TPEN, which preferentially chelate Ca2+ and Zn2+ ions
-  respectively, efficiently inhibited the effect of rCLCA1 indicating that CLCA1 is
-  dependent on both Ca2+ and Zn2+ as has been described"].
+  [source: PMID:29885864 "neither the matrix metalloprotease inhibitor batimastat nor the exopeptidase inhibitor bestatin had any effect on the rCLCA1 treatment, suggesting that CLCA1 is an endo-, rather than exopeptidase."]; and the activity needs Ca2+ and Zn2+
+  [source: PMID:29885864 "Both EGTA and TPEN, which preferentially chelate Ca2+ and Zn2+ ions respectively, efficiently inhibited the effect of rCLCA1 indicating that CLCA1 is dependent on both Ca2+ and Zn2+ as has been described"].
 - Autoprocessing happens in human tissue, not only in transfected cells
-  [PMID:29885864 "no band corresponding to the full-length un-cleaved CLCA1 could be
-  detected in the human samples"].
-- A substrate other than itself exists: [PMID:31570526 "CLCA1 fraction 9 resulted in more
-  efficient MUC2-N proteolysis where more or less all intact 250-kDa MUC2-N was cleaved
-  into three fragments with estimated molecular masses of 32, 88, and 125 kDa."] and
-  [PMID:31570526 "Active CLCA1 is able to cleave off D1–D2 from MUC2 and thereby mediates
-  structural rearrangement of the mucus."]
+  [source: PMID:29885864 "no band corresponding to the full-length un-cleaved CLCA1 could be detected in the human samples"].
+- A substrate other than itself exists: [source: PMID:31570526 "CLCA1 fraction 9 resulted in more efficient MUC2-N proteolysis where more or less all intact 250-kDa MUC2-N was cleaved into three fragments with estimated molecular masses of 32, 88, and 125 kDa."] and
+  [source: PMID:31570526 "Active CLCA1 is able to cleave off D1–D2 from MUC2 and thereby mediates structural rearrangement of the mucus."]
 - In the airway the CLCA1-TMEM16A axis drives mucus production in **human** cells
-  [PMID:34066250 "Exposure of the cells to N-CLCA1 upregulated mucus production, which was
-  inhibited by simultaneous knockout of TMEM16A (siT16A, Figure 6F,G)."] (polarized human
+  [source: PMID:34066250 "Exposure of the cells to N-CLCA1 upregulated mucus production, which was inhibited by simultaneous knockout of TMEM16A (siT16A, Figure 6F,G)."] (polarized human
   BCi-NS1 airway epithelium).
 - A CLCA1-null **pig** loses MUC5AC mucous cells
-  [PMID:35438004 "these animals exhibit loss of MUC5AC+ mucous cells throughout the airway
-  mucosa of the lung without affecting comparable cells in the tracheal mucosa or MUC5B+
-  mucous cells in submucosal glands"] — abstract only in the cache.
+  [source: PMID:35438004 "these animals exhibit loss of MUC5AC+ mucous cells throughout the airway mucosa of the lung without affecting comparable cells in the tracheal mucosa or MUC5B+ mucous cells in submucosal glands"] — abstract only in the cache.
 
 ## 4. Counterweights kept in view
 
 - Ion-channel inhibitors did not block the mucus effect, and an in vivo mouse study found
   no chloride-conductance contribution at all
-  [PMID:29885864 "in contrast to an in vivo study by Mundhenk et al. concluding that CLCA1
-  does not contribute to chloride conductance in mouse airways"].
+  [source: PMID:29885864 "in contrast to an in vivo study by Mundhenk et al. concluding that CLCA1 does not contribute to chloride conductance in mouse airways"].
 - The same airway paper that shows TMEM16A-dependent mucus production failed to reproduce
   the surface-stabilisation step in vivo; its abstract reports no obvious upregulation of
   TMEM16A membrane expression and no difference in ATP-induced short-circuit currents.
 - Clca1-null mice have no intestinal mucus phenotype; the pig was made precisely because
-  [PMID:35438004 "Conventional approaches to functional biology using targeted gene
-  knockout were difficult due to the functional redundancy of additional Clca genes in mice
-  not found in humans."]
+  [source: PMID:35438004 "Conventional approaches to functional biology using targeted gene knockout were difficult due to the functional redundancy of additional Clca genes in mice not found in humans."]
 
 These are why the channel-regulator arm is recorded as a core activity on the strength of
 heterologous human-cell work, while nothing in this review asserts a channel activity or a
@@ -180,9 +123,7 @@ in full. Identifiers were resolved with NCBI eutils (`esearch`/`esummary`/`efetc
 
 So the current mouse symbol `Clca1` denotes the gene historically called **mCLCA3/gob-5**,
 and the protein historically called **mCLCA1** is today's `Clca3a1`. The literature states
-the orthology directly: [PMID:25781344 "the fatal intestinal disease, meconium ileus,
-arising in CFTR-deficient mice is corrected by overexpression of mCLCA3 (an orthologue of
-human CLCA1)"]. Consequence for this entry: **neither IBA row names the orthologue.** The
+the orthology directly: [source: PMID:25781344 "the fatal intestinal disease, meconium ileus, arising in CFTR-deficient mice is corrected by overexpression of mCLCA3 (an orthologue of human CLCA1)"]. Consequence for this entry: **neither IBA row names the orthologue.** The
 GO:0005229 IBA rests on mouse Clca3a1 plus a PANTHER node, and the GO:0005886 IBA rests on
 three mouse paralogues, a bovine protein and human CLCA2. Only the five Ensembl Compara
 rows (`GO_REF:0000107`) use the real orthologues, mouse Q9D7Z6 and rat A0A0G2JWX9.
@@ -203,9 +144,7 @@ are experimental and are the source of three human rows:
 - `GO:0005902` microvillus, **IDA**, PMID:23266329, assigned by MGI
 
 PMID:12019299 is sound and exactly on point
-[PMID:12019299 "identified the mCLCA3 protein exclusively associated with mucin granule
-membranes of gastrointestinal, respiratory, and uterine goblet cells and other
-mucin-producing cells"].
+[source: PMID:12019299 "identified the mCLCA3 protein exclusively associated with mucin granule membranes of gastrointestinal, respiratory, and uterine goblet cells and other mucin-producing cells"].
 
 **PMID:23266329 is a problem.** It is a Klf5 conditional-knockout study of intestinal
 villus morphogenesis; its full text *is* cached (`full_text_available: true`) and a
@@ -220,9 +159,7 @@ Rat Clca1 (A0A0G2JWX9) has 14 annotations. Two are experimental, both from PMID:
 - `GO:0071456` cellular response to hypoxia, **IEP**, assigned by RGD
 - `GO:0042589` zymogen granule membrane, **IDA**, assigned by RGD
 
-PMID:18616988 is [PMID:18616988 "Here we show that Clca1 expression is induced in cultured
-rat hippocampal neurons exposed to oxygen/glucose-free media; this induction is mediated by
-a signaling pathway activated by extrasynaptic NMDA receptors."] — abstract only in the
+PMID:18616988 is [source: PMID:18616988 "Here we show that Clca1 expression is induced in cultured rat hippocampal neurons exposed to oxygen/glucose-free media; this induction is mediated by a signaling pathway activated by extrasynaptic NMDA receptors."] — abstract only in the
 cache. The IEP for a response-to-hypoxia term is ordinary GO practice and is fine *for the
 rat gene*. The `GO:0042589` IDA is not: hippocampal neurons have no zymogen granules, and
 the paper as abstracted contains only transcript measurements and microelectrode-array
@@ -355,9 +292,7 @@ ARBA mappings are family-wide rather than CLCA1-specific: human CLCA2 carries th
 rows from the identical sources (QuickGO, read 2026-12-24).
 
 Reactome `R-HSA-983712` is cached locally and its own summary is the argument against the
-row it supports: [Reactome:R-HSA-983712 "They are integral membrane proteins, typically a
-multimer of proteins, which, when arranged in the membrane, create a pore for the flow of
-ions."] `R-HSA-5333671`, which carries two of the three Reactome rows, has **no cached file
+row it supports: [source: Reactome:R-HSA-983712 "They are integral membrane proteins, typically a multimer of proteins, which, when arranged in the membrane, create a pore for the flow of ions."] `R-HSA-5333671`, which carries two of the three Reactome rows, has **no cached file
 under `reactome/`**, so nothing is quoted from it and the verdicts on its two rows rest on
 the primary literature alone.
 
@@ -381,12 +316,7 @@ does not form a channel. What it gets wrong is at the edges:
    mouse **mCLCA1** — today's `Clca3a1`, a paralogue — under a human CLCA1 record, and one
    of them is worded so that the species is easy to miss ("CLCA1 expressed in HEK293 cells
    stably expressing mCLCA1"). Both abstracts were fetched and read to check this, and both
-   say plainly what they studied: [PMID:11850505 "RT-PCR demonstrated the expression of
-   mCLCA1 transcripts, but not mCLCA3 transcripts, in various murine smooth muscle cells
-   including portal vein, as well as cardiomyocytes"] and [PMID:11994272 "We have recently
-   compared the biophysical and pharmacological properties of native Ca(2+)-activated Cl(-)
-   currents in murine portal vein with mCLCA1 channels cloned from murine portal vein
-   myocytes"]. The trap is in their titles, both of which say "CLCA1" with no species
+   say plainly what they studied: [source: PMID:11850505 "RT-PCR demonstrated the expression of mCLCA1 transcripts, but not mCLCA3 transcripts, in various murine smooth muscle cells including portal vein, as well as cardiomyocytes"] and [source: PMID:11994272 "We have recently compared the biophysical and pharmacological properties of native Ca(2+)-activated Cl(-) currents in murine portal vein with mCLCA1 channels cloned from murine portal vein myocytes"]. The trap is in their titles, both of which say "CLCA1" with no species
    qualifier. One consequence worth flagging for future curation: the KCNMB1 interaction the
    Affinage record lists among CLCA1's partners was shown for the mouse paralogue, so whether
    human CLCA1 associates with KCNMB1 is untested as far as anything read here shows, and no

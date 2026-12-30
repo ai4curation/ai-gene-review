@@ -39,14 +39,12 @@ A0A2R8YCT7 but describing the gene). It is not cited as evidence.
 
 ### What is experimentally established for human DTD1
 
-- D-aminoacyl-tRNA deacylase activity of the purified N-terminal core [PMID:17264083 "core of DUE-B
-  is shown to display both D-aminoacyl-tRNA deacylase activity and"]. ATPase activity was also
+- D-aminoacyl-tRNA deacylase activity of the purified N-terminal core [source: PMID:17264083 "core of DUE-B is shown to display both D-aminoacyl-tRNA deacylase activity and"]. ATPase activity was also
   reported in the same paper. Abstract only.
 - Cellular protection against D-amino acids. Knockdown sensitizes HeLa cells to D-Tyr, D-Asp and
   D-Ser, and lowers tRNA(Tyr) and protein synthesis. The protein is enriched at the nuclear envelope
-  [PMID:18700836 "found that h-DTD (human DTD) is enriched in the nuclear envelope region of"].
-- Nuclear localization [PMID:15653697 "longer than its orthologs in yeast and worms and is primarily
-  nuclear"].
+  [source: PMID:18700836 "found that h-DTD (human DTD) is enriched in the nuclear envelope region of"].
+- Nuclear localization [source: PMID:15653697 "longer than its orthologs in yeast and worms and is primarily nuclear"].
 - DNA binding in vitro through the disordered C-terminus [PMID:17264083].
 - Leffak laboratory only: DUE binding at origins, interactions with Cdc45, TopBP1 and Treslin, the
   need for DTD1 in Cdc45 loading, and Cdc7/PP2A regulation (PMID:15653697, 20065034, 25258324,

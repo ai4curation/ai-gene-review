@@ -22,9 +22,7 @@ for this review:
   activity` (IDA), and it backs `GO:0009897 external side of plasma membrane`.
 
 The dimer is worth asserting despite the general rule against binding terms
-[PMID:11124260, "Allostery is probably favored by the quality of the dimer interface, by a
-long N-terminal alpha-helix from one monomer that embraces the other one, and similarly by
-the exchange of a residue from one monomer in the active site of the other."].
+[source: PMID:11124260 "Allostery is probably favored by the quality of the dimer interface, by a long N-terminal alpha-helix from one monomer that embraces the other one, and similarly by the exchange of a residue from one monomer in the active site of the other."].
 
 The paper also explains the isozyme's diagnostic chemistry [same, "In the neighborhood of
 the catalytic serine, the orientation of Glu-429, a residue unique to PLAP, and the
@@ -69,8 +67,7 @@ PLAP has no established physiological substrate. This is the most important thin
 the gene's annotation and is recorded as a `knowledge_gaps` entry on the core function
 rather than being papered over. The deep research is explicit that ALPL's PPi and
 mineralization functions must not be transferred here
-[file:human/ALPP/ALPP-deep-research-falcon.md, "**Not justified:** describing ALPP as the
-principal human skeletal PPi phosphatase."], and that what is solid is the localisation
+[source: file:human/ALPP/ALPP-deep-research-falcon.md "**Not justified:** describing ALPP as the principal human skeletal PPi phosphatase."], and that what is solid is the localisation
 [same, "The clearest native biological evidence instead places ALPP on the
 syncytiotrophoblast surface, with exceptionally strong induction toward term"].
 

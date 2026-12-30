@@ -19,16 +19,10 @@ Papers read: PMID:8397371, 8798744, 8947026, 9484836, 9674711, 9990854, 12408869
 ## Ligand class
 
 - HEK2 (EPHB3) binds and is activated by LERK-2 (ephrin-B1) and binds LERK-5 (ephrin-B2)
-  [PMID:8798744 "Within the group of LERKs, LERK-2 and -5 were shown to bind to HEK2"; "Membrane-bound
-  and soluble forms of LERK-2 were demonstrated to signal through HEK2 as judged by receptor
-  phosphorylation"].
-- Ephrin-B3 binds EphB3 with high affinity [PMID:9484836 "binding studies with the five
-  receptors known to bind other transmembrane ligands only revealed a high affinity interaction
-  of ephrin-B3 with EphB3"] (mouse proteins).
+  [source: PMID:8798744 "Within the group of LERKs, LERK-2 and -5 were shown to bind to HEK2"] [source: PMID:8798744 "Membrane-bound and soluble forms of LERK-2 were demonstrated to signal through HEK2 as judged by receptor phosphorylation"].
+- Ephrin-B3 binds EphB3 with high affinity [source: PMID:9484836 "binding studies with the five receptors known to bind other transmembrane ligands only revealed a high affinity interaction of ephrin-B3 with EphB3"] (mouse proteins).
 - Ephrin-B1 stimulation of EphB3 in 293 cells inhibits integrin-mediated adhesion
-  (kinase-dependent) and directional migration (kinase-independent) [PMID:15536074 "inhibition of
-  integrin-mediated cell adhesion and induction of cell rounding was kinase-dependent"; "both KD-
-  and WT-EphB3 significantly inhibited directional cell migration"].
+  (kinase-dependent) and directional migration (kinase-independent) [source: PMID:15536074 "inhibition of integrin-mediated cell adhesion and induction of cell rounding was kinase-dependent"] [source: PMID:15536074 "both KD- and WT-EphB3 significantly inhibited directional cell migration"].
 - So GO:0005005 (transmembrane-ephrin receptor activity) is the right ligand-class term.
 
 ## The PMID:8397371 rows
@@ -50,20 +44,14 @@ I read abstracts only for both papers.
 ## Signalling and biology
 
 - Tyr-614 is the major autophosphorylation and docking site for rasGAP, Crk and Fyn
-  [PMID:9674711 "a single amino acid substitution (Y614F) clearly reduces the phosphotyrosine
-  content of HEK2 and abrogates its ability to bind rasGAP, Crk and Fyn"].
-- Forward signalling for palate growth (mouse) [PMID:19032981 "We demonstrate that forward
-  signalling is essential for palatogenesis"].
-- Corpus callosum (mouse Sek4 = Ephb3) [PMID:8947026 "sek4 mutants have defects in corpus
-  callosum formation"].
-- Intestinal crypt positioning (mouse) [PMID:12408869 "In adult EphB3(-/-) mice, Paneth cells do
-  not follow their downward migratory path, but scatter along crypt and villus"].
+  [source: PMID:9674711 "a single amino acid substitution (Y614F) clearly reduces the phosphotyrosine content of HEK2 and abrogates its ability to bind rasGAP, Crk and Fyn"].
+- Forward signalling for palate growth (mouse) [source: PMID:19032981 "We demonstrate that forward signalling is essential for palatogenesis"].
+- Corpus callosum (mouse Sek4 = Ephb3) [source: PMID:8947026 "sek4 mutants have defects in corpus callosum formation"].
+- Intestinal crypt positioning (mouse) [source: PMID:12408869 "In adult EphB3(-/-) mice, Paneth cells do not follow their downward migratory path, but scatter along crypt and villus"].
 - Vascular remodelling (mouse, with EphB2) [PMID:9990854]; urorectal development [PMID:15223334];
   thymic epithelium [PMID:19598115]; spines [PMID:14691139].
 - NSCLC: forced activation suppresses migration and metastasis via RACK1/PP2A/Akt
-  [PMID:22314363 "Forced activation of EphB3 kinase in EphB3-overexpressing non-small-cell lung
-  cancer cells inhibits cell migratory capability in vitro as well as metastatic seeding in
-  vivo"].
+  [source: PMID:22314363 "Forced activation of EphB3 kinase in EphB3-overexpressing non-small-cell lung cancer cells inhibits cell migratory capability in vitro as well as metastatic seeding in vivo"].
 
 ## Rows whose source is doubtful
 

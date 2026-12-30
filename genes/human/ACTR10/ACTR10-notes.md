@@ -7,17 +7,17 @@ Human ACTR10 / ARP11 (also ACTR11, ARP10, hARP11), 417 aa, Swiss-Prot since 2003
 
 ACTR10 is the pointed-end capping subunit of **dynactin**, the ~1.2 MDa activator of
 cytoplasmic dynein-1. UniProt states what that end does
-[file:human/ACTR10/ACTR10-uniprot.txt "important for binding dynein-dynactin cargo adapters."]
+[source: file:human/ACTR10/ACTR10-uniprot.txt "important for binding dynein-dynactin cargo adapters."]
 and lists ACTR10 in the four-subunit pointed-end module
-[file:human/ACTR10/ACTR10-uniprot.txt "subunits: ACTR10, DCNT4, DCTN5 and DCTN6."],
+[source: file:human/ACTR10/ACTR10-uniprot.txt "subunits: ACTR10, DCNT4, DCTN5 and DCTN6."],
 with location `Cytoplasm, cytoskeleton` and family assignment
-[file:human/ACTR10/ACTR10-uniprot.txt "SIMILARITY: Belongs to the actin family."].
+[source: file:human/ACTR10/ACTR10-uniprot.txt "SIMILARITY: Belongs to the actin family."].
 Both the FUNCTION and SUBUNIT lines are `ECO:0000250|UniProtKB:I3LHK5`, i.e.
 by similarity to **pig** ACTR10 — the accession behind the pig dynactin cryo-EM series.
 
 The protein was discovered as the fourth, previously unrecognised subunit of dynactin's
 pointed-end complex, in bovine brain dynactin
-[PMID:10525537 "The p62 and p27 subunits are associated with two previously undetected dynactin subunits, p25 and a novel actin-related protein, Arp11, in dynactin"].
+[source: PMID:10525537 "The p62 and p27 subunits are associated with two previously undetected dynactin subunits, p25 and a novel actin-related protein, Arp11, in dynactin"].
 
 ## 2. The scientific crux: fold retained, one interface lost
 
@@ -29,12 +29,12 @@ NAME propagating into GO as an activity, and the mirror-image error is asserting
 
 **The nucleotide site is intact and occupied.** Eckley et al. predicted this from
 sequence in 1999
-[PMID:10525537 "a primordial core structure that contains nucleotide and metal binding elements"],
+[source: PMID:10525537 "a primordial core structure that contains nucleotide and metal binding elements"],
 and the structures bear it out. A nucleotide is modelled in the Arp11 chain in
 **19 of 24** deposited PDB entries that contain ACTR10, in the same maps where the
 Arp1 and β-actin chains of the same filament carry ADP — the strongest single
 statement being the methods line of the 3.37 Å pointed-end structure
-[PMID:36071160 "Based on our density, ATP-Mg was built into Arp11 and ADP-Mg was built into"]
+[source: PMID:36071160 "Based on our density, ATP-Mg was built into Arp11 and ADP-Mg was built into"]
 β-actin and the Arp1 subunits. Computing contacts from the 7Z8M coordinates gives
 **18** Arp11 residues within 4 Å of that ATP, laid out canonically for the actin fold
 (G21-E22-A23-F24…K26 ≡ actin G13-S14-G15-M16…K18; G142 ≡ actin G156; K211 ≡ actin
@@ -44,36 +44,36 @@ not decayed.
 
 **The polymerisation interface has gone.** Eckley et al.'s specific prediction was a
 large deletion of actin residues 38–57, the subdomain-2 loop on the pointed-end face
-[PMID:10525537 "The most conspicuous difference is a large deletion (actin residues 38–57) that eliminates an entire surface loop"],
+[source: PMID:10525537 "The most conspicuous difference is a large deletion (actin residues 38–57) that eliminates an entire surface loop"],
 against a conserved barbed-end face
-[PMID:10525537 "The Arp11 barbed-end face is generally well conserved and is not predicted to contain large insertions that would prevent interactions with the pointed end of an Arp1 (or actin) filament."],
+[source: PMID:10525537 "The Arp11 barbed-end face is generally well conserved and is not predicted to contain large insertions that would prevent interactions with the pointed end of an Arp1 (or actin) filament."],
 whence the conclusion
-[PMID:10525537 "The predicted structure of Arp11 suggests it will not form filaments by itself and will only interact with filaments of Arp1, or conventional actin, at their pointed ends."].
+[source: PMID:10525537 "The predicted structure of Arp11 suggests it will not form filaments by itself and will only interact with filaments of Arp1, or conventional actin, at their pointed ends."].
 In the alignment, **20/20** of actin positions 38–57 align to a gap in human ACTR10 —
 the prediction is confirmed exactly, 26 years on. The cryo-EM structures give the
 mechanism
-[PMID:25814576 "The bottom protofilament directly binds Arp11 which prevents further subunit addition because its subdomain-2 loop is too short"]
+[source: PMID:25814576 "The bottom protofilament directly binds Arp11 which prevents further subunit addition because its subdomain-2 loop is too short"]
 and
-[PMID:25814576 "Our structural data reveal how a single Arp11 subunit can cap both protofilaments."],
+[source: PMID:25814576 "Our structural data reveal how a single Arp11 subunit can cap both protofilaments."],
 with Arp11 the only capping element at that end
-[PMID:25814576 "Only Arp11 directly caps the pointed end"].
+[source: PMID:25814576 "Only Arp11 directly caps the pointed end"].
 Biochemically Arp11 binds Arp1 directly
-[PMID:12857853 "Recombinant Arp11 and Arp1 were demonstrated to interact by coprecipitation."],
+[source: PMID:12857853 "Recombinant Arp11 and Arp1 were demonstrated to interact by coprecipitation."],
 and in cells has no free pool
-[PMID:12857853 "Like Arp1, cytosolic Arp11 is found only in dynactin, suggesting that Arp11 and free cytosolic actin do not interact significantly."].
+[source: PMID:12857853 "Like Arp1, cytosolic Arp11 is found only in dynactin, suggesting that Arp11 and free cytosolic actin do not interact significantly."].
 That second sentence must not be read as "Arp11 cannot bind actin" — the immediately preceding
 clause reports the opposite result
-[PMID:12857853 "We tested the ability of Arp11 to interact with conventional actin and found it could coassemble."],
+[source: PMID:12857853 "We tested the ability of Arp11 to interact with conventional actin and found it could coassemble."],
 so the statement is about the absence of a free Arp11 pool in cells, not about binding capacity.
 The same paper raises an Arp2/3-like nucleation role as a hypothesis while arguing Arp1 needs no
 nucleator
-[PMID:12857853 "Arp1 has a vanishingly low critical concentration for polymerization (<1 nM) and assembles without a lag phase, suggesting nucleation is not required"],
+[source: PMID:12857853 "Arp1 has a vanishingly low critical concentration for polymerization (<1 nM) and assembles without a lag phase, suggesting nucleation is not required"],
 which is why no nucleation or polymerisation term is annotated here: not demonstrated, rather
 than excluded. See §14 — and note that the clause refuting the stronger claim was in the cached
 abstract all along, two lines above the sentence I quoted.
 
 Nucleotide binding is a defining property of the actin *fold*, not of actin alone
-[PMID:42439233 "While actin is defined by its ability to form dynamic filaments, bind and hydrolyze ATP, and serve as a major cytoskeletal scaffold, Arps and actin-like proteins have evolved specialized roles in cytoplasmic and nuclear protein complexes."],
+[source: PMID:42439233 "While actin is defined by its ability to form dynamic filaments, bind and hydrolyze ATP, and serve as a major cytoskeletal scaffold, Arps and actin-like proteins have evolved specialized roles in cytoplasmic and nuclear protein complexes."],
 so retention of the site in a divergent member is not itself surprising — what is
 notable is that no one has annotated it.
 
@@ -93,33 +93,33 @@ Three strands, of quite different strength.
 
 *Structural (strongest).* Arp11 caps the pointed end and is the platform on which the
 rest of the pointed-end module assembles
-[PMID:25814576 "Arp11 binds p25, p27 and p62 to form the pointed end complex"],
-[PMID:33734450 "The p62 saddle wraps around the Arp11 subunit at the end of dynactin"].
+[source: PMID:25814576 "Arp11 binds p25, p27 and p62 to form the pointed end complex"],
+[source: PMID:33734450 "The p62 saddle wraps around the Arp11 subunit at the end of dynactin"].
 Arp11 is recruited by a composite site made by the terminal Arp1 and β-actin subunits
-[PMID:25814576 "The unique interface formed by Arp1-I and β-actin-H specifically recruits Arp11."],
+[source: PMID:25814576 "The unique interface formed by Arp1-I and β-actin-H specifically recruits Arp11."],
 and is the most divergent family member
-[PMID:25814576 "the most evolutionarily distant of all the actin related proteins"].
+[source: PMID:25814576 "the most evolutionarily distant of all the actin related proteins"].
 
 *Complex integrity (functional, monkey Cos7 RNAi).* Yeh & Schroer showed Arp11 is
 required for dynactin to exist at all
-[PMID:22918948 "Arp11 and p62 were found to be essential for preservation of dynactin structure, whereas p150Glued, p27, and p25 were not."],
+[source: PMID:22918948 "Arp11 and p62 were found to be essential for preservation of dynactin structure, whereas p150Glued, p27, and p25 were not."],
 which is why Arp11 knockdown is used as a proxy for whole-dynactin loss
-[PMID:22918948 "Cells lacking dynactin (Arp11 RNAi) showed a redistribution of EEA1 punctae from the cell center toward the periphery"];
+[source: PMID:22918948 "Cells lacking dynactin (Arp11 RNAi) showed a redistribution of EEA1 punctae from the cell center toward the periphery"];
 cross-linking places Arp11 at the centre of the module
-[PMID:22918948 "These results indicate Arp11 contacts both p62 and p25 directly"],
-[PMID:22918948 "Together these approaches revealed that the pointed-end complex contains two distinct binding activities, comprising the subunit pairs p62/Arp11 and p27/p25."].
+[source: PMID:22918948 "These results indicate Arp11 contacts both p62 and p25 directly"],
+[source: PMID:22918948 "Together these approaches revealed that the pointed-end complex contains two distinct binding activities, comprising the subunit pairs p62/Arp11 and p27/p25."].
 
 *Cargo coupling (zebrafish genetics).* A forward screen gave `actr10` mutants with a
 cargo-selective retrograde defect
-[PMID:28414272 "Analysis of cargo localization and movement in the actr10 mutant revealed clustering of mitochondria, but not other cargos analyzed, at microtubule plus ends due to failed retrograde mitochondrial movement."],
+[source: PMID:28414272 "Analysis of cargo localization and movement in the actr10 mutant revealed clustering of mitochondria, but not other cargos analyzed, at microtubule plus ends due to failed retrograde mitochondrial movement."],
 traced to the linkage step
-[PMID:28414272 "Furthermore, we demonstrated that abnormal mitochondrial movement in actr10 mutants is due to failed attachment of mitochondria to the dynein-dynactin complex in the absence of Actr10."],
+[source: PMID:28414272 "Furthermore, we demonstrated that abnormal mitochondrial movement in actr10 mutants is due to failed attachment of mitochondria to the dynein-dynactin complex in the absence of Actr10."],
 with a separation-of-function construct
-[PMID:28414272 "Importantly, Actr10 engineered to lack the dynactin binding domain maintains mitochondrial interaction, hinting at a specific role for Actr10 in mediating dynactin-mitochondria interaction."].
+[source: PMID:28414272 "Importantly, Actr10 engineered to lack the dynactin binding domain maintains mitochondrial interaction, hinting at a specific role for Actr10 in mediating dynactin-mitochondria interaction."].
 Consequence for organelle homeostasis
-[PMID:33376159 "In contrast, inhibition of retrograde mitochondrial movement in the actr10nl15 mutant line leads to a significant reduction of mitochondrial load in the soma and an accumulation of this organelle in axon terminals"].
+[source: PMID:33376159 "In contrast, inhibition of retrograde mitochondrial movement in the actr10nl15 mutant line leads to a significant reduction of mitochondrial load in the soma and an accumulation of this organelle in axon terminals"].
 A second `actr10` allele shows the generic dynactin phenotypes too
-[PMID:29073112 "This mutation in actr10, which encodes the Arp11 protein, results in dynein/dynactin loss-of-function phenotypes, such as photoreceptor loss and aberrant melanosome distribution in pigment cells."],
+[source: PMID:29073112 "This mutation in actr10, which encodes the Arp11 protein, results in dynein/dynactin loss-of-function phenotypes, such as photoreceptor loss and aberrant melanosome distribution in pigment cells."],
 so the cargo-selectivity of the `nl15` allele should not be over-read as ACTR10 being
 a mitochondria-only subunit.
 
@@ -132,9 +132,9 @@ tolerates partial Arp11 loss better than Cos7 dynactin.
 
 Human dynactin was purified and solved for the first time in 2025 using a *Chlamydia*
 effector as an affinity handle
-[PMID:40186871 "By exploiting Dre1 as an affinity reagent, we purified dynactin from human cell culture and solved the first cryo-EM structure of human dynactin."],
+[source: PMID:40186871 "By exploiting Dre1 as an affinity reagent, we purified dynactin from human cell culture and solved the first cryo-EM structure of human dynactin."],
 after AP-MS from HEK293T recovered
-[PMID:40186871 "all 11 subunits of the host dynactin complex"].
+[source: PMID:40186871 "all 11 subunits of the host dynactin complex"].
 Human ACTR10 (Q9NZ32) is chain J of the deposited models 9B7J and 9B85. GOA still
 carries `GO:0005869 dynactin complex` for human ACTR10 only as **IBA**; the annotation
 is correct but under-evidenced, and an **IDA** from PMID:40186871 is now available.
@@ -164,17 +164,17 @@ deeper node that groups ARP11 with the nuclear ARPs.
 
 The subfamily boundary being crossed is not my own construction. The Arps pair up by
 function — Arp1 with Arp11 in dynactin, Arp7 with Arp9 in the nuclear remodellers
-[PMID:16291862 "consistent with the general pattern of paired Arps engaged in related functions (Arp2/Arp3 and Arp7/Arp9)"]
+[source: PMID:16291862 "consistent with the general pattern of paired Arps engaged in related functions (Arp2/Arp3 and Arp7/Arp9)"]
 — and the current family review draws the same three-way split, with dynactin's Arps
 cytoplasmic
-[PMID:42439233 "whereas the dynactin complex, containing Arp1 and Arp11, functions as an activator and cargo-adaptor for dynein-dependent intracellular transport"],
+[source: PMID:42439233 "whereas the dynactin complex, containing Arp1 and Arp11, functions as an activator and cargo-adaptor for dynein-dependent intracellular transport"],
 a nuclear group
-[PMID:42439233 "In the nucleus, multiple Arps, actin, and actin-like proteins are incorporated into large ATP-dependent chromatin-remodelling and histone-modifying complexes"],
+[source: PMID:42439233 "In the nucleus, multiple Arps, actin, and actin-like proteins are incorporated into large ATP-dependent chromatin-remodelling and histone-modifying complexes"],
 and a testis group covering ACTL7A
-[PMID:42439233 "many of which exhibit tissue-specific expression, particularly in the testis, and are associated with spermiogenesis and male fertility"].
+[source: PMID:42439233 "many of which exhibit tissue-specific expression, particularly in the testis, and are associated with spermiogenesis and male fertility"].
 Arp10p being the yeast ARP11 is likewise established, not assumed
-[PMID:16291862 "Using both genetic and biochemical approaches, we demonstrate that Arp10p is the functional yeast homologue of Arp11, suggesting the possible existence of a pointed-end complex in yeast."],
-[PMID:16291862 "Conversely, Arp10p stabilizes the dynactin complex by association with the Arp1p filament pointed end."],
+[source: PMID:16291862 "Using both genetic and biochemical approaches, we demonstrate that Arp10p is the functional yeast homologue of Arp11, suggesting the possible existence of a pointed-end complex in yeast."],
+[source: PMID:16291862 "Conversely, Arp10p stabilizes the dynactin complex by association with the Arp1p filament pointed end."],
 which is why `SGD:S000002513` on the `GO:0005200` row counts as an ortholog transfer and
 `SGD:S000004636` on the nucleus row does not.
 
@@ -240,7 +240,7 @@ Reasons this is not credible for ACTR10:
    pattern and that ACTB carried nothing. Both were wrong; §11 records how the module
    found it.)
 3. It has already misled a downstream paper. A 2024 HCC study describes ACTR10 as
-   [PMID:39697424 "ACTR10 is predicted to involve in the retrograde axonal transport of mitochondria and is suggested to be present in the cytosol, extracellular region and secretory granules."]
+   [source: PMID:39697424 "ACTR10 is predicted to involve in the retrograde axonal transport of mitochondria and is suggested to be present in the cytosol, extracellular region and secretory granules."]
    — reading the GO annotations back out as ACTR10 biology. That is the concrete cost
    of leaving them in place.
 
@@ -582,7 +582,7 @@ the argument, which is the structural fix: a one-sided quote set is the symptom.
 
 **One more datum from the full text (🔵 4).** The paper maps a minimal actin-binding
 fragment
-[PMID:12857853 "We identified a minimal actin-binding fragment as amino acids 23–137, which corresponds roughly to subdomains 1 and 2 in conventional actin"],
+[source: PMID:12857853 "We identified a minimal actin-binding fragment as amino acids 23–137, which corresponds roughly to subdomains 1 and 2 in conventional actin"],
 i.e. subdomains 1–2 carry Arp11's actin-binding surface. This does **not** conflict with the
 subdomain-2 loop being deleted: the missing element is actin's 38–57 surface loop, a
 sub-feature within subdomain 2, not the subdomain itself, and its absence is what stops a

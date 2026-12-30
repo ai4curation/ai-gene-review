@@ -22,10 +22,10 @@ All primary experimental evidence comes from one paper, PMID:28719601 (Li et al.
 CLIC; full text cached):
 
 - Localization: endogenous C7orf55 immunostaining co-localizes with mito-dsRed in HeLa
-  [PMID:28719601 "First, we confirmed mitochondrial localization (Fig 6A) by immunostaining with antibodies to endogenous C7orf55"].
+  [source: PMID:28719601 "First, we confirmed mitochondrial localization (Fig 6A) by immunostaining with antibodies to endogenous C7orf55"].
 - Knockout/rescue in K562: CRISPR KO reduces ATP5A/ATP5B levels, fully assembled complex V
   (BN-PAGE) and in-gel ATPase activity; all rescued by CRISPR-resistant cDNA
-  [PMID:28719601 "All the defects in complex V were entirely rescued by the reintroduction of a CRISPR-resistant version of C7orf55"].
+  [source: PMID:28719601 "All the defects in complex V were entirely rescued by the reintroduction of a CRISPR-resistant version of C7orf55"].
   Complex specificity: the other OXPHOS complexes were assayed and the defect was
   described as a specific destabilization of complex V.
 - Interaction: FLAG-IP/MS of mitochondria-rich fraction, confirmed by reciprocal co-IP
@@ -52,7 +52,7 @@ Supporting/independent (non-primary) human evidence:
 - Yeast Fmc1 (P40491) is NOT in PTHR31716: UniProt REST (queried 2026-10-21) places it in
   PTHR28015:SF1. The two are linked only by the Pfam LYR_2 domain (PF13233, also present
   in Q96HJ9) and the Li et al. note that human and yeast proteins show no BLASTP-detectable
-  homology [PMID:28719601 "however these short human and yeast proteins have no sequence homology detectable via BLASTP"].
+  homology [source: PMID:28719601 "however these short human and yeast proteins have no sequence homology detectable via BLASTP"].
   Therefore yeast-specific findings (matrix localization, heat-stress-conditional
   requirement, suppression by Atp12 overexpression; PMID:11096112) are NOT transferred
   to human FMC1. The functional parallel (Fmc1–Atp12 in yeast; FMC1–ATPAF2 in human) is

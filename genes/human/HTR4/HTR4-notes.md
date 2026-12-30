@@ -13,9 +13,7 @@ Sources read:
 - Reactome R-HSA-379044, R-HSA-744886, R-HSA-744887 cached at HEAD; R-HSA-390931 not cached.
 
 Key findings:
-- Core: Gs-coupled serotonin receptor [PMID:9603189 "The four splice variants transiently expressed in COS-7 cells
-  displayed an identical 5-HT4 pharmacological profile and showed a similar ability to stimulate adenylyl cyclase
-  activity in the presence of 5-HT."]. GO has no Gs-coupled serotonin receptor term, so GO:0004993 is the core MF.
+- Core: Gs-coupled serotonin receptor [source: PMID:9603189 "The four splice variants transiently expressed in COS-7 cells displayed an identical 5-HT4 pharmacological profile and showed a similar ability to stimulate adenylyl cyclase activity in the presence of 5-HT."]. GO has no Gs-coupled serotonin receptor term, so GO:0004993 is the core MF.
 - HTR4 also forms a Gi1 complex in vitro [PMID:35714614]; the IBA adenylate cyclase-inhibiting pathway row is kept
   non-core rather than overruled.
 - Gut roles (motility, mucus, barrier) kept non-core.

@@ -24,9 +24,9 @@ was checked against this review on 2026-10-11.
   while maintaining it at G6PC1, so it is not purely an activator.
 
 - Orphan nuclear receptor TF, DNA binding as homodimer, constitutive fatty-acid ligand
-  [PMID:12193589 "fatty acids are endogenous ligands for HNF4 alpha"]; activates apolipoprotein and hepatic genes
-  [PMID:7615825 "dramatically stimulates apoAI gene expression in Caco-2 cells but not in HepG2"].
-- Beta cell / HI: [PMID:17407387 "Mice with pancreatic beta-cell deletion of Hnf4a had hyperinsulinaemia in utero and hyperinsulinaemic hypoglycaemia at birth"].
+  [source: PMID:12193589 "fatty acids are endogenous ligands for HNF4 alpha"]; activates apolipoprotein and hepatic genes
+  [source: PMID:7615825 "dramatically stimulates apoAI gene expression in Caco-2 cells but not in HepG2"].
+- Beta cell / HI: [source: PMID:17407387 "Mice with pancreatic beta-cell deletion of Hnf4a had hyperinsulinaemia in utero and hyperinsulinaemic hypoglycaemia at birth"].
 - Core: nuclear receptor activity (GO:0004879) / DNA-binding transcription activator activity, RNA pol II-specific;
   positive regulation of transcription by RNA polymerase II; nucleus.
 - regulation of insulin secretion (GO:0050796) kept NON-CORE: HNF4A acts upstream through target-gene transcription,

@@ -6,7 +6,7 @@ ENDOU (Endonuclease, Poly(U) specific) encodes a uridylate-specific endoribonucl
 ## Primary Function and Biochemical Properties
 
 ### Endoribonuclease Activity
-- **Primary function**: Uridylate-specific endoribonuclease that cleaves single-stranded RNA at uridine-rich sequences [PMID:18936097 "The tumor marker human placental protein 11 is an endoribonuclease"]
+- **Primary function**: Uridylate-specific endoribonuclease that cleaves single-stranded RNA at uridine-rich sequences "The tumor marker human placental protein 11 is an endoribonuclease" (PMID:18936097)
 - **Substrate specificity**: Preferentially cleaves at UU or GU dinucleotides [source: PMID:18936097 "cleaves single stranded RNA in a Mn(2+)-dependent manner at uridylates, to produce molecules with 2',3'-cyclic phosphate ends."]
 - **Metal cofactor requirement**: Mn²⁺-dependent activity, unlike classical RNase A [source: file:human/ENDOU/ENDOU-deep-research.md "Mn²⁺-dependent RNA cleavage at uridines"] (PMID:18936097)
 - **Cleavage products**: Generates 2′,3′-cyclic phosphate termini on cleaved RNA fragments [source: PMID:18936097 "to produce molecules with 2',3'-cyclic phosphate ends."]
@@ -14,28 +14,28 @@ ENDOU (Endonuclease, Poly(U) specific) encodes a uridylate-specific endoribonucl
 ### Catalytic Mechanism
 - **Active site**: Contains a conserved His–His–Lys catalytic triad similar to RNase A
 - **Enzymatic classification**: EC 3.1.-.- (endoribonuclease) and EC 4.6.1.- (lyase activity)
-- **NOT a protease**: Despite original annotation, ENDOU has no detectable serine protease activity [PMID:18936097 "PP11 Has No Detectable Serine Protease Activity"]
+- **NOT a protease**: Despite original annotation, ENDOU has no detectable serine protease activity [source: PMID:18936097 "PP11 Has No Detectable Serine Protease Activity"]
 
 ## Structural Features
 
 ### Domain Architecture
-- **Signal peptide**: N-terminal hydrophobic signal sequence (18 amino acids) for secretion [PMID:2350438 "typical hydrophobic signal sequence of 18 amino acids"]
-- **Somatomedin B domain**: Contains a single somatomedin B domain at the N-terminus [PMID:1710108 "presence of a single somatomedin B domain in the recently cloned placental protein 11"]
+- **Signal peptide**: N-terminal hydrophobic signal sequence (18 amino acids) for secretion [source: PMID:2350438 "typical hydrophobic signal sequence of 18 amino acids"]
+- **Somatomedin B domain**: Contains a single somatomedin B domain at the N-terminus [source: PMID:1710108 "presence of a single somatomedin B domain in the recently cloned placental protein 11"]
 - **EndoU domain**: C-terminal endoribonuclease domain with conserved His–His–Lys catalytic triad
 - **Total length**: 410 amino acids (approximately 46.9 kDa mature protein)
 
 ### Evolutionary Conservation
 - **Homologs**: Related to Xenopus XendoU and viral coronavirus Nsp15 endoribonucleases
 - **Conservation**: EndoU family proteins are evolutionarily conserved across eukaryotes and some viruses
-- **Functional rescue**: Human ENDOU can rescue Drosophila Arlr mutants, demonstrating functional conservation [PMID:37803019 "human ENDOU can rescue arlr mutants"]
+- **Functional rescue**: Human ENDOU can rescue Drosophila Arlr mutants, demonstrating functional conservation [source: PMID:37803019 "human ENDOU can rescue arlr mutants"]
 
 ## Expression Patterns and Cellular Localization
 
 ### Tissue-Specific Expression
 - **Placenta**: Highly expressed in placental syncytiotrophoblasts [PMID:2350438; quoted from the paper, not in our copy: abundant expression of PP11 in syncytiotrophoblast]
 - **Tumor tissues**: Aberrantly expressed in various cancers, particularly ovarian carcinomas
-  - 66.7% of mucinous ovarian cystadenocarcinomas express PP11 [PMID:6755403 "PP11 in 66.7%"]
-  - 57.1% of serous ovarian cystadenocarcinomas express PP11 [PMID:6755403 "PP11 in 57.1%"]
+  - 66.7% of mucinous ovarian cystadenocarcinomas express PP11 [source: PMID:6755403 "PP11 in 66.7%"]
+  - 57.1% of serous ovarian cystadenocarcinomas express PP11 [source: PMID:6755403 "PP11 in 57.1%"]
 - **Normal tissues**: Generally low expression in most adult tissues except placenta
 
 ### Subcellular Localization
@@ -52,10 +52,10 @@ ENDOU (Endonuclease, Poly(U) specific) encodes a uridylate-specific endoribonucl
 - **Post-transcriptional regulation**: Implicated in post-transcriptional gene silencing [GO:0016441]
 
 ### Lipid Homeostasis (Novel Function)
-- **Lipid metabolism regulation**: Acts as a negative regulator of lipolysis [PMID:37803019 "The endoribonuclease Arlr is required to maintain lipid homeostasis by downregulating lipolytic genes during aging"]
+- **Lipid metabolism regulation**: Acts as a negative regulator of lipolysis "The endoribonuclease Arlr is required to maintain lipid homeostasis by downregulating lipolytic genes during aging" (PMID:37803019)
 - **mRNA degradation mechanism**: Degrades mRNAs of lipolytic genes to maintain lipid storage
-- **Age-related function**: Drosophila ortholog (Arlr) is essential for lipid accumulation during aging [PMID:37803019 "high expression levels of Arlr during aging are essential for lipid accumulation in LDs"]
-- **Functional conservation**: Human ENDOU can rescue lipid defects in Drosophila Arlr mutants [PMID:37803019 "human ENDOU also act as negative regulators of lipolysis"]
+- **Age-related function**: Drosophila ortholog (Arlr) is essential for lipid accumulation during aging [source: PMID:37803019 "high expression levels of Arlr during aging are essential for lipid accumulation in LDs"]
+- **Functional conservation**: Human ENDOU can rescue lipid defects in Drosophila Arlr mutants [source: PMID:37803019 "human ENDOU also act as negative regulators of lipolysis"]
 
 ### Immune System Function
 - **B cell tolerance**: Mouse studies suggest role in activation-induced cell death (AICD) of B cells
@@ -64,7 +64,7 @@ ENDOU (Endonuclease, Poly(U) specific) encodes a uridylate-specific endoribonucl
 ## Disease Associations
 
 ### Cancer Biology
-- **Tumor marker**: Originally identified as a diagnostic tumor marker [PMID:2350438 "putative serine protease with diagnostic significance as a tumor marker"]
+- **Tumor marker**: Originally identified as a diagnostic tumor marker "putative serine protease with diagnostic significance as a tumor marker" (PMID:2350438)
 - **Oncofetal expression**: Expression pattern similar to oncofetal antigens (high in tumors and placenta, low in normal adult tissues)
 - **Ovarian cancer**: Particularly elevated in ovarian adenocarcinomas [PMID:6755403]
 - **Diagnostic potential**: Proposed as molecular marker for tumor diagnosis
@@ -127,7 +127,7 @@ Attempted a **fresh** falcon deep research run (`deep_research_wrapper.py human 
 
 Instead I re-mined the **existing** falcon deep research (`ENDOU-deep-research-falcon.md`, generated 2026-05-29). Its core findings were already incorporated (endoribonuclease activity, 2',3'-cyclic phosphate products, Mn2+/Ca2+, catalytic residues, syncytiotrophoblast/cytoplasm localization, PE-FGR upregulation, Drosophila Arlr rescue, RNase-A evolutionary link). The one genuinely new dimension was an **oncology** angle, which I verified against PubMed and incorporated:
 
-- **PMID:33614471** (Xu et al., Front Oncol 2021, DOI 10.3389/fonc.2020.522332): ENDOU is downregulated in HNSCC and acts as a **tumor suppressor** — overexpression inhibits proliferation and migration of FaDu/Cal-27 cells; independent survival marker; lower in HPV+ tumors. [PMID:33614471 "In-vitro ENDOU overexpression inhibited FaDu and Cal-27 cells proliferation and migration, indicating its tumor-suppressing role in HNSCC progression"]
-- **PMID:34712364** (Bašić et al., Oncol Lett 2021, DOI 10.3892/ol.2021.13101): ENDOU downregulated in cervical SCC (1% IHC positivity in tumors vs 40% in non-tumor). [PMID:34712364 "demonstrating 1% positivity in tumors and 40% positivity in non-tumor"]
+- **PMID:33614471** (Xu et al., Front Oncol 2021, DOI 10.3389/fonc.2020.522332): ENDOU is downregulated in HNSCC and acts as a **tumor suppressor** — overexpression inhibits proliferation and migration of FaDu/Cal-27 cells; independent survival marker; lower in HPV+ tumors. [source: PMID:33614471 "In-vitro ENDOU overexpression inhibited FaDu and Cal-27 cells proliferation and migration, indicating its tumor-suppressing role in HNSCC progression"]
+- **PMID:34712364** (Bašić et al., Oncol Lett 2021, DOI 10.3892/ol.2021.13101): ENDOU downregulated in cervical SCC (1% IHC positivity in tumors vs 40% in non-tumor). [source: PMID:34712364 "demonstrating 1% positivity in tumors and 40% positivity in non-tumor"]
 
 Both PMIDs were fetched/cached (full text from PMC) and added to `references:` with `reference_review`. I deliberately did **not** mint new core GO annotations (e.g. GO:0008285 negative regulation of cell population proliferation) from these single cancer-cell-line/expression studies — that would be over-annotation and inconsistent with ENDOU's physiological core function. The oncofetal-marker-vs-tumor-suppressor tension is captured as a new `suggested_questions` entry.

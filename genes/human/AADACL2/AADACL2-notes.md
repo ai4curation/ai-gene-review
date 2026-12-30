@@ -28,8 +28,8 @@ in this case
 the emptiness is corroborated rather than taken on trust — the only literature statement
 about AADACL2's function is that there isn't one:
 
-- [PMID:35736449 "The AADAC family comprises five members, including AADAC and four AADAC-like (AADACL1-4) proteins."]
-- [PMID:35736449 "all other members of the AADACL protein family, AADACL2, AADACL3, and AADACL4, have so far been only poorly investigated and no functional roles can be concluded"]
+- [source: PMID:35736449 "The AADAC family comprises five members, including AADAC and four AADAC-like (AADACL1-4) proteins."]
+- [source: PMID:35736449 "all other members of the AADACL protein family, AADACL2, AADACL3, and AADACL4, have so far been only poorly investigated and no functional roles can be concluded"]
 
 The three UniProt `RN` references are all large-scale sequencing (PMID:17974005 German cDNA
 consortium, which supplied isoform 2; PMID:16641997 chromosome 3; PMID:15489334 MGC, which
@@ -40,10 +40,10 @@ functional/biochemical data, not that there are no data.
 Two genetic associations exist and neither supports a GO annotation:
 
 - Psoriasis exome-indel screen in 32,043 Chinese Han individuals:
-  [PMID:31078570 "identified KIAA0319, RELN, NCAPG, ABO, AADACL2, LMAN1, FLG, HERC5, CCDC66, LEKR1, AFF3, ABCG2, ANXA7, SYTL2,GIPR, METTL1, and FYCO1 as unreported genes for psoriasis"]
+  [source: PMID:31078570 "identified KIAA0319, RELN, NCAPG, ABO, AADACL2, LMAN1, FLG, HERC5, CCDC66, LEKR1, AFF3, ABCG2, ANXA7, SYTL2,GIPR, METTL1, and FYCO1 as unreported genes for psoriasis"]
 - SIREN ischemic-stroke GWAS in indigenous Africans:
-  [PMID:38317187 "We observed genome-wide significant (P-value < 5.0E-8) SNPs associations near AADACL2 and miRNA (MIR5186) genes in chromosome 3"], with
-  [PMID:38317187 "The putative genes near AADACL2, MIR5186, and MIR4458 genes were protective and novel"]
+  [source: PMID:38317187 "We observed genome-wide significant (P-value < 5.0E-8) SNPs associations near AADACL2 and miRNA (MIR5186) genes in chromosome 3"], with
+  [source: PMID:38317187 "The putative genes near AADACL2, MIR5186, and MIR4458 genes were protective and novel"]
 
 The stroke signal is explicitly *near* the gene, not in it. A skin-expressed gene surfacing
 in a psoriasis screen is at least tissue-coherent; a locus association is not a function.
@@ -52,13 +52,13 @@ in a psoriasis screen is at least tissue-coherent; a locus association is not a 
 
 AADAC is the characterised member: a liver/intestine enzyme that hydrolyses both amide bonds
 of arylacetamide xenobiotics and ester bonds of diglycerides, and it is
-[PMID:35736449 "AADAC is a type II membrane glycoprotein, facing with its active side to the lumen of the endoplasmic reticulum (ER)"].
+[source: PMID:35736449 "AADAC is a type II membrane glycoprotein, facing with its active side to the lumen of the endoplasmic reticulum (ER)"].
 AADACL1/NCEH1/KIAA1363 is the other characterised member and is likewise membrane-anchored:
-[PMID:35736449 "KIAA1363 contains a putative N-terminal transmembrane domain consisting of a 23 amino acid"]-long
+[source: PMID:35736449 "KIAA1363 contains a putative N-terminal transmembrane domain consisting of a 23 amino acid"]-long
 hydrophobic stretch. The review also notes
-[PMID:35736449 "the conserved structural homologies of the catalytic domain of KIAA1363, as well as AADAC to that of HSL"]
+[source: PMID:35736449 "the conserved structural homologies of the catalytic domain of KIAA1363, as well as AADAC to that of HSL"]
 (hormone-sensitive lipase) — the GDXG / HSL-like α/β-hydrolase clan that AADACL2 belongs to
-per [file:human/AADACL2/AADACL2-uniprot.txt "Belongs to the 'GDXG' lipolytic enzyme family."].
+per [source: file:human/AADACL2/AADACL2-uniprot.txt "Belongs to the 'GDXG' lipolytic enzyme family."].
 
 Expression: HPA reports AADACL2 as skin-restricted (`Tissue enriched (skin)`,
 "detected in single", 10.1 nTPM in skin) — the most tissue-restricted member of the family
@@ -72,12 +72,12 @@ skin-associated expansion of the AADAC family.
 The campaign's standing warning is that a domain's *name* becomes an activity in GO. The
 mirror-image error is to dismiss such a call without checking the residues. Here the residues
 are present:
-[file:human/AADACL2/AADACL2-uniprot.txt "FT   ACT_SITE        189"], 341 and 371 (Ser-Asp-His),
+[source: file:human/AADACL2/AADACL2-uniprot.txt "ACT_SITE 189"], 341 and 371 (Ser-Asp-His),
 an oxyanion-hole motif at
-[file:human/AADACL2/AADACL2-uniprot.txt "FT   MOTIF           111..113"], a `GDSSG` nucleophile
+[source: file:human/AADACL2/AADACL2-uniprot.txt "MOTIF 111..113"], a `GDSSG` nucleophile
 elbow at 187-191, a conserved 116-338 disulfide, and a PROSITE `PS01174` GDXG-lipase-serine
 match. The reciprocal alignment test in
-[file:human/AADACL2/AADACL2-bioinformatics/RESULTS.md "Eight of the fifteen sources with annotated active sites map all three residues onto"]
+[source: file:human/AADACL2/AADACL2-bioinformatics/RESULTS.md "Eight of the fifteen sources with annotated active sites map all three residues onto"]
 AADACL2's own annotated triad. Those eight are the seven closest sources plus *M. tuberculosis*
 LipN at 26.1% identity, and every source that fails lies at 26.5% identity or below, where the
 global alignment loses register in the C-terminal half. They include three independently
@@ -127,7 +127,7 @@ winner would have been a guess dressed as a finding.
 
 Isoform 2 (Q6P093-3) replaces residues 47-53 and deletes 54-401, and UniProt flags it as
 likely NMD-degraded:
-[file:human/AADACL2/AADACL2-uniprot.txt "premature stop codon in the mRNA, leading to nonsense-mediated mRNA"]
+[source: file:human/AADACL2/AADACL2-uniprot.txt "premature stop codon in the mRNA, leading to nonsense-mediated mRNA"]
 decay. It cannot be catalytically active (it stops before Ser189), so no annotation should be
 attributed to it. All annotations here concern isoform 1 (Q6P093-1), the MANE-Select product.
 

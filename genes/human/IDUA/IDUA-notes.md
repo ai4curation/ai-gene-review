@@ -10,8 +10,8 @@ sequential steps of lysosomal GAG catabolism.
 
 - FUNCTION (UniProt): "Lysosomal hydrolase responsible for the degradation of the glycosaminoglycans heparan sulfate and dermatan sulfate." [ECO:0000269|PubMed:7998955]
 - CATALYTIC ACTIVITY (UniProt): "Hydrolysis of unsulfated alpha-L-iduronosidic linkages in dermatan sulfate.; EC=3.2.1.76"
-- [PMID:24036510 "IDUA participates in the stepwise degradation of the glycosaminoglycans (GAGs) heparan sulphate and dermatan sulphate, by removing a single α-L-iduronyl residue from the non-reducing ends of these complex polysaccharides."]
-- [PMID:24036510 "IDUA is an α-retaining glycoside hydrolase with strict substrate specificity for L-IdoA"] — retaining double-displacement mechanism, nucleophile Glu299, general acid/base Glu182.
+- [source: PMID:24036510 "IDUA participates in the stepwise degradation of the glycosaminoglycans (GAGs) heparan sulphate and dermatan sulphate, by removing a single α-L-iduronyl residue from the non-reducing ends of these complex polysaccharides."]
+- [source: PMID:24036510 "IDUA is an α-retaining glycoside hydrolase with strict substrate specificity for L-IdoA"] — retaining double-displacement mechanism, nucleophile Glu299, general acid/base Glu182.
 - Structure: three domains (TIM barrel with active site, beta-sandwich, fibronectin type III). N-glycan at Asn372 forms part of the substrate-binding pocket and is required for full activity [PMID:23959878, PMID:24036510].
 - Subcellular location: Lysosome (UniProt SUBCELLULAR LOCATION: Lysosome; lysosomal lumen GO:0043202). Trafficked via M6P pathway. Monomer.
 
@@ -20,8 +20,7 @@ Deficiency causes mucopolysaccharidosis type I (MPS I): MPS1H (Hurler, MIM:60701
 MPS1H/S (Hurler-Scheie, MIM:607015, intermediate), MPS1S (Scheie, MIM:607016, attenuated).
 Urinary excretion of dermatan sulfate and heparan sulfate. Many missense variants curated in UniProt.
 Mouse Idua-/- accumulates HS with a terminal iduronic-acid-capped disaccharide
-[PMID:21873421 "representing the terminal iduronic acid residue capping the non-reducing end
-of the HS chain, where no further degradation can occur in the absence of Idua"].
+[source: PMID:21873421 "representing the terminal iduronic acid residue capping the non-reducing end of the HS chain, where no further degradation can occur in the absence of Idua"].
 
 ## Annotation review summary
 - MF GO:0003940 L-iduronidase activity: core. Supported by IDA (PMID:24036510), EXP (PMID:23959878),

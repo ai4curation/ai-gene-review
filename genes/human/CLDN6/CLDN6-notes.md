@@ -7,8 +7,7 @@ publications. Human experimental literature in GOA is limited to HCV-entry work 
 - Tetraspan claudin (4 TM, 2 extracellular loops, cytoplasmic termini with PDZ-binding motif).
 - UniProt: "SUBCELLULAR LOCATION: Cell junction, tight junction ... Cell membrane; Multi-pass membrane protein".
 - Receptor-active claudin pools associating with CD81 are basolateral rather than junctional in polarized
-  hepatoma cells [PMID:20375010 "Claudin-1 associated with CD81 at the basolateral membrane of polarized
-  HepG2 cells"] — relevant to surface accessibility.
+  hepatoma cells [source: PMID:20375010 "Claudin-1 associated with CD81 at the basolateral membrane of polarized HepG2 cells"] — relevant to surface accessibility.
 - Oncofetal expression: fetal epithelia, silent in adult, re-expressed in germ-cell/ovarian tumours
   (CAR-T and antibody target).
 

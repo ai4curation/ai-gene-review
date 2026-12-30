@@ -24,29 +24,19 @@ isoform-generic and under-supported for an FSHR-specific FSH branch. Leave
 - The fetal-brain cloning paper supports the human type 1 identity and
   calcium/calmodulin response through a bovine/human chimeric enzyme whose
   activity and calcium/calmodulin sensitivity were indistinguishable from
-  bovine type I adenylyl cyclase [PMID:8314585, "The activity of the chimeric
-  gene product and its sensitivity to calmodulin and calcium were
-  indistinguishable from those of the bovine type I adenylyl cyclase."].
+  bovine type I adenylyl cyclase [source: PMID:8314585 "The activity of the chimeric gene product and its sensitivity to calmodulin and calcium were indistinguishable from those of the bovine type I adenylyl cyclase."].
 - The human adrenal expression paper directly supports plasma membrane
-  localization in adrenal tissue [PMID:11549699, "adenylyl cyclase 1 was
-  detected in cells at the membrane level"].
+  localization in adrenal tissue [source: PMID:11549699 "adenylyl cyclase 1 was detected in cells at the membrane level"].
 - Mouse donor rows support a peripheral neural/circadian context for the human
-  ortholog: Adcy1 loss impaired mossy fiber LTP [PMID:9547227, "These data
-  indicate that coupling of Ca2+ to activation of AC1 is crucial for mossy
-  fiber LTP"], AC1/AC8 supplied redundant hippocampal cAMP for late LTP and
-  long-term memory [PMID:10482244, "AC1 or AC8 can produce the necessary cAMP
-  signal."], AC1 localized to mouse synaptosomal PSD and extrasynaptic
-  fractions [PMID:17335981, "synaptosome fractions from the adult brain
-  demonstrated robust expression of AC1 in the postsynaptic density and
-  extrasynaptic regions"], and Adcy1 loss reduced the retinal contrast
-  sensitivity rhythm [PMID:24048828, "Adcy1(-/-) mice show strikingly similar
-  reductions in the contrast sensitivity rhythm to that in mice lacking D4Rs."].
+  ortholog: Adcy1 loss impaired mossy fiber LTP [source: PMID:9547227 "These data indicate that coupling of Ca2+ to activation of AC1 is crucial for mossy fiber LTP"], AC1/AC8 supplied redundant hippocampal cAMP for late LTP and
+  long-term memory [source: PMID:10482244 "AC1 or AC8 can produce the necessary cAMP signal."], AC1 localized to mouse synaptosomal PSD and extrasynaptic
+  fractions [source: PMID:17335981 "synaptosome fractions from the adult brain demonstrated robust expression of AC1 in the postsynaptic density and extrasynaptic regions"], and Adcy1 loss reduced the retinal contrast
+  sensitivity rhythm [source: PMID:24048828 "Adcy1(-/-) mice show strikingly similar reductions in the contrast sensitivity rhythm to that in mice lacking D4Rs."].
 - The mouse anterior-cingulate inflammatory pain paper was not accepted as a
   neuroinflammatory-response role. Its abstract supports that AC1 and AC8 are
   needed for behavioral allodynia, but that is a downstream pain phenotype of
   calcium-stimulated cAMP signaling rather than direct evidence that ADCY1
-  executes neuroinflammation [PMID:12441059, "AC1 and AC8 in the ACC selectively
-  contribute to behavioral allodynia."].
+  executes neuroinflammation [source: PMID:12441059 "AC1 and AC8 in the ACC selectively contribute to behavioral allodynia."].
 
 ## Workflow notes
 

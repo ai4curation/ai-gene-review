@@ -17,16 +17,16 @@ ARP5 is one of two actin-related proteins in the human INO80 chromatin-remodelli
 complex. It is *not* a cytoplasmic actin: it is a nuclear ARP, and it sits in
 INO80's catalytic **C-module** together with the Ino80 Snf2 motor, IES6/INO80C,
 IES2/INO80B and the RuvBL1–RuvBL2 heterohexamer
-[PMID:41775336 "INO80’s C-terminal region harbours the Snf2 domain (Ino80motor) and forms the nucleosome core particle mobilizing module along with nucleosome binding subunits ARP5 (actin-related protein 5), /IES6 (ino eighty subunit) subunit (INO80C), IES2 (INO80B), and the assembly chaperone heterohexamer AAA+ ATPases RuvBL1/RuvBL2 [28–30]."].
+[source: PMID:41775336 "INO80’s C-terminal region harbours the Snf2 domain (Ino80motor) and forms the nucleosome core particle mobilizing module along with nucleosome binding subunits ARP5 (actin-related protein 5), /IES6 (ino eighty subunit) subunit (INO80C), IES2 (INO80B), and the assembly chaperone heterohexamer AAA+ ATPases RuvBL1/RuvBL2 [28–30]."].
 Human subunit mapping placed it there in 2011
-[PMID:21303910 "a third that is composed of the hIno80 Snf2 ATPase domain, the Ies2 and Ies6 proteins, the AAA(+) ATPases Tip49a and Tip49b, and the actin-related protein Arp5"],
+[source: PMID:21303910 "a third that is composed of the hIno80 Snf2 ATPase domain, the Ies2 and Ies6 proteins, the AAA(+) ATPases Tip49a and Tip49b, and the actin-related protein Arp5"],
 and the same study showed that catalysis requires the full conserved subunit set
-[PMID:21303910 "ATP-dependent nucleosome remodeling by the hINO80 complex is catalyzed by a core complex comprising the hIno80 protein HSA/PTH and Snf2 ATPase domains acting in concert with YY1 and the complete set of its evolutionarily conserved subunits"].
+[source: PMID:21303910 "ATP-dependent nucleosome remodeling by the hINO80 complex is catalyzed by a core complex comprising the hIno80 protein HSA/PTH and Snf2 ATPase domains acting in concert with YY1 and the complete set of its evolutionarily conserved subunits"].
 
 hARP5 is predominantly nuclear but shuttles
-[PMID:19014934 "We show here that hArp5 shuttles between the nucleus and the cytoplasm"],
+[source: PMID:19014934 "We show here that hArp5 shuttles between the nucleus and the cytoplasm"],
 and it complements a yeast `arp5Δ`
-[PMID:19014934 "We show that human Arp5 (hArp5) proteins are localized in the nucleus, and that arp5Delta yeast cells are partially complemented by hArp5"] —
+[source: PMID:19014934 "We show that human Arp5 (hArp5) proteins are localized in the nucleus, and that arp5Delta yeast cells are partially complemented by hArp5"] —
 i.e. the ARP5 function is conserved from yeast to human, which is the biological
 warrant for the phylogenetic (IBA) annotations discussed in §4.
 
@@ -42,13 +42,13 @@ the mechanism has been resolved structurally in the human complex.
 
 What the structures show. In the 2018 human INO80–nucleosome map the ARP5–IES6
 module contacts the nucleosome on the face opposite the motor domains
-[PMID:29643506 "The ARP5-IES6 module of INO80 makes additional contacts on the opposite side of the nucleosome"],
+[source: PMID:29643506 "The ARP5-IES6 module of INO80 makes additional contacts on the opposite side of the nucleosome"],
 at SHL −2/−3
-[PMID:29643506 "Our structure reveals these to be due to Arp5-Ies6 and are proximal to H2A/H2B on almost the opposite side of the nucleosome to those made by the motor domains (Figs 1b & 1c, Fig."].
+[source: PMID:29643506 "Our structure reveals these to be due to Arp5-Ies6 and are proximal to H2A/H2B on almost the opposite side of the nucleosome to those made by the motor domains (Figs 1b & 1c, Fig."].
 The 2026 higher-resolution states identify the contacting element and the chemistry:
-[PMID:41775336 "The DNA-binding domain (DBD) of ARP5 [30] interacts with nucleosomal DNA in the minor groove at SHL−3 in state N-7 and SHL−2 in state N-6, while it interacts with the hexasomal DNA at SHL+1 in state H-3 (Fig."]
+[source: PMID:41775336 "The DNA-binding domain (DBD) of ARP5 [30] interacts with nucleosomal DNA in the minor groove at SHL−3 in state N-7 and SHL−2 in state N-6, while it interacts with the hexasomal DNA at SHL+1 in state H-3 (Fig."]
 and
-[PMID:41775336 "ARP5 interacts with the phosphate backbone at the minor groove of DNA."].
+[source: PMID:41775336 "ARP5 interacts with the phosphate backbone at the minor groove of DNA."].
 So ARP5's contact is **sequence-independent nucleosomal DNA binding**, i.e.
 `GO:0031492 nucleosomal DNA binding` (which is_a `GO:0031491 nucleosome binding`,
 is_a `GO:0003677 DNA binding`, is_a `GO:0003682 chromatin binding`, so the single
@@ -56,20 +56,20 @@ specific term subsumes all three).
 
 Why the qualifier must be `contributes_to` rather than `enables`: the *isolated*
 protein does not bind nucleosomes at physiological concentration without IES6
-[PMID:29643506 "b, A comparison of Arp5-Ies6 and Arp5 nucleosome binding activity assayed by EMSA, demonstrating a lack of nucleosome binding activity by Arp5 at in vivo relevant concentrations in the absence of Ies6."].
+[source: PMID:29643506 "b, A comparison of Arp5-Ies6 and Arp5 nucleosome binding activity assayed by EMSA, demonstrating a lack of nucleosome binding activity by Arp5 at in vivo relevant concentrations in the absence of Ies6."].
 The functional unit is the ARP5–IES6 module.
 
 Why it matters mechanistically: the module is the anchor that converts the Ino80
 motor's ATP turnover into directional nucleosome translocation
-[PMID:29643506 "The Arp5-Ies6 subunits couple ATP hydrolysis to nucleosome sliding in INO8010,19,20."],
-[PMID:29643506 "The Arp5-Ies6 module also plays a key role in coupling ATPase and sliding activities10,19,20."].
+[source: PMID:29643506 "The Arp5-Ies6 subunits couple ATP hydrolysis to nucleosome sliding in INO8010,19,20."],
+[source: PMID:29643506 "The Arp5-Ies6 module also plays a key role in coupling ATPase and sliding activities10,19,20."].
 In yeast the same conclusion is reached from the opposite direction — adding back
 the module restores both ATPase and sliding, whereas an insertion-domain deletion
 uncouples them
-[PMID:26306040 "ectopic addition of the wild-type Arp5-Ies6 module stimulates INO80-mediated ATP hydrolysis and nucleosome sliding in vitro"],
-[PMID:26306040 "the addition of mutant Arp5 lacking unique insertion domains facilitates ATP hydrolysis in the absence of nucleosome sliding"],
+[source: PMID:26306040 "ectopic addition of the wild-type Arp5-Ies6 module stimulates INO80-mediated ATP hydrolysis and nucleosome sliding in vitro"],
+[source: PMID:26306040 "the addition of mutant Arp5 lacking unique insertion domains facilitates ATP hydrolysis in the absence of nucleosome sliding"],
 and the 2025 yeast study states the role directly
-[PMID:39676660 "its necessity in linking INO80's ATPase activity to nucleosome movement"].
+[source: PMID:39676660 "its necessity in linking INO80's ATPase activity to nucleosome movement"].
 
 **Consequence for `GO:0030234`.** The vague parent should be replaced by two
 informative terms: `GO:0060590 ATPase regulator activity` (exactly what the
@@ -122,7 +122,7 @@ G189) and the adenosine shelf (ACTB G302/M305/Y306 → ACTR5 G496/M499/Y500). Th
 is the canonical actin cleft, not an adventitious surface site.
 
 Every one of those depositions was prepared with ADP·BeF3
-[PMID:41775336 "The structures were determined in the presence of the ATP analog ADP–BeF3 without any chemical crosslinking."],
+[source: PMID:41775336 "The structures were determined in the presence of the ATP analog ADP–BeF3 without any chemical crosslinking."],
 which would ordinarily leave the identity of the ligand ambiguous. It does not
 here, and this was **computed rather than argued** (added after review of #2291,
 which asked exactly the right question): in all three entries the ARP5 chain
@@ -215,7 +215,7 @@ PMID:19014934, all `located_in` except the IBA.
 
 The **term** is right. hARP5 genuinely visits the cytoplasm — that is the
 gene's own finding
-[PMID:19014934 "We show here that hArp5 shuttles between the nucleus and the cytoplasm"] —
+[source: PMID:19014934 "We show here that hArp5 shuttles between the nucleus and the cytoplasm"] —
 and UniProt records `Cytoplasm {ECO:0000269|PubMed:19014934}` with the note that
 the protein is predominantly nuclear. The donor is equally sound: Arabidopsis
 ARP5 has its own cytoplasm IDA.
@@ -251,20 +251,20 @@ recommendation in `suggested_questions`, naming the node once.
 Three pieces of evidence bear on whether human ARP5 binds histones directly.
 
 1. **For.** Purified human ARP5 pulls down untagged H2A–H2B dimers
-   [PMID:29643506 "Consistent with these contacts, Arp5 binds to H2A/H2B dimers in solution and the Arp5-Ies6 complex binds to nucleosomes (Extended Data Fig."],
+   [source: PMID:29643506 "Consistent with these contacts, Arp5 binds to H2A/H2B dimers in solution and the Arp5-Ies6 complex binds to nucleosomes (Extended Data Fig."],
    the experiment being
-   [PMID:29643506 "a, Actin and Actin-related proteins were all expressed with a C-terminal double-Strep tag and used as bait to capture untagged H2A-H2B dimers."].
+   [source: PMID:29643506 "a, Actin and Actin-related proteins were all expressed with a C-terminal double-Strep tag and used as bait to capture untagged H2A-H2B dimers."].
    IntAct curates ARP5–H2AC4 and ARP5–H2BC11 from this study (pull-down + 3d-em).
 2. **For, from yeast, and it localises the surface.** Yeast Arp5 has two distinct
    nucleosome-proximal regions, and free-dimer binding maps to the second
-   [PMID:39676660 "The other region has a hydrophobic/acid patch of Leu and Asp that binds free histone H2A-H2B dimers"],
+   [source: PMID:39676660 "The other region has a hydrophobic/acid patch of Leu and Asp that binds free histone H2A-H2B dimers"],
    distinct from the arginine anchor that engages the nucleosome
-   [PMID:39676660 "One region has an arginine anchor that binds nucleosomes and is vital for INO80 mobilizing nucleosomes"].
+   [source: PMID:39676660 "One region has an arginine anchor that binds nucleosomes and is vital for INO80 mobilizing nucleosomes"].
 3. **Bounding it.** Human ARP5's insertion domain is truncated relative to the
    fungal "grappler"
-   [PMID:41775336 "Human ARP5 has a much smaller insertion domain that particularly lacks the acidic patch binding foot."],
+   [source: PMID:41775336 "Human ARP5 has a much smaller insertion domain that particularly lacks the acidic patch binding foot."],
    and human nucleosome/hexasome recognition by this module is DNA-mediated
-   [PMID:41775336 "The predominantly DNA-mediated hexasome binding contrasts yeast and fungal orthologs, where the Arp5 grappler insertion [30] (largely missing in human INO80) binds either the H2A/H2B acidic patch on the nucleosome or H3/H4 on the hexasome."].
+   [source: PMID:41775336 "The predominantly DNA-mediated hexasome binding contrasts yeast and fungal orthologs, where the Arp5 grappler insertion [30] (largely missing in human INO80) binds either the H2A/H2B acidic patch on the nucleosome or H3/H4 on the hexasome."].
    And the pull-down was n=1 at 20 µM bait / 40 µM prey — the *adjacent panel of
    the same figure* is the EMSA showing ARP5 alone fails to bind nucleosomes at
    in-vivo-relevant concentrations.
@@ -332,9 +332,9 @@ projecting onto every subunit:
 
 PMID:25016522's **full text is cached and contains zero occurrences of "Arp5" or
 "ACTR5"** (`grep -ci` = 0); its knockdowns were
-[PMID:25016522 "cells deficient for Ino80 and Arp8 had impaired replication restart after treatment with replication inhibitors"]
+[source: PMID:25016522 "cells deficient for Ino80 and Arp8 had impaired replication restart after treatment with replication inhibitors"]
 and
-[PMID:25016522 "INO80 was specifically needed for efficient replication elongation, while it was not required for initiation of replication"].
+[source: PMID:25016522 "INO80 was specifically needed for efficient replication elongation, while it was not required for initiation of replication"].
 PMID:26340092 and PMID:27641337 are abstract-only in the cache, so what their
 full texts assayed cannot be checked from here.
 
@@ -352,11 +352,11 @@ GOA gives ACTR5 `GO:0045893 positive regulation of DNA-templated transcription`
 one study that assayed **ACTR5 itself** at a promoter found the opposite sign:
 
 * ACTR5 occupies the *CDKN2A* promoter
-  [PMID:36563143 "Furthermore, the presence of ACTR5 at the CDKN2A promoter region was confirmed by TST-mediated ChIP-seq and ChIP–quantitative polymerase chain reaction (qPCR) (Fig."];
+  [source: PMID:36563143 "Furthermore, the presence of ACTR5 at the CDKN2A promoter region was confirmed by TST-mediated ChIP-seq and ChIP–quantitative polymerase chain reaction (qPCR) (Fig."];
 * CRISPRi knockdown de-represses *CDKN2A*
-  [PMID:36563143 "Suppression of ACTR5 activated CDKN2A expression, ablated"];
+  [source: PMID:36563143 "Suppression of ACTR5 activated CDKN2A expression, ablated"];
 * and H3K9me2 at the *CDKN2A* TSS falls
-  [PMID:36563143 "Our results revealed a significant reduction of H3K9me2 but not H3K27me3 at the CDKN2A TSS locus upon ACTR5 depletion (Fig."].
+  [source: PMID:36563143 "Our results revealed a significant reduction of H3K9me2 but not H3K27me3 at the CDKN2A TSS locus upon ACTR5 depletion (Fig."].
 
 Hence a NEW `GO:0000122 negative regulation of transcription by RNA polymerase II`
 (IMP), with the caveats stated in the row: HepG2/HCC-specific, single study, and
@@ -371,10 +371,10 @@ gene's general behaviour.
 **The paper's "INO80-independent" claim is not adopted.** Its title asserts it,
 but the support is the *absence* of a HepG2-selective essential domain in the
 other subunits
-[PMID:36563143 "Unexpectedly, none of these INO80 members exhibited a HepG2-selective essential domain, suggesting a distinct usage of ACTR5 in HCC that is unconventional to the INO80 complex."],
+[source: PMID:36563143 "Unexpectedly, none of these INO80 members exhibited a HepG2-selective essential domain, suggesting a distinct usage of ACTR5 in HCC that is unconventional to the INO80 complex."],
 and the requirement it does map — the surface region A5 (G502–S519) — works
 *through* IES6
-[PMID:36563143 "Characterization of the ACTR5-associated proteins using MS (LC-MS/MS) revealed a unique loss of interaction between ΔA5-ACTR5 and IES6 in HepG2 cells (Fig."],
+[source: PMID:36563143 "Characterization of the ACTR5-associated proteins using MS (LC-MS/MS) revealed a unique loss of interaction between ΔA5-ACTR5 and IES6 in HepG2 cells (Fig."],
 which is itself an INO80 subunit (INO80C). Differential CRISPR dependency can
 reflect differential redundancy rather than complex-independence. Recorded in
 `knowledge_gaps`, not as an annotation. Affinage's record rests almost entirely
@@ -389,9 +389,9 @@ complex and on the shared literature. They differ in three checkable ways:
    IES2 and RuvBL1/2; ARP8 is in the **A-module** with nuclear actin, ARP4 and
    YY1, which binds extranucleosomal entry DNA [PMID:21303910; PMID:41775336].
 2. **Mitosis.** ARP8, *not* ARP5, goes onto mitotic chromosomes
-   [PMID:18163988 "Here we report that hArp8, but not hArp5, accumulates on mitotic chromosomes"],
+   [source: PMID:18163988 "Here we report that hArp8, but not hArp5, accumulates on mitotic chromosomes"],
    and ARP5 depletion does not disturb chromosome alignment
-   [PMID:18163988 "depletion of hIno80 and hArp5 did not cause misalignment of chromosomes"].
+   [source: PMID:18163988 "depletion of hIno80 and hArp5 did not cause misalignment of chromosomes"].
    Any chromosome-segregation term belongs to ARP8, not ARP5.
 3. **Nucleotide pocket.** In the bioinformatics panel ARP8 retains 55.6% of the
    actin nucleotide pocket but only **1/5** catalytic positions (`HEDKS`, losing

@@ -8,11 +8,11 @@ row appears twice under different terms), plus one NEW row; rows sharing a term 
 The acidic (Rodgers) isotype of complement C4, a thioester protein of the alpha-2-macroglobulin
 family. Cleaved by C1s, MASP-2 or GZMK into C4a and C4b; C4b attaches covalently to targets and is
 the non-catalytic subunit of the C4b2a C3 convertase and C4b2a3b C5 convertase.
-[PMID:8538770 "We report here that the binding of the human C4A isotype involves a direct reaction between amino-nucleophiles and the thioester."]
-[PMID:6906228 "Using high concentrations of C1s at lower temperatures (22 degrees C) in the presence of excess substrate we have demonstrated kinetically that the enzyme comprises an equimolar complex of C4b and cleaved C2."]
-[PMID:39914456 "By cleaving C4 and C2 into C4b and C2b, GZMK triggers formation of C3 and C5 convertases that cleave C3 and C5."]
+[source: PMID:8538770 "We report here that the binding of the human C4A isotype involves a direct reaction between amino-nucleophiles and the thioester."]
+[source: PMID:6906228 "Using high concentrations of C1s at lower temperatures (22 degrees C) in the presence of excess substrate we have demonstrated kinetically that the enzyme comprises an equimolar complex of C4b and cleaved C2."]
+[source: PMID:39914456 "By cleaving C4 and C2 into C4b and C2b, GZMK triggers formation of C3 and C5 convertases that cleave C3 and C5."]
 In brain, C4 is at neuronal synapses and processes and promotes synapse elimination
-[PMID:26814963 "Human C4 protein localized to neuronal synapses, dendrites, axons, and cell bodies."].
+[source: PMID:26814963 "Human C4 protein localized to neuronal synapses, dendrites, axons, and cell bodies."].
 
 ## Sources and limits
 

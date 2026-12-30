@@ -12,17 +12,14 @@ half-transporter that can function as a homodimer and import fatty-acyl-CoA
 derived substrates for peroxisomal beta-oxidation. Human ABCD2 partially
 rescues yeast `pxa1/pxa2` delta; its preferred spectrum differs from ABCD1 and
 includes C22:0 and polyunsaturated VLCFAs such as C22:6 and C24:6
-[PMID:21145416, "full rescue of beta-oxidation activity in cells expressing
-human ABCD2"]. Human ABCD1-4 proteoliposome preparations show ATPase and
+[source: PMID:21145416 "full rescue of beta-oxidation activity in cells expressing human ABCD2"]. Human ABCD1-4 proteoliposome preparations show ATPase and
 acyl-CoA thioesterase activities, supporting the ATPase and ACOT rows but not
 settling whether every native transport cycle moves intact acyl-CoA or cleaves
-the thioester first [PMID:29397936, "ABCD1-4 displayed stable ATPase activity"].
+the thioester first [source: PMID:29397936 "ABCD1-4 displayed stable ATPase activity"].
 
 ABCD2 overexpression also complements ABCD1-deficient X-ALD fibroblasts and
 prevents VLCFA accumulation in immortalized X-ALD cells, while human ALDRP was
-reported to localize exclusively to peroxisomes [PMID:10196381, "could restore
-the impaired peroxisomal beta-oxidation in fibroblasts of X-ALD patients";
-PMID:10329405, "the exclusively peroxisomal localization of human ALDRP"].
+reported to localize exclusively to peroxisomes [source: PMID:10196381 "could restore the impaired peroxisomal beta-oxidation in fibroblasts of X-ALD patients"] [source: PMID:10329405 "the exclusively peroxisomal localization of human ALDRP"].
 Mouse Abcd2 evidence was used only for conserved fatty-acid homeostasis and
 downstream non-core nervous-system or inflammatory phenotypes; it was not used
 to make ABCD2 a cytokine or ROS regulator distinct from the primary

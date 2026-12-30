@@ -8,27 +8,19 @@ string is verbatim from the cited source.
 ACTL7A ("actin-like protein 7A"; also **Arp7A**, **T-actin 2**, **Tact2**) belongs to a small set
 of largely testis-restricted actin-related proteins, though ACTL7A itself is the least restricted
 of them: HPA calls it "Tissue enriched (testis)" rather than testis-specific, and the original
-human survey detected its message broadly — [PMID:10373328 "ACTL7A is expressed in a wide variety
-of adult tissues, while the ACTL7B message was detected only in the testis and, to a lesser
-extent, in the prostate."]. Mouse work states the opposite for the ortholog
-[PMID:21278383 "Molecular analysis in mice indicates that Arp7A is only expressed in testis (18,
-19)."], so the breadth of ACTL7A expression is not settled; every *functional* observation is in
+human survey detected its message broadly — [source: PMID:10373328 "ACTL7A is expressed in a wide variety of adult tissues, while the ACTL7B message was detected only in the testis and, to a lesser extent, in the prostate."]. Mouse work states the opposite for the ortholog
+[source: PMID:21278383 "Molecular analysis in mice indicates that Arp7A is only expressed in testis (18, 19)."], so the breadth of ACTL7A expression is not settled; every *functional* observation is in
 germ cells. It is 435 aa, intronless, and sits head-to-head with its paralogue ACTL7B on
-chromosome 9q31 [PMID:10373328 "Genomic analysis revealed ACTL7A and ACTL7B to be intronless genes
-contained on a common 8-kb HindIII fragment in a "head-to-head" orientation."].
+chromosome 9q31 [source: PMID:10373328 "Genomic analysis revealed ACTL7A and ACTL7B to be intronless genes contained on a common 8-kb HindIII fragment in a head-to-head orientation."].
 
 Its distinguishing architectural feature is a **64–65 residue N-terminal extension** in front of
 the actin fold, which UniProt records as disordered (`REGION 1..64 /note="Disordered"`) and which
 Pfam models separately as `PF16840 ACTL7A_N`. The actin fold itself is unusually intact for an
-Arp: [PMID:21278383 "the sequence of Arp7A has no major deletions or insertions within its
-predicted actin fold and has 43% sequence identity to β-actin, which is higher than that of
-Arp3"].
+Arp: [source: PMID:21278383 "the sequence of Arp7A has no major deletions or insertions within its predicted actin fold and has 43% sequence identity to β-actin, which is higher than that of Arp3"].
 
 Note the naming trap that this review had to resolve: **the family is a mixture.** The PANTHER
 family that ACTL7A belongs to (`PTHR11937 ACTIN`) also contains the *nuclear* Arps that are
-subunits of chromatin-remodelling complexes: [PMID:21278383 "a number of evolutionarily conserved
-Arps (Arp4, -5, -6, and -8) have no apparent association with the cytoskeleton but are in fact
-found in the nucleus as components of chromatin-remodeling complexes"]. Several of ACTL7A's
+subunits of chromatin-remodelling complexes: [source: PMID:21278383 "a number of evolutionarily conserved Arps (Arp4, -5, -6, and -8) have no apparent association with the cytoskeleton but are in fact found in the nucleus as components of chromatin-remodeling complexes"]. Several of ACTL7A's
 IBA WITH/FROM sources are exactly those proteins (see §4).
 
 ## 2. Where it acts — acroplaxome, not acrosome
@@ -37,10 +29,7 @@ The single most consequential localisation fact for curation is that ACTL7A sits
 **subacrosomal layer (acroplaxome)**, i.e. *between* the acrosome and the nuclear envelope, and
 that this was an explicit correction of the earlier "nucleus"/"acrosome" reading:
 
-[PMID:21278383 "Previous observations have shown that Arp7A is expressed in testis and is
-associated with the nucleus of spermatids (18, 19). We have now extended these earlier studies
-and shown that Arp7A is actually localized in the subacrosomal layer, which is also known as the
-acroplaxome (40)."]
+[source: PMID:21278383 "Previous observations have shown that Arp7A is expressed in testis and is associated with the nucleus of spermatids (18, 19). We have now extended these earlier studies and shown that Arp7A is actually localized in the subacrosomal layer, which is also known as the acroplaxome (40)."]
 
 GO's `GO:0033011 perinuclear theca` definition already covers this region — "It shows two distinct
 regions, a subacrosomal layer and, continuing caudally beyond the acrosomic system, the
@@ -51,17 +40,9 @@ That asymmetry is the ontology gap proposed in this review.
 
 Other locations, all real but secondary:
 
-- **Golgi apparatus**, transiently during acrosome biogenesis: [PMID:21278383 "Closer examination
-  of the testis sections reveals that that Arp7A is also associated with an additional structure,
-  which was identified as the Golgi apparatus based on its labeling with the Golgi-specific
-  protein GM130 (Fig. 2B). Arp7A is associated with the Golgi apparatus prior to and throughout
-  the biogenesis of the acrosome"].
-- **Nucleus** of germ cells. Originally reported for mouse T-ACTIN-2 [PMID:12672658 "Although the
-  cellular locations of these two proteins are quite different (T-ACTIN-1 was found in the
-  cytoplasm and T-ACTIN-2 was located in the nucleus)"], and confirmed by 3D confocal imaging in
-  the knock-out study [PMID:36734600 "Our intracellular localization data show ACTL7A to be
-  dynamically present within the nucleus and subacrosomal space and later associated with
-  postacrosomal regions of developing spermatids."]. Human evidence is a sperm-nucleus proteome
+- **Golgi apparatus**, transiently during acrosome biogenesis: [source: PMID:21278383 "Closer examination of the testis sections reveals that that Arp7A is also associated with an additional structure, which was identified as the Golgi apparatus based on its labeling with the Golgi-specific protein GM130 (Fig. 2B). Arp7A is associated with the Golgi apparatus prior to and throughout the biogenesis of the acrosome"].
+- **Nucleus** of germ cells. Originally reported for mouse T-ACTIN-2 [source: PMID:12672658 "Although the cellular locations of these two proteins are quite different (T-ACTIN-1 was found in the cytoplasm and T-ACTIN-2 was located in the nucleus)"], and confirmed by 3D confocal imaging in
+  the knock-out study [source: PMID:36734600 "Our intracellular localization data show ACTL7A to be dynamically present within the nucleus and subacrosomal space and later associated with postacrosomal regions of developing spermatids."]. Human evidence is a sperm-nucleus proteome
   [PMID:21630459] — worth noting that those preparations were made to exclude the acrosome
   ("sperm nuclei were obtained through CTAB treatment and isolated to over 99.9% purity without
   any tail fragments, acrosome or mitochondria") but the perinuclear theca is nuclear-adherent by
@@ -70,43 +51,27 @@ Other locations, all real but secondary:
 
 ## 3. What it does — and the crucial thing it does not do
 
-Mouse knock-out is the decisive experiment: [PMID:36734600 "Significantly, we found a complete
-loss of subacrosomal filamentous actin (F-actin) structures in knock-out spermatids suggesting a
-regulatory role for subacrosomal F-actin."] and, importantly, the effect is *local*:
-[PMID:36734600 "The KO spermatids did not lose F-actin in other cellular regions, indicating that
-ACTL7A is not globally required for F-actin formation within developing spermatids and emphasizing
-that ACTL7A is a hyperspecialized ARP, required for F-actin formation, regulation, and/or
-stability in the subacrosomal space."]
+Mouse knock-out is the decisive experiment: [source: PMID:36734600 "Significantly, we found a complete loss of subacrosomal filamentous actin (F-actin) structures in knock-out spermatids suggesting a regulatory role for subacrosomal F-actin."] and, importantly, the effect is *local*:
+[source: PMID:36734600 "The KO spermatids did not lose F-actin in other cellular regions, indicating that ACTL7A is not globally required for F-actin formation within developing spermatids and emphasizing that ACTL7A is a hyperspecialized ARP, required for F-actin formation, regulation, and/or stability in the subacrosomal space."]
 
-Whether ACTL7A is itself the filament is explicitly **open**: [PMID:36734600 "As such, it is not
-yet clear whether ACTL7A may be the filament-forming actin in the acroplaxome, or whether its role
-is to nucleate, stabilize formation, and/or anchor F-actin formed by conventional ARPs to the
-nuclear surface."] The 2011 paper closes with the same open question: [PMID:21278383 "Future
-studies will be required to establish the role of the Arp7A·Tes·Mena complex in the formation and
-function of the acroplaxome and whether it binds to and/or induces actin filament
-polymerization."]
+Whether ACTL7A is itself the filament is explicitly **open**: [source: PMID:36734600 "As such, it is not yet clear whether ACTL7A may be the filament-forming actin in the acroplaxome, or whether its role is to nucleate, stabilize formation, and/or anchor F-actin formed by conventional ARPs to the nuclear surface."] The 2011 paper closes with the same open question: [source: PMID:21278383 "Future studies will be required to establish the role of the Arp7A·Tes·Mena complex in the formation and function of the acroplaxome and whether it binds to and/or induces actin filament polymerization."]
 
 And there is a direct, if unillustrated, cell-biological negative on self-polymerisation:
-[PMID:21278383 "In contrast, when expressed in HeLa cells, GFP-Arp7A is cytoplasmic and does not
-assemble into filaments or co-localize with and/or affect the localization of Tes and Mena at
-focal adhesions (data not shown)."]
+[source: PMID:21278383 "In contrast, when expressed in HeLa cells, GFP-Arp7A is cytoplasmic and does not assemble into filaments or co-localize with and/or affect the localization of Tes and Mena at focal adhesions (data not shown)."]
 
 Partners (all in the perinuclear theca / acroplaxome orbit):
 
 - **TES (testin)** — direct, structurally defined. UniProt: `Interacts (via N-terminus) with TES
   (via LIM domain 2).` The crystal structure `2XQN` is of ACTL7A 1–65 bound to TES LIM2-3 with the
-  ENAH EVH1 domain [PMID:21278383 "residues 28-49 of Arp7A contact the LIM2-3 domains of Tes"],
+  ENAH EVH1 domain [source: PMID:21278383 "residues 28-49 of Arp7A contact the LIM2-3 domains of Tes"],
   and single alanine-to-tyrosine substitutions in ACTL7A abolish it (`MUTAGEN 31 A->Y: Abolishes
   interaction with TES.`; same for residue 41). This is a **LIM-domain-binding** activity, not
   generic protein binding.
 - **ACTL9** [PMID:33626338], **CYLC1/cylicin-1** [PMID:38573307], both PT proteins whose own loss
   causes PT/acrosome-attachment defects.
 - **ZPBP, ARP2, MYO6, PFN4, ACTN1, DCTN1** by co-IP from the KO study; ACTRT2 was tested and was
-  *negative* [PMID:36734600 "Surprisingly, ACTL7A interaction with ACTRT2 was not detectable by
-  Co-IP"].
-- **FNDC8** and **CCIN**, in mouse PT [PMID:41169243 "ACTL7A, another essential PT protein, is
-  required for acrosome biogenesis and mediates the tethering of the acrosomal outer membrane to
-  the nucleus."].
+  *negative* [source: PMID:36734600 "Surprisingly, ACTL7A interaction with ACTRT2 was not detectable by Co-IP"].
+- **FNDC8** and **CCIN**, in mouse PT [source: PMID:41169243 "ACTL7A, another essential PT protein, is required for acrosome biogenesis and mediates the tethering of the acrosomal outer membrane to the nucleus."].
 
 ## 4. WITH/FROM resolution and source evidence (the high-yield check)
 
@@ -185,7 +150,7 @@ Three results matter for curation.
   positions within 4.0 Å of ATP or the divalent cation (66.7% at the phosphate contacts). The
   calibration: conventional actins 96.5%, Arp2/Arp3 79.0%, and the genuinely divergent yeast
   SWI/SNF Arps (Arp7/Arp9) 36.9%. ACTL7A is nowhere near the "lost it" end of the family.
-  [file:human/ACTL7A/ACTL7A-bioinformatics/RESULTS.md "* **Nucleotide cleft largely retained.** ACTL7A is 63.2% identical to actin across the 19 G-actin cleft positions (66.7% at the phosphate contacts), against 96.5% for conventional actins, 79.0% for Arp2/Arp3 and 36.9% for the divergent SWI/SNF Arps."]
+  [source: file:human/ACTL7A/ACTL7A-bioinformatics/RESULTS.md "* **Nucleotide cleft largely retained.** ACTL7A is 63.2% identical to actin across the 19 G-actin cleft positions (66.7% at the phosphate contacts), against 96.5% for conventional actins, 79.0% for Arp2/Arp3 and 36.9% for the divergent SWI/SNF Arps."]
 - **The ATP-hydrolysis trigger is not retained.** Of the five literature-defined catalytic
   positions (Asp11, Gln137, Asp154, Val159, His161 — PMID:37009486, PMID:30622175) ACTL7A keeps
   three: `DQEVY`. Asp154→Glu is conservative; **His161→Tyr is not**, and His161 is precisely the
@@ -249,18 +214,13 @@ acrosome during spermiogenesis.
 Four consequences.
 
 1. **The `GO:0005737` cytoplasm IBA rests partly on the paralogue's half of the experiment.**
-   PMID:12672658's localisation sentence — [PMID:12672658 "Although the cellular locations of
-   these two proteins are quite different (T-ACTIN-1 was found in the cytoplasm and T-ACTIN-2 was
-   located in the nucleus)"] — is only usable with the naming key: [PMID:12672658 "The mRNA sizes
-   and deduced molecular masses of t-actin 1/mACTl7b and t-actin 2/mACTl7a were 2.2 kilobases (kb)
-   and 1.8 kb, and Mr 43.1 x 10(3) and Mr 47.2 x 10(3), respectively."] T-ACTIN-1 is **ACTL7B**.
+   PMID:12672658's localisation sentence — [source: PMID:12672658 "Although the cellular locations of these two proteins are quite different (T-ACTIN-1 was found in the cytoplasm and T-ACTIN-2 was located in the nucleus)"] — is only usable with the naming key: [source: PMID:12672658 "The mRNA sizes and deduced molecular masses of t-actin 1/mACTl7b and t-actin 2/mACTl7a were 2.2 kilobases (kb) and 1.8 kb, and Mr 43.1 x 10(3) and Mr 47.2 x 10(3), respectively."] T-ACTIN-1 is **ACTL7B**.
    So that paper's cytoplasm evidence belongs to the paralogue and its nucleus evidence to ACTL7A.
    The cytoplasm transfer survives only because mouse Actl7a has *independent* cytoplasm IDAs
    (PMID:21278383, PMID:36734600). The donor is now marked `SUPPORTS_SOURCE_BUT_NOT_TARGET`.
 2. **`GO:0030274 LIM domain binding` must not be assumed to transfer to ACTL7B.** The TES
    interaction is carried entirely by ACTL7A's N-terminal extension, and that extension differs
-   between the two: [PMID:21278383 "In addition, we have found that Arp7B, whose N-terminal
-   extension is distinct from that of Arp7A (16), is also strongly enriched in the acroplaxome."]
+   between the two: [source: PMID:21278383 "In addition, we have found that Arp7B, whose N-terminal extension is distinct from that of Arp7A (16), is also strongly enriched in the acroplaxome."]
    Both proteins reach the acroplaxome; only ACTL7A is known to get there partly via TES.
 3. **The His161 split is the sharpest single discriminator in the family.** ACTL7B keeps actin's
    hydrolysis trigger; ACTL7A and ACTL9 replace it with tyrosine. That is a within-paralogue
@@ -297,17 +257,8 @@ paralogue pair alone, which strengthens the case for it.
 Bi-allelic ACTL7A variants cause **spermatogenic failure 86 (SPGF86, MIM:620499)**, presenting as
 normal-looking semen with total fertilization failure or early embryonic arrest after IVF/ICSI
 [PMID:32923619; PMID:34727571; PMID:36593593; PMID:37004249]. The mechanistic through-line is
-**oocyte activation**: [PMID:34727571 "Protein expression of ACTL7A and phospholipase C zeta, a
-key sperm-borne oocyte activation factor, was significantly reduced in the affected sperm compared
-to healthy controls, suggesting that the ACLT7A variants lead to an oocyte activation deficiency
-and TFF."] and the defect is rescued pharmacologically: [PMID:34727571 "AOA by calcium ionophore
-(A23187) after ICSI successfully rescued the TFF and achieved a live birth for the patient with
-ACTL7A variants."] The same axis is reported in mouse [PMID:32923619 "the sperm from
-ACTL7A/Actl7a-mutated men and mice showed reduced expression and abnormal localization of PLCζ as
-a potential cause of embryonic arrest and failure of fertilization."] and for the G402S knock-in
-[PMID:35863052 "The mutant sperm failed to activate the oocyte, and sperm-borne oocyte activation
-factor phospholipase C zeta (PLCζ) discharge accompanied by ACTL7A was observed, leading to total
-fertilization failure (TFF)."].
+**oocyte activation**: [source: PMID:34727571 "Protein expression of ACTL7A and phospholipase C zeta, a key sperm-borne oocyte activation factor, was significantly reduced in the affected sperm compared to healthy controls, suggesting that the ACLT7A variants lead to an oocyte activation deficiency and TFF."] and the defect is rescued pharmacologically: [source: PMID:34727571 "AOA by calcium ionophore (A23187) after ICSI successfully rescued the TFF and achieved a live birth for the patient with ACTL7A variants."] The same axis is reported in mouse [source: PMID:32923619 "the sperm from ACTL7A/Actl7a-mutated men and mice showed reduced expression and abnormal localization of PLCζ as a potential cause of embryonic arrest and failure of fertilization."] and for the G402S knock-in
+[source: PMID:35863052 "The mutant sperm failed to activate the oocyte, and sperm-borne oocyte activation factor phospholipase C zeta (PLCζ) discharge accompanied by ACTL7A was observed, leading to total fertilization failure (TFF)."].
 
 GOA's most specific process term for ACTL7A is `GO:0009566 fertilization`. `GO:0007343 egg
 activation` exists and *is* a descendant of GO:0009566, and human **PLCZ1** carries it as

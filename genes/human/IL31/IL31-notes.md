@@ -6,8 +6,8 @@ Reviewed 2026-12-23. Status DRAFT. All 10 GOA rows reviewed; rows sharing a term
 
 Interleukin-31, a secreted four-helix-bundle cytokine of the IL-6/gp130 family made by activated
 T helper cells, signalling through the IL31RA/OSMR heterodimer.
-[file:human/IL31/IL31-uniprot.txt "Functions as a cytokine that binds to IL31RA, a membrane-bound signal-transducing subunit of the IL31 receptor complex"]
-[PMID:15627637 "We demonstrate that in response to IL-31, its receptor complex recruits Jak1, Jak2, STAT1, -3, -5 signaling pathways, as well as the Pi3 kinase / AKT cascade."]
+[source: file:human/IL31/IL31-uniprot.txt "Functions as a cytokine that binds to IL31RA, a membrane-bound signal-transducing subunit of the IL31 receptor complex"]
+[source: PMID:15627637 "We demonstrate that in response to IL-31, its receptor complex recruits Jak1, Jak2, STAT1, -3, -5 signaling pathways, as well as the Pi3 kinase / AKT cascade."]
 
 ## Sources and limits
 

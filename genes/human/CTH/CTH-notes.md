@@ -24,13 +24,10 @@ doing any research; retrying does not help. Per project policy I did NOT fabrica
   catalyzes the conversion of cystathionine to cysteine, ammonia, and 2-oxobutyrate"].
 - **H2S biosynthesis (second physiological function)**: uses L-cysteine and
   L-homocysteine (at lower rates) to generate the gasotransmitter hydrogen sulfide.
-  [PMID:19019829 title "an enzyme responsible for the production of H(2)S";
-  PMID:22169477 "cystathionine-γ-lyase (CSE) ... largely responsible for the production
-  of H(2)S in mammals"]. UniProt lists CATALYTIC ACTIVITY reactions for L-cysteine ->
+  [source: PMID:19019829 "an enzyme responsible for the production of H(2)S"] (title) [PMID:22169477; not found word for word in our copy: cystathionine-γ-lyase (CSE) ... largely responsible for the production of H(2)S in mammals]. UniProt lists CATALYTIC ACTIVITY reactions for L-cysteine ->
   H2S + pyruvate + NH4+ and L-homocysteine -> 2-oxobutanoate + H2S + NH4+.
 - **Cysteine-protein sulfhydrase**: converts protein -SH to -SSH (persulfidation) on
-  target Cys residues (GAPDH, PTPN1/PTP1B, NF-kB RELA). [PMID:22169477 IMP:
-  "Sulfhydration of PTP1B in cells required the presence of cystathionine γ-lyase (CSE)"].
+  target Cys residues (GAPDH, PTPN1/PTP1B, NF-kB RELA). [source: PMID:22169477 "Sulfhydration of PTP1B in cells required the presence of cystathionine γ-lyase (CSE)"] (IMP).
 - **Structure**: homotetramer; PLP bound covalently at Lys212 (N6-(pyridoxal
   phosphate)lysine). [PMID:19019829 X-ray structures apo/PLP/PLP-PAG; UniProt MOD_RES 212].
 - **Localization**: Cytoplasm (UniProt SUBCELLULAR LOCATION); cytosol (Reactome TAS).

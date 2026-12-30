@@ -121,7 +121,7 @@ OpenScientist hypothesis jobs were launched (see the end of this file for their 
    relative to the Schiff-base Lys357 they are in the same subunit and 380-381 come from the
    partner (source defect recorded, CHECK).
 9. Phe480Cys (c.1439T>G), homozygous in one family of a consanguineous-family cohort
-   [PMID:39281811 "ABAT (c.1439 T > G; p.Phe480Cys)"], added to the variant inputs: fully buried
+   [source: PMID:39281811 "ABAT (c.1439 T > G; p.Phe480Cys)"], added to the variant inputs: fully buried
    (accessibility 0.01), no GABA or enzyme confirmation, so of uncertain significance.
 7. A T-cell-specific Abat deletion exists in mouse (PMID:36192601; the paper behind the mouse
    GO-CAM IMP rows): GABA is diverted into the TCA cycle through ABAT in TH17 cells. No germline
@@ -619,9 +619,9 @@ its core function (GO:0034386 in GO:0009450 and GO:0006540, matrix, homodimer GO
 the nucleotide role lowered to hypothetical. Three leads came back for this side; each was
 checked against the cached sources before changing anything.
 
-1. **Beta-alanine.** [PMID:11238307 "RESULTS: GABA-T-deficient lymphoblasts showed diminished enzyme activity, with"]
+1. **Beta-alanine.** [source: PMID:11238307 "RESULTS: GABA-T-deficient lymphoblasts showed diminished enzyme activity, with"]
    (abstract continues: both [15N]GABA and [15N]beta-alanine as substrate; vigabatrin inhibits
-   both) and [PMID:11238307 "transaminases are identical."]. Together with CSF beta-alanine
+   both) and [source: PMID:11238307 "transaminases are identical."]. Together with CSF beta-alanine
    accumulation in the first patient (PMID:6148708) this is human evidence that ABAT catalyses
    the first step of beta-alanine breakdown. Added `GO:0019484` beta-alanine catabolic process
    as a NEW, non-core row (IMP, PMID:11238307). Bar for NEW: the enzyme does the step
@@ -633,7 +633,7 @@ checked against the cached sources before changing anything.
    reason now separates beta-alanine (human evidence) from aminoisobutyrate (rat only).
 2. **Nucleoside-salvage gap tightened.** The 2015 paper contains no dNTP pool measurement
    ("nucleotide pools" there are the supplements added to the medium). In the 2016 vigabatrin
-   series [PMID:27903293 "Like mtDNA content, GABA-T activity diminished with increasing dose of Vigabatrin and uniformly showed greater compromise compared to control than mtDNA content at every dose."],
+   series [source: PMID:27903293 "Like mtDNA content, GABA-T activity diminished with increasing dose of Vigabatrin and uniformly showed greater compromise compared to control than mtDNA content at every dose."],
    so the mtDNA effect tracks loss of catalysis. This favours lost transaminase flux over a
    transaminase-independent second function; it does not exclude the latter. Still a knowledge
    gap, still no annotation.

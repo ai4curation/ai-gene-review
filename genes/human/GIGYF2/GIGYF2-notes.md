@@ -10,36 +10,27 @@ translation-initiation repressor that also couples repression to mRNA decay.
   that acts as a repressor of translation initiation ... acts as a factor that bridges
   EIF4E2 to ZFP36/TTP, linking translation repression with mRNA decay ... Also recruits
   and bridges the association of the 4EHP complex with the decapping effector protein DDX6"
-- RQC role [PMID:32726578 "This negative feedback loop is mediated by two translation
-  inhibitors, GIGYF2 and 4EHP."] and ["In association with EIF4E2, assists ribosome-associated
+- RQC role [source: PMID:32726578 "This negative feedback loop is mediated by two translation inhibitors, GIGYF2 and 4EHP."] and ["In association with EIF4E2, assists ribosome-associated
   quality control (RQC) by sequestering the mRNA cap, blocking ribosome initiation and
   decreasing the translational load on problematic messages." (UniProt)]. GIGYF2/EIF4E2 work
   downstream and independently of ZNF598.
 - 4EHP-GIGYF2 essential for mammalian development; direct EIF4E2 interaction required to
-  stabilize both proteins [PMID:22751931 "GIGYF2 directly interacts with m4EHP, and this
-  interaction is required for stabilization of both proteins. Disruption of the m4EHP-GIGYF2
-  complex leads to increased translation and perinatal lethality in mice."]
+  stabilize both proteins [source: PMID:22751931 "GIGYF2 directly interacts with m4EHP, and this interaction is required for stabilization of both proteins. Disruption of the m4EHP-GIGYF2 complex leads to increased translation and perinatal lethality in mice."]
 
 ## miRNA silencing / mRNA destabilization
-GIGYF2 binds AGO2 (via GYF domain) and acts as a silencing effector: [PMID:27157137
-"upon tethering to a reporter mRNA, GIGYF2 exhibits strong, dose-dependent silencing
-activity, involving both mRNA destabilization and translational repression."]
+GIGYF2 binds AGO2 (via GYF domain) and acts as a silencing effector: [source: PMID:27157137 "upon tethering to a reporter mRNA, GIGYF2 exhibits strong, dose-dependent silencing activity, involving both mRNA destabilization and translational repression."]
 
 ## SARS-CoV-2 nsp2 / interferon repression
 nsp2 binds GIGYF2 and enhances GIGYF2-EIF4E2 binding to repress IFNB1 translation:
-[PMID:35878012 "Here, we document a mechanism by which the NSP2 protein impedes IFN-β
-expression through translational repression of Ifnb1 mRNA by coopting the GIGYF2/4EHP
-complex"] -> GO:0060339 negative reg type I IFN, GO:0060090 molecular adaptor activity.
+[source: PMID:35878012 "Here, we document a mechanism by which the NSP2 protein impedes IFN-β expression through translational repression of Ifnb1 mRNA by coopting the GIGYF2/4EHP complex"] -> GO:0060339 negative reg type I IFN, GO:0060090 molecular adaptor activity.
 
 ## IGF/GRB10 + neuronal localization
-[PMID:20670374 "GIGYF2 is present in endosomal compartments in the mammalian brains and
-enhances IGF-1-induced ERK1/2 activation."] Localized in neuronal perikarya and proximal
+"GIGYF2 is present in endosomal compartments in the mammalian brains and enhances IGF-1-induced ERK1/2 activation." (PMID:20670374) Localized in neuronal perikarya and proximal
 dendrites; did not localize to Lewy bodies. Basis of perikaryon/proximal dendrite/endosome
 and IGF signaling annotations.
 
 ## GYF domain / proline-rich binding
-[PMID:20696395 "Conserved beta-hairpin recognition by the GYF domains of Smy2 and GIGYF2 in
-mRNA surveillance and vesicular transport complexes."] GYF domains recognize proline-rich
+"Conserved beta-hairpin recognition by the GYF domains of Smy2 and GIGYF2 in mRNA surveillance and vesicular transport complexes." (PMID:20696395) GYF domains recognize proline-rich
 sequences -> GO:0070064 proline-rich region binding. Also reports SG/ER/Golgi localization.
 
 ## Disease
@@ -66,8 +57,7 @@ neuropsychiatric phenotypes with compromised GIGYF2 (PMID:32726578).
 
 - GO:0005768 endosome (IDA, PMID:20670374, ParkinsonsUK-UCL) is the only endosome row; no
   stage rows. The paper is abstract-only (no PMC copy). The abstract states, with new GIGYF2
-  antibodies, [PMID:20670374 "GIGYF2 was present in endosomes immunopositive for Rab4 and
-  Grb10."] but not in which cells or whether the protein was endogenous.
+  antibodies, [source: PMID:20670374 "GIGYF2 was present in endosomes immunopositive for Rab4 and Grb10."] but not in which cells or whether the protein was endogenous.
 - Verdict: KEEP_AS_NON_CORE unchanged, on curator deference (rule 9: a curated human line from
   an unreadable paper stating the location positively). The silencing activity is cytosolic and
   is not shown at the endosome. No stage row: Rab4 is a single line from one study.

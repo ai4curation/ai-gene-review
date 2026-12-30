@@ -12,7 +12,7 @@ CK1alpha is a constitutively active, monomeric Ser/Thr kinase with no regulatory
 phosphodegrons:
 
 - **beta-catenin.** The Axin-associated kinase whose phosphorylation of beta-catenin "precedes and is required for
-  subsequent GSK-3 phosphorylation" [PMID:11955436, "This \"priming\" kinase is casein kinase Ialpha (CKIalpha)"];
+  subsequent GSK-3 phosphorylation" [source: PMID:11955436 "This ... priming ... kinase is casein kinase Ialpha (CKIalpha)"];
   depletion gives excessive Wnt signalling, and gut ablation gives massive Wnt activation with a p53-dependent
   DNA-damage/senescence response [PMID:21331045].
 - **DEPTOR.** With mTOR, generates the BTRC degron; destroying DEPTOR amplifies mTORC1
@@ -57,9 +57,9 @@ phosphorylation event, with the tension recorded in the row's `reason` and raise
 
 ## LRRK2, ARHGEF7 and the trans-Golgi network
 
-- CK1α directly phosphorylated LRRK2 in vitro. [PMID:25500533, Fig. 3a, “Recombinant CK1α could phosphorylate LRRK2, without any additional components, not only at S910 and S935, but also at S955 and S973 (Fig. 3a).”]
-- Figure 5 measured LRRK2-associated GTP binding. The result establishes a requirement for ARHGEF7 in this assay and leaves Rho-family activation unmeasured. [PMID:25500533, Fig. 5c–d, “The effects of LRRK2-IN1 and IC261 on GTP binding of either WT or kinase dead LRRK2 were abolished by siRNA against ARHGEF7 (Fig. 5c,d).”]
-- The same study supplies the retained Golgi organization phenotype. [PMID:25500533, Fig. 6b, “Furthermore, knockdown of ARHGEF7 also prevented clustering of TGN but knockdown of CK1α increased the proportion of cells where LRRK2 and Rab7L1 were recruited to the TGN (Fig. 6b).”]
+- CK1α directly phosphorylated LRRK2 in vitro. [source: PMID:25500533 "Recombinant CK1α could phosphorylate LRRK2, without any additional components, not only at S910 and S935, but also at S955 and S973 (Fig. 3a)."] (Fig. 3a)
+- Figure 5 measured LRRK2-associated GTP binding. The result establishes a requirement for ARHGEF7 in this assay and leaves Rho-family activation unmeasured. [source: PMID:25500533 "The effects of LRRK2-IN1 and IC261 on GTP binding of either WT or kinase dead LRRK2 were abolished by siRNA against ARHGEF7 (Fig. 5c,d)."] (Fig. 5c–d)
+- The same study supplies the retained Golgi organization phenotype. [source: PMID:25500533 "Furthermore, knockdown of ARHGEF7 also prevented clustering of TGN but knockdown of CK1α increased the proportion of cells where LRRK2 and Rab7L1 were recruited to the TGN (Fig. 6b)."] (Fig. 6b)
 
 ## Source observations
 

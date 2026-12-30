@@ -32,7 +32,7 @@ for Cables/ik3-1 papers, then `just fetch-pmid`).
   MGI-curated IDA from PMID:17101133).
 - Domain content: Cyclin_N (PF00134) / cyclin-like fold in the C-terminal region,
   PIRSF025798 Cables, IPR012388 CABLES1/2. "Belongs to the cyclin family" but
-  it does not activate CDKs [PMID:11733001 "p70ik3-1 does not activate cyclin-dependent kinase 3 (cdk3)-mediated phosphorylation of pRb, histone H1, or the C-terminal domain of RNA polymerase II"].
+  it does not activate CDKs [source: PMID:11733001 "p70ik3-1 does not activate cyclin-dependent kinase 3 (cdk3)-mediated phosphorylation of pRb, histone H1, or the C-terminal domain of RNA polymerase II"].
 
 ### What is experimentally established, and in which species
 

@@ -27,12 +27,8 @@ Classic genetics: the mouse *short ear* (*se*) skeletal-morphogenesis locus is B
 (Kingsley et al. 1992, [PMID:1339316] — not cached; identification of *se* as a BMP of
 the TGF-beta superfamily), establishing the osteogenic/chondrogenic skeletal role. The
 original human cloning paper purified BMP5 from bone-inductive bovine bone extract
-[PMID:2263636 "The three human bone morphogenetic proteins (BMPs) we describe herein,
-BMP-5, BMP-6, and BMP-7, show extensive sequence similarity to BMP-2, a molecule that by
-itself is sufficient to induce de novo bone formation in vivo"] and implicated them in
-osteogenic activity [PMID:2263636 "The additive or synergistic contribution of these
-BMP-2-related molecules to the osteogenic activity associated with demineralized bone is
-strongly implicated by the presence of these growth factors in the most active fractions"].
+[source: PMID:2263636 "The three human bone morphogenetic proteins (BMPs) we describe herein, BMP-5, BMP-6, and BMP-7, show extensive sequence similarity to BMP-2, a molecule that by itself is sufficient to induce de novo bone formation in vivo"] and implicated them in
+osteogenic activity [source: PMID:2263636 "The additive or synergistic contribution of these BMP-2-related molecules to the osteogenic activity associated with demineralized bone is strongly implicated by the presence of these growth factors in the most active fractions"].
 
 ## Core molecular function and signaling mechanism
 
@@ -42,17 +38,13 @@ type I / type II BMP-receptor serine/threonine kinase complex:
 
 - Receptor usage: binds type I receptor BMPR1A (ALK3) and type II receptor BMPR2
   (UniProt FUNCTION, PubMed:11580864). The dendrite paper confirms a BMPR-IA requirement:
-  [PMID:11580864 "The signaling pathway that mediates the dendrite-promoting activity of
-  BMP-5 may involve binding to BMPR-IA and activation of Smad-1"] and a BMPR-IA-Fc decoy
+  [source: PMID:11580864 "The signaling pathway that mediates the dendrite-promoting activity of BMP-5 may involve binding to BMPR-IA and activation of Smad-1"] and a BMPR-IA-Fc decoy
   blocks activity. The historical IDA GO:0070700 row (PMID:7811286) assayed the type I
   receptor CFK-43a (ALK3/BMPR1A), which "binds BMP-2 and BMP-4" with high affinity and
   "binds other BMP family members with lower affinity" — BMP5 binding was characterized in
   the full text (MGI-curated); the row is a signalling-receptor binding row → decision 4.
-- Downstream: canonical SMAD1/5/8 phosphorylation [PMID:11580864 "addition of BMP-5 causes
-  these neurons to extend multiple dendritic processes, which is preceded by an increase in
-  phosphorylation of the Smad-1 transcription factor"], plus non-canonical p38 MAPK/ERK
-  [PMID:20402566 "BMP5 transiently activated p38 mitogen-activated protein kinase (MAPK)
-  and extracellular signal-regulated kinase signaling"].
+- Downstream: canonical SMAD1/5/8 phosphorylation [source: PMID:11580864 "addition of BMP-5 causes these neurons to extend multiple dendritic processes, which is preceded by an increase in phosphorylation of the Smad-1 transcription factor"], plus non-canonical p38 MAPK/ERK
+  [source: PMID:20402566 "BMP5 transiently activated p38 mitogen-activated protein kinase (MAPK) and extracellular signal-regulated kinase signaling"].
 
 Core processes: **BMP signaling pathway (GO:0030509)** and **positive regulation of SMAD
 protein signal transduction (GO:0060391)**, both with IDA support (PMID:11580864).
@@ -60,24 +52,15 @@ protein signal transduction (GO:0060391)**, both with IDA support (PMID:11580864
 ## Secondary / context-dependent roles (all non-core, downstream of receptor signaling)
 
 - **Skeletal/cartilage:** chondrogenic differentiation and growth-plate hypertrophy
-  [PMID:20402566 "BMP5 is clearly chondrogenic ... BMP5 accelerates expression of
-  hypertrophy markers"]; osteogenic (short-ear).
+  [source: PMID:20402566 "BMP5 is clearly chondrogenic ... BMP5 accelerates expression of hypertrophy markers"]; osteogenic (short-ear).
 - **Proliferation (context-dependent, both signs):** stimulates DNA synthesis in human
-  periodontal ligament cells [PMID:15516325 "BMP-4, -5 and -6 enhanced DNA synthesis
-  dose-dependently"] and promotes insulin+ pancreatic epithelial colonies [PMID:11865031
-  "bone morphogenetic proteins (BMPs-4, -5 and -6) promote the development of cystic
-  epithelial colonies"]; but inhibits adrenocortical carcinoma cell proliferation and
-  steroidogenesis [PMID:19584291 "BMP treatment resulted in inhibition of cell
-  proliferation and viability", "steroidogenic function ... was profoundly reduced",
-  "reduction of AKT phosphorylation ... under insulin-like growth factor costimulation"].
-- **Renoprotective / anti-fibrotic:** [PMID:21319131 "BMP-5 attenuated TGF-ß-induced EMT,
-  TNF-α-induced apoptosis and migration of mononuclear cells"] (all NAS).
+  periodontal ligament cells [source: PMID:15516325 "BMP-4, -5 and -6 enhanced DNA synthesis dose-dependently"] and promotes insulin+ pancreatic epithelial colonies [source: PMID:11865031 "bone morphogenetic proteins (BMPs-4, -5 and -6) promote the development of cystic epithelial colonies"]; but inhibits adrenocortical carcinoma cell proliferation and
+  steroidogenesis [source: PMID:19584291 "BMP treatment resulted in inhibition of cell proliferation and viability"] [source: PMID:19584291 "steroidogenic function ... was profoundly reduced"] [source: PMID:19584291 "reduction of AKT phosphorylation ... under insulin-like growth factor costimulation"].
+- **Renoprotective / anti-fibrotic:** [source: PMID:21319131 "BMP-5 attenuated TGF-ß-induced EMT, TNF-α-induced apoptosis and migration of mononuclear cells"] (all NAS).
 - **Neural:** dendritic growth in sympathetic neurons (PMID:11580864); BMP5/7 required for
-  midbrain dopaminergic neurogenesis in mouse [PMID:29321139 "BMP5/7-deficient mice
-  (Bmp5-/-; Bmp7-/-) lack mDA neurons due to reduced neurogenesis"].
+  midbrain dopaminergic neurogenesis in mouse [source: PMID:29321139 "BMP5/7-deficient mice (Bmp5-/-; Bmp7-/-) lack mDA neurons due to reduced neurogenesis"].
 - **Iron / hepcidin:** BMP5 induces hepcidin (HAMP); erythroferrone (ERFE) is a decoy that
-  blocks this [PMID:30097509 "ERFE specifically abrogated the induction of hepcidin by
-  BMP5, BMP6, and BMP7"].
+  blocks this [source: PMID:30097509 "ERFE specifically abrogated the induction of hepcidin by BMP5, BMP6, and BMP7"].
 - **Cardiac developmental terms** (endocardial cushion, pericardium, cardiac septum,
   trabecula, cardiac muscle) are Ensembl/ISS ortholog transfers from mouse Bmp5 (P49003,
   verified = BMP5_MOUSE) curated by BHF-UCL — kept as non-core developmental outcomes.

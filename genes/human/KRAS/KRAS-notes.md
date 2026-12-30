@@ -7,36 +7,21 @@ Initial review date: 2026-05-02
 KRAS is a Ras-family small GTPase. UniProt describes human KRAS as binding GDP/GTP
 and having intrinsic GTPase activity, with the catalytic reaction GTP + H2O -> GDP
 + phosphate. It cycles between GDP-bound inactive and GTP-bound active states and
-is regulated by GEFs and GAPs [file:human/KRAS/KRAS-uniprot.txt, "Ras proteins
-bind GDP/GTP and possess intrinsic GTPase activity"; "Alternates between an
-inactive form bound to GDP and an active form bound to GTP"].
+is regulated by GEFs and GAPs [source: file:human/KRAS/KRAS-uniprot.txt "Ras proteins bind GDP/GTP and possess intrinsic GTPase activity"] [source: file:human/KRAS/KRAS-uniprot.txt "Alternates between an inactive form bound to GDP and an active form bound to GTP"].
 
 KRAS membrane localization is central to function. UniProt places KRAS at the cell
-membrane, cytoplasmic side, endomembrane system, and cytosol [file:human/KRAS/KRAS-uniprot.txt,
-"Cell membrane ... Lipid-anchor"; "Endomembrane system"; "Cytoplasm, cytosol"].
+membrane, cytoplasmic side, endomembrane system, and cytosol [source: file:human/KRAS/KRAS-uniprot.txt "Cell membrane ... Lipid-anchor"] [source: file:human/KRAS/KRAS-uniprot.txt "Endomembrane system"] [source: file:human/KRAS/KRAS-uniprot.txt "Cytoplasm, cytosol"].
 PDEdelta regulates correct localization of farnesylated KRAS and supports the cytosolic
-trafficking pool [PMID:23698361 Small molecule inhibition of the KRAS-PDEdelta
-interaction impairs oncogenic KRAS signalling, "Correct localization and signalling
-by farnesylated KRAS is regulated by the prenyl-binding protein PDEδ"].
+trafficking pool [source: PMID:23698361 "Correct localization and signalling by farnesylated KRAS is regulated by the prenyl-binding protein PDEδ"] (Small molecule inhibition of the KRAS-PDEdelta interaction impairs oncogenic KRAS signalling).
 
 KRAS4A and KRAS4B differ in C-terminal targeting mechanisms. K-Ras4A is regulated by
 lysine fatty acylation; SIRT2-mediated removal of lysine acylation promotes
-endomembrane localization and ARAF interaction [PMID:29239724 SIRT2 and lysine fatty
-acylation regulate the transforming activity of K-Ras4a, "SIRT2-mediated lysine
-defatty-acylation promotes endomembrane localization of K-Ras4a"].
+endomembrane localization and ARAF interaction [source: PMID:29239724 "SIRT2-mediated lysine defatty-acylation promotes endomembrane localization of K-Ras4a"] (SIRT2 and lysine fatty acylation regulate the transforming activity of K-Ras4a).
 
 KRAS participates directly in the RAF-MEK-ERK MAPK cascade. SOS1 facilitates
-GDP-to-GTP exchange on KRAS [PMID:38188543 Studying early structural changes in
-SOS1 mediated KRAS activation mechanism, "SOS1 facilitates the exchange of GDP
-to GTP thereby leading to activation of KRAS"]. GTP-bound RAS recruits RAF and
-promotes RAF activation in the RAF-MEK-ERK cascade [Reactome:R-HSA-5673001
-RAF/MAP kinase cascade, "GTP-bound RAS recruits RAF"; PMID:33608534 KRAS
-interaction with RAF1 RAS-binding domain and cysteine-rich domain provides
-insights into RAS-mediated RAF activation, "Active RAS recruits RAF to the
-membrane where RAF dimerizes and becomes active"].
-RAS-PI3Kalpha interaction also supports PI3K-AKT-mTOR signaling [PMID:39788953
-Structural insights into isoform-specific RAS-PI3Kalpha interactions and the role of
-RAS in PI3Kalpha activation, "activating PI3Kα and amplifying the PI3K-AKT-mTOR pathway"].
+GDP-to-GTP exchange on KRAS [source: PMID:38188543 "SOS1 facilitates the exchange of GDP to GTP thereby leading to activation of KRAS"] (Studying early structural changes in SOS1 mediated KRAS activation mechanism). GTP-bound RAS recruits RAF and
+promotes RAF activation in the RAF-MEK-ERK cascade [source: Reactome:R-HSA-5673001 "GTP-bound RAS recruits RAF"] (RAF/MAP kinase cascade) [source: PMID:33608534 "Active RAS recruits RAF to the membrane where RAF dimerizes and becomes active"] (KRAS interaction with RAF1 RAS-binding domain and cysteine-rich domain provides insights into RAS-mediated RAF activation).
+RAS-PI3Kalpha interaction also supports PI3K-AKT-mTOR signaling [source: PMID:39788953 "activating PI3Kα and amplifying the PI3K-AKT-mTOR pathway"] (Structural insights into isoform-specific RAS-PI3Kalpha interactions and the role of RAS in PI3Kalpha activation).
 
 ## Curation decisions
 
@@ -75,15 +60,9 @@ specific downstream process.
 Backfilled `KRAS-deep-research-falcon.md` on 2026-05-13. The Falcon synthesis
 corroborates the already-complete review: KRAS core function is the wild-type GDP/GTP
 molecular switch with GTP hydrolysis, GEF/GAP-regulated cycling, and GTP-bound effector
-engagement [file:human/KRAS/KRAS-deep-research-falcon.md, "This report summarizes
-**GO-relevant evidence** for the *wild-type* (WT) KRAS molecular switch function
-(GDP/GTP cycling, effector engagement) and **isoform-specific membrane targeting** of
-KRAS4A versus KRAS4B."]. It also reinforces the existing conservative handling of
+engagement [source: file:human/KRAS/KRAS-deep-research-falcon.md "This report summarizes **GO-relevant evidence** for the *wild-type* (WT) KRAS molecular switch function (GDP/GTP cycling, effector engagement) and **isoform-specific membrane targeting** of KRAS4A versus KRAS4B."]. It also reinforces the existing conservative handling of
 generic protein binding and broad mutant/cancer outcomes: broad downstream phenotypes
-should not be propagated without direct wild-type evidence [file:human/KRAS/KRAS-deep-research-falcon.md,
-"It explicitly avoids over-annotation from (i) pathway membership, (ii) overexpression
-systems, and (iii) oncogenic-mutant phenotypes unless the claim is a direct biochemical
-consequence of the mutation that is relevant to the core switch mechanism."].
+should not be propagated without direct wild-type evidence [source: file:human/KRAS/KRAS-deep-research-falcon.md "It explicitly avoids over-annotation from (i) pathway membership, (ii) overexpression systems, and (iii) oncogenic-mutant phenotypes unless the claim is a direct biochemical consequence of the mutation that is relevant to the core switch mechanism."].
 
 ## 2026-09-30 PIP5K1A protein binding backfill
 
@@ -108,5 +87,4 @@ RAP1A, RAP1B, GNB1, GNB2, GNB4, RRAS, C3orf59 (MB21D2) and SLC25A3 among others;
 not in that figure, so it presumably comes from supplementary Table S1 or S2, which were
 not retrievable. A batch made from a mass-spectrometry table is deliberate practice, and
 the absence of KRAS from the main text is not evidence of a mis-attribution
-[PMID:23209302 "a list of proteins that we identified in FLAG-Radil complexes using
-immunoprecipitation and mass spectrometry (Fig. 1 A; Table S1)"].
+[source: PMID:23209302 "a list of proteins that we identified in FLAG-Radil complexes using immunoprecipitation and mass spectrometry (Fig. 1 A; Table S1)"].

@@ -43,59 +43,59 @@ and a restraint on human cardiomyocyte proliferation and electrophysiological ma
 1. **NODAL antagonism (reporter).** Human DAND5 expressed in HEK293T suppresses an
    activin-response-element luciferase reporter driven by human NODAL + CRIPTO + FOXH1; the
    DAN-domain variant p.R152H reduces that inhibition
-   [PMID:28738792 "showed that the p.R152H DAND5 variant causes a significant reduction in the normal NODAL-inhibitory activity of DAND5"],
+   [source: PMID:28738792 "showed that the p.R152H DAND5 variant causes a significant reduction in the normal NODAL-inhibitory activity of DAND5"],
    and the frameshift p.Leu66ArgfsTer22 abolishes it
-   [PMID:36316122 "Overexpression of the c.197del variant was unable to inhibit nodal and resulted in a complete loss of function when compared with the wild-type protein"].
+   [source: PMID:36316122 "Overexpression of the c.197del variant was unable to inhibit nodal and resulted in a complete loss of function when compared with the wild-type protein"].
    These are the only assays of the **human** protein's antagonist activity.
 2. **Human genetics (HTX13).** Biallelic truncating variants segregate with heterotaxy and CHD in
    three independent reports: PMID:34215651 (laterality cohort), PMID:36316122 (homozygous
    c.197del), PMID:42650045 (two consanguineous families, c.396_397dup)
-   [PMID:42650045 "The predicted protein lacks the conserved functional DAN domain"].
+   [source: PMID:42650045 "The predicted protein lacks the conserved functional DAN domain"].
    The heterozygous p.R152H allele of PMID:28738792 is ~1% in ExAC and its pathogenicity is now
    regarded as uncertain; the recessive model is the supported one.
 3. **Cardiomyocyte proliferation (human iPSC).** A CRISPR DAND5-knockout hiPSC line differentiated
    to cardiomyocytes proliferates more than its isogenic corrected control
-   [PMID:36831187 "A significant difference in the TNNT2+EdU+ population was observed between the DAND5-C and DAND5-KO hiPSC lines"],
-   [PMID:36831187 "the results revealed that DAND5 ablation promotes the generation of more proliferative iPSCs-derived cardiomyocytes"],
+   [source: PMID:36831187 "A significant difference in the TNNT2+EdU+ population was observed between the DAND5-C and DAND5-KO hiPSC lines"],
+   [source: PMID:36831187 "the results revealed that DAND5 ablation promotes the generation of more proliferative iPSCs-derived cardiomyocytes"],
    with prolonged field-potential duration and reduced conduction velocity (impaired maturation).
    Mouse ESC work agrees (PMID:33928078).
 4. **Anti-angiogenic activity (human endothelial cells; mouse eye in vivo).** Purified recombinant
    human COCO (R&D Systems Cat#3047-CC) applied to HUVECs and human retinal microvascular
    endothelial cells blocks sprouting, migration and proliferation
-   [PMID:33587337 "these data show that COCO significantly inhibits sprouting angiogenesis in endothelial cells of macro‐ and microvascular origin as well as in choroidal explants"]
+   [source: PMID:33587337 "these data show that COCO significantly inhibits sprouting angiogenesis in endothelial cells of macro‐ and microvascular origin as well as in choroidal explants"]
    — the choroidal explants in that sentence are mouse
-   [PMID:33587337 "the choroidal tissues from C57BL/6J mice were isolated and cultured in Matrigel"] —
+   [source: PMID:33587337 "the choroidal tissues from C57BL/6J mice were isolated and cultured in Matrigel"] —
    and intravitreal delivery inhibits retinal vascular development in mice (P1 injection, P5 readout;
    plus oxygen-induced retinopathy and laser-induced choroidal neovascularisation)
-   [PMID:33587337 "Delivery of exogenous COCO resulted in a significant inhibition of blood vessel development"].
+   [source: PMID:33587337 "Delivery of exogenous COCO resulted in a significant inhibition of blood vessel development"].
    Mechanistically the readout is pathway-level
-   [PMID:33587337 "COCO induced a significant down‐regulation of pathways involved in TGFβ and BMP signaling in HUVECs"].
+   [source: PMID:33587337 "COCO induced a significant down‐regulation of pathways involved in TGFβ and BMP signaling in HUVECs"].
    Endogenous protein is present in human retina
-   [PMID:33587337 "Immunostaining of adult human retinas revealed the presence of COCO in inner segments of photoreceptors"],
+   [source: PMID:33587337 "Immunostaining of adult human retinas revealed the presence of COCO in inner segments of photoreceptors"],
    and exogenous protein is internalised and reaches mitochondria
-   [PMID:33587337 "showing co‐localization with human mitochondria"] (surface-bound protein was
+   [source: PMID:33587337 "showing co‐localization with human mitochondria"] (surface-bound protein was
    acid-stripped first). Note this is **gain-of-function** evidence: no endothelial knockdown or
    `Dand5`-null vascular phenotype has been reported.
 5. **Ligand-selective effects in human cells.** In human ESCs, COCO overexpression behaves as an
    Activin/Nodal and BMP inhibitor
-   [PMID:26116664 "COCO overexpression in cells cultured in CM+FGF2 led to rapid loss of pluripotent morphology"],
-   [PMID:26116664 "while downregulating the BMP4-responsive genes ID1 , ID2 and ID3"],
+   [source: PMID:26116664 "COCO overexpression in cells cultured in CM+FGF2 led to rapid loss of pluripotent morphology"],
+   [source: PMID:26116664 "while downregulating the BMP4-responsive genes ID1 , ID2 and ID3"],
    but it *enhances* TGFβ1 signalling, upregulating LEFTY1/2 and SERPINE1, and biochemically
-   [PMID:26116664 "We found that Coco enhances the binding of TGFβ1 to ALK5"].
+   [source: PMID:26116664 "We found that Coco enhances the binding of TGFβ1 to ALK5"].
 6. **Secreted/extracellular.** Signal peptide in the human sequence; UniProt "Secreted"; DAND5 is
    measurable by ELISA in human serum (PMID:26908452) and detected in human retina (above).
 
 **Shown only in mouse / *Xenopus* / chick (the basis of every ISS, IEA and IBA row)**
 
 - Mouse `Cerl2`/`Dand5` knockout: laterality randomisation
-  [PMID:15466485 "cerl-2 knockout mice display multiple laterality defects including randomization"],
+  [source: PMID:15466485 "cerl-2 knockout mice display multiple laterality defects including randomization"],
   plus atrial/ventricular septation defects and ventricular hypertrophy (full text not readable
   here). GOA records mouse Dand5 experimental rows from this one paper for nodal binding (IPI),
   receptor-ligand inhibitor and protein sequestering activity (IDA), negative regulation of nodal
   and of BMP signalling (IDA), L/R asymmetry terms (IMP) and morphogen activity (IMP) — so the
   human ISS/IEA transfers are not free-floating, they rest on a curator who read that full text.
 - Chick cCer: negative feedback on asymmetric Nodal
-  [PMID:17507406 "negative-feedback regulator of Nodal asymmetric signaling"] (the two human NAS
+  [source: PMID:17507406 "negative-feedback regulator of Nodal asymmetric signaling"] (the two human NAS
   rows cite this chick paper).
 - *Xenopus* Coco: maternal BMP/TGFβ/Wnt inhibitor and L/R determinant (PMID:12588853 and later
   work); `UniProtKB:Q800X4` is the donor for the UniProt ISS rows.
@@ -164,7 +164,7 @@ sequence (signal peptide) and with the human phenotype.
    rather than accepted, and a direct SMAD2/3 readout with defined ligands is proposed.
 2. **Angiogenesis sign.** Chi 2016 (PMID:26908452) reports the opposite of Popovic: conditioned
    medium from DAND5-overexpressing MDA-MB-231 cells increased HUVEC pseudocapillary formation
-   [PMID:26908452 "The secreted DAND5 increased the number of pseudocapillaries of HUVEC cells in terms of completed circles"],
+   [source: PMID:26908452 "The secreted DAND5 increased the number of pseudocapillaries of HUVEC cells in terms of completed circles"],
    and shDAND5 decreased it, with more microvessels in DAND5-overexpressing xenografts. That
    experiment uses tumour-cell conditioned medium (every other secreted factor changes with it) and
    a Matrigel tube-formation endpoint; Popovic used purified recombinant protein with a
@@ -205,7 +205,7 @@ sequence (signal peptide) and with the human phenotype.
 
 Mechanistically the narrative is accurate and well sourced, and the 3'-UTR / BICC1 / CCR4-NOT and
 m6A story it tells is the right account of how the gene is regulated
-[file:human/DAND5/DAND5-deep-research-affinage.md "the proximal 200 nt of the Dand5 3'-UTR is necessary and sufficient for left-sided mRNA decay"].
+[source: file:human/DAND5/DAND5-deep-research-affinage.md "the proximal 200 nt of the Dand5 3'-UTR is necessary and sufficient for left-sided mRNA decay"].
 Problems found on audit:
 
 1. **Overstated variant effects.** The narrative says the two variants "abolish its ability to

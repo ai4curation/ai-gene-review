@@ -21,13 +21,13 @@ The founding paper raised **isoform-specific antibodies precisely because the
 existing anti-alpha-centractin reagents did not work on beta**, then used 2D
 gels to separate the two:
 
-> [PMID:7696711 "As antibodies previously raised against alpha-centractin reacted only poorly with beta-centractin, new antibodies were produced and combined with two-dimensional gel electrophoresis to discriminate the two isoforms."]
+> [source: PMID:7696711 "As antibodies previously raised against alpha-centractin reacted only poorly with beta-centractin, new antibodies were produced and combined with two-dimensional gel electrophoresis to discriminate the two isoforms."]
 
 and reported both isoforms inside the 20S complex, with no free pool of either:
 
-> [PMID:7696711 "Both isoforms were found predominantly in the cytosolic fraction as a part of a previously identified 20S complex (referred to as the dynactin complex) with no evidence for a free pool of either isoform."]
+> [source: PMID:7696711 "Both isoforms were found predominantly in the cytosolic fraction as a part of a previously identified 20S complex (referred to as the dynactin complex) with no evidence for a free pool of either isoform."]
 
-> [PMID:7696711 "The isoforms were found in a constant ratio of approximately 15:1 (alpha:beta) in the dynactin complex."]
+> [source: PMID:7696711 "The isoforms were found in a constant ratio of approximately 15:1 (alpha:beta) in the dynactin complex."]
 
 So the identification of beta-centractin in dynactin was made with reagents
 designed *not* to cross-react with alpha. This is the opposite of a paralog
@@ -54,13 +54,13 @@ A 2025 result closes the loop using the same trick the 1994 paper used — a
 paralog-specific antibody. The study that solved the human dynactin structure probed
 its effector's binding with **anti-Arp1b**:
 
-> [PMID:40186871 "These Dre1 variants were tested in co-transfection assays for binding to multiple dynactin subunits (p150glued, p50-dynamitin [DCTN2], Arp1b) as well as to dynein"]
+> [source: PMID:40186871 "These Dre1 variants were tested in co-transfection assays for binding to multiple dynactin subunits (p150glued, p50-dynamitin [DCTN2], Arp1b) as well as to dynein"]
 
-> [PMID:40186871 "Eluates were immunoblotted with anti-p150glued, anti-p50-dynamitin, anti-dynein 74 kDa, anti-Arp1b, anti-FHL2, anti-Strep, and anti-GAPDH antibodies."]
+> [source: PMID:40186871 "Eluates were immunoblotted with anti-p150glued, anti-p50-dynamitin, anti-dynein 74 kDa, anti-Arp1b, anti-FHL2, anti-Strep, and anti-GAPDH antibodies."]
 
 Both of those are Methods sentences, so the *result* is carried separately:
 
-> [PMID:40186871 "A single substitution in CR1, in which phenylalanine 195 was changed to proline or to alanine (F195P or F195A) and which is predicted to disrupt the strand fold, decreased binding of endogenous dynactin subunits and dynein to the transfected Dre1 variants"]
+> [source: PMID:40186871 "A single substitution in CR1, in which phenylalanine 195 was changed to proline or to alanine (F195P or F195A) and which is predicted to disrupt the strand fold, decreased binding of endogenous dynactin subunits and dynein to the transfected Dre1 variants"]
 
 Binding can only be *decreased* from a baseline, and a conservative F195Y
 replacement "did not affect Dre1 binding to dynactin" — so the endogenous subunits
@@ -80,10 +80,10 @@ and my context grep used `Arp1B`; the PR reviewer caught it.)
 
 **Not distinguishable by tissue.** The founding paper's Northerns:
 
-> [PMID:7696711 "Comparisons of Northern blots of human tissues indicated that alpha-centractin and beta-centractin mRNAs are equally distributed in all populations of mRNA examined, whereas the expression of gamma-centractin appears to be tissue specific."]
+> [source: PMID:7696711 "Comparisons of Northern blots of human tissues indicated that alpha-centractin and beta-centractin mRNAs are equally distributed in all populations of mRNA examined, whereas the expression of gamma-centractin appears to be tissue specific."]
 
 Note the tissue-restricted isoform is *gamma*, not beta. HPA agrees for ACTR1B
-[file:human/ACTR1B/ACTR1B-uniprot.txt "DR   HPA; ENSG00000115073; Low tissue specificity."]
+[source: file:human/ACTR1B/ACTR1B-uniprot.txt "HPA; ENSG00000115073; Low tissue specificity."]
 and P61163's entry carries the same `Low tissue specificity` call. So the common
 shorthand that ACTR1B is a tissue-restricted variant of ACTR1A is wrong.
 
@@ -91,7 +91,7 @@ shorthand that ACTR1B is a tissue-restricted variant of ACTR1A is wrong.
 
 **Distinguishable by requirement in cells.** BioGRID-ORCS CRISPR-screen hit
 frequency differs about 2.8-fold:
-[file:human/ACTR1B/ACTR1B-uniprot.txt "DR   BioGRID-ORCS; 10120; 197 hits in 1155 CRISPR screens."]
+[source: file:human/ACTR1B/ACTR1B-uniprot.txt "BioGRID-ORCS; 10120; 197 hits in 1155 CRISPR screens."]
 versus `DR   BioGRID-ORCS; 10121; 557 hits in 1172 CRISPR screens.` in the
 UniProt P61163 flat file (17.1% vs 47.5% of screens). ORCS pools essentiality
 with other phenotypes so this is a soft signal, but it points the same way as
@@ -101,7 +101,7 @@ the stoichiometry: alpha is the workhorse, beta is dispensable in most lines.
 
 **Not distinguishable by disease genetics.** ACTR1B was screened alongside
 ACTR1A and DCTN1-6 in inherited peripheral neuropathy and came up empty:
-> [PMID:26662454 "No variants of disease significance were identified in this study suggesting the dynactin genes are unlikely to be a common cause of IPNs."]
+> [source: PMID:26662454 "No variants of disease significance were identified in this study suggesting the dynactin genes are unlikely to be a common cause of IPNs."]
 
 ## 2b. The QuickGO queries behind the load-bearing claims
 
@@ -184,7 +184,7 @@ experimental annotation:
 **GO:0030473 nuclear migration along microtubule** —
 - Q5BBX7 *A. nidulans*: **IMP, PMID:10467007** — the strongest donor. That paper
   cloned the gene and identified it as Arp1:
-  > [PMID:10467007 "We have cloned one of the genes, nudK, and determined that it encodes the actin-related protein Arp1, which is a component of the dynactin complex. This provides the first evidence that dynactin is involved in nuclear migration in A. nidulans."]
+  > [source: PMID:10467007 "We have cloned one of the genes, nudK, and determined that it encodes the actin-related protein Arp1, which is a component of the dynactin complex. This provides the first evidence that dynactin is involved in nuclear migration in A. nidulans."]
 - O94630 pombe arp1: IMP + NAS for the descendant GO:0030989
 - F2Z5G5 pig ACTR1A: IDA for the descendant GO:0030989, assigned by
   **ComplexPortal** from PMID:36071160 (Chaaban & Carter, the dynein-dynactin-
@@ -208,13 +208,13 @@ Arp1 genuinely is actin-like and genuinely polymerises — unlike the ARP11/ACTR
 capping subunit — so canonical actin annotations are not automatically suspect
 here:
 
-> [PMID:12857853 "but Arp1 has a vanishingly low critical concentration for polymerization"]
+> [source: PMID:12857853 "but Arp1 has a vanishingly low critical concentration for polymerization"]
 
 but its filament is a defined-length, non-dynamic ruler rather than a treadmilling
 polymer:
 
-> [PMID:12857853 "Interestingly, the filaments formed by pure, isolated Arp1"]
-> [PMID:12857853 "other dynactin components provide a ruler activity that governs Arp1 assembly."]
+> [source: PMID:12857853 "Interestingly, the filaments formed by pure, isolated Arp1"]
+> [source: PMID:12857853 "other dynactin components provide a ruler activity that governs Arp1 assembly."]
 
 so terms about filament *dynamics* would not transfer even though *polymerisation*
 does. No such term is in GOA for ACTR1B, so nothing needed removing on that basis.
@@ -234,7 +234,7 @@ The structure is itself the key negative finding:
 - **PDBe maps 0 PDB entries to P42025.** ACTR1B is in no deposited structure at
   all. Its filament incorporation is a biochemical fact, not a structural one —
   and at 3.0-5.0 A local resolution in the filament
-  [PMID:40186871 "the local resolution of the Arp1 filament ranged from 3 to 5 Å"]
+  [source: PMID:40186871 "the local resolution of the Arp1 filament ranged from 3 to 5 Å"]
   two 90%-identical paralogs could not have been told apart anyway.
 
 Retention results (contacts within 4.0 A; PDB 9B85 chain A is 1:1 with P61163
@@ -294,8 +294,8 @@ three pombe dynactin subunits and found them needed for cortical dynein
 anchoring, but the cortical receptor binds dynein *without* dynactin, and what
 the dynactin subunits were shown to do was microtubule regulation:
 
-> [PMID:25736293 "Cortical factor Num1 (also known as Mcp5), which was also required for dynein anchoring, bound to dynein independently of dynactin."]
-> [PMID:25736293 "Whereas Num1 suppressed the sliding of dynein foci along the cortex, Arp1, Mug5 and Jnm1 were involved in the regulation of shrinkage and bundling of microtubules."]
+> [source: PMID:25736293 "Cortical factor Num1 (also known as Mcp5), which was also required for dynein anchoring, bound to dynein independently of dynactin."]
+> [source: PMID:25736293 "Whereas Num1 suppressed the sliding of dynein foci along the cortex, Arp1, Mug5 and Jnm1 were involved in the regulation of shrinkage and bundling of microtubules."]
 
 That is a fission-yeast **meiotic-prophase** context, and it supports
 "required for cortical anchoring", not "is the molecule that anchors".
@@ -307,12 +307,12 @@ maintain the localization of the cytoskeleton at a specific **cortical membrane*
 location."* Arp1 does have a documented membrane-skeleton partner — but on
 **intracellular** membranes at the Golgi, not the cortex:
 
-> [PMID:11461920 "Here, we demonstrate that Arp1 binds directly to the Golgi-associated betaIII spectrin isoform."]
-> [PMID:11461920 "We hypothesize that the interaction between betaIII spectrin and Arp1 recruits dynein and dynactin to intracellular membranes and provides a direct link between the microtubule motor complex and its membrane-bounded cargo."]
+> [source: PMID:11461920 "Here, we demonstrate that Arp1 binds directly to the Golgi-associated betaIII spectrin isoform."]
+> [source: PMID:11461920 "We hypothesize that the interaction between betaIII spectrin and Arp1 recruits dynein and dynactin to intracellular membranes and provides a direct link between the microtubule motor complex and its membrane-bounded cargo."]
 
 confirmed in the 2025 human-dynactin paper's own framing:
 
-> [PMID:40186871 "Dynactin binds MTs anchored at the GA as well as to βIII spectrin on GA membranes through its Arp1 subunit."]
+> [source: PMID:40186871 "Dynactin binds MTs anchored at the GA as well as to βIII spectrin on GA membranes through its Arp1 subunit."]
 
 So the term is *near*-right in kind and wrong in the compartment clause. And note
 that this spectrin work is alpha-directed ("Centractin (ARP1)", PMID:8991093;
@@ -338,7 +338,7 @@ should receive one actionable recommendation, not two competing ones.
 
 A collateral observation reinforcing the choice: UniProt's cross-reference block for
 P42025 still lists
-[file:human/ACTR1B/ACTR1B-uniprot.txt "DR   GO; GO:0005200; F:structural constituent of cytoskeleton; IBA:GO_Central."]
+[file:human/ACTR1B/ACTR1B-uniprot.txt: DR GO; GO:0005200; F:structural constituent of cytoskeleton; IBA:GO_Central.]
 which is **absent from current GOA for both paralogs**, while GO:0106006 sits at a
 *different* PANTHER node and is dated 2026-04-16. Whatever the edit history, the
 present state is that the two human centractins carry a membrane-anchor MF and no
@@ -353,7 +353,7 @@ activities the subunit cannot perform alone.
 ## 6. The nucleotide MF was lost as collateral — and the right ligand is ADP, not ATP
 
 UniProt still shows
-[file:human/ACTR1B/ACTR1B-uniprot.txt "DR   GO; GO:0005524; F:ATP binding; IEA:UniProtKB-KW."]
+[file:human/ACTR1B/ACTR1B-uniprot.txt: DR GO; GO:0005524; F:ATP binding; IEA:UniProtKB-KW.]
 and the `ATP-binding` / `Nucleotide-binding` keywords are on the entry, but the
 term is absent from the current GOA download. This is the GO_REF:0000043
 Swiss-Prot-keyword pipeline retirement, which removed keyword-derived
@@ -363,7 +363,7 @@ But the term to restore is **`GO:0043531 ADP binding`, not `GO:0005524 ATP bindi
 ATP binding by Arp1 has never been shown. The paper that purified native Arp1 and
 characterised its polymerisation says so in as many words:
 
-> [PMID:10074429 "is predicted to bind ATP and possibly polymerize"]
+> [source: PMID:10074429 "is predicted to bind ATP and possibly polymerize"]
 
 What *has* been observed is ADP: entity 10 of PDB 9B85 is ADENOSINE-5'-DIPHOSPHATE,
 present in all eight Arp1 protomers (chains A-G, I), while the single
@@ -396,7 +396,7 @@ neutrophil granule proteomics (Reactome's own summation cites
 ACTR1B has no signal peptide and no transmembrane segment (the P42025 FT table
 contains only CHAIN, MOD_RES and VARIANT features), and its UniProt
 SUBCELLULAR LOCATION is
-[file:human/ACTR1B/ACTR1B-uniprot.txt "CC   -!- SUBCELLULAR LOCATION: Cytoplasm, cytoskeleton. Cytoplasm, cytoskeleton,"]
+[source: file:human/ACTR1B/ACTR1B-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytoskeleton. Cytoplasm, cytoskeleton,"]
 only. A cytosolic actin-fold protein with no free pool cannot be topologically
 inside a granule lumen or secreted.
 
@@ -409,7 +409,7 @@ either. Same argument applies to `GO:0016020 membrane` (HDA, PMID:19946888),
 which ACTR1B has and ACTR1A does not; that paper concedes the point about its own
 list:
 
-> [PMID:19946888 "The remaining species were largely involved in cellular processes and molecular functions that could be predicted to be transiently associated with membranes."]
+> [source: PMID:19946888 "The remaining species were largely involved in cellular processes and molecular functions that could be predicted to be transiently associated with membranes."]
 
 Conversely `GO:0070062 extracellular exosome` (HDA, PMID:23533145) is on **both**
 paralogs from the same urine-EV proteome — consistent, but a bulk EV shotgun
@@ -433,7 +433,7 @@ The DCTN1 rows deserve a caution: p150 does not contact the Arp1 filament
 directly, it is held in the shoulder and reaches the filament via the four p50
 subunits —
 
-> [PMID:33734450 "The unique architecture of the shoulder securely houses the p150 subunit and positions the four identical p50 subunits in different conformations to bind dynactin's filament."]
+> [source: PMID:33734450 "The unique architecture of the shoulder securely houses the p150 subunit and positions the four identical p50 subunits in different conformations to bind dynactin's filament."]
 
 and DCTN1 is not even modelled in 9B85. So `enables protein binding` from a
 co-sedimentation/AP-MS pair of dynactin subunits records complex co-membership,

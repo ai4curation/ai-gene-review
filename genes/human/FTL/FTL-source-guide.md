@@ -30,7 +30,7 @@ Preserved official UniProt bibliography records this source for nucleotide seque
 
 Preserved official UniProt bibliography records this source for protein sequence of 2-36 and 41-175; cleavage of initiator methionine; acetylation at ser-2. The original paper and target-specific findings were not independently consulted in this assessment; this metadata-only entry supplies no additional functional, product or localization assertion.
 
-### [PMID:7492760: Molecular basis for the recently described hereditary hyperferritinemia-cataract syndrome: a mutation in the iron-responsive element of ferritin L-subunit gene (the "Verona mutation").](https://pubmed.ncbi.nlm.nih.gov/7492760/)
+### [source: PMID:7492760 "Verona mutation"] (Molecular basis for the recently described hereditary hyperferritinemia-cataract syndrome: a mutation in the iron-responsive element of ferritin L-subunit gene (the) (PMID:7492760:) ().)
 
 Authentic abstract concerns an FTL regulatory/clinical hyperferritinemia-cataract context. Homeostasis and ferritin membership are independently established; this source is not presented as a newly verified shell-assembly assay. Full original Methods were not read.
 

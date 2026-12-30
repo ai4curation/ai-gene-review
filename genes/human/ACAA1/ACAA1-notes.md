@@ -8,17 +8,17 @@ Product: 3-ketoacyl-CoA thiolase, peroxisomal (peroxisomal thiolase 1).
 - ACAA1 catalyzes the **final, thiolytic-cleavage step of the peroxisomal fatty-acid
   beta-oxidation spiral**: a 3-oxoacyl-CoA (3-ketoacyl-CoA) is cleaved by coenzyme A to
   yield an acyl-CoA shortened by two carbons plus acetyl-CoA (EC 2.3.1.16).
-  [file:human/ACAA1/ACAA1-uniprot.txt "Responsible for the thiolytic cleavage of straight chain 3-"] (line wraps to "keto fatty acyl-CoAs")
-  Reaction: [file:human/ACAA1/ACAA1-uniprot.txt "Reaction=an acyl-CoA + acetyl-CoA = a 3-oxoacyl-CoA + CoA"] (physiological direction right-to-left).
+  [source: file:human/ACAA1/ACAA1-uniprot.txt "Responsible for the thiolytic cleavage of straight chain 3-"] (line wraps to "keto fatty acyl-CoAs")
+  Reaction: [source: file:human/ACAA1/ACAA1-uniprot.txt "Reaction=an acyl-CoA + acetyl-CoA = a 3-oxoacyl-CoA + CoA"] (physiological direction right-to-left).
 - Acts on **straight-chain** substrates spanning short, medium, long, and very-long chains.
-  [file:human/ACAA1/ACAA1-uniprot.txt "Catalyzes the"] "cleavage of short, medium, long, and very long straight chain 3-oxoacyl-CoAs".
+  [source: file:human/ACAA1/ACAA1-uniprot.txt "Catalyzes the"] "cleavage of short, medium, long, and very long straight chain 3-oxoacyl-CoAs".
 - Plays an important role in **peroxisomal fatty acid beta-oxidation**.
-  [file:human/ACAA1/ACAA1-uniprot.txt "Plays an important role in fatty acid peroxisomal"] (wraps to "beta-oxidation").
-  PATHWAY: [file:human/ACAA1/ACAA1-uniprot.txt "Lipid metabolism; peroxisomal fatty acid beta-oxidation."]
+  [source: file:human/ACAA1/ACAA1-uniprot.txt "Plays an important role in fatty acid peroxisomal"] (wraps to "beta-oxidation").
+  PATHWAY: [source: file:human/ACAA1/ACAA1-uniprot.txt "Lipid metabolism; peroxisomal fatty acid beta-oxidation."]
 - Localizes to the **peroxisome / peroxisomal matrix**; imported via a cleaved N-terminal
   PTS2 targeting signal recognized by PEX7 (co-receptor PEX5L). ACAA1 is a **homodimer**.
-  [file:human/ACAA1/ACAA1-uniprot.txt "SUBCELLULAR LOCATION: Peroxisome"]
-  [file:human/ACAA1/ACAA1-uniprot.txt "Homodimer (Ref.19). Interacts (via PTS2-type peroxisomal"]
+  [source: file:human/ACAA1/ACAA1-uniprot.txt "SUBCELLULAR LOCATION: Peroxisome"]
+  [source: file:human/ACAA1/ACAA1-uniprot.txt "Homodimer (Ref.19). Interacts (via PTS2-type peroxisomal"]
 
 ## Division of labour among peroxisomal thiolases (important for over-annotation calls)
 
@@ -27,7 +27,7 @@ Product: 3-ketoacyl-CoA thiolase, peroxisomal (peroxisomal thiolase 1).
 - The **branched-chain / bile-acid** thiolytic step is carried by **SCPx/SCP2 (thiolase 2)**, not ACAA1.
   However, an older (1987) study of a single human patient concluded a **single** peroxisomal
   3-oxoacyl-CoA thiolase handled both VLCFA and coprostanoic (bile-acid intermediate) chain
-  shortening: [PMID:2882519 "a single peroxisomal 3-oxoacyl-CoA thiolase is involved in the oxidative chain shortening of both very-long-chain fatty acids and the coprostanoic acids"].
+  shortening: [source: PMID:2882519 "a single peroxisomal 3-oxoacyl-CoA thiolase is involved in the oxidative chain shortening of both very-long-chain fatty acids and the coprostanoic acids"].
   This predates the discovery of SCPx; current understanding assigns the bile-acid branch to SCPx.
   Bile-acid-related annotations to ACAA1 are therefore treated as non-core.
 
@@ -36,13 +36,13 @@ Product: 3-ketoacyl-CoA thiolase, peroxisomal (peroxisomal thiolase 1).
 - **PMID:2882519** (Schram 1987, abstract/full-text=abstract only). Human patient with peroxisomal
   3-oxoacyl-CoA thiolase deficiency; peroxisomal beta-oxidation of [14C]palmitoyl-CoA <10% of control;
   restored by adding purified rat thiolase. Establishes ACAA1 role in fatty acid beta-oxidation and
-  in VLCFA + bile-acid chain shortening. [PMID:2882519 "peroxisomal 3-oxoacyl-CoA thiolase (acyl-CoA:acetyl-CoA C-acyltransferase, EC 2.3.1.16) was"] (wraps to "deficient").
+  in VLCFA + bile-acid chain shortening. [source: PMID:2882519 "peroxisomal 3-oxoacyl-CoA thiolase (acyl-CoA:acetyl-CoA C-acyltransferase, EC 2.3.1.16) was"] (wraps to "deficient").
   Note: GOA annotates GO:0120524 "long-chain fatty acyl-CoA oxidase activity" (IMP) and GO:0008775
   "acetate CoA-transferase activity" (EXP) to this paper — both are the WRONG molecular function
   (oxidase / CoA-transferase, not thiolase). Over-annotations, not removed (experimental).
 - **PMID:11734571** (Ferdinandusse 2001, abstract only). Peroxisomal beta-oxidation of C24:6n-3 ->
   C22:6n-3 (DHA formation); enzymes involved are SCOX (ACOX), DBP, and "both 3-ketoacyl-CoA thiolase
-  and SCPx". [PMID:11734571 "the main enzymes involved in beta-oxidation of C24:6n-3 to C22:6n-3 are"] (wraps to "SCOX, DBP, and both 3-ketoacyl-CoA thiolase and SCPx"). Supports role in PUFA/DHA
+  and SCPx". [source: PMID:11734571 "the main enzymes involved in beta-oxidation of C24:6n-3 to C22:6n-3 are"] (wraps to "SCOX, DBP, and both 3-ketoacyl-CoA thiolase and SCPx"). Supports role in PUFA/DHA
   peroxisomal beta-oxidation. GOA annotates GO:0008775 (acetate CoA-transferase, EXP) to this paper
   via Reactome — wrong MF; over-annotation.
 - **PMID:2318981** (Clayton 1990, abstract only). Bile acid profiles in a patient whose liver had NO
@@ -54,14 +54,14 @@ Product: 3-ketoacyl-CoA thiolase, peroxisomal (peroxisomal thiolase 1).
   and peroxisome localization (IDA). [source: PMID:2365812 "The reduction of 3-oxoacyl-CoA thiolase activity results in a decrease in the rate of peroxisomal beta-oxidation of palmitoyl-CoA."]
 - **PMID:22057399** (Kunze 2011, full text). PTS2/PEX7 import; ACAA1 (acyl-CoA thiolase) is a mammalian
   PTS2-carrying protein "exerting the last step of fatty acid beta-oxidation". Mutagenesis of the PTS2.
-  Supports peroxisome localization (IDA, is_active_in). [PMID:22057399 "acyl-CoA thiolase exerting the last step of fatty acid β-oxidation"].
+  Supports peroxisome localization (IDA, is_active_in). [source: PMID:22057399 "acyl-CoA thiolase exerting the last step of fatty acid β-oxidation"].
 - **PMID:25538232** (Kunze 2015, full text). PTS2-mediated import; trimeric PEX7-PEX5L-cargo complex.
   Supports peroxisome localization (IDA). Thiolase used as the prototypical PTS2 cargo.
 - **PMID:18281296** (Omi 2008, abstract only). pLon does NOT process PTS2-containing 3-ketoacyl-CoA
   thiolase (PTL). Cited by GOA as a "protein binding" IPI with UniProtKB:Q86WA8 (LONP2). The paper's
   finding is essentially negative for thiolase processing; the physical-interaction annotation is a
   bare "protein binding" (uninformative) — MARK_AS_OVER_ANNOTATED per policy.
-  [PMID:18281296 "does not process PTS2-containing"] (wraps to "3-ketoacyl-coenzyme A thiolase (PTL)").
+  [source: PMID:18281296 "does not process PTS2-containing"] (wraps to "3-ketoacyl-coenzyme A thiolase (PTL)").
 - **PMID:32296183** (Luck 2020, HuRI). High-throughput binary interactome (Y2H). Source of two IntAct
   "protein binding" IPI calls (TFCP2/Q12800, FEM1A/Q9BSK4). Systematic Y2H hits, no functional context;
   bare protein binding -> MARK_AS_OVER_ANNOTATED.

@@ -3,29 +3,29 @@
 ## Identity and domain architecture
 
 - 217-aa, ~25 kDa, non-catalytic adaptor: N-SH3 - SH2 - C-SH3; GRB2/sem-5/DRK family
-  [file:human/GRB2/GRB2-uniprot.txt "Non-enzymatic adapter protein that plays a pivotal role in precisely regulated signaling cascades from cell surface receptors to cellular responses"].
+  [source: file:human/GRB2/GRB2-uniprot.txt "Non-enzymatic adapter protein that plays a pivotal role in precisely regulated signaling cascades from cell surface receptors to cellular responses"].
 - Isoform 2 (GRB3-3) lacks part of the SH2 domain, does not bind phosphorylated EGFR and acts as a dominant negative (UniProt isoform 2 FUNCTION).
 
 ## Core molecular functions (with provenance)
 
 1. **SH2 phosphotyrosine recognition (GO:0001784).**
-   - EGFR: [PMID:7518560 "Grb2 binds directly to the EGFR at Y-1068, to a lesser extent at Y-1086, and indirectly at Y-1173"].
-   - IRS-1 / Shc: [PMID:8491186 "mediated by the binding of the SH2 domain of GRB2 to phosphotyrosines on both IRS-1 and Shc"]; IRS-1 pY895 [PMID:7504175 "the SH2 domain in GRB2 and the amino-terminal SH2 domain in SHPTP2 (Syp) specifically bind to Tyr(P)-895 and Tyr(P)-1172, respectively"].
-   - BCR pY177 [PMID:8112292 "the Grb2 SH2 domain bound Bcr-Abl through recognition of a tyrosine phosphorylation site within the amino-terminal bcr-encoded sequence"].
-   - FAK pY925 [PMID:7597091 "tyrosine-phosphorylated pp125FAK directly interacts with the SH2 domain of Grb2"]; SHP2 pY584 [PMID:8959326 "mutation of tyrosine 584, but not tyrosine 546, to phenylalanine totally abolished the binding of Grb2 to SHP-2"].
-   - Specificity pY-x-N [PMID:8663178 "the SH2 domain of the adapter protein Grb2 predominantly selected beads with the sequence Y*ENDP"].
-2. **SOS adaptor (GO:0005091).** [PMID:8386805 "Cellular Grb2 appears to form a complex with a guanine-nucleotide-exchange factor for Ras, which binds to the ligand-activated EGF receptor, allowing the tyrosine kinase to modulate Ras activity"]; simultaneous SH2/SH3 occupancy [PMID:7527391 "Saturation of the SH2 domain of Grb2 with the EGFR phosphopeptide was found not to affect its subsequent binding to the Sos peptide"].
-3. **RTK adaptor bridging other effectors (GO:0005068).** PI3K-C2beta [PMID:11533253 "Using immobilized, phosphorylated EGF receptor, recombinant PI3K-C2beta was only purified in the presence of Grb2"]; Cbl [PMID:23799367 "The ubiquitination threshold is mechanistically determined by the cooperative recruitment of the E3 ligase Cbl, in complex with Grb2, to the EGFR"]; HPK1 [PMID:9346925 "induced recruitment of the Grb2.HPK1 complex to the autophosphorylated EGF receptor and to the Shc docking protein"]; Tom1L1 [PMID:19798056 "resulting in transient interaction of Tom1L1 with the activated EGFR bridged by Grb2 and Shc"].
-4. **Immune signalosome adaptor (GO:0030674; TCR signalling).** [PMID:25870599 "Our data demonstrate that the ability of GRB2 to facilitate protein clusters is equally important in regulating TCR-mediated functions as its capacity to recruit effector proteins"]; THEMIS/SHP1 [PMID:25535246 "SHP1 and THEMIS engage with the N-SH3 and C-SH3 domains of GRB2, respectively, a configuration that allows GRB2-SH2 to recruit the complex onto LAT"].
-5. **SH3 proline-rich recognition (GO:0070064).** GAREM1 [PMID:19509291 "the proline-rich motifs of GAREM are recognized by the N- and C-terminal SH3 domains of Grb2"]; Spry2 [PMID:16893902 "This PXXPXR motif binds directly to the N-terminal Src homology domain 3 of Grb2"]; Dab2 [PMID:9569023 "These data indicate that Dab2 binds to the SH3 domains of Grb2 via its C-terminal proline-rich sequences"].
+   - EGFR: [source: PMID:7518560 "Grb2 binds directly to the EGFR at Y-1068, to a lesser extent at Y-1086, and indirectly at Y-1173"].
+   - IRS-1 / Shc: [source: PMID:8491186 "mediated by the binding of the SH2 domain of GRB2 to phosphotyrosines on both IRS-1 and Shc"]; IRS-1 pY895 [source: PMID:7504175 "the SH2 domain in GRB2 and the amino-terminal SH2 domain in SHPTP2 (Syp) specifically bind to Tyr(P)-895 and Tyr(P)-1172, respectively"].
+   - BCR pY177 [source: PMID:8112292 "the Grb2 SH2 domain bound Bcr-Abl through recognition of a tyrosine phosphorylation site within the amino-terminal bcr-encoded sequence"].
+   - FAK pY925 [source: PMID:7597091 "tyrosine-phosphorylated pp125FAK directly interacts with the SH2 domain of Grb2"]; SHP2 pY584 [source: PMID:8959326 "mutation of tyrosine 584, but not tyrosine 546, to phenylalanine totally abolished the binding of Grb2 to SHP-2"].
+   - Specificity pY-x-N [source: PMID:8663178 "the SH2 domain of the adapter protein Grb2 predominantly selected beads with the sequence Y*ENDP"].
+2. **SOS adaptor (GO:0005091).** [source: PMID:8386805 "Cellular Grb2 appears to form a complex with a guanine-nucleotide-exchange factor for Ras, which binds to the ligand-activated EGF receptor, allowing the tyrosine kinase to modulate Ras activity"]; simultaneous SH2/SH3 occupancy [source: PMID:7527391 "Saturation of the SH2 domain of Grb2 with the EGFR phosphopeptide was found not to affect its subsequent binding to the Sos peptide"].
+3. **RTK adaptor bridging other effectors (GO:0005068).** PI3K-C2beta [source: PMID:11533253 "Using immobilized, phosphorylated EGF receptor, recombinant PI3K-C2beta was only purified in the presence of Grb2"]; Cbl [source: PMID:23799367 "The ubiquitination threshold is mechanistically determined by the cooperative recruitment of the E3 ligase Cbl, in complex with Grb2, to the EGFR"]; HPK1 [source: PMID:9346925 "induced recruitment of the Grb2.HPK1 complex to the autophosphorylated EGF receptor and to the Shc docking protein"]; Tom1L1 [source: PMID:19798056 "resulting in transient interaction of Tom1L1 with the activated EGFR bridged by Grb2 and Shc"].
+4. **Immune signalosome adaptor (GO:0030674; TCR signalling).** [source: PMID:25870599 "Our data demonstrate that the ability of GRB2 to facilitate protein clusters is equally important in regulating TCR-mediated functions as its capacity to recruit effector proteins"]; THEMIS/SHP1 [source: PMID:25535246 "SHP1 and THEMIS engage with the N-SH3 and C-SH3 domains of GRB2, respectively, a configuration that allows GRB2-SH2 to recruit the complex onto LAT"].
+5. **SH3 proline-rich recognition (GO:0070064).** GAREM1 [source: PMID:19509291 "the proline-rich motifs of GAREM are recognized by the N- and C-terminal SH3 domains of Grb2"]; Spry2 [source: PMID:16893902 "This PXXPXR motif binds directly to the N-terminal Src homology domain 3 of Grb2"]; Dab2 [source: PMID:9569023 "These data indicate that Dab2 binds to the SH3 domains of Grb2 via its C-terminal proline-rich sequences"].
 
 ## Other biology (non-core)
 
-- Homodimer; dimeric GRB2 restrains basal FGFR2 [PMID:22726438 "Dimeric Grb2 binds to the C termini of two FGFR2 molecules"]; GAB1 binds GRB2 dimer [PMID:22536782 "whereas Grb2 exists in a monomer-dimer equilibrium"].
-- Nuclear GRB2 in miRNA biogenesis [PMID:37328606 "The N-terminal SH3 domain of GRB2 is recruited to the PAZ domain of AGO2 forming a ternary complex containing GRB2, AGO2 and DICER1"].
-- Autophagy/BECN1 association [PMID:38182563 "GRB2 co-immunoprecipitated with BECN1 in several breast cancer cell lines"].
-- NK cytotoxicity via DAP10 [PMID:16582911 "For full calcium release and cytotoxicity to occur, both Grb2-Vav1 and p85 had to bind to DAP10"].
-- EGFR endocytosis [PMID:14985334 "Thus, CALM is the second protein besides Grb2 that appears to play a specific role in EGFR endocytosis"].
+- Homodimer; dimeric GRB2 restrains basal FGFR2 [source: PMID:22726438 "Dimeric Grb2 binds to the C termini of two FGFR2 molecules"]; GAB1 binds GRB2 dimer [source: PMID:22536782 "whereas Grb2 exists in a monomer-dimer equilibrium"].
+- Nuclear GRB2 in miRNA biogenesis [source: PMID:37328606 "The N-terminal SH3 domain of GRB2 is recruited to the PAZ domain of AGO2 forming a ternary complex containing GRB2, AGO2 and DICER1"].
+- Autophagy/BECN1 association [source: PMID:38182563 "GRB2 co-immunoprecipitated with BECN1 in several breast cancer cell lines"].
+- NK cytotoxicity via DAP10 [source: PMID:16582911 "For full calcium release and cytotoxicity to occur, both Grb2-Vav1 and p85 had to bind to DAP10"].
+- EGFR endocytosis [source: PMID:14985334 "Thus, CALM is the second protein besides Grb2 that appears to play a specific role in EGFR endocytosis"].
 
 ## Curation decisions and rationale
 
@@ -106,40 +106,40 @@ SH3 domains recruit SOS -> SOS placed at the plasma membrane loads GTP onto Ras
 
 Key primary evidence:
 - GRB2 links RTKs to Ras signaling; SH2 binds tyrosine-phosphorylated EGFR/PDGFR
-  [PMID:1322798 "GRB2 associates with tyrosine-phosphorylated epidermal growth factor receptors (EGFRs) and platelet-derived growth factor receptors (PDGFRs) via its SH2 domain"].
+  [source: PMID:1322798 "GRB2 associates with tyrosine-phosphorylated epidermal growth factor receptors (EGFRs) and platelet-derived growth factor receptors (PDGFRs) via its SH2 domain"].
 - GRB2 couples RTKs to a Ras guanine-nucleotide-exchange factor
-  [PMID:8386805 "Cellular Grb2 appears to form a complex with a guanine-nucleotide-exchange factor for Ras, which binds to the ligand-activated EGF receptor, allowing the tyrosine kinase to modulate Ras activity."].
+  [source: PMID:8386805 "Cellular Grb2 appears to form a complex with a guanine-nucleotide-exchange factor for Ras, which binds to the ligand-activated EGF receptor, allowing the tyrosine kinase to modulate Ras activity."].
 - Sos1 is a Ras GEF that binds GRB2 (UniProt RN[13], PMID:8493579).
 - GRB2 (Ash/Grb-2) required for EGF/PDGF mitogenesis and actin/ruffle
-  reorganization [PMID:8253073 "The antibody abolished both S phase entry and the reorganization of actin assembly to ruffle formation upon stimulation with epidermal growth factor (EGF) and platelet-derived growth factor (PDGF)."; "Ash plays a critical role in the signaling of both pathways downstream from growth factor receptors to Ras and Rac"].
+  reorganization [source: PMID:8253073 "The antibody abolished both S phase entry and the reorganization of actin assembly to ruffle formation upon stimulation with epidermal growth factor (EGF) and platelet-derived growth factor (PDGF)."] [source: PMID:8253073 "Ash plays a critical role in the signaling of both pathways downstream from growth factor receptors to Ras and Rac"].
 
 Adaptor/scaffold role beyond SOS-Ras:
 - GRB2 nucleates LAT microclusters in TCR signaling; its SH3-ligand binding is
   required for cluster formation, controlling PLCg1 activation and cytokine output
-  [PMID:25870599 "GRB2 regulates signaling downstream of adaptors and receptors by both recruiting effector proteins and regulating the formation of signaling complexes."; "GRB2, and its ability to bind to SH3 domain ligands, is required for establishing LAT microclusters"].
+  [source: PMID:25870599 "GRB2 regulates signaling downstream of adaptors and receptors by both recruiting effector proteins and regulating the formation of signaling complexes."] [source: PMID:25870599 "GRB2, and its ability to bind to SH3 domain ligands, is required for establishing LAT microclusters"].
 - Binds proline-rich motifs of partners via its SH3 domains, e.g. GAREM
-  [PMID:19509291 "the proline-rich motifs of GAREM are recognized by the N- and C-terminal SH3 domains of Grb2"].
+  [source: PMID:19509291 "the proline-rich motifs of GAREM are recognized by the N- and C-terminal SH3 domains of Grb2"].
 - Binds tyrosine-phosphorylated IRS1 (insulin/Ras coupling)
-  [PMID:8388384 "fusion protein of ASH was able to bind the fusion protein of tyrosine-phosphorylated IRS-1 fragments, suggesting that ASH is able to bind tyrosine-phosphorylated IRS-1 directly"].
+  [source: PMID:8388384 "fusion protein of ASH was able to bind the fusion protein of tyrosine-phosphorylated IRS-1 fragments, suggesting that ASH is able to bind tyrosine-phosphorylated IRS-1 directly"].
 - Binds activated EphB1 (ephrin receptor)
-  [PMID:12925710 "activated EphB1 recruits the adaptor proteins Grb2 and p52Shc"].
+  [source: PMID:12925710 "activated EphB1 recruits the adaptor proteins Grb2 and p52Shc"].
 - Homodimerizes (identical protein binding); dimeric GRB2 restrains basal FGFR2
-  signaling [PMID:22536782 "Grb2 exists in a monomer-dimer equilibrium"; PMID:22726438 "Dimeric Grb2 binds to the C termini of two FGFR2 molecules."].
+  signaling [source: PMID:22536782 "Grb2 exists in a monomer-dimer equilibrium"] [source: PMID:22726438 "Dimeric Grb2 binds to the C termini of two FGFR2 molecules."].
 
 Receptor endocytosis / signal termination:
 - GRB2 is specifically required for clathrin-mediated EGFR endocytosis
-  [PMID:14985334 "CALM is the second protein besides Grb2 that appears to play a specific role in EGFR endocytosis"]; it recruits CBL to activated EGFR (deep-research falcon, jiang2003 = internalization via CCPs).
+  [source: PMID:14985334 "CALM is the second protein besides Grb2 that appears to play a specific role in EGFR endocytosis"]; it recruits CBL to activated EGFR (deep-research falcon, jiang2003 = internalization via CCPs).
 
 Localization: predominantly cytosolic under basal conditions, translocating to
 the cytoplasmic face of the plasma membrane on RTK activation; also detected at
 endosomes during receptor trafficking, and nuclear GRB2 has been reported (miRNA
-regulation, DNA-damage foci) [PMID:37328606 title "Regulation of microRNA expression by the adaptor protein GRB2."; PMID:21179510 nuclear/cytoplasmic HD-PTP colocalization].
+regulation, DNA-damage foci) "Regulation of microRNA expression by the adaptor protein GRB2." (PMID:37328606) (title) (PMID:21179510 nuclear/cytoplasmic HD-PTP colocalization).
 
 Immune / other pleiotropic roles (non-core, downstream):
 - NKG2D-DAP10 NK cytotoxicity requires a DAP10-bound Grb2-Vav1 intermediate
-  [PMID:16582911 "binding of an intermediate consisting of the DAP10 binding partner Grb2 and the effector molecule Vav1 (Grb2-Vav1) to DAP10 was sufficient to initiate tyrosine-phosphorylation events"].
+  [source: PMID:16582911 "binding of an intermediate consisting of the DAP10 binding partner Grb2 and the effector molecule Vav1 (Grb2-Vav1) to DAP10 was sufficient to initiate tyrosine-phosphorylation events"].
 - Node in a p21/ROS senescence signaling loop
-  [PMID:20160708 "GADD45-MAPK14(p38MAPK)-GRB2-TGFBR2-TGFbeta"] -- treated as
+  [source: PMID:20160708 "GADD45-MAPK14(p38MAPK)-GRB2-TGFBR2-TGFbeta"] -- treated as
   peripheral/indirect (GRB2 does not itself carry out ROS metabolism or the DNA
   damage response).
 
@@ -187,7 +187,7 @@ Biomolecules review; Malagrino 2024; Nocka 2023 eLife BTK; Qiu 2024 PNAS).
 
 - Two GO:0005768 rows (IDA PMID:21179510; IEA SL-0101 tagged to the same paper), both KEEP_AS_NON_CORE, unchanged.
 - The cited paper is a perturbed line (co-overexpression with EGFP-HD-PTP in HeLa, endosomes defined by the partner itself; see GRAP2 notes). It would not hold the row alone.
-- Unperturbed line found and cached: [PMID:24259669 "Endogenous Grb2 was replaced in these cells by Grb2 fused to yellow fluorescent protein (YFP). After transient residence in the plasma membrane, Rhodamine-conjugated EGF (EGF-Rh) and Grb2-YFP were rapidly internalized and accumulated in endosomes."] (HeLa, low physiological EGF; abstract only, PMC3889400 not read). Earlier overexpression work from the same group (Jiang and Sorkin 2002, PMID:12006650; Sorkin et al. 2000, PMID:11084343) agrees but was not cached or cited.
+- Unperturbed line found and cached: [source: PMID:24259669 "Endogenous Grb2 was replaced in these cells by Grb2 fused to yellow fluorescent protein (YFP). After transient residence in the plasma membrane, Rhodamine-conjugated EGF (EGF-Rh) and Grb2-YFP were rapidly internalized and accumulated in endosomes."] (HeLa, low physiological EGF; abstract only, PMC3889400 not read). Earlier overexpression work from the same group (Jiang and Sorkin 2002, PMID:12006650; Sorkin et al. 2000, PMID:11084343) agrees but was not cached or cited.
 - Recruited adaptor riding on internalised EGFR: non-core; no tethering (rule 7), no stage marker, so no sub-compartment row.
 
 ## 2026-12-20 · Laminin, Rac1 and the human GRB2 annotation

@@ -22,18 +22,14 @@ NAD(P)H-dependent reduction.
   Requires Mg2+ cofactor (PubMed:24531458).
 - PATHWAY (UniProt): Terpene metabolism; lanosterol biosynthesis; lanosterol from
   farnesyl diphosphate: step 1/3.
-- [PMID:10896663 "Squalene synthase catalyzes the biosynthesis of squalene, a key
-  cholesterol precursor, through a reductive dimerization of two farnesyl diphosphate
-  (FPP) molecules."] and "Because FPP is located at the final branch point in the
+- [source: PMID:10896663 "Squalene synthase catalyzes the biosynthesis of squalene, a key cholesterol precursor, through a reductive dimerization of two farnesyl diphosphate (FPP) molecules."] and "Because FPP is located at the final branch point in the
   isoprenoid biosynthesis pathway, its conversion to squalene through the action of
   squalene synthase represents the first committed step in the formation of cholesterol"
   — establishes both the reaction and the branch-point/committed-step role. This is the
   human SQS crystal structure paper (2.15 A, residues 39-370).
 - [PMID:24531458] structural insights into catalytic mechanism, Mg2+/NADP binding sites
   (abstract not cached; used as ECO:0000269 support in UniProt for the reactions).
-- [PMID:8474436 "Squalene synthetase (farnesyl diphosphate:farnesyl diphosphate
-  farnesyltransferase; EC 2.5.1.21) is thought to represent a major control point of
-  isoprene and sterol biosynthesis in eukaryotes."] Human/yeast conservation; human
+- [source: PMID:8474436 "Squalene synthetase (farnesyl diphosphate:farnesyl diphosphate farnesyltransferase; EC 2.5.1.21) is thought to represent a major control point of isoprene and sterol biosynthesis in eukaryotes."] Human/yeast conservation; human
   cDNA can rescue S. cerevisiae ERG9 disruption; predicted C-terminal membrane-spanning
   ~50 kDa protein.
 

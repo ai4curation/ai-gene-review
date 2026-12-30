@@ -13,8 +13,7 @@
 
 - 71 aa G protein gamma subunit (G-gamma family, Pfam PF00631, PANTHER PTHR13809).
   Init Met removed, Ala2 N-acetylated; C-terminal CaaX: Cys68 geranylgeranylated and
-  carboxymethylated, residues 69-71 removed [file:human/GNG2/GNG2-uniprot.txt
-  "S-geranylgeranyl cysteine"; "Removed in mature form"].
+  carboxymethylated, residues 69-71 removed [source: file:human/GNG2/GNG2-uniprot.txt "S-geranylgeranyl cysteine"] [source: file:human/GNG2/GNG2-uniprot.txt "Removed in mature form"].
 - Location: "Cell membrane {ECO:0000305}; Lipid-anchor" cytoplasmic side
   [file:human/GNG2/GNG2-uniprot.txt].
 - UniProt FUNCTION: "The beta and gamma chains are required for the GTPase activity,
@@ -24,29 +23,21 @@
 ## Key evidence
 
 - Gbeta1-gamma2 is the workhorse Gbetagamma used in essentially every GPCR-G protein
-  cryo-EM structure: 5-HT1B/mini-Go [PMID:29925951 "assembled into a complex containing
-  5-HT1BR, donitriptan, mini-GO, β1 and γ2 subunits"], calcitonin receptor/Gs
-  [PMID:28437792 "the CTR was co-expressed with Gαs, His-Gβ1, and Gγ2"], glucagon
-  receptor [PMID:32371397], D2 dopamine receptor/Gi [PMID:32528175 "An additional
-  pFastBac-Dual baculovirus was made with human Gβ1 and human Gγ2 genes."], 5-HT1A/1D/1E
+  cryo-EM structure: 5-HT1B/mini-Go [source: PMID:29925951 "assembled into a complex containing 5-HT1BR, donitriptan, mini-GO, β1 and γ2 subunits"], calcitonin receptor/Gs
+  [source: PMID:28437792 "the CTR was co-expressed with Gαs, His-Gβ1, and Gγ2"], glucagon
+  receptor [PMID:32371397], D2 dopamine receptor/Gi [source: PMID:32528175 "An additional pFastBac-Dual baculovirus was made with human Gβ1 and human Gγ2 genes."], 5-HT1A/1D/1E
   [PMID:33762731], 5-HT1F [PMID:34239069]. These support heterotrimeric G-protein complex
   (IDA) and Gbeta binding, but the complexes are reconstituted in insect cells, so they
   say nothing about which Ggamma a given receptor uses in vivo.
 - GIRK2-Gbeta1gamma2 crystal structure: Gbetagamma alone activates GIRK
-  [PMID:23739333 "these reconstitution experiments show that Gβγ by itself is sufficient
-  to activate the GIRK channel."; "The full-length human G protein β1 and γ2 subunits
-  were cloned into pFastbac vectors."]. Supports potassium channel activator activity.
+  [source: PMID:23739333 "these reconstitution experiments show that Gβγ by itself is sufficient to activate the GIRK channel."] [source: PMID:23739333 "The full-length human G protein β1 and γ2 subunits were cloned into pFastbac vectors."]. Supports potassium channel activator activity.
 - GNB2 R52L (familial sinus node / AV block) enhances GIRK activation when co-expressed
-  with Ggamma2 [PMID:28219978 "Gγ2; this was in contrast to coexpression of mutant
-  Gβ2-Gγ2 with other cardiac"].
-- Gbeta5 can pair with Ggamma2 in HEK293 cells by FRET [PMID:12606627 "observed that
-  Gbeta5 could interact with Ggamma2 and Ggamma13, after their"].
+  with Ggamma2 [source: PMID:28219978 "Gγ2; this was in contrast to coexpression of mutant Gβ2-Gγ2 with other cardiac"].
+- Gbeta5 can pair with Ggamma2 in HEK293 cells by FRET [source: PMID:12606627 "observed that Gbeta5 could interact with Ggamma2 and Ggamma13, after their"].
 - Combinatorial co-IP of all beta/gamma pairs with alpha-i1/alpha-sL: broad promiscuity
-  [PMID:25733868 "So far, crystal structures of G proteins have only included the
-  combinations β 1 γ 1 or β 1 γ 2 ."].
+  [source: PMID:25733868 "So far, crystal structures of G proteins have only included the combinations β 1 γ 1 or β 1 γ 2 ."].
 - Background: Deutsch et al. 2026 smFRET of Galpha-i in muOR-Gi used human Gbeta1 and
-  Ggamma2 [PMID:42870023 "we used a single virus containing the genes for both the human
-  Gβ1 and Gγ2 subunits"]; WT Gi heterotrimer was Galpha-i1 beta1 gamma2. This is about
+  Ggamma2 [source: PMID:42870023 "we used a single virus containing the genes for both the human Gβ1 and Gγ2 subunits"]; WT Gi heterotrimer was Galpha-i1 beta1 gamma2. This is about
   Galpha-i dynamics; GNG2 is a reagent there. Cited only as further illustration that
   Gbeta1gamma2 is the standard Gbetagamma for reconstituted Gi heterotrimers.
 - Interactome screens (BioPlex 3.0 [PMID:33961781], OpenCell [PMID:35271311]) find

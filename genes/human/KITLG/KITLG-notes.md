@@ -20,29 +20,22 @@ Three isoforms exist by alternative splicing. Isoform 1 (SCF248) retains the pro
 exon-6-encoded region and is efficiently shed to give soluble SCF; isoform 2 (SCF220) lacks
 that region (VSP_006022, del 174-202) and remains predominantly membrane-bound. [UniProt
 P21583 ALTERNATIVE PRODUCTS]. Osteoblasts express the exon-6-omitted (membrane-associated)
-form: [PMID:10049787 "Sequencing osteoblast SCF cDNAs showed that exon 6 was omitted. mRNAs
-without exon 6 produce membrane-associated SCF isoforms in rodents"].
+form: [source: PMID:10049787 "Sequencing osteoblast SCF cDNAs showed that exon 6 was omitted. mRNAs without exon 6 produce membrane-associated SCF isoforms in rodents"].
 
 ## Molecular function
 
 SCF is biologically active as a non-covalent homodimer; the dimer binds two KIT ectodomains,
 bringing two receptors together and triggering trans-autophosphorylation. This is established
-at atomic resolution: [PMID:17662946 "The structures show that KIT dimerization is driven by
-SCF binding whose sole role is to bring two KIT molecules together."]. The KITLG:KIT complex
+at atomic resolution: [source: PMID:17662946 "The structures show that KIT dimerization is driven by SCF binding whose sole role is to bring two KIT molecules together."]. The KITLG:KIT complex
 is a heterotetramer (two KITLG + two KIT). [UniProt P21583 SUBUNIT: "Heterotetramer with KIT,
 binding two KIT molecules; thereby mediates KIT dimerization and subsequent activation by
 autophosphorylation"].
 
 Core molecular activities:
 - **stem cell factor receptor binding** (GO:0005173) — KIT-specific ligand/receptor binding.
-  Functional expression of recombinant SCF was demonstrated by [PMID:2208279 "truncated forms
-  of the rat and human proteins have been expressed in E. coli and mammalian cells and have
-  been shown to possess biological activity"]. Structural basis: PMID:17662946.
+  Functional expression of recombinant SCF was demonstrated by [source: PMID:2208279 "truncated forms of the rat and human proteins have been expressed in E. coli and mammalian cells and have been shown to possess biological activity"]. Structural basis: PMID:17662946.
 - **cytokine activity** (GO:0005125) — SCF is a hematopoietic cytokine/growth factor that
-  augments progenitor proliferation and synergizes with CSFs. [PMID:2208279 "SCF is able to
-  augment the proliferation of both myeloid and lymphoid hematopoietic progenitors in bone
-  marrow cultures. SCF exhibits potent synergistic activities in conjunction with
-  colony-stimulating factors"].
+  augments progenitor proliferation and synergizes with CSFs. [source: PMID:2208279 "SCF is able to augment the proliferation of both myeloid and lymphoid hematopoietic progenitors in bone marrow cultures. SCF exhibits potent synergistic activities in conjunction with colony-stimulating factors"].
 
 Downstream (KIT-intrinsic, not KITLG-intrinsic): PI3K–AKT, RAS–RAF–MEK–ERK/MAPK, PLCγ,
 JAK/STAT. [UniProt P21583 FUNCTION]. These are receptor-side activities; KITLG's job is
@@ -53,16 +46,11 @@ receptor engagement and dimerization.
 KITLG functions extracellularly, either tethered to the producing cell's plasma membrane
 (juxtacrine) or as the shed soluble ectodomain (paracrine/secreted).
 - Cell membrane / plasma membrane (single-pass type I membrane protein). [UniProt P21583
-  SUBCELLULAR LOCATION]. Directly shown by immunofluorescence: [PMID:26522471 "Both FLAG-tagged
-  wild-type and p.Leu104Val KITLG were detected in the cytoplasm and at the cell membrane, as
-  well as in lamellipodia and filipodia"].
+  SUBCELLULAR LOCATION]. Directly shown by immunofluorescence: [source: PMID:26522471 "Both FLAG-tagged wild-type and p.Leu104Val KITLG were detected in the cytoplasm and at the cell membrane, as well as in lamellipodia and filipodia"].
 - Cytoplasm, lamellipodium, filopodium — same IDA source PMID:26522471 (quote above).
 - Secreted (soluble KIT ligand). [UniProt P21583 SUBCELLULAR LOCATION: Soluble KIT ligand:
   Secreted]; extracellular region annotations via Reactome.
-- A DCUA variant (p.His67_Cys68delinsArg) abolishes membrane localization: [PMID:26522471
-  "the p.His67_Cys68delinsArg transmembrane isoform of KITLG is not detectable at the cell
-  membrane"], and a WS2 variant (p.Leu104Val) reduces the soluble form: [PMID:26522471 "in
-  culture media of transfected cells, the p.Leu104Val soluble isoform of KITLG was reduced"].
+- A DCUA variant (p.His67_Cys68delinsArg) abolishes membrane localization: [source: PMID:26522471 "the p.His67_Cys68delinsArg transmembrane isoform of KITLG is not detectable at the cell membrane"], and a WS2 variant (p.Leu104Val) reduces the soluble form: [source: PMID:26522471 "in culture media of transfected cells, the p.Leu104Val soluble isoform of KITLG was reduced"].
 
 ## Biological processes
 
@@ -76,9 +64,7 @@ KITLG functions extracellularly, either tethered to the producing cell's plasma 
   cells (mast cells, melanocytes, germ cells, hematopoietic progenitors). PMID:2208279;
   IBA (GO_REF:0000033); IDA PMID:9722506.
 - **Male gonad development / gametogenesis**: KITL (KITLG) is a Sertoli-cell product in the
-  human fetal testis whose expression rises through the second trimester. [PMID:17848411
-  "Transcripts encoding Sertoli (KITL, FGF9, SOX9, FSHR, WT1) ... cell-specific products
-  increased per testis through the second trimester"]. This is an IEP (expression pattern)
+  human fetal testis whose expression rises through the second trimester. [source: PMID:17848411 "Transcripts encoding Sertoli (KITL, FGF9, SOX9, FSHR, WT1) ... cell-specific products increased per testis through the second trimester"]. This is an IEP (expression pattern)
   annotation — supports a developmental role, appropriate as non-core.
 - **Melanogenesis / pigmentation**: KITLG variation underlies the SHEP7 pigmentation locus,
   familial progressive hyperpigmentation (FPHH), and Waardenburg syndrome 2F. A gain-of-function

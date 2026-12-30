@@ -33,22 +33,22 @@ sources say so:
 - UniProt's own feature table: `TOPO_DOM 1..19 Extracellular`, then `TRANSMEM 20..40`. The
   canonical isoform (Q86SQ6-3) has a **19-residue** extracellular N-terminus — there is
   physically no room for the GAIN/GPS module every other aGPCR carries.
-- [PMID:12565841 "All the novel receptors have a GPS domain in their N-terminus, except GPR123, as well as long Ser/Thr rich regions forming mucin-like stalks."]
-- [PMID:41961591 "ADGRA1 lacks both N-terminal extracellular adhesion domains and the GAIN domain, suggesting unique functions and signaling mechanisms compared to other aGPCRs."]
+- [source: PMID:12565841 "All the novel receptors have a GPS domain in their N-terminus, except GPR123, as well as long Ser/Thr rich regions forming mucin-like stalks."]
+- [source: PMID:41961591 "ADGRA1 lacks both N-terminal extracellular adhesion domains and the GAIN domain, suggesting unique functions and signaling mechanisms compared to other aGPCRs."]
 
 The mass of the protein is on the **inside**: `TOPO_DOM 306..560 Cytoplasmic`, a 255-residue
 tail ending in `...WKNETTV`. `ETTV` matches the class I PDZ-binding consensus `X-[ST]-X-[VIL]`
 exactly, which the analysis script checks against the retrieved sequence rather than asserting.
-[PMID:41961591 "ADGRA1 exhibits a 7-transmembrane (7-TM) GPCR followed by a relatively large cytoplasmic tail"]
+[source: PMID:41961591 "ADGRA1 exhibits a 7-transmembrane (7-TM) GPCR followed by a relatively large cytoplasmic tail"]
 and the motif was already predicted from sequence conservation twenty years ago
-[PMID:17212699 "GPR123 was found to be well conserved within the vertebrate lineage, especially within the transmembrane regions and in the distal part of the cytoplasmic tail, containing a potential PDZ binding domain."].
+[source: PMID:17212699 "GPR123 was found to be well conserved within the vertebrate lineage, especially within the transmembrane regions and in the distal part of the cytoplasmic tail, containing a potential PDZ binding domain."].
 
 **UniProt does not annotate this motif.** There is no `FT MOTIF` feature in the entry
 (checked programmatically), even though the entry's own `CC -!- INTERACTION` block lists 21
 PDZ-domain partners. See "UniProt corrections" below.
 
 Expression is CNS-restricted
-[PMID:17212699 "The real-time PCR data indicates that GPR123 is predominantly expressed in CNS."],
+[source: PMID:17212699 "The real-time PCR data indicates that GPR123 is predominantly expressed in CNS."],
 and HPA calls the gene `Tissue enriched (brain)`.
 
 ## Finding 1 — the `protein binding` rows are a PDZ interactome, and they say so
@@ -56,11 +56,11 @@ and HPA calls the gene `Tissue enriched (brain)`.
 All 22 `GO:0005515` rows come from two papers, and **both are PDZ-specific by construction**:
 
 - `PMID:24550280` — proteomic peptide-phage display.
-  [PMID:24550280 "we generated phage libraries containing all human and viral C-terminal peptides using custom oligonucleotide microarrays"];
-  [PMID:24550280 "With these libraries we screened the nine PSD-95/Dlg/ZO-1 (PDZ) domains of human Densin-180, Erbin, Scribble, and Disks large homolog 1 for peptide ligands."]
+  [source: PMID:24550280 "we generated phage libraries containing all human and viral C-terminal peptides using custom oligonucleotide microarrays"];
+  [source: PMID:24550280 "With these libraries we screened the nine PSD-95/Dlg/ZO-1 (PDZ) domains of human Densin-180, Erbin, Scribble, and Disks large homolog 1 for peptide ligands."]
   The ADGRA1 "interactor" here is its **C-terminal peptide**, selected by a DLG1 PDZ domain.
 - `PMID:36115835` — the holdup assay.
-  [PMID:36115835 "we measure the affinities of 65,000 interactions involving PDZ domains and their target PDZ-binding motifs (PBM)"]
+  [source: PMID:36115835 "we measure the affinities of 65,000 interactions involving PDZ domains and their target PDZ-binding motifs (PBM)"]
 
 Measured, not asserted: **21 of 21** GOA partners carry at least one annotated PDZ domain
 (`RESULTS.md` Q2; range 2–13 domains, all reviewed Swiss-Prot entries at canonical length —
@@ -76,7 +76,7 @@ So `GO:0005515 protein binding` is uninformative where a mechanism is in hand:
 **MODIFY → `GO:0030165 PDZ domain binding`** on all 22 rows.
 
 **Do not over-read the motif, though.** The one experiment that tested what it *does* found
-nothing: [PMID:41961591 "ADGRA1-ΔPDZ localized to synapses comparable to the WT, suggesting that other sequence features are responsible for synaptic localization."]
+nothing: [source: PMID:41961591 "ADGRA1-ΔPDZ localized to synapses comparable to the WT, suggesting that other sequence features are responsible for synaptic localization."]
 The motif binds PDZ domains; it does not target the receptor to synapses. The review says the
 first and not the second.
 
@@ -96,7 +96,7 @@ GOA/UniProt keep 21. Asking *which* 21:
   exception is **NHERF4/PDZD3** — checked rather than rounded away.
 - Consequence one: **13 of the 21 GOA partners have no quantified affinity.** IntAct carries a
   `kd:1(molar)` placeholder for them, consistent with the paper's own statement that
-  [PMID:36115835 "pKd quantification thresholds, defined as the limit above which affinity constants could be quantified in each assay, were mostly comprised between 4 (Kd = 100 μM) and 3.1 (Kd = 800 μM)."]
+  [source: PMID:36115835 "pKd quantification thresholds, defined as the limit above which affinity constants could be quantified in each assay, were mostly comprised between 4 (Kd = 100 μM) and 3.1 (Kd = 800 μM)."]
 - Consequence two: **23 partners with a genuinely measured Kd are excluded.** The sharpest
   statement is a single pair, because it isolates the variable: **SNX27, at 3.7 µM the tightest
   binder measured anywhere in the dataset, is excluded, while DLG1 at 4.6 µM — the second
@@ -139,9 +139,9 @@ contain no functional experiment of any kind:
 
 | row | code | reference | what the paper actually is |
 |---|---|---|---|
-| `GO:0004930` | NAS | PMID:12565841 | genome-database mining + phylogenetics [PMID:12565841 "We report six novel members of the superfamily of human G-protein coupled receptors (GPCRs) found by searches in the human genome databases"] |
-| `GO:0004930` | NAS | PMID:17212699 | in-situ/qPCR expression map; its functional claim is explicitly a speculation [PMID:17212699 "The CNS specific expression, together with the high sequence conservation between the vertebrate sequences investigated, indicate that GPR123 may have an important role in the regulation of neuronal signal transduction."] |
-| `GO:0004930` | TAS | PMID:15203201 | repertoire catalogue + EST charts [PMID:15203201 "EST expression charts for the entire repertoire of adhesion-GPCRs in human and mouse were established."] |
+| `GO:0004930` | NAS | PMID:12565841 | genome-database mining + phylogenetics [source: PMID:12565841 "We report six novel members of the superfamily of human G-protein coupled receptors (GPCRs) found by searches in the human genome databases"] |
+| `GO:0004930` | NAS | PMID:17212699 | in-situ/qPCR expression map; its functional claim is explicitly a speculation [source: PMID:17212699 "The CNS specific expression, together with the high sequence conservation between the vertebrate sequences investigated, indicate that GPR123 may have an important role in the regulation of neuronal signal transduction."] |
+| `GO:0004930` | TAS | PMID:15203201 | repertoire catalogue + EST charts [source: PMID:15203201 "EST expression charts for the entire repertoire of adhesion-GPCRs in human and mouse were established."] |
 
 The TAS row is not a one-gene problem. Querying QuickGO **by reference** rather than by gene:
 `PMID:15203201` carries **78 annotations across 27 distinct entities** — `GO:0016020` on 27,
@@ -158,19 +158,19 @@ touched.
 ## Finding 4 — a 21-year-old unsupported annotation that became true in 2026
 
 `PMID:41961591` (Cell Reports, Apr 2026) measured it:
-[PMID:41961591 "Full-length ADGRA1 activated several G proteins, most notably Gα13"], validated
+[source: PMID:41961591 "Full-length ADGRA1 activated several G proteins, most notably Gα13"], validated
 by dose–response —
-[PMID:41961591 "Gα11, Gα15, and Gα13 all exhibited a plasmid copy-number-dependent change in BRET2, supporting the specificity of these measurements"]
+[source: PMID:41961591 "Gα11, Gα15, and Gα13 all exhibited a plasmid copy-number-dependent change in BRET2, supporting the specificity of these measurements"]
 — with GαoB as an unresponsive control.
 
 Three qualifications that the review records rather than smooths over:
 
 1. **The construct is mouse, not human.**
-   [PMID:41961591 "Mouse ADGRA1 corresponded to Uniprot #Q8C4G9 and contained an N-terminal HA tag for expression studies."]
+   [source: PMID:41961591 "Mouse ADGRA1 corresponded to Uniprot #Q8C4G9 and contained an N-terminal HA tag for expression studies."]
    So for the human gene this supports an **ISS** row with `supporting_entities: [UniProtKB:Q8C4G9]`, not IDA.
 2. **The activation is agonist-independent.** No ligand is known, and the receptor's entire
    19-residue ectodomain is dispensable for it:
-   [PMID:41961591 "The G protein coupling profile of ΔN-ADGRA1 was similar to full-length ADGRA1, suggesting that this extracellular sequence is not involved in basal G protein activation"].
+   [source: PMID:41961591 "The G protein coupling profile of ΔN-ADGRA1 was similar to full-length ADGRA1, suggesting that this extracellular sequence is not involved in basal G protein activation"].
 3. `GO:0004930`'s definition is *"Combining with an extracellular signal and transmitting the
    signal across the membrane by activating an associated G-protein…"* (QuickGO). The **second**
    conjunct is now demonstrated; the **first** is unestablished, and experiment 2 above argues
@@ -220,7 +220,7 @@ puncta in the 2026 paper. So both rows are ACCEPT with the paralog-only donor se
 specific ones. So no downward MODIFY is warranted, unlike ACRV1 where the IBA landed three
 levels above its donor's IDA. Reported because a null result from a check is a finding.
 The donor evidence itself is sound:
-[PMID:28935861 "Using super-resolution microscopy on primary neuronal culture we confirmed the postsynaptic localization of PLEKHA5 and ADGRA1."]
+[source: PMID:28935861 "Using super-resolution microscopy on primary neuronal culture we confirmed the postsynaptic localization of PLEKHA5 and ADGRA1."]
 
 ### The reciprocal half: what `PTN002914505` did *not* give
 
@@ -237,7 +237,7 @@ highest-value action available on this gene, and it is filed in `suggested_quest
 
 GOA places ADGRA1 at the **glutamatergic** synapse and postsynaptic density, both by IBA from
 the 2017 proteomics survey. The 2026 study localises it at the **inhibitory** synapse:
-[PMID:41961591 "HA-ADGRA1 localized with inhibitory vGAT slightly higher in PV+ neurons than in SST+ neurons"],
+[source: PMID:41961591 "HA-ADGRA1 localized with inhibitory vGAT slightly higher in PV+ neurons than in SST+ neurons"],
 from HA-ADGRA1 delivered by AAV into the dentate gyrus of PV-Cre and SST-Cre mice.
 
 The first version of this review filed the *process* half of that experiment (`GO:0032230`) and
@@ -251,16 +251,16 @@ right, and the two terms are not exclusive for a receptor at a subset of synapse
 **`GO:0098793` presynapse was considered and declined**, and the reasons matter more than the
 verdict because they run against the obvious reading. vGAT is a presynaptic marker and the
 rescue works when the receptor is restored in the presynaptic PV cell
-[PMID:41961591 "supporting a role for ADGRA1 in presynaptic PV+ cells that target DG GCs"] — but
+[source: PMID:41961591 "supporting a role for ADGRA1 in presynaptic PV+ cells that target DG GCs"] — but
 that is a statement about *which cell*, not about which side of the synapse the protein sits on.
 Against it, and keeping the two kinds of argument apart — a distinction the reviewer was right to
 press: the **localisation** case is weak on its own terms, because the sentence is hedged
 ("*suggesting* subcellular localization") and rests entirely on overexpressed tagged protein
-[PMID:41961591 "Given the absence of reliable antibodies for ADGRA1, we expressed HA-tagged ADGRA1 in primary hippocampal cultures"].
+[source: PMID:41961591 "Given the absence of reliable antibodies for ADGRA1, we expressed HA-tagged ADGRA1 in primary hippocampal cultures"].
 Those are the grounds for declining `GO:0098793`. Separately, on **function**, the paper's own
 controls show the presynaptic release apparatus is intact —
-[PMID:41961591 "PV-cKO GCs displayed no changes in the PPR or coefficient of variation in eIPSCs, supporting that presynaptic release probability is preserved"]
-and [PMID:41961591 "the overall density of PV terminals labeled with synaptotagmin-2 (Syt2) was unaltered throughout the hippocampus"].
+[source: PMID:41961591 "PV-cKO GCs displayed no changes in the PPR or coefficient of variation in eIPSCs, supporting that presynaptic release probability is preserved"]
+and [source: PMID:41961591 "the overall density of PV terminals labeled with synaptotagmin-2 (Syt2) was unaltered throughout the hippocampus"].
 That is a mechanistic gap in its own right and says nothing about where the protein is; the first
 round of this review recruited it as if it did. Both filed as a knowledge gap rather than a term.
 Restraint argued per term from the measured numbers, not applied uniformly: `GO:0098982` in,
@@ -370,7 +370,7 @@ Two corrections:
   cites the published version and marks the preprint `LOW`/superseded.
 - Its SST claim ("PV and SST interneurons", "deficits in learning and memory") is the
   **preprint's** abstract. The published Cell Reports abstract is narrowed to PV
-  [PMID:41961591 "ADGRA1 deletion in PV interneurons impairs intrinsic excitability and reduces inhibitory synaptic strength onto dentate gyrus granule cells."].
+  [source: PMID:41961591 "ADGRA1 deletion in PV interneurons impairs intrinsic excitability and reduces inhibitory synaptic strength onto dentate gyrus granule cells."].
   The SST work survives in the published paper's body, but the headline claim was scoped down
   between versions, so the preprint wording should not be quoted as the finding.
 

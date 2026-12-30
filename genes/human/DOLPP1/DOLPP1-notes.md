@@ -6,25 +6,25 @@ EC 3.6.1.43. Pharos target development level: **Tdark** (poorly characterized).
 ## Identity and family
 
 - RecName "Dolichyldiphosphatase 1"; AltName "Dolichyl pyrophosphate phosphatase 1"; EC=3.6.1.43
-  [file:human/DOLPP1/DOLPP1-uniprot.txt "RecName: Full=Dolichyldiphosphatase 1;" ... "EC=3.6.1.43;"].
-- Belongs to the dolichyldiphosphatase family [file:human/DOLPP1/DOLPP1-uniprot.txt "Belongs to the dolichyldiphosphatase family."].
+  [source: file:human/DOLPP1/DOLPP1-uniprot.txt "RecName: Full=Dolichyldiphosphatase 1;"] [source: file:human/DOLPP1/DOLPP1-uniprot.txt "EC=3.6.1.43;"].
+- Belongs to the dolichyldiphosphatase family [source: file:human/DOLPP1/DOLPP1-uniprot.txt "Belongs to the dolichyldiphosphatase family."].
 - Domain architecture: PAP2 / lipid-phosphatase (acid phosphatase / vanadium-dependent haloperoxidase) superfamily.
   UniProt DR records: CDD cd03382 "PAP2_dolichyldiphosphatase"; Pfam PF01569 "PAP2"; SMART SM00014 "acidPPc";
   InterPro IPR039667 "Dolichyldiphosphatase_PAP2", IPR000326 "PAP2/HPO"; Gene3D 1.20.144.10
-  [file:human/DOLPP1/DOLPP1-uniprot.txt "CDD; cd03382; PAP2_dolichyldiphosphatase; 1."].
+  [source: file:human/DOLPP1/DOLPP1-uniprot.txt "CDD; cd03382; PAP2_dolichyldiphosphatase; 1."].
 - Yeast/mouse ortholog is CWH8 / mouse Dolpp1 (Q9JMF7). Human isoform-1 mRNA originally submitted as
-  "Dolichyl pyrophosphate phosphatase (human CWH8)" [file:human/DOLPP1/DOLPP1-uniprot.txt "Dolichyl pyrophosphate phosphatase (human CWH8)."].
+  "Dolichyl pyrophosphate phosphatase (human CWH8)" [source: file:human/DOLPP1/DOLPP1-uniprot.txt "Dolichyl pyrophosphate phosphatase (human CWH8)."].
 
 ## Molecular function
 
 - Catalytic activity (ECO:0000250, by similarity to mouse Q9JMF7):
   a di-trans,poly-cis-dolichyl diphosphate + H2O = a di-trans,poly-cis-dolichyl phosphate + phosphate + H(+);
   RHEA:14385; EC=3.6.1.43
-  [file:human/DOLPP1/DOLPP1-uniprot.txt "Reaction=a di-trans,poly-cis-dolichyl diphosphate + H2O = a di-"].
+  [source: file:human/DOLPP1/DOLPP1-uniprot.txt "Reaction=a di-trans,poly-cis-dolichyl diphosphate + H2O = a di-"].
 - FUNCTION: "Required for efficient N-glycosylation. Necessary for maintaining optimal levels of dolichol-linked
   oligosaccharides. Hydrolyzes dolichyl pyrophosphate at a very high rate and dolichyl monophosphate at a much
   lower rate. Does not act on phosphatidate (By similarity)."
-  [file:human/DOLPP1/DOLPP1-uniprot.txt "Hydrolyzes dolichyl pyrophosphate at a very high rate and dolichyl"].
+  [source: file:human/DOLPP1/DOLPP1-uniprot.txt "Hydrolyzes dolichyl pyrophosphate at a very high rate and dolichyl"].
 - The primary physiological substrate is dolichyl diphosphate (Dol-PP); Dol-P is a much weaker substrate; the
   enzyme does not act on phosphatidate, distinguishing it from the related PAP2 lipid phosphate phosphatases.
 - Correct GO MF term: **GO:0047874 dolichyldiphosphatase activity** (def: "Catalysis of the reaction:
@@ -42,24 +42,22 @@ EC 3.6.1.43. Pharos target development level: **Tdark** (poorly characterized).
   direct phosphorylation of dolichol ... or a salvage reaction by de-phosphorylation of dolichyl diphosphate,
   released at the end of N-glycan biosynthesis (Cantagrel & Lefeber 2011)."
   [reactome/R-HSA-446199.md].
-- PATHWAY: "Protein modification; protein glycosylation." [file:human/DOLPP1/DOLPP1-uniprot.txt
-  "Protein modification; protein glycosylation."]. UniPathway UPA00378.
+- PATHWAY: "Protein modification; protein glycosylation." [source: file:human/DOLPP1/DOLPP1-uniprot.txt "Protein modification; protein glycosylation."]. UniPathway UPA00378.
 - GO BP terms in GOA: GO:0006487 protein N-linked glycosylation (the process DOLPP1 supports), and
   GO:0043048 dolichyl monophosphate biosynthetic process (Reactome TAS; the direct product of DOLPP1 is Dol-P).
 
 ## Subcellular location
 
 - SUBCELLULAR LOCATION: Endoplasmic reticulum membrane (ECO:0000250); Multi-pass membrane protein (ECO:0000250)
-  [file:human/DOLPP1/DOLPP1-uniprot.txt "Endoplasmic reticulum membrane"].
-- Four predicted TM helices (33-53, 100-120, 130-150, 162-182) [file:human/DOLPP1/DOLPP1-uniprot.txt
-  "TRANSMEM        33..53"]. Keywords: Endoplasmic reticulum; Membrane; Transmembrane; Transmembrane helix; Hydrolase.
+  [source: file:human/DOLPP1/DOLPP1-uniprot.txt "Endoplasmic reticulum membrane"].
+- Four predicted TM helices (33-53, 100-120, 130-150, 162-182) [source: file:human/DOLPP1/DOLPP1-uniprot.txt "TRANSMEM 33..53"]. Keywords: Endoplasmic reticulum; Membrane; Transmembrane; Transmembrane helix; Hydrolase.
 - Correct GO CC: GO:0005789 endoplasmic reticulum membrane.
 
 ## Isoforms
 
 - Two isoforms by alternative splicing. Isoform 2 (Q86YN1-2) has residues 155-197 Missing (VSP_042210),
   which deletes TM helix 162-182 and adjacent sequence, likely disrupting the functional multi-pass
-  architecture [file:human/DOLPP1/DOLPP1-uniprot.txt "VAR_SEQ         155..197"].
+  architecture [source: file:human/DOLPP1/DOLPP1-uniprot.txt "VAR_SEQ 155..197"].
 
 ## Evidence status / caveats
 

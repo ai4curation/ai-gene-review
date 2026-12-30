@@ -15,12 +15,10 @@ Human ATP synthase F1 subunit epsilon, mitochondrial. HGNC:838 (former symbol AT
   alpha3beta3 head. Hence GOA uses `contributes_to` for the rotational-mechanism MF
   (GO:0046933), not `enables`.
 - Cryo-EM structure of the human ATP synthase resolves epsilon (chain I) in the central
-  stalk [PMID:37244256 "Biological energy currency ATP is produced by F1Fo-ATP synthase";
-  UniProt RN[11]].
+  stalk [source: PMID:37244256 "Biological energy currency ATP is produced by F1Fo-ATP synthase"] (UniProt RN 11).
 - Immunocaptured functionally active human F1Fo contained a full complement of subunits;
   complex V displayed oligomycin/IF1-sensitive ATP hydrolysis
-  [PMID:12110673 "immunoprecipitated F(1)F(0) contained a full complement of";
-  "captured complex V displayed ATP hydrolysis activity that was"].
+  [source: PMID:12110673 "immunoprecipitated F(1)F(0) contained a full complement of"] [source: PMID:12110673 "captured complex V displayed ATP hydrolysis activity that was"].
   In vivo the enzyme synthesizes ATP; ATP-hydrolase activity is an artificial in-vitro
   reversal (UniProt FUNCTION).
 
@@ -28,12 +26,9 @@ Human ATP synthase F1 subunit epsilon, mitochondrial. HGNC:838 (former symbol AT
 
 - Knockdown/mutation of epsilon reduces the assembled ATP synthase and causes
   accumulation of subunit c, indicating a role in F1 biogenesis and incorporation of
-  subunit c into the rotor [PMID:20566710 "essential role of the epsilon subunit in the
-  biosynthesis and assembly of the F1"; "incorporation of subunit c to the rotor structure
-  of the mammalian"]. (PMID:20026007, Havlickova 2010, same finding by knockdown; not cached.)
+  subunit c into the rotor [source: PMID:20566710 "essential role of the epsilon subunit in the biosynthesis and assembly of the F1"] [source: PMID:20566710 "incorporation of subunit c to the rotor structure of the mammalian"]. (PMID:20026007, Havlickova 2010, same finding by knockdown; not cached.)
 - Central rotor shaft (F1-c-ring) and stator stalk (b-e-g) assemble as separate
-  intermediates before joining [PMID:26297831 "the central rotor shaft and the stator
-  stalk are formed"].
+  intermediates before joining [source: PMID:26297831 "the central rotor shaft and the stator stalk are formed"].
 
 ## Disease
 
@@ -41,9 +36,7 @@ Human ATP synthase F1 subunit epsilon, mitochondrial. HGNC:838 (former symbol AT
   Homozygous p.Tyr12Cys in ATP5E; neonatal onset, lactic acidosis, 3-methylglutaconic
   aciduria, peripheral neuropathy; patient fibroblasts show 60-70% decrease in
   oligomycin-sensitive ATPase activity and mitochondrial ATP synthesis
-  [PMID:20566710 "3-methylglutaconic aciduria, mild mental retardation and developed
-  peripheral"; "Patient fibroblasts showed 60-70% decrease"; "first case of a mitochondrial
-  disease due to a mutation in a nuclear ... encoded structural subunit of the ATP synthase"].
+  [source: PMID:20566710 "3-methylglutaconic aciduria, mild mental retardation and developed peripheral"] [source: PMID:20566710 "Patient fibroblasts showed 60-70% decrease"] [source: PMID:20566710 "first case of a mitochondrial disease due to a mutation in a nuclear ... encoded structural subunit of the ATP synthase"].
   Second family / variable neurologic phenotype PMID:34954817 (not cached).
 
 ## Localization

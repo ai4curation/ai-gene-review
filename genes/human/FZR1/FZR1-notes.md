@@ -9,8 +9,7 @@ literature the protein is almost always called Cdh1; the HGNC symbol is FZR1
 
 - Cdc20/Fizzy-family WD40 beta-propeller coactivator of the APC/C; the second
   coactivator after CDC20. Docks via the N-terminal C-box and C-terminal IR tail
-  [PMID:27120157 "both coactivators associate with the APC/C through their common
-  C-box and Ile-Arg tail motifs"]; coactivators "recognize substrate degrons, and
+  [source: PMID:27120157 "both coactivators associate with the APC/C through their common C-box and Ile-Arg tail motifs"]; coactivators "recognize substrate degrons, and
   enhance the affinity of the APC/C for its cognate E2" [PMID:27120157].
 - Cryo-EM of human APC/C-Cdh1 (PDB 4UI9; UniProt "STRUCTURE BY ELECTRON
   MICROSCOPY (3.60 ANGSTROMS) IN COMPLEX WITH APC/C").
@@ -33,7 +32,7 @@ literature the protein is almost always called Cdh1; the HGNC symbol is FZR1
 - Emi1/FBXO5: "human Emi1 (hEmi1) functions to promote cyclin A accumulation and S
   phase entry in somatic cells by inhibiting the APC(Cdh1) complex"
   [PMID:11988738]; Cdh1 overexpression imposes a G1 block that hEmi1 can override
-  [PMID:11988738 "can override a G1 block caused by overexpression of Cdh1"].
+  [source: PMID:11988738 "can override a G1 block caused by overexpression of Cdh1"].
   Emi1 is a pseudosubstrate that "binds to the D-box receptor site on the APC/C
   Cdh1 , and competes with APC/C substrates for D-box binding" [PMID:16921029]
   and also blocks ubiquitin transfer/chain elongation [PMID:23708001].

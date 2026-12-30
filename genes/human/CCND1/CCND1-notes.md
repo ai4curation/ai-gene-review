@@ -21,17 +21,11 @@ chemistry is done by CDK4/CDK6 within the holoenzyme.
 - UniProt SUBUNIT: "Interacts with either CDK4 or CDK6 protein kinase to form a
   serine/threonine kinase holoenzyme complex ... The cyclin subunit imparts substrate
   specificity to the complex".
-- [PMID:8114739 "The cdk6 kinase is associated with cyclins D1, D2, and D3 in lysates of
-  human cells and is activated by coexpression with D-type cyclins in Sf9 insect cells"]
-  and [PMID:8114739 "endogenous cdk6 from human cell extracts is an active kinase which
-  can phosphorylate pRB, the product of the retinoblastoma tumor suppressor gene"].
-- [PMID:19237565 "we report the crystal structure of CDK4 in complex with cyclin D1 at a
-  resolution of 2.3 A"] — direct structural evidence for the cyclin D1-CDK4 complex.
-- [PMID:7603984 "the pRB is the critical target acted upon by cyclin D-dependent kinases
-  in the G1 phase of the cell cycle"].
-- [PMID:33854239 "Increased levels of cyclin D promote cell division by activating
-  cyclin-dependent kinases 4 and 6 (hereafter, CDK4/6), which in turn phosphorylate and
-  inactivate the retinoblastoma tumour suppressor"].
+- [source: PMID:8114739 "The cdk6 kinase is associated with cyclins D1, D2, and D3 in lysates of human cells and is activated by coexpression with D-type cyclins in Sf9 insect cells"]
+  and [source: PMID:8114739 "endogenous cdk6 from human cell extracts is an active kinase which can phosphorylate pRB, the product of the retinoblastoma tumor suppressor gene"].
+- [source: PMID:19237565 "we report the crystal structure of CDK4 in complex with cyclin D1 at a resolution of 2.3 A"] — direct structural evidence for the cyclin D1-CDK4 complex.
+- [source: PMID:7603984 "the pRB is the critical target acted upon by cyclin D-dependent kinases in the G1 phase of the cell cycle"].
+- [source: PMID:33854239 "Increased levels of cyclin D promote cell division by activating cyclin-dependent kinases 4 and 6 (hereafter, CDK4/6), which in turn phosphorylate and inactivate the retinoblastoma tumour suppressor"].
 - Deep research: "cyclin D1 has no intrinsic kinase activity, and RB is phosphorylated by
   CDK4/6 within the complex".
 
@@ -50,28 +44,15 @@ GO:0000082 G1/S transition of mitotic cell cycle — the same MF/BP pair adopted
 
 ## Assembly, localization and turnover
 
-- CIP/KIP proteins promote assembly and nuclear import: [PMID:9106657 "we find that all
-  three CIP/KIP inhibitors target cdk4 and cyclin D1 to the nucleus"] and [PMID:9106657
-  "cyclin D1 and p21 bind concomitantly to cdk4 during the in vivo assembly of
-  cdk4/cyclin D1 complexes"]. UniProt: ternary CCND1/CDK4/CDKN1B complex "required for
+- CIP/KIP proteins promote assembly and nuclear import: [source: PMID:9106657 "we find that all three CIP/KIP inhibitors target cdk4 and cyclin D1 to the nucleus"] and [source: PMID:9106657 "cyclin D1 and p21 bind concomitantly to cdk4 during the in vivo assembly of cdk4/cyclin D1 complexes"]. UniProt: ternary CCND1/CDK4/CDKN1B complex "required for
   nuclear translocation and modulation of CDK4-mediated kinase activity"; complexes
   "accumulate at the nuclear membrane and are then translocated to the nucleus".
 - Nucleus, cytoplasm and nuclear membrane are all UniProt-supported locations; the
   cytoplasmic pool reflects Thr286-dependent export and degradation
-  [PMID:29279382 "cyclin D1 levels are maintained at steady state by
-  phosphorylation-dependent nuclear export and subsequent proteolysis in the cytoplasm"].
-- Degradation: CRL4(AMBRA1) is the principal G1/S ligase [PMID:33854235 "we identify
-  CRL4AMBRA1 (also known as CRL4DCAF3) as the ubiquitin ligase that targets all three
-  D-type cyclins for degradation"]; [PMID:33854239 "AMBRA1 mediates ubiquitylation and
-  proteasomal degradation of cyclin D as a substrate receptor for the cullin 4 E3 ligase
-  complex"]; SCF(FBXO31) after DNA damage [PMID:19412162 "ectopic expression of FBXO31
-  acts through a proteasome-directed pathway to mediate the degradation of cyclin D1, an
-  important regulator of progression from G1 to S phase, resulting in arrest in G1"];
-  APC/C-CDC27 [PMID:20439707 "Cdc27 directs cyclin D1 to alternative degradation by
-  APC/C"]; UHRF2/NIRF [PMID:21952639 "ubiquitinates cyclins D1 and E1"]; FBXO32 gives
-  K27-linked stabilizing ubiquitination [PMID:40307251 "FBXO32 catalyzes the lysine
-  (Lys/K)27-linked polyubiquitination of cyclin D1 at the K58 site and subsequent
-  stabilization"].
+  [source: PMID:29279382 "cyclin D1 levels are maintained at steady state by phosphorylation-dependent nuclear export and subsequent proteolysis in the cytoplasm"].
+- Degradation: CRL4(AMBRA1) is the principal G1/S ligase [source: PMID:33854235 "we identify CRL4AMBRA1 (also known as CRL4DCAF3) as the ubiquitin ligase that targets all three D-type cyclins for degradation"]; [source: PMID:33854239 "AMBRA1 mediates ubiquitylation and proteasomal degradation of cyclin D as a substrate receptor for the cullin 4 E3 ligase complex"]; SCF(FBXO31) after DNA damage [source: PMID:19412162 "ectopic expression of FBXO31 acts through a proteasome-directed pathway to mediate the degradation of cyclin D1, an important regulator of progression from G1 to S phase, resulting in arrest in G1"];
+  APC/C-CDC27 [source: PMID:20439707 "Cdc27 directs cyclin D1 to alternative degradation by APC/C"]; UHRF2/NIRF [source: PMID:21952639 "ubiquitinates cyclins D1 and E1"]; FBXO32 gives
+  K27-linked stabilizing ubiquitination [source: PMID:40307251 "FBXO32 catalyzes the lysine (Lys/K)27-linked polyubiquitination of cyclin D1 at the K58 site and subsequent stabilization"].
 
 Consequence for review: in all of these, cyclin D1 is the **substrate** of the ligase, not
 a participant in the ubiquitination process, so no ubiquitination/catabolism process term
@@ -84,19 +65,10 @@ Genuine second function, explicitly curated by UniProt: "Exhibits transcriptiona
 corepressor activity with INSM1 on the NEUROD1 and INS promoters in a cell
 cycle-independent manner (PubMed:16569215, PubMed:18417529)".
 
-- [PMID:16569215 "Cyclin D1 co-operates with INSM1 and suppresses neuroD/beta2 promoter
-  activity"] and [PMID:16569215 "INSM1 interacts with HDAC-1 and -3 and that this
-  interaction is mediated through cyclin D1"].
-- [PMID:18417529 "The mechanism for transcriptional repression of the insulin gene by
-  INSM1 is mediated through the recruitment of cyclin D1 and histone deacetylase-3 to the
-  insulin promoter"].
-- Binding determinant: [PMID:19124461 "The proline-rich N-terminal portion of INSM1 is
-  required for cyclin D1 binding"] — supports GO:0070064 proline-rich region binding.
-- Other repression targets: NRF-1 [PMID:16864783 "Nuclear respiratory factor 1 (NRF-1),
-  which induces nuclear-encoded mitochondrial genes, was repressed in expression and
-  activity by cyclin D1"]; androgen receptor [PMID:16461912 "In the prostate, cyclin D1a
-  acts through discrete mechanisms to negatively regulate androgen receptor (AR) activity
-  and thus limit androgen-dependent proliferation"].
+- [source: PMID:16569215 "Cyclin D1 co-operates with INSM1 and suppresses neuroD/beta2 promoter activity"] and [source: PMID:16569215 "INSM1 interacts with HDAC-1 and -3 and that this interaction is mediated through cyclin D1"].
+- [source: PMID:18417529 "The mechanism for transcriptional repression of the insulin gene by INSM1 is mediated through the recruitment of cyclin D1 and histone deacetylase-3 to the insulin promoter"].
+- Binding determinant: [source: PMID:19124461 "The proline-rich N-terminal portion of INSM1 is required for cyclin D1 binding"] — supports GO:0070064 proline-rich region binding.
+- Other repression targets: NRF-1 [source: PMID:16864783 "Nuclear respiratory factor 1 (NRF-1), which induces nuclear-encoded mitochondrial genes, was repressed in expression and activity by cyclin D1"]; androgen receptor [source: PMID:16461912 "In the prostate, cyclin D1a acts through discrete mechanisms to negatively regulate androgen receptor (AR) activity and thus limit androgen-dependent proliferation"].
 
 So GO:0000122, GO:0003714 and GO:0017053 were accepted, and the corepressor role appears
 as a second `core_functions` entry.
@@ -145,11 +117,8 @@ and was not used to accept these rows.
   annotations. CCND1 transcription is the canonical downstream readout of mitogenic,
   hormonal and stress signalling, so upregulation does not make cyclin D1 an executor of
   each response. All marked over-annotated (matching the CDK4 review's treatment of
-  GO:0009410 IEP). The human IEP row from [PMID:18291362 "The transcriptional targets of
-  beta-catenin, c-myc, cyclin D1 and cdk 4 were also dramatically downregulated"] is the
-  same pattern. Similarly GO:0044321 response to leptin (IDA, [PMID:17344214 "leptin
-  induced increase in CYCLIN D1 promoter activity is mediated through binding of activated
-  Stat3 at the Stat binding sites"]) — CCND1 is the promoter being acted on.
+  GO:0009410 IEP). The human IEP row from [source: PMID:18291362 "The transcriptional targets of beta-catenin, c-myc, cyclin D1 and cdk 4 were also dramatically downregulated"] is the
+  same pattern. Similarly GO:0044321 response to leptin (IDA, [source: PMID:17344214 "leptin induced increase in CYCLIN D1 promoter activity is mediated through binding of activated Stat3 at the Stat binding sites"]) — CCND1 is the promoter being acted on.
 - **GO:0070141 response to UV-A** (IDA, [PMID:18483258]) is the exception kept as
   non-core: knockdown, not just induction, was tested — "siRNA knockdown of cyclin D1
   blocked the UVA-induced cell cycle progression, indicating that this process is mediated

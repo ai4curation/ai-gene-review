@@ -6,25 +6,25 @@ from the cached publications, PubMed abstracts and PMC full text.
 ## What the protein does
 
 - ATPase, measured for the beta isoform: slow and strongly AHA1-stimulated
-  [PMID:18400751 "ATP hydrolysis by human Hsp90alpha and Hsp90beta is 10-fold slower than that of yeast Hsp90."]
+  [source: PMID:18400751 "ATP hydrolysis by human Hsp90alpha and Hsp90beta is 10-fold slower than that of yeast Hsp90."]
 - Kinase clients are held in a partly unfolded state with CDC37. The CDK4 structure was modelled as human HSP90beta
-  [PMID:27339980 "Hsp90 clamps around the unfolded kinase β5 strand and interacts with exposed N- and C-lobe interfaces, protecting the kinase in a trapped unfolded state"],
+  [source: PMID:27339980 "Hsp90 clamps around the unfolded kinase β5 strand and interacts with exposed N- and C-lobe interfaces, protecting the kinase in a trapped unfolded state"],
   and the BRAF V600E structure also contains HSP90beta
-  [PMID:36446791 "The structure of the HSP90–CDC37–BRAFV600E complex consists of two molecules of human HSP90β arranged in the ATP-bound closed conformation"].
-- p23 reads the ATP state [PMID:10543959 "p23 binds to Hsp90 in its ATP-bound state"].
+  [source: PMID:36446791 "The structure of the HSP90–CDC37–BRAFV600E complex consists of two molecules of human HSP90β arranged in the ATP-bound closed conformation"].
+- p23 reads the ATP state [source: PMID:10543959 "p23 binds to Hsp90 in its ATP-bound state"].
 - TPR co-chaperones dock on the C-terminal MEEVD motif
-  [PMID:16531226 "several proteins that bind to the Hsp90 chaperone via a tetratricopeptide repeat (TPR) domain"].
-- PP5 is activated on the complex [PMID:36446791 "reveal how PP5 is activated by recruitment to HSP90 complexes"].
+  [source: PMID:16531226 "several proteins that bind to the Hsp90 chaperone via a tetratricopeptide repeat (TPR) domain"].
+- PP5 is activated on the complex [source: PMID:36446791 "reveal how PP5 is activated by recruitment to HSP90 complexes"].
 
 ## What is specific to beta
 
 - c-IAP1 (BIRC2) stability
-  [PMID:18239673 "This chaperone function of HSP90 towards c-IAP1 is specific of its beta isoform as specific depletion of HSP90alpha does not affect c-IAP1 content."]
+  [source: PMID:18239673 "This chaperone function of HSP90 towards c-IAP1 is specific of its beta isoform as specific depletion of HSP90alpha does not affect c-IAP1 content."]
 - Placental labyrinth formation in mice
-  [PMID:10654595 "HSP90beta has a key role in placenta development that cannot be performed by the endogenous HSP90alpha alone"].
+  [source: PMID:10654595 "HSP90beta has a key role in placenta development that cannot be performed by the endogenous HSP90alpha alone"].
   Not proposed as an annotation: it is a mouse phenotype, and the step HSP90beta performs there is unknown.
 - AHA1 prefers alpha
-  [PMID:25486457 "Hsp90 co-chaperone Aha1 interacts preferentially with Hsp90α"].
+  [source: PMID:25486457 "Hsp90 co-chaperone Aha1 interacts preferentially with Hsp90α"].
 
 ## Decisions worth recording
 

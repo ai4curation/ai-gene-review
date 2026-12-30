@@ -21,9 +21,7 @@
   chenodeoxycholate/ursodeoxycholate), 7-oxo/7beta-hydroxy neurosteroids, 11-oxy C19 steroids.
 - Highest expression in liver; also adipose, brain, eye (cornea/ciliary epithelium), gonad.
   Drug target for metabolic syndrome / type 2 diabetes / obesity because adipose 11beta-HSD1
-  cortisol regeneration drives visceral adiposity [PMID:15513927 "In adipose tissue, excessive
-  cortisol production through 11beta-HSD1 activity has been implicated in the pathogenesis of
-  type II diabetes and obesity"].
+  cortisol regeneration drives visceral adiposity [source: PMID:15513927 "In adipose tissue, excessive cortisol production through 11beta-HSD1 activity has been implicated in the pathogenesis of type II diabetes and obesity"].
 - Homodimer (crystal structures show tetramerization motif at C-termini)
   [PMID:15513927, PMID:17919905, PMID:18069989, PMID:18485702, PMID:18553955, PMID:19217779].
 - Disease: cortisone reductase deficiency 2 (CORTRD2, MIM:614662) — failure to regenerate

@@ -23,25 +23,20 @@ protein quality control).
 
 - CLPX forms a homohexameric ring; hexamerization requires ATP binding [UniProt O76031 SUBUNIT].
 - ClpXP complex = two CLPP heptameric rings (a tetradecamer) flanked by a CLPX hexameric ring at
-  each end — a symmetry-mismatched assembly. [PMID:11923310 "Complexes of a double heptameric ring
-  of hClpP with hexameric hClpX rings bound on each side are stable in the presence of ATP..."].
+  each end — a symmetry-mismatched assembly. [source: PMID:11923310 "Complexes of a double heptameric ring of hClpP with hexameric hClpX rings bound on each side are stable in the presence of ATP..."].
 - "hClpXP displays both ATP-dependent proteolytic activity and ATP- or ATPgammaS-dependent peptidase
   activity" [PMID:11923310]. Substrate selection is dependent solely on the Clp ATPase (CLPX), not CLPP
-  [PMID:11923310 "substrate selection... is dependent solely on the Clp ATPase"].
+  [source: PMID:11923310 "substrate selection... is dependent solely on the Clp ATPase"].
 - Isolated hClpP is a stable heptamer with no proteolytic activity; in the presence of ATP, hClpX
   binds and induces assembly into the active tetradecamer with protease and greatly increased
-  peptidase activity [PMID:16115876 "hClpX must exert an allosteric effect on hClpP to promote a
-  conformation that stabilizes the tetradecamer"; "The hClpXP complex has protease activity and
-  greatly increased peptidase activity"]. This supports CLPX as a CLPP peptidase activator
+  peptidase activity [source: PMID:16115876 "hClpX must exert an allosteric effect on hClpP to promote a conformation that stabilizes the tetradecamer"] [source: PMID:16115876 "The hClpXP complex has protease activity and greatly increased peptidase activity"]. This supports CLPX as a CLPP peptidase activator
   (GO:0016504 peptidase activator activity) and the contributes_to ATP-dependent peptidase activity.
 
 ## Substrate recognition (mechanism)
 
 - A Walker B mutant (E359A) of human CLPX lacks ATPase activity but still mediates casein degradation
   by hCLPP, similar to the ClpP-activator ADEP; most model substrates recognized by the N-terminal
-  domain, some dock directly to the pore-1 motif [PMID:22710082 "Although this mutant lacks ATPase
-  activity, it retains the ability to mediate casein degradation by hCLPP... human CLPXP exhibits a
-  similar mode of substrate recognition and is deregulated by ADEPs"]. E359A maps to UniProt MUTAGEN
+  domain, some dock directly to the pore-1 motif [source: PMID:22710082 "Although this mutant lacks ATPase activity, it retains the ability to mediate casein degradation by hCLPP... human CLPXP exhibits a similar mode of substrate recognition and is deregulated by ADEPs"]. E359A maps to UniProt MUTAGEN
   359 "E->A: Abolishes ATP hydrolysis" [UniProt O76031]. This paper supports IDA ATP hydrolysis
   activity and the part_of endopeptidase Clp complex; the ATP metabolic process annotation derived
   from the same paper is a generic transfer.
@@ -55,8 +50,7 @@ protein quality control).
   in the incorporation of the pyridoxal phosphate cofactor into 5-aminolevulinate synthase, thereby
   activating 5-aminolevulinate (ALA) synthesis, the first step in heme biosynthesis."
 - CLPX also mediates heme-induced turnover of ALAS (degradation); the balance of activation vs.
-  degradation tunes ALAS activity [PMID:28874591 "a model that integrates both mechanisms... acceleration
-  of PLP cofactor incorporation (activation), and promotion of ALAS protein turnover (degradation)"].
+  degradation tunes ALAS activity [source: PMID:28874591 "a model that integrates both mechanisms... acceleration of PLP cofactor incorporation (activation), and promotion of ALAS protein turnover (degradation)"].
 - Dominant ATPase-active-site variant p.Gly298Asp (G298D) inactivates ATPase activity; mutant/WT
   coassembly yields reduced-activity enzyme, increasing ALAS protein stability, ALA and protoporphyrin
   IX (PPIX) accumulation → erythropoietic protoporphyria 2 (EPP2, MIM:618015)

@@ -22,8 +22,7 @@ PANTHER-vs-UniProt subfamily disagreement CLAUDE.md describes, and neither assig
 - **A wrong reading of PMID:36372232 corrected.** The earlier review said the paper
   "concerns an E3 ligase targeting the RNA Pol I catalytic subunit" and called the
   ComplexPortal `GO:0006355` row indirect, marking the reference LOW relevance. The paper
-  is about FBXL14 itself: [PMID:36372232 "The screen and consequent validation experiments
-  identified Skp-Cullin-F-box protein (SCF)FBXL14 as an E3 ligase of RPA194."], with
+  is about FBXL14 itself: [source: PMID:36372232 "The screen and consequent validation experiments identified Skp-Cullin-F-box protein (SCF)FBXL14 as an E3 ligase of RPA194."], with
   siRNA validation showing FBXL14 silencing attenuates RPA194 degradation. So the row is
   directly grounded, and the evidence resolves it past the generic parent:
   MODIFY to `GO:0006356` regulation of transcription by RNA polymerase I. The reference is

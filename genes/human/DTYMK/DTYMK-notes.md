@@ -9,7 +9,7 @@ DTYMK is thymidylate kinase (dTMP kinase). It catalyses the ATP-dependent, Mg2+-
 phosphorylation of dTMP to dTDP:
 
 - Reaction: dTMP + ATP = dTDP + ADP (RHEA:13517; EC 2.7.4.9)
-  [file:human/DTYMK/DTYMK-uniprot.txt "Reaction=dTMP + ATP = dTDP + ADP"]
+  [source: file:human/DTYMK/DTYMK-uniprot.txt "Reaction=dTMP + ATP = dTDP + ADP"]
 - UniProt FUNCTION: "Catalyzes the phosphorylation of thymidine monophosphate (dTMP) to
   thymidine diphosphate (dTDP), the immediate precursor for the DNA building block dTTP,
   with ATP as the preferred phosphoryl donor in the presence of Mg(2+)."
@@ -19,9 +19,7 @@ This is the **penultimate, common step** of dTTP synthesis. dTMP is produced by 
 de novo route (dUMP -> dTMP by thymidylate synthase) and the salvage route (thymidine ->
 dTMP by thymidine kinase); both converge on dTMPK, which is therefore the bottleneck for
 dTTP biosynthesis. dTDP is then phosphorylated to dTTP by nucleoside diphosphate kinase.
-[PMID:34918187 "The thymidine de novo and salvage pathways converge at the point of the
-phosphorylation of dTMP to dTDP by dTMPK"; "This makes dTMPK the bottleneck for dTTP
-biosynthesis"]
+[source: PMID:34918187 "The thymidine de novo and salvage pathways converge at the point of the phosphorylation of dTMP to dTDP by dTMPK"] [source: PMID:34918187 "This makes dTMPK the bottleneck for dTTP biosynthesis"]
 
 Homodimer (Lee & Cheng 1977, PMID:18469; cited in UniProt SUBUNIT "Homodimer.").
 Cofactor Mg2+. KM for dTMP ~5 uM (PMID:12614151).
@@ -34,9 +32,7 @@ Cofactor Mg2+. KM for dTMP ~5 uM (PMID:12614151).
   minimal dTMPK activity in patient fibroblasts and impaired DNA replication; zebrafish
   dtymk mutants recapitulate microcephaly/neuronal death/early lethality with increased
   ribonucleotide misincorporation.
-  [PMID:34918187 "In cells of affected individuals, dTMPK enzyme activity was minimal";
-  abstract "loss-of-function of DTYMK as the cause of a severe postnatal neurodegenerative
-  disease"]
+  [source: PMID:34918187 "In cells of affected individuals, dTMPK enzyme activity was minimal"] [source: PMID:34918187 "loss-of-function of DTYMK as the cause of a severe postnatal neurodegenerative disease"] (abstract)
 - Also reported as a gene for mitochondrial DNA depletion syndrome (PMID:31271740).
 - Essential across CRISPR screens (BioGRID-ORCS: 809 hits in 1168 screens).
 

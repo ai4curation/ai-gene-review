@@ -18,8 +18,7 @@ Context: HID1 is the closest experimentally characterised relative of Drosophila
 - Human, mouse (Q8R1F6), rat (D4A0C3), fly CG8841 (Q0E9B5) and worm hid-1 (G5EG65) are all
   PANTHER PTHR21575:SF12. Rodent orthologs are about 95-96% identical, fly about 69%, worm 61%.
 - Fission yeast SPAC17A5.16 (O13776) is in SF13 (about 32% identical); it is the sole seed of
-  the Golgi organization IBD at the eukaryote node PTN000491103 [PMID:40899782 "the
-  SPAC17A5.16 mutant lacks a stacked Golgi apparatus (GA) form"].
+  the Golgi organization IBD at the eukaryote node PTN000491103 [source: PMID:40899782 "the SPAC17A5.16 mutant lacks a stacked Golgi apparatus (GA) form"].
 - PAINT puts localization terms (trans/medial Golgi, cytosol, membrane) and Golgi
   organization at PTN000491103, with IRD negations on Schizosaccharomyces paralog nodes;
   secretory granule maturation is placed at the lower node PTN001090684 (seed mouse Hid1).
@@ -28,11 +27,9 @@ Context: HID1 is the closest experimentally characterised relative of Drosophila
 
 ### What is experimentally established, and in which species
 - Human protein: localization to medial/trans-Golgi and cytosol, peripheral membrane
-  association needing N-myristoylation [PMID:21337012 "dynamically shuttled between the
-  Golgi apparatus and the cytosol"] (abstract only; it says "mammalian HID-1", cell lines not
+  association needing N-myristoylation [source: PMID:21337012 "dynamically shuttled between the Golgi apparatus and the cytosol"] (abstract only; it says "mammalian HID-1", cell lines not
   visible); HPA immunofluorescence (Golgi, cytosol); TGN colocalization in patient
-  fibroblasts [PMID:33999436 "Colocalization of HID1 protein with the TGN was not altered in
-  fibroblasts of patients compared to controls"]. Disease: biallelic variants cause DEE105
+  fibroblasts [source: PMID:33999436 "Colocalization of HID1 protein with the TGN was not altered in fibroblasts of patients compared to controls"]. Disease: biallelic variants cause DEE105
   with hypopituitarism (PMID:33999436).
 - Rat (PC12, INS-1): HID1 KO reduces LDCV number, impairs cargo sorting and dense core
   formation, TGN acidification and V-ATPase a2 localization [PMID:29074564]. The N-terminus

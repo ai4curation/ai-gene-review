@@ -7,77 +7,50 @@ Domain order: BAR (1–226) — PH (265–360) — Arf-GAP (405–527, C4 Zn fin
 ## 1. What the gene does
 
 **ARF6 GAP.** Jackson et al. 2000 identified ACAP1 and ACAP2 as Arf6 GAPs and measured GAP activity
-directly for both: [PMID:11062263 "In vitro, ACAP1 and ACAP2 preferred Arf6 as a substrate, rather than
-Arf1 and Arf5, more so than did ASAP1."]. The activity is phosphoinositide-dependent
-[PMID:11062263 "ACAP1 and ACAP2 are preferentially activated by phosphatidylinositol 4,5-bisphosphate
-[PIP2; not shown] and do contain GAP activity."], and the arginine finger mutant is catalytically dead
-[PMID:11062263 "[R448Q]ACAP1 and [R442Q]ACAP2 had no detectable activity using Arf6 as a substrate"].
+directly for both: [source: PMID:11062263 "In vitro, ACAP1 and ACAP2 preferred Arf6 as a substrate, rather than Arf1 and Arf5, more so than did ASAP1."]. The activity is phosphoinositide-dependent
+[source: PMID:11062263 "ACAP1 and ACAP2 are preferentially activated by phosphatidylinositol 4,5-bisphosphate [PIP2; not shown] and do contain GAP activity."], and the arginine finger mutant is catalytically dead
+[source: PMID:11062263 "[R448Q]ACAP1 and [R442Q]ACAP2 had no detectable activity using Arf6 as a substrate"].
 
 **Where it acts.** ACAP1 is largely soluble at rest and is recruited to membranes by ARF6-GTP:
-[PMID:11062263 "In untreated cells, although ACAP1 and ACAP2 were primarily cytosolic, they could be
-observed on tubular portions of the Arf6 endosomal compartment"], and recruitment fails when ARF6 is
-locked off [PMID:11062263 "ACAP1 remained cytosolic and was not recruited to the endosome or the plasma
-membrane in cells expressing the dominant-negative Arf6, T27N, even in the presence of AlF4"]. So both
+[source: PMID:11062263 "In untreated cells, although ACAP1 and ACAP2 were primarily cytosolic, they could be observed on tubular portions of the Arf6 endosomal compartment"], and recruitment fails when ARF6 is
+locked off [source: PMID:11062263 "ACAP1 remained cytosolic and was not recruited to the endosome or the plasma membrane in cells expressing the dominant-negative Arf6, T27N, even in the presence of AlF4"]. So both
 the endosomal and the plasma-membrane pools are real, and both are ARF6-dependent. It is also at the
-cell surface during ruffling [PMID:11062263 "During PDGF stimulation of NIH 3T3 cells, ACAP1, ACAP2, and
-ASAP1 colocalized in dorsal ruffles and at the edge of resting and protrusive HeLa cells."]. UniProt
+cell surface during ruffling [source: PMID:11062263 "During PDGF stimulation of NIH 3T3 cells, ACAP1, ACAP2, and ASAP1 colocalized in dorsal ruffles and at the edge of resting and protrusive HeLa cells."]. UniProt
 records the steady-state location as recycling endosome membrane, peripheral, cytoplasmic side
 (ECO:0000269|PubMed:16256741). Chen et al. place it on a tubular recycling endosome distinct from the
-ARAP2/APPL1 compartment [PMID:25225293 "ARAP2 formed a complex with APPL1 and colocalized with Arf6 and
-APPL in a compartment distinct from the Arf6/ACAP1 tubular recycling endosome."].
+ARAP2/APPL1 compartment [source: PMID:25225293 "ARAP2 formed a complex with APPL1 and colocalized with Arf6 and APPL in a compartment distinct from the Arf6/ACAP1 tubular recycling endosome."].
 
 Note a useful dissociation: the GAP-dead mutant loses the endosomal pool but keeps the surface pool
-[PMID:11062263 "A point mutant of ACAP1 that lacked GAP activity was not observed on the tubular
-endosomes, but rather was associated with the plasma membrane protrusions"] — catalysis and
+[source: PMID:11062263 "A point mutant of ACAP1 that lacked GAP activity was not observed on the tubular endosomes, but rather was associated with the plasma membrane protrusions"] — catalysis and
 surface recruitment are separable.
 
 **Coat component / cargo adaptor.** ACAP1 is a subunit of a clathrin coat that operates on the
-recycling route rather than at endocytosis [PMID:17664335 "We find that ACAP1, a GTPase-activating
-protein (GAP) for ADP-ribosylation factor (ARF) 6, is part of a novel clathrin coat complex that is
-regulated by ARF6 for endocytic recycling in two key physiological settings, stimulation-dependent
-recycling of integrin that is critical for cell migration and insulin-stimulated recycling of glucose
-transporter type 4 (Glut4), which is required for glucose homeostasis."]. It binds CLTC directly and
+recycling route rather than at endocytosis [source: PMID:17664335 "We find that ACAP1, a GTPase-activating protein (GAP) for ADP-ribosylation factor (ARF) 6, is part of a novel clathrin coat complex that is regulated by ARF6 for endocytic recycling in two key physiological settings, stimulation-dependent recycling of integrin that is critical for cell migration and insulin-stimulated recycling of glucose transporter type 4 (Glut4), which is required for glucose homeostasis."]. It binds CLTC directly and
 also SLC2A4/GLUT4's third cytoplasmic loop (UniProt SUBUNIT).
 
 **Regulated cargo capture.** Akt phosphorylates Ser-554; that is what licenses ITGB1 binding
-[PMID:16256741 "the role of ACAP1 in beta1 recycling requires its phosphorylation by Akt"], and
+[source: PMID:16256741 "the role of ACAP1 in beta1 recycling requires its phosphorylation by Akt"], and
 S554A abolishes binding and migration while S554D enhances binding (UniProt MUTAGEN). Bai et al.
-mapped the cargo signal and the switch [PMID:22645133 "We initially defined a critical sequence in the
-cytoplasmic domain of integrin β1 recognized by ACAP1 and showed that this sequence acts as a recycling
-sorting signal."].
+mapped the cargo signal and the switch [source: PMID:22645133 "We initially defined a critical sequence in the cytoplasmic domain of integrin β1 recognized by ACAP1 and showed that this sequence acts as a recycling sorting signal."].
 
 **Membrane bending.** Unusually for a BAR protein, the curvature work is done by the PH domain
-[PMID:25284369 "Here, we show that this BAR domain can neither bind membrane nor impart curvature, but
-instead requires a neighboring PH (Pleckstrin Homology) domain to achieve these functions."], with the
+[source: PMID:25284369 "Here, we show that this BAR domain can neither bind membrane nor impart curvature, but instead requires a neighboring PH (Pleckstrin Homology) domain to achieve these functions."], with the
 BAR domain instead oligomerising ACAP1 into a lattice. The in vitro assay is liposome binding plus
-negative-stain EM of purified BAR-PH [PMID:25284369 "We next found that ACAP1BAR-PH also induces
-membrane curvature, as reflected by the tubulation of liposomes, which was visualized by negative-stain
-electron microscopy (EM)"], and the BAR domain fails it on its own [PMID:25284369 "the BAR domain of
-ACAP1 also showed little affinity to the generated liposomes, regardless of their size"]. The bilayer
+negative-stain EM of purified BAR-PH [source: PMID:25284369 "We next found that ACAP1BAR-PH also induces membrane curvature, as reflected by the tubulation of liposomes, which was visualized by negative-stain electron microscopy (EM)"], and the BAR domain fails it on its own [source: PMID:25284369 "the BAR domain of ACAP1 also showed little affinity to the generated liposomes, regardless of their size"]. The bilayer
 contact comes from PH-domain Loop1, whose distal Phe-280 inserts into one leaflet
-[PMID:25284369 "We found that F280 is also critical for the induction of membrane curvature"] and whose
-mutants titrate the activity [PMID:25284369 "In particular, mutation of this residue to alanine (F280A)
-reduced the ability of ACAP1BAR-PH to induce liposome tubulation, while a more conservative mutation
-(F280W) preserved the ability to tubulate liposomes."]. The cryoEM reconstruction of a coated tubule
+[source: PMID:25284369 "We found that F280 is also critical for the induction of membrane curvature"] and whose
+mutants titrate the activity [source: PMID:25284369 "In particular, mutation of this residue to alanine (F280A) reduced the ability of ACAP1BAR-PH to induce liposome tubulation, while a more conservative mutation (F280W) preserved the ability to tubulate liposomes."]. The cryoEM reconstruction of a coated tubule
 is explicit that the BAR domain never touches the membrane
-[PMID:25284369 "Second, there is no significant interaction between the BAR domain and the underlying
-membrane."] and that its role is the inter-molecular packing
-[PMID:25284369 "Instead, the BAR domain contributes to the packing interfaces among ACAP1BAR-PH protein
-in assembling the coating on liposome membrane."]. One PH domain per dimer suffices
-[PMID:25284369 "this additional finding suggests that one PH domain is sufficient to confer the ability
-of the ACAP1BAR-PH dimer to insert into membrane and impart curvature"]. Tubulation in cells needs both domains
-[PMID:17010122 "Truncated and point mutations in the ACAP1 BAR and PH domains revealed that both BAR and
-PH domains are required for tubulation."] and is strongly enhanced by PIP5K co-expression
-[PMID:17010122 "While there were few tubules induced by the expression of ACAP1 alone, numerous
-endosomal tubules were induced by coexpression of PIP5K and ACAP1."]. K274N in the PH domain kills
+[source: PMID:25284369 "Second, there is no significant interaction between the BAR domain and the underlying membrane."] and that its role is the inter-molecular packing
+[source: PMID:25284369 "Instead, the BAR domain contributes to the packing interfaces among ACAP1BAR-PH protein in assembling the coating on liposome membrane."]. One PH domain per dimer suffices
+[source: PMID:25284369 "this additional finding suggests that one PH domain is sufficient to confer the ability of the ACAP1BAR-PH dimer to insert into membrane and impart curvature"]. Tubulation in cells needs both domains
+[source: PMID:17010122 "Truncated and point mutations in the ACAP1 BAR and PH domains revealed that both BAR and PH domains are required for tubulation."] and is strongly enhanced by PIP5K co-expression
+[source: PMID:17010122 "While there were few tubules induced by the expression of ACAP1 alone, numerous endosomal tubules were induced by coexpression of PIP5K and ACAP1."]. K274N in the PH domain kills
 PIP2/PIP3 binding and endosomal-tubule association (UniProt MUTAGEN).
 
 **Actin.** The actin readouts are real but downstream of ARF6 and obtained by overexpression:
-[PMID:11062263 "In HeLa cells, overexpression of either ACAP blocked the formation of Arf6-dependent
-protrusions."] and [PMID:25225293 "ARAP2 overexpression promoted large FAs, but ACAP1 overexpression
-reduced FAs."]. Knockdown gives the converse traffic phenotype
-[PMID:25225293 "ARAP2 knockdown slowed, whereas ACAP1 knockdown accelerated, integrin β1
-internalization."].
+[source: PMID:11062263 "In HeLa cells, overexpression of either ACAP blocked the formation of Arf6-dependent protrusions."] and [source: PMID:25225293 "ARAP2 overexpression promoted large FAs, but ACAP1 overexpression reduced FAs."]. Knockdown gives the converse traffic phenotype
+[source: PMID:25225293 "ARAP2 knockdown slowed, whereas ACAP1 knockdown accelerated, integrin β1 internalization."].
 
 ## 2. The headline curation problem: an experimentally void GO record
 
@@ -133,7 +106,7 @@ reach ACAP1; the tree is discriminating properly there.
 PMID:11062263 — GO:0005096 GTPase activator activity, GO:0030029 actin filament-based process,
 GO:0001726 ruffle. ACAP1 carries none, from the same paper, in which ACAP1 is the first-named protein,
 was assayed in the same figures, and was the more potent of the two
-[PMID:11062263 "9, ACAP1 was most effective at inhibiting protrusions."]. The consequence is an
+[source: PMID:11062263 "9, ACAP1 was most effective at inhibiting protrusions."]. The consequence is an
 inversion: ACAP1's ARF6-GAP activity now reaches ACAP1 only as an IBA whose WITH/FROM cites ACAP2 —
 i.e. the gene is annotated by phylogenetic inference from its paralog for an activity that was measured
 on the gene itself in the cited source. That is the finding for this gene.
@@ -261,16 +234,13 @@ the BAR domain did it, and for ACAP1 that assumption is false.
 **Second annotation considered and taken: `GO:0042803 protein homodimerization activity`.** The
 BAR–BAR interaction is the only demonstrated function of ACAP1's BAR domain, and UniProt states it as
 a domain property with experimental evidence for this PMID
-[file:human/ACAP1/ACAP1-uniprot.txt "CC   -!- DOMAIN: The BAR domain mediates homodimerization, it can neither bind"].
+[source: file:human/ACAP1/ACAP1-uniprot.txt "DOMAIN: The BAR domain mediates homodimerization, it can neither bind"].
 The reason it survives the "co-complex membership is not stoichiometry" objection — the objection that
 sank a heterodimerization claim on ACAP3 — is that three orthogonal readouts here each resolve the
 oligomeric state rather than merely detecting association:
-[PMID:25284369 "Dimerization of ACAP1BAR-PH was confirmed from size exclusion chromatography and light
-scattering"],
-[PMID:25284369 "The dimer interface has a large area (4100 Å2), and contains mainly hydrophobic residues
-that likely mediate dimerization."],
-[PMID:25284369 "The in vitro disassociation constant of the dimerization was calculated to be below
-5 µM, according to the quantitative gel-filtration experiment"].
+[source: PMID:25284369 "Dimerization of ACAP1BAR-PH was confirmed from size exclusion chromatography and light scattering"],
+[source: PMID:25284369 "The dimer interface has a large area (4100 Å2), and contains mainly hydrophobic residues that likely mediate dimerization."],
+[source: PMID:25284369 "The in vitro disassociation constant of the dimerization was calculated to be below 5 µM, according to the quantitative gel-filtration experiment"].
 Crystallography, static light scattering and a measured Kd say *dimer*; an affinity capture would only
 have said *interacts*.
 

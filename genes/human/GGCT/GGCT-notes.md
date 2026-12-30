@@ -23,9 +23,9 @@ The definitive functional identification. C7orf24 identified as GGCT; recombinan
 crystallized at 1.7 Å; homodimer of ~21-kDa (20,994-Da) subunits; active-site Glu98 acts as
 general acid/base (E98A/E98Q abolish activity without altering fold). This is the source of the
 IDA gamma-glutamylcyclotransferase-activity annotation and one IDA homodimer annotation.
-- [PMID:18515354 "catalyzes the formation of 5-oxoproline (pyroglutamic acid) from gamma-glutamyl dipeptides and potentially plays a significant role in glutathione homeostasis"]
-- [PMID:18515354 "The enzyme is a dimer of 20,994-Da subunits"]
-- [PMID:18515354 "Mutation of Glu(98) to Ala or Gln completely inactivates the enzyme without altering the overall fold"]
+- [source: PMID:18515354 "catalyzes the formation of 5-oxoproline (pyroglutamic acid) from gamma-glutamyl dipeptides and potentially plays a significant role in glutathione homeostasis"]
+- [source: PMID:18515354 "The enzyme is a dimer of 20,994-Da subunits"]
+- [source: PMID:18515354 "Mutation of Glu(98) to Ala or Gln completely inactivates the enzyme without altering the overall fold"]
 - full_text_available: false (abstract cached); the abstract already states catalytic activity and dimer.
 
 ### Crystal structure (PMID:17932939, Bae et al. 2008, Proteins)
@@ -43,14 +43,14 @@ Cytosolic enzyme.
   of the TAS cytosol annotation.
 - PMID:16765912 purified the 21-kDa protein (CRF21 = GGCT) from the **cytosolic fraction** of U937
   cells — supports cytosol IDA.
-  [PMID:16765912 "a 21-kDa cytochrome c-releasing factor that appears in the cytosolic fraction"]
+  [source: PMID:16765912 "a 21-kDa cytochrome c-releasing factor that appears in the cytosolic fraction"]
 
 ## Cytochrome c release / apoptosis (PMID:16765912, Masuda et al. 2006, BBRC)
 Independent of the enzymology, GGCT was purified as "cytochrome c-releasing factor 21" (CRF21):
 overexpression in HeLa induced release of cytochrome c from mitochondria and apoptosis; it was
 induced by geranylgeraniol (GGO) in U937 leukemia cells. This is the basis of the
 GO:0001836 (release of cytochrome c from mitochondria) IMP annotation.
-- [PMID:16765912 "Overexpression of CRF21 in HeLa cells induced the release of cytochrome c from mitochondria, with subsequent apoptosis"]
+- [source: PMID:16765912 "Overexpression of CRF21 in HeLa cells induced the release of cytochrome c from mitochondria, with subsequent apoptosis"]
 - full_text_available: false (abstract cached).
 - Assessment: This is an experimental (IMP) annotation and is retained, but it is an
   overexpression/context-specific pro-apoptotic phenotype, not the core γ-glutamyl-cycle enzyme
@@ -61,7 +61,7 @@ Large-scale LC-MS/MS proteomics of human **urinary exosomes**; GGCT was one of 1
 detected. This is high-throughput mass-spec detection (HDA), typical of an abundant cytosolic
 enzyme captured in exosome preparations, not evidence of a functional extracellular/exosomal role.
 Marked as over-annotation (cytosol is the physiological location).
-- [PMID:19056867 "the analysis identified 1132 proteins unambiguously"]
+- [source: PMID:19056867 "the analysis identified 1132 proteins unambiguously"]
 - full_text_available: false (abstract cached).
 
 ## Cancer-associated antigen context
@@ -69,7 +69,7 @@ GGCT (C7orf24) has been studied as a cancer-associated / proliferation marker an
 core molecular function remains gamma-glutamylcyclotransferase activity in the γ-glutamyl cycle.
 Not annotated as core; noted for completeness (UniProt AltName reflects the CRF21 apoptosis name;
 the C7orf24 "cancer marker" framing is mentioned in PMID:18515354 intro).
-- [PMID:18515354 "The hypothetical protein C7orf24 has been implicated as a cancer marker with a potential role in cell proliferation"]
+- [source: PMID:18515354 "The hypothetical protein C7orf24 has been implicated as a cancer marker with a potential role in cell proliferation"]
 
 ## Core function summary
 - MF: gamma-glutamylcyclotransferase activity (GO:0003839) — verified current label via OLS.

@@ -10,31 +10,31 @@ Plus review of all cached publications in the gene folder.
 
 ## What BTC is
 - A member of the EGF family of growth factors, cloned from human MCF-7 as a 178-aa precursor
-  [PMID:8439318 "Betacellulin (BTC) is a novel growth factor purified from the conditioned media of mouse pancreatic beta tumor cells and has been found to be a new member of the epidermal growth factor (EGF) family."].
+  [source: PMID:8439318 "Betacellulin (BTC) is a novel growth factor purified from the conditioned media of mouse pancreatic beta tumor cells and has been found to be a new member of the epidermal growth factor (EGF) family."].
 - Made as a single-pass type I transmembrane precursor (proBTC, Cell membrane) whose extracellular
   EGF-like domain is released by proteolytic ectodomain shedding as the soluble mature growth factor
   (Betacellulin, chain 32-111 / EGF unit 62-111; Secreted, extracellular space)
-  [file:human/BTC/BTC-uniprot.txt "SUBCELLULAR LOCATION: [Betacellulin]: Secreted, extracellular space."]
-  [file:human/BTC/BTC-uniprot.txt "SUBCELLULAR LOCATION: [Probetacellulin]: Cell membrane; Single-pass"].
+  [source: file:human/BTC/BTC-uniprot.txt "SUBCELLULAR LOCATION: [Betacellulin]: Secreted, extracellular space."]
+  [source: file:human/BTC/BTC-uniprot.txt "SUBCELLULAR LOCATION: [Probetacellulin]: Cell membrane; Single-pass"].
 - Shedding of proBTC is mediated principally by ADAM10 (not ADAM17), both constitutively and on
   calcium influx, releasing soluble mature growth factor
-  [PMID:15507448 "overexpression of WT ADAM10 enhanced constitutive and activated shedding of pro-BTC, whereas overexpression of catalytically inactive ADAM10 reduced shedding"]
-  [PMID:15507448 "expressed as transmembrane precursors and undergo proteolytic ectodomain shedding to release a soluble mature growth factor"].
+  [source: PMID:15507448 "overexpression of WT ADAM10 enhanced constitutive and activated shedding of pro-BTC, whereas overexpression of catalytically inactive ADAM10 reduced shedding"]
+  [source: PMID:15507448 "expressed as transmembrane precursors and undergo proteolytic ectodomain shedding to release a soluble mature growth factor"].
   (The task brief names ADAM10 as the sheddase; this matches.)
 
 ## Receptor specificity: dual EGFR / ERBB4 ligand
 - BTC's primary receptor is EGFR; recombinant BTC and EGF compete for the same A431 binding sites
   with equivalent affinity (Kd ~0.5 nM on Balb/c 3T3), and BTC is an equipotent mitogen
-  [PMID:8144591 "These results suggest that the primary receptor for BTC is EGFR."]
-  [PMID:8144591 "BTC and EGF antagonized each other with similar dose dependence for binding to A431 cells, indicating that these factors bind the same receptor molecules with equivalent avidity."].
+  [source: PMID:8144591 "These results suggest that the primary receptor for BTC is EGFR."]
+  [source: PMID:8144591 "BTC and EGF antagonized each other with similar dose dependence for binding to A431 cells, indicating that these factors bind the same receptor molecules with equivalent avidity."].
 - BTC also directly activates ERBB4 (HER4): in Ba/F3 cells expressing single erbB receptors, BTC
   stimulated both EGFR and erbB-4 tyrosine phosphorylation, with a receptor-activation pattern
   distinct from EGF and neuregulin-beta
-  [PMID:8570211 "In the cell lines expressing a single erbB family receptor, betacellulin not only stimulated EGFR tyrosine phosphorylation, but it activated erbB-4 as well."]
-  [PMID:8570211 "These data identify a novel receptor for betacellulin"].
+  [source: PMID:8570211 "In the cell lines expressing a single erbB family receptor, betacellulin not only stimulated EGFR tyrosine phosphorylation, but it activated erbB-4 as well."]
+  [source: PMID:8570211 "These data identify a novel receptor for betacellulin"].
 - UniProt summarises the dual specificity
-  [file:human/BTC/BTC-uniprot.txt "Growth factor that binds to EGFR, ERBB4 and other EGF receptor family members."]
-  [file:human/BTC/BTC-uniprot.txt "Monomer. Interacts with EGFR and ERBB4."].
+  [source: file:human/BTC/BTC-uniprot.txt "Growth factor that binds to EGFR, ERBB4 and other EGF receptor family members."]
+  [source: file:human/BTC/BTC-uniprot.txt "Monomer. Interacts with EGFR and ERBB4."].
 - ERBB4 homodimer activation by BTC underlies the GO:0038138 (ERBB4-ERBB4 signaling) IDA annotation
   (original_reference_id PMID:9168114, the NRG2 cloning paper, in whose full text BTC was assayed as
   a comparator ErbB4 ligand; the abstract foregrounds NRG2 and does not name BTC, so these
@@ -43,14 +43,14 @@ Plus review of all cached publications in the gene folder.
 ## Functional roles
 - Potent mitogen; stimulates proliferation of fibroblasts, retinal pigment epithelial cells and
   vascular smooth muscle cells
-  [file:human/BTC/BTC-uniprot.txt "Potent mitogen for retinal pigment epithelial cells and vascular smooth muscle cells."].
+  [source: file:human/BTC/BTC-uniprot.txt "Potent mitogen for retinal pigment epithelial cells and vascular smooth muscle cells."].
 - In pancreatic development BTC, acting through EGFR, promotes beta-cell differentiation; the effect
   is lost in EGF-R(-/-) explants
-  [PMID:12399441 "beta-Cell development was augmented by BTC"]
-  [PMID:12399441 "The effect of BTC was abolished in the EGF-R (-/-) mice."]
-  [PMID:12399441 "BTC, acting through EGF-R/erbB-1, is important for the differentiation of beta-cells."].
+  [source: PMID:12399441 "beta-Cell development was augmented by BTC"]
+  [source: PMID:12399441 "The effect of BTC was abolished in the EGF-R (-/-) mice."]
+  [source: PMID:12399441 "BTC, acting through EGF-R/erbB-1, is important for the differentiation of beta-cells."].
   Predominantly expressed in pancreas and small intestine
-  [file:human/BTC/BTC-uniprot.txt "Predominantly expressed in pancreas and small intestine."].
+  [source: file:human/BTC/BTC-uniprot.txt "Predominantly expressed in pancreas and small intestine."].
 
 ## Annotation review decisions (LIGANDS_IN_SIGNALING decision 4)
 - **Core molecular functions (two):**

@@ -14,25 +14,21 @@ NADPH-dependent four-electron reduction of (3S)-HMG-CoA to (R)-mevalonate + CoA
 
 - Catalytic reaction (UniProt CATALYTIC ACTIVITY): "(R)-mevalonate + 2 NADP(+) + CoA
   = (3S)-3-hydroxy-3-methylglutaryl-CoA + 2 NADPH + 2 H(+)" (Rhea:RHEA:15989; EC=1.1.1.34).
-- [PMID:10698924 "3-hydroxy-3-methylglutaryl-CoA reductase (HMGR) catalyzes the formation of
-  mevalonate, the committed step in the biosynthesis of sterols and isoprenoids."]
-- [PMID:6995544 "3-Hydroxy-3-methylglutaryl Coenzyme A reductase, the enzyme that synthesizes
-  mevalonate, appears to be regulated through a multivalent feedback mechanism."] — rate/feedback.
-- [PMID:21357570 "Hydroxy-3-methyl-glutaryl-CoA reductase (HMGR) is the rate-controlling enzyme of
-  cholesterol synthesis"]
-- [PMID:36745799 "The encoded protein, HMG-CoA reductase, has a key role in the mevalonate pathway
-  and facilitates the rate-limiting step in cholesterol synthesis"] — plus LGMDR28 disease + rescue by mevalonolactone.
+- [source: PMID:10698924 "3-hydroxy-3-methylglutaryl-CoA reductase (HMGR) catalyzes the formation of mevalonate, the committed step in the biosynthesis of sterols and isoprenoids."]
+- [source: PMID:6995544 "3-Hydroxy-3-methylglutaryl Coenzyme A reductase, the enzyme that synthesizes mevalonate, appears to be regulated through a multivalent feedback mechanism."] — rate/feedback.
+- [source: PMID:21357570 "Hydroxy-3-methyl-glutaryl-CoA reductase (HMGR) is the rate-controlling enzyme of cholesterol synthesis"]
+- [source: PMID:36745799 "The encoded protein, HMG-CoA reductase, has a key role in the mevalonate pathway and facilitates the rate-limiting step in cholesterol synthesis"] — plus LGMDR28 disease + rescue by mevalonolactone.
 
 ## Structure / domains
 
 - Polytopic ER membrane protein (multi-pass); 888 aa. N-terminal membrane domain (8 TM helices,
   residues ~1-339) contains the sterol-sensing domain (SSD, 61-218) with the INSIG-binding motif
   (75-78). C-terminal cytosolic domain (~426-888) is catalytic.
-- [PMID:2991281 "the membrane-bound glycoprotein that regulates cholesterol synthesis"];
+- [source: PMID:2991281 "the membrane-bound glycoprotein that regulates cholesterol synthesis"];
   N-terminal domain "which is predicted to span the endoplasmic reticulum membrane seven times"
   and "mediates accelerated degradation of reductase in the presence of sterols."
 - Crystal structures of the catalytic portion (422-888): homotetramer/homodimer; active site with
-  CoA, NADP(+), and HMG bound. [PMID:10698924 "Catalytic portions of human HMGR form tight tetramers."]
+  CoA, NADP(+), and HMG bound. [source: PMID:10698924 "Catalytic portions of human HMGR form tight tetramers."]
   UniProt BINDING: CoA (565-571, 720-722, 865-866), NADP(+) (626-628, 653-661, 870-871).
 
 ## Regulation / degradation
@@ -53,8 +49,7 @@ NADPH-dependent four-electron reduction of (3S)-HMG-CoA to (R)-mevalonate + CoA
 
 ## Interactions
 
-- UBIAD1 [PMID:23169578 "interacts with HMGCR and SOAT1, enzymes catalyzing cholesterol synthesis
-  and" ... "using yeast two-hybrid screening and immunoprecipitation"] — reported IPI (protein binding).
+- UBIAD1 [source: PMID:23169578 "interacts with HMGCR and SOAT1, enzymes catalyzing cholesterol synthesis and"] [source: PMID:23169578 "using yeast two-hybrid screening and immunoprecipitation"] — reported IPI (protein binding).
 - High-throughput interactome (BioPlex) [PMID:33961781] — AP-MS network; the IPI to UBIAD1 (Q9Y5Z9)
   here is a bare protein-binding assignment.
 

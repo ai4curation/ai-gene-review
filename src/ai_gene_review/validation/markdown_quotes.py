@@ -48,10 +48,15 @@ def iter_markdown_quotes(text: str) -> Iterator[Tuple[int, str, str]]:
     [(2, 'PMID:1', 'exact words')]
     >>> list(iter_markdown_quotes('Write `[source: PMID:1 "words"]`.'))
     []
+
+    Code inside an excerpt is part of the quote:
+
+    >>> list(iter_markdown_quotes('[source: file:a/R.md "the motif reads `HGG`"]'))
+    [(1, 'file:a/R.md', 'the motif reads `HGG`')]
     """
     body = _without_code(text)
     for m in MARKER.finditer(body):
-        yield body.count("\n", 0, m.start()) + 1, m.group(1), m.group(2)
+        yield body.count("\n", 0, m.start()) + 1, m.group(1), text[m.start(2) : m.end(2)]
 
 
 def malformed_markers(text: str, old_form: bool = True) -> List[str]:

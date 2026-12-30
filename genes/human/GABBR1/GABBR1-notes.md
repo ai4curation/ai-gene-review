@@ -34,62 +34,37 @@ path, dropping only the `taxonName` include field and filling "Homo sapiens" for
   extracellular Venus-flytrap (VFT) ligand-binding domain, 7 TM helices (592-854),
   C-terminal coiled coil (869-925). Isoform 1a carries two N-terminal sushi domains
   (30-96, 98-159); isoform 1b lacks them. Isoform 1e (truncated) is the ectodomain only.
-- Orthosteric GABA/baclofen site is in the GBR1 VFT [PMID:24305054 "The agonists and
-  antagonists are anchored in the interdomain crevice of GBR1 by an overlapping set of
-  residues"]; [PMID:22660477 "GBR1 is responsible for ligand-binding and GBR2 is
-  responsible for G protein coupling"].
+- Orthosteric GABA/baclofen site is in the GBR1 VFT [source: PMID:24305054 "The agonists and antagonists are anchored in the interdomain crevice of GBR1 by an overlapping set of residues"]; [source: PMID:22660477 "GBR1 is responsible for ligand-binding and GBR2 is responsible for G protein coupling"].
 
 ## Obligate heterodimer with GABBR2
 
-- [PMID:9872316 "Upon expression with GABA(B)R2 in HEK293T cells, GABA(B)R1 is terminally
-  glycosylated and expressed at the cell surface"; "Co-expression of the two receptors
-  produces a fully functional GABA(B) receptor at the cell surface"].
-- [PMID:9872317 "co-expression of these receptors yields a robust coupling to activation
-  of Kir3 channels"; "GABA(B)R2 and GABA(B)R1a/b proteins immunoprecipitate and localize
-  together at dendritic spines"].
-- [PMID:9872315 "the combination of GABA(B)R1 and GABA(B)R2 confers robust stimulation of
-  channel activity"].
-- [PMID:10075644 "GABA mediated a functional response in cells coexpressing gb1a and gb2
-  but not in cells expressing either receptor individually"].
-- ER retention checkpoint: [PMID:10939334 "We found that expression of the GB1 subunit on
-  the cell surface is prevented through a C-terminal retention motif RXR(R)"].
-- [PMID:15617512 "while GBR1/GBR1 homodimers are retained in the endoplasmic reticulum and
-  endoplasmic reticulum-Golgi intermediate compartment, both GBR2/GBR2 homodimers and
-  GBR1/GBR2 heterodimers are present at the plasma membrane"].
-- Full-length cryo-EM: [PMID:32555460 "its functional entity comprises an obligate
-  heterodimer that is composed of the GB1 and GB2 subunits"].
+- [source: PMID:9872316 "Upon expression with GABA(B)R2 in HEK293T cells, GABA(B)R1 is terminally glycosylated and expressed at the cell surface"] [source: PMID:9872316 "Co-expression of the two receptors produces a fully functional GABA(B) receptor at the cell surface"].
+- [source: PMID:9872317 "co-expression of these receptors yields a robust coupling to activation of Kir3 channels"] [source: PMID:9872317 "GABA(B)R2 and GABA(B)R1a/b proteins immunoprecipitate and localize together at dendritic spines"].
+- [source: PMID:9872315 "the combination of GABA(B)R1 and GABA(B)R2 confers robust stimulation of channel activity"].
+- [source: PMID:10075644 "GABA mediated a functional response in cells coexpressing gb1a and gb2 but not in cells expressing either receptor individually"].
+- ER retention checkpoint: [source: PMID:10939334 "We found that expression of the GB1 subunit on the cell surface is prevented through a C-terminal retention motif RXR(R)"].
+- [source: PMID:15617512 "while GBR1/GBR1 homodimers are retained in the endoplasmic reticulum and endoplasmic reticulum-Golgi intermediate compartment, both GBR2/GBR2 homodimers and GBR1/GBR2 heterodimers are present at the plasma membrane"].
+- Full-length cryo-EM: [source: PMID:32555460 "its functional entity comprises an obligate heterodimer that is composed of the GB1 and GB2 subunits"].
 
 ## Effectors
 
-- [PMID:9844003 "Presynaptic GABABRs inhibit neurotransmitter release by down-regulating
-  high-voltage activated Ca2+ channels, whereas postsynaptic GABABRs decrease neuronal
-  excitability by activating a prominent inwardly rectifying K+ (Kir) conductance that
-  underlies the late inhibitory postsynaptic potentials"].
-- Adenylyl cyclase: [PMID:9069281 "The cloned receptors negatively couple to adenylyl
-  cyclase"].
+- [source: PMID:9844003 "Presynaptic GABABRs inhibit neurotransmitter release by down-regulating high-voltage activated Ca2+ channels, whereas postsynaptic GABABRs decrease neuronal excitability by activating a prominent inwardly rectifying K+ (Kir) conductance that underlies the late inhibitory postsynaptic potentials"].
+- Adenylyl cyclase: [source: PMID:9069281 "The cloned receptors negatively couple to adenylyl cyclase"].
 - The channel effects are mediated by released G-beta-gamma (Reactome R-HSA-1013012,
   R-HSA-1013013, R-HSA-1013020); GABBR1 is not itself a channel or channel regulator.
 
 ## In vivo requirement (mouse)
 
-- [PMID:11498050 "This demonstrates that GABA(B(1)) is an essential component of pre- and
-  postsynaptic GABA(B) receptors"; null mice "exhibit spontaneous seizures, hyperalgesia,
-  hyperlocomotor activity, and memory impairment"]. SynGO annotated mouse Gabbr1 from this
+- [source: PMID:11498050 "This demonstrates that GABA(B(1)) is an essential component of pre- and postsynaptic GABA(B) receptors"] [source: PMID:11498050 "exhibit spontaneous seizures, hyperalgesia, hyperlocomotor activity, and memory impairment"] (null mice). SynGO annotated mouse Gabbr1 from this
   paper (GPCR neurotransmitter receptor activity at GABAergic and Schaffer collateral-CA1
   synapses); human GABBR1 carries Ensembl projections of those rows, which are
   biologically sound.
 
 ## Isoforms 1a/1b, presynaptic targeting
 
-- [PMID:16701209 "At hippocampal CA3-to-CA1 synapses, GABAB1a assembles heteroreceptors
-  inhibiting glutamate release, while predominantly GABAB1b mediates postsynaptic
-  inhibition"]; autoreceptors use either isoform [PMID:16701209 "suggesting that both
-  GABAB1a and GABAB1b can efficiently participate in autoreceptor function"].
-- Sushi domains are axonal targeting signals [PMID:20107064 "the sushi domains are axonal
-  targeting signals that redirect GABA(B1a) protein from its default dendritic
-  localization to axons"].
-- Review: [PMID:22595784 "The principal subunits regulate the surface expression and the
-  axonal versus dendritic distribution of these receptors"].
+- [source: PMID:16701209 "At hippocampal CA3-to-CA1 synapses, GABAB1a assembles heteroreceptors inhibiting glutamate release, while predominantly GABAB1b mediates postsynaptic inhibition"]; autoreceptors use either isoform [source: PMID:16701209 "suggesting that both GABAB1a and GABAB1b can efficiently participate in autoreceptor function"].
+- Sushi domains are axonal targeting signals [source: PMID:20107064 "the sushi domains are axonal targeting signals that redirect GABA(B1a) protein from its default dendritic localization to axons"].
+- Review: [source: PMID:22595784 "The principal subunits regulate the surface expression and the axonal versus dendritic distribution of these receptors"].
 - Isoform 1e: secreted/membrane-associated ectodomain that binds GABBR2 but does not
   signal [PMID:10906333].
 
@@ -114,9 +89,7 @@ labelling is perisynaptic, and is not added.
 ## Disease
 
 - NEDLC (MIM:620502), autosomal dominant, de novo missense variants:
-  [PMID:36103875 "GABA fails to efficiently activate the variant receptors"; "p.Glu368Asp
-  is located near the orthosteric binding site and reduces GABA potency and efficacy at
-  the receptor"].
+  [source: PMID:36103875 "GABA fails to efficiently activate the variant receptors"] [source: PMID:36103875 "p.Glu368Asp is located near the orthosteric binding site and reduces GABA potency and efficacy at the receptor"].
 
 ## Reference defect
 

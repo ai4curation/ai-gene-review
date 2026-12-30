@@ -14,16 +14,16 @@ bifunctional enzyme** carrying two catalytic activities on one polypeptide:
 1. **17-alpha-hydroxylase (EC 1.14.14.19):** hydroxylates C21 steroids —
    pregnenolone -> 17alpha-hydroxypregnenolone, progesterone -> 17alpha-hydroxyprogesterone.
    These 17-OH intermediates are precursors of cortisol (adrenal glucocorticoid pathway).
-   [PMID:9452426 "P450c17 is the single enzyme that catalyzes both the 17alpha-hydroxylation of 21-carbon steroids and the 17,20-lyase activity that cleaves the C17-C20 bond to produce C19 sex steroids"]
+   [source: PMID:9452426 "P450c17 is the single enzyme that catalyzes both the 17alpha-hydroxylation of 21-carbon steroids and the 17,20-lyase activity that cleaves the C17-C20 bond to produce C19 sex steroids"]
 
 2. **17,20-lyase (EC 1.14.14.32):** cleaves the C17-C20 bond of the 17-OH intermediates ->
    DHEA (from 17OH-pregnenolone) and androstenedione (from 17OH-progesterone), the committed
    step toward androgens/estrogens.
-   [PMID:9452426 "the 17,20-lyase activity that cleaves the C17-C20 bond to produce C19 sex steroids"]
+   [source: PMID:9452426 "the 17,20-lyase activity that cleaves the C17-C20 bond to produce C19 sex steroids"]
 
 The lyase reaction is **cytochrome b5- and POR-dependent**: cytochrome b5 acts as an
 allosteric effector that raises the Vmax of the lyase (not the hydroxylase) reaction, without
-direct electron transfer. [PMID:9452426 "coexpression of human b5 with P450c17 also increases the Vmax of the 17,20-lyase reactions but not of the 17alpha-hydroxylase reactions"]
+direct electron transfer. [source: PMID:9452426 "coexpression of human b5 with P450c17 also increases the Vmax of the 17,20-lyase reactions but not of the 17alpha-hydroxylase reactions"]
 [file quote P05093 "The 17,20-lyase activity is stimulated by cytochrome b5, which acts as an allosteric effector increasing the Vmax of the lyase activity"]
 
 Mechanism: monooxygenase using molecular O2, one atom inserted into substrate, second reduced
@@ -43,7 +43,7 @@ consistent. UniProt SUBCELLULAR LOCATION cites PubMed:2808364.
 
 Combined 17alpha-hydroxylase/17,20-lyase deficiency = Adrenal hyperplasia 5 (AH5, MIM:202110),
 a form of congenital adrenal hyperplasia: hypertension + sexual-development defects.
-[PMID:24140098 "characterized by hypertension and sexual infantilism and caused by loss-of-function mutations in CYP17A1"]
+[source: PMID:24140098 "characterized by hypertension and sexual infantilism and caused by loss-of-function mutations in CYP17A1"]
 Isolated 17,20-lyase deficiency also occurs (46,XY DSD); true isolated lyase deficiency can
 also be caused by CYB5A mutation. [PMID:9326943; PMID:22170710]
 
@@ -106,7 +106,7 @@ review, and on the two catalytic `core_functions` entries.
 Seven missense variants (T131P, L209P, I296T, G303D, R340H, L361P, R449H) were expressed in
 HEK293T cells and assayed with [4-14C]-progesterone (hydroxylase) and
 [21-3H]-17alpha-hydroxypregnenolone (lyase).
-[DOI:10.20944/preprints202610.2735.v1 "Residual 17α-hydroxylase activity ranged from approximately 1% of wild type for L209P to approximately 50% for R340H, and residual 17,20-lyase activity exceeded hydroxylase activity for every variant"]
+[source: DOI:10.20944/preprints202610.2735.v1 "Residual 17α-hydroxylase activity ranged from approximately 1% of wild type for L209P to approximately 50% for R340H, and residual 17,20-lyase activity exceeded hydroxylase activity for every variant"]
 
 Single substitutions therefore perturb the two reactions to *different* degrees. This is
 independent support for treating oxidative C17-C20 cleavage as a molecular function distinct
@@ -124,7 +124,7 @@ is a statement about the enzyme's two catalytic steps, not about pathway flux.
 
 Second caveat, on the assay design itself: the two reactions were measured on different substrate
 classes, hydroxylase on Delta4 progesterone and lyase on Delta5 17alpha-hydroxypregnenolone
-[DOI:10.20944/preprints202610.2735.v1 "17α-hydroxylase and 17,20-lyase activities were measured with [4-14C]-progesterone and [21-3H]-17α-hydroxypregnenolone and normalized to immunoreactive CYP17A1 abundance"].
+[source: DOI:10.20944/preprints202610.2735.v1 "17α-hydroxylase and 17,20-lyase activities were measured with [4-14C]-progesterone and [21-3H]-17α-hydroxypregnenolone and normalized to immunoreactive CYP17A1 abundance"].
 Each residual is expressed as a percentage of wild type *within its own assay*, so the intrinsic
 rate difference between the two substrates is controlled for and the comparison largely survives.
 What it does not exclude is a variant that selectively impairs Delta4 substrate handling: such a
@@ -136,8 +136,8 @@ the preprint corroborates that case rather than carrying it.
 
 ### The defect is catalytic, not loss of enzyme
 
-[DOI:10.20944/preprints202610.2735.v1 "All seven variants retained substantial immunoreactive protein, but below wild type, and the set-level reduction was significant in all assays"]
-[DOI:10.20944/preprints202610.2735.v1 "The pathogenicity of these CYP17A1 variants reflects specific catalytic and regulatory defects in a largely intact protein rather than loss of steady-state enzyme"]
+[source: DOI:10.20944/preprints202610.2735.v1 "All seven variants retained substantial immunoreactive protein, but below wild type, and the set-level reduction was significant in all assays"]
+[source: DOI:10.20944/preprints202610.2735.v1 "The pathogenicity of these CYP17A1 variants reflects specific catalytic and regulatory defects in a largely intact protein rather than loss of steady-state enzyme"]
 
 Two further abstract-level results, recorded for completeness but not used to support any
 annotation here: none of the seven variants altered splicing by SpliceAI or AlphaGenome
@@ -170,14 +170,14 @@ residual lyase above residual hydroxylase for **all seven** variants, so R449H i
 from the other six on the data, and nothing here or elsewhere in the gene folder gives a reason to
 expect R449 in particular to lose cytochrome b5 stimulation selectively. The residues mapped to the
 P450c17 redox-partner interaction are K89, R347 and R358
-[PMID:11196445 "key residues involved in the interaction with redox partner proteins, including K89, R347, and R358"],
+[source: PMID:11196445 "key residues involved in the interaction with redox partner proteins, including K89, R347, and R358"],
 and none of the preprint's seven variants is at one of them; R340H is the nearest at seven residues
 from R347, which is proximity rather than identity.
 
 The direction a redox-partner-impairing lesion moves the two activities is the opposite of the
 preprint's pattern, and that is peer-reviewed primary data rather than inference
-[PMID:9326943 "the mutants retained 17 alpha-hydroxylase activity but had minimal 17,20-lyase activity"]
-[PMID:9326943 "electron transfer for the 17,20-lyase reaction is selectively lost or diverted to uncoupling reactions"].
+[source: PMID:9326943 "the mutants retained 17 alpha-hydroxylase activity but had minimal 17,20-lyase activity"]
+[source: PMID:9326943 "electron transfer for the 17,20-lyase reaction is selectively lost or diverted to uncoupling reactions"].
 
 So the question worth asking is about the uniform seven-variant ordering, not about R449H, and it is
 recorded that way in `suggested_questions`. Whether it can be answered at all depends on something

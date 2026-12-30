@@ -8,13 +8,13 @@ PANTHER family PTHR11848 (subfamily PTHR11848:SF135, "BONE MORPHOGENETIC PROTEIN
 
 - RecName Bone morphogenetic protein 7 (BMP-7); AltName Osteogenic protein 1 (OP-1);
   INN Eptotermin alfa. Marketed as Osigraft/Osteogenic Protein-1 for tibial non-union
-  [file:human/BMP7/BMP7-uniprot.txt "Available under the name Osigraft (Stryker)"].
+  [source: file:human/BMP7/BMP7-uniprot.txt "Available under the name Osigraft (Stryker)"].
 - 431-aa precursor: signal peptide 1-29, propeptide 30-292, mature chain 293-431
   (PRO_0000033877). Secreted. Homodimer, disulfide-linked (cystine-knot cytokine fold)
   [PMID:8570652]. Several mature N-termini (293/300/315/316) reported
-  [file:human/BMP7/BMP7-uniprot.txt "Several N-termini starting at positions 293, 300, 315 and 316 have been identified"].
+  [source: file:human/BMP7/BMP7-uniprot.txt "Several N-termini starting at positions 293, 300, 315 and 316 have been identified"].
 - First cloned as OP-1, the human homolog of a major component of bovine osteogenic
-  protein, a TGF-beta family member [PMID:2357959 "the third gene, termed OP-1 (osteogenic protein one), is new and was subsequently shown to encode the human homolog of a major component of bovine osteogenic protein"].
+  protein, a TGF-beta family member [source: PMID:2357959 "the third gene, termed OP-1 (osteogenic protein one), is new and was subsequently shown to encode the human homolog of a major component of bovine osteogenic protein"].
 
 ## Core molecular function (per project: GO:0005125 cytokine activity)
 
@@ -33,13 +33,13 @@ on GO:0005125 cytokine activity (as in TGFB1), and growth factor activity is ret
 co-equally supported MF (ACCEPT), not removed.
 
 - Receptor usage: type I ACVR1(ALK2)/BMPR1A, type II ACVR2A/BMPR2
-  [PMID:18436533 "osteoinductive BMP activities in hMSC are elicited through the type I receptors ACVR1A and BMPR1A and the type II receptors ACVR2A and BMPR2"];
+  [source: PMID:18436533 "osteoinductive BMP activities in hMSC are elicited through the type I receptors ACVR1A and BMPR1A and the type II receptors ACVR2A and BMPR2"];
   for BMP-6/7, ACVR1A is the preferred type I and ACVR2A the more critical type II
-  [PMID:18436533 "ACVR1A was the preferred type I receptor for BMP-6/7"].
+  [source: PMID:18436533 "ACVR1A was the preferred type I receptor for BMP-6/7"].
 - Chemotropic (non-canonical, PI3K) signaling in growth-cone collapse and monocyte
   chemotaxis uses type II subunits ActRIIA and BMPR2 selectively; a single ActRIIA
   residue (K76) is needed for PI3K but not SMAD output
-  [PMID:31208997 "specific type II BMP receptor subunits, ActRIIA and BMPR2, are required for BMP7-induced growth cone collapse in developing spinal neurons and for chemotaxis of monocytes"].
+  [source: PMID:31208997 "specific type II BMP receptor subunits, ActRIIA and BMPR2, are required for BMP7-induced growth cone collapse in developing spinal neurons and for chemotaxis of monocytes"].
 
 ## Receptor-binding MF rows (decision 4 vs co-receptor carve-out)
 
@@ -51,8 +51,8 @@ co-equally supported MF (ACCEPT), not removed.
   betaglycan)** — this row's own evidence is binding to betaglycan, the NON-signaling type
   III co-receptor. Betaglycan/TGFBR3 has no kinase/signaling domain and presents ligand to
   the signaling receptors
-  [PMID:18184661 "TbetaRIII directly and specifically binds to multiple members of the BMP subfamily, including BMP-2, BMP-4, BMP-7, and GDF-5"; "TbetaRIII also enhances ligand binding to the BMP type I receptors"]
-  [file:human/TGFBR3/TGFBR3-uniprot.txt "Interacts with TGFB1, BMP2, BMP5, BMP7 or GDF5 and inhibin A via the ligand binding domains"].
+  [source: PMID:18184661 "TbetaRIII directly and specifically binds to multiple members of the BMP subfamily, including BMP-2, BMP-4, BMP-7, and GDF-5"] [source: PMID:18184661 "TbetaRIII also enhances ligand binding to the BMP type I receptors"]
+  [source: file:human/TGFBR3/TGFBR3-uniprot.txt "Interacts with TGFB1, BMP2, BMP5, BMP7 or GDF5 and inhibin A via the ligand binding domains"].
   This is the proposed carve-out (new axis beside decision 4, keying on the partner being a
   non-signaling co-receptor), exactly as TGFB1's GO:0034714 rows: KEEP_AS_NON_CORE, term
   kept.

@@ -55,15 +55,15 @@ QuickGO with a working-endpoint control, not read off the file name.
   protein is detected (nine phosphosites and one acetylation site from MS studies) — so the honest
   statement is "no UniProt-curated FUNCTION summary", not "no experimental data".
 - `SUBUNIT` names the complex and, importantly, its paralogue slot:
-  [file:human/AFF1/AFF1-uniprot.txt "composed of EAF1, EAF2, CDK9, MLLT3/AF9, AFF (AFF1 or AFF4), the P-TEFb"]
+  [source: file:human/AFF1/AFF1-uniprot.txt "composed of EAF1, EAF2, CDK9, MLLT3/AF9, AFF (AFF1 or AFF4), the P-TEFb"]
   — "AFF1 **or** AFF4", i.e. UniProt models the two paralogues as alternative occupants of one slot.
 - `SUBCELLULAR LOCATION` is a curator inference, not an experimental call:
-  [file:human/AFF1/AFF1-uniprot.txt "CC   -!- SUBCELLULAR LOCATION: Nucleus {ECO:0000305}."]
+  [source: file:human/AFF1/AFF1-uniprot.txt "SUBCELLULAR LOCATION: Nucleus {ECO:0000305}."]
   The experimental nuclear evidence arrives only with the 2026 IDA row.
 - The reference table records what each cited paper contributed, and two of those `RP` lines carry
   the whole weight of two GOA rows:
-  [file:human/AFF1/AFF1-uniprot.txt "RP   IDENTIFICATION IN THE SEC COMPLEX."] for `PMID:22195968`, and
-  [file:human/AFF1/AFF1-uniprot.txt "RP   STRUCTURE BY NMR OF 738-779 IN COMPLEX WITH MLLT3."] for `PMID:23260655`.
+  [source: file:human/AFF1/AFF1-uniprot.txt "IDENTIFICATION IN THE SEC COMPLEX."] for `PMID:22195968`, and
+  [source: file:human/AFF1/AFF1-uniprot.txt "STRUCTURE BY NMR OF 738-779 IN COMPLEX WITH MLLT3."] for `PMID:23260655`.
 - Domain content is `IPR007797` (AF4/FMR2), `IPR043640` (AF4/FMR2 C-terminal homology domain) and
   `IPR043639` (AF4_int); the FT table is otherwise **four `Disordered` regions covering 901 of 1210
   residues (74.5%)** — computed from the feature table by the analysis script, after a first draft
@@ -75,15 +75,15 @@ QuickGO with a working-endpoint control, not read off the file name.
 `PMID:23260655` is titled for **AF9**, and it contains the only quantitative binding measurement on
 AFF1. What was assayed matters: not full-length AFF1 but a 14-residue AFF1 peptide —
 
-[PMID:23260655 "we titrated a peptide derived from the AF9 interaction motif of AF4 (residues 761 to 774) into the AF9 AHD"]
+[source: PMID:23260655 "we titrated a peptide derived from the AF9 interaction motif of AF4 (residues 761 to 774) into the AF9 AHD"]
 
 and the affinity is extraordinary:
 
-[PMID:23260655 "The affinity for AF4 is extremely high (KD = 0.17 ± 0.05 nM)"]
+[source: PMID:23260655 "The affinity for AF4 is extremely high (KD = 0.17 ± 0.05 nM)"]
 
 with AFF1's residues becoming ordered only on binding:
 
-[PMID:23260655 "1H-15N heteronuclear NOE experiments show that AF4 residues 761-775 are ordered in the complex whereas the remainder is flexible"]
+[source: PMID:23260655 "1H-15N heteronuclear NOE experiments show that AF4 residues 761-775 are ordered in the complex whereas the remainder is flexible"]
 
 This is a *coupled folding-and-binding* motif, so a 14-mer is the biologically meaningful unit rather
 than a truncation artefact — unlike the ADNP-style hazard where a synthetic peptide stands in for a
@@ -100,19 +100,19 @@ rests on it, and none should.
 
 - `PMID:20159561` is titled for **AFF4** and supplies AFF1's `GO:0032783` IDA. The row is sound: the
   basis is a Flag-AFF4 / Flag-ELL1-2-3 purification that recovers endogenous AFF1 —
-  [PMID:20159561 "Furthermore, the ELL and AFF4-containing complexes also consist of additional MLL partners, AFF1, ENL, and AF9"]
+  [source: PMID:20159561 "Furthermore, the ELL and AFF4-containing complexes also consist of additional MLL partners, AFF1, ENL, and AF9"]
   — not one of the paper's MLL-AFF1 fusion constructs.
 - The same paper is the strongest available **refutation** of a claim the affinage narrative asserts
-  for AFF1: [PMID:20159561 "we find that Dot1 is not associated with AFF1, AFF4 or the ELL complexes indicating that ENL is part of at least two distinct complexes"].
+  for AFF1: [source: PMID:20159561 "we find that Dot1 is not associated with AFF1, AFF4 or the ELL complexes indicating that ENL is part of at least two distinct complexes"].
   affinage states that AFF1 "recruits the H3K79 methyltransferase DOT1L", citing `PMID:17135274`,
   `PMID:18977325` and `PMID:21030982`. `PMID:17135274` is explicitly mouse —
-  [PMID:17135274 "We demonstrate that mouse Af4 functions as a positive regulator of Pol II transcription elongation factor b (P-TEFb) kinase"]
+  [source: PMID:17135274 "We demonstrate that mouse Af4 functions as a positive regulator of Pol II transcription elongation factor b (P-TEFb) kinase"]
   — its DOT1L half rests on the ENL co-immunoprecipitate that `PMID:20159561` says was
   misinterpreted, and it carries an **unflagged 2023 erratum** (`PMID:37777189`). No DOT1L or
   H3K79-methylation term appears anywhere in AFF1's GOA, so PAINT and UniProt have both been correct
   to withhold one. Nothing in this review asserts it.
 - `PMID:20159561` also records a functional asymmetry between the paralogues:
-  [PMID:20159561 "We observed that the reduction of the AFF4 homologue AFF1 does not alter ELL1 and P-TEFb stability in these cells"].
+  [source: PMID:20159561 "We observed that the reduction of the AFF4 homologue AFF1 does not alter ELL1 and P-TEFb stability in these cells"].
 
 ## AFF1 vs AFF4: they are not interchangeable, and one paper measures the difference
 
@@ -121,15 +121,15 @@ differentiation of human MSCs" — a title the affinage record does not reflect,
 AFF1/DKK1 half. In human mesenchymal stromal cells:
 
 - loss of AFF1 **increases** osteogenesis
-  [PMID:28955517 "siRNA-mediated depletion of AFF1 led to more intense staining of alkaline phosphatase (ALP), an early marker of osteoblastic differentiation"];
+  [source: PMID:28955517 "siRNA-mediated depletion of AFF1 led to more intense staining of alkaline phosphatase (ALP), an early marker of osteoblastic differentiation"];
 - gain of AFF1 **decreases** it
-  [PMID:28955517 "We found that overexpression of AFF1 decreased the ALP activity and mineralization of MSCs"];
+  [source: PMID:28955517 "We found that overexpression of AFF1 decreased the ALP activity and mineralization of MSCs"];
 - AFF1 occupies the DKK1 promoter
-  [PMID:28955517 "we performed an anti-AFF1 ChIP assay, which demonstrated that AFF1 bound to the promoter region of DKK1"];
+  [source: PMID:28955517 "we performed an anti-AFF1 ChIP assay, which demonstrated that AFF1 bound to the promoter region of DKK1"];
 - and DKK1 is the operative intermediate
-  [PMID:28955517 "Depletion of DKK1 significantly abolished the inhibition of ALP activity triggered by AFF1 overexpression"];
+  [source: PMID:28955517 "Depletion of DKK1 significantly abolished the inhibition of ALP activity triggered by AFF1 overexpression"];
 - while AFF4 does the **opposite**
-  [PMID:28955517 "depletion of AFF4 significantly reduced the alkaline phosphatase (ALP) activity and extracellular matrix mineralization, indicating that it had an opposite effect on osteogenic differentiation compared with AFF1"].
+  [source: PMID:28955517 "depletion of AFF4 significantly reduced the alkaline phosphatase (ALP) activity and extracellular matrix mineralization, indicating that it had an opposite effect on osteogenic differentiation compared with AFF1"].
 
 Both directions were tested, so this is requirement *and* sufficiency, plus an in-vivo ectopic
 bone-formation arm. This is the best-characterised gene-specific human function AFF1 has, and GOA
@@ -146,7 +146,7 @@ Two caveats recorded rather than smoothed over:
    unambiguous sentences.
 
 The paper's discussion also states the mutual-exclusivity model:
-[PMID:28955517 "Although AFF1 and AFF4 are components of SECs, they may be independently localized and are not found together in a single SEC."]
+[source: PMID:28955517 "Although AFF1 and AFF4 are components of SECs, they may be independently localized and are not found together in a single SEC."]
 That is **contested by measurement**: IntAct records an AFF1–AFF4 physical association across 8
 records and 2 distinct PMIDs (`20153263`, `21729782`) at MI 0.6, and `PMID:20159561`'s AFF4
 purification recovers AFF1. Filed as a knowledge gap, not resolved.
@@ -156,11 +156,11 @@ purification recovers AFF1. Filed as a knowledge gap, not resolved.
 `PMID:41062835` (Nat Chem Biol 2026) supplies 7 of the 20 GOA rows. The cache is
 `full_text_available: false`, so nothing here characterises its figures. The abstract supports:
 
-[PMID:41062835 "Upon DNA damage, PARP1 binds to and PARylates AFF1 in a region targeted by the E3 ligase Siah1, preventing AFF1 ubiquitination and promoting its stability. This stabilization supports efficient transcriptional recovery after DNA damage."]
+[source: PMID:41062835 "Upon DNA damage, PARP1 binds to and PARylates AFF1 in a region targeted by the E3 ligase Siah1, preventing AFF1 ubiquitination and promoting its stability. This stabilization supports efficient transcriptional recovery after DNA damage."]
 
 and
 
-[PMID:41062835 "AFF1 depletion impairs DNA repair and survival"].
+[source: PMID:41062835 "AFF1 depletion impairs DNA repair and survival"].
 
 The **reference-projection test** on this PMID (fully paginated, entities as a distinct id set)
 returns **8 annotations over 2 entities**: six terms on AFF1 alone, and `GO:0090734 site of DNA
@@ -172,23 +172,23 @@ depletion was performed.
 The same PARP1/Siah1 axis is corroborated independently and from the opposite direction by
 `PMID:31611376`, which has full text:
 
-[PMID:31611376 "we show that site-specific acetylation of super elongation complex (SEC) subunit AFF1 by p300 reduces its interaction with other SEC components and impairs P-TEFb-mediated C-terminal domain phosphorylation of RNA polymerase II both in vitro and in vivo"]
+[source: PMID:31611376 "we show that site-specific acetylation of super elongation complex (SEC) subunit AFF1 by p300 reduces its interaction with other SEC components and impairs P-TEFb-mediated C-terminal domain phosphorylation of RNA polymerase II both in vitro and in vivo"]
 
-[PMID:31611376 "Reexpression of wild-type AFF1, but not an acetylation mimic mutant, restores SEC component recruitment and target gene expression in AFF1 knockdown cells."]
+[source: PMID:31611376 "Reexpression of wild-type AFF1, but not an acetylation mimic mutant, restores SEC component recruitment and target gene expression in AFF1 knockdown cells."]
 
 That last experiment is the cleanest demonstration that the *bridging* is AFF1's own activity: a
 point change in AFF1 alone dissolves SEC and costs Pol II CTD phosphorylation. It is why this review
 places `GO:0030674 protein-macromolecule adaptor activity` in `molecular_function` and the
 elongation-factor and coregulator terms in `contributes_to_molecular_function`. The same paper states
 the paralogue slot the same way UniProt does:
-[PMID:31611376 "Human SEC was described as a megadalton complex containing elongation factors P-TEFb (a heterodimer of CyclinT1 and CDK9) and ELL in association with AFF1 or AFF4, AF9 or ENL, and EAF1/2"].
+[source: PMID:31611376 "Human SEC was described as a megadalton complex containing elongation factors P-TEFb (a heterodimer of CyclinT1 and CDK9) and ELL in association with AFF1 or AFF4, AF9 or ENL, and EAF1/2"].
 
 Together the two papers describe one process — transcription shutdown then restart around DNA damage
 — that GO cannot name; see the ontology gap below.
 
 ## AFF1 is a constitutive P-TEFb partner
 
-[PMID:24367103 "we show that the AF4/FMR2 family member 1 (AFF1) is bound to CDK9-CycT and is present in all major P-TEFb complexes and that the tripartite CDK9-CycT-AFF1 complex is transferred as a single unit within the P-TEFb network"]
+[source: PMID:24367103 "we show that the AF4/FMR2 family member 1 (AFF1) is bound to CDK9-CycT and is present in all major P-TEFb complexes and that the tripartite CDK9-CycT-AFF1 complex is transferred as a single unit within the P-TEFb network"]
 
 (abstract only; nothing below is asserted about its figures). IntAct agrees and quantifies it: CDK9
 (`P50750`) is AFF1's best-supported partner anywhere — **16 records over 7 distinct PMIDs and 5
@@ -281,7 +281,7 @@ specific term reached the gene by phylogenetic inference from a fly protein anno
 experiment that annotated the human protein.
 
 UniProt's own reference table for that paper reads
-[file:human/AFF1/AFF1-uniprot.txt "RP   IDENTIFICATION IN THE SEC COMPLEX."], i.e. the curator's
+[source: file:human/AFF1/AFF1-uniprot.txt "IDENTIFICATION IN THE SEC COMPLEX."], i.e. the curator's
 reading was SEC-specific. Hence `MODIFY GO:0008023 → GO:0032783`, and a `suggested_question` naming
 **all eleven affected human gene products once** rather than repeating it per gene.
 
@@ -291,7 +291,7 @@ The node asserts, of the same 79 gene products, both `GO:0032783` — a term who
 explicitly *"increases the overall rate of RNA polymerase II transcription elongation"* — and
 `GO:0006354 DNA-templated transcription elongation`, which is polymerase-agnostic. Those two cannot
 both be maximally precise. Every characterised SEC substrate is Pol II:
-[PMID:22547686 "The SEC family members demonstrate high levels of polymerase II (Pol II) C-terminal domain kinase activity"],
+[source: PMID:22547686 "The SEC family members demonstrate high levels of polymerase II (Pol II) C-terminal domain kinase activity"],
 and the p300 paper measures CTD phosphorylation of Pol II specifically. AFF1 already holds the
 Pol II-specific regulatory term `GO:0032968` by IMP. `GO:0006368 transcription elongation by RNA
 polymerase II` was verified to be an `is_a`/`part_of` descendant of `GO:0006354` before proposing it,
@@ -403,13 +403,13 @@ Four provider defects beyond recall:
    mutation in the highly conserved region of mouse Af4 **causes** autosomal dominant cerebellar
    ataxia". The paper is titled "A mutation in Af4 is **predicted** to cause cerebellar ataxia and
    cataracts in the robotic mouse" and says
-   [PMID:12629167 "We demonstrate that Af4 is specifically expressed in Purkinje cells, and we hypothesize that the expression of mutant Af4 leads to neurodegeneration."].
+   [source: PMID:12629167 "We demonstrate that Af4 is specifically expressed in Purkinje cells, and we hypothesize that the expression of mutant Af4 leads to neurodegeneration."].
    The provider's sentence upgraded a stated hypothesis into a causal claim. Caught because the
    builder verifies every quote before writing and refused the paraphrase — which is the whole point
    of making the check a precondition rather than a review step.
 4. **A complex-level result attributed to the single gene.** affinage's row for `PMID:20007461` reads
    "Af4 directly regulates transcription of the Igf-1 gene". The paper attributes it one level up:
-   [PMID:20007461 "Chromatin immunoprecipitation confirmed that Igf-1 is a direct and the first validated target of the AF4 transcriptional regulatory complex"].
+   [source: PMID:20007461 "Chromatin immunoprecipitation confirmed that Igf-1 is a direct and the first validated target of the AF4 transcriptional regulatory complex"].
    Same class of error as the one this gene is most exposed to, arriving from the provider rather
    than from GOA.
 

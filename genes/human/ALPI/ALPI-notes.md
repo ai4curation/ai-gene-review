@@ -19,9 +19,7 @@ Mendelian disease mechanism that is a striking gap.
 
 Parlato et al. 2018 (PMID:29567797, EMBO Mol Med, full text cached) is not cited anywhere
 in ALPI's GOA. It reports biallelic loss-of-function ALPI variants in two unrelated
-patients as a Mendelian cause of IBD [PMID:29567797, "Herein, we report the first
-identification of biallelic-inherited mutations in ALPI as a Mendelian cause of
-inflammatory bowel disease in two unrelated patients."] and works out the mechanism
+patients as a Mendelian cause of IBD [source: PMID:29567797 "Herein, we report the first identification of biallelic-inherited mutations in ALPI as a Mendelian cause of inflammatory bowel disease in two unrelated patients."] and works out the mechanism
 [same, "ALPI encodes for intestinal phosphatase alkaline, a brush border metalloenzyme
 that hydrolyses phosphate from the lipid A moiety of lipopolysaccharides and thereby
 drastically reduces Toll-like receptor 4 agonist activity."].
@@ -42,9 +40,7 @@ undetectable in the deficient patient. Four of the five NEW annotations rest on 
 - `GO:0031526 brush border membrane` (TAS). Deliberately TAS, not IDA: the paper states
   the localisation as established background rather than demonstrating it with a new
   experiment.
-- `GO:0009897 external side of plasma membrane` (IDA) [PMID:29567797, "As expected, given
-  the lack of a GPI anchoring site at the CT domain, the Q439X truncated protein was
-  undetectable at the cell surface by flow cytometry (Fig 3B)."]
+- `GO:0009897 external side of plasma membrane` (IDA) [source: PMID:29567797 "As expected, given the lack of a GPI anchoring site at the CT domain, the Q439X truncated protein was undetectable at the cell surface by flow cytometry (Fig 3B)."]
 - `GO:0042803 protein homodimerization activity` (IMP) [same, "Active ALPI consists of two
   identically processed subunits (each lacking the first 19 and last 24 aa) bound to the
   cell surface via a post-translationally added GPI anchor (Fig 2D)."]
@@ -59,9 +55,7 @@ undetectable in the deficient patient. Four of the five NEW annotations rest on 
   over-annotated. This is a directed IP/MS experiment in Caco-2 cells, a physiologically
   appropriate human cell type, and it is the one protein-interaction row for this gene
   worth keeping. Non-core because ALPI is the *target*: the cathepsin C propeptide
-  accelerates ALPI degradation [PMID:18307834, "Pulse-chase analysis confirmed that the
-  reduction in IAP activity was due to an increase in IAP degradation, but not a decrease
-  in IAP expression."]. The biology belongs on cathepsin C, not here.
+  accelerates ALPI degradation [source: PMID:18307834 "Pulse-chase analysis confirmed that the reduction in IAP activity was due to an increase in IAP degradation, but not a decrease in IAP expression."]. The biology belongs on cathepsin C, not here.
 - **The two `GO:0005515 protein binding` rows** → MARK_AS_OVER_ANNOTATED. Both are binary
   Y2H interactome maps (PMID:25416956 = Rolland/Vidal HI-II-14; PMID:31515488 =
   Fragoza/Yu variant screen). Partners are KRTAP10-8, KRTAP10-9 and NOTCH2NLA. KRTAPs are
@@ -71,9 +65,7 @@ undetectable in the deficient patient. Four of the five NEW annotations rest on 
 - **`GO:0005576 extracellular region` (TAS)** → ACCEPT, unusually. For the other three
   isozymes the released soluble pool is a by-product; for ALPI it is the main site of
   action, since the enzyme is shed into the lumen and faecal ALPI activity is the clinical
-  assay [PMID:29567797, "ALPI is produced in the intestinal brush border and released in an
-  active form into the intestinal lumen where it can dephosphorylate microbiota-derived LPS
-  and thereby considerably reduces its TLR4 agonist activity."].
+  assay [source: PMID:29567797 "ALPI is produced in the intestinal brush border and released in an active form into the intestinal lumen where it can dephosphorylate microbiota-derived LPS and thereby considerably reduces its TLR4 agonist activity."].
 - **`GO:0016791 phosphatase activity`** (InterPro2GO) → MODIFY to GO:0004035, same as in
   all four reviews.
 - Zinc and magnesium ISS rows → ACCEPT. The metal ligands are the most conserved positions
@@ -84,8 +76,6 @@ undetectable in the deficient patient. Four of the five NEW annotations rest on 
 
 Worth recording because it constrains how much can be transferred between these genes: the
 deep research reports that upregulated TNAP in ALPI-deficient intestine did not restore
-luminal function [file:human/ALPI/ALPI-deep-research-falcon.md, "Upregulation of TNAP in
-ALPI-deficient intestine did not restore luminal ALPI function, supporting functional
-non-equivalence in this compartment."]. Two GPI-anchored alkaline phosphatases with the
+luminal function [source: file:human/ALPI/ALPI-deep-research-falcon.md "Upregulation of TNAP in ALPI-deficient intestine did not restore luminal ALPI function, supporting functional non-equivalence in this compartment."]. Two GPI-anchored alkaline phosphatases with the
 same catalytic machinery are not interchangeable in the same compartment, which is a
 caution against family-level BP transfer in either direction.

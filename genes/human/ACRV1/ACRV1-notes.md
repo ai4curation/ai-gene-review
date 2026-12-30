@@ -8,7 +8,7 @@ Working journal for the PAINT + affinage review of human ACRV1 / P26436 / ASPX_H
 gene on chromosome 11. Named SP-10 from the MHS-10 monoclonal antibody that defined it;
 `ACRV1` ("acrosomal vesicle protein 1") is the HGNC symbol. It was designated a primary vaccine
 candidate
-[PMID:2310816 "by a World Health Organization Taskforce on Contraceptive Vaccines"], which is why so
+[source: PMID:2310816 "by a World Health Organization Taskforce on Contraceptive Vaccines"], which is why so
 much of the literature is immunolocalisation rather than biochemistry.
 
 UniProt `PE 1: Evidence at protein level` — the protein is directly sequenced
@@ -22,20 +22,20 @@ evidence. What it lacks is *biochemical* evidence.
   outer face of the inner acrosomal membrane; after an ionophore-induced acrosome
   reaction it stays on the sperm head with the inner acrosomal membrane and equatorial
   segment
-  [PMID:2310816 "Light and electron microscopic immunocytochemistry localized SP-10 throughout the acrosome, and electron microscopic evidence demonstrated a bilaminar array in association with the inner aspect of the outer acrosomal membrane and the outer aspect of the inner acrosomal membrane."].
+  [source: PMID:2310816 "Light and electron microscopic immunocytochemistry localized SP-10 throughout the acrosome, and electron microscopic evidence demonstrated a bilaminar array in association with the inner aspect of the outer acrosomal membrane and the outer aspect of the inner acrosomal membrane."].
 - It is *not* on the surface of acrosome-intact sperm
-  [PMID:2310816 "Immunofluorescence showed that SP-10 was not associated with the surface of acrosome-intact, ejaculated sperm."] —
+  [source: PMID:2310816 "Immunofluorescence showed that SP-10 was not associated with the surface of acrosome-intact, ejaculated sperm."] —
   i.e. it is a lumenal/matrix protein of an intact secretory organelle, and only becomes
   exposed after the acrosome reaction.
 - Phase partitioning shows it is *peripheral*, not integral: both the Triton X-114-released
   and TX-114-resistant pools are hydrophilic, and the resistant pool comes off with a
   chaotrope (150 mM NaSCN) or pH extremes but not with repeated detergent or 1.5 M NaCl
-  [PMID:1591355 "Phase partitioning of TX-114-released and TX-114-resistant SP-10 pools showed that both were hydrophilic, indicating that these pools consist of proteins that are peripherally associated with, rather than integral to, the acrosomal membranes."].
+  [source: PMID:1591355 "Phase partitioning of TX-114-released and TX-114-resistant SP-10 pools showed that both were hydrophilic, indicating that these pools consist of proteins that are peripherally associated with, rather than integral to, the acrosomal membranes."].
 - EM immunogold on epididymal/ejaculated/capacitated sperm concentrates label in the
   principal segment and posterior bulb of the equatorial segment; after a follicular
   fluid-induced acrosome reaction it is on the inner acrosomal membrane of the equatorial
   segment and on hybrid vesicles
-  [PMID:7888499 "After a follicular fluid-induced acrosome reaction, SP-10 was detected on the inner acrosomal membrane in the equatorial segment and was associated with hybrid vesicles."].
+  [source: PMID:7888499 "After a follicular fluid-induced acrosome reaction, SP-10 was detected on the inner acrosomal membrane in the equatorial segment and was associated with hybrid vesicles."].
 
 So `GO:0001669 acrosomal vesicle` is right, and `GO:0043159 acrosomal matrix` /
 `GO:0002079 inner acrosomal membrane` are the finer terms the evidence actually supports.
@@ -48,15 +48,15 @@ Two independent sources of size heterogeneity, and the literature separates them
 - *Proteolysis.* Eight purified SP-10 peptides were Edman-sequenced; their amino termini
   map along the deduced sequence and imply endoproteases cutting after Arg (trypsin-like,
   possibly acrosin) plus after Ser, Pro, Gly and Glu
-  [PMID:1637938 "endoproteases that act at five different peptide bonds are predicted to cleave SP-10: these hydrolyze following arginine (a trypsin-like protease, possibly acrosin), and following serine, proline, glycine, and glutamic acid (previously undescribed intra-acrosomal protease specificities)."].
+  [source: PMID:1637938 "endoproteases that act at five different peptide bonds are predicted to cleave SP-10: these hydrolyze following arginine (a trypsin-like protease, possibly acrosin), and following serine, proline, glycine, and glutamic acid (previously undescribed intra-acrosomal protease specificities)."].
   A ~45 kDa full-length precursor is present in testis but absent from epididymal and
   ejaculated sperm; the 25–18 kDa species first appear in caput epididymal sperm and
   nothing further happens during epididymal transit, ejaculation or capacitation
-  [PMID:7888499 "no additional SP-10 bands were detected in extracts of cauda epididymal, ejaculated, or capacitated sperm, suggesting that no further processing of the 32-18-kDa SP-10 peptides occurred during epididymal transit, ejaculation, and capacitation."].
+  [source: PMID:7888499 "no additional SP-10 bands were detected in extracts of cauda epididymal, ejaculated, or capacitated sperm, suggesting that no further processing of the 32-18-kDa SP-10 peptides occurred during epididymal transit, ejaculation, and capacitation."].
 - *Alternative splicing.* Eleven authentic spliced mRNAs encoding 81–265 aa, all from
   one or two in-frame deletions in exons 2 and/or 3, with the four largest accounting for
   >99% of testis message and isoform 1 alone for 53–72%
-  [PMID:7619499 "the longest SP-10 mRNA, SP10-1, which encoded a 265 amino acid protein, was consistently the most abundant, comprising 53-72% of the total SP-10 message."].
+  [source: PMID:7619499 "the longest SP-10 mRNA, SP10-1, which encoded a 265 amino acid protein, was consistently the most abundant, comprising 53-72% of the total SP-10 message."].
 
 Consequence for curation, computed in `ACRV1-bioinformatics/`: mapping every UniProt
 `VAR_SEQ` deletion onto the folded domain shows all nine isoforms with measurable
@@ -74,14 +74,14 @@ The only functional experiments are antibody blocking.
 - A mAb against human SP-10 residues 135–149 inhibited sperm–oolemma binding in the
   zona-free hamster egg penetration test but did *not* inhibit sperm–zona binding in the
   hemizona assay, and the oolemmal ligand is not a beta-1 integrin
-  [PMID:10775167 "Monoclonal Ab pep-SP10 inhibited sperm-oolemma binding in the zona-free hamster egg penetration test, but it did not inhibit sperm-zona binding in the hemizona assay."],
-  [PMID:10775167 "human SP-10, expressed on the equatorial region of acrosome-reacted sperm, indeed mediates sperm-oolemma binding in a beta(1) integrin-independent manner, but not sperm-zona binding"].
+  [source: PMID:10775167 "Monoclonal Ab pep-SP10 inhibited sperm-oolemma binding in the zona-free hamster egg penetration test, but it did not inhibit sperm-zona binding in the hemizona assay."],
+  [source: PMID:10775167 "human SP-10, expressed on the equatorial region of acrosome-reacted sperm, indeed mediates sperm-oolemma binding in a beta(1) integrin-independent manner, but not sperm-zona binding"].
   The paper is candid that this was the first functional handle
-  [PMID:10775167 "While the molecular characterization of the SP-10 protein has been clarified, little is yet known of its functional role in fertilization."].
+  [source: PMID:10775167 "While the molecular characterization of the SP-10 protein has been clarified, little is yet known of its functional role in fertilization."].
 - In bovine IVF, mono- and polyclonal anti-human-SP-10 reduced fertilisation rates, acting
   on sperm–zona *secondary* binding and on the ability of capacitated sperm to complete
   the acrosome reaction
-  [PMID:8882296 "SP-10 antibodies exerted their anti-fertilization effect by reducing sperm-zona secondary binding."].
+  [source: PMID:8882296 "SP-10 antibodies exerted their anti-fertilization effect by reducing sperm-zona secondary binding."].
 
 These two look contradictory on the zona point but are not: the hemizona assay scores
 *primary* binding by acrosome-intact sperm, whereas "secondary binding" is the post-acrosome-reaction
@@ -92,11 +92,11 @@ would conclude the papers conflict.
 
 **The countervailing evidence, which decides how strongly to annotate.** CRISPR knockout
 of mouse *Acrv1* leaves male fertility intact:
-[PMID:38697008 "We found that the average number of pups sired by each KO male was 7 to 10 pups per litter during the mating period, comparable to the WT control (about 9 pups per litter), suggesting that there was no significant difference between the fecundity of KO and WT males."],
-[PMID:38697008 "Taken together, our results revealed that all 12 genes abundant in mouse testes and/or round spermatids are unnecessary for male fertility in mice by generating knockout mice for each gene."].
+[source: PMID:38697008 "We found that the average number of pups sired by each KO male was 7 to 10 pups per litter during the mating period, comparable to the WT control (about 9 pups per litter), suggesting that there was no significant difference between the fecundity of KO and WT males."],
+[source: PMID:38697008 "Taken together, our results revealed that all 12 genes abundant in mouse testes and/or round spermatids are unnecessary for male fertility in mice by generating knockout mice for each gene."].
 The same paper notes that immunising male rodents against SP-10 did not arrest
 spermiogenesis
-[PMID:38697008 "Furthermore, the immunization with anti-human SP-10 antibody in male rodents did not induce the arrest of spermiogenesis (Sehgal et al., 1996)."].
+[source: PMID:38697008 "Furthermore, the immunization with anti-human SP-10 antibody in male rodents did not induce the arrest of spermiogenesis (Sehgal et al., 1996)."].
 
 So: participation in the post-acrosome-reaction gamete-binding step is supported (two
 species, antibody blocking), but the gene is dispensable for fertility in mouse. In GO
@@ -111,10 +111,10 @@ tempted me is not the IDA/IMP discriminator. The two proposed localisation terms
 because immunogold EM and phase partitioning *are* direct observations of where the protein is.
 
 **One bovine result deliberately not annotated.** The same antibodies also
-[PMID:8882296 "reduced the ability of capacitated spermatozoa to complete the acrosome reaction"],
+[source: PMID:8882296 "reduced the ability of capacitated spermatozoa to complete the acrosome reaction"],
 which would suggest `GO:0007340 acrosome reaction`. Against taking it: the reagents are
 anti-human antibodies applied to bovine sperm; the same abstract reports they
-[PMID:8882296 "affected the motility of capacitated spermatozoa, while not affecting the motility of noncapacitated spermatozoa"],
+[source: PMID:8882296 "affected the motility of capacitated spermatozoa, while not affecting the motility of noncapacitated spermatozoa"],
 so a general effect on capacitated cells is not excluded as the cause; and a protein that
 only becomes accessible *after* the acrosome reaction is awkward to place as a participant in
 triggering it. The sperm–oolemma result avoids the second objection because it used human
@@ -123,7 +123,7 @@ sperm, a defined-epitope monoclonal, and an assay scoring binding rather than pr
 ## 5. Molecular function — a tested negative, not an assumption
 
 The 1990 cloning paper concluded SP-10 was unique
-[PMID:1693291 "SP-10 cDNA sequences did not show any significant homology to other sequences found in the Genbank, National Biomedical Research Foundation, or Swiss sequence banks."].
+[source: PMID:1693291 "SP-10 cDNA sequences did not show any significant homology to other sequences found in the Genbank, National Biomedical Research Foundation, or Swiss sequence banks."].
 That is now superseded, and it matters because it is the reason nobody looked for a
 family-based function. `ACRV1-bioinformatics/RESULTS.md` computes the current picture:
 
@@ -219,7 +219,7 @@ functional claim, and `GO:0005515` conveys nothing anyway.
 
 **Row 10, `GO:0007283 spermatogenesis`, NAS, PMID:21252238.** The cited paper is entirely
 about TDP-43 as a repressor of the *mouse acrv1 promoter*
-[PMID:21252238 "our study shows that TDP-43 is a transcriptional repressor and that it regulates spatiotemporal expression of the acrv1 gene during spermatogenesis"] —
+[source: PMID:21252238 "our study shows that TDP-43 is a transcriptional repressor and that it regulates spatiotemporal expression of the acrv1 gene during spermatogenesis"] —
 `acrv1` is the transcriptional *target*, and the paper contains no assay of ACRV1 protein
 function. Combined with the fertile mouse null (§4), this is an expression-timing
 statement dressed as a process annotation.
@@ -228,8 +228,8 @@ statement dressed as a process annotation.
 
 A 2026 study reports ZNF280A recruiting CUX2 to the ACRV1 promoter in ovarian cancer, with
 ACRV1 knockdown attenuating ZNF280A-driven AKT phosphorylation and glycolysis
-[PMID:41338461 "Mechanistically, ZNF280A enhanced ACRV1 transcription by interacting with the transcription factor CUX2, thereby facilitating its recruitment to the ACRV1 promoter."],
-[PMID:41338461 "Elevated ZNF280A or ACRV1 expression activated PI3K/AKT signaling and increased glycolytic enzyme expression (PKM2 and LDHA), glucose uptake, lactate production, ATP generation, and extracellular acidification rate"].
+[source: PMID:41338461 "Mechanistically, ZNF280A enhanced ACRV1 transcription by interacting with the transcription factor CUX2, thereby facilitating its recruitment to the ACRV1 promoter."],
+[source: PMID:41338461 "Elevated ZNF280A or ACRV1 expression activated PI3K/AKT signaling and increased glycolytic enzyme expression (PKM2 and LDHA), glucose uptake, lactate production, ATP generation, and extracellular acidification rate"].
 This is the only loss/gain-of-function
 work on human ACRV1, but it is in cell lines aberrantly expressing a testis-restricted
 protein, so it describes a consequence of ectopic expression, not a normal function. Kept

@@ -18,10 +18,10 @@
   terminal GlcNAc of complex N-glycans and glycolipids, forming Galbeta1-4GlcNAc
   (type-2 N-acetyllactosamine, LacNAc). [UniProt P15291 FUNCTION; PMID:16157350 "beta-1,4-Galactosyltransferase-I (beta4Gal-T1) transfers galactose from UDP-galactose to N-acetylglucosamine (GlcNAc) residues of the branched N-linked oligosaccharide chains of glycoproteins"]
 - Branch specificity: prefers the 1,2-1,6-arm GlcNAc of biantennary N-glycans
-  (~10-fold lower Km than the 1,3-arm). [PMID:16157350 "the K(m) of 1,2-1,6-arm is approximately tenfold lower than for 1,2-1,3-arm and 1,4-1,3-arm"]
+  (~10-fold lower Km than the 1,3-arm). [source: PMID:16157350 "the K(m) of 1,2-1,6-arm is approximately tenfold lower than for 1,2-1,3-arm and 1,4-1,3-arm"]
 - Mn2+ is a required cofactor (crystallized with Mn2+ and GlcNAc/UDP). [UniProt CC COFACTOR; PMID:16157350]
 - Catalytic/substrate-binding residues mapped by mutagenesis: Tyr284, Tyr309, Trp310
-  critical for GlcNAc binding; Tyr309 also in UDP-Gal binding. [PMID:2120039 "Tyr284, Tyr309 and Trp310 are critically involved in the N-acetyglucosamine binding and Tyr309 is involved in UDP-galactose binding as well"]
+  critical for GlcNAc binding; Tyr309 also in UDP-Gal binding. [source: PMID:2120039 "Tyr284, Tyr309 and Trp310 are critically involved in the N-acetyglucosamine binding and Tyr309 is involved in UDP-galactose binding as well"]
 - Galactosylates IgG Fc N-glycans (Asn297), a prerequisite for downstream sialylation;
   used widely as a glyco-engineering tool. [PMID:27872474; PMID:29133956; PMID:37632720; PMID:38321209 — all EXP/IDA for beta-1,4-GalT activity in GOA]
 
@@ -29,7 +29,7 @@
 
 - With LALBA/alpha-lactalbumin forms the lactose synthase complex (1:1). alpha-LA
   promotes glucose binding to beta4Gal-T1, switching acceptor specificity from GlcNAc
-  to glucose so the complex makes lactose (Galbeta1-4Glc). [PMID:11419947 "The lactose synthase (LS) enzyme is a 1:1 complex of a catalytic component, beta1,4-galactosyltransferse (beta4Gal-T1) and a regulatory component, alpha-lactalbumin (LA)... LA promotes the binding of glucose (Glc) to beta4Gal-T1, thereby altering its sugar acceptor specificity from N-acetylglucosamine (GlcNAc) to glucose, which enables LS to synthesize lactose"]
+  to glucose so the complex makes lactose (Galbeta1-4Glc). [source: PMID:11419947 "The lactose synthase (LS) enzyme is a 1:1 complex of a catalytic component, beta1,4-galactosyltransferse (beta4Gal-T1) and a regulatory component, alpha-lactalbumin (LA)... LA promotes the binding of glucose (Glc) to beta4Gal-T1, thereby altering its sugar acceptor specificity from N-acetylglucosamine (GlcNAc) to glucose, which enables LS to synthesize lactose"]
 - Conformational change (residues ~345-365, His347 metal coordination, hydrophobic
   N-acetyl pocket Arg359/Phe360/Ile363) underlies the acceptor switch. [PMID:11419947]
 - This is a CORE, evolutionarily selected function in lactating mammary gland — not a
@@ -38,9 +38,9 @@
 ## Localization
 
 - Resident enzyme of the trans-Golgi cisternae (codistributes with TPPase in trans
-  Golgi). [PMID:6121819 "Label by gold particles was limited to two to three trans cisternae of the Golgi apparatus"]
+  Golgi). [source: PMID:6121819 "Label by gold particles was limited to two to three trans cisternae of the Golgi apparatus"]
 - Golgi retention via the transmembrane domain; homodimerizes (Cys29/His32 dependent)
-  and associates with alpha/beta-tubulin. [PMID:7744867 "beta-1,4-galactosyltransferase (GT) forms homodimers and large oligomers in vivo... large aggregates of GT are associated with alpha- and beta-tubulins"]
+  and associates with alpha/beta-tubulin. [source: PMID:7744867 "beta-1,4-galactosyltransferase (GT) forms homodimers and large oligomers in vivo... large aggregates of GT are associated with alpha- and beta-tubulins"]
 - HPA IDA + Ensembl/Reactome all place it in Golgi/Golgi membrane. CORE location = Golgi
   apparatus / Golgi membrane / Golgi trans cisterna.
 
@@ -48,15 +48,15 @@
 
 - A long isoform with a 13-aa N-terminal cytoplasmic extension (alternative initiation)
   is preferentially targeted to the plasma membrane; the short isoform is the Golgi
-  form. [PMID:1714903 "the longer GalTase protein, containing this unique 13-amino acid peptide, is preferentially targeted to the plasma membrane, and the shorter GalTase protein resides primarily within the Golgi compartment"]
+  form. [source: PMID:1714903 "the longer GalTase protein, containing this unique 13-amino acid peptide, is preferentially targeted to the plasma membrane, and the shorter GalTase protein resides primarily within the Golgi compartment"]
 - Cell-surface GalT proposed as a cell-cell/cell-matrix recognition molecule and ZP3
   sperm receptor; this is the LONG isoform (P15291-1) and is a secondary/specialized
   role (UniProt FUNCTION [Isoform Long], By similarity to mouse P15535). Treat as
   non-core.
 - ecto-GalT on enterocyte brush border / basolateral membrane / desmosome / external
-  side of PM. [PMID:3917437 "Antigenic sites... were found at the plasma membrane of absorptive enterocytes with the most intense labeling appearing along the brush border membrane... a role in adhesion appears possible on the basolateral plasma membrane"] — surface pool, non-core; "desmosome" is incidental immuno-EM localization.
+  side of PM. [source: PMID:3917437 "Antigenic sites... were found at the plasma membrane of absorptive enterocytes with the most intense labeling appearing along the brush border membrane... a role in adhesion appears possible on the basolateral plasma membrane"] — surface pool, non-core; "desmosome" is incidental immuno-EM localization.
 - Soluble/secreted GalT in milk, amniotic fluid, ascites (proteolytic shedding of the
-  catalytic domain) retains activity. [PMID:33805 "UDP-galactose: N-acetylglucosamine galactosyltransferase was isolated from pooled human milk, pooled amniotic fluid and from two different individual samples of malignant ascites"] Explains extracellular-region/exosome CC annotations. The processed secreted form is catalytically active (UniProt) but the dominant physiological state is Golgi-resident — secreted/exosome locations are non-core.
+  catalytic domain) retains activity. [source: PMID:33805 "UDP-galactose: N-acetylglucosamine galactosyltransferase was isolated from pooled human milk, pooled amniotic fluid and from two different individual samples of malignant ascites"] Explains extracellular-region/exosome CC annotations. The processed secreted form is catalytically active (UniProt) but the dominant physiological state is Golgi-resident — secreted/exosome locations are non-core.
 
 ## Disease
 
@@ -65,7 +65,7 @@
   not in GOA annotation set]
 - Amish missense p.Asn352Ser reduces GalT activity ~50%, lowers LDL-C and fibrinogen,
   reduces coronary artery disease risk, via reduced galactosylation/sialylation of
-  ApoB100, fibrinogen, IgG, transferrin. [PMID:34855475 "The mutant protein had 50% lower galactosyltransferase activity compared with the wild-type protein. N-linked glycan profiling of human serum found serine 352 allele to be associated with decreased galactosylation and sialylation of apolipoprotein B100, fibrinogen, immunoglobulin G, and transferrin"] This is the basis for the IMP "positive regulation of circulating fibrinogen levels" and "lipid metabolic process" annotations — these are downstream physiological/disease consequences of the core galactosyltransferase activity, NOT direct dedicated B4GALT1 processes. Treat as non-core / over-annotation.
+  ApoB100, fibrinogen, IgG, transferrin. [source: PMID:34855475 "The mutant protein had 50% lower galactosyltransferase activity compared with the wild-type protein. N-linked glycan profiling of human serum found serine 352 allele to be associated with decreased galactosylation and sialylation of apolipoprotein B100, fibrinogen, immunoglobulin G, and transferrin"] This is the basis for the IMP "positive regulation of circulating fibrinogen levels" and "lipid metabolic process" annotations — these are downstream physiological/disease consequences of the core galactosyltransferase activity, NOT direct dedicated B4GALT1 processes. Treat as non-core / over-annotation.
 
 ## Annotation strategy summary
 

@@ -9,18 +9,14 @@ provider deep-research file.
 HIF3A encodes a bHLH-PAS HIF alpha subunit with multiple functional isoforms.
 The original human kidney report showed HIF-3alpha expression and found that
 HIF-3alpha suppresses HIF-mediated hypoxia-inducible reporter expression
-[PMID:11573933, "HIF-3alpha suppresses hypoxia-inducible HIF-mediated gene
-expression"]. The human HIF-3alpha4 paper extended that inhibitory model by
+[source: PMID:11573933 "HIF-3alpha suppresses hypoxia-inducible HIF-mediated gene expression"]. The human HIF-3alpha4 paper extended that inhibitory model by
 showing a dominant-negative splice variant that reduces HIF-1 HRE binding and
-HIF-1 transcriptional output [PMID:16126907, "HIF-3alpha4 suppresses the
-transcriptional activity of HIF-1"].
+HIF-1 transcriptional output [source: PMID:16126907 "HIF-3alpha4 suppresses the transcriptional activity of HIF-1"].
 
 The long HIF-3alpha2 isoform also has a direct activating role. Tolonen et al.
 showed HIF-3alpha2 binding at HRE-containing EPO promoter-proximal chromatin by
 ChIP and activation of luciferase reporters from that region with HIF-beta
-[PMID:31768607, "Chromatin immunoprecipitation analyses showed that HIF-3alpha2
-binding associated with canonical hypoxia response elements in the promoter
-regions of EPO."].
+[source: PMID:31768607 "Chromatin immunoprecipitation analyses showed that HIF-3alpha2 binding associated with canonical hypoxia response elements in the promoter regions of EPO."].
 
 The HPA-derived nucleoplasm/cytosol annotations were retained as non-core
 locations, and the Reactome cytosol and nucleoplasm rows were treated as

@@ -20,44 +20,32 @@
   B7-2, B70, CTLA-4 counter-receptor B7.2; 329 aa type I transmembrane protein of the
   immunoglobulin superfamily (IgV + IgC extracellular domains, short cytoplasmic tail).
 - Six splice isoforms, including a soluble deltaTM form and deltaEC form; isoform 2
-  reported to interfere with CD86 clustering [file:human/CD86/CD86-uniprot.txt
-  "[Isoform 2]: Interferes with the formation of CD86 clusters, and thus acts as a
-  negative regulator of T-cell activation."].
+  reported to interfere with CD86 clustering [source: file:human/CD86/CD86-uniprot.txt "[Isoform 2]: Interferes with the formation of CD86 clusters, and thus acts as a negative regulator of T-cell activation."].
 
 ## Core molecular function: ligand for CD28 and CTLA4
 
 - Cloned as a second CD28/CTLA4 counter-receptor that costimulates T cells
-  [PMID:7694363 "We have cloned a counter-receptor of CD28 and CTLA-4, termed B7-2."];
-  [PMID:7694363 "B7-2 also costimulates IL-2 production and T cell proliferation"].
+  [source: PMID:7694363 "We have cloned a counter-receptor of CD28 and CTLA-4, termed B7-2."];
+  [source: PMID:7694363 "B7-2 also costimulates IL-2 production and T cell proliferation"].
 - ETC-1 (identical to B7-2) bound CD28-Ig and CTLA4-Ig and enhanced CD4 T cell
-  proliferation [PMID:7513726 "ETC-1 also bound to both CD28-Ig and CTLA4-Ig fusion
-  proteins"].
+  proliferation [source: PMID:7513726 "ETC-1 also bound to both CD28-Ig and CTLA4-Ig fusion proteins"].
 - CD80 and CD86 transfectants costimulate proliferation, IL-2 and IFN-gamma, and CTL
-  generation similarly [PMID:7527824 "both CD80 and CD86 transfectants efficiently
-  costimulated anti-CD3 mAb-induced proliferation and the secretion of IL-2 and
-  IFN-gamma"].
+  generation similarly [source: PMID:7527824 "both CD80 and CD86 transfectants efficiently costimulated anti-CD3 mAb-induced proliferation and the secretion of IL-2 and IFN-gamma"].
 - Biophysics: B7-2 binds both receptors more weakly than B7-1, is monomeric, and is less
-  biased toward CTLA4 [PMID:12196291 "B7-2 binds the two receptors more weakly than
-  B7-1"]; [PMID:12196291 "unlike B7-1, B7-2 does not self-associate"].
+  biased toward CTLA4 [source: PMID:12196291 "B7-2 binds the two receptors more weakly than B7-1"]; [source: PMID:12196291 "unlike B7-1, B7-2 does not self-associate"].
 - Crystal structure of CTLA4/B7-2 complex: alternating lattice of bivalent CTLA4 and
-  B7-2 dimers proposed as synapse organisation [PMID:11279501 "the 3.2-A resolution
-  structure of the complex between the disulphide-linked homodimer of human CTLA-4 and
-  the receptor-binding domain of human B7-2"].
+  B7-2 dimers proposed as synapse organisation [source: PMID:11279501 "the 3.2-A resolution structure of the complex between the disulphide-linked homodimer of human CTLA-4 and the receptor-binding domain of human B7-2"].
 - IgC and intracellular domains needed for full co-signaling; CD86 monomeric in living
-  cells [PMID:24845157 "We report for the first time the presence of CD80 dimers and
-  CD86 monomers in living cells."].
+  cells [source: PMID:24845157 "We report for the first time the presence of CD80 dimers and CD86 monomers in living cells."].
 - Signalling differences vs CD80: CD86 does not induce detectable CD28 tyrosine
   phosphorylation but shares CBL/VAV phosphorylation and NFAT activation
-  [PMID:9915850 "ligation with CHO-CD86 was unable to induce detectable CD28 tyrosyl
-  phosphorylation over a range of stimulation conditions"].
-- CTLA4 acts as a decoy/competitive inhibitor for CD86 [Reactome:R-HSA-388808 "CTLA4
-  primarily affects CD28 costimulation by acting as a competitive inhibitor."].
+  [source: PMID:9915850 "ligation with CHO-CD86 was unable to induce detectable CD28 tyrosyl phosphorylation over a range of stimulation conditions"].
+- CTLA4 acts as a decoy/competitive inhibitor for CD86 [source: Reactome:R-HSA-388808 "CTLA4 primarily affects CD28 costimulation by acting as a competitive inhibitor."].
 
 ## Location
 
 - Plasma membrane, single-pass type I; APC surface (B cells, monocytes, DCs)
-  [file:human/CD86/CD86-uniprot.txt "Expressed on the surfaces of antigen-presenting
-  cells."]. Also found in exosome proteomes (B-cell exosomes, plasma vesicles) – likely
+  [source: file:human/CD86/CD86-uniprot.txt "Expressed on the surfaces of antigen-presenting cells."]. Also found in exosome proteomes (B-cell exosomes, plasma vesicles) – likely
   passive cargo from APC membranes.
 - Regulated by MARCH8 (c-MIR) ubiquitination -> endocytosis/lysosomal degradation
   (UniProt PTM).
@@ -92,13 +80,10 @@
   signalling is downstream of CD28 in the T cell) and found no contradictions.
 - Material additions verified against primary literature and acted on:
   - MARCH1 (not only MARCH8/c-MIR, which UniProt cites) ubiquitinates CD86 via a
-    TMD recognition surface centred on Pro254 [PMID:34157285 "We identified a highly
-    specific recognition surface in the hydrophobic core of the CD86 transmembrane (TM)
-    domain (TMD) that is required for recognition by MARCH1"]. Description updated to
+    TMD recognition surface centred on Pro254 [source: PMID:34157285 "We identified a highly specific recognition surface in the hydrophobic core of the CD86 transmembrane (TM) domain (TMD) that is required for recognition by MARCH1"]. Description updated to
     "MARCH-family E3 ligase (MARCH1 in APCs, also MARCH8)"; reference added.
   - CTLA4-mediated transendocytosis of CD86, with CTLA4 recycling after CD86 release
-    [PMID:35999394 "in the presence of CD86, CTLA-4 detached in a pH-dependent manner and
-    recycled back to the cell surface to permit further transendocytosis"]. Reference
+    [source: PMID:35999394 "in the presence of CD86, CTLA-4 detached in a pH-dependent manner and recycled back to the cell surface to permit further transendocytosis"]. Reference
     added; this is a CTLA4 process (CD86 is its input), so no new CD86 annotation.
 - Not acted on: soluble CD86 splice variant costimulation (Jeannin 2000; no PMID
   resolved, already covered by an existing suggested question), 2023-2024 mouse/

@@ -12,21 +12,21 @@ using NADPH, thereby maintaining the high cellular GSH:GSSG ratio that underpins
 antioxidant defense and thiol redox homeostasis.
 
 - Function / catalytic activity:
-  [file:human/GSR/GSR-uniprot.txt "Catalyzes the reduction of glutathione disulfide (GSSG) to"]
+  [source: file:human/GSR/GSR-uniprot.txt "Catalyzes the reduction of glutathione disulfide (GSSG) to"]
   ... "reduced glutathione (GSH). Constitutes the major mechanism to maintain"
   ... "a high GSH:GSSG ratio in the cytosol." {ECO:0000269|PubMed:17185460}
 - Reaction (Rhea RHEA:11740): 2 glutathione + NADP(+) = glutathione disulfide + NADPH + H(+); EC=1.8.1.7
-  [file:human/GSR/GSR-uniprot.txt "Reaction=2 glutathione + NADP(+) = glutathione disulfide + NADPH +"]
+  [source: file:human/GSR/GSR-uniprot.txt "Reaction=2 glutathione + NADP(+) = glutathione disulfide + NADPH +"]
 - Cofactor FAD, 1 per subunit:
-  [file:human/GSR/GSR-uniprot.txt "Note=Binds 1 FAD per subunit."]
+  [source: file:human/GSR/GSR-uniprot.txt "Note=Binds 1 FAD per subunit."]
 - Quaternary structure — homodimer, disulfide-linked:
-  [file:human/GSR/GSR-uniprot.txt "SUBUNIT: Homodimer; disulfide-linked."]
+  [source: file:human/GSR/GSR-uniprot.txt "SUBUNIT: Homodimer; disulfide-linked."]
 - Active site is a redox-active disulfide:
-  [file:human/GSR/GSR-uniprot.txt "MISCELLANEOUS: The active site is a redox-active disulfide bond."]
+  [source: file:human/GSR/GSR-uniprot.txt "MISCELLANEOUS: The active site is a redox-active disulfide bond."]
 - Domain organization (FAD-binding domain 1, NADPH-binding domain 2, interface domain 4):
-  [file:human/GSR/GSR-uniprot.txt "respectively. Domain 4 forms the interface."]
+  [source: file:human/GSR/GSR-uniprot.txt "respectively. Domain 4 forms the interface."]
 - Family:
-  [file:human/GSR/GSR-uniprot.txt "Belongs to the class-I pyridine nucleotide-disulfide"]
+  [source: file:human/GSR/GSR-uniprot.txt "Belongs to the class-I pyridine nucleotide-disulfide"]
 
 ## Localization / isoforms
 
@@ -34,11 +34,11 @@ Alternative products (alternative splicing + alternative initiation), 5 named is
 Isoform Mitochondrial (P00390-1, displayed) and Isoform Cytoplasmic (P00390-2, produced by
 alternative initiation of the mitochondrial isoform) target the enzyme to mitochondrion
 and cytoplasm respectively:
-- [file:human/GSR/GSR-uniprot.txt "SUBCELLULAR LOCATION: [Isoform Mitochondrial]: Mitochondrion."]
-- [file:human/GSR/GSR-uniprot.txt "SUBCELLULAR LOCATION: [Isoform Cytoplasmic]: Cytoplasm."]
-- [file:human/GSR/GSR-uniprot.txt "initiation of isoform Mitochondrial."]
+- [source: file:human/GSR/GSR-uniprot.txt "SUBCELLULAR LOCATION: [Isoform Mitochondrial]: Mitochondrion."]
+- [source: file:human/GSR/GSR-uniprot.txt "SUBCELLULAR LOCATION: [Isoform Cytoplasmic]: Cytoplasm."]
+- [source: file:human/GSR/GSR-uniprot.txt "initiation of isoform Mitochondrial."]
 - N-terminal mitochondrial transit peptide (residues 1..43):
-  [file:human/GSR/GSR-uniprot.txt "TRANSIT         1..43"]
+  [source: file:human/GSR/GSR-uniprot.txt "TRANSIT 1..43"]
 
 Reactome places the catalytic activity in both cytosol (R-HSA-71682) and mitochondrial
 matrix (R-HSA-3323079). HPA IDA (GO_REF:0000052) supports cytosol localization.
@@ -48,10 +48,8 @@ Both localizations are consistent with the dual targeting described in UniProt.
 
 Congenital non-spherocytic hemolytic anemia 10 (CNSHA10; MIM:618660), autosomal recessive.
 Patients experience hemolytic anemia in response to oxidative stress or ingestion of fava beans (favism).
-- [file:human/GSR/GSR-uniprot.txt "experience hemolytic anemia in response to oxidative stress or"]
-- Molecular basis: [PMID:17185460 "Owing to a 2246-bp deletion in the patients' DNA, translated GR is
-  expected to lack almost the complete dimerization domain, which results in
-  unstable and inactive enzyme."] and a G330A substitution (a highly conserved residue in the
+- [source: file:human/GSR/GSR-uniprot.txt "experience hemolytic anemia in response to oxidative stress or"]
+- Molecular basis: [source: PMID:17185460 "Owing to a 2246-bp deletion in the patients' DNA, translated GR is expected to lack almost the complete dimerization domain, which results in unstable and inactive enzyme."] and a G330A substitution (a highly conserved residue in the
   superfamily of NAD(P)H-dependent disulfide reductases) causing impaired thermostability.
   This paper (Kamerbeek et al. 2007, Blood) is the source of the EXP catalytic-activity
   annotation (GO:0004362) and the disease/EC assignment. Cached entry is abstract-only

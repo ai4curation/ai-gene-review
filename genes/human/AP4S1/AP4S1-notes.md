@@ -35,12 +35,8 @@ sedimentation velocity and immunoprecipitation [PMID:10066790]; sigma4 is a comp
 both.
 
 AP-4 assembles a **non-clathrin** coat on vesicles budding from the trans-Golgi network.
-Immunogold EM put it on non-clathrin-coated vesicles at the TGN [PMID:10436028 "Immunogold
-electron microscopy indicates that AP-4 is associated with nonclathrin-coated vesicles in
-the region of the trans-Golgi network."], and immunofluorescence put it at the TGN or an
-adjacent structure in a brefeldin-A-sensitive manner, i.e. ARF-dependent [PMID:10066790
-"Immunofluorescence analyses showed that AP-4 is associated with the trans-Golgi network
-or an adjacent structure and that this association is sensitive to the drug brefeldin A."].
+Immunogold EM put it on non-clathrin-coated vesicles at the TGN [source: PMID:10436028 "Immunogold electron microscopy indicates that AP-4 is associated with nonclathrin-coated vesicles in the region of the trans-Golgi network."], and immunofluorescence put it at the TGN or an
+adjacent structure in a brefeldin-A-sensitive manner, i.e. ARF-dependent [source: PMID:10066790 "Immunofluorescence analyses showed that AP-4 is associated with the trans-Golgi network or an adjacent structure and that this association is sensitive to the drug brefeldin A."].
 The ARF dependence is now structural: cryo-EM of the AP-4 core and of the AP-4/ARF1 complex
 shows two ARF1 sites, on epsilon and on mu4-CTD, and that efficient membrane recruitment
 needs ARF1 and cargo together [PMID:41565640].
@@ -54,23 +50,17 @@ glutamate receptors have also been reported as AP-4-dependent.
 
 Bi-allelic loss-of-function variants in AP4S1 cause spastic paraplegia 52
 (MIM:614067), one of the four genetic forms of an otherwise indistinguishable
-"AP-4 deficiency syndrome" [PMID:32979048 "Exploring genotype-phenotype correlations, we
-found that disease severity and major phenotypes were equally distributed among the four
-subtypes, establishing that SPG47, SPG50, SPG51 and SPG52 share a common phenotype, an
-'AP-4 deficiency syndrome'."]. The founding report identified a nonsense variant
+"AP-4 deficiency syndrome" [source: PMID:32979048 "Exploring genotype-phenotype correlations, we found that disease severity and major phenotypes were equally distributed among the four subtypes, establishing that SPG47, SPG50, SPG51 and SPG52 share a common phenotype, an 'AP-4 deficiency syndrome'."]. The founding report identified a nonsense variant
 p.Arg42* [PMID:21620353].
 
 Two negatives that matter for how strongly anything here should be stated:
 
 - Heterozygous carriers are **unaffected**. A 2024 report proposed a dominant AP4S1
   phenotype; a 2025 study of 28 carriers of the same p.Arg97Ter allele rejected it
-  [PMID:39865903 "Alternative causes should be considered when evaluating patients with
-  heterozygous AP4S1 variants and neurological symptoms, as misattribution of
-  pathogenicity can impact clinical care and genetic counseling."]. SPG52 is strictly
+  [source: PMID:39865903 "Alternative causes should be considered when evaluating patients with heterozygous AP4S1 variants and neurological symptoms, as misattribution of pathogenicity can impact clinical care and genetic counseling."]. SPG52 is strictly
   recessive; there is no AP4S1 haploinsufficiency phenotype to annotate.
 - Bulk autophagic flux is **not** disrupted in patient fibroblasts despite ATG9A
-  mislocalisation [PMID:31915823 "we found that fibroblast lines derived from AP-4-HSP
-  patients showed intact autophagic flux despite the changes in ATG9A distribution."].
+  mislocalisation [source: PMID:31915823 "we found that fibroblast lines derived from AP-4-HSP patients showed intact autophagic flux despite the changes in ATG9A distribution."].
   This is the reason I do not propose an autophagy BP term for AP4S1 — see §7.
 
 ## 3. The one genuinely AP4S1-specific molecular function: holding the core together
@@ -78,32 +68,22 @@ Two negatives that matter for how strongly anything here should be stated:
 This is the substantive finding of the review, and it is absent from GOA.
 
 Sigma4 is not inert filler. The yeast three-hybrid result is direct and specific: the two
-large adaptins of AP-4 cannot associate without it [PMID:11409905 "two large subunits of
-the AP-4 complex, epsilon-adaptin and beta4-adaptin, are found to interact with each other
-only in the presence of the small subunit, sigma4"]. The same paper shows the identical
+large adaptins of AP-4 cannot associate without it [source: PMID:11409905 "two large subunits of the AP-4 complex, epsilon-adaptin and beta4-adaptin, are found to interact with each other only in the presence of the small subunit, sigma4"]. The same paper shows the identical
 dependence for AP-1 (gamma + beta1 need sigma1) and for the COPI F subcomplex
 (gamma-COP + beta-COP need zeta-COP), so this is the conserved architectural role of the
 small subunit across the whole superfamily.
 
 Human genetics and biochemistry give the same answer by loss of function. In fibroblasts
 from a patient with compound-heterozygous AP4S1 nonsense/frameshift variants, sigma4 is
-undetectable and every other AP-4 subunit falls [PMID:25552650 "In the AP4S1* cell line
-appeared completely absent, and there was a substantial reduction of all other AP-4
-subunits, implying that the loss of σ4 leads to the destabilization of the entire AP-4
-complex."], the hemicomplexes and the whole tetramer fail to assemble
-[PMID:25552650 "We show that the premature stop mutations in AP4S1 result in a reduction
-of all AP-4 subunits and loss of AP-4 complex assembly."], and the only known AP-4
-accessory protein loses its membrane recruitment [PMID:25552650 "Recruitment of the AP-4
-accessory protein tepsin, to the membrane was also abolished."]. AP-1 assembly in the same
+undetectable and every other AP-4 subunit falls [source: PMID:25552650 "In the AP4S1* cell line appeared completely absent, and there was a substantial reduction of all other AP-4 subunits, implying that the loss of σ4 leads to the destabilization of the entire AP-4 complex."], the hemicomplexes and the whole tetramer fail to assemble
+[source: PMID:25552650 "We show that the premature stop mutations in AP4S1 result in a reduction of all AP-4 subunits and loss of AP-4 complex assembly."], and the only known AP-4
+accessory protein loses its membrane recruitment [source: PMID:25552650 "Recruitment of the AP-4 accessory protein tepsin, to the membrane was also abolished."]. AP-1 assembly in the same
 cells is normal, so this is not a general secretory collapse.
 
 The structure makes the geometry explicit: sigma4 is the subunit that the epsilon trunk
-wraps around to build the central core [PMID:41565640 "The N-terminal halves of ε and β4
-capture σ4 and the N-terminal domain of μ4 (μ4-NTD), respectively, and wrap around them to
-form the central structural core of AP-4"], and the construct used is unambiguously this
-protein [PMID:41565640 "σ4 (UniProt ID: Q9Y587)"]. Finally, assembly is chaperoned, and
-sigma4 is one of the two subunits the chaperone holds [PMID:35976721 "binds to and
-stabilizes the AP-4 ε and σ4 subunits, thus promoting complex assembly"].
+wraps around to build the central core [source: PMID:41565640 "The N-terminal halves of ε and β4 capture σ4 and the N-terminal domain of μ4 (μ4-NTD), respectively, and wrap around them to form the central structural core of AP-4"], and the construct used is unambiguously this
+protein [source: PMID:41565640 "σ4 (UniProt ID: Q9Y587)"]. Finally, assembly is chaperoned, and
+sigma4 is one of the two subunits the chaperone holds [source: PMID:35976721 "binds to and stabilizes the AP-4 ε and σ4 subunits, thus promoting complex assembly"].
 
 **Annotation consequence:** `GO:0005198 structural molecule activity` — "The action of a
 molecule that contributes to the structural integrity of a complex" (definition checked on
@@ -122,7 +102,7 @@ residues.
 sigma4 is well-grounded — with one citation-weighting correction and one extension.**
 
 *Where the negative actually comes from.* The AP1S1 notes cite the sigma4 non-binding to
-`[PMID:14691137, PMID:21097499]` jointly. Those two citations are not of equal weight, and
+[PMID:14691137, PMID:21097499] jointly. Those two citations are not of equal weight, and
 the difference is instructive:
 
 - PMID:14691137 (Janvier 2003) tested two signals (HIV-1 Nef ENTSLL, LIMP-II ERAPLI) by
@@ -130,15 +110,12 @@ the difference is instructive:
   companion GST pull-down is weaker still for AP-4, because the input preparation
   "contained large quantities of AP-1 and AP-2, moderate quantities of AP-3, and traces of
   AP-4" — an AP-4 negative from a prep containing traces of AP-4 is close to uninformative.
-  The paper says so itself in the discussion [PMID:14691137 "In particular, it will be of
-  interest to determine whether other"... signals "are recognized by α–σ2 or ɛ–σ4, which
-  tested negative in our assays despite having structures similar to γ1–σ1 and δ–σ3."].
+  The paper says so itself in the discussion [source: PMID:14691137 "In particular, it will be of interest to determine whether other"] [source: PMID:14691137 "are recognized by α–σ2 or ɛ–σ4, which tested negative in our assays despite having structures similar to γ1–σ1 and δ–σ3."] (signals).
   On this paper alone, sigma4 would be an *untested-beyond-two-signals* non-binder, not a
   verified one.
 - PMID:21097499 (Mattera 2011) is the load-bearing citation. It tested three signals
   (Nef ENTSLL, mouse tyrosinase ERQPLL, human LIMP-II ERAPLI) and reported
-  [PMID:21097499 "we found that all of these signals interact with the AP-1 γ1-σ1A, AP-2
-  αC-σ2, and AP-3 δ-σ3A hemicomplexes but not with the homologous AP-4 ϵ-σ4 hemicomplex"].
+  [source: PMID:21097499 "we found that all of these signals interact with the AP-1 γ1-σ1A, AP-2 αC-σ2, and AP-3 δ-σ3A hemicomplexes but not with the homologous AP-4 ϵ-σ4 hemicomplex"].
   Crucially **alphaC-sigma2 scored positive here**, i.e. the other half of the 2003
   negative did not survive, while the epsilon-sigma4 negative did — in the same assay, run
   by the same laboratory, with the positive controls working. That is what converts sigma4
@@ -157,8 +134,7 @@ as "hydrophobic pockets on σ2 that fit the Leu and (L/I) residues, and a basic 
 straddling the boundary of α and σ2" — so the acidic `(D/E)` position of the signal is read
 by a **two-part** basic patch, one arginine on the sigma and one on the large subunit
 (gamma1 R15, alphaC R21, delta R26), and the large-subunit one is the dominant contributor
-in AP-1 [PMID:21097499 "mutation of γ1 R15E caused a much greater reduction in binding to
-the (D/E) XXX L(L/I) signals than mutation of σ1A Arg 15"].
+in AP-1 [source: PMID:21097499 "mutation of γ1 R15E caused a much greater reduction in binding to the (D/E) XXX L(L/I) signals than mutation of σ1A Arg 15"].
 
 Result, in `file:human/AP4S1/AP4S1-bioinformatics/RESULTS.md`: with a 6/6 method control
 (the three verified anchors map onto one another exactly), all three anchors map to the
@@ -176,12 +152,9 @@ of binding, because the half of the site it cannot supply on its own is the half
 lost. **No cargo-signal-binding MF is proposed for AP4S1.**
 
 *Where AP-4's cargo signals really are read.* On mu4, in every case, and never on sigma4:
-the original tyrosine-signal result [PMID:10436028 "The mu4 subunit of the complex
-specifically interacts with a tyrosine-based sorting signal"]; the APP YKFFE signal, bound
+the original tyrosine-signal result [source: PMID:10436028 "The mu4 subunit of the complex specifically interacts with a tyrosine-based sorting signal"]; the APP YKFFE signal, bound
 at a site on mu4 that is distinct from the canonical one [PMID:20230749, PMID:24498434];
-and the ATG9A peptide, bound by mu4-CTD with a measured affinity [PMID:41565640 "The
-binding affinity between the ATG9A peptide and μ4-CTD was measured by the isothermal
-titration calorimetry (ITC) assay with the Kd of 1.1 ± 0.1 μM"]. Reactome says the same
+and the ATG9A peptide, bound by mu4-CTD with a measured affinity [source: PMID:41565640 "The binding affinity between the ATG9A peptide and μ4-CTD was measured by the isothermal titration calorimetry (ITC) assay with the Kd of 1.1 ± 0.1 μM"]. Reactome says the same
 thing in its own reaction summary [`file:reactome/R-HSA-5229132.md` "The medium (mu)
 adaptins of all AP complexes can recognise and interact with tyrosine-based (YXXphi)
 sorting signals found within the cytoplasmic tails of integral membrane proteins"].
@@ -191,14 +164,8 @@ sorting signals found within the cytoplasmic tails of integral membrane proteins
 ATG9A mislocalisation is the functional assay for AP-4 deficiency, and — importantly for
 this review — it has been measured **on AP4S1 patient cells**, not only on AP4B1/AP4E1
 cells. PMID:31915823 included four AP4S1 fibroblast lines among fifteen
-[PMID:31915823 "we generated fibroblast lines from 15 well-characterized patients carrying
-homozygous or compound-heterozygous variants in AP4B1 (7 lines), AP4M1 (3 lines), AP4E1 (1
-line) and AP4S1 (4 lines)"] and concluded across all of them [PMID:31915823 "We conclude
-that bi-allelic loss-of-function variants in any of the AP-4 subunit genes lead to loss of
-AP-4 function and subsequently to accumulation of ATG9A in the TGN area and depletion from
-peripheral compartments."]. The effect is AP-4-dependent rather than incidental
-[PMID:31915823 "ATG9A was redistributed upon re-expression of AP4B1 arguing that
-mistrafficking of ATG9A is AP-4-dependent."]. PMID:34729478 turned the same readout into a
+[source: PMID:31915823 "we generated fibroblast lines from 15 well-characterized patients carrying homozygous or compound-heterozygous variants in AP4B1 (7 lines), AP4M1 (3 lines), AP4E1 (1 line) and AP4S1 (4 lines)"] and concluded across all of them [source: PMID:31915823 "We conclude that bi-allelic loss-of-function variants in any of the AP-4 subunit genes lead to loss of AP-4 function and subsequently to accumulation of ATG9A in the TGN area and depletion from peripheral compartments."]. The effect is AP-4-dependent rather than incidental
+[source: PMID:31915823 "ATG9A was redistributed upon re-expression of AP4B1 arguing that mistrafficking of ATG9A is AP-4-dependent."]. PMID:34729478 turned the same readout into a
 quantitative diagnostic assay and applied it to AP4S1 probands.
 
 So there is human, AP4S1-specific, loss-of-function evidence that this gene product is
@@ -214,12 +181,10 @@ I deliberately did **not** choose `GO:0006895 Golgi to endosome transport`: its 
 names early sorting endosomes as the destination and clathrin vesicles as the vehicle, and
 AP-4's ATG9A route is non-clathrin and terminates in peripheral/pre-autophagosomal
 compartments rather than early endosomes. Modern work is explicit that
-[PMID:41032520 "AP-4-mediated TGN export operates independently of clathrin"].
+[source: PMID:41032520 "AP-4-mediated TGN export operates independently of clathrin"].
 
 Animal models agree but are not annotatable on the human gene as IMP: zebrafish morpholino
-knockdown [PMID:32216065] and a CRISPR truncation allele [PMID:37767851 "The ap4s1
-truncation led to motor impairment, delayed neurodevelopment, and distal axonal
-degeneration."] both give neurodevelopmental and axonal phenotypes.
+knockdown [PMID:32216065] and a CRISPR truncation allele [source: PMID:37767851 "The ap4s1 truncation led to motor impairment, delayed neurodevelopment, and distal axonal degeneration."] both give neurodevelopmental and axonal phenotypes.
 
 ## 6. The IBA — one row, a pan-AP-sigma node, and the right LCA term
 
@@ -307,9 +272,7 @@ inherits "endosome lumen" in the Reactome-to-GO CC mapping. AP-4 is a cytosolic 
 membrane coat [`file:human/AP4S1/AP4S1-uniprot.txt` "SUBCELLULAR LOCATION: Golgi apparatus,
 trans-Golgi network membrane {ECO:0000305|PubMed:10436028}; Peripheral membrane protein"],
 it engages ARF1 and the *cytosolic* tails of cargo [PMID:41565640], the paper that
-established AP-4 as an ARF1 effector says so in its own first sentence [PMID:11707398 "This
-complex consists of four subunits (epsilon, beta4, mu4 and sigma4) and localizes to the
-cytoplasmic face of the trans-Golgi network (TGN)."], and GO:0031904 is "The volume
+established AP-4 as an ARF1 effector says so in its own first sentence [source: PMID:11707398 "This complex consists of four subunits (epsilon, beta4, mu4 and sigma4) and localizes to the cytoplasmic face of the trans-Golgi network (TGN)."], and GO:0031904 is "The volume
 enclosed by the membrane of an endosome" (QuickGO). A cytosolic coat adaptor cannot
 be in the endosome lumen; the topology is impossible, not merely unsupported. Reactome's
 own summary describes APP being delivered to endosomes, not AP-4 entering their lumen.

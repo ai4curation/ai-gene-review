@@ -17,9 +17,7 @@ substrates.
 Two disease-relevant catabolic roles:
 1. **Ganglioside/glycosphingolipid catabolism** — removes the terminal galactose of GM1
    ganglioside (→ GM2) and of its asialo derivative GA1 (→ GA2). Deficiency → lysosomal
-   accumulation of GM1 and GA1 [PMID:31720227 "removes β-linked galactose from the
-   non-reducing end of glycans... leads to the lysosomal accumulation of GM1 and its
-   asialo derivative GA1"]. Also acts (with sap-B) on lactosylceramide/GM1 in vitro
+   accumulation of GM1 and GA1 [source: PMID:31720227 "removes β-linked galactose from the non-reducing end of glycans... leads to the lysosomal accumulation of GM1 and its asialo derivative GA1"]. Also acts (with sap-B) on lactosylceramide/GM1 in vitro
    [PMID:8200356].
 2. **Keratan sulfate / glycosaminoglycan and glycoprotein catabolism** — GM1
    gangliosidosis / Morquio B accumulate keratan sulfate and β-galactose-terminated
@@ -34,8 +32,7 @@ Two disease-relevant catabolic roles:
 ## Lysosomal multienzyme complex
 - GLB1 forms a lysosomal complex with **protective protein/cathepsin A (PPCA/CTSA),
   α-neuraminidase (NEU1)** and GALNS; PPCA stabilises β-Gal multimers
-  [PMID:15714521 "GLB1 forms a complex with protective protein cathepsin A (PPCA), alpha
-  neuraminidase (NEU1), and galactosamine 6-sulphate sulfatase (GALNS) inside lysosomes"].
+  [source: PMID:15714521 "GLB1 forms a complex with protective protein cathepsin A (PPCA), alpha neuraminidase (NEU1), and galactosamine 6-sulphate sulfatase (GALNS) inside lysosomes"].
   Loss of PPCA (galactosialidosis) → combined β-Gal/NEU1 deficiency; PPCA restores
   high-MW β-Gal multimers [PMID:3084261].
 

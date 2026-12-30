@@ -6,9 +6,9 @@ Reviewed 2026-12-22. Status DRAFT. All 57 GOA rows reviewed; rows sharing a term
 
 Complement C1s, the serine protease of C1 that cleaves C4 and C2 (EC 3.4.21.42; triad
 His475/Asp529/Ser632). Activated by C1r cleavage at an Arg-Ile bond; inhibited by SERPING1.
-[PMID:9422791 "C1s is the modular serine protease responsible for cleavage of C4 and C2, the protein substrates of the first component of complement."]
-[PMID:6906228 "The enzyme is assembled from C2 and C4 on cleavage of these proteins by C1s."]
-[PMID:9422791 "It is concluded that C4 cleavage involves substrate recognition sites located in both CCP modules of C1s, whereas C2 cleavage is affected mainly by the serine protease domain."]
+[source: PMID:9422791 "C1s is the modular serine protease responsible for cleavage of C4 and C2, the protein substrates of the first component of complement."]
+[source: PMID:6906228 "The enzyme is assembled from C2 and C4 on cleavage of these proteins by C1s."]
+[source: PMID:9422791 "It is concluded that C4 cleavage involves substrate recognition sites located in both CCP modules of C1s, whereas C2 cleavage is affected mainly by the serine protease domain."]
 
 ## Sources and limits
 

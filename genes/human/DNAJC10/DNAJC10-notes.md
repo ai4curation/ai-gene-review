@@ -11,27 +11,21 @@
 ## DUAL function (the key point): reductase + BiP co-chaperone
 - ER disulfide reductase: binds substrates and catalyzes reduction/removal of non-native (improper)
   disulfide bonds. EC 1.8.4.2 (protein-disulfide + 2 glutathione = protein-dithiol + GSSG).
-  [PMID:23769672 "ERdj5 acts as the ER reductase, both preparing misfolded proteins for degradation and
-  catalyzing the folding of proteins that form obligatory non-native disulfides."]
+  [source: PMID:23769672 "ERdj5 acts as the ER reductase, both preparing misfolded proteins for degradation and catalyzing the folding of proteins that form obligatory non-native disulfides."]
 - J-domain co-chaperone of BiP/HSPA5 (ER Hsp70): interacts via J domain/HPD in an ATP-dependent manner;
   required for ERdj5 activity in both folding and degradation.
-  [PMID:12411443 "ERdj5 interacts via its DnaJ domain with BiP in an ATP-dependent manner."]
-  [file:human/DNAJC10/DNAJC10-uniprot.txt "Interacts (via its J domain) with HSPA5; this interaction is
-  required for DNAJC10 activity in both protein folding and degradation."]
+  [source: PMID:12411443 "ERdj5 interacts via its DnaJ domain with BiP in an ATP-dependent manner."]
+  [source: file:human/DNAJC10/DNAJC10-uniprot.txt "Interacts (via its J domain) with HSPA5; this interaction is required for DNAJC10 activity in both protein folding and degradation."]
   H63Q (HPD->QPD) prevents BiP binding [uniprot MUTAGEN His-63].
 
 ## Roles
 - ERAD: reduces disulfides in misfolded glycoproteins recognized by EDEM1, enabling retrotranslocation
-  and degradation. [PMID:18400946 "ERdj4 and ERdj5 are required for endoplasmic reticulum-associated
-  protein degradation of misfolded surfactant protein C." ; "ERdj4 and ERdj5 promote turnover of
-  misfolded SP-C and this activity is dependent on their ability to stimulate BiP ATPase activity."]
+  and degradation. "ERdj4 and ERdj5 are required for endoplasmic reticulum-associated protein degradation of misfolded surfactant protein C." (PMID:18400946) [source: PMID:18400946 "ERdj4 and ERdj5 promote turnover of misfolded SP-C and this activity is dependent on their ability to stimulate BiP ATPase activity."]
 - Productive folding: required for efficient folding/secretion of LDLR by reducing non-native disulfides.
-  [PMID:23769672 "for one of the identified substrates, the low-density lipoprotein receptor (LDLR),
-  ERdj5 is required not for degradation, but rather for efficient folding."]
+  [source: PMID:23769672 "for one of the identified substrates, the low-density lipoprotein receptor (LDLR), ERdj5 is required not for degradation, but rather for efficient folding."]
 - ER-stress apoptosis: ERdj5 overexpression promotes ER-stress-induced apoptosis in neuroblastoma by
-  down-regulating the UPR. [PMID:19122239 "ERdj5 promoted apoptosis in tunicamycin, thapsigargin, and
-  bortezomib-treated cells."] -- this is an overexpression phenotype; KEEP_AS_NON_CORE.
-- Cooperation with BiP for ERAD substrate reduction. [PMID:37739037 "cooperation between ERdj5 and BiP"]
+  down-regulating the UPR. [source: PMID:19122239 "ERdj5 promoted apoptosis in tunicamycin, thapsigargin, and bortezomib-treated cells."] -- this is an overexpression phenotype; KEEP_AS_NON_CORE.
+- Cooperation with BiP for ERAD substrate reduction. [source: PMID:37739037 "cooperation between ERdj5 and BiP"]
 
 ## GOA WITH-partner key
 - P11021 = BiP/HSPA5 (ER Hsp70). Q8IWF2 = FOXRED2. Q5HYA8 = ? (interactome).

@@ -5,8 +5,8 @@ Reviewed 2026-12-23. Status DRAFT. All 22 GOA rows reviewed; rows sharing a term
 ## What the gene is
 
 Cardiotrophin-1, an IL-6-family cytokine without a classical signal peptide (UniProt CHAIN 1..201)
-that binds LIFR directly [PMID:7738033 "In addition, CT-1 binds directly to a purified, soluble form of the LIF receptor in solution (Kd approximately 2 nM)."]
-and signals via gp130/LIFR, JAKs and STAT3 [PMID:9030543 "Analysis of the subsequent activation events revealed that CT-1 induces and utilizes Jak1-, Jak2-, and Tyk2-associated tyrosine kinases, which are in turn relayed by STAT-3 transcription factor."].
+that binds LIFR directly [source: PMID:7738033 "In addition, CT-1 binds directly to a purified, soluble form of the LIF receptor in solution (Kd approximately 2 nM)."]
+and signals via gp130/LIFR, JAKs and STAT3 [source: PMID:9030543 "Analysis of the subsequent activation events revealed that CT-1 induces and utilizes Jak1-, Jak2-, and Tyk2-associated tyrosine kinases, which are in turn relayed by STAT-3 transcription factor."].
 Cardiac myocyte hypertrophy and survival factor (PMID:7862649, PMID:8833032); neuronal activities
 (PMID:7738033).
 

@@ -12,8 +12,7 @@ Sources read:
 - No PubMed searches beyond the cached set.
 
 Key findings:
-- Core: Gi/o-coupled serotonin receptor [PMID:1513320 "5-HT produced a dose-dependent inhibition of
-  forskolin-stimulated cAMP accumulation in intact cells stably expressing the 5-HT1E gene."]; selective for
+- Core: Gi/o-coupled serotonin receptor [source: PMID:1513320 "5-HT produced a dose-dependent inhibition of forskolin-stimulated cAMP accumulation in intact cells stably expressing the 5-HT1E gene."]; selective for
   serotonin over catecholamines, histamine and melatonin [PMID:1733778].
 - Rats and mice lack HTR1E [PMID:21422162, PMID:14744596], so no knockout data exist.
 

@@ -9,8 +9,8 @@
 ## Core physiological role: MAAI, step 5 of Phe/Tyr catabolism
 - Catalyzes cis-trans isomerization of 4-maleylacetoacetate -> 4-fumarylacetoacetate,
   the penultimate step of tyrosine/phenylalanine degradation (glutathione-dependent).
-- [PMID:9417084 "characterize at the cDNA level the human gene for maleylacetoacetate isomerase (MAAI, EC 5.2.1.2), the only as yet unidentified structural gene of the phenylalanine catabolic pathway"] — human homologue of A. nidulans maiA; MAAI activity when expressed in E. coli.
-- [PMID:10373324 "The gene for maleylacetoacetate isomerase (MAAI) (EC 5.2.1.2) was the last gene in the mammalian phenylalanine/tyrosine catabolic pathway to be cloned"] — gene expressed ubiquitously though pathway restricted to liver/kidney; "suggests a possible second role."
+- [source: PMID:9417084 "characterize at the cDNA level the human gene for maleylacetoacetate isomerase (MAAI, EC 5.2.1.2), the only as yet unidentified structural gene of the phenylalanine catabolic pathway"] — human homologue of A. nidulans maiA; MAAI activity when expressed in E. coli.
+- [source: PMID:10373324 "The gene for maleylacetoacetate isomerase (MAAI) (EC 5.2.1.2) was the last gene in the mammalian phenylalanine/tyrosine catabolic pathway to be cloned"] — gene expressed ubiquitously though pathway restricted to liver/kidney; "suggests a possible second role."
 - UniProt PATHWAY: "L-phenylalanine degradation; acetoacetate and fumarate from L-phenylalanine: step 5/6." UniProt KW: Tyrosine catabolism, Phenylalanine catabolism.
 - UniProt DR includes GO:0006572 L-tyrosine catabolic process (IEA UniProtKB-KW) and Reactome R-HSA-8963684 Tyrosine catabolism.
 
@@ -21,7 +21,7 @@
 
 ## Dichloroacetate (DCA) biotransformation — clinically important
 - GSTZ1 dehalogenates/biotransforms DCA to glyoxylate; DCA inactivates GSTZ1 (mechanism-based) -> reduced clearance on repeat dosing.
-- [PMID:20884751 "Repeated doses of DCA result in reduced drug clearance, probably through inhibition of glutathione transferase zeta1 (GSTZ1), a cytosolic enzyme that converts DCA to glyoxylate"; "the mitochondrion is a novel site of DCA biotransformation catalyzed by GSTZ1, an enzyme colocalized in cytosol and mitochondrial matrix"].
+- [source: PMID:20884751 "Repeated doses of DCA result in reduced drug clearance, probably through inhibition of glutathione transferase zeta1 (GSTZ1), a cytosolic enzyme that converts DCA to glyoxylate"] [source: PMID:20884751 "the mitochondrion is a novel site of DCA biotransformation catalyzed by GSTZ1, an enzyme colocalized in cytosol and mitochondrial matrix"].
 - Original DCA oxygenation report: PMID:9531472 (not cached) "Glutathione transferase zeta catalyses the oxygenation of the carcinogen dichloroacetic acid to glyoxylic acid."
 
 ## Localization

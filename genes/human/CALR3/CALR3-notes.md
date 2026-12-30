@@ -4,7 +4,7 @@ UniProt: Q96L12 (CALR3_HUMAN), 384 aa, gene CALR3 (synonym CRT2), HGNC:20407, ch
 
 ## Identity and family
 - Member of the calreticulin family (calreticulin/calnexin), a paralog of calreticulin-1 (CALR / P27797).
-  [file:human/CALR3/CALR3-uniprot.txt SIMILARITY, "Belongs to the calreticulin family"]
+  [source: file:human/CALR3/CALR3-uniprot.txt "Belongs to the calreticulin family"] (SIMILARITY)
 - Has the canonical calreticulin domain architecture: N-terminal globular (lectin) domain,
   proline-rich P-domain (arm-like), and C-terminal acidic domain, plus an N-terminal signal
   peptide (1-19) and a C-terminal ER-retention motif (KDEL-like, FT MOTIF 381..384 "Prevents
@@ -14,28 +14,23 @@ UniProt: Q96L12 (CALR3_HUMAN), 384 aa, gene CALR3 (synonym CRT2), HGNC:20407, ch
   The PMID:21590275 paper uses "CRT-2".
 
 ## Tissue specificity / expression
-- Testis-specific / testis-enriched expression. [file:human/CALR3/CALR3-uniprot.txt TISSUE SPECIFICITY
-  "Testis specific. {ECO:0000269|PubMed:12384296}"; HPA "Tissue enriched (testis)"]
+- Testis-specific / testis-enriched expression. [source: file:human/CALR3/CALR3-uniprot.txt "Testis specific. {ECO:0000269|PubMed:12384296}"] (TISSUE SPECIFICITY) [source: file:human/CALR3/CALR3-uniprot.txt "Tissue enriched (testis)"] (HPA)
 - Originally identified as a novel testis calreticulin isoform.
-  [PMID:12384296 "Identification of a novel calreticulin isoform (Crt2) in human and mouse"]
+  "Identification of a novel calreticulin isoform (Crt2) in human and mouse" (PMID:12384296)
 
 ## Function
 - During spermatogenesis, CALR3 (calsperin) acts as a (lectin-independent) molecular chaperone
   for specific client proteins such as ADAM3, and is required for sperm fertility.
-  [file:human/CALR3/CALR3-uniprot.txt FUNCTION "During spermatogenesis, may act as a
-  lectin-independent chaperone for specific client proteins such as ADAM3. Required for sperm
-  fertility (By similarity)"]. This is established largely in mouse (Calr3 knockout males are
+  [source: file:human/CALR3/CALR3-uniprot.txt "During spermatogenesis, may act as a lectin-independent chaperone for specific client proteins such as ADAM3. Required for sperm fertility (By similarity)"] (FUNCTION). This is established largely in mouse (Calr3 knockout males are
   infertile, fail to process/transport ADAM3); the human function is by similarity.
 - Belongs to the chaperone keyword set; predicted unfolded protein binding (InterPro IEA
   GO:0051082) and protein folding chaperone (Ensembl ortholog transfer GO:0044183).
-  [file:human/CALR3/CALR3-uniprot.txt KW "Chaperone"; DR GO lines]
+  [source: file:human/CALR3/CALR3-uniprot.txt "Chaperone"] (KW) (DR GO lines)
 
 ## Calcium binding — KEY NEGATIVE RESULT
 - Unlike calreticulin-1, CALR3/CRT-2 is NOT a Ca2+-binding protein. Stains-all staining
   (a method to detect Ca2+-binding proteins) failed to stain HA-CRT-2 immunoprecipitate
-  while HA-CRT-1 stained blue. [PMID:21590275 abstract "Stains-all staining ... could not
-  stain the immunoprecipitate of HA-CRT-2, although HA-CRT-1 immunoprecipitate was stained
-  blue ... CRT-2 capacity for Ca(2+)-binding may be absent or much lower than that of CRT-1"]
+  while HA-CRT-1 stained blue. [source: PMID:21590275 "Stains-all staining ... could not stain the immunoprecipitate of HA-CRT-2, although HA-CRT-1 immunoprecipitate was stained blue ... CRT-2 capacity for Ca(2+)-binding may be absent or much lower than that of CRT-1"] (abstract)
 - UniProt FUNCTION concurs: "CALR3 capacity for calcium-binding may be absent or much lower
   than that of CALR. {ECO:0000269|PubMed:21590275}".
 - GOA therefore carries a NOT|enables GO:0005509 calcium ion binding (IDA, PMID:21590275).
@@ -48,16 +43,12 @@ UniProt: Q96L12 (CALR3_HUMAN), 384 aa, gene CALR3 (synonym CRT2), HGNC:20407, ch
 ## Subcellular localization
 - ER lumen, confirmed experimentally: immunofluorescence shows reticular/nuclear-envelope
   pattern colocalizing with calnexin and PDI; immunoEM confirms ER lumen localization.
-  [PMID:21590275 "labeling for HA-CRT-2 was seen as a reticular network with a nuclear
-  envelope pattern that colocalized with calnexin and protein disulfide isomerase.
-  Immunoelectron microscopy confirmed that HA-CRT-2 was localized in the lumen of the
-  endoplasmic reticulum"]
+  [source: PMID:21590275 "labeling for HA-CRT-2 was seen as a reticular network with a nuclear envelope pattern that colocalized with calnexin and protein disulfide isomerase. Immunoelectron microscopy confirmed that HA-CRT-2 was localized in the lumen of the endoplasmic reticulum"]
 - The "nuclear envelope" GO:0005635 IDA annotation reflects the nuclear-envelope component
   of the continuous ER membrane network (the outer nuclear membrane is contiguous with the ER);
   it is real but represents the ER network appearance rather than a distinct nuclear-envelope
   function. ER lumen is the primary, core location.
-  [file:human/CALR3/CALR3-uniprot.txt SUBCELLULAR LOCATION "Endoplasmic reticulum lumen
-  {ECO:0000255|PROSITE-ProRule:PRU10138, ECO:0000269|PubMed:21590275}"]
+  [source: file:human/CALR3/CALR3-uniprot.txt "Endoplasmic reticulum lumen {ECO:0000255|PROSITE-ProRule:PRU10138, ECO:0000269|PubMed:21590275}"] (SUBCELLULAR LOCATION)
 
 ## Annotation assessment summary
 - Core: ER-lumen molecular chaperone (calreticulin family) functioning in spermatogenesis

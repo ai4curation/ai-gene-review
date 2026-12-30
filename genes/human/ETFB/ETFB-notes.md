@@ -10,9 +10,9 @@ oxidoreductase (ETFDH) and thence to the respiratory-chain ubiquinone pool.
 Supporting text:
 - [source: file:human/ETFB/ETFB-uniprot.txt "Heterodimeric electron transfer flavoprotein that accepts electrons from several mitochondrial dehydrogenases, including acyl-CoA dehydrogenases, glutaryl-CoA and sarcosine dehydrogenase"] (P38117 FUNCTION)
 - [source: file:human/ETFB/ETFB-uniprot.txt "It transfers the electrons to the main mitochondrial respiratory chain via ETF-ubiquinone oxidoreductase"] (P38117 FUNCTION)
-- [PMID:8962055 abstract "They function as electron shuttles between primary flavoprotein dehydrogenases involved in mitochondrial fatty acid and amino acid catabolism and the membrane-bound electron transfer flavoprotein ubiquinone oxidoreductase."]
-- [PMID:25416781 "ETF acts as a mobile electron carrier that shuttles electrons between several FAD-containing dehydrogenases present in the mitochondrial matrix and the membrane-bound ETF:quinone oxidoreductase"]
-- [PMID:25416781 "in addition to complexes I and II, it is the third major provider of electrons to the ubiquinone pool of the mitochondrial respiratory chain"]
+- [source: PMID:8962055 "They function as electron shuttles between primary flavoprotein dehydrogenases involved in mitochondrial fatty acid and amino acid catabolism and the membrane-bound electron transfer flavoprotein ubiquinone oxidoreductase."] (abstract)
+- [source: PMID:25416781 "ETF acts as a mobile electron carrier that shuttles electrons between several FAD-containing dehydrogenases present in the mitochondrial matrix and the membrane-bound ETF:quinone oxidoreductase"]
+- [source: PMID:25416781 "in addition to complexes I and II, it is the third major provider of electrons to the ubiquinone pool of the mitochondrial respiratory chain"]
 
 ## Structure / domain / role of beta subunit
 - Heterodimer: two domains from alpha, third domain entirely from beta; FAD lies in a cleft
@@ -27,7 +27,7 @@ Supporting text:
 ## Localization
 - Mitochondrial matrix. UniProt SUBCELLULAR LOCATION: "Mitochondrion matrix".
 - Imported into matrix; unusual in lacking a cleavable leader peptide; energy-dependent import
-  [PMID:8504797 "the cDNA-encoded beta-ETF polypeptide contains the information necessary to reach the mitochondrial matrix"].
+  [source: PMID:8504797 "the cDNA-encoded beta-ETF polypeptide contains the information necessary to reach the mitochondrial matrix"].
 - Reactome notes ETF resides on the matrix face of the mitochondrial inner membrane [R-HSA-169260].
 - HPA IDA (GO_REF:0000052) and HTP mito proteome (PMID:34800366) both mitochondrion.
 

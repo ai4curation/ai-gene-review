@@ -13,8 +13,7 @@ Sources read:
 - No PubMed searches were needed beyond the cached set.
 
 Key findings:
-- Core: Gs-coupled dopamine receptor [PMID:1826762 "As with D1, the dopamine D5 receptor stimulates adenylyl
-  cyclase activity."], with tenfold higher dopamine affinity than D1.
+- Core: Gs-coupled dopamine receptor [source: PMID:1826762 "As with D1, the dopamine D5 receptor stimulates adenylyl cyclase activity."], with tenfold higher dopamine affinity than D1.
 - Plasma membrane delivery needs N-glycosylation at Asn7 [PMID:10531415]; concentrated on primary cilia
   [PMID:20531939, PMID:28154160] (kept as non-core; the general cilium row MODIFY to non-motile cilium).
 - Blood pressure / NADPH oxidase role from D5-/- mice and HEK293 cells [PMID:16352863]; the ROS metabolic

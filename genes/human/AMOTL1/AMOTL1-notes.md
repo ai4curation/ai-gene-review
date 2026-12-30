@@ -3,7 +3,7 @@
 ## 2026-10-04: PAINT/affinage review
 
 AMOTL1 is a tight-junction scaffold of the angiomotin family.
-- **YAP1:** [PMID:21187284 "We demonstrate that AMOTL1 and AMOTL2 can regulate YAP1 cytoplasm-to-nucleus translocation through direct protein-protein interaction, which can occur independent of YAP1 phosphorylation status."]
+- **YAP1:** [source: PMID:21187284 "We demonstrate that AMOTL1 and AMOTL2 can regulate YAP1 cytoplasm-to-nucleus translocation through direct protein-protein interaction, which can occur independent of YAP1 phosphorylation status."]
 - **PDZ motif:** the C-terminus is ...EVLI, a class II PDZ-binding motif.
 
 Decisions:

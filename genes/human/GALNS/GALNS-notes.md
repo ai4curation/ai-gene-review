@@ -11,7 +11,7 @@ Deep research: falcon provider was out of credits (HTTP 402) at the time of this
 - **Molecular function.** GALNS is a lysosomal sulfatase that hydrolytically removes the 6-O-sulfate
   group from two terminal sugars: N-acetyl-D-galactosamine-6-sulfate (in chondroitin-6-sulfate) and
   D-galactose-6-sulfate (in keratan sulfate). EC 3.1.6.4.
-  [PMID:22940367 "removes sulfate groups from a terminal N-acetylgalactosamine-6-sulfate (or galactose-6-sulfate) in mucopolysaccharides such as keratan sulfate and chondroitin-6-sulfate"]
+  [source: PMID:22940367 "removes sulfate groups from a terminal N-acetylgalactosamine-6-sulfate (or galactose-6-sulfate) in mucopolysaccharides such as keratan sulfate and chondroitin-6-sulfate"]
   UniProt CATALYTIC ACTIVITY: "Hydrolysis of the 6-sulfate groups of the N-acetyl-D-galactosamine 6-sulfate
   units of chondroitin sulfate and of the D-galactose 6-sulfate units of keratan sulfate."
   The GO term GO:0043890 "N-acetylgalactosamine-6-sulfatase activity" has a definition that matches
@@ -20,7 +20,7 @@ Deep research: falcon provider was out of credits (HTTP 402) at the time of this
 - **Formylglycine dependence.** Like all sulfatases, GALNS requires post-translational conversion of an
   active-site cysteine (Cys79, in a CXPXR motif) to Cα-formylglycine (3-oxoalanine), catalysed by the
   formylglycine-generating enzyme SUMF1/FGE; this modified residue is the catalytic nucleophile.
-  [PMID:22940367 "FGE recognizes this motif and converts Cys 79 into a formylglycine aldehyde"]
+  [source: PMID:22940367 "FGE recognizes this motif and converts Cys 79 into a formylglycine aldehyde"]
   SUMF1 is the master regulator of all 17 human sulfatases; loss of SUMF1 causes multiple sulfatase
   deficiency. SUMF2 modulates (dampens) SUMF1 enhancement of sulfatase activity [PMID:15962010].
 
@@ -28,7 +28,7 @@ Deep research: falcon provider was out of credits (HTTP 402) at the time of this
   formylglycine nucleophile [PMID:22940367]. Two N-glycosylation sites (Asn204, Asn423); three disulfide bonds.
 
 - **Localisation.** Lysosome / lysosomal lumen. Immunostaining in cultured lung fibroblasts confirms
-  lysosomal localisation [PMID:30760748 "GALNS indeed showed a lysosomal localization in both ever smokers and COPD patients"].
+  lysosomal localisation [source: PMID:30760748 "GALNS indeed showed a lysosomal localization in both ever smokers and COPD patients"].
   As a secreted lysosomal hydrolase it is also detected extracellularly (extracellular exosome HDA
   PMID:23533145; extracellular region / azurophil granule lumen via neutrophil degranulation Reactome).
 

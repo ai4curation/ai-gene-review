@@ -5,22 +5,22 @@ UniProt: O94925 (GLSK_HUMAN), "Glutaminase kidney isoform, mitochondrial"; gene 
 ## Identity and core biochemistry
 
 GLS is the kidney-type / phosphate-activated glutaminase. Two catalytically active isoforms exist by alternative splicing: **KGA** (isoform 1, O94925-1) and **GAC / Glutaminase C** (isoform 3, O94925-3); a third splice product **GAM** (isoform 2, O94925-2) lacks catalytic activity.
-- Catalytic reaction (UniProt CATALYTIC ACTIVITY): [file:human/GLS/GLS-uniprot.txt "Reaction=L-glutamine + H2O = L-glutamate + NH4(+)"]; EC=3.5.1.2; Rhea:RHEA:15889.
-- FUNCTION (UniProt): [file:human/GLS/GLS-uniprot.txt "Catalyzes the first reaction in the primary pathway for the"] renal catabolism of glutamine; plays a role in maintaining acid-base homeostasis; regulates the levels of the neurotransmitter glutamate.
-- Isoform 2 (GAM): [file:human/GLS/GLS-uniprot.txt "Lacks catalytic activity."]
-- [PMID:22049910 "Glutaminase (GLS1/2) catalyzes the conversion of L-glutamine to L-glutamate and ammonia."]
-- [PMID:24451979 "Glutaminase controls the first step in the glutaminolysis pathway by converting glutamine (Gln) to glutamate (Glu), with subsequent enzymatic reactions generating aspartate, malate, pyruvate, citrate, alanine, and lactate"] — feeds glutamate into the TCA cycle (glutaminolysis/anaplerosis).
-- [PMID:11015561 "One isoform contains an open reading frame with high homology with the rat kidney-type glutaminase, suggesting that this isoform represents the human kidney-type glutaminase, hKGA."] and the catalytically inactive hGAM is muscle-specific.
+- Catalytic reaction (UniProt CATALYTIC ACTIVITY): [source: file:human/GLS/GLS-uniprot.txt "Reaction=L-glutamine + H2O = L-glutamate + NH4(+)"]; EC=3.5.1.2; Rhea:RHEA:15889.
+- FUNCTION (UniProt): [source: file:human/GLS/GLS-uniprot.txt "Catalyzes the first reaction in the primary pathway for the"] renal catabolism of glutamine; plays a role in maintaining acid-base homeostasis; regulates the levels of the neurotransmitter glutamate.
+- Isoform 2 (GAM): [source: file:human/GLS/GLS-uniprot.txt "Lacks catalytic activity."]
+- [source: PMID:22049910 "Glutaminase (GLS1/2) catalyzes the conversion of L-glutamine to L-glutamate and ammonia."]
+- [source: PMID:24451979 "Glutaminase controls the first step in the glutaminolysis pathway by converting glutamine (Gln) to glutamate (Glu), with subsequent enzymatic reactions generating aspartate, malate, pyruvate, citrate, alanine, and lactate"] — feeds glutamate into the TCA cycle (glutaminolysis/anaplerosis).
+- [source: PMID:11015561 "One isoform contains an open reading frame with high homology with the rat kidney-type glutaminase, suggesting that this isoform represents the human kidney-type glutaminase, hKGA."] and the catalytically inactive hGAM is muscle-specific.
 
 ## Subcellular location
 
 Mitochondrion; the mature enzyme is generated from a ~74-kDa cytosolic precursor imported and processed by the mitochondrial-processing peptidase (MPP) to 68-/65-kDa matrix chains.
-- [file:human/GLS/GLS-uniprot.txt "The 74-kDa cytosolic precursor is"] translocated into the mitochondria and processed... to yield the mature 68- and 65-kDa subunits.
-- Matrix chains: [file:human/GLS/GLS-uniprot.txt "Mitochondrion matrix {ECO:0000250|UniProtKB:P13264}."]
-- GAC is distinctly mitochondrial: [PMID:22228304 "GAC is distinctly mitochondrial"].
-- Brain GA cDNA encodes a protein with an N-terminal mitochondrial targeting signal: [PMID:10719215 "N-terminal mitochondrial targeting signal"].
+- [source: file:human/GLS/GLS-uniprot.txt "The 74-kDa cytosolic precursor is"] translocated into the mitochondria and processed... to yield the mature 68- and 65-kDa subunits.
+- Matrix chains: [source: file:human/GLS/GLS-uniprot.txt "Mitochondrion matrix {ECO:0000250|UniProtKB:P13264}."]
+- GAC is distinctly mitochondrial: [source: PMID:22228304 "GAC is distinctly mitochondrial"].
+- Brain GA cDNA encodes a protein with an N-terminal mitochondrial targeting signal: [source: PMID:10719215 "N-terminal mitochondrial targeting signal"].
 - KGA can be relocalised from mitochondria to neurite terminals by ATCAY/Caytaxin: [source: PMID:16899818 "relocalised KGA from the mitochondria to neurite terminals"].
-- The cytosol annotation (GO:0005829, IEA UniProtKB-SubCell) reflects the cytosolic precursor stage of isoform 1 before mitochondrial import ([file:human/GLS/GLS-uniprot.txt "Cytoplasm, cytosol"]); it is a real but non-core, transient localization.
+- The cytosol annotation (GO:0005829, IEA UniProtKB-SubCell) reflects the cytosolic precursor stage of isoform 1 before mitochondrial import ([source: file:human/GLS/GLS-uniprot.txt "Cytoplasm, cytosol"]); it is a real but non-core, transient localization.
 
 ## Quaternary structure / regulation
 

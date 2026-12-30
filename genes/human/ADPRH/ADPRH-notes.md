@@ -39,13 +39,8 @@ UniProt is explicit and residue-anchored:
 - **No `SUBCELLULAR LOCATION` comment at all**, and no `SIGNAL` or `TRANSMEM` feature.
 
 The primary source is unambiguous about specificity:
-[PMID:30472116 "Whereas ARH1 is specific for the N-glycolytic linkage of mono(ADP-ribosylated)
-arginines, ARH3 specifically cleaves the O-glycolytic linkage of mono(ADP-ribosylated) serine
-and, at least in vitro, other linkages as well, such as those in poly(ADP-ribose) chains."]
-and its Figure 1A legend [PMID:30472116 "Arginine de-modification is catalyzed by ARH1,
-PARylation is removed by PARG and to a lesser extend ARH3, MARylation on glutamate/aspartate
-residues is hydrolyzed by macrodomain proteins, whereas the terminal modification on serine
-residues is removed by ARH3."].
+[source: PMID:30472116 "Whereas ARH1 is specific for the N-glycolytic linkage of mono(ADP-ribosylated) arginines, ARH3 specifically cleaves the O-glycolytic linkage of mono(ADP-ribosylated) serine and, at least in vitro, other linkages as well, such as those in poly(ADP-ribose) chains."]
+and its Figure 1A legend [source: PMID:30472116 "Arginine de-modification is catalyzed by ARH1, PARylation is removed by PARG and to a lesser extend ARH3, MARylation on glutamate/aspartate residues is hydrolyzed by macrodomain proteins, whereas the terminal modification on serine residues is removed by ARH3."].
 
 **GO:0003875's definition matches the measured reaction exactly** — "Catalysis of the
 reactions: H2O + N(omega)-(ADP-D-ribosyl)-L-arginyl-[protein] = ADP-D-ribose +
@@ -129,16 +124,9 @@ Three findings, in order of strength.
 ADPRH is the eraser half of a cycle whose writer is the arginine-specific transferase ARTC1
 and, pathologically, cholera toxin:
 
-- Gsα: [PMID:17526733 "Effects of intoxication on murine ADPRH-/- cells were greater than
-  those on wild-type cells and were significantly reduced by overexpression of wild-type
-  ADPRH in ADPRH-/- cells, as evidenced by both ADP-ribose-arginine content and Gsalpha
-  modification."]
-- TRIM72/MG53: [PMID:30429362 "The membrane repair protein TRIM72 was identified as a
-  substrate for ART1 and ARH1; ADP-ribosylated TRIM72 levels were greater in ARH1-deficient
-  mice following ischemia/reperfusion injury."]
-- Tumour suppression: [PMID:21697277 "More significantly, ARH1(-/-) and ARH1(+/-) mice
-  spontaneously developed lymphomas, adenocarcinomas, and metastases more frequently than
-  wild-type ARH1(+/+) mice."]
+- Gsα: [source: PMID:17526733 "Effects of intoxication on murine ADPRH-/- cells were greater than those on wild-type cells and were significantly reduced by overexpression of wild-type ADPRH in ADPRH-/- cells, as evidenced by both ADP-ribose-arginine content and Gsalpha modification."]
+- TRIM72/MG53: [source: PMID:30429362 "The membrane repair protein TRIM72 was identified as a substrate for ART1 and ARH1; ADP-ribosylated TRIM72 levels were greater in ARH1-deficient mice following ischemia/reperfusion injury."]
+- Tumour suppression: [source: PMID:21697277 "More significantly, ARH1(-/-) and ARH1(+/-) mice spontaneously developed lymphomas, adenocarcinomas, and metastases more frequently than wild-type ARH1(+/+) mice."]
 
 None of these is in GOA for the human gene. They are mouse-knockout phenotypes, so they are
 recorded as suggested experiments/questions rather than proposed human annotations.
@@ -155,9 +143,7 @@ the only experiment on your gene".
 UniProt records a second catalytic activity with experimental evidence:
 `Reaction=alpha-NAD(+) + H2O = ADP-D-ribose + nicotinamide + H(+)`, `Rhea:RHEA:68792`,
 `ChEBI:CHEBI:77017`, `ECO:0000269|PubMed:31599159`. The paper is explicit that the
-stereochemistry is the point: [PMID:31599159 "Here, we report that ARH1, ARH3, and macrodomain
-proteins (i.e., MacroD1, MacroD2, C6orf130 (TARG1), Af1521, hydrolyzed α-NAD+ but not
-β-NAD+."]
+stereochemistry is the point: [source: PMID:31599159 "Here, we report that ARH1, ARH3, and macrodomain proteins (i.e., MacroD1, MacroD2, C6orf130 (TARG1), Af1521, hydrolyzed α-NAD+ but not β-NAD+."]
 
 `GO:0003953 NAD+ nucleosidase activity` is **not** the right term and this is a label trap:
 its definition is "Catalysis of the reaction: NAD+ + H2O = ADP-D-ribose + nicotinamide + H+"
@@ -184,10 +170,7 @@ so it is a single curator call, not a bulk import.
 
 Reading it: the paper is *"Immunohistochemical localization of ADP-ribosylarginine hydrolase in
 rodent CNS"*, and its content is overwhelmingly **intracellular** neuronal staining. The
-extracellular claim rests on one western blot of a body fluid: [PMID:9037477 "On Western blot
-analysis of rat cerebrospinal fluid (CSF), the anti-AAH antibodies recognized a protein with a
-molecular mass of 38 kDa."], and the authors' own summary is [PMID:9037477 "the presence of
-extracellular AAH in rat CSF."].
+extracellular claim rests on one western blot of a body fluid: [source: PMID:9037477 "On Western blot analysis of rat cerebrospinal fluid (CSF), the anti-AAH antibodies recognized a protein with a molecular mass of 38 kDa."], and the authors' own summary is [source: PMID:9037477 "the presence of extracellular AAH in rat CSF."].
 
 I am not overruling RGD's IDA on the rat gene — I have only the abstract. What I am reviewing
 is the *projection onto human*, and it is weak in three independent ways: ADPRH has no signal
@@ -205,12 +188,9 @@ IEA:Ensembl` — `GO:0005615` was **obsoleted 2026-03-06** and `replaced_by GO:0
 ## Potassium
 
 `GO:0030955 potassium ion binding`, `IDA`, `PMID:19407395`. The claim is real:
-[PMID:19407395 "hARH1 has been cloned, expressed heterologously in Escherichia coli, purified
-and crystallized in complex with K(+) and ADP."] and PDB 3HFW's
+[source: PMID:19407395 "hARH1 has been cloned, expressed heterologously in Escherichia coli, purified and crystallized in complex with K(+) and ADP."] and PDB 3HFW's
 `nonpolymer_bound_components` are exactly `['K', 'MG']`. But the K+ came from the
-crystallisation cocktail — [PMID:19407395 "A prerequisite for obtaining well diffracting
-crystals was the performance of X-ray fluorescence analysis on poorly diffracting apo hARH1
-crystals, which revealed the presence of trace amounts of K(+) in the crystal."] — and it does
+crystallisation cocktail — [source: PMID:19407395 "A prerequisite for obtaining well diffracting crystals was the performance of X-ray fluorescence analysis on poorly diffracting apo hARH1 crystals, which revealed the presence of trace amounts of K(+) in the crystal."] — and it does
 **not** recur: 6G28 (1.23 Å) and 6IUX (1.20 Å) both contain only `AR6` + `MG`. UniProt records
 six Mg2+ `BINDING` features and **no K+ feature**, and names only Mg2+ in `COFACTOR`.
 
@@ -324,8 +304,7 @@ these; the error is in the joins."*
 Fixed three ways, not just by swapping text:
 
 1. `PMID:30472116`'s cached full text has an on-point sentence and it is now quoted:
-   [PMID:30472116 "The active sites of hARH1 and LchARH3 are structurally very similar and
-   contain residues for the coordination of two Mg2+ ions."]
+   [source: PMID:30472116 "The active sites of hARH1 and LchARH3 are structurally very similar and contain residues for the coordination of two Mg2+ ions."]
 2. `PMID:19407395`'s cache is **abstract-only and contains no magnesium mention at all**
    (`grep -ci 'magnesium|Mg2+|Mg(2'` returns 0), so no better quote exists in it. Rather than
    leave a quote that cannot carry the claim, the census script was extended to query RCSB for

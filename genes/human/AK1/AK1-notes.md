@@ -25,59 +25,36 @@
 ### What AK1 is
 
 - The major cytosolic adenylate kinase: 194 residues, N-acetylated, monomeric
-  [PMID:183954 "Human adenylate kinase (isoenzyme AK-1-1) from skeletal muscle is a single
-  polypeptide chain of 194 amino-acid residues with an acetylmethionine at the N-terminus
-  and a lysine at the C-terminus."].
-- Reaction ATP + AMP = 2 ADP, reversible [Reactome:R-HSA-74220 "Cytosolic adenylate kinase 1
-  (AK1) catalyzes the reversible reactions of AMP and dAMP with ATP to form ADP and dADP
-  respectively, plus ADP"]. dAMP is a poor substrate by affinity: UniProt records KM 2.4 mM
+  [source: PMID:183954 "Human adenylate kinase (isoenzyme AK-1-1) from skeletal muscle is a single polypeptide chain of 194 amino-acid residues with an acetylmethionine at the N-terminus and a lysine at the C-terminus."].
+- Reaction ATP + AMP = 2 ADP, reversible [source: Reactome:R-HSA-74220 "Cytosolic adenylate kinase 1 (AK1) catalyzes the reversible reactions of AMP and dAMP with ATP to form ADP and dADP respectively, plus ADP"]. dAMP is a poor substrate by affinity: UniProt records KM 2.4 mM
   for AMP and 18.1 mM for dAMP from PMID:21080915.
 - AK7 and AK8 are more efficient AMP kinases per enzyme than AK1, which is nevertheless "the
-  major cytosolic isoform" [PMID:21080915 "proved to be more efficient in AMP phosphorylation
-  as compared with the major cytosolic isoform AK1"].
+  major cytosolic isoform" [source: PMID:21080915 "proved to be more efficient in AMP phosphorylation as compared with the major cytosolic isoform AK1"].
 - Broad in vitro phosphotransferase activity, including NDP kinase activity, was reported for
-  several AKs in the AK9 paper [PMID:23416111 "A number of previously characterized adenylate
-  kinases were also tested and found to possess a broad phosphotransferase activity similar
-  to AK9."]. The cached record is the abstract only; it gives no rates for AK1. The sibling
+  several AKs in the AK9 paper [source: PMID:23416111 "A number of previously characterized adenylate kinases were also tested and found to possess a broad phosphotransferase activity similar to AK9."]. The cached record is the abstract only; it gives no rates for AK1. The sibling
   review of CMPK1 marks the same row from the same paper MARK_AS_OVER_ANNOTATED (dedicated NME
   NDP kinases exist); I follow it for consistency.
 - Thiamine triphosphate synthesis, which UniProt lists "at a very low rate" by similarity to
-  chicken AK1, is not a physiological role in mouse [PMID:12379473 "AK1 knockout mice have
-  normal ThTP levels in skeletal muscle, heart, brain, liver and kidney, demonstrating that
-  AK1 is not responsible for ThTP synthesis in those tissues."]. No GOA row claims it.
+  chicken AK1, is not a physiological role in mouse [source: PMID:12379473 "AK1 knockout mice have normal ThTP levels in skeletal muscle, heart, brain, liver and kidney, demonstrating that AK1 is not responsible for ThTP synthesis in those tissues."]. No GOA row claims it.
 
 ### Physiology from the Ak1 knockout mouse
 
-- Skeletal muscle: contraction is maintained but costs more ATP [PMID:11101510 "A maintained
-  contractile performance of AK1-deficient muscles was associated with higher ATP turnover
-  rate and larger amounts of ATP consumed per contraction."]; other phosphotransfer routes are
-  up-regulated. Conclusion of the authors: [PMID:11101510 "AK1-catalyzed phosphotransfer is
-  essential in the maintenance of cellular energetic economy, enabling skeletal muscle to
-  perform at the lowest metabolic cost."]
-- Heart: [PMID:11006295 "In hearts with a null mutation of the AK1 gene, which encodes the
-  major AK isoform, total AK activity and beta-phosphoryl transfer was reduced by 94% and
-  36%, respectively."]; normal at rest, compromised under hypoxia [PMID:11006295 "under
-  hypoxia AK1-knockout hearts display compromised energetics and impaired cardioprotective
-  signaling"].
+- Skeletal muscle: contraction is maintained but costs more ATP [source: PMID:11101510 "A maintained contractile performance of AK1-deficient muscles was associated with higher ATP turnover rate and larger amounts of ATP consumed per contraction."]; other phosphotransfer routes are
+  up-regulated. Conclusion of the authors: [source: PMID:11101510 "AK1-catalyzed phosphotransfer is essential in the maintenance of cellular energetic economy, enabling skeletal muscle to perform at the lowest metabolic cost."]
+- Heart: [source: PMID:11006295 "In hearts with a null mutation of the AK1 gene, which encodes the major AK isoform, total AK activity and beta-phosphoryl transfer was reduced by 94% and 36%, respectively."]; normal at rest, compromised under hypoxia [source: PMID:11006295 "under hypoxia AK1-knockout hearts display compromised energetics and impaired cardioprotective signaling"].
 - Muscle remodelling in the knockout: more glycolytic phosphotransfer and, in fast-twitch
   muscle, doubled intermyofibrillar mitochondrial volume [PMID:12562761].
 - AMP signalling: contraction-induced AMPK phosphorylation is blunted without AK1
-  [PMID:16195390 "AMPK phosphorylation with contractions was clearly increased in WT muscles
-  (4.0 +/- 1.1 above resting values), but did not change noticeably with AK deficiency"].
+  [source: PMID:16195390 "AMPK phosphorylation with contractions was clearly increased in WT muscles (4.0 +/- 1.1 above resting values), but did not change noticeably with AK deficiency"].
   This is AK1 making the AMP signal; it is not AK1 regulating AMPK directly.
-- K-ATP channel metabolic sensing depends on AK phosphotransfer [PMID:11390963 "Adenylate
-  kinase associates with the K(ATP) channel complex, anchoring cellular phosphotransfer
-  networks and facilitating delivery of mitochondrial signals to the membrane environment."]
+- K-ATP channel metabolic sensing depends on AK phosphotransfer [source: PMID:11390963 "Adenylate kinase associates with the K(ATP) channel complex, anchoring cellular phosphotransfer networks and facilitating delivery of mitochondrial signals to the membrane environment."]
 - None of the cached knockout abstracts reports red-cell indices. Whether the Ak1 knockout
   mouse has haemolytic anaemia is a gap I could not close from the cache (question put to
   OpenScientist, below).
 
 ### Isoforms and locations
 
-- AK1beta: an alternative first exon gives a membrane-bound isoform [PMID:10557075 "The
-  AK1beta protein differs from cytoplasmic AK1 by having 18 extra amino acids at the
-  N-terminus. The extra residues in AK1beta provide a consensus signal for N-terminal
-  myristoylation; as expected, AK1beta was shown to localize to the plasma membrane."]. It
+- AK1beta: an alternative first exon gives a membrane-bound isoform [source: PMID:10557075 "The AK1beta protein differs from cytoplasmic AK1 by having 18 extra amino acids at the N-terminus. The extra residues in AK1beta provide a consensus signal for N-terminal myristoylation; as expected, AK1beta was shown to localize to the plasma membrane."]. It
   is p53-inducible in mouse and human cells (same abstract). In mouse brain both isoforms
   are neuronal and AK1beta couples to K-ATP channels in transfected cells [PMID:14977170].
 - The reviewed UniProt entry P00568 lists no alternative products. My isoform script finds
@@ -86,14 +63,11 @@
   consensus (bioinformatics RESULTS section 5). Recorded as a `functional_isoforms` entry
   with a MISSING_ISOFORM source defect for UniProt. Residues in AK1beta are canonical + 16;
   every residue number in this review is canonical P00568 numbering.
-- Sperm flagellum (mouse): [PMID:16790685 "AK1 was first seen in condensing spermatids and
-  was associated with the outer microtubular doublets and outer dense fibers of sperm."] The
+- Sperm flagellum (mouse): [source: PMID:16790685 "AK1 was first seen in condensing spermatids and was associated with the outer microtubular doublets and outer dense fibers of sperm."] The
   human GOA rows for sperm flagellum and outer dense fiber are Ensembl Compara transfers of
   this mouse result. No human data found.
 - Extracellular AK1: secreted from C2C12 myotubes [PMID:18446060] and present in human
-  serum, where it interconverts circulating ADP [PMID:22637533 "This phosphotransfer
-  reaction was diminished markedly in serum from knockout mice lacking the major AK isoform,
-  AK1, and in human serum immunodepleted of AK1."]. Interesting, but I did not propose an
+  serum, where it interconverts circulating ADP [source: PMID:22637533 "This phosphotransfer reaction was diminished markedly in serum from knockout mice lacking the major AK isoform, AK1, and in human serum immunodepleted of AK1."]. Interesting, but I did not propose an
   extracellular-space annotation: the release route is unknown and one immunodepletion
   experiment is thin support for a location row. Left as a suggested question.
 
@@ -117,21 +91,15 @@ Reported alleles, all checked against NM_000476.3 by `01_variant_consequences.py
 | c.518T>G | p.Val173Gly (computed; cache has title only) | not stated in cache | PMID:37782390 |
 | c.464del | p.Lys155ArgfsTer39 | homozygous (plus thalassaemia trait) | PMID:40016400 |
 
-- Functional data on recombinant human enzymes [PMID:17662886 "Four mutant enzymes
-  (Gly40Arg, Gly64Arg, Arg128Trp, Asp140del) were severely affected in activity, displaying
-  a catalytic efficiency of four orders of magnitude lower than the wild-type; one
-  (Tyr164Cys) was grossly perturbed in protein stability."]. This matches the structural
+- Functional data on recombinant human enzymes [source: PMID:17662886 "Four mutant enzymes (Gly40Arg, Gly64Arg, Arg128Trp, Asp140del) were severely affected in activity, displaying a catalytic efficiency of four orders of magnitude lower than the wild-type; one (Tyr164Cys) was grossly perturbed in protein stability."]. This matches the structural
   split my scripts find: the first four are at the nucleotide or the LID arginine network,
   Tyr164 is buried (rSASA 0.01) and 11.8 A from the ligand.
-- Arg128Trp in the chicken enzyme: [PMID:2542324 "The mutant chicken AK1 expressed in
-  Escherichia coli showed a reduced catalytic activity as well as a decreased solubility"].
-- Arg97Trp is a hypomorph in vitro, not a null [PMID:43093599 "R97W exhibited an
-  approximately 89% reduction in catalytic efficiency and markedly decreased binding
-  affinities for Mg2+·ATP, AMP, and Mg2+·ADP."], with a more open NMP domain; my centroid
+- Arg128Trp in the chicken enzyme: [source: PMID:2542324 "The mutant chicken AK1 expressed in Escherichia coli showed a reduced catalytic activity as well as a decreased solubility"].
+- Arg97Trp is a hypomorph in vitro, not a null [source: PMID:43093599 "R97W exhibited an approximately 89% reduction in catalytic efficiency and markedly decreased binding affinities for Mg2+·ATP, AMP, and Mg2+·ADP."], with a more open NMP domain; my centroid
   measurements on the deposited NMR ensembles (8X1G vs 7X7S) agree (NMP-LID 23.4 vs 18.9 A).
   It is also the most frequent disease allele in gnomAD (40 alleles, no homozygotes).
 - Inheritance and dosage: carriers have about half-normal activity and are well
-  [PMID:9432020 "Her parents and brother had approximately 50% normal AK activity"]. gnomAD:
+  [source: PMID:9432020 "Her parents and brother had approximately 50% normal AK activity"]. gnomAD:
   pLI 0.009, LoF o/e 0.54, 31 observed high-confidence LoF variants (98 alleles) and no LoF homozygote. So:
   recessive loss of function; no hint of dominant-negative or gain of function, and the
   enzyme is a monomer.
@@ -144,16 +112,10 @@ Reported alleles, all checked against NM_000476.3 by `01_variant_consequences.py
 
 ### The open question: is AK1 loss sufficient for haemolysis?
 
-- Against simple sufficiency: [PMID:6308059 "A child with hemolytic anemia was found to have
-  severe erythrocyte adenylate kinase (AK) deficiency, but an equally enzyme-deficient
-  sibling had no evidence of hemolysis."] and [PMID:1646049 "These additional biochemical
-  defects in the AK-deficient RBC further support the concept that AK deficiency per se may
-  not cause hemolytic anemia."] Both predate molecular diagnosis; the genotypes of those
+- Against simple sufficiency: [source: PMID:6308059 "A child with hemolytic anemia was found to have severe erythrocyte adenylate kinase (AK) deficiency, but an equally enzyme-deficient sibling had no evidence of hemolysis."] and [source: PMID:1646049 "These additional biochemical defects in the AK-deficient RBC further support the concept that AK deficiency per se may not cause hemolytic anemia."] Both predate molecular diagnosis; the genotypes of those
   families are unknown.
 - For causality: every molecularly characterised family has biallelic damaging AK1
-  variants, the recombinant enzymes are defective [PMID:17662886 "The altered properties
-  displayed by the mutant enzymes support the cause-effect relationship between AK1 mutations
-  and hemolytic anemia."], and severity is not obviously tied to residual activity (a
+  variants, the recombinant enzymes are defective [source: PMID:17662886 "The altered properties displayed by the mutant enzymes support the cause-effect relationship between AK1 mutations and hemolytic anemia."], and severity is not obviously tied to residual activity (a
   patient with 44% activity and an altered enzyme had haemolysis, PMID:6305188).
 - The red cell has residual ADP-forming capacity without AK1 (about 1/2,000 of normal),
   attributed to AK2 or guanylate kinase [PMID:6308059]. How the cell's adenine nucleotide

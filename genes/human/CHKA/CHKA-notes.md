@@ -12,12 +12,12 @@ phosphorylation of choline by ATP to give phosphocholine (+ ADP), Mg2+-dependent
 - "Choline kinase, responsible for the phosphorylation of choline to phosphocholine
   as the first step of the CDP-choline pathway for the biosynthesis of
   phosphatidylcholine, has been recognized as a new target for anticancer therapy."
-  [PMID:17007874 "Choline kinase, responsible for the phosphorylation of choline to phosphocholine as the first step of the CDP-choline pathway for the biosynthesis of phosphatidylcholine, has been recognized as a new target for anticancer therapy."]
+  [source: PMID:17007874 "Choline kinase, responsible for the phosphorylation of choline to phosphocholine as the first step of the CDP-choline pathway for the biosynthesis of phosphatidylcholine, has been recognized as a new target for anticancer therapy."]
 - The ChoK/EtnK domain "confers the capacity to catalyze the phosphorylation of
   choline (Cho) to phosphocholine (PCho) ... This constitutes the first step in the
   biosynthesis pathway of phosphatidylcholine (PC)."
-  [PMID:19915674 "capacity to catalyze the phosphorylation of choline (Cho) to phosphocholine (PCho)"] and
-  [PMID:19915674 "first step in the biosynthesis pathway of phosphatidylcholine"]
+  [source: PMID:19915674 "capacity to catalyze the phosphorylation of choline (Cho) to phosphocholine (PCho)"] and
+  [source: PMID:19915674 "first step in the biosynthesis pathway of phosphatidylcholine"]
 - UniProt FUNCTION: "Plays a key role in phospholipid biosynthesis by catalyzing the
   phosphorylation of free choline to phosphocholine, the first step in
   phosphatidylcholine biosynthesis." [file:human/CHKA/CHKA-uniprot.txt]
@@ -33,8 +33,7 @@ preferred substrate.
   higher activity with choline." [file:human/CHKA/CHKA-uniprot.txt]
 - ChoKalpha1 shows dual choline/ethanolamine kinase role; Km for ethanolamine
   (12 mM) is far higher than for choline (0.2 mM), i.e. choline is preferred
-  [PMID:19915674 "ChoKalpha1 present a dual choline/ethanolamine kinase role"; UniProt kinetics
-  KM=12 mM ethanolamine vs 0.2 mM choline, file:human/CHKA/CHKA-uniprot.txt].
+  [source: PMID:19915674 "ChoKalpha1 present a dual choline/ethanolamine kinase role"] (UniProt kinetics KM=12 mM ethanolamine vs 0.2 mM choline, file:human/CHKA/CHKA-uniprot.txt).
 - Reactome R-HSA-1483222: CHK dimer (CHKA/CHKB homo- or heterodimer) or ETNK1/2
   phosphorylates ethanolamine to phosphoethanolamine
   [file:reactome/R-HSA-1483222.md].
@@ -57,7 +56,7 @@ hemicholinium-3; 4DA5). Eukaryotic choline kinase fold (protein-kinase-like fold
 SSF56112; Pfam PF01633 Choline_kinase; CDD cd05156 ChoK_euk). ATP-binding residues
 117-123, 146, 207-213, 308, 330; phosphocholine binding 119-121.
 An iso double-displacement mechanism via a phospho-enzyme intermediate was proposed
-[PMID:23416529 "an iso double displacement mechanism, in which the γ-phosphate from ATP is transferred to choline in two distinct steps via a phospho-enzyme intermediate"].
+[source: PMID:23416529 "an iso double displacement mechanism, in which the γ-phosphate from ATP is transferred to choline in two distinct steps via a phospho-enzyme intermediate"].
 
 ## Subcellular location
 
@@ -78,7 +77,7 @@ converts into a protein-tyrosine kinase that phosphorylates PLIN2 (Y232) and PLI
 (Y251), promoting lipid droplet lipolysis, fatty-acid oxidation, and glioblastoma
 growth.
 
-- [PMID:34077757 "glucose deprivation induces the binding of choline kinase (CHK) α2 to lipid droplets, which is sequentially mediated by AMPK-dependent CHKα2 S279 phosphorylation and KAT5-dependent CHKα2 K247 acetylation. Importantly, CHKα2 with altered catalytic domain conformation functions as a protein kinase and phosphorylates PLIN2 at Y232 and PLIN3 at Y251."]
+- [source: PMID:34077757 "glucose deprivation induces the binding of choline kinase (CHK) α2 to lipid droplets, which is sequentially mediated by AMPK-dependent CHKα2 S279 phosphorylation and KAT5-dependent CHKα2 K247 acetylation. Importantly, CHKα2 with altered catalytic domain conformation functions as a protein kinase and phosphorylates PLIN2 at Y232 and PLIN3 at Y251."]
 - This is a moonlighting/isoform-specific activity, distinct from the canonical
   small-molecule choline kinase function; treated as non-core.
 
@@ -86,12 +85,12 @@ growth.
 
 - Frequently over-expressed / up-regulated in cancers (breast, lung, colon,
   glioblastoma); oncometabolic drug target (hemicholinium-3, MN58b inhibitors).
-  [PMID:23416529 "ChoKα is frequently up-regulated in human cancers, and expression of ChoKα is sufficient to transform cells."]
-  [PMID:10363580 "Both choline kinase activity and phosphocholine levels were increased in colon cancer and adenoma tissue."]
+  [source: PMID:23416529 "ChoKα is frequently up-regulated in human cancers, and expression of ChoKα is sufficient to transform cells."]
+  [source: PMID:10363580 "Both choline kinase activity and phosphocholine levels were increased in colon cancer and adenoma tissue."]
 - Bi-allelic loss-of-function variants cause an autosomal-recessive
   neurodevelopmental disorder with epilepsy and microcephaly (NEDMIMS, MIM 620023);
   variants reduce choline kinase activity.
-  [PMID:35202461 "we determined that these variants reduce the enzymatic activity of CHKA and confer a significant impairment of the first enzymatic step of the Kennedy pathway."]
+  [source: PMID:35202461 "we determined that these variants reduce the enzymatic activity of CHKA and confer a significant impairment of the first enzymatic step of the Kennedy pathway."]
 
 ## Annotation review decisions (summary)
 

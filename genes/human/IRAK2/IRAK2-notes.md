@@ -18,19 +18,19 @@ Queries (grep over cached text): "IRAK2", "IRAK-2", "kinase activity", "autophos
 ## Findings
 
 - Myddosome component: IRAK2 death domain binds the MyD88-IRAK4 DD assembly, forming the top layer
-  [PMID:20485341 "Instead, IRAK2 DD interacts with the MyD88: IRAK4 complex."];
-  [PMID:20485341 "It contains approximately four layers, with MyD88 at the bottom two layers, IRAK4 in the middle layer and IRAK2 at the top layer."].
+  [source: PMID:20485341 "Instead, IRAK2 DD interacts with the MyD88: IRAK4 complex."];
+  [source: PMID:20485341 "It contains approximately four layers, with MyD88 at the bottom two layers, IRAK4 in the middle layer and IRAK2 at the top layer."].
 - Phosphorylated by IRAK4, then engages TRAF6
-  [PMID:20485341 "It has been shown that once phosphorylated, IRAK1 or IRAK2 leaves the Myddosome and interacts with TRAF6 to elicit Lys63-linked polyubiquitination and downstream signaling 40,41."].
+  [source: PMID:20485341 "It has been shown that once phosphorylated, IRAK1 or IRAK2 leaves the Myddosome and interacts with TRAF6 to elicit Lys63-linked polyubiquitination and downstream signaling 40,41."].
 - Drives TRAF6 ubiquitination and NF-kB activation downstream of TLRs, as a non-catalytic adaptor in the human study
-  [PMID:17878161 "Expression of IRAK-2, but not IRAK-1, led to TRAF6 ubiquitination, an event critical for NFkappaB activation."].
-- IL-1 signalling: [PMID:9374458 "Two additional proximal mediators were identified that are required for IL-1R-induced NF-kappaB activation: IRAK-2, a Pelle family member, and MyD88"].
-- Kinase activity is contested. Human: [PMID:10383454 "Although IRAK-M and IRAK-2 exhibit only a negligible autophosphorylation activity, they can reconstitute the IL-1 response in a 293 mutant cell line lacking IRAK."];
+  [source: PMID:17878161 "Expression of IRAK-2, but not IRAK-1, led to TRAF6 ubiquitination, an event critical for NFkappaB activation."].
+- IL-1 signalling: [source: PMID:9374458 "Two additional proximal mediators were identified that are required for IL-1R-induced NF-kappaB activation: IRAK-2, a Pelle family member, and MyD88"].
+- Kinase activity is contested. Human: [source: PMID:10383454 "Although IRAK-M and IRAK-2 exhibit only a negligible autophosphorylation activity, they can reconstitute the IL-1 response in a 293 mutant cell line lacking IRAK."];
   UniProt CAUTION: Asn-335 replaces the catalytic Asp. Later mouse work (summarised in PMID:36865541)
   reports atypical kinase activity and autophosphorylation at S136/T140:
-  [PMID:36865541 "Instead of a pseudokinase, IRAK2 can be classified as an atypical kinase, due substitution of residues 333 (Asp to Asn) and 351 (Asp to His) in its kinase domain (24, 78)."].
+  [source: PMID:36865541 "Instead of a pseudokinase, IRAK2 can be classified as an atypical kinase, due substitution of residues 333 (Asp to Asn) and 351 (Asp to His) in its kinase domain (24, 78)."].
   GOA carries no kinase activity annotation for IRAK2; none is proposed here.
-- Inflammasome: [PMID:36865541 "IRAK1-deficient mouse macrophages fails to activate caspase-1, whereas IRAK2-deficient cells behave like wild type controls (23)."]
+- Inflammasome: [source: PMID:36865541 "IRAK1-deficient mouse macrophages fails to activate caspase-1, whereas IRAK2-deficient cells behave like wild type controls (23)."]
   This contradicts the NAS annotation to NLRP3 inflammasome complex assembly.
-- Redundancy with IRAK1: [PMID:38961291 "IRAK1 and IRAK2 appeared to be redundant, as double (but not single) knockouts abolished all responses to LPS"].
+- Redundancy with IRAK1: [source: PMID:38961291 "IRAK1 and IRAK2 appeared to be redundant, as double (but not single) knockouts abolished all responses to LPS"].
 - Nuclear and mitochondrial translocation reported in mouse cells (PMID:36865541), non-core.

@@ -102,9 +102,7 @@ Status moved `INITIALIZED` → `COMPLETE`; validation is clean (`✓ Valid`, zer
 - New `action: NEW` annotation **GO:0030955 potassium ion binding** (IDA,
   PMID:10745006). UniProt records four structural K+ BINDING sites on E1-alpha and the
   structure paper states the ions were located and that one of them orders the
-  cofactor-proximal loop [PMID:10745006 "The position of two important potassium (K(+))
-  ions was determined."; "One of these ions assists a loop that is close to the cofactor
-  to adopt the proper conformation."]. Added as non-core (structural, not catalytic), so
+  cofactor-proximal loop [source: PMID:10745006 "The position of two important potassium (K(+)) ions was determined."] [source: PMID:10745006 "One of these ions assists a loop that is close to the cofactor to adopt the proper conformation."]. Added as non-core (structural, not catalytic), so
   it is deliberately *not* promoted into `core_functions`.
 - `supported_by` added to the previously bare magnesium `core_functions` entry.
 - `file:human/BCKDHA/BCKDHA-deep-research-falcon.md` and

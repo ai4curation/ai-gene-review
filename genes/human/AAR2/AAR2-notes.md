@@ -25,17 +25,15 @@ AAR2 is a **U5 snRNP assembly factor** and, specifically, a **placeholder/checkp
 The mechanism, from yeast structures and now confirmed in human:
 
 - It binds the **RNase H-like (RH) domain of PRPF8**
-  [file:human/AAR2/AAR2-uniprot.txt, "SUBUNIT: Interacts with PRPF8 (via RNase H homology domain)"],
+  [source: file:human/AAR2/AAR2-uniprot.txt "SUBUNIT: Interacts with PRPF8 (via RNase H homology domain)"],
   and the human protein was shown to be a genuine ortholog doing the same thing
-  [PMID:26527271, "as a true Aar2 orthologue which binds to the RH domain (hsRH) of Prp8 and"].
+  [source: PMID:26527271 "as a true Aar2 orthologue which binds to the RH domain (hsRH) of Prp8 and"].
 - It occupies the site the **SNRNP200/Brr2 helicase** must eventually take, and blocks U4/U6
   di-snRNA loading — so it prevents premature spliceosome activation.
 - **Species caveat, corrected during review.** I originally stated the displacement model as
   human fact. It is yeast-established: Aar2p and Brr2p are mutually exclusive Prp8 binders and
   Brr2p displaces Aar2p. Human appears to differ —
-  [PMID:34131137, "In yeast, Aar2p is exchanged with Brr2p13,14, while in humans AAR2
-  co-purifies with all four RHC members12, which indicates that AAR2 stays associated until the
-  whole RHC is formed."] and PMID:36322420 reports a structurally distinct human interaction
+  [source: PMID:34131137 "In yeast, Aar2p is exchanged with Brr2p13,14, while in humans AAR2 co-purifies with all four RHC members12, which indicates that AAR2 stays associated until the whole RHC is formed."] and PMID:36322420 reports a structurally distinct human interaction
   with "marked differences" in SEC interaction patterns. So *when* AAR2 leaves is an open
   question in human, now flagged in `suggested_questions`.
 - It is a component of the **cytoplasmic precursor U5 snRNP** and is *excluded* from the
@@ -43,7 +41,7 @@ The mechanism, from yeast structures and now confirmed in human:
 - The handoff is **phosphoregulated**.
 
 The human-specific result is that AAR2 is more than a placeholder:
-[PMID:36322420, "seems to lock PRPF8 RH in a conformation that is only compatible with the first"]
+[source: PMID:36322420 "seems to lock PRPF8 RH in a conformation that is only compatible with the first"]
 transesterification step, blocking the switch to the step-2 conformation — i.e. a
 conformational checkpoint, not just steric occupancy.
 
@@ -84,9 +82,9 @@ not discounting.
 
 This is still the first gene in this campaign where a `GO:0005515` annotation points at genuine,
 mechanistically pursued biology. PMID:34131137 is not a screen — it is a dedicated study
-showing [PMID:34131137, "TSSC4 emerges as a specific chaperone that acts in U5 snRNP de novo"]
+showing [source: PMID:34131137 "TSSC4 emerges as a specific chaperone that acts in U5 snRNP de novo"]
 biogenesis and recycling, and that
-[PMID:34131137, "Specifically, TSSC4 interacts with U5-specific proteins PRPF8, EFTUD2"]
+[source: PMID:34131137 "Specifically, TSSC4 interacts with U5-specific proteins PRPF8, EFTUD2"]
 and SNRNP200. AAR2 and TSSC4 are **both U5 snRNP assembly chaperones**, so their interaction is
 exactly what the biology predicts.
 

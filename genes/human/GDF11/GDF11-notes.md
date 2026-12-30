@@ -21,9 +21,7 @@ cytokine, the closest paralog of myostatin/GDF8. It is made as a precursor (SIGN
 PROPEP 25-298, mature CHAIN 299-407), cleaved by furin-like proteases at Arg-298, and the
 mature C-terminal domain is a disulfide-linked homodimer that remains latent bound to its
 cleaved prodomain until a second cleavage by a BMP1/tolloid metalloproteinase liberates active
-ligand [PMID:28257634 "Unlike most TGFβ ligands, mature GDF8 and GDF11 remain tightly bound to
-their prodomains, holding them in a latent state"; "Ligand activation requires additional
-cleavage of the prodomain by BMP1/tolloid (TLD) metalloproteinases"]. UniProt FUNCTION:
+ligand [source: PMID:28257634 "Unlike most TGFβ ligands, mature GDF8 and GDF11 remain tightly bound to their prodomains, holding them in a latent state"] [source: PMID:28257634 "Ligand activation requires additional cleavage of the prodomain by BMP1/tolloid (TLD) metalloproteinases"]. UniProt FUNCTION:
 "Signals through activin receptors type-2, ACVR2A and ACVR2B, and activin receptors type-1,
 ACVR1B, ACVR1C and TGFBR1 leading to the phosphorylation of SMAD2 and SMAD3"
 [file:human/GDF11/GDF11-uniprot.txt].
@@ -35,8 +33,7 @@ receptors, activin-like receptor kinase 4 (ALK4; ACVR1B)" and "There is also evi
 can signal using the type I receptor ALK7 (ACVR1C)" [PMID:28257634]. Receptor engagement drives
 "phosphorylation of SMAD2 and SMAD3 (SMAD2/3) transcription factors by the type I receptor"
 [PMID:28257634]. GDF11 is more potent than GDF8 in cell reporter and primary-myoblast pSMAD2/3
-assays [PMID:28257634 "GDF11 treatment elicited a significantly greater induction of pSMAD2/3
-compared to equivalent concentrations of GDF8"].
+assays [source: PMID:28257634 "GDF11 treatment elicited a significantly greater induction of pSMAD2/3 compared to equivalent concentrations of GDF8"].
 
 Core MF chosen for the review: **GO:0005125 cytokine activity** (TGF-beta-superfamily convention,
 as TGFB1). GO:0008083 growth factor activity is also accepted as core (named a growth/differentiation
@@ -50,10 +47,7 @@ factor; TGFB1 accepts both). Receptor-specific / receptor-partner binding rows a
   decision 4 these generic protein-binding rows become receptor ligand activity (GO:0048018).
   UniProt: "Interacts directly with ACVR2B" [file:human/GDF11/GDF11-uniprot.txt].
 - **WFIKKN1 (Q96NZ8) and WFIKKN2 (Q8TEU8)** — large secreted multidomain antagonists (GASP-2/GASP-1)
-  that bind the mature growth factor with high affinity [PMID:18596030 "both WFIKKN1 and WFIKKN2
-  bind GDF11, the growth and differentiation factor most closely related to myostatin, with high
-  affinity"; "the follistatin domain is primarily responsible for the binding of mature growth
-  factor"]. These are extracellular inhibitors, NOT receptors.
+  that bind the mature growth factor with high affinity [source: PMID:18596030 "both WFIKKN1 and WFIKKN2 bind GDF11, the growth and differentiation factor most closely related to myostatin, with high affinity"] [source: PMID:18596030 "the follistatin domain is primarily responsible for the binding of mature growth factor"]. These are extracellular inhibitors, NOT receptors.
 - **Follistatin FST isoform 2 / FS-288 (P19883-2)** — secreted activin/GDF antagonist; crystallized
   in complex with GDF11 [source: file:human/GDF11/GDF11-uniprot.txt "Interacts with FST isoform 2/FS-288"] (UniProt SUBUNIT) (PMID:28257634).
   Extracellular antagonist, NOT a receptor.
@@ -70,14 +64,12 @@ invoked here.
 
 ## Biological processes
 - **Axial skeletal patterning (A/P).** GDF11 was defined by its role patterning the axial skeleton;
-  Gdf11-null mice show anteriorly directed homeotic transformations [PMID:10391213 "Gdf11 ... has an
-  important role in establishing this skeletal pattern"]. GOA: GO:0001501 skeletal system development
+  Gdf11-null mice show anteriorly directed homeotic transformations [source: PMID:10391213 "Gdf11 ... has an important role in establishing this skeletal pattern"]. GOA: GO:0001501 skeletal system development
   (TAS). Downstream developmental outcome of ligand signaling → KEEP_AS_NON_CORE (ligand convention,
   as TGFB1), though it is GDF11's most characteristic phenotype.
 - **Mesoderm induction / nervous-system development.** BMP11/GDF11 induces axial mesoderm and (at
   higher dose) neural tissue in Xenopus animal caps and is expressed in spinal cord/DRG
-  [PMID:10075854 "BMP-11 induced axial mesodermal tissue (muscle and notochord) ..."; "BMP-11 plays
-  a unique role in patterning both mesodermal and neural tissues"]. GOA: GO:0007498 mesoderm
+  [source: PMID:10075854 "BMP-11 induced axial mesodermal tissue (muscle and notochord) ..."] [source: PMID:10075854 "BMP-11 plays a unique role in patterning both mesodermal and neural tissues"]. GOA: GO:0007498 mesoderm
   development (TAS), GO:0007399 nervous system development (TAS) → KEEP_AS_NON_CORE.
 - **Negative regulation of neuron differentiation** (GO:0045665, IEA from rat ortholog). GDF11
   controls the number of olfactory/retinal neurons by limiting progenitor differentiation; a

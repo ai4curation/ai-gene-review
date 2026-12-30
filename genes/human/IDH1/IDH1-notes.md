@@ -9,18 +9,13 @@
   Gould identified human PICD/IDH1 from the yeast peroxisomal IDP3 homolog, showed bacterially
   expressed protein catalyzed NADP-dependent oxidation of isocitrate to 2-oxoglutarate, and found the
   protein in human and rat liver cytoplasm and peroxisomes
-  [PMID:10521434, "Kinetic studies on bacterially expressed PICD demonstrated that this enzyme
-  catalyzed the oxidative decarboxylation of isocitrate to 2-oxoglutarate"; "we found PICD in both
-  peroxisomes and cytoplasm of human and rat liver cells"].
+  [source: PMID:10521434 "Kinetic studies on bacterially expressed PICD demonstrated that this enzyme catalyzed the oxidative decarboxylation of isocitrate to 2-oxoglutarate"] [source: PMID:10521434 "we found PICD in both peroxisomes and cytoplasm of human and rat liver cells"].
 - Reactome curates separate cytosolic and peroxisomal IDH1 reactions that both use isocitrate and NADP+
-  to form 2-oxoglutarate, CO2 and NADPH [Reactome:R-HSA-389540, "Cytosolic IDH1 (isocitrate
-  dehydrogenase 1) homodimer catalyzes the reaction"; Reactome:R-HSA-389550, "Peroxisomal IDH1
-  (isocitrate dehydrogenase 1) homodimer catalyzes the reaction"].
+  to form 2-oxoglutarate, CO2 and NADPH [source: Reactome:R-HSA-389540 "Cytosolic IDH1 (isocitrate dehydrogenase 1) homodimer catalyzes the reaction"] [source: Reactome:R-HSA-389550 "Peroxisomal IDH1 (isocitrate dehydrogenase 1) homodimer catalyzes the reaction"].
 - The PTHR11822 family review is correct that PTN008982454 over-propagates the bacterial TCA-cycle
   role of NADP-ICD. Reactome explicitly notes that cytosolic IDH1 does not seem to be part of a
   cytosolic TCA cycle, so the human IDH1 `GO:0006099` IBA is removed while `GO:0004450`,
-  `GO:0006102`, and `GO:0006739` are kept [Reactome:R-HSA-389540, "IDH1 doesn't seem to be part of a
-  hypothetical cytosolic TCA cycle"].
+  `GO:0006102`, and `GO:0006739` are kept [source: Reactome:R-HSA-389540 "IDH1 doesn't seem to be part of a hypothetical cytosolic TCA cycle"].
 - QuickGO was checked for mouse Idh1 (UniProtKB:O88844) compartment rows on 2026-11-29. GO:0005739
   mitochondrion has an MGI IDA row from PMID:18275837 and an MGI HDA row from PMID:18614015;
   GO:0005782 peroxisomal matrix has an MGI IDA row from PMID:18275837; GO:0005829 cytosol has MGI

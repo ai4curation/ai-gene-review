@@ -12,8 +12,7 @@ events.
 - KDM4B is the JMJD2B/KDM4B branch of the KDM4 histone demethylase family. Its
   catalytic activity follows the KDM4A-C side of the family split.
 - Hillringhaus et al. directly assayed human KDM4A-E and found that
-  [PMID:21914792 "KDM4A/B/C accepted both H3K9 and H3K36 as substrates, whereas
-  KDM4D/E only accepted H3K9"]. That is direct support for KDM4B H3K9me2/me3 and
+  [source: PMID:21914792 "KDM4A/B/C accepted both H3K9 and H3K36 as substrates, whereas KDM4D/E only accepted H3K9"]. That is direct support for KDM4B H3K9me2/me3 and
   H3K36me2/me3 demethylase activity.
 - A PAINT IRD loss blocks one H3K36 inference at the KDM4B subfamily node, so the
   review does not infer H3K36 from that node. The KDM4B H3K36 rows are still kept

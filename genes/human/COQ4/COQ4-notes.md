@@ -29,7 +29,7 @@ the catalytic decarboxylase activity is the current core molecular function.
 ## Location
 
 - Mitochondrion inner membrane; peripheral membrane protein on the matrix side.
-  [file:human/COQ4/COQ4-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]
+  [source: file:human/COQ4/COQ4-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]
   ["Peripheral membrane protein; Matrix side."]
 - Localizes to mitochondrion (LIFEdb GFP, HPA immunofluorescence, high-confidence
   mito proteome PMID:34800366).
@@ -45,7 +45,7 @@ the catalytic decarboxylase activity is the current core molecular function.
   COQ5 (Q5HYK3), COQ6 (Q9Y2Z9), COQ7 (Q99807). Also MAGEA2B (P43356) from the
   binary interactome map [PMID:32296183].
 - COQ5 paper describes the assembly as the "CoQ-synthome" whose stability requires
-  each Coq polypeptide [PMID:25152161 "assemble with the multi-subunit complex termed the CoQ-synthome"].
+  each Coq polypeptide [source: PMID:25152161 "assemble with the multi-subunit complex termed the CoQ-synthome"].
 
 ## Catalytic activity — detail
 
@@ -53,7 +53,7 @@ the catalytic decarboxylase activity is the current core molecular function.
   decaprenyl)benzoate + H+ = 2-methoxy-6-(all-trans-decaprenyl)phenol + CO2;
   EC=4.1.1.130.
 - Cofactor: Zn(2+). Zn-binding residues 163, 164, 167, 179 (canonical HD-xx-H-(x)11-E
-  motif). [file:human/COQ4/COQ4-uniprot.txt "COFACTOR: Name=Zn(2+)"]
+  motif). [source: file:human/COQ4/COQ4-uniprot.txt "COFACTOR: Name=Zn(2+)"]
 - PMID:38425362 (Nat Catal, full text): reconstructed the whole animal COQ metabolon
   in vitro. "COQ4 is the only system that possesses a canonical Zn-binding motif...
   we found that COQ4 exercised decarboxylase activity and production of 4a...
@@ -84,7 +84,7 @@ the catalytic decarboxylase activity is the current core molecular function.
   biosynthesis" [PMID:18474229 title] — establishes requirement for CoQ10 synthesis.
 - Loss-of-function COQ4 variants reduce ubiquinone biosynthesis: patient fibroblasts
   and knockout complementation lines show "lower ubiquinone biosynthesis"
-  [PMID:38014483 "decreased mitochondrial membrane potential, and lower ubiquinone biosynthesis"];
+  [source: PMID:38014483 "decreased mitochondrial membrane potential, and lower ubiquinone biosynthesis"];
   IMP annotation to GO:0006744.
 - Leigh syndrome patient with G124S: "levels of CoQ10 ... were clearly lower in
   cultured fibroblasts derived from the patient" [PMID:30659264]; IMP to GO:0006744.
@@ -93,10 +93,10 @@ the catalytic decarboxylase activity is the current core molecular function.
 
 - Primary coenzyme Q10 deficiency-7 (COQ10D7; MIM:616276): autosomal recessive;
   decreased CoQ10, severe cardiac or neurologic symptoms soon after birth
-  [file:human/COQ4/COQ4-uniprot.txt "Coenzyme Q10 deficiency, primary, 7 (COQ10D7)"].
+  [source: file:human/COQ4/COQ4-uniprot.txt "Coenzyme Q10 deficiency, primary, 7 (COQ10D7)"].
   Broad spectrum described in PMID:25658047.
 - Spastic ataxia 10, autosomal recessive (SPAX10; MIM:620666): lower-limb
-  spasticity, generalized ataxia [file:human/COQ4/COQ4-uniprot.txt "Spastic ataxia 10"].
+  spasticity, generalized ataxia [source: file:human/COQ4/COQ4-uniprot.txt "Spastic ataxia 10"].
 - HSP phenotype confirmed by biallelic variants [PMID:38014483].
 
 ## Post-translational modification

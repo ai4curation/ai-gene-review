@@ -6,9 +6,7 @@ file. Review based on cached publications, UniProt, and the Europe PMC full text
 of PMID:33139725 (PMC7606486), which was read but is cached abstract-only.
 
 ## Biology summary (with provenance)
-- Proximal ODA beta heavy chain [PMID:26909801 "IFM analysis demonstrated native
-  DNAH11 localization in only the proximal region of wild-type human respiratory
-  cilia"]; partial proximal ODA loss by tomography [PMID:26909801].
+- Proximal ODA beta heavy chain [source: PMID:26909801 "IFM analysis demonstrated native DNAH11 localization in only the proximal region of wild-type human respiratory cilia"]; partial proximal ODA loss by tomography [PMID:26909801].
 - Hyperkinetic stiff beat, normal ultrastructure [PMID:18022865, PMID:22184204].
 - Mouse orthologue lrd: mutated in iv/lgl [PMID:9353118]; in motile node monocilia
   needed for nodal flow [PMID:12859898].

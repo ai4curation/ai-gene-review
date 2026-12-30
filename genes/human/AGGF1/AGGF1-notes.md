@@ -36,13 +36,13 @@ function to the domains, and the mapping says otherwise.
 This matters because it is the origin of every "angiogenic factor" framing, and
 because UniProt still presents the variant as functional.
 
-- Origin: [PMID:14961121 "One mutation is chromosomal translocation t(5;11), which increases VG5Q transcription. The second is mutation E133K identified in five KTS patients, but not in 200 matched controls."]
-- Refuted: [PMID:16443853 "Nine (3.3%) of the controls carried the E133K sequence change, indicating that this variant has reached polymorphic frequency in population controls"] and, decisively, the one affected carrier inherited it from a healthy parent: [PMID:16443853 "One parent, who was clinically normal, also harboured the E133K mutation (fig 1C)."] Their conclusion: [PMID:16443853 "The findings bring into question the assertion that VG5Q, E133K is a mutation and that it causes KTS."]
+- Origin: [source: PMID:14961121 "One mutation is chromosomal translocation t(5;11), which increases VG5Q transcription. The second is mutation E133K identified in five KTS patients, but not in 200 matched controls."]
+- Refuted: [source: PMID:16443853 "Nine (3.3%) of the controls carried the E133K sequence change, indicating that this variant has reached polymorphic frequency in population controls"] and, decisively, the one affected carrier inherited it from a healthy parent: [source: PMID:16443853 "One parent, who was clinically normal, also harboured the E133K mutation (fig 1C)."] Their conclusion: [source: PMID:16443853 "The findings bring into question the assertion that VG5Q, E133K is a mutation and that it causes KTS."]
 - Independently refuted in a second population — the title says it:
   PMID:17103452, *"The G397A (E133K) change in the AGGF1 (VG5Q) gene is a single
   nucleotide polymorphism in the Spanish population."* (letter, no indexed
   abstract, body not retrievable; cited for its title claim only)
-- The originating lab itself moved on: [PMID:18564129 "previously identified as a candidate susceptibility gene for KTS, but further"] In that paper's Discussion (full text not in the local cache, so not quoted here) they report E133K at P=0.59 between 163 cases and 465 controls and state it is unlikely to be associated with KTS.
+- The originating lab itself moved on: [source: PMID:18564129 "previously identified as a candidate susceptibility gene for KTS, but further"] In that paper's Discussion (full text not in the local cache, so not quoted here) they report E133K at P=0.59 between 163 cases and 465 controls and state it is unlikely to be associated with KTS.
 - External databases agree: ClinVar VCV000402345 classifies
   `NM_018046.5(AGGF1):c.397G>A (p.Glu133Lys)` **Benign/Likely benign** (multiple
   submitters, no conflicts, last evaluated 2026-01-01); gnomAD v4 gives an overall
@@ -91,13 +91,13 @@ the answer is the child term.
 This is reinforced by what G-patch domains are now understood to be. The
 crystal structure of DHX15 bound to the NKRF G-patch shows the motif tethering
 the helicase's catalytic core to its flexibly attached C-terminal domains:
-[PMID:32179686 "conformation across the helicase surface. It tethers the catalytic core to the"]
-and [PMID:32179686 "ATPase activity of DHX15 are increased when G-patch is bound."]
+[source: PMID:32179686 "conformation across the helicase surface. It tethers the catalytic core to the"]
+and [source: PMID:32179686 "ATPase activity of DHX15 are increased when G-patch is bound."]
 It is a helicase-activation peptide, not an autonomous nucleic-acid-binding
 module.
 
 For AGGF1 specifically, RNA binding *has* been measured directly — RNA
-immunoprecipitation against NEAT1 in human cells, [PMID:35608889 "AGGF1 interacts with NEAT1, which may be another possible mechanism underlying"] So the IEA's conclusion survives on
+immunoprecipitation against NEAT1 in human cells, [source: PMID:35608889 "AGGF1 interacts with NEAT1, which may be another possible mechanism underlying"] So the IEA's conclusion survives on
 independent grounds, at the more informative term. Hence MODIFY rather than
 REMOVE.
 
@@ -131,8 +131,8 @@ And yet: **no phosphopeptide, phosphothreonine or phospho-dependence experiment
 on AGGF1's FHA exists.** Both published FHA functions are plain co-IP with
 deletion constructs —
 
-- p53: [PMID:33069768 "amino acids 434 and 509 is the FHA domain of AGGF1. Co-IP showed that the AGGF1"]
-- 14-3-3α/β: [PMID:33471274 "localization. The distribution of AGGF1 in cytoplasm needs both FHA domain and"]
+- p53: [source: PMID:33069768 "amino acids 434 and 509 is the FHA domain of AGGF1. Co-IP showed that the AGGF1"]
+- 14-3-3α/β: [source: PMID:33471274 "localization. The distribution of AGGF1 in cytoplasm needs both FHA domain and"]
 
 — neither with a phosphatase control, a phospho-site mutant, or peptide
 competition. There is also no experimental structure of any part of human AGGF1
@@ -149,8 +149,8 @@ AGGF1's GOA localisation record is cytoplasm (×2), extracellular region (×3) a
 perinuclear region of cytoplasm (×1). There is **no nucleus annotation at all**,
 against three independent lines:
 
-1. [PMID:35608889 "and PSF. Here, we show that AGGF1 is a key regulatory and structural component"]
-2. [PMID:33471274 "Angiogenic factor with G-patch and FHA domains 1 (AGGF1) exhibits a dynamic"] — headed by Tian XL, the first author of the 2004 discovery paper, so a different group but the same lineage; maps an NLS to residues 260–288
+1. [source: PMID:35608889 "and PSF. Here, we show that AGGF1 is a key regulatory and structural component"]
+2. [source: PMID:33471274 "Angiogenic factor with G-patch and FHA domains 1 (AGGF1) exhibits a dynamic"] — headed by Tian XL, the first author of the 2004 discovery paper, so a different group but the same lineage; maps an NLS to residues 260–288
 3. AGGF1's own interaction record: three of the four HuRI partners — DHX15, MCRS1 and FBXO28 — carry
    `GO:0005634` nucleus with experimental evidence (EXP or IDA), while the
    fourth, MAB21L3, has **no** cellular-component annotation in GOA at all and
@@ -165,7 +165,7 @@ its localisation rows do not.
 Yes, on more than one lab's data, and worth stating because there is no signal
 peptide. Tian 2004 used competitive ELISA on matrigel-culture media from
 untransfected HUVECs plus ³⁵S metabolic labelling, and was explicit about the
-route: [PMID:14961121 "The molecular mechanisms for trafficking and secretion of VG5Q remain to be established; however, it may be released via a non-classical secretory pathway similar to the angiogenic factor FGF-2"]. Independently, AGGF1 protein is measurable in human vitreous fluid
+route: [source: PMID:14961121 "The molecular mechanisms for trafficking and secretion of VG5Q remain to be established; however, it may be released via a non-classical secretory pathway similar to the angiogenic factor FGF-2"]. Independently, AGGF1 protein is measurable in human vitreous fluid
 (PMID:39905000), and purified extracellular AGGF1 engages a cell-surface
 receptor (PMID:34551592). The extracellular rows stand; the *mechanism* of export
 is still unknown, which is a legitimate ontology-free gap rather than a
@@ -203,8 +203,8 @@ not all deserve the same verdict (`AGGF1-bioinformatics/RESULTS.md` §4):
 Two co-IP-based papers disagree on the *direction* of AGGF1's effect on the
 TWEAK–Fn14 axis:
 
-- [PMID:36696895 "factor-like weak inducer of apoptosis), which reduces interaction between TWEAK"]
-- [PMID:39905000 "Our results revealed that the binding of TNFSF12 to FN14 diminished when AGGF1 was silenced"]
+- [source: PMID:36696895 "factor-like weak inducer of apoptosis), which reduces interaction between TWEAK"]
+- [source: PMID:39905000 "Our results revealed that the binding of TNFSF12 to FN14 diminished when AGGF1 was silenced"]
 
 i.e. AGGF1 blocks TWEAK–Fn14 in atrophic muscle and promotes it in retinal
 endothelium. Both may be context-specific; neither is currently annotated. No GO

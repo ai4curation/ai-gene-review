@@ -57,8 +57,7 @@ The family is uncurated in the same way. PANTHER `PTHR37864` holds 153 proteins 
 taxa; three are reviewed. The mouse orthologue `Q3V2D2` (Gm94, 93 aa) carries MGI's
 **ND — "no biological data available"** root-term annotation in all three aspects
 (`GO:0003674`, `GO:0008150`, `GO:0005575`, GO_REF:0000015), *despite the same paper reporting
-that Gm94 is itself bactericidal and protective in vivo* [PMID:33804835 "our data shows that
-Gm94 (mouse C5orf46) also exhibits the similar antibacterial ability"]. Bovine `Q3T146` has
+that Gm94 is itself bactericidal and protective in vivo* [source: PMID:33804835 "our data shows that Gm94 (mouse C5orf46) also exhibits the similar antibacterial ability"]. Bovine `Q3T146` has
 one IEA localisation row. So across the whole reviewed family there is not one functional
 annotation.
 
@@ -69,8 +68,7 @@ finding out inverted the framing.
 
 The same laboratory had previously characterised **C10orf99 as AP-57**, "Antimicrobial Peptide
 with 57 amino acid residues", and the AP-64 paper cites that work as its own predecessor
-[PMID:33804835 "Previously, we identified an uncharacterized peptide, chromosome 10 open reading
-frame 99 (C10orf99), as a type of human AMP, which was termed AP-57 [11]."]. **That gene was
+[source: PMID:33804835 "Previously, we identified an uncharacterized peptide, chromosome 10 open reading frame 99 (C10orf99), as a type of human AMP, which was termed AP-57 [11]."]. **That gene was
 curated.** `Q6UWK7` (GPR15LG) carries four IDA rows from `PMID:25585381`, including
 `GO:0050830` defense response to Gram-positive bacterium and `GO:0050832` defense response to
 fungus, all assigned by UniProt — and UniProt took *"Antimicrobial peptide with 57 amino acid
@@ -78,8 +76,7 @@ residues"* into the entry as an alternative name.
 
 And the two peptides are near-mirror images, so the comparison is sharp rather than loose:
 AP-57 is basic (net +14, pI 11.28) with four cysteines and kills Gram-positives and a fungus
-[PMID:25585381 "AP-57 is a short basic amphiphilic peptide with four cysteines and a net charge
-+14 (MW = 6.52, PI = 11.28)"]; AP-64 is anionic (pI 4.54) with no cysteines and kills
+[source: PMID:25585381 "AP-57 is a short basic amphiphilic peptide with four cysteines and a net charge +14 (MW = 6.52, PI = 11.28)"]; AP-64 is anionic (pI 4.54) with no cysteines and kills
 Gram-negatives while leaving Gram-positives and yeast alone. `GO:0050829` is therefore the
 exact counterpart of the `GO:0050830` the sibling already holds. That converts "please curate
 this" into "you applied this treatment to the sibling from an equivalent paper and missed this
@@ -273,8 +270,7 @@ that is a prediction chain, and would deserve caution.
 
 But the conclusion is independently measured three ways, none of which is in the annotation's
 own evidence path: the protein is identified in human **plasma** by mass spectrometry
-[PMID:31308252 abstract, "we identify C5ORF46 as a previously uncharacterized human plasma
-protein" — abstract-only cache, so nothing beyond the abstract is claimed]; it is catalogued in
+[source: PMID:31308252 "we identify C5ORF46 as a previously uncharacterized human plasma protein"] (abstract) (— abstract-only cache, so nothing beyond the abstract is claimed); it is catalogued in
 the **parotid saliva exosome** fraction [PMID:19199708, the `GO:0070062` HDA row]; and UniProt
 records `PE 1: Evidence at protein level` with a `Proteomics identification` keyword. HGNC's
 alias name for the gene is literally *skin and saliva secreted protein 1*, and HPA calls the

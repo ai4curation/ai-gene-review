@@ -16,8 +16,7 @@ oligosaccharide (LLO) assembly for protein N-glycosylation.
   member of the glycosyltransferase ALG3 family / CAZy GT58, active on the lumenal side of
   the ER membrane.
 - It is the structural and functional orthologue of *S. cerevisiae* ALG3
-  [PMID:10581255 "The mannosyltransferase is the structural and functional orthologue of the
-  Saccharomyces cerevisiae ALG3 gene."].
+  [source: PMID:10581255 "The mannosyltransferase is the structural and functional orthologue of the Saccharomyces cerevisiae ALG3 gene."].
 
 ## Disease
 

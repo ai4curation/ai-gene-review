@@ -39,17 +39,11 @@ MM-CK is a bona fide cytosolic enzyme (UniProt SUBCELLULAR LOCATION: Cytoplasm) 
 functionally important pool is bound at the sarcomeric M-band, where it acts as a local
 ATP regenerator coupled to the myosin ATPase.
 
-[PMID:12972258 "MM-CK interacts in an isoform-specific manner with the M-band of sarcomeric
-muscle, where it serves as an efficient intramyofibrillar ATP-regenerating system for the
-actin-activated myosin ATPase located nearby on both sides of the M-band."]
+[source: PMID:12972258 "MM-CK interacts in an isoform-specific manner with the M-band of sarcomeric muscle, where it serves as an efficient intramyofibrillar ATP-regenerating system for the actin-activated myosin ATPase located nearby on both sides of the M-band."]
 
-[PMID:12972258 "A yeast two-hybrid screen led to the identification of MM-CK as a binding
-partner of a central portion of myomesin (My7-8). An interaction was observed with domains
-six to eight of the closely related M-protein but not with several other Ig-like domains,
-including an M-band domain, of titin."]
+[source: PMID:12972258 "A yeast two-hybrid screen led to the identification of MM-CK as a binding partner of a central portion of myomesin (My7-8). An interaction was observed with domains six to eight of the closely related M-protein but not with several other Ig-like domains, including an M-band domain, of titin."]
 
-[PMID:12972258 "the MM-CK-specific lysine residues (K8. K24, K104 and K115) are involved in
-this interaction."] — these four M-specific N-terminal lysines mediate the M-band charge-clamp
+[source: PMID:12972258 "the MM-CK-specific lysine residues (K8. K24, K104 and K115) are involved in this interaction."] — these four M-specific N-terminal lysines mediate the M-band charge-clamp
 binding (also covered by PMC2175123, Hornemann et al.).
 
 Historical primary evidence for M-line CK as the receiving end of the shuttle: PMID:6143755

@@ -19,15 +19,12 @@
 
 - The directly supported core is the carboxylated, secreted bone-matrix form of
   osteocalcin. Poser et al. isolated the human gamma-carboxyglutamate-containing
-  protein from demineralized bone [PMID:6967872, "The gamma-carboxyglutamate-containing
-  protein from human bone has been isolated from proteins released upon
-  demineralization of bone"], and UniProt curates the mature protein as secreted
+  protein from demineralized bone [source: PMID:6967872 "The gamma-carboxyglutamate-containing protein from human bone has been isolated from proteins released upon demineralization of bone"], and UniProt curates the mature protein as secreted
   and apatite/calcium-binding.
 - The mouse endocrine functions of undercarboxylated osteocalcin are plausible
   by similarity but were kept non-core. Oury et al. show mouse osteocalcin
   crosses the blood-brain barrier and influences monoamine and GABA synthesis
-  [PMID:24074871, "the osteoblast-derived hormone osteocalcin crosses the
-  blood-brain barrier"], but that text supports synthesis/behavioral endpoints,
+  [source: PMID:24074871 "the osteoblast-derived hormone osteocalcin crosses the blood-brain barrier"], but that text supports synthesis/behavioral endpoints,
   not the GOA `GO:0001956` neurotransmitter secretion rows.
 - The older Ensembl Compara response-to-stimulus rows were marked
   `MARK_AS_OVER_ANNOTATED`. They mostly read Bglap expression in rat osteoblast

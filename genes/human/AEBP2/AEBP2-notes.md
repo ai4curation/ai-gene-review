@@ -68,9 +68,9 @@ non-confirmation; a lead in the brief is a hypothesis, not a quota.
 **The reciprocal question is where the real gap is.** AEBP2's DNA binding *has* been
 measured, twice, and GO carries none of it:
 
-- `[PMID:10329662 "We have identified a novel transcriptional repressor, AEBP2, that binds to a "]`
+- [source: PMID:10329662 "We have identified a novel transcriptional repressor, AEBP2, that binds to a"]
   regulatory sequence (AE-1) in the aP2 promoter — mouse;
-- `[PMID:19293275 "Subsequent gel shift assays using the sequences obtained from these target loci revealed one potential DNA-binding motif for AEBP2, CTT(N)15-23cagGCC."]`
+- [source: PMID:19293275 "Subsequent gel shift assays using the sequences obtained from these target loci revealed one potential DNA-binding motif for AEBP2, CTT(N)15-23cagGCC."]
   — also mouse (mouse GST fusions, mouse brain ChIP).
 
 Yet **no `GO:0003677` (or descendant) row exists on human AEBP2, mouse Aebp2, or
@@ -80,7 +80,7 @@ that defined this protein's DNA-binding motif is entirely absent from the GO rec
 
 I did **not** propose `GO:0003677`. Both measurements are on the mouse protein, and the
 human-protein DNA-binding data that exist
-`[PMID:41168462 "PRC2–AEBP2S had the highest affinity to DNA and was the only complex for which a complete binding curve could be recorded"]`
+[source: PMID:41168462 "PRC2–AEBP2S had the highest affinity to DNA and was the only complex for which a complete binding curve could be recorded"]
 are for the **complex**, not for AEBP2 alone. This is filed as a question to GO/PAINT
 instead: is the omission deliberate, or a coverage gap?
 
@@ -88,14 +88,14 @@ instead: is the omission deliberate, or a coverage gap?
 
 This is what reframes the whole annotation set, and it is isoform-resolved.
 
-`[PMID:41168462 "In humans, there are three confirmed isoforms, which in this study are referred to as AEBP2L(iso1) (Q6ZN18-1), AEBP2L(iso2) (Q6ZN18-2) and AEBP2S (Q6ZN18-3)"]`
+[source: PMID:41168462 "In humans, there are three confirmed isoforms, which in this study are referred to as AEBP2L(iso1) (Q6ZN18-1), AEBP2L(iso2) (Q6ZN18-2) and AEBP2S (Q6ZN18-3)"]
 — so the paper maps directly onto UniProt's isoform ids, no inference required.
 
-- `[PMID:41168462 "that AEBP2 enhances PRC2 function, we find that the widely expressed AEBP2L "]`
+- [source: PMID:41168462 "that AEBP2 enhances PRC2 function, we find that the widely expressed AEBP2L"]
   isoform inhibits it — the sentence opens "Contrary to prior assumptions" on the preceding
   line of the cached abstract, so the quote is bounded to one physical line;
-- `[PMID:41168462 "While core PRC2 alone and PRC2–AEBP2S exhibited comparable HMTase activities, PRC2–AEBP2L was almost completely inactive"]`
-- `[PMID:41168462 "In human cells, AEBP2S is expressed mainly in the testis and is otherwise expressed at very low levels"]`
+- [source: PMID:41168462 "While core PRC2 alone and PRC2–AEBP2S exhibited comparable HMTase activities, PRC2–AEBP2L was almost completely inactive"]
+- [source: PMID:41168462 "In human cells, AEBP2S is expressed mainly in the testis and is otherwise expressed at very low levels"]
 
 **Re-derive every comparison's two arms, per arm.** The affinage record's framing — "the short
 isoform promotes PRC2 activity" — invites the reading that AEBP2S *stimulates* methyltransferase
@@ -118,21 +118,21 @@ EED (IBA/IDA/IMP) and SUZ12 (IMP) already hold it; and an earlier draft of this 
 
 The direction is independently corroborated in vivo:
 
-- `[PMID:27317809 "targeted mutation of Aebp2 unexpectedly revealed a Trithorax phenotype, normally "]`
+- [source: PMID:27317809 "targeted mutation of Aebp2 unexpectedly revealed a Trithorax phenotype, normally"]
   linked to antagonism of Polycomb function, with
-  `[PMID:27317809 "Aebp2 mutant embryonic stem cells (ESCs). We further demonstrate that mutant "]`
+  [source: PMID:27317809 "Aebp2 mutant embryonic stem cells (ESCs). We further demonstrate that mutant"]
   showing elevated H3K27 methylation (mouse);
 - an independent lab, 11 years earlier, reached the same sign from transcription: the
   somatic/long isoform behaves as an activator and the embryonic/short isoform as a
   repressor of *Snai2* — recorded in PMID:41168462 as
-  `[PMID:41168462 "Another report showed that the two main isoforms of AEBP2, the short (AEBP2S) and the long (AEBP2L), bind the promoter of the Snai2 gene in mouse thymus tissue, yet AEBP2S promotes its repression, whereas AEBP2L promotes its transcription (Kim et al, 2015)."]`
+  [source: PMID:41168462 "Another report showed that the two main isoforms of AEBP2, the short (AEBP2S) and the long (AEBP2L), bind the promoter of the Snai2 gene in mouse thymus tissue, yet AEBP2S promotes its repression, whereas AEBP2L promotes its transcription (Kim et al, 2015)."]
 
 Two independent groups converging on the same sign from different assays is much stronger
 than either alone.
 
 **Why the field's earlier consensus said the opposite, and it is not a contradiction:**
-`[PMID:41168462 "AEBP2S has been shown to enhance PRC2 HMTase activity in vitro"]` and
-`[PMID:41168462 "However, no structures of PRC2 containing AEBP2L are currently available, as all previous studies used either AEBP2S or its partial sequence, without its N-terminus"]`.
+[source: PMID:41168462 "AEBP2S has been shown to enhance PRC2 HMTase activity in vitro"] and
+[source: PMID:41168462 "However, no structures of PRC2 containing AEBP2L are currently available, as all previous studies used either AEBP2S or its partial sequence, without its N-terminus"].
 
 I checked that claim rather than repeating it, because two verdicts lean on it. Of the
 **17 PDB entries** that resolve an AEBP2 chain mapped to Q6ZN18, **15 declare an
@@ -286,15 +286,15 @@ inconsistent with the complex it belongs to.
 because the activity is the assembled module's. UniProt records
 `REGION 495..517 /note="Important for nucleosome binding activity of the PRC2 complex"`,
 and the underlying measurements are isoform-resolved:
-`[PMID:29499137 "It binds to the C2 domain of Suz12 and relocates the latter to a unique position in S12R4J2A2 to promote nucleosome binding"]`
+[source: PMID:29499137 "It binds to the C2 domain of Suz12 and relocates the latter to a unique position in S12R4J2A2 to promote nucleosome binding"]
 and, for the C-terminus,
-`[PMID:29499137 "while S12R4J2A2d lost binding to mononucleosomes, S12R4J2A2a exhibited a 2-fold enhancement of nucleosome binding compared to the wild-type counterpart"]`
+[source: PMID:29499137 "while S12R4J2A2d lost binding to mononucleosomes, S12R4J2A2a exhibited a 2-fold enhancement of nucleosome binding compared to the wild-type counterpart"]
 where the constructs are defined as
-`[PMID:29499137 "We disturbed the H3K4D by either deleting the last 5 residues to mimic Aebp2 from some lower eukaryotes (A2d) or adding the 14 residues found in isoforms 1 and 3 (A2a)"]`.
+[source: PMID:29499137 "We disturbed the H3K4D by either deleting the last 5 residues to mimic Aebp2 from some lower eukaryotes (A2d) or adding the 14 residues found in isoforms 1 and 3 (A2a)"].
 
 **A trap I nearly walked into.** `PMID:29348366` reports that AEBP2 "interacts with the
 RBAP48 subunit, mimicking an unmodified H3" tail, and `PMID:29499137` shows
-`[PMID:29499137 "The C-terminus of human Aebp2 isoform 2 thus appears to displace H3K4 from Rbbp4 through direct competition."]`
+[source: PMID:29499137 "The C-terminus of human Aebp2 isoform 2 thus appears to displace H3K4 from Rbbp4 through direct competition."]
 That is AEBP2 **being mimicked as** a histone, not AEBP2 **binding** a histone — its own
 C-terminal K502/R503 occupy the RBBP4 pocket that H3K4/R2 would use. So `GO:0042393
 histone binding` is **not** supported by these papers, and I did not propose it, even
@@ -313,7 +313,7 @@ proposal sits inside an existing curation pattern rather than inventing one.
 raises PRC2 occupancy and H3K27me3) *and* a direct in vitro measurement on recombinant
 human proteins. By contrast the `GO:0000122` evidence is **sufficiency**-type: the 1999
 data are co-transfection over-expression and a Gal4-tethering experiment
-(`[PMID:10329662 "Moreover, a chimeric construct encoding a fusion AEBP2 protein with the Gal4 "]`
+([source: PMID:10329662 "Moreover, a chimeric construct encoding a fusion AEBP2 protein with the Gal4"]
 DNA-binding domain repressed a heterologous promoter), which shows AEBP2 *can* repress when
 delivered to a promoter, not that the gene is required for repression anywhere.
 
@@ -395,7 +395,7 @@ roughly twofold less well. An earlier draft of this review turned that preferenc
 exclusion; see §15.
 
 Also worth recording: `PMID:29499137`'s crystal used
-`[PMID:29499137 "The Aebp2 fragment used in the crystal structure of S12R4J2A2 contains the last 97 residues of human Aebp2 isoform 2, including the C2B and H3K4D domains (Fig. 1A)."]`
+[source: PMID:29499137 "The Aebp2 fragment used in the crystal structure of S12R4J2A2 contains the last 97 residues of human Aebp2 isoform 2, including the C2B and H3K4D domains (Fig. 1A)."]
 — consistent with the computed PDB range for 5WAI (407–503).
 
 All seven `CC INTERACTION` partners in UniProt (HMBOX1, KRTAP10-8, LDOC1, MDFI, PICK1,
@@ -465,12 +465,12 @@ The reviewer's blocking point was correct, and verifying it against the cached f
 what settled it rather than deferring:
 
 - the wild-type reconstituted module in `PMID:29499137` is
-  `[PMID:29499137 "The Aebp2 fragment used in the crystal structure of S12R4J2A2 contains the last 97 residues of human Aebp2 isoform 2, including the C2B and H3K4D domains (Fig. 1A)."]`
+  [source: PMID:29499137 "The Aebp2 fragment used in the crystal structure of S12R4J2A2 contains the last 97 residues of human Aebp2 isoform 2, including the C2B and H3K4D domains (Fig. 1A)."]
   — i.e. **isoform 2's** C-terminus;
 - and it worked:
-  `[PMID:29499137 "We found that S12R4 exhibited poor nucleosome binding by itself"]`
+  [source: PMID:29499137 "We found that S12R4 exhibited poor nucleosome binding by itself"]
   against
-  `[PMID:29499137 "In stark contrast, S12R4J2A2 displayed robust binding towards mononucleosomes, with a low micromolar binding affinity"]`.
+  [source: PMID:29499137 "In stark contrast, S12R4J2A2 displayed robust binding towards mononucleosomes, with a low micromolar binding affinity"].
 
 So the 14 extra residues of isoforms 1 and 3 give a **twofold enhancement** over an already
 robust baseline, and only the engineered five-residue deletion — not any natural isoform —
@@ -504,9 +504,9 @@ why it was wrong:
 | HMTase, in vitro | baseline | **almost completely inactive** | comparable to baseline |
 | SUZ12 on chromatin, in cells | no-rescue control | **below the control** | above |
 
-`[PMID:41168462 "Conversely, core PRC2 alone, PRC2–AEBP2L(iso1) and PRC2–AEBP2L(iso2) complexes did not substantially bind the DNA probe, which indicates a much lower affinity"]`
+[source: PMID:41168462 "Conversely, core PRC2 alone, PRC2–AEBP2L(iso1) and PRC2–AEBP2L(iso2) complexes did not substantially bind the DNA probe, which indicates a much lower affinity"]
 and
-`[PMID:41168462 "However, ectopically expressed AEBP2L reduced the amount of SUZ12 on chromatin compared to AEBP2S and even compared to the no-rescue control cells"]`.
+[source: PMID:41168462 "However, ectopically expressed AEBP2L reduced the amount of SUZ12 on chromatin compared to AEBP2S and even compared to the no-rescue control cells"].
 
 So "AEBP2L inhibits PRC2 DNA binding" — the paper's own abstract wording — is **true of chromatin
 occupancy in cells and not of the naked-DNA probe in vitro**, where AEBP2L merely fails to confer

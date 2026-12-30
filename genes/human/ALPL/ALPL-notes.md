@@ -11,21 +11,12 @@ leaflet of the plasma membrane. Belongs to the alkaline phosphatase family (IPR0
 PF00245).
 
 Ecto-orientation was settled experimentally in human fibroblasts by three independent
-arguments [PMID:2220817, "Normal fibroblast ALP is linked to the outside of the plasma
-membrane, since in intact cell monolayers (1) dephosphorylation rates of the
-membrane-impermeable substrates PEA and PLP in the medium at physiologic pH were similar
-to those observed with disrupted cell monolayers, (2) brief exposure to acidic medium
-resulted in greater than 90% inactivation of the total ALP activity, and (3) digestion
-with phosphatidylinositol-specific phospholipase C (PI-PLC) released about 80% of the ALP
-activity."]. This is the fact that GOA does not record — every location row says "plasma
+arguments [source: PMID:2220817 "Normal fibroblast ALP is linked to the outside of the plasma membrane, since in intact cell monolayers (1) dephosphorylation rates of the membrane-impermeable substrates PEA and PLP in the medium at physiologic pH were similar to those observed with disrupted cell monolayers, (2) brief exposure to acidic medium resulted in greater than 90% inactivation of the total ALP activity, and (3) digestion with phosphatidylinositol-specific phospholipase C (PI-PLC) released about 80% of the ALP activity."]. This is the fact that GOA does not record — every location row says "plasma
 membrane" and none says which face — hence the proposed GO:0009897 annotation.
 
 Metal centre: two Zn(2+) plus one Mg(2+) in the catalytic site, and a separate
 mammalian-specific structural Ca(2+) site. Now directly observed in human TNAP structures
-[PMID:41145834, "The same divalent cations were identified, including the three essential
-cations in the catalytic site (two zinc ions and one magnesium ion), along with a calcium
-ion at the CA cluster, as seen in the apo structure of the enzyme (PDB codes 7YIV or
-7YIW)."]. GOA has calcium ion binding but no zinc or magnesium term — a clear gap, hence
+[source: PMID:41145834 "The same divalent cations were identified, including the three essential cations in the catalytic site (two zinc ions and one magnesium ion), along with a calcium ion at the CA cluster, as seen in the apo structure of the enzyme (PDB codes 7YIV or 7YIW)."]. GOA has calcium ion binding but no zinc or magnesium term — a clear gap, hence
 two more proposed NEW rows.
 
 The calcium site is structural, not catalytic; the UniProt DOMAIN comment says
@@ -33,15 +24,9 @@ The calcium site is structural, not catalytic; the UniProt DOMAIN comment says
 existing GO:0005509 IDA is marked KEEP_AS_NON_CORE rather than ACCEPT.
 
 Dimerisation is a functional requirement, not incidental oligomerisation. N417S is
-glycosylated and surface-delivered yet monomeric and dead [PMID:23688511, "Importantly,
-this mutant failed to assemble into a dimer structure, which is needed for the catalytic
-function of TNSALP, as evidenced by newly developed SDS-PAGE as well as
-sucrose-density-gradient centrifugation."], and P108L behaves the same way independently
-[PMID:25982064, "Importantly, TNSALP (WT) largely formed a functional dimeric structure,
-while TNSALP (P108L) was found to be present as a monomer in the cell."]. This is what
-makes dominant hypophosphatasia possible, e.g. G82R [PMID:33821301, "TNSALP with the novel
-ALPL mutation (c.244G > A p.Gly82Arg) completely lost its enzymatic activity and suppressed
-that of wild-type TNSALP, corroborating its dominant negative effect."]. Normally I would
+glycosylated and surface-delivered yet monomeric and dead [source: PMID:23688511 "Importantly, this mutant failed to assemble into a dimer structure, which is needed for the catalytic function of TNSALP, as evidenced by newly developed SDS-PAGE as well as sucrose-density-gradient centrifugation."], and P108L behaves the same way independently
+[source: PMID:25982064 "Importantly, TNSALP (WT) largely formed a functional dimeric structure, while TNSALP (P108L) was found to be present as a monomer in the cell."]. This is what
+makes dominant hypophosphatasia possible, e.g. G82R [source: PMID:33821301 "TNSALP with the novel ALPL mutation (c.244G > A p.Gly82Arg) completely lost its enzymatic activity and suppressed that of wild-type TNSALP, corroborating its dominant negative effect."]. Normally I would
 avoid a protein-binding term, but GO:0042803 here is the only annotation that explains the
 dominant inheritance, so it was added.
 
@@ -55,12 +40,10 @@ against PLP."], which maps onto the skeletal versus seizure arms of the disease.
 
 - **PPi** — core. Removing the hydroxyapatite-propagation inhibitor is the reaction that
   explains hypophosphatasia. In matrix vesicles TNAP is the responsible enzyme
-  [PMID:19874193, "We conclude that TNAP is the enzyme that hydrolyzes both ATP and PP(i)
-  in the MV compartment."].
+  [source: PMID:19874193 "We conclude that TNAP is the enzyme that hydrolyzes both ATP and PP(i) in the MV compartment."].
 - **PLP** — core. Gates cellular vitamin B6 uptake; basis of B6-responsive seizures.
 - **Phosphoethanolamine / phosphocholine** — promoted to core on the strength of the 2025
-  paper [PMID:41145834, "Recombinant TNAP hydrolyzes phosphocholine and phosphoethanolamine
-  with similar efficiency than PPi."] plus its physiological readout ["In summary, TNAP is
+  paper [source: PMID:41145834 "Recombinant TNAP hydrolyzes phosphocholine and phosphoethanolamine with similar efficiency than PPi."] plus its physiological readout ["In summary, TNAP is
   the phosphatase enabling cellular choline uptake during fasting, participating in hepatic
   lipid metabolism."]. PEA has been known as a TNAP substrate since 1990 and is a
   diagnostic marker; what is new is the choline/VLDL link and the kinetic parity with PPi.
@@ -79,11 +62,7 @@ abstract — it says "Overexpression of TNAP increased calcification of cultured
 So TNAP promotes ectopic calcification by destroying PPi; the paper's *inhibitory* arm is
 about NPP1 and ANK, which appear on the same term legitimately.
 
-Independent human-relevant confirmation of the direction [PMID:28592560, "A selective and
-orally bioavailable TNAP inhibitor prevented calcification in ABCC6 mutant cells in vitro
-and attenuated both the development and progression of calcification in Abcc6-/- mice in
-vivo, without the deleterious effects on bone associated with other proposed treatment
-strategies."]. An inhibitor that blocks the process cannot be blocking a protein that
+Independent human-relevant confirmation of the direction [source: PMID:28592560 "A selective and orally bioavailable TNAP inhibitor prevented calcification in ABCC6 mutant cells in vitro and attenuated both the development and progression of calcification in Abcc6-/- mice in vivo, without the deleterious effects on bone associated with other proposed treatment strategies."]. An inhibitor that blocks the process cannot be blocking a protein that
 performs it.
 
 Checked GO for a term in the opposite direction — searched "mineralization" via QuickGO;

@@ -15,14 +15,14 @@ Journal for the DCX (O43602, doublecortin) GO annotation review.
   180..263). Mutations cause X-linked lissencephaly (males) and subcortical band heterotopia (females)
   [PMID:9489699].
 - MAP that stabilizes microtubules and promotes polymerization
-  [PMID:10399933 "DCX coassembles with brain microtubules, and recombinant DCX stimulates the polymerization of purified tubulin"],
-  [PMID:10399933 "overexpression of DCX in heterologous cells leads to a dramatic microtubule phenotype that is resistant to depolymerization"].
-- Binds between protofilaments, selective for 13-pf MTs [PMID:15200960 "doublecortin binds between the protofilaments"];
+  [source: PMID:10399933 "DCX coassembles with brain microtubules, and recombinant DCX stimulates the polymerization of purified tubulin"],
+  [source: PMID:10399933 "overexpression of DCX in heterologous cells leads to a dramatic microtubule phenotype that is resistant to depolymerization"].
+- Binds between protofilaments, selective for 13-pf MTs [source: PMID:15200960 "doublecortin binds between the protofilaments"];
   cooperative binding and 13-pf nucleation in vitro [PMID:22727374]; recognizes the compacted GDP lattice and is not a +TIP
   in cells [PMID:27238282].
 - Microtubule affinity is negatively regulated by PKA and MARK/PAR-1 phosphorylation [PMID:14741102].
 - Required for radial migration in rat neocortex (in utero RNAi) [PMID:14625554]; mouse Dcx knockout has mild cortical
-  phenotype (redundancy with DCLK1) [PMID:14625554 "genetic deletion of Dcx in mice does not cause neocortical malformation"].
+  phenotype (redundancy with DCLK1) [source: PMID:14625554 "genetic deletion of Dcx in mice does not cause neocortical malformation"].
 - Nucleokinesis: in mouse cerebellar granule neurons DCX outlines the perinuclear microtubule cage converging on the
   centrosome, co-immunoprecipitates with dynein, and its overexpression rescues N-C coupling defects from Lis1 deficiency
   and dynein inhibition [PMID:15173193].

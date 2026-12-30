@@ -16,14 +16,14 @@ experimentally by the crystallographic study (PubMed:16698791):
 - IPP + DMAPP → geranyl-PP (GPP) + PPi (EC 2.5.1.1)
 - IPP + GPP → farnesyl-PP (FPP) + PPi (EC 2.5.1.10)
 - IPP + FPP → geranylgeranyl-PP (GGPP) + PPi (EC 2.5.1.29)  ← the physiologically defining step
-[file:human/GGPS1/GGPS1-uniprot.txt "Reaction=isopentenyl diphosphate + (2E,6E)-farnesyl diphosphate = (2E,6E,10E)-geranylgeranyl diphosphate + diphosphate"]
+[source: file:human/GGPS1/GGPS1-uniprot.txt "Reaction=isopentenyl diphosphate + (2E,6E)-farnesyl diphosphate = (2E,6E,10E)-geranylgeranyl diphosphate + diphosphate"]
 
-The enzyme requires Mg2+ (binds 3 Mg2+ ions) [file:human/GGPS1/GGPS1-uniprot.txt "Binds 3 Mg(2+) ions"] and is
-subject to product inhibition by GGPP [file:human/GGPS1/GGPS1-uniprot.txt "Subject to product inhibition by geranylgeranyl"].
+The enzyme requires Mg2+ (binds 3 Mg2+ ions) [source: file:human/GGPS1/GGPS1-uniprot.txt "Binds 3 Mg(2+) ions"] and is
+subject to product inhibition by GGPP [source: file:human/GGPS1/GGPS1-uniprot.txt "Subject to product inhibition by geranylgeranyl"].
 
 Human recombinant enzyme makes GGPP from FPP + IPP:
-[PMID:10026212 "The GGPPSase expressed in Escherichia coli catalyzes the GGPP formation (240 nmol/min/mg) from FPP and isopentenyl diphosphate."]
-[PMID:9741684 "Recombinant, purified histidine-tagged protein exhibited the enzymatic properties associated with GGPP synthase, namely the synthesis of GGPP from farnesyl diphosphate and isopentenyl diphosphate."]
+[source: PMID:10026212 "The GGPPSase expressed in Escherichia coli catalyzes the GGPP formation (240 nmol/min/mg) from FPP and isopentenyl diphosphate."]
+[source: PMID:9741684 "Recombinant, purified histidine-tagged protein exhibited the enzymatic properties associated with GGPP synthase, namely the synthesis of GGPP from farnesyl diphosphate and isopentenyl diphosphate."]
 
 ## Biological role
 
@@ -31,7 +31,7 @@ GGPP is the C20 isoprenoid lipid donor for **protein geranylgeranylation**. GGTa
 RabGGTase (GGTase-II) transfer GGPP onto C-terminal cysteines of small GTPases of the
 Rho/Rac and Rab families, anchoring them to membranes. GGPP is also a precursor for
 ubiquinone/dolichol side chains and other isoprenoids.
-[PMID:32403198 "For geranylgeranylation, FPP has to be converted to geranylgeranyl pyrophosphate (GGPP), by geranylgeranyl diphosphate synthase (GGPPS; EC:2.5.1.29), encoded by GGPS1. GGPP will then be transferred by 2 types of geranylgeranyl transferase (GGTase I or GGTase II) onto the recipient proteins."]
+[source: PMID:32403198 "For geranylgeranylation, FPP has to be converted to geranylgeranyl pyrophosphate (GGPP), by geranylgeranyl diphosphate synthase (GGPPS; EC:2.5.1.29), encoded by GGPS1. GGPP will then be transferred by 2 types of geranylgeranyl transferase (GGTase I or GGTase II) onto the recipient proteins."]
 
 The enzyme sits in the mevalonate/isoprenoid branch downstream of FPP synthase; UniProt
 records three UniPathway steps (geranyl-PP, farnesyl-PP, geranylgeranyl-PP biosynthesis).
@@ -40,9 +40,9 @@ records three UniPathway steps (geranyl-PP, farnesyl-PP, geranylgeranyl-PP biosy
 
 Human GGPPS is a **homohexamer (trimer of homodimers)**; crystal structure at 2.7 Å with
 Mg and geranylgeranyl phosphate bound (PubMed:16698791).
-[file:human/GGPS1/GGPS1-uniprot.txt "Homohexamer; trimer of homodimers."]
+[source: file:human/GGPS1/GGPS1-uniprot.txt "Homohexamer; trimer of homodimers."]
 The gel-filtration ~280 kDa oligomer was seen in the earliest characterization
-[PMID:10026212 "The human GGPPSase behaves as an oligomeric molecule with 280 kDa on a gel filtration column"].
+[source: PMID:10026212 "The human GGPPSase behaves as an oligomeric molecule with 280 kDa on a gel filtration column"].
 This hexameric self-association is the basis of the IPI "identical protein binding"
 (GO:0042802) annotations (self-interaction O95749–O95749 in HuRI/interactome screens).
 
@@ -51,9 +51,9 @@ This hexameric self-association is the basis of the IPI "identical protein bindi
 Cytosolic. HPA immunofluorescence → cytosol (IDA, GO_REF:0000052).
 Disease paper (PubMed:32403198) immunohistochemistry:
 - Dermal fibroblasts: uniform cytoplasmic + perinuclear + some organelles
-  [PMID:32403198 "In human dermal fibroblasts, GGPPS showed a rather uniform cytoplasmic expression, along with signals concentrated in some organelles and in the perinuclear region."]
+  [source: PMID:32403198 "In human dermal fibroblasts, GGPPS showed a rather uniform cytoplasmic expression, along with signals concentrated in some organelles and in the perinuclear region."]
 - Skeletal muscle: prominent **Z disc** localization (co-labeled with desmin)
-  [PMID:32403198 "GGPPS showed a prominent Z disc localization (Z disc labeled with desmin antibody) in the longitudinal section of normal human muscle biopsy."]
+  [source: PMID:32403198 "GGPPS showed a prominent Z disc localization (Z disc labeled with desmin antibody) in the longitudinal section of normal human muscle biopsy."]
 
 Note: cytoplasm/perinuclear/Z-disc are the annotated locations; the Z-disc/sarcomeric and
 perinuclear pools likely reflect a tissue-specific, possibly non-catalytic
@@ -66,9 +66,9 @@ hearing loss, and ovarian insufficiency syndrome (MDHLO; MIM:619518)**
 (PubMed:32403198). Recurrent variants (F257C, Y259C, R261G, R261H; plus P15S) cluster in a
 5-residue microdomain in the 11th α-helix on the outer surface of the hexamer, OUTSIDE the
 catalytic barrel; this domain is conserved in animals but not plants.
-[PMID:32403198 "The mutations do not abolish enzymatic activity of this essential enzyme, but with a highly distinctive genotype/phenotype correlation define the mevalonate pathway as essential for muscle, hearing, and endocrine functions."]
+[source: PMID:32403198 "The mutations do not abolish enzymatic activity of this essential enzyme, but with a highly distinctive genotype/phenotype correlation define the mevalonate pathway as essential for muscle, hearing, and endocrine functions."]
 Mutant enzymes retain 70–85% (bacterial) / ~50% (patient myoblast) activity
-[PMID:32403198 "the other mutants (F257C, Y259C, R261G, and R261H) consistently showed a reduced rate of activity of approximately 70 to 85% of wild‐type"].
+[source: PMID:32403198 "the other mutants (F257C, Y259C, R261G, and R261H) consistently showed a reduced rate of activity of approximately 70 to 85% of wild‐type"].
 The domain "faces outward, where it could potentially interact with as yet to be defined
 binding partners involved in the localization or shuttling of the enzyme."
 

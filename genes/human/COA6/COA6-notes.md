@@ -5,19 +5,19 @@ COA6 has a CHCH fold with a noncanonical C-X9-C-Xn-C-X10-C motif; it is an assem
 
 ## Function summary
 
-COA6 is a small mitochondrial intermembrane-space protein whose disulfide-reductase activity supports MT-CO2/COX2 copper-site maturation and respiratory complex-IV assembly. Recombinant human isoform 3 reduces SCO1, SCO2 and COX2; cellular SCO1/SCO2 responses differ with the experimental system [PMID:31851937; PMID:32061935]. The original redox interpretation includes [PMID:31851937, "allowing for copper binding"].
+COA6 is a small mitochondrial intermembrane-space protein whose disulfide-reductase activity supports MT-CO2/COX2 copper-site maturation and respiratory complex-IV assembly. Recombinant human isoform 3 reduces SCO1, SCO2 and COX2; cellular SCO1/SCO2 responses differ with the experimental system [PMID:31851937; PMID:32061935]. The original redox interpretation includes [source: PMID:31851937 "allowing for copper binding"].
 
 The 2015 authors explicitly concluded that COA6 belongs to the “mitochondrial copper relay system” [PMID:25959673, abstract; https://doi.org/10.1016/j.cmet.2015.04.012]. Their positive COA6/SCO2/COX2 assembly evidence is retained. This is the authors' conclusion, not a claim that isolated human COA6 was shown to transfer copper autonomously.
 
-Human copper-binding capacity is positive [PMID:26160915; PMID:31515291]. The yeast mitochondrial-fraction experiment in PMID:31851937 does not establish a universal human copper-negative result; that study also detects binding after recombinant human protein reconstitution. The physiological carrier model remains unresolved. The former blanket negative in this section is withdrawn, without discarding either experimental result. The 2019 authors concluded [PMID:31851937, "not a Cu-binding protein under physiological conditions"]; this physiological interpretation is distinct from the demonstrated loaded-protein capacity. The earlier study reports [PMID:26160915, "has the capacity to bind copper"] and [PMID:26160915, "subsequent accumulation of complex IV assembly intermediates"].
+Human copper-binding capacity is positive [PMID:26160915; PMID:31515291]. The yeast mitochondrial-fraction experiment in PMID:31851937 does not establish a universal human copper-negative result; that study also detects binding after recombinant human protein reconstitution. The physiological carrier model remains unresolved. The former blanket negative in this section is withdrawn, without discarding either experimental result. The 2019 authors concluded [source: PMID:31851937 "not a Cu-binding protein under physiological conditions"]; this physiological interpretation is distinct from the demonstrated loaded-protein capacity. The earlier study reports [source: PMID:26160915 "has the capacity to bind copper"] and [source: PMID:26160915 "subsequent accumulation of complex IV assembly intermediates"].
 
-The initial cross-species study reports a requirement for respiratory-complex-IV biogenesis [PMID:24549041, "shown its requirement for respiratory complex IV biogenesis"], with its experimental organisms distinguished from later human biochemical work.
+The initial cross-species study reports a requirement for respiratory-complex-IV biogenesis [source: PMID:24549041 "shown its requirement for respiratory complex IV biogenesis"], with its experimental organisms distinguished from later human biochemical work.
 
 ## Localization
 
 Human mitochondrial fractionation and protease-accessibility evidence supports soluble intermembrane-space localization [PMID:25959673; PMID:25339201 Supplement Figure S1 legend]. Association with COX2 assembly factors occurs near the inner membrane; it does not make COA6 an integral membrane or stable mature-complex-IV subunit.
 
-PMID:24549041 discusses yeast Coa6 import through the MIA pathway, citing prior work [PMID:24549041, "the mitochondrial import of Coa6 is dependent on MIA import machinery"], and shows that cysteine-motif substitutions can affect import or stability. This is retained as the source-specific import context, not recast as a direct human import assay or an import-catalyst function of COA6. The exact twin-CX9C wording is replaced by the noncanonical motif above.
+PMID:24549041 discusses yeast Coa6 import through the MIA pathway, citing prior work [source: PMID:24549041 "the mitochondrial import of Coa6 is dependent on MIA import machinery"], and shows that cysteine-motif substitutions can affect import or stability. This is retained as the source-specific import context, not recast as a direct human import assay or an import-catalyst function of COA6. The exact twin-CX9C wording is replaced by the noncanonical motif above.
 
 ## Interactions (all IPI GO:0005515 in GOA)
 
@@ -34,7 +34,7 @@ Supported generic interactions are retained as non-core under the campaign polic
 Mitochondrial complex IV deficiency, nuclear type 13 (MC4DN13, MIM:616501):
 autosomal recessive fatal infantile hypertrophic cardiomyopathy, left-ventricular
 non-compaction, lactic acidosis, complex IV deficiency
-[PMID:25339201]. The source concludes [PMID:25339201, "COA6 is required for complex IV subunit stability"].
+[PMID:25339201]. The source concludes [source: PMID:25339201 "COA6 is required for complex IV subunit stability"].
 The W59C variant is associated with mistargeting and disturbed assembly-factor association. Copper rescue in PMID:24549041 is a yeast result; it is not presented as established treatment of affected children. Product and assay boundaries remain explicit in the current assessment below.
 
 ## Current annotation judgments

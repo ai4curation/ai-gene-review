@@ -21,19 +21,12 @@ AP-4 is a heterotetramer of two large adaptins (epsilon/AP4E1 and beta-4/AP4B1),
 medium adaptin (mu-4/AP4M1) and one small adaptin (sigma-4/AP4S1). Both founding papers
 say so independently:
 
-- [PMID:10066790 "Gel filtration, sedimentation velocity, and immunoprecipitation
-  experiments revealed that beta4 is a component of a multisubunit complex (AP-4) that
-  also contains the sigma4 polypeptide and two additional adaptor subunit homologs named
-  mu4 (mu-ARP2) and epsilon."]
-- [PMID:10436028 "We have shown by a combination of coimmunoprecipitation and yeast
-  two-hybrid analysis that these four proteins (epsilon, beta4, mu4, and sigma4) are
-  components of a novel adaptor-like heterotetrameric complex, which we are calling
-  AP-4."]
+- [source: PMID:10066790 "Gel filtration, sedimentation velocity, and immunoprecipitation experiments revealed that beta4 is a component of a multisubunit complex (AP-4) that also contains the sigma4 polypeptide and two additional adaptor subunit homologs named mu4 (mu-ARP2) and epsilon."]
+- [source: PMID:10436028 "We have shown by a combination of coimmunoprecipitation and yeast two-hybrid analysis that these four proteins (epsilon, beta4, mu4, and sigma4) are components of a novel adaptor-like heterotetrameric complex, which we are calling AP-4."]
 
 and UniProt's SUBUNIT block agrees
 (`file:human/AP4M1/AP4M1-uniprot.txt` "Adaptor protein complex 4 (AP-4) is a heterotetramer composed").
-Loss of any one subunit destroys the complex — [PMID:30262884 "AP-4 consists of four
-subunits (β4, ε, μ4 and σ4) forming an obligate complex"] — which is why subunit-level
+Loss of any one subunit destroys the complex — [source: PMID:30262884 "AP-4 consists of four subunits (β4, ε, μ4 and σ4) forming an obligate complex"] — which is why subunit-level
 and complex-level phenotypes are interchangeable in this literature, and why an
 experiment on an AP4E1 knockout is evidence about the AP-4 coat rather than about
 epsilon alone. That cuts both ways for curation: a complex-level result supports
@@ -42,12 +35,8 @@ mu4-specific molecular function.
 
 **The coat is not clathrin.** This is the single most consequential fact for reviewing
 this gene's GO record, and it is stated directly, by electron microscopy, in the paper
-that named the complex: [PMID:10436028 "Immunogold electron microscopy indicates that
-AP-4 is associated with nonclathrin-coated vesicles in the region of the trans-Golgi
-network."] Fifteen years later the same group still opens with it —
-[PMID:26542808 "The heterotetrameric (ϵ-β4-μ4-σ4) complex adaptor protein 4 (AP-4) is a
-component of a non-clathrin coat involved in protein sorting at the trans-Golgi network
-(TGN)."] — and GO's own definition of GO:0030124 records the caveat ("it is not clear
+that named the complex: [source: PMID:10436028 "Immunogold electron microscopy indicates that AP-4 is associated with nonclathrin-coated vesicles in the region of the trans-Golgi network."] Fifteen years later the same group still opens with it —
+[source: PMID:26542808 "The heterotetrameric (ϵ-β4-μ4-σ4) complex adaptor protein 4 (AP-4) is a component of a non-clathrin coat involved in protein sorting at the trans-Golgi network (TGN)."] — and GO's own definition of GO:0030124 records the caveat ("it is not clear
 whether AP-4 forms clathrin coats in vivo"). The ontology backs this structurally as
 well: GO:0030131 "clathrin adaptor complex" has exactly two children, GO:0030121
 (AP-1) and GO:0030122 (AP-2), and GO:0030124 is **not** among its descendants
@@ -57,52 +46,33 @@ GO:0030119 → GO:0030117 → GO:0048475/GO:0098796).
 Localization: TGN and TGN membrane, as a peripheral membrane protein on the cytosolic
 face, plus a cytosolic pool and an early-endosomal pool. UniProt:
 `SUBCELLULAR LOCATION: Golgi apparatus, trans-Golgi network membrane ...; Peripheral membrane protein ... Early endosome`.
-[PMID:11707398 "This complex consists of four subunits (epsilon, beta4, mu4 and sigma4)
-and localizes to the cytoplasmic face of the trans-Golgi network (TGN)."] The
+[source: PMID:11707398 "This complex consists of four subunits (epsilon, beta4, mu4 and sigma4) and localizes to the cytoplasmic face of the trans-Golgi network (TGN)."] The
 association is ARF-regulated and brefeldin-A-sensitive
-[PMID:10436028 "This pattern is disrupted by treating the cells with brefeldin A,
-indicating that, like other coat proteins, the association of AP-4 with membranes is
-regulated by the small GTPase ARF."].
+[source: PMID:10436028 "This pattern is disrupted by treating the cells with brefeldin A, indicating that, like other coat proteins, the association of AP-4 with membranes is regulated by the small GTPase ARF."].
 
 ## 2. mu4 is the cargo-signal recognition subunit, and its signals are its own
 
 The division of labour inside an AP complex puts cargo recognition on the mu subunit.
 For AP-4 this was shown at the same time as the complex itself
-[PMID:10436028 "The mu4 subunit of the complex specifically interacts with a
-tyrosine-based sorting signal, indicating that, like the other three AP complexes, AP-4
-is involved in the recognition and sorting of cargo proteins with tyrosine-based
-motifs."], and UniProt states it as the subunit-level function:
+[source: PMID:10436028 "The mu4 subunit of the complex specifically interacts with a tyrosine-based sorting signal, indicating that, like the other three AP complexes, AP-4 is involved in the recognition and sorting of cargo proteins with tyrosine-based motifs."], and UniProt states it as the subunit-level function:
 `Within AP-4, the mu-type subunit AP4M1 is directly involved in the recognition and binding of tyrosine-based sorting signals`.
 
 What makes mu4 distinctive is *which* signals it reads. Aguilar et al. screened a
 combinatorial peptide library with mu4 as bait and recovered a preference unlike that of
-mu1/mu2/mu3 [PMID:11139587 "Statistical analyses of the results revealed that mu4
-prefers aspartic acid at position Y+1, proline or arginine at Y+2, and phenylalanine at
-Y-1 and Y+3 (phi)."], with micromolar affinity
-[PMID:11139587 "Using surface plasmon resonance measurements, we determined the
-apparent dissociation constant for the mu4-YXXphi interaction to be in the micromolar
-range."]. A natural signal that fits is the LAMP-2 tail
-[PMID:11139587 "These experiments showed that mu4 recognized the tyrosine signal from
-the human lysosomal protein LAMP-2, HTGYEQF."]. Not all mu4 ligands are even YXXΦ:
+mu1/mu2/mu3 [source: PMID:11139587 "Statistical analyses of the results revealed that mu4 prefers aspartic acid at position Y+1, proline or arginine at Y+2, and phenylalanine at Y-1 and Y+3 (phi)."], with micromolar affinity
+[source: PMID:11139587 "Using surface plasmon resonance measurements, we determined the apparent dissociation constant for the mu4-YXXphi interaction to be in the micromolar range."]. A natural signal that fits is the LAMP-2 tail
+[source: PMID:11139587 "These experiments showed that mu4 recognized the tyrosine signal from the human lysosomal protein LAMP-2, HTGYEQF."]. Not all mu4 ligands are even YXXΦ:
 the GluRδ2 tail binds through other motifs
-[PMID:14572453 "The interaction between mu4 subunit of AP-4 and the delta2 C-terminal
-involved multiple amino acid sequence motifs other than the classical tyrosine-based
-signals."].
+[source: PMID:14572453 "The interaction between mu4 subunit of AP-4 and the delta2 C-terminal involved multiple amino acid sequence motifs other than the classical tyrosine-based signals."].
 
 The structural case is the APP work. The APP tail motif is YKFFE, and the co-crystal
 shows both the motif and the site on mu4 are atypical
-[PMID:20230749 "Biochemical and X-ray crystallographic analyses reveal that the
-properties of the APP sequence and the location of the binding site on mu4 are distinct
-from those of other signal-adaptor interactions."], with the functional consequence
+[source: PMID:20230749 "Biochemical and X-ray crystallographic analyses reveal that the properties of the APP sequence and the location of the binding site on mu4 are distinct from those of other signal-adaptor interactions."], with the functional consequence
 that disrupting it pushes APP down the amyloidogenic route
-[PMID:20230749 "Disruption of the APP-AP-4 interaction decreases localization of APP to
-endosomes and enhances gamma-secretase-catalyzed cleavage of APP to the pathogenic
-amyloid-beta peptide."]. PDB 3L81 and 4MDR cover residues 160-453, i.e. the MHD.
+[source: PMID:20230749 "Disruption of the APP-AP-4 interaction decreases localization of APP to endosomes and enhances gamma-secretase-catalyzed cleavage of APP to the pathogenic amyloid-beta peptide."]. PDB 3L81 and 4MDR cover residues 160-453, i.e. the MHD.
 
 Two further mu4 ligands are recorded, both on the cargo side: NAGPA
-[PMID:26544806 "We found that the μ4 subunit of AP-4 interacts with NAGPA, an enzyme
-involved in the synthesis of the mannose 6-phosphate signal that targets acid hydrolases
-to the lysosome"] and ATG9A (below).
+[source: PMID:26544806 "We found that the μ4 subunit of AP-4 interacts with NAGPA, an enzyme involved in the synthesis of the mannose 6-phosphate signal that targets acid hydrolases to the lysosome"] and ATG9A (below).
 
 ### The cargo-binding site tested against the sequence
 
@@ -122,52 +92,35 @@ screen, and this review cites it that way rather than dressing it up as a residu
 argument. What the alignment does establish is the precondition for the UniProt ISS
 rows: the dog and mouse donors share the cargo-binding surface with the human target.
 Pairwise identity to mu1/mu2/mu3 comes out at 24.5-31.8%, reproducing the original
-figure [PMID:9013859 "Both predicted proteins share 60% amino acid sequence identity
-with each other and 27-31%, identity with mu1-adaptin (ap47) and mu2-adaptin (ap50)."].
+figure [source: PMID:9013859 "Both predicted proteins share 60% amino acid sequence identity with each other and 27-31%, identity with mu1-adaptin (ap47) and mu2-adaptin (ap50)."].
 
 ## 3. ATG9A export is the function that finally explained AP-4
 
 For nearly twenty years AP-4 had no assigned pathway
-[PMID:11802162 "AP-1 and AP-3 mediate sorting events at the level of the TGN and/or
-endosomes, whereas AP-2 functions in endocytic clathrin coated vesicle formation; no
-function is known so far for AP-4."]. Two 2017-2018 papers settled it, by different
+[source: PMID:11802162 "AP-1 and AP-3 mediate sorting events at the level of the TGN and/or endosomes, whereas AP-2 functions in endocytic clathrin coated vesicle formation; no function is known so far for AP-4."]. Two 2017-2018 papers settled it, by different
 routes and in agreement.
 
 Mattera et al. identified ATG9A as the specific cargo
-[PMID:29180427 "Here we report the identification of ATG9A, the only multispanning
-membrane component of the core autophagy machinery, as a specific AP-4 cargo."] and
+[source: PMID:29180427 "Here we report the identification of ATG9A, the only multispanning membrane component of the core autophagy machinery, as a specific AP-4 cargo."] and
 placed the step at TGN export
-[PMID:29180427 "AP-4 promotes signal-mediated export of ATG9A from the trans-Golgi
-network to the peripheral cytoplasm, contributing to lipidation of the autophagy protein
-LC3B and maturation of preautophagosomal structures."]. The IPI row behind UniProt's
+[source: PMID:29180427 "AP-4 promotes signal-mediated export of ATG9A from the trans-Golgi network to the peripheral cytoplasm, contributing to lipidation of the autophagy protein LC3B and maturation of preautophagosomal structures."]. The IPI row behind UniProt's
 `Interacts with tyrosine-based sorting signals ... such as APP, ATG9A, LAMP2 and NAGPA`
 is the mu4-ATG9A interaction from this paper.
 
 Davies et al. reached the same cargo from an unbiased proteomic direction
-[PMID:30262884 "We identify three transmembrane cargo proteins, ATG9A, SERINC1 and
-SERINC3, and two AP-4 accessory proteins, RUSC1 and RUSC2."], including in AP4M1
-patient cells [PMID:30262884 "We demonstrate that AP-4 deficiency causes missorting of
-ATG9A in diverse cell types, including patient-derived cells, as well as dysregulation
-of autophagy."], and argued the AP-4 vesicles are a peripheral reservoir rather than a
+[source: PMID:30262884 "We identify three transmembrane cargo proteins, ATG9A, SERINC1 and SERINC3, and two AP-4 accessory proteins, RUSC1 and RUSC2."], including in AP4M1
+patient cells [source: PMID:30262884 "We demonstrate that AP-4 deficiency causes missorting of ATG9A in diverse cell types, including patient-derived cells, as well as dysregulation of autophagy."], and argued the AP-4 vesicles are a peripheral reservoir rather than a
 direct delivery to the phagophore
-[PMID:30262884 "These vesicles cluster in close association with autophagosomes,
-suggesting they are the \"ATG9A reservoir\" required for autophagosome biogenesis."].
+[source: PMID:30262884 "These vesicles cluster in close association with autophagosomes, suggesting they are the ... ATG9A reservoir ... required for autophagosome biogenesis."].
 That distinction is why this review does **not** propose GO:0034497 "protein
 localization to phagophore assembly site": the published model is a reservoir near
 autophagosomes, not delivery to the PAS.
 
 Crucially for a mu4-specific review, the ATG9A phenotype has been demonstrated in cells
 whose lesion is in **AP4M1 itself**, not only in AP4E1/AP4B1 models
-[PMID:29698489 "Importantly, we found that ATG9A was more concentrated at the TGN and
-depleted from the peripheral cytoplasm in both skin fibroblasts from patients with
-mutations in AP-4 μ4 and neurons from AP-4 ε KO mice, as compared to their normal
-counterparts."]. Independent mouse work reaches the same conclusion
-[PMID:31142229 "We show that ATG9A, critical for autophagosome biogenesis, is an AP-4
-cargo, which is retained within the trans-Golgi network (TGN) in vivo and in culture
-when AP-4 function is lost."], and the field's review states the consensus
-[PMID:33084855 "Defective export of ATG9A from the TGN in AP-4-deficient cells was shown
-to reduce ATG9A delivery to pre-autophagosomal structures, impairing autophagosome
-formation and/or maturation."].
+[source: PMID:29698489 "Importantly, we found that ATG9A was more concentrated at the TGN and depleted from the peripheral cytoplasm in both skin fibroblasts from patients with mutations in AP-4 μ4 and neurons from AP-4 ε KO mice, as compared to their normal counterparts."]. Independent mouse work reaches the same conclusion
+[source: PMID:31142229 "We show that ATG9A, critical for autophagosome biogenesis, is an AP-4 cargo, which is retained within the trans-Golgi network (TGN) in vivo and in culture when AP-4 function is lost."], and the field's review states the consensus
+[source: PMID:33084855 "Defective export of ATG9A from the TGN in AP-4-deficient cells was shown to reduce ATG9A delivery to pre-autophagosomal structures, impairing autophagosome formation and/or maturation."].
 
 ## 4. Accessory factors: which of them actually touch mu4
 
@@ -175,30 +128,21 @@ This is where the nine bare `GO:0005515` IPI rows have to be sorted out, because
 "interacts with AP-4" and "interacts with mu4" are different claims.
 
 - **HOOK1/HOOK2 (FHF complex) — direct mu4 binding.**
-  [PMID:32073997 "We found that the AP-4-FHF interaction is mediated by direct binding of
-  the AP-4 μ4 subunit to coiled-coil domains in the Hook1 and Hook2 subunits of FHF."]
-  Functional consequence: [PMID:32073997 "Knockdown of FHF subunits resulted in dispersal
-  of AP-4 and ATG9A from the perinuclear region of the cell"]. This is domain-specific
+  [source: PMID:32073997 "We found that the AP-4-FHF interaction is mediated by direct binding of the AP-4 μ4 subunit to coiled-coil domains in the Hook1 and Hook2 subunits of FHF."]
+  Functional consequence: [source: PMID:32073997 "Knockdown of FHF subunits resulted in dispersal of AP-4 and ATG9A from the perinuclear region of the cell"]. This is domain-specific
   binding in the literal sense (a named coiled-coil domain), so GO:0019904 fits.
 - **TEPSIN — binds the beta-4 and epsilon EARS, not mu4.**
-  [PMID:26542808 "we found that tepsin comprises two phylogenetically conserved peptide
-  motifs, [GS]LFXG[ML]X[LV] and S[AV]F[SA]FLN, within its C-terminal unstructured region,
-  which interact with the C-terminal ear (or appendage) domains of the β4 and ϵ subunits
-  of AP-4, respectively."] Three of the nine `GO:0005515` rows on AP4M1 name TEPSIN
+  [source: PMID:26542808 "we found that tepsin comprises two phylogenetically conserved peptide motifs, [GS]LFXG[ML]X[LV] and S[AV]F[SA]FLN, within its C-terminal unstructured region, which interact with the C-terminal ear (or appendage) domains of the β4 and ϵ subunits of AP-4, respectively."] Three of the nine `GO:0005515` rows on AP4M1 name TEPSIN
   (Q96N21) and all three come from complex-scale methods — a quantitative interactome
   (PMID:26496610), AP-4 affinity purification-MS (PMID:32073997) and BioPlex
   (PMID:33961781). They record co-membership of the AP-4 coat, which GO:0030124 already
   says, not a mu4 binding surface.
 - **RUSC1/RUSC2 — AP-4 accessory, subunit not mapped to mu4** (PMID:30262884, above).
 - **ARF1 — direct mu4 binding, and a real gap in the GO record.**
-  [PMID:11707398 "In addition, we demonstrate a direct interaction of the epsilon and mu4
-  subunits of AP-4 with ARF1."] The two subunits do it differently:
-  [PMID:11707398 "epsilon binds only to ARF1-GTP and requires residues in the switch I and
-  switch II regions of ARF1. In contrast, mu4 binds equally well to the GTP- and GDP-bound
-  forms of ARF1 and is less dependent on switch I and switch II residues."] and the
+  [source: PMID:11707398 "In addition, we demonstrate a direct interaction of the epsilon and mu4 subunits of AP-4 with ARF1."] The two subunits do it differently:
+  [source: PMID:11707398 "epsilon binds only to ARF1-GTP and requires residues in the switch I and switch II regions of ARF1. In contrast, mu4 binds equally well to the GTP- and GDP-bound forms of ARF1 and is less dependent on switch I and switch II residues."] and the
   interacting region on mu4 is the cargo-binding module itself
-  [PMID:11707398 "We map the interacting regions on the AP-4 subunits to the trunk region
-  of ε and the signal-binding domain of µ4."] Nothing in the 53-row GOA set covers this.
+  [source: PMID:11707398 "We map the interacting regions on the AP-4 subunits to the trunk region of ε and the signal-binding domain of µ4."] Nothing in the 53-row GOA set covers this.
   Proposed as a NEW row: GO:0031267 small GTPase binding ("Binding to a small monomeric
   GTPase"), IPI, PMID:11707398, partner UniProtKB:P84077 (human ARF1). Note that
   GO:0030742 "GTP-dependent protein binding" would be **wrong** for mu4 — nucleotide
@@ -212,36 +156,25 @@ This is where the nine bare `GO:0005515` IPI rows have to be sorted out, because
 The rodent literature adds a somatodendritic-sorting role that human GOA records only
 through ISS. AP-4 is neuronal and binds GluRδ2 (PMID:14572453, above); disrupting the
 AP-4-TARP link mislocalizes AMPA receptors
-[PMID:18341993 "AP-4 indirectly associated with the AMPA receptor via TARPs, and the
-specific disruption of the interaction between AP-4 and TARPs caused the mislocalization
-of endogenous AMPA receptors in axons of wild-type neurons."], with the interpretation
-[PMID:18341993 "These results indicate that AP-4 may regulate proper somatodendritic-specific
-distribution of its cargo proteins, including AMPA receptor-TARP complexes and the
-autophagic pathway in neurons."]. MGI annotates mouse Ap4m1 GO:0006605 and GO:0008104
+[source: PMID:18341993 "AP-4 indirectly associated with the AMPA receptor via TARPs, and the specific disruption of the interaction between AP-4 and TARPs caused the mislocalization of endogenous AMPA receptors in axons of wild-type neurons."], with the interpretation
+[source: PMID:18341993 "These results indicate that AP-4 may regulate proper somatodendritic-specific distribution of its cargo proteins, including AMPA receptor-TARP complexes and the autophagic pathway in neurons."]. MGI annotates mouse Ap4m1 GO:0006605 and GO:0008104
 IMP from exactly this paper (checked in QuickGO), which is the upstream of the human
 GO:0008104 ISS row from Q9JKC7, so the human record already carries this through the
 proper evidence code and no human IMP should be invented for it.
 
 Epithelial polarity is the dog result: AP-4 binds basolateral signals and mu4 knockdown
 in MDCK cells missorts basolateral proteins apically
-[PMID:11802162 "Furthermore, in MDCK cells with depleted mu 4 protein levels, several
-basolateral proteins are mis-sorted to the apical surface, showing that AP-4 participates
-in basolateral sorting in epithelial cells."]. MDCK is canine, and QuickGO shows dog
+[source: PMID:11802162 "Furthermore, in MDCK cells with depleted mu 4 protein levels, several basolateral proteins are mis-sorted to the apical surface, showing that AP-4 participates in basolateral sorting in epithelial cells."]. MDCK is canine, and QuickGO shows dog
 AP4M1 (E2RED8) carrying GO:1903361 IMP and GO:0005769/GO:0005802 IDA from precisely this
 PMID — so the human ISS rows citing E2RED8 trace back to a real experiment in the right
 species, not to a dangling ortholog.
 
 Disease: biallelic loss of function causes SPG50 / AP-4 deficiency syndrome
-[PMID:19559397 "In all five patients, a donor splice site pathogenic mutation in intron
-14 of the AP4M1 gene (c.1137+1G-->T), was identified."], with the original description
+[source: PMID:19559397 "In all five patients, a donor splice site pathogenic mutation in intron 14 of the AP4M1 gene (c.1137+1G-->T), was identified."], with the original description
 also reporting the glutamate-receptor phenotype
-[PMID:19559397 "Aberrant GluRdelta2 glutamate receptor localization and dendritic spine
-morphology were observed in the postmortem brain specimen."]. AP4M1 is the
+[source: PMID:19559397 "Aberrant GluRdelta2 glutamate receptor localization and dendritic spine morphology were observed in the postmortem brain specimen."]. AP4M1 is the
 dose-limiting subunit in the therapeutic sense
-[PMID:36951961 "We preformed preclinical studies evaluating an adeno-associated virus
-(AAV)/AP4M1 gene therapy for SPG50 and describe in vitro studies that demonstrate
-transduction of patient-derived fibroblasts with AAV2/AP4M1, resulting in phenotypic
-rescue."]. Disease terms are deliberately not proposed as GO annotations here — GO
+[source: PMID:36951961 "We preformed preclinical studies evaluating an adeno-associated virus (AAV)/AP4M1 gene therapy for SPG50 and describe in vitro studies that demonstrate transduction of patient-derived fibroblasts with AAV2/AP4M1, resulting in phenotypic rescue."]. Disease terms are deliberately not proposed as GO annotations here — GO
 records the trafficking activity, and the spastic paraplegia is downstream phenotype.
 
 ## 6. The five IBAs: PAINT slice, node placement, and one clear leak
@@ -339,9 +272,7 @@ shape of this problem — the non-clathrin AP coats have nowhere more specific t
   proteomics; the standard high-throughput CC that says nothing about function.
 - **GO:0006622 protein targeting to lysosome / GO:0090160 Golgi to lysosome transport
   (IDA, PMID:11139587).** Both rest on one reporter experiment
-  [PMID:11139587 "we constructed a Tac chimera bearing a mu4-specific YXXphi signal. This
-  chimera was targeted to the endosomal-lysosomal system without being internalized from
-  the plasma membrane."] — a chimera bearing a signal *selected by* mu4, showing what
+  [source: PMID:11139587 "we constructed a Tac chimera bearing a mu4-specific YXXphi signal. This chimera was targeted to the endosomal-lysosomal system without being internalized from the plasma membrane."] — a chimera bearing a signal *selected by* mu4, showing what
   such a signal can do, not that an endogenous lysosomal protein is an AP-4 cargo. No
   endogenous lysosomal cargo of AP-4 has been established since; the unbiased survey
   (PMID:30262884) returned ATG9A, SERINC1 and SERINC3. Real but peripheral, so

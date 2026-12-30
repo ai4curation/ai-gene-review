@@ -8,8 +8,7 @@ FSHB is in GO-CAM `69b3372b00003343` as one part of the
 use the complex rather than FSHB alone for the extracellular ligand step:
 human FSH is a CGA:FSHB heterodimer, and cotransfecting `FSHB` with `CGA`
 rescues rapid secretion of biologically active recombinant FSH
-[PMID:2494176, "cotransfection of the FSH beta and alpha subunit genes
-resulted in \"rescue\" of the beta subunit and rapid secretion of dimer"].
+[source: PMID:2494176 "cotransfection of the FSH beta and alpha subunit genes resulted in ... rescue ... of the beta subunit and rapid secretion of dimer"].
 
 The same GO-CAM activity has the reference defect already called out in the
 GO-CAM review and in the CGA review: the `occurs_in extracellular region` and

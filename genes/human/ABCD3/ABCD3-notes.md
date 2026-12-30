@@ -6,12 +6,12 @@ ABCD3 (ATP-binding cassette sub-family D member 3), also known as PMP70, is a pe
 ## Key Literature Findings
 
 ### Substrate Specificity
-- ABCD3 has broad substrate specificity, preferring hydrophilic substrates: long-chain unsaturated fatty acids, branched-chain fatty acids (pristanic acid), dicarboxylic acids, and bile acid CoA-esters [PMID:24333844 "most hydrophilic substrates like long-chain unsaturated-, long branched-chain- and long-chain dicarboxylic fatty acids by HsABCD3"]
+- ABCD3 has broad substrate specificity, preferring hydrophilic substrates: long-chain unsaturated fatty acids, branched-chain fatty acids (pristanic acid), dicarboxylic acids, and bile acid CoA-esters [source: PMID:24333844 "most hydrophilic substrates like long-chain unsaturated-, long branched-chain- and long-chain dicarboxylic fatty acids by HsABCD3"]
 - Substrate specificity overlaps with ABCD1 and ABCD2, but ABCD3 is distinct in preferring hydrophilic substrates [PMID:24333844]
-- Each half-transporter can function as a homodimer [PMID:24333844 "each peroxisomal half-transporter can function as homodimer"]
+- Each half-transporter can function as a homodimer [source: PMID:24333844 "each peroxisomal half-transporter can function as homodimer"]
 
 ### Bile Acid Transport - Critical Evidence
-- ABCD3-deficient patient: accumulation of peroxisomal C27-bile acid intermediates (DHCA, THCA) in plasma, establishing ABCD3 role in bile acid biosynthesis [PMID:25168382 "ABCD3 is involved in transport of branched-chain fatty acids and C27 bile acids into the peroxisome and that this is a crucial step in bile acid biosynthesis"]
+- ABCD3-deficient patient: accumulation of peroxisomal C27-bile acid intermediates (DHCA, THCA) in plasma, establishing ABCD3 role in bile acid biosynthesis [source: PMID:25168382 "ABCD3 is involved in transport of branched-chain fatty acids and C27 bile acids into the peroxisome and that this is a crucial step in bile acid biosynthesis"]
 - Abcd3 knockout mice: accumulation of phytanic acid after phytol loading; reduction of C24 bile acids with increased C27 bile acid intermediates [PMID:25168382]
 - This causes CBAS5 (Congenital bile acid synthesis defect 5) [PMID:25168382]
 - NOTE: The bile acid transport evidence is primarily from patient/mouse studies (loss-of-function), not direct in vitro transport assays with bile acid substrates

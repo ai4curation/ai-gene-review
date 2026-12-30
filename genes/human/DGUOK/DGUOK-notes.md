@@ -9,12 +9,12 @@ the seeded GOA TSV, and the cached publications.
   It phosphorylates the purine deoxyribonucleosides **deoxyguanosine (dGuo) and
   deoxyadenosine (dAdo)** (also deoxyinosine, arabinosyl-guanine, cladribine) to their
   monophosphates (dGMP, dAMP) inside the **mitochondrial matrix**, using ATP (or another
-  NTP) as phosphate donor [PMID:8706825 "phosphorylation of purine deoxyribonucleosides in the"; PMID:17073823 "rate-limiting phosphorylation of the purine deoxynucleosides, using a nucleoside"].
+  NTP) as phosphate donor [source: PMID:8706825 "phosphorylation of purine deoxyribonucleosides in the"] [source: PMID:17073823 "rate-limiting phosphorylation of the purine deoxynucleosides, using a nucleoside"].
 - Highest efficiency for deoxyguanosine (EC 2.7.1.113); also acts on deoxyadenosine
   (EC 2.7.1.76) [UniProt CATALYTIC ACTIVITY, EC=2.7.1.113 / EC=2.7.1.76].
 - Together with TK2 (pyrimidine arm), it supplies dNTPs for **mtDNA replication in
   non-proliferating/post-mitotic tissues**, where cytosolic de-novo dNTP synthesis is
-  down-regulated [PMID:11687801 "mtDNA synthesis depends solely on the mitochondrial"].
+  down-regulated [source: PMID:11687801 "mtDNA synthesis depends solely on the mitochondrial"].
 - Homodimer; structure solved as complex with dATP (PDB 2OCP) [UniProt SUBUNIT].
 - DCK/DGK family; ~46-48% identity to cytosolic deoxycytidine kinase (DCK)
   [PMID:8692979; UniProt SIMILARITY].

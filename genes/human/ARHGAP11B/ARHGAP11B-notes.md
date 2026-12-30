@@ -24,9 +24,7 @@ residues with a C-terminus found in no other protein.
 > kingdom" [PMID:27957544]
 
 The substitution predates the split from Neanderthals and Denisovans and is fixed in
-present-day humans [PMID:27957544, "The crucial C→G base substitution was also found in
-Neanderthal and Denisova ARHGAP11B (fig. S3). Moreover, all present-day humans analyzed
-(31) carry the C→G substitution."].
+present-day humans [source: PMID:27957544 "The crucial C→G base substitution was also found in Neanderthal and Denisova ARHGAP11B (fig. S3). Moreover, all present-day humans analyzed (31) carry the C→G substitution."].
 
 ## The central curation problem: GOA asserts GAP activity and its negation simultaneously
 

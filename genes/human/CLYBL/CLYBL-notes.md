@@ -6,12 +6,12 @@ subunit-like subfamily). Humans lack the other citrate-lyase subunits, so CLYBL 
 of an ATP-independent citrate lyase (UniProt CAUTION on Q8N0X4).
 
 Ubiquitously expressed:
-[PMID:24334609 "The protein is expressed in the mitochondria of all mammalian organs, with highest expression in brown fat and kidney."]
+[source: PMID:24334609 "The protein is expressed in the mitochondria of all mammalian organs, with highest expression in brown fat and kidney."]
 
 A common premature-stop polymorphism (rs41281112, p.Arg259*) ablates the protein in a few
 percent of people and is the gene's only consistent human phenotype — reduced circulating
 vitamin B12:
-[PMID:24334609 "Approximately 5% of all humans harbor a premature stop polymorphism in CLYBL that has been associated with reduced levels of circulating vitamin B12."]
+[source: PMID:24334609 "Approximately 5% of all humans harbor a premature stop polymorphism in CLYBL that has been associated with reduced levels of circulating vitamin B12."]
 (UniProt gives the carrier frequency of the null protein as 2.7%.)
 
 ---
@@ -19,28 +19,28 @@ vitamin B12:
 ## Successive function assignments
 
 ### 1. Malate / beta-methylmalate synthase (Strittmatter 2014)
-[PMID:24334609 "We report that CLYBL encodes a malate/β-methylmalate synthase, converting glyoxylate and acetyl-CoA to malate, or glyoxylate and propionyl-CoA to β-methylmalate."]
+[source: PMID:24334609 "We report that CLYBL encodes a malate/β-methylmalate synthase, converting glyoxylate and acetyl-CoA to malate, or glyoxylate and propionyl-CoA to β-methylmalate."]
 This is the Claisen-condensation direction. Kinetics are poor: kcat 0.12 s-1, KM(glyoxylate)
 3.6 mM (UniProt Q8N0X4 BIOPHYSICOCHEMICAL PROPERTIES, from this paper). A millimolar KM for
 glyoxylate in a mitochondrion is not a physiological operating point.
 
 ### 2. (S)-Citramalyl-CoA lyase; the itaconate model (Shen 2017)
-[PMID:29056341 "we report that CLYBL operates as a citramalyl-CoA lyase in mammalian cells"]
-[PMID:29056341 "Cells lacking CLYBL accumulate citramalyl-CoA, an intermediate in the C5-dicarboxylate metabolic pathway that includes itaconate"]
-[PMID:29056341 "We report that CLYBL loss leads to a cell-autonomous defect in the mitochondrial B12 metabolism and that itaconyl-CoA is a cofactor-inactivating, substrate-analog inhibitor of the mitochondrial B12-dependent methylmalonyl-CoA mutase (MUT)."]
-[PMID:29056341 "Our work reveals an unanticipated consequence of exposure to itaconate: B12 inactivation"]
+[source: PMID:29056341 "we report that CLYBL operates as a citramalyl-CoA lyase in mammalian cells"]
+[source: PMID:29056341 "Cells lacking CLYBL accumulate citramalyl-CoA, an intermediate in the C5-dicarboxylate metabolic pathway that includes itaconate"]
+[source: PMID:29056341 "We report that CLYBL loss leads to a cell-autonomous defect in the mitochondrial B12 metabolism and that itaconyl-CoA is a cofactor-inactivating, substrate-analog inhibitor of the mitochondrial B12-dependent methylmalonyl-CoA mutase (MUT)."]
+[source: PMID:29056341 "Our work reveals an unanticipated consequence of exposure to itaconate: B12 inactivation"]
 
 This paper already settles the malate-synthase question against the 2014 assignment:
-[PMID:29056341 "The specificity constant (kcat/KM) for the citramalyl-CoA lyase activity is >1000 fold higher than the forward malate/methylmalate/citramalate synthase activity"]
+[source: PMID:29056341 "The specificity constant (kcat/KM) for the citramalyl-CoA lyase activity is >1000 fold higher than the forward malate/methylmalate/citramalate synthase activity"]
 
 and it already saw the thioesterase that would later be named the physiological reaction:
-[PMID:29056341 "We also found that CLYBL has a thioesterase activity and hydrolyzes malyl-CoA to malate and free CoASH, but we did not quantify this activity in detail."]
+[source: PMID:29056341 "We also found that CLYBL has a thioesterase activity and hydrolyzes malyl-CoA to malate and free CoASH, but we did not quantify this activity in detail."]
 
 ### 3. Malyl-CoA metabolite repair (Griffith 2025)
-[PMID:40108300 "The discrepancy between the highly inducible and locally confined production of itaconate and the broad expression profile of CLYBL across tissues suggested a role for this enzyme beyond itaconate catabolism."]
-[PMID:40108300 "Here we discover that CLYBL additionally functions as a metabolite repair enzyme for malyl-CoA, a side product of promiscuous citric acid cycle enzymes."]
-[PMID:40108300 "We found that CLYBL knockout cells, accumulating malyl-CoA but not itaconyl-CoA, show decreased levels of adenosylcobalamin and that malyl-CoA is a more potent inhibitor of methylmalonyl-CoA mutase than itaconyl-CoA."]
-[PMID:40108300 "Our work thus suggests that malyl-CoA plays a role in the B12 deficiency observed in individuals with CLYBL loss of function."]
+[source: PMID:40108300 "The discrepancy between the highly inducible and locally confined production of itaconate and the broad expression profile of CLYBL across tissues suggested a role for this enzyme beyond itaconate catabolism."]
+[source: PMID:40108300 "Here we discover that CLYBL additionally functions as a metabolite repair enzyme for malyl-CoA, a side product of promiscuous citric acid cycle enzymes."]
+[source: PMID:40108300 "We found that CLYBL knockout cells, accumulating malyl-CoA but not itaconyl-CoA, show decreased levels of adenosylcobalamin and that malyl-CoA is a more potent inhibitor of methylmalonyl-CoA mutase than itaconyl-CoA."]
+[source: PMID:40108300 "Our work thus suggests that malyl-CoA plays a role in the B12 deficiency observed in individuals with CLYBL loss of function."]
 
 Reaction (UniProt CATALYTIC ACTIVITY, RHEA:38291, EC 3.1.2.30):
 `(S)-malyl-CoA + H2O = (S)-malate + CoA + H+`, PhysiologicalDirection left-to-right.
@@ -114,16 +114,16 @@ mitochondrion rows. Lines of evidence for the matrix, all agreeing:
 
 1. Targeting: UniProt annotates a mitochondrial transit peptide, residues 1-22 (ECO:0000255,
    predicted), with the mature chain at 23-340, and the entry has no TRANSMEM/INTRAMEM feature
-   [file:human/CLYBL/CLYBL-uniprot.txt "FT   TRANSIT         1..22"]. Cleavable presequence plus
+   [source: file:human/CLYBL/CLYBL-uniprot.txt "TRANSIT 1..22"]. Cleavable presequence plus
    no membrane anchor is the matrix signature.
 2. Structure: the mature, MTS-less chain is a soluble Mg(2+)-bound homotrimer
-   [PMID:29056341 "lacking the predicted mitochondrial targeting sequence (aa 23 – 340),"].
+   [source: PMID:29056341 "lacking the predicted mitochondrial targeting sequence (aa 23 – 340),"].
 3. Literature statement (secondary, citing MitoCarta2.0/Calvo 2016)
-   [PMID:29056341 "CLYBL is a ubiquitously expressed mitochondrial matrix soluble enzyme of"].
+   [source: PMID:29056341 "CLYBL is a ubiquitously expressed mitochondrial matrix soluble enzyme of"].
 4. Function: substrates are matrix CoA esters - malyl-CoA from citric acid cycle side reactions
-   [PMID:40108300 "a side product of promiscuous citric acid cycle enzymes"] and itaconate-derived
+   [source: PMID:40108300 "a side product of promiscuous citric acid cycle enzymes"] and itaconate-derived
    citramalyl-CoA - and the protected B12 enzyme MUT is a matrix enzyme
-   [PMID:29056341 "mitochondrial matrix enzyme that uses coenzyme B12 or"]; CLYBL loss causes a
+   [source: PMID:29056341 "mitochondrial matrix enzyme that uses coenzyme B12 or"]; CLYBL loss causes a
    cell-autonomous defect in mitochondrial B12 metabolism [PMID:29056341].
 
 Nothing argues for another sub-compartment (no TM segment, no IMS/outer-membrane report). No

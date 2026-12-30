@@ -15,11 +15,8 @@ Sources read:
 - Reactome R-HSA-379044, R-HSA-744886, R-HSA-744887 cached at HEAD; R-HSA-390835 not cached (reactome.org blocked).
 
 Key findings:
-- Core: Gs-coupled dopamine receptor [PMID:2144334 "Transient or stable expression of the cloned gene in host cells
-  established specific ligand binding and functional activity characteristic of a D1 dopamine receptor coupled to
-  stimulation of adenylyl cyclase."]; six DRD1-Gs structures define dopamine binding and Gs selectivity
-  [PMID:33750903 "In the dopamine-bound DRD1 structure, dopamine occupies the OBP composed of residues from TM3, TM5–7
-  and capped by extracellular loop 2 (ECL2)"].
+- Core: Gs-coupled dopamine receptor [source: PMID:2144334 "Transient or stable expression of the cloned gene in host cells established specific ligand binding and functional activity characteristic of a D1 dopamine receptor coupled to stimulation of adenylyl cyclase."]; six DRD1-Gs structures define dopamine binding and Gs selectivity
+  [source: PMID:33750903 "In the dopamine-bound DRD1 structure, dopamine occupies the OBP composed of residues from TM3, TM5–7 and capped by extracellular loop 2 (ECL2)"].
 - Location: plasma membrane (lipid rafts, PMID:15569306) and postsynaptic density of glutamate synapses, stabilised by
   GluN1 [PMID:24040266]; accepted postsynaptic membrane as a core location. Primary cilia kept non-core
   [PMID:20531939, PMID:26182404]; the general cilium row MODIFY to non-motile cilium, as for DRD5.

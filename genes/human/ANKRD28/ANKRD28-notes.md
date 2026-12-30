@@ -1,6 +1,6 @@
 # ANKRD28 notes
 
-- PP6 ankyrin-repeat scaffolding subunit (ARS-A). PP6 is a heterotrimer: PPP6C plus a SAPS subunit (PPP6R1/2/3) plus ARS (ANKRD28/44/52). PPP6R1 bridges the two other subunits [PMID:18186651 "PP6R1 acts as a scaffold with separate regions for binding to PP6 and to Ankrd28"].
+- PP6 ankyrin-repeat scaffolding subunit (ARS-A). PP6 is a heterotrimer: PPP6C plus a SAPS subunit (PPP6R1/2/3) plus ARS (ANKRD28/44/52). PPP6R1 bridges the two other subunits [source: PMID:18186651 "PP6R1 acts as a scaffold with separate regions for binding to PP6 and to Ankrd28"].
 - Functions: knockdown enhances TNF-induced IkBe degradation [PMID:18186651]; needed for PP6 in mitosis, with ANKRD44 [PMID:21187329]; knockdown raises pMOB1-T35 and shrinks focal adhesions [PMID:35512830, full text]. RAB40C-CUL5 ubiquitylates ANKRD28 for lysosomal degradation [PMID:35512830].
 - PP1 targeting (as "PITK") [PMID:16564677, PMID:17023142; abstracts]. Nuclear foci, versus "exclusively in the cytoplasm" in PMID:17988990. Nucleoplasm kept as non-core.
 - GO:0051894 positive regulation of FA assembly (IMP): every experimental arm supports the positive sign (knockdown shrinks FAs; knockdown reverses the RAB40C-KO enlargement). One intro sentence, "ANKRD28-containing PP6 complex inhibits FA formation", is a framing slip. Kept as non-core.

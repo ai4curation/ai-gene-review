@@ -30,13 +30,13 @@ ProtNLM2 output was not opened or used. Sources: cached publications, UniProt re
 - PAINT (interpro/panther/PTHR14338/PTHR14338-paint.tsv): PTN001023816 (Deuterostomia) has cytosol. PTN002682769 (Euteleostomi, AFAP1L2 clade) has GO:0030296, 0006954, 0007346, 0045742 and 0045893. Human Q8N4X5 is the only seed for every term. The curators did NOT propagate SH2/SH3 domain binding or the IL-6/IL-8 terms, and I take that as deliberate.
 
 ### Key primary evidence
-- [PMID:17412687 "Their co-expression in COS-7 cells resulted in activation of c-Src"] Src binding and activation; knockdown reduces Src activity, IL-8, EGF-Akt and cell cycle.
-- [PMID:19060924 "We identified tyrosine 54 of XB130 as the major target of RET/PTC-mediated phosphorylation and a critical binding site for the SH2 domains of p85alpha."] This is the core adaptor mechanism, with Akt selectivity (ERK unaffected).
-- [PMID:22496359 "interaction with p85 PI3K leading to increased PI3K activities associated with PI3KAP/XB130"] Independent rat ortholog evidence (SF4).
-- [PMID:26446840 "XB130 was found to bind specifically to the fifth SH3 domain of Tks5"] Plus Src Y416, p85, Akt and G1 effects of knockdown.
-- [PMID:21084565 "In stimulated cells, XB130 localized to the lamellipodial F-actin meshwork."]
-- [PMID:27462298 "this region is directly bound to F-actin in vitro"] Mouse construct (NM_001177796). The region is conserved in human per their Fig 2C, and it is distinct from the AFAP1/AFAP1L1 ABD.
-- [PMID:34470464 "XB130 was found mainly on the apical membrane of thyroid follicles."] Mouse KO gives congenital hypothyroidism.
+- [source: PMID:17412687 "Their co-expression in COS-7 cells resulted in activation of c-Src"] Src binding and activation; knockdown reduces Src activity, IL-8, EGF-Akt and cell cycle.
+- [source: PMID:19060924 "We identified tyrosine 54 of XB130 as the major target of RET/PTC-mediated phosphorylation and a critical binding site for the SH2 domains of p85alpha."] This is the core adaptor mechanism, with Akt selectivity (ERK unaffected).
+- [source: PMID:22496359 "interaction with p85 PI3K leading to increased PI3K activities associated with PI3KAP/XB130"] Independent rat ortholog evidence (SF4).
+- [source: PMID:26446840 "XB130 was found to bind specifically to the fifth SH3 domain of Tks5"] Plus Src Y416, p85, Akt and G1 effects of knockdown.
+- [source: PMID:21084565 "In stimulated cells, XB130 localized to the lamellipodial F-actin meshwork."]
+- [source: PMID:27462298 "this region is directly bound to F-actin in vitro"] Mouse construct (NM_001177796). The region is conserved in human per their Fig 2C, and it is distinct from the AFAP1/AFAP1L1 ABD.
+- [source: PMID:34470464 "XB130 was found mainly on the apical membrane of thyroid follicles."] Mouse KO gives congenital hypothyroidism.
 
 ### Changes vs previous review
 - Inflammatory response (IBA+IDA): KEEP_AS_NON_CORE changed to MARK_AS_OVER_ANNOTATED. The evidence is a cell-line cytokine readout, already covered by the IL-6/IL-8 production rows.

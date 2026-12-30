@@ -18,7 +18,7 @@ position of 1,2-diacyl-sn-glycerol (DAG), yielding TAG + CoA (EC 2.3.1.20).
   endogenously synthesized fatty acids into triglycerides (By similarity)."
 - DGAT2 is a member of the DGAT2/MOGAT family and has NO homology to DGAT1 (a MBOAT-family enzyme).
   From the cloning paper: DGAT2 "is a member of a gene family that has no homology with DGAT1"
-  [PMID:11481335 "DGAT2 is a member of a gene family that has no homology with DGAT1"].
+  [source: PMID:11481335 "DGAT2 is a member of a gene family that has no homology with DGAT1"].
 - Original cloning: expression in insect cells "stimulated triglyceride synthesis 6-fold" and activity
   "was dependent on the presence of fatty acyl-CoA and diacylglycerol, indicating that this protein is
   a DGAT. Activity was not observed for acyl acceptors other than diacylglycerol" [PMID:11481335].
@@ -41,7 +41,7 @@ position of 1,2-diacyl-sn-glycerol (DAG), yielding TAG + CoA (EC 2.3.1.20).
   and is highly selective for 1-MOG over 1-MAkG (~35-fold) [PMID:28420705].
 - Has MGAT (2-acylglycerol O-acyltransferase) activity in vitro (Rhea-mapped GO:0003846). This is a
   side activity of the DGAT2/MOGAT-family fold; the paralog MGAT3 (also DGAT2-family) has both DGAT and
-  MGAT activity [PMID:27184406 "MGAT3 possesses both DGAT and MGAT activities, in vitro"].
+  MGAT activity [source: PMID:27184406 "MGAT3 possesses both DGAT and MGAT activities, in vitro"].
 
 ## Localization
 
@@ -150,8 +150,7 @@ GO:0044233 (mitochondria-associated endoplasmic reticulum membrane contact site)
   terminus." The authors leave residence open ("Our findings raise the question of whether
   DGAT2 is a true mitochondrial enzyme or is present in a compartment, such MAM, which is
   associated with mitochondria.").
-- UniProt [file:human/DGAT2/DGAT2-uniprot.txt "Endoplasmic reticulum membrane"; "TRANSMEM
-  70..88"]: multi-pass ER membrane protein, both termini cytoplasmic.
+- UniProt [source: file:human/DGAT2/DGAT2-uniprot.txt "Endoplasmic reticulum membrane"] [source: file:human/DGAT2/DGAT2-uniprot.txt "TRANSMEM 70..88"]: multi-pass ER membrane protein, both termini cytoplasmic.
 - Rule 4 lines agreeing: direct Percoll-purified MAM fraction with calnexin marker + MAM-
   enriched DGAT2 activity (DGAT1-KO liver); ER TM topology; MAM-enriched lipid-synthetic
   function. Unlike STOM (one detergent experiment, no MAM marker), this is a proper MAM prep.

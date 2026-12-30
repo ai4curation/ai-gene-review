@@ -20,14 +20,14 @@ alternatively spliced isoforms exist: isoforms 1 and 2 are membrane-anchored, is
 directly secreted (UniProt SUBCELLULAR LOCATION). PANTHER family PTHR10740 ("TGF-alpha"),
 subfamily PTHR10740:SF10 (EPIGEN). PDB 5WB8 is the EPGN EGF domain (residues 49–108).
 
-- UniProt FUNCTION: [file:human/EPGN/EPGN-uniprot.txt "Promotes the growth of epithelial cells. May stimulate the phosphorylation of EGFR and mitogen-activated protein kinases."]
+- UniProt FUNCTION: [source: file:human/EPGN/EPGN-uniprot.txt "Promotes the growth of epithelial cells. May stimulate the phosphorylation of EGFR and mitogen-activated protein kinases."]
 - Topology: [file:human/EPGN/EPGN-uniprot.txt SIGNAL 1..22; TOPO_DOM 23..110 Extracellular; TRANSMEM 111..131; TOPO_DOM 132..154 Cytoplasmic; DOMAIN 56..96 EGF-like]
 
 ## Primary literature
 ### PMID:15611079 Kochupurakkal et al. 2005, J Biol Chem (abstract only cached)
-The defining EPGN paper. [PMID:15611079 "The precursor of EPG is a widely expressed transmembrane glycoprotein that undergoes cleavage at two sites to release a soluble EGF-like domain."]
-[PMID:15611079 "A recombinant EPG cannot stimulate cells singly expressing ErbB-2, but it acts as a mitogen for cells expressing ErbB-1 and co-expressing ErbB-2 in combination with the other ErbBs."]
-Central finding — mitogenicity decoupled from affinity: [PMID:15611079 "soluble EPG is more mitogenic than EGF, although its binding affinity is 100-fold lower"]; the paper attributes this to "evasion of receptor-mediated depletion of ligand molecules, as well as to inefficient receptor ubiquitylation and down-regulation." EPGN is the last EGF-like growth factor and defines a category of low-affinity ligands.
+The defining EPGN paper. [source: PMID:15611079 "The precursor of EPG is a widely expressed transmembrane glycoprotein that undergoes cleavage at two sites to release a soluble EGF-like domain."]
+[source: PMID:15611079 "A recombinant EPG cannot stimulate cells singly expressing ErbB-2, but it acts as a mitogen for cells expressing ErbB-1 and co-expressing ErbB-2 in combination with the other ErbBs."]
+Central finding — mitogenicity decoupled from affinity: [source: PMID:15611079 "soluble EPG is more mitogenic than EGF, although its binding affinity is 100-fold lower"]; the paper attributes this to "evasion of receptor-mediated depletion of ligand molecules, as well as to inefficient receptor ubiquitylation and down-regulation." EPGN is the last EGF-like growth factor and defines a category of low-affinity ligands.
 This paper is the IDA/IPI source for most existing experimental rows (growth factor activity,
 EGFR binding, EGFR signalling, positive regulation of proliferation, positive regulation of
 MAPK cascade, positive regulation of mitotic nuclear division, angiogenesis, plasma membrane).
@@ -35,10 +35,10 @@ Full text is NOT cached, so experimental rows whose assay I cannot see (e.g. ang
 not removed — kept as non-core per CLAUDE.md "do not overrule curators from incomplete evidence".
 
 ### PMID:28988771 Freed et al. 2017, Cell (full text cached)
-EPGN co-studied with EREG as the two low-affinity EGFR ligands. [PMID:28988771 "Using crystallography and other approaches, we show how the EGFR ligands epiregulin (EREG) and epigen (EPGN) stabilize different dimeric conformations of the EGFR extracellular region."]
-[PMID:28988771 "As a consequence, EREG or EPGN induce less stable EGFR dimers than EGF-making them partial agonists of EGFR dimerization."]
-[PMID:28988771 "this weakened dimerization elicits more sustained EGFR signaling than seen with EGF, provoking responses in breast cancer cells associated with differentiation rather than proliferation."]
-Classification: [PMID:28988771 "The low-affinity ligands are epiregulin (EREG), epigen (EPGN), and amphiregulin (AREG), which bind 10-100 fold more weakly."]
+EPGN co-studied with EREG as the two low-affinity EGFR ligands. [source: PMID:28988771 "Using crystallography and other approaches, we show how the EGFR ligands epiregulin (EREG) and epigen (EPGN) stabilize different dimeric conformations of the EGFR extracellular region."]
+[source: PMID:28988771 "As a consequence, EREG or EPGN induce less stable EGFR dimers than EGF-making them partial agonists of EGFR dimerization."]
+[source: PMID:28988771 "this weakened dimerization elicits more sustained EGFR signaling than seen with EGF, provoking responses in breast cancer cells associated with differentiation rather than proliferation."]
+Classification: [source: PMID:28988771 "The low-affinity ligands are epiregulin (EREG), epigen (EPGN), and amphiregulin (AREG), which bind 10-100 fold more weakly."]
 This is the IntAct IPI source (GO:0005515 protein binding, partner P00533 = EGFR) — the partner
 is the signalling receptor, so the row is a receptor-ligand interaction.
 

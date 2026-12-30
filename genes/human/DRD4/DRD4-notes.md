@@ -19,11 +19,9 @@ Sources read:
 
 Key findings:
 - Core: Gi/Go-coupled dopamine receptor at the plasma membrane; dopamine inhibits forskolin-stimulated cAMP
-  [PMID:7643093 "Dopamine stimulation of the D4 receptors resulted in a concentration-dependent inhibition of the
-  forskolin-stimulated cyclic AMP (cAMP) levels."], pertussis-toxin sensitive [PMID:7512953].
+  [source: PMID:7643093 "Dopamine stimulation of the D4 receptors resulted in a concentration-dependent inhibition of the forskolin-stimulated cyclic AMP (cAMP) levels."], pertussis-toxin sensitive [PMID:7512953].
 - Epinephrine/norepinephrine are lower-potency agonists [PMID:9042615, PMID:9003072]; kept as non-core.
-- Serotonin binds weakly [PMID:9042615 "serotonin (5-hydroxytryptamine, 5-HT) and histamine had low affinity (Ki >
-  1000 nM)"], so the IBA serotonin receptor activity row (deep aminergic node PTN000664111, DRD4 not a seed) and its
+- Serotonin binds weakly [source: PMID:9042615 "serotonin (5-hydroxytryptamine, 5-HT) and histamine had low affinity (Ki > 1000 nM)"], so the IBA serotonin receptor activity row (deep aminergic node PTN000664111, DRD4 not a seed) and its
   inter-ontology serotonin signalling row are removed.
 - Surface expression needs C-terminal palmitoylation [PMID:27659709]; DRD4 is not on primary cilia [PMID:20531939].
 

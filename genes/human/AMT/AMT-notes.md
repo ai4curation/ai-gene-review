@@ -23,7 +23,7 @@ Catalytic activity (UniProt/RHEA:16945; EC 2.1.2.10):
 N6-[(R)-S8-aminomethyldihydrolipoyl]-L-lysyl-[protein] + (6S)-5,6,7,8-tetrahydrofolate
 = N6-[(R)-dihydrolipoyl]-L-lysyl-[protein] + (6R)-5,10-methylene-5,6,7,8-tetrahydrofolate + NH4(+)
 
-[PMID:16051266 "T-protein, a component of the glycine cleavage system, catalyzes the formation of ammonia and 5,10-methylenetetrahydrofolate from the aminomethyl moiety of glycine attached to the lipoate cofactor of H-protein"]
+[source: PMID:16051266 "T-protein, a component of the glycine cleavage system, catalyzes the formation of ammonia and 5,10-methylenetetrahydrofolate from the aminomethyl moiety of glycine attached to the lipoate cofactor of H-protein"]
 
 Reactome R-HSA-5693977 ("AMT transfers NH2CH2 from GCSH:SAMDLL to THF") describes the same
 reaction: AMT degrades the H-protein-bound aminomethyl moiety to ammonia + GCSH-reduced-lipoate,
@@ -49,8 +49,8 @@ Deficiency of AMT causes **nonketotic hyperglycinemia (NKH) / glycine encephalop
 Many pathogenic missense variants (H42R, G47R, R94W, N145I, E211K, R222C, R265C, G269D,
 D276H, R296C, R320H) reduce/abolish aminomethyltransferase activity.
 
-[PMID:9600239 "Nonketotic hyperglycinemia (NKH) is caused by a mutation in the genes encoding the components of the glycine cleavage multi-enzyme system"]
-[PMID:9600239 "T-protein activity was deficient in the liver specimen from one propositus"]
+[source: PMID:9600239 "Nonketotic hyperglycinemia (NKH) is caused by a mutation in the genes encoding the components of the glycine cleavage multi-enzyme system"]
+[source: PMID:9600239 "T-protein activity was deficient in the liver specimen from one propositus"]
 
 ## Annotation review summary
 

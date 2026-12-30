@@ -9,23 +9,23 @@ Key primary evidence:
 
 - Human CD8B cloned; ~90% of CD8A+ thymocytes and blood lymphocytes carry surface CD8 beta;
   splice variants differ in the tail and one lacks the TM exon
-  [PMID:3145195 "About 90% of human CD8 alpha positive thymocytes and peripheral blood lymphocytes express CD8 beta at the cell surface."].
+  [source: PMID:3145195 "About 90% of human CD8 alpha positive thymocytes and peripheral blood lymphocytes express CD8 beta at the cell surface."].
 - Needs CD8A for surface expression
-  [PMID:3145196 "the human Lyt-3 molecule cannot be expressed alone, but requires the human Lyt-2 homologue for efficient cell surface expression"].
+  [source: PMID:3145196 "the human Lyt-3 molecule cannot be expressed alone, but requires the human Lyt-2 homologue for efficient cell surface expression"].
 - CD8 beta tail palmitoylation partitions CD8ab into rafts, where LCK associates and is activated (mouse T1.4 hybridomas)
-  [PMID:10925291 "We demonstrate that CD8 is palmitoylated at the cytoplasmic tail of CD8beta and that this allows partitioning of CD8alphabeta, but not of CD8alphaalpha, in lipid rafts."].
+  [source: PMID:10925291 "We demonstrate that CD8 is palmitoylated at the cytoplasmic tail of CD8beta and that this allows partitioning of CD8alphabeta, but not of CD8alphaalpha, in lipid rafts."].
 - CD8 beta tail couples CD8 to TCR/CD3 and raises TCR-pMHC avidity
-  [PMID:11714755 "the cytoplasmic portion of CD8beta mediates constitutive association of CD8 with TCR/CD3"];
+  [source: PMID:11714755 "the cytoplasmic portion of CD8beta mediates constitutive association of CD8 with TCR/CD3"];
   Cys179 mutation abolishes raft association
-  [PMID:11714755 "Thus, mutation of Cys179 of CD8β impaired CD8 association with rafts as dramatically as deletion of the CD8β tail."].
+  [source: PMID:11714755 "Thus, mutation of Cys179 of CD8β impaired CD8 association with rafts as dramatically as deletion of the CD8β tail."].
   The human tail has a membrane-proximal Cys pair (sequence ...IHLCCRRRRARLRFMKQFYK).
 - Mouse CD8ab/H-2Dd structure: CD8 beta contributes ~half the interface and sits T cell-membrane proximal
-  [PMID:19625641 "The CD8β subunit of CD8αβ contributes almost equally (49%) to the buried surface of the interface."].
+  [source: PMID:19625641 "The CD8β subunit of CD8αβ contributes almost equally (49%) to the buried surface of the interface."].
 - Mouse CD8b-/- and tailless CD8b: lower CD8a-associated LCK activity, impaired CD8 SP development
-  [PMID:9647223 "Lack of CD8 beta expression or expression of a cytoplasmic domain-deleted CD8 beta resulted in a severalfold reduction in CD8 alpha-associated Lck kinase activity"].
+  [source: PMID:9647223 "Lack of CD8 beta expression or expression of a cytoplasmic domain-deleted CD8 beta resulted in a severalfold reduction in CD8 alpha-associated Lck kinase activity"].
   Necessity evidence only; no thymocyte-development process term proposed (project rule 3).
 - LCK binds the CD8 alpha tail (CxC zinc clasp), not CD8 beta
-  [PMID:9830036 "Binding of the protein tyrosine kinase p56(lck) to T-cell co-receptors CD4 and CD8alpha is necessary for T-lymphocyte development and activation."].
+  [source: PMID:9830036 "Binding of the protein tyrosine kinase p56(lck) to T-cell co-receptors CD4 and CD8alpha is necessary for T-lymphocyte development and activation."].
   So no LCK-binding MF for CD8B; GO:0042610 CD8 receptor binding sits on LCK.
 
 ## Annotation decisions
@@ -46,13 +46,13 @@ Report: `CD8B-deep-research-falcon.md` (Edison/falcon, finished 2026-10-03, ~23 
 Adopted (each traced to a cached primary paper):
 - Human primary-T-cell evidence that CD8 alpha-beta (not alpha-alpha) is needed for optimal HLA class I
   coreceptor function, and that the extracellular domains suffice
-  [PMID:23738014 "for optimal antigen-specific HLA class I restricted CD4(+) T-cell reactivity the extracellular domains of the CD8α and ß subunits are sufficient"].
+  [source: PMID:23738014 "for optimal antigen-specific HLA class I restricted CD4(+) T-cell reactivity the extracellular domains of the CD8α and ß subunits are sufficient"].
   Added as support for coreceptor activity and core function 1.
 - Human CD8B membrane isoforms M-1 to M-4; M-1 naive, M-4 effector memory; M-4 tail internalization motif
-  [PMID:23533620 "The M-1 isoform which is the equivalent of murine CD8β, is predominantly expressed in naïve T cells, whereas, the M-4 isoform is predominantly expressed in effector memory T cells."].
+  [source: PMID:23533620 "The M-1 isoform which is the equivalent of murine CD8β, is predominantly expressed in naïve T cells, whereas, the M-4 isoform is predominantly expressed in effector memory T cells."].
   Added to description only (no GO change).
 - Mouse CD8 beta CDR2/CDR3 loops required for coreceptor activity
-  [PMID:16356863 "mutations in CD8beta CDR2 and CDR3 loops abolish CD8alphabeta coreceptor activity"].
+  [source: PMID:16356863 "mutations in CD8beta CDR2 and CDR3 loops abolish CD8alphabeta coreceptor activity"].
   Added as support for MHC class I protein binding.
 - Confirms CxC LCK-binding motif is on CD8 alpha, not CD8 beta (agrees with my reading; cited on the GO:0007169 MODIFY row).
 

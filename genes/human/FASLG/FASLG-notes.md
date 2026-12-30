@@ -41,8 +41,8 @@
 - Added a `NEW` annotation for `GO:0036337` (`Fas signaling pathway`, `is_a GO:0008625`
   *extrinsic apoptotic signaling pathway via death domain receptors*) with
   `original_reference_id: PMID:7826947` and `supported_by` citing `PMID:7826947`
-  [PMID:7826947, "induces apoptosis by binding to its receptor, Fas"] and
-  `PMID:9228058` [PMID:9228058, "a molecular model of the FasL homotrimer bound to three Fas molecules"].
+  [source: PMID:7826947 "induces apoptosis by binding to its receptor, Fas"] and
+  `PMID:9228058` [source: PMID:9228058 "a molecular model of the FasL homotrimer bound to three Fas molecules"].
 - In human GOA and the production GO-CAM `663d668500001551` (*FASL-FAS interaction leading to apoptosis (human)*),
   `FAS` (`P25445`), `FADD` (`Q13158`), and `CASP8` (`Q14790`) are annotated to
   `GO:0036337`, whereas `FASLG` (`P48023`) is annotated only to the parent term

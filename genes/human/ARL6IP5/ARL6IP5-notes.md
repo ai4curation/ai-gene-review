@@ -7,7 +7,7 @@
 
 ## Decisions
 - ACCEPT:
-  - Membrane (IBA, HDA) and ER membrane (IEA, ISS); the ER membrane is the core location [PMID:18167356 "GTRAP3-18 and JM4 are resident endoplasmic reticulum (ER) proteins."].
+  - Membrane (IBA, HDA) and ER membrane (IEA, ISS); the ER membrane is the core location [source: PMID:18167356 "GTRAP3-18 and JM4 are resident endoplasmic reticulum (ER) proteins."].
   - Negative regulation of transport (IBA).
   - Negative regulation of L-glutamate import across plasma membrane (IEA, ISS).
 - KEEP_AS_NON_CORE:

@@ -42,8 +42,8 @@ ProRule rather than from data:
 
 and in the same entry says the opposite:
 
-> [file:human/ADCK1/ADCK1-uniprot.txt "not yet clear (Probable). It is not known if it has protein kinase"]
-> [file:human/ADCK1/ADCK1-uniprot.txt "activity and what type of substrate it would phosphorylate (Ser, Thr or"]
+> [source: file:human/ADCK1/ADCK1-uniprot.txt "not yet clear (Probable). It is not known if it has protein kinase"]
+> [source: file:human/ADCK1/ADCK1-uniprot.txt "activity and what type of substrate it would phosphorylate (Ser, Thr or"]
 
 Those two `IEA:UniProtKB-KW` GO cross-references are absent from the current GOA TSV
 and from QuickGO, consistent with the GOA-wide withdrawal of `GO_REF:0000043`
@@ -59,12 +59,12 @@ claim (§3).
 ## 2. What COQ8A/COQ8B were actually shown to do (primary sources, not family prose)
 
 - Stefely et al. 2015, ADCK3/COQ8A crystal structure
-  [PMID:25498144 "We find that multiple UbiB-specific features are poised to inhibit protein kinase activity, including an N-terminal domain that occupies the typical substrate binding pocket and a unique A-rich loop that limits ATP binding by establishing an unusual selectivity for ADP."]
+  [source: PMID:25498144 "We find that multiple UbiB-specific features are poised to inhibit protein kinase activity, including an N-terminal domain that occupies the typical substrate binding pocket and a unique A-rich loop that limits ATP binding by establishing an unusual selectivity for ADP."]
   and
-  [PMID:25498144 "A single alanine-to-glycine mutation of this loop flips this coenzyme selectivity and enables autophosphorylation but inhibits coenzyme Q biosynthesis in vivo"].
+  [source: PMID:25498144 "A single alanine-to-glycine mutation of this loop flips this coenzyme selectivity and enables autophosphorylation but inhibits coenzyme Q biosynthesis in vivo"].
   That single mutation is **ADCK3 A339G**.
 - Stefely et al. 2016
-  [PMID:27499294 "Although COQ8 was predicted to be a protein kinase, we demonstrate that it lacks canonical protein kinase activity in trans. Instead, COQ8 has ATPase activity and interacts with lipid CoQ intermediates"].
+  [source: PMID:27499294 "Although COQ8 was predicted to be a protein kinase, we demonstrate that it lacks canonical protein kinase activity in trans. Instead, COQ8 has ATPase activity and interacts with lipid CoQ intermediates"].
 
 The GO record matches: COQ8A (Q8NI60) and COQ8B (Q96D53) each carry
 `GO:0004672 NOT|enables` **and** `GO:0006468 NOT|involved_in`, both IDA from
@@ -73,19 +73,19 @@ two references) and `GO:0043531 ADP binding` (IDA, PMID:25498144). So the curate
 consensus is precise: *not a protein kinase; still a nucleotide-using enzyme.*
 **The one exception, and it is a real one.** A 2024 paper does demonstrate protein-kinase
 activity for a UbiB protein:
-[PMID:38425362 "Intact protein MS validated this idea: COQ3, but not COQ6, is phosphorylated by COQ8B at multiple sites"].
+[source: PMID:38425362 "Intact protein MS validated this idea: COQ3, but not COQ6, is phosphorylated by COQ8B at multiple sites"].
 It is the source of COQ8B's non-negated `GO:0004672` IDA, which now sits alongside that
 gene's own `NOT|enables GO:0004672` row. Two caveats bound how far it reaches:
 
 1. The enzyme is an **ancestral reconstruction**, not the extant human protein —
-   [PMID:38425362 "Ancestral COQ8A and COQ8B were purified as membrane-bound recombinant proteins; however, COQ8A produced very low yields compared with COQ8B."]
+   [source: PMID:38425362 "Ancestral COQ8A and COQ8B were purified as membrane-bound recombinant proteins; however, COQ8A produced very low yields compared with COQ8B."]
    — and the paper never states that it switched to extant COQ8B for the phosphorylation
    experiment.
 2. The **residue class was not determined** ("at multiple sites"), so this does not
    establish Ser/Thr specificity for any UbiB protein.
 
 The same paper also rules out small-molecule kinase activity:
-[PMID:38425362 "Critically, GC/MS analyses did not detect any phosphorylated CoQ intermediates, suggesting that the enzyme is not a small-molecule kinase."]
+[source: PMID:38425362 "Critically, GC/MS analyses did not detect any phosphorylated CoQ intermediates, suggesting that the enzyme is not a small-molecule kinase."]
 
 *I initially wrote, twice, that no UbiB protein had been shown to phosphorylate a protein
 substrate in trans. That was false, and the refuting paper was already in my cache — the
@@ -120,7 +120,7 @@ Two things follow, and they are the load-bearing facts of this review:
    Ala→Gly substitution flips COQ8A from ADP- to ATP-selectivity. The script asserts
    this correspondence rather than assuming it. So the ATP-ligand assignment on
    ADCK1's `BINDING 161..169` / `BINDING 183`, which comes from
-   `[file:human/ADCK1/ADCK1-uniprot.txt "/evidence=\"ECO:0000255|PROSITE-ProRule:PRU00159\""]`,
+   [source: file:human/ADCK1/ADCK1-uniprot.txt "/evidence= ... ECO:0000255|PROSITE-ProRule:PRU00159"],
    is a rule transfer that the one characterised relative with the same loop
    **contradicts in ligand identity**.
 2. **No UbiB protein has the HRD arginine** — 0/8, versus the PKA control. Checked
@@ -172,13 +172,13 @@ turns out to matter.
   term has not leaked across into the ADCK1 clade.
 - **But the yeast ortholog does have a CoQ phenotype.** Kemmerer et al. 2021 renamed
   Mcp2 to **Cqd2**:
-  [PMID:34362905 "Beyond Coq8 and Cqd1, the S. cerevisiae genome encodes just one other member of the UbiB family"],
+  [source: PMID:34362905 "Beyond Coq8 and Cqd1, the S. cerevisiae genome encodes just one other member of the UbiB family"],
   and
-  [PMID:34362905 "Loss of Cqd1 skews cellular CoQ distribution away from mitochondria, resulting in markedly enhanced resistance to oxidative stress caused by exogenous polyunsaturated fatty acids, whereas loss of Cqd2 promotes the opposite effects."].
+  [source: PMID:34362905 "Loss of Cqd1 skews cellular CoQ distribution away from mitochondria, resulting in markedly enhanced resistance to oxidative stress caused by exogenous polyunsaturated fatty acids, whereas loss of Cqd2 promotes the opposite effects."].
   This is CoQ **distribution**, explicitly not biosynthesis:
-  [PMID:34362905 "Total cellular CoQ levels remained unchanged (Supplementary Fig. 3b), again suggesting these CoQ-related phenotypes are unrelated to CoQ biosynthesis."].
+  [source: PMID:34362905 "Total cellular CoQ levels remained unchanged (Supplementary Fig. 3b), again suggesting these CoQ-related phenotypes are unrelated to CoQ biosynthesis."].
 - **And it is catalysis-dependent in yeast**:
-  [PMID:34362905 "Similar to Cqd1 (Fig. 3g), Cqd2 function was dependent on intact canonical PKL and UbiB-specific residues"].
+  [source: PMID:34362905 "Similar to Cqd1 (Fig. 3g), Cqd2 function was dependent on intact canonical PKL and UbiB-specific residues"].
 
 This is the direct counterweight to the *Drosophila*/human kinase-independence result
 (§6) and the reason this review does **not** assert that ADCK1 is catalytically dead.
@@ -196,19 +196,19 @@ Yoon et al. 2019 (PMID:31125351) is the only paper behind both IMP rows, and it 
 genuine **human** experiments, not only fly ones:
 
 - Human HeLa siRNA knockdown, TEM:
-  [PMID:31125351 "As a result, the mitochondrial length was increased and the number of mitochondrial cristae was decreased by ADCK1 knockdown"].
+  [source: PMID:31125351 "As a result, the mitochondrial length was increased and the number of mitochondrial cristae was decreased by ADCK1 knockdown"].
   Increased length = increased fusion (supports `GO:0010637`), fewer cristae
   (supports `GO:1903852`). Both rows are IMP and both are correctly human-grounded.
 - Epistasis places ADCK1 upstream of YME1L1:
-  [PMID:31125351 "the flies over-expressing dADCK1 with simultaneous dYME1L1 knockdown successfully survived into adulthood"].
+  [source: PMID:31125351 "the flies over-expressing dADCK1 with simultaneous dYME1L1 knockdown successfully survived into adulthood"].
 - OPA1 processing, HEK293T:
-  [PMID:31125351 "The result demonstrated that the over-expression of both OPA1 and ADCK1 led to increased cleavage of L-OPA1"].
+  [source: PMID:31125351 "The result demonstrated that the over-expression of both OPA1 and ADCK1 led to increased cleavage of L-OPA1"].
 - Kinase-independence:
-  [PMID:31125351 "In our experiment, we engineered kinase-dead mutant forms of ADCK1 with substitutions of the key amino acids related to the phosphotransferase activity of ADCK1, such as A164G, K183I, D315A, and D338N mutations"]
+  [source: PMID:31125351 "In our experiment, we engineered kinase-dead mutant forms of ADCK1 with substitutions of the key amino acids related to the phosphotransferase activity of ADCK1, such as A164G, K183I, D315A, and D338N mutations"]
   and
-  [PMID:31125351 "Over-expression of each mutant as well as the triple-mutation-containing form (K183I-D315A-D338N; 3KD) of ADCK1 still induced the same phenotypes similar to ADCK1 wild type, and thus we concluded that the phenotypes induced by ADCK1 are kinase-independent"],
+  [source: PMID:31125351 "Over-expression of each mutant as well as the triple-mutation-containing form (K183I-D315A-D338N; 3KD) of ADCK1 still induced the same phenotypes similar to ADCK1 wild type, and thus we concluded that the phenotypes induced by ADCK1 are kinase-independent"],
   with the endogenous-kinase control
-  [PMID:31125351 "we performed an experiment of over-expressing the kinase-dead form of ADCK1 in ADCK1 knocked down HeLa cells by expressing siRNA for ADCK1 and were able to obtain the identical conclusion"].
+  [source: PMID:31125351 "we performed an experiment of over-expressing the kinase-dead form of ADCK1 in ADCK1 knocked down HeLa cells by expressing siRNA for ADCK1 and were able to obtain the identical conclusion"].
 
   **Read the scope of this correctly.** Every one of these assays is a *gain-of-function*
   readout: the mutants were scored for whether they still produce the **over-expression**
@@ -216,15 +216,15 @@ genuine **human** experiments, not only fly ones:
   ADCK1 over-expression are independent of its kinase activity". It shows the
   over-expression phenotype does not need the motifs. It does **not** show that ADCK1
   lacks catalytic activity, and the authors do not claim that — they state the prior
-  honestly: [PMID:31125351 "Until now, ADCK1 was predicted to be a kinase, yet there were no available reports to confirm it."]
+  honestly: [source: PMID:31125351 "Until now, ADCK1 was predicted to be a kinase, yet there were no available reports to confirm it."]
   No in vitro assay of purified ADCK1 has ever been published.
 
 **Independent mammalian corroboration, 2025** (PMID:40884816, brain endothelial cells,
 mouse):
-[PMID:40884816 "We first confirmed that mouse ADCK1 was localized to the mitochondrial inner membrane in primary brain ECs"]
+[source: PMID:40884816 "We first confirmed that mouse ADCK1 was localized to the mitochondrial inner membrane in primary brain ECs"]
 — a second, mammalian line of evidence for the inner-membrane localisation that human
 ADCK1 currently holds only by IBA. Also
-[PMID:40884816 "Co‐IP assay detecting interaction between ADCK1 and IMMT in primary brain ECs"],
+[source: PMID:40884816 "Co‐IP assay detecting interaction between ADCK1 and IMMT in primary brain ECs"],
 ADCK1–OPA1 co-IP, and reciprocal ADCK1-HA / Adck1-shRNA control of L-OPA1 cleavage.
 The paper reproduces Yoon's OPA1-processing result in a second organism and a second
 lab, which is why `GO:0010954 positive regulation of protein processing` is proposed as
@@ -270,7 +270,7 @@ a NEW annotation rather than left as narrative.
 ## 8. The colon-cancer TCF4 claim — recorded, not annotated
 
 PMID:33824271 reports
-[PMID:33824271 "the endogenous Co-IP experiment showed that endogenous ADCK1 and TCF4 formed a complex"]
+[source: PMID:33824271 "the endogenous Co-IP experiment showed that endogenous ADCK1 and TCF4 formed a complex"]
 and builds a β-catenin/TCF signalling role on it. This is topologically awkward: ADCK1
 has a mitochondrial transit peptide and every localisation measurement on it — the
 kinome atlas IDA, the mitochondrial-proteome HTP, mouse primary brain ECs — places it
@@ -280,7 +280,7 @@ so there is nothing to review; it is recorded here and raised as a question rath
 than proposed as a term.
 
 The osteosarcoma paper (PMID:36371387) is consistent with the mitochondrial story —
-[PMID:36371387 "ADCK1 depletion disrupted mitochondrial functions in OS cells and induced mitochondrial membrane potential reduction, ATP depletion, reactive oxygen species production."]
+[source: PMID:36371387 "ADCK1 depletion disrupted mitochondrial functions in OS cells and induced mitochondrial membrane potential reduction, ATP depletion, reactive oxygen species production."]
 — but adds no term beyond what is already annotated.
 
 ## 9. Bottom line

@@ -1,14 +1,14 @@
 # C9 notes
 
 C9 is the pore former. It is held as a soluble monomer by its first transmembrane region
-until it docks on C5b-8 [PMID:30111885 "During MAC assembly, multiple copies of C9 are sequentially recruited to membrane associated C5b8 to form a pore."],
+until it docks on C5b-8 [source: PMID:30111885 "During MAC assembly, multiple copies of C9 are sequentially recruited to membrane associated C5b8 to form a pore."],
 then polymerises into a 22-stave barrel
-[PMID:26841934 "These data reveal a 22-fold symmetrical arrangement of C9 molecules that yield an 88-strand pore-forming β-barrel."].
+[source: PMID:26841934 "These data reveal a 22-fold symmetrical arrangement of C9 molecules that yield an 88-strand pore-forming β-barrel."].
 Single-molecule imaging shows the first insertion is the slow step
-[PMID:31061395 "We discover that incorporation of the first C9 is the kinetic bottleneck of MAC formation, after which rapid C9 oligomerization completes the pore."],
+[source: PMID:31061395 "We discover that incorporation of the first C9 is the kinetic bottleneck of MAC formation, after which rapid C9 oligomerization completes the pore."],
 which is also the window in which CD59 can act. Polymerisation matters for the outcome:
 locking it prevents envelope damage and slows killing
-[PMID:34752492 "Using this system, we show that polymerization of C9 strongly enhanced damage to both the bacterial outer and inner membrane, resulting in more rapid killing of several Escherichia coli and Klebsiella strains in serum."].
+[source: PMID:34752492 "Using this system, we show that polymerization of C9 strongly enhanced damage to both the bacterial outer and inner membrane, resulting in more rapid killing of several Escherichia coli and Klebsiella strains in serum."].
 Homo-oligomerisation is accepted as a second core function, because it is what
 distinguishes C9 from the single-copy subunits.
 

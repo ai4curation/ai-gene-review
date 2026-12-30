@@ -21,19 +21,19 @@ The stub did **not** under-seed this gene: 39 GOA rows, 39 stub entries, and the
 662 aa, one chain, no catalytic domain, no EC number. Architecture from UniProt's own
 feature table:
 
-- `[file:human/AKAP10/AKAP10-uniprot.txt "FT   TRANSIT         1..28"]` — mitochondrial
+- [source: file:human/AKAP10/AKAP10-uniprot.txt "TRANSIT 1..28"] — mitochondrial
   transit peptide, evidence `ECO:0000255` (rule-based prediction, **not** measured).
-- `[file:human/AKAP10/AKAP10-uniprot.txt "FT   DOMAIN          125..369"]` RGS 1 and
-  `[file:human/AKAP10/AKAP10-uniprot.txt "FT   DOMAIN          379..505"]` RGS 2, both
+- [source: file:human/AKAP10/AKAP10-uniprot.txt "DOMAIN 125..369"] RGS 1 and
+  [source: file:human/AKAP10/AKAP10-uniprot.txt "DOMAIN 379..505"] RGS 2, both
   `ECO:0000255|PROSITE-ProRule:PRU00171`.
-- `[file:human/AKAP10/AKAP10-uniprot.txt "FT   REGION          634..647"]` with
-  `[file:human/AKAP10/AKAP10-uniprot.txt "FT                   /note=\"PKA-RII subunit binding\""]`
+- [source: file:human/AKAP10/AKAP10-uniprot.txt "REGION 634..647"] with
+  [source: file:human/AKAP10/AKAP10-uniprot.txt "/note= ... PKA-RII subunit binding"]
   — the A-kinase binding (AKB) segment.
-- `[file:human/AKAP10/AKAP10-uniprot.txt "FT   HELIX           629..653"]` from PDB 3IM4.
+- [source: file:human/AKAP10/AKAP10-uniprot.txt "HELIX 629..653"] from PDB 3IM4.
 - C-terminal `...TKL` class-I PDZ-binding motif (not in the FT table; established in the
   literature and removed in the ΔPDZ construct of PMID:19797056).
 
-`[file:human/AKAP10/AKAP10-uniprot.txt "PE   1: Evidence at protein level;"]` — so this is
+[source: file:human/AKAP10/AKAP10-uniprot.txt "PE 1: Evidence at protein level;"] — so this is
 not a dark gene; it is a well-studied one with a thin GO record.
 
 ### The RII-binding amphipathic helix IS present and IS mapped
@@ -41,30 +41,30 @@ not a dark gene; it is a well-studied one with a thin GO record.
 The brief asked specifically whether the anchoring helix is in the FT table. It is, twice
 over: as a named `REGION` (634–647) and as an experimentally determined `HELIX` (629–653,
 `ECO:0007829|PDB:3IM4`). UniProt also states the mechanism:
-`[file:human/AKAP10/AKAP10-uniprot.txt "CC   -!- DOMAIN: RII-alpha binding site, predicted to form an amphipathic helix,"]`.
+[source: file:human/AKAP10/AKAP10-uniprot.txt "DOMAIN: RII-alpha binding site, predicted to form an amphipathic helix,"].
 
 And the crystallised peptide is the **human** sequence, not an orthologue's — UniProt's
 own cross-reference pins the chain to human residues 623–662:
-`[file:human/AKAP10/AKAP10-uniprot.txt "DR   PDB; 3IM4; X-ray; 2.28 A; C=623-662."]` and
-`[file:human/AKAP10/AKAP10-uniprot.txt "DR   PDB; 3TMH; X-ray; 3.80 A; D/H/L=623-662."]`.
+[source: file:human/AKAP10/AKAP10-uniprot.txt "PDB; 3IM4; X-ray; 2.28 A; C=623-662."] and
+[source: file:human/AKAP10/AKAP10-uniprot.txt "PDB; 3TMH; X-ray; 3.80 A; D/H/L=623-662."].
 
 ## 3. Hazard 1 — was the PKA-anchoring claim MEASURED on the human protein?
 
 Yes, three independent ways, and the first two are on human sequence:
 
 1. **Crystal structure** of the human AKAP10 AKB helix bound to the PKA RIα D/D domain
-   [PMID:20159461 "Here we have determined the structures of the RIalpha D/D domain alone and in complex with D-AKAP2."],
-   with the affinity claim [PMID:20159461 "Dual-specific AKAP 2 (D-AKAP2) binds to the dimerization/docking (D/D) domain of both RI and RII regulatory subunits of PKA with high affinity."].
+   [source: PMID:20159461 "Here we have determined the structures of the RIalpha D/D domain alone and in complex with D-AKAP2."],
+   with the affinity claim [source: PMID:20159461 "Dual-specific AKAP 2 (D-AKAP2) binds to the dimerization/docking (D/D) domain of both RI and RII regulatory subunits of PKA with high affinity."].
 2. **Fluorescence anisotropy** against human PKA-RIα and PKA-RIIα
-   [PMID:25097019 "To verify the validity of these newly predicted anchoring sites and their putative specificities, we used computational modeling approaches (HADDOCK), biochemical affinity studies (fluorescence anisotropy), and cellular colocalization studies."].
+   [source: PMID:25097019 "To verify the validity of these newly predicted anchoring sites and their putative specificities, we used computational modeling approaches (HADDOCK), biochemical affinity studies (fluorescence anisotropy), and cellular colocalization studies."].
    These are the GOA `GO:0051018` IPI rows (P10644 = human PRKAR1A, P13861 = human PRKAR2A).
 3. A **ternary structure** with PKA-RII and PDZK1
-   [PMID:25348485 "Here, we describe a structure of D-AKAP2 in complex with two interacting partners and the exact mechanism by which a segment that on its own is disordered presents an α-helix to PKA and a β-strand to PDZK1."].
+   [source: PMID:25348485 "Here, we describe a structure of D-AKAP2 in complex with two interacting partners and the exact mechanism by which a segment that on its own is disordered presents an α-helix to PKA and a β-strand to PDZK1."].
 
 The originating 1997 paper was mouse work — the full-length clone came from a mouse testis
-library [PMID:9326583 "cDNA cloning from a mouse testis library identified the full length D-AKAP2."]
+library [source: PMID:9326583 "cDNA cloning from a mouse testis library identified the full length D-AKAP2."]
 — but the human full-length protein was cloned and characterised in 2001
-[PMID:11248059 "Here, we report the cloning of full-length human D-AKAP2 (662 residues) with an additional putative RGS domain, and the corresponding mouse protein less the first two exons (617 residues)."].
+[source: PMID:11248059 "Here, we report the cloning of full-length human D-AKAP2 (662 residues) with an additional putative RGS domain, and the corresponding mouse protein less the first two exons (617 residues)."].
 
 **Verdict: the name is earned.** No AGFG1/AGT-style retitling is warranted. What *is*
 wrong is the precision of the term: GOA says `GO:0051018 protein kinase A binding`, while
@@ -85,12 +85,12 @@ not manufactured into a finding.
 **Is it real?** No, and three independent lines say so.
 
 - The original describers already flagged it as divergent:
-  [PMID:9326583 "Surprisingly, not all of the charged residues conserved in RGS proteins reported so far were conserved in D-AKAP2."]
-  and [PMID:9326583 "The lack of conservation of these charge residues suggests that if D-AKAP2 is a functional RGS, it may not interact with Giα as most of the known RGSs do, but with other Gα isoforms."].
+  [source: PMID:9326583 "Surprisingly, not all of the charged residues conserved in RGS proteins reported so far were conserved in D-AKAP2."]
+  and [source: PMID:9326583 "The lack of conservation of these charge residues suggests that if D-AKAP2 is a functional RGS, it may not interact with Giα as most of the known RGSs do, but with other Gα isoforms."].
   The domain assignment itself was homology-only:
-  [PMID:9326583 "Surprisingly, however, residues 70–215 showed homology to the RGS domain found in RGS proteins."].
+  [source: PMID:9326583 "Surprisingly, however, residues 70–215 showed homology to the RGS domain found in RGS proteins."].
 - Twelve years later the same lab states the negative outright:
-  [PMID:19797056 "D-AKAP2 has so far demonstrated no specific interactions with heterotrimeric G proteins, and no ability to activate them, raising the possibility of nontraditional targets."].
+  [source: PMID:19797056 "D-AKAP2 has so far demonstrated no specific interactions with heterotrimeric G proteins, and no ability to activate them, raising the possibility of nontraditional targets."].
 - **Residue measurement** (`AKAP10-bioinformatics/rgs_gap_residues.py`, reproducible):
   both AKAP10 RGS domains retain **0 of 5** RGS4 Gα transition-state contacts
   (S85/E87/N88/N128/R167), scoring exactly like the AXIN1 negative control (0/5, an RGS
@@ -115,19 +115,19 @@ Three claims kept strictly apart.
 
 **Where it is.** Genuinely contested, and the contradiction is the deliverable.
 - For mitochondria: human endogenous protein
-  [PMID:11248059 "Subcellular localization for endogenous mouse, rat, and human D-AKAP2 was determined by immunocytochemistry, immunohistochemistry, and tissue fractionation. D-AKAP2 from all three species is highly enriched in mitochondria."],
+  [source: PMID:11248059 "Subcellular localization for endogenous mouse, rat, and human D-AKAP2 was determined by immunocytochemistry, immunohistochemistry, and tissue fractionation. D-AKAP2 from all three species is highly enriched in mitochondria."],
   plus the independent MitoCoP high-confidence human mitochondrial proteome (PMID:34800366,
   the GOA `HTP` row), plus mouse Akap10 IDA + 5 HDA rows.
 - Against: the same laboratory eight years later, in HeLa,
-  [PMID:19797056 "Cell fractionation showed that endogenous D-AKAP2 is almost entirely cytosolic"],
-  [PMID:19797056 "D-AKAP2 showed very little colocalization with markers of the endoplasmic reticulum, the Golgi complex, lysosomes, peroxisomes, or mitochondria"],
-  and they say so explicitly: [PMID:19797056 "D-AKAP2 was suggested previously to localize partially to mitochondria"] —
+  [source: PMID:19797056 "Cell fractionation showed that endogenous D-AKAP2 is almost entirely cytosolic"],
+  [source: PMID:19797056 "D-AKAP2 showed very little colocalization with markers of the endoplasmic reticulum, the Golgi complex, lysosomes, peroxisomes, or mitochondria"],
+  and they say so explicitly: [source: PMID:19797056 "D-AKAP2 was suggested previously to localize partially to mitochondria"] —
   attributing the difference to antibody cross-reactivity or cell type.
 - The transit peptide that gives the protein its UniProt name is a *prediction*
   (`ECO:0000255`), not a measurement, and there is no TM segment and no lipid-binding
   domain anywhere in the entry — so how AKAP10 attaches to any membrane is unresolved.
   PMID:25348485 states the point for the PDZ route:
-  [PMID:25348485 "In contrast to many other AKAPs, D-AKAP2 does not interact directly with the membrane protein."]
+  [source: PMID:25348485 "In contrast to many other AKAPs, D-AKAP2 does not interact directly with the membrane protein."]
 
 Both localisations are annotated and both are kept. Cytosol has its own human IDA (HPA)
 and is corroborated by the 2009 fractionation; mitochondrion has an independent human HTP
@@ -135,12 +135,12 @@ row that does not depend on the disputed antibody. Recorded as an open knowledge
 
 **What the variant associates with.** `I646V` (`rs203462`, ~40% of alleles) is a
 population association with heart-rate phenotypes
-[PMID:17485678 "We also found that a common variant of AKAP10 in humans (646V, 40% of alleles) was associated with increased basal heart rate and decreased heart rate variability (markers of low cholinergic/vagus nerve sensitivity)."].
+[source: PMID:17485678 "We also found that a common variant of AKAP10 in humans (646V, 40% of alleles) was associated with increased basal heart rate and decreased heart rate variability (markers of low cholinergic/vagus nerve sensitivity)."].
 The mouse allele is a C-terminal gene trap that the authors themselves read as
 **dominant-interfering**
-[PMID:17485678 "In both heterozygous and homozygous mutant mice derived from these mESCs, the same Akap10 disruption increases the cardiac response to cholinergic signals, suggesting a dominant interfering effect of the Akap10 mutant allele."],
+[source: PMID:17485678 "In both heterozygous and homozygous mutant mice derived from these mESCs, the same Akap10 disruption increases the cardiac response to cholinergic signals, suggesting a dominant interfering effect of the Akap10 mutant allele."],
 so it is not a clean loss of function for the wild-type protein, and the authors close with
-[PMID:17485678 "Although the molecular mechanism remains unknown, our findings in mutant mESCs, mice, and a common human AKAP10 SNP all suggest a role for AKAP10 in heart rhythm control."].
+[source: PMID:17485678 "Although the molecular mechanism remains unknown, our findings in mutant mESCs, mice, and a common human AKAP10 SNP all suggest a role for AKAP10 in heart rhythm control."].
 
 GOA carries **no** cardiac term on human AKAP10 and **none is proposed here**: an
 association is not a BP of the wild-type protein, the perturbation was in mouse (so the
@@ -148,7 +148,7 @@ code would be ISS/ISO at best), and the allele is dominant-interfering. Second p
 defect that is simply absent — reported as such.
 
 Worth noting for anyone reading PMID:19797056: every construct in it carries the variant
-[PMID:19797056 "All D-AKAP2 constructs used the human gene with valine at position 646."],
+[source: PMID:19797056 "All D-AKAP2 constructs used the human gene with valine at position 646."],
 i.e. the endocytic-recycling function was characterised on the 646V form.
 
 ## 6. The finding: an entire measured function is missing from GO
@@ -160,17 +160,17 @@ Rab11 or TFRC, not on any gene in any species. A 17-year-old *JBC* paper with a
 first-of-its-kind result has produced no GO annotation anywhere.
 
 The experiments, all on the human protein in human cells:
-- [PMID:19797056 "We show here that these RGS domains interact with Rab11 and GTP-bound Rab4, the first demonstration of RGS domains binding small GTPases."]
-- [PMID:19797056 "D-AKAP2 specifically co-immunoprecipitated GFP-tagged Rab4 and Rab11 but not Rab5."] (HEK293)
-- [PMID:19797056 "Furthermore, purified GST-tagged Rab4 bound to the nonhydrolyzable nucleotide analog GTPγS was much more able to pull down D-AKAP2 from a HEK293 lysate than GDP-bound GST-Rab4 or GST alone"] — nucleotide-state dependence.
-- [PMID:19797056 "The tandem RGS domains (residues 120–513) were necessary and sufficient for this colocalization"] and
-  [PMID:19797056 "Neither RGS-A (residues 120–369) nor RGS-B (residues 374–513) alone was able to interact with Rab4 or Rab11, suggesting that the two RGS domains form a single functional unit."]
+- [source: PMID:19797056 "We show here that these RGS domains interact with Rab11 and GTP-bound Rab4, the first demonstration of RGS domains binding small GTPases."]
+- [source: PMID:19797056 "D-AKAP2 specifically co-immunoprecipitated GFP-tagged Rab4 and Rab11 but not Rab5."] (HEK293)
+- [source: PMID:19797056 "Furthermore, purified GST-tagged Rab4 bound to the nonhydrolyzable nucleotide analog GTPγS was much more able to pull down D-AKAP2 from a HEK293 lysate than GDP-bound GST-Rab4 or GST alone"] — nucleotide-state dependence.
+- [source: PMID:19797056 "The tandem RGS domains (residues 120–513) were necessary and sufficient for this colocalization"] and
+  [source: PMID:19797056 "Neither RGS-A (residues 120–369) nor RGS-B (residues 374–513) alone was able to interact with Rab4 or Rab11, suggesting that the two RGS domains form a single functional unit."]
   — the binding surface is mapped, and it is the two RGS domains acting as one unit.
-- [PMID:19797056 "Endogenous D-AKAP2 also clearly colocalized with GFP-Rab4 and mCh-Rab11 on endosomes, with an apparent preference for endosomes positive for both Rab proteins"]
-  and [PMID:19797056 "D-AKAP2 in these puncta colocalized significantly with internalized fluorescently labeled transferrin, a marker of the endocytic recycling pathway"].
-- siRNA in HeLa [PMID:19797056 "Treating HeLa cells for 2 days with siRNA directed against D-AKAP2 effectively knocked down nearly all of the endogenous protein"]
-  gives [PMID:19797056 "Fitting all of the data to an exponential decay function yielded a rate of transferrin recycling that was 73 ± 21% faster in the D-AKAP2 knockdown cells than in control cells"]
-  and [PMID:19797056 "These results suggest that endogenous D-AKAP2 may promote the accumulation of transferrin in the slow recycling pathway of the Rab4/Rab11-containing ERC."].
+- [source: PMID:19797056 "Endogenous D-AKAP2 also clearly colocalized with GFP-Rab4 and mCh-Rab11 on endosomes, with an apparent preference for endosomes positive for both Rab proteins"]
+  and [source: PMID:19797056 "D-AKAP2 in these puncta colocalized significantly with internalized fluorescently labeled transferrin, a marker of the endocytic recycling pathway"].
+- siRNA in HeLa [source: PMID:19797056 "Treating HeLa cells for 2 days with siRNA directed against D-AKAP2 effectively knocked down nearly all of the endogenous protein"]
+  gives [source: PMID:19797056 "Fitting all of the data to an exponential decay function yielded a rate of transferrin recycling that was 73 ± 21% faster in the D-AKAP2 knockdown cells than in control cells"]
+  and [source: PMID:19797056 "These results suggest that endogenous D-AKAP2 may promote the accumulation of transferrin in the slow recycling pathway of the Rab4/Rab11-containing ERC."].
 
 **Direction check** (the GO:2000738 trap): knockdown makes recycling *faster*, so the
 wild-type protein *slows* it → `GO:2001136 negative regulation of endocytic recycling`,
@@ -214,13 +214,13 @@ Per partner:
   replicate holdup measurements, not independent experiments (the `NbExp` trap again:
   PATJ's "NbExp=9" is nine holdup rows). Every one of the 21 is a **PDZ-domain protein**,
   and the assay is a proteome-scale PBM-versus-PDZ affinity survey
-  [PMID:36115835 "Here, we measure the affinities of 65,000 interactions involving PDZ domains and their target PDZ-binding motifs (PBM) within a human interactome region particularly relevant for viral infection and cancer."].
+  [source: PMID:36115835 "Here, we measure the affinities of 65,000 interactions involving PDZ domains and their target PDZ-binding motifs (PBM) within a human interactome region particularly relevant for viral infection and cancer."].
   So what was measured is not "AKAP10 binds protein X" but "AKAP10's PBM binds a PDZ
   domain" → `GO:0030165 PDZ domain binding`, verified active, no children.
 - **Q15599** (NHERF2) is the only PDZ partner with an orthogonal cellular method:
   `anti tag coip` (PMID:40205054) **plus** holdup.
 - **Q5T2W1** (PDZK1) is holdup-only in IntAct but has the strongest independent biology:
-  [PMID:14531807 "In pull-down experiments, D-AKAP2 tightly bound PDZK1 as well as N+/H+ exchanger regulator factor (NHERF-1), but the latter with an apparent fourfold lower affinity."],
+  [source: PMID:14531807 "In pull-down experiments, D-AKAP2 tightly bound PDZK1 as well as N+/H+ exchanger regulator factor (NHERF-1), but the latter with an apparent fourfold lower affinity."],
   recruitment of FLAG-PDZK1 to Rab11 endosomes by mCherry-D-AKAP2 in HeLa (PMID:19797056,
   abolished in the ΔPDZ construct), and the ternary crystal structure PMID:25348485.
 - **P13861** (human PRKAR2A) has **no** IntAct row — its `GO:0051018` IPI comes from
@@ -236,7 +236,7 @@ kept apart here.
 `PTHR13155` "Cell Polarization and PKA Anchoring", InterPro metadata `proteins: 3775`.
 The cached entries CSV holds **6 reviewed (Swiss-Prot) members — 0.16% of the family**, and
 all six sit in one subfamily, `PTHR13155:SF1`, named
-`[file:human/AKAP10/AKAP10-uniprot.txt "DR   PANTHER; PTHR13155:SF1; A-KINASE ANCHOR PROTEIN 10, MITOCHONDRIAL; 1."]`:
+[source: file:human/AKAP10/AKAP10-uniprot.txt "PANTHER; PTHR13155:SF1; A-KINASE ANCHOR PROTEIN 10, MITOCHONDRIAL; 1."]:
 
 | accession | gene | organism | length | what it is |
 |---|---|---|---|---|
@@ -453,5 +453,5 @@ correctly and reports `✓ Valid`. The one substantive thing the hook did catch 
 
 ## 2026-10-20 ORGANELLES batch 1 (mitochondrion rows)
 
-- GO:0005739 rows: HTP, IBA and IEA all stay ACCEPT, with ORGANELLES check notes added to the IBA and IEA reasons. The IBD at PTN001775426 (PTHR13155) has a single seed, mouse Akap10 MGI:1890218, which has organelle-level IDA [PMID:11248059 "D-AKAP2 from all three species is highly enriched in mitochondria."].
-- Stayed at root. The transit peptide (1-28) is predicted only (ECO:0000255), there are no sub-mitochondrial data, and the organelle itself is contested [PMID:19797056 "Cell fractionation showed that endogenous D-AKAP2 is almost entirely cytosolic"]. Outer-membrane association has not been shown.
+- GO:0005739 rows: HTP, IBA and IEA all stay ACCEPT, with ORGANELLES check notes added to the IBA and IEA reasons. The IBD at PTN001775426 (PTHR13155) has a single seed, mouse Akap10 MGI:1890218, which has organelle-level IDA [source: PMID:11248059 "D-AKAP2 from all three species is highly enriched in mitochondria."].
+- Stayed at root. The transit peptide (1-28) is predicted only (ECO:0000255), there are no sub-mitochondrial data, and the organelle itself is contested [source: PMID:19797056 "Cell fractionation showed that endogenous D-AKAP2 is almost entirely cytosolic"]. Outer-membrane association has not been shown.

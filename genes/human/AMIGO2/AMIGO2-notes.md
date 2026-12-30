@@ -3,7 +3,7 @@
 ## 2026-10-04: PAINT/affinage review
 
 AMIGO2 is an AMIGO-family adhesion protein and a PDK1 membrane scaffold.
-- **PDK1 binding, human endothelial cells (HUVEC):** [PMID:26553931 "Amino acid residues 465-474 in AMIGO2 directly bind to the PDK1 pleckstrin homology domain."]
+- **PDK1 binding, human endothelial cells (HUVEC):** [source: PMID:26553931 "Amino acid residues 465-474 in AMIGO2 directly bind to the PDK1 pleckstrin homology domain."]
 - **Binding is direct**, shown with purified proteins: "His-PDK1PH proteins, but not His-PDK1kinase, could bind to GST-AMIGO2CD under cell-free conditions".
 
 Decisions:

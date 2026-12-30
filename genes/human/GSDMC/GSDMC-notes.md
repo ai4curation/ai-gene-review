@@ -16,35 +16,22 @@ nuclear. So this is a curation gap layered on a live scientific dispute.
 Pandey et al., *Immunity* 2025 (PMID:40701157, full text available) is the strongest
 single body of work on GSDMC in its main tissue, the intestinal epithelium. It opens by
 setting itself against the family paradigm:
-[PMID:40701157 "Gasdermins are canonically associated with plasma membrane pore formation
-and lytic cell death."]
+[source: PMID:40701157 "Gasdermins are canonically associated with plasma membrane pore formation and lytic cell death."]
 
 Their central claims:
 
 - Cathepsin S is the activating protease in intestinal epithelial cells, and lysis is not
-  the point: [PMID:40701157 "Although IEC cell death is not the main consequence of GsdmC
-  cleavage, inserting a single amino acid (aa) within the lipid-binding motif to match that
-  of the other gasdermins enhanced GsdmC oligomerization and increased GsdmC-mediated cell
-  death."]
+  the point: [source: PMID:40701157 "Although IEC cell death is not the main consequence of GsdmC cleavage, inserting a single amino acid (aa) within the lipid-binding motif to match that of the other gasdermins enhanced GsdmC oligomerization and increased GsdmC-mediated cell death."]
   This is the mechanistically important observation: GSDMC's beta1-beta2 lipid-binding
   motif is one residue *short* relative to the other gasdermins, and completing it converts
   GSDMC into a better killer. On this reading GSDMC is a deliberately poor pore-former.
 - The target membrane is intracellular, not the plasma membrane:
-  [PMID:40701157 "Mechanistically, instead of localizing to the plasma membrane, we showed
-  that cleaved GsdmC targeted Rab7+ vesicles, such as late endosomes."] and, at the level
-  of the primary imaging, [PMID:40701157 "Red fluorescent protein (RFP)-tagged
-  CTSS-generated GSDMCN-ter colocalized with, and even penetrated into Rab7+ vesicles, when
-  expressed in HeLa cells, unlike full-length GSDMC"].
+  [source: PMID:40701157 "Mechanistically, instead of localizing to the plasma membrane, we showed that cleaved GsdmC targeted Rab7+ vesicles, such as late endosomes."] and, at the level
+  of the primary imaging, [source: PMID:40701157 "Red fluorescent protein (RFP)-tagged CTSS-generated GSDMCN-ter colocalized with, and even penetrated into Rab7+ vesicles, when expressed in HeLa cells, unlike full-length GSDMC"].
 - The downstream consequence is lipid-droplet/lipid-turnover control feeding type 2
-  immunity: [PMID:40701157 "This modulated lipid droplet accumulation, which promoted
-  goblet cell hyperplasia and type 2 immune responses."]
-- They separate the two models pharmacologically: [PMID:40701157 "CID-1067700 treatment did
-  not affect cell death in organoids or in HEK293T-overexpression mGSDMC2N-ter conditions,
-  further supporting the idea that GSDMCs contribute to type 2 immunity by targeting Rab7+
-  vesicles rather than modulating cell death"]
-- And they state the generalization explicitly: [PMID:40701157 "Overall, this work expands
-  the role of Gsdm beyond plasma membrane pore formation for pyroptosis and IL-1 family
-  cytokine release."]
+  immunity: [source: PMID:40701157 "This modulated lipid droplet accumulation, which promoted goblet cell hyperplasia and type 2 immune responses."]
+- They separate the two models pharmacologically: [source: PMID:40701157 "CID-1067700 treatment did not affect cell death in organoids or in HEK293T-overexpression mGSDMC2N-ter conditions, further supporting the idea that GSDMCs contribute to type 2 immunity by targeting Rab7+ vesicles rather than modulating cell death"]
+- And they state the generalization explicitly: [source: PMID:40701157 "Overall, this work expands the role of Gsdm beyond plasma membrane pore formation for pyroptosis and IL-1 family cytokine release."]
 
 Note the important asymmetry: most of the mechanistic imaging is on murine GSDMC2/GSDMC4
 (mouse has four *Gsdmc* paralogs) in HeLa cells and *C. elegans*, though human GSDMC is
@@ -54,17 +41,13 @@ also cleaved by CTSS and the human N-terminal fragment was the one imaged in HeL
 
 Ren et al., *Cell Rep* 2026 (PMID:42176271, abstract only in our cache). The title is about
 metabolic reprogramming, so the molecular claim is easy to miss; it is in the abstract:
-[PMID:42176271 "phosphorylated STAT3 at Ser727 transcriptionally induces GSDMC, which
-translocates into the nucleus via the IPO7-KPNB1-NUP93 complex."] and
-[PMID:42176271 "In the nucleus, GSDMC functions as a scaffold molecule, recruiting NAT10 to
-mediate histone H3 acetylation and recruiting BAZ1B/SMARCA5 to modulate chromatin
-remodeling and chromatin accessibility."]
+[source: PMID:42176271 "phosphorylated STAT3 at Ser727 transcriptionally induces GSDMC, which translocates into the nucleus via the IPO7-KPNB1-NUP93 complex."] and
+[source: PMID:42176271 "In the nucleus, GSDMC functions as a scaffold molecule, recruiting NAT10 to mediate histone H3 acetylation and recruiting BAZ1B/SMARCA5 to modulate chromatin remodeling and chromatin accessibility."]
 
 This asserts a molecular function with no membrane component at all. It is a single
 laboratory, one paper, not independently replicated, and we have only the abstract. It is
 worth noting that the original cloning paper already flagged nuclear-targeting sequence
-features: [PMID:11223543 "Human homolog of mMlze (hMlze) contained one leucine zipper
-structure and two potential nuclear localizing signals."] - although that same paper named
+features: [source: PMID:11223543 "Human homolog of mMlze (hMlze) contained one leucine zipper structure and two potential nuclear localizing signals."] - although that same paper named
 the protein *extranuclear* factor (MLZE = melanoma-derived leucine zipper-containing
 extranuclear factor), so the older literature points the other way on localization.
 I did not find independent corroboration of nuclear GSDMC acting as a chromatin scaffold.
@@ -72,21 +55,16 @@ I did not find independent corroboration of nuclear GSDMC acting as a chromatin 
 ### Position C - classical pyroptotic executioner
 
 The founding result is Hou et al., *Nat Cell Biol* 2020 (PMID:32929201, full text):
-[PMID:32929201 "GSDMC is specifically cleaved by caspase-8 with TNFα treatment, generating
-a GSDMC N-terminal domain that forms pores on the cell membrane and induces pyroptosis."]
+[source: PMID:32929201 "GSDMC is specifically cleaved by caspase-8 with TNFα treatment, generating a GSDMC N-terminal domain that forms pores on the cell membrane and induces pyroptosis."]
 This is not merely a cell-biology inference; there is direct reconstitution:
-[PMID:32929201 "the N-terminal domain, but not full-length GSDMC, bound to liposomes, as
-evidenced by its detection in the liposome pellet"] and
-[PMID:32929201 "Upon incubation with caspase-8-cleaved GSDMC, the liposome surface showed
-multiple pores of regular shape and size"].
+[source: PMID:32929201 "the N-terminal domain, but not full-length GSDMC, bound to liposomes, as evidenced by its detection in the liposome pellet"] and
+[source: PMID:32929201 "Upon incubation with caspase-8-cleaved GSDMC, the liposome surface showed multiple pores of regular shape and size"].
 Independently, Zhang et al., *Cell Res* 2021 (PMID:34012073) reported the metabolite
-alpha-ketoglutarate driving DR6/caspase-8-dependent [PMID:34012073 "GSDMC-dependent
-pyroptosis"].
+alpha-ketoglutarate driving DR6/caspase-8-dependent [source: PMID:34012073 "GSDMC-dependent pyroptosis"].
 
 Wu et al., *Signal Transduct Target Ther* 2025 (PMID:41407678, full text) adds a third
 protease: [source: PMID:41407678 "targeted the nuclear receptor Nur77 to induce pyroptosis through cleaving GSDMC by granzyme B in melanoma cells."] and
-[PMID:41407678 "reveals a novel paradigm, by which granzyme B, rather than caspases,
-cleaves GSDMC for pyroptotic induction"].
+[source: PMID:41407678 "reveals a novel paradigm, by which granzyme B, rather than caspases, cleaves GSDMC for pyroptotic induction"].
 
 **The DdBIC paper is weaker support for the physiological model than it looks.** It shows
 GSDMC *can* be pushed into forming a lytic pore by a synthetic Nur77 ligand acting through
@@ -99,10 +77,9 @@ granzyme B) and under what trigger.
 
 ### The field has named the problem
 
-[PMID:41092892 "Cutting the Gordian knot: Untangling gasdermin C from pyroptosis."], a
+"Cutting the Gordian knot: Untangling gasdermin C from pyroptosis." (PMID:41092892), a
 2025 *Immunity* commentary on the Pandey paper, which nonetheless still frames GSDMC in
-membrane terms: [PMID:41092892 "Membrane targeting and pore formation of gasdermin C are
-facilitated by its proteolytic cleavage."]
+membrane terms: [source: PMID:41092892 "Membrane targeting and pore formation of gasdermin C are facilitated by its proteolytic cleavage."]
 
 ## Adjudication taken in this review
 

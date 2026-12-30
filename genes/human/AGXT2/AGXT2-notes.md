@@ -8,10 +8,9 @@ UniProt: Q9BYV1 (AGT2_HUMAN). HGNC:14412. Gene ID 64902. 514 aa precursor;
 AGXT2 = alanine--glyoxylate aminotransferase 2, mitochondrial. A **class-III
 pyridoxal-5'-phosphate (PLP)-dependent aminotransferase** (Pfam PF00202
 Aminotran_3; InterPro IPR005814), functioning as a **homotetramer**
-[file:human/AGXT2/AGXT2-uniprot.txt "Homotetramer"]. It is a **multifunctional
+[source: file:human/AGXT2/AGXT2-uniprot.txt "Homotetramer"]. It is a **multifunctional
 aminotransferase with a broad substrate specificity**
-[file:human/AGXT2/AGXT2-uniprot.txt "Multifunctional aminotransferase with a
-broad substrate specificity"].
+[source: file:human/AGXT2/AGXT2-uniprot.txt "Multifunctional aminotransferase with a broad substrate specificity"].
 
 ### Core reactions / MF
 - **Alanine:glyoxylate transaminase, EC 2.6.1.44** — glyoxylate + L-alanine =
@@ -34,7 +33,7 @@ broad substrate specificity"].
 
 ### Cofactor
 - **PLP** (pyridoxal 5'-phosphate); Schiff-base lysine at K350
-  [file:human/AGXT2/AGXT2-uniprot.txt "N6-(pyridoxal phosphate)lysine"].
+  [source: file:human/AGXT2/AGXT2-uniprot.txt "N6-(pyridoxal phosphate)lysine"].
   GO:0030170 pyridoxal phosphate binding (IEA InterPro). Secondary/enabling
   cofactor-binding MF.
 

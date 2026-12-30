@@ -9,11 +9,10 @@ and no PAINT node placement is asserted.
 A serine hydrolase (triad Ser-190/Asp-255/His-284, EC 3.1.2.22) of the ABHD17 family, the first protein depalmitoylases
 found beyond APT1/APT2 [PMID:26701913]. Its own N-terminal cysteine cluster is palmitoylated, anchoring it to the
 cytoplasmic face of the plasma membrane and of Rab5/Rab11 endosomes
-[PMID:26701913, "We found ABHD17A localized to the plasma membrane and to Rab5- and Rab11-positive endosomes"]; both
+[source: PMID:26701913 "We found ABHD17A localized to the plasma membrane and to Rab5- and Rab11-positive endosomes"]; both
 catalysis and that anchoring are needed, since neither the catalytically dead nor the cytosolic mutant depalmitoylates
 N-Ras or PSD-95. Substrates: N-Ras, PSD-95/DLG4, MAP6 (rodent, by similarity) and NLRP3
-[PMID:38092000, "ABHD17A depalmitoylates NLRP3, and one human-heritable disease-associated mutation in NLRP3 was found
-to be associated with defective ABHD17A binding and hyper-palmitoylation."].
+[source: PMID:38092000 "ABHD17A depalmitoylates NLRP3, and one human-heritable disease-associated mutation in NLRP3 was found to be associated with defective ABHD17A binding and hyper-palmitoylation."].
 
 ## Obsolete term handling
 

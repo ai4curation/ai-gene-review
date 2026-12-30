@@ -11,7 +11,7 @@ volume.
 
 UniProt's own curated function line for the same accession reads:
 
-> [file:genes/human/ADM5/ADM5-uniprot.txt "Probable non-functional remnant of adrenomedullin-5."]
+> [source: file:human/ADM5/ADM5-uniprot.txt "Probable non-functional remnant of adrenomedullin-5."]
 
 Both cannot be right. 6 REMOVE, 2 ACCEPT.
 
@@ -23,7 +23,7 @@ have not read. **There is not a single experimental annotation on this gene** �
 IPI, nothing. So no curator's reading is being second-guessed. Three independent lines:
 
 1. **The mature peptide is deleted in our lineage.**
-   > [PMID:18434369 "In primates, nucleotide deletion occurred in the mature AM5 sequence in anthropoids (human and chimp) during transition from the rhesus monkey."]
+   > [source: PMID:18434369 "In primates, nucleotide deletion occurred in the mature AM5 sequence in anthropoids (human and chimp) during transition from the rhesus monkey."]
 
    This is the same paper UniProt cites, with an experimental evidence code, for its
    "non-functional remnant" statement.
@@ -40,12 +40,12 @@ A functional CGRP/adrenomedullin peptide needs two things: the disulfide ring, a
 α-amidation (encoded as `X-G-[KR][KR]` in the precursor). Amidation is required for receptor
 activation across the whole family.
 
-> [file:genes/human/ADM5/ADM5-bioinformatics/RESULTS.md "**The ring survived; the amidation signal did not.**"]
+> [source: file:human/ADM5/ADM5-bioinformatics/RESULTS.md "**The ring survived; the amidation signal did not.**"]
 
 The ring is retained (human C39–C44 ↔ pig C38–C43). The amidation signal is gone — and the
 decisive form of that test needs no alignment at all:
 
-> [file:genes/human/ADM5/ADM5-bioinformatics/RESULTS.md "| `G[KR][KR]` anywhere in the protein | **two** (pos 68 `GRK`, pos 78 `GRR`) | **none** | **lost** |"]
+> [source: file:human/ADM5/ADM5-bioinformatics/RESULTS.md "| `G[KR][KR]` anywhere in the protein | **two** (pos 68 `GRK`, pos 78 `GRR`) | **none** | **lost** |"]
 
 That combination is exactly why the gene still attracts annotations: **the feature that keeps the
 sequence looking plausible to similarity and phylogeny methods survived; the feature that
@@ -81,14 +81,14 @@ Worth separating out, because these would be wrong for AM5 in *any* mammal:
 
 - **GO:1990410 / GO:0007189.** The mammalian AM5 peptide was tested against the adrenomedullin
   receptors and failed:
-  > [PMID:18434369 "did not induce appreciable increases in cAMP production in any combination"]
-  > [PMID:18434369 "These data indicate that AM5 seems to act on as yet unknown receptor(s) for AM5, other than CLR/CTR+RAMP, to exert central and peripheral cardiovascular actions in mammals."]
+  > [source: PMID:18434369 "did not induce appreciable increases in cAMP production in any combination"]
+  > [source: PMID:18434369 "These data indicate that AM5 seems to act on as yet unknown receptor(s) for AM5, other than CLR/CTR+RAMP, to exert central and peripheral cardiovascular actions in mammals."]
 
   The CLR-RAMP3 evidence is pufferfish and Xenopus only.
 
 - **GO:0035809 regulation of urine volume.** Negative in two mammals:
-  > [PMID:18434369 "AM5 did not cause significant changes in urine flow and urine Na+ concentration at any dose."]
-  > [PMID:21436721 "Urine volume and sodium excretion were unchanged."]
+  > [source: PMID:18434369 "AM5 did not cause significant changes in urine flow and urine Na+ concentration at any dose."]
+  > [source: PMID:21436721 "Urine volume and sodium excretion were unchanged."]
 
   A diuretic effect appears only in *heart-failure* sheep — a disease context, not a normal role.
 
@@ -97,7 +97,7 @@ Worth separating out, because these would be wrong for AM5 in *any* mammal:
 The two extracellular-region rows. Secretion does not depend on the mature peptide surviving,
 and the signal peptide is intact:
 
-> [file:genes/human/ADM5/ADM5-uniprot.txt "SIGNAL          1..18"]
+> [source: file:human/ADM5/ADM5-uniprot.txt "SIGNAL 1..18"]
 
 Accepted on the human sequence's own features rather than on the strength of the propagation
 (the donors there are all paralogs).
@@ -113,7 +113,7 @@ contradict the review. Left as-is intentionally.
 affinage's gates passed and all nine of its citations are real and correctly summarised. But its
 narrative opens:
 
-> [file:genes/human/ADM5/ADM5-deep-research-affinage.md "ADM5 (adrenomedullin 5) is an evolutionarily ancient member of the calcitonin gene-related peptide (CGRP)/adrenomedullin peptide family that functions as a secreted regulator of cardiovascular, fluid, and neuroendocrine homeostasis"]
+> [source: file:human/ADM5/ADM5-deep-research-affinage.md "ADM5 (adrenomedullin 5) is an evolutionarily ancient member of the calcitonin gene-related peptide (CGRP)/adrenomedullin peptide family that functions as a secreted regulator of cardiovascular, fluid, and neuroendocrine homeostasis"]
 
 — written as a description of *the human gene*, on the strength of experiments in pufferfish,
 medaka, Xenopus, pig, rat and sheep. It never says the human mature peptide is deleted, even
@@ -145,7 +145,7 @@ which is precisely the move CLAUDE.md forbids: the curator read the full text an
 
 Worse, the heart-failure paper reconciles the apparent contradiction itself:
 
-> [PMID:22087608 "in these studies in normal animals, urine volume and sodium were maintained despite the reductions in BP, suggesting a relative improvement in renal function in normal health also"]
+> [source: PMID:22087608 "in these studies in normal animals, urine volume and sodium were maintained despite the reductions in BP, suggesting a relative improvement in renal function in normal health also"]
 
 Maintained urine output against falling blood pressure is a renal action, not the absence of one.
 Donor status corrected to `SUPPORTS_SOURCE_BUT_NOT_TARGET`. The REMOVE stands, but now rests
@@ -156,7 +156,7 @@ annotation is wrong.
 
 I wrote that AM5 produces no cAMP. It does:
 
-> [PMID:21436721 "cyclic adenosine monophosphate (50% increment, P < 0.001) all rose in response to high dose AM-5"]
+> [source: PMID:21436721 "cyclic adenosine monophosphate (50% increment, P < 0.001) all rose in response to high dose AM-5"]
 
 The negative result is specific to **transfected CLR/CTR+RAMP combinations**, which bears on
 *which receptor* AM5 uses — relevant to `GO:1990410` — not on whether the signalling is
@@ -173,7 +173,7 @@ record this very review marks DISPUTED — the same failure I flagged in the ADI
 same day. All four now cached and cited.
 
 One incidental gem from PMID:19420012:
-> [PMID:19420012 "We used porcine AM5 in the present study because rat AM5 has not been detected."]
+> [source: PMID:19420012 "We used porcine AM5 in the present study because rat AM5 has not been detected."]
 
 Independent support for the degeneracy story: rodents lack AM5 entirely.
 
@@ -207,7 +207,7 @@ being retracted in another, and a contrary sentence left out of a paper I mined 
 
 2. **I mined PMID:22087608 for two findings and omitted the third — the one that cuts against me.**
    Its Discussion reads:
-   > [PMID:22087608 "Despite continued haemodynamic improvement during HD AM5, cAMP levels rose, suggesting that AM5 did activate this second messenger and may indeed signal via the same receptors as AM and AM2"]
+   > [source: PMID:22087608 "Despite continued haemodynamic improvement during HD AM5, cAMP levels rose, suggesting that AM5 did activate this second messenger and may indeed signal via the same receptors as AM and AM2"]
 
    That is the contrary view on the receptor question, directly against the `GO:1990410` reason's
    closing claim that even a functional mammalian AM5 should not carry the term. Now recorded on
@@ -272,11 +272,11 @@ Both now say the evidence conflicts and that this review takes no position.
 
 - **The mirror-image omission.** Having added the heart-failure paper's pro-receptor sentence, I
   had left out its opposite:
-  > [PMID:22087608 "Although plasma cAMP concentrations tended to increase during the HD AM5 infusion in the present study, levels did not rise significantly above control, and the LD infusion period was characterized by clear-cut reductions in cAMP."]
+  > [source: PMID:22087608 "Although plasma cAMP concentrations tended to increase during the HD AM5 infusion in the present study, levels did not rise significantly above control, and the LD infusion period was characterized by clear-cut reductions in cAMP."]
 
   Both are now recorded. The paper argues both sides and should be represented as doing so.
 - **The Xenopus quote did not support its statement.** Replaced with the operative result four
-  lines down: [PMID:33711314 "In HEK293T cells expressing clr-ramp3, CRE-Luc reporter activity was increased by the treatment with am2 at the lowest dose, but with am5 and am1 at higher dose."]
+  lines down: [source: PMID:33711314 "In HEK293T cells expressing clr-ramp3, CRE-Luc reporter activity was increased by the treatment with am2 at the lowest dose, but with am5 and am1 at higher dose."]
 - **"An earlier draft" / "round 2" phrasing removed** from `review.reason` and from the one
   reference note carrying it. A reason field should read as curation, not as PR history; the
   round-by-round narrative belongs here and in the history record.
@@ -305,7 +305,7 @@ donor — all from PMID:18434369.
 
 Rather than assert that back, I committed `ADM5-donor-goa-check.json` so it is checkable:
 
-> [file:genes/human/ADM5/ADM5-donor-goa-check.json "pig ADM5 holds experimental IDAs for all four of the terms whose human rows list it as a donor"]
+> [source: file:human/ADM5/ADM5-donor-goa-check.json "pig ADM5 holds experimental IDAs for all four of the terms whose human rows list it as a donor"]
 
 The snapshot was worth making regardless — several rounds of this review turned on which evidence
 codes that donor holds, and those facts had lived only in prose. It also confirms the converse

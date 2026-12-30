@@ -15,8 +15,7 @@ about where it is or what it does.
 
 ## The literature is one paper, and it is a mouse paper
 
-[PMID:27142930 "The G protein-coupled receptor GPR157 regulates neuronal differentiation of
-radial glial progenitors through the Gq-IP3 pathway"] (Takeo, Kurabayashi, Nguyen & Sanada,
+"The G protein-coupled receptor GPR157 regulates neuronal differentiation of radial glial progenitors through the Gq-IP3 pathway" (PMID:27142930) (Takeo, Kurabayashi, Nguyen & Sanada,
 Sci Rep 2016) is the only functional characterisation of this receptor in any species. The
 cached entry carries `full_text_available: true` (PMC4855140), so the Results and Methods were
 read directly rather than the abstract alone.
@@ -61,7 +60,7 @@ A Europe PMC title/abstract search for `GPR157`/`Gpr157` returns 12 records; a f
 returns 214, almost all transcriptomic gene lists. Nothing adds experimental data on the human
 protein.
 
-- [PMID:39982690 "Is GCR1 the GPR157 of plants?"] (Plant Physiol 2025, full text cached). A
+- "Is GCR1 the GPR157 of plants?" (PMID:39982690) (Plant Physiol 2025, full text cached). A
   commentary from the Assmann lab arguing that *Arabidopsis* GCR1 — which is one of the PAINT
   seeds for the plasma-membrane row — is the plant counterpart of GPR157. It summarises the
   2016 work accurately ("Peptides corresponding to the C-terminal region of Gαq were used as
@@ -71,7 +70,7 @@ protein.
   have sequence similarities to Class A, Class B, and slime mold cyclic AMP receptors". Its
   pairwise figure quantifies how distant the plant seed is: AtGCR1 versus human GPR157 is
   "considerably less than for human GPR157, with 24.0%/39.1% identity/similarity".
-- [PMID:42790320 "GPCR signaling from a primary cilium perspective"] (Pharmacol Rev 2026, full
+- "GPCR signaling from a primary cilium perspective" (PMID:42790320) (Pharmacol Rev 2026, full
   text cached). Places GPR157 in the ciliary GPCR repertoire: "The cilium is also devoid of ER,
   yet its membrane contains several GPCRs that canonically couple to Gαq, including GPR157 and
   GPR54/KISS1R." The same passage raises a mechanistic problem this review takes seriously:
@@ -80,7 +79,7 @@ protein.
   (INPP5E keeps it so) and contains no ER, so a PLC/IP3/store-release cascade is hard to run
   there. GPR157's PLC-IP3 evidence came from overexpression on the bulk plasma membrane of
   U-2 OS cells, not from a cilium.
-- [PMID:42990850 "Plasma-membrane proteins in human skeletal muscle for targeted drug delivery"]
+- "Plasma-membrane proteins in human skeletal muscle for targeted drug delivery" (PMID:42990850)
   (Mol Ther Nucleic Acids 2026, full text cached). Mining of the Human Protein Atlas, GTEx and
   CellxGene for skeletal-muscle-enriched surface proteins puts GPR157 among the 76
   high-confidence candidates: "Ligand-gated and G protein-coupled receptors featured prominently

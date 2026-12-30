@@ -5,19 +5,19 @@ UniProt Q14654; HGNC:6257. Pore-forming subunit of the ATP-sensitive K+ (KATP) c
 ## Core biology
 
 - Kir6.2 forms the K+ pore; four Kir6.2 + four SUR subunits make the KATP channel
-  [PMID:7502040 "these pancreatic beta cell potassium channels are a complex composed of at least two subunits--BIR, a member of the inward rectifier potassium channel family, and SUR"].
+  [source: PMID:7502040 "these pancreatic beta cell potassium channels are a complex composed of at least two subunits--BIR, a member of the inward rectifier potassium channel family, and SUR"].
 - Human SUR1/Kir6.2 cryo-EM structure with ATP in the Kir6.2 inhibitory site
-  [PMID:29286281 "human pancreatic KATP channel, containing the ABC transporter SUR1 and the inward-rectifier K+ channel Kir6.2"].
+  [source: PMID:29286281 "human pancreatic KATP channel, containing the ABC transporter SUR1 and the inward-rectifier K+ channel Kir6.2"].
 - ATP binding residues R50, K185, R201 in Kir6.2 mediate ATP closure
-  [PMID:12860923 "mutation of three positively charged residues, R50, K185 and R201, impairs the ability of ATP to close the channel"].
-- Beta-cell coupling: [PMID:8923010 "Closure of ATP-sensitive potassium channels in pancreatic islet beta-cells initiates a cascade of events that leads to insulin secretion."]
+  [source: PMID:12860923 "mutation of three positively charged residues, R50, K185 and R201, impairs the ability of ATP to close the channel"].
+- Beta-cell coupling: [source: PMID:8923010 "Closure of ATP-sensitive potassium channels in pancreatic islet beta-cells initiates a cascade of events that leads to insulin secretion."]
 - Physiological current is K+ efflux (falcon deep research, citing Tinker 2018): "In a pancreatic β-cell, an open channel permits K⁺ efflux down the prevailing electrochemical gradient, holding the plasma membrane relatively hyperpolarized."
 
 ## Disease
 
-- Loss of function: congenital hyperinsulinism (HHF2) [PMID:8923010 "Kir6.2 is necessary, although not sufficient, for normal regulation of insulin release"].
+- Loss of function: congenital hyperinsulinism (HHF2) [source: PMID:8923010 "Kir6.2 is necessary, although not sufficient, for normal regulation of insulin release"].
 - Gain of function (reduced ATP block): neonatal diabetes / DEND
-  [PMID:15583126 "All mutations increased resting whole-cell K(ATP) currents by reducing channel inhibition by ATP"].
+  [source: PMID:15583126 "All mutations increased resting whole-cell K(ATP) currents by reducing channel inhibition by ATP"].
 
 ## Annotation decisions (summary)
 

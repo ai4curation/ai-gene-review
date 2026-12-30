@@ -2,12 +2,12 @@
 
 ## Identity
 Human GNAT2, UniProt P19087, 354 aa, G-alpha i/o/t/z subfamily (PANTHER PTHR10218:SF68).
-Expressed in all three human cone classes [PMID:2534964 "demonstrate the presence of the Tc alpha peptide in all types of cones"].
+Expressed in all three human cone classes [source: PMID:2534964 "demonstrate the presence of the Tc alpha peptide in all types of cones"].
 
 ## Function
-- Cone transducin alpha: couples cone opsins to PDE6 [PMID:12077706 "a heterotrimeric G-protein that couples to the cone visual pigments"]; activation mechanism described there (GDP/GTP exchange, release from beta-gamma, PDE activation). Biochemistry mostly from bovine rod Gt; cone-specific mechanism inferred by homology (82% identity).
-- Human truncating alleles cause achromatopsia (ACHM4) [PMID:12077706 "We therefore argue that the mutations represent functional null alleles of GNAT2"].
-- Mouse Gnat2 cpfl3 missense: loss of cone ERG [PMID:17065522 "The Gnat2(cpfl3) mutation leads to cone dysfunction"].
+- Cone transducin alpha: couples cone opsins to PDE6 [source: PMID:12077706 "a heterotrimeric G-protein that couples to the cone visual pigments"]; activation mechanism described there (GDP/GTP exchange, release from beta-gamma, PDE activation). Biochemistry mostly from bovine rod Gt; cone-specific mechanism inferred by homology (82% identity).
+- Human truncating alleles cause achromatopsia (ACHM4) [source: PMID:12077706 "We therefore argue that the mutations represent functional null alleles of GNAT2"].
+- Mouse Gnat2 cpfl3 missense: loss of cone ERG [source: PMID:17065522 "The Gnat2(cpfl3) mutation leads to cone dysfunction"].
 - Rat: endogenous cone Talpha translocates out of the outer segment only under bright light (7000 lux) [PMID:17591908].
 
 ## Doubtful rows

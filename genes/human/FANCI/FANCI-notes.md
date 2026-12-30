@@ -20,38 +20,38 @@ switch turning the pathway on. Disease: Fanconi anemia complementation group I
 ## Provenance
 
 - Identity / paralog / monoubiquitination at K523 / FANCD2 interaction:
-  [PMID:17460694 "A FANCD2 protein sequence-based homology search facilitated the discovery of FANCI, a second monoubiquitinated component of the FA pathway. Biallelic mutations in the gene coding for this protein were found in cells from four FA patients, including an FA-I reference cell line."]
+  [source: PMID:17460694 "A FANCD2 protein sequence-based homology search facilitated the discovery of FANCI, a second monoubiquitinated component of the FA pathway. Biallelic mutations in the gene coding for this protein were found in cells from four FA patients, including an FA-I reference cell line."]
 
 - ID2 complex required for ICL repair; monoubiquitination essential:
-  [PMID:32269332 "The ID complex, involving the proteins FANCI and FANCD2, is required for the repair of DNA interstrand crosslinks (ICL) and related lesions"]
-  [PMID:32269332 "Monoubiquitination of ID is essential for ICL repair by excision, translesion synthesis and homologous recombination"]
+  [source: PMID:32269332 "The ID complex, involving the proteins FANCI and FANCD2, is required for the repair of DNA interstrand crosslinks (ICL) and related lesions"]
+  [source: PMID:32269332 "Monoubiquitination of ID is essential for ICL repair by excision, translesion synthesis and homologous recombination"]
 
 - DNA clamp / encircles DNA:
-  [PMID:32269332 "we report a cryo-electron microscopy structure of the monoubiquitinated human ID complex bound to DNA, and reveal that it forms a closed ring that encircles the DNA"]
-  [PMID:32269332 "the monoubiquitinated ID complex loses its preference for ICL and related branched DNA structures, and becomes a sliding DNA clamp that can coordinate the subsequent repair reactions"]
+  [source: PMID:32269332 "we report a cryo-electron microscopy structure of the monoubiquitinated human ID complex bound to DNA, and reveal that it forms a closed ring that encircles the DNA"]
+  [source: PMID:32269332 "the monoubiquitinated ID complex loses its preference for ICL and related branched DNA structures, and becomes a sliding DNA clamp that can coordinate the subsequent repair reactions"]
 
 - DNA binding, preference for branched DNA:
-  [PMID:32269332 "FANCI and FANCD2 are paralogs that bind to DNA with preference for branched structures including Holliday junction, overhang and replication fork DNA"]
+  [source: PMID:32269332 "FANCI and FANCD2 are paralogs that bind to DNA with preference for branched structures including Holliday junction, overhang and replication fork DNA"]
 
 - FANCI required for replication-coupled ICL repair in S phase:
-  [PMID:19965384 "Using a cell-free system, we showed that FANCI-FANCD2 is required for replication-coupled ICL repair in S phase."]
-  [PMID:19965384 "A central event in the activation of the Fanconi anemia pathway is the mono-ubiquitylation of the FANCI-FANCD2 complex"]
+  [source: PMID:19965384 "Using a cell-free system, we showed that FANCI-FANCD2 is required for replication-coupled ICL repair in S phase."]
+  [source: PMID:19965384 "A central event in the activation of the Fanconi anemia pathway is the mono-ubiquitylation of the FANCI-FANCD2 complex"]
 
 - FANCI phosphorylation = molecular switch that promotes FANCD2 monoubiquitination:
-  [PMID:18931676 "FANCI carrying phosphomimic mutations on the same six residues induces constitutive monoubiquitination and focus formation of FANCI and FANCD2, and protects against cell killing and chromosome breakage by DNA interstrand cross-linking agents. We propose that the multiple phosphorylation of FANCI serves as a molecular switch in activation of the Fanconi anemia pathway."]
-  [PMID:18931676 "FANCI phosphorylation exerts an evolutionarily conserved function in inducing FANCD2 monoubiqutination in human cells as well."]
+  [source: PMID:18931676 "FANCI carrying phosphomimic mutations on the same six residues induces constitutive monoubiquitination and focus formation of FANCI and FANCD2, and protects against cell killing and chromosome breakage by DNA interstrand cross-linking agents. We propose that the multiple phosphorylation of FANCI serves as a molecular switch in activation of the Fanconi anemia pathway."]
+  [source: PMID:18931676 "FANCI phosphorylation exerts an evolutionarily conserved function in inducing FANCD2 monoubiqutination in human cells as well."]
 
 - FANCD2 monoubiquitination targets ID to chromatin:
-  [PMID:18931676 "In turn, FancD2 and FancI are both targeted to chromatin and form colocalizing foci together with the HR proteins BRCA1 and Rad51"]
+  [source: PMID:18931676 "In turn, FancD2 and FancI are both targeted to chromatin and form colocalizing foci together with the HR proteins BRCA1 and Rad51"]
 
 - FAN1 interaction (FAN1 recruited by monoubiquitinated FANCD2; FANCI co-purifies):
-  [PMID:20603015 "a highly conserved protein, KIAA1018/MTMR15/FAN1, that interacts with, and is recruited to sites of DNA damage by, the monoubiquitinated form of FANCD2"]
+  [source: PMID:20603015 "a highly conserved protein, KIAA1018/MTMR15/FAN1, that interacts with, and is recruited to sites of DNA damage by, the monoubiquitinated form of FANCD2"]
 
 - POLN interaction / role in crosslink repair and HR:
-  [PMID:19995904 "we obtained evidence for physical and functional interaction of POLN with factors belonging to the Fanconi anemia pathway, a master regulator of cross-link repair"]
+  [source: PMID:19995904 "we obtained evidence for physical and functional interaction of POLN with factors belonging to the Fanconi anemia pathway, a master regulator of cross-link repair"]
 
 - CTDP1 interaction / regulation of FANCI:
-  [PMID:31240132 "CTDP1 was found to regulate multiple aspects of FANCI activity, including chromatin localization, interaction with γ-H2AX, and SQ motif phosphorylations."]
+  [source: PMID:31240132 "CTDP1 was found to regulate multiple aspects of FANCI activity, including chromatin localization, interaction with γ-H2AX, and SQ motif phosphorylations."]
 
 ## Localization caveats
 
@@ -62,7 +62,7 @@ switch turning the pathway on. Disease: Fanconi anemia complementation group I
   mass-spec survey. FANCI has NO transmembrane region (UniProt) and is a soluble
   nuclear protein. The paper itself notes ~60% of identified proteins are NOT
   plausible membrane proteins and are "transiently associated with membranes"
-  [PMID:19946888 "approximately 40% of the identified proteins were predicted as plausible membrane proteins. The remaining species were largely involved in cellular processes and molecular functions that could be predicted to be transiently associated with membranes."]
+  [source: PMID:19946888 "approximately 40% of the identified proteins were predicted as plausible membrane proteins. The remaining species were largely involved in cellular processes and molecular functions that could be predicted to be transiently associated with membranes."]
   -> co-purification artifact; REMOVE.
 
 ## MF gap

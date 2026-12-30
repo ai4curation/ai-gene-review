@@ -9,15 +9,15 @@ credentials in this environment); this is the hand-written substitute, provenanc
 
 HAPLN3 has the complete family architecture — signal peptide 1-17, Ig V-set domain
 48-164, link modules 166-261 and 266-358
-[file:human/HAPLN3/HAPLN3-uniprot.txt "DOMAIN          166..261"] — and nothing beyond
+[source: file:human/HAPLN3/HAPLN3-uniprot.txt "DOMAIN 166..261"] — and nothing beyond
 that has been measured. UniProt's function statement is a hedged author statement from
 the family paper
-[file:human/HAPLN3/HAPLN3-uniprot.txt "FUNCTION: May function in hyaluronic acid binding."].
+[source: file:human/HAPLN3/HAPLN3-uniprot.txt "FUNCTION: May function in hyaluronic acid binding."].
 It is the widely expressed member of the family
-[PMID:12663660 "Two of the four link protein genes (HAPLN2 and HAPLN4) were restricted in expression to the brain/central nervous system, while one of the four genes (HAPLN3) was widely expressed."],
+[source: PMID:12663660 "Two of the four link protein genes (HAPLN2 and HAPLN4) were restricted in expression to the brain/central nervous system, while one of the four genes (HAPLN3) was widely expressed."],
 with highest levels in spleen and placenta, and its product has been recovered from the
 aqueous phase of human colostrum
-[PMID:16502470 "We have investigated the low abundance proteins in the aqueous phase of human colostrum, after depletion of the major proteins secretory IgA, lactoferrin, alpha-lactalbumin and HSA by immunoabsorption, using 2-D LC and gel-based proteomic methods."].
+[source: PMID:16502470 "We have investigated the low abundance proteins in the aqueous phase of human colostrum, after depletion of the major proteins secretory IgA, lactoferrin, alpha-lactalbumin and HSA by immunoabsorption, using 2-D LC and gel-based proteomic methods."].
 
 No hyalectan partner has been identified, and no loss-of-function phenotype is recorded.
 Every GO row on the gene is either an InterPro domain mapping or a propagation from a
@@ -29,7 +29,7 @@ experiments that would close it.
 UniProt records no carbohydrate attachment feature of any kind on Q96S86, and in
 particular no `O-linked (Xyl...)` serine. The absence is informative, because UniProt
 records such sites with experimental evidence where they exist
-[file:human/ACAN/ACAN-uniprot.txt "/note=\"O-linked (Xyl...) (chondroitin sulfate) serine\""].
+[source: file:human/ACAN/ACAN-uniprot.txt "/note= ... O-linked (Xyl...) (chondroitin sulfate) serine"].
 So the `GO:0140150` gel-phase rows, which assert membership of a hydrogel defined as
 composed of proteoglycans, cannot stand.
 

@@ -1,12 +1,12 @@
 # C6 notes
 
 C6 is the first component recruited after C5 cleavage. It traps the short-lived C5b
-fragment as the stable C5b6 complex [PMID:32569291 "Upon formation of C5b, C6 rapidly binds metastable C5b to form a stable C5b6 complex [6]."],
+fragment as the stable C5b6 complex [source: PMID:32569291 "Upon formation of C5b, C6 rapidly binds metastable C5b to form a stable C5b6 complex [6]."],
 and in the assembled pore its MACPF domain turns inwards and makes the binding site for
-C7, which sets the direction of assembly [PMID:26841837 "Our structure shows that the C6 CDC/MACPF juts towards the interior of the barrel (Figs 1,4) where it forms the binding site for C7 and determines the directionality for assembly."].
-Its own hairpins reach only the outer leaflet [PMID:30552328 "Whereas C6 and C7 associate with the outer leaflet and reduce the energy for membrane bending, C8 and C9 traverse the bilayer increasing membrane rigidity."],
+C7, which sets the direction of assembly [source: PMID:26841837 "Our structure shows that the C6 CDC/MACPF juts towards the interior of the barrel (Figs 1,4) where it forms the binding site for C7 and determines the directionality for assembly."].
+Its own hairpins reach only the outer leaflet [source: PMID:30552328 "Whereas C6 and C7 associate with the outer leaflet and reduce the energy for membrane bending, C8 and C9 traverse the bilayer increasing membrane rigidity."],
 so C6 is an assembly and membrane-bending subunit rather than a membrane-spanning one.
-The C5b-binding region was mapped in the cDNA paper [PMID:2808363 "Complement C6 is one of five plasma proteins that are incorporated into the lytic terminal complement complex on lipid membranes (C5b-9m) upon activation of the complement cascade."].
+The C5b-binding region was mapped in the cDNA paper [source: PMID:2808363 "Complement C6 is one of five plasma proteins that are incorporated into the lytic terminal complement complex on lipid membranes (C5b-9m) upon activation of the complement cascade."].
 
 ## Sources used
 

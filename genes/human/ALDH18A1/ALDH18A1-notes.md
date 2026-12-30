@@ -16,20 +16,16 @@ ornithine biosynthesis from L-glutamate:
   L-glutamate 5-semialdehyde (which cyclizes non-enzymatically to P5C). EC 1.2.1.41
   (Rhea:19541). GO:0004350.
 
-[file:human/ALDH18A1/ALDH18A1-uniprot.txt REGION 1..361 "Glutamate 5-kinase"; REGION
-362..795 "Gamma-glutamyl phosphate reductase"; EC=2.7.2.11 and EC=1.2.1.41 both
-ECO:0000269|PubMed:26297558].
+[source: file:human/ALDH18A1/ALDH18A1-uniprot.txt "Glutamate 5-kinase"] (REGION 1..361) [source: file:human/ALDH18A1/ALDH18A1-uniprot.txt "Gamma-glutamyl phosphate reductase"] (REGION 362..795) (EC=2.7.2.11 and EC=1.2.1.41 both ECO:0000269|PubMed:26297558).
 
 FUNCTION (UniProt): "Bifunctional enzyme that converts glutamate to glutamate 5-
 semialdehyde, an intermediate in the biosynthesis of proline, ornithine and arginine"
-[file:human/ALDH18A1/ALDH18A1-uniprot.txt, "an intermediate in the biosynthesis of
-proline, ornithine"].
+[source: file:human/ALDH18A1/ALDH18A1-uniprot.txt "an intermediate in the biosynthesis of proline, ornithine"].
 
 P5C sits at a metabolic branch point: it can be reduced to proline (by PYCR1/2/L) or
 transaminated to ornithine (by OAT), and ornithine feeds the urea cycle
 (citrulline/arginine). Hence the enzyme is upstream of proline, ornithine, arginine and
-(indirectly) citrulline. [PMID:11092761 "critical step in the biosynthesis of proline,
-ornithine and arginine"].
+(indirectly) citrulline. [source: PMID:11092761 "critical step in the biosynthesis of proline, ornithine and arginine"].
 
 ## Isoforms
 
@@ -38,17 +34,13 @@ Two isoforms by alternative splicing (2-aa insert at the GK active site):
   feedback inhibition; makes proline from glutamate.
 - **Short** (P54886-2; VSP_005215, Δ239-240): high in gut, participates in arginine
   biosynthesis; inhibited by L-ornithine (Ki ~0.25 mM).
-[PMID:11092761 "P5CS undergoes alternative splicing to generate two isoforms";
-"The short isoform has high activity in the gut, where it participates in"; UniProt
-ACTIVITY REGULATION CC].
+[source: PMID:11092761 "P5CS undergoes alternative splicing to generate two isoforms"] [source: PMID:11092761 "The short isoform has high activity in the gut, where it participates in"] (UniProt ACTIVITY REGULATION CC).
 
 ## Localization
 
 Mitochondrion; specifically mitochondrial matrix (direct IDA). Forms rod/ring-like
 (and stress-responsive filament) structures inside mitochondria.
-[PMID:32770108 "P5CS localizes in mitochondria in rod- and ring-like patterns but
-diffuses inside the"; UniProt SUBCELLULAR LOCATION "Mitochondrion matrix"
-ECO:0000269|PubMed:32770108].
+[source: PMID:32770108 "P5CS localizes in mitochondria in rod- and ring-like patterns but diffuses inside the"] [PMID:32770108, UniProt SUBCELLULAR LOCATION; not found word for word in our copy: Mitochondrion matrix] (ECO:0000269|PubMed:32770108).
 The Reactome "mitochondrial inner membrane" placements are historical (P5CS "associated
 with the inner mitochondrial membrane", R-HSA-508040) or arise from ALDH18A1 being a
 LONP1 protease substrate (R-HSA-9837978 / R-HSA-9838004, "LONP1 binds/degrades
@@ -74,8 +66,7 @@ functional interpretation -> non-core.
   Real observation but not an established function -> non-core.
 - **Mitochondrial respiration / stress sensing** (PMID:32770108): P5CS knockout impairs
   organization of mitochondrial respiratory complexes and lipid/purine metabolism; P5CS
-  redistributes under starvation/oxidative stress. [PMID:32770108 "P5CS is required for
-  mitochondrial respiratory complex organization"]. Underlies the Ensembl-transferred
+  redistributes under starvation/oxidative stress. [source: PMID:32770108 "P5CS is required for mitochondrial respiratory complex organization"]. Underlies the Ensembl-transferred
   "response to temperature stimulus" IEA (from rat ortholog); non-core / weak.
 - **ATP-demand-driven filament formation** (PMID:39506109, Nature 2024): not in GOA/seed;
   noted for context only.
@@ -90,8 +81,7 @@ functional interpretation -> non-core.
   PMID:26297558].
 - Spastic paraplegia 9B, autosomal recessive / SPG9B (MIM:616586) [PMID:26026163].
 Metabolic hallmark of P5CS deficiency: hyperammonemia with hypoornithinemia,
-hypocitrullinemia, hypoargininemia and hypoprolinemia [PMID:11092761 "Their metabolic
-phenotype includes hyperammonemia, hypoornithinemia,"].
+hypocitrullinemia, hypoargininemia and hypoprolinemia [source: PMID:11092761 "Their metabolic phenotype includes hyperammonemia, hypoornithinemia,"].
 
 ## Annotation review reasoning
 

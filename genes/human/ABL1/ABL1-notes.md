@@ -27,48 +27,48 @@ on papers retrieved from PubMed, cached with `just fetch-pmid`, and read.
 
 - Abl is one of four cytoplasmic tyrosine kinase families with clear
   choanoflagellate orthologs
-  [PMID:18621719 "the only clearly identifiable specific homologs were of the Src subgroup kinases (Src, Csk, Abl, and Tec)."].
+  [source: PMID:18621719 "the only clearly identifiable specific homologs were of the Src subgroup kinases (Src, Csk, Abl, and Tec)."].
 - The cytoplasmic tyrosine kinase repertoire was already in place before
   filastereans split from choanoflagellates and animals
-  [PMID:22550341 "we demonstrate that the basic repertoire of metazoan cytoplasmic tyrosine kinases was established before the divergence of filastereans from the Metazoa and Choanoflagellata clades."].
+  [source: PMID:22550341 "we demonstrate that the basic repertoire of metazoan cytoplasmic tyrosine kinases was established before the divergence of filastereans from the Metazoa and Choanoflagellata clades."].
 - Abl itself is found in choanoflagellates, filastereans and ichthyosporeans, but
   these unicellular Abls lack the long C-terminal region
-  [PMID:26090675 "Abl genes have been identified in the unicellular choanoflagellate M. brevicollis [7–9], as well as in the filastereans C. owczarzaki and M. vibrans [10] and three ichthyosporean species [11]. In each of these premetazoan Abl kinases, the SH3-SH2-kinase domain architecture is preserved, but the large C-terminal portion is absent."].
+  [source: PMID:26090675 "Abl genes have been identified in the unicellular choanoflagellate M. brevicollis [7–9], as well as in the filastereans C. owczarzaki and M. vibrans [10] and three ichthyosporean species [11]. In each of these premetazoan Abl kinases, the SH3-SH2-kinase domain architecture is preserved, but the large C-terminal portion is absent."].
   *M. brevicollis* has two Abl paralogs, MbAbl1 and MbAbl2
-  [PMID:26090675 "The genome of M. brevicollis encodes two putative Abl family kinases (MbAbl1 and MbAbl2), both of which contain the conserved SH3-SH2-kinase domain structure [7]."].
+  [source: PMID:26090675 "The genome of M. brevicollis encodes two putative Abl family kinases (MbAbl1 and MbAbl2), both of which contain the conserved SH3-SH2-kinase domain structure [7]."].
 - Background: the choanoflagellate genome has the full phosphotyrosine signalling
   toolkit (kinase, PTP and SH2 domains)
-  [PMID:18273011 "These findings support a model in which the full set of pTyr signalling machinery evolved before the separation of the choanoflagellate and metazoan lineages."].
+  [source: PMID:18273011 "These findings support a model in which the full set of pTyr signalling machinery evolved before the separation of the choanoflagellate and metazoan lineages."].
 
 ### What MbAbl2 does (in vitro and in mammalian cells)
 
 - Active tyrosine kinase with the Abl substrate preference
-  [PMID:26090675 "MbAbl2 exhibited highest activity toward the Abl substrate, lower activity toward the Src and IR peptides, and was inactive against the EGFR and PKA substrates (Fig 2D). Thus, the substrate preference of the Abl catalytic domain appears to have been established early in the evolution of this family."].
+  [source: PMID:26090675 "MbAbl2 exhibited highest activity toward the Abl substrate, lower activity toward the Src and IR peptides, and was inactive against the EGFR and PKA substrates (Fig 2D). Thus, the substrate preference of the Abl catalytic domain appears to have been established early in the evolution of this family."].
 - Activation-loop autophosphorylation is conserved
-  [PMID:26090675 "These results suggest that autophosphorylation evolved early as a mechanism for Abl kinase regulation."].
+  [source: PMID:26090675 "These results suggest that autophosphorylation evolved early as a mechanism for Abl kinase regulation."].
 - No N-terminal myristoyl/cap autoinhibition, and constitutively active
-  [PMID:26090675 "MbAbl2 lacks the N-terminal myristoylation and cap sequences that are critical regulators of mammalian Abl kinase activity, and we show that MbAbl2 is constitutively active."].
+  [source: PMID:26090675 "MbAbl2 lacks the N-terminal myristoylation and cap sequences that are critical regulators of mammalian Abl kinase activity, and we show that MbAbl2 is constitutively active."].
   In mouse NIH3T3 cells it phosphorylates many proteins and transforms cells more
   potently than c-Abl; it is poorly inhibited by imatinib, which binds the
   inactive conformation
-  [PMID:26090675 "Our data indicate that the conformation of M. brevicollis MbAbl2 resembles that of activated forms of mammalian Abl."].
+  [source: PMID:26090675 "Our data indicate that the conformation of M. brevicollis MbAbl2 resembles that of activated forms of mammalian Abl."].
 - No F-actin binding domain
-  [PMID:26090675 "The C-terminal portion of MbAbl2 kinase is much smaller than that of metazoan Abl kinases, and the F-actin binding domain is missing (Fig 1A)."].
+  [source: PMID:26090675 "The C-terminal portion of MbAbl2 kinase is much smaller than that of metazoan Abl kinases, and the F-actin binding domain is missing (Fig 1A)."].
   The authors conclude that the F-actin- and DNA-binding C-terminus is an animal
   addition
-  [PMID:26090675 "Another elaboration during metazoan evolution was the extended C-terminus, containing binding motifs for F-actin and for DNA. Thus, it is clear that additional functionality was appended to Abl kinase as part of the transition to multicellularity."].
+  [source: PMID:26090675 "Another elaboration during metazoan evolution was the extended C-terminus, containing binding motifs for F-actin and for DNA. Thus, it is clear that additional functionality was appended to Abl kinase as part of the transition to multicellularity."].
 - Caveats stated by the authors:
   - The second paralog, MbAbl1, has a possible N-terminal myristoylation glycine and
     has not been tested
-    [PMID:26090675 "This kinase is predicted to contain an N-terminal Gly residue that could potentially be myristoylated."].
+    [source: PMID:26090675 "This kinase is predicted to contain an N-terminal Gly residue that could potentially be myristoylated."].
   - The cellular role of Abl in unicellular holozoans is unknown
-    [PMID:26090675 "The normal cellular functions of Abl kinases in premetazoan lineages, however, remain enigmatic."].
+    [source: PMID:26090675 "The normal cellular functions of Abl kinases in premetazoan lineages, however, remain enigmatic."].
   - Substrates of MbAbl2 in *M. brevicollis* were not identified. The transformation
     and phospho-blot data are from mouse cells, so they say nothing about native
     substrates.
 - *Capsaspora* phosphoproteomics shows that tyrosine kinases are among the proteins
   whose phosphorylation changes across life stages
-  [PMID:27746046 "they affect key genes involved in animal multicellularity, such as transcription factors and tyrosine kinases."].
+  [source: PMID:27746046 "they affect key genes involved in animal multicellularity, such as transcription factors and tyrosine kinases."].
   Only the abstract was read, and it does not name Abl.
 
 ### Core functions of the existing review: ancestral or animal-specific
@@ -133,15 +133,10 @@ KEEP_AS_NON_CORE; NAS PMID:24522549 (ParkinsonsUK-UCL), previously ACCEPT. The t
 actions were inconsistent. No sub-compartment rows.
 
 Checked:
-- UniProt location is By similarity [file:human/ABL1/ABL1-uniprot.txt "Localizes to
-  mitochondria in response to oxidative stress (By similarity)."]; the FUNCTION text
+- UniProt location is By similarity [source: file:human/ABL1/ABL1-uniprot.txt "Localizes to mitochondria in response to oxidative stress (By similarity)."]; the FUNCTION text
   reads "ABL1 targets to mitochondria in response to oxidative stress and thereby
   mediates mitochondrial dysfunction and cell death."
-- The primary papers (fetched, abstract-only): [PMID:11350980 "The present study
-  demonstrates that reactive oxygen species (ROS) induce targeting of c-Abl to
-  mitochondria."] and [PMID:11509666 "induction of ER stress with calcium ionophore
-  A23187, brefeldin A, or tunicamycin is associated with translocation of
-  ER-associated c-Abl to mitochondria"].
+- The primary papers (fetched, abstract-only): [source: PMID:11350980 "The present study demonstrates that reactive oxygen species (ROS) induce targeting of c-Abl to mitochondria."] and [source: PMID:11509666 "induction of ER stress with calcium ionophore A23187, brefeldin A, or tunicamycin is associated with translocation of ER-associated c-Abl to mitochondria"].
 - PMID:24522549 is an abstract-only review that lists c-Abl among PINK1-associated
   proteins in mitochondrial networks; the old supporting_text was the title only and
   was replaced with abstract text.

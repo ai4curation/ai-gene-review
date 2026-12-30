@@ -14,7 +14,7 @@ Epiphycan is a secreted extracellular matrix proteoglycan that functions primari
 3. **Modulate growth factor signaling** - binds and sequesters TGF-β and BMPs [deep-research-perplexity lines 154-157]
 
 ## Molecular Function
-- **Glycosaminoglycan binding**: Carries dermatan sulfate GAG chains that mediate interactions [PMID:8975717 "small dermatan sulfate proteoglycan"]
+- **Glycosaminoglycan binding**: Carries dermatan sulfate GAG chains that mediate interactions "small dermatan sulfate proteoglycan" (PMID:8975717)
 - **Collagen binding**: Direct binding to collagen fibrils via LRR domains regulates fibril assembly [deep-research-perplexity lines 214-219]
 - **Growth factor binding**: Binds TGF-β isoforms and BMPs, modulating their bioavailability [deep-research-perplexity lines 154-157]
 

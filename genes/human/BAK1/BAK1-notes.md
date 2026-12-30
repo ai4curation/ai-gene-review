@@ -11,10 +11,7 @@ Key curation decisions:
 - Centered the review on BAK as a constitutively mitochondrial outer-membrane
   BCL2-family effector that changes conformation, self-associates, builds BAK
   oligomers, permeabilizes the outer membrane, and releases cytochrome c after
-  BID or other BH3-only inputs [PMID:10950869, "Activated tBID results in an
-  allosteric activation of BAK, inducing its intramembranous oligomerization
-  into a proposed pore for cytochrome c efflux"; PMID:22006182, "active
-  Bax/Bak, but not any other Bcl-2 family protein, displays holin behavior"].
+  BID or other BH3-only inputs [source: PMID:10950869 "Activated tBID results in an allosteric activation of BAK, inducing its intramembranous oligomerization into a proposed pore for cytochrome c efflux"] [source: PMID:22006182 "active Bax/Bak, but not any other Bcl-2 family protein, displays holin behavior"].
 - Accepted `GO:0015267 channel activity`, `GO:0015288 porin activity`,
   `GO:0005741 mitochondrial outer membrane`, `GO:0097193 intrinsic apoptotic
   signaling pathway`, `GO:0001836 release of cytochrome c from mitochondria`,
@@ -29,14 +26,10 @@ Key curation decisions:
 - Treated BAK self-association as a core pore-assembly function. The accepted
   `GO:0042802 identical protein binding`, `GO:0042803 protein homodimerization
   activity`, and BAK-complex rows reflect BH3/groove dimerization and higher
-  oligomers rather than generic complex assembly [PMID:23782464, "BAK and BAX
-  orchestrate outer mitochondrial membrane permeabilization (MOMP) during
-  apoptosis by forming pores in the membrane"].
+  oligomers rather than generic complex assembly [source: PMID:23782464 "BAK and BAX orchestrate outer mitochondrial membrane permeabilization (MOMP) during apoptosis by forming pores in the membrane"].
 - Accepted the BCL2-family complex role because BAK is restrained by direct
   MCL1/BCL-XL sequestration in viable cells until BH3-only proteins displace it
-  [PMID:15901672, "Here we show that Bak is subject to a distinctive mode of
-  regulation involving its direct sequestration by two of its prosurvival
-  relatives"].
+  [source: PMID:15901672 "Here we show that Bak is subject to a distinctive mode of regulation involving its direct sequestration by two of its prosurvival relatives"].
 - Tightened broad `GO:0006915 apoptotic process`, `GO:0043065 positive
   regulation of apoptotic process`, `GO:0046902 regulation of mitochondrial
   membrane permeability`, `GO:0097190 apoptotic signaling pathway`, and ARBA
@@ -68,5 +61,5 @@ Key curation decisions:
 ## 2026-11-04 ORGANELLES ER batch 1 (endoplasmic reticulum rows)
 
 - Rows: one GO:0005783 row, IEA GO_REF:0000107 (Ensembl projection from mouse Bak O08734), located_in. No ER sub-compartment row before this batch.
-- Source check (QuickGO): mouse Bak O08734 carries GO:0005783 IDA PMID:12847083 (MGI). Full text cached. Endogenous Bak in the ER-enriched fraction [PMID:12847083 "both Bax and Bak were found in the ER/microsome fraction"], calnexin probed [PMID:12847083 "Antibodies against Bax, Bak, calnexin, and Cox IV were used for immunoblotting"], fraction free of mitochondria [PMID:12847083 "However, the S-100 and LM fractions were not contaminated by mitochondria, as indicated by the absence of the mitochondrial inner membrane protein COX IV or mitochondrial outer membrane Tom40"]. ER-targeted Bak depletes ER Ca2+ [PMID:12847083 "ER-targeted, but not mitochondria-targeted, Bak leads to progressive depletion of ER Ca2+"].
+- Source check (QuickGO): mouse Bak O08734 carries GO:0005783 IDA PMID:12847083 (MGI). Full text cached. Endogenous Bak in the ER-enriched fraction [source: PMID:12847083 "both Bax and Bak were found in the ER/microsome fraction"], calnexin probed [source: PMID:12847083 "Antibodies against Bax, Bak, calnexin, and Cox IV were used for immunoblotting"], fraction free of mitochondria [source: PMID:12847083 "However, the S-100 and LM fractions were not contaminated by mitochondria, as indicated by the absence of the mitochondrial inner membrane protein COX IV or mitochondrial outer membrane Tom40"]. ER-targeted Bak depletes ER Ca2+ [source: PMID:12847083 "ER-targeted, but not mitochondria-targeted, Bak leads to progressive depletion of ER Ca2+"].
 - Outcome: GO:0005783 row kept KEEP_AS_NON_CORE, reason extended. NEW IC GO:0005789 ER membrane added (tail-anchor TM 188-205 + endogenous light-membrane fraction + ER-face Ca2+ function; paralogs BAX and BCL2 carry GO:0005789 by IDA). MAM not asserted. core_functions unchanged.

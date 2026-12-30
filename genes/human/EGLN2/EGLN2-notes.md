@@ -18,13 +18,13 @@ of HIF-1alpha and HIF-2alpha, creating the hydroxyproline that the von
 Hippel-Lindau ubiquitin ligase complex recognises.
 
 - The family and its catalytic site
-  [PMID:11595184 "In mammalian cells, we show that the HIF-prolyl hydroxylases are represented by a series of isoforms bearing a conserved 2-histidine-1-carboxylate iron coordination motif at the catalytic site."].
+  [source: PMID:11595184 "In mammalian cells, we show that the HIF-prolyl hydroxylases are represented by a series of isoforms bearing a conserved 2-histidine-1-carboxylate iron coordination motif at the catalytic site."].
 - The oxygen-sensor argument, made on recombinant enzyme
-  [PMID:11595184 "Direct modulation of recombinant enzyme activity by graded hypoxia, iron chelation, and cobaltous ions mirrors the characteristics of HIF induction in vivo, fulfilling requirements for these enzymes being oxygen sensors that regulate HIF."].
+  [source: PMID:11595184 "Direct modulation of recombinant enzyme activity by graded hypoxia, iron chelation, and cobaltous ions mirrors the characteristics of HIF induction in vivo, fulfilling requirements for these enzymes being oxygen sensors that regulate HIF."].
 - Mechanism, on PHD1 specifically
-  [PMID:12039559 "Mutation of the arginine proposed to bind 2-oxoglutarate and of the 2His-1-carboxylate iron(II) binding motif in PHD1 dramatically reduces its activity. The source of the oxygen of the product alcohol is (>95%) dioxygen."].
+  [source: PMID:12039559 "Mutation of the arginine proposed to bind 2-oxoglutarate and of the 2His-1-carboxylate iron(II) binding motif in PHD1 dramatically reduces its activity. The source of the oxygen of the product alcohol is (>95%) dioxygen."].
 - The degradative consequence
-  [PMID:11595184 "Recent studies have defined posttranslational modification by prolyl hydroxylation as a key regulatory event that targets HIF-alpha subunits for proteasomal destruction via the von Hippel-Lindau ubiquitylation complex."].
+  [source: PMID:11595184 "Recent studies have defined posttranslational modification by prolyl hydroxylation as a key regulatory event that targets HIF-alpha subunits for proteasomal destruction via the von Hippel-Lindau ubiquitylation complex."].
 
 ## Why GO:0031545 is kept at full strength, not treated as a parent term
 
@@ -34,10 +34,10 @@ its parent. The parent is not redundant here, because PHD1 has substrates that
 are not HIF-alpha subunits:
 
 - IKKbeta, hydroxylated in its activation loop
-  [PMID:17114296 "Within its activation loop, IKKbeta contains an evolutionarily conserved LxxLAP consensus motif for hydroxylation by prolyl hydroxylases (PHDs)."]
-  [PMID:17114296 "Conversely, overexpression of PHD-1 decreases cytokine-stimulated NFkappaB reporter activity, further suggesting a repressive role for PHD-1 in controlling the activity of NFkappaB."].
+  [source: PMID:17114296 "Within its activation loop, IKKbeta contains an evolutionarily conserved LxxLAP consensus motif for hydroxylation by prolyl hydroxylases (PHDs)."]
+  [source: PMID:17114296 "Conversely, overexpression of PHD-1 decreases cytokine-stimulated NFkappaB reporter activity, further suggesting a repressive role for PHD-1 in controlling the activity of NFkappaB."].
 - Cep192, hydroxylated at Pro1717
-  [PMID:23932902 "We show that PHD1 function is required for centrosome duplication and maturation through modification of the critical centrosome component Cep192. Importantly, PHD1 is also required for primary cilia formation. Cep192 is hydroxylated by PHD1 on proline residue 1717."].
+  [source: PMID:23932902 "We show that PHD1 function is required for centrosome duplication and maturation through modification of the critical centrosome component Cep192. Importantly, PHD1 is also required for primary cilia formation. Cep192 is hydroxylated by PHD1 on proline residue 1717."].
 - UniProt also lists ATF4 among the targets, recognised through a LXXLAP motif.
 
 So the two terms say different things and both are accepted. By the same logic
@@ -51,11 +51,11 @@ separately measured property rather than a vaguer restatement.
 This is one of the better-established facts about the gene and it separates PHD1
 from its paralogs.
 
-- [PMID:12615973 "Three-dimensional 2-photon confocal fluorescence microscopy showed that PHD1 was exclusively present in the nucleus, PHD2 and FIH-1 were mainly located in the cytoplasm and PHD3 was homogeneously distributed in cytoplasm and nucleus."]
+- [source: PMID:12615973 "Three-dimensional 2-photon confocal fluorescence microscopy showed that PHD1 was exclusively present in the nucleus, PHD2 and FIH-1 were mainly located in the cytoplasm and PHD3 was homogeneously distributed in cytoplasm and nucleus."]
 - A mechanism for it
-  [PMID:19339211 "PHD1 possessed at least one nuclear localization signal (NLS), and PHD2 contained a region as essential for nuclear export in their N-terminal region."]
+  [source: PMID:19339211 "PHD1 possessed at least one nuclear localization signal (NLS), and PHD2 contained a region as essential for nuclear export in their N-terminal region."]
 - And on first characterisation
-  [PMID:11850811 "Here we report the identification and initial characterization of EIT-6 (Estrogen Induced Tag-6), a novel nuclear protein and a new member of the evolutionarily conserved SM-20 family of growth regulatory immediate-early genes."]
+  [source: PMID:11850811 "Here we report the identification and initial characterization of EIT-6 (Estrogen Induced Tag-6), a novel nuclear protein and a new member of the evolutionarily conserved SM-20 family of growth regulatory immediate-early genes."]
 
 This leaves the single `GO:0005737` cytoplasm row (IBA) in tension with the
 literature. It is kept as non-core rather than challenged: disputing a PAINT row
@@ -70,7 +70,7 @@ assert from here.
 **`GO:0030520` estrogen receptor signaling pathway (NAS, PMID:11850811).** The
 cited paper is a SAGE screen for estrogen- and tamoxifen-regulated genes, and
 what it establishes is that PHD1 sits *downstream* of the receptor
-[PMID:11850811 "EIT-6 appears to be a direct transcriptional target of the estrogen receptor and constitutive expression of EIT-6 promotes colony growth in human breast cancer cells."].
+[source: PMID:11850811 "EIT-6 appears to be a direct transcriptional target of the estrogen receptor and constitutive expression of EIT-6 promotes colony growth in human breast cancer cells."].
 Being a transcriptional target of a pathway is not participating in it: the gene
 is the thing the pathway acts on, and nothing in the paper shows PHD1 doing any
 of the work of estrogen receptor signalling. The authors' own claim is about
@@ -119,7 +119,7 @@ available here.
 - `GO:0043523` regulation of neuron apoptotic process is kept as non-core.
   PMID:19587290 shows iron chelators protect neurons specifically by inhibiting
   PHD1, independently of HIF and CREB
-  [PMID:19587290 "iron chelation protects, rather unexpectedly, by inhibiting the hypoxia-inducible factor prolyl 4-hydroxylase isoform 1 (PHD1)"],
+  [source: PMID:19587290 "iron chelation protects, rather unexpectedly, by inhibiting the hypoxia-inducible factor prolyl 4-hydroxylase isoform 1 (PHD1)"],
   but the relevant substrates were not identified, so this is a physiological
   consequence rather than a function.
 - `GO:0031418` L-ascorbic acid binding is an InterPro2GO inference with no

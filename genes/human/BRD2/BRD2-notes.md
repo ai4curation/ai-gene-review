@@ -6,12 +6,12 @@ Reviewed 2026-12-23. Status DRAFT. All 42 GOA rows reviewed; rows sharing a term
 ## What the gene is
 
 A BET-family double-bromodomain chromatin reader of acetylated histone H4
-[PMID:20048151 "The BRD2-BD1 recognizes the H4 tail acetylated at Lys-12 (H4K12ac), whereas the side chain of hypoacetylated Lys-8 of H4 binds at the cavity of the dimer interface of BRD2-BD1."],
-[PMID:20709061 "To our surprise, a single K5ac/K12ac peptide interacts with two BRD2-BD2 molecules simultaneously: the K5ac residue binds to one BRD2-BD2 molecule while the K12ac residue binds to another."],
+[source: PMID:20048151 "The BRD2-BD1 recognizes the H4 tail acetylated at Lys-12 (H4K12ac), whereas the side chain of hypoacetylated Lys-8 of H4 binds at the cavity of the dimer interface of BRD2-BD1."],
+[source: PMID:20709061 "To our surprise, a single K5ac/K12ac peptide interacts with two BRD2-BD2 molecules simultaneously: the K5ac residue binds to one BRD2-BD2 molecule while the K12ac residue binds to another."],
 that lets Pol II transcribe through acetylated nucleosomes
-[PMID:18406326 "Both Brd2 and Brd3 allowed RNA polymerase II to transcribe through nucleosomes in a defined transcription system."],
+[source: PMID:18406326 "Both Brd2 and Brd3 allowed RNA polymerase II to transcribe through nucleosomes in a defined transcription system."],
 reads acetylated STAT3 (mouse, PMID:28262505) and compartmentalises active chromatin
-[PMID:35410381 "Here, we show that the bromodomain and extraterminal (BET) family scaffold protein BRD2 promotes spatial mixing and compartmentalization of active chromatin after cohesin loss."].
+[source: PMID:35410381 "Here, we show that the bromodomain and extraterminal (BET) family scaffold protein BRD2 promotes spatial mixing and compartmentalization of active chromatin after cohesin loss."].
 
 ## Sources and limits
 

@@ -27,44 +27,37 @@ checked` for PTHR45816 and found no IRD or IKR loss on the ITPR2 lineage.
   C-terminal six-transmembrane architecture [PMID:8081734].
 - Adkins et al. tested cells expressing predominantly each IP3 receptor subtype
   and showed that IP3-evoked calcium mobilization by type 2 receptors, like
-  types 1 and 3, is calmodulin-sensitive [PMID:10620513, "Using cell types
-  expressing predominantly type-1, -2 or -3 InsP(3) receptors, we show that
-  InsP(3)-evoked Ca(2+) mobilization from each is similarly inhibited by
-  calmodulin"].
+  types 1 and 3, is calmodulin-sensitive [source: PMID:10620513 "Using cell types expressing predominantly type-1, -2 or -3 InsP(3) receptors, we show that InsP(3)-evoked Ca(2+) mobilization from each is similarly inhibited by calmodulin"].
 - The UniProt Q14571 record summarizes the orthology-supported core activity as
   an "Inositol 1,4,5-trisphosphate-gated calcium channel" that transports
   calcium from the endoplasmic reticulum lumen to the cytoplasm and places the
   channel in the ER membrane [file:human/ITPR2/ITPR2-uniprot.txt].
 - Reactome platelet dense-tubular-system events agree with the canonical
   mechanism: IP3 receptors mobilize calcium from ER-like internal stores into
-  the cytoplasm [Reactome:R-HSA-139854, "mobilizes Ca2+ from internal stores in
-  the ER to the cytoplasm"].
+  the cytoplasm [source: Reactome:R-HSA-139854 "mobilizes Ca2+ from internal stores in the ER to the cytoplasm"].
 - Platelet fractionation found type II IP3 receptor in both human platelet
   plasma-membrane and internal-membrane fractions, supporting the existing
   plasma-membrane row as a non-core platelet location and supporting GO checking
   the BHF-UCL sarcoplasmic-reticulum membrane row for re-pointing to a separate
   platelet dense tubular network membrane assertion; the independently supported
   sarcoplasmic-reticulum membrane claim should be retained or re-sourced
-  [PMID:10828023, "The type II receptor exhibited a dual distribution"].
+  [source: PMID:10828023 "The type II receptor exhibited a dual distribution"].
 - Garcia et al. found all three IP3R isoforms in neonatal and adult rat
   ventricular cardiomyocytes and in human heart tissue, supporting the propagated
   sarcoplasmic-reticulum rows as true but secondary muscle-store locations
-  [PMID:28923351, "The three IP3R proteins are expressed throughout the
-  cardiomyocyte sarcoplasmic reticulum"].
+  [source: PMID:28923351 "The three IP3R proteins are expressed throughout the cardiomyocyte sarcoplasmic reticulum"].
 - BANK1 scaffold binding is a peripheral B-cell regulatory interaction
-  [PMID:11782428, "associate with the distinct regions of BANK"]. The Tespa1
+  [source: PMID:11782428 "associate with the distinct regions of BANK"]. The Tespa1
   paper detected all three IP3R family members in a Jurkat pull-down but
   followed the functional mechanism through IP3R1, so it supports removing the
   bare GO:0005515 row rather than keeping a generic protein-binding annotation
-  [PMID:28598420, "we detect all members of the IP3R family of proteins"].
+  [source: PMID:28598420 "we detect all members of the IP3R family of proteins"].
 - Three rows could not be verified from the cached text: the hypoxia row rests
-  on transcript changes [PMID:19120137, "gene expression of all IP3Rs
-  decreased"], the SERCA2b/3 platelet abstract names hTRPC1 but not ITPR2
-  [PMID:18068335, "SERCA2b and 3 with the hTRPC1 channel"], and the PX-FERM
+  on transcript changes [source: PMID:19120137 "gene expression of all IP3Rs decreased"], the SERCA2b/3 platelet abstract names hTRPC1 but not ITPR2
+  [source: PMID:18068335 "SERCA2b and 3 with the hTRPC1 channel"], and the PX-FERM
   paper describes a broad cargo-binding screen without enough extracted
   supplemental detail to confirm the ITPR2 signaling-receptor-complex row
-  [PMID:23382219, "promiscuous ability to bind a wide array of putative cargo
-  molecules"].
+  [source: PMID:23382219 "promiscuous ability to bind a wide array of putative cargo molecules"].
 
 ### GO-CAM consistency notes
 

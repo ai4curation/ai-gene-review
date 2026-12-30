@@ -2,7 +2,7 @@
 
 ## Identity and family
 - HGNC:1996, gene CKMT2, "Creatine kinase S-type, mitochondrial"; AltNames "Sarcomeric mitochondrial creatine kinase" (S-MtCK), "Basic-type mitochondrial creatine kinase" (Mib-CK). EC 2.7.3.2. 419 aa precursor with a 39-residue mitochondrial transit peptide [UniProtKB:P17540].
-- One of two human mitochondrial CK genes: CKMT2 (sarcomeric, heart/skeletal muscle) vs CKMT1 (ubiquitous). Separate nuclear genes; the sarcomeric and ubiquitous cDNAs share ~73% nucleotide / ~80% amino-acid identity but <66% identity with cytosolic CKs [PMID:2324105 "The human sarcomeric and ubiquitous cDNAs share 73% nucleotide and 80% predicted amino acid sequence identities, but have less than 66% identity with the cytosolic creatine kinases."].
+- One of two human mitochondrial CK genes: CKMT2 (sarcomeric, heart/skeletal muscle) vs CKMT1 (ubiquitous). Separate nuclear genes; the sarcomeric and ubiquitous cDNAs share ~73% nucleotide / ~80% amino-acid identity but <66% identity with cytosolic CKs [source: PMID:2324105 "The human sarcomeric and ubiquitous cDNAs share 73% nucleotide and 80% predicted amino acid sequence identities, but have less than 66% identity with the cytosolic creatine kinases."].
 - Belongs to the ATP:guanido phosphotransferase family (phosphagen kinase) [UniProtKB:P17540].
 
 ## Catalytic function

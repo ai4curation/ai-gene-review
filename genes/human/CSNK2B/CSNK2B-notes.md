@@ -11,16 +11,16 @@ heterotetramer: two catalytic subunits (CSNK2A1/alpha and/or CSNK2A2/alpha') bri
 zinc-finger (Zn-binding residues Cys109, Cys114, Cys137, Cys140 — [file:human/CSNK2B/CSNK2B-uniprot.txt]),
 docks the two catalytic subunits, stabilizes the holoenzyme, raises basal catalytic activity, and
 modulates substrate specificity/selectivity, sometimes recruiting substrates directly
-[PMID:11574463 "Crystal structure of human protein kinase CK2: insights into basic properties of the CK2 holoenzyme"].
+"Crystal structure of human protein kinase CK2: insights into basic properties of the CK2 holoenzyme" (PMID:11574463).
 
 CK2 consensus is S/T-X-X-D/E (acidic at +3) and the enzyme phosphorylates hundreds of substrates,
 affecting transcription, translation, cell-cycle, DNA repair, Wnt and other signaling, apoptosis
 (major recognized role: counteracting apoptosis), and circadian rhythm
-[PMID:28031292 "CK2 is a highly pleiotropic and constitutively active enzyme ... It phosphorylates hundreds of substrates (21) and controls many cellular processes, but its major recognized function is in counteracting apoptosis"].
+[source: PMID:28031292 "CK2 is a highly pleiotropic and constitutively active enzyme ... It phosphorylates hundreds of substrates (21) and controls many cellular processes, but its major recognized function is in counteracting apoptosis"].
 
 CK2beta is required for assembly, stability and substrate selection of the holoenzyme, and also has
 roles independent of CK2 enzymatic activity including negative regulation of cell proliferation
-[PMID:19324893 "The CK2beta subunit is important in the assembly of CK2, enzyme stability and enzyme activity. It can interact with modulators of CK2 activity as well as with CK2 substrates and is thought to be required for the selection of substrates. CK2beta also has roles that are independent of CK2 enzymatic activity and these include the negative regulation of cell proliferation"].
+[source: PMID:19324893 "The CK2beta subunit is important in the assembly of CK2, enzyme stability and enzyme activity. It can interact with modulators of CK2 activity as well as with CK2 substrates and is thought to be required for the selection of substrates. CK2beta also has roles that are independent of CK2 enzymatic activity and these include the negative regulation of cell proliferation"].
 
 ## Structure / domains
 
@@ -34,7 +34,7 @@ roles independent of CK2 enzymatic activity including negative regulation of cel
 ## Substrate-recruitment / adaptor functions (CK2beta as docking/scaffold)
 
 CK2beta mediates interactions of the holoenzyme with specific substrates and can redirect CK2 toward
-specific substrates [PMID:20719947 "CK2beta is important for enhancing the catalytic activity and stability of the enzyme and can mediate interactions with CK2 substrates ... protein interactions with CK2beta can redirect CK2 to increase CK2 activity toward specific substrates"].
+specific substrates [source: PMID:20719947 "CK2beta is important for enhancing the catalytic activity and stability of the enzyme and can mediate interactions with CK2 substrates ... protein interactions with CK2beta can redirect CK2 to increase CK2 activity toward specific substrates"].
 
 Specific examples:
 - **p53 Ser392 phosphorylation**: CK2 forms a CK2–SPT16–SSRP1 (FACT) complex after UV; CK2beta mediates
@@ -73,7 +73,7 @@ Specific examples:
 - CK2 (CSNK2A/B) is a bona fide component of a subset of non-canonical PRC1 complexes (PRC1-AUTS2 / PCGF
   variants). In PRC1-AUTS2, the CK2 component phosphorylates RING1B and **neutralizes PRC1 repressive
   activity**, converting it to an activating complex; AUTS2 recruits P300
-  [PMID:25519132 "the CK2 component of PRC1-AUTS2 neutralizes PRC1 repressive activity, whereas AUTS2-mediated recruitment of P300 leads to gene activation"].
+  [source: PMID:25519132 "the CK2 component of PRC1-AUTS2 neutralizes PRC1 repressive activity, whereas AUTS2-mediated recruitment of P300 leads to gene activation"].
 - CSNK2B co-purifies with PcG/CBX proteins and RING1B/RNF2 [PMID:21282530; PMID:22325352; PMID:27705803].
   ComplexPortal/NAS annotations assign CSNK2B to PRC1 complex (GO:0035102), chromatin (GO:0000785),
   heterochromatin formation (GO:0031507) and positive regulation of transcription (GO:0045893) on this

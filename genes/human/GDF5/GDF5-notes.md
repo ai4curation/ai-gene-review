@@ -9,11 +9,9 @@ GO:0048018 receptor ligand activity; core MF = GO:0005125 cytokine activity).
 ## Protein architecture (UniProt P43026)
 - 501-aa precursor: signal peptide 1-27; large propeptide/proregion 28-381 (PRO_0000033912);
   mature chain 382-501 (PRO_0000033913). Cystine-knot cytokine fold; disulfide-linked homodimer.
-  [file:human/GDF5/GDF5-uniprot.txt FT lines; "Homodimer; disulfide-linked"]
+  [source: file:human/GDF5/GDF5-uniprot.txt "Homodimer; disulfide-linked"] (FT lines)
 - The ~354-residue proregion folds as a monomeric, intramolecular-disulfide-stabilised domain and
-  is homologous to the TGF-beta1 LAP [PMID:25174448 "In the absence of the mature part, the
-  proregion folds reversibly to form a monomeric polypeptide that is stabilized by an
-  intramolecular disulfide bond"].
+  is homologous to the TGF-beta1 LAP [source: PMID:25174448 "In the absence of the mature part, the proregion folds reversibly to form a monomeric polypeptide that is stabilized by an intramolecular disulfide bond"].
 
 ## Core function (receptor binding, signalling)
 - UniProt FUNCTION: "Growth factor involved in bone and cartilage formation." During cartilage
@@ -22,9 +20,7 @@ GO:0048018 receptor ligand activity; core MF = GO:0005125 cytokine activity).
   SMAD1-SMAD5-SMAD8 complex phosphorylation and then SMAD protein signaling transduction"; and
   "negatively regulates chondrogenic differentiation through its interaction with NOG".
 - GDF5 signals via BOTH BMP type I receptors but chondrogenesis is "exclusively mediated through
-  BMPR-IB" [PMID:19229295 "GDF-5-mediated signal transduction involves both BMP type I receptors,
-  BMPR-IA and BMPR-IB"; "In BMPR-IB, a loop within the ligand-binding epitope functions similar to
-  a latch allowing high-affinity binding of GDF-5"]. Crystal structures: GDF-5:BMPR-IB (PMID:19229295),
+  BMPR-IB" [source: PMID:19229295 "GDF-5-mediated signal transduction involves both BMP type I receptors, BMPR-IA and BMPR-IB"] [source: PMID:19229295 "In BMPR-IB, a loop within the ligand-binding epitope functions similar to a latch allowing high-affinity binding of GDF-5"]. Crystal structures: GDF-5:BMPR-IB (PMID:19229295),
   GDF5R57A:BMPR-IA (PMID:21543859).
 - Type II receptor: knuckle epitope binds BMPR2 (and ActRII/ActRIIB). "Antagonists such as noggin
   counteract BMP signaling by covering the ligand's BMP type I (BMPRI) and type II (BMPRII, ActRII,
@@ -38,8 +34,7 @@ GO:0048018 receptor ligand activity; core MF = GO:0005125 cytokine activity).
 ## Noggin antagonism / disease
 - Many GDF5 disease variants map to the receptor-interaction site and alter receptor affinity or
   noggin sensitivity: L441P inactivating (BDA2/AMD2B/SYNS2), R438L gain-of-function (SYM1B/SYNS2)
-  [PMID:16127465 "Here we describe 2 mutations in growth and differentiation factor 5 (GDF5) that
-  alter receptor-binding affinities"]. SYNS2 S94N/N475S etc. confer noggin resistance.
+  [source: PMID:16127465 "Here we describe 2 mutations in growth and differentiation factor 5 (GDF5) that alter receptor-binding affinities"]. SYNS2 S94N/N475S etc. confer noggin resistance.
 - Disease spectrum (UniProt): AMD2A/2B/2C (acromesomelic dysplasias; Grebe/Hunter-Thompson/Du Pan),
   BDA2, BDA1C, BDC, SYM1B, SYNS2, OS5 (osteoarthritis susceptibility via 5'UTR polymorphism).
 

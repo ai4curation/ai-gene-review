@@ -14,14 +14,14 @@
 - BBSome assembly is chaperonin-assisted: BBS6/MKKS, BBS10, BBS12 form a complex with CCT/TRiC chaperonins that mediates BBSome assembly; BBS7 is delivered by the chaperonin to nucleate assembly [PMID:20080638; PMID:22500027].
 
 ## Function — ciliary membrane protein trafficking
-- BBSome functions as a coat complex for sorting specific membrane proteins to/from primary cilia. It cooperates with the GTPase Rab8 (via Rabin8/RAB3IP GEF) to promote ciliary membrane biogenesis [PMID:17574030 "A core complex of BBS proteins cooperates with the GTPase Rab8 to promote ciliary membrane biogenesis"; UniProt FUNCTION].
+- BBSome functions as a coat complex for sorting specific membrane proteins to/from primary cilia. It cooperates with the GTPase Rab8 (via Rabin8/RAB3IP GEF) to promote ciliary membrane biogenesis "A core complex of BBS proteins cooperates with the GTPase Rab8 to promote ciliary membrane biogenesis" (PMID:17574030) (UniProt FUNCTION).
 - ARL6/BBS3-GTP recruits the BBSome to the membrane to form a coat that sorts ciliary cargo (Reactome R-HSA-5624126/5624127). LZTFL1 binds the BBSome and regulates its ciliary trafficking and Smoothened/Hedgehog signaling [PMID:22072986; Reactome R-HSA-5624129].
 - BBSome with LZTFL1 controls SMO ciliary trafficking and contributes to SHH (sonic hedgehog) pathway regulation [UniProt FUNCTION].
 - Required for ciliogenesis but dispensable for centriolar satellite function [UniProt FUNCTION].
 - Localizes to cilium membrane, basal body, and cytoplasm; also reported at centriolar satellites and ciliary transition zone [UniProt SUBCELLULAR LOCATION; HPA IDA GO:0035869].
 
 ## Function — receptor signaling / obesity (cargo trafficking)
-- BBS proteins are required for leptin receptor (LepR) signaling in the hypothalamus. Bbs2-/-, Bbs4-/-, Bbs6-/- mice are leptin-resistant; leptin-induced STAT3 phosphorylation reduced; Pomc expression reduced [PMID:19150989]. BBS1 is the direct LepRb interactor, but BBS2 depletion also mistraffics LepRb (large perinuclear vesicles), so BBS2 is functionally required for LepRb trafficking [PMID:19150989 Fig 6 "We found similar mistrafficking of LepRb when BBS2 protein was depleted"]. This supports involvement in leptin-mediated appetite regulation and fat-cell/obesity phenotypes, mechanistically via membrane-receptor trafficking.
+- BBS proteins are required for leptin receptor (LepR) signaling in the hypothalamus. Bbs2-/-, Bbs4-/-, Bbs6-/- mice are leptin-resistant; leptin-induced STAT3 phosphorylation reduced; Pomc expression reduced [PMID:19150989]. BBS1 is the direct LepRb interactor, but BBS2 depletion also mistraffics LepRb (large perinuclear vesicles), so BBS2 is functionally required for LepRb trafficking [source: PMID:19150989 "We found similar mistrafficking of LepRb when BBS2 protein was depleted"] (Fig 6). This supports involvement in leptin-mediated appetite regulation and fat-cell/obesity phenotypes, mechanistically via membrane-receptor trafficking.
 
 ## Disease
 - Bardet–Biedl syndrome 2 (BBS2; MIM 615981): pigmentary retinopathy, obesity, polydactyly, hypogenitalism, renal malformation, intellectual disability; autosomal recessive (occasional triallelism) [UniProt DISEASE; PMID:11285252 positional cloning].

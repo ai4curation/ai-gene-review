@@ -9,7 +9,7 @@ Source of most claims below: `file:human/BLVRB/BLVRB-uniprot.txt` and cached pub
   AltNames: **Biliverdin reductase B (BVR-B)**; **Biliverdin-IX beta-reductase** (EC=1.3.1.-);
   Green heme-binding protein (GHBP); NADPH-dependent diaphorase; NADPH-flavin reductase (FLR);
   S-nitroso-CoA-assisted nitrosyltransferase (SCAN), EC=2.6.99.-.
-  [file:human/BLVRB/BLVRB-uniprot.txt "RecName: Full=Flavin reductase (NADPH)"; "AltName: Full=Biliverdin reductase B"]
+  [source: file:human/BLVRB/BLVRB-uniprot.txt "RecName: Full=Flavin reductase (NADPH)"] [source: file:human/BLVRB/BLVRB-uniprot.txt "AltName: Full=Biliverdin reductase B"]
 - FR and BVR-B were shown to be the **same protein** [PMID:8687377, cited in UniProt RN[13] "Evidence that biliverdin-IX beta reductase and flavin reductase are identical."]
 
 ## Core enzymology
@@ -23,27 +23,20 @@ Source of most claims below: `file:human/BLVRB/BLVRB-uniprot.txt` and cached pub
   which constitutes the major heme catabolite in the fetus is not present in adult"; "Does not reduce bilirubin IXalpha".
   Kinetics: KM=0.3 uM for biliverdin IX-beta [file:human/BLVRB/BLVRB-uniprot.txt].
 - **Isomer specificity distinct from BLVRA**: BVR-B uses biliverdin IX-beta/-gamma/-delta but NOT IX-alpha;
-  BVR-A (BLVRA) prefers IX-alpha [PMID:7929092 "Isozymes I and II used biliverdin-IX beta, -IX gamma, and -IX
-  delta as substrates but not biliverdin-IX alpha, and isozymes III and IV preferred biliverdin-IX alpha"].
+  BVR-A (BLVRA) prefers IX-alpha [source: PMID:7929092 "Isozymes I and II used biliverdin-IX beta, -IX gamma, and -IX delta as substrates but not biliverdin-IX alpha, and isozymes III and IV preferred biliverdin-IX alpha"].
 - **Flavin reductase kinetics**: reduces FMN, FAD, riboflavin with KM 52, 125, 53 uM respectively
-  [PMID:10620517 "The enzyme was shown to catalyse the reduction of FMN, FAD and riboflavin, with K(m) values of
-  52 microM, 125 microM and 53 microM, respectively."].
-- **Ferric reductase** activity (NAD(P)H + FMN dependent) [PMID:10620517 "flavin reductase/biliverdin-IXbeta
-  reductase has also been shown to exhibit ferric reductase activity"; UniProt "Can also reduce the complexed
-  Fe(3+) iron to Fe(2+) in the presence of FMN and NADPH"].
+  [source: PMID:10620517 "The enzyme was shown to catalyse the reduction of FMN, FAD and riboflavin, with K(m) values of 52 microM, 125 microM and 53 microM, respectively."].
+- **Ferric reductase** activity (NAD(P)H + FMN dependent) [source: PMID:10620517 "flavin reductase/biliverdin-IXbeta reductase has also been shown to exhibit ferric reductase activity"] [source: file:human/BLVRB/BLVRB-uniprot.txt "Can also reduce the complexed Fe(3+) iron to Fe(2+) in the presence of FMN and NADPH"] (UniProt) (PMID:10620517).
 - Single substrate-binding site; flavin and tetrapyrrole compete for the same site
-  [PMID:11224564 "human BVR-B has a single substrate binding site, to which substrates and inhibitors bind
-  primarily through hydrophobic interactions, explaining its broad specificity"; PMID:10620517 mesobiliverdin is
-  a competitive inhibitor against FMN]. Monomer [PMID:11224564; UniProt SUBUNIT "Monomer."].
+  [source: PMID:11224564 "human BVR-B has a single substrate binding site, to which substrates and inhibitors bind primarily through hydrophobic interactions, explaining its broad specificity"] (PMID:10620517 mesobiliverdin is a competitive inhibitor against FMN). Monomer [source: PMID:11224564 "Monomer."] (UniProt SUBUNIT).
 - Prefers NADPH over NADH (KM NADP 36 uM vs NADH 5.6 mM) [file:human/BLVRB/BLVRB-uniprot.txt kinetics].
 - Catalytic mechanism: promiscuous; His-153 NOT required for catalysis (H153A/H153N retain activity)
-  [PMID:18241201 "site-directed mutagenesis studies with both the H153A and the H153N mutant reveal that
-  His(153) is not required for catalytic activity"].
+  [source: PMID:18241201 "site-directed mutagenesis studies with both the H153A and the H153N mutant reveal that His(153) is not required for catalytic activity"].
 
 ## Localization
 
 - **Cytosol / cytoplasm.** UniProt SUBCELLULAR LOCATION: "Cytoplasm" [file:human/BLVRB/BLVRB-uniprot.txt].
-  [PMID:38056462 "BLVRB is mainly localized in the cytoplasm"]. HPA IDA cytosol (GO_REF:0000052).
+  [source: PMID:38056462 "BLVRB is mainly localized in the cytoplasm"]. HPA IDA cytosol (GO_REF:0000052).
   Detected in urinary exosomes in a large proteomics screen (non-specific; secreted/exosome contamination is
   common for abundant cytosolic proteins) [PMID:19056867].
 
@@ -51,15 +44,11 @@ Source of most claims below: `file:human/BLVRB/BLVRB-uniprot.txt` and cached pub
 
 - **Thrombopoiesis / megakaryocytopoiesis.** A loss-of-function redox mutation BLVRB(S111L) is causally
   associated with enhanced platelet production; BLVRB is a redox coupler whose defect causes ROS accumulation
-  driving megakaryocyte lineage commitment [PMID:27207795 "identified a single loss-of-function mutation
-  (BLVRB S111L) causally associated with clonal and nonclonal disorders of enhanced platelet production";
-  "define the first physiologically relevant function of BLVRB ... governing terminal megakaryocytopoiesis"].
+  driving megakaryocyte lineage commitment [source: PMID:27207795 "identified a single loss-of-function mutation (BLVRB S111L) causally associated with clonal and nonclonal disorders of enhanced platelet production"] [source: PMID:27207795 "define the first physiologically relevant function of BLVRB ... governing terminal megakaryocytopoiesis"].
   This is an IMP for megakaryocyte differentiation (GO:0030219). BLVRB is a proposed thrombocytopenia drug target.
 - **S-nitrosylation / insulin signaling (SCAN activity).** BLVRB acts as a SNO-CoA-assisted nitrosylase (SCAN):
   it transfers NO from SNO-CoA to target-protein cysteines (via BLVRB Cys-109/Cys-188 intermediates),
-  S-nitrosylating INSR and IRS1, thereby **inhibiting insulin signaling** [PMID:38056462
-  "uses SNO-CoA as its cofactor to S-nitrosylate multiple proteins"; "S-nitrosylation of INSR/IRS1 by SCAN
-  reduces insulin signaling physiologically"]. Note: UniProt encodes this as EC=2.6.99.- (a transferase /
+  S-nitrosylating INSR and IRS1, thereby **inhibiting insulin signaling** [source: PMID:38056462 "uses S-nitroso-CoA (SNO-CoA) as its cofactor to S-nitrosylate multiple proteins"] [source: PMID:38056462 "S-nitrosylation of INSR/IRS1 by SCAN reduces insulin signaling physiologically"]. Note: UniProt encodes this as EC=2.6.99.- (a transferase /
   nitrosyltransferase), and GO term GO:0035605 "peptidyl-cysteine S-nitrosylase activity" is the MF used.
   These are recent (2023) findings; a distinct enzymatic mode from the classical NADPH reductase.
 - **Intermediary metabolism / stem-cell glutamine metabolism.** UniProt: "acts as a regulator of hematopoiesis,

@@ -7,11 +7,9 @@ transmembrane protein amnionless (AMN), forming the **cubam** endocytic receptor
 ## Core biology (verified)
 
 - **Domain architecture:** N-terminal region (coiled-coil), 8 EGF-like domains, then 27
-  CUB domains (CUB accounts for ~88% of the mass). [PMID:9478979 "a cluster of eight
-  epidermal growth factor type domains followed by a cluster of 27 CUB domains"]. Lacks a
+  CUB domains (CUB accounts for ~88% of the mass). [source: PMID:9478979 "a cluster of eight epidermal growth factor type domains followed by a cluster of 27 CUB domains"]. Lacks a
   hydrophobic membrane-spanning segment; released from membranes by non-enzymatic means —
-  a **peripheral membrane protein** [PMID:9478979 "the receptor could be released from
-  renal cortex membranes by nonenzymatic and nonsolubilizing procedures"].
+  a **peripheral membrane protein** [source: PMID:9478979 "the receptor could be released from renal cortex membranes by nonenzymatic and nonsolubilizing procedures"].
 
 - **Cubam receptor:** cubilin + AMN. Three cubilin chains combine into an intertwined
   β-helix that docks onto AMN; AMN provides the transmembrane anchor and clathrin-coated-pit
@@ -22,9 +20,7 @@ transmembrane protein amnionless (AMN), forming the **cubam** endocytic receptor
 
 - **Molecular function = cargo/endocytic receptor.** Non-enzymatic. Binds IF (CBLIF)-cobalamin
   and many other ligands; internalized (with AMN/megalin) by receptor-mediated endocytosis.
-  IF-B12 binding is by CUB5-8 in a Ca2+-dependent dual-point mechanism [PMID:20237569 "how
-  two distant CUB domains embrace the Cbl molecule by binding the two IF domains in a
-  Ca(2+)-dependent manner"]. UniProt DOMAIN: "The CUB domains 5 to 8 mediate binding to CBLIF
+  IF-B12 binding is by CUB5-8 in a Ca2+-dependent dual-point mechanism [source: PMID:20237569 "how two distant CUB domains embrace the Cbl molecule by binding the two IF domains in a Ca(2+)-dependent manner"]. UniProt DOMAIN: "The CUB domains 5 to 8 mediate binding to CBLIF
   and ALB. CUB domains 1 and 2 mediate interaction with LRP2."
 
 - **Ileum:** binds intrinsic-factor–cobalamin (IF-B12) and mediates dietary B12 absorption.
@@ -77,6 +73,6 @@ No falcon deep research (provider out of credits, HTTP 402).
 ## 2026-11-23 ORGANELLES endosome batch 1
 
 - Rows: GO:0005768 IEA (GO_REF:0000044) and EXP (PMID:14576052, PMID:29402915); no sub-compartment row. GOA and review agree. UniProt Endosome item: ECO:0000269 PubMed:14576052 and PubMed:29402915.
-- PMID:14576052 (abstract-only): [PMID:14576052 "cubilin trafficked to the cell surface and endosomes, and the cells exhibited IF-cobalamin endocytosis and lysosomal degradation of IF"].
-- PMID:29402915 (full text): only internalisation of surface-labelled, overexpressed mini-cubilin into vesicles, with no endosome marker [PMID:29402915 "cells double-transfected with wildtype cubilin and amnionless exhibited strong vesicular labelling, indicating that mini-cubilin was internalised from the apical surface"].
+- PMID:14576052 (abstract-only): [source: PMID:14576052 "cubilin trafficked to the cell surface and endosomes, and the cells exhibited IF-cobalamin endocytosis and lysosomal degradation of IF"].
+- PMID:29402915 (full text): only internalisation of surface-labelled, overexpressed mini-cubilin into vesicles, with no endosome marker [source: PMID:29402915 "cells double-transfected with wildtype cubilin and amnionless exhibited strong vesicular labelling, indicating that mini-cubilin was internalised from the apical surface"].
 - Outcome: all three rows stay ACCEPT: the endosome is on the receptor-mediated endocytosis route that is cubilin's core process (endocytic-receptor case). KEEP_AS_NON_CORE was the close alternative, since no readable source measures ligand release or recycling there. No stage row.

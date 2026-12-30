@@ -6,7 +6,7 @@ UniProt: Q9H0F7. ADP-ribosylation factor-like protein 6 / Bardet-Biedl syndrome 
 ## Core identity
 - Arf-like small GTPase. Belongs to small GTPase superfamily, Arf family (UniProt SIMILARITY).
 - GTP/GDP nucleotide switch. Crystal structure of GTP-bound ARL6 (PDB 2H57) solved
-  [PMID:20207729 "we present the crystal structure of ARL6 ... structure of GTP-bound ARL6/BBS3"].
+  [source: PMID:20207729 "we present the crystal structure of ARL6 ... structure of GTP-bound ARL6/BBS3"].
 - P-loop / nucleotide binding residues mapped (UniProt BINDING 24-31, 50, 69-73, 130-133, 164;
   Mg2+ at 31, 50). BBS variants T31M/T31R, G169A, L170W abrogate or alter GTP binding and
   increase proteasomal degradation [PMID:19236846; PMID:20207729; PMID:15314642].
@@ -14,22 +14,18 @@ UniProt: Q9H0F7. ADP-ribosylation factor-like protein 6 / Bardet-Biedl syndrome 
 
 ## Central function: membrane-targeting switch for the BBSome
 - ARL6/BBS3 is NOT a structural subunit of the BBSome
-  [PMID:20603001 "the small Arf-like GTPase Arl6 which is not part of the BBSome"]
-  [PMID:22139371 "BBS3 (ARL6) ... is not part of the BBSome complex"].
+  [source: PMID:20603001 "the small Arf-like GTPase Arl6 which is not part of the BBSome"]
+  [source: PMID:22139371 "BBS3 (ARL6) ... is not part of the BBSome complex"].
 - The BBSome is the major effector of GTP-bound Arl6
-  [PMID:20603001 "The BBSome is the major effector of the Arf-like GTPase Arl6/BBS3"].
+  [source: PMID:20603001 "The BBSome is the major effector of the Arf-like GTPase Arl6/BBS3"].
 - GTP-bound Arl6 recruits the BBSome to ciliary membrane; Arl6 and BBSome colocalize at ciliary
-  punctae interdependently [PMID:20603001 "the BBSome and GTP-bound Arl6 colocalize at ciliary
-  punctae in an interdependent manner"]. Arl6 binds the N-terminus of BBS1
-  [PMID:20603001 "BBS1 was the BBSome subunit most efficiently captured by Arl6GTP ... mapping the
-  interaction domain to the N-terminus of BBS1"].
+  punctae interdependently [source: PMID:20603001 "the BBSome and GTP-bound Arl6 colocalize at ciliary punctae in an interdependent manner"]. Arl6 binds the N-terminus of BBS1
+  [source: PMID:20603001 "BBS1 was the BBSome subunit most efficiently captured by Arl6GTP ... mapping the interaction domain to the N-terminus of BBS1"].
 - Arl6 GTP loading nucleates BBSome polymerization into a coat on membranes
-  [PMID:20603001 "Arl6(GTP)-mediated recruitment of the BBSome to synthetic liposomes produces
-  distinct patches of polymerized coat apposed onto the lipid bilayer"]. Reconstituted from purified
+  [source: PMID:20603001 "Arl6(GTP)-mediated recruitment of the BBSome to synthetic liposomes produces distinct patches of polymerized coat apposed onto the lipid bilayer"]. Reconstituted from purified
   components: only GTP-bound Arl6 needed to recruit BBSome to liposomes.
 - Arl6 binds membranes via an N-terminal amphipathic helix exposed upon GTP binding (Arf/Sar1-like)
-  [PMID:20603001 "Arl6 conforms to the Arf1/Sar1 paradigm and interacts with membranes through its
-  N-terminal amphipathic helix when GTP-bound"]; multi-phosphorylated PIPs (e.g. PI(3,4)P2) and acidic
+  [source: PMID:20603001 "Arl6 conforms to the Arf1/Sar1 paradigm and interacts with membranes through its N-terminal amphipathic helix when GTP-bound"]; multi-phosphorylated PIPs (e.g. PI(3,4)P2) and acidic
   phospholipids synergize for BBSome recruitment (basis for phospholipid binding annotation).
   Note: in this study Arl6 was reported NOT myristoylated for the recombinant prep, but UniProt LIPID
   feature annotates N-myristoyl glycine at residue 2 (ECO:0000255, by similarity).
@@ -42,8 +38,7 @@ UniProt: Q9H0F7. ADP-ribosylation factor-like protein 6 / Bardet-Biedl syndrome 
 - Cilium / cilium membrane (peripheral membrane protein, cytoplasmic side). Endogenous Arl6 stains
   cilia; lost on siRNA [PMID:20603001]. IDA cilium also from MGI [PMID:22139371] and HPA.
 - Ring-like localization at distal end of basal bodies / ciliary gate
-  [PMID:20207729 "unique ring-like localization at the distal end of basal bodies, in proximity to the
-  so-called ciliary gate"]. Supports basal body / ciliary gate localization.
+  [source: PMID:20207729 "unique ring-like localization at the distal end of basal bodies, in proximity to the so-called ciliary gate"]. Supports basal body / ciliary gate localization.
 - Punctae flanking the axoneme (membrane-associated patches) [PMID:20603001]. Basis for axoneme-area
   annotations, though Arl6 is membrane-associated, not a structural axoneme/axonemal-microtubule component.
 - NOT cilium (GO:0005929) IDA, PMID:17646400: this is a Rab-GTPase overexpression screen (Yoshimura
@@ -57,21 +52,17 @@ UniProt: Q9H0F7. ADP-ribosylation factor-like protein 6 / Bardet-Biedl syndrome 
   IMP in mouse Bbs3-/- : disrupts ciliary localization of MCHR1 and Smoothened retrograde transport
   [PMID:22139371].
 - Cilium assembly / length: GDP- or GTP-locked ARL6 over-expression influences cilium length and
-  abundance [PMID:20207729 "Overproduction of GDP- or GTP-locked variants of ARL6/BBS3 in vivo
-  influences primary cilium length and abundance"]. ARL6 is a trafficking switch rather than a core
+  abundance [source: PMID:20207729 "Overproduction of GDP- or GTP-locked variants of ARL6/BBS3 in vivo influences primary cilium length and abundance"]. ARL6 is a trafficking switch rather than a core
   ciliogenesis/axoneme-assembly factor; cilia still form in its absence (BBSome cargo defects dominate).
 - Wnt signaling: ARL6/BBS3 modulates Wnt; signaling function lost in BBS point mutants
-  [PMID:20207729 "ARL6/BBS3 also modulates Wnt signaling ... this signaling function is lost in ARL6
-  variants containing BBS-associated point mutations"]. IMP-supported but pleiotropic / non-core.
+  [source: PMID:20207729 "ARL6/BBS3 also modulates Wnt signaling ... this signaling function is lost in ARL6 variants containing BBS-associated point mutations"]. IMP-supported but pleiotropic / non-core.
 - Hedgehog (Smoothened) trafficking: with BBSome and LZTFL1 controls SMO ciliary trafficking
   [PMID:22072986]; affects SMO retrograde transport [PMID:22139371]. (No SHH GO term currently annotated.)
 
 ## IFT27 / BBSome exit
 - IFT27/RABL4 binds nucleotide-free ARL6 and prevents its aggregation; promotes ARL6 activation,
   BBSome coat assembly and BBSome+cargo EXIT from cilia
-  [PMID:25443296 "IFT27 directly interacts with the nucleotide-free form of ARL6 ... IFT27 prevents
-  aggregation of nucleotide-free ARL6 ... promote ARL6 activation, BBSome coat assembly, and
-  subsequent ciliary exit"]. Basis for the GOA IPI protein-binding annotation (WITH IFT27, Q9BW83).
+  [source: PMID:25443296 "IFT27 directly interacts with the nucleotide-free form of ARL6 ... IFT27 prevents aggregation of nucleotide-free ARL6 ... promote ARL6 activation, BBSome coat assembly, and subsequent ciliary exit"]. Basis for the GOA IPI protein-binding annotation (WITH IFT27, Q9BW83).
 
 ## Disease
 - Bardet-Biedl syndrome 3 (BBS3, MIM 600151), autosomal recessive [PMID:15258860; PMID:15314642].

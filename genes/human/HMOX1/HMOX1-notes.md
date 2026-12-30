@@ -7,7 +7,7 @@ UniProt: P09601 (HMOX1_HUMAN), 288 aa, chromosome 22. HGNC:5013. EC 1.14.14.18.
 - **Molecular function.** HMOX1 catalyzes the oxidative cleavage of heme at the alpha-methene
   bridge carbon, released as carbon monoxide (CO), to generate biliverdin IXalpha, while
   releasing the central heme iron chelate as ferrous iron
-  [file:human/HMOX1/HMOX1-uniprot.txt "Catalyzes the oxidative cleavage of heme at the alpha-methene bridge carbon, released as carbon monoxide (CO), to generate biliverdin IXalpha, while releasing the central heme iron chelate as ferrous iron"].
+  [source: file:human/HMOX1/HMOX1-uniprot.txt "Catalyzes the oxidative cleavage of heme at the alpha-methene bridge carbon, released as carbon monoxide (CO), to generate biliverdin IXalpha, while releasing the central heme iron chelate as ferrous iron"].
   It is the **rate-limiting** enzyme of heme catabolism.
 - **Catalytic reaction (Rhea:RHEA:21764, EC 1.14.14.18).** heme b + 3 reduced [NADPH--hemoprotein
   reductase] + 3 O2 = biliverdin IXalpha + CO + Fe(2+) + 3 oxidized [NADPH--hemoprotein reductase]
@@ -22,8 +22,8 @@ UniProt: P09601 (HMOX1_HUMAN), 288 aa, chromosome 22. HGNC:5013. EC 1.14.14.18.
   inactive as heme oxygenase but gain peroxidase activity [PMID:11121422].
 - **Subcellular location.** Endoplasmic reticulum membrane; Single-pass type IV (tail-anchored)
   membrane protein; C-terminal TM anchor (266–288); catalytic domain faces the **cytosol**
-  [file:human/HMOX1/HMOX1-uniprot.txt "Endoplasmic reticulum membrane ... Single-pass type IV membrane protein ... Cytoplasmic side"];
-  [PMID:22419571 "heme-oxygenase 1 is membrane-bound and faces the cytosol"]. A soluble ~30 kDa form
+  [source: file:human/HMOX1/HMOX1-uniprot.txt "Endoplasmic reticulum membrane ... Single-pass type IV membrane protein ... Cytoplasmic side"];
+  [source: PMID:22419571 "heme-oxygenase 1 is membrane-bound and faces the cytosol"]. A soluble ~30 kDa form
   arises by proteolytic removal of the membrane anchor [PMID:7703255].
 - **Oligomerization.** Homodimer / higher-order homooligomer; oligomerization via the TM segment is
   crucial for stability and function in the ER [PMID:19556236].

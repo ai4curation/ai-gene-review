@@ -11,13 +11,13 @@
 ## Protein identity and architecture
 
 - ITIH6 is a 1,313-aa human ITIH-family precursor with a predicted signal peptide at residues 1–23, VIT domain at 24–150, vWA domain at 283–469, and an ITI-heavy-chain C-terminal domain near residues 1,117–1,296. UniProt predicts secretion but annotates only signal-peptide removal; it does not annotate a mature heavy chain, a C-terminal propeptide, bikunin linkage, or an experimentally verified processing site.
-- The 2025 primary study describes ITIH6 as previously uncharacterized and most closely related to ITIH5. [PMID:41109368 Characterization of ITIH6, a novel inter-α-inhibitor family member with prognostic significance in cholangiocarcinoma, "ITIH6 is most closely related to ITIH5, forming a separate subfamily"]
-- ITIH6 has an unusually expanded central region between the vWA and ITI_HC_C domains. [PMID:41109368, "also harbors a large central region between the vWA domain and the C-terminus that is unique to ITIH6"]
+- The 2025 primary study describes ITIH6 as previously uncharacterized and most closely related to ITIH5. [source: PMID:41109368 "ITIH6 is most closely related to ITIH5, forming a separate subfamily"] (Characterization of ITIH6, a novel inter-α-inhibitor family member with prognostic significance in cholangiocarcinoma)
+- ITIH6 has an unusually expanded central region between the vWA and ITI_HC_C domains. [source: PMID:41109368 "also harbors a large central region between the vWA domain and the C-terminus that is unique to ITIH6"]
 - Full-text sequence analysis identifies a conserved candidate cleavage motif at residues 1,097–1,102 (`DPHFVI`), upstream of the ITI_HC_C domain. This supports structural plausibility of heavy-chain-like processing, but the paper does not experimentally map cleavage or a terminal Asp linkage.
 
 ## Protease-inhibitor annotation
 
-- The `serine-type endopeptidase inhibitor activity` IEA is an automated InterPro/domain-family inference and is not an activity of an ITIH heavy chain. Direct biochemical fractionation of human inter-alpha-inhibitor showed one shared inhibitory 30-kDa chain and explicitly described its heavy chains as noninhibitory. [PMID:2476436 Analysis of inter-alpha-trypsin inhibitor and a novel trypsin inhibitor, pre-alpha-trypsin inhibitor, from human plasma, "Inter-alpha-trypsin inhibitor contains noninhibitory heavy chains of 65,000 and 70,000 Da"]
+- The `serine-type endopeptidase inhibitor activity` IEA is an automated InterPro/domain-family inference and is not an activity of an ITIH heavy chain. Direct biochemical fractionation of human inter-alpha-inhibitor showed one shared inhibitory 30-kDa chain and explicitly described its heavy chains as noninhibitory. [source: PMID:2476436 "Inter-alpha-trypsin inhibitor contains noninhibitory heavy chains of 65,000 and 70,000 Da"] (Analysis of inter-alpha-trypsin inhibitor and a novel trypsin inhibitor, pre-alpha-trypsin inhibitor, from human plasma)
 - ITIH6 has no Kunitz/bikunin inhibitor domain and no direct protease-inhibition assay. The IEA conflates an activity of the bikunin light chain or assembled complex with the ITIH6 polypeptide and should be removed.
 
 ## Secretion, bikunin coupling, and hyaluronan

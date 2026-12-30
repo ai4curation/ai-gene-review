@@ -10,22 +10,22 @@ Everything below carries its provenance inline.
 
 A 354-residue secreted glycoprotein built from one immunoglobulin (V-set) domain
 followed by two link (proteoglycan tandem repeat) modules
-[file:human/HAPLN1/HAPLN1-uniprot.txt "DOMAIN          38..152"]. The complete human
+[source: file:human/HAPLN1/HAPLN1-uniprot.txt "DOMAIN 38..152"]. The complete human
 sequence was deduced from cDNA in 1990
-[PMID:2286376 "The deduced amino acid sequence is 354 residues long."], and the
+[source: PMID:2286376 "The deduced amino acid sequence is 354 residues long."], and the
 four-member HAPLN family was defined in 2003
-[PMID:12663660 "We describe a vertebrate hyaluronan and proteoglycan binding link protein gene family (HAPLN), consisting of four members including cartilage link protein."].
+[source: PMID:12663660 "We describe a vertebrate hyaluronan and proteoglycan binding link protein gene family (HAPLN), consisting of four members including cartilage link protein."].
 
 Its documented activity is to lock a hyalectan onto hyaluronan: the Ig domain binds
 the hyalectan G1 domain while the link modules bind the hyaluronan chain, producing a
 ternary complex that is far more stable than either pairwise interaction
-[file:human/HAPLN1/HAPLN1-uniprot.txt "Stabilizes the aggregates of proteoglycan monomers with hyaluronic acid in the extracellular cartilage matrix."],
-[Reactome:R-HSA-2318623 "stabilized by HAPLN1 which forms a ternary complex with the G1 domain of ACAN and HA"].
+[source: file:human/HAPLN1/HAPLN1-uniprot.txt "Stabilizes the aggregates of proteoglycan monomers with hyaluronic acid in the extracellular cartilage matrix."],
+[source: Reactome:R-HSA-2318623 "stabilized by HAPLN1 which forms a ternary complex with the G1 domain of ACAN and HA"].
 
 It is widely expressed and only weakly expressed in brain
-[file:human/HAPLN1/HAPLN1-uniprot.txt "TISSUE SPECIFICITY: Widely expressed. Weakly expressed in the brain."],
+[source: file:human/HAPLN1/HAPLN1-uniprot.txt "TISSUE SPECIFICITY: Widely expressed. Weakly expressed in the brain."],
 which separates it from the two brain-restricted paralogues HAPLN2 and HAPLN4
-[PMID:12663660 "Two of the four link protein genes (HAPLN2 and HAPLN4) were restricted in expression to the brain/central nervous system, while one of the four genes (HAPLN3) was widely expressed."].
+[source: PMID:12663660 "Two of the four link protein genes (HAPLN2 and HAPLN4) were restricted in expression to the brain/central nervous system, while one of the four genes (HAPLN3) was widely expressed."].
 
 ## Is HAPLN1 a proteoglycan? No.
 
@@ -34,25 +34,25 @@ annotations, so it is worth settling explicitly.
 
 1. **UniProt records no glycosaminoglycan attachment site.** The only carbohydrate
    features on P10915 are two predicted N-glycosylation sites
-   [file:human/HAPLN1/HAPLN1-uniprot.txt "/note=\"N-linked (GlcNAc...) asparagine\""],
+   [source: file:human/HAPLN1/HAPLN1-uniprot.txt "/note= ... N-linked (GlcNAc...) asparagine"],
    at Asn-21 and Asn-56. There is no `O-linked (Xyl...)` feature, which is how
    UniProt records a glycosaminoglycan attachment serine.
 2. **The absence is informative, not merely unannotated.** UniProt does record these
    sites when they are known: aggrecan carries seven experimentally evidenced
    chondroitin-sulfate attachment serines
-   [file:human/ACAN/ACAN-uniprot.txt "/note=\"O-linked (Xyl...) (chondroitin sulfate) serine\""]
+   [source: file:human/ACAN/ACAN-uniprot.txt "/note= ... O-linked (Xyl...) (chondroitin sulfate) serine"]
    and decorin carries the glycosaminoglycan serine of a canonical class-I SLRP
-   [file:human/DCN/DCN-uniprot.txt "/note=\"O-linked (Xyl...) (glycosaminoglycan) serine\""].
+   [source: file:human/DCN/DCN-uniprot.txt "/note= ... O-linked (Xyl...) (glycosaminoglycan) serine"].
 3. **Reactome states the point directly.** In describing the cartilage aggregate it
    calls aggrecan the glycosaminoglycan-bearing partner
-   [Reactome:R-HSA-2318623 "The core protein is highly glycosylated, mostly by the glycosaminoglycan (GAG) chains chondroitin sulphate (CS) and keratan sulphate (KS)."]
+   [source: Reactome:R-HSA-2318623 "The core protein is highly glycosylated, mostly by the glycosaminoglycan (GAG) chains chondroitin sulphate (CS) and keratan sulphate (KS)."]
    and HAPLN1 a glycoprotein
-   [Reactome:R-HSA-2318623 "ACAN, HA and the small glycoprotein HAPLN1, known as  Link protein, are found in huge multi-molecular aggregates"].
+   [source: Reactome:R-HSA-2318623 "ACAN, HA and the small glycoprotein HAPLN1, known as Link protein, are found in huge multi-molecular aggregates"].
 4. **The family name is a trap.** The PANTHER family P10915 belongs to is named after
    its proteoglycan members
-   [file:human/HAPLN1/HAPLN1-uniprot.txt "DR   PANTHER; PTHR22804; AGGRECAN/VERSICAN PROTEOGLYCAN; 1."],
+   [source: file:human/HAPLN1/HAPLN1-uniprot.txt "PANTHER; PTHR22804; AGGRECAN/VERSICAN PROTEOGLYCAN; 1."],
    and the HAPLN genes sit next to the hyalectan genes in the genome
-   [PMID:12663660 "all four HAPLN genes were located immediately adjacent to the four CSPG core protein genes creating four pairs of CSPG-HAPLN genes within the mammalian genome"].
+   [source: PMID:12663660 "all four HAPLN genes were located immediately adjacent to the four CSPG core protein genes creating four pairs of CSPG-HAPLN genes within the mammalian genome"].
    Family membership and genomic neighbourhood are not glycanation.
 
 So HAPLN1 is a non-collagenous **glycoprotein** constituent of the matrix that acts

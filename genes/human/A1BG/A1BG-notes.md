@@ -10,13 +10,11 @@ A1BG is an abundant **secreted plasma glycoprotein** of unknown catalytic functi
 mature chain (residues 22–495) follows a cleaved signal peptide and is built from **five
 tandem immunoglobulin-like domains**; there is **no transmembrane segment** anywhere in the
 protein and UniProt lists `SUBCELLULAR LOCATION: Secreted` with keyword `Secreted`
-[file:human/A1BG/A1BG-uniprot.txt, "SUBCELLULAR LOCATION: Secreted."].
+[source: file:human/A1BG/A1BG-uniprot.txt "SUBCELLULAR LOCATION: Secreted."].
 
 The complete protein sequence was determined directly from *plasma*-purified protein
-[PMID:3458201, "The complete amino acid sequence has been determined for alpha
-1B-glycoprotein"], which also established the five-domain internal duplication and the
-immunoglobulin-superfamily relationship [PMID:3458201, "consists of five repeating
-structural domains, each containing about 95 amino acids and one disulfide bond"].
+[source: PMID:3458201 "The complete amino acid sequence has been determined for alpha 1B-glycoprotein"], which also established the five-domain internal duplication and the
+immunoglobulin-superfamily relationship [source: PMID:3458201 "consists of five repeating structural domains, each containing about 95 amino acids and one disulfide bond"].
 
 ## Why the IBA annotations are wrong for this gene
 
@@ -25,7 +23,7 @@ This is the central curation finding for A1BG.
 PANTHER places A1BG in **PTHR11738 ("MHC class I NK cell receptor")**, the LILR/KIR
 leukocyte-receptor family (subfamily `PTHR11738:SF184`), and InterPro assigns
 `IPR016332 A1B_glyco/leuk_Ig-like_rcpt` and `IPR050412 Ig-like_Receptors_ImmuneReg`
-[file:human/A1BG/A1BG-uniprot.txt, "PANTHER; PTHR11738; MHC CLASS I NK CELL RECEPTOR; 1."].
+[source: file:human/A1BG/A1BG-uniprot.txt "PANTHER; PTHR11738; MHC CLASS I NK CELL RECEPTOR; 1."].
 The other members of that family are **type-I transmembrane immune receptors**. A1BG is the
 divergent, **soluble, secreted** member — it kept the Ig ectodomain repeats but has no
 transmembrane anchor and no cytoplasmic signalling tail.
@@ -54,8 +52,7 @@ source annotation.
 The mouse IMP rests on PMID:16723264, which isolated *A1bg* ("cDNA #5") in a subtractive
 screen for transcripts induced in the liver of GH-transgenic mice, and found it absent from
 GH-deficient dwarf mice, GH-antagonist mice, and GH-receptor knockouts
-[PMID:16723264, "These findings suggest that induction of mRNA #5 in the liver requires a
-continuous pattern of GH secretion and an intact GH-GH receptor-signaling complex."].
+[source: PMID:16723264 "These findings suggest that induction of mRNA #5 in the liver requires a continuous pattern of GH secretion and an intact GH-GH receptor-signaling complex."].
 
 That demonstrates A1bg is a **transcriptional target downstream of** the GH axis. GO:0060396
 is defined as the molecular signals generated as a consequence of the GH receptor binding
@@ -76,20 +73,16 @@ CAP-superfamily (CRISP) proteins**.
 
 - **CRISP3.** CRISP3 circulates in plasma bound to A1BG; the complex is 1:1, noncovalent,
   electrostatically held, with a nanomolar dissociation constant
-  [PMID:15461460, "We demonstrate that CRISP-3 is a specific and high-affinity ligand of A1BG
-  with a dissociation constant in the nanomolar range as evidenced by surface plasmon
-  resonance."]. UniProt records this as the sole curated `SUBUNIT` interaction
-  [file:human/A1BG/A1BG-uniprot.txt, "Interacts with CRISP3."]. The same paper notes that the
+  [source: PMID:15461460 "We demonstrate that CRISP-3 is a specific and high-affinity ligand of A1BG with a dissociation constant in the nanomolar range as evidenced by surface plasmon resonance."]. UniProt records this as the sole curated `SUBUNIT` interaction
+  [source: file:human/A1BG/A1BG-uniprot.txt "Interacts with CRISP3."]. The same paper notes that the
   analogous complexes between snake-venom toxins and A1BG-like opossum plasma proteins
   neutralise toxin activity — i.e. this protein family is a plasma sequestering/neutralising
   system.
 - **CRISP2 / CAP proteins.** Co-expression of A1BG with CAP proteins **abolished their sterol
   export function** and A1BG **inhibits their sterol binding in vitro**
-  [PMID:39433128, "Coexpression of A1BG with CAP proteins abolished their sterol export
-  function in yeast and their interaction inhibits sterol-binding in vitro."]. The contact is
+  [source: PMID:39433128 "Coexpression of A1BG with CAP proteins abolished their sterol export function in yeast and their interaction inhibits sterol-binding in vitro."]. The contact is
   mapped to **the third of the five Ig-like domains** and requires Mg²⁺
-  [PMID:39433128, "We map the interaction between A1BG and CRISP2 to the third of five
-  repeated immunoglobulin-like domains within A1BG."].
+  [source: PMID:39433128 "We map the interaction between A1BG and CRISP2 to the third of five repeated immunoglobulin-like domains within A1BG."].
 
 This is a coherent molecular function — binding a partner protein so as to block that
 partner's own ligand-binding/export activity — and maps onto `GO:0140311 protein sequestering
@@ -102,12 +95,10 @@ all other than the incorrect receptor IBA.
 
 - **NAMPT stabilisation / chemoresistance.** Adipocyte-secreted A1BG binds NAMPT and stabilises
   it, raising NAD⁺ and boosting PARP1-dependent DNA repair, driving cisplatin resistance in
-  osteosarcoma [PMID:40560034, "Further investigation revealed a direct interaction between
-  A1BG and NAMPT, leading to the stabilization of NAMPT and an increased NAD+ production."].
+  osteosarcoma [source: PMID:40560034 "Further investigation revealed a direct interaction between A1BG and NAMPT, leading to the stabilization of NAMPT and an increased NAD+ production."].
   Single-paper, cancer-context; noted in `suggested_questions` rather than annotated.
 - **Female-specific cardiac role.** Cardiomyocyte-restricted *A1bg* knockout gives dilated
-  cardiomyopathy in female but not male mice [PMID:40270023, "The glycoprotein A1BG has emerged
-  as a female-specific regulator of cardiac structure and integrity"]. Mouse phenotype; not
+  cardiomyopathy in female but not male mice [source: PMID:40270023 "The glycoprotein A1BG has emerged as a female-specific regulator of cardiac structure and integrity"]. Mouse phenotype; not
   used for a human GO process annotation here.
 
 ## Localisation calls
@@ -141,7 +132,7 @@ what GO already says.
 
 All 18 rows (17 source assertions and one pre-existing NEW MF) were re-reviewed. All original source identities, evidence codes and qualifiers are retained. The exact current P04217 leaf PTN002482657 descends from membrane/receptor IBD PTN002621170 and GH IBD PTN000200788 in PTHR11738; extracted lineage and response hash are retained in the project audit.
 
-The previous exclusive-soluble argument missed a direct experiment: [PMID:40270023, Fig. 4D, "A1BG is associated with the outer surface of atrial CMs."]. This is mouse A1BG/tropomyosin co-immunostaining, not a human IDA result, but it removes the supposed impossibility of membrane association. Plasma membrane REMOVE becomes KEEP_AS_NON_CORE; receptor and GH pathway REMOVE become UNDECIDED. No-TM architecture raises a mechanistic question about receptor capacity, not a prohibition of all membrane activity. The full text behind the mouse GH IMP remains unavailable, so its abstract cannot justify SOURCE_BAD. A focused OpenScientist hypothesis was launched after a negative exact-target cache check.
+The previous exclusive-soluble argument missed a direct experiment: [source: PMID:40270023 "A1BG is associated with the outer surface of atrial CMs."] (Fig. 4D). This is mouse A1BG/tropomyosin co-immunostaining, not a human IDA result, but it removes the supposed impossibility of membrane association. Plasma membrane REMOVE becomes KEEP_AS_NON_CORE; receptor and GH pathway REMOVE become UNDECIDED. No-TM architecture raises a mechanistic question about receptor capacity, not a prohibition of all membrane activity. The full text behind the mouse GH IMP remains unavailable, so its abstract cannot justify SOURCE_BAD. A focused OpenScientist hypothesis was launched after a negative exact-target cache check.
 
 PMID:39433128 full Results establish selective CRISP2 sterol-binding inhibition and >50% reduction of reconstructed yeast sterol export, with preserved fatty-acid activity; A1BG itself does not bind cholesterol sulfate. Retain the existing protein-sequestering MF proposal independently of the receptor judgment. Do not import venom neutralization by opossum proteins as a human core function. PMID:40560034 Fig. 5 concerns cell-associated NAMPT turnover, not specifically secreted NAMPT; co-IP and colocalization are association evidence. Reactome granule and proteomics locations remain curated contextual pools, without speculative contamination claims. The Affinage report was fully read and its omissions are not negative evidence.
 

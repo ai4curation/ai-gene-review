@@ -94,9 +94,7 @@ raised as a `suggested_questions` item for GO Central and recorded as an open `k
 All 19 rows trace to peptide/PDZ-domain affinity assays on the same four residues.
 
 The C-terminus is `...RTGLWKHETTV`; UniProt annotates `FT MOTIF 1319..1321 /note="PDZ-binding"`, and
-the paper states it exactly: [PMID:36089063 "The CTT of GPR125 contains the extreme C-terminal
-tetrapeptide Glu-Thr-Thr-Val (amino acid residues 1318–1321), which corresponds to the type I PDZ
-domain–binding motif (PBM)"].
+the paper states it exactly: [source: PMID:36089063 "The CTT of GPR125 contains the extreme C-terminal tetrapeptide Glu-Thr-Thr-Val (amino acid residues 1318–1321), which corresponds to the type I PDZ domain–binding motif (PBM)"].
 
 Partner audit (the ACRV1 checks, all run, results reported either way):
 
@@ -125,13 +123,9 @@ correctly identified partners, not unreplicated Y2H noise; what is unestablished
 relevance, and that is captured per-partner in the row summaries rather than by downgrading the
 term.
 
-DLG1 is the exception in kind, not just in degree: [PMID:36089063 "These findings indicate that
-GPR125 associates with Dlg1 in a PBM-dependent manner."] and [PMID:36089063 "Similarly, endogenous
-Dlg1 in MDCK cells was coprecipitated with FLAG–GRP125-FL but not with FLAG–GRP125-ΔETTV"]. The
+DLG1 is the exception in kind, not just in degree: [source: PMID:36089063 "These findings indicate that GPR125 associates with Dlg1 in a PBM-dependent manner."] and [source: PMID:36089063 "Similarly, endogenous Dlg1 in MDCK cells was coprecipitated with FLAG–GRP125-FL but not with FLAG–GRP125-ΔETTV"]. The
 2004 paper that UniProt cites with `ECO:0000269` covers **both** paralogues — its "TEM5" is
-ADGRA2 and its "TEM5-like" is ADGRA3 [PMID:15021905 "hDlg furthermore bound a novel seven-pass
-transmembrane protein, which was homologous to TEM5, and was named here a TEM5-like protein
-(TEM5-like)."]. So this is a case where the shared paper is genuinely about both genes, and the
+ADGRA2 and its "TEM5-like" is ADGRA3 [source: PMID:15021905 "hDlg furthermore bound a novel seven-pass transmembrane protein, which was homologous to TEM5, and was named here a TEM5-like protein (TEM5-like)."]. So this is a case where the shared paper is genuinely about both genes, and the
 transfer risk runs the *other* way: its endothelial-colocalisation and tumour-angiogenesis claims
 are about TEM5/ADGRA2 only, and are not used here.
 
@@ -145,14 +139,10 @@ rather than the retired SPKW route.
 
 It has since been earned:
 
-- [PMID:40127866 "We found low-level activation of Gi and Gs by ADGRA3 and slightly more by its
-  CTF."]
-- [PMID:40127866 "This resulted in abrogated G protein-mediated signaling, as observed for other
-  aGPCRs."] (on deleting the first three CTF residues, i.e. the stachel tethered agonist)
-- [PMID:40127866 "Collectively, this establishes classical G protein-mediated signaling for
-  ADGRA3."]
-- corroborated by [PMID:39718208 "Conversely, Adgra3 overexpression activated the adipose
-  thermogenic program and improved metabolic homeostasis in mice without exogenous ligand."]
+- [source: PMID:40127866 "We found low-level activation of Gi and Gs by ADGRA3 and slightly more by its CTF."]
+- [source: PMID:40127866 "This resulted in abrogated G protein-mediated signaling, as observed for other aGPCRs."] (on deleting the first three CTF residues, i.e. the stachel tethered agonist)
+- [source: PMID:40127866 "Collectively, this establishes classical G protein-mediated signaling for ADGRA3."]
+- corroborated by [source: PMID:39718208 "Conversely, Adgra3 overexpression activated the adipose thermogenic program and improved metabolic homeostasis in mice without exogenous ligand."]
 
 So: **ACCEPT** the terms, flag the *provenance* for upgrade to IDA, and add the specific children
 `GO:0007189` (Gs) and `GO:0007193` (Gi) as `NEW`. Same lesson as ACBD3's `GO:0000062` — a
@@ -160,16 +150,12 @@ domain-derived annotation that eight rounds of scepticism argued against turned 
 
 Two negatives from the same paper, which is why no Wnt term is proposed:
 
-- [PMID:40127866 "No transcriptional activation was observed in an assay of downstream β-catenin
-  activity."]
-- [PMID:40127866 "Collectively, this suggests that ADGRA3 is capable of activating Gai signaling
-  axes independently of DVL presence."]
+- [source: PMID:40127866 "No transcriptional activation was observed in an assay of downstream β-catenin activity."]
+- [source: PMID:40127866 "Collectively, this suggests that ADGRA3 is capable of activating Gai signaling axes independently of DVL presence."]
 
 But these do **not** close the PCP question, and I read the surrounding paragraphs before relying on
 them (the ACTR10 rule). β-catenin is the *canonical* branch; PCP is not. And the same group that
-showed the polarity role also detected DVL binding: [PMID:36089063 "GPR125 appears to also interact
-with Dvl1 but mainly in a PBM-independent manner, in contrast to the absolute requirement of the PBM
-for its binding to Dlg1."]. Hence `UNDECIDED`-in-spirit: recorded as a `knowledge_gap`, not as a
+showed the polarity role also detected DVL binding: [source: PMID:36089063 "GPR125 appears to also interact with Dvl1 but mainly in a PBM-independent manner, in contrast to the absolute requirement of the PBM for its binding to Dlg1."]. Hence `UNDECIDED`-in-spirit: recorded as a `knowledge_gap`, not as a
 verdict in either direction.
 
 ## 7. UniProt still contradicts itself on cleavage — correction request, not a GO action
@@ -185,13 +171,9 @@ CC       region. {ECO:0000305}.
 
 `ECO:0000305` is a curator inference, and it was tested and refuted:
 
-- [PMID:36089063 "In the present study, we show that human GPR125, expressed in kidney epithelial
-  Madin-Darby canine kidney (MDCK) cells and embryonic kidney HEK293 cells, undergoes
-  cis-autoproteolysis at the atypical GPS during an early stage of receptor biosynthesis."]
-- [PMID:36089063 "GPR125 has been predicted to be noncleavable in the GAIN domain because of its
-  atypical GPS motif (Ser736-Leu737-Ser738) but not the canonical one (His-Leu/Ile-Ser/Thr)"]
-- and independently [PMID:40127866 "The GPS in most ADGRA3 vertebrate orthologs is SL|S/G (where |
-  denotes the potential cleavage point)."]
+- [source: PMID:36089063 "In the present study, we show that human GPR125, expressed in kidney epithelial Madin-Darby canine kidney (MDCK) cells and embryonic kidney HEK293 cells, undergoes cis-autoproteolysis at the atypical GPS during an early stage of receptor biosynthesis."]
+- [source: PMID:36089063 "GPR125 has been predicted to be noncleavable in the GAIN domain because of its atypical GPS motif (Ser736-Leu737-Ser738) but not the canonical one (His-Leu/Ile-Ser/Thr)"]
+- and independently [source: PMID:40127866 "The GPS in most ADGRA3 vertebrate orthologs is SL|S/G (where | denotes the potential cleavage point)."]
 
 Alanine substitution of the S736/L737/S738 tripeptide abolishes cleavage, so the atypical motif *is*
 the site. Filed as a UniProt correction request in `suggested_questions`, plus a second one for the
@@ -223,13 +205,9 @@ All three → **MODIFY → `GO:0005886`**, each for its own reason:
 - **IEA** (`GO_REF:0000120`): WITH/FROM includes `UniProtKB-SubCell:SL-0162`, i.e. it is the machine
   reflection of the same by-similarity UniProt line.
 - **TAS** (`PMID:15203201`): the paper's only bearing on the term is the definitional
-  [PMID:15203201 "The adhesion G-protein-coupled receptors (GPCRs) (also termed LN-7TM or EGF-7TM
-  receptors) are membrane-bound proteins with long N-termini containing multiple domains."].
+  [source: PMID:15203201 "The adhesion G-protein-coupled receptors (GPCRs) (also termed LN-7TM or EGF-7TM receptors) are membrane-bound proteins with long N-termini containing multiple domains."].
 
-Human localisation is settled well below all of these: [PMID:31659746 "In summary, GPR125 is mainly
-expressed on the cell surface and undergoes constitutive internalization under physiological
-temperatures"] and [PMID:36089063 "in polarized MDCK cells, GPR125 is exclusively recruited to the
-basolateral domain of the plasma membrane"].
+Human localisation is settled well below all of these: [source: PMID:31659746 "In summary, GPR125 is mainly expressed on the cell surface and undergoes constitutive internalization under physiological temperatures"] and [source: PMID:36089063 "in polarized MDCK cells, GPR125 is exclusively recruited to the basolateral domain of the plasma membrane"].
 
 ## 9. `GO:0009897` — checked for the ACTR8 projection artefact, negative
 
@@ -282,22 +260,19 @@ their labels:
 One honest caveat, recorded rather than smoothed away: `GO:0031623`'s **definition** says the process
 "begins when cell surface receptors are monoubiquitinated following ligand-induced activation", and
 ADGRA3's internalisation is neither ligand-induced nor β-arrestin-dependent
-[PMID:31659746 "Moreover, we show that the internalization of GPR125 happens in a
-β‐arrestin−independent, but TfR1 colocalizing/clathrin‐dependent manner."]. GO's curated usage is
+[source: PMID:31659746 "Moreover, we show that the internalization of GPR125 happens in a β‐arrestin−independent, but TfR1 colocalizing/clathrin‐dependent manner."]. GO's curated usage is
 plainly broader than its own definition here — TFRC is the proof — so the term is used as curators
 use it, and the definition/usage mismatch is filed as an ontology question rather than being quietly
 ignored.
 
 Evidence is IDA on the human protein: surface ELISA on non-permeabilised HEK293 cells, loss of
 surface signal over 30 min at 37 °C, and appearance in puncta overlapping GFP-TfR1
-[PMID:31659746 "These data support that the constitutive internalization of GPR125 contributes to
-its biological functions by controlling receptor surface expression"].
+[source: PMID:31659746 "These data support that the constitutive internalization of GPR125 contributes to its biological functions by controlling receptor surface expression"].
 
 ## 11. Provenance discipline on the `NEW` rows
 
 `GO:0045197` is deliberately **ISS, not IMP**. The polarity loss-of-function
-[PMID:36089063 "GPR125 is indispensable for correct cystogenesis and mitotic spindle orientation in
-3D-cultured MDCK cells, indicating its crucial role in epithelial apicobasal polarization."] used
+[source: PMID:36089063 "GPR125 is indispensable for correct cystogenesis and mitotic spindle orientation in 3D-cultured MDCK cells, indicating its crucial role in epithelial apicobasal polarization."] used
 CRISPR knockout and siRNA against **endogenous canine Gpr125** in MDCK cells. The human protein
 supplies the molecular arm (ETTV-dependent DLG1 binding, basolateral targeting) but was not the
 perturbed gene. `supporting_entities: [UniProtKB:A0A8I3MZC6]` — the canine ADGRA3 entry, unreviewed

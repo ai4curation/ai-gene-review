@@ -17,8 +17,7 @@ with release of CoA:
 Substrate preference (distinguishes FAR2 from FAR1): FAR2 prefers **saturated** C16/C18
 acyl-CoA, whereas FAR1 accepts both saturated and unsaturated C16/C18.
 
-- [PMID:15220348 "FAR1 preferred saturated and unsaturated fatty acids of 16 or 18 carbons
-  as substrates, whereas FAR2 preferred saturated fatty acids of 16 or 18 carbons."]
+- [source: PMID:15220348 "FAR1 preferred saturated and unsaturated fatty acids of 16 or 18 carbons as substrates, whereas FAR2 preferred saturated fatty acids of 16 or 18 carbons."]
 - UniProt FUNCTION: "Catalyzes the reduction of saturated but not unsaturated C16 or C18
   fatty acyl-CoA to fatty alcohols" and "A lower activity can be observed with shorter fatty
   acyl-CoA substrates" [file:human/FAR2/FAR2-uniprot.txt].
@@ -34,8 +33,7 @@ acyl-CoA, whereas FAR1 accepts both saturated and unsaturated C16/C18.
 
 Fatty alcohols made by FAR2 feed wax monoester and ether-lipid (plasmalogen) biosynthesis.
 
-- [PMID:15220348 "The conversion of fatty acids to fatty alcohols is required for the
-  synthesis of wax monoesters and ether lipids."]
+- [source: PMID:15220348 "The conversion of fatty acids to fatty alcohols is required for the synthesis of wax monoesters and ether lipids."]
 - UniProt FUNCTION: "Involved in the production of ether lipids/plasmalogens and wax
   monoesters whose synthesis requires FAls as substrates" [file:human/FAR2/FAR2-uniprot.txt].
 - Reactome R-HSA-9640463 (Wax biosynthesis): "FAR1 and FAR2 catalyze the reduction of fatty
@@ -51,8 +49,7 @@ catalytic region and a short peroxisomal-lumen C-terminal tail.
   [file:human/FAR2/FAR2-uniprot.txt].
 - UniProt topology: TOPO_DOM 1..464 Cytoplasmic; TRANSMEM 465..484; TOPO_DOM 485..515
   Peroxisomal [file:human/FAR2/FAR2-uniprot.txt].
-- [PMID:15220348 "Confocal light microscopy indicated that FAR1 and FAR2 were localized in
-  the peroxisome."]
+- [source: PMID:15220348 "Confocal light microscopy indicated that FAR1 and FAR2 were localized in the peroxisome."]
 - PMID:24108123 primarily characterizes FAR1 topogenesis (peroxisomal tail-anchored protein,
   Pex19p-dependent targeting). FAR2 appears mainly as a comparator ("Far1, but not Far2, was
   preferentially degraded in response to the cellular level of plasmalogens"); the curator's
@@ -63,9 +60,7 @@ catalytic region and a short peroxisomal-lumen C-terminal tail.
 
 FAR2 mRNA is restricted; most abundant in eyelid (meibomian glands) and present in brain.
 
-- [PMID:15220348 "The FAR2 mRNA was more restricted in distribution and most abundant in the
-  eyelid, which contains wax-laden meibomian glands. Both FAR mRNAs were present in the
-  brain, a tissue rich in ether lipids."]
+- [source: PMID:15220348 "The FAR2 mRNA was more restricted in distribution and most abundant in the eyelid, which contains wax-laden meibomian glands. Both FAR mRNAs were present in the brain, a tissue rich in ether lipids."]
 - Meibum relevance (dry eye) is developed in PMID:35238077 (title: "Formation of fatty
   alcohols-components of meibum lipids-by the fatty acyl-CoA reductase FAR2 is essential for
   dry eye prevention"), not cached locally.

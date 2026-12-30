@@ -22,9 +22,7 @@ membrane. The complex is `α + β2 + μ2 + σ2`; UniProt states it directly:
 AP-2 assembles hierarchically from two hemicomplexes, α/σ2 and β2/μ2, and σ2 is the
 obligate partner of the α trunk. The two cargo-binding sites are non-overlapping and sit
 on different subunits: μ2 reads tyrosine-based YxxΦ signals, while the acidic dileucine
-signal is read by the α/σ2 pair [PMID:42234739 "AP-2 is composed of two large subunits (α
-and β2), a medium subunit (μ2), and a small subunit (σ2) that assemble hierarchically from
-hemicomplexes (α/σ2 and β2/μ2) before forming the final heterotetramer"].
+signal is read by the α/σ2 pair [source: PMID:42234739 "AP-2 is composed of two large subunits (α and β2), a medium subunit (μ2), and a small subunit (σ2) that assemble hierarchically from hemicomplexes (α/σ2 and β2/μ2) before forming the final heterotetramer"].
 
 ## 2. The subunit-level molecular function: sigma2 builds the dileucine pockets
 
@@ -32,24 +30,24 @@ This is the point that most of AP2S1's GO record misses, and it is settled struc
 Kelly et al. co-crystallised the 200 kDa AP2 core with the CD4 dileucine peptide and found
 that **the leucines bind sigma2 itself**:
 
-> [PMID:19140243 "The major recognition events are the two leucine residues binding in hydrophobic pockets on σ2."]
+> [source: PMID:19140243 "The major recognition events are the two leucine residues binding in hydrophobic pockets on σ2."]
 
-> [PMID:19140243 "binds in two adjacent hydrophobic pockets on the small σ2 subunit that are lined by a number of hydrophobic residues"]
+> [source: PMID:19140243 "binds in two adjacent hydrophobic pockets on the small σ2 subunit that are lined by a number of hydrophobic residues"]
 
 The pockets were mapped by mutagenesis, with binding measured against motifs displayed on
 PtdIns(4,5)P2 liposomes:
 
-> [PMID:19140243 "Mutation of a number of these to hydrophilic residues (σ2L65S, σ2V88D, σ2V98S or σ2L103S), or filling in the pocket by replacement of σ2A63 or σ2N92 with tryptophan, strongly inhibited binding of recombinant AP2 core complexes to different dileucine motifs"]
+> [source: PMID:19140243 "Mutation of a number of these to hydrophilic residues (σ2L65S, σ2V88D, σ2V98S or σ2L103S), or filling in the pocket by replacement of σ2A63 or σ2N92 with tryptophan, strongly inhibited binding of recombinant AP2 core complexes to different dileucine motifs"]
 
-> [PMID:19140243 "The KD for wild-type AP2 binding to the CD4 dileucine motif was 0.85 μM, whilst the σ2V88 and σ2L103 mutations reduced binding to below detectable levels."]
+> [source: PMID:19140243 "The KD for wild-type AP2 binding to the CD4 dileucine motif was 0.85 μM, whilst the σ2V88 and σ2L103 mutations reduced binding to below detectable levels."]
 
 The specificity control matters: the same mutant cores bound PtdIns(4,5)P2 and the TGN38
 YxxΦ motif normally, so the defect is in the dileucine site rather than in folding
-[PMID:19140243 "In contrast, the binding of wild-type and mutant AP2 cores to PtdIns4,5P2 and to YxxΦ was unaffected"].
+[source: PMID:19140243 "In contrast, the binding of wild-type and mutant AP2 cores to PtdIns4,5P2 and to YxxΦ was unaffected"].
 
 The basic L-4 patch is shared between subunits, and this is where Arg15 sits:
 
-> [PMID:19140243 "A double mutant in σ2R15 and αR21 decreased binding to the dileucine motif by around an order of magnitude"]
+> [source: PMID:19140243 "A double mutant in σ2R15 and αR21 decreased binding to the dileucine motif by around an order of magnitude"]
 
 **Ontology gap.** There is no GO molecular function for acidic dileucine
 (`[DE]xxxL[LI]`) sorting-signal binding. The nearest term, GO:0089710 *endocytic targeting
@@ -78,15 +76,15 @@ Findings (`RESULTS.md`, `results.json`):
   so the transfer is exact and needs no alignment step. Checked, not assumed.
 - MAFFT L-INS-i alignment of the eight human sigma subunits (AP2S1, AP1S1, AP1S2, AP1S3,
   AP3S1, AP3S2, AP4S1, AP5S1): **R15 is invariant in all eight**, confirming Nesbit's
-  statement [PMID:23222959 "which is evolutionarily conserved in all AP2σ2 subunit orthologues and human AP sigma subunit paralogues"].
+  statement [source: PMID:23222959 "which is evolutionarily conserved in all AP2σ2 subunit orthologues and human AP sigma subunit paralogues"].
   Restricted to the AP-1 to AP-4 sigmas (the scope of Kelly's own conservation claim),
   15R, 63A, 65L, 88V and 98V are invariant — again matching the paper
-  [PMID:19140243 "most of which are conserved in all σ subunits from APs 1-4 in species from yeast to mammals"].
+  [source: PMID:19140243 "most of which are conserved in all σ subunits from APs 1-4 in species from yeast to mammals"].
 - One position is **AP2S1-specific among the AP-1 to AP-4 sigmas: N92**, where every other
   paralogue carries D. N97 (3/7) and L103 (3/7) are also variable. So the pocket is mostly
   a family-wide feature with a small AP-2-specific rim — consistent with AP-2 showing
   broader dileucine tolerance than AP-1/AP-3
-  [PMID:19140243 "the increased tolerance of AP2 for alterations in residues adjacent to the L"].
+  [source: PMID:19140243 "the increased tolerance of AP2 for alterations in residues adjacent to the L"].
 
 These are encoded as eight `RETAINED` residue claims with `method: STRUCTURE`, `anchor`
 mouse P62743 (the chain in the co-crystal) and `target` human P53680, both stated as
@@ -98,28 +96,28 @@ UniProt positions rather than alignment columns. All eight pass
 Heterozygous missense mutations at Arg15 — and only at Arg15 in the original series —
 cause familial hypocalciuric hypercalcaemia type 3:
 
-> [PMID:23222959 "missense mutations of AP2 σ subunit (AP2S1) affecting Arg15, which forms key contacts with dileucine-based motifs of CCV cargo proteins, result in familial hypocalciuric hypercalcemia type 3 (FHH3), an extracellular calcium homeostasis disorder affecting the parathyroids, kidneys and bone"]
+> [source: PMID:23222959 "missense mutations of AP2 σ subunit (AP2S1) affecting Arg15, which forms key contacts with dileucine-based motifs of CCV cargo proteins, result in familial hypocalciuric hypercalcemia type 3 (FHH3), an extracellular calcium homeostasis disorder affecting the parathyroids, kidneys and bone"]
 
-> [PMID:23222959 "AP2S1 mutations decreased the sensitivity of CaSR-expressing cells to extracellular calcium and reduced CaSR endocytosis"]
+> [source: PMID:23222959 "AP2S1 mutations decreased the sensitivity of CaSR-expressing cells to extracellular calcium and reduced CaSR endocytosis"]
 
 The mechanism runs through the dileucine site: CaSR carries a variant dileucine motif
 (RHQPLL, residues 1009-1014) in its cytoplasmic tail, and removing it phenocopies the
 AP2S1 mutation. A 2025 study made the motif dependence explicit
-[PMID:40510119 "we demonstrate that a dileucine endocytic motif is required for directing CaSR to dynamic spatiotemporal pathways by interacting with the adaptor protein-2 σ-subunit, which is mutated in hypercalcemic patients"].
+[source: PMID:40510119 "we demonstrate that a dileucine endocytic motif is required for directing CaSR to dynamic spatiotemporal pathways by interacting with the adaptor protein-2 σ-subunit, which is mutated in hypercalcemic patients"].
 
 Follow-up genetics and mouse work:
 
 - 17/65 further FHH probands carried Arg15 mutations, all three alleles acting
-  dominant-negatively [PMID:26082470 "All three FHH3-causing AP2σ2 mutations impaired CaSR signal transduction in a dominant-negative manner."]
+  dominant-negatively [source: PMID:26082470 "All three FHH3-causing AP2σ2 mutations impaired CaSR signal transduction in a dominant-negative manner."]
 - An exome survey found a second class of AP2σ variants away from Arg15
-  [PMID:29325022 "the Thr112Met, Met117Ile and Glu142Lys variants, located in the AP2σ α4-α5 helical region that forms an interface with AP2α, impaired CaSR-mediated intracellular calcium (Cai2+) signalling"]
+  [source: PMID:29325022 "the Thr112Met, Met117Ile and Glu142Lys variants, located in the AP2σ α4-α5 helical region that forms an interface with AP2α, impaired CaSR-mediated intracellular calcium (Cai2+) signalling"]
 - Knock-in mice reproduce the human disease and show the mutation damages complex assembly
   as well as cargo binding
-  [PMID:33729479 "Co-immunoprecipitation studies showed that the AP2S1 p.Arg15Leu mutation impaired protein-protein interactions between AP2σ2 and the other AP2 subunits, and also with the CaSR."]
-  Homozygotes die perinatally [PMID:33729479 "Homozygous (Ap2s1L15/L15) mice invariably died perinatally."]
+  [source: PMID:33729479 "Co-immunoprecipitation studies showed that the AP2S1 p.Arg15Leu mutation impaired protein-protein interactions between AP2σ2 and the other AP2 subunits, and also with the CaSR."]
+  Homozygotes die perinatally [source: PMID:33729479 "Homozygous (Ap2s1L15/L15) mice invariably died perinatally."]
 - An independent ENU allele that deletes 17 conserved residues is embryonic lethal when
   homozygous, establishing that the subunit is essential
-  [PMID:29479578 "However, homozygous Ap2s1del17/del17 mice were non-viable and died between embryonic days 3.5 and 9.5"],
+  [source: PMID:29479578 "However, homozygous Ap2s1del17/del17 mice were non-viable and died between embryonic days 3.5 and 9.5"],
   while heterozygotes are haplosufficient with normal calcium handling.
 
 Note the asymmetry worth keeping in mind when reading the GO record: AP2S1 loss is
@@ -142,24 +140,24 @@ about sigma2. UniProt does record `NbExp=12` for the pair, which is replication 
 measurement — but the focused mechanistic study shows the association is **not** a direct
 sigma2 activity:
 
-> [PMID:31353312 "Interestingly, while the σ2 subunit itself did not associate with AAGAB in co-IP, it interacted with AAGAB when the α subunit was co-expressed"]
+> [source: PMID:31353312 "Interestingly, while the σ2 subunit itself did not associate with AAGAB in co-IP, it interacted with AAGAB when the α subunit was co-expressed"]
 
-> [PMID:31353312 "We observed that the σ2 subunit interacted stoichiometrically with AAGAB and the α subunit"]
+> [source: PMID:31353312 "We observed that the σ2 subunit interacted stoichiometrically with AAGAB and the α subunit"]
 
 So what exists is an α:σ2:AAGAB assembly intermediate, not a σ2–AAGAB binding activity.
 The same paper independently confirms AP2S1's requirement in CME
-[PMID:31353312 "the uptake of the cargo reporter was abolished in AAGAB KO cells or cells deficient in AP2S1, which encodes the σ2 subunit of AP2 adaptor"].
+[source: PMID:31353312 "the uptake of the cargo reporter was abolished in AAGAB KO cells or cells deficient in AP2S1, which encodes the σ2 subunit of AP2 adaptor"].
 
 **CCDC32.** Only two entities carry PMID:33859415, so this row is a focused finding rather
 than a projection. The cached record is abstract-only and names the gene by its old symbol
-[PMID:33859415 "We also show that C15orf57 encodes a protein that binds the AP2 complex, localizes to clathrin-coated pits and enables efficient transferrin uptake."];
+[source: PMID:33859415 "We also show that C15orf57 encodes a protein that binds the AP2 complex, localizes to clathrin-coated pits and enables efficient transferrin uptake."];
 UniProt's curated SUBUNIT line, written from the full text, says the interaction is direct.
 The 2026 structural study then shows precisely how CCDC32 engages sigma2 — through a
 canonical dileucine cargo motif, i.e. the very site described in §2:
 
-> [PMID:42234739 "CCDC32 contains two other binding sites for the α/σ2 core, a canonical dileucine cargo motif and an α-helical domain that mimics an intramolecular interaction in the α subunit."]
+> [source: PMID:42234739 "CCDC32 contains two other binding sites for the α/σ2 core, a canonical dileucine cargo motif and an α-helical domain that mimics an intramolecular interaction in the α subunit."]
 
-> [PMID:42234739 "In addition, two amphipathic helices in CCDC32 bind to the α/σ2 heterodimer."]
+> [source: PMID:42234739 "In addition, two amphipathic helices in CCDC32 bind to the α/σ2 heterodimer."]
 
 Both partners therefore point back to the same molecular activity, and neither can be
 expressed as an informative GO MF today. The bare `protein binding` rows are marked
@@ -257,7 +255,7 @@ Projection counts (QuickGO by reference, fully paginated, distinct **entities** 
   AP2A1, AP2A2, AP2B1, AP2M1 and AP2S1 each receive the *identical* triple
   {GO:0030122, GO:0035615, GO:0072583} as TAS. One reference, one complex-level statement,
   five copies. The paper's experiments are entirely on μ2
-  [PMID:12121421 "We show that recognition of the FDNPVY signal is mediated by a binding site in the mu2-subunit that is distinct from the site for the more general YppØ sorting signal"].
+  [source: PMID:12121421 "We show that recognition of the FDNPVY signal is mediated by a binding site in the mu2-subunit that is distinct from the site for the more general YppØ sorting signal"].
   The conclusions are right for sigma2 anyway, but the evidence for them lives elsewhere
   (§2), so those rows are accepted while naming their real grounding.
 - The four ComplexPortal NAS references (PMID:12086608, PMID:29184887, PMID:31671891,
@@ -279,7 +277,7 @@ Three rows (NAS, IDA, IMP) give `GO:0048488 synaptic vesicle endocytosis` from M
 2000. The paper identifies a DLL clathrin-assembly motif and works with AP-2 purified from
 bovine brain plus a peptide from the **β2** subunit (`examined a DLL-containing peptide from
 the b2 subunit of AP-2`), microinjected into squid giant presynaptic terminals
-[PMID:11102472 "Microinjection of these peptides into squid giant presynaptic terminals reversibly blocked synaptic transmission and inhibited synaptic vesicle endocytosis by preventing coated pit formation at the plasma"].
+[source: PMID:11102472 "Microinjection of these peptides into squid giant presynaptic terminals reversibly blocked synaptic transmission and inhibited synaptic vesicle endocytosis by preventing coated pit formation at the plasma"].
 Sigma2 is never assayed separately; the assayed object is the intact complex, of which
 sigma2 is an obligate subunit. That is a legitimate complex-level annotation and no reason
 to overrule the curator — but it is not evidence of a sigma2-specific synaptic role, and
@@ -350,14 +348,14 @@ complex membership rather than contradicted by it.
   abstract-only and the study is on the complex.
 - **APP degradation / late-endosome-to-lysosome fusion.** AP2S1 knockdown lowers APP and Aβ
   via enhanced LE-lysosome fusion, and the authors state the effect is *not* endocytic
-  [PMID:36412210 "This effect was unrelated to endocytosis but involved lysosomal degradation."].
+  [source: PMID:36412210 "This effect was unrelated to endocytosis but involved lysosomal degradation."].
   This is a single-laboratory finding that would, if generalised, be a second and quite
   different function. It is recorded as a knowledge gap rather than annotated: the paper
   localises APP, not AP2S1, to the late endosome, and it does not argue that sigma2 acts
   there. It is also, notably, *not* what the five Reactome GO:0036020 rows assert — those
   come from coated-vesicle compartment inheritance and predate the paper.
 - **Behaviour.** Zebrafish `ap2s1` supports acoustically evoked habituation learning
-  [PMID:38550987 "Here, we show that multiple AP2 subunits regulate acoustically evoked behavior selection and habituation learning in zebrafish."].
+  [source: PMID:38550987 "Here, we show that multiple AP2 subunits regulate acoustically evoked behavior selection and habituation learning in zebrafish."].
   Non-human, complex-level, and well downstream of the molecular function; not annotated.
 - **Phosphorylation.** UniProt records `MOD_RES 140 /note="Phosphoserine"` from a
   large-scale study (PubMed:18691976). A PTM the protein carries is not an activity and
@@ -414,8 +412,8 @@ signaling pathway` and `GO:0009968 negative regulation of signal transduction` (
 ancestor closure). Annotating AP2S1 to it would therefore assert that sigma2 negatively
 regulates GPCR signalling — and the FHH3 data say the opposite direction: loss of AP2σ2
 function *reduces* CaSR signalling, giving a rightward EC50 shift
-[PMID:23222959 "This revealed that expression of all three mutant AP2σ2s led to a rightward shift in the concentration–response curves"],
+[source: PMID:23222959 "This revealed that expression of all three mutant AP2σ2s led to a rightward shift in the concentration–response curves"],
 consistent with a separate line of work showing CaSR signals from internalized endosomal
-compartments [PMID:40510119 "From early endosomes, internalized CaSR is targeted to spatially distinct pathways involving early-to-recycling and late endosomes, to direct compartment-specific signals and regulate GPCR forward trafficking."].
+compartments [source: PMID:40510119 "From early endosomes, internalized CaSR is targeted to spatially distinct pathways involving early-to-recycling and late endosomes, to direct compartment-specific signals and regulate GPCR forward trafficking."].
 Adding the term would import a sign-inverted regulatory claim through the ontology's own
 closure. Recorded as an ONTOLOGY knowledge gap instead of annotated.

@@ -12,8 +12,8 @@ committing flux toward cholic acid rather than chenodeoxycholic acid, thereby se
 cholic-acid : CDCA ratio and the hydrophobicity/solubility properties of the bile-acid pool.
 
 - Sterol 12-alpha-hydroxylase, controls the CA:CDCA balance
-  [PMID:10051404 "Sterol 12alpha-hydroxylase (CYP8B1) is a hepatic cytochrome P-450 that controls"]
-  [PMID:10051404 "the ratio of cholic acid over chenodeoxycholic acid in bile and thus controls"]
+  [source: PMID:10051404 "Sterol 12alpha-hydroxylase (CYP8B1) is a hepatic cytochrome P-450 that controls"]
+  [source: PMID:10051404 "the ratio of cholic acid over chenodeoxycholic acid in bile and thus controls"]
   (the sentence continues "the solubility of cholesterol").
 - UniProt FUNCTION: "Sterol 12-alpha-hydroxylase involved in primary bile acid"
   biosynthesis by catalyzing "the 12alpha-hydroxylation of key" intermediates
@@ -62,8 +62,7 @@ go.db that GO:0008397 is in the molecular_function branch, is_a monooxygenase ac
 
 ## Localization / cofactor
 
-- ER membrane, single-pass; also microsome membrane [file:human/CYP8B1/CYP8B1-uniprot.txt,
-  "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"]. Reactome R-HSA-192157 also states
+- ER membrane, single-pass; also microsome membrane [source: file:human/CYP8B1/CYP8B1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"]. Reactome R-HSA-192157 also states
   the enzyme is "associated with the endoplasmic reticulum membrane".
 - Heme cofactor (ChEBI:30413), axial Fe-binding residue at position 440 ("axial binding
   residue"); iron ion binding is intrinsic to the P450 heme-thiolate center.
@@ -97,8 +96,7 @@ Weakly-supported / peripheral:
   of the monooxygenase reaction, but "oxygen binding" (a carrier-type MF) is not the enzyme's
   informative function. The cited abstract does not describe O2-binding assays. MARK_AS_OVER_ANNOTATED.
 - BP response to nutrient levels (GO:0031667): rat-ortholog IEA/Ensembl. CYP8B1 mRNA is induced
-  by starvation in mouse [PMID:10051404 "a potent induction of CYP8B1 mRNA was observed upon
-  starvation of mice"], so a regulatory response is plausible; keep as non-core.
+  by starvation in mouse [source: PMID:10051404 "a potent induction of CYP8B1 mRNA was observed upon starvation of mice"], so a regulatory response is plausible; keep as non-core.
 - BP response to cholesterol (GO:0070723): rat-ortholog IEA/Ensembl; plausible (cholesterol/
   bile-acid feedback) but not directly evidenced here; non-core.
 - BP positive regulation of intestinal cholesterol absorption (GO:0045797): ISS from mouse

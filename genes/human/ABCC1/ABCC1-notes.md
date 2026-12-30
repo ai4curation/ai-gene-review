@@ -8,11 +8,11 @@ family, conjugate transporter (TC 3.A.1.208) subfamily. EC 7.6.2.- (7.6.2.2, 7.6
 
 ABCC1/MRP1 is a primary-active (ATP-hydrolysis-driven) efflux pump for organic anions. It was
 cloned from the doxorubicin-selected multidrug-resistant lung-cancer line H69AR as an
-overexpressed ABC transporter [PMID:1360704 "member of the ATP-binding cassette transmembrane transporter superfamily"].
+overexpressed ABC transporter [source: PMID:1360704 "member of the ATP-binding cassette transmembrane transporter superfamily"].
 The prototypical, highest-affinity endogenous substrate is the glutathione S-conjugate
-leukotriene C4 (Km ~97 nM) [PMID:7961706 "The endogenous glutathione conjugate LTC4 had the highest affinity for this"].
+leukotriene C4 (Km ~97 nM) [source: PMID:7961706 "The endogenous glutathione conjugate LTC4 had the highest affinity for this"].
 ATP-dependent vesicular transport was demonstrated for LTC4, LTD4, LTE4 and
-S-(2,4-dinitrophenyl)glutathione [PMID:7961706 "ATP-dependent primary-active transport into the vesicles was demonstrated for"].
+S-(2,4-dinitrophenyl)glutathione [source: PMID:7961706 "ATP-dependent primary-active transport into the vesicles was demonstrated for"].
 
 UniProt summarizes the activity as an ATP-dependent transporter that
 "hydrolyzes ATP to enable the active transport of organic" anions conjugated with glutathione,
@@ -24,35 +24,35 @@ prostaglandin A2-glutathione diastereomers, 2'3'-cGAMP, sphingosine-1-phosphate,
 and vincristine.
 
 Substrate breadth / physiological substrates
-[PMID:9426231 "The human multidrug resistance protein MRP1 mediates transport of organic" substrates conjugated to glutathione, glucuronide, or sulfate]:
+[source: PMID:9426231 "The human multidrug resistance protein MRP1 mediates transport of organic"] (substrates conjugated to glutathione, glucuronide, or sulfate):
 glutathione-, glucuronide- and sulfate-conjugates. Basolateral export of GSH-prostaglandin A
 conjugates shown in polarized MDCKII cells, consistent with
-[PMID:9426231 "the lateral localization of human MRP1 in these cells"].
+[source: PMID:9426231 "the lateral localization of human MRP1 in these cells"].
 
 ## Multidrug resistance (drug efflux)
 
 MRP1 confers resistance to a structurally diverse range of drugs. In transfected HEK cells,
-[PMID:9281595 "human MRP has also been shown to be a primary active transporter of a" structurally diverse range of organic anionic conjugates];
+[source: PMID:9281595 "human MRP has also been shown to be a primary active transporter of a"] (structurally diverse range of organic anionic conjugates);
 mouse and human orthologs
-[PMID:9281595 "mrp and MRP conferred similar drug resistance profiles, with the" exception that only MRP conferred resistance to the anthracyclines tested].
+[source: PMID:9281595 "mrp and MRP conferred similar drug resistance profiles, with the"] (exception that only MRP conferred resistance to the anthracyclines tested).
 Many unmodified drugs (vincristine) are co-transported only in the presence of GSH. EC 7.6.2.2
 (ABC-type xenobiotic transporter).
 
 ## Additional (physiologically important but secondary) substrates
 
 - Glutathione / GSSG export: main pathway for GSH release from astrocytes; upregulated by
-  monomeric amyloid-beta [PMID:26200696 "the transporter ABCC1 (also referred to as MRP1) that is the main pathway for GSH release"],
-  [PMID:26200696 "cortical ABCC1 was significantly increased in temporal register with the surge of" Abeta levels].
+  monomeric amyloid-beta [source: PMID:26200696 "the transporter ABCC1 (also referred to as MRP1) that is the main pathway for GSH release"],
+  [source: PMID:26200696 "cortical ABCC1 was significantly increased in temporal register with the surge of"] (Abeta levels).
   UniProt: MRP1 can "export both GSH and its oxidized form GSSG in a protective mechanism"
   "that limits cellular damage especially during oxidative stress" (CC FUNCTION). → redox
   homeostasis / cytoprotection.
 - Sphingosine-1-phosphate (S1P) export from mast cells, independent of degranulation
-  [PMID:17050692 "S1P is exported from mast cells independently of their degranulation"],
+  [source: PMID:17050692 "S1P is exported from mast cells independently of their degranulation"],
   MK571-sensitive; siRNA knockdown reduced surface expression and S1P export; S1P transport
-  [PMID:17050692 "Transport of S1P by ABCC1 influenced migration of mast cells toward antigen but not degranulation"].
+  [source: PMID:17050692 "Transport of S1P by ABCC1 influenced migration of mast cells toward antigen but not degranulation"].
 - 2'3'-cGAMP export: direct ATP-dependent exporter limiting cGAS-STING signaling
-  [PMID:36070769 "we identifed ABCC1 as a direct, ATP-dependent cGAMP exporter in mouse and human cells"],
-  [PMID:36070769 "loss of ABCC1 reduced cGAMP export and potentiated STING signaling"]. (Note: source
+  [source: PMID:36070769 "we identifed ABCC1 as a direct, ATP-dependent cGAMP exporter in mouse and human cells"],
+  [source: PMID:36070769 "loss of ABCC1 reduced cGAMP export and potentiated STING signaling"]. (Note: source
   contains the typo "identifed".)
 - Cobalamin (vitamin B12) export: proposed cellular cobalamin exporter (Beedholm-Ebsen 2010,
   the paper commented on in [PMID:21511966]); reviewed in [PMID:22547309] as part of the B12
@@ -63,12 +63,12 @@ Many unmodified drugs (vincristine) are co-transported only in the presence of G
 
 Multi-pass plasma-membrane protein (extracytosolic N-terminus). In polarized epithelia MRP1 is
 predominantly basolateral:
-- Sertoli cells (blood-testis barrier): [PMID:24130369 "MRP1 was restricted to the basolateral membrane of Sertoli cells"] (IDA, full text, rat/macaque/human).
-- Choroid plexus / blood-CSF barrier: [PMID:25986174 "confirmed basolateral expression of ABCC1"]; functional efflux shown ([PMID:25986174 "Functionality of ABCC1, ABCC4, ABCB1" and ABCG2 could be shown in uptake assays]).
-- Rat BBB: [PMID:18619525 "Mrp1 (Abcc1) appeared primarily abluminal by immunofluorescence"] (i.e. basal/abluminal), and basal-lateral in choroid plexus.
-- Retinal pigment epithelium: present on both surfaces [PMID:31791063 "Most drug transporters showed similar abundance on both RPE surfaces"] (apical + basolateral + lateral IDA).
-- Membrane/plasma-membrane proteomics: NK-cell membrane proteome (HDA, [PMID:19946888]), hCMEC/D3 ([PMID:23137377 "MRP1 and ATA1 were found only in hCMEC/D3 cells"]), RPE plasma membranes ([PMID:28112518 "MRP1, MRP5, GLUT1, 4F2hc, TAUT, CAT1,"]).
-- DFNA77 hearing-loss variant p.Asn590Ser mislocalizes; [PMID:31273342 "wild type was shown only in cytomembrane"].
+- Sertoli cells (blood-testis barrier): [source: PMID:24130369 "MRP1 was restricted to the basolateral membrane of Sertoli cells"] (IDA, full text, rat/macaque/human).
+- Choroid plexus / blood-CSF barrier: [source: PMID:25986174 "confirmed basolateral expression of ABCC1"]; functional efflux shown ([source: PMID:25986174 "Functionality of ABCC1, ABCC4, ABCB1"] (and ABCG2 could be shown in uptake assays)).
+- Rat BBB: [source: PMID:18619525 "Mrp1 (Abcc1) appeared primarily abluminal by immunofluorescence"] (i.e. basal/abluminal), and basal-lateral in choroid plexus.
+- Retinal pigment epithelium: present on both surfaces [source: PMID:31791063 "Most drug transporters showed similar abundance on both RPE surfaces"] (apical + basolateral + lateral IDA).
+- Membrane/plasma-membrane proteomics: NK-cell membrane proteome (HDA, [PMID:19946888]), hCMEC/D3 ([source: PMID:23137377 "MRP1 and ATA1 were found only in hCMEC/D3 cells"]), RPE plasma membranes ([source: PMID:28112518 "MRP1, MRP5, GLUT1, 4F2hc, TAUT, CAT1,"]).
+- DFNA77 hearing-loss variant p.Asn590Ser mislocalizes; [source: PMID:31273342 "wild type was shown only in cytomembrane"].
 
 Over-annotations / context terms judged non-core or over-annotated:
 - extracellular exosome (HDA, [PMID:20458337]): single large exosome proteome; non-core.

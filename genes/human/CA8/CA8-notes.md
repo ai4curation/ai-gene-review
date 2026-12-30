@@ -22,20 +22,15 @@ PMID:8977131 is Sjöblom et al., *FEBS Lett* 1996;398(2-3):322-5,
 abstract-only in cache (`full_text_available: false`).
 
 The title alone says it, and the abstract is unambiguous:
-[PMID:8977131 "While unmodified CARP is catalytically inactive, the mutant catalyzes CO2
-hydration with a significantly higher efficiency than the mammalian low-activity carbonic
-anhydrase isozyme III."]
+[source: PMID:8977131 "While unmodified CARP is catalytically inactive, the mutant catalyzes CO2 hydration with a significantly higher efficiency than the mammalian low-activity carbonic anhydrase isozyme III."]
 
 The whole point of the paper is that you have to **engineer** two substitutions
 (Arg117→His, Glu115→Gln) to get activity:
-[PMID:8977131 "By introducing two mutations, Arg117 --> His and Glu115 --> Gln, we created
-a metal-binding center homologous to that in the carbonic anhydrases from the animal
-kingdom."]
+[source: PMID:8977131 "By introducing two mutations, Arg117 --> His and Glu115 --> Gln, we created a metal-binding center homologous to that in the carbonic anhydrases from the animal kingdom."]
 
 And the same sentence that establishes zinc binding establishes it **for the mutant, by
 contrast with the wild-type**:
-[PMID:8977131 "In contrast to unmodified CARP, this double mutant was isolated as a 1:1
-zinc-protein complex."]
+[source: PMID:8977131 "In contrast to unmodified CARP, this double mutant was isolated as a 1:1 zinc-protein complex."]
 
 So the PINC TAS for `GO:0004089` is a misannotation of the very paper it cites: the source
 reports the *absence* of the activity in the wild-type protein. That also disposes of the
@@ -53,11 +48,7 @@ and PINC used this paper for the human entry in the first place.)
   instead of the conserved His which is a zinc-binding residue. It is therefore expected
   that this protein lacks carbonic anhydrase activity.`
 - HGNC name: "carbonic anhydrase 8 (**inactive**)".
-- [PMID:32316137 "Human carbonic anhydrase 8 (CA-VIII) is an acatalytic isoform of the α
-  -CA family."] and [PMID:32316137 "Though the protein cannot hydrate CO2, CA-VIII is
-  essential for calcium (Ca2+) homeostasis within the body, and achieves this by
-  allosterically inhibiting the binding of inositol 1,4,5-triphosphate (IP3) to the IP3
-  receptor type 1 (ITPR1) protein."]
+- [source: PMID:32316137 "Human carbonic anhydrase 8 (CA-VIII) is an acatalytic isoform of the α -CA family."] and [source: PMID:32316137 "Though the protein cannot hydrate CO2, CA-VIII is essential for calcium (Ca2+) homeostasis within the body, and achieves this by allosterically inhibiting the binding of inositol 1,4,5-triphosphate (IP3) to the IP3 receptor type 1 (ITPR1) protein."]
 - [source: PMID:42268453 "However, carbonic anhydrase VIII (CA VIII) represents a catalytically inactive member of this family due to the absence of one of the three histidine residues"]
 
 **Decision:** `GO:0004089` (both the IEA and the TAS rows — same term must carry the same
@@ -70,41 +61,27 @@ says the opposite of what the TAS asserts.
 The fold is retained and repurposed as a protein-interaction surface. The primary finding
 is Hirota et al., *Biochem J* 2003 (PMID:12611586, verified; abstract-only in cache):
 
-- [PMID:12611586 "Western blot analysis revealed that CARP is expressed exclusively in
-  Purkinje cells of the cerebellum, in which IP(3)R1 is abundantly expressed."]
-- [PMID:12611586 "Using deletion mutagenesis, we established that amino acids 45-291 of
-  CARP are essential for its association with IP(3)R1, and that the CARP-binding site is
-  located within the modulatory domain of IP(3)R1 amino acids 1387-1647."]
-- [PMID:12611586 "CARP inhibits IP(3) binding to IP(3)R1 by reducing the affinity of the
-  receptor for IP(3)."]
+- [source: PMID:12611586 "Western blot analysis revealed that CARP is expressed exclusively in Purkinje cells of the cerebellum, in which IP(3)R1 is abundantly expressed."]
+- [source: PMID:12611586 "Using deletion mutagenesis, we established that amino acids 45-291 of CARP are essential for its association with IP(3)R1, and that the CARP-binding site is located within the modulatory domain of IP(3)R1 amino acids 1387-1647."]
+- [source: PMID:12611586 "CARP inhibits IP(3) binding to IP(3)R1 by reducing the affinity of the receptor for IP(3)."]
 
 Mechanism, restated by the structural work:
-[PMID:32316137 "CA-VIII allosterically inhibits ITPR1 by reducing the receptor’s affinity
-for IP3 without altering the maximum number of ligand binding sites."]
+[source: PMID:32316137 "CA-VIII allosterically inhibits ITPR1 by reducing the receptor’s affinity for IP3 without altering the maximum number of ligand binding sites."]
 
 The interaction is reciprocally validated from the receptor side by Ando et al., *PNAS*
 2018 (PMID:30429331):
-[PMID:30429331 "The SCA29 mutation V1538M within the CA8-binding site of IP3R1 completely
-eliminated its interaction with CA8 and CA8-mediated IP3R1 inhibition."] and
-[PMID:30429331 "Furthermore, pathological mutations in CA8 decreased CA8-mediated
-suppression of IP3R1 by reducing protein stability and the interaction with IP3R1."]
+[source: PMID:30429331 "The SCA29 mutation V1538M within the CA8-binding site of IP3R1 completely eliminated its interaction with CA8 and CA8-mediated IP3R1 inhibition."] and
+[source: PMID:30429331 "Furthermore, pathological mutations in CA8 decreased CA8-mediated suppression of IP3R1 by reducing protein stability and the interaction with IP3R1."]
 This is the strongest part of the case: mutations on *either* side of the interface
 converge on the same functional readout.
 
 Disease: recessive CA8 mutations cause cerebellar ataxia (SCAR34 / CAMRQ3).
-[PMID:19461874 "We demonstrate that the mutation S100P is associated with
-proteasome-mediated degradation, and thus presumably represents a null mutation comparable
-to the Ca8 mutation underlying the previously described waddles mouse, which exhibits
-ataxia and appendicular dystonia."]
+[source: PMID:19461874 "We demonstrate that the mutation S100P is associated with proteasome-mediated degradation, and thus presumably represents a null mutation comparable to the Ca8 mutation underlying the previously described waddles mouse, which exhibits ataxia and appendicular dystonia."]
 
 Directionality: CA8 is a **negative** regulator —
-[PMID:42268453 "CA VIII is thought to act as a negative regulator of IP3R1, reducing
-excessive calcium release and maintaining intracellular calcium homeostasis"], and it acts
+[source: PMID:42268453 "CA VIII is thought to act as a negative regulator of IP3R1, reducing excessive calcium release and maintaining intracellular calcium homeostasis"], and it acts
 on the receptor, not on the ligand:
-[PMID:42268453 "Biochemical and functional studies have demonstrated that CA VIII directly
-interacts with the modulatory domain of IP3R1 rather than binding IP3 itself, thereby
-reducing the sensitivity of IP3R1 to IP3 and influencing calcium release dynamics within
-neurons"]
+[source: PMID:42268453 "Biochemical and functional studies have demonstrated that CA VIII directly interacts with the modulatory domain of IP3R1 rather than binding IP3 itself, thereby reducing the sensitivity of IP3R1 to IP3 and influencing calcium release dynamics within neurons"]
 
 ## Choosing the replacement molecular function
 

@@ -55,52 +55,30 @@ relevant sequence of findings, in their own words:
   contacts μ in AP-1 and AP-2.
 - Reciprocal stability: *"knocking down DKFZp761E198 also decreased the intensity
   of the C14orf108 band, indicating that, like AP μ and β subunits [23],
-  C14orf108 is stabilised by binding to DKFZp761E198."* [PMID:22022230
-  "C14orf108 is stabilised by binding to DKFZp761E198."]
+  C14orf108 is stabilised by binding to DKFZp761E198."* [source: PMID:22022230 "C14orf108 is stabilised by binding to DKFZp761E198."]
 - Phylogeny: the μ homologues resolve into the four known AP clades plus *"an
   additional clade of C14orf108 homologues strongly supported"*, and the
-  concatenated β+μ analysis supports a fifth clade, hence [PMID:22022230 "we
-  suggest that C14orf108 and DKFZp761E198 should be renamed μ5 and β5,
-  respectively, and that the complex that they form should be called AP-5."]
-- AP-5 is ancient but patchily retained: [PMID:22022230 "AP-5 subunits can be
-  found in all five eukaryotic supergroups, but they have been co-ordinately lost
-  in many organisms."] Hirst 2018 names the losses that matter for model-organism
-  curation — [PMID:29381698 "it has been lost from several model organisms,
-  including Drosophila melanogaster, Caenorhabditis elegans, and Saccharomyces
-  cerevisiae"] — and, separately, how little of it there is:
-  [PMID:29381698 "It is expressed at relatively low levels (only about 10,000
-  copies in a HeLa cell, compared with about 300,000–1,000,000 copies for APs 1,
-  2, or 3)"].
-- Not a clathrin adaptor: [PMID:22022230 "AP-5 does not associate with clathrin
-  and is insensitive to brefeldin A."] The fractionation behind that:
-  [PMID:22022230 "C14orf108 partitions approximately equally between membranes
-  and cytosol, indicating that it cycles on and off the membrane; but unlike
-  clathrin and AP-1, it is not enriched—or even detectable—in the CCV fraction."]
+  concatenated β+μ analysis supports a fifth clade, hence [source: PMID:22022230 "we suggest that C14orf108 and DKFZp761E198 should be renamed μ5 and β5, respectively, and that the complex that they form should be called AP-5."]
+- AP-5 is ancient but patchily retained: [source: PMID:22022230 "AP-5 subunits can be found in all five eukaryotic supergroups, but they have been co-ordinately lost in many organisms."] Hirst 2018 names the losses that matter for model-organism
+  curation — [source: PMID:29381698 "it has been lost from several model organisms, including Drosophila melanogaster, Caenorhabditis elegans, and Saccharomyces cerevisiae"] — and, separately, how little of it there is:
+  [source: PMID:29381698 "It is expressed at relatively low levels (only about 10,000 copies in a HeLa cell, compared with about 300,000–1,000,000 copies for APs 1, 2, or 3)"].
+- Not a clathrin adaptor: [source: PMID:22022230 "AP-5 does not associate with clathrin and is insensitive to brefeldin A."] The fractionation behind that:
+  [source: PMID:22022230 "C14orf108 partitions approximately equally between membranes and cytosol, indicating that it cycles on and off the membrane; but unlike clathrin and AP-1, it is not enriched—or even detectable—in the CCV fraction."]
 - The tetramer was completed by σ5 (C20orf29) and ζ (KIAA0415/SPG48); co-IP of
-  GFP-tagged σ5 showed [PMID:22022230 "the anti-GFP antibody not only brings down
-  the construct itself, but also C14orf108 and DKFZp761E198."]
+  GFP-tagged σ5 showed [source: PMID:22022230 "the anti-GFP antibody not only brings down the construct itself, but also C14orf108 and DKFZp761E198."]
 
 The complex is actually a **heterohexamer**. Hirst 2013 (PMID:23825025,
-abstract-only in cache) showed [PMID:23825025 "we show that the four AP-5
-subunits can be coimmunoprecipitated with SPG11 and SPG15, both from cytosol and
-from detergent-extracted membranes, with a stoichiometry of ∼1:1:1:1:1:1."],
-[PMID:23825025 "In addition, AP-5, SPG11, and SPG15 colocalize on a late
-endosomal/lysosomal compartment."] and proposed the architecture:
-[PMID:23825025 "We propose that AP-5, SPG15, and SPG11 form a coat-like complex,
-with AP-5 involved in protein sorting"]. Critically for this review, the
-knockdown series included μ5: [PMID:23825025 "all six knockdowns cause the
-cation-independent mannose 6-phosphate receptor to become trapped in clusters of
-early endosomes."]
+abstract-only in cache) showed [source: PMID:23825025 "we show that the four AP-5 subunits can be coimmunoprecipitated with SPG11 and SPG15, both from cytosol and from detergent-extracted membranes, with a stoichiometry of ∼1:1:1:1:1:1."],
+[source: PMID:23825025 "In addition, AP-5, SPG11, and SPG15 colocalize on a late endosomal/lysosomal compartment."] and proposed the architecture:
+[source: PMID:23825025 "We propose that AP-5, SPG15, and SPG11 form a coat-like complex, with AP-5 involved in protein sorting"]. Critically for this review, the
+knockdown series included μ5: [source: PMID:23825025 "all six knockdowns cause the cation-independent mannose 6-phosphate receptor to become trapped in clusters of early endosomes."]
 
 Mai et al. 2025 (PMID:40175557; **abstract only** in cache, `full_text_available:
-false`) solved it: [PMID:40175557 "SPG11-SPG15 can cooperate with the fifth
-adaptor protein complex (AP5) involved in membrane sorting of late endosomes."],
-[PMID:40175557 "The AP5 complex is in a super-open conformation."],
-[PMID:40175557 "the N-terminal region of SPG11 is required for AP5 complex
-interaction and assembly."] and, the one molecular-activity statement anywhere in
-the AP-5 literature, [PMID:40175557 "AP5-SPG11-SPG15 complex can bind PI3P
-molecules, sense membrane curvature and drive membrane remodeling in vitro"],
-[PMID:40175557 "essential for the initiation of autolysosome tubulation"].
+false`) solved it: [source: PMID:40175557 "SPG11-SPG15 can cooperate with the fifth adaptor protein complex (AP5) involved in membrane sorting of late endosomes."],
+[source: PMID:40175557 "The AP5 complex is in a super-open conformation."],
+[source: PMID:40175557 "the N-terminal region of SPG11 is required for AP5 complex interaction and assembly."] and, the one molecular-activity statement anywhere in
+the AP-5 literature, [source: PMID:40175557 "AP5-SPG11-SPG15 complex can bind PI3P molecules, sense membrane curvature and drive membrane remodeling in vitro"],
+[source: PMID:40175557 "essential for the initiation of autolysosome tubulation"].
 
 I checked the depositions behind that paper directly (RCSB REST,
 `data.rcsb.org/rest/v1/core/entry/…`): **8YAB** ("AP5 complex bound to
@@ -136,19 +114,11 @@ separated the two.
 **Evidence that is about AP-5 or the hexamer, with μ5 inferred**
 
 - Hirst 2015 (PMID:26085577): three *AP5Z1*-nonsense patient fibroblast lines,
-  [PMID:26085577 "complete loss of AP-5 ζ protein and a reduction in the
-  associated AP-5"] µ5 protein, because [PMID:26085577 "concomitant reduction in
-  levels of µ5 compared with controls, which is due to protein instability of AP
-  subunits that occurs in the absence of complex assembly"]. Phenotype:
-  multilamellar endolysosomal storage, hence [PMID:26085577 "AP-5 deficiency
-  represents a new type of LSDs"].
+  [source: PMID:26085577 "complete loss of AP-5 ζ protein and a reduction in the associated AP-5"] µ5 protein, because [source: PMID:26085577 "concomitant reduction in levels of µ5 compared with controls, which is due to protein instability of AP subunits that occurs in the absence of complex assembly"]. Phenotype:
+  multilamellar endolysosomal storage, hence [source: PMID:26085577 "AP-5 deficiency represents a new type of LSDs"].
 - Hirst 2018 (PMID:29381698): CRISPR knockout of *AP5Z1* in HeLa, then
-  fractionation profiling + MS. [PMID:29381698 "impaired retrieval of the
-  cation-independent mannose 6-phosphate receptor (CIMPR), GOLIM4, and GOLM1 from
-  endosomes back to the Golgi region"], with [PMID:29381698 "sortilin may act as
-  a link between Golgi proteins and the AP-5/SPG11/SPG15 complex"], and
-  [PMID:29381698 "The AP-5/SPG11/SPG15 complex localises to late endosomes and
-  lysosomes"].
+  fractionation profiling + MS. [source: PMID:29381698 "impaired retrieval of the cation-independent mannose 6-phosphate receptor (CIMPR), GOLIM4, and GOLM1 from endosomes back to the Golgi region"], with [source: PMID:29381698 "sortilin may act as a link between Golgi proteins and the AP-5/SPG11/SPG15 complex"], and
+  [source: PMID:29381698 "The AP-5/SPG11/SPG15 complex localises to late endosomes and lysosomes"].
 
 Because μ5 is destabilised when ζ is lost (Hirst 2015, quoted above), an *AP5Z1*
 knockout is functionally an AP-5 knockout, and the CIMPR phenotype it produces is
@@ -163,13 +133,10 @@ PROSITE PS51072, CDD `cd09256 AP_MuD_MHD`, Pfam PF00928). In AP-1/AP-2 the MHD i
 the receptor for YxxΦ sorting signals, so "has an MHD" reads, wrongly, as "binds
 cargo". Both Hirst papers say it does not, but neither names a residue:
 
-- [PMID:22022230 "are altered in C14orf108, suggesting that if C14orf108 is
-  involved in cargo recognition, it probably interacts with a different type of
-  motif."] (the clause before this, elided here only because the cached sentence
+- [source: PMID:22022230 "are altered in C14orf108, suggesting that if C14orf108 is involved in cargo recognition, it probably interacts with a different type of motif."] (the clause before this, elided here only because the cached sentence
   carries a `[21]` citation marker, is "The key residues in the μ subunits that
   bind to YXXΦ sorting signals")
-- [PMID:29381698 "the highly conserved cargo binding sites found in the other AP
-  complexes are absent in AP-5."]
+- [source: PMID:29381698 "the highly conserved cargo binding sites found in the other AP complexes are absent in AP-5."]
 
 I tested it rather than repeating it — `AP5M1-bioinformatics/`, written up in
 `RESULTS.md`. Method in brief: derive the pocket from the solved complex (PDB
@@ -200,9 +167,7 @@ sub-site. Both runs independently score AP4M1 as retaining 11/14.
 The obvious objection is that μ5 is simply the most divergent member (18.0%
 identity to AP2M1), so any alignment-based count would look bad. Two controls
 answer it. (i) The alignment reproduces a correspondence published independently
-of this analysis: [PMID:40081374 "a missense affecting Tyr284 of AP4M1, the
-corresponding amino acid residue of Tyr313 in AP5M1, is linked to spastic
-paraplegia type 50"] — my alignment puts AP5M1 Y313 in the same column as AP4M1
+of this analysis: [source: PMID:40081374 "a missense affecting Tyr284 of AP4M1, the corresponding amino acid residue of Tyr313 in AP5M1, is linked to spastic paraplegia type 50"] — my alignment puts AP5M1 Y313 in the same column as AP4M1
 Y284, and finds a tyrosine there in all seven sequences. (ii) Mouse Ap5m1, 85.1%
 identical to the human protein, gives the same residue at 13 of the 14 positions.
 
@@ -293,8 +258,7 @@ colocalisation and the membrane fractionation). The mapping is mechanically
 faithful to the record; the two membrane terms inherit the 305-grade inference,
 which is exactly the right strength — and the 2025 RPE work has since
 corroborated the compartment independently in a second cell type
-[PMID:40081374 "Confocal microscopy imaging revealed punctate labeling of AP5Z1,
-AP5M1, and AP5B1 in the cytoplasm of RPE cells"], with co-staining for Rab7 and
+[source: PMID:40081374 "Confocal microscopy imaging revealed punctate labeling of AP5Z1, AP5M1, and AP5B1 in the cytoplasm of RPE cells"], with co-staining for Rab7 and
 TGN markers.
 
 ## 7. The MUDENG / cell-death literature
@@ -303,20 +267,16 @@ This is the whole of what the affinage record returned (§9), so it needs an
 explicit verdict rather than silence.
 
 - PMID:18395520 (the naming paper, abstract-only): MUDENG came out of a
-  randomised hybrid-ribozyme screen for pro-death genes; [PMID:18395520 "Ectopic
-  expression of MUDENG induced cell death in Jurkat T cells and HeLa cells"].
+  randomised hybrid-ribozyme screen for pro-death genes; [source: PMID:18395520 "Ectopic expression of MUDENG induced cell death in Jurkat T cells and HeLa cells"].
   This is **overexpression**, i.e. IMP-grade at best and ectopic by construction.
-- PMID:23665015 (abstract-only): [PMID:23665015 "Caspase cleavage sites (D276 and
-  D290) were located in the adaptin domain of MUDENG, and cleaved MUDENG showed
-  the reduced killing activity"]. I checked the sequence claim: Q9H0R1 (sv2) has
+- PMID:23665015 (abstract-only): [source: PMID:23665015 "Caspase cleavage sites (D276 and D290) were located in the adaptin domain of MUDENG, and cleaved MUDENG showed the reduced killing activity"]. I checked the sequence claim: Q9H0R1 (sv2) has
   D at both 276 and 290 and both lie inside the annotated MHD (206–476). Being a
   caspase substrate is a post-translational event that happens *to* the protein;
   per the standing rule it is not a molecular function of the protein and is not
   annotated.
 - PMID:27136675 (full text): in U251-MG astroglioma, MuD is **anti**-apoptotic —
   its depletion sensitises to TRAIL, and the effect is abolished by Bid
-  co-depletion. Also [PMID:27136675 "MuD localizes predominantly in the ER and
-  partly in mitochondria, then is decreased upon TRAIL stimulation"]. That
+  co-depletion. Also [source: PMID:27136675 "MuD localizes predominantly in the ER and partly in mitochondria, then is decreased upon TRAIL stimulation"]. That
   localisation rests on a crude microsomal preparation made with a commercial "ER
   isolation kit" (their Figure 4g); microsomal fractions co-purify endosomes and
   lysosomes, so this is not resolution enough to contradict the LAMP1
@@ -325,8 +285,7 @@ explicit verdict rather than silence.
 - PMID:31427081 (abstract-only): AP5M1 overexpression is pro-apoptotic in
   cervical carcinoma cells and depends on BAX. Overexpression again.
 - PMID:41915273 (2026, abstract-only) finally joins the two literatures:
-  [PMID:41915273 "TurboID-based proximity labeling revealed reproducible
-  interactions with AP5B1 and AP5M1 subunits"], and reports MuD as
+  [source: PMID:41915273 "TurboID-based proximity labeling revealed reproducible interactions with AP5B1 and AP5M1 subunits"], and reports MuD as
   **anti**-apoptotic for TRAIL but promoting TMZ cytotoxicity in glioblastoma.
 
 Net: the cell-death phenotype is real in the sense of being reproducible in these
@@ -341,10 +300,7 @@ it is *not* grounds to annotate apoptosis.
 
 ## 8. Human genetics
 
-Kaminska et al. 2025 (PMID:40081374, full text): [PMID:40081374 "we uncover
-bi-allelic assortments of 23 different (22 loss-of-function) variants in AP5Z1,
-AP5M1, and AP5B1 as independent causes of recessive IRD in members of 19 families
-from nine countries"]. Three of the 19 families carry *AP5M1* alleles —
+Kaminska et al. 2025 (PMID:40081374, full text): [source: PMID:40081374 "we uncover bi-allelic assortments of 23 different (22 loss-of-function) variants in AP5Z1, AP5M1, and AP5B1 as independent causes of recessive IRD in members of 19 families from nine countries"]. Three of the 19 families carry *AP5M1* alleles —
 c.97C>T (p.Arg33Ter), c.1166G>A (p.Trp389Ter) and the single missense in the
 whole study, c.938A>G (p.Tyr313Cys). The paper notes the paralogous residue
 (quoted in §4) is mutated in SPG50. This is the first disease association for
@@ -435,8 +391,7 @@ deepen cleanly rather than errors to delete.
   already requests the same term** under the same name and parent, with a shorter
   definition; the review here says so explicitly and asks that the two be merged
   into one request rather than filed twice. Primary evidence for the process
-  itself is [PMID:25365221 "spastizin and spatacsin were essential components for
-  the initiation of lysosomal tubulation"], which is about the two partner
+  itself is [source: PMID:25365221 "spastizin and spatacsin were essential components for the initiation of lysosomal tubulation"], which is about the two partner
   proteins and not about AP5M1, so it supports the term request and nothing on
   this gene.
 - **Isoform 2** removes most of the MHD and is annotated as possible intron

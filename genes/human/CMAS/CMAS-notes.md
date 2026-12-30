@@ -85,13 +85,13 @@ and the pass added the missing justification and provenance.
     exceeding the evidence. The measurement (CMAS peptides in a membrane fraction)
     stands; the inference to a membrane location does not. The authors' own stated
     limitation makes the call checkable rather than merely plausible:
-    [PMID:19946888 "The remaining species were largely involved in cellular processes and molecular functions that could be predicted to be transiently associated with membranes."]
+    [source: PMID:19946888 "The remaining species were largely involved in cellular processes and molecular functions that could be predicted to be transiently associated with membranes."]
     — only ~40% of their 1843 IDs were predicted plausible membrane proteins.
 
 - **Why the two nucleus-adjacent HDA rows get opposite treatment.** GO:0016020
   (PMID:19946888) is flagged; GO:0005634 (PMID:21630459) is accepted. The
   difference is convergence plus preparation quality — sperm nuclei were
-  [PMID:21630459 "sperm nuclei were obtained through CTAB treatment and isolated to over 99.9% purity without any tail fragments, acrosome or mitochondria"]
+  [source: PMID:21630459 "sperm nuclei were obtained through CTAB treatment and isolated to over 99.9% purity without any tail fragments, acrosome or mitochondria"]
   and the compartment is already established by low-throughput experiment
   (UniProt Nucleus, ECO:0000269|PubMed:11602804). Cell-type caveat now recorded:
   that observation is in mature spermatozoa, while the primary nuclear work is
@@ -113,8 +113,7 @@ and the pass added the missing justification and provenance.
 - **4 `suggested_questions` and 3 `suggested_experiments`** where there were none.
   The sharpest gap is the one UniProt itself sets up: the BC2 motif is "necessary
   and sufficient for the nuclear localization and contains the catalytic active
-  site", yet [file:human/CMAS/CMAS-uniprot.txt "The localization in the nucleus is however not required for the enzyme
-      activity"]. So nuclear residence may be a consequence of the active site
+  site", yet [source: file:human/CMAS/CMAS-uniprot.txt "The localization in the nucleus is however not required for the enzyme activity"]. So nuclear residence may be a consequence of the active site
   overlapping an import signal and of no functional consequence — which is exactly
   why `nucleus` is annotated as a location with **no** corresponding nuclear
   process term. The proposed localization-restricted rescue would settle it.

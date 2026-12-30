@@ -21,13 +21,13 @@ TOO_GENERAL 1, UNDECIDED 1.
 
 HLA-A is the heavy (alpha) chain of a classical MHC class **Ia** molecule, a single-pass type I membrane
 glycoprotein that binds 8-13-residue peptides in its alpha-1/alpha-2 cleft
-[file:human/HLA-A/HLA-A-uniprot.txt "Typically presents intracellular peptide antigens of 8 to 13 amino acids that arise from cytosolic proteolysis via IFNG-induced immunoproteasome or via endopeptidase IDE/insulin-degrading enzyme"]
+[source: file:human/HLA-A/HLA-A-uniprot.txt "Typically presents intracellular peptide antigens of 8 to 13 amino acids that arise from cytosolic proteolysis via IFNG-induced immunoproteasome or via endopeptidase IDE/insulin-degrading enzyme"]
 and displays them to CD8-positive T cells as a heterotrimer with beta-2-microglobulin
-[file:human/HLA-A/HLA-A-uniprot.txt "Heterotrimer that consists of an alpha chain HLA-A, a beta chain B2M and a peptide (peptide-HLA-A-B2M)"].
+[source: file:human/HLA-A/HLA-A-uniprot.txt "Heterotrimer that consists of an alpha chain HLA-A, a beta chain B2M and a peptide (peptide-HLA-A-B2M)"].
 The alpha-1/alpha-2 helices contact the TCR
-[file:human/HLA-A/HLA-A-uniprot.txt "HLA-A (via polymorphic alpha-1 and alpha-2 domains) interacts with antigen-specific TCR (via CDR3 domains)"]
+[source: file:human/HLA-A/HLA-A-uniprot.txt "HLA-A (via polymorphic alpha-1 and alpha-2 domains) interacts with antigen-specific TCR (via CDR3 domains)"]
 and the invariant alpha-3 domain binds CD8
-[file:human/HLA-A/HLA-A-uniprot.txt "The alpha-3 Ig-like domain mediates the interaction with CD8 coreceptor."].
+[source: file:human/HLA-A/HLA-A-uniprot.txt "The alpha-3 Ig-like domain mediates the interaction with CD8 coreceptor."].
 
 ## The standing trap: allele scope
 
@@ -36,29 +36,29 @@ the rows themselves.
 
 - **`GO:0042270` carries both polarities, from one paper, for different allotypes.** Rows 108 and 109
   are a positive and a NOT annotation, both IDA from PMID:18502829
-  [PMID:18502829 "We show that expression of HLA A*2301, A*2402, or A*3201 but not HLA A*2501 protects target cells from lysis by KIR3DL1(+) NK cells."],
+  [source: PMID:18502829 "We show that expression of HLA A*2301, A*2402, or A*3201 but not HLA A*2501 protects target cells from lysis by KIR3DL1(+) NK cells."],
   with the structural explanation
-  [PMID:18502829 "HLA A25 differs at amino acid 90, close to the serologic Bw4 epitope, from A23/24/32 and from Bw4(+) HLA-B antigens."].
+  [source: PMID:18502829 "HLA A25 differs at amino acid 90, close to the serologic Bw4 epitope, from A23/24/32 and from Bw4(+) HLA-B antigens."].
   Both are `ACCEPT` with a `consistency_exception` on each. Validation reports the pair at INFO with
   the exception text, which is the intended outcome.
 - **`GO:0042610` CD8 receptor binding is not uniform across the locus either.** HLA-Aw68.1 and
   HLA-Aw68.2 carry Val instead of Ala at position 245 and do not bind CD8
-  [PMID:2784196 "Two molecules, HLA-Aw68.1 and HLA-Aw68.2, which do not bind CD8, have a valine residue at position 245 whereas all other HLA-A,B,C molecules have alanine."].
+  [source: PMID:2784196 "Two molecules, HLA-Aw68.1 and HLA-Aw68.2, which do not bind CD8, have a valine residue at position 245 whereas all other HLA-A,B,C molecules have alanine."].
   The row is accepted as a gene-level activity with the exception stated rather than treated as
   invariant.
 - **Peptide-binding specificity is an allotype property, not a gene property.** The sharpest
   demonstration on this gene: two allotypes of the same serotype fall into different peptide-binding
   supertypes
-  [PMID:23566939 "Herein, we determined the structures of HLA-A*6801 and HLA-A*6802 presenting three typical A3 and A2 supertype-restricted peptides, respectively."].
+  [source: PMID:23566939 "Herein, we determined the structures of HLA-A*6801 and HLA-A*6802 presenting three typical A3 and A2 supertype-restricted peptides, respectively."].
   Each of the 16 `GO:0042605` rows names its allotype in `reason` (A*01:01, A*02:01, A*03:01, A*11:01,
   A*68:01, A*68:02); the gene-level claim that the product binds peptide antigen is not allele-scoped,
   and UniProt says as much
-  [file:human/HLA-A/HLA-A-uniprot.txt "Can bind different peptides containing allele-specific binding motifs, which are mainly defined by anchor residues at position 2 and 9"].
+  [source: file:human/HLA-A/HLA-A-uniprot.txt "Can bind different peptides containing allele-specific binding motifs, which are mainly defined by anchor residues at position 2 and 9"].
 - **KIR3DL1 recognition is motif-restricted.**
-  [file:human/HLA-A/HLA-A-uniprot.txt "Alleles A*23:01; A*24:02 and A*32:01 interact (via Bw4 motif) with KIR3DL1 on NK cells; this interaction is direct."]
+  [source: file:human/HLA-A/HLA-A-uniprot.txt "Alleles A*23:01; A*24:02 and A*32:01 interact (via Bw4 motif) with KIR3DL1 on NK cells; this interaction is direct."]
 - **TAP association is where HLA-A and HLA-B genuinely differ.** The same survey that forced a NOT row
   on HLA-B supports HLA-A positively
-  [PMID:8617941 "Most HLA-A and -C alleles tested interacted efficiently with TAP, whereas a considerable number of HLA-B alleles associated very inefficiently or not at all with TAP."].
+  [source: PMID:8617941 "Most HLA-A and -C alleles tested interacted efficiently with TAP, whereas a considerable number of HLA-B alleles associated very inefficiently or not at all with TAP."].
   HLA-A therefore carries only positive `GO:0046977` rows, and the asymmetry is stated in both reviews
   rather than smoothed over.
 - **Association is not participation.** The disease/association framings here — A*31:01 and
@@ -72,29 +72,29 @@ Most structural rows were obtained on the assembled heterotrimer. Where that mat
 - `GO:0042612` and `GO:0042824` are `part_of`, subunit relations, so complex-level structures are the
   right evidence and the rows are accepted.
 - `GO:0030881` (B2M binding) is a chain-level activity located on the alpha-3 domain
-  [Reactome:R-HSA-983146 "The two chains are linked noncovalently via interaction of B2M and the alpha3 domain of MHC HC."].
+  [source: Reactome:R-HSA-983146 "The two chains are linked noncovalently via interaction of B2M and the alpha3 domain of MHC HC."].
   The merged `genes/human/B2M` review makes the mirror judgement, **removing** `GO:0042605` from B2M
   because the peptide cleft is entirely the heavy chain's. The two reviews agree on the division of
   labour.
 - `GO:0002502` (peptide antigen assembly with MHC class I protein complex) is accepted because the
   groove the peptide enters belongs to the heavy chain
-  [PMID:36104323 "Here, we present the 2.7-Å crystal structure of a tapasin-ERp57 heterodimer in complex with peptide-receptive MHC I."].
+  [source: PMID:36104323 "Here, we present the 2.7-Å crystal structure of a tapasin-ERp57 heterodimer in complex with peptide-receptive MHC I."].
 - `GO:0062061` (TAP complex binding) is accepted on genuinely complex-level evidence, which is correct
   because the *partner* is a complex, not because the claim is complex-level for HLA-A
-  [PMID:8630735 "By coimmunoprecipitation there is no detectable association of the T134K molecule with the TAP complex."].
+  [source: PMID:8630735 "By coimmunoprecipitation there is no detectable association of the T134K molecule with the TAP complex."].
 
 ## `GO:0003723` RNA binding (HDA, PMID:22658674): MARK_AS_OVER_ANNOTATED
 
 Checked the cached record: `full_text_available: false`, abstract only. The paper is Castello et al.'s
 mRNA interactome-capture atlas
-[PMID:22658674 "Employing two complementary protocols for covalent UV crosslinking of RBPs to RNA, we describe a systematic, unbiased, and comprehensive approach, termed \"interactome capture,\" to define the mRNA interactome of proliferating human HeLa cells."]
+[source: PMID:22658674 "Employing two complementary protocols for covalent UV crosslinking of RBPs to RNA, we describe a systematic, unbiased, and comprehensive approach, termed ... interactome capture, ... to define the mRNA interactome of proliferating human HeLa cells."]
 yielding 860 proteins
-[PMID:22658674 "We identify 860 proteins that qualify as RBPs by biochemical and statistical criteria, adding more than 300 RBPs to those previously known and shedding light on RBPs in disease, RNA-binding enzymes of intermediary metabolism, RNA-binding kinases, and RNA-binding architectures."].
+[source: PMID:22658674 "We identify 860 proteins that qualify as RBPs by biochemical and statistical criteria, adding more than 300 RBPs to those previously known and shedding light on RBPs in disease, RNA-binding enzymes of intermediary metabolism, RNA-binding kinases, and RNA-binding architectures."].
 It is an unbiased screen, not a study of HLA-A, and it offers no mechanism for this protein.
 
 The topology argument is decisive about relevance, not about whether the measurement happened: HLA-A is
 a single-pass type I membrane glycoprotein
-[file:human/HLA-A/HLA-A-uniprot.txt "Single-pass type I membrane protein"]
+[source: file:human/HLA-A/HLA-A-uniprot.txt "Single-pass type I membrane protein"]
 whose mature chain faces the ER lumen and then the extracellular space, with only a short cytosolic
 tail and no annotated nucleic-acid-binding domain, site or region anywhere in the UniProt record.
 Abundant membrane and secretory proteins are a known recurring class in interactome-capture datasets.
@@ -114,7 +114,7 @@ non-classical class I molecules, such as those of the CD1 or HLA-E gene families
 says "Class I here refers to **classical** class I molecules". HLA-A is classical class Ia.
 
 The cited paper makes it sharper, not weaker: it is a crystal structure of HLA-A2 itself
-[PMID:10843695 "The crystal structure of the human class I MHC molecule HLA-A2 complexed with of an octameric peptide, Tax8 (LFGYPVYV), from human T cell lymphotrophic virus-1 (HTLV-1) has been determined."].
+[source: PMID:10843695 "The crystal structure of the human class I MHC molecule HLA-A2 complexed with of an octameric peptide, Tax8 (LFGYPVYV), from human T cell lymphotrophic virus-1 (HTLV-1) has been determined."].
 So the IPI records a classical, not a non-classical, complex. `MODIFY` to `GO:0042612` (already
 accepted on five IDA rows of this gene), with `source_defect` WRONG_TERM / COMPLEX_PORTAL / REPOINT /
 CONFIRMED. `GO:0002477` (also ComplexPortal, same PMID, same 2025-10-16 batch) is repointed to
@@ -133,9 +133,9 @@ Three rows, all resting on PMID:25631937 or PMID:22321387.
 **`GO:0016045` detection of bacterium (IMP, PMID:22321387): REMOVE.** Full text read. The study is a
 case-control comparison of HLA-A, -B and -DRB1 allele frequencies in 70 dialysis and 46 kidney
 transplant patients with and without nasal *S. aureus* carriage
-[PMID:22321387 "This study aimed to investigate the association between HLA class I (HLA-A and -B) and class II (HLA-DRB1) molecules and nasal carriage of S. aureus in dialysis and kidney transplant patients at a hospital in Southern Brazil."],
+[source: PMID:22321387 "This study aimed to investigate the association between HLA class I (HLA-A and -B) and class II (HLA-DRB1) molecules and nasal carriage of S. aureus in dialysis and kidney transplant patients at a hospital in Southern Brazil."],
 and its own conclusion is framed as association
-[PMID:22321387 "In addition, HLA-A*68 (dialysis patients) and HLA-A*03 and HLA-B*15 (transplant patients) appear to be associated with increased resistance to S. aureus nasal"].
+[source: PMID:22321387 "In addition, HLA-A*68 (dialysis patients) and HLA-A*03 and HLA-B*15 (transplant patients) appear to be associated with increased resistance to S. aureus nasal"].
 `GO:0016045` is "The series of events in which a stimulus from a bacterium is received and converted
 into a molecular signal". The class I heavy chain binds no bacterial ligand and initiates no signal in
 the cell carrying it; detection is done by pattern-recognition receptors, and the peptides HLA-A
@@ -146,7 +146,7 @@ judgement rests on reading a whole paper for an *absence*.
 
 **`GO:0019731` antibacterial humoral response (IDA, PMID:25631937): MARK_AS_OVER_ANNOTATED.**
 Participation first: the protective work is done by B cells and T cells
-[PMID:25631937 "These CD8 T cells produce type 2 cytokines upon antigenic in vitro stimulation, help B cells for Ab production, and mediate limited TRAIL-dependent cytolytic and microbicidal activity toward M. tuberculosis infected target cells."]
+[source: PMID:25631937 "These CD8 T cells produce type 2 cytokines upon antigenic in vitro stimulation, help B cells for Ab production, and mediate limited TRAIL-dependent cytolytic and microbicidal activity toward M. tuberculosis infected target cells."]
 — the B cell makes the antibody and the T cell delivers TRAIL. A class I heavy chain that displays a
 peptide participates in **presentation**, the term GO provides for exactly that contribution. Note the
 instructive contrast with B2M, whose equivalent `GO:0019731` row is kept as non-core in its COMPLETE
@@ -164,7 +164,7 @@ Gram-positive Actinobacteria.)
 
 The paper is about **HLA-E**, a non-classical class Ib molecule, and its abstract explicitly contrasts
 that with classical class Ia
-[PMID:25631937 "In humans, M. tuberculosis reactive CD8 T cells typically recognize peptides associated to classical MHC class Ia molecules, but little information is available on CD8 T cells recognizing M. tuberculosis Ags presented by nonclassical MHC class Ib molecules."].
+[source: PMID:25631937 "In humans, M. tuberculosis reactive CD8 T cells typically recognize peptides associated to classical MHC class Ia molecules, but little information is available on CD8 T cells recognizing M. tuberculosis Ags presented by nonclassical MHC class Ib molecules."].
 It is nevertheless cited on HLA-A for seven rows, all assigned by UniProt on 2019-12-19: `GO:0001916`,
 `GO:0019731`, `GO:0030881` (IC), `GO:0042605`, `GO:0042612`, `GO:0050830`, `GO:2000566`. Two supporting
 leads: the paper is not cited anywhere in the curated UniProt entry for HLA-A (checked by grep), and the
@@ -207,7 +207,7 @@ accepted.
 
 `GO:0042270` is the exception that proves the rule: nothing else on the target cell performs the
 protection, and the molecule protects by being recognised
-[PMID:8839770 "The results suggest that NK protection is mediated by HLA-A11 molecules carrying a particular set of peptides that are translocated to the site of MHC class I assembly in the ER in a TAP-independent fashion."].
+[source: PMID:8839770 "The results suggest that NK protection is mediated by HLA-A11 molecules carrying a particular set of peptides that are translocated to the site of MHC class I assembly in the ER in a TAP-independent fashion."].
 Of this term's 25 annotations, HLA-A, HLA-B, HLA-E, HLA-G and mouse H2-T13 account for ten — a settled
 family convention.
 
@@ -275,7 +275,7 @@ for this term.
 
 The real HLA-A/class Ib relationship runs the other way: the HLA-A signal peptide supplies the VL9
 nonamer that HLA-E presents
-[file:human/HLA-A/HLA-A-uniprot.txt "The VL9 peptide/epitope (VMAPRT[V/L][L/V/I/F]L) derived from the signal sequence is loaded onto HLA-E and enables HLA-E expression at the plasma membrane."].
+[source: file:human/HLA-A/HLA-A-uniprot.txt "The VL9 peptide/epitope (VMAPRT[V/L][L/V/I/F]L) derived from the signal sequence is loaded onto HLA-E and enables HLA-E expression at the plasma membrane."].
 HLA-A is the *source of the antigen*, not the presenting molecule — the `ROLE_CONFLATION` recorded in
 the row's `propagation_review`, with `root_cause: TERM_SCOPING_PROBLEM`. Not removed, because endogenous
 presentation by a class I heavy chain is right for HLA-A and is accepted under `GO:0019885`,
@@ -298,9 +298,9 @@ node". Per the repository's IBA policy this is expected and marks experimental g
   which would make the row a non-core transit location.
 - **`GO:0070971` endoplasmic reticulum exit site (IDA, PMID:20946353): KEEP_AS_NON_CORE.** This one does
   have its own evidence
-  [PMID:20946353 "These amino acids, conserved in nearly all known human MHC-I alleles, serve as the ER export signal by binding to the Sec23/24 complex, a structural component of coat protein complex II (COPII) vesicles that mediate ER-to-Golgi trafficking."]
+  [source: PMID:20946353 "These amino acids, conserved in nearly all known human MHC-I alleles, serve as the ER export signal by binding to the Sec23/24 complex, a structural component of coat protein complex II (COPII) vesicles that mediate ER-to-Golgi trafficking."]
   and Reactome models the step explicitly
-  [Reactome:R-HSA-983138 "When the loaded peptide is of a sufficiently high-affinity the trimeric complex is transported to a special ER exit site by a putative cargo receptor, B cell receptor-associated protein (BAP31), where it translocates to the cell surface, possibly by transport in COPII-coated vesicles."].
+  [source: Reactome:R-HSA-983138 "When the loaded peptide is of a sufficiently high-affinity the trimeric complex is transported to a special ER exit site by a putative cargo receptor, B cell receptor-associated protein (BAP31), where it translocates to the cell surface, possibly by transport in COPII-coated vesicles."].
   A discrete, real station on the export route; non-core because assembly and loading happen before it.
 
 The two were judged on their own evidence and came out differently, which is the point.
@@ -312,10 +312,10 @@ The two were judged on their own evidence and came out differently, which is the
 rows (`GO:0005789`, `GO:0098553`, `GO:0000139`, `GO:0005797`, `GO:0070971`) sit **beside** them. The
 ER-transit caveat in that policy is satisfied twice over here: there is direct evidence on the
 endogenous pathway
-[PMID:8805302 "Wild-type HLA-A2.1 molecules in TAP-deficient cells are retained in the ER, whereas T134K is rapidly released to the cell surface, but is unstable, suggesting a role for the TAP complex as an intracellular checkpoint that only affects the release of class I molecules with stably bound peptide ligands."],
+[source: PMID:8805302 "Wild-type HLA-A2.1 molecules in TAP-deficient cells are retained in the ER, whereas T134K is rapidly released to the cell surface, but is unstable, suggesting a role for the TAP complex as an intracellular checkpoint that only affects the release of class I molecules with stably bound peptide ligands."],
 and the ER is a functional location, not mere transit — chaperone binding, B2M pairing and peptide
 loading all happen there
-[Reactome:R-HSA-983145 "The newly synthesized MHC class I heavy chain (HC) translocates into the endoplasmic reticulum (ER) and binds rapidly to calnexin (CNX), a transmembrane calcium-dependent lectin with chaperone activity."].
+[source: Reactome:R-HSA-983145 "The newly synthesized MHC class I heavy chain (HC) translocates into the endoplasmic reticulum (ER) and binds rapidly to calnexin (CNX), a transmembrane calcium-dependent lectin with chaperone activity."].
 
 ## Bare `GO:0005515` (5 rows, all assigned by UniProt)
 
@@ -334,7 +334,7 @@ nothing informative to MODIFY to.
 The Nef row is removed under the protein-binding policy **and** under
 `projects/ADAPTIVE_IMMUNITY.md` rule 6 — "Viral immune evasion is annotated on the viral protein ... the
 host protein gets no term for being targeted". The activity demonstrated is Nef's
-[PMID:12414957 "In addition, they provide the first direct evidence indicating that Nef functions as an adaptor molecule able to link MHC-I to cellular trafficking proteins."],
+[source: PMID:12414957 "In addition, they provide the first direct evidence indicating that Nef functions as an adaptor molecule able to link MHC-I to cellular trafficking proteins."],
 so no replacement term is proposed and nothing is added in its place. Removal does not mean the
 interaction is false; UniProt records analogous microbial interactions on this entry with HHV-8 MIR1 and
 HTLV-1 p12I. Neither row is `MARK_AS_OVER_ANNOTATED`, which the policy forbids for bare protein binding.

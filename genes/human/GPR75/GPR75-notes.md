@@ -31,18 +31,13 @@ Two consequences:
    rows reduce to a single 2006 heterologous-expression study.
 
 That study:
-[PMID:17001303 "We show for the first time that RANTES activates the orphan G
-protein-coupled receptor 75 (GPR75)."] and
-[PMID:17001303 "The latter effect was blocked by the phospholipase-C inhibitor (PLC)
-U73122 indicating that Gq proteins mediate GPR75 signaling."]
+[source: PMID:17001303 "We show for the first time that RANTES activates the orphan G protein-coupled receptor 75 (GPR75)."] and
+[source: PMID:17001303 "The latter effect was blocked by the phospholipase-C inhibitor (PLC) U73122 indicating that Gq proteins mediate GPR75 signaling."]
 
 It was later supported in human neuroblastoma cells lacking the canonical CCL5 receptors:
-[PMID:29772059 "Both qPCR and flow cytometry show that these cells express GPR75 but do
-not express CCR5, CCR3 or CCR1 receptors."] and
-[PMID:29772059 "knocking down GPR75 expression by a CRISPR-Cas9 approach inhibited the
-ability of CCL5 to activate pERK in SH-SY5Y cells"], concluding
-[PMID:29772059 "Therefore, we propose that GPR75 is a novel receptor for CCL5 that could
-explain some of the pharmacological action of this chemokine."]
+[source: PMID:29772059 "Both qPCR and flow cytometry show that these cells express GPR75 but do not express CCR5, CCR3 or CCR1 receptors."] and
+[source: PMID:29772059 "knocking down GPR75 expression by a CRISPR-Cas9 approach inhibited the ability of CCL5 to activate pERK in SH-SY5Y cells"], concluding
+[source: PMID:29772059 "Therefore, we propose that GPR75 is a novel receptor for CCL5 that could explain some of the pharmacological action of this chemokine."]
 
 So the claim is not fabricated. It is, however, a *proposal* that the field has declined
 to adopt.
@@ -50,28 +45,18 @@ to adopt.
 ## Why it is nevertheless an over-annotation
 
 **1. IUPHAR still calls GPR75 an orphan.**
-[PMID:40362321 "however, its definitive endogenous ligand remains unidentified, and
-GPR75 is currently classified as an orphan receptor by International Union of Basic and
-Clinical Pharmacology (IUPHAR)"] and
-[PMID:40362321 "At present, the endogenous ligands, agonists, and antagonists for GPR75
-have not been conclusively identified, and some controversy persists in this area."]
+[source: PMID:40362321 "however, its definitive endogenous ligand remains unidentified, and GPR75 is currently classified as an orphan receptor by International Union of Basic and Clinical Pharmacology (IUPHAR)"] and
+[source: PMID:40362321 "At present, the endogenous ligands, agonists, and antagonists for GPR75 have not been conclusively identified, and some controversy persists in this area."]
 
 **2. Both candidate agonists are explicitly contested in 2025-2026 reviews.**
-[PMID:40757922 "Recent studies have suggested several potential endogenous ligands for
-GPR75, including 20-HETE and RANTES/CCL5, but their status as true receptor agonists
-remains controversial."]
-[PMID:40362321 "However, debate continues regarding GPR75’s endogenous ligands."]
+[source: PMID:40757922 "Recent studies have suggested several potential endogenous ligands for GPR75, including 20-HETE and RANTES/CCL5, but their status as true receptor agonists remains controversial."]
+[source: PMID:40362321 "However, debate continues regarding GPR75’s endogenous ligands."]
 
 **3. The 2026 cryo-EM structures argue against any orthosteric ligand, chemokine
 included.**
-[PMID:41545757 "Here we present the cryo-EM structures of human GPR75 in apo and
-Gq-coupled states"] revealing
-[PMID:41545757 "a completely collapsed extracellular domain eliminates the traditional
-orthosteric binding pocket, raising critical questions about previously reported small
-molecule ligands"], and the receptor is constitutively active without a ligand:
-[PMID:41545757 "GPR75 assumes active-like conformation in both apo and G protein
-complexed structures through unique molecular switches-the canonical DRY motif is
-replaced by HRL, abolishing the ionic lock"]
+[source: PMID:41545757 "Here we present the cryo-EM structures of human GPR75 in apo and Gq-coupled states"] revealing
+[source: PMID:41545757 "a completely collapsed extracellular domain eliminates the traditional orthosteric binding pocket, raising critical questions about previously reported small molecule ligands"], and the receptor is constitutively active without a ligand:
+[source: PMID:41545757 "GPR75 assumes active-like conformation in both apo and G protein complexed structures through unique molecular switches-the canonical DRY motif is replaced by HRL, abolishing the ionic lock"]
 
 A collapsed extracellular domain is a harder problem for an 8 kDa chemokine than for a
 small molecule: chemokine receptors engage their ligands over a large N-terminal /
@@ -80,15 +65,12 @@ extracellular-loop surface (CRS1) before the ligand N-terminus inserts into the 
 
 **4. GPR75 is not a chemokine receptor by descent.** Its closest relatives by
 transmembrane sequence are peptide receptors of other families, not CCRs:
-[PMID:40362321 "this receptor shares transmembrane domain homology with the neuropeptide
-Y receptor in Caenorhabditis elegans, the rat galanin receptor type 3, and the porcine
-growth hormone secretagogue receptor type 1b"]
+[source: PMID:40362321 "this receptor shares transmembrane domain homology with the neuropeptide Y receptor in Caenorhabditis elegans, the rat galanin receptor type 3, and the porcine growth hormone secretagogue receptor type 1b"]
 
 ## What GPR75 *is* solidly
 
 A plasma-membrane, Gq-coupled class A GPCR:
-[PMID:40362321 "More recent studies have classified GPR75 as a Gαq protein-coupled
-receptor within the Class A rhodopsin-like family"], with a Gq-bound cryo-EM structure
+[source: PMID:40362321 "More recent studies have classified GPR75 as a Gαq protein-coupled receptor within the Class A rhodopsin-like family"], with a Gq-bound cryo-EM structure
 (PMID:41545757), and the only thing GOA should confidently assert about its molecular
 function is `GO:0004930`.
 

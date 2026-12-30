@@ -8,47 +8,29 @@ activator of Rho signaling) and MS1 (myocyte stress 1).
 The mechanism is worked out and consistent across three papers from one group plus
 independent confirmation, but almost all of it is rodent.
 
-- **Discovery and actin binding.** [PMID:11983702 "We describe a novel, evolutionarily
-  conserved actin-binding protein, called STARS (striated muscle activator of Rho
-  signaling), that is expressed specifically in cardiac and skeletal muscle cells"] and
-  [PMID:11983702 "STARS binds to the I-band of the sarcomere and to actin filaments in
-  transfected cells, where it activates Rho-signaling events"]. The SRF effect requires the
-  actin interaction: [PMID:11983702 "STARS stimulates the transcriptional activity of SRF
-  through a mechanism that requires actin binding and involves Rho GTPase activation"].
+- **Discovery and actin binding.** [source: PMID:11983702 "We describe a novel, evolutionarily conserved actin-binding protein, called STARS (striated muscle activator of Rho signaling), that is expressed specifically in cardiac and skeletal muscle cells"] and
+  [source: PMID:11983702 "STARS binds to the I-band of the sarcomere and to actin filaments in transfected cells, where it activates Rho-signaling events"]. The SRF effect requires the
+  actin interaction: [source: PMID:11983702 "STARS stimulates the transcriptional activity of SRF through a mechanism that requires actin binding and involves Rho GTPase activation"].
   UniProt records the binding as being to filaments specifically —
-  [file:human/ABRA/ABRA-uniprot.txt "Binds F-actin and ABLIM1, ABLIM2 and ABLIM3."] — with
+  [source: file:human/ABRA/ABRA-uniprot.txt "Binds F-actin and ABLIM1, ABLIM2 and ABLIM3."] — with
   two C-terminal actin-binding regions of which the first is disordered
-  [file:human/ABRA/ABRA-uniprot.txt "The actin-binding domain 1 (ABD1) is intrinsically disordered,"].
+  [source: file:human/ABRA/ABRA-uniprot.txt "The actin-binding domain 1 (ABD1) is intrinsically disordered,"].
 
-- **The step that actually links actin to transcription.** [PMID:15798203 "Here we show
-  that STARS activates SRF by inducing the nuclear translocation of MRTFs."] and
-  [PMID:15798203 "The STARS-dependent nuclear import of MRTFs requires RhoA and actin
-  polymerization, and the actin-binding domain of STARS is necessary and sufficient for
-  this activity."]. This is loss-of-function as well as gain-of-function:
-  [PMID:15798203 "A knockdown of endogenous STARS expression by using small interfering
-  RNA significantly reduced SRF activity in differentiated C2C12 skeletal muscle cells and
-  cardiac myocytes."] UniProt's own human FUNCTION line encodes exactly this step:
-  [file:human/ABRA/ABRA-uniprot.txt "-!- FUNCTION: Acts as an activator of serum response factor (SRF)-dependent"].
+- **The step that actually links actin to transcription.** [source: PMID:15798203 "Here we show that STARS activates SRF by inducing the nuclear translocation of MRTFs."] and
+  [source: PMID:15798203 "The STARS-dependent nuclear import of MRTFs requires RhoA and actin polymerization, and the actin-binding domain of STARS is necessary and sufficient for this activity."]. This is loss-of-function as well as gain-of-function:
+  [source: PMID:15798203 "A knockdown of endogenous STARS expression by using small interfering RNA significantly reduced SRF activity in differentiated C2C12 skeletal muscle cells and cardiac myocytes."] UniProt's own human FUNCTION line encodes exactly this step:
+  [source: file:human/ABRA/ABRA-uniprot.txt "-!- FUNCTION: Acts as an activator of serum response factor (SRF)-dependent"].
 
 - **Partners.** ABLIM2 and ABLIM3 were found with STARS as bait
-  [PMID:17194709 "we performed a yeast two-hybrid screen of a skeletal muscle cDNA library
-  using STARS as bait, and we identified two novel members of the ABLIM protein family,
-  ABLIM-2 and -3, as STARS-interacting proteins"] and they amplify the output
-  [PMID:17194709 "these novel ABLIM proteins strongly bind F-actin, are localized to actin
-  stress fibers, and synergistically enhance STARS-dependent activation of SRF"]. Note that
+  [source: PMID:17194709 "we performed a yeast two-hybrid screen of a skeletal muscle cDNA library using STARS as bait, and we identified two novel members of the ABLIM protein family, ABLIM-2 and -3, as STARS-interacting proteins"] and they amplify the output
+  [source: PMID:17194709 "these novel ABLIM proteins strongly bind F-actin, are localized to actin stress fibers, and synergistically enhance STARS-dependent activation of SRF"]. Note that
   **none of the ABLIM interactions appear in the human GOA file** — the only IPI row is
   PPP1R18 from HuRI.
 
-- **In vivo requirement.** Zebrafish knockdown [PMID:22815879 "Morpholino-induced knockdown
-  of zSTARS alters atrial and ventricular dimensions and decreases ventricular fractional
-  shortening"] rescued by SRF [PMID:22815879 "Co-injection of zsrf (serum response factor)
-  mRNA rescues the cardiac phenotype of zSTARS knockdown"]. Mouse deletion impairs
-  arteriogenesis [PMID:19778941 "targeted deletion of Abra in CL57BL/6 mice led to impaired arteriogenesis"].
+- **In vivo requirement.** Zebrafish knockdown [source: PMID:22815879 "Morpholino-induced knockdown of zSTARS alters atrial and ventricular dimensions and decreases ventricular fractional shortening"] rescued by SRF [source: PMID:22815879 "Co-injection of zsrf (serum response factor) mRNA rescues the cardiac phenotype of zSTARS knockdown"]. Mouse deletion impairs
+  arteriogenesis [source: PMID:19778941 "targeted deletion of Abra in CL57BL/6 mice led to impaired arteriogenesis"].
 
-- **A second, MRTF-independent activity.** [PMID:26903873 "Exposing C2C12 cells to
-  CCG-1423, a pharmacological inhibitor of SRF preventing the nuclear translocation of its
-  co-factor MRTF-A, had no effect on myotube differentiation rate, suggesting that STARS
-  regulates differentiation via a MRTF-A independent mechanism."] Worth flagging: the
+- **A second, MRTF-independent activity.** [source: PMID:26903873 "Exposing C2C12 cells to CCG-1423, a pharmacological inhibitor of SRF preventing the nuclear translocation of its co-factor MRTF-A, had no effect on myotube differentiation rate, suggesting that STARS regulates differentiation via a MRTF-A independent mechanism."] Worth flagging: the
   canonical MRTF/SRF axis does not account for everything STARS does.
 
 ## 2. What the human GO record actually contains
@@ -72,11 +54,11 @@ that is not a rodent transfer, and it is the one I do not believe:
 
 - UniProt places ABRA at `Cytoplasm, myofibril, sarcomere` and `Cytoplasm, cytoskeleton`,
   not at the plasma membrane
-  [file:human/ABRA/ABRA-uniprot.txt "-!- SUBCELLULAR LOCATION: Cytoplasm, myofibril, sarcomere {ECO:0000250}."].
+  [source: file:human/ABRA/ABRA-uniprot.txt "-!- SUBCELLULAR LOCATION: Cytoplasm, myofibril, sarcomere {ECO:0000250}."].
 - ABRA carries none of the four membrane-targeting UniProt feature classes (Transmembrane,
   Intramembrane, Signal, Lipidation) — checked explicitly, see RESULTS.md Q2.
 - It is a striated-muscle-enriched protein
-  [file:human/ABRA/ABRA-uniprot.txt "DR   HPA; ENSG00000174429; Tissue enhanced (heart muscle, skeletal muscle, tongue)."]
+  [source: file:human/ABRA/ABRA-uniprot.txt "HPA; ENSG00000174429; Tissue enhanced (heart muscle, skeletal muscle, tongue)."]
   and a GFP fusion overexpressed in a non-muscle line has no sarcomere to go to. Since ABRA
   binds F-actin, the most economical reading of a rim signal is cortical actin.
 - **It has already spread.** Mouse Abra now carries `GO:0005886` twice, by Ensembl Compara
@@ -110,11 +92,8 @@ is accurate. One over-attribution:
 > [PMID:20940261]."
 
 PMID:20940261 is about a *different gene*. The Costars protein is 82 residues
-[PMID:20940261 "The 82 amino acid Costars protein sequence appears highly conserved among
-diverse species, and significantly resembles the C-terminal region of the striated muscle
-activator of Rho signaling (STARS)"] and the rescue used
-[PMID:20940261 "Expressing cosA or its human counterpart mCostars eliminated abnormalities
-of cosA(-) cells."]. The human counterpart of that 82-residue protein is ABRACL (Q9P1F3,
+[source: PMID:20940261 "The 82 amino acid Costars protein sequence appears highly conserved among diverse species, and significantly resembles the C-terminal region of the striated muscle activator of Rho signaling (STARS)"] and the rescue used
+[source: PMID:20940261 "Expressing cosA or its human counterpart mCostars eliminated abnormalities of cosA(-) cells."]. The human counterpart of that 82-residue protein is ABRACL (Q9P1F3,
 81 aa) — RESULTS.md Q4 confirms ABRACL and ABRA are the only two reviewed human proteins
 carrying Pfam PF14705, and ABRACL is essentially the domain alone. Sharing a domain is not
 sharing a phenotype; nothing from that paper is used to support an ABRA annotation here.
@@ -124,11 +103,10 @@ sharing a phenotype; nothing from that paper is used to support an ABRA annotati
 - **`GO:0030838 positive regulation of actin filament polymerization`.** The claim that
   STARS increases actin polymerization is real but I could only source it to review-style
   statements; Kuwahara 2005's abstract says the STARS effect *requires* actin polymerization
-  [PMID:15798203 "requires RhoA and actin polymerization"], which is not the same as STARS
+  [source: PMID:15798203 "requires RhoA and actin polymerization"], which is not the same as STARS
   driving it. Left as a suggested experiment.
 - **`GO:0031674 I band`.** Tempting, but the reports disagree on the sub-compartment —
-  I-band in PMID:11983702, Z-disc in [PMID:17415416 "a muscle-specific actin-binding protein
-  localized to the Z disc"], I-band/Z-disc/M-line in the PMID:26903873 introduction. The
+  I-band in PMID:11983702, Z-disc in [source: PMID:17415416 "a muscle-specific actin-binding protein localized to the Z disc"], I-band/Z-disc/M-line in the PMID:26903873 introduction. The
   parent term `GO:0030017 sarcomere` is the honest level.
 - **Anything from ABRA's UniProt keywords.** The entry carries `Protein transport`,
   `Translocation` and `Transport`, which used to generate `GO:0015031 protein transport`

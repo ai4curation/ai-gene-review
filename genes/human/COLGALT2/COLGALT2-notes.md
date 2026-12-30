@@ -3,9 +3,9 @@
 ## Identity
 - Gene: COLGALT2 (HGNC:16790); synonyms C1orf17, GLT25D2, KIAA0584.
 - Protein: Procollagen galactosyltransferase 2 / Collagen beta(1-O)galactosyltransferase 2 (ColGalT 2) / Glycosyltransferase 25 family member 2 / Hydroxylysine galactosyltransferase 2.
-- UniProt RecName lists EC=2.4.1.50 [file:human/COLGALT2/COLGALT2-uniprot.txt "EC=2.4.1.50 {ECO:0000269|PubMed:19075007}"].
+- UniProt RecName lists EC=2.4.1.50 [source: file:human/COLGALT2/COLGALT2-uniprot.txt "EC=2.4.1.50 {ECO:0000269|PubMed:19075007}"].
 - 626 aa precursor, signal peptide 1..27, C-terminal "...SRDEL" ER-retention motif (623..626, "Prevents secretion from ER", PROSITE PRU10138) [file:human/COLGALT2/COLGALT2-uniprot.txt].
-- CAZy family GT25; belongs to the glycosyltransferase 25 family [file:human/COLGALT2/COLGALT2-uniprot.txt "Belongs to the glycosyltransferase 25 family"].
+- CAZy family GT25; belongs to the glycosyltransferase 25 family [source: file:human/COLGALT2/COLGALT2-uniprot.txt "Belongs to the glycosyltransferase 25 family"].
 - Paralog of COLGALT1 (Q8NBJ5).
 
 ## Function
@@ -13,7 +13,7 @@
 - Catalytic activity: (5R)-5-hydroxy-L-lysyl-[collagen] + UDP-alpha-D-galactose = (5R)-5-O-(beta-D-galactosyl)-5-hydroxy-L-lysyl-[collagen] + UDP + H(+); RHEA:12637; EC 2.4.1.50 [file:human/COLGALT2/COLGALT2-uniprot.txt CATALYTIC ACTIVITY].
 - This is the first step of collagen O-glycosylation (Gal-O-Hyl), preceding glucosylation to form Glc-Gal-O-Hyl. Original characterization: Schegg B et al., Mol Cell Biol 2009 (PMID:19075007), "Core glycosylation of collagen is initiated by two beta(1-O)galactosyltransferases." (paper not cached in repo).
 - Kinetics: KM=33.5 uM for UDP-galactose [file:human/COLGALT2/COLGALT2-uniprot.txt BIOPHYSICOCHEMICAL PROPERTIES, ECO:0000269|PubMed:19075007].
-- CAUTION: Has no glucosyltransferase activity [file:human/COLGALT2/COLGALT2-uniprot.txt "Has no glucosyltransferase activity"].
+- CAUTION: Has no glucosyltransferase activity [source: file:human/COLGALT2/COLGALT2-uniprot.txt "Has no glucosyltransferase activity"].
 - Mn2+-dependent: GT25 collagen galactosyltransferases are manganese-dependent (DXD motif metal coordination). Note: a manganese binding GO annotation is NOT present in the current GOA; established for the family/paralog in the literature.
 
 ## Localization

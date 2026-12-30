@@ -19,19 +19,15 @@ producing the prenylcysteine methyl ester and S-adenosyl-L-homocysteine (SAH).
   S-[(2E,6E)-farnesyl]-L-cysteine methyl ester + S-adenosyl-L-homocysteine."
   [file:human/ICMT/ICMT-uniprot.txt]
 - Methyl esterification neutralizes the negative charge of the prenylcysteine and thereby
-  increases membrane affinity. [PMID:19158273 "Methyl esterification neutralizes the negative
-  charge of the prenylcysteine and thereby increases membrane affinity."]
+  increases membrane affinity. [source: PMID:19158273 "Methyl esterification neutralizes the negative charge of the prenylcysteine and thereby increases membrane affinity."]
 
 Substrates include RAS and related small GTPases (Ras, Cdc42, RhoA, Rab1) and the gamma
 subunits of heterotrimeric G proteins.
-- [PMID:10441503 "the small monomeric G proteins and the gamma subunits of heterotrimeric G
-  proteins"]
-- [PMID:10441503 "comigrated with the small G proteins Ras, Cdc42, RhoA, and Rab1"]
+- [source: PMID:10441503 "the small monomeric G proteins and the gamma subunits of heterotrimeric G proteins"]
+- [source: PMID:10441503 "comigrated with the small G proteins Ras, Cdc42, RhoA, and Rab1"]
 - Also methylates certain RAB GTPases (RAB7, RAB8), where methylation is required for correct
   endomembrane localization, GTP loading and downstream NOTCH signaling.
-  [PMID:29051265 "methylesterifies C-terminal prenylcysteine residues of CaaX proteins and
-  some RAB GTPases"; "Thus, NOTCH signaling requires ICMT in part because it requires
-  methylated RAB7 and RAB8."]
+  [source: PMID:29051265 "methylesterifies C-terminal prenylcysteine residues of CaaX proteins and some RAB GTPases"] [source: PMID:29051265 "Thus, NOTCH signaling requires ICMT in part because it requires methylated RAB7 and RAB8."]
 
 ## Enzyme properties
 
@@ -42,9 +38,7 @@ subunits of heterotrimeric G proteins.
   carboxyl methyltransferase family. [file:human/ICMT/ICMT-uniprot.txt]
 - Metalloenzyme: requires divalent cations for activity; 1,10-phenanthroline (metal chelator)
   strongly inhibits. Reactome models the active enzyme as ICMT:Zn2+.
-  [PMID:10441503 "both membrane-bound PPMT from rat kidney and the recombinant bacterially
-  expressed form of the enzyme required divalent cations for catalytic activity"; "We conclude
-  from these data that metal ions are essential for the activity and the stabilization of PPMT."]
+  [source: PMID:10441503 "both membrane-bound PPMT from rat kidney and the recombinant bacterially expressed form of the enzyme required divalent cations for catalytic activity"] [source: PMID:10441503 "We conclude from these data that metal ions are essential for the activity and the stabilization of PPMT."]
 - Competitively inhibited by N-acetyl-S-trans,trans-farnesyl-L-cysteine (AFC).
   [file:human/ICMT/ICMT-uniprot.txt]
 
@@ -54,24 +48,18 @@ subunits of heterotrimeric G proteins.
   [file:human/ICMT/ICMT-uniprot.txt SUBCELLULAR LOCATION]
 - ICMT is NOT at the plasma membrane; restricted to the ER — so the final CAAX-modifying
   enzyme resides in membranes topologically removed from the CAAX-protein target (PM).
-  [PMID:9614111 "Mammalian pcCMT was not expressed at the plasma membrane but rather restricted
-  to the endoplasmic reticulum."]
+  [source: PMID:9614111 "Mammalian pcCMT was not expressed at the plasma membrane but rather restricted to the endoplasmic reticulum."]
 - Live-cell topology: human ICMT traverses the ER membrane eight times, N and C termini in the
   cytosol; yeast ortholog Ste14p spans six times; mammalian ICMT has an N-terminal 2-TM
-  extension likely regulatory. [PMID:19158273 "Icmt traverses the ER membrane eight times, with
-  both N and C termini disposed toward the cytosol"; UniProt annotates 8 TRANSMEM helices,
-  file:human/ICMT/ICMT-uniprot.txt]
+  extension likely regulatory. [source: PMID:19158273 "Icmt traverses the ER membrane eight times, with both N and C termini disposed toward the cytosol"] (UniProt annotates 8 TRANSMEM helices, file:human/ICMT/ICMT-uniprot.txt)
 
 ## Biological role / disease relevance
 
 - CAAX processing (incl. ICMT methylation) targets CAAX proteins to the plasma membrane.
-  [PMID:9614111 "posttranslationally modify C-terminal CAAX motifs and thereby target CAAX
-  proteins to the plasma membrane"]
+  [source: PMID:9614111 "posttranslationally modify C-terminal CAAX motifs and thereby target CAAX proteins to the plasma membrane"]
 - Methylation is required for plasma-membrane localization and function of RAS; ICMT is a
   validated anticancer target (KRAS-driven transformation; inhibitors such as cysmethynil).
-  [reactome:R-HSA-9647977 "methylation is required for plasma membrane localization and function
-  of RAS proteins, and disruption of ICMT ... inhibits ... KRAS-dependent transformation";
-  reactome:R-HSA-9656775 (Cysmethynil binds ICMT:Zn2+)]
+  [source: Reactome:R-HSA-9647977 "methylation is required for plasma membrane localization and function of RAS proteins, and disruption of ICMT ... inhibits ... KRAS-dependent transformation"] (reactome:R-HSA-9656775 (Cysmethynil binds ICMT:Zn2+))
 - Ubiquitously expressed; higher in cerebellum/putamen, Purkinje cells, pontine neurons.
   [file:human/ICMT/ICMT-uniprot.txt TISSUE SPECIFICITY]
 

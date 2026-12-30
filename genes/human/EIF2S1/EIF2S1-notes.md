@@ -8,11 +8,11 @@ ai4curation/ai-gene-review#5904. The EIF2S1 GO-CAM mistyping is cited directly f
 gocams/66b5638000001589/66b5638000001589-src.yaml and gocams/66b5638000000624/66b5638000000624-src.yaml.
 
 ## Key findings
-- eIF2 is a general initiation factor: [PMID:16289705 "eIF2 (eukaryotic translation initiation factor 2) and eIF2B augmented translation of capped, uncapped and encephalomyocarditis virus-internal ribosome entry site-promoted mRNAs."] whereas [PMID:16289705 "eIF4E specifically stimulated capped mRNA translation"].
-- Ternary complex: [PMID:23063529 "Together with GTP and initiator methionyl-tRNA, translation initiation factor eIF2 forms a ternary complex that binds the 40S ribosome and then scans an mRNA to select the AUG start codon for protein synthesis."]
-- Phospho-eIF2 inhibits eIF2B: [PMID:10613902 "Phosphorylation of eIF-2α increases the affinity of eIF-2 for eIF-2B, and prevents the exchange of GDP for GTP, thereby inhibiting the formation of preinitiation complexes."]
-- Stress granules: [PMID:10613902 "A phosphomimetic eIF-2alpha mutant (S51D) induces the assembly of SGs, whereas a nonphosphorylatable eIF-2alpha mutant (S51A) prevents the assembly of SGs."]
-- HRI/mitophagy: [PMID:38340717 "Activation of the HRI branch results in mitochondrial localization of phosphorylated eukaryotic initiation factor 2, which we show is sufficient to induce mitophagy."]; ER-marker check: [PMID:38340717 "Analysis of the subcellular fractions with an ER marker showed no evidence of ER enrichment of p-EIF2α upon DFP treatment (Figure S4C)."]
+- eIF2 is a general initiation factor: [source: PMID:16289705 "eIF2 (eukaryotic translation initiation factor 2) and eIF2B augmented translation of capped, uncapped and encephalomyocarditis virus-internal ribosome entry site-promoted mRNAs."] whereas [source: PMID:16289705 "eIF4E specifically stimulated capped mRNA translation"].
+- Ternary complex: [source: PMID:23063529 "Together with GTP and initiator methionyl-tRNA, translation initiation factor eIF2 forms a ternary complex that binds the 40S ribosome and then scans an mRNA to select the AUG start codon for protein synthesis."]
+- Phospho-eIF2 inhibits eIF2B: [source: PMID:10613902 "Phosphorylation of eIF-2α increases the affinity of eIF-2 for eIF-2B, and prevents the exchange of GDP for GTP, thereby inhibiting the formation of preinitiation complexes."]
+- Stress granules: [source: PMID:10613902 "A phosphomimetic eIF-2alpha mutant (S51D) induces the assembly of SGs, whereas a nonphosphorylatable eIF-2alpha mutant (S51A) prevents the assembly of SGs."]
+- HRI/mitophagy: [source: PMID:38340717 "Activation of the HRI branch results in mitochondrial localization of phosphorylated eukaryotic initiation factor 2, which we show is sufficient to induce mitophagy."]; ER-marker check: [source: PMID:38340717 "Analysis of the subcellular fractions with an ER marker showed no evidence of ER enrichment of p-EIF2α upon DFP treatment (Figure S4C)."]
 
 ## GO-CAM term check (task question)
 Yes: GOA carries GO:0160296 cap-dependent translation initiation factor activity (IDA, PMID:16289705,

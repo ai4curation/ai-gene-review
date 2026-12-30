@@ -25,41 +25,27 @@ PMID:33754639 and PMID:16314521) and the UniProt record.
   curators did NOT propagate GO:0032797 SMN complex or GO:0034719 SMN-Sm protein
   complex, although human GEMIN7 carries both by IDA. The node spans fission yeast,
   whose SMN complex has only SMN, Gemin2, 6, 7 and 8 (no Gemin3/4/5)
-  [PMID:33754639 "consisting of SMN, Gemin2, 6, 7, 8 and Sm proteins"], so the
+  [source: PMID:33754639 "consisting of SMN, Gemin2, 6, 7, 8 and Sm proteins"], so the
   broader complex term is a defensible deliberate choice at that depth. For
   transfer to horse, only the IBA-level claims (snRNP assembly, Sm-like protein
   family complex) are phylogenetically sanctioned; the human-specific complex
   terms are grounded in human IDA data.
 - The Gemin6-Gemin7-Gemin8 interface is conserved from fission yeast to human
-  [PMID:33754639 "Our results thus demonstrate a conserved modular architecture of
-  the SpG6/SpG7/SpG8 sub-complex."].
+  [source: PMID:33754639 "Our results thus demonstrate a conserved modular architecture of the SpG6/SpG7/SpG8 sub-complex."].
 
 ### Experimentally established in human (directly on GEMIN7)
 
 - Component of the SMN complex; co-IP and colocalisation with SMN in cytoplasm and
-  gems [PMID:12065586 "Coimmunoprecipitation and immunolocalization experiments
-  demonstrate that Gemin7 is a component of the SMN complex and colocalizes with SMN
-  in the cytoplasm and in gems."].
+  gems [source: PMID:12065586 "Coimmunoprecipitation and immunolocalization experiments demonstrate that Gemin7 is a component of the SMN complex and colocalizes with SMN in the cytoplasm and in gems."].
 - Direct binding to Gemin6 (and SMN) and bridging of Gemin6 into the complex
-  [PMID:12065586 "Binding experiments show that Gemin7 interacts directly with SMN
-  and Gemin6 and mediates the association of Gemin6 with the SMN complex."].
+  [source: PMID:12065586 "Binding experiments show that Gemin7 interacts directly with SMN and Gemin6 and mediates the association of Gemin6 with the SMN complex."].
 - Sm-fold heterodimer with Gemin6 (crystal structure, PDB 1Y96)
-  [PMID:15939020 "Gemin6 and Gemin7 exist as a heterodimer, and interact with each
-  other via an interface similar to that which mediates interactions among the Sm
-  proteins."].
-- Binding to Sm proteins, especially SmE [PMID:12065586 "Gemin7 interacts with
-  several Sm proteins of spliceosomal small nuclear ribonucleoproteins, in
-  particular, with SmE."].
-- Central position in the complex with SMN and Gemin8 [PMID:17178713 "Our studies
-  reveal a modular composition of the SMN complex with the three proteins SMN,
-  Gemin8, and Gemin7 in its center."]; Gemin8 recruits the Gemin6/7 heterodimer
-  to SMN (PDB 7BBL) [PMID:33754639 "The C-terminus of HsSMN, termed the YG-domain,
-  establishes the connection to HsG8, which in turn recruits the HsG6/HsG7
-  heterodimer."].
+  [source: PMID:15939020 "Gemin6 and Gemin7 exist as a heterodimer, and interact with each other via an interface similar to that which mediates interactions among the Sm proteins."].
+- Binding to Sm proteins, especially SmE [source: PMID:12065586 "Gemin7 interacts with several Sm proteins of spliceosomal small nuclear ribonucleoproteins, in particular, with SmE."].
+- Central position in the complex with SMN and Gemin8 [source: PMID:17178713 "Our studies reveal a modular composition of the SMN complex with the three proteins SMN, Gemin8, and Gemin7 in its center."]; Gemin8 recruits the Gemin6/7 heterodimer
+  to SMN (PDB 7BBL) [source: PMID:33754639 "The C-terminus of HsSMN, termed the YG-domain, establishes the connection to HsG8, which in turn recruits the HsG6/HsG7 heterodimer."].
 - Direct interaction with unrip/STRAP [PMID:15848170].
-- Nuclear pool with SMN upon translation inhibition [PMID:20513430 "SMN, Gemins 2,
-  6, 7 and 8 accumulated in the nucleus, whereas Gemins 3, 4, 5 and unrip remained
-  in the cytoplasm"].
+- Nuclear pool with SMN upon translation inhibition [source: PMID:20513430 "SMN, Gemins 2, 6, 7 and 8 accumulated in the nucleus, whereas Gemins 3, 4, 5 and unrip remained in the cytoplasm"].
 
 ### Not established
 

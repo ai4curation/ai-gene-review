@@ -22,38 +22,22 @@ publications. Every cited PMID was cached with `just fetch-pmid` / `just fetch-g
 
 ## Human genetics and sperm phenotype
 
-- [PMID:32791035 "we identified bi-allelic loss-of-function variants in CFAP58 by using
-  whole-exome sequencing in five (5.6%) unrelated individuals from a cohort of 90
-  MMAF-affected Chinese men"]; [PMID:32791035 "Transmission electron microscopy
-  demonstrated striking flagellar defects with axonemal and mitochondrial sheath
-  malformations."]; localization [PMID:32791035 "Immunofluorescence assays showed that
-  CFAP58 localized at the entire flagella of control sperm and predominantly
-  concentrated in the mid-piece."]; markers [PMID:32791035 "the abundances of axoneme
-  ultrastructure markers SPAG6 and SPEF2 and a mitochondrial sheath protein, HSP60, were
-  significantly reduced"]. Abstract only (PMC7477015 exists but full text was not
+- [source: PMID:32791035 "we identified bi-allelic loss-of-function variants in CFAP58 by using whole-exome sequencing in five (5.6%) unrelated individuals from a cohort of 90 MMAF-affected Chinese men"]; [source: PMID:32791035 "Transmission electron microscopy demonstrated striking flagellar defects with axonemal and mitochondrial sheath malformations."]; localization [source: PMID:32791035 "Immunofluorescence assays showed that CFAP58 localized at the entire flagella of control sperm and predominantly concentrated in the mid-piece."]; markers [source: PMID:32791035 "the abundances of axoneme ultrastructure markers SPAG6 and SPEF2 and a mitochondrial sheath protein, HSP60, were significantly reduced"]. Abstract only (PMC7477015 exists but full text was not
   retrievable through the cache).
-- [PMID:33314088 "CFAP58 was absent in the CFAP58-mutated sperm."] (abstract only).
-- [PMID:40675161 "Transmission electron microscopy (TEM) analysis revealed the absence of
-  the central pair (CP) of microtubules in the axonemal structure of sperm flagella."]
-  and [PMID:40675161 "the CFAP58 mutation disrupts CP assembly during spermiogenesis"]
+- [source: PMID:33314088 "CFAP58 was absent in the CFAP58-mutated sperm."] (abstract only).
+- [source: PMID:40675161 "Transmission electron microscopy (TEM) analysis revealed the absence of the central pair (CP) of microtubules in the axonemal structure of sperm flagella."]
+  and [source: PMID:40675161 "the CFAP58 mutation disrupts CP assembly during spermiogenesis"]
   (abstract only; Pakistani families plus a knock-in mouse).
-- [PMID:42799967 "CFAP58 may contribute to the structural connection between radial
-  spokes (RS) and doublet microtubules (DMTs); its absence leads to RS damage and
-  axonemal instability."] (abstract only, 2026; mechanistic statement is tentative).
+- [source: PMID:42799967 "CFAP58 may contribute to the structural connection between radial spokes (RS) and doublet microtubules (DMTs); its absence leads to RS damage and axonemal instability."] (abstract only, 2026; mechanistic statement is tentative).
 
 ## Mouse and cattle
 
-- [PMID:32791035 "The male mice were infertile and presented with severe flagellar
-  defects"] (Cfap58 KO).
-- [PMID:38602507 "the loss of Cfap58 not only causes severe defects in the sperm tail, but
-  also affects the manchette structure, resulting in abnormal sperm head shaping."] and
-  [PMID:38602507 "CFAP58 interacts with IFT88 and CCDC42"]; proposed as an
+- [source: PMID:32791035 "The male mice were infertile and presented with severe flagellar defects"] (Cfap58 KO).
+- [source: PMID:38602507 "the loss of Cfap58 not only causes severe defects in the sperm tail, but also affects the manchette structure, resulting in abnormal sperm head shaping."] and
+  [source: PMID:38602507 "CFAP58 interacts with IFT88 and CCDC42"]; proposed as an
   IMT/IFT cargo (abstract only).
-- Somatic cells: [PMID:31904090 "In neural progenitor cells, endogenous Cfap58 signals
-  overlapped with signals of the centrosome marker"]; knockdown impairs primary cilium
-  growth in astrocytes. Notch: [PMID:31904090 "Inhibition of Notch signaling elevated not
-  only the expression level of Cfap58 in vitro and in vivo, but also the length of the
-  primary cilia and sperm midpiece."] i.e. Cfap58 is downstream of (repressed by) Notch;
+- Somatic cells: [source: PMID:31904090 "In neural progenitor cells, endogenous Cfap58 signals overlapped with signals of the centrosome marker"]; knockdown impairs primary cilium
+  growth in astrocytes. Notch: [source: PMID:31904090 "Inhibition of Notch signaling elevated not only the expression level of Cfap58 in vitro and in vivo, but also the length of the primary cilia and sperm midpiece."] i.e. Cfap58 is downstream of (repressed by) Notch;
   nothing shows the protein transduces a Notch signal.
 
 ## Open points
@@ -80,8 +64,7 @@ publications. Every cited PMID was cached with `just fetch-pmid` / `just fetch-g
 
 - `sperm principal piece` (IDA, GO_REF:0000052) ACCEPT: the reason now states the
   inference explicitly. The HPA-type source is not quotable; whole-flagellum staining in
-  control sperm [PMID:32791035 "Immunofluorescence assays showed that CFAP58 localized at
-  the entire flagella of control sperm and predominantly concentrated in the mid-piece."]
+  control sperm [source: PMID:32791035 "Immunofluorescence assays showed that CFAP58 localized at the entire flagella of control sperm and predominantly concentrated in the mid-piece."]
   includes the principal piece.
 - core_functions keeps both `sperm axoneme assembly` (GO:0007288) and `sperm flagellum
   assembly` (GO:0120316); the description now spells out why: the requirement is

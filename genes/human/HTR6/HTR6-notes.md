@@ -13,8 +13,7 @@ Sources read:
   text, so the mouse-derived cilium row is kept non-core without direct human evidence.
 
 Key findings:
-- Core: Gs-coupled serotonin receptor [PMID:8522988 "The recombinant human 5-HT6 receptor is positively coupled
-  to adenylyl cyclase"], high constitutive activity [PMID:36989299]; "mediates excitatory neurotransmission"
+- Core: Gs-coupled serotonin receptor [source: PMID:8522988 "The recombinant human 5-HT6 receptor is positively coupled to adenylyl cyclase"], high constitutive activity [PMID:36989299]; "mediates excitatory neurotransmission"
   [PMID:36989299].
 - Non-canonical: Fyn SH3 binding and ERK activation [PMID:17189269]; mTOR recruitment [PMID:23027611].
 

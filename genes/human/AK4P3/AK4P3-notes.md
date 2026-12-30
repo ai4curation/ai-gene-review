@@ -17,8 +17,8 @@ That looked like a clean over-annotation story. It isn't.
 
 `AK4P3-bioinformatics/` compares the ORF to AK4:
 
-> [file:genes/human/AK4P3/AK4P3-bioinformatics/RESULTS.md "| Identity to AK4 | **221/223 (99.1%)** |"]
-> [file:genes/human/AK4P3/AK4P3-bioinformatics/RESULTS.md "| Catalytic P-loop (Walker A) | `GPPGSGK` at position 12 - **intact in both** |"]
+> [source: file:human/AK4P3/AK4P3-bioinformatics/RESULTS.md "| Identity to AK4 | **221/223 (99.1%)** |"]
+> [source: file:human/AK4P3/AK4P3-bioinformatics/RESULTS.md "| Catalytic P-loop (Walker A) | `GPPGSGK` at position 12 - **intact in both** |"]
 
 Two conservative substitutions (M53V, V177A), full-length ORF, catalytic machinery intact. So
 **the pipelines are not misfiring on a decayed relic** the way they would on a frameshifted
@@ -29,8 +29,8 @@ remnant. There is no biochemical argument for removing anything.
 Falcon surfaced **PMID:33971925** (*Long-read cDNA sequencing identifies functional pseudogenes in
 the human transcriptome*), 13 AK4P3 mentions, full text:
 
-> [PMID:33971925 "we amplified the 5' exons and coding sequence of four spliced pseudogenes with intact ORFs (HMGB1P1, AK4P3, IFITM3P2 and RPL13AP20) and cloned them into a vector with a C-terminus 3XHA tag"]
-> [PMID:33971925 "Transfection into HEK293T cells resulted in clear translation of the HMGB1P1 and AK4P3 transcripts"]
+> [source: PMID:33971925 "we amplified the 5' exons and coding sequence of four spliced pseudogenes with intact ORFs (HMGB1P1, AK4P3, IFITM3P2 and RPL13AP20) and cloned them into a vector with a C-terminus 3XHA tag"]
+> [source: PMID:33971925 "Transfection into HEK293T cells resulted in clear translation of the HMGB1P1 and AK4P3 transcripts"]
 
 So the locus is **genuinely transcribed** (recovered from human RNA) and its ORF is
 **translation-competent**. That moves it decisively off "predicted ORF".

@@ -13,9 +13,7 @@ redirect to another protein.
 APOC4 encodes apolipoprotein C-IV, the fourth and least-studied member of the low-molecular-weight
 apoC group. It was found by walking the apoE/C-I/C-II locus rather than by biochemistry: a 3.3-kb
 three-exon gene whose 3' end sits 555 bp upstream of APOC2 in the same transcriptional orientation
-[PMID:8530039 "Nucleotide sequence analysis of genomic DNA and liver cDNA clones revealed a 3.3-kb
-gene consisting of three exons and two introns. Its 3' terminus lies 555 bp upstream of APOC2, giving
-both genes the same transcriptional orientation."]. The same paper predicted the protein from sequence
+[source: PMID:8530039 "Nucleotide sequence analysis of genomic DNA and liver cDNA clones revealed a 3.3-kb gene consisting of three exons and two introns. Its 3' terminus lies 555 bp upstream of APOC2, giving both genes the same transcriptional orientation."]. The same paper predicted the protein from sequence
 alone — "The predicted apoC-IV protein sequence, comprising 127 amino acid residues, contains a
 putative 25-residue signal peptide and two potential amphipathic alpha-helical domains" — and noted
 "relatively low apoC-IV mRNA levels in human liver, compared to apoC-II mRNA levels". UniProt places

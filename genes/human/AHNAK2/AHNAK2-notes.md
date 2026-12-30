@@ -53,8 +53,7 @@ structured domain any of them has:
 So at its only domain AHNAK2 is *twice as close to periaxin as to AHNAK*, and
 both are far below the ~90–98% ortholog scale. That matches PDB 4CN0, which
 crystallised the PRX and AHNAK2 PDZ domains side by side as homologues
-[PMID:24675079 "We present the crystal structures of the PDZ-like domains from
-PRX and its homologue AHNAK nucleoprotein 2 (AHNAK2)."] and did not involve
+[source: PMID:24675079 "We present the crystal structures of the PDZ-like domains from PRX and its homologue AHNAK nucleoprotein 2 (AHNAK2)."] and did not involve
 AHNAK.
 
 **How much of the AHNAK2/AHNAK similarity is just the repeat?** The best local
@@ -110,13 +109,9 @@ defect is elsewhere:
 The single donor behind the splicing IBA is mouse Ahnak's IDA from
 PMID:21940993, and reading it changes the verdict:
 
-- [PMID:21940993 "During muscle differentiation the small AHNAK is strongly
-  increased, thereby establishing a positive feedback loop to regulate mRNA
-  splicing of its own locus."]
-- [PMID:21940993 "A small 17-kDa isoform of Periaxin similarly traffics between
-  the cytoplasm and the nucleus to regulate mRNA splicing."]
-- [PMID:21940993 "These proteins interact in the cytoplasm, but the small AHNAK
-  is also present in the nucleus."]
+- [source: PMID:21940993 "During muscle differentiation the small AHNAK is strongly increased, thereby establishing a positive feedback loop to regulate mRNA splicing of its own locus."]
+- [source: PMID:21940993 "A small 17-kDa isoform of Periaxin similarly traffics between the cytoplasm and the nucleus to regulate mRNA splicing."]
+- [source: PMID:21940993 "These proteins interact in the cytoplasm, but the small AHNAK is also present in the nucleus."]
 
 The demonstrated mechanism is **cis and locus-autonomous**: a small nuclear
 isoform feeding back on its own gene's splicing. Transferring it to AHNAK2
@@ -124,8 +119,7 @@ asserts something specific and untested — that AHNAK2 also makes a small nucle
 isoform that regulates the AHNAK2 locus.
 
 What makes the PAINT call *reasonable* rather than careless is that the same
-authors flag the shared gene architecture: [PMID:21940993 "This genetic
-structure is shared by AHNAK2 and Periaxin, which share a common ancestor."]
+authors flag the shared gene architecture: [source: PMID:21940993 "This genetic structure is shared by AHNAK2 and Periaxin, which share a common ancestor."]
 Two of three family members with that architecture do it. That is what IBA is
 for, so I have marked the row over-annotated rather than removing it.
 
@@ -203,14 +197,8 @@ absence is not a finding), which is why both nucleus rows are
 ## Step 5 — the T-tubule row: a hypothesis I set out to remove and downgraded
 
 Initial reading: `GO:0030315 T-tubule` is NAS from PMID:17185750, whose abstract
-is entirely about AHNAK — [PMID:17185750 "In normal skeletal muscle, dysferlin
-and AHNAK colocalize at the sarcolemmal membrane and T-tubules."] — and the one
-study that used AHNAK2-specific antibodies reports the opposite: [PMID:20833135
-"We used specific AHNAK1 and AHNAK2 antibodies to analyzed the detailed
-localization of both proteins in mouse skeletal muscle."], [PMID:20833135
-"Co-localization of AHNAK1 and AHNAK2 with vinculin clearly demonstrates that
-both proteins are components of the costameric network."], [PMID:20833135 "In
-contrast, no AHNAK expression was detected in the T-tubule system."]
+is entirely about AHNAK — [source: PMID:17185750 "In normal skeletal muscle, dysferlin and AHNAK colocalize at the sarcolemmal membrane and T-tubules."] — and the one
+study that used AHNAK2-specific antibodies reports the opposite: [source: PMID:20833135 "We used specific AHNAK1 and AHNAK2 antibodies to analyzed the detailed localization of both proteins in mouse skeletal muscle."], [source: PMID:20833135 "Co-localization of AHNAK1 and AHNAK2 with vinculin clearly demonstrates that both proteins are components of the costameric network."], [source: PMID:20833135 "In contrast, no AHNAK expression was detected in the T-tubule system."]
 
 Two corrections came out of checking rather than concluding:
 
@@ -221,20 +209,11 @@ Two corrections came out of checking rather than concluding:
    what is written, and I am not quoting it.
 2. **There *is* independent T-tubule evidence for AHNAK2**, from the AHNAK2
    discovery paper, in cardiomyocytes rather than skeletal muscle. It is weak
-   but not nothing: the antibody was pan-AHNAK [PMID:15007166 "we found that a
-   monoclonal antibody that reacts with multiple repeat domains of both AHNAKs
-   localizes to Z-band regions of mouse cardiomyocytes when analyzed by light
-   microscopic immunofluorescence."], the AHNAK2 assignment came from residual
-   staining in null mice and is explicitly hedged [PMID:15007166 "Because
-   AHNAK1-null mice show the same antibody staining pattern, which we assume
-   labels AHNAK2 as well, we conclude that both AHNAKs are probably concentrated
-   at these same subcellular sites"], and the T-tubule part is an inference from
-   cosedimentation [PMID:15007166 "which is consistent with it being bound to a
-   vesicle fraction derived from the T tubules"].
+   but not nothing: the antibody was pan-AHNAK [source: PMID:15007166 "we found that a monoclonal antibody that reacts with multiple repeat domains of both AHNAKs localizes to Z-band regions of mouse cardiomyocytes when analyzed by light microscopic immunofluorescence."], the AHNAK2 assignment came from residual
+   staining in null mice and is explicitly hedged [source: PMID:15007166 "Because AHNAK1-null mice show the same antibody staining pattern, which we assume labels AHNAK2 as well, we conclude that both AHNAKs are probably concentrated at these same subcellular sites"], and the T-tubule part is an inference from
+   cosedimentation [source: PMID:15007166 "which is consistent with it being bound to a vesicle fraction derived from the T tubules"].
 
-A 2022 review states the discrepancy directly [PMID:35158796 "However, in
-contrast, a separate study of skeletal muscle showed no colocalisation of AHNAK
-or AHNAK2 with dihydropyridine receptors [14]."].
+A 2022 review states the discrepancy directly [source: PMID:35158796 "However, in contrast, a separate study of skeletal muscle showed no colocalisation of AHNAK or AHNAK2 with dihydropyridine receptors [14]."].
 
 **Neighbouring-sentence check on the quote I truncated.** The Komuro sentence I
 quote ends mid-period in the abstract; the continuation is *"...but other
@@ -271,8 +250,7 @@ MYOF   IPI WITH=Q8IVF2      AHNAK2 IPI WITH=Q9NZM1
   — a Swiss-Prot curator reading the full text concluded AHNAK2 binds dysferlin.
   `KEEP_AS_NON_CORE`.
 - **MYOF** (`Q9NZM1`): the abstract attributes this one explicitly to the
-  paralogue [PMID:17185750 "As expected, the N-terminal domain of myoferlin also
-  interacts with the carboxyterminal domain of AHNAK."], and **UniProt's AHNAK2
+  paralogue [source: PMID:17185750 "As expected, the N-terminal domain of myoferlin also interacts with the carboxyterminal domain of AHNAK."], and **UniProt's AHNAK2
   SUBUNIT records DYSF but not MYOF**. That asymmetry is a real signal and not a
   refutation. `UNDECIDED`, which is what the enum is for.
 
@@ -333,8 +311,7 @@ hand or the gene stays MF-dark.
 
 The best-measured fact about this protein is not in GO at all.
 
-[PMID:24675079 "The unique intertwined, domain-swapped dimers provide a
-structural basis for the homodimerization of both proteins."] PDB **4CN0**,
+[source: PMID:24675079 "The unique intertwined, domain-swapped dimers provide a structural basis for the homodimerization of both proteins."] PDB **4CN0**,
 1.75 Å, chains A/B, residues 108–203 — and InterPro's representative structure
 for the whole PTHR23348 family. UniProt curates it as `Homodimer (via PDZ
 domain) (PubMed:24675079)` at `ECO:0000269`.
@@ -345,18 +322,11 @@ or `GO:0051260`. Proposing `GO:0042803 protein homodimerization activity` (IDA)
 gives AHNAK2 its first informative molecular function; the same paper should
 give PRX one too, which is in `suggested_questions`.
 
-The other measured AHNAK2 function is FGF1 export [PMID:25560297 "The heat
-shock-dependent association of FGF1 with the large protein AHNAK2 was
-observed."], [PMID:25560297 "Depletion of AHNAK2 resulted in a drastic decrease
-of stress-induced FGF1 export but did not affect spontaneous FGF2 export and
-FGF1 release induced by the inhibition of Notch signaling."]. Reading the
+The other measured AHNAK2 function is FGF1 export [source: PMID:25560297 "The heat shock-dependent association of FGF1 with the large protein AHNAK2 was observed."], [source: PMID:25560297 "Depletion of AHNAK2 resulted in a drastic decrease of stress-induced FGF1 export but did not affect spontaneous FGF2 export and FGF1 release induced by the inhibition of Notch signaling."]. Reading the
 methods changes the evidence code: the knockdown is of **mouse** AHNAK2
-[PMID:25560297 "Genetic constructs pGFP-V-RS expressing shRNAs that suppress the
-expression of mouse AHNAK2 were obtained from Origene (Rockville, MD)."] in NIH
+[source: PMID:25560297 "Genetic constructs pGFP-V-RS expressing shRNAs that suppress the expression of mouse AHNAK2 were obtained from Origene (Rockville, MD)."] in NIH
 3T3 cells, and the co-IP used an adenovirally overexpressed V5-tagged
-**C-terminal 483-aa fragment** of human AHNAK2, because [PMID:25560297
-"commercially available anti-AHNAK2 antibodies failed to reliably detect AHNAK2
-both in immunoblotting and immunofluorescence"]. So these are ISS/IPI on a
+**C-terminal 483-aa fragment** of human AHNAK2, because [source: PMID:25560297 "commercially available anti-AHNAK2 antibodies failed to reliably detect AHNAK2 both in immunoblotting and immunofluorescence"]. So these are ISS/IPI on a
 fragment, not IDA/IMP on the human protein — proposed as such.
 
 ## Step 9b — an ontology gap, checked properly before being called one
@@ -394,13 +364,9 @@ annotated to the undifferentiated parent in the meantime.
   that assignment rests on the same pan-AHNAK antibody and null-mouse inference
   as the T-tubule claim. Left as a knowledge gap rather than transferred.
 - **A direct AHNAK2–periaxin interaction.** Affinage's narrative states "it binds
-  directly to periaxin", citing PMID:31011849, which does say [PMID:31011849
-  "AHNAK2 binds directly to periaxin which is encoded by the PRX gene, and PRX
-  mutations are associated with another form of AR-CMT (CMT4F)."] — but as
+  directly to periaxin", citing PMID:31011849, which does say [source: PMID:31011849 "AHNAK2 binds directly to periaxin which is encoded by the PRX gene, and PRX mutations are associated with another form of AR-CMT (CMT4F)."] — but as
   background, not as its own measurement, and its own conclusion is hedged
-  [PMID:31011849 "The altered expression of mutant AHNAK2 may disrupt the
-  AHNAK2-PRX interaction in which one of its known functions is to regulate
-  myelination."]. A Europe PMC search for "AHNAK2" AND "periaxin" returns 15
+  [source: PMID:31011849 "The altered expression of mutant AHNAK2 may disrupt the AHNAK2-PRX interaction in which one of its known functions is to regulate myelination."]. A Europe PMC search for "AHNAK2" AND "periaxin" returns 15
   records with nothing earlier than PMID:24675079, which reports **homodimers of
   each protein separately**, not a heterodimer. I think the "binds directly to
   periaxin" claim entered the literature by reading a two-homodimer structure

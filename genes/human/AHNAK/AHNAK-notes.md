@@ -13,9 +13,7 @@ apparent mass on a gel). Architecture from the UniProt feature table:
   really is a PDZ.
 - **No `FT REPEAT` features at all**, despite `KW Repeat`. The tandem 128-residue central repeat
   units that the entire literature describes are not modelled in the entry. The published counts
-  differ — [PMID:14699089 "a large central region of 4,390 amino acids composed of the 128-aa unit
-  repeated 26 times"] for the 5,643-aa sequence, against [PMID:10318799 "about 30 repeated motifs
-  each 128 amino acids in length"] — so this review says "26 to 30" rather than picking one. The
+  differ — [source: PMID:14699089 "a large central region of 4,390 amino acids composed of the 128-aa unit repeated 26 times"] for the 5,643-aa sequence, against [source: PMID:10318799 "about 30 repeated motifs each 128 amino acids in length"] — so this review says "26 to 30" rather than picking one. The
   22 `FT REGION` features are all MobiDB-lite "Disordered".
 - Five predicted NLS motifs, all in the C-terminal region (4971-4979, 5019-5027, 5034-5039,
   5706-5716, 5772-5779).
@@ -70,9 +68,7 @@ evidence-provenance vs name-provenance distinction).
 The cited paper is a crystallography paper. Its only AHNAK content is a 3.5 Å structure of a
 C-terminal peptide on the S100A10/annexin A2 heterotetramer; membrane repair appears only in the
 framing sentence
-[PMID:22940583 "Here, we present the three-dimensional structure of a multiprotein complex that
-includes S100A10, annexin A2, and AHNAK, which along with dysferlin, functions in muscle and
-cardiac tissue repair."]. NAS is the correct code for that.
+[source: PMID:22940583 "Here, we present the three-dimensional structure of a multiprotein complex that includes S100A10, annexin A2, and AHNAK, which along with dysferlin, functions in muscle and cardiac tissue repair."]. NAS is the correct code for that.
 
 Projection test (QuickGO by *reference*, not by gene):
 
@@ -88,8 +84,7 @@ gene that was actually perturbed?) cannot even apply, because nothing was pertur
 structure paper.
 
 **And the only experiment that ever tested it is negative:**
-[PMID:20833135 "A laser wounding assay with AHNAK1-deficient fibers suggests that AHNAK1 is not
-involved in membrane repair."]
+[source: PMID:20833135 "A laser wounding assay with AHNAK1-deficient fibers suggests that AHNAK1 is not involved in membrane repair."]
 
 Verdict: `MARK_AS_OVER_ANNOTATED`, not `REMOVE`. The negative is one assay, in mouse skeletal
 muscle, hedged by its own authors, and AHNAK's partners (dysferlin, ANXA2, S100A10) genuinely are
@@ -99,10 +94,8 @@ loss-of-function negative in the obvious assay does not deserve to stand unquali
 ## Finding 2 — a plasma-membrane IDA on a paper that predates the gene
 
 `GO:0005886`, IDA, `PMID:3126079`, ComplexPortal. That paper is Osborn et al. 1988 on p11 and p36
-[PMID:3126079 "p36, a major cytoplasmic substrate of pp60 src kinase, is present beneath the plasma
-membrane."] — i.e. S100A10 and annexin A2, with **no AHNAK experiment**, and it could not have one:
-the AHNAK gene was first reported in **1992** [PMID:1608957 "A human gene (AHNAK) encoding an
-unusually large protein"].
+[source: PMID:3126079 "p36, a major cytoplasmic substrate of pp60 src kinase, is present beneath the plasma membrane."] — i.e. S100A10 and annexin A2, with **no AHNAK experiment**, and it could not have one:
+the AHNAK gene was first reported in **1992** "A human gene (AHNAK) encoding an unusually large protein" (PMID:1608957).
 
 ```
 reference=PMID:3126079 -> 14 annotations, 10 entities
@@ -119,10 +112,9 @@ restricted to references postdating the subunit's identification?".
 IntAct expansion of `Q09666`: **649 interaction records, 608 distinct partners**. Of those,
 **415 records come from `PMID:36115835` alone**, every one with `detectionMethod: holdup assay`,
 AHNAK always the *prey*, partners always the *bait*. The paper describes the design
-[PMID:36115835 "we expressed a recombinant PDZome library covering all the 266 known human PDZs"]
+[source: PMID:36115835 "we expressed a recombinant PDZome library covering all the 266 known human PDZs"]
 against a library of 448 C-terminal 10-mer PDZ-binding motifs, measured by
-[PMID:36115835 "we used the holdup method, a high-throughput comparative chromatographic retention
-assay that we developed previously"].
+[source: PMID:36115835 "we used the holdup method, a high-throughput comparative chromatographic retention assay that we developed previously"].
 
 So those 8 GO rows report an affinity between AHNAK's isolated ~80-residue PDZ domain and a
 10-residue peptide. This is the ACRV1 `NbExp=3` pattern at a larger scale: **one experiment
@@ -174,8 +166,7 @@ IDA. PAINT node `PTN001156025` then gives it to **74 gene products**, and human 
 **three times** — IBA, Ensembl Compara IEA, and CAFA ISS — from that one experiment.
 
 Two mitigations that make the PAINT call more defensible than it first looks:
-1. The paper tests **both** family members: [PMID:21940993 "A small 17-kDa isoform of Periaxin
-   similarly traffics between the cytoplasm and the nucleus to regulate mRNA splicing."] So the
+1. The paper tests **both** family members: [source: PMID:21940993 "A small 17-kDa isoform of Periaxin similarly traffics between the cytoplasm and the nucleus to regulate mRNA splicing."] So the
    node has two members behind it, not one. (Corollary: Periaxin's experimental result was never
    captured as an experimental annotation — human/mouse/rat PRX all hold the term by IBA/ISO only.
    Raised for PAINT.)
@@ -209,8 +200,7 @@ the mechanism. Raised for UniProt/CAFA.
 molecule that contributes to the structural integrity of a complex or assembly within or outside a
 cell, providing elasticity and recoiling."*
 
-Its entire evidence is one mouse IMP: [PMID:20833135 "Using atomic force microscopy (AFM), we
-observed a significantly higher transverse stiffness of AHNAK1⁻/⁻ fibers."]
+Its entire evidence is one mouse IMP: [source: PMID:20833135 "Using atomic force microscopy (AFM), we observed a significantly higher transverse stiffness of AHNAK1⁻/⁻ fibers."]
 
 Care with direction — I initially wanted to call this an inversion and it is **not**: losing AHNAK
 making fibres stiffer is *consistent* with AHNAK providing compliance. The objection is about
@@ -223,13 +213,11 @@ is in `suggested_experiments`.
 
 Initial read: `GO:0030315 T-tubule` NAS from `PMID:17185750` ["In normal skeletal muscle, dysferlin
 and AHNAK colocalize at the sarcolemmal membrane and T-tubules."] is flatly contradicted by
-[PMID:20833135 "In contrast, no AHNAK expression was detected in the T-tubule system."], and the
+[source: PMID:20833135 "In contrast, no AHNAK expression was detected in the T-tubule system."], and the
 later paper used AHNAK1- and AHNAK2-specific antibodies while the earlier did not — a textbook
 paralogue cross-reactivity artefact.
 
-**Then I checked a third paper and the story changed.** [PMID:12153988 "Confocal microscopy of
-human left ventricular tissue localized the carboxyl-terminal ahnak portion to the sarcolemma
-including the T-tubular system and the intercalated disks of cardiomyocytes."] The disagreement is
+**Then I checked a third paper and the story changed.** [source: PMID:12153988 "Confocal microscopy of human left ventricular tissue localized the carboxyl-terminal ahnak portion to the sarcolemma including the T-tubular system and the intercalated disks of cardiomyocytes."] The disagreement is
 confined to *skeletal* muscle; in *human cardiac* muscle the localisation is independently
 supported. So it is a tissue difference, not a contradiction, and the honest action is `ACCEPT`
 with both observations recorded — not the `MARK_AS_OVER_ANNOTATED` I was heading for.
@@ -273,8 +261,7 @@ informative molecular function at all**. The things AHNAK is actually known for 
 
 The last row was nearly missed. `PMID:15177040` entered this review only as the source of the
 "weak DNA-binding activity" caveat on the `GO:0003723` row — cited, but supporting no annotation.
-Re-reading it for that caveat surfaced the actual result: [PMID:15177040 "We characterised AHNAK as
-a protein that stimulates the double-stranded (DS) ligation activity of DNA ligase IV-XRCC4."],
+Re-reading it for that caveat surfaced the actual result: [source: PMID:15177040 "We characterised AHNAK as a protein that stimulates the double-stranded (DS) ligation activity of DNA ligase IV-XRCC4."],
 with purified proteins and an in-cell co-IP. A cited reference that supports no annotation is a
 flag, in the same way the brief flags an empty `findings:` list on a full-text reference.
 

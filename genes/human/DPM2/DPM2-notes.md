@@ -13,16 +13,16 @@ the seeded GOA, and the cached abstract-only publications below.
 DPM2 is the **regulatory/stabilizing subunit** of the dolichol-phosphate mannose
 (Dol-P-Man) synthase complex (DPM1 catalytic / DPM2 / DPM3). It is **non-catalytic**.
 
-- [PMID:9724629 "DPM2, an 84 amino acid membrane protein expressed in the endoplasmic reticulum (ER), makes a complex with DPM1 that is essential for the ER localization and stable expression of DPM1. Moreover, DPM2 enhances binding of dolichol phosphate, a substrate of DPM synthase."]
+- [source: PMID:9724629 "DPM2, an 84 amino acid membrane protein expressed in the endoplasmic reticulum (ER), makes a complex with DPM1 that is essential for the ER localization and stable expression of DPM1. Moreover, DPM2 enhances binding of dolichol phosphate, a substrate of DPM synthase."]
   Also: "Mammalian DPM1 is catalytic because a fusion protein of DPM1 that was stably expressed in the ER synthesized DPM without DPM2." → DPM1 is the catalytic subunit; DPM2 is regulatory.
-- [PMID:10835346 "mammalian DPM synthase contains catalytic DPM1 and regulatory DPM2 subunits"] and DPM synthase is a 3-subunit complex (DPM1/DPM2/DPM3). DPM3 "associated with DPM1 via its C-terminal domain and with DPM2 via its N-terminal portion." "The stability of DPM3 was dependent upon DPM2." "DPM synthase activity was 10 times higher in the presence of DPM2, indicating that DPM2 also plays a role in the enzymatic reaction." Enzymatic ordering: "Therefore, DPM2 stabilizes DPM3 and DPM3 stabilizes DPM1" (quotable pieces: "Therefore, DPM2" and "stability of DPM3 was").
+- [source: PMID:10835346 "mammalian DPM synthase contains catalytic DPM1 and regulatory DPM2 subunits"] and DPM synthase is a 3-subunit complex (DPM1/DPM2/DPM3). DPM3 "associated with DPM1 via its C-terminal domain and with DPM2 via its N-terminal portion." "The stability of DPM3 was dependent upon DPM2." "DPM synthase activity was 10 times higher in the presence of DPM2, indicating that DPM2 also plays a role in the enzymatic reaction." Enzymatic ordering: "Therefore, DPM2 stabilizes DPM3 and DPM3 stabilizes DPM1" (quotable pieces: "Therefore, DPM2" and "stability of DPM3 was").
 - Dol-P-Man synthase "generates mannosyl donors for glycosylphosphatidylinositols, N-glycan and protein O- and C-mannosylation" [PMID:10835346].
 
 ## Second complex: GPI-GnT (moonlighting membership)
 
 DPM2 is also a component of the GPI-N-acetylglucosaminyltransferase (GPI-GnT)
 complex and enhances GPI-GnT activity, but is NOT essential for it:
-- [PMID:10944123 "DPM2, which regulates dolichol-phosphate-mannose synthase, also regulates GPI-GnT"]; DPM2 "associates with GPI-GnT through interactions with PIG-A, PIG-C and GPI1"; "indicating that DPM2 is not essential for GPI-GnT; however, the enzyme activity is enhanced 3-fold in the presence of DPM2."
+- [source: PMID:10944123 "DPM2, which regulates dolichol-phosphate-mannose synthase, also regulates GPI-GnT"]; DPM2 "associates with GPI-GnT through interactions with PIG-A, PIG-C and GPI1"; "indicating that DPM2 is not essential for GPI-GnT; however, the enzyme activity is enhanced 3-fold in the presence of DPM2."
 - [PMID:16162815] GPI-GnT is the initial GPI-biosynthesis enzyme (transfers GlcNAc from UDP-GlcNAc to PI); DPM2 is one of its components (PIG-Y is the seventh). This paper's DPM2 annotations (GPI-GnT complex, ER membrane) are ComplexPortal/UniProt IDA.
 
 ## Disease

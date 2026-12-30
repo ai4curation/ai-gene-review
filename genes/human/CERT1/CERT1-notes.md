@@ -9,38 +9,29 @@ Perplexity fallback were not available in this checkout, so no provider
 CERT1 is the cytosolic ceramide transfer protein that carries ER-made ceramide
 to Golgi/TGN membranes without vesicles. The original substrate-specific
 transfer paper directly supports the cargo call: CERT transferred common natural
-ceramides and not sphingosine or sphingomyelin [PMID:15596449, "CERT did not
-mediate the transfer of sphingosine or sphingomyelin at all"].
+ceramides and not sphingosine or sphingomyelin [source: PMID:15596449 "CERT did not mediate the transfer of sphingosine or sphingomyelin at all"].
 
 Kawano et al. showed why the soluble START-domain transfer reaction is routed
 from ER to Golgi in cells: CERT has a Golgi-targeting PH domain and an
 ER-interacting FFAT motif, and the VAP interaction was lost when the FFAT motif
-was mutated [PMID:16895911, "Both VAPs were actually co-immunoprecipitated with
-CERT"]. MOSPD2 is a related ER FFAT-motif receptor that can also recruit
-STARD11/CERT1 [PMID:29858488, "MOSPD2 possesses a Major Sperm Protein (MSP)
-domain which binds FFAT motifs"].
+was mutated [source: PMID:16895911 "Both VAPs were actually co-immunoprecipitated with CERT"]. MOSPD2 is a related ER FFAT-motif receptor that can also recruit
+STARD11/CERT1 [source: PMID:29858488 "MOSPD2 possesses a Major Sperm Protein (MSP) domain which binds FFAT motifs"].
 
 The START domain structural paper supports ceramide binding and transfer, not
 C1P transfer: the structures captured one ceramide molecule in a long
 amphiphilic cavity and explained how CERT distinguishes ceramide from other
-lipids [PMID:18184806, "one ceramide molecule is buried in a long amphiphilic
-cavity"].
+lipids [source: PMID:18184806 "one ceramide molecule is buried in a long amphiphilic cavity"].
 Kumagai et al. also detected very-low-efficiency transfer of diacylglycerol by
 the START domain, but under the promiscuous-activity policy this is in vitro
 secondary activity of unclear physiological relevance rather than evidence to
 keep a generic lipid-transfer term: the same assay and Hanada et al.'s cell
-biology identify ceramide as the evolved cargo [PMID:14685229, "We conclude
-that CERT mediates the intracellular trafficking of ceramide in a
-non-vesicular manner"].
+biology identify ceramide as the evolved cargo [source: PMID:14685229 "We conclude that CERT mediates the intracellular trafficking of ceramide in a non-vesicular manner"].
 
 CERT1 is part of ceramide metabolism and sphingomyelin biosynthesis because it
 delivers the ceramide pool used at the Golgi/TGN. Down-regulating CERT lowered
-newly synthesized C1P, supporting delivery to CERK [PMID:17392267,
-"downregulation of CERT by RNA interference technology dramatically reduced the
-levels of newly synthesized C1P"], and the CPTP discovery paper summarizes that
+newly synthesized C1P, supporting delivery to CERK [source: PMID:17392267 "downregulation of CERT by RNA interference technology dramatically reduced the levels of newly synthesized C1P"], and the CPTP discovery paper summarizes that
 CERK can use ceramide delivered from the ER to the Golgi by CERT
-[PMID:23863933, "CERK uses ceramide delivered from its ER synthetic site to the
-Golgi by either CERT"].
+[source: PMID:23863933 "CERK uses ceramide delivered from its ER synthetic site to the Golgi by either CERT"].
 
 ## Curation decisions
 
@@ -59,8 +50,7 @@ explicitly places CERT1-2 on the cytosolic face of the ER membrane
 
 The PAINT `PTN000027019` C1P-binding, C1P-transfer and derived C1P-transport
 rows are over-propagated. Human CPTP, `UniProtKB:Q5TA50`, is the appropriate
-C1P transfer protein [PMID:23863933, "human GLTPD1, named here CPTP, is shown to
-specifically transfer C1P between membranes"], whereas CERT1 transports
+C1P transfer protein [source: PMID:23863933 "human GLTPD1, named here CPTP, is shown to specifically transfer C1P between membranes"], whereas CERT1 transports
 ceramide.
 
 The old Goodpasture/GPBP immune-response annotation is removed. UniProt now

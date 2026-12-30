@@ -7,11 +7,11 @@ Reviewed 2026-12-22. Status DRAFT. All 66 GOA rows reviewed; rows sharing a term
 Complement C1r, the autoactivating serine protease of the C1 complex (CUB1-EGF-CUB2-CCP1-CCP2-SP;
 triad His502/Asp557/Ser654). Two C1r molecules form the centre of the Ca2+-dependent C1s-C1r-C1r-C1s
 tetramer that binds C1q.
-[PMID:11673533 "The first enzymatic event in the classical pathway of complement activation is autoactivation of the C1r subcomponent of the C1 complex."]
-[PMID:11673533 "Activated C1r then cleaves and activates zymogen C1s."]
-[PMID:11445589 "Both wild-type fragments were recovered as two-chain, activated proteases, whereas all mutants retained a single-chain, proenzyme structure, providing the first experimental evidence that C1r activation is an autolytic process."]
+[source: PMID:11673533 "The first enzymatic event in the classical pathway of complement activation is autoactivation of the C1r subcomponent of the C1 complex."]
+[source: PMID:11673533 "Activated C1r then cleaves and activates zymogen C1s."]
+[source: PMID:11445589 "Both wild-type fragments were recovered as two-chain, activated proteases, whereas all mutants retained a single-chain, proenzyme structure, providing the first experimental evidence that C1r activation is an autolytic process."]
 C1r2s2 also stabilises C1q on surface IgG, including on S. aureus
-[PMID:34155115 "More detailed molecular investigations revealed that C1r2s2 proteases are important for generating stable C1q–IgG complexes on various target surfaces."].
+[source: PMID:34155115 "More detailed molecular investigations revealed that C1r2s2 proteases are important for generating stable C1q–IgG complexes on various target surfaces."].
 
 ## Sources and limits
 

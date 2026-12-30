@@ -12,20 +12,20 @@ literature on EPHA10 is sparse. Cached publications used (fetched with
 - PMID:36048850 (abstract only) - 5'UTR variant upregulating EPHA10 in
   autosomal dominant hearing loss (DFNA88)
 
-The full-length paper on EphA10 itself is limited: [PMID:34431498 "Currently, our functional understanding of the EphB6 pseudokinase is limited, while EphA10 is unstudied."]
+The full-length paper on EphA10 itself is limited: [source: PMID:34431498 "Currently, our functional understanding of the EphB6 pseudokinase is limited, while EphA10 is unstudied."]
 
 ## Identity, isoforms, expression
 
 - Last-identified EphA receptor; three isoforms (one soluble, two TM)
-  [PMID:15777695 "We report the identification of three putative EphA10 isoforms: one soluble and two transmembrane isoforms. One of the latter isoforms lacked the sterile alpha motif commonly found in Eph receptors."]
+  [source: PMID:15777695 "We report the identification of three putative EphA10 isoforms: one soluble and two transmembrane isoforms. One of the latter isoforms lacked the sterile alpha motif commonly found in Eph receptors."]
 - UniProt: isoform 2 (Epha10s) is the secreted form; the IDA/IPI rows in GOA are
   on Q5JZY3-2.
-- Mainly testis [PMID:15777695 "expression studies show that EphA10 mRNA is mainly expressed in testis"].
+- Mainly testis [source: PMID:15777695 "expression studies show that EphA10 mRNA is mainly expressed in testis"].
   Also cochlea in mouse (PMID:36048850).
 
 ## Ligand binding
 
-- [PMID:15777695 "Binding studies to ephrin ligands suggests that this receptor belongs to the EphA subclass of Eph receptors binding mainly to ephrin-A ligands."]
+- [source: PMID:15777695 "Binding studies to ephrin ligands suggests that this receptor belongs to the EphA subclass of Eph receptors binding mainly to ephrin-A ligands."]
   GOA IPI partners are EFNA3 (P52797), EFNA4 (P52798), EFNA5 (P52803).
 - Ephrin-A ligands are GPI-anchored, so the IDA row's term GO:0005005
   (transmembrane-ephrin, i.e. ephrin-B) names the wrong ligand class; the
@@ -36,15 +36,15 @@ The full-length paper on EphA10 itself is limited: [PMID:34431498 "Currently, ou
 ## Kinase-dead pseudokinase
 
 - Lacks the beta3 Lys and catalytic/activation-loop Asp residues
-  [PMID:34431498 "as would be expected for EphB6 and EphA10, which have substitutions of the β3 Lys, and Asp residues in both the activation and catalytic loops"].
-- Binds ATP (KD ~95 uM) [PMID:34431498 "Each of EphB6 and EphA10 bound ATP with an apparent KD of 94 μM and 95 μM, respectively"].
+  [source: PMID:34431498 "as would be expected for EphB6 and EphA10, which have substitutions of the β3 Lys, and Asp residues in both the activation and catalytic loops"].
+- Binds ATP (KD ~95 uM) [source: PMID:34431498 "Each of EphB6 and EphA10 bound ATP with an apparent KD of 94 μM and 95 μM, respectively"].
 - Intracellular region is monomeric in solution and conformationally flexible.
 - No direct demonstration of catalytic inactivity for EPHA10 (the GOA NOT row
-  is IKR, from the residue substitutions), consistent with [PMID:34431498 "The central pseudokinase domains of both EphB6 and EphA10 lack catalytic activity"].
+  is IKR, from the residue substitutions), consistent with [source: PMID:34431498 "The central pseudokinase domains of both EphB6 and EphA10 lack catalytic activity"].
 
 ## Physiology
 
-- Hearing loss: a 5'UTR variant raises EPHA10 expression [PMID:36048850 "The variant caused upregulation of EPHA10 which may result from promoter activity enhancement after sequence change."]
+- Hearing loss: a 5'UTR variant raises EPHA10 expression [source: PMID:36048850 "The variant caused upregulation of EPHA10 which may result from promoter activity enhancement after sequence change."]
   Mechanism unknown; fly Eph overexpression affected chordotonal organs.
 - No experimental data on EPHA10 in ephrin signalling, axon guidance or dendrites.
 
@@ -98,7 +98,7 @@ class is being drafted in the receptor-kinase inheritance project (open PR).
   locations: its only GOA row is an IEA UniProt-SubCell mapping kept as non-core.
 - Added a BIOLOGY knowledge gap (physiological function unknown; BP_DARK),
   resolved by the existing suggested experiments
-  [PMID:34431498 "Currently, our functional understanding of the EphB6 pseudokinase is limited, while EphA10 is unstudied."].
+  [source: PMID:34431498 "Currently, our functional understanding of the EphB6 pseudokinase is limited, while EphA10 is unstudied."].
 - Reactome: one SUSPECTED / CHECK source defect on the R-HSA-3928578 plasma
   membrane TAS row. EPHA10 (Q5JZY3) is a participant of the autophosphorylation
   reaction and of R-HSA-3928607 (p-EPHs bind VAV2,3), read from the Reactome

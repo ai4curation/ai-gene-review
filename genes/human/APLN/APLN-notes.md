@@ -34,7 +34,7 @@ Apelin is *not* a protein that does something; it is a 77-residue **precursor** 
 C-terminal tail is released as a family of short peptides. UniProt lists four named
 chains — `PEPTIDE 42..77 Apelin-36`, `47..77 Apelin-31`, `50..77 Apelin-28`,
 `65..77 Apelin-13` — behind `SIGNAL 1..22` and `PROPEP 23..41`, with
-[file:human/APLN/APLN-uniprot.txt "Several active peptides may be produced by proteolytic processing"].
+[source: file:human/APLN/APLN-uniprot.txt "Several active peptides may be produced by proteolytic processing"].
 Apelin-17 (residues 61–77, "K17F") is used throughout the literature but has no UniProt
 PEPTIDE feature.
 
@@ -59,20 +59,20 @@ apply at the level of the ligand. It still applies at the level of the receptor,
 and the organism.
 
 **(b) Which forms are endogenous?** Apelin-13 dominates.
-[PMID:15231996 "We first characterized the predominant molecular forms of endogenous hypothalamic and plasma apelin as corresponding to apelin 13 and, to a lesser extent, to apelin 17."]
+[source: PMID:15231996 "We first characterized the predominant molecular forms of endogenous hypothalamic and plasma apelin as corresponding to apelin 13 and, to a lesser extent, to apelin 17."]
 Processing runs straight to the short form: furin cleaves proapelin directly to apelin-13
-[PMID:24251091 "We show direct cleavage of proapelin to apelin-13 by proprotein convertase subtilisin/kexin 3 (PCSK3, or furin) in vitro, with no production of longer isoforms."],
+[source: PMID:24251091 "We show direct cleavage of proapelin to apelin-13 by proprotein convertase subtilisin/kexin 3 (PCSK3, or furin) in vitro, with no production of longer isoforms."],
 which contradicts the textbook cascade proapelin → apelin-36 → shorter forms.
 
 **(c) How is it terminated?** By ACE2, which removes exactly one residue.
-[PMID:11815627 "in each case, the proteolytic activity resulted in removal of the C-terminal residue only"]
+[source: PMID:11815627 "in each case, the proteolytic activity resulted in removal of the C-terminal residue only"]
 and the derived motif
-[PMID:11815627 "An alignment of the ACE2 peptide substrates reveals a consensus sequence of: Pro-X((1-3 residues))-Pro-Hydrophobic, where hydrolysis occurs between proline and the hydrophobic amino acid."].
+[source: PMID:11815627 "An alignment of the ACE2 peptide substrates reveals a consensus sequence of: Pro-X((1-3 residues))-Pro-Hydrophobic, where hydrolysis occurs between proline and the hydrophobic amino acid."].
 Human apelin ends `...K72-G73-P74-M75-P76-F77`, so `P74-M75-P76-F77` is Pro-X(1)-Pro-Phe
 and the residue removed is **Phe77**. `cterm_conservation.py` finds that motif in 328/333
 (98.5 %) family members and Phe as the terminal residue in the same 328/333. The physiology
-follows: [PMID:27217402 "In ACE2 knockout mice, hypotensive action of pyr-apelin 13 and apelin 17 was potentiated"]
-and [PMID:27217402 "We conclude that ACE2 represents a major negative regulator of apelin action in the vasculature and heart."]
+follows: [source: PMID:27217402 "In ACE2 knockout mice, hypotensive action of pyr-apelin 13 and apelin 17 was potentiated"]
+and [source: PMID:27217402 "We conclude that ACE2 represents a major negative regulator of apelin action in the vasculature and heart."]
 
 Phe77 is also what UniProt flags as `SITE 77 Important for the balance between G(i) and
 beta-arrestin pathways induced by apelin-13-APLNR system` (ECO:0000269|PubMed:38428423),
@@ -81,7 +81,7 @@ throws. The review therefore carries a **retention** residue claim (human keeps 
 rodent/bovine orthologs carry), not the more usual loss claim.
 
 The N-terminal half of the peptide matters too, and there is a clean measured negative:
-[PMID:11359874 "In contrast, the apelin fragments R10F (Arg8-Leu-Ser-His-Lys-Gly-Pro-Met-Pro-Phe17) and G5F (Gly13-Pro-Met-Pro-Phe17) were inactive."]
+[source: PMID:11359874 "In contrast, the apelin fragments R10F (Arg8-Leu-Ser-His-Lys-Gly-Pro-Met-Pro-Phe17) and G5F (Gly13-Pro-Met-Pro-Phe17) were inactive."]
 R10F begins one residue into the `RPRL` motif, so both ends of apelin-13 are required.
 
 ## 3. The molecular function: which term, and for which entity
@@ -99,7 +99,7 @@ Three MF terms are on the gene: `GO:0005102 signaling receptor binding` (TAS ×2
   and carried (sometimes in the bloodstream) to another organ or group of cells"*. The
   parenthetical is what saves it here, because the best human measurement of circulating
   apelin comes with an explicit authorial caveat:
-  [PMID:28137936 "Both ELA and apelin were detectable in human plasma at subnanomolar levels, more indicative of peptides acting as locally released autocrine/paracrine mediators than as circulating hormones."]
+  [source: PMID:28137936 "Both ELA and apelin were detectable in human plasma at subnanomolar levels, more indicative of peptides acting as locally released autocrine/paracrine mediators than as circulating hormones."]
   I read this as: `hormone activity` is defensible under the GO definition and should be
   kept, but the review should say plainly that apelin's dominant mode is autocrine/paracrine
   — and it is worth a question to GO whether `GO:0005179` is the term a paracrine peptide
@@ -107,12 +107,12 @@ Three MF terms are on the gene: `GO:0005102 signaling receptor binding` (TAS ×2
   *"Also consider annotating to 'receptor agonist activity ; GO:0048018'."*
 
 The functional pharmacology is real and human where it counts:
-[PMID:22810587 "Engineered cells stably expressing human APJ (APJ-HEK) responded to apelin by increasing the content of pERK"],
-[PMID:22810587 "apelin addition decreased cAMP levels in the APJ-HEK cells"],
-[PMID:22810587 "Using a β-arrestin/APJ complementation assay, apelin was found to induce a dose-dependent increase in β-arrestin signaling, as expected"],
+[source: PMID:22810587 "Engineered cells stably expressing human APJ (APJ-HEK) responded to apelin by increasing the content of pERK"],
+[source: PMID:22810587 "apelin addition decreased cAMP levels in the APJ-HEK cells"],
+[source: PMID:22810587 "Using a β-arrestin/APJ complementation assay, apelin was found to induce a dose-dependent increase in β-arrestin signaling, as expected"],
 and binding in native human tissue:
-[PMID:28137936 "ELA competed for binding of apelin in human heart with overlap for the 2 peptides indicated by in silico modeling."]
-Structures now exist for the complex: [PMID:38428423 "we report cryoelectron microscopy (cryo-EM) structures of APLNR-Gi1 complexes bound to three agonists with divergent signaling profiles"],
+[source: PMID:28137936 "ELA competed for binding of apelin in human heart with overlap for the 2 peptides indicated by in silico modeling."]
+Structures now exist for the complex: [source: PMID:38428423 "we report cryoelectron microscopy (cryo-EM) structures of APLNR-Gi1 complexes bound to three agonists with divergent signaling profiles"],
 and UniProt records `PDB 8XZH; EM; 2.60 A; L=66-77`, i.e. the modelled ligand is apelin-13
 minus its first residue.
 
@@ -124,12 +124,12 @@ APLN rows are sourced from papers whose *subject* is ELA. I checked each.
 **PMID:28137936 (Yang 2017, Circulation) — four APLN rows. Verdict: legitimate.**
 The paper is titled for ELA, but `[Pyr1]apelin-13` is run as a head-to-head comparator in
 every assay, so there are genuine apelin measurements:
-[PMID:28137936 "Levels of ELA and apelin in healthy human plasma (n=25) were measured by using enzyme immunoassays"] →
-[PMID:28137936 "ELA and apelin were detectable in healthy human plasma at 0.34±0.03 nmol/L and 0.26±0.03 nmol/L, respectively"]
+[source: PMID:28137936 "Levels of ELA and apelin in healthy human plasma (n=25) were measured by using enzyme immunoassays"] →
+[source: PMID:28137936 "ELA and apelin were detectable in healthy human plasma at 0.34±0.03 nmol/L and 0.26±0.03 nmol/L, respectively"]
 (the `GO:0005576` IDA); cAMP inhibition
-[PMID:28137936 "completely inhibited forskolin-induced cAMP production in a concentration-dependent manner"]
+[source: PMID:28137936 "completely inhibited forskolin-induced cAMP production in a concentration-dependent manner"]
 and β-arrestin
-[PMID:28137936 "stimulated β-arrestin recruitment in a concentration-dependent manner"]
+[source: PMID:28137936 "stimulated β-arrestin recruitment in a concentration-dependent manner"]
 (the `GO:0060183` rows); and competition binding in human left ventricle (the `GO:0031704`
 IDA). The one thing that does not fit is the evidence code: two of the four rows are coded
 **IMP** (`GO:0005179`, `GO:0060183`) and the paper contains no APLN mutant or knockdown —
@@ -142,9 +142,9 @@ The human rows are ISS and Ensembl-Compara IEA from mouse Q9R0R4, whose GO:00609
 from this paper (confirmed via the GO API on Q9R0R4). The paper's thesis is
 *"the ELABELA (ELA)-APJ signaling axis is only required for sinus venosus-derived
 progenitors"*. Its apelin data say the opposite of what the transferred term suggests:
-[PMID:28890073 "but Apelin KO animals did not phenocopy the coronary defect seen in Apj KOs"],
-[PMID:28890073 "In fact, Apelin-deficient hearts displayed a phenotype opposite to that in Apj mutants with an increase in coronary growth so that the heart was fully covered at developmental time points earlier than wild-type controls"],
-[PMID:28890073 "The opposing phenotypes in Apln and Ela KOs indicate that these two ligands may have opposing functions vis-a-vis APJ in the context of coronary vessel formation."]
+[source: PMID:28890073 "but Apelin KO animals did not phenocopy the coronary defect seen in Apj KOs"],
+[source: PMID:28890073 "In fact, Apelin-deficient hearts displayed a phenotype opposite to that in Apj mutants with an increase in coronary growth so that the heart was fully covered at developmental time points earlier than wild-type controls"],
+[source: PMID:28890073 "The opposing phenotypes in Apln and Ela KOs indicate that these two ligands may have opposing functions vis-a-vis APJ in the context of coronary vessel formation."]
 GO:0060976 is an unsigned developmental term used with `involved_in`, and an Apln KO with
 *accelerated* coronary coverage is still involvement — so the term survives. What does not
 survive is the directional gloss UniProt puts on it,
@@ -156,16 +156,16 @@ action is KEEP_AS_NON_CORE with the sign recorded in the propagation block.
 
 **PMID:26611206 (Perjés 2016, Basic Res Cardiol) — the source of rat `GO:0045823` and rat
 `GO:0031704`, which reach human by ISS. Verdict: apelin is present, as the comparator.**
-Title and subject are apela/ELA: [PMID:26611206 "We also provide evidence that apela binds to apelin receptors in the heart."]
+Title and subject are apela/ELA: [source: PMID:26611206 "We also provide evidence that apela binds to apelin receptors in the heart."]
 The apelin content is the benchmark it is measured against:
-[PMID:26611206 "just like the fellow receptor agonist apelin, apela increases cardiac contractility and induces coronary vasodilation already in the nanomolar level"].
+[source: PMID:26611206 "just like the fellow receptor agonist apelin, apela increases cardiac contractility and induces coronary vasodilation already in the nanomolar level"].
 Abstract-only in the cache, so I cannot see the apelin panel itself; the rat annotation is
 a curator's call on the full text and I defer to it. It is still worth noting that the rat
 row is coded **IMP** from a paper with no Apln mutant.
 
 **Where the confound is real and already correctly handled:** the gene-level phenotypes.
-[PMID:22810587 "In contrast, mice lacking apelin (the endogenous APJ ligand) remain sensitive, suggesting an apelin-independent function of APJ."]
-and [PMID:19767528 "differences in the developmental phenotype between apelin and APJ null mice suggest the possibility of undiscovered APJ ligands or ligand-independent effects of APJ"].
+[source: PMID:22810587 "In contrast, mice lacking apelin (the endogenous APJ ligand) remain sensitive, suggesting an apelin-independent function of APJ."]
+and [source: PMID:19767528 "differences in the developmental phenotype between apelin and APJ null mice suggest the possibility of undiscovered APJ ligands or ligand-independent effects of APJ"].
 Nothing in the GOA record annotates APLN to an APJ-only phenotype, which is the trap this
 gene could most easily have fallen into.
 
@@ -227,16 +227,16 @@ donor's *own* GO record via QuickGO/the GO API, not assumed.
 **The `GO:0045776` chain is the one clear source-side problem.** Rat Apln's
 `GO:0045776 negative regulation of blood pressure` is IMP from PMID:11359874, and that
 paper's abstract states the opposite result for its blood-pressure readout:
-[PMID:11359874 "central injection of pE13F significantly decreased water intake in dehydrated normotensive rats but did not affect blood pressure"].
+[source: PMID:11359874 "central injection of pE13F significantly decreased water intake in dehydrated normotensive rats but did not affect blood pressure"].
 The same sentence is the sole support for the drinking-behaviour annotation, which it does
 support. The cache is abstract-only, so I cannot exclude a peripheral-route experiment in
 the full text — but the paper's stated conclusion is central fluid homeostasis, and its own
 blood-pressure result is negative.
 
 The *biology* is nonetheless right, from other work: apelin is a vasodepressor
-[PMID:11384769 "mean arterial pressure after the administration of apelin-12, apelin-13, and apelin-36 at a dose of 10 nmol/kg in anaesthetized rats was reduced by 26+/-5, 11+/-4, and 5+/-4 mm Hg, respectively"],
-[PMID:11384769 "In the presence of a nitric oxide (NO) synthase inhibitor, the effect of apelin-12 on blood pressure was abolished."],
-and in mouse [PMID:22810587 "Apelin infusion significantly decreased systolic blood pressure in WT animals but not in APJ-KO mice"].
+[source: PMID:11384769 "mean arterial pressure after the administration of apelin-12, apelin-13, and apelin-36 at a dose of 10 nmol/kg in anaesthetized rats was reduced by 26+/-5, 11+/-4, and 5+/-4 mm Hg, respectively"],
+[source: PMID:11384769 "In the presence of a nitric oxide (NO) synthase inhibitor, the effect of apelin-12 on blood pressure was abolished."],
+and in mouse [source: PMID:22810587 "Apelin infusion significantly decreased systolic blood pressure in WT animals but not in APJ-KO mice"].
 So the term stays; the chain, not the claim, is what is weak. Recorded as
 `root_cause: SOURCE_WEAK_OR_INFERRED` with `failure_modes: [SOURCE_EVIDENCE_WEAK]`, and put
 to UniProt as a question.
@@ -245,9 +245,9 @@ A second pattern, not a defect but worth naming: of the four rat/mouse experimen
 annotations that feed the human ISS rows, **three are coded IMP from papers that contain no
 apelin mutant** (PMID:11359874 and PMID:26611206 are both peptide-infusion pharmacology).
 Genuine Apln-null phenotypes do exist and would be better anchors —
-[PMID:17673668 "aged Apelin knockout mice developed progressive impairment of cardiac contractility associated with systolic dysfunction in the absence of histological abnormalities"],
-[PMID:17673668 "These genetic data show that the endogenous peptide Apelin is crucial to maintain cardiac contractility in pressure overload and aging."],
-[PMID:19767528 "Under basal conditions, both apelin and APJ null mice that survived to adulthood manifested modest decrements in contractile function."]
+[source: PMID:17673668 "aged Apelin knockout mice developed progressive impairment of cardiac contractility associated with systolic dysfunction in the absence of histological abnormalities"],
+[source: PMID:17673668 "These genetic data show that the endogenous peptide Apelin is crucial to maintain cardiac contractility in pressure overload and aging."],
+[source: PMID:19767528 "Under basal conditions, both apelin and APJ null mice that survived to adulthood manifested modest decrements in contractile function."]
 — so `GO:0045823` is the best-supported of the organismal terms even though its current
 citation chain is the weakest kind.
 
@@ -261,7 +261,7 @@ pathway` exists, is family-exact, and is already on the gene from three IDAs. A
 gene-family-specific signature mapping to the generic term is a granularity loss that the
 mapping itself could fix. Same reasoning applies to the legacy ProtInc TAS
 `GO:0007165` row from PMID:9792798, whose actual content is
-[PMID:9792798 "Synthetic peptides derived from the C-terminal amino acid sequence of bovine preproapelin were capable of specifically promoting the acidification rate in the cells expressing the APJ receptor in a range from 10(-7) to 10(-10) M, indicating that apelin is an endogenous ligand for the APJ receptor."]
+[source: PMID:9792798 "Synthetic peptides derived from the C-terminal amino acid sequence of bovine preproapelin were capable of specifically promoting the acidification rate in the cells expressing the APJ receptor in a range from 10(-7) to 10(-10) M, indicating that apelin is an endogenous ligand for the APJ receptor."]
 — that is apelin receptor signalling, described before the specific term existed.
 
 ## 8. The two legacy ProtInc rows that do not survive
@@ -269,8 +269,8 @@ mapping itself could fix. Same reasoning applies to the legacy ProtInc TAS
 **`GO:0007595 lactation` (TAS, PMID:10525157).** The GO definition is *"The regulated
 release of milk from the mammary glands and the period of time that a mother lactates to
 feed her young."* What the cited paper reports is abundance:
-[PMID:10525157 "Although apelin mRNA was widely detected in a variety of tissues, the highest expression of apelin mRNA was detected in the mammary gland of pregnant rats."]
-and [PMID:10525157 "a large amount of apelin (14-93 pmol/ml) was found to be secreted in the bovine colostrum, and it was still detectable even in commercial bovine milk"].
+[source: PMID:10525157 "Although apelin mRNA was widely detected in a variety of tissues, the highest expression of apelin mRNA was detected in the mammary gland of pregnant rats."]
+and [source: PMID:10525157 "a large amount of apelin (14-93 pmol/ml) was found to be secreted in the bovine colostrum, and it was still detectable even in commercial bovine milk"].
 Apelin is a *constituent of milk* — a localisation fact already carried by `GO:0005576` —
 not a regulator of milk release. No experiment in that paper or since perturbs apelin and
 measures milk ejection or milk yield; PubMed searches on apelin with lactation/milk
@@ -279,7 +279,7 @@ explicitly disallows, so: REMOVE.
 
 **`GO:0006955 immune response` (TAS, PMID:10525157).** The evidence is one ex vivo assay,
 stated with the authors' own hedge:
-[PMID:10525157 "Since apelin partially suppressed cytokine production by mouse spleen cells in response to T cell receptor/CD3 cross-linking, the oral intake of apelin in the colostrum and milk might modulate immune responses in neonates."]
+[source: PMID:10525157 "Since apelin partially suppressed cytokine production by mouse spleen cells in response to T cell receptor/CD3 cross-linking, the oral intake of apelin in the colostrum and milk might modulate immune responses in neonates."]
 `GO:0006955` is *"Any immune system process that functions in the calibrated response of an
 organism to a potential internal or invasive threat"* — apelin is not mounting a response;
 it is damping cytokine output. If the row is kept at all it should be
@@ -293,9 +293,9 @@ MODIFY, with the weakness of the underlying experiment stated.
 write up as "apelin recruits beta-arrestin, which internalises the receptor". That chain is
 wrong in its second step. Agonist-driven APJ internalisation runs through clathrin-coated
 vesicles and is GRK2-, EPS15- and dynamin-dependent but **beta-arrestin1-independent**:
-[PMID:27492965 "Our data suggest that upon continuous agonist exposure GRK2-mediated phosphorylation targets APJ to CCVs that are internalized from the cell surface in a β-arrestin1-independent, EPS15- and dynamin-dependent manner."],
+[source: PMID:27492965 "Our data suggest that upon continuous agonist exposure GRK2-mediated phosphorylation targets APJ to CCVs that are internalized from the cell surface in a β-arrestin1-independent, EPS15- and dynamin-dependent manner."],
 with the internalisation itself measured directly
-[PMID:27492965 "stimulation caused internalization of mAPJ via clathrin coated vesicles (CCVs) and also caused a rapid reduction in cell surface and whole cell HA-mAPJ"].
+[source: PMID:27492965 "stimulation caused internalization of mAPJ via clathrin coated vesicles (CCVs) and also caused a rapid reduction in cell surface and whole cell HA-mAPJ"].
 Apelin does both things - it recruits beta-arrestin (PMID:22810587) and it internalises the
 receptor - but they are separable steps, and the review says so rather than collapsing them.
 The receptor in that study is mouse APJ in HEK293 cells; the agonist is the human peptide.
@@ -315,7 +315,7 @@ KEEP_AS_NON_CORE. This is the same line drawn for AGT, and for the same reason: 
 
 The one place this is genuinely arguable is `GO:0045823 positive regulation of heart
 contraction`, because apelin is described as
-[PMID:28137936 "In heart, apelin is reportedly the most potent inotrope in vitro"]
+[source: PMID:28137936 "In heart, apelin is reportedly the most potent inotrope in vitro"]
 and because Apln-null mice really do lose contractility with age and overload
 (PMID:17673668, PMID:19767528). I still put it non-core: it is an organ-level readout of
 APLNR signalling, not a second molecular function.
@@ -327,24 +327,24 @@ siRNA and APLN lentiviral overexpression — i.e. perturbation of the gene, IMP/
 grade, whatever the GOA evidence code says.
 
 - `GO:1902895 positive regulation of miRNA transcription` (IDA):
-  [PMID:23263626 "We generated a putative miR-424/503 promoter based luciferase reporter construct, which was robustly induced by APLN overexpression in PAECs (Fig."]
+  [source: PMID:23263626 "We generated a putative miR-424/503 promoter based luciferase reporter construct, which was robustly induced by APLN overexpression in PAECs (Fig."]
   and the loss direction
-  [PMID:23263626 "We confirmed via real-time quantitative PCR that both the pri-form and the mature form of miR-424 and miR-503 are significantly downregulated with APLN knockdown (Fig."].
+  [source: PMID:23263626 "We confirmed via real-time quantitative PCR that both the pri-form and the mature form of miR-424 and miR-503 are significantly downregulated with APLN knockdown (Fig."].
   Both directions present. Apelin is not a transcription factor — this is downstream of
   APLNR — but `involved_in` a regulation term tolerates indirection. Non-core.
 - `GO:0010629` and `GO:0040037` (IGI with hsa-miR-424-5p and hsa-miR-503-5p, resolved from
-  the RNAcentral ids): [PMID:23263626 "Lastly, we found that APLN knockdown resulted in robust increases of FGF2 and FGFR1, that were abrogated with concurrent overexpression of miR-424 and miR-503 (Fig."].
+  the RNAcentral ids): [source: PMID:23263626 "Lastly, we found that APLN knockdown resulted in robust increases of FGF2 and FGFR1, that were abrogated with concurrent overexpression of miR-424 and miR-503 (Fig."].
   The genetic-interaction partners are exactly the two miRNAs, so the IGI is well formed.
   `GO:0010629` is very generic but not wrong. Non-core.
 - `GO:1904706 negative regulation of vascular associated smooth muscle cell proliferation`
   (IMP): the effect is indirect, via endothelial conditioned medium —
-  [PMID:23263626 "we found that CM from normal PAECs subjected to APLN knockdown induced a significant increase in PASMC proliferation, which was reduced to baseline by concurrent overexpression of miR-424/503 in PAECs (Fig."].
+  [source: PMID:23263626 "we found that CM from normal PAECs subjected to APLN knockdown induced a significant increase in PASMC proliferation, which was reduced to baseline by concurrent overexpression of miR-424/503 in PAECs (Fig."].
   Non-core, and the indirection is worth stating.
 - `GO:1905564 positive regulation of vascular endothelial cell proliferation` (IDA): the sign
   is context-dependent in the same paper —
-  [PMID:23263626 "We also found that whereas augmentation of APLN signaling in normal PAECs led to an increase in PAEC proliferation as previously described,9 augmentation of APLN signaling in PAH PAECs had a reverse effect of inhibiting proliferation (Supp."]
+  [source: PMID:23263626 "We also found that whereas augmentation of APLN signaling in normal PAECs led to an increase in PAEC proliferation as previously described,9 augmentation of APLN signaling in PAH PAECs had a reverse effect of inhibiting proliferation (Supp."]
   — and the authors themselves discount the literature it rests on:
-  [PMID:23263626 "Nevertheless, these effects have been modest at best, and others have refuted such findings,23 suggesting a strong context-dependence for APLN’s effects on the endothelium."]
+  [source: PMID:23263626 "Nevertheless, these effects have been modest at best, and others have refuted such findings,23 suggesting a strong context-dependence for APLN’s effects on the endothelium."]
   Kept, non-core, with the caveat recorded rather than smoothed over.
 
 ## 11. What affinage missed

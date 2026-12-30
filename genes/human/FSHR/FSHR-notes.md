@@ -78,10 +78,8 @@ transmembrane helices 367-630, cytoplasmic tail 631-695
 
 ## 4. Oligomeric state — unresolved
 
-- The isolated ectodomain crystallises as a dimer [PMID:15662415: "The FSH-FSHR(HB)
-  complexes form dimers in the crystal and at high concentrations in solution"] and, with
-  the hinge included, as a trimer [PMID:22802634: "a potential exosite resulting from
-  putative receptor trimerization"]. Jiang et al. built a functional trimer model and
+- The isolated ectodomain crystallises as a dimer [source: PMID:15662415 "The FSH-FSHR(HB) complexes form dimers in the crystal and at high concentrations in solution"] (PMID:15662415:) and, with
+  the hinge included, as a trimer [source: PMID:22802634 "a potential exosite resulting from putative receptor trimerization"] (PMID:22802634:). Jiang et al. built a functional trimer model and
   tested its predictions pharmacologically [PMID:24692546].
 - The full-length cryo-EM structures contradict a signalling trimer: "The full-length
   FSHR structures we solved in the active and inactive states were both in monomeric
@@ -104,9 +102,7 @@ transmembrane helices 367-630, cytoplasmic tail 631-695
   with the rat (r) or human (h) FSHR" [PMID:12907758]; the human receptor internalises
   into small endosomes of a similar physical profile to the LHR's APPL1 endosomes in HEK293
   (assigned by size only; the marker data are on LHR; corrected 2026-11-23)
-  [PMID:24375413: "Targeting receptors to these
-  small endosomes was not a specific feature of the LHR because both the FSHR and B1AR
-  also internalized to endosomes with a similar physical profile"].
+  [source: PMID:24375413 "Targeting receptors to these small endosomes was not a specific feature of the LHR because both the FSHR and B1AR also internalized to endosomes with a similar physical profile"] (PMID:24375413:).
 - Note on participation: being internalised and recycled, or carried across an
   endothelium, is something done *to* the receptor by the trafficking machinery. That is
   not participation in the sense GO `involved_in` requires, so no NEW receptor-recycling
@@ -158,9 +154,7 @@ transmembrane helices 367-630, cytoplasmic tail 631-695
   FSHR and none was proposed here; recorded as a knowledge gap and a suggested
   experiment instead.
 - Pancreatic islets. Mouse Fshr knockout impairs glucose-stimulated insulin secretion
-  [PMID:37914684: "Blocking FSH signaling by Fshr knock-out led to impaired glucose
-  tolerance owing to decreased insulin secretion, while high FSH levels caused
-  insufficient insulin secretion as well"], and the paper reports FSHR in human islets.
+  [source: PMID:37914684 "Blocking FSH signaling by Fshr knock-out led to impaired glucose tolerance owing to decreased insulin secretion, while high FSH levels caused insufficient insulin secretion as well"] (PMID:37914684:), and the paper reports FSHR in human islets.
   The human GO row is an Ensembl Compara projection of the mouse IMP, so it asserts for
   human what only mouse genetics shows: marked as over-annotation.
 - Transcytosis. Receptor-mediated FSH transcytosis was shown across *rat* testicular

@@ -30,10 +30,8 @@ The analysis is in `ACAD9__A0A7P0T7Z1-bioinformatics/RESULTS.md` (script `compar
 - The product retains the transit peptide (1-37), all three ACAD Pfam domains, catalytic Glu426, the linker
   and the ECSIT-contact loop 488-496.
 - The product loses most of the vestigial domain (522-587), the ECSIT-contact helix-turn-helix 554-560
-  [PMID:33320993 "a helix‐turn‐helix (residues 554–560) and a loop (residues 488–496)"], and the
-  domain-swapped dimer-stabilising C-terminal helix [PMID:38086790 "the C-terminal regions (residues
-  600–621) form helix loops that are positioned around the neighbouring protomer thereby stabilising the
-  active dimer"]. It lacks PF21343/IPR049448 (ACAD9-ACADV_C), which Q9H845 carries.
+  [source: PMID:33320993 "a helix‐turn‐helix (residues 554–560) and a loop (residues 488–496)"], and the
+  domain-swapped dimer-stabilising C-terminal helix [source: PMID:38086790 "the C-terminal regions (residues 600–621) form helix loops that are positioned around the neighbouring protomer thereby stabilising the active dimer"]. It lacks PF21343/IPR049448 (ACAD9-ACADV_C), which Q9H845 carries.
 - PMID:25721401 places activity-preserving, assembly-impairing disease variants in this C-terminal domain,
   and links the domain to inner-membrane association ["Among the ACADs, ACAD9 is structurally closest to
   VLCAD; both of them have an extended C-terminal domain that has been linked with inner mitochondrial

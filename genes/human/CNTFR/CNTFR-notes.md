@@ -6,11 +6,11 @@ Reviewed 2026-12-23. Status DRAFT. All 69 GOA rows reviewed; rows sharing a term
 ## What the gene is
 
 The GPI-anchored, non-signalling ligand-binding alpha chain of the CNTF receptor
-[PMID:1648265 "In contrast to all known receptors, the CNTF receptor is anchored to cell membranes by a glycosyl-phosphatidylinositol linkage."].
+[source: PMID:1648265 "In contrast to all known receptors, the CNTF receptor is anchored to cell membranes by a glycosyl-phosphatidylinositol linkage."].
 CNTF binds it first and the pair recruits gp130 and LIFR
-[PMID:36930708 "CNTF binds to CNTF receptor subunit alpha (CNTFRα) first and then assembles into a 1:1:1:1 quaternary signaling complex with gp130 and LIFR"].
+[source: PMID:36930708 "CNTF binds to CNTF receptor subunit alpha (CNTFRα) first and then assembles into a 1:1:1:1 quaternary signaling complex with gp130 and LIFR"].
 It is also the receptor for CLCF1 / CLCF1-CRLF1
-[PMID:11294841 "an absolute requirement of the membrane form of CNTFR was required to generate a functional response to the composite cytokine"],
+[source: PMID:11294841 "an absolute requirement of the membrane form of CNTFR was required to generate a functional response to the composite cytokine"],
 and works in soluble form as part of a heterodimeric ligand (PMID:7681218, PMID:31932351).
 
 ## Sources and limits

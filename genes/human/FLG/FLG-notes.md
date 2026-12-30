@@ -48,88 +48,50 @@ filaggrin monomers. They have different molecular functions and different locati
 This is the founding, directly-demonstrated activity, and it belongs to the **repeat
 unit**, not the S100 domain.
 
-[PMID:6170061 "We describe a class of cationic structural proteins that associate
-specifically with intermediate filaments (IF) but not with other types of cytoskeletal
-proteins."] and [PMID:6170061 "They interact in vitro with the IF several different types
-of cells to form large fibers or macrofibrils in which many IF are highly aligned in
-parallel arrays. Stoichiometric analyses suggest that two molecules of filaggrin bind to
-each three-chain building block of the IF, possibly by ionic interactions with the
-coiled-coil alpha-helical regions of the IF."]
+[source: PMID:6170061 "We describe a class of cationic structural proteins that associate specifically with intermediate filaments (IF) but not with other types of cytoskeletal proteins."] and [source: PMID:6170061 "They interact in vitro with the IF several different types of cells to form large fibers or macrofibrils in which many IF are highly aligned in parallel arrays. Stoichiometric analyses suggest that two molecules of filaggrin bind to each three-chain building block of the IF, possibly by ionic interactions with the coiled-coil alpha-helical regions of the IF."]
 
 Mechanism (the "ionic zipper"):
-[PMID:7687298 "Filaggrins of mammalian epidermis represent archetypical examples of
-intermediate filament-associated proteins that can bind large numbers of intermediate
-filaments in vitro (and keratin filaments in vivo) into macrofibrils."] The binding is
+[source: PMID:7687298 "Filaggrins of mammalian epidermis represent archetypical examples of intermediate filament-associated proteins that can bind large numbers of intermediate filaments in vitro (and keratin filaments in vivo) into macrofibrils."] The binding is
 via the filament **rod** domains, not the end domains:
-[PMID:7687298 "However, the lysine-labeled rod domains of the filaments in macrofibrils
-were considerably more constrained than in filaments alone."] and
-[PMID:7687298 "These data support the hypothesis that filaggrins bind filaments by way of
-simple ionic and/or H-bonding interactions between the conserved positive and negative
-charges on the beta-turns of filaggrins and the conserved distributions of negative and
-positive charges along the packed rod domains of intermediate filaments, as in an ionic
-zipper."]
+[source: PMID:7687298 "However, the lysine-labeled rod domains of the filaments in macrofibrils were considerably more constrained than in filaments alone."] and
+[source: PMID:7687298 "These data support the hypothesis that filaggrins bind filaments by way of simple ionic and/or H-bonding interactions between the conserved positive and negative charges on the beta-turns of filaggrins and the conserved distributions of negative and positive charges along the packed rod domains of intermediate filaments, as in an ionic zipper."]
 
 Two curation-relevant consequences:
 
 - The *in vitro* activity is **intermediate filament binding** in general — the same paper
   reports binding of type III vimentin/desmin as well as type I/II keratin
-  ([PMID:7687298 "were as effective as full length filaggrin in binding large numbers of
-  both type I/II keratin and type III vimentin/desmin filaments, as judged by electron
-  microscopy"]).
+  ([source: PMID:7687298 "were as effective as full length filaggrin in binding large numbers of both type I/II keratin and type III vimentin/desmin filaments, as judged by electron microscopy"]).
   *In vivo* the partner is keratin, so **GO:1990254 keratin filament binding** is the
   physiologically correct child term, with **GO:0019215 intermediate filament binding**
   as the demonstrated in-vitro superclass.
 - Binding is **charge/β-turn-driven and sequence-degenerate**: a 20–26-residue synthetic
   peptide with ≥5 β-turns and net charge +2 was as effective as full-length filaggrin
-  [PMID:7687298 "Of a series of synthetic peptides, those of 20 to 26 residues (about 2
-  segments) containing at least five beta-turns with a net charge of +2 (that is, about
-  40% of the turns are positively charged) were as effective as full length filaggrin"].
+  [source: PMID:7687298 "Of a series of synthetic peptides, those of 20 to 26 residues (about 2 segments) containing at least five beta-turns with a net charge of +2 (that is, about 40% of the turns are positively charged) were as effective as full length filaggrin"].
   This is a *binding* activity of a disordered polycation, not the behaviour of an
   architectural subunit with a defined fold.
 
 Secondary literature states the activity the same way:
-[PMID:19386895 "the approximately 400 kDa profilaggrin polyprotein is dephosphorylated and
-rapidly cleaved by serine proteases to form monomeric filaggrin (37 kDa), which binds to
-and condenses the keratin cytoskeleton and thereby contributes to the cell compaction
-process that is required for squame biogenesis."]
+[source: PMID:19386895 "the approximately 400 kDa profilaggrin polyprotein is dephosphorylated and rapidly cleaved by serine proteases to form monomeric filaggrin (37 kDa), which binds to and condenses the keratin cytoskeleton and thereby contributes to the cell compaction process that is required for squame biogenesis."]
 
 ### 2. Molecular condensate scaffold activity (keratohyalin granule assembly)
 
 The modern mechanistic account of what KGs *are* and what filaggrin does to make them:
 
-[PMID:32165560 "Here, we found that filaggrin assembles KGs through liquid-liquid phase
-separation."] and [PMID:32165560 "The dynamics of phase separation governed terminal
-differentiation and were disrupted by human skin barrier disease-associated mutations."]
+[source: PMID:32165560 "Here, we found that filaggrin assembles KGs through liquid-liquid phase separation."] and [source: PMID:32165560 "The dynamics of phase separation governed terminal differentiation and were disrupted by human skin barrier disease-associated mutations."]
 
 Supporting detail from the same paper:
 
-- [PMID:32165560 "Filaggrin and its less-studied (often less-abundant) paralogs are
-  intrinsically disordered repeat proteins with a low-complexity (LC) sequence."]
+- [source: PMID:32165560 "Filaggrin and its less-studied (often less-abundant) paralogs are intrinsically disordered repeat proteins with a low-complexity (LC) sequence."]
 - Repeat number sets the critical concentration — i.e. the tandem array is the functional
-  unit: [PMID:32165560 "Over a wide range of expression levels, disease-associated
-  mutations with ≤4 repeats exhibited a large increase (~130 to >1500 μM) in critical
-  concentration required for phase separation (Fig. 2B and fig. S7, B to F). By contrast,
-  wild-type filaggrin (n = 12) phase separated at ~2 μM."]. The wild-type baseline matters:
+  unit: [source: PMID:32165560 "Over a wide range of expression levels, disease-associated mutations with ≤4 repeats exhibited a large increase (~130 to >1500 μM) in critical concentration required for phase separation (Fig. 2B and fig. S7, B to F). By contrast, wild-type filaggrin (n = 12) phase separated at ~2 μM."]. The wild-type baseline matters:
   the effect is a ~65- to 750-fold rise, not a rise from ~130 μM.
 - The repeat array is also required for granule formation at all, on a separate assay:
-  [PMID:32165560 "a single FLG repeat displayed only diffuse cytoplasmic localization
-  (fig. S6A). By contrast, keratinocytes transfected with genes encoding variants of ≥4
-  repeats efficiently formed KG-like structures."]
-- The S100 domain contributes by dimerising: [PMID:32165560 "The S100 domain is known to
-  dimerize (29), and when fused to filaggrin variants, it reduced the critical
-  concentration for phase separation"], and [PMID:32165560 "Moreover, because the S100
-  domain is cleaved during terminal differentiation, its function is likely to optimize
-  phase separation at earlier stages when filaggrin amounts are low and KGs just begin to
-  form."]
+  [source: PMID:32165560 "a single FLG repeat displayed only diffuse cytoplasmic localization (fig. S6A). By contrast, keratinocytes transfected with genes encoding variants of ≥4 repeats efficiently formed KG-like structures."]
+- The S100 domain contributes by dimerising: [source: PMID:32165560 "The S100 domain is known to dimerize (29), and when fused to filaggrin variants, it reduced the critical concentration for phase separation"], and [source: PMID:32165560 "Moreover, because the S100 domain is cleaved during terminal differentiation, its function is likely to optimize phase separation at earlier stages when filaggrin amounts are low and KGs just begin to form."]
 - Condensates and keratin bundles are reciprocally organising, which is the modern
-  restatement of "filaggrin aggregates keratin": [PMID:32165560 "Our findings suggest a
-  model whereby reciprocal density-dependent interactions between LC domains of terminal
-  differentiation–specific keratins and KGs structure the cytoplasm to form an elaborate,
-  interwoven network of stabilized liquid-like KGs and keratin filament bundles."]
+  restatement of "filaggrin aggregates keratin": [source: PMID:32165560 "Our findings suggest a model whereby reciprocal density-dependent interactions between LC domains of terminal differentiation–specific keratins and KGs structure the cytoplasm to form an elaborate, interwoven network of stabilized liquid-like KGs and keratin filament bundles."]
 - Dissolution is pH-triggered by the His-rich repeats at the granular→corneum transition:
-  [PMID:32165560 "Thus, the pH shift appears to function specifically in altering the
-  material properties of histidine-rich KGs, which in turn promote chromatin compaction,
-  enucleation, and skin barrier establishment."]
+  [source: PMID:32165560 "Thus, the pH shift appears to function specifically in altering the material properties of histidine-rich KGs, which in turn promote chromatin compaction, enucleation, and skin barrier establishment."]
 
 **GO:0140693 molecular condensate scaffold activity** ("Binding and bringing together two
 or more macromolecules in contact, permitting those molecules to organize as a molecular
@@ -138,14 +100,10 @@ condensate") is a precise fit and is not currently annotated to FLG.
 ### 3. Calcium ion binding — real, but only in the N-terminal S100 domain
 
 Experimentally demonstrated, not merely inferred from the signature:
-[PMID:8417356 "It contains two alpha-helical regions, termed EF-hands, that bind calcium
-in vitro. This is the first example of functional calcium-binding domains fused to a
-structural protein."]
+[source: PMID:8417356 "It contains two alpha-helical regions, termed EF-hands, that bind calcium in vitro. This is the first example of functional calcium-binding domains fused to a structural protein."]
 
 Note that the 1992 gene paper that GOA/UniProt cite for the domain was explicitly
-*speculative* about function — [PMID:1429717 "The presence of an S-100-like domain
-suggests that profilaggrin binds calcium and that the calcium binding domain is
-functionally significant"] — so PMID:8417356 (and the structure below) are the load-bearing
+*speculative* about function — [source: PMID:1429717 "The presence of an S-100-like domain suggests that profilaggrin binds calcium and that the calcium binding domain is functionally significant"] — so PMID:8417356 (and the structure below) are the load-bearing
 references, not PMID:1429717.
 
 Structure confirms it, and also shows the EF-hands are not equivalent
@@ -153,8 +111,7 @@ Structure confirms it, and also shows the EF-hands are not equivalent
 each monomer "binds two calcium ions", one at "an N-terminal pseudo/S100 (non-canonical)
 calcium binding loop" and one at a canonical C-terminal EF-hand. That matches UniProt,
 which places Ca(2+) `BINDING` residues only at 62–73 (EF-hand 2).
-[PMID:25760235 "The profilaggrin S100 domain formed a stable dimer, which contained two
-hydrophobic pockets that provide a molecular interface for protein interactions."]
+[source: PMID:25760235 "The profilaggrin S100 domain formed a stable dimer, which contained two hydrophobic pockets that provide a molecular interface for protein interactions."]
 
 So GO:0005509 is correct, but it is a property of profilaggrin / the cleaved N-terminal
 fragment, **not of mature filaggrin**, which contains no EF-hand.
@@ -175,11 +132,8 @@ independently.)
 ### 5. "protein binding" (GO:0005515, IPI with KLK5)
 
 The interaction is enzyme–substrate, not a functional partnership of FLG:
-[PMID:23629652 "we searched for profilaggrin-processing protease(s) by partial
-purification of epidermal extracts and found KLK5 as a possible candidate"] and
-[PMID:23629652 "KLK5 knockdown in normal cultured human epidermal keratinocytes resulted
-in higher levels of profilaggrin, indicating that KLK5 potentially functions in
-profilaggrin cleavage."] Per repo curation guidance, bare `protein binding` conveys no
+[source: PMID:23629652 "we searched for profilaggrin-processing protease(s) by partial purification of epidermal extracts and found KLK5 as a possible candidate"] and
+[source: PMID:23629652 "KLK5 knockdown in normal cultured human epidermal keratinocytes resulted in higher levels of profilaggrin, indicating that KLK5 potentially functions in profilaggrin cleavage."] Per repo curation guidance, bare `protein binding` conveys no
 functional information and should not stand as a core MF.
 
 The N-terminal domain *does* have genuine, pocket-mediated protein partners
@@ -197,14 +151,10 @@ There are two distinct claims that must be kept apart:
 - **The keratin-aggregation role is a binding activity, not a structural one.** Mature
   filaggrin is an intrinsically disordered polycation that transiently condenses
   pre-formed keratin filaments and is then completely proteolysed to free amino acids
-  ([PMID:8417356 "Later, filaggrin itself is degraded to free amino acids that participate
-  in maintenance of epidermal flexibility."]). It does not persist as an architectural
+  ([source: PMID:8417356 "Later, filaggrin itself is degraded to free amino acids that participate in maintenance of epidermal flexibility."]). It does not persist as an architectural
   subunit of the structure it organises.
 - **The cornified-envelope role genuinely is structural.** Filaggrin is covalently
-  isodipeptide cross-linked into the CE: [PMID:7543090 "In addition, cross-links involving
-  loricrin and keratins 1, 2e, and 10 or filaggrin were recovered in both levels. The data
-  establish for the first time that these several proteins are indeed cross-linked protein
-  components of the CE structure."] That is the fact behind the IDA to GO:0030280, and it
+  isodipeptide cross-linked into the CE: [source: PMID:7543090 "In addition, cross-links involving loricrin and keratins 1, 2e, and 10 or filaggrin were recovered in both levels. The data establish for the first time that these several proteins are indeed cross-linked protein components of the CE structure."] That is the fact behind the IDA to GO:0030280, and it
   survives review — GO:0030280 (the specific epidermal child) is the better term than the
   bare GO:0005198 IEA.
 
@@ -212,30 +162,21 @@ There are two distinct claims that must be kept apart:
 
 Not an MF of FLG itself (FLG is the substrate) but essential context for why the barrier
 phenotype exists:
-[PMID:21654840 "In wild-type stratum corneum, FLG is degraded into free amino acids, some
-of which contribute to generation of the natural moisturizing factors (NMFs) that maintain
-epidermal hydration."] and [PMID:21654840 "we show that the defective FLG degradation in
-caspase-14-deficient skin results in substantial reduction in the amount of NMFs, such as
-urocanic acid and pyrrolidone carboxylic acid."] Deiminated (citrullinated) filaggrin is
+[source: PMID:21654840 "In wild-type stratum corneum, FLG is degraded into free amino acids, some of which contribute to generation of the natural moisturizing factors (NMFs) that maintain epidermal hydration."] and [source: PMID:21654840 "we show that the defective FLG degradation in caspase-14-deficient skin results in substantial reduction in the amount of NMFs, such as urocanic acid and pyrrolidone carboxylic acid."] Deiminated (citrullinated) filaggrin is
 broken down by bleomycin hydrolase [PMID:19286660]; FLG is citrullinated in vivo
 [PMID:8780679].
 
 ## Localisation
 
 - **Keratohyalin granule (GO:0036457)** — the defining location of profilaggrin.
-  [PMID:1429717 "It is synthesized as a large precursor protein, profilaggrin, that
-  consists of multiple filaggrin units and is localized in keratohyalin granules."]
+  [source: PMID:1429717 "It is synthesized as a large precursor protein, profilaggrin, that consists of multiple filaggrin units and is localized in keratohyalin granules."]
   UniProt: "In the stratum granulosum of the epidermis, localized within keratohyalin
   granules (PubMed:1429717)."
 - **Cornified envelope (GO:0001533)** — covalently cross-linked component [PMID:7543090].
 - **Nucleus (GO:0005634)** — genuine, but for the *cleaved N-terminal domain in
   keratinocytes*, and **not** established by the sperm-nuclear-proteome dataset GOA cites.
-  [PMID:9800950 "Antibodies specific for the amino-terminal domains of profilaggrin showed
-  localization in keratohyalin granules in the granular cells, but stained the nucleus in
-  transition cells."] The NLS is functional:
-  [PMID:12230510 "The nuclear localization signals in human and mouse profilaggrin were
-  shown to be functional by transfection of epithelial cells and depended on the absence
-  of filaggrin sequences."]
+  [source: PMID:9800950 "Antibodies specific for the amino-terminal domains of profilaggrin showed localization in keratohyalin granules in the granular cells, but stained the nucleus in transition cells."] The NLS is functional:
+  [source: PMID:12230510 "The nuclear localization signals in human and mouse profilaggrin were shown to be functional by transfection of epithelial cells and depended on the absence of filaggrin sequences."]
 - **HPA "cytoplasmic bodies" → GO:0036464** is a mapping artefact. HPA reports FLG
   localised to *cytoplasmic bodies* in **HaCaT keratinocytes** (Enhanced reliability,
   antibodies HPA027505/HPA030188). In HaCaTs those FLG-positive cytoplasmic puncta are

@@ -19,9 +19,7 @@ This review is grounded in the cached UniProt record, the seeded GOA, and cached
   feedback inhibition of de novo purine synthesis by adenosine-derived nucleotides,
   maintains the **guanine nucleotide (GTP) pool** — important in neurons/neural progenitors
   for GTP-dependent translation
-  [PMID:23911318 abstract + full text: "we identify AMPD2 as necessary for guanine nucleotide
-  biosynthesis and protein translation"; "there was also corresponding decrease in guanine
-  nucleotides"].
+  [source: PMID:23911318 "we identify AMPD2 as necessary for guanine nucleotide biosynthesis and protein translation"] (abstract + full text) [source: PMID:23911318 "there was also corresponding decrease in guanine nucleotides"].
 - **Localization:** cytosolic [Reactome R-HSA-76590 "Cytosolic AMP deaminase (AMPD)";
   GOA cytosol TAS].
 

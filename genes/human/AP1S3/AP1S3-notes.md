@@ -13,14 +13,13 @@ not a merged redirect. Entry version 178, 2026-09-02.
 ## 1. What the gene product is
 
 AP-1 is a cytosolic heterotetramer that coats trans-Golgi-network and endosomal membranes
-[PMID:24791904 "Adaptor protein (AP) complexes are cytosolic heterotetramers that promote the
-assembly and trafficking of small transport vesicles."]. Its four chains are two large
+[source: PMID:24791904 "Adaptor protein (AP) complexes are cytosolic heterotetramers that promote the assembly and trafficking of small transport vesicles."]. Its four chains are two large
 adaptins (γ/AP1G1, β1/AP1B1), a medium adaptin (μ1/AP1M1 or AP1M2) and one small adaptin —
 and UniProt states plainly that the small slot is filled by any of three gene products
-[file:human/AP1S3/AP1S3-uniprot.txt "(sigma-type subunit AP1S1 or AP1S2 or AP1S3)."]. So
+[source: file:human/AP1S3/AP1S3-uniprot.txt "(sigma-type subunit AP1S1 or AP1S2 or AP1S3)."]. So
 AP1S3 is not a distinct complex, it is one of three variants of the same complex. The
 ComplexPortal makes that explicit as a named object,
-[file:human/AP1S3/AP1S3-uniprot.txt "DR   ComplexPortal; CPX-5049; Ubiquitous AP-1 Adaptor complex, sigma1c variant."],
+[source: file:human/AP1S3/AP1S3-uniprot.txt "ComplexPortal; CPX-5049; Ubiquitous AP-1 Adaptor complex, sigma1c variant."],
 whose declared composition is AP1B1:AP1G1:AP1M1:AP1S3.
 
 Family placement: PANTHER PTHR11753 ADAPTOR COMPLEXES SMALL SUBUNIT FAMILY. The reviewed-entry
@@ -34,27 +33,27 @@ This is the part of the record that neither the affinage report nor GOA currentl
 
 **PDB 7R4H — 2.34 Å cryo-EM, ARF1-activated AP-1 core bound to TBK1-phosphorylated STING**
 (PMID:36261523). The recombinant complex is
-[PMID:36261523 "His-tagged AP-1β 1–584, GST-tagged AP-1γ 1–595, AP-1μ 1–423 and AP-1σ 1–154 were cloned into a pST44 vector and referred to as AP-1 core."]
+[source: PMID:36261523 "His-tagged AP-1β 1–584, GST-tagged AP-1γ 1–595, AP-1μ 1–423 and AP-1σ 1–154 were cloned into a pST44 vector and referred to as AP-1 core."]
 — σ 1–154, and 154 aa is AP1S3's full length. PDBe SIFTS maps chain S of 7R4H to Q96PC3
 residues 1–154. The structure shows the σ subunit reading a classical acidic dileucine sorting
 motif:
-[PMID:36261523 "STING L364 and I365 of the EXXXLI sorting motif engage L65, F67, H85, V88 and V98 of the σ subunit through hydrophobic interactions"],
+[source: PMID:36261523 "STING L364 and I365 of the EXXXLI sorting motif engage L65, F67, H85, V88 and V98 of the σ subunit through hydrophobic interactions"],
 with an added phospho-readout
-[PMID:36261523 "the phospho-moiety on S366 makes hydrogen bonds with a conserved basic patch formed by K60 and R61 of the σ subunit"].
+[source: PMID:36261523 "the phospho-moiety on S366 makes hydrogen bonds with a conserved basic patch formed by K60 and R61 of the σ subunit"].
 
 **PDB 9DDT — 1.68 Å X-ray, AAGAB pseudoGTPase domain bound to AP1S3** (PMID:40752490). Here
 the construct is named outright: "Full-length human AP1S3 (Uniprot Q96PC3–1)", and
-[PMID:40752490 "we determined the crystal structure of wild type AAGAB psGD in complex with AP1σ3 at the resolution of 1.68 Å"].
+[source: PMID:40752490 "we determined the crystal structure of wild type AAGAB psGD in complex with AP1σ3 at the resolution of 1.68 Å"].
 The interface is large and specific
-[PMID:40752490 "The psGD:AP1σ3 interface buries an area of 994 Å2"], and crucially it is *the
+[source: PMID:40752490 "The psGD:AP1σ3 interface buries an area of 994 Å2"], and crucially it is *the
 same surface* as the cargo site:
-[PMID:40752490 "the aromatic side chain of F153 fits into a hydrophobic pocket lined by Y62, V88, and V98 in AP1σ3"]
+[source: PMID:40752490 "the aromatic side chain of F153 fits into a hydrophobic pocket lined by Y62, V88, and V98 in AP1σ3"]
 and
-[PMID:40752490 "Superposing our AAGAB psGD:AP1σ3 structure with AP1 or AP2 σ subunit loaded with cargo peptides immediately reveals steric clashes between the AAGAB psGD and the cargo peptides"].
+[source: PMID:40752490 "Superposing our AAGAB psGD:AP1σ3 structure with AP1 or AP2 σ subunit loaded with cargo peptides immediately reveals steric clashes between the AAGAB psGD and the cargo peptides"].
 AAGAB is the assembly chaperone
-[PMID:40752490 "AAGAB is the assembly chaperone for AP1 and AP2 adaptor complexes that are key to clathrin-mediated membrane trafficking."]
+[source: PMID:40752490 "AAGAB is the assembly chaperone for AP1 and AP2 adaptor complexes that are key to clathrin-mediated membrane trafficking."]
 and it is what makes a σ subunit fold at all
-[PMID:40752490 "To confirm that AAGAB aids the solubility and folding of σ subunits"].
+[source: PMID:40752490 "To confirm that AAGAB aids the solubility and folding of σ subunits"].
 
 So the σ subunit of AP-1 has a real, subunit-level biochemical job: it supplies the
 hydrophobic pockets that read the `[DE]XXXL[LI]` sorting signal in a cargo tail, and that same
@@ -85,7 +84,7 @@ their lengths, and resolves 23 published positions.
 **A caveat this analysis surfaced, and which changes what can be annotated.** The *cellular*
 mutagenesis in PMID:36261523 (σKR K60A/R61A, σ V88D, σ I103S abolishing STING–AP-1 binding)
 was not done on AP1S3:
-[PMID:36261523 "AP1G1(R15E), AP1S1(I103S) and AP1S1(V88D) were obtained by single-amino-acid mutagenesis."]
+[source: PMID:36261523 "AP1G1(R15E), AP1S1(I103S) and AP1S1(V88D) were obtained by single-amino-acid mutagenesis."]
 — the plasmid is pCDNA3-HA-**AP1S1**. Because V88 and I103 are the same residue at the same
 position in both paralogues, the result bears on the shared σ site, but it is loss-of-function
 data on AP1S1. AP1S3's own evidence in that paper is structural (chain S of 7R4H). I therefore
@@ -97,16 +96,16 @@ subunit in that paper's cell work is AP1S1, and `siAP1S3` appears only in its re
 **TLR3 delivery to endosomes** (PMID:24791904). Three knockdown lines, in two backgrounds, and
 it is worth keeping straight which result came from which. The two stable shRNA lines are
 keratinocytes —
-[PMID:24791904 "we generated two stable AP1S3 -knockdown cell lines ( Figure 3 A) through the lentiviral transduction of HaCaT immortalized keratinocytes with targeted small hairpin RNA (shRNA) constructs"]
+[source: PMID:24791904 "we generated two stable AP1S3 -knockdown cell lines ( Figure 3 A) through the lentiviral transduction of HaCaT immortalized keratinocytes with targeted small hairpin RNA (shRNA) constructs"]
 — and they carry both the trafficking readout
-[PMID:24791904 "We found that TLR-3 trafficking was disrupted in both knockdown cell lines, where the ratio between endosomal and newly synthesized receptor was markedly reduced."]
+[source: PMID:24791904 "We found that TLR-3 trafficking was disrupted in both knockdown cell lines, where the ratio between endosomal and newly synthesized receptor was markedly reduced."]
 and the interferon readout
-[PMID:24791904 "the induction of IFNB1 transcripts was virtually abolished in one knockdown cell line and significantly reduced in the second"].
+[source: PMID:24791904 "the induction of IFNB1 transcripts was virtually abolished in one knockdown cell line and significantly reduced in the second"].
 A **third**, separately generated knockdown line is HEK293 —
-[PMID:24791904 "We generated another AP1S3 -knockdown cell line by silencing gene expression in HEK293 cells"]
+[source: PMID:24791904 "We generated another AP1S3 -knockdown cell line by silencing gene expression in HEK293 cells"]
 — and it reproduces the trafficking defect but not (because it was not measured there) the
 interferon one:
-[PMID:24791904 "In keeping with the results obtained in HaCaT keratinocytes, we were able to show that AP1S3 deficiency resulted in reduced processing of transfected TLR-3"].
+[source: PMID:24791904 "In keeping with the results obtained in HaCaT keratinocytes, we were able to show that AP1S3 deficiency resulted in reduced processing of transfected TLR-3"].
 So the localisation defect is **not** keratinocyte-restricted, while the IFNB1 result is a
 keratinocyte measurement. This is knockdown evidence — IMP-grade, not IDA — and GOA codes it
 IMP, correctly. The readout is specifically *where TLR3 ends up*, which is why
@@ -114,22 +113,22 @@ IMP, correctly. The readout is specifically *where TLR3 ends up*, which is why
 endosome` (GO:0036010) is the right grain.
 
 **Autophagosome formation** (PMID:27388993). Two independent perturbations plus a rescue:
-[PMID:27388993 "We found that LC3-II levels were significantly reduced in AP1S3 knockdown versus control cell lines"]
+[source: PMID:27388993 "We found that LC3-II levels were significantly reduced in AP1S3 knockdown versus control cell lines"]
 in HaCaT, confirmed in a CRISPR knockout —
-[PMID:27388993 "AP1S3 silencing causes a very significant decrease in starvation-induced LC3-II accumulation"]
+[source: PMID:27388993 "AP1S3 silencing causes a very significant decrease in starvation-induced LC3-II accumulation"]
 — and, decisively for direction,
-[PMID:27388993 "This phenotype was rescued by the overexpression of wild-type but not mutant (p.Arg33Trp) AP1S3 constructs"].
+[source: PMID:27388993 "This phenotype was rescued by the overexpression of wild-type but not mutant (p.Arg33Trp) AP1S3 constructs"].
 The mechanistic premise is complex-level
-[PMID:27388993 "Because autophagosome formation requires a functional AP-1 complex"], i.e.
+[source: PMID:27388993 "Because autophagosome formation requires a functional AP-1 complex"], i.e.
 AP1S3 acts through AP-1-dependent membrane traffic rather than as autophagy machinery. Note
 the knockout was made in **HEK293**, not a keratinocyte, so the autophagy requirement is not
 keratinocyte-restricted; only the *inflammatory* consequence (p62 → NF-κB → IL-36α) was
 studied in keratinocytes. This is the basis for proposing GO:0000045 as a NEW row.
 
 **Disease variants.** p.Phe4Cys destabilises the protein
-[PMID:24791904 "we observed decreased levels of the p.Phe4Cys protein upon transfection of mutant and wild-type (WT) constructs into human embryonic kidney 293 (HEK293) and HaCaT cells"];
+[source: PMID:24791904 "we observed decreased levels of the p.Phe4Cys protein upon transfection of mutant and wild-type (WT) constructs into human embryonic kidney 293 (HEK293) and HaCaT cells"];
 p.Arg33Trp acts on assembly, not on cargo —
-[PMID:24791904 "Arg33 is critically located at the AP-1 σ1C/μ1A interface"]. Both sit outside
+[source: PMID:24791904 "Arg33 is critically located at the AP-1 σ1C/μ1A interface"]. Both sit outside
 the cargo surface mapped in 7R4H/9DDT, consistent with loss of functional complex rather than
 altered cargo selectivity.
 
@@ -144,12 +143,12 @@ housekeeping trafficking adaptor to support a process annotation.
 
 ## 4. Expression — the "restricted expression" premise does not hold
 
-UniProt says [file:human/AP1S3/AP1S3-uniprot.txt "CC   -!- TISSUE SPECIFICITY: Widely expressed."],
+UniProt says [source: file:human/AP1S3/AP1S3-uniprot.txt "TISSUE SPECIFICITY: Widely expressed."],
 Bgee reports expression in an islet of Langerhans "and 106 other cell types or tissues", and
-HPA calls it [file:human/AP1S3/AP1S3-uniprot.txt "DR   HPA; ENSG00000152056; Tissue enhanced (epididymis)."]
+HPA calls it [source: file:human/AP1S3/AP1S3-uniprot.txt "HPA; ENSG00000152056; Tissue enhanced (epididymis)."]
 — *enhanced*, not restricted. The only quantitative comparison in the primary literature is
 PMID:27388993's survey of disease-relevant cells
-[PMID:27388993 "Although transcript levels were low in neutrophils and virtually undetectable in CD4+ T lymphocytes, we observed abundant gene expression in keratinocytes"],
+[source: PMID:27388993 "Although transcript levels were low in neutrophils and virtually undetectable in CD4+ T lymphocytes, we observed abundant gene expression in keratinocytes"],
 which is a statement about three haematopoietic/epithelial populations, not a tissue atlas.
 Nothing in the record warrants down-grading the TGN/endosome location rows on expression
 grounds: the compartment claims are about where the protein acts when present, and AP1S3 is
@@ -217,7 +216,7 @@ either.
   abstract-only in our cache), and `lysosomal membrane`, `early endosome`,
   `vesicle-mediated transport`, `melanosome assembly`, `platelet dense granule organization`
   cited to a Rab32/Rab38 review (PMID:23247405). That review's relevant claim is
-  [PMID:23247405 "AP-1 and AP-3-to traffic specialized cargoes to"] melanosomes in melanocytes
+  [source: PMID:23247405 "AP-1 and AP-3-to traffic specialized cargoes to"] melanosomes in melanocytes
   — an AP-1-complex-level statement, with no σ1C-specific experiment anywhere in it.
 - **10 IEA**: three InterPro2GO signatures (IPR000804 clathrin small-chain conserved site,
   IPR016635 AP complex small subunit, IPR044733 AP1_sigma), two UniProt SubCell mappings
@@ -254,7 +253,7 @@ UniProt and Reactome both assert independently. Accepted.
 - The two `GO:0005515 protein binding` IPI rows — MODIFY to `GO:0051087 protein-folding
   chaperone binding`. The partner is resolved (AAGAB), the functional follow-up exists
   (9DDT; solubility/folding rescue; pull-downs showing psGD is necessary and sufficient
-  [PMID:40752490 "GST-AP1σ3 was able to pull down FL AAGAB and psGD, but not AAGABΔpsGD"]),
+  [source: PMID:40752490 "GST-AP1σ3 was able to pull down FL AAGAB and psGD, but not AAGABΔpsGD"]),
   and GO has no "assembly chaperone binding" term — GO:0051087 is the only chaperone-binding
   MF and AAGAB demonstrably performs a folding function on this client.
 - `GO:1903232 melanosome assembly` and `GO:0060155 platelet dense granule organization` (NAS,
@@ -306,7 +305,7 @@ grounding here is re-derived from UniProt, the structures and the GO definitions
 
 Also absent from affinage: **PMID:18428203**, which supplies the redundancy framing that makes
 sense of AP1S3's mild, tissue-limited phenotype —
-[PMID:18428203 "functional redundancy among AP-1 sigma subunits"] (σ1A, σ1B, σ1C) — and the
+[source: PMID:18428203 "functional redundancy among AP-1 sigma subunits"] (σ1A, σ1B, σ1C) — and the
 statement that σ subunits are essential for AP-complex stability. Abstract-only in our cache.
 
 ## 9. Open questions

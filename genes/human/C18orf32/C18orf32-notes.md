@@ -13,30 +13,21 @@ region (46-76).
 - PMID:12761501 (Matsuda 2003, abstract only): genome-scale overexpression screen of
   150,000 cDNAs in HEK293 with an NF-kB luciferase reporter; source of the "putative
   NF-kappa-B-activating protein" name and the HMP row. No follow-up on C18orf32 in the
-  abstract [PMID:12761501 "we identified 299 cDNAs that activate the NF-kappaB pathway"].
+  abstract [source: PMID:12761501 "we identified 299 cDNAs that activate the NF-kappaB pathway"].
 - PMID:23864651 (Huang 2013): MYTH screen with GLP-1R bait; C18orf32 not named in the
   cached text (likely in a supplementary interactor table). Source of IPI GLP1R row.
 - PMID:29275994 (Bersuker 2018, full text): APEX2 proximity labelling of LD proteome.
   Key points:
-  - ER under basal conditions, redistributes to LDs with oleate [PMID:29275994 "In the
-    absence of oleate, GFP-tagged c18orf32 was present in the ER (Figure S7A)"].
-  - Endogenous protein on LDs, antibody validated by KO [PMID:29275994 "Endogenous
-    c18orf32 was distributed in puncta most apparent at the periphery of LD clusters,
-    confirming that the localization of c18orf32 at LDs is not an artifact of
-    overexpression"].
+  - ER under basal conditions, redistributes to LDs with oleate [source: PMID:29275994 "In the absence of oleate, GFP-tagged c18orf32 was present in the ER (Figure S7A)"].
+  - Endogenous protein on LDs, antibody validated by KO [source: PMID:29275994 "Endogenous c18orf32 was distributed in puncta most apparent at the periphery of LD clusters, confirming that the localization of c18orf32 at LDs is not an artifact of overexpression"].
   - N-terminal hydrophobic domain necessary and sufficient for ER/LD targeting.
   - Constitutively degraded by gp78 (AMFR)/derlin-1 ERAD, VCP- and proteasome-dependent;
-    DERL1 and AMFR co-purify [PMID:29275994 "Affinity purification revealed that
-    c18orf32-S interacts with both derlin-1 and gp78"]. These are the IPI rows: they reflect
+    DERL1 and AMFR co-purify [source: PMID:29275994 "Affinity purification revealed that c18orf32-S interacts with both derlin-1 and gp78"]. These are the IPI rows: they reflect
     C18orf32 being an ERAD substrate, not an MF of C18orf32.
-  - KO had no LD phenotype [PMID:29275994 "Deletion of c18orf32 did not significantly alter
-    the LD distribution after oleate treatment or starvation"]; minor lipidomic changes.
+  - KO had no LD phenotype [source: PMID:29275994 "Deletion of c18orf32 did not significantly alter the LD distribution after oleate treatment or starvation"]; minor lipidomic changes.
 - PMID:29255114 (Liu 2018, JCB, full text; found via PubMed): haploid screen for factors
   needed for GPI-inositol deacylation by PGAP1 identified C18orf32 among 7 genes; KO gives
-  partial PIPLC resistance [PMID:29255114 "Their KO caused partial resistance of GPI-APs
-  against PIPLC, suggesting that they were required for efficient GPI-inositol
-  deacylation."]. Molecular function unknown [PMID:29255114 "C18orf32 is a small protein
-  with 76 amino acids, and its molecular function has not been reported."]. PGAP1
+  partial PIPLC resistance [source: PMID:29255114 "Their KO caused partial resistance of GPI-APs against PIPLC, suggesting that they were required for efficient GPI-inositol deacylation."]. Molecular function unknown [source: PMID:29255114 "C18orf32 is a small protein with 76 amino acids, and its molecular function has not been reported."]. PGAP1
   expression/stability/localization unchanged in KO cells (Fig 3).
 - PMID:35107634 (Salian 2022, abstract only): homozygous c.90dupC (p.Phe31Leufs*3) in two
   siblings with neurodevelopmental disorder (GPIBD25); KO HEK293 PIPLC-resistance rescued by

@@ -24,16 +24,13 @@ and `GO:0005737 cytoplasm` by IDA from PMID:21622130.
 
 Reading the source paper confirms the adipogenesis annotation is well-founded and
 bidirectional — gain of function *and* loss of function
-[PMID:22279136, "Our results indicated that LI2 was sufficient to drive preadipocyte
-differentiation via modulating the phosphorylation level and transcriptional activity of
-CREB"] and [PMID:22279136, "knockdown of the LI2 protein resulted in preadipocyte apoptosis
-via caspase-3 activation during adipogenesis"]. (The mouse gene was called *LOC66273*
+[source: PMID:22279136 "Our results indicated that LI2 was sufficient to drive preadipocyte differentiation via modulating the phosphorylation level and transcriptional activity of CREB"] and [source: PMID:22279136 "knockdown of the LI2 protein resulted in preadipocyte apoptosis via caspase-3 activation during adipogenesis"]. (The mouse gene was called *LOC66273*
 isoform 2 / "LI2" in that paper; hence the "adipogenesis associated" in the human gene name.)
 
 So `GO:0045600` is exactly what IBA is for: a solid ortholog phenotype transferred to a human
 gene with no experimental data of its own. **ACCEPT.** UniProt's own FUNCTION line for human
 AAMDC is `ECO:0000250` (by similarity) for the same reason
-[file:human/AAMDC/AAMDC-uniprot.txt, "May play a role in preadipocyte differentiation and"].
+[source: file:human/AAMDC/AAMDC-uniprot.txt "May play a role in preadipocyte differentiation and"].
 
 ## The eight `protein binding` IPIs are all high-throughput, and five are a classic artefact
 
@@ -65,16 +62,12 @@ One substantial human paper, PMID:33772001 (Nat Commun 2021), studying AAMDC as 
 the 11q13.5–14.1 (IntClust2) amplicon of ER+ breast cancer:
 
 - **AKT activation is causal, not correlative** —
-  [PMID:33772001, "Ectopic AAMDC expression is sufficient to activate AKT signaling, resulting
-  in estrogen-independent tumor growth."] This supports a `NEW` `GO:0051897` annotation, and is
+  [source: PMID:33772001 "Ectopic AAMDC expression is sufficient to activate AKT signaling, resulting in estrogen-independent tumor growth."] This supports a `NEW` `GO:0051897` annotation, and is
   the only human functional annotation this gene can currently carry.
 - **PI3K-AKT-mTOR control and metabolic reprogramming** —
-  [PMID:33772001, "We show that AAMDC controls PI3K-AKT-mTOR signaling, regulating the
-  translation of ATF4 and MYC and modulating the transcriptional activity of AAMDC-dependent
-  promoters."]
+  [source: PMID:33772001 "We show that AAMDC controls PI3K-AKT-mTOR signaling, regulating the translation of ATF4 and MYC and modulating the transcriptional activity of AAMDC-dependent promoters."]
 - **RABGAP1L/RAB7A endolysosomal platform** —
-  [PMID:33772001, "we provide evidence that AAMDC can interact with the RabGTPase-activating
-  protein RabGAP1L, and that AAMDC, RabGAP1L, and Rab7a colocalize in endolysosomes."] Note
+  [source: PMID:33772001 "we provide evidence that AAMDC can interact with the RabGTPase-activating protein RabGAP1L, and that AAMDC, RabGAP1L, and Rab7a colocalize in endolysosomes."] Note
   the authors' own hedge ("can interact", "provide evidence"). Colocalisation is not
   co-residence in a complex, so `GO:0036019 endolysosome` is proposed but flagged as resting
   on colocalisation from a single study.

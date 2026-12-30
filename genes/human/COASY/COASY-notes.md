@@ -5,17 +5,17 @@
 - Names: Bifunctional coenzyme A synthase / CoA synthase; NBP; POV-2.
 - Two enzymatic activities are captured in the UniProt "Includes:" blocks:
   - Phosphopantetheine adenylyltransferase (PPAT), EC 2.7.7.3
-    [file:human/COASY/COASY-uniprot.txt "RecName: Full=Phosphopantetheine adenylyltransferase"]
+    [source: file:human/COASY/COASY-uniprot.txt "RecName: Full=Phosphopantetheine adenylyltransferase"]
   - Dephospho-CoA kinase (DPCK), EC 2.7.1.24
-    [file:human/COASY/COASY-uniprot.txt "RecName: Full=Dephospho-CoA kinase"]
+    [source: file:human/COASY/COASY-uniprot.txt "RecName: Full=Dephospho-CoA kinase"]
 
 ## Core biology
 COASY catalyses the last two (fourth and fifth) steps of the five-step coenzyme A
 biosynthetic pathway that converts pantothenate (vitamin B5) into CoA:
 - Step 4 (PPAT domain): (R)-4'-phosphopantetheine + ATP -> 3'-dephospho-CoA + diphosphate
-  [file:human/COASY/COASY-uniprot.txt "Reaction=(R)-4'-phosphopantetheine + ATP + H(+) = 3'-dephospho-CoA +"]
+  [source: file:human/COASY/COASY-uniprot.txt "Reaction=(R)-4'-phosphopantetheine + ATP + H(+) = 3'-dephospho-CoA +"]
 - Step 5 (DPCK domain): 3'-dephospho-CoA + ATP -> CoA + ADP
-  [file:human/COASY/COASY-uniprot.txt "Reaction=3'-dephospho-CoA + ATP = ADP + CoA + H(+);"]
+  [source: file:human/COASY/COASY-uniprot.txt "Reaction=3'-dephospho-CoA + ATP = ADP + CoA + H(+);"]
 
 UniProt FUNCTION: "Bifunctional enzyme that catalyzes the fourth step of the coenzyme A
 biosynthetic pathway, the adenylation of 4'-phosphopantetheine, and the fifth step, the

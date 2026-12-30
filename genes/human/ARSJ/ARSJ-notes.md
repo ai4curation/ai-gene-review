@@ -9,8 +9,8 @@
 ## Protein identity and catalytic inference
 
 - Human ARSJ is a reviewed 599-aa precursor (UniProt Q5FYB0) with a predicted signal peptide at residues 1-49, a mature chain at residues 50-599, and a conserved sulfatase catalytic cysteine at position 122. UniProt transfers calcium-binding and catalytic residues from ARSB by homology.
-- The family catalog identifies ARSJ among the 17 human sulfatases and reports that the sulfatase active site is especially evolutionarily constrained [PMID:16174644, "the active site, which is the target of the post-translational modification, is the most evolutionarily constrained region of sulfatases"]. This supports the broad GO:0008484 sulfuric ester hydrolase activity inference.
-- A later primary study states that recombinant ARSI and ARSJ had previously been expressed in HeLa cells without detectable activity against the standard arylsulfatase assay [PMID:19262745, "ARSI and ARSJ cDNAs have been cloned and expressed in HeLa cells, but no ARS activity has been detected"]. This does not disprove activity against an unknown physiological sulfate ester, but it means GO:0004065 arylsulfatase activity is too specific at present.
+- The family catalog identifies ARSJ among the 17 human sulfatases and reports that the sulfatase active site is especially evolutionarily constrained [source: PMID:16174644 "the active site, which is the target of the post-translational modification, is the most evolutionarily constrained region of sulfatases"]. This supports the broad GO:0008484 sulfuric ester hydrolase activity inference.
+- A later primary study states that recombinant ARSI and ARSJ had previously been expressed in HeLa cells without detectable activity against the standard arylsulfatase assay [source: PMID:19262745 "ARSI and ARSJ cDNAs have been cloned and expressed in HeLa cells, but no ARS activity has been detected"]. This does not disprove activity against an unknown physiological sulfate ester, but it means GO:0004065 arylsulfatase activity is too specific at present.
 
 ## Localization
 
@@ -20,8 +20,8 @@
 
 ## Expression and biological context
 
-- Mouse embryonic in situ hybridization detected Arsj in developing joints [PMID:20503373, "novel expression patterns for ArsG in choroid plexus, ArsI in hypertrophic chondrocytes and ArsJ in joints were identified"]. This is expression evidence only and does not justify a human developmental-process annotation.
-- A human tissue RNA panel found ARSJ transcript highest in lung among the tissues tested [PMID:30760748, "ARSJ showed the highest expression in the lung compared to all other tissues"]. That study explicitly did not assay ARSJ enzymatic activity, so no COPD or lung-process term is proposed.
+- Mouse embryonic in situ hybridization detected Arsj in developing joints [source: PMID:20503373 "novel expression patterns for ArsG in choroid plexus, ArsI in hypertrophic chondrocytes and ArsJ in joints were identified"]. This is expression evidence only and does not justify a human developmental-process annotation.
+- A human tissue RNA panel found ARSJ transcript highest in lung among the tissues tested [source: PMID:30760748 "ARSJ showed the highest expression in the lung compared to all other tissues"]. That study explicitly did not assay ARSJ enzymatic activity, so no COPD or lung-process term is proposed.
 
 ## Annotation decisions
 

@@ -55,8 +55,7 @@ the alpha subunit of a heterotrimeric G-protein complex"* (QuickGO
 an associated Gα, and nucleotide exchange. For ADGRA2:
 
 - **No ligand.** The gene is called an orphan in its own defining paper's title
-  [PMID:21421844 "GPR124, an orphan G protein-coupled receptor, is required for CNS-specific
-  vascularization and establishment of the blood-brain barrier."]. IUPHAR/GtoPdb target 198 returns
+  "GPR124, an orphan G protein-coupled receptor, is required for CNS-specific vascularization and establishment of the blood-brain barrier." (PMID:21421844). IUPHAR/GtoPdb target 198 returns
   `{"GtoPdb Web Services":"No natural ligands found for target ID:198 "}` and an **empty**
   `/interactions` list — no agonist, no antagonist, no transducer record.
 - **No coupling measurement for ADGRA2 — and this is now a published statement, not a search

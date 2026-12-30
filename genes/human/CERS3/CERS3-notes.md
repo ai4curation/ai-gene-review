@@ -20,8 +20,7 @@ dihydroceramide/ceramide, at the ER membrane.
   chain lengths"; K(m) toward sphinganine determined [PMID:17977534].
 - CERS3 is crucial for synthesis of ultra-long-chain ceramides (including
   omega-hydroxy acylceramides) that build the epidermal permeability barrier
-  [PMID:22038835 "are key components of extracellular lipid lamellae";
-  PMID:23754960].
+  [source: PMID:22038835 "are key components of extracellular lipid lamellae"] (PMID:23754960).
 
 ## Localization
 

@@ -5,9 +5,7 @@ Domains: two FKBP-type PPIase domains (50-138 active; 167-253), three TPR repeat
 
 ## Core biology (well-established)
 - Immunophilin with PPIase + co-chaperone activity; component of steroid receptor
-  heterocomplexes via interaction with HSP90 [file:human/FKBP4/FKBP4-uniprot.txt
-  "Immunophilin protein with PPIase and co-chaperone activities. Component of steroid
-  receptors heterocomplexes through interaction with heat-shock protein 90 (HSP90)."].
+  heterocomplexes via interaction with HSP90 [source: file:human/FKBP4/FKBP4-uniprot.txt "Immunophilin protein with PPIase and co-chaperone activities. Component of steroid receptors heterocomplexes through interaction with heat-shock protein 90 (HSP90)."].
 - Binds HSP90 via TPR domain; ternary complexes with HSP90/HSP70 and steroid receptors
   (GR/NR3C1, AR, PR, MR/NR3C2). Promotes intracellular trafficking of steroid receptors
   between cytoplasm and nucleus [uniprot "May play a role in the intracellular trafficking
@@ -29,12 +27,8 @@ Domains: two FKBP-type PPIase domains (50-138 active; 167-253), three TPR repeat
 - HSP90AA1/HSP90AB1 (TPR-mediated), HSP70, HSF1 (in HSP90 multichaperone complex repressing HSF1),
   GLMN/FAP48, S100A1/A2/A6 (Ca2+-dependent, TPR; S100A1/A2 inhibit FKBP4-HSP90), AR, MAPT/TAU,
   CDC37, tubulin, PHYH, dynein.
-- p23 (PTGES3) + FKBP4 interact with hAgo2 and activate RNAi [PMID:23741051 "the Hsp90
-  cochaperones Cdc37, Aha1, FKBP4, and p23 are required for efficient RNAi. Whereas FKBP4 and
-  p23 form a stable complex with hAgo2"].
-- Mixed Hsp90-cochaperone complexes: PPIase replaces Sti1/Hop in the cycle [PMID:21170051
-  "Upon addition of a PPIase cochaperone to the Hsp90-Sti1 complex, an asymmetric ternary
-  complex is preferentially formed."].
+- p23 (PTGES3) + FKBP4 interact with hAgo2 and activate RNAi [source: PMID:23741051 "the Hsp90 cochaperones Cdc37, Aha1, FKBP4, and p23 are required for efficient RNAi. Whereas FKBP4 and p23 form a stable complex with hAgo2"].
+- Mixed Hsp90-cochaperone complexes: PPIase replaces Sti1/Hop in the cycle [source: PMID:21170051 "Upon addition of a PPIase cochaperone to the Hsp90-Sti1 complex, an asymmetric ternary complex is preferentially formed."].
 
 ## Subcellular location
 Cytoplasm/cytosol (primary), mitochondrion, nucleus, cytoskeleton/microtubule, axon/growth cone.
@@ -81,12 +75,12 @@ Rows: GO:0005739 IEA (GO_REF:0000044, SL-0173) and GO:0005739 EXP (PMID:21730050
 No sub-compartment rows.
 
 Checks:
-- UniProt Q02790: [file:human/FKBP4/FKBP4-uniprot.txt "Mitochondrion {ECO:0000269|PubMed:21730050}"],
+- UniProt Q02790: [source: file:human/FKBP4/FKBP4-uniprot.txt "Mitochondrion {ECO:0000269|PubMed:21730050}"],
   plus the notes "Shuttles from mitochondria to nucleus; co-localizes in mitochondria with the
   glucocorticoid receptor (PubMed:21730050)" and "The TPR repeats mediate mitochondrial
   localization". The SL-0173 IEA row derives from this curated location.
 - PMID:21730050 (Gallo et al. 2011 JBC) is titled and abstracted for FKBP51 only:
-  [PMID:21730050 "FKBP51 is a major mitochondrial factor that undergoes nuclear-mitochondrial"].
+  [source: PMID:21730050 "FKBP51 is a major mitochondrial factor that undergoes nuclear-mitochondrial"].
   The cached copy is abstract-only. The PMC full text (PMC3191054, pmc.ncbi.nlm.nih.gov,
   read 2026-10-25) mentions FKBP52 only in the Introduction (background on FKBP52 and
   steroid receptors) and Methods ("The UPJ56 rabbit antiserum against FKBP52 was a kind gift

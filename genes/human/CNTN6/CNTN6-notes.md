@@ -291,9 +291,7 @@ show induced NB-3 inhibiting serotonergic axon regrowth past the glial scar.
 ### 3.6 Human genetics is association, not mechanism
 
 3p26.3 CNVs involving CNTN6 are reported in autism, intellectual disability,
-Tourette syndrome, schizophrenia and more [PMID:26257835: "Fourteen of the 3724
-patients had 3p26.3 copy number variations involving the CNTN6 gene";
-PMID:42100732]. The counter-evidence is explicit: [PMID:30836150] "We conclude
+Tourette syndrome, schizophrenia and more [source: PMID:26257835 "Fourteen of the 3724 patients had 3p26.3 copy number variations involving the CNTN6 gene"] (PMID:26257835:) (PMID:42100732). The counter-evidence is explicit: [PMID:30836150] "We conclude
 that CNVs involving CNTN6 alone seem to be most likely a neutral variant or a
 possible modifier rather than a disease-causing variant", and [PMID:42100732]
 "the question of the relationship between CNTN6 and ASD remains open". Carrier

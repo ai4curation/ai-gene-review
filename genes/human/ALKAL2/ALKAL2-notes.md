@@ -21,18 +21,18 @@ PMID:26630010 and PMID:25331893.
 ### What is experimentally established for human ALKAL2
 
 - Binds the ALK extracellular domain and activates ALK
-  [PMID:26418745 "FAM150A and FAM150B bind to the ECD of ALK and, in addition to activation of wild-type ALK, are able to drive ‘superactivation’ of activated ALK mutants from neuroblastoma."].
+  [source: PMID:26418745 "FAM150A and FAM150B bind to the ECD of ALK and, in addition to activation of wild-type ALK, are able to drive ‘superactivation’ of activated ALK mutants from neuroblastoma."].
 - Binds and activates both ALK and LTK. ALKAL1 prefers LTK
-  [PMID:26630010 "AUG-α binds and robustly activates both ALK and LTK"].
+  [source: PMID:26630010 "AUG-α binds and robustly activates both ALK and LTK"].
 - Purified full-length protein and the augmentor-domain fragment are equally active
-  [PMID:30061385 "full-length AUG-α and the AUG-α AD deletion mutant stimulate similar tyrosine phosphorylation of cells expressing either ALK or LTK."].
+  [source: PMID:30061385 "full-length AUG-α and the AUG-α AD deletion mutant stimulate similar tyrosine phosphorylation of cells expressing either ALK or LTK."].
 - Cys66 forms an interchain disulfide. It is primate-specific, which matters for
   transfer to equids. One study proposes that ALKAL2 activates ALK as a dimer
   (PMID:34819673) and another that it acts as a monomer (PMID:34646012); UniProt
   records this as a CAUTION.
 - After binding ALK, ALKAL2 contacts the membrane through its alpha1 helix, and
   this is needed for ALK activation
-  [PMID:34819673 "Our data provide strong evidence for the key role of the ALKAL2 α1 helix in ALK activation, presumably by anchoring ALKAL2 to the membrane."].
+  [source: PMID:34819673 "Our data provide strong evidence for the key role of the ALKAL2 α1 helix in ALK activation, presumably by anchoring ALKAL2 to the membrane."].
 - Downstream readouts measured in heterologous cell lines (PC12, NB1, L6,
   NIH/3T3, Ba/F3): pERK1/2, pERK5, neurite outgrowth and proliferation.
 - In a mouse model, ALKAL2 overexpression potentiates MYCN-driven neuroblastoma

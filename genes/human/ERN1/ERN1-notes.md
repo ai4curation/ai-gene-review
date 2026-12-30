@@ -5,11 +5,11 @@ Review based on cached GOA-cited publications and the UniProt entry.
 
 ## Key findings
 - Bifunctional kinase/RNase ER stress sensor; autophosphorylation and HAC1 5' splice-site cleavage
-  [PMID:9637683 "hIre1p expressed in mammalian cells displayed intrinsic autophosphorylation activity and an endoribonuclease activity that cleaved the 5' splice site of yeast HAC1 mRNA"]
+  [source: PMID:9637683 "hIre1p expressed in mammalian cells displayed intrinsic autophosphorylation activity and an endoribonuclease activity that cleaved the 5' splice site of yeast HAC1 mRNA"]
 - RNase activity depends on autophosphorylation; competent kinase on heterologous peptide
-  [PMID:21317875 "We show that the Xbp1-specific ribonuclease activity depends on autophosphorylation"]
+  [source: PMID:21317875 "We show that the Xbp1-specific ribonuclease activity depends on autophosphorylation"]
 - XBP1 mRNA is the mammalian substrate [PMID:11779464]; splicing occurs in the cytoplasm [PMID:19622636].
-- BiP/ERdj4 keep IRE1 monomeric [PMID:29198525 "ERdj4 associates with IRE1LD and recruits BiP through the stimulation of ATP hydrolysis, forcibly disrupting IRE1 dimers."]
+- BiP/ERdj4 keep IRE1 monomeric [source: PMID:29198525 "ERdj4 associates with IRE1LD and recruits BiP through the stimulation of ATP hydrolysis, forcibly disrupting IRE1 dimers."]
 - TRAF2-JNK output [PMID:10650002].
 
 ## Curation decisions
@@ -29,8 +29,7 @@ Checks:
   (Ha et al. 2012, anthrax lethal toxin and MLN64 in macrophages). The cached copy is
   abstract-only and does not mention IRE1/Ern1; Europe PMC and BioC full text for PMC3497600
   could not be retrieved, so the assay behind the MGI row is unknown and not called wrong.
-- Human ERN1: [file:human/ERN1/ERN1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum
-  membrane {ECO:0000269|PubMed:9637683}; Single-pass type I membrane protein"], signal peptide
+- Human ERN1: [source: file:human/ERN1/ERN1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane {ECO:0000269|PubMed:9637683}; Single-pass type I membrane protein"], signal peptide
   1-18, TM 444-464. Not in MitoCarta3.0 (evidence column: "mito protein domain" only).
 - An ER-membrane protein enriched at ER-mitochondria contacts will co-purify with crude
   mitochondrial fractions (STOM lesson).

@@ -16,7 +16,7 @@ cached publications listed below.
 ### Evolutionary placement
 
 - PANTHER PTHR44252 (D-ERYTHRULOSE REDUCTASE), subfamily PTHR44252:SF2
-  (L-XYLULOSE REDUCTASE) [file:human/DCXR/DCXR-uniprot.txt "PANTHER; PTHR44252:SF2; L-XYLULOSE REDUCTASE; 1."].
+  (L-XYLULOSE REDUCTASE) [source: file:human/DCXR/DCXR-uniprot.txt "PANTHER; PTHR44252:SF2; L-XYLULOSE REDUCTASE; 1."].
   The zebrafish ortholog sits in SF3, the C. elegans dhs-21 protein also in SF3.
 - PAINT node PTN001211870 carries four IBA terms that reach human DCXR:
   GO:0050038 L-xylulose reductase (NADPH) activity, GO:0004090 carbonyl
@@ -34,10 +34,7 @@ cached publications listed below.
 
 - Recombinant human DCXR (with mouse, rat, hamster, guinea pig) is a ~100 kDa
   homotetramer with NADPH-linked alpha-dicarbonyl reductase activity and
-  xylitol/L-xylulose oxidoreductase activity [PMID:11882650 "The
-  purified recombinant proteins of the five species were about 100-kDa
-  homotetramers with NADPH-linked reductase activity for alpha-dicarbonyl
-  compounds, catalyzed the oxidoreduction between xylitol and l-xylulose"].
+  xylitol/L-xylulose oxidoreductase activity [source: PMID:11882650 "The purified recombinant proteins of the five species were about 100-kDa homotetramers with NADPH-linked reductase activity for alpha-dicarbonyl compounds, catalyzed the oxidoreduction between xylitol and l-xylulose"].
   Abstract-only cache; kinetic constants are in UniProt (KM 0.21 mM L-xylulose,
   0.077 mM diacetyl, 0.002 mM NADPH).
 - Crystal structures (1PR9, 1WNT, 3D3W) with NADP(H): Rossmann fold, SDR
@@ -50,8 +47,7 @@ cached publications listed below.
   enzyme, high serum xylulose [PMID:22042873].
 - Pathway: DCXR reduces L-xylulose to xylitol in the glucuronate/pentose
   pathway, downstream of CRYL1 (L-gulonate 3-dehydrogenase) and C11orf54
-  (beta-keto-L-gulonate decarboxylase) [PMID:40737316 "The product of the BKGD
-  reaction is substrate of L-xylulose reductase (DCXR)."]. That paper also
+  (beta-keto-L-gulonate decarboxylase) [source: PMID:40737316 "The product of the BKGD reaction is substrate of L-xylulose reductase (DCXR)."]. That paper also
   confirmed recombinant DCXR activity on xylitol/NADP+ by NMR.
 - Identical protein binding (Y2H, HuRI) is consistent with the crystallographic
   homotetramer.

@@ -3,8 +3,8 @@
 ## 2026-10-04: PAINT/affinage review
 
 AMH is a TGF-beta family hormone that signals through its dedicated type II receptor.
-- **Receptor:** [PMID:34155118 "AMH is a member of the transforming growth factor beta (TGF-β) family, which has evolved to signal through its own dedicated type II receptor, AMH receptor type II (AMHR2)."]
-- **Müllerian duct regression:** [PMID:3754790 "Animal cells transfected with the human gene secrete biologically active MIS, which causes regression of the rat Müllerian duct in vitro."]
+- **Receptor:** [source: PMID:34155118 "AMH is a member of the transforming growth factor beta (TGF-β) family, which has evolved to signal through its own dedicated type II receptor, AMH receptor type II (AMHR2)."]
+- **Müllerian duct regression:** [source: PMID:3754790 "Animal cells transfected with the human gene secrete biologically active MIS, which causes regression of the rat Müllerian duct in vitro."]
 
 Decisions:
 - **AMHR2 binding rows:** the protein-binding IPIs (x2) and the signaling receptor binding IPI are MODIFYed to GO:0005114 type II TGF-beta receptor binding, which curators already use for AMH-AMHR2 (IDA, PMID:34155118).

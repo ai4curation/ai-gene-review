@@ -8,17 +8,15 @@ Deep research providers unavailable in this environment (`just deep-research-fal
   motifs, TM segment, large lumenal C-terminal region containing CLIP and the trimerization domain.
 - Main pools: ER (assembly with MHC class II), Golgi/TGN, transport and endocytic vesicles, endosomal
   MHC class II loading compartments, lysosome membrane (where Ii is degraded).
-  [PMID:1448172 "it contains a cytoplasmic signal that targets the class II-invariant chain complex to an
-  acidic endosomal compartment"]
+  [source: PMID:1448172 "it contains a cytoplasmic signal that targets the class II-invariant chain complex to an acidic endosomal compartment"]
 - A minor plasma-membrane / cell-surface pool exists, with the lumenal domain exposed extracellularly;
-  this pool is the MIF receptor [PMID:17045821 "CD74 alone mediated MIF binding"] and
-  [PMID:19665027 "Expression of CD74-variants lacking an ER-retention signal showed CD74/CXCR4 complexes at the cell surface"].
+  this pool is the MIF receptor [source: PMID:17045821 "CD74 alone mediated MIF binding"] and
+  [source: PMID:19665027 "Expression of CD74-variants lacking an ER-retention signal showed CD74/CXCR4 complexes at the cell surface"].
 - Also detected extracellularly as a chondroitin-sulfate-modified glycopeptide and in B-cell exosomes.
 
 ## Functions
 1. MHC class II chaperone: trimer binds class II dimers in the ER, CLIP blocks the groove
-   [PMID:7477400 "The structure shows that the CLIP fragment binds to DR3 in a way almost identical to that
-   in which antigenic peptides bind class II histocompatibility glycoproteins"], and the tail routes the
+   [source: PMID:7477400 "The structure shows that the CLIP fragment binds to DR3 in a way almost identical to that in which antigenic peptides bind class II histocompatibility glycoproteins"], and the tail routes the
    complex to endosomes for peptide exchange by HLA-DM.
 2. Cell-surface MIF receptor: binds MIF; signalling requires CD44 [PMID:17045821] and can involve
    CXCR2/CXCR4 [PMID:19665027, PMID:17435771]; outputs are ERK1/2, AKT, NF-kB, cytokine/prostaglandin

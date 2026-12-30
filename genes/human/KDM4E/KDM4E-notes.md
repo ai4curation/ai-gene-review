@@ -16,8 +16,7 @@ events.
   substrates.
 - Jack et al. identified H3K56me3 as a heterochromatin mark and found human
   KDM4L/KDM4E and mouse Jmjd2E demethylate H3K56me3 as well as H3K9me3
-  [PMID:23451023 "hKDM4L as novel, functionally active enzymes that catalyze the
-  removal of two methyl groups from trimethylated H3K9 and K56"].
+  [source: PMID:23451023 "hKDM4L as novel, functionally active enzymes that catalyze the removal of two methyl groups from trimethylated H3K9 and K56"].
 
 ### Review decisions
 

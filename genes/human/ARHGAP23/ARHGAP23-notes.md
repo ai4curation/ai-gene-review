@@ -36,8 +36,8 @@ from the gene identifier alone.
 **RhoA — PMID:27226243 (Nat Commun 2016), full text cached.** Loss and gain of function in
 MDA-MB-231 cells:
 
-- [PMID:27226243 "Following siRNA-mediated knockdown of either Pk1 or Arhgap21/23, the level of GTP-bound, active RhoA was significantly enhanced (Fig. 4a), and active Rac1 was either unchanged or decreased, respectively"]
-- [PMID:27226243 "Moreover, overexpressing Arhgap23 in MDA/shPk1 cells suppressed the elevation of active RhoA to a similar level as treatment with the active RhoA inhibitor, C3 transferase (Supplementary Fig. 3d)."]
+- [source: PMID:27226243 "Following siRNA-mediated knockdown of either Pk1 or Arhgap21/23, the level of GTP-bound, active RhoA was significantly enhanced (Fig. 4a), and active Rac1 was either unchanged or decreased, respectively"]
+- [source: PMID:27226243 "Moreover, overexpressing Arhgap23 in MDA/shPk1 cells suppressed the elevation of active RhoA to a similar level as treatment with the active RhoA inhibitor, C3 transferase (Supplementary Fig. 3d)."]
 
 Note the second clause of the first quote carefully: in these cells Arhgap21/23 knockdown
 *decreased* active Rac1. That is the opposite of what a Rac1 GAP knockdown should do, and
@@ -46,7 +46,7 @@ it is the first half of the tension below.
 **Rac1 — PMID:28114311 (PLoS One 2017), full text cached.** A Rac FRET biosensor in CHO.K1
 cells:
 
-- [PMID:28114311 "A Rac FRET biosensor [39] confirmed that shRNA against ARHGAP23 increased Rac1 activity to levels indistinguishable from constitutively active Raichu Rac V12 (Fig 5D and 5E), demonstrating that ARHGAP23 functions as a novel Rac1 GAP in adhesion maturation of migratory CHO.K1 cells as well as synapse maturation in neurons."]
+- [source: PMID:28114311 "A Rac FRET biosensor [39] confirmed that shRNA against ARHGAP23 increased Rac1 activity to levels indistinguishable from constitutively active Raichu Rac V12 (Fig 5D and 5E), demonstrating that ARHGAP23 functions as a novel Rac1 GAP in adhesion maturation of migratory CHO.K1 cells as well as synapse maturation in neurons."]
 - Same paper, neurons: two independent shRNAs against rat *Arhgap23* increase spine density
   and produce immature, filopodial spine morphology.
 
@@ -120,17 +120,17 @@ but only an experiment settles it.
 ## 4. Localization and partners
 
 - **Lateral, non-protrusive cortex**, Prickle1-dependent
-  [PMID:27226243 "In migrating cells, we find that Pk1 and Arhgap21/23 are located at non-protrusive membranes that are lateral to active protrusions."] and
-  [PMID:27226243 "Moreover, on Pk1 knockdown, Arhgap23 was absent from the periphery following ACM treatment (Fig. 2g)"].
+  [source: PMID:27226243 "In migrating cells, we find that Pk1 and Arhgap21/23 are located at non-protrusive membranes that are lateral to active protrusions."] and
+  [source: PMID:27226243 "Moreover, on Pk1 knockdown, Arhgap23 was absent from the periphery following ACM treatment (Fig. 2g)"].
 - **Focal adhesions.** PMID:32203420's TIRF screen places ARHGAP23 among the FA-enriched
   regulators with a pericentric distribution (Supplementary Table 4, parsed by the script:
   *"Focal adhesion localization found by TIRF imaging (GAP-deficient arginine finger
   mutant), pericentric."*). Independently, ARHGAP23 knockdown in CHO.K1 gives nascent
-  adhesions and its overexpression gives adhesion maturation [PMID:28114311 "Conversely, cells expressing GFP-tagged ARHGAP23 exhibited increased adhesion maturation"].
+  adhesions and its overexpression gives adhesion maturation [source: PMID:28114311 "Conversely, cells expressing GFP-tagged ARHGAP23 exhibited increased adhesion maturation"].
 - **Adherens junctions / PKP4.** PKP4-GFP affinity purification pulls down ARHGAP23 and,
-  notably, *not* ARHGAP21 [PMID:38970683 "ARHGAP21 did not co-purify with PKP4. In contrast, the GAPs ARHGAP23, ARHGAP24, and RACGAP1 co-precipitated."]. Functionally,
-  [PMID:38970683 "In PKP4-KO cells, ARHGAP23 depletion correlated with a loss of stress fibers, suggesting that ARHGAP23 is active in the PKP4-KO cell cytoplasm to reduce cortical RhoA activity and suppress cortical ring formation."].
-- **VE-cadherin interactome** [PMID:42006337 "In this study, we used a proteomics approach through which four core VE-cadherin interactors were identified: ARVCF, ARHGAP23, KEAP1, and NGLY1."] — an interaction, not a localization result for ARHGAP23; the paper's
+  notably, *not* ARHGAP21 [source: PMID:38970683 "ARHGAP21 did not co-purify with PKP4. In contrast, the GAPs ARHGAP23, ARHGAP24, and RACGAP1 co-precipitated."]. Functionally,
+  [source: PMID:38970683 "In PKP4-KO cells, ARHGAP23 depletion correlated with a loss of stress fibers, suggesting that ARHGAP23 is active in the PKP4-KO cell cytoplasm to reduce cortical RhoA activity and suppress cortical ring formation."].
+- **VE-cadherin interactome** [source: PMID:42006337 "In this study, we used a proteomics approach through which four core VE-cadherin interactors were identified: ARVCF, ARHGAP23, KEAP1, and NGLY1."] — an interaction, not a localization result for ARHGAP23; the paper's
   co-IP/co-localization follow-up was on ARVCF.
 - **α-catenin (CTNNA1)** appears as a "GOLD"-tier ARHGAP23 AP-MS interactor in
   PMID:32203420's Supplementary Table 3. This matters because a secondary source
@@ -139,7 +139,7 @@ but only an experiment settles it.
   E-cadherin BioID list (PMID:24338363) respectively. The claim is family-level
   generalisation in that source, but the Müller AP-MS table is independent primary support
   for the ARHGAP23–CTNNA1 association.
-- **PDZ domain unprofiled**: [PMID:23722234 "Note that the PDZ domains of AHNAK2, ARHGAP23, LIMK1, SHANK3, SHROOM2, SHROOM3, SIPA1, SNTB2, SYNPO2L, and TJP1-PDZ1 are missing from the resource as a result of unsuccessful amplification."] so the only PDZ-ligand
+- **PDZ domain unprofiled**: [source: PMID:23722234 "Note that the PDZ domains of AHNAK2, ARHGAP23, LIMK1, SHANK3, SHROOM2, SHROOM3, SIPA1, SNTB2, SYNPO2L, and TJP1-PDZ1 are missing from the resource as a result of unsuccessful amplification."] so the only PDZ-ligand
   claim for this protein (PTEN C-terminus, PMID:37305272) is pure docking.
 
 ## 5. Where the existing GOA rows come from

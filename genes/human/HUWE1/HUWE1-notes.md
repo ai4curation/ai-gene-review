@@ -6,16 +6,16 @@ comes from cached publications, PubMed abstracts and PMC full text.
 ## Core picture
 
 - HECT-type E3 of 482 kDa, purified biochemically twice over
-  [PMID:15989957 "a 482 kDa HECT-domain-containing ubiquitin ligase named Mule (Mcl-1 ubiquitin ligase E3) that is both required and sufficient for the polyubiquitination of Mcl-1"],
-  [PMID:15767685 "a 482-kDa HECT domain-containing protein"].
+  [source: PMID:15989957 "a 482 kDa HECT-domain-containing ubiquitin ligase named Mule (Mcl-1 ubiquitin ligase E3) that is both required and sufficient for the polyubiquitination of Mcl-1"],
+  [source: PMID:15767685 "a 482-kDa HECT domain-containing protein"].
 - Monoubiquitinates DNA polymerase beta and so sets the level of the main BER polymerase
-  [PMID:19713937 "We identified lysines 41, 61 and 81 as the major sites of modification"];
-  depletion raises POLB and increases repair [PMID:19713937 "siRNA knockdown of Mule leads to accumulation of Pol beta and increased DNA repair"].
+  [source: PMID:19713937 "We identified lysines 41, 61 and 81 as the major sites of modification"];
+  depletion raises POLB and increases repair [source: PMID:19713937 "siRNA knockdown of Mule leads to accumulation of Pol beta and increased DNA repair"].
 - Acts on ubiquitin itself: K48 branches on TRAF6-built K63 chains
-  [PMID:27746020 "the E3 ubiquitin ligase HUWE1 generates K48 branches on K63 chains formed by TRAF6"], which TAB2 reads
-  and CYLD cannot strip [PMID:27746020 "protects K63 linkages from CYLD-mediated deubiquitylation, thereby amplifying NF-κB signals"].
+  [source: PMID:27746020 "the E3 ubiquitin ligase HUWE1 generates K48 branches on K63 chains formed by TRAF6"], which TAB2 reads
+  and CYLD cannot strip [source: PMID:27746020 "protects K63 linkages from CYLD-mediated deubiquitylation, thereby amplifying NF-κB signals"].
 - Mitochondrial surface: ubiquitinates mitofusin, limiting fusion [PMID:26214738] and driving AMBRA1-dependent,
-  receptor-independent mitophagy [PMID:30217973 "we identified the E3 ubiquitin ligase HUWE1 as a key inducing factor in AMBRA1-mediated mitophagy"].
+  receptor-independent mitophagy [source: PMID:30217973 "we identified the E3 ubiquitin ligase HUWE1 as a key inducing factor in AMBRA1-mediated mitophagy"].
 
 ## Decisions worth recording
 

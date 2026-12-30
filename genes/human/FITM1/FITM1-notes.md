@@ -12,26 +12,18 @@ What mouse FIT1 does:
 
 - Localisation: ER. Endogenous FIT1 co-fractionates with Sec61-beta in mouse heart membranes,
   and mFIT1-V5 in HEK293 cells colocalises with an ER-RFP-KDEL marker and not with a Golgi marker
-  [PMID:18160536 "Fractionation of mouse heart membranes by sucrose density ultracentrifugation
-  indicated that both FIT1 and FIT2 colocalized with the ER membrane resident protein Sec61-β"].
+  [source: PMID:18160536 "Fractionation of mouse heart membranes by sucrose density ultracentrifugation indicated that both FIT1 and FIT2 colocalized with the ER membrane resident protein Sec61-β"].
   Topology mapped by glycosylation-site insertion and selective permeabilisation: six TM
-  segments, N and C termini cytosolic [PMID:20520733 "the six-transmembrane domain topological
-  models of both FIT1 and FIT2 were correct, in which both proteins have their N- and C-termini
-  facing the cytosol"]. The human UniProt TM/topology features match this model.
+  segments, N and C termini cytosolic [source: PMID:20520733 "the six-transmembrane domain topological models of both FIT1 and FIT2 were correct, in which both proteins have their N- and C-termini facing the cytosol"]. The human UniProt TM/topology features match this model.
 - Lipid droplets: overexpression of FIT1 in HEK293 cells causes LD accumulation, a modest
   (about 2-fold) rise in TG, no change in TG synthesis rate or lipolysis, and a 4-6 fold rise in
-  newly made TG found in isolated LDs, i.e. partitioning of TG into LDs [PMID:18160536 "Expression
-  of FIT1 and FIT2 significantly increased (between 4- and 6-fold) the amount of labeled, newly
-  synthesized TG in lipid droplets, compared with control cells"]. The imaging Methods name the
+  newly made TG found in isolated LDs, i.e. partitioning of TG into LDs [source: PMID:18160536 "Expression of FIT1 and FIT2 significantly increased (between 4- and 6-fold) the amount of labeled, newly synthesized TG in lipid droplets, compared with control cells"]. The imaging Methods name the
   construct as mFIT1-V5 (mouse).
 - Lipid binding: detergent-purified FIT proteins bind triolein saturably; FIT1 binds less
-  triolein than FIT2 and makes smaller LDs [PMID:22106267 abstract "whereas FIT1 and a FIT2
-  partial loss-of-function mutant, N80A, had significantly lower triolein binding and produced
-  smaller LDs"]. The cached copy is abstract-only and the abstract does not state the species;
+  triolein than FIT2 and makes smaller LDs [source: PMID:22106267 "whereas FIT1 and a FIT2 partial loss-of-function mutant, N80A, had significantly lower triolein binding and produced smaller LDs"] (abstract). The cached copy is abstract-only and the abstract does not state the species;
   GO/UniProt curate the IDA rows on mouse Fitm1 (Q91V79), so the protein is presumably mouse.
   DAG binding is not in the abstract; the 2022 review states FIT1 binds TG and DAG more weakly
-  than FIT2 [PMID:36348306 "Additionally, the ability of FITM1 to bind TGs and DAGs was weaker
-  than FITM2, resulting in smaller LDs"].
+  than FIT2 [source: PMID:36348306 "Additionally, the ability of FITM1 to bind TGs and DAGs was weaker than FITM2, resulting in smaller LDs"].
 - No loss-of-function study of Fitm1/FITM1 in any organism was found.
 
 What is not known:
@@ -40,15 +32,11 @@ What is not known:
   dead; PMID:32915949); yeast Scs3 carries GO:0016818 by IDA from the same paper (QuickGO,
   P53012). FIT1 was not tested in that paper (it appears only in the Introduction) and the 2027
   CoA-degradation review lists FIT2, not FIT1, among the known CoA-degrading enzymes
-  [PMID:43112807 "The identification of NUDT7, NUDT8, NUDT19, and FIT2 has established CoA
-  degradation as a compartmentalized pathway operating in peroxisomes, mitochondria, and the
-  ER."]. Human FITM1 does keep both catalytic histidines: my pairwise alignment (BLOSUM62,
+  [source: PMID:43112807 "The identification of NUDT7, NUDT8, NUDT19, and FIT2 has established CoA degradation as a compartmentalized pathway operating in peroxisomes, mitochondria, and the ER."]. Human FITM1 does keep both catalytic histidines: my pairwise alignment (BLOSUM62,
   global) of A5D6W6 against FITM2 Q8N6M3 maps FITM2 His155 (FDISG-H-SFLLT) to FITM1 His186
   (YTVSS-H-TFLLT) and FITM2 His214 (TAVYF-H-NLSQK) to FITM1 His244 (TVIYF-H-QYTHK); 90 identities.
   UniProt marks His186 and His244 as ACT_SITE by HAMAP MF_03229, both in luminal loops in the
-  UniProt topology. FITM1 has SSH instead of the SGH of the C2 motif [PMID:29417057 "Within this
-  motif, the glycine (G in "SGH") is not universal in FITMs, being replaced by S in FITM1, and D
-  in all SARs and algae."], which Hayes et al. judge not necessarily inactivating. So the
+  UniProt topology. FITM1 has SSH instead of the SGH of the C2 motif [source: PMID:29417057 "Within this motif, the glycine (G in SGH) is not universal in FITMs, being replaced by S in FITM1, and D in all SARs and algae."], which Hayes et al. judge not necessarily inactivating. So the
   activity is plausible, not shown.
 - In PAINT the specific GO:0010945 IBD sits on PTN002751040, which FITM2 inherits (FITM2 GOA
   row: GO:0010945 IBA, PANTHER:PTN002751040|UniProtKB:Q8N6M3), while FITM1 inherits only the
@@ -57,8 +45,7 @@ What is not known:
   the tree was not inspected; this reading is from the GOA rows of the two paralogues.
 - Physiological role in muscle/heart. Human evidence is expression only: FITM1 mRNA and protein
   rise when PGC-1alpha is overexpressed in cultured human skeletal muscle cells, together with
-  more, smaller LDs [PMID:22272266 "The mRNA and protein level of FITM1/FIT1, which enhances the
-  formation of lipid droplets, was raised by PGC-1α"]; this is correlative and FITM1 was not
+  more, smaller LDs [source: PMID:22272266 "The mRNA and protein level of FITM1/FIT1, which enhances the formation of lipid droplets, was raised by PGC-1α"]; this is correlative and FITM1 was not
   perturbed. Porcine FIT1 promoter is activated by MyoD through an E-box in C2C12 cells
   (PMID:26492245, the only paper in the Affinage record).
 

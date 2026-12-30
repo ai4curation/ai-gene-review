@@ -20,8 +20,7 @@ into the acyl-CoA, producing H2O2 as a byproduct (UniProt FUNCTION; EC 1.3.3.6).
 Two physiological substrate classes:
 1. **C27 bile-acid intermediates** — (25S)-THCA-CoA and DHCA-CoA. ACOX2 initiates the
    side-chain shortening that converts C27 cholestanoic acids to the mature C24 bile acids
-   (cholic / chenodeoxycholic). [PMID:27884763 "Acyl-CoA oxidase (ACOX2) is involved in the
-   shortening of C27 cholesterol derivatives to generate C24 bile acids"]
+   (cholic / chenodeoxycholic). [source: PMID:27884763 "Acyl-CoA oxidase (ACOX2) is involved in the shortening of C27 cholesterol derivatives to generate C24 bile acids"]
 2. **2-methyl-branched-chain fatty acyl-CoAs** — e.g. (2S)-pristanoyl-CoA; stereospecific
    for (2S)-methyl isomers. Redundant with ACOX3 for pristanoyl-CoA (PMID:29287774, per
    UniProt). Also mono-methyl branched-chain FAs (mmBCFA) in brown adipose tissue (by
@@ -37,8 +36,7 @@ oxidase is ACOX2.
 Peroxisome / peroxisomal matrix. Direct protein evidence in human liver
 [PMID:8943006] (immunocytochemistry; SKL PTS1; absent in Zellweger livers) and
 [PMID:2079609]. IMP peroxisomal localization confirmed for both WT and R225W mutant in
-HepG2 [PMID:27884763 "similar protein size and peroxisomal localization for both normal and
-mutated variants"]. The Reactome TAS `cytosol` annotations refer to the peroxisomal-import
+HepG2 [source: PMID:27884763 "similar protein size and peroxisomal localization for both normal and mutated variants"]. The Reactome TAS `cytosol` annotations refer to the peroxisomal-import
 transit state (PEX5 cargo in cytosol before matrix translocation), not the site of
 catalytic activity.
 

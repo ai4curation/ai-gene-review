@@ -5,7 +5,7 @@
 - 799 aa precursor: signal peptide 1-29, propeptide 30-61 (cleaved on a pair of basic
   residues), mature chain 62-799, extracellular 62-621 with five cadherin repeats, one
   helical transmembrane segment 622-642, cytoplasmic 643-799
-  [file:human/CDH8/CDH8-uniprot.txt, "TRANSMEM        622..642"]. Six predicted N-glycosylation
+  [source: file:human/CDH8/CDH8-uniprot.txt "TRANSMEM 622..642"]. Six predicted N-glycosylation
   sites. Type II ("atypical") classical cadherin: the EC1 adhesive interface of type II
   cadherins carries "two conserved tryptophan side chains that anchor each swapped strand,
   compared with one in type I cadherins" [PMID:16564015] (that study solved three type II

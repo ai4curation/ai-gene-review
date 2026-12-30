@@ -7,7 +7,7 @@ Session 2026-11-16, vision-disorder alignment campaign (dismech: KCNV2_Related_R
 - Kv8.2 is an "electrically silent" Kv alpha subunit (KvS group, subfamily V). Alone it gives no
   current and stays in the ER; with Kv2.1 (KCNB1) it reaches the plasma membrane and forms
   heteromeric channels with altered currents (human subunits in mammalian cells; named Kv11.1
-  there) [PMID:12060745 "Co-expression of each of the previously uncharacterized subunits with Kv2.1 resulted in plasma membrane localization with currents that differed from typical Kv2.1 currents."].
+  there) [source: PMID:12060745 "Co-expression of each of the previously uncharacterized subunits with Kv2.1 resulted in plasma membrane localization with currents that differed from typical Kv2.1 currents."].
 - In Xenopus oocytes Kv8.2 shifts Kv2.1 activation negative, creating a -40 to -10 mV window
   current resembling rod IKx; mouse retina photoreceptor layer expresses it [PMID:17652418].
 - Pore mutations W467G and G478R give nonconducting heteromers, while T1-domain mutations prevent

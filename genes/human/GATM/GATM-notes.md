@@ -8,15 +8,15 @@ EC 2.1.4.1. L-arginine:glycine amidinotransferase / transamidinase.
 - AGAT catalyzes the committed/rate-limiting step of creatine biosynthesis:
   L-arginine + glycine -> guanidinoacetate (GAA) + L-ornithine (Rhea:13201). GAA is then
   methylated by GAMT to form creatine.
-  [PMID:9218780 "L-arginine:glycine amidinotransferase (AT) catalyses the committed step in creatine biosynthesis by formation of guanidinoacetic acid, the immediate precursor of creatine."]
+  [source: PMID:9218780 "L-arginine:glycine amidinotransferase (AT) catalyses the committed step in creatine biosynthesis by formation of guanidinoacetic acid, the immediate precursor of creatine."]
 - Catalytic mechanism: ping-pong, catalytic triad Cys-His-Asp; amidino-cysteine covalent
   intermediate at Cys407 (mature numbering). Active site residues His303, Asp254, Asp305, etc.
-  [PMID:9218780 "A reaction mechanism with a catalytic triad Cys-His-Asp is proposed on the basis of substrate and product bound states."]
+  [source: PMID:9218780 "A reaction mechanism with a catalytic triad Cys-His-Asp is proposed on the basis of substrate and product bound states."]
 - New fold ("basket") with 5-fold pseudosymmetry of betabeta-alphabeta modules.
-  [PMID:9218780 "The structure of AT reveals a new fold with 5-fold pseudosymmetry of circularly arranged betabeta alphabeta-modules."]
+  [source: PMID:9218780 "The structure of AT reveals a new fold with 5-fold pseudosymmetry of circularly arranged betabeta alphabeta-modules."]
 - Purified human kidney enzyme: dimer ~89 kDa, subunits ~44 kDa; Km ~2.5 mM for both arginine
   and glycine (UniProt lists Km 2 uM / 3 uM from later work).
-  [PMID:3800397 "Human kidney transamidinase is a dimer with a molecular mass of 89,000 Da and subunit masses of 44,000 Da. The Km for arginine and glycine were both 2.5 mM"]
+  [source: PMID:3800397 "Human kidney transamidinase is a dimer with a molecular mass of 89,000 Da and subunit masses of 44,000 Da. The Km for arginine and glycine were both 2.5 mM"]
 - Mutagenesis + crystallography confirming catalytic residues and mechanism.
   [PMID:9266688] (substrate binding and catalysis; mutagenesis of Asp170, Glu233, Asp254, His303, Asp305, Arg322, Ser355, Cys407, Cys410).
 
@@ -25,8 +25,8 @@ EC 2.1.4.1. L-arginine:glycine amidinotransferase / transamidinase.
 - Human GATM also accepts GABA, beta-alanine and taurine as amidino acceptors, producing
   guanidinobutyrate (GBA), guanidinopropionate (GPA) and taurocyamine (TC) respectively, with
   decreasing preference; glycine remains the main substrate.
-  [PMID:36543883 "human GATM had the highest activity with glycine, but also GABA, β-alanine and taurine were accepted as substrates with decreasing preference"]
-  [PMID:36543883 "In creatine biosynthesis, the intermediate guanidinoacetate is formed from glycine and arginine by mitochondrial glycine amidinotransferase (GATM)"]
+  [source: PMID:36543883 "human GATM had the highest activity with glycine, but also GABA, β-alanine and taurine were accepted as substrates with decreasing preference"]
+  [source: PMID:36543883 "In creatine biosynthesis, the intermediate guanidinoacetate is formed from glycine and arginine by mitochondrial glycine amidinotransferase (GATM)"]
   These appear as additional CATALYTIC ACTIVITY entries in UniProt (Rhea 75939/75943/75947).
   This justifies the broader parent MF "amidinotransferase activity" (GO:0015067) as IDA in GOA.
 
@@ -47,7 +47,7 @@ EC 2.1.4.1. L-arginine:glycine amidinotransferase / transamidinase.
 - Expressed broadly; highest in kidney; also liver, pancreas (exocrine acinar cells), heart,
   brain, lung, salivary gland, skeletal muscle. HPA group-enriched kidney/liver/pancreas.
   [UniProt TISSUE SPECIFICITY: "highest expression in kidney"]
-  [PMID:28844881 "GATM is highly expressed in pancreatic exocrine acinar cells"]
+  [source: PMID:28844881 "GATM is highly expressed in pancreatic exocrine acinar cells"]
 - Feedback repression of AGAT by creatine (classic; not directly in cached abstracts but a
   well-established regulatory feature). Induction: elevated in failing myocardium (PMID:16820567),
   decreased in IUGR placenta (PMID:16125225). Not GO-annotated; record as biology only.
@@ -57,9 +57,9 @@ EC 2.1.4.1. L-arginine:glycine amidinotransferase / transamidinase.
 - Cerebral creatine deficiency syndrome 3 (CCDS3 / AGAT deficiency, MIM:612718): autosomal
   recessive; intellectual disability/developmental delay, speech delay, severe brain creatine
   depletion; many develop myopathy. Treatable with oral creatine.
-  [PMID:26490222 "Arginine:glycine aminotransferase (AGAT) (GATM) deficiency is an autosomal recessive inborn error of creative synthesis."]
-  [PMID:26490222 "15 patients diagnosed between 16 months and 25 years of life had intellectual disability/developmental delay (IDD). 8 patients also had myopathy/proximal muscle weakness."]
-  [PMID:27233232 "Clinical features include intellectual disability, hypotonia, and myopathy."]
+  [source: PMID:26490222 "Arginine:glycine aminotransferase (AGAT) (GATM) deficiency is an autosomal recessive inborn error of creative synthesis."]
+  [source: PMID:26490222 "15 patients diagnosed between 16 months and 25 years of life had intellectual disability/developmental delay (IDD). 8 patients also had myopathy/proximal muscle weakness."]
+  [source: PMID:27233232 "Clinical features include intellectual disability, hypotonia, and myopathy."]
   Many loss-of-activity missense variants characterized in PMID:27233232 (IDA glycine
   amidinotransferase activity supported by variant assays).
 - Fanconi renotubular syndrome 1 (FRTS1, MIM:134600): autosomal DOMINANT; a distinct,
@@ -126,7 +126,7 @@ Checks performed:
 
 The preceding journal is preserved verbatim as historical work. The current assessment reviews all 37 original contexts, including the thirteen distinct interaction partners that were previously summarized by one stored row. Current decisions and selected source locators are in the [source guide](GATM-source-guide.md).
 
-GATM performs the entry reaction of creatine synthesis. Purified human kidney enzyme supports dimer formation [PMID:3800397 "transamidinase is a dimer"]. Broader acceptor activity is retained within one catalytic synthesis, with the experimental readout and limits stated in the current reference assessment rather than treating side reactions as established physiological programs.
+GATM performs the entry reaction of creatine synthesis. Purified human kidney enzyme supports dimer formation [source: PMID:3800397 "transamidinase is a dimer"]. Broader acceptor activity is retained within one catalytic synthesis, with the experimental readout and limits stated in the current reference assessment rather than treating side reactions as established physiological programs.
 
 The natural products and engineered proteins are distinguished in the current product descriptions. The older journal's “mature numbering” for Cys407 should be read as canonical precursor numbering. A missing targeting segment does not by itself establish cytoplasmic localization, and a changed catalytic region does not establish measured inactivity.
 

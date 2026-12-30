@@ -15,10 +15,10 @@
 
 ## Evidence that e2 is functionally essential for the pump
 - PMID:17350184 cloned ATP6V0E2 and tested it functionally by yeast complementation:
-  [PMID:17350184 "We show by complementation studies in a yeast strain deficient for the ortholog of this subunit, that either form of the e-subunit is essential for proper proton pump function."]
+  [source: PMID:17350184 "We show by complementation studies in a yeast strain deficient for the ortholog of this subunit, that either form of the e-subunit is essential for proper proton pump function."]
   This is the basis for the IGI annotations to GO:0046961 (proton-transporting ATPase activity, rotational mechanism) and GO:1902600 (proton transmembrane transport), with WITH=UniProtKB:Q3E7B6 (yeast/ortholog e-subunit).
 - The same paper notes the gene has a restricted tissue distribution distinct from the ubiquitous e1:
-  [PMID:17350184 "in contrast to the ubiquitously expressed gene encoding the e1 subunit (previously called e), this novel gene is expressed in a more restricted tissue distribution, particularly kidney and brain."]
+  [source: PMID:17350184 "in contrast to the ubiquitously expressed gene encoding the e1 subunit (previously called e), this novel gene is expressed in a more restricted tissue distribution, particularly kidney and brain."]
 - UniProt TISSUE SPECIFICITY: [UniProt "Isoform 1 is expressed at high levels in heart, brain and kidney and also detected in inner ear epithelium, vestibule, testis, epididymis and bladder."]
 
 ## Localization

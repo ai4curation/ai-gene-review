@@ -16,39 +16,39 @@ hypersensitivity, cancer predisposition.
 ## Key provenance (verbatim)
 
 - ID2 clamp / monoubiquitination function:
-  [PMID:32269332 "monoubiquitination triggers a complete rearrangement of the open, trough-like ID structure through the ubiquitin of one protomer binding to the other protomer in a reciprocal fashion"]
-  [PMID:32269332 "the monoubiquitinated ID complex loses its preference for ICL and related branched DNA structures, and becomes a sliding DNA clamp that can coordinate the subsequent repair reactions"]
-  [PMID:32269332 "a closed ring that encircles the DNA"]
+  [source: PMID:32269332 "monoubiquitination triggers a complete rearrangement of the open, trough-like ID structure through the ubiquitin of one protomer binding to the other protomer in a reciprocal fashion"]
+  [source: PMID:32269332 "the monoubiquitinated ID complex loses its preference for ICL and related branched DNA structures, and becomes a sliding DNA clamp that can coordinate the subsequent repair reactions"]
+  [source: PMID:32269332 "a closed ring that encircles the DNA"]
 
 - Replication-coupled ICL repair, incision + TLS:
-  [PMID:19965384 "FANCI-FANCD2 is required for replication-coupled ICL repair in S phase. Removal of FANCD2 from extracts inhibits both nucleolytic incisions near the ICL and translesion DNA synthesis past the lesion. Reversal of these defects requires ubiquitylated FANCI-FANCD2"]
+  [source: PMID:19965384 "FANCI-FANCD2 is required for replication-coupled ICL repair in S phase. Removal of FANCD2 from extracts inhibits both nucleolytic incisions near the ICL and translesion DNA synthesis past the lesion. Reversal of these defects requires ubiquitylated FANCI-FANCD2"]
 
 - ssDNA binding / ring-like particle:
-  [PMID:19609304 "Purified FANCD2, a ring-like particle by electron microscopy, preferentially bound ssDNA over various DNA substrates"]
-  [PMID:19609304 "We propose that FANCD2 binds to ssDNA arising from MRE11-processed DNA double-strand breaks"]
+  [source: PMID:19609304 "Purified FANCD2, a ring-like particle by electron microscopy, preferentially bound ssDNA over various DNA substrates"]
+  [source: PMID:19609304 "We propose that FANCD2 binds to ssDNA arising from MRE11-processed DNA double-strand breaks"]
 
 - FANCI as monoubiquitinated paralog / partner:
-  [PMID:17460694 "A FANCD2 protein sequence-based homology search facilitated the discovery of FANCI, a second monoubiquitinated component of the FA pathway"]
+  [source: PMID:17460694 "A FANCD2 protein sequence-based homology search facilitated the discovery of FANCI, a second monoubiquitinated component of the FA pathway"]
 
 - BRCA2 direct interaction (HR):
-  [PMID:15115758 "it bound to a highly conserved C-terminal site in BRCA2 that also binds FANCG/XRCC9. FANCD2 and BRCA2 can be coimmunoprecipitated from cell extracts"]
-  [PMID:18212739 "phosphorylation of FANCG serine 7 is required for its co-precipitation with BRCA2, XRCC3 and FANCD2, as well as the direct interaction of BRCA2-FANCD2"]
+  [source: PMID:15115758 "it bound to a highly conserved C-terminal site in BRCA2 that also binds FANCG/XRCC9. FANCD2 and BRCA2 can be coimmunoprecipitated from cell extracts"]
+  [source: PMID:18212739 "phosphorylation of FANCG serine 7 is required for its co-precipitation with BRCA2, XRCC3 and FANCD2, as well as the direct interaction of BRCA2-FANCD2"]
 
 - FAN1 nuclease recruitment by monoubiquitinated FANCD2:
-  [PMID:20603015 "KIAA1018/MTMR15/FAN1, that interacts with, and is recruited to sites of DNA damage by, the monoubiquitinated form of FANCD2"]
+  [source: PMID:20603015 "KIAA1018/MTMR15/FAN1, that interacts with, and is recruited to sites of DNA damage by, the monoubiquitinated form of FANCD2"]
 
 - POLN interaction (crosslink repair / HR):
-  [PMID:19995904 "we obtained evidence for physical and functional interaction of POLN with factors belonging to the Fanconi anemia pathway, a master regulator of cross-link repair"]
+  [source: PMID:19995904 "we obtained evidence for physical and functional interaction of POLN with factors belonging to the Fanconi anemia pathway, a master regulator of cross-link repair"]
 
 - UHRF1/UHRF2 promote FANCD2 recruitment/monoubiquitination (nucleus/chromatin):
-  [PMID:30335751 "UHRF2 cooperates with UHRF1, to ensure recruitment of FANCD2 to ICLs"]
-  [PMID:30335751 "the essential monoubiquitination of FANCD2 is stimulated by UHRF1/UHRF2 ... by a retention of FANCD2 on chromatin"]
+  [source: PMID:30335751 "UHRF2 cooperates with UHRF1, to ensure recruitment of FANCD2 to ICLs"]
+  [source: PMID:30335751 "the essential monoubiquitination of FANCD2 is stimulated by UHRF1/UHRF2 ... by a retention of FANCD2 on chromatin"]
 
 - MEN1/menin interaction; enhanced by gamma-irradiation:
-  [PMID:12874027 "menin specifically interacts with FANCD2 ... The interaction between menin and FANCD2 is enhanced by gamma-irradiation"]
+  [source: PMID:12874027 "menin specifically interacts with FANCD2 ... The interaction between menin and FANCD2 is enhanced by gamma-irradiation"]
 
 - CEBPD/IPO4 nuclear import:
-  [PMID:20805509 "C/EBPδ interacts with FANCD2 and importin 4 (IPO4 ...) via separate domains, mediating FANCD2-IPO4 association and augmenting nuclear import of FANCD2, a prerequisite for its monoubiquitination"]
+  [source: PMID:20805509 "C/EBPδ interacts with FANCD2 and importin 4 (IPO4 ...) via separate domains, mediating FANCD2-IPO4 association and augmenting nuclear import of FANCD2, a prerequisite for its monoubiquitination"]
 
 - Monoubiquitination at Lys561 by FANCL/UBE2T; DUB USP1; chromatin binding requirement
   (UniProt Q9BXW9 PTM/SUBUNIT sections).
@@ -260,10 +260,10 @@ Row: GO:0005739 ISO (NEW, from mouse PMID:28378742); GOA has no mitochondrion ro
 FANCD2. No sub-compartment rows.
 
 Checks (PMID:28378742, full text cached):
-- [PMID:28378742 "Cytoplasmic Fancd2 exhibited co-localization with the mitochondrial maker Mito tracker RED (Fig. 4A), suggesting that Fancd2 is also localized to the mitochondria."]
-- [PMID:28378742 "Importantly, a significant amount of Fancd2 was co-fractionated with Atp5a1 in the mitochondria fraction, adding further support to mitochondrial localization of Fancd2."]
+- [source: PMID:28378742 "Cytoplasmic Fancd2 exhibited co-localization with the mitochondrial maker Mito tracker RED (Fig. 4A), suggesting that Fancd2 is also localized to the mitochondria."]
+- [source: PMID:28378742 "Importantly, a significant amount of Fancd2 was co-fractionated with Atp5a1 in the mitochondria fraction, adding further support to mitochondrial localization of Fancd2."]
   Fraction markers were Atp5a1, GAPDH and Histone2B; no ER marker.
-- Nucleoid association is by co-IP only: [PMID:28378742 "Collectively, these results suggest that Fancd2 is part of the mitochondrion nucleoid complex"]
+- Nucleoid association is by co-IP only: [source: PMID:28378742 "Collectively, these results suggest that Fancd2 is part of the mitochondrion nucleoid complex"]
 - Atad3 knockdown removes mitochondrial Fancd2 (Fig. 4I).
 - Not in MitoCarta3.0; no presequence or TM in UniProt.
 

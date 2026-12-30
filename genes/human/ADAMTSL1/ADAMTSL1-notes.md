@@ -13,11 +13,11 @@ The FT block of `ADAMTSL1-uniprot.txt` lists, over the 1762-aa precursor: a sign
 PLAC domain. There is **no metalloprotease domain, no disintegrin-like domain, no
 prodomain, and no zinc-binding site feature**. There is no `CATALYTIC ACTIVITY` comment and
 no EC number. UniProt states it outright
-[file:human/ADAMTSL1/ADAMTSL1-uniprot.txt "lacks the metalloprotease and disintegrin-like domains which are"],
+[source: file:human/ADAMTSL1/ADAMTSL1-uniprot.txt "lacks the metalloprotease and disintegrin-like domains which are"],
 and the primary literature says the same in two places
-[PMID:11805097 "Punctin lacks the pro-metalloprotease and the disintegrin-like domain typical of this family but contains other ADAMTS domains in precise order including four thrombospondin type I repeats."]
+[source: PMID:11805097 "Punctin lacks the pro-metalloprotease and the disintegrin-like domain typical of this family but contains other ADAMTS domains in precise order including four thrombospondin type I repeats."]
 and
-[PMID:28722276 "it also contains a family of seven ADAMTS-like proteins (ADAMTSL family) comprising an ADAMTS ancillary domain but lacking the protease domain and thus, enzymatic activity"].
+[source: PMID:28722276 "it also contains a family of seven ADAMTS-like proteins (ADAMTSL family) comprising an ADAMTS ancillary domain but lacking the protease domain and thus, enzymatic activity"].
 
 So the lead in the task brief holds for this gene, and it is established from the entry's own
 feature table rather than from the family name.
@@ -29,7 +29,7 @@ claim.
 
 Pfam/PROSITE counts differ from the FT list (PROSITE `TSP1` 9, SMART `TSP1` 13, Pfam
 `TSP1_ADAMTS` 11) — the field's usual count for the full-length protein is **thirteen** TSRs
-[PMID:28722276 "which contains thirteen thrombospondin type 1 repeats (TSRs), four Immunoglobulin-like C2-type domains and a single PLAC (protease and lacunin) domain in its full-length form (1762 amino acids) and four TSRs in a short splice variant named punctin-1 (525 amino acids)"].
+[source: PMID:28722276 "which contains thirteen thrombospondin type 1 repeats (TSRs), four Immunoglobulin-like C2-type domains and a single PLAC (protease and lacunin) domain in its full-length form (1762 amino acids) and four TSRs in a short splice variant named punctin-1 (525 amino acids)"].
 Nothing in the review depends on the exact repeat count.
 
 ## 2. The peptidase error IS present — but in UniProt's keywords, not in GOA
@@ -37,7 +37,7 @@ Nothing in the review depends on the exact repeat count.
 `Q8N6G6` carries **`KW-0378 Hydrolase`** (Molecular function category), which generates
 [file:human/ADAMTSL1/ADAMTSL1-uniprot.txt: GO:0016787; F:hydrolase activity; IEA:UniProtKB-KW.]
 in the entry's own GO cross-reference list
-[file:human/ADAMTSL1/ADAMTSL1-uniprot.txt "Extracellular matrix; Glycoprotein; Hydrolase; Immunoglobulin domain;"].
+[source: file:human/ADAMTSL1/ADAMTSL1-uniprot.txt "Extracellular matrix; Glycoprotein; Hydrolase; Immunoglobulin domain;"].
 
 This is contradicted **inside the same entry** by the CAUTION comment quoted above, and there
 is no reaction anywhere in the record to support it.
@@ -46,7 +46,7 @@ It is also anomalous within the family. Of the six human ADAMTS-like proteins, o
 and THSD4 carry the Hydrolase keyword; ADAMTSL2, ADAMTSL3, ADAMTSL4 and ADAMTSL5 carry the
 identical CAUTION about the missing metalloprotease domain and **no** MF keyword. None of the
 six has a CATALYTIC ACTIVITY comment. Computed in
-[file:human/ADAMTSL1/ADAMTSL1-bioinformatics/RESULTS.md "Entries with a CATALYTIC ACTIVITY comment: none."].
+[source: file:human/ADAMTSL1/ADAMTSL1-bioinformatics/RESULTS.md "Entries with a CATALYTIC ACTIVITY comment: none."].
 
 **The important curation fact: this never reached GOA.** `GO:0016787` is absent from
 `ADAMTSL1-goa.tsv` and from QuickGO, because keyword-derived annotations (`GO_REF:0000043`)
@@ -65,7 +65,7 @@ standing:
   `NOT|enables GO:0004222` in GOA). It is the family summary and it is not negation-aware.
   Do not cite it as PANTHER calling ADAMTSL1 a protease.
 - **The primary literature.** PMID:30714143 proposes
-  [PMID:30714143 "We hypothesize that mutations in ADAMTSL1 cause failure to cleave aggrecan in the condylar cartilage, and that leads to overgrowth of the mandible."]
+  [source: PMID:30714143 "We hypothesize that mutations in ADAMTSL1 cause failure to cleave aggrecan in the condylar cartilage, and that leads to overgrowth of the mandible."]
   — a mechanism that requires a proteolytic activity ADAMTSL1 does not have. It is labelled a
   hypothesis by its authors. The affinage record softens it to "aggrecan cleavage regulation",
   which is a different and weaker claim than the paper makes; neither is annotatable.
@@ -109,16 +109,16 @@ all 26 human members of PTHR13723:
 And the gap is species-specific, not subfamily-specific: **mouse Adamtsl1 (Q8BLI0), same
 PANTHER subfamily SF157, does receive the IBA from `PTN000347317`**, plus three HDA rows from
 matrisome proteomics. Full table in
-[file:human/ADAMTSL1/ADAMTSL1-bioinformatics/RESULTS.md "Members with no `GO:0031012` annotation of any kind: ADAMTSL1."].
+[source: file:human/ADAMTSL1/ADAMTSL1-bioinformatics/RESULTS.md "Members with no `GO:0031012` annotation of any kind: ADAMTSL1."].
 
 UniProt records the human localisation as experimentally supported by three papers
 (`ECO:0000269|PubMed:11805097`, `PubMed:17395588`, `PubMed:19671700`), and independent human
 evidence exists:
 
-- [PMID:11805097 "In transfected COS-1 cells, punctin is deposited in the cell substratum in a punctate fashion and is excluded from focal contacts."]
+- [source: PMID:11805097 "In transfected COS-1 cells, punctin is deposited in the cell substratum in a punctate fashion and is excluded from focal contacts."]
   — the observation the protein is named for. Caveat: recombinant epitope-tagged protein in a
   heterologous cell line.
-- [PMID:24281761 "we identified the extracellular matrix protein ADAMTS-like protein 1 (ADAMTSL1) as a direct MMP10 substrate"]
+- [source: PMID:24281761 "we identified the extracellular matrix protein ADAMTS-like protein 1 (ADAMTSL1) as a direct MMP10 substrate"]
   — endogenous ADAMTSL1 detected in human **fibroblast secretomes** by TAILS degradomics. This
   is the stronger localisation evidence of the two: native protein, native compartment.
 
@@ -149,7 +149,7 @@ support, but all of it is family-level:
   added after the PR reviewer pointed out the script censused only `GO:0031012`).
 - But there is **no ADAMTSL1-specific evidence for it**, and the group that discovered the
   protein says so:
-  [PMID:28722276 "The function of punctin-1 in tissues is currently unknown, however, by analogy with other family members (Apte 2009; Dubail and Apte 2015; Hubmacher and Apte 2015), there is a strong possibility that it mediates the assembly and turnover of extracellular matrix at the affected sites."]
+  [source: PMID:28722276 "The function of punctin-1 in tissues is currently unknown, however, by analogy with other family members (Apte 2009; Dubail and Apte 2015; Hubmacher and Apte 2015), there is a strong possibility that it mediates the assembly and turnover of extracellular matrix at the affected sites."]
 
 Kept on those three grounds, with the gap recorded in `knowledge_gaps`. Being present in the
 ECM and being an MMP10 substrate places ADAMTSL1 in ECM remodelling; neither demonstrates
@@ -187,9 +187,9 @@ than a curatorial judgement. My headline uses the absence exactly that way.
 
 All three are true and all three say the same thing. ADAMTSL1's TSRs are O-fucosylated by
 POFUT2 and extended by B3GLCT in the ER lumen, and this is required for export
-[PMID:17395588 "Mutation of the putative modified Ser/Thr residues in TSR2, TSR3, and TSR4 led to significantly decreased levels of secreted punctin-1."],
+[source: PMID:17395588 "Mutation of the putative modified Ser/Thr residues in TSR2, TSR3, and TSR4 led to significantly decreased levels of secreted punctin-1."],
 with C-mannosylation acting in the same quality-control step
-[PMID:19671700 "Together, these modifications appear to provide a quality control mechanism for punctin-1 secretion."].
+[source: PMID:19671700 "Together, these modifications appear to provide a quality control mechanism for punctin-1 secretion."].
 
 Reasons for `KEEP_AS_NON_CORE` rather than `ACCEPT`:
 
@@ -213,7 +213,7 @@ diverging.
 The task brief had this the wrong way round, so stating it plainly: **punctin-1 is the SHORT
 splice variant** (525 aa, UniProt `Q8N6G6-1`), and the canonical displayed sequence is the
 long isoform 3 (1762 aa, `Q8N6G6-3`)
-[PMID:28722276 "four TSRs in a short splice variant named punctin-1 (525 amino acids)"].
+[source: PMID:28722276 "four TSRs in a short splice variant named punctin-1 (525 amino acids)"].
 UniProt applies the AltName "Punctin-1" at entry level, which is where the confusion comes
 from; the literature uses it for the short form.
 
@@ -224,7 +224,7 @@ This matters because **essentially every ADAMTSL1 experiment was done on isoform
 - all O-fucosylation and C-mannosylation site mapping and every secretion mutant
   (Trp36/39/42, Trp385, Trp445, Thr312, Ser391, Thr451 — all within residues 1–525);
 - the Trp42Arg disease-variant secretion assay, explicitly:
-  [PMID:28722276 "A plasmid construct for full-length ADAMTSL1 is presently unavailable."]
+  [source: PMID:28722276 "A plasmid construct for full-length ADAMTSL1 is presently unavailable."]
 
 `isoform: Q8N6G6-1` is therefore set on the proposed `GO:0031012` row to record *what was
 tested*, per CLAUDE.md's isoform-tracking convention — not to assert the localisation is
@@ -262,13 +262,13 @@ dropped because the UniProt `CC` block wraps mid-list. Corrected by hand in the 
   no propagation landing above its donor. Negative, by absence of the row class.
 - **Marker-vs-function check** — PMID:35115729 and PMID:39880678 use *Adamtsl1* purely as a
   transcriptional marker of a mouse Pmp2+/Cldn14+ myelinating Schwann cell subtype
-  [PMID:35115729 "including a subtype characterized by expression of Pmp2, Adamtsl1 and Cldn14 that preferentially myelinates motor axons"].
+  [source: PMID:35115729 "including a subtype characterized by expression of Pmp2, Adamtsl1 and Cldn14 that preferentially myelinates motor axons"].
   PMID:39880678 ablates the **cell population**, not the gene, so its large-caliber-axon
   phenotype is a property of the cell type. Nothing annotatable to ADAMTSL1; deliberately not
   proposed.
 - **Worm orthologue** — MADD-4 is a secreted midline guidance cue acting through UNC-40/DCC
   (PMID:22014523), but that paper itself declines to extend it:
-  [PMID:22014523 "The biological role of MADD-4 orthologs, including ADAMTSL1 and 3 in mammals, is unknown."]
+  [source: PMID:22014523 "The biological role of MADD-4 orthologs, including ADAMTSL1 and 3 in mammals, is unknown."]
   Not carried into any human annotation.
 - **Chondrosarcoma** — PMID:24634412 reports ADAMTSL1 as a Hedgehog-responsive gene that
   "regulates chondrosarcoma cell proliferation". This is the only gene-specific functional
@@ -291,8 +291,8 @@ it; it is absent from ADAMTSL1's GOA and from the affinage record. It is the cam
 
 Two direct SPR negatives for human ADAMTSL1, in a panel where its relatives were positive:
 
-- [PMID:22242013 "ADAMTSL-2, -3, and papilin polypeptides interacted with the N-terminal half of fibrillin-1, while ADAMTSL-1 did not."]
-- [PMID:22242013 "However, neither ADAMTSL-2 nor -1 bound to ADAMTS-10, indicating that ADAMTS enzymes may partner only with specific ADAMTSL proteins."]
+- [source: PMID:22242013 "ADAMTSL-2, -3, and papilin polypeptides interacted with the N-terminal half of fibrillin-1, while ADAMTSL-1 did not."]
+- [source: PMID:22242013 "However, neither ADAMTSL-2 nor -1 bound to ADAMTS-10, indicating that ADAMTS enzymes may partner only with specific ADAMTSL proteins."]
 
 This is a **measured negative, not an absence**, which makes it much stronger than the silence
 this review was otherwise working against.

@@ -9,18 +9,13 @@ C-terminal J domain (394-462). ER-resident HSP40/J-protein (ERdj6). Crystal stru
   phosphorylation of eIF-2-alpha at 'Ser-52'... Co-chaperone of HSPA8/HSC70, it stimulates its ATPase
   activity. May inhibit both the autophosphorylation of EIF2AK2/PKR and the ability of EIF2AK2 to
   catalyze phosphorylation of the EIF2A. May inhibit EIF2AK3/PERK activity."]
-- PKR inhibition (the original p58IPK function): [PMID:8576172 "protein inhibits both the
-  autophosphorylation of PKR and the phosphorylation of the PKR natural substrate, the alpha subunit
-  of eukaryotic initiation factor eIF-2"]; [PMID:8576172 "P58 is a member of the tetratricopeptide"
-  family]. => GO:0004860 protein kinase inhibitor activity; GO:0019901 protein kinase binding.
-- ER-stress inducible negative regulator of eIF2alpha: [PMID:12601012 "P58IPK, a novel endoplasmic
-  reticulum stress-inducible protein and potential negative regulator of eIF2alpha signaling"].
+- PKR inhibition (the original p58IPK function): [source: PMID:8576172 "protein inhibits both the autophosphorylation of PKR and the phosphorylation of the PKR natural substrate, the alpha subunit of eukaryotic initiation factor eIF-2"]; [source: PMID:8576172 "P58 is a member of the tetratricopeptide"] (family). => GO:0004860 protein kinase inhibitor activity; GO:0019901 protein kinase binding.
+- ER-stress inducible negative regulator of eIF2alpha: "P58IPK, a novel endoplasmic reticulum stress-inducible protein and potential negative regulator of eIF2alpha signaling" (PMID:12601012).
 - HSC70 co-chaperone: forms trimeric complex with DNAJB1 + HSPA8 (PMID:9920933); J domain mediates
   HSPA8 interaction. => GO:0051087 protein-folding chaperone binding.
 
 ## Disease
-- [PMID:25466870 "Absence of BiP co-chaperone DNAJC3 causes diabetes mellitus and multisystemic
-  neurodegeneration"] — ACPHD (MIM:616192): juvenile diabetes + ataxia + neuropathy + hearing loss.
+- "Absence of BiP co-chaperone DNAJC3 causes diabetes mellitus and multisystemic neurodegeneration" (PMID:25466870) — ACPHD (MIM:616192): juvenile diabetes + ataxia + neuropathy + hearing loss.
 
 ## Localization
 - ER / ER lumen — CORE (UniProt ISS; Reactome TAS; Ensembl IEA). Note J-domain topology and the

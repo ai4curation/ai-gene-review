@@ -33,23 +33,23 @@ and proposed_new_terms.
 - Domain architecture: N-terminal SKICH domain (Pfam PF17751), CALCOCO1 domain (PF07888),
   three coiled-coil regions (145-205, 232-339, 417-514), a disordered region (514-606), and a
   C-terminal UBZ1-type zinc finger (653-679; Zn coordinated by C656, C659, H675, H679).
-  [file:human/CALCOCO1/CALCOCO1-uniprot.txt "ZN_FING 653..679 /note=\"UBZ1-type\""]
+  [source: file:human/CALCOCO1/CALCOCO1-uniprot.txt "ZN_FING 653..679 /note= ... UBZ1-type"]
 - FUNCTION (coactivator): "Functions as a coactivator for aryl hydrocarbon and nuclear
   receptors (NR). Recruited to promoters through its contact with the N-terminal basic
   helix-loop-helix-Per-Arnt-Sim (PAS) domain of transcription factors or coactivators, such as
-  NCOA2." [file:human/CALCOCO1/CALCOCO1-uniprot.txt "Functions as a coactivator for aryl hydrocarbon and nuclear"]
+  NCOA2." [source: file:human/CALCOCO1/CALCOCO1-uniprot.txt "Functions as a coactivator for aryl hydrocarbon and nuclear"]
 - FUNCTION (Wnt): "Involved in the transcriptional activation of target genes in the Wnt/CTNNB1
   pathway. Functions as a secondary coactivator in LEF1-mediated transcriptional activation via
   its interaction with CTNNB1."
   [source: file:human/CALCOCO1/CALCOCO1-uniprot.txt "Involved in the transcriptional activation of target genes in the Wnt/CTNNB1"]
 - FUNCTION (calphoglin): "Seems to enhance inorganic pyrophosphatase thus activating
   phosphogluomutase (PMG). Probably functions as a component of the calphoglin complex"
-  [file:human/CALCOCO1/CALCOCO1-uniprot.txt "Seems to enhance inorganic pyrophosphatase thus activating"]
+  [source: file:human/CALCOCO1/CALCOCO1-uniprot.txt "Seems to enhance inorganic pyrophosphatase thus activating"]
 - SUBCELLULAR LOCATION: "Cytoplasm. Nucleus. Note=Shuttles between nucleus and cytoplasm."
-  [file:human/CALCOCO1/CALCOCO1-uniprot.txt "Shuttles between nucleus"]
+  [source: file:human/CALCOCO1/CALCOCO1-uniprot.txt "Shuttles between nucleus"]
 - IntAct partners include the ATG8 family: GABARAPL1 (Q9H0R8) and GABARAPL2 (P60520),
   consistent with an autophagy-receptor / ATG8-binding function.
-  [file:human/CALCOCO1/CALCOCO1-uniprot.txt "Q9H0R8: GABARAPL1"]
+  [source: file:human/CALCOCO1/CALCOCO1-uniprot.txt "Q9H0R8: GABARAPL1"]
 - Keywords: Activator, Wnt signaling pathway, Zinc, Zinc-finger, Transcription, Nucleus, Cytoplasm.
 
 Note: the UniProt FUNCTION text for the coactivator role is heavily "By similarity"
@@ -66,7 +66,7 @@ experimental (ECO:0000269|PubMed:24245781).
 - "CoCoA associated specifically with the promoters of transiently transfected and endogenous
   target genes of TCF/LEF, and reduction of the endogenous CoCoA level decreased the ability of
   TCF/LEF and beta-catenin to activate transcription"
-  [PMID:16344550 "CoCoA associated specifically with the promoters"]
+  [source: PMID:16344550 "CoCoA associated specifically with the promoters"]
 - Supports: beta-catenin binding (GO:0008013), transcription coregulator/coactivator activity,
   sequence-specific DNA binding (promoter association via ChIP), positive regulation of
   transcription. These are real but are the historical/secondary nuclear function.
@@ -75,13 +75,13 @@ experimental (ECO:0000269|PubMed:24245781).
 - "Recombinant GATA1, CCAR1, CoCoA and MED1(1-602) formed a complex in vitro, and GATA1, CCAR1,
   CoCoA and MED1 were recruited to the gamma-globin promoter in K562 cells during erythroid
   differentiation."
-  [PMID:24245781 "Recombinant GATA1, CCAR1, CoCoA and MED1(1-602) formed a"]
+  [source: PMID:24245781 "Recombinant GATA1, CCAR1, CoCoA and MED1(1-602) formed a"]
 - "CoCoA AD2 may interact with GATA1, CoCoA AD1 interacts with CCAR1 ... and that the GATA1 CF
   domain serves as a docking surface for multiple coactivators, including CoCoA, CCAR1, and MED1."
-  [PMID:24245781 "the GATA1 CF domain serves as a docking surface for multiple coactivators, including CoCoA, CCAR1, and MED1"]
+  [source: PMID:24245781 "the GATA1 CF domain serves as a docking surface for multiple coactivators, including CoCoA, CCAR1, and MED1"]
 - "GATA1, MED1, CCAR1, and CoCoA were all recruited onto the gamma-globin promoter at the
   GATA1-binding sites after 2 and 3 days during erythroid differentiation"
-  [PMID:24245781 "GATA1, MED1, CCAR1, and CoCoA were all recruited onto the"]
+  [source: PMID:24245781 "GATA1, MED1, CCAR1, and CoCoA were all recruited onto the"]
 - This is the strongest *human experimental* support for the coactivator role; supports
   transcription coactivator activity (IMP) and promoter/cis-regulatory DNA binding (IDA via ChIP).
 
@@ -102,9 +102,7 @@ existing review previously sourced only from UniProt/notes, plus some new diseas
 links. Distinguishing CONFIRMS / NEW / PROVISIONAL:
 
 - **CONFIRMS + key NEW primary reference for the core function.** The foundational ER-phagy
-  paper Stefely et al. 2020 (Autophagy) [PMID:31971854 "we show that CALCOCO1 physically
-  interacts with MAP1LC3C ... Genetic deletion ... disrupted autophagy of the endoplasmic
-  reticulum (reticulophagy)"] was MISSING from the existing `references:` even though the
+  paper Stefely et al. 2020 (Autophagy) [source: PMID:31971854 "we show that CALCOCO1 physically interacts with MAP1LC3C ... Genetic deletion ... disrupted autophagy of the endoplasmic reticulum (reticulophagy)"] was MISSING from the existing `references:` even though the
   review's whole "core" autophagy-receptor narrative rests on it. It provides the direct
   experimental basis: a canonical LIR (W47A abolishes LC3-family binding), a non-canonical
   CLIR (L140A/V142A weakens MAP1LC3C binding) explaining MAP1LC3C preference, MTOR-regulated
@@ -113,18 +111,14 @@ links. Distinguishing CONFIRMS / NEW / PROVISIONAL:
   *mouse/MEF + human cell* study; the genetic ER-phagy data are largely in mouse cells.
   Now added to the review as a statement-only reference.
 - **NEW primary reference for the historical coactivator (non-core) role.** Kim et al. 2008
-  (Mol Cell) [PMID:18722177 "CCAR1, a key regulator of mediator complex recruitment to nuclear
-  receptor transcription complexes"] is the original CCAR1/CoCoA paper underpinning the
+  (Mol Cell) "CCAR1, a key regulator of mediator complex recruitment to nuclear receptor transcription complexes" (PMID:18722177) is the original CCAR1/CoCoA paper underpinning the
   CCAR1-CoCoA-Mediator axis already described; previously only Mizuta 2014 (PMID:24245781) was
   cited. Added as statement-only reference.
 - **NEW: direct experimental test of CALCOCO1 as a glucocorticoid-receptor coregulator.**
-  Wu et al. 2014 (Nucl Recept Signal) [PMID:25422592 "siRNA mediated depletion ... CCAR1,
-  CCAR2, CALCOCO1 and ZNF282 ... each coregulator acted in a selective and gene-specific
-  manner"] shows CALCOCO1 is a *gene-selective* GR coregulator with both positive and negative
+  Wu et al. 2014 (Nucl Recept Signal) [source: PMID:25422592 "siRNA mediated depletion ... CCAR1, CCAR2, CALCOCO1 and ZNF282 ... each coregulator acted in a selective and gene-specific manner"] shows CALCOCO1 is a *gene-selective* GR coregulator with both positive and negative
   effects - i.e. not a global coactivator. Reinforces the KEEP_AS_NON_CORE coactivator calls
   and the steroid-hormone-signaling annotations. Added as statement-only reference.
-- **NEW / nuancing the Golgiphagy proposed term.** Kitta et al. 2024 (EMBO J) [PMID:38822137
-  "YIPF3 and YIPF4 ... constitute a Golgiphagy receptor"] tested CALCOCO1 in a HeLa Golgiphagy
+- **NEW / nuancing the Golgiphagy proposed term.** Kitta et al. 2024 (EMBO J) [source: PMID:38822137 "YIPF3 and YIPF4 ... constitute a Golgiphagy receptor"] tested CALCOCO1 in a HeLa Golgiphagy
   reporter: CALCOCO1 knockdown alone did NOT decrease Golgiphagy, and triple YIPF3/YIPF4/CALCOCO1
   knockdown retained activity - arguing CALCOCO1 is not the dominant Golgi receptor in that
   context (redundancy / context-specific). This tempers the "Golgiphagy receptor activity"

@@ -15,7 +15,7 @@ the earlier claims; two of them turned out to be wrong and are corrected below u
 
 859 aa, brain-enriched, chromosome 17p. Domain string (UniProt FT): DH 91-284,
 PH 301-459, C2 484-613, Rho-GAP 647-845, with the catalytic arginine finger at R683
-[file:human/ABR/ABR-uniprot.txt "Arginine finger"]. So one polypeptide carries a
+[source: file:human/ABR/ABR-uniprot.txt "Arginine finger"]. So one polypeptide carries a
 GEF module and a GAP module acting on the same GTPase family in opposite directions.
 
 Residues confirmed directly against the SQ block: 683 = R, 795 = N, 859 = V, and
@@ -43,11 +43,11 @@ both Abr and Bcr" [PMID:7479768].
 - "Each individual domain bound in a noncompetitive manner to GTP-binding protein
   substrates" [PMID:7479768] — so ABR can engage two GTPases at once.
 
-[PMID:7479768 "The Dbl-homology domains of Bcr and Abr were active in stimulating GTP binding to CDC42Hs, RhoA, Rac1, and Rac2 (rank order, CDC42Hs > RhoA > Rac1 = Rac2) but were inactive toward Rap1A and Ha-Ras. Both Bcr and Abr acted as GAPs for Rac1, Rac2, and CDC42Hs but were inactive toward RhoA, Rap1A, and Ha-Ras."]
+[source: PMID:7479768 "The Dbl-homology domains of Bcr and Abr were active in stimulating GTP binding to CDC42Hs, RhoA, Rac1, and Rac2 (rank order, CDC42Hs > RhoA > Rac1 = Rac2) but were inactive toward Rap1A and Ha-Ras. Both Bcr and Abr acted as GAPs for Rac1, Rac2, and CDC42Hs but were inactive toward RhoA, Rap1A, and Ha-Ras."]
 
 Both 1993 papers had already shown the isolated domain has Rac-directed GAP activity
-[PMID:8349582 "A domain of ABR with similarity to GAPrho was expressed as a fusion protein in Escherichia coli and was shown to have GAP activity toward rac."]
-[PMID:8262969 "The ABR GAP domain expressed as an Escherichia coli fusion protein was active against Rac1 and Cdc42 of the rho subfamily."].
+[source: PMID:8349582 "A domain of ABR with similarity to GAPrho was expressed as a fusion protein in Escherichia coli and was shown to have GAP activity toward rac."]
+[source: PMID:8262969 "The ABR GAP domain expressed as an Escherichia coli fusion protein was active against Rac1 and Cdc42 of the rho subfamily."].
 
 Note the second of these matters for evidence-code purposes: the `GO:0005096` TAS row
 citing PMID:8262969 is actually backed by a direct assay *in that paper*, so it is better
@@ -83,8 +83,8 @@ So ABR is annotated identically to a GAP that is Rho-specific and Rac-inert. **B
 merge turns out to be well-founded**, and that is the interesting part. Amin et al. 2016
 assayed 14 RHOGAPs against 12 RHO proteins and concluded:
 
-[PMID:27481945 "We have found that the RHOGAP domain itself is nonselective and in some cases rather inefficient under cell-free conditions."]
-[PMID:27481945 "we propose that other domains of RHOGAPs confer substrate specificity and fine-tune their catalytic efficiency in cells"]
+[source: PMID:27481945 "We have found that the RHOGAP domain itself is nonselective and in some cases rather inefficient under cell-free conditions."]
+[source: PMID:27481945 "we propose that other domains of RHOGAPs confer substrate specificity and fine-tune their catalytic efficiency in cells"]
 
 Every substrate claim for ABR's GAP domain — the 1993 papers, Chuang 1995, and Amin's own
 RHOB result — comes from an **isolated recombinant domain**. So they are measurements of an
@@ -93,7 +93,7 @@ Substrate-specific MF terms would be recording an artefact of the assay format.
 
 In cells, by contrast, the selectivity is real and Rac-directed: ABR shRNA in human HeLa
 raises active **Rac1 but not Cdc42**
-[PMID:36219160 "Intriguingly, in uninfected cells, the Rac1, but not Cdc42 activity levels were increased in the ABR knockdown compared to the Control shRNA-treated cells"].
+[source: PMID:36219160 "Intriguingly, in uninfected cells, the Rac1, but not Cdc42 activity levels were increased in the ABR knockdown compared to the Control shRNA-treated cells"].
 
 **Hence: GO merged the substrate-specific GAP/GEF *activity* terms (where specificity is an
 assay artefact) but retained substrate-specific *process* terms (where it is real). That
@@ -108,21 +108,21 @@ a narrower MF term — and GOA carries no such extensions for ABR.
   `GO:0035021` be proposed as **IMP** rather than ISS.
 - Glia: `Abr;Bcr` double nulls have granule cell ectopia and cerebellar foliation defects
   with abnormal Bergmann glia; double-null astroglia show constitutively raised p38 MAPK
-  phosphorylation [PMID:11684658 "the simultaneous disruption of two negative regulators of Rac, Abr and Bcr, in mice leads to specific abnormalities in postnatal cerebellar development"].
+  phosphorylation [source: PMID:11684658 "the simultaneous disruption of two negative regulators of Rac, Abr and Bcr, in mice leads to specific abnormalities in postnatal cerebellar development"].
 - Macrophages: nulls are elongated, over-motile toward CSF-1, over-phagocytic, with
   sustained Rac activation; on CSF-1 stimulation Abr and Bcr transiently translocate to the
   plasma membrane and GAP-dead mutants ring the phagosome
-  [PMID:17116687 "in response to CSF-1 stimulation, Abr and Bcr transiently translocated to the plasma membrane"].
-  Same paper: [PMID:17116687 "These results identify Abr and Bcr as the only GAPs to date that specifically negatively regulate Rac function in vivo in primary macrophages."]
+  [source: PMID:17116687 "in response to CSF-1 stimulation, Abr and Bcr transiently translocated to the plasma membrane"].
+  Same paper: [source: PMID:17116687 "These results identify Abr and Bcr as the only GAPs to date that specifically negatively regulate Rac function in vivo in primary macrophages."]
 - Innate immunity: `abr/bcr` nulls over-produce MPO, elastase, ROS and MMP9 in endotoxemia
-  [PMID:19703997 "These data show that Abr and Bcr normally curb very specific functions of mature tissue innate immune cells"].
+  [source: PMID:19703997 "These data show that Abr and Bcr normally curb very specific functions of mature tissue innate immune cells"].
   Full text adds that both Rac1 and Rac2 are in vivo substrates.
 - T cells: **single** `abr-/-` mice get fatal cockroach-allergen asthma; their CD4+ T cells
   carry elevated GTP-bound Rac
-  [PMID:24058174 "CD4(+) T cells from CRA-immunized and challenged abr(-/-) mice contained elevated levels of activated GTP-bound Rac compared with wild-type controls."].
+  [source: PMID:24058174 "CD4(+) T cells from CRA-immunized and challenged abr(-/-) mice contained elevated levels of activated GTP-bound Rac compared with wild-type controls."].
 - Synapse: **single** `ABR`-null mice show enhanced basal Rac1 activity and selective loss of
   LTP *maintenance*
-  [PMID:20962234 "Mice deficient for BCR or ABR show enhanced basal Rac1 activity but only a small increase in spine density."].
+  [source: PMID:20962234 "Mice deficient for BCR or ABR show enhanced basal Rac1 activity but only a small increase in spine density."].
 
 The human, T-cell and synaptic data are all single-gene, so this does not rest on the
 redundant double mutant. `GO:0035021` is **entirely absent from GOA** and is proposed as NEW.
@@ -167,7 +167,7 @@ before being used.
 The clean in vivo GEF result is Xenopus single-cell wound repair: Abr is recruited to the
 Rho activity zone by binding *active* Rho, amplifies Rho there via its DH domain, and uses
 its GAP domain to exclude Cdc42 from that zone
-[PMID:21295482 "Within the Rho zone, Abr promotes local Rho activation via its GEF domain and controls local crosstalk via its GAP domain, which limits Cdc42 activity within the Rho zone."].
+[source: PMID:21295482 "Within the Rho zone, Abr promotes local Rho activation via its GEF domain and controls local crosstalk via its GAP domain, which limits Cdc42 activity within the Rho zone."].
 This is the mechanistic reason ABR carries both modules: a zone-segregation device, not a
 bidirectional switch on one GTPase.
 
@@ -178,12 +178,12 @@ resolves to the **reviewed canonical entry at the expected 724 aa** — no unrev
 fragment substituted for the canonical partner (the ACRV1 check, run and negative).
 
 This is a real characterised interaction, not a screen hit:
-- Direct interaction [PMID:20962234 "BCR and its close relative active BCR-related (ABR) localize at excitatory synapses and directly interact with PSD-95, an abundant postsynaptic scaffolding protein"], recorded by UniProt with `ECO:0000269`.
+- Direct interaction [source: PMID:20962234 "BCR and its close relative active BCR-related (ABR) localize at excitatory synapses and directly interact with PSD-95, an abundant postsynaptic scaffolding protein"], recorded by UniProt with `ECO:0000269`.
 - The C-terminus is `...T-L-Y-F-S-T-D-V` — Thr at −2, Val at 0, i.e. a canonical **class I
   PDZ-binding motif**.
 - V859A abolishes DLG4 binding while leaving synaptic targeting intact
-  [file:human/ABR/ABR-uniprot.txt "V->A: Abolishes interaction with DLG4."].
-- Independently described: [PMID:36219160 "ABR possesses a phospholipid-binding C2 domain positioned between the two domains and a PDZ binding motif located at the C-terminus of the protein."]
+  [source: file:human/ABR/ABR-uniprot.txt "V->A: Abolishes interaction with DLG4."].
+- Independently described: [source: PMID:36219160 "ABR possesses a phospholipid-binding C2 domain positioned between the two domains and a PDZ binding motif located at the C-terminus of the protein."]
 
 So `GO:0030165 PDZ domain binding` is the informative replacement for bare protein binding.
 

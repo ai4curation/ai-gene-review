@@ -9,10 +9,10 @@ SelB in prokaryotes), the dedicated translation elongation factor for co-transla
 incorporation of the 21st amino acid selenocysteine (Sec) at in-frame UGA codons.
 
 - "Translation factor required for the incorporation of the rare amino acid selenocysteine
-  encoded by UGA codons" [file:human/EEFSEC/EEFSEC-uniprot.txt "Translation factor required for the incorporation of the rare"].
+  encoded by UGA codons" [source: file:human/EEFSEC/EEFSEC-uniprot.txt "Translation factor required for the incorporation of the rare"].
 - It is a GTP-binding translational GTPase of the EF-Tu/eEF1A-related SelB subfamily:
   "Belongs to the TRAFAC class translation factor GTPase superfamily. Classic translation
-  factor GTPase family. SelB subfamily." [file:human/EEFSEC/EEFSEC-uniprot.txt "SelB subfamily"].
+  factor GTPase family. SelB subfamily." [source: file:human/EEFSEC/EEFSEC-uniprot.txt "SelB subfamily"].
 - Mechanistic role, per UniProt FUNCTION: eEFSec "Replaces the eRF1-eRF3-GTP ternary complex
   for the insertion of selenocysteine directed by the UGA codon"; insertion is mediated by
   SECISBP2 (SBP2) and EEFSEC — SBP2 binds the SECIS element and contacts eS31/RPS27A of the
@@ -28,39 +28,39 @@ incorporation of the 21st amino acid selenocysteine (Sec) at in-frame UGA codons
 ### PMID:27708257 (Dobosz-Bartoszek et al., Nat Commun 2016) — crystal structures of human eEFSec
 - eEFSec is "A specialized translation elongation factor, eEFSec in eukaryotes and SelB in
   prokaryotes, promotes selenocysteine incorporation into selenoproteins"
-  [PMID:27708257 "promotes selenocysteine incorporation into selenoproteins"].
+  [source: PMID:27708257 "promotes selenocysteine incorporation into selenoproteins"].
 - "eEFSec is a translational GTPase that binds Sec-tRNASec with high affinity and stringent
   specificity, and plays a pivotal role during decoding19 by delivering Sec-tRNASec to the
   site of translation in response to a particular in-frame UGA codon"
-  [PMID:27708257 "eEFSec is a translational GTPase that binds Sec-tRNASec with high affinity and stringent specificity"].
+  [source: PMID:27708257 "eEFSec is a translational GTPase that binds Sec-tRNASec with high affinity and stringent specificity"].
 - GTPase site: composed of P-loop, switch 1, switch 2 (92DxxGH96), guanine-binding sequence
   (146NKxD149), divalent metal ion; His96 is the presumed catalytic residue whose repositioning
   by the ribosome stimulates GTP hydrolysis. Mutagenesis: T48A, D92A, H96A bind GTP/GDP but
   "cannot promote the UGA codon read-through and selenoprotein synthesis in vitro"; "we conclude
   that Thr48, Asp92 and His96 are important for GTP hydrolysis"
-  [PMID:27708257 "important for GTP hydrolysis"].
+  [source: PMID:27708257 "important for GTP hydrolysis"].
 - Sec-binding pocket residues (Asp229, His230, Arg285); each single substitution "obliterated
   the ability of eEFSec to promote Sec incorporation" (supports IDA for selenocysteine
-  incorporation and Sec-tRNA(Sec) recognition) [PMID:27708257 "obliterated the ability of eEFSec to promote Sec incorporation"].
+  incorporation and Sec-tRNA(Sec) recognition) [source: PMID:27708257 "obliterated the ability of eEFSec to promote Sec incorporation"].
 - Non-canonical mechanism: unlike EF-Tu, GTP-to-GDP exchange induces a swing of C-terminal
   domain 4 rather than a rotation of domain 1.
 
 ### PMID:35709277 (Hilal et al., Science 2022) — cryo-EM of the mammalian "selenosome" decoding Sec UGA
 - "A complex between the noncoding Sec-insertion sequence (SECIS), SECIS-binding protein 2
   (SBP2), and 40S ribosomal subunit enables Sec-specific elongation factor eEFSec to deliver Sec"
-  [PMID:35709277 "enables Sec-specific elongation factor eEFSec to deliver Sec"].
+  [source: PMID:35709277 "enables Sec-specific elongation factor eEFSec to deliver Sec"].
 - Ternary complex eEFSec•GTP•(Ser/Sec)-tRNASec captured in preaccommodated state; "the anticodon
   loop is properly positioned in the A site of the DC, which suggests that we captured the
   preaccommodated state of the selenosome with the tRNASec in the A/T conformation"
-  [PMID:35709277 "preaccommodated state of the selenosome"].
+  [source: PMID:35709277 "preaccommodated state of the selenosome"].
 - eEFSec uses all domains to engage tRNASec: "Human eEFSec uses all its domains to engage the
-  tRNASec" [PMID:35709277 "Human eEFSec uses all its domains to engage the tRNASec"] (supports
+  tRNASec" [source: PMID:35709277 "Human eEFSec uses all its domains to engage the tRNASec"] (supports
   tRNA/Sec-tRNA binding).
 - GTPase: GTPase-defective His96->Ala mutant used to avoid GTP hydrolysis; "GTP is bound to the
   GTPase pocket in D1, but the side chains of switch 2 are disordered, which confirms the
   catalytically incompetent conformation of eEFSec-H96A"
-  [PMID:35709277 "the catalytically incompetent conformation of eEFSec-H96A"]. H96A mutagenesis
-  in UniProt: "H->A: Abolished GTPase activity" [file:human/EEFSEC/EEFSEC-uniprot.txt "Abolished GTPase activity"].
+  [source: PMID:35709277 "the catalytically incompetent conformation of eEFSec-H96A"]. H96A mutagenesis
+  in UniProt: "H->A: Abolished GTPase activity" [source: file:human/EEFSEC/EEFSEC-uniprot.txt "Abolished GTPase activity"].
 - D4 of eEFSec engages the SECIS apical loop; eEFSec and SBP2 do not interact directly.
 - eEFSec is indiscriminate toward L-serine and can misincorporate Ser at Sec UGA codons.
 
@@ -70,7 +70,7 @@ incorporation of the 21st amino acid selenocysteine (Sec) at in-frame UGA codons
   childhood onset, global developmental delay, intellectual disability, spasticity, ataxia,
   seizures, cerebral/cerebellar hypoplasia [file:human/EEFSEC/EEFSEC-uniprot.txt].
 - Pathogenic variants (P194T, R285Q, D390A, 426-596del) show "decreased selenocysteine
-  incorporation in selenoproteins" [file:human/EEFSEC/EEFSEC-uniprot.txt "decreased"]; A35V is
+  incorporation in selenoproteins" [source: file:human/EEFSEC/EEFSEC-uniprot.txt "decreased"]; A35V is
   likely benign with no effect. Disease name = "EEFSEC deficiency: A selenopathy with early-onset
   neurodegeneration."
 

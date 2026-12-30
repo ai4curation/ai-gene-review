@@ -10,12 +10,12 @@ acyl-CoA + malonyl-CoA -> 3-oxoacyl-CoA + CO2 + CoA. The cycle is completed by K
 (reduction), HACD1-4 (dehydration) and TECR (second reduction), each a separate ER protein.
 
 - Rate-limiting condensation step of the elongation cycle:
-  [file:human/ELOVL6/ELOVL6-uniprot.txt "Catalyzes the first and rate-limiting reaction of the four"]
-  and [PMID:25003994 "In the first, rate-limiting step, acyl-CoA is condensed with malonyl-CoA to form 3-ketoacyl-CoA"].
+  [source: file:human/ELOVL6/ELOVL6-uniprot.txt "Catalyzes the first and rate-limiting reaction of the four"]
+  and [source: PMID:25003994 "In the first, rate-limiting step, acyl-CoA is condensed with malonyl-CoA to form 3-ketoacyl-CoA"].
 - Chain-length preference: elongates C12/C14/C16, highest toward C16:0; makes C18.
-  [file:human/ELOVL6/ELOVL6-uniprot.txt "Condensing enzyme that elongates fatty acids with"] /
-  [file:human/ELOVL6/ELOVL6-uniprot.txt "12, 14 and 16 carbons with higher activity toward C16:0 acyl-CoAs"].
-  [PMID:25003994 "The FA elongase ELOVL6 is responsible for the conversion of C16-CoAs to C18-CoAs"].
+  [source: file:human/ELOVL6/ELOVL6-uniprot.txt "Condensing enzyme that elongates fatty acids with"] /
+  [source: file:human/ELOVL6/ELOVL6-uniprot.txt "12, 14 and 16 carbons with higher activity toward C16:0 acyl-CoAs"].
+  [source: PMID:25003994 "The FA elongase ELOVL6 is responsible for the conversion of C16-CoAs to C18-CoAs"].
 - EC 2.3.1.199, Rhea RHEA:35315 (hexadecanoyl-CoA + malonyl-CoA -> 3-oxooctadecanoyl-CoA); also
   monounsaturated C16:1 -> C18:1 (RHEA:39675). Substrate profiling: [PMID:19575253] (Unifilter GF/C
   assay; ELOVL1,-3,-6 elongate saturated acyl-CoAs) and [PMID:20937905] (in vitro substrate
@@ -23,7 +23,7 @@ acyl-CoA + malonyl-CoA -> 3-oxoacyl-CoA + CO2 + CoA. The cycle is completed by K
 
 ## Localization
 
-ER membrane, multipass. [file:human/ELOVL6/ELOVL6-uniprot.txt "Endoplasmic reticulum membrane"];
+ER membrane, multipass. [source: file:human/ELOVL6/ELOVL6-uniprot.txt "Endoplasmic reticulum membrane"];
 EXP localization from [PMID:20937905]; IDA ER from same. HPA tissue-enhanced (liver); ubiquitous
 tissue expression per UniProt.
 
@@ -31,10 +31,8 @@ tissue expression per UniProt.
 
 The elongation-cycle enzymes act as a coordinated machinery. KAR (3-ketoacyl-CoA reductase,
 = HSD17B12/second step) stimulates ELOVL6 ~3-fold independent of KAR catalysis (physical
-interaction) and further in a catalysis-dependent manner [PMID:25003994
-"Activity of purified ELOVL6 was enhanced by"; and see abstract "stimulated by the presence of
-HSD17B12"]. UniProt ACTIVITY REGULATION:
-[file:human/ELOVL6/ELOVL6-uniprot.txt "The reaction is stimulated by the presence of"] HSD17B12.
+interaction) and further in a catalysis-dependent manner [source: PMID:25003994 "Activity of purified ELOVL6 was enhanced by"] [source: file:human/ELOVL6/ELOVL6-uniprot.txt "stimulated by the presence of HSD17B12"] (and see abstract) (PMID:25003994). UniProt ACTIVITY REGULATION:
+[source: file:human/ELOVL6/ELOVL6-uniprot.txt "The reaction is stimulated by the presence of"] HSD17B12.
 This underlies the GO:0009923 "fatty acid elongase complex" IDA (part_of) annotation.
 
 Note on the two IPI "protein binding" annotations:
@@ -50,13 +48,11 @@ ELOVL6 is a lipogenic, SREBP-regulated enzyme controlling the cellular C16/C18 r
 - Elovl6 KO mice: >=C18 FAs decreased, <=C16 increased; protects against high-fat-diet insulin
   resistance but causes pulmonary fibrosis [PMID:25003994 full text, Introduction].
 - Stearate (C18:0) signalling: Drosophila dElovl6 (noa) loss reduces C18:0, is larval-lethal, and
-  is rescued by human ELOVL6 [PMID:26214738 "the enzyme elongating C16 fatty acids to C18";
-  "their lethality is rescued by human Elovl6"]. C18:0 regulates mitochondrial morphology/function
+  is rescued by human ELOVL6 [source: PMID:26214738 "the enzyme elongating C16 fatty acids to C18"] [source: PMID:26214738 "their lethality is rescued by human Elovl6"]. C18:0 regulates mitochondrial morphology/function
   via TFR1 stearoylation. This cross-species rescue/genetic-interaction is the IGI basis
   (WITH/FROM Drosophila Q9VV87) for the GO:0009922 and GO:0019367 IGI annotations.
 - Brown adipose tissue: Elovl6 is necessary for BAT thermogenic capacity; converts C16 to C18 in BAT
-  [PMID:26628376 "necessary for the thermogenic action of BAT"; "Elovl6 acts to convert C16 saturated
-  and monounsaturated fatty acids to C18 fatty acids"]. Basis for the ISS/IEA
+  [source: PMID:26628376 "necessary for the thermogenic action of BAT"] [source: PMID:26628376 "Elovl6 acts to convert C16 saturated and monounsaturated fatty acids to C18 fatty acids"]. Basis for the ISS/IEA
   "positive regulation of cold-induced thermogenesis" (GO:0120162) annotations, transferred from
   mouse Elovl6 (Q920L5).
 

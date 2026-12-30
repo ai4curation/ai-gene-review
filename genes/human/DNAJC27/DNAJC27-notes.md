@@ -8,17 +8,17 @@
 - GTPase that can activate the MEK/ERK pathway and induce cell transformation when overexpressed; may act as a nuclear scaffold for MAPK1/ERK2.
   [UniProt FUNCTION (by similarity to mouse Q8CFP6): "GTPase which can activate the MEK/ERK pathway and induce cell transformation when overexpressed. May act as a nuclear scaffold for MAPK1..."]
 - RBJ mediates nuclear entrapment of MEK1/MEK2 and prolongs ERK1/2 activation, promoting gastrointestinal carcinogenesis.
-  [PMID:24746703 "Nucleus-localized RBJ interacts with MEK/ERK and prolongs the duration of MEK/ERK activation."]
+  [source: PMID:24746703 "Nucleus-localized RBJ interacts with MEK/ERK and prolongs the duration of MEK/ERK activation."]
 - Interacts directly with MAPK1 (N-terminal region 1-18 required) and with MAP2K1/MEK1 in GTP-bound form (UniProt SUBUNIT).
 
 ## GTPase caveat (important)
 - The RJL family lacks the conserved catalytic glutamine that coordinates GTP hydrolysis in canonical Ras-superfamily GTPases.
-  [PMID:14980719 "RJLs lack classical membrane targeting signals and the conserved glutamine residue that coordinates GTP hydrolysis in other proteins from the Ras superfamily."]
+  [source: PMID:14980719 "RJLs lack classical membrane targeting signals and the conserved glutamine residue that coordinates GTP hydrolysis in other proteins from the Ras superfamily."]
 - UniProt reference [5] is annotated "IDENTIFICATION, AND POSSIBLE LACK OF GTPASE ACTIVITY." So GTP binding is supported but catalytic GTPase activity is doubtful — the IBA/IEA "GTPase activity" annotations are likely over-annotations; "GTP binding" is on firmer ground.
 
 ## J domain / Hsc70
 - The C-terminal J domain is predicted to recruit Hsc70/HSP70.
-  [PMID:14980719 "chordate orthologues are chimeras fused to 'J' domains in their C-terminal, suggesting that these proteins recruit Hsc70 to specific sites in the cell."]
+  [source: PMID:14980719 "chordate orthologues are chimeras fused to 'J' domains in their C-terminal, suggesting that these proteins recruit Hsc70 to specific sites in the cell."]
 - Original cloning ref (Chen et al. 2002, submitted) titled "a unique Rab GTPase containing a J domain that interacts with Hsc70." However, no detailed experimental characterization of canonical HSP70 co-chaperone (ATPase-stimulating) activity for human DNAJC27 is established.
 
 ## Localization

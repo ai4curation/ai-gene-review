@@ -27,15 +27,11 @@ and cached with `just fetch-pmid`.
 
 ### What is experimentally established for human FIBCD1
 
-- Type II TM, homotetramer, chitin/acetyl binding, endocytosis [PMID:19710473 "Screening for ligands revealed
-  that the FIBCD1 is a high-affinity receptor for chitin and chitin fragments."].
-- S1 site mutagenesis [PMID:19892701 "mutations of central residues (A432V and H415G) in the hydrophobic funnel
-  (S1) abolish the binding of FIBCD1 to acetylated bovine serum albumin and chitin"].
+- Type II TM, homotetramer, chitin/acetyl binding, endocytosis [source: PMID:19710473 "Screening for ligands revealed that the FIBCD1 is a high-affinity receptor for chitin and chitin fragments."].
+- S1 site mutagenesis [source: PMID:19892701 "mutations of central residues (A432V and H415G) in the hydrophobic funnel (S1) abolish the binding of FIBCD1 to acetylated bovine serum albumin and chitin"].
 - Structures: ManNAc in S1, sulfate sites [PMID:24293368]; preference for long chitooligosaccharides, K381L
   [PMID:38072065].
-- CS-4S binding and endocytosis to lysosomes by human FIBCD1 in HEK293T [PMID:35916241 "cells expressing hFIBCD1
-  showed increased FITC+ cells relative to unstained controls"; uptake "abrogated by compounds that inhibit
-  endocytosis, Dynole and PitStop"].
+- CS-4S binding and endocytosis to lysosomes by human FIBCD1 in HEK293T [source: PMID:35916241 "cells expressing hFIBCD1 showed increased FITC+ cells relative to unstained controls"] [source: PMID:35916241 "abrogated by compounds that inhibit endocytosis, Dynole and PitStop"] (uptake).
 - Surface expression on lung epithelium; immunomodulation (IL-8, mucin suppression) [PMID:30279687]. Mouse
   transgenic: control of gut fungi and colitis [PMID:31601676]. These are phenotype-level and mechanism is unknown,
   so no process terms were proposed.

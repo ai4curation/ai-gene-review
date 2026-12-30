@@ -21,15 +21,12 @@ and the UniProt record.
 - The transcription-repression and TGF-beta terms were propagated from vertebrate-level nodes (PTN001265854 and
   PTN001265856) seeded by MGI Flcn.
 - On QuickGO, mouse Flcn (Q8QZS3) carries GO:0005096 by IBA with `contributes_to`, seeded from LST7. Human IDA rows use
-  enables, which is appropriate because FLCN carries the catalytic Arg164 [PMID:31672913 "First, we identified Arg164
-  of FLCN as a catalytically required arginine residue for GAP activity."].
+  enables, which is appropriate because FLCN carries the catalytic Arg164 [source: PMID:31672913 "First, we identified Arg164 of FLCN as a catalytically required arginine residue for GAP activity."].
 
 ### Experimentally established in human (direct)
-- RagC/D GAP activity of FLCN-FNIP [PMID:24095279 "we identified the FLCN-FNIP complex as a potent GTPase activating
-  protein (GAP) for RagC/D"]. This is supported by the R164A catalytic mutant (PMID:31672913, PMID:31704029) and by
+- RagC/D GAP activity of FLCN-FNIP [source: PMID:24095279 "we identified the FLCN-FNIP complex as a potent GTPase activating protein (GAP) for RagC/D"]. This is supported by the R164A catalytic mutant (PMID:31672913, PMID:31704029) and by
   the GAP-competent structure (PMID:36103527).
-- Substrate-specific TORC1 control of TFEB/TFE3, but not S6K/4E-BP1 [PMID:32612235 "Importantly, expression of
-  active RagCS75L or RagDS77L mutants in FLCN KO cells rescued TFEB phosphorylation"].
+- Substrate-specific TORC1 control of TFEB/TFE3, but not S6K/4E-BP1 [source: PMID:32612235 "Importantly, expression of active RagCS75L or RagDS77L mutants in FLCN KO cells rescued TFEB phosphorylation"].
 - Lysosomal membrane localization in amino acid starvation and cytosol on refeeding (PMID:24081491, PMID:24095279,
   PMID:29848618, PMID:31672913).
 - Secondary functions: perinuclear lysosome clustering via RILP-Rab34 (PMID:27113757); LDHA inhibition
@@ -45,8 +42,7 @@ The adipose browning and thermogenesis terms are kept as non-core. They have a m
 (PMID:27913603: FLCN-mTOR-TFE3-PGC-1beta), but the evidence is from mouse only.
 
 The "negative regulation of TOR signaling" rows are marked as over-annotation. mTORC1 hyperactivation in FLCN-null
-kidney depends on TFEB [PMID:32612235 "TFEB is constitutively nuclear and active in Flcn-KO kidneys and its depletion
-rescues mTORC1 hyperactivation."].
+kidney depends on TFEB [source: PMID:32612235 "TFEB is constitutively nuclear and active in Flcn-KO kidneys and its depletion rescues mTORC1 hyperactivation."].
 
 The "regulation of Ras protein signal transduction" rows are MODIFY to GO:1904263. GO:0007265 is defined for the Ras
 subfamily, and the Rags are not in it.

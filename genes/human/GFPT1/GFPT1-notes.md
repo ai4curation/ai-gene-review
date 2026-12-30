@@ -7,17 +7,17 @@ HGNC:4241. 699 aa. EC 2.6.1.16. Reviewed from local files only (no deep-research
 
 - UniProt RecName "Glutamine--fructose-6-phosphate aminotransferase [isomerizing] 1";
   EC=2.6.1.16 with experimental evidence from PubMed:32019926 and PubMed:35229715
-  [file:human/GFPT1/GFPT1-uniprot.txt "EC=2.6.1.16 {ECO:0000269|PubMed:32019926, ECO:0000269|PubMed:35229715}"].
+  [source: file:human/GFPT1/GFPT1-uniprot.txt "EC=2.6.1.16 {ECO:0000269|PubMed:32019926, ECO:0000269|PubMed:35229715}"].
 - CATALYTIC ACTIVITY (UniProt, Rhea RHEA:13237):
   D-fructose 6-phosphate + L-glutamine = D-glucosamine 6-phosphate + L-glutamate
-  [file:human/GFPT1/GFPT1-uniprot.txt "Reaction=D-fructose 6-phosphate + L-glutamine = D-glucosamine 6-"].
+  [source: file:human/GFPT1/GFPT1-uniprot.txt "Reaction=D-fructose 6-phosphate + L-glutamine = D-glucosamine 6-"].
 - Rate-limiting enzyme of the hexosamine biosynthetic pathway (HBP); controls flux of
   glucose into the HBP; feedback-inhibited by UDP-GlcNAc
-  [file:human/GFPT1/GFPT1-uniprot.txt "Rate-limiting enzyme of the hexosamine biosynthetic pathway"].
+  [source: file:human/GFPT1/GFPT1-uniprot.txt "Rate-limiting enzyme of the hexosamine biosynthetic pathway"].
 - Two-domain architecture: N-terminal glutamine amidotransferase type-2 domain (aa 2-305,
   hydrolyses L-Gln -> L-Glu + NH3) + C-terminal isomerase region (aa 313-680, two SIS
   subdomains) that isomerises Frc6P to Glc6P and aminates it to GlcN6P
-  [file:human/GFPT1/GFPT1-uniprot.txt "Glutamine amidotransferase type-2"; "SIS 1"; "Isomerase"].
+  [source: file:human/GFPT1/GFPT1-uniprot.txt "Glutamine amidotransferase type-2"] [source: file:human/GFPT1/GFPT1-uniprot.txt "SIS 1"] [source: file:human/GFPT1/GFPT1-uniprot.txt "Isomerase"].
 - PMID:32019926 (Ruegenberg 2020, full text): "In the first step of the HP, GFAT synthesizes
   d-glucosamine-6-phosphate (GlcN6P) from l-glutamine (l-Gln) and Frc6P, releasing l-glutamate
   (l-Glu)"; "the rate-limiting enzyme of the HP"; "UDP-GlcNAc directly interacts with GFAT-1,
@@ -55,7 +55,7 @@ HGNC:4241. 699 aa. EC 2.6.1.16. Reviewed from local files only (no deep-research
 
 - GFPT1 loss-of-function variants cause congenital myasthenic syndrome type 12 (CMS12;
   limb-girdle CMS with tubular aggregates), MIM:610542 (PubMed:21310273, Senderek 2011)
-  [file:human/GFPT1/GFPT1-uniprot.txt "Myasthenic syndrome, congenital, 12 (CMS12)"].
+  [source: file:human/GFPT1/GFPT1-uniprot.txt "Myasthenic syndrome, congenital, 12 (CMS12)"].
 - Reactome R-HSA-4085023 "Defective GFPT1 causes CMSTA1".
 
 ## Annotation review decisions (summary)
@@ -80,7 +80,7 @@ HGNC:4241. 699 aa. EC 2.6.1.16. Reviewed from local files only (no deep-research
   over-general parent terms subsumed by the specific MF/BP; KEEP_AS_NON_CORE.
 - GO:0032922 circadian regulation of gene expression (IEA Ensembl + ISS, both from mouse
   P47856 "By similarity"): HBP/UDP-GlcNAc modulates peripheral clock oscillation
-  [file:human/GFPT1/GFPT1-uniprot.txt "modulates peripheral clock oscillation (By similarity)"],
+  [source: file:human/GFPT1/GFPT1-uniprot.txt "modulates peripheral clock oscillation (By similarity)"],
   but this is an indirect downstream/By-similarity role, not a core function of the enzyme;
   KEEP_AS_NON_CORE.
 - GO:0070062 extracellular exosome (HDA): KEEP_AS_NON_CORE.

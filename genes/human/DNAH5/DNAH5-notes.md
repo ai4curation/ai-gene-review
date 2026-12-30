@@ -7,18 +7,11 @@ The review is based on the cached publications and UniProt record.
 
 ## Biology summary (with provenance)
 - Gamma heavy chain of the outer dynein arm (ODA); orthologue of Chlamydomonas
-  gamma-dynein [PMID:11788826 "which encodes a protein highly similar to the
-  Chlamydomonas gamma-dynein heavy chain"].
-- Present along the whole respiratory axoneme in two ODA types [PMID:18950741
-  "Respiratory cilia contain at least two distinct ODA types: type 1, DNAH9
-  negative and DNAH5 positive (proximal ciliary axoneme); and type 2, DNAH9 and
-  DNAH5 positive (distal ciliary axoneme)."].
-- Required for ODA assembly [PMID:18950741 "DNAH5 is also essential for the
-  axonemal assembly of the ODA protein DNAI2 within ODA types 1 and 2."].
-- Loss causes immotile cilia [PMID:15750039 "Cilia with complete axonemal DNAH5
-  deficiency were immotile"].
-- Not in human sperm axoneme [PMID:31178125 "DNAH17 and DNAH8, but not DNAH5,
-  DNAH9, or DNAH11, colocalize with α-tubulin along the sperm axoneme"]; a DNAH5
+  gamma-dynein [source: PMID:11788826 "which encodes a protein highly similar to the Chlamydomonas gamma-dynein heavy chain"].
+- Present along the whole respiratory axoneme in two ODA types [source: PMID:18950741 "Respiratory cilia contain at least two distinct ODA types: type 1, DNAH9 negative and DNAH5 positive (proximal ciliary axoneme); and type 2, DNAH9 and DNAH5 positive (distal ciliary axoneme)."].
+- Required for ODA assembly [source: PMID:18950741 "DNAH5 is also essential for the axonemal assembly of the ODA protein DNAI2 within ODA types 1 and 2."].
+- Loss causes immotile cilia [source: PMID:15750039 "Cilia with complete axonemal DNAH5 deficiency were immotile"].
+- Not in human sperm axoneme [source: PMID:31178125 "DNAH17 and DNAH8, but not DNAH5, DNAH9, or DNAH11, colocalize with α-tubulin along the sperm axoneme"]; a DNAH5
   patient had normal sperm ODA heavy chains [PMID:15750039].
 - Cytoplasmic preassembly with ZMYND10/FKBP8 chaperone relay [PMID:29916806].
 - Mouse Dnah5 mutant: PCD, situs inversus, hydrocephalus [PMID:11912187];

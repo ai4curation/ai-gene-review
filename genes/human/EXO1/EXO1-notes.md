@@ -16,20 +16,20 @@ Sources checked:
 ## Findings
 
 - Biochemistry: 5'->3' exonuclease on ds and ssDNA plus 5'-flap endonuclease, Mg2+
-  dependent [PMID:10608837 "exhibits both a robust 5' to 3' exonuclease activity on single- and double-stranded DNA substrates as well as a flap structure-specific endonuclease activity"].
-  Preferred substrates are blunt / 5'-recessed duplexes [PMID:10608837 "2.5-7-fold higher on blunt end and 5'-recessed double-stranded DNA substrates"].
-  Catalytic residues D78, D173, D225 [PMID:11842105 "amino acids D78, D173 and D225 are critical for Exo1 nuclease function"].
-  RNase H activity reported [PMID:10364235 "also shows an RNase H activity"].
+  dependent [source: PMID:10608837 "exhibits both a robust 5' to 3' exonuclease activity on single- and double-stranded DNA substrates as well as a flap structure-specific endonuclease activity"].
+  Preferred substrates are blunt / 5'-recessed duplexes [source: PMID:10608837 "2.5-7-fold higher on blunt end and 5'-recessed double-stranded DNA substrates"].
+  Catalytic residues D78, D173, D225 [source: PMID:11842105 "amino acids D78, D173 and D225 are critical for Exo1 nuclease function"].
+  RNase H activity reported [source: PMID:10364235 "also shows an RNase H activity"].
 - Mismatch repair: required for 5'- and 3'-directed excision [PMID:11809771], MutSalpha
-  activates and confers processivity [PMID:14636568 "MutSalpha confers high processivity on EXOI"];
+  activates and confers processivity [source: PMID:14636568 "MutSalpha confers high processivity on EXOI"];
   reconstituted with MutSalpha, RPA (5') or also MutLalpha, PCNA, RFC (3') [PMID:15225546].
 - Interactions: MSH2 [PMID:9788596], MLH1, MSH3 [PMID:11427529], PCNA [PMID:15225546], RECQ1 [PMID:15886194], CtIP [PMID:21052091], ZGRF1 [PMID:34552057].
 - HR end resection: EXO1-BLM-RPA-MRN is one of two long-range resection machineries
-  [PMID:21325134 "EXO1 resects the DNA and is stimulated by BLM, MRN, and RPA"]; CtIP/MRN
+  [source: PMID:21325134 "EXO1 resects the DNA and is stimulated by BLM, MRN, and RPA"]; CtIP/MRN
   recruit EXO1 to DSBs [PMID:21052091]; ATM phosphorylation of EXO1 (via MRE11 phospho) limits the
   extent of resection after IR [PMID:26240375].
 - Telomeres: dephospho-NBS1 recruits EXO1 to POT1-TPP1-deficient telomeres; fusions need
-  EXO1 [PMID:28216226 "formation of end-to-end chromosomal fusions requires EXO1 and ATR, but not CTIP"].
+  EXO1 [source: PMID:28216226 "formation of end-to-end chromosomal fusions requires EXO1 and ATR, but not CTIP"].
 - T-circle TAS (PMID:27918544): the paper attributes T-circles to Nbs1 and XRCC3; EXO1
   depletion had no effect on C-circles; "Exo1" used as a 3'-5' reagent is E. coli ExoI.
   No support for EXO1 in t-circle formation.
