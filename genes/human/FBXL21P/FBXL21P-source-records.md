@@ -2,6 +2,8 @@
 
 [GenBank AF129533.1](https://www.ncbi.nlm.nih.gov/nuccore/AF129533.1) and [RefSeq NR_152421.1](https://www.ncbi.nlm.nih.gov/nuccore/NR_152421.1). Coordinates are one-based. Local pairwise nucleotide alignment used Biopython PairwiseAligner, match 2, mismatch −3, gap open −8, extension −1. The aligned blocks are AF129533.1 3–681 and 682–1323 versus NR_152421.1 386–1064 and 1432–2073. The GenBank CDS is open at its 3′ end.
 
+The [reproducible alignment](FBXL21P-bioinformatics/RESULTS.md) includes both versioned inputs and the mapping script.
+
 AF129533.1 (CDS 22..>1323, AAF04467.1) has TAT at nucleotides 187–189, encoding Tyr56. In NR_152421.1 the aligned nucleotides 570–572 are TAA. The reference transcript stops within the predicted F-box (residues 39–85 of Q9UKT6), before the leucine-rich repeats.
 
 [Complex Portal CPX-2748](https://www.ebi.ac.uk/complexportal/complex/CPX-2748)
