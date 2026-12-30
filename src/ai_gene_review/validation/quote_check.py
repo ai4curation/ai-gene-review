@@ -412,9 +412,14 @@ def _is_our_own(path: Path) -> bool:
     (True, False)
     >>> _is_our_own(Path("X-deep-research-manual.md"))
     True
+
+    Older reports leave out ``deep``:
+
+    >>> _is_our_own(Path("X-falcon-research.md")), _is_our_own(Path("X-falcon-citations.md"))
+    (False, False)
     """
-    return "-deep-research" not in path.name or path.name.endswith(
-        "-deep-research-manual.md"
+    return path.name.endswith("-deep-research-manual.md") or not re.search(
+        r"-deep-research|-falcon-(research|citations)\.md$", path.name
     )
 
 

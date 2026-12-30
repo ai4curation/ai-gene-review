@@ -29,7 +29,8 @@ _IN_BRACKET = r'(?:[^\]\["“\n]|\n(?!\s*\n))*?'
 _OLD_FORM = re.compile(
     r"\[(?!source:)"
     + _IN_BRACKET
-    + r"(?<![\w/])((?:PMID|DOI|PMC|Reactome|file|url):[^\s,;\"“\]]+)"
+    + r"(?<![\w/])((?:PMID|DOI|PMC|Reactome|file|url):[^\s,;\"“\]]+"
+    + r"|UniProt(?:KB)?\b(?![^\]\[\"“]*(?:PMID|DOI|PMC|Reactome|file|url):))"
     + _IN_BRACKET
     + r'\s["“]',
     re.IGNORECASE,
@@ -91,6 +92,8 @@ def malformed_markers(text: str) -> List[str]:
     ['line 2: write [source: PMID:1 "..."], not [PMID:1 "..."]']
     >>> malformed_markers('[UniProt FUNCTION; PMID:1,\\n  "words"]')
     ['line 1: write [source: PMID:1 "..."], not [PMID:1 "..."]']
+    >>> malformed_markers('[UniProt FUNCTION: "words"]')
+    ['line 1: cite the cached record: [source: file:<ORG>/<GENE>/<GENE>-uniprot.txt "exact words"]']
     """
     body = _without_code(text)
     good = {m.start() for m in MARKER.finditer(body)}
@@ -112,9 +115,13 @@ def malformed_markers(text: str) -> List[str]:
         problems.append((m.start(), problem))
     for m in _OLD_FORM.finditer(body):
         source = m.group(1)
-        problems.append(
-            (m.start(), f'write [source: {source} "..."], not [{source} "..."]')
-        )
+        problem = f'write [source: {source} "..."], not [{source} "..."]'
+        if source.lower().startswith("uniprot"):
+            problem = (
+                "cite the cached record: "
+                '[source: file:<ORG>/<GENE>/<GENE>-uniprot.txt "exact words"]'
+            )
+        problems.append((m.start(), problem))
     return [
         f"line {body.count(chr(10), 0, at) + 1}: {problem}"
         for at, problem in sorted(problems)
