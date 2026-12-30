@@ -514,6 +514,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#two-ways-to-name-the-protein" class="md-nav__link">
+    <span class="md-ellipsis">
+      Two ways to name the protein
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-a-report-contains" class="md-nav__link">
     <span class="md-ellipsis">
       What a report contains
@@ -910,6 +919,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#two-ways-to-name-the-protein" class="md-nav__link">
+    <span class="md-ellipsis">
+      Two ways to name the protein
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-a-report-contains" class="md-nav__link">
     <span class="md-ellipsis">
       What a report contains
@@ -994,8 +1012,28 @@ just afdb-report human PTEN --output /tmp/PTEN-afdb.yaml
 cache, so a report is reproducible offline once the model is downloaded. Models
 are large and immutable per AFDB version, so the cache lives in the git-ignored
 <code>.cache/alphafold/&lt;ACCESSION&gt;/</code> and is <strong>never</strong> committed beside the gene.</p>
-<p>The accession comes from the gene folder's cached UniProt record, so run
-<code>just fetch-gene &lt;organism&gt; &lt;gene&gt;</code> first.</p>
+<h2 id="two-ways-to-name-the-protein">Two ways to name the protein</h2>
+<p>Each command takes <strong>either</strong> a gene folder <strong>or</strong> a bare UniProt accession:</p>
+<pre><code class="language-bash">just afdb-fetch human PTEN   # gene folder: the accession comes from PTEN-uniprot.txt
+just afdb-fetch P9WIE5       # bare accession: no folder under genes/ needed
+</code></pre>
+<p>For the gene form the accession is read from the folder's cached UniProt record,
+so run <code>just fetch-gene &lt;organism&gt; &lt;gene&gt;</code> first. For the accession form there is
+no such record, so <code>afdb-fetch</code> caches the UniProt flat file next to the model
+(<code>.cache/alphafold/&lt;ACC&gt;/&lt;ACC&gt;-uniprot.txt</code>) and <code>afdb-report</code> reads it from there;
+<code>afdb-cache-status</code> reports both files, since the model alone is not enough to run
+a report. The two records are independent — the gene form reads the folder's
+copy, the accession form the cached one, and neither falls back to the other, so
+<code>just afdb-report P60484</code> reports no cached record even though <code>genes/human/PTEN/</code>
+holds one. They can drift, too: <code>just fetch-gene</code> refreshes the folder's copy and
+<code>--refresh</code> only the cached one. For a protein that has a folder, name it as a
+gene folder, so the report is read from the record the review was written against.</p>
+<p>The accession form exists for the proteins a <strong>rule</strong> review covers. An ARBA or
+UniRule condition set names UniProt accessions, and most of its members have no
+gene folder here — creating one per member to look at a structure would be
+backwards. Pass the canonical accession: AFDB keys on it, so <code>P60484-2</code> is
+rejected with the accession to use instead (which isoform the model was actually
+built on is a report caveat, not something the argument can state).</p>
 <h2 id="what-a-report-contains">What a report contains</h2>
 <ul>
 <li><code>mean_plddt</code> and <code>band_fractions</code> over AFDB's four bands (very high ≥ 90,
@@ -1029,6 +1067,14 @@ disordered C-terminal regulatory tail, against <code>very_high</code> coverage o
 comes out <code>well_ordered</code> at mean 95.2, and the catalytic Cys124 <code>ACT_SITE</code> sits in
 that confident core — which is the shape of result that makes the check worth
 running on a gene whose catalytic claim is contested.</p>
+<p><code>just afdb-report P9WIE5</code> is the accession form on a rule member: <em>M. tuberculosis</em>
+KatG, catalase-peroxidase, which has no folder under <code>genes/</code>. AFDB v6 models all
+740 residues at mean pLDDT 96.06, with one <code>very_low</code> span at 1-23 and <code>very_high</code>
+coverage of 24-740. All four curated catalytic features — the Arg104 transition-state
+stabiliser and His108 proton acceptor that <code>HAMAP-Rule:MF_01961</code> asserts, the His270
+axial heme ligand, and the Trp321 radical intermediate — come out <code>well_ordered</code>.
+Which is the limit restated: the model places the rule's features confidently, and
+says nothing about whether the rule should assert them.</p>
 <h2 id="using-it-in-a-gene-review">Using it in a gene review</h2>
 <p>Report the model under a gene's <code>-bioinformatics/</code> folder if you want to cite it
 (<code>file:&lt;species&gt;/&lt;GENE&gt;/&lt;GENE&gt;-bioinformatics/RESULTS.md</code>), summarising what the
