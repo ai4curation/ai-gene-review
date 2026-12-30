@@ -20,7 +20,7 @@ An independent structural study of IL-16 disputes an obligatory tetramer for che
 
 The original human LCF study reported CD4 dependence for migration in its lymphocyte system. [PMID:7910967] “Here we describe the molecular cloning of cDNA encoding human LCF.” [PMID:7910967] “There is an absolute requirement for both autoaggregation of LCF monomers and for membrane-expressed CD4 molecules for LCF-induced migration in lymphocytes.”
 
-The human monocyte study used IL-16 as a signaling control. [PMID:24942581] “Treatment with either sMHC-II, a cross-linking CD4 monoclonal antibody, or the CD4 ligand cytokine IL-16 ... resulted in prolonged Ca^{2+} flux (Fig. 4A).”
+The human monocyte study used IL-16 as a signaling control. [PMID:24942581] “Treatment with either sMHC-II, a cross-linking CD4 monoclonal antibody, or the CD4 ligand cytokine IL-16 (as a positive control that has been previously shown to induce calcium flux though CD4 ligation and monocyte migration [46, 47]) resulted in prolonged Ca^{2+} flux (Fig. 4A).”
 
 The exact mapping lines for the imported annotations follow. The ARBA output records provenance only.
 
