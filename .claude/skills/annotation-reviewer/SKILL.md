@@ -208,8 +208,8 @@ QUALIFIER column) — it plays no role in review reasoning, and any such value y
 encounter in a YAML row is likewise inert; never add, edit, or argue from it. In
 particular, ignore `acts_upstream_of_or_within` and the other `acts_upstream_of*`
 values: judge the term in its own right, and never give the qualifier as a reason to
-keep a row, make it non-core or demote it (CLAUDE.md, "Ignore the `acts_upstream_of*`
-qualifiers"). The two
+keep a row, make it non-core or demote it. Apply the participation test instead (CLAUDE.md,
+"Ignore the `acts_upstream_of*` qualifiers"). The two
 annotation flags that DO matter are applied consistently and surfaced in the YAML
 rows: `negated: true` (a NOT annotation asserts the absence of the function — never
 review it as if it claimed the function) and `qualifier: contributes_to` (a complex
