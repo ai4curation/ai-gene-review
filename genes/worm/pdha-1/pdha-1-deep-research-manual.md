@@ -8,8 +8,7 @@ UniProt record, cached publications in `publications/` and a PubMed search
 
 - PDHA-1 is the single C. elegans pyruvate dehydrogenase E1 alpha subunit (397 aa, nuclear gene
   T05H10.6, WBGene00011510). UniProt names it "Probable pyruvate dehydrogenase E1 component subunit
-  alpha, mitochondrial" (PE 3, inferred from homology) [file:worm/pdha-1/pdha-1-uniprot.txt
-  "Probable pyruvate dehydrogenase E1 component subunit alpha, mitochondrial"].
+  alpha, mitochondrial" (PE 3, inferred from homology) [source: file:worm/pdha-1/pdha-1-uniprot.txt "Probable pyruvate dehydrogenase E1 component subunit alpha, mitochondrial"].
 - Family: PANTHER PTHR11516 (SF60), NCBIfam TIGR03182 PDH_E1_alph_y, Pfam PF00676 E1_dh,
   ThDP-binding fold.
 - Signature scope: IPR001017 (DH_E1, Pfam PF00676) is the generic 2-oxoacid dehydrogenase E1 domain shared by PDH, BCKDH and acetoin dehydrogenase E1 alpha subunits, whereas IPR017597 / TIGR03182 is the PDH-specific E1 alpha subgroup; PDHA-1 matches both. It carries an N-terminal mitochondrial transit peptide (predicted) and the
@@ -25,8 +24,7 @@ The E1 component (alpha2beta2) performs ThDP-dependent decarboxylation of pyruva
 acetylation of the lipoyl arm of E2 (EC 1.2.4.1, RHEA:19189). The ThDP site lies at the alpha/beta
 interface (UniProt ligand note "ligand shared with beta subunit"), so the alpha subunit contributes
 to, but cannot by itself perform, the E1 reaction. The C. elegans E1 beta partner is C04C3.3
-(pdhb-1), E2 F23B12.5 and E3 LLC1.3 (dld-1) [PMID:21533078 "T05H10.6 (E1α), C04C3.3 (E1β),
-F23B12.5 (E2), or LLC1.3 (E3)"].
+(pdhb-1), E2 F23B12.5 and E3 LLC1.3 (dld-1) [source: PMID:21533078 "T05H10.6 (E1α), C04C3.3 (E1β), F23B12.5 (E2), or LLC1.3 (E3)"].
 
 ## C. elegans experimental literature
 

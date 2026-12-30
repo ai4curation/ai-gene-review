@@ -8,8 +8,7 @@ plus full text where `full_text_available: true`) and the UniProt record
 ## Identity and family
 
 - Moe encodes the single ERM (ezrin/radixin/moesin) protein of *Drosophila melanogaster*
-  (578 aa canonical isoform J; several splice isoforms). [PMID:12511959 "the sole Drosophila
-  ERM protein Moesin"]
+  (578 aa canonical isoform J; several splice isoforms). [source: PMID:12511959 "the sole Drosophila ERM protein Moesin"]
 - Domain architecture: N-terminal FERM domain (1-296), alpha-helical linker, and C-terminal
   ERM_C (C-ERMAD) actin-binding domain; the conserved activating phospho-site is Thr559.
   [UniProt FT DOMAIN 1..296 FERM; Pfam PF00769 ERM_C; CC PTM "Phosphorylated on Thr-559"]
@@ -26,8 +25,7 @@ plus full text where `full_text_available: true`) and the UniProt record
 - **PI(4,5)P2 binding.** "PtdIns(4,5)P(2) binding is essential for moesin recruitment to
   the membrane and for its subsequent phosphorylation" [PMID:20519583].
 - **Activation by phosphorylation.** Slik phosphorylates/activates Moe at mitosis
-  [PMID:18283112 "Mitosis onset is characterized by a burst of moesin activation mediated by
-  a Slik kinase-dependent phosphorylation"]; Rho-kinase can phosphorylate T559 in vitro
+  [source: PMID:18283112 "Mitosis onset is characterized by a burst of moesin activation mediated by a Slik kinase-dependent phosphorylation"]; Rho-kinase can phosphorylate T559 in vitro
   [PMID:16887114]; PP1beta/Flapwing dephosphorylates Moe [PMID:22133918]. Slik and the FGFR
   Breathless activate Moe at the luminal membrane of tracheal terminal cells [PMID:25061859].
 - **Microtubule binding.** "Moesin directly binds to microtubules in vitro and stabilizes
@@ -41,14 +39,11 @@ plus full text where `full_text_available: true`) and the UniProt record
 ## Cellular roles
 
 - Cortical actin organization and epithelial apical-basal polarity; Moe acts by
-  antagonizing Rho1 rather than purely structurally [PMID:12511959 "Moesin facilitates
-  epithelial morphology not by providing an essential structural function, but rather by
-  antagonizing activity of the small GTPase Rho"].
+  antagonizing Rho1 rather than purely structurally [source: PMID:12511959 "Moesin facilitates epithelial morphology not by providing an essential structural function, but rather by antagonizing activity of the small GTPase Rho"].
 - Mitotic cortex: Moe is required for cortical rigidity, rounding and spindle morphogenesis
   [PMID:18207738; PMID:18283112].
 - Photoreceptors: structural role in rhabdomere (apical microvillar membrane) morphogenesis
-  [PMID:14724125 "Our results show an essential structural role for Moesin in photoreceptor
-  morphology"]; light-regulated association with TRP/TRPL needed for photoreceptor
+  [source: PMID:14724125 "Our results show an essential structural role for Moesin in photoreceptor morphology"]; light-regulated association with TRP/TRPL needed for photoreceptor
   maintenance [PMID:16216927].
 - Oocyte: anchoring microfilaments to the oocyte cortex, needed for oskar/germ plasm
   anchoring and A/P polarity [PMID:12360288; PMID:12498700].

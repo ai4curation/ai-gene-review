@@ -45,12 +45,9 @@ It was written by hand and is not output from a deep-research provider.
 - In rat brain endothelial RBE4 cells, "ICAM-1 cross-linking induced the formation of
   numerous actin stress fibers across RBE4 cells" [PMID:17662049]; the pathway runs through
   Src-mediated cortactin phosphorylation and RhoA, requires SHP-2, and is counteracted by
-  PECAM-1 engagement [PMID:17662049 "SHP-2 is positively involved in ICAM-1 signaling,
-  upstream of the tyrosine phosphorylation of cortactin by Src and of RhoA-mediated actin
-  cytoskeleton rearrangements"].
+  PECAM-1 engagement [source: PMID:17662049 "SHP-2 is positively involved in ICAM-1 signaling, upstream of the tyrosine phosphorylation of cortactin by Src and of RhoA-mediated actin cytoskeleton rearrangements"].
 - Note: SHP-2 co-immunoprecipitation with ICAM-1 was weak and ICAM-1 itself was not
-  tyrosine phosphorylated [PMID:17662049 "this result suggested a non-conventional or
-  indirect interaction between ICAM-1 and SHP-2"].
+  tyrosine phosphorylated [source: PMID:17662049 "this result suggested a non-conventional or indirect interaction between ICAM-1 and SHP-2"].
 
 ## Other contexts
 

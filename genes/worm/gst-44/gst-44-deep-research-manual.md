@@ -13,7 +13,7 @@ full texts of PMID:40186509 and PMID:23593298.
   (thioredoxin-like) domain 25-105 and GST C-terminal domain 110-247.
 - C. elegans has five GSTO genes: gsto-1, gsto-2, gsto-3, C02D5.4 and gst-44; GST-44 is closest to
   GSTO-1 and GSTO-2 and conserves the active-site cysteine of the G-site
-  [PMID:40186509 "The alignment and construction of a neighbor‐joining tree (Fig. 1B,C), based on the protein sequences of all GST from C. elegans, clearly demonstrate that GST‐44 belongs to the omega class."].
+  [source: PMID:40186509 "The alignment and construction of a neighbor‐joining tree (Fig. 1B,C), based on the protein sequences of all GST from C. elegans, clearly demonstrate that GST‐44 belongs to the omega class."].
 - My reading of the sequence: the catalytic-cysteine motif S-M-R-F-C-P is present with Cys35
   (equivalent to Cys32 of human GSTO1).
 

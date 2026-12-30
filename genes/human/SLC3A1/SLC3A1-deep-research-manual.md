@@ -15,7 +15,7 @@ single-pass type II membrane glycoprotein. Its short N-terminal region is
 cytoplasmic and its large C-terminal ectodomain is extracellular and
 glycosylated. The ectodomain resembles glycoside hydrolases structurally, but
 the purified human b0,+AT-rBAT complex has no detected alpha-glucosidase
-activity [PMID:32494597 "The results showed that the complex has no α-glucosidase activity"].
+activity [source: PMID:32494597 "The results showed that the complex has no α-glucosidase activity"].
 There is therefore no experimental basis for assigning carbohydrate metabolic
 process from the fold alone.
 
@@ -23,18 +23,18 @@ process from the fold alone.
 
 rBAT forms a disulfide-linked heterodimer with SLC7A9/b0,+AT. The native
 heterodimer occurs in human kidney brush-border membranes
-[PMID:12167606 "rBAT and b(0,+)AT were solely expressed as heterodimers of identical size"].
+[source: PMID:12167606 "rBAT and b(0,+)AT were solely expressed as heterodimers of identical size"].
 Older expression-cloning and disease studies described amino-acid transport
 "induced by rBAT" because expressing rBAT recruits an endogenous or coexpressed
 light chain. The M467T disease variant nearly abolishes this induced activity
-[PMID:8054986 "M467T nearly abolished the amino acid transport activity induced by rBAT in Xenopus oocytes"],
+[source: PMID:8054986 "M467T nearly abolished the amino acid transport activity induced by rBAT in Xenopus oocytes"],
 which establishes biological necessity but not a pore-forming catalytic role.
 
 Later work establishes the mechanistic boundary. SLC7A9 is the permease-like
-catalytic subunit [PMID:10588648 "b(0,+)AT as the catalytic subunit that associates by a disulfide bond with rBAT"].
+catalytic subunit [source: PMID:10588648 "b(0,+)AT as the catalytic subunit that associates by a disulfide bond with rBAT"].
 The structural literature states that the light chain is the transport subunit,
 whereas the heavy chain promotes plasma-membrane trafficking and complex
-maturation [PMID:32817565 "The light chain constitutes the transport subunit whereas the heavy chain mediates trafficking to the plasma membrane"].
+maturation [source: PMID:32817565 "The light chain constitutes the transport subunit whereas the heavy chain mediates trafficking to the plasma membrane"].
 SLC3A1 is therefore a transporter-activating heavy chain and an essential complex component, not the amino-acid permeation pathway itself.
 
 This distinction supports four linked curation choices:
@@ -49,7 +49,7 @@ This distinction supports four linked curation choices:
 The rBAT-SLC7A9 heterodimer is the minimal functional transport unit. rBAT also
 supplies the interface that joins two heterodimers into a heterotetramer. Native
 and engineered complex analysis found that the heavy chain dictates
-oligomerization [PMID:16825196 "The heavy subunit rBAT dictates oligomerization of the heteromeric amino acid transporters"],
+oligomerization "The heavy subunit rBAT dictates oligomerization of the heteromeric amino acid transporters" (PMID:16825196),
 while structural work independently reports that "rBAT mediates the dimerization
 of HATs" [PMID:32494597]. The specific complex classification is
 `GO:1990184 amino acid transport complex`, which is more informative than the
@@ -60,7 +60,7 @@ seeded generic transmembrane-transporter-complex term.
 At the apical brush border, the SLC7A9-SLC3A1 complex exchanges extracellular
 cystine and cationic amino acids for intracellular neutral amino acids. Human
 kidney biochemistry links its proximal-tubule expression gradient to virtually
-all apical cystine reabsorption [PMID:12167606 "responsible for virtually all apical cystine reabsorption"].
+all apical cystine reabsorption [source: PMID:12167606 "responsible for virtually all apical cystine reabsorption"].
 This directly supports the new, more physiological annotation `GO:1990297 renal
 amino acid absorption`, while existing cystine and basic-amino-acid transport
 process terms remain valid.
@@ -79,7 +79,7 @@ the source record is preserved without claiming isoform-specific activity.
 The urinary-exosome HDA is left undecided because renal apical membrane proteins
 can enter urinary vesicles, but the cached abstract does not expose the
 gene-specific identification. The vacuolar-membrane IEA traces to rat forebrain
-immunogold localization [PMID:9987991 "immunogold labeling for NBAT was distributed along plasmalemmal and vacuolar membranes"].
+immunogold localization [source: PMID:9987991 "immunogold labeling for NBAT was distributed along plasmalemmal and vacuolar membranes"].
 That source-side experiment is not contradicted, but it is outside the
 well-established human epithelial core.
 

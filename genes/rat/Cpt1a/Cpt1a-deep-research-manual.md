@@ -18,9 +18,7 @@ PMID:21990363, PMID:31639005 and PMID:31748600.
   palmitoyltransferase 1 (CPT1) catalyzes the transfer of an acyl group from acyl-CoA to
   carnitine to form acylcarnitine"].
 - Catalytic residues His473 and Asp477 were assigned from a structural model based on
-  carnitine acetyltransferase and confirmed by mutagenesis [PMID:14711372 "We conclude
-  that the catalytic residues are His473 and Asp477, while Ser687 probably stabilizes the
-  transition state."]. Glu-590 and Glu-603 are also needed for activity [PMID:12826662;
+  carnitine acetyltransferase and confirmed by mutagenesis [source: PMID:14711372 "We conclude that the catalytic residues are His473 and Asp477, while Ser687 probably stabilizes the transition state."]. Glu-590 and Glu-603 are also needed for activity [PMID:12826662;
   PMID:12540837].
 - Kinetics of expressed rat CPT1A: KM 46.5 uM palmitoyl-CoA, 184 uM carnitine
   (UniProt, PubMed:16908527).
@@ -30,21 +28,18 @@ PMID:21990363, PMID:31639005 and PMID:31748600.
   [PMID:12499375], the N-terminal 18 residues interacting with the C-terminal domain
   [PMID:11790778], the intermembrane-space loop/TM2 boundary [PMID:16908527], and an
   N-terminal Nalpha/Nbeta structural switch responding to membrane curvature
-  [PMID:21990363 "Structure-based site-directed mutageneses of native CPT1A suggest Nα to
-  be inhibitory and Nβ to be noninhibitory"]. CK2 phosphorylation of Ser741/Ser747
+  [source: PMID:21990363 "Structure-based site-directed mutageneses of native CPT1A suggest Nα to be inhibitory and Nβ to be noninhibitory"]. CK2 phosphorylation of Ser741/Ser747
   increases activity and changes malonyl-CoA inhibition [PMID:15247243].
 - Malonyl-CoA-insensitive M593S CPT1A sustains beta-oxidation of de novo fatty acids in
   hepatocytes under high glucose/insulin [PMID:19302064].
 
 ## Location and topology
 - Polytopic integral protein of the mitochondrial outer membrane, two TM segments, both
-  termini cytosolic, loop in the intermembrane space [PMID:9169604 "CPT I adopts a bitopic
-  topology within the mitochondrial outer membrane"; PMID:16908527]. Import uses a
+  termini cytosolic, loop in the intermembrane space [source: PMID:9169604 "CPT I adopts a bitopic topology within the mitochondrial outer membrane"] (PMID:16908527). Import uses a
   noncleavable signal (residues 123-147) downstream of TM2 [PMID:11087756].
 - Not targeted to the ER; microsomal CPT activity is mitochondrial contamination
-  [PMID:12401113 "It is concluded that L-CPT1 is not targeted to the ER membrane"].
-- Exists as hexamer/trimer via TM2 GXXXG motifs [PMID:19136561 "The data indicate that in
-  liver mitochondria in vivo CPT1A exists as a hexamer"]. Found in an outer-membrane
+  [source: PMID:12401113 "It is concluded that L-CPT1 is not targeted to the ER membrane"].
+- Exists as hexamer/trimer via TM2 GXXXG motifs [source: PMID:19136561 "The data indicate that in liver mitochondria in vivo CPT1A exists as a hexamer"]. Found in an outer-membrane
   complex with ACSL1 and VDAC [PMID:21622568].
 
 ## Physiology (rat perturbation studies)

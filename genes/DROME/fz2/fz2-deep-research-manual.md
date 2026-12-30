@@ -16,14 +16,11 @@ inline provenance.
 ## Wingless receptor (core function)
 
 - Dfz2 was the first Frizzled shown to act as a Wnt receptor: S2 cells transfected with Dfz2 respond to
-  Wg by elevating Armadillo, and Wg binds to cells expressing Dfz2 [PMID:8717036 "Moreover, Wingless
-  binds to Drosophila or human cells expressing Dfz2."].
+  Wg by elevating Armadillo, and Wg binds to cells expressing Dfz2 [source: PMID:8717036 "Moreover, Wingless binds to Drosophila or human cells expressing Dfz2."].
 - In vivo, fz and fz2 are redundant Wg receptors; double mutants phenocopy wg in epidermis, CNS, heart
-  and midgut [PMID:10457026 "Frizzled and Dfrizzled2 function as redundant Wingless receptors in multiple
-  embryonic tissues"]; Wg transduction is abolished in fz fz2 double mutant cells in embryo and wing disc
+  and midgut [source: PMID:10457026 "Frizzled and Dfrizzled2 function as redundant Wingless receptors in multiple embryonic tissues"]; Wg transduction is abolished in fz fz2 double mutant cells in embryo and wing disc
   [PMID:10556068].
-- Fz2 cooperates with the LRP5/6 co-receptor Arrow; both are required in S2 cells [PMID:12729465 "Wg signal
-  transduction in S2 cells depends on the function of both LRPs and DFz2"]; forced proximity of Arrow to
+- Fz2 cooperates with the LRP5/6 co-receptor Arrow; both are required in S2 cells [source: PMID:12729465 "Wg signal transduction in S2 cells depends on the function of both LRPs and DFz2"]; forced proximity of Arrow to
   Fz2 activates signalling [PMID:12636921]; Wnt bridges Frizzled and LRP into hetero-oligomers that
   recruit Dishevelled via the Frizzled tail [PMID:15459103].
 - Binding profiles: most Drosophila Wnts bind multiple Frizzleds [PMID:12205098]; Wg acylation at S239

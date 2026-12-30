@@ -8,7 +8,7 @@ assertion carries its source.
 
 - Rat Kcnj10 (RGD:61822, GeneID 29718) encodes Kir4.1 (also KAB-2, BIRK1, BIR10), a 379-aa
   member of the inward rectifier K+ channel family (TC 1.A.2.1), KCNJ10 subfamily
-  [file:rat/Kcnj10/Kcnj10-uniprot.txt "Belongs to the inward rectifier-type potassium channel"].
+  [source: file:rat/Kcnj10/Kcnj10-uniprot.txt "Belongs to the inward rectifier-type potassium channel"].
 - Topology: two transmembrane helices (M1 62-88, M2 141-166) flanking a pore-forming re-entrant
   loop with the K+ selectivity filter (128-133), with cytoplasmic N- and C-termini
   [file:rat/Kcnj10/Kcnj10-uniprot.txt, FT TRANSMEM/INTRAMEM/MOTIF; cryo-EM PDB:8I5M, PMID:38355723].
@@ -16,15 +16,11 @@ assertion carries its source.
 ## Channel activity (molecular function)
 
 - Cloned from rat brain; expression in Xenopus oocytes gives a classical inward rectifier K+
-  current [PMID:7608203 "Xenopus oocytes injected with cRNA derived from this clone expressed a
-  K+ current, which showed classical inward rectifier K+ channel characteristics"].
+  current [source: PMID:7608203 "Xenopus oocytes injected with cRNA derived from this clone expressed a K+ current, which showed classical inward rectifier K+ channel characteristics"].
 - Rat Kir4.1 forms functional homomeric channels and also heteromeric Kir4.1/Kir5.1 (Kcnj16)
   channels with distinct properties: homomers are weakly pH-sensitive with ~10 pS conductance,
-  heteromers strongly pH-sensitive with ~45 pS conductance [PMID:19665991 "homomeric Kir4.1
-  channels are only mildly sensitive to intracellular pH"; "Kir5.1 co-assembles with Kir4.1 to
-  form novel heteromeric Kir4.1/Kir5.1 channels which are thought to form the basolateral small
-  conductance K+ channel in the distal nephron"]. Kir5.1 alone does not form channels
-  [PMID:19665991 "The Kir5.1 subunit does not form functional channels by itself"].
+  heteromers strongly pH-sensitive with ~45 pS conductance [source: PMID:19665991 "homomeric Kir4.1 channels are only mildly sensitive to intracellular pH"] [source: PMID:19665991 "Kir5.1 co-assembles with Kir4.1 to form novel heteromeric Kir4.1/Kir5.1 channels which are thought to form the basolateral small conductance K+ channel in the distal nephron"]. Kir5.1 alone does not form channels
+  [source: PMID:19665991 "The Kir5.1 subunit does not form functional channels by itself"].
 - Gating: activated by PtdIns(4,5)P2 and inhibited by intracellular acidification; a TM1 lysine
   (K67) H-bond at the helix-bundle crossing controls PIP2/pH gating kinetics [PMID:18690035].
   The cryo-EM structure (rat, 2.85 A) shows PIP2 bound at R36, K168, K171 etc.
@@ -32,23 +28,18 @@ assertion carries its source.
   [UniProt SUBUNIT "Homotetramer (PubMed:38355723)"]; the antidepressant lead Lys05 blocks in the
   central cavity [PMID:38355723].
 - EAST/SeSAME disease mutations studied in rat Kir4.1 compromise channel function, several by
-  alkaline-shifting pH sensitivity [PMID:20807765 "All of the mutations compromised channel
-  function"].
+  alkaline-shifting pH sensitivity [source: PMID:20807765 "All of the mutations compromised channel function"].
 
 ## Physiological roles
 
 - Astrocytes: Kir4.1 is the dominant K+ conductance that sets the very negative resting potential
   of astrocytes and mediates K+ spatial buffering. RNAi in rat cortical astrocytes depolarised the
-  cells and impaired K+ flux and, secondarily, glutamate uptake [PMID:17091490 "Kir4.1 channels
-  are primarily responsible for significant hyperpolarization of cortical astrocytes and are
-  likely to play a major role in potassium buffering"; "highlights the role of membrane
-  hyperpolarization in this process"]. Mouse conditional knockout confirms depolarisation,
+  cells and impaired K+ flux and, secondarily, glutamate uptake [source: PMID:17091490 "Kir4.1 channels are primarily responsible for significant hyperpolarization of cortical astrocytes and are likely to play a major role in potassium buffering"] [source: PMID:17091490 "highlights the role of membrane hyperpolarization in this process"]. Mouse conditional knockout confirms depolarisation,
   impaired K+ and glutamate uptake, ataxia, seizures, early death and enhanced short-term
   synaptic potentiation [PMID:17942730]. Hippocampal astrocytes of Kir4.1-/- mice lack
   Ba2+-sensitive currents [PMID:19515915].
 - Localisation in glia: perivascular end-feet and fine processes of astrocytes in rat optic nerve,
-  and oligodendrocyte cell bodies [PMID:15198689 "Astrocyte expression of Kir4.1 is localized to
-  perivascular end-feet and fine processes"]; astrocyte membrane domains facing pia and blood
+  and oligodendrocyte cell bodies [source: PMID:15198689 "Astrocyte expression of Kir4.1 is localized to perivascular end-feet and fine processes"]; astrocyte membrane domains facing pia and blood
   vessels, or processes around synapses, as homomers or Kir4.1/5.1 heteromers [PMID:15310750].
 - Retina (Mueller glia): Kir4.1 is the principal Mueller cell K+ channel, concentrated in endfeet
   and perivascular processes; tethered with AQP4 to the dystrophin-glycoprotein complex
