@@ -347,10 +347,31 @@ product take part in this process?
 - Argue from the biology instead. "The knockout phenotype is an indirect consequence of X" is a
   reason; "the qualifier records an indirect role" is not.
 
+**The participation test.** Ask whether the gene product itself does part of the work of the
+process. Apply it to every process row, whatever its evidence code or current action:
+
+- **It performs a step, forms a structure a step needs, or supplies a cofactor or carrier that
+  the process recycles: keep the row** (`ACCEPT` if core, otherwise `KEEP_AS_NON_CORE`).
+  *E. coli* GalU makes the UDP-glucose that GalT uses and the Leloir pathway (`GO:0033499`)
+  regenerates each turn.
+- **It supplies a precursor or nutrient that the process uses up: `MARK_AS_OVER_ANNOTATED`.**
+  *Arabidopsis* GLCAK1 makes a sugar precursor and assembles no wall polymer, so `GO:0042546`
+  cell wall biogenesis overstates it.
+- **It only regulates the process: `MODIFY` to the "regulation of" term**, where GO has one.
+  *Arabidopsis* MAX2 limits auxin transport and moves no auxin, so `GO:0009926` auxin polar
+  transport becomes `GO:2000012`. A signal, receptor or transcription factor that is itself part
+  of a signalling, response or developmental process does part of its work, and its row is kept.
+
+A phenotype that is only a distant consequence of losing the gene, or that has no known
+mechanism, shows necessity and not participation: `MARK_AS_OVER_ANNOTATED`. "Do not add what
+curators deliberately declined to add", below, works through the scaffold, cofactor and
+substrate cases.
+
 `negated: true` and `qualifier: contributes_to` still change what a row claims and must be
 respected. A wrong qualifier can still be filed as a `WRONG_QUALIFIER` source defect; it just
-does not drive the action. This is a maintainer ruling (2026-12-28). Reviews merged before it are not
-retroactively defective; fix such reasoning when a review is revisited.
+does not drive the action. This is a maintainer ruling (2026-12-28; participation test added
+2026-12-30). Reviews merged before it are not retroactively defective; fix such reasoning when
+a review is revisited.
 
 ### ND annotations: reward adherence to the evidence-code guideline
 
