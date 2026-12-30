@@ -10,15 +10,14 @@ Full text read. hdac4 MO removes the anterior cranial crest subset that migrates
 medial to the eye, which gives palatal (ethmoid) defects. Premigratory sox10:EGFP
 distribution is normal at 12-14 hpf and acridine orange shows no increase in cell
 death. The authors leave open whether the cause is specification or migration
-("a critical role of hdac4 in a migratory or premigratory anterior population of CNC cells").
+([source: PMID:22676467 "a critical role of hdac4 in a migratory or premigratory anterior population of CNC cells"]).
 **Decision:** REPLACE with the default, GO:1905292 regulation of neural crest cell
 differentiation. No more precise term is supported. GO:0001755 neural crest cell
 migration (acts_upstream_of_or_within) is a defensible alternative. Uncertain.
 
 ## parp3 (zebrafish; Q7ZVB0): PMID:21264220, IMP, GO:0090299
-Full text read. The MO reduces sox9a ("the neural crest specifier sox9a is indeed reduced
-in parp3 morphants at 10, 16 and 24 hpf") and crestin in premigratory and migratory
-crest. dlx3b at the neural plate border is "not severely affected in morphants at 10 hpf".
+Full text read. The MO reduces sox9a ([source: PMID:21264220 "the neural crest specifier sox9a is indeed reduced in parp3 morphants at 10, 16 and 24 hpf"]) and crestin in premigratory and migratory
+crest. dlx3b at the neural plate border is [source: PMID:21264220 "not severely affected in morphants at 10 hpf"].
 The authors speculate about a role at the neural plate border, but the border-marker data
 do not support NTR neural plate border formation.
 **Decision:** REPLACE with GO:1905295 regulation of neural crest cell fate specification.
@@ -40,8 +39,7 @@ with Snail2 to drive delamination.
 term. Sox9 performs the step and does not regulate differentiation.
 
 ## rgs2 (zebrafish; A0A8M1N0Y4, Q6DG95): PMID:27979767, IMP, GO:0090301
-Abstract only (full_text_available: false). Rgs2 loss "induced the formation of neural
-crest progenitors" through derepressed Ppard, which activates sox10 transcription.
+Abstract only (full_text_available: false). Rgs2 loss [source: PMID:27979767 "induced the formation of neural crest progenitors"] through derepressed Ppard, which activates sox10 transcription.
 Rgs2 loss also increased non-ectomesenchymal proliferation and inhibited ectomesenchymal
 derivatives.
 **Decision:** REPLACE with GO:1905296 negative regulation of neural crest cell fate
@@ -67,8 +65,7 @@ maintenance of Cad6B protein levels.
 
 ## Fuz (mouse Q3UYI6, IMP PMID:23806618; rat Q3B756 ISS + ISO; human Q9BT04 ISS)
 Full text read. Fuz mutants have excess cranial crest with no increase in mitosis or
-apoptosis. The defect is non-cell-autonomous: the paper reports "Fuz requirements in the
-neural tissue prior to NC induction", where Gli3 processing restrains Fgf8. A
+apoptosis. The defect is non-cell-autonomous: the paper reports [source: PMID:23806618 "Fuz requirements in the neural tissue prior to NC induction"], where Gli3 processing restrains Fgf8. A
 Wnt1-cre conditional knockout does not reproduce it. No specifier-marker data are given.
 **Decision:** REPLACE with the default, GO:1905293 negative regulation of neural crest cell
 differentiation. The effect is indirect, through Fgf8. The ISS/ISO transfers to rat and

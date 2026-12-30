@@ -63,7 +63,7 @@ Source: [eef1da-bioinformatics/RESULTS.md](../../../../genes/DANRE/eef1da/eef1da
 
 - **Why 40.5% is misleading.** EEF1D makes short isoforms: the eEF1B subunit, 281 aa in human.
   It also makes a long isoform with an N-terminal extension, eEF1BdeltaL, 647 aa in human:
-  [PMID:36576126 "EEF1D is alternatively spliced giving rise to one long and three short isoforms."]
+  [source: PMID:36576126 "EEF1D is alternatively spliced giving rise to one long and three short isoforms."]
   Both reviewed zebrafish accessions are long-isoform RefSeq models of different lengths (463
   and 578 aa). The shortest isoforms of the two genes are 62.8% identical.
 - **The core is conserved.** Mapped onto human coordinates, the paralogs are identical at 71.9% of
@@ -71,14 +71,14 @@ Source: [eef1da-bioinformatics/RESULTS.md](../../../../genes/DANRE/eef1da/eef1da
   Against human, the GEF region is 78.0% identical for eef1da, 80.7% for eef1db and 83.5% for
   gar. Every isoform of both genes has the complete GEF region.
 - **Family function.** The GEF domain is the conserved part of the family:
-  [PMID:10375624 "EF-1beta and EF-1delta are homologous in their C-terminal domain."]
-  [PMID:8334168 "The human EF-1 delta sequence shows a strong conservation in its C-terminal domain."]
-  [PMID:36576126 "the eEF1B complex acts as a guanine exchange factor (GEF) of GTP for GDP indirectly catalyzing the release of eEF1A from the ribosome."]
+  [source: PMID:10375624 "EF-1beta and EF-1delta are homologous in their C-terminal domain."]
+  [source: PMID:8334168 "The human EF-1 delta sequence shows a strong conservation in its C-terminal domain."]
+  [source: PMID:36576126 "the eEF1B complex acts as a guanine exchange factor (GEF) of GTP for GDP indirectly catalyzing the release of eEF1A from the ribosome."]
 - **The long-isoform extension.** In mammals the long isoform works as a nuclear heat-shock
   cofactor:
-  [PMID:21597468 "The long isoform of eEF1Bδ (eEF1BδL) is localized in the nucleus and induces heat-shock element (HSE)-containing genes in cooperation with heat-shock transcription factor 1 (HSF1)."]
+  [source: PMID:21597468 "The long isoform of eEF1Bδ (eEF1BδL) is localized in the nucleus and induces heat-shock element (HSE)-containing genes in cooperation with heat-shock transcription factor 1 (HSF1)."]
   A review states that it is absent below reptiles:
-  [PMID:25686034 "The orthologs of eEF1BδL are not found in reptiles or lower species."]
+  [source: PMID:25686034 "The orthologs of eEF1BδL are not found in reptiles or lower species."]
   My comparison uses a composition-matched shuffle control:
   - Gar EEF1D (W5MPR4, 676 aa) has an extension clearly similar to the human one (44.5% identity
     against a shuffled maximum of 36.9%).
@@ -91,7 +91,7 @@ Source: [eef1da-bioinformatics/RESULTS.md](../../../../genes/DANRE/eef1da/eef1da
   computational gene models. Nobody has shown a fish long isoform protein or its function.
 - **Comparator.** Allotetraploid *Xenopus laevis* keeps two EF-1 delta proteins, and both are in
   the same complex:
-  [PMID:8647113 "Both EF-1 delta proteins are simultaneously present in oocytes extracts, at a molecular ratio around 1:10 for p34 versus p36 proteins."]
+  [source: PMID:8647113 "Both EF-1 delta proteins are simultaneously present in oocytes extracts, at a molecular ratio around 1:10 for p34 versus p36 proteins."]
 
 **Does each copy keep the ancestral molecular function?** Almost certainly, for the eEF1B GEF
 function, judging from the intact and highly conserved catalytic region. For the long-isoform
@@ -108,9 +108,9 @@ between the copies.
 - **ZFIN.** Only high-throughput whole-mount in situ rows exist: one for eef1da and two for eef1db,
   whole organism, 1-cell to pec-fin.
 - **Tetrapod single-copy gene.** Human EEF1D short isoforms are ubiquitous:
-  [PMID:30787422 "EEF1D encodes a ubiquitously expressed translational elongation factor functioning in the cytoplasm."]
+  [source: PMID:30787422 "EEF1D encodes a ubiquitously expressed translational elongation factor functioning in the cytoplasm."]
   The long isoform is brain- and testis-enriched in mammals:
-  [PMID:25686034 "Furthermore, eEF1BδL RNA and eEF1BδL protein are enriched in brain and testis [5]."]
+  [source: PMID:25686034 "Furthermore, eEF1BδL RNA and eEF1BδL protein are enriched in brain and testis [5]."]
   Whether the zebrafish long isoforms show tissue bias is unknown. Bgee calls are made per gene,
   not per isoform.
 
@@ -122,8 +122,8 @@ None in zebrafish. No mutant, morphant, rescue or biochemical study of either co
 Europe PMC. The GO annotations are all IEA or IBA. Human data (GEF role, intellectual-disability
 variants in both the long-isoform exon and the GEF domain, ER anchoring of the short isoforms)
 describe the single-copy gene only:
-[PMID:36576126 "Pathogenic variants localized in both the alternatively spliced domain or the GEF domain of EEF1D cause a severe neurodevelopmental disorder with microcephaly and spasticity."]
-[PMID:42230146 "In this study, we show that short EEF1D isoforms containing exon 5 interact with the ER-resident scaffold protein KTN1 and RRBP1, thereby anchoring the EEF1B complex to the ER."]
+[source: PMID:36576126 "Pathogenic variants localized in both the alternatively spliced domain or the GEF domain of EEF1D cause a severe neurodevelopmental disorder with microcephaly and spasticity."]
+[source: PMID:42230146 "In this study, we show that short EEF1D isoforms containing exon 5 interact with the ER-resident scaffold protein KTN1 and RRBP1, thereby anchoring the EEF1B complex to the ER."]
 
 ## 5. Fate classification
 

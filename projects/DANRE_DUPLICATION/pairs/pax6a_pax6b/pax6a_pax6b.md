@@ -37,22 +37,22 @@ whose zebrafish and medaka copies do not group as ((zfA, medA), (zfB, medB)).
 **Synteny and phylogeny (established).**
 
 - Each copy keeps part of the ancestral neighbourhood, and the two parts are complementary:
-  [PMID:18282108 "Zebrafish LG25 retains pax6a synteny with wt1a and with the majority of pax6 cis-regulatory elements, but rcn1 and elp4 coding exons have been lost."]
-  [PMID:18282108 "On LG7 the pax6b locus and rcn1 and elp4 exons have been retained, but many of the pax6b control elements, as well as the wt1 homolog, have been lost."]
+  [source: PMID:18282108 "Zebrafish LG25 retains pax6a synteny with wt1a and with the majority of pax6 cis-regulatory elements, but rcn1 and elp4 coding exons have been lost."]
+  [source: PMID:18282108 "On LG7 the pax6b locus and rcn1 and elp4 exons have been retained, but many of the pax6b control elements, as well as the wt1 homolog, have been lost."]
 - The authors' conclusion on origin:
-  [PMID:18282108 "Zebrafish pax6a and pax6b probably arose through large scale genome duplication, rather than regional duplication and translocation."]
+  [source: PMID:18282108 "Zebrafish pax6a and pax6b probably arose through large scale genome duplication, rather than regional duplication and translocation."]
 - A gar-anchored synteny and phylogeny study places both teleost pax6 copies in the TGD:
-  [PMID:24951566 "We detected conserved synteny between the genomic region containing the single Pax6 gene in the spotted gar and those containing pax6a and -6b genes in medaka, stickleback and zebrafish"]
-  [PMID:24951566 "Thus, this one-to-two relationship between the spotted gar and teleost fish matches the pattern resulting from the TSGD."]
-  [PMID:24951566 "By conducting rigorous molecular phylogenetic analyses and considering conserved synteny, we demonstrate that Pax4, -6, and -10 originated in the 2R-WGD, and that the two pax6 genes of teleost fishes (pax6a and pax6b) were duplicated in the TSGD."]
+  [source: PMID:24951566 "We detected conserved synteny between the genomic region containing the single Pax6 gene in the spotted gar and those containing pax6a and -6b genes in medaka, stickleback and zebrafish"]
+  [source: PMID:24951566 "Thus, this one-to-two relationship between the spotted gar and teleost fish matches the pattern resulting from the TSGD."]
+  [source: PMID:24951566 "By conducting rigorous molecular phylogenetic analyses and considering conserved synteny, we demonstrate that Pax4, -6, and -10 originated in the 2R-WGD, and that the two pax6 genes of teleost fishes (pax6a and pax6b) were duplicated in the TSGD."]
 
 (Feiner et al. call the TGD "TSGD".)
 
 **Disputed point (for acanthopterygians, not zebrafish).** Ravi et al. accepted a TGD origin
 for the zebrafish pair:
-[PMID:23359656 "In zebrafish two full-length Pax6 duplicates were known previously, originating from the fish-specific genome duplication (FSGD) and expressed in divergent patterns due to paralog-specific loss of cis-elements."]
+[source: PMID:23359656 "In zebrafish two full-length Pax6 duplicates were known previously, originating from the fish-specific genome duplication (FSGD) and expressed in divergent patterns due to paralog-specific loss of cis-elements."]
 They proposed an older (2R) origin for the medaka/stickleback/fugu duplicates:
-[PMID:23359656 "We show that teleosts other than zebrafish also maintain duplicate full-length Pax6 loci, but differences in gene and regulatory domain structure suggest that these Pax6 paralogs originate from a more ancient duplication event and are hence renamed as Pax6.3."]
+[source: PMID:23359656 "We show that teleosts other than zebrafish also maintain duplicate full-length Pax6 loci, but differences in gene and regulatory domain structure suggest that these Pax6 paralogs originate from a more ancient duplication event and are hence renamed as Pax6.3."]
 Feiner et al. rejected that and placed all teleost pax6a/pax6b pairs in the TGD
 (PMID:24951566, quoted above).
 
@@ -67,20 +67,20 @@ lineage-specific resolution after the TGD.
   ([annotation-comparison.md](annotation-comparison.md)). The UniProt canonical pax6a is the
   short isoform (437 aa). The pax6b entry (450 aa) includes the exon 5a insert, so part of
   the difference is an isoform difference. The earlier cDNA comparison reported:
-  [PMID:9831649 "The coding sequences of the two genes show 82% identity whereas the deduced amino acid sequences are 95% identical with complete conservation of the paired- and homeodomains."]
+  [source: PMID:9831649 "The coding sequences of the two genes show 82% identity whereas the deduced amino acid sequences are 95% identical with complete conservation of the paired- and homeodomains."]
 - **Domains.** Both copies keep the paired domain, the homeodomain and the ability to make the
   exon 5a (Pax6(5a)) isoform. The 5a exon has been lost from the pax6b copy of
   acanthopterygian fish, but not from zebrafish:
-  [PMID:23359656 "This indicates that the Pax6b genes of medaka, stickleback, fugu and Tetraodon do not have the ability to encode a Pax6(+5a) isoform, while both zebrafish Pax6a and Pax6b have retained this ability."]
+  [source: PMID:23359656 "This indicates that the Pax6b genes of medaka, stickleback, fugu and Tetraodon do not have the ability to encode a Pax6(+5a) isoform, while both zebrafish Pax6a and Pax6b have retained this ability."]
 - **Biochemistry (tested side by side).** In a head-to-head reporter assay the two proteins
   activate targets equally well:
-  [PMID:18282108 "Activation by the two wild type co-orthologues through the P3 homeodomain target [45] (Figure 1D), or the CD19 paired domain target [46] (Figure 1E), was not significantly different, in contrast to the original observations by Nornes et al [43]."]
+  [source: PMID:18282108 "Activation by the two wild type co-orthologues through the P3 homeodomain target [45] (Figure 1D), or the CD19 paired domain target [46] (Figure 1E), was not significantly different, in contrast to the original observations by Nornes et al [43]."]
   An earlier assay had found pax6b more active:
-  [PMID:9831649 "Both Pax6.1 and Pax6.2 can act as transcriptional activators with Pax6.2 being more efficient than Pax6.1."]
+  [source: PMID:9831649 "Both Pax6.1 and Pax6.2 can act as transcriptional activators with Pax6.2 being more efficient than Pax6.1."]
   Both copies keep the eye-inducing activity of Pax6:
-  [PMID:9831649 "Both Pax6.1 and Pax6.2 are able to induce ectopic eyes in Drosophila, while Pax2 is not"]
+  [source: PMID:9831649 "Both Pax6.1 and Pax6.2 are able to induce ectopic eyes in Drosophila, while Pax2 is not"]
 - **Authors' conclusion:**
-  [PMID:18282108 "The diverged functions of the pax6 co-orthologues are unlikely to be due to coding region changes [43], although there are ∼20 amino acid differences between them, and also between each zebrafish gene and their single human orthologue."]
+  [source: PMID:18282108 "The diverged functions of the pax6 co-orthologues are unlikely to be due to coding region changes [43], although there are ∼20 amino acid differences between them, and also between each zebrafish gene and their single human orthologue."]
 
 **Does each copy keep the ancestral molecular function?** Yes. This is established by the
 side-by-side reporter assay and the Drosophila eye induction. No direct cross-rescue
@@ -89,33 +89,33 @@ side-by-side reporter assay and the Drosophila eye induction. No direct cross-re
 ## 3. Expression
 
 - **Summary of both copies:**
-  [PMID:18282108 "pax6b is the “minor” co-orthologue, expressed in the developing eye (retina and early lens placode), and also in thin strips of dorsal diencephalon, at the midbrain-hindbrain boundary (MHB), and in the pancreas."]
-  [PMID:18282108 "pax6a is expressed in the lens and retina, as well as more widely in the developing telencephalon, diencephalon, hind brain, and spinal cord, although not in developing pancreas [49]."]
+  [source: PMID:18282108 "pax6b is the ... co-orthologue, expressed in the developing eye (retina and early lens placode), and also in thin strips of dorsal diencephalon, at the midbrain-hindbrain boundary (MHB), and in the pancreas."]
+  [source: PMID:18282108 "pax6a is expressed in the lens and retina, as well as more widely in the developing telencephalon, diencephalon, hind brain, and spinal cord, although not in developing pancreas [49]."]
 - **Pancreas: pax6b only, in embryo and adult.** pax6a is not switched on even when pax6b is
   mutant:
-  [PMID:18282108 "only pax6b is expressed in the pancreas isolated from 6 month old wild type and sri/sri fish, while eyes from the same individuals express both pax6a and pax6b"]
-  [PMID:18282108 "We also showed that pax6a expression is not induced in the pancreas of the sunrise mutant."]
+  [source: PMID:18282108 "only pax6b is expressed in the pancreas isolated from 6 month old wild type and sri/sri fish, while eyes from the same individuals express both pax6a and pax6b"]
+  [source: PMID:18282108 "We also showed that pax6a expression is not induced in the pancreas of the sunrise mutant."]
 - **Mechanism: the pancreatic enhancers diverged.**
-  [PMID:18485195 "In constrast, regions A and C of the zebrafish pax6a gene are not active in the pancreas, this difference being attributable to sequence divergences within two cis-elements binding the pancreatic homeoprotein PDX1."]
+  [source: PMID:18485195 "In constrast, regions A and C of the zebrafish pax6a gene are not active in the pancreas, this difference being attributable to sequence divergences within two cis-elements binding the pancreatic homeoprotein PDX1."]
   The pax6b promoter also drives enteroendocrine expression:
-  [PMID:18485195 "We show that the pax6b P0 promoter targets expression to endocrine pancreatic cells and also to enteroendocrine cells, retinal neurons and the telencephalon of transgenic zebrafish."]
+  [source: PMID:18485195 "We show that the pax6b P0 promoter targets expression to endocrine pancreatic cells and also to enteroendocrine cells, retinal neurons and the telencephalon of transgenic zebrafish."]
 - **Brain: pax6a keeps more of the ancestral elements.** An ELP4-intron enhancer (E60A) is
   conserved and active only at the pax6a locus:
-  [PMID:18282108 "For E60A only pax6a showed discernible conservation (Figures 5A and S8A), while pax6b (Figure S8B) has no homologous conserved sequence."]
-  [PMID:18282108 "(G) No reporter expression is seen with the construct containing the E60A region from locus pax6b."]
-  [PMID:18282108 "This may be the situation where several brain-specific elements, with spatiotemporal overlap in expression pattern, have been lost from pax6b."]
+  [source: PMID:18282108 "For E60A only pax6a showed discernible conservation (Figures 5A and S8A), while pax6b (Figure S8B) has no homologous conserved sequence."]
+  [source: PMID:18282108 "(G) No reporter expression is seen with the construct containing the E60A region from locus pax6b."]
+  [source: PMID:18282108 "This may be the situation where several brain-specific elements, with spatiotemporal overlap in expression pattern, have been lost from pax6b."]
 - **Shared domains.** Both copies are expressed in the lens epithelium, the retina and the
   diencephalon:
-  [PMID:32555736 "In the WT, the lens epithelium located on the distal end expresses pax6a (E, black arrow) and pax6b (F, black arrow)."]
-  [PMID:27387288 "The two zebrafish pax6 orthologues, pax6a and pax6b, are expressed in large, overlapping domains in the diencephalon [36,44] and have been implicated in aspects of diencephalon development [45]."]
-  [PMID:24951566 "In adult zebrafish, pax6a, -6b, and -10a transcripts were detected in the brain, testis, and eye."]
+  [source: PMID:32555736 "In the WT, the lens epithelium located on the distal end expresses pax6a (E, black arrow) and pax6b (F, black arrow)."]
+  [source: PMID:27387288 "The two zebrafish pax6 orthologues, pax6a and pax6b, are expressed in large, overlapping domains in the diencephalon [36,44] and have been implicated in aspects of diencephalon development [45]."]
+  [source: PMID:24951566 "In adult zebrafish, pax6a, -6b, and -10a transcripts were detected in the brain, testis, and eye."]
 - **The pre-duplication state.** A single-copy PAX6 acts in the eye, brain, olfactory system
   and pancreas in most vertebrates:
-  [PMID:18282108 "duplicates pax6a and pax6b jointly fulfill these roles"]
+  [source: PMID:18282108 "duplicates pax6a and pax6b jointly fulfill these roles"]
   No gar pax6 expression data were found. The ancestral state is therefore inferred from
   tetrapods and from conserved non-coding elements, not measured in gar.
 - **Other teleosts partitioned the elements differently.**
-  [PMID:23359656 "Moreover, the conspicuous sub-partitioning of CNEs between the duplicate zebrafish Pax6a and Pax6b loci is not seen in the multiple gene loci of medaka, stickleback, Tetraodon and pufferfish"]
+  [source: PMID:23359656 "Moreover, the conspicuous sub-partitioning of CNEs between the duplicate zebrafish Pax6a and Pax6b loci is not seen in the multiple gene loci of medaka, stickleback, Tetraodon and pufferfish"]
 
 ## 4. Experimental evidence of function
 
@@ -123,55 +123,55 @@ side-by-side reporter assay and the Drosophila eye induction. No direct cross-re
 
 - *sunrise* (L244P homeodomain missense, homozygous viable): small eye with lens and cornea
   defects.
-  [PMID:18282108 "Sequencing of sri homozygotes and heterozygotes identified a leucine to proline missense mutation in a highly conserved residue of the pax6b homeodomain (Figures 1B, S1B, and S1C)."]
-  [PMID:18282108 "The mild phenotype emphasizes role-sharing between the co-orthologues."]
-  [PMID:25692557 "We also characterised homozygous pax6b mutants. Mutant embryos have a thick cornea, iris hypoplasia, a shallow anterior chamber and a small lens."]
+  [source: PMID:18282108 "Sequencing of sri homozygotes and heterozygotes identified a leucine to proline missense mutation in a highly conserved residue of the pax6b homeodomain (Figures 1B, S1B, and S1C)."]
+  [source: PMID:18282108 "The mild phenotype emphasizes role-sharing between the co-orthologues."]
+  [source: PMID:25692557 "We also characterised homozygous pax6b mutants. Mutant embryos have a thick cornea, iris hypoplasia, a shallow anterior chamber and a small lens."]
 - *sa0086* null allele (a premature stop codon, so the transcript may be degraded by NMD):
   loss of pancreatic endocrine cells.
-  [PMID:20177065 "This pax6b mutant allele ( sa0086 ) harbors a C to A substitution changing codon 109 (Tyr) to a premature stop codon."]
-  [PMID:20177065 "Pax6b-depleted embryos have almost no beta cells, a strongly reduced number of delta cells, and a significant increase of epsilon cells."]
-  [PMID:32867764 "pax6b loss-of-function does not affect the total number of EECs and PECs but instead disrupts the balance between endocrine cell subtypes, leading to an increase of ghrelin- and motilin-like-expressing cells in both the intestine and pancreas at the expense of other endocrine cells such as beta and delta cells in the pancreas and pyyb-expressing cells in the intestine."]
+  [source: PMID:20177065 "This pax6b mutant allele ( sa0086 ) harbors a C to A substitution changing codon 109 (Tyr) to a premature stop codon."]
+  [source: PMID:20177065 "Pax6b-depleted embryos have almost no beta cells, a strongly reduced number of delta cells, and a significant increase of epsilon cells."]
+  [source: PMID:32867764 "pax6b loss-of-function does not affect the total number of EECs and PECs but instead disrupts the balance between endocrine cell subtypes, leading to an increase of ghrelin- and motilin-like-expressing cells in both the intestine and pancreas at the expense of other endocrine cells such as beta and delta cells in the pancreas and pyyb-expressing cells in the intestine."]
 - The eye needs the homeodomain; the pancreas does not. This is a within-copy difference
   between domains, not a difference between copies:
-  [PMID:20177065 "we show that deletion of the Pax6b homeodomain in zebrafish embryos does not disturb pancreas development, whereas lens formation is strongly affected."]
-- Morphants: [PMID:18282108 "First, pax6b morpholino injections, using two different morpholinos, resulted in reduced eye size, a phenotype overlapping the sri phenotype, but somewhat more severe, as total eye size reduction (Figure 3A and 3B) rather than just small lens size [27] (Figure 1A) was observed."]
+  [source: PMID:20177065 "we show that deletion of the Pax6b homeodomain in zebrafish embryos does not disturb pancreas development, whereas lens formation is strongly affected."]
+- Morphants: [source: PMID:18282108 "First, pax6b morpholino injections, using two different morpholinos, resulted in reduced eye size, a phenotype overlapping the sri phenotype, but somewhat more severe, as total eye size reduction (Figure 3A and 3B) rather than just small lens size [27] (Figure 1A) was observed."]
 - Overexpression is harmful:
-  [PMID:18282108 "we show that increased dosage of wild type pax6b leads to a deleterious phenotype"]
+  [source: PMID:18282108 "we show that increased dosage of wild type pax6b leads to a deleterious phenotype"]
 
 **pax6a**
 
 - CRISPR allele (exons 8–12 deleted, with a premature stop codon). Single mutants look near
   normal:
-  [PMID:32555736 "A pax6a mutant line was created by deleting exons 8–12, the C-terminal half encoding the homeobox and proline/serine/threonine-rich (PST) domains using CRISPR/Cas9 gene editing"]
-  [PMID:32555736 "In contrast to the pax6b/sunrise allele used here, the pax6a mutant allele harbours a premature termination codon, lacking the homeobox DNA binding domain and the PST-rich transactivation domain."]
+  [source: PMID:32555736 "A pax6a mutant line was created by deleting exons 8–12, the C-terminal half encoding the homeobox and proline/serine/threonine-rich (PST) domains using CRISPR/Cas9 gene editing"]
+  [source: PMID:32555736 "In contrast to the pax6b/sunrise allele used here, the pax6a mutant allele harbours a premature termination codon, lacking the homeobox DNA binding domain and the PST-rich transactivation domain."]
 - Copy-specific habenula role (pax6a morphants compared with pax6b null mutants):
-  [PMID:27387288 "Homozygous pax6bsa86 mutant embryos display cxcr4b and brn3a expression in the habenulae largely indistinguishable from that of wild type siblings (Fig 2A, 2B, 2E and 2F)."]
-  [PMID:27387288 "Somewhat surprisingly, on the other hand, morpholino knock-down of pax6a alone abrogated the expression of both markers (Fig 2C and 2G); pax6a morphant/pax6bsa86 mutant embryos behaved the same as pax6a morphants alone with respect to these markers (Fig 2D and 2H)."]
+  [source: PMID:27387288 "Homozygous pax6bsa86 mutant embryos display cxcr4b and brn3a expression in the habenulae largely indistinguishable from that of wild type siblings (Fig 2A, 2B, 2E and 2F)."]
+  [source: PMID:27387288 "Somewhat surprisingly, on the other hand, morpholino knock-down of pax6a alone abrogated the expression of both markers (Fig 2C and 2G); pax6a morphant/pax6bsa86 mutant embryos behaved the same as pax6a morphants alone with respect to these markers (Fig 2D and 2H)."]
 
 **Both copies**
 
 - Double mutants: the eye phenotype resembles the mammalian Pax6-null phenotype.
-  [PMID:32555736 "In concordance with mouse homozygous pax6 mutant phenotypes, zebrafish pax6a-/-;pax6b-/- double homozygous mutants showed severe defects in distal eye structures, lacking the lens, iris, corneal endothelium and ganglion cell layer of the retina."]
+  [source: PMID:32555736 "In concordance with mouse homozygous pax6 mutant phenotypes, zebrafish pax6a-/-;pax6b-/- double homozygous mutants showed severe defects in distal eye structures, lacking the lens, iris, corneal endothelium and ganglion cell layer of the retina."]
 - The effect depends on the number of functional copies (a dosage series):
-  [PMID:32555736 "In double heterozygous mutants, pax6a+/-;pax6b+/-, the 2°NC entry into the distal eye compartment was affected in nearly half of the embryos (39%, Table 1), suggesting that this pax6 gene number provides a borderline dose of Pax6 protein."]
-  [PMID:32555736 "Largely, AS phenotypes of pax6a/b single and double mutants supported an overall correlation between the degree of reduced pax6a/b gene copy number and the severity of ASD (Fig 6B–6I), as observed in mouse studies [11][33]."]
-- Double morphants: [PMID:18282108 "Simultaneous injection of pax6a and pax6b morpholinos disrupts eye development leading to microphthalmia and general developmental delay (data not shown)."]
+  [source: PMID:32555736 "In double heterozygous mutants, pax6a+/-;pax6b+/-, the 2°NC entry into the distal eye compartment was affected in nearly half of the embryos (39%, Table 1), suggesting that this pax6 gene number provides a borderline dose of Pax6 protein."]
+  [source: PMID:32555736 "Largely, AS phenotypes of pax6a/b single and double mutants supported an overall correlation between the degree of reduced pax6a/b gene copy number and the severity of ASD (Fig 6B–6I), as observed in mouse studies [11][33]."]
+- Double morphants: [source: PMID:18282108 "Simultaneous injection of pax6a and pax6b morpholinos disrupts eye development leading to microphthalmia and general developmental delay (data not shown)."]
 - Diencephalon and hindbrain (joint knockdown only):
-  [PMID:24528677 "Similar to the loss of Pax6 in mice, blockage of the function of both zebrafish homologues pax6a and pax6b by morpholino oligomers led to an expansion of the MDO shh expression domain"]
-  [PMID:17010333 "Additionally, stage-matched zebrafish embryos having decreased pax6a and/or pax6b activity display malformed rhombomere boundaries and an anteriorized hoxd4a expression border."]
+  [source: PMID:24528677 "Similar to the loss of Pax6 in mice, blockage of the function of both zebrafish homologues pax6a and pax6b by morpholino oligomers led to an expansion of the MDO shh expression domain"]
+  [source: PMID:17010333 "Additionally, stage-matched zebrafish embryos having decreased pax6a and/or pax6b activity display malformed rhombomere boundaries and an anteriorized hoxd4a expression border."]
 - Adult retinal regeneration: the copies act at different steps.
-  [PMID:20152834 "Loss of Pax6b expression did not affect Müller glial cell division, but blocked the subsequent first cell division of the neuronal progenitors."]
-  [PMID:20152834 "In contrast, the paralogous Pax6a protein was required for later neuronal progenitor cell divisions, which maximized the number of neuronal progenitors."]
+  [source: PMID:20152834 "Loss of Pax6b expression did not affect Müller glial cell division, but blocked the subsequent first cell division of the neuronal progenitors."]
+  [source: PMID:20152834 "In contrast, the paralogous Pax6a protein was required for later neuronal progenitor cell divisions, which maximized the number of neuronal progenitors."]
 
 **Compensation.** No direct evidence either way.
 
 - A complementation role for pax6a is proposed, not shown:
-  [PMID:25692557 "However, in comparison to those in mammals, homozygous mutant embryos show milder eye defects and can be grown into adulthood with full fertility, suggesting functional complementation by the other co-orthologue pax6a [6]."]
+  [source: PMID:25692557 "However, in comparison to those in mammals, homozygous mutant embryos show milder eye defects and can be grown into adulthood with full fertility, suggesting functional complementation by the other co-orthologue pax6a [6]."]
 - pax6a is not upregulated in the pancreas of sunrise mutants (quoted in section 3). In the
-  eye, in mutants: [PMID:32555736 "Also expression of pax6a and pax6b itself was not changed"]
+  eye, in mutants: [source: PMID:32555736 "Also expression of pax6a and pax6b itself was not changed"]
   Neither result tests transcriptional adaptation to an NMD-triggering allele such as sa0086.
 - Maternal transcripts are a stated caveat:
-  [PMID:32555736 "Importantly, the phenotypic expression and, thus, the interpretation of the data with respect to subfunctionalization as well as gene dosage may also be hampered in addition by the presence of maternal pax6a/b mRNAs."]
+  [source: PMID:32555736 "Importantly, the phenotypic expression and, thus, the interpretation of the data with respect to subfunctionalization as well as gene dosage may also be hampered in addition by the presence of maternal pax6a/b mRNAs."]
 
 ## 5. Fate classification
 
@@ -186,8 +186,8 @@ side-by-side reporter assay and the Drosophila eye induction. No direct cross-re
 - The ELP4-intronic brain/retina enhancer E60A survives only at the pax6a locus.
 - These differences are the complementary loss of ancestral elements that the DDC model
   predicts, and the primary papers say so directly:
-  [PMID:18282108 "we observed multiple examples of subfunctionalization, or job-sharing, between pax6a and pax6b."]
-  [PMID:18485195 "This study also provides a striking example of how adaptative evolution of gene regulatory sequences upon gene duplication progressively leads to subfunctionalization of the paralogous gene pair."]
+  [source: PMID:18282108 "we observed multiple examples of subfunctionalization, or job-sharing, between pax6a and pax6b."]
+  [source: PMID:18485195 "This study also provides a striking example of how adaptative evolution of gene regulatory sequences upon gene duplication progressively leads to subfunctionalization of the paralogous gene pair."]
 
 **Secondary: a dose-sensitive shared core in the eye (DOSAGE component)**
 
@@ -196,7 +196,7 @@ side-by-side reporter assay and the Drosophila eye induction. No direct cross-re
 - This is not redundancy in the backup sense. Each single mutant has an eye phenotype, and
   losing copies adds up. The authors speculated that dosage constraints shaped which elements
   were lost:
-  [PMID:18282108 "It is interesting to speculate whether the coordinated loss of tissue-specific regulatory elements in duplicate pax6 loci is selected for because gene dosage needs to be maintained at the correct level."]
+  [source: PMID:18282108 "It is interesting to speculate whether the coordinated loss of tissue-specific regulatory elements in duplicate pax6 loci is selected for because gene dosage needs to be maintained at the correct level."]
   That is a hypothesis, not a result.
 
 **Not supported**
@@ -207,8 +207,8 @@ side-by-side reporter assay and the Drosophila eye induction. No direct cross-re
 
 **Lineage contrast (evolutionary context).** The medaka pair appears to have resolved
 differently. One copy picked up maternal and germline expression and lost its eye role:
-[PMID:37094695 "Olpax6.2 knockout shows no obvious defect in eye development, while Olpax6.1 F0 mutant have severe defects in eye development."]
-[PMID:37094695 "Thus, Olpax6.2 acquires maternal inheritance and germ cell expression, but functionally degenerates in the eye"]
+[source: PMID:37094695 "Olpax6.2 knockout shows no obvious defect in eye development, while Olpax6.1 F0 mutant have severe defects in eye development."]
+[source: PMID:37094695 "Thus, Olpax6.2 acquires maternal inheritance and germ cell expression, but functionally degenerates in the eye"]
 The fate of TGD pax6 duplicates is therefore lineage-specific. The zebrafish outcome (partition)
 should not be carried over to other teleosts. Which medaka copy is orthologous to which
 zebrafish copy is not established (section 1).

@@ -65,7 +65,7 @@ Netrins have **no DNA-binding domains**. They are secreted extracellular matrix 
 
 ### 4. Supporting Literature
 
-PMID:28945198 states: *"Netrin-1 is a secreted protein that was first identified 20 years ago as an axon guidance molecule."*
+PMID:28945198 states: *[source: PMID:28945198 "Netrin-1 is a secreted protein that was first identified 20 years ago as an axon guidance molecule."]*
 
 There is **no literature evidence** that netrins bind DNA or regulate transcription as transcription factors.
 

@@ -73,7 +73,7 @@ cargo selection).
 > **Term-precision note.** An earlier draft used `GO:0001784` phosphotyrosine
 > residue binding for the cargo-recognition core function. That is wrong for
 > LDLRAP1: its ARH/Dab2-class PID/PTB domain binds the **unphosphorylated** FxNPxY
-> motif (PMID:12451172, *"PTB domains bind to the consensus sequence FXNPXY"*) —
+> motif (PMID:12451172, *[source: PMID:12451172 "PTB domains bind to the consensus sequence FXNPXY"]*) —
 > "PTB" is a fold name inherited from the phospho-dependent Shc/IRS class, not a
 > claim of phosphotyrosine binding here. `core_functions` ids are author-supplied
 > and hard-validated, so the core function now uses `GO:0050750` (already present

@@ -25,7 +25,9 @@ from ai_gene_review.validation.quote_check import (
     QuoteResult,
     check_quote,
     default_files,
+    default_markdown_files,
     iter_quotes,
+    markdown_quotes,
 )
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
@@ -171,8 +173,8 @@ def reference_ids_for_source(path: Path, project_root: Path = PROJECT_ROOT) -> s
 
 
 def default_citing_files(project_root: Path = PROJECT_ROOT) -> list[Path]:
-    """Return curated YAML files whose quotes are checked by repo validators."""
-    files = set(default_files(project_root))
+    """Return curated files whose quotes are checked by repo validators."""
+    files = {*default_files(project_root), *default_markdown_files(project_root)}
     files.update(
         path
         for path in project_root.glob("genes/*/*/*-ai-review.yaml")
@@ -262,7 +264,8 @@ def check_incoming_quotes(
         if _excluded(rel):
             continue
         text = path.read_text(encoding="utf-8")
-        if "supporting_text" not in text:
+        is_markdown = path.suffix == ".md"
+        if ("[source:" if is_markdown else "supporting_text") not in text:
             continue
         text_lower = text.lower()
         matched_refs = {ref for ref in refs if _ref_mentioned(ref, text_lower)}
@@ -273,7 +276,11 @@ def check_incoming_quotes(
             {source for ref in matched_refs for source in by_ref[ref]}
         )
         try:
-            data = yaml.safe_load(text)
+            quotes = (
+                markdown_quotes(text)
+                if is_markdown
+                else list(iter_quotes(yaml.safe_load(text)))
+            )
         except yaml.YAMLError as exc:
             issues.extend(
                 IncomingQuoteParseError(rel, source, f"not valid YAML: {exc}")
@@ -281,7 +288,7 @@ def check_incoming_quotes(
             )
             continue
 
-        for quote in iter_quotes(data):
+        for quote in quotes:
             matched_ref = normalize_reference_id(quote.reference_id)
             if matched_ref not in matched_refs:
                 continue

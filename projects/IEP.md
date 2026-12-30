@@ -474,8 +474,7 @@ came up, not a demonstration that it exists.
 ### 3. Differential-expression screen batch: one screen, one term, N genes
 
 PMID:21492153 is a 2-D gel proteomics comparison of proliferating versus
-differentiated Caco-2 intestinal cells. It reports "53 proteins that were
-differently regulated during the differentiation process", 34 of them identified
+differentiated Caco-2 intestinal cells. It reports [source: PMID:21492153 "53 proteins that were differently regulated during the differentiation process"], 34 of them identified
 by MALDI-TOF, and those identifications were curated `involved_in`
 `GO:0030855 epithelial cell differentiation` with IEP. In
 this corpus that single paper is the source for eight genes:
@@ -543,7 +542,7 @@ into tiers. It detected **372** miRNAs in hippocampal slices, found that only
 miR-384-5p and let-7a — by electrophysiology, time-lapse spine imaging and 3'
 UTR reporter assays. MGI annotated **130** miRNA precursors to
 `long-term synaptic potentiation`. The paper's own abstract describes what the
-rest amount to: "presents a catalogue of candidate 'LTP miRNAs'".
+rest amount to: [source: PMID:25858512 "presents a catalogue of candidate 'LTP miRNAs'"].
 
 Five members were reviewed, one from each tier, so that the batch is tested with
 an internal positive control rather than assumed to be wrong:
@@ -575,9 +574,7 @@ sharper findings than the LTP batch itself:
   `response to bacterium` from PMID:24205035, a circulating-miRNA survey in a
   cecal-ligation-and-puncture sepsis model. The authors asked whether bacterial
   sensing drives the increase and concluded it does not — it persists in *Tlr2*,
-  *Tlr4* and *NF-kB* knockouts, indicating the change "was not directly mediated
-  by the TLR2/NF-κB or TLR4/NF-κB pathway, and pathways induced by exposure to
-  the gram-positive or gram-negative bacteria". The annotation asserts precisely
+  *Tlr4* and *NF-kB* knockouts, indicating the change [source: PMID:24205035 "was not directly mediated by the TLR2/NF-κB or TLR4/NF-κB pathway, and pathways induced by exposure to the gram-positive or gram-negative bacteria"]. The annotation asserts precisely
   what the cited paper tested and rejected, which is what makes it a REMOVE
   rather than an over-annotation. The companion `response to wounding` row
   describes the surgery used to perturb the animals.

@@ -1,5 +1,7 @@
 """Check every ``supporting_text`` quote in a YAML document, whatever its kind.
 
+Markdown pages are checked too: see ``markdown_quotes`` for how they write a quote.
+
 Each validator used to decide for itself which quotes to look at, so a gap in any
 one of them stayed invisible to the others (issue #6021):
 
@@ -43,13 +45,17 @@ import argparse
 import re
 import sys
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from enum import Enum
 from pathlib import Path
 from typing import Any, Iterator, List, Optional, Sequence, Union
 
 import yaml
 
+from ai_gene_review.validation.markdown_quotes import (
+    iter_markdown_quotes,
+    malformed_markers,
+)
 from ai_gene_review.validation.parallel import ordered_map
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
@@ -101,6 +107,9 @@ SIDECAR_GLOBS = (
     "genes/*/*/*-bioinformatics/**/*.yaml",
     "interpro/*/*/*.yaml",
 )
+
+#: Pages whose quotes are ``[source: ID "exact words"]`` markers (``markdown_quotes``).
+MARKDOWN_GLOBS = ("projects/**/*.md",)
 
 #: Directories excluded from the default scope: frozen experiment snapshots whose
 #: ``file:`` ids were written relative to a copied tree, not to this repository.
@@ -307,7 +316,7 @@ def format_result(path: Path, result: QuoteResult) -> str:
 
 
 def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
-    """The files ``just validate-quotes`` checks when none are given."""
+    """The YAML files ``just validate-quotes`` checks when none are given."""
     files = {path for pattern in DEFAULT_GLOBS for path in project_root.glob(pattern)}
     files.update(
         path
@@ -321,16 +330,51 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     )
 
 
+def default_markdown_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
+    """The markdown pages ``just validate-quotes`` checks when no files are given."""
+    return sorted(
+        path
+        for pattern in MARKDOWN_GLOBS
+        for path in project_root.glob(pattern)
+        if not any(part in EXCLUDED_PARTS for part in path.parts)
+    )
+
+
 @dataclass(frozen=True)
 class FileResult:
     """The quotes of one file, and the problems with its reference titles."""
 
     quotes: List[QuoteResult]
     title_errors: List[str]
+    marker_errors: List[str] = field(default_factory=list)
+
+
+def markdown_quotes(text: str) -> List[Quote]:
+    """The quotes of a markdown page.
+
+    >>> markdown_quotes('A claim [source: PMID:1 "exact words"].')
+    [Quote(path='line 1', reference_id='PMID:1', text='exact words')]
+    """
+    return [
+        Quote(f"line {line}", source, excerpt)
+        for line, source, excerpt in iter_markdown_quotes(text)
+    ]
+
+
+def check_markdown(text: str) -> FileResult:
+    """Check every ``[source: ID "exact words"]`` marker of a markdown page.
+
+    >>> check_markdown('No quotes here, only [a link](x.md).')
+    FileResult(quotes=[], title_errors=[], marker_errors=[])
+    """
+    quotes = [check_quote(quote) for quote in markdown_quotes(text)]
+    return FileResult(quotes, [], malformed_markers(text))
 
 
 def _check_file(path: Path) -> Union[FileResult, str]:
     """Check one file, or return the YAML error text if it cannot be parsed."""
+    if path.suffix == ".md":
+        return check_markdown(path.read_text())
     try:
         data = safe_load(path.read_text())
     except yaml.YAMLError as exc:  # reported by main, which keeps checking the rest
@@ -339,17 +383,18 @@ def _check_file(path: Path) -> Union[FileResult, str]:
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    """Check quotes and reference titles in the given YAML files; exit 1 on failure.
+    """Check quotes and reference titles in the given files; exit 1 on failure.
 
     Without files, checks the default scope.
     """
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("files", nargs="*", type=Path)
     args = parser.parse_args(argv)
-    files = args.files or default_files()
+    files = args.files or [*default_files(), *default_markdown_files()]
 
     totals: Counter = Counter()
     titles = 0
+    markers = 0
     unparseable: List[Path] = []
     for path, checked in zip(
         files, ordered_map(_check_file, files, build_supporting_text_validator)
@@ -364,6 +409,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         for error in checked.title_errors:
             titles += 1
             print(f"❌ ERROR {shown}: {error}")
+        for error in checked.marker_errors:
+            markers += 1
+            print(f"❌ ERROR {shown}: {error}")
         for result in checked.quotes:
             totals[result.outcome.value] += 1
             if result.blocking:
@@ -375,11 +423,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         f"{totals['no_source']} citing something that cannot be read and "
         f"{totals['dr_go_only']} citing only UniProt DR GO lines; "
         f"{titles} reference title{'' if titles == 1 else 's'} not matching the cited paper; "
+        f"{markers} malformed markdown marker{'' if markers == 1 else 's'}; "
         f"{len(unparseable)} unparseable file{'' if len(unparseable) == 1 else 's'}; "
         f"{len(files)} files"
     )
     failed = totals.total() > totals[Outcome.VERIFIED.value]
-    return 1 if failed or titles or unparseable else 0
+    return 1 if failed or titles or markers or unparseable else 0
 
 
 if __name__ == "__main__":

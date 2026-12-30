@@ -261,8 +261,7 @@ IBA), one ISS, and two EXP (both on *Methanothermobacter* mcrA).
 
 - **Example:** METS5/Msed_1426 (A4YGN2), acryloyl-CoA reductase. A UniProt IDA
   row assigns GO:0043958 acryloyl-CoA reductase (NADH) activity, but the cited
-  paper (PMID:19429610) reports that the enzyme "did not act on either NADH or
-  crotonyl-CoA". Corrected to GO:0043957, the NADPH term, which an EXP row
+  paper (PMID:19429610) reports that the enzyme [source: PMID:19429610 "did not act on either NADH or crotonyl-CoA"]. Corrected to GO:0043957, the NADPH term, which an EXP row
   already carried. Worth reporting to UniProt.
 
 ## 16. Whole-complex activity on a single subunit

@@ -59,7 +59,7 @@ qualified before it does.
 
 ## References
 
-- PMID:26503043 — "Our results uncover the structural basis for foreign DNA capture and the mechanism by which Cas1-Cas2 functions as a molecular ruler to dictate the sequence architecture of CRISPR loci."; "Importantly, however, optimal substrates include a central 23 base pair helical region flanked by five single-stranded nucleotides on each 3′ end."; "Reverse charge mutations of Cas1 R41 and Cas2 R16 and R78 drastically reduce spacer acquisition in vivo, whereas the Cas2 R77E mutant functions similar to wild-type (WT) Cas2"
+- PMID:26503043 — [source: PMID:26503043 "Our results uncover the structural basis for foreign DNA capture and the mechanism by which Cas1-Cas2 functions as a molecular ruler to dictate the sequence architecture of CRISPR loci."]; [source: PMID:26503043 "Importantly, however, optimal substrates include a central 23 base pair helical region flanked by five single-stranded nucleotides on each 3′ end."]; [source: PMID:26503043 "Reverse charge mutations of Cas1 R41 and Cas2 R16 and R78 drastically reduce spacer acquisition in vivo, whereas the Cas2 R77E mutant functions similar to wild-type (WT) Cas2"]
 
 ## Drafted in
 

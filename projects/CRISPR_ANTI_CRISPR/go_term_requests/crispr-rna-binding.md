@@ -61,7 +61,7 @@ by a grouping term whose only content is "against CRISPR".
 
 ## References
 
-- PMID:32170016 — "The distance between the residues T29, I31, A32, N33 of AcrF8 and the nucleobases of three nucleotides (U[+21], U[+22], G[+23]) of crRNA is less than 4 Å, which is close enough to form multiple hydrogen bonds and nonbonded interactions"
+- PMID:32170016 — [source: PMID:32170016 "The distance between the residues T29, I31, A32, N33 of AcrF8 and the nucleobases of three nucleotides (U[+21], U[+22], G[+23]) of crRNA is less than 4 Å, which is close enough to form multiple hydrogen bonds and nonbonded interactions"]
 
 ## Drafted in
 

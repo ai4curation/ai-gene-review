@@ -17,6 +17,7 @@ from ai_gene_review.validation.quote_check import (
     check_document,
     check_quote,
     default_files,
+    default_markdown_files,
     iter_quotes,
     main,
     validate_quote_sources_exist,
@@ -222,3 +223,28 @@ def test_dr_go_only_quote_in_a_non_uniprot_file_is_not_flagged(tmp_path):
     notes.write_text(f"DR   GO; {DR_GO_TP53}.\n")
     result = check_quote(Quote("x", "file:human/X/X-notes.md", DR_GO_TP53), project_root=tmp_path)
     assert result.outcome is Outcome.VERIFIED
+
+
+@pytest.mark.parametrize(
+    "page,status,message",
+    [
+        (f'A claim [source: {TP53} "{GOOD_TP53}"].', 0, "1 verified"),
+        (f'Say [source: {TP53} "words the record does not have"].', 1, "line 1 ["),
+        (f'Split [source: {TP53} "Nucleus.\nCytoplasm."].', 1, "1 malformed markdown marker;"),
+        (f'Older [{TP53} "Nucleus. Cytoplasm."].', 1, "1 malformed markdown marker;"),
+        ('Code `[source: PMID:N "words"]` quotes nothing.', 0, "0 verified"),
+    ],
+)
+def test_main_checks_markdown_markers(tmp_path: Path, capsys, page, status, message):
+    path = tmp_path / "page.md"
+    path.write_text(page + "\n")
+    assert main([str(path)]) == status
+    assert message in capsys.readouterr().out
+
+
+def test_default_markdown_scope_is_the_project_pages(tmp_path: Path):
+    for name in ("projects/P.md", "projects/P/sub.md", "genes/human/X/X-notes.md"):
+        (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / name).write_text("text\n")
+    found = [p.relative_to(tmp_path).as_posix() for p in default_markdown_files(tmp_path)]
+    assert sorted(found) == ["projects/P.md", "projects/P/sub.md"]

@@ -75,16 +75,16 @@ double conserved synteny through gar.
   gar and both medaka copies. The residue matching human phosphoserine Ser50 is Ser in both
   ([RESULTS.md](../../../../genes/DANRE/tusc2a/tusc2a-bioinformatics/RESULTS.md)).
 - **Why these features matter.** Myristoylation is needed for the mitochondrial location:
-  [PMID:35181743 "Also, myristoylation-deficient FUS1/TUSC2 loses its characteristic mitochondria/ER localization and its abilities to induce apoptosis and suppress tumor cell proliferation in vitro."]
+  [source: PMID:35181743 "Also, myristoylation-deficient FUS1/TUSC2 loses its characteristic mitochondria/ER localization and its abilities to induce apoptosis and suppress tumor cell proliferation in vitro."]
   The acidic motif is the most conserved part of the family:
-  [PMID:42314984 "Because TUSC2 is a small and otherwise weakly conserved protein, searches were guided by conservation of the acidic calcium-binding motif region, including the canonical DEDGDLAHEFYEE sequence and related D-x-D-x-D-containing variants, which represent the most evolutionarily conserved region of the protein family."]
+  [source: PMID:42314984 "Because TUSC2 is a small and otherwise weakly conserved protein, searches were guided by conservation of the acidic calcium-binding motif region, including the canonical DEDGDLAHEFYEE sequence and related D-x-D-x-D-containing variants, which represent the most evolutionarily conserved region of the protein family."]
 - **Rate.** Against gar, 5 changes are unique to tusc2a and 9 to tusc2b (not significant).
 - **No biochemical data** exist for either zebrafish protein.
 
 **Does each copy keep the ancestral molecular function?** Probably yes, on sequence grounds: every
 feature known to matter is intact in both. Note that the molecular activity of TUSC2 itself is not
 settled; in mammals it is defined by its effect on mitochondrial calcium uptake:
-[PMID:24328503 "Fus1 loss resulted in reduced rate of mitochondrial calcium uptake in calcium-loaded epithelial cells, splenocytes, and activated CD4(+) T cells."]
+[source: PMID:24328503 "Fus1 loss resulted in reduced rate of mitochondrial calcium uptake in calcium-loaded epithelial cells, splenocytes, and activated CD4(+) T cells."]
 
 ## 3. Expression
 
@@ -111,7 +111,7 @@ None for either copy. Europe PMC searches for `"tusc2a"`, `"tusc2b"` and zebrafi
 no zebrafish study (only one fish transcriptome that lists tusc2a). No mutant, morphant, rescue or
 localization data exist. In mouse, loss of Tusc2 causes chronic inflammation and changes
 mitochondrial parameters:
-[PMID:22513871 "Untreated Fus1(-/-) mice had an ~eight-fold higher proportion of peritoneal granulocytes than Fus1(+/+) mice, pointing at ongoing chronic inflammation."]
+[source: PMID:22513871 "Untreated Fus1(-/-) mice had an ~eight-fold higher proportion of peritoneal granulocytes than Fus1(+/+) mice, pointing at ongoing chronic inflammation."]
 
 ## 5. Fate classification
 

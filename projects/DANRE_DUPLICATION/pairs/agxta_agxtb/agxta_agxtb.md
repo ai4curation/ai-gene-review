@@ -65,7 +65,7 @@ No published phylogenetic or synteny study of this pair was found.
   agxta is the faster-evolving copy.
 - **Catalytic core.** Both keep the PLP lysine (human K209) and the substrate arginine (human R360). Nothing
   suggests loss of activity in either copy. Fish liver AGT has the substrate range of mammalian AGT1:
-  [PMID:6697688 "It was specific for L-alanine and L-serine with glyoxylate and for L-serine with pyruvate as amino acceptor."]
+  [source: PMID:6697688 "It was specific for L-alanine and L-serine with glyoxylate and for L-serine with pyruvate as amino acceptor."]
 - **Targeting signals (the difference between the copies).**
 
 | Sequence | N-terminal extension (before human Met1) | C-terminal tripeptide |
@@ -82,19 +82,19 @@ orthologues of cavefish, salmon, medaka and stickleback start without an extensi
 still has an Arg-rich extension, so the MTS may have been lost from the a-lineage after the osteoglossomorph split.
 
 A published survey of the zebrafish peroxisome made the same prediction for the two genes:
-[PMID:35295584 "Zebrafish also contains a putative peroxisomal alanine:glyoxylate aminotransferase (AGT) (Agxta, F1QY24 _DANRE) with a weak PTS1 (SRV), a key enzyme to prevent oxalate accumulation (Table 1 and Supplementary Table S3)."]
-[PMID:35295584 "Interestingly, zebrafish encode another putative AGT (agxtb, Q6PHK4_DANRE) which lacks a PTS1 but possesses an N-terminal MTS."]
+[source: PMID:35295584 "Zebrafish also contains a putative peroxisomal alanine:glyoxylate aminotransferase (AGT) (Agxta, F1QY24 _DANRE) with a weak PTS1 (SRV), a key enzyme to prevent oxalate accumulation (Table 1 and Supplementary Table S3)."]
+[source: PMID:35295584 "Interestingly, zebrafish encode another putative AGT (agxtb, Q6PHK4_DANRE) which lacks a PTS1 but possesses an N-terminal MTS."]
 (F1QY24 is a deleted TrEMBL entry whose sequence differs from Q6DG86 at one residue.)
 
 **How the ancestral single gene makes two forms (mammals).** One gene, two start sites:
-[PMID:10723739 "AGT targeting is dependent on the variable use of two alternative transcription and translation initiation sites which determine whether or not the region encoding the N-terminal mitochondrial targeting sequence is contained within the open reading frame."]
-[PMID:21558762 "Transcription from the upstream start site generates the 1900-nucleotide mRNA for a 45-kDa precursor for SPTm containing a cleavable N-terminal mitochondrial targeting signal of 22 amino acids."]
+[source: PMID:10723739 "AGT targeting is dependent on the variable use of two alternative transcription and translation initiation sites which determine whether or not the region encoding the N-terminal mitochondrial targeting sequence is contained within the open reading frame."]
+[source: PMID:21558762 "Transcription from the upstream start site generates the 1900-nucleotide mRNA for a 45-kDa precursor for SPTm containing a cleavable N-terminal mitochondrial targeting signal of 22 amino acids."]
 In zebrafish the two forms are encoded by two genes instead, each with a single start.
 
 **Caveats on the signals.** Human AGT's KKL works only with an internal ancillary signal, which Xenopus AGT lacks:
-[PMID:15911627 "The PTS1A is present in all mammalian AGTs studied (human, rat, guinea pig, rabbit, and cat), but not amphibian AGT (Xenopus)."]
+[source: PMID:15911627 "The PTS1A is present in all mammalian AGTs studied (human, rat, guinea pig, rabbit, and cat), but not amphibian AGT (Xenopus)."]
 Xenopus AGT, which has an MTS and ends NKM, is exclusively mitochondrial:
-[PMID:41781394 "The human AGT protein lacks a functional MTS start codon and has been shown to exclusively target the peroxisome27,60, whereas the Xenopus protein exclusively targets the mitochondria61."]
+[source: PMID:41781394 "The human AGT protein lacks a functional MTS start codon and has been shown to exclusively target the peroxisome27,60, whereas the Xenopus protein exclusively targets the mitochondria61."]
 So whether the fish tripeptides SRV and SKV work as PTS1 is uncertain; the peroxisomal prediction for agxta is weaker
 than the mitochondrial prediction for agxtb.
 
@@ -115,7 +115,7 @@ ancestral targeting, no: each copy appears to keep one of the two signals.
   [bgee_gar_coverage.txt](../../../../genes/DANRE/agxta/agxta-bioinformatics/bgee_gar_coverage.txt)).
 - **Fish liver biochemistry.** In an unnamed freshwater fish, hepatic AGT is in both organelles, which is what one
   would expect if the two copies are co-expressed in hepatocytes and sent to different organelles:
-  [PMID:8954944 "The present report describes that hepatic alanine:glyoxylate aminotransferase is located both in the peroxisomes and in the mitochondria in fresh water fish, showing that the intracellular localization of the enzyme differs between fresh water fish and marine fish."]
+  [source: PMID:8954944 "The present report describes that hepatic alanine:glyoxylate aminotransferase is located both in the peroxisomes and in the mitochondria in fresh water fish, showing that the intracellular localization of the enzyme differs between fresh water fish and marine fish."]
   Which gene products were measured, and in which species, is not stated in the abstract.
 
 No expression partition is evident; the difference between the copies is where in the cell the protein goes, not
@@ -126,7 +126,7 @@ where in the body the gene is expressed.
 None for either copy: no mutant, morphant, localization, or enzyme assay on the zebrafish proteins. The only
 experimental GOA row is an estrogen-response IDA on agxtb from a whole-fish microarray, where an AGT probe was
 down-regulated by estrogenic compounds:
-[PMID:18618001 "Alanine-glyoxylate aminotransferase−1.47NS−0.80−0.85−1.82NSNS−1.014#"]
+[source: PMID:18618001 "Alanine-glyoxylate aminotransferase−1.47NS−0.80−0.85−1.82NSNS−1.014#"]
 This shows transcriptional responsiveness, not function. Compensation between the copies has not been examined.
 
 ## 5. Fate classification

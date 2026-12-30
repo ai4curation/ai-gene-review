@@ -70,8 +70,7 @@ go-annotation#6433):
 - PMID:22487175 (CYP701A6, Q5Z5R4) — only shows enzyme activity assays. No BP
   evidence in the paper. SJM suggests "just removed" rather than remapped.
 - PMID:9671797 (KO, Q93ZB2) — ga3-1 mutant deficient in ent-kaurene oxidase
-  activity, framed in the abstract as "the first cytochrome P450-mediated
-  step in the gibberellin biosynthetic pathway". SJM suggests remapping to
+  activity, framed in the abstract as [source: PMID:9671797 "the first cytochrome P450-mediated step in the gibberellin biosynthetic pathway"]. SJM suggests remapping to
   GO:0009686.
 
 ## Affected experimental annotations (upstream list)

@@ -50,10 +50,10 @@ same single term `GO:0004521`. The property that distinguishes them is precisely
 
 ## References
 
-- PMID:26422227 — "Cpf1 is a single RNA-guided endonuclease lacking tracrRNA, and it utilizes a T-rich protospacer-adjacent motif. Moreover, Cpf1 cleaves DNA via a staggered DNA double-stranded break."
-- PMID:27114038 — "AsCpf1 recognizes the crRNA scaffold and the 5′-TTTN-3′ PAM in structure- and sequence-dependent manners."
-- PMID:28757251 — "Cas13a, a type VI-A CRISPR-Cas RNA-guided RNA ribonuclease, degrades invasive RNAs targeted by CRISPR RNA (crRNA)"
-- PMID:27669025 — "bacterial C2c2 possesses a unique RNase activity responsible for CRISPR RNA maturation that is distinct from its RNA-activated single-stranded RNA degradation activity"
+- PMID:26422227 — [source: PMID:26422227 "Cpf1 is a single RNA-guided endonuclease lacking tracrRNA, and it utilizes a T-rich protospacer-adjacent motif. Moreover, Cpf1 cleaves DNA via a staggered DNA double-stranded break."]
+- PMID:27114038 — [source: PMID:27114038 "AsCpf1 recognizes the crRNA scaffold and the 5′-TTTN-3′ PAM in structure- and sequence-dependent manners."]
+- PMID:28757251 — [source: PMID:28757251 "Cas13a, a type VI-A CRISPR-Cas RNA-guided RNA ribonuclease, degrades invasive RNAs targeted by CRISPR RNA (crRNA)"]
+- PMID:27669025 — [source: PMID:27669025 "bacterial C2c2 possesses a unique RNase activity responsible for CRISPR RNA maturation that is distinct from its RNA-activated single-stranded RNA degradation activity"]
 
 ## Drafted in
 

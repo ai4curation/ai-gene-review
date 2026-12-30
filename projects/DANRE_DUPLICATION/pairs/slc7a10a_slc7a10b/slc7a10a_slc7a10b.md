@@ -59,20 +59,20 @@ phylogeny or synteny study of this pair was found.
   ([annotation-comparison.md](annotation-comparison.md)). Against human SLC7A10: 69.0% (a) and 70.2% (b); both are
   closer to SLC7A10 than to its nearest paralog SLC7A8 (LAT2, about 61%). Against gar SLC7A10: 78.6% (a) and 80.2%
   (b). The zebrafish obesity study reported similar figures and chose slc7a10b on that basis:
-  [PMID:36172277 "Moreover, Slc7a10b was chosen over Slc7a10a due to its slightly higher sequence identity (76% over 74%) with the human SLC7A10 (found using the T-coffee multiple sequence alignment tool (Notredame et al., 2000))."]
+  [source: PMID:36172277 "Moreover, Slc7a10b was chosen over Slc7a10a due to its slightly higher sequence identity (76% over 74%) with the human SLC7A10 (found using the T-coffee multiple sequence alignment tool (Notredame et al., 2000))."]
 - **Rates.** slc7a10a has more lineage-specific changes than slc7a10b relative to gar (42 vs 25; chi2 4.31, P<0.05).
 - **Functional residues.** The cryo-EM study of human Asc-1 tested pocket and gate residues by mutagenesis:
-  [PMID:38589439 "Notably, E257A and R339A mutants also display almost no transport activity, indicating that the interaction between Glu257 and Arg339 is crucial for the transport cycle."]
-  [PMID:38589439 "The F243A mutant exhibits nearly identical transport activity compared to the negative control, underscoring the pivotal role of Phe243."]
+  [source: PMID:38589439 "Notably, E257A and R339A mutants also display almost no transport activity, indicating that the interaction between Glu257 and Arg339 is crucial for the transport cycle."]
+  [source: PMID:38589439 "The F243A mutant exhibits nearly identical transport activity compared to the negative control, underscoring the pivotal role of Phe243."]
   and located the heavy-chain disulfide:
-  [PMID:38589439 "The HAT-specific disulfide bond is found between Cys154 of Asc-1 and Cys211 of 4F2hc"]
+  [source: PMID:38589439 "The HAT-specific disulfide bond is found between Cys154 of Asc-1 and Cys211 of 4F2hc"]
   All ten positions (N52, Y131, I138, C154, F243, F250, Y253, E257, Y333, R339) are identical in slc7a10a, slc7a10b,
   gar, coelacanth and both medaka orthologues
   ([RESULTS.md](../../../../genes/DANRE/slc7a10a/slc7a10a-bioinformatics/RESULTS.md)).
 - **Biochemistry.** Neither zebrafish protein has been expressed or assayed. Mammalian Asc-1 is a Na-independent
   exchanger of small neutral L- and D-amino acids:
-  [PMID:10734121 "Asc-1 preferred small neutral amino acids such as Gly, L-Ala, L-Ser, L-Thr, and L-Cys, and alpha-aminoisobutyric acid as substrates."]
-  [PMID:10734121 "Asc-1 also transported D-isomers of the small neutral amino acids, in particular D-Ser, a putative endogenous modulator of N-methyl-D-aspartate-type glutamate receptors, with high affinity."]
+  [source: PMID:10734121 "Asc-1 preferred small neutral amino acids such as Gly, L-Ala, L-Ser, L-Thr, and L-Cys, and alpha-aminoisobutyric acid as substrates."]
+  [source: PMID:10734121 "Asc-1 also transported D-isomers of the small neutral amino acids, in particular D-Ser, a putative endogenous modulator of N-methyl-D-aspartate-type glutamate receptors, with high affinity."]
 
 **Does each copy keep the ancestral molecular function?** Very likely both, by sequence; no protein-level divergence
 is visible.
@@ -86,15 +86,15 @@ is visible.
   kidney, plus muscle, testis, skin, swim bladder, granulocytes, intestine, gill, spleen, eye and liver. slc7a10b: 8
   calls (brain, testis, gastrula, blastula, head, larva, eye, bone), all lower than slc7a10a except blastula.
 - **Other data.** An adult EST profile exists for slc7a10a only:
-  [PMID:34338990 "slc7a10a (Chr 7)Developmental stage|adultAdult|heart > kidney > brain > eye---slc7a10b (Chr 25)----"]
+  [source: PMID:34338990 "D-serineslc7a10a (Chr 7)Developmental stage|adultAdult|heart > kidney > brain > eye---slc7a10b (Chr 25)----SLC7A11xCT"]
   slc7a10b appears among transporters enriched in arachnoid cells of the zebrafish meninges:
-  [PMID:35805100 "solute transporter Slc6a13 (GABA transporter), and many other SLC transporters (SLC1A2B, SLC1A3B, SLC3A2A SLC4A4, SLC6A1B, SLC6A9, SLC6A10, SLC7A10B, SLC27A1B) (Figure 6)."]
+  [source: PMID:35805100 "solute transporter Slc6a13 (GABA transporter), and many other SLC transporters (SLC1A2B, SLC1A3B, SLC3A2A SLC4A4, SLC6A1B, SLC6A9, SLC6A10, SLC7A10B, SLC27A1B) (Figure 6)."]
   ZFIN has no curated expression for either copy.
 - **Pre-duplication state.** Gar SLC7A10 has Bgee calls in brain, eye, bone, ovary, larva, embryo, testis and skin,
   and none in heart, intestine, liver, mesonephros, muscle or gill, although Bgee samples all of these in gar
   ([bgee_gar_coverage.txt](../../../../genes/DANRE/agxta/agxta-bioinformatics/bgee_gar_coverage.txt)). This
   resembles slc7a10b. But mammalian Asc-1 is also expressed outside the nervous system
-  [PMID:10734121 "Asc-1 mRNA was detected in the brain, lung, small intestine, and placenta."],
+  [source: PMID:10734121 "Asc-1 mRNA was detected in the brain, lung, small intestine, and placenta."],
   so the broad slc7a10a pattern could be ancestral and missed in gar, or a teleost gain.
 
 The copies differ clearly in level and breadth, but whether this is a partition of an ancestral pattern, a gain of
@@ -105,14 +105,14 @@ tissues by slc7a10a, or a decline of slc7a10b cannot be told from bulk data.
 **slc7a10a.** None.
 
 **slc7a10b.** A loss-of-function line was overfed for two months:
-[PMID:33408126 "Concordantly, loss of Slc7a10 function in zebrafish in vivo accelerates diet-induced body weight gain and adipocyte enlargement."]
-[PMID:36172277 "Compared to wildtypes, the fish with impaired Slc7a10b function gained 38% more body weight and had on average 49% larger visceral adipocytes"]
+[source: PMID:33408126 "Concordantly, loss of Slc7a10 function in zebrafish in vivo accelerates diet-induced body weight gain and adipocyte enlargement."]
+[source: PMID:36172277 "Compared to wildtypes, the fish with impaired Slc7a10b function gained 38% more body weight and had on average 49% larger visceral adipocytes"]
 The authors note that the line keeps slc7a10a:
-[PMID:36172277 "Because two isoforms of Slc7a10 exist in zebrafish (Slc7a10a as well as Slc7a10b), this model should be considered a partial global knockout of Slc7a10."]
+[source: PMID:36172277 "Because two isoforms of Slc7a10 exist in zebrafish (Slc7a10a as well as Slc7a10b), this model should be considered a partial global knockout of Slc7a10."]
 The primary paper is cached as abstract only, so the allele type (and whether it could trigger transcriptional
 adaptation of slc7a10a) is not recorded here. No double mutant, slc7a10a mutant, rescue or cross-rescue has been
 reported. Neither copy has been tested for the glycinergic (startle, motor) role that makes mouse Slc7a10 essential:
-[PMID:25755256 "Asc-1 works as a glycine and L-serine transporter, and its transport activity is required for the subsequent conversion of L-serine into glycine in vivo."]
+[source: PMID:25755256 "Asc-1 works as a glycine and L-serine transporter, and its transport activity is required for the subsequent conversion of L-serine into glycine in vivo."]
 
 ## 5. Fate classification
 

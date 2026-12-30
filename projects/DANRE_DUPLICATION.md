@@ -102,8 +102,8 @@ ways:
     for each call.
   - `DANRE_DUPLICATION/panther_paralog_branch_counts.tsv`: zebrafish–zebrafish
     paralog pairs per duplication branch.
-- `scripts/check_quotes.py` checks that every `[PMID:N "quote"]` in the project
-  notes is verbatim in the cached publication (ignoring whitespace differences).
+- `just validate-quotes` checks that every `[source: PMID:N "quote"]` in the project
+  pages is verbatim in the cached publication.
 
 ### How TGD pairs are called from PANTHER
 
