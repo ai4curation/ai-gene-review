@@ -18,6 +18,7 @@ from ai_gene_review.alphafold.afdb import (
     AlphafoldUnavailable,
     load_confidence,
     load_prediction,
+    load_uniprot_path,
 )
 from ai_gene_review.alphafold.features import (
     band_fractions,
@@ -224,6 +225,30 @@ def build_report(
     )
 
 
+def _report_from_record(
+    record: ProteinRecord,
+    *,
+    gene: str | None,
+    organism: str | None,
+    cache_dir: Path | None,
+    feature_types: tuple[str, ...],
+) -> StructuralEvidenceReport:
+    """Build the report for a record whose model is already cached."""
+    confidence = load_confidence(record.accession, cache_dir)
+    try:
+        entry: AlphafoldEntry | None = load_prediction(record.accession, cache_dir)
+    except AlphafoldUnavailable:
+        entry = None
+    return build_report(
+        record,
+        confidence,
+        entry=entry,
+        gene=gene,
+        organism=organism,
+        feature_types=feature_types,
+    )
+
+
 def report_for_gene(
     organism: str,
     gene: str,
@@ -238,18 +263,33 @@ def report_for_gene(
         raise FileNotFoundError(
             f"{uniprot} not found; run `just fetch-gene {organism} {gene}` first"
         )
-    record = read_uniprot(uniprot)
-    confidence = load_confidence(record.accession, cache_dir)
-    try:
-        entry: AlphafoldEntry | None = load_prediction(record.accession, cache_dir)
-    except AlphafoldUnavailable:
-        entry = None
-    return build_report(
-        record,
-        confidence,
-        entry=entry,
+    return _report_from_record(
+        read_uniprot(uniprot),
         gene=gene,
         organism=organism,
+        cache_dir=cache_dir,
+        feature_types=feature_types,
+    )
+
+
+def report_for_accession(
+    accession: str,
+    *,
+    cache_dir: Path | None = None,
+    feature_types: tuple[str, ...] = REVIEW_FEATURE_TYPES,
+) -> StructuralEvidenceReport:
+    """Build the report for an accession with no folder under ``genes/``.
+
+    Reads the UniProt record from the AFDB cache rather than from a gene folder,
+    so a rule member can be reported on without a review being created for it.
+    The report is identical in every other way, caveats included, and carries no
+    ``gene`` or ``organism``: nothing here knows them.
+    """
+    return _report_from_record(
+        read_uniprot(load_uniprot_path(accession, cache_dir)),
+        gene=None,
+        organism=None,
+        cache_dir=cache_dir,
         feature_types=feature_types,
     )
 

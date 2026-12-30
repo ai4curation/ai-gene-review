@@ -36,8 +36,29 @@ cache, so a report is reproducible offline once the model is downloaded. Models
 are large and immutable per AFDB version, so the cache lives in the git-ignored
 `.cache/alphafold/<ACCESSION>/` and is **never** committed beside the gene.
 
-The accession comes from the gene folder's cached UniProt record, so run
-`just fetch-gene <organism> <gene>` first.
+## Two ways to name the protein
+
+Each command takes **either** a gene folder **or** a bare UniProt accession:
+
+```bash
+just afdb-fetch human PTEN   # gene folder: the accession comes from PTEN-uniprot.txt
+just afdb-fetch P9WIE5       # bare accession: no folder under genes/ needed
+```
+
+For the gene form the accession is read from the folder's cached UniProt record,
+so run `just fetch-gene <organism> <gene>` first. For the accession form there is
+no such record, so `afdb-fetch` caches the UniProt flat file next to the model
+(`.cache/alphafold/<ACC>/<ACC>-uniprot.txt`) and `afdb-report` reads it from there;
+`afdb-cache-status` reports both files, since the model alone is not enough to run
+a report. A gene folder's own record always wins over the cached copy: it is the
+record the review was written against.
+
+The accession form exists for the proteins a **rule** review covers. An ARBA or
+UniRule condition set names UniProt accessions, and most of its members have no
+gene folder here — creating one per member to look at a structure would be
+backwards. Pass the canonical accession: AFDB keys on it, so `P60484-2` is
+rejected with the accession to use instead (which isoform the model was actually
+built on is a report caveat, not something the argument can state).
 
 ## What a report contains
 
@@ -74,6 +95,15 @@ disordered C-terminal regulatory tail, against `very_high` coverage of 46-281. T
 comes out `well_ordered` at mean 95.2, and the catalytic Cys124 `ACT_SITE` sits in
 that confident core — which is the shape of result that makes the check worth
 running on a gene whose catalytic claim is contested.
+
+`just afdb-report P9WIE5` is the accession form on a rule member: *M. tuberculosis*
+KatG, catalase-peroxidase, which has no folder under `genes/`. AFDB v6 models all
+740 residues at mean pLDDT 96.06, with one `very_low` span at 1-23 and `very_high`
+coverage of 24-740. All four curated catalytic features — the Arg104 transition-state
+stabiliser and His108 proton acceptor that `HAMAP-Rule:MF_01961` asserts, the His270
+axial heme ligand, and the Trp321 radical intermediate — come out `well_ordered`.
+Which is the limit restated: the model places the rule's features confidently, and
+says nothing about whether the rule should assert them.
 
 ## Using it in a gene review
 

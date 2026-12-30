@@ -4,6 +4,12 @@ Models are large and immutable for a given AFDB version, so they are cached unde
 the git-ignored ``.cache/alphafold/`` rather than committed beside the gene. Every
 read path works offline once the cache is warm, which is what lets the feature
 checks run in tests and in a sandbox without network.
+
+For a protein with no folder under ``genes/`` -- a rule member, say -- the cache
+also holds the UniProt flat file the features are read from, so that form of the
+report is offline once warm in the same way. A gene folder's own
+``GENE-uniprot.txt`` is always preferred over this copy: it is the record the
+review was written against.
 """
 
 from __future__ import annotations
@@ -16,6 +22,7 @@ from ai_gene_review.alphafold.features import parse_pdb_confidence
 from ai_gene_review.alphafold.models import AlphafoldEntry, StructureConfidence
 
 PREDICTION_API = "https://alphafold.ebi.ac.uk/api/prediction/{accession}"
+UNIPROT_TXT = "https://rest.uniprot.org/uniprotkb/{accession}.txt"
 DEFAULT_TIMEOUT = 60
 
 
@@ -45,6 +52,15 @@ def prediction_path(accession: str, cache_dir: Path | None = None) -> Path:
 def model_path(accession: str, cache_dir: Path | None = None) -> Path:
     """Cached PDB model for one accession."""
     return entry_dir(accession, cache_dir) / f"AF-{accession}-model.pdb"
+
+
+def uniprot_path(accession: str, cache_dir: Path | None = None) -> Path:
+    """Cached UniProt flat file for an accession with no folder under ``genes/``.
+
+    >>> uniprot_path("P60484", Path("/tmp/afdb")).as_posix()
+    '/tmp/afdb/P60484/P60484-uniprot.txt'
+    """
+    return entry_dir(accession, cache_dir) / f"{accession}-uniprot.txt"
 
 
 def entry_from_payload(payload: Any, accession: str) -> AlphafoldEntry:
@@ -133,6 +149,40 @@ def fetch_model(
     text = _get(entry.model_url)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
+    return path
+
+
+def fetch_uniprot_record(
+    accession: str, *, cache_dir: Path | None = None, refresh: bool = False
+) -> Path:
+    """Cache the UniProt flat file for an accession and return its path.
+
+    Goes through :mod:`ai_gene_review.uniprot_http`, so a loop over the members
+    of a rule is paced and retried like every other UniProt caller here.
+    """
+    path = uniprot_path(accession, cache_dir)
+    if not refresh and path.is_file():
+        return path
+    from ai_gene_review import uniprot_http
+
+    url = UNIPROT_TXT.format(accession=accession)
+    response = uniprot_http.requests_get(url, timeout=DEFAULT_TIMEOUT)
+    if response.status_code == 404:
+        raise AlphafoldUnavailable(f"UniProtKB has no entry for {accession}")
+    response.raise_for_status()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(response.text, encoding="utf-8")
+    return path
+
+
+def load_uniprot_path(accession: str, cache_dir: Path | None = None) -> Path:
+    """The cached UniProt flat file for an accession; never reaches the network."""
+    path = uniprot_path(accession, cache_dir)
+    if not path.is_file():
+        raise AlphafoldUnavailable(
+            f"no cached UniProt record for {accession} at {path}; "
+            f"run `ai-gene-review alphafold fetch {accession}` first"
+        )
     return path
 
 
