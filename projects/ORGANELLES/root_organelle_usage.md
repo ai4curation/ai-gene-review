@@ -8,103 +8,103 @@ is_a/part_of descendant of the same organelle.
 
 | organelle | rows | genes | genes w/ sub-compartment | % | rows w/o sub-compartment |
 |---|---|---|---|---|---|
-| mitochondrion (GO:0005739) | 3037 | 1051 | 702 | 67 | 720 |
-| nucleus (GO:0005634) | 5657 | 2076 | 829 | 40 | 2587 |
-| endoplasmic reticulum (GO:0005783) | 1103 | 584 | 401 | 69 | 282 |
-| Golgi apparatus (GO:0005794) | 493 | 311 | 172 | 55 | 194 |
-| lysosome (GO:0005764) | 280 | 118 | 75 | 64 | 73 |
-| peroxisome (GO:0005777) | 317 | 121 | 53 | 44 | 123 |
-| endosome (GO:0005768) | 198 | 131 | 86 | 66 | 71 |
-| chloroplast (GO:0009507) | 144 | 98 | 21 | 21 | 95 |
-| vacuole (GO:0005773) | 29 | 25 | 7 | 28 | 20 |
-| autophagosome (GO:0005776) | 88 | 50 | 16 | 32 | 48 |
+| mitochondrion (GO:0005739) | 4394 | 1538 | 997 | 65 | 1087 |
+| nucleus (GO:0005634) | 9915 | 3483 | 1624 | 47 | 3866 |
+| endoplasmic reticulum (GO:0005783) | 1749 | 960 | 658 | 69 | 459 |
+| Golgi apparatus (GO:0005794) | 890 | 529 | 285 | 54 | 357 |
+| lysosome (GO:0005764) | 443 | 196 | 114 | 58 | 136 |
+| peroxisome (GO:0005777) | 455 | 180 | 84 | 47 | 179 |
+| endosome (GO:0005768) | 357 | 236 | 149 | 63 | 125 |
+| chloroplast (GO:0009507) | 303 | 176 | 63 | 36 | 132 |
+| vacuole (GO:0005773) | 62 | 47 | 25 | 53 | 26 |
+| autophagosome (GO:0005776) | 133 | 83 | 24 | 29 | 81 |
 
 ## mitochondrion (GO:0005739)
 
-- Actions (all rows): {'ACCEPT': 2050, 'KEEP_AS_NON_CORE': 668, 'MARK_AS_OVER_ANNOTATED': 166, 'REMOVE': 53, 'MODIFY': 48, 'UNDECIDED': 35, 'TOO_GENERAL': 12, 'NEW': 5}
-- Evidence (all rows): {'IDA': 735, 'HDA': 578, 'IEA': 517, 'IBA': 428, 'HTP': 400, 'ISS': 96, 'EXP': 63, 'TAS': 62, 'NAS': 44, 'ISO': 33, 'IMP': 27, 'RCA': 20, 'ISM': 17, 'IC': 9, 'IPI': 7, 'IGI': 1}
-- Sub-compartment kinds, by gene: {'membrane': 297, 'lumen': 261, 'lumen+membrane': 112, 'membrane+other': 15, 'lumen+other': 14, 'lumen+membrane+other': 2, 'other': 1}
-- Rows with no sub-compartment, actions: {'ACCEPT': 330, 'KEEP_AS_NON_CORE': 205, 'MARK_AS_OVER_ANNOTATED': 99, 'REMOVE': 52, 'UNDECIDED': 29, 'NEW': 5}
-- Rows with no sub-compartment, evidence: {'HDA': 207, 'IEA': 156, 'IDA': 109, 'IBA': 94, 'ISS': 40, 'HTP': 35, 'EXP': 19, 'ISO': 15, 'ISM': 13, 'TAS': 12, 'NAS': 9, 'IMP': 6, 'RCA': 2, 'IPI': 2, 'IC': 1}
-- Example genes with only the root term: ARATH/ABCG36, ARATH/BIK1, ARATH/CER1, ARATH/CLV3, ARATH/CRN, ARATH/CUT1, ARATH/CYP71A13, ARATH/ERECTA, ARATH/FLD, ARATH/FVE, ARATH/GIP1, ARATH/GSTF6, ARATH/GSTU20, ARATH/HKT1, ARATH/KAO2, ARATH/KCR1, ARATH/LCYB, ARATH/LYM2, ARATH/MKK5, ARATH/PAS2, ARATH/PRR7, ARATH/SUR1, ARATH/VAL1, CHICK/GLDC, DANRE/agxtb
+- Actions (all rows): {'ACCEPT': 3103, 'KEEP_AS_NON_CORE': 805, 'MARK_AS_OVER_ANNOTATED': 218, 'MODIFY': 157, 'REMOVE': 47, 'UNDECIDED': 46, 'NEW': 9, 'TOO_GENERAL': 8, 'PENDING': 1}
+- Evidence (all rows): {'IDA': 1013, 'IEA': 814, 'HDA': 776, 'IBA': 641, 'HTP': 566, 'ISS': 150, 'EXP': 110, 'TAS': 82, 'ISO': 75, 'NAS': 56, 'IMP': 37, 'ISM': 28, 'RCA': 24, 'IC': 10, 'IPI': 7, 'IGI': 3, 'ISA': 2}
+- Sub-compartment kinds, by gene: {'lumen': 425, 'membrane': 383, 'lumen+membrane': 148, 'membrane+other': 19, 'lumen+other': 16, 'other': 4, 'lumen+membrane+other': 2}
+- Rows with no sub-compartment, actions: {'ACCEPT': 507, 'KEEP_AS_NON_CORE': 341, 'MARK_AS_OVER_ANNOTATED': 147, 'REMOVE': 47, 'UNDECIDED': 36, 'NEW': 9}
+- Rows with no sub-compartment, evidence: {'HDA': 269, 'IEA': 265, 'IDA': 174, 'IBA': 157, 'HTP': 55, 'ISS': 54, 'EXP': 34, 'ISO': 24, 'ISM': 15, 'TAS': 12, 'NAS': 11, 'IMP': 10, 'IGI': 2, 'IPI': 2, 'ISA': 1, 'IC': 1, 'RCA': 1}
+- Example genes with only the root term: 9FUNG/SUCLG2__A0A9P6TY68, AEDAE/KAT, ARATH/ABCG36, ARATH/AGT1, ARATH/ALAAT1, ARATH/ASP2, ARATH/BIK1, ARATH/CAT2, ARATH/CER1, ARATH/CLV3, ARATH/CRN, ARATH/CUT1, ARATH/CYP71A13, ARATH/ERECTA, ARATH/FLD, ARATH/FPS1, ARATH/FTSH12__Q9SAJ3, ARATH/FVE, ARATH/GGAT2, ARATH/GIP1, ARATH/GLN2, ARATH/GLYK, ARATH/GSTF6, ARATH/GSTU20, ARATH/HKT1
 
 ## nucleus (GO:0005634)
 
-- Actions (all rows): {'ACCEPT': 4100, 'KEEP_AS_NON_CORE': 1256, 'MARK_AS_OVER_ANNOTATED': 110, 'UNDECIDED': 70, 'REMOVE': 60, 'MODIFY': 34, 'NEW': 27}
-- Evidence (all rows): {'IDA': 1749, 'IEA': 1533, 'IBA': 841, 'EXP': 415, 'HDA': 405, 'ISS': 186, 'NAS': 144, 'ISM': 131, 'ISO': 92, 'TAS': 82, 'IC': 38, 'IMP': 28, 'IPI': 9, 'IGI': 3, 'IEP': 1}
-- Sub-compartment kinds, by gene: {'lumen': 460, 'lumen+other': 194, 'other': 127, 'membrane': 15, 'lumen+membrane+other': 13, 'lumen+membrane': 12, 'membrane+other': 8}
-- Rows with no sub-compartment, actions: {'ACCEPT': 1504, 'KEEP_AS_NON_CORE': 851, 'MARK_AS_OVER_ANNOTATED': 97, 'REMOVE': 57, 'UNDECIDED': 52, 'NEW': 23, 'MODIFY': 3}
-- Rows with no sub-compartment, evidence: {'IEA': 797, 'IDA': 575, 'IBA': 473, 'HDA': 305, 'EXP': 119, 'ISM': 109, 'ISS': 98, 'ISO': 36, 'TAS': 31, 'NAS': 23, 'IC': 10, 'IMP': 5, 'IPI': 3, 'IGI': 2, 'IEP': 1}
-- Example genes with only the root term: 9POAL/NCGR_LOCUS1765, 9POAL/NCGR_LOCUS27674, ARATH/ABCB19, ARATH/ABI1, ARATH/ABI5, ARATH/AFB2, ARATH/AG, ARATH/AGO1, ARATH/AHK3, ARATH/AHK4, ARATH/AHP1, ARATH/AP1, ARATH/AP2, ARATH/AP3, ARATH/ARF19, ARATH/ARF5, ARATH/ARF7, ARATH/ARR1, ARATH/ARR12, ARATH/ARR5, ARATH/AT1G32330, ARATH/AT1G74310, ARATH/AT2G26150, ARATH/AT3G02990, ARATH/AT4G17750
+- Actions (all rows): {'ACCEPT': 7054, 'KEEP_AS_NON_CORE': 2063, 'MARK_AS_OVER_ANNOTATED': 222, 'MODIFY': 214, 'UNDECIDED': 139, 'TOO_GENERAL': 114, 'REMOVE': 60, 'NEW': 39, 'PENDING': 10}
+- Evidence (all rows): {'IDA': 2843, 'IEA': 2702, 'IBA': 1513, 'EXP': 930, 'HDA': 518, 'ISS': 372, 'NAS': 293, 'ISO': 241, 'ISM': 181, 'TAS': 180, 'IC': 63, 'IMP': 55, 'IPI': 17, 'IGI': 5, 'IEP': 1, 'HTP': 1}
+- Sub-compartment kinds, by gene: {'lumen': 990, 'lumen+other': 368, 'other': 189, 'lumen+membrane+other': 23, 'lumen+membrane': 23, 'membrane': 20, 'membrane+other': 11}
+- Rows with no sub-compartment, actions: {'ACCEPT': 2197, 'KEEP_AS_NON_CORE': 1261, 'MARK_AS_OVER_ANNOTATED': 196, 'UNDECIDED': 109, 'REMOVE': 59, 'NEW': 35, 'PENDING': 6, 'MODIFY': 3}
+- Rows with no sub-compartment, evidence: {'IEA': 1228, 'IDA': 814, 'IBA': 720, 'HDA': 385, 'EXP': 216, 'ISS': 172, 'ISM': 151, 'ISO': 69, 'TAS': 50, 'NAS': 29, 'IC': 15, 'IMP': 9, 'IPI': 4, 'IGI': 2, 'IEP': 1, 'HTP': 1}
+- Example genes with only the root term: 9POAL/NCGR_LOCUS1765, 9POAL/NCGR_LOCUS27674, ABRPR/A0A8B8L1Z3, AEDAE/Arg, ARATH/ABCB1, ARATH/ABCB19, ARATH/ABCB4, ARATH/ABF2, ARATH/ABI1, ARATH/ABI5, ARATH/AFB2, ARATH/AG, ARATH/AGO1, ARATH/AHK3, ARATH/AHK4, ARATH/AHP1, ARATH/ALAAT1, ARATH/AP1, ARATH/AP2, ARATH/AP3, ARATH/ARF19, ARATH/ARF5, ARATH/ARF7, ARATH/ARR1, ARATH/ARR12
 
 ## endoplasmic reticulum (GO:0005783)
 
-- Actions (all rows): {'ACCEPT': 814, 'KEEP_AS_NON_CORE': 235, 'MARK_AS_OVER_ANNOTATED': 19, 'MODIFY': 15, 'UNDECIDED': 12, 'NEW': 5, 'REMOVE': 3}
-- Evidence (all rows): {'IDA': 368, 'IEA': 255, 'IBA': 169, 'HDA': 159, 'ISS': 47, 'TAS': 35, 'EXP': 33, 'ISO': 16, 'NAS': 12, 'IMP': 5, 'IGI': 2, 'IC': 2}
-- Sub-compartment kinds, by gene: {'membrane': 313, 'membrane+other': 27, 'lumen': 27, 'lumen+other': 16, 'lumen+membrane': 7, 'lumen+membrane+other': 7, 'other': 4}
-- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 134, 'ACCEPT': 118, 'MARK_AS_OVER_ANNOTATED': 13, 'UNDECIDED': 9, 'NEW': 5, 'REMOVE': 3}
-- Rows with no sub-compartment, evidence: {'IEA': 101, 'IDA': 83, 'IBA': 33, 'HDA': 21, 'EXP': 17, 'ISS': 15, 'TAS': 6, 'ISO': 4, 'IGI': 1, 'IC': 1}
-- Example genes with only the root term: ARATH/AGO1, ARATH/FAE1, ARATH/FT, ARATH/GA3, ARATH/PIN2, ASPRC/fogD, CANAL/JEM1, DANRE/prom1a, DANRE/tlr21, DANRE/tomt, DANRE/ufsp2, DERPT/Derp23, DESRO/K9J287, DICDI/acrA, DICDI/pdsA, DICDI/tlcd4b, DROME/Buffy, DROME/CG3631, DROME/Kpc2, DROME/P58IPK, DROME/Prx4, DROME/Tango5, DROME/alpha-Man-Ia, HETGA/Cd44, HORSE/MTMR9
+- Actions (all rows): {'ACCEPT': 1178, 'KEEP_AS_NON_CORE': 337, 'MARK_AS_OVER_ANNOTATED': 95, 'MODIFY': 71, 'UNDECIDED': 32, 'REMOVE': 13, 'NEW': 12, 'TOO_GENERAL': 10, 'PENDING': 1}
+- Evidence (all rows): {'IDA': 565, 'IEA': 422, 'IBA': 278, 'HDA': 205, 'ISS': 83, 'EXP': 57, 'ISO': 49, 'TAS': 46, 'NAS': 21, 'IMP': 13, 'IGI': 3, 'IC': 3, 'HTP': 2, 'IPI': 2}
+- Sub-compartment kinds, by gene: {'membrane': 495, 'membrane+other': 55, 'lumen': 50, 'lumen+other': 24, 'lumen+membrane': 15, 'other': 10, 'lumen+membrane+other': 9}
+- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 207, 'ACCEPT': 124, 'MARK_AS_OVER_ANNOTATED': 75, 'UNDECIDED': 29, 'REMOVE': 12, 'NEW': 11, 'PENDING': 1}
+- Rows with no sub-compartment, evidence: {'IEA': 143, 'IDA': 131, 'IBA': 57, 'ISS': 34, 'HDA': 26, 'EXP': 24, 'ISO': 22, 'TAS': 11, 'NAS': 4, 'IGI': 2, 'HTP': 2, 'IC': 1, 'IMP': 1, 'IPI': 1}
+- Example genes with only the root term: AEDAE/CPB1, ARATH/ABCB1, ARATH/AGO1, ARATH/CSLD3, ARATH/FAE1, ARATH/FKBP42, ARATH/FT, ARATH/GA3, ARATH/GDCH, ARATH/MNS1, ARATH/MVP1, ARATH/PIN2, ARATH/PIN3, ARATH/SDG7, ARATH/UGT73C5, ASPFU/erg6, ASPRC/fogD, CANAL/ERG6, CANAL/JEM1, CANAR/ERG6, CANGA/ERG6, CRYN9/ERG6, DANRE/acbd6, DANRE/prom1a, DANRE/tlr21
 
 ## Golgi apparatus (GO:0005794)
 
-- Actions (all rows): {'ACCEPT': 247, 'KEEP_AS_NON_CORE': 184, 'MARK_AS_OVER_ANNOTATED': 22, 'MODIFY': 20, 'UNDECIDED': 11, 'NEW': 7, 'REMOVE': 2}
-- Evidence (all rows): {'IDA': 178, 'IEA': 169, 'IBA': 47, 'ISS': 28, 'HDA': 25, 'EXP': 17, 'TAS': 15, 'ISO': 8, 'IMP': 3, 'NAS': 2, 'IPI': 1}
-- Sub-compartment kinds, by gene: {'membrane': 103, 'membrane+other': 36, 'other': 30, 'lumen+membrane+other': 1, 'lumen+membrane': 1, 'lumen+other': 1}
-- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 109, 'ACCEPT': 46, 'MARK_AS_OVER_ANNOTATED': 21, 'UNDECIDED': 10, 'NEW': 6, 'REMOVE': 2}
-- Rows with no sub-compartment, evidence: {'IEA': 70, 'IDA': 67, 'IBA': 12, 'TAS': 11, 'HDA': 10, 'EXP': 8, 'ISS': 7, 'ISO': 5, 'NAS': 2, 'IMP': 1, 'IPI': 1}
-- Example genes with only the root term: ARATH/AT5G02500, ARATH/AUX1, ARATH/BIK1, ARATH/MLO2, ARATH/RBOHD, ARATH/RCA, DANRE/tomt, DORPE/AP180, DROME/BicD, DROME/CG33116, DROME/CG3631, DROME/Fer1HCH, DROME/Fer2LCH, DROME/NTPase, PANPA/A0A2R9CAF4, SALRS/jumble, SCHPO/ade3, SCHPO/alg6, SCHPO/ayr1, SCHPO/dca7, SCHPO/erg26, SCHPO/erg31, human/ABCA1, human/ACTL7A, human/ADRB2
+- Actions (all rows): {'ACCEPT': 387, 'KEEP_AS_NON_CORE': 321, 'MODIFY': 72, 'MARK_AS_OVER_ANNOTATED': 54, 'UNDECIDED': 38, 'NEW': 15, 'REMOVE': 3}
+- Evidence (all rows): {'IDA': 323, 'IEA': 284, 'IBA': 89, 'ISS': 48, 'HDA': 38, 'EXP': 34, 'ISO': 30, 'TAS': 22, 'NAS': 9, 'IMP': 4, 'IPI': 4, 'ISM': 3, 'IC': 2}
+- Sub-compartment kinds, by gene: {'membrane': 172, 'membrane+other': 60, 'other': 41, 'lumen': 7, 'lumen+membrane+other': 3, 'lumen+membrane': 1, 'lumen+other': 1}
+- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 205, 'ACCEPT': 51, 'MARK_AS_OVER_ANNOTATED': 47, 'UNDECIDED': 37, 'NEW': 14, 'REMOVE': 3}
+- Rows with no sub-compartment, evidence: {'IEA': 120, 'IDA': 116, 'IBA': 22, 'EXP': 22, 'ISO': 21, 'ISS': 20, 'TAS': 17, 'HDA': 11, 'NAS': 3, 'IC': 2, 'IPI': 2, 'IMP': 1}
+- Example genes with only the root term: AEDAE/FERH, ARATH/AT5G02500, ARATH/AUX1, ARATH/BIK1, ARATH/MLO2, ARATH/RBOHD, ARATH/RCA, CRYN9/CHS3, CRYN9/ERG6, DANRE/tomt, DORPE/AP180, DROME/Atf6, DROME/BicD, DROME/CG33116, DROME/CG3631, DROME/Fer1HCH, DROME/Fer2LCH, DROME/NTPase, DROME/park, DROME/puc, EQUAS/APP, HORSE/APP, PANPA/A0A2R9CAF4, SALRS/jumble, SCHPO/ade3
 
 ## lysosome (GO:0005764)
 
-- Actions (all rows): {'ACCEPT': 216, 'KEEP_AS_NON_CORE': 46, 'MODIFY': 14, 'MARK_AS_OVER_ANNOTATED': 2, 'NEW': 2}
-- Evidence (all rows): {'IDA': 106, 'IEA': 79, 'IBA': 29, 'EXP': 16, 'TAS': 13, 'ISS': 11, 'ISO': 10, 'NAS': 7, 'IMP': 7, 'IPI': 2}
-- Sub-compartment kinds, by gene: {'membrane': 28, 'lumen': 21, 'lumen+membrane': 10, 'other': 9, 'lumen+other': 4, 'membrane+other': 3}
-- Rows with no sub-compartment, actions: {'ACCEPT': 39, 'KEEP_AS_NON_CORE': 31, 'NEW': 2, 'MARK_AS_OVER_ANNOTATED': 1}
-- Rows with no sub-compartment, evidence: {'IEA': 28, 'IDA': 22, 'IBA': 7, 'ISS': 5, 'EXP': 5, 'ISO': 4, 'TAS': 1, 'NAS': 1}
-- Example genes with only the root term: ANOGA/psidin, DANRE/fgf8a, DANRE/tpp1, DROME/N, HETGA/Has2, HETGA/Hyal2, human/ADA, human/ADRB2, human/ANK2, human/AP5Z1, human/APP, human/ARRDC3, human/ARSI, human/BACE1, human/BCL10, human/CRYAB, human/CXCR4, human/EPG5, human/GABARAP, human/IL4I1, human/LRIG1, human/MYO5A, human/NBR1, human/PLD4, human/RAB7B
+- Actions (all rows): {'ACCEPT': 286, 'KEEP_AS_NON_CORE': 88, 'MODIFY': 33, 'MARK_AS_OVER_ANNOTATED': 18, 'UNDECIDED': 11, 'NEW': 5, 'REMOVE': 1, 'TOO_GENERAL': 1}
+- Evidence (all rows): {'IDA': 173, 'IEA': 122, 'IBA': 38, 'ISS': 28, 'ISO': 24, 'EXP': 21, 'TAS': 17, 'NAS': 8, 'IMP': 8, 'HDA': 2, 'IPI': 2}
+- Sub-compartment kinds, by gene: {'membrane': 52, 'lumen': 28, 'lumen+membrane': 13, 'other': 10, 'lumen+other': 6, 'membrane+other': 4, 'lumen+membrane+other': 1}
+- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 67, 'ACCEPT': 35, 'MARK_AS_OVER_ANNOTATED': 17, 'UNDECIDED': 10, 'NEW': 5, 'REMOVE': 1, 'MODIFY': 1}
+- Rows with no sub-compartment, evidence: {'IEA': 49, 'IDA': 33, 'ISS': 17, 'ISO': 11, 'IBA': 9, 'EXP': 9, 'TAS': 4, 'NAS': 2, 'HDA': 2}
+- Example genes with only the root term: AEDAE/FERH, ANOGA/psidin, DANRE/arsk, DANRE/fgf8a, DANRE/tpp1, DROME/N, HETGA/Has2, HETGA/Hyal2, IXOSC/LTOR5, human/ACE, human/ACP4, human/ACP5, human/ADA, human/ADRB2, human/ANK2, human/AP5Z1, human/APP, human/ARRDC3, human/ARSD, human/ARSI, human/BACE1, human/BCAT1, human/BCL10, human/CRYAB, human/CXCR4
 
 ## peroxisome (GO:0005777)
 
-- Actions (all rows): {'ACCEPT': 225, 'KEEP_AS_NON_CORE': 49, 'MARK_AS_OVER_ANNOTATED': 17, 'REMOVE': 9, 'MODIFY': 8, 'UNDECIDED': 7, 'NEW': 2}
-- Evidence (all rows): {'IDA': 150, 'IEA': 64, 'IBA': 43, 'ISS': 20, 'EXP': 12, 'ISO': 7, 'HDA': 6, 'ISM': 6, 'IMP': 4, 'NAS': 4, 'TAS': 1}
-- Sub-compartment kinds, by gene: {'lumen': 26, 'membrane': 22, 'lumen+membrane': 5}
-- Rows with no sub-compartment, actions: {'ACCEPT': 51, 'KEEP_AS_NON_CORE': 37, 'MARK_AS_OVER_ANNOTATED': 17, 'REMOVE': 9, 'UNDECIDED': 7, 'NEW': 2}
-- Rows with no sub-compartment, evidence: {'IDA': 38, 'IEA': 27, 'IBA': 26, 'ISS': 11, 'HDA': 6, 'ISM': 5, 'EXP': 4, 'ISO': 3, 'IMP': 2, 'TAS': 1}
-- Example genes with only the root term: ARATH/TGG1, ARATH/TGG2, ARATH/UGT74C1, CANAL/GND1, DANRE/agxta, DANRE/agxtb, DANRE/uox, DANRE/urad, DROME/Acat1, DROME/Ccs, DROME/Ech1, DROME/Got1, DROME/Idh, DROME/Mdh1, DROME/Mtpalpha, NICAT/NaMPO1_candidate_AMO_3, SCHPO/SPCC1223.09, SCHPO/cbl1, SCHPO/erg8, SCHPO/pik3, SCHPO/pmp20, SCHPO/pnc1, human/ABCD4, human/ARL10, human/CD33
+- Actions (all rows): {'ACCEPT': 327, 'KEEP_AS_NON_CORE': 65, 'MARK_AS_OVER_ANNOTATED': 24, 'MODIFY': 15, 'REMOVE': 15, 'UNDECIDED': 8, 'NEW': 1}
+- Evidence (all rows): {'IDA': 192, 'IEA': 100, 'IBA': 66, 'ISS': 30, 'EXP': 18, 'HDA': 17, 'ISO': 12, 'ISM': 6, 'IMP': 6, 'NAS': 6, 'TAS': 2}
+- Sub-compartment kinds, by gene: {'lumen': 46, 'membrane': 28, 'lumen+membrane': 7, 'membrane+other': 2, 'lumen+membrane+other': 1}
+- Rows with no sub-compartment, actions: {'ACCEPT': 81, 'KEEP_AS_NON_CORE': 50, 'MARK_AS_OVER_ANNOTATED': 24, 'REMOVE': 15, 'UNDECIDED': 8, 'NEW': 1}
+- Rows with no sub-compartment, evidence: {'IDA': 48, 'IEA': 41, 'IBA': 35, 'ISS': 19, 'HDA': 16, 'ISO': 8, 'ISM': 5, 'EXP': 4, 'IMP': 2, 'TAS': 1}
+- Example genes with only the root term: AEDAE/AGT, AEDAE/HKT, AEDAE/UO, ARATH/AGT1, ARATH/BGLU18, ARATH/GGAT1, ARATH/GGAT2, ARATH/GLO1, ARATH/GLO2, ARATH/HPR, ARATH/MVD1, ARATH/MVD2, ARATH/PLP2, ARATH/PMK, ARATH/TGG1, ARATH/TGG2, ARATH/UGT74C1, ASPFU/erg8, CANAL/ERG8, CANAL/GND1, DANRE/agxta, DANRE/agxtb, DANRE/uox, DANRE/urad, DROME/Acat1
 
 ## endosome (GO:0005768)
 
-- Actions (all rows): {'ACCEPT': 126, 'KEEP_AS_NON_CORE': 58, 'MODIFY': 7, 'UNDECIDED': 5, 'NEW': 1, 'MARK_AS_OVER_ANNOTATED': 1}
-- Evidence (all rows): {'IDA': 70, 'IEA': 66, 'IBA': 23, 'ISS': 17, 'EXP': 8, 'ISO': 7, 'TAS': 5, 'HDA': 2}
-- Sub-compartment kinds, by gene: {'membrane': 33, 'membrane+other': 32, 'other': 16, 'lumen+membrane': 2, 'lumen': 1, 'lumen+other': 1, 'lumen+membrane+other': 1}
-- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 37, 'ACCEPT': 27, 'UNDECIDED': 5, 'NEW': 1, 'MARK_AS_OVER_ANNOTATED': 1}
-- Rows with no sub-compartment, evidence: {'IEA': 24, 'IDA': 22, 'IBA': 11, 'ISS': 6, 'TAS': 3, 'EXP': 2, 'ISO': 2, 'HDA': 1}
-- Example genes with only the root term: ARATH/AUX1, ARATH/CASPL1D1, ARATH/STM, DICDI/ptpC, DROME/AMPKalpha, DROME/Lkb1, DROME/Vps26, DROME/hbs, DROME/hh, DROME/neur, SCHPO/lsb6, SCHPO/pik3, SCHPO/vas2, human/ABCA1, human/ANKRD50, human/AP4E1, human/ARRDC5, human/ASTN1, human/ATP1A2, human/ATP6V1E1, human/BACE2, human/BIN1, human/BIRC6, human/C9orf72, human/CBLIF
+- Actions (all rows): {'ACCEPT': 182, 'KEEP_AS_NON_CORE': 110, 'MODIFY': 41, 'MARK_AS_OVER_ANNOTATED': 15, 'UNDECIDED': 4, 'TOO_GENERAL': 4, 'NEW': 1}
+- Evidence (all rows): {'IDA': 124, 'IEA': 115, 'IBA': 46, 'ISS': 24, 'ISO': 17, 'EXP': 12, 'TAS': 10, 'HDA': 5, 'IPI': 3, 'IMP': 1}
+- Sub-compartment kinds, by gene: {'membrane+other': 61, 'membrane': 55, 'other': 28, 'lumen+membrane': 2, 'lumen+membrane+other': 1, 'lumen+other': 1, 'lumen': 1}
+- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 72, 'ACCEPT': 33, 'MARK_AS_OVER_ANNOTATED': 15, 'UNDECIDED': 4, 'NEW': 1}
+- Rows with no sub-compartment, evidence: {'IEA': 40, 'IDA': 37, 'IBA': 15, 'ISS': 10, 'TAS': 8, 'ISO': 8, 'HDA': 4, 'EXP': 2, 'IMP': 1}
+- Example genes with only the root term: ARATH/AUX1, ARATH/CASPL1D1, ARATH/CBL10, ARATH/CSLD3, ARATH/IRX10L, ARATH/MNS1, ARATH/STM, CANGA/ATG21, CANGA/HSV2, DANRE/astn1, DICDI/ptpC, DROME/AMPKalpha, DROME/Lkb1, DROME/Vps26, DROME/hbs, DROME/hh, DROME/neur, SCHPO/apl2, SCHPO/lsb6, SCHPO/pik3, SCHPO/vas2, XENTR/astn1, XENTR/astn2, human/ABCA1, human/ACE
 
 ## chloroplast (GO:0009507)
 
-- Actions (all rows): {'ACCEPT': 101, 'REMOVE': 23, 'KEEP_AS_NON_CORE': 9, 'MARK_AS_OVER_ANNOTATED': 6, 'UNDECIDED': 3, 'MODIFY': 2}
-- Evidence (all rows): {'IEA': 58, 'ISM': 44, 'HDA': 21, 'IDA': 10, 'IBA': 5, 'TAS': 4, 'ISS': 2}
-- Sub-compartment kinds, by gene: {'other': 13, 'membrane': 4, 'membrane+other': 4}
-- Rows with no sub-compartment, actions: {'ACCEPT': 60, 'REMOVE': 23, 'MARK_AS_OVER_ANNOTATED': 6, 'KEEP_AS_NON_CORE': 4, 'UNDECIDED': 2}
-- Rows with no sub-compartment, evidence: {'IEA': 48, 'ISM': 29, 'HDA': 6, 'IDA': 6, 'IBA': 3, 'ISS': 2, 'TAS': 1}
-- Example genes with only the root term: 9POAL/NCGR_LOCUS29329, ARATH/ABCG36, ARATH/APO1, ARATH/ARR1, ARATH/AT5G02500, ARATH/At1g67980, ARATH/BES1, ARATH/CYP79B2, ARATH/CYP79B3, ARATH/CYP79F1, ARATH/CYP79F2, ARATH/EBF2, ARATH/EDS1, ARATH/ESP, ARATH/F4JLB7, ARATH/FAE1, ARATH/FLD, ARATH/GA1, ARATH/GSTF6, ARATH/GSTU20, ARATH/ICS1, ARATH/KCR1, ARATH/LCYB, ARATH/LHP1, ARATH/LYK4
+- Actions (all rows): {'ACCEPT': 173, 'MODIFY': 50, 'REMOVE': 43, 'MARK_AS_OVER_ANNOTATED': 22, 'KEEP_AS_NON_CORE': 7, 'UNDECIDED': 6, 'TOO_GENERAL': 2}
+- Evidence (all rows): {'ISM': 94, 'IEA': 92, 'HDA': 71, 'IDA': 26, 'IBA': 11, 'ISS': 5, 'TAS': 4}
+- Sub-compartment kinds, by gene: {'other': 49, 'membrane+other': 9, 'membrane': 5}
+- Rows with no sub-compartment, actions: {'ACCEPT': 67, 'REMOVE': 43, 'MARK_AS_OVER_ANNOTATED': 15, 'UNDECIDED': 5, 'KEEP_AS_NON_CORE': 2}
+- Rows with no sub-compartment, evidence: {'IEA': 57, 'ISM': 53, 'HDA': 9, 'IDA': 6, 'IBA': 4, 'ISS': 2, 'TAS': 1}
+- Example genes with only the root term: 9POAL/NCGR_LOCUS29329, ARATH/ABCG36, ARATH/APG__Q9LU14, ARATH/APO1, ARATH/ARR1, ARATH/AT5G02500, ARATH/ATG12B, ARATH/ATG4B, ARATH/ATG9, ARATH/At1g67980, ARATH/BES1, ARATH/BGLU18, ARATH/CYP79B2, ARATH/CYP79B3, ARATH/CYP79F1, ARATH/CYP79F2, ARATH/DELTA-OAT, ARATH/EBF2, ARATH/EDS1, ARATH/ESP, ARATH/F4JLB7, ARATH/FAE1, ARATH/FLD, ARATH/GA1, ARATH/GGAT1
 
 ## vacuole (GO:0005773)
 
-- Actions (all rows): {'KEEP_AS_NON_CORE': 14, 'MARK_AS_OVER_ANNOTATED': 5, 'ACCEPT': 5, 'REMOVE': 3, 'MODIFY': 2}
-- Evidence (all rows): {'IEA': 13, 'NAS': 6, 'EXP': 4, 'IBA': 3, 'IDA': 2, 'HDA': 1}
-- Sub-compartment kinds, by gene: {'lumen+other': 3, 'other': 2, 'membrane+other': 1, 'membrane': 1}
-- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 11, 'MARK_AS_OVER_ANNOTATED': 5, 'REMOVE': 3, 'ACCEPT': 1}
-- Rows with no sub-compartment, evidence: {'IEA': 9, 'NAS': 6, 'IDA': 2, 'EXP': 2, 'HDA': 1}
-- Example genes with only the root term: ARATH/JAR1, ARATH/TFL1, GADMO/A0A8C5FPT8, NICAT/NaBBL1_candidate_FOX1_0, NICAT/NaBBL2_candidate_FOX1_2, NICAT/NaBBL_candidate_FOX1_4, NICAT/NaBBL_candidate_FOX2_2, NICAT/NaBBL_candidate_FOX2_4, SCHPO/ayr1, SOLTU/PATB1, yeast/ERG10, yeast/ERG19, yeast/ERG20, yeast/ERG8, yeast/ICL1, yeast/IDI1, yeast/MVD1, yeast/PAH1
+- Actions (all rows): {'KEEP_AS_NON_CORE': 16, 'MODIFY': 12, 'TOO_GENERAL': 11, 'MARK_AS_OVER_ANNOTATED': 10, 'ACCEPT': 7, 'UNDECIDED': 3, 'REMOVE': 3}
+- Evidence (all rows): {'IEA': 28, 'IBA': 8, 'EXP': 7, 'IDA': 6, 'NAS': 6, 'ISS': 3, 'HDA': 2, 'IMP': 1, 'TAS': 1}
+- Sub-compartment kinds, by gene: {'membrane+other': 8, 'membrane': 6, 'other': 5, 'lumen+other': 4, 'lumen+membrane+other': 2}
+- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 11, 'MARK_AS_OVER_ANNOTATED': 10, 'REMOVE': 3, 'UNDECIDED': 1, 'ACCEPT': 1}
+- Rows with no sub-compartment, evidence: {'IEA': 11, 'NAS': 6, 'IDA': 3, 'HDA': 2, 'ISS': 2, 'EXP': 2}
+- Example genes with only the root term: ARATH/GLDP2, ARATH/JAR1, ARATH/TFL1, EMENI/mstE, GADMO/A0A8C5FPT8, NICAT/NaBBL1_candidate_FOX1_0, NICAT/NaBBL2_candidate_FOX1_2, NICAT/NaBBL_candidate_FOX1_4, NICAT/NaBBL_candidate_FOX2_2, NICAT/NaBBL_candidate_FOX2_4, SCHPO/ayr1, SOLTU/PATB1, yeast/ERG10, yeast/ERG19, yeast/ERG20, yeast/ERG8, yeast/GLG1, yeast/GLG2, yeast/ICL1, yeast/IDI1, yeast/MVD1, yeast/PAH1
 
 ## autophagosome (GO:0005776)
 
-- Actions (all rows): {'ACCEPT': 60, 'KEEP_AS_NON_CORE': 24, 'MARK_AS_OVER_ANNOTATED': 2, 'REMOVE': 1, 'NEW': 1}
-- Evidence (all rows): {'IEA': 31, 'IDA': 29, 'IBA': 20, 'ISS': 5, 'NAS': 2, 'ISO': 1}
-- Sub-compartment kinds, by gene: {'membrane': 14, 'other': 2}
-- Rows with no sub-compartment, actions: {'ACCEPT': 25, 'KEEP_AS_NON_CORE': 20, 'MARK_AS_OVER_ANNOTATED': 2, 'REMOVE': 1}
-- Rows with no sub-compartment, evidence: {'IEA': 22, 'IBA': 14, 'IDA': 6, 'ISS': 3, 'NAS': 2, 'ISO': 1}
-- Example genes with only the root term: DICDI/atg1, DROME/Sting, PARTE/A0BFB4, SCHPO/atg13, SCHPO/atg5, SOLTU/JOKA2, human/AMBRA1, human/ATG13, human/ATG5, human/ATG9A, human/ATG9B, human/AUP1, human/BECN1, human/C9orf72, human/CLN3, human/FTH1, human/GRAMD1A, human/HTT, human/MEFV, human/NBR1, human/NCOA4, human/OPTN, human/PIK3C3, human/PIK3R4, human/TAX1BP1
+- Actions (all rows): {'ACCEPT': 77, 'KEEP_AS_NON_CORE': 47, 'UNDECIDED': 5, 'NEW': 2, 'MARK_AS_OVER_ANNOTATED': 1, 'REMOVE': 1}
+- Evidence (all rows): {'IEA': 46, 'IDA': 39, 'IBA': 34, 'ISS': 7, 'IMP': 3, 'ISO': 2, 'NAS': 2}
+- Sub-compartment kinds, by gene: {'membrane': 22, 'other': 2}
+- Rows with no sub-compartment, actions: {'KEEP_AS_NON_CORE': 43, 'ACCEPT': 30, 'UNDECIDED': 5, 'MARK_AS_OVER_ANNOTATED': 1, 'NEW': 1, 'REMOVE': 1}
+- Rows with no sub-compartment, evidence: {'IEA': 31, 'IBA': 27, 'IDA': 13, 'ISS': 4, 'IMP': 3, 'NAS': 2, 'ISO': 1}
+- Example genes with only the root term: ARATH/ATG101, ARATH/ATG13B, ARATH/ATG9, DANRE/atg13, DICDI/atg1, DROME/Atg13, DROME/Atg18a, DROME/Atg3, DROME/Atg9, DROME/Sting, PARTE/A0BFB4, SCHPO/atg13, SCHPO/atg5, SOLTU/JOKA2, human/AMBRA1, human/ATG13, human/ATG5, human/ATG9A, human/ATG9B, human/AUP1, human/BECN1, human/C9orf72, human/CCPG1, human/CLN3, human/FTH1

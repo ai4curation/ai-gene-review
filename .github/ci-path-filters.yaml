@@ -1,4 +1,4 @@
-# Shared by the independent validation and test jobs.
+# Read by the single Build and test job (validation and test-suite steps).
 src:
   - 'src/**'
   - 'tests/**'
@@ -12,6 +12,15 @@ src:
   # was structurally unable to catch what it exists to catch, and a
   # doc with four out-of-vocabulary tags merged green.
   - 'projects/**'
+  # rules/ is here for the same reason: tests/test_rule_review_receipts.py
+  # runs the receipt checks over every rules/**/*-review.yaml, and a PR
+  # that edits only a rule review must run it.
+  - 'rules/**'
+  # benchmarks/ for the same reason: tests/test_benchmark_committed.py validates every
+  # committed benchmark, check report and agent evaluation.
+  - 'benchmarks/**'
+  # The aigr-benchmark workspace package (code, schema and its own tests).
+  - 'packages/**'
 # The agentic-automation surface: workflow definitions, the central
 # agent config, the composite actions, and the deterministic guard
 # scripts. Cheap to check, and not otherwise covered when a PR only
@@ -23,17 +32,22 @@ agents:
   - '.github/scripts/**'
   - '.github/agent-config.yaml'
   - '.github/cron-profiles.yaml'
+  # tests/test_guard_workflows.py checks the comment guard's skip list
+  # against it, so a controllers-only PR must run that test.
+  - '.github/ai-controllers.json'
   - 'scripts/auto_merge_ready_prs.py'
   - 'scripts/retry_failed_reviews.py'
   - 'scripts/apply_cron_profile.py'
   - 'tests/js/**'
 genes:
   - 'genes/**/*-ai-review.yaml'
+  - 'genes/**/*-goa-snapshots.yaml'
+  # Manifests permit arbitrary sibling TSV names, not just *-goa.tsv.
+  - 'genes/**/*.tsv'
+# Prediction reviews, including the BioReason/GO-GPT sidecars, all go
+# through validate-predictions (schema, terms and source evidence).
 predictions:
   - 'genes/**/*-predictions-review.yaml'
-# BioReason/GO-GPT prediction sidecars: schema + term validation only
-# (they carry no excerpts for the source-evidence check).
-bioreason_predictions:
   - 'genes/**/*-sft-predictions.yaml'
   - 'genes/**/*-gogpt-predictions.yaml'
   - 'genes/**/*-gogpt-leaf-predictions.yaml'
@@ -62,6 +76,14 @@ families:
   # how it is built, or to its curated overrides, must re-validate.
   - 'src/ai_gene_review/etl/panther_families.py'
   - 'interpro/panther/panther-members-overrides.tsv'
+# Shadowed upstream issue trackers (projects/GO_ANNOTATION_TRACKER.md): the
+# mirror, its curated records, and the code and schema that read them.
+shadow_issues:
+  - 'issues/**'
+  - 'src/ai_gene_review/shadow_issues/**'
+  - 'src/ai_gene_review/schema/shadow_issue.yaml'
+  - 'tests/test_shadow_issues.py'
+  - '.claude/hooks/upstream_notification_hook.py'
 # Anything that can change validation behaviour for ALL genes. If any of
 # these change we cannot trust per-gene scoping, so we validate everything.
 infra:
@@ -76,8 +98,28 @@ infra:
   - 'src/ai_gene_review/validation/**'
   - 'src/ai_gene_review/cli.py'
   - 'src/ai_gene_review/tools/validate_pmid_references.py'
-  - 'conf/**'
+  # Every conf file is listed by name; a test fails if one is missing.
+  # The clade-node baseline decides which CLADE_NODE failures block in every family
+  # review, so a change to it re-validates all families. It only shrinks, and
+  # only when a clade node is fixed, so this is rare.
+  - 'conf/clade_node_baseline.yaml'
+  - 'conf/litscan/**'
+  - 'conf/oak_config.yaml'
+  - 'conf/puppeteer-config.json'
+  - 'conf/qc_config.yaml'
+  - 'conf/reference_validator_config.yaml'
+  - 'conf/render.yaml'
+  - 'conf/specificity_fingerprints.yaml'
+  # signed_excerpts/ is deliberately not here: a bundle can only affect quotes
+  # that cite its own paper, and the ungated "Validate incoming local-source
+  # quotes" step rechecks those. Listed here, it ran validate-all (60-115 min)
+  # for every review that added one.
   - 'scripts/run_term_validator.sh'
   - 'scripts/run_reference_validator.sh'
+  # Decides, for every gene/family/prediction/example, whether terms are checked
+  # at all on an ontology-service outage, so it changes validation behaviour for
+  # all genes.
+  - 'scripts/term_validate.sh'
+  - 'scripts/in_shards.sh'
   - 'justfile'
   - 'project.justfile'

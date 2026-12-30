@@ -1,0 +1,11 @@
+# PP_2264 in the KT2440 Glp-like ABC importer
+
+PP_2264 is the predicted periplasmic solute-binding protein of an ABC importer in Pseudomonas putida KT2440. It is expected to deliver substrate to the inner-membrane permeases PP_2262 and PP_2263. Its closest experimentally linked comparator is GlpV of the Rhizobium glycerol importer. PP_2264 abundance responds to CrcY and CrcZ overexpression, and its native ligand remains undetermined.
+
+Ding et al. identified a glycerol uptake system in *Rhizobium leguminosarum* bv. *viciae*. The VF39SM sequence deposit JN390944 includes both membrane components and the binding protein. PP_2264 matches GlpV (G3LHZ3) at 378 of 563 aligned residue pairs. The comparisons include both permeases in crossed pairs, plus the *Bacillus subtilis* pectin-utilization receptor YtcQ and the *Escherichia coli* glycerol-3-phosphate receptor UgpB. The KT2440 receptor matches GlpV more closely than either alternative. [Ding et al.](https://pubmed.ncbi.nlm.nih.gov/22343359/) · [Sequence comparisons and locus](../PP_2264/PP_2264-bioinformatics/RESULTS.md)
+
+Che et al. detected PP_2264 by proteomics and reported increased abundance in CrcY- or CrcZ-overexpressing KT2440 cells. Searching the three locus tags with glycerol, sugar, binding and uptake located this abundance study and the characterized *Rhizobium* system. The KT2440 paper provides no substrate-binding or transport measurement for these proteins. Nikel et al. describe a separate GlpF-mediated glycerol uptake route in KT2440. That facilitator supplies the uptake step of the existing glycerol catabolism module. [Che et al., Table S3](https://doi.org/10.1186/s13068-025-02707-5) · [Nikel et al.](https://pubmed.ncbi.nlm.nih.gov/25827416/) · [GlpF–GlpK–GlpD module](../../../modules/bacterial_glycerol_uptake_catabolism.yaml)
+
+Glycerol is the leading substrate prediction. The contribution of the native ABC system to glycerol uptake and the ligand specificity of PP_2264 have not been measured.
+
+PP_2264 supplies substrate recognition. The PP_2262–PP_2263 permeases and adjacent ATPases perform ATP-coupled translocation. Glycerol specificity remains a comparative prediction, so the annotations retain the existing substrate and mechanism terms. The proposed ABC-type glycerol activity names the combined reaction demonstrated in the VF39SM donor.

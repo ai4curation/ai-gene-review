@@ -15,7 +15,10 @@ import markdown
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from ai_gene_review.mod_providers import MOD_PROVIDER
 from ai_gene_review.publication_links import protect_scientific_notation, rewrite_publication_links
+from ai_gene_review.validation.local_source_text import PROJECT_ROOT, resolve_local_source
+from ai_gene_review.validation.supporting_text import LITERATURE_PREFIXES, reference_availability
 
 
 _RELATIVE_URL_ATTR_PATTERN = re.compile(
@@ -214,6 +217,7 @@ def humanize_provider(value: Optional[str]) -> Optional[str]:
         "bioreason": "BioReason",
         "bioreason-rl": "BioReason RL",
         "bioreason-sft": "BioReason SFT",
+        "claude-code": "Claude Code",
         "codex": "Codex",
         "cyberian": "Cyberian",
         "falcon": "Falcon",
@@ -223,6 +227,7 @@ def humanize_provider(value: Optional[str]) -> Optional[str]:
         "perplexity": "Perplexity",
         "perplexity-lite": "Perplexity Lite",
     }
+    special_cases.update({slug: name for slug, name in MOD_PROVIDER.values()})
     normalized = str(value).strip().lower()
     if normalized in special_cases:
         return special_cases[normalized]
@@ -763,6 +768,21 @@ def curie_to_url(curie: str) -> str:
         return f"https://www.ebi.ac.uk/ols/search?q={curie}"
 
 
+def full_text_badge(reference_id: Optional[str], publications_dir: Path = PROJECT_ROOT / "publications") -> str:
+    """Full-text availability of a literature reference, worked out from its cache entry.
+
+    Empty for references that are not literature (GO_REF, file:, ...).
+
+    >>> full_text_badge("GO_REF:0000033")
+    ''
+    >>> full_text_badge("PMID:0", Path("/nonexistent"))
+    'not cached'
+    """
+    if not reference_id or reference_id.partition(":")[0].upper() not in LITERATURE_PREFIXES:
+        return ""
+    return reference_availability(reference_id.strip(), publications_dir).badge
+
+
 def render_html(
     data: Dict[str, Any], template_path: Path, yaml_content: str = ""
 ) -> str:
@@ -785,6 +805,7 @@ def render_html(
 
     # Add custom filter for CURIE to URL conversion
     env.filters["curie_to_url"] = curie_to_url
+    env.filters["full_text_badge"] = full_text_badge
 
     # Load and render template
     template = env.get_template(template_path.name)
@@ -831,6 +852,20 @@ def render_gene_review(
             )
         else:
             output_path = yaml_path.with_suffix(".html")
+
+    # Link cited record snapshots relative to the rendered page, including when
+    # rendering outside the source tree. Use the same resolution as quote checks.
+    data["alternative_reference_hrefs"] = {}
+    project_root = gene_dir.parent.parent.parent
+    for record in (data.get("alternative_records") or []) + (data.get("reference_proteome_assessments") or []):
+        for evidence in record.get("evidence") or []:
+            for support in evidence.get("supported_by") or []:
+                reference_id = support["reference_id"]
+                source = resolve_local_source(reference_id, project_root)
+                if source is not None:
+                    data["alternative_reference_hrefs"][reference_id] = os.path.relpath(
+                        source.resolve(), output_path.parent.resolve()
+                    )
 
     # Find and process markdown files
     markdown_files = find_markdown_files(gene_dir)

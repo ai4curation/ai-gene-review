@@ -1,0 +1,15 @@
+# UBL4B evidence notes
+
+Human UBL4B is an autosomal retrogene. The human and mouse loci retain synteny. [PMID:16872915, “The UBL4B gene maps to the same syntenic region between mouse and human and, as expected, is flanked by the same genes ( ALX3 and SLC6A17 ) in both species.”]
+
+Adult mouse tissue staining resolves the cytoplasm of elongating spermatids. [PMID:16872915, “In contrast to the ubiquitous distribution of UBL4A, UBL4B is a germ cell-specific cytoplasmic protein ( Fig. 3C ).”] Mouse epididymal sperm showed stronger signal in the midpiece than in the principal piece. [PMID:16872915, “By contrast, anti-UBL4B antibodies gave rise to a strong staining of the middle piece but a weak staining of the principal piece.”]
+
+Human sperm contain UBL4B. Protein abundance correlates with MAEL, and the authors report direct binding. [PMID:36779514, “The MAEL protein levels were positively correlated with GPX4 and UBL4B in human sperm.”] [PMID:36779514, “MAEL directly binds to GPX4 and UBL4B, and loss of MAEL induces mitochondrial dysfunction.”] The abstract assigns mitochondrial localization to MAEL. The interaction assay and UBL4B position in human sperm need verification.
+
+The expanded human ovarian RNA panel qualifies a male-only expression claim. [PMID:19333399, “UBL4B, located on chromosome 1, was expressed only in the testis (Fig. 4) although later screening of a larger sample of pre- and post-menopausal ovaries demonstrated that UBL4B was expressed in normal ovarian tissues at low frequency (Table 2).”]
+
+The double knockout limits a proposed requirement for these paralogs in mouse spermatogenesis. [PMID:34249105, “To get insights into whether Ubl4a could compensate the absence of Ubl4b in vivo, we further obtained Ubl4a-/Y; Ubl4b-/- mice that lack both Ubl4a and Ubl4b, and the double knockout (dKO) mice also displayed normal spermatogenesis, showing that Ubl4a and Ubl4b are both dispensable for spermatogenesis.”]
+
+The Parkin screen scored HeLa cells carrying fluorescent reporters. [PMID:24270810, “HeLa cells stably expressing GFP–parkin (Extended Data Fig. 1a) and a mitochondrial-targeted red fluorescent protein (mito-dsRed) were transfected with siRNA duplexes in 384-well plates (Extended Data Fig. 1b).”] [PMID:24270810, “Well-level translocation data was reported as the percentage of cells in the well over the correlation threshold (exhibiting a lack of parkin translocation).”] The authors’ PubChem deposits, AIDs 651810 and 651811, call one of three individual UBL4B oligos active and the pooled LOC164153 reagent inactive. The attached table preserves the original scores and substance identifiers. QuickGO lists GO:1903749 as obsolete because it models a phenotype.
+
+Accession-specific IntAct records distinguish seven imported binary interaction rows for MEOX2, TRAF4, GOLGA6L9, BAG6 isoform 2 and IL36RN. The source-data file records the experimental technique for each pair and publication. BAG6 association is a candidate lead for work on native complexes. The contact alone does not establish UBL4A-like client handling.

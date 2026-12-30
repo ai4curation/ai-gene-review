@@ -23,6 +23,7 @@ from ai_gene_review.validation.family_gene_crosscheck import (
     gene_actions_for_term,
     index_genes_by_family,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 FAMILY = "PANTHER:PTHR11022"
 CATALYTIC_SF = "PANTHER:PTHR11022:SF77"
@@ -137,12 +138,13 @@ def test_pruning_conflict_fires_for_affected_subfamily(tmp_path):
     "verdict,fires",
     [
         ("LOSS_SUPPORTED", True),  # a correct IRD/IKR: the clade should not keep the term
+        ("TERM_SUPERSEDED", True),  # the stale term is false for the clade: drop it
         ("LOSS_CONTRADICTED", False),  # the loss is wrong: keeping the term is right
         ("LOSS_TOO_BROAD", False),
     ],
 )
-def test_pruning_conflict_for_loss_verdicts(tmp_path, verdict, fires):
-    """Only a supported loss tells genes below it to drop the term."""
+def test_pruning_conflict_for_verdicts(tmp_path, verdict, fires):
+    """A supported loss or a superseded term tells genes below it to drop the term."""
     gene = _write_gene(tmp_path, "PGRPLC", RECEPTOR_SF, "ACCEPT")
     results = check_pruning_conflicts(
         _family_review(node_affects=(RECEPTOR_SF,), node_verdict=verdict), {FAMILY: [gene]}
@@ -370,16 +372,47 @@ def test_exception_for_member_without_gene_review_is_only_anchor_checked():
     assert check_member_exceptions(review, {FAMILY: []}) == []
 
 
+def test_viral_records_are_indexed_as_out_of_paint_tree(tmp_path):
+    """Viral UniProt records carry out-of-tree InterPro DR PANTHER HMM hits: they are
+    indexed with in_paint_tree=False so PAINT-tree subfamily scope/pruning checks skip
+    them while check_member_exceptions can still verify explicit member_exceptions."""
+    _write_gene(tmp_path, "PGRPLC", RECEPTOR_SF, "REMOVE")
+    viral_dir = tmp_path / "genes" / "BPT7" / "3.5"
+    viral_dir.mkdir(parents=True)
+    (viral_dir / "3.5-uniprot.txt").write_text(
+        "AC   P00806;\n"
+        "OC   Viruses; Duplodnaviria; Heunggongvirae; Uroviricota.\n"
+        "DR   PANTHER; PTHR11022; PEPTIDOGLYCAN RECOGNITION PROTEIN; 1.\n"
+        "DR   PANTHER; PTHR11022:SF41; PEPTIDOGLYCAN-RECOGNITION PROTEIN LC-RELATED; 1.\n"
+    )
+    (viral_dir / "3.5-ai-review.yaml").write_text(
+        yaml.safe_dump({
+            "id": "P00806",
+            "existing_annotations": [
+                {"term": {"id": TERM, "label": "amidase"}, "evidence_type": "IDA", "review": {"action": "ACCEPT"}}
+            ],
+        })
+    )
+    index = index_genes_by_family(tmp_path / "genes")
+    refs = {g.symbol: g for g in index.get(FAMILY, [])}
+    assert refs["PGRPLC"].in_paint_tree is True
+    assert refs["3.5"].in_paint_tree is False
+    review = _family_review(node_affects=(RECEPTOR_SF,))
+    assert [r.gene for r in check_scope_violations(review, index)] == ["PGRPLC"]
+    assert [r.gene for r in check_pruning_conflicts(review, index)] == ["PGRPLC"]
+
+
 # --------------------------------------------------------------------------
-# Against the real corpus
+# Against frozen copies of real reviews
 # --------------------------------------------------------------------------
 
 
 @pytest.mark.integration
 def test_real_pgrp_family_and_genes_agree():
-    """The committed PGRP family review does not contradict any ANOGA PGRP gene review."""
+    """The PGRP family review does not contradict any ANOGA PGRP gene review."""
     results = crosscheck_family_review(
-        Path("interpro/panther/PTHR11022/PTHR11022-review.yaml")
+        FROZEN_REPO / "interpro/panther/PTHR11022/PTHR11022-review.yaml",
+        genes_dir=FROZEN_REPO / "genes",
     )
     conflicts = [r for r in results if r.verdict is Verdict.CONFLICT]
     assert not conflicts, [str(c) for c in conflicts]
@@ -390,7 +423,7 @@ def test_real_pgrp_family_and_genes_agree():
 @pytest.mark.integration
 def test_flipping_a_real_gene_to_accept_produces_a_conflict(tmp_path):
     """Corrupting PGRPLC's action to ACCEPT makes the cross-check fire."""
-    src = Path("genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml")
+    src = FROZEN_REPO.joinpath("genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml")
     doc = yaml.safe_load(src.read_text())
     flipped = 0
     for ann in doc["existing_annotations"]:
@@ -408,7 +441,7 @@ def test_flipping_a_real_gene_to_accept_produces_a_conflict(tmp_path):
         "DR   PANTHER; PTHR11022:SF41; PEPTIDOGLYCAN-RECOGNITION PROTEIN LC-RELATED; 1.\n"
     )
     review = yaml.safe_load(
-        Path("interpro/panther/PTHR11022/PTHR11022-review.yaml").read_text()
+        FROZEN_REPO.joinpath("interpro/panther/PTHR11022/PTHR11022-review.yaml").read_text()
     )
     index = index_genes_by_family(tmp_path / "genes")
     results = check_scope_violations(review, index) + check_pruning_conflicts(review, index)
@@ -422,7 +455,8 @@ def test_real_pias_family_excepts_gei17_jak_stat():
     """PTHR10782 excepts C. elegans GEI-17 from the SF94 JAK-STAT scope, and the
     gei-17 review's REMOVE agrees with it rather than conflicting."""
     results = crosscheck_family_review(
-        Path("interpro/panther/PTHR10782/PTHR10782-review.yaml")
+        FROZEN_REPO / "interpro/panther/PTHR10782/PTHR10782-review.yaml",
+        genes_dir=FROZEN_REPO / "genes",
     )
     conflicts = [r for r in results if r.verdict is Verdict.CONFLICT]
     assert not conflicts, [str(c) for c in conflicts]

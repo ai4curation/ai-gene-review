@@ -17,3 +17,9 @@
 - ATP-dependent peptidase activity (IBA/IEA): KEEP_AS_NON_CORE; ATP dependence is supplied by ClpX
   (holoenzyme-level activity). ClpX core function uses contributes_to GO:0004176.
 - serine hydrolase activity (HDA) and ATPase binding (IBA): KEEP_AS_NON_CORE.
+
+
+## 2026-12-13 IBA propagation audit (Batch L)
+- Generated `ClpP-phylo.yaml` (PANTHER 19.0, `PTHR10381`, LUCA root `PTN000043558`, 672 leaves) and added `reference_review` for `ClpP-deep-research-falcon.md`.
+- Reclassified `GO:0006515` (`protein quality control`, `IBA`) and `GO:0009368` (`endopeptidase Clp complex`, `IBA`) from `MODIFY` to `ACCEPT` (`NO_FAILURE_CORE`), aligning with `human/CLPP`, `worm/clpp-1`, and the 2026-11-14 maintainer ruling: `PTN000043558` is the LUCA root spanning bacterial cytosolic (`P0A6G7`), *Arabidopsis* plastid, and metazoan mitochondrial ClpPs, so those rows' own evidence supports the compartment-neutral family terms while fly mitochondrial specificity is already asserted on `GO:0141164` (`IGI`, `TAS`) and `GO:0009841` (`IDA`). Removed the unvetted ARBA `CC:SUBUNIT` UniProt quote on `GO:0009368`.
+- Added `propagation_review` across all five `IBA` rows (`GO:0004252`, `GO:0006515`, `GO:0009368` `NO_FAILURE_CORE`; `GO:0004176`, `GO:0051117` `NO_FAILURE_NON_CORE`).

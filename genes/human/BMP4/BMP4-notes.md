@@ -81,3 +81,12 @@ Selected cached Results and Methods from [PMID:18924235](https://pubmed.ncbi.nlm
 - Row 202: alcian blue detected cardiac jelly in both groups at E10.5, supporting initial formation under this conditional deletion rather than equivalence of every matrix component.
 
 These findings support the transferred assertions within the stated model, stage and assay limits. They do not establish universal BMP4 dispensability, direct human negative experiments, or an independently reconstructed GO donor evidence edge. The cached primary text was inspected for these observations and their methods; original figure images and supplements were not newly audited. The separate miR-21 transcription NOT row 198 is unchanged. Supported antagonist-binding rows 46 and 57 remain non-core under the standing task instruction; their source evidence, actions and rationales are unchanged.
+
+## 2026-12-29 update
+
+The donor papers behind the propagated rows have since been cached and read. This supersedes the earlier action counts and the statements that valve, coronary, tendon, deltoid-tuberosity and similar transfers remain UNDECIDED. Current state, 209 rows: 141 KEEP_AS_NON_CORE, 32 ACCEPT, 18 UNDECIDED, 11 MODIFY, 5 MARK_AS_OVER_ANNOTATED, 2 TOO_GENERAL.
+
+- 18 rows remain UNDECIDED (6 of them ISS or Ensembl transfers): GO:0002244, GO:0002573, GO:0003163, GO:0008201, GO:0030224, GO:0030225, GO:0032967, GO:0045603, GO:0048661, GO:0060976, GO:0061036, GO:0061047, GO:0072200, GO:1904706, GO:1904753.
+- The GO:0005515 row from PMID:20860622 no longer says the paper leaves BMP4-receptor binding unmeasured: its abstract reports BMP-4 ligand-receptor binding, without naming the receptor.
+- Three rows that looked mis-referenced were checked again and are not: PMID:22529382 reports that BMP4 can induce TEAD4 nuclear localization; UniProt cites PMID:3201241 for the BMP4 mRNA sequence; PMID:17350185 contains a lung branching experiment, although it perturbs TNF-alpha and not Bmp4.
+- 3 upstream reference queries are now structured `source_defects` (SUSPECTED, CHECK).

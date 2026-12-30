@@ -152,3 +152,14 @@ activity is used. All are retained as non-core; notable nuances:
 
 Action tally over 117 rows: 13 ACCEPT, 92 KEEP_AS_NON_CORE, 7 MARK_AS_OVER_ANNOTATED,
 4 MODIFY, 1 REMOVE, 0 NEW.
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+- **Four ARBA rows: MARK_AS_OVER_ANNOTATED -> TOO_GENERAL** (GO:0009888 tissue development, GO:0035295 tube development, GO:0048513 animal organ development, GO:0050793 regulation of developmental process). Each reason already began "Biologically true for shha but so general that it conveys nothing", and each term is entailed by kept rows: 7, 5, 25 and 2 kept descendants respectively. An action has to match its reason, and that reason describes TOO_GENERAL.
+- Upheld on the quoted evidence: GO:0007411 axon guidance, GO:0008015 blood circulation, the GO:0016539 intein-mediated protein splicing REMOVE, and the midbrain-hindbrain boundary morpholino row.
+
+### Follow-up: the `acts_upstream_of*` ruling (2026-12-28)
+
+- The `GO:0007411` axon guidance reason said the row was "not wrong under acts_upstream_of_or_within". Under the 2026-12-28 maintainer ruling in `CLAUDE.md` (*Ignore the `acts_upstream_of*` qualifiers: judge the term*) that is not a reason, and "the qualifier records an indirect role" is named there as exactly the argument to avoid. The clause is replaced with the biology that actually carries the call: the phenotype is real, but it follows from the loss of muscle development, and the paper's own conclusion is that mechanical force from contracting muscle guides the axons. The action is unchanged.

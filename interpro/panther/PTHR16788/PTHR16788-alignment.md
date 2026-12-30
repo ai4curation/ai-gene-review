@@ -1,0 +1,42 @@
+# PTHR16788 duplication and signal-peptide region
+
+PANTHER release 19.0. The first 25 alignment columns span the predicted human signal peptides. Hyphens indicate gaps. AN2 places the mouse and rat clade beside the primate duplication AN3, whose daughters contain human EDDM3A (AN4) and EDDM3B (AN11). The rodent gene is a co-ortholog of the two primate genes. The retained hydrophobic leaders suggest entry into the secretory pathway. They do not distinguish sperm-tail targeting or transport in vesicles.
+
+Run from the repository with the PANTHER release cache available.
+
+```python
+from ai_gene_review.etl.panther_release import PantherRelease
+r = PantherRelease()
+t = r.tree('PTHR16788')
+a = r.alignment(t.family)
+for n in t.nodes.values():
+    if n.long_id:
+        leader = a[n.an][:25]
+        print(n.long_id, t.subfamily_of[n.an], n.an, leader, sep=' | ')
+    elif n.an in ('AN2', 'AN3', 'AN4', 'AN11', 'AN18'):
+        print(n.an, t.ptn_of[n.an], n.event, ', '.join(n.children), sep=' | ')
+```
+
+```text
+HUMAN|HGNC=16978|UniProtKB=Q14507 | PTHR16788:SF4 | AN7 | MTSSLKIWGILLALLCILCRLCVYS
+PANTR|Ensembl=ENSPTRG00000006102.2|UniProtKB=H2Q7W9 | PTHR16788:SF4 | AN8 | MTSSLKIWGILSALLCILCRLCVYS
+GORGO|Ensembl=ENSGGOG00000016754.3|UniProtKB=G3RKR1 | PTHR16788:SF4 | AN9 | MTSSLKIWGILLALLCILCRLCVYS
+MACMU|Ensembl=ENSMMUG00000056465.1|UniProtKB=F7AJB1 | PTHR16788:SF4 | AN10 | MTSSLKIWGMLLALLYILCRLCVYS
+AN4 | PTN008359294 | SPECIATION | AN5, AN10
+HUMAN|HGNC=19223|UniProtKB=P56851 | PTHR16788:SF0 | AN14 | MASSLKIWGTLLALLCILCTLLVQS
+PANTR|Ensembl=ENSPTRG00000006103.4|UniProtKB=H2Q7X0 | PTHR16788:SF0 | AN15 | MASSLKIWGTLLALLCILCTLLVQS
+GORGO|Ensembl=ENSGGOG00000011563.3|UniProtKB=G3R7D8 | PTHR16788:SF0 | AN16 | MASSLKIWGTLLALLCILCTLFVQS
+MACMU|Ensembl=ENSMMUG00000001656.4|UniProtKB=F7G6N7 | PTHR16788:SF0 | AN17 | MASSLKIWGTPLALLCILSTLLVQS
+AN11 | PTN000423557 | SPECIATION | AN12, AN17
+AN3 | PTN000423558 | DUPLICATION | AN4, AN11
+MOUSE|MGI=MGI=2684921|UniProtKB=Q8K0E4 | PTHR16788:SF0 | AN19 | LMSSLKAWALLLLLLCLQHSLLAQS
+RAT|RGD=631349|UniProtKB=A0A0G2KAY4 | PTHR16788:SF0 | AN20 | MMSSLKAWDTLLLLLCLQYSLPAQS
+AN18 | PTN000423566 | SPECIATION | AN19, AN20
+AN2 | PTN000423556 | SPECIATION | AN3, AN18
+BOVIN|Ensembl=ENSBTAG00000055081.1|UniProtKB=A0A3Q1NAB8 | PTHR16788:SF0 | AN24 | -------LSSLLALLFPLCGLLVHS
+PIG|Ensembl=ENSSSCG00000021866.4|UniProtKB=Q8MI70 | PTHR16788:SF0 | AN25 | MASSLKVLGPLLALLFPLCELFVHS
+HORSE|Ensembl=ENSECAG00000028388.3|UniProtKB=W0UVI8 | PTHR16788:SF0 | AN26 | MASSLKVLGPLLALMFPLCGLLVHS
+FELCA|Ensembl=ENSFCAG00000013772.4|UniProtKB=M3WJF9 | PTHR16788:SF0 | AN28 | MASSLKVLGPILALLFPLCGLLIHS
+CANLF|Ensembl=ENSCAFG00845023318.1|UniProtKB=F1PPY9 | PTHR16788:SF0 | AN29 | MASCLPMLGPLVALLFALCGLLVHS
+MONDO|Ensembl=ENSMODG00000024492.2|UniProtKB=F7E3H1 | PTHR16788:SF0 | AN30 | MASVVNGTGPVLLMLLSLWVLPGYS
+```

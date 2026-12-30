@@ -70,3 +70,13 @@ depolarizing-bipolar-cell signalplex. No source demonstrates either mechanism fo
 LRIT2, and PANTHER places LRIT1, LRIT2, and LRIT3 in separate gene-specific
 subfamilies. These positive paralog data therefore strengthen, rather than weaken, the
 decision to leave LRIT2 wholly dark.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+No change on re-review: LRIT2 stays dark. Live QuickGO returns the same single
+membrane row, and a fresh Europe PMC sweep across LRIT1, LRIT2 and LRIT3 produced no
+LRIT2-specific functional paper. The 2026 hits are LRIT3 work (gene therapy, domain
+dissection PMID:42055330) and mGluR6 glycosylation (PMID:42201444), none of which assays
+LRIT2. The family review records LRIT2's subfamily (SF14) with no established activity,
+and scopes the LRIT3 organizer role away from it, so the paralog boundary is now recorded
+at family level too.

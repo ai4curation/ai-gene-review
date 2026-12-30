@@ -9,19 +9,20 @@ from pathlib import Path
 from typing import Any, Optional
 from urllib.parse import quote
 
-import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from ai_gene_review.render import full_text_badge
+from ai_gene_review.module_process_conformance import (
+    OakGoProcessGraph,
+    oak_go_process_graph,
+)
+from ai_gene_review.module_process_projection import (
+    Projection,
+    project_with_oak,
+    root_go_terms,
+)
 from ai_gene_review.module_qc import collect_module_qc, index_gene_reviews, iter_nodes
-
-
-def as_list(value: Any) -> list[Any]:
-    """Return a value as a list, treating null and missing values as empty."""
-    if value is None:
-        return []
-    if isinstance(value, list):
-        return value
-    return [value]
+from ai_gene_review.yaml_utils import as_list, safe_load
 
 
 def load_module_yaml(yaml_path: Path) -> dict[str, Any]:
@@ -29,7 +30,7 @@ def load_module_yaml(yaml_path: Path) -> dict[str, Any]:
     if not yaml_path.exists():
         raise FileNotFoundError(f"Module YAML file not found: {yaml_path}")
 
-    data = yaml.safe_load(yaml_path.read_text()) or {}
+    data = safe_load(yaml_path.read_text()) or {}
     if not isinstance(data, dict):
         raise ValueError(f"Module YAML must contain a mapping: {yaml_path}")
     if "module" not in data:
@@ -457,6 +458,7 @@ def make_summary(
         "href": relative_href(index_path, output_path),
         "module_type": module.get("module_type"),
         "concepts": concepts,
+        "go_terms": root_go_terms(data),
         "taxa": collect_module_taxa(data),
         "ptn_ids": collect_ptn_ids(data),
         "stats": collect_module_stats(data),
@@ -480,6 +482,7 @@ def _environment(template_path: Path) -> Environment:
     )
     env.filters["enum_label"] = enum_label
     env.filters["descriptor_text"] = descriptor_text
+    env.filters["full_text_badge"] = full_text_badge
     env.globals["anchor_id"] = slugify
     env.globals["as_list"] = as_list
     env.globals["descriptor_text"] = descriptor_text
@@ -527,12 +530,14 @@ def render_module(
     template_path: Optional[Path] = None,
     gene_index: Optional[dict[str, Path]] = None,
     genes_dir: Path = Path("genes"),
+    qc: Optional[dict[str, Any]] = None,
 ) -> tuple[Path, list[str]]:
     """Render a single module YAML file to HTML.
 
     ``gene_index`` (base UniProt accession -> review path) may be supplied to
     avoid re-scanning the gene corpus when rendering many modules; it is built
-    lazily inside the QC step when omitted.
+    lazily inside the QC step when omitted. ``qc`` is the module's
+    ``collect_module_qc`` result, when the caller has already computed it.
     """
     data = load_module_yaml(yaml_path)
 
@@ -545,9 +550,10 @@ def render_module(
     index_path = output_dir / "index.html"
     stats = collect_module_stats(data)
     anchor_map = collect_anchor_map(data)
-    qc = collect_module_qc(
-        yaml_path, data, gene_index=gene_index, genes_dir=genes_dir
-    )
+    if qc is None:
+        qc = collect_module_qc(
+            yaml_path, data, gene_index=gene_index, genes_dir=genes_dir
+        )
     warnings = [
         f"Duplicate module element id: {duplicate_id}"
         for duplicate_id in collect_duplicate_ids(data)
@@ -592,8 +598,14 @@ def render_modules_index(
     summaries: list[dict[str, Any]],
     output_dir: Path = Path("pages/modules"),
     template_path: Optional[Path] = None,
+    projection: Optional[Projection] = None,
+    projection_failure: Optional[str] = None,
 ) -> Path:
-    """Render an index page for module HTML pages."""
+    """Render an index page for module HTML pages.
+
+    ``projection`` adds the GO category browser, keyed by ``source_path``. When it
+    could not be computed, ``projection_failure`` is shown in its place.
+    """
     if template_path is None:
         template_path = Path(__file__).parent / "templates" / "module_index.html.j2"
     if not template_path.exists():
@@ -605,6 +617,8 @@ def render_modules_index(
         title="Module KB",
         modules=summaries,
         total_modules=len(summaries),
+        projection=projection,
+        projection_failure=projection_failure,
     )
     output_dir.mkdir(parents=True, exist_ok=True)
     index_path.write_text(clean_rendered_html(html), encoding="utf-8")
@@ -633,8 +647,14 @@ def render_all_modules(
     output_dir: Path = Path("pages/modules"),
     template_path: Optional[Path] = None,
     genes_dir: Path = Path("genes"),
+    go: Optional[OakGoProcessGraph] = None,
 ) -> tuple[list[Path], list[str]]:
-    """Render all module YAML files to HTML and create an index page."""
+    """Render all module YAML files to HTML and create an index page.
+
+    The index groups modules by GO category using ``go`` (default: the shared
+    ``sqlite:obo:go`` snapshot). If GO is unusable the index is still written,
+    without the grouping, and a warning is returned.
+    """
     output_paths: list[Path] = []
     all_warnings: list[str] = []
     summaries: list[dict[str, Any]] = []
@@ -662,6 +682,10 @@ def render_all_modules(
     print(f"Found {len(yaml_files)} module files to render")
     for yaml_file in yaml_files:
         try:
+            data = load_module_yaml(yaml_file)
+            qc = collect_module_qc(
+                yaml_file, data, gene_index=gene_index, genes_dir=genes_dir
+            )
             output_path, warnings = render_module(
                 yaml_file,
                 output_dir=output_dir,
@@ -669,10 +693,7 @@ def render_all_modules(
                 template_path=template_path,
                 gene_index=gene_index,
                 genes_dir=genes_dir,
-            )
-            data = load_module_yaml(yaml_file)
-            qc = collect_module_qc(
-                yaml_file, data, gene_index=gene_index, genes_dir=genes_dir
+                qc=qc,
             )
             summaries.append(
                 make_summary(data, yaml_file, output_path, index_path, qc=qc)
@@ -698,7 +719,23 @@ def render_all_modules(
             all_warnings.append(message)
             print(f"  {message}")
 
-    index_output = render_modules_index(sorted(summaries, key=lambda item: item["title"]), output_dir)
+    projection, failure = project_with_oak(
+        {s["source_path"]: s["go_terms"] for s in summaries},
+        go or oak_go_process_graph(),
+    )
+    if failure:
+        all_warnings.append(f"Module index: GO grouping omitted - {failure}")
+    if projection:
+        for path, terms in projection.unknown_terms.items():
+            all_warnings.append(
+                f"{path}: missing from the GO snapshot or obsolete, ignored for grouping: {', '.join(terms)}"
+            )
+    index_output = render_modules_index(
+        sorted(summaries, key=lambda item: item["title"]),
+        output_dir,
+        projection=projection,
+        projection_failure=failure,
+    )
     output_paths.append(index_output)
     models_index = render_models_index(
         sorted(model_rows, key=lambda m: (m["module_title"], m["title"])),
