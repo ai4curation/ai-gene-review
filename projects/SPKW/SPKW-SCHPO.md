@@ -60,7 +60,7 @@ All 7 ATG genes underwent complete annotation review with deep research. Results
 1. **Gene naming misleading**: All genes have "mug" synonyms (meiotically up-regulated gene) based on expression studies (PMID:16303567), but transcriptional upregulation ≠ functional involvement
 
 2. **Experimental evidence is for autophagy, not meiosis**:
-   - PMID:19778961: "autophagy-defective cells with amino acid auxotrophy were able to recover sporulation when an excess of required amino acids was supplied"
+   - PMID:19778961: [source: PMID:19778961 "autophagy-defective cells with amino acid auxotrophy were able to recover sporulation when an excess of required amino acids was supplied"]
    - This proves autophagy provides nutrients during sporulation, not meiotic regulation
 
 3. **Consistent pattern**: All 7 genes had the same over-annotation logic - upregulation during meiosis was conflated with functional involvement in meiotic cell cycle

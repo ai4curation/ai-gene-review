@@ -287,7 +287,7 @@ budding yeast CPX-1275) and four predicted human complexes containing GPAA1.
 **Assessment:**
 
 - **The reference does not support the claim.** PMID:15003443 (Eisenhaber et al. 2004, J Mol Biol)
-  is "A sensitive predictor for potential GPI lipid modification sites in fungal protein sequences…".
+  is [source: PMID:15003443 "A sensitive predictor for potential GPI lipid modification sites in fungal protein sequences…"].
   It describes a sequence-based predictor of GPI-modification sites on substrate proteins. Its
   abstract refers generically to "the fungal transamidase complex" and does not characterise the
   *S. pombe* complex or its subunits. The complex itself is plausible: all five subunits are

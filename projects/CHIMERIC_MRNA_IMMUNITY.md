@@ -64,7 +64,7 @@ inflammation, with a trans-spliced **GSDMD:TMEM106A** chimera as the worked exam
   not the canonical TMEM106A protein.
 - **How it forms — literally "trans".** The two parent genes sit at **distinct, non-adjacent
   loci** and the fusion is made at the RNA level by **trans-splicing**, not by a DNA
-  translocation or a cis read-through: [source: PMID:42686912 "Chromatin conformation capture studies reveal that inflammation induces **interchromosomal** DNA interactions, positioning parent genes proximally to facilitate the formation of chimeric mRNA"]. The
+  translocation or a cis read-through: [source: PMID:42686912 "Chromatin conformation capture studies reveal that inflammation induces interchromosomal DNA interactions, positioning parent genes proximally to facilitate the formation of chimeric mRNA"]. The
   characterized chimera is the **mouse** *Gsdmd*/*Tmem106a* pair; we have not verified the
   mouse chromosome assignments, and the abstract does not state the splice-site chemistry,
   so no more specific mechanism is asserted here.

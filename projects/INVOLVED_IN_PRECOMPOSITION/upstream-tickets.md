@@ -19,9 +19,7 @@ Because `replaced_by` is applied to existing annotations automatically, every
 gene annotated to GO:0000750 is moved into the MAPK cascade itself. That is
 correct for the cascade kinases, but not for participants acting upstream of
 it. Example: *S. cerevisiae* Arr4/GET3 (IMP, PMID:18261907) is a non-receptor
-guanine-nucleotide exchange factor for the G alpha subunit Gpa1. It "promotes G
-protein-dependent cellular responses, including mitogen-activated protein
-kinase (MAPK) phosphorylation, new-gene transcription, and mating", but it is
+guanine-nucleotide exchange factor for the G alpha subunit Gpa1. It [source: PMID:18261907 "promotes G protein-dependent cellular responses, including mitogen-activated protein kinase (MAPK) phosphorylation, new-gene transcription, and mating"], but it is
 not a component of the cascade.
 
 Requests:

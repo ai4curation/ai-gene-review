@@ -240,8 +240,7 @@ audit and a good illustration of how the ambiguity compounds without anyone re-d
 
 **RAB1B** is the one gene whose assertions do *not* go to `GO:0061908`. ATG9A, WIPI2, ATG16L1
 and ATG12 are phagophore-membrane proteins. RAB1B is a secretory-pathway GTPase, and
-PMID:20545908 locates its requirement upstream — at ER exit sites, with "the autophagic and
-secretory pathways intersect at a level preceding the brefeldin A blockage". A membrane term
+PMID:20545908 locates its requirement upstream — at ER exit sites, with [source: PMID:20545908 "the autophagic and secretory pathways intersect at a level preceding the brefeldin A blockage"]. A membrane term
 of any kind overstates that; the site-level `GO:0000407` is the right destination, and the
 functional claim is already carried by `GO:2000785`. This matters for the migration plan: a
 blanket rewrite of `GO:0034045` → phagophore membrane would put RAB1B on a bilayer it was

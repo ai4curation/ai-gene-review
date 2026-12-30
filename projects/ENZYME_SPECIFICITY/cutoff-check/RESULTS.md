@@ -13,10 +13,7 @@ is catalytically active, and it needs a family model to exist.
 ## Method
 
 Schnoes et al. [PMID:20011109] judged an enzyme annotation correct only if the sequence
-"scored sufficiently well against hand curated hidden Markov models (HMMs) to be
-considered a member of the annotated family". They found that "The majority of
-misannotations in the NR database were found to be overpredictions of these two types
-(85%, SFA + BTC)".
+[source: PMID:20011109 "scored sufficiently well against hand curated hidden Markov models (HMMs) to be considered a member of the annotated family"]. They found that [source: PMID:20011109 "The majority of misannotations in the NR database were found to be overpredictions of these two types (85%, SFA + BTC)"].
 
 `ai_gene_review.validation.enzyme_family_cutoff` applies the same test with NCBIfam
 models (the successor to TIGRFAMs). Each model carries curated trusted (TC) and noise

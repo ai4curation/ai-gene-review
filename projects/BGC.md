@@ -283,9 +283,7 @@ regulation (PMID:42469370, 2026) and one of the fungal terrein cluster
 fetched before any point below is used as annotation evidence.
 
 **1. Complexes constrain the backbone; tailoring enzymes vary it.** In modular
-systems, "highly evolved protein-protein interactions [36,44–50] within modular
-enzymes typically constrain PKSs and NRPSs to the production of only one or a
-handful of core backbones", while [source: PMID:42124485 "different products mostly result from variable or incomplete tailoring reactions acting on the same backbone"]. The project's choice of core condensing/assembly complexes as
+systems, [source: PMID:42124485 "highly evolved protein-protein interactions [36,44–50] within modular enzymes typically constrain PKSs and NRPSs to the production of only one or a handful of core backbones"], while [source: PMID:42124485 "different products mostly result from variable or incomplete tailoring reactions acting on the same backbone"]. The project's choice of core condensing/assembly complexes as
 annotation units is thus the stable end of the spectrum. The corollary is a
 caution: compound-specific MF or BP terms are riskiest on **tailoring enzymes**,
 which is where our remaining queued pairs (ActVA region, nosiheptide maturation)
@@ -294,8 +292,7 @@ sit.
 **2. Substrate specificity can drift between related copies, but unevenly.**
 The diversification evidence in PMID:42124485 is mostly about the core
 assembly-line enzymes, and it cuts both ways. For NRPS adenylation domains,
-"point mutations can also alter the substrate specificity of NRPSs, often
-resulting in promiscuous variants", and intra-BGC gene conversion
+[source: PMID:42124485 "point mutations can also alter the substrate specificity of NRPSs, often resulting in promiscuous variants"], and intra-BGC gene conversion
 [source: PMID:42124485 "‘copy-pastes’ sequences from one gene to another within the same BGC, often changing the encoded enzymatic functions"]. But the same
 paragraph adds: [source: PMID:42124485 "In contrast, phylogenetic analyses of AT domains from modular PKSs suggest that point mutations do not normally change the building block these domains select"] — so specificity is not uniformly labile
 even within core enzymes, which reinforces point 1 for PKS AT domains. For
@@ -318,8 +315,7 @@ right frame for reading an IBA node placement over a mobilisable cluster.
 **3. Cluster-situated regulators: annotate the regulation, and do not assume the
 ortholog regulates the same cluster.** Pathway-specific transcription factors
 [source: PMID:42469370 "act as dedicated switches to coordinate expression of all biosynthetic genes"], but their target can be rewired between relatives: a XanC
-homologue "no longer controls xanthocillin but instead activates the entirely
-different citrinin BGC", so [source: PMID:42469370 "the function of a PSTF is context-dependent and can diverge even between related species"]. For curation this means
+homologue [source: PMID:42469370 "no longer controls xanthocillin but instead activates the entirely different citrinin BGC"], so [source: PMID:42469370 "the function of a PSTF is context-dependent and can diverge even between related species"]. For curation this means
 (a) orthology alone does not transfer a *cluster-specific* regulation term, and
 (b) a regulator belongs on a regulation-of-expression term plus, where the
 evidence supports it, regulation of the biosynthetic process — not on the

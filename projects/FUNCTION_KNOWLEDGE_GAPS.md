@@ -237,7 +237,7 @@ IDA-specific steps.
 
 **Provenance that the gap is real (the judgment):**
 1. Both founding papers describe the gene as *"uncharacterized"* and frame the mechanism as a
-   **hypothesis** ("supporting our hypothesis that C11orf70 is a preassembly factor") — they
+   **hypothesis** ([source: PMID:29727693 "supporting our hypothesis that C11orf70 is a preassembly factor"]) — they
    establish *requirement* and *localization*, never a biochemical activity (PMID:29727692,
    PMID:29727693).
 2. Its sole domain is **DUF4498 — a "domain of unknown function"**
@@ -289,8 +289,7 @@ rather than to an unverified PMID (see the KCTD14 caution).
 ### mxaC (METEA) — methanol-oxidation auxiliary VWA protein
 
 - **Boundary:** In the *mxa* methanol-oxidation cluster and genetically required for methanol
-  oxidation — the founding paper states *mxaC* is required while "the function of the other two
-  genes is still unknown" (Morris et al. 1995, *J Bacteriol*, PMID:7592474,
+  oxidation — the founding paper states *mxaC* is required while [source: PMID:7592474 "the function of the other two genes is still unknown"] (Morris et al. 1995, *J Bacteriol*, PMID:7592474,
   [DOI](https://doi.org/10.1128/jb.177.23.6825-6831.1995)). Encodes a von Willebrand factor A
   (VWA) domain protein; recent work implicates it in Ca²⁺ loading during methanol-dehydrogenase
   (MDH) maturation alongside a MoxR AAA+ ATPase module (Zhou et al. 2025, *Nat Commun* — cited by
@@ -318,8 +317,7 @@ rather than to an unverified PMID (see the KCTD14 caution).
 - **Gap statement:** The molecular mechanism of the mitotic kinetochore function — and how it is
   biochemically partitioned from the TRAPP trafficking role — is undefined; the CENP-E interaction
   is captured only as uninformative `protein binding`.
-- **Provenance (verbatim):** *"TRAMM cycles between its role in TRAPP in interphase cells, and its
-  newly identified roles during mitosis"*; *"Small amounts of TRAMM associated with chromosomes"*
+- **Provenance (verbatim):** *[source: PMID:25918224 "TRAMM cycles between its role in TRAPP in interphase cells, and its newly identified roles during mitosis"]*; *[source: PMID:25918224 "Small amounts of TRAMM associated with chromosomes"]*
   (`genes/human/TRAPPC12/TRAPPC12-notes.md`, re PMID:25918224).
 - **Type:** blend — biology gap (mechanism of the second, non-TRAPP pool) + curation/ontology gap
   (CENP-E recruitment under-captured as `protein binding`).
@@ -388,7 +386,7 @@ rather than to an unverified PMID (see the KCTD14 caution).
 ### KCTD14 (human) — least-studied KCTD-family BTB protein
 
 - **Boundary (PubMed-verified):** member of the potassium-channel-tetramerization-domain (KCTD)
-  family, which "consists of 26 members with mostly unknown functions"; many KCTDs act as BTB-domain
+  family, which [source: PMID:24268103 "consists of 26 members with mostly unknown functions"]; many KCTDs act as BTB-domain
   CUL3 substrate adaptors, but most members remain functionally uncharacterized (Liu et al. 2013,
   *Cell Biosci*, PMID:24268103, [DOI](https://doi.org/10.1186/2045-3701-3-45)).
 - **Gap statement:** KCTD14's biochemical activity, bona fide substrate/partner, and biological

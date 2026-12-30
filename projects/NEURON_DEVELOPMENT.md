@@ -554,7 +554,7 @@ GO annotations should reflect this network:
 
 2. **ASCL1 review - added missing annotation:**
    - Added GO:0045686 (negative regulation of glial cell differentiation) with action: NEW
-   - Supported by PMID:17166924: "We find that Ascl1 is present in progenitors to both neurons and oligodendrocytes, but not astrocytes."
+   - Supported by PMID:17166924: [source: PMID:17166924 "We find that Ascl1 is present in progenitors to both neurons and oligodendrocytes, but not astrocytes."]
    - Added PMID:17166924 to references section
 
 3. **PMIDs already cached (confirmed):**

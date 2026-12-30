@@ -97,7 +97,7 @@ growth factor activity) are therefore kept on both copies.
   - The gastrula. fgf8a acts in dorsoventral patterning and mesendoderm formation during
     gastrulation (section 4). fgf8b is not expressed then: its first expression is at the
     8-somite stage, in the MHB and anterior somites (UniProt Q805B2, from PMID:11091072; quoted
-    above, "when fgf17 is not normally expressed").
+    above, [source: PMID:11091072 "when fgf17 is not normally expressed"]).
 - **Heart: opposite choices in zebrafish and stickleback.**
   [source: PMID:19562753 "In zebrafish, fgf8a is required for the expression of cardiac genes (Reifers et al., ‘00b), but fgf8b is not expressed in the heart; conversely, in stickleback, fgf8b but not fgf8a is expressed in the heart (Jovelin et al., ‘07)."]
 - **Ear: also resolved differently.**

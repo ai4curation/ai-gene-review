@@ -317,9 +317,7 @@ both arms: retained prevention of de novo H3K9me argues that part of the
 anti-silencing activity does not need H297, while lost removal of established
 H3K9me is the counter-evidence to a purely non-catalytic reading. The removal
 arm is read at single-copy dose, where even wild-type removal is limited
-(Sorida et al. report that "re-introduction of single copy Epe1 did not erase
-ectopic heterochromatin when an H3K9me source existed nearby, while Epe1
-overexpression completely erased it"). Y307, the
+(Sorida et al. report that [source: PMID:31206516 "re-introduction of single copy Epe1 did not erase ectopic heterochromatin when an H3K9me source existed nearby, while Epe1 overexpression completely erased it"]). Y307, the
 residue of the UniProt loss-of-function record, is assigned by Raiymbek et al.
 to the alpha-ketoglutarate site, and Sorida et al. describe Epe1Y307A as
 retaining the metal-binding residues, so that record implicates the
@@ -338,7 +336,7 @@ From the BGC project (`BGC.md`); review at `genes/SACEN/eryCII/`.
 |---------|---------|
 | **Family** | Cytochrome P450 by sequence (DesVIII/EryCII family of GT auxiliary activators; ≥12 members) |
 | **Defect** | Lacks the conserved heme-ligating cysteine and the heme group; the P450 heme pocket is empty/disordered. PDB **2YJN is apo** (no heme ligand) |
-| **Evidence (beyond assertion)** | Structure-based alignment vs P450 CYP125 shows the conserved Cys absent → *"thus, they are not active P450 enzymes"*; [source: PMID:22056329 "lost the heme group in the central core"]. UniProt CAUTION (ECO:0000305): "lacks the heme-binding sites" |
+| **Evidence (beyond assertion)** | Structure-based alignment vs P450 CYP125 shows the conserved Cys absent → *[source: PMID:22056329 "thus, they are not active P450 enzymes"]*; [source: PMID:22056329 "lost the heme group in the central core"]. UniProt CAUTION (ECO:0000305): "lacks the heme-binding sites" |
 | **Actual function** | Allosteric activator + stabilizer of the desosaminyl glycosyltransferase EryCIII; forms an α2β2 EryCII-EryCIII heterotetramer; **EryCIII is inactive without it** |
 | **Type** | Type 1 (allosteric activator) — with a twist: it activates a **non-homologous** partner (a GT-B glycosyltransferase), unlike the classic pseudokinase-activates-kinase case |
 | **Annotations removed** | GO:0004497 monooxygenase, GO:0016705 oxidoreductase (paired donors, O2), GO:0005506 iron ion binding, GO:0020037 heme binding |
@@ -355,7 +353,7 @@ the catalytic cysteine and serves as a required non-catalytic subunit:
   but non-catalytic (Type 1/structural). IEA `acyltransferase activity` → MARK_AS_OVER_ANNOTATED
   (contributes_to). (PMID:24239007, PMID:26811339)
 - **ActI-ORF2 / KSβ-CLF** (*S. coelicolor*, `genes/STRCO/actI-ORF2/`): the actinorhodin type II
-  PKS **chain-length factor** — a ketosynthase descendant that "does not have an active site"
+  PKS **chain-length factor** — a ketosynthase descendant that [source: PMID:15286722 "does not have an active site"]
   yet sets polyketide chain length (PMID:15286722). IEA acyltransferase MFs →
   MARK_AS_OVER_ANNOTATED; proposed new MF "polyketide chain length factor activity".
 

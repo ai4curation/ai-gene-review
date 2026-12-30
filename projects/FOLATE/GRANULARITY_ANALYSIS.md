@@ -120,9 +120,7 @@ something that happens only where a synthetic vitamer has been supplied.
 - **In vivo substrate**: 5-methyl-THF and other reduced folate
   monoglutamates, exchanged for organic phosphates; also 2'3'-cGAMP and other
   cyclic dinucleotides [PMID:31511694, PMID:31126740].
-- **Discrimination**: strong, **against** folic acid. "The Km for
-  5-methylTHF, 5-formylTHF, and MTX influx mediated by RFC is in the 3–7 µM
-  range" while [source: PMID:19173758 "RFC has a very low affinity for folic acid (Ki ∼ 150–200 µM)"].
+- **Discrimination**: strong, **against** folic acid. [source: PMID:19173758 "The Km for 5-methylTHF, 5-formylTHF, and MTX influx mediated by RFC is in the 3–7 µM range"] while [source: PMID:19173758 "RFC has a very low affinity for folic acid (Ki ∼ 150–200 µM)"].
 - **Granularity verdict**: annotating RFC to "folic acid binding" or "folic
   acid transmembrane transporter activity" reverses its specificity. The right
   terms are the class-level ones (GO:0098838 folate transmembrane transport,
@@ -137,8 +135,7 @@ something that happens only where a synthetic vitamer has been supplied.
   in the acidic proximal intestine, and folates leaving acidified endosomes
   [PMID:17129779, PMID:19173758].
 - **Discrimination**: little between folic acid and reduced folates; PCFT is
-  "a high-affinity folate transporter with a low pH optimum", with "a Km for
-  folic acid at or below 1µM", and folic acid and 5-methyl-THF have
+  [source: PMID:19173758 "a high-affinity folate transporter with a low pH optimum"], with [source: PMID:19173758 "a Km for folic acid at or below 1µM"], and folic acid and 5-methyl-THF have
   [source: PMID:19173758 "comparable affinities"].
 - **Granularity verdict**: class-level transporter. Because it happens to
   carry folic acid well, a folic acid annotation here is not wrong, but it is
@@ -230,8 +227,7 @@ something that happens only where a synthetic vitamer has been supplied.
 
 - Folate catabolism in vivo is oxidative C9–N10 scission of labile reduced
   folates into a pterin and p-aminobenzoyl-glutamate; ferritin heavy chain can
-  catalyse it [PMID:11375437]. "Folates break down in vivo to give pterin and
-  p-aminobenzoylglutamate (pABAGlu) fragments", and plants hydrolyse pABAGlu
+  catalyse it [PMID:11375437]. [source: PMID:17698154 "Folates break down in vivo to give pterin and p-aminobenzoylglutamate (pABAGlu) fragments"], and plants hydrolyse pABAGlu
   back to the biosynthetic precursor p-aminobenzoate [PMID:17698154]. Nothing
   degrades "folic acid" specifically.
 - *E. coli* AbgAB hydrolyses p-aminobenzoyl-glutamate to p-aminobenzoate and
@@ -239,8 +235,7 @@ something that happens only where a synthetic vitamer has been supplied.
   [PMID:17307853]. The authors note that the true physiological substrate may be
   a related molecule.
 - The purified AbgAB enzyme barely touches folic acid: [source: PMID:20190044 "Folic acid and a variety of dipeptides served as poor substrates of PGH"]. The
-  *E. coli* selection that first found abgT was a selection for growth "on folic
-  acid", and [source: PMID:9829935 "Supplementation was shown to be due to p-aminobenzoyl-glutamate present as a breakdown product in commercial folic acid preparations"], a cautionary case for folic-acid-based assays.
+  *E. coli* selection that first found abgT was a selection for growth [source: PMID:9829935 "on folic acid"], and [source: PMID:9829935 "Supplementation was shown to be due to p-aminobenzoyl-glutamate present as a breakdown product in commercial folic acid preparations"], a cautionary case for folic-acid-based assays.
 - The PTHR30575 root node (PTN000778600) carries GO:0046657 and GO:0071713
   seeded by AbgA/AbgB, and also a dipeptidase IBD seeded only by mammalian
   PM20D2, a β-alanyl-lysine dipeptidase [PMID:24891507]. PAINT blocks the folate

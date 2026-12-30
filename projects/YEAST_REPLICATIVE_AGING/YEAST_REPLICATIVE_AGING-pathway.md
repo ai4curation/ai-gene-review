@@ -104,17 +104,13 @@ functions but no aging link established in this curation.
 ## Module 1: NAD+ / sirtuin axis (strongest replicative-aging evidence)
 
 **Mechanism.** SIR2 is an NAD-dependent histone deacetylase; the founding
-biochemistry showed that "yeast and mouse Sir2 proteins are nicotinamide adenine
-dinucleotide (NAD)-dependent histone deacetylases, which deacetylate lysines 9
-and 14 of H3 and specifically lysine 16 of H4", and that this activity
+biochemistry showed that [source: PMID:10693811 "yeast and mouse Sir2 proteins are nicotinamide adenine dinucleotide (NAD)-dependent histone deacetylases, which deacetylate lysines 9 and 14 of H3 and specifically lysine 16 of H4"], and that this activity
 [source: PMID:10693811 "accounts for silencing, recombination suppression and extension of life span in vivo"]. SIR3 (nucleosome binding) and SIR4 (molecular
 adaptor) are the structural partners that build silent chromatin at the
 mating-type loci, telomeres and rDNA; deacetylation of H4K16 is [source: PMID:10693811 "necessary for binding the silencing protein, Sir3"].
 
-**The rDNA as the aging locus.** The Sir complex "is relocalized from telomeres
-to the nucleolus in old wild-type cells", leading to the proposal [source: PMID:9150138 "that the rDNA is the AGE locus"]. Later work summarises the current view that
-"replicative life span (RLS) is primarily affected by the stability of ribosomal
-DNA (rDNA)", maintained [source: PMID:33837734 "through transcriptional silencing by the NAD+-dependent histone deacetylase Sir2"].
+**The rDNA as the aging locus.** The Sir complex [source: PMID:9150138 "is relocalized from telomeres to the nucleolus in old wild-type cells"], leading to the proposal [source: PMID:9150138 "that the rDNA is the AGE locus"]. Later work summarises the current view that
+[source: PMID:33837734 "replicative life span (RLS) is primarily affected by the stability of ribosomal DNA (rDNA)"], maintained [source: PMID:33837734 "through transcriptional silencing by the NAD+-dependent histone deacetylase Sir2"].
 
 **NAD+ supply and calorie restriction.** PNC1 deamidates nicotinamide, a Sir2
 inhibitor; increased PNC1 expression [source: PMID:12736687 "is both necessary and sufficient for lifespan extension by calorie restriction and low-intensity stress"]. Calorie restriction also works without SIR2: this
@@ -136,7 +132,7 @@ module to the respiratory module.
 RAS2 is a GTPase whose core role is Ras signal transduction through
 adenylate cyclase and PKA, with separate morphogenetic roles. TOR1 is the
 TORC1 kinase. RIM15 is the kinase activated when these signals fall: [source: PMID:23273919 "attenuation of signaling by these kinases following nitrogen and/or carbon limitation activates the protein kinase Rim15, which orchestrates the initiation of a reversible cellular quiescence program to ensure normal chronological life span"]. A general statement that Tor1, Sch9 and Ras2 deficiency
-"promotes lifespan extension" is in [PMID:27922823]. **These cited links are to
+[source: PMID:27922823 "promotes lifespan extension"] is in [PMID:27922823]. **These cited links are to
 chronological lifespan or are not specific to replicative lifespan**; the gene
 reviews do not annotate lifespan processes, and RIM15's G1-to-G0 and autophagy
 roles were kept as its core processes.

@@ -47,7 +47,7 @@ restriction endonuclease, and a Cascade or Csy complex from a generic double-str
   flanking site. It belongs on child terms or individual annotations, not on the general concept.
 - **Recognition is kept separate from cleavage** because the two dissociate in both directions: dCas9 and
   a Cas13a HEPN mutant retain recognition and lose cleavage, and AcrIIC1 produces the same separation
-  pharmacologically ("blocks DNA cleavage by multiple Cas9 orthologs without impacting DNA binding",
+  pharmacologically ([source: PMID:28844692 "blocks DNA cleavage by multiple Cas9 orthologs without impacting DNA binding"],
   PMID:28844692). Merging them would make a catalytically dead but guide-loaded effector unannotatable.
 
 ## Nomenclature
@@ -61,10 +61,10 @@ settle it, with the rejected form kept as an exact synonym.
 
 ## References
 
-- PMID:22745249 — "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA"; "Addition of tracrRNA substantially enhanced target DNA binding by Cas9, whereas little specific DNA binding was observed with Cas9 alone or Cas9-crRNA"
-- PMID:24476820 — "sequences fully complementary to the guide RNA but lacking a nearby PAM are ignored by Cas9-RNA"
-- PMID:31668930 — "The 8 nts of the TS base pair with seed nts 17-24 of the sgRNA guide region to form an RNA-DNA heteroduplex"
-- PMID:28844692 — "AcrIIC1 blocks DNA cleavage by multiple Cas9 orthologs without impacting DNA binding, effectively transforming catalytically active Cas9 into catalytically inactive dCas9"
+- PMID:22745249 — [source: PMID:22745249 "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA"]; [source: PMID:22745249 "Addition of tracrRNA substantially enhanced target DNA binding by Cas9, whereas little specific DNA binding was observed with Cas9 alone or Cas9-crRNA"]
+- PMID:24476820 — [source: PMID:24476820 "sequences fully complementary to the guide RNA but lacking a nearby PAM are ignored by Cas9-RNA"]
+- PMID:31668930 — [source: PMID:31668930 "The 8 nts of the TS base pair with seed nts 17-24 of the sgRNA guide region to form an RNA-DNA heteroduplex"]
+- PMID:28844692 — [source: PMID:28844692 "AcrIIC1 blocks DNA cleavage by multiple Cas9 orthologs without impacting DNA binding, effectively transforming catalytically active Cas9 into catalytically inactive dCas9"]
 
 ## Drafted in
 

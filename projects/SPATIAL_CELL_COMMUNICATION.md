@@ -178,9 +178,7 @@ Both modules are drafts, and their GO-CAM checks are described above.
 ## Why this is worth doing
 
 1. **The resources disagree, and their prior knowledge drives the results.** LIANA's
-   systematic comparison of 16 CCC resources and 7 methods found "few unique
-   interactions, a varying degree of overlap, and an uneven coverage of specific
-   pathways and tissue-enriched proteins", and showed that the choice of method and
+   systematic comparison of 16 CCC resources and 7 methods found [source: PMID:35680885 "few unique interactions, a varying degree of overlap, and an uneven coverage of specific pathways and tissue-enriched proteins"], and showed that the choice of method and
    resource both [source: PMID:35680885 "strongly influence the predicted intercellular interactions"]. A curated, citable reference for a subset of pathways is a way to
    score those resources rather than just compare them with each other.
 2. **Subunit and alternative structure matters, and modules already encode it.**

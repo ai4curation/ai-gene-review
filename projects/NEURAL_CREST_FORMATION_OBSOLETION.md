@@ -122,8 +122,7 @@ annotation that clears our own evidence bar, so none goes into the request.
   negatively_regulate GO:0036032. It is a standard regulation term of the kind
   GO creates on request. Its only candidate is chick TSPAN18 [PMID:23418345],
   and that case fails the overexpression rule. Knockdown removes Cad6B protein,
-  yet "the timing of neural crest emigration, basal lamina breakdown and Cad7
-  upregulation proceed normally in Tspan18-deficient cells". That cells are
+  yet [source: PMID:23418345 "the timing of neural crest emigration, basal lamina breakdown and Cad7 upregulation proceed normally in Tspan18-deficient cells"]. That cells are
   held back is shown only by extending Tspan18 expression. GO:0090301 is
   currently is_a GO:0010719, so its EMT sense would naturally land on this
   term. We will propose it once a loss-of-function case exists. The claim the
@@ -375,9 +374,7 @@ recorded here and in the row rationales, with figure numbers.
   [PMID:23418345]: extending Tspan18 expression keeps Cad6B protein and blocks
   migration, and FoxD3 knockdown (which leaves Tspan18 on) also blocks
   migration. Both are gain-of-function for Tspan18. Its own knockdown loses
-  Cad6B protein early, but "the timing of neural crest emigration, basal
-  lamina breakdown and Cad7 upregulation proceed normally in
-  Tspan18-deficient cells". So no loss-of-function result shows that Tspan18
+  Cad6B protein early, but [source: PMID:23418345 "the timing of neural crest emigration, basal lamina breakdown and Cad7 upregulation proceed normally in Tspan18-deficient cells"]. So no loss-of-function result shows that Tspan18
   regulates crest formation, delamination or EMT, and GO:0010719 rested on
   the same overexpression data. The remapping now has 51 replace, 4
   over-annotated, 2 remove and 5 undecided decisions.
@@ -407,8 +404,7 @@ definition ("kept in an undifferentiated, proliferative and multipotent
 state until neural crest specification") already says nothing about whether
 the blastula program is retained or re-activated, which is still open
 [source: PMID:35534333 "This suggests that neural crest cells either retain or re-activate a pluripotency GRN from the blastula"]. New evidence for the
-border/specifier split: pax3 and zic1 "initially promote neural crest gene
-activation but are downregulated as neural crest identity emerges"
+border/specifier split: pax3 and zic1 [source: PMID:41718037 "initially promote neural crest gene activation but are downregulated as neural crest identity emerges"]
 (Montequin & LaBonne 2026, PMID:41718037; PubMed-verified and cached 2026-10-12).
 
 ## 2026-10-09 (overexpression rule, gap terms)

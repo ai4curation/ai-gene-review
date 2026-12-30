@@ -354,8 +354,7 @@ Arx, and enteroendocrine fate in the gut.
   in situ timepoint, yet the review removed them. That is rules 1 and 2
   below: presence is not participation.
 - **The IEP chain.** The rat retina paper (PMID:19012751) found Pax4 in
-  photoreceptors, peaking in the adult, and says this "argues against a role
-  in development". The same paper's expression-pattern (IEP) annotations
+  photoreceptors, peaking in the adult, and says this [source: PMID:19012751 "argues against a role in development"]. The same paper's expression-pattern (IEP) annotations
   still reach mouse Pax4 by two routes.
   - **Ensembl orthology projection.** *Retina development* and *circadian
     rhythm* come from PMID:19012751, and *response to cAMP* and *response to

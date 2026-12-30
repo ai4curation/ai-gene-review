@@ -75,8 +75,7 @@ queries the QuickGO annotation API for every SynGO row citing a paper and writes
 query URL, retrieval date and a sorted table to `SYNGO_PROVENANCE/data/reference_level/`.
 
 1. **GRIN2B, PMID:19666514 — confirmed wrong subunit.** The cached abstract already names
-   the subunit ("the kinetics of the NR2A subunits expressed by parallel fibers implement
-   a high-pass filter plasticity rule"). The full text, read from a PDF supplied by the
+   the subunit ([source: PMID:19666514 "the kinetics of the NR2A subunits expressed by parallel fibers implement a high-pass filter plasticity rule"]). The full text, read from a PDF supplied by the
    project owner, adds that an NR2B-selective antagonist did not prevent the LTD. The cache
    is abstract-only, so the GRIN2B review (PR #6368) records those full-text quotes in
    `supporting_text_fulltext`, which the verbatim check does not test. The reference-level
@@ -158,8 +157,8 @@ all in oocytes.
 
 One reference is simply mis-keyed. PMID:8137830 is the 1994 erratum notice for the 1993
 EMBO J glycine receptor paper, PMID:8404844, found by PubMed search. The two cached records
-confirm each other: PMID:8137830 says "Erratum for EMBO J. 1993 Oct;12(10):3729-37" and
-PMID:8404844 says "Erratum in EMBO J. 1994 Mar 15;13(6):1493". That paper, read in full
+confirm each other: PMID:8137830 says [source: PMID:8137830 "Erratum for EMBO J. 1993 Oct;12(10):3729-37"] and
+PMID:8404844 says [source: PMID:8404844 "Erratum in EMBO J. 1994 Mar 15;13(6):1493"]. That paper, read in full
 from a copy supplied by the project owner, is itself a HEK-293 study of glycine receptor
 chloride conductance with no presynaptic content, so correcting the PMID would not make
 the citation support the term.

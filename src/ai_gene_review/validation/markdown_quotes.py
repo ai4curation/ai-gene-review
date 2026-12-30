@@ -22,11 +22,12 @@ from typing import Iterator, List, Tuple
 MARKER = re.compile(r'\[source:[ \t]*(\S+)[ \t]+["“]([^"“”\n]+)["”]\]')
 
 _MARKER_START = re.compile(r"\[source:")
+_NO_QUOTE = re.compile(r"\[source:[ \t]*([^\s\]\"“]+)[ \t]*\]")
 _OLD_FORM = re.compile(
     r'\[(?:PMID|DOI|PMC|Reactome|file|url):[^\]\[\n"“]*\s["“]', re.IGNORECASE
 )
 #: Fenced blocks and inline code show syntax; they do not quote anything.
-_CODE = re.compile(r"^([ \t]*(?:```|~~~)).*?^\1|(`+)[^`\n]+?\2", re.M | re.S)
+_CODE = re.compile(r"^[ \t]*(```|~~~).*?^[ \t]*\1|(`+)[^`\n]+?\2", re.M | re.S)
 
 
 def _without_code(text: str) -> str:
@@ -60,20 +61,28 @@ def malformed_markers(text: str) -> List[str]:
     []
     >>> malformed_markers('[source: PMID:1 "two\\nlines"]')
     ['line 1: write the marker on one line, as [source: ID "exact words"], with no double quote inside the excerpt']
+    >>> malformed_markers('[source: PMID:1]')
+    ['line 1: this marker has no quote; add the exact words, or cite the source as [PMID:1]']
     >>> malformed_markers('\\n[PMID:1 "words"]')
     ['line 2: write [source: PMID:1 "..."], not [PMID:1 "..."]']
     """
     body = _without_code(text)
     good = {m.start() for m in MARKER.finditer(body)}
-    problems = [
-        (
-            m.start(),
-            'write the marker on one line, as [source: ID "exact words"], '
-            "with no double quote inside the excerpt",
+    problems = []
+    for m in _MARKER_START.finditer(body):
+        if m.start() in good:
+            continue
+        bare = _NO_QUOTE.match(body, m.start())
+        problems.append(
+            (
+                m.start(),
+                "this marker has no quote; add the exact words, or cite the source "
+                f"as [{bare.group(1)}]"
+                if bare
+                else 'write the marker on one line, as [source: ID "exact words"], '
+                "with no double quote inside the excerpt",
+            )
         )
-        for m in _MARKER_START.finditer(body)
-        if m.start() not in good
-    ]
     for m in _OLD_FORM.finditer(body):
         source = m.group()[1:-1].split()[0].rstrip(",;")
         problems.append(
