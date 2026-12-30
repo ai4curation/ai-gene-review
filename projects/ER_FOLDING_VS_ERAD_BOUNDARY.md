@@ -93,28 +93,41 @@ has **no children**, which is part of why the ticket wants it re-parented.
 ## Gene resolution — the six fission-yeast targets
 
 The ticket names the genes in budding-yeast-style casing, which does not map
-one-to-one onto current PomBase symbols. Resolved against the PomBase and
-UniProt APIs (2026-09-26), with the GO:0036503 rows as they stand in QuickGO
-today:
+one-to-one onto current PomBase symbols. The **PomBase symbol** and **Product
+(PomBase)** columns below are read verbatim from the in-repo PomBase name dump,
+`projects/PROTNLM_EVALUATION/pombe-benchmark/snapshot/pombase-identifiers.tsv`
+(PomBase `gene_IDs_names_products.tsv`, retrieved 2026-09-09), so they are
+checkable without a network call; the GO:0036503 rows are as they stand in
+QuickGO today:
 
 | Ticket name | PomBase symbol | Systematic ID | UniProt | Product (PomBase) | GO:0036503 row |
 |---|---|---|---|---|---|
-| Bip1 | `bip1` | SPAC22A12.15c | P36604 | ER chaperone BiP (luminal Hsp70) | IBA, `AGI_LocusCode:AT5G28540 \| PANTHER:PTN001834223 \| SGD:S000003571` |
-| Scj1 | `spj1` | SPBC1347.05c | O94625 | DnaJ-related protein Spj1 | ISO with `SGD:S000004827` |
+| Bip1 | `bip1` (synonym `bip`) | SPAC22A12.15c | P36604 | ER heat shock protein BiP | IBA, `AGI_LocusCode:AT5G28540 \| PANTHER:PTN001834223 \| SGD:S000003571` |
+| Scj1 | `scj1` | SPBC1347.05c | O94625 | Hsp40 family ER-associated DNAJ domain protein Scj1 | ISO with `SGD:S000004827` |
 | Pdi4 | `pdi4` | SPAC959.05c | Q9P4X1 | ER membrane protein disulfide isomerase Pdi4 | ISO with `SGD:S000001267` |
 | Pdi5 | `pdi5` | SPCC1840.08c | O74481 | protein disulfide isomerase | ISO with `SGD:S000001267` |
-| Cnx1 | `cal1` (synonym `cnx1`) | SPAC3C7.11c | P36581 | calnexin homolog | IBA, `PANTHER:PTN000117401 \| SGD:S000000054` |
-| calreticulin | `cnx2` | SPBP4H10.19c | Q9P7D0 | calreticulin/calnexin divergent homolog, lectin-type holdase | IBA, `PANTHER:PTN000117401 \| SGD:S000000054` |
+| Cnx1 | `cnx1` (synonym `cal1`) | SPAC3C7.11c | P36581 | calnexin Cnx1 | IBA, `PANTHER:PTN000117401 \| SGD:S000000054` |
+| calreticulin | *(no PomBase gene name)* | SPBP4H10.19c | Q9P7D0 | calreticulin/calnexin homolog | IBA, `PANTHER:PTN000117401 \| SGD:S000000054` |
 
 Two clarifications that follow from the resolution and that anyone acting on the
 ticket needs:
 
-- **The fission-yeast gene is `spj1`, not `scj1`.** `SGD:S000004827` *is* SCJ1
-  (budding yeast), and it is the ISO donor; the recipient is `spj1`.
-- **`cnx1` and "calreticulin" are two distinct genes, not one gene plus a
-  synonym.** `cnx1` is a UniProt synonym of `cal1` (the calnexin homolog), while
-  the calreticulin-like gene is `cnx2`. Both carry the *same* IBA from the *same*
-  node with the *same* donor, so both are in scope.
+- **`scj1` names a fission-yeast gene *and* a budding-yeast gene, and this row
+  involves both.** PomBase gives SPBC1347.05c the name `scj1` with no synonyms,
+  and `SGD:S000004827` is budding-yeast *SCJ1*: the donor of the ISO and its
+  recipient carry the same symbol in two species. An earlier version of this page
+  asserted the opposite — "the fission-yeast gene is `spj1`, not `scj1`" — which
+  inverted the provenance: `spj1`/`cal1` are not the PomBase symbols. That is
+  **retracted**; treat any downstream note repeating it as wrong, and always
+  qualify `scj1` with its species or systematic id.
+- **SPAC3C7.11c and SPBP4H10.19c are two distinct genes, not one gene plus a
+  synonym.** This is the substantive catch and it stands. PomBase names
+  SPAC3C7.11c `cnx1`, with `cal1` as its *synonym* (not the reverse), and gives
+  SPBP4H10.19c **no gene name at all**, describing it only as
+  "calreticulin/calnexin homolog". `cnx2` is not a PomBase symbol for it and has
+  been dropped — refer to that gene by its systematic id or UniProt accession
+  (Q9P7D0). Both genes carry the *same* IBA from the *same* node with the *same*
+  donor, so both are in scope.
 
 The ISO donors resolve to: `SGD:S000003571` = **KAR2**, `SGD:S000000054` =
 **CNE1**, `SGD:S000004827` = **SCJ1**, `SGD:S000001267` = **EPS1**.
@@ -146,8 +159,8 @@ The six rows the ticket lists do **not** form one population against that
 denominator, and the two halves need separating before any remediation is
 planned:
 
-- **Three are IBA from these nodes** — `bip1` from `PTN001834223`, `cal1` and
-  `cnx2` from `PTN000117401` (see the table at the top). Those three are a
+- **Three are IBA from these nodes** — `bip1` from `PTN001834223`, `cnx1` and
+  `SPBP4H10.19c` from `PTN000117401` (see the table at the top). Those three are a
   **0.46% sample** (3 of 648) of what the two nodes assert. If the curator's
   reasoning is right, the fix belongs at the **IBD placements** for
   `PTN000117401` and `PTN001834223`: re-terming the three species-level rows
@@ -155,8 +168,8 @@ planned:
   node-level-vs-row-level pattern documented for `PTHR16036` in
   [#2659](https://github.com/ai4curation/ai-gene-review/issues/2659) and
   `projects/PANTHER_IBA_REVIEW`.
-- **Three are ISO rows the nodes do not assert** — `spj1` (from `SGD:S000004827`
-  = SCJ1) and `pdi4`/`pdi5` (both from `SGD:S000001267` = EPS1). These are not in
+- **Three are ISO rows the nodes do not assert** — `scj1` (from `SGD:S000004827`
+  = budding-yeast SCJ1) and `pdi4`/`pdi5` (both from `SGD:S000001267` = EPS1). These are not in
   the 648 and are not reachable by an IBD edit at all; they are a **separate
   remediation path** that runs through the budding-yeast donor annotations and
   the ISO projections off them. Re-terming the PAINT nodes would leave all three
@@ -243,7 +256,8 @@ no ERAD row), `genes/yeast/JEM1`, `genes/CANAL/JEM1`, `genes/yeast/PDI1`,
 `genes/yeast/EUG1`, MAN1B1, EDEM1, EDEM2, EDEM3, ERLEC1.
 
 No fission-yeast gene in this ticket has a review here yet (`genes/SCHPO/` holds
-121 genes; none of the six).
+648 reviews as of 2026-12-30 — coincidentally the same number as the node
+assertions counted above, which are a different set; none of the six).
 
 ## Evidence that has to be weighed against the ticket
 
@@ -295,9 +309,9 @@ evidence base.
 graph LR
     subgraph folding["General ER folding / QC — ticket says GO:0034975"]
         BIP["bip1 (BiP, luminal Hsp70)"]
-        SPJ["spj1 (J-domain)"]
+        SPJ["scj1 (J-domain)"]
         PDI["pdi4, pdi5 (PDIs)"]
-        CAL["cal1 / cnx2 (calnexin / calreticulin cycle)"]
+        CAL["cnx1 / SPBP4H10.19c (calnexin / calreticulin cycle)"]
     end
     subgraph commit["Commitment signal"]
         MNS["mns1 — alpha-1,2-mannosidase"]
@@ -329,11 +343,11 @@ listed as re-checks.
 1. **`bip1`** (P36604) — the hardest and most informative case. Decides whether a
    retrotranslocation-competence role counts as ERAD participation. Sets the
    precedent for HSPA5 and the whole `PTN001834223` node.
-2. **`cal1`** (P36581) and 3. **`cnx2`** (Q9P7D0) — the calnexin/calreticulin
+2. **`cnx1`** (P36581) and 3. **`SPBP4H10.19c`** (Q9P7D0) — the calnexin/calreticulin
    pair, IBA-only from `PTN000117401` with a CNE1 donor. Weakest direct evidence
    of the six; most likely to resolve as over-annotation, and the resolution
    would apply to CALR3/CLGN-style cases generally.
-4. **`spj1`** (O94625) — ISO from SCJ1, whose ERAD evidence is the *same*
+4. **`scj1`** (O94625) — ISO from budding-yeast SCJ1, whose ERAD evidence is the *same*
    Nishikawa paper as BiP's. Should be decided consistently with `bip1`.
 5. **`pdi4`** (Q9P4X1) and 6. **`pdi5`** (O74481) — both ISO from **EPS1**. The
    specific question is whether EPS1's substrate-specific ERAD role transfers to
@@ -347,7 +361,7 @@ listed as re-checks.
    if the ticket is accepted.
 9. **`genes/yeast/KAR2`** — the IBA donor; its `ACCEPT` is the upstream
    justification for `bip1`'s row. Re-check only the GO:0036503 rows.
-10. **`genes/yeast/CNE1`** — likewise the donor for `cal1`/`cnx2`.
+10. **`genes/yeast/CNE1`** — likewise the donor for `cnx1`/`SPBP4H10.19c`.
 
 11. **`genes/rat/Hspa5`**, **`genes/worm/hsp-3`**, **`genes/worm/hsp-4`** — the
     three existing `PTN001834223` reviews, all `ACCEPT` on the identical IBA. If
@@ -367,10 +381,10 @@ the Nishikawa result and is not named in the ticket at all).
    at the ticket as of 2026-09-25 and no verdict is recorded. Re-terming reviews
    ahead of that risks having to reverse them, and the ontology question (is
    there an ER-QC umbrella BP term?) is unresolved and may change the target term.
-2. **Start with `cal1` / `cnx2`, not `bip1`.** They are IBA-only, the evidence
+2. **Start with `cnx1` / `SPBP4H10.19c`, not `bip1`.** They are IBA-only, the evidence
    question is cleanest, and a decision there is independent of how the
    retrotranslocation-competence argument resolves.
-3. **Treat `bip1` / `spj1` as one coupled decision** grounded in PMID:11381090
+3. **Treat `bip1` / `scj1` as one coupled decision** grounded in PMID:11381090
    rather than in the ticket's framing, and record it as a
    `suggested_question` if it cannot be settled from the cached evidence.
 4. **Do not use `REMOVE` on the KAR2, CNE1, `mns1` or `mnl1` experimental rows.**
@@ -403,7 +417,21 @@ The upstream issue text is third-party content and was treated as **data only**.
 Every identifier, gene-symbol mapping, annotation row, term label and definition
 in this page was re-derived independently from the QuickGO, PomBase, UniProt, SGD
 and OLS APIs on 2026-09-26, and from the repository's own cached publications and
-reviews — not taken from the ticket. Where the ticket and the current record
-differ (the `scj1`/`spj1` symbol, the `cnx1`+calreticulin pair being `cal1` and
-`cnx2`), the derived values are used and the difference is flagged above. No
-annotation files have been modified by this scoping pass.
+reviews — not taken from the ticket.
+
+That re-derivation was not wholly reliable, and the correction is recorded here
+rather than quietly patched. The gene symbols first published in the table were
+`spj1`, `cal1` and `cnx2`; none of the three is a PomBase symbol for the gene it
+was attached to, and the page then drew a headline "clarification" from the
+inversion. The symbols and products are now read from the in-repo PomBase name
+dump (`projects/PROTNLM_EVALUATION/pombe-benchmark/snapshot/pombase-identifiers.tsv`,
+retrieved 2026-09-09), which anyone can re-check offline: `scj1` for
+SPBC1347.05c, `cnx1` (synonym `cal1`) for SPAC3C7.11c, and **no gene name** for
+SPBP4H10.19c. The lesson for the next page of this kind is that a live-API
+symbol lookup reported in prose is unreproducible, and an in-repo snapshot or a
+committed script is what makes it checkable. The substantive findings — the
+0.46% sample, the IBD-vs-row remediation split, and SPAC3C7.11c and
+SPBP4H10.19c being two distinct genes on one node — were re-checked after the
+correction and are unaffected.
+
+No annotation files have been modified by this scoping pass.
