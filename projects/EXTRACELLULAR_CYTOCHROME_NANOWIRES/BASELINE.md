@@ -241,12 +241,16 @@ assumed: no candidate count depends on the negative list, and the signal-peptide
 is identical with the corrected set, since NrfA has a signal peptide and the other two
 are excluded on topology.
 
-### The falsification: a floor of four hemes loses the PcECN
+### The falsification: a floor of four hemes lost the PcECN — for the wrong reason
 
-`A3MW92` carries **four hemes per subunit but only three CXXCH motifs** — the fourth is
-coordinated across the subunit interface, which the authors could only see in the filament
-model. So **motif count underestimates heme count** for a filament protein, which is
-exactly the class this screen is for, and a floor of 4 is wrong:
+**The diagnosis below was wrong and is corrected further down.** `A3MW92` carries four
+hemes per subunit but only three *canonical* CXXCH motifs, and the floor of 4 therefore
+returned nothing from its proteome. That much is right, and it is why the floor is 3. But
+the cause was not that motif count must underestimate heme count in a filament: it was that
+this counter's pattern vocabulary had a hole. See
+[the correction](#the-fourth-heme-is-attached-by-a-cxch-and-the-blind-spot-was-the-patterns)
+below; the floor stays at 3 as the safe setting, and no candidate count in this section
+changes.
 
 | floor | *P. calidifontis* candidates | PcECN found |
 |---|---:|---|
@@ -262,13 +266,15 @@ so **3 is now the default**.
 
 ### The six-proteome result
 
-Recommended setting, `--min-hemes 3 --max-hemes 8 --refine --no-require-signal`:
+Recommended setting, `--min-hemes 3 --max-hemes 8 --refine --no-require-signal`, read on
+2026-12-30 (the three bacterial counts were 24, 18 and 24 on 2026-11-16; see the drift note
+below, which is InterPro's classification moving, not this screen changing):
 
 | Proteome | proteins | 3–8 motifs | no TM | final | reduction | known kept |
 |---|---:|---:|---:|---:|---:|---|
-| *G. sulfurreducens* PCA | 3,402 | 45 | 42 | **24** | 142× | 4 / 4 |
-| *C. bemidjiense* Bem | 4,042 | 36 | 33 | **18** | 225× | 5 / 5 |
-| *G. daltonii* FRC-32 | 3,798 | 36 | 33 | **24** | 158× | 2 / 2 |
+| *G. sulfurreducens* PCA | 3,402 | 45 | 42 | **25** | 136× | 4 / 4 |
+| *C. bemidjiense* Bem | 4,042 | 36 | 33 | **19** | 213× | 5 / 5 |
+| *G. daltonii* FRC-32 | 3,798 | 36 | 33 | **25** | 152× | 2 / 2 |
 | *P. calidifontis* VA1 | 2,151 | 4 | 1 | **1** | 2151× | 1 / 1 |
 | *A. veneficus* SNP6 | 2,065 | 10 | 9 | **7** | 295× | 1 / 1 |
 | *D. soudanensis* WTL | 3,469 | 22 | 16 | **7** | 496× | 1 / 1 |
@@ -345,6 +351,61 @@ blame the filter for the one thing a sequence filter cannot be expected to do, a
 understate what the structural stage is for. An independent group needed cryo-EM to make
 exactly the discrimination this project proposes to make computationally.
 
+### The fourth heme is attached by a CXCH, and the blind spot was the patterns
+
+Found by review challenge on 2026-12-30, and settled entirely from files already in this
+repository. The PcECN review had concluded that its fourth heme's *covalent* attachment was
+unaccounted for, since no canonical motif serves it. It is accounted for, in the cached
+UniProt record the review already leans on. Grouping that record's `BINDING` features by
+`ligand_label` gives four hemes, and heme 3 is the one in question:
+
+| heme | residues (all `ECO:0007829|PDB:8E5F`) |
+|---|---|
+| 1 | H30, C88 `covalent`, H89 `covalent`+`axial` |
+| 2 | C34 `covalent`, C37 `covalent`, H38, H120 |
+| **3** | **C113 `covalent`, C115 `covalent`, H116 `covalent`+`axial`**, H73 (from the neighbour) |
+| 4 | H104, C307 `covalent`, H308 `covalent`+`axial` |
+
+The sequence at 113 reads `C-A-C-H`: a **`CXCH`**, one residue shorter than canonical, whose
+histidine is exactly the proximal ligand the paper names. So the attachment is intra-subunit
+and fully in the sequence; only the *distal* axial ligand H73 comes from the next subunit.
+
+That changes the lesson, not the result. The screen's pattern set covered `CXXCH`, `CXXXCH`
+and `C.{4,20}CH` — everything longer than canonical and nothing shorter — so the hole was in
+the vocabulary, not in what sequence can express. `CXCH` is now in the set, tried after
+`CXXCH` so it cannot claim a canonical motif's residues.
+
+Measured before adopting it, because a pattern change could have moved every table: it moves
+**no proteome's 3–8 window** and changes **one count anywhere**, `A3MW92`'s own, from 3 to 4.
+That single change is enough to make a floor of 4 return the PcECN instead of nothing. The
+floor stays at 3, which is the safe setting and loses nothing, but the published reason for
+lowering it was wrong.
+
+**AvECN is the contrast that makes this interesting.** Its record groups the same way, and all
+four of its hemes use canonical motifs (`CEKCH`, `CGECH`, `CMACH`, `CIACH`); the paper's
+"heme 1" is attached by `CEKCH` at 46–50 and the adjacent subunit contributes only the distal
+axial ligand H165. So of the two archaeal filaments, only PcECN needs a non-canonical motif,
+and whether `CXCH` attachment is general in this class is now the open question — a better one
+than the review was asking.
+
+### The named-family rule drifted by one in two days
+
+Noticed while re-measuring for the pattern change above, and worth recording because it is the
+documented weakness happening rather than being predicted. Re-running the six proteomes on
+2026-12-30 gives candidate sets of **25, 19, 25, 1, 7, 7** where the same commands on
+2026-11-16 gave 24, 18, 24, 1, 7, 7. The tables above now carry the 2026-12-30 reading. The three that moved each moved by +1, and recall is
+14/14 either way.
+
+The cause is not the `CXCH` pattern: reverting it reproduces the same 25. For
+*G. sulfurreducens* the 3–8 window is still 45 and the no-TM stage still 42, matching the
+table; the whole difference is in the named-family stage, which drops 10 now where it dropped
+11 then. That stage reads InterPro's live classification, so one protein has stopped being
+assigned a named family since November. Nothing in this repository changed.
+
+This is the rule's documented dependence, measured: its output is a function of what InterPro
+has curated *today*. Treat the per-proteome candidate counts as a reading with a date on it,
+not a constant.
+
 ## Honest limits
 
 - **Six solved filaments is still a small positive set.** Precision measured against
@@ -352,14 +413,17 @@ exactly the discrimination this project proposes to make computationally.
   any of these organisms is unknown and plausibly larger — which is the point of the
   cd21555 overlap above. The seven cd21555 homologs in the held-out Geobacteraceae are
   model members, not solved structures, so they test propagation rather than truth.
-- **Motif counting is a proxy for heme count, and the archaea showed it can undercount.**
-  `A3MW92` binds four hemes through three motifs. The fix for that was to lower the
-  floor, not to claim the counter is right: a heme coordinated across a subunit
-  interface is invisible to any single-sequence rule, so the floor is now set to
-  tolerate one such heme and would still miss a subunit with two.
-- **A motif is not necessarily a heme.** `CXXCH`, `CXXXCH` and long-linker variants are
-  counted canonical-first and non-overlapping; a motif present but not used for heme
-  attachment still counts, and an unusual attachment chemistry would be missed.
+- **Motif counting is a proxy for heme count, and the counter's pattern list is the
+  limit, not the sequence.** `A3MW92` binds four hemes through three *canonical* motifs,
+  and an earlier revision of this page concluded that a heme coordinated across a subunit
+  interface "is invisible to any single-sequence rule". That was wrong: its fourth heme is
+  attached by a `CXCH` that is fully in the sequence, and only its distal axial ligand comes
+  from the neighbouring subunit. The pattern set now includes `CXCH`. A counter is only as
+  good as its vocabulary, and the next hole will look exactly like this one did.
+- **A motif is not necessarily a heme.** `CXXCH`, `CXCH`, `CXXXCH` and long-linker variants
+  are counted canonical-first and non-overlapping; a motif present but not used for heme
+  attachment still counts, and an unusual attachment chemistry would be missed. The `CXCH`
+  case above is the one concrete, structure-backed instance of that caveat.
 - **Signal-peptide and TM calls are UniProt's**, largely from SignalP and Phobius for
   unreviewed entries, so the filter inherits their error rates. The signal clause is now
   off by default, so only the TM call is load-bearing — and in *P. calidifontis* it is

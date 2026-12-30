@@ -12,6 +12,7 @@ over-selection is a number rather than a guess. It needs no structures.
 
 Heme motifs counted:
   CXXCH    the canonical c-type attachment motif
+  CXCH     one residue shorter; PcECN's heme 3 uses one (CACH, 113-116)
   CXXXCH   a common variant (ImcH carries one)
   CX(4-20)CH  rare long-linker variants (OmcZ's heme II uses CX14CH)
 
@@ -67,6 +68,13 @@ INTERPRO_ENTRY = "https://www.ebi.ac.uk/interpro/api/entry/interpro/{acc}/"
 GENERIC_FAMILIES = {"IPR051174"}
 
 CXXCH = re.compile(r"C..CH")
+#: One residue shorter than canonical, and a real attachment motif rather than a decoy:
+#: PcECN's heme 3 is attached through CACH at 113-116, with Cys113 and Cys115 both
+#: annotated `covalent` from PDB 8E5F and His116 both covalent and axial. Tried after
+#: CXXCH so it cannot claim a canonical motif's residues. Adding it moved no proteome's
+#: 3-8 window and changed only A3MW92's own count, 3 -> 4, which is enough to make a
+#: floor of 4 find the PcECN instead of losing it. See BASELINE.md.
+CXCH = re.compile(r"C.CH")
 CXXXCH = re.compile(r"C...CH")
 LONG_LINKER = re.compile(r"C.{4,20}CH")
 
@@ -281,7 +289,7 @@ def heme_motifs(seq: str) -> int:
     *P. calidifontis* A3MW92 from 3 to 4. See BASELINE.md.
     """
     spans: list[tuple[int, int]] = []
-    for pattern in (CXXCH, CXXXCH, LONG_LINKER):
+    for pattern in (CXXCH, CXCH, CXXXCH, LONG_LINKER):
         for m in pattern.finditer(seq):
             if not any(m.start() < e and s < m.end() for s, e in spans):
                 spans.append((m.start(), m.end()))

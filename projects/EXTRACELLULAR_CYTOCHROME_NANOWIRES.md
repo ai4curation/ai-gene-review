@@ -363,19 +363,23 @@ not repeat. The InterPro lookup behind the named-family rule swallowed its error
 transient network failure silently made the filter *more permissive*; it now caches,
 retries and fails loudly.
 
-Then the real result. **A floor of four hemes loses the PcECN entirely.** `A3MW92` binds
-four hemes through only three CXXCH motifs — the fourth is coordinated across the subunit
-interface — so motif count underestimates heme count for exactly the kind of protein this
-screen is for. At `--min-hemes 4` the screen returns **nothing at all** from a proteome
+Then the real result. **A floor of four hemes lost the PcECN entirely.** `A3MW92` binds
+four hemes through only three *canonical* CXXCH motifs. The stated cause was that motif count
+must underestimate heme count in a filament, and that was wrong: its fourth heme is attached
+by a `CXCH` at 113–116, one residue shorter than canonical and fully in the sequence, with
+only the distal axial ligand coming from the neighbouring subunit. The hole was in the
+counter's pattern vocabulary, which covered everything longer than canonical and nothing
+shorter. With `CXCH` added a floor of 4 finds it; the floor stays at 3 as the safe setting.
+At `--min-hemes 4` and the old pattern set the screen returned **nothing at all** from a proteome
 that demonstrably contains an ECN. At `--min-hemes 3` it returns **one candidate, and it
 is the PcECN**. The floor is now 3, which costs about 20% more candidates elsewhere and
 loses no recall anywhere:
 
 | Proteome | proteins | candidates | reduction | known kept |
 |---|---:|---:|---:|---|
-| *G. sulfurreducens* PCA | 3,402 | 24 | 142× | 4 / 4 |
-| *C. bemidjiense* Bem | 4,042 | 18 | 225× | 5 / 5 |
-| *G. daltonii* FRC-32 | 3,798 | 24 | 158× | 2 / 2 |
+| *G. sulfurreducens* PCA | 3,402 | 25 | 136× | 4 / 4 |
+| *C. bemidjiense* Bem | 4,042 | 19 | 213× | 5 / 5 |
+| *G. daltonii* FRC-32 | 3,798 | 25 | 152× | 2 / 2 |
 | *P. calidifontis* VA1 | 2,151 | **1** | **2151×** | 1 / 1 |
 | *A. veneficus* SNP6 | 2,065 | 7 | 295× | 1 / 1 |
 | *D. soudanensis* WTL | 3,469 | 7 | 496× | 1 / 1 |
