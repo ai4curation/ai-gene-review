@@ -111,6 +111,10 @@ SIDECAR_GLOBS = (
 #: Pages whose quotes are ``[source: ID "exact words"]`` markers (``markdown_quotes``).
 MARKDOWN_GLOBS = ("projects/**/*.md",)
 
+#: Gene notes are being moved to the marker file by file (issue #10425). One that uses it is
+#: checked; its older ``[PMID:1 "words"]`` quotes are not errors until all are moved.
+GENE_MARKDOWN_GLOBS = ("genes/*/*/*.md",)
+
 #: Directories excluded from the default scope: frozen experiment snapshots whose
 #: ``file:`` ids were written relative to a copied tree, not to this repository.
 EXCLUDED_PARTS = ("recapitulation-experiment",)
@@ -284,6 +288,46 @@ def check_document(
     return [check_quote(quote, project_root, validator) for quote in iter_quotes(data)]
 
 
+def citation_errors(data: Any, project_root: Path = PROJECT_ROOT) -> List[str]:
+    """Report ``supported_by`` entries whose source is not named or does not exist.
+
+    A quote is checked against its source; an entry without a quote rests on the citation
+    alone, so that has to name something. Only ``file:`` and ``Reactome:`` sources can be
+    looked up here.
+
+    >>> citation_errors({"supported_by": [{"reference_id": "PMID:1"}, {"note": "seen"}]})
+    ['supported_by[1] names no source; give its reference_id']
+    >>> citation_errors({"claim": {"supported_by": [{"reference_id": "file:no/such.md"}]}})
+    ['claim.supported_by[0] cites file:no/such.md, which does not exist']
+    """
+
+    def walk(node: Any, path: str) -> Iterator[str]:
+        if isinstance(node, dict):
+            for key, value in node.items():
+                here = f"{path}.{key}" if path else str(key)
+                if key == "supported_by" and isinstance(value, list):
+                    for i, entry in enumerate(value):
+                        yield from entry_errors(entry, f"{here}[{i}]")
+                yield from walk(value, here)
+        elif isinstance(node, list):
+            for i, value in enumerate(node):
+                yield from walk(value, f"{path}[{i}]")
+
+    def entry_errors(entry: Any, path: str) -> Iterator[str]:
+        fields = entry if isinstance(entry, dict) else {}
+        ref = next(
+            (fields[k] for k in REFERENCE_KEYS if isinstance(fields.get(k), str)), ""
+        ).strip()
+        if not ref:
+            yield f"{path} names no source; give its reference_id"
+        elif not fields.get("supporting_text") and local_prefix(ref) is not None:
+            source = resolve_local_source(ref, project_root)
+            if source is None or not source.exists():
+                yield f"{path} cites {ref}, which does not exist"
+
+    return list(walk(data, ""))
+
+
 def validate_quote_sources_exist(data: Any, report: ValidationReport) -> None:
     """Report gene-review quotes that cite something nothing in the repository can read.
 
@@ -332,12 +376,19 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
 
 def default_markdown_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     """The markdown pages ``just validate-quotes`` checks when no files are given."""
-    return sorted(
+    pages = [
         path
         for pattern in MARKDOWN_GLOBS
         for path in project_root.glob(pattern)
         if not any(part in EXCLUDED_PARTS for part in path.parts)
-    )
+    ]
+    notes = [
+        path
+        for pattern in GENE_MARKDOWN_GLOBS
+        for path in project_root.glob(pattern)
+        if "-deep-research" not in path.name and b"[source:" in path.read_bytes()
+    ]
+    return sorted([*pages, *notes])
 
 
 @dataclass(frozen=True)
@@ -347,6 +398,7 @@ class FileResult:
     quotes: List[QuoteResult]
     title_errors: List[str]
     marker_errors: List[str] = field(default_factory=list)
+    citation_errors: List[str] = field(default_factory=list)
 
 
 def markdown_quotes(text: str) -> List[Quote]:
@@ -361,25 +413,30 @@ def markdown_quotes(text: str) -> List[Quote]:
     ]
 
 
-def check_markdown(text: str) -> FileResult:
+def check_markdown(text: str, old_form: bool = True) -> FileResult:
     """Check every ``[source: ID "exact words"]`` marker of a markdown page.
 
     >>> check_markdown('No quotes here, only [a link](x.md).')
-    FileResult(quotes=[], title_errors=[], marker_errors=[])
+    FileResult(quotes=[], title_errors=[], marker_errors=[], citation_errors=[])
     """
     quotes = [check_quote(quote) for quote in markdown_quotes(text)]
-    return FileResult(quotes, [], malformed_markers(text))
+    return FileResult(quotes, [], malformed_markers(text, old_form))
 
 
 def _check_file(path: Path) -> Union[FileResult, str]:
     """Check one file, or return the YAML error text if it cannot be parsed."""
     if path.suffix == ".md":
-        return check_markdown(path.read_text())
+        in_genes = (repo_path(path) or "").startswith("genes/")
+        return check_markdown(path.read_text(), old_form=not in_genes)
     try:
         data = safe_load(path.read_text())
     except yaml.YAMLError as exc:  # reported by main, which keeps checking the rest
         return str(exc)
-    return FileResult(check_document(data), validate_reference_titles(data))
+    return FileResult(
+        check_document(data),
+        validate_reference_titles(data),
+        citation_errors=citation_errors(data),
+    )
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
@@ -395,6 +452,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     totals: Counter = Counter()
     titles = 0
     markers = 0
+    citations = 0
     unparseable: List[Path] = []
     for path, checked in zip(
         files, ordered_map(_check_file, files, build_supporting_text_validator)
@@ -412,6 +470,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         for error in checked.marker_errors:
             markers += 1
             print(f"❌ ERROR {shown}: {error}")
+        for error in checked.citation_errors:
+            citations += 1
+            print(f"❌ ERROR {shown}: {error}")
         for result in checked.quotes:
             totals[result.outcome.value] += 1
             if result.blocking:
@@ -424,11 +485,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         f"{totals['dr_go_only']} citing only UniProt DR GO lines; "
         f"{titles} reference title{'' if titles == 1 else 's'} not matching the cited paper; "
         f"{markers} malformed markdown marker{'' if markers == 1 else 's'}; "
+        f"{citations} citation{'' if citations == 1 else 's'} without a source that exists; "
         f"{len(unparseable)} unparseable file{'' if len(unparseable) == 1 else 's'}; "
         f"{len(files)} files"
     )
     failed = totals.total() > totals[Outcome.VERIFIED.value]
-    return 1 if failed or titles or markers or unparseable else 0
+    return 1 if failed or titles or markers or citations or unparseable else 0
 
 
 if __name__ == "__main__":

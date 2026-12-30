@@ -15,6 +15,7 @@ from ai_gene_review.validation.quote_check import (
     Outcome,
     Quote,
     check_document,
+    check_markdown,
     check_quote,
     default_files,
     default_markdown_files,
@@ -242,9 +243,35 @@ def test_main_checks_markdown_markers(tmp_path: Path, capsys, page, status, mess
     assert message in capsys.readouterr().out
 
 
-def test_default_markdown_scope_is_the_project_pages(tmp_path: Path):
+def test_default_markdown_scope(tmp_path: Path):
     for name in ("projects/P.md", "projects/P/sub.md", "genes/human/X/X-notes.md"):
         (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
         (tmp_path / name).write_text("text\n")
+    (tmp_path / "genes/human/Y").mkdir()
+    for name in ("Y-notes.md", "Y-deep-research-falcon.md"):
+        (tmp_path / "genes/human/Y" / name).write_text('A [source: PMID:1 "b"].\n')
     found = [p.relative_to(tmp_path).as_posix() for p in default_markdown_files(tmp_path)]
-    assert sorted(found) == ["projects/P.md", "projects/P/sub.md"]
+    assert sorted(found) == ["genes/human/Y/Y-notes.md", "projects/P.md", "projects/P/sub.md"]
+
+
+@pytest.mark.parametrize(
+    "entry,status,message",
+    [
+        ({"reference_id": TP53}, 0, "0 citations without"),
+        ({"reference_id": "GO:0005515"}, 0, "0 citations without"),
+        ({"note": "read by hand"}, 1, "claims[0].supported_by[0] names no source"),
+        ("PMID:1", 1, "claims[0].supported_by[0] names no source"),
+        ({"reference_id": "file:does/not/exist.md"}, 1, "cites file:does/not/exist.md, which does not exist"),
+    ],
+)
+def test_main_checks_citations_without_a_quote(tmp_path: Path, capsys, entry, status, message):
+    path = tmp_path / "claims.yaml"
+    path.write_text(yaml.safe_dump({"claims": [{"statement": "s", "supported_by": [entry]}]}))
+    assert main([str(path)]) == status
+    assert message in capsys.readouterr().out
+
+
+def test_older_quote_form_is_allowed_only_in_gene_notes():
+    text = '[PMID:1 "words"]'
+    assert check_markdown(text).marker_errors
+    assert not check_markdown(text, old_form=False).marker_errors
