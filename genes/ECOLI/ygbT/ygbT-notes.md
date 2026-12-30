@@ -247,3 +247,35 @@ than two. I am proposing `protospacer integrase activity` as a top-level
 `proposed_new_terms` entry and keeping `GO:0004520` in `core_functions.molecular_function`
 rather than leaving the slot empty, because `GO:0004520` is a true (if partial)
 statement and the module already depends on it.
+
+## Correction (2026-12-30): `GO:0008907` is usable for Cas1 after all
+
+The "Proposed new term" section above is superseded on two points, and both are now
+settled the other way in `ygbT-ai-review.yaml`.
+
+**`GO:0008907 integrase activity` is not scoped to phage and retroviral integrases.**
+Rechecked against OLS and QuickGO on 2026-12-30: its definition is catalysis of the
+integration of one DNA segment into another, which says nothing about fold or about
+which superfamily performs the reaction. The superfamily-specific concepts are its
+`is_a` children — `GO:0044823 retroviral integrase activity` and `GO:0009009
+site-specific recombinase activity` — so Cas1 lacking the RNase H fold is no obstacle
+to the parent. The claim at the top of this file that the term "is scoped to
+phage/retroviral integrases" was wrong, and the wrong-family worry built on it falls
+away with it.
+
+**What changed in the review.** `GO:0008907` is now carried as a `NEW` IDA row
+(`PMID:25707795`), stating the joining half of the reaction that no other term on this
+entry states, and `core_functions.molecular_function` is `GO:0008907` rather than
+`GO:0004520`. The new row sits *alongside* the nuclease rows rather than replacing
+them: the IEA `GO:0004520` row stays `ACCEPT`, `GO:0017108` still `MODIFY`s to
+`GO:0004520`, and `GO:0008821` stays `KEEP_AS_NON_CORE`. `GO:0008907` is neither an
+ancestor nor a descendant of `GO:0004520` or `GO:0008821`, so none of these rows makes
+another redundant; whether all of them describe one concerted activity remains the
+empirical question in `suggested_experiments`.
+
+**The term request survives, in weaker form.** `protospacer integrase activity` is
+still requested, but now as a refinement of an existing parent rather than as an
+unrepresentable gap: `proposed_parent` is `GO:0008907`, and what the child adds is
+which DNA segment goes where (protospacer into CRISPR repeat, with repeat
+duplication). See
+`projects/CRISPR_ANTI_CRISPR/go_term_requests/protospacer-integrase.md`.
