@@ -44,17 +44,11 @@ from Hkr1p of the osmotic stress MAPK cascade to the Kss1p MAPK cascade; non-ess
 (yeastgenome.org locus S000002231).
 
 ### The single primary reference (abstract-only in cache)
-[PMID:26787842 "Scaffold Protein Ahk1, Which Associates with Hkr1, Sho1, Ste11, and Pbs2,
-Inhibits Cross Talk Signaling from the Hkr1 Osmosensor to the Kss1 Mitogen-Activated Protein
-Kinase."] is entirely about the **budding-yeast (*S. cerevisiae*)** Ahk1:
-- [PMID:26787842 "Here, using a mass spectrometric method, we identified a protein, termed Ahk1
-  (Associated with Hkr1), that binds to Hkr1-cyto."]
-- [PMID:26787842 "In addition to Hkr1-cyto binding, Ahk1 also bound to other signaling molecules
-  in the HKR1 subbranch, including Sho1, Ste11, and Pbs2."]
-- [PMID:26787842 "Thus, Ahk1 is a scaffold protein in the HKR1 subbranch and prevents incorrect
-  signal flow from Hkr1 to Kss1."]
-- [PMID:26787842 "In the budding yeast Saccharomyces cerevisiae, osmostress activates the Hog1
-  mitogen-activated protein kinase (MAPK), which regulates diverse osmoadaptive responses."]
+"Scaffold Protein Ahk1, Which Associates with Hkr1, Sho1, Ste11, and Pbs2, Inhibits Cross Talk Signaling from the Hkr1 Osmosensor to the Kss1 Mitogen-Activated Protein Kinase." (PMID:26787842) is entirely about the **budding-yeast (*S. cerevisiae*)** Ahk1:
+- [source: PMID:26787842 "Here, using a mass spectrometric method, we identified a protein, termed Ahk1 (Associated with Hkr1), that binds to Hkr1-cyto."]
+- [source: PMID:26787842 "In addition to Hkr1-cyto binding, Ahk1 also bound to other signaling molecules in the HKR1 subbranch, including Sho1, Ste11, and Pbs2."]
+- [source: PMID:26787842 "Thus, Ahk1 is a scaffold protein in the HKR1 subbranch and prevents incorrect signal flow from Hkr1 to Kss1."]
+- [source: PMID:26787842 "In the budding yeast Saccharomyces cerevisiae, osmostress activates the Hog1 mitogen-activated protein kinase (MAPK), which regulates diverse osmoadaptive responses."]
 
 This paper does NOT assay the *S. pombe* protein. Cache marks `full_text_available: false`
 (abstract only). The paper is the experimental basis for the *S. cerevisiae* annotation that is

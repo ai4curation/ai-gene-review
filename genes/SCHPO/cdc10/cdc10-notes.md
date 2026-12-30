@@ -26,123 +26,46 @@ The module `modules/g1_s_transition.yaml` uses cdc10 as the fission-yeast MBF ex
 ## Synthesised picture
 
 - **Discovery as a Start gene and as a component of the MCB-binding factor.**
-  [PMID:1734281 "We also show that the fission yeast cdc10+ gene product, which is
-  required for Start and entry into S phase, is a component of this binding activity."];
-  [PMID:8223442 "This is composed of at least the products of the cdc10 and sct1/res1
-  genes, and binds to the promoters of genes whose expression increases prior to S
-  phase."]; [PMID:7916658 "Commitment to the cell cycle in fission yeast requires the
-  function of the cdc10+ transcriptional activator at START."].
+  [source: PMID:1734281 "We also show that the fission yeast cdc10+ gene product, which is required for Start and entry into S phase, is a component of this binding activity."];
+  [source: PMID:8223442 "This is composed of at least the products of the cdc10 and sct1/res1 genes, and binds to the promoters of genes whose expression increases prior to S phase."]; [source: PMID:7916658 "Commitment to the cell cycle in fission yeast requires the function of the cdc10+ transcriptional activator at START."].
 - **Two alternative DNA-binding partners, Res1 and Res2; Cdc10 is the common subunit.**
-  [PMID:7916653 "p72sct1 is shown to act in partnership with p85cdc10 in a cell cycle
-  regulatory transcription complex."]; [PMID:7926774 "We report the cloning of a new gene,
-  pct1+, encoding a 73-kD protein that interacts with p85cdc10 to form an MCB-binding
-  heteromer."]; [PMID:7588609 "Fission yeast possess two such overlapping systems,
-  Res1-Cdc10 and Res2-Cdc10, both of which act to start the mitotic and meiotic cycles."].
+  [source: PMID:7916653 "p72sct1 is shown to act in partnership with p85cdc10 in a cell cycle regulatory transcription complex."]; [source: PMID:7926774 "We report the cloning of a new gene, pct1+, encoding a 73-kD protein that interacts with p85cdc10 to form an MCB-binding heteromer."]; [source: PMID:7588609 "Fission yeast possess two such overlapping systems, Res1-Cdc10 and Res2-Cdc10, both of which act to start the mitotic and meiotic cycles."].
   Background (fetched from PubMed, not cached): Whitehall et al. 1999 (PMID:10564266)
   describe MBF as "composed of a common subunit called Cdc10 in combination with two
   alternative DNA-binding partners, Res1 and Res2" and find both Res proteins associated
   with Cdc10 throughout the cycle; Zhu et al. 1997 (PMID:9118941) show that for Res2 "The
   N-terminus is both necessary and sufficient for DNA binding, whereas the C-terminus is
   the region involved in the interaction with the Cdc10 protein."
-- **Cdc10 does not supply sequence-specific DNA recognition.** [PMID:7739540 "We
-  determined that p72res1 can bind specifically to the cdc22 promoter, when analyzed by
-  gel mobility shift assay, and that the N-terminal 157 amino acids of p72res1 are
-  sufficient for this specific binding."]; [PMID:7739540 "When overexpressed in vivo, a
-  fragment of p72res1 containing this DNA-binding domain could rescue a strain carrying a
-  temperature-sensitive cdc10 allele at the restrictive temperature as well as a strain
-  with a cdc10 null allele."]; [PMID:7916653 "A single dominant mutation within the
-  putative DNA-binding domain of p72sct1 renders the cell independent of cdc10 function for
-  the execution of START."]; [PMID:18662996 "cells lacking Res1 or Res2, redundant
-  DNA-binding subunits of MBF"]; [PMID:24006488 "whose core elements are the product of the
-  Start gene cdc10 and Res1 and Res2, which form a heterodimeric DNA-binding domain"].
+- **Cdc10 does not supply sequence-specific DNA recognition.** [source: PMID:7739540 "We determined that p72res1 can bind specifically to the cdc22 promoter, when analyzed by gel mobility shift assay, and that the N-terminal 157 amino acids of p72res1 are sufficient for this specific binding."]; [source: PMID:7739540 "When overexpressed in vivo, a fragment of p72res1 containing this DNA-binding domain could rescue a strain carrying a temperature-sensitive cdc10 allele at the restrictive temperature as well as a strain with a cdc10 null allele."]; [source: PMID:7916653 "A single dominant mutation within the putative DNA-binding domain of p72sct1 renders the cell independent of cdc10 function for the execution of START."]; [source: PMID:18662996 "cells lacking Res1 or Res2, redundant DNA-binding subunits of MBF"]; [source: PMID:24006488 "whose core elements are the product of the Start gene cdc10 and Res1 and Res2, which form a heterodimeric DNA-binding domain"].
   The deep research reaches the same conclusion
-  [file:SCHPO/cdc10/cdc10-deep-research-falcon.md "Accordingly, the most defensible model
-  is that Res1/Res2 supply sequence-specific promoter recognition while the
-  ankyrin-containing Cdc10 subunit serves as an essential interaction and regulatory
-  platform."]. UniProt's HTH APSES-type domain (66-173) is a PROSITE-rule call, not an
+  [source: file:SCHPO/cdc10/cdc10-deep-research-falcon.md "Accordingly, the most defensible model is that Res1/Res2 supply sequence-specific promoter recognition while the ankyrin-containing Cdc10 subunit serves as an essential interaction and regulatory platform."]. UniProt's HTH APSES-type domain (66-173) is a PROSITE-rule call, not an
   experimental one.
-- **But MBF activity requires Cdc10 bound to Res1/Res2.** [PMID:7739540 "We also determined
-  that the C-terminal region of p72res1 is necessary and sufficient for binding to
-  p85cdc10."]; [PMID:7739540 "These results imply that the MBF activity in vivo is
-  dependent on the interaction of p85cdc10 with p72res1."]. The Res1-DBD bypass of cdc10
+- **But MBF activity requires Cdc10 bound to Res1/Res2.** [source: PMID:7739540 "We also determined that the C-terminal region of p72res1 is necessary and sufficient for binding to p85cdc10."]; [source: PMID:7739540 "These results imply that the MBF activity in vivo is dependent on the interaction of p85cdc10 with p72res1."]. The Res1-DBD bypass of cdc10
   is the fission-yeast analogue of Swi6 relieving Swi4 auto-inhibition.
-- **Activation is supplied by Rep2 (Rep1 in meiosis), not by Cdc10.** [PMID:7588609 "Our
-  data suggest that Rep2 is a transcriptional activator subunit which interacts with the
-  MCB binding subunit complex formed by Res2 and Cdc10."]; [PMID:14648198 "We found that
-  cdc10+, res2+, rep1+ and rep2+ are required for correct meiotic transcription, while
-  res1+ is not required for this process."]. Eshaghi et al. 2011 (PMID:21076007, fetched
+- **Activation is supplied by Rep2 (Rep1 in meiosis), not by Cdc10.** [source: PMID:7588609 "Our data suggest that Rep2 is a transcriptional activator subunit which interacts with the MCB binding subunit complex formed by Res2 and Cdc10."]; [source: PMID:14648198 "We found that cdc10+, res2+, rep1+ and rep2+ are required for correct meiotic transcription, while res1+ is not required for this process."]. Eshaghi et al. 2011 (PMID:21076007, fetched
   from PubMed, not cached) report that Cdc10-Res1-Res2 occupy promoters while Rep2 is
   recruited temporally with RNAP-II.
-- **Targets.** cdc18 [PMID:7916658 "The product of the cdc18+ gene is a major downstream
-  target of cdc10+, and transcription of cdc18+ is activated by cdc10+ during passage
-  through START."]; cdt1 [PMID:8313888 "An essential gene, cdt1, has been isolated whose
-  expression is cell cycle regulated in a cdc10 dependent manner."]; cig2 [PMID:11781565
-  "We report here that the cell-cycle-regulated expression of the cyclin cig2 gene is
-  dependent on MBF."]; cdt2 [PMID:12871901 "The mitotic expression of cdt2(+) was
-  regulated by the MCB-DSC1 system."]; ctp1 [PMID:17936710 "Transcription of ctp1(+) is
-  periodic during the cell cycle, with the onset of its expression coinciding with the
-  start of DNA replication."]; genome-wide [PMID:19714215 "We conclude that both Cdc10p and
-  Yox1p bind to most promoters of the previously proposed MBF target genes, including
-  their own genes."].
+- **Targets.** cdc18 [source: PMID:7916658 "The product of the cdc18+ gene is a major downstream target of cdc10+, and transcription of cdc18+ is activated by cdc10+ during passage through START."]; cdt1 [source: PMID:8313888 "An essential gene, cdt1, has been isolated whose expression is cell cycle regulated in a cdc10 dependent manner."]; cig2 [source: PMID:11781565 "We report here that the cell-cycle-regulated expression of the cyclin cig2 gene is dependent on MBF."]; cdt2 [source: PMID:12871901 "The mitotic expression of cdt2(+) was regulated by the MCB-DSC1 system."]; ctp1 [source: PMID:17936710 "Transcription of ctp1(+) is periodic during the cell cycle, with the onset of its expression coinciding with the start of DNA replication."]; genome-wide [source: PMID:19714215 "We conclude that both Cdc10p and Yox1p bind to most promoters of the previously proposed MBF target genes, including their own genes."].
 - **Constitutive promoter occupancy; regulation by corepressors and phosphorylation.**
-  [PMID:21132016 "MBF is bound to its target promoters throughout the cell cycle ( Wuarin
-  et al, 2002 ), suggesting that MBF activity is not due to modulation of its DNA-binding
-  activity."]; [PMID:9303312 "We show that the presence of the in vitro bandshift activity
-  DSC1, conventionally thought to represent the active complex, requires res2p and
-  correlates with inactive transcription."]. Native MBF purified through Cdc10-HA:
-  [PMID:21132016 "The most enriched proteins in the purification were Cdc10, Res1, Res2,
-  as expected, and a homeodomain-containing protein encoded by a nonessential open reading
-  frame (SPBC21B10.13c), recently named Yox1"].
-- **Negative role of the Cdc10 C terminus.** [PMID:8532516 "At permissive temperatures
-  cdc10-C4 causes expression of MCB-regulated genes through the whole cell cycle, which in
-  asynchronously dividing cells is manifested in overall higher expression levels."];
-  [PMID:8532516 "These results suggest that DSC1Sp/MBF represses, as well as activates,
-  MCB gene expression during the cell cycle."]; mechanism: [PMID:24006488 "the last two
-  residues are in the C-terminal region of Cdc10, which is essential for loading the
-  Yox1/Nrm1 repressor system onto chromatin"].
-- **Replication checkpoint (Cds1).** [PMID:18662996 "Indeed, the double S720E T723E
-  mutant, which we call cdc10-2E , and cdc10-8E , in which all eight potential
-  phosphorylation sites are changed to glutamate, both showed constitutive cdc22 and
-  overall MBF-dependent transcript levels comparable to wild-type checkpoint-induced
-  levels"]; but [PMID:18662996 "We found that this allele, cdc10-8A , exhibited no
-  significant defect in checkpoint regulation of transcription"], explained by redundancy
-  with Nrm1/Yox1 phosphorylation [PMID:18662996 "This model suggests that, while not
-  necessary for checkpoint regulation, phosphorylation of Cdc10 is sufficient for
-  checkpoint regulation through disruption of the binding and inhibition of MBF by Nrm1."].
-- **DNA-damage checkpoint (Chk1).** [PMID:24006488 "Here we show that Cdc10, which is an
-  essential part of the MBF core, is the target of the DNA damage checkpoint."];
-  [PMID:24006488 "When fission yeast cells are treated with DNA-damaging agents, Chk1 is
-  activated and phosphorylates Cdc10 at its carboxy-terminal domain. This modification is
-  responsible for the repression of MBF-dependent transcription through induced release of
-  MBF from chromatin."]; the complex stays intact [PMID:24006488 "The interaction between
-  Cdc10 and Res2 is preserved in MMS-treated cells."]; S720A S732A blocks release
-  [PMID:24006488 "However, in a strain that carries the double mutation S720AS732A (here
-  Cdc10.2A) and cannot be phosphorylated in vitro and in vivo by Chk1, the release of Cdc10
-  was impaired from cdc18 promoter after treatment with MMS (Figure 6A)."].
-- **Localization.** Nuclear [PMID:8223442 "We demonstrate that p85cdc10 is a nuclear
-  protein"]; UniProt cites Ding et al. 2000 (GFP genomic library) for nucleus. The only
-  cytoplasmic evidence is the proteome-wide YFP ORFeome screen [PMID:16823372 "Next, we
-  determined the localization of 4,431 proteins, corresponding to approximately 90% of the
-  fission yeast proteome, by tagging each ORF with the yellow fluorescent protein."]. No
+  [source: PMID:21132016 "MBF is bound to its target promoters throughout the cell cycle ( Wuarin et al, 2002 ), suggesting that MBF activity is not due to modulation of its DNA-binding activity."]; [source: PMID:9303312 "We show that the presence of the in vitro bandshift activity DSC1, conventionally thought to represent the active complex, requires res2p and correlates with inactive transcription."]. Native MBF purified through Cdc10-HA:
+  [source: PMID:21132016 "The most enriched proteins in the purification were Cdc10, Res1, Res2, as expected, and a homeodomain-containing protein encoded by a nonessential open reading frame (SPBC21B10.13c), recently named Yox1"].
+- **Negative role of the Cdc10 C terminus.** [source: PMID:8532516 "At permissive temperatures cdc10-C4 causes expression of MCB-regulated genes through the whole cell cycle, which in asynchronously dividing cells is manifested in overall higher expression levels."];
+  [source: PMID:8532516 "These results suggest that DSC1Sp/MBF represses, as well as activates, MCB gene expression during the cell cycle."]; mechanism: [source: PMID:24006488 "the last two residues are in the C-terminal region of Cdc10, which is essential for loading the Yox1/Nrm1 repressor system onto chromatin"].
+- **Replication checkpoint (Cds1).** [source: PMID:18662996 "Indeed, the double S720E T723E mutant, which we call cdc10-2E , and cdc10-8E , in which all eight potential phosphorylation sites are changed to glutamate, both showed constitutive cdc22 and overall MBF-dependent transcript levels comparable to wild-type checkpoint-induced levels"]; but [source: PMID:18662996 "We found that this allele, cdc10-8A , exhibited no significant defect in checkpoint regulation of transcription"], explained by redundancy
+  with Nrm1/Yox1 phosphorylation [source: PMID:18662996 "This model suggests that, while not necessary for checkpoint regulation, phosphorylation of Cdc10 is sufficient for checkpoint regulation through disruption of the binding and inhibition of MBF by Nrm1."].
+- **DNA-damage checkpoint (Chk1).** [source: PMID:24006488 "Here we show that Cdc10, which is an essential part of the MBF core, is the target of the DNA damage checkpoint."];
+  [source: PMID:24006488 "When fission yeast cells are treated with DNA-damaging agents, Chk1 is activated and phosphorylates Cdc10 at its carboxy-terminal domain. This modification is responsible for the repression of MBF-dependent transcription through induced release of MBF from chromatin."]; the complex stays intact [source: PMID:24006488 "The interaction between Cdc10 and Res2 is preserved in MMS-treated cells."]; S720A S732A blocks release
+  [source: PMID:24006488 "However, in a strain that carries the double mutation S720AS732A (here Cdc10.2A) and cannot be phosphorylated in vitro and in vivo by Chk1, the release of Cdc10 was impaired from cdc18 promoter after treatment with MMS (Figure 6A)."].
+- **Localization.** Nuclear [source: PMID:8223442 "We demonstrate that p85cdc10 is a nuclear protein"]; UniProt cites Ding et al. 2000 (GFP genomic library) for nucleus. The only
+  cytoplasmic evidence is the proteome-wide YFP ORFeome screen [source: PMID:16823372 "Next, we determined the localization of 4,431 proteins, corresponding to approximately 90% of the fission yeast proteome, by tagging each ORF with the yellow fluorescent protein."]. No
   Swi6-like regulated shuttling has been reported for Cdc10.
-- **Pheromone.** [PMID:9034336 "We find that the G1-specific transcription factor
-  p65cdc10-p72res1/sct1 which controls the expression of S-phase genes is fully activated
-  in pheromone, unlike the analogous control in budding yeast."].
-- **Pol5 / rRNA.** [PMID:16816948 "Pol5p appears to have no role in cell cycle gene
-  expression, but is instead required for rRNA production."]; [PMID:16816948
-  "Potentially, we have identified a mechanism by which Cdc10p controls rDNA gene
-  expression, therefore linking the cell cycle with cellular growth."]; ChIP-chip
-  [PMID:19714215 "Among these genes were four 5S ribosomal RNAs (SPRRNA.19, SPRRNA.20,
-  SPRRNA.34, and SPRRNA.38), which is consistent with the finding that Cdc10p binds to
-  Pol5p that is required for rRNA transcription"]. The 5S genes are Pol III templates,
+- **Pheromone.** [source: PMID:9034336 "We find that the G1-specific transcription factor p65cdc10-p72res1/sct1 which controls the expression of S-phase genes is fully activated in pheromone, unlike the analogous control in budding yeast."].
+- **Pol5 / rRNA.** [source: PMID:16816948 "Pol5p appears to have no role in cell cycle gene expression, but is instead required for rRNA production."]; [source: PMID:16816948 "Potentially, we have identified a mechanism by which Cdc10p controls rDNA gene expression, therefore linking the cell cycle with cellular growth."]; ChIP-chip
+  [source: PMID:19714215 "Among these genes were four 5S ribosomal RNAs (SPRRNA.19, SPRRNA.20, SPRRNA.34, and SPRRNA.38), which is consistent with the finding that Cdc10p binds to Pol5p that is required for rRNA transcription"]. The 5S genes are Pol III templates,
   Pol5 binds rDNA (Pol I) promoters, and no cdc10 perturbation affecting rRNA synthesis is
   reported; the link stays speculative.
-- **Other partners.** Puc1 cyclin and Ran1/Pat1 kinase [PMID:9201720 "We demonstrate that
-  the Puc1 cyclin associates with Ran1 and Cdc10 in vivo and that the Ran1 protein kinase
-  functions to control the association between Puc1 and Cdc10."]; INO80 [PMID:30134042
-  "Here, we report that the Schizosaccharomyces pombe INO80 complex physically interacts
-  with the mlui-binding factor (MBF) complex."]; Yox1 co-IP is MBF-dependent
-  [PMID:21132016 "in the absence of Res1 or Res2, Yox1 was not able to bind to Cdc10"].
+- **Other partners.** Puc1 cyclin and Ran1/Pat1 kinase [source: PMID:9201720 "We demonstrate that the Puc1 cyclin associates with Ran1 and Cdc10 in vivo and that the Ran1 protein kinase functions to control the association between Puc1 and Cdc10."]; INO80 [source: PMID:30134042 "Here, we report that the Schizosaccharomyces pombe INO80 complex physically interacts with the mlui-binding factor (MBF) complex."]; Yox1 co-IP is MBF-dependent
+  [source: PMID:21132016 "in the absence of Res1 or Res2, Yox1 was not able to bind to Cdc10"].
 
 ## Decisions on the non-trivial rows
 

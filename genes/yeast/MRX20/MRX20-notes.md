@@ -20,8 +20,7 @@ Provenance is recorded inline as [SOURCE "verbatim supporting text"] where possi
   "name description" reference for MRX20 is this paper. **Being pulled down with
   MIOREX complexes is a proteomic association, not a demonstrated molecular
   function.** The abstract describes MIOREX as ribosome interactomes
-  [PMID:25683707 "These interactions result in large expressosome-like assemblies
-  that we termed mitochondrial organization of gene expression (MIOREX) complexes."].
+  [source: PMID:25683707 "These interactions result in large expressosome-like assemblies that we termed mitochondrial organization of gene expression (MIOREX) complexes."].
   I could NOT obtain the full text (not open access; PubMed MCP unauthenticated),
   so I do not have a verbatim, MRX20-specific quote from this paper and treat its
   MRX20-specific content as an association only.
@@ -76,15 +75,12 @@ From interpro/panther/PTHR45788/PTHR45788-entries.csv (reviewed members):
 1. **Belenkiy et al. 2000, Biochim Biophys Acta, PMID:10930523** (abstract only).
    - Systematic survey/resequencing of the 35 yeast mitochondrial transport
      proteins (MTPs); YFR045W is one of them.
-     [PMID:10930523 "Mitochondrial transport proteins (MTP) typically are
-     homodimeric with a 30-kDa subunit with six transmembrane helices."]
+     [source: PMID:10930523 "Mitochondrial transport proteins (MTP) typically are homodimeric with a 30-kDa subunit with six transmembrane helices."]
    - The five MTP consensus residues (present in MTPs with identified transport
      function) were confirmed present in YFR045W after resequencing
-     [PMID:10930523 "We do now find these five consensus residues also in the new
-     sequences of YNL083W and YFR045W."].
+     [source: PMID:10930523 "We do now find these five consensus residues also in the new sequences of YNL083W and YFR045W."].
    - Expression of YFR045W is stress-inducible
-     [PMID:10930523 "the expressions of YFR045W, YPR021C, and YDR470C are induced
-     by various stress situations."].
+     [source: PMID:10930523 "the expressions of YFR045W, YPR021C, and YDR470C are induced by various stress situations."].
    - This is the **ISS source** SGD used for the "mitochondrial inner membrane"
      and "mitochondrial transport" annotations (GOA original_reference_id
      PMID:10930523; note SGD's with/from points to paralogs SGD:S000003838 and

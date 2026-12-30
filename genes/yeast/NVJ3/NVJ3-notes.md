@@ -28,39 +28,39 @@ Journal of research for the AI GO-annotation review of *Saccharomyces cerevisiae
 - This matters for the annotations: **the only domain Nvj3 shares with its paralog Mdm1 is the
   PXA domain.** The PI3P-binding activity that anchors Mdm1 to the vacuole is a property of
   Mdm1's separate **PX** domain, which Nvj3 does NOT possess.
-  [PMID:26283797 "In yeast, the PXA domain is the only domain shared between Mdm1 and Nvj3 and is unique to these proteins"]
-  [PMID:26283797 "its C-terminal PX domain, which binds PI3P with high affinity"]
+  [source: PMID:26283797 "In yeast, the PXA domain is the only domain shared between Mdm1 and Nvj3 and is unique to these proteins"]
+  [source: PMID:26283797 "its C-terminal PX domain, which binds PI3P with high affinity"]
 
 ## What is KNOWN
 
 ### Localization (well supported, experimental)
 - Nvj3 was discovered as a novel paralog of Mdm1 and named in PMID:26283797.
-  [PMID:26283797 "We also characterize a novel Mdm1 paralogue Ydr179w-a, which we name Nvj3, and show that both it and Mdm1 localize specifically to NVJs in an Nvj1-independent manner."]
+  [source: PMID:26283797 "We also characterize a novel Mdm1 paralogue Ydr179w-a, which we name Nvj3, and show that both it and Mdm1 localize specifically to NVJs in an Nvj1-independent manner."]
 - GFP-tagged Nvj3 localizes to the nucleus–vacuole junction (NVJ) / ER–vacuole membrane contact
   site (basis of GO:0071561 IDA and GO:0098853 IDA).
-  [PMID:26283797 "To determine its localization, we GFP tagged the YDR179W-A locus and observed that Ydr179w-a–GFP also localized to NVJs"]
-  [PMID:26283797 "A tBFP2-tagged Ydr179w-a colocalized with Mdm1-GFP, confirming its NVJ localization, and thus we name it Nvj3"]
+  [source: PMID:26283797 "To determine its localization, we GFP tagged the YDR179W-A locus and observed that Ydr179w-a–GFP also localized to NVJs"]
+  [source: PMID:26283797 "A tBFP2-tagged Ydr179w-a colocalized with Mdm1-GFP, confirming its NVJ localization, and thus we name it Nvj3"]
 - NVJ / ER–vacuole localization is **independent of the canonical tether Nvj1**.
-  [PMID:26283797 "Remarkably, both Mdm1 and Nvj3 retained ER–vacuole MCS localizations in nvj1Δ yeast but were no longer restricted to NVJ patches."]
-  [PMID:26283797 "In some cells, Nvj3 was clearly enriched at the tips of ER tubules making contact with the vacuole, confirming ER–vacuole tethering does not require Nvj1"]
+  [source: PMID:26283797 "Remarkably, both Mdm1 and Nvj3 retained ER–vacuole MCS localizations in nvj1Δ yeast but were no longer restricted to NVJ patches."]
+  [source: PMID:26283797 "In some cells, Nvj3 was clearly enriched at the tips of ER tubules making contact with the vacuole, confirming ER–vacuole tethering does not require Nvj1"]
 
 ### Recruitment by Mdm1 (well supported)
 - Nvj3 is predicted soluble and requires Mdm1 for NVJ localization; in mdm1Δ it goes cytosolic.
-  [PMID:26283797 "Because Nvj3 is predicted to be soluble, we hypothesized that it required Mdm1 for its NVJ localization."]
-  [PMID:26283797 "Consistent with this, Nvj3-GFP redistributed into the cytoplasm in mdm1Δ cells, suggesting Nvj3 interacts directly with Mdm1 at NVJs"]
+  [source: PMID:26283797 "Because Nvj3 is predicted to be soluble, we hypothesized that it required Mdm1 for its NVJ localization."]
+  [source: PMID:26283797 "Consistent with this, Nvj3-GFP redistributed into the cytoplasm in mdm1Δ cells, suggesting Nvj3 interacts directly with Mdm1 at NVJs"]
 - Mdm1 co-purifies with Nvj3.
-  [PMID:29146766 "we show that Mdm1 co‐purifies with Faa1 and Fas1/2 in addition to Mdm1 paralog Nvj3"]
+  [source: PMID:29146766 "we show that Mdm1 co‐purifies with Faa1 and Fas1/2 in addition to Mdm1 paralog Nvj3"]
 - SGD interaction data: physical partners include MDM1 (paralog/recruiter) and SEC61 (ER
   translocon); other partners are high-throughput (NAM7, MPT5, DHH1, CCR4, PUP1, HSC82).
 
 ### Lipid / neutral-lipid metabolism (biological process; experimental IMP)
 - Deleting MDM1, NVJ3, or both causes lipid-droplet accumulation and ~2-fold TAG increase;
   suppressed by Faa1 loss (basis of GO:0006629 IMP, PMID:29146766).
-  [PMID:29146766 "deleting MDM1, NVJ3, or both causes accumulation of LDs in yeast, and a ~2‐fold increase in TAG, implying a functional role for Mdm1 and Nvj3 in NVJ‐associated LD dynamics"]
-  [PMID:29146766 "Deletion of Faa1 in addition to Mdm1 and Nvj3 suppresses the increase in TAG we see in the mdm1 Δ nvj3 Δ double knockout"]
-  [PMID:29146766 "our results are consistent with a role for Mdm1/Nvj3 in LD production following fatty acyl‐CoA activation"]
+  [source: PMID:29146766 "deleting MDM1, NVJ3, or both causes accumulation of LDs in yeast, and a ~2‐fold increase in TAG, implying a functional role for Mdm1 and Nvj3 in NVJ‐associated LD dynamics"]
+  [source: PMID:29146766 "Deletion of Faa1 in addition to Mdm1 and Nvj3 suppresses the increase in TAG we see in the mdm1 Δ nvj3 Δ double knockout"]
+  [source: PMID:29146766 "our results are consistent with a role for Mdm1/Nvj3 in LD production following fatty acyl‐CoA activation"]
 - Nvj3 is NOT required for piecemeal microautophagy of the nucleus (PMN).
-  [PMID:26283797 "Nvj1-mCherry–positive PMN vesicles formed even in the absence of Mdm1 and Nvj3, suggesting they are not required for yeast PMN"]
+  [source: PMID:26283797 "Nvj1-mCherry–positive PMN vesicles formed even in the absence of Mdm1 and Nvj3, suggesting they are not required for yeast PMN"]
 
 ### Newer (preprint, NOT peer-reviewed — treat cautiously)
 - PMID:41542480 (bioRxiv 2026): "Nvj3 regulates Dga1-mediated triacylglycerol synthesis and lipid
@@ -75,7 +75,7 @@ Journal of research for the AI GO-annotation review of *Saccharomyces cerevisiae
 
 1. **Molecular function is undetermined (MF-dark).** No direct biochemical activity has been
    demonstrated for Nvj3. It carries only a PXA domain (function of the PXA domain itself is
-   uncharacterized: [PMID:26283797 "All Mdm1 homologues encode an uncharacterized PXA domain."]).
+   uncharacterized: [source: PMID:26283797 "All Mdm1 homologues encode an uncharacterized PXA domain."]).
    Whether Nvj3 transfers lipids, binds/senses a specific lipid, or acts purely as a
    scaffold/adaptor recruited by Mdm1 is unknown.
 2. **The PI3P-binding (GO:0032266) annotation is ISS, transferred from Mdm1** (with/from

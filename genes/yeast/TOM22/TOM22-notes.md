@@ -35,14 +35,8 @@ Tom40 pore.
 
 A 2024-2026 PubMed check found recent mitochondrial-import papers that mention
 Tom22, including Mishra et al.'s yeast import-clogging work in its preprint and
-published forms [PMID:41279142 "Proximity-dependent biotin identification (BioID)
-suggested that Mfb1 interacts with several mitochondrial surface proteins including
-Tom22, a component of the TOM complex."; PMID:41457021 "Proximity-dependent biotin
-identification (BioID) suggested that Mfb1 interacts with several mitochondrial
-surface proteins including Tom22, a component of the TOM complex."] and a
-reconstituted-human-TOM PINK1 study [PMID:38848361 "co-expression of human PINK1
-and all seven TOM subunits in Saccharomyces cerevisiae is sufficient for PINK1
-activation"]. None changed the core yeast TOM22 signal-receptor, TOM-scaffold, or
+published forms [source: PMID:41279142 "Proximity-dependent biotin identification (BioID) suggested that Mfb1 interacts with several mitochondrial surface proteins including Tom22, a component of the TOM complex."] [source: PMID:41457021 "Proximity-dependent biotin identification (BioID) suggested that Mfb1 interacts with several mitochondrial surface proteins including Tom22, a component of the TOM complex."] and a
+reconstituted-human-TOM PINK1 study [source: PMID:38848361 "co-expression of human PINK1 and all seven TOM subunits in Saccharomyces cerevisiae is sufficient for PINK1 activation"]. None changed the core yeast TOM22 signal-receptor, TOM-scaffold, or
 `contributes_to` transporter-activity calls.
 
 ## Decision
@@ -122,5 +116,5 @@ The biologically appropriate response to the upstream concern is to keep direct
 
 ## Amyloid-beta import (SGD description follow-up)
 
-- SGD states that Tom22 is implicated in mitochondrial accumulation of amyloid-beta peptides. Hu et al. 2018, using isolated yeast mitochondria, found that Abeta is recognised by Tom22 and that residues 25-42 of the peptide mediate the interaction [PMID:29925587 "we found that residues 25-42 in the Aβ peptide mediate the specific interaction with TOMM22"]. The proposed transfer to Tom40 and passage through the TOM channel is the authors' model [PMID:29925587 "we propose that cytosolic Aβ is recognized by TOMM22; transferred to another translocase subunit, TOMM40; and transported through the TOMM channel into the mitochondria"].
+- SGD states that Tom22 is implicated in mitochondrial accumulation of amyloid-beta peptides. Hu et al. 2018, using isolated yeast mitochondria, found that Abeta is recognised by Tom22 and that residues 25-42 of the peptide mediate the interaction [source: PMID:29925587 "we found that residues 25-42 in the Aβ peptide mediate the specific interaction with TOMM22"]. The proposed transfer to Tom40 and passage through the TOM channel is the authors' model [source: PMID:29925587 "we propose that cytosolic Aβ is recognized by TOMM22; transferred to another translocase subunit, TOMM40; and transported through the TOMM channel into the mitochondria"].
 - Abeta is a heterologous human peptide, so this is a disease-model use of the Tom22 receptor function rather than a physiological yeast role. It is recorded here and in the SGD reference review, and not as an annotation.

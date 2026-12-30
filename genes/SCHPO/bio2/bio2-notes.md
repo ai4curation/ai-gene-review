@@ -5,7 +5,7 @@
 
 ## Function
 - Radical-SAM biotin synthase EC 2.8.1.6, conversion of dethiobiotin to biotin, final step of biotin synthesis [source: file:SCHPO/bio2/bio2-uniprot.txt "FUNCTION: Catalyzes the last step of biotin biosynthesis, the"].
-- Experimental: S. pombe bio2 complements a S. cerevisiae bio2 mutant [PMID:10525840 "Heterologous complementation experiment allowed the cloning and the characterization of a novel bio gene: bio2, encoding biotin synthase from Schizosaccharomyces pombe."]. This underlies PomBase IGI rows (with SGD BIO2).
+- Experimental: S. pombe bio2 complements a S. cerevisiae bio2 mutant [source: PMID:10525840 "Heterologous complementation experiment allowed the cloning and the characterization of a novel bio gene: bio2, encoding biotin synthase from Schizosaccharomyces pombe."]. This underlies PomBase IGI rows (with SGD BIO2).
 - Cofactors by similarity: [4Fe-4S] (radical SAM) and [2Fe-2S] (sulfur donor) clusters [UniProt:O59778].
 
 ## Localization

@@ -1,10 +1,10 @@
 # PUT2 (P07275, YHR037W) notes
 
-- P5C dehydrogenase, second step of proline utilization [PMID:3025596 "the second enzyme in the proline utilization (Put) pathway of Saccharomyces cerevisiae and the product of the PUT2 gene"]
+- P5C dehydrogenase, second step of proline utilization [source: PMID:3025596 "the second enzyme in the proline utilization (Put) pathway of Saccharomyces cerevisiae and the product of the PUT2 gene"]
 - Reaction EC 1.2.1.88 [source: file:yeast/PUT2/PUT2-uniprot.txt "Reaction=L-glutamate 5-semialdehyde + NAD(+) + H2O = L-glutamate + NADH"]
-- Matrix by fractionation/latency [PMID:3025596 "was localized to the matrix compartment by a mitochondrial fractionation procedure"]; UniProt says inner membrane (PMID:11502169, not cached) -> inner membrane kept non-core.
-- put2 mutants lack P5C DH, cannot use proline as N source [PMID:387737 "Mutants in put1 are deficient in proline oxidase, and those in put2 lack P5C dehydrogenase"]
-- Arginine degradation converges at P5C [PMID:387737 "The arginine-degradative pathway intersects the proline-degradative pathway at P5C"]
+- Matrix by fractionation/latency [source: PMID:3025596 "was localized to the matrix compartment by a mitochondrial fractionation procedure"]; UniProt says inner membrane (PMID:11502169, not cached) -> inner membrane kept non-core.
+- put2 mutants lack P5C DH, cannot use proline as N source [source: PMID:387737 "Mutants in put1 are deficient in proline oxidase, and those in put2 lack P5C dehydrogenase"]
+- Arginine degradation converges at P5C [source: PMID:387737 "The arginine-degradative pathway intersects the proline-degradative pathway at P5C"]
 
 ## YeastPathways / GO-CAM
 - BioPAX summary: RXN-14116 has no gene in PROUT-PWY or ARGDEG-YEAST-PWY, but the YeastPathways GO-CAMs (gocams/index.tsv) DO attach PUT2 to RXN-14116 and GOA has RCA rows; both put PUT2 in cytosol (wrong, removed).
@@ -32,6 +32,6 @@ The current policy retains informative organelle terms; the earlier blanket MODI
 
 ## 2026-11-06 PR #6150 review follow-up
 
-The existing GO:0097054 IDA row changes KEEP_AS_NON_CORE to ACCEPT, and the same process is included beside proline catabolism in the core synthesis. Live QuickGO defines this term as reactions/pathways forming L-glutamate, without a de novo GDH/GOGAT restriction. Put2 directly performs the glutamate-forming reaction; calling that chemistry catabolic does not make it peripheral. This matches the bacterial PutA GSALDH judgment, without claiming Put2 is the principal cellular glutamate source. [PMID:387737 "Proline is converted to glutamate in the yeast Saccharomyces cerevisiae by the sequential action of two enzymes, proline oxidase and delta 1-pyrroline-5-carboxylate (P5C) dehydrogenase"] The original PMID:4145181 payload is preserved; its bibliographic-only cache is not promoted to an independently read assay.
+The existing GO:0097054 IDA row changes KEEP_AS_NON_CORE to ACCEPT, and the same process is included beside proline catabolism in the core synthesis. Live QuickGO defines this term as reactions/pathways forming L-glutamate, without a de novo GDH/GOGAT restriction. Put2 directly performs the glutamate-forming reaction; calling that chemistry catabolic does not make it peripheral. This matches the bacterial PutA GSALDH judgment, without claiming Put2 is the principal cellular glutamate source. [source: PMID:387737 "Proline is converted to glutamate in the yeast Saccharomyces cerevisiae by the sequential action of two enzymes, proline oxidase and delta 1-pyrroline-5-carboxylate (P5C) dehydrogenase"] The original PMID:4145181 payload is preserved; its bibliographic-only cache is not promoted to an independently read assay.
 
 The scoped action ledger and ontology checks are in `analysis/module_audits/bacterial_fused_puta_proline_catabolism/round1-action-reversal-ledger.yaml` and `round1-review-response.md`. Original annotation rows and source fields are retained in order.

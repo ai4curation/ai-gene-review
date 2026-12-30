@@ -55,8 +55,7 @@ addressed.
 
 - **`description` stated the wrong catalytic class.** It read "cysteine-type
   serine/threonine protease", which is self-contradictory. UniProt records only
-  the C19 family assignment [file:yeast/UBP3/UBP3-uniprot.txt line 121,
-  "SIMILARITY: Belongs to the peptidase C19 family."] — no serine/threonine
+  the C19 family assignment [source: file:yeast/UBP3/UBP3-uniprot.txt "SIMILARITY: Belongs to the peptidase C19 family."] (line 121) — no serine/threonine
   protease claim. Corrected to "papain-fold cysteine protease of the peptidase
   C19 (USP) family". This matters here because the `GO:0006508` rationale rests
   on Ubp3 being a cysteine peptidase.

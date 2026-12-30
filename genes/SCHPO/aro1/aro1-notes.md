@@ -11,7 +11,7 @@
   - shikimate kinase EC 2.7.1.71 (Rhea 13121)
   - EPSP synthase EC 2.5.1.19 (Rhea 21256)
 - Zn2+ cofactor (2 per subunit) for the DHQS domain [UniProt:Q9P7R0].
-- Budding yeast arom is a mosaic of monofunctional domains [PMID:2825635 "the arom polypeptide is a mosaic of functional domains"].
+- Budding yeast arom is a mosaic of monofunctional domains [source: PMID:2825635 "the arom polypeptide is a mosaic of functional domains"].
 - No S. pombe enzymology found; PomBase ISO rows transfer 4 of 5 activities from SGD ARO1; EPSP synthase comes only via IBA/IEA (gap in PomBase ISO set, not biology).
 
 ## Localization

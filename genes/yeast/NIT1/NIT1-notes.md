@@ -19,8 +19,8 @@ are easily confused:
   Nit-domain protein.
 
 Provenance:
-- [PMID:28373563 "both the mammalian Nit1 and its yeast ortholog are amidases highly active toward deaminated glutathione (dGSH; i.e., a form of glutathione in which the free amino group has been replaced by a carbonyl group)"] — the characterised yeast enzyme.
-- [PMID:28373563 "Nit1-KO mutants of both human and yeast cells accumulate dGSH and the same compound is excreted in large amounts in the urine of Nit1-KO mice"] — the KO phenotype is for that ortholog (YJL126W per the paper's Table 1 / Methods), not YIL164C.
+- [source: PMID:28373563 "both the mammalian Nit1 and its yeast ortholog are amidases highly active toward deaminated glutathione (dGSH; i.e., a form of glutathione in which the free amino group has been replaced by a carbonyl group)"] — the characterised yeast enzyme.
+- [source: PMID:28373563 "Nit1-KO mutants of both human and yeast cells accumulate dGSH and the same compound is excreted in large amounts in the urine of Nit1-KO mice"] — the KO phenotype is for that ortholog (YJL126W per the paper's Table 1 / Methods), not YIL164C.
 - SGD curation: yeast NIT2/YJL126W "enables deaminated glutathione amidase activity" (IDA), "hydrolase involved in amide catabolism; localizes to both the cytoplasm and mitochondria" (SGD locus page, WebFetch 2026-07).
 - SGD: NIT2 is "one of two proteins in S. cerevisiae with similarity to the Nit domain" — the other is YIL164C (our NIT1).
 
@@ -57,11 +57,11 @@ Pace & Brenner's foundational classification (PMID:11380987):
 
 - 13 branches; **only branch 1 has demonstrated nitrilase activity**, the rest are
   amidases / amide-condensation enzymes:
-  [PMID:11380987 "Despite historical classification of all of these sequences as nitrilase-related, only one branch is known to have nitrilase activity, whereas eight branches have apparent amidase or amide-condensation activities"].
+  [source: PMID:11380987 "Despite historical classification of all of these sequences as nitrilase-related, only one branch is known to have nitrilase activity, whereas eight branches have apparent amidase or amide-condensation activities"].
 - Annotation quality is poor:
-  [PMID:11380987 "Automated sequence searching easily identifies predicted polypeptides as members of the nitrilase superfamily, but many database annotations have been applied haphazardly"].
+  [source: PMID:11380987 "Automated sequence searching easily identifies predicted polypeptides as members of the nitrilase superfamily, but many database annotations have been applied haphazardly"].
 - Catalytic triad:
-  [PMID:11380987 "Essentially all members of the nitrilase superfamily have a conserved, apparent catalytic triad of glutamate, lysine and cysteine (only three apparently truncated sequences lack the glutamate)"].
+  [source: PMID:11380987 "Essentially all members of the nitrilase superfamily have a conserved, apparent catalytic triad of glutamate, lysine and cysteine (only three apparently truncated sequences lack the glutamate)"].
 
 Branch 1 (true nitrilases) is the plant IAN→IAA auxin-biosynthesis branch
 (Arabidopsis NIT1–4). YIL164C is NOT a plant nitrilase; the SGD-assigned "nitrilase
@@ -71,7 +71,7 @@ to a divergent fungal paralog is exactly the "haphazard" transfer Pace & Brenner
 against. Human NIT1 and yeast NIT2 (the characterised orthologs) are **amidases, not
 nitrilases**, so even the closest characterised relatives do not have nitrilase
 activity:
-[PMID:28373563 "Despite being ∼35% sequence identical to ω-amidase (Nit2), the Nit1 protein does not hydrolyze efficiently α-ketoglutaramate (a known physiological substrate of Nit2), and its actual enzymatic function has so far remained a puzzle"].
+[source: PMID:28373563 "Despite being ∼35% sequence identical to ω-amidase (Nit2), the Nit1 protein does not hydrolyze efficiently α-ketoglutaramate (a known physiological substrate of Nit2), and its actual enzymatic function has so far remained a puzzle"].
 
 ## Truncation / split-ORF: YIL164C + YIL165C
 

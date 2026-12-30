@@ -7,10 +7,10 @@ Fetch check: `just fetch-gene SCHPO nmt1` fetched `AC   P36597;` (NMT1_SCHPO, 34
 - The nmt1 promoter is the widely used thiamine-repressible expression system in fission yeast; most literature hits for "nmt1" concern the promoter, not the protein.
 
 ## Evidence
-- Thiamine-repressible gene; disruption gives thiamine auxotrophy [PMID:2358444 "The gene product is most likely involved in thiamine biosynthesis and consistent with this is the observation that the nmt1::ura4 disruption strain is a thiamine auxotroph."]. Abstract-only.
-- thi3, defined by pyrimidine requirement, is allelic to nmt1 [PMID:1868574 "Thi3, which is involved in the synthesis of the pyrimidine moiety of the thiamine molecule, is allelic to the thiamine repressible gene nmt1."].
-- S. cerevisiae THI5/11/12/13 are homologues of nmt1 and redundant for HMP formation from the pyridoxine pathway [PMID:12777485 "all are homologues of the Schizosaccharomyces pombe nmt1 gene"].
-- Mechanism established for C. albicans THI5: HMP-P made from PLP and an active-site histidine; single turnover [PMID:22568620 "These experiments suggest that the THI5 protein is the histidine source for HMP-P formation and that THI5p is a single turnover enzyme."]. UniProt function for P36597 is by similarity to S. cerevisiae THI5 (P43534) [UniProt:P36597].
+- Thiamine-repressible gene; disruption gives thiamine auxotrophy [source: PMID:2358444 "The gene product is most likely involved in thiamine biosynthesis and consistent with this is the observation that the nmt1::ura4 disruption strain is a thiamine auxotroph."]. Abstract-only.
+- thi3, defined by pyrimidine requirement, is allelic to nmt1 [source: PMID:1868574 "Thi3, which is involved in the synthesis of the pyrimidine moiety of the thiamine molecule, is allelic to the thiamine repressible gene nmt1."].
+- S. cerevisiae THI5/11/12/13 are homologues of nmt1 and redundant for HMP formation from the pyridoxine pathway [source: PMID:12777485 "all are homologues of the Schizosaccharomyces pombe nmt1 gene"].
+- Mechanism established for C. albicans THI5: HMP-P made from PLP and an active-site histidine; single turnover [source: PMID:22568620 "These experiments suggest that the THI5 protein is the histidine source for HMP-P formation and that THI5p is a single turnover enzyme."]. UniProt function for P36597 is by similarity to S. cerevisiae THI5 (P43534) [UniProt:P36597].
 - ORFeome YFP: cytoplasm + nucleus (PomBase EXP cytoplasm, HDA cytosol + nucleus).
 
 ## Ortholog consistency

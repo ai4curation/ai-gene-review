@@ -27,36 +27,22 @@ Inline citations are `[PMID:NNN "verbatim text"]` where the publication is cache
 
 - Discovery: MBF (also DSC1) was purified from yeast as Swi6 plus a 120 kDa protein and the
   p120 gene cloned as MBP1
-  [PMID:8372350 "MBF contains Swi6 and a 120-kilodalton protein (p120). MBF was purified and
-  the gene encoding p120 (termed MBP1) was cloned."]. The complex binds MCB elements
-  [PMID:8372350 "A different, but related, complex called MBF binds to MCB elements (Mlu I
-  cell cycle box) found in the promoter of most DNA synthesis genes."].
+  [source: PMID:8372350 "MBF contains Swi6 and a 120-kilodalton protein (p120). MBF was purified and the gene encoding p120 (termed MBP1) was cloned."]. The complex binds MCB elements
+  [source: PMID:8372350 "A different, but related, complex called MBF binds to MCB elements (Mlu I cell cycle box) found in the promoter of most DNA synthesis genes."].
 - Mbp1 is the DNA-binding subunit; Swi6 is the shared regulatory/activation subunit of both
-  MBF and SBF [PMID:10409718 "Mbp1 and Swi4 are the DNA binding subunits for MBF and SBF,
-  while the common subunit, Swi6, is presumed to play a regulatory role in both complexes."]
-  [PMID:10490612 "Swi4 and Mbp1 are the DNA binding components of SBF and MBF,
-  respectively."]. The N-terminal ~124 residues suffice for DNA binding and the 1.71 A
+  MBF and SBF [source: PMID:10409718 "Mbp1 and Swi4 are the DNA binding subunits for MBF and SBF, while the common subunit, Swi6, is presumed to play a regulatory role in both complexes."]
+  [source: PMID:10490612 "Swi4 and Mbp1 are the DNA binding components of SBF and MBF, respectively."]. The N-terminal ~124 residues suffice for DNA binding and the 1.71 A
   crystal structure of the domain shows an HTH-related fold with a six-stranded beta-sheet
-  (PMID:9083114, not cached) [PMID:10490612 "crystallographic studies of the Mbp1 DNA
-  binding domain have revealed a helix-turn-helix structure"].
+  (PMID:9083114, not cached) [source: PMID:10490612 "crystallographic studies of the Mbp1 DNA binding domain have revealed a helix-turn-helix structure"].
 - MCB consensus ACGCGTNA; MBF targets include the S-phase cyclins CLB5/CLB6, SWI4 and
-  DNA-synthesis genes such as CDC9, POL1 and RNR1 [PMID:10409718 "the consensus is
-  ACGCGTNA"] [PMID:10409718 "activates G 1 -specific transcription of the S-phase cyclin
-  genes CLB5 and CLB6 , the SWI4 gene, and many genes needed for DNA synthesis such as CDC9
-  and POL1"] [PMID:10409718 "RNR1 is controlled through MCB elements that are dependent on
-  MBF (Mbp1/Swi6)"].
+  DNA-synthesis genes such as CDC9, POL1 and RNR1 [source: PMID:10409718 "the consensus is ACGCGTNA"] [source: PMID:10409718 "activates G 1 -specific transcription of the S-phase cyclin genes CLB5 and CLB6 , the SWI4 gene, and many genes needed for DNA synthesis such as CDC9 and POL1"] [source: PMID:10409718 "RNR1 is controlled through MCB elements that are dependent on MBF (Mbp1/Swi6)"].
 - Loss-of-function: mbp1 null deregulates DNA-synthesis genes; mbp1 swi4 is lethal
-  [PMID:8372350 "A deletion of MBP1 was not lethal but led to deregulated expression of DNA
-  synthesis genes, indicating a direct regulatory role for MBF in MCB-driven transcription."]
-  [PMID:8372350 "Strains deleted for both MBP1 and SWI4 were inviable, demonstrating that
-  transcriptional activation by MBF and SBF has an important role in the transition from G1
-  to S phase."] [PMID:10409718 "However, cells lacking both SWI4 and SWI6 or both SWI4 and
-  MBP1 are not viable, arresting prior to DNA synthesis"]. Genome-wide, MBF and SBF have
+  [source: PMID:8372350 "A deletion of MBP1 was not lethal but led to deregulated expression of DNA synthesis genes, indicating a direct regulatory role for MBF in MCB-driven transcription."]
+  [source: PMID:8372350 "Strains deleted for both MBP1 and SWI4 were inviable, demonstrating that transcriptional activation by MBF and SBF has an important role in the transition from G1 to S phase."] [source: PMID:10409718 "However, cells lacking both SWI4 and SWI6 or both SWI4 and MBP1 are not viable, arresting prior to DNA synthesis"]. Genome-wide, MBF and SBF have
   highly overlapping target sets and largely redundant roles (PMID:15965243, not cached;
   PMID:11206552 ChIP-chip of Mbp1 and Swi4, not cached).
 - Corepressors differ between the two complexes: Whi5 binds SBF but not Mbp1/MBF
-  [PMID:19745812 "In contrast, we saw no interaction between Whi5-Flag and the Mbp1-Myc
-  subunit of MBF"]; MBF is switched off after G1 by the MBF-bound corepressor Nrm1, itself
+  [source: PMID:19745812 "In contrast, we saw no interaction between Whi5-Flag and the Mbp1-Myc subunit of MBF"]; MBF is switched off after G1 by the MBF-bound corepressor Nrm1, itself
   an MBF target (negative feedback; PMID:16916637, not cached). Under replication stress
   Rad53 phosphorylates Nrm1 and removes it from MBF-bound promoters, so MBF-specific genes
   stay on (PMID:18682565, PMID:22333915, PMID:22333912, all not cached). The deep research
@@ -65,30 +51,19 @@ Inline citations are `[PMID:NNN "verbatim text"]` where the publication is cache
 - Localization: Mbp1 is nuclear throughout the cycle (HA-Mbp1 colocalizes with DAPI at all
   stages; two redundant NLSs; Srp1/Kap95 import; PMID:20587033, not cached), and the HDA
   proteome-localization screen also scores it nuclear
-  [PMID:11914276 "By high-throughput immunolocalization of tagged gene products, we have
-  determined the subcellular localization of 2744 yeast proteins."]. The nucleocytoplasmic
+  [source: PMID:11914276 "By high-throughput immunolocalization of tagged gene products, we have determined the subcellular localization of 2744 yeast proteins."]. The nucleocytoplasmic
   cycling described for the family belongs to Swi6, not to the DNA-binding subunits
-  [PMID:12697814 "Swi6p was nuclear during most of the cell cycle, aside from a period in the
-  G 2 -M phase"] [PMID:12697814 "in mbp1 mutant cells, which contain SBF but no MBF,
-  exportation of Swi6p to the cytoplasm in the G 2 -M phase is not affected"].
+  [source: PMID:12697814 "Swi6p was nuclear during most of the cell cycle, aside from a period in the G 2 -M phase"] [source: PMID:12697814 "in mbp1 mutant cells, which contain SBF but no MBF, exportation of Swi6p to the cytoplasm in the G 2 -M phase is not affected"].
 - Interactome rows: the Swi6 pair is recovered in TAP-MS (PMID:16429126), mChIP-MS
-  [PMID:21179020 "mChIP-MS analyses of Swi4-TAP, Swi6-TAP and Mbp1-TAP successfully
-  identified known interaction partners (such as Stb1) for both MBF and SBF"] and the 2023
+  [source: PMID:21179020 "mChIP-MS analyses of Swi4-TAP, Swi6-TAP and Mbp1-TAP successfully identified known interaction partners (such as Stb1) for both MBF and SBF"] and the 2023
   AE-MS interactome (PMID:37968396; Mbp1 is not discussed in the cached text). Note that
-  Lambert et al. misdescribe MBF as Swi4-Mbp1 [PMID:21179020 "Two protein complexes
-  essential for this process are the MBF and SBF transcription factors, composed of
-  Swi4–Mbp1 and Swi4–Swi6, respectively"]; MBF is Mbp1-Swi6.
+  Lambert et al. misdescribe MBF as Swi4-Mbp1 [source: PMID:21179020 "Two protein complexes essential for this process are the MBF and SBF transcription factors, composed of Swi4–Mbp1 and Swi4–Swi6, respectively"]; MBF is Mbp1-Swi6.
 
 ## The GO:1990145 "maintenance of translational fidelity" row (PMID:30465652)
 
 - The cited eLife paper is about **Mbf1 = Multi-protein bridging factor 1 (MBF1, YOR298C-A,
   UniProt O14467)**, a ribosome-associated cro-like HTH protein, not Mbp1
-  [PMID:30465652 "We demonstrated that mutations in the yeast gene MBF1, Multi-protein
-  Bridging Factor 1, were responsible for the defects in reading frame maintenance in
-  recessive high GFP mutants."] [PMID:30465652 "MBF1 is a highly conserved gene in eukaryotes
-  and archaea, generally less than 160 amino acids with an N-terminal Mbf1-specific domain
-  (that differs between archaea and eukaryotes) and a conserved cro-like helix-turn-helix
-  (HTH) domain"].
+  [source: PMID:30465652 "We demonstrated that mutations in the yeast gene MBF1, Multi-protein Bridging Factor 1, were responsible for the defects in reading frame maintenance in recessive high GFP mutants."] [source: PMID:30465652 "MBF1 is a highly conserved gene in eukaryotes and archaea, generally less than 160 amino acids with an N-terminal Mbf1-specific domain (that differs between archaea and eukaryotes) and a conserved cro-like helix-turn-helix (HTH) domain"].
 - The full text is cached (`full_text_available: true`); grep for `MBP1`, `Mbp1p` and
   `YDL056W` returns zero hits, while `MBF1`/`Mbf1` occurs 549 times.
 - QuickGO (queried 2026-09-26, GO:1990145, taxon 559292) lists MBF1 O14467 IDA

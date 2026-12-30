@@ -5,13 +5,9 @@
 TSR4 (P25040; SGD:S000005382) encodes a cytoplasmic dedicated chaperone
 for ribosomal protein Rps2/uS5. Two independent 2019 studies identify the same
 client relationship. Rössler et al. report direct Tsr4-Rps2 binding and in-vitro
-solubility promotion [PMID:31062022, "We report the identification of Nap1 and
-Tsr4 as direct binding partners of Rps6 and Rps2, respectively. Both factors
-promote the solubility of their r-protein clients in vitro."]. Black et al.
+solubility promotion [source: PMID:31062022 "We report the identification of Nap1 and Tsr4 as direct binding partners of Rps6 and Rps2, respectively. Both factors promote the solubility of their r-protein clients in vitro."]. Black et al.
 independently report cotranslational association and the Rps2 N-terminal
-determinant [PMID:31182640, "Here, we report that Tsr4 cotranslationally
-associates with Rps2. Rps2 harbors a eukaryote-specific N-terminal extension
-that is critical for its interaction with Tsr4."]. Both cached publications are
+determinant [source: PMID:31182640 "Here, we report that Tsr4 cotranslationally associates with Rps2. Rps2 harbors a eukaryote-specific N-terminal extension that is critical for its interaction with Tsr4."]. Both cached publications are
 abstract-only, so the review uses only claims stated in those abstracts or in
 the curated UniProt record and does not invent inaccessible assay details.
 
@@ -34,10 +30,7 @@ official PANTHER ontology resolves PTHR47524 as "20S RRNA ACCUMULATION PROTEIN
 unrecoverable current node assertion. This is not a biological rejection of the
 IBA: the target itself is the experimental seed, which is valid rather than
 circular, and direct target evidence supports SSU-rRNA maturation
-[PMID:19806183, "We experimentally evaluated >100 candidate yeast genes in a
-battery of assays, confirming involvement of at least 15 new genes, including
-previously uncharacterized genes (YDL063C, YIL091C, YOR287C, YOR006C/TSR3,
-YOL022C/TSR4)."].
+[source: PMID:19806183 "We experimentally evaluated >100 candidate yeast genes in a battery of assays, confirming involvement of at least 15 new genes, including previously uncharacterized genes (YDL063C, YIL091C, YOR287C, YOR006C/TSR3, YOL022C/TSR4)."].
 
 ### Chaperone versus carrier semantics
 

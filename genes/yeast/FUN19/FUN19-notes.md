@@ -23,9 +23,8 @@ honest `knowledge_gaps` section plus a domain/orthology-grounded, carefully hedg
 ## KNOWN (well-supported facts)
 
 1. **Non-essential ORF originally of unknown function.** FUN19 was defined during the molecular
-   analysis of chromosome I. [PMID:1583694 "FUN19 itself proved to be non-essential"] and, at the
-   time, [PMID:1583694 "None of the four predicted products shows significant homologies to known
-   proteins in the available databases."] The gene name literally encodes "Function UNknown."
+   analysis of chromosome I. [source: PMID:1583694 "FUN19 itself proved to be non-essential"] and, at the
+   time, [source: PMID:1583694 "None of the four predicted products shows significant homologies to known proteins in the available databases."] The gene name literally encodes "Function UNknown."
 
 2. **Contains a single SWIRM domain (residues 316–413).** UniProt FT DOMAIN 316..413 "SWIRM"
    (Pfam PF04433, PROSITE PS50934, InterPro IPR007526); the rest of the protein (1–315) is
@@ -36,12 +35,8 @@ honest `knowledge_gaps` section plus a domain/orthology-grounded, carefully hedg
 3. **What SWIRM domains do (domain-level, general).** The SWIRM domain is a ~85-residue four-helix
    bundle with a helix-turn-helix motif found in chromatin-regulatory subunits — Swi3/Rsc8
    (SWI/SNF-family remodelers), Ada2 (SAGA/ADA HAT), and BHC110/LSD1 (KDM1A demethylase).
-   [PMID:16461455 "The SWIRM domain is a module found in the Swi3 and Rsc8 subunits of
-   SWI/SNF-family chromatin remodeling complexes, and the Ada2 and BHC110/LSD1 subunits of
-   chromatin modification complexes."] It can bind DNA/nucleosomes and mediate complex assembly:
-   [PMID:16461455 "the Swi3 SWIRM binds free DNA and mononucleosomes with high and comparable
-   affinity"] and [PMID:16461455 "the Rsc8 and Swi3 SWIRM domains are essential for the proper
-   assembly and in vivo functions of their respective complexes."] So the domain is a strong hint
+   [source: PMID:16461455 "The SWIRM domain is a module found in the Swi3 and Rsc8 subunits of SWI/SNF-family chromatin remodeling complexes, and the Ada2 and BHC110/LSD1 subunits of chromatin modification complexes."] It can bind DNA/nucleosomes and mediate complex assembly:
+   [source: PMID:16461455 "the Swi3 SWIRM binds free DNA and mononucleosomes with high and comparable affinity"] and [source: PMID:16461455 "the Rsc8 and Swi3 SWIRM domains are essential for the proper assembly and in vivo functions of their respective complexes."] So the domain is a strong hint
    toward a chromatin-associated / nucleic-acid-binding role, but it is a *shared module* that by
    itself does not specify which complex or which activity.
 

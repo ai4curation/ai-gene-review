@@ -23,7 +23,7 @@ SSALELSCSS SCGLPATDKP GSFHSGALSK SILSANEAVV SKSSLSFLSS FVDI
 - **No transmembrane segment declared.** UniProt annotates SUBCELLULAR LOCATION as "Vacuole membrane {ECO:0000305}; Peripheral membrane protein {ECO:0000305}" — i.e. inferred (ECO:0000305), membrane-associated but **peripheral**, not integral. Keyword `Membrane` is present but there is no `TRANSMEM` feature.
 - **Composition:** N-terminal ~1–20 is hydrophobic/amphipathic (MLFEVFGEVLASYIVSSKTK); the C-terminal two-thirds is Ser-rich (many S/A/L). No Cys cluster of note (a few scattered C). No coiled-coil is annotated. This is consistent with a small, largely disordered/low-complexity peripheral membrane protein with no catalytic fold — i.e. **no basis to assign an enzymatic molecular function from sequence**.
 - **Orthology:** UniProt cross-refs HOGENOM CLU_2122470_0_0_1 (singleton-like cluster), InParanoid Q08474, OrthoDB 10325102at2759. VAM10 is poorly conserved and effectively *Saccharomyces*-restricted / fungal-lineage-narrow; no metazoan ortholog is established. This limits transfer of molecular-function inference from orthologs.
-- **Genomic note (from the primary paper):** YOR068C/VAM10 lies **within the VPS5 gene on the opposite DNA strand** [PMID:12748377 abstract, "YOR068c, termed VAM10 (altered vacuole morphology), lies within the VPS5 gene on the opposite DNA strand."]. This nested arrangement is why the gene was historically overlooked and is a caution against confusing VAM10 with VPS5 phenotypes.
+- **Genomic note (from the primary paper):** YOR068C/VAM10 lies **within the VPS5 gene on the opposite DNA strand** [source: PMID:12748377 "YOR068c, termed VAM10 (altered vacuole morphology), lies within the VPS5 gene on the opposite DNA strand."] (abstract). This nested arrangement is why the gene was historically overlooked and is a caution against confusing VAM10 with VPS5 phenotypes.
 
 **Domain-analysis conclusion:** VAM10 is a small (114 aa) peripheral vacuolar-membrane protein with **no recognizable catalytic or binding domain** and no strong orthology signal. Its molecular activity therefore cannot be inferred from structure and must rest on the single functional study.
 
@@ -92,10 +92,6 @@ as MF-dark.
 The 2025 Vps5/Vps17 retromer structure paper mentions VAM10 only in its strain
 and plasmid design: Vam10p was ectopically supplied at `LEU2`, and the VPS5-HA
 plasmids mutated the overlapping VAM10 start codon so the VPS5 coding sequence
-was preserved without making Vam10p [PMID:40234461 "Vam10 was cloned into
-pRS305 vector using Not1/Sma1 restriction sites to generate an integrative
-plasmid that was linearized, transformed and integrated ectopically";
-"A point mutation was introduced in the start codon of VAM10 (M-to-I) by
-site-directed mutagenesis, because VAM10 overlaps with VPS5"]. It supports the
+was preserved without making Vam10p [source: PMID:40234461 "Vam10 was cloned into pRS305 vector using Not1/Sma1 restriction sites to generate an integrative plasmid that was linearized, transformed and integrated ectopically"] [source: PMID:40234461 "A point mutation was introduced in the start codon of VAM10 (M-to-I) by site-directed mutagenesis, because VAM10 overlaps with"] (VPS5). It supports the
 genomic-overlap caveat but does not define any new Vam10p molecular activity or
 GO annotation.

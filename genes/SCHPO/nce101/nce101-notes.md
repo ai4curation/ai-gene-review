@@ -77,8 +77,7 @@ protein; the ~30-residue post-TM segment is short and enriched in basic/charged 
   the overexpression phenotype.
 - The overall claim: yeast has a signal-sequence-independent ("non-classical") protein
   export pathway distinct from the classical ER/Golgi secretory route:
-  [PMID:8655575 "These findings demonstrate a new pathway for protein export that is
-  distinct from the classical secretory pathway in yeast."]
+  [source: PMID:8655575 "These findings demonstrate a new pathway for protein export that is distinct from the classical secretory pathway in yeast."]
 
 Nomenclature caution: the yeast "NCE" genes are a tangle. The well-studied
 S. cerevisiae **NCE102** (an MCC/eisosome plasma-membrane microdomain protein) descends

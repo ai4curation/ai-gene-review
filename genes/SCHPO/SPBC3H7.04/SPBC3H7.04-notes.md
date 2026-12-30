@@ -193,21 +193,16 @@ protein as Bot1. They are different subunits of the same ribosome:
 - **The two NAS rows citing that paper stay accepted.** ComplexPortal cites it for every subunit of
   the S. pombe mitoribosome, so the reference is its standard practice and not a slip. The claims
   now rest on the yeast mitoribosome structure, where mS42 (Rsm26) pairs with mS43 (Mrp1)
-  [PMID:28154081 "The largest protuberance adjacent to the mRNA channel exit is formed by a
-  heterodimer of mS42 (Rsm26) and mS43 (Mrp1)"], and on family membership.
+  [source: PMID:28154081 "The largest protuberance adjacent to the mRNA channel exit is formed by a heterodimer of mS42 (Rsm26) and mS43 (Mrp1)"], and on family membership.
 - **The four removed superoxide dismutase rows are upheld, with better evidence.** The structure
-  paper says the metal-binding cores have diverged [PMID:28154081 "However, the metal-binding cores
-  of each of these proteins have diverged in sequence rendering a likely inactive hydrophobic
-  environment."]. Pairwise alignments (BLOSUM62, gap open 11, extend 1) to S. pombe Sod2 (Q9UQX0),
+  paper says the metal-binding cores have diverged [source: PMID:28154081 "However, the metal-binding cores of each of these proteins have diverged in sequence rendering a likely inactive hydrophobic environment."]. Pairwise alignments (BLOSUM62, gap open 11, extend 1) to S. pombe Sod2 (Q9UQX0),
   S. cerevisiae Sod2 (P00447) and E. coli SodA (P00448) agree that two of the four metal ligands are
   replaced: Asp181 and His185 of S. pombe Sod2 align with Asn177 and Tyr181. A third ligand, His96,
   is kept as His78. The fourth, His50, aligns with His45 in two of the three alignments and with a
   gap in the other, so nothing is claimed for it.
 - **Origin of the fold.** The description used to say that the ribosome inherited the mS42/mS43 pair
   from the bacterial ancestor of mitochondria. The structure paper proposes recruitment instead
-  [PMID:28154081 "This supports the idea that mitoribosomes have expanded their proteomes by
-  acquiring proteins from the mitochondrial matrix with the original functions of these proteins then
-  subsequently lost"], and the description now follows it.
+  [source: PMID:28154081 "This supports the idea that mitoribosomes have expanded their proteomes by acquiring proteins from the mitochondrial matrix with the original functions of these proteins then subsequently lost"], and the description now follows it.
 - **No study of this gene's role was found.** On 2026-12-24, PubMed searches for "SPBC3H7.04",
   "O74379", "mS42 AND pombe" and "Rsm26 AND pombe", and a Europe PMC full-text search for
   "SPBC3H7.04", returned nothing. The only data on the protein itself are localizations from
