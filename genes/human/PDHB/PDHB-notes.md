@@ -23,7 +23,7 @@ review grounded in the UniProtKB entry, the seeded GOA TSV, the PDC-deficiency d
 - Subcellular location: mitochondrial matrix. [UniProt SUBCELLULAR LOCATION: Mitochondrion
   matrix]. E1 heterotetramer binds the E2 (DLAT) core.
 - The whole PDC links glycolysis to the TCA cycle (gateway/committed step, pyruvate ->
-  acetyl-CoA + CO2). [source: PMID:19081061 "the gate-keeper enzyme that strategically links glycolysis to the Krebs cycle and lipogenic pathways"] (PMID:19081061:).
+  acetyl-CoA + CO2). [source: PMID:19081061 "the gate-keeper enzyme that strategically links glycolysis to the Krebs cycle and lipogenic pathways"].
 
 ## Disease
 
