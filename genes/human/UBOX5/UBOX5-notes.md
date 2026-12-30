@@ -1,0 +1,15 @@
+# Human UBOX5
+
+Human UBOX5 promotes ubiquitination of BiP in HEK293 cells. [PMID:40817263] “FLAG-tagged UBOX5 (3 lanes on the right) or FLAG-tagged UBOX5-UBD construct (4 lanes on the left) and HA-tagged ubiquitin was co-transfected into HEK293 cells.” “Human UBOX5 immunoblots were used to verify expression of UBOX5.” “To directly test UBOX5’s ability to ubiquitinate BIP, we introduced MYC-tagged BIP, HA-tagged ubiquitin, and native UBOX5 into cells, followed by immunoprecipitation of BIP with anti-MYC antibody and immunoblotting with anti-HA antibodies. We observed that BIP was substantially ubiquitinated only when UBOX5 was present (Fig. 2b).”
+
+BiP predominantly carries a single ubiquitin in this assay. [PMID:40817263] “Ubquitinated BIP abundance did not increase with pre-treatment with proteasome inhibitor; analysis of mobility shift between unmodified and ubiquitinated BIP in immunoblots also revealed that mono-ubiquitinated BIP appeared to be the dominant species when UBOX5 was co-expressed (Fig. 2b), suggesting that the ubiquitination event did not lead to degradation of BIP.”
+
+Wild-type UBOX5 extends BiP half-life during ER stress. [PMID:40817263] “To this end, pulse-chase analysis of BIP turnover in the presence or absence of UBOX5 expression was performed in HEK293 cells after induction of the unfolded protein response with tharpsigargin. The presence of wild-type UBOX5 significantly increased the half-life of BIP compared to absence of UBOX5 in the presence of thapsigargin-induced ER stress, but not in baseline conditions without ER stress (Fig. 5a).”
+
+An expressed UBOX5 pool co-fractionates with the ER. [PMID:40817263] “Cell fractionation of UBOX5-expressing HEK293 cells demonstrate that UBOX5 is present in the ER together with BIP (Fig. 3b), suggesting that UBOX5 could be directly involved in ER stress response via interacting with BIP (Fig. 2a).” “GFP is used as transfection control, Calnexin is used as fractionation control for ER and nuclear fraction; Histone H2B is used as fractionation control for nuclear fraction. GAPDH is used as fractionation control for cytoplasmic and nuclear fractions.”
+
+The UIP5 U-box binds E2 enzymes, including UbcM4. [PMID:11274149] “Interaction between UbcM4 and UIP5 was observed in vivo and in vitro with bacterially expressed proteins.” “In addition to UbcM4, several other ubiquitin-conjugating enzymes (E2s) that share the same sequence within the L1 loop bind to UIP5. Mutational analysis showed that the U-box, like the RING finger in other proteins, forms the physical basis for the interaction with E2 enzymes.”
+
+UIP5 appears in nuclear dots. [PMID:11274149] “In a search for proteins interacting with the ubiquitin-conjugating enzyme UbcM4/UbcH7, we have identified a novel U-box containing protein, termed UIP5, that is exclusively found in the nucleus as part of a nuclear dot-like structure.”
+
+The mammalian U-box enzymes support polyubiquitination in the E1/E2 assay. [PMID:11435423] “Six mammalian U box proteins have now been shown to mediate polyubiquitination in the presence of E1 and E2 and in the absence of E3.”
