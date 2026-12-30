@@ -82,11 +82,11 @@ classes established over ~15 years:
 | β-barrel, indirectly (late TOM assembly) | Tom40 | [PMID:15326197], [PMID:15608614] |
 
 - [source: PMID:22467864 "Some of the single-span proteins and all known multiple-span proteins are inserted into the membrane in a pathway that depends on the MOM protein Mitochondrial Import 1 (Mim1)."]
-- [source: PMID:32348752 "the mitochondrial import (MIM) complex inserts precursors of multi-spanning α-helical proteins"] and "We report that the yeast MIM\ncomplex promotes
-  the insertion of proteins with N-terminal (signal-anchored) or\nC-terminal
+- [source: PMID:32348752 "the mitochondrial import (MIM) complex inserts precursors of multi-spanning α-helical proteins"] and "We report that the yeast MIM complex promotes
+  the insertion of proteins with N-terminal (signal-anchored) or C-terminal
   (tail-anchored) membrane anchors."
-- The 2020 study concludes "the MIM complex\nis a major and versatile protein translocase
-  of the mitochondrial outer\nmembrane" [PMID:32348752].
+- The 2020 study concludes "the MIM complex is a major and versatile protein translocase
+  of the mitochondrial outer membrane" [PMID:32348752].
 
 MIM also cooperates with the TOM receptor Tom70 to accept precursors — [source: PMID:32348752 "MIM interacts with TOM to accept precursor proteins from the receptor Tom70."] — and
 UniProt records a direct Mim1–Tom70 interaction from [PMID:21825073].
@@ -105,7 +105,7 @@ Tom40 maturation.
   porin in the mitochondrial outer membrane in vitro."]
 - Receptor specificity: [source: PMID:17974559 "We report that Mim1 is required for efficient membrane insertion and assembly of Tom20 and Tom70, but not Tom22."] — Tom22, being
   tail-anchored and requiring pre-existing Tom receptors, is Mim1-independent here.
-- Mim1 physically joins SAM: [source: PMID:17974559 "We show that Mim1 associates with SAM(core) components to a large SAM complex, explaining its role in late steps of the assembly pathway of Tom40."], echoed in 2020 as "coupling of MIM and SAM\npromotes early assembly
+- Mim1 physically joins SAM: [source: PMID:17974559 "We show that Mim1 associates with SAM(core) components to a large SAM complex, explaining its role in late steps of the assembly pathway of Tom40."], echoed in 2020 as "coupling of MIM and SAM promotes early assembly
   steps of TOM subunits" [PMID:32348752].
 - Disruption phenotype (UniProt, ECO:0000269|PubMed:17974559): "Leads to reduced levels of
   TOM complex but retains the respiratory chain."
@@ -252,17 +252,17 @@ and cited.
 the five.* Two contributions:
 
 1. **Settles the topology.** It states the arrangement directly — "The protein is composed
-   of an N-terminal cytosolic domain, a\ncentral putative transmembrane segment (TMS) and a
-   C-terminal domain facing the\nintermembrane space." This is the primary source that
+   of an N-terminal cytosolic domain, a central putative transmembrane segment (TMS) and a
+   C-terminal domain facing the intermembrane space." This is the primary source that
    [PMID:28916712] was merely restating. Combined with [PMID:15608614]'s note that "a
    C-terminally tagged Mim1 had compromised function", it explains why the C-tagged
    construct in [PMID:15326197] reported a cytosolic C-terminus. **Correction B in §10 is
    therefore resolved, not open** — the suggested question has been removed and the
    resolution recorded in the PMID:15326197 `reference_review`.
 2. **Supplies the oligomerisation mechanism.** "We show that Mim1 forms homo-oligomeric
-   structures via\nits TMS, which contains two helix-dimerization GXXXG motifs. Mim1 with
-   mutated\nGXXXG motifs did not form oligomeric structures and was inactive", and "Thus,
-   the TMS of Mim1 is the minimal functional\ndomain of the protein." This is the
+   structures via its TMS, which contains two helix-dimerization GXXXG motifs. Mim1 with
+   mutated GXXXG motifs did not form oligomeric structures and was inactive", and "Thus,
+   the TMS of Mim1 is the minimal functional domain of the protein." This is the
    explanation for the odd conservation pattern Waizenegger flagged in 2005 (conservation
    concentrated in the TM segment, unusual for a membrane protein) and it is now cited in
    `core_functions`.
@@ -412,12 +412,12 @@ a naive `MIM1` search will hit these; none is relevant.
 
 ### The significant find — a second function (PMID:41748941, Nat Cell Biol 2026)
 
-"Here we report that the MIM complex performs a second major function in\nlipid-droplet
+"Here we report that the MIM complex performs a second major function in lipid-droplet
 homeostasis." The lipid metabolism enzyme **Ayr1** captures MIM and nucleates
 **mitochondria–lipid droplet contact sites**; MIM and Ayr1 together set cellular lipid
 droplet number. The mechanism is the elegant part: "Ayr1 binds to MIM via its single
-hydrophobic segment in a\nsubstrate-mimicry mechanism but remains bound and is not released
-into the outer\nmembrane." So this is a *captured insertase*, not a second catalytic
+hydrophobic segment in a substrate-mimicry mechanism but remains bound and is not released
+into the outer membrane." So this is a *captured insertase*, not a second catalytic
 activity — and the two jobs are done by distinct populations, "MIM-Ayr1 for recruiting lipid
 droplets and MIM-preprotein for protein insertion".
 
