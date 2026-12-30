@@ -43,7 +43,7 @@ from what is NOT known, with inline provenance.
   homology guess; the protein was later recognized as a Yippee-family member.
 - This links MOH1 (phenotypically) to **maintenance of proliferative potential /
   survival during stationary phase**, not to a molecular activity.
-  [PMID:9748261; quoted from the paper, not in our copy: specific N-myristoylproteins contribute to stationary-phase survival] [source: PMID:9748261 "These proteins provide opportunities to further define the molecular mechanisms that regulate survival during stationary phase"] (paraphrase; verbatim)
+  Specific N-myristoylproteins contribute to stationary-phase survival (our paraphrase) [source: PMID:9748261 "These proteins provide opportunities to further define the molecular mechanisms that regulate survival during stationary phase"].
 - NOTE: whether Moh1 is genuinely N-myristoylated in vivo was inferred from a
   genome-wide sequence search for Nmt substrates plus deletion phenotype, not
   demonstrated biochemically here. Treat "N-myristoylprotein" as predicted.

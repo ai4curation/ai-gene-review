@@ -57,7 +57,7 @@ as well as antiparallel overlaps in interphase iMTOC bundles and the post-anapha
 [source: PMID:15647375 "During meiosis astral microtubules are not bundled and oscillatory nuclear movement is impaired significantly."]
 - Meiotic spindle midzone / metaphase I stability requires Ase1 (synergy with Klp2/kinesin-14).
 [source: PMID:32723864 "the maintenance of metaphase spindle stability during meiosis I requires the synergism between Klp2 and the conserved microtubule cross-linker Ase1"]
-"Loss of kinesin-8 improves the robustness of the self-assembled spindle in Schizosaccharomyces pombe" (PMID:34346498) (- reports Ase1/PRC1 as essential component of self-assembled (meiotic) spindle, meiotic spindle elongation/midzone. full_text not cached.)
+"Loss of kinesin-8 improves the robustness of the self-assembled spindle in Schizosaccharomyces pombe" (PMID:34346498) (reports Ase1/PRC1 as essential component of self-assembled (meiotic) spindle, meiotic spindle elongation/midzone. full_text not cached.)
 
 ## Cytokinesis coordination / checkpoint
 [source: PMID:15647375 "Finally Ase1 acts as a regulatory component in the cytokinesis checkpoint that operates to inhibit nuclear division when the cytokinesis apparatus is perturbed."]

@@ -65,7 +65,7 @@ EC 2.7.11.1. Essential gene.
 - Aurora B promotes telomere dispersion (metaphase) and disjunction (anaphase), preventing arm separation defects; localizes to telomeres [source: PMID:25778919 "a new role for Aurora B in telomere dispersion and disjunction during fission yeast mitosis ... disjunction occurs at anaphase after the phosphorylation of condensin subunit Cnd2"].
 
 ## Meiosis
-- Aurora B repositioning by chiasmata ensures sister kinetochore mono-orientation at meiosis I; localizes to meiotic spindle/centromere "Repositioning of aurora B promoted by chiasmata ensures sister chromatid mono-orientation in meiosis I" (PMID:21920317) [source: PMID:21920317 "a destabilizer of kinetochore-microtubule attachment"] (Aurora B is).
+- Aurora B repositioning by chiasmata ensures sister kinetochore mono-orientation at meiosis I; localizes to meiotic spindle/centromere "Repositioning of aurora B promoted by chiasmata ensures sister chromatid mono-orientation in meiosis I" (PMID:21920317) (Aurora B is [source: PMID:21920317 "a destabilizer of kinetochore-microtubule attachment"]).
 - Bub1-H2A-S121 / shugoshin axis context for meiotic spindle localization [PMID:19965387].
 - Autophagy regulates Aurora kinase levels at centromere/spindle in meiosis [source: PMID:26696398 "Aurora kinase ... is significantly increased at the centromere and spindle in the mutant cells"].
 

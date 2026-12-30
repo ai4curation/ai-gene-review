@@ -92,6 +92,6 @@ as MF-dark.
 The 2025 Vps5/Vps17 retromer structure paper mentions VAM10 only in its strain
 and plasmid design: Vam10p was ectopically supplied at `LEU2`, and the VPS5-HA
 plasmids mutated the overlapping VAM10 start codon so the VPS5 coding sequence
-was preserved without making Vam10p [source: PMID:40234461 "Vam10 was cloned into pRS305 vector using Not1/Sma1 restriction sites to generate an integrative plasmid that was linearized, transformed and integrated ectopically"] [source: PMID:40234461 "A point mutation was introduced in the start codon of VAM10 (M-to-I) by site-directed mutagenesis, because VAM10 overlaps with"] (VPS5). It supports the
+was preserved without making Vam10p [source: PMID:40234461 "Vam10 was cloned into pRS305 vector using Not1/Sma1 restriction sites to generate an integrative plasmid that was linearized, transformed and integrated ectopically"] [source: PMID:40234461 "A point mutation was introduced in the start codon of VAM10 (M-to-I) by site-directed mutagenesis"], because VAM10 overlaps with VPS5. It supports the
 genomic-overlap caveat but does not define any new Vam10p molecular activity or
 GO annotation.
