@@ -14,6 +14,7 @@ import json
 from pathlib import Path
 
 import pytest
+import requests
 import yaml
 from typer.testing import CliRunner
 
@@ -36,9 +37,16 @@ from ai_gene_review.alphafold.review import (
     build_report,
     classify_region,
     feature_confidence,
+    report_for_accession,
     report_for_gene,
     report_to_dict,
 )
+from ai_gene_review.alphafold.targets import (
+    ReviewTarget,
+    is_accession,
+    resolve_target,
+)
+from ai_gene_review import uniprot_http
 from ai_gene_review.sequence_read.core import Feature, ProteinRecord, read_uniprot
 from tests.frozen_repo import FROZEN_REPO
 
@@ -480,6 +488,27 @@ SQ   SEQUENCE   6 AA;  600 MW;  0000000000000000 CRC64;
 """
 
 
+def fake_uniprot_response(text: str, calls: list[str] | None = None, status: int = 200):
+    """A stand-in for ``uniprot_http.requests_get`` returning fixed flat-file text."""
+
+    class _Response:
+        status_code = status
+
+        def __init__(self, body: str) -> None:
+            self.text = body
+
+        def raise_for_status(self) -> None:
+            if status >= 400:
+                raise AssertionError(f"unexpected raise_for_status on {status}")
+
+    def _get(url: str, **_: object) -> _Response:
+        if calls is not None:
+            calls.append(url)
+        return _Response(text)
+
+    return _get
+
+
 @pytest.fixture
 def gene_folder(tmp_path) -> tuple[Path, Path]:
     """A genes root holding one gene's UniProt record, plus a warm AFDB cache."""
@@ -602,6 +631,206 @@ def test_fetch_command_caches_the_model(gene_folder, tmp_path, monkeypatch):
     assert result.exit_code == 0, result.output
     assert "AFDB model v4" in result.output
     assert afdb.model_path("P00001", cache_dir).is_file()
+
+
+# -- A bare accession: the rule-review form, with no folder under `genes/` -------
+
+
+@pytest.mark.parametrize(
+    "value,expected",
+    [
+        ("P60484", True),  # the classic [OPQ] form
+        ("Q09666", True),
+        ("A0A0B4J2F0", True),  # the 10-character form
+        ("A2BC19", True),
+        ("PTEN", False),  # a gene symbol
+        ("human", False),  # an organism folder
+        ("P60484-2", False),  # an isoform
+        ("p60484", False),  # UniProt accessions are upper case
+        ("", False),
+    ],
+)
+def test_is_accession_follows_the_uniprot_pattern(value, expected):
+    assert is_accession(value) is expected
+
+
+def test_resolve_target_reads_a_gene_folder_or_a_bare_accession(gene_folder):
+    genes_root, _ = gene_folder
+    assert resolve_target("P00001") == ReviewTarget(accession="P00001")
+    assert resolve_target("human", "TEST", genes_root) == ReviewTarget(
+        accession="P00001", gene="TEST", organism="human"
+    )
+
+
+def test_resolve_target_rejects_one_argument_that_is_not_an_accession():
+    with pytest.raises(ValueError, match="neither a UniProt accession"):
+        resolve_target("human")
+
+
+def test_resolve_target_names_the_canonical_accession_for_an_isoform():
+    # AFDB keys on the canonical accession; an isoform suffix is a different
+    # mistake from forgetting the gene, so it gets its own message.
+    with pytest.raises(ValueError, match="pass 'P60484' rather than the isoform"):
+        resolve_target("P60484-2")
+
+
+def test_resolve_target_names_the_fetch_recipe_for_a_missing_folder(tmp_path):
+    with pytest.raises(FileNotFoundError, match="just fetch-gene human NOPE"):
+        resolve_target("human", "NOPE", tmp_path)
+
+
+@pytest.fixture
+def accession_cache(tmp_path) -> Path:
+    """An AFDB cache warm for P00001 with no gene folder anywhere."""
+    cache_dir = tmp_path / "afdb"
+    model = afdb.model_path("P00001", cache_dir)
+    model.parent.mkdir(parents=True, exist_ok=True)
+    model.write_text(
+        pdb_text("MKTACG", [95.0, 93.0, 92.0, 91.0, 20.0, 18.0]), encoding="utf-8"
+    )
+    afdb.prediction_path("P00001", cache_dir).write_text(
+        json.dumps(PAYLOAD), encoding="utf-8"
+    )
+    afdb.cached_uniprot_path("P00001", cache_dir).write_text(
+        UNIPROT_RECORD, encoding="utf-8"
+    )
+    return cache_dir
+
+
+def test_report_for_accession_places_features_without_a_gene_folder(accession_cache):
+    report = report_for_accession("P00001", cache_dir=accession_cache)
+    assert (report.accession, report.gene, report.organism) == ("P00001", None, None)
+    assert report.modelled_length == 6
+    assert [
+        (row.feature_type, row.verdict.value) for row in report.feature_confidence
+    ] == [("ACT_SITE", "well_ordered"), ("DOMAIN", "well_ordered")]
+    assert any("pLDDT is the model's confidence" in c for c in report.caveats)
+
+
+def test_report_for_accession_needs_the_cached_uniprot_record(accession_cache):
+    afdb.cached_uniprot_path("P00001", accession_cache).unlink()
+    with pytest.raises(afdb.AlphafoldUnavailable, match="no cached UniProt record"):
+        report_for_accession("P00001", cache_dir=accession_cache)
+
+
+def test_report_for_accession_names_the_primary_accession_of_a_secondary_one(tmp_path):
+    # An older rule's member list can name an accession UniProt has since made
+    # secondary: the record caches under the name asked for, while the model is
+    # keyed on the entry's primary accession. Say which to use rather than
+    # reporting the model as uncached.
+    cache_dir = tmp_path / "afdb"
+    record = afdb.cached_uniprot_path("P99999", cache_dir)
+    record.parent.mkdir(parents=True, exist_ok=True)
+    record.write_text(UNIPROT_RECORD, encoding="utf-8")
+    with pytest.raises(afdb.AlphafoldUnavailable, match="P99999 is a secondary"):
+        report_for_accession("P99999", cache_dir=cache_dir)
+
+
+def test_report_command_accepts_a_bare_accession(accession_cache, tmp_path):
+    out = tmp_path / "P00001-afdb.yaml"
+    result = CliRunner().invoke(
+        alphafold_app,
+        [
+            "report",
+            "P00001",
+            "--cache-dir",
+            str(accession_cache),
+            "--output",
+            str(out),
+        ],
+    )
+    assert result.exit_code == 0, result.output
+    data = yaml.safe_load(out.read_text(encoding="utf-8"))
+    assert data["accession"] == "P00001"
+    assert data["gene"] is None
+    assert data["feature_confidence"][0]["feature_type"] == "ACT_SITE"
+
+
+def test_report_command_rejects_a_single_non_accession_argument(tmp_path):
+    result = CliRunner().invoke(
+        alphafold_app, ["report", "PTEN", "--cache-dir", str(tmp_path)]
+    )
+    assert result.exit_code != 0
+    assert "neither a UniProt accession" in result.output
+
+
+def test_fetch_command_caches_the_uniprot_record_for_an_accession(
+    tmp_path, monkeypatch
+):
+    cache_dir = tmp_path / "fresh"
+
+    def fake_get(url: str) -> str:
+        if url.startswith(afdb.PREDICTION_API.format(accession="")[:40]):
+            return json.dumps(PAYLOAD)
+        return pdb_text("MKTACG", [95.0] * 6)
+
+    monkeypatch.setattr(afdb, "_get", fake_get)
+    monkeypatch.setattr(
+        uniprot_http, "requests_get", fake_uniprot_response(UNIPROT_RECORD)
+    )
+    result = CliRunner().invoke(
+        alphafold_app, ["fetch", "P00001", "--cache-dir", str(cache_dir)]
+    )
+    assert result.exit_code == 0, result.output
+    assert afdb.model_path("P00001", cache_dir).is_file()
+    # Without the record there is nothing to place the features against, so the
+    # accession form has to cache it where the gene form reads the gene folder.
+    assert afdb.cached_uniprot_path("P00001", cache_dir).is_file()
+    report = report_for_accession("P00001", cache_dir=cache_dir)
+    assert report.accession == "P00001"
+
+
+def test_fetch_uniprot_record_reads_the_cache_on_the_second_call(tmp_path, monkeypatch):
+    calls: list[str] = []
+    monkeypatch.setattr(
+        uniprot_http, "requests_get", fake_uniprot_response(UNIPROT_RECORD, calls)
+    )
+    first = afdb.fetch_uniprot_record("P00001", cache_dir=tmp_path)
+    second = afdb.fetch_uniprot_record("P00001", cache_dir=tmp_path)
+    assert first == second
+    assert len(calls) == 1
+    assert read_uniprot(first).accession == "P00001"
+
+
+def test_fetch_uniprot_record_reports_an_unknown_accession(tmp_path, monkeypatch):
+    monkeypatch.setattr(
+        uniprot_http, "requests_get", fake_uniprot_response("", status=404)
+    )
+    with pytest.raises(afdb.AlphafoldUnavailable, match="no entry for P00001"):
+        afdb.fetch_uniprot_record("P00001", cache_dir=tmp_path)
+
+
+def test_fetch_command_reports_a_failed_request_as_a_one_liner(tmp_path, monkeypatch):
+    # Not a 404 but an exhausted retry: the accession form is looped over a
+    # rule's members, so this has to read as a message rather than a traceback.
+    def boom(url: str, **_: object):
+        raise requests.ConnectionError("connection reset")
+
+    monkeypatch.setattr(uniprot_http, "requests_get", boom)
+    result = CliRunner().invoke(
+        alphafold_app, ["fetch", "P00001", "--cache-dir", str(tmp_path / "cold")]
+    )
+    assert result.exit_code == 1
+    assert "P00001: request failed: connection reset" in result.output
+    assert "Traceback" not in result.output
+
+
+def test_cache_status_command_reports_the_record_for_an_accession(
+    accession_cache, tmp_path
+):
+    warm = CliRunner().invoke(
+        alphafold_app, ["cache-status", "P00001", "--cache-dir", str(accession_cache)]
+    )
+    assert warm.exit_code == 0
+    assert "model cached" in warm.output
+    assert "UniProt record cached" in warm.output
+
+    cold = CliRunner().invoke(
+        alphafold_app, ["cache-status", "P00001", "--cache-dir", str(tmp_path / "cold")]
+    )
+    assert cold.exit_code == 0
+    assert "model not cached" in cold.output
+    assert "UniProt record not cached" in cold.output
 
 
 @pytest.mark.integration

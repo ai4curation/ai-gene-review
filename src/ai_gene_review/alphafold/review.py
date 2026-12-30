@@ -18,6 +18,7 @@ from ai_gene_review.alphafold.afdb import (
     AlphafoldUnavailable,
     load_confidence,
     load_prediction,
+    load_uniprot_path,
 )
 from ai_gene_review.alphafold.features import (
     band_fractions,
@@ -36,6 +37,7 @@ from ai_gene_review.alphafold.models import (
     StructuralEvidenceReport,
     StructureConfidence,
 )
+from ai_gene_review.alphafold.targets import gene_uniprot_file
 from ai_gene_review.sequence_read.core import ProteinRecord, read_uniprot
 
 #: UniProt feature types a molecular-function or cellular-component claim rests on.
@@ -224,21 +226,15 @@ def build_report(
     )
 
 
-def report_for_gene(
-    organism: str,
-    gene: str,
+def _report_from_record(
+    record: ProteinRecord,
     *,
-    genes_root: Path = Path("genes"),
-    cache_dir: Path | None = None,
-    feature_types: tuple[str, ...] = REVIEW_FEATURE_TYPES,
+    gene: str | None,
+    organism: str | None,
+    cache_dir: Path | None,
+    feature_types: tuple[str, ...],
 ) -> StructuralEvidenceReport:
-    """Build the report for a gene folder from the cached UniProt record and model."""
-    uniprot = genes_root / organism / gene / f"{gene}-uniprot.txt"
-    if not uniprot.is_file():
-        raise FileNotFoundError(
-            f"{uniprot} not found; run `just fetch-gene {organism} {gene}` first"
-        )
-    record = read_uniprot(uniprot)
+    """Build the report for a record whose model is already cached."""
     confidence = load_confidence(record.accession, cache_dir)
     try:
         entry: AlphafoldEntry | None = load_prediction(record.accession, cache_dir)
@@ -250,6 +246,64 @@ def report_for_gene(
         entry=entry,
         gene=gene,
         organism=organism,
+        feature_types=feature_types,
+    )
+
+
+def report_for_gene(
+    organism: str,
+    gene: str,
+    *,
+    genes_root: Path = Path("genes"),
+    cache_dir: Path | None = None,
+    feature_types: tuple[str, ...] = REVIEW_FEATURE_TYPES,
+) -> StructuralEvidenceReport:
+    """Build the report for a gene folder from the cached UniProt record and model."""
+    uniprot = gene_uniprot_file(organism, gene, genes_root)
+    if not uniprot.is_file():
+        raise FileNotFoundError(
+            f"{uniprot} not found; run `just fetch-gene {organism} {gene}` first"
+        )
+    return _report_from_record(
+        read_uniprot(uniprot),
+        gene=gene,
+        organism=organism,
+        cache_dir=cache_dir,
+        feature_types=feature_types,
+    )
+
+
+def report_for_accession(
+    accession: str,
+    *,
+    cache_dir: Path | None = None,
+    feature_types: tuple[str, ...] = REVIEW_FEATURE_TYPES,
+) -> StructuralEvidenceReport:
+    """Build the report for an accession with no folder under ``genes/``.
+
+    Reads the UniProt record from the AFDB cache rather than from a gene folder,
+    so a rule member can be reported on without a review being created for it.
+    The report is identical in every other way, caveats included, and carries no
+    ``gene`` or ``organism``: nothing here knows them.
+
+    An older rule's member list can name an accession UniProt has since made
+    secondary. The record is then cached under the name it was asked for while
+    the model and prediction are keyed on the entry's primary accession, so say
+    which accession to use rather than report the model as uncached.
+    """
+    record = read_uniprot(load_uniprot_path(accession, cache_dir))
+    if record.accession != accession:
+        raise AlphafoldUnavailable(
+            f"the UniProt record cached for {accession} is entry "
+            f"{record.accession}, so {accession} is a secondary accession; "
+            f"AFDB keys on the primary one, so fetch and report on "
+            f"{record.accession}"
+        )
+    return _report_from_record(
+        record,
+        gene=None,
+        organism=None,
+        cache_dir=cache_dir,
         feature_types=feature_types,
     )
 
