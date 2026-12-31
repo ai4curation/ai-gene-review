@@ -14,7 +14,7 @@
 ## Propagation traps corrected
 - Neuron projection and synapse IBAs (neuronal Orb2/CPEB donors) are REMOVE: fog-1 transcripts are germ-cell-specific, not somatic [PMID:11150246 "fog-1 produces two transcripts, both of which are found in germ cells but not in the soma."].
 - Translation (GO:0006412, IEA from the translation-factor row) is REMOVE as a level error: FOG-1 represses translation of specific mRNAs, it does not carry out translation. Translation factor activity and ribosome binding IBAs are MARK_AS_OVER_ANNOTATED (real translational-regulation role, unsupported machinery/ribosome claim; no worm ribosome-binding assay).
-- Broad unsigned terms (nucleic acid binding, regulation of translation, translation regulator activity) are TOO_GENERAL once the specific signed terms are asserted; RNA binding and cell fate specification are KEEP_AS_NON_CORE.
+- Broad unsigned terms (nucleic acid binding, regulation of translation, translation regulator activity) are TOO_GENERAL once the specific signed terms are asserted; RNA binding and cell fate specification are KEEP_AS_NON_CORE. GO:0003676 correction: IPR035979=RBD_domain_sf does specify RNA; TOO_GENERAL (not MODIFY to GO:0003723) because RNA binding is already asserted KEEP_AS_NON_CORE and core GO:0003730 entails it.
 - PMID:25261697 spermatogenesis IMP is corroborating only: fog-1(ts) is the sperm-less background [PMID:25261697 "If sperm are absent, as in fog-1(ts) animals raised at 25°"], not a mechanistic assay.
 
 ## WormBase and UniProt records
