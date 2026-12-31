@@ -25,3 +25,11 @@ The lysosomal membrane ISS row uses the human structural study PMID:29123114 as 
 ## Rag substrate and process
 
 The tick input A0ACM8DK00 is annotated with the gene name RagA-B and the RagA/B signature IPR039397. Human RagB Q5VZM2 and RagA Q7L523 share that signature. The ISS extension identifies the predicted tick substrate of the assembled Ragulator GEF and the TORC1 process supported by the fly phenotype. The nucleotide-exchange experiment in PMID:22980980 used the mammalian proteins.
+
+## Adaptor specificity and amino acid response
+
+CAAX-retargeted p14 recruited MP1 to the plasma membrane in HeLa cells (PMID:11266467). The endosomal targeting experiment assigned that adaptor role to p14 (PMID:12479806). Lipid-modified p18 anchors the pair in native Ragulator (PMID:29123114). The GO:0043495 definition includes linkage through a membrane protein. PTHR13323 assigns GO:0043495 at PTN000999949 with the fission yeast seed SPBC1778.05c. QuickGO lists human p14 and fly p14 with enables GO:0043495 by IBA.
+
+The tick p14 export contains five electronic annotations and no TreeGrafter row. PTN000999949 carries both GO:0071230 and GO:1904263 from FB:FBgn0034350 and UniProtKB:Q9Y2Q5. The p14 perturbations in fly S2 cells and human patient cells establish the stimulus-specific response (PMID:20381137). The Rag-recruiting surface in human Ragulator supplies the mechanistic link (PMID:29123114). GO:1904263 specifies pathway direction. GO:0071230 specifies the stimulus. Neither term entails the other.
+
+The organism-wide UniProtKB PTHR11259 query on 2026-12-31 returned two accessions, recorded in Lamtor2-tick-rag-family.tsv. A0ACM8DK00 has IPR039397 (RagA/B), and A0ACM8DKC5 has IPR039400 (RagC/D). Searching UP001735580 for PTHR11259 returned the same two proteins. A separate taxon 6945 search for IPR039397 returned A0ACM8DK00 alone. These records distinguish the predicted tick RagA/B substrate of the GDP-release assay from the RagC/D partner. Direct exchange was measured on mammalian RagB (PMID:22980980).

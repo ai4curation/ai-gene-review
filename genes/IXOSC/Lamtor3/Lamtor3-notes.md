@@ -21,3 +21,9 @@ A Europe PMC title/abstract query for Ixodes scapularis or blacklegged tick with
 Lamtor3-family-evidence.tsv records the PANTHER 19.0 tree nodes. To reproduce the selection with the project release database, load family PTHR13378 with ai_gene_review.etl.panther_release.PantherRelease().tree('PTHR13378'). The tick placement is AN57 and the human Q9UHA4 leaf is AN16. tree.mrca('AN57', 'AN16') returns AN3. For each selected AN, tree.ptn_of[AN] supplies the persistent identifier and tree.nodes[AN] supplies the event, taxon and leaf label.
 
 The lysosomal membrane ISS row uses the human structural study PMID:29123114 as its donor reference. Xpress-p14 and myc-MP1 imaging in HeLa cells in PMID:11266467 provides an independent localization observation. The authors derived the MP1 construct from a mouse embryonic library.
+
+## Scope of the TOR and exchange-factor assignments
+
+The IPR015019 mapping establishes regulation of TOR signaling. The positive TORC1 role supported by the TreeGrafter row and the fly depletion experiment (PMID:20381137) entails GO:0032006 and GO:1902533.
+
+The PTHR13378 PAINT gains include GO:0060090 for MP1. They contain no gain of GO:0005085. Human MP1 has a contributes_to exchange-factor annotation, but the isolated p14–MP1 dimer did not accelerate RagB GDP release in the published subassembly comparison (PMID:22980980, Fig. 5G). The tick Lamtor2 review corrects the qualifier on an imported exchange-factor claim. For tick Lamtor3 the structural evidence identifies the shared Rag-recruiting surface (PMID:29123114), and we propose the adaptor contribution. The individual contribution of tick MP1 to nucleotide exchange remains untested.
