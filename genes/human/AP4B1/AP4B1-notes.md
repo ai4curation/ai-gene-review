@@ -13,3 +13,9 @@ The beta4 appendage recruits tepsin together with epsilon [source: PMID:26542808
 The AP-4 core structure [source: PMID:41565640 “μ4-CTD primarily contacts the β4 subunit”] distinguishes the beta4 interface from the ARF1 sites on epsilon and mu4. How tepsin contributes to coat assembly remains open.
 
 The December 15 PANTHER 20.0 mapping and the live PTHR11134 tree agree on all 689 nodes. At the duplication PTN000123671, all seven endocytosis seeds fall under PTN000123672 or PTN000123784. AP4B1 belongs to the third branch, PTN000123869. This distribution is compatible with ancestral uptake and subsequent divergence. The specific evidence against retaining uptake for beta4 comes from the distinct locations of AP-2 and AP-4. In contrast, TGN activity has experimental support within the beta4 branch from AP4B1 and mouse Ap4b1. The generated tree extract uses topology only, with no sequence alignment or residue comparison.
+
+## 2026-12-30 Review follow-up
+
+The beta4 trunk wraps around mu4 in the reconstructed AP-4 core [PMID:41565640, Fig. 1]. The earlier two-hybrid study also detected the beta4–mu4 interaction [PMID:10436028]. This physical scaffold supports structural molecule activity independently of tepsin recruitment. Cytosol remains a measured soluble pool. The core locations describe the membrane-associated coat.
+
+QuickGO places GO:0030674 under GO:0060090. The more specific term fits recruitment of the protein tepsin to the AP-4 assembly [PMID:26542808, PMID:26756312]. The mapped contacts differ from the Hook interactions mediated by mu4 [PMID:32073997, Fig. 3A].
