@@ -8,3 +8,6 @@
 - Cytoplasm: no cytoplasm row; nucleus is the only core location.
 - Isoform b (O18214-3) lacks residues 1-133 (first DM domain); no isoform-specific evidence.
 - WormBase description accurate on ref-1/yolk/TRA-1A but omits tail-tip redundancy with dmd-3.
+
+## Phylo update 2026-12-31
+- PANTHER 19.0 cache restored and `just phylo worm mab-3` run; `mab-3-phylo.yaml` added (PTHR12322, 5 IBA rows, node PTN000960547 = family root at Eumetazoa, 224 leaves, mab-3 8 steps below across 3 duplications). GO:0000978 sole seed is mab-3 itself; GO:0006357/GO:0007548 self-seeded among fly/vertebrate/worm DM seeds; GO:0000981 fly/mouse seeds, unsigned only. No signed activator/repressor IBA transferred, so no sign inversion. Summaries quoted on GO:0000978/GO:0000981/GO:0006357. dmd-3 is in the same family (SF110), so its lack of IBAs is not outside-clade; PAINT loss vs lag remains open (losses unchecked, API release 20 vs pinned 19.0). Verdicts unchanged.
