@@ -29,3 +29,9 @@ The retracted study of GRIM-1 is excluded. A separate study reports GRIM-1 isofo
 PMID:19383767 — “In summary, SHQ1 in vitro directly interacted with NAP57 alone but not in the context of the core trimer or NAF1 ( Fig. 1G ).”
 
 PMID:36869663 — “Moreover, we observed that GFP-NAF1 was associated with the 4 H/ACA core proteins and SHQ1 (Figure 1C).”
+
+## Cajal body screen and the dyskerin handoff
+
+The HeLa S3 screen identified SHQ1, pontin (RUVBL1) and reptin (RUVBL2) among factors required for TERC foci. Independent HeLa measurements showed that SHQ1 depletion lowers total hTR. Loss of the assembly substrate can explain the screen phenotype. The GO:0090671 row therefore over-assigns the Cajal body targeting step to SHQ1, as in the RUVBL1 and RUVBL2 reviews of this screen. [PMID:25467444; PMID:19383767]
+
+The budding-yeast SHQ1 review uses GO:0140597 (protein carrier activity) for a chaperone model that includes a productive handoff of Cbf5. The yeast biochemical study establishes direct Cbf5 binding, and the yeast structure shows occupation of its RNA-binding surface. In human cells a tethered SHQ1 construct recruits dyskerin free of H/ACA RNAs. The release study identifies pontin and reptin as factors required to separate the two proteins. Delivery by SHQ1 to a particular acceptor or assembly site remains inferred. GO:0140311 (protein sequestering activity) captures the step directly demonstrated in the human experiments. The evidence supports a common assembly mechanism across these two organisms. [PMID:19426738; PMID:22085966; PMID:19383767; PMID:22923768]
