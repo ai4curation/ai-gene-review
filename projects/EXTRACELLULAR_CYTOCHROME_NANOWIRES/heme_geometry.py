@@ -292,8 +292,9 @@ def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
     residue in `ptnr1` or `ptnr2`, and reading only `ptnr1` silently under-reports.
     Use `expected_thioethers()` as the control before trusting a negative here --
     an inter-subunit link cannot appear at all when the asymmetric unit holds one
-    chain, and a deposition may model fewer links than the motifs require (8E5F
-    models all eight motif cysteines but records covalent links for only two).
+    chain, and a deposition may model fewer links than the motifs require. Whether
+    the residues are nonetheless built is a separate question, which
+    `modelled_residues()` answers rather than this docstring.
     """
     lines = path.read_text().splitlines()
     out: dict[str, set[tuple[str, int]]] = {}

@@ -293,12 +293,17 @@ link is not a claim that no bond exists.
 Both asymmetric units hold one chain, so a ligand contributed across the interface has no
 partner in the file to point at. 8E5G's axial list holds five histidines, 50, 64, 85, 119 and
 189, and omits three, 32, 108 and 165. Those three are exactly the ones the paper places on a
-neighbouring subunit, and the five it keeps are the intra-subunit ligands:
+neighbouring subunit, and it names three of the five kept as same-subunit in the same
+sentence -- H50, H85 and H189. The other two kept, H64 and H119, are heme 3's pair, which
+the paper's sentence does not reach; the cached record places them within one subunit, since
+they are its two remaining heme-feature histidines and sit under a single `ligand_label`. So
+three of the five are the paper's and two are the record's:
 
 [source: PMID:37290436 "heme 1 is coordinated by H50 of the same subunit and H165 of the subunit above; heme 2 is coordinated by H85 of the same subunit and H32 of the subunit beneath; heme 4 is coordinated by H189 of the same subunit and H108 of the subunit beneath"]
 
-Three for three and five for five, so an absence from an axial list reflects the
-deposition's scope rather than its model. PcECN's missing His73 is the same case with one
+Three for three on the omitted, and five for five on the kept once the record
+supplies heme 3's pair, so an absence from an axial list reflects the deposition's scope
+rather than its model. PcECN's missing His73 is the same case with one
 instance.
 
 **The records do separate the two bond types, by `/ligand_part`.** The `covalent` note alone
