@@ -10,7 +10,7 @@ Gene = "PSMG1"
 Subcellular main location = ["Golgi apparatus", "Cytosol"]
 Subcellular additional location = ["Nucleoplasm"]
 
-The mouse Psmg1 entry Q9JK23 has an IDA proteasome-binding annotation from the conditional knockout study. The human precursor-binding experiment independently supports the recipient. [Mouse experiments](https://pubmed.ncbi.nlm.nih.gov/20498273/) · [Mouse annotation](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q9JK23&goId=GO:0070628)
+The mouse Psmg1 entry Q9JK23 has an IDA proteasome-binding annotation from the conditional knockout study. The human experiments identify the PSMA5 and PSMA7 contacts during core assembly and show PAC1–PAC2 release at maturation. The mouse IDA is the common source of the human IBA and Ensembl transfers. Whether the mouse binding assay distinguishes a mature proteasome from a precursor remains open. [Mouse experiments](https://pubmed.ncbi.nlm.nih.gov/20498273/) · [Mouse annotation](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q9JK23&goId=GO:0070628)
 
 For each Reactome event, the list gives the input and its nested physical-entity components as returned by ContentService. The PSMG1 component is in the cytosol, including when the immediate input is a half-proteasome.
 
