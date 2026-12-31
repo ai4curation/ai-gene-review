@@ -267,8 +267,9 @@ REMOVE; the prose argument is unchanged and is now machine-readable.
 The `ced-9` entry is the one this pass had retained with a note making exactly
 the participation argument; the defect now carries it upstream. The `ced-3`
 and `ced-4` rows name Complex Portal, where every defect recorded by this pass
-named UniProt; they are not the first in the repo, which already held 167
-Complex Portal defects across 97 reviews.
+named UniProt; they are not the first in the repo, which held 165 Complex
+Portal defects across 95 reviews before the re-check PR, and 167 across 97 with
+these two.
 
 Both Complex Portal defects carry `cause: OTHER`, as the three marker-allele
 defects above do, but for a weaker reason. The marker-allele case has no

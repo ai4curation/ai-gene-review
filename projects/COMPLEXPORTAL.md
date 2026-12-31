@@ -165,9 +165,9 @@ review's reason, are in [`data/cp_rejected_rows.yaml`](COMPLEXPORTAL/data/cp_rej
 
 The verdict on a CP row says it is wrong for the subunit; a `source_defects` entry says so in a
 form `just export-source-defects` can send to the resource. **167 such defects, in 97 reviews**,
-already name `COMPLEX_PORTAL`. Two more were added for the worm apoptosis complexes
+name `COMPLEX_PORTAL`. Two of them are the worm apoptosis complexes
 ([ai4curation/ai-gene-review#10440](https://github.com/ai4curation/ai-gene-review/pull/10440),
-merged 29 December 2026):
+merged 29 December 2026), so the corpus held 165 in 95 reviews before that PR:
 
 | Review | Row | Defect | Requested change | Confidence |
 |---|---|---|---|---|
@@ -206,7 +206,7 @@ other `OTHER` defects should be repointed to it in a content pass, together with
 that asserts the vocabulary has no value for this mechanism: that text is shipped to Complex Portal
 by the exporter, and the two rows above still carry it.
 
-**How these are counted.** As declarations in the review YAML. Five are each shared by three
+**How these are counted.** As declarations in the review YAML, in the corpus as it now stands. Five are each shared by three
 annotation rows through a YAML anchor (`human/COPB1`, `COPZ1`, `COPZ2`, `GABBR1` and `BIRC2`), so
 the same 167 defects sit on 174 rows and make 177 row-and-defect pairs, while a grep for the
 literal `resource: COMPLEX_PORTAL` line sees 167. The per-cause counts are per declaration, since
