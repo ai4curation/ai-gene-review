@@ -1,0 +1,41 @@
+history_version: 1
+target:
+  kind: project
+  slug: ALPHAFOLD
+  path: projects/ALPHAFOLD.md
+session:
+  id: 2026-12-31T174434Z-claude-code-e5f458
+  timestamp: '2026-12-31T17:44:34Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues:
+  - https://github.com/ai4curation/ai-gene-review/issues/3959
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/11445
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - bottom_line
+  - what_is_implemented
+  - action_items
+  summary: Read a membrane segment's place in the span decomposition; land the deferred
+    status update
+  details: |
+    Implements the rule-review pilot's second finding as tooling, and lands the projects/ALPHAFOLD.md status update that PR #11240 deferred while PR #11206 was editing the page.
+
+    Tooling (src/ai_gene_review/alphafold/): each TRANSMEM/INTRAMEM feature now gets a membrane_placement row beside its feature_confidence row, carrying the ordered block that holds the segment, the block's ordered residues on each side, segments_in_block and segments_in_entry, linker_before/linker_after, a context (own_ordered_block / shared_ordered_block / within_larger_block / not_in_ordered_block / out_of_range) and a comment. Confidence cannot answer the anchor question at all: in the Mtr cohort the three mispredicted helices score 97.1-98.5 against the real anchors' 91.9-92.4 and all five read well_ordered.
+
+    Two design points came from the data. The longer ordered flank decides, at a 40-residue threshold (smaller than the smallest SCOP/CATH domains, so the call errs towards reading a block as folded): D9PXT1's helix sits 17 residues in, which a near-side rule would call an N-terminal anchor, and the 133 ordered residues beyond it say otherwise. The linker flags are not adjacency, because both span lists need a five-residue run and a stretch crossing the cutoff every few residues yields no span: O27227's C-terminal block starts at 204 behind a seven-residue blip at pLDDT 74, with the 43.8 linker at 169-183 beyond it, so the flag asks whether a low-confidence span comes before any foldable ordered block when moving outwards.
+
+    Checked on the committed rule-pilot cohort: 5/5 agreement with the rule review's sequence argument (O27227, Q58261 own_ordered_block behind a linker; O27134, D9PXT1, D3E0P6 within_larger_block). Known single-pass anchors are the positive control and read the same way as the real anchors (ERBB2 653-675 block 660-679; TREM2 175-195 block 174-198; glycophorin A 92-114 block 90-117). P0AGI8 emits no row; the polytopic transporters read shared_ordered_block for most helices, and four of A0A085G8L6's ten land alone, which is why segments_in_entry exists and why own_ordered_block is not a claim of an anchor.
+
+    Page edits: the bottom line records the rule pilot and this reading; 'rule-review coverage' is removed from the undone list (it merged as PR #11240, and the page had never linked the sub-page); the implementation section describes the membrane rows; action item 3 is ticked for both halves; the pilot's circularity finding (six of eleven members carry the TRANSMEM/BINDING rows the rule under review asserts) is filed as a new open item, and the membrane reading as a done one.
+
+    Checks: 11 new pytest cases plus doctests over synthetic models, none reading curated data; pytest -k 'project or render' 2535 passed; mypy and ruff clean; just validate-quotes clean on projects/ALPHAFOLD.md and docs/alphafold.md (0 failures).
