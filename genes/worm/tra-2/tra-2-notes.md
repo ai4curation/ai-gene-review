@@ -23,3 +23,6 @@
 
 ## Verdict summary
 24 seeded rows: 10 ACCEPT, 6 REMOVE (bare GO:0005515), 6 TOO_GENERAL (signaling receptor parent, membrane x2, cytoplasm, sex determination, germ-line sex determination), 2 KEEP_AS_NON_CORE (nucleus, perinuclear). No NEW rows. Core: GO:0004888 at plasma membrane, hermaphrodite somatic + germ-line sex determination.
+
+## Phylo update 2026-12-31
+- PANTHER 19.0 cache restored and `just phylo worm tra-2` run; `tra-2-phylo.yaml` added (PTHR39365, 3 IBA rows). Node PTN002217563 is a Caenorhabditis speciation node with 3 leaves; tra-2 is sole seed for receptor/plasma-membrane rows and co-seed with C. briggsae Q17307 for germ-line sex determination, seeds bracketing the node. Summaries quoted on all three IBA rows. Verdicts unchanged.
