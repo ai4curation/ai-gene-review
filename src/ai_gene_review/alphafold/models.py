@@ -140,9 +140,27 @@ class MembranePlacement:
     linker_before: bool = False
     linker_after: bool = False
     mean_plddt: float | None = None
+    #: The part of the segment the model covers, as in :class:`RegionPlacement`.
+    assessed_start: int | None = None
+    assessed_end: int | None = None
     note: str = ""
     evidence: str = ""
     comment: str = ""
+
+    @property
+    def clipped(self) -> bool:
+        """True when the model covers only part of the segment.
+
+        >>> MembranePlacement("TRANSMEM", 1, 20, MembraneContext.OUT_OF_RANGE).clipped
+        False
+        >>> row = MembranePlacement("TRANSMEM", 1, 20, MembraneContext.OWN_ORDERED_BLOCK,
+        ...                         assessed_start=1, assessed_end=12)
+        >>> row.clipped
+        True
+        """
+        if self.assessed_start is None or self.assessed_end is None:
+            return False
+        return self.assessed_start != self.start or self.assessed_end != self.end
 
 
 @dataclass(frozen=True, slots=True)

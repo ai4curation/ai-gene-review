@@ -38,6 +38,7 @@ from ai_gene_review.alphafold.models import (
 )
 from ai_gene_review.alphafold.review import (
     REVIEW_FEATURE_TYPES,
+    _membrane_dict,
     build_report,
     classify_region,
     disulfide_placement,
@@ -740,6 +741,42 @@ def test_several_segments_in_one_block_read_as_one_membrane_domain():
     rows = membrane_placement(rec, conf)
     assert [row.context for row in rows] == [MembraneContext.SHARED_ORDERED_BLOCK] * 3
     assert {row.segments_in_block for row in rows} == {3}
+
+
+def test_a_segment_that_only_edges_into_the_block_does_not_share_it():
+    """`segments_in_block` is what the block holds, not what touches it.
+
+    A helix whose own block is the next one along can overlap this one by a
+    residue or two, and counting that would read a single anchor as polytopic.
+    """
+    conf = membrane_model(200, [(1, 100), (104, 200)])
+    rec = record(
+        "M" * 200,
+        [Feature("TRANSMEM", 95, 105), Feature("TRANSMEM", 150, 170)],
+    )
+    first, second = membrane_placement(rec, conf)
+    assert (first.block_start, first.block_end) == (1, 100)
+    assert (second.block_start, second.block_end) == (104, 200)
+    assert (first.segments_in_block, second.segments_in_block) == (1, 1)
+    assert first.segments_in_entry == 2
+    assert second.context is MembraneContext.WITHIN_LARGER_BLOCK
+
+
+def test_a_clipped_segment_declares_the_part_the_model_covers():
+    """As `feature_confidence` does: AFDB fragments, and records drift."""
+    conf = membrane_model(60, [(1, 60)])
+    rec = record("M" * 80, [Feature("TRANSMEM", 50, 75)])
+    (row,) = membrane_placement(rec, conf)
+    assert row.clipped is True
+    assert (row.assessed_start, row.assessed_end) == (50, 60)
+    assert row.ordered_after == 0
+    emitted = _membrane_dict(row)
+    assert emitted["clipped"] is True
+    assert (emitted["assessed_start"], emitted["assessed_end"]) == (50, 60)
+    # A segment the model covers entirely says nothing about clipping.
+    (whole,) = membrane_placement(record("M" * 60, [Feature("TRANSMEM", 50, 60)]), conf)
+    assert whole.clipped is False
+    assert "clipped" not in _membrane_dict(whole)
 
 
 def test_a_segment_the_model_is_unsure_of_has_no_block():

@@ -139,14 +139,23 @@ rule review argued from sequence:
 | D9PXT1 | 22-38 | 98.47 | `within_larger_block` | 5-171 | 17 / 133 | after |
 | D3E0P6 | 39-58 | 98.47 | `within_larger_block` | 1-173 | 38 / 115 | after |
 
+The `Linker` column says where a low-confidence span lies, not which class the
+segment is in — `context` does that. The trio's `after` is a short disordered
+C-terminal tail, nothing like O27227's 43.8-pLDDT interdomain linker, and the
+`own_ordered_block` comment's "separates the block from the rest of the protein"
+can likewise fire on a terminal tail with nothing beyond it.
+
 D9PXT1 is why the longer flank decides: its helix sits 17 residues in, which a rule
 keyed on the near side would read as an N-terminal anchor, and the 133 ordered
-residues beyond it are what say otherwise. Known single-pass anchors read the other
-way as controls — ERBB2 `TRANSMEM` 653-675 (block 660-679), TREM2 175-195 (174-198)
+residues beyond it are what say otherwise. Q58261 is the tightest call in the
+cohort, at 34 residues against the 40-residue threshold — every other member is
+decided by a margin of 50 residues or more, so this is the one row a future change
+to the threshold would move. Known single-pass anchors read the other way as
+controls — ERBB2 `TRANSMEM` 653-675 (block 660-679), TREM2 175-195 (174-198)
 and glycophorin A 92-114 (90-117) all come out `own_ordered_block` with a linker on
 both sides.
 
-Three limits, all of which the `comment` states where they apply:
+Four limits, all of which the `comment` states where they apply:
 
 - **`within_larger_block` is not a claim that the segment is mispredicted.** A
   signal-anchored protein with one large ordered ectodomain reads the same way. It
@@ -156,6 +165,11 @@ Three limits, all of which the `comment` states where they apply:
   Confidence dips between helices, so a transporter's blocks split and some helices
   land alone: four of A0A085G8L6's ten do. `segments_in_entry` is what says the row
   belongs to a set and must be read with the others.
+- **A shared block hides the interior reading.** `shared_ordered_block` is tested
+  before the flanks, so a two-segment protein with a large folded body reads as a
+  membrane domain and its `comment` never mentions the flanks — which the row
+  still carries, so read `ordered_before`/`ordered_after` yourself when a protein
+  has few segments and a lot of soluble sequence.
 - **The feature may be the rule's own assertion.** Six of the eleven rule-pilot
   members draw their `TRANSMEM` rows from the HAMAP rule under review, so reading
   the model there as a check on the rule is circular. The report prints the

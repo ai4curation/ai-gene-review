@@ -222,6 +222,15 @@ def _separated_by_linker(
     True
     >>> _separated_by_linker([body, blip, anchor], [linker], body, before=True)
     False
+
+    A span long enough to fold *is* what stops the search, which is the whole
+    point of not testing adjacency: put the body between the linker and the
+    anchor and the two are no longer separated.
+
+    >>> moved = ConfidenceSpan(190, 300, ConfidenceBand.VERY_HIGH, 95.0)
+    >>> far = ConfidenceSpan(320, 360, ConfidenceBand.CONFIDENT, 87.7)
+    >>> _separated_by_linker([blip, moved, far], [linker], far, before=True)
+    False
     """
     outward = [
         span.end if before else span.start
@@ -303,6 +312,10 @@ def membrane_placement(
     holds it, how much ordered sequence the block keeps on each side, how many
     membrane segments share it, and whether a low-confidence linker separates it.
 
+    Unconditional: unlike ``feature_confidence`` this takes no ``feature_types``,
+    because these rows answer a different question and a caller narrowing the
+    confidence table is not asking for the membrane one to go away.
+
     >>> rec = ProteinRecord(accession="P1", sequence="M" * 30, crc64="",
     ...                     sequence_version=1,
     ...                     features=[Feature("TRANSMEM", 21, 30)])
@@ -313,7 +326,7 @@ def membrane_placement(
     """
     spans = ordered_spans(confidence) if ordered is None else ordered
     linkers = (
-        low_confidence_spans(confidence) if low_confidence is None else (low_confidence)
+        low_confidence_spans(confidence) if low_confidence is None else low_confidence
     )
     features = sorted(
         record.of_type(*MEMBRANE_FEATURE_TYPES), key=lambda f: (f.start, f.end)
@@ -345,6 +358,8 @@ def membrane_placement(
                     context=MembraneContext.NOT_IN_ORDERED_BLOCK,
                     segments_in_entry=len(features),
                     mean_plddt=mean,
+                    assessed_start=lo,
+                    assessed_end=hi,
                     note=feature.note,
                     evidence=feature.evidence,
                 )
@@ -352,10 +367,16 @@ def membrane_placement(
             continue
         before = max(0, lo - block.start)
         after = max(0, block.end - hi)
+        # The segments this block *holds*, not the ones that touch it: a segment
+        # whose own block is the next one along can edge a residue or two into
+        # this one, and counting that would flip the reading to polytopic.
         sharing = sum(
             1
             for other in features
-            if other.end >= block.start and other.start <= block.end
+            if _containing_block(
+                spans, max(1, other.start), min(confidence.length, other.end)
+            )
+            is block
         )
         if sharing > 1:
             context = MembraneContext.SHARED_ORDERED_BLOCK
@@ -378,6 +399,8 @@ def membrane_placement(
                 linker_before=_separated_by_linker(spans, linkers, block, before=True),
                 linker_after=_separated_by_linker(spans, linkers, block, before=False),
                 mean_plddt=mean,
+                assessed_start=lo,
+                assessed_end=hi,
                 note=feature.note,
                 evidence=feature.evidence,
             )
@@ -861,6 +884,15 @@ def _membrane_dict(row: MembranePlacement) -> dict[str, Any]:
         "start": row.start,
         "end": row.end,
         "context": row.context.value,
+        **(
+            {
+                "assessed_start": row.assessed_start,
+                "assessed_end": row.assessed_end,
+                "clipped": True,
+            }
+            if row.clipped
+            else {}
+        ),
         **(
             {
                 "block_start": row.block_start,
