@@ -115,3 +115,11 @@ disagreeing sub-mitochondrial lines). References added: PMID:18545666, PMID:1503
 - PMID:37208329 (Golgi-enrichment-kit fraction in MOLT-4 with a pan-ERK antibody) adds little.
 - MARK_AS_OVER_ANNOTATED was the close alternative (canonical ERK1 is shown absent).
 - No sub-compartment row (p58 and GM130 are one cis line; p58 does not separate ERGIC from cis-Golgi).
+
+## Human ERK1 responds to a laminar flow impulse
+
+Bao et al. compared three laminar flow profiles in human endothelial cells. ERK1 phosphorylation rose 8.5-fold at ten minutes after a three-second flow impulse. ERK2 rose 7.5-fold. The direction depended on how the flow was applied. [source: PMID:10775139 "Relative to static controls, impulse flow stimulated the phosphorylation of ERK1/ERK2 8.5- to 7.5-fold, respectively at 10 min, as well as the mRNA expression of c-fos 51-fold at 30 min, and Cx43 8-fold at 90 min."] [source: PMID:10775139 "In contrast, ramp flow was unable to significantly induce gene expression and even inhibited the activation of ERK1/ERK2."] This is the direct ERK1 readout behind the proposed GO:0097700 IDA annotation. MEK inhibition cannot assign the downstream expression changes to ERK1 individually.
+
+Takahashi and Berk observed an additional increase in ERK1/2 activation when human umbilical vein endothelial cells experienced shear during adhesion. [source: PMID:8958227 "Fluid shear stress (12 dyn/cm2) enhanced ERK1/2 activation stimulated by adhesion, suggesting the presence of a separate pathway."] That pathway measurement complements the separate ERK1 and ERK2 values reported by Bao et al.
+
+QuickGO exact-term queries on 2026-12-31 found GO:0097700 on human AKT1 (P31749) and PDPK1 (O15530), both TAS from Reactome R-HSA-9856530. These provide a single curation precedent for downstream kinases. ERK1 (P27361), ERK2 (P28482) and p38α (Q16539) had no exact hit. The GO is_a/part_of ancestors of GO:0097700 include GO:0034405 and GO:0071498. They do not include GO:0071260. The old IEP row still has a source defect: Figure 1E of PMID:19593445 used total ERK as a loading control. The flow paper measures phosphorylation and does not identify the intended expression experiment.
