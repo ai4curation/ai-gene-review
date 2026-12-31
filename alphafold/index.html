@@ -532,6 +532,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#disulfide-pairings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Disulfide pairings
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#worked-example" class="md-nav__link">
     <span class="md-ellipsis">
       Worked example
@@ -937,6 +946,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#disulfide-pairings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Disulfide pairings
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#worked-example" class="md-nav__link">
     <span class="md-ellipsis">
       Worked example
@@ -1050,6 +1068,8 @@ built on is a report caveat, not something the argument can state).</p>
   <code>out_of_range</code>. A feature running past the end of the model also carries
   <code>clipped: true</code> with <code>assessed_start</code>/<code>assessed_end</code>, the part the model
   actually covers and the only part the pLDDT values describe.</li>
+<li><code>disulfide_placement</code>: every UniProt <code>DISULFID</code> pairing, placed by the model's
+  own <strong>coordinates</strong> rather than by confidence — see below.</li>
 <li><code>sequence_matches_uniprot</code>, plus <code>caveats</code> — the standing one above, a fragment
   or sequence-version mismatch (told apart by whether the model sequence is a
   prefix of the record's, since AFDB's F1 fragment starts at residue 1 while an
@@ -1059,6 +1079,79 @@ built on is a report caveat, not something the argument can state).</p>
 </ul>
 <p>Positions are 1-based and inclusive throughout, matching UniProt feature
 numbering, so a span can be quoted straight into a review.</p>
+<h2 id="disulfide-pairings">Disulfide pairings</h2>
+<p><code>DISULFID</code> is deliberately <strong>not</strong> in the feature set above. UniProt writes a bond
+as the range between its two cysteines, so averaging pLDDT over it scores the
+intervening loop and says nothing about the pairing. What a model can answer is
+geometric — are the two sulfurs at bonding distance — so each pairing gets its own
+row read from the coordinates: the Sγ–Sγ distance, the Cα–Cα distance, the lower
+of the two cysteines' pLDDT, and a verdict.</p>
+<table>
+<thead>
+<tr>
+<th>Verdict</th>
+<th>Criterion</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bonded</code></td>
+<td>Sγ–Sγ ≤ 2.5 Å</td>
+<td>The model forms the bond (canonical S–S is 2.03–2.05 Å)</td>
+</tr>
+<tr>
+<td><code>adjacent</code></td>
+<td>Sγ–Sγ ≤ 4.5 Å</td>
+<td>The sulfurs face each other but the bond is not drawn, as a reduced pair sits</td>
+</tr>
+<tr>
+<td><code>separated</code></td>
+<td>beyond that</td>
+<td>The model does not form the pairing</td>
+</tr>
+<tr>
+<td><code>unpaired</code></td>
+<td>one side annotated</td>
+<td>UniProt's form for an interchain bond; a monomer model has no partner chain</td>
+</tr>
+<tr>
+<td><code>out_of_range</code></td>
+<td>—</td>
+<td>The model does not cover both positions</td>
+</tr>
+<tr>
+<td><code>not_a_cysteine</code></td>
+<td>—</td>
+<td>The model's residue there is not a Cys, so it is built on another sequence</td>
+</tr>
+</tbody>
+</table>
+<p>Two readings need care, and both are why the row carries a <code>comment</code> as well as a
+verdict:</p>
+<ul>
+<li><strong><code>bonded</code> is the weakest kind of corroboration.</strong> AlphaFold reproduces the
+  pairings it is confident of, and the structures these bonds were curated from
+  are in its training data, so a formed bond is not independent evidence. The
+  report says so in a caveat whenever it emits any pairing row.</li>
+<li><strong><code>separated</code> is only interesting when the model is sure of the geometry.</strong> The
+  comment distinguishes a separation at high pLDDT (worth taking back to the
+  bond's own evidence) from one at low pLDDT (which says little), and the report
+  adds a caveat naming the pairings in the first group.</li>
+</ul>
+<p>An <strong>alternative connectivity</strong> — UniProt's <code>/note="Alternate"</code>, where an entry
+lists several mutually exclusive pairings over the same cysteines — is marked
+<code>alternate: true</code>, kept out of that caveat, and its comment says that a model
+forming one of the set and not the others is expected. ENDOU is the case that
+showed this: six of its fourteen rows are alternates, and all six read <code>separated</code>
+against whichever connectivity the model actually built.</p>
+<p>An <code>unpaired</code> row carries <code>nearest_cysteine</code> and <code>nearest_sg_distance</code> instead of
+a pair distance, which is the one thing a monomer can say about an interchain
+bond: whether it leaves that cysteine free. Read the distance, not the partner's
+identity — the nearest cysteine may itself already be bonded elsewhere.</p>
+<p>If the model file carries no Sγ atom, the fallback is the Cα–Cα distance, which a
+disulfide spans at about 3.8–6.8 Å. That can only report <code>adjacent</code> (compatible
+with the backbone) or <code>separated</code>, never <code>bonded</code>: the bond is not in the file.</p>
 <h2 id="worked-example">Worked example</h2>
 <p><code>just afdb-report human PTEN</code> (AFDB v6, 403 residues, mean pLDDT 83.03) separates
 PTEN exactly where the literature does: two low-confidence spans at 282-313 and
@@ -1075,6 +1168,22 @@ stabiliser and His108 proton acceptor that <code>HAMAP-Rule:MF_01961</code> asse
 axial heme ligand, and the Trp321 radical intermediate — come out <code>well_ordered</code>.
 Which is the limit restated: the model places the rule's features confidently, and
 says nothing about whether the rule should assert them.</p>
+<p><code>just afdb-report human ARTN</code> is the pairing case. Artemin is a secreted
+cystine-knot growth factor, and its three intrachain bonds all come out <code>bonded</code>
+at canonical geometry in a very-high-confidence region: 123–188 at Sγ–Sγ 2.04 Å
+(Cα–Cα 5.45), 150–216 at 2.03 Å (5.67), 154–218 at 2.03 Å (5.73), each with both
+cysteines above pLDDT 96. The fourth row is the interchain Cys187, which the
+monomer cannot form; its nearest modelled sulfur is 7.62 Å away, so the model
+leaves it free, which is what an interchain assignment predicts. This is also the
+shape of the limit: the knot was read off PDB 6Q2S, which AlphaFold trained on.</p>
+<p>Across twelve disulfide-rich human entries (151 pairings) the spread was 141
+<code>bonded</code>, 7 <code>separated</code>, 2 <code>unpaired</code> and 1 <code>adjacent</code> — and six of the seven
+separations were ENDOU alternates. The one pairing the check actually flags is
+PROS1 161–171, an EGF-like bond asserted from <code>PROSITE-ProRule:PRU00076</code> rather
+than from a structure, which the model leaves 5.73 Å open with both cysteines at
+pLDDT 89. That ratio is the honest summary: the check is quiet almost everywhere,
+and where it is not, the row is usually a rule-derived pairing rather than a
+curated one.</p>
 <h2 id="using-it-in-a-gene-review">Using it in a gene review</h2>
 <p>Report the model under a gene's <code>-bioinformatics/</code> folder if you want to cite it
 (<code>file:&lt;species&gt;/&lt;GENE&gt;/&lt;GENE&gt;-bioinformatics/RESULTS.md</code>), summarising what the
@@ -1095,7 +1204,10 @@ remaining decision on the project page.</p>
   entry every feature of the canonical protein reads <code>out_of_range</code>.</li>
 <li>Nothing here infers a fold, an active site or a transmembrane helix from
   coordinates. Those claims come from UniProt features or signature matches; this
-  module only says how confidently the model places them.</li>
+  module only says how confidently, or with what pairing geometry, the model
+  places them. Disulfides are the only coordinate-level check: an active site's
+  <strong>geometry</strong> — whether the catalytic residues are positioned to react, which is
+  the check every pseudoenzyme case in the pilot needed — is still open.</li>
 <li>Predicted complexes, PAE and AlphaMissense annotations are fetched by neither
   command yet.</li>
 </ul>
