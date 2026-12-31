@@ -19,6 +19,11 @@ ADJACENT_MAX_ANGSTROM = 4.5
 #: carries no Sγ atom, where "bonded" can never be claimed.
 CA_COMPATIBLE_MAX_ANGSTROM = 7.5
 
+#: Ordered residues on one side of a membrane segment below which that side is too
+#: short to be an independently folded domain. Smaller than the smallest domains in
+#: SCOP or CATH, so the call errs towards reading a block as folded.
+MIN_FOLDED_FLANK = 40
+
 
 class ConfidenceBand(str, Enum):
     """AFDB's per-residue pLDDT bands.
@@ -81,6 +86,63 @@ class DisulfideVerdict(str, Enum):
     UNPAIRED = "unpaired"
     OUT_OF_RANGE = "out_of_range"
     NOT_A_CYSTEINE = "not_a_cysteine"
+
+
+class MembraneContext(str, Enum):
+    """Where the model's confidence decomposition puts one annotated membrane segment.
+
+    Confidence on the segment itself cannot separate a membrane anchor from a helix
+    packed into a folded domain -- both model as well-ordered, and in the Mtr
+    cohort the mispredicted one scored *higher*. What differs is where the segment
+    sits in the model's ordered blocks, which is what these values describe.
+
+    They describe the *model*, never the annotation. ``WITHIN_LARGER_BLOCK`` is not
+    a claim that the segment is mispredicted, only that the model placed it inside
+    a block big enough to fold on its own; a signal-anchored protein with one large
+    ordered ectodomain reads the same way.
+    """
+
+    #: The segment accounts for its ordered block, bar flanks too short to fold.
+    OWN_ORDERED_BLOCK = "own_ordered_block"
+    #: Two or more annotated membrane segments share the block, as in a transporter.
+    SHARED_ORDERED_BLOCK = "shared_ordered_block"
+    #: The one segment in a block that keeps foldable ordered sequence beyond it.
+    WITHIN_LARGER_BLOCK = "within_larger_block"
+    #: No ordered block covers the segment: the model is not confident there.
+    NOT_IN_ORDERED_BLOCK = "not_in_ordered_block"
+    #: The model does not reach the segment at all.
+    OUT_OF_RANGE = "out_of_range"
+
+
+@dataclass(frozen=True, slots=True)
+class MembranePlacement:
+    """One curated ``TRANSMEM`` or ``INTRAMEM`` segment read against the ordered blocks.
+
+    ``block_start``/``block_end`` are the ordered block the segment overlaps most,
+    and ``ordered_before``/``ordered_after`` the block's residues on each side of
+    it. ``linker_before``/``linker_after`` say whether a low-confidence span abuts
+    the block, which is how an anchor separated from the folded body reads.
+    """
+
+    feature_type: str
+    start: int
+    end: int
+    context: MembraneContext
+    block_start: int | None = None
+    block_end: int | None = None
+    ordered_before: int | None = None
+    ordered_after: int | None = None
+    segments_in_block: int = 0
+    #: Membrane segments the whole entry carries. A polytopic protein's confidence
+    #: dips between helices, so some of its segments land in blocks of their own;
+    #: this is what says the row belongs to a set and must be read with the others.
+    segments_in_entry: int = 0
+    linker_before: bool = False
+    linker_after: bool = False
+    mean_plddt: float | None = None
+    note: str = ""
+    evidence: str = ""
+    comment: str = ""
 
 
 @dataclass(frozen=True, slots=True)
@@ -345,5 +407,6 @@ class StructuralEvidenceReport:
     low_confidence_spans: list[ConfidenceSpan] = field(default_factory=list)
     ordered_spans: list[ConfidenceSpan] = field(default_factory=list)
     feature_confidence: list[FeatureConfidence] = field(default_factory=list)
+    membrane_placement: list[MembranePlacement] = field(default_factory=list)
     disulfide_placement: list[DisulfidePlacement] = field(default_factory=list)
     caveats: list[str] = field(default_factory=list)

@@ -38,7 +38,17 @@ address. The report also now places **disulfide pairings** from the coordinates
 themselves — the first check here read from geometry rather than from confidence —
 and on a twelve-entry sweep it was quiet almost everywhere (141 of 151 pairings
 `bonded`), which is itself the finding: AlphaFold trained on the structures those
-bonds were curated from. Still undone: predicted complexes, rule-review coverage,
+bonds were curated from. The
+[rule-review pilot](ALPHAFOLD/rule-review-pilot.md) then answered the ARBA/UniRule
+half of that action item on eleven members of four rules, and found the fit better
+there than on gene reviews, because rules are split on architecture — but it also
+found that confidence on a `TRANSMEM` row cannot tell an anchor from a helix the
+model packed into a folded domain, and that six of the eleven carry the very
+features the rule under review asserts. The first of those is now **read rather
+than left to the reviewer**: each membrane segment carries where it sits in the
+model's ordered blocks, which separates the Mtr cohort's two real anchors from its
+three mispredicted interior helices and leaves known single-pass anchors (ERBB2,
+TREM2, glycophorin A) on the anchor side. Still undone: predicted complexes,
 catalytic-site geometry, and any schema
 field for structural evidence. The one worked complex use is in the
 [BGC project](BGC.md), where predicted complexes from a published AF3 screen
@@ -154,6 +164,19 @@ and low-confidence spans, and one row per curated feature — `ACT_SITE`,
 emitted for an AFDB fragment, a model built on another sequence version or
 isoform, cleaved segments, and an entry below `PE 1`.
 
+`TRANSMEM` and `INTRAMEM` carry a second row each, because confidence on a
+membrane segment is the one figure the claim cannot be read from: an anchor and a
+helix buried in a folded domain both come out `well_ordered`, and in the rule
+pilot the mispredicted one scored *higher*. The extra row says where the model
+put the segment instead — which ordered block holds it, how much ordered sequence
+that block keeps on either side, how many membrane segments share it, and whether
+a low-confidence linker separates the block from the rest of the protein — as
+`own_ordered_block`, `shared_ordered_block`, `within_larger_block`,
+`not_in_ordered_block` or `out_of_range`. None of those is a verdict on the
+annotation: a signal-anchored protein with one large ordered ectodomain reads as
+`within_larger_block` too, and on a polytopic protein the blocks split between
+helices, so `segments_in_entry` says when a row has to be read with the others.
+
 `DISULFID` is handled separately, because a pairing cannot be judged from
 confidence at all: averaging pLDDT over the range between the two cysteines
 scores the intervening loop. Each pairing instead gets an Sγ–Sγ and a Cα–Cα
@@ -191,7 +214,7 @@ Tracker: issue 3959.
 
 - [x] Add AFDB lookup to the gene review bioinformatics pipeline (fetch structure per UniProt ID) — `ai-gene-review alphafold fetch`
 - [x] Create a skill or script that extracts structural features relevant to GO term validation — `ai-gene-review alphafold report`
-- [x] Pilot: does structural evidence change the review outcome? — [ten gene reviews](ALPHAFOLD/plddt-placement-pilot.md); it changed none. Still to do on **ARBA/UniRule** cases, now unblocked: the CLI takes a bare accession as of issue 3959.
+- [x] Pilot: does structural evidence change the review outcome? — [ten gene reviews](ALPHAFOLD/plddt-placement-pilot.md) and [eleven members of four rules](ALPHAFOLD/rule-review-pilot.md); it changed none, but spoke in three of the four rules, where architecture is what a rule is split on
 - [ ] Explore using AFDB quaternary structures for complex membership validation
 - [x] Evaluate whether pLDDT-based disorder prediction adds value for flagging incorrect domain annotations — yes, but narrowly: it separates ordered modules from disordered context (ATXN7L3B) and mature chains from pro-regions (ARTN), and says nothing about whether a confidently folded domain is active
 - [ ] Consider adding structural evidence as a field in the gene review YAML schema — the pilot argues against a field for now: nothing in the report supports an annotation on its own
@@ -199,5 +222,7 @@ Tracker: issue 3959.
 Opened by the pilot:
 
 - [x] Accept a bare UniProt accession, so rule members outside `genes/` can be reported on — `just afdb-fetch P9WIE5` / `just afdb-report P9WIE5`; the accession form caches the UniProt flat file beside the model, since there is no gene folder to read one from
+- [x] Read a membrane segment's position in the span decomposition, not just its confidence — the rule pilot's second finding, since an anchor and a buried helix both score `well_ordered`; each `TRANSMEM`/`INTRAMEM` row now carries its ordered block, the ordered flanks on each side, the segments sharing it and the separating linker. It splits the Mtr cohort the way the rule review argued (O27227, Q58261 `own_ordered_block`; O27134, D9PXT1, D3E0P6 `within_larger_block`) and leaves ERBB2, TREM2 and glycophorin A on the anchor side
+- [ ] Flag the features a rule member carries *from the rule under review* — the pilot's first finding, and the one still left to the reader: six of eleven members' `TRANSMEM`/`BINDING` rows are `ECO:0000255|HAMAP-Rule:...` from the rule being assessed, which the report prints without knowing it is circular
 - [ ] Catalytic-site **geometry**, not just confidence — the check every pseudoenzyme case needed and none got (active-site distances, or Foldseek against a characterised active homolog)
 - [x] Place `DISULFID` pairings by Cα–Cα distance (ARTN's cystine knot is the worked case) — done by Sγ–Sγ with Cα–Cα beside it and as the fallback; ARTN's three knot bonds all come out `bonded` at 2.03–2.04 Å and its interchain Cys187 `unpaired`. On twelve disulfide-rich entries (151 pairings) the only pairing flagged was PROS1 161–171, a `PROSITE-ProRule` bond the model leaves 5.73 Å open at pLDDT 89

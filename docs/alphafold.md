@@ -80,6 +80,8 @@ built on is a report caveat, not something the argument can state).
   `out_of_range`. A feature running past the end of the model also carries
   `clipped: true` with `assessed_start`/`assessed_end`, the part the model
   actually covers and the only part the pLDDT values describe.
+- `membrane_placement`: every `TRANSMEM` and `INTRAMEM` segment read against the
+  ordered blocks rather than by confidence alone — see below.
 - `disulfide_placement`: every UniProt `DISULFID` pairing, placed by the model's
   own **coordinates** rather than by confidence — see below.
 - `sequence_matches_uniprot`, plus `caveats` — the standing one above, a fragment
@@ -91,6 +93,74 @@ built on is a report caveat, not something the argument can state).
 
 Positions are 1-based and inclusive throughout, matching UniProt feature
 numbering, so a span can be quoted straight into a review.
+
+## Membrane segments: anchor, or helix inside a folded domain
+
+A `TRANSMEM` row's pLDDT is the one figure a membrane claim cannot be read from. A
+genuine anchor and a helix the model packed into a folded domain both come out
+`well_ordered`, and in the
+[rule-review pilot](https://github.com/ai4curation/ai-gene-review/blob/main/projects/ALPHAFOLD/rule-review-pilot.md)
+the mispredicted one scored **higher** (97.1 against 92.4). What separates them is
+where the segment sits in the model's own block decomposition, so each membrane
+segment gets a `membrane_placement` row saying that, beside its
+`feature_confidence` row:
+
+| `context` | Criterion | What the model did |
+|---|---|---|
+| `own_ordered_block` | the longer ordered flank inside the block is < 40 residues | placed the segment apart from any folded body — what an anchor looks like |
+| `shared_ordered_block` | two or more annotated membrane segments overlap the block | placed them together, as it would a polytopic membrane domain |
+| `within_larger_block` | the only segment in a block, with ≥ 40 ordered residues on the longer side | placed the segment inside a block big enough to fold |
+| `not_in_ordered_block` | no ordered block covers the segment | is not confident enough there to place it at all |
+| `out_of_range` | — | does not reach the segment |
+
+Each row carries the block (`block_start`/`block_end`), its ordered residues on
+each side of the segment (`ordered_before`/`ordered_after`), `segments_in_block`
+and `segments_in_entry`, `linker_before`/`linker_after`, and a `comment` stating
+the reading. The 40-residue threshold is smaller than the smallest domains in SCOP
+or CATH, so the call errs towards reading a block as folded; the **longer** flank
+decides, because a side too short to fold says nothing about the other one.
+
+`linker_before`/`linker_after` are not adjacency. Both span lists need a run of
+five residues, so a stretch crossing the cutoff every few residues yields no span
+at all and a block can abut such a stretch with the real linker further out —
+O27227's C-terminal block starts at 204 behind a seven-residue blip at pLDDT 74,
+with the 43.8 linker at 169-183 beyond it. The flag therefore asks whether, moving
+outwards from the block, a low-confidence span comes **before** any ordered block
+long enough to fold.
+
+The Mtr cohort is the worked case, and the five members separate exactly as the
+rule review argued from sequence:
+
+| Accession | `TRANSMEM` | pLDDT | `context` | Block | before/after | Linker |
+|---|---|---:|---|---|---|---|
+| O27227 | 219-237 | 92.42 | `own_ordered_block` | 204-238 | 15 / 1 | before |
+| Q58261 | 221-241 | 91.93 | `own_ordered_block` | 187-241 | 34 / 0 | before |
+| O27134 | 102-118 | 97.14 | `within_larger_block` | 4-170 | 98 / 52 | after |
+| D9PXT1 | 22-38 | 98.47 | `within_larger_block` | 5-171 | 17 / 133 | after |
+| D3E0P6 | 39-58 | 98.47 | `within_larger_block` | 1-173 | 38 / 115 | after |
+
+D9PXT1 is why the longer flank decides: its helix sits 17 residues in, which a rule
+keyed on the near side would read as an N-terminal anchor, and the 133 ordered
+residues beyond it are what say otherwise. Known single-pass anchors read the other
+way as controls — ERBB2 `TRANSMEM` 653-675 (block 660-679), TREM2 175-195 (174-198)
+and glycophorin A 92-114 (90-117) all come out `own_ordered_block` with a linker on
+both sides.
+
+Three limits, all of which the `comment` states where they apply:
+
+- **`within_larger_block` is not a claim that the segment is mispredicted.** A
+  signal-anchored protein with one large ordered ectodomain reads the same way. It
+  says the model placed the segment inside a foldable block, and that confidence
+  there is no help — read the segment's own evidence.
+- **`own_ordered_block` is not a claim of an anchor on a polytopic protein.**
+  Confidence dips between helices, so a transporter's blocks split and some helices
+  land alone: four of A0A085G8L6's ten do. `segments_in_entry` is what says the row
+  belongs to a set and must be read with the others.
+- **The feature may be the rule's own assertion.** Six of the eleven rule-pilot
+  members draw their `TRANSMEM` rows from the HAMAP rule under review, so reading
+  the model there as a check on the rule is circular. The report prints the
+  feature's `evidence` tag, and this is a caveat to read it against — only the
+  segment's *placement* is independent, never its existence.
 
 ## Disulfide pairings
 
@@ -197,8 +267,10 @@ remaining decision on the project page.
   entry every feature of the canonical protein reads `out_of_range`.
 - Nothing here infers a fold, an active site or a transmembrane helix from
   coordinates. Those claims come from UniProt features or signature matches; this
-  module only says how confidently, or with what pairing geometry, the model
-  places them. Disulfides are the only coordinate-level check: an active site's
+  module only says how confidently, with what pairing geometry, or in which
+  confidence block the model places them — the block decomposition is not a
+  topology prediction and does not say which side of a membrane anything is on.
+  Disulfides are the only coordinate-level check: an active site's
   **geometry** — whether the catalytic residues are positioned to react, which is
   the check every pseudoenzyme case in the pilot needed — is still open.
 - Predicted complexes, PAE and AlphaMissense annotations are fetched by neither
