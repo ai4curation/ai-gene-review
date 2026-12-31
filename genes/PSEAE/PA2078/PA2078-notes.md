@@ -10,13 +10,10 @@ Reviewed together with PA2077 (see `genes/PSEAE/PA2077/PA2077-notes.md`).
 
 ### Literature
 
-- [PMID:24980978 "PA2078 encodes for the (7S,10S)-hydroperoxide diol synthase enzyme (7,10-DS)
-  which allows the conversion of 10-H(P)OME into 7,10-DiHOME."]
+- [source: PMID:24980978 "PA2078 encodes for the (7S,10S)-hydroperoxide diol synthase enzyme (7,10-DS) which allows the conversion of 10-H(P)OME into 7,10-DiHOME."]
 - PMID:26154497: PA2078 has two CXXCH heme motifs, but mutating either heme site or the
-  putative P450-like cysteine does not affect activity [PMID:26154497 "neither the proximal or
-  distal heme groups, nor the cysteine putatively related to P450 enzymes are involved in the
-  catalytic activity of PA2078"]. Periplasmic (signal peptide 1-23, PhoA fusion). Co-expression
-  with PA2077 relieves PA2077 toxicity [PMID:26154497 "with PA2078 abolishing toxicity"].
+  putative P450-like cysteine does not affect activity [source: PMID:26154497 "neither the proximal or distal heme groups, nor the cysteine putatively related to P450 enzymes are involved in the catalytic activity of PA2078"]. Periplasmic (signal peptide 1-23, PhoA fusion). Co-expression
+  with PA2077 relieves PA2077 toxicity [source: PMID:26154497 "with PA2078 abolishing toxicity"].
 - 10-H(P)OME and 7,10-DiHOME are isomers (both C18H34O4), so the 7,10-DS reaction is formally an
   intramolecular hydroxyl transfer (cf. GO:0052879, the fungal 8-hydroperoxide 8S-isomerase).
 

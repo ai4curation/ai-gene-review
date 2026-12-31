@@ -39,12 +39,7 @@ Both rows cite the same unsupporting reference, so the asymmetry needs its own
 evidence. It has it on one side only:
 
 - **Angiogenesis** → `KEEP_AS_NON_CORE`. The T-synthase knockout has a defined
-  developmental vascular phenotype: [PMID:14745002 "T-synthase-deficient brains
-  formed a chaotic microvascular network with distorted capillary lumens and
-  defective association of endothelial cells with pericytes and extracellular
-  matrix."] and [PMID:14745002 "Gene-targeted mice lacking T-synthase instead
-  expressed the nonsialylated Tn antigen in these cells and developed brain
-  hemorrhage that was uniformly fatal by embryonic day 14."] Real but downstream —
+  developmental vascular phenotype: [source: PMID:14745002 "T-synthase-deficient brains formed a chaotic microvascular network with distorted capillary lumens and defective association of endothelial cells with pericytes and extracellular matrix."] and [source: PMID:14745002 "Gene-targeted mice lacking T-synthase instead expressed the nonsialylated Tn antigen in these cells and developed brain hemorrhage that was uniformly fatal by embryonic day 14."] Real but downstream —
   the consequence of altered glycans on other proteins, not something this enzyme
   does during angiogenesis.
 - **Kidney development** → `MARK_AS_OVER_ANNOTATED`. No supporting phenotype at
@@ -61,17 +56,13 @@ a body of literature is not support, even when the literature exists.)
 The `protein binding` row (partner Q96EU7 = Cosmc) was MODIFYed to
 `GO:0051087 protein-folding chaperone binding` rather than removed — unusually
 for a generic `protein binding` row, the cited paper supports a specific
-client-side MF: [PMID:21496458 "Core 1 synthase specific molecular chaperone
-(Cosmc), a molecular chaperone specific for C1GalT, is essential for the
-expression of functional C1GalT in mammalian cells."] The reciprocal chaperone
+client-side MF: [source: PMID:21496458 "Core 1 synthase specific molecular chaperone (Cosmc), a molecular chaperone specific for C1GalT, is essential for the expression of functional C1GalT in mammalian cells."] The reciprocal chaperone
 activity sits on Cosmc.
 
 ### Compartment
 
 Three `GO:0016020 membrane` rows collapsed to `GO:0000139 Golgi membrane`.
-[PMID:11677243 "The core 1 beta3-Gal-T predicts a 363-amino acid type II
-transmembrane protein"] gives the topology; [PMID:37216524 "requires the action
-of a single Golgi enzyme T-synthase (encoded by C1GALT1)"] gives the organelle.
+[source: PMID:11677243 "The core 1 beta3-Gal-T predicts a 363-amino acid type II transmembrane protein"] gives the topology; [source: PMID:37216524 "requires the action of a single Golgi enzyme T-synthase (encoded by C1GALT1)"] gives the organelle.
 Note the contrast with its chaperone, which is ER-resident — the compartment
 split between the two is explicit in the same sentence pair.
 

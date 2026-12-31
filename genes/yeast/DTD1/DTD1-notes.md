@@ -15,18 +15,13 @@
 
 - DTD1 shares 34% identity with E. coli Dtd. Overexpression raises D-Tyr-tRNA(Tyr)
   deacylase activity in crude extracts about 100-fold; deletion lowers it by >90% and
-  makes growth more sensitive to D-Tyr [PMID:10766779 "Overexpression in the yeast of the
-  DTD1 gene from a multicopy plasmid increased D-Tyr-tRNA(Tyr) deacylase activity in crude
-  extracts by two orders of magnitude"; "Upon disruption of the chromosomal gene,
-  deacylase activity was decreased by more than 90%"].
+  makes growth more sensitive to D-Tyr [source: PMID:10766779 "Overexpression in the yeast of the DTD1 gene from a multicopy plasmid increased D-Tyr-tRNA(Tyr) deacylase activity in crude extracts by two orders of magnitude"] [source: PMID:10766779 "Upon disruption of the chromosomal gene, deacylase activity was decreased by more than 90%"].
 - Yeast TyrRS makes D-Tyr-tRNA(Tyr) in vitro, so the substrate forms in vivo
-  [PMID:10766779 "the capacity of purified S. cerevisiae tyrosyl-tRNA synthetase to produce
-  D-Tyr-tRNA(Tyr) could be shown"].
+  [source: PMID:10766779 "the capacity of purified S. cerevisiae tyrosyl-tRNA synthetase to produce D-Tyr-tRNA(Tyr) could be shown"].
 - In a screen of all 19 D-amino acids, only D-Tyr and D-Leu were more toxic to dtd1
   deletion cells. The authors infer that D-Leu-tRNA(Leu) is also a substrate, but
   this is a genetic inference. The abstract does not report a D-Leu-tRNA(Leu)
-  deacylation assay [PMID:10918062 "Toxic effects of d-tyrosine and d-leucine were
-  reinforced upon deprivation of the deacylase. This observation suggests that..."].
+  deacylation assay [source: PMID:10918062 "Toxic effects of d-tyrosine and d-leucine were reinforced upon deprivation of the deacylase. This observation suggests that..."].
 - Cytoplasmic GFP localisation in the genome-wide screen (PMID:14562095, HDA).
 
 So, experimentally established **in yeast**: D-Tyr-tRNA(Tyr) deacylase activity
@@ -52,8 +47,7 @@ against D-Tyr (plus D-Leu) toxicity. Inferred only: activity on D-Leu-tRNA(Leu)
   dipeptide comes from P. falciparum DTD [PMID:24302572].
 - Gly-tRNA(Ala) deacylation is conserved in vitro across E. coli, P. falciparum,
   Leishmania, Drosophila and zebrafish DTDs. Yeast DTD1 was not tested
-  [PMID:28362257 "DTD's activity on non-cognate Gly-tRNAAla is conserved across all
-  bacteria and eukaryotes"].
+  [source: PMID:28362257 "DTD's activity on non-cognate Gly-tRNAAla is conserved across all bacteria and eukaryotes"].
 
 ## Notes for transfer to human DTD1
 
@@ -65,8 +59,6 @@ the 150-aa yeast protein, so yeast cannot ground those functions.
 
 SGD says DTD1 "may affect nonsense suppression via alteration of the protein synthesis
 machinery". The source is an overexpression screen for genes that alter tRNA-mediated
-nonsense suppression in a Mod5-limited strain [PMID:10618371 "We identified SAL6 , TEF4 , and
-YDL219w, all of which likely affect nonsense suppression via alteration of the protein synthesis
-machinery."]. Overexpressed YDL219w did not change i6A tRNA levels. This is a one-off
+nonsense suppression in a Mod5-limited strain [source: PMID:10618371 "We identified SAL6 , TEF4 , and YDL219w, all of which likely affect nonsense suppression via alteration of the protein synthesis machinery."]. Overexpressed YDL219w did not change i6A tRNA levels. This is a one-off
 overexpression phenotype with no mechanism, so it is recorded as peripheral and is not
 annotated. It fits the deacylase role in keeping translation accurate but does not test it.

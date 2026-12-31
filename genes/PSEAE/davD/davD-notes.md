@@ -7,8 +7,7 @@
   PMID:17388807.
 - PA0265 was predicted and biochemically verified as the glutarate
   semialdehyde dehydrogenase of P. aeruginosa lysine degradation
-  [PMID:17388807, "PA0265 as a putative glutarate semialdehyde dehydrogenase
-  (EC 1.2.1.20)"], in a coupled assay with PA0266. UniProt records the NADP+
+  [source: PMID:17388807 "PA0265 as a putative glutarate semialdehyde dehydrogenase (EC 1.2.1.20)"], in a coupled assay with PA0266. UniProt records the NADP+
   reaction (RHEA:57832) with experimental evidence from this paper.
 - PANTHER places Q9I6M5 in PTHR43353:SF5 with the succinate-semialdehyde
   dehydrogenases and P. putida DavD (Q88RC0). The SSADH and GABA catabolism

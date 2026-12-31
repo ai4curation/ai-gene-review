@@ -14,8 +14,8 @@
   NadD P54455 provides a directly characterized structural exemplar; no
   ancestral PTN is asserted
   [source: file:PSEPK/nadD/nadD-uniprot.txt "PANTHER; PTHR39321; NICOTINATE-NUCLEOTIDE ADENYLYLTRANSFERASE-RELATED; 1."]
-  [PMID:11704676, "The nadD gene in Bacillus subtilis (yqeJ) was identified by sequence homology with other bacterial nadD genes and by biochemical characterization of the gene product."]
-  [PMID:11704676, "The NaMN AT crystal structure was determined for both the apo enzyme and product-bound form, to 2.1 and 3.2 A, respectively."].
+  [source: PMID:11704676 "The nadD gene in Bacillus subtilis (yqeJ) was identified by sequence homology with other bacterial nadD genes and by biochemical characterization of the gene product."]
+  [source: PMID:11704676 "The NaMN AT crystal structure was determined for both the apo enzyme and product-bound form, to 2.1 and 3.2 A, respectively."].
 - Curation: GO:0004515 and NAD+ biosynthesis are core. Generic catalytic,
   nucleotidyltransferase, adenylyltransferase, and nucleotide-biosynthesis terms
   were modified to the specific leaf activity or pathway term.
@@ -25,5 +25,4 @@
   38.8% identity and target motif mapping are not used as curated evidence
   because no alignment artifact was retained. These claims remain testable
   rather than curated target facts
-  [file:PSEPK/nadD/nadD-deep-research-openscientist.md,
-  "No enzymatic, structural, or knockout study exists for the P. putida KT2440 NadD specifically"].
+  [source: file:PSEPK/nadD/nadD-deep-research-openscientist.md "No enzymatic, structural, or knockout study exists for the P. putida KT2440 NadD specifically"].

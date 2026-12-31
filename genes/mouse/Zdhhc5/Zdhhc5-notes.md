@@ -7,8 +7,7 @@ and no PAINT node placement is asserted.
 ## Mouse-specific evidence
 
 - **Spermatogenesis (ACCEPT, IMP).** Zdhhc5-knockout males are completely infertile with defective spermiogenesis, and
-  the paper supplies a mechanism rather than a bare phenotype [PMID:41182177, "We also found that ZDHHC5 mediates IFT81
-  palmitoylation, regulates IFT81 in round spermatids, and links to sperm tail malformations."]. The same paper gives the
+  the paper supplies a mechanism rather than a bare phenotype [source: PMID:41182177 "We also found that ZDHHC5 mediates IFT81 palmitoylation, regulates IFT81 in round spermatids, and links to sperm tail malformations."]. The same paper gives the
   Golgi IDA, which is why the mouse Golgi rows are ACCEPTed while the human (propagated) Golgi rows are non-core.
 - **Fatty acid transport (non-core).** Adipose-specific Dhhc5 knockout mice have reduced fatty-acid uptake and cold
   intolerance [PMID:30605677]; ZDHHC5 acts upstream by palmitoylating CD36, so the transport process itself is not its
@@ -16,7 +15,7 @@ and no PAINT node placement is asserted.
 - **Flotillin-2 (PMID:22081607), delta-catenin (PMID:24562000), SSTR5 (PMID:21820437), GRIP1b (PMID:22325201)** supply
   the direct mouse/rodent acyltransferase evidence.
 - **Pyroptosis (ACCEPT).** Mouse BMDM knockdown of Zdhhc5 suppresses LPS/nigericin pyroptosis
-  [PMID:38530158, "Zdhhc5 siRNA, but not Zdhhc9 siRNA, significantly suppressed pyroptosis in mBMDMs"], and Zdhhc5-null
+  [source: PMID:38530158 "Zdhhc5 siRNA, but not Zdhhc9 siRNA, significantly suppressed pyroptosis in mBMDMs"], and Zdhhc5-null
   mice are defective in NLRP3 inflammasome activation [PMID:38092000].
 
 ## MGI orthology transfers (GO_REF:0000119)

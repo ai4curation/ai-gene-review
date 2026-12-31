@@ -8,12 +8,10 @@
 - The core review does not infer thiosulfate specificity from the gene symbol.
   That chemistry is left as a hypothesis because P. aeruginosa CysM, not
   Q88MC0, has been shown to produce S-sulfocysteine
-  [PMID:41541697, "OAS-dependent S-sulfocysteine synthase activity. Deletion of
-  either one of the"].
+  [source: PMID:41541697 "OAS-dependent S-sulfocysteine synthase activity. Deletion of either one of the"].
 - P. putida S-313 cell extracts directly show cysteine synthase activity but do
   not resolve the contribution of CysM versus CysK
-  [PMID:10482527, "substantial levels of O-acetylserine sulfhydrylase
-  (cysteine synthase) activity."].
+  [source: PMID:10482527 "substantial levels of O-acetylserine sulfhydrylase (cysteine synthase) activity."].
 
 ## 2026-11-03 completion pass (cysteine biosynthesis module promotion)
 

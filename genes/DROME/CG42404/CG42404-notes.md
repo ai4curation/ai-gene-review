@@ -58,8 +58,8 @@ Scope: re-examined all four GOA rows, the description and core functions without
 ### Evolutionary placement
 - PANTHER PTHR15256 (INTEGRAL MEMBRANE PROTEIN DGCR2/IDD), subfamily SF6, the same (only) subfamily as human DGCR2 P98153 and mouse Dgcr2 P98154 (interpro/panther/PTHR15256/PTHR15256-entries.csv; UniProt DR PANTHER line).
 - New analysis `CG42404-bioinformatics/compare_dgcr2_rereview.py` / `RESULTS-rereview.md`: fly residues 28-200 align to human DGCR2 270-455 at 34.7% identity, covering VWFC, TM, a basic juxtamembrane segment (RLRQRK vs RLRQRR) and a PPPYE (PPxY-type) motif. The fly protein lacks the LDL-A and C-type lectin domains of vertebrate DGCR2, and has a ~900-residue fly-specific disordered C-terminal extension.
-- PAINT node PTN000391897 propagates only GO:0016020 membrane (donor MGI:892866 mouse Dgcr2, experimental membrane from PMID:8630060 [PMID:8630060 "it encodes membrane-bound C-type lectin"]). The vertebrate process terms (human DGCR2 cognition IMP; mouse response to xenobiotic IDA) were not propagated by PAINT; treated as a deliberate decision.
-- Mouse Dgcr2 knockdown impairs radial migration of cortical projection neurons and DGCR2 associates with the Reelin complex [PMID:29305086 "we identified Dgcr2 as a novel member of the Reelin complex"]. These are not transferred to the fly protein.
+- PAINT node PTN000391897 propagates only GO:0016020 membrane (donor MGI:892866 mouse Dgcr2, experimental membrane from PMID:8630060 [source: PMID:8630060 "it encodes membrane-bound C-type lectin"]). The vertebrate process terms (human DGCR2 cognition IMP; mouse response to xenobiotic IDA) were not propagated by PAINT; treated as a deliberate decision.
+- Mouse Dgcr2 knockdown impairs radial migration of cortical projection neurons and DGCR2 associates with the Reelin complex [source: PMID:29305086 "we identified Dgcr2 as a novel member of the Reelin complex"]. These are not transferred to the fly protein.
 
 ### Literature
 - Falcon deep research found only inclusion of CG42404 in wing gain-of-function/RNAi screening tables (Cruz 2009, Molnar 2012) with no specific phenotype; no mechanistic study.

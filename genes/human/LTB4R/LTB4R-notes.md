@@ -41,12 +41,8 @@ Signalling is desensitized by GRK6 phosphorylation of Thr308 in the cytoplasmic 
   in COS-7 membranes binds LTB4 with Kd 0.154 nM; in CHO cells LTB4 raises intracellular
   calcium and InsP3 and inhibits adenylyl cyclase; CHO cells expressing the receptor
   chemotax to low LTB4 in a pertussis-toxin-sensitive manner.
-  [PMID:9177352 "Membrane fractions of Cos-7 cells transfected with an expression construct
-  containing the open reading frame of HL-5 showed specific LTB4 binding"],
-  [PMID:9177352 "LTB4 induced increases in intracellular calcium,
-  D-myo-inositol-1,4,5-triphosphate (InsP3) accumulation, and inhibition of adenylyl
-  cyclase"], [PMID:9177352 "CHO cells expressing exogenous BLTR showed marked chemotactic
-  responses towards low concentrations of LTB4 in a pertussis-toxin-sensitive manner"].
+  [source: PMID:9177352 "Membrane fractions of Cos-7 cells transfected with an expression construct containing the open reading frame of HL-5 showed specific LTB4 binding"],
+  [source: PMID:9177352 "LTB4 induced increases in intracellular calcium, D-myo-inositol-1,4,5-triphosphate (InsP3) accumulation, and inhibition of adenylyl cyclase"], [source: PMID:9177352 "CHO cells expressing exogenous BLTR showed marked chemotactic responses towards low concentrations of LTB4 in a pertussis-toxin-sensitive manner"].
   This is direct-assay-grade human evidence for LTB4 receptor activity, the leukotriene
   signaling pathway and adenylyl-cyclase-inhibiting signalling, yet PINC recorded only TAS
   rows from it and GOA carries no experimental code at all for this gene.
@@ -59,10 +55,8 @@ Signalling is desensitized by GRK6 phosphorylation of Thr308 in the cytoplasmic 
   the cell surface of 1321N1 cells by intact-cell ELISA gives no second-messenger response
   to nucleotides, and the authors point out that COS-7 cells carry endogenous P2Y2 that
   confounded the original assay and that [35S]dATPaS is not a general P2Y radioligand.
-  [PMID:9207227 "ATP, UTP, ADP, UDP, and dATP alphaS had no effect on phospholipase C or
-  adenylyl cyclase activities in cells expressing the p2y7 receptor."],
-  [PMID:9207227 "indicate that the p2y7 is not a member of the P2Y family of signaling
-  molecules"]. Directly refutes the two PMID:8702478-derived claims.
+  [source: PMID:9207227 "ATP, UTP, ADP, UDP, and dATP alphaS had no effect on phospholipase C or adenylyl cyclase activities in cells expressing the p2y7 receptor."],
+  [source: PMID:9207227 "indicate that the p2y7 is not a member of the P2Y family of signaling molecules"]. Directly refutes the two PMID:8702478-derived claims.
 - **PMID:34016973** (Michaelian et al. 2021, Nat Commun; full text). 2.9 A crystal structure
   of human BLT1 with the selective antagonist MK-D-046 (PDB 7K15). IP1 assays give LTB4
   EC50 0.64 nM at wild-type hBLT1; mutation of pocket residues (H94(3.29), R156(4.64),
@@ -86,9 +80,7 @@ Signalling is desensitized by GRK6 phosphorylation of Thr308 in the cytoplasmic 
   chemotaxis up an LTB4 gradient, and a CRISPR-resistant BLT1-EGFP transgene rescues it;
   loss of BLT1 (or its blockade with LY223982) also impairs chemotaxis to the primary
   chemoattractants fNLFNYK and C5a by allowing FPR1 and C5aR1 to internalize.
-  [PMID:30158177 "BLT1 -/- dPLBs (both sgRNAs) failed to chemotax in response to a LTB 4
-  gradient"], [PMID:30158177 "expression of a CRISPR-resistant BLT1-EGFP in BLT1 -/- PLB
-  cells (sgRNA1 clone) rescued the chemotaxis defect in response to an LTB 4 gradient"].
+  [source: PMID:30158177 "BLT1 -/- dPLBs (both sgRNAs) failed to chemotax in response to a LTB 4 gradient"], [source: PMID:30158177 "expression of a CRISPR-resistant BLT1-EGFP in BLT1 -/- PLB cells (sgRNA1 clone) rescued the chemotaxis defect in response to an LTB 4 gradient"].
   Human loss-of-function plus rescue: the basis for the NEW neutrophil chemotaxis row.
 - **PMID:22542839** (Afonso et al. 2012, Dev Cell; full text). Primary human neutrophils:
   the BLT1 antagonist LY223982 and the FLAP inhibitor MK886 both reduce fMLP-induced

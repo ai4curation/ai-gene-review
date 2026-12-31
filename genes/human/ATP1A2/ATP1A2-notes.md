@@ -83,7 +83,7 @@ The independently reviewed follow-up passed focused validation (`just validate h
 ## 2026-11-04 ORGANELLES ER batch 1 (endoplasmic reticulum rows)
 
 - Row: GO:0005783 IEA (GO_REF:0000107, Ensembl projection from mouse Q6PIE5), qualifier is_active_in. No ER sub-compartment rows.
-- Traced the source via QuickGO: mouse Q6PIE5 GO:0005783 is_active_in IDA PMID:21731499 (MGI). Fetched the paper (full text). Myc-tagged alpha2 overexpressed in HeLa: [PMID:21731499 "Wild type α2 Na,K ATPase showed a typical plasmamembrane and slightly endoplasmic reticulum staining"]; the FHM2 R887 mutant colocalizes with calnexin and [PMID:21731499 "the mutant R887 protein is ineffectively exported from the endoplasmic reticulum-Golgi system"].
+- Traced the source via QuickGO: mouse Q6PIE5 GO:0005783 is_active_in IDA PMID:21731499 (MGI). Fetched the paper (full text). Myc-tagged alpha2 overexpressed in HeLa: [source: PMID:21731499 "Wild type α2 Na,K ATPase showed a typical plasmamembrane and slightly endoplasmic reticulum staining"]; the FHM2 R887 mutant colocalizes with calnexin and [source: PMID:21731499 "the mutant R887 protein is ineffectively exported from the endoplasmic reticulum-Golgi system"].
 - No pumping activity in the ER is shown, so the is_active_in qualifier is unsupported (qualifier left unchanged per policy).
 - Outcome: KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED (transit pool plus QC retention of an overexpressed mutant). No sub-compartment row. Added PMID:21731499 to references and publications/.
 

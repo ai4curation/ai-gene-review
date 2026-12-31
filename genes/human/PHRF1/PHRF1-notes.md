@@ -16,12 +16,9 @@ GOA had only 5 rows: 3 IPI protein binding to CSNK2B (screens), 1 HDA membrane (
 
 ### Evidence summary (human unless stated)
 - E3 ligase, established in cells by RING-mutant loss of function.
-  - TopBP1 K73 mono-ubiquitination; C108A inactive [PMID:40052822 "Only WT PHRF1 restored TopBP1
-    ubiquitination, whereas neither the C108A nor S925A mutant was able to do so"].
-  - TGIF K130 ubiquitination [PMID:23911286 "we identify PHRF1 as a ubiquitin ligase that enforces TGIF decay
-    by driving its ubiquitination at lysine 130"]. This paper is abstract-only in the cache.
-  - PARP1 polyubiquitination [PMID:25855964 "indicating that the RING domain of PHRF1 is responsible for the
-    ubiquitination of PARP1 in vivo"].
+  - TopBP1 K73 mono-ubiquitination; C108A inactive [source: PMID:40052822 "Only WT PHRF1 restored TopBP1 ubiquitination, whereas neither the C108A nor S925A mutant was able to do so"].
+  - TGIF K130 ubiquitination [source: PMID:23911286 "we identify PHRF1 as a ubiquitin ligase that enforces TGIF decay by driving its ubiquitination at lysine 130"]. This paper is abstract-only in the cache.
+  - PARP1 polyubiquitination [source: PMID:25855964 "indicating that the RING domain of PHRF1 is responsible for the ubiquitination of PARP1 in vivo"].
   - p53 (knockdown only) [PMID:41215711]. Weak; not annotated.
   - No reconstituted assay with purified components has been seen; UniProt calls the RING "degenerate".
 - PHD reader of the unmodified H3 N-terminus. FP KD ~3 uM, nucleosome BLI KD ~1 uM. P221L abolishes binding

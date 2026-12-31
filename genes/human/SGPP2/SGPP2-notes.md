@@ -13,26 +13,26 @@ shown to dephosphorylate sphingoid-base 1-phosphates.
 - Identity / activity: "we have identified a second human S1P phosphohydrolase,
   SPP2, based on sequence homology to human SPP1. SPP2 exhibited high
   phosphohydrolase activity against S1P and dihydrosphingosine 1-phosphate."
-  [PMID:12411432 "SPP2 exhibited high phosphohydrolase activity against S1P and dihydrosphingosine 1-phosphate"]
+  [source: PMID:12411432 "SPP2 exhibited high phosphohydrolase activity against S1P and dihydrosphingosine 1-phosphate"]
 - Substrate specificity (sphingoid-base specific, not a general lipid
   phosphatase): "The dihydrosphingosine-1-phosphate phosphohydrolase activity was
   efficiently inhibited by excess S1P but not by lysophosphatidic acid,
   phosphatidic acid, or glycerol 3-phosphate, indicating that SPP2 is highly
   specific to sphingoid base 1-phosphates."
-  [PMID:12411432 "indicating that SPP2 is highly specific to sphingoid base 1-phosphates"]
+  [source: PMID:12411432 "indicating that SPP2 is highly specific to sphingoid base 1-phosphates"]
 - UniProt FUNCTION: "Has specific phosphohydrolase activity towards sphingoid base
   1-phosphates. Has high phosphohydrolase activity against
   dihydrosphingosine-1-phosphate and sphingosine-1-phosphate (S1P) in vitro."
-  [file:human/SGPP2/SGPP2-uniprot.txt "Has specific phosphohydrolase activity towards sphingoid base"]
+  [source: file:human/SGPP2/SGPP2-uniprot.txt "Has specific phosphohydrolase activity towards sphingoid base"]
 - Reactions (UniProt CATALYTIC ACTIVITY): sphinganine 1-phosphate + H2O ->
   sphinganine + phosphate (RHEA:27514); sphing-4-enine 1-phosphate + H2O ->
   sphing-4-enine + phosphate (S1P, RHEA:27518); (4R)-hydroxysphinganine
   1-phosphate + H2O -> (4R)-hydroxysphinganine + phosphate (phyto-S1P,
   RHEA:33067). EC 3.1.3.-.
-  [file:human/SGPP2/SGPP2-uniprot.txt "EC=3.1.3.- {ECO:0000269|PubMed:12411432, ECO:0000269|PubMed:27059959}"]
+  [source: file:human/SGPP2/SGPP2-uniprot.txt "EC=3.1.3.- {ECO:0000269|PubMed:12411432, ECO:0000269|PubMed:27059959}"]
 - FADS3 study confirms S1P/dihydro-S1P and also 4,14-sphingadiene-1-phosphate
   dephosphorylation by SPP1/SPP2 in vitro (source of one EXP annotation).
-  [PMID:31916624 "SPD is metabolized to ceramides and SPD 1-phosphate with almost the same efficiency as sphingosine"]
+  [source: PMID:31916624 "SPD is metabolized to ceramides and SPD 1-phosphate with almost the same efficiency as sphingosine"]
 
 Core MF term: **GO:0042392 sphingosine-1-phosphate phosphatase activity**
 (verified current label via OLS). Also enables **GO:0070780
@@ -45,14 +45,14 @@ Multipass ER membrane protein. UniProt: "Endoplasmic reticulum membrane ...
 Multi-pass membrane protein." Nine predicted TM helices; three PAP2 phosphatase
 sequence motifs (regions 136-144, 163-166, 206-217) with catalytic residues
 His166 (proton donor) and His213 (nucleophile).
-[file:human/SGPP2/SGPP2-uniprot.txt "Endoplasmic reticulum membrane"]
-[PMID:12411432 "SPP2 is localized to the endoplasmic reticulum"]
+[source: file:human/SGPP2/SGPP2-uniprot.txt "Endoplasmic reticulum membrane"]
+[source: PMID:12411432 "SPP2 is localized to the endoplasmic reticulum"]
 
 Reactome models the reaction on the ER membrane facing the cytosol: "SGPP1 and 2
 ... enzymes associated with the endoplasmic reticulum membrane catalyze the
 hydrolysis of cytosolic sphingosine 1-phosphate (S1P), dihydro-S1P, and
 phyto-S1P."
-[Reactome:R-HSA-428664 "catalyze the hydrolysis of cytosolic sphingosine"]
+[source: Reactome:R-HSA-428664 "catalyze the hydrolysis of cytosolic sphingosine"]
 
 Location terms: GO:0005789 endoplasmic reticulum membrane (core), GO:0005783
 endoplasmic reticulum (parent, IDA).
@@ -66,15 +66,15 @@ feeding sphingosine into the ceramide salvage/recycling pathway.
 - UniProt: "Sphingosine-1-phosphate phosphatase activity is needed for efficient
   recycling of sphingosine into the sphingolipid synthesis pathway ... May play a
   role in attenuating intracellular sphingosine 1-phosphate (S1P) signaling."
-  [file:human/SGPP2/SGPP2-uniprot.txt "is needed for efficient recycling of sphingosine into the sphingolipid"]
+  [source: file:human/SGPP2/SGPP2-uniprot.txt "is needed for efficient recycling of sphingosine into the sphingolipid"]
 - Mouse Sgpp2 knockout: "SPPase activity is needed for efficient recycling of
   sphingosine into the sphingolipid synthesis pathway ... reveal a juncture in the
   sphingolipid recycling pathway that could impact the development of diabetes."
   Sgpp2-/- mice have normal skin (unlike Sgpp1-/-), defective adaptive beta-cell
   proliferation, and basal beta-cell ER stress.
-  [PMID:27059959 "reveal a juncture in the sphingolipid recycling pathway that could impact the development of diabetes"]
-  [PMID:27059959 "they exhibited defective adaptive β-cell proliferation"]
-  [PMID:27059959 "β-cells from Sgpp2 −/− mice exhibited markers indicating an elevated basal ER stress response"]
+  [source: PMID:27059959 "reveal a juncture in the sphingolipid recycling pathway that could impact the development of diabetes"]
+  [source: PMID:27059959 "they exhibited defective adaptive β-cell proliferation"]
+  [source: PMID:27059959 "β-cells from Sgpp2 −/− mice exhibited markers indicating an elevated basal ER stress response"]
 
 BP terms: GO:0006670 sphingosine metabolic process (IDA, core-adjacent),
 GO:0030149 sphingolipid catabolic process (S1P -> sphingosine is the committed
@@ -97,14 +97,14 @@ PMID_17113265.md); title verified via PubMed.
 - UniProt INDUCTION: "Strongly induced by TNF, also induced by bacterial
   lipopolycaccharides (LPS) in neutrophils, endothelial cells, and other cell
   types. Not induced by growth-related factors."
-  [file:human/SGPP2/SGPP2-uniprot.txt "Strongly induced by TNF"]
+  [source: file:human/SGPP2/SGPP2-uniprot.txt "Strongly induced by TNF"]
 
 ## Tissue expression
 
 UniProt: "Expressed strongly in kidney and heart, followed by brain, colon, small
 intestine and lung." Mouse Sgpp2 mRNA is high in pancreatic islets.
-[file:human/SGPP2/SGPP2-uniprot.txt "Expressed strongly in kidney and heart"]
-[PMID:27059959 "WT mice expressed Sgpp2 mRNA at high levels in pancreatic islets"]
+[source: file:human/SGPP2/SGPP2-uniprot.txt "Expressed strongly in kidney and heart"]
+[source: PMID:27059959 "WT mice expressed Sgpp2 mRNA at high levels in pancreatic islets"]
 
 ## Annotation-review summary
 

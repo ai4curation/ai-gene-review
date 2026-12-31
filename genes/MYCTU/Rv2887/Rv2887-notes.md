@@ -24,32 +24,20 @@ Cached publications:
 Key experimental facts in *M. tuberculosis* H37Rv itself:
 
 - Rv2887 represses *Rv0560c* (htm). Loss-of-function alleles give the largest
-  transcript increase in the mutant RNA-seq: [PMID:27432954 "The gene with the
-  largest increase in expression—∼400-fold—was rv0560c , annotated as a putative,
-  nonessential benzoquinone methyltransferase."]. The authors state the model
-  explicitly: [PMID:27432954 "Based on these data, we predicted a model in which
-  Rv2887 acts as a repressor of rv0560c"].
+  transcript increase in the mutant RNA-seq: [source: PMID:27432954 "The gene with the largest increase in expression—∼400-fold—was rv0560c , annotated as a putative, nonessential benzoquinone methyltransferase."]. The authors state the model
+  explicitly: [source: PMID:27432954 "Based on these data, we predicted a model in which Rv2887 acts as a repressor of rv0560c"].
 - Direct, specific operator binding, with a negative control:
-  [PMID:27432954 "Rv2887 did not bind to a 36-bp region corresponding to the
-  promoter region of an IdeR-regulated gene, mbtB (mbtB-prom)"], and
-  [PMID:27432954 "Introduction of the R81Q mutation into Rv2887 abolished its
-  ability to bind 560c-prom DNA"].
+  [source: PMID:27432954 "Rv2887 did not bind to a 36-bp region corresponding to the promoter region of an IdeR-regulated gene, mbtB (mbtB-prom)"], and
+  [source: PMID:27432954 "Introduction of the R81Q mutation into Rv2887 abolished its ability to bind 560c-prom DNA"].
 - The operator is a 27-bp site defined by DNase I footprinting:
-  [PMID:28743871 "identified a specific 27 bp DNA sequence,
-  CGTCAGCTGAACGGCGGTCGTCGATCG, which is protected by Rv2887 protein"].
+  [source: PMID:28743871 "identified a specific 27 bp DNA sequence, CGTCAGCTGAACGGCGGTCGTCGATCG, which is protected by Rv2887 protein"].
 - Ligands bind two per dimer at the dimer interface:
-  [PMID:28743871 "Two molecules of SA/PAS bind Rv2887 in two deep symmetry-related
-  pockets at the dimerization interface, where each ligand interacts with residues
-  from both protomers."], and ligand binding releases DNA:
-  [PMID:28743871 "addition of SA or PAS to the Rv2887-DNA complex resulted in loss
-  of the retarded band, indicating separation of the protein and DNA components"].
-- Architecture: [PMID:28743871 "Each subunit is composed of two functional domains:
-  helices α1, α5, and α6 form the dimerization domain, and helices α3 and α4 form a
-  helix-turn-helix (HTH) DNA-binding domain."]. Structures: PDB 5HSM, 5HSO, 5X7Z,
+  [source: PMID:28743871 "Two molecules of SA/PAS bind Rv2887 in two deep symmetry-related pockets at the dimerization interface, where each ligand interacts with residues from both protomers."], and ligand binding releases DNA:
+  [source: PMID:28743871 "addition of SA or PAS to the Rv2887-DNA complex resulted in loss of the retarded band, indicating separation of the protein and DNA components"].
+- Architecture: [source: PMID:28743871 "Each subunit is composed of two functional domains: helices α1, α5, and α6 form the dimerization domain, and helices α3 and α4 form a helix-turn-helix (HTH) DNA-binding domain."]. Structures: PDB 5HSM, 5HSO, 5X7Z,
   5X80.
 - Wider regulon, from the abstract of the earlier study:
-  [PMID:26303802 "We found that genes involved in benzoquinone and menaquinone
-  biosynthesis were repressed by functional Rv2887."]. Only the *Rv0560c* operator
+  [source: PMID:26303802 "We found that genes involved in benzoquinone and menaquinone biosynthesis were repressed by functional Rv2887."]. Only the *Rv0560c* operator
   has been mapped, so the rest of the regulon may be indirect — recorded as a
   suggested question rather than asserted.
 

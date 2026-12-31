@@ -8,17 +8,17 @@ LPXC2-5 notes files point here.
 ## The cluster
 
 - Five LpxC genes sit in tandem in a 68-kb region of chromosome 1
-  [PMID:21709257 "There are five AtLpxC orthologs located in a 68-kb region on chromosome one"],
+  [source: PMID:21709257 "There are five AtLpxC orthologs located in a 68-kb region on chromosome one"],
   probably from duplication
-  [PMID:21709257 "They have very similar nucleotide sequences, suggesting possible gene duplications from a common ancestor."].
+  [source: PMID:21709257 "They have very similar nucleotide sequences, suggesting possible gene duplications from a common ancestor."].
 - Locus-to-name mapping (Li et al. 2011 Table 1, read from PMC3136250; the table is not
   in the cached markdown): AtLpxC1 = AT1G24793 (variants AtLpxC1.1, 326 aa; AtLpxC1.2,
   266 aa), AtLpxC2 = AT1G24880, AtLpxC3 = AT1G25054, AtLpxC4 = AT1G25145, AtLpxC5 =
   AT1G25210. UniProt uses the same numbering (LPXC1 F4IAT8 ... LPXC5 F4IAW1).
 - EST/cDNA support exists for the family
-  [PMID:21709257 "Expressed sequence tag (EST) and deduced cDNA databases indicate these AtLpxC genes generate at least eight different but related mRNA transcripts"].
+  [source: PMID:21709257 "Expressed sequence tag (EST) and deduced cDNA databases indicate these AtLpxC genes generate at least eight different but related mRNA transcripts"].
   Two variants lack the catalytic C-terminus
-  [PMID:21709257 "These residues are truncated in two of the eight AtLpxC proteins, specifically in AtLpxC1.2 and AtLpxC5.2 ( Table 1 ), suggesting that these two proteins are not catalytically active."].
+  [source: PMID:21709257 "These residues are truncated in two of the eight AtLpxC proteins, specifically in AtLpxC1.2 and AtLpxC5.2 ( Table 1 ), suggesting that these two proteins are not catalytically active."].
 - Bioinformatics (file:ARATH/LPXC1/LPXC1-bioinformatics/RESULTS.md): the five canonical
   UniProt sequences (326 aa) are 100% identical; each is 36.2% identical to E. coli LpxC
   and retains the Zn(2+) ligands (H109, H281, D285 = E. coli H79, H238, D242), D289 (D246)
@@ -32,21 +32,21 @@ LPXC2-5 notes files point here.
 ## Which locus was studied (Li et al. 2011, PMID:21709257, full text)
 
 - Gene function was tested only collectively, by RNAi against all five genes
-  [PMID:21709257 "To suppress transcription of the five closely linked AtLpxC genes ( Fig. 2 and Table 1 ), independent AtLpxC-RNAi transgenic lines were generated"],
+  [source: PMID:21709257 "To suppress transcription of the five closely linked AtLpxC genes ( Fig. 2 and Table 1 ), independent AtLpxC-RNAi transgenic lines were generated"],
   monitored with primers from shared sequence
-  [PMID:21709257 "RT-PCR using primers designed from regions of sequence identity"].
+  [source: PMID:21709257 "RT-PCR using primers designed from regions of sequence identity"].
 - Lipid X (2,3-diacylglucosamine 1-phosphate, the product two steps downstream of LpxC)
   fell to 37%
-  [PMID:21709257 "The lipid X level decreased in AtLpxC-RNAi transgenic plants to approximately 37% of the amount present in the Col-0 wild type"],
+  [source: PMID:21709257 "The lipid X level decreased in AtLpxC-RNAi transgenic plants to approximately 37% of the amount present in the Col-0 wild type"],
   and RNAi suppressed lipid X accumulation in atlpxb-1
-  [PMID:21709257 "accumulation of lipid X in the atlpxb-1 mutant was greatly attenuated by suppressing the transcription of the AtLpxC genes, consistent with the proposal that LpxC functions before LpxB"].
+  [source: PMID:21709257 "accumulation of lipid X in the atlpxb-1 mutant was greatly attenuated by suppressing the transcription of the AtLpxC genes, consistent with the proposal that LpxC functions before LpxB"].
 - The authors explicitly do not know which copy is functional
-  [PMID:21709257 "However, it remains unclear which of the closely related AtLpxC enzymes is functional in vivo"].
+  [source: PMID:21709257 "However, it remains unclear which of the closely related AtLpxC enzymes is functional in vivo"].
 - The only locus-specific construct is the GFP fusion of AtLpxC1.1 (AT1G24793), which is
   mitochondrial
-  [PMID:21709257 "The GFP fluorescence from the full-length GFP fusions of AtLpxA and AtLpxC1.1 localized in mitochondria"];
+  [source: PMID:21709257 "The GFP fluorescence from the full-length GFP fusions of AtLpxA and AtLpxC1.1 localized in mitochondria"];
   not chloroplastic
-  [PMID:21709257 "In mesophyll cells, GFP signals were shown as 1 μm dots, but were not colocalized with chloroplasts (data not shown)."].
+  [source: PMID:21709257 "In mesophyll cells, GFP signals were shown as 1 μm dots, but were not colocalized with chloroplasts (data not shown)."].
   Because the AtLpxC1.1 protein is identical to the canonical products of the other four
   loci, the localisation result applies to the protein each locus encodes; the 35S
   promoter construct says nothing about native expression of a given locus.
@@ -54,11 +54,11 @@ LPXC2-5 notes files point here.
   has been reported (contrast AtLpxA, PMID:22545860). The MF is inferred from orthology
   with full active-site conservation plus the in planta lipid X decrease.
 - RNAi plants have no visible phenotype
-  [PMID:21709257 "Null mutants of AtLpxA , AtLpxD2 , AtLpxB , AtLpxK , and AtKdtA , as well as AtLpxC-RNAi knock-down plants, show no obvious phenotypic differences compared to wild type under laboratory conditions"].
+  [source: PMID:21709257 "Null mutants of AtLpxA , AtLpxD2 , AtLpxB , AtLpxK , and AtKdtA , as well as AtLpxC-RNAi knock-down plants, show no obvious phenotypic differences compared to wild type under laboratory conditions"].
 - Pathway conclusion
-  [PMID:21709257 "our work demonstrates that plants synthesize lipid A precursors using the same enzymatic pathway present in E. coli"];
+  [source: PMID:21709257 "our work demonstrates that plants synthesize lipid A precursors using the same enzymatic pathway present in E. coli"];
   end product unknown
-  [PMID:21709257 "The end products of the plant lipid A pathway remain unknown."].
+  [source: PMID:21709257 "The end products of the plant lipid A pathway remain unknown."].
 
 ## Other evidence
 

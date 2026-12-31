@@ -25,13 +25,13 @@ Evolutionary grounding (`SNAP23__A0A8C4M333-bioinformatics/RESULTS.md`):
   deliberate.
 
 Literature (all on human or mouse proteins; nothing on donkey SNAP23):
-- [PMID:8663154 "binds tightly to multiple syntaxins and synaptobrevins/VAMPs in vitro"]; "Unlike SNAP-25, SNAP-23 was expressed in all tissues examined."
-- [PMID:12556468 "SNAP-23N can assemble spontaneously with the coiled-coil domains from SNAP-23C, syntaxin-4, and VAMP-3 to form a heterotetrameric complex."]
-- [PMID:30811271 "a plasma membrane—localized Qbc-SNARE"], cooperating with STX11 in TLR4 delivery in macrophages.
-- [PMID:24910990 "We show that syntaxin 11 binds to SNAP23 in NK cells"]
-- [PMID:12859899 "whereas SNAP-23 did not support a standing pool of primed vesicles"]
-- [PMID:17728451 "SNAP-23 supported asynchronous release only"]
-- [PMID:20118925 "SNAP-23 was enriched in dendritic spines and colocalized with constituents of the postsynaptic density, whereas SNAP-25 was restricted to axons"]
+- [source: PMID:8663154 "binds tightly to multiple syntaxins and synaptobrevins/VAMPs in vitro"]; "Unlike SNAP-25, SNAP-23 was expressed in all tissues examined."
+- [source: PMID:12556468 "SNAP-23N can assemble spontaneously with the coiled-coil domains from SNAP-23C, syntaxin-4, and VAMP-3 to form a heterotetrameric complex."]
+- [source: PMID:30811271 "a plasma membrane—localized Qbc-SNARE"], cooperating with STX11 in TLR4 delivery in macrophages.
+- [source: PMID:24910990 "We show that syntaxin 11 binds to SNAP23 in NK cells"]
+- [source: PMID:12859899 "whereas SNAP-23 did not support a standing pool of primed vesicles"]
+- [source: PMID:17728451 "SNAP-23 supported asynchronous release only"]
+- [source: PMID:20118925 "SNAP-23 was enriched in dendritic spines and colocalized with constituents of the postsynaptic density, whereas SNAP-25 was restricted to axons"]
 
 Decisions:
 - ACCEPT: helical-bundle zippering fusogenic activity, plasma membrane, exocytosis, vesicle fusion

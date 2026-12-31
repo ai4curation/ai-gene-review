@@ -21,7 +21,7 @@ PedH encodes a lanthanide-dependent pyrroloquinoline quinone (PQQ)-dependent alc
    - Responds to ecologically relevant concentrations (1-10 nM La³⁺)
 
 ### Substrate Specificity
-[PMID:28655819 "Functional Role of Lanthanides in Enzymatic Activity and Transcriptional Regulation of Pyrroloquinoline Quinone-Dependent Alcohol Dehydrogenases in Pseudomonas putida KT2440", "PedH exhibits enzyme activity on a range of substrates including linear and aromatic primary and secondary alcohols, as well as aldehydes"]
+"Functional Role of Lanthanides in Enzymatic Activity and Transcriptional Regulation of Pyrroloquinoline Quinone-Dependent Alcohol Dehydrogenases in Pseudomonas putida KT2440" (PMID:28655819) [source: PMID:28655819 "exhibits enzyme activity on a range of substrates similar to that of its Ca2+-dependent counterpart PedE (PP_2674), including linear and aromatic primary and secondary alcohols, as well as aldehydes"]
 
 **Primary Alcohols**:
 - Ethanol → Acetaldehyde (KM = 177 μM, Vmax = 10.6 μmol/min/mg)
@@ -52,12 +52,12 @@ acceptor. The expected PQQ-dependent mechanism is:
 3. Reoxidation of PQQ for next catalytic cycle
 
 ## Subcellular Localization
-- **Primary Location**: Periplasm [PMID:28655819 "Functional Role of Lanthanides", "periplasmic oxidation system"]
+- **Primary Location**: Periplasm [source: PMID:28655819 "Functional Role of Lanthanides"] [source: PMID:28655819 "periplasmic oxidation system"]
 - **Signal Peptide**: Present (residues 1-27)
 - **Mature Protein**: Residues 28-595
 
 ## Regulation and Expression
-[PMID:28655819 "Functional Role of Lanthanides", "The underlying regulatory network is responsive to as little as 1 to 10 nM lanthanum, a concentration assumed to be of ecological relevance"]
+[source: PMID:28655819 "Functional Role of Lanthanides"] [source: PMID:28655819 "The underlying regulatory network is responsive to as little as 1 to 10 nM lanthanum, a concentration assumed to be of ecological relevance"]
 
 ### Transcriptional Control
 - **Induction**: Presence of lanthanides
@@ -72,7 +72,7 @@ acceptor. The expected PQQ-dependent mechanism is:
 - **Response Range**: 5 nM to 10 μM La³⁺ depending on medium
 
 ## Physiological Role
-[PMID:28655819 "Functional Role of Lanthanides", "These enzymes are crucial for efficient bacterial growth with a variety of volatile alcohols"]
+[source: PMID:28655819 "Functional Role of Lanthanides"] [source: file:PSEPK/pedH/pedH-uniprot.txt "These enzymes are crucial for efficient bacterial growth with a variety of volatile alcohols"] (PMID:28655819)
 
 1. **VOC Metabolism**: Enables growth on volatile organic compounds as sole carbon/energy source
 2. **Environmental Adaptation**: Responds to lanthanide availability in soil environments
@@ -144,7 +144,7 @@ Withdrew the inherited GO:0010468 NEW proposal to UNDECIDED: PMID:28655819 measu
 
 - The retired, previously proposed GO:0010468 regulation of gene expression row moved from UNDECIDED
   to MARK_AS_OVER_ANNOTATED. PedH-dependent pedH promoter feedback is necessity evidence; no
-  experiment shows PedH itself doing regulatory work [PMID:30158283 "in which a functional PedH protein is an essential component, most likely by acting as a lanthanide sensor"].
+  experiment shows PedH itself doing regulatory work [source: PMID:30158283 "in which a functional PedH protein is an essential component, most likely by acting as a lanthanide sensor"].
 - Cited the falcon deep-research file for the active-site Asp/Ln3+ coordination point on the
   metal ion binding row.
 - 2026-11-02 (addendum): the falcon deep-research citation added above was dropped in PR review. The

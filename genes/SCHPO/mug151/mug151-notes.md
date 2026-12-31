@@ -43,8 +43,7 @@ non-mutually-exclusive functional threads in the family:
 2. **Splicing cofactor for RBM17/SPF45 on short introns.** SAP30BP interacts with RBM17/SPF45
    and is essential for splicing of a subset of human short introns with truncated
    polypyrimidine tracts; a UHM in RBM17 binds a UHM-ligand motif in SAP30BP, recruiting
-   RBM17 to phosphorylated SF3B1 [PMID:38065098, "a U2AF-homology motif (UHM) in RBM17 binds
-   directly to a newly identified UHM-ligand motif in SAP30BP"]. This is a recently
+   RBM17 to phosphorylated SF3B1 [source: PMID:38065098 "a U2AF-homology motif (UHM) in RBM17 binds directly to a newly identified UHM-ligand motif in SAP30BP"]. This is a recently
    characterized human function of the family, but the accessible abstract does not
    establish that the interaction is conserved in fungi.
 
@@ -142,10 +141,10 @@ PubMed searches for mug151 or SPAC3H1.03 with pombe returned no indexed article.
 
 HTRP and HCNGP are synonyms of human SAP30BP (Q9UHR5). SAP30 is its interaction partner. The reviewed human record names the protein “Transcriptional regulator protein HCNGP” and lists HTRP in the GN synonyms. [UniProtKB Q9UHR5](https://www.uniprot.org/uniprotkb/Q9UHR5/entry)
 
-InterPro cites the earlier human HTRP interaction study for its co-repressor hypothesis. [IPR012479](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR012479/) [PMID:15496587 "The results of a yeast two-hybrid experiment indicated that HTRP is indeed involved in the interaction with the SAP (mSin3-associate polypeptide) complex via SAP30."]
+InterPro cites the earlier human HTRP interaction study for its co-repressor hypothesis. [IPR012479](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR012479/) [source: PMID:15496587 "The results of a yeast two-hybrid experiment indicated that HTRP is indeed involved in the interaction with the SAP (mSin3-associate polypeptide) complex via SAP30."]
 
-The subsequent human study identifies KMB-17 cells for induction of HTRP. The abstract also reports promoter inhibition and leaves the cell line for that assay unspecified. [PMID:21221920 "The protein HTRP (human transcription regulator protein) is encoded by the differential gene htrp and induced by Herpes simplex virus type 1 (HSV-1) infection in KMB-17 cells."] [PMID:21221920 "The results indicate that HTRP could inhibit the transcription of a viral promoter, whose interaction with SAP30 synergistically affects transcriptional inhibition of the viral genes, and is related to HDAC enzyme activity."]
+The subsequent human study identifies KMB-17 cells for induction of HTRP. The abstract also reports promoter inhibition and leaves the cell line for that assay unspecified. [source: PMID:21221920 "The protein HTRP (human transcription regulator protein) is encoded by the differential gene htrp and induced by Herpes simplex virus type 1 (HSV-1) infection in KMB-17 cells."] [source: PMID:21221920 "The results indicate that HTRP could inhibit the transcription of a viral promoter, whose interaction with SAP30 synergistically affects transcriptional inhibition of the viral genes, and is related to HDAC enzyme activity."]
 
-The fission yeast deletion screen identified seven previously unrecognized meiotic genes. Its abstract gives no strain-specific result for SPAC3H1.03. The outstanding evidence request asks for the deletion genotype and phenotype. [PMID:16303567 "In the fission yeast Schizosaccharomyces pombe, we have deleted 175 meiotically upregulated genes and found seven genes not previously reported to be critical for meiotic events."]
+The fission yeast deletion screen identified seven previously unrecognized meiotic genes. Its abstract gives no strain-specific result for SPAC3H1.03. The outstanding evidence request asks for the deletion genotype and phenotype. [source: PMID:16303567 "In the fission yeast Schizosaccharomyces pombe, we have deleted 175 meiotically upregulated genes and found seven genes not previously reported to be critical for meiotic events."]
 
 Table S1 lists mutants selected for two phenotypes. Mug151 is absent under both its symbol and SPAC3H1.03. A wild-type score for those endpoints and an untested strain would both explain that absence. A documented mug151 meiotic defect would make the BP ND stale. The strain-level result is still needed. [PMID:16303567, supplement p. 2; quoted from the paper, not in our copy: Table S1. Summary of Mutants Showing Nuclear Missegregation and/or Sporulation-Defective Phenotypes]

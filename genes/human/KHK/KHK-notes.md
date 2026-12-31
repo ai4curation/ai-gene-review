@@ -24,23 +24,15 @@ dietary fructose catabolism (fructolysis)**: fructose + ATP -> fructose-1-phosph
   the physiologically dominant hepatic isoform.
 - **KHK-A** (P50053-2, "peripheral"): widely distributed, low expression, poorer fructose
   affinity, more thermostable; no defined physiological function.
-- [PMID:12941785 abstract, "Alternative splicing of the ketohexokinase (fructokinase) gene
-  generates a 'central' predominantly hepatic isoform (ketohexokinase-C) and a more widely
-  distributed ketohexokinase-A. Only the abundant hepatic isoform is known to possess
-  activity ... Here we show that both ketohexokinase isoforms are indeed active.
-  Ketohexokinase-A has much poorer substrate affinity than ketohexokinase-C for fructose but
-  is considerably more thermostable."]
-- [PMID:19237742 full text, "Fructose catabolism is initiated by its phosphorylation to
-  fructose 1-phosphate, which is performed by ketohexokinase (KHK)."]
+- [source: PMID:12941785 "Alternative splicing of the ketohexokinase (fructokinase) gene generates a 'central' predominantly hepatic isoform (ketohexokinase-C) and a more widely distributed ketohexokinase-A. Only the abundant hepatic isoform is known to possess activity ... Here we show that both ketohexokinase isoforms are indeed active. Ketohexokinase-A has much poorer substrate affinity than ketohexokinase-C for fructose but is considerably more thermostable."] (abstract)
+- [source: PMID:19237742 "Fructose catabolism is initiated by its phosphorylation to fructose 1-phosphate, which is performed by ketohexokinase (KHK)."] (full text)
 
 ## Structure / mechanism
 
 - pfkB family of carbohydrate kinases (ribokinase-like fold). InterPro IPR034093 (KHK),
   IPR011611 (PfkB_dom), IPR029056 (Ribokinase-like). Pfam PF00294. [source: file:human/KHK/KHK-uniprot.txt "Belongs to the carbohydrate kinase PfkB family."] (DR / CC SIMILARITY)
 - Functions as a **homodimer**; dimer interface formed by extended four-stranded beta-sheets.
-  [PMID:19237742 full text, "Gel filtration and nondenaturing polyacrylamide gel electrophoresis
-  ... have demonstrated that KHK is a dimer in solution."; "The KHK-A ternary-complex structure
-  reveals the presence of one active site per subunit"]
+  [source: PMID:19237742 "Gel filtration and nondenaturing polyacrylamide gel electrophoresis ... have demonstrated that KHK is a dimer in solution."] (full text) [source: PMID:19237742 "The KHK-A ternary-complex structure reveals the presence of one active site per subunit"]
 - Ternary complex (KHK-A + fructose + AMP-PNP): fructose almost completely buried, all five
   hydroxyls H-bond to Asp15/Gly41/Asn42/Asn45/Asp258; AMP-PNP at opposite end of cleft; gamma-
   phosphate tightly bound to GAGD motif (255-258). [PMID:19237742 full text]
@@ -59,10 +51,7 @@ dietary fructose catabolism (fructolysis)**: fructose + ATP -> fructose-1-phosph
   it. [~/repos/dismech/kb/disorders/Hereditary_Fructose_Intolerance.yaml]
 - Note: fructose entering via KHK bypasses the phosphofructokinase (PFK-1) regulatory step of
   glycolysis, so KHK-driven fructolysis is essentially unregulated — relevant to fructose-driven
-  metabolic disease (lipogenesis, hyperuricemia). [PMID:19237742 full text background:
-  "the greatly increased fructose load in Western diets ... has been implicated in the development
-  of adverse metabolic states, namely glucose intolerance, hyperlipidaemia, obesity, insulin
-  resistance, diabetes and gout"]
+  metabolic disease (lipogenesis, hyperuricemia). [source: PMID:19237742 "the greatly increased fructose load in Western diets ... has been implicated in the development of adverse metabolic states, namely glucose intolerance, hyperlipidaemia, obesity, insulin resistance, diabetes and gout"] (full text background)
 
 ## Localization
 

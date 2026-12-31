@@ -4,7 +4,7 @@
   GeneID 541885); GOA has 18 rows, all IBA/IEA, no experimental rows for maize.
 - Gene = tassel-less1 (tls1) [PMID:25035406; PMID:24685595]. Core function: boric acid
   (borate) channel at the plasma membrane mediating B uptake; also water-permeable in
-  oocytes [PMID:25035406 "the TLS1 protein facilitates the movement of B and water into Xenopus laevis oocytes"].
+  oocytes [source: PMID:25035406 "the TLS1 protein facilitates the movement of B and water into Xenopus laevis oocytes"].
 - Ensembl Compara rows from AtNIP5;1 (AT4G10380) for histone H3T11 kinase activity,
   nucleus, response to glucose and (via inference) chromatin remodeling come from TAIR
   annotations to PMID:39367257, a paper about nuclear pyruvate kinases PK6/PK7/PK8.

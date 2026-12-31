@@ -2,7 +2,7 @@
 
 X-linked RhoGAP at Xq28, formerly `C1` / `RGC1` / `p115` / `KIAA0131`. 946 aa, with
 F-BAR (19–317), Rho-GAP (507–695) and SH3 (746–805) domains
-[file:human/ARHGAP4/ARHGAP4-uniprot.txt "FT   DOMAIN          507..695"]. Immediately
+[source: file:human/ARHGAP4/ARHGAP4-uniprot.txt "DOMAIN 507..695"]. Immediately
 adjacent to *AVPR2*, which is why almost all human genetic information about it comes
 from contiguous-gene deletions.
 
@@ -31,8 +31,7 @@ and worth stating rather than second-guessing.
 
 The only direct activity measurement is rat: "In vitro, recombinant ARHGAP4 stimulated
 the GTPase activity of three members of Rho GTPases, Rac1, Cdc42 and RhoA"
-[PMID:12414125 "In vitro, recombinant ARHGAP4 stimulated the GTPase
-activity of three members of Rho GTPases, Rac1, Cdc42 and RhoA."].
+[source: PMID:12414125 "In vitro, recombinant ARHGAP4 stimulated the GTPase activity of three members of Rho GTPases, Rac1, Cdc42 and RhoA."].
 Reactome commits further, filing ARHGAP4 under `R-HSA-9013144 RAC1 GAPs stimulate RAC1
 GTPase activity`.
 
@@ -85,13 +84,13 @@ script demonstrates both from GOA rather than asserting it:
   ARHGAP36 by IBA, ARAP2 by IEA+IBA, FAM13B by TAS, all without the arginine.
 
 Amin et al. add the mechanistic reason not to over-read the residue:
-[PMID:27481945 "We have found that the RHOGAP domain itself is nonselective and in some cases rather inefficient under cell-free conditions."]
+[source: PMID:27481945 "We have found that the RHOGAP domain itself is nonselective and in some cases rather inefficient under cell-free conditions."]
 and
-[PMID:27481945 "Thus, we propose that other domains of RHOGAPs confer substrate specificity and fine-tune their catalytic efficiency in cells."].
+[source: PMID:27481945 "Thus, we propose that other domains of RHOGAPs confer substrate specificity and fine-tune their catalytic efficiency in cells."].
 ARHGAP4 (listed as "p115", `P98171`, entry 42) appears in that paper's Table 1 of 66
 RHOGAPs, inside the 57 that "have a common catalytic domain capable of terminating RHO
 protein signaling", but it is **not among the 14 whose kinetics were measured**
-[PMID:27481945 "The activity of 14 representatives of the RHOGAP family toward 12 RHO family proteins was determined in real time."].
+[source: PMID:27481945 "The activity of 14 representatives of the RHOGAP family toward 12 RHO family proteins was determined in real time."].
 Verified by grepping the PMC full text, where the exact token `ARHGAP4` occurs once, in
 that table. A web-search summary claiming Amin measured an "ARHGAP4-R543K mutant by
 FRET" is **not in the paper** and was not used.
@@ -114,31 +113,23 @@ in-vitro assay, and nothing here licenses either "therefore active in human" or
   1999: a boy hemizygous for a 21.5 kb deletion removing AVPR2 and most of *C1*/*ARHGAP4*
   was followed for 16 years with targeted immunologic and hematologic testing — the
   tissue where the gene is enriched — and nothing beyond the AVPR2 phenotype was found
-  [PMID:10425039 "On the basis of our observations, the
-rhoGAP C1 protein is not essential for normal development in the human."],
+  [source: PMID:10425039 "On the basis of our observations, the rhoGAP C1 protein is not essential for normal development in the human."],
   leading to
-  [PMID:10425039 "Therefore, we postulate that the loss of rhoGAP C1
-function is most likely compensated by other members of the GAP family."].
+  [source: PMID:10425039 "Therefore, we postulate that the loss of rhoGAP C1 function is most likely compensated by other members of the GAP family."].
   The one SCID case with a 34.4 kb deletion is explicitly **not** attributed to ARHGAP4:
-  [PMID:16781893 "Other patients with NDI,
-but without immunodeficiency, have had deletions that remove all ARHGAP4 except
-exon 1"],
+  [source: PMID:16781893 "Other patients with NDI, but without immunodeficiency, have had deletions that remove all ARHGAP4 except exon 1"],
   and the authors attribute the SCID to loss of a conserved intergenic regulatory
   element between *ARHGAP4* and *ARD1A*.
 
 **The compensation hypothesis has been tested once, and half-refuted.** Fujimoto 2008
 profiled PBMC from patients lacking about half of *ARHGAP4* and found
-[PMID:18489790 "Gene expression profiling of PBMC lacking ARHGAP4 revealed that
-expression of RhoGAP family genes was not influenced greatly by the lack of
-ARHGAP4."],
+[source: PMID:18489790 "Gene expression profiling of PBMC lacking ARHGAP4 revealed that expression of RhoGAP family genes was not influenced greatly by the lack of ARHGAP4."],
 concluding that loss "is not compensated for by other family members". That refutes the
 *transcriptional* version of Schöneberg's hypothesis and leaves protein-level redundancy
 open — which is the version a combinatorial knockout would test, and which nobody has
 done. Both papers are cited in the review's knowledge gap rather than only the one that
 fits. Huang 2012 states the residual position plainly:
-[PMID:22965914 "The clinical features of loss of ARHGAP4 function remain unclear despite several
-reports of different patterns of deletions inactivating different functional
-regions of the protein."].
+[source: PMID:22965914 "The clinical features of loss of ARHGAP4 function remain unclear despite several reports of different patterns of deletions inactivating different functional regions of the protein."].
 
 Two single-family variant reports exist — `T491M` in an intellectual-disability family
 [PMID:26707211] and variants in X-linked early-onset temporal lobe epilepsy
@@ -179,9 +170,7 @@ Three things follow.
 
 `GO:0005515 protein binding` IPI with NCKAP1L (Hem-1, `P55160`) — UniProt's only `SUBUNIT`
 statement for this gene, from the neutrophil leading-edge complex proteomics
-[PMID:16417406 "A subset of these leading edge complexes are biochemically separable
-from the WAVE2 complex and contain a diverse set of potential polarity-regulating
-proteins."].
+[source: PMID:16417406 "A subset of these leading edge complexes are biochemically separable from the WAVE2 complex and contain a diverse set of potential polarity-regulating proteins."].
 
 My first pass marked it `KEEP_AS_NON_CORE`, reasoning that the interaction is real and the
 partner informative even if the term is not. That is not a branch the repo policy offers.

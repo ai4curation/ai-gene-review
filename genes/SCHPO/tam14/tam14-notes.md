@@ -65,14 +65,11 @@ throughout as `[SOURCE "verbatim supporting text"]`.
 
 - tam14 is one of 14 "transcripts altered in meiosis" genes (tam1–tam14) newly annotated by
   Bitton et al. 2011 (Genetics; PMID:21270388), a proteogenomic/comparative reappraisal.
-  - [PMID:21270388 "We refer to the novel protein-coding genes with no apparent induction
-    in meiosis as new1–new25 , and the 14 genes with t ranscripts a ltered in m eiosis as
-    tam1–tam14"]
-  - [PMID:21270388 "Fourteen transcripts were differentially expressed during meiosis."]
+  - [source: PMID:21270388 "We refer to the novel protein-coding genes with no apparent induction in meiosis as new1–new25 , and the 14 genes with t ranscripts a ltered in m eiosis as tam1–tam14"]
+  - [source: PMID:21270388 "Fourteen transcripts were differentially expressed during meiosis."]
 - CRITICAL: tam14 was NOT among the seven genes selected for deletion phenotyping. The
   functionally assessed set was tam2, new1, new5, tam7, new8, tam11, new21
-  [PMID:21270388 "three criteria were used to select seven genes ( tam2 , new1 , new5 ,
-  tam7 , new8 , tam11 , and new21 ) for functional assessment"]. So NO tam14 deletion
+  [source: PMID:21270388 "three criteria were used to select seven genes ( tam2 , new1 , new5 , tam7 , new8 , tam11 , and new21 ) for functional assessment"]. So NO tam14 deletion
   phenotype was reported, and no meiotic function was demonstrated — only differential
   meiotic transcript abundance. Meiotic expression change alone does NOT establish a
   meiotic biological process (correlation, not function).

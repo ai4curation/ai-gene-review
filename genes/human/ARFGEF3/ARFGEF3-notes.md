@@ -16,19 +16,19 @@ Sec7-domain ARF-GEFs act through one invariant glutamate, the "glutamic finger",
 which inserts into the ARF nucleotide pocket to destabilise bound GDP. Chen *et
 al.* showed BIG3 lacks it:
 
-> [PMID:24997568 "they showed that BIG3 lacked the conserved motif and critically, the essential glutamate residue"]
+> [source: PMID:24997568 "they showed that BIG3 lacked the conserved motif and critically, the essential glutamate residue"]
 
-> [PMID:24997568 "This region is conserved among the BIG3 orthologues, all of which lack the functional motif."]
+> [source: PMID:24997568 "This region is conserved among the BIG3 orthologues, all of which lack the functional motif."]
 
 and the divergence is not marginal:
 
-> [PMID:24997568 "BIG3 showed only 21% identities to BIG1 and BIG2, with ~30% identity in DUF1981 and no significant similarity (i.e., a BLAST e-value of > 10) found in the Sec7 domain."]
+> [source: PMID:24997568 "BIG3 showed only 21% identities to BIG1 and BIG2, with ~30% identity in DUF1981 and no significant similarity (i.e., a BLAST e-value of > 10) found in the Sec7 domain."]
 
 The group that named the protein says the same thing in their own papers:
 
-> [PMID:24711543 "It is worth noting that the single known functional domain in BIG3 by sequence analysis, the Sec7 domain, has a non-functional catalytic motif"]
+> [source: PMID:24711543 "It is worth noting that the single known functional domain in BIG3 by sequence analysis, the Sec7 domain, has a non-functional catalytic motif"]
 
-> [PMID:27696409 "we recently identified BIG3 as a novel ARF GEF protein with a non-functional catalytic motif in the SEC7 domain"]
+> [source: PMID:27696409 "we recently identified BIG3 as a novel ARF GEF protein with a non-functional catalytic motif in the SEC7 domain"]
 
 ### Verified independently — `ARFGEF3-bioinformatics/`
 
@@ -66,7 +66,7 @@ accession really resolves to and applies the correction explicitly.
 
 Chen *et al.* write that their prediction is
 
-> [PMID:24997568 "consistent with a previous demonstration by the GST-GAT pull-down assay"]
+> [source: PMID:24997568 "consistent with a previous demonstration by the GST-GAT pull-down assay"]
 
 and the `<xref rid>` in the PMC XML resolves that citation to **PMID:24711543**
 (Li *et al.* 2014). I could not locate a GST-GAT pull-down in the accessible text
@@ -85,11 +85,11 @@ Two well-supported activities, neither of them catalytic, and **neither in GOA**
 
 The founding human paper:
 
-> [PMID:19496786 "BIG3 trapped PHB2/REA in the cytoplasm and inhibited its nuclear translocation, and caused enhancement of ERα transcriptional activity"]
+> [source: PMID:19496786 "BIG3 trapped PHB2/REA in the cytoplasm and inhibited its nuclear translocation, and caused enhancement of ERα transcriptional activity"]
 
 The mechanism is occlusion of PHB2's import receptors, not a generic tether:
 
-> [PMID:26052702 "These data indicated that BIG3 may block the KPNAs (KPNA1, KPNA5, and KPNA6) binding region(s) of PHB2, thereby leading to inhibition of KPNAs-mediated PHB2 nuclear translocation in the presence of E2 in breast cancer cells."]
+> [source: PMID:26052702 "These data indicated that BIG3 may block the KPNAs (KPNA1, KPNA5, and KPNA6) binding region(s) of PHB2, thereby leading to inhibition of KPNAs-mediated PHB2 nuclear translocation in the presence of E2 in breast cancer cells."]
 
 This is `GO:0140311 protein sequestering activity` almost verbatim — GO defines it
 as "Binding to a protein to prevent it from interacting with other partners or to
@@ -120,16 +120,16 @@ Q165/D169/Q173, within the experimentally-delimited PHB2-binding region 86–434
 (PMID:24997568; the peptide built from it is ERAP, PMID:24051437). Note that
 `BIG3` acting *on* ERα directly was tested and failed:
 
-> [PMID:19496786 "we investigated the possibility of a direct interaction between BIG3 and ERα, but failed to indicate their interaction (data not shown)"]
+> [source: PMID:19496786 "we investigated the possibility of a direct interaction between BIG3 and ERα, but failed to indicate their interaction (data not shown)"]
 
 so ERα-pathway terms would be a `ROLE_CONFLATION`: BIG3's substrate is PHB2, and ERα
 activity is two steps downstream.
 
 ### 2. Scaffolding PKA and PP1Cα (AKAP function)
 
-> [PMID:28555617 "We detected an endogenous interaction between BIG3 and PP1Cα in the ERα-positive breast cancer cell lines MCF-7 and KPL-3C, which highly express both proteins"]
+> [source: PMID:28555617 "We detected an endogenous interaction between BIG3 and PP1Cα in the ERα-positive breast cancer cell lines MCF-7 and KPL-3C, which highly express both proteins"]
 
-> [PMID:28555617 "This showed that the introduction of WT-BIG3 inhibited endogenous PP1Cα activity in a dose-dependent manner, while ΔPP1Cα-BIG3 did not"]
+> [source: PMID:28555617 "This showed that the introduction of WT-BIG3 inhibited endogenous PP1Cα activity in a dose-dependent manner, while ΔPP1Cα-BIG3 did not"]
 
 Binding is via a canonical PP1C docking motif (RVxF, `1,228-KAVSF-1,232`) and the
 `ΔPP1Cα` deletion abolishes it. E2-driven PKA phosphorylation of BIG3-S305/S1208
@@ -147,21 +147,21 @@ sequences too (PMID:28555617 intro). So what BIG3 inherited from the family is t
 The strongest functional data are from mouse and must be encoded as ISS/ISO, not
 IMP/IDA (the experiments were not done in human).
 
-> [PMID:24711543 "BIG3 is predominantly localized to insulin- and clathrin-positive trans-Golgi network (TGN) compartments."]
+> [source: PMID:24711543 "BIG3 is predominantly localized to insulin- and clathrin-positive trans-Golgi network (TGN) compartments."]
 
-> [PMID:24711543 "Furthermore, BIG3 predominantly localized to insulin granules of islet β-cells, as revealed by immuno-EM"]
+> [source: PMID:24711543 "Furthermore, BIG3 predominantly localized to insulin granules of islet β-cells, as revealed by immuno-EM"]
 
-> [PMID:24711543 "these results demonstrate that BIG3 negatively modulates insulin granule biogenesis and insulin secretion and participates in the regulation of systemic glucose homeostasis"]
+> [source: PMID:24711543 "these results demonstrate that BIG3 negatively modulates insulin granule biogenesis and insulin secretion and participates in the regulation of systemic glucose homeostasis"]
 
 Same sign in alpha cells:
 
-> [PMID:25737957 "BIG3 is highly expressed in pancreatic alpha-cells in addition to beta-cells, but is absent in delta-cells."]
+> [source: PMID:25737957 "BIG3 is highly expressed in pancreatic alpha-cells in addition to beta-cells, but is absent in delta-cells."]
 
-> [PMID:25737957 "Depletion of BIG3 in alpha-cells leads to elevated glucagon production and secretion."]
+> [source: PMID:25737957 "Depletion of BIG3 in alpha-cells leads to elevated glucagon production and secretion."]
 
 The authors' own model is explicitly that the *dead* Sec7 domain is the point:
 
-> [PMID:24711543 "one of our hypotheses is that BIG3 acts as a competitive non-functional Arf-GEF, thereby negatively modulating granule production"]
+> [source: PMID:24711543 "one of our hypotheses is that BIG3 acts as a competitive non-functional Arf-GEF, thereby negatively modulating granule production"]
 
 That is a hypothesis, not a result, and I have not annotated it. But it does mean
 the right reading of ARFGEF3 is not "a GEF that GO over-called" — it is "a
@@ -183,9 +183,9 @@ mismatch (see the review's `GO:0030133` and `GO:0030658` rows).
 | lysosome | mouse hippocampal neurons | PMID:27696409 |
 | mitochondrion | human osteosarcoma lines | PMID:34363714 |
 
-> [PMID:27696409 "In hippocampal neurons, BIG3 is mainly localized in lysosomes, and its depletion selectively impairs inhibitory synaptic transmission."]
+> [source: PMID:27696409 "In hippocampal neurons, BIG3 is mainly localized in lysosomes, and its depletion selectively impairs inhibitory synaptic transmission."]
 
-> [PMID:34363714 "BIG3-PHB2 complexes were localized mainly in mitochondria in OS cells, unlike in estrogen-dependent breast cancer cells."]
+> [source: PMID:34363714 "BIG3-PHB2 complexes were localized mainly in mitochondria in OS cells, unlike in estrogen-dependent breast cancer cells."]
 
 The osteosarcoma paper explicitly contrasts its own result with the breast-cancer
 localisation, so this is not a contradiction being papered over — it is a

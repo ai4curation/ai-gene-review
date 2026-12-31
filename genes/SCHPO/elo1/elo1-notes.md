@@ -12,8 +12,8 @@ Fetch: `just fetch-gene SCHPO elo1` fetched the correct accession (ELOH2_SCHPO, 
 ## Evidence
 - [UniProt:Q7LKX0] "May be involved in the synthesis of very long chain fatty acids" (ECO:0000250 from P25358); EC 2.3.1.199; ELO family.
 - Location: ER membrane and nucleus membrane (PMID:30975915, EXP per UniProt and GOA). The paper's abstract focuses on Elo2:
-  [PMID:30975915 "We found that the very-long-chain fatty acid elongase Elo2 is located in the nuclear membrane"].
-- [PMID:30975915 "t20:0/24:0 phytoceramide (a conjugate of C20:0 phytosphingosine and C24:0 fatty acid) is a major ceramide species in S. pombe"].
+  [source: PMID:30975915 "We found that the very-long-chain fatty acid elongase Elo2 is located in the nuclear membrane"].
+- [source: PMID:30975915 "t20:0/24:0 phytoceramide (a conjugate of C20:0 phytosphingosine and C24:0 fatty acid) is a major ceramide species in S. pombe"].
 - ORFeome HDA: nucleus and cytosol (PMID:16823372) - cytosol implausible for a multipass membrane protein.
 - No direct elo1 enzymology or chain-length data cached.
 

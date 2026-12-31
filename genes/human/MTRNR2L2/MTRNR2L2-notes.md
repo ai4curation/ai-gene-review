@@ -10,18 +10,15 @@ Journal for the review of MTRNR2L2 (nuclear humanin-like locus). Written 2026-10
   a real unknown rather than a trivial tail.
 - The best-documented *locus* of the seven, though not functionally. In rheumatoid fibroblast-like
   synoviocytes MTRNR2L2 is a direct TET3 target
-  [PMID:38221658 "Finally, TET3 exerts its proinflammatory effect by promoting 5hmC production in the
-  promoter of its target MTRNR2L2 in RA-FLSs."], with ChIP-qPCR and hMeDIP at its promoter. This is
+  [source: PMID:38221658 "Finally, TET3 exerts its proinflammatory effect by promoting 5hmC production in the promoter of its target MTRNR2L2 in RA-FLSs."], with ChIP-qPCR and hMeDIP at its promoter. This is
   good evidence that the locus behaves as a regulated expressed gene; it says nothing about peptide
   function, and the antibody-based readouts are not shown to discriminate it from humanin.
 - Also transcriptionally stress-responsive in human myocardium
-  [PMID:26769839 "including upregulation of two different humanins - MTRNR2L2 and MTRNR2L8"]. The
+  [source: PMID:26769839 "including upregulation of two different humanins - MTRNR2L2 and MTRNR2L8"]. The
   paper's "cell survival" network assignment is pathway-tool inference built on the very
   humanin-derived GO annotations under review, so it cannot corroborate them (circular).
 - MTRNR2L2 held the lowest (still non-significant) p-value in the CAD lookup
-  [PMID:31753007 "Lookup from meta-analysis datasets gave single nucleotide polymorphisms in all 13
-  humanin-like nuclear isoform genes with the lowest P value for rs6151662 from the MTRNR2L2 gene
-  including the 50 kb flanking region in both directions"].
+  [source: PMID:31753007 "Lookup from meta-analysis datasets gave single nucleotide polymorphisms in all 13 humanin-like nuclear isoform genes with the lowest P value for rs6151662 from the MTRNR2L2 gene including the 50 kb flanking region in both directions"].
 - Actions: 6 rows, all MARK_AS_OVER_ANNOTATED. `core_functions: []`.
 
 ## The family, and why these seven reviews look alike
@@ -32,19 +29,14 @@ experimental evidence: cytoprotection, BAX/BID/BIM binding, FPRL1/FPR2 engagemen
 CNTFR-alpha/WSX-1/gp130 receptor complex. Bodzioch et al. 2009 (PMID:19477263, verified -
 Genomics 94:247-256) found thirteen MT-RNR2-like sequences in the nuclear genome whose
 reading frames would encode humanin-like peptides HN1-HN13
-[PMID:19477263 "We provide bioinformatic and expression data suggesting the existence of 13
-MT-RNR2-like nuclear loci predicted to maintain the open reading frames of 15 distinct
-full-length HN-like peptides."], and showed that at least ten are transcribed and respond to
-staurosporine and beta-carotene [PMID:19477263 "At least ten of these nuclear genes are
-expressed in human tissues, and respond to staurosporine (STS) and beta-carotene."].
+[source: PMID:19477263 "We provide bioinformatic and expression data suggesting the existence of 13 MT-RNR2-like nuclear loci predicted to maintain the open reading frames of 15 distinct full-length HN-like peptides."], and showed that at least ten are transcribed and respond to
+staurosporine and beta-carotene [source: PMID:19477263 "At least ten of these nuclear genes are expressed in human tissues, and respond to staurosporine (STS) and beta-carotene."].
 
 That paper is the single primary source behind every UniProt MTRNR2L entry, and its own
 title calls the functionality *potential*. UniProt agrees, and says so in a CAUTION line on
 each entry: the active peptide is the product of the mitochondrial gene, and whether any of
 the nuclear loci makes a physiologically active peptide is open. A 2022 review restates the
-position [PMID:35372353 "It is predicted that these various isoforms might contribute to
-differential neuroprotective effects and receptor binding, but their individual roles remain
-to be investigated."].
+position [source: PMID:35372353 "It is predicted that these various isoforms might contribute to differential neuroprotective effects and receptor binding, but their individual roles remain to be investigated."].
 
 ### What the GOA rows actually assert
 
@@ -74,20 +66,16 @@ Tracing them:
 So the answer to the central question is: with one exception, every row on MTRNR2L1-7 traces to
 humanin, by sequence similarity or by phylogenetic descent, and none to an observation made on
 the locus itself. The exception is MTRNR2L5, where synthetic HN5 peptide was assayed
-[PMID:19477263 "Cytoprotection against the STS-induced apoptosis conferred by the polymorphic HN5
-variant, in which threonine in position 13 is replaced with isoleucine, is reduced compared to the
-wild type HN5 peptide."].
+[source: PMID:19477263 "Cytoprotection against the STS-induced apoptosis conferred by the polymorphic HN5 variant, in which threonine in position 13 is replaced with isoleucine, is reduced compared to the wild type HN5 peptide."].
 
 ### Residues: where similarity stops being an argument
 
 Humanin has an unusually complete mutagenesis map (UniProt Q8IVG9). Positions where a single
 substitution *abolishes* neuroprotective activity: Pro3, Ser7, Cys8, Leu9, Leu12, Thr13, Ser14,
 Pro19. Secretion needs Leu9-Leu11 and Pro19-Val20
-[PMID:35372353 "HN was found to be an extracellularly secreted factor whereby two amino acid
-structures, Leu9-Leu11, and Pro19-Va120, appear to be essential for the secretion of HN peptide"].
+[source: PMID:35372353 "HN was found to be an extracellularly secreted factor whereby two amino acid structures, Leu9-Leu11, and Pro19-Va120, appear to be essential for the secretion of HN peptide"].
 Bodzioch et al. reached the same two positions from the alignment
-[PMID:19477263 "Proline vs serine in position 19 may determine whether the peptide is secreted or
-not, while threonine in position 13 may be important for cell surface receptor binding."].
+[source: PMID:19477263 "Proline vs serine in position 19 may determine whether the peptide is secreted or not, while threonine in position 13 may be important for cell surface receptor binding."].
 
 Alignment of the seven against humanin (MAPRGFSCLLLLTSEIDLPVKRRA):
 
@@ -124,17 +112,14 @@ per locus.
 
 A lookup across all thirteen loci in CARDIoGRAMplusC4D found no significant association with
 coronary artery disease and no significant expression QTL
-[PMID:31753007 "None of the found associations were statistically significant after correction for
-multiple testing."]. That does not show the loci are inert, but it is the only genetics-scale
+[source: PMID:31753007 "None of the found associations were statistically significant after correction for multiple testing."]. That does not show the loci are inert, but it is the only genetics-scale
 evidence covering them.
 
 ### Methodological caution that applies to every clinical report on this family
 
 Serum "humanin-like 3" and "humanin-like 10" ELISAs exist and are used
-[PMID:41777515 "Humanin-like 3 levels were measured by ELISA in sera of 30 RRMS patients"], and
+[source: PMID:41777515 "Humanin-like 3 levels were measured by ELISA in sera of 30 RRMS patients"], and
 antibody-based detection of MTRNR2L2 has been reported
-[PMID:38221658 "The expression of MIR22, TET3, and MTRNR2L2 in the synovium of patients with RA and
-arthritic mice were determined by fluorescence in situ hybridization, quantitative polymerase chain
-reaction (qPCR), immunohistochemistry, and Western blot."]. These peptides are 24-28 residues long
+[source: PMID:38221658 "The expression of MIR22, TET3, and MTRNR2L2 in the synovium of patients with RA and arthritic mice were determined by fluorescence in situ hybridization, quantitative polymerase chain reaction (qPCR), immunohistochemistry, and Western blot."]. These peptides are 24-28 residues long
 and match humanin at 16-22 of 24 positions. Locus-specific immunodetection has not been demonstrated,
 so none of these measurements is used here as evidence that a *particular* locus makes a peptide.

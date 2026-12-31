@@ -12,28 +12,19 @@ peptidase C14A family (EC 3.4.22.64) and the effector of the **non-canonical inf
 
 Unlike caspase-1, which a sensor complex recruits, caspase-11 is its own receptor. Its N-terminal CARD
 binds the lipid A moiety of LPS that has reached the cytosol, with no upstream sensor and independently
-of TLR4 [PMID:25119034 "Human caspase-4 and the mouse homologue caspase-11 (hereafter referred to as
-caspase-4/11) and also human caspase-5, directly bound to LPS and lipid A with high specificity and
-affinity."; "LPS binding was mediated by the CARD domain of the caspase."]. Binding drives the zymogen
+of TLR4 [source: PMID:25119034 "Human caspase-4 and the mouse homologue caspase-11 (hereafter referred to as caspase-4/11) and also human caspase-5, directly bound to LPS and lipid A with high specificity and affinity."] [source: PMID:25119034 "LPS binding was mediated by the CARD domain of the caspase."]. Binding drives the zymogen
 into large homo-oligomers — what GO calls the non-canonical inflammasome — and discriminates agonist
 from non-agonist acylation: penta- and hexa-acylated lipid A activate, tetra-acylated lipid A does not
-[PMID:24031018 "caspase-11 responds to penta- and hexa-acylated lipid A, whereas tetra-acylated lipid A
-is not detected"]. The partly active enzyme then cuts itself at Asp285; the resulting p10 form carries a
+[source: PMID:24031018 "caspase-11 responds to penta- and hexa-acylated lipid A, whereas tetra-acylated lipid A is not detected"]. The partly active enzyme then cuts itself at Asp285; the resulting p10 form carries a
 beta sheet that builds a hydrophobic exosite for the gasdermin-D C-terminal domain, so gasdermin-D is cut
-after Asp276 largely independently of the consensus tetrapeptide [PMID:32109412 "The p10-form
-autoprocessed caspase-4/11 binds the GSDMD-C domain with a high affinity."]. Knock-in mice confirm both
-steps are required [PMID:30135078 "These data clearly show that caspase-11 processing at Asp285 is
-functionally required for LPS-mediated GSDMD cleavage and pyroptosis."].
+after Asp276 largely independently of the consensus tetrapeptide [source: PMID:32109412 "The p10-form autoprocessed caspase-4/11 binds the GSDMD-C domain with a high affinity."]. Knock-in mice confirm both
+steps are required [source: PMID:30135078 "These data clearly show that caspase-11 processing at Asp285 is functionally required for LPS-mediated GSDMD cleavage and pyroptosis."].
 
 Mouse caspase-11 does **not** itself process pro-IL-1 beta and, unlike human caspase-4, does not cleave
-pro-IL-18 [file:mouse/Casp4/Casp4-uniprot.txt "In contrast, it does not directly process IL1B"; "In
-contrast to its human ortholog, does not cleave IL18"]. Cytokine output is indirect: gasdermin-D pores
+pro-IL-18 [source: file:mouse/Casp4/Casp4-uniprot.txt "In contrast, it does not directly process IL1B"] [source: file:mouse/Casp4/Casp4-uniprot.txt "In contrast to its human ortholog, does not cleave IL18"]. Cytokine output is indirect: gasdermin-D pores
 and the potassium efflux through them license canonical NLRP3 and NLRP6 inflammasomes, and caspase-1
-does the cleaving [PMID:26173909 "we show that active caspase-11 leads to a drop of intracellular
-potassium levels, which is necessary to activate NLRP3"]. Its physiological role is defence against
-bacteria that reach the cytosol, which is why Shigella disables it with OspC3 [PMID:34671164
-"ADP-riboxanation of the arginine blocked autoprocessing of caspase-4/11 as well as their recognition
-and cleavage of GSDMD."].
+does the cleaving [source: PMID:26173909 "we show that active caspase-11 leads to a drop of intracellular potassium levels, which is necessary to activate NLRP3"]. Its physiological role is defence against
+bacteria that reach the cytosol, which is why Shigella disables it with OspC3 [source: PMID:34671164 "ADP-riboxanation of the arginine blocked autoprocessing of caspase-4/11 as well as their recognition and cleavage of GSDMD."].
 
 ## Sources read
 

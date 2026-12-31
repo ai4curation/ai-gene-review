@@ -41,7 +41,7 @@ PhaC1 catalyzes the polymerization of (R)-3-hydroxyalkanoyl-CoA thioesters into 
 
 ## Key Literature Findings
 
-- PhaC1 is the **primary PHA synthase** in P. putida; overexpression of phaC1 enhanced mcl-PHA biosynthesis up to 2.86-fold, while phaC2 did not activate biosynthesis [PMID:17137299 "The biosynthesis of mcl-PHA was enhanced only by the overexpressed phaC1 gene"]
+- PhaC1 is the **primary PHA synthase** in P. putida; overexpression of phaC1 enhanced mcl-PHA biosynthesis up to 2.86-fold, while phaC2 did not activate biosynthesis [source: PMID:17137299 "The biosynthesis of mcl-PHA was enhanced only by the overexpressed phaC1 gene"]
 - Deletion of the pha operon (phaC1-phaZ-phaC2, 3437 bp) creates PHA-deficient strain PpUW2
 - Deletion of PhaC1 causes morphological changes including reduced cell size
 - PHA metabolism involves simultaneous synthesis and degradation (turnover), controlled by coordinated expression of synthases and depolymerase [PMID:20406286]

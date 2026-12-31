@@ -4,7 +4,7 @@
 - No deep-research provider; see `trpl-deep-research-manual.md`.
 - Key decisions:
   - Core MF: monoatomic cation channel activity (non-selective, Ca2+-permeable); calcium channel activity also accepted.
-  - Store-operated calcium channel activity (IBA, NAS): over-annotated; TRPL alone is constitutively active [PMID:9215637 "In vitro studies indicate that TRP is a SOC, but that the related retinal protein, TRPL, is constitutively active."]. The axonal SOC data of PMID:22952921 come only from trpl;trp double mutants.
+  - Store-operated calcium channel activity (IBA, NAS): over-annotated; TRPL alone is constitutively active [source: PMID:9215637 "In vitro studies indicate that TRP is a SOC, but that the related retinal protein, TRPL, is constitutively active."]. The axonal SOC data of PMID:22952921 come only from trpl;trp double mutants.
   - IP3 binding (IBA): over-annotated; no direct binding shown.
   - TRP-TRPL heterodimerization (IPI): over-annotated given PMID:23687378 in vivo homomultimer data.
   - Bare protein binding rows removed per policy.

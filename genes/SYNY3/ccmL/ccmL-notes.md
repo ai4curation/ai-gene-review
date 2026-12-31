@@ -11,36 +11,36 @@
 ## Identity and structure
 
 - 100-aa protein, CcmL/EutN family, CcmL subfamily; single BMV (Pfam PF03319)
-  domain [file:SYNY3/ccmL/ccmL-uniprot.txt "Belongs to the CcmL/EutN family. CcmL subfamily."].
+  domain [source: file:SYNY3/ccmL/ccmL-uniprot.txt "Belongs to the CcmL/EutN family. CcmL subfamily."].
 - Crystal structure of the Synechocystis protein (PDB 2QW7, 2.4 A) shows a
   homopentamer whose size and shape fit the vertices of an icosahedral shell
-  [PMID:18292340 "Both proteins assemble to form pentameric structures whose size and shape are compatible with formation of vertices in an icosahedral shell"].
+  [source: PMID:18292340 "Both proteins assemble to form pentameric structures whose size and shape are compatible with formation of vertices in an icosahedral shell"].
 - UniProt: "The tight homopentamer forms a pore with an opening of about 5
   Angstroms in diameter" (ECO:0000269 PubMed:18292340).
 - Orthologs from Thermosynechococcus, Gloeobacter and Nostoc give the same
-  pentameric fold [PMID:23949415 "Facets composed of hexameric proteins are connected at the vertices by pentameric proteins"];
-  [PMID:24504539 "CcmL is a small, pentameric protein that is argued to fill the vertices of β-carboxysomal shell"].
+  pentameric fold [source: PMID:23949415 "Facets composed of hexameric proteins are connected at the vertices by pentameric proteins"];
+  [source: PMID:24504539 "CcmL is a small, pentameric protein that is argued to fill the vertices of β-carboxysomal shell"].
 
 ## Role in the carboxysome
 
 - beta-carboxysome shell model: CcmK2 hexamers form facets, CcmO edges, CcmL
-  vertices [PMID:22928045 "These data suggested a model for the facet structure of β-carboxysomes with CcmL forming the vertices"].
+  vertices [source: PMID:22928045 "These data suggested a model for the facet structure of β-carboxysomes with CcmL forming the vertices"].
 - Genetics (Synechococcus elongatus PCC 7942 ortholog): ccmL insertion mutants
   require high CO2 and make abnormal rod-shaped carboxysomes
-  [PMID:8491708 "The PVU mutant has a drug marker inserted into the ccmL gene, and it possesses abnormal rod-shaped carboxysomes"].
+  [source: PMID:8491708 "The PVU mutant has a drug marker inserted into the ccmL gene, and it possesses abnormal rod-shaped carboxysomes"].
   The rod phenotype is consistent with a vertex location
-  [PMID:22928045 "Mutant carboxysomes lacking the CcmL protein have a characteristic rod-like appearance which is consistent with its location at the icosahedral vertex in structural models"].
+  [source: PMID:22928045 "Mutant carboxysomes lacking the CcmL protein have a characteristic rod-like appearance which is consistent with its location at the icosahedral vertex in structural models"].
 - Function of vertices: in the alpha-carboxysome of Halothiobacillus, loss of
   the analogous CsoS4 pentamers leaves the shape largely normal but makes the
-  shell leaky to CO2 [PMID:19844578 "In the absence of the CsoS4 proteins the carboxysome shell loses its limited permeability to CO(2)"].
+  shell leaky to CO2 [source: PMID:19844578 "In the absence of the CsoS4 proteins the carboxysome shell loses its limited permeability to CO(2)"].
   That is analogy (alpha-type, CsoS4 not CcmL); not shown for CcmL itself.
 - Assembly: shell proteins (hexamers and pentamers) encapsulate a pre-formed
-  procarboxysome core [PMID:24267892 "Subsequently, shell proteins encapsulate this procarboxysome"].
+  procarboxysome core [source: PMID:24267892 "Subsequently, shell proteins encapsulate this procarboxysome"].
 - Interactions (Synechocystis, yeast two-hybrid): CcmL binds CcmM73, linking
   the shell to the bicarbonate dehydration complex (CcmM-CcaA-CcmN)
-  [PMID:17993516 "This complex, through CcmM73, also interacts with the major bacterial microcompartment shell proteins CcmK and CcmL"].
+  [source: PMID:17993516 "This complex, through CcmM73, also interacts with the major bacterial microcompartment shell proteins CcmK and CcmL"].
   A weak CcmL-CcmK2 interaction was seen only at high concentration (Nostoc
-  ortholog) [PMID:24504539 "Förster resonance energy transfer experiments were able to show a weak interaction between CcmL and CcmK2"].
+  ortholog) [source: PMID:24504539 "Förster resonance energy transfer experiments were able to show a weak interaction between CcmL and CcmK2"].
 
 ## GO assessment summary
 

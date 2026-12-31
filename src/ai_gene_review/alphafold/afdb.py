@@ -22,8 +22,12 @@ import json
 from pathlib import Path
 from typing import Any
 
-from ai_gene_review.alphafold.features import parse_pdb_confidence
-from ai_gene_review.alphafold.models import AlphafoldEntry, StructureConfidence
+from ai_gene_review.alphafold.features import parse_pdb_confidence, parse_pdb_geometry
+from ai_gene_review.alphafold.models import (
+    AlphafoldEntry,
+    ModelGeometry,
+    StructureConfidence,
+)
 
 PREDICTION_API = "https://alphafold.ebi.ac.uk/api/prediction/{accession}"
 UNIPROT_TXT = "https://rest.uniprot.org/uniprotkb/{accession}.txt"
@@ -190,22 +194,34 @@ def load_uniprot_path(accession: str, cache_dir: Path | None = None) -> Path:
     return path
 
 
-def load_confidence(
-    accession: str, cache_dir: Path | None = None
-) -> StructureConfidence:
-    """Per-residue pLDDT from the cached model; never reaches the network."""
+def _model_text(accession: str, cache_dir: Path | None) -> tuple[Path, str]:
+    """The cached model file and its text; never reaches the network."""
     path = model_path(accession, cache_dir)
     if not path.is_file():
         raise AlphafoldUnavailable(
             f"no cached AFDB model for {accession} at {path}; fetch it first"
         )
+    return path, path.read_text(encoding="utf-8")
+
+
+def load_geometry(accession: str, cache_dir: Path | None = None) -> ModelGeometry:
+    """Cα and cysteine Sγ coordinates from the cached model; never reaches the network."""
+    _, text = _model_text(accession, cache_dir)
+    return parse_pdb_geometry(text, accession)
+
+
+def load_confidence(
+    accession: str, cache_dir: Path | None = None
+) -> StructureConfidence:
+    """Per-residue pLDDT from the cached model; never reaches the network."""
+    path, text = _model_text(accession, cache_dir)
     version: str | None = None
     try:
         version = load_prediction(accession, cache_dir).model_version
     except AlphafoldUnavailable:
         version = None
     return parse_pdb_confidence(
-        path.read_text(encoding="utf-8"),
+        text,
         accession,
         model_version=version,
         source=path.as_posix(),

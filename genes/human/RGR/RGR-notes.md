@@ -6,13 +6,13 @@ Human gene, UniProt **P47804**, HGNC:9990, chromosome 10q23. 291 aa, 7-transmemb
 
 - RGR is the "RPE-retinal G protein-coupled receptor" / "RGR opsin", a member of the
   GPCR class A (rhodopsin) family, opsin subfamily
-  [file:human/RGR/RGR-uniprot.txt "Belongs to the G protein-coupled receptor 1 family. Opsin subfamily"].
+  [source: file:human/RGR/RGR-uniprot.txt "Belongs to the G protein-coupled receptor 1 family. Opsin subfamily"].
 - 7 transmembrane helices annotated (TRANSMEM 16-36, 53-73, 92-112, 131-151, 176-196,
   220-240, 248-268), consistent with a multi-pass membrane opsin
   [file:human/RGR/RGR-uniprot.txt].
 - Carries a covalently bound retinal chromophore via a Schiff base to a conserved lysine
   at position 255 (MOD_RES 255 "N6-(retinylidene)lysine")
-  [file:human/RGR/RGR-uniprot.txt "N6-(retinylidene)lysine"].
+  [source: file:human/RGR/RGR-uniprot.txt "N6-(retinylidene)lysine"].
 
 ## Chromophore: binds all-trans-retinal (distinctive)
 
@@ -20,7 +20,7 @@ Unlike signalling opsins (which bind 11-cis-retinal in the dark), RGR preferenti
 **all-trans-retinal** as its ground-state chromophore and, upon illumination, photoisomerizes
 it to 11-cis-retinal:
 
-- [file:human/RGR/RGR-uniprot.txt "Contains a covalently bound retinal chromophore linked via a"] /
+- [source: file:human/RGR/RGR-uniprot.txt "Contains a covalently bound retinal chromophore linked via a"] /
   "Schiff base to a conserved lysine, and can bind both all-trans-retinal and 11-cis-retinal"
   and "Upon illumination, mediates photoisomerization of all-trans-retinal to 11-cis-retinal".
 - FUNCTION: "Binds all-trans-retinal via a conserved Schiff-base lysine and, upon
@@ -56,7 +56,7 @@ for GO:0001523 retinoid metabolic process. Human RPE cells and knock-out mice we
 
 Although structurally a class-A GPCR opsin, RGR is not a canonical signalling GPCR:
 
-- [file:human/RGR/RGR-uniprot.txt "Although RGR is structurally a"] /
+- [source: file:human/RGR/RGR-uniprot.txt "Although RGR is structurally a"] /
   "GPCR-family opsin, there is no consistent evidence that RGR activates G proteins or initiates
   a canonical second-messenger signaling cascade".
 - The paper notes RGR has variant, non-canonical G-protein-coupling motifs: it "contains the
@@ -70,7 +70,7 @@ Although structurally a class-A GPCR opsin, RGR is not a canonical signalling GP
 ## Localization
 
 - SUBCELLULAR LOCATION: "Membrane; Multi-pass membrane protein"
-  [file:human/RGR/RGR-uniprot.txt "Membrane"]. Functionally RGR is an ER/microsomal (RPE
+  [source: file:human/RGR/RGR-uniprot.txt "Membrane"]. Functionally RGR is an ER/microsomal (RPE
   endoplasmic-reticulum) membrane protein; PMID:18474598 lists RGR-opsin among ER-associated
   retinoid-processing proteins ("Several retinoid-processing proteins are associated with the
   ER, including LRAT ..., 11- cis- RDH ..., RGR-opsin"). The GOA "plasma membrane" (IBA/TAS)
@@ -80,9 +80,7 @@ Although structurally a class-A GPCR opsin, RGR is not a canonical signalling GP
 ## Tissue expression
 
 - Preferentially expressed at high levels in the retinal pigment epithelium (RPE) and Müller
-  cells of the neural retina [file:human/RGR/RGR-uniprot.txt "retinal pigment epithelium (RPE)
-  and Mueller cells of the neural"; PMID:8641686 "expressed in Müller cells and the retinal
-  pigment epithelium"].
+  cells of the neural retina [source: file:human/RGR/RGR-uniprot.txt "retinal pigment epithelium (RPE) and Mueller cells of the neural"] [source: PMID:8641686 "expressed in Müller cells and the retinal pigment epithelium"].
 
 ## Disease
 

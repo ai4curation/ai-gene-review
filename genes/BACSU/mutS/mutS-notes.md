@@ -8,9 +8,9 @@ into publications/.
 
 ### Function summary (with provenance)
 
-- mutS-mutL operon; deletion raises spontaneous mutation and abolishes the transformation marker effect [PMID:8760914 "Deletion of both mutS and mutL resulted in an increase in the frequency of spontaneous mutations and abolished the marker effect observed in transformation."].
+- mutS-mutL operon; deletion raises spontaneous mutation and abolishes the transformation marker effect [source: PMID:8760914 "Deletion of both mutS and mutL resulted in an increase in the frequency of spontaneous mutations and abolished the marker effect observed in transformation."].
 - 225-fold increased mutation frequency for mutS null (UniProt DISRUPTION PHENOTYPE, ECO:0000269 PubMed:12483591; PMID:12483591 has no cached abstract).
-- MutS C terminus binds the beta clamp; required for MutS and MutL foci [PMID:18280235 "We demonstrate that the C terminus of Bacillus subtilis MutS is necessary for an interaction with beta clamp."; "it is mismatch recognition that licenses MutS's interaction with beta clamp"].
+- MutS C terminus binds the beta clamp; required for MutS and MutL foci [source: PMID:18280235 "We demonstrate that the C terminus of Bacillus subtilis MutS is necessary for an interaction with beta clamp."] [source: PMID:18280235 "it is mismatch recognition that licenses MutS's interaction with beta clamp"].
 - No purified-protein biochemistry on B. subtilis MutS was found in the cache; mismatch binding rests on the bacterial MutS IBA node (E. coli seed, PMID:3014530).
 
 ### Decisions

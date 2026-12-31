@@ -5,19 +5,11 @@ cached and read); PMID:25182487 (abstract only).
 
 ## Biology
 
-- Direct binding at PampC [PMID:25182487 "Gel shifts using membrane fractions showed that AmpR binds to
-  PampC in vitro whereas in vivo binding was demonstrated using chromatin immunoprecipitation-quantitative
-  PCR (ChIP-qPCR)."].
-- Possible membrane association [PMID:25182487 "Alkaline phosphatase fusion and shaving experiments
-  suggest that AmpR is likely to be membrane associated."].
-- Regulon by mutant transcriptome [PMID:22479525 "Using DNA microarrays, we compared the expression
-  profiles of PAO1 and PAOΔampR, without (uninduced) and with (induced) sub-MIC β-lactam stress to
-  identify genes that are regulated under the different conditions"]; direct targets not determined
-  [PMID:22479525 "Studies aimed at identifying the direct targets of AmpR are needed to identify genes
-  that are directly regulated by AmpR"].
-- Phenotypes: more biofilm [PMID:22479525 "over a period of 72 hours indicating that AmpR is a negative
-  regulator of biofilm formation"]; less pyocyanin [PMID:22479525 "reduction in pyocyanin production by
-  the ampR mutant, compared to PAO1"]. PMID:16251297 reported the opposite for pyocyanin and LasA.
+- Direct binding at PampC [source: PMID:25182487 "Gel shifts using membrane fractions showed that AmpR binds to PampC in vitro whereas in vivo binding was demonstrated using chromatin immunoprecipitation-quantitative PCR (ChIP-qPCR)."].
+- Possible membrane association [source: PMID:25182487 "Alkaline phosphatase fusion and shaving experiments suggest that AmpR is likely to be membrane associated."].
+- Regulon by mutant transcriptome [source: PMID:22479525 "Using DNA microarrays, we compared the expression profiles of PAO1 and PAOΔampR, without (uninduced) and with (induced) sub-MIC β-lactam stress to identify genes that are regulated under the different conditions"]; direct targets not determined
+  [source: PMID:22479525 "Studies aimed at identifying the direct targets of AmpR are needed to identify genes that are directly regulated by AmpR"].
+- Phenotypes: more biofilm [source: PMID:22479525 "over a period of 72 hours indicating that AmpR is a negative regulator of biofilm formation"]; less pyocyanin [source: PMID:22479525 "reduction in pyocyanin production by the ampR mutant, compared to PAO1"]. PMID:16251297 reported the opposite for pyocyanin and LasA.
 - Consistency: ampD, ampDh2, ampDh3 and ampG (genes/PSEAE) are the peptidoglycan-recycling enzymes and
   permease whose muropeptides feed AmpR; none of those reviews assigns them regulation-of-transcription
   terms, which is consistent with AmpR being the only transcriptional component here.

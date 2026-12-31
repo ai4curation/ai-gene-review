@@ -14,14 +14,9 @@ cited paper PMID:17915950 (abstract only in the cache; no PMC full text).
 
 ## Literature
 
-- Activity and HO partner: [PMID:17915950 "the fpr gene encodes a 258-residue NADPH-dependent ferredoxin
-  reductase (pa-FPR) that utilizes FAD as a cofactor"]; [PMID:17915950 "In vitro reconstitution of pa-HO
-  catalytic activity with the newly characterized proteins led to the surprising observation that pa-FPR
-  efficiently supports the catalytic cycle of pa-HO, without the need of a ferredoxin."]; the ferredoxin
-  route is slow [PMID:17915950 "electron transfer from pa-Bfd to pa-HO is sluggish"]; physiological framing
-  [PMID:17915950 "Given that pa-HO functions to release iron from exogenous heme acquired under
-  iron-starvation conditions, the use of a flavoenzyme rather than an iron-sulfur center-containing protein
-  to support heme degradation is an efficient use of resources in the cell."].
+- Activity and HO partner: [source: PMID:17915950 "the fpr gene encodes a 258-residue NADPH-dependent ferredoxin reductase (pa-FPR) that utilizes FAD as a cofactor"]; [source: PMID:17915950 "In vitro reconstitution of pa-HO catalytic activity with the newly characterized proteins led to the surprising observation that pa-FPR efficiently supports the catalytic cycle of pa-HO, without the need of a ferredoxin."]; the ferredoxin
+  route is slow [source: PMID:17915950 "electron transfer from pa-Bfd to pa-HO is sluggish"]; physiological framing
+  [source: PMID:17915950 "Given that pa-HO functions to release iron from exogenous heme acquired under iron-starvation conditions, the use of a flavoenzyme rather than an iron-sulfur center-containing protein to support heme degradation is an efficient use of resources in the cell."].
 - Other partners: Swiss-Prot curated FUNCTION (ECO:0000269, PubMed:19575528, 21574546): FPR also supplies
   electrons, via Bfd, to reduce and mobilise Fe(3+) from bacterioferritin BfrB. Not in GOA; not added here.
 

@@ -20,5 +20,4 @@
   [4Fe-4S] role, and L-aspartate de novo pathway placement. Its ortholog-based
   mechanism and provider-computed sequence comparison are useful family
   context, but not direct PP_1231 experimental evidence; no new target-level GO
-  assertion was added [file:PSEPK/nadA/nadA-deep-research-openscientist.md,
-  "No study reported here characterizes the P. putida KT2440 NadA enzyme directly; conclusions are inferred from highly conserved orthologs and from domain/family assignment."].
+  assertion was added [source: file:PSEPK/nadA/nadA-deep-research-openscientist.md "No study reported here characterizes the P. putida KT2440 NadA enzyme directly; conclusions are inferred from highly conserved orthologs and from domain/family assignment."].

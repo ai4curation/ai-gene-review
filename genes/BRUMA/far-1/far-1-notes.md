@@ -19,23 +19,15 @@
   secreted location: recombinant Bm-FAR-1 and Ov-FAR-1 bound
   all-trans-retinol, DAUDA, and oleic acid in fluorescence assays, and the FAR
   proteins were "released into culture medium" by all filarial species and
-  developmental stages tested [PMID:12106870 The FAR proteins of filarial
-  nematodes: secretion, glycosylation and lipid binding characteristics.,
-  "Both were found to bind all-trans-retinol"].
+  developmental stages tested [source: PMID:12106870 "Both were found to bind all-trans-retinol"] (The FAR proteins of filarial nematodes: secretion, glycosylation and lipid binding characteristics).
 - PMID:10569745 cloned and expressed Bm20, the B. malayi homolog of O. volvulus
   Ov20, to compare filarial immune recognition and glycosylation patterns; the
   paper describes cloning "homologues of Ov20" from B. malayi and A. viteae
-  [PMID:10569745 Comparative analysis of glycosylated and nonglycosylated
-  filarial homologues of the 20-kilodalton retinol binding protein from
-  Onchocerca volvulus (Ov20)., "homologues of Ov20 from two closely related
-  filarial species"].
+  [source: PMID:10569745 "homologues of Ov20 from two closely related filarial species"] (Comparative analysis of glycosylated and nonglycosylated filarial homologues of the 20-kilodalton retinol binding protein from Onchocerca volvulus (Ov20)).
 - PMID:7770083 isolated the O. volvulus Ov20 cDNA, detected lower-stringency
   Brugia malayi homologs by Southern blot, and detected the Ov20 antigen in
   adult-culture supernatants; its Brugia evidence is comparative family
-  context rather than direct Bm-FAR-1 biochemistry [PMID:7770083
-  Characterisation of an immunodominant glycoprotein antigen of Onchocerca
-  volvulus with homologues in other filarial nematodes and Caenorhabditis
-  elegans., "Homologues of the Ov 20 gene were detected"].
+  context rather than direct Bm-FAR-1 biochemistry [source: PMID:7770083 "Homologues of the Ov 20 gene were detected"] (Characterisation of an immunodominant glycoprotein antigen of Onchocerca volvulus with homologues in other filarial nematodes and Caenorhabditis elegans).
 
 Bm-FAR-1 has direct in vitro fatty-acid and retinol binding and secretion
 evidence, but native in vivo cargoes, uptake routes, and immunomodulatory

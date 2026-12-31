@@ -28,10 +28,10 @@ sensor are the only arrangement the sequence allows.
 
 ## 2. Human-specific data: thin, and not neuronal
 
-[PMID:14756426 "Cloning and characterization of human synaptotagmin 10 gene.", "RT-PCR result showed\nthat it is expressed only in pancreas, lung and kidney."] The human gene was cloned from a
+"Cloning and characterization of human synaptotagmin 10 gene." (PMID:14756426) [source: PMID:14756426 "RT-PCR result showed that it is expressed only in pancreas, lung and kidney."] The human gene was cloned from a
 fetal brain cDNA library, yet the RT-PCR panel in the same paper detected it only in
 pancreas, lung and kidney. The same paper gives the orthology distance:
-["It shares 94.6 and 94.8% homology to rat\nSyt 10 and mouse Syt 10 at protein level, respectively."].
+["It shares 94.6 and 94.8% homology to rat Syt 10 and mouse Syt 10 at protein level, respectively."].
 This is the sole `ECO:0000269` experimental statement on the human entry
 (`CC   -!- TISSUE SPECIFICITY: Expressed only in pancreas, lung and kidney.`), and it is a
 single Northern/RT-PCR panel from 2003, so "only" means "only among the tissues tested".
@@ -39,7 +39,7 @@ Independent cross-references on the entry point the same way rather than to brai
 `DR   HPA; ENSG00000110975; Tissue enhanced (fallopian).`
 
 The one piece of human *functional* data found anywhere in this search is
-[PMID:28626000 "BAIAP3, a C2 domain-containing Munc13 protein, controls the fate of dense-core vesicles in neuroendocrine cells."]. Its primary screen was run in human pancreatic
+"BAIAP3, a C2 domain-containing Munc13 protein, controls the fate of dense-core vesicles in neuroendocrine cells." (PMID:28626000). Its primary screen was run in human pancreatic
 neuroendocrine BON cells ["Pancreatic neuroendocrine BON cells contain numerous DCVs and exhibit Ca2+-triggered release of peptides"], and SYT10 came out as one of the 40
 inhibitory siRNA pools ["and Synaptotagmin 10 (SYT10; Cao et al., 2011), were identified (Fig. S1 B), which validated the screen."]; the discussion places it among proteins that
 ["SYT10 encoding a Ca2+ sensor for peptidergic granule fusion (Cao et al., 2011). These proteins operate directly in the docking, priming, and fusion steps of DCV exocytosis."].
@@ -62,7 +62,7 @@ Donor for all 6 ISS rows and all 14 Ensembl IEA rows is **UniProtKB:Q9R0N4 = mou
 (confirmed in the cached PANTHER member list: `Q9R0N4,Synaptotagmin-10,protein,10090,Mus musculus,...,Syt10,523,PTHR10024:SF46`). Rat Syt10 is O08625 (RGD:62041), also 523 aa.
 
 ### 3.1 Cao, Maximov & Südhof 2011 (mouse) — the founding study
-[PMID:21496647 "Activity-dependent IGF-1 exocytosis is controlled by the Ca(2+)-sensor synaptotagmin-10."], full text cached and read (`full_text_available: true`).
+"Activity-dependent IGF-1 exocytosis is controlled by the Ca(2+)-sensor synaptotagmin-10." (PMID:21496647), full text cached and read (`full_text_available: true`).
 
 - Ca(2+)-sensor function: ["Rescue experiments showed that the Ca2+-binding site mutation inactivated the ability of Syt10 to reverse the Syt10 KO phenotype (Figs."] — only wild-type
   Syt10, not Syt3/5/6 and not a Ca(2+)-binding-site mutant, rescued.
@@ -77,7 +77,7 @@ Donor for all 6 ISS rows and all 14 Ensembl IEA rows is **UniProtKB:Q9R0N4 = mou
   Syt1 explicitly: ["These results show that Syt10 operates in a different pathway or by a different mechanism than Syt1."]
 
 ### 3.2 Liu et al. 2017 (mouse) — the SynGO source
-[PMID:28683263 "IGF1-Dependent Synaptic Plasticity of Mitral Cells in Olfactory Memory during Social Learning."], full text cached and read.
+"IGF1-Dependent Synaptic Plasticity of Mitral Cells in Olfactory Memory during Social Learning." (PMID:28683263), full text cached and read.
 
 This is the paper behind every SynGO row on mouse Syt10, and it cuts two ways.
 
@@ -88,7 +88,7 @@ This is the paper behind every SynGO row on mouse Syt10, and it cuts two ways.
 - What the KO does block is plasticity: ["oth of which did not induce LTP at these synapses; Figure 4J, 4K), but that the Syt10 KO blocked the STFP-induced LTP at G-M synapses of M72-associated mitral cells that is sensitive to Acp (Figure 4L)."]
 
 ### 3.3 Tucker et al. 2003 (mouse constructs, rat cells) — the biochemistry
-[PMID:12860971 "Identification of synaptotagmin effectors via acute inhibition of secretion from cracked PC12 cells."], full text cached and read. Species is explicit:
+"Identification of synaptotagmin effectors via acute inhibition of secretion from cracked PC12 cells." (PMID:12860971), full text cached and read. Species is explicit:
 ["cDNA encoding mouse syts II and V–XI (Fukuda et al."], and the syt X construct is
 C2A residues 1–357 (["Syts lacking the C2B domain were prepared as follows: I, 1–265; II, 1–267; III, 1–423; IV, 1–280; V, 1–349; VI, 1–273; VII, 1–260; VIII, 1–234; IX, 1–232; X, 1–357; and XI, 1–283"]). Roman numeral X = Syt10.
 
@@ -105,8 +105,8 @@ phosphatidylserine binding and GO:0005546 PIP2 binding (all ParkinsonsUK-UCL) an
 mouse IMP for GO:0017158 (ParkinsonsUK-UCL).
 
 ### 3.4 Fukuda, Kanno & Mikoshiba 1999 (mouse) — the dimers
-[PMID:10531343 "Conserved N-terminal cysteine motif is essential for homo- and heterodimer formation of synaptotagmins III, V, VI, and X."], abstract only in the cache
-(`full_text_available: false`, checked). ["we demonstrate\nthat a subclass of synaptotagmins (III, V, VI, and X) (Ibata, K"] ... ["forms\nbeta-mercaptoethanol-sensitive homodimers"] ... ["heterodimer formation between Syts III, V, VI, and X"].
+"Conserved N-terminal cysteine motif is essential for homo- and heterodimer formation of synaptotagmins III, V, VI, and X." (PMID:10531343), abstract only in the cache
+(`full_text_available: false`, checked). ["we demonstrate that a subclass of synaptotagmins (III, V, VI, and X) (Ibata, K"] ... ["forms beta-mercaptoethanol-sensitive homodimers"] ... ["heterodimer formation between Syts III, V, VI, and X"].
 Source of the mouse GO:0042803 IDA (BHF-UCL) and the IntAct GO:0005515/GO:0042802 IPI rows.
 
 Nomenclature check, done because UniProt's SUBUNIT block names different partners than the
@@ -118,13 +118,13 @@ not contain and which no cited record here supports — raised as a question, no
 a defect.
 
 ### 3.5 Cao, Yang & Südhof 2013 (mouse)
-[PMID:23345244 "Complexin activates exocytosis of distinct secretory vesicles controlled by different synaptotagmins.", "whereas synaptotagmin-10 localizes to a\ndistinct class of peptidergic secretory vesicles containing IGF-1."] Abstract only
-(`full_text_available: false`, checked). Also ["Rescue experiments revealed that only the activating but\nnot the clamping function of complexins was required for IGF-1 exocytosis\ncontrolled by synaptotagmin-10."] This independently names the compartment a *peptidergic
+"Complexin activates exocytosis of distinct secretory vesicles controlled by different synaptotagmins." (PMID:23345244) [source: PMID:23345244 "whereas synaptotagmin-10 localizes to a distinct class of peptidergic secretory vesicles containing IGF-1."] Abstract only
+(`full_text_available: false`, checked). Also ["Rescue experiments revealed that only the activating but not the clamping function of complexins was required for IGF-1 exocytosis controlled by synaptotagmin-10."] This independently names the compartment a *peptidergic
 secretory vesicle*, which is the strongest single support for the transport/secretory
 vesicle membrane location.
 
 ### 3.6 Woitecki et al. 2016 (mouse) — NPAS4 effector
-[PMID:26936998 "Identification of Synaptotagmin 10 as Effector of NPAS4-Mediated Protection from Excitotoxic Neurodegeneration."], full text cached and read. Results:
+"Identification of Synaptotagmin 10 as Effector of NPAS4-Mediated Protection from Excitotoxic Neurodegeneration." (PMID:26936998), full text cached and read. Results:
 ["This analysis revealed that Syt10 deficiency strongly aggravated neuronal cell death ( Fig. 2 B ), whereas it had no impact on the survival of GFAP-positive glial cells ( Fig. 2 C )."]
 and, decisively for whether a neuron-death term belongs on this gene,
 ["Syt10 KO neurons that had been exposed to KA in the presence of secreted factors from WT neurons had a significantly higher survival rate than neurons that were treated with KA alone ( Fig. 3 A )."]
@@ -135,7 +135,7 @@ Recorded instead as a knowledge gap (the factor is unidentified) and a suggested
 No GOA row on either the human or the mouse entry cites this paper — a curation gap.
 
 ### 3.7 Expression beyond the olfactory bulb (mouse)
-[PMID:21921292 "Synaptotagmin10-Cre, a driver to disrupt clock genes in the SCN.", "They inserted the Cre recombinase cDNA into the\nSynaptotagmin10 (Syt10) locus, a gene strongly expressed in the SCN."] Abstract only. Relevant
+"Synaptotagmin10-Cre, a driver to disrupt clock genes in the SCN." (PMID:21921292) [source: PMID:21921292 "They inserted the Cre recombinase cDNA into the Synaptotagmin10 (Syt10) locus, a gene strongly expressed in the SCN."] Abstract only. Relevant
 only as context: the mouse gene is not olfactory-bulb-exclusive.
 
 ## 4. Donor annotation audit (QuickGO, 2026-12-25)

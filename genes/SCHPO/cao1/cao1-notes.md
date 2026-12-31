@@ -55,8 +55,7 @@ phenylethylamine oxidase P46881, histamine oxidase Q59118, Arthrobacter maoI/mao
 cao2 (O42890). PAINT IBDs for GO:0008131, GO:0005507 and GO:0009308 sit at the family root PTN000067313,
 so Cao1 legitimately inherits them; Cao1's own PomBase IDA is among the node's descendant evidence. The
 full text of PMID:18723604 states that Cao1 is 57% identical to HPAO, its closest characterised relative
-[PMID:18723604 "The amino acid sequences of Cao1 and Cao2 are 57% and 40% identical, respectively, to that
-of the Hansenula polymorpha methylamine oxidase HPAO"]. The PANTHER family review
+[source: PMID:18723604 "The amino acid sequences of Cao1 and Cao2 are 57% and 40% identical, respectively, to that of the Hansenula polymorpha methylamine oxidase HPAO"]. The PANTHER family review
 (interpro/panther/PTHR10638/PTHR10638-review.yaml) also places Cao1 in SF86; no disagreement.
 
 Changes vs previous version:

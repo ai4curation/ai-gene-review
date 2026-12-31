@@ -8,16 +8,10 @@ literature; PMID:24911838 was read in full, PMID:38295803 is abstract-only.
 
 ## Literature
 
-- Deletion abolishes CoQ10 [PMID:24911838 "Overall, these data indicate that, like the
-  S. pombe Δdps1, Δdlp1, Δppt1/coq2, Δcoq3, Δcoq7, and Δcoq8 strains described
-  previously, the Δcoq4, Δcoq5, Δcoq6, and Δcoq9 strains are also unable to synthesize
-  CoQ."]
-- Human COQ4 complements [PMID:24911838 "Similar results were obtained when HsCOQ4 and
-  HsCOQ6 were expressed in the Δcoq4 and Δcoq6 strains, respectively (Figures 6A and
-  6B)."]
+- Deletion abolishes CoQ10 [source: PMID:24911838 "Overall, these data indicate that, like the S. pombe Δdps1, Δdlp1, Δppt1/coq2, Δcoq3, Δcoq7, and Δcoq8 strains described previously, the Δcoq4, Δcoq5, Δcoq6, and Δcoq9 strains are also unable to synthesize CoQ."]
+- Human COQ4 complements [source: PMID:24911838 "Similar results were obtained when HsCOQ4 and HsCOQ6 were expressed in the Δcoq4 and Δcoq6 strains, respectively (Figures 6A and 6B)."]
 - COQ4 is the C1 oxidative decarboxylase (human/yeast proteins in bacterial hosts)
-  [PMID:38295803 "Here, we provide evidence that these two reactions occur in a single
-  oxidative decarboxylation step catalyzed by COQ4."]
+  [source: PMID:38295803 "Here, we provide evidence that these two reactions occur in a single oxidative decarboxylation step catalyzed by COQ4."]
 - No S. pombe enzymology.
 
 ## Audit decisions (2026-11)

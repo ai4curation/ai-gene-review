@@ -41,38 +41,38 @@ P54690 even though the human enzyme has been characterised directly.
 
 - `GO:0004084` branched-chain-amino-acid:2-oxoglutarate transaminase activity —
   **IDA on purified human protein.**
-  [PMID:9478945 "We have developed overexpression systems for the human branched-chain aminotransferase isoenzymes. The enzymes function as dimers and have substrate specificity comparable with the rat enzymes."],
-  [PMID:9478945 "The human cytosolic enzyme appears to turn over 2-5 times faster than the mitochondrial enzyme"].
+  [source: PMID:9478945 "We have developed overexpression systems for the human branched-chain aminotransferase isoenzymes. The enzymes function as dimers and have substrate specificity comparable with the rat enzymes."],
+  [source: PMID:9478945 "The human cytosolic enzyme appears to turn over 2-5 times faster than the mitochondrial enzyme"].
   Structure + kinetics of the human cytosolic isozyme:
-  [PMID:16141215 "This study presents the first three-dimensional structures of human cytosolic branched-chain aminotransferase (hBCATc) isozyme complexed with the neuroactive drug gabapentin, the hBCATc Michaelis complex with the substrate analog, 4-methylvalerate, and the mitochondrial isozyme (hBCATm) complexed with gabapentin."]
+  [source: PMID:16141215 "This study presents the first three-dimensional structures of human cytosolic branched-chain aminotransferase (hBCATc) isozyme complexed with the neuroactive drug gabapentin, the hBCATc Michaelis complex with the substrate analog, 4-methylvalerate, and the mitochondrial isozyme (hBCATm) complexed with gabapentin."]
   Assayable human enzyme used for inhibitor development:
-  [PMID:16143519 "Compound 2 exhibited an IC50 of 0.8 microM in the hBCATc assays; it is an active and selective inhibitor."]
+  [source: PMID:16143519 "Compound 2 exhibited an IC50 of 0.8 microM in the hBCATc assays; it is an active and selective inhibitor."]
   Phospho-regulation measured on human protein:
-  [PMID:40414328 "The crystal structures of the phosphorylation mimics at T33 and T36 were determined. The modified transaminase activity of these variants was analyzed."],
-  [PMID:42520105 "The phosphomimetic variant BCAT, S123D, exhibited a significant reduction in transaminase activity compared with the wild type protein."]
+  [source: PMID:40414328 "The crystal structures of the phosphorylation mimics at T33 and T36 were determined. The modified transaminase activity of these variants was analyzed."],
+  [source: PMID:42520105 "The phosphomimetic variant BCAT, S123D, exhibited a significant reduction in transaminase activity compared with the wild type protein."]
 - `GO:0052654` L-leucine:2-oxoglutarate transaminase activity — **IDA**, the one
   substrate-resolved human measurement found:
-  [PMID:16141215 "Pre-steady state kinetics show that 1.3 mm gabapentin can completely inhibit the binding of leucine to reduced hBCATc, whereas 65.4 mm gabapentin is required to inhibit leucine binding to hBCATm."]
+  [source: PMID:16141215 "Pre-steady state kinetics show that 1.3 mm gabapentin can completely inhibit the binding of leucine to reduced hBCATc, whereas 65.4 mm gabapentin is required to inhibit leucine binding to hBCATm."]
 - `GO:0052655` / `GO:0052656` (valine / isoleucine) — no human substrate-resolved
   kinetics located; PMID:9478945 asserts specificity "comparable with the rat
   enzymes" and the rat numbers are in PMID:8381418 (below). These two rows
   remain similarity-based in substance.
 - `GO:0030170` pyridoxal phosphate binding — **candidate NEW, IDA.** Already in
   UniProt with `ECO:0000269|PubMed:16141215`, and visible in the human structure
-  work [PMID:42520105 "we identify S123 as a key phosphorylation site, located near the pyridoxal 5'-phosphate (PLP) cofactor that is important for optimal transamination"].
+  work [source: PMID:42520105 "we identify S123 as a key phosphorylation site, located near the pyridoxal 5'-phosphate (PLP) cofactor that is important for optimal transamination"].
   Absent from the GOA snapshot entirely.
 - `GO:0042803` protein homodimerization activity — **candidate NEW (modest), IDA**;
   human enzyme is a dimer (PMID:9478945 quote above; UniProt SUBUNIT from
   PubMed:16141215).
 - `GO:0016209` antioxidant activity / `GO:0098869` cellular oxidant detoxification
   — **candidate NEW, IDA**, but check the construct's species in full text:
-  [PMID:35453368 "in vitro, whereas CXXC motif mutant or WT BCAT2 could not, demonstrating for the first time a novel antioxidant role for the BCAT1 CXXC motif."]
+  [source: PMID:35453368 "in vitro, whereas CXXC motif mutant or WT BCAT2 could not, demonstrating for the first time a novel antioxidant role for the BCAT1 CXXC motif."]
   (the omitted clause is "Our biochemical analyses show that purified wild-type
   (WT) BCAT1 protein could metabolise H2O2", split here only because the record
   carries subscript markup inside the formula)
   The cellular arm of that paper is human (U937). A related human-protein redox
   activity is reported for both hBCAT isoforms
-  [PMID:24094038 "Here, similar to PDI, the hBCAT proteins showed dithiol-disulfide isomerase activity that was mediated through an S-glutathionylated mechanism."] —
+  [source: PMID:24094038 "Here, similar to PDI, the hBCAT proteins showed dithiol-disulfide isomerase activity that was mediated through an S-glutathionylated mechanism."] —
   relevant to `GO:0003756`, but I would not add that to BCAT1 without the
   isoform-resolved data (the co-IP/PDI-binding results in that paper are hBCATm).
 - `GO:0003824` catalytic activity (row 7) is a root-level InterPro row and should
@@ -81,35 +81,35 @@ P54690 even though the human enzyme has been characterised directly.
 ### Biological process
 
 - `GO:0006552` L-leucine catabolic process — **IMP in human cells.**
-  [PMID:39085353 "T cells increase the expression of BCAT1, a cytosolic enzyme responsible for BCAA catabolism, and SLC7A5, a major BCAA transporter."]
+  [source: PMID:39085353 "T cells increase the expression of BCAT1, a cytosolic enzyme responsible for BCAA catabolism, and SLC7A5, a major BCAA transporter."]
   (the subject of that sentence, omitted because of superscript markup in the
   record, is "TCR-activated human CD4+ T cells"),
-  [PMID:39085353 "Inhibition of BCAT1-mediated cytosolic leucine metabolism, either with BCAT1 inhibitor 2 (Bi2) or through BCAT1, HPD, or HPDL silencing using shRNA, attenuates IL-17 production, whereas HMB supplementation abrogates this effect."]
+  [source: PMID:39085353 "Inhibition of BCAT1-mediated cytosolic leucine metabolism, either with BCAT1 inhibitor 2 (Bi2) or through BCAT1, HPD, or HPDL silencing using shRNA, attenuates IL-17 production, whereas HMB supplementation abrogates this effect."]
 - `GO:0009081` branched-chain amino acid metabolic process — **IMP in human
   cells**, two independent systems:
-  [PMID:23793099 "Suppression of BCAT1 in glioma cell lines blocked the excretion of glutamate and led to reduced proliferation and invasiveness in vitro, as well as significant decreases in tumor growth in a glioblastoma xenograft model."],
-  [PMID:29144447 "We show that BCAT1, which transfers α-amino groups from BCAAs to α-ketoglutarate (αKG), is a critical regulator of intracellular αKG homeostasis."]
+  [source: PMID:23793099 "Suppression of BCAT1 in glioma cell lines blocked the excretion of glutamate and led to reduced proliferation and invasiveness in vitro, as well as significant decreases in tumor growth in a glioblastoma xenograft model."],
+  [source: PMID:29144447 "We show that BCAT1, which transfers α-amino groups from BCAAs to α-ketoglutarate (αKG), is a critical regulator of intracellular αKG homeostasis."]
 - `GO:0009082` branched-chain amino acid biosynthetic process — **IMP in human
   cells; the reverse direction is real, not an artefact of the IEA row.**
-  [PMID:42418320 "BCAT1, a cytoplasmic BCAA aminotransferase, is upregulated in claudin-low TNBC and enables tumor growth by promoting BCAA production from branched-chain ketoacids."],
-  [PMID:40924473 "T cell-independent BCR/TLR9 costimulation, which drives malignant and autoimmune B cell states, highly induced transaminase branched chain amino acid transaminase 1 (BCAT1), which localized to lysosomal membranes to support branched chain amino acid synthesis and mTORC1 activation."]
+  [source: PMID:42418320 "BCAT1, a cytoplasmic BCAA aminotransferase, is upregulated in claudin-low TNBC and enables tumor growth by promoting BCAA production from branched-chain ketoacids."],
+  [source: PMID:40924473 "T cell-independent BCR/TLR9 costimulation, which drives malignant and autoimmune B cell states, highly induced transaminase branched chain amino acid transaminase 1 (BCAT1), which localized to lysosomal membranes to support branched chain amino acid synthesis and mTORC1 activation."]
   The old TAS row for this term is also human in origin (see row 31).
 - `GO:0006536` glutamate metabolic process — **candidate NEW, IMP/IDA**; glutamate
   is the co-product and the human-brain rationale for the enzyme:
-  [PMID:23043456 "We have studied this and report, for the first time, that the mitochondrial isoform, hBCATm is largely confined to vascular endothelial cells, whereas the cytosolic hBCATc is restricted to neurons."],
+  [source: PMID:23043456 "We have studied this and report, for the first time, that the mitochondrial isoform, hBCATm is largely confined to vascular endothelial cells, whereas the cytosolic hBCATc is restricted to neurons."],
   plus the glutamate-excretion result in PMID:23793099 above. Participation test
   (CLAUDE.md): BCAT1 itself performs the transamination step that makes
   glutamate, so `involved_in` is earned rather than inferred from necessity.
 - Moonlighting mitotic role — `GO:0051983` regulation of chromosome segregation,
   **IMP in human cells/organoids**, catalysis-independent:
-  [PMID:36260995 "Here, we show that BCAT1 localizes to mitotic structures and has a non-metabolic function as a mitotic regulator."],
-  [PMID:36260995 "we show that the BCAT1 CXXC redox motif is crucial for controlling cysteine sulfenylation specifically in mitotic cells, promoting Aurora kinase B localization to centromeres, and securing accurate chromosome segregation"].
+  [source: PMID:36260995 "Here, we show that BCAT1 localizes to mitotic structures and has a non-metabolic function as a mitotic regulator."],
+  [source: PMID:36260995 "we show that the BCAT1 CXXC redox motif is crucial for controlling cysteine sulfenylation specifically in mitotic cells, promoting Aurora kinase B localization to centromeres, and securing accurate chromosome segregation"].
   I would propose the regulation term rather than `GO:0007059`: the work BCAT1
   does is positioning Aurora B, not moving chromosomes.
 - Human loss-of-function with mechanistic follow-up (new, 2026):
-  [PMID:41029903 "Here, we identify compound heterozygous BCAT1 variants in a patient with a severe progressive neurodevelopmental syndrome."],
-  [PMID:41029903 "Both disease models show profound defects in cortical neuron differentiation and neurite outgrowth."],
-  [PMID:41029903 "metabolic analysis revealed evidence of mitochondrial dysfunction associated with increased levels of tricarboxylic acid (TCA) cycle intermediates, glutamate, and glutamine"].
+  [source: PMID:41029903 "Here, we identify compound heterozygous BCAT1 variants in a patient with a severe progressive neurodevelopmental syndrome."],
+  [source: PMID:41029903 "Both disease models show profound defects in cortical neuron differentiation and neurite outgrowth."],
+  [source: PMID:41029903 "metabolic analysis revealed evidence of mitochondrial dysfunction associated with increased levels of tricarboxylic acid (TCA) cycle intermediates, glutamate, and glutamine"].
   This is strong IMP-grade human genetics, but the readouts (neuron
   differentiation, TCA/mitochondrial homeostasis) are downstream metabolic
   consequences; by the participation standard BCAT1 is not performing a step of
@@ -120,7 +120,7 @@ P54690 even though the human enzyme has been characterised directly.
 
 - `GO:0005829` cytosol — **human-supported**, though by isoform assignment and
   immunolocalisation rather than fractionation:
-  [PMID:16141215 "The cytosolic isozyme is the predominant BCAT found in the nervous system, and only hBCATc is inhibited by gabapentin."],
+  [source: PMID:16141215 "The cytosolic isozyme is the predominant BCAT found in the nervous system, and only hBCATc is inhibited by gabapentin."],
   PMID:42418320 ("a cytoplasmic BCAA aminotransferase"), PMID:23043456 (human
   brain IHC, hBCATc in neurons).
 - `GO:0005765` lysosomal membrane — **candidate NEW, IDA in primary human B
@@ -137,17 +137,17 @@ P54690 even though the human enzyme has been characterised directly.
 - ISS rows (19–26) project from **rat** Bcat1 `UniProtKB:P54690`; the IEA
   (Ensembl) rows (15–18) project from **mouse** Bcat1 `UniProtKB:P24288`.
 - Rat primary source for the catalytic and substrate-specificity claims:
-  [PMID:8381418 "This paper presents the first complete purification of the branched chain aminotransferase (EC 2.6.1.42) from rat brain cytosol (BCATc)."],
-  [PMID:8381418 "Both enzymes exhibited ping-pong kinetics with apparent Km values for leucine and isoleucine of about 1 and 5 mM for valine, respectively."],
+  [source: PMID:8381418 "This paper presents the first complete purification of the branched chain aminotransferase (EC 2.6.1.42) from rat brain cytosol (BCATc)."],
+  [source: PMID:8381418 "Both enzymes exhibited ping-pong kinetics with apparent Km values for leucine and isoleucine of about 1 and 5 mM for valine, respectively."],
   and the tissue/compartment restriction
-  [PMID:8381418 "These data provide clear evidence that BCATc, unlike BCATm, is restricted to several highly specialized tissues."]
+  [source: PMID:8381418 "These data provide clear evidence that BCATc, unlike BCATm, is restricted to several highly specialized tissues."]
 - Rat cDNA and PLP-orientation inference:
-  [PMID:8530459 "The cDNA for the rat cytosolic branched chain aminotransferase (BCATc) has been cloned."]
+  [source: PMID:8530459 "The cDNA for the rat cytosolic branched chain aminotransferase (BCATc) has been cloned."]
 - Mouse-side functional work behind the immune-metabolism story:
-  [PMID:24847056 "Induction of BCATc correlates with increased Leu transamination, whereas T cells from the BCATc(-/-) mouse exhibit lower Leu transamination and higher intracellular Leu concentrations than the cells from wild type (WT) mice."]
+  [source: PMID:24847056 "Induction of BCATc correlates with increased Leu transamination, whereas T cells from the BCATc(-/-) mouse exhibit lower Leu transamination and higher intracellular Leu concentrations than the cells from wild type (WT) mice."]
 - Rat neuronal localisation (the source of the neuron/axon claims):
-  [PMID:15329886 "We show that BCATc is expressed only in neurons in the adult rat brain."],
-  [PMID:15329886 "In glutamatergic neurons such as granule cells of the cerebellar cortex and of the dentate gyrus, BCATc is localized to axons and nerve terminals."]
+  [source: PMID:15329886 "We show that BCATc is expressed only in neurons in the adult rat brain."],
+  [source: PMID:15329886 "In glutamatergic neurons such as granule cells of the cerebellar cortex and of the dentate gyrus, BCATc is localized to axons and nerve terminals."]
   (Affinage paraphrased this accurately, and did label it rat.)
 
 ## Per-row quick verdicts (all 31 rows of `BCAT1-goa.tsv`, in file order)
@@ -182,9 +182,9 @@ P54690 even though the human enzyme has been characterised directly.
 | 26 | GO:0052656 | ISS | MARK_AS_OVER_ANNOTATED | Duplicate of row 22. |
 | 27 | GO:0005829 cytosol | TAS | KEEP_AS_NON_CORE | Reactome assertion; the IEA/experimental routes are better. |
 | 28 | GO:0005829 cytosol | TAS | KEEP_AS_NON_CORE | Duplicate of row 27 (second Reactome pathway). |
-| 29 | GO:0000082 G1/S transition of mitotic cell cycle | TAS (PMID:8692959) | MARK_AS_OVER_ANNOTATED | The cited paper's cell-cycle result is a **yeast** deletion: [PMID:8692959 "Disruption of ECA39 which is a recessive mutation that leads to a marked alteration in the cell cycle."] and [PMID:8692959 "Fluorescence-activated cell sorter analyses indicate that the mutation shortens the G1 stage in the cell cycle."]. Human/mouse work in that paper is sequence conservation and the Myc site only. If any cell-cycle row is kept, the human mitotic evidence (36260995) supports `GO:0051983`, not G1/S. |
-| 30 | GO:0004084 BCAA transaminase activity | TAS (PMID:6933702) | ACCEPT | Human-gene evidence, weak but real: [PMID:6933702 "Two human genes. BCT1 assigned to chromosome 12 and BCT2 assigned to chromosome 19, were demonstrated to code for the expression of two molecular forms of BCT."] — BCT1/chr12 is BCAT1. Replace with the human IDA rows when the review adds them. |
-| 31 | GO:0009082 BCAA biosynthetic process | TAS (PMID:6933702) | ACCEPT | Same paper, and the assay is literally the biosynthetic direction: [PMID:6933702 "cells which lack BCT were unable to proliferate in media containing alpha-keto acids in place of the corresponding L-amino acids"]. |
+| 29 | GO:0000082 G1/S transition of mitotic cell cycle | TAS (PMID:8692959) | MARK_AS_OVER_ANNOTATED | The cited paper's cell-cycle result is a **yeast** deletion: [source: PMID:8692959 "Disruption of ECA39 which is a recessive mutation that leads to a marked alteration in the cell cycle."] and [source: PMID:8692959 "Fluorescence-activated cell sorter analyses indicate that the mutation shortens the G1 stage in the cell cycle."]. Human/mouse work in that paper is sequence conservation and the Myc site only. If any cell-cycle row is kept, the human mitotic evidence (36260995) supports `GO:0051983`, not G1/S. |
+| 30 | GO:0004084 BCAA transaminase activity | TAS (PMID:6933702) | ACCEPT | Human-gene evidence, weak but real: [source: PMID:6933702 "Two human genes. BCT1 assigned to chromosome 12 and BCT2 assigned to chromosome 19, were demonstrated to code for the expression of two molecular forms of BCT."] — BCT1/chr12 is BCAT1. Replace with the human IDA rows when the review adds them. |
+| 31 | GO:0009082 BCAA biosynthetic process | TAS (PMID:6933702) | ACCEPT | Same paper, and the assay is literally the biosynthetic direction: [source: PMID:6933702 "cells which lack BCT were unable to proliferate in media containing alpha-keto acids in place of the corresponding L-amino acids"]. |
 
 ## Affinage check
 
@@ -200,7 +200,7 @@ Problems:
    (enzymatically dead mutant abrogates maturation) ... BMC musculoskeletal
    disorders". The actual paper is *Impaired expression of BCAT1 relates to
    muscle atrophy of mouse model of sarcopenia* — mouse skeletal muscle, no
-   osteoclasts: [PMID:35562710 "Bcat1 expression level in skeletal muscles was lower in murine and cellular models of sarcopenia than in the control groups."].
+   osteoclasts: [source: PMID:35562710 "Bcat1 expression level in skeletal muscles was lower in murine and cellular models of sarcopenia than in the control groups."].
    The osteoclast/enzymatically-dead result belongs to PMID:35760874, which
    Affinage lists separately — so one finding has been duplicated onto the wrong
    paper.

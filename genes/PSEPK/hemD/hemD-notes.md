@@ -5,8 +5,8 @@
 Q88RE4 (PP_0187) is a predicted uroporphyrinogen-III synthase. UniProt assigns
 cyclization of hydroxymethylbilane with terminal-ring inversion to produce
 uroporphyrinogen III and places the protein in the corresponding enzyme family
-[file:PSEPK/hemD/hemD-uniprot.txt "Reaction=hydroxymethylbilane = uroporphyrinogen III + H2O;"]
-[file:PSEPK/hemD/hemD-uniprot.txt "Belongs to the uroporphyrinogen-III synthase family."].
+[source: file:PSEPK/hemD/hemD-uniprot.txt "Reaction=hydroxymethylbilane = uroporphyrinogen III + H2O;"]
+[source: file:PSEPK/hemD/hemD-uniprot.txt "Belongs to the uroporphyrinogen-III synthase family."].
 These assignments are electronic rather than direct KT2440 experiments.
 
 ## OpenScientist assessment

@@ -12,15 +12,15 @@
 
 ## Key evidence
 
-- Activity: [PMID:17998207 "CheZ catalyzes the dephosphorylation of the response regulator CheY in the two-component regulatory system that mediates chemotaxis in Escherichia coli."]
-  [PMID:17998207 "CheZ is a homodimer with two active sites for dephosphorylation."]
-- Mechanism: [PMID:12080332 "The side chain of Gln 147 of CheZ inserts into the CheY active site and is essential to the dephosphorylation activity of CheZ."]
-- Substrate selectivity: [PMID:8305438 "the binding to phosphorylated CheY is higher by over 2 orders of magnitude than the binding to nonphosphorylated CheY"]
-- Localization: [PMID:12644507 "We conclude that CheZ localization requires the truncated C-terminal portion of the P1 domain present in CheA(S)."]
-  [PMID:19502407 "CheA-short interacts with CheZ to localize CheZ to cell poles."]
-- CheA-S stimulation: [PMID:8820640 "Finally, the CheAS/CheZ complex formed in vitro shows a greater dephosphorylating activity on CheY-P than does free CheZ."]
-- Phenotype: [PMID:353036 "whereas cheB or cheZ mutants exhibited very high tumbling rates"]
-- Swarming: [PMID:30890609 "The tumble bias response is very sensitive to CheZ expression, especially in liquid cultures."]
+- Activity: [source: PMID:17998207 "CheZ catalyzes the dephosphorylation of the response regulator CheY in the two-component regulatory system that mediates chemotaxis in Escherichia coli."]
+  [source: PMID:17998207 "CheZ is a homodimer with two active sites for dephosphorylation."]
+- Mechanism: [source: PMID:12080332 "The side chain of Gln 147 of CheZ inserts into the CheY active site and is essential to the dephosphorylation activity of CheZ."]
+- Substrate selectivity: [source: PMID:8305438 "the binding to phosphorylated CheY is higher by over 2 orders of magnitude than the binding to nonphosphorylated CheY"]
+- Localization: [source: PMID:12644507 "We conclude that CheZ localization requires the truncated C-terminal portion of the P1 domain present in CheA(S)."]
+  [source: PMID:19502407 "CheA-short interacts with CheZ to localize CheZ to cell poles."]
+- CheA-S stimulation: [source: PMID:8820640 "Finally, the CheAS/CheZ complex formed in vitro shows a greater dephosphorylating activity on CheY-P than does free CheZ."]
+- Phenotype: [source: PMID:353036 "whereas cheB or cheZ mutants exhibited very high tumbling rates"]
+- Swarming: [source: PMID:30890609 "The tumble bias response is very sensitive to CheZ expression, especially in liquid cultures."]
 
 ## Decisions
 

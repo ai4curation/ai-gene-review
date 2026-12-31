@@ -4,8 +4,7 @@
 
 - UniProt Q9HU91 (HUTI_PSEAE), 402 aa, Swiss-Prot reviewed but PE 3 (inferred from
   homology). All functional annotation in the entry is HAMAP-Rule MF_00372 based
-  [file:PSEAE/hutI/hutI-uniprot.txt "Catalyzes the hydrolytic cleavage of the carbon-nitrogen bond
-  in imidazolone-5-propanoate to yield N-formimidoyl-L-glutamate"].
+  [source: file:PSEAE/hutI/hutI-uniprot.txt "Catalyzes the hydrolytic cleavage of the carbon-nitrogen bond in imidazolone-5-propanoate to yield N-formimidoyl-L-glutamate"].
 - Family: metallo-dependent hydrolase (amidohydrolase) superfamily, HutI family
   (HAMAP MF_00372, NCBIfam TIGR01224 hutI, InterPro IPR005920, PANTHER PTHR42752).
   HAMAP predicts metal ligands at 66, 68, 236, 311 and substrate/product contacts at 75,
@@ -16,17 +15,17 @@
 
 - HutI is the third enzyme of the universal histidine degradation pathway, hydrolysing
   4-imidazolone-5-propanoate to N-formimino-L-glutamate (FIGLU)
-  [PMID:16990261 "Imidazolonepropionase (EC 3.5.2.7) catalyzes the third step in the universal histidine degradation pathway"].
+  [source: PMID:16990261 "Imidazolonepropionase (EC 3.5.2.7) catalyzes the third step in the universal histidine degradation pathway"].
   The B. subtilis HutI crystal structure shows a TIM-barrel amidohydrolase fold with a
   zinc ion in the active site and a substrate analog bound beside it
-  [PMID:16990261 "X-ray fluorescence scan analysis confirmed that the bound metal ion was a zinc ion."].
+  [source: PMID:16990261 "X-ray fluorescence scan analysis confirmed that the bound metal ion was a zinc ion."].
   A further structure exists for A. tumefaciens HutI (PMID:17640072, abstract not available).
 - In P. aeruginosa the first three steps are catalysed by HutH, HutU and HutI
-  [PMID:16475788 "The first three steps for the degradation of histidine include the action of HutH, HutU, and HutI to convert L-histidine to N-formimino-L-glutamate."].
+  [source: PMID:16475788 "The first three steps for the degradation of histidine include the action of HutH, HutU, and HutI to convert L-histidine to N-formimino-L-glutamate."].
   Downstream, FIGLU is degraded by two branches (HutE four-step; HutF/HutG five-step)
-  [PMID:22225844 "the histidine uptake and utilization (hut) pathway of Pseudomonas aeruginosa PAO1 contains two branches from the intermediate formiminoglutamate to the product glutamate"].
+  [source: PMID:22225844 "the histidine uptake and utilization (hut) pathway of Pseudomonas aeruginosa PAO1 contains two branches from the intermediate formiminoglutamate to the product glutamate"].
   The HutI step is common to both branches
-  [PMID:17717196 "are common to both the four-step and the five-step pathways"].
+  [source: PMID:17717196 "are common to both the four-step and the five-step pathways"].
 - hutI sits in the HutC-repressed hutU-hutG operon, which is induced by urocanate (PMID:41641996;
   PMID:17717196 for P. fluorescens).
 - I found no P. aeruginosa paper that assays imidazolonepropionase in PAO1 extracts, or that
@@ -39,7 +38,7 @@
   PMC PDF is behind a browser challenge, so I could not read the full text.
 - The abstract names the enzymes it studied: histidase (step I), urocanase (step II) and
   FIGLU degradation (step IV)
-  [PMID:4290562 "Histidine ammonia lyase (histidase), urocanase, and the capacity to degrade formiminoglutamate, which are respectively involved in steps I, II, and IV in the catabolism of histidine"].
+  [source: PMID:4290562 "Histidine ammonia lyase (histidase), urocanase, and the capacity to degrade formiminoglutamate, which are respectively involved in steps I, II, and IV in the catabolism of histidine"].
   Step III, imidazolonepropionase, is the only step it does not mention. The abstract
   describes urocanase-deficient mutants, a histidine auxotroph, and catabolite-repression
   mutants, but no step III mutant.

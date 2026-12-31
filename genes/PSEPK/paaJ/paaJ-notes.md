@@ -2,12 +2,10 @@
 
 - UniProt accession Q88HS3 names the target
   `3-oxoadipyl-CoA/3-oxo-5,6-dehydrosuberyl-CoA thiolase`
-  [file:PSEPK/paaJ/paaJ-uniprot.txt,
-  "SubName: Full=3-oxoadipyl-CoA/3-oxo-5,6-dehydrosuberyl-CoA thiolase"].
+  [source: file:PSEPK/paaJ/paaJ-uniprot.txt "SubName: Full=3-oxoadipyl-CoA/3-oxo-5,6-dehydrosuberyl-CoA thiolase"].
 - UniProt records the reaction
   `succinyl-CoA + acetyl-CoA = 3-oxoadipyl-CoA + CoA`
-  [file:PSEPK/paaJ/paaJ-uniprot.txt,
-  "Reaction=succinyl-CoA + acetyl-CoA = 3-oxoadipyl-CoA + CoA;"].
+  [source: file:PSEPK/paaJ/paaJ-uniprot.txt "Reaction=succinyl-CoA + acetyl-CoA = 3-oxoadipyl-CoA + CoA;"].
 - The exact 3-oxoadipyl-CoA thiolase term is retained. Generic acyltransferase
   parents are replaced by it, while acetyl-CoA C-acetyltransferase is marked
   over-annotated because it specifies the wrong second substrate.
@@ -23,9 +21,7 @@
   numbers (ECO:0000313) or ARBA-only CATALYTIC ACTIVITY/COFACTOR comments with
   family/domain classification lines from the KT2440 record (NCBIfam,
   PANTHER, PIRSF, PROSITE, CDD, InterPro) plus verbatim quotes from cached
-  ortholog literature: Teufel et al. 2010 [PMID:20660314, full text; the
-  PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp.
-  strain Y2, "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"], Grishin et al. 2011
+  ortholog literature: Teufel et al. 2010 [source: PMID:20660314 "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"] (full text; the PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp. strain Y2), Grishin et al. 2011
   [PMID:21247899, E. coli PaaABCDE], and where relevant PMID:21296885,
   PMID:31511507 (PaaZ), PMID:22961985 (PaaFG), PMID:17259607 (terminal
   thiolysis), PMID:9748275 (PaaK).

@@ -53,7 +53,7 @@ annotation-reviewer sidecar for a systematic pass over mouse-specific GO rows.
 - GOA refresh (`just fetch-gene mouse Casp8`): no new annotations; all 182
   unique GOA term/reference rows are covered and no stale rows remain.
 - PANTHER: Casp8 is in PTHR48169 (DED domain-containing protein; subfamily
-  SF7) [file:mouse/Casp8/Casp8-uniprot.txt "PTHR48169; DED DOMAIN-CONTAINING PROTEIN"],
+  SF7) [source: file:mouse/Casp8/Casp8-uniprot.txt "PTHR48169; DED DOMAIN-CONTAINING PROTEIN"],
   shared with human CASP8; Casp9 and Casp3 are in PTHR47901 / PTHR10454 respectively,
   so only the caspase-wide IBA rows (cysteine-type endopeptidase activity,
   cytoplasm, apoptotic process, positive regulation of neuron apoptotic process)

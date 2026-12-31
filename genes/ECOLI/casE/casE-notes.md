@@ -1,7 +1,7 @@
 # casE (Cas6e / Cse3), *Escherichia coli* K-12 — UniProt Q46897
 
 Curation journal. All assertions carry inline provenance as
-`[PMID:xxxxxxx "verbatim supporting text"]`, copied verbatim from the cached records in
+`[source: PMID:xxxxxxx "verbatim supporting text"]`, copied verbatim from the cached records in
 `publications/`.
 
 ## Session 1 (2026-10-01): initial full review
@@ -17,19 +17,19 @@ Of the five subunits, only casE is required for pre-crRNA cleavage. Brouns delet
 genes individually in the native strain and then, to rule out polar effects on the
 overlapping casD/casE genes, rebuilt Cascade subunit by subunit in a host with no cas
 genes
-[PMID:18703739 "the small crRNA was absent only in the strain that lacked casE"].
+[source: PMID:18703739 "the small crRNA was absent only in the strain that lacked casE"].
 Purified CasE alone, as a MalE fusion, cleaved the cognate pre-crRNA
-[PMID:18703739 "showing that CasE is an unusual endoribonuclease that does not require the other Cascade subunits"],
+[source: PMID:18703739 "showing that CasE is an unusual endoribonuclease that does not require the other Cascade subunits"],
 and the chemistry needs no cofactor
-[PMID:18703739 "The RNA cleavage reaction proceeded in the absence of divalent metal ions and adenosine triphosphate"],
+[source: PMID:18703739 "The RNA cleavage reaction proceeded in the absence of divalent metal ions and adenosine triphosphate"],
 consistent with the family as a whole
-[PMID:25103409 "all Cas6 proteins are metal-independent endoribonucleases that selectively bind and cleave long CRISPR RNA transcripts"].
+[source: PMID:25103409 "all Cas6 proteins are metal-independent endoribonucleases that selectively bind and cleave long CRISPR RNA transcripts"].
 The active-site assignment rests on a conserved histidine, and the mutant separates
 catalysis from assembly cleanly
-[PMID:18703739 "although the mutated CasE was still incorporated into Cascade, the pre-crRNA cleaving ability of purified Cascade was abolished"].
+[source: PMID:18703739 "although the mutated CasE was still incorporated into Cascade, the pre-crRNA cleaving ability of purified Cascade was abolished"].
 That same H20A allele also shows the processing step is mechanistically required for
 immunity, not just correlated with it
-[PMID:18703739 "strains containing Cas3 and Cascade-CasEH20A displayed a sensitive phenotype, which shows that pre-crRNA cleavage is mechanistically required for phage resistance"].
+[source: PMID:18703739 "strains containing Cas3 and Cascade-CasEH20A displayed a sensitive phenotype, which shows that pre-crRNA cleavage is mechanistically required for phage resistance"].
 
 So `GO:0004521 RNA endonuclease activity` (IDA, PMID:18703739) is ACCEPTed as a core
 function, and `GO:0006396 RNA processing` (IMP) is ACCEPTed as the matching process. I
@@ -61,14 +61,14 @@ Before proposing it as `NEW` I ran the required checks:
 ### The structural role, which must not be lost either
 
 Cleavage does not release the enzyme. CasE stays on its own product
-[PMID:25103409 "After cleavage Cas6e remains tightly associated with the 3′ stem-loop of the mature crRNA"],
+[source: PMID:25103409 "After cleavage Cas6e remains tightly associated with the 3′ stem-loop of the mature crRNA"],
 and is tethered into the complex by a helix from the first backbone subunit entering the
 cleft on its non-RNA face
-[PMID:25103409 "The V-shaped cleft, opposite the RNA binding face of Cas6e, provides a binding site for a short helix from Cas7.1 that tethers Cas6e to the helical backbone of Cascade"],
+[source: PMID:25103409 "The V-shaped cleft, opposite the RNA binding face of Cas6e, provides a binding site for a short helix from Cas7.1 that tethers Cas6e to the helical backbone of Cascade"],
 so the enzyme-product pair is read as the seed of assembly
-[PMID:25103409 "this sub-complex may serve as a platform for the ordered assembly of the remaining 10 protein subunits that compose the backbone, tail, and belly of Cascade"].
+[source: PMID:25103409 "this sub-complex may serve as a platform for the ordered assembly of the remaining 10 protein subunits that compose the backbone, tail, and belly of Cascade"].
 Its RNA recognition is sequence-specific, unlike the backbone's
-[PMID:25103409 "Unlike Cas6e and Cas5e, which make sequence-specific interactions with portions of the CRISPR repeat sequence, the Cas7 proteins polymerize along the crRNA via non-sequence specific interactions"].
+[source: PMID:25103409 "Unlike Cas6e and Cas5e, which make sequence-specific interactions with portions of the CRISPR repeat sequence, the Cas7 proteins polymerize along the crRNA via non-sequence specific interactions"].
 
 Hence the intra-complex `GO:0005515` row is MODIFYed to GO:0005198 structural molecule
 activity, the same replacement used for casA, casB, casC and casD. This is what keeps the
@@ -79,10 +79,10 @@ dual role visible: GO:0004521 for the chemistry, GO:0003723 for the sequence-spe
 
 CasE's second `GO:0005515` row is an IPI with UniProtKB:Q46896 (Cas1/YgbT). Unlike the
 equivalent casC row, this one has a demonstrated functional consequence in the same paper
-[PMID:21219465 "purified recombinant YgcH (a Cascade subunit) inhibited the HJ cleavage activity of YgbT in a concentration-dependent manner"],
+[source: PMID:21219465 "purified recombinant YgcH (a Cascade subunit) inhibited the HJ cleavage activity of YgbT in a concentration-dependent manner"],
 with the interaction itself validated in both directions
-[PMID:21219465 "we reproducibly detected two subunits of the CRISPR-associated Cascade complex, YgcJ (CasC) and YgcH (CasE)"],
-[PMID:21219465 "In each case, mass spectrometry analyses of the affinity-purified protein confirmed its association with YgbT"].
+[source: PMID:21219465 "we reproducibly detected two subunits of the CRISPR-associated Cascade complex, YgcJ (CasC) and YgcH (CasE)"],
+[source: PMID:21219465 "In each case, mass spectrometry analyses of the affinity-purified protein confirmed its association with YgbT"].
 UniProt Q46897 records it as a function in its own right: "Partially inhibits the cleavage
 of Holliday junctions by YgbT (Cas1)."
 
@@ -98,8 +98,8 @@ REMOVEd instead.
 ### Complex term
 
 Same as the other four subunits. Cascade is demonstrably a ribonucleoprotein
-[PMID:25103409 "both assemblies consist of 11 protein subunits and a single 61-nt crRNA that traverses the length of the complex"],
-[PMID:23079036 "The E. coli Cascade complex is a 405 KDa ribonucleoprotein complex assembled from crRNA and five functionally essential Cse proteins"],
+[source: PMID:25103409 "both assemblies consist of 11 protein subunits and a single 61-nt crRNA that traverses the length of the complex"],
+[source: PMID:23079036 "The E. coli Cascade complex is a 405 KDa ribonucleoprotein complex assembled from crRNA and five functionally essential Cse proteins"],
 so both GO:0032991 rows are MODIFYed to GO:1990904 ribonucleoprotein complex — including
 the IPI row from the Babu paper, because that paper itself names the complex
 ("two subunits of the CRISPR-associated Cascade complex"). GO has no CC term for Cascade

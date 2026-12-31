@@ -9,15 +9,9 @@ PMID:18399988 and PMID:21536008 from the abstracts.
 
 ## Literature
 
-- Ferredoxin reductase activity [PMID:18399988 "In this paper, we present evidence that
-  the S. pombe ferredoxin reductase, arh1, and ferredoxin, etp1fd provide mammalian class
-  I cytochromes P450 with reduction equivalents."]
-- No NADH/NADPH preference in vitro [PMID:18399988 "The modified reductase arh1_A18G
-  displayed spectroscopic characteristics similar to AdR and was shown to be capable of
-  accepting electrons with no evident preference for NADH or NADPH, respectively."]
-- Weak FAD binding [PMID:18399988 "The recombinant reductase showed an unusual weak
-  binding of flavin adenine dinucleotide (FAD), which was mastered by modifying the
-  FAD-binding region by site-directed mutagenesis yielding a stable holoprotein."]
+- Ferredoxin reductase activity [source: PMID:18399988 "In this paper, we present evidence that the S. pombe ferredoxin reductase, arh1, and ferredoxin, etp1fd provide mammalian class I cytochromes P450 with reduction equivalents."]
+- No NADH/NADPH preference in vitro [source: PMID:18399988 "The modified reductase arh1_A18G displayed spectroscopic characteristics similar to AdR and was shown to be capable of accepting electrons with no evident preference for NADH or NADPH, respectively."]
+- Weak FAD binding [source: PMID:18399988 "The recombinant reductase showed an unusual weak binding of flavin adenine dinucleotide (FAD), which was mastered by modifying the FAD-binding region by site-directed mutagenesis yielding a stable holoprotein."]
 - Role in CoQ synthesis is by homology only (no S. pombe test).
 
 ## Audit decisions (2026-11)

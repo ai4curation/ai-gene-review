@@ -5,13 +5,8 @@ no PMC body available).
 
 ## Biology
 
-- In vitro transcription with purified TrpI [PMID:1904858 "purified TrpI protein and indoleglycerol
-  phosphate (InGP) activate transcription initiation at the trpBA promoter (trpPB) and repress
-  initiation at the trpI promoter (trpPI)"]; direct effect [PMID:1904858 "activation of trpPB is
-  mediated by a direct effect of TrpI on transcription initiation at trpPB"].
-- Binding sites [PMID:2107533 "in the absence of InGP, the binding site of TrpI is located in the -52 to
-  -77 region of the trpBA promoter; in the presence of InGP, the binding region is extended to the -32
-  region"].
+- In vitro transcription with purified TrpI [source: PMID:1904858 "purified TrpI protein and indoleglycerol phosphate (InGP) activate transcription initiation at the trpBA promoter (trpPB) and repress initiation at the trpI promoter (trpPI)"]; direct effect [source: PMID:1904858 "activation of trpPB is mediated by a direct effect of TrpI on transcription initiation at trpPB"].
+- Binding sites [source: PMID:2107533 "in the absence of InGP, the binding site of TrpI is located in the -52 to -77 region of the trpBA promoter; in the presence of InGP, the binding region is extended to the -32 region"].
 - No GO term for regulation of tryptophan biosynthesis; GO:2000284 is the most specific available.
 - Related reviews in this folder: trpC, trpE, trpG (biosynthetic enzymes).
 

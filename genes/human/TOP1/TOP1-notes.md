@@ -14,9 +14,7 @@ publications.
   the ancestral nucleolus call on node `PTN000033230`; `just paint-losses human
   TOP1` reported no IRD/IKR loss on the TOP1 lineage.
 - TOP1 is a nuclear/nucleolar enzyme and can remain bound to mitotic
-  chromosomes [PMID:9049244, "In mitosis, topoisomerase IIbeta diffused
-  completely into the cytosol, whereas topoisomerases I and IIalpha remained
-  chromosome bound."].
+  chromosomes [source: PMID:9049244 "In mitosis, topoisomerase IIbeta diffused completely into the cytosol, whereas topoisomerases I and IIalpha remained chromosome bound."].
 - The BMAL1/circadian rows were retained as non-core regulatory contexts:
   PMID:22904072 supports TOP1-dependent Bmal1 promoter topology and circadian
   period changes, but not a sequence-specific RNA polymerase II
@@ -28,8 +26,7 @@ publications.
 - Bare `GO:0005515` protein-binding rows were removed under the protein-binding
   policy while the more specific `GO:0019904` SF2/ASF RS-domain row was retained
   as part of TOP1's experimentally reported secondary kinase interaction
-  [PMID:9611241, "at least two distinct domains of Topo I are necessary for
-  kinase activity"].
+  [source: PMID:9611241 "at least two distinct domains of Topo I are necessary for kinase activity"].
 - UniProt records an endothelial F3 pre-mRNA alternative-splicing function for
   the TOP1/CLK SR-protein kinase arm from PMID:19168442. The review used that
   context to explain the non-core SF2/ASF domain-binding row, but did not add a

@@ -18,11 +18,7 @@
 - PubMed `SMIM10[tiab] OR CXorf69[tiab]` -> 2 hits; `"small integral membrane protein 10"` -> 3
   (two about paralogs, one irrelevant).
 - PMID:30237439 (Oncogene 2019; abstract only cached). A yeast functional screen for human cDNAs that
-  rescue BRAF-V600E toxicity recovered SMIM10. [PMID:30237439 "we identify
-  SMIM10, a mitochondrial protein that in melanoma cells selectively downregulates
-  BRAFV600E RNA and protein levels, by acting indirectly at the
-  post-transcriptional level."] Overexpression caused [PMID:30237439 "disrupted mitochondrial
-  structure/function and undergo senescence"]. The effect is indirect and overexpression-based.
+  rescue BRAF-V600E toxicity recovered SMIM10. [source: PMID:30237439 "we identify SMIM10, a mitochondrial protein that in melanoma cells selectively downregulates BRAFV600E RNA and protein levels, by acting indirectly at the post-transcriptional level."] Overexpression caused [source: PMID:30237439 "disrupted mitochondrial structure/function and undergo senescence"]. The effect is indirect and overexpression-based.
   Mitochondrial localization is stated but the method is not visible in the abstract. Not used for a NEW CC
   annotation: abstract-only, overexpression, and SMIM10 has no independent mitochondrial proteomics
   support in GOA. Recorded as a suggested question instead.

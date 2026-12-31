@@ -9,6 +9,6 @@ Deep-research providers were unavailable during this pass, so these notes summar
 
 ## 2026-12-22
 
-- The statement above that no primary paper shows TULP4 in a ubiquitin ligase is out of date. [PMID:37650344 "TULP4 is involved in the formation of a novel E3 ligase through interaction with CUL5-ELOB/C-RNF7"]. Only the abstract is cached. It names no substrate.
-- Mouse knockout: [PMID:38115643 "Systemic Tulp4 deficiency exerted a strong impact on embryonic development"].
+- The statement above that no primary paper shows TULP4 in a ubiquitin ligase is out of date. [source: PMID:37650344 "TULP4 is involved in the formation of a novel E3 ligase through interaction with CUL5-ELOB/C-RNF7"]. Only the abstract is cached. It names no substrate.
+- Mouse knockout: [source: PMID:38115643 "Systemic Tulp4 deficiency exerted a strong impact on embryonic development"].
 - PubMed search `TULP4[Title/Abstract]` returned 30 records; the titles and abstracts of the first 12 were read. Many concern the circular RNA circTulp4, which says nothing about the protein.

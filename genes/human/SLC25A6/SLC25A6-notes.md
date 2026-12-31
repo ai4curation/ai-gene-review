@@ -27,8 +27,7 @@ exporting the newly made ATP to the cytosol.
 - Earliest sequence/identification: Cozens, Runswick & Walker 1989 characterized the
   human nuclear genes for the ADP/ATP translocase and describe the biochemical role:
   "It carries ATP from the matrix into the intermembrane space and transports ADP
-  back." [PMID:2541251 "It carries ATP from the matrix into the intermembrane space
-  and transports ADP back."]. (This paper is the NAS reference for GO:0005471; it is a
+  back." [source: PMID:2541251 "It carries ATP from the matrix into the intermembrane space and transports ADP back."]. (This paper is the NAS reference for GO:0005471; it is a
   gene/sequence paper, hence NAS not IDA.)
 - The direct human ADP/ATP antiporter activity annotation is transferred by ISS from
   bovine ANT1 (UniProtKB:P02722) and human ANT2 (P48962) orthologs; the mechanistic
@@ -66,13 +65,9 @@ enzyme — no catalytic/EC MF should be assigned.
   [file:human/SLC25A6/SLC25A6-uniprot.txt].
 - Influenza A PB1-F2 induces apoptosis via direct interaction with ANT3 (inner
   membrane) and VDAC1 (outer membrane) of the PTPC (Zamarin et al. 2005):
-  [PMID:16201016 "the viral protein uniquely interacts with the inner mitochondrial
-  membrane adenine nucleotide translocator 3 and the outer mitochondrial membrane
-  voltage-dependent anion channel 1, both of which are implicated in the mitochondrial
-  permeability transition during apoptosis."].
+  [source: PMID:16201016 "the viral protein uniquely interacts with the inner mitochondrial membrane adenine nucleotide translocator 3 and the outer mitochondrial membrane voltage-dependent anion channel 1, both of which are implicated in the mitochondrial permeability transition during apoptosis."].
   Same paper on ANT3's biochemical role and conditional pore behavior:
-  [PMID:16201016 "ANT3 is an inner mitochondrial membrane protein that functions as an
-  antiporter catalyzing the exchange of ATP for ADP"].
+  [source: PMID:16201016 "ANT3 is an inner mitochondrial membrane protein that functions as an antiporter catalyzing the exchange of ATP for ADP"].
 - Because ANT3 is ubiquitous and shares this with the other ANT isoforms, the
   mPTP-complex membership (GO:0005757) and regulation-of-membrane-permeability
   (GO:0046902) annotations are IBA family-level inferences. They are biologically

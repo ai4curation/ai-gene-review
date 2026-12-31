@@ -23,15 +23,13 @@ cellular response to nitrogen starvation and `GO:0097352` autophagosome
 maturation. These rows are plausible for A. nidulans: Pinar et al. directly
 followed GFP-Atg8 from PAS puncta into phagophores and autophagosomes, and the
 Swiss-Prot record retains the conserved mature glycine that is lipidated with
-phosphatidylethanolamine [PMID:23722157, "Initially, GFP-Atg8 puncta give rise
-to expanding phagophores engulfing a portion of cytoplasm."].
+phosphatidylethanolamine [source: PMID:23722157 "Initially, GFP-Atg8 puncta give rise to expanding phagophores engulfing a portion of cytoplasm."].
 
 The fungal-specific `PTN000861115` node places `GO:0000329` fungal-type vacuole
 membrane from S. cerevisiae and S. pombe Atg8 evidence. This is a sound PAINT
 transfer for A. nidulans Atg8 because this is a fungal member of PTHR10969.
 Direct GFP-Atg8 proteolysis shows delivery into the vacuolar lumen rather than
-stable vacuolar-membrane action [PMID:23722157, "GFP accumulation following
-vacuolar GFP-Atg8 proteolysis is a bona fide indicator of autophagy"].
+stable vacuolar-membrane action [source: PMID:23722157 "GFP accumulation following vacuolar GFP-Atg8 proteolysis is a bona fide indicator of autophagy"].
 
 ## Cached Publication Findings
 
@@ -39,32 +37,24 @@ Pinar et al. 2013 is the key direct cell-biological paper for A. nidulans Atg8.
 It established GFP-Atg8 as a PAS/phagophore/autophagosome marker during
 nitrogen starvation, showed Atg8-positive puncta give rise to expanding
 phagophores, and used GFP-Atg8 processing as a vacuolar delivery assay
-[PMID:23722157, "Initially, GFP-Atg8 puncta give rise to expanding
-phagophores engulfing a portion of cytoplasm."].
+[source: PMID:23722157 "Initially, GFP-Atg8 puncta give rise to expanding phagophores engulfing a portion of cytoplasm."].
 
 Katz et al. 2015 compared starvation responses in `atgA`, the ATG1 ortholog,
 and `atgH`, the ATG8 ortholog. The cached abstract is enough to show that the
 ATG8 ortholog was directly assayed under carbon- and nitrogen-limiting
 conditions, but full text would be needed for detailed mutant interpretation
-[PMID:26296599, "Compared to wild-type strains and the xprGΔ and xprG1
-mutants, conidiation of the autophagy mutants was reduced in carbon- or
-nitrogen-limiting conditions but not during growth on nutrient-sufficient
-medium."].
+[source: PMID:26296599 "Compared to wild-type strains and the xprGΔ and xprG1 mutants, conidiation of the autophagy mutants was reduced in carbon- or nitrogen-limiting conditions but not during growth on nutrient-sufficient medium."].
 
 Balasubramanian and Osmani 2025 imaged GFP-Atg8 with Tom20-mRFP and found
 mitophagy during nitrogen-limited A. nidulans biofilm formation. The paper
 corroborates the inherited mitophagy row, but it does not add a specific
 Atg8 molecular activity beyond the conserved autophagic membrane role
-[PMID:40860045, "The data confirm the accumulation of GFP-Atg8 and Tom20-mRFP
-signals in vacuoles results from autophagy/mitophagy during biofilm development
-in nitrogen-limiting media."].
+[source: PMID:40860045 "The data confirm the accumulation of GFP-Atg8 and Tom20-mRFP signals in vacuoles results from autophagy/mitophagy during biofilm development in nitrogen-limiting media."].
 
 Pinar et al. 2026 localized TRAPPC11 and TRAPPC12 to Atg8-positive
 preautophagosomes and refined how A. nidulans TRAPPIII is recruited to
 autophagy. This is upstream of Atg8 but confirms continued use of Atg8 as a PAS
-marker in direct A. nidulans autophagy experiments [PMID:42483769,
-"TRAPPC11 and TRAPPC12 localize to pre-autophagosomes and their ablation
-impairs autophagy."].
+marker in direct A. nidulans autophagy experiments [source: PMID:42483769 "TRAPPC11 and TRAPPC12 localize to pre-autophagosomes and their ablation impairs autophagy."].
 
 ## 2024-2026 PubMed/Europe PMC Search
 

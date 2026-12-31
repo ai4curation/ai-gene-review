@@ -19,7 +19,7 @@
   (YdiU_SelO)** — this is the bacterial-to-eukaryote-conserved SelO/YdiU family.
 - **Pseudokinase (protein-kinase-like) fold**: SelO adopts a protein-kinase-like fold but with
   ATP "flipped" in the active site, enabling AMP transfer instead of phosphotransfer
-  [PMID:30270044 abstract, "The crystal structure of a SelO homolog reveals a protein / kinase-like fold with ATP flipped in the active site"].
+  [source: PMID:30270044 "The crystal structure of a SelO homolog reveals a protein / kinase-like fold with ATP flipped in the active site"] (abstract).
 - **ATP-binding site**: multiple UniProt BINDING features for ATP (residues 120, 122, 123, 144,
   156, 157, 208, 215, 297) transferred by similarity from the bacterial homolog (Q87VB1) →
   supports GO:0005524 ATP binding.
@@ -36,15 +36,14 @@
 - **SelO is a protein AMPylase (adenylyltransferase)**: transfers AMP from ATP to Ser/Thr/Tyr
   residues of target proteins. Demonstrated experimentally for the SelO family (bacterial homolog
   crystal structure + human/yeast enzymes) [source: PMID:30270044 "we show that the highly conserved pseudokinase selenoprotein-O (SelO) transfers AMP from ATP to Ser, Thr, and Tyr residues on protein substrates"] (abstract).
-- **SelO localizes to mitochondria** [PMID:30270044 abstract, "SelO pseudokinases localize / to the mitochondria"; PMID:40849408, "Selenoprotein O (SelO), which is localized in the mitochondria"].
+- **SelO localizes to mitochondria** [source: PMID:30270044 "SelO pseudokinases localize / to the mitochondria"] (abstract) [source: PMID:40849408 "Selenoprotein O (SelO), which is localized in the mitochondria"].
 - **SelO AMPylates redox-homeostasis proteins and is required for the oxidative-stress response**
-  [PMID:30270044 abstract, "and AMPylate proteins involved in redox homeostasis. Consequently, SelO activity / is necessary for the proper cellular response to oxidative / stress"].
+  [source: PMID:30270044 "and AMPylate proteins involved in redox homeostasis. Consequently, SelO activity / is necessary for the proper cellular response to oxidative / stress"] (abstract).
 - **Family is deeply conserved** — bacteria (E. coli YdiU), S. cerevisiae, human — and in
   E. coli / S. cerevisiae SelO "catalyzes AMPylation to protect cells from oxidative damage and
-  cell death" [PMID:40849408, "SelO is conserved in E. coli and S. cerevisiae, where it catalyzes AMPylation to protect cells from oxidative damage and cell death"].
+  cell death" [source: PMID:40849408 "SelO is conserved in E. coli and S. cerevisiae, where it catalyzes AMPylation to protect cells from oxidative damage and cell death"].
 - **Mammalian SelO substrates include mitochondrial metabolic enzymes** (glutamate dehydrogenase,
-  pyruvate dehydrogenase), regulating metabolic flux [PMID:40849408 abstract, "mammalian
-  Selenoprotein O regulates metabolic flux through AMPylation of key mitochondrial proteins including glutamate / dehydrogenase and pyruvate dehydrogenase"].
+  pyruvate dehydrogenase), regulating metabolic flux [source: PMID:40849408 "mammalian Selenoprotein O regulates metabolic flux through AMPylation of key mitochondrial proteins including glutamate / dehydrogenase and pyruvate dehydrogenase"] (abstract).
 
 ### NOT known specifically for S. pombe sel0 (knowledge gaps)
 - **No S. pombe-specific experimental data.** UniProt `PE 3: Inferred from homology`; every GOA

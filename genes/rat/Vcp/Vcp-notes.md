@@ -8,10 +8,8 @@
   `Vcp-deep-research-manual.md` from cached publications.
 - Rat-specific experimental evidence is strong for: hexameric ATPase activity and
   nucleotide binding [source: PMID:18332143 "We sought to explore nucleotide binding to recombinant rat p97 by studying the D1 and D2 domains separately."] (PMID:7806566), the
-  p97-p47 and p97-Ufd1-Npl4 complexes [PMID:10811609 "Cytosolic p97 therefore comprises
-  at least two alternative complexes: p97/p47 and p97/Ufd1/Npl4."], p97/p47-driven Golgi
-  reassembly [PMID:10811609 "Only a combination of p97 and p47 could promote
-  reassembly."], and ERAD of IP3 receptors in rat cells [PMID:16103111].
+  p97-p47 and p97-Ufd1-Npl4 complexes [source: PMID:10811609 "Cytosolic p97 therefore comprises at least two alternative complexes: p97/p47 and p97/Ufd1/Npl4."], p97/p47-driven Golgi
+  reassembly [source: PMID:10811609 "Only a combination of p97 and p47 could promote reassembly."], and ERAD of IP3 receptors in rat cells [PMID:16103111].
 - Most other process terms are ISO/IEA from human/mouse VCP. Accepted where VCP does
   the work (ubiquitin-dependent extraction: autophagosome maturation, chromatin
   extraction, SG disassembly); downgraded where the source shows only a downstream

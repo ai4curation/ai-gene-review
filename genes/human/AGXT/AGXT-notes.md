@@ -8,9 +8,7 @@ causes primary hyperoxaluria type 1 (PH1, MIM:259900).
 - Peroxisomal aminotransferase that transaminates glyoxylate to glycine
   (glyoxylate + L-alanine -> glycine + pyruvate; EC 2.6.1.44) and thereby
   detoxifies glyoxylate, preventing its oxidation to oxalate
-  [UniProt P21549 FUNCTION; PMID:23229545 "Failure to transaminate glyoxylate
-  to glycine within the peroxisomes, allows glyoxylate to diffuse into the
-  cytosol where it is oxidized to the metabolic end product oxalate"].
+  [source: PMID:23229545 "Failure to transaminate glyoxylate to glycine within the peroxisomes, allows glyoxylate to diffuse into the cytosol where it is oxidized to the metabolic end product oxalate"] (UniProt P21549 FUNCTION).
 - Also catalyses serine:pyruvate transamination (EC 2.6.1.51; L-serine +
   pyruvate = 3-hydroxypyruvate + L-alanine) contributing to serine metabolism /
   gluconeogenesis [PMID:10347152].
@@ -115,8 +113,7 @@ abstracts are not used to claim wrong genes or absent experiments.
 ### Catalytic participation and substrate scope
 
 AGXT directly converts both substrates of its principal reaction: glyoxylate to
-glycine and L-alanine to pyruvate [PMID:17696873, "the enzyme is highly specific
-for catalysing glyoxylate to glycine processing"; cached UniProt RHEA:24248]. Thus
+glycine and L-alanine to pyruvate [source: PMID:17696873 "the enzyme is highly specific for catalysing glyoxylate to glycine processing"] (cached UniProt RHEA:24248). Thus
 glycine synthesis, glyoxylate catabolism and alanine catabolism are three views of
 one catalytic event, consolidated into one PLP-dependent, homodimeric matrix core.
 No assertion that AGXT dominates total hepatic alanine disposal is needed.
@@ -161,7 +158,7 @@ reaction, while the reverse serine pair is covered by the specific serine MF.
 ### Localization, complexes and propagation
 
 Direct normal-human-liver immunogold microscopy supports matrix localization
-[PMID:3418107, "randomly dispersed throughout the peroxisomal matrix"]. Broad
+[source: PMID:3418107 "randomly dispersed throughout the peroxisomal matrix"]. Broad
 peroxisome annotations remain valid at their source resolution. Cytoplasm
 includes organelles and is not synonymous with cytosol, so the ARBA cytoplasm
 annotation is accepted without inventing a default-localization mechanism.

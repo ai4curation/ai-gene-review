@@ -9,17 +9,12 @@
   the downstream ORF encodes SmN (SNRPN). Separate UniProt entry and HGNC symbol, so it has
   its own folder (CLAUDE.md alt-ORF convention).
 - **Symbol collision:** "SNURF" was also the original name of RNF4 (small nuclear RING
-  finger protein, 194 aa) [PMID:9710597 "194 amino acid residues and comprising a consensus
-  C3HC4 zinc finger (RING) structure"]. Most PubMed hits for "SNURF" are RNF4 papers
+  finger protein, 194 aa) [source: PMID:9710597 "194 amino acid residues and comprising a consensus C3HC4 zinc finger (RING) structure"]. Most PubMed hits for "SNURF" are RNF4 papers
   (PMID:10617653, 10934038, 11319220, 15707587 ...). None of them concern Q9Y675.
 
 ### Evidence for the SNRPN-uORF protein
-- Only primary paper: Gray et al. 1999 [PMID:10318933 "SNURF encodes a highly basic 71-aa
-  protein that is nuclear-localized (as is SmN)"]; GFP fusion [PMID:10318933 "C-terminally
-  tagged SNURF–GFP is indeed targeted to the nucleus when ectopically expressed"]; protein
-  detected in normal but not PWS cells. Function unknown [PMID:10318933 "Additional studies
-  are needed to determine whether SNURF functions as a ubiquitin-like or RNA-binding protein
-  or has other biochemical functions."]. Wobble-position-biased substitution pattern argues
+- Only primary paper: Gray et al. 1999 [source: PMID:10318933 "SNURF encodes a highly basic 71-aa protein that is nuclear-localized (as is SmN)"]; GFP fusion [source: PMID:10318933 "C-terminally tagged SNURF–GFP is indeed targeted to the nucleus when ectopically expressed"]; protein
+  detected in normal but not PWS cells. Function unknown [source: PMID:10318933 "Additional studies are needed to determine whether SNURF functions as a ubiquitin-like or RNA-binding protein or has other biochemical functions."]. Wobble-position-biased substitution pattern argues
   for coding selection.
 - HPA immunofluorescence: nuclear speckles, reliability "Supported" (proteinatlas.org JSON for
   ENSG00000273173, queried 2026-10-08).

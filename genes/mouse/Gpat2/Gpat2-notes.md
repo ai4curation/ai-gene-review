@@ -33,18 +33,14 @@ acyltransferase 2" and the mouse primary papers were cached with `just fetch-pmi
 
 - Enzyme activity (GPAT, EC 2.3.1.15): Wang et al. 2007 cloned Gpat2 from mouse
   testis; transfection into Cos-7 increased NEM-sensitive GPAT activity 30% and
-  [14C]oleate incorporation into TAG 84% [PMID:17689486 "When Cos-7 cells were
-  transiently transfected with GPAT2, NEM-sensitive GPAT activity increased 30%."].
+  [14C]oleate incorporation into TAG 84% [source: PMID:17689486 "When Cos-7 cells were transiently transfected with GPAT2, NEM-sensitive GPAT activity increased 30%."].
   Harada et al. 2007 independently cloned it (xGPAT1) and saw GPAT activity in CHO-K1
-  [PMID:17013544 "showed GPAT activity when epitope-tagged xGPAT1 was expressed in
-  Chinese hamster ovary (CHO)-K1 cells"].
+  [source: PMID:17013544 "showed GPAT activity when epitope-tagged xGPAT1 was expressed in Chinese hamster ovary (CHO)-K1 cells"].
 - Lewin et al. 2004 (PMID:14724270) detected an NEM-sensitive mitochondrial GPAT
   activity in GPAT1-null liver, named mtGPAT2, before the gene was cloned. The
   attribution of this activity to the Gpat2 gene product rests on later work; the
   MGI IDA rows from this paper are kept, deferring to the curators.
-- Acyl-CoA preference: arachidonoyl-CoA [PMID:22905194 "GPAT2 overexpression
-  significantly increased GPAT activity only when arachidonoyl-CoA was used as a
-  substrate"]. AGPAT activity also rose in membranes of overexpressing cells, but the
+- Acyl-CoA preference: arachidonoyl-CoA [source: PMID:22905194 "GPAT2 overexpression significantly increased GPAT activity only when arachidonoyl-CoA was used as a substrate"]. AGPAT activity also rose in membranes of overexpressing cells, but the
   authors note "we cannot exclude the possibility that the protein has dual enzymatic
   activities" — i.e. the AGPAT activity is less firmly attributed to GPAT2 itself.
   All enzyme data are from crude membranes of overexpressing cells; no purified

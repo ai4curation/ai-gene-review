@@ -6,10 +6,10 @@
 - The CRD binds β-galactosides (lactose, N-acetyllactosamine/LacNAc), structurally solved at high resolution (e.g. PDB 1A3K, 2.1 Å; UniProt RN[25] PMID:9582341).
 
 ## Core molecular function: β-galactoside / carbohydrate binding + lattice formation
-- "Galactose-specific lectin which binds IgE" (UniProt FUNCTION). Cloned as a galactose-specific macrophage lectin [PMID:2402511 "Molecular cloning of a human macrophage lectin specific for galactose"] and as a galactoside-binding lectin homologous to mouse Mac-2 [UniProt RN3 PMID:2022338].
+- "Galactose-specific lectin which binds IgE" (UniProt FUNCTION). Cloned as a galactose-specific macrophage lectin "Molecular cloning of a human macrophage lectin specific for galactose" (PMID:2402511) and as a galactoside-binding lectin homologous to mouse Mac-2 [UniProt RN3 PMID:2022338].
 - Gal-3 is monomeric but achieves functional **multivalency** via N-terminal self-association: "galectin-3 is monomeric, and its functional multivalency therefore is somewhat of a mystery... the disordered N-terminal domain (residues ∼20-100) interacts with itself and with a part of the CRD... forming a fuzzy complex" and "galectin-3 can also undergo liquid-liquid phase separation" [PMID:28893908]. This is the molecular basis for lattice/agglutination.
 - Extracellular agglutination/lattice: "The mechanism through which galectin-3 agglutinates (acting as a 'bridge' to aggregate glycosylated molecules)... Our data show that its N-terminal domain (NTD) undergoes LLPS... aggregate LPS micelles. Aggregation is reversed when interactions between the LPS and the carbohydrate recognition domains are blocked by lactose" [PMID:32144274]. → DisProt annotated GO:0140693 molecular condensate scaffold activity from these two papers.
-- Polysaccharide binding to NT: a novel binding site within the N-terminal tail in addition to two CRD sites [PMID:28973299 "two within its carbohydrate recognition domain (CRD) and one at a novel site within the NT"]. → supports GO:0030246 carbohydrate binding EXP DisProt.
+- Polysaccharide binding to NT: a novel binding site within the N-terminal tail in addition to two CRD sites [source: PMID:28973299 "two within its carbohydrate recognition domain (CRD) and one at a novel site within the NT"]. → supports GO:0030246 carbohydrate binding EXP DisProt.
 
 This carbohydrate-binding + lattice-forming activity is the CORE function; nearly all downstream biology (adhesion, immune modulation, chemoattraction, apoptosis regulation) is mediated by cross-linking glycoconjugates.
 
@@ -63,20 +63,13 @@ into the existing, already-complete review. Conservative enrichment only — no 
 ### References added (resolved to PMID via NCBI ID converter, fetched with `fetch-pmid`, full text cached)
 - **PMID:32521192** — Jia et al. 2020, *Autophagy*, "MERIT, a cellular system coordinating lysosomal
   repair, removal and replacement" (DOI 10.1080/15548627.2020.1779451; Falcon key `jia2020meritacellular`).
-  HIGH/VERIFIED. Landmark lysophagy paper. Verbatim: [PMID:32521192 "LGALS3 (galectin 3) detects
-  membrane damage by detecting exposed lumenal glycosyl groups, recruits and organizes ESCRT components
-  PDCD6IP/ALIX, CHMP4A, and CHMPB at damaged sites on the lysosomes, and facilitates ESCRT-driven repair
-  of lysosomal membrane. At later stages, LGALS3 cooperates with TRIM16, an autophagy receptor-regulator,
-  to engage autophagy machinery in removal of excessively damaged lysosomes."]
+  HIGH/VERIFIED. Landmark lysophagy paper. Verbatim: [source: PMID:32521192 "LGALS3 (galectin 3) detects membrane damage by detecting exposed lumenal glycosyl groups, recruits and organizes ESCRT components PDCD6IP/ALIX, CHMP4A, and CHMPB at damaged sites on the lysosomes, and facilitates ESCRT-driven repair of lysosomal membrane. At later stages, LGALS3 cooperates with TRIM16, an autophagy receptor-regulator, to engage autophagy machinery in removal of excessively damaged lysosomes."]
 - **PMID:34612142** — Burbidge et al. 2022, *Autophagy*, "LGALS3 (galectin 3) mediates an unconventional
   secretion of SNCA/α-synuclein…" (DOI 10.1080/15548627.2021.1967615; Falcon `burbidge2022lgals3(galectin3)`).
-  HIGH/VERIFIED. Verbatim: [PMID:34612142 "We demonstrate that LGALS3 (galectin 3) mediates the release of
-  SNCA following vesicular damage."]
+  HIGH/VERIFIED. Verbatim: [source: PMID:34612142 "We demonstrate that LGALS3 (galectin 3) mediates the release of SNCA following vesicular damage."]
 - **PMID:41194217** — Liu et al. 2025, *Biol Direct*, "Galectin-3 directs mitophagy…" (DOI
   10.1186/s13062-025-00692-1; Falcon `liu2025galectin3directsmitophagy`). MEDIUM/VERIFIED. Ties LLPS to
-  intracellular organelle QC. Verbatim: [PMID:41194217 "mutations in key residues that confer the
-  liquid-liquid phase separation (LLPS) properties of Galectin-3 abrogates its mitochondrial
-  relocalization, ULK1 recruitment, and mitophagy"].
+  intracellular organelle QC. Verbatim: [source: PMID:41194217 "mutations in key residues that confer the liquid-liquid phase separation (LLPS) properties of Galectin-3 abrogates its mitochondrial relocalization, ULK1 recruitment, and mitophagy"].
 
 Note: Falcon also cites the TMED10 secretion paper (zhang2020atranslocationpathway, Cell 2020); this is the
 SAME paper already in the review as PMID:32272059 (the title there reads "A Translocation Pathway for

@@ -32,11 +32,7 @@ series — dimer, hexamer, octamer — with "Hexamers are critical for budding" 
 ## Core role: plasma-membrane assembly and budding
 
 - VP40 expressed alone is sufficient to make membrane-bound particles, and this
-  depends on its N-terminal PPxY late domain [PMID:11333902 "We found that VP40
-  is indeed able to induce particle formation when it is expressed in mammalian
-  cells, and this process appeared to rely on a conserved N-terminal PPXY motif,
-  as mutation or loss of this motif resulted in markedly reduced particle
-  formation."].
+  depends on its N-terminal PPxY late domain [source: PMID:11333902 "We found that VP40 is indeed able to induce particle formation when it is expressed in mammalian cells, and this process appeared to rely on a conserved N-terminal PPXY motif, as mutation or loss of this motif resulted in markedly reduced particle formation."].
 - The same paper is the direct membrane-association evidence: "Flotation gradient
   analysis indicated that VP40 binds to membranes in a hydrophobic manner, as
   NaCl at 1 M did not release the protein from the lipid bilayer."
@@ -45,21 +41,13 @@ series — dimer, hexamer, octamer — with "Hexamers are critical for budding" 
 - The membrane in question is the plasma membrane inner leaflet. VP40
   selectively penetrates PM-mimetic monolayers, and hydrophobic C-terminal
   residues Leu213/Ile293/Leu295/Val298 are required for PM localisation,
-  oligomerisation and VLP egress [PMID:23297401 "Mutagenesis of this hydrophobic
-  region consisting of Leu 213 , Ile 293 , Leu 295 , and Val 298 demonstrated
-  that membrane penetration is critical to plasma membrane localization, VP40
-  oligomerization, and viral particle egress."]. Confocal imaging in that study:
+  oligomerisation and VLP egress [source: PMID:23297401 "Mutagenesis of this hydrophobic region consisting of Leu 213 , Ile 293 , Leu 295 , and Val 298 demonstrated that membrane penetration is critical to plasma membrane localization, VP40 oligomerization, and viral particle egress."]. Confocal imaging in that study:
   "WT EGFP-VP40 was predominantly localized to the PM with strong visual evidence
   of VLP extensions stemming from the PM".
 - Penetration depth was measured at 8.1 Å into the bilayer hydrocarbon core, and
-  VP40 tubulates liposomes and vesiculates GUVs [PMID:23663837 "hydrophobic
-  residues that penetrate deeply into the plasma membrane are essential for
-  plasma membrane localization and virus-like particle formation and release from
-  cells."].
+  VP40 tubulates liposomes and vesiculates GUVs [source: PMID:23663837 "hydrophobic residues that penetrate deeply into the plasma membrane are essential for plasma membrane localization and virus-like particle formation and release from cells."].
 - PI(4,5)P2 is required for the extensive (>12-mer) oligomerisation at the PM and
-  for egress [PMID:26753796 "VP40 is the most abundant protein in EBOV virions
-  and can form authentic looking virus like particles (VLPs) that bud from the
-  plasma membrane of live cells in the absence of other EBOV proteins"].
+  for egress [source: PMID:26753796 "VP40 is the most abundant protein in EBOV virions and can form authentic looking virus like particles (VLPs) that bud from the plasma membrane of live cells in the absence of other EBOV proteins"].
 - Oligomers sit in detergent-resistant/raft membrane: "we demonstrate VP40
   oligomers in lipid rafts of mammalian cells, virus-like particles, and in the
   authentic Ebola virus" and "we demonstrate the active recruitment of TSG101
@@ -90,9 +78,7 @@ domains) (same file, DOMAIN block).
 ## RNA binding / octamer
 
 The octameric ring binds a specific ssRNA sequence in a pocket at the
-dimer–dimer interface [PMID:12679020 "This strongly indicates, together with the
-RNA binding properties of full-length oligomeric VP40 in vitro, that octameric
-VP40 bound to a specific RNA sequence plays a role in the virus life cycle."].
+dimer–dimer interface [source: PMID:12679020 "This strongly indicates, together with the RNA binding properties of full-length oligomeric VP40 in vitro, that octameric VP40 bound to a specific RNA sequence plays a role in the virus life cycle."].
 The octamer is detectable in infected cells but "octameric VP40 might not be
 abundantly present in virus particles" [PMID:12679020], and UniProt assigns the
 octamer to "genome replication and RNA binding"

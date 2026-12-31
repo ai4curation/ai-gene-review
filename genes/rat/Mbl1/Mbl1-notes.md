@@ -14,9 +14,9 @@
 
 - Core: Ca2+-dependent carbohydrate (mannose/GlcNAc, high-mannose glycan) recognition and
   MASP binding, which together initiate the lectin complement pathway
-  [PMID:3584121 "the activation is initiated by the sugar binding activity of MBP"].
+  [source: PMID:3584121 "the activation is initiated by the sugar binding activity of MBP"].
 - Extracellular region rows (6): MODIFY to extracellular space (GO:0005615); MBP-A is a
-  serum protein [PMID:3584121 "Serum mannan-binding protein (MBP)"].
+  serum protein [source: PMID:3584121 "Serum mannan-binding protein (MBP)"].
 - GO:0042803 protein homodimerization (IPI, PMID:10913141, with P19999): the abstract reports
   that the truncated MASPs are homodimers; MBP-A itself is a homotrimer. Cannot see full text,
   so UNDECIDED rather than REMOVE.

@@ -11,9 +11,7 @@ ECO:0000269|PubMed:18558115}`), the EC number is on the DE line, and the entry
 is PE1 with N-terminal protein sequencing.
 
 The brief asked whether the enzyme is a multi-subunit complex and whether this
-entry carries the activity alone. It does: [PMID:11823469 "The enzyme has a
-molecular mass of about 145 kDa and consisted of homotetrameric subunits with a
-molecular mass of about 42 kDa."] and UniProt records SUBUNIT "Homotetramer."
+entry carries the activity alone. It does: [source: PMID:11823469 "The enzyme has a molecular mass of about 145 kDa and consisted of homotetrameric subunits with a molecular mass of about 42 kDa."] and UniProt records SUBUNIT "Homotetramer."
 (ECO:0000269 PubMed:11823469). A homotetramer of this gene product is one gene
 product, so no "contributes to" wording and no subunit-level split are needed
 here (contrast genes/GLUOX/adhA in batch K, where the quinone site belongs to a
@@ -31,32 +29,22 @@ fabricated.
 
 ### Biology
 
-- Reaction: [file:PYRIL/dpdh/dpdh-uniprot.txt "Reaction=D-proline + A =
-  1-pyrroline-2-carboxylate + AH2;"] (RHEA:27306, EC 1.5.99.13). The acceptor is
+- Reaction: [source: file:PYRIL/dpdh/dpdh-uniprot.txt "Reaction=D-proline + A = 1-pyrroline-2-carboxylate + AH2;"] (RHEA:27306, EC 1.5.99.13). The acceptor is
   generic because only artificial dyes have been used:
-  [PMID:11823469 "The enzyme-catalyzed dehydrogenation of several d-amino acids
-  was carried out using 2,6-dichloroindophenol as an electron acceptor"].
-- Product: [PMID:11823469 "Delta(1)-Pyrroline-2-carboxylate was identified as the
-  reaction product from d-proline by thin layer chromatography."] Rhea and
+  [source: PMID:11823469 "The enzyme-catalyzed dehydrogenation of several d-amino acids was carried out using 2,6-dichloroindophenol as an electron acceptor"].
+- Product: [source: PMID:11823469 "Delta(1)-Pyrroline-2-carboxylate was identified as the reaction product from d-proline by thin layer chromatography."] Rhea and
   EC 1.5.99.13 spell the same compound "1-pyrroline-2-carboxylate"
   (ChEBI:39785); the proposal follows the Rhea spelling and the notes record the
   difference.
-- Substrate preference: [PMID:11823469 "electron acceptor, and d-proline was the
-  most preferred substrate among the d-amino acids."] and
-  [file:PYRIL/dpdh/dpdh-uniprot.txt "Catalyzes the dehydrogenation of D-proline.
-  Can also use other D-amino acids, but with lower efficiency."] The side
+- Substrate preference: [source: PMID:11823469 "electron acceptor, and d-proline was the most preferred substrate among the d-amino acids."] and
+  [source: file:PYRIL/dpdh/dpdh-uniprot.txt "Catalyzes the dehydrogenation of D-proline. Can also use other D-amino acids, but with lower efficiency."] The side
   activities (KM 9.5 mM for allo-4-hydroxy-D-proline versus 4.2 mM for
   D-proline) are treated as substrate promiscuity of one activity, not separate
   functions, and raised as a question.
-- Cofactor: [PMID:11823469 "identified to be FAD by high-performance liquid
-  chromatography."], with a dinucleotide-binding region at residues 3-17.
-- Location: [PMID:11823469 "dye-linked d-proline dehydrogenase was a membrane
-  associated enzyme and was solubilized from the membrane fractions by treatment
-  with Tween 20."]; UniProt: Cell membrane, Peripheral membrane protein, both
+- Cofactor: [source: PMID:11823469 "identified to be FAD by high-performance liquid chromatography."], with a dinucleotide-binding region at residues 3-17.
+- Location: [source: PMID:11823469 "dye-linked d-proline dehydrogenase was a membrane associated enzyme and was solubilized from the membrane fractions by treatment with Tween 20."]; UniProt: Cell membrane, Peripheral membrane protein, both
   ECO:0000269. No side of the membrane is reported.
-- Second, independent assay: [PMID:18558115 "An electrocatalytic oxidation
-  current of 2,6-dichloroindophenol (DCIP) was observed at -100mV vs. Ag/AgCl
-  with the addition of 5 and 20mmolL(-1)d-proline."]
+- Second, independent assay: [source: PMID:18558115 "An electrocatalytic oxidation current of 2,6-dichloroindophenol (DCIP) was observed at -100mV vs. Ag/AgCl with the addition of 5 and 20mmolL(-1)d-proline."]
 - Family: SIMILARITY "Belongs to the DadA oxidoreductase family." (ECO:0000305),
   with NCBIfam NF040813 pro_dh_Thprot and PANTHER PTHR13847:SF286; the paper
   notes low similarity to the mesophilic D-alanine dehydrogenases.

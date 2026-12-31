@@ -4,9 +4,7 @@
 
 LepB is the KT2440 type I signal peptidase (EC 3.4.21.89). The local UniProt
 record states that it cleaves hydrophobic N-terminal signal or leader sequences
-from secreted and periplasmic proteins [file:PSEPK/lepB/lepB-uniprot.txt
-"Cleavage of hydrophobic, N-terminal signal or leader sequences from secreted
-and periplasmic proteins."].
+from secreted and periplasmic proteins [source: file:PSEPK/lepB/lepB-uniprot.txt "Cleavage of hydrophobic, N-terminal signal or leader sequences from secreted and periplasmic proteins."].
 
 The local UniProt record still maps the S26 peptidase to GO:0006465
 [file:PSEPK/lepB/lepB-uniprot.txt: GO; GO:0006465; P:signal peptide processing; IEA:InterPro.]. The authoritative [QuickGO term endpoint](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0006465),

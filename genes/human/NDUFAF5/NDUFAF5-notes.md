@@ -17,25 +17,25 @@ transfer. It is an **assembly factor**, NOT a structural subunit of the mature h
 - UniProt RecName is "Arginine-hydroxylase NDUFAF5, mitochondrial" with **EC=1.-.-.-**
   (ECO:0000305|PubMed:27226634), i.e. classed as an **oxidoreductase**, and an AltName
   "Putative methyltransferase NDUFAF5" (EC=2.1.1.-, ECO:0000305).
-  [file:human/NDUFAF5/NDUFAF5-uniprot.txt "FUNCTION: Arginine hydroxylase that mediates hydroxylation of 'Arg-111'"]
+  [source: file:human/NDUFAF5/NDUFAF5-uniprot.txt "FUNCTION: Arginine hydroxylase that mediates hydroxylation of 'Arg-111'"]
   (UniProt numbers Arg-111 on the NDUFS7 precursor; the primary paper reports Arg-73 of mature NDUFS7.)
 
 - Rhein et al. 2016 (JBC) is the defining mechanistic study. NDUFAF5 "is another member of the
   7β-strand family of SAM-dependent methyltransferases"
-  [PMID:27226634 "NDUFAF5 is another member of the 7β-strand family of SAM-dependent methyltransferases"],
+  [source: PMID:27226634 "NDUFAF5 is another member of the 7β-strand family of SAM-dependent methyltransferases"],
   but like the anthracycline enzyme RdmB it performs hydroxylation:
   "RdmB has no methyltransferase activity, and SAM acts as a cofactor in the process of hydroxylation"
-  [PMID:27226634 "RdmB has no methyltransferase activity, and SAM acts as a cofactor in the process of hydroxylation"].
+  [source: PMID:27226634 "RdmB has no methyltransferase activity, and SAM acts as a cofactor in the process of hydroxylation"].
   The precedent is explicit: "that a member of the family of SAM-dependent 7β-strand methyltransferases
   is a hydroxylase has a precedent"
-  [PMID:27226634 "that a member of the family of SAM-dependent 7β-strand methyltransferases is a hydroxylase has a precedent"].
+  [source: PMID:27226634 "that a member of the family of SAM-dependent 7β-strand methyltransferases is a hydroxylase has a precedent"].
   SAM is required but not consumed as a methyl donor:
-  [PMID:27226634 "SAM is a crucial feature of the hydroxylation reaction as S-adenosylhomocysteine cannot substitute for SAM"].
+  [source: PMID:27226634 "SAM is a crucial feature of the hydroxylation reaction as S-adenosylhomocysteine cannot substitute for SAM"].
 
 - Substrate/site: NDUFS7's conserved arginine is fully hydroxylated —
-  [PMID:27226634 "the conserved arginine residue (residues 73 and 77 in the human and bovine complexes, respectively) is completely hydroxylated"].
+  [source: PMID:27226634 "the conserved arginine residue (residues 73 and 77 in the human and bovine complexes, respectively) is completely hydroxylated"].
   siRNA knockdown of NDUFAF5 (but not the paralogous methyltransferase NDUFAF7) reduces this hydroxylation:
-  [PMID:27226634 "suppression of the expression of NDUFAF5 with 50 nm siRNA reduced the relative hydroxylation of Arg-73 by 49%"].
+  [source: PMID:27226634 "suppression of the expression of NDUFAF5 with 50 nm siRNA reduced the relative hydroxylation of Arg-73 by 49%"].
 
 ### GO MF term choice
 
@@ -60,11 +60,11 @@ transfer. It is an **assembly factor**, NOT a structural subunit of the mature h
 
 - Core BP: **GO:0032981 mitochondrial respiratory chain complex I assembly** (multiple independent
   experimental IMP annotations + IBA). NDUFAF5 acts early:
-  [PMID:27226634 "The suppression of NDUFAF5 affected the biogenesis of complex I at an early stage of assembly"]
+  [source: PMID:27226634 "The suppression of NDUFAF5 affected the biogenesis of complex I at an early stage of assembly"]
   and its loss affects both arms:
-  [PMID:27226634 "the participation of NDUFAF5 in the pathway of assembly of complex I affects both arms of the complex"].
+  [source: PMID:27226634 "the participation of NDUFAF5 in the pathway of assembly of complex I affects both arms of the complex"].
 - Sugiana et al. 2008 established the disease link and assembly role:
-  [PMID:18940309 "crucial in the assembly of complex I and that mutations in C20orf7 cause"] mitochondrial disease;
+  [source: PMID:18940309 "crucial in the assembly of complex I and that mutations in C20orf7 cause"] mitochondrial disease;
   RNAi decreases Complex I activity and patient fibroblasts show near-complete loss of holoenzyme.
 - Reactome places NDUFAF5 in the MT-ND1:NDUFAF5:NDUFAF6 intermediate of Complex I biogenesis
   (R-HSA-6799191, R-HSA-6799198 "Complex I biogenesis").
@@ -72,10 +72,10 @@ transfer. It is an **assembly factor**, NOT a structural subunit of the mature h
 ## Localization
 
 - **Mitochondrial inner membrane, matrix (peripheral) face.**
-  [file:human/NDUFAF5/NDUFAF5-uniprot.txt "Peripherally localized on the matrix"] face of the inner membrane.
-  Sugiana et al.: [PMID:18940309 "peripherally associated with the matrix face of the"] mitochondrial inner membrane.
+  [source: file:human/NDUFAF5/NDUFAF5-uniprot.txt "Peripherally localized on the matrix"] face of the inner membrane.
+  Sugiana et al.: [source: PMID:18940309 "peripherally associated with the matrix face of the"] mitochondrial inner membrane.
   Rhein et al. localized tagged NDUFAF5 to mitochondria:
-  [PMID:27226634 "NDUFAF5 with a C-terminal FLAG tag was found uniquely in the mitochondria of human 143B cells"].
+  [source: PMID:27226634 "NDUFAF5 with a C-terminal FLAG tag was found uniquely in the mitochondria of human 143B cells"].
 - GO:0099617 (matrix side of mitochondrial inner membrane, IDA) is the most precise CC and captures
   both the membrane association and matrix-face topology.
 
@@ -87,7 +87,7 @@ transfer. It is an **assembly factor**, NOT a structural subunit of the mature h
   also picked up in BioPlex interactome screens [PMID:28514442, PMID:33961781] (all IPI to A1L188).
 - **PYURF** (Q96I23, "protein preY"/NDUFAFQ) — direct interaction via TRM112 domain stabilizes NDUFAF5
   [PMID:35614220]; PYURF is a SAM-dependent methyltransferase chaperone
-  [PMID:35614220 "methyltransferase chaperone that supports both complex I assembly"].
+  [source: PMID:35614220 "methyltransferase chaperone that supports both complex I assembly"].
 - All these are captured by GOA as bare "protein binding" (GO:0005515) IPI annotations. Per curation
   policy these are marked MARK_AS_OVER_ANNOTATED (uninformative MF); the biology is better captured by
   the assembly BP and, for NDUFS7, the substrate relationship.

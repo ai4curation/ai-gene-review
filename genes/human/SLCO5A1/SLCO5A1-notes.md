@@ -18,29 +18,20 @@ control (HEK-VC), characterised by qRT-PCR, immunoblot and immunofluorescence; c
 substrates from other OATPs screened by uptake; untargeted metabolomics after incubation
 with human plasma; then follow-up kinetics.
 
-[PMID:42231149 "uptake assays and untargeted metabolomics analysis identified the hormone
-conjugate estrone-3-sulfate, the amino acids glutamine, glycine and tyrosine, the vitamins
-pantothenic acid (vitamin B5) and thiamine (vitamin B1) and the nucleotide thymine as
-potential OATP5A1 substrates."]
+[source: PMID:42231149 "uptake assays and untargeted metabolomics analysis identified the hormone conjugate estrone-3-sulfate, the amino acids glutamine, glycine and tyrosine, the vitamins pantothenic acid (vitamin B5) and thiamine (vitamin B1) and the nucleotide thymine as potential OATP5A1 substrates."]
 
-[PMID:42231149 "While estrone-3-sulfate, tyrosine and thiamine were further characterised as
-uptake substrates, glutamine and glycine were exported by OATP5A1."]
+[source: PMID:42231149 "While estrone-3-sulfate, tyrosine and thiamine were further characterised as uptake substrates, glutamine and glycine were exported by OATP5A1."]
 
-[PMID:42231149 "For estrone-3-sulfate, tyrosine and thiamine, kinetic transport parameters
-(Km values) of 102.2 µM, 169.9 µM and 15.6 µM were calculated, respectively."]
+[source: PMID:42231149 "For estrone-3-sulfate, tyrosine and thiamine, kinetic transport parameters (Km values) of 102.2 µM, 169.9 µM and 15.6 µM were calculated, respectively."]
 
 Controls that raise my confidence above "overexpression artefact":
 
 - 4 °C counter-controls for both uptake and efflux:
-  [PMID:42231149 "In line with these data, efflux experiments after preloading the cells
-  (Fig. 6C and D) demonstrated a highly significant OATP5A1-mediated efflux which is
-  significantly reduced in HEK-OATP5A1 cells by performing the same experiments at 4 °C"].
+  [source: PMID:42231149 "In line with these data, efflux experiments after preloading the cells (Fig. 6C and D) demonstrated a highly significant OATP5A1-mediated efflux which is significantly reduced in HEK-OATP5A1 cells by performing the same experiments at 4 °C"].
 - Pharmacology consistent with the family:
-  [PMID:42231149 "Furthermore, OATP5A1-mediated tyrosine uptake could be significantly
-  inhibited by BSP, benzbromarone and to a lower extend by rifampicin"].
+  [source: PMID:42231149 "Furthermore, OATP5A1-mediated tyrosine uptake could be significantly inhibited by BSP, benzbromarone and to a lower extend by rifampicin"].
 - Saturable Michaelis–Menten kinetics with six biological replicates, and for thiamine a
-  background-depletion design ([PMID:42231149 "Because of the high intracellular background
-  of thiamine, cells were cultured in thiamine-free medium before uptake experiments."]).
+  background-depletion design ([source: PMID:42231149 "Because of the high intracellular background of thiamine, cells were cultured in thiamine-free medium before uptake experiments."]).
 
 Reasons for caution, all of which I hold against it:
 
@@ -48,20 +39,12 @@ Reasons for caution, all of which I hold against it:
    proteoliposomes, no knockdown/knockout in a cell that expresses OATP5A1 endogenously, no
    tissue-level validation.
 2. **Direct contradiction with prior work on the flagship substrate.**
-   [PMID:42231149 "The hormone conjugate estrone-3-sulfate has been investigated as
-   substrate of OATP5A1 before. However, no significantly increased uptake was detected in
-   these studies [16, 17]."] The authors' own explanation is system-dependent:
-   [PMID:42231149 "The discrepancy to our findings may be owing to the differences in
-   experimental conditions, including variations in the investigated concentrations of
-   estrone-3-sulfate, as well as the utilisation of different cell systems, such as X.
-   laevis oocytes instead of HEK293 cells."] So the very first substrate is already a
+   [source: PMID:42231149 "The hormone conjugate estrone-3-sulfate has been investigated as substrate of OATP5A1 before. However, no significantly increased uptake was detected in these studies [16, 17]."] The authors' own explanation is system-dependent:
+   [source: PMID:42231149 "The discrepancy to our findings may be owing to the differences in experimental conditions, including variations in the investigated concentrations of estrone-3-sulfate, as well as the utilisation of different cell systems, such as X. laevis oocytes instead of HEK293 cells."] So the very first substrate is already a
    two-against-one disagreement, resolved here in favour of the newer study by the newer
    study.
 3. **Affinities are low relative to physiological concentrations.**
-   [PMID:42231149 "The Km value for OATP5A1-mediated estrone-3-sulfate transport (102.2 µM)
-   is higher than the Km value for estrone-3-sulfate transport by other OATP family members
-   (e.g., 0.46 µM for OATP1B1) [32]. This suggests that OATP5A1 is a low-affinity-high-capacity
-   transporter of estrone-3-sulfate."] Thiamine's Km (15.6 µM) sits far above plasma thiamine
+   [source: PMID:42231149 "The Km value for OATP5A1-mediated estrone-3-sulfate transport (102.2 µM) is higher than the Km value for estrone-3-sulfate transport by other OATP family members (e.g., 0.46 µM for OATP1B1) [32]. This suggests that OATP5A1 is a low-affinity-high-capacity transporter of estrone-3-sulfate."] Thiamine's Km (15.6 µM) sits far above plasma thiamine
    (40–120 nM); the authors argue relevance only in the intestinal lumen.
 4. **Bidirectionality is unusual for an OATP** but not incoherent. OATPs are widely modelled
    as electroneutral **exchangers**; an obligate antiporter naturally produces net uptake of
@@ -78,16 +61,10 @@ Reasons for caution, all of which I hold against it:
 
 Three independent IDA sources for `GO:0005886`, which is unusually good for an orphan:
 
-- This paper, in HEK cells: [PMID:42231149 "Localisation of the OATP5A1 protein was analysed
-  by immunofluorescence analysis showing a localisation of the recombinantly expressed
-  protein in the plasma membrane of HEK-OATP5A1 cells"] with a Na+/K+-ATPase marker overlay
-  ([PMID:42231149 "Membrane localisation of OATP5A1 was confirmed by the yellow colour in the
-  overlay."]).
-- Endogenous protein in human tissue: [PMID:21278488 "Furthermore, we localized OATP3A1 and
-  OATP5A1 to the plasma membrane of epithelial cells of the lactiferous ducts in normal breast
-  tissue."] — note the same group (König/Fromm), so not fully independent, but a different
-  system and endogenous protein. Also [PMID:21278488 "In breast cancer, both OATPs are highly
-  expressed in the plasma membrane and in the cytoplasm."], i.e. a partly intracellular pool.
+- This paper, in HEK cells: [source: PMID:42231149 "Localisation of the OATP5A1 protein was analysed by immunofluorescence analysis showing a localisation of the recombinantly expressed protein in the plasma membrane of HEK-OATP5A1 cells"] with a Na+/K+-ATPase marker overlay
+  ([source: PMID:42231149 "Membrane localisation of OATP5A1 was confirmed by the yellow colour in the overlay."]).
+- Endogenous protein in human tissue: [source: PMID:21278488 "Furthermore, we localized OATP3A1 and OATP5A1 to the plasma membrane of epithelial cells of the lactiferous ducts in normal breast tissue."] — note the same group (König/Fromm), so not fully independent, but a different
+  system and endogenous protein. Also [source: PMID:21278488 "In breast cancer, both OATPs are highly expressed in the plasma membrane and in the cytoplasm."], i.e. a partly intracellular pool.
 - HPA immunofluorescence (GO_REF:0000052).
 
 `GO:0016323` **basolateral** plasma membrane is a different matter. Its IBA donors are
@@ -136,6 +113,4 @@ bare `GO:0022857`). Recorded in `proposed_new_terms` instead of forcing a wrong 
   Tyr/thiamine influx may be two halves of one antiport cycle, which would make several of
   the "substrates" mechanistically interdependent rather than independent.
 - Is any of this true at endogenous expression? Brain expression in neurons and astrocytes
-  makes the glutamine claim interesting ([PMID:42231149 "Because OATP5A1 is also expressed in
-  the human brain, including neuronal cells and astrocytes [18, 19], this efflux could have
-  important physiological functions."]) but no endogenous-loss-of-function experiment exists.
+  makes the glutamine claim interesting ([source: PMID:42231149 "Because OATP5A1 is also expressed in the human brain, including neuronal cells and astrocytes [18, 19], this efflux could have important physiological functions."]) but no endogenous-loss-of-function experiment exists.

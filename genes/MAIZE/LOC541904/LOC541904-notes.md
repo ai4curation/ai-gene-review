@@ -7,7 +7,7 @@
   entry Q94KT7, gene name expA1). GOA is keyed to A0A804NBL1 (4 IEA rows).
 - The task named PMID:17225858 as a key paper. Full text read: it is about the
   beta-expansin EXPB1 (Zea m 1d) mutant and pollen competition
-  [PMID:17225858 "a maize line containing a Mu transposon insertion in EXPB1 (GenBank Accession AY197353)"].
+  [source: PMID:17225858 "a maize line containing a Mu transposon insertion in EXPB1 (GenBank Accession AY197353)"].
   No EXPA1 data. Kept in references with relevance LOW / MISCITED as a gene-specific source.
 - Gene-specific literature is expression only [PMID:11351085; PMID:24758373;
   PMID:34612535; PMID:39936861]. Function is inferred from family membership and the

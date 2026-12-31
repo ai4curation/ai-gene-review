@@ -3,7 +3,7 @@
 ## Key Findings from Literature
 
 ### Primary Function
-- Polyketide synthase producing anthraquinone-derived conidial pigments [PMID:29958281 "PKS1 is involved in synthesis of an anthraquinone derivative"]
+- Polyketide synthase producing anthraquinone-derived conidial pigments [source: PMID:29958281 "PKS1 is involved in synthesis of an anthraquinone derivative"]
 - Essential for UV protection and temperature stress resistance [source: PMID:29958281 "anthraquinone derivative, and contributes to conidial pigmentation, which plays an important role in fungal tolerance to UV radiation and extreme temperatures."]
 - Type I non-reducing PKS with modular domain architecture
 
@@ -13,12 +13,12 @@
 - Contains SAT, KS, MAT, PT, dual ACP, and TE domains
 
 ### Regulation
-- Highly expressed during conidiation [PMID:29958281 "PKS1 is highly expressed during conidiation"]
+- Highly expressed during conidiation [source: PMID:29958281 "PKS1 is highly expressed during conidiation"]
 - Regulated by BrlA-AbaA-WetA conidiation pathway [UniProt annotation]
 - Controlled by Hog1 and Slt2 MAPK pathways [PMID:29958281]
 
 ### Evolutionary Significance  
-- Part of duplicated gene cluster that underwent functional diversification [PMID:29958281 "Duplication of a Pks gene cluster and subsequent functional diversification facilitate environmental adaptation"]
+- Part of duplicated gene cluster that underwent functional diversification "Duplication of a Pks gene cluster and subsequent functional diversification facilitate environmental adaptation" (PMID:29958281)
 - Enhanced adaptive flexibility of Metarhizium species [PMID:29958281]
 
 ## GO Annotation Assessment

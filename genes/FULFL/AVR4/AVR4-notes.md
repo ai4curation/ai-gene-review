@@ -12,9 +12,7 @@ and cached via `just fetch-gene-pmids` (17849712, 17153926, 14769793, 12736265,
   (invertebrate chitin-binding type-2) domain 47-111 (UniProt).
 - "AVR4 contains an invertebrate (inv) chitin-binding domain (ChBD). Binding of AVR4 to
   chitin was confirmed experimentally." [PMID:12736265]
-- Crystal structure with (GlcNAc)6 at 1.95 Å (PDB 6BN0) [PMID:30148881 "we solved the
-  crystal structure of CfAvr4 in complex with chitohexaose [(GlcNAc)6] at 1.95Å
-  resolution"].
+- Crystal structure with (GlcNAc)6 at 1.95 Å (PDB 6BN0) [source: PMID:30148881 "we solved the crystal structure of CfAvr4 in complex with chitohexaose [(GlcNAc)6] at 1.95Å resolution"].
 
 ### Intrinsic function: wall chitin shielding
 - "interaction of Avr4 with chitin is specific, because it does not interact with other
@@ -22,9 +20,7 @@ and cached via `just fetch-gene-pmids` (17849712, 17153926, 14769793, 12736265,
   plant chitinases" ... "In situ fluorescence studies showed that Avr4 also binds to cell
   walls of C. fulvum during infection of tomato" [PMID:17153926].
 - Non-binding mutants (W100A, D102A) fail to protect T. viride germlings from chitinases
-  [PMID:30148881 "mutations in the ChBD of CfAvr4 that decrease or abolish its affinity
-  for (GlcNAc)6 also reduce the protein's ability to protect fungal germlings against
-  chitinases"].
+  [source: PMID:30148881 "mutations in the ChBD of CfAvr4 that decrease or abolish its affinity for (GlcNAc)6 also reduce the protein's ability to protect fungal germlings against chitinases"].
 - Virulence: "silencing of the Avr4 gene in C. fulvum decreases its virulence on tomato"
   [PMID:17849712].
 - Proposed binding mode on walls: "it is plausible that the protein rests as a monomer on

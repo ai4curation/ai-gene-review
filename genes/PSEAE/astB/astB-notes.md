@@ -9,9 +9,9 @@ no body for PMC323859 or PMC179677).
 ### Literature
 
 - AST pathway defined in P. aeruginosa from aru mutants and crude-extract enzyme assays
-  [PMID:16593724 "Enzyme assays with crude P. aeruginosa extracts established the following pathway: L-arginine + succinyl-CoA --> N(2)-succinylarginine --> N(2)-succinylornithine --> N_succinylglutamate 5-semialdehyde --> N-succinylglutamate --> succinate + glutamate."]
+  [source: PMID:16593724 "Enzyme assays with crude P. aeruginosa extracts established the following pathway: L-arginine + succinyl-CoA --> N(2)-succinylarginine --> N(2)-succinylornithine --> N_succinylglutamate 5-semialdehyde --> N-succinylglutamate --> succinate + glutamate."]
   Some aru mutants accumulated N2-succinylarginine, the expected phenotype of a dihydrolase block.
-- Genes assigned later [PMID:9393691 "The aruR, aruC, aruD, aruB, and aruE genes specify the ArgR regulatory protein, N2-succinylornithine 5-aminotransferase, N-succinylglutamate 5-semialdehyde dehydrogenase, N2-succinylarginine dihydrolase, and N-succinylglutamate desuccinylase, respectively"].
+- Genes assigned later [source: PMID:9393691 "The aruR, aruC, aruD, aruB, and aruE genes specify the ArgR regulatory protein, N2-succinylornithine 5-aminotransferase, N-succinylglutamate 5-semialdehyde dehydrogenase, N2-succinylarginine dihydrolase, and N-succinylglutamate desuccinylase, respectively"].
 - Family: Pfam AstB (PF04996), HAMAP MF_01172, NCBIfam TIGR03241. PANTHER puts AstB in
   PTHR30420:SF2, but the same PANTHER family also holds the unrelated AstA/AruG
   succinyltransferases (SF1, Pfam AstA, GNAT-like acyl-CoA N-acyltransferase fold).

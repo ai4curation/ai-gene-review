@@ -2,8 +2,8 @@
 
 ## Literature (own research, 2026-11-05)
 
-- [PMID:18178733 "These results provide evidence that WapR is the alpha-1,3-rhamnosyltransferase, while MigA is the alpha-1,6-rhamnosyltransferase."]; [PMID:18178733 "In contrast, uncapped core OS from the migA mutant lacked alpha-1,6-L-Rha."] (NMR, MS); loss of the 5C101 outer-core epitope; MigA overexpression raises the uncapped proportion.
-- [PMID:22685285 "wapR is negatively regulated, while migA is positively regulated by RhlR/RhlI quorum sensing."]
+- [source: PMID:18178733 "These results provide evidence that WapR is the alpha-1,3-rhamnosyltransferase, while MigA is the alpha-1,6-rhamnosyltransferase."]; [source: PMID:18178733 "In contrast, uncapped core OS from the migA mutant lacked alpha-1,6-L-Rha."] (NMR, MS); loss of the 5C101 outer-core epitope; MigA overexpression raises the uncapped proportion.
+- [source: PMID:22685285 "wapR is negatively regulated, while migA is positively regulated by RhlR/RhlI quorum sensing."]
 - Downstream phenotypes of core truncation: motility and attachment (PMID:19589832), biofilm mechanics (PMID:19717596).
 - All cached papers are abstract-only; full text (PMC2258888 etc.) could not be retrieved this session. The abstract of PMID:18178733 describes no in vitro transferase assay (title says "putative"), so the IDA code on the glycosyltransferase row looks generous; noted, no defect filed.
 - GO:0016757 refined to GO:0016758 hexosyltransferase activity (rhamnosyltransferases sit under it in GO; no LPS-core rhamnosyltransferase term).

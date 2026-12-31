@@ -25,26 +25,19 @@ polyposis coli paralog "APC2".
 
 - Yoon et al. 2002 (PMID:12477395) used TAP purification and DALPC mass
   spectrometry on the S. pombe APC/C and raised the subunit count to 13 in both
-  yeasts [PMID:12477395 "Our data increase the total number of identified APC
-  subunits to 13 in both yeasts and indicate that previous approaches were
-  biased against the identification of small subunits."]. The deep research
+  yeasts [source: PMID:12477395 "Our data increase the total number of identified APC subunits to 13 in both yeasts and indicate that previous approaches were biased against the identification of small subunits."]. The deep research
   records that Apc2 was recovered with 19 and 24 unique peptides in Lid1-TAP
-  and Apc13-TAP preparations [file:SCHPO/apc2/apc2-deep-research-falcon.md
-  "Apc2 yielded 19 unique tryptic peptides in a Lid1-TAP preparation and 24 in
-  an independent Apc13-TAP preparation."].
+  and Apc13-TAP preparations [source: file:SCHPO/apc2/apc2-deep-research-falcon.md "Apc2 yielded 19 unique tryptic peptides in a Lid1-TAP preparation and 24 in an independent Apc13-TAP preparation."].
 - Schwickart et al. 2004 (PMID:15060174) purified Cut9-TAP and Apc13-TAP from
   fission yeast and recovered the same set of known/predicted APC/C subunits
-  [PMID:15060174 "Mass spectrometric analysis of the Cut9-TAP purification
-  identified 10 proteins known or predicted to be APC/C subunits"]. This is
+  [source: PMID:15060174 "Mass spectrometric analysis of the Cut9-TAP purification identified 10 proteins known or predicted to be APC/C subunits"]. This is
   the basis of the second PomBase IDA for GO:0005680.
 - UniProt SUBUNIT: "The APC/C is composed of at least 13 subunits: apc1, apc2,
   nuc2, apc4, apc5, cut9, apc8, apc10, apc11, hcn1, apc13, apc14 and apc15."
 - Ohi et al. 2007 (via deep research): one Apc2 copy per particle (differently
   tagged Apc2 did not self-co-IP); 27 A cryo-EM map of APC/C-Slp1 places the
   Apc2-Apc11-Apc10 catalytic region on the lower/right side with Slp1 nearby
-  [file:SCHPO/apc2/apc2-deep-research-falcon.md "Mapping placed the
-  Apc2–Apc11–Apc10 catalytic region along the right/lower side of the complex,
-  with Apc11 near the cavity lip and Slp1 near the lower horn-like region."].
+  [source: file:SCHPO/apc2/apc2-deep-research-falcon.md "Mapping placed the Apc2–Apc11–Apc10 catalytic region along the right/lower side of the complex, with Apc11 near the cavity lip and Slp1 near the lower horn-like region."].
 
 ## Molecular role: cullin scaffold of the catalytic module
 
@@ -78,14 +71,11 @@ polyposis coli paralog "APC2".
 - Coactivators: Slp1 (Cdc20) in mitosis, Ste9/Srw1 (Cdh1) in G1, Mfr1 in
   meiosis (ComplexPortal variants CPX-764/765/766 listed in UniProt).
 - E2s: fission yeast Ubc4 and Ubc11 (UbcP4, the UbcH10/UBE2C orthologue)
-  [file:SCHPO/apc2/apc2-deep-research-falcon.md "In fission yeast, Ubc4 and
-  Ubc11 contribute to different aspects of cyclin-B ubiquitylation."]. No
+  [source: file:SCHPO/apc2/apc2-deep-research-falcon.md "In fission yeast, Ubc4 and Ubc11 contribute to different aspects of cyclin-B ubiquitylation."]. No
   Ube2S-type K11 chain-elongating E2 has been characterised for the fission
   yeast APC/C, and the ubiquitin-chain linkage built by the S. pombe complex has
   not been determined. In budding yeast the APC/C-Ubc4/Ubc1 system makes
-  K48-linked chains [PMID:19822757 "However, Ubc4 and Ubc1 function
-  sequentially to assemble K48-linked ubiquitin chains, whereas human UbcH10
-  and Ube2S most likely bind APC/C at the same time."].
+  K48-linked chains [source: PMID:19822757 "However, Ubc4 and Ubc1 function sequentially to assemble K48-linked ubiquitin chains, whereas human UbcH10 and Ube2S most likely bind APC/C at the same time."].
 - Atf1 binds and stimulates the APC/C in vitro (Ors 2009, via deep research);
   regulatory, not an Apc2-specific function.
 

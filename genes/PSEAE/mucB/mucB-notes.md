@@ -12,24 +12,24 @@
 
 - Genetics: chromosomal insertional inactivation of mucB in PAO makes the strain
   mucoid with strong algD activation
-  [PMID:8412698 "Insertional inactivation of mucB on the chromosome of the standard genetic strain PAO resulted in mucoid phenotype, and in a strong transcriptional activation of algD."].
+  [source: PMID:8412698 "Insertional inactivation of mucB on the chromosome of the standard genetic strain PAO resulted in mucoid phenotype, and in a strong transcriptional activation of algD."].
 - PseudoCAP seed paper (Mathee et al. 1997; abstract only, full text PMC179169 not
   retrievable through the PMC tool): an algT clone kept PAO1 nonmucoid only while
   the coupled mucB was intact
-  [PMID:9171421 "However, the bacterial cells remained nonmucoid if the transcriptionally coupled mucB on the clone remained intact."];
+  [source: PMID:9171421 "However, the bacterial cells remained nonmucoid if the transcriptionally coupled mucB on the clone remained intact."];
   MucB localised to the periplasm by Western blot and phoA fusions
-  [PMID:9171421 "By Western blotting and phoA fusion analyses, the MucB antagonist of sigma22 was found to localize to the periplasm of the cell."].
+  [source: PMID:9171421 "By Western blotting and phoA fusion analyses, the MucB antagonist of sigma22 was found to localize to the periplasm of the cell."].
 - Mechanism: purified MucB binds the MucA periplasmic domain tightly and blocks
   its cleavage by the site-1 protease AlgW (DegS homolog)
-  [PMID:19298369 "We demonstrate that tight binding of MucB to MucA strongly inhibits this cleavage."].
+  [source: PMID:19298369 "We demonstrate that tight binding of MucB to MucA strongly inhibits this cleavage."].
   MucB is the RseB homolog of E. coli
-  [PMID:19298369 "RseB (a MucB homolog), which is a protein that inhibits DegS cleavage of RseA"].
+  [source: PMID:19298369 "RseB (a MucB homolog), which is a protein that inhibits DegS cleavage of RseA"].
 - In vivo: MucB is part of the MucA sigma-sequestration complex
-  [PMID:19226327 "Here we showed that MucB, encoded by the algT-mucABCD operon, interacts with MucA in the sigma-sequestration complex."].
+  [source: PMID:19226327 "Here we showed that MucB, encoded by the algT-mucABCD operon, interacts with MucA in the sigma-sequestration complex."].
 - Structures (6IN8 MucB alone, 6IN9 MucA-peri/MucB)
-  [PMID:31297938 "MucB binds MucA in the periplasm and inhibits proteolysis of MucA and subsequent release of AlgU."];
+  [source: PMID:31297938 "MucB binds MucA in the periplasm and inhibits proteolysis of MucA and subsequent release of AlgU."];
   a hydrophobic cavity senses lipids that trigger MucA-MucB dissociation
-  [PMID:32747658 "These results provide evidence that the hydrophobic cavity of MucB is a primary site for sensing lipid molecules"].
+  [source: PMID:32747658 "These results provide evidence that the hydrophobic cavity of MucB is a primary site for sensing lipid molecules"].
 
 ## Interpretation
 

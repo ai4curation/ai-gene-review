@@ -5,11 +5,11 @@ Human Rho GTPase-activating protein 21, 1958 aa, HGNC:23725, chromosome 10p12.
 ## 1. Nomenclature: this gene used to be called ARHGAP10, and ARHGAP10 is now a different gene
 
 The two founding papers, and several later ones, call this protein **ARHGAP10**
-[PMID:12056806 "We have identified a novel human gene, termed ARHGAP10, that codes for a 1957-aminoacid Rho-GAP, containing a PDZ, a PH, and a Rho-GAP domain."].
+[source: PMID:12056806 "We have identified a novel human gene, termed ARHGAP10, that codes for a 1957-aminoacid Rho-GAP, containing a PDZ, a PH, and a Rho-GAP domain."].
 UniProt still lists `ARHGAP10` as a synonym of `ARHGAP21`. HGNC has since assigned the
 symbol **ARHGAP10** to a *different* gene (UniProt `A1A4S6`, a GRAF/oligophrenin-family
 protein). The later literature flags the collision explicitly
-[PMID:20525016 "ARF1 also regulates Cdc42 function by binding the Cdc42-specific GAP ARHGAP21 (also referred to as ARHGAP10) (23, 24)."].
+[source: PMID:20525016 "ARF1 also regulates Cdc42 function by binding the Cdc42-specific GAP ARHGAP21 (also referred to as ARHGAP10) (23, 24)."].
 
 **Checked, and clean.** `reference_coverage.py` queries QuickGO *by reference* for every
 primary paper and asks whether any annotation landed on `A1A4S6`. None did. The
@@ -23,7 +23,7 @@ not a paralog in the phylogenetic sense either — only a symbol collision.
 ## 2. Domain architecture — there is no ArfGAP domain
 
 UniProt's feature table gives exactly three domains
-[file:human/ARHGAP21/ARHGAP21-uniprot.txt "FT   DOMAIN          1147..1339"]:
+[source: file:human/ARHGAP21/ARHGAP21-uniprot.txt "DOMAIN 1147..1339"]:
 
 | domain | residues | role |
 |---|---|---|
@@ -37,10 +37,10 @@ plus two mapped interaction regions: **930–1097 "Interaction with ARF1 and ARF
 
 The 930–1097 region is an **ARF-*binding*** domain (the authors' "ArfBD"), not an ArfGAP
 domain. The crystal structure resolves it as a PH domain plus a C-terminal helix
-[PMID:17347647 "We show that ArfBD comprises a PH domain adjoining a C-terminal alpha helix, and that ARF1 interacts with both of these structural motifs through its switch regions and triggers structural rearrangement of the PH domain."].
+[source: PMID:17347647 "We show that ArfBD comprises a PH domain adjoining a C-terminal alpha helix, and that ARF1 interacts with both of these structural motifs through its switch regions and triggers structural rearrangement of the PH domain."].
 An independent ARF6 study classifies ARHGAP21 as an **effector**, explicitly contrasting it
 with the Arf GAPs in the same experiment
-[PMID:16527809 "We also found that the tandem mutation Q37E/S38I prevented the binding of two Arf GAPs, but not the effector ARHGAP10, and blocked the formation of membrane protrusion and actin reorganization."].
+[source: PMID:16527809 "We also found that the tandem mutation Q37E/S38I prevented the binding of two Arf GAPs, but not the effector ARHGAP10, and blocked the formation of membrane protrusion and actin reorganization."].
 
 So ARHGAP21 is a **Rho-family GAP that is an ARF effector**, not a dual-specificity
 Rho/ARF GAP. This matters because the name-implied-catalysis error (a GAP term inferred
@@ -73,10 +73,10 @@ whether ARHGAP21 is a GAP.
 | Rodrigues 2017 [PMID:29212046] | mouse haematopoiesis | **RhoC** |
 
 Verbatim anchors:
-[PMID:15793564 "We show that ARHGAP10 functions preferentially as a GAP for Cdc42 and"],
-[PMID:16184169 "The GAP domain of ARHGAP10 has GAP activity for RhoA and Cdc42."],
-[PMID:23200924 "In PC3 cells, ARHGAP21 presented GAP activity for RhoA and RhoC and induced changes in cell morphology."],
-[PMID:23235160 "ARHGAP21 is a negative regulator of Rho-GTPases, particularly Cdc42."].
+[source: PMID:15793564 "We show that ARHGAP10 functions preferentially as a GAP for Cdc42 and"],
+[source: PMID:16184169 "The GAP domain of ARHGAP10 has GAP activity for RhoA and Cdc42."],
+[source: PMID:23200924 "In PC3 cells, ARHGAP21 presented GAP activity for RhoA and RhoC and induced changes in cell morphology."],
+[source: PMID:23235160 "ARHGAP21 is a negative regulator of Rho-GTPases, particularly Cdc42."].
 
 **The dispute is narrower than "RhoA vs Cdc42".** Both 2005 papers agree ARHGAP21 has
 Cdc42 GAP activity; Dubois says Cdc42 is *preferred* (not exclusive), Sousa says RhoA is
@@ -84,7 +84,7 @@ Cdc42 GAP activity; Dubois says Cdc42 is *preferred* (not exclusive), Sousa says
 (ii) whether the RhoA/RhoC activity is constitutive or context-restricted. Lazarini's own
 data argue for context: the same protein showed the activity in PC3 but the phenotype was
 absent in LNCaP. UniProt records both without adjudicating
-[file:human/ARHGAP21/ARHGAP21-uniprot.txt "CC   -!- FUNCTION: Functions as a GTPase-activating protein (GAP) for RHOA and"].
+[source: file:human/ARHGAP21/ARHGAP21-uniprot.txt "FUNCTION: Functions as a GTPase-activating protein (GAP) for RHOA and"].
 
 **I have not collapsed this into one verdict, and the review should not either.**
 
@@ -130,7 +130,7 @@ one side of it were never read into GOA.
 
 Ten of the 24 `GO:0005515` rows come from one paper, `PMID:36115835` (Gogl 2022), a
 systematic PDZ-domain / PDZ-binding-motif affinity survey
-[PMID:36115835 "Here, we measure the affinities of 65,000 interactions involving PDZ "].
+[source: PMID:36115835 "Here, we measure the affinities of 65,000 interactions involving PDZ"].
 Its full text **never names ARHGAP21** (0 occurrences of the string `ARHGAP` in 302 kB), so
 "these rows measure the PDZ domain" had to be checked rather than assumed.
 
@@ -155,7 +155,7 @@ My first draft tagged this gap `dark_aspect: MF_DARK` and called the PDZ "the on
 the protein with no assigned cellular role". **That was wrong, and it was refuted by a file
 this same PR adds.** `publications/PMID_41957357.md` (2026, *Cell Death Discovery*, human HCC
 cells) reports
-[PMID:41957357 "Mechanistically, we demonstrated that ARHGAP21 directly binds to FLNA, and the PDZ domain of ARHGAP21 functions as a potential mediator of its binding to the 1-1200 aa fragment of FLNA."].
+[source: PMID:41957357 "Mechanistically, we demonstrated that ARHGAP21 directly binds to FLNA, and the PDZ domain of ARHGAP21 functions as a potential mediator of its binding to the 1-1200 aa fragment of FLNA."].
 
 So the module has a reported cellular ligand — filamin A. Two consequences:
 
@@ -307,7 +307,7 @@ result.
   remains untested.
 - **The direction of the F-actin effect.** UniProt records that depletion causes
   *accumulation* of F-actin stress fibres, while antisense knockdown in neonatal mouse islets
-  *reduces* F-actin [PMID:25744409 "F-actin was reduced in AS-islets, as judged by lower phalloidin intensity."].
+  *reduces* F-actin [source: PMID:25744409 "F-actin was reduced in AS-islets, as judged by lower phalloidin intensity."].
   These may simply be different cell types, but nothing reconciles them, which is one reason
   the proposed BP term is the sign-agnostic `GO:0032956` rather than a directional one.
 - **The cell system of the α-catenin knockdowns.** `PMID:16184169` and `PMID:23235160` are
@@ -334,8 +334,8 @@ substring of its source, never that it supports the sentence it sits under.
 |---|---|---|
 | `GO:0032956` | summary asserted "depletion produces cell spreading and accumulation of F-actin stress fibres" | The string appears **nowhere** in `PMID:15793564`'s cached abstract (grep-verified). It is UniProt's `MISCELLANEOUS` line — which spans a `CC` continuation (lines 274–275) and therefore **cannot be quoted verbatim on one physical line**. Clause removed, not re-sourced. |
 | `GO:0032956` | `reason` justified IMP by "the two-hybrid partner is human alpha-catenin" | Copy-paste from the adherens-junction row; α-catenin belongs to `PMID:16184169`, not to this row's `PMID:15793564`. My own round-1 bug — the species caveat I wrote to *improve* honesty was pasted onto a row it did not describe. Replaced with a row-appropriate caveat. |
-| `GO:0051684` maintenance | quoted the nocodazole-washout sentence | That assay measures **re-establishment** after dispersal, i.e. `GO:0051683`. The maintenance evidence is the steady-state observation, and the cached full text has it [PMID:20525016 "Golgi membranes were partially dispersed in cells when ARHGAP21 levels were reduced by RNA interference but not in control cells (Figures 1A and S1B)."]. |
-| `GO:0005794` IDA | quoted an **introduction** sentence ending "(23, 24)" | A sentence citing reference callouts restates prior work; it is not the paper's own observation and so cannot support an IDA. Replaced with the figure result [PMID:20525016 "The GFP-tagged ARHGAP21 fragment was localized to the Golgi apparatus as expected (Figure 1B)."]. |
+| `GO:0051684` maintenance | quoted the nocodazole-washout sentence | That assay measures **re-establishment** after dispersal, i.e. `GO:0051683`. The maintenance evidence is the steady-state observation, and the cached full text has it [source: PMID:20525016 "Golgi membranes were partially dispersed in cells when ARHGAP21 levels were reduced by RNA interference but not in control cells (Figures 1A and S1B)."]. |
+| `GO:0005794` IDA | quoted an **introduction** sentence ending "(23, 24)" | A sentence citing reference callouts restates prior work; it is not the paper's own observation and so cannot support an IDA. Replaced with the figure result [source: PMID:20525016 "The GFP-tagged ARHGAP21 fragment was localized to the Golgi apparatus as expected (Figure 1B)."]. |
 | PDZ `KnowledgeGap` | tagged `MF_DARK`, "no assigned cellular role" | Refuted by `PMID:41957357`, added by this same PR (§5a). |
 | `references` | four named PMIDs had no entry | Added. An invariant asserting **every** cited `PMID:` resolves to a reference is enforced by `audit_review.py` (added round 3 — see §8b). |
 

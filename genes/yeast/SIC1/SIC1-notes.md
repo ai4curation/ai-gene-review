@@ -8,51 +8,51 @@
   CDK phosphosites (Thr5, Thr33, Ser76 annotated in UniProt; Thr2/Thr5/Thr33/Thr45/Ser69/Ser76/Ser80 studied
   by NMR). Thr173 is the Hog1 site, Ser201 the CK2 site.
 - Not related in sequence to metazoan Cip/Kip (p27/p21) or *S. pombe* Rum1; functional analogue only.
-  [PMID:20417603 "p27, a mammalian CDK2-cyclin E inhibitor, has similar functions with the yeast CDK inhibitor Sic1, such as a role in orchestrating the G1/S transition, although they do not share significant sequence similarity"]
+  [source: PMID:20417603 "p27, a mammalian CDK2-cyclin E inhibitor, has similar functions with the yeast CDK inhibitor Sic1, such as a role in orchestrating the G1/S transition, although they do not share significant sequence similarity"]
 - UniProt FUNCTION: "Substrate and inhibitor of the cyclin-dependent protein kinase CDC28"; interacts with
   HOG1; IntAct interactions with CDC14, CDC4, HOG1.
 
 ## Core biology
 
 - Discovery: p40 was purified as a Cdc28 substrate that bound tightly to Cdc28 and inhibited it
-  [PMID:8421781 "The p40 protein bound tightly to p34CDC28 and inhibited the activity of the kinase"].
-- Cyclin specificity and cell-cycle role: [PMID:7954792 "cdc34 mutants cannot enter S phase because they fail to destroy p40SIC1, which is a potent inhibitor of Clb but not Cln forms of the Cdc28 kinase"];
-  [PMID:7954792 "In wild-type cells, p40SIC1 protein appears at the end of mitosis and disappears shortly before S phase"];
-  [PMID:7954792 "Proteolysis of a cyclin-specific inhibitor of Cdc28 is therefore an essential aspect of the G1 to S phase transition"].
+  [source: PMID:8421781 "The p40 protein bound tightly to p34CDC28 and inhibited the activity of the kinase"].
+- Cyclin specificity and cell-cycle role: [source: PMID:7954792 "cdc34 mutants cannot enter S phase because they fail to destroy p40SIC1, which is a potent inhibitor of Clb but not Cln forms of the Cdc28 kinase"];
+  [source: PMID:7954792 "In wild-type cells, p40SIC1 protein appears at the end of mitosis and disappears shortly before S phase"];
+  [source: PMID:7954792 "Proteolysis of a cyclin-specific inhibitor of Cdc28 is therefore an essential aspect of the G1 to S phase transition"].
   IGI partners on the GO:0000082 rows: CDC4 (S000001885), CDC53 (S000002290), CDC34 (S000002461),
   CLB5 (S000006324) — i.e. the SCF(Cdc4)-Cdc34 destruction machinery and the S-phase cyclin target.
 - Degradation mechanism: Cln1/2-Cdc28 (plus Pho85-Pcl1) multisite phosphorylation of the N-terminus creates
   Cdc4 phosphodegrons; SCF(Cdc4) with Cdc34 ubiquitinates Sic1; proteasome degrades it.
-  [PMID:19008353 "Phosphorylation by G 1 CDK activity (Cln1/2–Cdc28) targets Sic1 to the SCF Cdc4 ubiquitin ligase, resulting in Sic1 ubiquitination and degradation by the proteasome"]
-  [PMID:19008353 "The disordered cyclin-dependent kinase (CDK) inhibitor Sic1 interacts with a single site on its receptor Cdc4 only upon phosphorylation of its multiple dispersed CDK sites."]
-  [PMID:19008353 "we measured an apparent overall K d value of ≈0.6 μM between the pSic1 preparation and Skp1–Cdc4, whereas no binding was detected for Sic1"]
-  [PMID:18787112 "Such phosphorylation enables Sic1-Cdc4 interaction required for ubiquitination of Sic1."]
-  Ultrasensitivity: [PMID:19008353 "A requirement for multiple phosphorylation events in Sic1 in principle sets a high threshold for the level of active G 1 CDK required to initiate transition to S phase"].
+  [source: PMID:19008353 "Phosphorylation by G 1 CDK activity (Cln1/2–Cdc28) targets Sic1 to the SCF Cdc4 ubiquitin ligase, resulting in Sic1 ubiquitination and degradation by the proteasome"]
+  [source: PMID:19008353 "The disordered cyclin-dependent kinase (CDK) inhibitor Sic1 interacts with a single site on its receptor Cdc4 only upon phosphorylation of its multiple dispersed CDK sites."]
+  [source: PMID:19008353 "we measured an apparent overall K d value of ≈0.6 μM between the pSic1 preparation and Skp1–Cdc4, whereas no binding was detected for Sic1"]
+  [source: PMID:18787112 "Such phosphorylation enables Sic1-Cdc4 interaction required for ubiquitination of Sic1."]
+  Ultrasensitivity: [source: PMID:19008353 "A requirement for multiple phosphorylation events in Sic1 in principle sets a high threshold for the level of active G 1 CDK required to initiate transition to S phase"].
 - Transcription: Swi5-dependent SIC1 transcription in late M/early G1; SCF(Cdc4) degradation of Swi5
   terminates SIC1 transcription so Sic1 can be cleared at late G1
-  [PMID:18787112 "Degradation of Sic1 is strictly required for S-phase entry ( 3 ), whereas that of Swi5 ensures efficient entry into S phase."].
+  [source: PMID:18787112 "Degradation of Sic1 is strictly required for S-phase entry ( 3 ), whereas that of Swi5 ensures efficient entry into S phase."].
 - Mitotic exit / licensing: Sic1 directly inhibits late-mitotic cyclin-CDK complexes
-  [PMID:11460169 "inactivation of CDKs during late mitosis involves degradation of B-type cyclins as well as direct inhibition of cyclin-CDK complexes by the CDK-inhibitor protein Sic1"];
+  [source: PMID:11460169 "inactivation of CDKs during late mitosis involves degradation of B-type cyclins as well as direct inhibition of cyclin-CDK complexes by the CDK-inhibitor protein Sic1"];
   Cdc6-like mitotic-exit function is buffered by Sic1 and cyclin degradation
-  [PMID:11460169 "this delay is accentuated in the absence of Sic1 or of cyclin degradation"];
+  [source: PMID:11460169 "this delay is accentuated in the absence of Sic1 or of cyclin degradation"];
   Sic1 also releases Clb2-Cdk1-Cks1 from Cdc6 to permit Mcm2-7 loading at mitotic exit
-  [PMID:35142288 "In addition, Cdk1 inhibitor Sic1 releases Clb2·Cdk1·Cks1 from Cdc6 to load Mcm2-7 on the chromatin upon mitotic exit."].
+  [source: PMID:35142288 "In addition, Cdk1 inhibitor Sic1 releases Clb2·Cdk1·Cks1 from Cdc6 to load Mcm2-7 on the chromatin upon mitotic exit."].
 - Localisation: nuclear (functional Sic1-GFP), degraded by nuclear Cdc4
-  [PMID:11080155 "Consistent with this notion, a functional Sic1–GFP fusion protein was localized in the nucleus (Figure 8 E)."];
-  both compartments [PMID:11792824 "A substrate of Cln2, Sic1, was also in both compartments."];
+  [source: PMID:11080155 "Consistent with this notion, a functional Sic1–GFP fusion protein was localized in the nucleus (Figure 8 E)."];
+  both compartments [source: PMID:11792824 "A substrate of Cln2, Sic1, was also in both compartments."];
   bipartite NLS and carbon-source modulation, Clb5 accumulates in cytoplasm when SIC1 is shut off
-  [PMID:16294029 "We identify a bipartite nuclear localization sequence responsible for nuclear localization of Sic1 and for correct cell cycle progression in a carbon-source dependent manner"].
+  [source: PMID:16294029 "We identify a bipartite nuclear localization sequence responsible for nuclear localization of Sic1 and for correct cell cycle progression in a carbon-source dependent manner"].
 - Stress control: Hog1 binds and phosphorylates Sic1 (Thr173) to stabilise it and arrest G1 under osmostress
-  [PMID:15448699 "Hog1 interacts physically with Sic1 in vivo and in vitro, and phosphorylates a single residue at the carboxyl terminus of Sic1"];
+  [source: PMID:15448699 "Hog1 interacts physically with Sic1 in vivo and in vitro, and phosphorylates a single residue at the carboxyl terminus of Sic1"];
   T173A impairs arrest (UniProt MUTAGEN).
 - Intracomplex phosphorylation: S-CDK can phosphorylate Sic1 while bound and inhibited in the
   Clb5-Cdk1-Cks1-Sic1 complex, and pT173 acts as a diversionary Cks1-binding site
-  [PMID:32296067 "within a reconstituted complex, while being inhibited toward a control target histone H1, the S-CDK complex (Clb5–Cdk1–Cks1) still efficiently phosphorylates Sic1"].
-- Cdc14 dephosphorylates Sic1 (in vitro substrate) [PMID:11274204 "five different substrates including the physiologic targets Swi5 and Sic1"];
+  [source: PMID:32296067 "within a reconstituted complex, while being inhibited toward a control target histone H1, the S-CDK complex (Clb5–Cdk1–Cks1) still efficiently phosphorylates Sic1"].
+- Cdc14 dephosphorylates Sic1 (in vitro substrate) [source: PMID:11274204 "five different substrates including the physiologic targets Swi5 and Sic1"];
   Cdc14-Sic1 also in AP-MS network [PMID:20489023 abstract only, no Sic1 text].
-- Autophagy: [PMID:20417603 "Sic1 is a negative regulator of autophagy, based on the observations that overexpression of Sic1 or Sic1-Δ3P, a degradation-resistant mutant, significantly inhibited autophagy, and that loss of Sic1 dramatically upregulated autophagy"];
-  Rim15 downstream [PMID:20417603 "deletion of RIM15 completely suppressed the upregulation of autophagy in sic1Δ cells"];
-  mechanism open [PMID:20417603 "However, only a weak interaction was detected in co-immunoprecipitation experiments (data not shown)."];
+- Autophagy: [source: PMID:20417603 "Sic1 is a negative regulator of autophagy, based on the observations that overexpression of Sic1 or Sic1-Δ3P, a degradation-resistant mutant, significantly inhibited autophagy, and that loss of Sic1 dramatically upregulated autophagy"];
+  Rim15 downstream [source: PMID:20417603 "deletion of RIM15 completely suppressed the upregulation of autophagy in sic1Δ cells"];
+  mechanism open [source: PMID:20417603 "However, only a weak interaction was detected in co-immunoprecipitation experiments (data not shown)."];
   Pho85 cyclins Clg1/Pcl1/Pho80 destabilise Sic1 to promote autophagy.
 
 ## Curation decisions

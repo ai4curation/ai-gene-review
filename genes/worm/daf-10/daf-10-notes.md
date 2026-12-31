@@ -21,13 +21,12 @@ cilia are structurally defective and cannot detect the dauer pheromone / environ
 - UniProt SUBUNIT: "Component of the IFT complex A (IFT-A) composed of at least che-11,
   daf-10, dyf-2, ift-139, ift-43 and ifta-1" [ECO:0000269|PubMed:28479320]. The worm IFT-A
   composition was defined by affinity purification / mass spectrometry
-  [PMID:28479320 "our affinity purification and genetic analyses show that IFT-A" ...
-  "IFT-139 and IFT-43 function redundantly to promote dynein-2 motility"].
+  [source: PMID:28479320 "our affinity purification and genetic analyses show that IFT-A"] [source: PMID:28479320 "IFT-139 and IFT-43 function redundantly to promote dynein-2 motility"].
 - ComplexPortal CPX-1289 = Intraflagellar transport complex A (worm).
 - Founding molecular-identity paper: daf-10 and osm-1 gene products contain WD and WAA
   repeats, and daf-10 (with che-11) encodes an **IFT complex A** component
-  [PMID:16648645 "The daf-10 and osm-1 gene products resemble each other and contain WD and WAA repeats"]
-  [PMID:16648645 "mutation in daf-10 or che-11 , which encode complex A components"].
+  [source: PMID:16648645 "The daf-10 and osm-1 gene products resemble each other and contain WD and WAA repeats"]
+  [source: PMID:16648645 "mutation in daf-10 or che-11 , which encode complex A components"].
   Loss of daf-10/che-11 (complex A) gives *thicker-than-wild-type* patches of OSM-6::GFP in
   the dendritic endings (IFT-B accumulation), the classic IFT-A retrograde-defect signature,
   distinct from the *foreshortened/reduced* OSM-6::GFP of IFT-B (osm-1/osm-5/che-2/che-13)
@@ -44,8 +43,8 @@ cilia are structurally defective and cannot detect the dauer pheromone / environ
 
 ### Cilium assembly / IFT function (KNOWN)
 - daf-10 is one of the classic dauer-defective genes whose mutations cause *structurally
-  defective chemosensory cilia* [PMID:1732156 "structurally defective chemosensory cilia"].
-- daf-10/IFT122 mutations disrupt ciliogenesis [PMID:21124868 "daf-10/IFT122 mutations (which disrupt ciliogenesis)"].
+  defective chemosensory cilia* [source: PMID:1732156 "structurally defective chemosensory cilia"].
+- daf-10/IFT122 mutations disrupt ciliogenesis [source: PMID:21124868 "daf-10/IFT122 mutations (which disrupt ciliogenesis)"].
 - IFT-A/retrograde IFT is required for cilium assembly & maintenance and for ciliary import
   of membrane cargo, including GPCRs (UniProt FUNCTION: "entry into cilia of G protein-coupled
   receptors (GPCRs)"). GPCR ciliary-localization requirement scored by IMP in PMID:24646679

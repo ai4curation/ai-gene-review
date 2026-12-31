@@ -6,7 +6,7 @@ protein is residues 3–377 after removal of Met1 and the N-acetylated Cys2 (Uni
 numbering, i.e. precursor − 2; the offset is verified in
 [`ACTA2-bioinformatics/RESULTS.md`](ACTA2-bioinformatics/RESULTS.md) against three sources that
 state both numbers, one of which is the literature itself
-[PMID:26637293 "R179 (R177 in α1-actin)"].
+[source: PMID:26637293 "R179 (R177 in α1-actin)"].
 
 ## What the protein is
 
@@ -106,8 +106,7 @@ from `PTN000748220`, plus its own IPI and IDA) and one TAS on ACTA1. **ACTA2, AC
 ACTG1 have none, at any granularity.**
 
 For ACTA2 this is not a missing inference, it is a missing *measurement that exists*.
-[PMID:26153420 "In an in vitro motility assay, smooth muscle myosin moves R258C filaments more
-slowly than WT, and the slowing is exacerbated by smooth muscle tropomyosin."] — the wild-type arm
+[source: PMID:26153420 "In an in vitro motility assay, smooth muscle myosin moves R258C filaments more slowly than WT, and the slowing is exacerbated by smooth muscle tropomyosin."] — the wild-type arm
 of that comparison is baculovirus-expressed human smooth muscle α-actin being translocated by
 smooth muscle myosin. The gene whose every disease phenotype is a failure of the actin-myosin
 interaction has no term recording that it interacts with myosin. Proposed as `NEW` with `IDA`
@@ -170,8 +169,7 @@ chain C. Taking the minimum over every chain:
 Four AAT6 variants (145, 292, 326, 353) make direct ≤4 Å inter-protomer contacts; two more (185,
 212) sit ~4.2 Å from the bound nucleotide. **R179 is at 4.42 Å across the strand** — just outside
 a 4.0 Å cutoff, which is why the cutoff-based answer read as a refutation of
-[PMID:26637293 "Whereas R179 localizes to a short β-strand in actin subdomain 3, R258 is situated
-in an α-helix in subdomain 4."]. The paper's mechanism survives measurement: it names L112 (same
+[source: PMID:26637293 "Whereas R179 localizes to a short β-strand in actin subdomain 3, R258 is situated in an α-helix in subdomain 4."]. The paper's mechanism survives measurement: it names L112 (same
 molecule) and **K193 and T196 of the paired molecule** as R179's inter-strand contacts, and all
 three map into the independently computed contact set (K193→191 and T196→194, both contacting
 chain B). That is used in code as a literature-derived control on the contact set itself.
@@ -182,15 +180,10 @@ Two consequences for curation:
    ACTA2 — the specific residues its disease alleles hit are the polymer contacts and the
    nucleotide cleft. The structural annotation and the disease mechanism are the same statement.
 2. It remains true that the mechanism is largely **allosteric**, so the variants must not be read
-   as mapping a binding site: [PMID:26153420 "Many of the observed defects cannot be explained by
-   a direct interaction with the mutated residue, and thus the mutation allosterically affects
-   multiple regions of the monomer."] The best-studied allele, R258C, is 7.0 Å from the nearest
+   as mapping a binding site: [source: PMID:26153420 "Many of the observed defects cannot be explained by a direct interaction with the mutated residue, and thus the mutation allosterically affects multiple regions of the monomer."] The best-studied allele, R258C, is 7.0 Å from the nearest
    protomer, and its measured defects are filament instability
-   [PMID:26153420 "R258C filaments are less stable than WT and more susceptible to severing by
-   cofilin."], loss of tropomyosin protection [PMID:26153420 "Smooth muscle tropomyosin offers
-   little protection from cofilin cleavage, unlike its effect on WT actin."] and a shifted monomer
-   pool [PMID:26153420 "Unexpectedly, profilin binds tighter to the R258C monomer, which will
-   increase the pool of globular actin (G-actin)."].
+   [source: PMID:26153420 "R258C filaments are less stable than WT and more susceptible to severing by cofilin."], loss of tropomyosin protection [source: PMID:26153420 "Smooth muscle tropomyosin offers little protection from cofilin cleavage, unlike its effect on WT actin."] and a shifted monomer
+   pool [source: PMID:26153420 "Unexpectedly, profilin binds tighter to the R258C monomer, which will increase the pool of globular actin (G-actin)."].
 
 The interesting negative: the only variant position sitting *in* the ≤4 Å cross-strand contact
 set is **T196S (rs1803028), a non-pathogenic polymorphism**. Interface contact is neither
@@ -203,15 +196,10 @@ The reference-projection check applied to the *donors* rather than to ACTA2:
 - **`PMID:24204762`** (rat, hepatic stellate cells) is the sole source of **five** rat Acta2
   annotations that Compara transfers to human: `GO:0061870`, `GO:0061874`, `GO:2000491`,
   `GO:0070374` (all IMP) and `GO:0001725` (IDA). One siRNA experiment → five human rows.
-  The paper's own framing matters for one of them: [PMID:24204762 "In this study, we hypothesized
-  that Acta2, which is upregulated during stellate cell activation, has a critical functional
-  role in stellate cell phenotypic behavior during the wound healing response."] — Acta2 is
+  The paper's own framing matters for one of them: [source: PMID:24204762 "In this study, we hypothesized that Acta2, which is upregulated during stellate cell activation, has a critical functional role in stellate cell phenotypic behavior during the wound healing response."] — Acta2 is
   *downstream of* activation, and the assays reported are motility and contraction of
-  already-activated cells [PMID:24204762 "Inhibition of Acta2 using several different techniques
-  had no effect on cytoplasmic actin isoform expression, but led to reduced cellular motility and
-  contraction."]. The ERK row rests on a correlation the authors state as one
-  [PMID:24204762 "Additionally, Acta2 knockdown was associated with a significant reduction in
-  Erk1/2 phosphorylation compared to control cells."].
+  already-activated cells [source: PMID:24204762 "Inhibition of Acta2 using several different techniques had no effect on cytoplasmic actin isoform expression, but led to reduced cellular motility and contraction."]. The ERK row rests on a correlation the authors state as one
+  [source: PMID:24204762 "Additionally, Acta2 knockdown was associated with a significant reduction in Erk1/2 phosphorylation compared to control cells."].
 - **`PMID:10633868`** (chick cardiogenesis, antisense knockdown of smooth-muscle α-actin) is the
   sole source of **all five** chicken ACTA2 (P08023) annotations that AgBase transferred to human
   by ISS: `GO:0010628`, `GO:0030027`, `GO:0030175`, `GO:0044297` (IDA) and `GO:0090131` (IMP).
@@ -235,10 +223,7 @@ ACTA2 is the standard immunohistochemical marker for smooth muscle, pericytes, m
 peritubular myoid cells and myofibroblasts. Several GOA rows are the residue of that use:
 
 - `GO:0072144 glomerular mesangial cell development` IEP rests on a paper that says outright what
-  the antibody was for: [PMID:17464107 "In order to determine the characteristics of human
-  glomerular development, we investigated the process of glomerular development by staining fetal
-  and infant kidneys for CD31, CD34 and FB21, markers for endothelial cells, alpha-smooth muscle
-  actin (alpha-SMA), a marker for mesangial cells, and nephrin, a marker for podocytes."]
+  the antibody was for: [source: PMID:17464107 "In order to determine the characteristics of human glomerular development, we investigated the process of glomerular development by staining fetal and infant kidneys for CD31, CD34 and FB21, markers for endothelial cells, alpha-smooth muscle actin (alpha-SMA), a marker for mesangial cells, and nephrin, a marker for podocytes."]
 - `GO:0072051 juxtaglomerular apparatus development` IEP transfers from rat Acta2, whose source
   (PMID:30645697) is an *in vitro* differentiation of amniotic-fluid stem cells into
   "juxtaglomerular-like cells".
@@ -276,15 +261,9 @@ peritubular myoid cells and myofibroblasts. Several GOA rows are the residue of 
   the same evidence and a split verdict would have been a defect rather than a difference.
 - `GO:0009615 response to virus` IEP: `PMID:16548883` carries this term for **20 entities**, all
   IEP, from one microarray/2-DE screen of EV71-infected rhabdomyosarcoma cells
-  [PMID:16548883 "Altered transcripts include those encoding components of cytoskeleton, protein
-  translation and modification; cellular transport proteins; protein degradation mediators; cell
-  death mediators; mitochondrial-related and metabolism proteins; cellular receptors and signal
-  transducers."]
+  [source: PMID:16548883 "Altered transcripts include those encoding components of cytoskeleton, protein translation and modification; cellular transport proteins; protein degradation mediators; cell death mediators; mitochondrial-related and metabolism proteins; cellular receptors and signal transducers."]
 - `GO:0005576` HDA (`PMID:23580065`, tears): **95 entities, all HDA**. `GO:0070062 extracellular
-  exosome` HDA (`PMID:23533145`, prostatic-secretion exosomes): [PMID:23533145 "The analysis
-  workflow is summarized in Figure 1A, and in total, close to 900 proteins were identified in the
-  two EPS-urine exosome pools, representing the most comprehensive data for this clinically
-  relevant fluid to date (Supplemental Table 2)."]
+  exosome` HDA (`PMID:23533145`, prostatic-secretion exosomes): [source: PMID:23533145 "The analysis workflow is summarized in Figure 1A, and in total, close to 900 proteins were identified in the two EPS-urine exosome pools, representing the most comprehensive data for this clinically relevant fluid to date (Supplemental Table 2)."]
 - `GO:0032991 protein-containing complex` IDA: `PMID:18468998` carries this term for **36
   entities**. Applying the ACTRT3 discriminator, the *phenotype* does not spread with it —
   `GO:0003073` stays on 3 entities — so this is per-protein complex-membership curation rather

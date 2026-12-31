@@ -12,13 +12,8 @@
 
 ## Evidence summary
 
-- Muconate cycloisomerase was purified from benzoate-grown 1CP [PMID:7751292 "Muconate
-  cycloisomerase (EC 5.5.1.1) and chloromuconate cycloisomerase (EC 5.5.1.7) were
-  purified from extracts of Rhodococcus erythropolis 1CP cells grown with benzoate or
-  4-chlorophenol, respectively."]. The gene was cloned using peptide sequence of that
-  enzyme [PMID:8990288 "Based on sequences of the N terminus and of tryptic peptides of
-  the muconate cycloisomerase, a fragment of the corresponding gene has now been
-  amplified"], so P95608 is the purified benzoate-induced enzyme.
+- Muconate cycloisomerase was purified from benzoate-grown 1CP [source: PMID:7751292 "Muconate cycloisomerase (EC 5.5.1.1) and chloromuconate cycloisomerase (EC 5.5.1.7) were purified from extracts of Rhodococcus erythropolis 1CP cells grown with benzoate or 4-chlorophenol, respectively."]. The gene was cloned using peptide sequence of that
+  enzyme [source: PMID:8990288 "Based on sequences of the N terminus and of tryptic peptides of the muconate cycloisomerase, a fragment of the corresponding gene has now been amplified"], so P95608 is the purified benzoate-induced enzyme.
 - The 1CP muconate cycloisomerase converts 2-chloromuconate only to
   5-chloromuconolactone and cannot dehalogenate [PMID:7751292]; 1CP has a separate
   chloromuconate cycloisomerase for chlorophenol degradation. GO:0018850 is therefore

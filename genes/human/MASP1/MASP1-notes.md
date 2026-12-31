@@ -7,19 +7,12 @@ functionally different products.
 ## What the gene is
 
 Three splice products share the CUB1-EGF-CUB2-CCP1-CCP2 heavy chain, which forms Ca2+-stabilised
-head-to-tail homodimers and binds MBL2, ficolins and collectins [PMID:18596036 "The structure shows a
-head-to-tail homodimer mainly stabilized by hydrophobic interactions between the CUB(1) module of one monomer
-and the epidermal growth factor (EGF) module of its counterpart."]:
+head-to-tail homodimers and binds MBL2, ficolins and collectins [source: PMID:18596036 "The structure shows a head-to-tail homodimer mainly stabilized by hydrophobic interactions between the CUB(1) module of one monomer and the epidermal growth factor (EGF) module of its counterpart."]:
 
 - MASP-1 (isoform P48740-1): serine protease that autoactivates and activates MASP-2; required for the lectin
-  pathway in serum [PMID:22691502 "In normal human serum, MASP-2 activation strictly depends on MASP-1. MASP-1
-  activates MASP-2"; PMID:22966085 "we find that the patient has a nonfunctional lectin pathway, which can be
-  restored by MASP-1, implying that this component is crucial for complement activation"].
-- MASP-3 (P48740-2): cleaved by MASP-1 [PMID:23386610 "MASP-3, which does not autoactivate, is also cleaved by
-  MASP-1 quite efficiently"]; activated MASP-3 converts pro-factor D in resting blood [PMID:27535802 "activated
-  MASP-3 is the exclusive pro-FD activator in resting blood"].
-- MAP-1/MAp44: no protease domain; inhibits the lectin pathway [PMID:22854970 "is able to mediate a strong
-  dose-dependent inhibitory effect on the lectin pathway activation"].
+  pathway in serum [source: PMID:22691502 "In normal human serum, MASP-2 activation strictly depends on MASP-1. MASP-1 activates MASP-2"] [source: PMID:22966085 "we find that the patient has a nonfunctional lectin pathway, which can be restored by MASP-1, implying that this component is crucial for complement activation"].
+- MASP-3 (P48740-2): cleaved by MASP-1 [source: PMID:23386610 "MASP-3, which does not autoactivate, is also cleaved by MASP-1 quite efficiently"]; activated MASP-3 converts pro-factor D in resting blood [source: PMID:27535802 "activated MASP-3 is the exclusive pro-FD activator in resting blood"].
+- MAP-1/MAp44: no protease domain; inhibits the lectin pathway [source: PMID:22854970 "is able to mediate a strong dose-dependent inhibitory effect on the lectin pathway activation"].
 
 ## Sources read
 

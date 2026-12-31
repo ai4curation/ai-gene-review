@@ -26,8 +26,7 @@ mechanistic detail beyond what the review already takes from primary papers.
 - **Apparent conflict, not a real one:** the report lists amyloid-beta as a TLR4 ligand, whereas
   the review REMOVEs GO:0001540 amyloid-beta binding. The report only says amyloid-beta is
   "reported to activate microglial TLR4-associated inflammatory responses" (from a secondary
-  review), and the primary paper assigns ligand binding to CD36 [PMID:20037584 "CD36 that acts
-  as the common ligand binding receptor for oxLDL and β-amyloid"]. Decision unchanged.
+  review), and the primary paper assigns ligand binding to CD36 [source: PMID:20037584 "CD36 that acts as the common ligand binding receptor for oxLDL and β-amyloid"]. Decision unchanged.
 - Changes: falcon file added to references and cited on 2 rows; no action, term, description or
   core-function changes.
 
@@ -35,24 +34,24 @@ mechanistic detail beyond what the review already takes from primary papers.
 
 - Cloned as the first human homologue of Drosophila Toll; type I transmembrane protein with an
   ectodomain of leucine-rich repeats and a cytoplasmic TIR domain; a constitutively active form
-  drives NF-kB and IL-1/IL-6/IL-8 and B7.1 expression [PMID:9237759 "Like Drosophila Toll, human Toll is a type I transmembrane protein"].
-- LPS receptor: HEK293 cells transfected with TLR4 respond to LPS/CD14 [PMID:10196138 "TLR4 is involved in lipopolysaccharide signaling and serves as a cell-surface co-receptor for CD14"].
-  Human genetic evidence: Asp299Gly blunts inhaled LPS responses [PMID:10835634 "the Asp299Gly mutation (but not the Thr399Ile mutation) interrupts TLR4-mediated LPS signalling"].
-- Receptor complex: LPS cross-links to TLR4 and MD-2 only when CD14 is co-expressed [PMID:11274165 "LPS is cross-linked specifically to TLR4 and MD-2 only when co-expressed with CD14"].
+  drives NF-kB and IL-1/IL-6/IL-8 and B7.1 expression [source: PMID:9237759 "Like Drosophila Toll, human Toll is a type I transmembrane protein"].
+- LPS receptor: HEK293 cells transfected with TLR4 respond to LPS/CD14 [source: PMID:10196138 "TLR4 is involved in lipopolysaccharide signaling and serves as a cell-surface co-receptor for CD14"].
+  Human genetic evidence: Asp299Gly blunts inhaled LPS responses [source: PMID:10835634 "the Asp299Gly mutation (but not the Thr399Ile mutation) interrupts TLR4-mediated LPS signalling"].
+- Receptor complex: LPS cross-links to TLR4 and MD-2 only when CD14 is co-expressed [source: PMID:11274165 "LPS is cross-linked specifically to TLR4 and MD-2 only when co-expressed with CD14"].
 - Structure: TLR4 and MD-2 form a heterodimer; LPS five acyl chains sit in the MD-2 pocket and the
   sixth contacts TLR4 phenylalanines; LPS phosphates contact TLR4 and MD-2 positive residues; LPS
-  bridges two TLR4-MD-2 units into an m-shaped dimer [PMID:19252480 "LPS binding induced the formation of an m-shaped receptor multimer composed of two copies of the TLR4-MD-2-LPS complex"].
-  MD-2 binds the concave face of TLR4 N-terminal/central LRR domains [PMID:17803912 "MD-2 binds to the concave surface of the N-terminal and central domains"].
-- MD-2 is required for surface localisation of TLR4 and LPS recognition [PMID:12055629 "MD-2 is essential for correct intracellular distribution and LPS-recognition of TLR4"].
-  Human TLR4 alone (no MD-2) in Ba/F3 cells does not respond to lipid A, whereas MD-2 or RP105-MD-1 restore it [PMID:10880523 "the Ba/F3 cells that express human TLR4 alone do not respond to lipid A"].
+  bridges two TLR4-MD-2 units into an m-shaped dimer [source: PMID:19252480 "LPS binding induced the formation of an m-shaped receptor multimer composed of two copies of the TLR4-MD-2-LPS complex"].
+  MD-2 binds the concave face of TLR4 N-terminal/central LRR domains [source: PMID:17803912 "MD-2 binds to the concave surface of the N-terminal and central domains"].
+- MD-2 is required for surface localisation of TLR4 and LPS recognition [source: PMID:12055629 "MD-2 is essential for correct intracellular distribution and LPS-recognition of TLR4"].
+  Human TLR4 alone (no MD-2) in Ba/F3 cells does not respond to lipid A, whereas MD-2 or RP105-MD-1 restore it [source: PMID:10880523 "the Ba/F3 cells that express human TLR4 alone do not respond to lipid A"].
 - Two adaptor branches: MyD88/TIRAP at the plasma membrane; TRAM/TRIF after endocytosis
-  [PMID:18222170 "TLR4 activates TRIF-signaling in endosome/lysosome after relocation from the cell surface"];
-  TIRAP recruits MyD88 to activated TLR4 [PMID:16751103 "TIRAP then functions to facilitate MyD88 delivery to activated TLR4 to initiate signal transduction"].
-  TIR-domain mutations of TLR4 abrogate adaptor binding [PMID:21829704 "Mutations in a protein-protein interaction domain, Toll/IL-1R intracellular domain (TIR), of RAGE and TLR4"].
+  [source: PMID:18222170 "TLR4 activates TRIF-signaling in endosome/lysosome after relocation from the cell surface"];
+  TIRAP recruits MyD88 to activated TLR4 [source: PMID:16751103 "TIRAP then functions to facilitate MyD88 delivery to activated TLR4 to initiate signal transduction"].
+  TIR-domain mutations of TLR4 abrogate adaptor binding [source: PMID:21829704 "Mutations in a protein-protein interaction domain, Toll/IL-1R intracellular domain (TIR), of RAGE and TLR4"].
 - Non-LPS ligands / sterile inflammation: oxLDL and amyloid-beta trigger a CD36-dependent TLR4-TLR6
-  heterodimer; CD36 is the ligand-binding receptor and MD-2 is not required [PMID:20037584 "CD36 that acts as the common ligand binding receptor for oxLDL and β-amyloid"; "TLR4-TLR6-mediated NF-κB activation occurred in the absence of MD-2"].
-  Ni2+/Co2+ drive MD-2-independent TLR4 homodimerisation [PMID:23059983 "only LPS- but not metal-induced dimerization required MD2"]; HMGB1 [PMID:20547845], tenascin-C [PMID:29150600] and PAUF/ZG16B [PMID:36232715] also act through TLR4.
-- TLR4 is recruited to the phagocytic cup and TLR4-TRAM-TRIF signalling promotes E. coli phagocytosis [PMID:30883606 "TLR4 is recruited to the phagocytic cup to provide a platform for subsequent TRAM-TRIF signalling"].
+  heterodimer; CD36 is the ligand-binding receptor and MD-2 is not required [source: PMID:20037584 "CD36 that acts as the common ligand binding receptor for oxLDL and β-amyloid"] [source: PMID:20037584 "TLR4-TLR6-mediated NF-κB activation occurred in the absence of MD-2"].
+  Ni2+/Co2+ drive MD-2-independent TLR4 homodimerisation [source: PMID:23059983 "only LPS- but not metal-induced dimerization required MD2"]; HMGB1 [PMID:20547845], tenascin-C [PMID:29150600] and PAUF/ZG16B [PMID:36232715] also act through TLR4.
+- TLR4 is recruited to the phagocytic cup and TLR4-TRAM-TRIF signalling promotes E. coli phagocytosis [source: PMID:30883606 "TLR4 is recruited to the phagocytic cup to provide a platform for subsequent TRAM-TRIF signalling"].
 
 ## Which MF belongs to TLR4 vs MD-2 (LY96) / CD14
 

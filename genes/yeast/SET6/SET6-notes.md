@@ -1,7 +1,7 @@
 # SET6 (YPL165C / UniProt Q12529) — research notes
 
 Research journal for the GO-annotation review of *Saccharomyces cerevisiae* SET6.
-Provenance recorded inline as `[PMID:xxxxx "verbatim quote"]` or `[file:... ]` for the
+Provenance recorded inline as `[source: PMID:xxxxx "verbatim quote"]` or `[file:... ]` for the
 local bioinformatics analysis.
 
 ## One-line summary
@@ -24,11 +24,8 @@ characterized SMYD enzyme Set5.
   SET6"); CDD cd20071 SET_SMYD (from the UniProt DR lines). So the family-level signal is
   clearly **SMYD-type SET domain**.
 - SET6 and its paralog Set5 are the two yeast SMYD proteins:
-  [PMID:31685550 "Saccharomyces cerevisiae contains two SMYD proteins, Set5 and" ... "which
-  share structural elements with the mammalian SMYD enzymes."] and
-  [PMID:31642774 "Set5, and another member of this sub-group, Set6, are homologous to the
-  mammalian SMYD proteins [6], which have been reported to have both histone and non-histone
-  targets."].
+  [source: PMID:31685550 "Saccharomyces cerevisiae contains two SMYD proteins, Set5 and"] [source: PMID:31685550 "which share structural elements with the mammalian SMYD enzymes."] and
+  [source: PMID:31642774 "Set5, and another member of this sub-group, Set6, are homologous to the mammalian SMYD proteins [6], which have been reported to have both histone and non-histone targets."].
 
 ### Catalytic competence (bioinformatics, this review)
 - Local reproducible analysis (`file:yeast/SET6/SET6-bioinformatics/RESULTS.md`) shows the
@@ -51,18 +48,12 @@ characterized SMYD enzyme Set5.
 ### Literature: likely-active but substrate unknown
 - The most authoritative statement is from the near-complete yeast methylation-network
   paper: of the yeast SET/7βS/SPOUT methyltransferases, only five are predicted to target
-  proteins [PMID:37252976 "Only five methyltransferases are predicted to target proteins:
-  Set3, Set4, Set6, Mtf1, and YNL092W."], and of the three plausibly-active ones **Set6 is
-  singled out as the most likely genuine protein methyltransferase**: [PMID:37252976 "Of
-  these three putative methyltransferases, the most likely protein methyltransferase is
-  Set6, as the SET domain invariably methylates proteins."]. The Set3/Set4 contrast is
-  explicit: [PMID:37252976 "This is because Set3 and Set4 appear to lack methyltransferase
-  activity due to amino acid substitutions at key AdoMet-binding residues"].
+  proteins [source: PMID:37252976 "Only five methyltransferases are predicted to target proteins: Set3, Set4, Set6, Mtf1, and YNL092W."], and of the three plausibly-active ones **Set6 is
+  singled out as the most likely genuine protein methyltransferase**: [source: PMID:37252976 "Of these three putative methyltransferases, the most likely protein methyltransferase is Set6, as the SET domain invariably methylates proteins."]. The Set3/Set4 contrast is
+  explicit: [source: PMID:37252976 "This is because Set3 and Set4 appear to lack methyltransferase activity due to amino acid substitutions at key AdoMet-binding residues"].
 - Same paper: SET domain enzymes are protein (not RNA/DNA/metabolite) methyltransferases:
-  [PMID:37252976 "SET domain enzymes invariably methylate proteins"].
-- Whatever Set6 methylates is not yet identified: [PMID:37252976 "If they are in fact
-  protein methyltransferases, they are most likely to target as-yet undiscovered methylation
-  sites"]. In Table 2 of that paper Set6 is listed as a putative protein/SET methyltransferase
+  [source: PMID:37252976 "SET domain enzymes invariably methylate proteins"].
+- Whatever Set6 methylates is not yet identified: [source: PMID:37252976 "If they are in fact protein methyltransferases, they are most likely to target as-yet undiscovered methylation sites"]. In Table 2 of that paper Set6 is listed as a putative protein/SET methyltransferase
   with **no assigned substrate and no disqualifying "Notes"** (unlike Set3/Set4, which carry
   active-site-substitution notes).
 
@@ -82,8 +73,7 @@ characterized SMYD enzyme Set5.
 1. **Substrate** — no protein (histone or non-histone) methylation site attributable to SET6
    has ever been identified. The generic "histone methyltransferase" call is an
    IBA/family-transfer inference from a mixed SMYD donor set; Set5 acts on H4K5, H4K8,
-   and H4K12 [PMID:31642774 "Set1, Set2, and Set5 are known to catalyze methylation
-   at H3K4, H3K36 and H4K5, K8, and K12, respectively"] and mammalian SMYD proteins
+   and H4K12 [source: PMID:31642774 "Set1, Set2, and Set5 are known to catalyze methylation at H3K4, H3K36 and H4K5, K8, and K12, respectively"] and mammalian SMYD proteins
    have both histone and non-histone targets, so a histone-specific MF is not defensible
    for SET6 itself.
 2. **In-vivo (or in-vitro) activity** — SET6 has never been shown to transfer a methyl group
@@ -92,9 +82,7 @@ characterized SMYD enzyme Set5.
    (`file:yeast/SET6/SET6-bioinformatics/RESULTS.md`).
 3. **Biological role** — deletion has no standalone growth phenotype; the only phenotype is
    drug-conditional fitness of uncertain mechanism. Subcellular localization is unmeasured:
-   [PMID:31642774 "While the subcellular localization of Set6 is not yet known, Set5 is found
-   in both the nucleus and cytoplasm [19], suggesting it is also likely to have non-histone
-   substrates."]. The nucleus annotation is IBA family-transfer, not measured for SET6.
+   [source: PMID:31642774 "While the subcellular localization of Set6 is not yet known, Set5 is found in both the nucleus and cytoplasm [19], suggesting it is also likely to have non-histone substrates."]. The nucleus annotation is IBA family-transfer, not measured for SET6.
 
 ## Annotation-by-annotation reasoning (GOA, 7 annotations)
 
@@ -154,4 +142,4 @@ These notes are the manual research journal instead.
 
 - existing_annotations[6], GO:0008150 biological_process (ND, GO_REF:0000015), ACCEPT: the ND may be stale. These notes cite PMID:14718668, a chemogenomic heterozygous-deletion screen that UniProt curates (ECO:0000269) as SET6 being "Involved in resistance to compounds that target ergosterol biosynthesis, including fenpropimorph, dyclonine, and alverine citrate". That is a loss-of-function phenotype for this gene product in S. cerevisiae tied to a drug response, so a curator should decide whether it supports a BP annotation. UniProt itself suggests the effect may reflect compound availability. The review action was left unchanged.
 
-- 2026-12-13 resolution: NOT STALE, ACCEPT (nd_case TRUE_GAP). PMID:14718668 is a genome-wide heterozygous-deletion chemogenomic screen; SET6 is not named in the abstract and the hit was not followed up, and UniProt itself suggests the effect reflects compound availability. SGD set its BP ND on 2013-08-07, after this paper. The 2023 methylation-network survey still treats Set6 as uncharacterized [PMID:37252976 "any as-yet undiscovered methyltransferases, such as Set6, are most likely to methylate at sites that are not yet known"].
+- 2026-12-13 resolution: NOT STALE, ACCEPT (nd_case TRUE_GAP). PMID:14718668 is a genome-wide heterozygous-deletion chemogenomic screen; SET6 is not named in the abstract and the hit was not followed up, and UniProt itself suggests the effect reflects compound availability. SGD set its BP ND on 2013-08-07, after this paper. The 2023 methylation-network survey still treats Set6 as uncharacterized [source: PMID:37252976 "any as-yet undiscovered methyltransferases, such as Set6, are most likely to methylate at sites that are not yet known"].

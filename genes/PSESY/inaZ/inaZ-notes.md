@@ -17,7 +17,7 @@ does not establish about InaZ itself.
 
 - 1200 residues, with a single CHAIN feature and a REGION 176–1151 annotated
   "Octapeptide periodicity"
-  [file:PSESY/inaZ/inaZ-uniprot.txt "Octapeptide periodicity"].
+  [source: file:PSESY/inaZ/inaZ-uniprot.txt "Octapeptide periodicity"].
 - UniProt's DOMAIN note records "Contains 122 imperfect repeats of a consensus
   octapeptide A-G-Y-G-S-T-L-T; further on a 16-residue and a regional
   48-residue periodicity is superimposed"

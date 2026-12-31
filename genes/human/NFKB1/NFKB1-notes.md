@@ -12,12 +12,10 @@ are reviewed in this branch.
 NFKB1 has two tightly linked functional forms. The N-terminal Rel-homology
 domain of p105 yields the p50 DNA-binding subunit; purified recombinant p50 was
 one of the NF-kappaB/Rel proteins used to select kappaB DNA-binding motifs from
-random oligonucleotides [PMID:1406630, "Using purified recombinant p50, p65, and
-c-Rel proteins"]. The C-terminal ankyrin-repeat half of p105 provides an
+random oligonucleotides [source: PMID:1406630 "Using purified recombinant p50, p65, and c-Rel proteins"]. The C-terminal ankyrin-repeat half of p105 provides an
 IkappaB-like inhibitory surface: p105 was found with c-Rel or p65 in the
 cytoplasm, retained those Rel proteins in cotransfections, and inhibited c-Rel
-DNA binding in gel-shift assays [PMID:1423592, "serves I kappa B-like
-functions"].
+DNA binding in gel-shift assays [source: PMID:1423592 "serves I kappa B-like functions"].
 
 p105 also binds MAP3K8/TPL2 in resting macrophages, stabilizing the kinase but
 preventing MEK access until IKK-induced p105 degradation releases MAP3K8 for

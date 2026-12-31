@@ -10,13 +10,13 @@ The review is based on the cached publications below, the UniProt record
 Sources used:
 - PMID:18375759 (Ruiz et al. 2008, full text): discovery of YjgP/YjgQ as LptF/LptG;
   both essential; depletion blocks LPS reaching the cell surface
-  [PMID:18375759, "We conclude that, under these conditions, LPS does not reach the cell surface."].
+  [source: PMID:18375759 "We conclude that, under these conditions, LPS does not reach the cell surface."].
 - PMID:19500581 (Narita & Tokuda 2009, abstract only): LptF and LptG form a complex with
-  LptB and LptC [PMID:19500581, "We report here that both LptF and LptG formed a complex with LptB."].
+  LptB and LptC [source: PMID:19500581 "We report here that both LptF and LptG formed a complex with LptB."].
 - PMID:27795402 (Simpson et al. 2016, full text): LptF/LptG coupling helices bind the LptB groove.
 - PMID:29449493 (Sherman et al. 2018, full text): reconstitution of the LptB2FGC-LptA-LptDE bridge.
 - PMID:30894744 (Li, Orlando & Liao 2019, full text): cryo-EM of LptB2FG/LptB2FGC with bound LPS
-  [PMID:30894744, "Six lipid acyl chains of LPS tightly fit into a cone-shaped hydrophobic pocket formed by TMs 1, 2, and 5 of LptF and LptG"].
+  [source: PMID:30894744 "Six lipid acyl chains of LPS tightly fit into a cone-shaped hydrophobic pocket formed by TMs 1, 2, and 5 of LptF and LptG"].
 - PMID:15919996, PMID:17309111 (abstract only): inner-membrane topology / proteomics; localization only.
 
 No additional PMIDs were fetched.

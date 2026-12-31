@@ -10,9 +10,9 @@ publications for every GOA reference, three additional cached structural papers 
 ## Activity and mechanism
 
 - yaeM complements 2-C-methylerythritol auxotrophs and encodes the NADPH-dependent DXP to MEP enzyme
-  [PMID:9707569 "found to catalyze the formation of 2-C-methyl-D-erythritol 4-phosphate from 1-deoxy-D-xylulose 5-phosphate in the presence of NADPH"].
-- Class B (pro-S) hydride transfer [PMID:10631325 "identifies the Dxr protein of E. coli as a class B dehydrogenase"].
-- Catalytic residues [PMID:10787409 "Glu(231) of E. coli DXP reductoisomerase plays an important role(s) in the conversion of DXP"].
+  [source: PMID:9707569 "found to catalyze the formation of 2-C-methyl-D-erythritol 4-phosphate from 1-deoxy-D-xylulose 5-phosphate in the presence of NADPH"].
+- Class B (pro-S) hydride transfer [source: PMID:10631325 "identifies the Dxr protein of E. coli as a class B dehydrogenase"].
+- Catalytic residues [source: PMID:10787409 "Glu(231) of E. coli DXP reductoisomerase plays an important role(s) in the conversion of DXP"].
 
 ## Metal (full text of PMID:9707569, PMC21430)
 

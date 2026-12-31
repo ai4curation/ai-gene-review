@@ -9,13 +9,13 @@
    - [GCN1-uniprot.txt "acts as a sentinel for colliding ribosomes"]
    - [GCN1-uniprot.txt "positive activator of the integrated stress response (ISR) by mediating activation of EIF2AK4/GCN2 in response to amino acid starvation"]
    - [GCN1-uniprot.txt "Interaction with EIF2AK4/GCN2 on translating ribosomes stimulates EIF2AK4/GCN2 kinase activity, leading to phosphorylation of eukaryotic translation initiation factor 2"]
-   - Conserved from yeast: GCN1/GCN20 stimulate GCN2 on translating ribosomes. [PMID:9234705 title "Evidence that GCN1 and GCN20, translational regulators of GCN4, function on elongating ribosomes in activation of eIF2alpha kinase GCN2"]
-   - GCN1 binds the RWD domain of GCN2; IMPACT competes. [PMID:36638793 "GCN1 is a conserved ribosome-associated scaffolding protein that binds the RWD domain of the integrated stress response kinase, GCN2"]
+   - Conserved from yeast: GCN1/GCN20 stimulate GCN2 on translating ribosomes. "Evidence that GCN1 and GCN20, translational regulators of GCN4, function on elongating ribosomes in activation of eIF2alpha kinase GCN2" (PMID:9234705) (title)
+   - GCN1 binds the RWD domain of GCN2; IMPACT competes. [source: PMID:36638793 "GCN1 is a conserved ribosome-associated scaffolding protein that binds the RWD domain of the integrated stress response kinase, GCN2"]
 2. **Ribosome collision sensor in the RNF14/RNF25 elongation-factor quality-control pathway (RQC).**
-   - [PMID:36638793 title "An E3 ligase network engages GCN1 to promote the degradation of translation factors on stalled ribosomes"]
-   - [PMID:36638793 "interacts with RNF14 and is also essential for eEF1A degradation"]
+   - "An E3 ligase network engages GCN1 to promote the degradation of translation factors on stalled ribosomes" (PMID:36638793) (title)
+   - [source: PMID:36638793 "interacts with RNF14 and is also essential for eEF1A degradation"]
    - GCN1 required for resolution of mRNA-RNA-protein crosslink (RPC) stalls (RNF14/RNF25). [source: PMID:37951216 "RNF14 and RNF25 were recently shown to promote the degradation of translation factors that persistently block the ribosomal A site,39,40 which also requires the ribosome collision sensor GCN1."]
-   - [PMID:37651229 "activating a branch of the ribosome-associated quality control network, which involves the translational stress sensor GCN1 and the catalytic activity of the E3 ubiquitin ligases RNF14 and RNF25"]
+   - [source: PMID:37651229 "activating a branch of the ribosome-associated quality control network, which involves the translational stress sensor GCN1 and the catalytic activity of the E3 ubiquitin ligases RNF14 and RNF25"]
 
 ## Localization
 - Cytoplasm; associates with ribosomes / cytosolic ribosome (polysomes, 80S). [GCN1-uniprot.txt "Associates with ribosomes"; PMID:9234705]

@@ -4,16 +4,12 @@
 - UniProt Q797B3 = LTAS1_BACSU, gene `ltaS1`, synonym `yfnI`, locus BSU07260.
 - In the primary literature this protein is **YfnI**: a bona-fide
   polyglycerolphosphate LTA synthase whose expression is controlled by the ECF
-  sigma factor **SigM** [PMID:17434969 "... yfnI ... responsive to ... the
-  stress-responsive extracytoplasmic function sigma factor, SigM"].
+  sigma factor **SigM** [source: PMID:17434969 "... yfnI ... responsive to ... the stress-responsive extracytoplasmic function sigma factor, SigM"].
 - It hydrolyses PG Mn2+-dependently in vitro and, in the absence of LtaS2,
-  makes LTA of increased chain length [PMID:21255105 "B. subtilis strains
-  expressing YfnI in the absence of LtaS(BS) produced LTA of retarded mobility,
-  presumably caused by an increase in chain length"]. Unlike yflE, yfnI cannot
+  makes LTA of increased chain length [source: PMID:21255105 "B. subtilis strains expressing YfnI in the absence of LtaS(BS) produced LTA of retarded mobility, presumably caused by an increase in chain length"]. Unlike yflE, yfnI cannot
   restore S. aureus growth after ltaS depletion (UniProt MISCELLANEOUS; PMID:17483484).
 - Cleaved by signal peptidases SipT/SipV; a genuine SPase I substrate
-  [PMID:11544192 "only the processing of the polytopic membrane protein YfnI was
-  strongly inhibited in Spase I mutants"]; processed domain secreted
+  [source: PMID:11544192 "only the processing of the polytopic membrane protein YfnI was strongly inhibited in Spase I mutants"]; processed domain secreted
   SecA/Ffh-dependently [PMID:10658653].
 
 ## CMMMech cross-reference (data/records/thulium.yaml) — do NOT edit CMMMech

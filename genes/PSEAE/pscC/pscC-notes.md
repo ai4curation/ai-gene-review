@@ -17,17 +17,13 @@ notes are manual, from the cached publications, the UniProt record and the cache
   SctC subfamily"; NCBIfam TIGR02516 (type_III_yscC), PANTHER PTHR30332:SF5.
 - The membrane-inserted multimer has been purified and imaged: cryo-EM of cell-free-synthesised
   PscC gives a barrel with a "cup and saucer" architecture and a plugged central chamber, closely
-  similar to the T2SS secretin PulD [PMID:25156426 "The membrane-inserted, multimeric regions of
-  PscC, the" Pseudomonas aeruginosa type III secretion system secretin ... "of two distinct rings,
-  with that of PulD being less segmented than that of PscC."].
+  similar to the T2SS secretin PulD [source: PMID:25156426 "The membrane-inserted, multimeric regions of PscC, the"] Pseudomonas aeruginosa type III secretion system secretin ... [source: PMID:25156426 "of two distinct rings, with that of PulD being less segmented than that of PscC."].
 - Its outer-membrane localisation has been examined directly in PAO1 depletion strains
-  [PMID:22147293 "PilQ, XcpQ, and PscC form multimeric ring-like structures in the OM"], where
+  [source: PMID:22147293 "PilQ, XcpQ, and PscC form multimeric ring-like structures in the OM"], where
   PscC levels fall on LolB depletion but are little affected by BamA depletion.
 - The gene was identified in the *exsD-pscB-L* operon of the T3SS locus, whose members are
   homologues of the Yersinia Ysc export apparatus, and transposon insertions in that region
-  abolish exoenzyme S production [PMID:8971719 "isolated which exhibited an exoenzyme S-deficient
-  phenotype (388::Tn5Tc 469," "unique. The other 11 ORFs demonstrated high homology to the YscB-L
-  proteins of" the yersiniae].
+  abolish exoenzyme S production [source: PMID:8971719 "isolated which exhibited an exoenzyme S-deficient phenotype (388::Tn5Tc 469,"] [source: PMID:8971719 "unique. The other 11 ORFs demonstrated high homology to the YscB-L proteins of the yersiniae"].
 - Later work used *pscC* mutants as the standard secretion-apparatus-defective control and
   described the gene accordingly: "mutant in pscC, encoding a structural component of the type III
   translocase" [PMID:12421316]; "or pscC, which encodes" an essential component of the secretion

@@ -4,11 +4,11 @@ Role in module `emp_glycolysis`: ATP-dependent 6-phosphofructokinase step (EC 2.
 
 ## Evidence
 - Single PFKA-family gene; reaction F6P + ATP -> F1,6BP + ADP [source: file:SCHPO/pfk1/pfk1-uniprot.txt "Catalyzes the phosphorylation of D-fructose 6-phosphate to"].
-- Purified enzyme is an octamer of identical ~100 kDa subunits [PMID:11015725 "showed that the enzyme is composed of subunits of identical size of 100+/-5 kDa, forming an octameric structure."].
-- Complements S. cerevisiae pfk1 pfk2 double deletion [PMID:11015725 "The Pfk-1 coding sequence of S. pombe was transformed into a Pfk-1 double deletion mutants of Saccharomyces cerevisiae resulting in glucose-positive cells with enzyme activity in the crude cell extract."].
-- Allostery: weaker F6P cooperativity and ATP inhibition than budding yeast; F2,6BP and AMP relieve ATP inhibition [PMID:11015725 "Fructose 2,6-bisphosphate (in micromolar range) and AMP (in millimolar range) were found to overcome ATP inhibition and to increase the affinity to fructose 6-phosphate."].
-- Homo-octamer confirmed by EM in F6P- and ATP-bound states [PMID:17643314 "Schizosaccharomyces pombe Pfk1 is a homo-octameric enzyme of 800 kDa molecular weight, distinct from its yeast counterparts which are mostly hetero-octameric enzymes composed of two different subunits."].
-- Cytosol/cytoplasm by ORFeome YFP screen [PMID:16823372 "we determined the localization of 4,431 proteins"].
+- Purified enzyme is an octamer of identical ~100 kDa subunits [source: PMID:11015725 "showed that the enzyme is composed of subunits of identical size of 100+/-5 kDa, forming an octameric structure."].
+- Complements S. cerevisiae pfk1 pfk2 double deletion [source: PMID:11015725 "The Pfk-1 coding sequence of S. pombe was transformed into a Pfk-1 double deletion mutants of Saccharomyces cerevisiae resulting in glucose-positive cells with enzyme activity in the crude cell extract."].
+- Allostery: weaker F6P cooperativity and ATP inhibition than budding yeast; F2,6BP and AMP relieve ATP inhibition [source: PMID:11015725 "Fructose 2,6-bisphosphate (in micromolar range) and AMP (in millimolar range) were found to overcome ATP inhibition and to increase the affinity to fructose 6-phosphate."].
+- Homo-octamer confirmed by EM in F6P- and ATP-bound states [source: PMID:17643314 "Schizosaccharomyces pombe Pfk1 is a homo-octameric enzyme of 800 kDa molecular weight, distinct from its yeast counterparts which are mostly hetero-octameric enzymes composed of two different subunits."].
+- Cytosol/cytoplasm by ORFeome YFP screen [source: PMID:16823372 "we determined the localization of 4,431 proteins"].
 
 ## Curation decisions
 - GO:0061621 canonical glycolysis and GO:0061615 glycolytic process through F6P were obsoleted by GO on 2026-09-01 (replaced_by GO:0006096 glycolysis; QuickGO history) -> MODIFY to GO:0006096.

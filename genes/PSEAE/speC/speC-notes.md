@@ -7,13 +7,9 @@ the eukaryote-like ODC fold, not the large fold-type I SpeC of E. coli.
 ## Literature (no deep-research provider available; own reading)
 
 - Nakada & Itoh 2003 (abstract only; no PMC full text): identified speA (ADC) and
-  speC (ODC) in PAO1 [PMID:12634339 "The authors identified the speA and speC
-  genes in Pseudomonas aeruginosa PAO1."]; the two decarboxylase activities were
-  similar and each sufficed for growth [PMID:12634339 "The activities of the two
-  decarboxylases were similar and each enzyme alone appeared to direct
-  sufficient formation of the polyamine for normal growth."]; the speA speC
-  double mutant was a putrescine auxotroph [PMID:12634339 "A mutant defective in
-  both speA and speC was a putrescine auxotroph."]. The PseudoCAP IMP for ODC
+  speC (ODC) in PAO1 [source: PMID:12634339 "The authors identified the speA and speC genes in Pseudomonas aeruginosa PAO1."]; the two decarboxylase activities were
+  similar and each sufficed for growth [source: PMID:12634339 "The activities of the two decarboxylases were similar and each enzyme alone appeared to direct sufficient formation of the polyamine for normal growth."]; the speA speC
+  double mutant was a putrescine auxotroph [source: PMID:12634339 "A mutant defective in both speA and speC was a putrescine auxotroph."]. The PseudoCAP IMP for ODC
   activity most likely reflects loss of ODC activity in the speC mutant; with the
   fold-type III ODC signatures this is sound.
 - PubMed MCP search returned API errors on 2026-11-05.
@@ -51,7 +47,7 @@ from the UniProt record and the cached publication.
 
 - speC encodes the ODC of the direct ornithine route; ODC and ADC activities are
   similar and either suffices for growth; the double mutant is a putrescine auxotroph.
-  [PMID:12634339 "A mutant defective in both speA and speC was a putrescine auxotroph."]
+  [source: PMID:12634339 "A mutant defective in both speA and speC was a putrescine auxotroph."]
 - The UniProt entry is unreviewed (PE 3); its name is submitter-imported and its
   pathway/similarity lines are ARBA, so only family signatures (InterPro IPR002433,
   PRINTS ORNDCRBXLASE, CDD PLPDE_III_ODC, PTHR11482:SF6) are cited.

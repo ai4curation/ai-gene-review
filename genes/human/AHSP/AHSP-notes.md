@@ -61,16 +61,16 @@ folding state, and AHSP's client is in neither state:
 - AHSP does **not keep α-globin unfolded**, so `GO:0140309` is excluded by its own
   comment. Its ferrous and ferric complexes are crystallographically ordered
   globins with all helices present
-  [PMID:15931225 "To attain this unusual conformation, segments of alphaHb undergo drastic structural rearrangements, including the repositioning of several alpha-helices"].
+  [source: PMID:15931225 "To attain this unusual conformation, segments of alphaHb undergo drastic structural rearrangements, including the repositioning of several alpha-helices"].
 - AHSP does not fold α-globin to the native state either. With apo-α-globin it
   produces a *partially* folded, conformationally mobile species and holds it there
   until heme arrives
-  [PMID:20860551 "Addition of AHSP leads to dissociation of soluble αo aggregates, formation of a stable αo:AHSP dimer, and a dramatic shift from unfolded to partially folded forms of αo."]
-  [PMID:20860551 "Thus, AHSP can stabilize αo in solution whilst still retaining a large degree of conformational flexibility in the αo subunit."].
+  [source: PMID:20860551 "Addition of AHSP leads to dissociation of soluble αo aggregates, formation of a stable αo:AHSP dimer, and a dramatic shift from unfolded to partially folded forms of αo."]
+  [source: PMID:20860551 "Thus, AHSP can stabilize αo in solution whilst still retaining a large degree of conformational flexibility in the αo subunit."].
 
 `GO:0044183` is nevertheless the honest partial fit and is GO's own designated
 successor to the obsoleted `GO:0051082`: the same paper states the activity
-outright [PMID:20860551 "AHSP forms a heterodimeric complex with αo that inhibits αo aggregation and promotes αo folding in the absence of haem"].
+outright [source: PMID:20860551 "AHSP forms a heterodimeric complex with αo that inhibits αo aggregation and promotes αo folding in the absence of haem"].
 So it goes in as a `NEW` row, with the partial-fit caveat stated in the reason,
 and the residual gap is recorded as a `KnowledgeGap` of kind `ONTOLOGY` with a
 proposed term rather than forced into `GO:0140309`.
@@ -92,7 +92,7 @@ reasons not to:
    cargo, but facilitates the change in localization"* (`GO:0140104`). AHSP does not
    move anywhere. And the hand-off is not an act of delivery but **competitive
    displacement** — β-globin outcompetes AHSP at the same interface
-   [PMID:15550245 "The AHSP-alphaHb interactions are extensive but suboptimal, explaining why beta-hemoglobin can competitively displace AHSP to form HbA"].
+   [source: PMID:15550245 "The AHSP-alphaHb interactions are extensive but suboptimal, explaining why beta-hemoglobin can competitively displace AHSP to form HbA"].
    Annotating `GO:0140597` would assert an activity whose mechanism is the reverse of
    what was measured: AHSP is displaced, it does not deliver.
 2. **It would drop the part that makes AHSP distinctive.** Every existing child of
@@ -156,9 +156,9 @@ issue #2222, and a number I have not derived does not belong in the notes.)
 
 AHSP's protection of α-globin is genuinely redox chemistry:
 
-- [PMID:15931225 "conversion to the ferric bis-histidine configuration strongly and specifically inhibits redox chemistry catalysis and haem loss from alphaHb"]
-- [PMID:23264625 "AHSP binding also dramatically reduces the redox potential of α-subunits, from +40 to -78 mV in 1 m glycine buffer, pH 6.0, at 8 °C, demonstrating independently that AHSP has a much higher affinity for Fe(III) versus Fe(II) α-subunits."]
-- [PMID:26995402 "In the presence of Alpha-hemoglobin stabilizing protein (AHSP), which stabilizes the α-subunit in a redox inactive hexacoordinate conformation (thus unable to undergo the redox ferric/ferryl transition), Cys93 oxidation was substantially reduced in both proteins."]
+- [source: PMID:15931225 "conversion to the ferric bis-histidine configuration strongly and specifically inhibits redox chemistry catalysis and haem loss from alphaHb"]
+- [source: PMID:23264625 "AHSP binding also dramatically reduces the redox potential of α-subunits, from +40 to -78 mV in 1 m glycine buffer, pH 6.0, at 8 °C, demonstrating independently that AHSP has a much higher affinity for Fe(III) versus Fe(II) α-subunits."]
+- [source: PMID:26995402 "In the presence of Alpha-hemoglobin stabilizing protein (AHSP), which stabilizes the α-subunit in a redox inactive hexacoordinate conformation (thus unable to undergo the redox ferric/ferryl transition), Cys93 oxidation was substantially reduced in both proteins."]
 
 Affinage's own GO grounding proposes `GO:0016209 antioxidant activity`. **Rejected.**
 The definition is "Inhibition of the reactions brought about by dioxygen (O2) or
@@ -177,7 +177,7 @@ there was nothing to propagate wrongly. Had there been, the generic parent would
 have been the correct choice here rather than a species-specific child, because
 the literature implicates several distinct species in sequence — O2 autoxidation,
 H2O2, ferryl heme and protein-based radicals
-[PMID:23264625 "EPR data suggest that protein-based radicals associated with the ferryl oxidation state exist within HbA α- and β-subunits."].
+[source: PMID:23264625 "EPR data suggest that protein-based radicals associated with the ferryl oxidation state exist within HbA α- and β-subunits."].
 The BP term proposed is therefore `GO:1903427 negative regulation of reactive
 oxygen species biosynthetic process` (generic in species, specific in direction),
 verified as a descendant of `GO:2000378` and not obsolete.
@@ -374,7 +374,7 @@ ZC3H12A's `NbExp=4` is two screens, but both are CCSB Y2H against the same human
 ORFeome, so the repeat is assay reproducibility, not orthogonal confirmation.
 
 **Expression-domain check.** AHSP is erythroid-restricted
-[PMID:12066189 "Stabilizing Protein (AHSP) is an abundant, erythroid-specific protein"];
+[source: PMID:12066189 "Stabilizing Protein (AHSP) is an abundant, erythroid-specific protein"];
 UniProt's TISSUE SPECIFICITY line says "Expressed in blood and bone marrow" and HPA calls
 it "Tissue enriched (bone)". CLVS1 is a neuron-restricted protein
 ("Required for normal morphology of late endosomes and/or lysosomes in neurons"),
@@ -441,7 +441,7 @@ The mouse knockout literature for AHSP is abundant and it is *not* usable as IMP
 the human protein. Both `NEW` rows are anchored to experiments on human material:
 
 - `GO:0044183` — **IDA**. Purified human proteins: AHSP is the 102-residue native
-  human sequence and [PMID:20860551 "Hb A, αh and βh were obtained from human blood."].
+  human sequence and [source: PMID:20860551 "Hb A, αh and βh were obtained from human blood."].
   Note this is also why the row is IDA rather than IMP: the assay is biochemical, on
   purified components, not a perturbation of a cell.
 - `GO:1903427` — **IDA**. Purified human AHSP and human α-subunits
@@ -518,7 +518,7 @@ Two consequences, and the second is the point:
    JBC 2009) is absent from UniProt's `RN` list, absent from GOA, and absent from the
    affinage report — yet it is a crystal structure *plus* the mutagenesis that
    establishes the Pro30 mechanism, and its abstract states the ROS claim in one
-   sentence: [PMID:19706593 "AHSP forms a specific complex with alphaHb and suppresses the heme-catalyzed evolution of reactive oxygen species by converting alphaHb to a conformation in which the heme is coordinated at both axial positions by histidine side chains (bis-histidyl coordination)."]
+   sentence: [source: PMID:19706593 "AHSP forms a specific complex with alphaHb and suppresses the heme-catalyzed evolution of reactive oxygen species by converting alphaHb to a conformation in which the heme is coordinated at both axial positions by histidine side chains (bis-histidyl coordination)."]
    It is now cited on the `GO:1903427` row and in `core_functions`.
 
 This is the campaign's "a number that refuses to add up is the bug report" lesson in a

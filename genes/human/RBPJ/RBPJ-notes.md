@@ -5,7 +5,7 @@
 - IBA nodes: DNA-binding TF activity, cis-regulatory DNA binding, nucleus PTN000071433; Notch signaling pathway and MAML1-RBP-Jkappa-ICN1 complex PTN002580211.
 
 ## Key findings
-- Repressor by default: binds CIR [PMID:9874765], SMRT/NCOR2 [PMID:10713164], SHARP/SPEN -> CtIP/CtBP [PMID:16287852], L3MBTL3-KDM1A [PMID:29030483 "In the absence of NOTCH ICD, RBPJ recruits L3MBTL3 and the histone demethylase KDM1A..."].
+- Repressor by default: binds CIR [PMID:9874765], SMRT/NCOR2 [PMID:10713164], SHARP/SPEN -> CtIP/CtBP [PMID:16287852], L3MBTL3-KDM1A [source: PMID:29030483 "In the absence of NOTCH ICD, RBPJ recruits L3MBTL3 and the histone demethylase KDM1A..."].
 - Activator with NICD and MAML: crystal structure of CSL-ANK-MAML1 on DNA [PMID:16530044]; cooperative dimers on paired sites [PMID:17284587].
 - RITA1 exports RBPJ from nucleus [PMID:21102556].
 - Pharmacological disruption of the complex (SAHM1 [PMID:19907488], CB-103 [PMID:32601208]).

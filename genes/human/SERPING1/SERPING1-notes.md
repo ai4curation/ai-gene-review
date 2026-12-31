@@ -8,14 +8,14 @@ second batch of gene reviews for the `complement_activation` module.
 ## What the gene is
 
 C1 inhibitor is the serpin that shuts down the initiator proteases of complement
-[file:human/SERPING1/SERPING1-uniprot.txt "Forms a proteolytically inactive stoichiometric complex with the C1r or C1s proteases"].
+[source: file:human/SERPING1/SERPING1-uniprot.txt "Forms a proteolytically inactive stoichiometric complex with the C1r or C1s proteases"].
 Binding does more than inhibit: it loosens C1 itself
-[PMID:760802 "binding of C1-inhibitor to subcomponents C1r and C1s caused release of these subcomponents from the C1-immune aggregates complex, indicating that C1-inhibitor binding decreased the inter-subcomponent binding forces in C1"].
+[source: PMID:760802 "binding of C1-inhibitor to subcomponents C1r and C1s caused release of these subcomponents from the C1-immune aggregates complex, indicating that C1-inhibitor binding decreased the inter-subcomponent binding forces in C1"].
 The same inhibitor stops the lectin pathway
-[PMID:10946292 "C1 inhibitor (C1 INH), an inhibitor for C1r and C1s, formed equimolar complexes with MASP-1 and MASP-2 and inhibited their proteolytic activities."]
-[PMID:11527969 "The enzymic activity of both MASP-1 and MASP-2 was specifically titrated by C1 inhibitor, and abolished at a 1:1 C1 inhibitor:protease ratio."],
+[source: PMID:10946292 "C1 inhibitor (C1 INH), an inhibitor for C1r and C1s, formed equimolar complexes with MASP-1 and MASP-2 and inhibited their proteolytic activities."]
+[source: PMID:11527969 "The enzymic activity of both MASP-1 and MASP-2 was specifically titrated by C1 inhibitor, and abolished at a 1:1 C1 inhibitor:protease ratio."],
 and it reaches beyond complement
-[file:human/SERPING1/SERPING1-uniprot.txt "May also regulate blood coagulation, fibrinolysis and the generation of kinins"].
+[source: file:human/SERPING1/SERPING1-uniprot.txt "May also regulate blood coagulation, fibrinolysis and the generation of kinins"].
 
 ## Decisions worth flagging
 

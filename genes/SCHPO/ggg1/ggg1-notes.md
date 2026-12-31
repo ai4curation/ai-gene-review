@@ -6,7 +6,7 @@ Naming trap: UniProt has no gene name for P87305 (ORF name only), so `just fetch
 
 ## Evidence
 - No S. pombe experimental data. Function by similarity to Gcg1 [UniProt:P87305]: "Gamma-glutamylcyclotransferase acting specifically on glutathione, but not on other gamma-glutamyl peptides."
-- Family: [PMID:23070364 "We show using in vivo studies and novel in vitro assays that the ChaC family of proteins function as γ-glutamyl cyclotransferases acting specifically to degrade glutathione but not other γ-glutamyl peptides."]
+- Family: [source: PMID:23070364 "We show using in vivo studies and novel in vitro assays that the ChaC family of proteins function as γ-glutamyl cyclotransferases acting specifically to degrade glutathione but not other γ-glutamyl peptides."]
 - Location cytoplasm + nucleus, ORFeome HDA [PMID:16823372].
 - PANTHER subfamily PTHR12192:SF2 is named "GLUTATHIONE-SPECIFIC GAMMA-GLUTAMYLCYCLOTRANSFERASE 2" (CHAC2-like) [UniProt:P87305].
 

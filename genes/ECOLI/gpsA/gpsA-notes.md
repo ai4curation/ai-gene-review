@@ -30,22 +30,20 @@ and Bacillus G1P dehydrogenases (EgsA/AraM) are read.
 ## The biology, as I read it
 
 GpsA reduces DHAP to sn-glycerol 3-phosphate, using NADPH or NADH
-[file:ECOLI/gpsA/gpsA-uniprot.txt "Catalyzes the reduction of the glycolytic intermediate",
-"Is able to use both NADPH and NADH with similar"]. It is the committed branch at which
+[source: file:ECOLI/gpsA/gpsA-uniprot.txt "Catalyzes the reduction of the glycolytic intermediate"] [source: file:ECOLI/gpsA/gpsA-uniprot.txt "Is able to use both NADPH and NADH with similar"]. It is the committed branch at which
 carbon leaves central carbon metabolism for membrane lipid synthesis, and the reaction sets
 the *sn*-3 stereocentre every bacterial glycerophospholipid backbone carries.
 
 **Direction is settled, several ways over.** UniProt gives the physiological direction of
 both cofactor reactions as right-to-left (DHAP reduction)
-[file:ECOLI/gpsA/gpsA-uniprot.txt "PhysiologicalDirection=right-to-left"]; Vmax is 78 for
+[source: file:ECOLI/gpsA/gpsA-uniprot.txt "PhysiologicalDirection=right-to-left"]; Vmax is 78 for
 NADPH-dependent DHAP reduction against 0.47 µmol/min/mg for NADP(+)-dependent G3P oxidation,
 ~165-fold [ibid. "Vmax=78 umol/min/mg enzyme for the NADPH-dependent dihydroxyacetone",
 "Vmax=0.47 umol/min/mg enzyme for the NADP(+)-dependent sn-glycerol"]; the enzyme is
 allosterically inhibited by G3P, its *product* in the reductive direction [ibid. "Is
 allosterically inhibited by G3P, the product of"]; and the genetics is decisive — the G3P
 auxotrophs were selected in a strain *already unable* to catabolise G3P aerobically
-[PMID:4591941 "from a strain which cannot aerobically catabolize G3P. The auxotrophy
-resulted"]. Losing gpsA causes a requirement for G3P, not a failure to use it. Catabolism of
+[source: PMID:4591941 "from a strain which cannot aerobically catabolize G3P. The auxotrophy resulted"]. Losing gpsA causes a requirement for G3P, not a failure to use it. Catabolism of
 G3P in *E. coli* runs through the flavin-linked GlpD (aerobic) and GlpABC (anaerobic)
 systems, which are different proteins in a different family.
 
@@ -73,7 +71,7 @@ module: it is scoped to `GO:0005515` **exactly** (`PROTEIN_BINDING = "GO:0005515
 `src/ai_gene_review/validation/protein_binding_policy.py`), and the exact-match carve-out in
 `action_consistency.yaml` likewise names only that id. Homodimerization is a specific,
 informative quaternary-structure claim, supported by direct characterisation of purified
-protein [file:ECOLI/gpsA/gpsA-uniprot.txt "SUBUNIT: Homodimer."], so it is kept, non-core.
+protein [source: file:ECOLI/gpsA/gpsA-uniprot.txt "SUBUNIT: Homodimer."], so it is kept, non-core.
 
 **`NEW`: `GO:0050661` NADP binding, IDA, PMID:28326.** GOA carries NAD binding but not NADP
 binding, while NADP(H) is the *better* characterised cofactor here (KM 3.4 µM NADPH; every

@@ -9,13 +9,13 @@ Neurospora CAO-1 and the *Sphingomonas* lignostilbene α,β-dioxygenases (LSDs);
 
 - **Reaction:** cleaves the central (interphenyl) Cα–Cβ double bond of stilbenes → two aromatic
   aldehydes. Structurally characterized with resveratrol (substrate) and vanillin (product).
-  [PMID:27911781 "Stilbene cleavage oxygenases (SCOs) cleave the central double"]
-- **Fold/cofactor:** [PMID:27911781 "an iron cofactor coordinated by four histidines"]; seven-bladed
+  [source: PMID:27911781 "Stilbene cleavage oxygenases (SCOs) cleave the central double"]
+- **Fold/cofactor:** [source: PMID:27911781 "an iron cofactor coordinated by four histidines"]; seven-bladed
   β-propeller. Dioxygen binds side-on to the iron.
 - **Mechanism (why the 4′-OH matters):** the reaction proceeds by a ferric-superoxide reacting with
-  substrate [PMID:27911781 "activated by deprotonation of a phenol group at position 4 of the substrate"].
+  substrate [source: PMID:27911781 "activated by deprotonation of a phenol group at position 4 of the substrate"].
   So the 4′-OH is **catalytically essential** (the deprotonation/activation site), not merely a binding
-  determinant. Correspondingly [PMID:27911781 "NOV1 cleaves a wide range of other stilbene-like compounds with a 4'-OH group"].
+  determinant. Correspondingly [source: PMID:27911781 "NOV1 cleaves a wide range of other stilbene-like compounds with a 4'-OH group"].
 - **Biotech:** NOV1 has been engineered to convert lignin-derived **isoeugenol to vanillin**
   (PMID:35687874) — a lignin-valorization application.
 

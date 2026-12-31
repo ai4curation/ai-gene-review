@@ -6,12 +6,11 @@ The exact Q88JJ9 record is an unreviewed submitter-name assignment to
 4-hydroxybutyrate dehydrogenase/EC 1.1.1.61. Independent biochemical work on a
 Group III Fe-dependent gamma-hydroxybutyrate dehydrogenase establishes
 NAD-dependent alcohol-to-aldehyde chemistry, but it is not an assay of Q88JJ9.
-[PMID:31981617 "forward direction (alcohol -> aldehyde) reaction of a Group III ADH"]
+[source: PMID:31981617 "forward direction (alcohol -> aldehyde) reaction of a Group III ADH"]
 
 KT2440 can route 4-hydroxybutyrate toward succinate, alongside alternative
 CoA-activation and beta-oxidation routes. The published KT2440 study does not
-identify Q88JJ9 as the operative enzyme. [PMID:32256468 "The resulting
-4-hydroxybutyrate can be metabolized through three possible pathways"]
+identify Q88JJ9 as the operative enzyme. [source: PMID:32256468 "The resulting 4-hydroxybutyrate can be metabolized through three possible pathways"]
 
 The specific Q88JJ9 assignment remains a family/EC prediction pending direct assay.
 
@@ -38,7 +37,7 @@ signatures (`Pfam; PF00465; Fe-ADH`, `InterPro; IPR018211; ADH_Fe_CS`) establish
 a broad group III iron alcohol dehydrogenase, a family whose members differ
 widely in substrate; and the one KT2440 study that looked for this chemistry
 tested other loci and reports unsuccessful direct 4HB dehydrogenase assays on
-extracts [PMID:32256468 "Attempts to obtain direct biochemical evidence for the oxidation hypothesis with"].
+extracts [source: PMID:32256468 "Attempts to obtain direct biochemical evidence for the oxidation hypothesis with"].
 Within PTHR11496:SF102 the reaction is established only for the assayed
 Cupriavidus GHBDH (Q59104), not for the subfamily.
 

@@ -30,15 +30,15 @@ GOA rows (IEA/IBA only). UniProt also has seven other eef1da entries, including 
   composition-matched shuffle (36.7% observed vs max 38.2% shuffled). eef1db is modestly above
   background; gar clearly above.
 - Background on human EEF1D:
-  [PMID:36576126 "the eEF1B complex acts as a guanine exchange factor (GEF) of GTP for GDP indirectly catalyzing the release of eEF1A from the ribosome."]
-  [PMID:36576126 "EEF1D is alternatively spliced giving rise to one long and three short isoforms."]
-  [PMID:21597468 "The long isoform of eEF1Bδ (eEF1BδL) is localized in the nucleus and induces heat-shock element (HSE)-containing genes in cooperation with heat-shock transcription factor 1 (HSF1)."]
-  [PMID:25686034 "The orthologs of eEF1BδL are not found in reptiles or lower species."]
+  [source: PMID:36576126 "the eEF1B complex acts as a guanine exchange factor (GEF) of GTP for GDP indirectly catalyzing the release of eEF1A from the ribosome."]
+  [source: PMID:36576126 "EEF1D is alternatively spliced giving rise to one long and three short isoforms."]
+  [source: PMID:21597468 "The long isoform of eEF1Bδ (eEF1BδL) is localized in the nucleus and induces heat-shock element (HSE)-containing genes in cooperation with heat-shock transcription factor 1 (HSF1)."]
+  [source: PMID:25686034 "The orthologs of eEF1BδL are not found in reptiles or lower species."]
   The last statement conflicts with the RefSeq/Ensembl long models in gar and zebrafish. Those
   models are computational; whether a long protein is made in fish is untested.
-  [PMID:10375624 "EF-1beta and EF-1delta are homologous in their C-terminal domain."]
+  [source: PMID:10375624 "EF-1beta and EF-1delta are homologous in their C-terminal domain."]
 - Comparator: Xenopus laevis (allotetraploid) keeps two EF-1 delta proteins in the same complex
-  [PMID:8647113 "Both EF-1 delta proteins are simultaneously present in oocytes extracts, at a molecular ratio around 1:10 for p34 versus p36 proteins."]
+  [source: PMID:8647113 "Both EF-1 delta proteins are simultaneously present in oocytes extracts, at a molecular ratio around 1:10 for p34 versus p36 proteins."]
 
 ### Expression
 - Bgee: 29 anatomical entities, all shared with eef1db; both near the top of the score range

@@ -26,41 +26,31 @@ A type I single-pass transmembrane protein with five extracellular Ig-like domai
 intracellular kinase-homology domain, the fly ortholog of vertebrate PTK7. It was first described as
 "Dtrk" and reported to mediate Ca2+-independent homophilic adhesion of S2 cells.
 
-- [PMID:1371458 "gp160Dtrk has structural homology with neural cell adhesion molecules of the
-  immunoglobulin superfamily and promotes cell adhesion in a homophilic, Ca2+ independent
-  manner."]
+- [source: PMID:1371458 "gp160Dtrk has structural homology with neural cell adhesion molecules of the immunoglobulin superfamily and promotes cell adhesion in a homophilic, Ca2+ independent manner."]
 - Note the UniProt FUNCTION line says "calcium-dependent", the opposite of the abstract. This is a
   small inconsistency in the UniProt free text; not used as support.
 
 ### Wnt co-receptor
 
-- [PMID:21772251 "In Drosophila, Otk interacts with Wnt4 and opposes canonical Wnt signalling in
-  embryonic patterning."]
-- [PMID:25010066 "Otk and Otk2 bind to each other and form complexes with Frizzled, Frizzled2 and
-  Wnt2, pointing to a function as Wnt co-receptors."]
-- [PMID:25010066 "Flies lacking both otk and otk2 are viable but male sterile due to defective
-  morphogenesis of the ejaculatory duct."]
-- [PMID:38474329 "by comparing transcriptional profiles, we show that the effect of perturbing
-  Wnt-4 and Otk is highly similar providing evidence that Otk is a co-receptor for Wnt-4 in
-  Drosophila embryos."]
+- [source: PMID:21772251 "In Drosophila, Otk interacts with Wnt4 and opposes canonical Wnt signalling in embryonic patterning."]
+- [source: PMID:25010066 "Otk and Otk2 bind to each other and form complexes with Frizzled, Frizzled2 and Wnt2, pointing to a function as Wnt co-receptors."]
+- [source: PMID:25010066 "Flies lacking both otk and otk2 are viable but male sterile due to defective morphogenesis of the ejaculatory duct."]
+- [source: PMID:38474329 "by comparing transcriptional profiles, we show that the effect of perturbing Wnt-4 and Otk is highly similar providing evidence that Otk is a co-receptor for Wnt-4 in Drosophila embryos."]
 - Female genitalia: only overexpression of Otk caused oviduct malformation; the double mutant is
   female fertile, so the female genitalia morphogenesis row rests on a gain-of-function artefact.
 
 ### Axon guidance and semaphorin
 
-- [PMID:11604138 "In vivo, mutations in the otk gene lead to phenotypes resembling those of
-  loss-of-function mutations of either Sema1a or PlexA."]
-- [PMID:15456725 "Otk is specifically required for lamina-specific targeting of R1-R6 axons."]
+- [source: PMID:11604138 "In vivo, mutations in the otk gene lead to phenotypes resembling those of loss-of-function mutations of either Sema1a or PlexA."]
+- [source: PMID:15456725 "Otk is specifically required for lamina-specific targeting of R1-R6 axons."]
   These are fly photoreceptors (R cells), not vertebrate retinal ganglion cells, so the UniProt
   row for GO:0031290 retinal ganglion cell axon guidance should be GO:0072499 photoreceptor cell
   axon guidance (FlyBase already uses that term from PMID:25652545).
-- [PMID:32187531 "We failed to detect direct binding between Drosophila Plexin A (PlexA) and OTK,
-  which was suggested previously."] and ["Taken together, our results suggest that instead of
+- [source: PMID:32187531 "We failed to detect direct binding between Drosophila Plexin A (PlexA) and OTK, which was suggested previously."] and ["Taken together, our results suggest that instead of
   interacting with PlexA, the OTK ectodomain directly and specifically interacts with Sema1a."]
   This undercuts the GO:0030215 semaphorin receptor binding row (TAS from a 2002 review). GO has no
   "semaphorin binding" molecular function term.
-- [PMID:32187531 "we found that OTK binds heparin and heparan sulfate with apparent KD values in
-  the micromolar range, while no binding was observed for chondroitin sulfate."] Added as a NEW
+- [source: PMID:32187531 "we found that OTK binds heparin and heparan sulfate with apparent KD values in the micromolar range, while no binding was observed for chondroitin sulfate."] Added as a NEW
   heparan sulfate binding row.
 
 ## The kinase question (GO:0004714 and the IEA kinase rows)
@@ -70,14 +60,9 @@ FlyBase made GO:0004714 transmembrane receptor protein tyrosine kinase activity 
 activity". The vertebrate ortholog PTK7 is a structurally characterised pseudokinase that does
 not bind ATP:
 
-- [PMID:32619402 "The Wnt-binding RTK pseudokinases all have an altered DFG motif (‘ALG’ in PTK7,
-  ‘DLG’ in the RORs and ‘DNA’ in RYK; Fig. 1D)."]
-- [PMID:32619402 "ATP binding to PTK7 and ROR2 is prevented by projection of a tyrosine side-chain
-  from the β5/αD hinge region (Y877 and Y555 respectively) into the adenine ring binding site (Fig.
-  1D)."]
-- [PMID:21772251 "The kinase homology domain of PTK7 is evolutionarily conserved, but it lacks
-  important amino-acid motifs required for catalytic activity, and kinase function has not been
-  demonstrated"]
+- [source: PMID:32619402 "The Wnt-binding RTK pseudokinases all have an altered DFG motif (‘ALG’ in PTK7, ‘DLG’ in the RORs and ‘DNA’ in RYK; Fig. 1D)."]
+- [source: PMID:32619402 "ATP binding to PTK7 and ROR2 is prevented by projection of a tyrosine side-chain from the β5/αD hinge region (Y877 and Y555 respectively) into the adenine ring binding site (Fig. 1D)."]
+- [source: PMID:21772251 "The kinase homology domain of PTK7 is evolutionarily conserved, but it lacks important amino-acid motifs required for catalytic activity, and kinase function has not been demonstrated"]
 - UniProt CAUTION: "as mammalian orthologs of this protein seem to lack kinase activity this
   protein may associate with, and be phosphorylated by, an unknown active tyrosine kinase."
 
@@ -112,4 +97,4 @@ ATP binding rows, which come from the kinase-domain signature and cannot see the
   cannot be ruled out at the present time". The over-annotated call stands.
 - Dendrite self-avoidance: the seeds are not only Dscam paralogs. One is turtle, which shares otk's branch. An otk null
   allele gave no genetic interaction in larval sensory neurons
-  [PMID:26853303 "we did not find genetic interaction between sema-2b and a null allele of a transmembrane protein Off-track (Otk)"].
+  [source: PMID:26853303 "we did not find genetic interaction between sema-2b and a null allele of a transmembrane protein Off-track (Otk)"].

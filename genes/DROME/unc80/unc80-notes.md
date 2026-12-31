@@ -4,10 +4,10 @@ UniProt Q9VB11 (Protein unc-80 homolog); unc-80 family (PTHR31781). No transmemb
 
 ## Literature journal
 
-- Complex with NA and UNC79 [PMID:24223770 "Immunoprecipitation experiments also confirm that UNC79 and UNC80 form a complex with NA in the Drosophila brain."]
-- Mutant phenotype [PMID:24223770 "These mutants display severe defects in circadian locomotor rhythmicity that are indistinguishable from na mutant phenotypes."]
-- Acts in pacemaker neurons [PMID:24223770 "Tissue-specific RNA interference and rescue analyses indicate that UNC79 and UNC80 likely function within pacemaker neurons, with similar anatomical requirements to NA."]
-- Mutual stabilization and extra functions [PMID:24223770 "These data indicate functional requirements for UNC79 and UNC80 beyond promoting channel subunit expression."]
+- Complex with NA and UNC79 [source: PMID:24223770 "Immunoprecipitation experiments also confirm that UNC79 and UNC80 form a complex with NA in the Drosophila brain."]
+- Mutant phenotype [source: PMID:24223770 "These mutants display severe defects in circadian locomotor rhythmicity that are indistinguishable from na mutant phenotypes."]
+- Acts in pacemaker neurons [source: PMID:24223770 "Tissue-specific RNA interference and rescue analyses indicate that UNC79 and UNC80 likely function within pacemaker neurons, with similar anatomical requirements to NA."]
+- Mutual stabilization and extra functions [source: PMID:24223770 "These data indicate functional requirements for UNC79 and UNC80 beyond promoting channel subunit expression."]
 
 ## Curation decisions
 
@@ -21,4 +21,4 @@ UniProt Q9VB11 (Protein unc-80 homolog); unc-80 family (PTHR31781). No transmemb
 ## PR #4480 revisions
 
 - IBA/ISS enables cation channel activity rows changed to MARK_AS_OVER_ANNOTATED (wrong qualifier for a non-pore subunit); added a NEW row contributes_to GO:0005272 sodium channel activity (IC, PMID:24223770), matching the core function.
-- Human channelosome structure [PMID:34929720 "NALCN requires FAM155A, UNC79 and UNC80 to function"].
+- Human channelosome structure [source: PMID:34929720 "NALCN requires FAM155A, UNC79 and UNC80 to function"].

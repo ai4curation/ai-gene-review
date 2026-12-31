@@ -6,8 +6,7 @@ Q88EL0 carries the opine/lysopine dehydrogenase family assignments
 `IPR051729`, `IPR003421`, and `PTHR38015:SF1`, including an Octopine_DH Pfam
 domain. It lacks the PanE/ApbA family assignment that supports the canonical
 ketopantoate reductase in this organism.
-[file:PSEPK/PP_4452/PP_4452-uniprot.txt "DR   PANTHER; PTHR38015:SF1; OPINE
-DEHYDROGENASE DOMAIN-CONTAINING PROTEIN; 1."]
+[source: file:PSEPK/PP_4452/PP_4452-uniprot.txt "PANTHER; PTHR38015:SF1; OPINE DEHYDROGENASE DOMAIN-CONTAINING PROTEIN; 1."]
 
 The PANTHER family is grounded by reviewed opine, octopine, vitopine, and
 tauropine dehydrogenases, whereas the current EC 1.1.1.169 and pantothenate

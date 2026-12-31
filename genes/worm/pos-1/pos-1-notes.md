@@ -24,30 +24,18 @@
 
 ## RNA binding and specificity
 
-- [PMID:18952820 "Here, we delineate the consensus POS-1 recognition element (PRE)
-  required for specific recognition of its target mRNAs."] [PMID:18952820 "The PRE is
-  distinct from sequences recognized by related proteins from both mammals and nematodes"]
+- [source: PMID:18952820 "Here, we delineate the consensus POS-1 recognition element (PRE) required for specific recognition of its target mRNAs."] [source: PMID:18952820 "The PRE is distinct from sequences recognized by related proteins from both mammals and nematodes"]
   UniProt gives the PRE as 5'-UA(U2-3)RGD(N1-3)G-3'.
-- [PMID:39321355 "POS-1 recognizes a broader set of RNA sequences compared to the human
-  homologue tristetraprolin"]; the two fingers have different specificities.
+- [source: PMID:39321355 "POS-1 recognizes a broader set of RNA sequences compared to the human homologue tristetraprolin"]; the two fingers have different specificities.
 - Targets (3' UTR binding shown in vitro unless noted):
-  - glp-1, repressed in posterior blastomeres [PMID:12702662 "We show that a CCCH
-    zinc-finger protein, POS-1, represses glp-1 mRNA translation by binding to the spatial
-    control region."]; POS-1 binding excludes GLD-1 (PMID:23034181).
-  - zif-1, repressed in germline blastomeres [PMID:22265679 "POS-1, MEX-3, and SPN-4
-    function as repressors of ZIF-1 expression, whereas MEX-5 and MEX-6 antagonize this
-    repression. All five proteins bind directly to the zif-1 3' UTR in vitro."]
+  - glp-1, repressed in posterior blastomeres [source: PMID:12702662 "We show that a CCCH zinc-finger protein, POS-1, represses glp-1 mRNA translation by binding to the spatial control region."]; POS-1 binding excludes GLD-1 (PMID:23034181).
+  - zif-1, repressed in germline blastomeres [source: PMID:22265679 "POS-1, MEX-3, and SPN-4 function as repressors of ZIF-1 expression, whereas MEX-5 and MEX-6 antagonize this repression. All five proteins bind directly to the zif-1 3' UTR in vitro."]
   - neg-1, repressed in posterior cells by opposing GLD-2/GLD-3 cytoplasmic
-    polyadenylation [PMID:26096734 "In posterior cells, POS-1 binds the neg-1 3' UTR to
-    oppose GLD-2 and GLD-3 activities that promote NEG-1 expression and cytoplasmic
-    lengthening of the neg-1 mRNA poly(A) tail."]; PAT-seq: 436 mRNAs with
+    polyadenylation [source: PMID:26096734 "In posterior cells, POS-1 binds the neg-1 3' UTR to oppose GLD-2 and GLD-3 activities that promote NEG-1 expression and cytoplasmic lengthening of the neg-1 mRNA poly(A) tail."]; PAT-seq: 436 mRNAs with
     "GLD-2/GLD-3-activated, POS-1-repressed" poly(A) tails.
-  - nos-2, activated in P4 [PMID:16499902 "Finally, the germ plasm component POS-1
-    activates nos-2 translation in the PGCs."] [PMID:18417623 "POS-1 competes with SPN-4
-    for binding to nos-2 RNA in vitro."] Activation is derepression: POS-1 is dispensable
+  - nos-2, activated in P4 [source: PMID:16499902 "Finally, the germ plasm component POS-1 activates nos-2 translation in the PGCs."] [source: PMID:18417623 "POS-1 competes with SPN-4 for binding to nos-2 RNA in vitro."] Activation is derepression: POS-1 is dispensable
     when MEX-3 or SPN-4 is absent.
-  - apx-1, activated in P2 [PMID:9834181 "The earliest defect detected in pos-1 mutants is
-    the failure to express APX-1 protein from maternally provided apx-1 mRNA"].
+  - apx-1, activated in P2 [source: PMID:9834181 "The earliest defect detected in pos-1 mutants is the failure to express APX-1 protein from maternally provided apx-1 mRNA"].
   - mom-2, activated in P2/P3 with PIE-1 and MEX-1 (PMID:24131629; PMC full text, read
     online).
   - mex-6 3' UTR: yeast three-hybrid interaction (PMID:17028349; PMC full text: "We
@@ -56,15 +44,12 @@
 
 ## Condensates
 
-- P granules (Tabara 1999; UniProt). Germline P-bodies [PMID:36196602 "germline P-bodies
-  can be visualized in P4 as discrete SL1+ poly-A− cytoplasmic puncta that are also positive
-  for MEG-1, POS-1 and the canonical P-body markers CGH-1 (DDX6) and EDC-3."] MEG-1/2 are
+- P granules (Tabara 1999; UniProt). Germline P-bodies [source: PMID:36196602 "germline P-bodies can be visualized in P4 as discrete SL1+ poly-A− cytoplasmic puncta that are also positive for MEG-1, POS-1 and the canonical P-body markers CGH-1 (DDX6) and EDC-3."] MEG-1/2 are
   needed for regulation of POS-1 targets.
 
 ## Phenotypes (necessity, not participation)
 
-- [PMID:9834181 "We show that maternal-effect lethal mutations in the gene pos-1 cause germ
-  cell precursors to inappropriately adopt somatic cell fates."] Tabara full text (online):
+- [source: PMID:9834181 "We show that maternal-effect lethal mutations in the gene pos-1 cause germ cell precursors to inappropriately adopt somatic cell fates."] Tabara full text (online):
   terminal embryos lack intestine and germ cell progenitors and have excess pharynx; P4
   makes muscle (D-like); ABp adopts ABa-like fates (no APX-1 signal); in laser-isolated
   pos-1 embryos MS and E make hypodermis.

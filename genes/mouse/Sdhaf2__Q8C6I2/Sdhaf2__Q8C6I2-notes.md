@@ -37,15 +37,12 @@ that paper directly in the cache.
    tissues (HDA, mitochondrion).
 2. PMID:38569044 (Zhou et al. 2024, Sci Adv): in Drp1-deficient mouse muscle and C2C12 cells,
    mitochondrial Sdhaf2 is reduced while total Sdhaf2 is not, and complex II assembly is
-   selectively reduced (BN-PAGE). [PMID:38569044 "Muscle Drp1-KD reduced complex II assembly and
-   activity as a consequence of diminished mitochondrial translocation of succinate
-   dehydrogenase assembly factor 2 (Sdhaf2)."] Sdhaf2 overexpression rescues succinate-dependent
+   selectively reduced (BN-PAGE). [source: PMID:38569044 "Muscle Drp1-KD reduced complex II assembly and activity as a consequence of diminished mitochondrial translocation of succinate dehydrogenase assembly factor 2 (Sdhaf2)."] Sdhaf2 overexpression rescues succinate-dependent
    RCR, fatty-acid oxidation and insulin action in myocytes. Sdhaf2 is present in the cytosolic
    fraction of myotubes. The Drp1-Sdhaf2 interaction was shown by proximity ligation in mouse
    C2C12 cells and with recombinant human proteins in vitro. The in vivo perturbation was Drp1,
    not Sdhaf2.
-3. PMID:23983127 (Liu et al. 2013, JBC): [PMID:23983127 "In SDH5 knock-out mice, lung
-   epithelial cells exhibited elevated mesenchymal markers, which is characteristic of EMT."]
+3. PMID:23983127 (Liu et al. 2013, JBC): [source: PMID:23983127 "In SDH5 knock-out mice, lung epithelial cells exhibited elevated mesenchymal markers, which is characteristic of EMT."]
    The GSK-3beta/beta-catenin mechanism comes mostly from human lung cancer cells. The cache
    lacks the results and figure legends.
 

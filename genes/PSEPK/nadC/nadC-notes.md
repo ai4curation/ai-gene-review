@@ -21,5 +21,4 @@
   narrowly: NadC is not part of
   the `nic*` nicotinate degradation pathway, but the seeded GO:0034213 term can
   still describe consumption of quinolinate and is therefore retained only as
-  non-core [file:PSEPK/nadC/nadC-deep-research-openscientist.md,
-  "All biochemical, kinetic, structural, and genetic evidence is from orthologs; annotation transfer is well justified by conservation but not experimentally confirmed for PP_0787."].
+  non-core [source: file:PSEPK/nadC/nadC-deep-research-openscientist.md "All biochemical, kinetic, structural, and genetic evidence is from orthologs; annotation transfer is well justified by conservation but not experimentally confirmed for PP_0787."].

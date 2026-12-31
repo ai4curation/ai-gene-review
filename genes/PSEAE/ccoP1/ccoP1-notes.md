@@ -26,11 +26,7 @@ was read (abstract only).
 ### Literature
 
 - Comolli and Donohue 2004 (PMID:14763990; abstract only):
-  [PMID:14763990 "The opportunistic pathogen Pseudomonas aeruginosa is unusual
-  in possessing two operons that each potentially encode a cbb3 oxidase (cbb3-1
-  or cbb3-2)."] [PMID:14763990 "In highly aerated cultures, cbb3-1 abundance
-  and expression were greater than that of cbb3-2, and only loss of cbb3-1
-  influenced growth."] The abstract speaks of the loss of each isoform, which
+  [source: PMID:14763990 "The opportunistic pathogen Pseudomonas aeruginosa is unusual in possessing two operons that each potentially encode a cbb3 oxidase (cbb3-1 or cbb3-2)."] [source: PMID:14763990 "In highly aerated cultures, cbb3-1 abundance and expression were greater than that of cbb3-2, and only loss of cbb3-1 influenced growth."] The abstract speaks of the loss of each isoform, which
   reads as operon-level mutants; it does not name a ccoP mutant.
 - Same-day sibling PseudoCAP rows (cached `.cache/paint/pseudocap.tsv`): the
   same GO:0004129 IMP to PMID:14763990 (20190311) is on all eight cbb3

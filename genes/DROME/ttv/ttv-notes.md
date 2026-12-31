@@ -11,7 +11,7 @@ The Falcon synthesis integrates fly EXT genetics, morphogen distribution and hum
 ProtNLM2 files and prediction-evidence folders were not opened. The earlier sections above are left unchanged.
 
 ### Identity
-- The benchmark accession D5SHU8 is **ttv-PC** (FlyBase FBpp0305368, transcript ttv-RC, 299 aa). It is an **N-terminally truncated alternative product** of the ttv gene, not the canonical protein. The canonical, reviewed product is **Q9V730 (EXT1_DROME)**: 760 aa, encoded by ttv-PA and ttv-PB. A 772-aa PD product also exists. [file:DROME/ttv/ttv-flybase.txt "ttv-PC FBpp0305368 34.4 299 9.71 D5SHU8 NP_001260972 AGB93504"]
+- The benchmark accession D5SHU8 is **ttv-PC** (FlyBase FBpp0305368, transcript ttv-RC, 299 aa). It is an **N-terminally truncated alternative product** of the ttv gene, not the canonical protein. The canonical, reviewed product is **Q9V730 (EXT1_DROME)**: 760 aa, encoded by ttv-PA and ttv-PB. A 772-aa PD product also exists. [source: file:DROME/ttv/ttv-flybase.txt "ttv-PC FBpp0305368 34.4 299 9.71 D5SHU8 NP_001260972 AGB93504"]
 - D5SHU8 is 100% identical to Q9V730 residues 462-760. Compared with the canonical product it is missing the cytoplasmic tail and the type II signal-anchor helix (TRANSMEM 7-25), the whole N-terminal GT47/GT-B (GlcA-transferase) domain, and the UDP-GlcNAc binding residue at 437. It keeps the C-terminal GT64/GT-A domain, including the DxD motif (D581/D583 in Ttv numbering, D120/D122 in D5SHU8), Asp670 and R713. [file:DROME/ttv/ttv-bioinformatics/rereview/RESULTS-rereview.md]
 - PE 2: supported only at the transcript level (a cDNA, MIP20656p).
 

@@ -61,11 +61,11 @@ annotation from it at all**. It is mouse-specific, full text is cached, and it
 contains exactly the data GO wants:
 
 - Coactivation, assayed on the mouse protein in a mouse cell line:
-  [PMID:24389307 "DCoH2 was distributed in both the nucleus and cytoplasm in this hepatic cell line, with a strong nuclear staining that closely resembled the pattern of SIRT1 (Figure 4D)."]
+  [source: PMID:24389307 "DCoH2 was distributed in both the nucleus and cytoplasm in this hepatic cell line, with a strong nuclear staining that closely resembled the pattern of SIRT1 (Figure 4D)."]
   and
-  [PMID:24389307 "KQ mutant protein displayed a significantly reduced ability to activate a luciferase reporter driven by the mouse FXR promoter in Hepa1-6 cells."]
-- Mechanism: [PMID:24389307 "which increases dimerization of HNF-1α"] and
-  [PMID:24389307 "SIRT1 was found to deacetylate Dcoh2, promoting its interaction with HNF-1α and inducing DNA binding by HNF-1α."]
+  [source: PMID:24389307 "KQ mutant protein displayed a significantly reduced ability to activate a luciferase reporter driven by the mouse FXR promoter in Hepa1-6 cells."]
+- Mechanism: [source: PMID:24389307 "which increases dimerization of HNF-1α"] and
+  [source: PMID:24389307 "SIRT1 was found to deacetylate Dcoh2, promoting its interaction with HNF-1α and inducing DNA binding by HNF-1α."]
 
 Two consequences for this review:
 
@@ -148,7 +148,7 @@ And the organellar evidence is thicker than one HDA row:
 
 - Human PCBD2 is in **MitoCoP**: QuickGO has `Q9H0N5 located_in GO:0005739` with
   **HTP** from PMID:34800366, a study built to exclude contaminants
-  [PMID:34800366 "We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP)."]
+  [source: PMID:34800366 "We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP)."]
 - Mouse Pcbd2's K120/K124/K131 acetylation comes from PMID:23576753, a SIRT3
   study of the **liver mitochondrial** acetylome (`ECO:0007744` on the UniProt
   MOD_RES lines), with succinylation at the same lysines from PMID:23806337

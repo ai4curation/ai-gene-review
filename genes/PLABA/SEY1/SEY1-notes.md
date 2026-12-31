@@ -18,12 +18,9 @@ PMID:27484902.
 
 Sun et al. 2016 identify `PBANKA_1026600` as PbSEY1 by homology to yeast Sey1p
 and human atlastins. They note that the GTPase motifs are conserved and that
-PbSEY1 has a longer predicted stalk than yeast Sey1p [PMID:27484902
-"Most residues in these signature motifs are identical between ScSey1p and
-PbSEY1"]. Their direct functional assay is a heterologous rescue: codon
+PbSEY1 has a longer predicted stalk than yeast Sey1p [source: PMID:27484902 "Most residues in these signature motifs are identical between ScSey1p and PbSEY1"]. Their direct functional assay is a heterologous rescue: codon
 optimized PbSEY1 rescued the abnormal long, unbranched ER tubules of
-ATL2/ATL3-null COS-7 cells [PMID:27484902 "a majority of the mutant cells
-exhibited normal tubular ER network"]. The same paper directly tests PbYOP1
+ATL2/ATL3-null COS-7 cells [source: PMID:27484902 "a majority of the mutant cells exhibited normal tubular ER network"]. The same paper directly tests PbYOP1
 membrane bending and yeast rescue, but it does not directly assay PbSEY1 GTP
 hydrolysis, GTP binding, liposome fusion, or Plasmodium parasite ER
 morphology.

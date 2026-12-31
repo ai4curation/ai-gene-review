@@ -7,7 +7,7 @@
 
 ## Decisions worth flagging
 - GO:0050774 negative regulation of dendrite morphogenesis (IMP, PMID:22764246): abstract says
-  TRPC6/NT-4 Ca2+ influx *promoted* dendritic growth [PMID:22764246 "In contrast, the Ca(2+) influx through TRPC6 induced by NT-4 promoted the dendritic growth"].
+  TRPC6/NT-4 Ca2+ influx *promoted* dendritic growth [source: PMID:22764246 "In contrast, the Ca(2+) influx through TRPC6 induced by NT-4 promoted the dendritic growth"].
   Looks inverted (or TRPC5 result attached to Trpc6). Full text not available -> UNDECIDED +
   source_defect CHECK (suggest GO:0050775).
 - GO:0045666 / GO:0030182 (PMID:20479868): paper internally inconsistent (abstract: TRPC6 siRNA no

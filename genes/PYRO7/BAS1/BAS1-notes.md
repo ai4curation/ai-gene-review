@@ -9,31 +9,31 @@ PMID:29931642.
 
 ### Identity
 - 115 aa secreted protein, no Cys, no paralogs or orthologs
-  [PMID:19357089 "encodes a secreted protein with 115 amino acids, but no Cys residues"];
-  [PMID:19357089 "no orthologs occur in other organisms"]. No InterPro domain/family in UniProt.
+  [source: PMID:19357089 "encodes a secreted protein with 115 amino acids, but no Cys residues"];
+  [source: PMID:19357089 "no orthologs occur in other organisms"]. No InterPro domain/family in UniProt.
 - Not related to yeast BAS1 (Myb transcription factor; its M. oryzae homolog is MoMyb1, PMID:25885817 -
   name collision only, not used).
 
 ### Expression and localization
-- Strongly induced in invasive hyphae [PMID:19357089 "BAS1 was 100-fold upregulated in IH"].
-- Secreted into BICs; colocalizes with AVR-Pita1 [PMID:19357089 "Therefore, BAS1 encodes a small unique protein that is secreted into BICs."].
+- Strongly induced in invasive hyphae [source: PMID:19357089 "BAS1 was 100-fold upregulated in IH"].
+- Secreted into BICs; colocalizes with AVR-Pita1 [source: PMID:19357089 "Therefore, BAS1 encodes a small unique protein that is secreted into BICs."].
 - BIC lies outside fungal plasma membrane and is plant-derived
-  [PMID:23774898 "confirming that the BIC lies outside the fungal plasma membrane"].
+  [source: PMID:23774898 "confirming that the BIC lies outside the fungal plasma membrane"].
 - NB: in Mosquera 2009, host-cytoplasm entry of BAS1 is hypothesised, not shown
-  [PMID:19357089 "BAS1 and BAS2 might represent structural BIC components, or they might represent candidate effectors that are translocated across the EIHM into the rice cell"].
+  [source: PMID:19357089 "BAS1 and BAS2 might represent structural BIC components, or they might represent candidate effectors that are translocated across the EIHM into the rice cell"].
   The abstract does say BAS proteins were "secreted into rice cells", which is likely what the curator used.
 - Translocation into rice cytoplasm and movement into neighbouring cells shown by Khang 2010
-  [PMID:20435900 "were translocated into the rice cytoplasm"]; [PMID:20435900 "and BAS1 proteins that reached the rice cytoplasm moved into uninvaded"].
+  [source: PMID:20435900 "were translocated into the rice cytoplasm"]; [source: PMID:20435900 "and BAS1 proteins that reached the rice cytoplasm moved into uninvaded"].
 - Secretion is BFA-insensitive and requires exocyst Exo70/Sec5 and t-SNARE Sso1 (BAS1 is the cargo)
-  [PMID:23774898 "Similar impaired secretion was observed for independent transformants expressing a different cytoplasmic effector, Bas1:mRFP"].
+  [source: PMID:23774898 "Similar impaired secretion was observed for independent transformants expressing a different cytoplasmic effector, Bas1:mRFP"].
 - Uptake into host blocked by clathrin inhibitors ES9/ES9-17 (host CME does the work, BAS1 is cargo)
-  [PMID:38722963 "fluorescently labeled effectors Bas1 and Pwl2 in rice cells, leading to swollen"].
+  [source: PMID:38722963 "fluorescently labeled effectors Bas1 and Pwl2 in rice cells, leading to swollen"].
 
 ### Function / phenotype
 - Knockouts: no major pathogenicity phenotype; slight lesion decreases in 3/6 whole-plant assays
-  [PMID:19357089 "There was not a major pathogenicity phenotype"].
+  [source: PMID:19357089 "There was not a major pathogenicity phenotype"].
 - Yang et al. (Saudi J Biol Sci 2017; ESPR 2019): purified recombinant BAS1 sprayed on leaves triggers
-  callose/ROS; overexpression strain more virulent [PMID:29551940 "showed in vitro the purified expression product caused rapid callose deposition"].
+  callose/ROS; overexpression strain more virulent [source: PMID:29551940 "showed in vitro the purified expression product caused rapid callose deposition"].
   Overexpression and exogenous recombinant protein; no knockout/complementation; modest journals. Not used
   to support any GO term. UniProt FUNCTION line derives from these.
 - Molecular activity and host target unknown (deep research concurs).

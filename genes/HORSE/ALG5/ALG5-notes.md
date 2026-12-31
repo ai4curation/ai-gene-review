@@ -24,7 +24,7 @@ Deep research: `just deep-research HORSE ALG5 --provider falcon` failed ("Except
 
 - PANTHER: horse, human, mouse, fly, S. pombe and S. cerevisiae ALG5 are all in PTHR10859:SF91 (DOLICHYL-PHOSPHATE BETA-GLUCOSYLTRANSFERASE), separate from the DPM1 (mannosyltransferase) subfamily. So the gene is an ALG5 ortholog, and glucose (not mannose) transfer is the gene-level function.
 - PAINT (interpro/panther/PTHR10859/PTHR10859-paint.tsv): GO:0004581 and GO:0006488 are IBD at PTN001653583, and GO:0005789 ER membrane is IBD at PTN000092356 (eukaryotes). Experimental donors include human Q9Y673, FB:FBgn0261020 (wol), PomBase SPBC56F2.10c and SGD S000006148. This horse entry has only IEA rows (EC and SubCell mappings) and no IBA.
-- Human experimental basis: human ALG5 cDNA partially complements yeast alg5 [PMID:10359825 "Expression of the human ALG5 and ALG6 cDNA could partially complement the respective S. cerevisiae alg5 and alg6 deficiency."]. Note that the 1999 human cDNA was described as encoding 242 aa [PMID:10359825 "encoding a polypeptide of 242 amino acids"], a shorter ORF than the current 324-aa canonical sequence; the paper does not say which isoform region it contains.
+- Human experimental basis: human ALG5 cDNA partially complements yeast alg5 [source: PMID:10359825 "Expression of the human ALG5 and ALG6 cDNA could partially complement the respective S. cerevisiae alg5 and alg6 deficiency."]. Note that the 1999 human cDNA was described as encoding 242 aa [source: PMID:10359825 "encoding a polypeptide of 242 amino acids"], a shorter ORF than the current 324-aa canonical sequence; the paper does not say which isoform region it contains.
 
 ### Decisions
 

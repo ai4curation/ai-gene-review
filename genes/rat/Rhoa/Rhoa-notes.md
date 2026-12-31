@@ -37,9 +37,9 @@
 
 ## Key quotes
 
-- [PMID:20472934 "free RhoA rapidly exchanged its bound nucleotide (GDP) with GTP, and the reaction was saturated after 15 min"]
-- [PMID:21423166 "RhoA and Cdc42 were rapidly activated in the stimulated spine"]
-- [PMID:17662049 "ICAM-1 cross-linking induces a strong activation of RhoA in RBE4 cells"]
+- [source: PMID:20472934 "free RhoA rapidly exchanged its bound nucleotide (GDP) with GTP, and the reaction was saturated after 15 min"]
+- [source: PMID:21423166 "RhoA and Cdc42 were rapidly activated in the stimulated spine"]
+- [source: PMID:17662049 "ICAM-1 cross-linking induces a strong activation of RhoA in RBE4 cells"]
 
 ## 2026-10-28: reason text on experimental rows
 

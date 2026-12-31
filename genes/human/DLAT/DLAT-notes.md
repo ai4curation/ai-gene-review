@@ -15,14 +15,12 @@ and catalytic core of the complex.
   (UniProt/RHEA:17017): N6-[(R)-dihydrolipoyl]-L-lysyl-[protein] + acetyl-CoA =
   N6-[(R)-S(8)-acetyldihydrolipoyl]-L-lysyl-[protein] + CoA. Physiologically DLAT accepts the
   acetyl group from the E1-generated acetyl-dihydrolipoyl intermediate and transfers it to CoA
-  to form acetyl-CoA [PMID:20160912 "E2 then transfers the acetyl moiety to CoA forming acetyl-CoA"].
+  to form acetyl-CoA [source: PMID:20160912 "E2 then transfers the acetyl moiety to CoA forming acetyl-CoA"].
 - **Core BP**: GO:0006086 pyruvate decarboxylation to acetyl-CoA — DLAT catalyzes the E2 step of
   the overall pyruvate→acetyl-CoA conversion linking glycolysis to the TCA cycle.
 - **Core CC/complex**: GO:0045254 pyruvate dehydrogenase complex; GO:0005759 mitochondrial matrix.
   The E2 (+E3BP) C-terminal catalytic domains form a 60-meric dodecahedral inner core to which E1,
-  E3 and PDK/PDP attach [PMID:9045657 "inner core was assembled in the expected pentagonal
-  dodecahedron shape"; PMID:19240034 "60-meric dodecahedral core comprising the C-terminal domains
-  of E2p"; PMID:18184588 "Dihydrolipoyl acetyltransferase (E2) is the central component"].
+  E3 and PDK/PDP attach [source: PMID:9045657 "inner core was assembled in the expected pentagonal dodecahedron shape"] [source: PMID:19240034 "60-meric dodecahedral core comprising the C-terminal domains of E2p"] [source: PMID:18184588 "Dihydrolipoyl acetyltransferase (E2) is the central component"].
 - **Cofactor / lipoyl**: two covalent lipoyl cofactors at K132 and K259 (lipoyl-binding domains 1
   and 2); the lipoyl arm shuttles intermediates between active sites [source: PMID:18184587 "lipoyl domains of E2 that carry catalytic intermediates shuttle between E1, E2, and E3 active sites"] (K132/K259 lipoyl) (PMID:25525879). SIRT4 delipoylates DLAT to inhibit PDH (regulatory, non-core).
 - **Disease**: biallelic loss-of-function DLAT variants cause pyruvate dehydrogenase E2 deficiency

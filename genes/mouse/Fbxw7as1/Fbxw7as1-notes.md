@@ -32,15 +32,9 @@ comparison: PMID:14766969 and PMID:14672936 (Fbw7 knockouts, abstracts).
 - Rat Dear was isolated by screening a brain cDNA library with AngII and ET-1
   antisense oligonucleotide probes (molecular recognition theory); it has one
   predicted transmembrane region and showed ET-1 and AngII binding and
-  Ca2+ mobilisation [PMID:9508787 "Structural analysis revealed a receptor
-  polypeptide containing a single predicted transmembrane region with distinct
-  ET-1 and AngII putative binding domains"].
-- AngII binding is strain-specific in rat (Dahl S only) [PMID:15561758
-  "Dahl R S44P/M74T variant, which exhibits absent ANG II binding but effective
-  ET-1 binding"]. Mouse Dear does not bind AngII but binds ET-1 and the VEGF
-  signal peptide [PMID:16293765 "Interestingly, mouse Dear does not bind ANG
-  II, similar to Dahl R/JRHS rat Dear, but binds ET-1 and vascular endothelial
-  growth factor (VEGF) signal peptide (VEGFsp) with equal affinities"].
+  Ca2+ mobilisation [source: PMID:9508787 "Structural analysis revealed a receptor polypeptide containing a single predicted transmembrane region with distinct ET-1 and AngII putative binding domains"].
+- AngII binding is strain-specific in rat (Dahl S only) [source: PMID:15561758 "Dahl R S44P/M74T variant, which exhibits absent ANG II binding but effective ET-1 binding"]. Mouse Dear does not bind AngII but binds ET-1 and the VEGF
+  signal peptide [source: PMID:16293765 "Interestingly, mouse Dear does not bind ANG II, similar to Dahl R/JRHS rat Dear, but binds ET-1 and vascular endothelial growth factor (VEGF) signal peptide (VEGFsp) with equal affinities"].
   UniProt: "Does not bind the VEGFA mature protein (PubMed:16293765)".
 - Dear-/- mice die by E12.5 with impaired angiogenesis and abnormal
   neuroepithelium [PMID:16293765]. Male Dear+/- mice show cognitive deficits,
@@ -53,8 +47,7 @@ comparison: PMID:14766969 and PMID:14672936 (Fbw7 knockouts, abstracts).
   detected a 17.5 kDa glycosylated protein with their antibodies
   [PMID:27301377]. The human UniProt entry now attributes the codon to RNA
   editing (PMID:33853558, not read). The locus overlaps FBXW7 on the opposite
-  strand [PMID:27301377 "since DEspR overlaps with a larger transcript, FBXW7,
-  on the opposite strand"].
+  strand [source: PMID:27301377 "since DEspR overlaps with a larger transcript, FBXW7, on the opposite strand"].
 - Fbw7-null mice die around E10.5-E11.5 with vascular defects [PMID:14766969;
   PMID:14672936]. Because Dear lies within the antisense strand of the Fbxw7
   locus, a Dear targeted allele could in principle alter Fbxw7 expression. I do

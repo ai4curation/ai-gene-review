@@ -4,7 +4,7 @@
 - PMID:15843430 and PMID:17202409 are abstract-only in the cache (PMC refused full text);
   PMID:22916203, 23705068, 30419011, 24501423, 39078368, 31848222, 37704756 have full text.
 - PMID:23705068 (Zhu et al. 2013, sphingolipid-TORC1) uses ges-1p::glo-1::GFP only as a lysosome
-  marker: [PMID:23705068 "Both LMP-1::GFP (A–D) and GLO-1::GFP are lysosomal markers in C. elegans."]
+  marker: [source: PMID:23705068 "Both LMP-1::GFP (A–D) and GLO-1::GFP are lysosomal markers in C. elegans."]
   It does not test GLO-1 function.
 - Decisions:
   - GTPase activity: ACCEPT (Rab family; Q71 catalytic Gln present; Q71L/T25N genetics [PMID:30419011]).

@@ -23,45 +23,45 @@ EC 3.4.22.27. The catalytic triad read off the UniProt feature table against the
 is **Cys139 / His278 / Asn298** — the three `FT ACT_SITE` positions carry PROSITE
 ProRules PRU10088/89/90 (THIOL_PROTEASE_CYS / _HIS / _ASN) and the residues at those
 positions in the deposited sequence are C, H and N respectively. The record states
-[file:human/CTSS/CTSS-uniprot.txt "Belongs to the peptidase C1 family."] and the reaction
-as [file:human/CTSS/CTSS-uniprot.txt "and more activity on the Z-Val-Val-Arg-|-Xaa compound."],
+[source: file:human/CTSS/CTSS-uniprot.txt "Belongs to the peptidase C1 family."] and the reaction
+as [source: file:human/CTSS/CTSS-uniprot.txt "and more activity on the Z-Val-Val-Arg-|-Xaa compound."],
 i.e. cathepsin-L-like with a shifted P2 preference. The PANTHER family is
-[file:human/CTSS/CTSS-phylo.yaml "family_name: CYSTEINE PROTEASE FAMILY C1-RELATED"]
+[source: file:human/CTSS/CTSS-phylo.yaml "family_name: CYSTEINE PROTEASE FAMILY C1-RELATED"]
 (PTHR12411, subfamily PTHR12411:SF741 CATHEPSIN S).
 
-It is made as a zymogen: [PMID:9524075 "Cathepsin S, a lysosomal cysteine protease, is synthesized as inactive precursor."]
-and [PMID:9524075 "It is activated in the lysosomes by a proteolytic cleavage of the propeptide."].
+It is made as a zymogen: [source: PMID:9524075 "Cathepsin S, a lysosomal cysteine protease, is synthesized as inactive precursor."]
+and [source: PMID:9524075 "It is activated in the lysosomes by a proteolytic cleavage of the propeptide."].
 Anything measured on the proenzyme, or on in vitro autoactivation, is therefore **not**
 evidence about the mature enzyme's physiological function, and I did not use such results
 to support a function row.
 
 Two properties set it apart from most lysosomal cathepsins and explain much of its
 annotation profile: a **restricted, myeloid/lymphoid expression pattern**
-[PMID:8157683 "only cathepsin S shows a restricted tissue distribution, with highest levels in spleen, heart, and lung"],
+[source: PMID:8157683 "only cathepsin S shows a restricted tissue distribution, with highest levels in spleen, heart, and lung"],
 and **retention of activity at near-neutral pH** —
-[PMID:1373132 "The recombinant enzyme was found to be elastinolytic toward 3H-labeled elastin (bovine ligamentum nuchae) at pH 5.5 but with 25% of this activity retained at pH 7.0."].
+[source: PMID:1373132 "The recombinant enzyme was found to be elastinolytic toward 3H-labeled elastin (bovine ligamentum nuchae) at pH 5.5 but with 25% of this activity retained at pH 7.0."].
 The second is what lets a secreted or surface-delivered pool act outside the lysosome.
 
 ## 2. The core function: MHC class II invariant-chain processing
 
 This is why the gene is in the project, and the evidence is direct and old.
-[PMID:8612130 "Purified cathepsin S, but not cathepsin B, H, or D, specifically digested li from alpha beta li trimers, generating alpha beta-CLIP complexes capable of binding exogenously added peptide in vitro."]
+[source: PMID:8612130 "Purified cathepsin S, but not cathepsin B, H, or D, specifically digested li from alpha beta li trimers, generating alpha beta-CLIP complexes capable of binding exogenously added peptide in vitro."]
 together with the loss-of-function side,
-[PMID:8612130 "Specific inhibition of cathepsin S in B lymphoblastoid cells prevented complete proteolysis of li, resulting in accumulation of a class II-associated 13 kDa li fragment in vivo."],
+[source: PMID:8612130 "Specific inhibition of cathepsin S in B lymphoblastoid cells prevented complete proteolysis of li, resulting in accumulation of a class II-associated 13 kDa li fragment in vivo."],
 and the authors' conclusion
-[PMID:8612130 "Thus, cathepsin S is essential in B cells for effective li proteolysis necessary to render class II molecules competent for binding peptides."].
+[source: PMID:8612130 "Thus, cathepsin S is essential in B cells for effective li proteolysis necessary to render class II molecules competent for binding peptides."].
 Reinforced twenty years later in primary dendritic cells:
-[PMID:30612035 "Elevated ROS resulted in reduced activity of cathepsin S and B, but not X, causing a proteolytic defect of MHC class II chaperone invariant chain Ii processing."].
+[source: PMID:30612035 "Elevated ROS resulted in reduced activity of cathepsin S and B, but not X, causing a proteolytic defect of MHC class II chaperone invariant chain Ii processing."].
 
 **Participation test.** Cathepsin S *performs* the step: it hydrolyses the invariant
 chain (CD74) down to CLIP. It is the catalyst, not the substrate and not merely a
 necessary component, so `GO:0019886` is participation in the strict sense CLAUDE.md
 requires — unlike a cargo or a substrate (the angiotensinogen case). Reactome models the
 same chemistry as two consecutive events,
-[Reactome:R-HSA-2130504 "Cysteine proteases like cathepsin S (CatS) are capable of degrading lip22 to lip10 (Bania et al. 2003)"]
-and [Reactome:R-HSA-2130349 "Cat S appears to be the major enzyme involved as demonstrated by the use of specific inhibitors and of knockout experiments (Stumptner-Cuvelette et al. 2002)."],
+[source: Reactome:R-HSA-2130504 "Cysteine proteases like cathepsin S (CatS) are capable of degrading lip22 to lip10 (Bania et al. 2003)"]
+and [source: Reactome:R-HSA-2130349 "Cat S appears to be the major enzyme involved as demonstrated by the use of specific inhibitors and of knockout experiments (Stumptner-Cuvelette et al. 2002)."],
 with the cell-type split spelled out as
-[Reactome:R-HSA-2130349 "Cathepsin (Cat) S digests Ii in B cells and dendritic cells"].
+[source: Reactome:R-HSA-2130349 "Cathepsin (Cat) S digests Ii in B cells and dendritic cells"].
 
 **Where the cluster resolves.** `GO:0019886` (exogenous peptide antigen via MHC class II)
 `is_a` `GO:0048002` (peptide antigen) `is_a` `GO:0019882` (antigen processing and
@@ -75,10 +75,10 @@ the file and is cited under `GO:0019886` and `GO:0004197` as well.
 
 `GO:0002577` *regulation of* antigen processing and presentation is a different matter.
 Its reference, PMID:22365146, is about **cystatin F regulating cathepsin S**, not the
-reverse: [PMID:22365146 "We showed that the full-length monomeric cystatin F was a 12-fold stronger inhibitor of cathepsin S than the N-terminally processed cystatin F, whereas no significant difference in inhibition was observed for cathepsins L, H and X."].
+reverse: [source: PMID:22365146 "We showed that the full-length monomeric cystatin F was a 12-fold stronger inhibitor of cathepsin S than the N-terminally processed cystatin F, whereas no significant difference in inhibition was observed for cathepsins L, H and X."].
 The regulator in that experiment is CST7; cathepsin S is the regulated enzyme, and what
 cathepsin S itself does is *execute* the step —
-[PMID:22365146 "Therefore, the role of cystatin F in regulating the main cathepsin S function in DCs, i.e. the processing of Ii, may depend on the form of the monomer present in endosomal/lysosomal vesicles."].
+[source: PMID:22365146 "Therefore, the role of cystatin F in regulating the main cathepsin S function in DCs, i.e. the processing of Ii, may depend on the form of the monomer present in endosomal/lysosomal vesicles."].
 An enzyme that catalyses a step of X is `involved_in` X, not `regulates` X, so I MODIFY
 the row to `GO:0019886` and file a **PROBABLE** `WRONG_TERM` query against ARUK-UCL
 (`requested_change: CHECK`) — probable rather than confirmed because the full text is not
@@ -123,7 +123,7 @@ I verified the catalytic-class relationship rather than assuming it:
   R-HSA-2130706) are all cross-referenced from `GO:0004197`, i.e. Reactome gets the class
   right everywhere else on this gene.
 - **The event record does not itself claim serine chemistry.** It says only
-  [Reactome:R-HSA-1566981 "Cathepsin S is able to degrade fibronectin (Taleb et al. 2006)."]
+  [source: Reactome:R-HSA-1566981 "Cathepsin S is able to degrade fibronectin (Taleb et al. 2006)."]
 
 Verdict: **REMOVE**, with a `WRONG_TERM` source defect against **REACTOME**,
 `corrected_value: GO:0004197`, `confidence: CONFIRMED`. Confirmed is licensed because
@@ -145,10 +145,10 @@ Verified in the snapshot: `GO:0005764` lysosome `is_a` `GO:0000323` lytic vacuol
 `GO:0005773` vacuole. So asserting lysosome entails vacuole.
 
 CTSS carries lysosome on three rows, two of them direct:
-[PMID:1377692 "In the expressing baby hamster kidney cells, human cathepsin S is transported to the lysosomes via the mannose 6-phosphate receptor pathway as shown by density gradient centrifugation, immunofluorescence, and detection of the 37-kDa cathepsin S precursor in the medium in the presence of NH4Cl."],
+[source: PMID:1377692 "In the expressing baby hamster kidney cells, human cathepsin S is transported to the lysosomes via the mannose 6-phosphate receptor pathway as shown by density gradient centrifugation, immunofluorescence, and detection of the 37-kDa cathepsin S precursor in the medium in the presence of NH4Cl."],
 and UniProt's curated `CC SUBCELLULAR LOCATION` gives Lysosome with `ECO:0000269|PubMed:1377692`.
 Its catalytic work demonstrably happens there (Ii → CLIP in the late endocytic/lysosomal
-MIIC: [Reactome:R-HSA-2130706 "Antigen processing and loading on to MHC class II molecules occurs in late endocytic/lysosomal vesicles"]),
+MIIC: [source: Reactome:R-HSA-2130706 "Antigen processing and loading on to MHC class II molecules occurs in late endocytic/lysosomal vesicles"]),
 so `is_active_in` the lysosome is warranted and not merely `located_in`.
 
 The vacuole row is an IBA, so by construction it stops at the general term and is **never
@@ -160,8 +160,8 @@ lysosome, and `GO:0005773` is the only term that covers all of them.
 
 Nothing in the tree argues against the row and I do not overrule it, but for the record
 the sentences that would stand against an overruling are
-[file:human/CTSS/CTSS-phylo.yaml "CTSS is itself a seed: its own experimental annotation is among the evidence for the node."]
-and [file:human/CTSS/CTSS-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN000274837, a duplication node after Archaea-Eukaryota before Eukaryota, covering 2807 leaves, 2 steps below the PAINT node; CTSS is inside that clade."].
+[source: file:human/CTSS/CTSS-phylo.yaml "CTSS is itself a seed: its own experimental annotation is among the evidence for the node."]
+and [source: file:human/CTSS/CTSS-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN000274837, a duplication node after Archaea-Eukaryota before Eukaryota, covering 2807 leaves, 2 steps below the PAINT node; CTSS is inside that clade."].
 All four IBA rows (`GO:0004197`, `GO:0005576`, `GO:0005773`, `GO:0030163`) hang off the
 same PAINT node PTN000274640 at LUCA, all are self-seeded, all have CTSS inside the seed
 clade, and `paint_losses_on_path: []` for every one.
@@ -176,21 +176,21 @@ endolysosome lumen rows sit **beside** it, not instead of it, and all three are 
 acidic pH are both IDA from PMID:22864553 (full text cached). The paper is **not** about
 PAR2: it is cathepsin S acting directly on ENaC.
 
-- [PMID:22864553 "We demonstrated that Cat-S activates amiloride-sensitive whole-cell currents in ENaC-expressing oocytes."]
-- [PMID:22864553 "ENaC stimulation by Cat-S was associated with the appearance of a γENaC cleavage fragment at the plasma membrane indicating proteolytic channel activation."]
-- [PMID:22864553 "Mutating two valine residues (V182 and V193) in the critical region of γENaC prevented proteolytic activation of ENaC by Cat-S."]
-- [PMID:22864553 "Cat-S also stimulated ENaC in differentiated renal epithelial cells."]
+- [source: PMID:22864553 "We demonstrated that Cat-S activates amiloride-sensitive whole-cell currents in ENaC-expressing oocytes."]
+- [source: PMID:22864553 "ENaC stimulation by Cat-S was associated with the appearance of a γENaC cleavage fragment at the plasma membrane indicating proteolytic channel activation."]
+- [source: PMID:22864553 "Mutating two valine residues (V182 and V193) in the critical region of γENaC prevented proteolytic activation of ENaC by Cat-S."]
+- [source: PMID:22864553 "Cat-S also stimulated ENaC in differentiated renal epithelial cells."]
 
 So the entity performing the step **is** cathepsin S: it cleaves the γ subunit of the
 channel itself, the fragment is seen at the plasma membrane, and mutating the two target
 valines abolishes the effect. That is not an indirect downstream consequence — it is the
 activating chemistry. `GO:2001259` therefore passes the participation test. I keep it as
 **non-core**, because the authors themselves frame it as pathophysiological
-([PMID:22864553 "These findings demonstrate that the cysteine protease Cat-S can activate ENaC which may be relevant under pathophysiological conditions."])
+([source: PMID:22864553 "These findings demonstrate that the cysteine protease Cat-S can activate ENaC which may be relevant under pathophysiological conditions."])
 and the assay is purified enzyme on a heterologously expressed channel.
 
 `GO:0010447` response to acidic pH is a different judgement. The observation behind it is
-[PMID:22864553 "The stimulatory effect of Cat-S was preserved at pH 5."] — an enzyme
+[source: PMID:22864553 "The stimulatory effect of Cat-S was preserved at pH 5."] — an enzyme
 *property* (activity retained at acidic pH), not a process in which the cell or organism
 changes state in response to a pH stimulus, which is what the term's definition asserts.
 Real observation, wrong frame: `MARK_AS_OVER_ANNOTATED`.
@@ -198,7 +198,7 @@ Real observation, wrong frame: `MARK_AS_OVER_ANNOTATED`.
 `GO:0160025` sensory perception of itch is an Ensembl projection (`GO_REF:0000107`) from
 mouse Ctss (`UniProtKB:O70370`, CATS_MOUSE, the true one-to-one ortholog by the PANTHER
 tree). UniProt records the mechanism as
-[file:human/CTSS/CTSS-uniprot.txt "Elicits itch by mediating cleavage and activation of MRGPRX1 (By similarity)."]
+[source: file:human/CTSS/CTSS-uniprot.txt "Elicits itch by mediating cleavage and activation of MRGPRX1 (By similarity)."]
 — receptor cleavage, again chemistry cathepsin S performs itself, so participation holds
 in the same way. But the evidence reaches human only by similarity and the role is an
 organism-level sensory process far from the gene's core: `KEEP_AS_NON_CORE`. Note that
@@ -214,11 +214,11 @@ binding, `GO:0043394` proteoglycan binding, `GO:0030574` collagen catabolic proc
 extracellular matrix and `GO:0005576` extracellular region. Most of the experimental rows
 rest on one paper, PMID:22952693 (full text cached), which establishes the substrate set
 in one sentence:
-[PMID:22952693 "catS degraded efficiently, in a dose-dependent manner soluble preparations of major BM constituents: laminin-211/221, type IV collagen, perlecan, fibronectin and the BM matrix extract"]
+[source: PMID:22952693 "catS degraded efficiently, in a dose-dependent manner soluble preparations of major BM constituents: laminin-211/221, type IV collagen, perlecan, fibronectin and the BM matrix extract"]
 with the context
-[PMID:22952693 "Cathepsin S (catS), which is expressed in normal human keratinocytes and localized close to the dermal-epidermal junction (DEJ) degrades some of major basement membrane (BM) constituents."]
+[source: PMID:22952693 "Cathepsin S (catS), which is expressed in normal human keratinocytes and localized close to the dermal-epidermal junction (DEJ) degrades some of major basement membrane (BM) constituents."]
 and the authors' own hedge
-[PMID:22952693 "All these results support that catS may participate with other proteases in the hydrolysis of major components of BM."].
+[source: PMID:22952693 "All these results support that catS may participate with other proteases in the hydrolysis of major components of BM."].
 
 Grading: all of this is **non-core**. The four "binding" rows are enzyme–substrate
 recognition read off degradation and surface-plasmon assays, which is a legitimate basis
@@ -244,8 +244,8 @@ Two specific points:
 
 Both IPI rows name `UniProtKB:O76096` = CYTF_HUMAN, **cystatin-F (CST7)**, an endogenous
 inhibitor of cathepsin S. The pair is informative biology:
-[PMID:15752368 "Cystatin F tightly inhibited cathepsins F, K and V with Ki values ranging from 0.17 nM to 0.35 nM, whereas cathepsins S and H were inhibited with 100-fold lower affinities (Ki approximately 30 nM)."]
-and [PMID:22365146 "In immature DCs cystatin F colocalizes with cathepsin S."].
+[source: PMID:15752368 "Cystatin F tightly inhibited cathepsins F, K and V with Ki values ranging from 0.17 nM to 0.35 nM, whereas cathepsins S and H were inhibited with 100-fold lower affinities (Ki approximately 30 nM)."]
+and [source: PMID:22365146 "In immature DCs cystatin F colocalizes with cathepsin S."].
 
 I checked whether GO has a term for the enzyme side of an enzyme–inhibitor pair. It does
 **not**: the snapshot has `GO:0004866` endopeptidase inhibitor activity, `GO:0004869`
@@ -267,10 +267,10 @@ deliberate GO convention (the relation is modelled on the inhibitor), not an ove
 `GO:0002224` toll-like receptor signaling pathway, TAS from `Reactome:R-HSA-168898`.
 I checked the cache: `reactome/R-HSA-168898.md` **is** present, but its summary is the
 top-level pathway blurb and does **not** name cathepsin S — it only says
-[Reactome:R-HSA-168898 "This pathway is organized as trafficking and processing of TLR, various TLR cascades (TLR10,TLR3,TLR5,TLR7/8,TLR9,TLR4,TLR2) and their regulation."].
+[source: Reactome:R-HSA-168898 "This pathway is organized as trafficking and processing of TLR, various TLR cascades (TLR10,TLR3,TLR5,TLR7/8,TLR9,TLR4,TLR2) and their regulation."].
 The cathepsin S step lives in the sub-events, both of which are also cached:
-[Reactome:R-HSA-1678981 "TLR9 traffics to an endosomal vesicle where it is processed by cathepsin S at neural pH to generate an N-terminal product (TLR9 N-ter, aa 1-723)."]
-and [Reactome:R-HSA-1678920 "Cathepsins (CTS) B, K, L, and S, and asparagine endopeptidase (AEP, also known as legumain) have been implicated in endolysosomal TLR processing"].
+[source: Reactome:R-HSA-1678981 "TLR9 traffics to an endosomal vesicle where it is processed by cathepsin S at neural pH to generate an N-terminal product (TLR9 N-ter, aa 1-723)."]
+and [source: Reactome:R-HSA-1678920 "Cathepsins (CTS) B, K, L, and S, and asparagine endopeptidase (AEP, also known as legumain) have been implicated in endolysosomal TLR processing"].
 Cathepsin S performs the ectodomain cleavage, so participation holds; the role is
 peripheral to the gene's core and Reactome's own text flags the field as contested
 ("several groups have reported somewhat controversial results"). `KEEP_AS_NON_CORE`, with
@@ -283,8 +283,8 @@ All twelve `Reactome:` ids cited anywhere in this review were confirmed present 
 
 - **`GO:0097067` cellular response to thyroid hormone stimulus (IEP, PMID:21217776).**
   The cited paper is about **cathepsin H**, from the title down:
-  [PMID:21217776 "Previous microarray analysis revealed that cathepsin H (CTSH) is upregulated by T(3) in HepG2-TR cells."]
-  and [PMID:21217776 "We verified that mRNA and protein expression of CTSH are induced by T(3) in HepG2-TR cells and in thyroidectomized rats following administration of T(3)."].
+  [source: PMID:21217776 "Previous microarray analysis revealed that cathepsin H (CTSH) is upregulated by T(3) in HepG2-TR cells."]
+  and [source: PMID:21217776 "We verified that mRNA and protein expression of CTSH are induced by T(3) in HepG2-TR cells and in thyroidectomized rats following administration of T(3)."].
   CTSH/CTSS is a one-letter symbol slip of exactly the kind that produces this. But
   CLAUDE.md is explicit that "the title or abstract foregrounds a paralog" is the
   *weak* case: the full text is not cached and could contain a panel in which CTSS is
@@ -309,9 +309,9 @@ All twelve `Reactome:` ids cited anywhere in this review were confirmed present 
   the Reactome events, UniProt's curated `CC SUBCELLULAR LOCATION`).
 - **`GO:0016020` membrane** (Ensembl projection from mouse Ctss). Cathepsin S has a
   cleaved signal peptide and **no** `FT TRANSMEM` feature, and UniProt records
-  [file:human/CTSS/CTSS-uniprot.txt "SUBUNIT: Monomer."]. The only membrane observation on
+  [source: file:human/CTSS/CTSS-uniprot.txt "SUBUNIT: Monomer."]. The only membrane observation on
   the gene is for an engineered aglycosyl proenzyme
-  ([PMID:9524075 "Subcellular fractionation showed non-glycosylated procathepsin S in the membrane fraction."]),
+  ([source: PMID:9524075 "Subcellular fractionation showed non-glycosylated procathepsin S in the membrane fraction."]),
   which is a zymogen result and so excluded by §1. Membrane association of a soluble
   lysosomal hydrolase in a fraction is not a membrane location: `MARK_AS_OVER_ANNOTATED`
   (not REMOVE — the association is not fictitious, and no more specific membrane term is
@@ -327,7 +327,7 @@ All twelve `Reactome:` ids cited anywhere in this review were confirmed present 
   (Reactome TAS, neutrophil degranulation). Both cached entries are present but neither
   names cathepsin S; the localisation derives from neutrophil granule proteomics I cannot
   reach. Consistent with a myeloid secreted protease —
-  [Reactome:R-HSA-6798745 "Tertiary granules are primarily a reservoir of extracellular matrix degrading enzymes and membrane receptors that are needed for neutrophil extravasation and diapedesis (Faurschou & Borregaard 2003)."]
+  [source: Reactome:R-HSA-6798745 "Tertiary granules are primarily a reservoir of extracellular matrix degrading enzymes and membrane receptors that are needed for neutrophil extravasation and diapedesis (Faurschou & Borregaard 2003)."]
   — so `KEEP_AS_NON_CORE` with the limitation stated, not a defect (CLAUDE.md: a Reactome
   summary not naming the gene is a `CHECK` query at most, and the participant list is
   what carries membership).
@@ -353,7 +353,7 @@ Ancestry verified: `GO:0004197` ⊂ `GO:0008234` ⊂ `GO:0008233`.
 - `GO:0006955` **immune response** (TAS) — entailed by `GO:0002250` adaptive immune
   response, which is kept as non-core: `TOO_GENERAL`. Worth noting that the author
   statement behind the TAS is itself a hedge
-  ([PMID:8157683 "The high level of expression in the spleen and in phagocytes suggests that cathepsin S may have a specific function in immunity, perhaps related to antigen processing."]),
+  ([source: PMID:8157683 "The high level of expression in the spleen and in phagocytes suggests that cathepsin S may have a specific function in immunity, perhaps related to antigen processing."]),
   which the `TOO_GENERAL` verdict already neutralises, so no defect is filed.
 
 ## 11. What I did not do

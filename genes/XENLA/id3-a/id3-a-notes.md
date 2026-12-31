@@ -14,9 +14,7 @@
   noted, not "fixed".
 
 ### Molecular activity (dominant-negative HLH)
-- Ids lack the basic region and inhibit bHLH factors [PMID:7619724 "The activity of bHLH
-  transcription factors that are involved in cell determination and differentiation is
-  inhibited by Ids, HLH proteins lacking the basic amino acid sequence element."]
+- Ids lack the basic region and inhibit bHLH factors [source: PMID:7619724 "The activity of bHLH transcription factors that are involved in cell determination and differentiation is inhibited by Ids, HLH proteins lacking the basic amino acid sequence element."]
 - XIdx (= Id3) "disrupts binding of myogenic factor/E-protein complexes to DNA in vitro and
   inhibits transactivation of the E-box regulated cardiac actin gene by MyoD in embryonic
   tissue" [PMID:7734394]. This is the direct biochemical evidence: an inhibitor of
@@ -36,9 +34,7 @@
 
 ### Expression
 - Maternal low, zygotic after MBT, widespread at gastrula, then neural plate border,
-  premigratory and migratory NC, anterior neural plate, eye, otic, myotome, etc. [UniProt;
-  PMID:7619724 "in a large number of tissues, including the notochord, neural tube, eye,
-  ear, neural crest cells, presomitic mesoderm, myotomes, tailbud and dorsal fin"].
+  premigratory and migratory NC, anterior neural plate, eye, otic, myotome, etc. [source: PMID:7619724 "in a large number of tissues, including the notochord, neural tube, eye, ear, neural crest cells, presomitic mesoderm, myotomes, tailbud and dorsal fin"] (UniProt).
 - "Id3 is localized at the neural plate border during gastrulation and neurulation,
   overlapping the domain of neural crest induction" [PMID:15769946].
 - Blastula: co-expressed with Oct/Sox/Vent pluripotency factors; "expression of Vent2 and
@@ -47,9 +43,8 @@
   crest state, such as TF-AP2 and Id3" [PMID:25931449].
 
 ### Upstream regulation (inputs, not Id3 functions)
-- BMP4 induces Id3 [PMID:14651922 "expression of Id3 and Id4 can be induced by
-  overexpression of BMP4"]; Notch activates Id3 [PMID:14651922]; Myc target
-  [PMID:15772131 "Id3 is a Myc target"]; Hairy2 represses Id3 via BMP attenuation
+- BMP4 induces Id3 [source: PMID:14651922 "expression of Id3 and Id4 can be induced by overexpression of BMP4"]; Notch activates Id3 [PMID:14651922]; Myc target
+  [source: PMID:15772131 "Id3 is a Myc target"]; Hairy2 represses Id3 via BMP attenuation
   [PMID:18721802]; Stat3 levels control Id3 transcription [PMID:19851287].
 
 ### Loss/gain of function in the NC
@@ -73,9 +68,7 @@
   progenitors rather than switching fate, and it does not bind DNA.
 - Best placement: **NC progenitor maintenance/competence factor** — it keeps NPB/NC
   progenitors cycling and undifferentiated (Myc–Id3 axis), and is part of the blastula
-  potency programme that the crest retains [PMID:25931449 "This model is supported by a
-  shared requirement for Myc protein, and its transcriptional target Id3, in both neural
-  crest cell genesis and ES cell pluripotency"].
+  potency programme that the crest retains [source: PMID:25931449 "This model is supported by a shared requirement for Myc protein, and its transcriptional target Id3, in both neural crest cell genesis and ES cell pluripotency"].
 - GO consequence: keep `GO:0014029 neural crest formation` (broad and appropriate);
   do NOT push to `GO:0014036`/`GO:0014034` fate specification/commitment. Add direction to
   cell-cycle (`GO:0045787 positive regulation of cell cycle`) and differentiation

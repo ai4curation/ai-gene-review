@@ -26,20 +26,12 @@ pending; this should be recorded in `projects/CACAO.md`.
 
 Gene 15 is the second gene of the phi29 lysis cassette; gene 14, immediately
 upstream, is the holin. The pair was sequenced together
-[PMID:3027653 "Nucleotide sequence of Bacillus phage phi 29 genes 14 and 15:
-homology of gene 15 with other phage lysozymes."], and gp15 is a phage-type
-lysozyme: [PMID:3027653 "Gene product 15 (gp15) has considerable homology with
-Salmonella phage P22 lysozyme and lesser homology with Escherichia coli phage
-T4 lysozyme."].
+"Nucleotide sequence of Bacillus phage phi 29 genes 14 and 15: homology of gene 15 with other phage lysozymes." (PMID:3027653), and gp15 is a phage-type
+lysozyme: [source: PMID:3027653 "Gene product 15 (gp15) has considerable homology with Salmonella phage P22 lysozyme and lesser homology with Escherichia coli phage T4 lysozyme."].
 
 The activity was established by cloning and purification, not by mutant
-analysis: [PMID:3469652 "The overproduced protein has been purified to near
-homogeneity and confirmed to be the product of gene 15 by amino acid sequence
-analysis of its N terminus."] and [PMID:3469652 "The purified product of gene
-15 has a lysozyme activity similar to other phage-type lysozymes: products of
-phage T4 gene e and of phage P22 gene 19."]. The same paper notes
-[PMID:3469652 "However, to our knowledge phi 29 lysozyme is structurally unique
-among the phage-type lysozymes."] — the unusual feature being the two
+analysis: [source: PMID:3469652 "The overproduced protein has been purified to near homogeneity and confirmed to be the product of gene 15 by amino acid sequence analysis of its N terminus."] and [source: PMID:3469652 "The purified product of gene 15 has a lysozyme activity similar to other phage-type lysozymes: products of phage T4 gene e and of phage P22 gene 19."]. The same paper notes
+[source: PMID:3469652 "However, to our knowledge phi 29 lysozyme is structurally unique among the phage-type lysozymes."] — the unusual feature being the two
 C-terminal LysM repeats appended to the GH24 catalytic domain
 (`file:BPPH2/15/15-uniprot.txt` "LysM domains are thought to be involved in
 peptidoglycan binding.", two PF01476/PS51782 matches in the record).
@@ -54,16 +46,8 @@ which disrupt the host cell membrane."]. Family placement:
 [`file:BPPH2/15/15-uniprot.txt` "Belongs to the glycosyl hydrolase 24 family."],
 [`file:BPPH2/15/15-uniprot.txt` "Pfam; PF00959; Phage_lysozyme; 1."].
 
-The holin partner is independently established: [PMID:8432697 "Phage phi 29
-gene 14, the product of which is required for efficient lysis of Bacillus
-subtilis, was cloned in Escherichia coli."] and [PMID:8432697 "Production of
-protein 14 in E. coli resulted in cell death, whereas production of protein 14
-concomitantly with the phi 29 lysozyme or unrelated murein-degrading enzymes
-led to lysis, suggesting that membrane-bound protein 14 induces a nonspecific
-lesion in the cytoplasmic membrane."]. The division of labour is stated flatly
-in [PMID:7831803 "The 131-codon gene 14 of Bacillus subtilis phage phi 29
-encodes the holin function, whereas the downstream gene 15 codes for a
-lysozyme."].
+The holin partner is independently established: [source: PMID:8432697 "Phage phi 29 gene 14, the product of which is required for efficient lysis of Bacillus subtilis, was cloned in Escherichia coli."] and [source: PMID:8432697 "Production of protein 14 in E. coli resulted in cell death, whereas production of protein 14 concomitantly with the phi 29 lysozyme or unrelated murein-degrading enzymes led to lysis, suggesting that membrane-bound protein 14 induces a nonspecific lesion in the cytoplasmic membrane."]. The division of labour is stated flatly
+in [source: PMID:7831803 "The 131-codon gene 14 of Bacillus subtilis phage phi 29 encodes the holin function, whereas the downstream gene 15 codes for a lysozyme."].
 
 One caution worth noting but not acting on: the entry records
 [`file:BPPH2/15/15-uniprot.txt` "Lacks the conserved Asp active site."]. This
@@ -77,24 +61,15 @@ The CACAO row `GO:0044659 viral release from host cell by cytolysis`, IMP,
 `acts_upstream_of_or_within_positive_effect`, PMID:820555 (2025-02-17) is the
 screen's target. PMID:820555 is Carrascosa et al. 1976, a classical
 characterization of phi29 gene products by sus mutants. Its abstract offers one
-sentence about lysis: [PMID:820555 "A cistron, probably involved in the final
-lysis of the infected bacteria, has been found."] and [PMID:820555 "Mutants in
-this gene give place, under restrictive conditions, to delayed lysis and
-produce, after artificial lysis, a burst size similar or higher than that
-obtained after wild-type phage infection."]. The cistron is not named in the
+sentence about lysis: [source: PMID:820555 "A cistron, probably involved in the final lysis of the infected bacteria, has been found."] and [source: PMID:820555 "Mutants in this gene give place, under restrictive conditions, to delayed lysis and produce, after artificial lysis, a burst size similar or higher than that obtained after wild-type phage infection."]. The cistron is not named in the
 abstract.
 
 Five independent lines say that cistron is **gene 14**, not gene 15:
 
 1. The sus mutant that exists in this region of the phi29 collection is a
-   gene-14 mutant: [PMID:3027653 "The g14 open reading frame (ORF) was
-   confirmed by sequencing a sus14(1241) mutant."] There is no sus15.
-2. Gene 14's product is the one whose loss impairs lysis: [PMID:8432697 "Phage
-   phi 29 gene 14, the product of which is required for efficient lysis of
-   Bacillus subtilis, was cloned in Escherichia coli."]
-3. [PMID:7831803 "The 131-codon gene 14 of Bacillus subtilis phage phi 29
-   encodes the holin function, whereas the downstream gene 15 codes for a
-   lysozyme."] A holin mutant gives exactly the delayed-lysis-with-normal-burst
+   gene-14 mutant: [source: PMID:3027653 "The g14 open reading frame (ORF) was confirmed by sequencing a sus14(1241) mutant."] There is no sus15.
+2. Gene 14's product is the one whose loss impairs lysis: [source: PMID:8432697 "Phage phi 29 gene 14, the product of which is required for efficient lysis of Bacillus subtilis, was cloned in Escherichia coli."]
+3. [source: PMID:7831803 "The 131-codon gene 14 of Bacillus subtilis phage phi 29 encodes the holin function, whereas the downstream gene 15 codes for a lysozyme."] A holin mutant gives exactly the delayed-lysis-with-normal-burst
    phenotype the 1976 abstract describes, because the endolysin accumulates in
    the cytoplasm but cannot reach the murein.
 4. gp15 was not characterized by mutant phenotype at all; it was cloned,

@@ -9,6 +9,6 @@
   qualifier for urease activity does not.
 - Structural evidence places urease chemistry in the alpha/UreC binickel site,
   while UreB is part of the alpha-beta-gamma assembly
-  [PMID:8718850, "Urease ... is an (alpha beta gamma)3 trimer"].
+  [source: PMID:8718850 "Urease ... is an (alpha beta gamma)3 trimer"].
 - Q88J05 is curated as a contributor to `GO:0009039`, a member of
   `GO:0035550`, and a direct participant in urea catabolism.

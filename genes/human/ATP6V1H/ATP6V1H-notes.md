@@ -10,7 +10,7 @@ There are two isoforms: isoform 1 (canonical, 483 AA) and isoform 2 (Q9UI12-2, d
 
 The V-ATPase is a multi-subunit complex split into the cytoplasmic V1 domain (ATP hydrolysis) and the membrane-embedded V0 domain (proton translocation).
 
-[PMID:9442887 "The peripheral V1 domain, a 500-kDa complex responsible for ATP hydrolysis, contains at least eight different subunits of molecular weight 70-13 (subunits A-H)."]
+[source: PMID:9442887 "The peripheral V1 domain, a 500-kDa complex responsible for ATP hydrolysis, contains at least eight different subunits of molecular weight 70-13 (subunits A-H)."]
 
 [source: file:human/ATP6V1H/ATP6V1H-uniprot.txt "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"] (PMID:33065002)
 
@@ -26,9 +26,9 @@ The H subunit (VMA13/Subunit H) has a unique regulatory role: in the free V1 com
 
 A key non-V-ATPase function: subunit H (identified as NBP1) binds directly to AP-2 (specifically the medium chain mu2, AP2M1), connecting the V-ATPase to the clathrin-mediated endocytic machinery.
 
-[PMID:12032142 "we demonstrate that V1H binds to the C-terminal flexible loop in Nef from HIV-1 and to the medium chain (mu2) of the adaptor protein complex 2 (AP-2) in vitro and in vivo. The interaction sites of V1H and mu2 were mapped to a central region in V1H from positions 133 to 363, which contains 4 armadillo repeats"]
+[source: PMID:12032142 "we demonstrate that V1H binds to the C-terminal flexible loop in Nef from HIV-1 and to the medium chain (mu2) of the adaptor protein complex 2 (AP-2) in vitro and in vivo. The interaction sites of V1H and mu2 were mapped to a central region in V1H from positions 133 to 363, which contains 4 armadillo repeats"]
 
-[PMID:12032142 "V1H can function as an adaptor for interactions between Nef and AP-2."]
+[source: PMID:12032142 "V1H can function as an adaptor for interactions between Nef and AP-2."]
 
 The biological significance of the V1H-AP2M1 interaction is established: it is not merely a pathogen-hijacking mechanism. The interaction occurs under normal cellular conditions and is part of the endocytic function of the V-ATPase complex on clathrin-coated vesicles.
 
@@ -36,9 +36,9 @@ The biological significance of the V1H-AP2M1 interaction is established: it is n
 
 Subunit H (NBP1) was originally identified as the binding partner for HIV-1 Nef.
 
-[PMID:9620685 "we identified the Nef binding protein 1 (NBP1), which interacts specifically with Nef in vitro and in vivo. Since it shares sequence similarity with the catalytic subunit of the vacuolar ATPase (V-ATPase) and complements the loss of this VMA13 gene in yeast, NBP1 is the human homolog of Vma13p."]
+[source: PMID:9620685 "we identified the Nef binding protein 1 (NBP1), which interacts specifically with Nef in vitro and in vivo. Since it shares sequence similarity with the catalytic subunit of the vacuolar ATPase (V-ATPase) and complements the loss of this VMA13 gene in yeast, NBP1 is the human homolog of Vma13p."]
 
-[PMID:11179428 "our data demonstrate how Nef contacts the endocytic machinery in the absence of its direct binding to AP-2 and suggest an important role for subunit H of the V-ATPase in viral infectivity."]
+[source: PMID:11179428 "our data demonstrate how Nef contacts the endocytic machinery in the absence of its direct binding to AP-2 and suggest an important role for subunit H of the V-ATPase in viral infectivity."]
 
 The Nef-H interaction hijacks the normal V1H-AP2 endocytic function to force CD4 internalization. This is a consequence of H's role as an adaptor connecting V-ATPase to AP-2.
 

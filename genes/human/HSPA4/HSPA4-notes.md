@@ -47,13 +47,13 @@ Scope: full re-review of P34932 for the HORSE40_HUMAN_PAIR cohort. No ProtNLM2 f
 - `just deep-research-falcon human HSPA4 --fallback perplexity-lite` failed on 2026-10-20: falcon "Failed to authenticate"; perplexity-lite HTTP 401 insufficient_quota. Review proceeded from cached primary literature and PAINT data. Existing `HSPA4-deep-research-manual.md` left untouched.
 
 ### Evolutionary grounding (from interpro/panther/PTHR45639/PTHR45639-paint.tsv)
-- PTN002900795 (GO:0000774 nucleotide-exchange factor) seeds: CGD:CAL0000182153, SGD SSE2 (S000000373), LHS1 (S000001556), SSE1 (S000006027), human HSPH1 (Q92598). The Hsp110/Grp170 clade, which contains HSPA4. IBA sound; also directly shown for Apg2 [PMID:36167183 "During aggregate reactivation, Apg2 performs as a specialized nucleotide exchange factor"].
+- PTN002900795 (GO:0000774 nucleotide-exchange factor) seeds: CGD:CAL0000182153, SGD SSE2 (S000000373), LHS1 (S000001556), SSE1 (S000006027), human HSPH1 (Q92598). The Hsp110/Grp170 clade, which contains HSPA4. IBA sound; also directly shown for Apg2 [source: PMID:36167183 "During aggregate reactivation, Apg2 performs as a specialized nucleotide exchange factor"].
 - PTN000452854 (eukaryotic Hsp110 node): nucleus, cytosol, protein folding.
-- PTN000452648 (canonical Hsp70 node) carries GO:0016887 ATP hydrolysis and GO:0042026 protein refolding. These were NOT propagated to the Hsp110 node; treated as a deliberate PAINT decision. Consistent with [PMID:22990239 "This Hsp110 effect relies on nucleotide exchange, not on ATPase activity"].
+- PTN000452648 (canonical Hsp70 node) carries GO:0016887 ATP hydrolysis and GO:0042026 protein refolding. These were NOT propagated to the Hsp110 node; treated as a deliberate PAINT decision. Consistent with [source: PMID:22990239 "This Hsp110 effect relies on nucleotide exchange, not on ATPase activity"].
 
 ### Decisions (changed from previous version)
 - GO:0016887 ATP hydrolysis (IEA InterPro): UNDECIDED -> MARK_AS_OVER_ANNOTATED (PAINT omission + Hsp110 mechanism).
-- Bare GO:0005515 rows: HSPA8 partner rows (5) -> MODIFY to GO:0030544 Hsp70 protein binding [PMID:36167183 "interacts with the nucleotide binding domain of Hsc70 in a nucleotide-dependent manner"]; EGFR/AGTRAP/APPBP2/POU6F2 HTP rows (6) -> REMOVE (protein-binding policy; not a claim the interactions are false).
+- Bare GO:0005515 rows: HSPA8 partner rows (5) -> MODIFY to GO:0030544 Hsp70 protein binding [source: PMID:36167183 "interacts with the nucleotide binding domain of Hsc70 in a nucleotide-dependent manner"]; EGFR/AGTRAP/APPBP2/POU6F2 HTP rows (6) -> REMOVE (protein-binding policy; not a claim the interactions are false).
 - Cytoplasm IEA -> MODIFY to cytosol; organelle (ARBA) -> MODIFY to nucleus.
 - Nucleus IBA: UNDECIDED -> KEEP_AS_NON_CORE.
 - Response to unfolded protein (NAS, 1993 cloning paper): UNDECIDED -> MARK_AS_OVER_ANNOTATED (sequence-only statement).

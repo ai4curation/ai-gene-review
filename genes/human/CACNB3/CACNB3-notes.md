@@ -19,12 +19,12 @@ ProtNLM2 output was not consulted. Evidence: cached publications, UniProt P54284
 - Family review interpro/panther/PTHR11824/PTHR11824-review.yaml (GO:0005246 family-wide) agrees; no subfamily disagreement.
 
 ### Key evidence
-- Human beta3 modulates VDCC activity in oocytes [PMID:8119293 "The cloned H beta 3 subunit was further expressed in Xenopus oocytes to demonstrate its ability to modulate VDCC activity."]
-- Beta3 with cardiac alpha1 [PMID:7679112 "it increases peak currents, modulates the voltage dependence of activation, and accelerates activation"]
-- Human CaV1.3 and CaV2.2 reconstituted with beta3 [PMID:11160515 "N-type currents, formed from transiently transfected alpha(1B)/alpha(2)delta-1/beta(3)"]
-- Cryo-EM of human CaV2.2 with beta3 [PMID:34234349 "comprising the core α1 and the ancillary α2δ-1 and β3 subunits"]
-- Mouse knockout (ortholog, SF8) [PMID:9751781 "in sympathetic beta3-/- neurons, the L- and N-type current was significantly reduced relative to wt"]; [PMID:12161429 "low expression of N-type calcium channels (alpha1B)"]
-- Channel-independent IP3R interaction in rat Ins-1 cells [PMID:34426509 "Cavβ3 interacts with the IP3 receptor in isolated β-cells, controls IP3-dependent Ca2+-signaling independently of Cav channel functions"]. Recorded as a suggested question, not annotated.
+- Human beta3 modulates VDCC activity in oocytes [source: PMID:8119293 "The cloned H beta 3 subunit was further expressed in Xenopus oocytes to demonstrate its ability to modulate VDCC activity."]
+- Beta3 with cardiac alpha1 [source: PMID:7679112 "it increases peak currents, modulates the voltage dependence of activation, and accelerates activation"]
+- Human CaV1.3 and CaV2.2 reconstituted with beta3 [source: PMID:11160515 "N-type currents, formed from transiently transfected alpha(1B)/alpha(2)delta-1/beta(3)"]
+- Cryo-EM of human CaV2.2 with beta3 [source: PMID:34234349 "comprising the core α1 and the ancillary α2δ-1 and β3 subunits"]
+- Mouse knockout (ortholog, SF8) [source: PMID:9751781 "in sympathetic beta3-/- neurons, the L- and N-type current was significantly reduced relative to wt"]; [source: PMID:12161429 "low expression of N-type calcium channels (alpha1B)"]
+- Channel-independent IP3R interaction in rat Ins-1 cells [source: PMID:34426509 "Cavβ3 interacts with the IP3 receptor in isolated β-cells, controls IP3-dependent Ca2+-signaling independently of Cav channel functions"]. Recorded as a suggested question, not annotated.
 
 ### Changes from the previous version
 - Previous version reused one quote (PMID:8119293) for nearly every row; each row now cites row-appropriate evidence.

@@ -42,18 +42,16 @@ PANTHER 19 tree (proxy leaf Q6ZA27), see RESULTS-rereview.md:
 - Ding et al. 2009 [PMID:19363683] identified 17 rice BURP genes (OsBURP01-17); abstract
   only in cache. UniProt Q6ZA27 cites it for OsBURP12 expression in stems, leaves,
   shoot and panicles.
-- Liu et al. 2014 [PMID:24237159 "The PG1β-like subfamily consists of three members, OsBURP02, OsBURP14 and OsBURP16."]
+- Liu et al. 2014 [source: PMID:24237159 "The PG1β-like subfamily consists of three members, OsBURP02, OsBURP14 and OsBURP16."]
   Under the Ding numbering OsBURP12 is not listed as PG1beta-like, although PANTHER
   places Q6ZA27/B8BAB0 in the same subfamily as OsBURP16 and B8BAB0 has the PG1beta
   FxxY repeat region. Numbering discrepancies between Ding 2009 and UniProt gene names
   are possible (UniProt BURP2, Q6I5W0, is in a different PANTHER family, PTHR31236), so I
   record this as unresolved rather than as a contradiction.
-- OsBURP16 overexpression: [PMID:24237159 "Transgenic rice showed enhanced PG activity and reduced pectin content."]
-- OsEIL2 activates OsBURP14 and OsBURP16 [PMID:32005373 "OsEIL2 binds directly to the promoter of OsBURP14
-and OsBURP16 and activates their transcript levels."]. B8BAB0/OsBURP12 is not
+- OsBURP16 overexpression: [source: PMID:24237159 "Transgenic rice showed enhanced PG activity and reduced pectin content."]
+- OsEIL2 activates OsBURP14 and OsBURP16 [source: PMID:32005373 "OsEIL2 binds directly to the promoter of OsBURP14 and OsBURP16 and activates their transcript levels."]. B8BAB0/OsBURP12 is not
   mentioned.
-- Tomato PG1 beta subunit [PMID:1392611 "a cell wall protein that associates with,
-and apparently regulates, the catalytic PG2 polypeptides"]; mature protein made of
+- Tomato PG1 beta subunit [source: PMID:1392611 "a cell wall protein that associates with, and apparently regulates, the catalytic PG2 polypeptides"]; mature protein made of
   the FTNYGxxGNGGxxx repeat.
 - AtPGL3 (SF10) is in the cell wall and its BURP domain is needed for function
   [PMID:26106400].

@@ -34,40 +34,22 @@ where the human evidence is the same and where it differs.
 ## Molecular function (with provenance)
 
 - Active repressor on Pol II promoters, human data:
-  - MODY9 variant study [PMID:17426099 "R164W segregated with diabetes in the
-    family of the proband and in vitro studies showed that it impairs the
-    repressor activity of PAX4 on the insulin and glucagon promoters"].
-  - Autorepression through its own human promoter [PMID:10967107 "PAX4 itself
-    has at least two high affinity binding sites within the promoter through
-    which it exerts a strong negative autoregulatory effect"].
-  - Isoform 2 antagonises it [PMID:11263967 "PAX4v reversed the wild-type
-    PAX4 mediated repression of the insulin promoter in cotransfection
-    assays"].
-  - Knockdown in EndoC-betaH1 derepresses GCG [PMID:37777536 "loss of PAX4
-    increased GCG transcript by 2.7-fold in shPAX4 EndoC-βH1 cells (Fig. 2h),
-    consistent with PAX4 being a repressor of GCG expression"].
-- Weak or context-dependent activation [PMID:15596543 "Pax4 transactivated the
-  Bcl-xL and c-myc promoters, whereas its diabetes-linked mutant was less
-  efficient"]. So GO:0000981 and GO:0006357 stay as sign-neutral umbrellas, as
+  - MODY9 variant study [source: PMID:17426099 "R164W segregated with diabetes in the family of the proband and in vitro studies showed that it impairs the repressor activity of PAX4 on the insulin and glucagon promoters"].
+  - Autorepression through its own human promoter [source: PMID:10967107 "PAX4 itself has at least two high affinity binding sites within the promoter through which it exerts a strong negative autoregulatory effect"].
+  - Isoform 2 antagonises it [source: PMID:11263967 "PAX4v reversed the wild-type PAX4 mediated repression of the insulin promoter in cotransfection assays"].
+  - Knockdown in EndoC-betaH1 derepresses GCG [source: PMID:37777536 "loss of PAX4 increased GCG transcript by 2.7-fold in shPAX4 EndoC-βH1 cells (Fig. 2h), consistent with PAX4 being a repressor of GCG expression"].
+- Weak or context-dependent activation [source: PMID:15596543 "Pax4 transactivated the Bcl-xL and c-myc promoters, whereas its diabetes-linked mutant was less efficient"]. So GO:0000981 and GO:0006357 stay as sign-neutral umbrellas, as
   in mouse, and GO:0001227 is the core activity.
 - Genome-wide binding: CUT&RUN of overexpressed tagged PAX4 in EndoC-betaH1
-  [PMID:40614820 "Analysis using SEACR [30] identified 1,673 binding peaks"],
-  including the insulin promoter [PMID:40614820 "The binding of PAX4 to the
-  INS gene promoter is direct evidence for the importance of the gene in
-  insulin secretion"]. This is the human evidence for GO:0000978 and chromatin.
+  [source: PMID:40614820 "Analysis using SEACR [30] identified 1,673 binding peaks"],
+  including the insulin promoter [source: PMID:40614820 "The binding of PAX4 to the INS gene promoter is direct evidence for the importance of the gene in insulin secretion"]. This is the human evidence for GO:0000978 and chromatin.
 - HT-SELEX (PMID:28473536) gives the GO:1990837 IDA. PAX4 is not named in the
   main text; the motif is in the supplementary data the curator read.
 
 ## Localization
 
 - Nuclear in every human overexpression system tested:
-  [PMID:40614820 "Western blotting and fluorescent microscope images confirmed
-  nuclear localization and the overexpression of PAX4 in the EndoC-βH1
-  cells"]; [PMID:41475885 "The results showed that WT PAX4 was uniformly
-  distributed in the nucleus"]; [PMID:37777536 "Overexpression of the PAX4
-  variants in AD293 cells confirmed that the p.His192 allele does not prevent
-  nuclear localization"]; [PMID:33009794 "The aberrant PAX4 variants were shown
-  to retain stability and nuclear localization."]. No endogenous-protein
+  [source: PMID:40614820 "Western blotting and fluorescent microscope images confirmed nuclear localization and the overexpression of PAX4 in the EndoC-βH1 cells"]; [source: PMID:41475885 "The results showed that WT PAX4 was uniformly distributed in the nucleus"]; [source: PMID:37777536 "Overexpression of the PAX4 variants in AD293 cells confirmed that the p.His192 allele does not prevent nuclear localization"]; [source: PMID:33009794 "The aberrant PAX4 variants were shown to retain stability and nuclear localization."]. No endogenous-protein
   localization exists; ChIP-grade antibodies are lacking (PMID:40614820).
 - Chromosome (UniProt SL-0468 mapping) is better captured as chromatin, as in
   mouse.
@@ -77,36 +59,23 @@ where the human evidence is the same and where it differs.
 - Mouse: Pax4 is essential (nulls lack beta and delta cells and die).
 - Human: contributes but is not essential.
   - Complete loss in two children gives transient neonatal diabetes
-    [PMID:40614820 "demonstrating that in contrast to mouse models, PAX4 is not
-    essential for the development of human pancreatic beta-cells"].
-  - hiPSC knockout still makes SC-islets [PMID:37777536 "unlike in mouse,
-    PAX4 is not essential for human beta cell differentiation in vitro"], but
-    they are defective [PMID:37777536 "we found that PAX4 deficiency and/or
-    loss-of-function to result in derepression of alpha cell genes, leading to
-    the formation of polyhormonal endocrine cells in vitro, with reduced total
-    insulin content"].
-  - Re-analysis of the knockout endocrine progenitors [PMID:40614820 "human
-    PAX4 expression is important for endocrine cell development and has a key
-    role in directing progenitor cells toward a beta cell fate"], with ARX up
-    [PMID:40614820 "large upregulation of ARX, one of the primary drivers of
-    alpha cell fate specification"].
-  - Gain of function in hESC-derived progenitors [PMID:25483960 "it did reduce
-    the number of glucagon-positive cells and increased the number of
-    unihormonal insulin-positive cells"].
+    [source: PMID:40614820 "demonstrating that in contrast to mouse models, PAX4 is not essential for the development of human pancreatic beta-cells"].
+  - hiPSC knockout still makes SC-islets [source: PMID:37777536 "unlike in mouse, PAX4 is not essential for human beta cell differentiation in vitro"], but
+    they are defective [source: PMID:37777536 "we found that PAX4 deficiency and/or loss-of-function to result in derepression of alpha cell genes, leading to the formation of polyhormonal endocrine cells in vitro, with reduced total insulin content"].
+  - Re-analysis of the knockout endocrine progenitors [source: PMID:40614820 "human PAX4 expression is important for endocrine cell development and has a key role in directing progenitor cells toward a beta cell fate"], with ARX up
+    [source: PMID:40614820 "large upregulation of ARX, one of the primary drivers of alpha cell fate specification"].
+  - Gain of function in hESC-derived progenitors [source: PMID:25483960 "it did reduce the number of glucagon-positive cells and increased the number of unihormonal insulin-positive cells"].
 - The ARX relationship is not uniform in human cells: ARX rises in PAX4-null
   endocrine progenitors (PMID:40614820) and falls with PAX4 overexpression
   (PMID:25483960), but falls with PAX4 knockdown in the EndoC-betaH1 beta-cell
-  line [PMID:37777536 "loss of PAX4 led to a decrease in ARX expression in
-  EndoC-βH1 cells"]. Whether PAX4 binds ARX regulatory DNA in human cells is
+  line [source: PMID:37777536 "loss of PAX4 led to a decrease in ARX expression in EndoC-βH1 cells"]. Whether PAX4 binds ARX regulatory DNA in human cells is
   not shown. Recorded as a knowledge gap.
 - Decision: GO:0003309 IBA and ISS ACCEPT, as in mouse. The human data are
   direct (not only orthology), but they support a contributing role, so the
   core-function text says "biases progenitors toward" rather than "required
   for".
 - R192H (rs2233580) knock-in mice are normal at birth and fail under high-fat
-  diet [PMID:42210309 "Homozygote knock-in mice (Pax4 R192H) exhibited normal
-  pancreatic endocrine development but developed glucose intolerance and
-  impaired insulin secretion when fed a high-fat diet"]. This is mouse data plus
+  diet [source: PMID:42210309 "Homozygote knock-in mice (Pax4 R192H) exhibited normal pancreatic endocrine development but developed glucose intolerance and impaired insulin secretion when fed a high-fat diet"]. This is mouse data plus
   a human cohort association; it supports adult beta-cell maintenance, which
   is not annotated in human GOA. I did not propose a NEW row (no human
   experimental data beyond association; the mouse review treated adult
@@ -118,11 +87,8 @@ where the human evidence is the same and where it differs.
   in adult human small-intestinal organoids. Abstract only in cache. ZNF800
   restrains EEC commitment and directly targets a TF network centred on PAX4.
 - The authors' commentary (full text) gives the PAX4 epistasis result
-  [PMID:38279896 "only the knockout of PAX4 resulted in the reversal of EEC
-  differentiation, shifting from ECs to other rare EEC subtypes"] and
-  [PMID:38279896 "Furthermore, we unveiled a unilateral inhibition of PAX4
-  towards ARX"] and [PMID:38279896 "indicating PAX4 is responsible for EC
-  lineage specification by suppressing other lineages"].
+  [source: PMID:38279896 "only the knockout of PAX4 resulted in the reversal of EEC differentiation, shifting from ECs to other rare EEC subtypes"] and
+  [source: PMID:38279896 "Furthermore, we unveiled a unilateral inhibition of PAX4 towards ARX"] and [source: PMID:38279896 "indicating PAX4 is responsible for EC lineage specification by suppressing other lineages"].
 - GO:7770019 and GO:7770020 were created from this very paper (their GO
   definitions cite PMID:37883554). The three IDA rows (repressor activity,
   negative regulation of EEC differentiation, EC differentiation) are ACCEPT.
@@ -150,13 +116,10 @@ where the human evidence is the same and where it differs.
   PTN000676639 (mammalian PAX4 clade), per
   genes/mouse/Pax4/Pax4-bioinformatics/panther_tree_paths.md (row HGNC:8618).
   The PAX4/PAX6 split is drawn twice below PTN002900580 (Mammalia and
-  Neopterygii), against the single 2R origin [PMID:24951566 "Our synteny
-  analysis showed that Pax4, -6, and -10 originated in the 2R genome
-  duplications early in vertebrate evolution."].
+  Neopterygii), against the single 2R origin [source: PMID:24951566 "Our synteny analysis showed that Pax4, -6, and -10 originated in the 2R genome duplications early in vertebrate evolution."].
 - Human-specific evidence added to the mouse argument:
   - Two children with complete PAX4 loss survive into childhood, and
-    [PMID:40614820 "No extra pancreatic features were reported in either
-    patient."]. In mouse this was borrowed human evidence; here it is the
+    [source: PMID:40614820 "No extra pancreatic features were reported in either patient."]. In mouse this was borrowed human evidence; here it is the
     target species. It is a clinical report, not an ophthalmological or
     neurological examination, so it strengthens but does not settle the eye
     rows.
@@ -190,19 +153,14 @@ where the human evidence is the same and where it differs.
 - GO:0009887 animal organ morphogenesis (TAS, PMID:9480859, a cloning paper):
   not an ancestor of GO:0003309. PAX4 allocates endocrine cell fates; it is
   not known to shape an organ. MARK_AS_OVER_ANNOTATED, as for the mouse TAS row.
-  The cloning abstract itself frames PAX4 as a fate regulator [PMID:9480859
-  "PAX4, a member of the paired box (PAX) gene family, is involved in the
-  mechanism regulating the fate of pancreatic islet endocrine progenitor
-  cells"].
+  The cloning abstract itself frames PAX4 as a fate regulator [source: PMID:9480859 "PAX4, a member of the paired box (PAX) gene family, is involved in the mechanism regulating the fate of pancreatic islet endocrine progenitor cells"].
 
 ## MODY9: contested, not used as functional evidence
 
 - MODY9 (MIM:612225) rests on PMID:17426099 (Thai families; R164W segregated).
 - Later evidence is against PAX4 as a MODY gene:
-  [PMID:35108381 "Variant and gene-level genetic evidence does not support BLK,
-  KLF11, or PAX4 as a cause of MODY."] and, in UK Biobank,
-  [PMID:36208030 "the remaining 4 (CEL, BLK, APPL1 and PAX4) failed both
-  criteria"]. The complete-loss paper agrees that heterozygous variants are
+  [source: PMID:35108381 "Variant and gene-level genetic evidence does not support BLK, KLF11, or PAX4 as a cause of MODY."] and, in UK Biobank,
+  [source: PMID:36208030 "the remaining 4 (CEL, BLK, APPL1 and PAX4) failed both criteria"]. The complete-loss paper agrees that heterozygous variants are
   unlikely to cause MODY but may raise type 2 diabetes risk (PMID:40614820).
 - Case reports and new variants (PMID:36595822, PMID:41475885) report
   heterozygous variants in early-onset diabetes; PMID:41475885 adds that two
@@ -230,9 +188,7 @@ the row is an IBA from a PANTHER/PAINT node, and GO_REF:0000033. It did not hold
 MARK_AS_OVER_ANNOTATED decision, its rationale, the Bgee report, or PMID:19012751 / PMID:24951566.
 Report: `PAX4-hypotheses/function-hypothesis-go-0060041/openscientist.md` (3 iterations).
 
-- Verdict agrees: [file:human/PAX4/PAX4-hypotheses/function-hypothesis-go-0060041/openscientist.md
-  "Over-annotated / weakly supported — the term should NOT be retained as a confident PAX4
-  function."] It recommends a PAINT-level fix or keeping the row as non-core and low-confidence.
+- Verdict agrees: [source: file:human/PAX4/PAX4-hypotheses/function-hypothesis-go-0060041/openscientist.md "Over-annotated / weakly supported — the term should NOT be retained as a confident PAX4 function."] It recommends a PAINT-level fix or keeping the row as non-core and low-confidence.
 - It found the decisive literature itself: the rat photoreceptor paper (PMID:19012751), the human
   complete-loss patients (PMID:40614820) and the Pax4-null ghrelin-cell phenotype (PMID:14970313).
   Spot-checked: the rat paper reports Pax4 "not detectable" in the embryonic or neonatal retina.

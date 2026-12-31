@@ -109,8 +109,7 @@ open-access record), so that paper stays abstract-only.
   ligand-dependent: PlGF induces DNA synthesis in Flt1 cells while VEGF does not [PMID:9467961],
   and VEGF-activated FLT1 is poorly mitogenic [PMID:7929439, PMID:15952180]. `just phylo` places
   FLT1 inside the clade of PAINT node PTN008404985, whose seeds include rat Flt1 as a one-to-one
-  ortholog, so the IBA is not a transfer from unrelated mitogenic RTKs [file:human/FLT1/FLT1-phylo.yaml
-  "FLT1 is inside that clade. By the tree the seeds are 1 one-to-one ortholog and 15 paralogs of FLT1."].
+  ortholog, so the IBA is not a transfer from unrelated mitogenic RTKs [source: file:human/FLT1/FLT1-phylo.yaml "FLT1 is inside that clade. By the tree the seeds are 1 one-to-one ortholog and 15 paralogs of FLT1."].
 - Bare protein binding: VEGFA/PGF partners -> MODIFY to GO:0038085; p85 (PIK3R1) Y2H ->
   MODIFY to GO:0036312; PTPRJ, CBL, CRKL, high-throughput rows -> REMOVE (uninformative).
 - UNDECIDED: PMID:28637396 (miR29a/ADAM12; abstract never mentions FLT1, full text not

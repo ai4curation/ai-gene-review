@@ -47,12 +47,10 @@ KRE2/MNT1/GT15 mannosyltransferases.
 
 ### KNOWN (experimentally, PMID:28101612 — abstract-only in cache; IGI in GOA)
 - MNN14 is an **MNN4 paralog** required for full **N-glycan mannosylphosphorylation** in
-  *S. cerevisiae*. [PMID:28101612 "MNN14 gene, an MNN4 paralog with unknown function, is essential
-  for N-glycan mannosylphosphorylation"]
+  *S. cerevisiae*. [source: PMID:28101612 "MNN14 gene, an MNN4 paralog with unknown function, is essential for N-glycan mannosylphosphorylation"]
 - **Partial redundancy with MNN4:** single deletions leave residual mannosylphosphate; the
   **MNN4+MNN14 double deletion** abolishes N-glycan mannosylphosphorylation.
-  [PMID:28101612 "Double disruption of MNN4 and MNN14 genes was enough to eliminate N-glycan
-  mannosylphosphorylation."]
+  [source: PMID:28101612 "Double disruption of MNN4 and MNN14 genes was enough to eliminate N-glycan mannosylphosphorylation."]
 - Biotechnology relevance: eliminating mannosylphosphate (an och1Δmnn1Δmnn4Δmnn14Δ strain) is a
   step toward human-compatible glycoproteins in yeast. [PMID:28101612 abstract]
 - INDUCTION: expression is repressed by RIM101 [UniProt P40355, "Expression is repressed by RIM101."],
@@ -66,10 +64,7 @@ KRE2/MNT1/GT15 mannosyltransferases.
   mannosylphosphate transferase activity in vitro [PMID:33144549], whereas the close paralog
   MNN4 is curated as an enzyme activator/positive regulator of the Mnn6/Ktr6
   mannosylphosphate transferase and is rate-limiting for mannosylphosphorylation
-  [PMID:9459307 "Although two genes, MNN6 and MNN4, which encode a mannosylphosphate
-  transferase and its putative positive regulator, respectively, are involved in this
-  modification, the amount of Mnn4p has been found to be a limiting factor for
-  mannosylphosphorylation."].
+  [source: PMID:9459307 "Although two genes, MNN6 and MNN4, which encode a mannosylphosphate transferase and its putative positive regulator, respectively, are involved in this modification, the amount of Mnn4p has been found to be a limiting factor for mannosylphosphorylation."].
 - **Direct acceptor positions for MNN14 in vivo are unknown.** Recombinant MNN14 transfers
   mannosyl-phosphate to high-mannose N-glycans in vitro, but which mannose residues/positions
   depend on MNN14 versus MNN4 in the cell remains unresolved.
@@ -99,9 +94,7 @@ outer-chain maturation/modification, so this is an appropriate (if slightly gene
 
 - GO:0000031 mannosylphosphate transferase activity — asserted as a NEW row because Kang
   et al. 2021 directly showed that recombinant soluble MNN14 can transfer mannosyl-phosphate
-  from GDP-mannose to high-mannose N-glycan acceptors [PMID:33144549 "a strategy is
-  established here for the in vitro mannosyl-phosphorylation of high-mannose type N-glycans
-  that utilizes a recombinant Mnn14 protein"].
+  from GDP-mannose to high-mannose N-glycan acceptors [source: PMID:33144549 "a strategy is established here for the in vitro mannosyl-phosphorylation of high-mannose type N-glycans that utilizes a recombinant Mnn14 protein"].
 - GO:0008047 enzyme activator activity — the MF of the paralog MNN4 (IMP:SGD); still not
   asserted for MNN14 because MNN14 itself has intrinsic catalytic activity, and whether it
   also activates Mnn6/Ktr6 in vivo has not been tested.

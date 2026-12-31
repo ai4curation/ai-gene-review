@@ -38,14 +38,11 @@ enzyme.
   beta-oxidation" (Cell Metab 2009; PMID:19254568; full text cached). This is the principal
   fly-specific functional context. Yip2 is one of a set of beta-oxidation genes coordinately
   regulated by the nuclear receptor dHNF4:
-  - [PMID:19254568 "CG5321, CG2107, fatp, yip2, CG9577, CG6178, and Acox57D-d, many of which
-    are predicted to act in β-oxidation"] — up-regulated in starved controls, down in dHNF4
+  - [source: PMID:19254568 "CG5321, CG2107, fatp, yip2, CG9577, CG6178, and Acox57D-d, many of which are predicted to act in β-oxidation"] — up-regulated in starved controls, down in dHNF4
     mutants (transcriptional target evidence, not a direct enzymatic assay of Yip2).
-  - [PMID:19254568 "These include yip2, Acox57D-d, thiolase, scully, and CPTI (carnitine
-    palmitoyltransferase) among the most highly down-regulated genes in fed dHNF4 mutants"].
+  - [source: PMID:19254568 "These include yip2, Acox57D-d, thiolase, scully, and CPTI (carnitine palmitoyltransferase) among the most highly down-regulated genes in fed dHNF4 mutants"].
   - dHNF4 mutants fail to mobilize lipid stores and are starvation-sensitive
-    [PMID:19254568 "dHNF4 mutants are unable to properly mobilize their lipid stores upon
-    nutrient deprivation"]. This places Yip2 in the fly mitochondrial beta-oxidation program
+    [source: PMID:19254568 "dHNF4 mutants are unable to properly mobilize their lipid stores upon nutrient deprivation"]. This places Yip2 in the fly mitochondrial beta-oxidation program
     but does not itself demonstrate Yip2's molecular activity.
   Note: the paper treats yip2 and "thiolase" (CG9149) as separate genes in the list, and
   distinguishes yip2 from "scully" (the fly MFE/HADH-type gene) — Yip2 is the degradative

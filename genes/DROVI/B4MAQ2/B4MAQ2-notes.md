@@ -29,9 +29,9 @@ No ProtNLM2 files were consulted for this re-review.
 - PMID:39098529 (fly Exp5 PAR-CLIP, full text): binds tRNAs, pre-tRNAs, miRNA
   precursors and some mRNAs/lncRNAs. Drosophila lacks Exportin-t. The paper
   cites earlier work showing that Exp5 knockdown lowers tRNA abundance.
-  [PMID:39098529 "In Drosophila, knockdown of Exp5 is shown to reduce the tRNA abundance, indicating its roles in tRNA export (14)."]
+  [source: PMID:39098529 "In Drosophila, knockdown of Exp5 is shown to reduce the tRNA abundance, indicating its roles in tRNA export (14)."]
 - PMID:11777942 (human XPO5): binds RanGTP, shuttles, and exports dsRBD proteins.
-  [PMID:11777942 "Like other known transport receptors, this Kap binds specifically to RanGTP,"]
+  [source: PMID:11777942 "Like other known transport receptors, this Kap binds specifically to RanGTP,"]
 
 ### Changes from the previous review
 - GO:0005049 changed from REMOVE to ACCEPT, and it is now the core MF. The GO

@@ -8,8 +8,7 @@
 - PP_0375 was absent from UniPathway UPA00539 and therefore landed in the
   domain-only orphan bucket. The KT2440 operon paper nevertheless identifies
   PP_0375 as putative `pqqG` by conserved locus and sequence and places it
-  downstream of `pqqE` on the `pqqCDEG` transcript [PMID:27287323, "The pqq
-  gene cluster (pqqFABCDEG) encodes at least two independent transcripts"].
+  downstream of `pqqE` on the `pqqCDEG` transcript [source: PMID:27287323 "The pqq gene cluster (pqqFABCDEG) encodes at least two independent transcripts"].
 - The Pseudomonas fluorescens B16 homolog is named PqqG/PqqM. The primary full
   text says that Tn3-gusA insertions in every named ORF, including `pqqM`,
   abolished PQQ production [source: PMID:18055583 "the Tn 3 - gusA insertions in each ORF abolished PQQ production"]. The study assayed culture filtrate, so it cannot
@@ -21,10 +20,7 @@
 - OpenScientist surfaced the Pseudomonas aeruginosa PA1990/PqqH comparison. A
   reproduced MMseqs2 alignment found 52.2% identity over 597 residues with
   nearly complete coverage. The PA1990 mutant lost extracellular PQQ, while a
-  separate `pqqF` mutant could not produce PQQ [PMID:19902179, "Gene PA1990 of
-  Pseudomonas aeruginosa, located downstream of pqqE and encoding a putative
-  peptidase, was shown to be involved in excretion of PQQ into the culture
-  supernatant."].
+  separate `pqqF` mutant could not produce PQQ [source: PMID:19902179 "Gene PA1990 of Pseudomonas aeruginosa, located downstream of pqqE and encoding a putative peptidase, was shown to be involved in excretion of PQQ into the culture supernatant."].
 - The OpenScientist report further described PA1990 disruption as not blocking
   synthesis. The cached primary abstract only establishes loss of PQQ excretion
   and does not report intracellular PQQ, so that stronger inference was not

@@ -11,9 +11,9 @@ GDF10 (growth/differentiation factor 10), also called BMP-3b, is a secreted,
 disulfide-linked dimeric ligand of the TGF-beta superfamily. In the mature
 C-terminal domain it is ~83% identical to BMP-3 and, like BMP-3, forms a
 divergent subgroup distinct from the osteogenic BMPs
-[PMID:8679252 "In the mature carboxy-terminal domain GDF-10 is more homologous to BMP-3 (83% amino acid sequence identity) than to any other previously identified TGF-beta family member"].
+[source: PMID:8679252 "In the mature carboxy-terminal domain GDF-10 is more homologous to BMP-3 (83% amino acid sequence identity) than to any other previously identified TGF-beta family member"].
 It is expressed in femur, brain, lung, skeletal muscle, pancreas and testis
-[PMID:8670277 "human BMP-3b transcripts were detected primarily in femur, brain, lung, skeletal muscle, pancreas and testis"],
+[source: PMID:8670277 "human BMP-3b transcripts were detected primarily in femur, brain, lung, skeletal muscle, pancreas and testis"],
 and in mouse in uterus, adipose tissue and brain [PMID:8679252].
 
 ## It is an atypical, antagonistic BMP that signals via Smad2/3, not Smad1/5/8
@@ -25,15 +25,15 @@ canonical BMP (Smad1/5/8) signalling.
 - In mouse C2C12 cells, BMP-3b activated activin/TGF-beta-responsive promoters
   and Smad2/3, failed to activate Smad1/5/8, and inhibited BMP-2-induced
   osteoblast markers (Runx2, osteocalcin, type-1 collagen) and Id-1
-  [PMID:22155034 "BMP-3b directly activated Smad2/3 phosphorylation and activin/TGF-β target gene PAI-1 mRNA expression"],
-  [PMID:22155034 "BMP-3b suppressed the expression of osteoblastic markers including Runx2, osteocalcin and type-1 collagen induced by BMP-2, -4, -6 and -7"].
+  [source: PMID:22155034 "BMP-3b directly activated Smad2/3 phosphorylation and activin/TGF-β target gene PAI-1 mRNA expression"],
+  [source: PMID:22155034 "BMP-3b suppressed the expression of osteoblastic markers including Runx2, osteocalcin and type-1 collagen induced by BMP-2, -4, -6 and -7"].
   Its functional receptors were a combination of ALK-4 and ActRIIA, acting
   through receptors other than the BMP type I receptors ALK-2/-3/-6
-  [PMID:22155034 "the activity of BMP-3b was functionally facilitated by a combination of ALK-4 and ActRIIA"],
-  [PMID:22155034 "these BMP-3b effects were mediated via receptors other than ALK-2, -3 and -6"].
+  [source: PMID:22155034 "the activity of BMP-3b was functionally facilitated by a combination of ALK-4 and ActRIIA"],
+  [source: PMID:22155034 "these BMP-3b effects were mediated via receptors other than ALK-2, -3 and -6"].
   Conclusion: "BMP-3b plays an inhibitory role in the process of osteoblast
   differentiation, in which BMP-3b and BMP-2 are mutually antagonistic"
-  [PMID:22155034 "BMP-3b plays an inhibitory role in the process of osteoblast differentiation, in which BMP-3b and BMP-2 are mutually antagonistic"].
+  [source: PMID:22155034 "BMP-3b plays an inhibitory role in the process of osteoblast differentiation, in which BMP-3b and BMP-2 are mutually antagonistic"].
 - Independently, in neurons GDF10 was shown to "signal through TGFβ receptors
   (TGFβR)" and, "Unlike other GDFs, GDF10 signals through TGFβRI and RII and
   downstream transcription factors Smad2/3, and not BMPRI/II and Smad1/5"
@@ -50,13 +50,13 @@ for the batch (LIGANDS_IN_SIGNALING).
 GDF10 is strongly induced in peri-infarct cortical neurons after stroke in mouse,
 non-human primate and human, and is a secreted paracrine signal that initiates
 axonal sprouting and functional recovery
-[PMID:26502261 "GDF10 is a stroke-induced signal for axonal sprouting and functional recovery"],
-[PMID:26502261 "GDF10 promotes axonal outgrowth in vitro in mouse, rat and human neurons through TGFβRI and TGFβRII signaling"].
+[source: PMID:26502261 "GDF10 is a stroke-induced signal for axonal sprouting and functional recovery"],
+[source: PMID:26502261 "GDF10 promotes axonal outgrowth in vitro in mouse, rat and human neurons through TGFβRI and TGFβRII signaling"].
 It acts through TGFβRI/II -> Smad2/3, downregulates PTEN and upregulates PI3K
 signalling, and induces axon-guidance molecules
-[PMID:26502261 "GDF10 downregulated PTEN, upregulated PI3 kinase signaling and induced specific axonal guidance molecules"].
+[source: PMID:26502261 "GDF10 downregulated PTEN, upregulated PI3 kinase signaling and induced specific axonal guidance molecules"].
 Localisation after stroke is extracellular, "as expected of a secreted protein"
-[PMID:26502261 "is seen in the extracellular matrix, as expected of a secreted protein in the peri-infarct cortex"].
+[source: PMID:26502261 "is seen in the extracellular matrix, as expected of a secreted protein in the peri-infarct cortex"].
 
 Participation-test note (CLAUDE.md "Do not add what curators deliberately declined
 to add"): GDF10 is the secreted signal; the neurons perform the axon

@@ -32,15 +32,12 @@ association is peripheral. UniProt also records a region "Required for RYR2 clus
 `PTHR24099:SF7`, inside the midline/MuRF-related E3-ligase family PTHR24099; myospryn lacks the
 RING domain, so it is not an E3 ligase
 [file:interpro/panther/PTHR24099/PTHR24099-entries.csv]. Benson et al. make the point
-explicitly [PMID:28740084 "This similarity does not encompass the RING domain of the midline
-proteins potentially negating the possibility that myospryn is an E3 ubiquitin ligase."].
+explicitly [source: PMID:28740084 "This similarity does not encompass the RING domain of the midline proteins potentially negating the possibility that myospryn is an E3 ubiquitin ligase."].
 
 Expression: skeletal muscle and heart, which UniProt records from PMID:11297942
-[file:human/CMYA5/CMYA5-uniprot.txt "Expressed in skeletal muscle; at a strong level and in
-heart."]; HPA calls the gene "Group enriched (skeletal muscle, tongue)";
+[source: file:human/CMYA5/CMYA5-uniprot.txt "Expressed in skeletal muscle; at a strong level and in heart."]; HPA calls the gene "Group enriched (skeletal muscle, tongue)";
 CMYA5 is among the top 100 most abundant transcripts in human skeletal muscle
-[PMID:28740084 "these data place CMYA5 (myospryn) in the top 100 most highly expressed
-transcripts in skeletal muscle"]. Down-regulated in Duchenne muscular dystrophy muscle
+[source: PMID:28740084 "these data place CMYA5 (myospryn) in the top 100 most highly expressed transcripts in skeletal muscle"]. Down-regulated in Duchenne muscular dystrophy muscle
 [PMID:11297942].
 
 ## Where the existing rows actually come from
@@ -68,28 +65,20 @@ Both propagation sources had to be identified before the rows could be judged.
 PMID:28740084 (Benson et al. 2017, Sci Rep, full text cached) is the single experimental
 source behind three of the five CC terms.
 
-* Species and preparation: [PMID:28740084 "Enzymatically isolated guinea pig ventricular
-  cardiomyocytes were fixed and processed for confocal immunofluorescence microscopy using the
-  indicated antibodies."]
+* Species and preparation: [source: PMID:28740084 "Enzymatically isolated guinea pig ventricular cardiomyocytes were fixed and processed for confocal immunofluorescence microscopy using the indicated antibodies."]
 * Sarcoplasmic reticulum, and specifically the junctional SR:
-  [PMID:28740084 "showed that myospryn is associated with the junctional SR (j-SR) rather than
-  the majority of the longitudinal SR (l-SR) that also contain SERCA2 and sarcalumenin"].
+  [source: PMID:28740084 "showed that myospryn is associated with the junctional SR (j-SR) rather than the majority of the longitudinal SR (l-SR) that also contain SERCA2 and sarcalumenin"].
 * Nucleus — this is the weak one. The paper says
-  [PMID:28740084 "Myospryn immunoreactivity was also present diffusely throughout the myocyte
-  and also in or around the nucleus as described previously"], i.e. *in or around*, which is
+  [source: PMID:28740084 "Myospryn immunoreactivity was also present diffusely throughout the myocyte and also in or around the nucleus as described previously"], i.e. *in or around*, which is
   exactly the ambiguity `GO:0048471` perinuclear region exists to resolve. The same paper's
   heterologous-cell experiment points the other way:
-  [PMID:28740084 "We also observed that minispryn immunoreactivity was found in the nucleus
-  whereas myospryn was apparently excluded."]
-* Z-line: [PMID:28740084 "Punctate myospryn immunoreactivity also overlapped with the
-  continuous α-actinin labelling at the Z-line of the cardiomyocyte"], and in skeletal muscle
-  [PMID:28740084 "In skeletal muscle myospryn (and minispryn) punctate immunoreactivity is
-  observed flanking the Z-line (at the A-I band interface) in close apposition to RyRs"] —
+  [source: PMID:28740084 "We also observed that minispryn immunoreactivity was found in the nucleus whereas myospryn was apparently excluded."]
+* Z-line: [source: PMID:28740084 "Punctate myospryn immunoreactivity also overlapped with the continuous α-actinin labelling at the Z-line of the cardiomyocyte"], and in skeletal muscle
+  [source: PMID:28740084 "In skeletal muscle myospryn (and minispryn) punctate immunoreactivity is observed flanking the Z-line (at the A-I band interface) in close apposition to RyRs"] —
   *flanking*, not at, which matters for the M-band row.
 * The myospryn complex in mouse heart contains RyR2 and minispryn/FSD2 (immunoaffinity
   purification + mass spectrometry), and myospryn clusters RyR2 in COS-7 cells
-  [PMID:28740084 "Myospryn redistributes RyR2 into clusters when co-expressed in heterologous
-  cells whereas minispryn lacks this activity."]. The clustering region was mapped to mouse
+  [source: PMID:28740084 "Myospryn redistributes RyR2 into clusters when co-expressed in heterologous cells whereas minispryn lacks this activity."]. The clustering region was mapped to mouse
   residues 2731-3041.
 
 ## The modern function: the cardiac dyad
@@ -98,33 +87,23 @@ Three papers from the Pu lab establish what CMYA5 is for. All the in vivo work i
 
 * PMID:35449169 (Nat Commun 2022, full text). Proximity proteomics in intact mouse hearts put
   CMYA5 near dyads; it co-localises with RYR2 and is within PLA range of it
-  [PMID:35449169 "Punctate red signal, indicating close proximity of RYR2 and CMYA5, was
-  observed when both RYR2 and CMYA5 antibodies were included, but not with either in
-  isolation."]. `Cmya5` knockout mice lose dyad architecture and jSR positioning
-  [PMID:35449169 "Collectively, these data indicate that CMYA5 is required for dyad
-  architecture and positioning with respect to Z-lines."] and have deranged junctional Ca2+
-  release [PMID:35449169 "KO cardiomyocytes had elevated Ca2+ spark frequency, which was
-  strongly augmented by β-agonist"]. Importantly for two older claims, the same paper reports
-  negative results: [PMID:35449169 "Although CMYA5 has been reported to interact with PKA and
-  titin, we did not observe altered localization of PKA"] and no NFAT3 redistribution, i.e. no
+  [source: PMID:35449169 "Punctate red signal, indicating close proximity of RYR2 and CMYA5, was observed when both RYR2 and CMYA5 antibodies were included, but not with either in isolation."]. `Cmya5` knockout mice lose dyad architecture and jSR positioning
+  [source: PMID:35449169 "Collectively, these data indicate that CMYA5 is required for dyad architecture and positioning with respect to Z-lines."] and have deranged junctional Ca2+
+  release [source: PMID:35449169 "KO cardiomyocytes had elevated Ca2+ spark frequency, which was strongly augmented by β-agonist"]. Importantly for two older claims, the same paper reports
+  negative results: [source: PMID:35449169 "Although CMYA5 has been reported to interact with PKA and titin, we did not observe altered localization of PKA"] and no NFAT3 redistribution, i.e. no
   sign that the calcineurin-NFAT pathway is activated in the knockout heart.
 * PMID:39237710 (Nat Biomed Eng 2024, full text) adds the **only human experimental data on
   this protein beyond cell lines**: endogenous CMYA5 co-immunoprecipitates with RYR2 from human
-  cardiac lysates [PMID:39237710 "In human cardiac lysates, the largest two CMYA5
-  immunoreactive bands co-immunoprecipitated with RYR2 (Supplementary Fig. 1e)."], CMYA5
+  cardiac lysates [source: PMID:39237710 "In human cardiac lysates, the largest two CMYA5 immunoreactive bands co-immunoprecipitated with RYR2 (Supplementary Fig. 1e)."], CMYA5
   protein (not mRNA) is reduced in human dilated-cardiomyopathy ventricles, and human
-  myocardium shows CMYA5 in a Z-line pattern [PMID:39237710 "As in the murine TAC model, CMYA5
-  localization in a Z-line pattern was similar between human HF and control myocardium"]. The
+  myocardium shows CMYA5 in a Z-line pattern [source: PMID:39237710 "As in the murine TAC model, CMYA5 localization in a Z-line pattern was similar between human HF and control myocardium"]. The
   authors' summary is the clearest statement of the molecular role
-  [PMID:39237710 "Together, these data indicate that human DCM and murine TAC share reduced
-  levels of CMYA5 protein capable of binding RYR2 and bridging between cardiac Z-lines and
-  jSR."]. A miniaturised NT+MD9 fusion ("miniCMYA5") delivered by AAV restores dyads in mice
+  [source: PMID:39237710 "Together, these data indicate that human DCM and murine TAC share reduced levels of CMYA5 protein capable of binding RYR2 and bridging between cardiac Z-lines and jSR."]. A miniaturised NT+MD9 fusion ("miniCMYA5") delivered by AAV restores dyads in mice
   and initiates dyad assembly in human iPSC-derived cardiomyocytes.
 * PMID:41115167 (Circulation 2025, research letter, full text). The RYR2-interaction domain
   (CMYA5RID = residues 2731-3041 in the **mouse** numbering used by this series) is sufficient
   for direct channel inhibition
-  [PMID:41115167 "Bacterially produced CMYA5RID but not GFP sharply decreased RYR2 open
-  probability (PO) (Fig. 1E–G), demonstrating that CMYA5RID directly inhibits RYR2 activity."].
+  [source: PMID:41115167 "Bacterially produced CMYA5RID but not GFP sharply decreased RYR2 open probability (PO) (Fig. 1E–G), demonstrating that CMYA5RID directly inhibits RYR2 activity."].
   Overexpression suppresses arrhythmia in Ryr2-R176Q mice and aberrant Ca2+ release in human
   iPSC-CMs carrying RYR2-S404R or RYR2-G3946S. Note the construct and the bilayer assay are
   rodent; the hiPSC-CM work tests the rodent fragment in human cells, not the human protein.
@@ -148,13 +127,10 @@ isolated domain *lowers* RYR2 open probability. So CMYA5 restrains RYR2.
 PMID:30658136 is worth spelling out because it is human-on-human. The Methods clone the CMYA5
 bait from NM_153610 (the human MANE transcript) nt 11648-12279 and desmin from NM_001927
 (human *DES*) nt 174-395; the Results name the bait explicitly
-[PMID:30658136 "However, full-length peripherin and vimentin did not interact with the
-c-terminus region of human myospryn (aa. 3859–4069)"] and report
-[PMID:30658136 "Desmin (aa. 30–103) interacted with myospryn, and the amino acid change did not
-abolish the binding"]. The schizophrenia-associated Pro4063Leu (rs10043986, UniProt
+[source: PMID:30658136 "However, full-length peripherin and vimentin did not interact with the c-terminus region of human myospryn (aa. 3859–4069)"] and report
+[source: PMID:30658136 "Desmin (aa. 30–103) interacted with myospryn, and the amino acid change did not abolish the binding"]. The schizophrenia-associated Pro4063Leu (rs10043986, UniProt
 VAR_042497) sits inside that binding site and the Leu allele binds desmin *more* strongly
-[PMID:30658136 "The major allele (Pro or C allele) showed weaker binding compared to the minor
-allele (Leu or T allele)"], confirmed by SPR. Peripherin and vimentin do not bind, so the
+[source: PMID:30658136 "The major allele (Pro or C allele) showed weaker binding compared to the minor allele (Leu or T allele)"], confirmed by SPR. Peripherin and vimentin do not bind, so the
 specificity is for desmin among type III intermediate filaments. Caveats: fragments, and the
 SPR proteins came from *E. coli* inclusion bodies with no post-translational modification (the
 authors say so).
@@ -208,8 +184,7 @@ filed as a SUSPECTED defect with `requested_change: CHECK`, not as a deletion re
   mechanically. It is not proposed because the evidence is an overexpressed TRIM-like domain in
   C2C12 cells and in transgenic mice, and because the best-powered test since then looked for
   the pathway in the straight knockout and did not find it
-  [PMID:35449169 "measurement of nuclear and cytoplasmic NFAT3 did not support the activation
-  of the hypertrophic calcineurin pathway"]. Recorded as a question instead.
+  [source: PMID:35449169 "measurement of nuclear and cytoplasmic NFAT3 did not support the activation of the hypertrophic calcineurin pathway"]. Recorded as a question instead.
 * **`GO:0060315` negative regulation of ryanodine-sensitive calcium-release channel activity.**
   Comparator check (QuickGO, exact term, taxon 9606): the term has 2 human annotations, CALM1
   and CALM2, both IDA. The proteins that inhibit RYR2 and are annotated for it — FKBP1B and

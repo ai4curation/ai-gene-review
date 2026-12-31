@@ -10,7 +10,7 @@ notes were compiled manually from cached publications and the UniProt record.
 ## Identity and family
 
 - Phosphoglucomutase, EC 5.4.2.2, 546 aa; PANTHER PTHR22573:SF57 (PGM1-type), InterPro
-  IPR005852 alpha-D-glucose-specific PGM [file:ECOLI/pgm/pgm-uniprot.txt "DR   InterPro; IPR005852; PGM_a-D-Glc-sp."].
+  IPR005852 alpha-D-glucose-specific PGM [source: file:ECOLI/pgm/pgm-uniprot.txt "InterPro; IPR005852; PGM_a-D-Glc-sp."].
 - Active-site phosphoserine Ser146 and Mg2+ ligands Asp304/306/308, transferred by
   similarity from rabbit PGM1 (P00949) in UniProt.
 
@@ -23,12 +23,12 @@ notes were compiled manually from cached publications and the UniProt record.
 
 ## Genetics
 
-- Adhya and Schwartz 1971 [PMID:4942754 "Bacteria with strongly depressed phosphoglucomutase (EC 2.7.5.1) activity are found among the mutants of Escherichia coli"]:
+- Adhya and Schwartz 1971 [source: PMID:4942754 "Bacteria with strongly depressed phosphoglucomutase (EC 2.7.5.1) activity are found among the mutants of Escherichia coli"]:
   pgm mutants accumulate amylose on maltose and galactose, "grow poorly on galactose", and
   "amino acid- or glucose-grown pgm mutants are sensitive to phage C21, indicating a deficiency in the biosynthesis of uridine diphosphoglucose or uridine diphosphogalactose, or both."
-- Lu and Kleckner 1994 [PMID:8083177 "pgm deletion mutant strains are deficient in phosphoglucomutase activity."]
+- Lu and Kleckner 1994 [source: PMID:8083177 "pgm deletion mutant strains are deficient in phosphoglucomutase activity."]
   cloned pgm and showed conservation with yeast, rabbit and human PGMs.
-- Hill et al. 2013 [PMID:23935518 "pgm null mutants that are defective in the first step of UDP-glucose biosynthesis"]:
+- Hill et al. 2013 [source: PMID:23935518 "pgm null mutants that are defective in the first step of UDP-glucose biosynthesis"]:
   pgm mutants are ~25% smaller in LB-glucose ("5.66 µm2 while pgm mutants were 4.24 µm2");
   UDP-glucose acts through OpgH, which antagonizes FtsZ assembly. The cell-size phenotype is
   an indirect (signalling) consequence, so no cell-size GO term was proposed.
@@ -36,7 +36,7 @@ notes were compiled manually from cached publications and the UniProt record.
 
 ## Secondary activity
 
-- Patel et al. 2019 [PMID:31589605 "These results suggest that E. coli Pgm is also a bifunctional PGM/PNGM when expressed in B. subtilis."]:
+- Patel et al. 2019 [source: PMID:31589605 "These results suggest that E. coli Pgm is also a bifunctional PGM/PNGM when expressed in B. subtilis."]:
   overexpressed E. coli Pgm suppresses a B. subtilis glmR mutant, dependent on Ser45 (the
   position equivalent to PgcA Gly47). Only heterologous genetic evidence; no NEW
   phosphoglucosamine mutase annotation was proposed for E. coli Pgm.

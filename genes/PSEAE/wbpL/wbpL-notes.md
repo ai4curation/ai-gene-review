@@ -10,17 +10,9 @@ remains the primary functional study.
 - WbpL is a 9-TM polyprenyl-phosphate HexNAc-1-phosphate transferase of the Pfam PF00953
   "Glycos_transf_4" (WecA/MraY) family; PANTHER PTHR22926:SF3 (undecaprenyl-phosphate
   alpha-N-acetylglucosaminyl 1-phosphate transferase subfamily), CDD cd06854 GT_WbpL_WbcO_like.
-- It initiates both O antigens of PAO1 [PMID:9680202 "In this study, chromosomal wbpL mutants
-  were generated that did not express A band or B band, indicating that WbpL initiates the
-  synthesis of both LPS molecules."].
-- Cross-complementation with E. coli WecA [PMID:9680202 "Cross-complementation experiments
-  using WbpL and its homologue, Escherichia coli WecA, demonstrates that WbpL is bifunctional,
-  initiating B-band synthesis with a Fuc2NAc residue and A-band synthesis with either a GlcNAc
-  (N-acetylglucosamine) or GalNAc (N-acetylgalactosamine) residue."].
-- The acceptor is undecaprenyl phosphate [PMID:9680202 "WbpL, a transferase encoded within
-  the B-band biosynthetic cluster, was previously proposed to initiate B-band biosynthesis
-  through the addition of Fuc2NAc (2-acetamido-2,6-dideoxy-D-galactose) to undecaprenol
-  phosphate (Und-P)."]. Like WecA (EC 2.7.8.33), it transfers a sugar-1-phosphate from a
+- It initiates both O antigens of PAO1 [source: PMID:9680202 "In this study, chromosomal wbpL mutants were generated that did not express A band or B band, indicating that WbpL initiates the synthesis of both LPS molecules."].
+- Cross-complementation with E. coli WecA [source: PMID:9680202 "Cross-complementation experiments using WbpL and its homologue, Escherichia coli WecA, demonstrates that WbpL is bifunctional, initiating B-band synthesis with a Fuc2NAc residue and A-band synthesis with either a GlcNAc (N-acetylglucosamine) or GalNAc (N-acetylgalactosamine) residue."].
+- The acceptor is undecaprenyl phosphate [source: PMID:9680202 "WbpL, a transferase encoded within the B-band biosynthetic cluster, was previously proposed to initiate B-band biosynthesis through the addition of Fuc2NAc (2-acetamido-2,6-dideoxy-D-galactose) to undecaprenol phosphate (Und-P)."]. Like WecA (EC 2.7.8.33), it transfers a sugar-1-phosphate from a
   UDP-sugar to Und-P. In GO and EC terms that is a phosphotransferase for substituted phosphate
   groups (GO:0016780), not a glycosyltransferase (GO:0016757), whatever the Pfam family name.
   GO has no term for the Fuc2NAc-1-P or GalNAc-1-P transfer, so GO:0016780 is as specific as

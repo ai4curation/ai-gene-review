@@ -57,12 +57,12 @@ this is a disease/expression association, not a clean GO biological process.
 - Substrate-specificity "rules": SEC62/SEC63 clients share signal peptides with longer but
   less hydrophobic H-regions and lower C-region polarity; a slowly gating signal peptide plus
   a downstream positively charged cluster is decisive for SEC62/SEC63 (and BiP) dependence
-  [PMID:32133789 "those previously unknown substrates share signal peptides (SP) with comparatively longer but less hydrophobic hydrophobic region of SP and lower carboxy-terminal region of SP (C-region) polarity"].
+  [source: PMID:32133789 "those previously unknown substrates share signal peptides (SP) with comparatively longer but less hydrophobic hydrophobic region of SP and lower carboxy-terminal region of SP (C-region) polarity"].
 - 22 novel SEC62/SEC63 substrates identified in intact human cells by unbiased proteomics, in
-  addition to ERj3 [PMID:32133789 "we identified 22 novel Sec62/Sec63 substrates under these in vivo-like conditions"].
+  addition to ERj3 [source: PMID:32133789 "we identified 22 novel Sec62/Sec63 substrates under these in vivo-like conditions"].
 - Two proposed gating models: the SEC62/SEC63 complex may support Sec61 opening either by direct
   interaction with the cytosolic N-terminus of Sec61alpha or via recruitment of BiP to ER-lumenal
-  loop 7 of Sec61alpha [PMID:32133789 "by direct interaction with the cytosolic amino-terminal peptide of Sec61α or via recruitment of BiP and its interaction with the ER-lumenal loop 7 of Sec61α"].
+  loop 7 of Sec61alpha [source: PMID:32133789 "by direct interaction with the cytosolic amino-terminal peptide of Sec61α or via recruitment of BiP and its interaction with the ER-lumenal loop 7 of Sec61α"].
 - SEC62 knockdown proteomics altered steady-state levels of ~329 proteins (208 down, 121 up;
   q<0.05), enriched for cleavable signal-peptide and N-glycosylated proteins (Falcon; cf. PMID:32133789).
 - Calcium / calmodulin role reaffirmed (already in review via PMID:24304694): SEC62 regulates the

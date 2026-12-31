@@ -7,7 +7,7 @@
 
 ## Physiological Roles & Paralog Compensation
 1. **Renal intercalated-cell acid secretion & B2 compensation (`PMID:14585495`, `PMID:16174750`, `PMID:17898041`, `PMID:29993276`)**:
-   - Expressed selectively in kidney and testis/epididymis (not brain, heart, liver, spleen, or lung by Northern blot) [PMID:14585495, "Northern blotting detects a 2.2-kb Atp6v1b1 transcript in the kidney and testis, but not other major organs."].
+   - Expressed selectively in kidney and testis/epididymis (not brain, heart, liver, spleen, or lung by Northern blot) [source: PMID:14585495 "Northern blotting detects a 2.2-kb Atp6v1b1 transcript in the kidney and testis, but not other major organs."].
    - Localizes to apical microvilli/apical plasma membrane of type A intercalated cells, thick ascending limb, macula densa, and distal convoluted tubule [PMID:16174750; PMID:18667600; PMID:29993276], as well as basolateral and apical domains of pendrin-positive non-type A intercalated cells [PMID:14585495; PMID:16174750; PMID:37990364].
    - `Atp6v1b1-/-` mice maintain normal systemic acid-base status on standard diet due to compensatory apical relocalization of the `Atp6v1b2` (B2) paralog in medullary intercalated cells (`27%` baseline H+-ATPase activity retained vs wild type), but develop severe metabolic acidosis upon oral `NH4Cl` acid loading because B2-containing pumps cannot match B1 maximal proton secretion [PMID:16174750; PMID:17898041].
    - Medullary ATP/PGE2 paracrine release (`PMID:24051376`) and downstream collecting-duct ENaC/pendrin/AQP2 remodeling (`PMID:23269648`, `PMID:24051376`, `PMID:37990364`) cause secondary urinary Na+, Cl-, K+, and water wasting in `Atp6v1b1-/-` mice.

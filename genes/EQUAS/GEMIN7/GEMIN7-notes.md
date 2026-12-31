@@ -12,10 +12,10 @@ DONKEY40 cohort review. Unreviewed TrEMBL entry, 206 aa, "Gem-associated protein
 - Donkey 76-206 align ungapped to complete human GEMIN7 (1-131) at 87.79% identity; 75-residue N-terminal extension [file:EQUAS/GEMIN7/GEMIN7-bioinformatics/RESULTS.md].
 
 ## Biology
-- Component of SMN complex; colocalizes with SMN in cytoplasm and gems; binds SMN and Gemin6; binds Sm proteins, especially SmE [PMID:12065586 "Gemin7 is a component of the SMN complex and colocalizes with SMN in the cytoplasm and in gems"].
-- Gemin6-Gemin7 heterodimer with Sm folds, no Sm sequence similarity [PMID:15939020 "Although Gemin6 and Gemin7 have no significant sequence similarity with Sm proteins, both adopt canonical Sm folds."].
-- SMN, Gemin8 and Gemin7 form the centre of the SMN complex [PMID:17178713 "SMN, Gemin8, and Gemin7 in its center"].
-- SMN complex catalyses snRNP core formation [PMID:18984161 "the SMN complex as a catalyst of spliceosomal snRNP formation"].
+- Component of SMN complex; colocalizes with SMN in cytoplasm and gems; binds SMN and Gemin6; binds Sm proteins, especially SmE [source: PMID:12065586 "Gemin7 is a component of the SMN complex and colocalizes with SMN in the cytoplasm and in gems"].
+- Gemin6-Gemin7 heterodimer with Sm folds, no Sm sequence similarity [source: PMID:15939020 "Although Gemin6 and Gemin7 have no significant sequence similarity with Sm proteins, both adopt canonical Sm folds."].
+- SMN, Gemin8 and Gemin7 form the centre of the SMN complex [source: PMID:17178713 "SMN, Gemin8, and Gemin7 in its center"].
+- SMN complex catalyses snRNP core formation [source: PMID:18984161 "the SMN complex as a catalyst of spliceosomal snRNP formation"].
 
 ## Decisions
 - ACCEPT: spliceosomal snRNP assembly, nucleoplasm, cytoplasm, SMN-Sm protein complex, Gemini of Cajal bodies, Sm-like protein family complex.
@@ -38,7 +38,7 @@ ProtNLM2 prediction files were not opened or used.
 ### Evolutionary grounding
 - PANTHER PTHR14679 (GEM-ASSOCIATED PROTEIN 7) has a single subfamily SF1 containing human Q9H840, mouse Q9CWY4, bovine Q17QA0 and S. pombe Gem7 G2TRR1 (interpro/panther/PTHR14679/PTHR14679-entries.csv); the donkey protein is in SF1. No disagreement on subfamily placement (no family review under interpro/panther/PTHR14679 beyond metadata/entries).
 - QuickGO: human GEMIN7 IBA rows (spliceosomal snRNP assembly; Sm-like protein family complex) come from PTN001027441 with donors S. pombe SPBC32F12.16 and human Q9H840. PAINT did not place SMN complex (GO:0032797, human IDA) or RNA binding at the node; treated as deliberate.
-- S. pombe SMN complex contains Gemin2, 6, 7, 8 and Sm proteins; Gemin8 on the SMN platform recruits Gemins 6 and 7 [PMID:33754639 "This creates a central platform onto which Gemin8 binds and recruits Gemins 6 and 7."].
+- S. pombe SMN complex contains Gemin2, 6, 7, 8 and Sm proteins; Gemin8 on the SMN platform recruits Gemins 6 and 7 [source: PMID:33754639 "This creates a central platform onto which Gemin8 binds and recruits Gemins 6 and 7."].
 
 ### Changes vs previous review
 - GO:0120114 Sm-like protein family complex: ACCEPT -> MODIFY to GO:0034719 SMN-Sm protein complex (true but general; specific descendant already carried).

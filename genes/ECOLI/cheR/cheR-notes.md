@@ -16,10 +16,10 @@ Nomenclature: cheX is the old name of cheR (UniProt GN line synonym), so the 197
 (PMID:334749, 353036, 365357, 6782079) are about cheR.
 
 ### Key evidence
-- Activity: [PMID:15916610 "we observed effective assistance in vitro for all three adaptational modifications: methylation, demethylation and deamidation"]
-- Tethering to receptor C-terminus: [PMID:8664291 "The principal locus for binding interactions between the aspartate and serine receptors of escherichia coli and the methyltransferase was found to be in the last five amino acids of the receptor."]; [PMID:10760170 "CheR binds to major chemoreceptors through their C-terminal motif NWETF, which is distinct from the methylation sites."]
-- Adaptation: [PMID:365357 "The results presented here establish a firm relationship between the methylation reaction and sensory adaptation."]
-- Salmonella enzyme: [PMID:3298235 "catalyzes the S-adenosylmethionine-dependent methyl esterification of glutamyl residues in membrane chemoreceptor proteins has been purified to homogeneity"]
+- Activity: [source: PMID:15916610 "we observed effective assistance in vitro for all three adaptational modifications: methylation, demethylation and deamidation"]
+- Tethering to receptor C-terminus: [source: PMID:8664291 "The principal locus for binding interactions between the aspartate and serine receptors of escherichia coli and the methyltransferase was found to be in the last five amino acids of the receptor."]; [source: PMID:10760170 "CheR binds to major chemoreceptors through their C-terminal motif NWETF, which is distinct from the methylation sites."]
+- Adaptation: [source: PMID:365357 "The results presented here establish a firm relationship between the methylation reaction and sensory adaptation."]
+- Salmonella enzyme: [source: PMID:3298235 "catalyzes the S-adenosylmethionine-dependent methyl esterification of glutamyl residues in membrane chemoreceptor proteins has been purified to homogeneity"]
 
 ### Decisions (18 rows)
 - protein binding IPI (Tsr): REMOVE (uninformative; tethering is in core function description).

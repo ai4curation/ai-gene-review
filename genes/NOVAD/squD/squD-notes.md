@@ -7,9 +7,9 @@
 ## Sources
 - Primary paper: Liu et al. 2021 ACS Catal. 11:14740 (DOI 10.1021/acscatal.1c04321), no PMID,
   not cached. UniProt curates FUNCTION/CATALYTIC ACTIVITY from it as Ref.2 (ECO:0000269).
-  [file:NOVAD/squD/squD-uniprot.txt "Catalyzes the oxidative desulfurization of sulfoquinovose to sulfite and 6-dehydro-D-glucose (Ref.2)."]
+  [source: file:NOVAD/squD/squD-uniprot.txt "Catalyzes the oxidative desulfurization of sulfoquinovose to sulfite and 6-dehydro-D-glucose (Ref.2)."]
 - Review PMID:41676062 (full text cached)
-  [PMID:41676062 "In the sulfo-ASMO pathway, the degradation of SQ is initiated by the flavin-dependent alkane sulfonate monooxygenase SquD, which converts SQ to 6-dehydro-D-glucose and sulfite by an oxidative C-S bond cleavage."]
+  [source: PMID:41676062 "In the sulfo-ASMO pathway, the degradation of SQ is initiated by the flavin-dependent alkane sulfonate monooxygenase SquD, which converts SQ to 6-dehydro-D-glucose and sulfite by an oxidative C-S bond cleavage."]
   and SquD pairs with an SsuE-type reductase.
 - Adjacent gene squF (Saro_2444) = 6-dehydroglucose reductase.
 

@@ -8,9 +8,7 @@ MITOCHONDRIAL), per the UniProt `DR PANTHER` lines of each record, and both desc
 from the PAINT nodes PTN000506393 (metalloendopeptidase activity) and PTN000506394
 (mitochondrial inner membrane; protein quality control), as shown in the WITH/FROM
 of the IBA rows. Yeast Oma1 (P36163, SGD:S000001795) is the founding member
-[PMID:12963738 "we describe the identification of a novel conserved metallopeptidase
-that exerts activities overlapping with the m-AAA protease and was therefore termed
-Oma1"]. No ProtNLM2 output was consulted.
+[source: PMID:12963738 "we describe the identification of a novel conserved metallopeptidase that exerts activities overlapping with the m-AAA protease and was therefore termed Oma1"]. No ProtNLM2 output was consulted.
 
 ### Deep research
 

@@ -35,24 +35,18 @@ publications cached in `publications/` (listed below), read directly.
 
 ### Literature (human, experimental)
 
-- Ma et al. 2008 [PMID:18678645 "CSIG interacted with PTEN mRNA in the 5' untranslated
-  region"]; immunofluorescence "human CSIG is predominantly localized in the nucleolus";
+- Ma et al. 2008 [source: PMID:18678645 "CSIG interacted with PTEN mRNA in the 5' untranslated region"]; immunofluorescence "human CSIG is predominantly localized in the nucleolus";
   polysome fraction; PTEN 5'UTR reporter derepressed on knockdown; overexpression delays,
   knockdown accelerates replicative senescence. The full text contains no apoptosis
   experiments, so the GOA IDA "regulation of apoptotic process" keyed to this paper
   probably belongs to PMID:22419112 (UniProt FUNCTION line cites both).
-- Li et al. 2012 [PMID:22419112 "p33ING1-CSIG axis functions as a novel pro-apoptotic
-  regulator in response to DNA damage"]: UV-induced apoptosis via BAX; binds p33ING1.
-- Meng et al. 2006 [PMID:17158916 "Loss of RSL1D1 expression reduces the compartmental
-  size and amount of nucleostemin in the nucleolus"]: Y2H with mouse Rsl1d1, knockdown
+- Li et al. 2012 [source: PMID:22419112 "p33ING1-CSIG axis functions as a novel pro-apoptotic regulator in response to DNA damage"]: UV-induced apoptosis via BAX; binds p33ING1.
+- Meng et al. 2006 [source: PMID:17158916 "Loss of RSL1D1 expression reduces the compartmental size and amount of nucleostemin in the nucleolus"]: Y2H with mouse Rsl1d1, knockdown
   in human U2OS cells.
-- Xie et al. 2016 [PMID:27811966 "CSIG interacts directly with the MDM2 RING finger domain
-  and inhibits MDM2 E3 ubiquitin ligase activity"]; nucleolar retention is RNase
+- Xie et al. 2016 [source: PMID:27811966 "CSIG interacts directly with the MDM2 RING finger domain and inhibits MDM2 E3 ubiquitin ligase activity"]; nucleolar retention is RNase
   sensitive ("the nucleolar localization of CSIG depends on rRNA"); relocates to
   nucleoplasm on nucleolar stress.
-- Li et al. 2021 [PMID:34362424 "RSL1D1 directly interacted with and recruited p53 to HDM2
-  to form a ternary RSL1D1/HDM2/p53 protein complex and thereby enhanced p53
-  ubiquitination and degradation"] -- opposite direction to Xie 2016; also stabilizes
+- Li et al. 2021 [source: PMID:34362424 "RSL1D1 directly interacted with and recruited p53 to HDM2 to form a ternary RSL1D1/HDM2/p53 protein complex and thereby enhanced p53 ubiquitination and degradation"] -- opposite direction to Xie 2016; also stabilizes
   HDM2 mRNA. Follow-up PMID:35597299 maps binding to the p53 DNA-binding domain.
   The MDM2/p53 direction is contested, so no MF/BP term for it is proposed.
 - 3'UTR mRNA stabilization: PPARG [PMID:35940221], FTH1 [PMID:36913375] (both

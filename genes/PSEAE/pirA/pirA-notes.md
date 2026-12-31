@@ -17,14 +17,14 @@ record.
 ## Literature
 
 - Second ferric-enterobactin receptor, redundant with PfeA
-  [PMID:15899402 "a double knock-out mutant of ferrienterobactin receptor encoding gene pfeA (PA 2688) and pirA (PA0931) failed to be stimulated by 4 of the tested synthetic catecholate siderophores whose chemical structures resemble enterobactin"];
-  [PMID:15899402 "Ferric-enterobactin also failed to stimulate growth of the double pfeA-pirA mutant although, like its synthetic analogues, it stimulated growth of the corresponding single mutants."];
-  [PMID:15899402 "Hence, we confirmed that pirA represents a second P. aeruginosa ferric-enterobactin receptor."].
+  [source: PMID:15899402 "a double knock-out mutant of ferrienterobactin receptor encoding gene pfeA (PA 2688) and pirA (PA0931) failed to be stimulated by 4 of the tested synthetic catecholate siderophores whose chemical structures resemble enterobactin"];
+  [source: PMID:15899402 "Ferric-enterobactin also failed to stimulate growth of the double pfeA-pirA mutant although, like its synthetic analogues, it stimulated growth of the corresponding single mutants."];
+  [source: PMID:15899402 "Hence, we confirmed that pirA represents a second P. aeruginosa ferric-enterobactin receptor."].
 - Imports catecholamine-chelated iron (l-DOPA, norepinephrine preference)
-  [PMID:33350053 "Bacterial growth assays under strong iron-restricted conditions and with numerous mutants showed that the TBDTs involved are PiuA and PirA."];
-  [PMID:33350053 "whereas PirA specificity appeared to be higher for l-DOPA and norepinephrine"].
+  [source: PMID:33350053 "Bacterial growth assays under strong iron-restricted conditions and with numerous mutants showed that the TBDTs involved are PiuA and PirA."];
+  [source: PMID:33350053 "whereas PirA specificity appeared to be higher for l-DOPA and norepinephrine"].
 - Entry route for siderophore-monobactam conjugates; structure solved
-  [PMID:28137795 "The crystal structures of PiuA and PirA from A. baumannii and their orthologues from P. aeruginosa were determined."].
+  [source: PMID:28137795 "The crystal structures of PiuA and PirA from A. baumannii and their orthologues from P. aeruginosa were determined."].
 
 ## Annotation decisions
 

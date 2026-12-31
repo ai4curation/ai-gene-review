@@ -10,25 +10,19 @@ PfRH2b is a very large reticulocyte-binding-like merozoite ligand. The first
 study found a pair of high-molecular-mass P. falciparum homologs of P. vivax
 RBP1/RBP2, placed them at the merozoite apical end, and saw antibody inhibition
 of erythrocyte invasion even though mature-RBC/reticulocyte binding was not yet
-detectable in that assay [PMID:11160005, "Antibodies to these proteins can
-inhibit merozoite invasion of RBCs."]. Taylor et al. then showed
+detectable in that assay [source: PMID:11160005 "Antibodies to these proteins can inhibit merozoite invasion of RBCs."]. Taylor et al. then showed
 strain-variable PfRh1/PfRh2a/PfRh2b expression and localized PfRh2b in 3D7 late
 schizonts and merozoites to apical organelles and the apical surface
-[PMID:12228308, "The PfRH1, PfRH2a, and PfRH2b proteins are expressed in late
-schizonts and merozoites and are located in apical organelles and on the apical
-surface."].
+[source: PMID:12228308 "The PfRH1, PfRH2a, and PfRH2b proteins are expressed in late schizonts and merozoites and are located in apical organelles and on the apical surface."].
 
 Duraisingh et al. disrupted RH2b and showed that it mediates a discrete
-erythrocyte invasion pathway [PMID:12606570, "Targeted gene disruption shows
-that PfRh2b mediates a novel invasion pathway and that it functions
-independently of other related proteins."]. Triglia et al. later showed that the
+erythrocyte invasion pathway [source: PMID:12606570 "Targeted gene disruption shows that PfRh2b mediates a novel invasion pathway and that it functions independently of other related proteins."]. Triglia et al. later showed that the
 full-length PfRh2a/b precursors are cleaved to an N-terminal 85 kDa product plus
 large C-terminal products, that the RH2b 297 kDa product forms a complex with
 the 85 kDa fragment, and that these complexes are shed into culture supernatant
 during invasion. The 85 kDa fragment and a 15 kDa rRh215 fragment bind
 erythrocytes, and anti-rRh215 antibodies block invasion by RH2b-expressing
-parasites but not by RH2b-disrupted parasites [PMID:21698217, "Antibodies to
-rRh215 block invasion mediated by PfRh2b but not PfRh2a in 3D7 parasites."].
+parasites but not by RH2b-disrupted parasites [source: PMID:21698217 "Antibodies to rRh215 block invasion mediated by PfRh2b but not PfRh2a in 3D7 parasites."].
 They also report that the large 285/297 kDa C-terminal fragments did not bind
 erythrocytes in those assays, and propose that the C-terminal fragment instead
 scaffolds the 85 kDa binding domain.
@@ -36,8 +30,7 @@ scaffolds the 85 kDa binding domain.
 Aniweh et al. specifically connected processed RH2b fragments to
 chymotrypsin-sensitive RBC surface receptor binding, host-symbiont
 tight-junction tracking, and the Ca2+/EBA175 step of merozoite invasion
-[PMID:27438226, "mAbs binding to PfRH2b block merozoites intracellular Ca2+
-signal necessary for EBA175 surface expression."]. The top-level description
+[source: PMID:27438226 "mAbs binding to PfRH2b block merozoites intracellular Ca2+ signal necessary for EBA175 surface expression."]. The top-level description
 and core function therefore frame the signal cautiously: RH2b binding is
 upstream of the Ca2+ signal and EBA175 surface exposure, but the direct receptor
 remains unidentified. Because the cached 2016 paper is abstract-only, its claim

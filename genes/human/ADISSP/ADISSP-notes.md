@@ -122,23 +122,13 @@ protein *is* secreted, by a non-classical route, and this is measured rather tha
   `FT   CHAIN           2..174` with `/note="N-acetylalanine"` at residue 2 from mass spectrometry
   (`ECO:0007744|PubMed:22814378`), i.e. the initiator Met is removed and residue 2 becomes the
   N-terminus — not the topology of a protein whose signal peptide has been cleaved.
-- Endogenous protein is in the medium: [PMID:36496438 "we were able to detect endogenous Adissp
-  present in conditioned medium of mouse brown adipocyte culture"], and a Flag knock-in at the
-  native locus puts the tag on the endogenous protein [PMID:36496438 "When probed with a Flag
-  antibody, Adissp-Flag was detected in conditioned medium of differentiated knock-in adipocytes"].
-- The route is non-classical, with an internal control: [PMID:36496438 "While adiponectin secretion
-  was inhibited by brefeldin A and monensin as expected, Adissp secretion was instead increased"],
-  the authors noting [PMID:36496438 "It has been reported that brefeldin A and monensin enhance the
-  secretion of non-classically secreted proteins IL-1β and migration inhibitory factor"].
+- Endogenous protein is in the medium: [source: PMID:36496438 "we were able to detect endogenous Adissp present in conditioned medium of mouse brown adipocyte culture"], and a Flag knock-in at the
+  native locus puts the tag on the endogenous protein [source: PMID:36496438 "When probed with a Flag antibody, Adissp-Flag was detected in conditioned medium of differentiated knock-in adipocytes"].
+- The route is non-classical, with an internal control: [source: PMID:36496438 "While adiponectin secretion was inhibited by brefeldin A and monensin as expected, Adissp secretion was instead increased"],
+  the authors noting [source: PMID:36496438 "It has been reported that brefeldin A and monensin enhance the secretion of non-classically secreted proteins IL-1β and migration inhibitory factor"].
 - Third, independent line: to purify secreted protein the authors had to add a signal peptide that
-  the protein does not have [PMID:36496438 "To increase the yield and facilitate the purification of
-  secreted Adissp, we added a signal peptide at the N-terminus of Adissp and a 6×His tag at its
-  C-terminus"].
-- The **human** protein specifically was shown to leave a cell [PMID:36496438 "this injection
-  resulted in acute expression of ADISSP in the liver and its secretion into circulation with a
-  concentration of about 0.45 μg/mL"], and the 2026 follow-up states [PMID:42030391 "Adissp is
-  efficiently secreted by both mouse and human adipocytes (24, 25) and is present in human
-  circulation (26, 27) (The human Protein Atlas)."].
+  the protein does not have [source: PMID:36496438 "To increase the yield and facilitate the purification of secreted Adissp, we added a signal peptide at the N-terminus of Adissp and a 6×His tag at its C-terminus"].
+- The **human** protein specifically was shown to leave a cell [source: PMID:36496438 "this injection resulted in acute expression of ADISSP in the liver and its secretion into circulation with a concentration of about 0.45 μg/mL"], and the 2026 follow-up states [source: PMID:42030391 "Adissp is efficiently secreted by both mouse and human adipocytes (24, 25) and is present in human circulation (26, 27) (The human Protein Atlas)."].
 
 This matters twice over. It makes the `GO:0005576` rows well founded rather than
 prediction-derived, and it **defuses a topological argument I would otherwise have made** against
@@ -171,17 +161,12 @@ reviewer on PR #2340 pushed on precisely that gap.**
 What PMID:36496438 measures, well: cAMP rises in transgenic inguinal WAT and falls in the
 adipose-specific knockout; PKA substrate and HSL phosphorylation move both ways; purified protein
 activates PKA dose- and time-dependently; labelled protein binds the adipocyte surface competably
-[PMID:36496438 "a specific binding of Adissp to adipose tissue sections was detected, which can be
-competed away by incubation with Adissp-containing conditioned medium"]. Both directions in one
-sentence: [PMID:36496438 "Adipose-specific Adissp deletion decreases cAMP content and PKA activity,
-suppresses inguinal WAT browning, and leads to HFD-induced obesity and hyperglycemia"].
+[source: PMID:36496438 "a specific binding of Adissp to adipose tissue sections was detected, which can be competed away by incubation with Adissp-containing conditioned medium"]. Both directions in one
+sentence: [source: PMID:36496438 "Adipose-specific Adissp deletion decreases cAMP content and PKA activity, suppresses inguinal WAT browning, and leads to HFD-induced obesity and hyperglycemia"].
 
 What it does not measure: that the receptor is a G-protein-coupled receptor. The authors call it
-putative throughout [PMID:36496438 "Together, our data suggest that Adissp activates PKA signaling
-through binding to a putative receptor at adipocyte surface"], and the entire G-protein link is one
-experiment [PMID:36496438 "induction of Ucp1 expression by Adissp was reduced by a merely 2-h
-treatment with the PKA inhibitor H89 and was blocked by Melittin, an inhibitor for Gαs subunit of
-the heterotrimeric G protein"] — melittin, a membrane-active bee-venom peptide, at 1 µM for 24 h,
+putative throughout [source: PMID:36496438 "Together, our data suggest that Adissp activates PKA signaling through binding to a putative receptor at adipocyte surface"], and the entire G-protein link is one
+experiment [source: PMID:36496438 "induction of Ucp1 expression by Adissp was reduced by a merely 2-h treatment with the PKA inhibitor H89 and was blocked by Melittin, an inhibitor for Gαs subunit of the heterotrimeric G protein"] — melittin, a membrane-active bee-venom peptide, at 1 µM for 24 h,
 n = 3.
 
 Four candidate homes were then evaluated and three rejected; the resolution is `MODIFY` to
@@ -217,9 +202,7 @@ The cleanest defect on the gene, and it is decidable from the definitions plus t
   IκB to the RelA-containing dimer.
 
 PMID:32024300 measures phospho-IKK, phospho-IκB and phospho-p65 (RelA), in both directions
-[PMID:32024300 "with C20orf27 overexpression in HCT15 and DLD-1 cells, the expression of p-TGFβR1,
-p-TAK1, p-IKK, p-IĸB, and p-p65 was increased"] and [PMID:32024300 "in HT29 and SW480 cells with
-C20orf27 silencing, p-TGFβR1, p-TAK1, p-IKK, p-IĸB, and p-p65 expressions were reduced"]. NIK,
+[source: PMID:32024300 "with C20orf27 overexpression in HCT15 and DLD-1 cells, the expression of p-TGFβR1, p-TAK1, p-IKK, p-IĸB, and p-p65 was increased"] and [source: PMID:32024300 "in HT29 and SW480 cells with C20orf27 silencing, p-TGFβR1, p-TAK1, p-IKK, p-IĸB, and p-p65 expressions were reduced"]. NIK,
 p100/p52 and RelB appear nowhere in the paper. Those are canonical markers exclusively.
 
 Sibling-versus-ancestor test run rather than assumed: the `is_a`/`part_of` ancestor closures of
@@ -241,8 +224,7 @@ propagation failure of any kind — there is no WITH/FROM and no source to inspe
 `GO:0008157` is the only molecular function ADISSP has, and the only one mouse Adissp has either
 (checked: QuickGO returns 1 MF annotation for Q9GZN8 and 2 for Q9D1K7, all `GO:0008157`).
 
-The cited evidence is a CoIP between two transfected tagged plasmids [PMID:32024300 "the C20orf27
-and PP1c plasmids with the marker were transfected into HCT15 and DLD-1 cells"], which is not a
+The cited evidence is a CoIP between two transfected tagged plasmids [source: PMID:32024300 "the C20orf27 and PP1c plasmids with the marker were transfected into HCT15 and DLD-1 cells"], which is not a
 direct assay at native levels; for a physical interaction the code should be IPI with the partner
 in WITH/FROM, and this row's WITH/FROM is empty.
 

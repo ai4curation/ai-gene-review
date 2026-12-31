@@ -5,7 +5,7 @@
 Context: sole worm NudE/NDEL family member; comparative for `modules/nucleokinesis.yaml` and `modules/linc_complex.yaml` (UNC-83 KASH recruits NUD-2).
 
 Key evidence
-- UNC-83 (KASH) binds NUD-2 C terminus and recruits it to the NE (HeLa co-expression; worm IF uninformative); nud-2(ok949) hyp7 nuclear migration defect (1.2%), enhanced with bicd-1 (14.2%); NUD-2/LIS-1 module parallel to BICD-1/EGAL-1/DLC-1 [PMID:20005871 "These data demonstrate that UNC-83 recruits NUD-2 to the nuclear envelope through a direct interaction in vivo."].
+- UNC-83 (KASH) binds NUD-2 C terminus and recruits it to the NE (HeLa co-expression; worm IF uninformative); nud-2(ok949) hyp7 nuclear migration defect (1.2%), enhanced with bicd-1 (14.2%); NUD-2/LIS-1 module parallel to BICD-1/EGAL-1/DLC-1 [source: PMID:20005871 "These data demonstrate that UNC-83 recruits NUD-2 to the nuclear envelope through a direct interaction in vivo."].
 - P-cell nuclear migration through constrictions: dynein via UNC-83 central; nud-2;bicd-1 failed migrations and GABA neuron loss [PMID:27697906].
 - Kinetochore: recruited by CENP-F-like HCP-1/2; sustains kinetochore dynein; delayed attachments, chromatin bridges; dispensable for centrosome separation, pronuclear migration, spindle positioning; synthetic with partial lis-1 RNAi [PMID:29192061].
 - Spindle-region accumulation pre-NEBD via C-terminal helix; retention of dynein regulators [PMID:35817834].

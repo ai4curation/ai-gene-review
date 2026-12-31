@@ -17,23 +17,23 @@
 
 - CifR was identified as the repressor of cif, the secreted epoxide hydrolase
   virulence factor that reduces apical CFTR
-  [PMID:18458065 "We show that the predicted TetR family transcriptional repressor encoded by the PA2931 gene, which is immediately adjacent to and divergently transcribed from the cif-containing, three-gene operon, negatively regulates cif gene expression by binding to the promoter region immediately upstream of the cif-containing operon."]
+  [source: PMID:18458065 "We show that the predicted TetR family transcriptional repressor encoded by the PA2931 gene, which is immediately adjacent to and divergently transcribed from the cif-containing, three-gene operon, negatively regulates cif gene expression by binding to the promoter region immediately upstream of the cif-containing operon."]
   and the DNA complex is released by the epoxide epibromohydrin
-  [PMID:18458065 "Furthermore, this protein-DNA interaction is disrupted by the epoxide EBH in vitro, suggesting that the binding of EBH by the PA2931 protein product drives the disassociation from its DNA-binding site."]
+  [source: PMID:18458065 "Furthermore, this protein-DNA interaction is disrupted by the epoxide EBH in vitro, suggesting that the binding of EBH by the PA2931 protein product drives the disassociation from its DNA-binding site."]
 - Two operators in the cifR-morB intergenic region, mapped by EMSA and
   chromosomal mutagenesis, controlling both divergent transcripts
-  [PMID:22843844 "We identified two sites of CifR binding in the intergenic space between cifR and morB, the first gene in the operon containing the cif gene."]
-  [PMID:22843844 "Mutagenesis of these binding sites resulted in a loss of DNA binding in vitro, and mutation of one of these sites in vivo resulted in an increase in transcription of both the cif and cifR genes."]
+  [source: PMID:22843844 "We identified two sites of CifR binding in the intergenic space between cifR and morB, the first gene in the operon containing the cif gene."]
+  [source: PMID:22843844 "Mutagenesis of these binding sites resulted in a loss of DNA binding in vitro, and mutation of one of these sites in vivo resulted in an increase in transcription of both the cif and cifR genes."]
   So CifR represses its own gene as well as the cif operon
-  [PMID:22843844 "Mutagenesis of the operator proximal to morB resulted in an increase in expression of both the cif and cifR transcripts, suggesting that both sites are required for complete repression of each of these genes."]
+  [source: PMID:22843844 "Mutagenesis of the operator proximal to morB resulted in an increase in expression of both the cif and cifR transcripts, suggesting that both sites are required for complete repression of each of these genes."]
 - Structures of CifR alone and bound to operator DNA, with Cys107 as the
   epoxide-sensing residue
-  [PMID:39413156 "We present here the first molecular structures of CifR alone and in complex with operator DNA, resolved in a single crystal lattice."]
-  [PMID:39413156 "We also determined that cysteine residue Cys107 is critical for epoxide sensing and DNA release."]
-  [PMID:39413156 "Despite the length of the operator sequence, the overall structure turned out to involve a single CifR dimer binding per operator site, with unusual protein:DNA contacts at the periphery."]
-  [PMID:39413156 "Furthermore, EBH disrupts CifR binding to the intergenic promoter region, permitting transcription of cifR and the three divergently transcribed genes including cif ( 16 , 18 ) (Figure 1; bottom row)."]
+  [source: PMID:39413156 "We present here the first molecular structures of CifR alone and in complex with operator DNA, resolved in a single crystal lattice."]
+  [source: PMID:39413156 "We also determined that cysteine residue Cys107 is critical for epoxide sensing and DNA release."]
+  [source: PMID:39413156 "Despite the length of the operator sequence, the overall structure turned out to involve a single CifR dimer binding per operator site, with unusual protein:DNA contacts at the periphery."]
+  [source: PMID:39413156 "Furthermore, EBH disrupts CifR binding to the intergenic promoter region, permitting transcription of cifR and the three divergently transcribed genes including cif ( 16 , 18 ) (Figure 1; bottom row)."]
 - CifR is described as the first epoxide-sensing bacterial transcription factor
-  [PMID:39413156 "CifR represents the first reported epoxide-sensing bacterial transcriptional regulator, but neither its interaction with cognate operator sequences nor the mechanism of activation has been investigated."]
+  [source: PMID:39413156 "CifR represents the first reported epoxide-sensing bacterial transcriptional regulator, but neither its interaction with cognate operator sequences nor the mechanism of activation has been investigated."]
 - See genes/PSEAE/cif (reviewed separately) for the regulated target.
 
 ## PAINT node PTN002934616

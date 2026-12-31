@@ -6,7 +6,7 @@ The reviewed human product O75197 is a 1,615-residue precursor and type-I
 single-pass membrane protein. UniProt places the signal peptide at residues
 1-31, the extracellular region at 32-1384, the transmembrane helix at
 1385-1407, and the cytoplasmic tail at 1408-1615
-[file:human/LRP5/LRP5-uniprot.txt, "FT   SIGNAL          1..31"; "FT   TOPO_DOM        32..1384"; "FT   TRANSMEM        1385..1407"; "FT   TOPO_DOM        1408..1615"].
+[source: file:human/LRP5/LRP5-uniprot.txt "SIGNAL 1..31"] [source: file:human/LRP5/LRP5-uniprot.txt "TOPO_DOM 32..1384"] [source: file:human/LRP5/LRP5-uniprot.txt "TRANSMEM 1385..1407"] [source: file:human/LRP5/LRP5-uniprot.txt "TOPO_DOM 1408..1615"].
 The original human cloning paper likewise reports that the osteoblast-library
 cDNA "encoded a 1,615 amino acids protein designated as LR3"
 [PMID:9790987]. No normal alternative products are curated in the current
