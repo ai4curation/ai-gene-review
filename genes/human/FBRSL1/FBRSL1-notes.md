@@ -6,7 +6,7 @@
 - **PANTHER 19.0 classification**: `PANTHER:PTHR14429:SF20` (*FIBROSIN-1-LIKE PROTEIN*, clade `PTN002683517`, 20 vertebrate leaves), the closest vertebrate ohnolog sister clade to `AUTS2` (`PTHR14429:SF5`).
 - **Sequence features from `PTHR14429-bioinformatics/RESULTS.md`**:
   - Preserves the N-terminal acidic-hydrophobic `ncPRC1.3/1.5` interaction helix (`aa 71-104` in `Q9HCM7`) and the C-terminal `AUTS2`/Taybridge homology domain containing the 100%-conserved vertebrate `Trp591-Cys592` dyad (`auts2_exon14_wc_dyad`).
-  - Diverges sharply from `AUTS2` at the `HX`-repeat `EP300`-recruitment motif (`hx_ht_p300_motif`): whereas all 20 `AUTS2` (`SF5`) leaves retain `Thr534` and `Thr538` within a tri-`HT` motif (`HQHQHQHQHTHQHTHQHT`), human `FBRSL1` lacks the upstream `PPPY` motif (`505-508`) and carries glutamine substitutions (`Gln451` and `Gln455` in `HQHQHQHQHQHSHPNQPA`) at the aligned positions (`negative_controls` in `PTHR14429-review.yaml`).
+  - Diverges sharply from `AUTS2` at the `HX`-repeat `EP300`-recruitment motif (`hx_ht_p300_motif`): whereas all 20 `AUTS2` (`SF5`) leaves retain `Thr534` and `Thr538` within a tri-`HT` motif (`HQHQHQHQHTHQHTHQHT`), human `FBRSL1` lacks the upstream `PPPY` motif (`PGAL` at native `aa 431–434`) and carries frame-shifted glutamine substitutions (`Gln451` and `Gln455` in native `aa 441–460` `QHQHTHQHTHQHTHQHQHTF`, PANTHER-aligned window `HQHTHQHTHQHTHQHQHT`) at the aligned positions (`negative_controls` in `PTHR14429-review.yaml`).
 
 ## Isoform biology and missing UniProt alternative products
 
