@@ -142,9 +142,25 @@ a lot of work, and the rows split cleanly in two by what seeds it:
   and simply do not exist in the 79-species clade below the node — budding yeast
   has two paralogues, not five.
 
-`GO:0005657` is the one of the four I kept (non-core): the IBA's own grounding is
-weak, but the fork/gap role is independently established [PMID:16966380;
-PMID:36749784], so the location claim survives on other evidence.
+`GO:0005657` goes the same way as the other three, as `MARK_AS_OVER_ANNOTATED`
+rather than `REMOVE`. The fork/gap *role* is independently established
+[PMID:16966380; PMID:36749784] — that part is not in doubt — but the row is a
+component claim with `is_active_in`, and nothing shows the heterodimer acting at
+the fork junction. Its substrates are resected double-strand-break ends and
+post-replicative gaps. The phenotypic evidence does not discriminate: the paper
+itself offers both readings
+[source: PMID:16966380 "which is likely due to the slower recovery of stalled replication forks or the slower repair of replication-associated DNA damage"],
+and the second is recombinational repair away from the fork. Rtt107/Esc4 does not
+supply a location either — the fork association is proposed for *Esc4*
+[source: PMID:16569515 "we propose that Esc4 associates with ssDNA of stalled forks and acts as a scaffolding protein to recruit and/or modulate the function of other proteins required to reinitiate DNA synthesis"],
+and Rad55's presence at a fork is the hypothesis, not the observation. Keeping a
+fork localisation on the same lone-human-seed node that the BCDX2 and
+crossover-junction rows were removed on would have been inconsistent. The two
+facts from the extract that run the other way (the one-to-one ortholog call and
+`seeds_on_target_branch: 1`) are quoted on the row and answered there: both bear
+on inheritance of the family function, which this review keeps as core, and
+neither says where in the nucleus the activity happens. `GO:0006281`,
+`GO:0000730` and the nucleus rows carry the real content.
 
 ## Decisions taken
 
