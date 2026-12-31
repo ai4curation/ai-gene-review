@@ -6,21 +6,21 @@
 - DOIs resolved to PMIDs with the PubMed MCP (31420535, 22706284, 27230377, 39140702).
 
 ## Identity and localization
-- Gene identified with its twin POLLUX as a common symbiosis gene [PMID:15616514 "CASTOR and POLLUX, that are indispensable for microbial admission into plant cells and act upstream of intracellular calcium spiking"].
-- The plastid localization in that paper came from overexpressed fusions. Native protein is at the nuclear envelope [PMID:19106374 "Immunogold labeling localized the endogenous CASTOR protein to the nuclear envelope of Lotus root cells."]. Inner versus outer membrane could not be resolved [PMID:19106374 "we could not determine whether CASTOR resides in the inner or outer membrane of the nuclear envelope or in both"].
-- CASTOR and POLLUX form separate homocomplexes [PMID:19106374 "CASTOR and POLLUX form two independent homocomplexes in planta"].
+- Gene identified with its twin POLLUX as a common symbiosis gene [source: PMID:15616514 "CASTOR and POLLUX, that are indispensable for microbial admission into plant cells and act upstream of intracellular calcium spiking"].
+- The plastid localization in that paper came from overexpressed fusions. Native protein is at the nuclear envelope [source: PMID:19106374 "Immunogold labeling localized the endogenous CASTOR protein to the nuclear envelope of Lotus root cells."]. Inner versus outer membrane could not be resolved [source: PMID:19106374 "we could not determine whether CASTOR resides in the inner or outer membrane of the nuclear envelope or in both"].
+- CASTOR and POLLUX form separate homocomplexes [source: PMID:19106374 "CASTOR and POLLUX form two independent homocomplexes in planta"].
 
 ## Channel activity: the K+ vs Ca2+ debate
-- Full-length CASTOR in bilayers: 260 pS, weak cation selectivity, K+ preferred [PMID:19106374 "a weak preference of CASTOR for cations such as potassium over anions"]. The authors infer K+ is the main ion in vivo and propose a counter-ion or membrane-potential role [PMID:19106374 "compensate the charge release during the calcium efflux as counter ion channels"].
-- Kim et al. 2019: a truncated, plasma-membrane-targeted pore construct (CASTOR-2TM) is Ca2+-selective and Ca2+-activated [PMID:31420535 "CASTOR from Lotus japonicus is a highly selective Ca2+ channel whose activation requires cytosolic/nucleosolic Ca2+, contrary to the previous suggestion of it being a K+ channel"]. The RCK gating-ring structure and the nodulation-rescue failure of Ca2+-site mutants are solid.
-- CNGC15 is the nuclear-envelope Ca2+ channel and complexes with the K+-permeable DMI1 [PMID:27230377 "the cyclic nucleotide-gated channels form a complex with the postassium-permeable channel, which modulates nuclear Ca(2+) release"].
-- 2024 review: the question is still open [PMID:39140702 "important questions remain, including the exact function of the DMI1 channel"].
+- Full-length CASTOR in bilayers: 260 pS, weak cation selectivity, K+ preferred [source: PMID:19106374 "a weak preference of CASTOR for cations such as potassium over anions"]. The authors infer K+ is the main ion in vivo and propose a counter-ion or membrane-potential role [source: PMID:19106374 "compensate the charge release during the calcium efflux as counter ion channels"].
+- Kim et al. 2019: a truncated, plasma-membrane-targeted pore construct (CASTOR-2TM) is Ca2+-selective and Ca2+-activated [source: PMID:31420535 "CASTOR from Lotus japonicus is a highly selective Ca2+ channel whose activation requires cytosolic/nucleosolic Ca2+, contrary to the previous suggestion of it being a K+ channel"]. The RCK gating-ring structure and the nodulation-rescue failure of Ca2+-site mutants are solid.
+- CNGC15 is the nuclear-envelope Ca2+ channel and complexes with the K+-permeable DMI1 [source: PMID:27230377 "the cyclic nucleotide-gated channels form a complex with the postassium-permeable channel, which modulates nuclear Ca(2+) release"].
+- 2024 review: the question is still open [source: PMID:39140702 "important questions remain, including the exact function of the DMI1 channel"].
 - Decision: MF annotated at the level of `monoatomic cation channel activity` (GO:0005261). K+ transport is kept because full-length bilayer data support it. Calcium channel activity is not asserted.
 
 ## Genetics
-- castor mutants lack Ca2+ spiking but keep the initial Ca2+ flux [PMID:16903357 "castor, pollux, nup133, and sym24) defective for calcium spiking retained a calcium flux"].
-- castor-2 (pore-region A264T) is defective in both symbioses [PMID:19106374 "The castor-2 mutant is defective in Ca 2+ spiking ( Figure 5 ) and both root nodule and arbuscular mycorrhiza symbioses"].
-- Channel-dead Ca2+-site mutants fail to rescue nodulation [PMID:31420535 "plants expressing D442A, E493A, or E493Q mutants failed to form root nodules"].
+- castor mutants lack Ca2+ spiking but keep the initial Ca2+ flux [source: PMID:16903357 "castor, pollux, nup133, and sym24) defective for calcium spiking retained a calcium flux"].
+- castor-2 (pore-region A264T) is defective in both symbioses [source: PMID:19106374 "The castor-2 mutant is defective in Ca 2+ spiking ( Figure 5 ) and both root nodule and arbuscular mycorrhiza symbioses"].
+- Channel-dead Ca2+-site mutants fail to rescue nodulation [source: PMID:31420535 "plants expressing D442A, E493A, or E493Q mutants failed to form root nodules"].
 - DMI1 alone rescues Lotus castor/pollux mutants, while Lotus needs both channels [PMID:22706284].
 
 ## NEW-term checks

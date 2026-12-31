@@ -11,11 +11,9 @@
 ### Core picture
 
 UNC-29 is the obligatory non-alpha subunit of the heteropentameric levamisole-sensitive
-acetylcholine receptor (L-AChR: UNC-29, LEV-1, UNC-38, UNC-63, LEV-8) [PMID:19020092 "We
-demonstrate that 3 alpha- and 2 non-alpha-subunits assemble into the same receptor"]. The
+acetylcholine receptor (L-AChR: UNC-29, LEV-1, UNC-38, UNC-63, LEV-8) [source: PMID:19020092 "We demonstrate that 3 alpha- and 2 non-alpha-subunits assemble into the same receptor"]. The
 receptor is an excitatory acetylcholine-gated cation channel in the postsynaptic membrane of
-body-wall muscle at cholinergic NMJs [PMID:10461217 "we demonstrated that all three receptor
-types function at neuromuscular synapses"]. Also expressed in some neurons, notably AVA,
+body-wall muscle at cholinergic NMJs [source: PMID:10461217 "we demonstrated that all three receptor types function at neuromuscular synapses"]. Also expressed in some neurons, notably AVA,
 where it contributes to cholinergic input from PVY/PVX during male mating [PMID:23577128].
 
 ### Decisions worth flagging

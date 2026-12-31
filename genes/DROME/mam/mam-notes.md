@@ -11,8 +11,7 @@ Deep research: first falcon attempt hit Edison 429 rate limiting; the relaunch p
 - Mam binds >100 polytene chromosome sites [PMID:8725234]; chromatin binding partly depends on
   Nipped-A (SAGA/Tip60) [PMID:16508010].
 - Dominant-negative truncations phenocopy Notch loss (lateral inhibition failure) [PMID:10545243].
-- Notch-independent requirement in ovarian follicle stem cells [PMID:19474148 "This suggests an
-  unconventional role for Mam in FSCs that is independent of Notch signaling."].
+- Notch-independent requirement in ovarian follicle stem cells [source: PMID:19474148 "This suggests an unconventional role for Mam in FSCs that is independent of Notch signaling."].
 
 ### PANTHER / IBA problem
 UniProt DR PANTHER: PTHR16431 ("NEUROGENIC PROTEIN MASTERMIND") / PTHR16431:SF1 ("NEUROGENIC

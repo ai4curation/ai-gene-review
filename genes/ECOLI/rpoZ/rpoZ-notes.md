@@ -23,17 +23,17 @@ E. coli K-12 and P. putida KT2440 (see projects/PROTEIN_COMPLEX_FUNCTIONS.md):
   assimilation, motility, flagellum assembly, biofilm, envelope stress) and
   regulation of initiation are MARK_AS_OVER_ANNOTATED: the specificity in each
   cited paper belongs to a sigma factor or regulator
-  [PMID:28666008 "The promoter selectivity of Escherichia coli RNA polymerase (RNAP) is determined by the sigma subunit."].
+  [source: PMID:28666008 "The promoter selectivity of Escherichia coli RNA polymerase (RNAP) is determined by the sigma subunit."].
   GO:0008023 (a factor complex that acts on RNAP) is over-annotated for an RNAP
   subunit. Antitermination is kept as non-core: RNAP is part of the processive
-  antitermination complex [PMID:28452979 "render elongating RNA polymerase termination-resistant"].
+  antitermination complex [source: PMID:28452979 "render elongating RNA polymerase termination-resistant"].
 - Bare protein binding rows are removed under the protein-binding policy.
 - Membrane (HDA, blue-native complexome) is over-annotated; RNAP has no
   membrane anchor.
 
 Omega-specific: GO:0030880 RNA polymerase complex is MODIFY to GO:0000345.
 GO:0001000 (IBA, IMP) and GO:0065003 (IDA) are accepted as core
-[PMID:11531998 "omega binds only the intact beta' subunit"].
+[source: PMID:11531998 "omega binds only the intact beta' subunit"].
 
 ## 2026-12-27 Re-check of over-annotated calls
 - GO:0008023 transcription elongation factor complex: changed from MARK_AS_OVER_ANNOTATED
@@ -42,8 +42,7 @@ GO:0001000 (IBA, IMP) and GO:0065003 (IDA) are accepted as core
   CPX-5674, recorded as a source defect.
 - GO:2000142 regulation of initiation (3 rows): changed from MARK_AS_OVER_ANNOTATED to
   KEEP_AS_NON_CORE. The earlier reason said the core subunit is directed, not a regulator.
-  Omega forms part of the ppGpp site [PMID:23623682 "ppGpp binding site on E. coli RNAP at the
-  interface of the β′ and ω subunits"] and is needed for the response in vitro
-  [PMID:16204187 "purified RNAP lacking omega does not respond in vitro"]. DksA bypasses this
+  Omega forms part of the ppGpp site [source: PMID:23623682 "ppGpp binding site on E. coli RNAP at the interface of the β′ and ω subunits"] and is needed for the response in vitro
+  [source: PMID:16204187 "purified RNAP lacking omega does not respond in vitro"]. DksA bypasses this
   need, so the role is non-core.
 - To consider: no RNAP review has GO:0097216 guanosine tetraphosphate binding.

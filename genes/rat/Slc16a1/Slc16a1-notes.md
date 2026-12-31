@@ -13,9 +13,9 @@
 ### Decisions
 - Core MF: lactate:proton symporter activity (GO:0015650), with monocarboxylic
   acid / pyruvate transporter activity as broader/sibling claims.
-  [PMID:9639576 "Superfusion with lactate resulted in intracellular acidification of MCT1-expressing oocytes, but not in non-injected control oocytes."]
+  [source: PMID:9639576 "Superfusion with lactate resulted in intracellular acidification of MCT1-expressing oocytes, but not in non-injected control oocytes."]
 - GO:0042802 identical protein binding (IPI, PMID:19473976): the paper itself
-  attributes the dimer band to detergent aggregation [PMID:19473976 "we have shown previously that this occurs as a result of aggregation of MCT1 in detergent"],
+  attributes the dimer band to detergent aggregation [source: PMID:19473976 "we have shown previously that this occurs as a result of aggregation of MCT1 in detergent"],
   and FRET found no MCT1-MCT1 proximity [PMID:11719518]. Removed; flagged for expert.
 - Bare protein binding (basigin, PMID:11719518, 17127621): removed per policy;
   the real biology (obligate ancillary subunit) is captured in core_functions text.

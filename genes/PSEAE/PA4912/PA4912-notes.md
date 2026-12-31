@@ -13,8 +13,8 @@ cache and UniProt is the Johnson et al. 2008 screen (PMID:18833300, full text).
 - LivH-type HAAT permease, nine predicted TM helices (UniProt FT TRANSMEM),
   PF02653 BPD_transp_2, PTHR11795:SF371.
 - Operon PA4909-PA4913, paralogous to braCDEFG (PA1070-PA1074)
-  [PMID:18833300 "Genes PA4910 and PA4912 comprise two genes of a five gene operon predicted to be involved in transport of branched chain amino acids."].
-- Phenotype [PMID:18833300 "Disruption of PA4910 resulted in reduced utilization of D-Alanine (as a nitrogen source), while PA4912 mutants had disrupted D-Alanine and D-Valine utilization (Table 2)."].
+  [source: PMID:18833300 "Genes PA4910 and PA4912 comprise two genes of a five gene operon predicted to be involved in transport of branched chain amino acids."].
+- Phenotype [source: PMID:18833300 "Disruption of PA4910 resulted in reduced utilization of D-Alanine (as a nitrogen source), while PA4912 mutants had disrupted D-Alanine and D-Valine utilization (Table 2)."].
   Table 2 gives D-Alanine N +/- and D-Valine N +/- for PA4912 (strain PAK); no
   L-amino acid phenotype was recorded, although every bra mutant showed L-Ala
   defects in the same screen.

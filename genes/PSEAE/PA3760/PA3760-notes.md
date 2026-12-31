@@ -21,9 +21,9 @@
 - Johnson et al. 2008 (PMID:18833300, full text). This is the only functional
   study of PA3760. It used a PathoGenesis Mini-Tn5 mutant in strain PAK and
   ran a Biolog screen with plate confirmation.
-  [PMID:18833300 "The second cluster of PTS genes encodes a putative fused enzyme I/HPr/enzyme IIA and a putative enzyme IIBC. These two genes are located at the end of a putative operon encoding glucosamine utilization genes, suggesting N-acetylglucosamine as a potential substrate for the PTS transporter."]
-  [PMID:18833300 "Knockouts in either PA3760 or PA3761 were defective in growth on N-acetylglucosamine as a sole carbon source, based on both Biolog and growth data (Table 2)."]
-  [PMID:18833300 "As for the fructose PTS genes, expression of the N-acetylglucosamine PTS genes was induced by their apparent transported substrate (Table 3)."]
+  [source: PMID:18833300 "The second cluster of PTS genes encodes a putative fused enzyme I/HPr/enzyme IIA and a putative enzyme IIBC. These two genes are located at the end of a putative operon encoding glucosamine utilization genes, suggesting N-acetylglucosamine as a potential substrate for the PTS transporter."]
+  [source: PMID:18833300 "Knockouts in either PA3760 or PA3761 were defective in growth on N-acetylglucosamine as a sole carbon source, based on both Biolog and growth data (Table 2)."]
+  [source: PMID:18833300 "As for the fructose PTS genes, expression of the N-acetylglucosamine PTS genes was induced by their apparent transported substrate (Table 3)."]
   qRT-PCR showed 5.2-fold induction of PA3760 by GlcNAc (Table 3). Table 2
   lists the PA3760 mutant as unable to grow on N-acetyl-D-glucosamine.
 - PubMed searches (PA3760, nagF/nagE, P. aeruginosa N-acetylglucosamine PTS)

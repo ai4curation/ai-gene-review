@@ -18,23 +18,17 @@ Part of projects/LIPID_DIVIDE.md (Part B, acyltransferases that accept both enan
 
 ## Function: 1-acyl-G3P (LPA) acyltransferase using acyl-ACP
 
-- Second acylation of PA synthesis: [PMID:42286214 "Subsequently, 1-acyl-sn-glycerol-3-phosphate acyltransferase
-  PlsC, belonging to the lysophosphatidic acid acyltransferases (LPAAT) family, catalyzes the attachment of a
-  second activated fatty acid to the sn-2 position of the glycerol-phosphate backbone, thereby, converting
-  lysophosphatidic acid (LPA) into phosphatidic acid (PA)"].
-- Donor specificity: B. subtilis PlsC uses acyl-ACP and not acyl-CoA [PMID:17557823 "whereas PlsC used only
-  acyl-ACP as an acyl donor"]; UniProt catalytic activity is written with fatty acyl-[ACP] (Rhea:42296,
+- Second acylation of PA synthesis: [source: PMID:42286214 "Subsequently, 1-acyl-sn-glycerol-3-phosphate acyltransferase PlsC, belonging to the lysophosphatidic acid acyltransferases (LPAAT) family, catalyzes the attachment of a second activated fatty acid to the sn-2 position of the glycerol-phosphate backbone, thereby, converting lysophosphatidic acid (LPA) into phosphatidic acid (PA)"].
+- Donor specificity: B. subtilis PlsC uses acyl-ACP and not acyl-CoA [source: PMID:17557823 "whereas PlsC used only acyl-ACP as an acyl donor"]; UniProt catalytic activity is written with fatty acyl-[ACP] (Rhea:42296,
   EC 2.3.1.n4, i.e. no official EC number yet). This matters for GO: `GO:0003841` is defined with acyl-CoA as
   donor, and GO already distinguishes donors in the preceding step (`GO:0004366` acyl-CoA GPAT vs `GO:0043772`
   acyl-phosphate GPAT). So the IBA/IEA rows carry a donor-mismatched definition, while the term name is
   donor-neutral and is universal GOA practice for bacterial PlsC. Recorded as an ontology proposal and a
   suggested question rather than by rewriting the annotation.
-- Essentiality / sole LPAAT: plsC (yhdO) is in the indispensable set [PMID:17645809 "we showed that 271 genes,
-  including plsC (yhdO) and plsX, when inactivated singly, were indispensable for growth in LB medium [10]"]
+- Essentiality / sole LPAAT: plsC (yhdO) is in the indispensable set [source: PMID:17645809 "we showed that 271 genes, including plsC (yhdO) and plsX, when inactivated singly, were indispensable for growth in LB medium [10]"]
   (citing Kobayashi 2003, PMID:12682299). A plsC-ts strain accumulates its substrate and stops making
-  phospholipid [PMID:17645809 "At the restrictive temperature, however, 1-acyl-G3P accumulation was observed,
-  and phospholipid synthesis did not take place (Figure 3B)."]; depletion gives the same result with fatty-acid
-  overflow [PMID:17557823 "Phospholipid synthesis ceased following PlsC depletion"].
+  phospholipid [source: PMID:17645809 "At the restrictive temperature, however, 1-acyl-G3P accumulation was observed, and phospholipid synthesis did not take place (Figure 3B)."]; depletion gives the same result with fatty-acid
+  overflow [source: PMID:17557823 "Phospholipid synthesis ceased following PlsC depletion"].
 - Catalytic motif: UniProt FT MOTIF 39..44 HXXXXD, "essential for acyltransferase activity" (ECO:0000250, i.e.
   by similarity, not measured here).
 
@@ -42,8 +36,7 @@ Part of projects/LIPID_DIVIDE.md (Part B, acyltransferases that accept both enan
 
 - UniProt: cell membrane (ECO:0000305), with "Localized in the septal membrane" (ECO:0000269, PMID:15743965).
 - The GFP-fusion survey places the lipid synthases, including 1-acyl-glycerol-3-phosphate acyltransferase, in
-  septal membranes [PMID:15743965 "The majority of the lipid synthases were also localized in the septal
-  membranes; this includes 1-acyl-glycerol-3-phosphate acyltransferase"]. There is no transmembrane feature in
+  septal membranes [source: PMID:15743965 "The majority of the lipid synthases were also localized in the septal membranes; this includes 1-acyl-glycerol-3-phosphate acyltransferase"]. There is no transmembrane feature in
   the entry: PlsC-family enzymes are monotopic/peripheral membrane enzymes, so "membrane" (GO:0016020) is less
   informative than plasma membrane here, and the division-site localization is a real extra claim not in GOA.
 
@@ -61,14 +54,9 @@ Part of projects/LIPID_DIVIDE.md (Part B, acyltransferases that accept both enan
 ## Stereochemistry
 
 - BsPlsC acylates both (R)- and (S)-LPA in the coupled liposome assay, with significantly more (R)-PA formed
-  [PMID:42286214 "Our data shows that both the E."; "Interestingly, both PlsC proteins appear to synthesize more
-  (R)-configurated PA than the other stereoform, suggesting that LPA containing the G3P backbone is the preferred
-  substrate."]. The authors themselves caveat the (S) result: [PMID:42286214 "Although this seems to indicate
-  that BsPlsC prefers (R)-LPA as substrate, we cannot rule out this result is partially impacted by the lower
-  availability of (S)-LPA."] — (S)-LPA is not commercially available and had to be generated in situ by PlsY, so
+  [source: PMID:42286214 "Our data shows that both the E."] [source: PMID:42286214 "Interestingly, both PlsC proteins appear to synthesize more (R)-configurated PA than the other stereoform, suggesting that LPA containing the G3P backbone is the preferred substrate."]. The authors themselves caveat the (S) result: [source: PMID:42286214 "Although this seems to indicate that BsPlsC prefers (R)-LPA as substrate, we cannot rule out this result is partially impacted by the lower availability of (S)-LPA."] — (S)-LPA is not commercially available and had to be generated in situ by PlsY, so
   substrate supply and enzyme preference are confounded, and no kinetics exist
-  [PMID:42286214 "The current in vitro system is, however, unsuitable for such analysis, due to the coupling of
-  enzymes."].
+  [source: PMID:42286214 "The current in vitro system is, however, unsuitable for such analysis, due to the coupling of enzymes."].
 
 ### Judgement (in vivo vs promiscuity): more cautious than for PlsY
 

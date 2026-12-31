@@ -9,28 +9,13 @@
 
 ## Function summary
 
-- [2Fe-2S] cluster and transfer to ferredoxin [PMID:11319236 "It can assemble an
-  air-sensitive [2Fe-2S] cluster as shown by UV-visible and resonance Raman
-  spectroscopy."; "The metal form but not the apoform of IscA binds ferredoxin ...
-  allowing transfer of iron and sulfide from IscA to ferredoxin"].
-- Multiple-turnover cluster transfer [PMID:15964837 "Both IscU and IscA were found to
-  be capable of multiple cycles of [2Fe2S] cluster formation and transfer"].
-- Iron binding and donation to IscU [PMID:14720122 "IscA is an iron binding protein
-  with an apparent iron association constant of 3.0x10(19) M(-1), and that
-  iron-loaded IscA can provide iron for the assembly of transient iron-sulphur
-  clusters in IscU"]; Cys99/Cys101 essential [PMID:15247288 "The IscA mutants that
-  fail to bind iron are unable to mediate iron delivery"].
-- In vivo iron loading, aerobic; bound iron oxidised to ferric [PMID:20942799 "oxygen
-  in the medium promotes the iron binding in IscA by oxidizing ferrous iron to ferric
-  iron in the iron binding site of IscA"]; iscA/sufA needed aerobically only.
-- IscU is the preferred scaffold over IscA [PMID:16877383 "iron-sulfur clusters are
-  assembled in IscU, but not in IscA, suggesting that IscU is a preferred
-  iron-sulfur cluster assembly scaffold protein"].
-- Genetics: required in reporter Fd coexpression system [PMID:10544286 "we show the
-  iscS, iscA, hscA, and fdx genes to be required for the assembly of the Fe-S
-  clusters"].
-- Structure: homotetramer [PMID:15050828 "IscA exists as an (alpha1alpha2)2
-  homotetramer"].
+- [2Fe-2S] cluster and transfer to ferredoxin [source: PMID:11319236 "It can assemble an air-sensitive [2Fe-2S] cluster as shown by UV-visible and resonance Raman spectroscopy."] [source: PMID:11319236 "The metal form but not the apoform of IscA binds ferredoxin ... allowing transfer of iron and sulfide from IscA to ferredoxin"].
+- Multiple-turnover cluster transfer [source: PMID:15964837 "Both IscU and IscA were found to be capable of multiple cycles of [2Fe2S] cluster formation and transfer"].
+- Iron binding and donation to IscU [source: PMID:14720122 "IscA is an iron binding protein with an apparent iron association constant of 3.0x10(19) M(-1), and that iron-loaded IscA can provide iron for the assembly of transient iron-sulphur clusters in IscU"]; Cys99/Cys101 essential [source: PMID:15247288 "The IscA mutants that fail to bind iron are unable to mediate iron delivery"].
+- In vivo iron loading, aerobic; bound iron oxidised to ferric [source: PMID:20942799 "oxygen in the medium promotes the iron binding in IscA by oxidizing ferrous iron to ferric iron in the iron binding site of IscA"]; iscA/sufA needed aerobically only.
+- IscU is the preferred scaffold over IscA [source: PMID:16877383 "iron-sulfur clusters are assembled in IscU, but not in IscA, suggesting that IscU is a preferred iron-sulfur cluster assembly scaffold protein"].
+- Genetics: required in reporter Fd coexpression system [source: PMID:10544286 "we show the iscS, iscA, hscA, and fdx genes to be required for the assembly of the Fe-S clusters"].
+- Structure: homotetramer [source: PMID:15050828 "IscA exists as an (alpha1alpha2)2 homotetramer"].
 - Copper binds IscA anaerobically [PMID:28576762].
 
 ## Curation decisions (summary)

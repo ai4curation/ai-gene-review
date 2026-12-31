@@ -23,17 +23,17 @@ E. coli K-12 and P. putida KT2440 (see projects/PROTEIN_COMPLEX_FUNCTIONS.md):
   assimilation, motility, flagellum assembly, biofilm, envelope stress) and
   regulation of initiation are MARK_AS_OVER_ANNOTATED: the specificity in each
   cited paper belongs to a sigma factor or regulator
-  [PMID:28666008 "The promoter selectivity of Escherichia coli RNA polymerase (RNAP) is determined by the sigma subunit."].
+  [source: PMID:28666008 "The promoter selectivity of Escherichia coli RNA polymerase (RNAP) is determined by the sigma subunit."].
   GO:0008023 (a factor complex that acts on RNAP) is over-annotated for an RNAP
   subunit. Antitermination is kept as non-core: RNAP is part of the processive
-  antitermination complex [PMID:28452979 "render elongating RNA polymerase termination-resistant"].
+  antitermination complex [source: PMID:28452979 "render elongating RNA polymerase termination-resistant"].
 - Bare protein binding rows are removed under the protein-binding policy.
 - Membrane (HDA, blue-native complexome) is over-annotated; RNAP has no
   membrane anchor.
 
 Regulation of elongation (GO:0032784) is kept as non-core for beta and
 beta-prime because pausing is intrinsic to the active centre
-[PMID:26132790 "Pausing is thus an intrinsic property of RNAP augmented by sequence context"].
+[source: PMID:26132790 "Pausing is thus an intrinsic property of RNAP augmented by sequence context"].
 
 ## 2026-12-15 PANTHER 19.0 IBA Phylogenetic Context Audit
 - Generated `rpoB-phylo.yaml` (`PANTHER:PTHR20856`, 498 leaves across 141 species; `rpoB` / `UniProtKB:P0A8V2` at leaf `PTN000466111` in `PTHR20856:SF20`, 5 steps below LUCA family root `PTN000465875` and 4 steps below Eubacteria speciation node `PTN000466095` across 0 duplications, path lengths 0.585 / 0.319).

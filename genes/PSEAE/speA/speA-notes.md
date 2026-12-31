@@ -9,13 +9,9 @@ and AguB (N-carbamoylputrescine amidohydrolase).
 ## Literature (no deep-research provider available; own reading)
 
 - Nakada & Itoh 2003 (abstract only; no PMC full text): identified speA and
-  speC in PAO1 [PMID:12634339 "The authors identified the speA and speC genes in
-  Pseudomonas aeruginosa PAO1."]; ADC and ODC activities were similar and each
-  sufficed for growth [PMID:12634339 "The activities of the two decarboxylases
-  were similar and each enzyme alone appeared to direct sufficient formation of
-  the polyamine for normal growth."]; the speA speC double mutant was a
-  putrescine auxotroph [PMID:12634339 "A mutant defective in both speA and speC
-  was a putrescine auxotroph."]. The IMP for ADC activity most likely reflects
+  speC in PAO1 [source: PMID:12634339 "The authors identified the speA and speC genes in Pseudomonas aeruginosa PAO1."]; ADC and ODC activities were similar and each
+  sufficed for growth [source: PMID:12634339 "The activities of the two decarboxylases were similar and each enzyme alone appeared to direct sufficient formation of the polyamine for normal growth."]; the speA speC double mutant was a
+  putrescine auxotroph [source: PMID:12634339 "A mutant defective in both speA and speC was a putrescine auxotroph."]. The IMP for ADC activity most likely reflects
   loss of ADC activity in the speA mutant; with the HAMAP SpeA assignment this
   is sound.
 - Haas et al. 1984 showed that arginine is degraded by an arginine

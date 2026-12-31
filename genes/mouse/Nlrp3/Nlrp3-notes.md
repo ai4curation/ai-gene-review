@@ -8,15 +8,10 @@ distinct GO terms; every row carries its own review block, and all rows sharing 
 NLRP3 (cryopyrin, NALP3, PYPAF1, MMIG-1), the sensor subunit of the NLRP3 inflammasome: pyrin domain
 (1-91), FISNA domain (136-206), nucleotide-binding NACHT domain (216-532, ATP sites at Lys-165,
 222-230 Walker A and Asp-518) and nine leucine-rich repeats. Resting NLRP3 is an ADP-bound,
-autoinhibited 12- to 16-mer double-ring cage sitting largely on membranes [PMID:34861190 "an
-endogenous, stimulus-responsive form of full-length mouse NLRP3 is a 12- to 16-mer double-ring cage
-held together by LRR-LRR interactions with the pyrin domains shielded within the assembly to avoid
-premature activation"]. Structurally unrelated agonists converge on potassium efflux and trans-Golgi
+autoinhibited 12- to 16-mer double-ring cage sitting largely on membranes [source: PMID:34861190 "an endogenous, stimulus-responsive form of full-length mouse NLRP3 is a 12- to 16-mer double-ring cage held together by LRR-LRR interactions with the pyrin domains shielded within the assembly to avoid premature activation"]. Structurally unrelated agonists converge on potassium efflux and trans-Golgi
 dispersal; NLRP3 is then delivered to the MTOC by MARK4 [PMID:28656979], licensed by NEK7 binding to
 its LRRs [PMID:26642356, PMID:26814970], and recruited to dispersed TGN vesicles by its polybasic
-region binding PtdIns4P [PMID:30487600 "NLRP3 is recruited to the dispersed TGN (dTGN) through ionic
-bonding between its conserved polybasic region and negatively charged phosphatidylinositol-4-phosphate
-(PtdIns4P) on the dTGN."]. Its puncta nucleate PYCARD/ASC filaments, which polymerise pro-caspase-1;
+region binding PtdIns4P [source: PMID:30487600 "NLRP3 is recruited to the dispersed TGN (dTGN) through ionic bonding between its conserved polybasic region and negatively charged phosphatidylinositol-4-phosphate (PtdIns4P) on the dTGN."]. Its puncta nucleate PYCARD/ASC filaments, which polymerise pro-caspase-1;
 active caspase-1 matures IL-1beta and IL-18 and cleaves gasdermin-D [PMID:26611636].
 
 ## Sources read

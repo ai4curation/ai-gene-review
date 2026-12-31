@@ -10,27 +10,19 @@ used for the nucleus IBA and the NEW xanthophore term.
 
 ### Key findings with provenance
 
-- nacre is mitfa: [PMID:10433906 "Homozygous nacre (nac(w2)) mutants lack melanophores
-  throughout development but have increased numbers of iridophores."];
-  [PMID:10433906 "The non-crest-derived retinal pigment epithelium is normal"];
-  cell-autonomous, rescue and ectopic melanization: [PMID:10433906 "misexpression of nacre
-  induced the formation of ectopic melanized cells"].
+- nacre is mitfa: [source: PMID:10433906 "Homozygous nacre (nac(w2)) mutants lack melanophores throughout development but have increased numbers of iridophores."];
+  [source: PMID:10433906 "The non-crest-derived retinal pigment epithelium is normal"];
+  cell-autonomous, rescue and ectopic melanization: [source: PMID:10433906 "misexpression of nacre induced the formation of ectopic melanized cells"].
 - Multiple stages of melanocyte differentiation (temperature-sensitive allele):
-  [PMID:21146516 "mitfa is required at several stages of melanocyte differentiation"].
-- Expression partition with mitfb: [PMID:11543618 "mitfb is coexpressed with mitfa in the RPE
-  at an appropriate time to compensate for loss of mitfa function in the nacre mutant but is
-  not expressed in neural crest melanoblasts"].
+  [source: PMID:21146516 "mitfa is required at several stages of melanocyte differentiation"].
+- Expression partition with mitfb: [source: PMID:11543618 "mitfb is coexpressed with mitfa in the RPE at an appropriate time to compensate for loss of mitfa function in the nacre mutant but is not expressed in neural crest melanoblasts"].
 - RPE: mitfa and mitfb single and double mutants have a normal RPE
-  [PMID:23139843 "the loss of Mitf activity in mitfa, mitfb, or double mitf mutant zebrafish
-  had no effect on RPE pigmentation or development"]; mitfa is sufficient to induce retinal
-  pigmentation when misexpressed [PMID:23139843 "the ability of mitfa to induce pigmentation in
-  the zebrafish retina when misexpressed"]. tfec is the likely redundant factor
+  [source: PMID:23139843 "the loss of Mitf activity in mitfa, mitfb, or double mitf mutant zebrafish had no effect on RPE pigmentation or development"]; mitfa is sufficient to induce retinal
+  pigmentation when misexpressed [source: PMID:23139843 "the ability of mitfa to induce pigmentation in the zebrafish retina when misexpressed"]. tfec is the likely redundant factor
   [PMID:42663426 abstract, triple mutant].
-- Tfec interplay: [PMID:33439865 "We show that Mitfa represses tfec expression"];
-  choroid fissure: [PMID:32541011 "mitfa;tfec mutants possess severe colobomas"].
-- Xanthophores: dominant-negative DNA-binding-domain allele [PMID:40123122 "Here we identify a
-  new allele of the zebrafish Mitf gene, mitfa, that results in a complete absence of not only
-  melanophores but also yellow-orange xanthophores."]; mitfa;mitfb double nulls show reduced
+- Tfec interplay: [source: PMID:33439865 "We show that Mitfa represses tfec expression"];
+  choroid fissure: [source: PMID:32541011 "mitfa;tfec mutants possess severe colobomas"].
+- Xanthophores: dominant-negative DNA-binding-domain allele [source: PMID:40123122 "Here we identify a new allele of the zebrafish Mitf gene, mitfa, that results in a complete absence of not only melanophores but also yellow-orange xanthophores."]; mitfa;mitfb double nulls show reduced
   xanthophores (PMID:37823232, PMID:40123122).
 - Parallel regulators: TFAP2 (PMID:20862309, PMID:28249010), kit (PMID:15300437), ErbB/kitlga
   (PMID:23364329) — mitfa perturbations used as tools; melanocyte differentiation annotations

@@ -7,13 +7,13 @@ ManX (P69797) is the cytoplasmic EIIAB phosphorylating subunit of the mannose-sp
 ## Key findings
 
 ### Domain structure and phosphorylation
-- ManX is a bifunctional protein with N-terminal EIIA domain (residues 2-124) and C-terminal EIIB domain (residues 157-320), connected by a flexible hinge [PMID:2681202 "Domain structure and function of the phosphorylating subunit"]
+- ManX is a bifunctional protein with N-terminal EIIA domain (residues 2-124) and C-terminal EIIB domain (residues 157-320), connected by a flexible hinge [source: PMID:2681202 "Domain structure and function of the phosphorylating subunit"]
 - EIIA domain is phosphorylated by HPr at His-10 (tele-phosphohistidine) [PMID:2681202, PMID:8262947]
 - EIIB domain is phosphorylated at His-175 (pros-phosphohistidine) by EIIA [PMID:2681202, PMID:8262947]
 - His-86 is involved in phosphoryl transfer between domains [PMID:8262947; quoted from the paper, not in our copy: H86N mutation abolishes activity]
 
 ### Dimerization
-- ManX forms stable homodimers [PMID:2999119 "IIIMan, a 35-kDa protein, exists as a dimer"]
+- ManX forms stable homodimers [source: PMID:2999119 "IIIMan, a 35-kDa protein, exists as a dimer"]
 - H10C mutation abolishes dimerization [PMID:8262947]
 - NMR structure of IIAMan-HPr complex (PDB: 1VRC) shows 48 kDa complex [PMID:15788390]
 

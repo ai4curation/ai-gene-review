@@ -25,7 +25,7 @@
   member (Q57TW2).
 - The mouse protein is 185 aa, UBC core 32-185, catalytic Cys116 (UniProt ACT_SITE), N-terminal
   UBA3-binding region 1-29. Huang et al. state human UBE2F is 97% identical to mouse
-  [PMID:19250909 "Human UBE2F and UBE2M, which have 97% and 100% identical protein sequences as their mouse counterparts"].
+  [source: PMID:19250909 "Human UBE2F and UBE2M, which have 97% and 100% identical protein sequences as their mouse counterparts"].
 
 ### What is experimental IN MOUSE
 - PMID:19250909 (Huang et al. 2009, Mol Cell; full text). In vitro biochemistry (E1 charging,
@@ -48,7 +48,7 @@
 - Interaction with DCUN1D1-5 via acetylated N-terminus (PMID:23201271, human), CUL9
   neddylation (by similarity) - not transferred as annotations here.
 - HIV Vif hijacking of CRL5: UBE2F is required for Vif-mediated APOBEC3G degradation
-  [PMID:23300442 "conjugation of NEDD8 to Cullin-5 by the NEDD8-conjugating enzyme UBE2F is required for HIV Vif-mediated degradation of the host restriction factor APOBEC3G (A3G)"].
+  [source: PMID:23300442 "conjugation of NEDD8 to Cullin-5 by the NEDD8-conjugating enzyme UBE2F is required for HIV Vif-mediated degradation of the host restriction factor APOBEC3G (A3G)"].
   This is the likely origin of the ISO rows for innate immune response / defense response to
   virus; it is a pro-viral role (the virus uses UBE2F to defeat a restriction factor), and
   the current human Q969M7 GOA set (QuickGO, 2026-10-20) no longer carries

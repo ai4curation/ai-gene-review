@@ -10,7 +10,7 @@ retrieved for PMID:21690310 through the PubMed full-text service (not cached).
 - Pak (DPAK, dPak, Dpak1; CG10295) is a 704-aa group I p21-activated kinase, the fly ortholog of
   mammalian PAK1/2/3. UniProt: "Belongs to the protein kinase superfamily. STE Ser/Thr protein
   kinase family. STE20 subfamily." A second group I PAK, Pak3, and a group II PAK, Mbt, are
-  paralogs [PMID:15581872 "In Drosophila, two Group I kinases have been identified, dPak and Pak3"].
+  paralogs [source: PMID:15581872 "In Drosophila, two Group I kinases have been identified, dPak and Pak3"].
 - Architecture (UniProt FT): N-terminal PXXP motif (residues 9-12; SH3 binding, ECO:0000269
   PMID:10399914), CRIB/GTPase-binding domain (83-96 / 83-113), autoregulatory region (80-171),
   linker, and C-terminal kinase domain (430-681; ATP-binding K459, proton acceptor D549).
@@ -35,16 +35,13 @@ retrieved for PMID:21690310 through the PubMed full-text service (not cached).
 ## Biological roles
 
 1. Axon guidance (best supported; core). Photoreceptor (R cell) axon guidance and targeting
-   downstream of Dock [PMID:10399914 "These data establish Pak as a critical regulator of axon
-   guidance and a downstream effector of Dock in vivo"]; Trio-Rac-Pak pathway [PMID:10847683];
+   downstream of Dock [source: PMID:10399914 "These data establish Pak as a critical regulator of axon guidance and a downstream effector of Dock in vivo"]; Trio-Rac-Pak pathway [PMID:10847683];
    Bolwig's nerve pathfinding with Dscam and Dock [PMID:10892653]; olfactory axon pathfinding
-   [PMID:12588847 "Dock and Pak form a signaling pathway that mediates the response of olfactory
-   axons to guidance cues"]; Slit/Robo midline repulsion [PMID:14527437]. Pak is not needed for
+   [source: PMID:12588847 "Dock and Pak form a signaling pathway that mediates the response of olfactory axons to guidance cues"]; Slit/Robo midline repulsion [PMID:14527437]. Pak is not needed for
    axon outgrowth in R cells (UniProt FUNCTION, PMID:10399914), though Rac/Cdc42 via Pak activate
    LIM kinase to restrain axon growth in mushroom-body neurons [PMID:15572110].
 2. Postsynaptic development at the larval NMJ. Synaptic Pak depends on the RhoGEF dPix
-   [PMID:11709153 "complete reduction of the serine/threonine kinase Pak and the subsynaptic
-   reticulum"]; postsynaptic Pak signalling diverges into a Dock-dependent branch controlling
+   [source: PMID:11709153 "complete reduction of the serine/threonine kinase Pak and the subsynaptic reticulum"]; postsynaptic Pak signalling diverges into a Dock-dependent branch controlling
    glutamate receptor (GluRIIA) abundance and a Dock-independent branch controlling muscle
    membrane specialization (SSR) via Dlg [PMID:15295021]. dPAK is "a positive regulator for GluRIIA
    synaptic localization" and is modulated by Henji/Dbo [PMID:27736876]. dPAK is one of "two known
@@ -56,8 +53,7 @@ retrieved for PMID:21690310 through the PubMed full-text service (not cached).
    polarized basal F-actin and apical-basal polarity [PMID:17383630]; antagonises Rho1 signalling
    [PMID:21098722].
 4. Muscle morphogenesis and myotube guidance; Git localizes Pak to myotube termini
-   [PMID:18996366 "dgit mutant muscles fail to localize the p21-activated kinase, dPak, to their
-   termini"].
+   [source: PMID:18996366 "dgit mutant muscles fail to localize the p21-activated kinase, dPak, to their termini"].
 5. Ecdysone-triggered responses. pak is an ecdysone secondary response gene required for robust
    induction of death genes during salivary-gland destruction and contributes to leg-disc extension
    [PMID:24374353]. This is a genetic, upstream role; the mechanism (and whether kinase activity is

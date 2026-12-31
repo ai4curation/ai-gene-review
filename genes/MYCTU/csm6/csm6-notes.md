@@ -41,8 +41,7 @@ The single ECO:0000269 fact available for this entry is the whole-locus phenotyp
 > Rv2816c) decreases resistance to plasmids encoding spacer elements about 6-fold.
 > {ECO:0000269|PubMed:29979631}
 
-[PMID:29979631 "we show it is active in invader defense and has features atypical of type
-III-A systems"]
+[source: PMID:29979631 "we show it is active in invader defense and has features atypical of type III-A systems"]
 
 So every annotation in this review is coded **ISS**, with the characterised orthologues
 named in `supporting_entities`. That is the honest reading of the entry and not a
@@ -55,21 +54,15 @@ inference.
 The functions transferred here were established on the orthologues, and the relevant
 evidence is set out in `genes/THET8/csm6/csm6-notes.md`. In brief:
 
-[PMID:26763118 "Here we report the crystal structure of Csm6 from Thermus thermophilus and
-show that the protein is a ssRNA-specific endoribonuclease."]
+[source: PMID:26763118 "Here we report the crystal structure of Csm6 from Thermus thermophilus and show that the protein is a ssRNA-specific endoribonuclease."]
 
-[PMID:26763118 "HEPN domain dimerization leads to the formation of a composite ribonuclease
-active site."]
+[source: PMID:26763118 "HEPN domain dimerization leads to the formation of a composite ribonuclease active site."]
 
-[PMID:28722012 "Upon target RNA binding by the interference complex, its Cas10 subunit
-converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6 by
-binding to its CRISPR-associated Rossmann fold (CARF) domain."]
+[source: PMID:28722012 "Upon target RNA binding by the interference complex, its Cas10 subunit converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6 by binding to its CRISPR-associated Rossmann fold (CARF) domain."]
 
-[PMID:28663439 "In addition, Csm6, a ribonuclease that is not part of the complex, is also
-required to provide full immunity."]
+[source: PMID:28663439 "In addition, Csm6, a ribonuclease that is not part of the complex, is also required to provide full immunity."]
 
-[PMID:28663439 "Acting as signaling molecules, cyclic oligoadenylates bind Csm6 to activate
-its nonspecific RNA degradation."]
+[source: PMID:28663439 "Acting as signaling molecules, cyclic oligoadenylates bind Csm6 to activate its nonspecific RNA degradation."]
 
 Note that the locus contains the partner this inference requires: Rv2824c is cas6
 (P9WPJ1, the processing endoribonuclease, reviewed separately in `genes/MYCTU/cas6/`), and

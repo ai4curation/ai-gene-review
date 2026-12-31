@@ -23,25 +23,25 @@ family placement below rather than with orthology).
 ## Established biology
 
 - TLR15 is restricted to birds and reptiles and is not the orthologue of any
-  mammalian TLR: [PMID:23066147 "TLR15 can only be identified in avian"] and
+  mammalian TLR: [source: PMID:23066147 "TLR15 can only be identified in avian"] and
   reptilian genomes, which places its origin after the bird/reptile–mammal split.
   Phylogenetically it falls near, but not inside, the TLR1/2/6/10 group:
-  [PMID:16495540 "TLR15 groups with high bootstrap support with the recognized TLR1/TLR2/TLR6/TLR10 clade but displays no close relationship to any particular clade member"].
+  [source: PMID:16495540 "TLR15 groups with high bootstrap support with the recognized TLR1/TLR2/TLR6/TLR10 clade but displays no close relationship to any particular clade member"].
 - It is a cell-surface receptor:
-  [PMID:21383168 "In contrast to TLR9, TLR15 is expressed at the cell surface"].
+  [source: PMID:21383168 "In contrast to TLR9, TLR15 is expressed at the cell surface"].
 - Its activation mechanism is unique among TLRs: it is not activated by binding a
   microbial molecular pattern but by proteolytic cleavage of its own ectodomain by
   secreted microbial proteases —
-  [PMID:21383168 "Activation of TLR15 involves proteolytic cleavage of the receptor ectodomain"]
+  [source: PMID:21383168 "Activation of TLR15 involves proteolytic cleavage of the receptor ectodomain"]
   and stimulation of NF-kappa-B-dependent transcription; removing the whole
   ectodomain makes the receptor constitutively active. The paper's own controls
   exclude the classical ligands: a panel including
-  [PMID:21383168 "various types of TLR ligands (LPS, di- and triacylated lipopeptides, zymosan, flagellin, TLR7/8 ligand, CpG DNA, and profilin-like protein) were tested for their ability to activate TLR15"]
+  [source: PMID:21383168 "various types of TLR ligands (LPS, di- and triacylated lipopeptides, zymosan, flagellin, TLR7/8 ligand, CpG DNA, and profilin-like protein) were tested for their ability to activate TLR15"]
   with and without candidate chicken heterodimerisation partners, and
-  [PMID:21383168 "a high dose of purified microbial TLR ligands did not activate TLR15"].
+  [source: PMID:21383168 "a high dose of purified microbial TLR ligands did not activate TLR15"].
 - An independent study found activation by yeast lysates:
-  [PMID:23066147 "TLR15 mediated NF-κB induction in response to lysates from yeast, but not those"]
-  [PMID:23066147 "derived from viral or bacterial pathogens, or a panel of well-characterized TLR"]
+  [source: PMID:23066147 "TLR15 mediated NF-κB induction in response to lysates from yeast, but not those"]
+  [source: PMID:23066147 "derived from viral or bacterial pathogens, or a panel of well-characterized TLR"]
   agonists; the activity was abolished by heat or by the serine-protease inhibitor
   PMSF, which is consistent with the protease-activation mechanism rather than with
   recognition of a yeast cell-wall carbohydrate (zymosan preparations did not
@@ -92,37 +92,37 @@ by secreted microbial proteases as the best-supported mechanism; MyD88-dependent
 to NF-kappa-B; no mammalian orthologue; explicit warning that the *Salmonella*, *Clostridium*
 and viral associations are expression-level and should not be treated as direct ligand
 recognition. The report's own summary line, that
-[file:CHICK/TLR15/TLR15-deep-research-falcon.md "pathogen-associated protease sensing remains its best-supported molecular function"],
+[source: file:CHICK/TLR15/TLR15-deep-research-falcon.md "pathogen-associated protease sensing remains its best-supported molecular function"],
 coincides with the review's deliberate refusal to upgrade GO:0038023 to GO:0038187.
 
 Additions taken up, each verified in a primary paper:
 
 - **The receptor is not confined to birds and reptiles** (`publications/PMID_36605191.md`).
-  [PMID:36605191 "TLR15 is presented in cartilaginous fish (only in holocephalans) and in lungfish"];
+  [source: PMID:36605191 "TLR15 is presented in cartilaginous fish (only in holocephalans) and in lungfish"];
   it is an ancient gnathostome lineage lost or pseudogenised in many groups, including mammals.
   `description` corrected. The same paper strengthens the REMOVE of GO:0042497 rather than
   weakening it:
-  [PMID:36605191 "Our phylogenetic analyses also show, with good support, that TLR15 forms a distinct subfamily within vertebrate TLRs"]
-  and [PMID:36605191 "an ectodomain with single-domain architecture, instead of the three-domain architecture shared by all TLR1 family members"]
+  [source: PMID:36605191 "Our phylogenetic analyses also show, with good support, that TLR15 forms a distinct subfamily within vertebrate TLRs"]
+  and [source: PMID:36605191 "an ectodomain with single-domain architecture, instead of the three-domain architecture shared by all TLR1 family members"]
   — the lipopeptide-binding site of the TLR1/TLR2 pair is built in the three-domain
   architecture this receptor does not have. Both quotes added to that row's `supported_by`.
 - **The signalling complex is better constrained** (`publications/PMID_37079400.md`). The
   cytoplasmic TIR domain was crystallised as a dimer with a TLR1-subfamily-unlike interface,
-  [PMID:37079400 "Collectively, our structural and mutational analyses suggest that TLR15TIR employs the BB, αC2 and DD regions for dimerization"],
+  [source: PMID:37079400 "Collectively, our structural and mutational analyses suggest that TLR15TIR employs the BB, αC2 and DD regions for dimerization"],
   and interface mutation abolished the dimer in solution. The GO:0043235 row stays
   KEEP_AS_NON_CORE, but its reason no longer says the composition is unknown: a homodimer is
   now the likely composition, while the isolated domain remains mostly monomeric and no
   full-length dimer has been shown. The same paper argues structurally for the adaptor,
-  [PMID:37079400 "These observations allow us to propose that TLR15 signals through MyD88"],
+  [source: PMID:37079400 "These observations allow us to propose that TLR15 signals through MyD88"],
   added to the GO:0002224 row.
 - **Independent receptor-dependence in a chicken cell background**
   (`publications/PMID_33514434.md`, abstract-only). Overexpression in DF-1 fibroblasts
-  augmented and [PMID:33514434 "knockdown of ChTLR15 in DF1 cells showed inverse effects"] on
+  augmented and [source: PMID:33514434 "knockdown of ChTLR15 in DF1 cells showed inverse effects"] on
   NF-kappa-B and NLRP3/IL-1-beta activation by *Eimeria tenella* sporozoites. Added to the
   GO:0002224 row.
 - **The one candidate protein ligand is itself a protease**
   (`publications/PMID_40639002.md`): an *E. tenella* aspartyl protease
-  [PMID:40639002 "identified as a potential TLR15 ligand by"] co-immunoprecipitation. Cited in
+  [source: PMID:40639002 "identified as a potential TLR15 ligand by"] co-immunoprecipitation. Cited in
   the GO:0038023 reason, because it reinforces protease activation rather than pattern binding.
 
 Considered and **not** taken up:

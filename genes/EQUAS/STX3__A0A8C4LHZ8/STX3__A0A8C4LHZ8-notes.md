@@ -22,7 +22,7 @@ A0A9L0J901 (`genes/EQUAS/STX3`). No ProtNLM2 files or prediction-evidence folder
   Q225; Phobius TM 264-288.
 - `../STX3/STX3-bioinformatics/RESULTS-rereview.md` classifies this product as syntaxin 3A (3A exons for
   both SNARE C-terminal half and anchor). Syntaxin 3B is the retinal ribbon-synapse form and kidney expresses
-  only 3A [PMID:18683220 "In contrast, nonneuronal tissues, such as kidney, express only syntaxin 3A."], so
+  only 3A [source: PMID:18683220 "In contrast, nonneuronal tissues, such as kidney, express only syntaxin 3A."], so
   3B-specific functions (ribbon synapse exocytosis, photoreceptor) were not transferred.
 - PAINT: fusogenic activity, vesicle fusion, SNARE complex, endomembrane system and intracellular protein
   transport at the family-wide node PTN000461349; exocytosis and plasma membrane at PTN000461524;
@@ -31,13 +31,10 @@ A0A9L0J901 (`genes/EQUAS/STX3`). No ProtNLM2 files or prediction-evidence folder
 
 ### Literature (mammalian syntaxin 3, not donkey)
 
-- Apical plasma membrane SNARE in polarised epithelia, targeted by FMDE motif [PMID:16785322 "This result
-  indicates that the apical targeting signal of syntaxin 3 is centered around the first four residues (FMDE)
-  of this conserved motif and that the residues F31, D33, and E34 play a critical role."].
+- Apical plasma membrane SNARE in polarised epithelia, targeted by FMDE motif [source: PMID:16785322 "This result indicates that the apical targeting signal of syntaxin 3 is centered around the first four residues (FMDE) of this conserved motif and that the residues F31, D33, and E34 play a critical role."].
 - Complexes with Munc-18-2, SNAP-23 and cellubrevin [PMID:9701566]; Munc18-2/Vamp7/Stx3 apical cargo
   exocytosis [PMID:26553929]; CFTR exocytosis [PMID:20844248]; apical protein delivery [PMID:11003604].
-- Human loss of function causes variant MVID [PMID:24726755 "STX3 is an apical receptor involved in membrane
-  fusion of apical vesicles in enterocytes."].
+- Human loss of function causes variant MVID [source: PMID:24726755 "STX3 is an apical receptor involved in membrane fusion of apical vesicles in enterocytes."].
 - Mast cell regulated and compound exocytosis [PMID:30563839, PMID:24323579]; beta-cell newcomer granule
   fusion [PMID:23132338]; postsynaptic AMPAR exocytosis in LTP [PMID:23395379]; neurite growth and
   arachidonic acid target [PMID:16598260] (not annotated: outgrowth is a downstream outcome).

@@ -29,8 +29,7 @@ prediction-evidence folder was opened for this review.
   structural feature of the tomato PG1 beta subunit is therefore absent.
 
 ### Literature
-- Ding et al. 2009 [PMID:19363683 "Two genes (OsBURP05 and OsBURP16) were responsive to
-  all the stress treatments"]: genome-wide family; abstract only.
+- Ding et al. 2009 [source: PMID:19363683 "Two genes (OsBURP05 and OsBURP16) were responsive to all the stress treatments"]: genome-wide family; abstract only.
 - Liu et al. 2014 [PMID:24237159]: the only functional study.
   - Expression: mainly young leaves, leaf lamina, leaf cushion and internodes;
     transcripts induced by cold, drought (PEG) and NaCl. ABA: the abstract says induced,

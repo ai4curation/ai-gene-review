@@ -6,17 +6,10 @@ No deep-research provider was available; literature research done from the cache
 ## Biology
 
 - WbpE is the third enzyme of the UDP-ManNAc3NAcA pathway (WbpA-WbpB-WbpE-WbpD-WbpI)
-  [PMID:19348502 "is thought to be produced by five enzymes (WbpA, WbpB, WbpE, WbpD, and WbpI) in a
-  stepwise manner starting from UDP-GlcNAc"].
-- Coupled activity with WbpB [PMID:19282284 "Activities of His(6)-WbpB and His(6)-WbpE were detected
-  only when both proteins were combined in the same reaction."]; [PMID:19348502 "WbpB and WbpE are a
-  dehydrogenase/aminotransferase pair that converts UDP-GlcNAcA to UDP-GlcNAc(3NH(2))A in a coupled
-  reaction"].
-- PLP structure, homodimer [PMID:20604544 "we present the crystal structure of the aminotransferase
-  WbpE from P. aeruginosa PAO1 in complex with the cofactor pyridoxal 5'-phosphate (PLP)"].
-- Knockout lacks B-band O antigen; complemented by B. pertussis wlbC [PMID:18621892 "The evidence
-  presented here demonstrates that B-band O antigen is not produced when wbpB or wbpE is knocked out in
-  P. aeruginosa"].
+  [source: PMID:19348502 "is thought to be produced by five enzymes (WbpA, WbpB, WbpE, WbpD, and WbpI) in a stepwise manner starting from UDP-GlcNAc"].
+- Coupled activity with WbpB [source: PMID:19282284 "Activities of His(6)-WbpB and His(6)-WbpE were detected only when both proteins were combined in the same reaction."]; [source: PMID:19348502 "WbpB and WbpE are a dehydrogenase/aminotransferase pair that converts UDP-GlcNAcA to UDP-GlcNAc(3NH(2))A in a coupled reaction"].
+- PLP structure, homodimer [source: PMID:20604544 "we present the crystal structure of the aminotransferase WbpE from P. aeruginosa PAO1 in complex with the cofactor pyridoxal 5'-phosphate (PLP)"].
+- Knockout lacks B-band O antigen; complemented by B. pertussis wlbC [source: PMID:18621892 "The evidence presented here demonstrates that B-band O antigen is not produced when wbpB or wbpE is knocked out in P. aeruginosa"].
 - No GO MF term for EC 2.6.1.98; GO:0008483 transaminase activity is the most specific.
 
 ### Annotation decisions

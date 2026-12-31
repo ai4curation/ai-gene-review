@@ -10,12 +10,10 @@ this session), PMID:41676062 (review).
 - SFP aldolase is one of the four sulfo-EMP reactions shown with purified enzymes
   [PMID:24463506].
 - Denger et al. detected DHAP and SLA in a coupled YihS/YihV/YihT system
-  [PMID:33791429 "Schleheck and co-workers detected the formation of DHAP and SLA in a
-  coupled system containing SQ and recombinantly produced YihS, YihV, and YihT"].
+  [source: PMID:33791429 "Schleheck and co-workers detected the formation of DHAP and SLA in a coupled system containing SQ and recombinantly produced YihS, YihV, and YihT"].
 - Caveat: Sharma et al. could not detect activity of recombinant E. coli YihT on
   synthetic SFP and characterised the Salmonella ortholog (87% similar) instead
-  [PMID:33791429 "we could not detect the formation of DHAP or SLA under a range of
-  conditions"]. Activity of E. coli YihT therefore rests on the Denger coupled assay
+  [source: PMID:33791429 "we could not detect the formation of DHAP or SLA under a range of conditions"]. Activity of E. coli YihT therefore rests on the Denger coupled assay
   plus orthology; I do not treat the negative as evidence against function (likely an
   expression/handling issue; E. coli yihT deletion abolishes growth on SQ, UniProt
   DISRUPTION PHENOTYPE, PubMed:24463506).

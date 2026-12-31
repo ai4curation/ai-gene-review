@@ -14,18 +14,18 @@
 ## Mammalian CTDSPL2 (SCP4)
 
 - CTD phosphatase, chromatin-associated
-  [PMID:26920047 "SCP4 exhibited Ser5-preferential CTD phosphatase activity in vitro, while small interfering RNA-mediated SCP4 knockdown in HeLa cells increased phosphorylation levels of Pol II at Ser5 and Ser7, but not at Ser2."]
+  [source: PMID:26920047 "SCP4 exhibited Ser5-preferential CTD phosphatase activity in vitro, while small interfering RNA-mediated SCP4 knockdown in HeLa cells increased phosphorylation levels of Pol II at Ser5 and Ser7, but not at Ser2."]
 - FoxO1/3a phosphatase in liver; gluconeogenesis
-  [PMID:28851713 "In this study, we discovered a nuclear phosphatase, SCP4/CTDSPL2 (SCP4), that dephosphorylated FoxO1/3a and promoted FoxO1/3a transcription activity."]
-  [PMID:28851713 "Moreover, we demonstrated that gene ablation of SCP4 led to hypoglycemia in neonatal mice."]
+  [source: PMID:28851713 "In this study, we discovered a nuclear phosphatase, SCP4/CTDSPL2 (SCP4), that dephosphorylated FoxO1/3a and promoted FoxO1/3a transcription activity."]
+  [source: PMID:28851713 "Moreover, we demonstrated that gene ablation of SCP4 led to hypoglycemia in neonatal mice."]
 - Domain organization; Smad1/5/8
-  [PMID:28506762 "SCP4 consists of a regulatory domain (amino acids 1–262), which contains two nuclear locations signaling (NLS), and a catalytic phosphatase domain (amino acids 263–466) that reportedly dephosphorylates Smad1/5"]
-  [PMID:28506762 "Our interest in SCP4 (also called CTDSPL2) was stimulated by the finding that SCP4 specifically dephosphorylates transcription factor Smad1/5/8; these reactions attenuate BMP-induced transcriptional activities [26;27]."]
+  [source: PMID:28506762 "SCP4 consists of a regulatory domain (amino acids 1–262), which contains two nuclear locations signaling (NLS), and a catalytic phosphatase domain (amino acids 263–466) that reportedly dephosphorylates Smad1/5"]
+  [source: PMID:28506762 "Our interest in SCP4 (also called CTDSPL2) was stimulated by the finding that SCP4 specifically dephosphorylates transcription factor Smad1/5/8; these reactions attenuate BMP-induced transcriptional activities [26;27]."]
 - Catalytic motif; D293/D295
-  [PMID:35021089 "In addition, we cloned point mutations of SCP4 that changed aspartate residues in the putative DxDx(V/T) catalytic motif to alanine."]
-  [PMID:35021089 "Despite similar expression levels to the wild-type protein, SCP4D293A, SCP4D295A, and SCP4D293A/D295A mutants were unable to support MOLM-13 growth (Figures 3G and 3H)."]
+  [source: PMID:35021089 "In addition, we cloned point mutations of SCP4 that changed aspartate residues in the putative DxDx(V/T) catalytic motif to alanine."]
+  [source: PMID:35021089 "Despite similar expression levels to the wild-type protein, SCP4D293A, SCP4D295A, and SCP4D293A/D295A mutants were unable to support MOLM-13 growth (Figures 3G and 3H)."]
 - Histone H3 Thr3 phosphatase
-  [PMID:42315649 "Here, we identify the nuclear phosphatase SCP4 as a novel H3T3 phosphatase through a systematic phosphatase library screening."]
+  [source: PMID:42315649 "Here, we identify the nuclear phosphatase SCP4 as a novel H3T3 phosphatase through a systematic phosphatase library screening."]
 - Cartilage (mouse, FoxO3a) [PMID:38886174] and a 2026 review [PMID:42208850] were read for
   background; not cited in the review.
 

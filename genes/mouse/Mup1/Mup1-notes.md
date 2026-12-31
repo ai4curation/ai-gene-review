@@ -20,12 +20,9 @@ A secreted lipocalin made mainly by the liver, circulating in blood and excreted
 binds small volatile pheromones in its beta-barrel and also acts itself as a protein pheromone
 detected by vomeronasal neurons.
 
-- [PMID:11316880 "The mouse major urinary proteins are pheromone-binding proteins that function as
-  carriers of volatile effectors of mouse physiology and behavior."]
-- [PMID:18064011 "Our results substantiate the idea of MUP proteins as pheromone ligands that
-  mediate male-male aggression"]
-- [PMID:19258313 "Major urinary protein (MUP) 1 is a lipocalin family member abundantly secreted
-  into the circulation by the liver."]
+- [source: PMID:11316880 "The mouse major urinary proteins are pheromone-binding proteins that function as carriers of volatile effectors of mouse physiology and behavior."]
+- [source: PMID:18064011 "Our results substantiate the idea of MUP proteins as pheromone ligands that mediate male-male aggression"]
+- [source: PMID:19258313 "Major urinary protein (MUP) 1 is a lipocalin family member abundantly secreted into the circulation by the liver."]
 
 ## The receptor-term row (GO:0005009 insulin receptor activity, IDA, UniProt, PMID:19258313)
 
@@ -34,10 +31,8 @@ GO:0005009 is_a GO:0004714 transmembrane receptor protein tyrosine kinase activi
 apply. The full text of the cited paper measured insulin receptor tyrosine phosphorylation in liver
 and found MUP1 did not change it:
 
-- [PMID:19258313 "Insulin similarly stimulated tyrosine phosphorylation of the insulin receptor in
-  both MUP1 and β-gal adenovirus-infected mice"]
-- [PMID:19258313 "In addition, MUP1 overexpression neither significantly altered plasma insulin
-  levels nor enhanced insulin signaling."]
+- [source: PMID:19258313 "Insulin similarly stimulated tyrosine phosphorylation of the insulin receptor in both MUP1 and β-gal adenovirus-infected mice"]
+- [source: PMID:19258313 "In addition, MUP1 overexpression neither significantly altered plasma insulin levels nor enhanced insulin signaling."]
 
 The authors instead propose an unidentified MUP1 receptor on hepatocytes. Decision: REMOVE, with a
 WRONG_TERM source defect to UniProt at CONFIRMED confidence (full text read; the paper argues

@@ -6,8 +6,7 @@
 - No deep-research API keys; literature synthesis in `Scnn1b-deep-research-manual.md`.
 - 103 GOA rows. Key decisions:
   - MF: ENaC beta is a pore-forming subunit of a constitutively active, amiloride-sensitive
-    Na+ channel [PMID:8107805 "Here we identify two other subunits (beta and gamma) by
-    functional complementation of the alpha-subunit of the rat epithelial Na+ channel"].
+    Na+ channel [source: PMID:8107805 "Here we identify two other subunits (beta and gamma) by functional complementation of the alpha-subunit of the rat epithelial Na+ channel"].
     `sodium channel activity` (GO:0005272) accepted. `ligand-gated sodium channel activity`
     (GO:0015280) modified to GO:0005272: ENaC has no physiological ligand gate; its activity
     is set by open probability, proteolysis and surface number [PMID:24419567]. The family

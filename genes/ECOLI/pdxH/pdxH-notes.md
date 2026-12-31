@@ -17,19 +17,13 @@ reference protein.
 
 ## Function
 
-- [PMID:7860596 "In the presence of molecular oxygen, the PdxH enzyme uses PNP
-  or PMP as a substrate (Km = 2 and 105 microM and kcat = 0.76 and 1.72 s-1 for
-  PNP and PMP, respectively) and produces hydrogen peroxide."]
-- [PMID:7860596 "Comparison of kcat/Km values suggests that PNP rather than PMP
-  is the in vivo substrate of E. coli PdxH oxidase."]
-- Hydride to FMN: [PMID:11786019 "A hydrogen atom is removed from C4' during the
-  oxidation and a pair of electrons is transferred to tightly bound FMN."]
-- Both routes: [PMID:34019876 "responsible for the last step of PLP
-  biosynthesis and is also involved in the PLP salvage pathway."]
+- [source: PMID:7860596 "In the presence of molecular oxygen, the PdxH enzyme uses PNP or PMP as a substrate (Km = 2 and 105 microM and kcat = 0.76 and 1.72 s-1 for PNP and PMP, respectively) and produces hydrogen peroxide."]
+- [source: PMID:7860596 "Comparison of kcat/Km values suggests that PNP rather than PMP is the in vivo substrate of E. coli PdxH oxidase."]
+- Hydride to FMN: [source: PMID:11786019 "A hydrogen atom is removed from C4' during the oxidation and a pair of electrons is transferred to tightly bound FMN."]
+- Both routes: [source: PMID:34019876 "responsible for the last step of PLP biosynthesis and is also involved in the PLP salvage pathway."]
 - PLP allosteric "arginine cage" at the subunit interface (PMID:34019876).
 - PMID:7696318 reported a monomer for the MBP-fusion-derived protein, contradicted
-  by later homodimer findings [PMID:9693059 "Both the holo- and apoenzymes were
-  homodimers."]; marked DISPUTED in reference_review.
+  by later homodimer findings [source: PMID:9693059 "Both the holo- and apoenzymes were homodimers."]; marked DISPUTED in reference_review.
 
 ## Curation decisions
 

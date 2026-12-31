@@ -34,8 +34,8 @@
   domain has no counterpart in cec-10
   [file:worm/cec-10/cec-10-bioinformatics/RESULTS.md].
 - SBF/MBF DNA-binding subunits are fungal-specific, derived from a viral KilA-N protein
-  [PMID:27162172 "We were unable to find any eukaryotic homologs of SBF or Whi5 outside of fungi"];
-  animals use E2F [PMID:27162172 "SBF and its ancestral animal counterpart E2F"].
+  [source: PMID:27162172 "We were unable to find any eukaryotic homologs of SBF or Whi5 outside of fungi"];
+  animals use E2F [source: PMID:27162172 "SBF and its ancestral animal counterpart E2F"].
 - Conclusion: the PAINT IBD is placed at a node deep enough to take in a sporadic
   metazoan ankyrin/chromodomain lineage. That lineage cannot form an MBF complex, since
   animals have no MBF DNA-binding subunit. In IBA_REVIEW terms this is `PROPAGATION_BAD` with
@@ -49,9 +49,7 @@
 ## Related CEC proteins (context only)
 
 - CEC-4 is a C. elegans chromodomain protein that binds methylated H3K9 and anchors
-  heterochromatin at the nuclear periphery [PMID:26607792 "CEC-4 binds preferentially
-  mono-, di-, or tri-methylated H3K9 and localizes at the nuclear envelope independently
-  of H3K9 methylation and nuclear lamin."]. No such data exist for CEC-10. Shared
+  heterochromatin at the nuclear periphery [source: PMID:26607792 "CEC-4 binds preferentially mono-, di-, or tri-methylated H3K9 and localizes at the nuclear envelope independently of H3K9 methylation and nuclear lamin."]. No such data exist for CEC-10. Shared
   "CEC" nomenclature reflects the chromodomain only. It does not show that CEC-10 binds
   H3K9me.
 

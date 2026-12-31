@@ -7,7 +7,7 @@
   diphosphate [source: file:PSEPK/cysD/cysD-uniprot.txt "With CysN forms the ATP sulfurylase (ATPS) that catalyzes the adenylation of sulfate producing adenosine 5'-phosphosulfate"].
 - A homologous Pseudomonas CysD/CysN complex has been biochemically and
   structurally characterized; GTP turnover by CysN is coupled to APS formation
-  [PMID:16387658, "coupling the energy of GTP hydrolysis to APS formation"].
+  [source: PMID:16387658 "coupling the energy of GTP hydrolysis to APS formation"].
 - The review therefore treats GO:0004781 and sulfate assimilation as core and
   the generic catalytic-activity annotation as over-annotated.
 

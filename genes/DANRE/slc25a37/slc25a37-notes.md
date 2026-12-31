@@ -2,9 +2,9 @@
 
 ## 2026-05-09 review notes
 
-- Core function is mitochondrial inner-membrane ferrous iron transport/import for erythroid heme biosynthesis [file:DANRE/slc25a37/slc25a37-uniprot.txt "Mitochondrial iron transporter that specifically mediates iron uptake"].
-- Broad iron-transporter/transmembrane-transport annotations were modified to ferrous iron transporter activity and iron import into mitochondrion [file:DANRE/slc25a37/slc25a37-uniprot.txt "Reaction=Fe(2+)(in) = Fe(2+)(out)"].
-- Erythrocyte development, maturation, and embryonic hemopoiesis are retained as non-core phenotypes downstream of impaired mitochondrial iron uptake [PMID:16511496 "profound hypochromic anaemia and erythroid maturation arrest"].
+- Core function is mitochondrial inner-membrane ferrous iron transport/import for erythroid heme biosynthesis [source: file:DANRE/slc25a37/slc25a37-uniprot.txt "Mitochondrial iron transporter that specifically mediates iron uptake"].
+- Broad iron-transporter/transmembrane-transport annotations were modified to ferrous iron transporter activity and iron import into mitochondrion [source: file:DANRE/slc25a37/slc25a37-uniprot.txt "Reaction=Fe(2+)(in) = Fe(2+)(out)"].
+- Erythrocyte development, maturation, and embryonic hemopoiesis are retained as non-core phenotypes downstream of impaired mitochondrial iron uptake [source: PMID:16511496 "profound hypochromic anaemia and erythroid maturation arrest"].
 
 ## Re-review 2026-09-29
 
@@ -18,10 +18,7 @@ review blocks were replaced with evidence-specific summaries and reasons.
   their merits; the yaml rows are legitimate and must be kept.
 - Core activity: ferrous iron transmembrane transport across the mitochondrial inner
   membrane, feeding heme synthesis in erythroblasts. IBA GO:0015093 and the ZFIN
-  IMP/IBA GO:0048250 rows are ACCEPT [PMID:16511496 "Our data show that mfrn functions as
-  the principal mitochondrial iron importer essential for haem biosynthesis in vertebrate
-  erythroblasts."] [file:DANRE/slc25a37/slc25a37-uniprot.txt "Reaction=Fe(2+)(in) =
-  Fe(2+)(out); Xref=Rhea:RHEA:28486"].
+  IMP/IBA GO:0048250 rows are ACCEPT [source: PMID:16511496 "Our data show that mfrn functions as the principal mitochondrial iron importer essential for haem biosynthesis in vertebrate erythroblasts."] [source: file:DANRE/slc25a37/slc25a37-uniprot.txt "Reaction=Fe(2+)(in) = Fe(2+)(out); Xref=Rhea:RHEA:28486"].
 - GO:0005381 (IEA ARBA and ZFIN IMP) and GO:0055085 (IEA InterPro) are MODIFY to the
   specific children GO:0015093 / GO:0048250; these are granularity refinements, not
   challenges to the curator (the Shaw 2006 cache is abstract only, full text unseen).
@@ -31,14 +28,7 @@ review blocks were replaced with evidence-specific summaries and reasons.
 - Developmental IMP rows (erythrocyte development PMID:25957689, embryonic hemopoiesis
   PMID:21627978 and PMID:9007251, erythrocyte maturation PMID:16511496) are
   KEEP_AS_NON_CORE: each records a genuine mutant phenotype, but the program that fails
-  is downstream of the iron-supply step mitoferrin-1 performs [PMID:25957689 "ALA
-  supplementation specifically rescued anemia in ALAS2 mutant (sauternes, (Brownlie et
-  al., 1998)) embryos, but not anemia in mitochondrial iron transporter mutants
-  (frascati, (Shaw et al., 2006))"] [PMID:21627978 "normal human MFRN1 cDNA was able to
-  fully complement the anemia in mutant embryos"] [PMID:9007251 "Mutations in five genes,
-  chablis, frascati, merlot, retsina, thunderbird and two possibly unique mutations cause
-  a progressive decrease in the number of blood cells during the first 5 days of
-  development."].
+  is downstream of the iron-supply step mitoferrin-1 performs [source: PMID:25957689 "ALA supplementation specifically rescued anemia in ALAS2 mutant (sauternes, (Brownlie et al., 1998)) embryos, but not anemia in mitochondrial iron transporter mutants (frascati, (Shaw et al., 2006))"] [source: PMID:21627978 "normal human MFRN1 cDNA was able to fully complement the anemia in mutant embryos"] [source: PMID:9007251 "Mutations in five genes, chablis, frascati, merlot, retsina, thunderbird and two possibly unique mutations cause a progressive decrease in the number of blood cells during the first 5 days of development."].
 - reference_review added to all four PMIDs (all VERIFIED against cached titles);
   description rewritten as standalone biology; core_functions carries the single
   Fe2+-import activity. Validation: zero errors, zero warnings (the deep-research

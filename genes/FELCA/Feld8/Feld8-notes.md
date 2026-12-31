@@ -3,7 +3,7 @@
 Curated from the ALLERGENS backlog (alias Feld8; UniProt unreviewed/TrEMBL).
 
 - Secreted **BPI/LBP/PLUNC superfamily (PLUNC family)** salivary protein
-  [file:FELCA/Feld8/Feld8-uniprot.txt "Belongs to the BPI/LBP/Plunc superfamily. Plunc family."];
+  [source: file:FELCA/Feld8/Feld8-uniprot.txt "Belongs to the BPI/LBP/Plunc superfamily. Plunc family."];
   minor cat allergen (Allergome 9034); UniProt SubName "Lipid binding protein".
 - PLUNC/latherin-like proteins are lipid-binding biological surfactants of oral/airway
   secretions (surface-tension reduction, airway-surface-liquid/surfactant homeostasis,

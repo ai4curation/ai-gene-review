@@ -32,22 +32,22 @@ activity`, with the target being host type I-F Cas3. **The assignment holds and 
 supported by two independent structures.**
 
 Wang X et al.
-[PMID:27455460 "Here we report the crystal structure of the anti-CRISPR protein AcrF3 in complex with Pseudomonas aeruginosa Cas3 (PaCas3)."],
-[PMID:27455460 "AcrF3 forms a homodimer that locks PaCas3 in an ADP-bound form, blocks the entrance of the DNA-binding tunnel in the helicase domain, and masks the linker region and C-terminal domain of PaCas3, thereby preventing recruitment by Cascade and inhibiting the type I-F CRISPR-Cas system."].
+[source: PMID:27455460 "Here we report the crystal structure of the anti-CRISPR protein AcrF3 in complex with Pseudomonas aeruginosa Cas3 (PaCas3)."],
+[source: PMID:27455460 "AcrF3 forms a homodimer that locks PaCas3 in an ADP-bound form, blocks the entrance of the DNA-binding tunnel in the helicase domain, and masks the linker region and C-terminal domain of PaCas3, thereby preventing recruitment by Cascade and inhibiting the type I-F CRISPR-Cas system."].
 
 Wang J et al. independently
-[PMID:27585537 "our structural analysis of the Cas3-AcrF3 complex revealed that the AcrF3 dimer binds to HD, Linker and CTD domains of the Cas3 protein, therefore blocking the replaced non-complementary DNA access of Cas3"],
+[source: PMID:27585537 "our structural analysis of the Cas3-AcrF3 complex revealed that the AcrF3 dimer binds to HD, Linker and CTD domains of the Cas3 protein, therefore blocking the replaced non-complementary DNA access of Cas3"],
 and add a consequence the first paper did not report — inhibition also blocks primed
 spacer acquisition
-[PMID:27585537 "DNA degradation via inhibiting recruitment of Cas3 by Csy complex. In addition, inhibition of Cas3-guided DNA degradation also blocks primed spacer acquisition. In summary, the AcrF3 dimer overcomes the CRISPR system at both the crRNA interference and the primed acquisition stages."].
+[source: PMID:27585537 "DNA degradation via inhibiting recruitment of Cas3 by Csy complex. In addition, inhibition of Cas3-guided DNA degradation also blocks primed spacer acquisition. In summary, the AcrF3 dimer overcomes the CRISPR system at both the crRNA interference and the primed acquisition stages."].
 That second point is biologically significant: AcrF3 does not merely spare the current
 infection, it prevents the host from updating its CRISPR memory against the phage.
 
 Bondy-Denomy et al. established the mechanism class biochemically before either structure
-[PMID:26416740 "The third anti-CRISPR protein operates by binding to the Cas3 helicase-nuclease and preventing its recruitment to the DNA-bound CRISPR-Cas complex."],
+[source: PMID:26416740 "The third anti-CRISPR protein operates by binding to the Cas3 helicase-nuclease and preventing its recruitment to the DNA-bound CRISPR-Cas complex."],
 and noted the striking downstream effect that the inhibited system is converted into a
 DNA-binding-only module
-[PMID:26416740 "In vivo, this anti-CRISPR can convert the CRISPR-Cas system into a transcriptional repressor"].
+[source: PMID:26416740 "In vivo, this anti-CRISPR can convert the CRISPR-Cas system into a transcriptional repressor"].
 
 `GO:0140311 protein sequestering activity` is defined as "Binding to a protein to prevent
 it from interacting with other partners or to inhibit its localization to the area of the
@@ -58,7 +58,7 @@ in the module for which GO already has a precise molecular-function term**, and 
 term is proposed here.
 
 Note that in type I-F Cas2 and Cas3 are a single fusion protein
-[PMID:27585537 "In the type I-F CRISPR system, Cas2 and Cas3 are coded by one gene as a fused protein"],
+[source: PMID:27585537 "In the type I-F CRISPR system, Cas2 and Cas3 are coded by one gene as a fused protein"],
 so the sequestered entity is Cas2/3; the term is unaffected.
 
 ## GOA state: one annotation, and it is an over-annotation

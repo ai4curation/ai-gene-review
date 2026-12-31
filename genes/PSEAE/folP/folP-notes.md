@@ -3,7 +3,7 @@
 No deep-research provider was available; notes compiled from the UniProt entry (unreviewed) and the cached abstract.
 
 - DHPS family (TIGR01496, PROSITE PS00792/PS00793, pterin-binding domain). No P. aeruginosa-specific biochemical paper on PA4750 was found in the cache.
-- PseudoCAP seed reference: [PMID:1657875 "were purified to homogeneity from crude extracts of Escherichia coli MC4100"]. The paper is about E. coli HPPK and DHPS.
+- PseudoCAP seed reference: [source: PMID:1657875 "were purified to homogeneity from crude extracts of Escherichia coli MC4100"]. The paper is about E. coli HPPK and DHPS.
 
 ## PseudoCAP IBA-seed assessment
 

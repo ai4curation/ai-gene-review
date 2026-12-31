@@ -15,17 +15,17 @@ Both are IFT-A core subunits; do not conflate them.
 ## KNOWN (well supported)
 
 ### 1. CHE-11 is a core subunit of the IFT-A ("Complex A") particle
-- [PMID:11301258 "DAF-10 and CHE-11 (two Complex A polypeptides)"] — Qin, Rosenbaum & Barr
+- [source: PMID:11301258 "DAF-10 and CHE-11 (two Complex A polypeptides)"] — Qin, Rosenbaum & Barr
   (2001) directly identified CHE-11 as one of the two Complex A (IFT-A) polypeptides assayed
   (with DAF-10), alongside OSM-5 (Complex B) and CHE-2.
 - ComplexPortal CPX-1289 (IFT complex A) records CHE-11 as a subunit (NAS, GOA reference
   PMID:28479320).
-- [PMID:27930654 "disrupted CHE-11 (IFT140), which is a component of IFT-A essential for IFT"]
+- [source: PMID:27930654 "disrupted CHE-11 (IFT140), which is a component of IFT-A essential for IFT"]
   — Jensen et al. (2016) describe CHE-11 as the IFT140 component of IFT-A that is essential
   for IFT.
 
 ### 2. CHE-11 undergoes/drives intraflagellar transport in sensory cilia
-- [PMID:11301258 "move at the same rate"] — OSM-5, DAF-10, CHE-11 and CHE-2 all move at the
+- [source: PMID:11301258 "move at the same rate"] — OSM-5, DAF-10, CHE-11 and CHE-2 all move at the
   same rate along C. elegans sensory cilia (i.e. as part of the moving IFT machinery).
 - The IFT-A complex is the retrograde (tip-to-base) module of IFT (driven by cytoplasmic
   dynein-2); the anterograde module is IFT-B + kinesin-2. As an IFT-A subunit CHE-11 is
@@ -33,8 +33,7 @@ Both are IFT-A core subunits; do not conflate them.
   to sustain the whole cycle, for IFT/cilium assembly overall.
 
 ### 3. CHE-11 is required for ciliary IFT and cilium assembly (loss-of-function phenotype)
-- [PMID:27930654 "Although GFP::RAB-28 is observed within the truncated cilia of che-11
-  mutants, we could not detect processive movement of the GFP signals"] — che-11(e1810)
+- [source: PMID:27930654 "Although GFP::RAB-28 is observed within the truncated cilia of che-11 mutants, we could not detect processive movement of the GFP signals"] — che-11(e1810)
   mutants have **truncated cilia** and abolished processive ciliary transport of the IFT cargo
   RAB-28; this establishes CHE-11 as required for (a positive regulator of) IFT of ciliary
   cargo and for building a normal-length cilium.
@@ -43,20 +42,17 @@ Both are IFT-A core subunits; do not conflate them.
   (PMID:11301258, PMID:17420466).
 
 ### 4. che-11 mutants are Dyf (dye-filling defective) with structurally defective chemosensory cilia
-- [PMID:1732156 "Dauer-defective mutations in nine genes cause structurally defective
-  chemosensory cilia, thereby blocking chemosensation"] — Vowels & Thomas (1992): che-11 is
+- [source: PMID:1732156 "Dauer-defective mutations in nine genes cause structurally defective chemosensory cilia, thereby blocking chemosensation"] — Vowels & Thomas (1992): che-11 is
   one of the cilium-structure genes whose mutations block chemosensation and perturb
   chemosensory (dauer) decision-making.
-- [PMID:14982934 "mev-4 had a nonsense mutation on the che-11 gene"] — the paraquat-resistance
+- [source: PMID:14982934 "mev-4 had a nonsense mutation on the che-11 gene"] — the paraquat-resistance
   mutant mev-4 is a che-11 nonsense allele with a **Dyf phenotype** (dye-filling defective).
 
 ### 5. Downstream / pleiotropic sensory consequences of losing ciliary function
 These are phenotypes of the *cilium-defective animal*, not molecular activities of CHE-11.
-- Extended adult lifespan: [PMID:14982934 "One mutant named mev-4 was long-lived and showed
-  cross-resistance to heat and Dyf phenotype"]. (Also GOA IMP determination of adult lifespan
+- Extended adult lifespan: [source: PMID:14982934 "One mutant named mev-4 was long-lived and showed cross-resistance to heat and Dyf phenotype"]. (Also GOA IMP determination of adult lifespan
   from PMID:19208769.)
-- Resistance to oxidative stress (paraquat): [PMID:14982934 "We isolated mutants resistant to
-  paraquat from nematode Caenorhabditis elegans"]; paraquat is an oxidative-stress generator.
+- Resistance to oxidative stress (paraquat): [source: PMID:14982934 "We isolated mutants resistant to paraquat from nematode Caenorhabditis elegans"]; paraquat is an oxidative-stress generator.
 - Cross-resistance to heat (response to heat): PMID:14982934 (same quote as lifespan).
 - Hyperosmotic response: GOA IMP (PMID:14982934) — WB curator annotation; not stated in the
   abstract but consistent with Dyf/osmotic-avoidance phenotypes of ciliary mutants.

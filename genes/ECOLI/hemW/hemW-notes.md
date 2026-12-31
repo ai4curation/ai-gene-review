@@ -6,15 +6,15 @@ of PMID:29282292 (PMC5818191; the cache has only the abstract) and UniProt.
 
 ## Function: heme chaperone, not CPDH
 - One heme per subunit; the cluster is required for dimerization and transfer but not for binding.
-  [PMID:29282292 "intact iron-sulfur cluster was required for HemW dimerization and HemW-catalyzed heme transfer but not for stable heme binding"]
+  [source: PMID:29282292 "intact iron-sulfur cluster was required for HemW dimerization and HemW-catalyzed heme transfer but not for stable heme binding"]
 - Transfers heme to heme-depleted NarGHI and restores its activity.
-  [PMID:29282292 "heme that was covalently bound to HemW was actively transferred to a heme-depleted, catalytically inactive nitrate reductase"]
+  [source: PMID:29282292 "heme that was covalently bound to HemW was actively transferred to a heme-depleted, catalytically inactive nitrate reductase"]
 - PMC full text: "E. coli pGEX hemW failed to restore anaerobic growth of the mutant" (the delta hemN strain), which shows that HemW does not harbor coproporphyrinogen III dehydrogenase activity.
 - PMC full text: HemW binds [14C]SAM. Its SAM cleavage is at the HemN-without-substrate background level. "SAM did not influence the heme transfer reaction."
 - PMC full text: the hemW mutant has a "slight, but highly reproducible growth phenotype" under nitrate respiration, which suggests that a second heme-inserting system exists.
 - PMC full text: butanone extraction points to covalent heme, but "strong binding of the heme in a tight hydrophobic pocket ... cannot be excluded".
-- L. lactis orthologue: [PMID:22142238 "showed that it is devoid of CPDH activity in vivo and in vitro"]
-- Review: [PMID:37101575 "heme is inserted into enzymes by the cytoplasmic heme chaperone HemW"]
+- L. lactis orthologue: [source: PMID:22142238 "showed that it is devoid of CPDH activity in vivo and in vitro"]
+- Review: [source: PMID:37101575 "heme is inserted into enzymes by the cytoplasmic heme chaperone HemW"]
 
 ## GO term search for heme chaperone activity (QuickGO, 2026-10-19)
 - No MF term exists for "heme chaperone", "heme transfer", "heme insertion", "heme delivery" or "heme carrier".

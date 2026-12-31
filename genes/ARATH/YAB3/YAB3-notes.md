@@ -8,7 +8,7 @@
   `YAB3-deep-research-manual.md`.
 - Key paper PMID:23133401 (Gonzalez-Reig 2012) read in full: YAB3 is part of JAG/FIL
   activity in the ovary; yab3 single mutant raises BP transcripts in pistils by qRT-PCR
-  [PMID:23133401 "including yab3"]; as1 yab3 fruits form ectopic valve margin. Supports
+  [source: PMID:23133401 "including yab3"]; as1 yab3 fruits form ectopic valve margin. Supports
   fruit development (non-core) and the repressive role toward BP.
 - PMID:23025792 read (full text): BD:YAB3 activates UAS::LUC in planta (1.8-fold) but not
   in yeast; YABs proposed to be bifunctional TFs.

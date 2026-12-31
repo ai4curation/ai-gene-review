@@ -10,10 +10,10 @@ A tempting signal for detecting non-physiological activities is low catalytic
 efficiency: benzil reductase turns over at 9-64 min-1, far below a
 well-matched enzyme. pcpB refutes it as a standalone criterion. Its kcat is
 0.024 s-1
-[PMID:22482720 "The k(cat) for PCP (0.024 s(-1)) is very low, suggesting that the enzyme is not well evolved for turnover of this substrate."],
+[source: PMID:22482720 "The k(cat) for PCP (0.024 s(-1)) is very low, suggesting that the enzyme is not well evolved for turnover of this substrate."],
 and it is nonetheless the committed, flux-limiting step of its host's genuine
 catabolic pathway
-[PMID:22482720 "Flux through the pathway is limited by PCP hydroxylase."].
+[source: PMID:22482720 "Flux through the pathway is limited by PCP hydroxylase."].
 
 So the discriminator between "assay artefact" and "real but slow" cannot be
 kcat. It has to be pathway membership plus host genetics.
@@ -22,7 +22,7 @@ kcat. It has to be pathway membership plus host genetics.
 later paper from the same group argues the slow turnover is not a lack of
 optimization at all but a selected optimum: TCBQ is a potent alkylating agent,
 and slow release lets the reductase PcpD capture it before it escapes
-[PMID:23676275 "The toxicity of TCBQ may have exerted selective pressure to maintain slow turnover of PcpB (0.02 s(-1)) so that a transient interaction between PcpB and PcpD can occur before TCBQ is released from the active site of PcpB."].
+[source: PMID:23676275 "The toxicity of TCBQ may have exerted selective pressure to maintain slow turnover of PcpB (0.02 s(-1)) so that a transient interaction between PcpB and PcpD can occur before TCBQ is released from the active site of PcpB."].
 
 That makes pcpB a *stronger* refutation of the kinetic heuristic, not a weaker
 one. A low kcat here is evidence of selection, not of its absence. Both
@@ -34,13 +34,13 @@ either.
 
 - Extensive uncoupling: the C4a-hydroxyflavin intermediate decomposes to H2O2
   in a futile cycle consuming NADPH
-  [PMID:22482720 "the C4a-hydroxyflavin intermediate, instead of hydroxylating the substrate, can decompose to produce H(2)O(2) in a futile cycle that consumes NADPH"].
+  [source: PMID:22482720 "the C4a-hydroxyflavin intermediate, instead of hydroxylating the substrate, can decompose to produce H(2)O(2) in a futile cycle that consumes NADPH"].
 - Promiscuous activity on the downstream metabolite tetrachlorohydroquinone,
   which reverses pathway flux. An activity of this enzyme that is actively
   detrimental to the host.
 - The pathway itself was assembled by patching horizontally acquired enzymes
   into existing metabolism
-  [PMID:22482720 "S. chlorophenolicum appears to have assembled a poorly functioning pathway for degradation of PCP by patching enzymes recruited via two independent horizontal gene transfer events into an existing metabolic pathway."].
+  [source: PMID:22482720 "S. chlorophenolicum appears to have assembled a poorly functioning pathway for degradation of PCP by patching enzymes recruited via two independent horizontal gene transfer events into an existing metabolic pathway."].
 
 PCP was introduced in the 1930s, so this is a pathway caught early in
 assembly. Whether it is also caught early in *optimization* is exactly the
@@ -69,7 +69,7 @@ The para-specificity rule is firmer than I had it: a near-identical
 Sphingomonas UG30 ortholog acts on p-nitrophenol, p-nitrocatechol,
 2,4-dinitrophenol and 4,6-dinitrocresol, and not on 2,6-DNP or on o- or
 m-nitrophenol
-[PMID:10907421 "2,6-DNP, o- or m-nitrophenol, picric acid, or the herbicide dinoseb were not metabolized."].
+[source: PMID:10907421 "2,6-DNP, o- or m-nitrophenol, picric acid, or the herbicide dinoseb were not metabolized."].
 Note this is the UG30 ortholog expressed in E. coli, not this accession.
 
 ## Structural analysis: a clean negative

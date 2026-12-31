@@ -13,22 +13,14 @@ and the UniProt record instead.
 - Nuclear gene CHLRE_02g120100v5; 185-aa precursor with a 45-aa chloroplast transit
   peptide (UniProt TRANSIT 1..45, ECO:0000269 PMID:11641402); the mature chain
   (46..185) is N-methylated at Met-46.
-- Two small-subunit genes in Chlamydomonas [PMID:3820291 "The two genes encode variant
-  small subunits that differ by four amino acid residues. Both genes are expressed"].
+- Two small-subunit genes in Chlamydomonas [source: PMID:3820291 "The two genes encode variant small subunits that differ by four amino acid residues. Both genes are expressed"].
 
 ## Complex and catalysis
 
-- L8S8 holoenzyme [PMID:11641402 "Overall, the structure shows high similarity to the
-  previously determined structures of L8S8 Rubisco enzymes."].
-- Active site is in the large subunit; the SSU modulates kinetics [PMID:20424165
-  "Although the large subunit contains the active site, a family of rbcS nuclear genes
-  encodes the Rubisco small subunits, which can also influence the carboxylation
-  catalytic efficiency and CO(2)/O(2) specificity of the enzyme."].
+- L8S8 holoenzyme [source: PMID:11641402 "Overall, the structure shows high similarity to the previously determined structures of L8S8 Rubisco enzymes."].
+- Active site is in the large subunit; the SSU modulates kinetics [source: PMID:20424165 "Although the large subunit contains the active site, a family of rbcS nuclear genes encodes the Rubisco small subunits, which can also influence the carboxylation catalytic efficiency and CO(2)/O(2) specificity of the enzyme."].
 - Deletion of both RBCS genes: photosynthesis-deficient and rescued by either gene
-  [PMID:8942995 "Thus, either small subunit is sufficient for holoenzyme assembly and
-  function."]; the large subunit is not made without the SSU [PMID:8942995 "In the
-  absence of small subunits, expression of chloroplast-encoded large subunits appears to
-  be inhibited at the level of translation."].
+  [source: PMID:8942995 "Thus, either small subunit is sufficient for holoenzyme assembly and function."]; the large subunit is not made without the SSU [source: PMID:8942995 "In the absence of small subunits, expression of chloroplast-encoded large subunits appears to be inhibited at the level of translation."].
 - Curation consequence: GO:0016984 should be **contributes_to** for the SSU. The UniRule
   IEA ("enables") is applied to all RbcS, for example Arabidopsis P10795 and spinach
   P00870 (checked in QuickGO). No other RbcS review exists in this repository to follow
@@ -38,23 +30,14 @@ and the UniProt record instead.
 
 ## Pyrenoid role (SSU helices)
 
-- The helices control pyrenoid formation [PMID:23112177 "higher plant-like helices
-  knock out the pyrenoid, whereas native algal helices establish a pyrenoid."]. The
-  reciprocal mutant was built in native RBCS1 [PMID:23112177 "The reverse construct
-  (substituting the algal helices with the spinach helices) was undertaken on a vector
-  that contained the native Chlamydomonas RbcS1"].
-- Plant-SSU hybrids are catalytically proficient but lack pyrenoids [PMID:20424165 "It
-  appears that small subunits contain the structural elements responsible for targeting
-  Rubisco to the algal pyrenoid"].
-- Cryo-EM: 8 EPYC1 sites per holoenzyme, one per SSU [PMID:33230314 "each Rubisco
-  holoenzyme has eight binding sites for EPYC1, one on each Rubisco small subunit.
-  Interface mutations disrupt binding, phase separation and pyrenoid formation."].
+- The helices control pyrenoid formation [source: PMID:23112177 "higher plant-like helices knock out the pyrenoid, whereas native algal helices establish a pyrenoid."]. The
+  reciprocal mutant was built in native RBCS1 [source: PMID:23112177 "The reverse construct (substituting the algal helices with the spinach helices) was undertaken on a vector that contained the native Chlamydomonas RbcS1"].
+- Plant-SSU hybrids are catalytically proficient but lack pyrenoids [source: PMID:20424165 "It appears that small subunits contain the structural elements responsible for targeting Rubisco to the algal pyrenoid"].
+- Cryo-EM: 8 EPYC1 sites per holoenzyme, one per SSU [source: PMID:33230314 "each Rubisco holoenzyme has eight binding sites for EPYC1, one on each Rubisco small subunit. Interface mutations disrupt binding, phase separation and pyrenoid formation."].
   The RBCS1 point mutants D23A/E24A and M87D/V94D lack the pyrenoid matrix.
-- Y2H interaction depends on the SSU helices [PMID:31504763 "Interaction is crucially
-  dependent on the two surface-exposed α-helices of the Chlamydomonas SSU."].
+- Y2H interaction depends on the SSU helices [source: PMID:31504763 "Interaction is crucially dependent on the two surface-exposed α-helices of the Chlamydomonas SSU."].
 - Rubisco plus EPYC1 are necessary and sufficient for LLPS [PMID:30498228].
-- RbcS1-Venus in the pyrenoid matrix [PMID:28938114 "A portion of the RbcS1-Venus and
-  EPYC1-Venus signals rapidly dispersed from the pyrenoid matrix into the stroma"].
+- RbcS1-Venus in the pyrenoid matrix [source: PMID:28938114 "A portion of the RbcS1-Venus and EPYC1-Venus signals rapidly dispersed from the pyrenoid matrix into the stroma"].
 
 ## Decisions
 

@@ -13,5 +13,5 @@ Reviewed as an exemplar for the module
   catalytic activity) are refined with MODIFY to the specific terms the gene already
   carries with direct evidence.
 - ClsB also converts phosphatidylethanolamine + glycerol to phosphatidylglycerol
-  [PMID:27760827 "The reaction of synthesis involves the conversion of phosphatidylethanolamine and glycerol into PG and is catalyzed by ClsB"].
+  [source: PMID:27760827 "The reaction of synthesis involves the conversion of phosphatidylethanolamine and glycerol into PG and is catalyzed by ClsB"].
   No specific GO MF term was found for this phosphatidyl transfer; raised as a suggested question.

@@ -13,9 +13,9 @@
 ## Mammalian SAMSN1
 
 See genes/DANRE/samsn1a/samsn1a-notes.md. Key points with provenance:
-- [PMID:15381729 "HACS1 associates with tyrosine-phosphorylated proteins after B cell activation and binds in vitro to the inhibitory molecule paired Ig-like receptor B."]
-- [PMID:19923443 "Purified splenic B cells from Hacs1(-/-) mice showed increased cell proliferation on BCR (B-cell receptor) stimulation."]
-- [PMID:11536050 "Immunostaining and cellular fractionation studies localized the HACS1 protein predominantly to the cytoplasm."]
+- [source: PMID:15381729 "HACS1 associates with tyrosine-phosphorylated proteins after B cell activation and binds in vitro to the inhibitory molecule paired Ig-like receptor B."]
+- [source: PMID:19923443 "Purified splenic B cells from Hacs1(-/-) mice showed increased cell proliferation on BCR (B-cell receptor) stimulation."]
+- [source: PMID:11536050 "Immunostaining and cellular fractionation studies localized the HACS1 protein predominantly to the cytoplasm."]
 
 ## Expression and protein (file:DANRE/samsn1a/samsn1a-bioinformatics/RESULTS.md)
 

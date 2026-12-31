@@ -6,12 +6,9 @@
   PAINT file.
 
 ## Findings
-- PAD1/UbiX are not decarboxylases [PMID:25647642 "However, it does not function as a decarboxylase. Rather,
-  PAD1 catalyzes the formation of a novel, diffusible cofactor required by FDC for decarboxylase activity."]
-- prFMN made by UbiX/Pad1 [PMID:26083754 "it requires a new type of cofactor: a prenylated flavin synthesized by
-  the associated UbiX/Pad1"].
-- deltaubiX phenotype [PMID:17889824 "LLI produces very low levels of Q, grows slowly on succinate as the sole
-  carbon source, accumulates 4-hydroxy-3-octaprenyl-benzoate"].
+- PAD1/UbiX are not decarboxylases [source: PMID:25647642 "However, it does not function as a decarboxylase. Rather, PAD1 catalyzes the formation of a novel, diffusible cofactor required by FDC for decarboxylase activity."]
+- prFMN made by UbiX/Pad1 [source: PMID:26083754 "it requires a new type of cofactor: a prenylated flavin synthesized by the associated UbiX/Pad1"].
+- deltaubiX phenotype [source: PMID:17889824 "LLI produces very low levels of Q, grows slowly on succinate as the sole carbon source, accumulates 4-hydroxy-3-octaprenyl-benzoate"].
 
 ## Decisions
 - Carboxy-lyase IBA REMOVE: the current PAINT file for PTN000764671 (2026-06-17) carries GO:0106141 and

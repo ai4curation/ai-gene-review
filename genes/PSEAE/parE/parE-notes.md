@@ -6,13 +6,8 @@ No deep-research provider was available. PubMed E-utilities returned HTTP 500
 on 2026-11-05. The review rests on the full text of PMID:10049263 (cached) and
 HAMAP MF_00938.
 
-- ParC and ParE purified separately as MBP fusions [PMID:10049263 "The putative
-  ParC and ParE proteins were overexpressed and separately purified by use of a
-  fusion system with a maltose-binding protein"].
-- Reconstituted enzyme activities [PMID:10049263 "The reconstituted enzyme had
-  ATP-dependent decatenation activity, which is the main catalytic activity of
-  bacterial topoisomerase IV, and relaxing activities but had no supercoiling
-  activity."].
+- ParC and ParE purified separately as MBP fusions [source: PMID:10049263 "The putative ParC and ParE proteins were overexpressed and separately purified by use of a fusion system with a maltose-binding protein"].
+- Reconstituted enzyme activities [source: PMID:10049263 "The reconstituted enzyme had ATP-dependent decatenation activity, which is the main catalytic activity of bacterial topoisomerase IV, and relaxing activities but had no supercoiling activity."].
 - A secondary fluoroquinolone target, less sensitive than gyrase.
 
 ## PseudoCAP IBA-seed assessment

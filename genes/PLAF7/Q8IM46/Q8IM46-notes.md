@@ -16,14 +16,13 @@ ORF names, not a stable gene symbol.
   PEXEL-negative exported protein candidates. An N-terminal PF14_0045 fragment
   fused to GFP accumulated at mobile parasite-peripheral foci and sometimes in
   foci inside the host erythrocyte
-  [PMID:23950716, "PF14_0045-GFP showed mobile foci at the parasite periphery"].
+  [source: PMID:23950716 "PF14_0045-GFP showed mobile foci at the parasite periphery"].
 - The evidence for export is suggestive but weaker than for the confirmed PNEPs
   in the same paper. PF14_0045 was the only exported candidate truncated due to
   size, the GFP experiment used only bp 1-1506 of the 2895-bp 2013 coding
   sequence, and attempts to raise antiserum for endogenous localization had not
   succeeded
-  [PMID:23950716, "In the case of PF14_0045 it should also be noted that this
-  was the only exported candidate truncated due to size"]. UniProt's current
+  [source: PMID:23950716 "In the case of PF14_0045 it should also be noted that this was the only exported candidate truncated due to size"]. UniProt's current
   Q8IM46 sequence is version 2 and 954 aa, so the Heiber et al. 2895-bp model
   should not be converted directly to current residue numbering.
 - UniProt links the coiled-coil vaccine-candidate paper to Q8IM46 by an

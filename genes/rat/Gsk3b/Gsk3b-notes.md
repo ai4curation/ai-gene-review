@@ -13,14 +13,11 @@
 ## Decisions worth flagging
 
 - GO:0005874 microtubule IDA PMID:8576078: the paper (title and abstract) is about
-  localisation of TPKI/GSK-3beta in cerebellar mitochondria [PMID:8576078 "was present
-  in mitochondria, but GSK-3 alpha was not"]. Row set to UNDECIDED with a
+  localisation of TPKI/GSK-3beta in cerebellar mitochondria [source: PMID:8576078 "was present in mitochondria, but GSK-3 alpha was not"]. Row set to UNDECIDED with a
   WRONG_TERM source defect (CHECK); a NEW mitochondrion IDA row was added.
 - GO:0045886/GO:0045887 (regulation of synaptic assembly at neuromuscular junction)
   IMP PMID:25764078: the rat experiments were in cultured hippocampal neurons; the NMJ
-  data are Drosophila only (full text read) [PMID:25764078 "a comparative study
-  between the neuromuscular junction of Drosophila larvae and cultured hippocampal rat
-  neurons"]. MODIFY to GO:0051963 regulation of synapse assembly, plus a source defect.
+  data are Drosophila only (full text read) [source: PMID:25764078 "a comparative study between the neuromuscular junction of Drosophila larvae and cultured hippocampal rat neurons"]. MODIFY to GO:0051963 regulation of synapse assembly, plus a source defect.
 - GO:2000463 positive regulation of EPSP IMP PMID:20007479: the abstract describes
   GSK-3beta activation as mediating suppression of NMDA receptor currents, which reads
   as negative regulation. UNDECIDED with a WRONG_TERM (sign) CHECK defect.

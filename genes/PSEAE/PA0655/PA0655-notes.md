@@ -12,15 +12,9 @@ variant); compared read-only with genes/PSEPK/coq7 and genes/human/COQ7.
 
 ## Function
 
-- Coq7 is a di-iron hydroxylase. [PMID:11435415 "Here we identify Coq7 as
-  belonging to a family of a di-iron containing oxidases/hydroxylases based on a
-  conserved sequence motif for the iron ligands, supporting a direct function of
-  Coq7 as a hydroxylase."]
-- P. aeruginosa coq7 replaces E. coli UbiF. [PMID:11435415 "show that indeed
-  this gene complements an Escherichia coli mutant that lacks an unrelated
-  5-demethoxyubiquinone hydroxylase"]
-- P. aeruginosa makes UQ9. [PMID:32409583 "we established that UQ9 is the major
-  quinone of Pseudomonas aeruginosa"]
+- Coq7 is a di-iron hydroxylase. [source: PMID:11435415 "Here we identify Coq7 as belonging to a family of a di-iron containing oxidases/hydroxylases based on a conserved sequence motif for the iron ligands, supporting a direct function of Coq7 as a hydroxylase."]
+- P. aeruginosa coq7 replaces E. coli UbiF. [source: PMID:11435415 "show that indeed this gene complements an Escherichia coli mutant that lacks an unrelated 5-demethoxyubiquinone hydroxylase"]
+- P. aeruginosa makes UQ9. [source: PMID:32409583 "we established that UQ9 is the major quinone of Pseudomonas aeruginosa"]
 
 ## Decisions and sibling consistency
 

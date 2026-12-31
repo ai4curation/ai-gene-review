@@ -6,20 +6,20 @@ completed later and wrote the file).
 ## Literature journal
 
 - TOR is the catalytic subunit of TORC1 and TORC2; Lst8 acts only in TORC2 in flies
-  [PMID:22493059 "Here, we demonstrate that Drosophila LST8, the  only conserved TOR-binding protein present in both TORC1 and TORC2, functions  exclusively in TORC2 and is not required for TORC1 activity."]
+  [source: PMID:22493059 "Here, we demonstrate that Drosophila LST8, the only conserved TOR-binding protein present in both TORC1 and TORC2, functions exclusively in TORC2 and is not required for TORC1 activity."]
 - TORC2 (rictor-TOR) phosphorylates Akt hydrophobic motif in fly and human cells
-  [PMID:15718470 "We show that in Drosophila and human cells the target of rapamycin (TOR) kinase and its associated protein rictor are necessary for Ser473 phosphorylation"]
+  [source: PMID:15718470 "We show that in Drosophila and human cells the target of rapamycin (TOR) kinase and its associated protein rictor are necessary for Ser473 phosphorylation"]
 - TOR suppresses starvation-induced autophagy in fat body
-  [PMID:15296714 "signaling through TOR and its upstream regulators PI3K and Rheb is necessary and sufficient to suppress starvation-induced autophagy in the Drosophila fat body"]
+  [source: PMID:15296714 "signaling through TOR and its upstream regulators PI3K and Rheb is necessary and sufficient to suppress starvation-induced autophagy in the Drosophila fat body"]
 - Rheb-TOR promote ribosome biogenesis, protein synthesis and cell size
-  [PMID:17371599 "both gene products are important regulators of ribosome biogenesis, protein synthesis, and cell size"]
+  [source: PMID:17371599 "both gene products are important regulators of ribosome biogenesis, protein synthesis, and cell size"]
 - TOR multimerizes
-  [PMID:16219781 "We present biochemical evidence that TOR self-associates in vivo"]
+  [source: PMID:16219781 "We present biochemical evidence that TOR self-associates in vivo"]
 - Lifespan extension by dominant-negative dTOR
-  [PMID:15186745 "We find that overexpression of dTsc1, dTsc2, or dominant-negative forms of dTOR or dS6K all cause lifespan extension."]
+  [source: PMID:15186745 "We find that overexpression of dTsc1, dTsc2, or dominant-negative forms of dTOR or dS6K all cause lifespan extension."]
 - TORC2 and dendritic tiling via Trc
-  [PMID:19875983 "We here report that Sin1, Rictor, and target of rapamycin (TOR), components of  the TOR complex 2 (TORC2), are required for dendritic tiling of class IV da  neurons."]
-- Deep research: TORC2 readout Akt Ser505 [file:DROME/mTor/mTor-deep-research-falcon.md "Loss of fly Rictor reduced Ser505 phosphorylation by"]
+  [source: PMID:19875983 "We here report that Sin1, Rictor, and target of rapamycin (TOR), components of the TOR complex 2 (TORC2), are required for dendritic tiling of class IV da neurons."]
+- Deep research: TORC2 readout Akt Ser505 [source: file:DROME/mTor/mTor-deep-research-falcon.md "Loss of fly Rictor reduced Ser505 phosphorylation by"]
 
 ## Curation decisions
 

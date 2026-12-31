@@ -17,7 +17,7 @@ PMC (PMC3133218) and the quotes below marked "full text" are copied verbatim fro
   uptake, "consistent with proton rather than sodium symport activity" (data not shown); high affinity,
   low capacity.
 - In P. aeruginosa (full text): "Choline transport was decreased by 52% and 80% in the Δ betT1 and Δ betT3 mutants, respectively".
-  Abstract: BetT1 alone cannot support growth on choline [PMID:21478341 "BetT3 and CbcXWV, but not BetT1, were sufficient to support growth on choline."];
+  Abstract: BetT1 alone cannot support growth on choline [source: PMID:21478341 "BetT3 and CbcXWV, but not BetT1, were sufficient to support growth on choline."];
   betT1 is repressed by BetI and induced by choline.
 
 ### Annotation decisions

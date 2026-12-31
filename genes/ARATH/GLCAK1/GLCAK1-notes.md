@@ -29,7 +29,7 @@ benchmark protein A0A3B6NKR6. This review does not use ProtNLM2 output.
   PTN008680403 IBD is recent (2026-06-17).
 
 ### Evidence summary
-- Biochemistry [PMID:19951951, "These experiments confirm that the purified enzyme indeed is a GlcAK."]:
+- Biochemistry [source: PMID:19951951 "These experiments confirm that the purified enzyme indeed is a GlcAK."]:
   The study used recombinant At3g01640. Its sugar specificity is strict
   ["The Arabidopsis enzyme only catalyzed the conversion of d-GlcA into its corresponding
   sugar-1-phosphate but failed to utilize any other monosaccharide tested in the assays"]. Of

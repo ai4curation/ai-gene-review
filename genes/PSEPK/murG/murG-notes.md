@@ -2,8 +2,7 @@
 
 Q88N76/PP_1337 forms lipid II by transferring GlcNAc to lipid I on the
 cytoplasmic face of the inner membrane
-[UniProtKB:Q88N76, "FUNCTION: Cell wall formation. Catalyzes the transfer of a
-GlcNAc"; "SUBCELLULAR LOCATION: Cell inner membrane"].
+[source: file:PSEPK/murG/murG-uniprot.txt "FUNCTION: Cell wall formation. Catalyzes the transfer of a GlcNAc"] [source: file:PSEPK/murG/murG-uniprot.txt "SUBCELLULAR LOCATION: Cell inner membrane"].
 
 The DAP-specific Rhea term is used for the KT2440 gene-level core function.
 Generic glycosyltransferase terms and broad carbohydrate-process terms are

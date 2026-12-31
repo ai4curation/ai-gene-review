@@ -8,18 +8,14 @@ the cached publications, the UniProt record and PubMed lookups.
 ## What UreB is
 
 The catalytic subunit - the alpha/UreC equivalent - of the two-chain H. pylori urease
-[PMID:22013070 "the ureA gene encodes the β and γ subunits as a fusion protein, and the ureB
-gene encodes the α subunit"]. It carries the metallo-dependent hydrolase domain (UniProt
+[source: PMID:22013070 "the ureA gene encodes the β and γ subunits as a fusion protein, and the ureB gene encodes the α subunit"]. It carries the metallo-dependent hydrolase domain (UniProt
 DOMAIN 131..569), ACT_SITE 322, the nickel-ligand BINDING features, and MOD_RES 219
 (carbamylated lysine). Activation requires Lys219 carbamylation plus insertion of two nickel
-ions [PMID:22013070 "Activation of apo-urease involves carboxylation of lysine 219 and
-insertion of two nickel ions."].
+ions [source: PMID:22013070 "Activation of apo-urease involves carboxylation of lysine 219 and insertion of two nickel ions."].
 
 Enzymology of the native enzyme: Km 0.3 mM, Vmax ~1100 umol urea/min/mg
-[PMID:2188975 "The purified enzyme exhibited a Km of 0.3 +/- 0.1 mM and a Vmax of 1,100 +/-
-200 mumols of urea hydrolyzed/min/mg of protein"]. Physiological point: urease is required
-for gastric colonization [PMID:8039935 "H. pylori urease is essential for colonizing the nude
-mouse stomach"].
+[source: PMID:2188975 "The purified enzyme exhibited a Km of 0.3 +/- 0.1 mM and a Vmax of 1,100 +/- 200 mumols of urea hydrolyzed/min/mg of protein"]. Physiological point: urease is required
+for gastric colonization [source: PMID:8039935 "H. pylori urease is essential for colonizing the nude mouse stomach"].
 
 ## Decisions
 

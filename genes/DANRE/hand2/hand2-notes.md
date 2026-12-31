@@ -24,49 +24,35 @@ UniProt: "Efficient DNA binding requires dimerization with another bHLH protein.
 
 - Precise zebrafish alleles: a 3-bp dimerization-domain deletion (Δ3) gives the null cardia-bifida
   phenotype, while a 27-bp deletion removing the basic DNA-binding arginines and phosphorylation
-  sites (Δ27) only delays heart formation [PMID:39658721 "Altogether, these results indicate that Hand2
-  dimerization, but not its DNA-binding capability, is required for early cardiac development."].
+  sites (Δ27) only delays heart formation [source: PMID:39658721 "Altogether, these results indicate that Hand2 dimerization, but not its DNA-binding capability, is required for early cardiac development."].
 - Δ27 homozygotes die before the juvenile stage, so DNA binding is needed later
-  [PMID:39658721 "indicating that Hand2 acts in both a DNA-binding-independent and -dependent manner"].
+  [source: PMID:39658721 "indicating that Hand2 acts in both a DNA-binding-independent and -dependent manner"].
 - CoIP-MS: Tcf3a/Tcf3b (E proteins) co-purify with the DNA-binding-deficient Hand2 EDE, not detectably with
-  WT Hand2 [PMID:39658721 "Altogether, these results suggest that the DNA-binding-deficient variant of Hand2
-  (Hand2 EDE) binds to Tcf3a (and Tcf3b) more strongly than the WT Hand2."]. So a WT Hand2:Tcf3a
+  WT Hand2 [source: PMID:39658721 "Altogether, these results suggest that the DNA-binding-deficient variant of Hand2 (Hand2 EDE) binds to Tcf3a (and Tcf3b) more strongly than the WT Hand2."]. So a WT Hand2:Tcf3a
   heterodimer is inferred, not shown, in zebrafish; I did not add a heterodimerization NEW row.
 - pdgfra is a Hand2 effector; a putative Hand2-binding enhancer region is needed for cardiac pdgfra
-  expression [PMID:39658721 "Altogether, these data suggest that the activity of this zebrafish pdgfra
-  enhancer in cardiac cells is modulated by Hand2, possibly through direct binding."]. No direct
+  expression [source: PMID:39658721 "Altogether, these data suggest that the activity of this zebrafish pdgfra enhancer in cardiac cells is modulated by Hand2, possibly through direct binding."]. No direct
   DNA-binding assay on zebrafish Hand2 was found.
 - Overexpression raises cardiomyocyte number via multimeric complexes, independent of DNA binding
-  [PMID:25038045 "Our evidence indicates that these increases are dependent on the interactions of Hand2
-  in multimeric complexes and are independent of direct DNA binding by Hand2."].
+  [source: PMID:25038045 "Our evidence indicates that these increases are dependent on the interactions of Hand2 in multimeric complexes and are independent of direct DNA binding by Hand2."].
 
 ## Heart
 
 - hands off (han) is hand2; mutants make too few myocardial precursors, and the cardiogenic LPM
-  undergoes aberrant morphogenesis [PMID:10821756 "hands off mutant embryos have defects in myocardial
-  development from an early stage"].
-- Cardiac fusion requires Hand2, acting non-autonomously by limiting Fn1 [PMID:20724450 "The bHLH
-  transcription factor Hand2 is essential for cardiac fusion"].
-- Myocardial epithelial polarity [PMID:15786591 "We find that the few myocardial precursors that are
-  present in hand2 mutants do not polarize."].
-- Heart field: [PMID:17681136 "demonstrate that hand2 potentiates cardiac differentiation within this
-  region"].
+  undergoes aberrant morphogenesis [source: PMID:10821756 "hands off mutant embryos have defects in myocardial development from an early stage"].
+- Cardiac fusion requires Hand2, acting non-autonomously by limiting Fn1 [source: PMID:20724450 "The bHLH transcription factor Hand2 is essential for cardiac fusion"].
+- Myocardial epithelial polarity [source: PMID:15786591 "We find that the few myocardial precursors that are present in hand2 mutants do not polarize."].
+- Heart field: [source: PMID:17681136 "demonstrate that hand2 potentiates cardiac differentiation within this region"].
 - Pbx genetic interaction [PMID:19607825; PMID:30355621].
-- Proepicardium absent in mutants but possibly secondary [PMID:20413782 "it is possible that the observed
-  absence of PE formation is secondary to the myocardial defects"].
+- Proepicardium absent in mutants but possibly secondary [source: PMID:20413782 "it is possible that the observed absence of PE formation is secondary to the myocardial defects"].
 
 ## Pharyngeal arches / jaw
 
-- Edn1 effector; hand2 specifies ventral cartilage of lower jaw [PMID:12588851 "hand2 specifies ventral
-  pharyngeal cartilage of the lower jaw"].
-- Represses intermediate (joint) and dorsal identities: [PMID:20573696 "The ventrally expressed gene hand2
-  patterns ventral identity, in part by repressing dlx3b/4b/5a."] and [PMID:20573696 "Hence, we infer that
-  joint cell identity is established by Edn1 signaling, is repressed by hand2 , and requires dlx3b/4b/5a
-  function."]. nkx3.2 and trps1 joint expression expands in hand2 mutants.
+- Edn1 effector; hand2 specifies ventral cartilage of lower jaw [source: PMID:12588851 "hand2 specifies ventral pharyngeal cartilage of the lower jaw"].
+- Represses intermediate (joint) and dorsal identities: [source: PMID:20573696 "The ventrally expressed gene hand2 patterns ventral identity, in part by repressing dlx3b/4b/5a."] and [source: PMID:20573696 "Hence, we infer that joint cell identity is established by Edn1 signaling, is repressed by hand2 , and requires dlx3b/4b/5a function."]. nkx3.2 and trps1 joint expression expands in hand2 mutants.
 - No joint-regulation row (e.g. GO:1902763 negative regulation of embryonic skeletal joint development)
   is proposed for hand2, although joint markers expand in its mutants. The expansion is part of a
-  ventral-to-intermediate identity transformation [PMID:20573696 "Our expression data suggest that ventral
-  arch cells lose their ventral identities and acquire intermediate identities in hand2 -null mutants."],
+  ventral-to-intermediate identity transformation [source: PMID:20573696 "Our expression data suggest that ventral arch cells lose their ventral identities and acquire intermediate identities in hand2 -null mutants."],
   and joint markers follow the intermediate domain, so the
   joint phenotype is a consequence of domain identity, which GO:0048703 embryonic viscerocranium
   morphogenesis and the Edn1/ventral-patterning text already capture. barx1 is different and does get
@@ -79,19 +65,12 @@ UniProt: "Efficient DNA binding requires dimerization with another bHLH protein.
 
 ## Other lateral-mesoderm and neural-crest roles (non-core)
 
-- Pectoral fin: [PMID:10821756 "A similar array of defects is observed in the differentiation of the
-  pectoral fin mesenchyme"].
-- Sympathetic neurons: [PMID:17008447 "These results demonstrate in vivo an essential and selective
-  function of hand2 for the noradrenergic differentiation of sympathetic neurons"].
-- Thyroid, non-autonomous [PMID:17611226 "Grafting experiments show that han is required in surrounding
-  tissue, and not in a cell-autonomous manner, for thyroid development."].
-- Gut looping [PMID:20627079 "However, gut looping is randomized in oep and sur mutants, but fails to occur
-  in hand2 mutants."].
-- ENS: [PMID:18436202 "We also show the zebrafish hand2 is required for the normal development of the
-  intestinal smooth muscle and the ENS."]; crispants [PMID:40184909].
-- Kidney/vein: [PMID:27805568 "The IM is expanded in zebrafish hand2 mutants and is diminished when hand2
-  is overexpressed."]; [PMID:27805568 "Importantly, our work provides the first evidence that hand2
-  restricts the size of the kidney and promotes vein development."]. Podocytes [PMID:36359386];
+- Pectoral fin: [source: PMID:10821756 "A similar array of defects is observed in the differentiation of the pectoral fin mesenchyme"].
+- Sympathetic neurons: [source: PMID:17008447 "These results demonstrate in vivo an essential and selective function of hand2 for the noradrenergic differentiation of sympathetic neurons"].
+- Thyroid, non-autonomous [source: PMID:17611226 "Grafting experiments show that han is required in surrounding tissue, and not in a cell-autonomous manner, for thyroid development."].
+- Gut looping [source: PMID:20627079 "However, gut looping is randomized in oep and sur mutants, but fails to occur in hand2 mutants."].
+- ENS: [source: PMID:18436202 "We also show the zebrafish hand2 is required for the normal development of the intestinal smooth muscle and the ENS."]; crispants [PMID:40184909].
+- Kidney/vein: [source: PMID:27805568 "The IM is expanded in zebrafish hand2 mutants and is diminished when hand2 is overexpressed."]; [source: PMID:27805568 "Importantly, our work provides the first evidence that hand2 restricts the size of the kidney and promotes vein development."]. Podocytes [PMID:36359386];
   tubules [PMID:39240899].
 
 ## Decisions in brief

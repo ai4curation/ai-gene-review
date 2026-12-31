@@ -32,8 +32,7 @@ for the molecular function this review already argued.
 - **Basis**: InterPro IPR004446 Heptose_bisP_phosphatase, which names this exact activity, plus the curated PIRNR004682 gmhB-family rule and the HAD subfamily IIIA signatures IPR006549 and NCBIfam TIGR01662. Genome context corroborates the step, since the four DSM2067
   loci MMJJ_17670, 17680, 17690 and 17700 are consecutive and their GmhB, RfaE domain
   I, RfaE domain II and GmhA classifications make a complete four-step ensemble
-  [file:METMI/hldE_2/hldE_2-bioinformatics/RESULTS.md, "Their GmhB, RfaE domain I,
-  RfaE domain II and GmhA classifications identify a complete four-step ensemble."].
+  [source: file:METMI/hldE_2/hldE_2-bioinformatics/RESULTS.md "Their GmhB, RfaE domain I, RfaE domain II and GmhA classifications identify a complete four-step ensemble."].
 
 Three restraints were kept deliberately. No experimental code is claimed, because the
 published reconstitution in PMID:39116220 was ensemble-level in an engineered host and

@@ -12,7 +12,7 @@
 ## Core Enzymatic Function
 Catechol 1,2-dioxygenase catalyzes the intradiol (ortho) ring cleavage of catechol to cis,cis-muconate:
   catechol + O2 -> cis,cis-muconate + 2H+
-This is step 1/3 in the beta-ketoadipate pathway converting catechol to 5-oxo-4,5-dihydro-2-furylacetate [PMID:12534463 "Complete genome sequence... Pseudomonas putida KT2440"].
+This is step 1/3 in the beta-ketoadipate pathway converting catechol to 5-oxo-4,5-dihydro-2-furylacetate [source: PMID:12534463 "Complete genome sequence... Pseudomonas putida KT2440"].
 
 ## Cofactor
 - Non-heme Fe(III) is the catalytic metal [PMID:14599591; quoted from the paper, not in our copy: EPR study confirmed non-heme iron properties in organic solvents]

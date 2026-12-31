@@ -15,8 +15,8 @@ Reviewed 2026-10-07.
   | Oct-25 / XOct-25 | pou5f3.2 | Q7T103 (pou5f1.1) | maternal low + zygotic, peaks gastrula |
   | Oct-91 | pou5f3.1 | B7ZQA9 (pou5f1.2) | zygotic after MBT |
   | Oct-60 | pou5f3.3 | Q91989 (pou5f1.3) | maternal only |
-  [PMID:25931449 "In Xenopus, the Pou5F1 factors expressed in ectoderm are Pou5F3.1 (Oct91), Pou5F3.2 (Oct25) and Pou5F3.3 (Oct60)"]
-  [PMID:1732736 "Transcripts from a second POU-domain gene, Oct-25, were present at low levels in oocytes and early embryos and were dramatically upregulated during early gastrulation"]
+  [source: PMID:25931449 "In Xenopus, the Pou5F1 factors expressed in ectoderm are Pou5F3.1 (Oct91), Pou5F3.2 (Oct25) and Pou5F3.3 (Oct60)"]
+  [source: PMID:1732736 "Transcripts from a second POU-domain gene, Oct-25, were present at low levels in oocytes and early embryos and were dramatically upregulated during early gastrulation"]
 - Homeologs: Q7T103 is the .L homeolog; GOA rows sit on Q7T103 only. York 2024 used L and S
   morpholinos for both pou5f3.1 and pou5f3.2.
 
@@ -36,19 +36,19 @@ Reviewed 2026-10-07.
 ## Molecular activity
 
 - Octamer-binding POU-V transcription factor (POU-specific + POU homeodomain)
-  [PMID:1732736 "Sequences encoding three novel octamer binding-proteins were isolated from Xenopus cDNA libraries"].
+  [source: PMID:1732736 "Sequences encoding three novel octamer binding-proteins were isolated from Xenopus cDNA libraries"].
 - Direct promoter binding (EMSA + ChIP in embryos) at Xnr1 and Siamois
-  [PMID:17541407 "In conclusion, both in vitro and in vivo studies support that Oct-25 interacts with Xnr1 and Siamois promoters."]
-  and at Gsc [PMID:18922797 "EMSAs demonstrated strong binding between Oct25 and the first octamer motif"].
+  [source: PMID:17541407 "In conclusion, both in vitro and in vivo studies support that Oct-25 interacts with Xnr1 and Siamois promoters."]
+  and at Gsc [source: PMID:18922797 "EMSAs demonstrated strong binding between Oct25 and the first octamer motif"].
 - Activates when bound directly to octamer sites (Xvent-2B; artificial reporters)
-  [PMID:15292233 "Luciferase reporter gene assay demonstrated that Oct-25 stimulates transcription of the Xvent-2B gene"]
-  [PMID:18922797 "OctLuc8x was mildly stimulated by wild-type Oct25 but strongly stimulated by VP16-Oct25"].
+  [source: PMID:15292233 "Luciferase reporter gene assay demonstrated that Oct-25 stimulates transcription of the Xvent-2B gene"]
+  [source: PMID:18922797 "OctLuc8x was mildly stimulated by wild-type Oct25 but strongly stimulated by VP16-Oct25"].
 - But its dominant embryonic mode is **repression via protein-protein recruitment** onto
   promoters bound by other TFs/signal transducers — a co-repressor mode:
-  - VegT and Tcf3 (Wnt): [PMID:17541407 "Oct-25, VegT and Tcf3 interact with each other and form repression complexes on promoters of VegT and beta-Catenin target genes"]
-    [PMID:17541407 "Therefore, in the absence of its binding site, Oct-25 serves as a co-repressor for VegT or Tcf3 to regulate transcription of target genes."]
-  - FoxH1/FAST1, WBSCR11 (Gtf2ird1), Smad2 (Nodal/activin): [PMID:18922797 "The inhibitory effect is achieved by forming repression complexes on the promoters of Gsc and Mix2 between Oct25 and the signal transducers of the nodal/activin pathway, WBSCR11, FAST1, and Smad2"]
-  - Smad1/4 and Vent2 at Xvent-2B (BMP): [PMID:15292233 "Oct-25 interacts in vitro with components of the Xvent-2B transcription complex, like Smad1/4 and Xvent-2"]
+  - VegT and Tcf3 (Wnt): [source: PMID:17541407 "Oct-25, VegT and Tcf3 interact with each other and form repression complexes on promoters of VegT and beta-Catenin target genes"]
+    [source: PMID:17541407 "Therefore, in the absence of its binding site, Oct-25 serves as a co-repressor for VegT or Tcf3 to regulate transcription of target genes."]
+  - FoxH1/FAST1, WBSCR11 (Gtf2ird1), Smad2 (Nodal/activin): [source: PMID:18922797 "The inhibitory effect is achieved by forming repression complexes on the promoters of Gsc and Mix2 between Oct25 and the signal transducers of the nodal/activin pathway, WBSCR11, FAST1, and Smad2"]
+  - Smad1/4 and Vent2 at Xvent-2B (BMP): [source: PMID:15292233 "Oct-25 interacts in vitro with components of the Xvent-2B transcription complex, like Smad1/4 and Xvent-2"]
 - MF conclusion: GO:0000981 (pol II DNA-binding TF) as core; the `protein binding` IPIs
   (Vent2, VegT, Tcf3) map to GO:0140297 DNA-binding transcription factor binding (all three
   partners are DNA-binding TFs); NEW GO:0003714 transcription corepressor activity
@@ -58,34 +58,34 @@ Reviewed 2026-10-07.
 
 - Antagonises the primary mesendoderm inducers in the nucleus: VegT, beta-catenin/Tcf3,
   Nodal/activin (and FGF) — and BMP in the ectoderm:
-  [PMID:16860542 "Loss of Oct-25 and Oct-60 function results in elevated transcription of mesendodermal marker genes and ectopic formation of endoderm in the equatorial region of gastrula stage embryos"]
-  [PMID:16860542 "We conclude that Xenopus Oct proteins are required to control the levels of embryonic signaling pathways, thereby ensuring the correct specification of germ layers"]
-  [PMID:18922797 "Our results provide a novel view in that Oct25 controls the nodal/activin pathway and thus maintains the undifferentiated state of embryonic cells in preventing them from premature differentiation."]
+  [source: PMID:16860542 "Loss of Oct-25 and Oct-60 function results in elevated transcription of mesendodermal marker genes and ectopic formation of endoderm in the equatorial region of gastrula stage embryos"]
+  [source: PMID:16860542 "We conclude that Xenopus Oct proteins are required to control the levels of embryonic signaling pathways, thereby ensuring the correct specification of germ layers"]
+  [source: PMID:18922797 "Our results provide a novel view in that Oct25 controls the nodal/activin pathway and thus maintains the undifferentiated state of embryonic cells in preventing them from premature differentiation."]
 - Ectoderm: limits competence to respond to BMP, promotes neural vs epidermal fate
-  [PMID:17950579 "XOct-25 suppressed early BMP responses of ectodermal cells downstream of BMP receptor activation and promoted neural induction while suppressing epidermal differentiation"]
-  [PMID:17950579 "inhibition of XOct-25 function in the prospective neuroectoderm resulted in expansion of epidermal ectoderm at the expense of neuroectoderm"]
-  [PMID:16860542 "Within the ectoderm, Oct-25 promotes neural fate by upregulating neuroectodermal genes, such as Xsox2, which prevent differentiation of neural progenitors into neurons"].
+  [source: PMID:17950579 "XOct-25 suppressed early BMP responses of ectodermal cells downstream of BMP receptor activation and promoted neural induction while suppressing epidermal differentiation"]
+  [source: PMID:17950579 "inhibition of XOct-25 function in the prospective neuroectoderm resulted in expansion of epidermal ectoderm at the expense of neuroectoderm"]
+  [source: PMID:16860542 "Within the ectoderm, Oct-25 promotes neural fate by upregulating neuroectodermal genes, such as Xsox2, which prevent differentiation of neural progenitors into neurons"].
 - It must then be switched off for neural differentiation: Suv4-20h/H4K20me3 silences it
-  [PMID:23382689 "Since knockdown of Oct-25 protein significantly rescues the neural differentiation defect in xSuv4-20h double-morphant embryos"].
-  Expression: [PMID:23382689 "Oct-25 is initially expressed throughout the animal hemisphere at early gastrula, but gets restricted to the presumptive floor plate (notoplate) by midneurula"].
+  [source: PMID:23382689 "Since knockdown of Oct-25 protein significantly rescues the neural differentiation defect in xSuv4-20h double-morphant embryos"].
+  Expression: [source: PMID:23382689 "Oct-25 is initially expressed throughout the animal hemisphere at early gastrula, but gets restricted to the presumptive floor plate (notoplate) by midneurula"].
 - Mammalian Oct4 behaves as a functional homolog in these frog assays (PMID:16860542,
   PMID:17541407), so the anti-differentiation role is a conserved POU-V function.
 
 ## Biological role 2: neural crest formation (competence factor) — York 2024
 
-- Expression: [PMID:39060477 "zygotic pou5f3.1 and pou5f3.2 expressed in the neural plate border and neural crest"]
+- Expression: [source: PMID:39060477 "zygotic pou5f3.1 and pou5f3.2 expressed in the neural plate border and neural crest"]
   (Extended Data; note the tension with Nicetto 2013, which describes notoplate restriction by
   midneurula — open issue.)
-- GOF: [PMID:39060477 "All pou5 factors were found to expand the expression domain of neural plate border and neural crest markers pax3, zic1, and snai2 to comparable extents"]
-- LOF (pou5f3.1 + pou5f3.2 MOs, both homeologs): [PMID:39060477 "pou5f3 depletion resulted in a near-total loss of snai2 and foxd3 neural crest expression"]
+- GOF: [source: PMID:39060477 "All pou5 factors were found to expand the expression domain of neural plate border and neural crest markers pax3, zic1, and snai2 to comparable extents"]
+- LOF (pou5f3.1 + pou5f3.2 MOs, both homeologs): [source: PMID:39060477 "pou5f3 depletion resulted in a near-total loss of snai2 and foxd3 neural crest expression"]
   pax3 reduced, zic1 expanded (neural expansion). Rescue with pou5f3.2 (= this protein) alone:
-  [PMID:39060477 "We found that lamprey and Xenopus pou5 orthologs were indistinguishable in their ability to restore snai2 and foxd3 expression"].
+  [source: PMID:39060477 "We found that lamprey and Xenopus pou5 orthologs were indistinguishable in their ability to restore snai2 and foxd3 expression"].
 - Authors' interpretation is competence/progenitor-state maintenance, not specification:
-  [PMID:39060477 "we hypothesize that pou5 activity helps maintain a similar progenitor state in the neural crest"].
+  [source: PMID:39060477 "we hypothesize that pou5 activity helps maintain a similar progenitor state in the neural crest"].
 - Amniote corroboration (orthologs; not frog): mouse Oct4 reactivated in CNCC precursors and
-  needed for ectomesenchyme [PMID:33542111 "Pluripotency factor Oct4 is transiently reactivated in CNCCs and is required for the subsequent formation of ectomesenchyme"];
+  needed for ectomesenchyme [source: PMID:33542111 "Pluripotency factor Oct4 is transiently reactivated in CNCCs and is required for the subsequent formation of ectomesenchyme"];
   chick/human OCT4-SOX2 bind NC enhancers with TFAP2A
-  [PMID:36182685 "Binding of OCT4-SOX2 to neural crest enhancers requires pioneer factor TFAP2A"].
+  [source: PMID:36182685 "Binding of OCT4-SOX2 to neural crest enhancers requires pioneer factor TFAP2A"].
   The amniote data show the POU5 protein acting *at crest enhancers* — participation, not only necessity.
 
 ### Layer placement and term choice
@@ -136,11 +136,11 @@ justified. Analogous to the myc-a outcome.
 ## Evolution
 
 - pou5 is a vertebrate innovation that evolved from a pou3-like ancestor:
-  [PMID:39060477 "Thus, the ability of pou5 to promote neural crest development is not a general feature of pou-family proteins but rather a synapomorphy of the pou5 clade that emerged after diverging from a pou3-like ancestor"].
+  [source: PMID:39060477 "Thus, the ability of pou5 to promote neural crest development is not a general feature of pou-family proteins but rather a synapomorphy of the pou5 clade that emerged after diverging from a pou3-like ancestor"].
   pou3 inhibits crest and promotes neural plate; pou5 retains the ancestral neural-promoting
   activity (sox3 expansion) and added crest-promoting activity.
 - Lamprey pou5 is expressed in animal pole cells but not in crest
-  [PMID:39060477 "a lamprey pou5 orthologue is expressed in animal pole cells but is absent from neural crest"],
+  [source: PMID:39060477 "a lamprey pou5 orthologue is expressed in animal pole cells but is absent from neural crest"],
   yet lamprey pou5 rescues frog crest — so the protein activity was present at the vertebrate
   base, and crest *expression* was either lost in cyclostomes or gained in gnathostomes
   (a cis-regulatory change). Pou5 and Xenopus Pou5f3 cannot engage the lamprey crest GRN.

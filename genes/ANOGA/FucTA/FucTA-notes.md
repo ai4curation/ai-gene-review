@@ -67,11 +67,7 @@ elegans FUT enzymes in the single PTHR48438:SF1 subfamily.
 Kurz et al. cite Drosophila FucTA as a defined core alpha-1,3-fucosyltransferase
 and summarize the insect paralog boundary as honeybee FucTA and FucTC having
 detectable biochemical function, while Drosophila FucTB, FucTC and FucTD had not
-yet been proven to encode active enzymes [PMID:26617287, "Interestingly, three
-fruit fly α1,3-fucosyltransferase genes (FucTB, FucTC and FucTD) have not yet
-been proven to encode active enzymes, whereas only two of three
-α1,3-fucosyltransferase homologues from the honeybee (the core-modifying FucTA
-and the Lewis-like FucTC) have detectable biochemical function"]. A future PAINT
+yet been proven to encode active enzymes [source: PMID:26617287 "Interestingly, three fruit fly α1,3-fucosyltransferase genes (FucTB, FucTC and FucTD) have not yet been proven to encode active enzymes, whereas only two of three α1,3-fucosyltransferase homologues from the honeybee (the core-modifying FucTA and the Lewis-like FucTC) have detectable biochemical function"]. A future PAINT
 request should ask whether the family tree can separate core FucTA homologs from
 Lewis-type FucTC branches and Drosophila FucTB/FucTC/FucTD paralogs not yet
 proven to be active before any exact core-alpha-1,3 fucosyltransferase IBD is

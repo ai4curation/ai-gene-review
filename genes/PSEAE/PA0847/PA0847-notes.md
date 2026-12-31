@@ -9,21 +9,14 @@ survey not cached here).
 
 UniProt (unreviewed) gives two TM helices (91-110, 369-392) and four domains; the 2019
 paper describes a periplasmic CHASE domain between two TM helices, then HAMP, PAS and a
-C-terminal GGDEF [PMID:31114257 "Domain analysis of PA0847 shows a unique molecular
-architecture with an N-terminal periplasmic sensory domain"].
+C-terminal GGDEF [source: PMID:31114257 "Domain analysis of PA0847 shows a unique molecular architecture with an N-terminal periplasmic sensory domain"].
 
 ## Function
 
-- Purified PAS-GGDEF makes c-di-GMP; GGDEF alone is nearly inactive [PMID:31114257 "Although
-  isolated GGDEF domain showed only residual DGC activity (data not shown), PAS-GGDEF duel
-  domain efficiently catalyzed the formation of c-di-GMP in vitro."]. Mg2+-dependent; no
+- Purified PAS-GGDEF makes c-di-GMP; GGDEF alone is nearly inactive [source: PMID:31114257 "Although isolated GGDEF domain showed only residual DGC activity (data not shown), PAS-GGDEF duel domain efficiently catalyzed the formation of c-di-GMP in vitro."]. Mg2+-dependent; no
   product inhibition despite conserved I-site residues (abstract).
-- Deletion increases swimming and swarming [PMID:31114257 "Compared with wild type strain,
-  PA0847 mutant bacteria displayed significantly increased swimming and swarming motilities
-  (Figure 1A and B)."].
-- A deletion lowers cellular c-di-GMP [PMID:32012489 "Among DGC mutants, ∆PA0169, ∆PA0847,
-  ∆PA1120 (yfiN), ∆PA3702 (wspR), and ∆PA4332 produced significantly less c‐di‐GMP compared to
-  wild type."].
+- Deletion increases swimming and swarming [source: PMID:31114257 "Compared with wild type strain, PA0847 mutant bacteria displayed significantly increased swimming and swarming motilities (Figure 1A and B)."].
+- A deletion lowers cellular c-di-GMP [source: PMID:32012489 "Among DGC mutants, ∆PA0169, ∆PA0847, ∆PA1120 (yfiN), ∆PA3702 (wspR), and ∆PA4332 produced significantly less c‐di‐GMP compared to wild type."].
 
 ## Verbatim excerpts from PMID:16477007 full text (PMC1413825, PMC web page, read 2026-11-05)
 

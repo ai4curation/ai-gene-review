@@ -12,15 +12,13 @@ UniProt and fetched with the repository tooling.
 
 - KatA purified to homogeneity (FRD2 katB background, and as a His-tagged
   recombinant protein); apparent Km for H2O2 44.7 mM; katA complements a
-  catalase-deficient E. coli [PMID:10368148 "the P. aeruginosa katA gene
-  complemented a catalase-deficient strain of Escherichia coli"].
+  catalase-deficient E. coli [source: PMID:10368148 "the P. aeruginosa katA gene complemented a catalase-deficient strain of Escherichia coli"].
 - katA mutants: no detectable catalase activity; hypersusceptible to H2O2
-  [PMID:10368148 "Isogenic katA and bfrA mutants were hypersusceptible to H2O2"].
+  [source: PMID:10368148 "Isogenic katA and bfrA mutants were hypersusceptible to H2O2"].
 - BfrA is needed for full KatA activity, probably as a heme-iron source
   [PMID:10368148].
 - Ferric heme binds NO directly (Kd about 6 microM); katA mutants are more
-  sensitive to anaerobic NO [PMID:24663218 "KatA has a 5-coordinate high spin
-  ferric heme that binds NO without prior reduction of the heme iron"]. Added as
+  sensitive to anaerobic NO [source: PMID:24663218 "KatA has a 5-coordinate high spin ferric heme that binds NO without prior reduction of the heme iron"]. Added as
   NEW GO:0070026 nitric oxide binding (IDA).
 
 ## PseudoCAP IBA-seed assessment

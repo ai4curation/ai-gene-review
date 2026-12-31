@@ -9,20 +9,16 @@ PMID:24463506 (abstract), PMID:18328504 (abstract), PMID:33791429 (full text),
 PMID:41676062 (review, full text).
 
 ### Function
-- SQ isomerase, first sulfo-EMP step [PMID:24463506 "SQ is catabolised through four
-  newly discovered reactions that we established using purified, heterologously
-  expressed enzymes: SQ isomerase, ..."].
+- SQ isomerase, first sulfo-EMP step [source: PMID:24463506 "SQ is catabolised through four newly discovered reactions that we established using purified, heterologously expressed enzymes: SQ isomerase, ..."].
 - kcat/KM for SQ is 4.17 x 10^4 M-1 s-1; 178-fold better than mannose; no activity on
-  G6P [PMID:33791429 "SQ is 178-fold better as a substrate for EcYihS (in terms of
-  kcat/KM)"].
+  G6P [source: PMID:33791429 "SQ is 178-fold better as a substrate for EcYihS (in terms of kcat/KM)"].
 - Prefers beta-SQ; also forms sulforhamnose (SR), a CsqR derepressor [PMID:33791429].
 - Before its physiological substrate was known, YihS was characterised as a
   cofactor-independent aldose-ketose isomerase on mannose/fructose/glucose and
   lyxose/xylulose (KM 108 mM for mannose) [PMID:18328504].
 - Homohexamer (crystallographic dimer of trimers; SEC-MALS hexamer of SeYihS)
   [PMID:33791429].
-- AGE (N-acylglucosamine 2-epimerase) fold, but no AGE activity [PMID:18328504 "Both
-  proteins were found to show no AGE activity"]. PAINT places an IRD (NOT GO:0050121)
+- AGE (N-acylglucosamine 2-epimerase) fold, but no AGE activity [source: PMID:18328504 "Both proteins were found to show no AGE activity"]. PAINT places an IRD (NOT GO:0050121)
   at PTN001431668 (taxon:1224), consistent with this.
 
 ### Decisions

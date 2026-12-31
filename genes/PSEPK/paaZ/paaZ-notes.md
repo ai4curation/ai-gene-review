@@ -2,8 +2,7 @@
 
 - UniProt accession Q88HT3 names the target
   `Oxepin-CoA hydrolase/3-oxo-5,6-dehydrosuberyl-CoA semialdehyde dehydrogenase`
-  [file:PSEPK/paaZ/paaZ-uniprot.txt,
-  "SubName: Full=Oxepin-CoA hydrolase/3-oxo-5,6-dehydrosuberyl-CoA semialdehyde dehydrogenase"].
+  [source: file:PSEPK/paaZ/paaZ-uniprot.txt "SubName: Full=Oxepin-CoA hydrolase/3-oxo-5,6-dehydrosuberyl-CoA semialdehyde dehydrogenase"].
 - The record assigns EC 3.3.2.12 and EC 1.2.1.91, but has prediction-level
   protein evidence. The review therefore models both catalytic roles while
   explicitly retaining the need for target-specific biochemical confirmation.
@@ -18,9 +17,7 @@
   numbers (ECO:0000313) or ARBA-only CATALYTIC ACTIVITY/COFACTOR comments with
   family/domain classification lines from the KT2440 record (NCBIfam,
   PANTHER, PIRSF, PROSITE, CDD, InterPro) plus verbatim quotes from cached
-  ortholog literature: Teufel et al. 2010 [PMID:20660314, full text; the
-  PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp.
-  strain Y2, "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"], Grishin et al. 2011
+  ortholog literature: Teufel et al. 2010 [source: PMID:20660314 "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"] (full text; the PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp. strain Y2), Grishin et al. 2011
   [PMID:21247899, E. coli PaaABCDE], and where relevant PMID:21296885,
   PMID:31511507 (PaaZ), PMID:22961985 (PaaFG), PMID:17259607 (terminal
   thiolysis), PMID:9748275 (PaaK).

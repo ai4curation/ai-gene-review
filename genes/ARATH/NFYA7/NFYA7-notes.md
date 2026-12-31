@@ -5,8 +5,7 @@
   paper is PMID:23118940 (overexpression, full text cached). See
   NFYA7-deep-research-manual.md for the synthesis with provenance.
 - Core MF: NF-YA subunits supply CCAAT specificity but only bind DNA within the
-  NF-YA/YB/YC trimer [PMID:23118940 "the complete NF-YA/NF-YB/NF-YC heterotrimer is
-  necessary to bind CCAAT-box containing promoters"], so core function uses
+  NF-YA/YB/YC trimer [source: PMID:23118940 "the complete NF-YA/NF-YB/NF-YC heterotrimer is necessary to bind CCAAT-box containing promoters"], so core function uses
   contributes_to GO:0000981; enables rows queried as WRONG_QUALIFIER (SUSPECTED, since
   NF-YA family enables is a widespread convention).
 - PMID:19207209 (abstract only) does not name which NF-YA was co-expressed; deferred to

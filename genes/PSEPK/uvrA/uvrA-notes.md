@@ -63,9 +63,9 @@ therefore drawn from the UniProt record and homology-based family knowledge.
 - Replaced the UniProt keyword quote ("Zinc-finger") on zinc ion binding with the E. coli
   ortholog's curated note [UniProt P0A698 "Binds about 2 zinc atoms/molecule."].
 - Damage-specific DNA binding is supported by the E. coli ortholog
-  [PMID:19208636 "AFM analysis of UvrA bound to a DNA substrate containing a defined lesion revealed that ATP is not required for damage detection."];
+  [source: PMID:19208636 "AFM analysis of UvrA bound to a DNA substrate containing a defined lesion revealed that ATP is not required for damage detection."];
   SOS-regulon membership by E. coli evidence
-  [PMID:19183285 "The SOS regulon includes the uvrA and uvrB genes involved in the nucleotide excision repair (NER) pathway"].
+  [source: PMID:19183285 "The SOS regulon includes the uvrA and uvrB genes involved in the nucleotide excision repair (NER) pathway"].
 
 
 ## 2026-12-18 NER module audit

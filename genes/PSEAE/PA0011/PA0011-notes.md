@@ -7,8 +7,8 @@ deep-research provider used. PMID:26223882 and PMID:22146126 are abstract-only.
 
 ### Literature
 
-- [PMID:26223882 "In this study, we were able to show that each gene identified is responsible for site-specific modification of lipid A."]
-- [PMID:22146126 "We found that the PA0011 mutant strain was susceptible to several different antibiotics and environmental stresses."]
+- [source: PMID:26223882 "In this study, we were able to show that each gene identified is responsible for site-specific modification of lipid A."]
+- [source: PMID:22146126 "We found that the PA0011 mutant strain was susceptible to several different antibiotics and environmental stresses."]
   Basis of the heat, antibiotic and osmotic stress IMP rows: an indirect envelope phenotype.
 
 ### Annotation decisions

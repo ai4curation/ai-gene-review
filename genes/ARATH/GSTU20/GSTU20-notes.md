@@ -4,23 +4,23 @@
 
 ### Identity and biochemistry
 - Tau-class GST, 217 aa, PANTHER PTHR11260:SF601 (UniProt DR line). Also called FIP1 (FIN219-interacting protein 1).
-- Recombinant FIP1 conjugates GSH to CDNB: [PMID:17220357 "The result showed that FIP1 can use GSH and 1-chloro-2,4-dinitrobenzene (CDNB) as substrates"] (Km 0.467 mM GSH, 1.794 mM CDNB per UniProt).
-- Crystal structure: canonical homodimeric GST fold, GSH in the G-site: [PMID:28223489 "FIP1 possesses a canonical, homodimerized GST protein fold."]; [PMID:28223489 "interacts with conserved K40, E66, and S67"]; GST activity lower than SjGST [PMID:28223489 "FIP1 showed lower GST activity than Schistosoma japonicum GST (SjGST)"].
-- Included in the family-wide recombinant assays of Dixon et al. 2009 (CDNB, BITC, cumene-OOH); tau GSTs generally conjugate BITC [PMID:19174456 "BITC was a more discriminating GST substrate, being acted on by most tau class enzymes but rarely by the GSTFs."].
+- Recombinant FIP1 conjugates GSH to CDNB: [source: PMID:17220357 "The result showed that FIP1 can use GSH and 1-chloro-2,4-dinitrobenzene (CDNB) as substrates"] (Km 0.467 mM GSH, 1.794 mM CDNB per UniProt).
+- Crystal structure: canonical homodimeric GST fold, GSH in the G-site: [source: PMID:28223489 "FIP1 possesses a canonical, homodimerized GST protein fold."]; [source: PMID:28223489 "interacts with conserved K40, E66, and S67"]; GST activity lower than SjGST [source: PMID:28223489 "FIP1 showed lower GST activity than Schistosoma japonicum GST (SjGST)"].
+- Included in the family-wide recombinant assays of Dixon et al. 2009 (CDNB, BITC, cumene-OOH); tau GSTs generally conjugate BITC [source: PMID:19174456 "BITC was a more discriminating GST substrate, being acted on by most tau class enzymes but rarely by the GSTFs."].
 
 ### Localisation
-- GUS-FIP1 in onion cells: cytoplasm and nucleus [PMID:17220357 "bombarded cells showed the GUS-FIP1 fusion protein localized in the cytoplasm and the nucleus"].
-- Proteomic detections in chloroplast (Zybailov 2008, noted in [PMID:19174456 "GSTs F2, F8, F9, F10, U19, U20, L2, and DHAR3 in the chloroplast"]), mitochondria/membranes (PMID:28887381) and apoplast (PMID:18538804) treated as contamination/over-annotation; no targeting signal.
+- GUS-FIP1 in onion cells: cytoplasm and nucleus [source: PMID:17220357 "bombarded cells showed the GUS-FIP1 fusion protein localized in the cytoplasm and the nucleus"].
+- Proteomic detections in chloroplast (Zybailov 2008, noted in [source: PMID:19174456 "GSTs F2, F8, F9, F10, U19, U20, L2, and DHAR3 in the chloroplast"]), mitochondria/membranes (PMID:28887381) and apoplast (PMID:18538804) treated as contamination/over-annotation; no targeting signal.
 
 ### FIN219/JAR1 and light signalling
-- Interacts with FIN219 (JAR1/GH3.11, Q9SKE2) [PMID:17220357 "we demonstrate that FIN219-interacting protein 1 (FIP1) interacts with FIN219 in vitro and in vivo"].
-- Doubles FIN219 adenylation activity [PMID:28223489 "the adenylation activity per mole of FIN219–FIP1 was approximately double the adenylation activity per mole of FIN219 alone"] -> MODIFY enzyme binding (IPI, PMID:28223489) to GO:0008047 enzyme activator activity.
-- Both gain and partial loss of function give far-red hyposensitivity and late flowering [PMID:17220357 "The gain of function and partial loss of function of FIP1 resulted in a hyposensitive hypocotyl phenotype under continuous FR (cFR) light"].
+- Interacts with FIN219 (JAR1/GH3.11, Q9SKE2) [source: PMID:17220357 "we demonstrate that FIN219-interacting protein 1 (FIP1) interacts with FIN219 in vitro and in vivo"].
+- Doubles FIN219 adenylation activity [source: PMID:28223489 "the adenylation activity per mole of FIN219–FIP1 was approximately double the adenylation activity per mole of FIN219 alone"] -> MODIFY enzyme binding (IPI, PMID:28223489) to GO:0008047 enzyme activator activity.
+- Both gain and partial loss of function give far-red hyposensitivity and late flowering [source: PMID:17220357 "The gain of function and partial loss of function of FIP1 resulted in a hyposensitive hypocotyl phenotype under continuous FR (cFR) light"].
 
 ### Aliphatic glucosinolates
-- MYB28-regulated with the aliphatic GSL pathway [PMID:17420480 "Transcriptome analyses of myb28 and Myb28 -overexpressing cell cultures indicated that both of them are regulated by Myb28"].
-- CRISPR knockouts: aliphatic but not indolic GSLs drop [PMID:35145536 "both gstf11 and gstu20 mutants exhibited substantial reduction in almost all categories of aliphatic GSLs with different side chain lengths"]; gstu20 stronger than gstf11; double mutant additive but not null [PMID:35145536 "the double mutation of GSTF11 and GSTU20 caused a dramatic decrease but did not completely abolish the formation of aliphatic GSLs"].
-- No activity assay on the native intermediate [PMID:35145536 "the levels of protein and its derived enzymatic activity should be validated in future studies"]; broad transcriptome change in gstu20 [PMID:35145536 "In gstu20, 1,232 genes were identified as DEGs"].
+- MYB28-regulated with the aliphatic GSL pathway [source: PMID:17420480 "Transcriptome analyses of myb28 and Myb28 -overexpressing cell cultures indicated that both of them are regulated by Myb28"].
+- CRISPR knockouts: aliphatic but not indolic GSLs drop [source: PMID:35145536 "both gstf11 and gstu20 mutants exhibited substantial reduction in almost all categories of aliphatic GSLs with different side chain lengths"]; gstu20 stronger than gstf11; double mutant additive but not null [source: PMID:35145536 "the double mutation of GSTF11 and GSTU20 caused a dramatic decrease but did not completely abolish the formation of aliphatic GSLs"].
+- No activity assay on the native intermediate [source: PMID:35145536 "the levels of protein and its derived enzymatic activity should be validated in future studies"]; broad transcriptome change in gstu20 [source: PMID:35145536 "In gstu20, 1,232 genes were identified as DEGs"].
 
 ### Decision: no NEW GO:0019761 (glucosinolate biosynthetic process)
 - Participation test: if GSTU20 catalyses GSH conjugation of the CYP83A1 product, it would do a step of the pathway (catalyst case), so the term could in principle apply. But the only in planta evidence is necessity (knockout loss of end products). There is no enzyme assay on the native aci-nitro/nitrile oxide intermediate, no accumulation of upstream intermediates reported, the conjugation can occur non-enzymatically, the double mutant is not null, and gstu20 has >1,200 DEGs (indirect effects not excluded; core pathway transcripts were not reported). The module itself carries this caveat.

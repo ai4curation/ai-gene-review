@@ -10,21 +10,21 @@ expected for the current PLAF7 export gap.
 PMID:19777263 is the original PfMAg-1 antibody paper and is abstract-only in the local cache.
 I therefore quote only the abstract, which says PfMAg-1 was characterized as a
 membrane-associated protein expressed on the merozoite surface
-[PMID:19777263, "The protein PfMAg-1 was characterized as a membrane-associated protein that expressed on the surface of merozoite during erythrocytic stage"].
+[source: PMID:19777263 "The protein PfMAg-1 was characterized as a membrane-associated protein that expressed on the surface of merozoite during erythrocytic stage"].
 
 PMID:35140336 is full text and supersedes that topology with endogenously tagged PfCERLI2.
 Liffner et al. colocalized PfCERLI2 with RAP1 rather than RON4, AMA1 or MSP1-19, used
 proteinase protection and carbonate extraction to place it on the cytosolic face of the
 rhoptry bulb membrane, and directly flagged the older M26-32 antibody result as unlikely
 to reflect host-exposed CERLI2
-[PMID:35140336, "Combining the localisation analyses with the proteinase protection and solubility assays suggest that PfCERLI2 localises to the cytosolic face of the rhoptry bulb membrane"].
+[source: PMID:35140336 "Combining the localisation analyses with the proteinase protection and solubility assays suggest that PfCERLI2 localises to the cytosolic face of the rhoptry bulb membrane"].
 
 The same paper showed that inducible PfCERLI2 knockdown reduces blood-stage growth by
 blocking merozoite invasion rather than merozoite development or egress. Knockdown increased
 free merozoites and RBC-bound merozoites, reduced newly invaded rings, decreased AMA1 ring
 diameter in attached merozoites, interfered with RAP1 processing after egress, and produced
 elongated rhoptry structures
-[PMID:35140336, "Put together, these data indicate that GLCN inducible PfCERLI2 knockdown inhibits invasion at, or prior to, the formation of the tight junction"].
+[source: PMID:35140336 "Put together, these data indicate that GLCN inducible PfCERLI2 knockdown inhibits invasion at, or prior to, the formation of the tight junction"].
 
 ## Annotation decisions
 

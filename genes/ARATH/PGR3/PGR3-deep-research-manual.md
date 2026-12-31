@@ -7,22 +7,18 @@ chloroplast", 8 hits, 2026-10-28).
 ## Identity
 - PROTON GRADIENT REGULATION 3, a P-class pentatricopeptide repeat (PPR) protein of
   1112 aa with a predicted 62-residue chloroplast transit peptide and ~27 PPR motifs
-  (UniProt Q9SZ52; [PMID:21457370 "PROTON GRADIENT REGULATION 3 (PGR3) contains 27 pentatricopeptide repeat (PPR)
-  motifs and belongs to the P-subfamily."]).
+  (UniProt Q9SZ52; [source: PMID:21457370 "PROTON GRADIENT REGULATION 3 (PGR3) contains 27 pentatricopeptide repeat (PPR) motifs and belongs to the P-subfamily."]).
 
 ## Genetics (Yamazaki et al. 2004, PMID:15053768, abstract only)
 - pgr3 alleles were isolated by aberrant chlorophyll fluorescence; pgr3-1/-2 have reduced
   cytochrome b6f, pgr3-1/-3 have impaired NDH activity; single-residue substitutions in
   PPR motifs 12, 15 and the last incomplete motif separate the phenotypes
-  [PMID:15053768 "The conserved threonine in the motif
-was substituted by isoleucine in the 15th and 12th PPR motifs in pgr3-1 and
-pgr3-2"].
+  [source: PMID:15053768 "The conserved threonine in the motif was substituted by isoleucine in the 15th and 12th PPR motifs in pgr3-1 and pgr3-2"].
 
 ## RNA binding and petL operon (Cai et al. 2011, PMID:21457370, abstract only)
 - Recombinant PGR3 binds weakly conserved elements in the 5' UTRs of petL (and ndhA in
   that study); pgr3-2 changes binding specificity; the C-terminus is needed for
-  translation but not binding [PMID:21457370 "these putative elements
-were recognized by recombinant PGR3 in vitro"].
+  translation but not binding [source: PMID:21457370 "these putative elements were recognized by recombinant PGR3 in vitro"].
 - pgr3-3 impairs polysome association of monocistronic petL.
 
 ## Domain partitioning (Fujii et al. 2013, PMID:23975900, abstract only)

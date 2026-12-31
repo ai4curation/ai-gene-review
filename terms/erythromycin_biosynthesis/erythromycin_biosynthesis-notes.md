@@ -1,7 +1,7 @@
 # Erythromycin biosynthesis — concept notes
 
 > Concept-level research notes for the AI gene review project. Manually authored;
-> provenance recorded inline as `[PMID:xxxx "supporting text"]`. Gene→UniProt mappings
+> provenance recorded inline as `[source: PMID:xxxx "supporting text"]`. Gene→UniProt mappings
 > verified against UniProt (organism *Saccharopolyspora erythraea* NRRL 2338,
 > NCBITaxon:405948); cluster membership and product names aligned to **MIBiG BGC0000055**.
 > Genes with a full review under `genes/SACEN/` are marked **reviewed**. **All 23 cluster genes
@@ -145,7 +145,7 @@ members). For curation, *S. erythraea* is the canonical representative.
    MIBiG places eryCII as a catalytic desosamine-pathway isomerase. The crystal structure
    (PDB 2YJN) shows it is a **heme-less cytochrome-P450 homologue with no active site** that
    **allosterically activates/stabilizes EryCIII** (which is inactive without it)
-   [PMID:22056329 "thus, they are not active P450 enzymes"]. UniProt (A4F7P2) agrees: a P450-family
+   [source: PMID:22056329 "thus, they are not active P450 enzymes"]. UniProt (A4F7P2) agrees: a P450-family
    protein that "lacks the heme-binding sites" — not a sugar isomerase. → MIBiG's catalytic
    assignment appears wrong. Captured in `genes/SACEN/eryCII/`; cross-ref `projects/PSEUDOENZYMES.md`.
 2. **eryCI — UniProt legacy name "sensory transduction protein" vs transaminase. RESOLVED.**
@@ -180,8 +180,8 @@ members). For curation, *S. erythraea* is the canonical representative.
 ## 8. References
 
 - MIBiG BGC0000055 — gene set and product annotations.
-- [PMID:22056329 "EryCII stabilizes EryCIII and also functions as an allosteric activator of the GT"] — Moncrieffe et al. 2012, *J Mol Biol* (PDB 2YJN).
-- [PMID:15303858 "EryCIII converts alpha-mycarosyl erythronolide B into erythromycin D using TDP-d-desosamine as the glycosyl donor"] — Lee et al. 2004, *JACS*.
+- [source: PMID:22056329 "EryCII stabilizes EryCIII and also functions as an allosteric activator of the GT"] — Moncrieffe et al. 2012, *J Mol Biol* (PDB 2YJN).
+- [source: PMID:15303858 "EryCIII converts alpha-mycarosyl erythronolide B into erythromycin D using TDP-d-desosamine as the glycosyl donor"] — Lee et al. 2004, *JACS*.
 - Per-gene primary references are recorded in the individual `genes/SACEN/*/` reviews.
 
 ### Deep research companion

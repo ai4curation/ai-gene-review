@@ -19,12 +19,10 @@ RPS6KC1 (PMID:41130203) or a human cancer study (PMID:37433364), or the desatura
 ## Enzymatic activity
 
 Herr et al. cloned the two fly sphingosine kinases and showed both are active enzymes:
-[PMID:14722126 "Both genes functionally and biochemically complement a yeast sphingosine kinase
-mutant, express predominantly cytosolic activities, and are capable of phosphorylating a range of
-endogenous and non-endogenous sphingoid base substrates."]
+[source: PMID:14722126 "Both genes functionally and biochemically complement a yeast sphingosine kinase mutant, express predominantly cytosolic activities, and are capable of phosphorylating a range of endogenous and non-endogenous sphingoid base substrates."]
 
 Yonamine et al. confirm the substrate range in vivo:
-[PMID:21321100 "Sk1 and Sk2 use both sphingosine and DHS as substrates and generate S1P and DHS1P."]
+[source: PMID:21321100 "Sk1 and Sk2 use both sphingosine and DHS as substrates and generate S1P and DHS1P."]
 
 ## Sequence features
 
@@ -37,22 +35,18 @@ transmembrane segment; the N-terminal ~120 residues contain predicted disordered
 
 - Cell fractionation: activity is "predominantly cytosolic" (PMID:14722126 abstract).
 - Immunostaining of S2 cells stably expressing Sk1 from an inducible metallothionein vector:
-  [PMID:21321100 "In addition to cytosolic staining, Sk1 localizes to the plasma membrane, as seen by
-  its colocalization with cadherin, a plasma membrane marker"]. Sk2, in contrast, colocalized with
+  [source: PMID:21321100 "In addition to cytosolic staining, Sk1 localizes to the plasma membrane, as seen by its colocalization with cadherin, a plasma membrane marker"]. Sk2, in contrast, colocalized with
   Lamp1-GFP (lysosomes/late endosomes).
 - No fly data place Sk1 in mitochondria. The GOA mitochondrial inner membrane row is an ISS from
   mouse Sphk2 (Q9JIA7).
 
 ## Genetics and physiology
 
-- Sk1-null alleles were made by ends-out targeting: [PMID:21321100 "Sk1 mutant flies are viable
-  and fertile at room temperature with no external morphological defects."]
-- Lipid profiling of the null: [PMID:21321100 "both sk1 and sk2 accumulate sphingosine and DHS"]
-  and [PMID:21321100 "The ratio of DHS1P to S1P is increased in the Sk1 mutant because of the
-  reduction in S1P level as compared with Sk2 mutant and control flies."]
-- Redundancy: [PMID:21321100 "Sk1 and Sk2 double mutants are lethal (unpublished data)"].
-- Photoreceptors: [PMID:21321100 "Quantification of Rh1 and TRP shows that Rh1 is decreased to 30%
-  and TRP to 40% in sk1 mutants compared with control cn.bw flies."] The authors interpret this as
+- Sk1-null alleles were made by ends-out targeting: [source: PMID:21321100 "Sk1 mutant flies are viable and fertile at room temperature with no external morphological defects."]
+- Lipid profiling of the null: [source: PMID:21321100 "both sk1 and sk2 accumulate sphingosine and DHS"]
+  and [source: PMID:21321100 "The ratio of DHS1P to S1P is increased in the Sk1 mutant because of the reduction in S1P level as compared with Sk2 mutant and control flies."]
+- Redundancy: [source: PMID:21321100 "Sk1 and Sk2 double mutants are lethal (unpublished data)"].
+- Photoreceptors: [source: PMID:21321100 "Quantification of Rh1 and TRP shows that Rh1 is decreased to 30% and TRP to 40% in sk1 mutants compared with control cn.bw flies."] The authors interpret this as
   altered endolysosomal trafficking secondary to the shifted DHS1P/S1P ratio; it is a downstream
   consequence of the enzyme's product balance, not evidence that Sk1 is a trafficking component.
 - Overexpression: GMR-driven Sk1 has only mild effects on rhabdomeres (80% intact vs 4% for Sk2).

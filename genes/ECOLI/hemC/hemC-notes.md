@@ -11,12 +11,10 @@
 ## Function
 
 - Porphobilinogen deaminase (hydroxymethylbilane synthase) purified and crystallized
-  [PMID:3052434 "The substrate, porphobilinogen, binds to the active-site dipyrromethane
-  cofactor to form three intermediate complexes: ES, ES2 and ES3."].
+  [source: PMID:3052434 "The substrate, porphobilinogen, binds to the active-site dipyrromethane cofactor to form three intermediate complexes: ES, ES2 and ES3."].
 - Dipyrromethane cofactor on Cys242 (UniProt FT MOD_RES); monomer (UniProt CC SUBUNIT,
   PMID:3529035, not cached).
-- PBG-accumulating, heme-deficient hemC mutants [PMID:379277 "Extracts had one-tenth of the
-  parental activity of the enzyme porphobilinogen deaminase."].
+- PBG-accumulating, heme-deficient hemC mutants [source: PMID:379277 "Extracts had one-tenth of the parental activity of the enzyme porphobilinogen deaminase."].
 
 ## Verdict notes
 

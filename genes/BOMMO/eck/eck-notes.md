@@ -21,18 +21,12 @@ DROME/CG31099 (PTHR11012:SF6). No ProtNLM2 output was consulted.
 
 - Enzyme activity. EcKinase was purified ~1,800-fold from ovary cytosol, the
   cDNA cloned from partial peptide sequence, and the ORF expressed to confirm it
-  encodes the functional enzyme [PMID:16899460 "The cloned cDNA was confirmed to
-  encode the functional EcKinase using the transformant harboring the open
-  reading frame of EcKinase."]. Reaction: free ecdysteroid -> ecdysteroid
-  22-phosphate (ATP-dependent) [PMID:19456376 "ecdysteroid 22-kinase (EcKinase)
-  has been shown to catalyze the conversion of free ecdysteroids to
-  physiologically inactive ecdysteroid 22-phosphates"]. Matches GO:0106389.
+  encodes the functional enzyme [source: PMID:16899460 "The cloned cDNA was confirmed to encode the functional EcKinase using the transformant harboring the open reading frame of EcKinase."]. Reaction: free ecdysteroid -> ecdysteroid
+  22-phosphate (ATP-dependent) [source: PMID:19456376 "ecdysteroid 22-kinase (EcKinase) has been shown to catalyze the conversion of free ecdysteroids to physiologically inactive ecdysteroid 22-phosphates"]. Matches GO:0106389.
   Detailed substrate range/kinetics are in the full text, which I could not read.
-- Location. Native activity is cytosolic in ovary [PMID:16899460 "purified from
-  the cytosol of the silkworm Bombyx mori ovaries"]. EcKinase mRNA is in nurse
+- Location. Native activity is cytosolic in ovary [source: PMID:16899460 "purified from the cytosol of the silkworm Bombyx mori ovaries"]. EcKinase mRNA is in nurse
   cells and oocyte; immunoreactivity mainly in the external region of the oocyte
-  [PMID:18828659 "EcKinase immunoreactivity localizes mainly in the external
-  region of the oocyte, not in nurse cells or follicle cells"].
+  [source: PMID:18828659 "EcKinase immunoreactivity localizes mainly in the external region of the oocyte, not in nurse cells or follicle cells"].
 - Physiological role (biochemical/expression inference, no loss-of-function
   data): with ecdysteroid-phosphate phosphatase (EPPase) it forms a reversible
   phosphoconjugation cycle that stores ovarian ecdysteroids as inactive

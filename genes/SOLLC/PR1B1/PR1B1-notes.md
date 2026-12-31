@@ -10,14 +10,9 @@ three disulfide bonds. Member of the PR-1 / CAP (CRISP) superfamily.
 
 The UniProt entry is explicit that P04284 (PR1B1) carries the historical names "P14"
 and "P14A"/"P14a". The seminal NMR structure (PDB 1CFE) was solved for "P14a"
-[PMID:9067611 "The nuclear magnetic resonance (NMR) structure of the 15 kDa
-pathogenesis-related protein P14a, which displays antifungicidal activity and is
-induced in tomato leaves as a response to pathogen infection"]. The cDNA clones for
-PR1B1 (P6/P14 isomer P6) were reported by van Kan et al. [PMID:1421154 "the isolation
-and characterization of cDNA clones encoding the two extracellular P14 isomers P4 and
-P6"]. Tornero et al. cloned PR1b1 (basic) and PR1a2 (acidic) tomato PR-1 genes
-[PMID:9204567 "the cloning and characterization of two closely related genes encoding
-a basic and an acidic PR-1 protein (PR1b1 and PR1a2) from tomato"].
+[source: PMID:9067611 "The nuclear magnetic resonance (NMR) structure of the 15 kDa pathogenesis-related protein P14a, which displays antifungicidal activity and is induced in tomato leaves as a response to pathogen infection"]. The cDNA clones for
+PR1B1 (P6/P14 isomer P6) were reported by van Kan et al. [source: PMID:1421154 "the isolation and characterization of cDNA clones encoding the two extracellular P14 isomers P4 and P6"]. Tornero et al. cloned PR1b1 (basic) and PR1a2 (acidic) tomato PR-1 genes
+[source: PMID:9204567 "the cloning and characterization of two closely related genes encoding a basic and an acidic PR-1 protein (PR1b1 and PR1a2) from tomato"].
 
 So this gene = the canonical tomato leaf PR-1 protein, the original "pathogenesis-related
 leaf protein p14" whose 1985 sequencing revealed a "new type of structurally unfamiliar
@@ -39,11 +34,7 @@ transcriptionally induced upon pathogen challenge.
 
 Expression of tomato PR1b1 specifically: it is NOT constitutively expressed; it is
 transcriptionally activated by pathogen attack, locally in HR tissue, and is induced
-by salicylic acid AND ethylene precursors [PMID:9204567 "the chimeric PR1b1/GUS gene
-does not show any constitutive expression in the plant, but it is transcriptionally
-activated following pathogen attack. Upon infection by tobacco mosaic virus, the
-PR1b1 gene is strongly activated locally in tissues undergoing the hypersensitive
-response... its expression is induced by both salicylic acid and ethylene precursors"].
+by salicylic acid AND ethylene precursors [source: PMID:9204567 "the chimeric PR1b1/GUS gene does not show any constitutive expression in the plant, but it is transcriptionally activated following pathogen attack. Upon infection by tobacco mosaic virus, the PR1b1 gene is strongly activated locally in tissues undergoing the hypersensitive response... its expression is induced by both salicylic acid and ethylene precursors"].
 The UniProt INDUCTION line: "Upon infection by virulent and avirulent races of
 pathogens, for example fungal pathogen C.fulvum. Also induced by ethylene."
 
@@ -51,10 +42,7 @@ pathogens, for example fungal pathogen C.fulvum. Also induced by ethylene."
 
 The landmark demonstration of direct antimicrobial activity: Niderman et al. 1995
 isolated three basic 14-kD tomato proteins P14a, P14b, P14c from P. infestans-infected
-tomato leaves [PMID:7784503 "Three distinct basic 14-kD proteins, P14a, P14b, and P14c,
-were isolated from tomato... They exhibited antifungal activity against P. infestans
-both in vitro (inhibition of zoospore germination) and in vivo with a tomato leaf disc
-assay (decrease in infected leaf surface)"]. Crucially the paper found **differential**
+tomato leaves [source: PMID:7784503 "Three distinct basic 14-kD proteins, P14a, P14b, and P14c, were isolated from tomato... They exhibited antifungal activity against P. infestans both in vitro (inhibition of zoospore germination) and in vivo with a tomato leaf disc assay (decrease in infected leaf surface)"]. Crucially the paper found **differential**
 activity: "The various tomato and tobacco PR-1 proteins were compared for their
 biological activity and found to display differential fungicidal activity against
 P. infestans... the most efficient being the newly characterized tomato P14c and
@@ -78,12 +66,7 @@ activity for this protein, albeit modest.
 
 The mechanistic basis of PR-1 antimicrobial action was clarified by Gamir et al. 2017:
 PR-1 proteins bind sterols, and the inhibitory effect on pathogen growth is caused by
-sequestration of sterol away from the pathogen [PMID:27747953 "we provide genetic and
-biochemical evidence for the capacity of PR-1 proteins to bind sterols, and demonstrate
-that the inhibitory effect on pathogen growth is caused by the sequestration of sterol
-from pathogens. In support of our findings, sterol-auxotroph pathogens such as the
-oomycete Phytophthora are particularly sensitive to PR-1, whereas sterol-prototroph
-fungal pathogens become highly sensitive only when sterol biosynthesis is compromised"].
+sequestration of sterol away from the pathogen [source: PMID:27747953 "we provide genetic and biochemical evidence for the capacity of PR-1 proteins to bind sterols, and demonstrate that the inhibitory effect on pathogen growth is caused by the sequestration of sterol from pathogens. In support of our findings, sterol-auxotroph pathogens such as the oomycete Phytophthora are particularly sensitive to PR-1, whereas sterol-prototroph fungal pathogens become highly sensitive only when sterol biosynthesis is compromised"].
 This explains why oomycetes (sterol auxotrophs that require exogenous sterol) are the
 most sensitive targets. The CAP domain has a caveolin-binding motif and a flexible loop
 with aromatic residues important for binding sterols and small hydrophobic compounds
@@ -120,8 +103,7 @@ CAPE1 immune-signalling peptide. Both are "defense response", broadly.
 PR1B1 has an N-terminal signal peptide (1-24) and is a classic **extracellular /
 apoplastic** PR protein. UniProt classifies it as one of the *extracellular* PR
 proteins; van Kan et al. studied "extracellular and intracellular PR proteins" and P6
-is in the extracellular group [PMID:1421154 "five extracellular PR proteins: P2, P4,
-P6, a chitinase and a beta-1,3-glucanase"]. The InterPro IPR018244-derived GO
+is in the extracellular group [source: PMID:1421154 "five extracellular PR proteins: P2, P4, P6, a chitinase and a beta-1,3-glucanase"]. The InterPro IPR018244-derived GO
 annotation "extracellular region" is well supported. PR1/CAPE1 biology occurs in the
 apoplastic space.
 

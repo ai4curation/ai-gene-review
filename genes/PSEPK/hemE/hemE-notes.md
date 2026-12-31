@@ -6,8 +6,8 @@ Q88CV6 (PP_5074) is the reviewed KT2440 uroporphyrinogen decarboxylase.
 UniProt predicts cofactor-independent removal of the four acetate carboxyl
 groups of uroporphyrinogen III to form coproporphyrinogen III and assigns the
 protein to the cytoplasm
-[file:PSEPK/hemE/hemE-uniprot.txt "Catalyzes the decarboxylation of four acetate groups of"]
-[file:PSEPK/hemE/hemE-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"].
+[source: file:PSEPK/hemE/hemE-uniprot.txt "Catalyzes the decarboxylation of four acetate groups of"]
+[source: file:PSEPK/hemE/hemE-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"].
 These target assignments are HAMAP-rule based rather than direct KT2440
 experiments.
 

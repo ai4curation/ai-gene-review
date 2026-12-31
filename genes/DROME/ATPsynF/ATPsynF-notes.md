@@ -2,7 +2,7 @@
 
 ## 1. Gene Identity & MOD Description Check
 - **FlyBase symbol**: `ATPsynF` (`FBgn0035032`, `CG4692`, UniProt `Q9W141`, `ATPK_DROME`, 107 aa, chromosome 2R).
-- **Nomenclature disambiguation**: In *Drosophila melanogaster*, `ATPsynF` (`CG4692`) encodes mitochondrial **Fo membrane subunit f**, distinct from `ATPsynCF6` (`CG4412`), which encodes peripheral-stalk **coupling factor 6 (F6)** [PMID:18315839, "VF0/F1 ATP synthase13Alpha (CG3612), Beta (CG11154), Gamma (CG7610), Delta (CG2968), Epsilon (CG9032), B (CG8189), D (CG6030), E (CG3321), F (CG4692), G (CG6105), Coupling factor 6 (CG4412), Lipid-binding protein (CG1746), OSCP (CG4307)."].
+- **Nomenclature disambiguation**: In *Drosophila melanogaster*, `ATPsynF` (`CG4692`) encodes mitochondrial **Fo membrane subunit f**, distinct from `ATPsynCF6` (`CG4412`), which encodes peripheral-stalk **coupling factor 6 (F6)** [source: PMID:18315839 "VF0/F1 ATP synthase13Alpha (CG3612), Beta (CG11154), Gamma (CG7610), Delta (CG2968), Epsilon (CG9032), B (CG8189), D (CG6030), E (CG3321), F (CG4692), G (CG6105), Coupling factor 6 (CG4412), Lipid-binding protein (CG1746), OSCP (CG4307)."].
 - **MOD description status**: Running `mod_description_deep_research DROME ATPsynF` confirmed `no_curated: 1` (FlyBase serves no hand-written curated gene summary for `FBgn0035032`).
 
 ## 2. Sequence, Isoform & Structural Conservation (`PANTHER:PTHR13080`, `PTHR13080:SF20`)

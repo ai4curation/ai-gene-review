@@ -6,20 +6,12 @@ O69787 is the experimentally characterized BetC exemplar.
 ## Evidence
 
 - betC is in the betICBA operon and encodes a choline sulfatase acting on
-  choline-O-sulfate and, more slowly, phosphorylcholine [PMID:9736747 "a new gene
-  (betC) was identified as encoding a choline sulfatase catalyzing the conversion of
-  choline-O-sulfate and, at a lower rate, phosphorylcholine, into choline."].
-- Genetic requirement: [PMID:9736747 "Choline sulfatase activity was absent from betC
-  but not from betB mutants"].
+  choline-O-sulfate and, more slowly, phosphorylcholine [source: PMID:9736747 "a new gene (betC) was identified as encoding a choline sulfatase catalyzing the conversion of choline-O-sulfate and, at a lower rate, phosphorylcholine, into choline."].
+- Genetic requirement: [source: PMID:9736747 "Choline sulfatase activity was absent from betC but not from betB mutants"].
 - Physiology: choline-O-sulfate is converted to glycine betaine and can serve as a
-  sole C, N and S source [PMID:9736747 "S. meliloti also can use this compound as the
-  sole carbon, nitrogen, and sulfur source for growth and that depends on a functional
-  bet locus."].
-- Purified enzyme kinetics and structure [PMID:29458126 "Sinorhizobium meliloti choline
-  sulfatase (SmCS) efficiently catalyzes the hydrolysis of alkyl sulfate
-  choline-O-sulfate"]; the active-site numbering (Cys54/fGly54, His104) matches the
-  O69787 ACT_SITE features [PMID:29458126 "The nucleophile (Cys54/fGly54) is
-  coordinated to His104 and the metal ion."].
+  sole C, N and S source [source: PMID:9736747 "S. meliloti also can use this compound as the sole carbon, nitrogen, and sulfur source for growth and that depends on a functional bet locus."].
+- Purified enzyme kinetics and structure [source: PMID:29458126 "Sinorhizobium meliloti choline sulfatase (SmCS) efficiently catalyzes the hydrolysis of alkyl sulfate choline-O-sulfate"]; the active-site numbering (Cys54/fGly54, His104) matches the
+  O69787 ACT_SITE features [source: PMID:29458126 "The nucleophile (Cys54/fGly54) is coordinated to His104 and the metal ion."].
 - The paper's abstract-level kinetics give kcat/KM 4.8e3 s-1 M-1 for
   choline-O-sulfate vs 12 s-1 M-1 for 4-nitrophenyl sulfate (about 400-fold).
 

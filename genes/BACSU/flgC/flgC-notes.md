@@ -17,8 +17,7 @@ protein existence is **level 3, inferred from homology**. P24500 (flgB) cites
 LOCATION lines.
 
 But that paper identifies *both* proteins, in the same gel band:
-[PMID:9159525 "The band at 20 kDa was a mixture of FIgB and FIgC, as revealed by
-two-dimensional gel analysis." — the cached abstract renders both as "FIgB"/"FIgC"].
+[source: PMID:9159525 "The band at 20 kDa was a mixture of FIgB and FIgC, as revealed by two-dimensional gel analysis."] — the cached abstract renders both as [source: PMID:9159525 "FIgB"] [source: PMID:9159525 "FIgC"].
 So UniProt has the paper, has already read it for the partner protein in the same
 band, and this entry still presents its content as a homology transfer.
 

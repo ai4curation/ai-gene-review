@@ -27,15 +27,15 @@
 
 - Identified as an SH3GLB1 partner; SH3GLB proteins form homo/heterodimers through a
   coiled-coil core and are cytoplasmic
-  [PMID:11161816 "Reversing prey to bait in the yeast screen, a second protein, SH3GLB2, of 395 amino acids showing 65% identity to SH3GLB1 was identified as an interacting partner of SH3GLB1."]
-  [PMID:11161816 "Furthermore, SH3GLB members colocalize to the cytoplasmic compartment of the cell together with Bax and are excluded from the nucleus."].
+  [source: PMID:11161816 "Reversing prey to bait in the yeast screen, a second protein, SH3GLB2, of 395 amino acids showing 65% identity to SH3GLB1 was identified as an interacting partner of SH3GLB1."]
+  [source: PMID:11161816 "Furthermore, SH3GLB members colocalize to the cytoplasmic compartment of the cell together with Bax and are excluded from the nucleus."].
 - N-BAR + SH3 architecture; mouse knockout viable; endosome maturation defects in cells
-  [PMID:28455444 "The endophilin B family of proteins contains an N-terminal Bin/amphiphysin/Rvs (N-BAR) domain that induces membrane curvature to regulate intracellular membrane dynamics."]
-  [PMID:28455444 "In this study, we used genetic approaches that revealed that endophilin B2 is not required for embryonic development in vivo but that endophilin B2 deficiency impairs endosomal trafficking in vitro, as evidenced by suppressed endosome acidification, EGFR degradation, autophagic flux, and influenza A viral RNA nuclear entry and replication."]
-  [PMID:28455444 "Mechanistically, although the loss of endophilin B2 did not affect endocytic internalization and lysosomal function, endophilin B2 appeared to regulate the trafficking of endocytic vesicles and autophagosomes to late endosomes or lysosomes."]
-  [PMID:28455444 "Interestingly, we found that the N-BAR domain of endophilin B2 is required to rescue EGFR degradation in endophilin B2-deficient cells, whereas the SH3 domain appears to be dispensable"].
+  [source: PMID:28455444 "The endophilin B family of proteins contains an N-terminal Bin/amphiphysin/Rvs (N-BAR) domain that induces membrane curvature to regulate intracellular membrane dynamics."]
+  [source: PMID:28455444 "In this study, we used genetic approaches that revealed that endophilin B2 is not required for embryonic development in vivo but that endophilin B2 deficiency impairs endosomal trafficking in vitro, as evidenced by suppressed endosome acidification, EGFR degradation, autophagic flux, and influenza A viral RNA nuclear entry and replication."]
+  [source: PMID:28455444 "Mechanistically, although the loss of endophilin B2 did not affect endocytic internalization and lysosomal function, endophilin B2 appeared to regulate the trafficking of endocytic vesicles and autophagosomes to late endosomes or lysosomes."]
+  [source: PMID:28455444 "Interestingly, we found that the N-BAR domain of endophilin B2 is required to rescue EGFR degradation in endophilin B2-deficient cells, whereas the SH3 domain appears to be dispensable"].
 - Mitophagy: heterodimer with endophilin-B1
-  [PMID:27112121 "Here we report that EB2 plays an indispensable role in mitochondria sequestration and inner mitochondrial membrane (IMM) protein degradation during mitophagy."].
+  [source: PMID:27112121 "Here we report that EB2 plays an indispensable role in mitochondria sequestration and inner mitochondrial membrane (IMM) protein degradation during mitophagy."].
 
 ## IBA sources (sh3glb2b)
 

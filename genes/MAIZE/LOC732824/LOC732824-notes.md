@@ -10,7 +10,7 @@
   problem for the orchestrator, not as a source defect on this row set.
 - No experimental GO annotations exist for either accession, although the maize literature
   contains direct kinase assays [source: PMID:27208250 "ZmCCaMK was found to phosphorylate His-ZmNAC84 in vitro ( Fig. 1C )."] (PMID:22865912) (PMID:41482925)
-  and a YFP-fusion localization [PMID:22865912 "YFP–ZmCCaMK was localized in the nucleus, the cytoplasm, and the plasma membrane in maize mesophyll protoplasts"].
+  and a YFP-fusion localization [source: PMID:22865912 "YFP–ZmCCaMK was localized in the nucleus, the cytoplasm, and the plasma membrane in maize mesophyll protoplasts"].
   This is a curation gap (literature not in GOA), not a knowledge gap.
 
 ## Decisions

@@ -10,13 +10,13 @@ file, and the cached full text of PMID:18833300 (Johnson et al. 2008, PLoS Genet
   (HEQRo_perm_3TM), InterPro IPR043429 ArtM/GltK/GlnP/TcyL/YhdX-like. PANTHER places it in
   PTHR30614:SF0, named after E. coli TcyL.
 - Its operon partners are PA1256 (ATP-binding protein) and PA1260 (periplasmic
-  substrate-binding protein) [PMID:18833300 "PA1256, PA1257 and PA1260 are all components of a predicted ABC amino acid transporter encoded in a putative operon along with two hypothetical genes."].
+  substrate-binding protein) [source: PMID:18833300 "PA1256, PA1257 and PA1260 are all components of a predicted ABC amino acid transporter encoded in a putative operon along with two hypothetical genes."].
 - Johnson et al. screened sequenced, PCR-confirmed Mini-Tn5 transporter mutants on Biolog
   Phenotype MicroArrays and measured induction by qRT-PCR. PA1257 is one of the mutants in the
   PAO1 background (Table 1, "PA1257PA01amino acid ABC transporter membrane protein").
-  [PMID:18833300 "Knockouts in these genes affected growth on hydroxy-L-proline as a carbon source, and expression of all three genes was induced by hydroxy-L-proline (Table 2 and 3)."]
-  [PMID:18833300 "There was no growth defect on L-proline, nor was expression affected by L-proline as an inducer, suggesting specificity for hydroxy-L-proline."]
-  [PMID:18833300 "three genes are part of a single operon (PA1256, PA1257 and PA1260) which was predicted to be involved in amino acid transport and instead found to be involved in Hydroxy-L-Proline transport"].
+  [source: PMID:18833300 "Knockouts in these genes affected growth on hydroxy-L-proline as a carbon source, and expression of all three genes was induced by hydroxy-L-proline (Table 2 and 3)."]
+  [source: PMID:18833300 "There was no growth defect on L-proline, nor was expression affected by L-proline as an inducer, suggesting specificity for hydroxy-L-proline."]
+  [source: PMID:18833300 "three genes are part of a single operon (PA1256, PA1257 and PA1260) which was predicted to be involved in amino acid transport and instead found to be involved in Hydroxy-L-Proline transport"].
 - No uptake assay with labelled hydroxyproline is reported. The transport claim rests on the
   growth defect of three subunit mutants, their substrate-specific induction, and the
   permease identity; together these are a good genetic case for a hydroxyproline ABC

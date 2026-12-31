@@ -33,7 +33,7 @@ ProtNLM2 output was not consulted for this re-review.
 
 ### Evolutionary grounding (new analysis)
 - `NCU08595-bioinformatics/rpf2_motif_rereview.py` → `RESULTS-rereview.md`. NCU08595 is 74% identical to C. thermophilum Rpf2 and 46% identical to S. cerevisiae Rpf2. The 5S rRNA loop E-binding KKR loop is at K94-K96 in N. crassa, C. thermophilum and yeast. The residue aligned to yeast R236 (5S rRNA binding, PMID:25855814) is R242 in NCU08595.
-- The direct EMSA in [PMID:26117542 "These data show that Rpf2 directly binds the 5S rRNA."] used the C. thermophilum (Sordariales) protein, which is in the same PANTHER subfamily and the same order as Neurospora. This is the best-grounded transfer available.
+- The direct EMSA in [source: PMID:26117542 "These data show that Rpf2 directly binds the 5S rRNA."] used the C. thermophilum (Sordariales) protein, which is in the same PANTHER subfamily and the same order as Neurospora. This is the best-grounded transfer available.
 - PAINT node PTN000296192 propagates rRNA binding, nucleolus and LSU-rRNA maturation. It does not propagate the yeast pre-60S complex CC terms. I read that omission as deliberate and do not add them.
 
 ### Changes from the previous review

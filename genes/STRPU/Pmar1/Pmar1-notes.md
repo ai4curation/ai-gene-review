@@ -8,12 +8,9 @@
   (PROSITE PS50071); PANTHER PTHR45793 / SF5 (id not asserted in the review, see
   CLAUDE.md rule on PANTHER labels).
 - *pmar1* is not a single-copy gene: "there is a cluster of several very similar
-  pmar1 genes" [PMID:18413610 "The first genes in the sequence are the pmar1 genes
-  (there is a cluster of several very similar pmar1 genes)."]. The euechinoid
+  pmar1 genes" [source: PMID:18413610 "The first genes in the sequence are the pmar1 genes (there is a cluster of several very similar pmar1 genes)."]. The euechinoid
   *hbox12/pmar1/micro1* family shows extensive copy-number variation and
-  species-specific divergence in *Paracentrotus* [PMID:28350855 "Diversification
-  of spatiotemporal expression and copy number variation of the echinoid
-  hbox12/pmar1/micro1 multigene family."]. The *Hemicentrotus* orthologue is
+  species-specific divergence in *Paracentrotus* "Diversification of spatiotemporal expression and copy number variation of the echinoid hbox12/pmar1/micro1 multigene family." (PMID:28350855). The *Hemicentrotus* orthologue is
   *micro1* [PMID:16078091, title]. Q8WRE9 therefore stands for one member of a
   near-identical cluster; the perturbation literature (mRNA injection, En-fusion,
   chimera rescue) addresses the family product, not a specific copy.
@@ -28,18 +25,11 @@
 - Timing: "Expression of pmar1 in the micromere lineage ( Fig. 2 B ) is specific
   and transient, detectable initially right at late fourth cleavage, and gone 12–15
   h later." [PMID:18413610]; peak transcript at 8 h post-fertilization
-  [PMID:18413610 "the peak of pmar1 transcript accumulation in the skeletogenic
-  micromeres is at 8 h"].
-- Inputs: nuclear beta-catenin/Tcf plus Otx [PMID:18413610 "The pmar1 genes are
-  activated by the β-catenin/Tcf transcription complex plus Otx"].
+  [source: PMID:18413610 "the peak of pmar1 transcript accumulation in the skeletogenic micromeres is at 8 h"].
+- Inputs: nuclear beta-catenin/Tcf plus Otx [source: PMID:18413610 "The pmar1 genes are activated by the β-catenin/Tcf transcription complex plus Otx"].
 - Output: the **double-negative gate**. Pmar1 represses *hesC*, the globally
   expressed second repressor; hesC in turn represses *delta*, *alx1*, *ets1*,
-  *tbr*, *tel* everywhere except the micromeres [PMID:17636127 "A gene encoding a
-  transcriptional repressor, pmar1 , is activated specifically in micromeres,
-  where it represses transcription of a second repressor that is otherwise active
-  globally."; PMID:18413610 "HesC is expressed zygotically early in cleavage, in
-  all cells of the embryo except the micromeres, where Pmar1 prevents its
-  expression."].
+  *tbr*, *tel* everywhere except the micromeres [source: PMID:17636127 "A gene encoding a transcriptional repressor, pmar1 , is activated specifically in micromeres, where it represses transcription of a second repressor that is otherwise active globally."] [source: PMID:18413610 "HesC is expressed zygotically early in cleavage, in all cells of the embryo except the micromeres, where Pmar1 prevents its expression."].
 
 ## Key evidence
 

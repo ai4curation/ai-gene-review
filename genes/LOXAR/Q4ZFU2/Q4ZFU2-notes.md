@@ -17,12 +17,12 @@ intramolecular transphosphatidylation, giving cyclic phosphate products.
 
 - This exact protein converts LPC exclusively to cyclic phosphatidic acid and choline,
   with no detectable hydrolysis product
-  [PMID:24009677 "recombinant L. arizonica αIB2bi enzyme catalyzes intramolecular cyclization of LPC to form CPA and choline exclusively. There is no detectable hydrolysis of substrate to form LPA."].
+  [source: PMID:24009677 "recombinant L. arizonica αIB2bi enzyme catalyzes intramolecular cyclization of LPC to form CPA and choline exclusively. There is no detectable hydrolysis of substrate to form LPA."].
 - Across sicariid toxins the mechanism is the same: substrates are converted to cyclic
   phosphates by activating a substrate hydroxyl nucleophile
-  [PMID:25752604 "These enzymes convert sphingolipid and lysolipid substrates to cyclic phosphates by activating a hydroxyl nucleophile present in both classes of lipid."].
+  [source: PMID:25752604 "These enzymes convert sphingolipid and lysolipid substrates to cyclic phosphates by activating a hydroxyl nucleophile present in both classes of lipid."].
 - The recombinant enzyme is a potent insecticidal toxin, matching whole venom
-  [PMID:22561243 "These data indicate that SMase D is a potent insecticidal toxin, the role for which it presumably evolved."].
+  [source: PMID:22561243 "These data indicate that SMase D is a potent insecticidal toxin, the role for which it presumably evolved."].
 
 The native hydrolase annotation (GO:0008081, and the hydrolytic GO:0050290 sphingomyelin
 phosphodiesterase D, EC 3.1.4.41) is therefore chemically wrong; UniProt classifies this

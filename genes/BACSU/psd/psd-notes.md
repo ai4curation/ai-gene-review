@@ -13,7 +13,7 @@ description deep research has no provider for BACSU.
   psd-2; plasmid-borne enzyme decarboxylates 14C-phosphatidylserine; 32-kDa
   primary product processed to 29 kDa; the psd1::neo null contains no PE and
   accumulates PS
-  [PMID:9422599 "The null psd mutant contained no phosphatidylethanolamine and accumulated phosphatidylserine."].
+  [source: PMID:9422599 "The null psd mutant contained no phosphatidylethanolamine and accumulated phosphatidylserine."].
 - PMID:15743965 (abstract): PE-rich septal domains absent from psd1::neo and
   pssA10::spc mutants; GFP fusions of the lipid synthases, including
   phosphatidylserine decarboxylase, localize mainly to septal membranes.

@@ -7,15 +7,15 @@ was included in batch 5 as a third instance of the architecture examined in `fem
 
 ## Bifunctional, and the two functions are separable
 
-`[PMID:15968062 "The FpvA protein of Pseudomonas aeruginosa strain PAO1 mediates uptake of a siderophore, ferripyoverdine."]`
-`[PMID:15968062 "It is also a component of a signal transduction pathway that controls production of an exotoxin, a protease, pyoverdine, and FpvA itself."]`
-`[PMID:15968062 "Signaling involves an N-terminal domain of FpvA, and it was shown that this domain is probably located in the periplasm"]`
+[source: PMID:15968062 "The FpvA protein of Pseudomonas aeruginosa strain PAO1 mediates uptake of a siderophore, ferripyoverdine."]
+[source: PMID:15968062 "It is also a component of a signal transduction pathway that controls production of an exotoxin, a protease, pyoverdine, and FpvA itself."]
+[source: PMID:15968062 "Signaling involves an N-terminal domain of FpvA, and it was shown that this domain is probably located in the periplasm"]
 
-Linker-insertion mutagenesis separated them: `[PMID:15968062 "the remaining mutations eliminated either the transport or signaling function of"]`
+Linker-insertion mutagenesis separated them: [source: PMID:15968062 "the remaining mutations eliminated either the transport or signaling function of"]
 FpvA. So the review gives this gene two core functions, transport and signalling, as `femA`
 got — but here the separation is experimentally demonstrated rather than inferred from domain
 content. The periplasmic signalling domain is the STN region on the record
-(`[file:PSEAE/fpvA/fpvA-uniprot.txt "DR   Pfam; PF07660; STN; 1."]`).
+([source: file:PSEAE/fpvA/fpvA-uniprot.txt "Pfam; PF07660; STN; 1."]).
 
 The `GO:0038023` rows are consequently the best-supported in this batch: an IDA
 (PMID:18641139), an IEA, and two IMPs, with PMID:15968062 titled for the signal-transducing
@@ -27,7 +27,7 @@ The one substantive correction. `GO:0002049 pyoverdine biosynthetic process` is 
 `involved_in` by IMP from PMID:12029043, whose title reads "FpvA receptor involvement in
 pyoverdine biosynthesis". The full text is cached, and it states the mechanism:
 
-`[PMID:12029043 "Deletion of fpvA from the chromosome of P. aeruginosa reduced pyoverdine production in this organism, as a result of a decline in expression of genes (e.g., pvdD) associated with the biosynthesis of the pyoverdine peptide moiety."]`
+[source: PMID:12029043 "Deletion of fpvA from the chromosome of P. aeruginosa reduced pyoverdine production in this organism, as a result of a decline in expression of genes (e.g., pvdD) associated with the biosynthesis of the pyoverdine peptide moiety."]
 
 So fpvA's effect on pyoverdine runs through **expression of the biosynthetic genes**, not
 through any step of the chemistry. The synthetases do the work — `pvdL`, `pvdD` and `pvdJ`,
@@ -35,7 +35,7 @@ all reviewed in this corpus. FpvA signals. PMID:15968062 says the same thing ind
 the signal transduction pathway "controls production of ... pyoverdine".
 
 The same paper also shows the two roles come apart in exactly the way that settles this:
-`[PMID:12029043 "The truncated receptor was, however, functional in pyoverdine-mediated iron uptake"]`
+[source: PMID:12029043 "The truncated receptor was, however, functional in pyoverdine-mediated iron uptake"]
 — the N-terminally truncated receptor still transports but no longer supports pyoverdine
 production. Transport is intact while the biosynthesis effect is lost, which is only
 intelligible if the biosynthesis effect is signalling.
@@ -58,8 +58,8 @@ made.
 `GO:0038023 signaling receptor activity` has an IMP from **PMID:1903349** (Poole, Neshat &
 Heinrichs 1991). That paper is about transport, not signalling:
 
-`[PMID:1903349 "Reduced expression of an iron-regulated outer membrane protein (IROMP) of approximate molecular mass 90,000"]`
-`[PMID:1903349 "a mutant lacking the 90 kDa protein transported barely detectable levels of ferri-pyoverdine"]`
+[source: PMID:1903349 "Reduced expression of an iron-regulated outer membrane protein (IROMP) of approximate molecular mass 90,000"]
+[source: PMID:1903349 "a mutant lacking the 90 kDa protein transported barely detectable levels of ferri-pyoverdine"]
 
 It identifies the 90 kDa IROMP and shows the mutant fails to transport ferripyoverdine. The
 abstract says nothing about signal transduction, and cell-surface signalling by TonB-dependent

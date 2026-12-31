@@ -10,8 +10,7 @@
   PMID:14749836 (Kokoszka 2004, ANT not essential for mPTP), PMID:37278158
   (human SLC25A4 ping-pong kinetics). PMID:18251717 (Parker 2008) read in full:
   rat skeletal-muscle proton leak partly ANT-catalysed (CAT/BKA sensitive)
-  [PMID:18251717 "proton conductance catalysed partly by UCP3 and partly by
-  the adenine nucleotide translocase"]. This paper underlies the RGD IMP to
+  [source: PMID:18251717 "proton conductance catalysed partly by UCP3 and partly by the adenine nucleotide translocase"]. This paper underlies the RGD IMP to
   GO:2000277 shown in the UniProt DR lines, which is not in the current GOA
   file, so it is not reviewed as a row.
 

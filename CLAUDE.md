@@ -126,10 +126,11 @@ GO-CAM review, or project page), add a matching record — scaffold it with
 `just new-history` (never hand-write the filename/session id), edit the
 emitted `details`, then check it with `just validate-history <path>`. An AI
 agent records its `--agent-tool`, `--model` and `--reasoning-effort` (the effort
-level it runs with: `low`, `medium`, `high`, `xhigh`, `max`, ...). Under Claude
-Code the effort defaults from `CLAUDE_EFFORT`, under Codex from
-`model_reasoning_effort` in `~/.codex/config.toml`; pass it explicitly when you
-were launched with a different effort, and `unknown` only when you cannot tell. Records
+level it runs with: `low`, `medium`, `high`, `xhigh`, `max`, ...). Under
+Codex, omit `--model` and `--reasoning-effort`: both are filled in from the running
+session's own log, and a value that disagrees with it is an error. Under Claude Code
+pass `--model`; the effort defaults from `CLAUDE_EFFORT`. Pass the effort explicitly
+only when it cannot be read, and `unknown` only when you cannot tell. Records
 are append-only: never rewrite an existing record's `target.slug`/`target.path`;
 use `target.superseded_by` for renames. See `docs/history.md` for the format
 and `just backfill-history` for retrospectively generating records from PRs.
@@ -964,8 +965,9 @@ title is then checked against the replacement.
 The same checks apply to every other YAML kind that carries quotes: modules,
 family reviews, GO-CAM reviews, rules, projects, and the evidence files kept beside a
 gene or family review. A quote always goes in `supporting_text` with its `reference_id`
-(`schema/evidence.yaml`), never under a key of its own such as `quote` or `excerpt`, which
-nothing checks. The one exception is a database row or a set of fields that you joined
+(`schema/evidence.yaml`), never under a key of its own such as `quote`, which
+nothing checks. (Review checklists in `rubrics/` use `excerpt`, which is checked wherever it appears, so changing
+a review or its notes can break a checklist that quotes it: see `docs/gene_review_checklists.md`.) The one exception is a database row or a set of fields that you joined
 yourself, which is not a run of text in any source: put it under a key that starts with
 `transcribed_` (`transcribed_record`). It is not evidence for a claim, and a sentence copied
 from a record is never one: cache the record and quote it. `just validate-quotes`

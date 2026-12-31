@@ -11,11 +11,8 @@ product is the seed paper PMID:28752954 (abstract cached; full text not availabl
 ### Literature
 
 - PMID:28752954 (Daddaoua et al. 2017). GntR is a LacI-family regulator in PAO1:
-  [PMID:28752954 "GntR repressed its own expression as well as that of the GntP gluconate
-  permease."]; [PMID:28752954 "GntR was found to bind to promoters PgntR and PgntP"]; operator
-  overlaps the RNA polymerase site; [PMID:28752954 "The release of promoter bound GntR is
-  induced by gluconate and 6-phosphogluconate"]; GntR does not affect toxA; [PMID:28752954
-  "GntR and PtxS are paralogous and may have evolved from a common ancestor."]
+  [source: PMID:28752954 "GntR repressed its own expression as well as that of the GntP gluconate permease."]; [source: PMID:28752954 "GntR was found to bind to promoters PgntR and PgntP"]; operator
+  overlaps the RNA polymerase site; [source: PMID:28752954 "The release of promoter bound GntR is induced by gluconate and 6-phosphogluconate"]; GntR does not affect toxA; [source: PMID:28752954 "GntR and PtxS are paralogous and may have evolved from a common ancestor."]
 - UniProt FUNCTION text (ECO:0000269, PubMed:28752954) restates the above.
 
 ### Annotation decisions

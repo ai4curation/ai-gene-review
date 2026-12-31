@@ -43,10 +43,7 @@ not as a required member of the canonical five-subunit L-AChR pore.
 
 Boulin et al. 2008 reconstituted the canonical C. elegans L-AChR in Xenopus
 oocytes from lev-1, lev-8, unc-29, unc-38, unc-63, ric-3, unc-50 and unc-74
-and did not include acr-8 among the eight required genes [PMID:19020092 Eight
-genes are required for functional reconstitution of the Caenorhabditis elegans
-levamisole-sensitive acetylcholine receptor, "cRNAs corresponding to the 5
-L-AChR subunit genes"]. That supports using RIC-3, UNC-50 and UNC-74 in
+and did not include acr-8 among the eight required genes [source: PMID:19020092 "cRNAs corresponding to the 5 L-AChR subunit genes"] (Eight genes are required for functional reconstitution of the Caenorhabditis elegans levamisole-sensitive acetylcholine receptor). That supports using RIC-3, UNC-50 and UNC-74 in
 candidate ACR-8 reconstitution experiments while keeping ACR-8 outside the
 canonical five-subunit LEV-8-containing L-AChR.
 

@@ -3,7 +3,7 @@
 ## Identity
 
 - UniProt P40290, gene `sctN` (synonym `yscN`), first gene of the virB locus on the pYV virulence plasmid
-  [PMID:8132449 "It is the first gene of the virB locus"].
+  [source: PMID:8132449 "It is the first gene of the virB locus"].
 - UniProt RecName is "Type 3 secretion system ATPase", EC 7.4.2.8 (protein-exporting ATPase) — **not** an
   ATP-synthase EC. This contrasts with several flagellar FliI entries, which UniProt still calls
   "Flagellum-specific ATP synthase" with EC 7.1.2.2. So for this gene the protein name/EC is already correct and
@@ -30,26 +30,22 @@
 ## Experimental evidence on this protein
 
 - **ATPase, cooperative, YscL-regulated.** Purified HisYscN is an ATPase; activity is inhibited by HisYscL
-  [PMID:16672607 "A biochemical analysis of YscN reveals it to be a highly cooperative ATPase whose activity is
-  inhibited by the addition of YscL."]. The paper frames the system as
+  [source: PMID:16672607 "A biochemical analysis of YscN reveals it to be a highly cooperative ATPase whose activity is inhibited by the addition of YscL."]. The paper frames the system as
   ["The bacterial energy source for secretion is ATP, which is consumed by an ATPase that couples ATP hydrolysis
   to the unfolding of secreted proteins and the dissociation of their chaperones just prior to secretion"].
   Inhibition is non-competitive/allosteric.
 - **Required for Yop secretion; Walker-A dependent.** A pYV mutant lacking box A is secretion-defective and
-  complementable [PMID:8132449 "This mutant, impaired in Yop secretion, can be complemented in trans by a cloned
-  yscN gene."]; the Walker-box point mutant is likewise non-functional
-  [PMID:20453832 "Secretion could be complemented in trans by a wild-type yscN allele, but not by an yscN allele
-  encoding YscN K175E altered in the Walker box"].
+  complementable [source: PMID:8132449 "This mutant, impaired in Yop secretion, can be complemented in trans by a cloned yscN gene."]; the Walker-box point mutant is likewise non-functional
+  [source: PMID:20453832 "Secretion could be complemented in trans by a wild-type yscN allele, but not by an yscN allele encoding YscN K175E altered in the Walker box"].
 - **Substrate/secretion-signal recognition.** YopR (encoded by yscH, UniProtKB:Q01249) hybrids capture YscN in
   vivo and purified HisYscN binds YopR-GST but not signal-deleted YopR
-  [PMID:17050689 "we observed His YscN binding to YopR-GST, its in vivo substrate"]. This is the IPI row's
+  [source: PMID:17050689 "we observed His YscN binding to YopR-GST, its in vivo substrate"]. This is the IPI row's
   experiment: it is substrate-signal recognition by the export ATPase, not generic protein binding.
 - **Cytosolic sorting platform.** EGFP-YscN localizes to injectisome foci; its assembly requires YscC, YscJ,
   YscK, YscL and YscQ, and YscN is in turn needed for C-ring formation — structurally, not catalytically, since
   YscN K175E still supports C-ring formation [PMID:20453832]. YscN is also part of stable *cytosolic* K/Q/L/N
   complexes [PMID:28653671], and is fully cytosolic when YscQ_C is absent [PMID:25591178].
-- **Hexamer.** [PMID:20453832 "At the cytosolic side of the injectisome, an ATPase of the AAA + family (YscN)
-  forms a hexameric ring that is activated by oligomerization"]. Blaylock et al. could not observe hexamers with
+- **Hexamer.** [source: PMID:20453832 "At the cytosolic side of the injectisome, an ATPase of the AAA + family (YscN) forms a hexameric ring that is activated by oligomerization"]. Blaylock et al. could not observe hexamers with
   refolded recombinant protein.
 - **Localization.** Cytoplasm (UniProt SUBCELLULAR LOCATION from PMID:16672607); peripheral, at the cytoplasmic
   face of the injectisome basal body.
@@ -57,26 +53,22 @@
 ## Energetics — why the proton terms are wrong for this protein
 
 - Yersinia type III secretion needs the PMF, but the dependency is a property of the machine, not of YscN:
-  [PMID:15213145 "Motility as well as type III-dependent secretion of Yop proteins was inhibited by CCCP."]
+  [source: PMID:15213145 "Motility as well as type III-dependent secretion of Yop proteins was inhibited by CCCP."]
 - In the homologous flagellar system the proton flux is carried by the membrane export gate, not by the soluble
-  ATPase [PMID:21934659 "the export gate complex by itself is a proton-protein antiporter";
-  PMID:29946050 "FlhA has an ion channel activity, and the FlhA-FliJ interaction enables effective utilization
-  of PMF for protein export"].
+  ATPase [source: PMID:21934659 "the export gate complex by itself is a proton-protein antiporter"] [source: PMID:29946050 "FlhA has an ion channel activity, and the FlhA-FliJ interaction enables effective utilization of PMF for protein export"].
 - The homologous FliI ATPase is insensitive to F-, V- and P-type ATPase inhibitors
-  [PMID:8943245 "The activity was not affected by inhibitors of the F-, V- or P-type ATPases"], i.e. it is not
+  [source: PMID:8943245 "The activity was not affected by inhibitors of the F-, V- or P-type ATPases"], i.e. it is not
   an F-type enzyme despite the fold.
 - The rotary-like architecture is real (SctO/YscO is the gamma-stalk analogue
-  [PMID:25591178 "a protein with homology to the central stalk of the FoF1-ATPase that stimulates ATPase
-  activity (SctO; YscO)"]; FliJ binds the centre of the FliI hexamer
-  [PMID:21278755 "FliJ promotes the formation of FliI hexamer rings by binding to the center of the ring"]),
+  [source: PMID:25591178 "a protein with homology to the central stalk of the FoF1-ATPase that stimulates ATPase activity (SctO; YscO)"]; FliJ binds the centre of the FliI hexamer
+  [source: PMID:21278755 "FliJ promotes the formation of FliI hexamer rings by binding to the center of the ring"]),
   but there is no Fo-like proton channel partner and no ATP synthesis. Structural rotary homology is not
   proton-transporting ATPase activity.
 
 ## Mechanism (ortholog support)
 
 Chaperone release and substrate unfolding are shown for the Salmonella SPI-1 ortholog InvC
-[PMID:16208377 "InvC induces chaperone release from and unfolding of the cognate secreted protein in an
-ATP-dependent manner"]; the same role is assumed for SctN/YscN [PMID:25591178, PMID:28653671]. Note the
+[source: PMID:16208377 "InvC induces chaperone release from and unfolding of the cognate secreted protein in an ATP-dependent manner"]; the same role is assumed for SctN/YscN [PMID:25591178, PMID:28653671]. Note the
 flagellar-system caveat that export can proceed without ATPase activity under some conditions — for Yersinia,
 however, YscN catalytic activity is required for secretion (K175E is secretion-null).
 

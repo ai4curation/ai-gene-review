@@ -16,8 +16,7 @@
 
 - BenB carries no redox centre; the Rieske cluster and the mononuclear iron are
   both in BenA. Its contribution is structural, shown by hybrid oxygenases
-  [PMID:12949084 "However, they also demonstrate that the β subunit contributes
-  significantly to the enzyme's function."], so the core function is recorded as
+  [source: PMID:12949084 "However, they also demonstrate that the β subunit contributes significantly to the enzyme's function."], so the core function is recorded as
   `contributes_to_molecular_function` rather than as an independent activity.
 - The GOA row states `enables` for GO:0018623 because the EC-mapping pipeline
   gives the holoenzyme's EC number to every subunit. That is recorded faithfully

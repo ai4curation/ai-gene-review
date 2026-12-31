@@ -13,9 +13,7 @@
   GT2 chitin synthases.
 - Banks et al. made individual H99 chitin synthase deletion mutants and report
   deleting more than 97 percent of `CHS4` in the relevant construct
-  [PMID:16278457, "This resulted in the deletion of greater than 95% of CHS1,
-  greater than 81% of CHS2, greater than 99% of CHS3, greater than 97% of
-  CHS4"]. The PMID cache is abstract-only because the fetcher hit a
+  [source: PMID:16278457 "This resulted in the deletion of greater than 95% of CHS1, greater than 81% of CHS2, greater than 99% of CHS3, greater than 97% of CHS4"]. The PMID cache is abstract-only because the fetcher hit a
   publisher-restricted PMC path; the ASM PDF was consulted for the
   CHS4-specific Fig. 8 result on page 1910 that `chs4` and `chs5` strains had
   about half as much chitin as wild type.
@@ -32,12 +30,10 @@
   compartment over-annotated pending CHS4-specific localization.
 - Rodrigues et al. reused the Banks individual `chs1-8` deletion strains to
   assay capsule, extracellular vesicle, and chitinase phenotypes
-  [PMID:32743128, "differed from wild type cells in at least four phenotypic
-  traits"]. These phenotypes support a cell-wall/capsule consequence of CHS4
+  [source: PMID:32743128 "differed from wild type cells in at least four phenotypic traits"]. These phenotypes support a cell-wall/capsule consequence of CHS4
   loss but are too downstream for a new vesicle or capsule GO term.
 - Pianalto et al. measured wall-biosynthetic transcription after caspofungin
-  and found significant CHS4 up-regulation [PMID:31266771, "CHS1, CHS2, CHS4,
-  CHS7, SKN1, and CDA1 all exhibited significant increases in expression"].
+  and found significant CHS4 up-regulation [source: PMID:31266771 "CHS1, CHS2, CHS4, CHS7, SKN1, and CDA1 all exhibited significant increases in expression"].
   This connects CHS4 to the echinocandin stress response but does not by itself
   show that CHS4 protein relocalizes or has a distinct stress-specific
   molecular function.

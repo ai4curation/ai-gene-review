@@ -19,8 +19,7 @@
   plasma membrane; FERM-mediated microtubule binding/anchoring at the cortex; adaptor
   recruiting Conu (RhoGAP) to cortex to restrain Rho1.
 - `GO:0045807 positive regulation of endocytosis` (IMP, PMID:25065756): REMOVE; the paper's
-  own data place endocytosis upstream of p-Moe [PMID:25065756 "Taken together, these data
-  suggest that p-Moe is critically regulated by endocytosis"].
+  own data place endocytosis upstream of p-Moe [source: PMID:25065756 "Taken together, these data suggest that p-Moe is critically regulated by endocytosis"].
 - `GO:0016057 regulation of membrane potential in photoreceptor cell` (IDA, PMID:16216927):
   over-annotation; no membrane-potential measurement in the paper.
 - `GO:1990023 mitotic spindle midzone` (IDA, PMID:18283112): visible text describes

@@ -12,7 +12,7 @@ No provider deep-research report was generated for this gene. These notes were w
 ### Core function evidence
 
 - phosphoribosylglycinamide formyltransferase 2 activity (GO:0043815):
-  [PMID:8117714 "catalyzes the production of beta-formyl GAR from formate, ATP, and beta-GAR"]
+  [source: PMID:8117714 "catalyzes the production of beta-formyl GAR from formate, ATP, and beta-GAR"]
 
 ### Decisions other than ACCEPT
 

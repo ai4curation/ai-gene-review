@@ -9,11 +9,9 @@ text (PMC89156) cached and read. parE (PA4967) is being reviewed in parallel.
 ### Literature
 
 - PMID:10049263 (Akasaka et al. 1999): parC and parE cloned from PAO1 (69 and 75% identity to
-  E. coli ParC/ParE); MBP-fusion ParC and ParE purified separately; [PMID:10049263 "Enzymatic
-  activity was dependent on ATP, Mg 2+ (data not shown), and the presence of both subunits"];
+  E. coli ParC/ParE); MBP-fusion ParC and ParE purified separately; [source: PMID:10049263 "Enzymatic activity was dependent on ATP, Mg 2+ (data not shown), and the presence of both subunits"];
   decatenation and relaxation, no supercoiling; topo IV is less quinolone-sensitive than gyrase.
-- Background in the same paper: [PMID:10049263 "GyrA is responsible for the DNA strand binding,
-  cleavage, and rejoining, and GyrB is responsible for ATPase activity."]
+- Background in the same paper: [source: PMID:10049263 "GyrA is responsible for the DNA strand binding, cleavage, and rejoining, and GyrB is responsible for ATPase activity."]
 
 ### Annotation decisions
 

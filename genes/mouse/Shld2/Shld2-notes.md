@@ -26,21 +26,21 @@ for Shld2/Fam35a/shieldin, cached with `just fetch-pmid`.
 
 ### Mouse-experimental findings
 
-- Shld2-/- mice (Ling 2020) [PMID:32558186 "All together, these data show a critical function of SHLD2 in CSR in mice, supporting previous findings in the CH12 B‐cell line (Noordermeer et al , 2018 )."].
+- Shld2-/- mice (Ling 2020) [source: PMID:32558186 "All together, these data show a critical function of SHLD2 in CSR in mice, supporting previous findings in the CH12 B‐cell line (Noordermeer et al , 2018 )."].
   Lymphocyte development and V(D)J recombination are normal
-  [PMID:32558186 "Hence, SHLD2 deficiency does not impact V(D)J recombination, consistent with what was observed in the Mb1 cre/+ Rev7 fl/fl mice (Ghezraoui et al , 2018 )."].
+  [source: PMID:32558186 "Hence, SHLD2 deficiency does not impact V(D)J recombination, consistent with what was observed in the Mb1 cre/+ Rev7 fl/fl mice (Ghezraoui et al , 2018 )."].
   Shld2 loss suppresses Brca1 Δ11 embryonic lethality.
 - CH12-F3 (Ghezraoui 2018): REV7 co-purifies SHLD1-SHLD2. Shld2-/- CSR is rescued by the mouse transgene
-  [PMID:30046110 "CSR was restored in Shld3-/- and Shld2-/- cells by integration of Shld3 and Shld2 transgenes, respectively"].
+  [source: PMID:30046110 "CSR was restored in Shld3-/- and Shld2-/- cells by integration of Shld3 and Shld2 transgenes, respectively"].
   RPA-ssDNA is enriched at switch regions in Shld2-/- cells.
 - MEFs (Mirman 2018): Shld2 limits resection at deprotected telomeres
-  [PMID:30022158 "Similarly, the 5′ end resection was increased by Rev7- or Shld2-deficiency"].
+  [source: PMID:30022158 "Similarly, the 5′ end resection was increased by Rev7- or Shld2-deficiency"].
 - Mouse TRF2ts cells (Dev 2018): Fam35a depletion reduces telomere fusions
-  [PMID:30022119 "we found that such chromosome fusions were diminished by FAM35A or C20orf196 depletion like that elicited by MAD2L2 depletion"].
+  [source: PMID:30022119 "we found that such chromosome fusions were diminished by FAM35A or C20orf196 depletion like that elicited by MAD2L2 depletion"].
 - Brca1-deficient MEFs (Mirman 2022): Shld2 is needed for fill-in at PARPi-induced DSBs
-  [PMID:35027730 "BrdU-γH2AX metaPLA foci did not form in cells lacking REV7 or SHLD2 or when Polα was inhibited"].
+  [source: PMID:35027730 "BrdU-γH2AX metaPLA foci did not form in cells lacking REV7 or SHLD2 or when Polα was inhibited"].
 - Caveat (King 2025): Shld2 loss does not rescue Brca1-null embryos
-  [PMID:39227718 "By contrast, no Brca1−/−Shld2−/− double-knockout pups were born to intercrosses between Brca1+/−Shld2−/− mice (Table 2)."].
+  [source: PMID:39227718 "By contrast, no Brca1−/−Shld2−/− double-knockout pups were born to intercrosses between Brca1+/−Shld2−/− mice (Table 2)."].
   In mouse, HR suppression by 53BP1 is only partly shieldin-dependent.
 
 ### Inferred, not shown in mouse

@@ -30,28 +30,21 @@ paralog CG3515 (Q9VQD1). No ProtNLM2 output was opened or used.
 
 ### Experimental findings in Drosophila (this gene)
 - Set1/COMPASS membership: FLAG-Wdr82 MudPIT from S2 nuclear extracts recovers dSet1,
-  dCXXC1, dDpy30, dRbbp5, Ash2 and Wds [PMID:21875999 "MudPIT analysis of dWdr82-FLAG
-  eluate showed the presence of all the homologous components of yeast COMPASS and human
-  COMPASS, namely, dSet1, dCXXC1, dDpy30, dRbbp5, Ash2, and Wds"]. Purified complexes
-  methylate H3K4 in vitro [PMID:21875999 "all three complexes, like their mammalian
-  counterparts, were capable of implementing methylation of H3K4"].
-- Wdr82 RNAi reduces H3K4me3 but not H3K4me2 [PMID:21875999 "we observed a significant
-  reduction only in the levels of H3K4 trimethylation, but not of dimethylation"].
+  dCXXC1, dDpy30, dRbbp5, Ash2 and Wds [source: PMID:21875999 "MudPIT analysis of dWdr82-FLAG eluate showed the presence of all the homologous components of yeast COMPASS and human COMPASS, namely, dSet1, dCXXC1, dDpy30, dRbbp5, Ash2, and Wds"]. Purified complexes
+  methylate H3K4 in vitro [source: PMID:21875999 "all three complexes, like their mammalian counterparts, were capable of implementing methylation of H3K4"].
+- Wdr82 RNAi reduces H3K4me3 but not H3K4me2 [source: PMID:21875999 "we observed a significant reduction only in the levels of H3K4 trimethylation, but not of dimethylation"].
 - Ardehali 2011 (abstract only in cache) identified Set1 as the major H3K4me3
   methyltransferase in a conserved complex; UniProt credits it with Wdr82 identification
   in the SET1 complex and nuclear localisation (ECO:0000269|PubMed:21694722).
 - Heart RNAi (Hand-Gal4) causes eclosion lethality and cardiac structural/functional
-  defects and reduced H3K4me2 in cardiomyocyte nuclei [PMID:39417277 "Wdr82-RNAi did not
-  change H3K4me1 levels, but significantly reduced H3K4me2"]. Note: tissue and readout
+  defects and reduced H3K4me2 in cardiomyocyte nuclei [source: PMID:39417277 "Wdr82-RNAi did not change H3K4me1 levels, but significantly reduced H3K4me2"]. Note: tissue and readout
   differ from Mohan 2011 (H3K4me3 only). The heart phenotype is a pleiotropic
   consequence of losing a general Set1C subunit, not a heart-specific activity.
 - Su(s)-Wdr82: Wdr82 co-purifies with Su(s) (reciprocal pulldowns) and, like Su(s),
   blocks Pol II elongation through Hsp70-alpha-beta repeat elements and down-regulates
-  their unstable RNAs [PMID:26577379 "These results demonstrate that Su(s) and Wdr82 block
-  elongation into the downstream region of Hsp70-αβ."]. Authors note it is unclear
+  their unstable RNAs [source: PMID:26577379 "These results demonstrate that Su(s) and Wdr82 block elongation into the downstream region of Hsp70-αβ."]. Authors note it is unclear
   whether the complex acts on termination, RNA degradation or both.
-- ChIP-MS: Wdr82 pulldowns recover MSL complex components [PMID:23295261 "we observed
-  recovery of all MSL components and JIL-1 with both Wdr82 and CG4747"]. Interaction
+- ChIP-MS: Wdr82 pulldowns recover MSL complex components [source: PMID:23295261 "we observed recovery of all MSL components and JIL-1 with both Wdr82 and CG4747"]. Interaction
   only; no functional consequence for Wdr82 shown; no annotation proposed.
 
 ### Orthology-based context (not transferred unless also shown in fly)

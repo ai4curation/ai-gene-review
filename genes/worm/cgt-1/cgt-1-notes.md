@@ -6,8 +6,7 @@
   Abstract only: PMID:19240113 (PMC full text not returned by PMC API), PMID:21325339, PMID:7651085.
 - Core: ceramide glucosyltransferase (GO:0008120), glucosylceramide biosynthesis (GO:0006679),
   membrane (TM helices; Golgi by homology only - not asserted).
-  [PMID:21325339 "Each gene product showed active enzymatic activity when expressed in GM95 cells
-  deficient in glycosphingolipids (GSLs)."]
+  [source: PMID:21325339 "Each gene product showed active enzymatic activity when expressed in GM95 cells deficient in glycosphingolipids (GSLs)."]
 - Decisions:
   - GO:0016757 glycosyltransferase, GO:0006665 sphingolipid metabolic -> MODIFY to the specific
     terms the gene already carries.

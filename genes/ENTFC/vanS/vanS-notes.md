@@ -35,21 +35,21 @@ resistance operon on. Three catalytic activities are attributed to it, and the
 first two are directly measured.
 
 Autophosphorylation on a histidine:
-[PMID:8494882 "The MBP-VanS fusion protein displayed an ATP-dependent autophosphorylation on a histidine residue with a rate of 0.17 min-1 and a phosphorylation stoichiometry of 10-15%."]
+[source: PMID:8494882 "The MBP-VanS fusion protein displayed an ATP-dependent autophosphorylation on a histidine residue with a rate of 0.17 min-1 and a phosphorylation stoichiometry of 10-15%."]
 
 Phosphotransfer to VanR, with a large kinetic preference for its cognate partner:
-[PMID:8494882 "32P-PhosphoMBP-VanS transferred the phosphoryl group to VanR."]
-[PMID:8664263 "The corresponding kxfer of 96 min-1 for phosphotransfer from P-VanS to VanR required quench kinetics."]
-[PMID:8664263 "A KM of 3 microM was estimated for VanR, leading to a 10(4)-fold preference in kxfer/KM for phosphotransfer to VanR compared to PhoB."]
-[PMID:8664263 "No phosphotransfer was detachable to three other E. coli response regulators, OmpR, ArcB, or CreB, providing some sense of the selectivity against two-component regulatory system cross-talk."]
+[source: PMID:8494882 "32P-PhosphoMBP-VanS transferred the phosphoryl group to VanR."]
+[source: PMID:8664263 "The corresponding kxfer of 96 min-1 for phosphotransfer from P-VanS to VanR required quench kinetics."]
+[source: PMID:8664263 "A KM of 3 microM was estimated for VanR, leading to a 10(4)-fold preference in kxfer/KM for phosphotransfer to VanR compared to PhoB."]
+[source: PMID:8664263 "No phosphotransfer was detachable to three other E. coli response regulators, OmpR, ArcB, or CreB, providing some sense of the selectivity against two-component regulatory system cross-talk."]
 
 Dephosphorylation of phospho-VanR, which is how the resting state is enforced:
-[PMID:30677074 "In the absence of vancomycin, VanS dephosphorylates VanR, thereby maintaining it in a transcriptionally inactive state."]
-[PMID:30677074 "Hence, three distinct catalytic activities are associated with VanSA: autophosphorylation, phosphotransfer, and dephosphorylation."]
+[source: PMID:30677074 "In the absence of vancomycin, VanS dephosphorylates VanR, thereby maintaining it in a transcriptionally inactive state."]
+[source: PMID:30677074 "Hence, three distinct catalytic activities are associated with VanSA: autophosphorylation, phosphotransfer, and dephosphorylation."]
 and the full-length protein has all three:
-[PMID:30677074 "Both detergent- and amphipol-solubilized VanSA display all the enzymatic activities expected for a sensor histidine kinase, with amphipol reconstitution providing a marked boost in overall activity relative to detergent solubilization."]
+[source: PMID:30677074 "Both detergent- and amphipol-solubilized VanSA display all the enzymatic activities expected for a sensor histidine kinase, with amphipol reconstitution providing a marked boost in overall activity relative to detergent solubilization."]
 with a constitutively-active-type mutant behaving as predicted:
-[PMID:30677074 "A putative constitutively activated VanSA mutant (T168K) was constructed and purified, and was found to exhibit the expected reduction in phosphatase activity"]
+[source: PMID:30677074 "A putative constitutively activated VanSA mutant (T168K) was constructed and purified, and was found to exhibit the expected reduction in phosphatase activity"]
 
 ## The activation signal is contested, and the review does not take a side
 
@@ -58,12 +58,12 @@ activator is asserted here.
 
 Against direct activation, with full-length protein in two solubilisation
 systems:
-[PMID:30677074 "In both detergent and amphipol solutions, VanSA's enzymatic activities were found to be insensitive to vancomycin, even at levels many times higher than the antibiotic's minimum inhibitory concentration."]
-[PMID:30677074 "This result argues against direct activation of VanSA via formation of a binary antibiotic-kinase complex, suggesting instead that either additional factors are required to form a functional signaling complex, or that activation does not require direct interaction with the antibiotic."]
+[source: PMID:30677074 "In both detergent and amphipol solutions, VanSA's enzymatic activities were found to be insensitive to vancomycin, even at levels many times higher than the antibiotic's minimum inhibitory concentration."]
+[source: PMID:30677074 "This result argues against direct activation of VanSA via formation of a binary antibiotic-kinase complex, suggesting instead that either additional factors are required to form a functional signaling complex, or that activation does not require direct interaction with the antibiotic."]
 
 For direct activation, by spectroscopy and activity assay:
-[PMID:28511809 "Results showed significant increases in the activity of VanSA in the presence of GPAs and decreases in activity in the presence of peptidoglycan components (Fig. 6)."]
-[PMID:28511809 "suggest GPAs vancomycin and teicoplanin themselves and not peptidoglycan components are the activating ligands for VanSA"]
+[source: PMID:28511809 "Results showed significant increases in the activity of VanSA in the presence of GPAs and decreases in activity in the presence of peptidoglycan components (Fig. 6)."]
+[source: PMID:28511809 "suggest GPAs vancomycin and teicoplanin themselves and not peptidoglycan components are the activating ligands for VanSA"]
 
 UniProt reports both, which is the right treatment: "Binds directly to, and
 autophosphorylation activity is enhanced by, the glycopeptides vancomycin and

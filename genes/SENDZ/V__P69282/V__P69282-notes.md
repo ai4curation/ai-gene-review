@@ -39,14 +39,10 @@ rise to the P protein (AC P04860), the +2G edited RNA gives rise to the W protei
 - **The literature must be read carefully**: P is the polymerase cofactor, C is a
   separate interferon antagonist (it is C, not V, that targets STAT1), and W is
   the +2G product. Claims about "the P gene products" are not automatically
-  claims about V. [PMID:10933690 "the V and P proteins have the same 317 residues
-  at the amino terminus (the P/V common region), while the V protein contains a
-  67-residue unique carboxyl terminus (the Vu region)"]
+  claims about V. [source: PMID:10933690 "the V and P proteins have the same 317 residues at the amino terminus (the P/V common region), while the V protein contains a 67-residue unique carboxyl terminus (the Vu region)"]
 
 V is dispensable for replication in cell culture but required for pathogenicity
-in mice [PMID:10933690 "The V protein of Sendai virus (SeV) is nonessential to
-virus replication in cell culture but indispensable to viral pathogenicity in
-mice."], which is why almost every functional experiment uses a recombinant
+in mice [source: PMID:10933690 "The V protein of Sendai virus (SeV) is nonessential to virus replication in cell culture but indispensable to viral pathogenicity in mice."], which is why almost every functional experiment uses a recombinant
 V-deficient virus, SeV V(-), as the perturbation.
 
 ## Zinc-binding C-terminal domain (Vu)
@@ -54,10 +50,8 @@ V-deficient virus, SeV V(-), as the perturbation.
 The Vu region carries the paramyxovirus V zinc-finger-like motif
 (CX3CX11CXCX2CX3CX2C; Pfam PF13008 `zf-Paramyx-P`, InterPro IPR024279). Zinc
 binding was shown **directly and experimentally for SeV V**: a GST-Vu fusion
-bound 65Zn, while GST-P/V-common did not [PMID:10933690 "GST-Vu bound 7.2-fold
-more zinc than did GST, exhibiting its potential zinc-binding capacity"], and
-the binding is cysteine-dependent [PMID:10933690 "the zinc-binding capacities of
-the mutant proteins were greatly impaired"]. The metal is **zinc specifically**,
+bound 65Zn, while GST-P/V-common did not [source: PMID:10933690 "GST-Vu bound 7.2-fold more zinc than did GST, exhibiting its potential zinc-binding capacity"], and
+the binding is cysteine-dependent [source: PMID:10933690 "the zinc-binding capacities of the mutant proteins were greatly impaired"]. The metal is **zinc specifically**,
 not an unspecified metal ion, so `GO:0046872 metal ion binding` understates what
 is known; `GO:0008270 zinc ion binding` is the supported term. UniProt models two
 Zn(2+) sites over eight ligand residues (318, 337, 341, 353, 355, 358, 362, 365).
@@ -65,7 +59,7 @@ Zn(2+) sites over eight ligand residues (318, 337, 341, 353, 355, 358, 362, 365)
 Cysteine mutants that lose zinc binding are attenuated in mice but replicate
 normally in culture, so the zinc site is a structural requirement for the
 immune-antagonist function rather than a catalytic site
-[PMID:10933690 "the mutant viruses were strongly attenuated in mice"].
+[source: PMID:10933690 "the mutant viruses were strongly attenuated in mice"].
 
 ## Innate-immune antagonism: which arm, and against what?
 
@@ -117,7 +111,7 @@ showed:
 
 So `GO:0039548` (suppression of host cytoplasmic PRR signalling via inhibition of
 IRF3 activity) is squarely supported by direct assay. Independent earlier support:
-[PMID:15231393 "C or V inhibited the double-stranded (ds) RNA- or Newcastle disease virus"]
+[source: PMID:15231393 "C or V inhibited the double-stranded (ds) RNA- or Newcastle disease virus"]
 (dsRNA- or NDV-induced IRF-3 and NF-kappaB activation and IFN-beta promoter
 activity; note this paper's virus mutants disrupt V/W together, and it studies C
 alongside V).
@@ -150,8 +144,7 @@ ubiquitination assay.
 UniProt records the MDA5/LGP2 interaction largely "By similarity" (from P69280),
 and KW-1089 drives the `GO:0039554` IEA row. SeV-specific data do exist but are
 mixed: V binds MDA5 through the Vu region and reduces MDA5-driven IRF3 activation
-in reporter assays [PMID:22532687 "Overexpression of MDA5 induced IRF3
-activation"; "The activation was reduced in the presence of the V protein"], yet
+in reporter assays [source: PMID:22532687 "Overexpression of MDA5 induced IRF3 activation"] [source: PMID:22532687 "The activation was reduced in the presence of the V protein"], yet
 the same paper's mouse genetics argue MDA5 is not the physiologically important
 target in vivo, RIG-I is ["However, the present work showed that RIG-I is more
 important for virus pathogenesis in relation to the SeV V protein."]. This is a
@@ -186,8 +179,7 @@ with `GO:0039540` (RIG-I) and `GO:0039548` (IRF3).
 ## Localization
 
 Immunofluorescence of V expressed alone shows diffuse cytoplasmic signal
-[PMID:22532687 "When only the V protein was expressed, it appeared to be dispersed
-in the cytosol."]; the truncations localize differently (P/V cytosolic, Vu both
+[source: PMID:22532687 "When only the V protein was expressed, it appeared to be dispersed in the cytosol."]; the truncations localize differently (P/V cytosolic, Vu both
 cytosolic and nuclear). UniProt records `SUBCELLULAR LOCATION: Host cytoplasm
 {ECO:0000269|PubMed:22532687}`. Cytoplasmic localization is functionally
 meaningful rather than incidental: the mechanism against IRF3 is retention of

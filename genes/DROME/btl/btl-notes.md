@@ -15,7 +15,7 @@
 
 - GO:0035202 tracheal pit formation (IMP, PMID:16818611): abstract-only, paper is about cv-c/EGFR in
   invagination; older work states pit formation is not affected in deletions removing btl
-  [PMID:1849109 "the initial formation of the tracheal pits is not affected"]. Marked UNDECIDED,
+  [source: PMID:1849109 "the initial formation of the tracheal pits is not affected"]. Marked UNDECIDED,
   not removed, since the curator saw the full text.
 - GO:0060438 trachea development (IMP, PMID:19285057): this is the vertebrate airway term
   ("portion of the airway that attaches to the bronchi"); the insect structure is GO:0007424 open
