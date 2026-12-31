@@ -25,9 +25,10 @@ def compare(target, reference, ligand, chain_id):
     coordinates = np.array([r["CA"].coord for r in fixed])
     model = np.array([r["CA"].coord for r in mobile])
     paths = run_cealign(coordinates.tolist(), model.tolist(), 8, 30)
+    longest = max(path.length for path in paths)
     fits = []
     for path in paths:
-        if path.length != paths[0].length:
+        if path.length != longest:
             continue
         i, j = path.path
         fit = SVDSuperimposer()
@@ -40,10 +41,13 @@ def compare(target, reference, ligand, chain_id):
     print(f"{reference.stem}: {len(pairs)} C-alpha pairs; RMSD {rms:.2f} A; "
           f"{identities} identical residues")
     heavy = [a for a in ligand_res if a.element not in {"H", "D"}]
-    for label, atoms in [
-        ("Whole ligand", heavy),
-        ("Adenosine 2'-phosphate", [a for a in heavy if a.name in {"P2B", "O1X", "O2X", "O3X"}])
-    ]:
+    if ligand == "NAD":
+        moiety = "Adenosine 2'/3'-hydroxyls"
+        names = {"O2B", "O3B"}
+    else:
+        moiety = "Adenosine 2'-phosphate"
+        names = {"P2B", "O1X", "O2X", "O3X"}
+    for label, atoms in [("Whole ligand", heavy), (moiety, [a for a in heavy if a.name in names])]:
         if not atoms:
             raise ValueError(f"No atoms found for {label}")
         contacts = [i for i, r in enumerate(fixed) if any(
