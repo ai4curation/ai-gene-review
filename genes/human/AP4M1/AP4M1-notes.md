@@ -431,3 +431,7 @@ nothing in this review rests on it. It is carried in `references` with a
 The [QuickGO entry for GO:0030120](https://www.ebi.ac.uk/QuickGO/term/GO:0030120) defines vesicle coat as “A membrane coat found on a coated vesicle.” The definition permits the AP-4 coat observed by immunogold microscopy [PMID:10436028]. The original GOA qualifiers remain intact. Both cargo adaptor replacements specify contributes_to in their rationale because the schema stores only the term in proposed_replacement_terms.
 
 Recorded the two InterPro mappings and the two Reactome assignments as source defects for review. GO:0071806 follows from GO:0008320, so the activity mapping is the correction point. The early endosome evidence in UniProt entry version 195 belongs to [PMID:20230749].
+
+## 2026-12-31 Correction to the tepsin interaction assessment
+
+The earlier exclusion of a mu4 contact was incorrect. [PMID:32073997, Figure 3A and its legend](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185972/#F3) reports a positive two-hybrid control with mu4 alongside beta4 and epsilon. The cached abstract covers Hook binding and omits this control. The two ear contacts mapped in PMID:26542808 therefore do not exhaust the tepsin contacts. The mu4 contact has no separately established recruitment function. IntAct pair identifiers in the review distinguish coat copurification from the two-hybrid evidence for USP47 and FNTA.
