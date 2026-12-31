@@ -23,7 +23,7 @@ D47N shifts the protein away from appositional membranes. The P88Q abstract desc
 
 ## Undocked hemichannels
 
-Wild-type human Cx50 carries a voltage-activated current in single oocytes. G46V increases the response in other recordings. These measurements leave the contribution of native undocked Cx50 to lens permeability unresolved.
+Single Xenopus oocytes expressing wild-type human Cx50 carried voltage-activated current in 1.8 mM extracellular calcium. In the earlier G46V comparison, wild-type current was small or undetectable with zero added extracellular calcium. Expression dose and voltage protocols also differed. The human hemichannel activity is directly measured, while the cause of the discrepancy and the conditions for opening in the native lens remain open.
 
 - [source: PMID:38783330 "The different mutants were obtained using the coding region of the wild-type human GJA8 gene subcloned into pSFFVneo or pBSSK-Xg as the template [62]."]
 - [source: PMID:38783330 "We determined macroscopic hemichannel currents as a function of voltage in Xenopus laevis oocytes microinjected with antisense Cx38 oligonucleotides and no connexin cRNA or the respective Cx50 cRNAs."]
