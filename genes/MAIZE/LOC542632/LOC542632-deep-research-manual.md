@@ -13,8 +13,7 @@ records) carried out for this review.
   "glutathione S-transferase GSTU6"; aliases GRMZM2G077206 / Zm00001d011154 (v4).
 - The older TrEMBL entry Q9FQB2 (same 237-aa product, same GeneID 542632, RefSeq
   NP_001105627.1) carries the mRNA AF244692 deposited by McGonigle et al. 2000
-  [PMID:11080288 "we have identified 25 soybean (Glycine max) and 42 maize (Zea mays)
-  clones and obtained accurate full-length GST sequences"]. The "GST 27" name comes from
+  [source: PMID:11080288 "we have identified 25 soybean (Glycine max) and 42 maize (Zea mays) clones and obtained accurate full-length GST sequences"]. The "GST 27" name comes from
   the numbering of that EST survey.
 - Sequence family: tau class GST. UniProt: "Belongs to the GST superfamily. Tau family"
   (ARBA-only; treated as unvetted), but independent signatures agree: InterPro
@@ -31,8 +30,7 @@ records) carried out for this review.
 ## Naming trap: two different maize "GST-27" genes
 
 - The classic safener-inducible maize "GST-27" is the 27-kDa phi-class subunit of
-  GST II (29/27 heterodimer) and GST IV (27/27 homodimer) [PMID:7858222 "GST IV a
-  homodimer of 27 kDa subunits"]. That protein is Swiss-Prot P46420 (GST4, GST class-phi
+  GST II (29/27 heterodimer) and GST IV (27/27 homodimer) [source: PMID:7858222 "GST IV a homodimer of 27 kDa subunits"]. That protein is Swiss-Prot P46420 (GST4, GST class-phi
   member 4, GST-27, GST-IV; GeneID 542311; cDNA X79515), a different gene from
   LOC542632.
 - Biochemical work on GST-27/GST IV (alachlor/metolachlor conjugation, transgenic
@@ -40,8 +38,7 @@ records) carried out for this review.
   inbreds [PMID:12226466], purification of GST II [PMID:7599527]) concerns P46420 and must
   not be transferred to LOC542632.
 - Pang et al. 2012 call their gene "ZmGST27" but designed primers from AF244692
-  [PMID:22792398 "were designed from the ORF region of ZmGST27 (accession number
-  AF244692)"], i.e. from the LOC542632 (tau) transcript. Their discussion nevertheless
+  [source: PMID:22792398 "were designed from the ORF region of ZmGST27 (accession number AF244692)"], i.e. from the LOC542632 (tau) transcript. Their discussion nevertheless
   says dichlormid "has been reported to increase the levels of ZmGST27 and ZmMRP1
   transcripts [28], [29]", which probably refers to the phi GST-27 literature
   (reference list not in cache; not verified). The expression data in the Pang papers

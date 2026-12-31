@@ -7,7 +7,7 @@ membrane proton ATPase in *Leishmania donovani*. Meade et al. 1989 cloned and
 sequenced ATPase 1b/H1B, the second gene in a tandem pair of H1 cation ATPases,
 and reported that H1A and H1B are extremely similar 974 aa proteins encoded by
 distinct, developmentally regulated transcripts
-[PMID:2469011, "The second gene (ATPase 1b)"]. The H1B transcript is enriched
+[source: PMID:2469011 "The second gene (ATPase 1b)"]. The H1B transcript is enriched
 in amastigotes, in contrast to the smaller H1A transcript that is present in
 both developmental forms.
 
@@ -15,8 +15,7 @@ The strongest direct activity paper is Grigore and Meade 2006, which expressed
 LDH1A and LDH1B in a *Saccharomyces cerevisiae* strain deficient in endogenous
 H+-ATPase activity. Its abstract reports that functional complementation, yeast
 growth at low pH, and medium acidification showed that both L. donovani
-isoforms encode proton pumps [PMID:16442543, "LDH1A and LDH1B encode proton
-pumps"]. The same abstract reports that the divergent COOH termini tune the two
+isoforms encode proton pumps [source: PMID:16442543 "LDH1A and LDH1B encode proton pumps"]. The same abstract reports that the divergent COOH termini tune the two
 isoforms: LDH1B has weaker activity in the yeast system than LDH1A, and
 replacing or truncating the LDH1B tail increased low-pH growth and medium
 acidification.

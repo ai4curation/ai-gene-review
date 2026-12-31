@@ -17,11 +17,11 @@ from cached publications in `publications/` and PubMed searches
 
 - Cloned by map-based cloning from the ER-body-less nai1-1 mutant; encodes a bHLH
   protein; transient expression of the cDNA restores ER bodies in nai1-1
-  [PMID:15155889 "These results indicate that expression of At2g22770 cDNA complemented the nai1 phenotype."].
+  [source: PMID:15155889 "These results indicate that expression of At2g22770 cDNA complemented the nai1 phenotype."].
 - Recombinant NAI1 binds canonical and non-canonical G-box motifs in the NAI2
   promoter and an E-box-containing fragment of the BGLU23/PYK10 promoter; GFP-NAI1
   activates the NAI2 promoter in N. benthamiana in a G-box-dependent manner;
-  GFP-NAI1 is nuclear [PMID:33315514 "found that NAI1 binds to the promoter region of NAI2 and activates the NAI2 promoter"]
+  GFP-NAI1 is nuclear [source: PMID:33315514 "found that NAI1 binds to the promoter region of NAI2 and activates the NAI2 promoter"]
   (abstract only in cache).
 - Homodimerization is inferred by UniProt (ECO:0000305) from the bHLH fold, not shown.
 
@@ -29,7 +29,7 @@ from cached publications in `publications/` and PubMed searches
 
 - PYK10/BGLU23 and PBP1/JAL30 (At3g16420) are reduced at mRNA and protein level in nai1
   [PMID:15155889].
-- NAI2 expression depends on NAI1 [PMID:18780803 "NAI1, a transcription factor responsible for ER body formation, regulates NAI2 gene expression."].
+- NAI2 expression depends on NAI1 [source: PMID:18780803 "NAI1, a transcription factor responsible for ER body formation, regulates NAI2 gene expression."].
 - MEB1 and MEB2 expression reduced in nai1 [PMID:23166355].
 - JALs and GLLs reduced in nai1-1 [PMID:18467340].
 - NAI1 is required for the active H3K4me3 mark, not for removal of H3K27me3, at PYK10
@@ -40,9 +40,9 @@ from cached publications in `publications/` and PubMed searches
 ## Biological roles
 
 - Required for constitutive ER bodies in seedlings/roots [PMID:12581307; PMID:15155889]
-  and for leaf ER bodies (L-ER bodies) [PMID:30696747 "L-ER bodies were seldom observed in nai1 mutant leaves"].
+  and for leaf ER bodies (L-ER bodies) [source: PMID:30696747 "L-ER bodies were seldom observed in nai1 mutant leaves"].
 - In ermo3/mvp1/gold36 mutants, ER aggregation requires NAI1 but not NAI2 or PYK10
-  [PMID:23155454 "Depletion of NAI1 in ermo3-1 suppressed the formation of ER-aggregates"].
+  [source: PMID:23155454 "Depletion of NAI1 in ermo3-1 suppressed the formation of ER-aggregates"].
 - Plant-microbe: nai1 mutants phenocopy pyk10 in the interaction with Piriformospora indica;
   the effect is attributed to PYK10, not NAI1 per se [PMID:18248598].
 - NAI1 expression is induced by MEcPP retrograde signalling [PMID:28965830] and by

@@ -15,10 +15,8 @@ publications (publications/PMID_*.md), PubMed searches and NCBI/UniProt records
   - the ZmTSAlike expression primer "CGCATATGGCCAACGGCGGCG" in PMID:18430213 encodes the
     N-terminus MANGG, which is the N-terminus of A0A1D6L7U4
     (file:MAIZE/LOC541855/LOC541855-bioinformatics/RESULTS.md);
-  - IGL is a 339-aa protein [PMID:11106389 "The reading frame of Igl encodes a 339-aa
-    peptide"], while A0A1D6L7U4 has 274 aa;
-  - Igl and TSAlike are adjacent genes [PMID:11106389 "Sequence analyses of the genomic Igl
-    clone revealed that Igl and TSAlike are separated by 1.6 kb"], which may explain why
+  - IGL is a 339-aa protein [source: PMID:11106389 "The reading frame of Igl encodes a 339-aa peptide"], while A0A1D6L7U4 has 274 aa;
+  - Igl and TSAlike are adjacent genes [source: PMID:11106389 "Sequence analyses of the genomic Igl clone revealed that Igl and TSAlike are separated by 1.6 kb"], which may explain why
     the NCBI gene record mixes the two names.
 
 ## Family and sequence features
@@ -29,8 +27,7 @@ publications (publications/PMID_*.md), PubMed searches and NCBI/UniProt records
   ACT_SITE feature at position 68 falls on an alanine, an apparent off-by-one placement
   (file:MAIZE/LOC541855/LOC541855-bioinformatics/RESULTS.md).
 - No N-terminal plastid transit peptide: ZmTSAlike is 45 aa shorter at the N-terminus than
-  ZmTSA [PMID:18430213 "ZmTSAlike, 45 amino acids shorter at the N-terminus, was expected
-  to be retained in the cytoplasm"].
+  ZmTSA [source: PMID:18430213 "ZmTSAlike, 45 amino acids shorter at the N-terminus, was expected to be retained in the cytoplasm"].
 
 ## Experimental findings (PMID:18430213, Kriechbaumer et al. 2008, full text)
 
@@ -58,8 +55,7 @@ publications (publications/PMID_*.md), PubMed searches and NCBI/UniProt records
 
 - ZmTSA (chromosome 7; plastid; the alpha subunit of the native TS complex), BX1
   (benzoxazinoid indole), IGL (herbivore-induced volatile indole) and ZmTSAlike
-  [PMID:18430213 "Four TSA homologs are present: BX1, IGL, ZmTSAlike [17], and ZmTSA (this
-  work)."].
+  [source: PMID:18430213 "Four TSA homologs are present: BX1, IGL, ZmTSAlike [17], and ZmTSA (this work)."].
 
 ## Searches without further hits
 
