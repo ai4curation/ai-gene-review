@@ -30,6 +30,7 @@ _OLD_FORM = re.compile(
     r"\[(?!source:)"
     + _IN_BRACKET
     + r"(?<![\w/])((?:PMID|DOI|PMC|Reactome|file|url):[^\s,;\"“\]]+"
+    + r"|[\w./()'-]+\.(?:md|txt|tsv|yaml)\b"
     + r"|UniProt(?:KB)?\b(?![^\]\[\"“]*(?:PMID|DOI|PMC|Reactome|file|url):))"
     + _IN_BRACKET
     + r'\s["“]',
@@ -76,7 +77,11 @@ def iter_markdown_quotes(text: str) -> Iterator[Tuple[int, str, str]]:
     """
     body = _without_code(text)
     for m in MARKER.finditer(body):
-        yield body.count("\n", 0, m.start()) + 1, m.group(1), text[m.start(2) : m.end(2)]
+        yield (
+            body.count("\n", 0, m.start()) + 1,
+            m.group(1),
+            text[m.start(2) : m.end(2)],
+        )
 
 
 def malformed_markers(text: str) -> List[str]:
@@ -92,6 +97,8 @@ def malformed_markers(text: str) -> List[str]:
     ['line 2: write [source: PMID:1 "..."], not [PMID:1 "..."]']
     >>> malformed_markers('[UniProt FUNCTION; PMID:1,\\n  "words"]')
     ['line 1: write [source: PMID:1 "..."], not [PMID:1 "..."]']
+    >>> malformed_markers('[RESULTS.md "words"]')
+    ['line 1: write [source: file:PATH "..."] with the full path of RESULTS.md']
     >>> malformed_markers('[UniProt FUNCTION: "words"]')
     ['line 1: cite the cached record: [source: file:<ORG>/<GENE>/<GENE>-uniprot.txt "exact words"]']
     """
@@ -116,6 +123,8 @@ def malformed_markers(text: str) -> List[str]:
     for m in _OLD_FORM.finditer(body):
         source = m.group(1)
         problem = f'write [source: {source} "..."], not [{source} "..."]'
+        if ":" not in source:
+            problem = f'write [source: file:PATH "..."] with the full path of {source}'
         if source.lower().startswith("uniprot"):
             problem = (
                 "cite the cached record: "

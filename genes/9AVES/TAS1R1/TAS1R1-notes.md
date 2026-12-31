@@ -61,9 +61,7 @@ from *Calypte anna* (Anna's hummingbird), not from *Oreotrochilus
 melanogaster*. There is no UniProt entry and (per the falcon deep-research
 search) no publication testing *O. melanogaster*, `A0A7L3NBT4`,
 `OREMEL_R04111`, or `NXU76429.1` specifically
-[genes/9AVES/TAS1R1/TAS1R1-deep-research-falcon.md: "no retrieved study
-mentions A0A7L3NBT4, OREMEL_R04111, NXU76429.1, or experimentally tests *O.
-melanogaster* Tas1r1"]. The sweet-taste-repurposing claim for this exact
+[source: file:9AVES/TAS1R1/TAS1R1-deep-research-falcon.md "no retrieved study mentions A0A7L3NBT4, OREMEL_R04111, NXU76429.1, or experimentally tests *O. melanogaster* Tas1r1"]. The sweet-taste-repurposing claim for this exact
 gene/species is therefore a strong, well-supported lineage-level inference
 (hummingbirds broadly; ancestral-state reconstruction across multiple major
 hummingbird clades in later comparative work — Cockburn 2022, not

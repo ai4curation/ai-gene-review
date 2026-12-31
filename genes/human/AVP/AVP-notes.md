@@ -6,7 +6,7 @@
 
 AVP encodes the preprohormone that yields mature Arg-vasopressin, neurophysin 2 and copeptin. UniProt summarizes mature AVP as an antidiuretic hormone that binds V1A, V1B and V2 vasopressin receptors [source: file:human/AVP/AVP-uniprot.txt "Acts by binding to vasopressin receptors"], and the human disease paper establishes that the AVP-neurophysin precursor is the source of the human vasopressin neuropeptide: affected NDI patients had very low or undetectable circulating vasopressin [source: PMID:1740104 "Affected individuals have very low or undetectable levels of circulating vasopressin"].
 
-The AVPR2 GO-CAM is aligned with the reviewed ligand boundary. It uses the Arg-vasopressin chain as an extracellular `GO:0005179` hormone activity that directly activates AVPR2 and is part of renal water absorption, without assigning the ligand to the GPCR signaling process. The module uses the more specific `GO:0005184` neuropeptide hormone activity [modules/vasopressin_receptor_signaling.yaml, "AVP is given its molecular function only: neuropeptide hormone activity"].
+The AVPR2 GO-CAM is aligned with the reviewed ligand boundary. It uses the Arg-vasopressin chain as an extracellular `GO:0005179` hormone activity that directly activates AVPR2 and is part of renal water absorption, without assigning the ligand to the GPCR signaling process. The module uses the more specific `GO:0005184` neuropeptide hormone activity [source: file:modules/vasopressin_receptor_signaling.yaml "AVP is given its molecular function only: neuropeptide hormone activity"].
 
 ## Over-annotations
 
