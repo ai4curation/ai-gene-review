@@ -1,0 +1,5 @@
+# PTHR43740 member evidence
+
+Run `uv run python interpro/panther/PTHR43740/members.py` from the repository root with the pinned PANTHER 19.0 release installed. It regenerates the leaf inventory and the selected current UniProt records. Regenerate the PAINT and node summaries with `just fetch-panther-paint PTHR43740 --extra-uniprot Q15031` and `just phylo-family PTHR43740`.
+
+All 129 leaves in the family alignment belong to SF2. The node annotated to the bacterial cytosol also contains Arabidopsis EMB2369, Q9XEA0 (At4g04350), at PTN000236474. The gene is experimentally associated with chloroplasts, and the radiolabeled precursor enters isolated mitochondria. The 374-residue Amborella W1NZB5 model covers 283 aligned residues. The related W1NTD7 model is 967 residues long. The short model requires independent confirmation of a complete catalytic unit. The 634-residue Aquifex protein O66680 is the alpha chain of a biochemically characterized heterodimer. [Arabidopsis import study](https://pubmed.ncbi.nlm.nih.gov/33916944/) · [Aquifex enzyme study](https://pubmed.ncbi.nlm.nih.gov/17144674/)

@@ -18,11 +18,7 @@ RHEA:10808 is the **peroxidase** reaction:
 (Rhea, fetched 2026-12-17), EC 1.11.1.23, which is a transferred entry from the
 old EC 1.14.19.7 (ExPASy, fetched 2026-12-17: "Formerly EC 1.14.19.7"). The
 reclassification follows the demonstration that H2O2, not O2, is the cosubstrate:
-[PMID:24114783 "We show here that the preferred cosubstrate is actually H2O2 and
-that HppE therefore almost certainly uses an iron(IV)-oxo complex as the H•
-abstractor."] and [PMID:24114783 "The ability of catalase to suppress the HppE
-activity previously attributed to its direct utilization of O2 implies that
-reduction of O2 and utilization of the resultant H2O2 were actually operant."]
+[source: PMID:24114783 "We show here that the preferred cosubstrate is actually H2O2 and that HppE therefore almost certainly uses an iron(IV)-oxo complex as the H• abstractor."] and [source: PMID:24114783 "The ability of catalase to suppress the HppE activity previously attributed to its direct utilization of O2 implies that reduction of O2 and utilization of the resultant H2O2 were actually operant."]
 ExPASy EC 1.11.1.23 states the same: "Contains non heme iron that forms a
 iron(IV)-oxo (ferryl) complex with hydrogen peroxide, which functions as a proton
 abstractor from the substrate."
@@ -37,36 +33,20 @@ internal inconsistency is recorded as a source defect on the UniProt reference.
 
 ### Biology
 
-- Reaction and pathway position: [PMID:24114783 "The epoxide of Fos is installed
-  in the last step of its biosynthesis by the non-heme-iron(II) enzyme,
-  (S)-2-hydroxypropyl-1-phosphonate (S-HPP) epoxidase (HppE), which mediates an
-  unusual 1,3-dehydrogenation of the secondary alcohol in the substrate to form
-  the new carbon-oxygen bond of the three-membered ring (3)."]
-- Structure and metal: [PMID:16015285 "hydroxypropylphosphonic acid epoxidase,
-  which represents a new subfamily of non-haem mononuclear iron enzymes"], six
+- Reaction and pathway position: [source: PMID:24114783 "The epoxide of Fos is installed in the last step of its biosynthesis by the non-heme-iron(II) enzyme, (S)-2-hydroxypropyl-1-phosphonate (S-HPP) epoxidase (HppE), which mediates an unusual 1,3-dehydrogenation of the secondary alcohol in the substrate to form the new carbon-oxygen bond of the three-membered ring (3)."]
+- Structure and metal: [source: PMID:16015285 "hydroxypropylphosphonic acid epoxidase, which represents a new subfamily of non-haem mononuclear iron enzymes"], six
   structures including substrate-Fe(II) complexes. UniProt: binds 1 Fe(2+) per
   subunit (ECO:0000269 PMID:16015285); homotetramer (ECO:0000269 three papers).
-- Two-domain architecture with an N-terminal HTH: [PMID:16186494 "The C-terminal
-  or catalytic domain has the cupin fold that binds a divalent cation, whereas
-  the N-terminal domain carries a helix-turn-helix motif with putative
-  DNA-binding helices positioned 34 A apart."] and [PMID:16186494 "The structure
-  of HPPE serves as a model for numerous proteins, of ill-defined function,
-  predicted to be transcription factors but carrying a cupin domain at the C
-  terminus."] The HTH is explicitly described as putative; there is no evidence
+- Two-domain architecture with an N-terminal HTH: [source: PMID:16186494 "The C-terminal or catalytic domain has the cupin fold that binds a divalent cation, whereas the N-terminal domain carries a helix-turn-helix motif with putative DNA-binding helices positioned 34 A apart."] and [source: PMID:16186494 "The structure of HPPE serves as a model for numerous proteins, of ill-defined function, predicted to be transcription factors but carrying a cupin domain at the C terminus."] The HTH is explicitly described as putative; there is no evidence
   of DNA binding or transcriptional regulation by HppE.
-- Regiospecificity: [PMID:21682308 "Additionally, the enzyme converts the
-  R-enantiomer of the substrate (R-HPP) to 2-oxo-propylphosphonic acid."] An in
+- Regiospecificity: [source: PMID:21682308 "Additionally, the enzyme converts the R-enantiomer of the substrate (R-HPP) to 2-oxo-propylphosphonic acid."] An in
   vitro activity on the non-physiological enantiomer; not annotated.
 - Pathway identity: UniProt CC MISCELLANEOUS, "HppE is involved in fosfomycin
   biosynthesis after divergence of the 2 pathways" (ECO:0000305 PMID:19516340).
   PMID:19516340 is about the phosphinothricin pathway enzyme PhpD/HEP
-  dioxygenase, not about HppE: [PMID:19516340 "during phosphinothricin tripeptide
-  biosynthesis 2-hydroxyethylphosphonate (HEP) is converted to
-  hydroxymethylphosphonate (HMP)"].
+  dioxygenase, not about HppE: [source: PMID:19516340 "during phosphinothricin tripeptide biosynthesis 2-hydroxyethylphosphonate (HEP) is converted to hydroxymethylphosphonate (HMP)"].
 - Genes: the four fosfomycin biosynthetic genes of S. wedmorensis were cloned as
-  a cluster [PMID:7500951 "The biosynthetic pathway for production of the
-  antibiotic fosfomycin by Streptomyces wedmorensis consists of four steps
-  including the formation of a C-P bond and an epoxide."]
+  a cluster [source: PMID:7500951 "The biosynthetic pathway for production of the antibiotic fosfomycin by Streptomyces wedmorensis consists of four steps including the formation of a C-P bond and an epoxide."]
 
 ### Deep research
 

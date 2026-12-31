@@ -21,14 +21,8 @@ lipoyl(-binding) domain (lipoylated at K97), a peripheral subunit-binding domain
 core (I') domain that packs into the E2 60-mer core.
 
 ### Key evidence
-- [PMID:9242632 "Protein X, recently renamed dihydrolipoamide dehydrogenase-binding
-  protein (E3BP), is required for anchoring dihydrolipoamide dehydrogenase (E3) to
-  the dihydrolipoamide transacetylase (E2) core of the pyruvate dehydrogenase
-  complexes of eukaryotes."]
-- **NOT a functional acetyltransferase**: [PMID:9242632 "the putative catalytic
-  site histidine residue present in the inner core domains of all dihydrolipoamide
-  acyltransferases is replaced by a serine residue in human E3BP; thus, catalysis
-  of coenzyme A acetylation by this protein is unlikely."] => GO:0004742
+- [source: PMID:9242632 "Protein X, recently renamed dihydrolipoamide dehydrogenase-binding protein (E3BP), is required for anchoring dihydrolipoamide dehydrogenase (E3) to the dihydrolipoamide transacetylase (E2) core of the pyruvate dehydrogenase complexes of eukaryotes."]
+- **NOT a functional acetyltransferase**: [source: PMID:9242632 "the putative catalytic site histidine residue present in the inner core domains of all dihydrolipoamide acyltransferases is replaced by a serine residue in human E3BP; thus, catalysis of coenzyme A acetylation by this protein is unlikely."] => GO:0004742
   (dihydrolipoyllysine-residue acetyltransferase activity) and GO:0016746
   (acyltransferase activity) are homology/family over-annotations. The catalytic
   His is absent -> MARK_AS_OVER_ANNOTATED (not REMOVE for the IDA; keep as
@@ -36,23 +30,14 @@ core (I') domain that packs into the E2 60-mer core.
   policy for IEA I mark over-annotated / modify to the structural role; I use
   MARK_AS_OVER_ANNOTATED for the catalytic MF terms because they are family-fold
   correct but not the true function.
-- Structural core: [PMID:16263718 "The dihydrolipoamide dehydrogenase-binding
-  protein (E3BP) and the dihydrolipoamide acetyltransferase (E2) component enzyme
-  form the structural core of the human pyruvate dehydrogenase complex by providing
-  the binding sites for two other component proteins, dihydrolipoamide dehydrogenase
-  (E3) and pyruvate dehydrogenase (E1)"]
-- Tethers E3: [PMID:19240034 "a noncatalytic component, E3-binding protein (E3BP),
-  which specifically tethers E3 dimers to the PDC."] — this is the strongest single
+- Structural core: [source: PMID:16263718 "The dihydrolipoamide dehydrogenase-binding protein (E3BP) and the dihydrolipoamide acetyltransferase (E2) component enzyme form the structural core of the human pyruvate dehydrogenase complex by providing the binding sites for two other component proteins, dihydrolipoamide dehydrogenase (E3) and pyruvate dehydrogenase (E1)"]
+- Tethers E3: [source: PMID:19240034 "a noncatalytic component, E3-binding protein (E3BP), which specifically tethers E3 dimers to the PDC."] — this is the strongest single
   statement: E3BP is explicitly "noncatalytic".
-- E3-binding domain / DLD interaction, mutagenesis hot spot: [PMID:16442803
-  "utilizes the specific dihydrolipoamide dehydrogenase (E3) binding protein (E3BP)
-  to tether the essential E3 component to the 60-meric core of the complex"].
+- E3-binding domain / DLD interaction, mutagenesis hot spot: [source: PMID:16442803 "utilizes the specific dihydrolipoamide dehydrogenase (E3) binding protein (E3BP) to tether the essential E3 component to the 60-meric core of the complex"].
 - Core stoichiometry ~48 E2 + 12 E3BP (or 40/20 reconstituted model): PMID:14638692,
   PMID:19240034, PMID:20361979 (uncached), UniProt SUBUNIT.
-- PDHX is a "structural subunit": [PMID:25525879 "a structural subunit (PDH-binding
-  component X, PDHX)"].
-- PDHX is lipoylated at K97 and is a SIRT4 lipoamidase substrate: [PMID:25525879
-  "42% for PDHX"] (SIRT4 removes lipoyl from PDHX peptide); UniProt MOD_RES 97
+- PDHX is a "structural subunit": [source: PMID:25525879 "a structural subunit (PDH-binding component X, PDHX)"].
+- PDHX is lipoylated at K97 and is a SIRT4 lipoamidase substrate: [source: PMID:25525879 "42% for PDHX"] (SIRT4 removes lipoyl from PDHX peptide); UniProt MOD_RES 97
   N6-lipoyllysine; PTM "Delipoylated at Lys-97 by SIRT4".
 
 ### Interactions (IPI GO:0005515 protein binding)

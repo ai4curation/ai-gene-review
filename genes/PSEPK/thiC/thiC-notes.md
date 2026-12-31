@@ -15,17 +15,13 @@ publication specifically on KT2440 ThiC was found. The UniProt entry is PE 3 (in
 homology), and every functional statement in it is rule-based (HAMAP MF_00089, ECO:0000255).
 
 ### Evidence summary
-- Function (HAMAP): [file:PSEPK/thiC/thiC-uniprot.txt "Catalyzes the synthesis of the
-  hydroxymethylpyrimidine phosphate (HMP-P) moiety of thiamine from aminoimidazole ribotide
-  (AIR) in a radical S-adenosyl-L-methionine (SAM)-dependent reaction."]
+- Function (HAMAP): [source: file:PSEPK/thiC/thiC-uniprot.txt "Catalyzes the synthesis of the hydroxymethylpyrimidine phosphate (HMP-P) moiety of thiamine from aminoimidazole ribotide (AIR) in a radical S-adenosyl-L-methionine (SAM)-dependent reaction."]
 - Reaction: RHEA:24840 / EC 4.1.99.17. AIR + SAM -> HMP-P + CO + 5'-dA + formate + Met + 3 H+.
-- Cofactor: [file:PSEPK/thiC/thiC-uniprot.txt "Binds 1 [4Fe-4S] cluster per subunit. The
-  cluster is coordinated with 3 cysteines and an exchangeable S-adenosyl-L-methionine."] I
+- Cofactor: [source: file:PSEPK/thiC/thiC-uniprot.txt "Binds 1 [4Fe-4S] cluster per subunit. The cluster is coordinated with 3 cysteines and an exchangeable S-adenosyl-L-methionine."] I
   checked the sequence: Cys574, Cys577 and Cys582 (the CX2CX4C motif) are the cluster ligands.
 - Zn2+ site: His430 and His494 (sequence checked). The family representative structure 4S28
   (Arabidopsis ThiC) was solved with Fe at this site
-  [file:interpro/panther/PTHR30557/PTHR30557-metadata.yaml "Crystal structure of Arabidopsis
-  thaliana ThiC with bound aminoimidazole"], so the physiological metal is uncertain.
+  [source: file:interpro/panther/PTHR30557/PTHR30557-metadata.yaml "Crystal structure of Arabidopsis thaliana ThiC with bound aminoimidazole"], so the physiological metal is uncertain.
 - Substrate-binding residues (HAMAP): N232, M261, Y290, H326, 346-348, 387-390, 426, Y453.
 - Subunit: homodimer (HAMAP). There is no signal peptide or TM segment, only an N-terminal
   disordered region (1-22, MobiDB-lite). The protein is soluble and cytoplasmic.
@@ -38,8 +34,7 @@ homology), and every functional statement in it is rule-based (HAMAP MF_00089, E
 ### Pathway context (module)
 The pyrimidine branch is AIR -> (ThiC) HMP-P -> (ThiD) HMP-PP. ThiE then couples HMP-PP with
 the thiazole to give TMP, and ThiL phosphorylates TMP to ThDP.
-[file:modules/thiamine_diphosphate_biosynthesis-deep-research-openscientist.md "ThiC catalyzes
-one of the most complex known rearrangements in cofactor biology"]
+[source: file:modules/thiamine_diphosphate_biosynthesis-deep-research-openscientist.md "ThiC catalyzes one of the most complex known rearrangements in cofactor biology"]
 
 ### Decisions
 | Term | Action | Note |

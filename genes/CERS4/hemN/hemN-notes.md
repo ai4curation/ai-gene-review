@@ -10,13 +10,13 @@ RHOCB/hemA failed: missing template, no keys). Built from UniProt and cached abs
 ## Biology
 
 - Mutant N1 (hemN) cannot grow photosynthetically, lacks BChl and excretes coproporphyrin III.
-  [PMID:1333567 "instead of synthesizing bacteriochlorophyll, N1 excretes coproporphyrin III into the growth medium"]
+  [source: PMID:1333567 "instead of synthesizing bacteriochlorophyll, N1 excretes coproporphyrin III into the growth medium"]
 - Proposed as the anaerobic coproporphyrinogen III oxidase dedicated to BChl synthesis.
-  [PMID:1333567 "which is proposed as the anaerobic coproporphyrinogen III oxidase dedicated to bacteriochlorophyll biosynthesis."]
+  [source: PMID:1333567 "which is proposed as the anaerobic coproporphyrinogen III oxidase dedicated to bacteriochlorophyll biosynthesis."]
 - Separate O2-dependent HemF required for aerobic growth.
-  [PMID:16385070 "We found that a HemF- mutant strain is unable to grow under aerobic conditions."]
+  [source: PMID:16385070 "We found that a HemF- mutant strain is unable to grow under aerobic conditions."]
 - Radical SAM chemistry, [4Fe-4S] and two SAM, from the E. coli ortholog structure.
-  [PMID:14633981 "HemN, strikingly, binds a second SAM immediately adjacent to the first."]
+  [source: PMID:14633981 "HemN, strikingly, binds a second SAM immediately adjacent to the first."]
 - UniProt reaction/cofactor/binding sites are by similarity (ECO:0000250) to E. coli P32131.
   No purified R. sphaeroides HemN assay found in cached literature.
 

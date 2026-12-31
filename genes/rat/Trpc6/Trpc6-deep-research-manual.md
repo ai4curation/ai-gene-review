@@ -11,22 +11,22 @@ reviewer from the cached publications in `publications/` and PubMed metadata.
   IPR005462 (TRPC6 channel); PANTHER PTHR10117:SF7 "SHORT TRANSIENT RECEPTOR POTENTIAL
   CHANNEL 6".
 - The 930-residue length matches the rat TRP6A isoform cloned by Zhang and Saffen
-  [PMID:11278449 "The longest isoform, rTRP6A, contains 930 amino acid residues"].
+  [source: PMID:11278449 "The longest isoform, rTRP6A, contains 930 amino acid residues"].
 
 ## Channel function
 
 - Rat TRP6A/B expressed in COS cells increase Ca2+ influx and produce Ba2+ influx after
   M5 muscarinic receptor activation, but not after thapsigargin store depletion
-  [PMID:11278449 "passive depletion of intracellular Ca(2+) stores with thapsigargin did not induce Ba(2+) influx in cells expressing rTRP6 isoforms"].
+  [source: PMID:11278449 "passive depletion of intracellular Ca(2+) stores with thapsigargin did not induce Ba(2+) influx in cells expressing rTRP6 isoforms"].
   The DAG analogue OAG activates rTRP6A (N-terminus 3-56 required)
-  [PMID:11278449 "the N terminus (3-56 amino acids) is crucial for the activation of rTRP6A by diacylglycerol"].
+  [source: PMID:11278449 "the N terminus (3-56 amino acids) is crucial for the activation of rTRP6A by diacylglycerol"].
 - In A7r5 aortic smooth muscle cells, vasopressin activates a nonselective, OAG-activated,
   store-independent cation current with TRPC6-like properties
-  [PMID:11788346 "TRPC6 is a molecular component of receptor-stimulated Ca(2+)-permeable cation channels in A7r5 smooth muscle cells"].
+  [source: PMID:11788346 "TRPC6 is a molecular component of receptor-stimulated Ca(2+)-permeable cation channels in A7r5 smooth muscle cells"].
 - Graham et al. (rat TRPC6A cDNA in HEK293T; endogenous TRPC6 in A7r5): H2O2 increases
   TRPC6 Ca2+ entry, open probability and whole-cell current; TRPC6 siRNA nearly abolishes
   the H2O2 current in A7r5 cells; oxidation also sensitizes the channel to DAG and promotes
-  surface trafficking [PMID:20501650 "H(2)O(2) significantly increased TRPC6 channel open probability and whole-cell currents"].
+  surface trafficking [source: PMID:20501650 "H(2)O(2) significantly increased TRPC6 channel open probability and whole-cell currents"].
 
 ## Localization
 
@@ -41,7 +41,7 @@ reviewer from the cached publications in `publications/` and PubMed metadata.
 - Immunoprecipitation-mass spectrometry from rat brain identified cytoskeletal (actin,
   spectrin, drebrin, myosin), endocytic (clathrin, dynamin, AP-2) proteins and the
   Na+/K+-ATPase; TRPC6-NKA co-IP confirmed in kidney, HEK and Sf9 cells
-  [PMID:16025302 "TRPC6 coimmunoprecipitated with the NKA pump when the proteins were coexpressed in Spodoptera frugiperda insect cells"].
+  [source: PMID:16025302 "TRPC6 coimmunoprecipitated with the NKA pump when the proteins were coexpressed in Spodoptera frugiperda insect cells"].
   Abstract only; co-IP does not establish direct binding to actin, actinin or clathrin.
 
 ## Physiology / phenotypes (context, not core)
@@ -52,4 +52,4 @@ reviewer from the cached publications in `publications/` and PubMed metadata.
   siRNA had no significant effect on differentiation, while one results sentence reports that
   knockdown of either TRPC5 or TRPC6 suppressed differentiation [PMID:20479868].
 - Hippocampal neurons: NT-4-induced Ca2+ influx through TRPC6 promoted dendritic growth,
-  opposite to TRPC5/NT-3 [PMID:22764246 "the Ca(2+) influx through TRPC6 induced by NT-4 promoted the dendritic growth"].
+  opposite to TRPC5/NT-3 [source: PMID:22764246 "the Ca(2+) influx through TRPC6 induced by NT-4 promoted the dendritic growth"].

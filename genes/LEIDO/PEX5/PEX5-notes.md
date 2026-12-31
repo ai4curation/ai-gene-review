@@ -48,3 +48,11 @@ peroxisome` among the `is_a`/`part_of` ancestors of `GO:0046860 glycosome
 membrane`. The GOA `peroxisome` and `peroxisomal membrane` rows are therefore
 true in GO parentage; the `peroxisomal membrane` row is still modified to the
 taxon-specific glycosome membrane term for clarity.
+
+## Membrane docking evidence, 2026-12-27
+
+Cyr et al. used the lipid composition of *L. donovani* promastigote glycosomes to model the membrane. [PMID:29259081](https://pubmed.ncbi.nlm.nih.gov/29259081/) reports “To examine the LdPEX14-membrane interaction, we purified L. donovani promastigote glycosomes and determined the phospholipid and fatty acid composition.”
+
+In these large unilamellar vesicles, free and cargo-loaded LdPEX5 both required surface LdPEX14 for docking. [PMID:29259081](https://pubmed.ncbi.nlm.nih.gov/29259081/) reports “Moreover, we demonstrated that the binding of LdPEX5 receptor or LdPEX5-PTS1 receptor-cargo complex was contingent on the presence of LdPEX14 at the surface of LUVs.” The assay measured membrane binding. Cargo passage across the membrane and the depth of receptor entry remain unresolved by this experiment.
+
+The merged glycosomal matrix protein import module assigns A0A3S7X906 to `pex5_pts1_receptor` and its partner to `pex14_docking_unit`.

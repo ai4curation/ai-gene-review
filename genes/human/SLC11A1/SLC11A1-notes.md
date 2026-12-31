@@ -36,20 +36,20 @@ activities directly executed by the transporter.
 The RHEA-to-GO gap-fill set lists RHEA:29439 (Fe(2+)(in) + H(+)(out) = Fe(2+)(out) + H(+)(in))
 as NoTermFound, best broader term GO:0051139, suggested name 'ferrous iron:proton antiporter
 activity'. UniProt records it for SLC11A1
-[file:human/SLC11A1/SLC11A1-uniprot.txt "Reaction=Fe(2+)(in) + H(+)(out) = Fe(2+)(out) + H(+)(in);"]
+[source: file:human/SLC11A1/SLC11A1-uniprot.txt "Reaction=Fe(2+)(in) + H(+)(out) = Fe(2+)(out) + H(+)(in);"]
 with ECO:0000269 from PubMed:11237855 and PubMed:39824808.
 
 The direction of proton coupling is contested, and this revision changes the earlier
 reading in this file and the review, which treated NRAMP1 as an established antiporter:
 
-- Antiport: [PMID:11237855 "Nramp1 is a highly pH-dependent antiporter that fluxes metal ions in either direction against a proton gradient"].
+- Antiport: [source: PMID:11237855 "Nramp1 is a highly pH-dependent antiporter that fluxes metal ions in either direction against a proton gradient"].
   For Fe2+ the antiport evidence is electrophysiological only (Fe2+-evoked currents in
   pre-acidified oocytes); the radiotracer flux data are for Zn2+.
 - The yeast complementation study reads antiport by inference from the oocyte data, and says
-  [PMID:17932044 "The mode of action of the two transporters remains controversial."].
+  [source: PMID:17932044 "The mode of action of the two transporters remains controversial."].
 - Symport: the 2025 reconstitution of purified human NRAMP1 found
-  [PMID:39824808 "both proteins catalyze selective metal ion transport coupled to the symport of H+"],
-  and notes [PMID:39824808 "The protein was described in different studies to either operate as an H+-coupled metal ion symporter"]
+  [source: PMID:39824808 "both proteins catalyze selective metal ion transport coupled to the symport of H+"],
+  and notes [source: PMID:39824808 "The protein was described in different studies to either operate as an H+-coupled metal ion symporter"]
   or antiporter. UniProt nevertheless cites PMID:39824808 as evidence for the antiport
   reactions RHEA:29439 and RHEA:73063; the paper does not support antiport. This looks like an
   evidence-attribution error in the UniProt entry. It is recorded as a structured source defect

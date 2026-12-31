@@ -2,9 +2,9 @@
 
 No deep-research provider was available; notes compiled from the UniProt entry and the cached full text of PMID:25338022.
 
-- Pletzer et al. 2014 (PA14): operon PA14_58440-58490 = dppBCDF; [PMID:25338022 "two encoding the hydrophilic nucleotide- and ATP-binding proteins PA14_58470 (dppD) and PA14_58490 (dppF)"].
-- PAO1 mapping: [PMID:25338022 "The protein sequences from PAO1 are homologous to the following proteins from PA14: DppBCDF (PA4503–PA4506)"]. PA4506 = DppF.
-- Evidence: [PMID:25338022 "In order to investigate the substrate profile of the ABC transporter DppBCDF, a deletion mutant of the dppBCDF operon was constructed"]; [PMID:25338022 "Numerous dipeptides could not be used as N-source by the mutant lacking the DppBCDF transporter system"]. No biochemical assay of DppF.
+- Pletzer et al. 2014 (PA14): operon PA14_58440-58490 = dppBCDF; [source: PMID:25338022 "two encoding the hydrophilic nucleotide- and ATP-binding proteins PA14_58470 (dppD) and PA14_58490 (dppF)"].
+- PAO1 mapping: [source: PMID:25338022 "The protein sequences from PAO1 are homologous to the following proteins from PA14: DppBCDF (PA4503–PA4506)"]. PA4506 = DppF.
+- Evidence: [source: PMID:25338022 "In order to investigate the substrate profile of the ABC transporter DppBCDF, a deletion mutant of the dppBCDF operon was constructed"]; [source: PMID:25338022 "Numerous dipeptides could not be used as N-source by the mutant lacking the DppBCDF transporter system"]. No biochemical assay of DppF.
 
 ## PseudoCAP IBA-seed assessment
 

@@ -22,7 +22,7 @@ genes/worm/glh-1/glh-1-ai-review.yaml and genes/worm/glh-4/glh-4-ai-review.yaml.
 
 ### Molecular function / structure
 - GLH-2 is a putative germline RNA helicase with SIX CCHC zinc fingers.
-  [PMID:8943022 "The predicted GLH-1 protein has four CCHC fingers; GLH-2 has six"]
+  [source: PMID:8943022 "The predicted GLH-1 protein has four CCHC fingers; GLH-2 has six"]
 - Both GLH-1 and GLH-2 are "putative germ-line RNA helicases (GLHs) that contain CCHC zinc
   fingers of the type found in the RNA-binding nucleocapsid proteins of retroviruses."
   [PMID:8943022]

@@ -7,16 +7,16 @@ PMID:24642938 (abstract only, newly cached; PMID verified by PubMed search), PMI
 
 ### Biology
 - Secreted during invasion of rice cells; accumulates at fungal wall / rice plasma membrane interface
-  [PMID:22267486 "We demonstrate that Slp1 accumulates at the interface between the fungal cell wall and the rice plasma membrane"].
+  [source: PMID:22267486 "We demonstrate that Slp1 accumulates at the interface between the fungal cell wall and the rice plasma membrane"].
 - Apoplastic effector in the EIHM compartment, not BIC; secretion requires COPII cargo receptor MoErv29
-  [PMID:34761375 "the apoplastic effector MoSlp1 was found within the EIHM compartment in Guy11 but not the ΔMoerv29 mutant"].
+  [source: PMID:34761375 "the apoplastic effector MoSlp1 was found within the EIHM compartment in Guy11 but not the ΔMoerv29 mutant"].
   (Note: the task brief says "biotrophic interface"; strictly it is the apoplastic EIHM interface, not the BIC.)
 - Binds chitin; competes with CEBiP; suppresses ROS + defense gene expression
-  [PMID:22267486 "Slp1 competes with CEBiP for binding of chitin oligosaccharides"].
+  [source: PMID:22267486 "Slp1 competes with CEBiP for binding of chitin oligosaccharides"].
 - Required for full virulence; dispensable when CEBiP silenced
-  [PMID:22267486 "gene silencing of CEBiP in rice allows M. oryzae to cause rice blast disease in the absence of Slp1"].
+  [source: PMID:22267486 "gene silencing of CEBiP in rice allows M. oryzae to cause rice blast disease in the absence of Slp1"].
 - Alg3 N-glycosylation at 3 sites needed for stability and chitin binding
-  [PMID:24642938 "required to maintain protein stability and the chitin binding activity of Slp1"].
+  [source: PMID:24642938 "required to maintain protein stability and the chitin binding activity of Slp1"].
 - Deep research: SPR Kd 2.4 nM for (GlcNAc)8; no chitinase protection (unlike Avr4); homodimer (UniProt).
 
 ### Annotation decisions

@@ -12,7 +12,7 @@
 - Core: NPC basket scaffold (structural constituent of nuclear pore); SAC spatial regulator (Mad1 docking
   at NPC, Mad2/Mps1 kinetochore recruitment, spindle matrix); attenuator of MSL-dependent X transcription.
 - Indirect mitotic phenotypes marked over-annotated: spindle elongation and metaphase plate congression
-  defects are rescued by delaying anaphase with MG132 [PMID:19273613 "We found no difference in half-spindle elongation velocity between Mtor RNAi (0.7 ± 0.1 µm/min) and control cells (0.7 ± 0.2 µm/min) treated with MG132"].
+  defects are rescued by delaying anaphase with MG132 [source: PMID:19273613 "We found no difference in half-spindle elongation velocity between Mtor RNAi (0.7 ± 0.1 µm/min) and control cells (0.7 ± 0.2 µm/min) treated with MG132"].
 - Reduced mitotic index after RNAi (PMID:15356261) was annotated as positive regulation of mitotic
   nuclear division / cell division; later work explains it as faster, checkpoint-weakened mitosis.
 - NOT regulation of chromosome segregation (FlyBase, PMID:19273613) conflicts logically with SAC
@@ -29,3 +29,10 @@
 ## 2026-10-28 review fixes
 
 Added UniProt source_defects (A1Z8P9, CC:SUBCELLULAR LOCATION, DELETE_VALUE kinetochore citing PubMed:19273613) on the NOT kinetochore row. Removed the restating manual-file quote on the NEW adaptor row and replaced it with the manual orthology statement (TPR/Mlp1/Mlp2), which no PMID quote covers.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- Correction to the notes above: the three NOT rows (GO:0000776, GO:0032888, GO:0051983) are assigned by UniProt in
+  QuickGO, not by FlyBase. UniProt's own GO annotation therefore contradicts its subcellular location line for kinetochore.
+- `GO:0042405 nuclear inclusion body` rows: the papers describe a network in the extrachromosomal space of the
+  nucleus. They do not describe intranuclear granules.

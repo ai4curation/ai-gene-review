@@ -11,9 +11,9 @@
 
 ### Key evidence
 - Endogenous CRISPR-tagged RHEB-1 colocalizes with CTNS-1 (lysosomal membrane) and
-  DAF-15/Raptor [PMID:32041790 "mK2::RHEB-1 also colocalized with CTNS-1::GFP"].
-- GTP-locked rheb-1(Q71L Q72D) activates TORC1 in vivo [PMID:23705068 "a third TORC1-activating transgene, rheb-1Q71LQ72D"].
-- Null = L3 arrest like TORC1 [PMID:32041790 "deletion of RHEB-1 similarly conferred L3 arrest"].
+  DAF-15/Raptor [source: PMID:32041790 "mK2::RHEB-1 also colocalized with CTNS-1::GFP"].
+- GTP-locked rheb-1(Q71L Q72D) activates TORC1 in vivo [source: PMID:23705068 "a third TORC1-activating transgene, rheb-1Q71LQ72D"].
+- Null = L3 arrest like TORC1 [source: PMID:32041790 "deletion of RHEB-1 similarly conferred L3 arrest"].
 
 ### Decisions
 - GTPase activity / GTP binding: ACCEPT (family + nucleotide-state allele).

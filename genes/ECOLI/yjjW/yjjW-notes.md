@@ -15,7 +15,7 @@ papers, PubMed and the shared genome-context analysis
 - Unlike PflC/YbiY, UniProt already uses the generic reaction RHEA:61976 (glycyl-[protein])
   and EC 1.97.1.-, not the PFL-specific EC 1.97.1.4. It has two 4Fe-4S ferredoxin-type
   domains and is modelled as binding up to three [4Fe-4S] clusters
-  [file:ECOLI/yjjW/yjjW-uniprot.txt "May bind up to 3 [4Fe-4S] clusters"].
+  [source: file:ECOLI/yjjW/yjjW-uniprot.txt "May bind up to 3 [4Fe-4S] clusters"].
 - TIGR04041 text: members "are paired with and appear to activate a glycyl radical enzyme
   of unknown function, designated YjjI ... Members of this family may be misannotated as
   pyruvate formate lyase activating enzyme" [file:ECOLI/pflC/pflC-bioinformatics/RESULTS.md].

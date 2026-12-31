@@ -8,8 +8,7 @@
   PMID:27334696, PMID:23133401 and the Y1H papers PMID:25533953, PMID:31806676 (partial
   PMID:25352272). Others abstract-only.
 - Key mechanistic point: AS1 alone does not bind DNA in EMSA; the AS1-AS2 heterodimer does
-  [PMID:18203921 "When translated separately, neither AS1 nor AS2 was able to bind fragment X
-  in vitro"]. Core MF therefore recorded as contributes_to DNA-binding transcription factor
+  [source: PMID:18203921 "When translated separately, neither AS1 nor AS2 was able to bind fragment X in vitro"]. Core MF therefore recorded as contributes_to DNA-binding transcription factor
   activity / cis-regulatory region binding.
 - AS1 represses KNOX and abaxial genes but also activates FT with CO [PMID:21950734], so
   GO:0006355 is refined to both negative and positive regulation of transcription.

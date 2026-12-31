@@ -7,7 +7,7 @@ reviewing agent from the UniProt record (`Mad-uniprot.txt`) and cached publicati
 ## Identity and family
 
 - Mad is the founding member of the SMAD family: the Drosophila BMP-pathway receptor-regulated
-  Smad (R-Smad), ortholog of vertebrate SMAD1/5/9 [PMID:11703946 "binds the Smad1/5 ortholog MAD"].
+  Smad (R-Smad), ortholog of vertebrate SMAD1/5/9 [source: PMID:11703946 "binds the Smad1/5 ortholog MAD"].
 - Cloned as a dominant enhancer of weak dpp alleles; "MAD is a member of a novel, highly conserved
   protein family" [PMID:7768443].
 - Domain architecture: N-terminal MH1 (DNA binding via a beta-hairpin), proline-rich linker,
@@ -17,27 +17,20 @@ reviewing agent from the UniProt record (`Mad-uniprot.txt`) and cached publicati
 ## Signal transduction mechanism
 
 - Mad acts in responding cells, cell-autonomously, downstream of Dpp receptors
-  [PMID:8681796 "Mad is an essential component of the signal transduction pathway downstream of the
-  Dpp receptors in responding cells"; PMID:8681791 "MAD is required specifically in cells responding to
-  DPP"].
+  [source: PMID:8681796 "Mad is an essential component of the signal transduction pathway downstream of the Dpp receptors in responding cells"] [source: PMID:8681791 "MAD is required specifically in cells responding to DPP"].
 - Phosphorylation by Tkv induces homo-oligomerisation and hetero-complex formation with Medea
-  (Smad4) [PMID:9693372 "Mad forms a heteromeric complex with Drosophila Smad4 (Medea) upon
-  phosphorylation by Thick veins (Tkv)"; "Mad exists as a monomer in the absence of Tkv stimulation"].
-- Mad drives nuclear translocation of Medea [PMID:9502733 "Mad is required to actively translocate
-  Medea into the nucleus"; PMID:9502724 "MEDEA ... requires physical association with MAD for nuclear
-  translocation"].
+  (Smad4) [source: PMID:9693372 "Mad forms a heteromeric complex with Drosophila Smad4 (Medea) upon phosphorylation by Thick veins (Tkv)"] [source: PMID:9693372 "Mad exists as a monomer in the absence of Tkv stimulation"].
+- Mad drives nuclear translocation of Medea [source: PMID:9502733 "Mad is required to actively translocate Medea into the nucleus"] [source: PMID:9502724 "MEDEA ... requires physical association with MAD for nuclear translocation"].
 - Besides Tkv/Sax, the activin receptor Baboon can phosphorylate Mad directly, held in check by
   dSmad2 competition [PMID:22563507, full text; PMID:18820452].
-- Cytoplasmic in unstimulated cells [PMID:8681791 "Immunohistochemical studies localize MAD to the
-  cytoplasm in all tissues examined"]; with endogenous tagging only a minor fraction becomes nuclear
+- Cytoplasmic in unstimulated cells [source: PMID:8681791 "Immunohistochemical studies localize MAD to the cytoplasm in all tissues examined"]; with endogenous tagging only a minor fraction becomes nuclear
   [PMID:39494616, full text].
 
 ## Transcription factor activity
 
 - MH1 domain has sequence-specific DNA binding, revealed when the C-terminus is removed; Mad binds and
   is required for the vestigial quadrant enhancer [PMID:9230443].
-- Activation elements (AE) recruit Mad/Medea; Brinker competes for binding [PMID:20010841;
-  PMID:11306550 full text "Brinker efficiently competes with Mad in vitro"].
+- Activation elements (AE) recruit Mad/Medea; Brinker competes for binding [source: PMID:11306550 "Brinker efficiently competes with Mad in vitro"] (full text) (PMID:20010841).
 - Silencer elements (SE): a trimeric Mad/Medea complex (two Mad, one Med) recruits the zinc-finger
   protein Schnurri to repress brinker, bam and other genes [PMID:12705870; PMID:17008448; PMID:16109720
   per UniProt]. This is the main mechanism of Dpp gradient read-out in the wing.
@@ -57,9 +50,7 @@ reviewing agent from the UniProt record (`Mad-uniprot.txt`) and cached publicati
 - Lis1 binds and stabilises Mad in germline stem cells [PMID:21041636].
 - Nuclear accumulation requires nucleoporin Nup154 [PMID:21696798].
 - The Ski/Sno-family protein Fussel binds Medea, not Mad, and impairs Mad/Medea complex function
-  without blocking pMad nuclear translocation [PMID:22879948, full text: "we could not verify an
-  interaction of Fuss with Mad on an in vitro level"; "Fuss does not inhibit the nuclear translocation
-  of pMad"].
+  without blocking pMad nuclear translocation [source: PMID:22879948 "we could not verify an interaction of Fuss with Mad on an in vitro level"] (full text) [source: PMID:22879948 "Fuss does not inhibit the nuclear translocation of pMad"].
 
 ## Biological contexts (all downstream of BMP signalling)
 

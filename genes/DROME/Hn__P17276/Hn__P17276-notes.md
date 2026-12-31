@@ -26,10 +26,8 @@ ProtNLM2 files were not opened.
     protostome-node assertion; do NOT transfer TPH/serotonin to vertebrate PAH.
 
 ### Experimental findings in Drosophila (what is established here)
-- PAH activity: recombinant enzyme [PMID:1371286 "A nonfusion protein generated in Escherichia coli
-  hydroxylates both tryptophan and phenylalanine."]; mutant activity/protein [PMID:1417795]; in vivo
-  [PMID:17376153 "DTPHu functions in vivo as a phenylalanine hydroxylase in addition to its role as the
-  peripheral TPH in Drosophila"].
+- PAH activity: recombinant enzyme [source: PMID:1371286 "A nonfusion protein generated in Escherichia coli hydroxylates both tryptophan and phenylalanine."]; mutant activity/protein [PMID:1417795]; in vivo
+  [source: PMID:17376153 "DTPHu functions in vivo as a phenylalanine hydroxylase in addition to its role as the peripheral TPH in Drosophila"].
 - Tyrosine synthesis: RNAi makes Tyr essential, rescued by Tyr not Pro; fat-body Cg-Gal4 knockdown
   sufficient [PMID:28441450].
 - TPH activity: in vitro [PMID:1371286, PMID:15480914]; peripheral serotonin [PMID:17376153]; neuronal

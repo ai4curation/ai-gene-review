@@ -38,11 +38,11 @@ re-review uses the cached primary literature directly.
 - Re-review alignment (`WDPCP-bioinformatics/rereview/RESULTS-rereview.md`): A0A3Q2KRK8 is colinear with
   human O95876 from human residue 34 to 722 (89.3% identity), i.e. WD40 propeller and alpha-solenoid intact.
   The missing human 1-33 is the human-specific N-terminal extension, also absent from mouse Q8C456
-  [PMID:35427153 "Compared to mouse, the human Wdpcp has an N-terminal extension of ~35 residues"].
+  [source: PMID:35427153 "Compared to mouse, the human Wdpcp has an N-terminal extension of ~35 residues"].
 - Its C-terminus is an alternative final exon: horse 694-705 (ASYWKHQQWTMYA region) aligns to neither
   human nor mouse, and the conserved terminal motif (GSLxMxHFxLV) of human, mouse and horse A0A9L0R7M2 is
   missing. That motif lies in the C-terminal ~60 residues that carry mouse Wdpcp PIP binding
-  [PMID:35427153 "MmWdpcp PIP binding is mediated by the C-terminal ~60 amino acids"]. The earlier note
+  [source: PMID:35427153 "MmWdpcp PIP binding is mediated by the C-terminal ~60 amino acids"]. The earlier note
   describing this as a short "721-729 deletion" is superseded.
 - The horse model colinear with human/mouse at both ends is A0A9L0R7M2 (713 aa). The Ensembl canonical
   A0A9L0T876 itself diverges after residue 668.
@@ -58,9 +58,8 @@ axoneme, phosphatidylinositol binding or septin cytoskeleton organization (taken
 - GO:0005886 plasma membrane (IEA, ARBA SubCell): MODIFY to GO:0005938 cell cortex. Xenopus Fritz-GFP is
   "concentrated at the cell cortex" [PMID:20671153]; mouse Wdpcp is on actin and focal adhesions
   [PMID:24302887]; no TM segment; PI(3)P preference is not a plasma-membrane signature.
-- GO:0005930 axoneme (IEA): changed UNDECIDED -> ACCEPT. Mouse IMCD3 antibody staining [PMID:24302887
-  "Wdpcp is localized to the ciliary axoneme and in a ring-like structure at the base of the cilia"] and
-  Xenopus [PMID:20671153 "sept7 and Fritz were localized along ciliary axonemes"].
+- GO:0005930 axoneme (IEA): changed UNDECIDED -> ACCEPT. Mouse IMCD3 antibody staining [source: PMID:24302887 "Wdpcp is localized to the ciliary axoneme and in a ring-like structure at the base of the cilia"] and
+  Xenopus [source: PMID:20671153 "sept7 and Fritz were localized along ciliary axonemes"].
 - NEW GO:0097541 axonemal basal plate and GO:0044782 cilium organization, both from the PAINT node; the
   omission is a GOA propagation artefact for a non-canonical product. CPLANE participation: WDPCP is a
   structural subunit of the complex that recruits peripheral IFT-A to basal bodies [PMID:27158779].

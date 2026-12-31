@@ -6,11 +6,11 @@ PF41/Q8I1Y0 is a P. falciparum blood-stage six-cysteine protein with a signal
 peptide, two six-cysteine domains, and no GPI anchor (`PF41-uniprot.txt`). The
 2005 raft-like-membrane screen validated Pf12, Pf38 and Pf41 as merozoite surface
 antigens from its abstract
-[PMID:16203726, "Pf12, Pf38, and Pf41, were validated as merozoite surface antigens recognized strongly by antibodies present in naturally infected individuals"].
+[source: PMID:16203726 "Pf12, Pf38, and Pf41, were validated as merozoite surface antigens recognized strongly by antibodies present in naturally infected individuals"].
 
 The main full-text P12/P41 paper reports that native P12 and P41 form a stable
 heterodimer on infective merozoites and are shed after invasion
-[PMID:22848665, "native P12 and P41 form a stable heterodimer on the infective merozoite surface and are secreted following invasion"].
+[source: PMID:22848665 "native P12 and P41 form a stable heterodimer on the infective merozoite surface and are secreted following invasion"].
 It also notes earlier immunolocalization of P41 to the parasitophorous-vacuole
 space in segmented schizonts and to the merozoite surface, fails to detect
 erythrocyte-receptor binding by the P12-P41 complex, and reports that p12 and

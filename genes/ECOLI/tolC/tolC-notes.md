@@ -18,26 +18,16 @@ ordinary beta-barrel porin: it is a two-part conduit.
 
 - Each monomer contributes four beta-strands to a shared 12-stranded
   outer-membrane barrel, and the barrel continues into the periplasm as a long
-  alpha-helical tunnel: [PMID:10879525 "Three TolC protomers assemble to form a
-  continuous, solvent-accessible conduit--a 'channel-tunnel' over 140 A long that
-  spans both the outer membrane and periplasmic space."]
+  alpha-helical tunnel: [source: PMID:10879525 "Three TolC protomers assemble to form a continuous, solvent-accessible conduit--a 'channel-tunnel' over 140 A long that spans both the outer membrane and periplasmic space."]
 - The periplasmic end is **closed** in the resting state:
-  [PMID:10879525 "The periplasmic or proximal end of the tunnel is sealed by sets
-  of coiled helices."] and in more detail
-  [PMID:21245342 "The TolC periplasmic entrance is closed by densely packed
-  α-helical coiled coils, inner H7/H8, and outer H3/H4, constrained by a hydrogen
-  bond network."]
+  [source: PMID:10879525 "The periplasmic or proximal end of the tunnel is sealed by sets of coiled helices."] and in more detail
+  [source: PMID:21245342 "The TolC periplasmic entrance is closed by densely packed α-helical coiled coils, inner H7/H8, and outer H3/H4, constrained by a hydrogen bond network."]
 - Independently described from 2-D crystals before the X-ray structure:
-  [PMID:9044294 "The combined data suggest that TolC is a trimeric outer membrane
-  protein with each monomer comprising a membrane domain, predicted to be
-  beta-barrel, and a C-terminal periplasmic domain."]
+  [source: PMID:9044294 "The combined data suggest that TolC is a trimeric outer membrane protein with each monomer comprising a membrane domain, predicted to be beta-barrel, and a C-terminal periplasmic domain."]
 - The trimer, not the monomer, is the functional unit:
-  [PMID:7688606 "The oligomeric but not the monomeric form of the protein was able
-  to increase the specific conductance of artificial lipid bilayer membranes."]
+  [source: PMID:7688606 "The oligomeric but not the monomeric form of the protein was able to increase the specific conductance of artificial lipid bilayer membranes."]
 - Described as a uniquely TolC-like architecture among OMPs:
-  [PMID:25218435 "E. coli TolC differs uniquely in having a trimeric antiparallel
-  β-barrel channel domain embedded in the OM, which is connected to a
-  trans-periplasmic trimeric α-helical tunnel domain"]
+  [source: PMID:25218435 "E. coli TolC differs uniquely in having a trimeric antiparallel β-barrel channel domain embedded in the OM, which is connected to a trans-periplasmic trimeric α-helical tunnel domain"]
 
 **The organising fact.** TolC is a *gated exit duct that is closed until a partner
 opens it*, and it is shared. It has no energising component, no substrate-binding
@@ -49,12 +39,8 @@ describes neither.
 
 ## 2. Subcellular location — outer membrane, settled since 1983
 
-- First identification and localisation: [PMID:6337123 "The protein seen in cell
-  envelopes of whole cells (TolC protein) was found to exist in an aggregated state
-  in the outer membrane"]
-- Purified from the OM as a trimer: [PMID:9044294 "the protein was purified from
-  the Escherichia coli outer membrane, as a trimer, and crystallized in
-  two-dimensional lattices by reconstitution in phospholipid bilayers"]
+- First identification and localisation: [source: PMID:6337123 "The protein seen in cell envelopes of whole cells (TolC protein) was found to exist in an aggregated state in the outer membrane"]
+- Purified from the OM as a trimer: [source: PMID:9044294 "the protein was purified from the Escherichia coli outer membrane, as a trimer, and crystallized in two-dimensional lattices by reconstitution in phospholipid bilayers"]
 - UniProt: `SUBCELLULAR LOCATION: Cell outer membrane ... Multi-pass membrane
   protein` with ECO:0000269 from PubMed:15228545, 16079137, 21778229, 6337123,
   9044294.
@@ -78,93 +64,45 @@ merely a vague parent.
 TolC is recruited by periplasmic **membrane-fusion proteins (MFPs)**, which bridge
 it to an inner-membrane transporter. It binds the MFP, not (stably) the transporter.
 
-- The canonical tripartite assembly: [PMID:15228545 "the antiporter AcrB and the
-  adaptor AcrA, which form a translocase in the inner membrane, interact with the
-  outer membrane TolC exit duct to form a contiguous proteinaceous complex spanning
-  the bacterial cell envelope"]
+- The canonical tripartite assembly: [source: PMID:15228545 "the antiporter AcrB and the adaptor AcrA, which form a translocase in the inner membrane, interact with the outer membrane TolC exit duct to form a contiguous proteinaceous complex spanning the bacterial cell envelope"]
 - TolC binds AcrA directly and energetically favourably:
-  [PMID:15228545 "calorimetry demonstrated energetically favourable interactions of
-  AcrA with both AcrB and TolC proteins"]; confirmed independently
-  [PMID:15576805 "This paper provides the biochemical evidence for physical
-  interactions between the outer membrane component, TolC, and the membrane fusion
-  protein component, AcrA, of the major antibiotic efflux pump of Escherichia coli."]
+  [source: PMID:15228545 "calorimetry demonstrated energetically favourable interactions of AcrA with both AcrB and TolC proteins"]; confirmed independently
+  [source: PMID:15576805 "This paper provides the biochemical evidence for physical interactions between the outer membrane component, TolC, and the membrane fusion protein component, AcrA, of the major antibiotic efflux pump of Escherichia coli."]
 - AcrB–TolC contact is detectable but transient/not load-bearing:
-  [PMID:16101295 "The AcrB-TolC complex formed through disulfide cross-linking was
-  detected when a specific pair of mutants was coexpressed in E. coli."] and the
+  [source: PMID:16101295 "The AcrB-TolC complex formed through disulfide cross-linking was detected when a specific pair of mutants was coexpressed in E. coli."] and the
   nanodisc reconstitution concluded the opposite of a direct docking:
-  [PMID:26867482 "Projection structures of all three complexes emphasize the role of
-  the periplasmic adaptor protein as part of the exit duct with no physical
-  interaction between the inner and outer membrane components."]
+  [source: PMID:26867482 "Projection structures of all three complexes emphasize the role of the periplasmic adaptor protein as part of the exit duct with no physical interaction between the inner and outer membrane components."]
 - **The same duct serves three different transporter superfamilies.** This is the
-  key promiscuity result: [PMID:19805313 "we reconstituted interactions and compared
-  binding kinetics of the E. coli TolC with AcrA, MacA, and EmrA, the periplasmic
-  MFPs that function in multidrug efflux with transporters from the RND, ABC, and MF
-  superfamilies, respectively"], with
-  [PMID:19805313 "The affinity of TolC to MFPs decreases in the order MacA > EmrA >
-  AcrA."]
+  key promiscuity result: [source: PMID:19805313 "we reconstituted interactions and compared binding kinetics of the E. coli TolC with AcrA, MacA, and EmrA, the periplasmic MFPs that function in multidrug efflux with transporters from the RND, ABC, and MF superfamilies, respectively"], with
+  [source: PMID:19805313 "The affinity of TolC to MFPs decreases in the order MacA > EmrA > AcrA."]
 - Assembled complex is stable and substrate-stabilised:
-  [PMID:15155734 "once assembled, the intermembrane AcrAB-TolC complex is stable
-  during the separation of the inner and outer membranes and subsequent
-  purification"]; [PMID:15155734 "We show that antibiotics, the substrates of
-  AcrAB-TolC, stabilize interactions within the complex."]
+  [source: PMID:15155734 "once assembled, the intermembrane AcrAB-TolC complex is stable during the separation of the inner and outer membranes and subsequent purification"]; [source: PMID:15155734 "We show that antibiotics, the substrates of AcrAB-TolC, stabilize interactions within the complex."]
 - Assembly is constitutive for the drug pump, and this is explicitly contrasted with
-  the protein-export machine: [PMID:15228545 "Assembly of the pump appeared to be
-  constitutive, occurring in the presence and absence of drug efflux substrate."]
+  the protein-export machine: [source: PMID:15228545 "Assembly of the pump appeared to be constitutive, occurring in the presence and absence of drug efflux substrate."]
 - Structures: AcrAB-TolC at near-atomic resolution
-  [PMID:28355133 "we report the near-atomic resolution cryoEM structures of the
-  Escherichia coli AcrAB-TolC multidrug efflux pump in resting and drug transport
-  states, revealing a quaternary structural switch that allosterically couples and
-  synchronizes initial ligand binding with channel opening"];
-  MacAB-TolC [PMID:28504659 "A hexamer of the periplasmic protein MacA bridges
-  between a TolC trimer in the outer membrane and a MacB dimer in the inner
-  membrane, generating a quaternary structure with a central channel for substrate
-  translocation."]; EmrAB-TolC
-  [PMID:33065135 "Comparison of projection structures of EmrAB-TolC and AcrAB-TolC
-  indicates that the outer membrane protein TolC linked to the periplasmic adaptor
-  EmrA protein form an extended periplasmic canal."]
+  [source: PMID:28355133 "we report the near-atomic resolution cryoEM structures of the Escherichia coli AcrAB-TolC multidrug efflux pump in resting and drug transport states, revealing a quaternary structural switch that allosterically couples and synchronizes initial ligand binding with channel opening"];
+  MacAB-TolC [source: PMID:28504659 "A hexamer of the periplasmic protein MacA bridges between a TolC trimer in the outer membrane and a MacB dimer in the inner membrane, generating a quaternary structure with a central channel for substrate translocation."]; EmrAB-TolC
+  [source: PMID:33065135 "Comparison of projection structures of EmrAB-TolC and AcrAB-TolC indicates that the outer membrane protein TolC linked to the periplasmic adaptor EmrA protein form an extended periplasmic canal."]
 - Stoichiometry and cellular excess of TolC:
-  [PMID:40083904 "the ATP-binding cassette (ABC)-family transporter MacB, the adaptor
-  protein MacA, and the outer membrane protein TolC form the MacA6:MacB2:TolC3
-  assembly to extrude antibiotics and virulence factors"]
+  [source: PMID:40083904 "the ATP-binding cassette (ABC)-family transporter MacB, the adaptor protein MacA, and the outer membrane protein TolC form the MacA6:MacB2:TolC3 assembly to extrude antibiotics and virulence factors"]
 - In-situ cryo-ET of the assembled and partial pumps:
-  [PMID:40461577 "we resolve the in situ structures of the MacAB-TolC efflux pump in
-  Escherichia coli by electron cryo-tomography and subtomogram averaging"], with a
-  standing MacA–TolC intermediate: [PMID:40461577 "MacA-TolC subcomplex can exist as
-  a stable entity in cells."]
+  [source: PMID:40461577 "we resolve the in situ structures of the MacAB-TolC efflux pump in Escherichia coli by electron cryo-tomography and subtomogram averaging"], with a
+  standing MacA–TolC intermediate: [source: PMID:40461577 "MacA-TolC subcomplex can exist as a stable entity in cells."]
 - Mechanism of propulsion is the partner's, not TolC's:
-  [PMID:29109272 "We propose that the assembled tripartite pump acts as a molecular
-  bellows to propel substrates through the TolC exit duct, driven by MacB
-  mechanotransmission."]
+  [source: PMID:29109272 "We propose that the assembled tripartite pump acts as a molecular bellows to propel substrates through the TolC exit duct, driven by MacB mechanotransmission."]
 
 ## 4. Small-molecule efflux — the dominant use
 
 - TolC is required for AcrAB function and for the Mar multidrug-resistance phenotype,
-  and the requirement is not transcriptional: [PMID:8824631 "functional TolC is
-  required for the operation of the AcrAB efflux system and for the expression of the
-  Mar phenotype"]; [PMID:8824631 "That the effect of TolC on the AcrAB pump is not
-  regulatory in nature is shown by studies measuring the influence of a tolC::Tn10
-  insertion mutation on the expression of an acrA::lacZ reporter fusion."]
-- Substrate breadth of the main pump: [PMID:17210767 "AcrAB-TolC is the major,
-  constitutively expressed tripartite multidrug efflux system in Escherichia coli
-  that recognizes various structurally unrelated molecules, including many
-  antibiotics, dyes, and steroids."]
+  and the requirement is not transcriptional: [source: PMID:8824631 "functional TolC is required for the operation of the AcrAB efflux system and for the expression of the Mar phenotype"]; [source: PMID:8824631 "That the effect of TolC on the AcrAB pump is not regulatory in nature is shown by studies measuring the influence of a tolC::Tn10 insertion mutation on the expression of an acrA::lacZ reporter fusion."]
+- Substrate breadth of the main pump: [source: PMID:17210767 "AcrAB-TolC is the major, constitutively expressed tripartite multidrug efflux system in Escherichia coli that recognizes various structurally unrelated molecules, including many antibiotics, dyes, and steroids."]
 - MacAB (ABC-type, macrolides) is strictly TolC-dependent:
-  [PMID:11544226 "MacAB required TolC for its function in a way similar to that of
-  most of the MFP-dependent transporters in E. coli"], shown genetically
-  [PMID:11544226 "TolC-deficient E. coli ZK796 was transformed with pUCmacAB. The
-  resulting transformed cells showed no increase in resistance (Table 2 ),
-  indicating that the MacAB system depends on TolC."]
-- EmrAB (MFS-type) is also a TolC partner: [PMID:19171121 "Previous work has
-  indicated that EmrAB-TolC from Escherichia coli is such a tripartite system,
-  comprised of EmrB an MFS transporter, EmrA, a membrane fusion protein and TolC, an
-  outer membrane channel."]
+  [source: PMID:11544226 "MacAB required TolC for its function in a way similar to that of most of the MFP-dependent transporters in E. coli"], shown genetically
+  [source: PMID:11544226 "TolC-deficient E. coli ZK796 was transformed with pUCmacAB. The resulting transformed cells showed no increase in resistance (Table 2 ), indicating that the MacAB system depends on TolC."]
+- EmrAB (MFS-type) is also a TolC partner: [source: PMID:19171121 "Previous work has indicated that EmrAB-TolC from Escherichia coli is such a tripartite system, comprised of EmrB an MFS transporter, EmrA, a membrane fusion protein and TolC, an outer membrane channel."]
 - Where the substrate is picked up matters, and it is *periplasmic* for the RND
-  pumps: [PMID:12923103 "this cooperative effect can be accounted for only if
-  substrate capture by the multicomponent efflux transporter occurs in the periplasm
-  but not the cytosol"]; directly demonstrated for AcrD
-  [PMID:15743938 "This result suggested that AcrD can also capture aminoglycosides
-  from the periplasm to extrude them into the medium in intact cells, acting as a
-  \"periplasmic vacuum cleaner.\""]. ABC/MFS partners (MacAB, EmrAB) instead deliver
+  pumps: [source: PMID:12923103 "this cooperative effect can be accounted for only if substrate capture by the multicomponent efflux transporter occurs in the periplasm but not the cytosol"]; directly demonstrated for AcrD
+  [source: PMID:15743938 "This result suggested that AcrD can also capture aminoglycosides from the periplasm to extrude them into the medium in intact cells, acting as a ... periplasmic vacuum cleaner."]. ABC/MFS partners (MacAB, EmrAB) instead deliver
   from the cytoplasm. Either way TolC performs the same single step: conduction
   across the outer membrane.
 - UniProt FUNCTION summarises the set: "Outer membrane channel, which is required for
@@ -178,63 +116,41 @@ whether substrate-general or substrate-specific terms are right.
 
 **Enterobactin (siderophore export).** Unusually for TolC, here the genetics are
 *specific and exclusive*:
-[PMID:16166532 "the outer membrane channel tunnel protein TolC but none of the
-respective seven resistance nodulation cell division (RND) proteins CusA, AcrB, AcrD,
-AcrF, MdtF (YhiV), or the twin RND MdtBC (YegNO) was essential for enterobactin
-export across the outer membrane"];
-[PMID:16166532 "Strains with deletion of tolC or entS , but not with deletion of
-genes encoding RND transporters, excreted very little enterobactin into the growth
-medium."]; and the authors' conclusion
-[PMID:16166532 "it seems that TolC forms the only pathway for enterobactin to leave
-the periplasm to the outside"]. Note that the inner-membrane partner for this route
+[source: PMID:16166532 "the outer membrane channel tunnel protein TolC but none of the respective seven resistance nodulation cell division (RND) proteins CusA, AcrB, AcrD, AcrF, MdtF (YhiV), or the twin RND MdtBC (YegNO) was essential for enterobactin export across the outer membrane"];
+[source: PMID:16166532 "Strains with deletion of tolC or entS , but not with deletion of genes encoding RND transporters, excreted very little enterobactin into the growth medium."]; and the authors' conclusion
+[source: PMID:16166532 "it seems that TolC forms the only pathway for enterobactin to leave the periplasm to the outside"]. Note that the inner-membrane partner for this route
 is *unidentified* — the RND transporters were all excluded. So for enterobactin, TolC
 is the only named protein in the outer-membrane step. Also relevant to the IGI
 annotation with *fur*: tolC itself is not iron-regulated
-[PMID:16166532 "Quantitative reverse transcription-PCR analysis of gene-specific
-transcripts showed no significant changes in tolC expression upon iron depletion."] —
+[source: PMID:16166532 "Quantitative reverse transcription-PCR analysis of gene-specific transcripts showed no significant changes in tolC expression upon iron depletion."] —
 the *fur* interaction is a genetic background used to deregulate enterobactin
 synthesis, not evidence that Fur controls tolC.
 
 **Protoporphyrin IX (heme-precursor overflow).**
-[PMID:25257218 "we demonstrate that this compound is expelled by the MacAB-TolC
-pump, an efflux pump involved in E. coli and Salmonella for macrolide efflux"];
-[PMID:25257218 "The E. coli macAB and tolC mutants accumulate PPIX and are sensitive
-to photo-inactivation."];
-[PMID:25257218 "We propose that PPIX is an endogenous substrate of the MacAB-TolC
-pump in E. coli and S. typhimurium"]. UniProt records the quantitative phenotype:
+[source: PMID:25257218 "we demonstrate that this compound is expelled by the MacAB-TolC pump, an efflux pump involved in E. coli and Salmonella for macrolide efflux"];
+[source: PMID:25257218 "The E. coli macAB and tolC mutants accumulate PPIX and are sensitive to photo-inactivation."];
+[source: PMID:25257218 "We propose that PPIX is an endogenous substrate of the MacAB-TolC pump in E. coli and S. typhimurium"]. UniProt records the quantitative phenotype:
 tolC mutants accumulate 9× more PPIX than the complemented strain.
 
 Other TolC-dependent exports in the cited set: indole via AcrEF
-[PMID:10518736 "Defined inactivation of the acrEF gene, the product of which is known
-as an energy-dependent multiple drug efflux pump, decreased indole excretion while
-reintroduction of the acrEF gene restored it."] and the enterotoxin STII via MacAB
-[PMID:29109272 "MacB is an ABC transporter that collaborates with the MacA adaptor
-protein and TolC exit duct to drive efflux of antibiotics and enterotoxin STII out of
-the bacterial cell."].
+[source: PMID:10518736 "Defined inactivation of the acrEF gene, the product of which is known as an energy-dependent multiple drug efflux pump, decreased indole excretion while reintroduction of the acrEF gene restored it."] and the enterotoxin STII via MacAB
+[source: PMID:29109272 "MacB is an ABC transporter that collaborates with the MacA adaptor protein and TolC exit duct to drive efflux of antibiotics and enterotoxin STII out of the bacterial cell."].
 
 ## 6. Type I protein secretion — the second, genuinely distinct use
 
 This is the use the review must not let the efflux annotations swallow.
 
-- The founding result: [PMID:2112747 "an E. coli outer membrane protein, the TolC
-  protein, encoded by a gene not located in the hly cluster, is specifically required
-  for hemolysin secretion"]
+- The founding result: [source: PMID:2112747 "an E. coli outer membrane protein, the TolC protein, encoded by a gene not located in the hly cluster, is specifically required for hemolysin secretion"]
 - And the mechanism, with TolC shown to be part of one contiguous channel:
-  [PMID:9822594 "Both engaged HlyA, inducing the IM complex to contact TolC,
-  concomitant with conformational change in all three exporter components."];
-  [PMID:9822594 "Export thus occurs via a contiguous channel which is formed, without
-  traffic ATPase ATP hydrolysis, by substrate-induced, reversible bridging of the IM
-  translocase to the OM export pore."]
+  [source: PMID:9822594 "Both engaged HlyA, inducing the IM complex to contact TolC, concomitant with conformational change in all three exporter components."];
+  [source: PMID:9822594 "Export thus occurs via a contiguous channel which is formed, without traffic ATPase ATP hydrolysis, by substrate-induced, reversible bridging of the IM translocase to the OM export pore."]
 - TolC was already understood in these terms before the structure:
-  [PMID:9044294 "TolC is an outer membrane protein required for the export of
-  virulence proteins and toxic compounds without a periplasmic intermediate."]
+  [source: PMID:9044294 "TolC is an outer membrane protein required for the export of virulence proteins and toxic compounds without a periplasmic intermediate."]
 - Note the mechanistic contrast with the drug pumps, which the curators of
   PMID:15228545 drew themselves: the drug pump is constitutively assembled, whereas
   the protein exporter bridges only on substrate engagement and then reverts.
 - MacAB-TolC also carries polypeptide cargo:
-  [PMID:28504659 "The MacA-MacB-TolC assembly of Escherichia coli is a transmembrane
-  machine that spans the cell envelope and actively extrudes substrates, including
-  macrolide antibiotics and polypeptide virulence factors."]
+  [source: PMID:28504659 "The MacA-MacB-TolC assembly of Escherichia coli is a transmembrane machine that spans the cell envelope and actively extrudes substrates, including macrolide antibiotics and polypeptide virulence factors."]
 
 Caveat to keep in view: the *hly* locus is plasmid/pathogen-strain-borne and is not
 present in K-12. Both PMID:2112747 and PMID:9822594 reconstitute export by supplying
@@ -255,18 +171,11 @@ did not propagate the module's `GO:0008320` into GOA.
 ## 7. Colicin E1 import — the duct runs backwards
 
 - Genetics have long required tolC for colicin E1 killing; the bilayer work localised
-  the interaction: [PMID:15465872 "OmpF and TolC channels in planar bilayers were
-  occluded by colicins E3 and E1, respectively, from the trans- side of the
-  membrane."]; [PMID:15465872 "Occlusion was dependent upon a cis- negative
-  transmembrane potential."]
+  the interaction: [source: PMID:15465872 "OmpF and TolC channels in planar bilayers were occluded by colicins E3 and E1, respectively, from the trans- side of the membrane."]; [source: PMID:15465872 "Occlusion was dependent upon a cis- negative transmembrane potential."]
 - The colicin's recognition element is its translocation domain:
-  [PMID:15465872 "The OmpF recognition sites of colicins E3 and N, and the TolC
-  recognition site of colicin E1, were found to reside in the N-terminal translocation
-  domains."]; mapped further to
-  [PMID:15465872 "This implies that the N-terminal segment, residues 1 – 180,
-  containing the T-domain, mediates the interaction of colicin E1 with TolC."]
-- Interpretation offered: [PMID:15465872 "A similar translocon could be formed by BtuB,
-  TolC, and colicin E1"]
+  [source: PMID:15465872 "The OmpF recognition sites of colicins E3 and N, and the TolC recognition site of colicin E1, were found to reside in the N-terminal translocation domains."]; mapped further to
+  [source: PMID:15465872 "This implies that the N-terminal segment, residues 1 – 180, containing the T-domain, mediates the interaction of colicin E1 with TolC."]
+- Interpretation offered: [source: PMID:15465872 "A similar translocon could be formed by BtuB, TolC, and colicin E1"]
 - Specificity is real: colicins E3 and N did not occlude TolC at any potential, and
   colicin E1 did not affect OmpF.
 - UniProt FUNCTION: "TolC is also involved in import of colicin E1 into the cells
@@ -287,9 +196,7 @@ a suggested question rather than hidden.
 
 The `GO:0005515` row from PMID:35061668 pairs TolC with P0ADE4 = **TamA**
 (translocation and assembly module subunit A):
-[PMID:35061668 "Using TolC as a model protein, we demonstrate that assembly of conduit
-subunits into the outer membrane uses the chaperone TAM to physically organise the
-membrane-embedded staves of the conduit subunit of the efflux pump."]
+[source: PMID:35061668 "Using TolC as a model protein, we demonstrate that assembly of conduit subunits into the outer membrane uses the chaperone TAM to physically organise the membrane-embedded staves of the conduit subunit of the efflux pump."]
 
 Applying the participation test from CLAUDE.md: the entity that performs the assembly
 step is TAM; TolC is the thing acted on. Being a chaperone substrate is not
@@ -347,11 +254,9 @@ in `reason` and escalated as a suggested question.
 
 My instinct was that this is wrong: TolC is a gated duct, closed in the resting state
 (§1), and the very reference annotated for it reports
-[PMID:7688606 "The channels of 80 pS in 1 M KCl had a much smaller single-channel
-conductance than the general diffusion pores of E. coli outer membrane (1500 pS)."] —
+[source: PMID:7688606 "The channels of 80 pS in 1 M KCl had a much smaller single-channel conductance than the general diffusion pores of E. coli outer membrane (1500 pS)."] —
 i.e. ~19-fold below a real diffusion pore. The paper's own conclusion is narrower than
-"porin": [PMID:7688606 "The results are consistent with the assumption that TolC acts
-as an outer membrane channel for peptides."]
+"porin": [source: PMID:7688606 "The results are consistent with the assumption that TolC acts as an outer membrane channel for peptides."]
 
 But the comparator check shows `GO:0015288` is applied family-wide, and the TolC row is
 a PAINT IBA on node PTN002011530: PrtF (IEA, GO_REF:0000118), AprF (IBA), *Salmonella*
@@ -526,3 +431,20 @@ activity"**, which is the form used above and the form the module validator
 accepted when it checked that label. The repository cache is the stale copy
 here, not these notes. Left as written; the cache will correct itself on its
 next refresh.
+
+## 15. 2026-12-29: corrected reasons for the porin and ion-channel rows
+
+The actions do not change. Two statements in the reasons were wrong:
+
+- The GO:0015288 reasons, and section 9c, said the term implies a general-diffusion pore. The GO
+  definition does not say that. It asks for transfer of substances under 1000 Da through a
+  beta-barrel of the outer membrane, which TolC meets in vitro. The rows stay
+  MARK_AS_OVER_ANNOTATED because the only evidence is that in vitro conductance, and the cell keeps
+  the channel closed until a partner opens it. The PSEPK/tolC review reaches the same verdict.
+  Corrected again on 2026-12-30: the two `summary` fields still opened with "not a general
+  diffusion pore", which is the framing the new reasons repudiate, so they now state the ground
+  the actions actually rest on — in vitro bilayer conductance only, and a channel held closed in
+  the cell. For the IBA row the reason now says "ultimately the only evidence", because that row's
+  proximate evidence is PAINT node PTN002011530, whose only seed is tolC's own direct assay.
+- The GO:0005216 reason credited its own paper (PMID:15465872) with the 80 against 1500 pS
+  comparison and the "channel for peptides" conclusion. Both come from PMID:7688606.

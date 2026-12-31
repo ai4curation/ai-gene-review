@@ -36,10 +36,10 @@ ProtNLM2 output was not opened or used. Evidence: UniProt Q10222, cached publica
 - SGD MF annotations for PTA1 are only GO:0005515 IPI and GO:0003723 contributes_to (IC); no specific MF exists to transfer, so the ND MF stands.
 
 ### Key new evidence (budding yeast ortholog, same subfamily)
-- [PMID:19188448 "Furthermore, different regions of Pta1 interact with the CPF subunits Ssu72, Pti1, and Ysh1, supporting the idea that Pta1 acts as a scaffold to organize CPF."]
-- [PMID:19188448 "The pta1-Delta75 mutant is defective for snoRNA termination, RNA polymerase II C-terminal domain Ser5-P dephosphorylation, and gene looping but is fully functional for mRNA 3'-end processing."]
-- [PMID:10523662 "The cause of the tRNA splicing defect in yeast is not known."]
-- [PMID:1508188 "Extracts prepared from pta1-1 strains had normal pre-tRNA splicing endonuclease activity."]
+- [source: PMID:19188448 "Furthermore, different regions of Pta1 interact with the CPF subunits Ssu72, Pti1, and Ysh1, supporting the idea that Pta1 acts as a scaffold to organize CPF."]
+- [source: PMID:19188448 "The pta1-Delta75 mutant is defective for snoRNA termination, RNA polymerase II C-terminal domain Ser5-P dephosphorylation, and gene looping but is fully functional for mRNA 3'-end processing."]
+- [source: PMID:10523662 "The cause of the tRNA splicing defect in yeast is not known."]
+- [source: PMID:1508188 "Extracts prepared from pta1-1 strains had normal pre-tRNA splicing endonuclease activity."]
 
 ### Changes
 - GO:0008033 tRNA processing (ISO): KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED. Necessity phenotype of a nonsense allele, mechanism unknown, likely indirect; no participation evidence; not propagated by PAINT; added propagation_review.

@@ -24,12 +24,11 @@
     differences; origin (this locus with read errors vs another copy) unresolved.
 
 ### Fold / function residues vs SNRPG
-- Sm-site recognition by SmG: [PMID:25555158 "U127 binding pocket comprises SmG L3
-  residues Phe34 and Asn39, and loop 5 (L5) residue Arg63"]. All three retained in
+- Sm-site recognition by SmG: [source: PMID:25555158 "U127 binding pocket comprises SmG L3 residues Phe34 and Asn39, and loop 5 (L5) residue Arg63"]. All three retained in
   SNRPGP15. All 4PJO RNA-contacting SmG residues (K3, P36-N39, R63-N65) retained.
 - Changed ring-interface residues: M13T (contacts SmE Met14) and V61E (β4/Sm2, contacts
   SmE Pro17/Leu20). V61E puts a charge into the SmG-SmE hydrophobic interface; effect untested.
-- Ring order: [PMID:25555158 "SmF-SmE-SmG-SmD3-SmB-SmD1-SmD2"].
+- Ring order: [source: PMID:25555158 "SmF-SmE-SmG-SmD3-SmB-SmD1-SmD2"].
 
 ### GOA
 - 13 IBA rows from PANTHER PTHR10553 nodes PTN000058285 (snRNPs, SMN-Sm complex,

@@ -7,8 +7,8 @@
 - Literature: only two worm papers study the protein directly (PMID:21478858 Witte
   et al. 2011; PMID:23840591 Ackema et al. 2013). See sec-16A.1-deep-research-manual.md.
 - Core picture: SEC16-family ERES scaffold. Marks ER exit sites in germline
-  [PMID:21478858 "We conclude that TFG-1 localizes to ER exit sites with both SEC-16 and COPII machinery."],
-  binds TFG-1 directly [PMID:21478858 "These data confirm a direct biochemical association between SEC-16 and TFG-1."],
+  [source: PMID:21478858 "We conclude that TFG-1 localizes to ER exit sites with both SEC-16 and COPII machinery."],
+  binds TFG-1 directly [source: PMID:21478858 "These data confirm a direct biochemical association between SEC-16 and TFG-1."],
   is needed for COPII (SEC-13) puncta and Golgi RAB-6 distribution.
 - Decisions:
   - protein binding (IPI, TFG-1): REMOVE per protein-binding policy; the interaction is real

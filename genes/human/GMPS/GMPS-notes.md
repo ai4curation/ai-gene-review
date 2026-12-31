@@ -11,7 +11,7 @@ to guanosine-5'-monophosphate (GMP), using the amide nitrogen of L-glutamine.
 
 Reaction (UniProt CATALYTIC ACTIVITY, Rhea:11680):
 `XMP + L-glutamine + ATP + H2O = GMP + L-glutamate + AMP + diphosphate + 2 H(+)`
-[file:human/GMPS/GMPS-uniprot.txt: "Reaction=XMP + L-glutamine + ATP + H2O = GMP + L-glutamate + AMP + diphosphate + 2 H(+)"]
+[source: file:human/GMPS/GMPS-uniprot.txt "Reaction=XMP + L-glutamine + ATP + H2O = GMP + L-glutamate + AMP + diphosphate + 2 H(+)"]
 
 It acts immediately downstream of IMP dehydrogenase (IMPDH1/2), which oxidises IMP
 to XMP; GMPS then aminates XMP to GMP. UniProt PATHWAY: "Purine metabolism; GMP
@@ -26,8 +26,7 @@ Two-domain architecture (UniProt features):
 the presence of glutamine and ATP through an adenyl-XMP intermediate."]
 
 Cofactor: Mg2+ required (essential activator beyond ATP chelation)
-[PMID:7706277 abstract, "Magnesium ion is required for enzyme activity, and the
-requirement is beyond levels needed for ATP chelation."].
+[source: PMID:7706277 "Magnesium ion is required for enzyme activity, and the requirement is beyond levels needed for ATP chelation."] (abstract).
 
 ## Key primary literature (cached; both abstract-only)
 

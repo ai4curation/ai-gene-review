@@ -21,11 +21,8 @@ Mouse Gpi1 encodes the canonical soluble GPI enzyme: "The mouse Gpi1 gene
 encodes the glycolytic enzyme glucose phosphate isomerase" and GPI "catalyses
 the conversion of glucose-6-phosphate to fructose-6-phosphate at the second step
 in glycolysis and the reverse reaction during gluconeogenesis" [PMID:27103217].
-Mouse ENU alleles directly reduce GPI activity in blood and tissues [PMID:2344351,
-"Two glucose-6-phosphate isomerase (GPI) mutants with approximately 60%
-residual activity in blood compared to wild type"]. A null allele eliminates
-enzyme activity and homozygotes die early after implantation [PMID:1582174,
-"Homozygous mutants died at an early post-implantation stage of embryogenesis"].
+Mouse ENU alleles directly reduce GPI activity in blood and tissues [source: PMID:2344351 "Two glucose-6-phosphate isomerase (GPI) mutants with approximately 60% residual activity in blood compared to wild type"]. A null allele eliminates
+enzyme activity and homozygotes die early after implantation [source: PMID:1582174 "Homozygous mutants died at an early post-implantation stage of embryogenesis"].
 
 The PANTHER PTHR11469 review places `GO:0004347 glucose-6-phosphate isomerase
 activity`, `GO:0006094 gluconeogenesis`, `GO:0051156 glucose 6-phosphate
@@ -36,13 +33,8 @@ IKR on the `P06745` lineage, so the PAINT assertions are current for mouse.
 ## Secondary and peripheral roles
 
 Secreted GPI moonlights as neuroleukin/autocrine motility factor. The
-neuroleukin literature supports immunoglobulin secretion [PMID:3020690,
-"Neuroleukin is a lymphokine product of lectin-stimulated T cells that induces
-immunoglobulin secretion by cultured human peripheral blood mononuclear cells"],
-and AMF stimulates endothelial and tumor-cell motility [PMID:11437381, "AMF
-stimulated in vitro motility of human umbilical vein endothelial cells";
-PMID:1649192, "Purified AMF stimulated HT-1080 cell migration in a
-dose-dependent fashion"]. These are genuine moonlighting functions but are
+neuroleukin literature supports immunoglobulin secretion [source: PMID:3020690 "Neuroleukin is a lymphokine product of lectin-stimulated T cells that induces immunoglobulin secretion by cultured human peripheral blood mononuclear cells"],
+and AMF stimulates endothelial and tumor-cell motility [source: PMID:11437381 "AMF stimulated in vitro motility of human umbilical vein endothelial cells"] [source: PMID:1649192 "Purified AMF stimulated HT-1080 cell migration in a dose-dependent fashion"]. These are genuine moonlighting functions but are
 peripheral to the cytosolic G6P/F6P isomerase function.
 
 UniProt curates the G6P anomerase and mannose-6-phosphate C2-epimerase

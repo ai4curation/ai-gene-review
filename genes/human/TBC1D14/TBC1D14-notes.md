@@ -22,12 +22,12 @@ deep-research file exists. The review uses the cached full-text papers below.
 - Catalytic arginine R472 (IxxDxxR motif IKLDISR, 466-472) and glutamine Q508 (YxQ) are retained.
 
 ### Key findings
-- No GAP activity: [PMID:22613832 "We then performed a GAP assay screen using a panel of 47 Rabs loaded with [32P]GTP but were unable to detect GAP activity with either recombinant GST-TBC1D14"].
-- Binds active Rab11; Rab11 needed for its RE tubules [PMID:22613832 "However, the tubules formed by GFP-TBC1D14 were dependent on Rab11"].
-- Binds ULK1 (Y2H, co-IP; residues 224-330 of the TBC domain) [PMID:22613832 "A yeast two-hybrid assay revealed an interaction between TBC1D14 and ULK1"].
-- Depletion increases starvation-induced autophagy [PMID:22613832 "In cells in which TBC1D14 levels are substantially reduced, LC3 lipidation and turnover during starvation increase significantly."].
-- Rab11-TRAPPIII bridge, RAB1 activation, ATG9 RE-to-Golgi traffic, ULK1-independent [PMID:26711178 "These data support a model where TBC1D14 acts as a bridge between a TRAPP complex and activated RAB11."; "However, TBC1D14 depletion resulted in a significant reduction in RAB1B bound to GFP"].
-- Shiga toxin block on overexpression independent of catalytic residue [PMID:17562788 "However, these effects were not caused by Rab inactivation because the inactive point mutant gave a similar phenotype"].
+- No GAP activity: [source: PMID:22613832 "We then performed a GAP assay screen using a panel of 47 Rabs loaded with [32P]GTP but were unable to detect GAP activity with either recombinant GST-TBC1D14"].
+- Binds active Rab11; Rab11 needed for its RE tubules [source: PMID:22613832 "However, the tubules formed by GFP-TBC1D14 were dependent on Rab11"].
+- Binds ULK1 (Y2H, co-IP; residues 224-330 of the TBC domain) [source: PMID:22613832 "A yeast two-hybrid assay revealed an interaction between TBC1D14 and ULK1"].
+- Depletion increases starvation-induced autophagy [source: PMID:22613832 "In cells in which TBC1D14 levels are substantially reduced, LC3 lipidation and turnover during starvation increase significantly."].
+- Rab11-TRAPPIII bridge, RAB1 activation, ATG9 RE-to-Golgi traffic, ULK1-independent [source: PMID:26711178 "These data support a model where TBC1D14 acts as a bridge between a TRAPP complex and activated RAB11."] [source: PMID:26711178 "However, TBC1D14 depletion resulted in a significant reduction in RAB1B bound to GFP"].
+- Shiga toxin block on overexpression independent of catalytic residue [source: PMID:17562788 "However, these effects were not caused by Rab inactivation because the inactive point mutant gave a similar phenotype"].
 
 ### Decisions
 - GTPase activator activity IBA: MARK_AS_OVER_ANNOTATED (target-specific negative biochemistry; root-node propagation).
@@ -45,8 +45,7 @@ deep-research file exists. The review uses the cached full-text papers below.
   -goa.tsv; the third GO:0005794 occurrence in the review is the core_functions location, not a row.
   No GOA drift.
 - Marker check: endogenous TBC1D14 colocalizes with GM130 and TGN46 in HEK293A cells, and the Golgi/TGN
-  pool grows on starvation [PMID:22613832 "We found that endogenous TBC1D14 colocalizes with GM130, a
-  cis/medial-Golgi marker, and TGN46, a TGN marker"]. The later paper says "Golgi stack" and shows
+  pool grows on starvation [source: PMID:22613832 "We found that endogenous TBC1D14 colocalizes with GM130, a cis/medial-Golgi marker, and TGN46, a TGN marker"]. The later paper says "Golgi stack" and shows
   TRAPPC4 and RAB1B partially with TBC1D14 at the Golgi; TBC1D14 depletion lowers RAB1B-GTP
   [PMID:26711178].
 - Both rows stay ACCEPT (core), reasons extended with the check: the adaptor activity (Rab11 to TRAPPIII,

@@ -27,9 +27,9 @@ large virulence plasmid (pWR100/pCP301, where P18009 is CP0079) and several
 chromosomal copies. The paralogs share a conserved C-terminal catalytic region
 and differ in their N-terminal leucine-rich-repeat substrate-recognition region:
 
-> [PMID:1791758 "The first 197 amino acids in IpaH7.8 were replaced in IpaH4.5 by a unique set of 251 amino acids, generating two related proteins with variable and conserved sequences."]
+> [source: PMID:1791758 "The first 197 amino acids in IpaH7.8 were replaced in IpaH4.5 by a unique set of 251 amino acids, generating two related proteins with variable and conserved sequences."]
 
-> [PMID:1791758 "The amino-terminal region of IpaH4.5 displayed an internal repeat structure, also seen in IpaH7.8, characteristic of members of the leucine-rich glycoprotein (LRG) family."]
+> [source: PMID:1791758 "The amino-terminal region of IpaH4.5 displayed an internal repeat structure, also seen in IpaH7.8, characteristic of members of the leucine-rich glycoprotein (LRG) family."]
 
 This is the structural basis for treating substrate claims as paralog-specific
 (IpaH9.8→NEMO/ABIN-1/GBPs, IpaH7.8→glomulin/NLRP1B/GBPs, IpaH4.5→p65, TBK1,
@@ -47,7 +47,7 @@ region` IDA (see below).
 UniProt assigns the NEL (Novel E3 Ligase) domain to residues 295–574 with an
 active site at residue 379:
 
-> [file:SHIFL/ipaH4.5/ipaH4.5-uniprot.txt "FT   ACT_SITE        379 FT                   /note=\"Glycyl thioester intermediate\""]
+> [source: file:SHIFL/ipaH4.5/ipaH4.5-uniprot.txt "ACT_SITE 379 /note= ... Glycyl thioester intermediate"]
 
 Residue 379 of P18009 is a cysteine (checked directly against the SQ block:
 …DATES**C**EDRVAL…, positions 374–385). A "glycyl thioester intermediate" on a
@@ -58,9 +58,9 @@ substrate lysine.
 This is independently confirmed for IpaH4.5 itself. The NLRP3 paper uses a
 C379A point mutant as its catalytic-dead control throughout:
 
-> [PMID:33117724 "mutation of the IpaH4.5 E3 ligase motif (C379A mutant) did not upregulate NLRP3 ubiquitination to the same intensity as wildtype IpaH4.5 (Figure 2A)"]
+> [source: PMID:33117724 "mutation of the IpaH4.5 E3 ligase motif (C379A mutant) did not upregulate NLRP3 ubiquitination to the same intensity as wildtype IpaH4.5 (Figure 2A)"]
 
-> [PMID:33117724 "IL-1β production was specifically upregulated by WT IpaH4.5 but not the C379A mutant (Figure 4C), demonstrating the importance of IpaH4.5 E3 ligase activity in inflammasome activation."]
+> [source: PMID:33117724 "IL-1β production was specifically upregulated by WT IpaH4.5 but not the C379A mutant (Figure 4C), demonstrating the importance of IpaH4.5 E3 ligase activity in inflammasome activation."]
 
 **Noted source defect.** UniProt P18009 carries
 `AltName: Full=Probable RING-type E3 ubiquitin transferase ipaH4.5
@@ -83,17 +83,17 @@ residue and no thioester intermediate). Recorded as a `source_defects` entry
 
 ### p65 / NF-κB (PMID:23083102) — the paper behind three CACAO rows
 
-> [PMID:23083102 "the effector, IpaH4.5 dampens the pro-inflammatory cytokine response"]
+> [source: PMID:23083102 "the effector, IpaH4.5 dampens the pro-inflammatory cytokine response"]
 
-> [PMID:23083102 "the Shigella ΔipaH4.5 mutant strain caused more severe inflammatory responses and significantly induced higher pro-inflammatory cytokine levels (MIP-2 and TNF-α) in the lung homogenates of wild type-infected mice"]
+> [source: PMID:23083102 "the Shigella ΔipaH4.5 mutant strain caused more severe inflammatory responses and significantly induced higher pro-inflammatory cytokine levels (MIP-2 and TNF-α) in the lung homogenates of wild type-infected mice"]
 
-> [PMID:23083102 "Yeast two-hybrid screening showed that IpaH4.5 specifically interacts with the p65 subunit of NF-κB."]
+> [source: PMID:23083102 "Yeast two-hybrid screening showed that IpaH4.5 specifically interacts with the p65 subunit of NF-κB."]
 
-> [PMID:23083102 "In vitro, IpaH4.5 displayed ubiquitin ligase activity towards ubiquitin and p65."]
+> [source: PMID:23083102 "In vitro, IpaH4.5 displayed ubiquitin ligase activity towards ubiquitin and p65."]
 
-> [PMID:23083102 "the transcriptional activity of NF-κB was shown to be inhibited by IpaH4.5 utilizing a dual-luciferase reporter gene detection system containing NF-κB promoter response elements"]
+> [source: PMID:23083102 "the transcriptional activity of NF-κB was shown to be inhibited by IpaH4.5 utilizing a dual-luciferase reporter gene detection system containing NF-κB promoter response elements"]
 
-> [PMID:23083102 "the IpaH4.5 protein is an E3 ubiquitin ligase capable of directly regulating the host inflammatory response by inhibiting the NF-κB signalling pathway"]
+> [source: PMID:23083102 "the IpaH4.5 protein is an E3 ubiquitin ligase capable of directly regulating the host inflammatory response by inhibiting the NF-κB signalling pathway"]
 
 Note what this paper does **not** contain: any assay of host protein synthesis.
 Everything on the output side is transcriptional (an NF-κB-response-element
@@ -103,17 +103,17 @@ see the CACAO audit below.
 
 ### TBK1 (PMID:26700764) — the paper behind two CACAO rows
 
-> [PMID:26700764 "TBK1 is a novel target of the IpaH4.5 protein, a Shigella type III effector possessing E3 ubiquitin ligase activity"]
+> [source: PMID:26700764 "TBK1 is a novel target of the IpaH4.5 protein, a Shigella type III effector possessing E3 ubiquitin ligase activity"]
 
-> [PMID:26700764 "IpaH4.5 interacts with TBK1 and promotes its K48-linked polyubiquitylation."]
+> [source: PMID:26700764 "IpaH4.5 interacts with TBK1 and promotes its K48-linked polyubiquitylation."]
 
-> [PMID:26700764 "polyubiquitylated TBK1 undergoes proteasome-dependent degradation, which perturbs the phosphorylation, nuclear translocation, and activation of IRF3"]
+> [source: PMID:26700764 "polyubiquitylated TBK1 undergoes proteasome-dependent degradation, which perturbs the phosphorylation, nuclear translocation, and activation of IRF3"]
 
-> [PMID:26700764 "Because IRF3 and TBK1 are required for restricting Shigella growth, we propose that the polyubiquitylation and degradation of TBK1 during Shigella infection are new bacterial strategies to modulate the host antibacterial responses."]
+> [source: PMID:26700764 "Because IRF3 and TBK1 are required for restricting Shigella growth, we propose that the polyubiquitylation and degradation of TBK1 during Shigella infection are new bacterial strategies to modulate the host antibacterial responses."]
 
 ### RPN13 / proteasome (PMID:30414351)
 
-> [PMID:30414351 "Shigella flexneri invasion plasmid antigen H (IpaH) 4.5, a member of the E3 ubiquitin ligase effector family, targets the proteasome regulatory particle non-ATPase 13 (RPN13) and induces its degradation via the ubiquitin-proteasome system (UPS)"]
+> [source: PMID:30414351 "Shigella flexneri invasion plasmid antigen H (IpaH) 4.5, a member of the E3 ubiquitin ligase effector family, targets the proteasome regulatory particle non-ATPase 13 (RPN13) and induces its degradation via the ubiquitin-proteasome system (UPS)"]
 
 A second, independent ubiquitin-proteasome substrate; corroborates
 `GO:0043161 proteasome-mediated ubiquitin-dependent protein catabolic process`
@@ -121,13 +121,13 @@ beyond the TBK1 paper.
 
 ### NLRP3 (PMID:33117724) — the one full-text paper, and an opposite sign
 
-> [PMID:33117724 "the ubiquitination of NLRP3 was catalyzed by IpaH4.5 mainly at position K63 (Figure 2B)"]
+> [source: PMID:33117724 "the ubiquitination of NLRP3 was catalyzed by IpaH4.5 mainly at position K63 (Figure 2B)"]
 
-> [PMID:33117724 "Quantitative RT-PCR showed that NLRP3 mRNA levels were not affected by IpaH4.5 overexpression (Figure 3D), suggesting that IpaH4.5 stabilized NLRP3 protein by posttranscriptional modification."]
+> [source: PMID:33117724 "Quantitative RT-PCR showed that NLRP3 mRNA levels were not affected by IpaH4.5 overexpression (Figure 3D), suggesting that IpaH4.5 stabilized NLRP3 protein by posttranscriptional modification."]
 
-> [PMID:33117724 "We demonstrate that IpaH4.5 mediates NLRP3 protein stability, caspase-1 activation, IL-1β production, and cell death in Shigella-infected macrophages."]
+> [source: PMID:33117724 "We demonstrate that IpaH4.5 mediates NLRP3 protein stability, caspase-1 activation, IL-1β production, and cell death in Shigella-infected macrophages."]
 
-> [PMID:33117724 "We observed significantly lower LDH release in BMDMs infected with IpaH4.5-deficient Shigella when compared to that of WT and ΔIpaH4.5/IpaH4.5 Shigella (Figure 5B)."]
+> [source: PMID:33117724 "We observed significantly lower LDH release in BMDMs infected with IpaH4.5-deficient Shigella when compared to that of WT and ΔIpaH4.5/IpaH4.5 Shigella (Figure 5B)."]
 
 This is the mechanistically cleanest IpaH4.5 paper available (substrate
 interaction, chain-linkage mapping, C379A catalytic control, Δ mutant plus
@@ -140,7 +140,7 @@ the existing GOA set covers this arm.
 
 ### Reported RabGAP activity (PMID:34296983) — deliberately not annotated
 
-> [PMID:34296983 "IpaH4.5 harbours TBC-like dual-finger motifs and exhibits potent RabGAP activities towards Rab31."]
+> [source: PMID:34296983 "IpaH4.5 harbours TBC-like dual-finger motifs and exhibits potent RabGAP activities towards Rab31."]
 
 A second molecular function (GTPase activator activity) in a protein whose only
 recognized catalytic module is the NEL domain would be a significant claim.
@@ -161,9 +161,9 @@ demonstration of LRR-encoded substrate specificity for this paralog.
 
 Secretion/location evidence is family-level, not IpaH4.5-specific:
 
-> [PMID:11418613 "we investigated the IpaH proteins for their ability to be secreted via the type III secretion system and their fate in mammalian cells"]
+> [source: PMID:11418613 "we investigated the IpaH proteins for their ability to be secreted via the type III secretion system and their fate in mammalian cells"]
 
-> [PMID:11418613 "Upon incubation in a medium containing Congo red, the bacteria secrete IpaH into the medium, but secretion of IpaH occurs later than that of IpaBCD."]
+> [source: PMID:11418613 "Upon incubation in a medium containing Congo red, the bacteria secrete IpaH into the medium, but secretion of IpaH occurs later than that of IpaBCD."]
 
 The title and most of the paper are about **IpaH(9.8)**, including the nuclear
 import work. UniProt nevertheless cites this paper on the P18009 entry under

@@ -18,38 +18,38 @@ AAC(2')-Ic is a chromosomally encoded GCN5-related N-acetyltransferase (GNAT) of
 M. tuberculosis H37Rv, 181 residues, a homodimer. UniProt places it in the
 AAC(2')-I family and links CARD ARO:3002525 (antibiotic inactivation).
 
-[PMID:12161746 "AAC(2')-Ic catalyzes the coenzyme A (CoA)-dependent acetylation of the 2'"]
-[PMID:12161746 "GCN5-related N-acetyltransferase (GNAT) superfamily"]
+[source: PMID:12161746 "AAC(2')-Ic catalyzes the coenzyme A (CoA)-dependent acetylation of the 2'"]
+[source: PMID:12161746 "GCN5-related N-acetyltransferase (GNAT) superfamily"]
 
 Substrate range. The recombinant enzyme acetylates every aminoglycoside tested,
 prefers acetyl-CoA, and acts on 2'-amino substrates best, with weaker O-acetylation
 of the 2'-hydroxyl of kanamycin A and amikacin:
 
-[PMID:11590162 "acetylated all aminoglycosides substrates tested in vitro, including"]
-[PMID:11590162 "Acetyl-CoA was the preferred acyl donor."]
-[PMID:11590162 "enzyme, in addition to acetylating aminoglycosides containing 2'-amino"]
-[PMID:11590162 "of the enzyme to perform both N-acetyl and O-acetyl transfer."]
+[source: PMID:11590162 "acetylated all aminoglycosides substrates tested in vitro, including"]
+[source: PMID:11590162 "Acetyl-CoA was the preferred acyl donor."]
+[source: PMID:11590162 "enzyme, in addition to acetylating aminoglycosides containing 2'-amino"]
+[source: PMID:11590162 "of the enzyme to perform both N-acetyl and O-acetyl transfer."]
 
 Of four putative aminoglycoside-modifying enzymes of H37Rv tested, this was the
 only one with convincing activity:
 
-[PMID:12715873 "AAC(2')-Ic, displayed compelling aminoglycoside modifying activity."]
+[source: PMID:12715873 "AAC(2')-Ic, displayed compelling aminoglycoside modifying activity."]
 
 ## The physiological function is not known
 
 In M. tuberculosis the gene is not shown to confer resistance. In M. smegmatis
 only the aac(2')-Id paralog correlates with resistance:
 
-[PMID:9159528 "genes has been studied in M. smegmatis and only aac(2')-Id is correlated with"]
+[source: PMID:9159528 "genes has been studied in M. smegmatis and only aac(2')-Id is correlated with"]
 
 UniProt's own FUNCTION text says the same (heterologous assays showed no
 significant increase in resistance). The kinetic paper and the structure paper
 both call the physiological role open, and the structure paper proposes a
 mycothiol-biosynthesis intermediate as the natural substrate:
 
-[PMID:11590162 "Mycobacterium tuberculosis has a yet unidentified physiological function."]
-[PMID:12161746 "the physiological function of AAC(2')-Ic is uncertain"]
-[PMID:12161746 "acetylate a key biosynthetic intermediate of mycothiol, the major reducing agent"]
+[source: PMID:11590162 "Mycobacterium tuberculosis has a yet unidentified physiological function."]
+[source: PMID:12161746 "the physiological function of AAC(2')-Ic is uncertain"]
+[source: PMID:12161746 "acetylate a key biosynthetic intermediate of mycothiol, the major reducing agent"]
 
 So the aminoglycoside 2'-N-acetyltransferase activity is real and well
 characterized in vitro; the "antibiotic resistance" and "catabolism" framings

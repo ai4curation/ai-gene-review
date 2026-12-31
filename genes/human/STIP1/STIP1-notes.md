@@ -8,10 +8,10 @@ HSP90, physically bridging the two chaperone systems to mediate client transfer 
 HSP70 to HSP90. It has NO catalytic activity; it is a scaffold/adaptor. Avoid "protein
 binding" as core; use Hsp70/Hsp90 binding.
 
-- [file:human/STIP1/STIP1-uniprot.txt "FUNCTION: Acts as a co-chaperone for HSP90AA1 (PubMed:27353360). Mediates the association of the molecular chaperones HSPA8/HSC70 and HSP90"]
-- [file:human/STIP1/STIP1-uniprot.txt "SUBUNIT: Probably forms a complex composed of chaperones HSP90 and HSP70, co-chaperones STIP1/HOP, CDC37, PPP5C, PTGES3/p23, TSC1 and client protein TSC2"]
-- [file:human/STIP1/STIP1-uniprot.txt "DOMAIN: The TPR 1 repeat interacts with the C-terminal of HSC70. The TPR 4, 5 and 6 repeats (also called TPR2A domain) and TPR 7, 8 and 9 repeats (also called TPR2B domain) interact with HSP90."]
-- [file:human/STIP1/STIP1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus. Dynein axonemal particle"]
+- [source: file:human/STIP1/STIP1-uniprot.txt "FUNCTION: Acts as a co-chaperone for HSP90AA1 (PubMed:27353360). Mediates the association of the molecular chaperones HSPA8/HSC70 and HSP90"]
+- [source: file:human/STIP1/STIP1-uniprot.txt "SUBUNIT: Probably forms a complex composed of chaperones HSP90 and HSP70, co-chaperones STIP1/HOP, CDC37, PPP5C, PTGES3/p23, TSC1 and client protein TSC2"]
+- [source: file:human/STIP1/STIP1-uniprot.txt "DOMAIN: The TPR 1 repeat interacts with the C-terminal of HSC70. The TPR 4, 5 and 6 repeats (also called TPR2A domain) and TPR 7, 8 and 9 repeats (also called TPR2B domain) interact with HSP90."]
+- [source: file:human/STIP1/STIP1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus. Dynein axonemal particle"]
 
 ## Mechanism
 Classic HOP model: TPR1 binds HSC70 C-terminal EEVD; TPR2A binds HSP90 C-terminal MEEVD.

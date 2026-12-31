@@ -12,10 +12,10 @@ Key point for MF curation: GRAS proteins including SHR–SCR are best characteri
 cofactors that act through DNA-binding partners (BIRD/IDD zinc fingers), not as direct
 sequence-specific DNA binders.
 
-- [PMID:28211915 "Although GRAS proteins function in transcriptional regulation, only two GRAS proteins, OsSCL7 and Nodulation Signaling Pathway1 (NSP1) in Medicago truncatula, have been reported to bind DNA directly by EMSA analysis. In contrast, there is no evidence for direct binding of SHR-SCR or other GRAS proteins to DNA. We did not find any DNA-binding motifs in our structure of the SHR-SCR complex, which comprises an overall negatively-charged surface potentials ... unfavorable for binding to highly negatively-charged DNA."]
-- [PMID:28211915 "These results suggest that SHR-SCR are transcriptional cofactors that regulate target gene transcription via binding of SHR to BIRD transcription factors."]
-- The crystal structures (PDB 5B3G binary SHR-SCR; 5B3H ternary JKD-SHR-SCR) show JKD ZF3-ZF4 docks into a groove on SHR; SCR makes no direct contact with JKD. [PMID:28211915 "The JKD ZFs bind SHR, whereas no contacts were found with SCR"]
-- SCR has its own groove corresponding to the SHR ZF-binding groove, suggesting SCR also binds partner proteins via this groove. [PMID:28211915 "SCR also possesses a deep groove corresponding to the JKD ZF-binding groove of SHR ... We speculate that SCR and probably other GRAS domain proteins interact with their partner proteins via their grooves."]
+- [source: PMID:28211915 "Although GRAS proteins function in transcriptional regulation, only two GRAS proteins, OsSCL7 and Nodulation Signaling Pathway1 (NSP1) in Medicago truncatula, have been reported to bind DNA directly by EMSA analysis 29,30. In contrast, there is no evidence for direct binding of SHR-SCR or other GRAS proteins to DNA. We did not find any DNA-binding motifs in our structure of the SHR-SCR complex, which comprises an overall negatively-charged surface potentials (Fig. 6d, bottom), which are unfavorable for binding to highly negatively-charged DNA."]
+- [source: PMID:28211915 "These results suggest that SHR-SCR are transcriptional cofactors that regulate target gene transcription via binding of SHR to BIRD transcription factors."]
+- The crystal structures (PDB 5B3G binary SHR-SCR; 5B3H ternary JKD-SHR-SCR) show JKD ZF3-ZF4 docks into a groove on SHR; SCR makes no direct contact with JKD. [source: PMID:28211915 "The JKD ZFs bind SHR, whereas no contacts were found with SCR"]
+- SCR has its own groove corresponding to the SHR ZF-binding groove, suggesting SCR also binds partner proteins via this groove. [source: PMID:28211915 "SCR also possesses a deep groove corresponding to the JKD ZF-binding groove of SHR ... We speculate that SCR and probably other GRAS domain proteins interact with their partner proteins via their grooves."]
 
 Implication: The MF annotations GO:0003700 (DNA-binding transcription factor activity, ISS/IMP)
 and GO:0043565 (sequence-specific DNA binding, IDA from PMID:17446396) likely over-state a direct
@@ -30,50 +30,50 @@ transcription regulator / coregulator given current evidence.
 
 ## Asymmetric cell division and radial patterning (core BP)
 - Original cloning: scr mutant roots miss one cell layer due to disruption of the asymmetric
-  division generating cortex and endodermis. [PMID:8756724 "The scarecrow mutation results in roots that are missing one cell layer owing to the disruption of an asymmetric division that normally generates cortex and endodermis."] SCR deduced as a putative TF, expressed in cortex/endodermal initial and endodermal lineage. [PMID:8756724 "The deduced amino acid sequence of SCARECROW (SCR) suggests that it is a member of a novel family of putative transcription factors."]
+  division generating cortex and endodermis. [source: PMID:8756724 "The scarecrow mutation results in roots that are missing one cell layer owing to the disruption of an asymmetric division that normally generates cortex and endodermis."] SCR deduced as a putative TF, expressed in cortex/endodermal initial and endodermal lineage. [source: PMID:8756724 "The deduced amino acid sequence of SCARECROW (SCR) suggests that it is a member of a novel family of putative transcription factors."]
 - SCR acts cell-autonomously in the ACD; autoregulates its own expression; limits SHR movement.
-  [PMID:15314023 "we show that SCR acts cell-autonomously to control asymmetric cell division within the ground tissue. We provide evidence that SCR gene expression is under autoregulatory control, that SCR limits SHR movement"]
+  [source: PMID:15314023 "we show that SCR acts cell-autonomously to control asymmetric cell division within the ground tissue. We provide evidence that SCR gene expression is under autoregulatory control, that SCR limits SHR movement"]
 - Radial patterning common to root and shoot: scr loses ground-tissue layer in root, and starch
-  sheath in hypocotyl/stem. [PMID:10631180 "both hypocotyl and shoot inflorescence also have a radial pattern defect, loss of a normal starch sheath layer, and consequently are unable to sense gravity in the shoot."]
+  sheath in hypocotyl/stem. [source: PMID:10631180 "both hypocotyl and shoot inflorescence also have a radial pattern defect, loss of a normal starch sheath layer, and consequently are unable to sense gravity in the shoot."]
 - SHR/SCR/JKD/BIRDs throughout root growth control lineage identity, divisions and patterning.
-  [PMID:26494755 "the BIRDs and SCARECROW regulate lineage identity, positional signals, patterning, and formative divisions throughout Arabidopsis root growth. These transcription factors are postembryonic determinants of the ground tissue stem cells and their lineage."]
+  [source: PMID:26494755 "the BIRDs and SCARECROW regulate lineage identity, positional signals, patterning, and formative divisions throughout Arabidopsis root growth. These transcription factors are postembryonic determinants of the ground tissue stem cells and their lineage."]
 
 ## QC / stem-cell niche
 - SCR required for QC specification and maintenance of surrounding stem cells (UniProt FUNCTION,
   PMID:12569126). QC and stem cells specified by parallel PLT and SHR/SCR routes.
-  [PMID:29352064 "The QC and adjacent stem cells are specified by two parallel routes directed by the transcription factors PLETHORA (PLT) and SHORTROOT (SHR)/SCARECROW (SCR)"]
+  [source: PMID:29352064 "The QC and adjacent stem cells are specified by two parallel routes directed by the transcription factors PLETHORA (PLT) and SHORTROOT (SHR)/SCARECROW (SCR)"]
 
 ## Protein interactions (replace bare "protein binding")
 - SHR (Q9SZF7 / AT4G37650): direct heterodimer partner; central to function.
-  [PMID:17446396 "SCARECROW (SCR) blocks SHR movement by sequestering it into the nucleus through protein-protein interaction"]; structure [PMID:28211915 "the crystal structures of the SHR-SCR binary and JACKDAW (JKD)/IDD10-SHR-SCR ternary complexes ... form a head-to-head 1:1 heterodimer"]. Also Y2H confirmation [PMID:18500650 "we confirmed the protein-protein interaction between SHORT-ROOT (SHR) and SCARECROW (SCR)"].
+  [source: PMID:17446396 "SCARECROW (SCR) blocks SHR movement by sequestering it into the nucleus through protein-protein interaction"]; structure [source: PMID:28211915 "the crystal structures of the SHR-SCR binary and JACKDAW (JKD)/IDD10-SHR-SCR ternary complexes ... form a head-to-head 1:1 heterodimer"]. Also Y2H confirmation [source: PMID:18500650 "we confirmed the protein-protein interaction between SHORT-ROOT (SHR) and SCARECROW (SCR)"].
 - JKD (JACKDAW, Q700D2 / AT5G03150) and MGP (MAGPIE, Q9ZWA6 / AT1G03840): BIRD/IDD zinc-finger TFs;
   in the ternary complex JKD binds SHR (not SCR directly), but SHR-SCR-BIRD is the functional unit.
-  [PMID:17785527 "JACKDAW and MAGPIE ... act in a SHR-dependent feed-forward loop to regulate the range of action of SHORT-ROOT and SCARECROW"]
+  [source: PMID:17785527 "JACKDAW and MAGPIE ... act in a SHR-dependent feed-forward loop to regulate the range of action of SHORT-ROOT and SCARECROW"]
 - RBR1 (RETINOBLASTOMA-RELATED, Q9LKZ3): binds SCR directly via SCR's LxCxE motif (residues 295-299);
   this represses SHR-SCR target activation and constrains ACD to the niche.
-  [PMID:22921914 "Spatial restriction of these divisions requires physical binding of the stem cell regulator SCARECROW (SCR) by the RETINOBLASTOMA-RELATED (RBR) protein."]; [PMID:22921914 "this interaction depends on the LxCxE motif in SCR."] Mutation LQCAE->AQCAA abolishes RBR1 interaction (UniProt MUTAGEN 295-299).
+  [source: PMID:22921914 "Spatial restriction of these divisions requires physical binding of the stem cell regulator SCARECROW (SCR) by the RETINOBLASTOMA-RELATED (RBR) protein."]; [source: PMID:22921914 "this interaction depends on the LxCxE motif in SCR."] Mutation LQCAE->AQCAA abolishes RBR1 interaction (UniProt MUTAGEN 295-299).
 - AN3/GIF1 (AT5G26840): AN3/GIF coregulator complexes bind the SCR promoter region (SCR is a target,
-  not necessarily a direct physical SCR partner). [PMID:29352064 "AN3 complexes bind directly to the promoter regions of PLT1 as well as SCARECROW"] — the GOA "protein binding" with AN3 (PMID:29352064) reflects this regulatory relationship; treat cautiously.
+  not necessarily a direct physical SCR partner). [source: PMID:29352064 "AN3 complexes bind directly to the promoter regions of PLT1 as well as SCARECROW"] — the GOA "protein binding" with AN3 (PMID:29352064) reflects this regulatory relationship; treat cautiously.
 - GA2OX7 (Q9C6I4): a binary Y2H/interactome hit in the phytohormone protein network.
-  [PMID:32612234 "a systems-level map of the Arabidopsis phytohormone signalling network, consisting of more than 2,000 binary protein-protein interactions."] Large-scale interactome; biological significance for SCR unestablished — keep but non-core/over-annotated.
+  [source: PMID:32612234 "a systems-level map of the Arabidopsis phytohormone signalling network, consisting of more than 2,000 binary protein-protein interactions."] Large-scale interactome; biological significance for SCR unestablished — keep but non-core/over-annotated.
 - SCL23 (AT5G41920): redundant paralog with SCR in bundle-sheath fate; IGI partner.
-  [PMID:24517883 "SCR and SCL23 are expressed specifically in the BS cells and act redundantly in BS cell-fate specification"]
+  [source: PMID:24517883 "SCR and SCL23 are expressed specifically in the BS cells and act redundantly in BS cell-fate specification"]
 - Cell-type-specific complexes confirmed in vivo by FRET-FLIM (SHR, SCR, JKD higher-order complexes).
-  [PMID:28746306 "three fully functional fluorescently tagged cell fate regulators establish cell-type-specific interactions at endogenous expression levels and can form higher order complexes."]
+  [source: PMID:28746306 "three fully functional fluorescently tagged cell fate regulators establish cell-type-specific interactions at endogenous expression levels and can form higher order complexes."]
 
 ## Maintenance of protein location in nucleus (SHR sequestration)
 - SCR sequesters SHR in the endodermal nucleus, restricting SHR's intercellular movement to a single
-  cell layer. [PMID:17446396 "SCR ... sequestering it into the nucleus through protein-protein interaction and a safeguard mechanism that relies on a SHR/SCR-dependent positive feedback loop for SCR transcription."] This supports GO:0051457 (maintenance of protein location in nucleus) for the SHR target. Note: the GOA NOT|protein homodimerization (GO:0042803, PMID:17446396) records that SCR does NOT homodimerize (it heterodimerizes with SHR).
+  cell layer. [source: PMID:17446396 "SCR ... sequestering it into the nucleus through protein-protein interaction and a safeguard mechanism that relies on a SHR/SCR-dependent positive feedback loop for SCR transcription."] This supports GO:0051457 (maintenance of protein location in nucleus) for the SHR target. Note: the GOA NOT|protein homodimerization (GO:0042803, PMID:17446396) records that SCR does NOT homodimerize (it heterodimerizes with SHR).
 
 ## Gravitropism (shoot)
 - SCR = SGR1; endodermis/starch sheath is the site of gravity perception in shoots; scr/sgr1 lacks
-  shoot gravitropism. [PMID:10322541 "shoot gravitropism 1 (sgrl), which is allelic to scarecrow (scr) ... indicate that the endodermis is the site of gravity perception in shoots."] This is a downstream consequence of SCR's radial-patterning role (starch-sheath formation), not a distinct molecular function → non-core developmental/physiological output.
+  shoot gravitropism. [source: PMID:10322541 "shoot gravitropism 1 (sgrl), which is allelic to scarecrow (scr) ... indicate that the endodermis is the site of gravity perception in shoots."] This is a downstream consequence of SCR's radial-patterning role (starch-sheath formation), not a distinct molecular function → non-core developmental/physiological output.
 
 ## Leaf bundle sheath / redox
 - SCR + SCL23 + SHR control bundle-sheath cell fate; SCR involved in sugar transport in BS cells.
-  [PMID:24517883 "mutations in three GRAS family transcription factors, SHORT-ROOT (SHR), SCARECROW (SCR) and SCARECROW-LIKE 23 (SCL23), affect BS cell fate"] → bundle sheath cell fate specification, leaf development = non-core (tissue-specific developmental outputs).
+  [source: PMID:24517883 "mutations in three GRAS family transcription factors, SHORT-ROOT (SHR), SCARECROW (SCR) and SCARECROW-LIKE 23 (SCL23), affect BS cell fate"] → bundle sheath cell fate specification, leaf development = non-core (tissue-specific developmental outputs).
 - SCR coordinates root elongation, endodermal differentiation, redox homeostasis and oxidative
-  stress; scr accumulates ROS in the elongation zone (decreased Peroxidase 3). [PMID:34056773 "the scr mutant accumulated a higher level of reactive oxygen species (ROS) in the elongation zone, which is probably due to decreased expression of peroxidase gene 3"] → GO:0045454 cell redox homeostasis is acts_upstream_of_or_within (indirect, downstream physiological output), non-core.
+  stress; scr accumulates ROS in the elongation zone (decreased Peroxidase 3). [source: PMID:34056773 "the scr mutant accumulated a higher level of reactive oxygen species (ROS) in the elongation zone, which is probably due to decreased expression of peroxidase gene 3"] → GO:0045454 cell redox homeostasis is acts_upstream_of_or_within (indirect, downstream physiological output), non-core.
 
 ## Localization
 - Nucleus. UniProt SUBCELLULAR LOCATION: Nucleus. IDA nuclear localization in PMID:26494755 and
@@ -131,4 +131,4 @@ remains captured by the existing `proposed_new_terms` entry.
 
 ## 2026-12-04: re-review of REMOVE actions
 
-- GO:0043565 sequence-specific DNA binding (IDA, PMID:17446396) is now MARK_AS_OVER_ANNOTATED, not REMOVE. The removal said that later work found no detectable DNA binding by the SHR-SCR complex. The structure paper does not report such an assay; it argues from the structure [PMID:28211915 "there is no evidence for direct binding of SHR-SCR or other GRAS proteins to DNA"] [PMID:28211915 "We did not find any DNA-binding motifs in our structure of the SHR-SCR complex"], and the mobility-shift assay it describes is of the zinc fingers of MGP and JKD with and without the complex. The same paper has the complex on target genes through its partners [PMID:28211915 "Our structure analysis of the JKD-SHR-SCR complex further supports that SHR-SCR play a role as transcription cofactors, which bind to target genes indirectly via the interacting BIRD transcription factors (e.g. JKD)."]. PMID:17446396 is cached as its abstract only, so the assay the curator recorded was not read. The rows for the same term on the partner SHR (from PMID:16640459 and PMID:17446396) were already MARK_AS_OVER_ANNOTATED.
+- GO:0043565 sequence-specific DNA binding (IDA, PMID:17446396) is now MARK_AS_OVER_ANNOTATED, not REMOVE. The removal said that later work found no detectable DNA binding by the SHR-SCR complex. The structure paper does not report such an assay; it argues from the structure [source: PMID:28211915 "there is no evidence for direct binding of SHR-SCR or other GRAS proteins to DNA"] [source: PMID:28211915 "We did not find any DNA-binding motifs in our structure of the SHR-SCR complex"], and the mobility-shift assay it describes is of the zinc fingers of MGP and JKD with and without the complex. The same paper has the complex on target genes through its partners [source: PMID:28211915 "Our structure analysis of the JKD-SHR-SCR complex further supports that SHR-SCR play a role as transcription cofactors, which bind to target genes indirectly via the interacting BIRD transcription factors (e.g. JKD)."]. PMID:17446396 is cached as its abstract only, so the assay the curator recorded was not read. The rows for the same term on the partner SHR (from PMID:16640459 and PMID:17446396) were already MARK_AS_OVER_ANNOTATED.

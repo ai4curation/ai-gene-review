@@ -11,13 +11,9 @@ provider API keys configured), so this file is the research record.
 - Architecture: N-terminal RNase III nuclease domain (6..128) plus a C-terminal
   double-stranded RNA-binding domain (155..225); active sites at Asp45 and Glu117;
   Mg(2+)/metal ligands at 41, 114 and 117 [file:ECOLI/rnc/rnc-uniprot.txt].
-  [PMID:15699182 "E.coli RNase III functions as a homodimer, with the subunit polypeptide
-  (226 amino acids) containing an N-terminal nuclease domain and a C-terminal
-  dsRNA-binding domain (dsRBD)"]
+  [source: PMID:15699182 "E.coli RNase III functions as a homodimer, with the subunit polypeptide (226 amino acids) containing an N-terminal nuclease domain and a C-terminal dsRNA-binding domain (dsRBD)"]
 - This is the founding member of the RNase III superfamily, the bacterial counterpart of
-  Dicer and Drosha: [PMID:15699182 "E.coli RNase III is a member of a structurally
-  distinct superfamily that includes Dicer, a central enzyme in the mechanism of RNA
-  interference."]
+  Dicer and Drosha: [source: PMID:15699182 "E.coli RNase III is a member of a structurally distinct superfamily that includes Dicer, a central enzyme in the mechanism of RNA interference."]
 
 ## Core activity
 
@@ -25,61 +21,42 @@ A double-strand-specific endoribonuclease that cleaves duplex RNA, leaving
 5'-phosphate/3'-OH ends, and acts as a homodimer so that two half-sites form the
 composite catalytic centre.
 
-- [PMID:15699182 "Escherichia coli ribonuclease III (RNase III; EC 3.1.24) is a
-  double-stranded(ds)-RNA-specific endonuclease with key roles in diverse RNA
-  maturation and decay pathways."]
+- [source: PMID:15699182 "Escherichia coli ribonuclease III (RNase III; EC 3.1.24) is a double-stranded(ds)-RNA-specific endonuclease with key roles in diverse RNA maturation and decay pathways."]
 - End chemistry, measured directly:
-  [PMID:1091644 "Direct analysis shows that both activities cleave RNA chains to yield
-  5'-phosphate and 3'-hydroxyl termini."] The same preparation study separated the
+  [source: PMID:1091644 "Direct analysis shows that both activities cleave RNA chains to yield 5'-phosphate and 3'-hydroxyl termini."] The same preparation study separated the
   dsRNA-cleaving/T7-processing activity from a contaminating activity on the RNA strand of
-  DNA:RNA hybrids [PMID:1091644 "RNase III preparations contain three activities: one
-  which solubilizes stable RNA:RNA duplexes; one which solubilizes the RNA of DNA:RNA
-  hybrids; and one which processes the polycistronic mRNA of bacteriophage T7 in a manner
-  identical with sizing factor."], and UniProt records the resulting specificity as
+  DNA:RNA hybrids [source: PMID:1091644 "RNase III preparations contain three activities: one which solubilizes stable RNA:RNA duplexes; one which solubilizes the RNA of DNA:RNA hybrids; and one which processes the polycistronic mRNA of bacteriophage T7 in a manner identical with sizing factor."], and UniProt records the resulting specificity as
   "Digests double-stranded RNA formed within single-strand substrates, but not RNA-DNA
   hybrids" [file:ECOLI/rnc/rnc-uniprot.txt]. That separation is worth noting, because it
   is exactly the opposite of the Cas3 case reviewed alongside this gene: Cas3's hybrid
   activity is real, RNase III's is a contaminant.
-- Homodimer: [PMID:932008 "Chromatography on Sephadex G-100 is consistent with a
-  molecular weight of 50,000, suggesting that the native enzyme is a dimer."]
+- Homodimer: [source: PMID:932008 "Chromatography on Sephadex G-100 is consistent with a molecular weight of 50,000, suggesting that the native enzyme is a dimer."]
 - Two catalytic metal ions, by kinetics and by a two-metal-ion-specific inhibitor:
-  [PMID:15699182 "The measured Hill coefficient (n (H)) is 2.0 +/- 0.1, indicative of the
-  involvement of two Mg2+ ions in phosphodiester hydrolysis."]
+  [source: PMID:15699182 "The measured Hill coefficient (n (H)) is 2.0 +/- 0.1, indicative of the involvement of two Mg2+ ions in phosphodiester hydrolysis."]
 
 ## Biological roles
 
 **rRNA maturation** is the canonical one. RNase III makes the first cuts that liberate the
 16S and 23S precursors from the single 30S primary transcript.
 
-- [PMID:6364133 "RNase III makes the initial cleavages that excise Escherichia coli
-  precursor 16S and 23S rRNA from a single large primary transcript."]
+- [source: PMID:6364133 "RNase III makes the initial cleavages that excise Escherichia coli precursor 16S and 23S rRNA from a single large primary transcript."]
 - The requirement is absolute for 23S maturation but, strikingly, not for ribosome
-  function: [PMID:6364133 "In mutants deficient in RNase III, no species cleaved by RNase
-  III are detected and the processing of 23S rRNA precursors to form mature 23S rRNA fails
-  entirely."] and the aberrant subunits "function well enough to participate in protein
+  function: [source: PMID:6364133 "In mutants deficient in RNase III, no species cleaved by RNase III are detected and the processing of 23S rRNA precursors to form mature 23S rRNA fails entirely."] and the aberrant subunits "function well enough to participate in protein
   synthesis and permit cell growth". This is why an `rnc` null is viable (UniProt
   disruption phenotype: slower growth, extended 23S in the ribosome)
   [file:ECOLI/rnc/rnc-uniprot.txt].
 - In vivo cleavage of the rRNA precursor and of phage T7 early RNA from the same study:
-  [PMID:4587248 "RNase III cleavage seems to be part of the normal pathway for producing
-  at least the 16S and 23S ribosomal RNAs in vivo."] and
-  [PMID:4587248 "the normal pathway for producing the T7 early messenger RNAs in vivo
-  appears to involve endonucleolytic cleavage by RNase III"].
+  [source: PMID:4587248 "RNase III cleavage seems to be part of the normal pathway for producing at least the 16S and 23S ribosomal RNAs in vivo."] and
+  [source: PMID:4587248 "the normal pathway for producing the T7 early messenger RNAs in vivo appears to involve endonucleolytic cleavage by RNase III"].
 - A spatial dimension was added later: the 5' pre-rRNA leader associates with the
   nucleoid in an RNase III-dependent manner, and RNase III contributes to rapid rRNA
-  operon induction [PMID:23893733 "Moreover, RNase III plays a role in the rapid induction
-  of ribosomal operons during outgrowth and is essential in the absence of the
-  transcriptional regulator Fis, suggesting a linkage of transcription and RNA processing
-  for ribosomal operons in E. coli."]
+  operon induction [source: PMID:23893733 "Moreover, RNase III plays a role in the rapid induction of ribosomal operons during outgrowth and is essential in the absence of the transcriptional regulator Fis, suggesting a linkage of transcription and RNA processing for ribosomal operons in E. coli."]
 
 **mRNA decay and its own regulon.** RNase III cleavage at the 5' end of the `pnp`
 transcript is the committing step of that mRNA's turnover.
 
-- [PMID:3308454 "The transcripts covering pnp, the gene encoding polynucleotide
-  phosphorylase, are processed by ribonuclease III."] and
-  [PMID:3308454 "the sequence involved in the stabilization of the pnp mRNA is located at
-  the 5' end of the message and that the RNase III processing triggers the decay of the
-  transcripts downstream"]. The half-life goes from 1.5 min to more than 40 min in the
+- [source: PMID:3308454 "The transcripts covering pnp, the gene encoding polynucleotide phosphorylase, are processed by ribonuclease III."] and
+  [source: PMID:3308454 "the sequence involved in the stabilization of the pnp mRNA is located at the 5' end of the message and that the RNase III processing triggers the decay of the transcripts downstream"]. The half-life goes from 1.5 min to more than 40 min in the
   mutant, with an 11-fold rise in steady-state level, and PNPase is 10-fold
   over-expressed — i.e. RNase III cleavage is a quantitative regulator of gene expression,
   not merely a maturation step.
@@ -89,10 +66,7 @@ transcript is the committing step of that mRNA's turnover.
 **Regulation of the enzyme itself.** RNase III activity is dialled down by a protein
 partner and by growth state.
 
-- [PMID:19141481 "We show that YmdB functions by interacting with a site in the RNase III
-  catalytic region, that expression of YmdB is transcriptionally activated by both
-  cold-shock stress and the entry of cells into stationary phase, and that this activation
-  requires the sigma-factor-encoding gene, rpoS."]
+- [source: PMID:19141481 "We show that YmdB functions by interacting with a site in the RNase III catalytic region, that expression of YmdB is transcriptionally activated by both cold-shock stress and the entry of cells into stationary phase, and that this activation requires the sigma-factor-encoding gene, rpoS."]
 
 **Localization.** Cytoplasmic/cytosolic, loosely ribosome-associated
 [file:ECOLI/rnc/rnc-uniprot.txt]; detected in the cytosolic fraction by two independent
@@ -109,32 +83,19 @@ protein and is not encoded in the cas locus"
 What the literature actually establishes, in order of how close it gets to E. coli:
 
 1. **Type II crRNA maturation needs host RNase III — demonstrated in *Streptococcus
-   pyogenes*.** [PMID:21455174 "We show that tracrRNA directs the maturation of crRNAs by
-   the activities of the widely conserved endogenous RNase III and the CRISPR-associated
-   Csn1 protein; all these components are essential to protect S. pyogenes against
-   prophage-derived DNA."] The paper is explicit that this is a *host factor* being
-   recruited: [PMID:21455174 "Our study reveals a novel pathway of small guide RNA
-   maturation and the first example of a host factor (RNase III) required for bacterial
-   RNA-mediated immunity against invaders."] The organism is S. pyogenes, not E. coli.
+   pyogenes*.** [source: PMID:21455174 "We show that tracrRNA directs the maturation of crRNAs by the activities of the widely conserved endogenous RNase III and the CRISPR-associated Csn1 protein; all these components are essential to protect S. pyogenes against prophage-derived DNA."] The paper is explicit that this is a *host factor* being
+   recruited: [source: PMID:21455174 "Our study reveals a novel pathway of small guide RNA maturation and the first example of a host factor (RNase III) required for bacterial RNA-mediated immunity against invaders."] The organism is S. pyogenes, not E. coli.
 2. **The E. coli protein can do the job, in a heterologous host.** Karvelis et al.
    transplanted the *S. thermophilus* DGCC7710 CRISPR3 (type II) system into E. coli and
    compared `rnc+` and `rnc-` hosts:
-   [PMID:23535272 "To probe whether the E. coli RNase III is able to replace St-RNase III
-   in the crRNA processing and contribute to the St-CRISPR3-Cas mediated immunity in the
-   heterologous E. coli host, we performed pSP1 plasmid transformation assay in the rnc+
-   (E. coli RR1) and rnc- (E. coli HT115) strains"]. The result was conditional:
-   [PMID:23535272 "The rnc- strain carrying a wild-type CRISPR array became permissive for
-   pSP1 plasmid transformation while the rnc- strain carrying a minimal CRISPR array was
-   non-permissive to pSP1 transformation (Fig. 3B). This indicates that RNase III is not
-   necessary for the maturation of pre-crRNA containing a single CRISPR spacer."]
+   [source: PMID:23535272 "To probe whether the E. coli RNase III is able to replace St-RNase III in the crRNA processing and contribute to the St-CRISPR3-Cas mediated immunity in the heterologous E. coli host, we performed pSP1 plasmid transformation assay in the rnc+ (E. coli RR1) and rnc- (E. coli HT115) strains"]. The result was conditional:
+   [source: PMID:23535272 "The rnc- strain carrying a wild-type CRISPR array became permissive for pSP1 plasmid transformation while the rnc- strain carrying a minimal CRISPR array was non-permissive to pSP1 transformation (Fig. 3B). This indicates that RNase III is not necessary for the maturation of pre-crRNA containing a single CRISPR spacer."]
    UniProt records both halves of this as experimental findings of the entry: complementing
    the pre-crRNA processing defect of an S. pyogenes `rnc` deletion, and loss of
    plasmid immunity in E. coli HT115 [file:ECOLI/rnc/rnc-uniprot.txt].
 3. **E. coli K-12's own CRISPR system does not use RNase III.** E. coli K-12 has a type
    I-E system, in which the repeat cleavage is done by the Cas6e/CasE subunit of Cascade,
-   not by a host RNase: [PMID:23535272 "During the RNA maturation step in type I and type
-   III CRISPR systems, pre-crRNA is cleaved within the repeat sequence by Cas6
-   endonucleases."] UniProt makes the same point about the complementation experiment —
+   not by a host RNase: [source: PMID:23535272 "During the RNA maturation step in type I and type III CRISPR systems, pre-crRNA is cleaved within the repeat sequence by Cas6 endonucleases."] UniProt makes the same point about the complementation experiment —
    the E. coli strain used "does not have the corresponding CRISPR locus"
    [file:ECOLI/rnc/rnc-uniprot.txt].
 
@@ -178,8 +139,7 @@ substance. Three observations:
 3. **A substrate caveat worth recording.** The annoton's `substrates` is "pre-crRNA:tracrRNA
    double-stranded region", which is right, but the RNase III requirement is array-length
    dependent: a minimal single-spacer array matures without RNase III
-   [PMID:23535272 "This indicates that RNase III is not necessary for the maturation of
-   pre-crRNA containing a single CRISPR spacer."]. The route is therefore not an obligate
+   [source: PMID:23535272 "This indicates that RNase III is not necessary for the maturation of pre-crRNA containing a single CRISPR spacer."]. The route is therefore not an obligate
    step of every type II system's biogenesis, which is useful context for a module
    `notes` field.
 
@@ -226,9 +186,7 @@ The 23 GOA rows divide cleanly:
   RNA catabolic process (QuickGO annotation query on UniProtKB:P21513), so a bacterial
   endoribonuclease that makes the committing cleavage of an mRNA's turnover does
   conventionally get the term, and RNase III performs that cleavage itself rather than
-  merely being required for it [PMID:3308454 "the sequence involved in the stabilization
-  of the pnp mRNA is located at the 5' end of the message and that the RNase III
-  processing triggers the decay of the transcripts downstream"]. What stops it is the
+  merely being required for it [source: PMID:3308454 "the sequence involved in the stabilization of the pnp mRNA is located at the 5' end of the message and that the RNase III processing triggers the decay of the transcripts downstream"]. What stops it is the
   redundancy rule in CLAUDE.md: a QuickGO ancestor query on `GO:0006402` returns
   `GO:0010468` among its ancestors (via `GO:0010629` negative regulation of gene
   expression), and `GO:0010468` is already annotated to `rnc` by IBA. Proposing a

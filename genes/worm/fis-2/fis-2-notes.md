@@ -57,44 +57,44 @@ directly, so every existing annotation could be adjudicated without an UNDECIDED
 
 ### fis-2-specific role: minor pro-apoptotic / cell-death-execution function (KNOWN, minor)
 - This is the ONLY function experimentally demonstrated for fis-2 individually.
-  [PMID:18722182 "minor proapoptotic roles for drp-1 and fis-2, a homolog of human Fis1, are revealed in sensitized genetic backgrounds"]
+  [source: PMID:18722182 "minor proapoptotic roles for drp-1 and fis-2, a homolog of human Fis1, are revealed in sensitized genetic backgrounds"]
 - Acts downstream of the CED-3 caspase, independent of drp-1 and of CED-9, to eliminate
   mitochondria in dying cells.
-  [PMID:18722182 "downstream of the CED-3 caspase to promote elimination of mitochondria in dying cells, an event that could facilitate cell-death execution"]
-  [PMID:18722182 "reveal distinct roles for drp-1 and fis-2 as mediators of cell-death execution downstream of caspase activation"]
+  [source: PMID:18722182 "downstream of the CED-3 caspase to promote elimination of mitochondria in dying cells, an event that could facilitate cell-death execution"]
+  [source: PMID:18722182 "reveal distinct roles for drp-1 and fis-2 as mediators of cell-death execution downstream of caspase activation"]
 - Basis of the GOA IGI GO:0006915 apoptotic process annotation (genetic interaction with ced-3,
   WB:WBGene00000423). Note: minor, only in sensitized backgrounds; the fis-2 single mutant has
   only "minor" effects on cell corpses (UniProt DISRUPTION PHENOTYPE from PMID:18722182).
 
 ### Redundant role in orderly disposal of defective mitochondria / mitophagy (KNOWN, but only via the double mutant)
 - In PMID:24196833 the "Fis1 mutant" is the fis-1(tm1867); fis-2(gk414) double.
-  [PMID:24196833 "generating fis-1(tm1867); fis-2(gk414) and mff-1(tm2955); mff-2(tm3041) double mutants"]
+  [source: PMID:24196833 "generating fis-1(tm1867); fis-2(gk414) and mff-1(tm2955); mff-2(tm3041) double mutants"]
 - The double mutant accumulates large LGG-1 (worm LC3) autophagic aggregates containing
   mitochondrial remnants and DRP-1 under mitochondrial stress.
-  [PMID:24196833 "causing the formation of large aggregates containing LGG-1, DRP-1, and remnants of mitochondria"]
+  [source: PMID:24196833 "causing the formation of large aggregates containing LGG-1, DRP-1, and remnants of mitochondria"]
 - fis-2 is genetically part of the disposal pathway: a drp-1 fis-1 fis-2 triple mutant suppresses
   the aggregates, and a pink-1 fis-1 fis-2 triple mutant abolishes mitophagosome spots.
-  [PMID:24196833 "a drp-1 fis-1 fis-2 triple mutant strain also had reduced number and size of aggregates when treated with Paraquat"]
-  [PMID:24196833 "pink-1 single and pink-1 fis-1 fis-2 triple mutant animals had no colocalizing spots, as expected for a complete block of mitophagy"]
+  [source: PMID:24196833 "a drp-1 fis-1 fis-2 triple mutant strain also had reduced number and size of aggregates when treated with Paraquat"]
+  [source: PMID:24196833 "pink-1 single and pink-1 fis-1 fis-2 triple mutant animals had no colocalizing spots, as expected for a complete block of mitophagy"]
 - Model (family level, largely mammalian coIP): FIS1 is a MOM factor in the DRP-1/MAM fission
   complex acting at a late disposal step.
-  [PMID:24196833 "Fis1 is part of the MAM complex and contributes to a late stage of the removal process but is not required for entry of Drp1 into the MAM or fission"]
+  [source: PMID:24196833 "Fis1 is part of the MAM complex and contributes to a late stage of the removal process but is not required for entry of Drp1 into the MAM or fission"]
 
 ## NOT known / important negatives
 
 ### fis-2 is NOT required for mitochondrial fission in C. elegans (fis-2-specific negative)
 - The fis-2 SINGLE mutant (and the fis-1;fis-2 double) has wild-type mitochondrial morphology.
-  [PMID:24196833 "Our results show that fis-1 and fis-2 single and double mutants have wild-type mitochondrial morphologies, as also shown by others"]
+  [source: PMID:24196833 "Our results show that fis-1 and fis-2 single and double mutants have wild-type mitochondrial morphologies, as also shown by others"]
 - Fis1 homologues are not essential for fission or for DRP-1 recruitment in worm (Mff is the
   relevant recruiter; drp-1 the essential mechanochemical GTPase).
-  [PMID:24196833 "Mff and Fis1 are not essential for fission or for Drp1 recruitment to mitochondria in C. elegans"]
+  [source: PMID:24196833 "Mff and Fis1 are not essential for fission or for Drp1 recruitment to mitochondria in C. elegans"]
 - So the family-propagated GO:0000266 mitochondrial fission (IBA + IEA) is defensible only at
   the family/machinery level; it is NOT the core essential fission role in worm → non-core.
 
 ### fis-2 is NOT required for peroxisome fission in C. elegans (negative)
 - Fis1 mutants (= fis-1;fis-2 double) have normal punctate peroxisomes; only Mff/Drp1 loss gives
   tubular (fission-defective) peroxisomes.
-  [PMID:24196833 "showing punctate peroxisomes in wild-type and Fis1 mutants and tubular peroxisomes in drp-1 mutant and Mff double mutants"]
+  [source: PMID:24196833 "showing punctate peroxisomes in wild-type and Fis1 mutants and tubular peroxisomes in drp-1 mutant and Mff double mutants"]
 - GO:0016559 peroxisome fission (IBA) and GO:0005778 peroxisomal membrane (IBA/ISS/IEA) are
   family-level propagations with no direct worm support → non-core.
 

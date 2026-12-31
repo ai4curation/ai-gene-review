@@ -15,39 +15,39 @@ Key mechanistic facts (all grounded in local files below):
 1. **Its own synthesis is a polyamine sensor.** OAZ1 expression requires a programmed +1
    ribosomal frameshift whose efficiency rises with intracellular polyamine concentration,
    closing an autoregulatory circuit.
-   - [file:human/OAZ1/OAZ1-uniprot.txt "A ribosomal frameshift occurs between the codons for Ser-68 and Asp-69. An autoregulatory mechanism enables modulation of frameshifting according to the cellular concentration of polyamines."]
-   - [PMID:7813017 "A novel autoregulatory mechanism enables modulation of frameshifting according to the cellular concentration of polyamines."]
-   - [PMID:7813017 "The frameshift is +1 and occurs at the codon just preceding the terminator of the initiating frame."]
-   - [PMID:26443277 "The expression of AZ1 is induced by a unique ribosomal frameshifting mechanism in response to increased levels of intracellular polyamines"]
+   - [source: file:human/OAZ1/OAZ1-uniprot.txt "A ribosomal frameshift occurs between the codons for Ser-68 and Asp-69. An autoregulatory mechanism enables modulation of frameshifting according to the cellular concentration of polyamines."]
+   - [source: PMID:7813017 "A novel autoregulatory mechanism enables modulation of frameshifting according to the cellular concentration of polyamines."]
+   - [source: PMID:7813017 "The frameshift is +1 and occurs at the codon just preceding the terminator of the initiating frame."]
+   - [source: PMID:26443277 "The expression of AZ1 is induced by a unique ribosomal frameshifting mechanism in response to increased levels of intracellular polyamines"]
 
 2. **It binds ODC monomers and inhibits ODC activity.** AZ1 binds one ODC monomer,
    sterically occluding formation of the catalytically active ODC homodimer and disrupting
    the substrate-binding site. This is the "ornithine decarboxylase inhibitor activity"
    molecular function.
-   - [file:human/OAZ1/OAZ1-uniprot.txt "Binds to ODC monomers, inhibiting the assembly of the"] (continues: "functional ODC homodimer")
-   - [PMID:26443277 "the binding of AZ1 to ODC occludes the binding of a second molecule of ODC to form the active homodimer"]
-   - [PMID:26443277 "the binding of AZ1 disrupts the substrate binding site of ODC"]
-   - [PMID:17900240 "Measurements of the ODC activity and ODC degradation assay reveal that ODCp inhibits AZ1 function as efficiently as AZI both in vitro and in vivo."] (this paper assays AZ1 function directly via ODC activity/degradation readouts)
+   - [source: file:human/OAZ1/OAZ1-uniprot.txt "Binds to ODC monomers, inhibiting the assembly of the"] (continues: "functional ODC homodimer")
+   - [source: PMID:26443277 "the binding of AZ1 to ODC occludes the binding of a second molecule of ODC to form the active homodimer"]
+   - [source: PMID:26443277 "the binding of AZ1 disrupts the substrate binding site of ODC"]
+   - [source: PMID:17900240 "Measurements of the ODC activity and ODC degradation assay reveal that ODCp inhibits AZ1 function as efficiently as AZI both in vitro and in vivo."] (this paper assays AZ1 function directly via ODC activity/degradation readouts)
 
 3. **It targets ODC for ubiquitin-independent 26S-proteasomal degradation.** AZ1 binding
    induces a conformational change in ODC that exposes its C-terminus for recognition by
    the 26S proteasome; degradation is ubiquitin-independent.
-   - [PMID:26443277 "AZ1 is not only essential for the degradation of ODC, it also shortens the half-life of ODC from the basal level of 1.5 hours to approximately 15 minutes"]
-   - [PMID:26443277 "ODC is degraded by the 26S proteasome in an ubiquitin-independent manner"]
-   - [PMID:26443277 "the binding of AZ1 to ODC causes a global conformational change of ODC and renders its C-terminal region flexible, therefore exposing this region for degradation by the 26S proteasome"]
-   - [file:human/OAZ1/OAZ1-uniprot.txt "targets the monomers for ubiquitin-"] (continues: "independent proteolytic destruction by the 26S proteasome")
+   - [source: PMID:26443277 "AZ1 is not only essential for the degradation of ODC, it also shortens the half-life of ODC from the basal level of 1.5 hours to approximately 15 minutes"]
+   - [source: PMID:26443277 "ODC is degraded by the 26S proteasome in an ubiquitin-independent manner"]
+   - [source: PMID:26443277 "the binding of cAZ1 to ODC causes a global conformational change of ODC and renders its C-terminal region flexible, therefore exposing this region for degradation by the 26S proteasome."]
+   - [source: file:human/OAZ1/OAZ1-uniprot.txt "targets the monomers for ubiquitin-"] (continues: "independent proteolytic destruction by the 26S proteasome")
 
 4. **It inhibits cellular polyamine uptake/transport.** Beyond regulating synthesis, AZ1
    downregulates polyamine import and stimulates excretion.
-   - [file:human/OAZ1/OAZ1-uniprot.txt "Also inhibits cellular uptake of polyamines by inactivating the polyamine uptake transporter."]
-   - [PMID:26443277 "AZ1 inhibits polyamine uptake into the cells and stimulates excretion of polyamine out of the cell"]
+   - [source: file:human/OAZ1/OAZ1-uniprot.txt "Also inhibits cellular uptake of polyamines by inactivating the polyamine uptake transporter."]
+   - [source: PMID:26443277 "AZ1 inhibits polyamine uptake into the cells and stimulates excretion of polyamine out of the cell"]
 
 5. **It is itself antagonized by antizyme inhibitors (AZIN1/AZIN2).** Antizyme inhibitors
    bind AZ1, disrupt the AZ1–ODC interaction, and release active ODC. AZIN2 (ODCp) is a
    catalytically dead ODC paralogue that acts as an antizyme inhibitor.
-   - [PMID:17900240 "we report that human ODCp is a novel AZI (AZIN2)"]
-   - [PMID:17900240 "we show that ODCp binds AZ1-3"]
-   - [file:human/OAZ1/OAZ1-uniprot.txt "Interacts with AZIN2; this interaction disrupts the interaction between the antizyme and ODC1"]
+   - [source: PMID:17900240 "we report that human ODCp is a novel AZI (AZIN2)"]
+   - [source: PMID:17900240 "we show that ODCp binds AZ1-3"]
+   - [source: file:human/OAZ1/OAZ1-uniprot.txt "Interacts with AZIN2; this interaction disrupts the interaction between the antizyme and ODC1"]
 
 ## Localization
 
@@ -61,7 +61,7 @@ per PAN-GO/IBA. Reactome places the ODC-regulation reactions in the cytosol.
   of astroprincin and validated by co-IP. This is the basis of the GO:0005515 IPI from
   PMID:30312582. It reflects a physical interaction, not a distinct catalytic/regulatory
   function of OAZ1.
-  - [PMID:30312582 "Yeast two-hybrid screening revealed several interactive partners, of which ornithine decarboxylase antizyme-1, NEEP21 (NSG1), and ADAM10 were validated by coimmunoprecipitation."]
+  - [source: PMID:30312582 "Yeast two-hybrid screening revealed several interactive partners, of which ornithine decarboxylase antizyme-1, NEEP21 (NSG1), and ADAM10 were validated by coimmunoprecipitation."]
 - **AGTR1 (angiotensin II receptor type 1, P30556)**: OAZ1 appears as a prey in a
   systematic GPCR interactome (MaMTH) screen; basis of the IntAct GO:0005515 IPI from
   PMID:28298427. High-throughput physical interaction; the paper does not discuss OAZ1

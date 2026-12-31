@@ -5,7 +5,7 @@
 
 ## Function
 - Threonine dehydratase/deaminase EC 4.3.1.19: "Reaction=L-threonine = 2-oxobutanoate + NH4(+); Xref=Rhea:RHEA:22108," [UniProt:O94634]; PLP cofactor; isoleucine inhibits, valine activates (by similarity).
-- S. pombe enzyme characterised biochemically [PMID:4698209 "Biosynthetic threonine deaminase (TD) from Schizosaccharomyces pombe has been partially purified from crude extracts"; "TD showed marked stimulation by pyridoxal phosphate"; "the natural feedback inhibitor, l-isoleucine"; "l-Valine was found to reverse isoleucine inhibition"]. This regulatory behaviour matches S. cerevisiae Ilv1. Note this 1973 work used extracts; the assignment of the activity to SPBC1677.03c is by the PomBase curator.
+- S. pombe enzyme characterised biochemically [source: PMID:4698209 "Biosynthetic threonine deaminase (TD) from Schizosaccharomyces pombe has been partially purified from crude extracts"] [source: PMID:4698209 "TD showed marked stimulation by pyridoxal phosphate"] [source: PMID:4698209 "the natural feedback inhibitor, l-isoleucine"] [source: PMID:4698209 "l-Valine was found to reverse isoleucine inhibition"]. This regulatory behaviour matches S. cerevisiae Ilv1. Note this 1973 work used extracts; the assignment of the activity to SPBC1677.03c is by the PomBase curator.
 
 ## Localization
 - Predicted mitochondrial transit peptide (FT TRANSIT 1..?) and Mitochondrion by similarity to P00927 [UniProt:O94634].

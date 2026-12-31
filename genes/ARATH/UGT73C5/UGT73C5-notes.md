@@ -28,8 +28,7 @@ PMID:16214889 has full text) and the curated UniProt record.
   donor-level activity (UDP-glucose) is considered ancestral to the node; the acceptor
   specificities are treated as member-specific.
 - Paralogs: UGT73C5 is one of seven UGT73C genes, six in a tandem array on chromosome 2
-  [PMID:16214889 "UGT73C5 belongs to a clade of seven genes, six of which are found in a
-  tandem repeat on chromosome 2"]; UGT73C6 is 87% identical [PMID:16214889].
+  [source: PMID:16214889 "UGT73C5 belongs to a clade of seven genes, six of which are found in a tandem repeat on chromosome 2"]; UGT73C6 is 87% identical [PMID:16214889].
 
 Implication for transfer: only UDP-glucosyltransferase activity is phylogenetically
 grounded for UGT73C-cluster relatives in other subfamilies (e.g. SF229). The

@@ -8,43 +8,27 @@ followed by its provenance.
 
 - Rat type VIII adenylyl cyclase (AC8), 1248 aa, cloned from rat brain; two cassettes of six TM
   helices each followed by a cytosolic nucleotide cyclase domain (C1, C2), the canonical
-  transmembrane AC topology [PMID:8163524 "The open reading frame encodes a 1248-amino acid protein
-  predicted to have two sets of six transmembrane spans and two putative nucleotide binding domains
-  as is characteristic of other mammalian adenylyl cyclases"].
+  transmembrane AC topology [source: PMID:8163524 "The open reading frame encodes a 1248-amino acid protein predicted to have two sets of six transmembrane spans and two putative nucleotide binding domains as is characteristic of other mammalian adenylyl cyclases"].
 - Family: adenylyl cyclase class-4/guanylyl cyclase family; PANTHER PTHR45627:SF1 (adenylate
   cyclase type 8) within PTHR45627 (UniProt DR lines).
 - Splice variants VIII-A/B/C differ in an extracellular glycosylated loop and a cytoplasmic segment;
-  all are Ca2+/CaM stimulated [PMID:8557635 "Adenylyl cyclase activity of each of the variants is
-  stimulated by Ca2+/calmodulin and the EC50 for activation of type VIII-C is one fourth of that for
-  either type VIII-A or -B"].
+  all are Ca2+/CaM stimulated [source: PMID:8557635 "Adenylyl cyclase activity of each of the variants is stimulated by Ca2+/calmodulin and the EC50 for activation of type VIII-C is one fourth of that for either type VIII-A or -B"].
 
 ## Catalytic activity and regulation
 
-- Ca2+/calmodulin-stimulated adenylate cyclase (ATP -> cAMP + PPi; EC 4.6.1.1) [PMID:8163524
-  "Adenylyl cyclase activity in membranes prepared from type VIII-transformed cells is stimulated up
-  to 40-fold by the addition of Ca2+/calmodulin (EC50 = 53 nM calmodulin)"]. Gs-alpha synergises in
-  membranes [PMID:8163524 "The addition of activated recombinant alpha subunit of Gs synergistically
-  increases the Ca2+/calmodulin-stimulated activity"], but in intact neurons AC8 behaves as a "pure"
-  Ca2+ sensor [PMID:18448650 "In contrast, AC8 is a pure Ca sensor. It is neither stimulated by G(s)
-  nor inhibited by G(i)."].
+- Ca2+/calmodulin-stimulated adenylate cyclase (ATP -> cAMP + PPi; EC 4.6.1.1) [source: PMID:8163524 "Adenylyl cyclase activity in membranes prepared from type VIII-transformed cells is stimulated up to 40-fold by the addition of Ca2+/calmodulin (EC50 = 53 nM calmodulin)"]. Gs-alpha synergises in
+  membranes [source: PMID:8163524 "The addition of activated recombinant alpha subunit of Gs synergistically increases the Ca2+/calmodulin-stimulated activity"], but in intact neurons AC8 behaves as a "pure"
+  Ca2+ sensor [source: PMID:18448650 "In contrast, AC8 is a pure Ca sensor. It is neither stimulated by G(s) nor inhibited by G(i)."].
 - Two CaM-binding sites: an N-terminal 1-5-8-14 motif and a C-terminal IQ-like motif; the IQlm
   confers CaM binding and autoinhibition; Ca2+-CaM disrupts an N/C-terminal autoinhibitory
-  interaction [PMID:19305019 "we propose that the IQlm alone, and not the majority of the C2b, imparts
-  CaM binding and autoinhibitory functions"; "We additionally find that the N and C termini of AC8
-  interact, which is an association specifically abrogated by fully Ca(2+)-bound, but not
-  Ca(2+)-free, CaM"].
+  interaction [source: PMID:19305019 "we propose that the IQlm alone, and not the majority of the C2b, imparts CaM binding and autoinhibitory functions"] [source: PMID:19305019 "We additionally find that the N and C termini of AC8 interact, which is an association specifically abrogated by fully Ca(2+)-bound, but not Ca(2+)-free, CaM"].
 - Selectively stimulated by capacitative (store-operated) Ca2+ entry in non-excitable cells; needs
-  lipid-raft/caveolar residence [PMID:11744699 "residence of Ca(2+)-sensitive adenylyl cyclases in
-  caveolae is essential but not sufficient for regulation by CCE"]; Orai1/STIM1 reconstitute this
-  [PMID:19171672 "we expressed Orai1 and STIM1 in HEK293 cells and saw a robust increment in CCE, and
-  a proportional increase in CCE-stimulated AC8 activity"]; direct N-terminal Orai1 binding
-  [PMID:22494970 "we have identified a direct interaction between the amino termini of
-  Ca(2+)-stimulated AC8 and Orai1, the pore component of SOC channels"].
-- In excitable cells, activated by Ca2+ entry through L-type channels [PMID:24086669 "In these cells,
-  AC8 was activated by Ca(2+) entry through L-type voltage-gated channels following depolarisation"].
+  lipid-raft/caveolar residence [source: PMID:11744699 "residence of Ca(2+)-sensitive adenylyl cyclases in caveolae is essential but not sufficient for regulation by CCE"]; Orai1/STIM1 reconstitute this
+  [source: PMID:19171672 "we expressed Orai1 and STIM1 in HEK293 cells and saw a robust increment in CCE, and a proportional increase in CCE-stimulated AC8 activity"]; direct N-terminal Orai1 binding
+  [source: PMID:22494970 "we have identified a direct interaction between the amino termini of Ca(2+)-stimulated AC8 and Orai1, the pore component of SOC channels"].
+- In excitable cells, activated by Ca2+ entry through L-type channels [source: PMID:24086669 "In these cells, AC8 was activated by Ca(2+) entry through L-type voltage-gated channels following depolarisation"].
 - Negative feedback: AKAP79/150 binds AC8 and recruits PKA, which phosphorylates Ser-112
-  [PMID:20410303; PMID:22976297 "By site-directed mutagenesis we identify Ser-112 as an essential
-  residue for direct PKA phosphorylation of AC8"]. PP2A (catalytic + scaffold subunits) binds the
+  [source: PMID:22976297 "By site-directed mutagenesis we identify Ser-112 as an essential residue for direct PKA phosphorylation of AC8"] (PMID:20410303). PP2A (catalytic + scaffold subunits) binds the
   AC8 N-terminus, antagonised by Ca2+/CaM [PMID:16258073].
 - Acute Gi/o-coupled mu-opioid receptor activation inhibits and chronic activation superactivates
   AC8 via Gbetagamma [PMID:16186630].

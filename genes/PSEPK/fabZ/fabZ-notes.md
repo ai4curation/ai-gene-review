@@ -1,8 +1,7 @@
 # fabZ curation notes
 
 - Reviewed UniProt accession Q88MG9 records the general FabZ reaction
-  [file:PSEPK/fabZ/fabZ-uniprot.txt,
-  "Reaction=a (3R)-hydroxyacyl-[ACP] = a (2E)-enoyl-[ACP] + H2O;"].
+  [source: file:PSEPK/fabZ/fabZ-uniprot.txt "Reaction=a (3R)-hydroxyacyl-[ACP] = a (2E)-enoyl-[ACP] + H2O;"].
 - The exact ACP dehydratase term, fatty-acid biosynthesis, and cytoplasmic
   localization are accepted; generic hydro-lyase activity is replaced by the
   exact term.

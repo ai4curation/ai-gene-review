@@ -68,8 +68,7 @@ was whether rolling up to the class loses real specificity.
 4. **The "folic acid catabolic" enzyme does not act on folic acid.** The
    PTHR30575 root node gives GO:0046657 to *E. coli* AbgAB and, by TreeGrafter,
    to 9,602 proteins; AbgAB is a p-aminobenzoyl-glutamate hydrolase for which
-   "Folic acid and a variety of dipeptides served as poor substrates"
-   (PMID:20190044). The same root node also carries a dipeptidase IBD seeded only
+   [source: PMID:20190044 "Folic acid and a variety of dipeptides served as poor substrates"]. The same root node also carries a dipeptidase IBD seeded only
    by mammalian PM20D2 (a β-alanyl-lysine dipeptidase), which descends to AbgAB;
    PAINT already blocks the folate terms in opisthokonts with an IKR, so animal
    PM20D2 carries NOT rows. Even the *E. coli* "growth on folic acid" that led to

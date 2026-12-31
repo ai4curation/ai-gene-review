@@ -44,22 +44,14 @@ been dropped from the review and `status` is now `COMPLETE`.
 
 ### Literature
 
-- Lamason et al. 2005 [PMID:16357253 "golden encodes a putative cation exchanger slc24a5
-  (nckx5) that localizes to an intracellular membrane, likely the melanosome or its
-  precursor."] golden mutants have fewer, smaller, less dense melanosomes; human SLC24A5 is
+- Lamason et al. 2005 [source: PMID:16357253 "golden encodes a putative cation exchanger slc24a5 (nckx5) that localizes to an intracellular membrane, likely the melanosome or its precursor."] golden mutants have fewer, smaller, less dense melanosomes; human SLC24A5 is
   "functional in zebrafish".
-- Yousaf et al. 2020 [PMID:32274888 "Similar to morphants, homozygous slc24a5ko mutants had
-  significantly reduced melanin content and pigmentation."] Full text (PMC7269830): wild-type
+- Yousaf et al. 2020 [source: PMID:32274888 "Similar to morphants, homozygous slc24a5ko mutants had significantly reduced melanin content and pigmentation."] Full text (PMC7269830): wild-type
   slc24a5 mRNA rescues morphants; OCA6 variants do not.
-- Tsetskhladze et al. 2012 [PMID:23071798 "the A111T polymorphism into slc24a5 (golden)
-  abolished mRNA rescue of the respective mutant phenotypes"]. Open access, full text read.
-- Human NCKX5: exchanger activity measured, partly trans-Golgi network [PMID:18166528 "Using a
-  heterologous expression system, we confirm for the first time that NCKX5 possesses the
-  predicted exchanger activity."]; only trans-Golgi network in MNT1 cells [PMID:29981211 "Our
-  results show that NCKX5 is not a PM resident and is exclusively located in the TGN."];
+- Tsetskhladze et al. 2012 [source: PMID:23071798 "the A111T polymorphism into slc24a5 (golden) abolished mRNA rescue of the respective mutant phenotypes"]. Open access, full text read.
+- Human NCKX5: exchanger activity measured, partly trans-Golgi network [source: PMID:18166528 "Using a heterologous expression system, we confirm for the first time that NCKX5 possesses the predicted exchanger activity."]; only trans-Golgi network in MNT1 cells [source: PMID:29981211 "Our results show that NCKX5 is not a PM resident and is exclusively located in the TGN."];
   in melanosome proteomes [PMID:17081065]; reaches mature melanosomes via HPS complexes
-  [PMID:23364476]; activity not detectable in mouse pigment cells [PMID:27093457 "we could not
-  unambiguously detect any NCKX5 activity."].
+  [PMID:23364476]; activity not detectable in mouse pigment cells [source: PMID:27093457 "we could not unambiguously detect any NCKX5 activity."].
 
 ### Curation gap
 
@@ -107,8 +99,7 @@ agreed with all actions and found every quote verbatim and every id live. Change
 it: the GO:0006874 propagation block now reads as a clean non-core transfer (no failure mode);
 the membrane row's reason no longer claims the Golgi rows entail membrane, and the
 trans-Golgi network membrane row was added; "functionally interchangeable" was corrected to
-partial rescue by human cDNA [PMID:23071798 "partial rescue of the golden phenotype by human
-alleles of SLC24A5"]; PMID:9007256 is the Kelsh et al. 1996 screen, not an slc45a2 paper; the
+partial rescue by human cDNA [source: PMID:23071798 "partial rescue of the golden phenotype by human alleles of SLC24A5"]; PMID:9007256 is the Kelsh et al. 1996 screen, not an slc45a2 paper; the
 MGI Slc24a5 pigmentation rows are ISO from human data; the HPS delivery of NCKX5 to melanosomes
 is a proposal from mouse BLOC mutants; the REMOVE now quotes the Ca2+ flux result and flags
 the seed as read at abstract level; substrates and the Na+ and K+ transport processes were

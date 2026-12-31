@@ -6,11 +6,8 @@ paralog of DNAJB1. J-domain at residues 2-70.
 ## Core function: HSP70 co-chaperone (class B J-protein)
 - UniProt FUNCTION: "Probable chaperone. Stimulates ATP hydrolysis and the folding of unfolded
   proteins mediated by HSPA1A/B (in vitro) (PubMed:24318877)."
-- [PMID:36264506 "DNAJ/HSP40 co-chaperones are integral to the chaperone network, bind client
-  proteins and recruit them to HSP70 for folding."]
-- [PMID:36264506 "DNAJB chaperones recognize misfolded client proteins and recruit HSP70 proteins.
-  The DNAJB-client complex stimulates HSP70 ATP hydrolysis which then facilities the refolding of
-  the client"]
+- [source: PMID:36264506 "DNAJ/HSP40 co-chaperones are integral to the chaperone network, bind client proteins and recruit them to HSP70 for folding."]
+- [source: PMID:36264506 "DNAJB chaperones recognize misfolded client proteins and recruit HSP70 proteins. The DNAJB-client complex stimulates HSP70 ATP hydrolysis which then facilities the refolding of the client"]
 - GOA: GO:0001671 ATPase activator activity IDA PMID:24318877 — the experimentally supported core MF
   (stimulates HSP70 ATP hydrolysis).
 - GOA: GO:0051087 protein-folding chaperone binding IPI to HSPA1A/HSPA1B (P0DMV8/P0DMV9, P17066) —
@@ -18,16 +15,14 @@ paralog of DNAJB1. J-domain at residues 2-70.
 
 ## Localization
 - Cytosol: UniProt "Cytoplasm" (PMID:18837411); HPA IDA cytosol; GOA cytosol IDA PMID:21231916.
-- Z disc / sarcomere: [PMID:36264506 "DNAJB4 normally localizes to the Z-disc and was absent from
-  muscle and fibroblasts of affected patients"] — IDA PMID:36264506 GO:0030018 Z disc. Genuine.
+- Z disc / sarcomere: [source: PMID:36264506 "DNAJB4 normally localizes to the Z-disc and was absent from muscle and fibroblasts of affected patients"] — IDA PMID:36264506 GO:0030018 Z disc. Genuine.
 - Plasma membrane / cell membrane: from OPRM1 (mu opioid receptor) C-tail interaction
   (PMID:16542645, yeast two-hybrid + in vitro). Membrane association is indirect (via client).
 - Nucleoplasm: HPA IDA only; weak, not central.
 
 ## Disease: chaperonopathy / myopathy
-- [PMID:36264506 "Loss of function variants in DNAJB4 cause a myopathy with early respiratory failure"]
-- [PMID:36264506 "DNAJB4 knockout muscle and myotubes had myofibrillar disorganization and
-  accumulated Z-disc proteins and protein chaperones."] — implies role in myofibril/Z-disc maintenance.
+- "Loss of function variants in DNAJB4 cause a myopathy with early respiratory failure" (PMID:36264506)
+- [source: PMID:36264506 "DNAJB4 knockout muscle and myotubes had myofibrillar disorganization and accumulated Z-disc proteins and protein chaperones."] — implies role in myofibril/Z-disc maintenance.
 - R25Q variant: loss of function in chaperone-mediated protein folding (UniProt VARIANT note).
 
 ## Interactions (high-throughput / specific)

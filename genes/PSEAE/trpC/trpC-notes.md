@@ -6,13 +6,9 @@ In P. aeruginosa TrpC is a monofunctional IGPS (no fused PRAI domain; 278 aa).
 ## Literature (no deep-research provider available; own reading)
 
 - Gerth et al. 2012 (abstract only; no PMC full text): purified PaIGPS
-  characterised [PMID:22555873 "PaIGPS was expressed heterologously in
-  Escherichia coli, and purified with high yields."], with the highest turnover
-  of any characterised IGPS [PMID:22555873 "has the highest turnover number of any
-  characterized IGPS (k (cat) = 11.1 ± 0.1 s(-1))"]. A trpC deletion reduced
-  fitness in synthetic CF sputum [PMID:22555873 "deleting the gene for PaIGPS
-  reduces the fitness of P. aeruginosa strain PAO1 in synthetic cystic fibrosis
-  sputum"].
+  characterised [source: PMID:22555873 "PaIGPS was expressed heterologously in Escherichia coli, and purified with high yields."], with the highest turnover
+  of any characterised IGPS [source: PMID:22555873 "has the highest turnover number of any characterized IGPS (k (cat) = 11.1 ± 0.1 s(-1))"]. A trpC deletion reduced
+  fitness in synthetic CF sputum [source: PMID:22555873 "deleting the gene for PaIGPS reduces the fitness of P. aeruginosa strain PAO1 in synthetic cystic fibrosis sputum"].
 - The PseudoCAP IMP for GO:0000162 is coded from the deletion; the abstract
   reports a fitness defect in sputum medium, not a tryptophan auxotrophy, so the
   IMP observation as stated in the abstract is indirect for the process. The

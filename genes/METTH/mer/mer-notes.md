@@ -20,18 +20,14 @@ PMID:10891279 (Mer structures). PMID:9006047 and PMID:18487331 already cached.
 
 - Purified from strain Delta H; reduces methylene- to methyl-H4MPT with F420 as
   the specific cosubstrate; reversible, reduction favoured; single ~35 kDa
-  subunit; no flavin, no Fe-S [PMID:2298726 "The enzyme catalyzes the reduction of
-  5,10-methylene- to 5-methyltetrahydromethanopterin."; "The electron carrier
-  coenzyme F420 is specifically used as the cosubstrate."; "The active enzyme does
-  not contain a flavin prosthetic group or iron-sulfur clusters"].
+  subunit; no flavin, no Fe-S [source: PMID:2298726 "The enzyme catalyzes the reduction of 5,10-methylene- to 5-methyltetrahydromethanopterin."] [source: PMID:2298726 "The electron carrier coenzyme F420 is specifically used as the cosubstrate."] [source: PMID:2298726 "The active enzyme does not contain a flavin prosthetic group or iron-sulfur clusters"].
 - Gene cloned and sequenced from Delta H; monocistronic transcript, rising to a
   maximum at mid-exponential growth [PMID:8522533].
 - Strain Marburg enzyme: specific for F420H2 (NADH, NADPH, reduced viologens
   inactive); colourless, no flavin or iron; ternary-complex mechanism; Km
   CH2=H4MPT 0.3 mM, F420H2 3 uM; kcat 3600 s-1; oxygen-stable [PMID:2379499].
 - Binds Blue Sepharose competitively with F420, not with NAD, NADP, FAD, FMN
-  [PMID:1696553 "Binding was competitive with coenzyme F420 rather than with NAD,
-  NADP, FAD, FMN, AMP, ADP and ATP."].
+  [source: PMID:1696553 "Binding was competitive with coenzyme F420 rather than with NAD, NADP, FAD, FMN, AMP, ADP and ATP."].
 - M. kandleri Mer: same F420 specificity, no prosthetic group, ternary complex,
   salt-activated [PMID:1953299].
 - Rhea: RHEA:21144, 5-methyl-5,6,7,8-tetrahydromethanopterin + oxidized coenzyme
@@ -45,9 +41,7 @@ PMID:10891279 (Mer structures). PMID:9006047 and PMID:18487331 already cached.
 - Crystal structures of M. kandleri Mer and "M. thermoautotrophicum" Mer (tMer):
   TIM barrel with three insertions; F420 and methylene-H4MPT sites postulated in a
   cleft; most similar to FMN-dependent bacterial luciferase, but Mer lacks a
-  prosthetic group [PMID:10891279 "It is composed of identical 35-40 kDa subunits
-  and lacks a prosthetic group."; "It is surprising that Mer is structurally most
-  similar to a bacterial FMN-dependent luciferase"].
+  prosthetic group [source: PMID:10891279 "It is composed of identical 35-40 kDa subunits and lacks a prosthetic group."] [source: PMID:10891279 "It is surprising that Mer is structurally most similar to a bacterial FMN-dependent luciferase"].
 - So the structural kinship with luciferase does not bring flavin or O2 chemistry:
   Mer transfers a hydride directly from F420H2 to methylene-H4MPT, ternary complex.
 

@@ -70,6 +70,9 @@ sys.exit(1 if phase and phase in args else 0)
     term_helper = tmp_path / "scripts/term_validate.sh"
     shutil.copyfile(ROOT / "scripts/term_validate.sh", term_helper)
     term_helper.chmod(0o755)
+    shards_helper = tmp_path / "scripts/in_shards.sh"
+    shutil.copyfile(ROOT / "scripts/in_shards.sh", shards_helper)
+    shards_helper.chmod(0o755)
     log = tmp_path / "calls.jsonl"
     result = subprocess.run(
         [just, recipe], cwd=tmp_path, capture_output=True, text=True,

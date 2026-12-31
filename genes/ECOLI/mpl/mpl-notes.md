@@ -5,11 +5,11 @@
 - No deep-research file; notes from cached publications, UniProt and web search. FEBA fitness fetch failed.
 
 ## Function
-- Discovered by homology to murC; recycles intact murein tripeptide (accounts for >30% of new wall synthesis); null mutant lacks activity but is viable [PMID:8808921 "A null mutant totally lacked activity but was viable, showing that the enzyme is not essential for growth."].
-- Purified His-tagged Mpl: accepts tri-, tetra- and pentapeptides with similar efficiency; L-Lys in place of DAP reduces efficiency [PMID:17384195 "Mpl was found to accept tri-, tetra-, and pentapeptides as substrates in vitro with similar efficiencies"; "Replacement of meso-diaminopimelic acid by L-Lys resulted in a significant decrease in the catalytic efficacy."]. In vivo, mpl/ldcA mutants show tetra- and pentapeptides are also directly reused.
+- Discovered by homology to murC; recycles intact murein tripeptide (accounts for >30% of new wall synthesis); null mutant lacks activity but is viable [source: PMID:8808921 "A null mutant totally lacked activity but was viable, showing that the enzyme is not essential for growth."].
+- Purified His-tagged Mpl: accepts tri-, tetra- and pentapeptides with similar efficiency; L-Lys in place of DAP reduces efficiency [source: PMID:17384195 "Mpl was found to accept tri-, tetra-, and pentapeptides as substrates in vitro with similar efficiencies"] [source: PMID:17384195 "Replacement of meso-diaminopimelic acid by L-Lys resulted in a significant decrease in the catalytic efficacy."]. In vivo, mpl/ldcA mutants show tetra- and pentapeptides are also directly reused.
 - Kinetics: Km 0.25 mM UDP-MurNAc, 0.1 mM tripeptide, kcat 290 min-1; Mg2+ required (UniProt, ECO:0000269 PubMed:17384195).
 - Barreteau et al. 2008 review (web full text): "Mpl participates in the recycling of peptidoglycan by adding the tripeptide l-Ala-γ-d-Glu-meso-A2pm onto UDP-MurNAc."
-- Binds ppGpp in ITC as part of a ppGpp-affinity capture screen [PMID:30559427 "Such isotherms were seen in titrations of GmpA, Mpl, Gnd"]; regulatory consequence for Mpl not established.
+- Binds ppGpp in ITC as part of a ppGpp-affinity capture screen [source: PMID:30559427 "Such isotherms were seen in titrations of GmpA, Mpl, Gnd"]; regulatory consequence for Mpl not established.
 
 ## Location
 - Cytoplasmic (substrates UDP-MurNAc and ATP are cytoplasmic; recovered peptide imported by AmpG / released by AmpD in the cytoplasm). UniProt has an unevidenced "SUBCELLULAR LOCATION: Secreted." line, which drives an IEA to extracellular region (GO:0005576) - a source error.

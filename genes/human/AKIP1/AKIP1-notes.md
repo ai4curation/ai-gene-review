@@ -15,7 +15,7 @@ informative ways:
 
 **AKIP1 is not an AKAP despite its name.** It binds the PKA *catalytic* subunit's N-terminal A helix,
 not the RII regulatory subunit:
-[PMID:15630084 "The interaction was localized to the A helix (residues 14-39) of the C subunit and to the carboxyl terminus of AKIP1."]
+[source: PMID:15630084 "The interaction was localized to the A helix (residues 14-39) of the C subunit and to the carboxyl terminus of AKIP1."]
 
 **The PDZ rows have a sequence basis.** AKIP1 ends **…F-P-V**, a class II PDZ-binding motif
 (Φ-x-Φ-COOH). Caveat recorded: the fragmentomics paper never names AKIP1 in its text (data are
@@ -28,7 +28,7 @@ and PDZ domains. Competitive?
 
 `GO:1901222` regulation of **non-canonical** NF-κB (IEA, InterPro IPR033214). But the mechanism is
 PKA phosphorylation of **p65 Ser-276** — the canonical subunit:
-[PMID:20562110 "attenuated PKA-dependent phosphorylation of p65 on Ser-276"]
+[source: PMID:20562110 "attenuated PKA-dependent phosphorylation of p65 on Ser-276"]
 
 Non-canonical NF-κB runs through NIK, p100 processing and RelB. InterPro's own description of
 IPR033214 talks about p65 colocalization and never mentions the non-canonical pathway, so the
@@ -38,9 +38,9 @@ variants that repress or enhance.
 
 ## Recorded, not added
 
-Mitochondrial localization: [PMID:23319652 "AKIP1 is preferentially localized to interfibrillary mitochondria and up-regulated in this cardiac mitochondrial subpopulation on ischemic injury."]
+Mitochondrial localization: [source: PMID:23319652 "AKIP1 is preferentially localized to interfibrillary mitochondria and up-regulated in this cardiac mitochondrial subpopulation on ischemic injury."]
 — shown in **rat** myocytes, curated for **no** species (mouse Akip1 has only nuclear terms), and the
-paper itself notes [PMID:23319652 "Because there is only 70% homology between the mouse and human AKIP1a"].
+paper itself notes [source: PMID:23319652 "Because there is only 70% homology between the mouse and human AKIP1a"].
 Transfer isn't safe → knowledge gap, not NEW.
 
 Rac1 (PMID:17227220) and β-catenin (PMID:30936461) binding: single studies each → questions.

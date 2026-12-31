@@ -25,8 +25,7 @@ host epithelial physiology.
 
 - Catalytic Zn²⁺: coordinated by His185, His189, His195; catalytic Glu186
   (active site His-Glu-X-X-His … His "zincin/metzincin" motif). [UniProt Q03023
-  FT ACT_SITE 186; BINDING 185/189/195 Zn] [PMID:8253063 EMBO J 1993, crystal
-  structure: "two-domain protein with a calcium binding parallel beta roll motif"]
+  FT ACT_SITE 186; BINDING 185/189/195 Zn] [source: PMID:8253063 "two-domain protein with a calcium binding parallel beta roll motif"] (EMBO J 1993, crystal structure)
 - Binds 8 Ca²⁺ per subunit and 1 Zn²⁺ per subunit. [UniProt Q03023 COFACTOR]
 - C-terminal β-roll formed by hemolysin-type (RTX) Ca-binding repeats (FT REPEAT
   341–354, 355–367, 368–385; PROSITE PS00330 HEMOLYSIN_CALCIUM). The Ca²⁺-loaded
@@ -47,9 +46,7 @@ host epithelial physiology.
 - AprA degrades free **monomeric flagellin** (the TLR5/FLS2 ligand) but not
   polymeric flagellin in the flagellum, so the bacterium evades pattern-recognition
   receptor detection while keeping motility.
-  [PMID:21901099 Bardoel 2011, "AprA effectively degrades the TLR5 ligand
-  monomeric flagellin, while polymeric flagellin (involved in bacterial motility)
-  and TLR5 itself resist degradation"]
+  [source: PMID:21901099 "AprA effectively degrades the TLR5 ligand monomeric flagellin, while polymeric flagellin (involved in bacterial motility) and TLR5 itself resist degradation"] (Bardoel 2011)
   ["by degrading the ligand for TLR5 and FLS2, P. aeruginosa escapes recognition
   by the innate immune systems of both mammals and plants"]
 - `aprA` mutants give >100-fold enhanced TLR5 activation. [PMID:21901099]
@@ -64,9 +61,7 @@ host epithelial physiology.
 - AprA degrades human C1s and C2; complement inhibition mechanism is **cleavage of
   C2**; blocks C3b deposition via the classical and lectin (not alternative)
   pathways; blocks neutrophil phagocytosis/killing and C5a formation.
-  [PMID:22131330 Laarman 2012, "AprA specifically blocked C3b deposition via the
-  classical and lectin pathways, whereas the alternative pathway was not affected";
-  "the mechanism of action for complement inhibition is cleavage of C2"]
+  [source: PMID:22131330 "AprA specifically blocked C3b deposition via the classical and lectin pathways, whereas the alternative pathway was not affected"] (Laarman 2012) [source: PMID:22131330 "the mechanism of action for complement inhibition is cleavage of C2"]
 - Basis for GO:0045959 (neg. reg. complement, classical) and GO:0001869 (neg. reg.
   complement, lectin), both IDA.
 
@@ -74,9 +69,7 @@ host epithelial physiology.
 - Purified AP proteolytically activates ENaC by cleaving the **γ-subunit**,
   increasing basal Na⁺ current in human bronchial epithelia (CF and non-CF);
   proposed to reduce airway-surface-liquid volume / mucociliary clearance in CF.
-  [PMID:22859302 Butterworth 2012, "This activation was mapped to the γ-subunit of
-  ENaC"; "an increase in basal ENaC current and a loss of trypsin-inducible ENaC
-  current, consistent with sustained activation of ENaC"]
+  [source: PMID:22859302 "This activation was mapped to the γ-subunit of ENaC"] (Butterworth 2012) [source: PMID:22859302 "an increase in basal ENaC current and a loss of trypsin-inducible ENaC current, consistent with sustained activation of ENaC"]
 - Basis for GO:0010765 (positive regulation of sodium ion transport, IDA) and a
   second experimental confirmation of peptidase activity (GO:0008233, IDA).
 

@@ -40,9 +40,7 @@ function.
   lacks the HECT domain that performs the catalysis.
 
 ### Closest characterised relative: D. melanogaster Herc4
-- Jiang et al. 2019 [PMID:30925584 "Through co-IP experiments, we found either RCC
-  repeat domain or the HECT domain is sufficient to mediate its binding to Smo
-  (Figure 2C–D)."] Herc4 is a HECT E3 ligase that ubiquitinates Smoothened and
+- Jiang et al. 2019 [source: PMID:30925584 "Through co-IP experiments, we found either RCC repeat domain or the HECT domain is sufficient to mediate its binding to Smo (Figure 2C–D)."] Herc4 is a HECT E3 ligase that ubiquitinates Smoothened and
   negatively regulates Hh signalling. The ligase and Hh-regulation functions
   need the HECT domain and are not transferred. RLD-mediated Smo binding is a
   hypothesis for the fragment only (suggested experiment), not an annotation.

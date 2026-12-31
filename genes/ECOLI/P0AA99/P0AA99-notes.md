@@ -6,13 +6,8 @@ P0AA99 is the experimentally characterised exemplar of the YafK/LdtF/DpaA
 hydrolase subfamily (PANTHER PTHR36699:SF1) used to ground the hydrolysis step
 of the tether-remodeling module. Two independent studies establish its core
 activity. It is a murein hydrolase that cleaves Lpp from peptidoglycan
-[PMID:33941679, "Here, using genetic and biochemical approaches, we show that
-LdtF (formerly yafK), a newly identified paralog of l,d-transpeptidases in E.
-coli, is a murein hydrolytic enzyme that catalyzes cleavage of Lpp from the PG
-sacculus."], and the independent DpaA study reports the same reaction
-[PMID:33947763, "We now show that LdtF hydrolyzes the Lpp-peptidoglycan linkage,
-detaching Lpp from peptidoglycan, and have renamed LdtF to peptidoglycan
-meso-diaminopimelic acid protein amidase A (DpaA)."]. The core molecular
+[source: PMID:33941679 "Here, using genetic and biochemical approaches, we show that LdtF (formerly yafK), a newly identified paralog of l,d-transpeptidases in E. coli, is a murein hydrolytic enzyme that catalyzes cleavage of Lpp from the PG sacculus."], and the independent DpaA study reports the same reaction
+[source: PMID:33947763 "We now show that LdtF hydrolyzes the Lpp-peptidoglycan linkage, detaching Lpp from peptidoglycan, and have renamed LdtF to peptidoglycan meso-diaminopimelic acid protein amidase A (DpaA)."]. The core molecular
 function is therefore a peptidoglycan L,D-endopeptidase (GO:0061785), with the
 precise tether-hydrolysis chemistry still lacking a dedicated GO term.
 

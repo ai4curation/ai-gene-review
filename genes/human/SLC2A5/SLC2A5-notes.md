@@ -17,7 +17,7 @@ Na+/proton coupling and no energy input**. It is the principal apical
   activity is the symmetric facilitated reaction "D-fructose(out) = D-fructose(in)"
   (Rhea:RHEA:60372) [P22732 UniProt].
 - The original cloning paper called GLUT5 a "cytochalasin B-sensitive glucose
-  carrier" [PMID:1695905 "the GLUT5 protein is a cytochalasin B-sensitive glucose carrier"],
+  carrier" [source: PMID:1695905 "the GLUT5 protein is a cytochalasin B-sensitive glucose carrier"],
   but this was superseded: human GLUT5 expressed in Xenopus oocytes "exhibits
   selectivity for fructose transport ... with a Km of 6 mM" and "fructose transport
   by GLUT5 is not inhibited by cytochalasin B" [PMID:1634504]. Glucose handling is

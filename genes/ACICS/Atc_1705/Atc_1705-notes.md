@@ -7,13 +7,11 @@
   (`file:ACIF2/AFE_1792/AFE_1792-bioinformatics/RESULTS.md`). SQR activity is a strong
   orthology inference, but the protein has not been assayed.
 - A. caldus has several SQR copies, and their functional assignments rest on gene context
-  [PMID:21687411 "the high similarity plus the conservation of gene context observed with A.
-  ferrooxidans strongly suggests similar functional properties"]. That paper's sqr-1/sqr-2
+  [source: PMID:21687411 "the high similarity plus the conservation of gene context observed with A. ferrooxidans strongly suggests similar functional properties"]. That paper's sqr-1/sqr-2
   numbering refers to strain ATCC 51756 and could not be mapped to the SM-1 locus tag here.
   Other SM-1 SQR-family paralogs: Atc_1437, Atc_2423, Atc_2601.
 - A 2026 study overexpressed and knocked out "SQR" in A. caldus and reported better chalcocite
-  bioleaching [PMID:42031311 "In chalcocite bioleaching, the SQR overexpression strain enhanced
-  sulfur metabolism and thereby increased the extraction of copper ions."]. Only the abstract
+  bioleaching [source: PMID:42031311 "In chalcocite bioleaching, the SQR overexpression strain enhanced sulfur metabolism and thereby increased the extraction of copper ions."]. Only the abstract
   is available, so the locus and strain could not be matched to Atc_1705. It is not used as
   annotation support.
 - PANTHER places this protein in PTHR43755:SF1, while its ortholog B7JBP8 is in

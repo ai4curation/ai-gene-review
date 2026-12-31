@@ -27,7 +27,7 @@ Sodium-dependent transport is mediated by conserved Na+ binding residues at posi
 
 ### MDMA Binding Site Conservation
 
-Edsinger and Dolen (2018) performed phylogenetic and sequence analysis to demonstrate that the SERT transmembrane domain binding pocket for MDMA shows conservation of key residues across vertebrate and invertebrate species, including *O. bimaculoides* [PMID:30245101, "the evolutionary conservation of the serotonin transporter (SERT, encoded by the Slc6A4 gene) binding site of MDMA in the O. bimaculoides genome"]. The octopus SERT is confirmed as orthologous to human SLC6A4 based on phylogenetic analysis [PMID:30245101].
+Edsinger and Dolen (2018) performed phylogenetic and sequence analysis to demonstrate that the SERT transmembrane domain binding pocket for MDMA shows conservation of key residues across vertebrate and invertebrate species, including *O. bimaculoides* [source: PMID:30245101 "the evolutionary conservation of the serotonin transporter (SERT, encoded by the Slc6A4 gene) binding site of MDMA in the O. bimaculoides genome"]. The octopus SERT is confirmed as orthologous to human SLC6A4 based on phylogenetic analysis [PMID:30245101].
 
 ### Structural Context from Human SERT
 
@@ -54,7 +54,7 @@ MDMA (3,4-methylenedioxymethamphetamine) binds to SERT and reverses its transpor
 The landmark study by Edsinger and Dolen (2018) demonstrated that MDMA induces prosocial behavior in *O. bimaculoides*, an otherwise asocial and solitary species [PMID:30245101]:
 
 - **Experimental paradigm:** A three-chambered social approach task was used, with one chamber containing a novel conspecific in a perforated container
-- **Key finding:** MDMA-treated octopuses spent significantly more time in the social proximity zone near the novel conspecific compared to saline controls [PMID:30245101, "MDMA enhances acute prosocial behaviors in Octopus bimaculoides"]
+- **Key finding:** MDMA-treated octopuses spent significantly more time in the social proximity zone near the novel conspecific compared to saline controls [source: PMID:30245101 "MDMA enhances acute prosocial behaviors in Octopus bimaculoides"]
 - **Behavioral changes:** MDMA-treated octopuses exhibited extensive ventral surface tactile exploration of the social stimulus, a behavior not seen in controls
 - **Dose-dependent:** The effects were observed after bath application of MDMA at doses comparable to those used in rodent studies
 
@@ -64,7 +64,7 @@ This study provided the first evidence that pharmacological manipulation of sero
 
 Serotonin is an evolutionarily ancient neurotransmitter present in cephalopod nervous systems with multiple established roles:
 
-1. **Learning and memory:** Serotonin modulates synaptic plasticity in the octopus vertical lobe (VL), the primary learning and memory center. Stern-Mentch et al. (2022) confirmed the presence of 5-HT in the VL and identified its role as a neuromodulator of both short- and long-term synaptic plasticity at the MSFL-to-AM synapse [PMID:35107842, "5-HT, octopamine, dopamine and nitric oxide modulate short- and long-term VL synaptic plasticity"].
+1. **Learning and memory:** Serotonin modulates synaptic plasticity in the octopus vertical lobe (VL), the primary learning and memory center. Stern-Mentch et al. (2022) confirmed the presence of 5-HT in the VL and identified its role as a neuromodulator of both short- and long-term synaptic plasticity at the MSFL-to-AM synapse [source: PMID:35107842 "5-HT, octopamine, dopamine and nitric oxide modulate short- and long-term VL synaptic plasticity"].
 
 2. **Behavioral modulation in cephalopods:** Antidepressants acting on the serotonergic system (SSRIs like fluoxetine and SNRIs like venlafaxine) affect burying/camouflage behavior in juvenile cuttlefish (*Sepia officinalis*) at environmentally relevant concentrations, suggesting the serotonergic system broadly regulates innate behaviors in cephalopods [PMID:31610357].
 
@@ -87,7 +87,7 @@ In vertebrates, SLC6A4 is expressed in serotonergic neurons of the raphe nuclei 
 
 ### Deep Conservation of Serotonergic Social Circuits
 
-The central finding of Edsinger and Dolen (2018) is that the role of serotonergic neurotransmission in regulating social behaviors is conserved across more than 500 million years of evolution, despite massive divergence in brain organization between cephalopods and vertebrates [PMID:30245101, "the neural mechanisms subserving social behaviors exist in O. bimaculoides and indicate that the role of serotonergic neurotransmission in regulating social behaviors is evolutionarily conserved"].
+The central finding of Edsinger and Dolen (2018) is that the role of serotonergic neurotransmission in regulating social behaviors is conserved across more than 500 million years of evolution, despite massive divergence in brain organization between cephalopods and vertebrates [source: PMID:30245101 "the neural mechanisms subserving social behaviors exist in O. bimaculoides and indicate that the role of serotonergic neurotransmission in regulating social behaviors is evolutionarily conserved"].
 
 This is particularly remarkable because:
 - Octopus and human lineages diverged over 500 million years ago

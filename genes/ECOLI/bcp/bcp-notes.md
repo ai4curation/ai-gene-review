@@ -11,7 +11,7 @@
 
 ## Peroxiredoxin Family Classification
 
-BCP belongs to the BCP/PrxQ subfamily of peroxiredoxins. Based on PubMed article retrieval, Nelson et al. (2011) [PMID:21287625 "existence and location of the resolving cysteine vary in some subfamilies (e.g., Prx5) to a greater degree than previously appreciated"] established the PREX classification system defining six Prx subfamilies: AhpC/Prx1, BCP/PrxQ, Prx5, Prx6, Tpx, and AhpE. E. coli BCP is a founding member of the BCP/PrxQ subfamily.
+BCP belongs to the BCP/PrxQ subfamily of peroxiredoxins. Based on PubMed article retrieval, Nelson et al. (2011) [source: PMID:21287625 "existence and location of the resolving cysteine vary in some subfamilies (e.g., Prx5) to a greater degree than previously appreciated"] established the PREX classification system defining six Prx subfamilies: AhpC/Prx1, BCP/PrxQ, Prx5, Prx6, Tpx, and AhpE. E. coli BCP is a founding member of the BCP/PrxQ subfamily.
 
 Note on nomenclature: UniProt states "Belongs to the peroxiredoxin family. BCP/PrxQ subfamily." The PREX database (Soito et al. 2011, PMID:21036863) formally classifies Prx subfamilies. BCP/PrxQ is distinct from Prx5, though both can function as atypical 2-Cys Prxs.
 
@@ -99,3 +99,12 @@ The BioReason deep research file is reasonable but has several issues:
 - GO:0008379 (thioredoxin peroxidase activity) appears twice: IBA and IDA. Both are appropriate.
 - GO:0005829 (cytosol) appears twice from two independent IDA studies. Both are valid.
 - GO:0140824 (thioredoxin-dependent peroxiredoxin activity) is more specific than GO:0008379 and represents the EC 1.11.1.24 reaction.
+
+
+## PANTHER 19.0 IBA Phylogenetic Context Audit (2026-12-23)
+
+- Generated `bcp-phylo.yaml` (`PTHR42801:SF4`, leaf `PTN000841000`, 156 aa; family review `interpro/panther/PTHR42801/PTHR42801-review.yaml` assessed `COHERENT`).
+- Restored GOA `supporting_entities` and added `propagation_review` + verbatim `bcp-phylo.yaml` and `PTHR42801-review.yaml` quotes across all 4 `IBA` rows:
+  - `GO:0008379` (`MODIFY` -> `GO:0140824`, `TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`, matching the `IDA` row on `GO:0008379` and `DOT5`/`bcp1`/`PRDX1` precedent for the obsoleted term) and `GO:0005737` (`ACCEPT`, `NO_FAILURE_CORE`, noting `TAIR:locus:2092135` `PrxQ` is plastid-targeted in plants while bacterial `Bcp` is cytosolic): `self_seed: true`, `target_in_seed_clade: true` (MRCA `PTN000074138`, LUCA speciation).
+  - `GO:0034599` (`KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`) and `GO:0045454` (`KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`): single fungal seed `SGD:S000001272` (`DOT5`, `target_in_seed_clade: false`, 35% identity over 142 aligned columns); transfer as non-core holds across coherent `PTHR42801`.
+- Replaced obsolete `GO:0008379` in `core_functions[1].molecular_function` with current `GO:0140824` (`thioredoxin-dependent peroxiredoxin activity`), while preserving `existing_annotations[0].review.summary` quoted by `PTHR42801-review.yaml`.

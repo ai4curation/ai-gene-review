@@ -7,14 +7,10 @@ E-utilities returned HTTP 500 on 2026-11-05, so the search was limited to the
 cached publications (grep of `publications/` for EftM/PA4178).
 
 - PA4178 is EftM, the EF-Tu-modifying enzyme. Purified enzyme trimethylates
-  EF-Tu Lys5 with SAM [PMID:26677219 "An in vitro methyltransferase assay was
-  employed to show that, in the presence of SAM, EftM directly trimethylates
-  EF-Tu."]
-- Exclusively Lys5, distributive [PMID:26677219 "EftM exclusively methylates at
-  lysine 5 of EF-Tu in a distributive manner"].
+  EF-Tu Lys5 with SAM [source: PMID:26677219 "An in vitro methyltransferase assay was employed to show that, in the presence of SAM, EftM directly trimethylates EF-Tu."]
+- Exclusively Lys5, distributive [source: PMID:26677219 "EftM exclusively methylates at lysine 5 of EF-Tu in a distributive manner"].
 - Thermolabile, which explains why the modification appears at 25 but not at
-  37 degrees C [PMID:26677219 "Irreversible protein unfolding at 37 °C was
-  observed"].
+  37 degrees C [source: PMID:26677219 "Irreversible protein unfolding at 37 °C was observed"].
 - G50R (clinical isolate PAHM23) abolishes SAM binding and activity.
 - Trimethylated EF-Tu binds the host platelet-activating factor receptor and is
   linked to adhesion and invasion (introduction of PMID:26677219, citing earlier

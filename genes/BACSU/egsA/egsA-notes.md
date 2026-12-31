@@ -21,12 +21,10 @@
 ## Enzyme activity (well supported)
 
 - Recombinant AraM is a homodimeric, Ni2+-dependent G1P dehydrogenase
-  [PMID:18558723 "the purified protein forms a homodimer that reversibly reduces
-  dihydroxyacetone phosphate (DHAP) to glycerol-1-phosphate (G1P) in a
-  NADH-dependent manner"].
+  [source: PMID:18558723 "the purified protein forms a homodimer that reversibly reduces dihydroxyacetone phosphate (DHAP) to glycerol-1-phosphate (G1P) in a NADH-dependent manner"].
 - Kinetics favour the reductive (biosynthetic) direction: UniProt, from
   PMID:18558723, gives KM 8.1 uM for DHAP and 16 uM for NADH, versus 1370 uM
-  for G1P [file:BACSU/egsA/egsA-uniprot.txt "KM=1370 uM for G1P"].
+  for G1P [source: file:BACSU/egsA/egsA-uniprot.txt "KM=1370 uM for G1P"].
 - Cofactor: prefers NADH; NADPH also used [UniProt "Prefers NADH over NADPH as
   coenzyme."]. Ni2+ only; no activity with Zn2+, Mg2+, Mn2+ etc. Strictly G1P,
   not G3P, in the reverse direction.
@@ -36,9 +34,7 @@
 ## In vivo role: what is and is not shown
 
 - Guldan 2008 propose a lipid role from the enzymology plus an araM knockout
-  [PMID:18558723 "On the basis of these findings and the analysis of an araM
-  knockout mutant, we propose that AraM generates G1P for the synthesis of
-  phosphoglycerolipids in Gram-positive bacterial species"]. The knockout data
+  [source: PMID:18558723 "On the basis of these findings and the analysis of an araM knockout mutant, we propose that AraM generates G1P for the synthesis of phosphoglycerolipids in Gram-positive bacterial species"]. The knockout data
   are not visible in the cached abstract.
 - Guldan 2011 [PMID:21761520] show PcrB makes heptaprenylglyceryl phosphate
   (HepGP) from G1P in Bacillales; Linde 2016 [PMID:27226549] name G1PDH and
@@ -65,8 +61,7 @@
 - egsA/araM is the 5th gene of the araABDLMNPQ-abfA operon, induced by
   L-arabinose and repressed by glucose and AraR [PMID:9084180;
   PMID:10417639].
-- It is not needed for arabinose use [PMID:9084180 "araL, araM, araN, araP,
-  araQ and abfA are not essential for L-arabinose utilization"]. There is no
+- It is not needed for arabinose use [source: PMID:9084180 "araL, araM, araN, araP, araQ and abfA are not essential for L-arabinose utilization"]. There is no
   biochemical link between G1P/DHAP chemistry and arabinose catabolism, and no
   arabinose-related GO term is proposed. Why a lipid-precursor enzyme is
   co-regulated with arabinose catabolism is unknown (knowledge gap).
@@ -103,7 +98,7 @@ on two things that are demonstrated and one structural observation.
    wording, not a refinement of it.
 2. **Direction is demonstrated without reference to any downstream lipid.**
    KM 8.1 uM for DHAP and 16 uM for NADH against 1370 uM for G1P
-   [file:BACSU/egsA/egsA-uniprot.txt "KM=8.1 uM for DHAP", "KM=1370 uM for G1P"],
+   [source: file:BACSU/egsA/egsA-uniprot.txt "KM=8.1 uM for DHAP"] [source: file:BACSU/egsA/egsA-uniprot.txt "KM=1370 uM for G1P"],
    i.e. about 170-fold against the oxidative side. The enzyme is a reductase that
    forms glycerophosphate.
 3. **Comparator check (per CLAUDE.md's `NEW`/convention guidance, applied here to
@@ -130,12 +125,9 @@ GO:0000121, GO:0120536) and no process term at any level, while GO:0046167
 
 Also verified in this pass: neither `egsA` nor `araM` occurs anywhere in the
 Komazin 2025 full text [PMID:40626731], so its screen is silent on EgsA rather
-than counter-evidence; the hits are stated as [PMID:40626731 "Only pcrB, yvoF,
-and ypjA fully suppressed TLR2 activity, indicating these genes are strictly
-required for Ac-LP synthesis."]. The Rieche 2026 second-G1P-route statement is
+than counter-evidence; the hits are stated as [source: PMID:40626731 "Only pcrB, yvoF, and ypjA fully suppressed TLR2 activity, indicating these genes are strictly required for Ac-LP synthesis."]. The Rieche 2026 second-G1P-route statement is
 the authors' reading of Caforio et al. 2018, not new data here
-[PMID:42286214 "At present, there is no other mechanism of G1P biosynthesis
-known"]. Guldan 2008, Sa-Nogueira 1997, Mota 1999, Guldan 2011, Linde 2016,
+[source: PMID:42286214 "At present, there is no other mechanism of G1P biosynthesis known"]. Guldan 2008, Sa-Nogueira 1997, Mota 1999, Guldan 2011, Linde 2016,
 Palyzova 2022 and the lipid-divide review remain abstract-only in the cache, so
 the araM knockout result is still unverified.
 

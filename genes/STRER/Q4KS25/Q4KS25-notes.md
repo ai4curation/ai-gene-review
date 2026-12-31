@@ -30,10 +30,7 @@
   the authors cloned and sequenced the beta-tubulin genes from S. stercoralis
   and S. ratti, then developed a single-worm beta-tubulin genotyping protocol
   for polymorphisms at codons 167, 198 and 200
-  [PMID:16309677 The beta-tubulin genes of two Strongyloides species., "Our
-  genotyping test allows the identification of polymorphisms at codons 167,
-  198, and 200 in the Strongyloides beta-tubulin gene, thus enabling survey for
-  BZ resistant genotypes."]. The abstract connects Q4KS25 to Strongyloides
+  [source: PMID:16309677 "Our genotyping test allows the identification of polymorphisms at codons 167, 198, and 200 in the Strongyloides beta-tubulin gene, thus enabling survey for BZ resistant genotypes."] (The beta-tubulin genes of two Strongyloides species). The abstract connects Q4KS25 to Strongyloides
   benzimidazole-resistance marker surveillance, but it does not assay Q4KS25
   protein for GTPase activity, microtubule polymerization or benzimidazole
   binding.

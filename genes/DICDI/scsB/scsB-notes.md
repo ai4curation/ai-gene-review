@@ -19,9 +19,9 @@ Started 2026-11-18, as a follow-up to the evolutionary reviews of the succinyl-C
 ## UniProt record (entry version 139)
 
 - Reviewed entry SUCB2_DICDI, protein existence level 3 (inferred from homology). The entry cites only the two genome papers.
-- Every functional statement carries the HAMAP rule MF_03221 as its evidence; none is experimental. [file:DICDI/scsB/scsB-uniprot.txt "GTP-specific succinyl-CoA synthetase functions in the citric acid cycle (TCA), coupling the hydrolysis of succinyl-CoA to the synthesis of GTP"]
-- [file:DICDI/scsB/scsB-uniprot.txt "Heterodimer of an alpha and a beta subunit. The beta subunit determines specificity for GTP."]
-- [file:DICDI/scsB/scsB-uniprot.txt "This protein may be expected to contain an N-terminal transit peptide but none has been predicted."] The record has a CHAIN 1..420 and no TRANSIT feature.
+- Every functional statement carries the HAMAP rule MF_03221 as its evidence; none is experimental. [source: file:DICDI/scsB/scsB-uniprot.txt "GTP-specific succinyl-CoA synthetase functions in the citric acid cycle (TCA), coupling the hydrolysis of succinyl-CoA to the synthesis of GTP"]
+- [source: file:DICDI/scsB/scsB-uniprot.txt "Heterodimer of an alpha and a beta subunit. The beta subunit determines specificity for GTP."]
+- [source: file:DICDI/scsB/scsB-uniprot.txt "This protein may be expected to contain an N-terminal transit peptide but none has been predicted."] The record has a CHAIN 1..420 and no TRANSIT feature.
 - Predicted binding residues from the rule: GTP at 46, 78..80 and 135; Mg(2+) at 232 and 246; substrate shared with the alpha subunit at 297 and 354..356.
 
 ## Literature search (2026-11-18)
@@ -49,20 +49,20 @@ Result: no paper names, sequences, purifies or mutates the Dictyostelium G-type 
 
 All five papers below are abstract-only in the cache.
 
-- The purified enzyme uses GTP. [PMID:7771809 "We have previously shown that the enzyme purified from growing D. discoideum is a GTP-utilizing enzyme"]
-- The partially purified alpha subunit is phosphorylated with GTP and little or not at all with ATP; crude preparations accept both. [PMID:8448193 "In crude sample preparations, p36 could be phosphorylated by both ATP or GTP"] [PMID:8448193 "Partially purified p36 retained its ability to be phosphorylated with GTP while exhibiting little or no phosphorylation with ATP"]
-- A second laboratory also saw both nucleotides label the alpha subunit in crude mitochondrial fractions. [PMID:8384004 "p38 can be phosphorylated in vitro using either ATP or GTP as phosphoryl donors"]
-- GDP is a substrate and GTP is formed. [PMID:8240297 "Dephosphorylation of p36 is induced by relatively high levels of GDP and is coincident with the formation of GTP"]
-- The enzyme is an alpha/beta dimer. [PMID:8240297 "Gel-filtration analyses indicate that SCS in our system behaves as a non-interacting alpha beta dimer"] This is the only statement that the assayed enzyme has a beta subunit; it does not say which.
-- Low GDP stimulates phosphoenzyme formation, interpreted as allosteric regulation. [PMID:8060491 "Low concentrations of GDP stimulate phosphoenzyme formation by either GTP, or succinyl-CoA and P(i)"] [PMID:8240297 "We propose that GDP functions as an allosteric regulator of SCS"]
-- The alpha subunit has a cleaved 16-residue targeting sequence and is a single-copy gene. [PMID:7771809 "Direct amino acid sequence data indicate that the first 16 amino acids encoded by the cDNA comprise a mitochondrial targeting sequence"] [PMID:7771809 "In D. discoideum, the alpha subunit is a single copy gene that is developmentally regulated"]
+- The purified enzyme uses GTP. [source: PMID:7771809 "We have previously shown that the enzyme purified from growing D. discoideum is a GTP-utilizing enzyme"]
+- The partially purified alpha subunit is phosphorylated with GTP and little or not at all with ATP; crude preparations accept both. [source: PMID:8448193 "In crude sample preparations, p36 could be phosphorylated by both ATP or GTP"] [source: PMID:8448193 "Partially purified p36 retained its ability to be phosphorylated with GTP while exhibiting little or no phosphorylation with ATP"]
+- A second laboratory also saw both nucleotides label the alpha subunit in crude mitochondrial fractions. [source: PMID:8384004 "p38 can be phosphorylated in vitro using either ATP or GTP as phosphoryl donors"]
+- GDP is a substrate and GTP is formed. [source: PMID:8240297 "Dephosphorylation of p36 is induced by relatively high levels of GDP and is coincident with the formation of GTP"]
+- The enzyme is an alpha/beta dimer. [source: PMID:8240297 "Gel-filtration analyses indicate that SCS in our system behaves as a non-interacting alpha beta dimer"] This is the only statement that the assayed enzyme has a beta subunit; it does not say which.
+- Low GDP stimulates phosphoenzyme formation, interpreted as allosteric regulation. [source: PMID:8060491 "Low concentrations of GDP stimulate phosphoenzyme formation by either GTP, or succinyl-CoA and P(i)"] [source: PMID:8240297 "We propose that GDP functions as an allosteric regulator of SCS"]
+- The alpha subunit has a cleaved 16-residue targeting sequence and is a single-copy gene. [source: PMID:7771809 "Direct amino acid sequence data indicate that the first 16 amino acids encoded by the cDNA comprise a mitochondrial targeting sequence"] [source: PMID:7771809 "In D. discoideum, the alpha subunit is a single copy gene that is developmentally regulated"]
 
 Why these assays cannot be assigned to scsB: the purified enzyme was not characterised at the level of its beta subunit in any abstract, and the A-type beta subunit scsC is in the same mitochondria (next section). Labelling by ATP in crude fractions has at least two explanations that the abstracts do not separate: an scsC-containing ADP-forming enzyme, or conversion of ATP to GTP by another enzyme in the fraction.
 
 ## Direct data on the scsB protein: mitochondrial proteome (PMID:35602934, full text and supplementary tables read)
 
-- Design. [PMID:35602934 "From AX2 axenic cultures, we prepared mitochondria isolates—both crude and highly purified—through Percoll gradient ultracentrifugation"] [PMID:35602934 "We performed tandem mass tag (TMT) liquid chromatography-mass spectrometry (LC-MS) on both mitochondria isolates and included AX2 whole-cell lysate as the control"]
-- Classification. [PMID:35602934 "we assessed the probability of a protein localizing to mitochondria by comparing its relative enrichment in mitochondrial preparations to a list of 47 authentic mitochondrial proteins that include components of electron transport chain complexes and enzymes in the citric acid cycle"] [PMID:35602934 "We chose an RER cutoff of 0.392"]
+- Design. [source: PMID:35602934 "From AX2 axenic cultures, we prepared mitochondria isolates—both crude and highly purified—through Percoll gradient ultracentrifugation"] [source: PMID:35602934 "We performed tandem mass tag (TMT) liquid chromatography-mass spectrometry (LC-MS) on both mitochondria isolates and included AX2 whole-cell lysate as the control"]
+- Classification. [source: PMID:35602934 "we assessed the probability of a protein localizing to mitochondria by comparing its relative enrichment in mitochondrial preparations to a list of 47 authentic mitochondrial proteins that include components of electron transport chain complexes and enzymes in the citric acid cycle"] [source: PMID:35602934 "We chose an RER cutoff of 0.392"]
 - Values for Q869S7 (DDB_G0274449), read from the supplementary spreadsheets, which are not part of the cached text: Table S2, the three enrichment ratios are 0.651, 0.799 and 1.228 (the 0.799 value is the RER); Table S4, RER 0.799 and probability 1 of belonging to the mitochondrial cluster; Table S7, listed in the compendium with discovery method "Proteomics" and class "Energy metabolism"; Table S1 and Table S5, TargetP-2.0 prediction OTHER.
 - The same tables give RER 1.021 for scsA (P36967) and 0.854 for scsC (Q55AI5), both predicted to have a mitochondrial targeting peptide. All three SCS subunits are therefore in purified mitochondria of axenically growing AX2 cells.
 - Caveat. Table S3 lists Q869S7 among the 47 reference proteins that define RER 1.0, chosen from existing annotation. The classification of Q869S7 as mitochondrial is therefore not independent of prior annotation. The measured enrichment is still a measurement on this protein, and it is well above the cutoff of 0.392.
@@ -76,23 +76,23 @@ A second proteome, PMID:33923051 (full text read for the scsA review), reports o
 
 - PANTHER PTHR11815, read from the PANTHER treeinfo service on 2026-11-18. Path from root to leaf: PTN000212531 (LUCA) > PTN000212532 (Archaea-Eukaryota) > PTN000212530 (duplication) > PTN002483419 (Eukaryota, the G daughter) > PTN000929335 (Unikonts) > PTN000929353 (Dictyostelium) > leaf PTN000212642 (Q869S7). The nodes PTN000212532, PTN000929353 and PTN000212642 are not in `genes/yeast/LSC2/LSC2-bioinformatics/results.yaml`; they come from the live service only.
 - PAINT annotations that reach this leaf (`interpro/panther/PTHR11815/PTHR11815-paint.tsv`): tricarboxylic acid cycle, succinyl-CoA metabolic process, succinate-CoA ligase complex and ADP-forming activity at the LUCA node PTN000212531; mitochondrion at the duplication node PTN000212530; gain of GDP-forming activity and loss of ADP-forming activity at PTN000929335.
-- Trees built independently of PANTHER (neighbor joining and maximum likelihood on one 64-sequence panel and alignment, so independent of PANTHER but not of each other). [file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "| Dictyostelium Q869S7 (Gln) | G daughter, under PTN000929335 | with SUCLG2 | 10 / 182 / 8 | with SUCLG2 |"] Q869S7 is with SUCLG2 in 182 of 200 neighbor-joining bootstrap trees and in all three maximum-likelihood runs.
-- [file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "PTN000929335 is the node that holds the experimentally characterised GTP-specific enzymes (pig and human SUCLG2); it is not the limit of Gln20."]
-- [file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "the assays are on the enzyme and are not assigned to the Gln20 beta gene Q869S7"]
+- Trees built independently of PANTHER (neighbor joining and maximum likelihood on one 64-sequence panel and alignment, so independent of PANTHER but not of each other). [source: file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "| Dictyostelium Q869S7 (Gln) | G daughter, under PTN000929335 | with SUCLG2 | 10 / 182 / 8 | with SUCLG2 |"] Q869S7 is with SUCLG2 in 182 of 200 neighbor-joining bootstrap trees and in all three maximum-likelihood runs.
+- [source: file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "PTN000929335 is the node that holds the experimentally characterised GTP-specific enzymes (pig and human SUCLG2); it is not the limit of Gln20."]
+- [source: file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "the assays are on the enzyme and are not assigned to the Gln20 beta gene Q869S7"]
 - Subfamily label. Q869S7 is in PTHR11815:SF10, the root subfamily, which is named GDP-forming but also holds ADP-forming bacterial SucC. The subfamily name is therefore not evidence of GDP specificity.
 
 ## Family-level evidence on nucleotide specificity
 
-- Pig GTP-specific SCS (abstract only): [PMID:16481318 "interactions of the guanine base with a glutamine residue (Gln-20beta) and with backbone atoms provide the specificity"] and [PMID:16481318 "GTP is bound in the ATP-grasp domain"].
-- Pigeon enzymes (abstract only): [PMID:9765290 "Two succinyl-CoA synthetases, one highly specific for GTP/GDP and the other for ATP/ADP, have been purified to homogeneity from pigeon liver and breast muscle"].
-- Gln at position 20 is not sufficient. E. coli Pro20-to-Gln (abstract only): [PMID:10353839 "had a Km(app) for GTP that was more than 5 times lower than that of wild-type SCS, whereas parameters for the other substrates remained unchanged"]. Blastocystis (full text): [PMID:18452512 "Although analysis of residues inside the nucleotide-binding site suggests that Blastocystis SCS is GTP-specific, we demonstrate that it is ATP-specific."]
+- Pig GTP-specific SCS (abstract only): [source: PMID:16481318 "interactions of the guanine base with a glutamine residue (Gln-20beta) and with backbone atoms provide the specificity"] and [source: PMID:16481318 "GTP is bound in the ATP-grasp domain"].
+- Pigeon enzymes (abstract only): [source: PMID:9765290 "Two succinyl-CoA synthetases, one highly specific for GTP/GDP and the other for ATP/ADP, have been purified to homogeneity from pigeon liver and breast muscle"].
+- Gln at position 20 is not sufficient. E. coli Pro20-to-Gln (abstract only): [source: PMID:10353839 "had a Km(app) for GTP that was more than 5 times lower than that of wild-type SCS, whereas parameters for the other substrates remained unchanged"]. Blastocystis (full text): [source: PMID:18452512 "Although analysis of residues inside the nucleotide-binding site suggests that Blastocystis SCS is GTP-specific, we demonstrate that it is ATP-specific."]
 
 ## N-terminus and sub-mitochondrial location
 
 Analysis in `scsB-bioinformatics/` (script `nterm_extension.py`, results in `results.yaml` and `RESULTS.md`).
 
-- Six reference beta subunits (human, pig and mouse SUCLG2, human SUCLA2, yeast LSC2, E. coli SucC) place their mature start on Leu27 of Q869S7. [file:DICDI/scsB/scsB-bioinformatics/RESULTS.md "Six of the seven references place their mature start on Leu27 of Q869S7."]
-- The 26 residues ahead of Leu27 are basic and have no acidic residue. [file:DICDI/scsB/scsB-bioinformatics/RESULTS.md "They contain 4 basic residues (Lys or Arg), no acidic residue (Asp or Glu), 3 Ser or Thr and 12 hydrophobic residues"]
+- Six reference beta subunits (human, pig and mouse SUCLG2, human SUCLA2, yeast LSC2, E. coli SucC) place their mature start on Leu27 of Q869S7. [source: file:DICDI/scsB/scsB-bioinformatics/RESULTS.md "Six of the seven references place their mature start on Leu27 of Q869S7."]
+- The 26 residues ahead of Leu27 are basic and have no acidic residue. [source: file:DICDI/scsB/scsB-bioinformatics/RESULTS.md "They contain 4 basic residues (Lys or Arg), no acidic residue (Asp or Glu), 3 Ser or Thr and 12 hydrophobic residues"]
 - Position 20 of the mature subunit is Gln46, the residue UniProt lists as a GTP-binding residue.
 - The alignment does not show that the extension is cleaved. TargetP-2.0 classifies the protein as OTHER (Table S1 and Table S5 of PMID:35602934) and UniProt says no transit peptide is predicted.
 

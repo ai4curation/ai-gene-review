@@ -29,14 +29,13 @@ from the cached primary literature listed below, found by a PubMed search for "F
 
 ### Experimental evidence in mouse (this species)
 
-- [PMID:19914232 "Foxj3 transcriptionally activates Mef2c and regulates adult skeletal
-  muscle fiber type identity."] Gene-trap Foxj3 m/m mice have fewer type I fibres and
+- "Foxj3 transcriptionally activates Mef2c and regulates adult skeletal muscle fiber type identity." (PMID:19914232) Gene-trap Foxj3 m/m mice have fewer type I fibres and
   impaired regeneration. Gal4-Foxj3 activates a UAS reporter 12-fold. ChIP in C2C12
   myoblasts shows Foxj3 at the conserved forkhead binding site (FBS) of the Mef2c
   skeletal-muscle enhancer. Foxj3 activates the 1.2 kb Mef2c-luc reporter, and
   mutating the FBS abolishes this. This is direct evidence for GO:0001228 and GO:0000978
   in mouse, although it is not in GOA as an experimental row.
-- [PMID:27739607 "Multiple roles of FOXJ3 in spermatogenesis..."] (abstract only).
+- "Multiple roles of FOXJ3 in spermatogenesis..." (PMID:27739607) (abstract only).
   Mvh-Cre cKO: Sertoli-cell-only testes and early loss of spermatogonia with DSB
   accumulation. Stra8-Cre cKO: meiotic arrest with reduced Rad51, Dmc1, Brca1/2, Hop2,
   Hormad1 and Rnf212 mRNA. This is the source of the IMP spermatogenesis and male

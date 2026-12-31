@@ -8,19 +8,13 @@ UniProt record. Most cached papers are abstract-only (exceptions: PMID:18316732,
 PMID:9495756, PMID:24561554 full text).
 
 - NuoE is the [2Fe-2S] subunit (cluster N1a) of the NADH dehydrogenase fragment
-  (NuoE/F/G) of NDH-1 [PMID:15922336 "These clusters were assigned to clusters N3
-  and N1a, respectively."].
+  (NuoE/F/G) of NDH-1 [source: PMID:15922336 "These clusters were assigned to clusters N3 and N1a, respectively."].
 - N1a is reduced by NADH via FMN very fast in E. coli complex I
-  [PMID:18316732 "The major part of N1a undergoes very fast reduction with a time
-  constant"], but lies on a side path [PMID:18316732 "with the exception of N1a,
-  which curiously appears to be on a"]; Thermus structure: FMN within reach "of
+  [source: PMID:18316732 "The major part of N1a undergoes very fast reduction with a time constant"], but lies on a side path [source: PMID:18316732 "with the exception of N1a, which curiously appears to be on a"]; Thermus structure: FMN within reach "of
   the distal cluster N1a, a possible antioxidant" [PMID:16469879].
 - N1a ligand mutants lose NADH oxidase activity and also lose N1b on NuoG
-  [PMID:28509551 "the content of binuclear cluster N1b located on a neighboring
-  subunit was significantly decreased"].
-- Every nuo gene is needed for a functional complex [PMID:22063474 "Thus, all
-  nuo-genes are required either for the assembly or the stability of a functional
-  E. coli complex I."]; NuoEFG accumulate in the cytoplasm when the membrane arm
+  [source: PMID:28509551 "the content of binuclear cluster N1b located on a neighboring subunit was significantly decreased"].
+- Every nuo gene is needed for a functional complex [source: PMID:22063474 "Thus, all nuo-genes are required either for the assembly or the stability of a functional E. coli complex I."]; NuoEFG accumulate in the cytoplasm when the membrane arm
   is missing.
 
 Decisions:

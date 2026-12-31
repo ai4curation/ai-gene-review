@@ -18,30 +18,14 @@ Research done by hand (no deep-research provider is configured in this environme
 
 ## What the evidence supports
 
-- Decaheme structure [PMID:24747425 "The X-ray crystal structure of Shewanella
-  oneidensis OmcA, an extracellular decaheme cytochrome involved in mineral reduction,
-  was solved to a resolution of 2.7 Å."], with the electron-egress heme at the
-  mineral-binding face [PMID:24747425 "forming a hydroxylated surface that would bring
-  a heme 10 electron egress site to ∼10 Å of a mineral surface"].
-- Direct mineral reduction [PMID:17061851 "The purified outer membrane bacterial
-  protein OmcA binds densely to the surface of hematite (Fe2O3), permitting direct
-  electron transfer to this solid mineral to reduce Fe (III)"].
-- Cr(VI) kinetics, faster than MtrC [PMID:21498755 "purified MtrC and OmcA reduced
-  Cr(VI) with apparent k(cat) values of 1.2 ± 0.2 (mean ± standard deviation) and
-  10.2 ± 1 s(-1)"], and a whole-cell deletion effect [PMID:21498755 "the deletion of
-  omcA or both mtrC and omcA lowered the rate by 53.4% and 68.9%, respectively"].
-- MnO2 [PMID:11133454 "OMCA1 and OMCB1 were 45 and 75% slower than MR-1, respectively,
-  at reducing MnO(2)"] with a clean specificity control [PMID:11133454 "The omcA mutant
-  (OMCA1) resembled MR-1 in its growth on trimethylamine N-oxide (TMAO), dimethyl
-  sulfoxide, nitrate, fumarate, thiosulfate, and tetrathionate"].
-- U(VI) [PMID:16875436 "deletions of mtrC and/or omcA significantly affected the in vivo
-  U(VI) reduction rate relative to wild-type MR-1"].
-- Surface exposure [PMID:12904229 "Immunofluorescence confirmed a prominent cell surface
-  exposure of OmcA and a partial exposure of OmcB and the noncytochrome OM protein
-  MtrB."], lipoprotein status [PMID:15482439 "Both OmcA and OmcB are lipoproteins, and
-  OmcA is cell surface exposed."], T2SS dependence [PMID:18502849].
-- Partnership with MtrC [PMID:16788180 "the OmcA-MtrC complex was observed to have
-  enhanced Fe(III)-NTA reductase specific activity relative to either protein alone"].
+- Decaheme structure [source: PMID:24747425 "The X-ray crystal structure of Shewanella oneidensis OmcA, an extracellular decaheme cytochrome involved in mineral reduction, was solved to a resolution of 2.7 Å."], with the electron-egress heme at the
+  mineral-binding face [source: PMID:24747425 "forming a hydroxylated surface that would bring a heme 10 electron egress site to ∼10 Å of a mineral surface"].
+- Direct mineral reduction [source: PMID:17061851 "The purified outer membrane bacterial protein OmcA binds densely to the surface of hematite (Fe2O3), permitting direct electron transfer to this solid mineral to reduce Fe (III)"].
+- Cr(VI) kinetics, faster than MtrC [source: PMID:21498755 "purified MtrC and OmcA reduced Cr(VI) with apparent k(cat) values of 1.2 ± 0.2 (mean ± standard deviation) and 10.2 ± 1 s(-1)"], and a whole-cell deletion effect [source: PMID:21498755 "the deletion of omcA or both mtrC and omcA lowered the rate by 53.4% and 68.9%, respectively"].
+- MnO2 [source: PMID:11133454 "OMCA1 and OMCB1 were 45 and 75% slower than MR-1, respectively, at reducing MnO(2)"] with a clean specificity control [source: PMID:11133454 "The omcA mutant (OMCA1) resembled MR-1 in its growth on trimethylamine N-oxide (TMAO), dimethyl sulfoxide, nitrate, fumarate, thiosulfate, and tetrathionate"].
+- U(VI) [source: PMID:16875436 "deletions of mtrC and/or omcA significantly affected the in vivo U(VI) reduction rate relative to wild-type MR-1"].
+- Surface exposure [source: PMID:12904229 "Immunofluorescence confirmed a prominent cell surface exposure of OmcA and a partial exposure of OmcB and the noncytochrome OM protein MtrB."], lipoprotein status [source: PMID:15482439 "Both OmcA and OmcB are lipoproteins, and OmcA is cell surface exposed."], T2SS dependence [PMID:18502849].
+- Partnership with MtrC [source: PMID:16788180 "the OmcA-MtrC complex was observed to have enhanced Fe(III)-NTA reductase specific activity relative to either protein alone"].
   Note that OmcA is *not* a stoichiometric subunit of MtrCAB — that complex is
   MtrC:MtrA:MtrB 1:1:1 [PMID:17675441] — so OmcA was not given a complex-subunit or
   `contributes_to` treatment.
@@ -56,8 +40,7 @@ the Fur modulon paper PMID:15576789.
   read: it compares a *fur* deletion mutant with wild type under fixed aerobic and
   anaerobic conditions and predicts a Fur-binding motif upstream of `omcA`
   computationally. No iron stimulus was applied, and the authors say the motifs still
-  need verification [PMID:15576789 "Future research will focus on experimentally
-  verifying the functionality of predicted Fur-binding regulatory motifs"]. The
+  need verification [source: PMID:15576789 "Future research will focus on experimentally verifying the functionality of predicted Fur-binding regulatory motifs"]. The
   underlying claim (omcA is in the Fur modulon) is not false, so the row is kept and
   flagged rather than deleted. The case rests on the evidence, not on the term: the
   GO:0071281 definition explicitly includes responses expressed as changes in gene

@@ -16,8 +16,7 @@
     these.
   - GO:0014898 cardiac muscle hypertrophy in response to stress (ISO via Ensembl Compara from mouse
     UniProt IMP PMID:17438289): sign inversion, KLF15 is an inhibitor of hypertrophy
-    [PMID:17438289 "Herein, we identify the Kruppel-like factor 15 (KLF15) as an inhibitor of cardiac
-    hypertrophy"]. MODIFY to GO:1903243 and source_defect on the mouse UniProt row.
+    [source: PMID:17438289 "Herein, we identify the Kruppel-like factor 15 (KLF15) as an inhibitor of cardiac hypertrophy"]. MODIFY to GO:1903243 and source_defect on the mouse UniProt row.
   - GO:0006357/GO:0010468 MODIFIED to positive (GO:0045944) and negative (GO:0000122) regulation of
     transcription by RNA polymerase II, as KLF15 both activates and represses targets.
   - GO:1990859 cellular response to endothelin: expression-response only, marked over-annotated.

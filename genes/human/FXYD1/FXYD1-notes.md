@@ -28,13 +28,13 @@ None of it is in GOA.
 ### CC
 
 - **GO:0005890 sodium:potassium-exchanging ATPase complex** — IDA.
-  - [PMID:42669691 "Here we report cryo-EM structures under active ATPase turn-over conditions of the ubiquitously expressed human α1β1FXYD1 and neuron-specific α3β1FXYD1 isoform complexes"]
-  - [PMID:21449573 "It has been confirmed that FXYD1 spontaneously associates in vitro with the α(1)/His(10)-β(1) complex and stabilizes it in an active mode."]
-  - [PMID:18052210 "Human FXYD1 spontaneously associates in vitro with either alpha1beta1 or alpha2beta1, to form alpha1beta1/FXYD1 and alpha2beta1/FXYD1 complexes."]
+  - [source: PMID:42669691 "Here we report cryo-EM structures under active ATPase turn-over conditions of the ubiquitously expressed human α1β1FXYD1 and neuron-specific α3β1FXYD1 isoform complexes"]
+  - [source: PMID:21449573 "It has been confirmed that FXYD1 spontaneously associates in vitro with the α(1)/His(10)-β(1) complex and stabilizes it in an active mode."]
+  - [source: PMID:18052210 "Human FXYD1 spontaneously associates in vitro with either alpha1beta1 or alpha2beta1, to form alpha1beta1/FXYD1 and alpha2beta1/FXYD1 complexes."]
   - The existing NAS row on PMID:21228272 is itself experimental on human proteins
-    [PMID:21228272 "These FXYD proteins associate spontaneously in vitro with detergent-soluble purified recombinant human Na,K-ATPase (α1β1) to form α1β1FXYD complexes."] — upgrade NAS → IDA.
+    [source: PMID:21228272 "These FXYD proteins associate spontaneously in vitro with detergent-soluble purified recombinant human Na,K-ATPase (α1β1) to form α1β1FXYD complexes."] — upgrade NAS → IDA.
 - **GO:0005886 plasma membrane** — weak human-cell evidence only; human sperm localisation is
-  odd and antibody-based [PMID:43120538 "Finally, unlike in mice, FXYD1 in human sperm was localized to centrioles."]
+  odd and antibody-based [source: PMID:43120538 "Finally, unlike in mice, FXYD1 in human sperm was localized to centrioles."]
   — not recommended for annotation without corroboration.
 
 ### MF
@@ -44,52 +44,52 @@ None of it is in GOA.
   Currently ISS from pig only.
 - **GO:0141108 transporter regulator activity** (proposed replacement for the
   `GO:0017080 sodium channel regulator activity` rows) — IDA on purified human proteins:
-  - [PMID:26429909 "Compared with control α1β1, FXYD1 reduces Vmax and turnover rate and raises K0.5Na."]
-  - [PMID:26429909 "The phosphomimetic mutants reverse these effects and reduce K0.5Na below control K0.5Na."]
-  - [PMID:21449573 "FXYD1 induces an ∼30% increase of the Na(+)-binding affinity in both the E(1) and P-E(2) conformations"]
-  - [PMID:33231612 "We studied the regulation of the ubiquitous human α1β1 pump isoform by five human FXYD proteins normally located in muscle, kidney, and neurons."] (oocyte expression; FXYD1 alters apparent Na+ affinity and pump surface expression).
+  - [source: PMID:26429909 "Compared with control α1β1, FXYD1 reduces Vmax and turnover rate and raises K0.5Na."]
+  - [source: PMID:26429909 "The phosphomimetic mutants reverse these effects and reduce K0.5Na below control K0.5Na."]
+  - [source: PMID:21449573 "FXYD1 induces an ∼30% increase of the Na(+)-binding affinity in both the E(1) and P-E(2) conformations"]
+  - [source: PMID:33231612 "We studied the regulation of the ubiquitous human α1β1 pump isoform by five human FXYD proteins normally located in muscle, kidney, and neurons."] (oocyte expression; FXYD1 alters apparent Na+ affinity and pump surface expression).
   - Direction is context-dependent (detergent/lipid charge, phosphorylation), so the
     non-directional regulator term is safer than GO:0141110 transporter inhibitor activity
-    [PMID:24105627 "It has been shown that the fraction of negatively charged lipid in the bilayer crucially affects the regulatory properties."].
+    [source: PMID:24105627 "It has been shown that the fraction of negatively charged lipid in the bilayer crucially affects the regulatory properties."].
   - Alternative: GO:0060590 ATPase regulator activity. Either is better than a channel term.
 - **GO:0140777 protein-containing complex stabilizing activity** (candidate, non-core) — IDA:
-  [PMID:21228272 "Compared with the control (α1β1), all three FXYD proteins strongly protect Na,K-ATPase activity against inactivation by heating or excess detergent (C(12)E(8)), with effectiveness FXYD1 > FXYD2 ≥ FXYD4."]
-  [PMID:18052210 "The reconstituted FXYD1 protects both alpha1beta1 and alpha2beta1 very strongly against thermal inactivation."]
+  [source: PMID:21228272 "Compared with the control (α1β1), all three FXYD proteins strongly protect Na,K-ATPase activity against inactivation by heating or excess detergent (C(12)E(8)), with effectiveness FXYD1 > FXYD2 ≥ FXYD4."]
+  [source: PMID:18052210 "The reconstituted FXYD1 protects both alpha1beta1 and alpha2beta1 very strongly against thermal inactivation."]
 
 ### BP
 
 - **GO:1903406 regulation of P-type sodium:potassium-exchanging transporter activity** — IDA
   (PMID:26429909, PMID:21449573, PMID:24105627). FXYD1 itself does the regulating (it binds alpha
   and docks a cytoplasmic helix), so this passes the participation test
-  [PMID:26429909 "a cytoplasmic helix (residues 60-70) docks between the αN and αP domains in the E2 conformation"].
+  [source: PMID:26429909 "a cytoplasmic helix (residues 60-70) docks between the αN and αP domains in the E2 conformation"].
   Proposed as the MODIFY target for the `positive regulation of sodium ion export across plasma
   membrane` rows, whose direction is not supported for unphosphorylated FXYD1.
 - Human tissue / physiology (expression and PTM, not new GO terms):
-  - human failing heart: [PMID:21849407 "in left ventricular myocardium from patients with heart failure, PLM Ser-68 phosphorylation was ≈ 50% lower (n=7) than in nonfailing controls (n=7)."]
-  - human LV expression: [PMID:16100047 "by 24% in human LV homogenate"]
-  - human skeletal muscle: [PMID:21653224 "PLM phosphorylation was increased both at Ser(63) and Ser(68) immediately after acute exercise"]
-  - human variant: [PMID:33334125 "In human embryonic kidney cells, the R70C mutation prevented phospholemman phosphorylation at Ser68."] — PTM/genetics; the mechanistic vascular-tone work is in mouse (PLM3SA).
+  - human failing heart: [source: PMID:21849407 "in left ventricular myocardium from patients with heart failure, PLM Ser-68 phosphorylation was ≈ 50% lower (n=7) than in nonfailing controls (n=7)."]
+  - human LV expression: [source: PMID:16100047 "by 24% in human LV homogenate"]
+  - human skeletal muscle: [source: PMID:21653224 "PLM phosphorylation was increased both at Ser(63) and Ser(68) immediately after acute exercise"]
+  - human variant: [source: PMID:33334125 "In human embryonic kidney cells, the R70C mutation prevented phospholemman phosphorylation at Ser68."] — PTM/genetics; the mechanistic vascular-tone work is in mouse (PLM3SA).
 - Structure of the human protein (supports the MF/CC above; not itself an annotation):
-  [PMID:17511473 "Here, we present the three-dimensional structure of FXYD1 determined in micelles by NMR spectroscopy."]
+  [source: PMID:17511473 "Here, we present the three-dimensional structure of FXYD1 determined in micelles by NMR spectroscopy."]
   (UniProt RN[8]: human residues 21-92). TM-peptide oligomerisation:
-  [PMID:16597826 "Perfluoro-octaneoate-PAGE of reconstituted proteoliposomes containing PLM reveals a tetrameric homo-oligomerization."]
-- Breast-cancer "nuclear scaffold" claim (MAEA/DDX5) [PMID:41782411 "FXYD1 acts as a nuclear scaffold that recruits the E3 ubiquitin ligase MAEA to the RNA helicase DDX5"]
+  [source: PMID:16597826 "Perfluoro-octaneoate-PAGE of reconstituted proteoliposomes containing PLM reveals a tetrameric homo-oligomerization."]
+- Breast-cancer "nuclear scaffold" claim (MAEA/DDX5) [source: PMID:41782411 "FXYD1 acts as a nuclear scaffold that recruits the E3 ubiquitin ligase MAEA to the RNA helicase DDX5"]
   — single recent report, inconsistent with a type I membrane protein; do not annotate yet.
 
 ## Non-human evidence behind the ISS / IEA rows
 
 - Mouse Q9Z239 (BHF-UCL IMP): PLM-KO mice
-  [PMID:15563542 "Total Na-K-ATPase activity was 50% lower in the phospholemman-deficient hearts."];
-  PKC effect on pump requires PLM [PMID:17095720 "In PLM knockout mice, PDBu had no effect on either V(max) or K(0.5)."]
+  [source: PMID:15563542 "Total Na-K-ATPase activity was 50% lower in the phospholemman-deficient hearts."];
+  PKC effect on pump requires PLM [source: PMID:17095720 "In PLM knockout mice, PDBu had no effect on either V(max) or K(0.5)."]
   → sodium channel regulator activity, regulation of cardiac muscle cell membrane potential,
   positive regulation of Na export, sarcolemma.
 - Rat O08589 (RGD/UniProt IDA): caveola, T-tubule, intercalated disc from
-  [PMID:23532852 "All pools of PLM co-localized to cell surface caveolin-enriched microdomains with sodium pump α subunits"];
-  apical membrane from choroid plexus [PMID:12657675 "where it colocalized with Na,K-ATPase in the apical membrane"].
-- Dog P56513: [PMID:12169672 "Interaction of PLM with NKA induces a small decrease in the external K+ affinity of alpha1-beta1 and alpha2-beta1 isozymes and a nearly 2-fold decrease in the internal Na+ affinity."];
-  glutathionylation [PMID:21454534 "By facilitating deglutathionylation of the β(1) subunit, FXYD proteins reverse oxidative inhibition of the Na(+)-K(+) pump"].
+  [source: PMID:23532852 "All pools of PLM co-localized to cell surface caveolin-enriched microdomains with sodium pump α subunits"];
+  apical membrane from choroid plexus [source: PMID:12657675 "where it colocalized with Na,K-ATPase in the apical membrane"].
+- Dog P56513: [source: PMID:12169672 "Interaction of PLM with NKA induces a small decrease in the external K+ affinity of alpha1-beta1 and alpha2-beta1 isozymes and a nearly 2-fold decrease in the internal Na+ affinity."];
+  glutathionylation [source: PMID:21454534 "By facilitating deglutathionylation of the β(1) subunit, FXYD proteins reverse oxidative inhibition of the Na(+)-K(+) pump"].
 - Bovine Q3SZX0 / pig I3LMB3: NKA complex membership and alpha binding (PMID:12657675, PMID:15563542).
-- Phosphosite mapping (rat/peptide): [PMID:7999001 "protein kinase C phosphorylates both Ser-63 and Ser-68, while cAMP-dependent protein kinase phosphorylates Ser-68"].
+- Phosphosite mapping (rat/peptide): [source: PMID:7999001 "protein kinase C phosphorylates both Ser-63 and Ser-68, while cAMP-dependent protein kinase phosphorylates Ser-68"].
 
 ## Per-row verdicts (FXYD1-goa.tsv)
 

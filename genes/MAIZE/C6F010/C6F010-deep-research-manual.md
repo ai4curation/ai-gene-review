@@ -29,21 +29,17 @@ cached publications and PubMed searches (2026-10-28).
   sequence (C6F010-bioinformatics/RESULTS.md).
 - The cloning paper notes that the Zmrboh proteins conserve the gp91phox heme
   histidine pairs in TMD3 and TMD5 and catalytic residues Pro-415 and Asp-500
-  [PMID:19592501 "Likewise, TMD3 and TMD5 contained pairs of histidine residues
-  that are important for haem binding in human gp91phox"].
+  [source: PMID:19592501 "Likewise, TMD3 and TMD5 contained pairs of histidine residues that are important for haem binding in human gp91phox"].
 
 ## Expression and signalling (maize)
 
 - ABA induces biphasic expression of ZmrbohA-D in leaves; ZmrbohD shows the
-  strongest induction [PMID:19592501 "the expression of ZmrbohD in both phase I
-  and phase II induced by ABA was the highest among these Zmrbohs genes"].
+  strongest induction [source: PMID:19592501 "the expression of ZmrbohD in both phase I and phase II induced by ABA was the highest among these Zmrbohs genes"].
   Phase II depends on H2O2 and a MAPK cascade (ZmMPK5). Plasma membrane NADPH
   oxidase activity was measured in bulk leaf plasma membranes, not attributed to
   ZmrbohD individually.
 - Brassinosteroid induces ZmrbohA-D in leaves; primers for ZmrbohD were designed
-  on EF364442 (variant beta of the same gene) [PMID:20693409 "BR treatment
-  significantly elevated the expression of ZmrbohA–ZmrbohD in leaves of maize
-  plants."]. Late induction requires apoplastic H2O2 and ZmMPK5 activity.
+  on EF364442 (variant beta of the same gene) [source: PMID:20693409 "BR treatment significantly elevated the expression of ZmrbohA–ZmrbohD in leaves of maize plants."]. Late induction requires apoplastic H2O2 and ZmMPK5 activity.
 
 ## Probable genetic evidence (ZmRBOH4)
 

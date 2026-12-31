@@ -28,16 +28,13 @@ No prior review existed for this gene. This review does not use any ProtNLM2 out
 ### What is experimentally established in mouse and what is inferred
 
 Established in mouse:
-- [PMID:12150927 "IRAK-M prevented dissociation of IRAK and IRAK-4 from MyD88 and formation of IRAK-TRAF6 complexes."]
+- [source: PMID:12150927 "IRAK-M prevented dissociation of IRAK and IRAK-4 from MyD88 and formation of IRAK-TRAF6 complexes."]
   The knockout shows negative regulation of TLR/IL-1R signaling, increased cytokine production, reduced endotoxin
   tolerance, and stronger inflammatory responses to bacterial infection.
-- [PMID:23376919 "IRAK-M was also able to interact with MyD88-IRAK-4 to form IRAK-M Myddosome to mediate TLR7-induced
-  MEKK3-dependent second wave NFκB activation"]. The paper also reports death-domain W74A loss of IRAK4 binding,
+- [source: PMID:23376919 "IRAK-M was also able to interact with MyD88-IRAK-4 to form IRAK-M Myddosome to mediate TLR7-induced MEKK3-dependent second wave NFκB activation"]. The paper also reports death-domain W74A loss of IRAK4 binding,
   interaction with TRAF6, MEKK3 and IRAK-2 (not IRAK-1), and an inhibitory effect on cytokine translation.
-- [PMID:17379480 "IRAK-M selectively attenuates p38 activation and inhibits innate immunity through stabilizing MKP-1."]
-- [PMID:29686383 "Upon IL-33-induced airway inflammation, PIN1 is activated for binding with and isomerization of
-  IRAK-M, resulting in IRAK-M nuclear translocation and induction of selected proinflammatory genes in dendritic
-  cells."] The paper also shows predominantly cytoplasmic localisation at rest.
+- [source: PMID:17379480 "IRAK-M selectively attenuates p38 activation and inhibits innate immunity through stabilizing MKP-1."]
+- [source: PMID:29686383 "Upon IL-33-induced airway inflammation, PIN1 is activated for binding with and isomerization of IRAK-M, resulting in IRAK-M nuclear translocation and induction of selected proinflammatory genes in dendritic cells."] The paper also shows predominantly cytoplasmic localisation at rest.
 
 Inferred from human IRAK3 (no direct mouse data):
 - The head-to-head pseudokinase homodimer, weak ATP binding, the transient complex with phospho-IRAK4 through the

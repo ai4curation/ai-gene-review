@@ -16,7 +16,7 @@ Date: 2026-12-02. PubMed MCP queries and outcome:
 | Europe PMC full-text `"Ureaplasma" AND "thymidine kinase" AND kcat` | 7 | PMID:23919755 (Table 4, TFT kinetics with Ureaplasma TK), PMID:20378362 (thymidine kinetics only in supplementary Table S1) |
 
 No paper assays M. genitalium Tdk (MG034) itself. The M. pneumoniae enzyme has not been
-purified [PMID:23919755 "Mpn TK is not available"]; the purified Mollicute TK that has been
+purified [source: PMID:23919755 "Mpn TK is not available"]; the purified Mollicute TK that has been
 characterised is the Ureaplasma urealyticum/parvum enzyme (Uu-TK/UpTK), whose structure is
 solved (PMID:15611477, PMID:16336273).
 

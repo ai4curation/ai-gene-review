@@ -36,7 +36,7 @@ ProtNLM2 prediction file and does not use ProtNLM2 output as evidence.
 ### What is experimentally established in mouse itself
 
 1. Loss of NEM-resistant (mitochondrial) GPAT activity in Gpam-/- liver
-   [PMID:12417724 "demonstrating successful elimination of mtGPAT activity"] and dose
+   [source: PMID:12417724 "demonstrating successful elimination of mtGPAT activity"] and dose
    dependent loss of activity after hepatic shRNA knockdown in ob/ob mice [PMID:16935266].
    Together with activity of the recombinant mouse enzyme cited in PMID:12417724
    (palmitoyl-CoA preference, 5.5-fold over 18:1-CoA in Sf9 cells), this establishes

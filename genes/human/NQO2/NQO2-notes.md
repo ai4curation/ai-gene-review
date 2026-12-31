@@ -9,7 +9,7 @@ flavoprotein, homodimer, member of the NAD(P)H:quinone oxidoreductase family (pa
 **Defining biochemical distinction from NQO1:** NQO2 does **not** use NAD(P)H efficiently as the
 electron donor. Instead it uses **dihydronicotinamide riboside (NRH)** (and other reduced
 N-ribosyl/N-alkyl dihydronicotinamides) as the reducing co-substrate.
-[PMID:10945627 "its activity is normally latent, and a nonbiogenic co-substrate such as NRH [nicotinamide riboside (reduced)] is required for enzymatic activity"]
+[source: PMID:10945627 "its activity is normally latent, and a nonbiogenic co-substrate such as NRH [nicotinamide riboside (reduced)] is required for enzymatic activity"]
 UniProt MISCELLANEOUS: "Uses dihydronicotinamide riboside (NRH) rather than NAD(P)H as an electron donor."
 
 - **Catalysis:** two-electron reduction of quinones to hydroquinones (quinols), NRH + quinone + H+ →
@@ -17,19 +17,19 @@ UniProt MISCELLANEOUS: "Uses dihydronicotinamide riboside (NRH) rather than NAD(
 - **Cofactors:** FAD (flavin) and one structural Zn2+ per subunit (UniProt COFACTOR).
 - **Biological role:** quinone reduction/detoxification (produces less-toxic hydroquinones for
   conjugation), though notably QR2 can in some cases generate **more** reactive species than the
-  parent quinone [PMID:18254726 "it was believed that QR2 might also serve as a detoxification enzyme that can produce hydroquinones which are less toxic to cells compared with the parent quinones"]. Also implicated in prodrug bioactivation (CB1954, mitomycin C).
+  parent quinone [source: PMID:18254726 "it was believed that QR2 might also serve as a detoxification enzyme that can produce hydroquinones which are less toxic to cells compared with the parent quinones"]. Also implicated in prodrug bioactivation (CB1954, mitomycin C).
 
 ## Pharmacology — the MT3 melatonin site and resveratrol
 
 QR2 is the long-sought **cytosolic "MT3" melatonin binding site**.
-[PMID:18254726 "MT3 was purified to homogeneity and identified as QR2 (quinone reductase 2)"]
+[source: PMID:18254726 "MT3 was purified to homogeneity and identified as QR2 (quinone reductase 2)"]
 Melatonin is a **competitive inhibitor** of QR2 (vs the dihydronicotinamide donor), binding in the
-**active site** (not allosteric): [PMID:18254726 "melatonin is a competitive inhibitor against N-methyldihydronicotinamide"] and X-ray structures show
-[PMID:18254726 "melatonin binds in multiple orientations within the active sites of the QR2 dimer as opposed to an allosteric site"].
+**active site** (not allosteric): [source: PMID:18254726 "melatonin is a competitive inhibitor against N-methyldihydronicotinamide"] and X-ray structures show
+[source: PMID:18254726 "melatonin binds in multiple orientations within the active sites of the QR2 dimer as opposed to an allosteric site"].
 
 QR2 is also one of the highest-affinity molecular targets of **resveratrol** (an inhibitor here,
 in contrast to cao-1 where resveratrol is a substrate):
-[PMID:18254726 "It is one of the most potently inhibited (nanomolar) molecular targets of resveratrol, a natural polyphenol found in wine and peanuts, and the X-ray structure of QR2 in complex with resveratrol has been determined"].
+[source: PMID:18254726 "It is one of the most potently inhibited (nanomolar) molecular targets of resveratrol, a natural polyphenol found in wine and peanuts, and the X-ray structure of QR2 in complex with resveratrol has been determined"].
 
 So the `melatonin binding` and `resveratrol binding` IDA annotations reflect **inhibitor/ligand
 binding at the active site**, well-evidenced (co-crystals, ITC/kinetics) but pharmacological rather
@@ -37,7 +37,7 @@ than the core catalytic function → KEEP_AS_NON_CORE.
 
 **Provenance of the `resveratrol binding` IDA (GO:1905594 → PMID:18254726):** In the annotated
 paper the direct evidence is a **binding assay, not a structure** — ITC gave a Kd of ~39 nM
-[PMID:18254726 "Resveratrol was found to interact strongly with QR2 with a Kd of 39 nM"], plus IC50
+[source: PMID:18254726 "Resveratrol was found to interact strongly with QR2 with a Kd of 39 nM"], plus IC50
 inhibition assays; resveratrol served as a positive control there. The **crystal structure** of the
 QR2:resveratrol complex is from an earlier paper — **Buryanovskyy et al. 2004 (PDB 1SG0; PMID:15350128)**,
 who also first measured the Kd (~35 nM) by intrinsic tryptophan fluorescence — which Calamini et al.

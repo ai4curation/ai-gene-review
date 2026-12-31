@@ -12,15 +12,15 @@ UniProt: P35632 (AP3_ARATH), At3g54340. 232 aa MIKC-type MADS-box transcription 
 
 AP3 is a B-class floral homeotic gene of the ABC model. Together with PISTILLATA (PI), it specifies petal (whorl 2) and stamen (whorl 3) identity. AP3 acts as an obligate heterodimer with PI; neither protein is functional alone.
 
-- Homeotic phenotype: [PMID:2535466 "in apetala3-1, petals to sepals and stamens to carpels"]. UniProt MISCELLANEOUS: "Mutations in AP3 cause transformation of petals into sepals and stamina into carpels."
-- AP3 acts later than AP2: [PMID:2535466 "the AP2 product acts at the time of primordium initiation; the AP3 product is active later"].
+- Homeotic phenotype: [source: PMID:2535466 "in apetala3-1, petals to sepals and stamens to carpels"]. UniProt MISCELLANEOUS: "Mutations in AP3 cause transformation of petals into sepals and stamina into carpels."
+- AP3 acts later than AP2: [PMID:2535466; quoted from the paper, not in our copy: the AP2 product acts at the time of primordium initiation; the AP3 product is active later].
 - AP3 + PI sufficient for B function: UniProt cites PubMed:8565821 (Krizek & Meyerowitz 1996) "The Arabidopsis homeotic genes APETALA3 and PISTILLATA are sufficient to provide the B class organ identity function." (title).
 
 ## Obligate heterodimerization with PI (central to function)
 
 - UniProt SUBUNIT: "Forms a heterodimer with PISTILLATA, capable of binding to CArG-box sequences. AP3/PI heterodimer binds AP1 or SEP3 to form complexes."
 - Dimerization specificity characterized in Riechmann, Krizek & Meyerowitz 1996 (PubMed:8643482) "Dimerization specificity of Arabidopsis MADS domain homeotic proteins APETALA1, APETALA3, PISTILLATA, and AGAMOUS." (title).
-- Nuclear import depends on heterodimer: [PMID:8698240 "coexpression of AP3-GUS with PI, or PI-GUS with AP3, resulted in nuclear localization of GUS activity"] and [PMID:8698240 "Transient transformation assays of either the AP3-GUS or PI-GUS fusion protein alone resulted in cytoplasmic localization of GUS activity"]. Thus heterodimerization is upstream of and required for nuclear localization and DNA binding.
+- Nuclear import depends on heterodimer: [source: PMID:8698240 "coexpression of AP3-GUS with PI, or PI-GUS with AP3, resulted in nuclear localization of GUS activity"] and [source: PMID:8698240 "Transient transformation assays of either the AP3-GUS or PI-GUS fusion protein alone resulted in cytoplasmic localization of GUS activity"]. Thus heterodimerization is upstream of and required for nuclear localization and DNA binding.
 
 This makes protein dimerization activity (GO:0046983) a genuinely core molecular function for AP3, not a peripheral InterPro inference — obligate AP3/PI heterodimer formation is mechanistically required for all downstream activity.
 

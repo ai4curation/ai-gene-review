@@ -1,0 +1,79 @@
+# CCDC81 source observations
+
+Retrieved 27 December 2026.
+
+## Human Protein Atlas
+
+Localized to the plasma membrane and basal body.
+
+HPA040745 | ICC/IF | approved
+
+Immunofluorescent staining of human cell line RPTEC/TERT1 shows localization to plasma membrane and basal body.
+
+BJ [Human fibroblast] | plasma membrane
+
+U-251MG | plasma membrane
+
+U2OS | plasma membrane
+
+ASC52telo | plasma membrane, basal body
+
+hTERT-RPE1 (serum starved) | plasma membrane, basal body
+
+RPTEC/TERT1 | plasma membrane, basal body
+
+[HPA subcellular record](https://www.proteinatlas.org/ENSG00000149201-CCDC81/subcellular). The same antibody was used across the cell lines.
+
+## UniProt subcellular-location mapping
+
+UniProtKB-SubCell:SL-0048 Centrosome > GO:centrosome ; GO:0005813
+
+[GO mapping file](https://current.geneontology.org/ontology/external2go/uniprotkb_sl2go), version 2026/08/03.
+
+## SCIMP record
+
+CC   -!- SUBUNIT: Interacts with CD37, CD53 and CD81 (PubMed:21930792).
+
+[Reviewed SCIMP entry Q6UWF3](https://www.uniprot.org/uniprotkb/Q6UWF3/entry). The human tetraspanin CD81 has accession P60033.
+
+## PANTHER 19 reference sequences
+
+Columns are alignment node, source identifier and subfamily. The QuickGO experimental evidence search returned entries only for human Q6ZN84 among these exact accessions.
+
+```text
+AN17	HUMAN|HGNC=26281|UniProtKB=Q6ZN84	PTHR14362:SF2
+AN18	PANTR|Ensembl=ENSPTRG00000004145.4|UniProtKB=H2R1S4	PTHR14362:SF2
+AN19	GORGO|Ensembl=ENSGGOG00000012103.3|UniProtKB=G3R8U0	PTHR14362:SF2
+AN20	MACMU|Ensembl=ENSMMUG00000013045.4|UniProtKB=A0A1D5Q7S8	PTHR14362:SF2
+AN22	MOUSE|MGI=MGI=1918134|UniProtKB=Q9D5W4	PTHR14362:SF2
+AN23	RAT|RGD=1306766|UniProtKB=Q5XIN9	PTHR14362:SF2
+AN27	BOVIN|Ensembl=ENSBTAG00000020009.5|UniProtKB=E1BPJ2	PTHR14362:SF2
+AN28	PIG|Ensembl=ENSSSCG00000014917.5|UniProtKB=A0A287BBT9	PTHR14362:SF2
+AN29	HORSE|Ensembl=ENSECAG00000015265.4|UniProtKB=A0A3Q2H020	PTHR14362:SF2
+AN31	FELCA|Ensembl=ENSFCAG00000024111.4|UniProtKB=M3WZ97	PTHR14362:SF2
+AN32	CANLF|Ensembl=ENSCAFG00845006799.1|UniProtKB=A0A8I3MTJ2	PTHR14362:SF2
+AN33	MONDO|Ensembl=ENSMODG00000004183.4|UniProtKB=F6QNK3	PTHR14362:SF2
+AN34	ORNAN|Ensembl=ENSOANG00000008880.4|UniProtKB=F7EV87	PTHR14362:SF2
+AN37	CHICK|Ensembl=ENSGALG00010008191.1|UniProtKB=A0A8V0Y510	PTHR14362:SF2
+AN38	CHICK|Ensembl=ENSGALG00010004326.1|UniProtKB=A0A8V0XCM8	PTHR14362:SF2
+AN39	CHICK|Ensembl=ENSGALG00010004332.1|UniProtKB=A0A8V0XCN9	PTHR14362:SF2
+AN40	CHICK|Ensembl=ENSGALG00010006058.1|UniProtKB=A0A8V0XWU4	PTHR14362:SF2
+AN41	CHICK|Ensembl=ENSGALG00010004328.1|UniProtKB=A0A8V0XGQ9	PTHR14362:SF2
+AN42	ANOCA|Ensembl=ENSACAG00000002561.4|UniProtKB=G1KAY3	PTHR14362:SF2
+AN44	XENLA|Gene=ccdc81.L|UniProtKB=A0A8J1MBB6	PTHR14362:SF2
+AN45	XENTR|Xenbase=XB-GENE-967044|UniProtKB=F6V5C0	PTHR14362:SF2
+AN46	LEPOC|Ensembl=ENSLOCG00000009607.1|UniProtKB=W5MTM8	PTHR14362:SF2
+AN47	CIOIN|Ensembl=ENSCING00000000355.3|UniProtKB=F6QQ57	PTHR14362:SF2
+AN48	BRAFL|Gene=LOC118422769|UniProtKB=A0A9J7N042	PTHR14362:SF2
+AN50	STRPU|EnsemblGenome=LOC582343|UniProtKB=A0A7M7PJJ3	PTHR14362:SF2
+AN51	STRPU|EnsemblGenome=LOC115928260|UniProtKB=A0A7M7PGM9	PTHR14362:SF2
+AN52	NEMVE|EnsemblGenome=NEMVEDRAFT_v1g168814|UniProtKB=A7SC01	PTHR14362:SF2
+AN53	TRIAD|EnsemblGenome=TriadG61593|UniProtKB=B3SBF1	PTHR14362:SF2
+AN54	MONBE|EnsemblGenome=MONBRDRAFT_30870|UniProtKB=A9UPU5	PTHR14362:SF2
+AN55	BATDJ|Gene_ORFName=BATDEDRAFT_35870|UniProtKB=F4P9X6	PTHR14362:SF2
+AN57	PHYRM|Gene=H3GLA0_PHYRM|UniProtKB=H3GLA0	PTHR14362:SF2
+AN59	CHLRE|EnsemblGenome=CHLRE_17g724000v5|UniProtKB=A0A2K3CQG6	PTHR14362:SF2
+AN60	CHLRE|EnsemblGenome=CHLRE_03g162950v5|UniProtKB=A0A2K3DWI7	PTHR14362:SF2
+```
+
+[PANTHER reference library](https://data.pantherdb.org/ftp/panther_library/19.0/).

@@ -1,0 +1,9 @@
+# UQCR11 evidence notes
+
+Human UQCR11 is resolved in both halves of the human complex III dimer (PDB 5XTE, author chains G and T). The cloning study identified the 56-residue human and bovine proteins. Neither that study nor the human structure assigns UQCR11 a redox center. [Human structure](https://pubmed.ncbi.nlm.nih.gov/28844695/) · [Cloning paper](https://pubmed.ncbi.nlm.nih.gov/9161705/)
+
+Yeast QCR10 deletion reduced ubiquinol-to-cytochrome c activity by 40% in membranes and caused loss of Rieske protein during purification. The yeast structure places Qcr10 at the Qcr9–Rip1 interface in a position shared with mammals. The human structural assignment is direct. The specific stabilization mechanism is inferred from yeast. [Deletion experiment](https://pubmed.ncbi.nlm.nih.gov/8175712/) · [Yeast structure](https://pubmed.ncbi.nlm.nih.gov/30598554/) · [Mammalian comparison](https://pubmed.ncbi.nlm.nih.gov/31492636/)
+
+The human MitoCoP supplement independently identifies O14957. The linked Reactome Content Service participant records identify UQCR11 within the membrane-associated substrate for both processing events. The gene evidence file retains those participant strings separately from the cached event summaries. The peptidase and fragment-clearing activities belong to other components. [Database and supplementary evidence](UQCR11-source-excerpts.md)
+
+The yeast deletion assay showed that Qcr10 helps retain Rieske protein during purification. The human structure establishes where UQCR11 sits in the mature dimer. Neither measurement demonstrates that human UQCR11 performs an assembly step. UQCRFS1, whose insertion is a defined step, has GO:0034551 supported by a human mutant phenotype. We therefore retain the structural inference for UQCR11 without proposing a separate human complex III assembly annotation. [Yeast deletion](https://pubmed.ncbi.nlm.nih.gov/8175712/) · [UQCRFS1 study](https://pubmed.ncbi.nlm.nih.gov/31883641/)

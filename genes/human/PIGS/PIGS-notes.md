@@ -19,21 +19,12 @@ proteins, replacing the C-terminal GPI-attachment signal peptide.
   8IMX/8IMY liganded [PMID:37684232]).
 
 ## Provenance for key claims
-- Complex membership + 4 named partners: [PMID:11483512 "we report two new components of
-  this enzyme: PIG-S and PIG-T"; "PIG-S and PIG-T form a protein complex with GAA1 and
-  GPI8"]. Fifth subunit PIG-U added in [PMID:12802054 "PIG-U and the yeast orthologue
-  Cdc91p are the fifth component of GPI transamidase"].
-- ER localization of GPI-T: [PMID:15713669 "the five subunits of the ER-localized
-  glycosylphosphatidylinositol transamidase complex"]; [PMID:12582175 "GPI transamidase is
-  localized in the endoplasmic reticulum and mediates post-translational transfer of
-  preformed GPI to proteins"]; cryo-EM structures place complex in ER membrane
+- Complex membership + 4 named partners: [source: PMID:11483512 "we report two new components of this enzyme: PIG-S and PIG-T"] [source: PMID:11483512 "PIG-S and PIG-T form a protein complex with GAA1 and GPI8"]. Fifth subunit PIG-U added in [source: PMID:12802054 "PIG-U and the yeast orthologue Cdc91p are the fifth component of GPI transamidase"].
+- ER localization of GPI-T: [source: PMID:15713669 "the five subunits of the ER-localized glycosylphosphatidylinositol transamidase complex"]; [source: PMID:12582175 "GPI transamidase is localized in the endoplasmic reticulum and mediates post-translational transfer of preformed GPI to proteins"]; cryo-EM structures place complex in ER membrane
   [PMID:35165458, PMID:35551457].
-- Function of the complex: [PMID:11483512 "The GPI transamidase mediates GPI anchoring in
-  the endoplasmic reticulum, by replacing a protein's C-terminal GPI attachment signal
-  peptide with a pre-assembled GPI"].
+- Function of the complex: [source: PMID:11483512 "The GPI transamidase mediates GPI anchoring in the endoplasmic reticulum, by replacing a protein's C-terminal GPI attachment signal peptide with a pre-assembled GPI"].
 - PIGS required for activity: [PMID:34576938]; PIGS/PIGT knockout cells defective in GPI
-  transfer [PMID:11483512 "PIG-S and PIG-T knockout cells were defective in transfer of GPI
-  to proteins"].
+  transfer [source: PMID:11483512 "PIG-S and PIG-T knockout cells were defective in transfer of GPI to proteins"].
 - Disease: GPIBD18 (autosomal recessive; developmental delay, seizures, hypotonia)
   [PMID:30269814; UniProt DISEASE].
 

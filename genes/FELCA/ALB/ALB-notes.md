@@ -9,8 +9,8 @@ Curated from the ALLERGENS backlog (`fetch-gene FELCA ALB -u P49064`).
   (Zn/Ca/Mg/Na/K), hormones, bilirubin, drugs; main role = regulation of colloidal
   osmotic pressure of blood; major plasma zinc transporter; binds enterobactin to
   limit bacterial iron uptake
-  [file:FELCA/ALB/ALB-uniprot.txt "Binds water, Ca(2+), Na(+), K(+), fatty acids, hormones,"]
-  [file:FELCA/ALB/ALB-uniprot.txt "enterobactin and inhibits enterobactin-mediated iron uptake of E.coli"].
+  [source: file:FELCA/ALB/ALB-uniprot.txt "Binds water, Ca(2+), Na(+), K(+), fatty acids, hormones,"]
+  [source: file:FELCA/ALB/ALB-uniprot.txt "enterobactin and inhibits enterobactin-mediated iron uptake of E.coli"].
 - Curation: ACCEPT fatty acid binding, enterobactin binding (IBA/IEA/ISS),
   extracellular region; MARK_AS_OVER_ANNOTATED DNA binding (GO:0003677 — not a bona
   fide function; promiscuous/ISS artifact), generic small molecule binding and

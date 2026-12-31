@@ -16,12 +16,10 @@ orthology, and the (sparse) literature. No invented function.
 - **Zinc/metal-binding is domain-defensible**: CCCH zinc fingers coordinate Zn2+ via 3 Cys + 1 His.
   KW: Metal-binding, Zinc, Zinc-finger. LEE1 was independently identified as one of 582 known/potential
   zinc-binding proteins in a proteome-wide bioinformatic+MS survey of the yeast zinc proteome
-  [PMID:30358795 "The yeast zinc proteome of 582 known or potential zinc-binding proteins was identified
-  using a bioinformatics analysis that combined global domain searches with local motif searches."] —
+  [source: PMID:30358795 "The yeast zinc proteome of 582 known or potential zinc-binding proteins was identified using a bioinformatics analysis that combined global domain searches with local motif searches."] —
   this is the source of the RCA GO:0008270 (zinc ion binding) annotation.
 - **Phosphoprotein**: phosphoserine at Ser-21, Ser-30, Ser-282 detected in large-scale phosphoproteomics.
-  Ser-21/30/282 are Cdk1-substrate-related sites [PMID:19779198, "Global analysis of Cdk1 substrate
-  phosphorylation sites"]. N-terminal region (1–25) is disordered (MobiDB-lite), polar-residue biased.
+  Ser-21/30/282 are Cdk1-substrate-related sites "Global analysis of Cdk1 substrate phosphorylation sites" (PMID:19779198). N-terminal region (1–25) is disordered (MobiDB-lite), polar-residue biased.
 - **PANTHER family**: PTHR11224 MAKORIN-RELATED; subfamily **PTHR11224:SF10** (IP09428P-RELATED)
   [interpro/panther/PTHR11224 cached data]. eggNOG KOG1039.
 - **Viable null**; documented deletion phenotypes at SGD (all from high-throughput screens): altered
@@ -174,3 +172,16 @@ abstract-only record. These findings inform the description prose and knowledge_
 ## ND literature-search citations (2026-11-06)
 
 - `existing_annotations[6]` GO:0005575 cellular_component (ND) may be stale. These notes record that SGD reports cytoplasmic localization for LEE1/YPL054W from the Huh et al. 2003 genome-wide GFP localization study [PMID:14562095], which is literature on this gene product in this species identifying a location. The row action is unchanged pending curator review.
+
+### Resolution (2026-12-13)
+
+Checked the per-gene calls of the two genome-wide GFP studies. Huh et al. 2003
+[PMID:14562095], yeastgfp dataset (https://yeastgfp.yeastgenome.org/allOrfData.txt), row for
+YPL054W: `tagged / not visualized / not TAP visualized / abundance: not visualized`, with an empty
+localization summary. The earlier claim (SGD/falcon) of a Huh 2003 cytoplasmic call is wrong.
+Weill et al. 2018 [PMID:29988094], Supplementary table 1 (Europe PMC supplementary files for
+PMC6076999), row for YPL054W: NOP1pr-GFP `cytosol`, TEF2pr-mCherry `cytosol`, NATIVEpr-GFP
+`below threshold`, known C' localization `cytosol`. SGD has no CC annotation from either paper.
+Deciding sentence: LEE1 was not visualized in Huh 2003 and was below threshold when expressed
+from its native promoter in Weill 2018; the only call is cytosol from overexpressed N-terminal fusions.
+The CC ND stays ACCEPT (not stale), nd_case TRUE_GAP.

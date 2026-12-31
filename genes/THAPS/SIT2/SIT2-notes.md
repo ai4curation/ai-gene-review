@@ -42,9 +42,9 @@ supply is not participation in silica polymerization).
 ISS With/From donors are the same two as for SIT1, verified against the UniProt REST API on
 2026-10-28: B7T1F4 (B7T1F4_PHATR, *P. tricornutum*, 512 aa, gene SIT1) and B8C4N0 (B8C4N0_THAPS,
 *T. pseudonana*, 437 aa, gene SIT3). The paralog identity of the TpSIT3 donor comes from
-[PMID:27305972 "TpSIT3, NaSIT and PtSIT1 were reconstituted into proteoliposomes preloaded with 6 mM Zn acetate"],
+[source: PMID:27305972 "TpSIT3, NaSIT and PtSIT1 were reconstituted into proteoliposomes preloaded with 6 mM Zn acetate"],
 and the same paper makes it the weaker donor
-[PMID:27305972 "PtSIT1 and NaSIT showed similar activity, but TpSIT3 gave a modest signal change that was only just discernible above background."].
+[source: PMID:27305972 "PtSIT1 and NaSIT showed similar activity, but TpSIT3 gave a modest signal change that was only just discernible above background."].
 See SIT1-notes.md for the full donor note.
 
 The B5YNJ0 source defect is now `CONFIRMED` rather than `PROBABLE`: for this gene the exact

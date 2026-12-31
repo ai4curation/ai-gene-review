@@ -12,11 +12,9 @@
 - UniProt (ECO:0000269 PubMed:26195800): "Catalyzes the hydrolysis of
   6-deoxy-6-sulfo-D-glucono-1,5-lactone to form 6-deoxy-6-sulfo-D-gluconate." RHEA:47908,
   EC 3.1.1.99. Highly induced on SQ (protein level).
-- [PMID:26195800 "It involves an NAD(+)-dependent SQ dehydrogenase,
-  6-deoxy-6-sulfogluconolactone (SGL) lactonase, ..."]; pathway reconstituted in vitro from five
+- [source: PMID:26195800 "It involves an NAD(+)-dependent SQ dehydrogenase, 6-deoxy-6-sulfogluconolactone (SGL) lactonase, ..."]; pathway reconstituted in vitro from five
   purified enzymes.
-- [PMID:41676062 "SGL is then hydrolyzed and ring-opened by an SGL lactonase (SGL-L), yielding
-  6-deoxy-6-sulfogluconate (SG)."]
+- [source: PMID:41676062 "SGL is then hydrolyzed and ring-opened by an SGL lactonase (SGL-L), yielding 6-deoxy-6-sulfogluconate (SG)."]
 - No kinetic constants and no substrate-range data (e.g. activity on D-glucono-1,5-lactone) are
   available in accessible text. Metal: UniProt infers one divalent cation per subunit only by
   similarity to human regucalcin (Q15493, ECO:0000250); no metal assay on P0DOV6 is available.

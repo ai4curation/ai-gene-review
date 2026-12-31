@@ -46,15 +46,10 @@ AAD3-specific function must therefore be distinguished carefully from family-lev
    dehydrogenase (AAD), a lignin-degradation enzyme.** The ISS annotations on AAD3 use
    `with/from = UniProtKB:Q01752`, which is the *P. chrysosporium* AAD (a white-rot fungus enzyme),
    NOT a yeast protein. [PANTHER PTHR43364-entries.csv: "Q01752 ... Phanerodontia chrysosporium ...
-   Aryl-alcohol dehydrogenase [NADP(+)]"] [PMID:10572264 abstract: "seven open reading frames (ORFs)
-   in Saccharomyces cerevisiae whose protein products show a high degree of amino acid sequence
-   similarity to the aryl alcohol dehydrogenase (AAD) of the lignin-degrading fungus Phanerochaete
-   chrysosporium"].
+   Aryl-alcohol dehydrogenase [NADP(+)]"] [source: PMID:10572264 "seven open reading frames (ORFs) in Saccharomyces cerevisiae whose protein products show a high degree of amino acid sequence similarity to the aryl alcohol dehydrogenase (AAD) of the lignin-degrading fungus Phanerochaete chrysosporium"] (abstract).
 
 3. **Deletion of the seven yeast AAD genes (including AAD3) produced NO aryl-aldehyde-degradation
-   phenotype.** [PMID:10572264 abstract: "None of the knock-out strains revealed any mutant phenotype
-   when tested for the degradation of aromatic aldehydes using both spectrophotometry and high
-   performance liquid chromatography (HPLC)."] Ergosterol/phospholipid profiles, mating and
+   phenotype.** [source: PMID:10572264 "None of the knock-out strains revealed any mutant phenotype when tested for the degradation of aromatic aldehydes using both spectrophotometry and high performance liquid chromatography (HPLC)."] (abstract) Ergosterol/phospholipid profiles, mating and
    sporulation were also unaffected in the septuple deletant. Note: the stationary-phase aryl-alcohol
    dehydrogenase activity observed in wild-type yeast [same abstract] was NOT abolished by deleting
    all seven AAD genes, implying the measured cellular AAD activity is contributed by other (non-AAD)
@@ -142,8 +137,7 @@ Yang et al. 2018 (PMID:29079624, Appl Environ Microbiol; full text now cached) p
 seven recombinant Sc Aad proteins and assayed them:
 
 - Only Aad4p and Aad14p reduced aryl-aldehydes with NADPH; **purified Aad3p was inactive on
-  the whole panel.** [PMID:29079624 "only ScAad14p and ScAad4p were able to reduce a group of
-  candidate aryl-aldehydes with the consumption of NADPH"]
+  the whole panel.** [source: PMID:29079624 "only ScAad14p and ScAad4p were able to reduce a group of candidate aryl-aldehydes with the consumption of NADPH"]
 - Aad3p has **Cys73 at the position of the catalytically essential Tyr** of the AKR tetrad,
   and **reverting Cys73→Tyr did not restore activity** ("correction of the missense mutation
   in ScAadCys73Tyrp failed to produce a functional enzyme"), so additional inactivating
@@ -176,16 +170,11 @@ is catalytically inactive" and "AAD3 has never been characterized". Fixed:
 - **Gap 1 (MF_DARK)** narrowed and moved `OPEN` → `NARROWING`. The aryl-alcohol dehydrogenase
   activity is no longer an open question — it was assayed on the target and refuted. The
   residual gap is whether Aad3p has activity on substrate classes *outside* the tested panel
-  or a non-catalytic role. Note that both cofactors were covered: [PMID:29079624 "While
-  PcAad1p can use both NADPH (Km, 39 μM) and NADH (Km, 220 μM), neither of the yeast Aad
-  proteins was active with NADH as a reduction cofactor."] Provenance re-pointed from
+  or a non-catalytic role. Note that both cofactors were covered: [source: PMID:29079624 "While PcAad1p can use both NADPH (Km, 39 μM) and NADH (Km, 220 μM), neither of the yeast Aad proteins was active with NADH as a reduction cofactor."] Provenance re-pointed from
   PMID:10572264 (deletion phenotype) to PMID:29079624 (direct assay).
 - **Gap 2 (BP_DARK)** kept OPEN — a biological role genuinely remains undetermined — but the
   boundary is re-anchored on the new *negative* gain-of-function and expression data, which
-  exclude the aryl-aldehyde detoxification hypothesis from both directions: [PMID:29079624
-  "Contrary to expectation, none of the seven AAD transcript levels increased following 1 to
-  2 h treatment with aryl-aldehydes, relative to a no-aldehyde control"] and [PMID:29079624
-  "None of the transformants exhibited growth improvement on the four aryl-aldehydes"].
+  exclude the aryl-aldehyde detoxification hypothesis from both directions: [source: PMID:29079624 "Contrary to expectation, none of the seven AAD transcript levels increased following 1 to 2 h treatment with aryl-aldehydes, relative to a no-aldehyde control"] and [source: PMID:29079624 "None of the transformants exhibited growth improvement on the four aryl-aldehydes"].
 - **Gap 3 (family expansion)** kept OPEN but restated: AAD3's functional status is now settled
   (relic), so the open question is why a catalytically dead member is retained as a
   full-length ORF across strains rather than eroded, given that AAD15 *was* truncated.

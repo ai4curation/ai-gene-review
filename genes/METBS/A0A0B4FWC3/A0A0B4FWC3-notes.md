@@ -22,7 +22,7 @@ Based on UniProt entry, this protein is a sesquiterpene synthase with the follow
 - Contains DDXXXD motif (residues 91-96) important for catalytic activity through Mg2+ binding
 
 ### Evolutionary Origin
-- Described as a "Bacterial terpene synthase-like protein" suggesting horizontal gene transfer from bacteria [PMID:31239482, title: "Terpene synthase genes originated from bacteria through horizontal gene transfer contribute to terpenoid diversity in fungi"]
+- Described as a "Bacterial terpene synthase-like protein" suggesting horizontal gene transfer from bacteria "Terpene synthase genes originated from bacteria through horizontal gene transfer contribute to terpenoid diversity in fungi" (PMID:31239482) (title)
 - Part of terpene synthase family
 
 ### Biological Role

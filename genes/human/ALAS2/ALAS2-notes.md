@@ -7,34 +7,34 @@ EC 2.3.1.37. Belongs to the class-II PLP-dependent aminotransferase family.
 
 - ALAS2 is the **erythroid-specific 5-aminolevulinate synthase**, the **first and rate-limiting
   enzyme of heme biosynthesis** in erythroid cells.
-  [PMID:32499479 "The first and rate-limiting step is carried out by 5′-aminolevulinate synthase (ALAS; EC 2.3.1.37) in the mitochondria"]
-  [PMID:34492704 "itaconyl-CoA is a competitive inhibitor of the erythroid-specific 5-aminolevulinate synthase (ALAS2), the first and rate-limiting step in heme synthesis"]
+  [source: PMID:32499479 "The first and rate-limiting step is carried out by 5′-aminolevulinate synthase (ALAS; EC 2.3.1.37) in the mitochondria"]
+  [source: PMID:34492704 "itaconyl-CoA is a competitive inhibitor of the erythroid-specific 5-aminolevulinate synthase (ALAS2), the first and rate-limiting step in heme synthesis"]
 - Catalyses the **PLP-dependent condensation of succinyl-CoA and glycine to form aminolevulinic acid
   (ALA), with CoA and CO2 as by-products.**
-  [file:human/ALAS2/ALAS2-uniprot.txt "Catalyzes the pyridoxal 5'-phosphate (PLP)-dependent condensation of succinyl-CoA and glycine to form aminolevulinic acid (ALA), with CoA and CO2 as by-products"]
-  [PMID:32499479 "ALAS catalyses the pyridoxal 5′-phosphate (PLP)-dependent condensation of succinyl-CoA and glycine to form aminolevulinic acid (ALA), with CoA and CO2 as by-products"]
+  [source: file:human/ALAS2/ALAS2-uniprot.txt "Catalyzes the pyridoxal 5'-phosphate (PLP)-dependent condensation of succinyl-CoA and glycine to form aminolevulinic acid (ALA), with CoA and CO2 as by-products"]
+  [source: PMID:32499479 "ALAS catalyses the pyridoxal 5′-phosphate (PLP)-dependent condensation of succinyl-CoA and glycine to form aminolevulinic acid (ALA), with CoA and CO2 as by-products"]
   Rhea:RHEA:12921; EC=2.3.1.37.
 - ALAS2 is **PLP-dependent**; PLP is covalently attached to active-site Lys391 as an internal aldimine
-  [PMID:32499479 "PLP is covalently attached to the active site lysine (Lys391 in human ALAS2 (hsALAS2)) as an internal aldimine adduct"].
+  [source: PMID:32499479 "PLP is covalently attached to the active site lysine (Lys391 in human ALAS2 (hsALAS2)) as an internal aldimine adduct"].
   UniProt: MOD_RES 391 N6-(pyridoxal phosphate)lysine; COFACTOR pyridoxal 5'-phosphate.
 - Two isozymes: ALAS1 (housekeeping/ubiquitous, 3p21.2) and ALAS2 (erythroid, Xp11.21).
-  [PMID:32499479 "ALAS1 (gene location 3p21.2) is the housekeeping enzyme ... ALAS2 (gene location Xp11.21) is predominantly expressed in erythroid progenitor cells, and synthesizes 85–90% of total body heme specifically for hemoglobin production during erythropoiesis"]
+  [source: PMID:32499479 "ALAS1 (gene location 3p21.2) is the housekeeping enzyme ... ALAS2 (gene location Xp11.21) is predominantly expressed in erythroid progenitor cells, and synthesizes 85–90% of total body heme specifically for hemoglobin production during erythropoiesis"]
 - **Homodimer** (obligate; each active site formed from both subunits).
-  [PMID:32499479 "Like its orthologs, hsALAS2 is an obligate homodimer in that each active site is formed from both monomeric subunits, with one PLP molecule bound per active site"]
+  [source: PMID:32499479 "Like its orthologs, hsALAS2 is an obligate homodimer in that each active site is formed from both monomeric subunits, with one PLP molecule bound per active site"]
 - **Localization: mitochondrion.** UniProt SUBCELLULAR LOCATION = Mitochondrion inner membrane,
   peripheral membrane protein; localizes to the **matrix side** of the inner membrane.
-  [file:human/ALAS2/ALAS2-uniprot.txt "Localizes to the matrix side of the mitochondrion inner membrane"]
+  [source: file:human/ALAS2/ALAS2-uniprot.txt "Localizes to the matrix side of the mitochondrion inner membrane"]
   Reactome (R-HSA-189442) and InterPro place it in the mitochondrial matrix. The N-terminal 49-aa
   transit peptide targets the protein to mitochondria.
 - **Regulation:** IRE in the 5'UTR couples translation to iron availability
-  [PMID:2050125 "An iron-responsive element (IRE) motif has been identified in the 5'-untranslated region of the human erythroid ALAS mRNA"];
+  [source: PMID:2050125 "An iron-responsive element (IRE) motif has been identified in the 5'-untranslated region of the human erythroid ALAS mRNA"];
   protein stabilized by hypoxia / proteasome inhibition (LXXLAP prolyl-hydroxylation/vHL pathway)
-  [PMID:16234850 "Hypoxia (1% O2) and inhibition of the proteasome increased both the stability and the specific activity of ALAS2"];
+  [source: PMID:16234850 "Hypoxia (1% O2) and inhibition of the proteasome increased both the stability and the specific activity of ALAS2"];
   competitively inhibited by itaconyl-CoA [PMID:34492704]; C-terminal autoinhibitory loop
-  [PMID:32499479 "C-terminus is a self-inhibitory loop"].
+  [source: PMID:32499479 "C-terminus is a self-inhibitory loop"].
 - **Interactions:** SUCLA2 (β subunit of ATP-specific succinyl-CoA synthetase; UniProt Q9P2R7) —
   physiologically meaningful (channels/supplies succinyl-CoA).
-  [PMID:10727444 "mitochodrially expressed SCS-betaA associates specifically with ALAS-E and not with ALAS-N"]
+  [source: PMID:10727444 "mitochodrially expressed SCS-betaA associates specifically with ALAS-E and not with ALAS-N"]
   BANP (Q8N9N5) from a large-scale Y2H interactome map [PMID:25416956] — not functionally characterized.
 
 ## Disease

@@ -20,18 +20,18 @@ function gives long, misshapen, misaligned cilia with IFT-protein accumulation (
   purified/recombinant ciliary substrates (both underpin the WormBase IDA
   GO:0004674 annotations):
   - Phosphorylates the tubulin-binding N-terminal module of the IFT-B subunit
-    **IFT-74** at 11 Ser/Thr sites [PMID:35969738 "identified 11 phosphorylation sites"],
-    with a defined substrate motif [PMID:35969738 "the DYF-5/MAK kinase substrate motif, (R)PX[S/T]*"].
+    **IFT-74** at 11 Ser/Thr sites [source: PMID:35969738 "identified 11 phosphorylation sites"],
+    with a defined substrate motif [source: PMID:35969738 "the DYF-5/MAK kinase substrate motif, (R)PX[S/T]*"].
     This phosphorylation lowers IFT-74/81 tubulin affinity
-    [PMID:35969738 "reducing the tubulin-binding affinity of IFT-74/81 approximately sixfold"].
+    [source: PMID:35969738 "reducing the tubulin-binding affinity of IFT-74/81 approximately sixfold"].
   - Phosphorylates the **OSM-3** kinesin C-terminal fragment (444-699)
-    [PMID:38806659 "Our in vitro protein kinase assays revealed that DYF-5 directly phosphorylates the C-terminal fragment of OSM-3 (444"].
+    [source: PMID:38806659 "Our in vitro protein kinase assays revealed that DYF-5 directly phosphorylates the C-terminal fragment of OSM-3 (444"].
 - Human/mouse orthologue (RCK/MAK-ICK family) similarity underpins the ISS
   annotations; UniProt EC=2.7.11.1 (Ser/Thr kinase). ATP binding is a standard
   active-site feature (ATP-binding loop 17-25).
 - NOTE on "MAP kinase": DYF-5 was historically named a "MAP kinase"
-  [PMID:17420466 "we identify DYF-5, a conserved MAP kinase"] and is still described as
-  MAPK-family [PMID:38806659 "DYF-5 belongs to a conserved family of mitogen-activated protein kinases (MAPKs) that localize at the distal region of the cilium to regulate ciliary elongation"].
+  [source: PMID:17420466 "we identify DYF-5, a conserved MAP kinase"] and is still described as
+  MAPK-family [source: PMID:38806659 "DYF-5 belongs to a conserved family of mitogen-activated protein kinases (MAPKs) that localize at the distal region of the cilium to regulate ciliary elongation"].
   Molecularly it is a MAK/ICK/CILK1 (RCK) CMGC kinase with a TDY-like activation loop,
   NOT a canonical MAPK that is activated within a three-tier MAP3K→MAP2K→MAPK cascade.
   The specific term GO:0004674 (protein serine/threonine kinase activity, IDA) is the
@@ -43,24 +43,24 @@ function gives long, misshapen, misaligned cilia with IFT-protein accumulation (
   (KLP-11/KLP-20/KAP-1) in the middle segment and homodimeric OSM-3 in the distal
   segment. DYF-5 coordinates the handover between them.
 - In *dyf-5(lf)*: kinesin-II is not restricted to the middle segment
-  [PMID:17420466 "dyf-5 is required "] and OSM-3 detaches from IFT particles and slows
-  [PMID:17420466 "OSM-3 moves at a reduced speed and is not attached to IFT "].
+  [source: PMID:17420466 "dyf-5 is required"] and OSM-3 detaches from IFT particles and slows
+  [source: PMID:17420466 "OSM-3 moves at a reduced speed and is not attached to IFT"].
 - Model: DYF-5 promotes undocking of kinesin-II and docking of OSM-3
-  [PMID:17420466 "in the docking of OSM-3 onto IFT particles"]. Consistent with a direct
+  [source: PMID:17420466 "in the docking of OSM-3 onto IFT particles"]. Consistent with a direct
   action, DYF-5 phosphorylates OSM-3 and regulates it cell-autonomously
-  [PMID:38806659 "DYF-5 regulates OSM-3CA in a cell-autonomous manner"].
+  [source: PMID:38806659 "DYF-5 regulates OSM-3CA in a cell-autonomous manner"].
 
 ### 3. Cilium length / ciliogenesis control (CORE)
 - *dyf-5* null cilia are elongated, misaligned and accumulate IFT proteins
-  [PMID:17420466 "the cilia of dyf-5 loss-of-function (lf) animals are elongated and are not "],
-  [PMID:17420466 "six IFT proteins accumulate in "] — DYF-5 normally restrains cilium
+  [source: PMID:17420466 "the cilia of dyf-5 loss-of-function (lf) animals are elongated and are not"],
+  [source: PMID:17420466 "six IFT proteins accumulate in"] — DYF-5 normally restrains cilium
   elongation (negative regulator of length).
 - Mechanistically, DYF-5→IFT-74 phosphorylation drives ciliary-tip tubulin unloading:
   blocking or mimicking IFT-74 phosphorylation elongates or shortens cilia respectively
-  [PMID:35969738 "Ablation or constitutive activation of IFT-74 phosphorylation abnormally "],
+  [source: PMID:35969738 "Ablation or constitutive activation of IFT-74 phosphorylation abnormally"],
   fitting the balance-point model of length control. DYF-5 protein is positioned at the
   middle-segment tip through the distal tip
-  [PMID:35969738 "the endogenous DYF-5 protein distributes from the tip of the middle ciliary segment"].
+  [source: PMID:35969738 "the endogenous DYF-5 protein distributes from the tip of the middle ciliary segment"].
 
 ### 4. Localization (well supported, non-core)
 - Perikaryon, dendrite, axon and cilium (UniProt EXP/IDA, PMID:17420466); enriched at
@@ -70,7 +70,7 @@ function gives long, misshapen, misaligned cilia with IFT-protein accumulation (
 ## What is NOT known (candidate knowledge gaps)
 - **Full in-vivo substrate set.** Only two direct substrates (IFT-74, OSM-3) are
   biochemically established; the field explicitly states more remain
-  [PMID:35969738 "understanding the undocking of kinesin-II and docking of OSM-3 onto IFT particles"].
+  [source: PMID:35969738 "understanding the undocking of kinesin-II and docking of OSM-3 onto IFT particles"].
   Which substrate(s) mediate the kinesin-II undocking step is unresolved.
 - **Mechanism of the kinesin-II→OSM-3 handoff.** It is unknown whether DYF-5 triggers
   handover directly by phosphorylating a motor/adaptor or indirectly via IFT-train

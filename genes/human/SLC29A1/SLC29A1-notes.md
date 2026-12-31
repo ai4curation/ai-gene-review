@@ -20,10 +20,7 @@ Nucleosides (core, high affinity, Km ~11–580 µM): adenosine, guanosine, inosi
 uridine, thymidine, cytidine [PMID:10722669, PMID:8986748, PMID:9396714,
 PMID:12527552]. Also purine/pyrimidine **nucleobases** (lower affinity, Km mM
 range: adenine 3200, thymine 6300, hypoxanthine 6000 µM) — adenine, guanine,
-hypoxanthine, thymine, uracil [PMID:21795683 (full text), "hENT1 additionally
-transports thymine and adenine and, to a lesser extent, uracil and guanine.
-Fluxes of hypoxanthine, thymine, and adenine by hENT1 were saturable and
-inhibited by NBMPR"]. Nicotinamide is a newer substrate [PMID:39885119, UniProt
+hypoxanthine, thymine, uracil [source: PMID:21795683 "hENT1 additionally transports thymine and adenine and, to a lesser extent, uracil and guanine. Fluxes of hypoxanthine, thymine, and adenine by hENT1 were saturable and inhibited by NBMPR"] (full text). Nicotinamide is a newer substrate [PMID:39885119, UniProt
 CATALYTIC ACTIVITY nicotinamide] — not in GOA; candidate addition.
 
 ## Pharmacology / inhibitors
@@ -42,10 +39,7 @@ non-core (xenobiotic transport) / over-annotation (xenobiotic metabolism).
 - Regulates extracellular **inosine** in brown adipose tissue → BAT-dependent
   energy expenditure [PMID:35790189].
 - Plasma-membrane protein; polarized epithelia show basolateral (renal, Sertoli)
-  and apical (renal) localization [PMID:12527552 "both transporters are expressed
-  on the basolateral membrane. hENT1 is also present on the apical membrane";
-  PMID:23639800 "ENT1 to be located on the basolateral membrane of human and rat
-  Sertoli cells"]. Erythrocyte membrane; complex with stomatin (STOM)
+  and apical (renal) localization [source: PMID:12527552 "both transporters are expressed on the basolateral membrane. hENT1 is also present on the apical membrane"] [source: PMID:23639800 "ENT1 to be located on the basolateral membrane of human and rat Sertoli cells"]. Erythrocyte membrane; complex with stomatin (STOM)
   [PMID:23219802]. Detected at the blood-brain barrier by quantitative proteomics
   [PMID:23137377].
 
@@ -75,3 +69,16 @@ non-core (xenobiotic transport) / over-annotation (xenobiotic metabolism).
 - Synapse CC (presynapse/postsynapse, IEA): KEEP_AS_NON_CORE (plausible CNS
   location, rodent-ortholog electronic).
 - Blood-brain barrier transport GO:0150104 (NAS): KEEP_AS_NON_CORE.
+
+## Ontology verifications (2026-12-20)
+
+- GO:0015395 "nucleoside transmembrane transporter activity, down a concentration
+  gradient" — confirmed via OLS as a live, non-obsolete term with that exact label.
+  This is the core equilibrative MF asserted for ENT1 (NEW, IC), capturing the
+  Na+-independent facilitated-diffusion mechanism that distinguishes it from the
+  REMOVEd GO:0015389 Na+-symporter term.
+- Nicotinamide transport proposed term: the natural parent GO:0042887 "amide
+  transmembrane transporter activity" is **obsolete** (confirmed via OLS), so the
+  proposed_parent is kept at GO:0022857 (transmembrane transporter activity).
+  Supporting evidence for the nicotinamide activity: Rhea:RHEA:86679 and
+  PubMed:39885119.

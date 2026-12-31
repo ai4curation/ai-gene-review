@@ -6,19 +6,10 @@ Deep research: no provider deep-research run was possible in this session (no
 provider API keys). The review rests on two full-text papers on this protein,
 the UniProt entry (PE 3, homology-inferred), and the local PTHR10314 PAINT table.
 
-- Substrates: [PMID:41541697 "PA2709 is reactive only with the OAS+bisulfide
-  substrate couple, while PA0932 is reactive with both OAS+bisulfide and
-  OAS+thiosulfate couples."] and classification as EC 2.5.1.144
-  [PMID:41541697 "while PA0932 is also a S-sulfocysteine synthase
-  (O-acetyl-L-serine-dependent) (EC 2.5.1.144)"].
-- Independent confirmation of thiosulfate specialization [PMID:41676964
-  "Growth phenotypes further indicated that PaCysK primarily supports
-  sulfide‐dependent cysteine biosynthesis, whereas PaCysM is specialized for
-  thiosulfate utilization, consistent with their distinct catalytic
-  properties."].
-- Redundancy: [PMID:41541697 "Deletion of either one of the two genes does not
-  lead to cysteine auxotrophy, which is reached only with the double deletion
-  mutant."].
+- Substrates: [source: PMID:41541697 "PA2709 is reactive only with the OAS+bisulfide substrate couple, while PA0932 is reactive with both OAS+bisulfide and OAS+thiosulfate couples."] and classification as EC 2.5.1.144
+  [source: PMID:41541697 "while PA0932 is also a S-sulfocysteine synthase (O-acetyl-L-serine-dependent) (EC 2.5.1.144)"].
+- Independent confirmation of thiosulfate specialization [source: PMID:41676964 "Growth phenotypes further indicated that PaCysK primarily supports sulfide‐dependent cysteine biosynthesis, whereas PaCysM is specialized for thiosulfate utilization, consistent with their distinct catalytic properties."].
+- Redundancy: [source: PMID:41541697 "Deletion of either one of the two genes does not lead to cysteine auxotrophy, which is reached only with the double deletion mutant."].
 - PLP stoichiometry measured on the purified enzyme (PMID:41676964); added as a
   NEW non-core PLP binding row, matching the E. coli CysM review.
 - GO has no MF term for the thiosulfate reaction (label search for

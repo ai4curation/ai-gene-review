@@ -13,23 +13,23 @@ on their abstracts and does not claim details only present in the full text.
 ## Enzyme activity and electron donor
 
 - Plant GcpE carries a [4Fe-4S] cluster and makes HMBPP from MEcPP
-  [PMID:15650872 "It corresponds to a [4Fe-4S] cluster, suggesting that both plant and bacterial enzymes catalyze the reduction of 2-C-methyl-D-erythritol 2,4-cyclodiphosphate into (E)-4-hydroxy-3-methylbut-2-enyl diphosphate via two consecutive one-electron transfers"].
+  [source: PMID:15650872 "It corresponds to a [4Fe-4S] cluster, suggesting that both plant and bacterial enzymes catalyze the reduction of 2-C-methyl-D-erythritol 2,4-cyclodiphosphate into (E)-4-hydroxy-3-methylbut-2-enyl diphosphate via two consecutive one-electron transfers"].
 - The plant enzyme cannot use the bacterial flavodoxin shuttle
-  [PMID:15650872 "the plant enzyme could not use this reduction system"]; activity in
+  [source: PMID:15650872 "the plant enzyme could not use this reduction system"]; activity in
   that paper was detected only with a 5-deazaflavin radical, so the ferredoxin-specific
   part of GO:0046429 does not come from this paper.
 - Ferredoxin coupling comes from PMID:16480720: illuminated spinach thylakoids alone
   reduce the Arabidopsis enzyme, and in the dark ferredoxin, FNR and NADPH are needed
-  [PMID:16480720 "In the dark, the plant GcpE catalysis requires in addition of ferredoxin NADP(+)/ferredoxin oxido-reductase and NADPH as electron shuttle."].
+  [source: PMID:16480720 "In the dark, the plant GcpE catalysis requires in addition of ferredoxin NADP(+)/ferredoxin oxido-reductase and NADPH as electron shuttle."].
   The abstract says the light reaction acts "most probably via ferredoxin", so the
   direct ferredoxin requirement rests on the dark-reaction reconstitution.
 - In vivo function: the mature Arabidopsis protein complements an E. coli gcpE mutant
-  [PMID:11943178 "the Arabidopsis mature GCPE was able to complement a gcpE-defective E. coli strain"].
+  [source: PMID:11943178 "the Arabidopsis mature GCPE was able to complement a gcpE-defective E. coli strain"].
 
 ## Localization
 
 - N-terminal transit peptide targets the protein to chloroplasts in vivo
-  [PMID:11943178 "We demonstrate that the N-terminal region targets the Arabidopsis protein to chloroplasts in vivo"].
+  [source: PMID:11943178 "We demonstrate that the N-terminal region targets the Arabidopsis protein to chloroplasts in vivo"].
 - GFP fusions place the MEP pathway enzymes in chloroplasts [PMID:18236010].
 - Stromal proteomics (PMID:16207701, PMID:18431481, PMID:20061580) identify it in
   purified stroma; AT_CHLORO (PMID:20061580) specifically assigned subplastidial
@@ -42,7 +42,7 @@ on their abstracts and does not claim details only present in the full text.
 ## Mutant phenotypes (pleiotropic)
 
 - clb4 null: albino, early arrest of chloroplast differentiation
-  [PMID:15133149 "Molecular characterization of the noncell autonomous clb4 mutant established that the CLB4 gene encodes for hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate synthase (HDS)"].
+  [source: PMID:15133149 "Molecular characterization of the noncell autonomous clb4 mutant established that the CLB4 gene encodes for hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate synthase (HDS)"].
   This reflects loss of plastid isoprenoids (carotenoids, chlorophyll phytol,
   plastoquinone), not a direct role in chloroplast organization; no NEW row was added.
 - csb3 (G696D, clb4-3) hypomorph: enhanced SA-dependent resistance to biotrophs,
@@ -57,7 +57,7 @@ on their abstracts and does not claim details only present in the full text.
 PAINT places GO:0046429 at PTN000765215 and chloroplast at PTN000765210, with At5g60600
 itself among the experimental seeds (expected, not circular). Plant HDS belongs to the
 long "plant-type" IspG (IPR017178, PIRSF037336) with an extra central domain
-[PMID:11943178 "contains two structural domains that are absent in the E. coli protein: an N-terminal extension and a central domain of 30 kDa"].
+[source: PMID:11943178 "contains two structural domains that are absent in the E. coli protein: an N-terminal extension and a central domain of 30 kDa"].
 
 
 ## PANTHER 19.0 IBA phylogenetic audit (2026-12-15)

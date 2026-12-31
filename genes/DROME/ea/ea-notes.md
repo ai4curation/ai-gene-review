@@ -35,20 +35,20 @@ PMID:16566925, cited by UniProt) and the UniProt Swiss-Prot record.
 ### Experimentally established in D. melanogaster
 
 - Serine endopeptidase activity: recombinant/refolded Easter cleaves
-  pro-Spaetzle [PMID:9533958 "An active form of Easter protease cleaves the Spätzle protein"],
-  [PMID:23729565 "show that the renatured enzyme performs the activation cleavage of two Spätzle isoforms"].
-- Activated by Snake [PMID:11296245 "GD activates Snake, which in turn activates Easter"];
+  pro-Spaetzle [source: PMID:9533958 "An active form of Easter protease cleaves the Spätzle protein"],
+  [source: PMID:23729565 "show that the renatured enzyme performs the activation cleavage of two Spätzle isoforms"].
+- Activated by Snake [source: PMID:11296245 "GD activates Snake, which in turn activates Easter"];
   Snake cleavage of Easter is the first Pipe-dependent step
-  [PMID:20605458 "the proteolysis of Easter by Snake is the first Pipe-dependent step"].
+  [source: PMID:20605458 "the proteolysis of Easter by Snake is the first Pipe-dependent step"].
 - Zymogen distributed in extracellular (perivitelline) space
-  [PMID:1425342 "appears to be evenly distributed in the extracellular space"].
+  [source: PMID:1425342 "appears to be evenly distributed in the extracellular space"].
 - Loss of function dorsalizes, gain of function ventralizes
-  [PMID:2492450 "Loss-of-function mutations in easter result in a dorsalization of the embryonic pattern"].
-- Product required only after fertilization [PMID:2492450 "the easter product is only required after fertilization"],
+  [source: PMID:2492450 "Loss-of-function mutations in easter result in a dorsalization of the embryonic pattern"].
+- Product required only after fertilization [source: PMID:2492450 "the easter product is only required after fertilization"],
   which is why the oocyte-polarity term GO:0007311 was modified to GO:0009950.
 - Inhibited covalently by Spn27A [PMID:14667416], [PMID:14654000].
 - Not the immune Spaetzle-processing enzyme: SPE fills that role
-  [PMID:16399077 "Although in Drosophila the Easter protease processes the pro-Spätzle protein to generate the Toll ligand during development"].
+  [source: PMID:16399077 "Although in Drosophila the Easter protease processes the pro-Spätzle protein to generate the Toll ligand during development"].
 
 ### Decisions
 

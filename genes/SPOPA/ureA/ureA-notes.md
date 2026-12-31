@@ -3,7 +3,7 @@
 ## What the protein is
 
 - Reviewed Swiss-Prot entry P41022, 100 aa, same strain and same ure operon as ureB and
-  ureC [file:SPOPA/ureA/ureA-uniprot.txt "STRAIN=ATCC 11859 / DSM 33 / NCIB 8841 / NCTC 4822"].
+  ureC [source: file:SPOPA/ureA/ureA-uniprot.txt "STRAIN=ATCC 11859 / DSM 33 / NCIB 8841 / NCTC 4822"].
 - Gamma chain of the three-chain urease: "Heterotrimer of UreA (gamma), UreB (beta) and
   UreC (alpha) subunits. Three heterotrimers associate to form the active enzyme"
   [file:SPOPA/ureA/ureA-uniprot.txt], with ECO:0000269 evidence from the S. pasteurii
@@ -22,8 +22,7 @@
 - All the metal chemistry is on the alpha subunit: "Binds 2 nickel ions per subunit"
   with ligands His137, His139, carboxy-Lys220, His249, His275 and Asp363
   [file:SPOPA/ureC/ureC-uniprot.txt], consistent with the native structure
-  [PMID:10368287 "In the native enzyme, the coordination sphere of each of the two nickel
-  ions is completed by a water molecule and a bridging hydroxide."].
+  [source: PMID:10368287 "In the native enzyme, the coordination sphere of each of the two nickel ions is completed by a water molecule and a bridging hydroxide."].
 - The GO:0016151 row comes from interpro2go. Both source entries were checked against the
   InterPro API: IPR002026 (Urease, gamma/gamma-beta subunit) and IPR036463 (Urease, gamma
   subunit superfamily) each map to GO:0016151 nickel cation binding and GO:0043419 urea

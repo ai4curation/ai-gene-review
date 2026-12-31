@@ -12,10 +12,10 @@ UniProt P12683; HMG-CoA reductase 1, EC 1.1.1.34; polytopic ER/nuclear-envelope 
 - Aligned the broad `GO:0008299` process calls after review: the PANTHER/InterPro family-level assertions remain correct broad isoprenoid parent calls, while the YeastPathways `IPPSYN-PWY` RCA should narrow to `GO:0019287`.
 
 ## Evidence journal
-- [PMID:3526336 "Assays of HMG-CoA reductase activity in extracts from hmg1- and hmg2- mutants indicate that HMG1 contributes at least 83% of the activity found in wild-type cells."]; double mutant lethal [PMID:3526336].
-- Redundancy [PMID:2828155 "Although cells bearing null mutations in both genes are inviable, cells bearing a null mutation in either gene are viable."]
-- Localisation [PMID:8744950 "At endogenous expression levels, Hmg1p and Hmg2p were both primarily localized in the nuclear envelope."]; overexpression induces ER proliferations.
-- Catalytic-domain overexpression raises squalene [PMID:9292983 "This overproduction leads to an enhancement of squalene production, implying that HMG-R has been deregulated."]
+- [source: PMID:3526336 "Assays of HMG-CoA reductase activity in extracts from hmg1- and hmg2- mutants indicate that HMG1 contributes at least 83% of the activity found in wild-type cells."]; double mutant lethal [PMID:3526336].
+- Redundancy [source: PMID:2828155 "Although cells bearing null mutations in both genes are inviable, cells bearing a null mutation in either gene are viable."]
+- Localisation [source: PMID:8744950 "At endogenous expression levels, Hmg1p and Hmg2p were both primarily localized in the nuclear envelope."]; overexpression induces ER proliferations.
+- Catalytic-domain overexpression raises squalene [source: PMID:9292983 "This overproduction leads to an enhancement of squalene production, implying that HMG-R has been deregulated."]
 - Hmg1-Hmg2 heteromer in 4 interactome datasets (PMID:16429126, 18467557, 31454312, 37968396).
 
 ## Decisions

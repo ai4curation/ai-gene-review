@@ -21,14 +21,14 @@ therefore the only zebrafish experimental study of the protein.
 ### What is experimentally established for zebrafish dnajc6 (PMID:20082716, full text)
 
 - Orthology: zAux (XP_001336673, 873 aa, chromosome 6) is the auxilin ortholog, distinct from gak
-  [PMID:20082716 "However, while zAux is similar to zGAK, it is more similar to human and mouse auxilin proteins (Figure 2A)"].
+  [source: PMID:20082716 "However, while zAux is similar to zGAK, it is more similar to human and mouse auxilin proteins (Figure 2A)"].
 - Localization, heterologous (HeLa, GFP-tagged, overexpressed): mostly cytosolic with perinuclear
-  enrichment overlapping clathrin [PMID:20082716 "In cells expressing low levels of GFP-zGAK or GFP-zAux (marked by asterisks), GFP signals were mostly cytosolic and slightly enriched near the perinuclear regions."].
+  enrichment overlapping clathrin [source: PMID:20082716 "In cells expressing low levels of GFP-zGAK or GFP-zAux (marked by asterisks), GFP signals were mostly cytosolic and slightly enriched near the perinuclear regions."].
   ZFIN's cytosol and perinuclear-region IDA annotations come from this and sit on A0A8M9QG43, not on
   A0A8M9Q6X2.
-- Overexpression produces clathrin-positive aggregates [PMID:20082716 "However, these cells also contained large GFP-positive aggregates (indicated by solid arrows and arrowheads) that were intensely clathrin-positive."].
+- Overexpression produces clathrin-positive aggregates [source: PMID:20082716 "However, these cells also contained large GFP-positive aggregates (indicated by solid arrows and arrowheads) that were intensely clathrin-positive."].
 - Cross-species functional rescue: GFP-zAux rescues the Drosophila dAux neurogenic eye phenotype and
-  lethality, and the J domain is required [PMID:20082716 "these J-deletions failed to rescue the extra Elav-positive cell phenotype (Figure 4E &4F) and the lethality, suggesting that, like dAux, the J-domain is critical for the functions of these auxilin family proteins."].
+  lethality, and the J domain is required [source: PMID:20082716 "these J-deletions failed to rescue the extra Elav-positive cell phenotype (Figure 4E &4F) and the lethality, suggesting that, like dAux, the J-domain is critical for the functions of these auxilin family proteins."].
 - Expression: predominantly neural during embryogenesis (in situ).
 - The morpholino Notch/neurogenesis phenotypes in this paper concern gak, not dnajc6, and are not
   transferred.
@@ -55,7 +55,7 @@ A0A8M9QG43 differs from it by 5 N-terminal residues.
 
 UniRule UR000414225 assigns phosphoprotein phosphatase and hydrolase activity. Bovine auxilin
 structure: P-loop lacks the final Arg of HCxxGxxR and no activity is detected
-[PMID:20826345 "Differences at key residues in the catalytic cleft suggest that the PTEN-like region of auxilin will not have phosphatase activity, however, and indeed, no activity can be detected."].
+[source: PMID:20826345 "Differences at key residues in the catalytic cleft suggest that the PTEN-like region of auxilin will not have phosphatase activity, however, and indeed, no activity can be detected."].
 `dnajc6-bioinformatics/ploop_check.py`: the zebrafish window 222-230 is TCSDGRAPS (Pro at the Arg
 position, Thr at the His position). Zebrafish Cys223 aligns to human Cys164 (HCLDGRAAS). J-domain
 HPD is intact (943-945). Both UniRule MF rows were removed.

@@ -20,14 +20,14 @@ Ready to paste into a new [geneontology/go-ontology](https://github.com/geneonto
 
 **Why**
 
-1. **The source is a system, not a reaction.** GO:0004321 takes its definition from EC 2.3.1.86, whose accepted IUBMB name is "fatty-acyl-CoA synthase system" (alternative name "yeast fatty acid synthase"). The EC comment describes the fungal multienzyme complex of two subunits that together carry out EC 2.3.1.38, 2.3.1.39, 2.3.1.41, 1.1.1.100, 4.2.1.59, 1.3.1.10 and 1.1.1.279. The overall equation is the net of that cycle, run on an α6β6 complex: "The alpha and beta polypeptide chains form the six catalytic domains required for fatty acid synthesis" (PMID:17431175). No single gene product enables it, and each component step already has a GO MF term.
+1. **The source is a system, not a reaction.** GO:0004321 takes its definition from EC 2.3.1.86, whose accepted IUBMB name is "fatty-acyl-CoA synthase system" (alternative name "yeast fatty acid synthase"). The EC comment describes the fungal multienzyme complex of two subunits that together carry out EC 2.3.1.38, 2.3.1.39, 2.3.1.41, 1.1.1.100, 4.2.1.59, 1.3.1.10 and 1.1.1.279. The overall equation is the net of that cycle, run on an α6β6 complex: [source: PMID:17431175 "The alpha and beta polypeptide chains form the six catalytic domains required for fatty acid synthesis"]. No single gene product enables it, and each component step already has a GO MF term.
 2. **Reaction resources do not use it.** Rhea has the equation as RHEA:22896, but with no EC number and no UniProtKB entries annotated to it, and its stoichiometry differs from the EC equation ("2n NADPH + 2n H(+) = a long-chain fatty acyl-CoA + n CO2 + 2n NADP(+) + n CoA + H2O" against EC's "2n NADPH + 4n H(+)" with no water). Swiss-Prot's S. cerevisiae FAS1 (P07149) and FAS2 (P19097) give the 2.3.1.86 reaction as free text without a Rhea cross-reference, while each of their partial reactions carries one.
 3. **Most current annotations are on proteins that cannot perform it.** Of 17,305 annotations to GO:0004321, about 3,684 (21%) are on fungal FAS subunits. The rest:
 
    | Annotations | Proteins | Route |
    |---:|---|---|
    | 12,690 | PTHR43605 AMP-forming acyl-CoA ligases (EC 6.2.1) | PAINT IBD on PTN001944787 seeded by one RGD IDA, then IBA and TreeGrafter (geneontology/go-annotation#6642) |
-   | 520 | Bacterial modular polyketide and PUFA synthases | EC2GO from EC 2.3.1.86 added by UniProt rule ARBA00048237 |
+   | 520 | Bacterial modular polyketide and PUFA synthases | EC2GO from EC 2.3.1.86 added by an earlier version of UniProt rule ARBA00048237 (removed in UniProt 2026_04; the GO rows are stale) |
    | 163 | Other bacterial acyl-CoA ligases | EC2GO from EC 2.3.1.86 typed by genome submitters (e.g. "Long-chain-fatty-acid--CoA ligase, EC=2.3.1.86") |
    | 39 | Other acyl-CoA ligases | IDA, IMP and ISO rows (GeneDB, MTBBASE, TAIR, MGI, RGD) and EnsemblPlants projections |
    | 83 | Oomycete and other non-fungal FAS-like proteins | EC2GO; uncertain |

@@ -17,17 +17,11 @@ GT47A (A9RGD8). Both are xylan backbone beta-1,4-xylosyltransferases (xylan
 synthases).
 
 - Biochemistry: purified IRX10-L polymerises beta-1,4-xylan from UDP-Xyl
-  [PMID:25141999 "These data unambiguously establish that IRX10-L is a polymerizing
-  GT that forms β-(1→4) linkages by transferring multiple xylosyl residues from
-  UDP-Xyl to the non-reducing end of xylooligosaccharide acceptors"]. AtIRX10 is
-  active but weak in vitro [PMID:25139408 "We also find lower but reproducible
-  xylan xylosyltransferase activity with A. thaliana IRX10"].
-- Genetics: redundant pair [PMID:18980662 "irx10 irx10-L double mutant plants
-  showed a much more severe irx and whole-plant phenotype, suggesting considerable
-  functional redundancy between these two genes"]. IRX10 is the major
+  [source: PMID:25141999 "These data unambiguously establish that IRX10-L is a polymerizing GT that forms β-(1→4) linkages by transferring multiple xylosyl residues from UDP-Xyl to the non-reducing end of xylooligosaccharide acceptors"]. AtIRX10 is
+  active but weak in vitro [source: PMID:25139408 "We also find lower but reproducible xylan xylosyltransferase activity with A. thaliana IRX10"].
+- Genetics: redundant pair [source: PMID:18980662 "irx10 irx10-L double mutant plants showed a much more severe irx and whole-plant phenotype, suggesting considerable functional redundancy between these two genes"]. IRX10 is the major
   secondary-wall gene [PMID:20424005], IRX10L the primary-wall gene
-  [PMID:26043357 "IRX9L, IRX10L and IRX14 are required for xylan backbone
-  synthesis in primary cell wall synthesising tissues"].
+  [source: PMID:26043357 "IRX9L, IRX10L and IRX14 are required for xylan backbone synthesis in primary cell wall synthesising tissues"].
 - Complex: in asparagus, IRX9, IRX10 and IRX14A are all needed for activity in
   planta and form a Golgi complex [PMID:26951434].
 
@@ -48,8 +42,7 @@ synthases).
 1. GO:0080116 glucuronoxylan glucuronosyltransferase activity (IMP, PMID:18980662,
    on both genes; IBA on IRX10L from PTN001667002) is the wrong MF. The paper
    reports loss of beta(1,4) xylosyltransferase activity. GlcA transfer is done by
-   GT8 GUX enzymes [PMID:26043357 "GUX3 is the only glucuronyltransferase required
-   for the addition of the GlcA decorations on the xylan"]. MODIFY to GO:0047517;
+   GT8 GUX enzymes [source: PMID:26043357 "GUX3 is the only glucuronyltransferase required for the addition of the GlcA decorations on the xylan"]. MODIFY to GO:0047517;
    recorded as a TAIR source defect. The term probably stems from the GUT1/GUT2
    aliases (after tobacco NpGUT1).
 2. GO:0009101 glycoprotein biosynthetic process (InterPro2GO, IPR004263) does not

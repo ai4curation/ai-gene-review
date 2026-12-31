@@ -29,24 +29,24 @@ consulted.
 ### Key human / mammalian experimental findings
 
 - Positional cloning; IgSF transmembrane protein; mutated in Finnish congenital
-  nephrotic syndrome [PMID:9660941 "is a 1241-residue putative transmembrane protein of the immunoglobulin"].
+  nephrotic syndrome [source: PMID:9660941 "is a 1241-residue putative transmembrane protein of the immunoglobulin"].
 - Human nephrin localises to the slit diaphragm by immunogold EM
-  [PMID:10393930 "at the slit between podocyte foot processes"]; NPHS1 patients
-  lack SD [PMID:10393930 "characterized by massive proteinuria already in utero and lack of slit diaphragm"].
+  [source: PMID:10393930 "at the slit between podocyte foot processes"]; NPHS1 patients
+  lack SD [source: PMID:10393930 "characterized by massive proteinuria already in utero and lack of slit diaphragm"].
 - Mouse Nphs1 KO: absent SD, foot process effacement, neonatal death
-  [PMID:11136707 "effacement of podocyte foot processes and absence of the slit diaphragm,"].
+  [source: PMID:11136707 "effacement of podocyte foot processes and absence of the slit diaphragm,"].
 - Homophilic adhesion of human nephrin ectodomain (SPR) and cell aggregation
-  [PMID:14633607 "homophilic interactions that could promote cellular contacts through direct"].
+  [source: PMID:14633607 "homophilic interactions that could promote cellular contacts through direct"].
 - Heterophilic: human nephrin binds worm SYG-1 (Neph1 ortholog) and rescues syg-2
-  mutants [PMID:21858180 "both SYG-2 and nephrin could also be shown to strongly bind to SYG-1 by co-immunoprecipitation"].
+  mutants [source: PMID:21858180 "both SYG-2 and nephrin could also be shown to strongly bind to SYG-1 by co-immunoprecipitation"].
   Reactome curates NPHS1:KIRREL cis heterodimers.
 - Phospho-tyrosine signalling: Src-family (Fyn) phosphorylates cytoplasmic YDxV
   motifs that recruit Nck SH2, driving actin assembly
-  [PMID:16525419 "multiple YDxV sites that form preferred binding motifs for the Nck SH2 domain"];
-  [PMID:16543952 "these observations establish a function for nephrin in"].
+  [source: PMID:16525419 "multiple YDxV sites that form preferred binding motifs for the Nck SH2 domain"];
+  [source: PMID:16543952 "these observations establish a function for nephrin in"].
 - Podocin binds the cytoplasmic tail and enhances nephrin signalling (PMID:11562357).
 - Myoblast fusion (zebrafish morphants, mouse KO myoblasts in vitro):
-  [PMID:19470472 "suggest that nephrin plays a role in secondary fusion of myoblasts into nascent"].
+  [source: PMID:19470472 "suggest that nephrin plays a role in secondary fusion of myoblasts into nascent"].
   Necessity-level evidence only; kept non-core.
 
 ### Decisions summary

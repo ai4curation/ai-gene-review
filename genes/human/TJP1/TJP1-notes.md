@@ -38,7 +38,5 @@ half of ZO-1 cosediments with F-actin" [PMID:9792688].
 The 2026-12-12 follow-up tried `just deep-research human TJP1 --provider perplexity`,
 but the deep-research wrapper reported that the Perplexity provider was unavailable.
 PMID:16923393, fetched as abstract-only for this follow-up, supports a ZO-1/ZO-2
-role in claudin polymerization during tight-junction strand formation [PMID:16923393
-"These findings indicate that ZO-1 and ZO-2 can independently determine whether
-and where claudins are polymerized."]. Because the cached abstract does not identify
+role in claudin polymerization during tight-junction strand formation [source: PMID:16923393 "These findings indicate that ZO-1 and ZO-2 can independently determine whether and where claudins are polymerized."]. Because the cached abstract does not identify
 the assayed species or constructs, this round did not add a human TJP1 NEW row.

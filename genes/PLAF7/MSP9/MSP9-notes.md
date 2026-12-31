@@ -22,17 +22,12 @@ erythrocyte receptor-binding molecular function:
 
 - Kushwaha et al. 2002 reports that ABRA localizes in the parasitophorous
   vacuole, associates with the merozoite surface at schizont rupture, and binds
-  Band 3 through its N-terminus [PMID:12076769, "In addition to the recombinant
-  fragments, native ABRA derived from the P. falciparum-infected erythrocytes
-  also showed binding to band 3 protein"].
+  Band 3 through its N-terminus [source: PMID:12076769 "In addition to the recombinant fragments, native ABRA derived from the P. falciparum-infected erythrocytes also showed binding to band 3 protein"].
 - Li et al. 2004 independently found two MSP9 regions that bind the 5ABC region
   and intact erythrocytes, soluble 5ABC inhibited the interaction, and the same
-  two MSP9 fragments blocked reinvasion [PMID:14630931, "Native MSP9 as well as
-  recombinant polypeptides derived from two regions of MSP9 (MSP9/Delta1 and
-  MSP9/Delta2) interacted with both 5ABC and intact erythrocytes"].
+  two MSP9 fragments blocked reinvasion [source: PMID:14630931 "Native MSP9 as well as recombinant polypeptides derived from two regions of MSP9 (MSP9/Delta1 and MSP9/Delta2) interacted with both 5ABC and intact erythrocytes"].
 - Paul et al. 2018 placed MSP9 in a MSP1 p38/p42 complex and found that MSP9
-  and MSP6 bound human erythrocytes [PMID:29511044, "Among the proteins of
-  MSP-1 complex, PfMSP-6 and PfMSP-9 bound to human erythrocytes"].
+  and MSP6 bound human erythrocytes [source: PMID:29511044 "Among the proteins of MSP-1 complex, PfMSP-6 and PfMSP-9 bound to human erythrocytes"].
 
 The two seeded GeneDB rows rest on papers whose cached abstracts do not expose
 the complete localization experiments, so their figure/results text is not

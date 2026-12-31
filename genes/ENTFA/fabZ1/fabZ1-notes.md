@@ -3,9 +3,9 @@
 ## 2026-11-13
 
 - FabZ1 is the E. faecalis FabZ homolog that replaces E. coli FabA
-  [PMID:15194690 "Therefore E. faecalis FabZ1 is a bifunctional dehydratase/isomerase"].
+  [source: PMID:15194690 "Therefore E. faecalis FabZ1 is a bifunctional dehydratase/isomerase"].
   Lu et al. call it EfFabN
-  [PMID:15980063 "One of these, termed EfFabN, carries out the isomerization reaction in vivo, whereas the other, EfFabZ, does not"],
+  [source: PMID:15980063 "One of these, termed EfFabN, carries out the isomerization reaction in vivo, whereas the other, EfFabZ, does not"],
   and its isomerase activity maps to the beta3/beta4 tunnel strands.
 - **Accession mapping caveat.** Wang and Cronan identify the protein only as
   the one "annotated as FabZ1" in the E. faecalis genome. UniProt has two

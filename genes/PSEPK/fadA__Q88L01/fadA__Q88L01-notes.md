@@ -12,7 +12,7 @@ The reviewed UniProt entry is a HAMAP-rule-typed FadA: the rule `MF_01620` names
 the protein *3-ketoacyl-CoA thiolase*, assigns EC 2.3.1.16 and Rhea RHEA:21564,
 places it in the fatty acid beta-oxidation pathway, and calls it the
 "Fatty acid oxidation complex subunit beta"
-[file:PSEPK/fadA__Q88L01/fadA__Q88L01-uniprot.txt "HAMAP; MF_01620; FadA; 1."].
+[source: file:PSEPK/fadA__Q88L01/fadA__Q88L01-uniprot.txt "HAMAP; MF_01620; FadA; 1."].
 
 Critically, the PANTHER assignment is to the **FadA-specific subfamily**, not to
 the family root:

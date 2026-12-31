@@ -10,19 +10,15 @@ deep-research file, and no such file was created.
 
 Q5FRY1 is an unreviewed (TrEMBL) entry, 119 AA, from the *G. oxydans* 621H reference
 proteome UP000006375, locus tag GOX1096, sequenced in the 621H genome project
-[PMID:15665824 "chromosome consists of 2,702,173 base pairs and contains 2,432 open
-reading frames"]. The whole functional annotation of the entry comes from one curated
+[source: PMID:15665824 "chromosome consists of 2,702,173 base pairs and contains 2,432 open reading frames"]. The whole functional annotation of the entry comes from one curated
 UniRule system, HAMAP MF_00272 (GcvH):
 
 - Name and gene symbol: `RecName: Full=Glycine cleavage system H protein
   {ECO:0000256|HAMAP-Rule:MF_00272}`, `Name=gcvH {ECO:0000256|HAMAP-Rule:MF_00272}`.
-- Function: [file:GLUOX/gcvH/gcvH-uniprot.txt "The glycine cleavage system catalyzes
-  the degradation of glycine. The H protein shuttles the methylamine group of glycine
-  from the P protein to the T protein"].
-- Cofactor: [file:GLUOX/gcvH/gcvH-uniprot.txt "Binds 1 lipoyl cofactor covalently"],
+- Function: [source: file:GLUOX/gcvH/gcvH-uniprot.txt "The glycine cleavage system catalyzes the degradation of glycine. The H protein shuttles the methylamine group of glycine from the P protein to the T protein"].
+- Cofactor: [source: file:GLUOX/gcvH/gcvH-uniprot.txt "Binds 1 lipoyl cofactor covalently"],
   with `MOD_RES 59 /note="N6-lipoyllysine"` (HAMAP plus PIRSR617453-50).
-- Subunit: [file:GLUOX/gcvH/gcvH-uniprot.txt "The glycine cleavage system is composed
-  of four proteins: P, T, L and H"].
+- Subunit: [source: file:GLUOX/gcvH/gcvH-uniprot.txt "The glycine cleavage system is composed of four proteins: P, T, L and H"].
 
 Independent signature support for family membership is strong and comes from several
 resources that do not derive from one another: NCBIfam TIGR00527 (gcvH) and NF002270,
@@ -70,13 +66,9 @@ the lipoyl synthase, i.e. LipB (GOX0046) and LipA (GOX2293) in this organism.
 Second, GcvH *does* genuinely participate in lipoylation in one clade, and that clade
 is defined by enzymes *G. oxydans* does not have. In *Bacillus subtilis*, LipM
 octanoylates GcvH and LipL then amidotransfers the group onto the E2 subunits, which
-makes octanoyl-GcvH a mandatory waypoint: [PMID:21338421 "GcvH was an obligate
-intermediate in the modification of E2PdhC"], and the same paper puts it plainly that
-[PMID:21338421 "GcvH is both a substrate and a required component of the lipoic acid
-biosynthesis pathway"]. That relay is absent where a LipB is present: the authors
-showed that [PMID:21338421 "the expression of the E. coli lipB gene in a ΔgcvH mutant
-strain restored growth in minimal medium"] and concluded that [PMID:21338421 "the LipB
-octanoyl transferase activity was sufficient to overcome the absence of GcvH"].
+makes octanoyl-GcvH a mandatory waypoint: [source: PMID:21338421 "GcvH was an obligate intermediate in the modification of E2PdhC"], and the same paper puts it plainly that
+[source: PMID:21338421 "GcvH is both a substrate and a required component of the lipoic acid biosynthesis pathway"]. That relay is absent where a LipB is present: the authors
+showed that [source: PMID:21338421 "the expression of the E. coli lipB gene in a ΔgcvH mutant strain restored growth in minimal medium"] and concluded that [source: PMID:21338421 "the LipB octanoyl transferase activity was sufficient to overcome the absence of GcvH"].
 *G. oxydans* 621H has LipB and no detectable LipM/LipL, so the donor role does not
 transfer to it.
 
@@ -125,7 +117,7 @@ bound lipoyl arm, carried as S-aminomethyl-dihydrolipoyl-GcvH, and presented to 
 protein, which consumes it with tetrahydrofolate. UniProt's HAMAP text states exactly
 this relationship — the H protein "shuttles the methylamine group of glycine from the P
 protein to the T protein" — and the cofactor that does the shuttling is GcvH's own
-[file:GLUOX/gcvH/gcvH-uniprot.txt "Binds 1 lipoyl cofactor covalently"].
+[source: file:GLUOX/gcvH/gcvH-uniprot.txt "Binds 1 lipoyl cofactor covalently"].
 
 So GcvH supplies the cofactor activity that two of the pathway's steps depend on, and
 holds the intermediate in position between two active sites. In CLAUDE.md's own
@@ -159,29 +151,24 @@ and an `annotation_note` saying the 621H entry is "orthologous to the engineered
 locus". The equation `GO_1096 = GOX1096` is the whole basis of the grounding, and it
 does not hold. Marecos et al. identify their own locus explicitly:
 
-- [PMID:40301604 "GO_1096 codes for the GTP-binding protein TypA which has been linked
-  to stress response"]
-- and in the abstract, [PMID:40301604 "δGO_1096, disruption of the gene encoding the
-  GTP-binding protein TypA"].
+- [source: PMID:40301604 "GO_1096 codes for the GTP-binding protein TypA which has been linked to stress response"]
+- and in the abstract, [source: PMID:40301604 "δGO_1096, disruption of the gene encoding the GTP-binding protein TypA"].
 
 TypA/BipA in *G. oxydans* 621H is **not** GOX1096. It is GOX0636 (UniProtKB:Q5FT83,
 "Large ribosomal subunit assembly factor BipA … (GTP-binding protein BipA)"; UniProt
 REST query on organism_id 290633, run 2026-10-28). The `GO_` tags are B58's numbering
 and the `GOX` tags are 621H's; the two genomes differ in size and gene count (621H's
 chromosome holds 2,432 ORFs [PMID:15665824], while the B58 QC collection alone covers
-[PMID:40301604 "2733 non-essential genes in the G. oxydans B58 genome"]), so matching
+[source: PMID:40301604 "2733 non-essential genes in the G. oxydans B58 genome"]), so matching
 the digits after the prefix is not an orthology assignment. B58 is not in UniProt, so
 the mapping cannot be made that way either; it would need a reciprocal-best-hit or
 synteny analysis against the B58 assembly.
 
 What the paper actually reports for its GO_1096 also fits a stress-response GTPase
 better than a GCS subunit: transposon disruption was the only hit that lowered
-extraction — [PMID:40301604 "only one (δGO_1096) reduced extraction, suggesting that
-this gene normally facilitates bioleaching"] — overexpression raised it
-([PMID:40301604 "demonstrated a significant increase in extraction efficiency compared
-to WT, with a 64% improvement"]), and the clean deletion did not reproduce the
-disruption phenotype ([PMID:40301604 "ΔGO_1096 did not exhibit the same effects on
-extraction efficiency"]). The authors read it through stress adaptation, not one-carbon
+extraction — [source: PMID:40301604 "only one (δGO_1096) reduced extraction, suggesting that this gene normally facilitates bioleaching"] — overexpression raised it
+([source: PMID:40301604 "demonstrated a significant increase in extraction efficiency compared to WT, with a 64% improvement"]), and the clean deletion did not reproduce the
+disruption phenotype ([source: PMID:40301604 "ΔGO_1096 did not exhibit the same effects on extraction efficiency"]). The authors read it through stress adaptation, not one-carbon
 metabolism.
 
 Consequences for CMMMech, for whoever maintains that record:

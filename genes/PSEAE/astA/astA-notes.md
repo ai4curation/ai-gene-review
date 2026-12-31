@@ -9,10 +9,10 @@ deep-research provider used. PMID:16593724, PMID:7523119 and PMID:9393691 are ab
 ### Literature
 
 - Arginine/ornithine succinyltransferase purified to homogeneity; two subunits, heterotetramer
-  [PMID:7523119 "After SDS/PAGE two subunits of 35 kDa and 37 kDa were evident, indicating that the enzyme is a heterotetramer."]
+  [source: PMID:7523119 "After SDS/PAGE two subunits of 35 kDa and 37 kDa were evident, indicating that the enzyme is a heterotetramer."]
   The N-terminal sequences of these subunits define P80357 (alpha, AruF) and P80358 (beta, AruG).
-- [PMID:9393691 "the aruF and aruG genes encode the subunits (AruAI and AruAII) of arginine and ornithine N2-succinyltransferases."]
-- Pathway: [PMID:16593724 "Enzyme assays with crude P. aeruginosa extracts established the following pathway"].
+- [source: PMID:9393691 "the aruF and aruG genes encode the subunits (AruAI and AruAII) of arginine and ornithine N2-succinyltransferases."]
+- Pathway: [source: PMID:16593724 "Enzyme assays with crude P. aeruginosa extracts established the following pathway"].
 - Family: Pfam AstA (PF04958) and AstA_C, InterPro IPR016181 acyl-CoA N-acyltransferase (GNAT-like),
   NCBIfam TIGR03245. Not homologous to the AstB dihydrolase (Pfam AstB, PF04996), but PANTHER
   places both in PTHR30420 (AstA/AruG as SF1, 53 members; AstB as SF2, 138 members).

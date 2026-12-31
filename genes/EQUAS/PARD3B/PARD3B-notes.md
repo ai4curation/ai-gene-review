@@ -7,7 +7,7 @@
 - Alignment: PARD3B-bioinformatics/RESULTS.md.
 
 ## Biology
-- PARD3B (PAR3beta/PAR3L) is the vertebrate paralog of the polarity scaffold PARD3 (PAR3 family; PANTHER PTHR16484:SF4). Human UniProt: [file:EQUAS/PARD3B/PARD3B-bioinformatics/Q8TEW8-uniprot.txt "Putative adapter protein involved in asymmetrical cell"] division and cell polarization; "May play a role in the formation of epithelial tight junctions."
+- PARD3B (PAR3beta/PAR3L) is the vertebrate paralog of the polarity scaffold PARD3 (PAR3 family; PANTHER PTHR16484:SF4). Human UniProt: [source: file:EQUAS/PARD3B/PARD3B-bioinformatics/Q8TEW8-uniprot.txt "Putative adapter protein involved in asymmetrical cell"] division and cell polarization; "May play a role in the formation of epithelial tight junctions."
 - Interacts with PARD6B and INSC (experimental, PMID:12234671, PMID:16458856, per human UniProt).
 - Location: endomembrane system, cell junction, tight junction; [Q8TEW8-uniprot.txt "Colocalizes with TJP1 to epithelial tight junctions."].
 - Experimental GO for PARD3B orthologs is limited to protein binding, protein-containing complex and cell junction (HPA IDA).
@@ -33,10 +33,10 @@
 - `just deep-research-falcon EQUAS PARD3B --fallback perplexity-lite` failed on 2026-10-21. Falcon reported "Failed to authenticate" and the perplexity fallback returned HTTP 401 (insufficient quota). No deep-research file was created. The literature below was read directly from cached publications.
 
 ### Literature (newly cached)
-- PMID:12459187 (Kohjima 2002, abstract): [PMID:12459187 "Unexpectedly, in contrast to other PAR3s found in various species, PAR3beta is incapable of binding to any isotypes of PAR6 or aPKC."]; [PMID:12459187 "PAR3beta, expressed intrinsically or extrinsically, localizes to the tight junctions, indicating that the localization does not require the ternary complex formation."]
-- PMID:12234671 (Gao 2002, abstract): [PMID:12234671 "No Par3L isoforms and only a subset of Par3 isoforms detectably bind aPKCs."]; "Par3L isoforms also show differential binding to Par6"; N-terminal Par3L disrupts TJ formation when overexpressed in MDCK cells. This is the source of the UniProt "Interacts with PARD6B" line, which the other two studies contradict.
+- PMID:12459187 (Kohjima 2002, abstract): [source: PMID:12459187 "Unexpectedly, in contrast to other PAR3s found in various species, PAR3beta is incapable of binding to any isotypes of PAR6 or aPKC."]; [source: PMID:12459187 "PAR3beta, expressed intrinsically or extrinsically, localizes to the tight junctions, indicating that the localization does not require the ternary complex formation."]
+- PMID:12234671 (Gao 2002, abstract): [source: PMID:12234671 "No Par3L isoforms and only a subset of Par3 isoforms detectably bind aPKCs."]; "Par3L isoforms also show differential binding to Par6"; N-terminal Par3L disrupts TJ formation when overexpressed in MDCK cells. This is the source of the UniProt "Interacts with PARD6B" line, which the other two studies contradict.
 - PMID:16458856 (Izaki 2006, abstract): INSC binds Par3 and Par3beta.
-- PMID:24859006 (Huo & Macara 2014, full text): [PMID:24859006 "Unexpectedly, Par3L, but not Par3, binds to the tumour suppressor protein Lkb1 and inhibits its kinase activity."] Binding maps to a Par3L-specific PDZ2-PDZ3 linker, and a swap mutant loses LKB1 binding and fails to rescue. Wild-type Par3L lowers phospho-AMPK in HEK293T cells. The authors state that a role of Par3L in cell polarity had not been addressed.
+- PMID:24859006 (Huo & Macara 2014, full text): [source: PMID:24859006 "Unexpectedly, Par3L, but not Par3, binds to the tumour suppressor protein Lkb1 and inhibits its kinase activity."] Binding maps to a Par3L-specific PDZ2-PDZ3 linker, and a swap mutant loses LKB1 binding and fails to rescue. Wild-type Par3L lowers phospho-AMPK in HEK293T cells. The authors state that a role of Par3L in cell polarity had not been addressed.
 
 ### Evolutionary grounding
 - QuickGO, 2026-10-21: Current GO_Central IBA rows for human PARD3B (Q8TEW8), human PARD3 (Q8TEW0) and mouse Pard3b (Q9CSB4) come from PANTHER node PTN001046835 and do not include GO:0051660 (establishment of centrosome localization). The ten IBA terms are GO:0035091, GO:0000226, GO:0007155, GO:0008104, GO:0030010, GO:0045197, GO:0005912, GO:0005938, GO:0016324 and GO:0043296; their donors are Bazooka (FBgn0000163), C. elegans par-3, mouse/rat Pard3 and human PARD3. The only current IBA carriers of GO:0051660 are CEP83 orthologs (PTN000570990). The donkey TreeGrafter row for GO:0051660 (node PTN001444301) therefore has no current PAINT counterpart.
@@ -80,12 +80,12 @@ under `PARD3B-bioinformatics/`.
 The caution overstated the gap. The committed analyses in `PARD3B-bioinformatics/` independently
 reproduce most of the report's sequence figures. Cite these files, not the report, for these values:
 
-- Global identity: [file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "aligned pairs 1202; identical 1061; identity over aligned pairs 88.27%"] (`align.py`).
-- PDZ1 (human 201-289): [file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "human region 201-289: 89 of 89 residues aligned, 88 identical"].
-- PDZ2 (human 383-468): [file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "human region 383-468: 86 of 86 residues aligned, 85 identical"].
-- PDZ3 (human 498-585): [file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "human region 498-585: 88 of 88 residues aligned, 84 identical"].
-- N-terminal region with the Par3/HAL N-terminal domain (human 1-82): [file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "human region 1-82: 82 of 82 residues aligned, 77 identical"].
-- PDZ2-PDZ3 linker (human 469-497): [file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS-rereview.md "donkey: human PARD3B 469-497: 29 of 29 aligned, 26 identical"] (`compare_interpdz_rereview.py`).
+- Global identity: [source: file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "aligned pairs 1202; identical 1061; identity over aligned pairs 88.27%"] (`align.py`).
+- PDZ1 (human 201-289): [source: file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "human region 201-289: 89 of 89 residues aligned, 88 identical"].
+- PDZ2 (human 383-468): [source: file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "human region 383-468: 86 of 86 residues aligned, 85 identical"].
+- PDZ3 (human 498-585): [source: file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "human region 498-585: 88 of 88 residues aligned, 84 identical"].
+- N-terminal region with the Par3/HAL N-terminal domain (human 1-82): [source: file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS.md "human region 1-82: 82 of 82 residues aligned, 77 identical"].
+- PDZ2-PDZ3 linker (human 469-497): [source: file:EQUAS/PARD3B/PARD3B-bioinformatics/RESULTS-rereview.md "donkey: human PARD3B 469-497: 29 of 29 aligned, 26 identical"] (`compare_interpdz_rereview.py`).
 - The report's mapping of human Ser746 (the 14-3-3 site; PMID:15721295) to donkey Ser743 follows from
   the committed alignment block donkey 181-890 : human 184-893. Both serines sit in the identical
   stretch LKKSSSLESLQ (human 741-751, donkey 738-748) of `Q8TEW8.fasta` and `PARD3B-uniprot.txt`.

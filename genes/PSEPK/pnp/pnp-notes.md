@@ -7,8 +7,7 @@ GO:0000175 annotation describes direction and exonucleolytic mode, while
 GO:0004654 captures the defining phosphate-dependent chemistry; the former is
 therefore retained as non-core and the latter as core. Full-text
 biochemical work establishes an active RhlB-PNPase complex
-[PMID:16275923 "PNPase-alpha and RhlB form a ribonucleolytically active
-complex"]. This is homologous mechanistic support; direct KT2440 complex
+[source: PMID:16275923 "PNPase-alpha and RhlB form a ribonucleolytically active complex"]. This is homologous mechanistic support; direct KT2440 complex
 composition remains to be tested.
 
 The species-aware OpenScientist report identifies RNase R as a possible
@@ -22,8 +21,7 @@ specific cytosol term and retaining cytoplasm as non-core.
 The direct KT2440 study does not establish the catalytic mechanism, but it does
 show that a `pnp` deletion is viable without the E. coli-like cold-sensitive
 phenotype and that cold-shock transcription differs between the species
-[PMID:12923102 "We identified the PNPase-encoding gene (pnp) of Pseudomonas
-putida and constructed deletion mutants that did not exhibit cold sensitivity."].
+[source: PMID:12923102 "We identified the PNPase-encoding gene (pnp) of Pseudomonas putida and constructed deletion mutants that did not exhibit cold sensitivity."].
 
 ## 2026-09-01 wave134 annotation-reviewer pass
 

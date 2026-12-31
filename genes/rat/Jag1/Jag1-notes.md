@@ -11,8 +11,7 @@
 
 - Core MF: Notch binding (GO:0005112) and receptor ligand activity
   (GO:0048018). Rat Jagged activates rat Notch1 in co-culture
-  [PMID:7697721 "Jagged activates rat Notch1 expressed in myoblasts and prevents muscle
-  cell differentiation"].
+  [source: PMID:7697721 "Jagged activates rat Notch1 expressed in myoblasts and prevents muscle cell differentiation"].
 - Core BP: Notch signaling pathway (GO:0007219), as the signal-sending ligand.
 - Core CC: plasma membrane (type I TM protein).
 - Bare protein binding rows (LRP1, TSP2; PMID:20472562) removed per policy.

@@ -11,11 +11,11 @@ file was generated (no keys).
 - P. aeruginosa PAO1 has two alanine racemases, Alr (PA4930) and DadX (PA5302). Both
   were cloned, overexpressed, purified and characterised biochemically, and both
   complement E. coli D-alanine auxotrophs
-  [PMID:10977898 "The dadX(PA) and alr(PA) genes have been sequenced, overexpressed, and their activity was demonstrated by complementing d-alanine auxotrophs of Escherichia coli."];
-  [PMID:10977898 "Both gene products were purified to electrophoretic homogeneity, the enzymes were characterized biochemically"].
+  [source: PMID:10977898 "The dadX(PA) and alr(PA) genes have been sequenced, overexpressed, and their activity was demonstrated by complementing d-alanine auxotrophs of Escherichia coli."];
+  [source: PMID:10977898 "Both gene products were purified to electrophoretic homogeneity, the enzymes were characterized biochemically"].
 - UniProt (curated, ECO:0000269 PubMed:10977898): DadX racemises L-alanine to
   D-alanine, which DadA oxidises to pyruvate; Km 1.4 mM for each enantiomer,
-  Vmax 134-155 umol/min/mg [file:PSEAE/dadX/dadX-uniprot.txt "Isomerizes L-alanine to D-alanine which is then oxidized to"].
+  Vmax 134-155 umol/min/mg [source: file:PSEAE/dadX/dadX-uniprot.txt "Isomerizes L-alanine to D-alanine which is then oxidized to"].
   The dadX name and the dadA partnership place it in the catabolic (L-alanine
   utilisation) route, while Alr is the constitutive biosynthetic racemase.
 - Crystal structure (PMID:14674749, not cached): homodimer, PLP Schiff base at Lys33,

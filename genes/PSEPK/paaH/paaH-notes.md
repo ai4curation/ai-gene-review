@@ -2,8 +2,7 @@
 
 - UniProt accession Q88HS1 names the target
   `3-hydroxyadipyl-CoA dehydrogenase` and assigns EC 1.1.1.35
-  [file:PSEPK/paaH/paaH-uniprot.txt,
-  "SubName: Full=3-hydroxyadipyl-CoA dehydrogenase"].
+  [source: file:PSEPK/paaH/paaH-uniprot.txt "SubName: Full=3-hydroxyadipyl-CoA dehydrogenase"].
 - The EC-mapped `(3S)-3-hydroxyacyl-CoA dehydrogenase (NAD+) activity` is the
   best available GO molecular-function term. Broader catalytic and
   oxidoreductase terms are replaced by it.
@@ -20,9 +19,7 @@
   numbers (ECO:0000313) or ARBA-only CATALYTIC ACTIVITY/COFACTOR comments with
   family/domain classification lines from the KT2440 record (NCBIfam,
   PANTHER, PIRSF, PROSITE, CDD, InterPro) plus verbatim quotes from cached
-  ortholog literature: Teufel et al. 2010 [PMID:20660314, full text; the
-  PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp.
-  strain Y2, "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"], Grishin et al. 2011
+  ortholog literature: Teufel et al. 2010 [source: PMID:20660314 "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"] (full text; the PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp. strain Y2), Grishin et al. 2011
   [PMID:21247899, E. coli PaaABCDE], and where relevant PMID:21296885,
   PMID:31511507 (PaaZ), PMID:22961985 (PaaFG), PMID:17259607 (terminal
   thiolysis), PMID:9748275 (PaaK).

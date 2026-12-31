@@ -14,24 +14,19 @@ the cached PAINT table `interpro/panther/PTHR30332/PTHR30332-paint.tsv`.
   subfamily"; NCBIfam TIGR02517 (type_II_gspD), Pfam PF00263 Secretin + PF03958 Secretin_N,
   PANTHER PTHR30332.
 - It is an outer-membrane protein that oligomerises into a ring-shaped channel large enough to
-  pass folded exoproteins [PMID:9466268 "C-terminal part of XcpQ is sufficient for the formation
-  of the multimer."; "the XcpQ multimers revealed large, ring-shaped structures with an apparent"
-  central cavity of 95 Å]. Cryo-EM of the purified ~1-MDa complex shows a pentadecamer
-  [PMID:29042496 "class averages revealed that XcpQ is a pentadecameric secretin complex"].
+  pass folded exoproteins [source: PMID:9466268 "C-terminal part of XcpQ is sufficient for the formation of the multimer."] [source: PMID:9466268 "the XcpQ multimers revealed large, ring-shaped structures with an apparent"] (central cavity of 95 Å). Cryo-EM of the purified ~1-MDa complex shows a pentadecamer
+  [source: PMID:29042496 "class averages revealed that XcpQ is a pentadecameric secretin complex"].
 - UniProt places it in the cell outer membrane with most of the mass in the periplasm, and
   divides it into periplasmic N0-N3 domains plus the membrane-embedded secretin and S domains
   (`CC:SUBCELLULAR LOCATION`, `CC:DOMAIN`, both ECO:0000305 from PubMed:29042493/29042496).
 - Loss of XcpQ abolishes Xcp-dependent export: UniProt `CC:DISRUPTION PHENOTYPE` (from
   PubMed:29042493) records "Loss of export of PrpL, elastase LasB, chitin binding protein D",
   and the nanobody-interference work compares its secretome to "an xcpQ deletion mutant"
-  [PMID:29042493]. The Xcp machine with XcpQ exports many hydrolases [PMID:29042496 "The T2SS
-  containing XcpQ is responsible for the secretion of at least 19 substrates"].
+  [PMID:29042493]. The Xcp machine with XcpQ exports many hydrolases [source: PMID:29042496 "The T2SS containing XcpQ is responsible for the secretion of at least 19 substrates"].
 - XcpQ is unusual among *P. aeruginosa* secretins in inserting into the outer membrane without
-  the Bam/Lol machineries and in assembling spontaneously into liposomes [PMID:22147293 "XcpQ,
-  but not PilQ or PscC, was shown to assemble spontaneously into liposomes as multimers."].
+  the Bam/Lol machineries and in assembling spontaneously into liposomes [source: PMID:22147293 "XcpQ, but not PilQ or PscC, was shown to assemble spontaneously into liposomes as multimers."].
 - The homo-oligomer is the functional unit, and a point substitution traps an assembly
-  intermediate in both PulD and XcpQ [PMID:24657091 "in the Pseudomonas aeruginosa secretin
-  XcpQ"].
+  intermediate in both PulD and XcpQ [source: PMID:24657091 "in the Pseudomonas aeruginosa secretin XcpQ"].
 
 ### PseudoCAP row details
 

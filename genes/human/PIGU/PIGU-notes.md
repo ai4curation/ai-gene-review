@@ -15,23 +15,23 @@ have no transamidase activity.
 ## Key provenance
 - Five-subunit complex, ER, PIGU = fifth subunit; class-U mutant cells accumulate GPI, lack in-vitro
   transamidase activity, and lose ability to cleave the GPI attachment signal peptide
-  [PMID:12802054 "PIG-U and the yeast orthologue Cdc91p are the fifth component of GPI transamidase that may be involved in the recognition of either the GPI attachment signal or the lipid portion of GPI"];
-  [PMID:12802054 "The class U cells accumulated mature and immature GPI and did not have in vitro GPI transamidase activity"].
+  [source: PMID:12802054 "PIG-U and the yeast orthologue Cdc91p are the fifth component of GPI transamidase that may be involved in the recognition of either the GPI attachment signal or the lipid portion of GPI"];
+  [source: PMID:12802054 "The class U cells accumulated mature and immature GPI and did not have in vitro GPI transamidase activity"].
 - GPI-T is ER-membrane, replaces C-terminal GPI attachment signal with pre-assembled GPI
-  [PMID:11483512 "The GPI transamidase mediates GPI anchoring in the endoplasmic reticulum, by replacing a protein's C-terminal GPI attachment signal peptide with a pre-assembled GPI"].
+  [source: PMID:11483512 "The GPI transamidase mediates GPI anchoring in the endoplasmic reticulum, by replacing a protein's C-terminal GPI attachment signal peptide with a pre-assembled GPI"].
 - Five subunits, PIGK catalytic, PIGU recognises lipid portion of GPI, loss of PIGU abolishes activity
-  [PMID:34576938 "PIGU is homologous with other GPI biosynthetic enzymes (such as PIGW and PIGM), suggesting that it recognizes the lipid portion of GPI"];
-  [PMID:34576938 "Lacking PIGU, other subunits (PIGK, GPAA1, PIGT and PIGS) still form a complex, but have no activity"].
+  [source: PMID:34576938 "PIGU is homologous with other GPI biosynthetic enzymes (such as PIGW and PIGM), suggesting that it recognizes the lipid portion of GPI"];
+  [source: PMID:34576938 "Lacking PIGU, other subunits (PIGK, GPAA1, PIGT and PIGS) still form a complex, but have no activity"].
 - Cryo-EM structure of five-subunit human GPI-T; PIGK catalytic; TM cleft = GPI substrate-binding site
-  [PMID:35165458 "The GPIT complex is known to be composed of five subunits: PIGK, PIGU, PIGT, PIGS and GPAA1"].
+  [source: PMID:35165458 "The GPIT complex is known to be composed of five subunits: PIGK, PIGU, PIGT, PIGS and GPAA1"].
 - Equimolar heteropentamer, ER-membrane GPI-T conserved among eukaryotes
-  [PMID:35551457 "an endoplasmic reticulum membrane GPI transamidase complex (GPI-T) conserved among all eukaryotes"];
-  [PMID:35551457 "revealing an equimolar heteropentameric assembly"].
+  [source: PMID:35551457 "an endoplasmic reticulum membrane GPI transamidase complex (GPI-T) conserved among all eukaryotes"];
+  [source: PMID:35551457 "revealing an equimolar heteropentameric assembly"].
 - Liganded GPI-T structures; GPI binds GPI-T; PIGU is one of the five subunits contacting GPI
-  [PMID:37684232 "The glycolipid is then added to the proproteins by the GPI transamidase (GPI-T), a transmembrane complex composed of five subunits"].
+  [source: PMID:37684232 "The glycolipid is then added to the proproteins by the GPI transamidase (GPI-T), a transmembrane complex composed of five subunits"].
 - Disease: biallelic PIGU variants cause NEDBSS / inherited GPI-anchor deficiency (GPIBD) with
   developmental delay, intellectual disability, epilepsy, brain anomalies
-  [PMID:31353022 "An essential component of the GPI transamidase complex is PIGU, along with PIGK, PIGS, PIGT, and GPAA1, all of which link GPI-anchored proteins (GPI-APs) onto the GPI anchor in the endoplasmic reticulum (ER)"].
+  [source: PMID:31353022 "An essential component of the GPI transamidase complex is PIGU, along with PIGK, PIGS, PIGT, and GPAA1, all of which link GPI-anchored proteins (GPI-APs) onto the GPI anchor in the endoplasmic reticulum (ER)"].
 
 ## Annotation decisions (high-level)
 - Core: BP = GPI anchor biosynthetic process (GO:0006506) / attachment of GPI anchor to protein

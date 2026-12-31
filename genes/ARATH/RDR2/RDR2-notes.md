@@ -5,8 +5,7 @@
 - 25 GOA rows. Full text read for PMID:34903670, 23142082 (added, cited by UniProt), 15024409, 17785412,
   22242006, 22302148, 22772985. Abstract only: PMID:34941388 (Science), 16839878 (Cell), 26119694.
 - PMID:22772985 (IBM1) concerns epigenetic control of RDR2 expression; it is not the source of any GOA row
-  and gives only background on RDR2 function [PMID:22772985 "RDR2 is responsible for the production of
-  dsRNA precursors from single-stranded RNA transcripts"].
+  and gives only background on RDR2 function [source: PMID:22772985 "RDR2 is responsible for the production of dsRNA precursors from single-stranded RNA transcripts"].
 - Core MF: RNA-directed RNA polymerase activity (recombinant enzyme active alone [PMID:34903670]). RDR2 has
   its own catalytic Asp triad, so the MF goes in molecular_function, not contributes_to.
 - Rhea-derived 5'-3' RNA polymerase activity row is a true parent of GO:0003968 (checked with OAK) -> MODIFY.

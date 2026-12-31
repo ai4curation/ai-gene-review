@@ -19,8 +19,8 @@ ProtNLM2 output was not consulted. Deep research (`just deep-research-falcon HOR
 - PANTHER PTHR23068:SF13 (DNMT3L subfamily), the same subfamily as human and mouse DNMT3L. The family review interpro/panther/PTHR23068/PTHR23068-review.yaml places A0A9L0T837 in SF13 as well, so there is no disagreement about placement.
 
 ### Key evidence (mouse/human orthologs, same subfamily)
-- Maternal imprint establishment requires Dnmt3L [PMID:11719692 "removal of Dnmt3L prevented methylation of sequences that are normally maternally methylated"; PMID:11934864].
-- Retrotransposon de novo methylation in prospermatogonia [PMID:15318244 "Deletion of the Dnmt3L gene prevented the de novo methylation of both long-terminal-repeat (LTR) and non-LTR retrotransposons"]. The same paper reports that spermatocytes "do not express Dnmt3L", so the meiotic failure is indirect.
+- Maternal imprint establishment requires Dnmt3L [source: PMID:11719692 "removal of Dnmt3L prevented methylation of sequences that are normally maternally methylated"] (PMID:11934864).
+- Retrotransposon de novo methylation in prospermatogonia [source: PMID:15318244 "Deletion of the Dnmt3L gene prevented the de novo methylation of both long-terminal-repeat (LTR) and non-LTR retrotransposons"]. The same paper reports that spermatocytes "do not express Dnmt3L", so the meiotic failure is indirect.
 - Stimulates DNMT3A/3B through its C-terminal domain, acting as a substrate exchange factor [PMID:15671018]. Forms a heterotetramer in which DNMT3A/3B provide the two active sites [PMID:17713477].
 - The ADD domain reads H3 tails unmethylated at K4 [PMID:17687327].
 - In ESCs it antagonises methylation at bivalent promoters by competing with DNMT3A/3B for PRC2 [PMID:24074865]. This is a single study.

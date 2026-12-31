@@ -27,59 +27,33 @@ screen) and adenohypophysis-less (aal).
   The C-terminal Eya domain is InterPro IPR006545 / NCBIfam TIGR01658; PANTHER PTHR10190:SF11
   (EYES ABSENT HOMOLOG 1). The N-terminal ~340 residues are largely disordered (MobiDB-lite).
 - No biochemical assay of zebrafish Eya1 exists. The phosphatase activity is established for the
-  family: [PMID:14628053 "Experiments performed in cultured Drosophila cells and in vitro indicate that
-  Eyes absent has intrinsic protein tyrosine phosphatase activity and can autocatalytically
-  dephosphorylate itself."]; [PMID:14628052 "Eyes absent is the prototype for a class of protein
-  tyrosine phosphatases that use a nucleophilic aspartic acid in a metal-dependent reaction."];
-  [PMID:14628042 "We demonstrate that the Eya family has a protein phosphatase function, and that its
-  enzymatic activity is required for regulating genes encoding growth control and signalling
-  molecules"].
-- Nuclear localisation is Six-dependent in mammalian cells: [PMID:10490620 "Coexpression of Six2,
-  Six4, or Six5 induced nuclear translocation of Eya1, Eya2, and Eya3, which were otherwise
-  distributed in the cytoplasm."]. Coactivator function: [PMID:14628042 "The phosphatase function of
-  Eya switches the function of Six1-Dach from repression to activation, causing transcriptional
-  activation through recruitment of co-activators."]. These are mouse/fly studies, not zebrafish.
+  family: [source: PMID:14628053 "Experiments performed in cultured Drosophila cells and in vitro indicate that Eyes absent has intrinsic protein tyrosine phosphatase activity and can autocatalytically dephosphorylate itself."]; [source: PMID:14628052 "Eyes absent is the prototype for a class of protein tyrosine phosphatases that use a nucleophilic aspartic acid in a metal-dependent reaction."];
+  [source: PMID:14628042 "We demonstrate that the Eya family has a protein phosphatase function, and that its enzymatic activity is required for regulating genes encoding growth control and signalling molecules"].
+- Nuclear localisation is Six-dependent in mammalian cells: [source: PMID:10490620 "Coexpression of Six2, Six4, or Six5 induced nuclear translocation of Eya1, Eya2, and Eya3, which were otherwise distributed in the cytoplasm."]. Coactivator function: [source: PMID:14628042 "The phosphatase function of Eya switches the function of Six1-Dach from repression to activation, causing transcriptional activation through recruitment of co-activators."]. These are mouse/fly studies, not zebrafish.
 
 ## Expression (zebrafish)
 
-[PMID:10370123 "Transcripts are first detected at the tailbud stage in presumptive cranial placodal
-precursor cells. Thereafter, eya1 expression continues in anterior pituitary, olfactory, otic, and
-lateral line placodes."] Also somites, pectoral fins and branchial arches, not pronephros
-[PMID:10370123 "No expression was found in pronephros or Wolffian duct of the zebrafish renal system."].
-In the ear it becomes ventral [PMID:10370123 "Within the developing ear, eya1 expression becomes
-confined to the ventral part of the otic vesicle from where the acoustic ganglion precursor cells arise
-and the sensory patches differentiate."].
+[source: PMID:10370123 "Transcripts are first detected at the tailbud stage in presumptive cranial placodal precursor cells. Thereafter, eya1 expression continues in anterior pituitary, olfactory, otic, and lateral line placodes."] Also somites, pectoral fins and branchial arches, not pronephros
+[source: PMID:10370123 "No expression was found in pronephros or Wolffian duct of the zebrafish renal system."].
+In the ear it becomes ventral [source: PMID:10370123 "Within the developing ear, eya1 expression becomes confined to the ventral part of the otic vesicle from where the acoustic ganglion precursor cells arise and the sensory patches differentiate."].
 
 ## Function (zebrafish genetics)
 
 - Inner ear and lateral line: dog-eared mutants
-  [PMID:9007244 "dog-eared mutants show abnormal development of semicircular canals and lack cristae
-  within the ear"] and [PMID:9007244 "At least one mutant, dog-eared, shows defects in both the ear and
-  another placodally derived sensory system, the lateral line"].
-- Positional cloning: [PMID:15572137 "The dog locus encodes the eyes absent-1 (eya1) gene and single
-  point mutations were found in three independent dog alleles, each prematurely truncating the
-  expressed protein within the Eya domain."] MO phenocopy [PMID:15572137 "morpholino-mediated knockdown
-  of eya1 gene function phenocopies the dog-eared mutation"]. Hair cell survival
-  [PMID:15572137 "Eya1 function appears to be primarily required for survival of sensory hair cells in
-  the developing ear and lateral line neuromasts"]; apoptosis in posterior lateral line primordia and
+  [source: PMID:9007244 "dog-eared mutants show abnormal development of semicircular canals and lack cristae within the ear"] and [source: PMID:9007244 "At least one mutant, dog-eared, shows defects in both the ear and another placodally derived sensory system, the lateral line"].
+- Positional cloning: [source: PMID:15572137 "The dog locus encodes the eyes absent-1 (eya1) gene and single point mutations were found in three independent dog alleles, each prematurely truncating the expressed protein within the Eya domain."] MO phenocopy [source: PMID:15572137 "morpholino-mediated knockdown of eya1 gene function phenocopies the dog-eared mutation"]. Hair cell survival
+  [source: PMID:15572137 "Eya1 function appears to be primarily required for survival of sensory hair cells in the developing ear and lateral line neuromasts"]; apoptosis in posterior lateral line primordia and
   in cristae-fated otocyst regions.
-- Lateral line primordium: [PMID:39381636 "We found that mutants produce fewer neuromasts within a
-  truncated lateral line"]; [PMID:39381636 "the loss of eya1 does not block primordium migration, but
-  instead creates pronounced defects in its otherwise coherent motion"]; ackr3b (cxcr7b) expression in
+- Lateral line primordium: [source: PMID:39381636 "We found that mutants produce fewer neuromasts within a truncated lateral line"]; [source: PMID:39381636 "the loss of eya1 does not block primordium migration, but instead creates pronounced defects in its otherwise coherent motion"]; ackr3b (cxcr7b) expression in
   the trailing primordium is strongly reduced while cxcl12a and cxcr4b are normal. The same paper reports
-  [PMID:39381636 "the survival of mutant neuromasts over the course of 4 days after their deposition was
-  not affected by the loss of eya1"], which qualifies (does not contradict) Kozlowski's hair cell
+  [source: PMID:39381636 "the survival of mutant neuromasts over the course of 4 days after their deposition was not affected by the loss of eya1"], which qualifies (does not contradict) Kozlowski's hair cell
   survival claim: the deficit arises during primordium migration/deposition, not by later degeneration.
   Allele: eya1^tm90b; also somatic CRISPR (4 sgRNAs) crispants.
-- Otic vesicle morphology after MO: [PMID:20956555 "We reproduced the previously published results using
-  the same eya1 -specific morpholino and observed an abnormal morphology of the otic vesicle"].
+- Otic vesicle morphology after MO: [source: PMID:20956555 "We reproduced the previously published results using the same eya1 -specific morpholino and observed an abnormal morphology of the otic vesicle"].
   The Sipl1/Rbck1 binding and coactivation assays in that paper are on mouse proteins.
-- Adenohypophysis: aal was isolated in a pituitary screen [PMID:14752054 "the fourth, aal, is required
-  for corticotropes, melanotropes, thyrotropes, and somatotropes, but not lactotropes"]. Nica 2006 shows
-  aal and dog are eya1 alleles and [PMID:16458879 "Eya1 is required for lineage-specific differentiation
-  of adenohypophyseal cells, but not for their survival"]; six1 MO enhances some defects. aal mutants
-  also lack somatolactin-beta cells [PMID:16326145 "slbeta expression defines a new, additional cell type
-  in zebrafish pituitary that depends on pit1 and aal for its differentiation"] and show reduced
+- Adenohypophysis: aal was isolated in a pituitary screen [source: PMID:14752054 "the fourth, aal, is required for corticotropes, melanotropes, thyrotropes, and somatotropes, but not lactotropes"]. Nica 2006 shows
+  aal and dog are eya1 alleles and [source: PMID:16458879 "Eya1 is required for lineage-specific differentiation of adenohypophyseal cells, but not for their survival"]; six1 MO enhances some defects. aal mutants
+  also lack somatolactin-beta cells [source: PMID:16326145 "slbeta expression defines a new, additional cell type in zebrafish pituitary that depends on pit1 and aal for its differentiation"] and show reduced
   interrenal steroidogenic gene expression at 5 dpf secondary to corticotrope loss (PMID:17082325).
 
 ## Decisions (summary)

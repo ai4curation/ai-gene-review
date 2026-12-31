@@ -17,7 +17,7 @@ facilitated transport" for all substrates.
 
 ### Ergothioneine (defining function)
 - Named the "ergothioneine transporter" (ETT/ETTh) by Gründemann et al.
-  [PMID:15795384 "Discovery of the ergothioneine transporter"]. UniProt records
+  "Discovery of the ergothioneine transporter" (PMID:15795384). UniProt records
   ergothioneine as the high-affinity substrate: [Q9H015 UniProt CC:FUNCTION
   "Na(+)-dependent and pH-dependent high affinity microbial symporter of"
   "potent food-derived antioxidant ergothioeine" (sic)]. KM = 21 µM
@@ -27,9 +27,7 @@ facilitated transport" for all substrates.
   CHEBI:134344 ergothioneine].
 - Physiological role: apical absorption of ERGO in small intestine and kidney and
   uptake into non-parenchymal liver cells; octn1(-/-) mice fail to absorb oral
-  [3H]ERGO [PMID:20601551 "OCTN1 is responsible for small intestinal absorption of
-  [(3)H]ERGO"; "OCTN1 is localized on the apical surface of small intestine in mice
-  and humans"]. ERGO is linked to control of inflammation and oxidative stress.
+  [3H]ERGO [source: PMID:20601551 "OCTN1 is responsible for small intestinal absorption of [(3)H]ERGO"] [source: PMID:20601551 "OCTN1 is localized on the apical surface of small intestine in mice and humans"]. ERGO is linked to control of inflammation and oxidative stress.
 - GO now has a specific MF term **GO:0170001 ergothioneine transmembrane
   transporter activity** (verified non-obsolete via QuickGO; no existing
   annotations yet). This is used as the primary core MF. Ergothioneine is also an
@@ -38,9 +36,7 @@ facilitated transport" for all substrates.
 
 ### Acetylcholine (secondary physiological function)
 - OCTN1 catalyses bidirectional ACh transport, **principally export**, implicating
-  it in the non-neuronal cholinergic system [PMID:22569296 "physiological
-  acetylcholine is principally exported by the" transporter; "Acetylcholine
-  transport catalyzed by hOCTN1 revealed an asymmetric" regulation by Na+].
+  it in the non-neuronal cholinergic system [source: PMID:22569296 "physiological acetylcholine is principally exported by the"] transporter; [source: PMID:22569296 "Acetylcholine transport catalyzed by hOCTN1 revealed an asymmetric"] (regulation by Na+).
   KM ~0.8–1 mM (low affinity). UniProt: [Q9H015 CC:FUNCTION "acetycholine,
   although the exact transport mechanism has not been fully" identified]. This is
   bidirectional, not strictly Na+-coupled; transport is inhibited by external Na+.
@@ -48,8 +44,8 @@ facilitated transport" for all substrates.
 
 ### Organic cation / xenobiotic (TEA, drugs)
 - Prototype: TEA, transported Na+-independently and pH-dependently (antiport)
-  [PMID:9426230 "OCTN1 exhibited saturable and pH-dependent" [3H]TEA uptake;
-  "active secretion of cationic compounds across the" renal brush border].
+  [source: PMID:9426230 "OCTN1 exhibited saturable and pH-dependent"] ([3H]TEA uptake);
+  [source: PMID:9426230 "active secretion of cationic compounds across the"] (renal brush border).
   UniProt MISCELLANEOUS: [Q9H015 "bidirectional transport of exogenous prototype
   organic cation" tetraethylammonium (TEA)]. Broad drug list (verapamil,
   quinidine, cimetidine, gabapentin, etc.; DrugBank cross-refs). Captured by
@@ -61,7 +57,7 @@ facilitated transport" for all substrates.
 ### Carnitine (genuine but secondary / low-affinity)
 - OCTN2/SLC22A5 is the dedicated high-affinity, Na+-dependent carnitine
   transporter; OCTN1 transports L-carnitine with **low affinity** (KM ~422–1324 µM)
-  [PMID:16729965 "demonstrated a K(m) of 422 microM"]. UniProt: [Q9H015 CC:FUNCTION
+  [source: PMID:16729965 "demonstrated a K(m) of 422 microM"]. UniProt: [Q9H015 CC:FUNCTION
   "transporter of L-carnitine through the mitochondrial membrane, thereby"
   maintaining intracellular carnitine homeostasis]. Treated as KEEP_AS_NON_CORE
   (real secondary activity; a dedicated carnitine transporter exists).
@@ -69,21 +65,15 @@ facilitated transport" for all substrates.
 ### Glycine betaine / zwitterions
 - OCTN1 transports glycine betaine (RHEA:72115) and a range of zwitterions; the
   SLC22A15 deorphaning study used OCTN1 as the known ergothioneine transporter
-  comparator [PMID:33124720 "including ergothioneine, carnitine, carnosine,
-  gabapentin"; "SLC22A15 transport of several substrates was sodium-dependent and";
-  "higher Km for ergothioneine, carnitine, and carnosine compared to" previously
-  identified transporters]. Covered by GO:0015199 (amino-acid betaine).
+  comparator [source: PMID:33124720 "including ergothioneine, carnitine, carnosine, gabapentin"] [source: PMID:33124720 "SLC22A15 transport of several substrates was sodium-dependent and"] [source: PMID:33124720 "higher Km for ergothioneine, carnitine, and carnosine compared to previously identified transporters"]. Covered by GO:0015199 (amino-acid betaine).
 
 ## Localization
 - **Primary: plasma membrane** — apical in intestinal/renal epithelia
-  [PMID:20601551; Q9H015 CC:SUBCELLULAR LOCATION "Localized to the apical membrane
-  of small" intestines], basal in Sertoli cells of the blood–testis barrier
-  [PMID:35307651 "OCTN) 1 primarily localized to the basal membrane of SCs";
-  Q9H015 "Localized to the basal membrane of" Sertoli cells].
+  [source: file:human/SLC22A4/SLC22A4-uniprot.txt "Localized to the apical membrane of small"] (Q9H015 CC:SUBCELLULAR LOCATION) (PMID:20601551) (intestines), basal in Sertoli cells of the blood–testis barrier
+  [source: PMID:35307651 "OCTN) 1 primarily localized to the basal membrane of SCs"] [source: file:human/SLC22A4/SLC22A4-uniprot.txt "Localized to the basal membrane of Sertoli cells"].
 - **Mitochondrion (debated, secondary)** — Lamhonwah & Tein reported GFP/RFP-hOCTN1
   mitochondrial localization and L-carnitine uptake by isolated mitochondria
-  [PMID:16729965 "report novel localization of the organic cation/carnitine
-  transporter, OCTN1, to" mitochondria]; also HPA immunofluorescence (GO_REF:0000052)
+  [source: PMID:16729965 "report novel localization of the organic cation/carnitine transporter, OCTN1, to mitochondria"]; also HPA immunofluorescence (GO_REF:0000052)
   and a high-confidence mitochondrial proteome (PMID:34800366). Evidence partly
   rests on overexpressed fusion constructs; the field regards OCTN1 as primarily a
   plasma-membrane transporter. Mitochondrion / mitochondrial membrane rows are kept

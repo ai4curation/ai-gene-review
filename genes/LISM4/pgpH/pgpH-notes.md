@@ -14,6 +14,6 @@ Module membership: `MODULE:bacterial_c_di_amp_signaling`, `pgph_pde_activity`.
 
 ## 2026-11-05 — PR #5997 evidence follow-up
 
-The hydrolysis evidence supports the catalytic assignment: [PMID:25583510 "The PgpH HD domain bound c-di-AMP with a high affinity and hydrolyzed it into 5′-pApA."]
+The hydrolysis evidence supports the catalytic assignment: [source: PMID:25583510 "The PgpH HD domain bound c-di-AMP with a high affinity and hydrolyzed it into 5′-pApA."]
 
 Removed unrelated DHHA1 prose from these notes and retained the distinction between PgpH-specific evidence and GdpP regulation.

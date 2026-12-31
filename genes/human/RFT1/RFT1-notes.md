@@ -15,29 +15,22 @@ paper closed it, and the prior version of this review said so incorrectly.
 ### 1. Genetics says flippase (2002)
 
 Helenius et al. depleted yeast Rft1 and saw cytosolic accumulation of M5GN2-PP-Dol
-[PMID:11807558, "Here we provide evidence that yeast RFT1 encodes an evolutionarily conserved
-protein required for the translocation of Man5GlcNAc2-PP-Dol from the cytoplasmic to the
-lumenal leaflet of the ER membrane."]. Note the wording is "required for", not "catalyses".
+[source: PMID:11807558 "Here we provide evidence that yeast RFT1 encodes an evolutionarily conserved protein required for the translocation of Man5GlcNAc2-PP-Dol from the cytoplasmic to the lumenal leaflet of the ER membrane."]. Note the wording is "required for", not "catalyses".
 
 ### 2. Biochemistry says no (2008–2013)
 
 - Frank/Sanyal/Rush/Waechter/Menon, Nature Brief Communication Arising: reconstituted
-  vesicles flip M5GN2-PP-Dol without Rft1 [PMID:18668045, "We now show that a specific ER
-  protein(s), but not Rft1, is required to flip Man(5)GlcNAc(2)-PP-Dol in reconstituted
-  vesicles."] and "Rft1 may have a critical accessory role in translocating
+  vesicles flip M5GN2-PP-Dol without Rft1 [source: PMID:18668045 "We now show that a specific ER protein(s), but not Rft1, is required to flip Man(5)GlcNAc(2)-PP-Dol in reconstituted vesicles."] and "Rft1 may have a critical accessory role in translocating
   Man(5)GlcNAc(2)-PP-Dol in vivo, but the Man(5)GlcNAc(2)-PP-Dol flippase itself remains to
   be identified."
 - Sanyal & Menon PNAS 2009 [PMID:19129492] characterised a specific, ATP-independent
   M5-DLO flippase activity in ER vesicles.
 - Rush et al. JBC 2009: Rft1-depleted sealed yeast microsomes retain flippase activity
-  [PMID:19494107, "no difference was seen in the level of M5-DLO flippase activity in sealed
-  wild type and Rft1-depleted microsomal vesicles"] and "although Rft1 may play a critical
+  [source: PMID:19494107 "no difference was seen in the level of M5-DLO flippase activity in sealed wild type and Rft1-depleted microsomal vesicles"] and "although Rft1 may play a critical
   role in vivo, depletion of this protein does not impair the transbilayer movement of M5-DLO
   in sealed microsomal fractions prepared from disrupted cells."
 - Jelk et al. JBC 2013: *Trypanosoma brucei* is a eukaryote that lives without Rft1
-  [PMID:23720757, "We report that TbRft1-null procyclic trypanosomes grow nearly normally."
-  and "They have normal steady-state levels of mDLO and significant N-glycosylation,
-  indicating robust M5-DLO flippase activity."]. Their proposal: "rather than facilitating
+  [source: PMID:23720757 "We report that TbRft1-null procyclic trypanosomes grow nearly normally."] [source: PMID:23720757 "They have normal steady-state levels of mDLO and significant N-glycosylation, indicating robust M5-DLO flippase activity."]. Their proposal: "rather than facilitating
   M5-DLO flipping, Rft1 facilitates conversion of M5-DLO to mDLO by another mechanism,
   possibly by acting as an M5-DLO chaperone."
 

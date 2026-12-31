@@ -8,15 +8,15 @@ Dam/MutH-directed route, but MutS recognition is shared.
 
 ### Function summary (with provenance)
 
-- Specific mismatch binding by purified MutS [PMID:3014530 "mutS-encoded protein specifically binds to DNA regions containing a single base-pair mismatch"].
-- Asymmetric dimer; one subunit recognizes the mismatch and holds ADP; clamp-like duplex embrace [PMID:11048711 "Only one monomer recognizes the mismatch specifically and has ADP bound."].
-- Slow intrinsic ATPase, stimulated by DNA, kinetics change on heteroduplex binding [PMID:10715140 "has a slow ATPase activity that obeys Michalelis-Menten kinetics"].
-- Bending during search, kink then unbend at mismatch [PMID:14634210 "binds to DNA nonspecifically and bends it in search of a mismatch"].
-- Licensing step enables MutL binding [PMID:33820992 "a dramatic conformational change that enables MutL binding and initiation of the repair"]; connector domain binds MutL [PMID:20080788].
+- Specific mismatch binding by purified MutS [source: PMID:3014530 "mutS-encoded protein specifically binds to DNA regions containing a single base-pair mismatch"].
+- Asymmetric dimer; one subunit recognizes the mismatch and holds ADP; clamp-like duplex embrace [source: PMID:11048711 "Only one monomer recognizes the mismatch specifically and has ADP bound."].
+- Slow intrinsic ATPase, stimulated by DNA, kinetics change on heteroduplex binding [source: PMID:10715140 "has a slow ATPase activity that obeys Michalelis-Menten kinetics"].
+- Bending during search, kink then unbend at mismatch [source: PMID:14634210 "binds to DNA nonspecifically and bends it in search of a mismatch"].
+- Licensing step enables MutL binding [source: PMID:33820992 "a dramatic conformational change that enables MutL binding and initiation of the repair"]; connector domain binds MutL [PMID:20080788].
 - Tetramers at mismatches [PMID:21666597].
 - Reconstituted methyl-directed MMR requires MutS [PMID:2665076]; mutator alleles [PMID:6987663].
-- Anti-recombination: mutS mutants lose the E. coli/Salmonella barrier [PMID:2555716 "The requirement for DNA sequence homology in generalized genetic recombination is greatly relaxed in bacterial mutL, mutS and mutH mutants deficient in mismatch repair"]; MMR-null MutS alleles fail to block homeologous recombination [PMID:12606120].
-- mutS induced by mitomycin C [PMID:11967071 "the mutS gene involved in mismatch repair is especially noteworthy"].
+- Anti-recombination: mutS mutants lose the E. coli/Salmonella barrier [source: PMID:2555716 "The requirement for DNA sequence homology in generalized genetic recombination is greatly relaxed in bacterial mutL, mutS and mutH mutants deficient in mismatch repair"]; MMR-null MutS alleles fail to block homeologous recombination [PMID:12606120].
+- mutS induced by mitomycin C [source: PMID:11967071 "the mutS gene involved in mismatch repair is especially noteworthy"].
 
 ### Decisions
 

@@ -8,14 +8,13 @@ the two primary papers (both full text cached) and the UniProt record.
 ### Function
 - CmoB transfers the carboxymethyl group of Cx-SAM (made by CmoA) to
   5-hydroxyuridine at tRNA position 34, giving cmo5U (uridine 5-oxyacetic acid)
-  [PMID:23676670 "CmoB, recognizes Cx-SAM and acts as a carboxymethyltransferase to convert 5-hydroxyuridine into 5-oxyacetyl uridine at the wobble position of multiple tRNAs"].
+  [source: PMID:23676670 "CmoB, recognizes Cx-SAM and acts as a carboxymethyltransferase to convert 5-hydroxyuridine into 5-oxyacetyl uridine at the wobble position of multiple tRNAs"].
 - It discriminates Cx-SAM from the much more abundant SAM
-  [PMID:25855808 "Biochemical and genetic studies define the in vitro and in vivo selectivity for Cx-SAM as alkyl donor over the vastly more abundant SAM."].
+  [source: PMID:25855808 "Biochemical and genetic studies define the in vitro and in vivo selectivity for Cx-SAM as alkyl donor over the vastly more abundant SAM."].
 - SAM-dependent methylation of ho5U to mo5U is a slow side reaction seen when
   Cx-SAM is absent (cmoA or aroC mutants)
-  [PMID:25855808 "the predominant biological function of CmoB is the Cx-SAM-dependent carboxymethylation of wobble ho5U in tRNA, with SAM-dependent methyltransfer likely representing a side reaction"].
-- Homotetramer by sedimentation velocity and crystal packing [PMID:25855808
-  "Sedimentation velocity analysis of CmoB is consistent with a tetramer that is insensitive to Cx-SAM or SAM"].
+  [source: PMID:25855808 "the predominant biological function of CmoB is the Cx-SAM-dependent carboxymethylation of wobble ho5U in tRNA, with SAM-dependent methyltransfer likely representing a side reaction"].
+- Homotetramer by sedimentation velocity and crystal packing [source: PMID:25855808 "Sedimentation velocity analysis of CmoB is consistent with a tetramer that is insensitive to Cx-SAM or SAM"].
 - Note: cmo5U is further methylated to mcmo5U by CmoM (formerly SmtA/CmmA) in some
   tRNAs; that is a separate gene and not reviewed here.
 

@@ -10,12 +10,9 @@ Deep research: `P28159-deep-research-falcon.md` produced (falcon).
 ### Key findings
 - Su(H) binds E(spl)-C m5/m8 regulatory sequences and these sites are required for activation
   [PMID:7590238].
-- Dual function: activator with NICD, repressor without signal [PMID:12154126 "functions as an
-  activator during Notch (N) pathway signaling, but can act as a repressor in the absence of
-  signaling"]; Hairless recruits Groucho and dCtBP [PMID:12154126].
+- Dual function: activator with NICD, repressor without signal [source: PMID:12154126 "functions as an activator during Notch (N) pathway signaling, but can act as a repressor in the absence of signaling"]; Hairless recruits Groucho and dCtBP [PMID:12154126].
 - Su(H) C-terminal domain binds Hairless; Notch and Hairless compete for Su(H) [PMID:21737682].
-- Notch-independent roles: direct repression of sim [PMID:10673509 "repression of sim transcription
-  by Su(H) is direct and independent of Notch activity"]; SOP development [PMID:12642500].
+- Notch-independent roles: direct repression of sim [source: PMID:10673509 "repression of sim transcription by Su(H) is direct and independent of Notch activity"]; SOP development [PMID:12642500].
 - Cytoplasmic Su(H) in socket cells; nuclear in disc cells [PMID:8674407].
 
 ### Decisions

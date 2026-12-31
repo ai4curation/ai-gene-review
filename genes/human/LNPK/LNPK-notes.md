@@ -19,12 +19,7 @@ places the two transmembrane segments at residues 46–66 and 78–98, leaving b
 N terminus and the long C-terminal region cytosolic. The C-terminal region contains
 coiled-coil and C4 zinc-finger features needed for self-association and junction
 targeting. Human-cell topology experiments directly support the double-spanning,
-cytosolic-termini model [PMID:24223779, "Analysis of tumor necrosis factor-fusion
-proteins with each of the two putative transmembrane domains and their flanking
-regions of protein Lunapark revealed that transmembrane domain 1 and 2 functioned as
-type II signal anchor sequence and stop transfer sequence, respectively, and together
-generated a double-spanning integral membrane protein with an N-/C-terminal
-cytoplasmic orientation."]
+cytosolic-termini model [source: PMID:24223779 "Analysis of tumor necrosis factor-fusion proteins with each of the two putative transmembrane domains and their flanking regions of protein Lunapark revealed that transmembrane domain 1 and 2 functioned as type II signal anchor sequence and stop transfer sequence, respectively, and together generated a double-spanning integral membrane protein with an N-/C-terminal cytoplasmic orientation."]
 
 UniProt lists four splice products. Isoform 2 replaces the first nine residues and was
 the construct used in the HuRI source rows; that identifies the tested product but does
@@ -38,23 +33,18 @@ alternative product.
 
 1. **Direct human causal mechanism.** U2OS CRISPR knockout reduces peripheral ER
    tubules and three-way junctions in favor of sheets; low-level wild-type rescue
-   restores the network and localizes to junctions [PMID:27619977, "Cells lacking Lnp
-   exhibited a proliferation of peripheral sheets and a reduction of tubules and
-   junctions"]. The same study links zinc-finger-containing sequences to LNPK–LNPK
+   restores the network and localizes to junctions [source: PMID:27619977 "Cells lacking Lnp exhibited a proliferation of peripheral sheets and a reduction of tubules and junctions"]. The same study links zinc-finger-containing sequences to LNPK–LNPK
    interaction and junction targeting.
 2. **Human topology and lipidation.** HEK293T/COS-1 experiments establish an
    N-myristoylated, double-pass integral ER protein; overexpression reshapes peripheral
    ER, with the expected overexpression caveat [PMID:24223779].
 3. **Mammalian junction dynamics.** Nascent junctions that acquire LNPK persist, while
-   those that do not rapidly close [PMID:25548161, "Newly formed junctions that acquire
-   mLnp1 remain stable within the ER network, whereas nascent junctions that fail to
-   acquire mLnp1 undergo rapid ring closure."]. The cache is abstract-only, so exact
+   those that do not rapidly close [source: PMID:25548161 "Newly formed junctions that acquire mLnp1 remain stable within the ER network, whereas nascent junctions that fail to acquire mLnp1 undergo rapid ring closure."]. The cache is abstract-only, so exact
    construct provenance is not overinterpreted.
 4. **Curvature/junction mechanism.** Modeling plus mammalian experiments frame LNPK as
    an S-type curvature stabilizer at concave junction edges [PMID:25404289]. Reciprocal
    regulation with atlastin further supports LNPK as a junction stabilizer rather than
-   a membrane-fusion catalyst [PMID:30498943, "Junctions are formed through atlastin
-   (ATL)-mediated membrane fusion and stabilized by lunapark (Lnp)."].
+   a membrane-fusion catalyst [source: PMID:30498943 "Junctions are formed through atlastin (ATL)-mediated membrane fusion and stabilized by lunapark (Lnp)."].
 5. **Human disease physiology.** Biallelic loss-of-function causes a severe
    neurodevelopmental syndrome; affected cells lack full-length LNPK and have abnormal
    ER structures, and all three reported individuals had corpus-callosum hypoplasia
@@ -85,14 +75,10 @@ dynamic ER-shaping proteins.
 Two downstream human roles are retained outside the core architectural unit:
 
 - Biallelic loss-of-function supports GO:0022038 corpus callosum development
-  [PMID:30032983, "Together, our results implicate the ER junction stabilizer lunapark
-  in establishing the corpus callosum."].
+  [source: PMID:30032983 "Together, our results implicate the ER junction stabilizer lunapark in establishing the corpus callosum."].
 - Human-cell knockout/depletion supports a spatially restricted contribution to
   secretome-mRNA initiation at lysosome-proximal LNPK-marked ER junctions
-  [PMID:41193816, "Loss of LNPK selectively reduces ribosome occupancy and translation
-  efficiency of secretome mRNAs at these junctions by impairing eIF2-dependent
-  initiation, an effect that can be rescued by the integrated stress response (ISR)
-  inhibitor ISRIB."].
+  [source: PMID:41193816 "Loss of LNPK selectively reduces ribosome occupancy and translation efficiency of secretome mRNAs at these junctions by impairing eIF2-dependent initiation, an effect that can be rescued by the integrated stress response (ISR) inhibitor ISRIB."].
 
 ## Unresolved findings and boundaries
 

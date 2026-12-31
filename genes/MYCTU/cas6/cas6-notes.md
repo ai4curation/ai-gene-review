@@ -24,12 +24,9 @@ A standalone pre-crRNA processing endoribonuclease. UniProt FUNCTION, ECO:000026
 > crRNA is about 71 nucleotides (nt long) with an 8 nt 5' handle and 28 nt repeat with a 10
 > nt stem-loop at the 3' end.
 
-[PMID:29979631 "Cas6 cleavage of repeat RNA is ion dependent, and accurate cleavage depends
-on the presence of a 3' hairpin in the repeat RNA and the sequence of its stem base
-nucleotides."]
+[source: PMID:29979631 "Cas6 cleavage of repeat RNA is ion dependent, and accurate cleavage depends on the presence of a 3' hairpin in the repeat RNA and the sequence of its stem base nucleotides."]
 
-[PMID:29979631 "crRNAs generated resemble mature crRNA in type I systems, having both 5' (8
-nt) and 3' (28 nt) repeat tags."]
+[source: PMID:29979631 "crRNAs generated resemble mature crRNA in type I systems, having both 5' (8 nt) and 3' (28 nt) repeat tags."]
 
 The enzyme has measured steady-state kinetics (UniProt BIOPHYSICOCHEMICAL PROPERTIES,
 ECO:0000269): KM 8.395 µM for repeat pre-crRNA in 0.125 mM CaCl2, kcat 12.156 min-1. That
@@ -49,8 +46,7 @@ Phenotypes, UniProt DISRUPTION PHENOTYPE, ECO:0000269|PubMed:29979631:
 > CRISPR-Cas locus (cas6 to cas2, Rv2824c to Rv2816c) decreases resistance to plasmids
 > encoding spacer elements about 6-fold.
 
-[PMID:29979631 "we show it is active in invader defense and has features atypical of type
-III-A systems"]
+[source: PMID:29979631 "we show it is active in invader defense and has features atypical of type III-A systems"]
 
 Note carefully what the immunity phenotype is: resistance to *transformation with plasmids*
 bearing matching spacers. It is not a phage-restriction assay, and it is a whole-locus

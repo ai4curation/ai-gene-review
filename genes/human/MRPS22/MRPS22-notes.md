@@ -8,7 +8,7 @@ fetched and read (PMID:21189481, full text).
 
 ## Evidence
 - Identified as a 28S small-subunit protein by proteomics of purified mammalian mitoribosomal small subunits
-  [PMID:10938081 "Mammalian mitochondrial small subunit ribosomal proteins were separated by two-dimensional polyacrylamide gel electrophoresis"].
+  [source: PMID:10938081 "Mammalian mitochondrial small subunit ribosomal proteins were separated by two-dimensional polyacrylamide gel electrophoresis"].
 - Present in the human mitoribosome cryo-EM structure; UniProt SUBUNIT "Component of the mitochondrial small ribosomal subunit (mt-SSU)" cites PMID:25838379.
 - COXPD5 (Saada et al. 2007): "Marked reduction of 12s rRNA, the core of the mitochondrial small ribosomal subunit, was found in fibroblasts";
   "Transfection of the patient cells with wild-type MRPS22 cDNA increased the 12s rRNA content and normalised the enzymatic activities" [PMID:17873122].

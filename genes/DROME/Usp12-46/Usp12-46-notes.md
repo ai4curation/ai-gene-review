@@ -4,9 +4,9 @@ Accession: Q9VCT9. Planned FlyBase gene-group module (not yet committed to modul
 
 ## Literature journal
 
-- Complex and Wg role: [PMID:37798281 "We demonstrate that stabilization of the essential Wingless/Wnt receptor Arrow/LRP6 by the evolutionarily conserved Usp46-Uaf1-Wdr20 deubiquitylase complex controls signaling strength in Drosophila."]
-- Mechanism: [PMID:37798281 "By reducing Arrow ubiquitylation and turnover, the Usp46 complex increases cell surface levels of Arrow"]; activators [PMID:37798281 "WDR20 and UAF1 potentiate the activity of USP12 and USP46 by allosterically increasing their catalytic efficiency without increasing their substrate-binding affinity"]; [PMID:37798281 "Wdr20, and to a lesser extent Uaf1, stabilized Usp46, as knockdown of either Uaf1 or Wdr20 reduced Usp46 levels"].
-- Notch (Usp12-46): [PMID:22778262 "we identified mammalian USP12 and its Drosophila melanogaster homolog as novel negative regulators of Notch signaling"].
+- Complex and Wg role: [source: PMID:37798281 "We demonstrate that stabilization of the essential Wingless/Wnt receptor Arrow/LRP6 by the evolutionarily conserved Usp46-Uaf1-Wdr20 deubiquitylase complex controls signaling strength in Drosophila."]
+- Mechanism: [source: PMID:37798281 "By reducing Arrow ubiquitylation and turnover, the Usp46 complex increases cell surface levels of Arrow"]; activators [source: PMID:37798281 "WDR20 and UAF1 potentiate the activity of USP12 and USP46 by allosterically increasing their catalytic efficiency without increasing their substrate-binding affinity"]; [source: PMID:37798281 "Wdr20, and to a lesser extent Uaf1, stabilized Usp46, as knockdown of either Uaf1 or Wdr20 reduced Usp46 levels"].
+- Notch (Usp12-46): [source: PMID:22778262 "we identified mammalian USP12 and its Drosophila melanogaster homolog as novel negative regulators of Notch signaling"].
 
 ## Decisions (shared across the three subunits)
 

@@ -6,8 +6,7 @@
   PMID:17322342 could not be retrieved (publisher restriction). Synthesis with
   provenance in NFYA5-deep-research-manual.md.
 - Core MF: contributes_to GO:0000981 (NF-YA binds CCAAT only within the trimer
-  [PMID:23118940 "the complete NF-YA/NF-YB/NF-YC heterotrimer is necessary to bind
-  CCAAT-box containing promoters"]); enables rows queried upstream as WRONG_QUALIFIER
+  [source: PMID:23118940 "the complete NF-YA/NF-YB/NF-YC heterotrimer is necessary to bind CCAAT-box containing promoters"]); enables rows queried upstream as WRONG_QUALIFIER
   (SUSPECTED), same treatment as NFYA7.
 - Best-supported physiological role: drought response (knockout drought-sensitive,
   overexpressor resistant, required for drought-gene expression) [PMID:18682547].

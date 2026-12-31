@@ -5,10 +5,10 @@ PMID:2118530, 2109575, 8843159, 8012497, 2120174; full text of PMID:22272184 (Er
 
 ## Function
 
-- Basic amino acid/peptide channel [file:PSEAE/oprD/oprD-uniprot.txt "Porin with a specificity for basic amino acids"];
-  [PMID:2118530 "Wild type cells transported tripeptide Thr-Ser-Lys into the"].
-- Carbapenem entry [PMID:22272184 "uptake of this antibiotic is only mediated by OccD1 and not by OccD2/D3"].
-- Reported serine protease activity [PMID:8843159 "purified protein D2 hydrolyzed several synthetic peptides according to the"].
+- Basic amino acid/peptide channel [source: file:PSEAE/oprD/oprD-uniprot.txt "Porin with a specificity for basic amino acids"];
+  [source: PMID:2118530 "Wild type cells transported tripeptide Thr-Ser-Lys into the"].
+- Carbapenem entry [source: PMID:22272184 "uptake of this antibiotic is only mediated by OccD1 and not by OccD2/D3"].
+- Reported serine protease activity [source: PMID:8843159 "purified protein D2 hydrolyzed several synthetic peptides according to the"].
 
 ## PseudoCAP IBA-seed assessment
 

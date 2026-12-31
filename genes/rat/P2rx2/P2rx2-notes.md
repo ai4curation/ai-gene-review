@@ -23,7 +23,7 @@
 - Neuronal action potential (IDA/IMP from 16190872, 16934235, 15317863): the abstracts
   describe voltage-clamp recordings of ATP-gated currents (oocytes, HEK cells, trigeminal
   neurons), not action potentials
-  [PMID:16190872 "the cDNA for the wild-type receptor was injected to Xenopus laevis oocytes and examined 48-72 h later by the two-electrode voltage-clamp technique"].
+  [source: PMID:16190872 "the cDNA for the wild-type receptor was injected to Xenopus laevis oocytes and examined 48-72 h later by the two-electrode voltage-clamp technique"].
   I marked these MARK_AS_OVER_ANNOTATED rather than removing them, because the full texts
   were not available, and flagged them for an expert.
 - Response to ischemia (IMP, PMID:12849743): the evidence is upregulation plus

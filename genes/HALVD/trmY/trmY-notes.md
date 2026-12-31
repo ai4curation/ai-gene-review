@@ -21,20 +21,11 @@ experimental and it carries the GOA IMP rows.
 
 ### Biology
 
-- [PMID:22274953 "Analyses of modified base contents indicated that while
-  m(1)Ψ was present in tRNA extracted from the wild-type strain, it was absent
-  from tRNA extracted from the mutant strain."]
-- [PMID:22274953 "The methylation reaction is AdoMet dependent."] and the pathway
-  is sequential, Pus10 then TrmY: [PMID:22274953 "the sequential pathway of
-  m(1)Ψ54 formation in Archaea was reconstituted."]
-- [PMID:22274954 "Here, we present biochemical and genetic evidence that the two
-  homologous proteins, Mja_1640 (COG 1901, Pfam DUF358) and Hvo_1989 (Pfam
-  DUF358) from Methanocaldococcus jannaschii and Haloferax volcanii,
-  respectively, are representatives of the methyltransferase responsible for
-  this modification."]
-- No growth phenotype: [PMID:22274954 "the in-frame deletion of the pseudouridine
-  N1-methyltransferase gene in H. volcanii did not result in a discernable
-  phenotype"].
+- [source: PMID:22274953 "Analyses of modified base contents indicated that while m(1)Ψ was present in tRNA extracted from the wild-type strain, it was absent from tRNA extracted from the mutant strain."]
+- [source: PMID:22274953 "The methylation reaction is AdoMet dependent."] and the pathway
+  is sequential, Pus10 then TrmY: [source: PMID:22274953 "the sequential pathway of m(1)Ψ54 formation in Archaea was reconstituted."]
+- [source: PMID:22274954 "Here, we present biochemical and genetic evidence that the two homologous proteins, Mja_1640 (COG 1901, Pfam DUF358) and Hvo_1989 (Pfam DUF358) from Methanocaldococcus jannaschii and Haloferax volcanii, respectively, are representatives of the methyltransferase responsible for this modification."]
+- No growth phenotype: [source: PMID:22274954 "the in-frame deletion of the pseudouridine N1-methyltransferase gene in H. volcanii did not result in a discernable phenotype"].
 - UniProt: RHEA:55292, EC 2.1.1.257 (HAMAP + ECO:0000269 both papers); cytoplasm
   and homodimer by HAMAP rule; no PhysiologicalDirection.
 
