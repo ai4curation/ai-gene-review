@@ -277,9 +277,10 @@ Pfam level is the only clean route for 17 headline pairs, six of them in the
 well-supported set, from five families. Those 17 are the headline pairs whose
 family is in no InterPro entry (10 of them) or whose entry holds the term less
 purely than the family does (7); the census reports the route counts but not that
-combination. For the seven an entry-level mapping with a restricting condition
-would also reach them, which is what CR-0015 concludes for itself. The larger gain is a list of terms to
-request on existing InterPro entries.
+combination. For those seven, an entry-level mapping with a restricting
+condition would also reach them, which is what CR-0015 concludes for itself,
+though it matches about 200 more entries that way. The larger gain is a list of
+terms to request on existing InterPro entries.
 
 **Curated rules from the Pfam-only candidates** (merged 2026-12-31 in
 [PR #10505](https://github.com/ai4curation/ai-gene-review/pull/10505), as CR-0015
