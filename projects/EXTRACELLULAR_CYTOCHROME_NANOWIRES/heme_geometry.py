@@ -317,14 +317,19 @@ def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
     return {k: sorted(v, key=lambda x: x[1]) for k, v in out.items()}
 
 
-def modelled_residues(path: Path) -> set[int]:
-    """Author-numbered residues the deposition actually builds, from `atom_site`.
+def modelled_residues(path: Path) -> dict[int, str]:
+    """Polymer residues the deposition builds: author number -> residue name.
 
     An unlinked residue and an unbuilt one are different claims, and `struct_conn`
-    cannot tell them apart. Reporting this beside the link count is what stops
-    "no covalent link" being read as "no cysteine there".
+    cannot tell them apart, so the caller needs to know what is actually there.
+
+    Records the residue *name* and not just the number, and reads only `ATOM` rows,
+    because a bare number test cannot fail in the one way that matters: author
+    numbering that disagrees with the UniProt sequence would still find every
+    position somewhere in `atom_site` -- on a heme, a ligand or a water -- and
+    report a confident, wrong "present".
     """
-    out: set[int] = set()
+    out: dict[int, str] = {}
     lines = path.read_text().splitlines()
     i = 0
     while i < len(lines):
@@ -334,13 +339,16 @@ def modelled_residues(path: Path) -> set[int]:
             while j < len(lines) and lines[j].startswith("_atom_site."):
                 hdr.append(lines[j].strip())
                 j += 1
-            if hdr and "_atom_site.auth_seq_id" in hdr:
-                col = hdr.index("_atom_site.auth_seq_id")
+            need = ("_atom_site.auth_seq_id", "_atom_site.label_comp_id", "_atom_site.group_PDB")
+            if hdr and all(n in hdr for n in need):
+                seq_c = hdr.index("_atom_site.auth_seq_id")
+                comp_c = hdr.index("_atom_site.label_comp_id")
+                grp_c = hdr.index("_atom_site.group_PDB")
                 while j < len(lines) and lines[j][:1] not in ("#", "_", "") and lines[j].strip() != "loop_":
                     f = lines[j].split()
-                    if len(f) > col:
+                    if len(f) > max(seq_c, comp_c, grp_c) and f[grp_c] == "ATOM":
                         try:
-                            out.add(int(f[col]))
+                            out[int(f[seq_c])] = f[comp_c]
                         except ValueError:
                             pass
                     j += 1
@@ -396,7 +404,7 @@ def report(entry: str, cache: Path) -> None:
                 pos + i
                 for motif, pos in motifs
                 for i, ch in enumerate(motif)
-                if ch == "C" and (pos + i) not in built
+                if ch == "C" and built.get(pos + i) != "CYS"
             ]
             print(
                 "    motif Cys built    : "
