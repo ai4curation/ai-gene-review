@@ -1,0 +1,9 @@
+# T. gondii ME49 PGKII (TGME49_222020)
+
+Niu et al. compared two recombinant SUMO fusions expressed from separate RH PGK cDNAs. The assay used 3-phosphoglycerate in the reverse direction. Figure 1 examined endogenous C-terminal epitope tags in tachyzoites of the RH background. The authors used human foreskin fibroblast host cells. The localization assignment concerns the parasite signal. Figure 2A measures recombinant enzyme activity separately from the imaging. [Niu et al., Figures 1–2](https://doi.org/10.1371/journal.ppat.1011009)
+
+The RH ABE76510.1 translation and ME49 S8FB50 share 547 identical residues across 551 aligned residue pairs. The alignment has four substitutions and 42 additional N-terminal residues in ME49. The boundary of the mature plastid protein is unresolved. Fleige et al. used independent tagged proteins and reported a plastid PGK isoform. The alignment identifies the corresponding locus across strains. [Fleige et al.](https://doi.org/10.1128/EC.00061-07) · [Sequence comparison](PGKII-bioinformatics/RESULTS.md)
+
+The PTHR11406 root contains all six IBDs. The gluconeogenesis seeds are mouse, rat and yeast enzymes. The published parasite tracer experiment measures whole-tachyzoite carbon flow. Net ATP generation by plastid PGKII remains a hypothesis. The two recognized FunFams in ARBA00029243 and the ancestral cytosol placement do not distinguish the targeted paralog. [Shukla et al.](https://doi.org/10.1016/j.ijpara.2018.05.013)
+
+UniProt assigns EC 2.7.2.3, magnesium, glycolysis and monomeric assembly electronically. The reaction is independently supported. The reviewed RH assay does not establish a metal preference or the native oligomeric state. The record has no residue-specific FT BINDING annotation. The longer N terminus in ME49 does not specify a cleavage site. [UniProt](https://www.uniprot.org/uniprotkb/S8FB50/entry)
