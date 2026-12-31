@@ -30,3 +30,32 @@ A Falcon (Edison Scientific) deep-research report (`ARF1-deep-research-falcon.md
 - CONFIRMS / PROVISIONAL (chemical biology, not annotation-relevant): NAV-2729 has a complex off-target profile inhibiting multiple ArfGEFs/ArfGAPs rather than binding ARFs directly; Brefeldin A inhibits GBF1 and BIG1/2 GEFs; a computational pipeline proposes ARF1 as a target of rabeprazole [Rosenberg 2023 JBC doi:10.1016/j.jbc.2023.102992; Chen 2023 Nat Commun doi:10.1038/s41467-023-39856-w]. Pharmacology/repurposing context only; PROVISIONAL and not used to alter annotations.
 
 - Action on the review: added the three new primary references (PMID:37914730, PMID:37400497, PMID:36269825) to `references:` as statement-only findings (full_text_unavailable, no supporting_text since these full texts are not in the local publications cache), and added a STING/cGAS suggested question plus an interferonopathy-variant suggested experiment. No existing annotation `action` was changed; the STING and fatty-acid roles remain non-core/specialized contexts relative to the conserved Golgi/TGN trafficking function.
+
+
+## 2026-12-31 — ClinGen Mendelian review
+
+### Membrane traffic and the human phenotype
+
+ARF1 changes the state of the membrane-bound coat machinery. GTP loading favors budding [source: PMID:8253837 "Coat assembly is triggered when ARF binds GTP"]. Hydrolysis allows uncoating. The Golgi-to-ER route is supported by Reactome R-HSA-6811434 and [GO-CAM 69d8496c00002213](../../../gocams/69d8496c00002213/69d8496c00002213-src.yaml), where ARF1 enables G protein activity and coatomer supplies the structural coat. The PLEKHA8 model 689e7a5d00005750 also represents ARF1 as a G protein. The core activity therefore includes effector engagement as well as GTP hydrolysis. Falcon section 1.1 provides background on the cycle.
+
+The ClinGen association is autosomal dominant periventricular nodular heterotopia (HGNC:652). The human study reports [source: PMID:28868155 "p.Y35H ARF1 was markedly reduced in nucleotide activation"]. Figure 5 and the Methods section on ARF1 activation describe a GST-GGA3 pull-down. The assay measures recovery of effector-binding ARF1. It cannot distinguish changes in nucleotide occupancy from altered effector affinity or establish a common mechanism for other variants.
+
+### GOA reconciliation
+
+The refreshed P84077 snapshot has 79 rows. It includes three IDA annotations from PMID:8253837 for G protein activity, COPI budding and Golgi-to-ER transport. The last absorbs the earlier Reactome-based proposal and retains its evidence. No new process is proposed.
+
+The two retired rows preserve the previous judgments. The plasma membrane IBA retained PTN000918064 but added P84085 to its sources. The Golgi apparatus IEA now uses GO_REF:0000107 instead of GO_REF:0000120. The retained mouse ortholog source supports localization. The PTHR11711 PAINT table places the two additional IBAs at PTN000917851 (cytoplasm) and PTN000918181 (vesicle-mediated transport). The former is broad relative to the Golgi membrane evidence. The same nodes carry GTP binding and intracellular protein transport, respectively.
+
+### Binding evidence by source
+
+This assessment supersedes the June blanket judgment about generic binding. Earlier note excerpts remain for provenance. The ClinGen project retains supported associations as non-core when the evidence does not specify a binding domain. The repository validator flags these five retained rows. The other five have a domain-specific replacement (GO:0019904).
+
+- **CYTH2 / ARNO (Q99418).** PMID:10198630, abstract and IntAct EBI-448973 and EBI-449040, describes the brefeldin-sensitive exchange intermediate. PMID:14654833, abstract and crystallographic records EBI-449105 and EBI-449117, resolves GDP-bound intermediates. PMID:17563369, abstract, targets the ARF1–ARNO interface with LM11. The shared contact is with the Sec7 domain. Exchange activity belongs to CYTH2.
+- **SPAG9 / JIP4 (O60271-2).** [PMID:19644450, Figure 5C–D](https://pmc.ncbi.nlm.nih.gov/articles/PMC2750013/#fig5) compares binding to JIP4-LZII by surface plasmon resonance. The ARF1 comparator and interface mutants must be distinguished from the ARF6 crystal complex. The local cache contains only the abstract.
+- **GGA1 (Q9UJY5).** PMID:12668765, abstract, maps the contact to the GAT N-terminal extension. The separate IMP row already records domain specificity.
+- **ARFIP1 (P53367).** PMID:22981988, abstract, describes phosphoregulation. IntAct EBI-25507070 and EBI-25564495 identify the ARF1 pair in pull-down and coimmunoprecipitation assays. Neither record alone maps the interface.
+- **ARFIP2 (P53365).** PMID:31467278, IntAct EBI-21314724 and EBI-21317084, provides complementation evidence. For PMID:35271311 the [OpenCell IP-MS table](https://opencell.sf.czbiohub.org/data/datasets/opencell-protein-interactions.csv) lists ARF1 as target and ARFIP2 as interactor (ENSG00000143761 and ENSG00000132254). This is the downloadable dataset accessed on the review date, which may differ from the publication snapshot. It supports co-enrichment without identifying the interface.
+- **IQGAP1 (P46940).** PMID:36396045, Methods on purification and ELISA screening, tests tagged ARF1 and IQGAP1. No signaling or disease process annotation follows from that contact alone.
+- **GBF1 (Q92538).** The [UniProt GBF1 record](https://www.uniprot.org/uniprotkb/Q92538/entry) assigns ARF1 and ARF4 interaction to PMID:17956946. The cached abstract reports the COPI recruitment phenotype. The pair is supported by the curator attribution, with no domain assignment from that abstract.
+
+Pair records were checked using [IntAct PSICQUIC](https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/id:P84077?format=tab27). The IDs above distinguish the actual records used from associations inferred from a paper title.
