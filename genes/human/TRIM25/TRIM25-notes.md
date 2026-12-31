@@ -35,9 +35,12 @@ induction, MAVS engagement and the antiviral state are performed by RIG-I, MAVS 
 kinases. Every process row was read that way, which is why:
 
 - `GO:0002753` is accepted but `GO:0039529` stays negated (section 4);
-- `GO:0003713 transcription coactivator activity` is removed — reporter activation by an
-  overexpressed signalling E3 says nothing about binding a DNA-binding transcription factor at a
-  locus, and the dependent `GO:0045893` IEA row goes with it;
+- `GO:0003713 transcription coactivator activity` is marked over-annotated — reporter activation by
+  an overexpressed signalling E3 says nothing about binding a DNA-binding transcription factor at a
+  locus. It is not removed, because the cached text of PMID:23077300 lacks the Results and figures
+  that this IDA rests on, which is the same reasoning the NF-kappa-B `GO:0043123` row from this
+  screen already carried. The dependent `GO:0045893` IEA row is removed, having no evidence of its
+  own beyond the mapping;
 - `GO:0033280 response to vitamin D` is marked over-annotated — a protein whose abundance falls under
   a stimulus is being acted on, not participating
   [PMID:10425199, "Interestingly, the efp protein in primary osteoblasts is down-regulated by
@@ -282,7 +285,7 @@ are `KEEP_AS_NON_CORE`; the refinement is left here as a curation suggestion.
 
 | Where | Type | Resource | Confidence | Substance |
 |---|---|---|---|---|
-| `GO:0003713` row | `WRONG_TERM`, `DELETE_ROW` | ARUK-UCL | PROBABLE | A transient-overexpression reporter screen cannot establish transcription coactivator activity. Results/figures not in the cached text, hence PROBABLE. |
+| `GO:0003713` row | `WRONG_TERM`, `CHECK` | ARUK-UCL | PROBABLE | A transient-overexpression reporter screen cannot establish transcription coactivator activity. Results/figures not in the cached text, hence PROBABLE — and hence `CHECK` rather than a deletion request. |
 | `GO:0070936` row | `WRONG_REFERENCE`, `CHECK` | UniProt | SUSPECTED | `PMID:36075446`'s abstract has no ubiquitination experiment; `PMID:31953436` named as a candidate, not an established correction. |
 | `TRIM25-uniprot.txt` reference review | `WRONG_STATEMENT`, `CHECK` | UniProt | PROBABLE | `CC FUNCTION` says the K63 ubiquitination *of ZAP* is required for ZAP's optimal mRNA binding; both cited papers say TRIM25 is required while ZAP's own ubiquitination is not [PMID:28202764, "TRIM25 mediated ZAP ubiquitination, but the ubiquitination of ZAP itself did not seem to be required for its antiviral activity."]. |
 

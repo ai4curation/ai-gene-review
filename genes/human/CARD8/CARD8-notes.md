@@ -141,8 +141,13 @@ ontology service (not the offline cache, which is known to lag — `GO:0005615` 
 while `cache/go/terms.csv` still shows it live): `GO:0106137` IkappaB kinase complex binding,
 `GO:0089720` caspase binding, `GO:0002020` protease binding, `GO:0042802` identical protein binding
 and `GO:0140608`. All resolve and none is obsolete. `GO:0140693` was checked the same way and its
-synonyms — "phase separation nucleation activity", "phase separation nucleator activity" — are what
-settled that row.
+synonyms — "phase separation nucleation activity", "phase separation nucleator activity" — point to
+liquid-liquid phase separation. The synonyms alone do not settle the row, though: 32 human genes in
+this repository carry `GO:0140693`, and they include NLRP3, NLRP6 and NLRP1 by IDA as well as the
+LLPS core (FUS, G3BP1/2, TP53, cGAS, HNRNPA2B1, CAPRIN1, FMR1, SQSTM1, TARDBP) and the Z-disc
+myozenins, so the class is not reserved for LLPS proteins and the merged NLRP3 review accepts it as a
+core molecular function. What settles the CARD8 row is its own reference: the cached full text of
+PMID:33053349 contains no condensate or phase-separation experiment and does not use either word.
 
 ### Terms considered for `NEW` and not proposed
 
