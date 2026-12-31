@@ -14,3 +14,13 @@ mec-4 review alone cannot, following the complex-module precedent
 - Force-gating mechanism (membrane tension vs tether) left unasserted.
 - Quotes verbatim from publications already on the PR branch
   (PMID:26941331, PMID:18094248, PMID:12478294).
+
+## Completeness expansion (2026-12-31, Chris: modules include all relevant genes)
+
+- Curated in this PR: mec-10, mec-2, mec-6, poml-1, unc-24 (full reviews).
+  Key calls: mec-2/unc-24 inhibitor IBA wrong sign (positive regulators);
+  mec-6/poml-1 esterase over-annotated, ER chaperone core.
+- Annotons: mec-5/mec-9 ECM, mec-7/mec-12 microtubules, mec-14 (main review,
+  process only), mec-18 (process only).
+- Boundary: mec-1/mec-3/mec-8/mec-15/mec-17 developmental/maintenance
+  follow-ups, not parts.
