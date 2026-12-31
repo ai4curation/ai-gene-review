@@ -13,7 +13,7 @@
 - **C-terminal copeptin-like peptide (`125..149`)**: 25-aa Leu-rich unglycosylated extension (`GLKSISGETLLRLLNLATRRQRPF`).
 
 ## Key Primary Literature
-1. **Eaton, Holmqvist & Glasgow 2008 (`PMID:18330923`)**: Demonstrated that zebrafish `avp` (`avt`, arginine vasotocin-neurophysin) is expressed in two embryonic neural domains — the dorsal preoptic area (intermingled with `oxt`/`ist` neurons projecting to the neurohypophysis, requiring `otpb` and `sim1`) and the ventral hypothalamus (`otpb`/`sim1`-independent) [PMID:18330923, "In the dorsal preoptic area, avt-expressing cells are intermingled with isotocin-neurophysin (ist) -expressing cells, and these neurons project to the neurohypophysis (posterior pituitary)."].
+1. **Eaton, Holmqvist & Glasgow 2008 (`PMID:18330923`)**: Demonstrated that zebrafish `avp` (`avt`, arginine vasotocin-neurophysin) is expressed in two embryonic neural domains — the dorsal preoptic area (intermingled with `oxt`/`ist` neurons projecting to the neurohypophysis, requiring `otpb` and `sim1`) and the ventral hypothalamus (`otpb`/`sim1`-independent) [source: PMID:18330923 "In the dorsal preoptic area, avt-expressing cells are intermingled with isotocin-neurophysin (ist) -expressing cells, and these neurons project to the neurohypophysis (posterior pituitary)."].
 2. **Gwee et al. 2009 (`PMID:19243634`)**: Established vertebrate locus synteny and confirmed arginine vasotocin (`CYIQNCPRG-NH2`) as the ancestral non-mammalian jawed-vertebrate vasopressin-lineage hormone.
 
 ## GOA Review Decisions
