@@ -1,13 +1,13 @@
 # ASP3-3 notes
 
 ## Identity
-- ASP3-3 is one of four identical copies (ASP3-1..ASP3-4) encoding asparaginase II, EC 3.5.1.1 [file:yeast/ASP3-3/ASP3-3-uniprot.txt "The 4 identical copies ASP3-1, ASP3-2, ASP3-3 and ASP3-4 are arranged in"]. Sequence identical to the other copy reviewed in this batch (ASP3-3/ASP3-4 SQ blocks identical).
-- Reaction: [file:yeast/ASP3-3/ASP3-3-uniprot.txt "Reaction=L-asparagine + H2O = L-aspartate + NH4(+);"]
-- Signal peptide 1-25, secreted / periplasm [file:yeast/ASP3-3/ASP3-3-uniprot.txt "SUBCELLULAR LOCATION: Secreted. Periplasm."]
+- ASP3-3 is one of four identical copies (ASP3-1..ASP3-4) encoding asparaginase II, EC 3.5.1.1 [source: file:yeast/ASP3-3/ASP3-3-uniprot.txt "The 4 identical copies ASP3-1, ASP3-2, ASP3-3 and ASP3-4 are arranged in"]. Sequence identical to the other copy reviewed in this batch (ASP3-3/ASP3-4 SQ blocks identical).
+- Reaction: [source: file:yeast/ASP3-3/ASP3-3-uniprot.txt "Reaction=L-asparagine + H2O = L-aspartate + NH4(+);"]
+- Signal peptide 1-25, secreted / periplasm [source: file:yeast/ASP3-3/ASP3-3-uniprot.txt "SUBCELLULAR LOCATION: Secreted. Periplasm."]
 
 ## Evidence
-- External, nitrogen-starvation-induced asparaginase distinct from an internal constitutive one [PMID:238936 "these strains of S. cerevisiae have an externally active asparaginase as well as an internally active one"; "The appearance of the external asparaginase is stimulated by nitrogen starvation, requires an available energy source, and is prevented by cycloheximide."]
-- ASP3 is the structural gene; NCR acts at mRNA level [PMID:3042786 "nitrogen catabolite repression of asparaginase II is achieved by alteration in mRNA levels"]
+- External, nitrogen-starvation-induced asparaginase distinct from an internal constitutive one [source: PMID:238936 "these strains of S. cerevisiae have an externally active asparaginase as well as an internally active one"] [source: PMID:238936 "The appearance of the external asparaginase is stimulated by nitrogen starvation, requires an available energy source, and is prevented by cycloheximide."]
+- ASP3 is the structural gene; NCR acts at mRNA level [source: PMID:3042786 "nitrogen catabolite repression of asparaginase II is achieved by alteration in mRNA levels"]
 
 ## Curation decisions
 - Core: asparaginase activity / L-asparagine catabolic process / cell wall-bounded periplasmic space.

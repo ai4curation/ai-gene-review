@@ -1,8 +1,8 @@
 # YPC1 (YBR183W, P38298) notes
 
 ## Identity and activity
-- ACER-family alkaline ceramidase; hydrolyses phyto- and dihydroceramide, not unsaturated ceramide [PMID:10702247 "We demonstrate that the yeast gene YPC1 encodes an alkaline ceramidase activity responsible for the breakdown of dihydroceramide and phytoceramide but not unsaturated ceramide."].
-- Reverse, CoA-independent ceramide synthase [PMID:10702247 "This ceramide synthase activity is CoA-independent and is resistant to fumonisin B1"]; in vivo prefers C24/C26 [PMID:24866405 "when working backwards as a ceramide synthase in vivo, Ypc1p prefers C24 and C26 fatty acids as substrates"].
+- ACER-family alkaline ceramidase; hydrolyses phyto- and dihydroceramide, not unsaturated ceramide [source: PMID:10702247 "We demonstrate that the yeast gene YPC1 encodes an alkaline ceramidase activity responsible for the breakdown of dihydroceramide and phytoceramide but not unsaturated ceramide."].
+- Reverse, CoA-independent ceramide synthase [source: PMID:10702247 "This ceramide synthase activity is CoA-independent and is resistant to fumonisin B1"]; in vivo prefers C24/C26 [source: PMID:24866405 "when working backwards as a ceramide synthase in vivo, Ypc1p prefers C24 and C26 fatty acids as substrates"].
 - Cortical ER [source: file:yeast/YPC1/YPC1-uniprot.txt "Localizes to the cortical ER."].
 
 ## Curation decisions

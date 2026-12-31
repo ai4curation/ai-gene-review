@@ -42,21 +42,20 @@ replacement for the two generic `GO:0003924` rows.
 
 Bone et al. 1998 identified ypt7 as a fission-yeast factor required for the
 rapid vacuole fusion that occurs after hypotonic stress
-[PMID:9443913, "Fusion requires Pmk1, Ypt7"].
+[source: PMID:9443913 "Fusion requires Pmk1, Ypt7"].
 
 Kashiwazaki et al. 2005 showed that Ypt7p mediates fusion of endosomes to
 vacuoles and homotypic vacuole fusion, and that the extensive vacuole fusion of
 sporulating cells depends on Ypt7p
-[PMID:16357443, "mediates fusion of endosomes to vacuoles and homotypic vacuole fusion."].
+[source: PMID:16357443 "mediates fusion of endosomes to vacuoles and homotypic vacuole fusion."].
 
 Kashiwazaki et al. 2009 studied the second Rab7 homolog ypt71 and showed that
 ypt7 deletion produces small fragmented vacuoles, whereas ypt71 deletion has the
 opposite morphology and ypt71 overexpression phenocopies ypt7 loss
-[PMID:19453973, "small fragmented vacuoles found in the ypt7 null mutant."].
+[source: PMID:19453973 "small fragmented vacuoles found in the ypt7 null mutant."].
 
 The Matsuyama et al. 2006 ORFeome localization row is a high-throughput,
-C-terminal YFP assay [PMID:16823372, "we determined the localization of 4,431
-proteins"]. Because Ypt7 is C-terminally prenylated, and because active
+C-terminal YFP assay [source: PMID:16823372 "we determined the localization of 4,431 proteins"]. Because Ypt7 is C-terminally prenylated, and because active
 GTP-bound Rab7/Ypt7 works on late endosomal and vacuolar membranes rather than
 as a GDP/GDI-bound cytosolic pool, I removed the `is_active_in cytosol` HDA row.
 
@@ -73,8 +72,7 @@ fission yeast)` found the standard 1998, 2005, and 2009 direct ypt7 papers plus
 several broader trafficking papers. The only newer direct fission-yeast ypt7 hit
 I found was Wang et al. 2026, which used an Erg6-yeGFP forward screen for
 lipid-droplet morphology mutants and recovered mutations in HOPS-complex genes
-and their Rab partner Ypt7 [PMID:42882422, "subunits of HOPS complex or its
-binding partner Ypt7"].
+and their Rab partner Ypt7 [source: PMID:42882422 "subunits of HOPS complex or its binding partner Ypt7"].
 
 I did not add a lipid-droplet GO term from the 2026 paper. The phenotype is
 interesting and direct enough to record, but the paper frames lipid-droplet

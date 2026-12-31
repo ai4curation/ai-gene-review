@@ -40,16 +40,12 @@
   among the experimental descendants for conserved ATPase/ISC assertions is
   expected phylogenetic grounding, not circularity.
 - The core ATPase and ISC-transfer calls have direct target evidence. Jac1 and
-  Isu1 stimulate Ssq1 ATPase [PMID:12756240, "Jac1 and Isu1 cooperatively
-  stimulate the ATPase activity of Ssq1."], and a ferredoxin maturation assay
-  established a mitochondrial Fe-S assembly requirement [PMID:11273703,
-  "Ssq1 was demonstrated to be required for the FeS cluster assembly in
-  mitochondria."].
+  Isu1 stimulate Ssq1 ATPase [source: PMID:12756240 "Jac1 and Isu1 cooperatively stimulate the ATPase activity of Ssq1."], and a ferredoxin maturation assay
+  established a mitochondrial Fe-S assembly requirement [source: PMID:11273703 "Ssq1 was demonstrated to be required for the FeS cluster assembly in mitochondria."].
 - GO:0051082 is retained only as the imported legacy row and changed to
   `MODIFY` because the term is obsolete, not because the experiment is weak:
   Ssq1 directly showed ATP-regulated binding to unfolded substrates
-  [PMID:11601843, "Ssq1 showed typical chaperone properties by binding to
-  unfolded substrate proteins in an ATP-regulated manner."]. GO:0140662 is the
+  [source: PMID:11601843 "Ssq1 showed typical chaperone properties by binding to unfolded substrate proteins in an ATP-regulated manner."]. GO:0140662 is the
   proposed replacement already used in the core-function synthesis.
 - Live-ontology recheck on 2026-08-28 confirmed this obsoletion in the official
   EBI OLS GO record (`is_obsolete: true`, label `obsolete unfolded protein

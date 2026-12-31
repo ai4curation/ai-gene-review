@@ -2,13 +2,13 @@
 
 ## Identity and activity
 - Acetyl-CoA C-acetyltransferase (acetoacetyl-CoA thiolase, EC 2.3.1.9); condenses 2 acetyl-CoA to acetoacetyl-CoA, step 1 of the mevalonate pathway [source: file:yeast/ERG10/ERG10-uniprot.txt "Reaction=2 acetyl-CoA = acetoacetyl-CoA + CoA; Xref=Rhea:RHEA:21036,"].
-- Gene identified in a screen for mevalonate auxotrophs; null alleles have no detectable acetoacetyl-CoA thiolase activity; essential single-copy gene [PMID:7989303 "null alleles of ERG10 produced no detectable acetoacetyl-CoA thiolase enzyme activity"], [PMID:7989303 "The essential, single-copy ERG10 gene was cloned by complementation"].
-- Active-site cysteines C91 and C384 conserved with other thiolases [PMID:7989303 "This identity included the active site cysteines located at amino acids 91 and 384 in the Erg10 protein."].
+- Gene identified in a screen for mevalonate auxotrophs; null alleles have no detectable acetoacetyl-CoA thiolase activity; essential single-copy gene [source: PMID:7989303 "null alleles of ERG10 produced no detectable acetoacetyl-CoA thiolase enzyme activity"], [source: PMID:7989303 "The essential, single-copy ERG10 gene was cloned by complementation"].
+- Active-site cysteines C91 and C384 conserved with other thiolases [source: PMID:7989303 "This identity included the active site cysteines located at amino acids 91 and 384 in the Erg10 protein."].
 - Biochemical characterisation of yeast thiolase forms: PMID:5571829 (abstract not cached; title only). UniProt kinetic data (Km CoA 0.16 mM) attributed to it.
 - Homotetramer [source: file:yeast/ERG10/ERG10-uniprot.txt "SUBUNIT: Homotetramer."].
 
 ## Location
-- Cytosolic [source: file:yeast/ERG10/ERG10-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytosol"]; cytoplasmic per Hiser et al. [PMID:7989303 "was demonstrated to encode cytoplasmic aceto-acetyl-CoA thiolase"].
+- Cytosolic [source: file:yeast/ERG10/ERG10-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytosol"]; cytoplasmic per Hiser et al. [source: PMID:7989303 "was demonstrated to encode cytoplasmic aceto-acetyl-CoA thiolase"].
 - Huh et al. GFP survey (HDA nucleus); likely nucleocytoplasmic diffuse signal of a soluble enzyme; non-core.
 - Vacuole NAS from a 2017 review (PMID:28904410); cached text has no vacuole statement for Erg10; contradicted by experimental cytosolic location.
 
@@ -23,7 +23,7 @@
 
 ## Genome-scale metabolic models (2026-11-21)
 - iMM904 constrains both Erg10 reactions to the condensation direction (ACACT1r, ACACT1m; lower bound 0). yeast-GEM 9.1.1 keeps them reversible (r_0103, r_0104) [file:gocams/YeastPathways_PWY-5177/YeastPathways_PWY-5177-bioinformatics/gem_reactions.md].
-- Both models also place an Erg10 reaction in the mitochondrion. The reviewed evidence is cytosolic [PMID:7989303 "was demonstrated to encode cytoplasmic aceto-acetyl-CoA thiolase"]. The same paper found no other acetoacetyl-CoA thiolase activity [PMID:7989303 "null alleles of ERG10 produced no detectable acetoacetyl-CoA thiolase enzyme activity"], so a mitochondrial activity, if real, would also be Erg10. Whole-cell extracts cannot resolve location: the mitochondrial reaction is unsupported, not refuted.
+- Both models also place an Erg10 reaction in the mitochondrion. The reviewed evidence is cytosolic [source: PMID:7989303 "was demonstrated to encode cytoplasmic aceto-acetyl-CoA thiolase"]. The same paper found no other acetoacetyl-CoA thiolase activity [source: PMID:7989303 "null alleles of ERG10 produced no detectable acetoacetyl-CoA thiolase enzyme activity"], so a mitochondrial activity, if real, would also be Erg10. Whole-cell extracts cannot resolve location: the mitochondrial reaction is unsupported, not refuted.
 - The current UniProt record carries an IBA mitochondrion line (DR GO:0005739) that is not in this gene's GOA snapshot; worth checking at the next fetch-gene.
 
 ## Source defects filed (2026-11-23)

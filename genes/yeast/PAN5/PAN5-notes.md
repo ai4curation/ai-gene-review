@@ -5,7 +5,7 @@
 - Reaction: "Reaction=(R)-pantoate + NADP(+) = 2-dehydropantoate + NADPH + H(+);" [UniProt:P38787]. Function statement is by similarity (ECO:0000250) to E. coli PanE (P0A9J4).
 
 ## Function / pathway
-- Yeast synthesises pantothenate de novo; the pantoate branch uses Ecm31 (ketopantoate hydroxymethyltransferase) and the beta-alanine branch uses Fms1-dependent polyamine oxidation [PMID:11154694 "Thus, contrary to previous reports, yeast is naturally capable of pantothenic acid biosynthesis"]. The cached abstract does not mention PAN5; the SGD ISS/IC annotations from this paper rest on PanE similarity.
+- Yeast synthesises pantothenate de novo; the pantoate branch uses Ecm31 (ketopantoate hydroxymethyltransferase) and the beta-alanine branch uses Fms1-dependent polyamine oxidation [source: PMID:11154694 "Thus, contrary to previous reports, yeast is naturally capable of pantothenic acid biosynthesis"]. The cached abstract does not mention PAN5; the SGD ISS/IC annotations from this paper rest on PanE similarity.
 - Pan5 catalyses step 2/2 of (R)-pantoate formation from 3-methyl-2-oxobutanoate [source: file:yeast/PAN5/PAN5-uniprot.txt "PATHWAY: Cofactor biosynthesis; (R)-pantothenate biosynthesis; (R)-"].
 
 ## Localization

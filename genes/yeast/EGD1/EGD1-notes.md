@@ -56,7 +56,7 @@ history record, which is why it was selected.
   fetched for this re-review) identified the conserved RRK(X)nKK motif in beta-NAC and
   showed it is required for the whole complex to attach to ribosomes; EGD1 carries it at
   R24-R25-K26 (checked against the sequence), with the ubiquitination lysines K29/K30
-  immediately after it [PMID:19087962 "for the beta-subunit of NAC (Egd1p), mutation of K29 and K30 was" ]. UniProt states the dependency outright: "NAC associates
+  immediately after it [source: PMID:19087962 "for the beta-subunit of NAC (Egd1p), mutation of K29 and K30 was"]. UniProt states the dependency outright: "NAC associates
   with ribosomes via EGD1 or BTT1, and with the CCR4-NOT complex." PMID:26618777 shows
   the RRK/AAA variant loses NAC's aggregation-suppressing activity. The beta subunit does
   this binding itself, so the MF belongs on the gene.

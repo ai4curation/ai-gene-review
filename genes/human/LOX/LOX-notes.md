@@ -125,3 +125,11 @@ fragmentation was common to both segments and did not distinguish which one stif
 
 The study leaves open which collagen or elastin cross-links account for regional
 differences in human aortic stiffness.
+
+## LOX-dependent collagen organization and mammary stromal stiffness
+
+Levental et al. conditioned cleared NOD/SCID mouse mammary glands with control or LOX-expressing NIH 3T3 fibroblasts. Their construct encoded full-length LOX with four C-terminal myc tags. Rheology measured a stiffer gland, picrosirius red staining showed more fibrillar collagen, and second-harmonic imaging showed more linear collagen. The resident fibroblasts also showed increased FAKpY397 and p130Cas staining. LOX modifies the extracellular matrix in this experiment. The fibroblasts respond to the resulting mechanical environment. These data support the existing collagen fibril organization rows. [PMID:19931152](https://pubmed.ncbi.nlm.nih.gov/19931152/)
+
+The rat orthology transfer has two experimental RGD sources for the exact term. The LO transgene increased strength in fibroblast-seeded collagen matrices relative to GFP and increased wound-site strength in rats. Inhibition abolished the in vitro increase. The other paper measured LO and substrate expression in cadmium-resistant rat fetal lung fibroblasts. Collagen synthesis recovered with purified LO or copper. Neither rat readout directly measured fibril alignment. [PMID:16804742](https://pubmed.ncbi.nlm.nih.gov/16804742/) and [PMID:16432278](https://pubmed.ncbi.nlm.nih.gov/16432278/)
+
+In PANTHER 19.0, the three seeds at chordate IBD node PTN008698711 share the lower ancestor PTN002910756. Human LOX (PTN002499914, SF6) falls within that clade. Mouse and rat Lox are one-to-one orthologs of human LOX. The human LOXL2 seed belongs to SF1. The rat and mouse assays support the collagen-organization assignment specifically for LOX.

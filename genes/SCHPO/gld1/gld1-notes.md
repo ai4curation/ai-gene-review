@@ -5,18 +5,18 @@
 - Reaction: glycerol + NAD+ = dihydroxyacetone + NADH + H+ (RHEA:13769) [source: file:SCHPO/gld1/gld1-uniprot.txt "Reaction=glycerol + NAD(+) = dihydroxyacetone + NADH + H(+);"].
 - Zn2+ cofactor from a 1.9 A crystal structure [source: file:SCHPO/gld1/gld1-uniprot.txt "Note=Binds 1 zinc ion per subunit."].
 - PANTHER PTHR43616:SF5 (GLYCEROL DEHYDROGENASE 1). No S. cerevisiae ortholog: the budding-yeast glycerol dehydrogenase step is
-  carried out by the unrelated aldo-keto reductase GCY1 (NADP-dependent) [PMID:20396879 "No equivalent of S. cerevisiae Gcy1/glycerol dehydrogenase has been identified in S. pombe."].
+  carried out by the unrelated aldo-keto reductase GCY1 (NADP-dependent) [source: PMID:20396879 "No equivalent of S. cerevisiae Gcy1/glycerol dehydrogenase has been identified in S. pombe."].
 
 ## Function / pathway
 - Required for glycerol assimilation; first step of the DHA route (glycerol -> DHA -> DHAP by dak1/dak2)
-  [PMID:20396879 "Deletion of gld1 caused a reduction in glycerol dehydrogenase activity and prevented glycerol assimilation."]
-  [PMID:20396879 "The gld1 Delta cells grew on 50 mM DHA as the sole carbon source"].
+  [source: PMID:20396879 "Deletion of gld1 caused a reduction in glycerol dehydrogenase activity and prevented glycerol assimilation."]
+  [source: PMID:20396879 "The gld1 Delta cells grew on 50 mM DHA as the sole carbon source"].
 - S. pombe cannot use glycerol as sole carbon source, but assimilates it alongside other carbon sources
-  [PMID:20396879 "in the presence of other carbon sources such as galactose and ethanol, S. pombe could assimilate glycerol"].
+  [source: PMID:20396879 "in the presence of other carbon sources such as galactose and ethanol, S. pombe could assimilate glycerol"].
 - Classical genetics: glycerol-negative mutants that still grow on DHA lack glycerol dehydrogenase
-  [PMID:3017714 "The first type of mutants was defective in glycerol dehydrogenase"]. The abstract does not map the mutation to gld1;
+  [source: PMID:3017714 "The first type of mutants was defective in glycerol dehydrogenase"]. The abstract does not map the mutation to gld1;
   PomBase curators made an IMP from this paper (defer to curator).
-- Glucose-repressed, derepressed in scr1 and tup12 mutants [PMID:20396879 "We found that gld1 (+) was regulated by glucose repression"].
+- Glucose-repressed, derepressed in scr1 and tup12 mutants [source: PMID:20396879 "We found that gld1 (+) was regulated by glucose repression"].
 
 ## Localization: unresolved
 - UniProt subcellular location = Mitochondrion from the ORFeome YFP screen [source: file:SCHPO/gld1/gld1-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"].

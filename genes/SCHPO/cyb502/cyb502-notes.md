@@ -15,7 +15,7 @@ PomBase API (2026-10-06): uniquename SPBC29A10.16c, name **cyb502**, product "cy
 - No biochemical characterisation of Cyb502 or Oca8; which paralog supports which sterol enzyme is unknown.
 
 ## Ortholog (S. cerevisiae CYB5, P40312)
-- CYB5 review core: GO:0009055 electron transfer activity; directly_involved_in GO:0016126 sterol biosynthetic process; ER membrane. Budding-yeast evidence: antibodies to Cyb5 inhibit C-4 demethylation [PMID:6163470 "lanosterol was inhibited by antibodies to yeast cytochrome b5"]; Cyb5 suppresses CPR-deletion azole hypersensitivity [PMID:8181746 "is required and sufficient for the suppressor effect"]; Cyb5/Cbr1 can fully support CYP51 [PMID:10622712 "can be wholly and efficiently supported by the cytochrome b5/NADH cytochrome b5"].
+- CYB5 review core: GO:0009055 electron transfer activity; directly_involved_in GO:0016126 sterol biosynthetic process; ER membrane. Budding-yeast evidence: antibodies to Cyb5 inhibit C-4 demethylation [source: PMID:6163470 "lanosterol was inhibited by antibodies to yeast cytochrome b5"]; Cyb5 suppresses CPR-deletion azole hypersensitivity [source: PMID:8181746 "is required and sufficient for the suppressor effect"]; Cyb5/Cbr1 can fully support CYP51 [source: PMID:10622712 "can be wholly and efficiently supported by the cytochrome b5/NADH cytochrome b5"].
 - Here I use GO:0006696 ergosterol biosynthetic process (PomBase's more specific term, the fungal end product), a descendant of the CYB5 review's GO:0016126; not a disagreement.
 - S. pombe has two microsomal-type b5 paralogs (cyb502, oca8) versus one in S. cerevisiae; redundancy/specialisation untested.
 

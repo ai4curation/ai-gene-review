@@ -20,8 +20,7 @@ Journal / working notes for the AI GO-annotation review of *Saccharomyces cerevi
 ## KNOWN (evidence-supported)
 
 1. **Required for glucose-triggered post-translational activation of the Pma1 plasma-membrane
-   H+-ATPase.** [PMID:9450541 "Deletion of YOR137c does not affect the level of Pma1 at the plasma
-   membrane, but disturbs the glucose-triggered Vmax increase of the enzyme."] The same abstract:
+   H+-ATPase.** [source: PMID:9450541 "Deletion of YOR137c does not affect the level of Pma1 at the plasma membrane, but disturbs the glucose-triggered Vmax increase of the enzyme."] The same abstract:
    "the YOR137c gene product is implicated in this activation" and "We propose that at least two
    independent mechanisms are involved in glucose activation of the H+-ATPase." This is the sole
    experimental functional characterisation (deletion phenotype, IMP-grade). It shows SIA1 is
@@ -125,9 +124,7 @@ Pma1 H+-ATPase; molecular mechanism unknown. I will use the BP "regulation of pr
   demonstrates SIA1's molecular activity, localization, or SIA1-Pma1 contact. The 2024 Guarini
   et al. Pma1 phosphoregulation paper is relevant pathway context: it places Pma1 S911-T912
   phosphorylation under largely redundant Ptk1/Ptk2 kinases and Glc7 PP1 dephosphorylation
-  [PMID:38227612 "In this study, we show that S911-T912 phosphorylation in Pma1 is mediated by the
-  largely redundant Ptk1 and Ptk2 kinase paralogs. Dephosphorylation of S911-T912, as occurs under
-  glucose starvation, is dependent on the Glc7 PP1 phosphatase."]. It still does not close the SIA1
+  [source: PMID:38227612 "In this study, we show that S911-T912 phosphorylation in Pma1 is mediated by the largely redundant Ptk1 and Ptk2 kinase paralogs. Dephosphorylation of S911-T912, as occurs under glucose starvation, is dependent on the Glc7 PP1 phosphatase."]. It still does not close the SIA1
   mechanistic gap.
 
 ## Files / provenance

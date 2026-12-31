@@ -13,128 +13,88 @@ of the cached publications and the UniProt record.
 ## Identity and nomenclature
 
 - 1242 aa, UniProtKB Q03834, SGD:S000002504, ORF YDR097C, synonym **PMS3**
-  [file:yeast/MSH6/MSH6-uniprot.txt, "Name=MSH6; Synonyms=PMS3; OrderedLocusNames=YDR097C;"].
+  [source: file:yeast/MSH6/MSH6-uniprot.txt "Name=MSH6; Synonyms=PMS3; OrderedLocusNames=YDR097C;"].
 - The `PMS3` synonym matters for reading the older literature: Kramer *et al.* 1989
   assayed heteroduplex correction in `pms1`, `pms2` and `pms3` strains
-  [PMID:2685551, "Low-efficiency repair also characterized pms3 strains, except that
-  correction of single-nucleotide loops occurred with an efficiency close to that of PMS
-  wild-type strains"]. That paper predates the 1996 cloning of *MSH6* but is a legitimate
+  [source: PMID:2685551 "Low-efficiency repair also characterized pms3 strains, except that correction of single-nucleotide loops occurred with an efficiency close to that of PMS wild-type strains"]. That paper predates the 1996 cloning of *MSH6* but is a legitimate
   citation for *MSH6* loss-of-function, which is why SGD's IMP row on `GO:0006298` citing
   a 1989 paper is **not** a wrong-reference case.
 - PANTHER PTHR11361 (DNA MISMATCH REPAIR PROTEIN MUTS FAMILY MEMBER), subfamily
   PTHR11361:SF148 (DNA MISMATCH REPAIR PROTEIN MSH6)
-  [file:yeast/MSH6/MSH6-uniprot.txt, "PANTHER; PTHR11361:SF148; DNA MISMATCH REPAIR PROTEIN MSH6; 1."].
+  [source: file:yeast/MSH6/MSH6-uniprot.txt "PANTHER; PTHR11361:SF148; DNA MISMATCH REPAIR PROTEIN MSH6; 1."].
 
 ## Core biology
 
 **MutSα.** Msh6 heterodimerises with Msh2 to form MutSα, the mispair-recognition
 factor of post-replicative mismatch repair. Alani co-overexpressed and purified the pair
-[PMID:8816473, "109-kDa Msh2 and 140-kDa Msh6 proteins were cooverexpressed in S.
-cerevisiae and shown to interact in an immunoprecipitation assay"], and the purified
+[source: PMID:8816473 "109-kDa Msh2 and 140-kDa Msh6 proteins were cooverexpressed in S. cerevisiae and shown to interact in an immunoprecipitation assay"], and the purified
 complex is selective for the substrates MutSα is held to handle in vivo
-[PMID:8816473, "Purified Msh2p-Msh6p selectively bound to duplex oligonucleotide
-substrates containing a G/T mismatch and a +1 insertion mismatch but did not show
-specific binding to +2 and +4 insertion mismatches"]. UniProt states the division of
+[source: PMID:8816473 "Purified Msh2p-Msh6p selectively bound to duplex oligonucleotide substrates containing a G/T mismatch and a +1 insertion mismatch but did not show specific binding to +2 and +4 insertion mismatches"]. UniProt states the division of
 labour inside the dimer explicitly
-[file:yeast/MSH6/MSH6-uniprot.txt, "Heterodimerizes with MSH2 to form MutS alpha, which
-binds to DNA mismatches thereby initiating DNA repair"].
+[source: file:yeast/MSH6/MSH6-uniprot.txt "Heterodimerizes with MSH2 to form MutS alpha, which binds to DNA mismatches thereby initiating DNA repair"].
 
 **Which mispairs are Msh6's.** The genetics splits MSH2-dependent repair into two
-overlapping branches [PMID:8600025, "one that recognized single-base mispairs and
-requires MSH2 and MSH6, and a second that recognizes insertion/deletion mispairs and
-requires a combination of either MSH2 and MSH6 or MSH2 and MSH3"]. In vivo correction of
-defined heteroduplexes agrees [PMID:9520271, "In msh6 mutants, repair efficiency of most
-base/base mismatches was reduced to a similar extent as in msh3 msh6 double mutants"].
+overlapping branches [source: PMID:8600025 "one that recognized single-base mispairs and requires MSH2 and MSH6, and a second that recognizes insertion/deletion mispairs and requires a combination of either MSH2 and MSH6 or MSH2 and MSH3"]. In vivo correction of
+defined heteroduplexes agrees [source: PMID:9520271 "In msh6 mutants, repair efficiency of most base/base mismatches was reduced to a similar extent as in msh3 msh6 double mutants"].
 So base-base mispairs are the Msh6-specific substrate class and single-nucleotide loops
 are shared with Msh3 — a point the meiotic data below reproduce exactly.
 
 **The mispair-binding domain is Msh6's.** UniProt places a "Mispair-binding domain" at
-305..421 [file:yeast/MSH6/MSH6-uniprot.txt, "REGION          305..421"] and the
+305..421 [source: file:yeast/MSH6/MSH6-uniprot.txt "REGION 305..421"] and the
 mutagenesis series pins the recognition chemistry to residues in it: Phe337 substitutions
-grade from partially functional to null [file:yeast/MSH6/MSH6-uniprot.txt, "F->K:
-Completely abolishes mismatch repair."], and `msh6-F337A` is recognition-defective as a
-complex [PMID:10347163, "the MSH2-msh6-F337A complex displayed a mismatch recognition
-defect"]. Glu339 is substrate-selective rather than globally required
-[file:yeast/MSH6/MSH6-uniprot.txt, "E->A: Defective in repairing 8-oxo-G-A mismatches."].
+grade from partially functional to null [source: file:yeast/MSH6/MSH6-uniprot.txt "F->K: Completely abolishes mismatch repair."], and `msh6-F337A` is recognition-defective as a
+complex [source: PMID:10347163 "the MSH2-msh6-F337A complex displayed a mismatch recognition defect"]. Glu339 is substrate-selective rather than globally required
+[source: file:yeast/MSH6/MSH6-uniprot.txt "E->A: Defective in repairing 8-oxo-G-A mismatches."].
 This is why the two mispair-binding GO rows are `contributes_to` on a complex activity
 yet still say something specifically about *Msh6*: Msh6 supplies the recognition
 residues.
 
 **ATP.** Both subunits bind ATP but behave differently
-[file:yeast/MSH6/MSH6-uniprot.txt, "MSH6 binds and hydrolyzes ATP rapidly, whereas MSH2
-catalyzes ATP at a substantially slower rate"], and mispair occupancy feeds back on
-Msh6's own ATPase [file:yeast/MSH6/MSH6-uniprot.txt, "Binding to a mismatched base pair
-suppresses MSH6-catalyzed ATP hydrolysis, but not the activity of MSH2"]. Studamire
+[source: file:yeast/MSH6/MSH6-uniprot.txt "MSH6 binds and hydrolyzes ATP rapidly, whereas MSH2 catalyzes ATP at a substantially slower rate"], and mispair occupancy feeds back on
+Msh6's own ATPase [source: file:yeast/MSH6/MSH6-uniprot.txt "Binding to a mismatched base pair suppresses MSH6-catalyzed ATP hydrolysis, but not the activity of MSH2"]. Studamire
 *et al.* separated the two subunits' ATPase contributions genetically and biochemically
-[PMID:9819445, "Complexes defective in the Msh6p ATPase, however, displayed weak ATPase
-activities that were unaffected by the presence of DNA substrate"; "Mutations in either
-subunit resulted in a mismatch repair defect"]. ATP also switches the complex off DNA
-[PMID:9545323, "Addition of ATP or the nonhydrolyzable ATPgammaS reduces binding of the
-MSH2-MSH6 complex to the DNA substrates markedly"] and onto MutLα
-[PMID:9545323, "Here, we show that MSH2-MSH6 forms a ternary complex with MLH1-PMS1 on a
-mismatch containing DNA substrate. The formation of this ternary complex requires ATP"].
-PCNA then resolves that intermediate [PMID:11237611, "the replication processivity factor
-proliferating cell nuclear antigen (PCNA), which plays a critical role in MMR at step(s)
-prior to DNA resynthesis, disrupted preformed ternary complexes"].
+[source: PMID:9819445 "Complexes defective in the Msh6p ATPase, however, displayed weak ATPase activities that were unaffected by the presence of DNA substrate"] [source: PMID:9819445 "Mutations in either subunit resulted in a mismatch repair defect"]. ATP also switches the complex off DNA
+[source: PMID:9545323 "Addition of ATP or the nonhydrolyzable ATPgammaS reduces binding of the MSH2-MSH6 complex to the DNA substrates markedly"] and onto MutLα
+[source: PMID:9545323 "Here, we show that MSH2-MSH6 forms a ternary complex with MLH1-PMS1 on a mismatch containing DNA substrate. The formation of this ternary complex requires ATP"].
+PCNA then resolves that intermediate [source: PMID:11237611 "the replication processivity factor proliferating cell nuclear antigen (PCNA), which plays a critical role in MMR at step(s) prior to DNA resynthesis, disrupted preformed ternary complexes"].
 
 **PCNA coupling.** The N-terminal ~270 residues are disordered
-[file:yeast/MSH6/MSH6-uniprot.txt, "Disordered"] and carry a PIP box at 27..34
-[file:yeast/MSH6/MSH6-uniprot.txt, "The PIP box serves as a PCNA(POL30)-recognition and
--binding motif"]. Shell *et al.* showed the region is a tether rather than a folded
-module [PMID:17531814, "the Msh6 NTR is a natively disordered domain that forms an
-extended tether between Msh6 and PCNA"] and that it does more than bind PCNA
-[PMID:17531814, "we have demonstrated genetically that the NTR of Msh6 has an important
-role in MMR that is partially redundant with PCNA binding"]. Abolishing the PIP-box
+[source: file:yeast/MSH6/MSH6-uniprot.txt "Disordered"] and carry a PIP box at 27..34
+[source: file:yeast/MSH6/MSH6-uniprot.txt "The PIP box serves as a PCNA(POL30)-recognition and -binding motif"]. Shell *et al.* showed the region is a tether rather than a folded
+module [source: PMID:17531814 "the Msh6 NTR is a natively disordered domain that forms an extended tether between Msh6 and PCNA"] and that it does more than bind PCNA
+[source: PMID:17531814 "we have demonstrated genetically that the NTR of Msh6 has an important role in MMR that is partially redundant with PCNA binding"]. Abolishing the PIP-box
 contact alone is only a partial defect
-[file:yeast/MSH6/MSH6-uniprot.txt, "FF->AA: Abolishes interaction with PCNA (POL30), but
-only causes a moderate mismatch repair defect."], and conversely *strengthening* the
-PCNA–Msh6 contact is deleterious [PMID:20967232, "PCNA was evolved for higher binding
-affinity for Pol32, Rad30, Rad27, Msh6, and Ung1"; "increases in PCNA-partner interaction
-affinities led to severe in vivo phenotypic defects"]. The DisProt `nucleic acid binding`
+[source: file:yeast/MSH6/MSH6-uniprot.txt "FF->AA: Abolishes interaction with PCNA (POL30), but only causes a moderate mismatch repair defect."], and conversely *strengthening* the
+PCNA–Msh6 contact is deleterious [source: PMID:20967232 "PCNA was evolved for higher binding affinity for Pol32, Rad30, Rad27, Msh6, and Ung1"] [source: PMID:20967232 "increases in PCNA-partner interaction affinities led to severe in vivo phenotypic defects"]. The DisProt `nucleic acid binding`
 annotation (`GO:0003676`, EXP) comes from this same paper's characterisation of the
 unstructured N-terminal tether.
 
 **Meiosis.** Tetrad analysis gives the same substrate split as the mitotic genetics
-[PMID:16702432, "Efficient repair of the base-base mismatch required Msh2p, Msh6p,
-Mlh1p, and Pms1p, but not Msh3p"] and shows Msh6 is dispensable for the four-base loop
-[PMID:16702432, "Efficient repair of the four-base loop required Msh2p, Msh3p, Mlh1p, and
-Pms1p, but not Msh4p, Msh5p, Msh6p"]. Note that Msh6 is not part of the meiotic
-crossover MutS branch [PMID:9374523, "No hetero-oligomers are observed between the
-mismatch repair MutS proteins (Msh2p and Msh6p) and either Msh4p or Msh5p"], so
+[source: PMID:16702432 "Efficient repair of the base-base mismatch required Msh2p, Msh6p, Mlh1p, and Pms1p, but not Msh3p"] and shows Msh6 is dispensable for the four-base loop
+[source: PMID:16702432 "Efficient repair of the four-base loop required Msh2p, Msh3p, Mlh1p, and Pms1p, but not Msh4p, Msh5p, Msh6p"]. Note that Msh6 is not part of the meiotic
+crossover MutS branch [source: PMID:9374523 "No hetero-oligomers are observed between the mismatch repair MutS proteins (Msh2p and Msh6p) and either Msh4p or Msh5p"], so
 `GO:0000710 meiotic mismatch repair` is the right meiotic term and no MSH4/MSH5-style
 crossover term belongs here.
 
 **Localisation.** Nuclear by GFP-fusion screening
-[PMID:14562095, "we describe the construction and analysis of a collection of yeast
-strains expressing full-length, chromosomally tagged green fluorescent protein fusion
-proteins"] and by UniProt [file:yeast/MSH6/MSH6-uniprot.txt, "SUBCELLULAR LOCATION:
-Nucleus"]. Abundant: [file:yeast/MSH6/MSH6-uniprot.txt, "Present with 5330
-molecules/cell in log phase SD medium"]. The same Tkach screen that scores nucleus also
+[source: PMID:14562095 "we describe the construction and analysis of a collection of yeast strains expressing full-length, chromosomally tagged green fluorescent protein fusion proteins"] and by UniProt [source: file:yeast/MSH6/MSH6-uniprot.txt "SUBCELLULAR LOCATION: Nucleus"]. Abundant: [source: file:yeast/MSH6/MSH6-uniprot.txt "Present with 5330 molecules/cell in log phase SD medium"]. The same Tkach screen that scores nucleus also
 scores cytoplasm; see the cytoplasm note below.
 
 ## Secondary and context-dependent roles
 
 - **Holliday junctions.** MutSα binds four-way junctions at least as tightly as mispairs
-  [PMID:10066781, "the Saccharomyces cerevisiae MSH2/6 complex binds to Holliday
-  junctions and has an affinity and specificity for them that is at least as high as it
-  has as for mispaired bases"] and stimulates their cleavage by phage resolvases
-  [PMID:10066781, "The MSH2/6 complex enhanced the cleavage of Holliday junctions by T4
-  endonuclease VII and T7 endonuclease I"]. Real in vitro binding; the authors
+  [source: PMID:10066781 "the Saccharomyces cerevisiae MSH2/6 complex binds to Holliday junctions and has an affinity and specificity for them that is at least as high as it has as for mispaired bases"] and stimulates their cleavage by phage resolvases
+  [source: PMID:10066781 "The MSH2/6 complex enhanced the cleavage of Holliday junctions by T4 endonuclease VII and T7 endonuclease I"]. Real in vitro binding; the authors
   themselves frame the in vivo role as a prediction from genetics, and UniProt hedges it
-  [file:yeast/MSH6/MSH6-uniprot.txt, "May also be involved in resolution of recombination
-  intermediates"]. Kept non-core.
+  [source: file:yeast/MSH6/MSH6-uniprot.txt "May also be involved in resolution of recombination intermediates"]. Kept non-core.
 - **Interstrand cross-link repair.** MutSα works with Mph1-Mgm101 in a Pso2-independent
-  branch [PMID:22912599, "Co-disruption of MPH1, MGM101, MSH6, or MSH2 with PSO2 produces
-  a lesion-specific increase in ICL sensitivity"] and the module does mechanistic work
-  there rather than merely being required [PMID:22912599, "We find that
-  Mph1-Mgm101-MutSα directs the ICL-induced recruitment of Exo1 to chromatin"]. That
+  branch [source: PMID:22912599 "Co-disruption of MPH1, MGM101, MSH6, or MSH2 with PSO2 produces a lesion-specific increase in ICL sensitivity"] and the module does mechanistic work
+  there rather than merely being required [source: PMID:22912599 "We find that Mph1-Mgm101-MutSα directs the ICL-induced recruitment of Exo1 to chromatin"]. That
   recruitment is what makes this participation and not substrate-like necessity, so the
   IGI row is kept, non-core.
 - **CAG/CTG repeat tracts.** MutSα-dependent fork pausing at trinucleotide repeats
-  [PMID:27045900, "We found that replication fork stalling was dependent on the integrity
-  of the mismatch-repair system, especially the Msh2p-Msh6p complex"] with Msh2
-  enrichment on the tract requiring MSH6 [PMID:27045900, "this enrichment being dependent
-  on MSH3 and MSH6"]. The outcome in that paper is *more* repeat instability, i.e. the
+  [source: PMID:27045900 "We found that replication fork stalling was dependent on the integrity of the mismatch-repair system, especially the Msh2p-Msh6p complex"] with Msh2
+  enrichment on the tract requiring MSH6 [source: PMID:27045900 "this enrichment being dependent on MSH3 and MSH6"]. The outcome in that paper is *more* repeat instability, i.e. the
   opposite of the quality-control framing in the `GO:0043111` definition, retrieved from
   OLS on 2026-12-29: "Any process that stops, prevents, or reduces the frequency, rate or
   extent of DNA replication by impeding the progress of the DNA replication fork.

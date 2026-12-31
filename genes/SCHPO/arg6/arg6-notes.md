@@ -8,7 +8,7 @@
 ## Function
 - Catalysis: [source: file:SCHPO/arg6/arg6-uniprot.txt "Reaction=L-glutamate + acetyl-CoA = N-acetyl-L-glutamate + CoA + H(+);"] — by similarity only; no S. pombe enzyme assay in the cached literature.
 - Pathway: first step of the acetylated ornithine route [source: file:SCHPO/arg6/arg6-uniprot.txt "N-acetylglutamate synthase involved in arginine biosynthesis."]
-- Genetic: PomBase EXP annotation to arginine biosynthesis from PMID:17248775 (1977 genetic mapping paper, abstract only; the abstract does not name arg6, presumably the arg6 auxotrophic marker is mapped in the full text); also PomBase EXP from the deletion-library arginine-auxotroph screen [PMID:32896087 "As expected, these arginine‐auxotroph mutants included those with impaired arginine biosynthesis."]
+- Genetic: PomBase EXP annotation to arginine biosynthesis from PMID:17248775 (1977 genetic mapping paper, abstract only; the abstract does not name arg6, presumably the arg6 auxotrophic marker is mapped in the full text); also PomBase EXP from the deletion-library arginine-auxotroph screen [source: PMID:32896087 "As expected, these arginine‐auxotroph mutants included those with impaired arginine biosynthesis."]
 
 ## Location
 - Mitochondrion by ORFeome YFP screen [source: file:SCHPO/arg6/arg6-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion {ECO:0000269|PubMed:16823372}."]; PomBase GO-CAM 6690711d00000916 places arg6 NAGS in mitochondrial matrix, causally upstream of arg11 acetylglutamate kinase.

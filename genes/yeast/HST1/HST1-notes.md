@@ -13,33 +13,24 @@
 
 - Hst1 is the catalytic subunit of a locus-specific Sum1-Rfm1-Hst1 repressor.
   Rfm1 bridges Sum1 and Hst1 and is required for their interaction
-  [PMID:12612074, "Rfm1 interacts with both Sum1 and Hst1 and is required for
-  the Sum1-Hst1 interaction."].
+  [source: PMID:12612074 "Rfm1 interacts with both Sum1 and Hst1 and is required for the Sum1-Hst1 interaction."].
 - The complex represses middle-sporulation genes during vegetative growth.
   Modern chromatin analysis shows that Sum1 and Hst1 remain associated with
   these loci and maintain deacetylation primarily at H4K5
-  [PMID:29066473, "Set1 appeared to promote the association of the
-  sequence-specific DNA binding protein Sum1 and the HDAC Hst1 with middle
-  sporulation genes to maintain deacetylation, primarily at H4K5, and gene
-  repression."].
+  [source: PMID:29066473 "Set1 appeared to promote the association of the sequence-specific DNA binding protein Sum1 and the HDAC Hst1 with middle sporulation genes to maintain deacetylation, primarily at H4K5, and gene repression."].
 - Hst1 also couples intracellular NAD+ to repression of de novo NAD
   biosynthesis and thiamine-biosynthesis genes. These are genuine target
   programs of the same promoter-deacetylation mechanism rather than distinct
-  catalytic functions [PMID:20439498, "multiple thiamine ( THI ) genes in
-  Saccharomyces cerevisiae are also regulated by the intracellular NAD +
-  concentration via the NAD + -dependent histone deacetylase (HDAC) Hst1"].
+  catalytic functions [source: PMID:20439498 "multiple thiamine ( THI ) genes in Saccharomyces cerevisiae are also regulated by the intracellular NAD + concentration via the NAD + -dependent histone deacetylase (HDAC) Hst1"].
 - Sum1 recruits Hst1 to a subset of replication origins, where loss of Hst1
   increases H4K5 acetylation and reduces initiation efficiency
-  [PMID:18990212, "We identified seven ARS elements whose initiation capacity
-  depended on Sum1 and Hst1."]. This direct extra role is retained as non-core.
+  [source: PMID:18990212 "We identified seven ARS elements whose initiation capacity depended on Sum1 and Hst1."]. This direct extra role is retained as non-core.
 
 ## Native versus conditional silencing
 
 - Native Hst1 is not a Sir2-like regional silencing enzyme. The original HST1
   characterization reports no phenotype in Sir2-dependent HML or rDNA
-  silencing [PMID:8810037, "Disruption of HST1 has shown no phenotype with
-  respect to mechanisms in which SIR2 has a role, namely, regional silencing
-  of HML alpha, or in rDNA recombination."]. The telomeric-region and
+  silencing [source: PMID:8810037 "Disruption of HST1 has shown no phenotype with respect to mechanisms in which SIR2 has a role, namely, regional silencing of HML alpha, or in rDNA recombination."]. The telomeric-region and
   subtelomeric-heterochromatin inferences are therefore removed.
 - Hst1 can silence HMR when the gain-of-function Sum1-1 protein aberrantly
   recruits it. Those experimental mating-type-silencing annotations are kept

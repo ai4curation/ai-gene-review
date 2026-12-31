@@ -45,54 +45,32 @@
 
 ## Molecular function: vacuolar sorting receptor
 
-- Original identification [PMID:8187177 "The S. cerevisiae VPS10 (vacuolar protein sorting)
-  gene encodes a type I transmembrane protein of 1577 amino acids required for the sorting
-  of the soluble vacuolar protein carboxypeptidase Y (CPY)."]
-- Direct binding, signal-dependent [PMID:8187177 "Chemical cross-linking studies
-  demonstrate that Vps10p and the Golgi-modified precursor form of CPY directly interact. A
-  single amino acid change in the CPY vacuolar sorting signal prevents this interaction."]
-- Stoichiometric binding [PMID:8636229 "In vitro equilibrium binding studies established
-  that the 1,380-amino acid lumenal domain of Vps10p binds CPY precursor in a 1:1
-  stoichiometry"]. Vps10 is made 20-fold more slowly than CPY, so it must recycle.
-- Ligands beyond CPY: proteinase A [PMID:8662642 "Vps10p and proteinase A interact directly
-  and specifically as shown by chemical cross-linking"], aminopeptidase Y
-  [PMID:10095782 "Moreover, we show that aminopeptidase Y (APY) is a ligand of Vps10p."].
+- Original identification [source: PMID:8187177 "The S. cerevisiae VPS10 (vacuolar protein sorting) gene encodes a type I transmembrane protein of 1577 amino acids required for the sorting of the soluble vacuolar protein carboxypeptidase Y (CPY)."]
+- Direct binding, signal-dependent [source: PMID:8187177 "Chemical cross-linking studies demonstrate that Vps10p and the Golgi-modified precursor form of CPY directly interact. A single amino acid change in the CPY vacuolar sorting signal prevents this interaction."]
+- Stoichiometric binding [source: PMID:8636229 "In vitro equilibrium binding studies established that the 1,380-amino acid lumenal domain of Vps10p binds CPY precursor in a 1:1 stoichiometry"]. Vps10 is made 20-fold more slowly than CPY, so it must recycle.
+- Ligands beyond CPY: proteinase A [source: PMID:8662642 "Vps10p and proteinase A interact directly and specifically as shown by chemical cross-linking"], aminopeptidase Y
+  [source: PMID:10095782 "Moreover, we show that aminopeptidase Y (APY) is a ligand of Vps10p."].
 - Domain mapping: lumenal domain 2 binds CPY, PrA, APY and invertase hybrids; two binding
-  sites, one possibly recognising unfolded structure [PMID:10095782 "we suggest that an
-  unfolded structure in these ligands is recognized by Vps10p"].
-- Vacuolar proteomics (QPrevail) of vps10 cells [PMID:35175277 "Our data suggest that most
-  luminal vacuolar proteins are either transported by the Vps10 sorting receptor or the CVT
-  pathway."]. Cargoes include CPY, Pep4, Yhr202w, Ydr415c, Atg42, Ape3 and Npc2, mostly
+  sites, one possibly recognising unfolded structure [source: PMID:10095782 "we suggest that an unfolded structure in these ligands is recognized by Vps10p"].
+- Vacuolar proteomics (QPrevail) of vps10 cells [source: PMID:35175277 "Our data suggest that most luminal vacuolar proteins are either transported by the Vps10 sorting receptor or the CVT pathway."]. Cargoes include CPY, Pep4, Yhr202w, Ydr415c, Atg42, Ape3 and Npc2, mostly
   through domain 2; domain 1 deletion affects only Ydr415c.
-- Misfolded lumenal proteins [PMID:8909538 "Together these findings suggest that yeast have
-  a salvage pathway for degradation of nonnative luminal proteins by receptor-mediated
-  transport to the vacuole."].
+- Misfolded lumenal proteins [source: PMID:8909538 "Together these findings suggest that yeast have a salvage pathway for degradation of nonnative luminal proteins by receptor-mediated transport to the vacuole."].
 - GO: GO:0010209 vacuolar sorting signal receptor activity ("Binding to a vacuolar sorting
   signal, a specific peptide sequence that acts as a signal to localize the protein within
   the vacuole", checked in OLS) fits. ACCEPT the IMP row.
 
 ## Itinerary: TGN -> late endosome (PVC) -> TGN
 
-- Steady state: late Golgi (TGN). [PMID:8187177 "Subcellular fractionation indicates that
-  the majority of Vps10p is localized to a late Golgi compartment where vacuolar proteins
-  are sorted."]; [PMID:8636229 "Vps10p has been immunolocalized to the late-Golgi
-  compartment where CPY is sorted away from the secretory pathway."]; about 85-90% in the
+- Steady state: late Golgi (TGN). [source: PMID:8187177 "Subcellular fractionation indicates that the majority of Vps10p is localized to a late Golgi compartment where vacuolar proteins are sorted."]; [source: PMID:8636229 "Vps10p has been immunolocalized to the late-Golgi compartment where CPY is sorted away from the secretory pathway."]; about 85-90% in the
   Golgi-enriched P100 fraction [PMID:9105038].
-- Exit from TGN in clathrin-coated vesicles [PMID:11179429 "Our results suggest that CCVs
-  mediate Vps10p transport from the TGN to the endosome independent of direct interactions
-  between Vps10p and clathrin coats."], Gga-dependent [PMID:35175277 "Taken together,
-  QPrevail revealed Vps10 as one of very few transmembrane proteins that require the Gga
-  proteins for sorting."]. In clathrin mutants Vps10 is rerouted via the plasma membrane
+- Exit from TGN in clathrin-coated vesicles [source: PMID:11179429 "Our results suggest that CCVs mediate Vps10p transport from the TGN to the endosome independent of direct interactions between Vps10p and clathrin coats."], Gga-dependent [source: PMID:35175277 "Taken together, QPrevail revealed Vps10 as one of very few transmembrane proteins that require the Gga proteins for sorting."]. In clathrin mutants Vps10 is rerouted via the plasma membrane
   [PMID:12475953].
 - Retrieval from the PVC: needs the cytoplasmic tail [PMID:8534908, PMID:8636229 (YSSL
   signal)], retromer [source: PMID:9700157 "Disruption of VPS29, VPS30, or VPS35 resulted in almost complete mislocalization of the Vps10 receptor to the vacuole, causing CPY to be secreted from the cell."] (PMID:9105038). Retrieval also from the vacuole membrane, with
   retromer, Vps1 and Ypt7 [PMID:25512334].
 - Cargo recognition by retromer: allele-specific suppression between Vps35 and the Vps10
-  tail (Q1499L suppresses vps35-105) [PMID:11038177 "The allele-specific suppression data
-  argue that the interaction between the cytosolic domains of A-ALP and Vps10p with Vps35p
-  is direct rather than being mediated by another member of the complex."], but direct
-  cross-linking of Vps10 to Vps35 failed [PMID:11038177 "Thus far we have been unsuccessful
-  at reproducibly demonstrating cross-linking between Vps10p and Vps35p."].
+  tail (Q1499L suppresses vps35-105) [source: PMID:11038177 "The allele-specific suppression data argue that the interaction between the cytosolic domains of A-ALP and Vps10p with Vps35p is direct rather than being mediated by another member of the complex."], but direct
+  cross-linking of Vps10 to Vps35 failed [source: PMID:11038177 "Thus far we have been unsuccessful at reproducibly demonstrating cross-linking between Vps10p and Vps35p."].
 - Bipartite recycling signal 1428-FGEIRL-1433 + 1492-YSSL-1495, recognised through Vps26
   (F334, L285) and Vps35; Vps10-GFP coprecipitates with Vps26-FLAG only when Vps35 is present
   and with Vps35-FLAG only when Vps26 is present; Vps10 recycling needs both Vps5 and Vps17
@@ -107,19 +85,13 @@
   partly redundant with Vth1/Vth2 and Vps10-independent routes [PMID:8662642].
 - Pexophagy/mitophagy IMP rows [PMID:31332264]: vps10 reduces Pex11-GFP and Tom70-GFP
   processing (about 75% of wild type for pexophagy) with no effect on bulk autophagy or
-  ribophagy, and the authors attribute it to poor Pep4 delivery [PMID:31332264 "The results
-  show that Vps10-mediated targeting of Pep4 limits the proteolytic capacity of the vacuole
-  in a substrate-dependent manner."]. Vps10 does none of the work of mitophagy or pexophagy:
+  ribophagy, and the authors attribute it to poor Pep4 delivery [source: PMID:31332264 "The results show that Vps10-mediated targeting of Pep4 limits the proteolytic capacity of the vacuole in a substrate-dependent manner."]. Vps10 does none of the work of mitophagy or pexophagy:
   the hydrolase it delivers does. MARK_AS_OVER_ANNOTATED (same approach as the VPS1 BIR row).
 - Vti1 two-hybrid (IPI protein binding, PMID:9199167): the tail bait found Vti1, but the
-  same paper could not confirm binding [PMID:9199167 "Specific binding between Vps10p and
-  Vti1p could not be detected using either chemical crosslinking followed by
-  immunoprecipitation or in vitro binding assays with the soluble cytosolic domains."].
+  same paper could not confirm binding [source: PMID:9199167 "Specific binding between Vps10p and Vti1p could not be detected using either chemical crosslinking followed by immunoprecipitation or in vitro binding assays with the soluble cytosolic domains."].
   REMOVE under the protein-binding policy.
 - Vacuole HDA row (SWAT library, PMID:26928762): NOP1-promoter, SP-GFP fusion, so
-  overexpressed. Overexpressed Vps10 goes to the vacuole and is degraded [PMID:8534908
-  "Immunofluorescence studies indicate that overexpressed receptor is delivered to the
-  vacuole."], while native-promoter Vps10-GFP is punctate (Golgi/endosome) in wild-type
+  overexpressed. Overexpressed Vps10 goes to the vacuole and is degraded [source: PMID:8534908 "Immunofluorescence studies indicate that overexpressed receptor is delivered to the vacuole."], while native-promoter Vps10-GFP is punctate (Golgi/endosome) in wild-type
   cells [PMID:31337624]. A small pool does reach purified vacuoles (Eising 2022 detect it in
   WT vacuoles; it is depleted from gga1 gga2 vacuoles) and is retrieved [PMID:25512334].
   MARK_AS_OVER_ANNOTATED, not REMOVE.
