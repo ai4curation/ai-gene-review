@@ -424,4 +424,10 @@ nothing in this review rests on it. It is carried in `references` with a
 
 **Phylogenetic evidence.** The PANTHER 20.0 tree and December 15 mapping agree on 1,008 nodes for PTHR10529. All five IBA rows resolve in the tree. The three clathrin-cargo adaptor seeds listed by current GOA fall outside the AP-4 branch PTN000242612. Coat composition and cargo binding support the more general cargo adaptor activity. This comparison uses tree topology, without a new alignment.
 
-**Urinary exosome evidence.** The [NHLBI Urinary Exosome Protein Database](https://esbl.nhlbi.nih.gov/UrinaryExosomes/) lists one peptide for AP4M1 (NP_004713) under reference 2 [PMID:19056867]. [ExoCarta](https://www.exocarta.org/gene_summary?gene_id=9179) indexes the same sample source and publication. These two records describe one study. Retain GO:0070062 as a non-core observation in this fraction. The peptide count does not establish reproducibility or a role in exosome formation.
+**Urinary exosome evidence.** The [NHLBI Urinary Exosome Protein Database](https://esbl.nhlbi.nih.gov/UrinaryExosomes/) lists one peptide for AP4M1 (NP_004713) under reference 2 [PMID:19056867]. [ExoCarta](https://www.exocarta.org/gene_summary?gene_id=9179) indexes the same sample source and publication. These two records describe one study. Keep the detection in the evidence record. Assigning GO:0070062 from this fraction alone overstates localization. The peptide count does not establish reproducibility or a role in exosome formation.
+
+## 2026-12-30 Review follow-up
+
+The [QuickGO entry for GO:0030120](https://www.ebi.ac.uk/QuickGO/term/GO:0030120) defines vesicle coat as “A membrane coat found on a coated vesicle.” The definition permits the AP-4 coat observed by immunogold microscopy [PMID:10436028]. The original GOA qualifiers remain intact. Both cargo adaptor replacements specify contributes_to in their rationale because the schema stores only the term in proposed_replacement_terms.
+
+Recorded the two InterPro mappings and the two Reactome assignments as source defects for review. GO:0071806 follows from GO:0008320, so the activity mapping is the correction point. The early endosome evidence in UniProt entry version 195 belongs to [PMID:20230749].
