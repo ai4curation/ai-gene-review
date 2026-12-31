@@ -93,7 +93,7 @@ The existing RESULTS.md and alignment were left unchanged.
   The earlier argument that Rab6 carriers "are not secretory granules" was weakened: the carriers contain
   NPY-GFP, a dense-core cargo [source: PMID:20360680 "most of the centrosomal BICDR-1-positive vesicles contain NPY-GFP"]. The term is kept as non-core because BICDR-1 mainly retains the carriers pericentrosomally.
 - NEW GO:0140660 cytoskeletal motor activator activity: retained. The reference is changed to PMID:29420470
-  ["both BICDR1 and HOOK3 preferentially recruit two"].
+  [source: PMID:29420470 "both BICDR1 and HOOK3 preferentially recruit two"].
 - NEW GO:0031267 small GTPase binding: added, because of the GTP-dependent Rab6A binding by the C-terminal
   region shown in PMID:20360680. It is a core MF that defines the adaptor's cargo.
 - NEW GO:0005813 centrosome: retained, now supported by the endogenous-staining quote from PMID:20360680.

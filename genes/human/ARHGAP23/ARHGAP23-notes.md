@@ -108,10 +108,7 @@ Committed analysis: `ARHGAP23-bioinformatics/` (`analyze_arhgap23.py`, `RESULTS.
   **not** the UniProt/PROSITE arginine finger (942): it aligns to ARHGAP1 R323, which is in
   the 1TX4 interface but does **not** contact the nucleotide/AlF4/Mg transition state,
   whereas R282 does. That mutant was used only for TIRF localization; the arginine-finger
-  controls that validated the activity screen were other proteins — [supplementary,
-  machine-extracted: "mutation of critical arginine residues ('arginine fingers') abrogated
-  the activity of the RhoGAPs ARHGAP11A, ARHGAP40, ARHGAP4, FAM13A, and SYDE2 (Extended
-  Data Fig. 2h)."]. So **no experiment has tested whether R942 is required for ARHGAP23's
+  controls that validated the activity screen were other proteins — [source: file:human/ARHGAP23/ARHGAP23-bioinformatics/RESULTS.md "mutation of critical arginine residues ('arginine fingers') abrogated the activity of the RhoGAPs ARHGAP11A, ARHGAP40, ARHGAP4, FAM13A, and SYDE2 (Extended Data Fig. 2h)."] (supplementary, machine-extracted). So **no experiment has tested whether R942 is required for ARHGAP23's
   measured activity**, and one of the two residue assignments is wrong.
 
 This is reported as a discrepancy, not a correction: the structural argument favours 942,

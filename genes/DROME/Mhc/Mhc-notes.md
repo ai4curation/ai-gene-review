@@ -15,8 +15,7 @@
   localization, but I cannot see the curator's evidence.
 - GO:0050821 protein stabilization (IMP, PMID:22496423): MARK_AS_OVER_ANNOTATED. The paper
   shows the E701K mutation makes myosin itself less stable and aggregation-prone
-  ["To our knowledge, this is the first direct structural evidence of altered myosin stability
-  resulting from an SH1-SH2 mutation."]; that is the mutant protein's own stability, not
+  [source: PMID:22496423 "To our knowledge, this is the first direct structural evidence of altered myosin stability resulting from an SH1-SH2 mutation."]; that is the mutant protein's own stability, not
   Mhc stabilizing another protein.
 - GO:0071689 muscle thin filament assembly (IMP, PMID:24915196): MARK_AS_OVER_ANNOTATED. Adult
   RNAi lengthens thin filaments; myosin influences thin-filament length indirectly; Mhc does not

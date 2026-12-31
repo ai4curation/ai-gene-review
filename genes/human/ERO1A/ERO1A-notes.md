@@ -18,7 +18,7 @@ UniProt Q96HE7. ER membrane-associated FAD-dependent flavoprotein oxidoreductase
 - Required for proper folding of immunoglobulins [PMID:29858230].
 - ER stress-induced CHOP-dependent apoptosis via IP3R1 (Ca2+ release) — by similarity/ISS from mouse Q8R180.
 - Cholera toxin retrotranslocation: oxidizes PDI to release unfolded toxin (PubMed:12403808).
-- Hypoxia-induced (HIF pathway): [file "Stimulated by hypoxia; suggesting that it is regulated via the HIF-pathway."]
+- Hypoxia-induced (HIF pathway): [source: file:human/ERO1A/ERO1A-uniprot.txt "Stimulated by hypoxia; suggesting that it is regulated via the HIF-pathway."]
 - Activity tightly regulated by regulatory disulfides (Cys94-Cys131, Cys99-Cys104) to limit ROS.
 - FAM20C phosphorylates Ser145 in Golgi, increasing activity [PMID:29858230].
 

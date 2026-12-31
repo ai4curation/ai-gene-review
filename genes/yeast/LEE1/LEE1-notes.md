@@ -62,8 +62,7 @@ fingers + a **C3HC4 RING** domain that is the actual ubiquitin-transfer (catalyt
 **Critical finding: LEE1 has NO RING domain.** Its full InterPro/Pfam complement is only CCCH zinc
 fingers (IPR000571, IPR036855, IPR041367, PF00642, PF18044) plus MKRN-like (IPR045072). Direct
 InterPro API query on Q02799 returns **no zf-C3HC4 / RING-type (IPR001841) signature**
-[EBI InterPro API entry/all/protein/uniprot/Q02799, verified 2026-07-05: "this protein does not
-contain a RING domain"]. LEE1 is 301 aa; the metazoan makorin seeds are longer (MKRN1/2/3 ~400+ aa)
+[EBI InterPro API entry/all/protein/uniprot/Q02799, verified 2026-07-05; not in our copy: this protein does not contain a RING domain]. LEE1 is 301 aa; the metazoan makorin seeds are longer (MKRN1/2/3 ~400+ aa)
 and carry the RING.
 
 LEE1's PANTHER subfamily **SF10** is heterogeneous — it contains true RING-makorins (plant MKRN,

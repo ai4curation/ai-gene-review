@@ -7,7 +7,7 @@
   Trochilidae; NCBI taxon 689266). Unreviewed TrEMBL entry, "Flags: Fragment"
   (572 aa, `NON_TER` at both position 1 and 572), from the Bird 10,000
   Genomes (B10K) project preliminary WGS assembly
-  ["Bird 10,000 Genomes (B10K) Project - Family phase." — genes/9AVES/TAS1R1/TAS1R1-uniprot.txt].
+  [source: file:9AVES/TAS1R1/TAS1R1-uniprot.txt "Bird 10,000 Genomes (B10K) Project - Family phase."].
 - The original `taxon`/`gene_symbol` fields seeded by `just fetch-gene` were
   wrong/placeholder (`NCBITaxon:8782` = Aves class, and `gene_symbol:
   A0A7L3NBT4`). Corrected to `NCBITaxon:689266` / `Oreotrochilus
@@ -26,35 +26,23 @@ hummingbirds by transformation of the ancestral umami receptor"
 
 - Most vertebrate T1R1-T1R3 heterodimers (including chicken and the
   insectivorous chimney swift, the closest living relative of hummingbirds)
-  detect amino acids (umami): ["cells expressing chicken or swift T1R1-T1R3
-  failed to detect carbohydrates at any concentration tested and instead
-  recognized alanine and serine" PMID:25146290].
-- Birds generally lack TAS1R2 ["We observed the widespread absence in birds
-  of an essential subunit (T1R2) of the only known vertebrate sweet
-  receptor" PMID:25146290].
+  detect amino acids (umami): [source: PMID:25146290 "cells expressing chicken or swift T1R1-T1R3 failed to detect carbohydrates at any concentration tested and instead recognized alanine and serine"].
+- Birds generally lack TAS1R2 [source: PMID:25146290 "We observed the widespread absence in birds of an essential subunit (T1R2) of the only known vertebrate sweet receptor"].
 - In hummingbirds, the ancestral T1R1-T1R3 umami receptor was repurposed to
-  detect carbohydrates instead: ["Receptor expression studies revealed that
-  the ancestral umami receptor (the T1R1-T1R3 heterodimer) was repurposed
-  in hummingbirds to function as a carbohydrate receptor" PMID:25146290].
+  detect carbohydrates instead: [source: PMID:25146290 "Receptor expression studies revealed that the ancestral umami receptor (the T1R1-T1R3 heterodimer) was repurposed in hummingbirds to function as a carbohydrate receptor"].
 - The receptor is an obligate heterodimer — neither subunit alone responds:
-  ["Responses were not observed when T1R1 or T1R3 alone was used,
-  suggesting that hummingbird T1R1-T1R3 functions as an obligate
-  heterodimer" PMID:25146290]. T1R1 itself also carries sites under
+  [source: PMID:25146290 "Responses were not observed when T1R1 or T1R3 alone was used, suggesting that hummingbird T1R1-T1R3 functions as an obligate heterodimer"]. T1R1 itself also carries sites under
   putative positive selection and contributes to sugar responsiveness (a
   chicken-T1R1 + hummingbird-T1R3 chimera prefers amino acids), so T1R1 is
   not just a passive bystander to T1R3's changes.
 - Some residual amino-acid sensitivity is retained even in hummingbirds
-  ["Low-affinity responses were observed to some amino acids"
-  PMID:25146290], so the functional shift to sweet is not necessarily a
+  [source: PMID:25146290 "Low-affinity responses were observed to some amino acids"], so the functional shift to sweet is not necessarily a
   100%-complete loss of umami sensitivity — it is a change in *primary*
   ligand preference/receptor role.
 - Behavioral confirmation: captive ruby-throated hummingbirds and wild
   Anna's/black-chinned hummingbirds show taste preferences that track
   T1R1-T1R3 agonist activity (erythritol, sorbitol) versus receptor-inactive
-  human sweeteners (aspartame, cyclamate, acesulfame K) ["We propose that
-  changing taste receptor function enabled hummingbirds to perceive and use
-  nectar, facilitating the massive radiation of hummingbird species"
-  PMID:25146290].
+  human sweeteners (aspartame, cyclamate, acesulfame K) [source: PMID:25146290 "We propose that changing taste receptor function enabled hummingbirds to perceive and use nectar, facilitating the massive radiation of hummingbird species"].
 
 **Important species caveat**: Baldwin et al. cloned and assayed T1R1/T1R3
 from *Calypte anna* (Anna's hummingbird), not from *Oreotrochilus

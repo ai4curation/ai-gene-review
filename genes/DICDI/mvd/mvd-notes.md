@@ -21,16 +21,13 @@ UniProt record, cached papers and the searches below. The searches are shared wi
 ### Evidence
 
 - Localization (thesis, unrefereed): the enzyme has no PTS1 or PTS2, and both C- and N-terminal GFP
-  fusions are cytosolic in amoebae [thesis "In D. discoideum, diphosphomevalonate decarboxylase
-  (DdDMPD) has neither a PTS1 nor a PTS2."; "When this construct was expressed in D discoideum
-  amoebae, the GFP fluorescence was observed in the cytosol"]. The C-terminal tripeptide of Q54YQ9 is
+  fusions are cytosolic in amoebae [thesis; not in our copy: In D. discoideum, diphosphomevalonate decarboxylase (DdDMPD) has neither a PTS1 nor a PTS2.; When this construct was expressed in D discoideum amoebae, the GFP fluorescence was observed in the cytosol]. The C-terminal tripeptide of Q54YQ9 is
   -QLN, not a PTS1. In the same work phosphomevalonate kinase, which makes the mvd substrate, is
   imported into peroxisomes by its C-terminal PTS1, and FDP synthase is peroxisomal (also published,
   PMID:22849378).
 - Human MVD, donor of the UniProt ISS rows and a PAINT seed, is cytosolic [source: PMID:14972328 "We found a cytosolic localization for both endogenous human mevalonate pyrophosphate decarboxylase"].
 - Sterols: Dictyostelium cyclises oxidosqualene to cycloartenol and makes dictyosterol, not
-  cholesterol [source: PMID:11607106 "the stereochemical outcome of squalene oxide cyclization leads to the production of cycloartenol rather than lanosterol"]; [thesis "In D.discoideum the biosynthesis of
-  dictysterol, the major sterol that is produced by growing amoebae"]. The cycloartenol synthase cDNA
+  cholesterol [source: PMID:11607106 "the stereochemical outcome of squalene oxide cyclization leads to the production of cycloartenol rather than lanosterol"]; [thesis; not in our copy: In D.discoideum the biosynthesis of dictysterol, the major sterol that is produced by growing amoebae]. The cycloartenol synthase cDNA
   is characterised (PMID:10783001).
 - So UniProt's PATHWAY line "Steroid biosynthesis; cholesterol biosynthesis" (ECO:0000305), and
   the GO:0006695 row mapped from it, transfer the human end product to an organism that does not

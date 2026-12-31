@@ -26,7 +26,5 @@
   donor-supply relationship. The same-term consistency check ignores qualifiers
   (docs/action_consistency.md, Known limitations), so it reports this deliberate split as a warning.
 - The PMID:7512872 abstract does not identify the complementing gene. The rfb-50 IS5 location now
-  rests on PMID:7517390 ["the other, located in the downstream end of the cluster next to gnd
-  (gluconate-6-phosphate dehydrogenase), had an IS5 insertion"], and the wbbL name rests on the
-  curated UniProt caution in the rfbA record ["mutations in dTDP-rhamnose biosynthetic genes or in
-  the rhamnosyltransferase gene wbbL"].
+  rests on PMID:7517390 [source: PMID:7517390 "the other, located in the downstream end of the cluster next to gnd (gluconate-6-phosphate dehydrogenase), had an IS5 insertion"], and the wbbL name rests on the
+  curated UniProt caution in the rfbA record [not found word for word in our copies: mutations in dTDP-rhamnose biosynthetic genes or in the rhamnosyltransferase gene wbbL].

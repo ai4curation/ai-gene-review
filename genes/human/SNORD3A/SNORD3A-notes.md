@@ -13,15 +13,15 @@ SNORD3A/U3 is **essential for ribosome biogenesis**, specifically for the proces
 
 ### Key Functional Evidence
 
-1. **Essential for 18S rRNA maturation** [Oxford Academic NAR "The initial U3 snoRNA:pre-rRNA base pairing interaction required for pre-18S rRNA folding revealed by in vivo chemical probing" https://academic.oup.com/nar/article/39/12/5164/2411137]
+1. **Essential for 18S rRNA maturation** [source: file:human/SNORD3A/SNORD3A-deep-research-manual.md "The initial U3 snoRNA:pre-rRNA base pairing interaction required for pre-18S rRNA folding revealed by in vivo chemical probing"] (Oxford Academic NAR) (https://academic.oup.com/nar/article/39/12/5164/2411137)
    - "The U3 snoRNA is indeed required for folding of the pre-18S rRNA"
    - U3 snoRNP, via base pairing and its associated proteins, orchestrates the folding of pre-rRNA that results in assembly of the small ribosomal subunit
 
-2. **Component of SSU-processome** [PMC "snoRNPs: Functions in Ribosome Biogenesis" https://pmc.ncbi.nlm.nih.gov/articles/PMC7277114/]
+2. **Component of SSU-processome** [PMC; not in our copy: snoRNPs: Functions in Ribosome Biogenesis; https://pmc.ncbi.nlm.nih.gov/articles/PMC7277114]
    - "The U3 snoRNP is essential for the formation of the small subunit (SSU) processome, a multi-subunit complex that directs maturation of the 18S rRNA and 40S small subunit"
    - "Unlike other C/D box snoRNAs, U3 has not been shown to guide any chemical modifications. Rather, U3 is thought to guide site-specific cleavage of ribosomal RNA (rRNA) during pre-rRNA processing"
 
-3. **Required for early pre-rRNA cleavages** [Oxford Academic NAR "Synergistic defects in pre-rRNA processing from mutations in the U3-specific protein Rrp9 and U3 snoRNA" https://academic.oup.com/nar/article/48/7/3848/5717751]
+3. **Required for early pre-rRNA cleavages** [source: file:human/SNORD3A/SNORD3A-deep-research-manual.md "Synergistic defects in pre-rRNA processing from mutations in the U3-specific protein Rrp9 and U3 snoRNA"] (Oxford Academic NAR) (https://academic.oup.com/nar/article/48/7/3848/5717751)
    - "U3 snoRNA and the associated Rrp9/U3-55K protein are essential for 18S rRNA production by the SSU-processome complex"
    - "U3 and Rrp9 are required for early pre-rRNA cleavages at sites A0, A1 and A2"
 

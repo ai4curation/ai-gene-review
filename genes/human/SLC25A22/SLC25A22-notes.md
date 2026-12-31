@@ -47,16 +47,14 @@ carriers SLC25A12/SLC25A13, not to the glutamate carriers).
 
 GC1 participates in the malate-aspartate shuttle indirectly by carrying the glutamate/H+
 import leg. Reactome's MAS description makes this the glutamate coimport step
-[R-HSA-9856872 "aspartate (L-Asp) gets exported and transaminated to glutamate (L-Glu),
-which subsequently gets coimported with a proton and transaminated back"]. Kept as a
+[source: Reactome:R-HSA-9856872 "aspartate (L-Asp) gets exported and transaminated to glutamate (L-Glu), which subsequently gets coimported with a proton and transaminated back"]. Kept as a
 non-core downstream/pathway process (the core molecular activity is glutamate/H+ symport).
 
 ## Neurotransmitter transport
 
 GO:0006836 (neurotransmitter transport, TAS Reactome:R-HSA-442660) is an over-annotation.
 The Reactome node R-HSA-442660 is about the SLC6 family plasma-membrane neurotransmitter
-transporters [R-HSA-442660 "The SLC6 gene family encodes proteins that mediate
-neurotransmitter uptake thus terminating a synaptic signal"], a different process from
+transporters [source: Reactome:R-HSA-442660 "The SLC6 gene family encodes proteins that mediate neurotransmitter uptake thus terminating a synaptic signal"], a different process from
 SLC25A22's mitochondrial inner-membrane glutamate/H+ symport. GC1 handles glutamate as a
 mitochondrial metabolite, not as a synaptic neurotransmitter being cleared from the cleft.
 

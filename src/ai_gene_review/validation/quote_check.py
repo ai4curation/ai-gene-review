@@ -419,7 +419,7 @@ def _is_our_own(path: Path) -> bool:
     (False, False)
     """
     return path.name.endswith("-deep-research-manual.md") or not re.search(
-        r"-deep-research|-falcon-(research|citations)\.md$", path.name
+        r"-deep-research|-(falcon-research|citations|wikicrow)\.md$", path.name
     )
 
 
@@ -431,7 +431,7 @@ def default_markdown_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
         for path in pages
         if _is_our_own(path)
         and not any(part in EXCLUDED_PARTS for part in path.parts)
-        and holds_markers(path.read_text())
+        and holds_markers(path.read_text(errors="replace"))
     )
 
 

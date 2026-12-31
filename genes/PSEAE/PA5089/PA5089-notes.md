@@ -9,7 +9,7 @@ protein". Locus PA5089. The literature name is **PldB** (also Tle5b).
   phospholipase D-family T6SS effectors. The strain table of
   [source: PMID:31417515 "vgrG5 (PA5090, blue) is encoded directly upstream of pldB (PA5089, cyan)"]
   gives the locus mapping explicitly, as does its
-  `PAO1ΔrsmAΔpldAtli5a` entry ["Deletion in rsmA, pldA-tli5a (PA3487-PA3488)"].
+  `PAO1ΔrsmAΔpldAtli5a` entry [not found word for word in our copies: Deletion in rsmA, pldA-tli5a (PA3487-PA3488)].
 - PldB is followed by three cognate immunity proteins, tli5b1-3 (PA5088-PA5086)
   [source: PMID:24832454 "Here we describe the characterization of a P. aeruginosa H3-T6SS-dependent phospholipase D effector, PldB, and its three tightly linked cognate immunity proteins."].
 - Secretion requires VgrG5, and killing of competitors is lost without it

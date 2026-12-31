@@ -15,7 +15,6 @@ from ai_gene_review.validation.quote_check import (
     Outcome,
     Quote,
     check_document,
-    check_markdown,
     check_quote,
     default_files,
     default_markdown_files,
@@ -253,10 +252,15 @@ def test_default_markdown_scope(tmp_path: Path):
         "genes/human/X/X-bioinformatics/RESULTS.md": marker,
         "modules/m-notes.md": marker,
         "interpro/panther/PTHR1/PTHR1-notes.md": marker,
+        "gocams/G/G-notes.md": marker,
+        "rules/arba/R/R-notes.md": marker,
+        "terms/t/t-notes.md": marker,
+        "issues/tracker/1/shadow.md": '["b"]',
     }
     skipped = {
         "projects/plain.md": "A claim [PMID:1].",
         "genes/human/X/X-deep-research-falcon.md": marker,
+        "genes/human/X/X-citations.md": marker,
         "publications/PMID_1.md": marker,
     }
     for name, text in {**checked, **skipped}.items():
@@ -300,3 +304,23 @@ def test_main_reports_an_excerpt_that_names_no_source(tmp_path: Path, capsys):
     path.write_text(yaml.safe_dump({"check": {"evidence": [{"command": "ls", "excerpt": "words"}]}}))
     assert main([str(path)]) == 1
     assert "the quote names no source" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize(
+    "page,status",
+    [
+        ('[SGD: "a b c"]', 1),
+        ('[GO:0015291 "a b c"]', 1),
+        ('["a b c" PMID:1]', 1),
+        ('["a b\nc"]', 1),
+        ('[`X-uniprot.txt` "a b c"]', 1),
+        ('[PMID:1, "a b c"](https://example.org)', 1),
+        ('(see "section 2") and ["A title"](x.md)', 0),
+        ('---\nautolink_exclude: [A, "B"]\n---\ntext', 0),
+        ('| [{"k": "v", "m": ["75%"]}] |', 0),
+    ],
+)
+def test_a_quotation_in_square_brackets_must_be_a_marker(tmp_path: Path, page, status):
+    path = tmp_path / "page.md"
+    path.write_text(page + "\n")
+    assert main([str(path)]) == status

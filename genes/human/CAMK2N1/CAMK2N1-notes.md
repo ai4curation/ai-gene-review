@@ -30,8 +30,8 @@ From `CAMK2N1-uniprot.txt` (release 2026_04, entry version 143):
 The only paper that ever characterised the **human** protein —
 "A novel endogenous human CaMKII inhibitory protein suppresses tumor growth by inducing cell cycle arrest via p27 stabilization" (PMID:18305109) [source: PMID:18305109 "we report the characterization of a novel human endogenous CaMKII inhibitor, human CaMKII inhibitory protein alpha (hCaMKIINalpha), which directly interacts with activated CaMKII and effectively inhibits CaMKII activity"] — was **retracted** in 2021
 ("Withdrawal: A novel endogenous human CaMKII inhibitory protein suppresses tumor growth by inducing cell cycle arrest via p27 stabilization" (PMID:34237910)).
-NCBI esummary lists PMID:18305109 with `pubtype: ['Journal Article', "Research
-Support, Non-U.S. Gov't", 'Retracted Publication']` and PMID:34237910 as a
+NCBI esummary lists PMID:18305109 with pubtypes Journal Article, Research
+Support (Non-U.S. Gov't) and Retracted Publication, and PMID:34237910 as a
 `Retraction Notice`; an expression of concern preceded it (J Biol Chem 2020;295:8878).
 
 So the direct demonstration that the human protein binds and inhibits human CaMKII is
@@ -75,36 +75,21 @@ GOA entries, and much of the "CaMKIIN" literature does not say which one it used
 ### PMID:11182241 — Chang, Mukherji, Soderling 2001, Neuroscience (rat). Abstract only in cache.
 The paper that *defines* CaMKIINalpha, and the source of four experimental rows on rat
 Q9JI15 (GO:0008427 and GO:0019901 by IDA, GO:0030425 and GO:0043025 by IDA).
-- ["The 1.8kb message encodes a 78 residue CaM-KIINalpha that is 65% identical in its
-  putative open-reading frame and 95% identical in its inhibitory domain to the
-  previously characterized CaM-KIINbeta."]
-- ["CaM-KIINalpha exhibits inhibitory properties towards recombinant mouse CaM-kinase
-  IIalpha indistinguishable from CaM-KIINbeta."]
-- ["The 27 amino acid inhibitory peptide (CaM-KIINtide) derived from CaM-KIIN has the
-  ability to inhibit brain CaM-kinase II activity from multiple organisms including
-  rat, Drosophila and goldfish."] — the inhibitory epitope works across phyla, which is
+- [source: PMID:11182241 "The 1.8kb message encodes a 78 residue CaM-KIINalpha that is 65% identical in its putative open-reading frame and 95% identical in its inhibitory domain to the previously characterized CaM-KIINbeta."]
+- [source: PMID:11182241 "CaM-KIINalpha exhibits inhibitory properties towards recombinant mouse CaM-kinase IIalpha indistinguishable from CaM-KIINbeta."]
+- [source: PMID:11182241 "The 27 amino acid inhibitory peptide (CaM-KIINtide) derived from CaM-KIIN has the ability to inhibit brain CaM-kinase II activity from multiple organisms including rat, Drosophila and goldfish."] — the inhibitory epitope works across phyla, which is
   why a human/rat two-residue difference outside it is not a worry.
-- ["Northern analysis of various rat tissues indicates that CaM-KIINalpha is specific
-  to brain whereas CaM-KIINbeta message is also present in testis."]
-- **The localisation sentence, which decides half this review:** ["In cultured mature
-  hippocampal neurons, CaM-KIIN is present in cell bodies and dendrites but, unlike
-  CaM-kinase II, does not display punctate staining at synapses."] followed by
-  ["These results suggest a localized function for CaM-KIIN in inhibiting specialized
-  pools of CaM-kinase II."]
+- [source: PMID:11182241 "Northern analysis of various rat tissues indicates that CaM-KIINalpha is specific to brain whereas CaM-KIINbeta message is also present in testis."]
+- **The localisation sentence, which decides half this review:** [source: PMID:11182241 "In cultured mature hippocampal neurons, CaM-KIIN is present in cell bodies and dendrites but, unlike CaM-kinase II, does not display punctate staining at synapses."] followed by
+  [source: PMID:11182241 "These results suggest a localized function for CaM-KIIN in inhibiting specialized pools of CaM-kinase II."]
 
 ### PMID:17350603 — Saha, Datta, Rangarajan 2007, Brain Res (mouse). Abstract only in cache.
 The source of mouse Q6QWF9's three MGI IDA rows (GO:0004860, GO:0014069, GO:0045202).
-- ["We have overexpressed an 8.5-kDa mouse Ca(2+)/calmodulin kinase II inhibitor alpha
-  protein (mCaMKIINalpha) in Escherichia coli and demonstrate that the recombinant
-  protein is a potent inhibitor of Ca(2+)/calmodulin kinase II (CaMKII) in vitro."]
+- [source: PMID:17350603 "We have overexpressed an 8.5-kDa mouse Ca(2+)/calmodulin kinase II inhibitor alpha protein (mCaMKIINalpha) in Escherichia coli and demonstrate that the recombinant protein is a potent inhibitor of Ca(2+)/calmodulin kinase II (CaMKII) in vitro."]
   — this half is solid and is what GO:0004860 rests on.
-- ["However, antibodies raised against recombinant mCaMKIINalpha react with an
-  approximately 37-kDa protein present in mouse brain."]
-- ["Subcellular localization studies indicate that the approximately 37-kDa protein is
-  present in the post-synaptic density (PSD) where mCaMKIIalpha is known to perform key
-  regulatory functions."]
-- ["We conclude that the approximately 37-kDa protein identified in this study is
-  mCaMKIINalpha"]
+- [source: PMID:17350603 "However, antibodies raised against recombinant mCaMKIINalpha react with an approximately 37-kDa protein present in mouse brain."]
+- [source: PMID:17350603 "Subcellular localization studies indicate that the approximately 37-kDa protein is present in the post-synaptic density (PSD) where mCaMKIIalpha is known to perform key regulatory functions."]
+- [source: PMID:17350603 "We conclude that the approximately 37-kDa protein identified in this study is mCaMKIINalpha"]
 **Problem:** the protein the antibody detects runs at ~37 kDa; the protein the authors
 made and the UniProt `SQ` line both give ~8.5 kDa. The identification of the PSD
 species as CaMKIINalpha is therefore an inference from a shared expression pattern
@@ -114,27 +99,17 @@ rows on this entry.
 
 ### PMID:17942605 — Vest, Davies, O'Leary, Port, Bayer 2007, Mol Biol Cell. Full text cached.
 The mechanism paper, and the origin of the CN21/tatCN21 reagent.
-- ["The natural CaMKII inhibitor protein CaM-KIIN provides a promising alternative,
-  because it potently inhibits CaMKII but not CaMKI, CaMKIV, PKA, or PKC"] — specificity.
-- ["Here, we identify the minimal region of CaM-KIINα that retains full potency and
-  specificity of CaMKII inhibition (CN21)"]; ["Thus, the full inhibitory activity is
-  contained in CN21a (CaM-KIIN 43–63)."]
-- ["CN21a retained this specificity, because it had no inhibitory effect on CaMKIV,
-  PKA, PKC, MAPK1, JNK1α1, or Raf even at 5 μM"]
-- ["Indeed, both CN21a and CaM-KIIN inhibited the T-site mutants much less than CaMKII
-  wild type"]; ["These results indicate that inhibition by CNs requires interaction w…"]
-- ["Both CN21a and CaM-KIIN dramatically reduced the CaM off-rate from CaMKII."] and
-  ["The direct action of CN21a was on CaMKII and not on CaM, because CN21a did not slow
-  down dissociation of TA-CaM from a CBD peptide"] — **the protein acts on the kinase,
+- [source: PMID:17942605 "The natural CaMKII inhibitor protein CaM-KIIN provides a promising alternative, because it potently inhibits CaMKII but not CaMKI, CaMKIV, PKA, or PKC"] — specificity.
+- [source: PMID:17942605 "Here, we identify the minimal region of CaM-KIINα that retains full potency and specificity of CaMKII inhibition (CN21)"]; [source: PMID:17942605 "Thus, the full inhibitory activity is contained in CN21a (CaM-KIIN 43–63)."]
+- [source: PMID:17942605 "CN21a retained this specificity, because it had no inhibitory effect on CaMKIV, PKA, PKC, MAPK1, JNK1α1, or Raf even at 5 μM"]
+- [source: PMID:17942605 "Indeed, both CN21a and CaM-KIIN inhibited the T-site mutants much less than CaMKII wild type"]; [not found word for word in our copies: These results indicate that inhibition by CNs requires interaction w…]
+- [source: PMID:17942605 "Both CN21a and CaM-KIIN dramatically reduced the CaM off-rate from CaMKII."] and
+  [source: PMID:17942605 "The direct action of CN21a was on CaMKII and not on CaM, because CN21a did not slow down dissociation of TA-CaM from a CBD peptide"] — **the protein acts on the kinase,
   not on calmodulin.** This is why GO:0005516 calmodulin binding is *not* proposed here.
-- ["CN21 interacted with the T-site of CaMKII to achieve inhibition, block CaMKII
-  binding to NR2B, and significantly enhance binding of CaM."]
+- [source: PMID:17942605 "CN21 interacted with the T-site of CaMKII to achieve inhibition, block CaMKII binding to NR2B, and significantly enhance binding of CaM."]
 - **Second independent statement against a synaptic location**, in the Discussion:
-  ["However, its specific dendritic shaft localization ( Chang et al. , 1998 ) suggests
-  inhibition of CaMKII only in dendrites but not in synapses or filopodia."]
-- Also: ["Two CaM-KIIN isoforms are highly homologous to each other and colocalize with
-  microtubules in neurons; both bind selectively to CaMKII only in its activated
-  states"] — activation-dependent binding, consistent with T-site occupancy.
+  [source: PMID:17942605 "However, its specific dendritic shaft localization ( Chang et al. , 1998 ) suggests inhibition of CaMKII only in dendrites but not in synapses or filopodia."]
+- Also: [source: PMID:17942605 "Two CaM-KIIN isoforms are highly homologous to each other and colocalize with microtubules in neurons; both bind selectively to CaMKII only in its activated states"] — activation-dependent binding, consistent with T-site occupancy.
 Species caveat: the paper works with "CaM-KIIN" protein and synthetic CN peptides and
 does not state the species of the full-length protein; the peptides are synthetic and
 their sequence is shared with human.
@@ -142,18 +117,12 @@ their sequence is shared with human.
 ### PMID:35830796 — Özden et al. 2022, Cell Rep. Full text cached.
 Structural/biophysical context; the CaMKII side is the subject, CaMKIIN one of five
 ligands.
-- ["We also include CaMKIIN in these studies, a known endogenous inhibitor of CaMKII"]
-- ["The Kd values for single-site binding ranged from 39 nM to more than 55 μM (GluN2B
-  Kd = 107 ± 47 nM, CaMKIIN Kd = 39 ± 24 nM, densin-180 Kd = 585 ± 114 nM, Tiam1 Kd =
-  1.1 ± 0.1 μM, GluA1 Kd >55 μM)"] — CaMKIIN is the **tightest** binder of the set.
-- ["mutating the hydrophobic pocket at the −5 position (I205K) showed significant loss
-  of CaMKII binding to Tiam1, GluN2B, and CaMKIIN"]
-- Revises the two-site model: ["we find that all interactors, including activators, bind
-  to the CaMKII kinase domain using a continuous single site across the surface of the
-  kinase domain"]. So "T-site" in Vest 2007 is better read as one end of a single
+- [source: PMID:35830796 "We also include CaMKIIN in these studies, a known endogenous inhibitor of CaMKII"]
+- [source: PMID:35830796 "The Kd values for single-site binding ranged from 39 nM to more than 55 μM (GluN2B Kd = 107 ± 47 nM, CaMKIIN Kd = 39 ± 24 nM, densin-180 Kd = 585 ± 114 nM, Tiam1 Kd = 1.1 ± 0.1 μM, GluA1 Kd >55 μM)"] — CaMKIIN is the **tightest** binder of the set.
+- [source: PMID:35830796 "mutating the hydrophobic pocket at the −5 position (I205K) showed significant loss of CaMKII binding to Tiam1, GluN2B, and CaMKIIN"]
+- Revises the two-site model: [source: PMID:35830796 "we find that all interactors, including activators, bind to the CaMKII kinase domain using a continuous single site across the surface of the kinase domain"]. So "T-site" in Vest 2007 is better read as one end of a single
   continuous groove. The *fact* that CaMKIIN occupies the substrate groove is unchanged.
-- Methods state the structure used: ["N in complex with the kinase domain from C.
-  elegans CaMKII (PDB:3KL8)"].
+- Methods state the structure used: [not found word for word in our copies: N in complex with the kinase domain from C. elegans CaMKII (PDB:3KL8)].
 - Note: it cites "Wang et al., 2008" (the retracted PMID:18305109) among the papers
   establishing CaMKIIN as an endogenous inhibitor. Not consequential — the claim is
   independently established — but worth knowing.
@@ -163,16 +132,12 @@ ligands.
 ### PMID:28642476 — Vigil, Mizuno, Lucchesi, Valls-Comamala, Giese 2017, Sci Rep (mouse). **Full text cached.**
 The source of mouse Q6QWF9's `GO:0007616` IMP row (assigned by UniProt) and of a second
 `GO:0045202` IDA row (also UniProt).
-- ["CaMK2N1 shRNA expression significantly impaired contextual fear LTM only in the
-  second LTM test in comparison with the control group"]
-- ["Thus, LTM retrieval reduced T286 autophosphorylation levels in control mice, but not
-  in CaMK2N1 knockdown mice."]
-- ["Post-hoc comparisons showed a significant increase in GluA1 levels of shCaMK2N1
-  animals compared with shControl only when animals underwent memory retrieval"]
-- ["Hence, the reduced CaMK2N1 expression directly caused the contextual LTM impairment
-  after retrieval, not the compensatory increase in CaMK2N2 expression"] — rules out the
+- [source: PMID:28642476 "CaMK2N1 shRNA expression significantly impaired contextual fear LTM only in the second LTM test in comparison with the control group"]
+- [source: PMID:28642476 "Thus, LTM retrieval reduced T286 autophosphorylation levels in control mice, but not in CaMK2N1 knockdown mice."]
+- [source: PMID:28642476 "Post-hoc comparisons showed a significant increase in GluA1 levels of shCaMK2N1 animals compared with shControl only when animals underwent memory retrieval"]
+- [source: PMID:28642476 "Hence, the reduced CaMK2N1 expression directly caused the contextual LTM impairment after retrieval, not the compensatory increase in CaMK2N2 expression"] — rules out the
   paralogue as the cause, which matters given §3.
-- ["we found that CaMK2N1 is essential for LTM maintenance after retrieval"]
+- [source: PMID:28642476 "we found that CaMK2N1 is essential for LTM maintenance after retrieval"]
 **Important negative:** CaMK2N1 itself is measured only by RT-qPCR in this paper. The
 synaptosomes are used to blot αCaMKII-pT286, total αCaMKII and GluA1. Nothing in the
 Results, Discussion or figure legends localises the CaMK2N1 **protein**. So the
@@ -184,15 +149,9 @@ not CONFIRMED.)
 ### PMID:33746041 — Wei et al. 2021, Free Radic Biol Med (mouse). Abstract only in cache.
 The source of mouse Q6QWF9's `GO:0050729` IDA row (assigned by UniProt), and hence of
 the two human rows for that term. **The sign is inverted.**
-- ["Camk2n1 was mainly expressed in cardiomyocytes and inhibited the phosphorylation of
-  CaMKIIδ in the infarcted border zone."]
-- ["Camk2n1 knockout mice (Camk2n1-/-) manifested exacerbated cardiac dysfunction,
-  larger fibrosis area, higher incidence of premature ventricular contractions (PVCs)
-  and higher vulnerability to ventricular tachycardia (VT) or ventricular fibrillation
-  (VF) after MI."]
-- ["our results highlight the importance of Camk2n1 in alleviating ventricular
-  remodeling and malignant ventricular arrhythmia post-MI by reducing cardiomyocytes
-  inflammation activation via CaMKIIδ-p38/JNK-NLRP3 inflammasome pathway"]
+- [source: PMID:33746041 "Camk2n1 was mainly expressed in cardiomyocytes and inhibited the phosphorylation of CaMKIIδ in the infarcted border zone."]
+- [source: PMID:33746041 "Camk2n1 knockout mice (Camk2n1-/-) manifested exacerbated cardiac dysfunction, larger fibrosis area, higher incidence of premature ventricular contractions (PVCs) and higher vulnerability to ventricular tachycardia (VT) or ventricular fibrillation (VF) after MI."]
+- [source: PMID:33746041 "our results highlight the importance of Camk2n1 in alleviating ventricular remodeling and malignant ventricular arrhythmia post-MI by reducing cardiomyocytes inflammation activation via CaMKIIδ-p38/JNK-NLRP3 inflammasome pathway"]
 Losing the gene *increases* inflammation; the gene therefore **negatively** regulates
 the inflammatory response. GOA carries `GO:0050729 positive regulation of inflammatory
 response`. This is exactly pattern 1 of `projects/REGULATION_SIGN.md` ("Perturbation
@@ -217,15 +176,9 @@ after it says it inhibits the kinases that drive it.
 ### PMID:31327268 — Alfazema et al. 2019, Hypertension (rat). Full text cached.
 Camk2n1 knockout in the spontaneously hypertensive rat; source of rat Q9JI15's
 `GO:0003084` and `GO:0035774` IMP rows (RGD).
-- ["Compared with spontaneously hypertensive rat, Camk2n1-/- rats had reduced cardiorenal
-  CaMKII (Ca2+/calmodulin-dependent kinase II) activity, lower blood pressure, enhanced
-  nitric oxide bioavailability, and reduced left ventricle mass associated with altered
-  hypertrophic networks."]
-- ["Camk2n1 deficiency reduced insulin resistance, visceral fat, and adipogenic capacity
-  through the altered cell cycle and complement pathways, independent of CaMKII."]
-- ["In human visceral fat, CAMK2N1 expression correlated with adiposity and genomic
-  variants that increase CAMK2N1 expression associated with increased risk of coronary
-  artery disease and type 2 diabetes mellitus."] — the only human data here are
+- [source: PMID:31327268 "Compared with spontaneously hypertensive rat, Camk2n1-/- rats had reduced cardiorenal CaMKII (Ca2+/calmodulin-dependent kinase II) activity, lower blood pressure, enhanced nitric oxide bioavailability, and reduced left ventricle mass associated with altered hypertrophic networks."]
+- [source: PMID:31327268 "Camk2n1 deficiency reduced insulin resistance, visceral fat, and adipogenic capacity through the altered cell cycle and complement pathways, independent of CaMKII."]
+- [source: PMID:31327268 "In human visceral fat, CAMK2N1 expression correlated with adiposity and genomic variants that increase CAMK2N1 expression associated with increased risk of coronary artery disease and type 2 diabetes mellitus."] — the only human data here are
   expression correlation and genetic association, not protein function.
 **Oddity worth recording:** the title calls Camk2n1 "A Negative Regulator of Blood
 Pressure", while the abstract reports that knockouts have *lower* blood pressure, i.e.
@@ -237,24 +190,16 @@ evidence is rodent-only and the published framing is self-contradictory, so it g
 suggested_questions as an ortholog curation gap instead.
 
 ### PMID:33068700 — Chen et al. 2020, Cancer Lett (human HCC). Abstract only in cache.
-The only human-cell localisation observation: ["CAMK2N1 was translocated from the nuclei
-to the cytoplasm when cell proliferation reached the stationary phase, where its
-functions as an endogenous inhibitor of CAMK2."] Made in HCC lines under silencing and
+The only human-cell localisation observation: [source: PMID:33068700 "CAMK2N1 was translocated from the nuclei to the cytoplasm when cell proliferation reached the stationary phase, where its functions as an endogenous inhibitor of CAMK2."] Made in HCC lines under silencing and
 ectopic expression. Not annotated here: one abstract, cancer lines, and CLAUDE.md's
 cytoplasm policy forbids a NEW cytoplasm row in a eukaryote in any case.
 
 ### PMID:32320502 — Vigil, Giese and colleagues 2020, Synapse (rat slices). Full text cached.
-- ["Quantitative PCR revealed that Camk2n1, but not Camk2n2, is upregulated 60 min after
-  LTP induction by Schaffer collaterals high-frequency stimulation."]
-- The authors' own statement of the gap this review leans on: ["If mRNA increment actually
-  resulted in the protein upregulation in plasticity-relevant subcellular locations,
-  CaMK2N1 may be involved in CaMKII fine-tuning during LTP maintenance or in the
-  regulation of subsequent plasticity events (metaplasticity)."]
+- [source: PMID:32320502 "Quantitative PCR revealed that Camk2n1, but not Camk2n2, is upregulated 60 min after LTP induction by Schaffer collaterals high-frequency stimulation."]
+- The authors' own statement of the gap this review leans on: [source: PMID:32320502 "If mRNA increment actually resulted in the protein upregulation in plasticity-relevant subcellular locations, CaMK2N1 may be involved in CaMKII fine-tuning during LTP maintenance or in the regulation of subsequent plasticity events (metaplasticity)."]
 
 ### PMID:40858553 — Perez et al. 2025, Nat Commun (mouse hippocampus). Full text cached.
-Found by full-text search, not in the Affinage record. ["We found that Camk2n1,
-Mapk8ip1, and Prkacb mRNA all preferentially localize to SLM synapses, whereas Camk2a
-and Prkcb mRNA are enriched at SR synapses."] This is the best evidence that *something*
+Found by full-text search, not in the Affinage record. [source: PMID:40858553 "We found that Camk2n1, Mapk8ip1, and Prkacb mRNA all preferentially localize to SLM synapses, whereas Camk2a and Prkcb mRNA are enriched at SR synapses."] This is the best evidence that *something*
 of CAMK2N1 reaches synapses — but it is the **transcript**, in a synaptosome
 transcriptomic map, and the same study's proteomic arm does not report the protein.
 This is the strongest datum standing against this review's over-annotation verdict on

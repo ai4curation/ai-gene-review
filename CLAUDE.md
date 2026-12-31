@@ -986,9 +986,10 @@ that copy with the quote.
 (leave out a passage with `...`). This is the marker linkml-reference-validator uses for
 markdown reports. `just validate-quotes` checks every marker in the
 markdown we write under `projects/`, `genes/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `terms/`
-and `issues/`. The older `[PMID:12345 "words"]` form is an error there, also behind a label
-(`[UniProt FUNCTION; PMID:12345 "words"]`): put the label after the marker. A marker formatted as code
-is an example and is not checked. Quoted text without a marker is not
+and `issues/`. Any other quotation in square brackets is an error there, whatever it names as its
+source: the older `[PMID:12345 "words"]`, `[UniProt FUNCTION: "words"]`, `["words" PMID:12345]` and a
+bare `["words"]`. Put a label after the marker, and use round brackets for words that are not quoted
+from a source. A marker formatted as code is an example and is not checked. Quoted text without a marker is not
 checked, so mark every sentence you quote from a paper. The check cannot see two mistakes:
 your own emphasis inside the quote (keep it outside), and a title that matches only because
 the cited paper lists it in its references. Write a title as `"Title" (PMID:12345)`.

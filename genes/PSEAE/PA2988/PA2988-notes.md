@@ -9,11 +9,8 @@ PMID:17350955; QuickGO for the E. coli LolC/LolE seeds).
 
 - Tanaka, Narita & Tokuda 2007 (PMID:17350955; abstract only, JBC full text not reachable):
   the purified P. aeruginosa LolCDE homologue, reconstituted into proteoliposomes, released
-  lipoproteins in the presence of ATP and LolA ["When incubated in the presence of ATP and a LolA
-  homologue, the reconstituted LolCDE homologue released lipoproteins, leading to the formation of
-  a LolA-lipoprotein complex."]; LolB then put them in the outer membrane. Lipoproteins with
-  Lys3-Ser4 stayed in proteoliposomes ["As revealed in vivo, lipoproteins with Lys and Ser at
-  positions 3 and 4, respectively, remained in proteoliposomes."].
+  lipoproteins in the presence of ATP and LolA [source: PMID:17350955 "When incubated in the presence of ATP and a LolA homologue, the reconstituted LolCDE homologue released lipoproteins, leading to the formation of a LolA-lipoprotein complex."]; LolB then put them in the outer membrane. Lipoproteins with
+  Lys3-Ser4 stayed in proteoliposomes [source: PMID:17350955 "As revealed in vivo, lipoproteins with Lys and Ser at positions 3 and 4, respectively, remained in proteoliposomes."].
 - UniProt Q9HZL6 (unreviewed): four Phobius TM helices, MacB-like periplasmic core domain,
   NCBIfam TIGR02212 lolCE. Which of PA2986/PA2988 is the LolC-like and which the LolE-like
   subunit is not resolved in the sources I read.

@@ -20,9 +20,7 @@ Mendelian disease mechanism that is a striking gap.
 Parlato et al. 2018 (PMID:29567797, EMBO Mol Med, full text cached) is not cited anywhere
 in ALPI's GOA. It reports biallelic loss-of-function ALPI variants in two unrelated
 patients as a Mendelian cause of IBD [source: PMID:29567797 "Herein, we report the first identification of biallelic-inherited mutations in ALPI as a Mendelian cause of inflammatory bowel disease in two unrelated patients."] and works out the mechanism
-[same, "ALPI encodes for intestinal phosphatase alkaline, a brush border metalloenzyme
-that hydrolyses phosphate from the lipid A moiety of lipopolysaccharides and thereby
-drastically reduces Toll-like receptor 4 agonist activity."].
+[source: PMID:29567797 "ALPI encodes for intestinal phosphatase alkaline, a brush border metalloenzyme that hydrolyses phosphate from the lipid A moiety of lipopolysaccharides and thereby drastically reduces Toll-like receptor 4 agonist activity."] (same).
 
 Every variant was reconstituted in HEK293T cells; LPS dephosphorylating activity was
 measured directly; ALPI staining was reduced in patient biopsies; faecal ALPI activity was
@@ -41,9 +39,7 @@ undetectable in the deficient patient. Four of the five NEW annotations rest on 
   the localisation as established background rather than demonstrating it with a new
   experiment.
 - `GO:0009897 external side of plasma membrane` (IDA) [source: PMID:29567797 "As expected, given the lack of a GPI anchoring site at the CT domain, the Q439X truncated protein was undetectable at the cell surface by flow cytometry (Fig 3B)."]
-- `GO:0042803 protein homodimerization activity` (IMP) [same, "Active ALPI consists of two
-  identically processed subunits (each lacking the first 19 and last 24 aa) bound to the
-  cell surface via a post-translationally added GPI anchor (Fig 2D)."]
+- `GO:0042803 protein homodimerization activity` (IMP) [source: PMID:29567797 "Active ALPI consists of two identically processed subunits (each lacking the first 19 and last 24 aa) bound to the cell surface via a post-translationally added GPI anchor (Fig 2D)."] (same)
 
 ## Judgement calls
 

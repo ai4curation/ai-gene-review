@@ -135,8 +135,7 @@ The human phenotype is consistent: [source: PMID:35979925 "CAPRIN1 encodes a ubi
   `GO:0036464` are both asserted elsewhere in the review. The reason this is MODIFY rather
   than TOO_GENERAL is that the row's own paper reaches the descendant: PMID:31439799 is one of
   the two references UniProt cites for `Cytoplasm, Cytoplasmic ribonucleoprotein granule`
-  with experimental evidence [`CC:SUBCELLULAR LOCATION` "Cytoplasm, Cytoplasmic
-  ribonucleoprotein granule" `{ECO:0000269|PubMed:17210633, ECO:0000269|PubMed:31439799}`],
+  with experimental evidence [source: file:human/CAPRIN1/CAPRIN1-uniprot.txt "Cytoplasm, Cytoplasmic ribonucleoprotein granule"] (CC:SUBCELLULAR LOCATION) ({ECO:0000269|PubMed:17210633, ECO:0000269|PubMed:31439799}),
   and the same reference carries the curated note that CAPRIN1 mediates formation of and
   localises to cytoplasmic ribonucleoprotein membraneless compartments.
 - **`GO:0106288 regulation of deadenylation-dependent decapping of nuclear-transcribed mRNA`

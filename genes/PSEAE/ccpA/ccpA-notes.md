@@ -8,10 +8,8 @@ PMID:8591033 fetched with `ai-gene-review fetch-pmid`; QuickGO for the E. coli C
 
 - Fülöp et al. 1995 (PMID:8591033; abstract): crystal structure; two class-I cytochrome c-like
   domains each with a covalent heme c; low-potential heme (-330 mV) is the peroxidatic site, the
-  high-potential heme (+320 mV) takes electrons from cytochrome c and azurin ["one of them is a
-  low-potential (-330 mV) centre where hydrogen peroxide is reduced (the peroxidatic site)"];
-  periplasmic, likely peroxide protection ["The enzyme is located in the bacterial periplasm where
-  its likely function is to provide protection against toxic peroxides."].
+  high-potential heme (+320 mV) takes electrons from cytochrome c and azurin [source: PMID:8591033 "one of them is a low-potential (-330 mV) centre where hydrogen peroxide is reduced (the peroxidatic site)"];
+  periplasmic, likely peroxide protection [source: PMID:8591033 "The enzyme is located in the bacterial periplasm where its likely function is to provide protection against toxic peroxides."].
 - Ellfolk et al. 1991 (PMID:1657179; abstract only): structure-function study of purified
   Pseudomonas CCP, native enzyme versus elastase two-fragment complex; Lys replaces Met at heme 1
   "thus making peroxidatic activity possible". UniProt cites this paper for EC 1.11.1.5.

@@ -41,9 +41,7 @@ record `Anxa2-uniprot.txt`. Quotations are verbatim from the cited sources.
   Rab11-positive perinuclear recycling endosomes; siRNA knockdown blocks v-Src
   targeting to the plasma membrane, FAK-Y576 phosphorylation, morphological
   transformation and anchorage-independent growth.
-  ["In cells depleted of annexin 2 by small interfering RNA, v-Src becomes
-  activated at the permissive temperature but does not target to the plasma
-  membrane or to perinuclear vesicles, and cell transformation does not occur."]
+  [source: PMID:19193640 "In cells depleted of annexin 2 by small interfering RNA, v-Src becomes activated at the permissive temperature but does not target to the plasma membrane or to perinuclear vesicles, and cell transformation does not occur."]
 - Lung alveolar type II cells (PMID:18332131, abstract only): annexin A2 "plays a role
   in lung surfactant secretion"; co-IP with Rab14.
 - Kidney ureteric bud (PMID:23525114): dentin phosphoprotein (DSPP-derived) binds

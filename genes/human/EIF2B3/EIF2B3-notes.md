@@ -52,11 +52,8 @@ Reactome entry, or `EIF2B3-evidence/RESULTS.md`, and `just validate-quotes` chec
 
 Each reference now carries `findings`, so what each paper actually reports is readable
 without opening the cache. Two of these bear directly on the stress-response rows:
-PMID:9341116 ["Regulation of eIF2B activity appears to be the main mechanism to control
-translation initiation after heat shock at mild temperatures."] is the donor observation
-behind the rat GO:0009408 transfer, while PMID:15060152 ["we did not detect any general
-enhancement of the temperature sensitivity of VWM eIF2B. Like the WT complex, its
-activity was not affected by temperatures up to 44°C."] shows that VWM mutant human
+PMID:9341116 [source: PMID:9341116 "Regulation of eIF2B activity appears to be the main mechanism to control translation initiation after heat shock at mild temperatures."] is the donor observation
+behind the rat GO:0009408 transfer, while PMID:15060152 [source: PMID:15060152 "we did not detect any general enhancement of the temperature sensitivity of VWM eIF2B. Like the WT complex, its activity was not affected by temperatures up to 44°C."] shows that VWM mutant human
 eIF2B is not thermosensitive. Read together they support exactly what the two heat rows
 already claim — eIF2B activity is heat-regulated at the complex level — and exclude the
 stronger reading of a gamma-subunit thermal sensor, which is why both rows remain

@@ -51,8 +51,7 @@ overexpression, and PMID:36101433 was a false-positive PubMed hit.
 ## Evidence chain
 
 **2009 — family survey, as Cmc3** [PMID:19703468]. Identified among 14 yeast twin Cx9C proteins;
-import shown to depend on the Mia40–Erv1 disulfide relay ["which we demonstrated to be dependent
-for import"]. Deletion mutants of most family members impair respiratory chain assembly or
+import shown to depend on the Mia40–Erv1 disulfide relay [source: PMID:19703468 "which we demonstrated to be dependent for import"]. Deletion mutants of most family members impair respiratory chain assembly or
 stability — the basis of the general `GO:0033108` IMP row.
 
 **2010 — renaming and characterization** [PMID:20624914]. Isolated as an allele-specific

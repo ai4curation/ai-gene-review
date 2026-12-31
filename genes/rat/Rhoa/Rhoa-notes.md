@@ -16,8 +16,7 @@
 
 - PMID:20858895 "microtubule depolymerization" (IMP): full text shows RhoA acts
   downstream of drug-induced MT depolymerisation (GEF-H1 -> RhoA -> ROCK -> CTGF/ERK
-  survival) ["MT depolymerization releases GEF-H1 that activates RhoA by inducing
-  exchange of GTP for GDP on RhoA"]. RhoA does not depolymerise microtubules, so
+  survival) [source: PMID:20858895 "MT depolymerization releases GEF-H1 that activates RhoA by inducing exchange of GTP for GDP on RhoA"]. RhoA does not depolymerise microtubules, so
   the row was MODIFIED to Rho protein signal transduction.
 - PMID:17488779 "positive regulation of cell migration" (IEP): the abstract says Nogo
   "inhibits the migration of OECs via NgR regulation of RhoA" - sign is wrong;

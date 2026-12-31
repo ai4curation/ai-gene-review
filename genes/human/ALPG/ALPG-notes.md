@@ -35,12 +35,8 @@ ALPL.
 PMID:2162249 (Lowe & Strauss 1990) is cited as **NAS**, but it is the gene-defining study
 and it contains direct experimental data:
 
-- It resolved the identity of the tumour "placenta-like" enzyme [source: PMID:2162249 "The complementary DNA is the product of the germ cell AP (Nagao isozyme) gene and not of the term PLAP gene."] and [same, "These data demonstrate that BeWo AP is the product of a
-  gene normally expressed in testis, thymus, and germ cells, but not in placenta."].
-- It directly demonstrated GPI anchoring of the human enzyme [same, "Immunoprecipitation
-  of phosphaditylinositol-specific phospholipase C-treated AP and analysis by
-  polyacrylamide gel electrophoresis or isoelectric focusing demonstrates that at least
-  95% of the AP contains PI-glycan."].
+- It resolved the identity of the tumour "placenta-like" enzyme [source: PMID:2162249 "The complementary DNA is the product of the germ cell AP (Nagao isozyme) gene and not of the term PLAP gene."] and [source: PMID:2162249 "These data demonstrate that BeWo AP is the product of a gene normally expressed in testis, thymus, and germ cells, but not in placenta."] (same).
+- It directly demonstrated GPI anchoring of the human enzyme [source: PMID:2162249 "Immunoprecipitation of phosphaditylinositol-specific phospholipase C-treated AP and analysis by polyacrylamide gel electrophoresis or isoelectric focusing demonstrates that at least 95% of the AP contains PI-glycan."] (same).
 
 That second result is direct evidence for `GO:0009897 external side of plasma membrane`,
 proposed here as IDA. Note the paper's own spelling, "phosphaditylinositol" — quotes must

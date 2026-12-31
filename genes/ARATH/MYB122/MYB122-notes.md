@@ -48,7 +48,7 @@
   - Abstract quote: [source: PMID:37741284 "emphasizing the contribution of the epidermis-expressed MYB122 to disease resistance"].
   - Caveat: the paper's key-resources table lists the myb122 lines as "AT3G25800" (which is not MYB122; MYB122 is At1g74080) and labels myb122-2 as a "CRISPR line" while the text calls both T-DNA lines. Probably clerical errors; qRT-PCR confirmed loss of MYB122 transcript (Fig. S6C). Worth flagging to authors/curators.
   - GOA already carries GO:0050832 defense response to fungus (IDA, TAIR) from this paper; evidence is really a mutant phenotype (IMP would be more apt), but the annotation itself is sound.
-- Frerigmann et al. 2016 [PMID:26802248]: myb34/51/122 triple mutant susceptible to Plectosphaerella cucumerina similar to pen2 [abstract: "MYB34/51/122 contribute to resistance toward P. cucumerina exclusively through IG biosynthesis"]; camalexin induction upon infection not compromised in triple mutant.
+- Frerigmann et al. 2016 [PMID:26802248]: myb34/51/122 triple mutant susceptible to Plectosphaerella cucumerina similar to pen2 [source: PMID:26802248 "MYB34/51/122 contribute to resistance toward P. cucumerina exclusively through IG biosynthesis"] (abstract); camalexin induction upon infection not compromised in triple mutant.
 - Stahl et al. 2016 [PMID:26802249]: "Camalexin accumulation is positively affected by MYB122" at P. syringae inoculation sites — partly contrasts with Frerigmann 2016 for camalexin; not used for a NEW annotation.
 
 ## Expression

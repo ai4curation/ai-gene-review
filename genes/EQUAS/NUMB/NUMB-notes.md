@@ -37,7 +37,7 @@ ProtNLM2 output was not opened or used. Deep research: `just deep-research-falco
 - Re-confirmed: neither human nor mouse NUMB carries any Notch-pathway GO term in QuickGO; no Notch NEW proposed.
 
 ### Decisions (changed vs previous)
-- All 5 GOA rows: same actions as before (4 ACCEPT, neurogenesis KEEP_AS_NON_CORE), with strengthened support: mouse papers PMID:17589506 [basolateral cadherin insertion; "localizes to adherens junction-associated vesicles"] and PMID:12410312 ["play redundant but critical roles in maintaining neural progenitor cells during embryogenesis"] cached and cited; PMID:17174898 cached for postnatal SVZ.
+- All 5 GOA rows: same actions as before (4 ACCEPT, neurogenesis KEEP_AS_NON_CORE), with strengthened support: mouse papers PMID:17589506 [source: PMID:17589506 "localizes to adherens junction-associated vesicles"] (basolateral cadherin insertion) and PMID:12410312 [source: PMID:12410312 "play redundant but critical roles in maintaining neural progenitor cells during embryogenesis"] cached and cited; PMID:17174898 cached for postnatal SVZ.
 - NEW GO:2000369 retained, reason expanded (participation, subfamily, motif conservation, PAINT omission).
 - Description rewritten to mention isoform status, DPF/NPF motifs and adherens-junction role.
 

@@ -112,8 +112,7 @@ PMID:18545666, PMID:15030409, PMID:19847302.
   "non-core", which is a different action).
 - Check: no readable paper places ERK2 at the Golgi with a marker. The marker-controlled study of the
   Golgi ERK pool, PMID:16533948 (full text cached; Shaul and Seger 2006, PMC2063732), finds the pool is
-  the ERK1 splice form ERK1c ["Interestingly, these ERKs were not found to be associated with the
-  fragmented Golgi"; "the monophosphorylated ERK colocalized with ERK1c but not with ERK1/2"].
+  the ERK1 splice form ERK1c [source: PMID:16533948 "Interestingly, these ERKs were not found to be associated with the fragmented Golgi"] [source: PMID:16533948 "the monophosphorylated ERK colocalized with ERK1c but not with ERK1/2"].
   PMID:23241949 notes MEK1-driven Golgi fragmentation reported independent of ERK1/ERK2. ERK2
   phosphorylates GRASP55 in mitotic extracts (PMID:11408587, abstract only) - a Golgi substrate, not a
   localization.

@@ -12,11 +12,7 @@
 - A companion primary article reports the KT2440 cloning forward primer
   `GGATCCATGACCCAGCCCGACCCGTC`; after the BamHI site, it encodes
   `MTQPDPS`, exactly matching residues 1-7 of Q88IT1. This primer match favors
-  PP_2918/Q88IT1 over the 1106-aa TreSB/PP_4059 fusion. [Wang et al., Journal
-  of Pure and Applied Microbiology
-  8(2):1687-1692 (2014), "The forward primer was designed as 5'-(GGATCCATGACCC
-  AGCCCGACCCGTC)-3'"; "a recombinant protein about 76 kDa, was observed";
-  https://microbiologyjournal.org/download/69686/]
+  PP_2918/Q88IT1 over the 1106-aa TreSB/PP_4059 fusion. [Wang et al., Journal of Pure and Applied Microbiology 8(2):1687-1692 (2014); not in our copy: The forward primer was designed as 5'-(GGATCCATGACCC AGCCCGACCCGTC)-3'; a recombinant protein about 76 kDa, was observed; https://microbiologyjournal.org/download/69686]
 - The molecular-mass reports conflict. The companion article reports an
   approximately 76-kDa recombinant product, close to Q88IT1's predicted 75.6
   kDa, but the cached PMID:25204684 abstract says 67 kDa. The latter matches

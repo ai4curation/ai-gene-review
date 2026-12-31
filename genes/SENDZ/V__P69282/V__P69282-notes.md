@@ -86,24 +86,16 @@ pathway (PubMed:29321315)" describes induction, not IFNAR signalling.
 ### IRF3 — the best-supported target
 
 [PMID:22532687] is the central paper. In mice, MDA5 turned out to be largely
-irrelevant to what V suppresses in vivo ["we infected MDA5-knockout mice with
-V-deficient SeV and found that MDA5 was largely unrelated to the innate immunity
-that the V protein suppresses in vivo"], which pushed the authors downstream. They
+irrelevant to what V suppresses in vivo [source: PMID:22532687 "we infected MDA5-knockout mice with V-deficient SeV and found that MDA5 was largely unrelated to the innate immunity that the V protein suppresses in vivo"], which pushed the authors downstream. They
 showed:
 
 - V co-immunoprecipitates with RIG-I, MDA5 and IRF3, and with the constitutively
-  active IRF3-5D (Fig. 3) ["Here we reproduced those results showing that the SeV
-  V protein physically interacted with RIG-I and IRF3 as well as MDA5 by
-  IP-Western blotting"].
+  active IRF3-5D (Fig. 3) [source: PMID:22532687 "Here we reproduced those results showing that the SeV V protein physically interacted with RIG-I and IRF3 as well as MDA5 by IP-Western blotting"].
 - In SeV-infected, poly(I:C)-stimulated HeLa cells, endogenous IRF3 fails to enter
-  the nucleus unless V is absent (Fig. 5) ["In SeV WT-infected cells, nuclear
-  staining of IRF3 was not observed"; "These results suggest that the V protein
-  also retained IRF3 in the cytosol in SeV-infected cells."].
+  the nucleus unless V is absent (Fig. 5) [source: PMID:22532687 "In SeV WT-infected cells, nuclear staining of IRF3 was not observed"] [source: PMID:22532687 "These results suggest that the V protein also retained IRF3 in the cytosol in SeV-infected cells."].
 - In an IRF3-responsive reporter assay (p-55C1B-EGFP), V blocks activation driven
   by MDA5, by constitutively active RIG-I, by constitutively active TRIF, **and by
-  IRF3-5D itself** (Fig. 6) ["When the signal was induced by IRF3-5D, the IRF3
-  activation was restricted in the presence of the V protein but not in the
-  presence of the P/V and Vu proteins."]. Blocking a constitutively active IRF3
+  IRF3-5D itself** (Fig. 6) [source: PMID:22532687 "When the signal was induced by IRF3-5D, the IRF3 activation was restricted in the presence of the V protein but not in the presence of the P/V and Vu proteins."]. Blocking a constitutively active IRF3
   is the key control: it places the block at IRF3 itself, not merely upstream.
 - Across paramyxoviruses, inhibition tracks with IRF3 binding (MeV and NDV V bind
   and inhibit; MuV and NiV V do neither), which argues the interaction is the
@@ -120,20 +112,14 @@ alongside V).
 
 [PMID:29321315] reports that paramyxovirus V proteins bind the RIG-I CARDs and the
 TRIM25 SPRY domain and thereby block TRIM25-mediated RIG-I ubiquitination and the
-downstream RIG-I–MAVS interaction ["we show that V interaction with TRIM25 and
-RIG-I prevents TRIM25-mediated ubiquitination of RIG-I and disrupts downstream
-RIG-I signaling to the mitochondrial antiviral signaling protein"].
+downstream RIG-I–MAVS interaction [source: PMID:29321315 "we show that V interaction with TRIM25 and RIG-I prevents TRIM25-mediated ubiquitination of RIG-I and disrupts downstream RIG-I signaling to the mitochondrial antiviral signaling protein"].
 
 **Careful reading of what was done with SeV V specifically**: SeV V (Cantell
 strain construct) appears only in the interaction experiments — Fig. 3A
-(co-IP with TRIM25) and Fig. 3C (co-IP with RIG-I) ["Immunoprecipitation revealed
-that both V proteins coprecipitated with RIG-I but not with the empty vector or
-GFP-Flag"]. The functional experiments — IFN-beta reporter inhibition, the
+(co-IP with TRIM25) and Fig. 3C (co-IP with RIG-I) [source: PMID:29321315 "Immunoprecipitation revealed that both V proteins coprecipitated with RIG-I but not with the empty vector or GFP-Flag"]. The functional experiments — IFN-beta reporter inhibition, the
 ubiquitination block (Fig. 9) and loss of RIG-I–MAVS association (Fig. 10) — were
 done with **NiV V, MeV V and PIV5 V**, not SeV V. The authors generalise on
-conservation of the V C-terminal domain ["This result indicates that multiple
-paramyxovirus V proteins can inhibit RIG-I ubiquitination, and thus, this is a
-conserved mechanism."]. SeV-specific functional support for an effect on RIG-I
+conservation of the V C-terminal domain [source: PMID:29321315 "This result indicates that multiple paramyxovirus V proteins can inhibit RIG-I ubiquitination, and thus, this is a conserved mechanism."]. SeV-specific functional support for an effect on RIG-I
 signalling comes instead from [PMID:22532687], where V inhibited IRF3 activation
 driven by constitutively active RIG-I (Fig. 6C). The claim therefore stands, but
 its SeV-specific basis is interaction plus a downstream reporter, not the
@@ -146,8 +132,7 @@ and KW-1089 drives the `GO:0039554` IEA row. SeV-specific data do exist but are
 mixed: V binds MDA5 through the Vu region and reduces MDA5-driven IRF3 activation
 in reporter assays [source: PMID:22532687 "Overexpression of MDA5 induced IRF3 activation"] [source: PMID:22532687 "The activation was reduced in the presence of the V protein"], yet
 the same paper's mouse genetics argue MDA5 is not the physiologically important
-target in vivo, RIG-I is ["However, the present work showed that RIG-I is more
-important for virus pathogenesis in relation to the SeV V protein."]. This is a
+target in vivo, RIG-I is [source: PMID:22532687 "However, the present work showed that RIG-I is more important for virus pathogenesis in relation to the SeV V protein."]. This is a
 real but peripheral activity for this virus.
 
 ### NLRP3 inflammasome
@@ -157,9 +142,7 @@ macrophages induces IL-1beta secretion and NLRP3 specks, which wild-type virus
 does not; stable V expression suppresses LPS+ATP-driven IL-1beta; V
 co-immunoprecipitates with NLRP3; truncations map binding to the region needed for
 inhibition; and BRET plus speck assays show V blocks NLRP3 self-oligomerization
-and NLRP3–ASC association ["we showed that the V protein of SeV inhibits NLRP3
-self-oligomerization by interacting with NLRP3 to block the NLRP3-mediated ASC
-oligomerization required for full activation of the inflammasome"]. Note the
+and NLRP3–ASC association [source: PMID:30021903 "we showed that the V protein of SeV inhibits NLRP3 self-oligomerization by interacting with NLRP3 to block the NLRP3-mediated ASC oligomerization required for full activation of the inflammasome"]. Note the
 interesting detail that the zinc-coordinating point mutant Vcys still bound NLRP3
 and still inhibited, whereas the Vn and Vc truncations did not — so this activity
 needs the whole protein rather than an intact zinc site.

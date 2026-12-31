@@ -8,7 +8,7 @@
   characterises cec-10 directly. The UniProt entry is unreviewed (TrEMBL) and the only
   reference it cites is the genome paper [PMID:9851916].
 - Expression: Bgee summary in UniProt
-  ["Expressed in germ line (C elegans) and 4 other cell types or tissues."].
+  [source: file:worm/cec-10/cec-10-uniprot.txt "Expressed in germ line (C elegans) and 4 other cell types or tissues."].
 
 ## Domain architecture (UniProt / InterPro)
 

@@ -11,15 +11,11 @@ this session (no provider run was available). The review instead rests on the
 cached publications for every GOA reference, read directly:
 
 - PMID:8808933 (abstract): identification of the sulfate-starvation-regulated
-  tauABCD cluster ["Disruption of these genes resulted in the loss of the
-  ability to utilize taurine (2-aminoethanesulfonate) as a source of sulfur"].
+  tauABCD cluster [source: PMID:8808933 "Disruption of these genes resulted in the loss of the ability to utilize taurine (2-aminoethanesulfonate) as a source of sulfur"].
 - PMID:10781534, read in full through its PMC101965 copy: in-frame deletions
-  with complementation ["The growth data indicate that taurine entered the cell
-  exclusively via the TauABC transporter"]; TauABC also imports some other
-  sulfonates ["Some sulfonates were taken up via both the TauABC and the SsuABC
-  systems."]; Tau and Ssu components do not form hybrid transporters.
-- PMID:9287300 (abstract): purification and reaction stoichiometry ["The pure
-  enzyme converted taurine to sulfite and aminoacetaldehyde"]; taurine is the
+  with complementation [not found word for word in our copies: The growth data indicate that taurine entered the cell exclusively via the TauABC transporter]; TauABC also imports some other
+  sulfonates [not found word for word in our copies: Some sulfonates were taken up via both the TauABC and the SsuABC systems.]; Tau and Ssu components do not form hybrid transporters.
+- PMID:9287300 (abstract): purification and reaction stoichiometry [source: PMID:9287300 "The pure enzyme converted taurine to sulfite and aminoacetaldehyde"]; taurine is the
   preferred substrate (Km 55 uM).
 - PMID:11955067 (abstract): crystal structure with Fe(II), 2-oxoglutarate and
   taurine.

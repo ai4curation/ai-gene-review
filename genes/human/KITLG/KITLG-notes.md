@@ -53,9 +53,7 @@ KITLG functions extracellularly, either tethered to the producing cell's plasma 
 - **Hematopoiesis / positive regulation of hematopoietic progenitor differentiation and
   proliferation**: SCF augments myeloid and lymphoid progenitor proliferation and synergizes
   with CSFs. [PMID:2208279 (quote above)]. Embryonic/fetal hemopoiesis annotation via
-  PMID:21149635 (DFLAT). SCF is a core niche cytokine for KIT+ HSPCs. [deep-research falcon:
-  "supports KIT-positive hematopoietic stem and progenitor-cell survival, retention,
-  maintenance, proliferation, lineage differentiation"].
+  PMID:21149635 (DFLAT). SCF is a core niche cytokine for KIT+ HSPCs. [source: file:human/KITLG/KITLG-deep-research-falcon.md "supports KIT-positive hematopoietic stem and progenitor-cell survival, retention, maintenance, proliferation, lineage differentiation"] (deep-research falcon).
 - **Positive regulation of cell population proliferation**: growth-factor activity on KIT+
   cells (mast cells, melanocytes, germ cells, hematopoietic progenitors). PMID:2208279;
   IBA (GO_REF:0000033); IDA PMID:9722506.

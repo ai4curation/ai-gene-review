@@ -12,7 +12,8 @@ its own with the same pattern (``MARKER``)::
       --regex '\\[source:[ \\t]*(\\S+)[ \\t]+["“]([^"“”\\n]+)["”]\\]'
 
 LRV passes over a marker its pattern does not match, so ``malformed_markers`` reports
-those, together with a source and quote written in the older ``[PMID:12345 "words"]`` form.
+those, together with every other quotation in square brackets, such as the older
+``[PMID:12345 "words"]`` form.
 """
 
 import re
@@ -23,43 +24,60 @@ MARKER = re.compile(r'\[source:[ \t]*(\S+)[ \t]+["“]([^"“”\n]+)["”]\]')
 
 _MARKER_START = re.compile(r"\[source:")
 _NO_QUOTE = re.compile(r"\[source:[ \t]*([^\s\]\"“]+)[ \t]*\]")
-#: A bracket that names a source and then opens a quote, with or without a label first; it
-#: may run over lines but not over a blank one. Group 1 is the source.
-_IN_BRACKET = r'(?:[^\]\["“\n]|\n(?!\s*\n))*?'
-_OLD_FORM = re.compile(
-    r"\[(?!source:)"
-    + _IN_BRACKET
-    + r"(?<![\w/])((?:PMID|DOI|PMC|Reactome|file|url):[^\s,;\"“\]]+"
-    + r"|[\w./()'-]+\.(?:md|txt|tsv|yaml)\b"
-    + r"|UniProt(?:KB)?\b(?![^\]\[\"“]*(?:PMID|DOI|PMC|Reactome|file|url):))"
-    + _IN_BRACKET
-    + r'\s["“]',
-    re.IGNORECASE,
+#: A square bracket with a quotation in it that is not a marker, whatever it names as its
+#: source, if anything. It may run over lines but not over a blank one, and hold one level
+#: of brackets. Not matched: JSON, and link text unless it names a source (``_SOURCE``).
+_QUOTED_BRACKET = re.compile(
+    r"""(?<!":\ )\[(?!source:|\{)
+        ((?:[^\]\["“\n]|\n(?!\s*\n))*)
+        (?<=[\s\[*(/])["“]
+        (?:[^\]\[\n]|\n(?!\s*\n)|\[[^\]\[\n]*\])*
+        \](\(?)""",
+    re.VERBOSE,
 )
+_SOURCE = re.compile(r"(?:PMID|DOI|PMC|Reactome|file|url):[^\s,;\"“\]]+", re.IGNORECASE)
+_FRONT_MATTER = re.compile(r"\A---\n.*?^---$", re.M | re.S)
 #: Fenced blocks and inline code show syntax; they do not quote anything.
 _CODE = re.compile(r"^[ \t]*(```|~~~).*?^[ \t]*\1|(`+)[^`\n]+?\2", re.M | re.S)
 
 
+def _blank(match: "re.Match[str]") -> str:
+    return re.sub(r"[^\n]", " ", match.group())
+
+
 def _without_code(text: str) -> str:
-    """Blank out code, keeping every line number.
+    """Blank out code and front matter, keeping every line number.
 
     >>> _without_code("a `b` c")
     'a     c'
     >>> _without_code("```\\nx\\n```\\nd").count("\\n")
     3
     """
-    return _CODE.sub(lambda m: re.sub(r"[^\n]", " ", m.group()), text)
+    return _CODE.sub(_blank, _FRONT_MATTER.sub(_blank, text))
+
+
+def _quoted_brackets(body: str) -> Iterator[Tuple[int, str]]:
+    """Yield the position and the leading words of each quotation that is not a marker.
+
+    >>> [lead for _, lead in _quoted_brackets('[SGD: "a b"], ["c d"] and ["e f" PMID:1]')]
+    ['SGD: ', '', '']
+    >>> list(_quoted_brackets('["A title"](x.md) [{"id": "x"}] {"k": ["v w"]} [alt="x"]'))
+    []
+    """
+    for m in _QUOTED_BRACKET.finditer(body):
+        if not m.group(2) or _SOURCE.search(m.group(1)):
+            yield m.start(), m.group(1)
 
 
 def holds_markers(text: str) -> bool:
-    """Whether a page has a marker, or a quote in the older form.
+    """Whether a page has a marker, or another quotation in square brackets.
 
     >>> holds_markers('[source: PMID:1 "words"]'), holds_markers('[PMID:1 "words"]')
     (True, True)
     >>> holds_markers("A claim [PMID:1].")
     False
     """
-    return bool(_MARKER_START.search(text) or _OLD_FORM.search(text))
+    return bool(_MARKER_START.search(text)) or any(_quoted_brackets(text))
 
 
 def iter_markdown_quotes(text: str) -> Iterator[Tuple[int, str, str]]:
@@ -97,10 +115,10 @@ def malformed_markers(text: str) -> List[str]:
     ['line 2: write [source: PMID:1 "..."], not [PMID:1 "..."]']
     >>> malformed_markers('[UniProt FUNCTION; PMID:1,\\n  "words"]')
     ['line 1: write [source: PMID:1 "..."], not [PMID:1 "..."]']
-    >>> malformed_markers('[RESULTS.md "words"]')
-    ['line 1: write [source: file:PATH "..."] with the full path of RESULTS.md']
-    >>> malformed_markers('[UniProt FUNCTION: "words"]')
-    ['line 1: cite the cached record: [source: file:<ORG>/<GENE>/<GENE>-uniprot.txt "exact words"]']
+    >>> malformed_markers('[UniProt FUNCTION: "words"]')[0][:66]
+    'line 1: a quotation in square brackets must name a source the chec'
+    >>> malformed_markers('[Superseded, see section 2] and (see "section 2")')
+    []
     """
     body = _without_code(text)
     good = {m.start() for m in MARKER.finditer(body)}
@@ -120,17 +138,19 @@ def malformed_markers(text: str) -> List[str]:
                 "with no double quote inside the excerpt"
             )
         problems.append((m.start(), problem))
-    for m in _OLD_FORM.finditer(body):
-        source = m.group(1)
-        problem = f'write [source: {source} "..."], not [{source} "..."]'
-        if ":" not in source:
-            problem = f'write [source: file:PATH "..."] with the full path of {source}'
-        if source.lower().startswith("uniprot"):
+    for at, lead in _quoted_brackets(body):
+        named = _SOURCE.search(lead)
+        if named:
             problem = (
-                "cite the cached record: "
-                '[source: file:<ORG>/<GENE>/<GENE>-uniprot.txt "exact words"]'
+                f'write [source: {named.group()} "..."], not [{named.group()} "..."]'
             )
-        problems.append((m.start(), problem))
+        else:
+            problem = (
+                "a quotation in square brackets must name a source the check can read, as "
+                '[source: ID "exact words"]; cite a cached UniProt record as '
+                "file:<ORG>/<GENE>/<GENE>-uniprot.txt"
+            )
+        problems.append((at, problem))
     return [
         f"line {body.count(chr(10), 0, at) + 1}: {problem}"
         for at, problem in sorted(problems)

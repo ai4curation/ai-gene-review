@@ -17,7 +17,7 @@
 - Human STX3: apical plasma-membrane t-SNARE mediating fusion of apical vesicles; loss causes
   microvillus inclusion disease and retinal dystrophy
   [source: file:EQUAS/STX3/STX3-bioinformatics/human_Q13277-uniprot.txt "Apical receptor involved in membrane fusion of apical vesicles"].
-- Partners SNAP25 and VAMP2 (by similarity) [same file, "Interacts with SNAP25 (By similarity)"].
+- Partners SNAP25 and VAMP2 (by similarity) [source: file:EQUAS/STX3/STX3-bioinformatics/human_Q13277-uniprot.txt "Interacts with SNAP25 (By similarity)"].
 - Mouse Stx3 (Q64704) has SynGO IDA annotations to postsynapse and to exocytic insertion of
   neurotransmitter receptor to postsynaptic membrane, and MGI IDA to dendrite
   [file:EQUAS/STX3/STX3-bioinformatics/mouse_Q64704-uniprot.txt: C:postsynapse; IDA:SynGO.].

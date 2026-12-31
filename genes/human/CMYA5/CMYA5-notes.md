@@ -179,8 +179,7 @@ filed as a SUSPECTED defect with `requested_change: CHECK`, not as a deletion re
 * **`GO:0004864` protein phosphatase inhibitor activity / `GO:0070885` negative regulation of
   the calcineurin-NFAT cascade.** The mouse donor carries both (IDA and IGI, PMID:21427212,
   MGI), and UniProt's human FUNCTION block repeats the claim by similarity
-  ["May attenuate calcineurin ability to induce slow-fiber gene program in muscle and may
-  negatively modulate skeletal muscle regeneration (By similarity)."], so an ISS row would pass
+  [source: file:human/CMYA5/CMYA5-uniprot.txt "May attenuate calcineurin ability to induce slow-fiber gene program in muscle and may negatively modulate skeletal muscle regeneration (By similarity)."], so an ISS row would pass
   mechanically. It is not proposed because the evidence is an overexpressed TRIM-like domain in
   C2C12 cells and in transgenic mice, and because the best-powered test since then looked for
   the pathway in the straight knockout and did not find it

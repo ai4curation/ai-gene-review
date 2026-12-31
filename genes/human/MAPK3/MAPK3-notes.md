@@ -22,8 +22,7 @@
   Seger 2009 review (PMID:19565474) and ARBA rules; these are compartment-restricted pools,
   treated as over-annotations, consistent with MAPK1 review.
 - Nuclear envelope IDA (PMID:20455999) is an insulin/caveolin-2-specific event
-  ["insulin-activated extracellular signal-regulated kinase (ERK) is translocated to the
-  nuclear envelope by caveolin-2 (cav-2)"] -> non-core.
+  [source: PMID:20455999 "insulin-activated extracellular signal-regulated kinase (ERK) is translocated to the nuclear envelope by caveolin-2 (cav-2)"] -> non-core.
 
 ## Processes
 
@@ -103,9 +102,7 @@ disagreeing sub-mitochondrial lines). References added: PMID:18545666, PMID:1503
 - Check: PMID:16533948 (full text cached) - endogenous ERK1c, an alternatively spliced ERK1 cloned
   from human cells, co-stains with GM130 and p58 in synchronized mitotic HeLa cells (isoform-specific
   antibody; signal reduced by ERK1c siRNA), earlier also seen in the Golgi of confluent cells, and
-  drives mitotic Golgi fragmentation. Canonical ERK1 was not detected in the Golgi at any stage ["the
-  Golgi localization was specific to ERK1c, as the more abundant ERK1 isoform was not detected in the
-  Golgi during prophase"]. So the MAPK3 gene product has a real, recruited, functional Golgi pool, but
+  drives mitotic Golgi fragmentation. Canonical ERK1 was not detected in the Golgi at any stage [source: PMID:16533948 "the Golgi localization was specific to ERK1c, as the more abundant ERK1 isoform was not detected in the Golgi during prophase"]. So the MAPK3 gene product has a real, recruited, functional Golgi pool, but
   only in the ERK1c form; non-core for the gene.
 - Source defect (UniProt, CHECK, SUSPECTED) on the TAS row: the rows name no isoform. Candidate
   isoform P27361-3 (named ERK1b in UniProt; 357 aa, C-terminal 40 residues replaced by 18) matches the

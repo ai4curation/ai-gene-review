@@ -45,8 +45,7 @@ AAD3-specific function must therefore be distinguished carefully from family-lev
 2. **The AAD family was defined by similarity to the *Phanerochaete chrysosporium* aryl-alcohol
    dehydrogenase (AAD), a lignin-degradation enzyme.** The ISS annotations on AAD3 use
    `with/from = UniProtKB:Q01752`, which is the *P. chrysosporium* AAD (a white-rot fungus enzyme),
-   NOT a yeast protein. [PANTHER PTHR43364-entries.csv: "Q01752 ... Phanerodontia chrysosporium ...
-   Aryl-alcohol dehydrogenase [NADP(+)]"] [source: PMID:10572264 "seven open reading frames (ORFs) in Saccharomyces cerevisiae whose protein products show a high degree of amino acid sequence similarity to the aryl alcohol dehydrogenase (AAD) of the lignin-degrading fungus Phanerochaete chrysosporium"] (abstract).
+   NOT a yeast protein. [PANTHER PTHR43364-entries.csv; not in our copy: Q01752 ... Phanerodontia chrysosporium ... Aryl-alcohol dehydrogenase [NADP(+)]] [source: PMID:10572264 "seven open reading frames (ORFs) in Saccharomyces cerevisiae whose protein products show a high degree of amino acid sequence similarity to the aryl alcohol dehydrogenase (AAD) of the lignin-degrading fungus Phanerochaete chrysosporium"] (abstract).
 
 3. **Deletion of the seven yeast AAD genes (including AAD3) produced NO aryl-aldehyde-degradation
    phenotype.** [source: PMID:10572264 "None of the knock-out strains revealed any mutant phenotype when tested for the degradation of aromatic aldehydes using both spectrophotometry and high performance liquid chromatography (HPLC)."] (abstract) Ergosterol/phospholipid profiles, mating and
@@ -186,8 +185,7 @@ is catalytically inactive" and "AAD3 has never been characterized". Fixed:
 Also, per the same review:
 - The 4th PMID:29079624 finding's `supporting_text` was the Tyr73-repair sentence while the
   statement was about the authors' pseudogenization conclusion. Replaced with the matching
-  verbatim sentence ["Our observation that the majority of BY4741 AAD genes were undergoing
-  pseudogenization prompted us to survey their distribution..."].
+  verbatim sentence [source: PMID:29079624 "Our observation that the majority of BY4741 AAD genes were undergoing pseudogenization prompted us to survey their distribution..."].
 - Added a caveat to the PMID:29079624 `review_notes` that the Cys73→Tyr revertant assay — the
   single result carrying the step from "inactive" to "irreversibly pseudogenized" — is
   reported as "data not shown". The REMOVE actions rest on the shown Fig. 1 negative result,

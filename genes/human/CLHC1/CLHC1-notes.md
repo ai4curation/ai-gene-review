@@ -28,9 +28,9 @@ Decision: retain the three partner-level interaction observations as useful evid
 
 ## Expression and localization leads (not asserted as function)
 
-Public Human Protein Atlas data report low tissue specificity, enrichment in early spermatids, and a single-cell expression cluster associated with ciliated cells. The same resource reports antibody-based localization to the centrosome and nucleolar fibrillar center. These observations motivate experiments, but expression correlation and unvalidated cell-atlas imaging do not establish a ciliary, centrosomal, nucleolar, or clathrin-trafficking function. [HPA:ENSG00000162994, "Cell type enriched (Testis - Early spermatids)"] [HPA:ENSG00000162994, "Ciliated cells - Cilia assembly & function (mainly)"] [HPA:ENSG00000162994, "Localized to the Nucleoli fibrillar center, Centrosome"]
+Public Human Protein Atlas data report low tissue specificity, enrichment in early spermatids, and a single-cell expression cluster associated with ciliated cells. The same resource reports antibody-based localization to the centrosome and nucleolar fibrillar center. These observations motivate experiments, but expression correlation and unvalidated cell-atlas imaging do not establish a ciliary, centrosomal, nucleolar, or clathrin-trafficking function. [HPA:ENSG00000162994; not in our copy: Cell type enriched (Testis - Early spermatids)] [HPA:ENSG00000162994; not in our copy: Ciliated cells - Cilia assembly & function (mainly)] [HPA:ENSG00000162994; not in our copy: Localized to the Nucleoli fibrillar center, Centrosome]
 
-NCBI Gene provides the standard identity and broad expression summary but no gene-specific functional summary. Mouse MGI likewise reports no experimental biological-process annotation. [NCBI-Gene:130162, "Broad expression in testis (RPKM 1.3), thyroid (RPKM 0.8) and 24 other tissues"] [MGI:1920574, "No experimental evidence to support Biological Process annotation"]
+NCBI Gene provides the standard identity and broad expression summary but no gene-specific functional summary. Mouse MGI likewise reports no experimental biological-process annotation. [NCBI-Gene:130162; not in our copy: Broad expression in testis (RPKM 1.3), thyroid (RPKM 0.8) and 24 other tissues] [MGI:1920574; not in our copy: No experimental evidence to support Biological Process annotation]
 
 ## Functional synthesis and limits
 

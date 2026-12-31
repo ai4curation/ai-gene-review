@@ -21,8 +21,7 @@ and cached with `just fetch-pmid`.
   ECM node PTN000441162 (GO:0031012). No PAINT node carries chitin binding, endocytosis or GAG binding. FIBCD1's
   IDA chitin binding was **not** propagated, which I treat as a deliberate decision: chitin binding is
   established for FIBCD1/SF45, not family-wide.
-- PMID:35916241 calls CG10359 a "potential orthologue" ["First, we identified the D. melanogaster gene
-  CG10359 as a potential orthologue of FIBCD1."]. The basis is InterPro domain and AlphaFold fold similarity,
+- PMID:35916241 calls CG10359 a "potential orthologue" [source: PMID:35916241 "First, we identified the D. melanogaster gene CG10359 as a potential orthologue of FIBCD1."]. The basis is InterPro domain and AlphaFold fold similarity,
   not a phylogeny, and PANTHER separates the two.
 
 ### What is experimentally established for human FIBCD1
