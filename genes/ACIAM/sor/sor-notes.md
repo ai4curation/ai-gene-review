@@ -23,30 +23,19 @@ and PMID:36191023 (cryo-EM, 2022) have full text.
   thiosulfate, and hydrogen sulfide from sulfur" [PMID:2493451]. Thiosulfate is mostly a
   non-enzymatic product: "thiosulfate was produced mainly in a chemical reaction between
   sulfite and sulfur" [PMID:2493451]. Optimum 85 C, range 50-108 C.
-- sor transcript 38-42x higher in aerobically grown cells [PMID:1522063 "The transcript of
-  the sor gene in aerobically grown cells was amplified 38- to 42-fold relative to that in
-  anaerobically grown cells"].
+- sor transcript 38-42x higher in aerobically grown cells [source: PMID:1522063 "The transcript of the sor gene in aerobically grown cells was amplified 38- to 42-fold relative to that in anaerobically grown cells"].
 - Described as "the initial enzyme in the sulphur-oxidation pathway of Acidianus
-  ambivalens" [PMID:15030315]; same framing in [PMID:21747782 "The sulfur oxygenase
-  reductase (SOR) is the initial enzyme of the sulfur oxidation pathway in the
-  thermoacidophilic Archaeon Acidianus ambivalens."].
-- Physiological role debate: [PMID:31188531 "Initial studies indicated SOR catalyses the
-  essential first step in oxidation of elemental sulphur, but an ancillary role for SOR as
-  a 'recycle' enzyme has also been proposed."] Heterologous SOR + TQO restored sulfur
+  ambivalens" [PMID:15030315]; same framing in [source: PMID:21747782 "The sulfur oxygenase reductase (SOR) is the initial enzyme of the sulfur oxidation pathway in the thermoacidophilic Archaeon Acidianus ambivalens."].
+- Physiological role debate: [source: PMID:31188531 "Initial studies indicated SOR catalyses the essential first step in oxidation of elemental sulphur, but an ancillary role for SOR as a 'recycle' enzyme has also been proposed."] Heterologous SOR + TQO restored sulfur
   oxidation in *S. acidocaldarius* DSM639 (but not autotrophy).
 
 ## Iron centre and active site
 
 - One Fe per subunit, high-spin ferric EPR g=4.3, Em -268 mV; "mononuclear iron centre"
-  [PMID:15030315 "Iron was found in the wild-type enzyme at a stoichiometry of one iron
-  atom/subunit."].
+  [source: PMID:15030315 "Iron was found in the wild-type enzyme at a stoichiometry of one iron atom/subunit."].
 - Mutagenesis: H86A, H90A, E114A inactive with no iron; C31A/S inactive with normal iron
-  [PMID:15970399 "It was concluded that the Fe site with H86, H90 and E114 as ligands and
-  C31 constitute the core active site whereas C101 and C104 optimize reaction conditions."].
-- 1.7 A crystal structure [PMID:16484493 "A cysteine persulfide and a low-potential
-  mononuclear non-heme iron site ligated by a 2-His-1-carboxylate facial triad in a pocket
-  of each subunit constitute the active sites, accessible from the inside of the sphere.
-  The iron is likely the site of both sulfur oxidation and sulfur reduction."].
+  [source: PMID:15970399 "It was concluded that the Fe site with H86, H90 and E114 as ligands and C31 constitute the core active site whereas C101 and C104 optimize reaction conditions."].
+- 1.7 A crystal structure [source: PMID:16484493 "A cysteine persulfide and a low-potential mononuclear non-heme iron site ligated by a 2-His-1-carboxylate facial triad in a pocket of each subunit constitute the active sites, accessible from the inside of the sphere. The iron is likely the site of both sulfur oxidation and sulfur reduction."].
 - Zn2+ inhibits by binding a His in a side channel, Hg2+/IAA bind active site cysteines
   [PMID:21747782].
 
@@ -54,11 +43,9 @@ and PMID:36191023 (cryo-EM, 2022) have full text.
 
 - Icosatetramer, 432 symmetry, hollow sphere with internal nanocompartment
   [source: PMID:16484493 "Twenty-four monomers form a large hollow sphere enclosing a positively charged nanocompartment."] (PMID:15698962).
-- Cytoplasmic: [PMID:21747782 "The spherical, hollow, cytoplasmic enzyme is composed of 24
-  identical subunits"]. Kletzin 1989 called it a "soluble" enzyme [PMID:2493451]. Note that
+- Cytoplasmic: [source: PMID:21747782 "The spherical, hollow, cytoplasmic enzyme is composed of 24 identical subunits"]. Kletzin 1989 called it a "soluble" enzyme [PMID:2493451]. Note that
   in *Acidianus tengchongensis* the orthologous SOR was also found associated with the
-  cytoplasmic membrane [PMID:15691910 "SOR is not only present in the cytoplasm but also
-  associated with the cytoplasmic membrane of A. tengchongensis"]; not shown for
+  cytoplasmic membrane [source: PMID:15691910 "SOR is not only present in the cytoplasm but also associated with the cytoplasmic membrane of A. tengchongensis"]; not shown for
   *A. ambivalens*.
 
 ## GO considerations

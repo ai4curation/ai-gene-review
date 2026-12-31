@@ -10,12 +10,12 @@ PA0674-PA0675-PA0676 = VreA (receptor) - VreI (sigma) - VreR (regulator). `vreI`
 merged in the corpus; `vreA` has no folder. So after this review PUMA3 is two-thirds covered,
 as the Fem system is.
 
-`[PMID:19730690 "They generally consist of a TonB-dependent outer membrane receptor, a sigma factor regulator (or anti-sigma factor) in the cytoplasmic membrane, and an extracytoplasmic function (ECF) sigma factor."]`
+[source: PMID:19730690 "They generally consist of a TonB-dependent outer membrane receptor, a sigma factor regulator (or anti-sigma factor) in the cytoplasmic membrane, and an extracytoplasmic function (ECF) sigma factor."]
 
 PUMA3 is unusual twice over. Its regulon is virulence rather than iron uptake —
-`[PMID:19730690 "we have identified a novel system involved in the regulation of virulence"]`
+[source: PMID:19730690 "we have identified a novel system involved in the regulation of virulence"]
 — and its receptor is atypical:
-`[PMID:19730690 "the receptor component which is considerably smaller than that of other CSS outer membrane receptors and lacks a beta-barrel domain"]`.
+[source: PMID:19730690 "the receptor component which is considerably smaller than that of other CSS outer membrane receptors and lacks a beta-barrel domain"].
 Neither bears on vreR's own annotations, but both are why the paper exists.
 
 ## No transposition here
@@ -32,11 +32,11 @@ failure in how these systems were curated.
 
 319 residues, FecR family, and transmembrane:
 
-- `[file:PSEAE/vreR/vreR-uniprot.txt "DR   Pfam; PF04773; FecR; 1."]` and
-  `[file:PSEAE/vreR/vreR-uniprot.txt "DR   InterPro; IPR032623; FecR_N."]` — the FecR_N/FecR
+- [source: file:PSEAE/vreR/vreR-uniprot.txt "Pfam; PF04773; FecR; 1."] and
+  [source: file:PSEAE/vreR/vreR-uniprot.txt "InterPro; IPR032623; FecR_N."] — the FecR_N/FecR
   pair is the domain architecture the merged `foxR` and `PA0471` reviews both cite as
   identifying a cell-surface-signalling anti-sigma factor.
-- `[file:PSEAE/vreR/vreR-uniprot.txt "DR   InterPro; IPR012373; Ferrdict_sens_TM."]`
+- [source: file:PSEAE/vreR/vreR-uniprot.txt "InterPro; IPR012373; Ferrdict_sens_TM."]
 - `KW Transmembrane {ECO:0000256|SAM:Phobius}` — a sequence-analysis feature, which the
   project rules count as valid computational evidence, and it fits the cytoplasmic-membrane
   position the paper describes for this component.
@@ -64,7 +64,7 @@ the specific term has to be proposed, which is what `MODIFY` is for.
 
 The paper's most interesting statement about this protein is that its role is **dual**:
 
-`[PMID:19730690 "Furthermore, the sigma factor regulator both inhibits the function of the ECF sigma factor and is required for its activity."]`
+[source: PMID:19730690 "Furthermore, the sigma factor regulator both inhibits the function of the ECF sigma factor and is required for its activity."]
 
 `GO:0016989` captures only the inhibition. There is no GO term for the other half. Searched in
 OLS: GO carries `GO:0016987` sigma factor activity, `GO:0016989` sigma factor antagonist
@@ -74,7 +74,7 @@ binding — a term for every other role in these systems, and **nothing for a pr
 required for a sigma factor's activity**.
 
 PANTHER's own name for this family says the same thing from the other direction:
-`[file:PSEAE/vreR/vreR-uniprot.txt "DR   PANTHER; PTHR30273; PERIPLASMIC SIGNAL SENSOR AND SIGMA FACTOR ACTIVATOR FECR-RELATED; 1."]`
+[source: file:PSEAE/vreR/vreR-uniprot.txt "PANTHER; PTHR30273; PERIPLASMIC SIGNAL SENSOR AND SIGMA FACTOR ACTIVATOR FECR-RELATED; 1."]
 — the family is named for the activator role that GO cannot express.
 
 Recorded as a `proposed_new_terms` entry, which is where the project rules put an ontology

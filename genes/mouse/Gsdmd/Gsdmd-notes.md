@@ -7,33 +7,25 @@ distinct GO terms; every row carries its own review block, and all rows sharing 
 
 Gasdermin-D, a 487-residue cytosolic protein and the executor of pyroptosis. The full-length protein is
 autoinhibited by contacts between its pore-forming N-terminal domain and its C-terminal domain
-[file:mouse/Gsdmd/Gsdmd-uniprot.txt "The full-length protein before cleavage is inactive"]. Inflammatory
+[source: file:mouse/Gsdmd/Gsdmd-uniprot.txt "The full-length protein before cleavage is inactive"]. Inflammatory
 caspases cut it after Asp-276 — caspase-1 downstream of the canonical inflammasomes, caspase-11
 downstream of cytosolic LPS, caspase-8 when Yersinia YopJ inactivates TAK1 — which "relieves
 autoinhibition and is sufficient to initiate pyroptosis"
 [file:mouse/Gsdmd/Gsdmd-uniprot.txt]. The released fragment is directed to the plasma membrane by
-S-palmitoylation at Cys-192 [PMID:38530158 "S-palmitoylation of GSDMD at Cys191/Cys192 (human/mouse),
-catalyzed by palmitoyl acyltransferases ZDHHC5 and ZDHHC9 and facilitated by reactive oxygen species
-(ROS), directly mediated membrane translocation of GSDMD-NT but not full-length GSDMD (GSDMD-FL)."],
-binds inner-leaflet phosphoinositides and oligomerises into a ring [PMID:27383986 "Here we show that
-GSDMD-NT oligomerizes in membranes to form pores that are visible by electron microscopy."].
+S-palmitoylation at Cys-192 [source: PMID:38530158 "S-palmitoylation of GSDMD at Cys191/Cys192 (human/mouse), catalyzed by palmitoyl acyltransferases ZDHHC5 and ZDHHC9 and facilitated by reactive oxygen species (ROS), directly mediated membrane translocation of GSDMD-NT but not full-length GSDMD (GSDMD-FL)."],
+binds inner-leaflet phosphoinositides and oligomerises into a ring [source: PMID:27383986 "Here we show that GSDMD-NT oligomerizes in membranes to form pores that are visible by electron microscopy."].
 
 The pore does two things at once. It kills the cell, with lysis executed downstream by ninjurin-1; and
 it conducts mature interleukin-1 beta, interleukin-18 and mature caspase-7 out of the cytosol,
 selectively, because the negatively charged conduit passes the mature cytokines in preference to their
-acidic precursors [PMID:33883744 "the pores favour the passage of IL-1β and IL-18 over that of their
-precursors"]. Cells need not die to secrete this way [PMID:29195811 "GSDMD pores were required for IL-1β
-transport across an intact lipid bilayer"]. The same lipid preference — which includes cardiolipin but
+acidic precursors [source: PMID:33883744 "the pores favour the passage of IL-1β and IL-18 over that of their precursors"]. Cells need not die to secrete this way [source: PMID:29195811 "GSDMD pores were required for IL-1β transport across an intact lipid bilayer"]. The same lipid preference — which includes cardiolipin but
 excludes the outer leaflet of a mammalian cell — lets the released fragment kill bacteria directly
-[PMID:27383986 "Because of its lipid-binding preferences, GSDMD-NT kills from within the cell, but does
-not harm neighbouring mammalian cells when it is released during pyroptosis."] and lets it perforate
+[source: PMID:27383986 "Because of its lipid-binding preferences, GSDMD-NT kills from within the cell, but does not harm neighbouring mammalian cells when it is released during pyroptosis."] and lets it perforate
 mitochondrial membranes.
 
 A separate, non-pyroptotic branch exists in mouse: caspase-3 or caspase-7 cleavage at Asp-88 destroys
 the pore-forming ability and yields a 13 kDa fragment that enters the nucleus of small-intestinal
-epithelial cells and coactivates STAT1 to induce CIITA and MHC class II [PMID:37327784 "the
-IEC-accumulated GSDMD cleavage fragment translocates to the nucleus and induces the transcription of
-CIITA and MHCII molecules, which in turn induces the Tr1 cells in upper small intestine"].
+epithelial cells and coactivates STAT1 to induce CIITA and MHC class II [source: PMID:37327784 "the IEC-accumulated GSDMD cleavage fragment translocates to the nucleus and induces the transcription of CIITA and MHCII molecules, which in turn induces the Tr1 cells in upper small intestine"].
 
 ## Sources read
 

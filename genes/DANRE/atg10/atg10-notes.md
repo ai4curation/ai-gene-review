@@ -26,7 +26,7 @@
 
 `GO:0000423` (*mitophagy*, `IBA`) changed from `MARK_AS_OVER_ANNOTATED` to `KEEP_AS_NON_CORE`. Section 3 above shows the earlier decision.
 
-- **The earlier reason does not hold.** It read the breakdown of mitochondria in fission yeast as bulk turnover, but it is selective [PMID:33138913 "These findings suggest that Atg43 is specific to mitochondrial degradation, indicating that mitochondria are selectively degraded Atg43-dependently."].
+- **The earlier reason does not hold.** It read the breakdown of mitochondria in fission yeast as bulk turnover, but it is selective [source: PMID:33138913 "These findings suggest that Atg43 is specific to mitochondrial degradation, indicating that mitochondria are selectively degraded Atg43-dependently."].
 - **Evidence from orthologs.** Two CRISPR knockout screens tested ATG10 in animal cells. Losing it lowered mitophagy in mouse cells (`PMID:31618756`) and, in one of two libraries, in human cells (`PMID:31723608`). Scores and limits are in `genes/human/ATG10/ATG10-bioinformatics/RESULTS.md`. Zebrafish `atg10` is a one-to-one ortholog of human `ATG10`.
 - **Evidence from zebrafish is one step away.** Knocking down `atg7` in embryos depleted of `bdh2` slowed the loss of mitochondria from red blood cells (`PMID:26929344`, read in full on PMC; the cache holds the abstract). GO already has an experimental mitophagy annotation for zebrafish `atg7` from this paper. No study of zebrafish `atg10` in mitophagy was found.
 

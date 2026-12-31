@@ -14,13 +14,13 @@
 ### Decisions
 
 - Regulation of alternative mRNA splicing (IBA, IEA): ACCEPT. This is the core process. ASD-1 binds the
-  cis element itself [PMID:23468662 "demonstrating direct and specific binding of ASD-1 and FOX-1 to the UGCAUG stretch"].
+  cis element itself [source: PMID:23468662 "demonstrating direct and specific binding of ASD-1 and FOX-1 to the UGCAUG stretch"].
 - Nucleic acid binding, RNA binding (IEA) and mRNA binding (IBA): MODIFY to GO:0097157 pre-mRNA intronic
   binding. In GO, pre-mRNA binding is not under mRNA binding, so the move from mRNA binding is lateral.
   Added GO:0097157 as a NEW IDA row from PMID:23468662. This is an MF refinement, not a process term.
 - Single-stranded RNA binding (IDA, NMR structure): ACCEPT.
 - Protein binding (two IPI rows with SUP-12): REMOVE under the protein-binding policy. The interaction is
-  real but occurs on co-bound RNA [PMID:26430555 "there is no simple contribution of binding cooperativity"].
+  real but occurs on co-bound RNA [source: PMID:26430555 "there is no simple contribution of binding cooperativity"].
 - Nucleus (IBA, IEA): ACCEPT, with ASD-1-specific NLS evidence.
 - Cytoplasm (IBA): KEEP_AS_NON_CORE. It reflects mammalian cytoplasmic RBFOX isoforms. No ASD-1 data
   either way.

@@ -6,31 +6,31 @@
   transporter". ABC transporter ATP-binding domain (PF00005, PS50893),
   NCBIfam TIGR03415 (ABC_choXWV_ATP), InterPro IPR022473
   (ABC_trnsptr_Choline_ATP-bd), PANTHER PTHR43869:SF1 (ProV-like glycine
-  betaine/proline betaine ATPase). [file:PSEAE/PA5376/PA5376-uniprot.txt "ABC_choXWV_ATP"]
+  betaine/proline betaine ATPase). [source: file:PSEAE/PA5376/PA5376-uniprot.txt "ABC_choXWV_ATP"]
 - Operon cbcXWV = PA5378 (CbcX, SBP), PA5377 (CbcW, permease; reviewed in
   genes/PSEAE/PA5377) and PA5376 (CbcV, ATPase, this entry).
-  [PMID:19919675 "In addition to the core transporter comprised of a transmembrane protein (CbcW) and an ATPase (CbcV), the Cbc transporter system interacts with at least three SBPs"]
+  [source: PMID:19919675 "In addition to the core transporter comprised of a transmembrane protein (CbcW) and an ATPase (CbcV), the Cbc transporter system interacts with at least three SBPs"]
 
 ## Literature
 
 **Chen et al. 2010, PMID:19919675 (full text cached).**
 - PA14 PA5376::tn fails to grow on choline, betaine and carnitine:
-  [PMID:19919675 "The PA5376::tn, PA5377::tn and PA5378::tn mutants all failed to grow on choline (Fig. 3A) and betaine (Fig. S2) as sole C sources"]
-  [PMID:19919675 "These transposon mutants also failed to grow on L-carnitine (Fig. S2), suggesting that carnitine is an additional substrate for this transporter."]
+  [source: PMID:19919675 "The PA5376::tn, PA5377::tn and PA5378::tn mutants all failed to grow on choline (Fig. 3A) and betaine (Fig. S2) as sole C sources"]
+  [source: PMID:19919675 "These transposon mutants also failed to grow on L-carnitine (Fig. S2), suggesting that carnitine is an additional substrate for this transporter."]
 - Complementation with PAO1 cbcXWV, and heterologous uptake in E. coli MKH13:
-  [PMID:19919675 "the deficiencies in choline uptake by PA14 mutants with insertions in individual cbc loci were complemented by cbcXWV from either PAO1 or B728a"]
-  [PMID:19919675 "Interestingly, cells of MKH13 transformed with pME6041 expressing cbcXWV from PAO1, pCbcPAO1, accumulated choline and betaine but little to no carnitine."]
+  [source: PMID:19919675 "the deficiencies in choline uptake by PA14 mutants with insertions in individual cbc loci were complemented by cbcXWV from either PAO1 or B728a"]
+  [source: PMID:19919675 "Interestingly, cells of MKH13 transformed with pME6041 expressing cbcXWV from PAO1, pCbcPAO1, accumulated choline and betaine but little to no carnitine."]
 - Carnitine needs the trans-encoded SBP CaiX (PA5388):
-  [PMID:19919675 "These findings provide compelling evidence that Psyr_2916 and PA5388, hereafter referred to as CaiX, enable Cbc-mediated carnitine uptake in P. syringae and P. aeruginosa respectively."]
+  [source: PMID:19919675 "These findings provide compelling evidence that Psyr_2916 and PA5388, hereafter referred to as CaiX, enable Cbc-mediated carnitine uptake in P. syringae and P. aeruginosa respectively."]
 
 **Malek et al. 2011, PMID:21478341 (abstract only).** CbcXWV supports growth on
 choline; CbcXWV and BetT1 dominate under hypo-osmolar conditions, BetT3 under
-hyperosmolar ones. [PMID:21478341 "BetT3 and CbcXWV, but not BetT1, were sufficient to support growth on choline."]
+hyperosmolar ones. [source: PMID:21478341 "BetT3 and CbcXWV, but not BetT1, were sufficient to support growth on choline."]
 No osmoprotective role shown for Cbc, so the ARBA "response to osmotic
 stress" row is marked over-annotated.
 
 **Meadows et al. 2018, PMID:29517479 (abstract only).**
-[PMID:29517479 "Short-chain acylcarnitines are imported by the ABC transporter CaiX-CbcWV."]
+[source: PMID:29517479 "Short-chain acylcarnitines are imported by the ABC transporter CaiX-CbcWV."]
 
 **Chen et al. 2013, PMID:23763788 (abstract only).** P. syringae QAC
 bioreporters. The abstract mentions neither sulfate nor PA5376, so the

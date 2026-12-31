@@ -5,13 +5,10 @@
 No deep-research provider was available. PMC full text of PMID:16517656 was not returned by the PubMed
 tool. Sources: cached abstracts of PMID:18625020, PMID:16517656 and PMID:16272386.
 
-- Purified LiuA [PMID:18625020 "LiuA purified from recombinant E. coli revealed acyl-CoA dehydrogenase
-  activity with isovaleryl-CoA (KM 2.3 microM) and butyryl-CoA as substrates"]; terpene-derived acyl-CoAs
-  not used [PMID:18625020 "citronellyl-CoA or 5-methyl-hex-4-enoyl-CoA were not utilized"].
-- Atu enters Liu downstream of LiuA [PMID:16272386 "enters that of leucine/isovalerate (Liu, leucine and
-  isovalerate utilization) at the level of methylcrotonyl-CoA"]. Yet all liu mutants, including a
-  complemented liuA mutant, fail on terpenes [PMID:18625020 "Mutants with insertion in any of the liu genes
-  were unable to utilize acyclic terpenes or leucine/isovalerate"].
+- Purified LiuA [source: PMID:18625020 "LiuA purified from recombinant E. coli revealed acyl-CoA dehydrogenase activity with isovaleryl-CoA (KM 2.3 microM) and butyryl-CoA as substrates"]; terpene-derived acyl-CoAs
+  not used [source: PMID:18625020 "citronellyl-CoA or 5-methyl-hex-4-enoyl-CoA were not utilized"].
+- Atu enters Liu downstream of LiuA [source: PMID:16272386 "enters that of leucine/isovalerate (Liu, leucine and isovalerate utilization) at the level of methylcrotonyl-CoA"]. Yet all liu mutants, including a
+  complemented liuA mutant, fail on terpenes [source: PMID:18625020 "Mutants with insertion in any of the liu genes were unable to utilize acyclic terpenes or leucine/isovalerate"].
 
 ## PseudoCAP IBA-seed assessment
 
@@ -42,10 +39,10 @@ No PSEUDOCAP or GO_CENTRAL defect on the seed rows. One UNIPROT defect (CONFIRME
   PMID:18469096, PMID:18625020, PMID:19459965, PMID:19597963, PMID:22158123), all abstract-only except
   PMID:22158123, and on the UniProt record.
 - Acyclic terpene terms: the Atu pathway joins the Liu pathway at methylcrotonyl-CoA
-  [PMID:16272386 "enters that of leucine/isovalerate (Liu, leucine and isovalerate utilization) at the level of methylcrotonyl-CoA"],
+  [source: PMID:16272386 "enters that of leucine/isovalerate (Liu, leucine and isovalerate utilization) at the level of methylcrotonyl-CoA"],
   so enzymes downstream of that point perform steps of acyclic monoterpenoid catabolism; PseudoCAP
   isoprenoid/terpene rows are refined to GO:0016100 monoterpenoid catabolic process, matching the liuC review.
 - LiuA is upstream of methylcrotonyl-CoA and purified LiuA does not oxidize citronellyl-CoA or
-  5-methyl-hex-4-enoyl-CoA [PMID:18625020 "citronellyl-CoA or 5-methyl-hex-4-enoyl-CoA were not utilized"],
+  5-methyl-hex-4-enoyl-CoA [source: PMID:18625020 "citronellyl-CoA or 5-methyl-hex-4-enoyl-CoA were not utilized"],
   yet the complemented liuA mutant cannot grow on terpenes. For the isoprenoid IMP row,
   the requirement is shown, the step LiuA performs is not, so the row is marked over-annotated.

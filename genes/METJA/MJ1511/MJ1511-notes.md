@@ -25,16 +25,16 @@ only 2-3 residues.
 
 In M. tuberculosis AhpD (P9WQB5), the catalytic cysteines are Cys-130 and Cys-133,
 forming a CXXC motif that enables thiol-disulfide exchange chemistry
-[PMID:11914371, "The two catalytic sulfhydryl groups, Cys-130 and Cys-133, are located near a central cavity in the trimer"].
+[source: PMID:11914371 "The two catalytic sulfhydryl groups, Cys-130 and Cys-133, are located near a central cavity in the trimer"].
 The mechanism involves deprotonation of Cys-133 via a proton relay (Glu-118, His-137, water),
 followed by reaction with the peroxide to form a sulfenic acid and subsequent disulfide bond
-formation with Cys-130 [PMID:12761216, "The collective results strongly support the proposed catalytic mechanism for AhpD"].
+formation with Cys-130 [source: PMID:12761216 "The collective results strongly support the proposed catalytic mechanism for AhpD"].
 
 In P. aeruginosa AhpD-like PA0269, the same conserved CXXC motif is present:
-[PMID:21615954, "the functional activity is supplied by a proton relay system of five residues, Glu36, Cys48, Tyr50, Cys51, and His55, and one structural water molecule"].
+[source: PMID:21615954 "the functional activity is supplied by a proton relay system of five residues, Glu36, Cys48, Tyr50, Cys51, and His55, and one structural water molecule"].
 
 In Legionella pneumophila lpg0406 (CMD family), a CXXC motif is also present:
-[PMID:26402328, "The protein has an all-helical fold with a conserved thioredoxin-like active site CXXC motif and a proton relay system similar to that of alkylhydroperoxidase from Mycobacterium tuberculosis"].
+[source: PMID:26402328 "The protein has an all-helical fold with a conserved thioredoxin-like active site CXXC motif and a proton relay system similar to that of alkylhydroperoxidase from Mycobacterium tuberculosis"].
 
 The absence of a CXXC motif in MJ1511 raises serious questions about whether it can
 perform canonical AhpD-type peroxidase or thiol-disulfide exchange activity.
@@ -56,7 +56,7 @@ The CMD/AhpD-like superfamily encompasses diverse functions:
 4. Proteins of unknown function (lacking the CXXC motif)
 
 The Legionella CMD family protein lpg0406 demonstrates this diversity:
-[PMID:26402328, "A comparison of the size and the surface topology of the putative substrate-binding region between lpg0406 and MtAhpD indicates that the two enzymes accommodate the different substrate preferences"].
+[source: PMID:26402328 "A comparison of the size and the surface topology of the putative substrate-binding region between lpg0406 and MtAhpD indicates that the two enzymes accommodate the different substrate preferences"].
 
 The Streptococcus pneumoniae AhpD has a three-cysteine active site and unusually does NOT
 transfer electrons to AhpC, showing the family has diverse and sometimes unexpected functions:

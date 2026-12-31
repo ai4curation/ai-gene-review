@@ -14,29 +14,14 @@ text).
 
 - NanM (formerly YjhT) is a periplasmic Kelch-type six-bladed beta-propeller that
   accelerates the equilibration of the alpha- and beta-anomers of
-  N-acetylneuraminate (Neu5Ac): [PMID:18063573 "This protein is able to accelerate
-  the equilibration of the alpha- and beta-anomers of the sialic acid
-  N-acetylneuraminic acid, thus describing a novel sialic acid mutarotase
-  activity."]
-- Structure and location: [PMID:18063573 "The structure of this periplasmic
-  protein, solved to 1.5A resolution, reveals a dimeric 6-bladed unclosed
-  beta-propeller"]. Glu-209 and Arg-215 are important for activity [PMID:18063573
-  "Mutagenesis of conserved residues in YjhT demonstrated an important role for
-  Glu-209 and Arg-215 in mutarotase activity."]
+  N-acetylneuraminate (Neu5Ac): [source: PMID:18063573 "This protein is able to accelerate the equilibration of the alpha- and beta-anomers of the sialic acid N-acetylneuraminic acid, thus describing a novel sialic acid mutarotase activity."]
+- Structure and location: [source: PMID:18063573 "The structure of this periplasmic protein, solved to 1.5A resolution, reveals a dimeric 6-bladed unclosed beta-propeller"]. Glu-209 and Arg-215 are important for activity [source: PMID:18063573 "Mutagenesis of conserved residues in YjhT demonstrated an important role for Glu-209 and Arg-215 in mutarotase activity."]
 - Physiological rationale: sialic acid is released from host sialoconjugates as the
-  alpha-anomer, and NanM gives a growth advantage on alpha-Neu5Ac [PMID:18063573
-  "the ability to utilize alpha-N-acetylneuraminic acid released from complex
-  sialoconjugates in vivo provides a physiological advantage to bacteria containing
-  YjhT"].
+  alpha-anomer, and NanM gives a growth advantage on alpha-Neu5Ac [source: PMID:18063573 "the ability to utilize alpha-N-acetylneuraminic acid released from complex sialoconjugates in vivo provides a physiological advantage to bacteria containing YjhT"].
 - Mechanism: the anomerisation passes through the open (linear) form, which is
-  also the true substrate of the cytoplasmic aldolase NanA [PMID:33895133 "NanM
-  interconverts the alpha and the beta-anomers via the open form."]. NanM cannot
-  supply NanA in vivo because of its periplasmic location [PMID:33895133 "Due to its
-  location in the periplasmic space, NanM cannot provide the aldolase, a cytoplasmic
-  enzyme, with the linear form of Neu5Ac."]; the cytoplasmic anomerase is YhcH
-  (NanQ), which is about tenfold less efficient [PMID:33895133 "These experiments
-  demonstrated that YhcH catalyzes a full anomerase reaction, though less
-  efficiently than NanM."].
+  also the true substrate of the cytoplasmic aldolase NanA [source: PMID:33895133 "NanM interconverts the alpha and the beta-anomers via the open form."]. NanM cannot
+  supply NanA in vivo because of its periplasmic location [source: PMID:33895133 "Due to its location in the periplasmic space, NanM cannot provide the aldolase, a cytoplasmic enzyme, with the linear form of Neu5Ac."]; the cytoplasmic anomerase is YhcH
+  (NanQ), which is about tenfold less efficient [source: PMID:33895133 "These experiments demonstrated that YhcH catalyzes a full anomerase reaction, though less efficiently than NanM."].
 - UniProt CATALYTIC ACTIVITY: RHEA:25233, EC 5.1.3.24, ECO:0000269 PubMed:33895133,
   with PhysiologicalDirection lines for both directions (a mutarotase equilibrates
   anomers; neither direction is privileged).

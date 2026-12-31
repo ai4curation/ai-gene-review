@@ -25,32 +25,25 @@ Queries (NCBI E-utilities / Europe PMC):
 ## What each paper shows
 
 - Recombinant MJ1087 is a thermostable mevalonate kinase, a homodimer of 36 kDa subunits
-  [PMID:10497066 "The purified protein had a dimeric structure composed of identical subunits"]
-  with Michaelis constants for both substrates [PMID:10497066 "The Michaelis constant (K(m)) for
-  (RS)-mevalonate was 68.5 microM and was 92 microM for ATP"]. UniProt (ECO:0000269 to this paper)
+  [source: PMID:10497066 "The purified protein had a dimeric structure composed of identical subunits"]
+  with Michaelis constants for both substrates [source: PMID:10497066 "The Michaelis constant (K(m)) for (RS)-mevalonate was 68.5 microM and was 92 microM for ATP"]. UniProt (ECO:0000269 to this paper)
   records Mg2+ as cofactor and competitive inhibition by farnesyl and geranyl diphosphate; the
   cached copy is abstract only.
 - Site-directed mutants: Arg196 essential, Lys272-Glu14 salt bridge maintains the active site
-  [PMID:12880770 "The results from kinetic studies showed that Arg196 is an essential residue for
-  the function of the enzyme."]. Abstract only.
+  [source: PMID:12880770 "The results from kinetic studies showed that Arg196 is an essential residue for the function of the enzyme."]. Abstract only.
 - Crystal structure at 2.4 A, GHMP fold, active site in the N/C-domain cleft, Asp155 putative
-  catalytic base [PMID:11751891 "Asp(155), an invariant residue among MVK sequences, is located
-  close to the putative phosphate-binding site and has been assumed to play the catalytic role."].
+  catalytic base [source: PMID:11751891 "Asp(155), an invariant residue among MVK sequences, is located close to the putative phosphate-binding site and has been assumed to play the catalytic role."].
   Abstract only.
 - 2026 engineering study on the same enzyme (full text): mevalonate phosphorylation assayed by ATP
-  consumption; I10S raises kcat fivefold at 22 C [PMID:42808591 "mevalonate kinase activity was
-  assayed by ATP utilization assay for phosphorylation activity of mevalonate"].
-- MjMvk was chosen as step 1 of a thermophilic "Archaea I" cell-free pathway [PMID:40842514 "The
-  mevalonate kinase from the thermophile Methanocaldococcus jannaschii (MjMvk) was selected as the
-  optimal variant for the initial step of the thermophilic mevalonate pathway"].
+  consumption; I10S raises kcat fivefold at 22 C [source: PMID:42808591 "mevalonate kinase activity was assayed by ATP utilization assay for phosphorylation activity of mevalonate"].
+- MjMvk was chosen as step 1 of a thermophilic "Archaea I" cell-free pathway [source: PMID:40842514 "The mevalonate kinase from the thermophile Methanocaldococcus jannaschii (MjMvk) was selected as the optimal variant for the initial step of the thermophilic mevalonate pathway"].
 
 ## Pathway context: does the protein perform the classical reaction?
 
 Yes. The archaeal "modified" mevalonate pathways diverge only after mevalonate 5-phosphate
 (MVA5P). M. jannaschii lacks recognisable PMK and DMD genes, and its IPP-forming step is an
 isopentenyl phosphate kinase (MJ0044), not a diphosphomevalonate decarboxylase
-[PMID:16621811 "The MJ0044 gene product was found to phosphorylate isopentenyl phosphate,
-generating isopentenyl diphosphate."]. The MVK step (MVA -> MVA5P) is shared by the classical,
+[source: PMID:16621811 "The MJ0044 gene product was found to phosphorylate isopentenyl phosphate, generating isopentenyl diphosphate."]. The MVK step (MVA -> MVA5P) is shared by the classical,
 Archaea I (PMD + IPK; PMID:24375100) and Archaea III (MVA5P dehydratase + decarboxylase + IPK;
 PMID:30224495) routes, so the kinase reaction itself is the classical EC 2.7.1.36 reaction, and
 biochemistry on this protein confirms it. What happens to MVA5P downstream in M. jannaschii

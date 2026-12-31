@@ -16,14 +16,14 @@ Anchor the retained STAT defense inference to the actual PAINT IBD row, or remov
 ## Literature review integration (2026-10-04)
 
 - Liongue & Ward 2013 (PMID:24058787) and Wang & Levy 2012 (PMID:24058748) added to the GO:0007259 -> GO:0097696 MODIFY.
-  JAK is a metazoan innovation [PMID:24058787 "The first bona fide JAK-like protein is represented in the basal metazoan porifera lineage"],
-  and the pathway was assembled in bilateria [PMID:24058787 "the interaction of these proteins to form an active pathway, which occurred in bilateria"].
-  Dictyostelium STAT signaling lies outside the Metazoa [PMID:24058748 "The discovery of STAT signaling in Dictyostelium extended this intercellular phosphotyrosine pathway beyond the Metazoa"].
+  JAK is a metazoan innovation [source: PMID:24058787 "The first bona fide JAK-like protein is represented in the basal metazoan porifera lineage"],
+  and the pathway was assembled in bilateria [source: PMID:24058787 "the interaction of these proteins to form an active pathway, which occurred in bilateria"].
+  Dictyostelium STAT signaling lies outside the Metazoa [source: PMID:24058748 "The discovery of STAT signaling in Dictyostelium extended this intercellular phosphotyrosine pathway beyond the Metazoa"].
 - Implication for PAINT: the GO:0007259 IBD sits at PTN000927860, which includes the Dictyostelium STATs.
   On Liongue's timeline the JAK-dependent pathway arose in bilateria, so that IBD is placed deeper than the
   pathway's origin. The node placement is the root cause, not just term scoping. The propagation_review
   root_cause (TERM_SCOPING_PROBLEM) was left unchanged.
-- Slime mold STATs lack the transactivation and N-terminal domains [PMID:24058748 "However, they lack the N-terminal and transactivation domains characteristic of STAT proteins from higher organisms"].
+- Slime mold STATs lack the transactivation and N-terminal domains [source: PMID:24058748 "However, they lack the N-terminal and transactivation domains characteristic of STAT proteins from higher organisms"].
 - Kawata 2011 (PMID:21534947) was not added. Its abstract makes no STATc-specific statement.
 - No actions changed.
 

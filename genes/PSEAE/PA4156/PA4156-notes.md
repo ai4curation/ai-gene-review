@@ -16,10 +16,10 @@ cached seed paper (PMID:21546589, abstract-only) and the UniProt record.
 ## Literature
 
 - FvbA required for vibriobactin use
-  [PMID:21546589 "we identified a P. aeruginosa gene, PA4156 (fvbA), encoding a protein highly homologous to the V. cholerae vibriobactin receptor (ViuA)"];
-  [PMID:21546589 "A P. aeruginosa mutant in the two endogenous siderophores (pyoverdine and pyochelin) and in fvbA was unable to utilize vibriobactin as an iron source."].
+  [source: PMID:21546589 "we identified a P. aeruginosa gene, PA4156 (fvbA), encoding a protein highly homologous to the V. cholerae vibriobactin receptor (ViuA)"];
+  [source: PMID:21546589 "A P. aeruginosa mutant in the two endogenous siderophores (pyoverdine and pyochelin) and in fvbA was unable to utilize vibriobactin as an iron source."].
   Fur- and FvbR-regulated (described as preliminary)
-  [PMID:21546589 "preliminary analyses revealed the involvement of vibriobactin, Fur protein and an IclR-type regulator, FvbR (PA4157), in fvbA regulation"].
+  [source: PMID:21546589 "preliminary analyses revealed the involvement of vibriobactin, Fur protein and an IclR-type regulator, FvbR (PA4157), in fvbA regulation"].
 
 ## Annotation decisions
 

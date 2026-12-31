@@ -11,13 +11,10 @@
   this exact node assertion, so the review accepts the IBA rather than treating
   its short donor list as weak evidence.
 - CnoX is an HOCl-activated holdase that protects clients from aggregation and
-  irreversible oxidation [PMID:29754824, "functions as an efficient holdase,
-  protecting the substrates of the major folding systems GroEL/ES and
-  DnaK/J/GrpE"].
+  irreversible oxidation [source: PMID:29754824 "functions as an efficient holdase, protecting the substrates of the major folding systems GroEL/ES and DnaK/J/GrpE"].
 - The later structural study establishes a stable GroEL-CnoX complex outside
   GroEL's substrate-binding site and GroES-triggered CnoX release
-  [PMID:36764293, "Binding of GroES (Hsp10 cofactor) to GroEL induces CnoX
-  release."].
+  [source: PMID:36764293 "Binding of GroES (Hsp10 cofactor) to GroEL induces CnoX release."].
 - Removed GO:0140597 from the authored core function. General in-situ holdase
   activity does not by itself establish carrier-like movement to an acceptor or
   location. Added the shared project NTR proposal for `holdase chaperone activity`.
@@ -31,11 +28,9 @@
 
 - Reclassified the GO:0045454 IBA as `KEEP_AS_NON_CORE`. CnoX directly protects
   client thiols, but its deletion leaves bulk cellular protein redox state normal
-  [PMID:18657513, "not to oxidative stress, a normal redox state of its cellular
-  proteins"], so general redox homeostasis is not promoted into the core synthesis.
+  [source: PMID:18657513 "not to oxidative stress, a normal redox state of its cellular proteins"], so general redox homeostasis is not promoted into the core synthesis.
 - Added PMID:21195694 and used its beta-clamp refolding result to adjudicate the
-  DnaN row [PMID:21195694, "YbbN functions as a bona fide chaperone in the
-  refolding of the urea-unfolded β-clamp"]. The interaction is credible, but the
+  DnaN row [source: PMID:21195694 "YbbN functions as a bona fide chaperone in the refolding of the urea-unfolded β-clamp"]. The interaction is credible, but the
   current ontology still lacks the appropriate client-directed holdase MF.
 - Added pair-specific `NEW` GO:0051087 from the 2023 GroEL-CnoX study and
   `NEW` GO:0009408 from the thermal-sensitivity phenotype.

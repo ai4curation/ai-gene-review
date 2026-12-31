@@ -10,9 +10,9 @@ Fetched with `just fetch-gene PSEAE Q9I3F6 --alias aer` (accession fetch); acces
 
 ### Literature
 
-- Seed paper [PMID:14987771 "Mutant strains which contained deletions in the methyl-accepting chemotaxis protein-like genes tlpC and tlpG showed decreased aerotaxis."]; [PMID:14987771 "A double mutant deficient in tlpC and tlpG was negative for aerotaxis."]; [PMID:14987771 "TlpC has 45% amino acid identity with the Escherichia coli aerotactic transducer Aer."] (abstract only).
-- Regulation [PMID:16233612 "The anr mutation eliminated Aer-mediated aerotaxis, but not Aer-2-mediated aerotaxis."].
-- Energy taxis [PMID:17933940 "We found that a robust energy taxis response mediated by the Aer receptor can sometimes mask chemotaxis mediated by other methyl-accepting chemotaxis proteins (MCPs)"].
+- Seed paper [source: PMID:14987771 "Mutant strains which contained deletions in the methyl-accepting chemotaxis protein-like genes tlpC and tlpG showed decreased aerotaxis."]; [source: PMID:14987771 "A double mutant deficient in tlpC and tlpG was negative for aerotaxis."]; [source: PMID:14987771 "TlpC has 45% amino acid identity with the Escherichia coli aerotactic transducer Aer."] (abstract only).
+- Regulation [source: PMID:16233612 "The anr mutation eliminated Aer-mediated aerotaxis, but not Aer-2-mediated aerotaxis."].
+- Energy taxis [source: PMID:17933940 "We found that a robust energy taxis response mediated by the Aer receptor can sometimes mask chemotaxis mediated by other methyl-accepting chemotaxis proteins (MCPs)"].
 
 ### Annotation decisions
 

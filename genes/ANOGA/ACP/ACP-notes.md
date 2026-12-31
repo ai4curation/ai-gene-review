@@ -6,11 +6,11 @@ The UniProt entry Q5TTQ9 lists the numeric gene name 3290616 and the VectorBase 
 
 ## Evidence for the ligand and its action
 
-Kaufmann and Brown called the peptide Anoga-AKH-II. HPLC and radioimmunoassay identified it in female head extracts. Their antibody also recognized Anoga-AKH-I, so the shared staining cannot identify individual cells as ACP-producing. [PMID:16731343 “Anoga-AKH-II was detected only in heads.”](https://pubmed.ncbi.nlm.nih.gov/16731343/)
+Kaufmann and Brown called the peptide Anoga-AKH-II. HPLC and radioimmunoassay identified it in female head extracts. Their antibody also recognized Anoga-AKH-I, so the shared staining cannot identify individual cells as ACP-producing. [source: PMID:16731343 "Anoga-AKH-II was detected only in heads."]
 
 Hansen et al. distinguished the three signaling systems experimentally. In Hansen et al. Figure 6A, adding mature ACP to intact cells expressing the Anopheles variant-A receptor elicited a response. Figure 6B shows the dose dependence. Panels C and D test the AKH and corazonin receptors. These experiments identify the cognate receptor for the earlier Anoga-AKH-II sequence. The local publication cache includes the abstract. We checked the precursor and variant-specific assignments against the published Results and figures. [PMID:20068045, Figure 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC2856281/#F6)
 
-The endogenous physiological response in Anopheles remains open. Kaufmann and Brown compared synthetic Anoga-AKH-I and Anoga-AKH-II in adult females. The carbohydrate mobilization and flight effect belonged to Anoga-AKH-I. [PMID:18062987 “Anoga-AKH-II had no effect on carbohydrate or lipid levels or flight performance, thus its function remains unknown.”](https://pubmed.ncbi.nlm.nih.gov/18062987/)
+The endogenous physiological response in Anopheles remains open. Kaufmann and Brown compared synthetic Anoga-AKH-I and Anoga-AKH-II in adult females. The carbohydrate mobilization and flight effect belonged to Anoga-AKH-I. [source: PMID:18062987 "Anoga-AKH-II had no effect on carbohydrate or lipid levels or flight performance, thus its function remains unknown."]
 
 ## Annotation coverage
 

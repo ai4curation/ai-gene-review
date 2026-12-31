@@ -5,21 +5,21 @@ lipl-4 (K04A8.5) encodes a lysosomal acid lipase in C. elegans with sequence and
 
 ## Core Pathway: LIPL-4 → LBP-8 → NHR-49/NHR-80
 
-The central discovery is that LIPL-4 generates lipid signaling molecules in the lysosome, which are then transported to the nucleus by the lipid chaperone LBP-8 to activate transcription factors NHR-49 and NHR-80 [PMID:25554789 "Lysosomal signaling molecules regulate longevity in Caenorhabditis elegans"].
+The central discovery is that LIPL-4 generates lipid signaling molecules in the lysosome, which are then transported to the nucleus by the lipid chaperone LBP-8 to activate transcription factors NHR-49 and NHR-80 [source: PMID:25554789 "Lysosomal signaling molecules regulate longevity in Caenorhabditis elegans"].
 
 ### Key lipid signals produced by LIPL-4:
 1. **Oleoylethanolamide (OEA)** - an N-acylethanolamine fatty acid derivative. OEA directly binds LBP-8 (with ~3x higher affinity than fatty acids) and NHR-80 (Kd ~7.8 µM). OEA supplementation extends lifespan [PMID:25554789].
-2. **Omega-6 PUFAs** (AA, DGLA) - these activate autophagy, extending lifespan [PMID:23392608 "omega-6 Polyunsaturated fatty acids extend life span through the activation of autophagy"].
+2. **Omega-6 PUFAs** (AA, DGLA) - these activate autophagy, extending lifespan [source: PMID:23392608 "omega-6 Polyunsaturated fatty acids extend life span through the activation of autophagy"].
 
 ## Enzymatic Activity
-- Triacylglycerol lipase (EC 3.1.1.3) [PMID:21906946 "Autophagy and lipid metabolism coordinately modulate life span"]
-- Lipid hydrolysis activity decreased in lipl-4(tm4417) loss-of-function at pH 4.5 but not pH 7.4 [PMID:25554789 "Lipid hydrolysis activity was decreased in lipl-4(tm4417) loss-of-function mutants at pH 4.5 but not at pH 7.4"]
+- Triacylglycerol lipase (EC 3.1.1.3) "Autophagy and lipid metabolism coordinately modulate life span" (PMID:21906946)
+- Lipid hydrolysis activity decreased in lipl-4(tm4417) loss-of-function at pH 4.5 but not pH 7.4 [source: PMID:25554789 "Lipid hydrolysis activity was decreased in lipl-4(tm4417) loss-of-function mutants at pH 4.5 but not at pH 7.4"]
 - Optimal at acidic pH (consistent with lysosomal function)
 
 ## Subcellular Localization
-- FLAG-tagged LIPL-4 localized to intestinal lysosomes [PMID:25554789 "FLAG-tagged LIPL-4 protein was localized to intestinal lysosomes"]
+- FLAG-tagged LIPL-4 localized to intestinal lysosomes [source: PMID:25554789 "FLAG-tagged LIPL-4 protein was localized to intestinal lysosomes"]
 - Also detected in cytoplasm [PMID:23392608]
-- Signal peptide required for lysosomal targeting and longevity effect [PMID:25554789 "Constitutive expression of LIPL-4 without the signal peptide (lipl-4 Tg no SP), which was not targeted to the lysosome, caused little extension of lifespan"]
+- Signal peptide required for lysosomal targeting and longevity effect [source: PMID:25554789 "Constitutive expression of LIPL-4 without the signal peptide (lipl-4 Tg no SP), which was not targeted to the lysosome, caused little extension of lifespan"]
 
 ## Longevity Function
 - Constitutive expression extends lifespan by ~55% [PMID:25554789]

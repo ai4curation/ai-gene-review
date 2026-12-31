@@ -5,15 +5,15 @@ Deep research: `rasp-deep-research-falcon.md` (falcon; the wrapper reported a 60
 ## Literature journal
 
 - ski encodes an acyltransferase required for Hh N-terminal palmitoylation
-  [PMID:11486055 "Hh proteins from ski mutant cells retain carboxyl-terminal cholesterol modification but lack amino-terminal palmitate modification"]
+  [source: PMID:11486055 "Hh proteins from ski mutant cells retain carboxyl-terminal cholesterol modification but lack amino-terminal palmitate modification"]
 - sit acts in Hh-producing cells
-  [PMID:11509241 "sit acts in the cells that produce Hh, but does not affect hh transcription, Hh cleavage, or the accumulation of Hh protein"]
+  [source: PMID:11509241 "sit acts in the cells that produce Hh, but does not affect hh transcription, Hh cleavage, or the accumulation of Hh protein"]
 - rasp is a segment-polarity gene; MBOAT homology
-  [PMID:11861468 "Molecular analysis reveals that rasp encodes a multipass transmembrane protein that has homology to a family of membrane bound O-acyl transferases."]
+  [source: PMID:11861468 "Molecular analysis reveals that rasp encodes a multipass transmembrane protein that has homology to a family of membrane bound O-acyl transferases."]
 - cmn (= rasp) acts independently of cholesterol modification
-  [PMID:11748147 "cmn regulates the activity of Hh in a manner that is independent of cholesterol modification"]
+  [source: PMID:11748147 "cmn regulates the activity of Hh in a manner that is independent of cholesterol modification"]
 - Spitz palmitoylation
-  [PMID:16459296 "In cultured cells, Rasp promotes palmitate addition to the N-terminal cysteine residue of Spitz"]
+  [source: PMID:16459296 "In cultured cells, Rasp promotes palmitate addition to the N-terminal cysteine residue of Spitz"]
 
 ## Curation decisions
 

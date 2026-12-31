@@ -18,40 +18,40 @@
 - 1320-residue trifunctional protein: N-terminal ribbon-helix-helix (RHH)
   DNA-binding domain, FAD-dependent proline dehydrogenase (PRODH) beta/alpha
   barrel, C-terminal NAD+-dependent P5C / L-glutamate gamma-semialdehyde
-  dehydrogenase (GSALDH, ALDH superfamily) [PMID:22040654 "The E. coli PutA polypeptide has 1320 residues with the DNA-binding, PRODH and P5CDH domains localized at residues 1-52, 261-612, and 650-1130, respectively"].
-- Oxidizes proline to glutamate in two steps [PMID:22040654 "performs the oxidation of proline to glutamate in two catalytic steps using separate proline dehydrogenase (PRODH) and Δ(1)-pyrroline-5-carboxylate (P5C) dehydrogenase domains"].
+  dehydrogenase (GSALDH, ALDH superfamily) [source: PMID:22040654 "The E. coli PutA polypeptide has 1320 residues with the DNA-binding, PRODH and P5CDH domains localized at residues 1-52, 261-612, and 650-1130, respectively"].
+- Oxidizes proline to glutamate in two steps [source: PMID:22040654 "performs the oxidation of proline to glutamate in two catalytic steps using separate proline dehydrogenase (PRODH) and Δ(1)-pyrroline-5-carboxylate (P5C) dehydrogenase domains"].
 - UniProt: "Oxidizes proline to glutamate for use as a carbon and nitrogen source"; "Also functions as a transcriptional repressor of the put operon" (CC FUNCTION, ECO:0000269).
 
 ## PRODH activity and electron acceptor
 
-- Purified PutA has both activities [PMID:1618807 "We showed copurification of proline and delta 1-pyrroline-5-carboxylate dehydrogenase activities"].
-- Membrane reconstitution: soluble vs membrane forms [PMID:6321477 "Soluble and membrane associated proline dehydrogenase differ in catalytic properties"; "The membrane-associated enzyme transfers electrons from L-proline to O2 via the respiratory chain, with coupled transmembrane proton translocation"].
-- Ubiquinone is the physiological acceptor [PMID:22040654 "the oxidation of proline is coupled to the reduction of ubiquinone (CoQ) by the PRODH domain"; "rapid equilibrium ping-pong mechanism with proline and ubiquinone binding at two distinct sites"].
-- PutA669 (residues 1-669) has PRODH but no P5CDH activity [PMID:12009917 "PutA(669) purifies as a dimer and has a PDH specific activity that is 4-fold higher than that of PutA"; "PutA(669) lacks P5CDH activity"].
-- Tyr540 mutants change proline/hydroxyproline specificity [PMID:19140736 "Mutation of Tyr540 increases the catalytic efficiency for hydroxyproline 3-fold and decreases the specificity for proline"].
-- FAD redox: [PMID:11294639 "an E(m)(E--FAD/E--FADH(2)) of --0.076 V for the two-electron reduction of PutA-bound FAD"].
+- Purified PutA has both activities [source: PMID:1618807 "We showed copurification of proline and delta 1-pyrroline-5-carboxylate dehydrogenase activities"].
+- Membrane reconstitution: soluble vs membrane forms [source: PMID:6321477 "Soluble and membrane associated proline dehydrogenase differ in catalytic properties"] [source: PMID:6321477 "The membrane-associated enzyme transfers electrons from L-proline to O2 via the respiratory chain, with coupled transmembrane proton translocation"].
+- Ubiquinone is the physiological acceptor [source: PMID:22040654 "the oxidation of proline is coupled to the reduction of ubiquinone (CoQ) by the PRODH domain"] [source: PMID:22040654 "rapid equilibrium ping-pong mechanism with proline and ubiquinone binding at two distinct sites"].
+- PutA669 (residues 1-669) has PRODH but no P5CDH activity [source: PMID:12009917 "PutA(669) purifies as a dimer and has a PDH specific activity that is 4-fold higher than that of PutA"] [source: PMID:12009917 "PutA(669) lacks P5CDH activity"].
+- Tyr540 mutants change proline/hydroxyproline specificity [source: PMID:19140736 "Mutation of Tyr540 increases the catalytic efficiency for hydroxyproline 3-fold and decreases the specificity for proline"].
+- FAD redox: [source: PMID:11294639 "an E(m)(E--FAD/E--FADH(2)) of --0.076 V for the two-electron reduction of PutA-bound FAD"].
 
 ## Transcriptional repression
 
-- [PMID:11294639 "PutA represses transcription of the putA and putP genes by binding to the control region DNA of the put regulon"].
-- DNA-binding domain mapped to residues 1-47, RHH; PutA90/PutA47 repress in vivo [PMID:15155740 "Cell-based transcriptional assays demonstrate that PutA90 functions as a transcriptional repressor in vivo"; "These results are consistent with the ribbon-helix-helix family of transcription factors"].
-- Operators: five GTTGCA sites [PMID:18586269 "Five operator sites, each containing the sequence motif 5'-GTTGCA-3', were identified using gel-shift analysis. Three of the sites are shown to be critical for repression of putA, whereas the two other sites are important for repression of putP"].
+- [source: PMID:11294639 "PutA represses transcription of the putA and putP genes by binding to the control region DNA of the put regulon"].
+- DNA-binding domain mapped to residues 1-47, RHH; PutA90/PutA47 repress in vivo [source: PMID:15155740 "Cell-based transcriptional assays demonstrate that PutA90 functions as a transcriptional repressor in vivo"] [source: PMID:15155740 "These results are consistent with the ribbon-helix-helix family of transcription factors"].
+- Operators: five GTTGCA sites [source: PMID:18586269 "Five operator sites, each containing the sequence motif 5'-GTTGCA-3', were identified using gel-shift analysis. Three of the sites are shown to be critical for repression of putA, whereas the two other sites are important for repression of putP"].
 
 ## Functional switching and localization
 
-- [PMID:28712849 "When the flavin cofactor is oxidized, EcPutA is cytosolic and functions as a transcriptional repressor of the put regulon via the N-terminal RHH domain."]
-- [PMID:28712849 "Reduction of the flavin by proline causes EcPutA to associate with the cytoplasmic membrane thereby enabling EcPutA to catalyze the proline:ubiquinone oxidoreductase reaction."]
-- PutA reconstitutes onto inverted membrane vesicles (cytoplasmic face outward) [PMID:1618807 "it could be reconstituted to inverted membrane vesicles, yielding proline dehydrogenase activity"].
-- Peripheral membrane protein; no TM segment [PMID:12009917 "a peripherally membrane-bound enzyme"].
-- Substrate channeling between PRODH and GSALDH sites in EcPutA [PMID:28712849 "The coupled PRODH-GSALDH activity of EcPutA is best described by a mechanism that includes a substrate channeling step"].
+- [source: PMID:28712849 "When the flavin cofactor is oxidized, EcPutA is cytosolic and functions as a transcriptional repressor of the put regulon via the N-terminal RHH domain."]
+- [source: PMID:28712849 "Reduction of the flavin by proline causes EcPutA to associate with the cytoplasmic membrane thereby enabling EcPutA to catalyze the proline:ubiquinone oxidoreductase reaction."]
+- PutA reconstitutes onto inverted membrane vesicles (cytoplasmic face outward) [source: PMID:1618807 "it could be reconstituted to inverted membrane vesicles, yielding proline dehydrogenase activity"].
+- Peripheral membrane protein; no TM segment [source: PMID:12009917 "a peripherally membrane-bound enzyme"].
+- Substrate channeling between PRODH and GSALDH sites in EcPutA [source: PMID:28712849 "The coupled PRODH-GSALDH activity of EcPutA is best described by a mechanism that includes a substrate channeling step"].
 
 ## Oligomeric state
 
-- Dimer [PMID:1618807 "the protein in our preparation was dimeric with a molecular mass of 293 kDa"]; domain-swapped dimer in PutA669 crystal structure [PMID:12514740 "The structure is a domain-swapped dimer"]; RHH residues 1-47 stabilize the dimer [PMID:15155740].
+- Dimer [source: PMID:1618807 "the protein in our preparation was dimeric with a molecular mass of 293 kDa"]; domain-swapped dimer in PutA669 crystal structure [source: PMID:12514740 "The structure is a domain-swapped dimer"]; RHH residues 1-47 stabilize the dimer [PMID:15155740].
 
 ## Oxidative stress
 
-- putA mutant more sensitive to oxidative stress; proline oxidation generates H2O2 that pre-adapts cells via OxyR/katG [PMID:25384482 "the putA mutant strain was significantly more sensitive to oxidative stress than the parental wild-type strain"; "Proline oxidative metabolism was shown to generate hydrogen peroxide"]. Indirect / physiological; non-core.
+- putA mutant more sensitive to oxidative stress; proline oxidation generates H2O2 that pre-adapts cells via OxyR/katG [source: PMID:25384482 "the putA mutant strain was significantly more sensitive to oxidative stress than the parental wild-type strain"] [source: PMID:25384482 "Proline oxidative metabolism was shown to generate hydrogen peroxide"]. Indirect / physiological; non-core.
 
 ## Curation judgments (summary)
 

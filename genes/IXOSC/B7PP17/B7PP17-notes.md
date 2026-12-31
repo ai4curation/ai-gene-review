@@ -28,7 +28,7 @@
 B7PP17 is a conserved anamorsin/Dre2 protein. UniProt/HAMAP predicts a
 cytosolic and mitochondrial intermembrane-space protein with a SAM-like
 N-terminal domain, two C-terminal Fe-S-binding sites, and twin Cx2C motifs:
-[file:IXOSC/B7PP17/B7PP17-uniprot.txt, "CC   -!- DOMAIN: The C-terminal domain binds 2 Fe-S clusters"].
+[source: file:IXOSC/B7PP17/B7PP17-uniprot.txt "DOMAIN: The C-terminal domain binds 2 Fe-S clusters"].
 
 The yeast and human primary literature supports the family-level assignment to
 an early cytosolic Fe-S assembly electron-transfer chain. Netz et al. showed
@@ -41,7 +41,7 @@ contacts the FMN-binding region for electron transfer
 [source: PMID:23596212 "the C-terminal region of anamorsin, containing the [2Fe-2S] redox center, transiently interacts through complementary charged residues with the FMN-binding site region of Ndor1 to perform electron transfer"].
 HAMAP predicts a second B7PP17 site-B [4Fe-4S] cluster, but the human Cx2C
 C-terminal domain was reported to bind [2Fe-2S]
-[PMID:21700214, "the C-terminal domain binds a [2Fe-2S] cluster through a previously unknown cysteine binding motif in Fe/S proteins"], so the site-B cluster type needs direct testing before proposing a new `GO:0051539` 4 iron, 4 sulfur cluster binding row on B7PP17.
+[source: PMID:21700214 "the C-terminal domain binds a [2Fe-2S] cluster through a previously unknown cysteine binding motif in Fe/S proteins"], so the site-B cluster type needs direct testing before proposing a new `GO:0051539` 4 iron, 4 sulfur cluster binding row on B7PP17.
 
 The mitochondrial intermembrane-space row is plausible because the predicted
 C-terminal twin Cx2C motif is a substrate motif for the MIA40-ERV1 disulfide

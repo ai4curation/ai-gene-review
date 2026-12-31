@@ -9,12 +9,12 @@ PMID:10930727), wbpD, wbpE.
 
 - WbpA is the first enzyme of the five-step WbpA-WbpB-WbpE-WbpD-WbpI pathway to
   UDP-D-ManNAc3NAcA, a precursor of the serotype O5 B-band O antigen
-  [PMID:18621892 "A five-enzyme biosynthetic pathway that requires WbpA, WbpB, WbpE, WbpD, and WbpI has been proposed for the production of this sugar in P. aeruginosa"].
+  [source: PMID:18621892 "A five-enzyme biosynthetic pathway that requires WbpA, WbpB, WbpE, WbpD, and WbpI has been proposed for the production of this sugar in P. aeruginosa"].
 - Purified His-WbpA is a UDP-GlcNAc 6-dehydrogenase (EC 1.1.1.136) using NAD+; product
   UDP-GlcNAcA confirmed by NMR; requires NH4+ or K+; trimer in solution
-  [PMID:15226302 "the data revealed that WbpA is a UDP-N-acetyl-D-glucosamine 6-dehydrogenase (EC 1.1.1.136), which uses NAD(+) as a coenzyme"].
+  [source: PMID:15226302 "the data revealed that WbpA is a UDP-N-acetyl-D-glucosamine 6-dehydrogenase (EC 1.1.1.136), which uses NAD(+) as a coenzyme"].
 - wbpA knockout loses B-band LPS
-  [PMID:10930727 "Specific knockout mutations in the putative UDP-D-N-acetylglucosamine (UDP-D-GlcNAc) epimerase gene, wbpI, or the putative UDP-D-N-acetylmannosamine dehydrogenase gene, wbpA, resulted in strains that no longer produced B-band lipopolysaccharide"];
+  [source: PMID:10930727 "Specific knockout mutations in the putative UDP-D-N-acetylglucosamine (UDP-D-GlcNAc) epimerase gene, wbpI, or the putative UDP-D-N-acetylmannosamine dehydrogenase gene, wbpA, resulted in strains that no longer produced B-band lipopolysaccharide"];
   restored by His-WbpA in trans (PMID:18621892 full text,
   "The wbpA knockout of P. aeruginosa PAO1 is devoid of B-band O antigen but still produces A-band O antigen in a variety of lengths.").
 - In PMID:18621892 the enzymes assayed by capillary electrophoresis were the B. pertussis

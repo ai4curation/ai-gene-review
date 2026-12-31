@@ -10,8 +10,8 @@ the TatB family by HAMAP MF_00237.
 
 - [source: file:PSEAE/tatB/tatB-uniprot.txt "Together with TatC, TatB is part of a receptor directly interacting with Tat signal peptides."]
 - [source: file:PSEAE/tatB/tatB-uniprot.txt "TatB may form an oligomeric binding site that transiently accommodates folded Tat precursor proteins before their translocation."]
-- `[file:PSEAE/tatB/tatB-uniprot.txt "The Tat system comprises two distinct complexes: a TatABC"]`
-- `[file:PSEAE/tatB/tatB-uniprot.txt "Cell inner membrane"]`, `Single-pass membrane protein`,
+- [source: file:PSEAE/tatB/tatB-uniprot.txt "The Tat system comprises two distinct complexes: a TatABC"]
+- [source: file:PSEAE/tatB/tatB-uniprot.txt "Cell inner membrane"], `Single-pass membrane protein`,
   and one TM segment (`FT   TRANSMEM        1..21`).
 - `PE   3: Inferred from homology` — no direct experimental evidence on the PAO1 protein
   itself. Noted because it bears on how much the IMP rows can carry, not used as support
@@ -46,8 +46,8 @@ PMID:16621825 (Voulhoux, Filloux & Schalk 2006) is the PseudoCAP source for both
 The cached entry is **abstract-only** (`full_text_available: false`) and the abstract names
 no individual tat gene — it speaks of "a tat mutant" throughout.
 
-- `[PMID:16621825 "However, in the tat mutant, no Pvd was produced."]`
-- `[PMID:16621825 "FpvA is correctly located in the outer membrane of a tat mutant and is fully functional for all steps of the iron uptake process"]`
+- [source: PMID:16621825 "However, in the tat mutant, no Pvd was produced."]
+- [source: PMID:16621825 "FpvA is correctly located in the outer membrane of a tat mutant and is fully functional for all steps of the iron uptake process"]
 
 So the evidence is a pathway-level export phenotype. It cannot distinguish which subunit
 contributes what, and it is the same paper PseudoCAP used for `tatA` and `tatC` — a

@@ -7,19 +7,14 @@ choline-sulfatase family signature [`betC-uniprot.txt`, "EC=3.1.6.6";
 "InterPro; IPR017785; Choline-sulfatase."]. The KT2440 genetic study found
 that a `betC` mutant accumulated intact choline-O-sulfate but could not use it
 as carbon or nitrogen, supporting a central role in utilization rather than
-uptake or osmoprotection [PMID:17116241, "This mutant still accumulated intact
-COS but failed to use this compound as carbon or nitrogen source."].
+uptake or osmoprotection [source: PMID:17116241 "This mutant still accumulated intact COS but failed to use this compound as carbon or nitrogen source."].
 
 Direct ortholog evidence comes from Sinorhizobium meliloti BetC (UniProt
 O69787): the gene encodes a choline sulfatase converting choline-O-sulfate, and
-more slowly phosphorylcholine, to choline [PMID:9736747, "a new gene (betC) was
-identified as encoding a choline sulfatase catalyzing the conversion of
-choline-O-sulfate and, at a lower rate, phosphorylcholine, into choline."].
+more slowly phosphorylcholine, to choline [source: PMID:9736747 "a new gene (betC) was identified as encoding a choline sulfatase catalyzing the conversion of choline-O-sulfate and, at a lower rate, phosphorylcholine, into choline."].
 
 The same Sinorhizobium choline sulfatase was subsequently characterized as a
-purified enzyme and by X-ray crystallography [PMID:29458126,
-"Sinorhizobium meliloti choline sulfatase (SmCS) efficiently catalyzes the
-hydrolysis of alkyl sulfate choline-O-sulfate"]. This provides a direct
+purified enzyme and by X-ray crystallography [source: PMID:29458126 "Sinorhizobium meliloti choline sulfatase (SmCS) efficiently catalyzes the hydrolysis of alkyl sulfate choline-O-sulfate"]. This provides a direct
 structural and kinetic exemplar for the exact BetC family assignment.
 
 PANTHER PTHR45953:SF1 is not used as an exact BetC selector because its official

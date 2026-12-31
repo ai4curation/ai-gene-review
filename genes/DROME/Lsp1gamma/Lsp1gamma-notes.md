@@ -5,10 +5,10 @@
 - UniProt: heterohexamer of alpha, beta, gamma; secreted, larval hemolymph.
 
 ## Literature
-- [PMID:410643 "Larval serum protein 1 is the major haemolymph protein just before puparium formation in Drosophila melanogaster."]
-- [PMID:410643 "It has been purified and characterised as a family of hexamers (molecular weight 450000-480000) of three immunologically related polypeptides"]
-- [PMID:6804227 "These observations show that the LSP-1 subunits are more closely related to each other than any is to LSP-2"]
-- [PMID:38851190 "preventing hexamerin stores enhances the growth of early-developing organs while compromising the emergence of late-forming ones, consequently altering body allometry"] (abstract only in cache)
+- [source: PMID:410643 "Larval serum protein 1 is the major haemolymph protein just before puparium formation in Drosophila melanogaster."]
+- [source: PMID:410643 "It has been purified and characterised as a family of hexamers (molecular weight 450000-480000) of three immunologically related polypeptides"]
+- [source: PMID:6804227 "These observations show that the LSP-1 subunits are more closely related to each other than any is to LSP-2"]
+- [source: PMID:38851190 "preventing hexamerin stores enhances the growth of early-developing organs while compromising the emergence of late-forming ones, consequently altering body allometry"] (abstract only in cache)
 
 ## Decisions
 - Core MF nutrient reservoir activity (own activity as stored protein), in_complex GO:0005616, location extracellular region.
@@ -16,6 +16,6 @@
 - No enzymatic or transport activity asserted; hexamerins lack the copper sites of hemocyanins/phenoloxidases.
 
 ## Deep research (falcon) additions
-- [file:DROME/Lsp1gamma/Lsp1gamma-deep-research-falcon.md "Silencing Lsp1a, Lsp1b, or Lsp1g markedly reduces the other Lsp1 transcripts"]
-- [file:DROME/Lsp1gamma/Lsp1gamma-deep-research-falcon.md "Single fat-body Lsp1g RNAi was not assigned a significant effect"]
+- [source: file:DROME/Lsp1gamma/Lsp1gamma-deep-research-falcon.md "Silencing Lsp1a, Lsp1b, or Lsp1g markedly reduces the other Lsp1 transcripts"]
+- [source: file:DROME/Lsp1gamma/Lsp1gamma-deep-research-falcon.md "Single fat-body Lsp1g RNAi was not assigned a significant effect"]
 - A 2016 muscle-attachment study reported Lsp1gamma RNAi muscle detachment (per Lsp1alpha deep research); not in GOA, not added.

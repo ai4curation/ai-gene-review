@@ -27,44 +27,23 @@ paper PMID:18304323, which is full text.
 - UniProt CC FUNCTION (ECO:0000269 to seven E. coli papers): "Catalyzes the transfer of the
   enolpyruvyl moiety of phosphoenolpyruvate (PEP) to the 5-hydroxyl of shikimate-3-phosphate
   (S3P) to produce enolpyruvyl shikimate-3-phosphate and inorganic phosphate."
-- Sixth enzyme of the shikimate pathway: [PMID:13129913 "AroA is the sixth enzyme of the
-  shikimate pathway leading to the synthesis of aromatic compounds in numerous
-  microorganisms and plants."]
+- Sixth enzyme of the shikimate pathway: [source: PMID:13129913 "AroA is the sixth enzyme of the shikimate pathway leading to the synthesis of aromatic compounds in numerous microorganisms and plants."]
 - Enolpyruvyl transfer is an addition-elimination reaction via a tetrahedral intermediate;
-  Asp313 is required for the elimination step: [PMID:13129913 "The structures depict the
-  tetrahedral reaction intermediate states of the enzymes and prove that, without the
-  aspartate side chain, the overall addition-elimination reaction in both enzymes is halted
-  after the addition step."] UniProt FT ACT_SITE 313 "Proton acceptor".
+  Asp313 is required for the elimination step: [source: PMID:13129913 "The structures depict the tetrahedral reaction intermediate states of the enzymes and prove that, without the aspartate side chain, the overall addition-elimination reaction in both enzymes is halted after the addition step."] UniProt FT ACT_SITE 313 "Proton acceptor".
 - Shares the enolpyruvyl transferase fold with MurA (UDP-GlcNAc enolpyruvyl transferase):
-  [PMID:13129913 "UDP-N-acetylglucosamine enolpyruvyl transferase (MurA) and
-  5-enolpyruvylshikimate-3-phosphate synthase (AroA) constitute the small enzyme family of
-  enolpyruvyl transferases, which catalyze the chemically unusual reaction of enolpyruvyl
-  transfer."]
-- Two-domain enzyme closing on S3P: [PMID:11171958 "The two-domain enzyme closes on ligand
-  binding, thereby forming the active site in the interdomain cleft."]
-- Purified as an active monomer from an overproducing strain: [PMID:6229418 "A simple method
-  for the purification of homogeneous enzyme in milligram quantities has been devised."]
+  [source: PMID:13129913 "UDP-N-acetylglucosamine enolpyruvyl transferase (MurA) and 5-enolpyruvylshikimate-3-phosphate synthase (AroA) constitute the small enzyme family of enolpyruvyl transferases, which catalyze the chemically unusual reaction of enolpyruvyl transfer."]
+- Two-domain enzyme closing on S3P: [source: PMID:11171958 "The two-domain enzyme closes on ligand binding, thereby forming the active site in the interdomain cleft."]
+- Purified as an active monomer from an overproducing strain: [source: PMID:6229418 "A simple method for the purification of homogeneous enzyme in milligram quantities has been devised."]
   Km S3P 3.5 uM, Km PEP 15 uM (UniProt, ECO:0000269|PubMed:6229418).
-- Shikimate can substitute (poorly) for S3P: [PMID:16225867 "The natural substrate of EPSP
-  synthase is shikimate-3-phosphate. However, this enzyme can also utilize shikimate as
-  substrate."] This is a substrate-analogue property, not a separate physiological activity.
-- Covalent inactivation by bromopyruvate at conserved Cys408/Lys411: [PMID:1899181
-  "bromopyruvate inactivated the enzyme by modifying Cys-408 and Lys-411, which are
-  conserved in all enzyme sequences studied to date."]
+- Shikimate can substitute (poorly) for S3P: [source: PMID:16225867 "The natural substrate of EPSP synthase is shikimate-3-phosphate. However, this enzyme can also utilize shikimate as substrate."] This is a substrate-analogue property, not a separate physiological activity.
+- Covalent inactivation by bromopyruvate at conserved Cys408/Lys411: [source: PMID:1899181 "bromopyruvate inactivated the enzyme by modifying Cys-408 and Lys-411, which are conserved in all enzyme sequences studied to date."]
 
 ## Glyphosate
 
-- Glyphosate binds in the PEP site: [PMID:11171958 "Glyphosate appears to occupy the binding
-  site of the second substrate of EPSP synthase (phosphoenol pyruvate), mimicking an
-  intermediate state of the ternary enzyme.substrates complex."]
-- Resistance mutations G96A [PMID:12430021 "The mutant enzyme is insensitive to glyphosate
-  with unaltered affinity for its first substrate, shikimate-3-phosphate (S3P), but displays
-  a 30-fold lower affinity for its second substrate, phosphoenolpyruvate (PEP)."], P101X
-  (PMID:17855366) and T97I/P101S (the GA21 maize mutation) [PMID:19211556 "The T97I/P101S
-  enzyme is essentially insensitive to glyphosate (K(i) = 2.4 mm) but maintains high
-  affinity for the substrate phosphoenolpyruvate (PEP) (K(m) = 0.1 mm)."]
-- Class I vs class II: [PMID:17958399 "The (R)-difluoromethyl and (R)-phosphonate analogues of
-  the TI are the most potent inhibitors of EPSPS described to date."]
+- Glyphosate binds in the PEP site: [source: PMID:11171958 "Glyphosate appears to occupy the binding site of the second substrate of EPSP synthase (phosphoenol pyruvate), mimicking an intermediate state of the ternary enzyme.substrates complex."]
+- Resistance mutations G96A [source: PMID:12430021 "The mutant enzyme is insensitive to glyphosate with unaltered affinity for its first substrate, shikimate-3-phosphate (S3P), but displays a 30-fold lower affinity for its second substrate, phosphoenolpyruvate (PEP)."], P101X
+  (PMID:17855366) and T97I/P101S (the GA21 maize mutation) [source: PMID:19211556 "The T97I/P101S enzyme is essentially insensitive to glyphosate (K(i) = 2.4 mm) but maintains high affinity for the substrate phosphoenolpyruvate (PEP) (K(m) = 0.1 mm)."]
+- Class I vs class II: [source: PMID:17958399 "The (R)-difluoromethyl and (R)-phosphonate analogues of the TI are the most potent inhibitors of EPSPS described to date."]
 
 All of the EXP rows on GO:0003866 come from these steady-state kinetic/structural studies of
 wild-type and mutant E. coli enzyme, which assay the S3P + PEP reaction directly.
@@ -84,8 +63,7 @@ wild-type and mutant E. coli enzyme, which assay the S3P + PEP reaction directly
 ## Location
 
 - Soluble, no signal peptide or TM segment. Detected in the cytosolic fraction of E. coli
-  MC4100 by LC-MS/MS: [PMID:18304323 "we identified 1103 proteins from the cytosolic fraction
-  of the Escherichia coli strain MC4100."] aroA is not named in the main text (the protein
+  MC4100 by LC-MS/MS: [source: PMID:18304323 "we identified 1103 proteins from the cytosolic fraction of the Escherichia coli strain MC4100."] aroA is not named in the main text (the protein
   list is supplementary), so the EcoCyc IDA rests on the dataset.
 
 ## GO term checks (cached GO via runoak)

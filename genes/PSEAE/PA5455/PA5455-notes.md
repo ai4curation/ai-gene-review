@@ -10,20 +10,13 @@ PE 4).
 
 - PA5455 (542 aa) is a predicted GT-B fold, GT4-family glycosyltransferase (Pfam
   PF13692 Glyco_trans_1_4; SUPFAM SSF53756; PANTHER PTHR46656:SF3) in the
-  pa5455-pa5459 operon beside the rmd-wbpZ CPA cluster [PMID:23341552 "Gene
-  sequence analysis indicated that pa5455 and pa5456 encode putative
-  glycosyltransferases."].
+  pa5455-pa5459 operon beside the rmd-wbpZ CPA cluster [source: PMID:23341552 "Gene sequence analysis indicated that pa5455 and pa5456 encode putative glycosyltransferases."].
 - Deletion of PA5455 (in-frame, nonpolar) abolishes CPA; complementation restores it
-  [PMID:23341552 "Mutation of either one of the two putative glycosyltransferase
-  genes, pa5455 and pa5456, completely abrogated CPA biosynthesis"].
+  [source: PMID:23341552 "Mutation of either one of the two putative glycosyltransferase genes, pa5455 and pa5456, completely abrogated CPA biosynthesis"].
 - Co-overexpression of PA5455 and PA5456 shortens CPA chains; the authors suggest a
-  chain-length-determining or chain-terminating role [PMID:23341552 "One or both of
-  the proteins encoded by these genes is therefore the best candidate for the
-  catalyst of the chain length-determining reaction."]. They speculate PA5455 and
+  chain-length-determining or chain-terminating role [source: PMID:23341552 "One or both of the proteins encoded by these genes is therefore the best candidate for the catalyst of the chain length-determining reaction."]. They speculate PA5455 and
   PA5456 may act as a complex, without data.
-- The paper's own summary of its evidence [PMID:23341552 "We have presented
-  evidence from genetic studies that the genes in the pa5455-pa5459 cluster are
-  involved in CPA biosynthesis in P. aeruginosa."]. Methods are RT-PCR, 5'-RACE,
+- The paper's own summary of its evidence [source: PMID:23341552 "We have presented evidence from genetic studies that the genes in the pa5455-pa5459 cluster are involved in CPA biosynthesis in P. aeruginosa."]. Methods are RT-PCR, 5'-RACE,
   EMSA with E. coli RNA polymerase, promoter-trap beta-galactosidase assays,
   deletion mutants and arabinose-induced overexpression. No glycosyltransferase
   assay, no purified PA5455/PA5456.

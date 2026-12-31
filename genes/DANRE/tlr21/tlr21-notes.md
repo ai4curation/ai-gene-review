@@ -11,7 +11,7 @@ tlr21 (synonym TLR21.1), cross-referenced to RefSeq NP_001186264, GeneID 402884 
 ZFIN ZDB-GENE-040220-4. NCBI gene 402884 is "tlr21 toll-like receptor 21" on
 chromosome 16, so this is the right gene, and the length matches the
 receptor characterised in the literature
-[PMID:24282308 "zebTLR21 contains 989 amino acid residues"]. PANTHER subfamily PTHR24365:SF545, shared with chicken TLR21.
+[source: PMID:24282308 "zebTLR21 contains 989 amino acid residues"]. PANTHER subfamily PTHR24365:SF545, shared with chicken TLR21.
 
 The entry's DE line carries `EC=3.2.2.6`, inherited from the RefSeq record; this is
 the source of a spurious enzymatic GO annotation, discussed below.
@@ -20,25 +20,25 @@ the source of a spurious enzymatic GO annotation, discussed below.
 
 - Zebrafish TLR21 is a CpG-DNA receptor with its own sequence preference, distinct
   from that of zebrafish TLR9:
-  [PMID:24282308 "zebTLR21 responded preferentially to CpG-ODN with GTCGTT motifs"],
+  [source: PMID:24282308 "zebTLR21 responded preferentially to CpG-ODN with GTCGTT motifs"],
   whereas zebTLR9 has a broader profile. Specificity is a property of the ectodomain:
-  [PMID:24282308 "the ectodomains of these two TLRs determine their ligand recognition"].
+  [source: PMID:24282308 "the ectodomains of these two TLRs determine their ligand recognition"].
 - It does not respond to the ligands of other TLRs — poly(I:C), flagellin,
   Pam3CSK4, lipopolysaccharide and the TLR7/8 agonists were all tested and did not
   activate cells expressing it.
 - It is an intracellular receptor:
-  [PMID:24282308 "The majority of that zebTLR9 and zebTLR21 was localized in the endoplasmic reticulum"],
+  [source: PMID:24282308 "The majority of that zebTLR9 and zebTLR21 was localized in the endoplasmic reticulum"],
   its activation is blocked by chloroquine, and it binds and is regulated by
   UNC93B1, with acidic residues in its juxtamembrane region required for that
   interaction.
 - Functionally the two receptors cooperate in vivo:
-  [PMID:24282308 "These results suggest that zebTLR9 and zebTLR21 cooperatively mediate the antimicrobial"]
-  [PMID:24282308 "activities of CpG-ODN"], with CpG oligodeoxynucleotides that
+  [source: PMID:24282308 "These results suggest that zebTLR9 and zebTLR21 cooperatively mediate the antimicrobial"]
+  [source: PMID:24282308 "activities of CpG-ODN"], with CpG oligodeoxynucleotides that
   activate both inducing more cytokine production and giving better protection
   against *Edwardsiella tarda* than those that activate TLR9 alone.
 - Expression is highest in immune organs and is induced by immunostimulants:
-  [PMID:22729906 "Up to a 3-fold increase in tlr21 and tlr22"]
-  [PMID:22729906 "expression was detected in larvae exposed to immunostimulants such as"]
+  [source: PMID:22729906 "Up to a 3-fold increase in tlr21 and tlr22"]
+  [source: PMID:22729906 "expression was detected in larvae exposed to immunostimulants such as"]
   lipopolysaccharide, peptidoglycan or poly I:C. That is transcript-level evidence
   only.
 
@@ -89,7 +89,7 @@ localisation with ER-to-endosome trafficking via UNC93B1; functional analogy to 
 TLR9 without orthology; and cooperative CpG surveillance with TLR9 in the same animal.
 
 Most usefully, it reaches the same verdict on the enzymatic row that this review removed:
-[file:DANRE/tlr21/tlr21-deep-research-falcon.md "The EC number 3.2.2.6 assigned to F1QMN8 in UniProt appears to be an annotation error"].
+[source: file:DANRE/tlr21/tlr21-deep-research-falcon.md "The EC number 3.2.2.6 assigned to F1QMN8 in UniProt appears to be an annotation error"].
 That is now cited on the GO:0061809 REMOVE row as concurrence; the argument itself still
 rests on the UniProt family statement about TIR-domain NADase activity and on the absence of
 any enzymatic report for a TLR21.
@@ -99,7 +99,7 @@ One addition taken up, as a question rather than an annotation:
 - **Adaptor usage for this receptor is genuinely unresolved.** The report sets out two
   incompatible models in the comparative literature, a MyD88-associated one and a
   TRIF-exclusive one proposed for fish TLR21, and states that
-  [file:DANRE/tlr21/tlr21-deep-research-falcon.md "No zebrafish-specific TLR21 adaptor knockout, co-immunoprecipitation, or complementation experiment was identified in the reviewed literature"].
+  [source: file:DANRE/tlr21/tlr21-deep-research-falcon.md "No zebrafish-specific TLR21 adaptor knockout, co-immunoprecipitation, or complementation experiment was identified in the reviewed literature"].
   The review never asserted an adaptor, so nothing needed correcting, but the ambiguity is
   worth recording because it bounds which downstream process terms could ever be annotated.
   Added as a suggested question.

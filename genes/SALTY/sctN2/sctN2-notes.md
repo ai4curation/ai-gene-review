@@ -7,36 +7,36 @@ EPEC EscN.
 ## Direct experimental evidence on this protein
 
 - Purified enzyme hydrolyses ATP; the catalytically dead R192G variant (DCCD-box arginine) does not.
-  [PMID:24722491 "Purified SsaN-Myc-His6 hydrolyzed ATP in a linear, time-dependent manner with a mean ATPase activity of 0.36"]
+  [source: PMID:24722491 "Purified SsaN-Myc-His6 hydrolyzed ATP in a linear, time-dependent manner with a mean ATPase activity of 0.36"]
   Km(ATP) = 0.81 mM; activity rises non-linearly with protein concentration (cooperative, ring-forming ATPase).
-- Required for SPI-2 secretion: [PMID:24722491 "SseB secretion from the ssaN mutant strain was undetectable"];
+- Required for SPI-2 secretion: [source: PMID:24722491 "SseB secretion from the ssaN mutant strain was undetectable"];
   translocation of SseJ into HeLa cells is lost in the mutant and restored by complementation, but not by
   R192G, tying the secretion role to catalysis.
-- Chaperone-cargo release: [PMID:24722491 "our results indicate that SsaN releases the translocator protein SseB from the T3SS-2 specific chaperone SsaE in an ATP-dependent manner"];
+- Chaperone-cargo release: [source: PMID:24722491 "our results indicate that SsaN releases the translocator protein SseB from the T3SS-2 specific chaperone SsaE in an ATP-dependent manner"];
   no release with ATPgammaS or with R192G, although R192G still binds SsaE.
-- Binds SPI-2 chaperones [PMID:24722491 "Therefore, we next examined for interactions between SsaN and the T3SS-2 specific chaperones SsaE, SseA, SscA, and SscB"]
+- Binds SPI-2 chaperones [source: PMID:24722491 "Therefore, we next examined for interactions between SsaN and the T3SS-2 specific chaperones SsaE, SseA, SscA, and SscB"]
   (H9L4A0 SsaE, O84944 SseA, H9L426 SscA, H9L491 SscB), and the multicargo chaperone SrcA via a discrete
-  C-terminal module [PMID:25035427 "The C-terminal region of T3SS ATPases mediates binding with multiple contact points along the chaperone."]
+  C-terminal module [source: PMID:25035427 "The C-terminal region of T3SS ATPases mediates binding with multiple contact points along the chaperone."]
 - Sorting-platform/C-ring partners: SsaK/SctL2 (P74853, FliH/YscL-like stator) and SsaQ (P74860, FliN/YscQ-like)
-  [PMID:24722491 "SsaN interacted with SsaK and SsaQ to form the C ring complex"].
+  [source: PMID:24722491 "SsaN interacted with SsaK and SsaQ to form the C ring complex"].
 - Localisation: soluble plus peripheral inner-membrane pool under SPI-2-inducing LPM pH 5.8
-  [PMID:24722491 "were detected in both the soluble and membrane fractions"]; membrane association is
-  independent of SsaK/SsaQ [PMID:24722491 "These results indicated that SsaN could associate with the membrane regardless of the presence of the other ATPase-associated components."].
+  [source: PMID:24722491 "were detected in both the soluble and membrane fractions"]; membrane association is
+  independent of SsaK/SsaQ [source: PMID:24722491 "These results indicated that SsaN could associate with the membrane regardless of the presence of the other ATPase-associated components."].
   No transmembrane segment in the sequence.
-- Structure: 2.1 A crystal structure, PDB 4NPH [PMID:25035427 "crystal structure of the Salmonella enterica SPI-2-encoded ATPase, SsaN"];
-  hexamer modelled on F1 [PMID:25035427 "SsaN homologues have been shown to exist as hexamers"].
-- Virulence: mixed mouse infection CI drops to ~0.05 [PMID:24722491 "The CI value of the wild-type strain versus the ssaN mutant strain was significantly reduced to 0.047"];
+- Structure: 2.1 A crystal structure, PDB 4NPH [source: PMID:25035427 "crystal structure of the Salmonella enterica SPI-2-encoded ATPase, SsaN"];
+  hexamer modelled on F1 [source: PMID:25035427 "SsaN homologues have been shown to exist as hexamers"].
+- Virulence: mixed mouse infection CI drops to ~0.05 [source: PMID:24722491 "The CI value of the wild-type strain versus the ssaN mutant strain was significantly reduced to 0.047"];
   chaperone-docking mutants that retain ATPase activity are also attenuated [PMID:25035427].
 
 ## Why the ATP-synthase / proton-transport terms are wrong here
 
 - SctN/FliI ATPases are paralogs of the F1 beta subunit but have no Fo partner and no proton channel;
   the flagellar enzyme is insensitive to F-, V- and P-type inhibitors
-  [PMID:8943245 "The activity was not affected by inhibitors of the F-, V- or P-type ATPases"].
+  [source: PMID:8943245 "The activity was not affected by inhibitors of the F-, V- or P-type ATPases"].
 - For injectisomes as for flagella, the proton motive force is what drives translocation across the inner
   membrane, through the export gate, not through the ATPase
-  [PMID:25701111 "the pmf therefore the primary fuel for secretion via the T3SS"],
-  [PMID:25701111 "Collapsing the pmf abolishes protein export via T3SS."]. Dependence of the system on the
+  [source: PMID:25701111 "the pmf therefore the primary fuel for secretion via the T3SS"],
+  [source: PMID:25701111 "Collapsing the pmf abolishes protein export via T3SS."]. Dependence of the system on the
   pmf is not proton transport by SsaN.
 - IBA rows (GO_REF:0000033, GO:0046933 and GO:0045259) come from PANTHER node PTN008558586. In the cached
   PAINT table (`interpro/panther/PTHR15184/PTHR15184-paint.tsv`) that node carries both IBDs, seeded only by

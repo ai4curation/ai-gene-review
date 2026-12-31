@@ -6,11 +6,8 @@ Peptide methionine (S)-sulfoxide reductase MsrA (HAMAP MF_01401, PMSR Pfam).
 
 - Romsang et al. 2013 (full text cached, PMC3719549): msrA is constitutively and
   highly expressed; msrB is oxidant-inducible. msrA mutants are less resistant to
-  NaOCl and H2O2 [PMID:23687271 "rendered the mutants less resistant than the
-  parental PAO1 strain to oxidants such as NaOCl"], and plasmid msrA fully
-  complements [PMID:23687271 "pBBR msrA and pBBR msrB plasmids fully complemented
-  the NaOCl-sensitive phenotypes of msrA and msrB mutants to resistance levels
-  attained by the parental strain"]. msrA mutants are paradoxically more
+  NaOCl and H2O2 [source: PMID:23687271 "rendered the mutants less resistant than the parental PAO1 strain to oxidants such as NaOCl"], and plasmid msrA fully
+  complements [source: PMID:23687271 "pBBR msrA and pBBR msrB plasmids fully complemented the NaOCl-sensitive phenotypes of msrA and msrB mutants to resistance levels attained by the parental strain"]. msrA mutants are paradoxically more
   paraquat resistant, and msrA/msrB mutants are attenuated in a Drosophila model.
   The paper does not assay Msr enzyme activity; the MF rows rest on family
   (IBA/IEA) inference, which is strong for MsrA.

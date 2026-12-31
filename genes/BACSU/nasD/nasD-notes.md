@@ -38,4 +38,4 @@ The previous NADP-binding ACCEPT rationale also relied on the minor signal. Its 
 
 ## Module completion pass, 2026-11-03
 
-Resolved the remaining UNDECIDED row so the review can be COMPLETE for the bacterial assimilatory nitrate reduction module. GO:0050661 NADP binding (InterPro IEA): UNDECIDED -> MODIFY to GO:0051287 NAD binding. The native enzyme is NADH-dependent [PMID:9765565 "Activity with NADPH was less than 10% of that with NADH."]; the weak NADPH signal in extract is not independent evidence of NADP binding. Consistent with E. coli NirB and NasB.
+Resolved the remaining UNDECIDED row so the review can be COMPLETE for the bacterial assimilatory nitrate reduction module. GO:0050661 NADP binding (InterPro IEA): UNDECIDED -> MODIFY to GO:0051287 NAD binding. The native enzyme is NADH-dependent [source: PMID:9765565 "Activity with NADPH was less than 10% of that with NADH."]; the weak NADPH signal in extract is not independent evidence of NADP binding. Consistent with E. coli NirB and NasB.

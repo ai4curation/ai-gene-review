@@ -3,8 +3,7 @@
 - Fetched Q21693 (Swiss-Prot IF4E2_CAEEL, WBGene00002060, GeneID 180393): matches requested.
 - Literature compiled in ife-2-deep-research-manual.md (no deep-research API).
 - Key decisions:
-  - Core MF: m7G cap binding + TMG cap binding [PMID:9553113 "binding of IFE-1 and IFE-2
-    to m7GTP-Sepharose was inhibited by m32,2,7GTP"]; translation initiation factor activity;
+  - Core MF: m7G cap binding + TMG cap binding [source: PMID:9553113 "binding of IFE-1 and IFE-2 to m7GTP-Sepharose was inhibited by m32,2,7GTP"]; translation initiation factor activity;
     BP translational initiation; CC cytoplasm, eIF4F complex (IBA).
   - RNA binding (IEA InterPro) -> MODIFY to the two cap-binding terms (is_a RNA cap binding
     is_a RNA binding, checked with OAK).
@@ -28,6 +27,6 @@ The two positive regulation of translation (GO:0045727, IMP) rows are now ACCEPT
 translational initiation, and their WRONG_TERM source defects are withdrawn. PMID:20530576 (full text)
 shows IFE-2 is needed for the temperature-dependent polysome shift of msh-4/him-14, msh-5 and spo-11
 mRNAs and the matching rise in MSH-5 protein at 25 C, while gpd-3 and zhp-3 mRNAs do not shift
-[PMID:20530576 "These results indicate that efficient translation of spo-11, msh-4/him-14, msh-5 and zhp-3 mRNAs at 25°C depends on the presence of IFE-2."].
+[source: PMID:20530576 "These results indicate that efficient translation of spo-11, msh-4/him-14, msh-5 and zhp-3 mRNAs at 25°C depends on the presence of IFE-2."].
 That mRNA-selective upregulation is what GO:0045727 describes, so the claim holds even though the two
 rows' own papers report only reduced bulk synthesis. GO:0045727 is added to the third core function.

@@ -16,11 +16,11 @@ fusB is one of two EF-G paralogs in S. coelicolor. In bacteria that have undergo
 
 ### Evidence from EF-G2 paralogs in other organisms
 
-1. **Borrelia burgdorferi** [PMID:20132446 "EF-G1 is a translocase, while EF-G2 is an exclusive recycling factor"]: Two EF-G paralogs divide labor - EF-G1 for translocation, EF-G2 exclusively for ribosome recycling. EF-G2 does not require GTP hydrolysis for ribosome disassembly when IF-3 is present.
+1. **Borrelia burgdorferi** [source: PMID:20132446 "EF-G1 is a translocase, while EF-G2 is an exclusive recycling factor"]: Two EF-G paralogs divide labor - EF-G1 for translocation, EF-G2 exclusively for ribosome recycling. EF-G2 does not require GTP hydrolysis for ribosome disassembly when IF-3 is present.
 
-2. **Bacteroides thetaiotaomicron** [PMID:36472247 "EF-G2's singular ability to sustain protein synthesis, albeit at slow rates, is crucial for bacterial gut colonization"]: EF-G2 supports translocation WITHOUT GTP hydrolysis. Accumulates during carbon starvation. Contains a unique 26-residue region responsible for absence of GTPase activity.
+2. **Bacteroides thetaiotaomicron** [source: PMID:36472247 "EF-G2's singular ability to sustain protein synthesis, albeit at slow rates, is crucial for bacterial gut colonization"]: EF-G2 supports translocation WITHOUT GTP hydrolysis. Accumulates during carbon starvation. Contains a unique 26-residue region responsible for absence of GTPase activity.
 
-3. **Mycobacterium smegmatis** [PMID:40569974 "mycobacterial EF-G2 acts as a translation repressor during nutrient starvation"]: EF-G2 lacks ribosome-dependent GTPase activity. Two copies of EF-G2 can bind the 50S subunit, preventing 70S formation. Acts as anti-associator during starvation.
+3. **Mycobacterium smegmatis** [source: PMID:40569974 "mycobacterial EF-G2 acts as a translation repressor during nutrient starvation"]: EF-G2 lacks ribosome-dependent GTPase activity. Two copies of EF-G2 can bind the 50S subunit, preventing 70S formation. Acts as anti-associator during starvation.
 
 4. **Human mitochondria** (GFM2/EF-G2, Q969S9): Mitochondrial ribosome-releasing factor that mediates ribosome disassembly during translation termination. Works with MRRF.
 

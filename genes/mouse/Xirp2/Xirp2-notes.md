@@ -26,17 +26,17 @@ which were cached.
 - Actin filament binding is shown directly for Xin repeats, and "Human XIRP2 contains 28 Xin repeats with
   properties identical to those of Xin" [PMID:15454575]. No co-sedimentation assay on the mouse Xirp2 protein
   itself was found. The mouse data are localization to actin structures and loss-of-function actin
-  disorganization [PMID:25772365 "In Xirp2−/− stereocilia, however, filament spacing was less regular, with numerous gaps and disordered regions"].
+  disorganization [source: PMID:25772365 "In Xirp2−/− stereocilia, however, filament spacing was less regular, with numerous gaps and disordered regions"].
 
 ### Experimentally established in mouse (reference set for transfer)
 
-- Z disc/costamere localization and binding to alpha-actinin-2 [PMID:17046827 "interacts with the sarcomeric Z-disc protein, alpha-actinin-2"].
+- Z disc/costamere localization and binding to alpha-actinin-2 [source: PMID:17046827 "interacts with the sarcomeric Z-disc protein, alpha-actinin-2"].
 - Intercalated disc localization, and the requirement for disc maturation and terminal N-cadherin/Xirp1 localization
-  [PMID:20360251 "These results suggest that mXinβ is essential for promoting and maintaining the localization of adherens junctional components and mXinα to the mature intercalated discs."].
+  [source: PMID:20360251 "These results suggest that mXinβ is essential for promoting and maintaining the localization of adherens junctional components and mXinα to the mature intercalated discs."].
 - Co-IP with Nav1.5 and Kv1.5 from heart lysate; conduction defects in the knockout [PMID:29306897].
 - Stereocilia, cuticular plate and hair-cell junction localization; isoforms are distributed differently [PMID:25772365, PMID:25653358, PMID:37294664].
 - Short (LIM/CTD) isoform: recruited to noise-induced F-actin gaps, and its CTD pulls down monomeric gamma-actin (G13R)
-  [PMID:37294664 "The C-terminal domain (CTD) of XIRP2 is sufficient to pull down monomeric γ-actin."]. This is
+  [source: PMID:37294664 "The C-terminal domain (CTD) of XIRP2 is sufficient to pull down monomeric γ-actin."]. This is
   isoform-specific. The bovine E1BL04 model reportedly lacks the C-terminal LIM region, so this function should
   not be transferred to E1BL04.
 

@@ -27,7 +27,7 @@ Checks performed in this review (live UniProt/NCBI queries, 2026-10-28):
   reviewed accessions are the large and small subunits of one operon in one strain.
 - PDB `1E3D` is the heterodimeric enzyme from this strain; Q9L868 maps to chains
   B/D (residues 2–543) [UniProtKB:Q9L868 `DR PDB; 1E3D; X-ray; 1.80 A; B/D=2-543.`].
-  The structure paper is [PMID:11191224 "The primary and three-dimensional structures of a [NiFe] hydrogenase isolated from D. desulfitricans ATCC 27774 were determined, by nucleotide analysis and single-crystal X-ray crystallography."]
+  The structure paper is [source: PMID:11191224 "The primary and three-dimensional structures of a [NiFe] hydrogenase isolated from D. desulfitricans ATCC 27774 were determined, by nucleotide analysis and single-crystal X-ray crystallography."]
   (the species is misspelled in the published abstract).
 
 ## Function
@@ -41,10 +41,10 @@ the external redox partner
 [UniProtKB:P13061 `COFACTOR: Name=[4Fe-4S] cluster ... Note=Binds 2 [4Fe-4S] clusters.`;
 `COFACTOR: Name=[3Fe-4S] cluster ... Note=Binds 1 [3Fe-4S] cluster.`].
 The structural work on this very enzyme shows the cluster chain running up to the
-[NiFe] centre [PMID:11191224 "the [4Fe-4S] cluster nearest the [NiFe] centre has been modified [4Fe-3S-3O] by loss of one sulfur atom and inclusion of three oxygen atoms"]
+[NiFe] centre [source: PMID:11191224 "the [4Fe-4S] cluster nearest the [NiFe] centre has been modified [4Fe-3S-3O] by loss of one sulfur atom and inclusion of three oxygen atoms"]
 and identifies the physiological acceptor as the tetrahaem cytochrome c3, docking
 at the **distal [4Fe-4S] cluster of the small subunit**
-[PMID:11191224 "The lowest energy docking solutions were found to correspond to an interaction between the haem IV region in tetrahaem cytochrome c3 with the distal [4Fe-4S] cluster in [NiFe] hydrogenase."].
+[source: PMID:11191224 "The lowest energy docking solutions were found to correspond to an interaction between the haem IV region in tetrahaem cytochrome c3 with the distal [4Fe-4S] cluster in [NiFe] hydrogenase."].
 
 Therefore, for the small subunit:
 
@@ -101,9 +101,9 @@ The Pd(II)-reduction evidence itself remains indirect for either subunit:
 Lloyd et al. used *D. desulfuricans* ATCC 29577 (a different strain) and inferred
 hydrogenase involvement from H2 dependence and Cu2+ pretreatment, explicitly noting
 that no deletion mutants were available
-[PMID:9797331 "the lack of molecular genetic studies on D. desulfuricans makes confirmation with specific deletion mutants difficult, but the involvement of hydrogenase activity is strongly implicated"],
+[source: PMID:9797331 "the lack of molecular genetic studies on D. desulfuricans makes confirmation with specific deletion mutants difficult, but the involvement of hydrogenase activity is strongly implicated"],
 and Mikheenko et al. worked in *D. fructosivorans*
-[PMID:18689514 "Wild-type Desulfovibrio fructosivorans and three hydrogenase-negative mutants reduced Pd(II) to Pd(0)."].
+[source: PMID:18689514 "Wild-type Desulfovibrio fructosivorans and three hydrogenase-negative mutants reduced Pd(II) to Pd(0)."].
 No GO annotation of metal (Pd/U/Tc) reduction is proposed for either subunit here:
 no experiment localises Pd(II) reduction to this enzyme, and a hydrogenase reducing
 a soluble metal ion non-specifically is not evidence that it executes a

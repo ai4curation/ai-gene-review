@@ -3,7 +3,7 @@
 - UniProt Q62962 (Swiss-Prot), RGD:2017, GeneID 25364; fetch-gene resolved the expected accession.
 - Deep-research API unavailable; manual synthesis in Asic2-deep-research-manual.md.
 - PMID:19074149 (Li, Yang, Canessa 2009) mainly mutates rat ASIC1; for ASIC2a it reports only
-  that mutating the conserved Tyr/Trp pair abolishes function [PMID:19074149 "Substitution of either one the aromatic residues by Ala or Gly in rat ASIC2a and ASIC3 also produced non-functional channels."].
+  that mutating the conserved Tyr/Trp pair abolishes function [source: PMID:19074149 "Substitution of either one the aromatic residues by Ala or Gly in rat ASIC2a and ASIC3 also produced non-functional channels."].
   Residue numbers 72/288 refer to ASIC1 numbering, not Q62962.
 - Core function: proton (pH)-gated, Na+-selective channel subunit (GO:0160125), plasma membrane,
   Na+ transmembrane transport; ASIC2b is a modulatory subunit only.

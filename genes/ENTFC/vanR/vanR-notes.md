@@ -36,15 +36,15 @@ Sources checked:
 VanR is the response regulator of the pair, a two-domain OmpR-subclass protein:
 a receiver domain phosphorylated on Asp53 and a winged-helix DNA-binding domain.
 
-[PMID:1556077 "VanR was a transcriptional activator related to response regulators of the OmpR subclass."]
-[PMID:1556077 "Analysis of transcriptional fusions with a reporter gene and RNA mapping indicated that the VanR-VanS two-component regulatory system activates a promoter used for cotranscription of the vanH, vanA, and vanX resistance genes."]
+[source: PMID:1556077 "VanR was a transcriptional activator related to response regulators of the OmpR subclass."]
+[source: PMID:1556077 "Analysis of transcriptional fusions with a reporter gene and RNA mapping indicated that the VanR-VanS two-component regulatory system activates a promoter used for cotranscription of the vanH, vanA, and vanX resistance genes."]
 
 Its phosphorylation state is set by VanS in both directions:
-[PMID:8494882 "32P-PhosphoMBP-VanS transferred the phosphoryl group to VanR."]
-[PMID:8494882 "32P-Phospho VanR showed chemical stability anticipated for an aspartyl phosphate and was relatively stable to hydrolysis (t1/2 = 10-12 h)."]
-[PMID:30677074 "In the absence of vancomycin, VanS dephosphorylates VanR, thereby maintaining it in a transcriptionally inactive state."]
+[source: PMID:8494882 "32P-PhosphoMBP-VanS transferred the phosphoryl group to VanR."]
+[source: PMID:8494882 "32P-Phospho VanR showed chemical stability anticipated for an aspartyl phosphate and was relatively stable to hydrolysis (t1/2 = 10-12 h)."]
+[source: PMID:30677074 "In the absence of vancomycin, VanS dephosphorylates VanR, thereby maintaining it in a transcriptionally inactive state."]
 and the relay is specific rather than promiscuous:
-[PMID:8664263 "A KM of 3 microM was estimated for VanR, leading to a 10(4)-fold preference in kxfer/KM for phosphotransfer to VanR compared to PhoB."]
+[source: PMID:8664263 "A KM of 3 microM was estimated for VanR, leading to a 10(4)-fold preference in kxfer/KM for phosphotransfer to VanR compared to PhoB."]
 
 UniProt adds the DNA side from PMID:8161518: VanR binds the promoter regions of
 vanH and vanR, and phosphorylation increases that binding affinity

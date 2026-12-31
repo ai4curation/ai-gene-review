@@ -29,8 +29,7 @@ ortholog MPN320 (PMID:20860090, abstract only).
   the UniProt sequence). Arg21 (dUMP, other chain) and Asn51 (mTHF) also present.
 - So this is the classical folate-dependent ThyA (EC 2.1.1.45), not the flavin-dependent
   ThyX. Note that M. mycoides SC and Ureaplasma parvum lack both thyA and thyX and have an
-  unrelated flavin-dependent TS [PMID:20413228 "No homologs to either thyA or thyX have
-  been identified in the U. parvum and M. mycoides subsp. mycoides SC genomes."]; M.
+  unrelated flavin-dependent TS [source: PMID:20413228 "No homologs to either thyA or thyX have been identified in the U. parvum and M. mycoides subsp. mycoides SC genomes."]; M.
   genitalium, like M. pneumoniae and M. gallisepticum, keeps thyA.
 
 ## Folate supply: can ThyA work in M. genitalium?
@@ -44,8 +43,7 @@ UniProt REST API, organism 243273):
 - MG394 glyA (P47634), serine hydroxymethyltransferase (methylene-THF from serine).
 - MG013 folD (P47259), bifunctional methylene-THF dehydrogenase/cyclohydrolase.
 
-Mycoplasmas do not make folate de novo [PMID:30642935 "mycoplasmas lack a cell wall and
-do not synthesize folic acid"], so the folate pool must be imported from host/medium (SP-4
+Mycoplasmas do not make folate de novo [source: PMID:30642935 "mycoplasmas lack a cell wall and do not synthesize folic acid"], so the folate pool must be imported from host/medium (SP-4
 contains serum and yeast extract). The thyA-folA-glyA set is a complete
 methylene-THF/DHF cycle, so the ThyA reaction is metabolically feasible and the
 dTMP-biosynthesis annotations are coherent. No experiment shows the folate pool or the

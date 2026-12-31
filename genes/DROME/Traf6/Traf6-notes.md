@@ -36,44 +36,31 @@ FlyBase and PAINT rows (49 rows).
 ## Biochemistry and partners
 
 - Domain architecture like mammalian TRAF6: N-terminal RING, zinc fingers, coiled coil, C-terminal
-  MATH/TRAF domain [PMID:11447260 "Drosophila tumor necrosis factor receptor-associated factor 2
-  (dTRAF2), a homologue of human TRAF6, physically and functionally interacts with Pelle, and is
-  phosphorylated by Pelle in vitro."]. Liu et al. found the Msn kinase binds DTRAF1, not this protein
-  [PMID:10021364 "Msn specifically binds the TRAF domain of DTRAF1 but not that of DTRAF2."].
-- Receptor binding: Wengen [PMID:12894227 "Wengen, which is a type I membrane protein that can
-  physically interact with the recently described TRAF2 homolog dTRAF2"]; Grindelwald (IntAct IPI,
-  PMID:25874673) [PMID:33824334 "We recently identified a second Drosophila TNFR, Grnd, which interacts
-  with both Egr and Traf2 and mediate Egr pro-apoptotic functions"]. Notch intracellular domain
+  MATH/TRAF domain [source: PMID:11447260 "Drosophila tumor necrosis factor receptor-associated factor 2 (dTRAF2), a homologue of human TRAF6, physically and functionally interacts with Pelle, and is phosphorylated by Pelle in vitro."]. Liu et al. found the Msn kinase binds DTRAF1, not this protein
+  [source: PMID:10021364 "Msn specifically binds the TRAF domain of DTRAF1 but not that of DTRAF2."].
+- Receptor binding: Wengen [source: PMID:12894227 "Wengen, which is a type I membrane protein that can physically interact with the recently described TRAF2 homolog dTRAF2"]; Grindelwald (IntAct IPI,
+  PMID:25874673) [source: PMID:33824334 "We recently identified a second Drosophila TNFR, Grnd, which interacts with both Egr and Traf2 and mediate Egr pro-apoptotic functions"]. Notch intracellular domain
   (PMID:25280943).
 - Ubiquitination: the E2 Bendless (Ubc13) binds and regulates Egr-induced polyubiquitination of the
-  protein [PMID:24162658 "Ben physically interacts with dTRAF2 and regulates Egr-induced dTRAF2
-  polyubiquitination."]; dUev1a cooperates with Bendless through it (PMID:23726905); CYLD
+  protein [source: PMID:24162658 "Ben physically interacts with dTRAF2 and regulates Egr-induced dTRAF2 polyubiquitination."]; dUev1a cooperates with Bendless through it (PMID:23726905); CYLD
   deubiquitinates and stabilises it (PMID:17765686). Ji et al. 2019 report K63-linked ubiquitination and
   E3 activity in a feedback loop with the Otu/Bam deubiquitinase (PMID:30879902, abstract-only here).
 
 ## Signalling roles
 
-- Eiger-JNK: [PMID:17765686 "dCYLD regulates TNF-induced JNK activation and cell death through dTRAF2,
-  which acts downstream of the TNF receptor Wengen and upstream of the JNKK kinase dTAK1."]; Bendless
+- Eiger-JNK: [source: PMID:17765686 "dCYLD regulates TNF-induced JNK activation and cell death through dTRAF2, which acts downstream of the TNF receptor Wengen and upstream of the JNKK kinase dTAK1."]; Bendless
   and dUev1a (PMID:24162658, PMID:23726905); Grnd (PMID:25874673).
 - Toll/NF-kB: Shen et al. 2001 (Pelle binding; Dorsal activation in S2 cells). Cha et al. 2003: gain
   of function induces Dif and Relish nuclear translocation, and the null impairs antimicrobial gene
-  induction [PMID:14585960 "DTRAF2 is required for NF-κB signaling and activation of the antimicrobial
-  immune system."]; the null is viable [PMID:14585960 "Intriguingly, the mutant flies managed to develop
-  into adult and showed no morphological defects."].
-- Imd: Leulier et al. 2006 found the null fully resistant to Gram-negative infection [PMID:16894030
-  "Hence, Traf2 appears not to be essential for an effective Imd-mediated immune response."]. So the
+  induction [source: PMID:14585960 "DTRAF2 is required for NF-κB signaling and activation of the antimicrobial immune system."]; the null is viable [source: PMID:14585960 "Intriguingly, the mutant flies managed to develop into adult and showed no morphological defects."].
+- Imd: Leulier et al. 2006 found the null fully resistant to Gram-negative infection [source: PMID:16894030 "Hence, Traf2 appears not to be essential for an effective Imd-mediated immune response."]. So the
   Imd role is unresolved; the Toll and Eiger-JNK roles are better supported.
-- Antiviral autophagy against RVFV, a response the same study shows is triggered by Toll-7 [PMID:24374193 "Traf6 mutants showed impaired autophagy
-  activation during RVFV infection as assessed by Atg8 immunoblot"].
+- Antiviral autophagy against RVFV, a response the same study shows is triggered by Toll-7 [source: PMID:24374193 "Traf6 mutants showed impaired autophagy activation during RVFV infection as assessed by Atg8 immunoblot"].
 - Notch: negative regulator with Deltex/Kurtz (PMID:25280943, abstract-only).
 
 ## LPS sensing does not exist in the fly pathways
 
-- Imd responds to DAP-type peptidoglycan, not LPS [PMID:15142531 "We found that highly purified LPS
-  did not stimulate the IMD pathway."]; [PMID:12692550 "Gram-negative diaminopimelic acid-type
-  peptidoglycan is the most potent inducer of the Imd pathway and that the Toll pathway is
-  predominantly activated by Gram-positive lysine-type peptidoglycan."]. The fly genome has no
+- Imd responds to DAP-type peptidoglycan, not LPS [source: PMID:15142531 "We found that highly purified LPS did not stimulate the IMD pathway."]; [source: PMID:12692550 "Gram-negative diaminopimelic acid-type peptidoglycan is the most potent inducer of the Imd pathway and that the Toll pathway is predominantly activated by Gram-positive lysine-type peptidoglycan."]. The fly genome has no
   TLR4/MD-2/CD14 LPS receptor system.
 
 ## PAINT nodes (PTHR10131, PANTHER 19 tree)

@@ -7,12 +7,9 @@
   database records but no direct Candida glabrata TVP18 functional paper.
 - The closest fungal primary literature remains indirect for this review:
   S. cerevisiae Tvp18 was discovered in Tlg2-containing Golgi/endosomal
-  vesicles by immunoisolation proteomics [PMID:16107716 "Tvp38, Tvp23, Tvp18,
-  Tvp15"], a follow-up paper placed Tvp18 in an interactive network with Tvp23,
-  Tvp15, Yip4, and Yip5 [PMID:17178117 "Tvp23, Tvp18 and Tvp15 are in an
-  interactive network"], and a Komagataella phaffii TVP18 knockout perturbed
-  Golgi cisternae [PMID:33263222 "we identified three strains with irreversible
-  perturbations in the stacking of the Golgi cisternae"].
+  vesicles by immunoisolation proteomics [source: PMID:16107716 "Tvp38, Tvp23, Tvp18, Tvp15"], a follow-up paper placed Tvp18 in an interactive network with Tvp23,
+  Tvp15, Yip4, and Yip5 [source: PMID:17178117 "Tvp23, Tvp18 and Tvp15 are in an interactive network"], and a Komagataella phaffii TVP18 knockout perturbed
+  Golgi cisternae [source: PMID:33263222 "we identified three strains with irreversible perturbations in the stacking of the Golgi cisternae"].
 - PANTHER places C. glabrata Q6FN38 in PTHR13314:SF2, the same
   TVP18/calcium-channel Flower homolog subfamily as S. cerevisiae TVP18,
   S. pombe tvp18, C. albicans TVP18, and Neurospora tvp-18.

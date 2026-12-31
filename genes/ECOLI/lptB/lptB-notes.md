@@ -13,17 +13,11 @@
 ## Key biology
 
 - LptB is the homodimeric NBD of the LptB2FG ABC transporter; LptC associates to
-  form LptB2FGC [PMID:24639492 "Three of these Lpt proteins form an ABC system
-  composed of a heteromeric TMD complex (LptF and LptG) and a homodimeric NBD
-  complex (LptB)."].
-- ATP hydrolysis by LptB is essential in vivo [PMID:24639492 "Our studies establish
-  the essentiality of ATP hydrolysis by LptB to power LPS transport in cells"].
-- LptB2FG extracts rather than translocates LPS [PMID:30894744 "Unlike most other
-  ABC transporters translocating substrates across the membrane, LptB2FG extrudes
-  LPS out of the membrane"]. MsbA performs the transmembrane flip
-  [PMID:17056748 "Translocation across the IM requires the ABC transporter MsbA"].
-- LptF/LptG coupling helices dock in the LptB groove [PMID:27795402 "a specific
-  binding site in LptB for the coupling helices of LptFG"].
+  form LptB2FGC [source: PMID:24639492 "Three of these Lpt proteins form an ABC system composed of a heteromeric TMD complex (LptF and LptG) and a homodimeric NBD complex (LptB)."].
+- ATP hydrolysis by LptB is essential in vivo [source: PMID:24639492 "Our studies establish the essentiality of ATP hydrolysis by LptB to power LPS transport in cells"].
+- LptB2FG extracts rather than translocates LPS [source: PMID:30894744 "Unlike most other ABC transporters translocating substrates across the membrane, LptB2FG extrudes LPS out of the membrane"]. MsbA performs the transmembrane flip
+  [source: PMID:17056748 "Translocation across the IM requires the ABC transporter MsbA"].
+- LptF/LptG coupling helices dock in the LptB groove [source: PMID:27795402 "a specific binding site in LptB for the coupling helices of LptFG"].
 
 ## Judgment calls
 

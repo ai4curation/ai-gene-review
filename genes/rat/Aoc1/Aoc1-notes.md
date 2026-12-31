@@ -8,7 +8,7 @@ GOA refresh (commit a3cf70b6d): 7 new rows, no retired rows.
 - GO:0008131 primary methylamine oxidase activity, IBA from PANTHER:PTN000067313 (copper amine oxidase family node; donors span human AOC1/2/3, plant, fungal and yeast CuAOs): ACCEPT. No evidence that rat Aoc1 has diverged from the clade's primary-amine oxidase activity [source: file:rat/Aoc1/Aoc1-uniprot.txt "SIMILARITY: Belongs to the copper/topaquinone oxidase family."].
 
 Action changes:
-- GO:0005923 bicellular tight junction (IDA, PMID:18855986): REMOVE -> UNDECIDED. The abstract (full text not cached) reports tight-junction immunostaining of occludin and ZO-1, and measures DAO only as a plasma enzyme activity [PMID:18855986 "Plasma levels of diamine oxidase (DAO) and d-lactate were determined using an enzymatic spectrophotometry."]. Under the current policy an experimental annotation is not removed without the full text; a curator should confirm whether DAO itself was localized.
+- GO:0005923 bicellular tight junction (IDA, PMID:18855986): REMOVE -> UNDECIDED. The abstract (full text not cached) reports tight-junction immunostaining of occludin and ZO-1, and measures DAO only as a plasma enzyme activity [source: PMID:18855986 "Plasma levels of diamine oxidase (DAO) and d-lactate were determined using an enzymatic spectrophotometry."]. Under the current policy an experimental annotation is not removed without the full text; a curator should confirm whether DAO itself was localized.
 
 Other re-audit notes:
 - GO:0008201 heparin binding (ISS/ISO from human): KEEP_AS_NON_CORE; support added from the deep-research citation of Gludovacz et al. 2021 ("Heparin-binding motif mutations of human diamine oxidase...").

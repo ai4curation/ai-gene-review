@@ -135,20 +135,14 @@ The project's standing standard is to annotate in vivo biology. For CarS the in
 vivo evidence is Morii 2000, in a methanogen, and it is good:
 
 - the activity sits in the membrane fraction of *M. thermautotrophicus* cells
-  [PMID:10960477, "CDP-2,3-di-O-geranylgeranyl-sn-glycerol synthase (CDP-archaeol
-  synthase) activity was discovered in the membrane fraction of the
-  methanoarchaeon Methanothermobacter thermoautotrophicus cells."];
+  [source: PMID:10960477 "CDP-2,3-di-O-geranylgeranyl-sn-glycerol synthase (CDP-archaeol synthase) activity was discovered in the membrane fraction of the methanoarchaeon Methanothermobacter thermoautotrophicus cells."];
 - CDP-archaeol is a real intracellular intermediate, not an in vitro artefact
-  [PMID:10960477, "By in vivo pulse labeling of phospholipids with (32)P(i),
-  CDP-archaeol was found to be an intracellular intermediate."];
-- and the product goes on to a head group [PMID:10960477, "It was concluded from
-  these results that both CDP-archaeol and CDP-archaeol synthase were involved in
-  cellular phospholipid biosynthesis."], with archaetidylinositol a second branch
+  [source: PMID:10960477 "By in vivo pulse labeling of phospholipids with (32)P(i), CDP-archaeol was found to be an intracellular intermediate."];
+- and the product goes on to a head group [source: PMID:10960477 "It was concluded from these results that both CDP-archaeol and CDP-archaeol synthase were involved in cellular phospholipid biosynthesis."], with archaetidylinositol a second branch
   [PMID:19740749].
 
 Mg²⁺ requirement and an alkaline optimum are consistent across the methanogen
-membrane preparation [PMID:10960477, "The enzyme showed maximal activity at pH
-8.5 and 55 degrees C in the presence of Mg(2+) and K(+) ions."], the purified A.
+membrane preparation [source: PMID:10960477 "The enzyme showed maximal activity at pH 8.5 and 55 degrees C in the presence of Mg(2+) and K(+) ions."], the purified A.
 fulgidus enzyme (EDTA-sensitive) and the A. pernix structure (Mg²⁺ bound).
 
 ### A lipid-divide observation worth recording but not annotating
@@ -159,7 +153,7 @@ literature for this project, and it cuts against the divide:
 > These results suggest that the enzyme dose not recognize ether or ester bonds
 > between glycerophosphate and hydrocarbon chains nor the stereostructure of the
 > glycerophosphate backbone but mainly targets substrates with geranylgeranyl
-> chains. [PMID:10960477; the typo "dose" is in the original]
+> chains. (the typo [source: PMID:10960477 "dose"] is in the original)
 
 So the methanogen CarS activity is neutral as to **both** G1P/G3P stereochemistry
 **and** ether/ester linkage — two of the four parts of the divide — and

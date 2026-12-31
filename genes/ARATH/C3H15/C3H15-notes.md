@@ -10,9 +10,9 @@ C3H15 to follow the UniProt `GN Name=` convention used for other ARATH reviews.
   222..250 and 260..288, PROSITE-ProRule PRU00723). InterPro IPR045877 ZFP36-like;
   PANTHER PTHR12547:SF162.
 - Closest Arabidopsis paralog: C3H14 (At1g66810). Duplicated pair
-  [PMID:18221561 "AtC3H14 and AtC3H15, AtC3H30 and AtC3H56"].
+  [source: PMID:18221561 "AtC3H14 and AtC3H15, AtC3H30 and AtC3H56"].
 - Sequence-similar to human TIS11D/TTP TZF domains
-  [PMID:18221561 "AtC3H14, AtC3H15, OsC3H9 and OsC3H39 share high amino acid sequence identities with TIS11D"].
+  [source: PMID:18221561 "AtC3H14, AtC3H15, OsC3H9 and OsC3H39 share high amino acid sequence identities with TIS11D"].
 - Comparator check (QuickGO, 2026-10-23): human ZFP36 and ZFP36L1 carry P-body
   (GO:0000932) by IDA; ZFP36L2 carries 3'-UTR-mediated mRNA destabilization
   (GO:0061158) by IMP. So the RNA-decay terms proposed for C3H15 are the terms GO
@@ -24,7 +24,7 @@ C3H15 to follow the UniProt `GN Name=` convention used for other ARATH reviews.
 - CDM1 transcript ≥100-fold higher in stage 4–7 anthers than other tissues; in situ
   signal in meiocytes and tapetum.
 - SALK_065040 (cdm1): T-DNA in exon 2, after the first CCCH finger;
-  [PMID:24567187 "potentially producing a truncated protein lacking the second CCCH domain"].
+  [source: PMID:24567187 "potentially producing a truncated protein lacking the second CCCH domain"].
   Homozygotes completely male sterile, female fertile; recessive.
 - Phenotype: callose wall between microspores thin; callose dissolution abnormal;
   exine defective. Expression changes: CalS5, CalS12 down; A6, MYB80 up at stages
@@ -55,7 +55,7 @@ C3H15 to follow the UniProt `GN Name=` convention used for other ARATH reviews.
 - DNA binding: EMSA identifies G-rich CHRE motif (GGGAGA); ChIP-qPCR on BZR1, BES1,
   SAUR15, XTH33 etc. promoters; BR increases binding in vivo.
 - Protoplast proSAUR15:GUS repressed by C3H15.
-  [PMID:35139225 "C3H15 acts as a transcriptional repressor and inhibits cell elongation by binding to the CHRE sites"]
+  [source: PMID:35139225 "C3H15 acts as a transcriptional repressor and inhibits cell elongation by binding to the CHRE sites"]
 
 ### Wang et al. 2020 (PMID:32279333), Wang et al. 2022 (PMID:35736512) — abstracts
 - Defence phenotypes mostly studied for C3H14; c3h14 c3h15 double mutant more

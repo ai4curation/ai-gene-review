@@ -27,11 +27,9 @@ UniProt record, cached papers and the searches below. The searches are shared wi
   -QLN, not a PTS1. In the same work phosphomevalonate kinase, which makes the mvd substrate, is
   imported into peroxisomes by its C-terminal PTS1, and FDP synthase is peroxisomal (also published,
   PMID:22849378).
-- Human MVD, donor of the UniProt ISS rows and a PAINT seed, is cytosolic [PMID:14972328 "We found
-  a cytosolic localization for both endogenous human mevalonate pyrophosphate decarboxylase"].
+- Human MVD, donor of the UniProt ISS rows and a PAINT seed, is cytosolic [source: PMID:14972328 "We found a cytosolic localization for both endogenous human mevalonate pyrophosphate decarboxylase"].
 - Sterols: Dictyostelium cyclises oxidosqualene to cycloartenol and makes dictyosterol, not
-  cholesterol [PMID:11607106 "the stereochemical outcome of squalene oxide cyclization leads to the
-  production of cycloartenol rather than lanosterol"]; [thesis "In D.discoideum the biosynthesis of
+  cholesterol [source: PMID:11607106 "the stereochemical outcome of squalene oxide cyclization leads to the production of cycloartenol rather than lanosterol"]; [thesis "In D.discoideum the biosynthesis of
   dictysterol, the major sterol that is produced by growing amoebae"]. The cycloartenol synthase cDNA
   is characterised (PMID:10783001).
 - So UniProt's PATHWAY line "Steroid biosynthesis; cholesterol biosynthesis" (ECO:0000305), and

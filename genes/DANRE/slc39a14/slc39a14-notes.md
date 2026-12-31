@@ -19,10 +19,8 @@ blank lines and the metal:bicarbonate colon-in-scalar issue).
   [Q15043-1] was PENDING -> ACCEPT), GO:0005381 iron (ISS) all ACCEPT; import processes GO:0071578,
   GO:0071421, GO:0034755, GO:0033212, GO:0006829, GO:0098739, GO:0071577 ACCEPT.
 - Strongest zebrafish evidence: GO:0055071 manganese ion homeostasis (IMP, PMID:27231142)
-  [PMID:27231142 "This is further corroborated in zebrafish carrying CRISPR-induced mutations in
-  the slc39a14 orthologue which also show Mn dyshomeostasis while other metals remain unaffected."]
-  and GO:0005886 plasma membrane (IDA) [PMID:27231142 "Comparable subcellular localization was seen
-  when C-terminally eGFP-tagged human SLC39A14 was expressed in zebrafish embryos."] - both ACCEPT.
+  [source: PMID:27231142 "This is further corroborated in zebrafish carrying CRISPR-induced mutations in the slc39a14 orthologue which also show Mn dyshomeostasis while other metals remain unaffected."]
+  and GO:0005886 plasma membrane (IDA) [source: PMID:27231142 "Comparable subcellular localization was seen when C-terminally eGFP-tagged human SLC39A14 was expressed in zebrafish embryos."] - both ACCEPT.
 - Re-adjudicated the three MARK_AS_OVER_ANNOTATED rows (mouse-ortholog ISS): GO:0032869 cellular
   response to insulin, GO:0071333 cellular response to glucose, GO:0045745 positive regulation of
   GPCR signaling -> all changed to KEEP_AS_NON_CORE. Rationale: these are genuine mammalian

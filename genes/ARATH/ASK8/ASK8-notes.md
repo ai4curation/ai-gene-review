@@ -12,7 +12,7 @@
 
 - Core MF: protein serine/threonine kinase activity (GO:0004674). Direct evidence: MBP, BES1,
   BZR1, BEH2 phosphorylation and autophosphorylation, K167R kinase-dead control
-  [PMID:20128883 "GST-ASKθ phosphorylated GST-BZR1, GST-BES1 and GST-BEH2, but not GST alone (Figure 5)."].
+  [source: PMID:20128883 "GST-ASKθ phosphorylated GST-BZR1, GST-BES1 and GST-BEH2, but not GST alone (Figure 5)."].
   The IDA "kinase activity" and IEA "protein kinase activity" rows are MODIFIED to GO:0004674.
 - Core BP: brassinosteroid mediated signaling pathway (GO:0009742; is_a descendant of
   GO:0009741 response to brassinosteroid and of GO:0007165 signal transduction, checked with OAK).

@@ -9,16 +9,12 @@ PMID:17558395 (abstract), PMID:19400797 (full text), PMID:20114026 and
 PMID:31208722 (context).
 
 - PpkA is a Hanks-type Ser/Thr kinase homolog, induced in infection and
-  required for full virulence [PMID:9852028 "A ppkA null mutant strain shows
-  reduced virulence in neutropenic mice compared to the wild type."].
+  required for full virulence [source: PMID:9852028 "A ppkA null mutant strain shows reduced virulence in neutropenic mice compared to the wild type."].
 - The seed paper's kinase evidence is an in vivo catalytic-site mutant
-  [PMID:9852028 "a single amino acid change at the catalytic site of the kinase
-  domain eliminated the toxic effect of PpkA on bacterial cells, suggesting that
-  the kinase domain of PpkA is functional within bacterial cells"].
+  [source: PMID:9852028 "a single amino acid change at the catalytic site of the kinase domain eliminated the toxic effect of PpkA on bacterial cells, suggesting that the kinase domain of PpkA is functional within bacterial cells"].
 - PpkA phosphorylates Fha1 and triggers H1-T6SS; PppA antagonises
-  [PMID:17558395 "PpkA activity is antagonized by PppA, a Ser-Thr phosphatase."].
-- In vitro kinase activity on Fha1 [PMID:19400797 "This reaction is efficiently
-  catalyzed in vitro by the kinase domain of PpkA (Mougous et al., 2007)."].
+  [source: PMID:17558395 "PpkA activity is antagonized by PppA, a Ser-Thr phosphatase."].
+- In vitro kinase activity on Fha1 [source: PMID:19400797 "This reaction is efficiently catalyzed in vitro by the kinase domain of PpkA (Mougous et al., 2007)."].
 - Autophosphorylation sites Thr158/Thr161; dimerisation of the extracellular
   domains activates; TagR acts upstream (PMID:19400797).
 

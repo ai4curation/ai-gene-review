@@ -10,7 +10,7 @@
 ## Protein Structure and Localization
 - 803 amino acids, 86.6 kDa
 - Membrane-bound with 5 predicted transmembrane helices (aa 12-142)
-- Large periplasmic PQQ beta-propeller domain (aa 171-778) [PMID:12534463 "Complete genome sequence"]
+- Large periplasmic PQQ beta-propeller domain (aa 171-778) [source: PMID:12534463 "Complete genome sequence"]
 - Belongs to bacterial PQQ dehydrogenase family (PTHR32303:SF4 = Quinoprotein Glucose Dehydrogenase)
 - Domain architecture: N-terminal membrane anchor + C-terminal catalytic PQQ domain facing periplasm
 - CDD: cd10280 (PQQ_mGDH) confirms membrane-bound glucose dehydrogenase classification
@@ -34,13 +34,13 @@ All pathways converge at 6-phosphogluconate which feeds into the Entner-Doudorof
 
 ## Regulation
 - gcd expression is highest when glucose is the sole carbon source [PMID:27287323]
-- Low phosphate conditions increase both GDH activity and PQQ levels [PMID:27287323 "highest levels of both occurring when glucose is used as the sole carbon source and under conditions of low soluble phosphate"]
+- Low phosphate conditions increase both GDH activity and PQQ levels [source: PMID:27287323 "highest levels of both occurring when glucose is used as the sole carbon source and under conditions of low soluble phosphate"]
 - PQQ availability (not enzyme abundance) limits activity under optimal conditions [PMID:27287323]
 - PtxS repressor controls compartmentalized glucose metabolism [PMID:20581202]
 - GnuR represses gluconate/glucose catabolism genes
 
 ## Biological Roles
-- **Phosphate solubilization**: Gluconic acid produced by Gcd chelates mineral-bound phosphates (Ca3(PO4)2, hydroxyapatite), making P available for plant uptake [PMID:27287323 "solubilize mineral phosphates by secreting gluconic acid"]
+- **Phosphate solubilization**: Gluconic acid produced by Gcd chelates mineral-bound phosphates (Ca3(PO4)2, hydroxyapatite), making P available for plant uptake [source: PMID:27287323 "solubilize mineral phosphates by secreting gluconic acid"]
 - **Rhizosphere competence**: Key for P. putida's role as rhizosphere bacterium
 - **gcd mutant phenotype**: Loss of periplasmic glucose oxidation, no gluconate/2-KG accumulation, significant growth defect on glucose
 - **Pyoverdine regulation**: gcd mutants show increased pyoverdine production (siderophore) due to loss of gluconic acid-mediated pH drop [PMID:23392768]
@@ -138,8 +138,7 @@ argument.
 Worth stating plainly: the EC 1.1.5.2 on Q88MX4 is `ECO:0000313|EMBL:AAN67066.1`, a
 submitter assertion on an unreviewed entry, and the `CC COFACTOR: PQQ` line is ARBA-only.
 Neither can be cited as support. What carries the glucose claim is An & Moe's measurement
-of GDH activity in KT2440 tracking *gcd* expression [PMID:27287323 "GDH specific activity
-data correlate well with gcd gene expression data"], plus the flux work. This matters
+of GDH activity in KT2440 tracking *gcd* expression [source: PMID:27287323 "GDH specific activity data correlate well with gcd gene expression data"], plus the flux work. This matters
 because the sibling paralogue QuiA (PP_3569) has the same architecture, the same family
 and subfamily, and no biochemistry at all — the two reviews deliberately diverge on how
 firmly their substrates are asserted.
@@ -184,8 +183,7 @@ acceptor either; all are abstract-only on this point. The falcon report is there
 best available source, not a shortcut past a better one.
 
 Ubiquinone binding is nevertheless true of this protein, and the acceptor is now cited on
-the row [file:PSEPK/gcd/gcd-deep-research-falcon.md "The physiological acceptor is
-**ubiquinone** (Q/UQ), a lipid-soluble redox carrier in the inner membrane"]. If GO or a
+the row [source: file:PSEPK/gcd/gcd-deep-research-falcon.md "The physiological acceptor is **ubiquinone** (Q/UQ), a lipid-soluble redox carrier in the inner membrane"]. If GO or a
 curator wants the acceptor site machine-readable, the place for it is an IDA/IC row on a
 direct measurement of quinone reduction, not a refinement of this signature-derived row.
 

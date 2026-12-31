@@ -9,10 +9,10 @@ deep-research provider was used.
 
 - Blackburn & Clarke 2002 (PMID:11790124, abstract only): two P. aeruginosa family 3 LTs found by
   homology to E. coli MltB; the palmitoylated one was named MltB, the non-lipidated one SltB.
-  [PMID:11790124 "Both enzymes produced the same three major soluble products which were identified as anhydromuropeptides based on ESI-MS analysis"];
+  [source: PMID:11790124 "Both enzymes produced the same three major soluble products which were identified as anhydromuropeptides based on ESI-MS analysis"];
   SltB more efficient (kcat/KM) than sMltB. PA4001 has a SignalP signal peptide and no lipobox, so it is
   the soluble enzyme (SltB, later SltB1).
-- Legaree & Clarke 2008 (PMID:18708507, full text): [PMID:18708507 "One, MltB, is a lipoprotein, whereas three other homologues are produced in soluble form"];
+- Legaree & Clarke 2008 (PMID:18708507, full text): [source: PMID:18708507 "One, MltB, is a lipoprotein, whereas three other homologues are produced in soluble form"];
   SltB1 binds PBP2 (affinity chromatography, SPR), through the N-terminal non-PB module of PBP2; sltB1 is
   clustered with PG-synthesis genes.
 - Structure PDB 4ANR shows a Ca2+-binding EF-hand-like loop (UniProt FT BINDING 210-225).

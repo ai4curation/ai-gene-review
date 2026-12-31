@@ -4,11 +4,11 @@ Reviewed for `modules/type_ii_fatty_acid_synthesis.yaml`, where E. coli FabD is 
 representative of the malonyl-ACP loading step beside P. putida FabD and the
 mitochondrial transacylases MCT1/mct1. FabD transfers the malonyl group from
 malonyl-CoA to the phosphopantetheine thiol of holo-ACP
-[PMID:12842120 "Bacterial malonyl-CoA:acyl carrier protein transacylase catalyzes the transfer of a malonyl moiety from malonyl-CoA to the free thiol group of the phosphopantetheine arm of acyl carrier protein."],
+[source: PMID:12842120 "Bacterial malonyl-CoA:acyl carrier protein transacylase catalyzes the transfer of a malonyl moiety from malonyl-CoA to the free thiol group of the phosphopantetheine arm of acyl carrier protein."],
 making the building block that every condensation consumes. The gene was cloned by
 complementing a thermosensitive mutant and its overexpression raised activity about
 a thousandfold
-[PMID:1314802 "Expression of the fabD gene in an appropriate E. coli expression vector resulted in an accumulation of the MCT protein of up to 10% of total soluble protein, which was accompanied by an approximately 1,000-fold increase in the MCT activity."].
+[source: PMID:1314802 "Expression of the fabD gene in an appropriate E. coli expression vector resulted in an accumulation of the MCT protein of up to 10% of total soluble protein, which was accompanied by an approximately 1,000-fold increase in the MCT activity."].
 
 All rows are accepted except the generic transferase term, which is TOO_GENERAL
 because GO:0004314 is asserted on four rows. The IMP row cites PMID:4612036, whose

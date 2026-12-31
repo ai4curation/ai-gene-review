@@ -14,8 +14,7 @@
   refined to mitotic/meiotic spindle midzone; condensed chromosome refined to condensed
   nuclear chromosome.
 - negative regulation of apoptotic process (IBA from Survivin/Deterin) removed: directly
-  contradicted for BIR-1 [PMID:10209096 "inhibition of bir-1 expression did not increase cell
-  death"]. Recorded as a missing-NOT source defect for PAINT.
+  contradicted for BIR-1 [source: PMID:10209096 "inhibition of bir-1 expression did not increase cell death"]. Recorded as a missing-NOT source defect for PAINT.
 - Post-embryonic phenotypes (Egl, Dpy, DTC migration) from larval RNAi [PMID:12682297] are
   pleiotropic downstream effects; marked over-annotated. Transcription (RNAPII) IDA rests on a
   heterologous MCF-7 luciferase reporter: kept as non-core.

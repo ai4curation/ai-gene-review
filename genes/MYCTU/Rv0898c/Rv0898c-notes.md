@@ -11,7 +11,7 @@ Rv0898c encodes a small (87 aa, 9.9 kDa) conserved hypothetical protein in Mycob
 - No predicted transmembrane domains
 - No predicted signal peptide
 - No recognizable enzymatic domains
-- Detected at the protein level by mass spectrometry [PMID:21969609 "we identified 3176 proteins from Mycobacterium tuberculosis representing ~80% of its total predicted gene count"]
+- Detected at the protein level by mass spectrometry [source: PMID:21969609 "we identified 3176 proteins from Mycobacterium tuberculosis representing ~80% of its total predicted gene count"]
 
 ## Genomic context
 
@@ -27,7 +27,7 @@ MycoBrowser notes that Rv0898c is "highly similar to CAC01589.1|AL391041 hypothe
 
 - Non-essential for in vitro growth per transposon mutagenesis studies (MycoBrowser annotation)
 - Detected by mass spectrometry in whole cell lysates but NOT in culture filtrate or membrane fractions (MycoBrowser)
-- mRNA "up-regulated after 96h of starvation" (MycoBrowser annotation, based on transcriptomics). This is consistent with a role in nutrient stress adaptation, which is a common theme in M. tuberculosis persistence biology [PMID:11929527 "we have generated a model with which we can search for agents active against persistent M. tuberculosis and revealed a number of potential targets expressed under these conditions"]
+- mRNA "up-regulated after 96h of starvation" (MycoBrowser annotation, based on transcriptomics). This is consistent with a role in nutrient stress adaptation, which is a common theme in M. tuberculosis persistence biology [source: PMID:11929527 "we have generated a model with which we can search for agents active against persistent M. tuberculosis and revealed a number of potential targets expressed under these conditions"]
 
 ## What is NOT known
 

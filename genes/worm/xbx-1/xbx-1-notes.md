@@ -26,7 +26,7 @@ Human ortholog: **DYNC2LI1 / D2LIC** (UniProt Q8TCX1); PANTHER family **PTHR1323
   partner. This is the basis of the ISS "dynein heavy chain binding" (GO:0045504) annotation
   (with/from UniProtKB:Q6AY43 = rat D2LIC).
 - In the BBSome paper XBX-1 is referred to as "the retrograde IFT motor dynein light chain XBX-1
-  (the ortholog of human D2LIC)" [PMID:22922713 "the retrograde IFT motor dynein light chain XBX-1 (the ortholog of human D2LIC)"].
+  (the ortholog of human D2LIC)" [source: PMID:22922713 "the retrograde IFT motor dynein light chain XBX-1 (the ortholog of human D2LIC)"].
 
 **Biological process — retrograde intraflagellar transport (IFT) required for cilium assembly.**
 - xbx-1 is "required for retrograde IFT and shares homology with a mammalian dynein light intermediate

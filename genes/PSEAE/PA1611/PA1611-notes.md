@@ -11,17 +11,12 @@ PMID:32939285, PMID:27792789, PMID:19543378 (mention only).
 ## Findings
 
 - PA1611 is a hybrid sensor that signals through HptB to PA3346 (HsbR)
-  [PMID:16182517 "We herein demonstrate that the hybrid sensor PA1611 carries out
-  specific signal transduction, through HptB (PA3345), to the response regulator
-  PA3346 in Pseudomonas aeruginosa PAO1"].
-- The phosphotransfer was a direct biochemical assay: [PMID:32939285 "between the
-  cytosolic part of PA1611 (a.a. 202–652) and HptB has been confirmed with"
-  [gamma-32P]ATP in Lin et al. 2006 and Hsu et al. 2008].
+  [source: PMID:16182517 "We herein demonstrate that the hybrid sensor PA1611 carries out specific signal transduction, through HptB (PA3345), to the response regulator PA3346 in Pseudomonas aeruginosa PAO1"].
+- The phosphotransfer was a direct biochemical assay: [source: PMID:32939285 "between the cytosolic part of PA1611 (a.a. 202–652) and HptB has been confirmed with"] [gamma-32P]ATP in Lin et al. 2006 and Hsu et al. 2008.
 - Structure of the REC domain (507-651): canonical receiver fold, Asp565 is the
   phosphoacceptor, Mg2+/Ca2+ bound (PDB 7C1J, 7CFW) [PMID:32939285].
 - PA1611 is one of three hybrid kinases (with ErcS' and SagS) that feed HptB
-  [PMID:27792789 "Several upstream sensors have been proposed for the HptB pathway,
-  including PA1611"].
+  [source: PMID:27792789 "Several upstream sensors have been proposed for the HptB pathway, including PA1611"].
 
 ## Domain architecture (UniProt Q9I3B1, InterPro/Pfam, checked 2026-11-05)
 

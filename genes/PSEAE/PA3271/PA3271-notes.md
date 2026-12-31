@@ -6,13 +6,10 @@ No deep-research provider was available. PubMed E-utilities returned HTTP 500
 on 2026-11-05. The cached publications were searched for MxtR/PA3271, and only
 PMID:22168309 (abstract only) was found.
 
-- MxtR is an orphan sensor kinase that modulates AQ production [PMID:22168309
-  "AQ production is modulated by an orphan P. aeruginosa sensor kinase"].
+- MxtR is an orphan sensor kinase that modulates AQ production [source: PMID:22168309 "AQ production is modulated by an orphan P. aeruginosa sensor kinase"].
 - The mutant induces MexT and MexEF-OprN, which delays AQ biosynthesis gene
   expression.
-- In vitro autophosphorylation is inhibited by ubiquinone [PMID:22168309
-  "autophosphorylation of MxtR was inhibited by ubiquinone, the central
-  electron carrier of respiration in in vitro experiments"].
+- In vitro autophosphorylation is inhibited by ubiquinone [source: PMID:22168309 "autophosphorylation of MxtR was inhibited by ubiquinone, the central electron carrier of respiration in in vitro experiments"].
 - Domain content (UniProt InterPro/Pfam/SMART): SSF symporter-family 13-TM
   domain, PAS-like, HisKA (His808), HATPase_c, REC (Asp1090). There is no HPt
   domain.

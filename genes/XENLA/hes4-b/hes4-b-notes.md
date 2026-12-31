@@ -14,19 +14,16 @@ share a row, and departs only where the evidence is homeolog-resolved.
 
 - Q90VV1, HES4B_XENLA, 277 aa; Hairy2b / Xhairy2b. UniProt's `-b` suffix does not encode
   the subgenome; the `DR Xenbase` line does
-  [file:XENLA/hes4-b/hes4-b-uniprot.txt "DR   Xenbase; XB-GENE-865740; hes4.L."]. So this
+  [source: file:XENLA/hes4-b/hes4-b-uniprot.txt "Xenbase; XB-GENE-865740; hes4.L."]. So this
   is the **L** homeolog and hes4-a is the S homeolog. (The sox9-a review had this backwards
   for its own gene until 2026-12-13, so the Xenbase line was checked here first.)
 - Domains: bHLH with a helix-interrupting proline in the basic region (N-box CACNAG
   binding), Orange domain, C-terminal WRPW Groucho/TLE motif. The WRPW motif carries two
   distinct activities: transcriptional repression, and a repression-independent inductive
-  function [PMID:16586347 "the inductive function is independent of direct transcriptional
-  regulation and is exhibited by the C-terminal WRPW tetrapeptide motif alone"].
+  function [source: PMID:16586347 "the inductive function is independent of direct transcriptional regulation and is exhibited by the C-terminal WRPW tetrapeptide motif alone"].
 - **This is the crest-acting copy.** Murato 2007 knocked down each alloallele separately
-  [PMID:17724611 "Xhairy2a seems not to function in the neural crest, although both of them
-  are required in the floor plate and the prechordal plate"], and the expression supports it
-  [PMID:17724611 "Xhairy2b expression in the neural crest is much higher than Xhairy2a
-  expression, consistent with the results of individual knockdown experiments"]. hairy2b is
+  [source: PMID:17724611 "Xhairy2a seems not to function in the neural crest, although both of them are required in the floor plate and the prechordal plate"], and the expression supports it
+  [source: PMID:17724611 "Xhairy2b expression in the neural crest is much higher than Xhairy2a expression, consistent with the results of individual knockdown experiments"]. hairy2b is
   not maternally loaded but has high zygotic expression.
 - Vega-López 2015 [PMID:25997789] disputes the negative hairy2a result (functional
   equivalence of the hairy genes). That dispute is recorded on the hes4-a review, where it
@@ -46,15 +43,12 @@ show, and raise disagreements as questions rather than removals.
 - **Repression rows (GO:0000122 ×5, GO:0045892 ×3).** The gene-level claim is solid. The
   three GO:0045892 rows are MODIFY → GO:0000122, matching hes4-a; the targets are
   protein-coding. The strongest evidence is homeolog-specific
-  [PMID:16586347 "The transcriptional repression by Xhairy2b is responsible for only the
-  repressive function"].
+  [source: PMID:16586347 "The transcriptional repression by Xhairy2b is responsible for only the repressive function"].
 - **GO:0014029 neural crest formation ×3** → MODIFY to the proposed term *neural crest
   progenitor maintenance* (NTR), which is the remapping already recorded for Q90VV1 in
   `projects/NEURAL_CREST_FORMATION_OBSOLETION/remap/A_border_signalling.tsv`. Hairy2 holds
   border progenitors in a mitotic undifferentiated state rather than specifying crest fate;
-  early overexpression *represses* crest [PMID:18721802 "Hairy2 overexpression represses
-  neural crest and upregulates neural border genes at early stages while it expands a subset
-  of them in later embryos"].
+  early overexpression *represses* crest [source: PMID:18721802 "Hairy2 overexpression represses neural crest and upregulates neural border genes at early stages while it expands a subset of them in later embryos"].
 - **GO:0005515 protein binding (Id3, Q91399)** → MODIFY. GO:0043425 bHLH transcription
   factor binding, which id3-a uses for the reciprocal row, does not fit this direction:
   it sits under GO:0140297 DNA-binding transcription factor binding, and Id3 is an HLH
@@ -85,8 +79,7 @@ show, and raise disagreements as questions rather than removals.
   check is recorded in the hes4-a notes (human HES1, HEY1, HEY2 carry it; HES4 does not).
 - **GO:0030514 negative regulation of BMP signaling pathway.** hes4-a reaches this term by
   MODIFY of a GO:0030509 row; hes4-b carries no BMP row at all, so for this copy the same
-  claim has to be proposed [PMID:18721802 "Hairy2 downregulates Id3, another essential HLH
-  neural crest regulator, through attenuation of BMP signaling"]. This asymmetry between the
+  claim has to be proposed [source: PMID:18721802 "Hairy2 downregulates Id3, another essential HLH neural crest regulator, through attenuation of BMP signaling"]. This asymmetry between the
   two copies is a curation artefact of which paper was annotated to which homeolog, not a
   biological difference.
 

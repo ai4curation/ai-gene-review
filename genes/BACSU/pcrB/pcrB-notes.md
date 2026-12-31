@@ -17,16 +17,12 @@
 ## Activity
 
 - HepGP synthase: transfers heptaprenyl (C35) from HepPP to the C3 hydroxyl of
-  sn-G1P, forming an ether bond [PMID:21761520 "PcrB, the bacterial homologue
-  of the archaea-specific geranylgeranylglyceryl phosphate synthase, produces
-  heptaprenylglyceryl phosphate in bacillales"]. Group I GGGPS-family enzymes
+  sn-G1P, forming an ether bond [source: PMID:21761520 "PcrB, the bacterial homologue of the archaea-specific geranylgeranylglyceryl phosphate synthase, produces heptaprenylglyceryl phosphate in bacillales"]. Group I GGGPS-family enzymes
   are HepGP synthases, group II are GGGP synthases [PMID:24684232].
 - Acceptor strictly G1P, not G3P or 3PG; C10 and C20 donors are also used in
-  vitro, FPP poorly [PMID:21214173 "PcrB uses G1P (1) exclusively as an
-  acceptor"]. The native donor is C35 HepPP; dimerisation is needed to accept
+  vitro, FPP poorly [source: PMID:21214173 "PcrB uses G1P (1) exclusively as an acceptor"]. The native donor is C35 HepPP; dimerisation is needed to accept
   the long chain [PMID:22614947].
-- Mg2+ is required: no product with EDTA or without MgCl2 [PMID:23322418 "No
-  product was found, indicating that Mg2+ is likely essential for catalysis."].
+- Mg2+ is required: no product with EDTA or without MgCl2 [source: PMID:23322418 "No product was found, indicating that Mg2+ is likely essential for catalysis."].
 - Crystal structures with bound G1P (3VZY, 3W00) [PMID:23322418].
 - The C10/C20 use is in vitro substrate range for a C35 enzyme; not
   annotated separately (no GOA rows for it anyway).
@@ -36,23 +32,14 @@
 - HepGP is dephosphorylated (by PhoB or another non-specific phosphatase) and
   acetylated by YvoF to HepG and Ac-HepG [PMID:21761520; PMID:27226549].
   These are minor lipids; the pathway does not build a bulk archaeal-type
-  membrane lipid (no second prenyl chain is added) [PMID:27226549 "In
-  Bacillales, heptaprenylglyceryl phosphate does not become linked to a second
-  polyprenyl moiety like ether lipids in Archaea but is dephosphorylated and
-  acetylated."].
+  membrane lipid (no second prenyl chain is added) [source: PMID:27226549 "In Bacillales, heptaprenylglyceryl phosphate does not become linked to a second polyprenyl moiety like ether lipids in Archaea but is dephosphorylated and acetylated."].
 - Physiological role (Komazin 2025, PMID:40626731, full text): Ac-HepG is the
   acetyl donor for N-terminal acetylation of lipoproteins by the membrane
   enzyme LhaT (YpjA). Deletion of pcrB, yvoF or ypjA abolished lipoprotein
   N-acetylation (loss of 42 Da on the FrxB N-terminal peptide) and back
   complementation restored it; the pathway was reconstituted in vitro with
-  PcrB, phosphatase, YvoF and LhaT [PMID:40626731 "Only pcrB, yvoF, and ypjA
-  fully suppressed TLR2 activity, indicating these genes are strictly
-  required for Ac-LP synthesis."]. The authors argue for a carrier role
-  rather than a structural membrane lipid role [PMID:40626731 "A catalytic
-  role as a transient carrier for acetyl groups, as opposed to being a
-  structural membrane building block for an archeal-type lipid with
-  ether-linked isoprenoid chains, is more consistent with the low overall
-  abundance of HepG/Ac-HepG observed in B. subtilis membranes (28)."].
+  PcrB, phosphatase, YvoF and LhaT [source: PMID:40626731 "Only pcrB, yvoF, and ypjA fully suppressed TLR2 activity, indicating these genes are strictly required for Ac-LP synthesis."]. The authors argue for a carrier role
+  rather than a structural membrane lipid role [source: PMID:40626731 "A catalytic role as a transient carrier for acetyl groups, as opposed to being a structural membrane building block for an archeal-type lipid with ether-linked isoprenoid chains, is more consistent with the low overall abundance of HepG/Ac-HepG observed in B. subtilis membranes (28)."].
 - Open: how Ac-HepG/HepG crosses the membrane; whether HepG is recycled; other
   roles of Ac-HepG, since PcrB is more widely distributed than LhaT
   [PMID:40626731].
@@ -222,4 +209,4 @@ The historical claim above that GO:0008611 would be the first prokaryotic use is
 
 The same-role archaeal P0C882/O26652/O29844 GGGPS comparators still have glycerophospholipid, not ether-lipid, BP annotations. Official HAMAP MF_00112 maps GO:0046474 while explicitly describing ether formation. This explains a concrete propagation gap but not every annotation or any curator's intent; O29844 also has InterPro/PANTHER mapping support. Direct PcrB chemistry and the current broad ether-lipid definition justify retaining the historical NEW despite that unresolved specific convention. Both-direction ancestry confirms GO:0008611 and GO:0046474 are neither ancestors nor descendants. No row/action/payload/order changed.
 
-Magnesium binding is now explicit in the opening of the existing synthase core description, consistent with its accepted cofactor-binding row. CoreFunction uses a Term for molecular_function and has no cofactor slot; the cofactor descriptor belongs to module functions, so it was not imposed on this gene schema. No separate binding-only core or NEW was added. The primary Mg omission/EDTA result remains the supporting evidence [PMID:23322418, “No product was found, indicating that Mg2+ is likely essential for catalysis.”].
+Magnesium binding is now explicit in the opening of the existing synthase core description, consistent with its accepted cofactor-binding row. CoreFunction uses a Term for molecular_function and has no cofactor slot; the cofactor descriptor belongs to module functions, so it was not imposed on this gene schema. No separate binding-only core or NEW was added. The primary Mg omission/EDTA result remains the supporting evidence [source: PMID:23322418 "No product was found, indicating that Mg2+ is likely essential for catalysis."].

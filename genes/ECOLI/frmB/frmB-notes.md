@@ -6,8 +6,8 @@ detoxification module.
 - Deep research: no deep-research provider credentials were available in this
   session, so no deep-research file was generated. The review rests on
   PMID:16567800 (abstract-only in cache) and the curated UniProt record.
-- FrmB and YeiG share S-formylglutathione as best substrate [PMID:16567800 "both proteins had the highest hydrolytic activity toward S-formylglutathione"].
-- Only the double deletion is formaldehyde sensitive [PMID:16567800 "The simultaneous deletion of both frmB and yeiG genes was required to increase the sensitivity of the growth of E. coli cells to formaldehyde"].
+- FrmB and YeiG share S-formylglutathione as best substrate [source: PMID:16567800 "both proteins had the highest hydrolytic activity toward S-formylglutathione"].
+- Only the double deletion is formaldehyde sensitive [source: PMID:16567800 "The simultaneous deletion of both frmB and yeiG genes was required to increase the sensitivity of the growth of E. coli cells to formaldehyde"].
 - formaldehyde metabolic process (GO:0046292) rows MODIFY to the catabolic child GO:0046294.
 
 ## 2026-12-22 PANTHER 19.0 IBA Phylogenetic Context Audit

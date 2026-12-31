@@ -19,14 +19,9 @@
 - The only paper is the Overhage et al. 2007 mini-Tn5-lux swarming screen of
   PAO1 (PMID:17158671; full text cached). PA5208 is one of 36
   swarming-deficient insertion mutants
-  [PMID:17158671 "36 mutants were identified with Tn5 insertions in genes for
-  the synthesis or function of flagellin and type IV pilus, in genes for the
-  Xcp-related type II secretion system, and in regulatory, metabolic,
-  chemosensory, and hypothetical genes with unknown functions."], and has a
-  growth defect [PMID:17158671 "and a PA5208 mutant that had a slight growth
-  defect"]. Biofilm: most non-flagellar, non-pilus mutants made somewhat less
-  biofilm [PMID:17158671 "all but five of the non-flagellum- or
-  non-pilus-related mutants showed a statistically significant"]. The screen
+  [source: PMID:17158671 "36 mutants were identified with Tn5 insertions in genes for the synthesis or function of flagellin and type IV pilus, in genes for the Xcp-related type II secretion system, and in regulatory, metabolic, chemosensory, and hypothetical genes with unknown functions."], and has a
+  growth defect [source: PMID:17158671 "and a PA5208 mutant that had a slight growth defect"]. Biofilm: most non-flagellar, non-pilus mutants made somewhat less
+  biofilm [source: PMID:17158671 "all but five of the non-flagellum- or non-pilus-related mutants showed a statistically significant"]. The screen
   used a 62 mM phosphate medium; Table 1 records possible polar effects of each
   insertion on downstream genes (the cached text does not include the table
   values), and PA5208 lies next to the Pit transporter gene PA5207.

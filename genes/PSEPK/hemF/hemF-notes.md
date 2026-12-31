@@ -7,8 +7,8 @@ coproporphyrinogen-III oxidase. UniProt assigns EC 1.3.3.3 and RHEA:18257,
 where molecular oxygen supports oxidative decarboxylation of the A- and B-ring
 propionates of coproporphyrinogen III to form protoporphyrinogen IX, two carbon
 dioxide molecules, and two waters
-[file:PSEPK/hemF/hemF-uniprot.txt "Catalyzes the aerobic"]
-[file:PSEPK/hemF/hemF-uniprot.txt "Reaction=coproporphyrinogen III + O2 + 2 H(+)"].
+[source: file:PSEPK/hemF/hemF-uniprot.txt "Catalyzes the aerobic"]
+[source: file:PSEPK/hemF/hemF-uniprot.txt "Reaction=coproporphyrinogen III + O2 + 2 H(+)"].
 UniProt also predicts a divalent-metal cofactor, a homodimer, and cytoplasmic
 localization through HAMAP-rule transfer rather than direct KT2440 assays.
 

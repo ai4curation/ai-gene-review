@@ -6,12 +6,9 @@ No Perplexity/Falcon/OpenAI deep research available (no provider keys); OpenScie
 read critically. Evidence: reviewed UniProt entry (HAMAP MF_01636) and E. coli/yeast UbiD-UbiX
 literature. No KT2440 experiment.
 
-- Two-component system: [PMID:25647642 "Our results suggest that UbiX and UbiD constitute a
-  similar two-component decarboxylase system and that the same flavin-based cofactor is
-  necessary for the biosynthesis of ubiquinone."]
-- E. coli genetics: [PMID:17889824 "both UbiX and UbiD are required for the decarboxylation of
-  4-hydroxy-3-octaprenyl-benzoate"]
-- Not in the Ubi metabolon: [PMID:30686758 "seven Ubi proteins form the Ubi complex"] - the
+- Two-component system: [source: PMID:25647642 "Our results suggest that UbiX and UbiD constitute a similar two-component decarboxylase system and that the same flavin-based cofactor is necessary for the biosynthesis of ubiquinone."]
+- E. coli genetics: [source: PMID:17889824 "both UbiX and UbiD are required for the decarboxylation of 4-hydroxy-3-octaprenyl-benzoate"]
+- Not in the Ubi metabolon: [source: PMID:30686758 "seven Ubi proteins form the Ubi complex"] - the
   seven are UbiE/F/G/H/I/J/K. The OpenScientist report's statement that UbiD works within the
   soluble metabolon is unsupported (reference_review LOW_QUALITY).
 - PAINT PTHR30108: root PTN000764648 GO:0005737, GO:0016831; bacterial UbiD node PTN000764659

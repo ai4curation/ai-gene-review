@@ -13,8 +13,8 @@ Drosophila melanogaster **Echs1** / CG6543 (FlyBase FBgn0033879; UniProt Q0E987,
 
 Human ECHS1 catalyses the second step of the mitochondrial beta-oxidation spiral: reversible hydration of a 2-trans-enoyl-CoA to the corresponding (3S)-3-hydroxyacyl-CoA (EC 4.2.1.17), acting on short/medium-chain substrates (C4-C16) with highest efficiency toward crotonyl-CoA. It also hydrates branched-chain amino acid pathway intermediates (methacrylyl-CoA/acryloyl-CoA from valine; 3-methylcrotonyl-CoA from leucine; tiglyl-CoA from isoleucine).
 
-- [PMID:26251176 "Short-chain enoyl-CoA hydratase-ECHS1-catalyses many metabolic pathways, including mitochondrial short-chain fatty acid β-oxidation and branched-chain amino acid catabolic pathways"].
-- [PMID:26251176 "Human ECHS1 catalyses the hydration of five substrates via different metabolic pathways, with the highest specificity for crotonyl-CoA and the lowest specificity for tiglyl-CoA."].
+- [source: PMID:26251176 "Short-chain enoyl-CoA hydratase-ECHS1-catalyses many metabolic pathways, including mitochondrial short-chain fatty acid β-oxidation and branched-chain amino acid catabolic pathways"].
+- [source: PMID:26251176 "Human ECHS1 catalyses the hydration of five substrates via different metabolic pathways, with the highest specificity for crotonyl-CoA and the lowest specificity for tiglyl-CoA."].
 
 The fly UniProt DR block records the corresponding GO/pathway assignments: enoyl-CoA hydratase activity (GO:0004300, ISS), 3-hydroxypropionyl-CoA dehydratase activity (GO:0043956, ISS), fatty acid beta-oxidation (GO:0006635, ISS), L-valine catabolic process (GO:0006574, IMP), and mitochondrion (GO:0005739, IDA) [Echs1-uniprot.txt DR GO lines]. Reactome links the fly gene to "Branched-chain amino acid catabolism" (R-DME-70895) and to the beta-oxidation spiral steps (R-DME-77310/77346/77348/77350/77352) [Echs1-uniprot.txt DR Reactome lines].
 

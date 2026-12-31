@@ -2,7 +2,7 @@
 
 ## 2026-11-05
 
-The purified YhjH assay and E48A catalytic control support c-di-GMP cleavage [PMID:18765794, “Purified YhjH was active as a c-di-GMP-cleaving phosphodiesterase”]. Global-pool measurements establish why its depletion affects multiple outputs [PMID:29018125]. This does not mean every DGC/PDE acts on one uniform cellular pool.
+The purified YhjH assay and E48A catalytic control support c-di-GMP cleavage [source: PMID:18765794 "Purified YhjH was active as a c-di-GMP-cleaving phosphodiesterase"]. Global-pool measurements establish why its depletion affects multiple outputs [PMID:29018125]. This does not mean every DGC/PDE acts on one uniform cellular pool.
 
 The full PMC text of PMID:26553851 was inspected online (https://pmc.ncbi.nlm.nih.gov/articles/PMC4719445/): PdeH is described as a soluble PDE without a signal-input domain. The standard cache refresh still returned abstract-only material, so no full-text quotation is asserted against that cache. The membrane IBA is marked over-annotated based on target-specific architecture and published localization description. No IRD/IKR loss was found by `paint-losses`.
 

@@ -33,15 +33,11 @@ for Lbu, because no phage-challenge experiment on LbuCas13a appears in the cache
 ## 2. Two chemically and mechanistically distinct RNase activities
 
 This is the entry on which the two-activity model was established:
-[PMID:27669025 "Here we show that bacterial C2c2 possesses a unique RNase activity responsible for
-CRISPR RNA maturation that is distinct from its RNA-activated single-stranded RNA degradation
-activity. These dual RNase functions are chemically and mechanistically different from each other"].
+[source: PMID:27669025 "Here we show that bacterial C2c2 possesses a unique RNase activity responsible for CRISPR RNA maturation that is distinct from its RNA-activated single-stranded RNA degradation activity. These dual RNase functions are chemically and mechanistically different from each other"].
 
 ### 2a. pre-crRNA processing — metal-independent, non-HEPN site
 
-[PMID:27669025 "Mechanistic studies of LbuC2c2 revealed that processing activity was unaffected by
-the presence of divalent metal ion chelators EDTA or EGTA (Fig. 2c), indicative of a metal
-ion-independent RNA hydrolytic mechanism."] Products were established by end-group chemistry: the
+[source: PMID:27669025 "Mechanistic studies of LbuC2c2 revealed that processing activity was unaffected by the presence of divalent metal ion chelators EDTA or EGTA (Fig. 2c), indicative of a metal ion-independent RNA hydrolytic mechanism."] Products were established by end-group chemistry: the
 5' flanking product carries a 2',3'-cyclic phosphate (removable by T4 PNK) and the 3' product a
 5'-hydroxyl. UniProt records this as "pre-crRNA processing yields a 5'-OH and probably a 2',3'-cyclic
 phosphate".
@@ -55,39 +51,29 @@ processing".
 The site separation was proved both ways round, which is why this is a genuinely two-site enzyme
 rather than one site with two substrate preferences:
 - HEPN mutants lose target cleavage, keep processing:
-  [PMID:27669025 "Double and quadruple mutants of conserved HEPN residues (R472A, R477A, R1048A and
-  R1053) retained robust pre-crRNA cleavage activity (Fig. 3c). By contrast, all HEPN mutations
-  abolished RNA-guided cleavage activity while not affecting crRNA or ssRNA-binding ability"]
+  [source: PMID:27669025 "Double and quadruple mutants of conserved HEPN residues (R472A, R477A, R1048A and R1053) retained robust pre-crRNA cleavage activity (Fig. 3c). By contrast, all HEPN mutations abolished RNA-guided cleavage activity while not affecting crRNA or ssRNA-binding ability"]
 - R1079A loses processing, keeps target cleavage:
-  [PMID:27669025 "We identified an arginine residue (R1079A) that upon mutation resulted in severely
-  attenuated pre-crRNA processing activity (Fig. 3c). This C2c2 mutant enzyme retained crRNA-binding
-  ability as well as RNA target cleavage activity"]
+  [source: PMID:27669025 "We identified an arginine residue (R1079A) that upon mutation resulted in severely attenuated pre-crRNA processing activity (Fig. 3c). This C2c2 mutant enzyme retained crRNA-binding ability as well as RNA target cleavage activity"]
 - conclusion stated explicitly:
   [source: PMID:27669025 "Taken together, our results show that distinct active sites within the C2c2 protein catalyze pre-crRNA processing and RNA-directed RNA cleavage."] (quotation truncated at a page break in the cached text)
 
 Target binding then unleashes indiscriminate cleavage of bystander RNA, with enormous turnover:
-[PMID:27669025 "the activation of C2c2 to cleave thousands of trans-RNAs for every target RNA
-detected enables potent signal amplification"]. UniProt adds the quantitative details: target
+[source: PMID:27669025 "the activation of C2c2 to cleave thousands of trans-RNAs for every target RNA detected enables potent signal amplification"]. UniProt adds the quantitative details: target
 cleavage is ~80-fold faster than processing and uses a different active site; activation occurs with
 10 fM target RNA (PMID:28475872); and crRNA maturation is not required for activation, though its
 absence lowers it.
 
 The structural mechanism of activation is an induced-fit assembly of the HEPN site:
-[PMID:28757251 "The guide-target RNA duplex formation triggers HEPN1 domain to move toward HEPN2
-domain, activating the HEPN catalytic site of Cas13a protein, which subsequently cleaves both
-single-stranded target and collateral RNAs in a non-specific manner."] This also explains the 20-nt
+[source: PMID:28757251 "The guide-target RNA duplex formation triggers HEPN1 domain to move toward HEPN2 domain, activating the HEPN catalytic site of Cas13a protein, which subsequently cleaves both single-stranded target and collateral RNAs in a non-specific manner."] This also explains the 20-nt
 minimum duplex length UniProt records for activation. Structures are of this protein:
-[PMID:28757251 "we have determined the crystal structure of Leptotrichia buccalis (Lbu) Cas13a bound
-to crRNA and its target RNA, as well as the cryo-EM structure of the LbuCas13a-crRNA complex"].
+[source: PMID:28757251 "we have determined the crystal structure of Leptotrichia buccalis (Lbu) Cas13a bound to crRNA and its target RNA, as well as the cryo-EM structure of the LbuCas13a-crRNA complex"].
 
 ## 3. The DNA-targeting report, and why it changes nothing in the annotations
 
 UniProt's FUNCTION block ends with "Also targets DNA (PubMed:40542106)", which reads at first glance
 as a DNase claim. The abstract says the opposite about cleavage:
-[PMID:40542106 "We discover the ability of Leptotrichia buccalis Cas13a (LbuCas13a) to directly
-target DNA without the restrictions of protospacer flanking sequence and protospacer adjacent motif
-sequences, coupled with robust trans-cleavage activity."] and, decisively,
-[PMID:40542106 "Contrary to conventional understanding, LbuCas13a does not degrade DNA targets."]
+[source: PMID:40542106 "We discover the ability of Leptotrichia buccalis Cas13a (LbuCas13a) to directly target DNA without the restrictions of protospacer flanking sequence and protospacer adjacent motif sequences, coupled with robust trans-cleavage activity."] and, decisively,
+[source: PMID:40542106 "Contrary to conventional understanding, LbuCas13a does not degrade DNA targets."]
 
 So: a DNA target can *bind* the crRNA and *activate* the HEPN site, whose trans activity then
 destroys RNA — but the DNA itself is not cleaved. No DNA nuclease function is asserted. Two further

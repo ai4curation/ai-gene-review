@@ -19,15 +19,15 @@ lineage (`just paint-losses ECOLI aroB`).
 - 3-Dehydroquinate synthase (DHQS, EC 4.2.3.4), step 2 of the shikimate pathway:
   DAHP = 3-dehydroquinate + phosphate (RHEA:21968).
   [UniProt P07639 CC FUNCTION "Catalyzes the conversion of 3-deoxy-D-arabino-heptulosonate 7-phosphate (DAHP) to dehydroquinate (DHQ)."]
-- Gene-enzyme link and purification: [PMID:6386050 "Dehydroquinate synthase has been purified 9000-fold from Escherichia coli K-12 (strain MM294)."]
-  [PMID:6386050 "The synthase is encoded by the aroB gene"]
-  Overexpression from the cloned gene raised activity: [PMID:6386050 "Subcloning of the aroB gene behind a tac promoter results in E. coli transformants that produce 1000 times more enzyme than MM294"]
+- Gene-enzyme link and purification: [source: PMID:6386050 "Dehydroquinate synthase has been purified 9000-fold from Escherichia coli K-12 (strain MM294)."]
+  [source: PMID:6386050 "The synthase is encoded by the aroB gene"]
+  Overexpression from the cloned gene raised activity: [source: PMID:6386050 "Subcloning of the aroB gene behind a tac promoter results in E. coli transformants that produce 1000 times more enzyme than MM294"]
 - Mechanism: an oxidation at C-5 by tightly bound NAD+, then phosphate elimination,
   reduction, ring opening and intramolecular aldol cyclisation.
-  [PMID:353051 "The presence of 3H in the formate corresponding to 15% of the enzyme was interpreted as indicating a 5-dehydro derivative of the substrate as an intermediate of the reaction."]
-- Cofactors: [PMID:2514789 "The homogeneous enzyme, purified from the overproducing strain RB791 (pJB14), is a monomeric metalloenzyme of Mr = 39,000 that contains 1 mol of tightly bound Co(II) according to atomic absorption analysis."]
-  [PMID:2514789 "Reconstitution of the apoenzyme with Zn(II) (which is probably the functioning metal in vivo) restores activity to 53% of the level observed with the Co(II)-holoenzyme."]
-  [PMID:2514789 "Dehydroquinate synthase also binds 1 mol of NAD+, the presence of which is essential for catalytic activity."]
+  [source: PMID:353051 "The presence of 3H in the formate corresponding to 15% of the enzyme was interpreted as indicating a 5-dehydro derivative of the substrate as an intermediate of the reaction."]
+- Cofactors: [source: PMID:2514789 "The homogeneous enzyme, purified from the overproducing strain RB791 (pJB14), is a monomeric metalloenzyme of Mr = 39,000 that contains 1 mol of tightly bound Co(II) according to atomic absorption analysis."]
+  [source: PMID:2514789 "Reconstitution of the apoenzyme with Zn(II) (which is probably the functioning metal in vivo) restores activity to 53% of the level observed with the Co(II)-holoenzyme."]
+  [source: PMID:2514789 "Dehydroquinate synthase also binds 1 mol of NAD+, the presence of which is essential for catalytic activity."]
   Km for NAD+ 80 nM; Km for DAHP 0.6-5.5 uM (UniProt, from PMID:2514789).
 - Quaternary structure: monomer (PMID:6386050, PMID:2514789). Maitra and Sprinson's
   earlier Mr of about 57,000 (PMID:353051) is out of line with the 362-residue sequence
@@ -35,7 +35,7 @@ lineage (`just paint-losses ECOLI aroB`).
 
 ## Localization
 
-- Soluble cytoplasmic (cytosolic) enzyme: [PMID:6386050 "the synthase constitutes 5% of the soluble protein of the cell."]
+- Soluble cytoplasmic (cytosolic) enzyme: [source: PMID:6386050 "the synthase constitutes 5% of the soluble protein of the cell."]
   No signal peptide or transmembrane segment in the UniProt record.
 
 ## Interactions

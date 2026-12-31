@@ -1,7 +1,7 @@
 # exsA (PA1713, P26993) review notes
 
 AraC/XylS-family master activator of the P. aeruginosa type III secretion system.
-Purified ExsA binds T3SS promoters [PMID:18373522 "ExsA(His) specifically bound T3SS promoters with high affinity as determined by electrophoretic mobility shift assays (EMSA)."] and its C-terminal domain activates transcription [PMID:19376850 "we show that the CTD of ExsA binds to ExsA-dependent promoters in vitro and activates transcription from ExsA-dependent promoters both in vitro and in vivo"]. It is held inactive by ExsD [PMID:20008065 "find that the ExsD.ExsA complex lacks DNA binding activity"]. ExsA is required for (activates) the pathway [PMID:1655713 "The ExsA gene product appeared to be required for induction of exoenzyme S synthesis above a low basal level."].
+Purified ExsA binds T3SS promoters [source: PMID:18373522 "ExsA(His) specifically bound T3SS promoters with high affinity as determined by electrophoretic mobility shift assays (EMSA)."] and its C-terminal domain activates transcription [source: PMID:19376850 "we show that the CTD of ExsA binds to ExsA-dependent promoters in vitro and activates transcription from ExsA-dependent promoters both in vitro and in vivo"]. It is held inactive by ExsD [source: PMID:20008065 "find that the ExsD.ExsA complex lacks DNA binding activity"]. ExsA is required for (activates) the pathway [source: PMID:1655713 "The ExsA gene product appeared to be required for induction of exoenzyme S synthesis above a low basal level."].
 
 ## PseudoCAP IBA-seed assessment
 

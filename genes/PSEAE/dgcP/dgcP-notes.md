@@ -16,10 +16,7 @@ protein.
 - Aragon et al. 2015 (PMID:25809128; abstract only). DgcP activity in P.
   savastanoi depends on an intact GGDEF domain; deletion of dgcP in P.
   savastanoi and P. aeruginosa PAK increases motility and reduces biofilm
-  [PMID:25809128 "deletion of the dgcP gene revealed that DgcP negatively
-  regulates motility and positively controls biofilm formation in both the olive
-  tree pathogen P. savastanoi pv. savastanoi and the human opportunistic pathogen
-  Pseudomonas aeruginosa"]. Source of the UniProt EXP row. From the abstract it
+  [source: PMID:25809128 "deletion of the dgcP gene revealed that DgcP negatively regulates motility and positively controls biofilm formation in both the olive tree pathogen P. savastanoi pv. savastanoi and the human opportunistic pathogen Pseudomonas aeruginosa"]. Source of the UniProt EXP row. From the abstract it
   is unclear whether the P. aeruginosa protein itself was assayed; the term is
   correct regardless (PMID:16477007).
 - UniProt FUNCTION (curated, ECO:0000269 PubMed:25809128): "Catalyzes the

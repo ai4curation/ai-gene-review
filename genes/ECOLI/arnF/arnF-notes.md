@@ -10,7 +10,7 @@
 
 ## Core Function
 
-ArnF is one subunit of an undecaprenyl phosphate-alpha-L-Ara4N flippase heterodimer (ArnE/ArnF). This flippase translocates 4-amino-4-deoxy-L-arabinose-phosphoundecaprenol (alpha-L-Ara4N-phosphoundecaprenol) from the cytoplasmic to the periplasmic side of the inner membrane [PMID:17928292 "PmrL and PmrM could specifically function to flip undecaprenyl phosphate-α-L-Ara4N from the cytosolic to the periplasmic side of the inner membrane, possibly functioning as a heterodimer"].
+ArnF is one subunit of an undecaprenyl phosphate-alpha-L-Ara4N flippase heterodimer (ArnE/ArnF). This flippase translocates 4-amino-4-deoxy-L-arabinose-phosphoundecaprenol (alpha-L-Ara4N-phosphoundecaprenol) from the cytoplasmic to the periplasmic side of the inner membrane [source: PMID:17928292 "PmrL and PmrM could specifically function to flip undecaprenyl phosphate-α-L-Ara4N from the cytosolic to the periplasmic side of the inner membrane, possibly functioning as a heterodimer"].
 
 This flipping step is essential for the L-Ara4N modification of lipid A by ArnT (whose active site faces the periplasm), which in turn is required for polymyxin resistance [source: file:ECOLI/arnF/arnF-uniprot.txt "Cells lacking this gene are polymyxin sensitive"] (PMID:17928292).
 
@@ -29,20 +29,20 @@ ArnF operates in the L-Ara4N lipid A modification pathway:
 ## Key Evidence (PMID:17928292 - Yan, Guan, Raetz 2007)
 
 ### Deletion phenotype
-- arnF deletion (pmrM deletion) in pmrAc background: polymyxin-sensitive [PMID:17928292 "the pmrL and the pmrM deletion mutants (as well as the double deletion mutant) were sensitive to 15 μg/ml polymyxin"]
-- Lipid A lacks L-Ara4N modification (>95% reduction) [PMID:17928292 "In the pmrL or pmrM deletion mutants, over 95% of each of the L-Ara4N-modified lipid A species was missing"]
-- Undecaprenyl phosphate-alpha-L-Ara4N levels NOT reduced - the substrate accumulates but can't be flipped [PMID:17928292 "undecaprenyl phosphate-α-L-Ara4N levels were the same or slightly higher in the mutants"]
+- arnF deletion (pmrM deletion) in pmrAc background: polymyxin-sensitive [source: PMID:17928292 "the pmrL and the pmrM deletion mutants (as well as the double deletion mutant) were sensitive to 15 μg/ml polymyxin"]
+- Lipid A lacks L-Ara4N modification (>95% reduction) [source: PMID:17928292 "In the pmrL or pmrM deletion mutants, over 95% of each of the L-Ara4N-modified lipid A species was missing"]
+- Undecaprenyl phosphate-alpha-L-Ara4N levels NOT reduced - the substrate accumulates but can't be flipped [source: PMID:17928292 "undecaprenyl phosphate-α-L-Ara4N levels were the same or slightly higher in the mutants"]
 
 ### Flippase evidence (sulfo-NHS-biotin assay)
-- Membrane-impermeable sulfo-NHS-biotin labeling of undecaprenyl-phosphate-L-Ara4N reduced 4-5 fold in arnF mutant vs parent [PMID:17928292 "4–5-fold reduction in ratio of the monoisotopic peak areas for biotinylated undecaprenyl phosphate-α-L-Ara4N"]
+- Membrane-impermeable sulfo-NHS-biotin labeling of undecaprenyl-phosphate-L-Ara4N reduced 4-5 fold in arnF mutant vs parent [source: PMID:17928292 "4–5-fold reduction in ratio of the monoisotopic peak areas for biotinylated undecaprenyl phosphate-α-L-Ara4N"]
 - Membrane-permeable NHS-biotin labeling unaffected - ruling out sequestration or degradation
 - arnT mutant shows NO reduction in sulfo-NHS-biotin labeling, proving ArnT is not the flippase
 
 ### Complementation
-- Polymyxin resistance restored by pWSK29-PmrM (arnF) but NOT by pWSK29-PmrL (arnE), demonstrating non-redundant, indispensable roles [PMID:17928292 "polymyxin resistance was recovered in the pmrM deletion mutant AY101 by transforming with pWSK29-PmrM"]
+- Polymyxin resistance restored by pWSK29-PmrM (arnF) but NOT by pWSK29-PmrL (arnE), demonstrating non-redundant, indispensable roles [source: PMID:17928292 "polymyxin resistance was recovered in the pmrM deletion mutant AY101 by transforming with pWSK29-PmrM"]
 
 ### Subunit
-- Forms heterodimer with ArnE (PmrL) [PMID:17928292 "PmrL and PmrM could specifically function to flip...possibly functioning as a heterodimer"]
+- Forms heterodimer with ArnE (PmrL) [source: PMID:17928292 "PmrL and PmrM could specifically function to flip...possibly functioning as a heterodimer"]
 
 ## Protein Family
 - Related to small multidrug resistance (SMR) transporters / EmrE-like
@@ -53,7 +53,7 @@ ArnF operates in the L-Ara4N lipid A modification pathway:
 ## Regulation
 - Induced by BasR (PmrA homolog in E. coli) [PMID:15569938]
 - Part of the arnBCADTEF operon (previously yfbE operon / pmrHFIJKLM in Salmonella)
-- The BasS-BasR two-component system responds to iron [PMID:15322361 "the BasS-BasR system is essential for this iron-dependent induction of yfbE"]
+- The BasS-BasR two-component system responds to iron [source: PMID:15322361 "the BasS-BasR system is essential for this iron-dependent induction of yfbE"]
 
 ## Response to Iron
 - The yfbE operon (now arn operon) is induced in response to external iron [PMID:15322361]

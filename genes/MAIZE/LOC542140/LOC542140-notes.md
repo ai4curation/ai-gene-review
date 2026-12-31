@@ -11,7 +11,7 @@
 - Key papers PMID:22792398 and PMID:23144728 are expression-only (RT-PCR induction by herbicides
   and a safener). The transport claim (GSH/GS-conjugate uptake in yeast) rests on the authors' own
   earlier work, which is not in PubMed:
-  [PMID:23144728 "Our earlier work has shown that ZmGT1 is able to mediate the uptake of both GSH and GS conjugates by yeast cells"].
+  [source: PMID:23144728 "Our earlier work has shown that ZmGT1 is able to mediate the uptake of both GSH and GS conjugates by yeast cells"].
 - Closest characterised ortholog: AtOPT3 (80.3% identity), a phloem plasma-membrane Fe/Cd/Cu
   transporter (PMID:24867923, PMID:24880337, PMID:36814393).
 - Decisions:

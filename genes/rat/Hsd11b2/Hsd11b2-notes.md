@@ -26,13 +26,13 @@ and a CAUTION note
    The mouse donor (UniProtKB:P51661 / MGI:MGI:104720) annotation comes from
    PMID:30340023, where HSD11B2 is characterized as an oxysterol synthase acting
    upstream of SMO
-   [PMID:30340023 "Either genetic or pharmacologic inhibition of HSD11β2, an oxysterol synthase, attenuates HH signal transduction and the growth of HH pathway-associated medulloblastoma."],
+   [source: PMID:30340023 "Either genetic or pharmacologic inhibition of HSD11β2, an oxysterol synthase, attenuates HH signal transduction and the growth of HH pathway-associated medulloblastoma."],
    positioned between PTCH1 and SUFU
-   [PMID:30340023 "Like sterol depletion, depleting HSD11β2 attenuated HH signaling in Ptch1−/− MEFs, but not Sufu−/− MEFs, suggesting that HSD11β2 modulates HH signaling downstream of PTCH1 and upstream of SUFU"],
+   [source: PMID:30340023 "Like sterol depletion, depleting HSD11β2 attenuated HH signaling in Ptch1−/− MEFs, but not Sufu−/− MEFs, suggesting that HSD11β2 modulates HH signaling downstream of PTCH1 and upstream of SUFU"],
    with rescue by the downstream oxysterols
-   [PMID:30340023 "Following genetic or pharmacologic inhibition of HSD11β2, the addition of 7k-C, 7β,27-DHC, and 7k,27-OHC restored HH pathway activity"].
+   [source: PMID:30340023 "Following genetic or pharmacologic inhibition of HSD11β2, the addition of 7k-C, 7β,27-DHC, and 7k,27-OHC restored HH pathway activity"].
    The glucocorticoid-mediated explanation was tested and excluded in that paper
-   [PMID:30340023 "However, deletion of HSD11β2 in the cerebellum did not affect glucocorticoid target gene expression (Figures S5A and S5B), suggesting that HSD11β2 may not be critical for restraining physiological levels of glucocorticoids in the cerebellum."].
+   [source: PMID:30340023 "However, deletion of HSD11β2 in the cerebellum did not affect glucocorticoid target gene expression (Figures S5A and S5B), suggesting that HSD11β2 may not be critical for restraining physiological levels of glucocorticoids in the cerebellum."].
    Kept as non-core (not ACCEPT) because the enzyme catalyses a biosynthetic step
    upstream of the SMO ligand rather than acting within the pathway, and because the
    effect is confined to cell types expressing the enzyme in Hedgehog-active domains
@@ -46,9 +46,9 @@ and a CAUTION note
    MARK_AS_OVER_ANNOTATED -> KEEP_AS_NON_CORE.**
    The previous reason called this a family-level SDR transfer. It is not: the
    oxidation is directly demonstrated and isomer-specific
-   [PMID:30340023 "HSD11β2 increased 7k-C production in 7β-OHC-treated cells, but not in 7a-OHC-treated cells (Figure 4B)."],
+   [source: PMID:30340023 "HSD11β2 increased 7k-C production in 7β-OHC-treated cells, but not in 7a-OHC-treated cells (Figure 4B)."],
    inhibitor-sensitive in cells and cilia
-   [PMID:30340023 "Pharmacologic inhibition of HSD11β2 reduced 7k-C in LLC-PK1 cells and cilia (Figure 4E), further indicating that HSD11β2 generates 7k-C."],
+   [source: PMID:30340023 "Pharmacologic inhibition of HSD11β2 reduced 7k-C in LLC-PK1 cells and cilia (Figure 4E), further indicating that HSD11β2 generates 7k-C."],
    and the rat UniProt record carries both the conversion and RHEA:68656.
    Retained as non-core with an explicit caveat: the GO term names NADP(+) as
    cofactor, and the cofactor actually used for the 7beta-oxidation by the rat enzyme

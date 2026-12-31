@@ -26,8 +26,7 @@ architecture of mammalian PRG4/lubricin (SMB x2, mucin-like domain, hemopexin), 
 form. PANTHER: PTHR22917:SF1 "PROTEOGLYCAN 4". PE 4 (predicted).
 
 Paralogy: the teleost genome duplication produced prg4a (Dre2) and prg4b (Dre20); spotted gar
-has one prg4 [PMID:27434666 "the teleost genome duplication (TGD) generated Prg4a and Prg4b
-found in extant teleosts"].
+has one prg4 [source: PMID:27434666 "the teleost genome duplication (TGD) generated Prg4a and Prg4b found in extant teleosts"].
 
 ### Literature
 

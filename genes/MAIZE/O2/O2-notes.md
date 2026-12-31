@@ -11,8 +11,7 @@
   NEW row.
 - Key paper PMID:22937104 (full text read): ZmTaxilin binds O2 and retains it
   outside the nucleus; YFP-O2 activates the 22-kD zein z1C promoter 3-4 fold in
-  onion cells [PMID:22937104 "YFP-O2 is able to induce transcription of the z1C
-  promoter by 3–4 fold relative to the negative controls"].
+  onion cells [source: PMID:22937104 "YFP-O2 is able to induce transcription of the z1C promoter by 3–4 fold relative to the negative controls"].
 - Other papers abstract only: PMID:1392590 (binding site + yeast activation),
   PMID:2001677 (b-32 and own promoter), PMID:1899843 (o2-676 R->K loses
   binding), PMID:8453304 (OHP1), PMID:9207153 (PBF), PMID:1332794 (NLS),

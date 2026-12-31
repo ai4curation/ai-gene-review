@@ -2,7 +2,7 @@
 
 ## Identifier Mapping
 
-- In KT2440, the literature gene name `phaZ` maps to locus `PP_5004` and UniProt `Q88D24`, even though the UniProt gene line currently says `Name=phaB`. [file:PSEPK/phaZ/phaZ-uniprot.txt, "SubName: Full=Poly(3-hydroxyalkanoate) depolymerase"; "GN   Name=phaB"; "GN   OrderedLocusNames=PP_5004"; "DR   ESTHER; psepu-PHAZ; PHA_depolymerase_arom."]
+- In KT2440, the literature gene name `phaZ` maps to locus `PP_5004` and UniProt `Q88D24`, even though the UniProt gene line currently says `Name=phaB`. [source: file:PSEPK/phaZ/phaZ-uniprot.txt "SubName: Full=Poly(3-hydroxyalkanoate) depolymerase"] [source: file:PSEPK/phaZ/phaZ-uniprot.txt "Name=phaB"] [source: file:PSEPK/phaZ/phaZ-uniprot.txt "OrderedLocusNames=PP_5004"] [source: file:PSEPK/phaZ/phaZ-uniprot.txt "ESTHER; psepu-PHAZ; PHA_depolymerase_arom."]
 
 ## Core Function
 

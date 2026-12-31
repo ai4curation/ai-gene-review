@@ -7,8 +7,7 @@
 - GO-CAM 6086f4f200000223 ("canonical Wnt signaling pathway via wg-fz2") models fz2 as Wnt receptor
   activity in the plasma membrane, consistent with this review.
 - Core: Wnt receptor activity (Wg, Wnt4, Wnt5) at the plasma membrane; canonical Wnt signalling with
-  Arrow; non-canonical Frizzled Nuclear Import pathway at the NMJ [PMID:16311339 "The C terminus of
-  DFrizzled2 is cleaved and translocated into the nucleus"].
+  Arrow; non-canonical Frizzled Nuclear Import pathway at the NMJ [source: PMID:16311339 "The C terminus of DFrizzled2 is cleaved and translocated into the nucleus"].
 - Decisions: generic terms (membrane, transmembrane signaling receptor activity, cell surface receptor
   signaling pathway, Wnt signaling pathway) MODIFIED to specific descendants; protein binding (Grip)
   MODIFIED to PDZ domain binding [PMID:16682643]. Developmental process rows kept as non-core.

@@ -15,12 +15,12 @@ Thus LCYE commits flux into the beta,epsilon (alpha-carotene/lutein) branch vers
 (beta-carotene/zeaxanthin/violaxanthin/neoxanthin) branch. It is a nuclear-encoded,
 plastid-targeted, membrane-associated flavoenzyme.
 
-- UniProt EC and reaction [file:ARATH/LCYE/LCYE-uniprot.txt "EC=5.5.1.18"];
-  [file:ARATH/LCYE/LCYE-uniprot.txt "a carotenoid psi-end derivative = a carotenoid epsilon-end"]
+- UniProt EC and reaction [source: file:ARATH/LCYE/LCYE-uniprot.txt "EC=5.5.1.18"];
+  [source: file:ARATH/LCYE/LCYE-uniprot.txt "a carotenoid psi-end derivative = a carotenoid epsilon-end"]
   (Rhea:RHEA:55616).
-- Function statement [file:ARATH/LCYE/LCYE-uniprot.txt "epsilon-cyclization reaction which converts lycopene to delta-carotene"];
-  [file:ARATH/LCYE/LCYE-uniprot.txt "Required for lutein biosynthesis (PubMed:9789087)."].
-- Family [file:ARATH/LCYE/LCYE-uniprot.txt "Belongs to the lycopene cyclase family."]; PANTHER
+- Function statement [source: file:ARATH/LCYE/LCYE-uniprot.txt "epsilon-cyclization reaction which converts lycopene to delta-carotene"];
+  [source: file:ARATH/LCYE/LCYE-uniprot.txt "Required for lutein biosynthesis (PubMed:9789087)."].
+- Family [source: file:ARATH/LCYE/LCYE-uniprot.txt "Belongs to the lycopene cyclase family."]; PANTHER
   PTHR39757:SF3 (LYCOPENE EPSILON CYCLASE, CHLOROPLASTIC) per UniProt DR line and
   modules/carotene_backbone_biosynthesis.yaml.
 
@@ -30,19 +30,19 @@ plastid-targeted, membrane-associated flavoenzyme.
   enzymes of Arabidopsis"). full_text_available: FALSE (abstract only). Primary functional/
   catalytic paper: identified and expressed the beta and epsilon cyclase cDNAs; epsilon cyclase
   adds one ring giving delta-carotene, beta cyclase adds two giving beta-carotene, combined they
-  give alpha-carotene. [PMID:8837512 "both enzymes use the linear, symmetrical"];
-  [PMID:8837512 "forming the monocyclic delta-carotene (epsilon, psi-carotene)"];
-  [PMID:8837512 "The cyclization of lycopene (psi, psi-carotene) is a key branch point"].
+  give alpha-carotene. [source: PMID:8837512 "both enzymes use the linear, symmetrical"];
+  [source: PMID:8837512 "forming the monocyclic delta-carotene (epsilon, psi-carotene)"];
+  [source: PMID:8837512 "The cyclization of lycopene (psi, psi-carotene) is a key branch point"].
   UniProt cites this for FUNCTION and CATALYTIC ACTIVITY (ECO:0000269). GOA attributes the
   chloroplast TAS row to this PMID.
 
 - PMID:8837513 (Pogson 1996, "Arabidopsis carotenoid mutants demonstrate that lutein is not
   essential"). full_text_available: FALSE (abstract only). Genetics paper defining lut1 and
   lut2. lut2 = disruption of epsilon-ring cyclization; cosegregates with the epsilon cyclase
-  gene. [PMID:8837513 "phenotype is consistent with a disruption of epsilon ring cyclization."];
-  [PMID:8837513 "locus cosegregates with the recently isolated epsilon cyclase gene"];
-  [PMID:8837513 "lutein biosynthesis but not for the biosynthesis of beta, beta-carotenoids."];
-  [PMID:8837513 "regulating lutein levels and the ratio of lutein to beta,beta-carotenoids."].
+  gene. [source: PMID:8837513 "phenotype is consistent with a disruption of epsilon ring cyclization."];
+  [source: PMID:8837513 "locus cosegregates with the recently isolated epsilon cyclase gene"];
+  [source: PMID:8837513 "lutein biosynthesis but not for the biosynthesis of beta, beta-carotenoids."];
+  [source: PMID:8837513 "regulating lutein levels and the ratio of lutein to beta,beta-carotenoids."].
   GOA attributes the GO:0016117 IMP row and the GO:0045435 lycopene epsilon cyclase activity TAS
   row to this PMID. (The catalytic characterization itself is in Cunningham PMID:8837512/
   PMID:11226339, but the function is correct for the gene, so these are ACCEPTed and the curator
@@ -51,17 +51,17 @@ plastid-targeted, membrane-associated flavoenzyme.
 - PMID:9789087 (Pogson 1998, "Altered xanthophyll compositions..."). full_text_available: TRUE.
   lut2 eliminates lutein, replaced mainly by violaxanthin/antheraxanthin; lut2 confirmed as a
   disruption of lycopene epsilon-cyclase; both zeaxanthin and lutein contribute to NPQ.
-  [PMID:9789087 "lutein is replaced mainly by a stoichiometric increase in violaxanthin"];
-  [PMID:9789087 "The lut2 mutation eliminates lutein production and is"];
-  [PMID:9789087 "both zeaxanthin and lutein contribute to nonphotochemical quenching"].
+  [source: PMID:9789087 "lutein is replaced mainly by a stoichiometric increase in violaxanthin"];
+  [source: PMID:9789087 "The lut2 mutation eliminates lutein production and is"];
+  [source: PMID:9789087 "both zeaxanthin and lutein contribute to nonphotochemical quenching"].
   UniProt cites this for FUNCTION (Required for lutein biosynthesis) and DISRUPTION PHENOTYPE.
 
 - PMID:11226339 (Cunningham & Gantt 2001, "One ring or two?"). full_text_available: TRUE.
   Arabidopsis LCYe adds one epsilon-ring to lycopene giving delta-carotene; a single-residue
   molecular switch (Arabidopsis L448) determines mono- vs bi-epsilon-cyclase; L448H/L448R yield
-  bi-epsilon-cyclase. [PMID:11226339 "adds one epsilon-ring to the symmetrical linear substrate lycopene"];
-  [PMID:11226339 "A single amino acid was found to act as a molecular switch: lettuce"];
-  [PMID:11226339 "complementary Arabidopsis LCYe mutant, L448H, added two epsilon-rings."].
+  bi-epsilon-cyclase. [source: PMID:11226339 "adds one epsilon-ring to the symmetrical linear substrate lycopene"];
+  [source: PMID:11226339 "A single amino acid was found to act as a molecular switch: lettuce"];
+  [source: PMID:11226339 "complementary Arabidopsis LCYe mutant, L448H, added two epsilon-rings."].
   UniProt cites this for CATALYTIC ACTIVITY and the ALA-447/LEU-448 MUTAGENESIS features.
 
 - PMID:16890225 (Fiore 2006, "Elucidation of the beta-carotene hydroxylation pathway").

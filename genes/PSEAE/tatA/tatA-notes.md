@@ -11,8 +11,8 @@ empty PMC body for PMC1447448), and the parallel tatC review (genes/PSEAE/tatC).
   substrate-bound TatBC receptor to form the active translocon (UniProt CC:FUNCTION and
   CC:SUBUNIT, HAMAP MF_00236; one TM segment, residues 1-21).
 - In P. aeruginosa, the Tat pathway exports PvdN to the periplasm and is needed for pyoverdine
-  production [PMID:16621825 "However, in the tat mutant, no Pvd was produced."];
-  [PMID:16621825 "We located PvdN, a still unknown but essential component in Pvd biogenesis, at the periplasmic side of the cytoplasmic membrane and showed that its export is Tat dependent."].
+  production [source: PMID:16621825 "However, in the tat mutant, no Pvd was produced."];
+  [source: PMID:16621825 "We located PvdN, a still unknown but essential component in Pvd biogenesis, at the periplasmic side of the cytoplasmic membrane and showed that its export is Tat dependent."].
 - The abstract does not say which tat gene the mutant lacks. PseudoCAP attached the same
   paper, with the same two terms (GO:0008320 and GO:0033281, IMP), to both tatA and tatC
   (tatC-goa.tsv). If the mutant was a single-gene tatC mutant, the tatA rows would carry the

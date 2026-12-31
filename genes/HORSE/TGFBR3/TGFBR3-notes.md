@@ -25,10 +25,10 @@ This is the first review of this entry. ProtNLM2 predictions were not consulted.
 
 ### Biology (orthologs; transfer justified by PANTHER SF7 + PAINT PTN002678643)
 - Betaglycan is a membrane-anchored proteoglycan that binds TGF-beta with high affinity
-  [PMID:1657406 "a polymorphic membrane-anchored proteoglycan with high affinity for transforming growth factor-beta (TGF-beta)"].
+  [source: PMID:1657406 "a polymorphic membrane-anchored proteoglycan with high affinity for transforming growth factor-beta (TGF-beta)"].
 - It presents ligand to TbetaRII. TGF-beta binds the N-terminal endoglin-related region, and the
-  GAG chains are not needed for this [PMID:8106553 "presents TGF-beta to the type II signaling receptor"].
-  Soluble shed betaglycan acts as an antagonist [PMID:8106553 "recombinant soluble betaglycan acts as potent inhibitor of TGF-beta binding to membrane receptors"].
+  GAG chains are not needed for this [source: PMID:8106553 "presents TGF-beta to the type II signaling receptor"].
+  Soluble shed betaglycan acts as an antagonist [source: PMID:8106553 "recombinant soluble betaglycan acts as potent inhibitor of TGF-beta binding to membrane receptors"].
 - Its cytoplasmic domain is phosphorylated by TbetaRII and is needed for TGF-beta2 signalling
   [PMID:11323414]. Beta-arrestin2 binding leads to internalisation and downregulation
   [PMID:12958365].

@@ -6,9 +6,7 @@ Search (Europe PMC REST, 2026-11-05: `TITLE:rpoS AND TITLE:aeruginosa`, 30 hits 
 titles). Papers used:
 
 1. Suh et al. 1999 [PMID:10383954], full text cached. PAO1 rpoS mutant phenotypes:
-   hypersensitive to heat shock, osmolarity and prolonged H2O2 [PMID:10383954 "In
-   addition, the PAO1 rpoS mutant was hypersensitive to heat shock at 50°C, increased
-   osmolarity, and prolonged exposure to high concentrations of H 2 O 2 ."]; 60% less
+   hypersensitive to heat shock, osmolarity and prolonged H2O2 [source: PMID:10383954 "In addition, the PAO1 rpoS mutant was hypersensitive to heat shock at 50°C, increased osmolarity, and prolonged exposure to high concentrations of H 2 O 2 ."]; 60% less
    catalase; less exotoxin A; more pyocyanin and pyoverdine; altered twitching; much less
    alginate in FRD1. I searched the full text for transcription assays (lacZ fusions,
    primer extension, RT-PCR, in vitro transcription, gel shift): none; the only mRNA
@@ -18,8 +16,7 @@ titles). Papers used:
 3. Irie et al. 2010 [PMID:20735777], full text cached. RpoS is a positive transcriptional
    regulator of psl; psl -10 matches the RpoS consensus.
 4. Bouillet et al. 2019 [PMID:31019225], full text cached. HsbR anti-sigma domain binds
-   RpoS (bacterial two-hybrid) [PMID:31019225 "Clearly, HsbRD3 interacted with RpoS from
-   P. aeruginosa as well as with CrsR."]; RpoS acts downstream of HptB in biofilm control.
+   RpoS (bacterial two-hybrid) [source: PMID:31019225 "Clearly, HsbRD3 interacted with RpoS from P. aeruginosa as well as with CrsR."]; RpoS acts downstream of HptB in biofilm control.
 5. PMID:37328957 (abstract only): RssB and
    RssC needed for ClpXP-dependent RpoS degradation in P. aeruginosa.
 

@@ -36,10 +36,10 @@ No annotation in this review rests on a result that is actually a K3 result.
 
 256 aa, 27.9 kDa. N-terminal cytoplasmic RING-CH (RINGv) zinc finger, residues 7–66, binding
 two Zn(2+) via Cys15/Cys18/Cys40/Cys43 (site 1) and Cys30/Cys32/Cys56/Cys59 (site 2)
-[file:HHV8P/K5/K5-uniprot.txt "ZN_FING         7..66"]. Two helical transmembrane segments
+[source: file:HHV8P/K5/K5-uniprot.txt "ZN_FING 7..66"]. Two helical transmembrane segments
 (84–104, 125–145) leave both the RING-CH and the long C-terminal region (146–256) in the
 cytosol, the topology shared by cellular MARCH proteins
-[file:HHV8P/K5/K5-uniprot.txt "Multi-pass membrane protein"]. The C-terminal region is largely
+[source: file:HHV8P/K5/K5-uniprot.txt "Multi-pass membrane protein"]. The C-terminal region is largely
 disordered (179–256) and carries the trafficking motifs: a tyrosine-based endocytosis motif
 beginning at Tyr156, a polyproline tract, and two acidic tracts ("DE12").
 

@@ -28,10 +28,10 @@ title; the relevant ones cached in `publications/`).
   genome); its GOA rows are EXP (UniProt) plus IEA. Location IBDs (plasma membrane,
   Golgi/ER/endosome) sit on mammalian nodes and do not apply.
 - H. polymorpha has a paralogous CAO, HPAO-2, 34% identical, that prefers aromatic
-  amines (benzylamine) [PMID:20155950 "Despite 34% sequence identity and superimposable"].
+  amines (benzylamine) [source: PMID:20155950 "Despite 34% sequence identity and superimposable"].
   HPAO-1 (= AMO, P12807) prefers small aliphatic amines: kcat/Km methylamine 330-fold
   over benzylamine [PMID:20155950]. Ethylamine is the best known substrate
-  [PMID:23452079 "Ethylamine is the most efficient known substrate for HPAO-1."].
+  [source: PMID:23452079 "Ethylamine is the most efficient known substrate for HPAO-1."].
 - Cao1 is 57% identical to HPAO, the highest identity to any characterised CAO
   [PMID:18723604]. Relationship to cao1 is family_member in the same subfamily; strict
   orthology not established.
@@ -40,7 +40,7 @@ title; the relevant ones cached in `publications/`).
 
 Activity / chemistry (mostly recombinant protein expressed in S. cerevisiae):
 - Active quinoprotein methylamine oxidase, TPQ cofactor, recombinant enzyme as active as native
-  [PMID:8011631 "The recombinant enzyme is as active as the native enzyme in catalyzing methylamine oxidation."].
+  [source: PMID:8011631 "The recombinant enzyme is as active as the native enzyme in catalyzing methylamine oxidation."].
 - Native enzyme from methylamine-grown cells oxidises methylamine + O2 to ammonia,
   formaldehyde and H2O2 [PMID:7192080].
 - Crystal structures: type 2 copper + TPQ (Tyr405), homodimer, Asp319 catalytic base

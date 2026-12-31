@@ -22,8 +22,7 @@ no `-deep-research-*.md` file for this gene.
   1258-1304 (MobiDB-lite).
 - No CBM20 starch-binding domain, unlike SAGA1 and SAGA2.
 - No predicted transmembrane segment.
-- No detectable Rubisco-binding motif [PMID:39548241 "it lacks any detectable
-  Rubisco-binding motif21"].
+- No detectable Rubisco-binding motif [source: PMID:39548241 "it lacks any detectable Rubisco-binding motif21"].
 - The PANTHER PTHR43941 "structural maintenance of chromosomes protein 2" hit
   probably reflects only the generic long coiled-coil. There is no evidence of
   SMC-like function, so it is ignored.
@@ -32,73 +31,48 @@ no `-deep-research-*.md` file for this gene.
 
 ### Mackinder et al. 2017 (PMID:28938113)
 - Lists Cre06.g259100 as a pyrenoid matrix protein of unknown function
-  [PMID:28938113 "a protein of unknown function
-  (Cre06.g259100; Kobayashi et al., 2016)"]. This was superseded by the
+  [source: PMID:28938113 "a protein of unknown function (Cre06.g259100; Kobayashi et al., 2016)"]. This was superseded by the
   tubule localization below.
 
 ### Fauser et al. 2022, Nat Genet (PMID:35513725)
 - A genome-wide mutant screen found that the gene is needed for normal growth
   at low CO2 and named it SAGA3 for its homology to SAGA1 and SAGA2
-  [PMID:35513725 "We named one of these genes, Cre06.g259100, SAGA3 (STARCH
-  GRANULES ABNORMAL FAMILY MEMBER 3) because its protein product shows homology
-  to the two pyrenoid structural proteins SAGA1 and SAGA2"].
-- It localizes to the pyrenoid [PMID:35513725 "Consistent with a role in the
-  CCM, SAGA3 localizes to the pyrenoid"].
+  [source: PMID:35513725 "We named one of these genes, Cre06.g259100, SAGA3 (STARCH GRANULES ABNORMAL FAMILY MEMBER 3) because its protein product shows homology to the two pyrenoid structural proteins SAGA1 and SAGA2"].
+- It localizes to the pyrenoid [source: PMID:35513725 "Consistent with a role in the CCM, SAGA3 localizes to the pyrenoid"].
 
 ### Hennacy et al. 2024, Nat Plants (PMID:39548241; preprint PMID:39211136)
 - Mutant phenotype and complementation. mith1 pyrenoids lack matrix-traversing
-  membranes, and MITH1-Venus restores them [PMID:39548241 "In the complemented
-  strain mith1;MITH1-Venus, an apparently normal matrix-traversing membrane
-  tubule network is restored"].
+  membranes, and MITH1-Venus restores them [source: PMID:39548241 "In the complemented strain mith1;MITH1-Venus, an apparently normal matrix-traversing membrane tubule network is restored"].
 - Extension, not initiation. Membranes start at the right place but stall at
-  the matrix surface [PMID:39548241 "These observations suggest that pyrenoid
-  membrane formation initiates at the correct cellular location in the mith1
-  mutant but then stalls before these membranes are extended through the
-  pyrenoid matrix."].
+  the matrix surface [source: PMID:39548241 "These observations suggest that pyrenoid membrane formation initiates at the correct cellular location in the mith1 mutant but then stalls before these membranes are extended through the pyrenoid matrix."].
 - Localization. MITH1 is on the matrix-traversing membranes, not in the matrix
-  [PMID:39548241 "Whereas MITH1 was previously proposed to localize to the
-  Chlamydomonas pyrenoid matrix19,20, here we observed that it localizes to and
-  functions at the matrix-traversing membranes."]. It co-pellets with membranes
-  and is released by detergent [PMID:39548241 "MITH1 co-pelleted with membranes
-  in the absence of detergent and was solubilized when detergent was added"].
+  [source: PMID:39548241 "Whereas MITH1 was previously proposed to localize to the Chlamydomonas pyrenoid matrix19,20, here we observed that it localizes to and functions at the matrix-traversing membranes."]. It co-pellets with membranes
+  and is released by detergent [source: PMID:39548241 "MITH1 co-pelleted with membranes in the absence of detergent and was solubilized when detergent was added"].
 - Interactions:
-  - Reciprocal IP-MS shows that MITH1 and SAGA1 bind [PMID:39548241 "SAGA1 was
-    MITH1’s most-abundant specific interactor"].
+  - Reciprocal IP-MS shows that MITH1 and SAGA1 bind [source: PMID:39548241 "SAGA1 was MITH1’s most-abundant specific interactor"].
   - No yeast two-hybrid interaction with Rubisco or EPYC1 was found
-    [PMID:39548241 "We could not detect evidence of direct MITH1 physical
-    interaction with Rubisco or EPYC1 by yeast two-hybrid assay"].
+    [source: PMID:39548241 "We could not detect evidence of direct MITH1 physical interaction with Rubisco or EPYC1 by yeast two-hybrid assay"].
 - Epistasis and recruitment. saga1 is epistatic to mith1, and MITH1 needs SAGA1
-  to localize [PMID:39548241 "MITH1 requires SAGA1 for its recruitment to the
-  condensate and for its function"].
+  to localize [source: PMID:39548241 "MITH1 requires SAGA1 for its recruitment to the condensate and for its function"].
 - Heterologous sufficiency. SAGA1 and MITH1 together, but neither alone, make
   thylakoid sheets traverse an EPYC1-Rubisco condensate in Arabidopsis
-  [PMID:39548241 "These results demonstrate that SAGA1 and MITH1 together are
-  sufficient to generate matrix-traversing thylakoid membranes in a
-  heterologous system."]. The membranes are sheets, not tubules, so other
+  [source: PMID:39548241 "These results demonstrate that SAGA1 and MITH1 together are sufficient to generate matrix-traversing thylakoid membranes in a heterologous system."]. The membranes are sheets, not tubules, so other
   factors shape the tubules.
 - Model. MITH1 raises the membrane-matrix adhesion that SAGA1 provides
-  [PMID:39548241 "We propose that MITH1 increases the membrane–matrix adhesive
-  force per unit area by binding to SAGA1"].
+  [source: PMID:39548241 "We propose that MITH1 increases the membrane–matrix adhesive force per unit area by binding to SAGA1"].
 - Phenotype severity. mith1 grows less poorly than saga1 at air CO2 and has
   fewer extra condensates. CAH3 is found at pyrenoid-peripheral puncta in
   mith1.
 
 ### Expansion microscopy preprint, 2026 (PMID:42465278)
-- MITH1 is mostly on the peripheral, cylindrical tubules [PMID:42465278 "MITH1
-  signal was largely restricted to the cylindrical tubules at the pyrenoid
-  periphery"].
+- MITH1 is mostly on the peripheral, cylindrical tubules [source: PMID:42465278 "MITH1 signal was largely restricted to the cylindrical tubules at the pyrenoid periphery"].
 - The MITH1 C terminus is distal to the membrane, consistent with an extended
-  coiled coil reaching into the matrix [PMID:42465278 "our results suggest that
-  the antibody epitope-containing C-terminus of MITH1 is localized distally
-  from the tubule membrane"].
+  coiled coil reaching into the matrix [source: PMID:42465278 "our results suggest that the antibody epitope-containing C-terminus of MITH1 is localized distally from the tubule membrane"].
 - SAGA1 lies more peripheral than MITH1, which fits SAGA1 initiating the
   tubules and MITH1 extending them.
-- MITH1 relocalizes with CO2 level [PMID:42465278 "MITH1 was uniformly
-  distributed throughout the tubule network at high CO2 and became increasingly
-  peripheral during the transition to low CO2."].
+- MITH1 relocalizes with CO2 level [source: PMID:42465278 "MITH1 was uniformly distributed throughout the tubule network at high CO2 and became increasingly peripheral during the transition to low CO2."].
 - The authors cite their own unpublished or preprint structural work (ref. 40)
-  for MITH1 binding membranes and Rubisco [PMID:42465278 "We recently showed
-  that MITH1 can bind both membranes and Rubisco"]. That work is not in PubMed
+  for MITH1 binding membranes and Rubisco [source: PMID:42465278 "We recently showed that MITH1 can bind both membranes and Rubisco"]. That work is not in PubMed
   (esearch "MITH1 AND pyrenoid" returns only 39548241, 39211136 and 42465278),
   so it could not be checked. It also conflicts with the negative yeast
   two-hybrid result.
@@ -163,14 +137,11 @@ had used, and that this review had carried from the published work.
 
 - **Detergent release is not evidence of peripheral association.** Detergent solubilises integral
   membrane proteins as well, so the published co-pelleting experiment does not discriminate
-  [file:CHLRE/MITH1/MITH1-hypotheses/kgap-mith1-membrane-element/openscientist.md
-  "detergent-sensitive co-pelleting does not establish peripheral association, because detergent
-  solubilises integral membrane proteins as well"]. The extractions that would discriminate
+  [source: file:CHLRE/MITH1/MITH1-hypotheses/kgap-mith1-membrane-element/openscientist.md "detergent-sensitive co-pelleting does not establish peripheral association, because detergent solubilises integral membrane proteins as well"]. The extractions that would discriminate
   (carbonate pH 11, high salt, urea) were never reported.
 - **The "no transmembrane segment" prediction is not informative here.** The conventional
   Kyte-Doolittle 1.6 cutoff has roughly half the sensitivity needed in this compartment
-  [file:CHLRE/MITH1/MITH1-hypotheses/kgap-mith1-membrane-element/openscientist.md
-  "49% of 777 curator-annotated thylakoid TM helices fall below it"], so it cannot be
+  [source: file:CHLRE/MITH1/MITH1-hypotheses/kgap-mith1-membrane-element/openscientist.md "49% of 777 curator-annotated thylakoid TM helices fall below it"], so it cannot be
   read as showing the protein has no membrane-embedded segment.
 
 The consequence is that the local scan's instruction to set the 179-196 hydrophobic window aside

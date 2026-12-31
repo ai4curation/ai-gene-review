@@ -24,8 +24,7 @@ ATP-binding Walker A / P-loop: BINDING 165..172 ligand ATP (ECO:0000255). [UniPr
 
 UniProt ALTERNATIVE PRODUCTS: two isoforms by alternative splicing — Long (P10896-1,
 displayed, ~46 kDa "alpha") and Short (P10896-2, VSP_005539, ~43 kDa "beta"), differing only
-at the C-terminus. [UniProt P10896; PMID:2535524 "Alternative mRNA splicing generates the two
-ribulosebisphosphate carboxylase/oxygenase activase polypeptides in spinach and Arabidopsis"]
+at the C-terminus. "Alternative mRNA splicing generates the two ribulosebisphosphate carboxylase/oxygenase activase polypeptides in spinach and Arabidopsis" (PMID:2535524) (UniProt P10896)
 
 ## Redox regulation via the alpha (Long) C-terminal extension
 

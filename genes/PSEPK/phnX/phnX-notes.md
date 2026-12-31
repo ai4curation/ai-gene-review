@@ -10,8 +10,7 @@
   inconsistent with the exact PhnX subfamily and reaction and are removed.
 - Direct 2-aminoethylphosphonate:pyruvate aminotransferase and phosphonatase
   activities were measured in *P. putida* NG2 and were induced by substrate
-  independently of phosphate status [PMID:9841125,
-  "phosphonoacetaldehyde hydrolase (phosphonatase) activities which were inducible"].
+  independently of phosphate status [source: PMID:9841125 "phosphonoacetaldehyde hydrolase (phosphonatase) activities which were inducible"].
   No direct biochemical assay of Q88KT1 from KT2440 was found, so its assignment
   remains a strong family- and pathway-context inference rather than
   strain-specific experimental evidence.

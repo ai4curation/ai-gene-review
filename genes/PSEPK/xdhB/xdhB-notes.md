@@ -2,11 +2,11 @@
 
 ## Evidence retained
 
-- UniProt/InterPro identify the xanthine-dehydrogenase molybdopterin-binding subunit architecture [file:PSEPK/xdhB/xdhB-uniprot.txt, "DR   InterPro; IPR014309; Xanthine_DH_Mopterin-bd_su."].
-- The complementary XdhA protein contains the specific ferredoxin-type [2Fe-2S] signatures [file:PSEPK/xdhA/xdhA-uniprot.txt, "DR   InterPro; IPR006058; 2Fe2S_fd_BS."].
-- Purified XDH from P. putida strain 86 oxidizes hypoxanthine and xanthine with NAD+ as preferred acceptor and contains distinct large and small subunits [PMID:11341925, "XDH from P. putida 86 consists of 91.0 kDa and 46.2 kDa"]. This supports a homologous architecture, not direct KT2440 biochemistry.
-- KT2440 can use hypoxanthine and xanthine as sole nitrogen sources, confirming target-strain pathway flux without assigning the phenotype directly to XdhB [PMID:26355499, "permitting their use as sole nitrogen sources"].
-- The OpenScientist report independently recovers the complementary subunit boundary and explicitly states that Q88F20 has no direct enzymology [file:PSEPK/xdhB/xdhB-deep-research-openscientist.md, "No direct enzymology on Q88F20 itself."].
+- UniProt/InterPro identify the xanthine-dehydrogenase molybdopterin-binding subunit architecture [source: file:PSEPK/xdhB/xdhB-uniprot.txt "InterPro; IPR014309; Xanthine_DH_Mopterin-bd_su."].
+- The complementary XdhA protein contains the specific ferredoxin-type [2Fe-2S] signatures [source: file:PSEPK/xdhA/xdhA-uniprot.txt "InterPro; IPR006058; 2Fe2S_fd_BS."].
+- Purified XDH from P. putida strain 86 oxidizes hypoxanthine and xanthine with NAD+ as preferred acceptor and contains distinct large and small subunits [source: PMID:11341925 "XDH from P. putida 86 consists of 91.0 kDa and 46.2 kDa"]. This supports a homologous architecture, not direct KT2440 biochemistry.
+- KT2440 can use hypoxanthine and xanthine as sole nitrogen sources, confirming target-strain pathway flux without assigning the phenotype directly to XdhB [source: PMID:26355499 "permitting their use as sole nitrogen sources"].
+- The OpenScientist report independently recovers the complementary subunit boundary and explicitly states that Q88F20 has no direct enzymology [source: file:PSEPK/xdhB/xdhB-deep-research-openscientist.md "No direct enzymology on Q88F20 itself."].
 
 ## Curation decisions
 

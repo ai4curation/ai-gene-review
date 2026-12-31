@@ -10,12 +10,10 @@
   PMID:27449136, PMID:19105183.
 - Key points:
   - SERK2 is a kinase-active LRR co-receptor; its in vivo role is mainly redundant with SERK1 in
-    EMS1/TPD1-dependent tapetum specification [PMID:27920157 "Our results suggest that SERK1 and SERK2 may
-    function redundantly as coreceptors of EMS1 during anther development in Arabidopsis."]
+    EMS1/TPD1-dependent tapetum specification [source: PMID:27920157 "Our results suggest that SERK1 and SERK2 may function redundantly as coreceptors of EMS1 during anther development in Arabidopsis."]
     and with BAK1 in ERECTA-family stomatal patterning [PMID:26320950].
   - BR signalling: SERK2 can act when overexpressed but is largely dispensable
-    [PMID:22253607 "These results indicate that serk2 has an undetectable effect on BR signaling in
-    Arabidopsis seedlings"]. BR rows kept as non-core.
+    [source: PMID:22253607 "These results indicate that serk2 has an undetectable effect on BR signaling in Arabidopsis seedlings"]. BR rows kept as non-core.
 - Decisions:
   - Generic kinase IEA rows MODIFY to GO:0004675 (verified is_a descendant of GO:0004672 and
     GO:0004674 via OLS).

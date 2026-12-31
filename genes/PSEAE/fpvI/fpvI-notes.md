@@ -7,8 +7,7 @@ Reviewer: claude-code, 2026-11-05. PseudoCAP tier-2 IBA-seed batch (ECF sigma fa
 - fpvI deletion abolishes pyoverdine-dependent fpvA expression, and cloned fpvI stimulates
   it [PMID:12562796, full text]. A Fur box lies upstream of fpvI.
 - FpvR inhibits FpvI; ferri-pyoverdine signalling through FpvA increases FpvI activity
-  [PMID:12492864 "FpvR negatively regulates the activity of a second ECF sigma factor, FpvI,
-  which is required for the synthesis of FpvA"]. Abstract only.
+  [source: PMID:12492864 "FpvR negatively regulates the activity of a second ECF sigma factor, FpvI, which is required for the synthesis of FpvA"]. Abstract only.
 - Background: "Activated FpvI bound to the RNA polymerase initiates transcription of fpvA"
   [PMID:19730690].
 

@@ -10,8 +10,8 @@ phenotypes of eEF2 diphthamide loss and were not used to propose NEW process ter
 Otherwise the GOA annotations rest on orthology (yeast/mouse/human DPH1-DPH2) and on
 Drosophila interactome screens.
 
-- Drosophila interactome evidence for the Dph1-Dph2 pair: [PMID:37061542 "We apply state-of-the-art methods to identify binary protein-protein interactions (PPIs) for Drosophila melanogaster"]; also DPIM (PMID:14605208) and DPIM2 (PMID:38944040).
-- Human heterodimer model: [PMID:30877278 "We have built a homology model of the human DPH1-DPH2 heterodimer"]
+- Drosophila interactome evidence for the Dph1-Dph2 pair: [source: PMID:37061542 "We apply state-of-the-art methods to identify binary protein-protein interactions (PPIs) for Drosophila melanogaster"]; also DPIM (PMID:14605208) and DPIM2 (PMID:38944040).
+- Human heterodimer model: [source: PMID:30877278 "We have built a homology model of the human DPH1-DPH2 heterodimer"]
 - UniProt pathway: "Protein modification; peptidyl-diphthamide biosynthesis".
 
 Decisions: ND root MF removed (superseded by ISS activity); three protein binding rows

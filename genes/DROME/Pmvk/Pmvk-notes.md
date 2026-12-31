@@ -35,11 +35,8 @@
 1. Activity: by orthology only. Pmvk is a single-copy member of the animal PMVK family with the
    P-loop ATP site; human PMVK activity is established biochemically. Accept the MF rows.
 2. Flies cannot make sterols. The fly genome lacks enzymes of the sterol branch
-   [PMID:14960281 "we found that the fly genome lacks several enzymes required for cholesterol
-   biosynthesis"], Drosophila is a sterol auxotroph [PMID:20940226 "Drosophila cannot synthesize
-   sterols, but do require them for development."], and the insect mevalonate pathway lacks the
-   sterol branch [PMID:15355237 "The mevalonate pathway in insects has two important
-   peculiarities, the absence of the sterol branch and the synthesis of juvenile hormone (JH)"].
+   [source: PMID:14960281 "we found that the fly genome lacks several enzymes required for cholesterol biosynthesis"], Drosophila is a sterol auxotroph [source: PMID:20940226 "Drosophila cannot synthesize sterols, but do require them for development."], and the insect mevalonate pathway lacks the
+   sterol branch [source: PMID:15355237 "The mevalonate pathway in insects has two important peculiarities, the absence of the sterol branch and the synthesis of juvenile hormone (JH)"].
    So all three GO:0006695 cholesterol biosynthetic process rows (IBA from PTN000991923, InterPro2GO
    from IPR005919, FlyBase ISS from human PMVK) are wrong for this gene: REMOVE.
    - Comparator check (QuickGO, GO:0006695, taxon 7227 exact, 2026-11-18; query returned 5 hits,
@@ -47,15 +44,12 @@
      PTN000825262) and Mvd (IEA, UniPathway UPA00063) carry the term in fly. Fly Hmgcr does not.
      The same over-propagation affects fly Mvk through PTHR43290.
 3. Peroxisome (ISS, PMID:22758915): Faust et al. listed fly homologs of human proteins annotated
-   as peroxisomal in UniProt, found by BLAST [PMID:22758915, full text PMC3443258, read during
-   this review; the committed cache is abstract only: "Each human protein was used to query the
-   Drosophila proteome at FlyBase (23) using the BLAST algorithm (24)."]. Pmvk is not discussed
+   as peroxisomal in UniProt, found by BLAST [source: PMID:22758915 "Each human protein was used to query the Drosophila proteome at FlyBase (23) using the BLAST algorithm (24)."] (full text , read during this review; the committed cache is abstract only) (PMC3443258). Pmvk is not discussed
    in the main text and its localization was not tested. The donor's peroxisomal claim was later
    refuted: human PMVK is cytosolic (PMID:14729858; NOT peroxisome IDA in the human review; UniProt
    CAUTION "Was originally thought to be located in the peroxisome"). Fly Pmvk ends in ...LDRLQLQYR,
    with no PTS1 (S/A/C-K/R/H-L/M), and Drosophila appears to import matrix proteins only via PTS1
-   [PMID:22758915 "Similar to Caenorhabditis elegans, Drosophila appears to only utilize the
-   peroxisome targeting signal type 1 system for matrix protein import."]. Under
+   [source: PMID:22758915 "Similar to Caenorhabditis elegans, Drosophila appears to only utilize the peroxisome targeting signal type 1 system for matrix protein import."]. Under
    projects/ORGANELLES.md rule 3, this synthesis row's source does not support the organelle:
    REMOVE (over-propagation of a refuted donor localization). No sub-compartment row.
 4. Cytosol (IEA, UniProt SubCell by similarity) and cytoplasm (IEA, InterPro2GO): consistent

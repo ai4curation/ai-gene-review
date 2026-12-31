@@ -12,11 +12,11 @@
 - PMID:3280143, PMID:2832069 and PMID:1326408 were already cached.
 
 ### Key evidence
-- Autophosphorylation and phosphotransfer: [PMID:3280143 "We show that in vitro the CheA protein becomes autophosphorylated in the presence of ATP. In addition, the phosphate group on CheA can be rapidly transferred to CheB, a protein involved in adaptation to stimuli, or to CheY, a protein involved in the excitation response."]
-- Kinetic preference for cognate response regulators: [PMID:16176121 "At 1 h, CheA shows phosphotransfer to seven response regulators, including CheY and CheB (Figure 4E), but at 10 s we detect only phosphorylation of CheY and CheB (Figure 4F)."] This paper is mostly about Caulobacter, but its full text profiles E. coli CheA.
-- Receptor coupling via CheW: [PMID:1326408 "CheW physically links the kinase to the receptor"]. [PMID:1326408 "Such binding greatly modulates the kinase activity of CheA."]
-- Polar arrays at the inner membrane: [PMID:8456299 "The transduction of the chemotaxis signal is initiated by a chemoreceptor-CheW-CheA ternary complex at the inner membrane. These ternary complexes aggregate predominantly at the cell poles."]
-- CheA(S) binds CheZ: [PMID:19502407 "CheA-short interacts with CheZ to localize CheZ to cell poles."]
+- Autophosphorylation and phosphotransfer: [source: PMID:3280143 "We show that in vitro the CheA protein becomes autophosphorylated in the presence of ATP. In addition, the phosphate group on CheA can be rapidly transferred to CheB, a protein involved in adaptation to stimuli, or to CheY, a protein involved in the excitation response."]
+- Kinetic preference for cognate response regulators: [source: PMID:16176121 "At 1 h, CheA shows phosphotransfer to seven response regulators, including CheY and CheB (Figure 4E), but at 10 s we detect only phosphorylation of CheY and CheB (Figure 4F)."] This paper is mostly about Caulobacter, but its full text profiles E. coli CheA.
+- Receptor coupling via CheW: [source: PMID:1326408 "CheW physically links the kinase to the receptor"]. [source: PMID:1326408 "Such binding greatly modulates the kinase activity of CheA."]
+- Polar arrays at the inner membrane: [source: PMID:8456299 "The transduction of the chemotaxis signal is initiated by a chemoreceptor-CheW-CheA ternary complex at the inner membrane. These ternary complexes aggregate predominantly at the cell poles."]
+- CheA(S) binds CheZ: [source: PMID:19502407 "CheA-short interacts with CheZ to localize CheZ to cell poles."]
 
 ### Decisions
 - GO:0000155 phosphorelay sensor kinase activity (IBA, IDA, IEA): MODIFY to GO:0004673. In current GO, GO:0000155 is the MORE specific term. It is_a GO:0004673 protein histidine kinase activity and also is_a GO:0140299 molecular sensor activity. Its definition requires the kinase to act "in response to detection of an extracellular signal". CheA does not detect signals itself; chemoreceptors do. The PAINT node PTN000504218 is placed soundly, and only the sensor part of the term is wrong for CheA. I recorded a GO_CENTRAL source_defect (WRONG_TERM, CHECK, SUSPECTED) and a suggested question about the node term.

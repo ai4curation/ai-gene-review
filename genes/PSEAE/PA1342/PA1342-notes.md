@@ -20,21 +20,13 @@ of the same operon). No deep-research provider was used.
 ### Literature
 
 - Fernandez et al. 2019 (PMID:31627455; full text cached): purified PA1342 by
-  thermal shift and ITC. [PMID:31627455 "ITC studies revealed l-Glu and l-Asp
-  binding with affinities of 1.4 and 20 µM, respectively. No binding was
-  observed for other amino acids, including l-Gln and l-Asn, indicating that
-  PA1342 is specific for l-Glu and l-Asp (Table 1)."] D-Glu is not among the
+  thermal shift and ITC. [source: PMID:31627455 "ITC studies revealed l-Glu and l-Asp binding with affinities of 1.4 and 20 µM, respectively. No binding was observed for other amino acids, including l-Gln and l-Asn, indicating that PA1342 is specific for l-Glu and l-Asp (Table 1)."] D-Glu is not among the
   ligands reported.
 - He et al. 2014 (PMID:25082951; abstract only), the PseudoCAP seed paper:
-  [PMID:25082951 "expression of the previously characterized AatJMQP
-  transporter for acidic l-amino acid uptake was found inducible by D-Glu and
-  essential for D-Glu utilization"]. The abstract does not say which aat gene
+  [source: PMID:25082951 "expression of the previously characterized AatJMQP transporter for acidic l-amino acid uptake was found inducible by D-Glu and essential for D-Glu utilization"]. The abstract does not say which aat gene
   was mutated. As for PA1340, I defer to the curator who read the full text.
 - Singh and Rohm 2008 (PMID:18310026; abstract only), P. putida orthologue:
-  [PMID:18310026 "The purified solute-binding protein AatJ exhibited high
-  affinity towards Glu and Asp (K(d)=0.4 and 1.3 muM, respectively), while Gln
-  and Asn as well as dicarboxylates (succinate and fumarate) were bound with
-  much lower affinity."]
+  [source: PMID:18310026 "The purified solute-binding protein AatJ exhibited high affinity towards Glu and Asp (K(d)=0.4 and 1.3 muM, respectively), while Gln and Asn as well as dicarboxylates (succinate and fumarate) were bound with much lower affinity."]
 - Johnson et al. 2008 (PMID:18833300; full text cached): PA1339-PA1341 mutants
   defective for L-Glu use; PA1342 itself was not in that mutant set.
 

@@ -15,11 +15,11 @@
 - PAINT did not propagate ECM binding or ECM organization from Olfml2a; the PTHR23192 family review rates ECM organization UNRESOLVED.
 
 ### Experimental evidence in mouse
-- Secreted disulfide-bonded dimer, O-glycosylated, cleaved mid-molecule after secretion [PMID:15836428 "were secreted as disulphide-bonded dimers (photomedin-1) or oligomers/multimers (photomedin-2) with O-linked carbohydrate chains, although photomedin-1 was proteolytically processed in the middle of the molecule after secretion"].
-- Retina: photoreceptor outer segment [PMID:15836428 "In the retina, photomedin-1 was selectively expressed in the outer segment of photoreceptor cells"].
-- GAG binding [PMID:15836428 "photomedins preferentially bound to chondroitin sulphate-E and heparin"]; UniProt attributes this to Olfml2a with ECO:0000269.
-- ECM screen [PMID:18757743 "These assays screened the candidate proteins for ECM-assembling activities"] — Olfml2a-specific result not visible in abstract.
-- Podocyte major processes [PMID:22913984 "These proteins were expressed exclusively by podocytes, wherein they localized to major processes"] (species for this localization not stated in abstract).
+- Secreted disulfide-bonded dimer, O-glycosylated, cleaved mid-molecule after secretion [source: PMID:15836428 "were secreted as disulphide-bonded dimers (photomedin-1) or oligomers/multimers (photomedin-2) with O-linked carbohydrate chains, although photomedin-1 was proteolytically processed in the middle of the molecule after secretion"].
+- Retina: photoreceptor outer segment [source: PMID:15836428 "In the retina, photomedin-1 was selectively expressed in the outer segment of photoreceptor cells"].
+- GAG binding [source: PMID:15836428 "photomedins preferentially bound to chondroitin sulphate-E and heparin"]; UniProt attributes this to Olfml2a with ECO:0000269.
+- ECM screen [source: PMID:18757743 "These assays screened the candidate proteins for ECM-assembling activities"] — Olfml2a-specific result not visible in abstract.
+- Podocyte major processes [source: PMID:22913984 "These proteins were expressed exclusively by podocytes, wherein they localized to major processes"] (species for this localization not stated in abstract).
 
 ### Decisions
 - Extracellular region IBA + IEA: ACCEPT. ECM IDA x2: ACCEPT.

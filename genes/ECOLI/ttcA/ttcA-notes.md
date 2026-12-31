@@ -15,17 +15,14 @@
 ## Findings
 
 - TtcA catalyses ATP-dependent 2-thiolation of C32 in tRNA (s2C32). Sulfur comes from
-  the IscS persulfide. [PMID:24914049 "TtcA catalyzes the post-transcriptional thiolation
-  of cytosine 32 in some tRNAs."]
+  the IscS persulfide. [source: PMID:24914049 "TtcA catalyzes the post-transcriptional thiolation of cytosine 32 in some tRNAs."]
 - Purified E. coli TtcA is a dimer with a [4Fe-4S] cluster bound by three Cys,
-  essential for activity; non-redox reaction. [PMID:24914049 "TtcA is unique
-  tRNA-thiolating enzyme using an iron-sulfur cluster for catalyzing a non-redox reaction."]
+  essential for activity; non-redox reaction. [source: PMID:24914049 "TtcA is unique tRNA-thiolating enzyme using an iron-sulfur cluster for catalyzing a non-redox reaction."]
 - In vitro activity needs ATP, DTT and reconstituted cluster [source: PMID:24914049 "No s2C32 could be detected when reconstituted 6his-TtcA protein"] (sentence continues
   "TT, ATP, were omitted individually").
-- The cluster does not contribute to tRNA binding; purely catalytic. [PMID:40107730
-  "emphasizing the purely catalytic role of the [4Fe-4S] cluster"]
+- The cluster does not contribute to tRNA binding; purely catalytic. [source: PMID:40107730 "emphasizing the purely catalytic role of the [4Fe-4S] cluster"]
 - S. enterica ttcA deletion abolishes s2C in tRNA; central CXXC motif required
-  [PMID:14729701 "such a mutant has no detectable s(2)C in its tRNA"]. The GOA IMP row
+  [source: PMID:14729701 "such a mutant has no detectable s(2)C in its tRNA"]. The GOA IMP row
   for E. coli cites this S. enterica paper; the function is not in doubt.
 
 ## Chemistry vs the staged RHEA row

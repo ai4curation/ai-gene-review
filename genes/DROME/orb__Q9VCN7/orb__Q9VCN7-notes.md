@@ -29,7 +29,7 @@
     ribosome binding GO:0043022 (Cpeb2 only). I marked both as over-annotated, as transfers of
     subfamily-specific terms across subfamilies.
   - Neuron projection and synapse have SF9 donors, but Orb is germline-restricted
-    [PMID:21900268 "orb ... has no known somatic functions or expression outside of the germline"].
+    [source: PMID:21900268 "orb ... has no known somatic functions or expression outside of the germline"].
     The fly neuronal CPEB is Orb2. I marked both as over-annotated (CONTEXT_OR_TISSUE_MISMATCH).
   - Repressor activity and negative regulation of translation are kept as non-core. They are
     inferred from vertebrate CPEB1 and are not shown in flies. In the fly orb autoregulatory loop,

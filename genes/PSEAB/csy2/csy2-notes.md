@@ -8,50 +8,35 @@ quote from the cached record in `publications/`.
 
 PA14_33320, 327 aa, "CRISPR-associated protein Csy2" = **Cas5f**. It sits with Cas8f in
 the PAM-proximal tail of the surveillance complex:
-[PMID:32170016 "the maps exhibit an asymmetric spiral, with one Cas6f subunit in the
-head, one Cas5f and one Cas8f in the tail, and six Cas7f comprising the spiral
-backbone"], within
-[PMID:32170016 "The Csy complex is comprised of four types of Cas proteins (Cas5f-8f)
-and a single 60-nt crRNA"]. The PA14 complex was first characterised biochemically as
-[PMID:21536913 "the Csy proteins (Csy1-4) assemble into a 350 kDa ribonucleoprotein
-complex that facilitates target recognition by enhancing sequence-specific
-hybridization between the CRISPR RNA and complementary target sequences"]. GOA's two
+[source: PMID:32170016 "the maps exhibit an asymmetric spiral, with one Cas6f subunit in the head, one Cas5f and one Cas8f in the tail, and six Cas7f comprising the spiral backbone"], within
+[source: PMID:32170016 "The Csy complex is comprised of four types of Cas proteins (Cas5f-8f) and a single 60-nt crRNA"]. The PA14 complex was first characterised biochemically as
+[source: PMID:21536913 "the Csy proteins (Csy1-4) assemble into a 350 kDa ribonucleoprotein complex that facilitates target recognition by enhancing sequence-specific hybridization between the CRISPR RNA and complementary target sequences"]. GOA's two
 `GO:0005515` rows are the IntAct Csy2–Csy1 pair (Q02MM0–Q02ML9, NbExp=6).
 
 Structural work is on the *P. aeruginosa* complex:
-[PMID:28985564 "The structural studies we describe here are focused on the type I-F Csy
-(CRISPR system yersinia) found in Pseudomonas aeruginosa"].
+[source: PMID:28985564 "The structural studies we describe here are focused on the type I-F Csy (CRISPR system yersinia) found in Pseudomonas aeruginosa"].
 
 ## What Cas5f does
 
 **Caps and reads the crRNA 5' handle.** This is Cas5f's defining job across type I:
-[PMID:32170016 "the Cas5f and Cas8f subunits in the tail region also make extensive
-interactions with crRNA, causing the 8 nt of crRNA at its 5′ terminus to display an
-“S”-shape architecture, called the 5′ handle"], and critically the contacts are base-specific, not backbone-only:
-[PMID:32170016 "supporting a sequence-specific recognition of the crRNA 5′ handle by
-Cas5f and Cas8f"].
+[source: PMID:32170016 "the Cas5f and Cas8f subunits in the tail region also make extensive interactions with crRNA, causing the 8 nt of crRNA at its 5′ terminus to display an ... S ... -shape architecture, called the 5′ handle"], and critically the contacts are base-specific, not backbone-only:
+[source: PMID:32170016 "supporting a sequence-specific recognition of the crRNA 5′ handle by Cas5f and Cas8f"].
 
 **Contributes a thumb to the target-duplex pocket.**
 [source: PMID:28985564 "the duplex region of the target DNA (including the G-C/G-C PAM) is sandwiched between the Cas8f N-terminal hook domain (residues 1-166), the Cas5f thumb domain (residues 48-109), and Cas7.6f subunit"], with one Cas5f residue in the pocket:
-[PMID:28985564 "Numerous positively charged residues line this DNA binding pocket,
-including residues from Cas7.6f (K299), the Cas5f thumb (R90), and especially the Cas8f
-hook (R24, K28, K31, R59, K71 and R78)"]. Note the "especially": the DNA contacts are
+[source: PMID:28985564 "Numerous positively charged residues line this DNA binding pocket, including residues from Cas7.6f (K299), the Cas5f thumb (R90), and especially the Cas8f hook (R24, K28, K31, R59, K71 and R78)"]. Note the "especially": the DNA contacts are
 dominated by Cas8f. I therefore do **not** propose a DNA-binding term for Cas5f — see
 below.
 
 **Required in vivo for crRNA.** Csy2 is in the strict-requirement class:
-[PMID:21398535 "proteins Csy4 and Csy2 are essential for small CRISPR RNA (crRNA)
-production in vivo, while the Csy1 and Csy3 proteins are not absolutely required for
-production of these small RNAs"]. UniProt records this as "Absolutely required for
+[source: PMID:21398535 "proteins Csy4 and Csy2 are essential for small CRISPR RNA (crRNA) production in vivo, while the Csy1 and Csy3 proteins are not absolutely required for production of these small RNAs"]. UniProt records this as "Absolutely required for
 crRNA production or stability" and, for the disruption mutant, "Loss of production of
 crRNA" — a loss, not a decrease, unlike `csy1` and `csy3`. Mechanistically this is
 assembly-dependent stabilisation: unprotected crRNA is degraded, and
-[PMID:22522703 "We show that this RNA cleavage step is essential for assembly of the
-Csy protein-crRNA complex that facilitates target recognition"].
+[source: PMID:22522703 "We show that this RNA cleavage step is essential for assembly of the Csy protein-crRNA complex that facilitates target recognition"].
 
 Adaptation also needs the intact complex:
-[PMID:26586803 "both modes require, in addition to Cas1 and Cas2, intact Csy complex,
-an ortholog of the E. coli Cascade, and crRNA"].
+[source: PMID:26586803 "both modes require, in addition to Cas1 and Cas2, intact Csy complex, an ortholog of the E. coli Cascade, and crRNA"].
 
 ## Curation decisions
 

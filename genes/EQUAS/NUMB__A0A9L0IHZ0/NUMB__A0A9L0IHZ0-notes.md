@@ -27,24 +27,19 @@ authenticate` from the Edison client). Review continued from cached literature
 
 ### Experimental evidence (none in donkey; all mouse/human)
 - Human NUMB: endocytic protein at clathrin-coated pits, regulated by AAK1 phosphorylation at Thr-102;
-  T102A disrupts transferrin and LDL uptake [PMID:18657069 "Numb is an endocytic protein that is proposed
-  to influence clathrin-coated pit assembly"].
+  T102A disrupts transferrin and LDL uptake [source: PMID:18657069 "Numb is an endocytic protein that is proposed to influence clathrin-coated pit assembly"].
 - Human HeLa: Numb depletion raises surface integrin alpha5; Numb at clathrin-coated structures near
-  leading edge; removal inhibits migration [PMID:19581412 "Removal of Numb also inhibited migration,
-  although to a lesser extent than removing Dab2"].
+  leading edge; removal inhibits migration [source: PMID:19581412 "Removal of Numb also inhibited migration, although to a lesser extent than removing Dab2"].
 - Mouse radial glia: Numb on adherens-junction-associated vesicles, binds cadherins, needed for basolateral
-  cadherin insertion [PMID:17589506 "Numb accumulates in the apical end-feet, where it localizes to adherens
-  junction-associated vesicles and interacts with cadherins"].
+  cadherin insertion [source: PMID:17589506 "Numb accumulates in the apical end-feet, where it localizes to adherens junction-associated vesicles and interacts with cadherins"].
 - Mouse neurogenesis: Numb/Numbl redundantly maintain neural progenitors [PMID:12410312].
 - Mouse postnatal SVZ: Numb/Numbl deletion damages lateral ventricle wall and reduces neuroblast
-  survival [PMID:17174898 "identified roles for Numb/Numblike in regulating ependymal wall integrity and SVZ
-  neuroblast survival"]. The full text reports apoptosis/survival defects, not division defects, so the
+  survival [source: PMID:17174898 "identified roles for Numb/Numblike in regulating ependymal wall integrity and SVZ neuroblast survival"]. The full text reports apoptosis/survival defects, not division defects, so the
   "neuroblast division in subventricular zone" row is judged over-annotated; "lateral ventricle development"
   is a tissue-level outcome of a conditional double knockout (downstream phenotype).
 - Mouse Purkinje cells: Numb needed for mGlu1 internalization and recycling at parallel fibre synapses
   [PMID:26621723].
-- Mouse: Numb at clathrin-coated pits co-localizing with Stonin1 [PMID:26437238 "Numb, a specific adaptor
-  for β1-integrin endocytosis at disassembling FAs"].
+- Mouse: Numb at clathrin-coated pits co-localizing with Stonin1 [source: PMID:26437238 "Numb, a specific adaptor for β1-integrin endocytosis at disassembling FAs"].
 
 ### Decisions summary
 Core: endocytic adaptor regulating clathrin-dependent endocytosis (NEW GO:2000369, ISS from human), at

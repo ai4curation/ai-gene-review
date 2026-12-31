@@ -33,42 +33,26 @@ PMID:12021765.
 
 - Insulin binding triggers trans-autophosphorylation of the activation loop and
   substrate phosphorylation. On the mouse receptor itself
-  [PMID:2557333 "insulin stimulates sequential autophosphorylation of tyrosines 1148, 1152
-  and 1153, and that the transition from the doubly to the triply phosphorylated
-  forms is primarily responsible for the activation of substrate phosphorylation"].
+  [source: PMID:2557333 "insulin stimulates sequential autophosphorylation of tyrosines 1148, 1152 and 1153, and that the transition from the doubly to the triply phosphorylated forms is primarily responsible for the activation of substrate phosphorylation"].
 - The receptor phosphorylates IRS proteins; IRS-1 was identified as the major
   insulin-elicited phosphotyrosine protein in mouse adipocytes
-  [PMID:8448209 "pp160 is highly homologous to the insulin receptor substrate 1"].
+  [source: PMID:8448209 "pp160 is highly homologous to the insulin receptor substrate 1"].
 - Recent mouse work: insulin binding by liver plasma membranes and receptor
-  phosphorylation measured ex vivo [PMID:35248691 "Mice fed a HFD demonstrated decreased
-  insulin signalling compared to mice fed a normal chow diet (ND), indicated by a 3-fold
-  decrease in insulin binding"].
+  phosphorylation measured ex vivo [source: PMID:35248691 "Mice fed a HFD demonstrated decreased insulin signalling compared to mice fed a normal chow diet (ND), indicated by a 3-fold decrease in insulin binding"].
 - IGF-II signals through the IR-A isoform in fetal liver
-  [PMID:20032056 "we propose Igf2 as
-  a major regulator of fetal hepatic glycogen metabolism, the insulin receptor as
-  its target receptor, and phosphoinositide 3-kinase as the signaling pathway
-  leading to glycogen formation in the fetal liver"].
+  [source: PMID:20032056 "we propose Igf2 as a major regulator of fetal hepatic glycogen metabolism, the insulin receptor as its target receptor, and phosphoinositide 3-kinase as the signaling pathway leading to glycogen formation in the fetal liver"].
 
 ## Signalling partners (protein-binding IPI rows)
 
 - SH2-domain adaptors bind phosphotyrosines on the activated receptor:
-  APS/SH2B2 [PMID:10196204 "APS associates with phosphotyrosines situated within the activation
-  loop of the insulin receptor via the APS Src homology 2 domain"]; Grb10
-  [PMID:8621530 "it exhibited highest affinity for a
-  phosphopeptide containing Tyr(P)-1322"].
-- Negative regulators: SOCS1/SOCS3 [PMID:15169905 "both SOCS-1 and
-  SOCS-3 bind to the insulin receptor in vivo in an insulin-dependent fashion"];
-  MG53/TRIM72 ubiquitinates the receptor for degradation [PMID:23354051 "MG53 acts as
-  an E3 ligase targeting the insulin receptor and IRS1 for ubiquitin-dependent
-  degradation"].
+  APS/SH2B2 [source: PMID:10196204 "APS associates with phosphotyrosines situated within the activation loop of the insulin receptor via the APS Src homology 2 domain"]; Grb10
+  [source: PMID:8621530 "it exhibited highest affinity for a phosphopeptide containing Tyr(P)-1322"].
+- Negative regulators: SOCS1/SOCS3 [source: PMID:15169905 "both SOCS-1 and SOCS-3 bind to the insulin receptor in vivo in an insulin-dependent fashion"];
+  MG53/TRIM72 ubiquitinates the receptor for degradation [source: PMID:23354051 "MG53 acts as an E3 ligase targeting the insulin receptor and IRS1 for ubiquitin-dependent degradation"].
 - Trafficking partners: SORLA redirects internalised receptor to the surface
-  [PMID:27322061 "SORLA acts as a sorting factor for the insulin receptor (IR)
-  that redirects internalized receptor molecules from endosomes to the plasma
-  membrane"]; LMBD1 adapts the receptor to clathrin endocytosis
-  [PMID:24078630 "LMBD1 interacts with adaptor
-  protein-2 and is involved in the unique clathrin-mediated endocytosis of the IR"].
-- Caveolar/raft partners: caveolin-1 [PMID:17699617 "IR form complexes
-  with Cav1 and GM3 independently"], caveolin-3/flotillin-1 in muscle (PMID:16455755).
+  [source: PMID:27322061 "SORLA acts as a sorting factor for the insulin receptor (IR) that redirects internalized receptor molecules from endosomes to the plasma membrane"]; LMBD1 adapts the receptor to clathrin endocytosis
+  [source: PMID:24078630 "LMBD1 interacts with adaptor protein-2 and is involved in the unique clathrin-mediated endocytosis of the IR"].
+- Caveolar/raft partners: caveolin-1 [source: PMID:17699617 "IR form complexes with Cav1 and GM3 independently"], caveolin-3/flotillin-1 in muscle (PMID:16455755).
 - PMID:22428016 (systemic IL-12 and hepatic dendritic cells) is cited by MGI for an
   Insr protein-binding IPI with IGF1 (P05017). The cached full text never mentions
   insulin or its receptor (0 occurrences of "insulin"), so the reference is wrong for
@@ -79,37 +63,22 @@ PMID:12021765.
 - Plasma membrane, with internalisation to endosomes; lysosomal degradation after
   ligand binding [UniProt: "Binding of insulin to INSR induces internalization and
   lysosomal degradation of the receptor"]; SORLA-dependent recycling (PMID:27322061).
-- Caveolae in MEFs [PMID:16513830 "its receptor (IR) is enriched in caveolae, cholesterol-rich
-  microdomains of plasma membrane"].
+- Caveolae in MEFs [source: PMID:16513830 "its receptor (IR) is enriched in caveolae, cholesterol-rich microdomains of plasma membrane"].
 
 ## Mouse genetics: what the knockouts show (necessity, not always participation)
 
-- Global null: neonatal diabetic ketoacidosis and death [PMID:8612577 "they rapidly developed
-  diabetic ketoacidosis accompanied by a marked post-natal growth retardation"]; title of
+- Global null: neonatal diabetic ketoacidosis and death [source: PMID:8612577 "they rapidly developed diabetic ketoacidosis accompanied by a marked post-natal growth retardation"]; title of
   PMID:8528241 "Early neonatal death in mice homozygous for a null allele of the insulin
   receptor gene".
-- Muscle (MIRKO): [PMID:9844629 "These mice display
-  elevated fat mass, serum triglycerides, and free fatty acids, but blood glucose,
-  serum insulin, and glucose tolerance are normal"].
-- Liver (LIRKO): [PMID:10949030 "a failure of insulin to suppress
-  hepatic glucose production and to regulate hepatic gene expression"].
-- Neurons (NIRKO): [PMID:11000114 "female NIRKO mice showed
-  increased food intake"]; in rat, hypothalamic knockdown causes hyperphagia
-  [PMID:12021765 "accompanied by rapid onset
-  of hyperphagia and increased fat mass"].
-- Beta cells (betaIRKO): [PMID:10025399 "The resultant mice
-  exhibit a selective loss of insulin secretion in response to glucose"].
-- Fat (FIRKO): [PMID:12110165 "These
-  mice have low fat mass"].
-- Insr;Igf1r double knockouts: exocrine pancreas hypoplasia [PMID:12101187 "Combined inactivation of insulin receptor (Insr) and Igf1
-  receptor (Igf1r), but not of either receptor alone, resulted in a 90% decrease
-  in the size of the exocrine pancreas"]; adrenal agenesis and gonadal sex reversal
-  [PMID:23300479 "embryos lacking
-  functional insulin/IGF signaling exhibit (i) complete agenesis of the adrenal
-  cortex, (ii) embryonic XY gonadal sex reversal"]; triple Ir/Igf1r/Irr knockout
-  [PMID:14628051 "XY mice that are mutant for all three
-  receptors develop ovaries"]; epidermis [PMID:23906066 "Loss of epidermal IIS leads to a biased loss of
-  ACD, resulting in impaired stratification"].
+- Muscle (MIRKO): [source: PMID:9844629 "These mice display elevated fat mass, serum triglycerides, and free fatty acids, but blood glucose, serum insulin, and glucose tolerance are normal"].
+- Liver (LIRKO): [source: PMID:10949030 "a failure of insulin to suppress hepatic glucose production and to regulate hepatic gene expression"].
+- Neurons (NIRKO): [source: PMID:11000114 "female NIRKO mice showed increased food intake"]; in rat, hypothalamic knockdown causes hyperphagia
+  [source: PMID:12021765 "accompanied by rapid onset of hyperphagia and increased fat mass"].
+- Beta cells (betaIRKO): [source: PMID:10025399 "The resultant mice exhibit a selective loss of insulin secretion in response to glucose"].
+- Fat (FIRKO): [source: PMID:12110165 "These mice have low fat mass"].
+- Insr;Igf1r double knockouts: exocrine pancreas hypoplasia [source: PMID:12101187 "Combined inactivation of insulin receptor (Insr) and Igf1 receptor (Igf1r), but not of either receptor alone, resulted in a 90% decrease in the size of the exocrine pancreas"]; adrenal agenesis and gonadal sex reversal
+  [source: PMID:23300479 "embryos lacking functional insulin/IGF signaling exhibit (i) complete agenesis of the adrenal cortex, (ii) embryonic XY gonadal sex reversal"]; triple Ir/Igf1r/Irr knockout
+  [source: PMID:14628051 "XY mice that are mutant for all three receptors develop ovaries"]; epidermis [source: PMID:23906066 "Loss of epidermal IIS leads to a biased loss of ACD, resulting in impaired stratification"].
 - Curation judgment: the receptor does signalling work in these tissues (its kinase
   drives PI3K/AKT-FoxO and proliferation programmes), so organ and gonad development
   terms are real but peripheral (KEEP_AS_NON_CORE). Vague organ-level terms and
@@ -119,8 +88,7 @@ PMID:12021765.
 ## Nuclear insulin receptor and transcription (alignment with human INSR)
 
 A nuclear pool of the insulin receptor has been described in human cells, where it
-associates with RNA polymerase II at promoters [PMID:30955890 "IR associates with
-RNA polymerase II in the nucleus, with striking enrichment at promoters genome-wide"].
+associates with RNA polymerase II at promoters [source: PMID:30955890 "IR associates with RNA polymerase II in the nucleus, with striking enrichment at promoters genome-wide"].
 The final human INSR review treats the nuclear-envelope, nuclear-lumen and
 regulation-of-transcription rows as KEEP_AS_NON_CORE on this basis. The mouse rows
 are ISO/IEA transfers from human with no mouse-specific evidence; to align with the

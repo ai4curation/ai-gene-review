@@ -34,10 +34,10 @@ the *M. extorquens* enzyme) was not cited at all, although UniProt uses it as th
 ECO:0000269 evidence for this entry's catalytic activity. It is now a reference with
 findings and supports the Ca2+, PQQ, cytochrome c(L) and methanol-oxidation rows:
 
-- [PMID:11502173 "the position and coordination geometry of the Ca2+ ion in the active site was altered"]
-- [PMID:11502173 "the larger Glu303 side chain was coordinated to the Ca2+ ion and also hydrogen bonded to the O5 atom of pyrroloquinoline quinone (PQQ)"]
-- [PMID:11502173 "Mutations of cytochrome c(L), which is the electron acceptor from MDH"]
-- [PMID:11502173 "Mutation of the two adjacent cysteine residues that make up the novel disulfide ring in the active site of MDH led to an inactive enzyme"]
+- [source: PMID:11502173 "the position and coordination geometry of the Ca2+ ion in the active site was altered"]
+- [source: PMID:11502173 "the larger Glu303 side chain was coordinated to the Ca2+ ion and also hydrogen bonded to the O5 atom of pyrroloquinoline quinone (PQQ)"]
+- [source: PMID:11502173 "Mutations of cytochrome c(L), which is the electron acceptor from MDH"]
+- [source: PMID:11502173 "Mutation of the two adjacent cysteine residues that make up the novel disulfide ring in the active site of MDH led to an inactive enzyme"]
 
 **Residue-numbering check.** The paper's active-site base is Asp303 (mature chain);
 UniProt's `ACT_SITE 330` is the same residue in precursor numbering (330 − 27 signal

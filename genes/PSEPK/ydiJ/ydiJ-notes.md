@@ -5,9 +5,9 @@ UniProt: Q88EH0 (D2HDH_PSEPK); locus PP_4493; 1006 aa.
 ## FUNCTION
 - Catalyzes the oxidation of D-2-hydroxyglutarate (D-2-HG) to 2-oxoglutarate (2-ketoglutarate, 2KG). [UniProt "Catalyzes the oxidation of D-2-hydroxyglutarate (D-2-HGA) to"]
 - Final step of the D-lysine catabolic pathway, returning the D-2-HG metabolite to central metabolism. [UniProt "Is involved in a D-lysine catabolic pathway"]
-- Experimentally implicated by reverse-genetics: deletion abolishes growth on D-lysine and causes accumulation of D-2-HG. [PMID:31064836 "PP_4493 putatively oxidizes d-2HG to 2KG and connects d-lysine to central metabolism."]
-- The D-2-HG isomer (rather than L-2-HG) is the substrate, requiring this dehydrogenase rather than the L-2-HG-specific oxidase LghO. [PMID:31064836 "the dehydrogenase PP_4493 gene rather than the l-2HG-specific oxidase lghO gene"]
-- Belongs to the FAD-linked oxidase / glycolate dehydrogenase family of enzymes that oxidize the alcohol group of an alpha-hydroxyacid to the corresponding alpha-ketoacid. [PMID:31064836 "Glycolate dehydrogenases are members of a larger family of enzymes that oxidize the alcohol group of an alpha-hydroxyacid to the corresponding alpha-ketoacid"]
+- Experimentally implicated by reverse-genetics: deletion abolishes growth on D-lysine and causes accumulation of D-2-HG. [source: PMID:31064836 "PP_4493 putatively oxidizes d-2HG to 2KG and connects d-lysine to central metabolism."]
+- The D-2-HG isomer (rather than L-2-HG) is the substrate, requiring this dehydrogenase rather than the L-2-HG-specific oxidase LghO. [source: PMID:31064836 "the dehydrogenase PP_4493 gene rather than the l-2HG-specific oxidase lghO gene"]
+- Belongs to the FAD-linked oxidase / glycolate dehydrogenase family of enzymes that oxidize the alcohol group of an alpha-hydroxyacid to the corresponding alpha-ketoacid. [source: PMID:31064836 "Glycolate dehydrogenases are members of a larger family of enzymes that oxidize the alcohol group of an alpha-hydroxyacid to the corresponding alpha-ketoacid"]
 
 ## CATALYTIC ACTIVITY
 - Reaction: (R)-2-hydroxyglutarate + A = 2-oxoglutarate + AH2 (EC 1.1.99.39; RHEA:38295); physiological direction left-to-right. [UniProt "Reaction=(R)-2-hydroxyglutarate + A = 2-oxoglutarate + AH2;"]
@@ -21,11 +21,11 @@ UniProt: Q88EH0 (D2HDH_PSEPK); locus PP_4493; 1006 aa.
 
 ## PATHWAY / PHYSIOLOGY
 - Amino-acid degradation; specifically the D-lysine branch of lysine catabolism in P. putida. [UniProt "PATHWAY: Amino-acid degradation."]
-- D-2-HG is produced upstream from 2-oxoadipate (2OA) by the DUF1338 metalloenzyme HglS/PP_5260; YdiJ then oxidizes D-2-HG to 2KG to feed central metabolism. [PMID:31064836 "The first route, catalyzed by the DUF1338-containing metalloenzyme PP_5260, involves the direct conversion of 2OA to d-2HG."]
-- RB-TnSeq fitness: ydiJ (PP_4493) mutant had fitness defects on both D-lysine and L-lysine (scores -5.4 and -2.7). [PMID:31064836 "PP_4493, did show fitness defects on both d-lysine and l-lysine (fitness scores of −5.4 and −2.7, respectively)"]
-- Deletion phenotype: cannot grow on D-lysine as sole carbon source; attenuated growth on L-lysine; accumulates D-2-HG (~500 uM). [UniProt "Deletion mutant cannot grow on D-lysine as a sole"], [PMID:31064836 "the mutant accumulated ∼500 μM 2HG"]
+- D-2-HG is produced upstream from 2-oxoadipate (2OA) by the DUF1338 metalloenzyme HglS/PP_5260; YdiJ then oxidizes D-2-HG to 2KG to feed central metabolism. [source: PMID:31064836 "The first route, catalyzed by the DUF1338-containing metalloenzyme PP_5260, involves the direct conversion of 2OA to d-2HG."]
+- RB-TnSeq fitness: ydiJ (PP_4493) mutant had fitness defects on both D-lysine and L-lysine (scores -5.4 and -2.7). [source: PMID:31064836 "PP_4493, did show fitness defects on both d-lysine and l-lysine (fitness scores of −5.4 and −2.7, respectively)"]
+- Deletion phenotype: cannot grow on D-lysine as sole carbon source; attenuated growth on L-lysine; accumulates D-2-HG (~500 uM). [UniProt "Deletion mutant cannot grow on D-lysine as a sole"], [source: PMID:31064836 "the mutant accumulated ∼500 μM 2HG"]
 - Induction: up-regulated when grown on L-lysine, D-lysine, or 2-aminoadipate (2AA). [UniProt "Up-regulated when grown on L-lysine, D-lysine or 2-"]
-- The gene is dispersed (outside operons), distant from other lysine catabolic genes. [PMID:31064836 "PP_4493 found at locations that were outside operons and relatively distant from other lysine catabolic genes"]
+- The gene is dispersed (outside operons), distant from other lysine catabolic genes. [source: PMID:31064836 "PP_4493 found at locations that were outside operons and relatively distant from other lysine catabolic genes"]
 
 ## CURATION NOTES (annotation assessment)
 - Core MF: GO:0051990 (R)-2-hydroxyglutarate dehydrogenase activity — directly matches EC 1.1.99.39 and the experimentally supported reaction. ACCEPT (both the EC-based IEA and the ISS to ortholog P77748).
