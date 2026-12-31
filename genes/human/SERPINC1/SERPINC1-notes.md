@@ -21,26 +21,26 @@
 
 ### Core biology
 - Antithrombin is the principal plasma serpin controlling coagulation proteases:
-  [PMID:15311269 "The maintenance of normal blood flow depends completely on the inhibition of thrombin by antithrombin, a member of the serpin family."]
+  [source: PMID:15311269 "The maintenance of normal blood flow depends completely on the inhibition of thrombin by antithrombin, a member of the serpin family."]
 - Targets: thrombin, FIXa, FXa, FXIa, and TMPRSS7 per UniProt
-  [file:human/SERPINC1/SERPINC1-uniprot.txt "AT-III inhibits thrombin, matriptase-3/TMPRSS7, as well as factors IXa, Xa and XIa"].
-  In vitro also KLK6 [PMID:12878203 "Inhibition of hK6 was achieved via binding to different serpins, among which antithrombin III was the most efficient."].
+  [source: file:human/SERPINC1/SERPINC1-uniprot.txt "AT-III inhibits thrombin, matriptase-3/TMPRSS7, as well as factors IXa, Xa and XIa"].
+  In vitro also KLK6 [source: PMID:12878203 "Inhibition of hK6 was achieved via binding to different serpins, among which antithrombin III was the most efficient."].
 - Heparin/HS activation, two mechanisms:
-  [PMID:16619025 "Inhibition of several coagulation proteases is accelerated by up to 10,000-fold by heparin, either through bridging AT and the protease or by inducing allosteric changes in the properties of AT."]
+  [source: PMID:16619025 "Inhibition of several coagulation proteases is accelerated by up to 10,000-fold by heparin, either through bridging AT and the protease or by inducing allosteric changes in the properties of AT."]
   Pentasaccharide is allosteric and selective for FXa/FIXa; bridging (template) is needed for thrombin
-  [PMID:20685328 "the bridging effect of full-length glycosaminoglycan chains augments antithrombin reactivity with factors Xa and IXa and is solely responsible for upregulating antithrombin reactivity with another important target proteinase, thrombin"].
-  Structural basis: [PMID:15311269 "The structure reveals a template mechanism with antithrombin and thrombin bound to the same heparin chain."];
-  [PMID:10966821 "the rearrangement of the reactive centre loop that occurs upon activation is part of a widespread conformational change"].
+  [source: PMID:20685328 "the bridging effect of full-length glycosaminoglycan chains augments antithrombin reactivity with factors Xa and IXa and is solely responsible for upregulating antithrombin reactivity with another important target proteinase, thrombin"].
+  Structural basis: [source: PMID:15311269 "The structure reveals a template mechanism with antithrombin and thrombin bound to the same heparin chain."];
+  [source: PMID:10966821 "the rearrangement of the reactive centre loop that occurs upon activation is part of a widespread conformational change"].
 - Physiological activators are endothelial-surface heparan sulfate proteoglycans
   (Reactome R-HSA-9823290). Heparin binding is the obvious missing MF annotation
   (GOA has none for human; mouse P32261 carries GO:0008201 only by ISO).
 - Physiology: human deficiency -> thrombophilia (UniProt DISEASE AT3D;
-  [PMID:15140129 "We identified two families with significant reduction of circulating antithrombin displaying early and severe venous thrombosis"]).
+  [source: PMID:15140129 "We identified two families with significant reduction of circulating antithrombin displaying early and severe venous thrombosis"]).
   Mouse knockout embryonic lethal with fibrin deposition
-  [PMID:11018075 "These findings suggest that antithrombin is essential for embryonic survival and that it plays an important role in regulation of blood coagulation in the myocardium and liver."].
+  [source: PMID:11018075 "These findings suggest that antithrombin is essential for embryonic survival and that it plays an important role in regulation of blood coagulation in the myocardium and liver."].
 - Anti-angiogenic activity of cleaved/latent forms in mouse models
-  [PMID:10489375 "Here it is shown that the cleaved conformation of antithrombin has potent antiangiogenic and antitumor activity in mouse models."];
-  [PMID:18000792 "The intact native molecule does not have this effect."].
+  [source: PMID:10489375 "Here it is shown that the cleaved conformation of antithrombin has potent antiangiogenic and antitumor activity in mouse models."];
+  [source: PMID:18000792 "The intact native molecule does not have this effect."].
   Mechanism undefined; not proposed as a GO annotation (see below).
 
 ### Annotation decisions (summary)

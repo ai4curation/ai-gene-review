@@ -8,9 +8,7 @@ All primary claims below trace to a cached publication, UniProt, or Reactome.
 
 The symbol is unambiguous. GPR54/AXOR12/hOT7T175/KISS1R all name this one receptor
 for the KISS1-derived peptides (kisspeptins). Cloned from human brain as AXOR12, 81%
-identical to rat GPR54 [PMID:11387329 "A novel human G protein-coupled receptor named
-AXOR12, exhibiting 81% homology to the rat orphan receptor GPR54, was cloned from a
-human brain cDNA library."].
+identical to rat GPR54 [source: PMID:11387329 "A novel human G protein-coupled receptor named AXOR12, exhibiting 81% homology to the rat orphan receptor GPR54, was cloned from a human brain cDNA library."].
 
 ## Molecular function — receptor for kisspeptins
 
@@ -18,14 +16,9 @@ Three groups deorphanised GPR54 in parallel (2001): the KISS1-derived peptides
 (kisspeptin-54/metastin, -14, -13, and the minimal -10 decapeptide), all sharing a
 C-terminal RF-amide, are the agonists.
 - Kotani 2001: peptides from human placenta bind rat and human GPR54 with low-nM affinity
-  and stimulate PIP2 hydrolysis / Ca2+ [PMID:11457843 "They bound with low nanomolar
-  affinities to rat and human GPR54 expressed in Chinese hamster ovary K1 cells and
-  stimulated PIP(2) hydrolysis, Ca(2+) mobilization, arachidonic acid release, ERK1/2 and
-  p38 MAP kinase phosphorylation, and stress fiber formation but inhibited cell
-  proliferation."].
+  and stimulate PIP2 hydrolysis / Ca2+ [source: PMID:11457843 "They bound with low nanomolar affinities to rat and human GPR54 expressed in Chinese hamster ovary K1 cells and stimulated PIP(2) hydrolysis, Ca(2+) mobilization, arachidonic acid release, ERK1/2 and p38 MAP kinase phosphorylation, and stress fiber formation but inhibited cell proliferation."].
 - Muir 2001: high-potency agonism indicative of a cognate ligand, from KiSS-1 peptides
-  with a C-terminal amidated motif [PMID:11387329 "High potency agonism, indicative of a
-  cognate ligand, was evident from peptides derived from the gene KiSS-1"].
+  with a C-terminal amidated motif [source: PMID:11387329 "High potency agonism, indicative of a cognate ligand, was evident from peptides derived from the gene KiSS-1"].
 - Ohtaki/Nature 2001 (metastin / hOT7T175) — same receptor; cached as PMID:11385580.
 
 So the receptor-side MF is a G protein-coupled (neuro)peptide receptor activity. The
@@ -51,10 +44,7 @@ Wacker 2008 (full text): the IHH mutation L148S in IL2 does not change expressio
 trafficking, surface localisation, or ligand binding (KD ~1.6 nM WT vs 2.5 nM mutant) but
 abolishes >90% of PI-hydrolysis and ERK responses; FRET shows it blocks catalytic
 activation of Gαq (no Gβγ dissociation) while leaving Gαq *binding* intact
-[PMID:18772143 "the mutation does not affect the expression, ligand binding properties,
-or protein interaction network of GPR54. In contrast, diverse GPR54 functional responses
-are markedly inhibited"; "the interaction between GPR54 IL2 and Gα q was completely
-unaffected by the L148S mutation"]. This supplies the direct human IDA for `GO:0007200`
+[source: PMID:18772143 "the mutation does not affect the expression, ligand binding properties, or protein interaction network of GPR54. In contrast, diverse GPR54 functional responses are markedly inhibited"] [source: PMID:18772143 "the interaction between GPR54 IL2 and Gα q was completely unaffected by the L148S mutation"]. This supplies the direct human IDA for `GO:0007200`
 PLC-activating GPCR signalling and plasma-membrane localisation.
 
 β-arrestin arm: KISS1R also signals G-protein-independently through β-arrestin to ERK.
@@ -65,9 +55,7 @@ the Gαq-uncoupled L148S mutant still drives β-arrestin-dependent ERK. Both are
 mechanism papers.
 
 Gi/o: Wu 2024 (PMID:39151001, full text) report KISS1R can also couple Gi/o besides Gq/11
-[PMID:39151001 "we demonstrated that KISS1R can couple to the Gi/o pathway besides the
-well-known Gq/11 pathway"; "It primarily couples to Gq/11 and then signals through Gi/o
-pathway."]. Cryo-EM KISS1R-Gq/-Gi with TAK448 and KP54. Shen 2024 (PMID:38935498,
+[source: PMID:39151001 "we demonstrated that KISS1R can couple to the Gi/o pathway besides the well-known Gq/11 pathway"] [source: PMID:39151001 "It primarily couples to Gq/11 and then signals through Gi/o pathway."]. Cryo-EM KISS1R-Gq/-Gi with TAK448 and KP54. Shen 2024 (PMID:38935498,
 abstract only) also solved KISS1R-Gq and note a ~40° TM6 deviation vs other Gq receptors.
 
 ## Cellular location
@@ -80,8 +68,7 @@ abstract only) also solved KISS1R-Gq and note a ~40° TM6 deviation vs other Gq 
   of mouse GnRH neurons, GnRH neurons become multiciliated with maturation, and ablating
   cilia reduces kisspeptin-evoked activity. Hsieh/Mukhopadhyay 2017 (PMID:28154160, full
   text) — KISS1R-GFP localises to cilia in RPE cells and requires TULP3 for ciliary
-  trafficking [PMID:28154160 "with GPR83 and KISS1R, the steady-state ciliary levels were
-  significantly decreased"]. This is the human GOA cilium IDA row (MGI assignment,
+  trafficking [source: PMID:28154160 "with GPR83 and KISS1R, the steady-state ciliary levels were significantly decreased"]. This is the human GOA cilium IDA row (MGI assignment,
   PMID:28154160). Ciliary membrane is part of the plasma membrane — cilium is a real,
   specific location but observed in an overexpression system; keep cilium, keep PM.
 
@@ -91,19 +78,15 @@ Kisspeptin–KISS1R is the gatekeeper of GnRH secretion and puberty.
 - Human loss-of-function → normosmic IHH: Seminara 2003 (PMID:14573733, L148S homozygous +
   compound het) and de Roux 2003 (PMID:12944565, 155-nt deletion). Gpr54-/- mice phenocopy,
   still respond to exogenous GnRH → defect is upstream, in GnRH secretion control
-  [PMID:14573733 "Mutations in GPR54... cause autosomal recessive idiopathic
-  hypogonadotropic hypogonadism... this receptor is essential for normal
-  gonadotropin-releasing hormone physiology and for puberty."].
+  [source: PMID:14573733 "Mutations in GPR54... cause autosomal recessive idiopathic hypogonadotropic hypogonadism... this receptor is essential for normal gonadotropin-releasing hormone physiology and for puberty."].
 - Semple 2005 (PMID:15598687): compound het C223R (profoundly impaired signalling) + R297L
   (mild reduction). Tenenbaum-Rakover 2007 (PMID:17164310): L102P abolishes signalling.
 - Gain-of-function → central precocious puberty: Teles 2008 (PMID:18272894), R386P, prolonged
-  signalling from reduced desensitisation [PMID:18272894 "this mutation leads to prolonged
-  activation of intracellular signaling pathways in response to kisspeptin"].
+  signalling from reduced desensitisation [source: PMID:18272894 "this mutation leads to prolonged activation of intracellular signaling pathways in response to kisspeptin"].
 - Site of action is the GnRH neuron: Messager 2005 (PMID:15665093) GPR54 colocalises with
   GnRH neurons, i.p. kisspeptin fails in gpr54-/- mice; Kirilov 2013 (PMID:24051579)
   GnRH-neuron-specific Gpr54 deletion causes infertility and the knock-in rescues it
-  [PMID:24051579 "the GnRH neuron is the key site of kisspeptin-Gpr54 signaling for
-  fertility"].
+  [source: PMID:24051579 "the GnRH neuron is the key site of kisspeptin-Gpr54 signaling for fertility"].
 - Mechanism of depolarisation: Zhang 2008 (PMID:18434521, mouse GnRH neurons) — kisspeptin
   depolarises via concurrent inhibition of Kir and activation of TRPC-like NSCC; Liu/Herbison
   2008 (PMID:18483150, mouse) — PLC-IP3R-Ca2+ cascade modulating K+ and NSC channels;
@@ -130,9 +113,7 @@ downstream descriptions.
   SRC(Y416), suppressing osteoclast differentiation/activity and bone resorption. Mechanism
   shown largely in mouse (whole-body and LysM-Cre osteoclast cKO Gpr54/Kiss1, Dusp18 KO,
   OVX model) with confirmatory human giant-cell-tumour-of-bone osteoclast data
-  [PMID:38346942 "GPR54 activation by its natural ligand Kisspeptin-10 (Kp-10) causes Dusp18
-  to dephosphorylate Src at Tyr 416... Gpr54 recruits both active Src and the Dusp18
-  phosphatase at its proline/arginine-rich motif in its C terminus"]. This is the basis of the
+  [source: PMID:38346942 "GPR54 activation by its natural ligand Kisspeptin-10 (Kp-10) causes Dusp18 to dephosphorylate Src at Tyr 416... Gpr54 recruits both active Src and the Dusp18 phosphatase at its proline/arginine-rich motif in its C terminus"]. This is the basis of the
   ISS/IEA `negative regulation of osteoclast differentiation` / `negative regulation of bone
   resorption` rows (transferred from mouse Q91V45), and the bone GO-CAM 68d5ebd600001504.
   Judged on evidence: the bone claim is well-supported but the direct human data are a GCT-cell
@@ -142,9 +123,7 @@ downstream descriptions.
 ## Interactions (the IPI rows)
 
 - PP2A catalytic subunit (PPP2CA, P67775): Evans 2008 (PMID:18977201) — GPR54 C-terminal
-  PR-rich SH3-binding region binds PP2A-C in a Y2H + pull-down [PMID:18977201 "Yeast two
-  hybrid experiments identified the catalytic subunit of protein phosphatase 2A (PP2A-C) as
-  an interacting protein."]. Bare `GO:0005515` row → per protein-binding policy, REMOVE
+  PR-rich SH3-binding region binds PP2A-C in a Y2H + pull-down [source: PMID:18977201 "Yeast two hybrid experiments identified the catalytic subunit of protein phosphatase 2A (PP2A-C) as an interacting protein."]. Bare `GO:0005515` row → per protein-binding policy, REMOVE
   (uninformative); the specific partner could in principle be `GO:0051721 protein phosphatase
   2A binding` but that is not asserted in GOA and the functional consequence is undefined, so
   I will not add a NEW MF — note the interaction in reason.

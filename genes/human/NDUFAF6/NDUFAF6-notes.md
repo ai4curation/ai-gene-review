@@ -3,7 +3,7 @@
 UniProt: Q330K2 (NDUF6_HUMAN), 333 aa. Gene symbol NDUFAF6; synonym C8orf38.
 
 ## Identity / naming
-- RecName: "NADH dehydrogenase (ubiquinone) complex I, assembly factor 6"; AltName "Putative phytoene synthase" [file:human/NDUFAF6/NDUFAF6-uniprot.txt "AltName: Full=Putative phytoene synthase"].
+- RecName: "NADH dehydrogenase (ubiquinone) complex I, assembly factor 6"; AltName "Putative phytoene synthase" [source: file:human/NDUFAF6/NDUFAF6-uniprot.txt "AltName: Full=Putative phytoene synthase"].
 - The "phytoene synthase" alt name and the domain architecture reflect membership in the
   squalene/phytoene synthase (SQS_PSY) / isoprenoid-synthase-like structural family: Pfam PF00494 (SQS_PSY),
   InterPro IPR002060 (Squ/phyt_synthse) and IPR008949 (Isoprenoid_synthase_dom_sf), Gene3D 1.10.600.10

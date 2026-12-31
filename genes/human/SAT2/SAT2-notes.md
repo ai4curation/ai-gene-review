@@ -10,32 +10,32 @@ was not repeated). Both decisive papers are cached, abstract-only.
 
 The gene was named as one. It was found by homology to SAT1/SSAT1 and reported
 as "a second spermidine/spermine N1-acetyltransferase"
-[PMID:12803540 "Herein we apply homology-search methods to identify novel sequences belonging to a second SSAT, SSAT-2, with a chromosomal location at 17p13.1, which is distinct from SSAT-1 at Xp22."].
+[source: PMID:12803540 "Herein we apply homology-search methods to identify novel sequences belonging to a second SSAT, SSAT-2, with a chromosomal location at 17p13.1, which is distinct from SSAT-1 at Xp22."].
 GOA accordingly carries `GO:0004145` diamine N-acetyltransferase activity (IDA)
 and `GO:0046204` nor-spermidine metabolic process (IDA) from that paper, plus an
 ARBA `GO:0006595` polyamine metabolic process row.
 
 The answer is no, and the later paper says so in its title
-[PMID:15283699 "Spermidine/spermine-N1-acetyltransferase-2 (SSAT2) acetylates thialysine and is not involved in polyamine metabolism."].
+"Spermidine/spermine-N1-acetyltransferase-2 (SSAT2) acetylates thialysine and is not involved in polyamine metabolism." (PMID:15283699).
 
 Three lines, all quantitative:
 
 1. **Kinetics.** Polyamines are poor substrates
-   [PMID:15283699 "Despite similarity in sequence to SSAT1, polyamines were found to be poor substrates of purified SSAT2, having K(m) values in the low millimolar range and kcat values of <0.01 s(-1). The kcat/K(m) values for spermine and spermidine for SSAT2 were <0.0003% those of SSAT1."].
+   [source: PMID:15283699 "Despite similarity in sequence to SSAT1, polyamines were found to be poor substrates of purified SSAT2, having K(m) values in the low millimolar range and kcat values of <0.01 s(-1). The kcat/K(m) values for spermine and spermidine for SSAT2 were <0.0003% those of SSAT1."].
    UniProt's recorded constants make the contrast concrete: Km 0.29 mM for
    thialysine against 8.2 mM putrescine, 13.4 mM spermidine, 4.8 mM spermine and
    6 mM norspermidine, with kcat 0.0023 per second on putrescine.
 2. **No cellular phenotype**, in both papers
-   [PMID:15283699 "Expression of SSAT2 in NIH-3T3 cells was not detrimental to growth, and did not reduce polyamine content or increase acetylpolyamines."]
-   [PMID:12803540 "By contrast, transfected SSAT-2 had no effect on intracellular polyamine or acetylated polyamine pools."].
+   [source: PMID:15283699 "Expression of SSAT2 in NIH-3T3 cells was not detrimental to growth, and did not reduce polyamine content or increase acetylpolyamines."]
+   [source: PMID:12803540 "By contrast, transfected SSAT-2 had no effect on intracellular polyamine or acetylated polyamine pools."].
    The second is from the paper that named the gene, so its own cell data already
    pointed this way; the authors attributed it to compartmentalisation or
    inefficiency.
 3. **A dedicated enzyme owns the reaction.** SAT1 is the inducible, short-lived
    polyamine catabolic acetyltransferase
-   [PMID:15283699 "Spermidine/spermine-N1-acetyltransferase (SSAT1) is a short-lived polyamine catabolic enzyme inducible by polyamines and polyamine analogues. Induction of SSAT1 plays an important role in polyamine homoeostasis, since the N1-acetylated polyamines can be excreted or oxidized by acetylpolyamine oxidase."],
+   [source: PMID:15283699 "Spermidine/spermine-N1-acetyltransferase (SSAT1) is a short-lived polyamine catabolic enzyme inducible by polyamines and polyamine analogues. Induction of SSAT1 plays an important role in polyamine homoeostasis, since the N1-acetylated polyamines can be excreted or oxidized by acetylpolyamine oxidase."],
    and polyamine acetylation is the committing step of back-conversion
-   [PMID:12803540 "In the polyamine back-conversion pathway, spermine and spermidine are first acetylated by spermidine/spermine N(1) -acetyl-transferase (SSAT-1) and then oxidized by polyamine oxidase to produce spermidine and putrescine respectively."].
+   [source: PMID:12803540 "In the polyamine back-conversion pathway, spermine and spermidine are first acetylated by spermidine/spermine N(1) -acetyl-transferase (SSAT-1) and then oxidized by polyamine oxidase to produce spermidine and putrescine respectively."].
    SAT2, by contrast, does not turn over rapidly and is not induced by polyamine
    analogues.
 
@@ -66,7 +66,7 @@ case the catabolic branch was intended.
 ## The real activity, and an ontology gap
 
 What the enzyme does do is acetylate the epsilon-amino group of thialysine
-[PMID:15283699 "Spermidine/spermine-N1-acetyltransferase-2 (SSAT2) acetylates thialysine and is not involved in polyamine metabolism."],
+"Spermidine/spermine-N1-acetyltransferase-2 (SSAT2) acetylates thialysine and is not involved in polyamine metabolism." (PMID:15283699),
 a lysine analogue in which the 4-methylene group is replaced by sulfur. GO has
 no term for this reaction — an OLS search for thialysine N-acetyltransferase
 activity returns nothing — so the gene's one supported catalytic function has to

@@ -21,20 +21,15 @@ Toll-like-receptor-specific co-chaperone for the ER HSP90 paralog HSP90B1 (gp96 
 The mechanism was established in mouse Cnpy3/PRAT4A, not directly in human CNPY3. Mouse Cnpy3 and
 gp96/Hsp90b1 form a TLR-folding module required for maturation and trafficking of multiple TLRs,
 whereas TLR3 is independent. Purified mouse Cnpy3 bound gp96 directly and nucleotide disrupted the
-interaction [PMID:20865800 "gp96 directly interacts with CNPY3, and the complex dissociates in the
-presence of adenosine triphosphate (ATP)."]. Cnpy3 and gp96 cooperatively bind TLR9, and Cnpy3 promotes
-substrate loading [PMID:20865800 "TLR9 forms a multimolecular complex with gp96 and CNPY3, and the
-binding of TLR9 to either molecule requires the presence of the other."; "We suggest that CNPY3
-interacts with the ATP-sensitive conformation of gp96 to promote substrate loading."]. Human UniProt
+interaction [source: PMID:20865800 "gp96 directly interacts with CNPY3, and the complex dissociates in the presence of adenosine triphosphate (ATP)."]. Cnpy3 and gp96 cooperatively bind TLR9, and Cnpy3 promotes
+substrate loading [source: PMID:20865800 "TLR9 forms a multimolecular complex with gp96 and CNPY3, and the binding of TLR9 to either molecule requires the presence of the other."] [source: PMID:20865800 "We suggest that CNPY3 interacts with the ATP-sensitive conformation of gp96 to promote substrate loading."]. Human UniProt
 transfers this conserved function by similarity; human-specific mechanistic validation remains a gap.
 
 ## Disease
 
 Biallelic loss-of-function variants in CNPY3 cause Developmental and epileptic encephalopathy 60
 (DEE60, MIM:617929), autosomal recessive, with seizure onset in the first months of life.
-A missense variant Gly125Arg is reported. [PMID:29394991 "Biallelic Variants in CNPY3, Encoding an
-Endoplasmic Reticulum Chaperone, Cause Early-Onset Epileptic Encephalopathy"; file:human/CNPY3/CNPY3-uniprot.txt
-DISEASE + RN 13]
+A missense variant Gly125Arg is reported. "Biallelic Variants in CNPY3, Encoding an Endoplasmic Reticulum Chaperone, Cause Early-Onset Epileptic Encephalopathy" (PMID:29394991) (file:human/CNPY3/CNPY3-uniprot.txt DISEASE + RN 13)
 
 ## Feature / domain evidence (UniProt)
 
@@ -72,8 +67,7 @@ DISEASE + RN 13]
   demonstrate autonomous passive binding to an unfolded protein.
 - GO:0044183 protein folding chaperone is not asserted as a CNPY3 MF. CNPY3 is required for the gp96
   folding system, but it lacks intrinsic ATPase activity and is described as a co-chaperone
-  [PMID:20865800 "CNPY3 has neither intrinsic ATPase activity nor the ability to significantly modulate
-  the ATPase activity of gp96"]. The folding contribution is represented as the BP GO:0034975.
+  [source: PMID:20865800 "CNPY3 has neither intrinsic ATPase activity nor the ability to significantly modulate the ATPase activity of gp96"]. The folding contribution is represented as the BP GO:0034975.
 - GO:0140309 unfolded protein holdase activity does not fit: it requires binding an unfolded protein
   and escorting it to an acceptor or location while preventing aggregation. No such carrier/antiaggregation
   activity is shown for CNPY3. Likewise, there is no evidence for an independent in-situ holdase/NTR.
@@ -87,8 +81,7 @@ DISEASE + RN 13]
   by orthology).
 - BP: GO:0034975 protein folding in endoplasmic reticulum (TLR folding in ER).
 - BP: GO:0072657 protein localization to membrane. Mouse Cnpy3 silencing traps TLR9 precursors in the
-  ER [PMID:20865800 "we found that TLR9 precursors were trapped in the ER of cells with silenced
-  expression of either gp96 or CNPY3 (Fig. 5b)."]. This supports CNPY3-dependent TLR ER exit and
+  ER [source: PMID:20865800 "we found that TLR9 precursors were trapped in the ER of cells with silenced expression of either gp96 or CNPY3 (Fig. 5b)."]. This supports CNPY3-dependent TLR ER exit and
   membrane delivery; the human annotation is transferred by orthology.
 - BP: GO:0045087 innate immune response (UniProtKB-KW Immunity/Innate immunity).
 - BP: GO:0034123 positive regulation of toll-like receptor signaling pathway is retained as a downstream,

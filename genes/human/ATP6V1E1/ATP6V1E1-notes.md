@@ -12,7 +12,7 @@ ATP6V1E1 encodes the E subunit of the V1 peripheral sector of the vacuolar-type 
 
 [source: file:human/ATP6V1E1/ATP6V1E1-uniprot.txt "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"] (PMID:33065002)
 
-[PMID:32001091 "V-ATPases are membrane-embedded protein complexes that function as ATP hydrolysis-driven proton pumps. V-ATPases are the primary source of organellar acidification in all eukaryotes, making them essential for many fundamental cellular processes."]
+[source: PMID:32001091 "V-ATPases are membrane-embedded protein complexes that function as ATP hydrolysis-driven proton pumps. V-ATPases are the primary source of organellar acidification in all eukaryotes, making them essential for many fundamental cellular processes."]
 
 The E subunit structure has been resolved in the complete human V-ATPase cryo-EM structures (PDB: 6WLZ, 6WM2, 6WM3, 6WM4), confirming its position in three peripheral stalk EG heterodimers.
 
@@ -20,15 +20,15 @@ The E subunit structure has been resolved in the complete human V-ATPase cryo-EM
 
 Lu et al. (2001) identified aldolase (ALDOC) as a direct binding partner of the V-ATPase E subunit using yeast two-hybrid and confirmed it biochemically. This may couple glycolytic ATP supply to V-ATPase activity.
 
-[PMID:11399750 "A screen for proteins that bind the V-ATPase E subunit using the yeast two-hybrid assay identified the cDNA clone coded for aldolase, an enzyme of the glycolytic pathway."]
+[source: PMID:11399750 "A screen for proteins that bind the V-ATPase E subunit using the yeast two-hybrid assay identified the cDNA clone coded for aldolase, an enzyme of the glycolytic pathway."]
 
-[PMID:11399750 "In yeast cells deficient in aldolase, the peripheral V(1) domain of V-ATPase was found to dissociate from the integral membrane V(0) domain, indicating direct coupling of glycolysis to the proton pump."]
+[source: PMID:11399750 "In yeast cells deficient in aldolase, the peripheral V(1) domain of V-ATPase was found to dissociate from the integral membrane V(0) domain, indicating direct coupling of glycolysis to the proton pump."]
 
 ## Interaction with RAB11B and Acidosis-Induced Trafficking
 
 Oehlke et al. (2011) showed the E subunit interacts with RAB11B (Rab11b) and its effector Rip11, which regulate V-ATPase trafficking to the apical membrane of salivary duct cells under acidosis conditions.
 
-[PMID:20717956 - abstract: "Rab11b and its effector Rip11 regulate the acidosis-induced traffic of V-ATPase in salivary ducts."]
+"Rab11b and its effector Rip11 regulate the acidosis-induced traffic of V-ATPase in salivary ducts." (PMID:20717956) (abstract)
 
 ## Subcellular Localization
 
@@ -42,13 +42,13 @@ Oehlke et al. (2011) showed the E subunit interacts with RAB11B (Rab11b) and its
 
 Like subunit D, subunit E is part of the V1 sector that interacts with the Ragulator complex on lysosomes to facilitate mTORC1 activation by amino acids.
 
-[PMID:22053050 "Immunoblot assays with antibodies to endogenous V0 (c and d1) and V1 (A, B2, and D) subunits confirmed that Ragulator co-immunoprecipitates with the V0 and V1 domains"]
+[source: PMID:22053050 "Immunoblot assays with antibodies to endogenous V0 (c and d1) and V1 (A, B2, and D) subunits confirmed that Ragulator co-immunoprecipitates with the V0 and V1 domains"]
 
 ## Disease Association: Cutis Laxa (ARCL2C)
 
 Loss-of-function variants in ATP6V1E1 cause autosomal recessive cutis laxa type 2C (ARCL2C; MIM:617402). Patients show congenital skin laxity, delayed fontanelle closure, facial dysmorphism, hypotonia, and cardiovascular involvement.
 
-[PMID:28065471 - "Mutations in ATP6V1E1 or ATP6V1A cause autosomal-recessive cutis laxa."]
+"Mutations in ATP6V1E1 or ATP6V1A cause autosomal-recessive cutis laxa." (PMID:28065471)
 
 The variants Pro-128 and Trp-212 (substitution of normal residues) are causative. Disease phenotype reflects widespread V-ATPase dysfunction in connective tissue remodeling pathways.
 
@@ -56,7 +56,7 @@ The variants Pro-128 and Trp-212 (substitution of normal residues) are causative
 
 Ubiquitous expression (housekeeping); highest expression in skin; also present in kidney distal nephron (thick ascending limb and distal convoluted tubule). A testis-specific isoform exists (from separate gene ATP6V1E2).
 
-[PMID:12036578 - "A human gene, ATP6E1, encoding a testis-specific isoform of H(+)-ATPase subunit E."]
+"A human gene, ATP6E1, encoding a testis-specific isoform of H(+)-ATPase subunit E." (PMID:12036578)
 
 ## Curation Notes
 

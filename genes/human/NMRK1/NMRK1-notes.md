@@ -10,11 +10,11 @@ precursor nicotinamide riboside (NR) and nicotinic acid riboside (NaR), using AT
 nicotinamide mononucleotide (NMN) and nicotinic acid mononucleotide (NaMN) respectively;
 these feed the NMNAT step of NAD+ biosynthesis.
 
-- [file:human/NMRK1/NMRK1-uniprot.txt "Catalyzes the phosphorylation of nicotinamide riboside (NR)"] / "and nicotinic acid riboside (NaR) to form nicotinamide mononucleotide" / "(NMN) and nicotinic acid mononucleotide (NaMN). The enzyme also" / "phosphorylates the antitumor drugs tiazofurin and 3-deazaguanosine." (FUNCTION, ECO:0000269|PubMed:15137942)
-- EC 2.7.1.22 (nicotinamide riboside → NMN) and EC 2.7.1.173 (nicotinic acid riboside → NaMN); both experimentally supported by PubMed:17914902 and PubMed:8809081 [file:human/NMRK1/NMRK1-uniprot.txt "EC=2.7.1.22 {ECO:0000269|PubMed:17914902, ECO:0000269|PubMed:8809081};"].
+- [source: file:human/NMRK1/NMRK1-uniprot.txt "Catalyzes the phosphorylation of nicotinamide riboside (NR)"] / "and nicotinic acid riboside (NaR) to form nicotinamide mononucleotide" / "(NMN) and nicotinic acid mononucleotide (NaMN). The enzyme also" / "phosphorylates the antitumor drugs tiazofurin and 3-deazaguanosine." (FUNCTION, ECO:0000269|PubMed:15137942)
+- EC 2.7.1.22 (nicotinamide riboside → NMN) and EC 2.7.1.173 (nicotinic acid riboside → NaMN); both experimentally supported by PubMed:17914902 and PubMed:8809081 [source: file:human/NMRK1/NMRK1-uniprot.txt "EC=2.7.1.22 {ECO:0000269|PubMed:17914902, ECO:0000269|PubMed:8809081};"].
 - Catalytic reactions (Rhea): RHEA:14017 (beta-nicotinamide D-riboside + ATP = beta-nicotinamide D-ribonucleotide + ADP + H+); RHEA:25568 (beta-D-ribosylnicotinate + ATP = nicotinate beta-D-ribonucleotide + ADP + H+).
-- PATHWAY: "Cofactor biosynthesis; NAD(+) biosynthesis." [file:human/NMRK1/NMRK1-uniprot.txt "PATHWAY: Cofactor biosynthesis; NAD(+) biosynthesis."] (ECO:0000305|PubMed:17914902); UniPathway UPA00253.
-- SUBUNIT: Monomer (PubMed:8809081) [file:human/NMRK1/NMRK1-uniprot.txt "SUBUNIT: Monomer. {ECO:0000269|PubMed:8809081}."].
+- PATHWAY: "Cofactor biosynthesis; NAD(+) biosynthesis." [source: file:human/NMRK1/NMRK1-uniprot.txt "PATHWAY: Cofactor biosynthesis; NAD(+) biosynthesis."] (ECO:0000305|PubMed:17914902); UniPathway UPA00253.
+- SUBUNIT: Monomer (PubMed:8809081) [source: file:human/NMRK1/NMRK1-uniprot.txt "SUBUNIT: Monomer. {ECO:0000269|PubMed:8809081}."].
 
 ## Discovery / key literature
 

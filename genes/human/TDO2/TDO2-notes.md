@@ -22,21 +22,15 @@ routes ~95% of dietary tryptophan and ultimately supplies de novo NAD+ biosynthe
   L-kynurenine from L-tryptophan: step 1/2." [file:human/TDO2/TDO2-uniprot.txt]
 - SUBUNIT: "Homotetramer. Dimer of dimers." [file:human/TDO2/TDO2-uniprot.txt]
 
-TDO is [PMID:27762317 "the first and rate-limiting step of the kynurenine pathway for L-Trp
-catabolism"]; "The majority of dietary Trp (~95%) is metabolized in the liver through this
-pathway to produce NAD+" [PMID:27762317]. TDO is [PMID:28285122 "mainly expressed in the
-liver, has high substrate specificity for L-tryptophan, and its activity is increased by the
-substrate"], contrasting with the immune enzyme IDO1 which has widespread tissue distribution,
+TDO is [source: PMID:27762317 "the first and rate-limiting step of the kynurenine pathway for L-Trp catabolism"]; "The majority of dietary Trp (~95%) is metabolized in the liver through this
+pathway to produce NAD+" [PMID:27762317]. TDO is [source: PMID:28285122 "mainly expressed in the liver, has high substrate specificity for L-tryptophan, and its activity is increased by the substrate"], contrasting with the immune enzyme IDO1 which has widespread tissue distribution,
 less substrate specificity, and inflammation-induced activity [PMID:28285122]. In mouse
-knockout models, TDO was estimated [PMID:28285122 "to account for 75% of tryptophan
-oxidation"].
+knockout models, TDO was estimated [source: PMID:28285122 "to account for 75% of tryptophan oxidation"].
 
 ## Structure / catalysis
 
 - Crystal structure of human TDO in ternary complex with L-Trp and O2, and binary complex
-  with product N-formylkynurenine (NFK): [PMID:27762317 "we report the crystal structure of
-  human TDO (hTDO) in a ternary complex with the substrates L-Trp and O2 and in a binary
-  complex with the product N-formylkynurenine (NFK)"]. Reaction "initiated by a direct
+  with product N-formylkynurenine (NFK): [source: PMID:27762317 "we report the crystal structure of human TDO (hTDO) in a ternary complex with the substrates L-Trp and O2 and in a binary complex with the product N-formylkynurenine (NFK)"]. Reaction "initiated by a direct
   attack of O2 on the C2 atom of the L-Trp indole ring." Proximal ligand: "the proximal
   His328 ligand coming from the C-terminal region of helix αJ."
 - Apo (heme-free) hTDO structure at 2.90 Å; tetramer, active-site architecture conserved;
@@ -54,15 +48,13 @@ oxidation"].
 
 Cytosolic enzyme. Reactome: "Cytosolic tryptophan 2,3-dioxygenase (TDO) tetramer catalyzes
 the conversion of L-tryptophan and oxygen to formylkynurenine" [Reactome:R-HSA-71188].
-Enzyme assayed directly from **liver cytosol** across species [PMID:29959909 "liver cytosol
-contained sufficient active TDO2"]. GO cytosol annotations: IDA (PMID:29959909, FlyBase),
+Enzyme assayed directly from **liver cytosol** across species [source: PMID:29959909 "liver cytosol contained sufficient active TDO2"]. GO cytosol annotations: IDA (PMID:29959909, FlyBase),
 TAS (Reactome), IEA (orthology). Consistent — cytosol accepted as core CC.
 
 ## Regulation / physiology
 
 - Hepatic; induced by substrate (tryptophan), by histidine, and by **glucocorticoids**
-  [Reactome:R-HSA-71188 "induced by metabolites such as tryptophan and histidine, and by
-  glucocorticoids"]. Comings et al. reported a glucocorticoid-response-like element in the
+  [source: Reactome:R-HSA-71188 "induced by metabolites such as tryptophan and histidine, and by glucocorticoids"]. Comings et al. reported a glucocorticoid-response-like element in the
   TDO2 promoter [PMID:8666386, sequence paper].
 - Disease: **Hypertryptophanemia (HYPTRP, MIM:600627)**, autosomal recessive, first human
   case with compound heterozygous TDO2 variants (Met108Ile + a frameshift) established by

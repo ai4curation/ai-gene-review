@@ -13,9 +13,7 @@ canonical beta-catenin Wnt pathway. Member of PANTHER PTHR12027 (subfamily SF72)
   chemoresistance of gastric cancer cells to DNA-damaging anthracycline drugs through the activation of
   the canonical Wnt receptor signaling pathway." [file:genes/human/WNT6/WNT6-uniprot.txt]
 - WNT6 overexpression promotes differentiation and mineralization of human dental papilla cells, a
-  Wnt-signaling-driven tooth-development role [PMID:20113781 "Wnt6 plays an important role in tooth
-  development by promoting hDPC differentiation"; "Wnt6 overexpression also promoted the mineralization
-  of hDPCs"].
+  Wnt-signaling-driven tooth-development role [source: PMID:20113781 "Wnt6 plays an important role in tooth development by promoting hDPC differentiation"] [source: PMID:20113781 "Wnt6 overexpression also promoted the mineralization of hDPCs"].
 - Palmitoleoylation at Ser228 (by PORCN) is required for efficient Frizzled binding; depalmitoleoylation
   inhibits signaling [file:genes/human/WNT6/WNT6-uniprot.txt PTM]. Interacts with PORCN.
 

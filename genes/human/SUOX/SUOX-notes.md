@@ -17,7 +17,7 @@ passing electrons to cytochrome c.
   [source: file:human/SUOX/SUOX-uniprot.txt "reaction in the oxidative degradation of sulfur-containing amino acids"].
 - Confirmed independently in the Kisker 1997 structure paper (chicken orthologue, but
   the paper explicitly frames the human enzyme and human deficiency):
-  [PMID:9428520 "sulfite oxidase catalyzes the conversion of sulfite to sulfate, the terminal step in the oxidative degradation of cysteine and methionine"].
+  [source: PMID:9428520 "sulfite oxidase catalyzes the conversion of sulfite to sulfate, the terminal step in the oxidative degradation of cysteine and methionine"].
 - Belaidi & Schwarz 2013 is cited by UniProt for human SUOX CATALYTIC ACTIVITY and
   COFACTOR (Mo-MPT). The cached **abstract is about gephyrin/Moco synthesis** and does
   not mention SUOX; `full_text_available: false`. The SUOX assay is in the full text,
@@ -54,8 +54,8 @@ passing electrons to cytochrome c.
 - Under hypoxia/ischemia SUOX can run in reverse and reduce nitrite to nitric oxide (NO)
   [source: file:human/SUOX/SUOX-uniprot.txt "Can run in reverse direction and reduce nitrite to"].
 - Demonstrated electrochemically for human SUOX (HSO):
-  [PMID:41337830 "The Mo-dependent enzyme human sulfite oxidase (HSO)"]
-  [PMID:41337830 "HSO can act as an effective nitrite reductase with a KM"] (KM 3.5 mM, pH 7;
+  [source: PMID:41337830 "The Mo-dependent enzyme human sulfite oxidase (HSO)"]
+  [source: PMID:41337830 "HSO can act as an effective nitrite reductase with a KM"] (KM 3.5 mM, pH 7;
   a heme-free variant behaves similarly, implicating the Mo centre).
 - GOA has an IDA `nitrite reductase activity` (GO:0098809, PMID:41337830). This is a real,
   experimentally supported activity but a secondary/proposed physiological role

@@ -15,16 +15,16 @@ characterized activity is mitochondrial copper import required for cytochrome c 
 
 - UniProt name: "Solute carrier family 25 member 3"; AltName "Phosphate carrier protein,
   mitochondrial"; AltName "Phosphate transport protein (PTP)"
-  [file:human/SLC25A3/SLC25A3-uniprot.txt, "RecName: Full=Solute carrier family 25 member 3"].
+  [source: file:human/SLC25A3/SLC25A3-uniprot.txt "RecName: Full=Solute carrier family 25 member 3"].
 - Belongs to the mitochondrial carrier (TC 2.A.29) family
-  [file:human/SLC25A3/SLC25A3-uniprot.txt, "Belongs to the mitochondrial carrier (TC 2.A.29) family"].
+  [source: file:human/SLC25A3/SLC25A3-uniprot.txt "Belongs to the mitochondrial carrier (TC 2.A.29) family"].
 - Tripartite Solcar fold: three ~100-aa repeats, six transmembrane helices. UniProt
   feature table annotates 6 TRANSMEM helices and three REPEAT "Solcar" domains, matching
   the canonical SLC25 architecture. InterPro/Pfam: Mito_carr (PF00153, x3), SOLCAR
   (PS50920), MCP_transmembrane (IPR018108), SLC25A3/Pic2/Mir1-like (IPR044677).
 - Precursor with an N-terminal mitochondrial transit peptide (residues 1–49), cleaved to
   give the mature carrier (chain 50–362)
-  [file:human/SLC25A3/SLC25A3-uniprot.txt, "TRANSIT ... Mitochondrion" and "CHAIN 50..362"].
+  [source: file:human/SLC25A3/SLC25A3-uniprot.txt "TRANSIT ... Mitochondrion"] [source: file:human/SLC25A3/SLC25A3-uniprot.txt "CHAIN 50..362"].
 
 ## Molecular function: phosphate/H+ symport
 
@@ -36,7 +36,7 @@ characterized activity is mitochondrial copper import required for cytochrome c 
 - UniProt CATALYTIC ACTIVITY: "phosphate(in) + H(+)(in) = phosphate(out) + H(+)(out)"
   (Rhea RHEA:29939; PhysiologicalDirection right-to-left, i.e. Pi + H+ import), evidence
   by similarity to UniProtKB:P12234 (bovine PiC)
-  [file:human/SLC25A3/SLC25A3-uniprot.txt, "phosphate(in) + H(+)(in) = phosphate(out) + H(+)(out)"].
+  [source: file:human/SLC25A3/SLC25A3-uniprot.txt "phosphate(in) + H(+)(in) = phosphate(out) + H(+)(out)"].
 - The physiologically relevant activity is therefore a **phosphate:proton symporter**
   (GO:0015317), which is the specific molecular function. The transport is often described
   mechanistically as either H+/Pi symport or OH-/Pi antiport; UniProt/Rhea encode it as
@@ -71,10 +71,10 @@ GO MF term choices:
 ## Subcellular location
 
 - Mitochondrion inner membrane; multi-pass membrane protein
-  [file:human/SLC25A3/SLC25A3-uniprot.txt, "SUBCELLULAR LOCATION: Mitochondrion inner membrane"].
+  [source: file:human/SLC25A3/SLC25A3-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"].
 - EXP annotation for inner-membrane location comes from PMID:40652815 (HCMV UL13 study),
   which describes SLC25A3 as "the inner mitochondrial membrane copper transporter SLC25A3"
-  [PMID:40652815, "the inner mitochondrial membrane copper transporter SLC25A3"].
+  [source: PMID:40652815 "the inner mitochondrial membrane copper transporter SLC25A3"].
 - IDA (HPA), HTP (MitoCoP, PMID:34800366), and several TAS annotations corroborate
   mitochondrial / inner-membrane localization.
 - Plasma membrane (TAS, PMID:8144629): the cited paper is a gene-sequencing / alternative-

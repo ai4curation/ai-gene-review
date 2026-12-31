@@ -14,20 +14,10 @@ NAD+-dependent oxidation of L-(3S)-3-hydroxyacyl-CoA to 3-ketoacyl-CoA.
   C10)" [Q16836 UniProt, ECO:0000269|PubMed:10231530, 11489939, 16725361].
 - Reaction (Rhea:22432): "a (3S)-3-hydroxyacyl-CoA + NAD(+) = a 3-oxoacyl-CoA + NADH + H(+)";
   EC=1.1.1.35 [Q16836 UniProt CATALYTIC ACTIVITY].
-- Substrate preference is short/medium chain. [PMID:10231530 "Human heart short chain
-  L-3-hydroxyacyl-CoA dehydrogenase (SCHAD) catalyzes the oxidation of the hydroxyl group of
-  L-3-hydroxyacyl-CoA to a keto group, concomitant with the reduction of NAD+ to NADH, as part
-  of the beta-oxidation pathway."]
-- Homodimer; crystal structures solved with NAD+/substrate. [PMID:10231530 "The homodimeric
-  enzyme has been overexpressed in Escherichia coli, purified to homogeneity, and studied using
-  biochemical and crystallographic techniques."]
-- Catalytic mechanism: His158 general base, Glu170 electrostatic assist [PMID:10231530
-  "His 158 serves as a general base, abstracting a proton from the 3-OH group of the substrate.
-  Furthermore, the ability of His 158 to perform such a function may be enhanced by an
-  electrostatic interaction with Glu 170"].
-- Conformational interdomain shifting on cofactor/substrate binding [PMID:10840044
-  "significant shifting of the NAD(+)-binding domain relative to the C-terminal domain occurs
-  in the ternary and substrate-bound complexes"].
+- Substrate preference is short/medium chain. [source: PMID:10231530 "Human heart short chain L-3-hydroxyacyl-CoA dehydrogenase (SCHAD) catalyzes the oxidation of the hydroxyl group of L-3-hydroxyacyl-CoA to a keto group, concomitant with the reduction of NAD+ to NADH, as part of the beta-oxidation pathway."]
+- Homodimer; crystal structures solved with NAD+/substrate. [source: PMID:10231530 "The homodimeric enzyme has been overexpressed in Escherichia coli, purified to homogeneity, and studied using biochemical and crystallographic techniques."]
+- Catalytic mechanism: His158 general base, Glu170 electrostatic assist [source: PMID:10231530 "His 158 serves as a general base, abstracting a proton from the 3-OH group of the substrate. Furthermore, the ability of His 158 to perform such a function may be enhanced by an electrostatic interaction with Glu 170"].
+- Conformational interdomain shifting on cofactor/substrate binding [source: PMID:10840044 "significant shifting of the NAD(+)-binding domain relative to the C-terminal domain occurs in the ternary and substrate-bound complexes"].
 
 Distinct from HADHA (the long-chain, membrane-bound MTP alpha subunit). HADH is a soluble
 matrix homodimer.
@@ -41,10 +31,7 @@ Mitochondrion matrix. [Q16836 UniProt SUBCELLULAR LOCATION "Mitochondrion matrix
 
 ## Tissue expression
 
-Expressed in liver, kidney, pancreas, heart and skeletal muscle. [PMID:8687463 "Northern blot
-analysis reveals SCHAD mRNA to be expressed in liver, kidney, pancreas, heart and skeletal
-muscle."] Notably expressed in islets of Langerhans [PMID:21990309 "highly expressed in heart,
-liver, adipose tissue, and in the islets of Langerhans within the pancreas"].
+Expressed in liver, kidney, pancreas, heart and skeletal muscle. [source: PMID:8687463 "Northern blot analysis reveals SCHAD mRNA to be expressed in liver, kidney, pancreas, heart and skeletal muscle."] Notably expressed in islets of Langerhans [source: PMID:21990309 "highly expressed in heart, liver, adipose tissue, and in the islets of Langerhans within the pancreas"].
 
 ## Moonlighting / regulatory role: GDH inhibition and insulin secretion (HHF4 / HHF7)
 
@@ -52,17 +39,9 @@ Loss-of-function HADH mutations cause hyperinsulinaemic hypoglycaemia. This was 
 fatty-acid-oxidation defect associated with hyperinsulinism, revealing a link between FAO and
 insulin secretion.
 
-- First patient / P258L: [PMID:11489939 "This is the first defect in fatty acid beta-oxidation
-  that has been associated with hyperinsulinism and raises interesting questions about the ways
-  in which changes in fatty acid and ketone body metabolism modulate insulin secretion by the
-  beta cell."] The P258L variant abolishes catalytic activity [PMID:11489939 "Expression studies
-  showed that the P258L enzyme had no catalytic activity."]; <5% residual activity in
-  fibroblast mitochondria [PMID:11489939 "In fibroblast mitochondria, the activity was less than
-  5% that of controls."].
-- All early patients had hyperinsulinism, suggesting a regulatory role [PMID:16725361 "All
-  these patients presented with hypoglycemia associated with hyperinsulinism (HI). This
-  association suggests that there is a role for M/SCHAD in regulating the pancreatic secretion
-  of insulin."].
+- First patient / P258L: [source: PMID:11489939 "This is the first defect in fatty acid beta-oxidation that has been associated with hyperinsulinism and raises interesting questions about the ways in which changes in fatty acid and ketone body metabolism modulate insulin secretion by the beta cell."] The P258L variant abolishes catalytic activity [source: PMID:11489939 "Expression studies showed that the P258L enzyme had no catalytic activity."]; <5% residual activity in
+  fibroblast mitochondria [source: PMID:11489939 "In fibroblast mitochondria, the activity was less than 5% that of controls."].
+- All early patients had hyperinsulinism, suggesting a regulatory role [source: PMID:16725361 "All these patients presented with hypoglycemia associated with hyperinsulinism (HI). This association suggests that there is a role for M/SCHAD in regulating the pancreatic secretion of insulin."].
 - MECHANISM (protein-protein, partly enzyme-independent): HADH binds and inhibits glutamate
   dehydrogenase 1 (GLUD1); loss of this inhibition de-represses GDH-driven amino-acid-stimulated
   insulin secretion. UniProt records this from mouse ortholog (Q61425): [Q16836 UniProt
@@ -73,11 +52,7 @@ insulin secretion.
   similarity)."] This GDH-inhibition mechanism is the basis for it being "partly independent of
   beta-oxidation activity" — the protein-protein interaction is a separate molecular function
   (enzyme inhibitor activity) from the dehydrogenase catalysis.
-- Mouse Hadh-/- KO: elevated insulin, low glucose [PMID:21990309 "Blood glucose concentrations
-  in the fasted and postprandial state were significantly lower in hadh(-/-) mice, whereas
-  insulin levels were elevated."]; islets hypersecrete insulin [PMID:21990309 "insulin secretion
-  in response to glucose and glucose plus palmitate was elevated in isolated islets of knockout
-  mice."]
+- Mouse Hadh-/- KO: elevated insulin, low glucose [source: PMID:21990309 "Blood glucose concentrations in the fasted and postprandial state were significantly lower in hadh(-/-) mice, whereas insulin levels were elevated."]; islets hypersecrete insulin [source: PMID:21990309 "insulin secretion in response to glucose and glucose plus palmitate was elevated in isolated islets of knockout mice."]
 
 Disease (UniProt): HADH deficiency [MIM:231530] (hypoglycemia, hepatoencephalopathy, myopathy/
 cardiomyopathy, sudden death) and Hyperinsulinemic hypoglycemia familial 4 (HHF4) [MIM:609975].
@@ -86,11 +61,8 @@ cardiomyopathy, sudden death) and Hyperinsulinemic hypoglycemia familial 4 (HHF4
 ## Thermogenesis / body weight (mouse; ISS in human)
 
 Mouse KO data implicate Hadh in adaptive thermogenesis and body-weight regulation.
-[PMID:21990309 "our data indicate that SCHAD is involved in thermogenesis, in the maintenance
-of body weight, and in the regulation of nutrient-stimulated insulin secretion."] and
-[PMID:21990309 "during cold exposure, knockout mice were unable to clear triglycerides from the
-plasma and to maintain their normal body temperature, indicating that SCHAD plays an important
-role in adaptive thermogenesis."] The GO term positive regulation of cold-induced thermogenesis
+[source: PMID:21990309 "our data indicate that SCHAD is involved in thermogenesis, in the maintenance of body weight, and in the regulation of nutrient-stimulated insulin secretion."] and
+[source: PMID:21990309 "during cold exposure, knockout mice were unable to clear triglycerides from the plasma and to maintain their normal body temperature, indicating that SCHAD plays an important role in adaptive thermogenesis."] The GO term positive regulation of cold-induced thermogenesis
 (GO:0120162) is ISS from mouse — a downstream physiological consequence of impaired FAO, not a
 distinct molecular function; treat as non-core.
 

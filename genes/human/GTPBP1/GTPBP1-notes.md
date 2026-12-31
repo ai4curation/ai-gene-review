@@ -4,9 +4,9 @@ UniProt: O00178. TRAFAC-class translation-factor GTPase, GTPBP1 subfamily; close
 
 ## Core function (PMID:30108131, Zinoviev et al. 2018)
 - GTPBP1 has **eEF1A-like elongation activity**: forms ternary complexes with GTP + aa-tRNA and delivers cognate aa-tRNA to the ribosomal A site in a GTP-dependent manner.
-  [PMID:30108131 "GTPBP1 possesses eEF1A-like elongation activity, delivering cognate aminoacyl-transfer RNA (aa-tRNA) to the"]
+  [source: PMID:30108131 "GTPBP1 possesses eEF1A-like elongation activity, delivering cognate aminoacyl-transfer RNA (aa-tRNA) to the"]
 - After GTP hydrolysis, peptide bond formation is NOT rapid; GTPBP1 retains aa-tRNA, delaying A-site accommodation → ribosome stalling → triggers quality-control programs, e.g. recruiting the **exosome** to degrade faulty mRNAs in elongation complexes.
-  [file:human/GTPBP1/GTPBP1-uniprot.txt "after GTP hydrolysis, which is not immediately followed by rapid peptide bond formation, GTPBP1 likely retains aa-tRNA in the A site and promotes exosomal degradation of faulty mRNAs engaged in 80S elongation complexes"]
+  [source: file:human/GTPBP1/GTPBP1-uniprot.txt "after GTP hydrolysis, which is not immediately followed by rapid peptide bond formation, GTPBP1 likely retains aa-tRNA in the A site and promotes exosomal degradation of faulty mRNAs engaged in 80S elongation complexes"]
 - Can also deliver deacylated tRNA to the A site (relevant under stress).
 - aa-tRNA binding stabilizes GTP binding and stimulates GTP hydrolysis.
 - Interacts with exosome subunits (EXOSC2/3/5) and HNRNPD/R, SYNCRIP; involved in circadian mRNA stability (by similarity).

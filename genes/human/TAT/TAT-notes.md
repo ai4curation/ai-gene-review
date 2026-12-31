@@ -26,11 +26,9 @@
   secondary (KEEP_AS_NON_CORE / broad-parent) rather than core.
 
 ## Expression cloning / functional demonstration
-- [PMID:7999802 "The expressed protein catalyzed specifically the conversion of L-[14C]tyrosine into
-  p-[14C]hydroxyphenylpyruvate."] — human TAT cDNA expressed in HeLa; IDA basis for GO:0004838 MF and
+- [source: PMID:7999802 "The expressed protein catalyzed specifically the conversion of L-[14C]tyrosine into p-[14C]hydroxyphenylpyruvate."] — human TAT cDNA expressed in HeLa; IDA basis for GO:0004838 MF and
   the tyrosine catabolic process / 2-oxoglutarate + glutamate metabolic annotations (products/cosubstrates).
-- [PMID:1973834 "The human TAT gene is predicted to code for a 454 amino acid protein of molecular weight
-  50,399 dalton."] — gene structure; also documents glucocorticoid response elements (GRE) context:
+- [source: PMID:1973834 "The human TAT gene is predicted to code for a 454 amino acid protein of molecular weight 50,399 dalton."] — gene structure; also documents glucocorticoid response elements (GRE) context:
   "Two functional glucocorticoid response elements (GREs) reside 2.5 kb upstream of the rat TAT gene."
   NAS basis for GO:0004838.
 

@@ -16,7 +16,7 @@
   (Complex I) which catalyzes electron transfer from NADH through the respiratory chain,
   using ubiquinone as an electron acceptor" [UniProt O75489 FUNCTION].
   One of the 7 conserved nuclear-encoded core subunits (14 core subunits total: 7 mtDNA +
-  7 nuclear). [PMID:14729820 abstract: "seventh and last subunit of complex I core"].
+  7 nuclear). [source: PMID:14729820 "seventh and last subunit of complex I core"] (abstract).
 - **Essential for catalytic activity AND assembly of Complex I** [UniProt: "Essential for
   the catalytic activity and assembly of complex I"; PMID:14729820, PMID:30140060].
 - **Disease:** biallelic NDUFS3 variants cause Mitochondrial complex I deficiency nuclear

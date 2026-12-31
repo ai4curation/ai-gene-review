@@ -22,63 +22,44 @@ The glucosylceramide catabolic role is repeatedly supported by experimental pape
 saposin A/C assays state that glucosylceramide degradation in lysosomes is accomplished
 by glucosylceramidase and that saposin C promotes membrane binding of GCase
 [source: PMID:9201993 "The degradation of glucosylceramide in lysosomes is accomplished by glucosylceramidase"] [source: PMID:9201993 "Sap C is responsible for the membrane binding of glucosylceramidase"]. Disease-variant and substrate assays also support
-glucosylceramidase activity and glucosylceramide catabolism [PMID:16293621
-"Analyses of variant acid beta-glucosidases"; PMID:15916907 "Use of fluorescent
-substrates for characterization of Gaucher disease mutations"; PMID:24022302
-"Functional analysis of 11 novel GBA alleles"].
+glucosylceramidase activity and glucosylceramide catabolism "Analyses of variant acid beta-glucosidases" (PMID:16293621) "Use of fluorescent substrates for characterization of Gaucher disease mutations" (PMID:15916907) "Functional analysis of 11 novel GBA alleles" (PMID:24022302).
 
 GBA1 localizes to the lysosomal lumenal side of the lysosomal membrane. LIMP-2/SCARB2
 is the trafficking receptor for M6P-independent lysosomal delivery of GCase
-[PMID:18022370 "LIMP-2 is a specific binding partner of beta-glucocerebrosidase";
-PMID:18022370 "LIMP-2-deficient mouse tissues ... beta-glucocerebrosidase was
-secreted"]. The 2025 cryo-TEM structure supports an ER-to-TGN-to-lysosome transport
+[source: PMID:18022370 "LIMP-2 is a specific binding partner of beta-glucocerebrosidase"] [source: PMID:18022370 "LIMP-2-deficient mouse tissues ... beta-glucocerebrosidase was secreted"]. The 2025 cryo-TEM structure supports an ER-to-TGN-to-lysosome transport
 complex with LIMP-2 and confirms that GCase remains enzymatically active in that
-complex [PMID:40159502 "GCase/LIMP-2 transport complex forms within the endoplasmic
-reticulum (ER) and travels through the trans-Golgi network to the lysosome";
-PMID:40159502 "GCase remained enzymatically active when in complex with LIMP-2"].
+complex [source: PMID:40159502 "GCase/LIMP-2 transport complex forms within the endoplasmic reticulum (ER) and travels through the trans-Golgi network to the lysosome"] [source: PMID:40159502 "GCase remained enzymatically active when in complex with LIMP-2"].
 
 ## Proteostasis and ALR context
 
 The key proteostasis-relevant paper reports that GCase deficiency compromises
 autophagic lysosome reformation (ALR), lysosomal recycling, endosome maturation, and
-mTOR reactivation after starvation/refeeding [PMID:27378698 "autophagy lysosomal
-reformation (ALR) is compromised in cells lacking functional GCase"; PMID:27378698
-"GCase deficiency affects lysosomal recycling"; PMID:27378698 "Loss of lysosomal
-GCase causes impairment of ALR and maturation of endosomes"]. This supports keeping
+mTOR reactivation after starvation/refeeding [source: PMID:27378698 "autophagy lysosomal reformation (ALR) is compromised in cells lacking functional GCase"] [source: PMID:27378698 "GCase deficiency affects lysosomal recycling"] [source: PMID:27378698 "Loss of lysosomal GCase causes impairment of ALR and maturation of endosomes"]. This supports keeping
 lysosome organization as a real GBA1 process annotation, but it does not make
 generic autophagy or all protein catabolic process terms core molecular functions.
 
 Alpha-synuclein/GCase papers support non-core disease and lysosomal protein-catabolism
 contexts. GCase depletion can reduce lysosomal proteolysis affecting alpha-synuclein
-and establish a bidirectional pathogenic loop [PMID:21700325 "GCase depletion causes
-a decline in lysosomal proteolysis that preferentially affects alpha-syn"], while a
+and establish a bidirectional pathogenic loop [source: PMID:21700325 "GCase depletion causes a decline in lysosomal proteolysis that preferentially affects alpha-syn"], while a
 contrasting neuronal-cell study found that strong GCase inhibition was not sufficient
-to raise alpha-synuclein or impair lysosomal degradation [PMID:23580063 "GCase
-deficiency was not sufficient to either up-regulate ASYN or compromise the lysosomal
-degradation machinery"]. These data justify non-core or cautious treatment of
+to raise alpha-synuclein or impair lysosomal degradation [source: PMID:23580063 "GCase deficiency was not sufficient to either up-regulate ASYN or compromise the lysosomal degradation machinery"]. These data justify non-core or cautious treatment of
 lysosomal protein catabolism annotations.
 
 ## Side activities and downstream processes
 
 GBA1 has direct but non-core side activities. It can hydrolyze bile-acid glucosides
-and therefore has a beta-glucosidase side activity [PMID:22659419 "GBA1 also
-hydrolyses BG"; PMID:22659419 "GBA1 as a bile acid beta-glucosidase"]. It can also
+and therefore has a beta-glucosidase side activity [source: PMID:22659419 "GBA1 also hydrolyses BG"] [source: PMID:22659419 "GBA1 as a bile acid beta-glucosidase"]. It can also
 catalyze cholesterol glucosylation by transglucosylation and hydrolyze glucosylated
 cholesterol [PMID:24211208; quoted from the paper, not in our copy: GBA1 was found to be the responsible enzyme for cholesterol glucosylation activity] [source: PMID:26724485 "GBA is able to form GlcChol by transglucosylation of cholesterol"] [source: PMID:26724485 "GlcChol is ... also an excellent substrate for hydrolysis by GBA"]. These support non-core cholesterol metabolism,
 glycolipid biosynthesis, glucosyltransferase, and steryl-beta-glucosidase annotations.
 
 Ceramide, sphingosine, inflammatory, MAPK, and IL-6 annotations are downstream
 cellular consequences of GBA1-generated ceramide rather than the core conserved
-activity [PMID:19279011 "GBA1 activation can generate the source (sphingosine) for
-PMA-induced formation of ceramide through the salvage pathway"; PMID:19279008
-"GBA1-ceramide pathway ... regulating a pro-inflammatory pathway initiated by PKC and
-leading to activation of p38 and induction of interleukin 6"].
+activity [source: PMID:19279011 "GBA1 activation can generate the source (sphingosine) for PMA-induced formation of ceramide through the salvage pathway"] [source: PMID:19279008 "GBA1-ceramide pathway ... regulating a pro-inflammatory pathway initiated by PKC and leading to activation of p38 and induction of interleukin 6"].
 
 Generic `protein binding` annotations are not informative GBA1 molecular functions.
 The underlying interactions are real in folding, trafficking, or chaperone contexts
-[PMID:21098288 "reduced binding of GCase to TCP1 ring complex"; PMID:27789271 "PGRN
-binds directly to GCase"; PMID:24162852 "LIMP-2 shows a helical bundle where
-beta-glucocerebrosidase binds"], but the more meaningful curation target for the
+[source: PMID:21098288 "reduced binding of GCase to TCP1 ring complex"] [source: PMID:27789271 "PGRN binds directly to GCase"] [source: PMID:24162852 "LIMP-2 shows a helical bundle where beta-glucocerebrosidase binds"], but the more meaningful curation target for the
 LIMP-2 interaction is scavenger receptor binding / lysosomal targeting rather than
 generic protein binding.
 
@@ -123,8 +104,8 @@ The firing question remains unresolved at the level of the annotated GBA1 effect
 Rows: GO:0005783 IEA (GO_REF:0000107, Ensembl projection from mouse P17439) and ISS (GO_REF:0000024, P17439), both located_in; no ER sub-compartment rows; no is_active_in. genes/human/GBA (duplicate folder) not touched.
 
 - Source check: QuickGO shows mouse P17439's only ER annotation is IDA from PMID:27789271; mouse UniProt has no ER location line.
-- [PMID:27789271 "Double labeling immunogold TEM also showed that PGRN co-localized with GCase in the ER and lysosome"].
-- [PMID:40159502 "The GCase/LIMP-2 transport complex forms within the endoplasmic reticulum (ER) and travels through the trans-Golgi network to the lysosome together"].
+- [source: PMID:27789271 "Double labeling immunogold TEM also showed that PGRN co-localized with GCase in the ER and lysosome"].
+- [source: PMID:40159502 "The GCase/LIMP-2 transport complex forms within the endoplasmic reticulum (ER) and travels through the trans-Golgi network to the lysosome together"].
 - GBA1 is a soluble lumenal lysosomal hydrolase (FT SIGNAL 1..39) with no KDEL-like motif; ER = biosynthetic transit where the LIMP-2 receptor complex assembles. ER retention of misfolded Gaucher mutants (PMID:18022370 abstract mentions an "endoplasmic reticulum retention mutant") is mutant quality control and not used as support.
 - Outcome: both rows stay KEEP_AS_NON_CORE; supporting_text quotes added to the two bare supported_by entries; dated reason sentence added. No NEW GO:0005788 (transit, not residence).
 

@@ -170,7 +170,7 @@ Papers read and cached. Full-text availability was checked with
 Cloned CPX III/IV, mouse and human. Nearly every experimental row on the mouse
 orthologue traces to it. What it actually shows:
 
-- Expression: `[PMID:15911881 "CPXs I and II mRNAs were found in brain and retina whereas CPXs III and IV transcripts were only detectable in retina (Fig. 2 A)."]`
+- Expression: [source: PMID:15911881 "CPXs I and II mRNAs were found in brain and retina whereas CPXs III and IV transcripts were only detectable in retina (Fig. 2 A)."]
   and at protein level `["CPX III was most strongly expressed in rat retina and much less in rat brain (Fig. 3 B)"]` (rat).
 - Retinal localisation: `["The merge of the stainings confirms the presence of CPX III at cone (G, arrows) and rod ribbon synapses, and of CPX IV at rod ribbon synapses (H)."]` (mouse).
 - Fractionation (rat cortex): `["CPX III is associated with both, the cytosolic synaptic fraction (LS2) and membranes, where it is enriched in the light membrane pellet (P3) but also detectable in the crude synaptic vesicular fraction (LP2), and in synaptic membranes (LP1 and SPM; Fig. 3 E)"]`.

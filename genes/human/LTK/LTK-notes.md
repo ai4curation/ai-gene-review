@@ -22,17 +22,10 @@ LTK-goa.tsv (PMID:10445845, 17910947, 26418745, 30061385, 34646012, 34819663,
 
 - LTK is an RTK of the ALK/insulin-receptor superfamily; the full-length cDNA
   encodes extracellular, transmembrane and kinase domains, and splicing also gives
-  kinase-less and soluble products [PMID:7685902 "These cDNAs predict a truncated
-  receptor protein lacking the tyrosine kinase domain and a soluble receptor protein
-  that has neither a transmembrane nor a tyrosine kinase domain."].
+  kinase-less and soluble products [source: PMID:7685902 "These cDNAs predict a truncated receptor protein lacking the tyrosine kinase domain and a soluble receptor protein that has neither a transmembrane nor a tyrosine kinase domain."].
 - Ligands: FAM150A/ALKAL1 and FAM150B/ALKAL2 were found by an extracellular
-  proteome screen [PMID:25331893 "Only two related secreted factors, FAM150A and
-  FAM150B (family with sequence similarity 150 member A and member B), stimulated
-  LTK phosphorylation."; "FAM150A binds LTK extracellular domain with high affinity
-  (K(D) = 28 pM)."]. AUG-alpha (ALKAL2) activates both ALK and LTK, while
-  AUG-beta (ALKAL1) is LTK-specific [PMID:26630010 "We show that the previously
-  established LTK ligand FAM150A (AUG-β) is specific for LTK and only weakly binds
-  to ALK."]. Structure: ALKAL1/2 bind the TNF-like/glycine-rich ectodomain and
+  proteome screen [source: PMID:25331893 "Only two related secreted factors, FAM150A and FAM150B (family with sequence similarity 150 member A and member B), stimulated LTK phosphorylation."] [source: PMID:25331893 "FAM150A binds LTK extracellular domain with high affinity (K(D) = 28 pM)."]. AUG-alpha (ALKAL2) activates both ALK and LTK, while
+  AUG-beta (ALKAL1) is LTK-specific [source: PMID:26630010 "We show that the previously established LTK ligand FAM150A (AUG-β) is specific for LTK and only weakly binds to ALK."]. Structure: ALKAL1/2 bind the TNF-like/glycine-rich ectodomain and
   drive two-fold symmetric dimeric receptor assemblies (two receptors tenting one
   cytokine molecule) [PMID:34646012].
 - Kinase signaling: chimeric EGFR-LTK receptors autophosphorylate and couple via
@@ -42,10 +35,7 @@ LTK-goa.tsv (PMID:10445845, 17910947, 26418745, 30061385, 34646012, 34819663,
   PLC-gamma1, p85, GAP and Raf-1 in a kinase-dependent way [PMID:8084603].
 - Location: LTK is reported as an ER-resident RTK in HepG2 cells, where it
   regulates ER exit-site number and ER-to-Golgi transport and phosphorylates Sec12
-  [PMID:31227593 "Here, we show that leukocyte tyrosine kinase (LTK) is an
-  ER-resident receptor tyrosine kinase. Depletion of LTK as well as its
-  pharmacologic inhibition reduces the number of ER exit sites and slows ER-to-Golgi
-  transport."]. In LTK transgenic mice activated LTK was seen on intracellular
+  [source: PMID:31227593 "Here, we show that leukocyte tyrosine kinase (LTK) is an ER-resident receptor tyrosine kinase. Depletion of LTK as well as its pharmacologic inhibition reduces the number of ER exit sites and slows ER-to-Golgi transport."]. In LTK transgenic mice activated LTK was seen on intracellular
   membranes, presumably ER [PMID:10445845]. Ligand activation by extracellular ALKALs
   in transfected cells nevertheless implies a functional surface pool, and UniProt
   records cell membrane from PMID:34646012. This location question is unresolved.

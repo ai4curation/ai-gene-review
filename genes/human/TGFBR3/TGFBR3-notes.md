@@ -24,10 +24,10 @@ Reactome entries.
 
 ### Experimentally established in human
 - Type III TGF-beta receptor / ligand presentation and TGFBR2 binding
-  [PMID:11323414 "The type III receptor with the cytoplasmic domain deleted is able to bind TGF-beta, to bind the type II receptor, and to enhance TGF-beta binding to the type II receptor"].
-- Inhibin coreceptor with ActRII [PMID:10746731 "betaglycan, can function as an inhibin co-receptor with ActRII"].
-- BMP binding and BMP signaling [PMID:18184661 "TbetaRIII directly and specifically binds to multiple members of the BMP subfamily, including BMP-2, BMP-4, BMP-7, and GDF-5"]; ALK3/ALK6 [PMID:19726563].
-- GIPC1 PDZ binding [PMID:11546783 "GIPC binds a Class I PDZ binding motif in the cytoplasmic domain of the type III receptor"].
+  [source: PMID:11323414 "The type III receptor with the cytoplasmic domain deleted is able to bind TGF-beta, to bind the type II receptor, and to enhance TGF-beta binding to the type II receptor"].
+- Inhibin coreceptor with ActRII [source: PMID:10746731 "betaglycan, can function as an inhibin co-receptor with ActRII"].
+- BMP binding and BMP signaling [source: PMID:18184661 "TbetaRIII directly and specifically binds to multiple members of the BMP subfamily, including BMP-2, BMP-4, BMP-7, and GDF-5"]; ALK3/ALK6 [PMID:19726563].
+- GIPC1 PDZ binding [source: PMID:11546783 "GIPC binds a Class I PDZ binding motif in the cytoplasmic domain of the type III receptor"].
 - beta-arrestin 2 recruitment after TGFBR2 phosphorylation and endocytosis [PMID:12958365];
   Cdc42 activation and inhibition of migration [PMID:19416857]; NF-kappaB inhibition
   [PMID:19325136]; integrin a5b1 trafficking and FN adhesion [PMID:22562249].

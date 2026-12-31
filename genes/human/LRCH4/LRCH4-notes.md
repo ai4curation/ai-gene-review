@@ -7,10 +7,7 @@ make it appear. The decisive functional paper is a mixed-species study dominated
 macrophage and mouse in vivo experiments, with a smaller direct human-cell experiment. Its
 abstract explicitly says that LRCH4 is "widely expressed across murine tissues" and that
 "Silencing Lrch4 attenuates cytokine induction by LPS and multiple other TLR ligands and
-dampens the in vivo innate immune response." [PMID:30523158, "It is widely expressed across
-murine tissues and has two expression variants that are both regulated by lipopolysaccharide
-(LPS)."; "Silencing Lrch4 attenuates cytokine induction by LPS and multiple other TLR
-ligands and dampens the in vivo innate immune response."]
+dampens the in vivo innate immune response." [source: PMID:30523158 "It is widely expressed across murine tissues and has two expression variants that are both regulated by lipopolysaccharide (LPS)."] [source: PMID:30523158 "Silencing Lrch4 attenuates cytokine induction by LPS and multiple other TLR ligands and dampens the in vivo innate immune response."]
 
 The full text does contain a direct human experiment, but it used engineered HEK293 cells
 stably expressing TLR4/MD-2/CD14 or TLR2 rather than a native human immune-cell system.
@@ -24,25 +21,16 @@ mouse evidence rather than established native-human macrophage biology.
 ## Membrane, LPS and lipid-raft evidence
 
 The 2019 study describes LRCH4 as a membrane protein with nine LRRs in a predicted
-ectodomain and reports that LRCH4 promotes LPS docking in lipid rafts. [PMID:30523158,
-"Lrch4 is a membrane protein with nine LRRs in its predicted ectodomain."; "Lrch4 promotes
-proper docking of LPS in lipid raft membrane microdomains."] LRCH4 depletion reduced
-surface ganglioside signal and CD14 abundance/display. [PMID:30523158, "Lrch4 silencing
-reduces cell surface gangliosides, a metric of raft abundance, as well as expression and
-surface display of CD14, a raft-resident LPS co-receptor."]
+ectodomain and reports that LRCH4 promotes LPS docking in lipid rafts. [source: PMID:30523158 "Lrch4 is a membrane protein with nine LRRs in its predicted ectodomain."] [source: PMID:30523158 "Lrch4 promotes proper docking of LPS in lipid raft membrane microdomains."] LRCH4 depletion reduced
+surface ganglioside signal and CD14 abundance/display. [source: PMID:30523158 "Lrch4 silencing reduces cell surface gangliosides, a metric of raft abundance, as well as expression and surface display of CD14, a raft-resident LPS co-receptor."]
 
 The underlying mouse work supports a role in raft abundance/organization and LPS delivery,
 not proof that LRCH4 is itself an LPS receptor. Biotin-LPS co-precipitation was explicitly
-interpreted as direct *or indirect*. [PMID:30523158, "Lrch4 was detected in the biotin-LPS
-pulldown (but not in cells treated with nonbiotinylated LPS, as expected), suggesting that
-it interacts either directly or indirectly with LPS."]
+interpreted as direct *or indirect*. [source: PMID:30523158 "Lrch4 was detected in the biotin-LPS pulldown (but not in cells treated with nonbiotinylated LPS, as expected), suggesting that it interacts either directly or indirectly with LPS."]
 
 The longest mouse product was predicted to contain a C-terminal transmembrane segment;
 the shorter predicted mouse variant lacked it, but the authors cautioned that physiological
-expression of the predicted variants had not been verified. [PMID:30523158, "Lrch4 variant
-1 (680 AAs) is as described above, whereas variant 2 (649 AAs) is truncated C-terminal to
-the CH and omits the TMD, consistent with a soluble protein."; "Physiological expression
-of the predicted variants has not been verified to our knowledge."] Human O75427 is a
+expression of the predicted variants had not been verified. [source: PMID:30523158 "Lrch4 variant 1 (680 AAs) is as described above, whereas variant 2 (649 AAs) is truncated C-terminal to the CH and omits the TMD, consistent with a soluble protein."] [source: PMID:30523158 "Physiological expression of the predicted variants has not been verified to our knowledge."] Human O75427 is a
 683-aa reviewed protein with a predicted C-terminal transmembrane segment, but exact
 sidedness and endogenous organelle distribution should not be inferred from sequence alone.
 
@@ -66,28 +54,18 @@ membrane/ER proteins. Those screen-level pairs are useful hypotheses, not core f
 
 Human platelet RNA and protein were detected directly. E. coli K12 exposure reduced LRCH4
 RNA in two analysis pipelines, but did not produce a visible LRCH4 protein abundance or
-molecular-weight change under the tested conditions. [PMID:30385858, "For the RNAs of HMBS
-(logFC = +5.73), ATP2C1 (logFC = -3.13) and LRCH4 (logFC = -4.07) changes were detectable
-by thromboSeq and Tuxedo pipelines."; "By Western blot analysis we could demonstrate the
-presence of HMBS, ATP2C1 and LRCH4 proteins in platelets before and after E. coli K12
-exposure"; "We detected no visible concentration difference or molecular weight change of
-ATP2C1 and LRCH4 in platelets after E. coli K12 exposure."] This supports regulated human
+molecular-weight change under the tested conditions. [source: PMID:30385858 "For the RNAs of HMBS (logFC = +5.73), ATP2C1 (logFC = -3.13) and LRCH4 (logFC = -4.07) changes were detectable by thromboSeq and Tuxedo pipelines."] [source: PMID:30385858 "By Western blot analysis we could demonstrate the presence of HMBS, ATP2C1 and LRCH4 proteins in platelets before and after E. coli K12 exposure"] [source: PMID:30385858 "We detected no visible concentration difference or molecular weight change of ATP2C1 and LRCH4 in platelets after E. coli K12 exposure."] This supports regulated human
 expression during bacterial exposure, not a causal platelet function.
 
 In HT29 colorectal-cancer cells, LRCH4 siRNA reduced proliferation, migration and invasion
-and reduced YAP and TGF-beta/Smad outputs. [PMID:38383956, "Here, we reported that the
-knockdown of LRCH4 inhibited the proliferation, migration and invasion in HT29 cells.";
-"The activity of Yes-Associated Protein (YAP), a transcription factor in the Hppo-YAP
-signaling pathway, was significantly inhibited by LRCH4-siRNA."; "the TGF-β/Smad signaling
-pathway, as the downstream pathway of Yap, was also inhibited by LRCH4 knockdown."] This is
+and reduced YAP and TGF-beta/Smad outputs. [source: PMID:38383956 "Here, we reported that the knockdown of LRCH4 inhibited the proliferation, migration and invasion in HT29 cells."] [source: PMID:38383956 "The activity of Yes-Associated Protein (YAP), a transcription factor in the Hppo-YAP signaling pathway, was significantly inhibited by LRCH4-siRNA."] [source: PMID:38383956 "the TGF-β/Smad signaling pathway, as the downstream pathway of Yap, was also inhibited by LRCH4 knockdown."] This is
 a single cancer-cell context with no direct biochemical LRCH4 target, so it should remain
 non-core.
 
 ## Seeded-reference audit and negative boundaries
 
 - PMID:16449650 is a SAP25/mSin3 paper whose abstract and full PMC text localize SAP25,
-  not LRCH4: [PMID:16449650, "A fraction of SAP25 is located in promyelocytic leukemia
-  protein (PML) nuclear bodies, and PML induces a striking nuclear accumulation of SAP25."]
+  not LRCH4: [source: PMID:16449650 "A fraction of SAP25 is located in promyelocytic leukemia protein (PML) nuclear bodies, and PML induces a striking nuclear accumulation of SAP25."]
   Searches of the full article for LRCH4, O75427, LRN and LRRN aliases found no LRCH4
   evidence, so the PML-body citation is a source miscitation rather than an LRCH4 nuclear
   function.
@@ -98,8 +76,7 @@ non-core.
   chain. PMID:30523158 independently supports the mouse raft and TLR biology, but does
   not repair those mechanical source records.
 - PMID:9799793 discovered the chromosome 7q22 locus but only reported sequence similarity:
-  [PMID:9799793, "Two genes showed weak similarity to an insulin-like receptor and a
-  neuronal protein with a leucine-rich amino-terminal domain."] It does not experimentally
+  [source: PMID:9799793 "Two genes showed weak similarity to an insulin-like receptor and a neuronal protein with a leucine-rich amino-terminal domain."] It does not experimentally
   support nervous-system development.
 - PMID:16189514, PMID:19060904, PMID:24255178, PMID:25416956 and PMID:32296183 are broad
   interaction maps. Their GOA/IntAct pairs should not be converted into stable-complex or

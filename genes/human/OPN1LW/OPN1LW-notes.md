@@ -6,22 +6,22 @@
   The X-linked array holds one OPN1LW followed by one or more OPN1MW copies; UniProt keeps
   the extra M copies (OPN1MW2, OPN1MW3) as separate entries. Every row reviewed here is on
   P04000; no evidence was merged from the M-opsin entries. L and M differ at 15 of 364
-  residues [PMID:8185948 "The human red and green color vision pigments are identical at all but 15 of their 364 amino acids"].
+  residues [source: PMID:8185948 "The human red and green color vision pigments are identical at all but 15 of their 364 amino acids"].
 
 ## Function and what was assayed
 
 - Transducin activation: human red cone opsin expressed in COS-1 cells, assayed with rod
-  transducin purified from bovine retina [PMID:21314100 "Human red cone opsin was transiently expressed in COS-1 cells as described previously"].
-  11-cis-retinal is the chromophore and an inverse agonist [PMID:21314100 "11-cis-Retinal (1) both serves as the chromophore of the opsins and as an inverse agonist that holds the visual pigment protein in an inactive conformation"].
+  transducin purified from bovine retina [source: PMID:21314100 "Human red cone opsin was transiently expressed in COS-1 cells as described previously"].
+  11-cis-retinal is the chromophore and an inverse agonist [source: PMID:21314100 "11-cis-Retinal (1) both serves as the chromophore of the opsins and as an inverse agonist that holds the visual pigment protein in an inactive conformation"].
 - Pigment formation with 11-cis-retinal, lambda max 560 nm, plasma membrane in COS cells
-  [PMID:9860863 "wild-type red opsin undergoes N-linked glycosylation, forms a light-sensitive pigment with absorption maximum at 560 nm upon reconstitution with 11-cis-retinal, and is transported to the plasma membrane"].
+  [source: PMID:9860863 "wild-type red opsin undergoes N-linked glycosylation, forms a light-sensitive pigment with absorption maximum at 560 nm upon reconstitution with 11-cis-retinal, and is transported to the plasma membrane"].
 - Native human cones: microspectrophotometry of cone outer segments, red cones 558 nm
-  [PMID:6140680 "red cones, 558.4 +/- 5.2 nm"]. This is the only direct human tissue evidence
+  [source: PMID:6140680 "red cones, 558.4 +/- 5.2 nm"]. This is the only direct human tissue evidence
   for the outer-segment location in the cited set.
 - Spectral tuning (S116Y, S180A, ... red to green) mapped by mutagenesis in cultured cells
   [PMID:8185948].
 - Organism level: loss of all L/M genes (LCR deletion, C203R) gives blue cone monochromacy
-  [PMID:8213841 "One inactivating mutation, Cys203-to-Arg, was found in 15 probands"].
+  [source: PMID:8213841 "One inactivating mutation, Cys203-to-Arg, was found in 15 probands"].
 
 ## Decisions in brief
 

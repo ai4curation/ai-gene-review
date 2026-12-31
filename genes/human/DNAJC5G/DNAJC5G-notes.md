@@ -2,7 +2,7 @@
 
 ## Identity
 - DnaJ homolog subfamily C member 5G; cysteine string protein-gamma (CSP-gamma). Paralog of DNAJC5/CSPalpha and DNAJC5B/CSP-beta.
-- 189 aa. J domain (aa 17-98) [file:human/DNAJC5G/DNAJC5G-uniprot.txt "DOMAIN 17..98 /note=\"J\""]. Cysteine-string region. Palmitoylation By similarity.
+- 189 aa. J domain (aa 17-98) [source: file:human/DNAJC5G/DNAJC5G-uniprot.txt "DOMAIN 17..98 /note= ... J"]. Cysteine-string region. Palmitoylation By similarity.
 - Testis specific [uniprot "TISSUE SPECIFICITY: Testis specific"]. Pharos Tdark (very poorly characterized). PAN-GO: 0 GO annotations from evolutionary models.
 
 ## Function status

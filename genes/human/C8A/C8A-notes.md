@@ -1,10 +1,10 @@
 # C8A notes
 
 C8 alpha is the first subunit to cross the bilayer and the one that recruits C9. Reactome
-states the mechanism of the step [Reactome:R-HSA-173723 "Binding enables C8 to undergo necessary conformational rearrangements that allow the C8 alpha chain to penetrate into the hydrophobic core of the lipid bilayer (Stecket et al. 1983, Weiland et al. 2014), firmly anchoring the C5b:C6:C7:C8 complex to the target cell membrane."].
+states the mechanism of the step [source: Reactome:R-HSA-173723 "Binding enables C8 to undergo necessary conformational rearrangements that allow the C8 alpha chain to penetrate into the hydrophobic core of the lipid bilayer (Stecket et al. 1983, Weiland et al. 2014), firmly anchoring the C5b:C6:C7:C8 complex to the target cell membrane."].
 Reconstitution with purified subunits shows that bacterial killing needs C8 beta together
 with either the alpha-gamma dimer or alpha alone
-[PMID:12413696 "(2) bacterial killing requires C8 beta and either C8 alpha-gamma or C8 alpha;"],
+[source: PMID:12413696 "(2) bacterial killing requires C8 beta and either C8 alpha-gamma or C8 alpha;"],
 so alpha is essential and gamma is not. The HPA-derived plasma membrane row is kept, but
 immunofluorescence of a secreted protein cannot distinguish the membrane it perforates
 from the secretory route of the cell that made it; the structural rows carry that claim.

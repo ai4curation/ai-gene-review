@@ -7,15 +7,15 @@ EC 2.4.1.11. CAZy GT3 (glycosyltransferase family 3). Reactome R-HSA-3322077 (Gl
 
 - GYS1 is the muscle (and general non-hepatic) isoform of glycogen synthase; GYS2 is
   the liver isoform (~69% identity). GYS1 is expressed in most tissues including muscle
-  and brain [PMID:35835870, "GYS1 is expressed in most tissues including the muscle and brain7, whereas GYS2 is expressed only in the liver."].
+  and brain [source: PMID:35835870 "GYS1 is expressed in most tissues including the muscle and brain7, whereas GYS2 is expressed only in the liver."].
 - Committed/rate-limiting elongation enzyme of glycogen biosynthesis. It uses UDP-glucose
   as glucosyl donor and adds glucose in alpha-1,4-glycosidic linkage to the non-reducing
-  end of a growing chain [PMID:35835870, "GYS, a retaining glycosyltransferase (GT) belonging to the GT3 superfamily, catalyzes successive addition of α-1,4-linked glucose residues to the nonreducing end of a growing polysaccharide chain, using UDP-glc as the sugar donor with the release of UDP5."].
+  end of a growing chain [source: PMID:35835870 "GYS, a retaining glycosyltransferase (GT) belonging to the GT3 superfamily, catalyzes successive addition of α-1,4-linked glucose residues to the nonreducing end of a growing polysaccharide chain, using UDP-glc as the sugar donor with the release of UDP5."].
 - Works together with glycogenin (GYG1, primer) and glycogen branching enzyme (GBE1,
-  alpha-1,6 branches) [PMID:35835870, "Glycogen synthesis is a multistep process consisting of a priming step by GYG followed by an elongation step carried out by GYS and then a branching step by GBE."; UniProt FUNCTION].
+  alpha-1,6 branches) [source: PMID:35835870 "Glycogen synthesis is a multistep process consisting of a priming step by GYG followed by an elongation step carried out by GYS and then a branching step by GBE."] (UniProt FUNCTION).
 - Forms a physical complex with glycogenin GYG1 (GYS1 tetramer + 2 GYG1 dimers,
   heterooctamer) [UniProt SUBUNIT; PMID:17055998; PMID:35835870 cryo-EM]. GYG1 interaction
-  established by Y2H and structurally [PMID:17055998, "Two glycogen synthase-interacting proteins were identified in human skeletal muscle, glycogenin-1 and nebulin."].
+  established by Y2H and structurally [source: PMID:17055998 "Two glycogen synthase-interacting proteins were identified in human skeletal muscle, glycogenin-1 and nebulin."].
 
 ## Regulation
 
@@ -29,7 +29,7 @@ EC 2.4.1.11. CAZy GT3 (glycosyltransferase family 3). Reactome R-HSA-3322077 (Gl
 
 - GYS1 can incorporate the beta-phosphate of UDP-glucose into glycogen at ~1 per 10,000
   glucoses (C2/C3 phosphomonoesters), a rare "catalytic error"; laforin (EPM2A) removes it.
-  [PMID:21356517, "the biosynthetic enzyme glycogen synthase, which normally adds glucose residues to glycogen, is capable of incorporating the β-phosphate of its substrate UDP-glucose"].
+  [source: PMID:21356517 "the biosynthetic enzyme glycogen synthase, which normally adds glucose residues to glycogen, is capable of incorporating the β-phosphate of its substrate UDP-glucose"].
 - NOTE on GO:0061547 "glycogen synthase activity, transferring glucose-1-phosphate":
   this term describes the phosphate-transferring side reaction, which PMID:21356517 shows
   is a low-frequency side activity (~10^-4), NOT the physiological function. The

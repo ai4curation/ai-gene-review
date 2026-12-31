@@ -18,25 +18,17 @@ processes treated as non-core.
 ## Core biology (with provenance)
 
 - Src-family non-receptor PTK; N-terminal myristoylation + palmitoylation anchor it to the inner
-  leaflet of the plasma membrane [PMID:22034844 "Dual N-terminal acylation of Lck with myristate
-  (N-acylation) and palmitate (S-acylation) is essential for its membrane association and function."]
+  leaflet of the plasma membrane [source: PMID:22034844 "Dual N-terminal acylation of Lck with myristate (N-acylation) and palmitate (S-acylation) is essential for its membrane association and function."]
 - Coupled to CD4 and CD8 coreceptor tails; phosphorylates CD3 chains
-  [PMID:2470098 "Last, we demonstrate directly that members of the CD3 complex, including the gamma,
-  delta, and epsilon chains, as well as a putative zeta subunit, can be phosphorylated at tyrosine
-  residues by the CD4/CD8.p56lck complex."]
+  [source: PMID:2470098 "Last, we demonstrate directly that members of the CD3 complex, including the gamma, delta, and epsilon chains, as well as a putative zeta subunit, can be phosphorylated at tyrosine residues by the CD4/CD8.p56lck complex."]
 - Phosphorylates TCR zeta ITAMs, which then recruit ZAP70 tandem SH2 domains
-  [PMID:8681956 "The protein tyrosine kinase (PTK) Lck phosphorylates the zeta-chain, which in turn
-  associates with another PTK, ZAP70, and stimulates its phosphorylation activity."]
+  [source: PMID:8681956 "The protein tyrosine kinase (PTK) Lck phosphorylates the zeta-chain, which in turn associates with another PTK, ZAP70, and stimulates its phosphorylation activity."]
 - Phosphorylates and activates ZAP70; SH2 domain binds ZAP70 pY319
-  [PMID:10318843 "One essential function of Lck in this process is to phosphorylate ZAP-70 and
-  up-regulate its catalytic activity."]; Lck-dependent ZAP70 Y315 phosphorylation [PMID:16339550].
-- Other direct substrates: LAT [PMID:16938345 "Further, the in vitro kinase assay using purified
-  Lck and LAT shows that Lck directly phosphorylates LAT."], SH-PTP1/PTPN6 [PMID:8114715], magicin
+  [source: PMID:10318843 "One essential function of Lck in this process is to phosphorylate ZAP-70 and up-regulate its catalytic activity."]; Lck-dependent ZAP70 Y315 phosphorylation [PMID:16339550].
+- Other direct substrates: LAT [source: PMID:16938345 "Further, the in vitro kinase assay using purified Lck and LAT shows that Lck directly phosphorylates LAT."], SH-PTP1/PTPN6 [PMID:8114715], magicin
   [PMID:16899217], PKD2 [PMID:19192391], TSAd [PMID:15827961].
 - Regulation: CSK phosphorylates inhibitory Y505, CD45 dephosphorylates it; network reconstituted
-  on membranes [PMID:24463463 "T-cell receptor (TCR) phosphorylation is controlled by a complex
-  network that includes Lck, a Src family kinase (SFK), the tyrosine phosphatase CD45 and the
-  Lck-inhibitory kinase Csk."]. CD45 binds Lck [PMID:14625311, PMID:8576115]. Activation-loop Y394
+  on membranes [source: PMID:24463463 "T-cell receptor (TCR) phosphorylation is controlled by a complex network that includes Lck, a Src family kinase (SFK), the tyrosine phosphatase CD45 and the Lck-inhibitory kinase Csk."]. CD45 binds Lck [PMID:14625311, PMID:8576115]. Activation-loop Y394
   dephosphorylated by PTPN22 [PMID:16461343] and DUSP22/JKAP [PMID:24714587].
 - Raft translocation after TCR/CD4 co-aggregation activates Fyn [PMID:12732664].
 - Mouse Lck knockout: thymic atrophy, block at DP stage [PMID:1579166] -- necessity evidence.
@@ -75,17 +67,12 @@ Claim tally (~32 substantive claims): ~19 confirm the review, 5 add something ne
 
 ### Claims adopted
 - Kinase-domain-intrinsic ITAM selectivity (Lck vs Src domain swap) -> description + core_functions[0]
-  supported_by [PMID:42638732 "Domain-swapping experiments further revealed that substitution of the
-  Src kinase domain with that of Lck was sufficient to confer ITAM phosphorylation and trigger
-  downstream TCR signaling responses, whereas exchange of adaptor domains had minimal effect."];
+  supported_by [source: PMID:42638732 "Domain-swapping experiments further revealed that substitution of the Src kinase domain with that of Lck was sufficient to confer ITAM phosphorylation and trigger downstream TCR signaling responses, whereas exchange of adaptor domains had minimal effect."];
   new suggested question + experiment on the residues responsible.
 - Free vs coreceptor-bound LCK pools -> description + CD4 receptor binding core function supported_by
-  [PMID:32571924 "Our data show that free Lck has higher mobility, more Y394 phosphorylation, and higher
-  kinase activity than the coreceptor-bound Lck."] (mouse OT-I hybridoma). Confirms the existing
+  [source: PMID:32571924 "Our data show that free Lck has higher mobility, more Y394 phosphorylation, and higher kinase activity than the coreceptor-bound Lck."] (mouse OT-I hybridoma). Confirms the existing
   suggested question on free vs bound pools.
-- Human partial LCK deficiency (P440S) -> description [PMID:37962568 "These findings demonstrate that
-  P440S LCK spares sufficient T cell function to allow the maturation of some conventional T cells but
-  not regulatory T cells-leading to intestinal inflammation."]. Necessity evidence only; no new
+- Human partial LCK deficiency (P440S) -> description [source: PMID:37962568 "These findings demonstrate that P440S LCK spares sufficient T cell function to allow the maturation of some conventional T cells but not regulatory T cells-leading to intestinal inflammation."]. Necessity evidence only; no new
   process annotation.
 - Zinc clasp Cys20/Cys23 with CD4/CD8alpha -> report quoted as descriptive support on the IEA
   CD4 receptor binding row (no action change).

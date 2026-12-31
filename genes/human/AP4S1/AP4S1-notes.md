@@ -99,7 +99,7 @@ residues.
 sigma4 is well-grounded — with one citation-weighting correction and one extension.**
 
 *Where the negative actually comes from.* The AP1S1 notes cite the sigma4 non-binding to
-`[PMID:14691137, PMID:21097499]` jointly. Those two citations are not of equal weight, and
+[PMID:14691137, PMID:21097499] jointly. Those two citations are not of equal weight, and
 the difference is instructive:
 
 - PMID:14691137 (Janvier 2003) tested two signals (HIV-1 Nef ENTSLL, LIMP-II ERAPLI) by

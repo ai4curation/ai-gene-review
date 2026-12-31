@@ -11,27 +11,23 @@ dopamine at the beta-carbon to give (R)-noradrenaline (norepinephrine).
 
 Catalytic activity (from UniProt CATALYTIC ACTIVITY, RHEA:19117):
 "dopamine + 2 L-ascorbate + O2 = (R)-noradrenaline + 2 monodehydro-L-ascorbate
-radical + H2O" [file:human/DBH/DBH-uniprot.txt "dopamine + 2 L-ascorbate + O2 = (R)-noradrenaline + 2"].
+radical + H2O" [source: file:human/DBH/DBH-uniprot.txt "dopamine + 2 L-ascorbate + O2 = (R)-noradrenaline + 2"].
 
 - Cofactor: Cu(2+). "Binds 2 copper ions per subunit" (CuH electron-transfer site;
-  CuM dioxygen-binding/substrate-hydroxylation site) [file:human/DBH/DBH-uniprot.txt
-  "Binds 2 copper ions per subunit"]. Confirmed by crystal structure
-  [PMID:27152332 "requires two type 2 bound copper ions per subunit to be active"].
+  CuM dioxygen-binding/substrate-hydroxylation site) [source: file:human/DBH/DBH-uniprot.txt "Binds 2 copper ions per subunit"]. Confirmed by crystal structure
+  [source: PMID:27152332 "requires two type 2 bound copper ions per subunit to be active"].
 - Electron donor: ascorbate (vitamin C). "The reaction also requires two electrons
-  provided by two ascorbate molecules" [PMID:27152332 "The reaction also requires
-  two electrons provided by two ascorbate molecules"]. UniProt keyword "Vitamin C".
+  provided by two ascorbate molecules" [source: PMID:27152332 "The reaction also requires two electrons provided by two ascorbate molecules"]. UniProt keyword "Vitamin C".
 - KW: Copper; Metal-binding; Monooxygenase; Oxidoreductase; Vitamin C;
   Catecholamine biosynthesis.
 
 Family: copper type II, ascorbate-dependent monooxygenase family (with PHM/PAM,
-MOXD1, insect TBH) [file:human/DBH/DBH-uniprot.txt "Belongs to the copper type II
-ascorbate-dependent monooxygenase family"].
+MOXD1, insect TBH) [source: file:human/DBH/DBH-uniprot.txt "Belongs to the copper type II ascorbate-dependent monooxygenase family"].
 
 ## Function evidence (experimental)
 
 - FUNCTION: "Catalyzes the hydroxylation of dopamine to noradrenaline (also known as
-  norepinephrine)" [file:human/DBH/DBH-uniprot.txt "Catalyzes the hydroxylation of
-  dopamine to noradrenaline"]. ECO:0000269 from PubMed:27148966, 3443096, 7961964, 8546710.
+  norepinephrine)" [source: file:human/DBH/DBH-uniprot.txt "Catalyzes the hydroxylation of dopamine to noradrenaline"]. ECO:0000269 from PubMed:27148966, 3443096, 7961964, 8546710.
 - PMID:8546710 (Li et al. 1996, Biochem J): recombinant human DBH expressed in
   Drosophila S2 cells and native neuroblastoma DBH purified and compared; enzyme
   activity/kinetics (KM tyramine 1.8 mM). Most activity secreted into culture fluid.
@@ -39,9 +35,8 @@ ascorbate-dependent monooxygenase family"].
   full_text_available: false (abstract only).
 - PMID:7961964 (Kobayashi et al. 1994, JBC): high-level functional expression of human
   DBH in transgenic mice; "existed in the secretory vesicles as both soluble and
-  membrane-bound forms" [PMID:7961964 "existed in the secretory vesicles as both
-  soluble and membrane-bound forms"]; "catalytically active human DBH enzyme"
-  [PMID:7961964 "catalytically active human DBH enzyme"]. Basis of IDA GO:0004500,
+  membrane-bound forms" [source: PMID:7961964 "existed in the secretory vesicles as both soluble and membrane-bound forms"]; "catalytically active human DBH enzyme"
+  [source: PMID:7961964 "catalytically active human DBH enzyme"]. Basis of IDA GO:0004500,
   copper binding, secretory granule membrane/lumen, extracellular, dopamine
   catabolic process. Abstract only.
 - PMID:3443096 (Lamouroux et al. 1987, EMBO J): cloning + primary structure of human
@@ -52,8 +47,7 @@ ascorbate-dependent monooxygenase family"].
   dimerization domain; two type-2 coppers per subunit; ascorbate-dependent
   glycoprotein. full_text_available: true.
 - PMID:27148966 (Cubells et al. 2016, PLoS ONE): human DBH BAC fully rescues all Dbh
-  -/- mouse phenotypes and "restored normal catecholamine levels" [PMID:27148966
-  "restored normal catecholamine levels to the peripheral organs and brain of"].
+  -/- mouse phenotypes and "restored normal catecholamine levels" [source: PMID:27148966 "restored normal catecholamine levels to the peripheral organs and brain of"].
   Basis of IMP norepinephrine biosynthetic process. full_text_available: true.
 
 ## Localization
@@ -75,14 +69,11 @@ catecholamines by exocytosis.
 
 - DBH deficiency = Orthostatic hypotension 1 (ORTHYP1; MIM:223360), autosomal
   recessive. Noradrenaline and adrenaline undetectable; dopamine elevated.
-  [PMID:2880016 "Noradrenaline and adrenaline were undetectable in plasma, urine,
-  and cerebrospinal fluid (CSF), but dopamine was 7-fold to 12-fold normal"];
-  [PMID:2880016 "Dopamine-beta-hydroxylase was undetectable in plasma and CSF"].
-  Pathogenic variants V101M, D114E, D345N [file:human/DBH/DBH-uniprot.txt
-  "VARIANTS ORTHYP1 MET-101; GLU-114 AND ASN-345"].
+  [source: PMID:2880016 "Noradrenaline and adrenaline were undetectable in plasma, urine, and cerebrospinal fluid (CSF), but dopamine was 7-fold to 12-fold normal"];
+  [source: PMID:2880016 "Dopamine-beta-hydroxylase was undetectable in plasma and CSF"].
+  Pathogenic variants V101M, D114E, D345N [source: file:human/DBH/DBH-uniprot.txt "VARIANTS ORTHYP1 MET-101; GLU-114 AND ASN-345"].
 - Dbh -/- mice: embryonic lethality, cold intolerance (impaired BAT thermogenesis via
-  UCP1), behavioral defects. [PMID:9139828 "unable to induce thermogenesis in brown
-  adipose tissue through uncoupling protein (UCP1)"]. Basis of the ISS/IEA
+  UCP1), behavioral defects. [source: PMID:9139828 "unable to induce thermogenesis in brown adipose tissue through uncoupling protein (UCP1)"]. Basis of the ISS/IEA
   "positive regulation of cold-induced thermogenesis" — a downstream physiological
   consequence of NE deficiency, not DBH's direct molecular action; kept non-core.
 

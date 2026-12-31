@@ -18,9 +18,7 @@ passed to the electron-transfer flavoprotein (ETF).
   + H+ = 2-methylpropenoyl-CoA + reduced ETF [file:human/ACAD8/ACAD8-uniprot.txt].
 - Substrate specificity: purified recombinant enzyme kcat/Km 0.8, 0.23, 0.04 uM^-1 s^-1
   with isobutyryl-CoA, (S)-2-methylbutyryl-CoA, and n-propionyl-CoA respectively
-  [PMID:12359132 "Purified recombinant enzyme had a k(cat)/K(m) of 0.8, 0.23, and 0.04
-  (microM(-1)s(-1)) with isobutyryl-CoA, (S) 2-methylbutyryl-CoA, and n-propionyl-CoA,
-  respectively, as substrates. Thus, this enzyme is an isobutyryl-CoA dehydrogenase."].
+  [source: PMID:12359132 "Purified recombinant enzyme had a k(cat)/K(m) of 0.8, 0.23, and 0.04 (microM(-1)s(-1)) with isobutyryl-CoA, (S) 2-methylbutyryl-CoA, and n-propionyl-CoA, respectively, as substrates. Thus, this enzyme is an isobutyryl-CoA dehydrogenase."].
   Thus catalytic efficiency favors isobutyryl-CoA approximately 3.5-fold over
   (S)-2-methylbutyryl-CoA and 20-fold over propionyl-CoA. Valine catabolism is the established
   physiological pathway; the alternate-substrate assays do not establish additional physiological flux.
@@ -34,24 +32,18 @@ passed to the electron-transfer flavoprotein (ETF).
 ## Identity/discovery
 
 - cDNA cloned as a "novel member of the acyl-CoA dehydrogenase gene family", maps to 11q25,
-  415-aa precursor [PMID:10524212 "A gene encoding the precursor for a novel member of the
-  human acyl-CoA dehydrogenase (ACD) gene family has been isolated which maps to human
-  chromosome 11q25."]. At that time function was unknown; the paper only established family
+  415-aa precursor [source: PMID:10524212 "A gene encoding the precursor for a novel member of the human acyl-CoA dehydrogenase (ACD) gene family has been isolated which maps to human chromosome 11q25."]. At that time function was unknown; the paper only established family
   membership by sequence similarity ("shares considerable sequence similarity with other
   members of the ACD family").
 - ACAD8 identified as an isobutyryl-CoA dehydrogenase and a mitochondrial valine-pathway
-  enzyme, distinct from the isoleucine-pathway SBCAD [PMID:11013134 "showed that ACAD-8 is
-  an isobutyryl-CoA dehydrogenase and that both wild-type proteins are imported into
-  mitochondria and form tetramers"; "indicate that ACAD-8 is a mitochondrial enzyme that
-  functions in valine catabolism"].
+  enzyme, distinct from the isoleucine-pathway SBCAD [source: PMID:11013134 "showed that ACAD-8 is an isobutyryl-CoA dehydrogenase and that both wild-type proteins are imported into mitochondria and form tetramers"] [source: PMID:11013134 "indicate that ACAD-8 is a mitochondrial enzyme that functions in valine catabolism"].
 
 ## Disease — Isobutyryl-CoA dehydrogenase deficiency (IBDD; MIM:611283)
 
 - Autosomal recessive; plasma carnitine deficiency and elevated C4-acylcarnitine; often
   detected on newborn screening; frequently benign/asymptomatic [file:human/ACAD8/ACAD8-uniprot.txt
   DISEASE block]. First patient homozygous Arg302Gln, stable but enzymatically inactive
-  [PMID:12359132 "This encodes an Arg302Gln substitution ... The mutant enzyme was stable
-  but inactive when expressed in E. coli."]. Additional variants from newborn screening for
+  [source: PMID:12359132 "This encodes an Arg302Gln substitution ... The mutant enzyme was stable but inactive when expressed in E. coli."]. Additional variants from newborn screening for
   elevated C4-carnitine [PMID:16857760]. This is a disease-association/phenotype, not part
   of the normal molecular function — track as non-core if annotated.
 

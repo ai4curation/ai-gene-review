@@ -28,7 +28,7 @@ PMID:28675158 establishes a second, BMP-independent cytoplasmic role for SMAD5:
 non-phosphorylated SMAD5 senses intracellular pH, binds HK1, promotes
 glycolysis, and supports mitochondrial respiration. SMAD5-deficient human ES
 cells had glycolytic defects that could be rescued by cytoplasmic SMAD5
-[PMID:28675158 "the glycolysis rate in Smad5 KO hES cells could be rescued"],
+[source: PMID:28675158 "the glycolysis rate in Smad5 KO hES cells could be rescued"],
 so the cytoplasm and cytosol rows are not only pre- or post-BMP-transit
 locations even though the BMP transcriptional relay remains the GO-CAM-aligned
 nuclear function.

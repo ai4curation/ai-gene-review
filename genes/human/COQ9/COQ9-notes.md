@@ -17,12 +17,12 @@ CoQ biosynthesis. COQ9 and COQ7 form a lipid-binding module within the larger CO
 - Membrane-associated protein that "warps the membrane surface to access and bind aromatic
   isoprenes with high specificity, including ubiquinone (CoQ) isoprene intermediates and
   presents them directly to COQ7, therefore facilitating the COQ7-mediated hydroxylase step"
-  [file:human/COQ9/COQ9-uniprot.txt "to access and bind aromatic isoprenes with high specificity, including"].
+  [source: file:human/COQ9/COQ9-uniprot.txt "to access and bind aromatic isoprenes with high specificity, including"].
 - Structural fold: TetR/TFR-family all-alpha (bacterial transcriptional-regulator) fold with a
   hydrophobic lipid-binding pocket; adopts an atypical TFR dimer orientation and is NOT
   predicted to bind DNA. UniProt notes it is "Structurally similar to the bacterial FadR
   protein (fatty acid metabolism regulator protein)"
-  [file:human/COQ9/COQ9-uniprot.txt "Structurally similar to the bacterial FadR protein"].
+  [source: file:human/COQ9/COQ9-uniprot.txt "Structurally similar to the bacterial FadR protein"].
 
 ## Key evidence by publication
 
@@ -112,4 +112,4 @@ the CoQ-pathway reaction steps.
 
 ## 2026-10-11 completion pass (claude-code)
 
-Core functions reduced to lipid binding and isoprenoid binding (non-catalytic substrate presentation to COQ7). Removed contributes_to enzyme activator activity: COQ9 only modestly raises COQ7 efficiency [PMID:38425362 "addition of COQ9 increased catalytic efficiency by 1.5-fold"] and is not catalytic. Homodimerization changed to non-core. Bare protein-binding rows changed to REMOVE. Status COMPLETE.
+Core functions reduced to lipid binding and isoprenoid binding (non-catalytic substrate presentation to COQ7). Removed contributes_to enzyme activator activity: COQ9 only modestly raises COQ7 efficiency [source: PMID:38425362 "addition of COQ9 increased catalytic efficiency by 1.5-fold"] and is not catalytic. Homodimerization changed to non-core. Bare protein-binding rows changed to REMOVE. Status COMPLETE.

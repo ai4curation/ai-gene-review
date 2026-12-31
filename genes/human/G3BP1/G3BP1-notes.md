@@ -40,21 +40,12 @@ Three back-to-back 2020 *Cell* papers converged on the same mechanism, and this 
 claim the review treats as G3BP1's core function.
 
 - G3BP1 is the central node of the stress-granule protein–RNA network and acts as a
-  switch: [PMID:32302571 "The central node of this network is G3BP1, which functions as a
-  molecular switch that triggers RNA-dependent LLPS in response to a rise in intracellular
-  free RNA concentrations."] (Yang et al.; note the cached `title:` for this PMID is the
+  switch: [source: PMID:32302571 "The central node of this network is G3BP1, which functions as a molecular switch that triggers RNA-dependent LLPS in response to a rise in intracellular free RNA concentrations."] (Yang et al.; note the cached `title:` for this PMID is the
   Yang "tunable switch" paper, not Guillén-Boixet).
 - The switch is a conformational one, gated by autoinhibition:
-  [PMID:32302572 "We show that, under non-stress conditions, G3BP adopts a compact
-  auto-inhibited state stabilized by electrostatic intramolecular interactions between the
-  intrinsically disordered acidic tracts and the positively charged arginine-rich region.
-  Upon release from polysomes, unfolded mRNAs outcompete G3BP auto-inhibitory interactions,
-  engendering a conformational transition that facilitates clustering of G3BP through
-  protein-RNA interactions."] (Guillén-Boixet et al.)
+  [source: PMID:32302572 "We show that, under non-stress conditions, G3BP adopts a compact auto-inhibited state stabilized by electrostatic intramolecular interactions between the intrinsically disordered acidic tracts and the positively charged arginine-rich region. Upon release from polysomes, unfolded mRNAs outcompete G3BP auto-inhibitory interactions, engendering a conformational transition that facilitates clustering of G3BP through protein-RNA interactions."] (Guillén-Boixet et al.)
 - And it is the RNA-binding capacity of the network's nodes, not sequence specificity,
-  that decides whether condensation happens: [PMID:32302570 "Protein-interaction networks
-  can be viewed as interconnected complexes (nodes) of RNA-binding domains (RBDs), whose
-  integrated RNA-binding capacity determines whether LLPS occurs upon RNA influx."]
+  that decides whether condensation happens: [source: PMID:32302570 "Protein-interaction networks can be viewed as interconnected complexes (nodes) of RNA-binding domains (RBDs), whose integrated RNA-binding capacity determines whether LLPS occurs upon RNA influx."]
   (Sanders et al.; abstract only in cache.)
 
 This is exactly `GO:0140693 molecular condensate scaffold activity` ("Binding and bringing
@@ -63,52 +54,35 @@ molecular condensate"), which GOA already carries by IDA from all three papers p
 PMID:34739333 and PMID:36692217. It is the core MF in this review.
 
 Genetic requirement is independent and strong:
-[PMID:27022092 "We now show that cells lacking both G3BP1 and G3BP2 cannot form SGs in
-response to eukaryotic initiation factor 2α phosphorylation or eIF4A inhibition, but are
-still SG-competent when challenged with severe heat or osmotic stress."] — note the
+[source: PMID:27022092 "We now show that cells lacking both G3BP1 and G3BP2 cannot form SGs in response to eukaryotic initiation factor 2α phosphorylation or eIF4A inhibition, but are still SG-competent when challenged with severe heat or osmotic stress."] — note the
 stress-specific caveat, which is why `GO:0034063` is right but "essential for all stress
 granules" would not be. Paralog redundancy with G3BP2 was shown earlier:
-[PMID:23279204 "Although single knockdown of either G3BP1 or G3BP2 in 293T cells partially
-reduced the number of SG-positive cells induced by arsenite, the knockdowns of both genes
-significantly reduced the number."]
+[source: PMID:23279204 "Although single knockdown of either G3BP1 or G3BP2 in 293T cells partially reduced the number of SG-positive cells induced by arsenite, the knockdowns of both genes significantly reduced the number."]
 
 Mechanistic sub-parts:
 
-- 40S recruitment via the RGG: [PMID:27022092 "G3BP interacts with 40S ribosomal subunits
-  through its RGG motif, which is also required for G3BP-mediated SG formation."] This
+- 40S recruitment via the RGG: [source: PMID:27022092 "G3BP interacts with 40S ribosomal subunits through its RGG motif, which is also required for G3BP-mediated SG formation."] This
   grounds `GO:0043024 ribosomal small subunit binding` (IDA) and explains how stalled
   preinitiation complexes get into granules.
-- Opposed NTF2-domain partners: [PMID:27022092 "Caprin1/USP10 binding to G3BP is mutually
-  exclusive: Caprin binding promotes, but USP10 binding inhibits, SG formation."] Both
-  partners use the same pocket: [PMID:36279435 "The crystal structures of the nuclear
-  transport factor 2-like (NTF2L) domain of G3BP1 in complex with the G3BP1-interacting
-  motif (GIM) of Caprin-1 and USP10 show that both GIMs bind to the same hydrophobic pocket
-  of G3BP1."]
+- Opposed NTF2-domain partners: [source: PMID:27022092 "Caprin1/USP10 binding to G3BP is mutually exclusive: Caprin binding promotes, but USP10 binding inhibits, SG formation."] Both
+  partners use the same pocket: [source: PMID:36279435 "The crystal structures of the nuclear transport factor 2-like (NTF2L) domain of G3BP1 in complex with the G3BP1-interacting motif (GIM) of Caprin-1 and USP10 show that both GIMs bind to the same hydrophobic pocket of G3BP1."]
 - Disassembly is ubiquitin-triggered, with G3BP1 as the target rather than the actor:
-  [PMID:34739333 "Specifically in the setting of heat shock, disassembly required
-  ubiquitination of G3BP1, the central protein within the stress granule RNA-protein
-  network."] — that paper traces the route onward through FAF2 to p97/VCP but does not
+  [source: PMID:34739333 "Specifically in the setting of heat shock, disassembly required ubiquitination of G3BP1, the central protein within the stress granule RNA-protein network."] — that paper traces the route onward through FAF2 to p97/VCP but does not
   identify the E3 ligase (it never mentions TRIM21). The ligase was named later:
-  [PMID:36692217 "TRIM21 catalyzes K63-linked ubiquitination of the SG core protein, G3BP1
-  (G3BP stress granule assembly factor 1), and G3BP1 ubiquitination can effectively inhibit
-  LLPS, in vitro."] Either way G3BP1 is the substrate of the disassembly machinery, not a
+  [source: PMID:36692217 "TRIM21 catalyzes K63-linked ubiquitination of the SG core protein, G3BP1 (G3BP stress granule assembly factor 1), and G3BP1 ubiquitination can effectively inhibit LLPS, in vitro."] Either way G3BP1 is the substrate of the disassembly machinery, not a
   participant in it, so it is **not** annotated to `GO:0035617 cytoplasmic stress granule
   disassembly` — per CLAUDE.md, being the thing a process acts on is not participation. The
   same paper supplies a clean dissociation showing this is specific to disassembly:
-  [PMID:34739333 "2, F and G and movie S2), indicating that assembly of stress granules is
-  independent of ubiquitination of G3BP1."]
+  [source: PMID:34739333 "2, F and G and movie S2), indicating that assembly of stress granules is independent of ubiquitination of G3BP1."]
 
 ## Second role: priming cytosolic nucleic-acid sensors
 
 G3BP1 uses the same multivalent-scaffold chemistry on the innate-immune sensors.
 
-- cGAS: [PMID:30510222 "G3BP1 enhanced DNA binding of cGAS by promoting the formation of
-  large cGAS complexes. G3BP1 deficiency led to inefficient DNA binding by cGAS and
-  inhibited cGAS-dependent interferon (IFN) production."] UniProt adds that this is
+- cGAS: [source: PMID:30510222 "G3BP1 enhanced DNA binding of cGAS by promoting the formation of large cGAS complexes. G3BP1 deficiency led to inefficient DNA binding by cGAS and inhibited cGAS-dependent interferon (IFN) production."] UniProt adds that this is
   condensation-linked (`CC FUNCTION`, citing PubMed:34779554 — not in GOA, so not reviewed
   here).
-- RIG-I: [PMID:30804210 "we overexpress G3BP1 with RIG-I in HEK293T cells and found that
-  G3BP1 significantly enhances RIG-I-induced ifn-b mRNA synthesis."] with the interaction
+- RIG-I: [source: PMID:30804210 "we overexpress G3BP1 with RIG-I in HEK293T cells and found that G3BP1 significantly enhances RIG-I-induced ifn-b mRNA synthesis."] with the interaction
   mapped to the RGG and direct dsRNA binding by the same region.
 
 Both support the `GO:0032481` rows and the `GO:0051607` row. Treated as a second core
@@ -121,12 +95,7 @@ side-effect.
 
 `GO:0003678` (DNA helicase), `GO:0003724` (RNA helicase), `GO:0033677` (DNA/RNA helicase)
 and `GO:0016887` (ATP hydrolysis) trace, through every one of their 12 rows, to a single
-1999 report: [PMID:9889278 "Human DNA helicase VIII (HDH VIII) was isolated in the course
-of a systematic study of the DNA unwinding enzymes present in human cells. From a HeLa cell
-nuclear extract a protein with an Mrof 68 kDa in SDS-PAGE was isolated, characterised and
-micro-sequenced."] and [PMID:9889278 "Microsequencing of the polypeptide showed that this
-enzyme corresponds to G3BP, an element of the Ras pathway which binds specifically to the
-GTPase-activating protein."]
+1999 report: [source: PMID:9889278 "Human DNA helicase VIII (HDH VIII) was isolated in the course of a systematic study of the DNA unwinding enzymes present in human cells. From a HeLa cell nuclear extract a protein with an Mrof 68 kDa in SDS-PAGE was isolated, characterised and micro-sequenced."] and [source: PMID:9889278 "Microsequencing of the polypeptide showed that this enzyme corresponds to G3BP, an element of the Ras pathway which binds specifically to the GTPase-activating protein."]
 
 The propagation chain is worth laying out, because all of it is one paper:
 
@@ -250,11 +219,8 @@ describes single-stranded nucleic-acid binding and fold ancestry, not ATP hydrol
 ## The Ras connection is a name, not a function
 
 `GO:0007265 Ras protein signal transduction` is a single TAS row from the paper that named
-the gene: [PMID:8649363 "G3BP physically associates with the SH3 domain of GAP, which
-previously had been shown to be essential for Ras signaling."] and
-[PMID:8649363 "G3BP coimmunoprecipitates with GAP only when cells are in a proliferating
-state, suggesting a recruitment of a GAP-G3BP complex when Ras is in its activated
-conformation."] — note "suggesting". The term's definition requires "An intracellular
+the gene: [source: PMID:8649363 "G3BP physically associates with the SH3 domain of GAP, which previously had been shown to be essential for Ras signaling."] and
+[source: PMID:8649363 "G3BP coimmunoprecipitates with GAP only when cells are in a proliferating state, suggesting a recruitment of a GAP-G3BP complex when Ras is in its activated conformation."] — note "suggesting". The term's definition requires "An intracellular
 signaling cassette in which a small monomeric GTPase of the Ras subfamily relays a signal";
 binding the SH3 domain of a GAP does not show that G3BP1 relays anything. Nothing in the
 intervening 30 years established a step. UniProt itself now carries the RASA1 interaction as
@@ -274,8 +240,7 @@ and — importantly for this review — **GOA carries no endoribonuclease term f
 (`GO:0004521` is absent from the GOA file). So there is nothing to review, and proposing it
 as `NEW` would be wrong: the activity has the same single-paper, never-reproduced,
 no-catalytic-residues profile as the helicase, and a 2010 secondary source still describes
-it only as attributed [PMID:20180778 "G3BP1 is also an RNA-binding protein with
-endoribonuclease activity that is recruited to 'stress granules' after stress stimuli."].
+it only as attributed [source: PMID:20180778 "G3BP1 is also an RNA-binding protein with endoribonuclease activity that is recruited to 'stress granules' after stress stimuli."].
 Recorded instead as a `suggested_questions` entry. The same paper's Ser149 result is real
 and is why the `GO:0005634 nucleus` rows are kept (non-core):
 ["A G3BP mutant in which this serine is changed to alanine remains exclusively cytoplasmic,
@@ -295,9 +260,7 @@ regulating complex" and `CPX-26721` "G3BP1-USP10, deubiquitinase complex".
   considered and rejected reading that as a wrong-gene source defect: the row is a
   *complex-level* assertion projected onto a member, not a claim that G3BP1 was assayed in
   that paper, and the projection is substantively defensible — G3BP1's RGG region is what
-  holds the complex on its substrate [PMID:27022092 "Thus, G3BP associates preferentially to
-  40S ribosomal subunits rather than 80S ribosomes, and both Caprin1 and USP10 are bound to
-  40S-associated G3BP."]. Substrate presentation is doing part of the work, so
+  holds the complex on its substrate [source: PMID:27022092 "Thus, G3BP associates preferentially to 40S ribosomal subunits rather than 80S ribosomes, and both Caprin1 and USP10 are bound to 40S-associated G3BP."]. Substrate presentation is doing part of the work, so
   `involved_in` survives the CLAUDE.md participation test. Kept as non-core.
 - `GO:0062030 negative regulation of cytoplasmic stress granule assembly` (IDA,
   PMID:27022092) — the USP10-bound state is assembly-incompetent; consistent with how the
@@ -319,9 +282,7 @@ regulating complex" and `CPX-26721` "G3BP1-USP10, deubiquitinase complex".
   nothing human-specific; non-core.
 - `GO:0005925 focal adhesion` — a single HDA row from a 905-protein focal-adhesion proteome
   whose authors explicitly flag that half their list may be background:
-  [PMID:21423176 "More importantly, we show that protein abundance of half (459/905) the FA
-  proteome is altered by myosinII activity and half remain constant as core FA components or
-  non-specific contaminants."]. G3BP1 is not named anywhere in the cached text (the
+  [source: PMID:21423176 "More importantly, we show that protein abundance of half (459/905) the FA proteome is altered by myosinII activity and half remain constant as core FA components or non-specific contaminants."]. G3BP1 is not named anywhere in the cached text (the
   identification is in uncached supplementary tables), and no follow-up localises G3BP1 to
   adhesions. An abundant cytosolic condensate protein in an isolated-adhesion preparation is
   what co-isolating background looks like. `MARK_AS_OVER_ANNOTATED`.
@@ -331,10 +292,8 @@ regulating complex" and `CPX-26721` "G3BP1-USP10, deubiquitinase complex".
 - `GO:0003729 mRNA binding` (IBA at the well-seeded PTN000074904 node, plus IEA from mouse)
   — accepted; this is the informative term.
 - `GO:0003723 RNA binding` — two HDA rows from mRNA interactome capture
-  [PMID:22658674 "we describe a systematic, unbiased, and comprehensive approach, termed
-  "interactome capture," to define the mRNA interactome of proliferating human HeLa cells."]
-  and [PMID:22681889 "We developed a photoreactive nucleotide-enhanced UV crosslinking and
-  oligo(dT) purification approach to identify the mRNA-bound proteome"]. Both assays select
+  [source: PMID:22658674 "we describe a systematic, unbiased, and comprehensive approach, termed interactome capture, to define the mRNA interactome of proliferating human HeLa cells."]
+  and [source: PMID:22681889 "We developed a photoreactive nucleotide-enhanced UV crosslinking and oligo(dT) purification approach to identify the mRNA-bound proteome"]. Both assays select
   poly(A) mRNA, so they support the more specific `GO:0003729`; `MODIFY`.
 - `GO:0003676 nucleic acid binding` — IEA from `InterPro:IPR035979`; same `MODIFY`.
 
@@ -351,16 +310,10 @@ the first draft MODIFYed all three `GO:0003723` rows to `GO:0003729` alone, whil
 function 2 of the same review asserted dsRNA binding — an inconsistency.
 
 The evidence is direct, not inferential. Biotinylated HCV dsRNA and poly(I·C) pull down
-G3BP1 [PMID:30804210 "G3BP1 and RIG-I but not DDX41 co-precipitated with HCV-dsRNA ( left
-panel ) and poly(I·C) ( right panel ) when lysates from cells overexpressing these proteins
-were incubated with the biotin-conjugated substrates. These data indicated that G3BP1 could
-bind viral dsRNA and poly(I·C)."], and — decisively, because it removes any bridging cellular
+G3BP1 [source: PMID:30804210 "G3BP1 and RIG-I but not DDX41 co-precipitated with HCV-dsRNA ( left panel ) and poly(I·C) ( right panel ) when lysates from cells overexpressing these proteins were incubated with the biotin-conjugated substrates. These data indicated that G3BP1 could bind viral dsRNA and poly(I·C)."], and — decisively, because it removes any bridging cellular
 protein — the same pulldown works on **in vitro translated** G3BP1 in a cell-free system
-[PMID:30804210 "we repeated the pulldown assays using in vitro translated G3BP1, G F variant
-and DDX41 obtained via a cell-free system and found that indeed G3BP1 and G F variant could
-directly bind poly(I·C) and HCV-dsRNA"]. The truncation series localises it to the RG-rich
-region, not the RRM [PMID:30804210 "These data suggested that the RGG but not the RRM domain
-of G3BP1 mediated the binding of HCV-dsRNA and poly(I·C)."]. The authors draw the contrast
+[source: PMID:30804210 "we repeated the pulldown assays using in vitro translated G3BP1, G F variant and DDX41 obtained via a cell-free system and found that indeed G3BP1 and G F variant could directly bind poly(I·C) and HCV-dsRNA"]. The truncation series localises it to the RG-rich
+region, not the RRM [source: PMID:30804210 "These data suggested that the RGG but not the RRM domain of G3BP1 mediated the binding of HCV-dsRNA and poly(I·C)."]. The authors draw the contrast
 themselves: host mRNA via the RRM, viral dsRNA via the RGG.
 
 `GO:0003725` is a **sibling** of `GO:0003729` under `GO:0003723`, not an ancestor or

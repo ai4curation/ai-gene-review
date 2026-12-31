@@ -16,10 +16,10 @@ catabolism:
   intermediate: UMP is transferred onto active-site **His186** (HPH motif, His-Pro-His,
   residues 184–186), forming a phospho-His–UMP intermediate with release of glucose-1-P;
   the intermediate then transfers UMP to gal-1-P to form UDP-Gal.
-  [PMID:27005423 "In the first step, hydrolysis of the UDP-sugar substrate results in a phospho-histidine bond between uridine monophosphate (UMP) and His166 (His186 in hGALT) from the active site motif 'HPH' (residues 164-166), with the release of hexose 1-phosphate"]
+  [source: PMID:27005423 "In the first step, hydrolysis of the UDP-sugar substrate results in a phospho-histidine bond between uridine monophosphate (UMP) and His166 (His186 in hGALT) from the active site motif 'HPH' (residues 164-166), with the release of hexose 1-phosphate"]
   [source: PMID:22461411 "the GALT enzyme catalyzes the above-mentioned reaction through a double displacement mechanism ... to form an uridylyl-enzyme intermediate"]
 - **Homodimer**, obligate; each active site formed by residues from BOTH subunits.
-  [PMID:27005423 "hGALT is an obligate dimer, where each active site is formed by both dimeric subunits"]
+  [source: PMID:27005423 "hGALT is an obligate dimer, where each active site is formed by both dimeric subunits"]
   UniProt SUBUNIT: "Homodimer. {ECO:0000269|PubMed:27005423}."
 - **Zinc binding** = structural, not catalytic. hGALT crystal structure (PDB 5IN3) shows
   ONE divalent metal site per monomer (Glu202, His301, His319, His321), ~20 Å from the
@@ -38,12 +38,12 @@ recessive, ~1/50,000 newborns (US screening). Most severe galactosemia form:
 - Neonatal toxicity on milk (lactose->galactose): jaundice, hepatomegaly/liver failure,
   cataracts, renal failure, bleeding diathesis, **E. coli sepsis**, death within days if
   untreated.
-  [PMID:22461411 "If the affected neonates are not treated in time, they will suffer from severe hepatic and renal failure, bleeding diatheses and E. coli sepsis, which can lead to death within days of birth"]
+  [source: PMID:22461411 "If the affected neonates are not treated in time, they will suffer from severe hepatic and renal failure, bleeding diatheses and E. coli sepsis, which can lead to death within days of birth"]
 - Driven by accumulation of galactose-1-phosphate (and galactitol); reduced UDP-hexoses
   and disturbed glycosylation.
 - Treatment = dietary galactose restriction; but long-term complications persist despite
   diet: cognitive/IQ deficits, speech dyspraxia, ataxia, premature ovarian insufficiency.
-  [PMID:22461411 "long-term complications such as IQ deficits, ataxia, speech dyspraxia, and premature ovarian insufficiency persist in many patients with a galactose-restricted diet"]
+  [source: PMID:22461411 "long-term complications such as IQ deficits, ataxia, speech dyspraxia, and premature ovarian insufficiency persist in many patients with a galactose-restricted diet"]
 - >300 disease mutations; ~60% missense. Most common p.Gln188Arg (Q188R) — active-site
   variant, ~10% residual activity, aggregation-prone. p.Ser135Leu common in Africans;
   p.Lys285Asn common in Europeans. [PMID:1897530; PMID:27005423]

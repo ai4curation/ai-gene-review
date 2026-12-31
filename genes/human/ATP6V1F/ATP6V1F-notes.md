@@ -10,21 +10,21 @@
 
 ATP6V1F encodes the F subunit of the V1 peripheral sector of the vacuolar-type H+-ATPase (V-ATPase). Together with subunit D, subunit F forms the central rotor of V1 that transmits ATP hydrolysis energy to rotate the V0 proteolipid ring, driving proton translocation.
 
-[PMID:18752060 "Energy from this reaction drives the rotation of a central stalk consisting of V1 subunits D and F and this is coupled to rotation of the V0 proteolipid ring made up of c, c′ and c″."]
+[source: PMID:18752060 "Energy from this reaction drives the rotation of a central stalk consisting of V1 subunits D and F and this is coupled to rotation of the V0 proteolipid ring made up of c, c′ and c″."]
 
 [source: file:human/ATP6V1F/ATP6V1F-uniprot.txt "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"] (PMID:33065002)
 
 Smith et al. (2008) directly demonstrated that human subunit F interacts with the V0 d subunit, confirming its central stalk position:
 
-[PMID:18752060 "d2-GST (250µg) or GST (100µg), which had been immobilized on Glutathione Sepharose 4B in 1× PBS by incubation at 4°C for 2h. The samples were incubated on a spiramixer at 4°C overnight. Unbound proteins were removed by washing twice with buffer A"]
+[source: PMID:18752060 "d2-GST (250µg) or GST (100µg), which had been immobilized on Glutathione Sepharose 4B in 1× PBS by incubation at 4°C for 2h. The samples were incubated on a spiramixer at 4°C overnight. Unbound proteins were removed by washing twice with buffer A"]
 
 ## Original Cloning
 
 Subunit F (14 kDa) was cloned from human fetal brain by Fujiwara et al. (1995). Northern blot analysis showed ubiquitous expression across human tissues.
 
-[PMID:8581736 "A single 0.8-kb band was detected in various human tissues by Northern blot analysis. Since the human 14-kDa subunit is expressed ubiquitously, it might be a housekeeping protein."]
+[source: PMID:8581736 "A single 0.8-kb band was detected in various human tissues by Northern blot analysis. Since the human 14-kDa subunit is expressed ubiquitously, it might be a housekeeping protein."]
 
-[PMID:8581736 "A cDNA encoding the 14-kDa subunit of vacuolar ATPase was cloned from human fetal brain."]
+[source: PMID:8581736 "A cDNA encoding the 14-kDa subunit of vacuolar ATPase was cloned from human fetal brain."]
 
 ## Subcellular Localization
 

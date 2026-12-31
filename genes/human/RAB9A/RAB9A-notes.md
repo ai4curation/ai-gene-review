@@ -6,12 +6,12 @@
 - PMID:15078902 (Seaman 2004, full text cached, read): the only Rab9 data are GFP-rab9 stably
   expressed in HeLaM cells, compared with mVPS26 ("very little overlap"), without a lysosome or late
   endosome marker. The lysosome is stated only in background citing a review
-  [PMID:15078902 "rabs 7 and 9 are present on late endosomes (and some lysosomes) (Pfeffer, 2003)"].
+  [source: PMID:15078902 "rabs 7 and 9 are present on late endosomes (and some lysosomes) (Pfeffer, 2003)"].
   Recorded a WRONG_EVIDENCE_CODE CHECK (PROBABLE) source defect against MGI; candidate replacement
   reference PMID:20937701. The late endosome IDA from the same paper rests on the same sentence
   (out of scope; reason annotated, action unchanged).
 - Readable human line: PMID:20937701 (Yoshimura 2010, full text cached)
-  [PMID:20937701 "As expected, Rab9 was present on LAMP1-positive lysosomes defined by the marker LAMP1"];
+  [source: PMID:20937701 "As expected, Rab9 was present on LAMP1-positive lysosomes defined by the marker LAMP1"];
   EGFP-Rab9A in HeLa; Rab9 depletion clusters lysosomes perinuclearly. One tagged line plus a
   positioning phenotype: root, not a sub-compartment.
 - The activity (MPR retrieval late endosome -> TGN) acts at late endosomes, so non-core;
@@ -28,7 +28,7 @@ GO:0005770 late endosome rows (IBA, IEA, IDA PMID:15078902) checked under rule 1
 (core). No GO:0005768 root row exists.
 
 - RAB9 is itself one of rule 11's late endosome markers, so the check was on the lines that defined
-  it: [PMID:8440258 "The majority of rab9 appears to be located on the surface of late endosomes."]
+  it: [source: PMID:8440258 "The majority of rab9 appears to be located on the surface of late endosomes."]
   (cached for this batch, abstract-only; PMC413253 exists but was not read; the abstract does not
   state the species). The same abstract and PMID:8164745 measure the activity at late endosomes
   (cell-free MPR transport from late endosomes to the TGN; selective targeting onto late endosome

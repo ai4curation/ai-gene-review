@@ -7,27 +7,27 @@ Chromosome 6. MANE-Select NM_017770.4 / NP_060240.3.
 
 - RecName "Very long chain fatty acid elongase 2"; AltNames "3-keto acyl-CoA synthase
   ELOVL2", "Very long chain 3-oxoacyl-CoA synthase 2", "ELOVL fatty acid elongase 2"
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "RecName: Full=Very long chain fatty acid elongase 2"].
-- EC 2.3.1.199 [file:human/ELOVL2/ELOVL2-uniprot.txt "EC=2.3.1.199"].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "RecName: Full=Very long chain fatty acid elongase 2"].
+- EC 2.3.1.199 [source: file:human/ELOVL2/ELOVL2-uniprot.txt "EC=2.3.1.199"].
 - Belongs to the ELO family, ELOVL2 subfamily
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "Belongs to the ELO family. ELOVL2 subfamily."].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "Belongs to the ELO family. ELOVL2 subfamily."].
 - Multipass ER membrane protein; 7 predicted TM helices; C-terminal di-lysine (KKAQ, res
   293-296) ER-retention motif
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "The C-terminal di-lysine motif may confer endoplasmic reticulum"].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "The C-terminal di-lysine motif may confer endoplasmic reticulum"].
 
 ## Molecular function (condensing enzyme / rate-limiting step)
 
 - Catalyzes the FIRST and RATE-LIMITING reaction of the four-reaction microsomal fatty
   acid elongation cycle; ER-bound; adds 2 carbons per cycle to long- and very-long-chain
   fatty acids
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "Catalyzes the first and rate-limiting reaction of the four"].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "Catalyzes the first and rate-limiting reaction of the four"].
 - Condensing enzyme synthesizing polyunsaturated very long chain fatty acids (C20- and
   C22-PUFA), acting specifically toward polyunsaturated acyl-CoA, highest activity toward
   C20:4(n-6) acyl-CoA (arachidonoyl-CoA)
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "Condensing enzyme that catalyzes the synthesis of"].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "Condensing enzyme that catalyzes the synthesis of"].
 - Core reaction (EC 2.3.1.199): a very-long-chain acyl-CoA + malonyl-CoA + H+ = a
   very-long-chain 3-oxoacyl-CoA + CO2 + CoA (RHEA:32727)
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "chain 3-oxoacyl-CoA + CO2 + CoA; Xref=Rhea:RHEA:32727,"].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "chain 3-oxoacyl-CoA + CO2 + CoA; Xref=Rhea:RHEA:32727,"].
 - Substrate-specific reactions in UniProt include 20:4(n-6)->22:4(n-6) (RHEA:36475),
   22:4(n-6)->24:4(n-6) (RHEA:36479), 20:5(n-3)->22:5(n-3) (RHEA:36483), and
   22:5(n-3)->24:5(n-3) (RHEA:36491) — i.e. the C20/C22 PUFA elongations en route to DHA.
@@ -42,18 +42,18 @@ Chromosome 6. MANE-Select NM_017770.4 / NP_060240.3.
   22:4n-6, 22:4n-6 -> 24:4n-6, 20:5n-3 -> 22:5n-3, and 22:5n-3 -> 24:5n-3; identified as
   "very long chain PUFA specific elongation enzymes in the Sprecher pathway for DHA
   synthesis"
-  [PMID:12371743 "the conversion of 20:4n-6 to 22:4n-6, 22:4n-6 to 24:4n-6, 20:5n-3 to 22:5n-3, and 22:5n-3 to 24:5n-3"]
-  [PMID:12371743 "very long chain PUFA specific elongation enzymes in the Sprecher pathway for DHA synthesis"].
+  [source: PMID:12371743 "the conversion of 20:4n-6 to 22:4n-6, 22:4n-6 to 24:4n-6, 20:5n-3 to 22:5n-3, and 22:5n-3 to 24:5n-3"]
+  [source: PMID:12371743 "very long chain PUFA specific elongation enzymes in the Sprecher pathway for DHA synthesis"].
 - Comprehensive in-vitro substrate specificity of all seven mammalian ELOVLs: "ELOVL2 and
   ELOVL5 preferentially elongated the polyunsaturated fatty acyl-CoAs" (ELOVL1/3/6 prefer
-  saturated) [PMID:19575253 "ELOVL2 and ELOVL5 preferentially elongated the polyunsaturated fatty acyl-CoAs"].
+  saturated) [source: PMID:19575253 "ELOVL2 and ELOVL5 preferentially elongated the polyunsaturated fatty acyl-CoAs"].
 - Ohno et al. determined precise substrate specificities of all ELOVLs by in-vitro
   analyses; the paper's headline gene is ELOVL1 (C24 sphingolipids) but ELOVL2 was assayed
-  in the same panel [PMID:20937905 "we determined the precise substrate specificities of all the ELOVLs by in vitro analyses"].
+  in the same panel [source: PMID:20937905 "we determined the precise substrate specificities of all the ELOVLs by in vitro analyses"].
 - de Antueno et al. co-expressed human elongase + desaturase genes in yeast; two
   sequential elongations of 20:4n-6 and 20:5n-3 produced 24:4n-6 and 24:5n-3 (the
   ELOVL2-type C20->C22->C24 PUFA elongations feeding Delta6 desaturation)
-  [PMID:11734209 "two sequential elongations, produced 24:4n-6 and 24:5n-3, respectively"].
+  [source: PMID:11734209 "two sequential elongations, produced 24:4n-6 and 24:5n-3, respectively"].
 - Note: PMID:10970790 (Reactome EXP for GO:0009922) is the cloning of HELO1 = human
   ELOVL5 (299 aa; elongates C18->C20 PUFA e.g. GLA->DGLA), NOT ELOVL2 (296 aa). It is an
   ELO-family elongase paper used by Reactome to support the generic elongase MF; per
@@ -63,7 +63,7 @@ Chromosome 6. MANE-Select NM_017770.4 / NP_060240.3.
 ## Pathway / biological process
 
 - PATHWAY: "Lipid metabolism; polyunsaturated fatty acid biosynthesis"
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "Lipid metabolism; polyunsaturated fatty acid biosynthesis."].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "Lipid metabolism; polyunsaturated fatty acid biosynthesis."].
 - ELOVL2 performs the PUFA elongations of the omega-3 (and omega-6) very-long-chain
   pathway; it is essential/rate-limiting for the C22:5(n-3)->C24:5(n-3) step that (after
   Delta6 desaturation and peroxisomal beta-oxidation, the Sprecher pathway) yields DHA
@@ -73,22 +73,22 @@ Chromosome 6. MANE-Select NM_017770.4 / NP_060240.3.
 ## Localization
 
 - Endoplasmic reticulum membrane; multipass membrane protein
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "Endoplasmic reticulum membrane"].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "Endoplasmic reticulum membrane"].
 - Experimentally localized to ER / ER membrane by Ohno et al. (EXP/IDA PMID:20937905).
 
 ## Tissue expression
 
 - UniProt TISSUE SPECIFICITY: liver and testis
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "Liver and testis."].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "Liver and testis."].
 - HPA: tissue enhanced in brain, liver, placenta, retina
-  [file:human/ELOVL2/ELOVL2-uniprot.txt "Tissue enhanced (brain, liver, placenta, retina)."].
+  [source: file:human/ELOVL2/ELOVL2-uniprot.txt "Tissue enhanced (brain, liver, placenta, retina)."].
 - Physiologically important in spermatogenesis and retina (VLC-PUFA/DHA supply); ELOVL2
   promoter CpG methylation is a widely used epigenetic aging clock (background, not GO).
 
 ## Interactions
 
 - SUBUNIT: interacts with TECR (trans-2-enoyl-CoA reductase), the terminal reductase of
-  the elongation cycle [file:human/ELOVL2/ELOVL2-uniprot.txt "Interacts with TECR."]
+  the elongation cycle [source: file:human/ELOVL2/ELOVL2-uniprot.txt "Interacts with TECR."]
   [PMID:38422897]. GOA records this as GO:0005515 protein binding IPI (with
   UniProtKB:Q9NZ01 = TECR). PMID:38422897 abstract focuses on HACD1/2-TECR complex and
   ELOVL structural similarity; the TECR-ELOVL2 interaction is the curator-supported claim.

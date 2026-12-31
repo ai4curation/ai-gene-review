@@ -24,10 +24,7 @@ seven predicted helical transmembrane segments (12-32, 44-64, 72-92, 194-214,
 263-285, 290-307, 322-342), all `ECO:0000255` predictions. ZIP transporter
 (TC 2.A.5) family, Pfam PF02535 Zip, InterPro IPR003689, PANTHER PTHR11040 /
 PTHR11040:SF211 "ZINC TRANSPORTER ZIP11"; the sole member of the **GufA
-subfamily** of ZIPs [PMID:23643525, "Bioinformatics analysis of the distribution
-and evolutionary relationships of different ZIP members in eukaryotes and
-prokaryotes indicated that Zip11, the sole member of gufA subfamily, is an
-ancient ZIP family member"].
+subfamily** of ZIPs [source: PMID:23643525 "Bioinformatics analysis of the distribution and evolutionary relationships of different ZIP members in eukaryotes and prokaryotes indicated that Zip11, the sole member of gufA subfamily, is an ancient ZIP family member"].
 
 Two UniProt isoforms. `VSP_028976` removes residues **144..150** in isoform 2;
 compared against the feature table's own TM coordinates, that stretch lies in the
@@ -113,11 +110,9 @@ cites 8 of them and misses PMID:42531133 and PMID:21702047.
 
 **PMID:23643525** (Yu et al. 2013, J Nutr Biochem; abstract only, no PMC record).
 Murine Zip11. Overexpression of a murine Zip11 plasmid raised cellular zinc and
-metallothionein; knockdown lowered them [PMID:23643525, "suggest that Zip11 is a
-zinc importer"; "metallothionein levels decreased when Zip11 was knocked down"].
+metallothionein; knockdown lowered them [source: PMID:23643525 "suggest that Zip11 is a zinc importer"] [source: PMID:23643525 "metallothionein levels decreased when Zip11 was knocked down"].
 Also the MRE/MTF-1 promoter work: **MTF-1 regulates *Zip11's* transcription**, in
-that direction and no other [PMID:23643525, "metal-responsive transcription
-factor-1 (MTF-1) was shown to be involved in this process"]. This paper is the
+that direction and no other [source: PMID:23643525 "metal-responsive transcription factor-1 (MTF-1) was shown to be involved in this process"]. This paper is the
 sole source of every zinc and copper annotation on the mouse entry, and hence of
 every zinc and copper annotation on the human entry. Its copper result is not in
 the abstract; it is described second-hand by PMID:35898402 as hedged (below).

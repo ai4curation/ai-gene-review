@@ -13,19 +13,19 @@ BCAP31 is best curated as an ER-resident membrane protein-sorting factor with th
 2. ER quality control and ER-associated degradation of misfolded membrane proteins.
 3. ER-mitochondria contact site function that supports mitochondrial complex I component import.
 
-The ERAD role is directly supported by the Cell paper showing that BAP31 binds Sec61beta and TRAM, associates with CFTRDeltaF508, and promotes retrotranslocation and proteasomal degradation [PMID:18555783 "BAP31 is an endoplasmic reticulum protein-sorting factor"; PMID:18555783 "promotes its retrotranslocation from the ER and degradation by the cytoplasmic 26S proteasome system"]. This supports keeping the positive regulation annotations and adding the direct ERAD pathway annotation (GO:0036503).
+The ERAD role is directly supported by the Cell paper showing that BAP31 binds Sec61beta and TRAM, associates with CFTRDeltaF508, and promotes retrotranslocation and proteasomal degradation [source: PMID:18555783 "BAP31 is an endoplasmic reticulum protein-sorting factor"] [source: PMID:18555783 "promotes its retrotranslocation from the ER and degradation by the cytoplasmic 26S proteasome system"]. This supports keeping the positive regulation annotations and adding the direct ERAD pathway annotation (GO:0036503).
 
-The ER-mitochondria contact role is supported by the Tom40 study: BAP31 forms an ER-mitochondria bridging complex and stimulates NDUFS4 translocation to mitochondria for complex I assembly [PMID:31206022 "BAP31 acts as a key factor in mitochondrial homeostasis"; PMID:31206022 "interacts with mitochondria-localized proteins, including Tom40"]. This supports the MAM localization and protein localization to mitochondrion annotations as core/non-incidental.
+The ER-mitochondria contact role is supported by the Tom40 study: BAP31 forms an ER-mitochondria bridging complex and stimulates NDUFS4 translocation to mitochondria for complex I assembly [source: PMID:31206022 "BAP31 acts as a key factor in mitochondrial homeostasis"] [source: PMID:31206022 "interacts with mitochondria-localized proteins, including Tom40"]. This supports the MAM localization and protein localization to mitochondrion annotations as core/non-incidental.
 
 ## Localization Calls
 
-The primary localization is ER membrane. The early BAP31 paper identifies p28 Bap31 as a polytopic ER protein [PMID:9334338 "polytopic integral protein of the endoplasmic reticulum"], and UniProt also states ER membrane plus ERGIC/cis-Golgi shuttling [source: file:human/BCAP31/BCAP31-uniprot.txt "May shuttle between the ER and the intermediate compartment/cis-Golgi complex"].
+The primary localization is ER membrane. The early BAP31 paper identifies p28 Bap31 as a polytopic ER protein [source: PMID:9334338 "polytopic integral protein of the endoplasmic reticulum"], and UniProt also states ER membrane plus ERGIC/cis-Golgi shuttling [source: file:human/BCAP31/BCAP31-uniprot.txt "May shuttle between the ER and the intermediate compartment/cis-Golgi complex"].
 
-ERGIC/Golgi membrane annotations are acceptable as trafficking-related localizations, but ER membrane is the core site. Lipid droplet annotation is treated as non-core because the cited study is a lipid droplet fraction proteomics experiment in HuH7 cells, not a mechanistic BCAP31 localization paper [PMID:14741744 "a fraction enriched with lipid droplets was isolated"]. Plasma membrane remains undecided because the original surface-antigen study supports antibody-accessible surface expression [PMID:8706661 "expression of a 28-kDa surface protein"], but later work establishes ER/ERGIC residency as the primary biology.
+ERGIC/Golgi membrane annotations are acceptable as trafficking-related localizations, but ER membrane is the core site. Lipid droplet annotation is treated as non-core because the cited study is a lipid droplet fraction proteomics experiment in HuH7 cells, not a mechanistic BCAP31 localization paper [source: PMID:14741744 "a fraction enriched with lipid droplets was isolated"]. Plasma membrane remains undecided because the original surface-antigen study supports antibody-accessible surface expression [source: PMID:8706661 "expression of a 28-kDa surface protein"], but later work establishes ER/ERGIC residency as the primary biology.
 
 ## Apoptosis Annotations
 
-BCAP31 is a caspase substrate and ER-mitochondria apoptosis platform component, but broad apoptosis annotations overstate the intact protein's core function. The original Bap31 apoptosis paper shows caspase cleavage and the p20 fragment, not a constitutive apoptotic regulator function for intact BCAP31 [PMID:9334338 "cleavage of p28 at the two caspase recognition sites"; PMID:9334338 "p20 fragment induces apoptosis"]. The Fis1 paper similarly frames the event as Fis1 facilitating Bap31 cleavage into p20Bap31 [PMID:21183955 "facilitating its cleavage into the pro-apoptotic p20Bap31"].
+BCAP31 is a caspase substrate and ER-mitochondria apoptosis platform component, but broad apoptosis annotations overstate the intact protein's core function. The original Bap31 apoptosis paper shows caspase cleavage and the p20 fragment, not a constitutive apoptotic regulator function for intact BCAP31 [source: PMID:9334338 "cleavage of p28 at the two caspase recognition sites"] [source: PMID:9334338 "p20 fragment induces apoptosis"]. The Fis1 paper similarly frames the event as Fis1 facilitating Bap31 cleavage into p20Bap31 [source: PMID:21183955 "facilitating its cleavage into the pro-apoptotic p20Bap31"].
 
 Therefore:
 
@@ -38,7 +38,7 @@ Generic protein binding rows should be removed. BCAP31 has many real interactors
 
 ## New Term Rationale
 
-GO:0036503 ERAD pathway is justified because the strongest mechanistic evidence places BCAP31 directly in the ERAD substrate-handling pathway rather than only upstream regulation. PMID:18555783 shows BCAP31 associating with the misfolded CFTRDeltaF508 substrate, Sec61 translocon components, and Derlin-1, and reducing BAP31 reduces proteasomal degradation [PMID:18555783 "Depletion of BAP31 reduces the proteasomal degradation of DeltaF508"; PMID:18555783 "associates physically and functionally with the Derlin-1 protein disclocation complex"].
+GO:0036503 ERAD pathway is justified because the strongest mechanistic evidence places BCAP31 directly in the ERAD substrate-handling pathway rather than only upstream regulation. PMID:18555783 shows BCAP31 associating with the misfolded CFTRDeltaF508 substrate, Sec61 translocon components, and Derlin-1, and reducing BAP31 reduces proteasomal degradation [source: PMID:18555783 "Depletion of BAP31 reduces the proteasomal degradation of DeltaF508"] [source: PMID:18555783 "associates physically and functionally with the Derlin-1 protein disclocation complex"].
 
 ## Open Questions
 
@@ -119,7 +119,7 @@ Mouse MHC-I association and reduced mSec31 colocalization after combined Bap29/B
 
 The ERAD core now uses the accepted positive-regulation term GO:1904294. The mitochondrial-localization core records an explicit molecular-function knowledge gap: crosslinked association with TOMM40 and precursor proteins, together with fractionation and turnover effects, does not by itself isolate the proposed capture-and-handoff reaction [PMID:31206022]. This gap is preserved rather than filled with an unsupported carrier or motor assertion.
 
-The clathrin donor is rat/RGD; MGI supplies the cross-species comparison display. The primary rat-liver fractionation result remains decisive: [PMID:9396746 "virtually no BAP31 was detected in the coated vesicle fraction."]. Reference assessments now emphasize each paper's contribution and reading limits, without internal recovery identifiers or repeated procedural sentences.
+The clathrin donor is rat/RGD; MGI supplies the cross-species comparison display. The primary rat-liver fractionation result remains decisive: [source: PMID:9396746 "virtually no BAP31 was detected in the coated vesicle fraction."]. Reference assessments now emphasize each paper's contribution and reading limits, without internal recovery identifiers or repeated procedural sentences.
 
 ### Follow-up validation
 

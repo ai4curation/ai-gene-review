@@ -13,15 +13,15 @@ lumenal face of the Golgi, producing lactosylceramide (LacCer, Galβ1-4Glc-ceram
 + UDP.
 
 - UniProt recommended/alt names encode this directly:
-  `[file:human/B4GALT5/B4GALT5-uniprot.txt "AltName: Full=Glucosylceramide beta-1,4-galactosyltransferase"]`
-  and `[file:human/B4GALT5/B4GALT5-uniprot.txt "AltName: Full=Lactosylceramide synthase"]`,
+  [source: file:human/B4GALT5/B4GALT5-uniprot.txt "AltName: Full=Glucosylceramide beta-1,4-galactosyltransferase"]
+  and [source: file:human/B4GALT5/B4GALT5-uniprot.txt "AltName: Full=Lactosylceramide synthase"],
   EC=2.4.1.274.
-- UniProt FUNCTION: `[file:human/B4GALT5/B4GALT5-uniprot.txt "Catalyzes the synthesis of lactosylceramide (LacCer) via the"]`
+- UniProt FUNCTION: [source: file:human/B4GALT5/B4GALT5-uniprot.txt "Catalyzes the synthesis of lactosylceramide (LacCer) via the"]
   ... "transfer of galactose from UDP-galactose to glucosylceramide (GlcCer)".
 - Catalytic activity (Rhea RHEA:31495, EC 2.4.1.274): beta-D-glucosyl-(1<->1')-N-acylsphing-4-enine
   + UDP-alpha-D-galactose = beta-D-Gal-(1->4)-beta-D-Glc-(1<->1)-Cer + UDP + H(+).
   Evidence ECO:0000269|PubMed:24498430 (experimental).
-- Cofactor: Mn(2+) (`[file:human/B4GALT5/B4GALT5-uniprot.txt "Name=Mn(2+)"]`), typical of GT7 galactosyltransferases.
+- Cofactor: Mn(2+) ([source: file:human/B4GALT5/B4GALT5-uniprot.txt "Name=Mn(2+)"]), typical of GT7 galactosyltransferases.
 
 The corresponding GO molecular-function term is **GO:0008489
 UDP-galactose:glucosylceramide beta-1,4-galactosyltransferase activity**, whose GO
@@ -31,16 +31,16 @@ definition and Rhea xref match the UniProt reaction exactly (verified via OLS).
 
 Yamaji & Hanada 2014 (PMID:24498430, full text cached) generated B4GalT5-deficient
 HeLa clones by TALEN and showed:
-- `[PMID:24498430 "B4GalT5 is the major LacCer synthase"]` (abstract and Discussion).
-- `[PMID:24498430 "The present study also demonstrated that B4GalT5 is the major LacCer synthase in HeLa cells because the Stx-binding negative population appeared in the transfection of a pair of TALEN-B4GalT5 plasmids, and TAL-G5#2 clone showed considerable reduction in Gb3 and GM3, both downstream metabolites of LacCer."]`
+- [source: PMID:24498430 "B4GalT5 is the major LacCer synthase"] (abstract and Discussion).
+- [source: PMID:24498430 "The present study also demonstrated that B4GalT5 is the major LacCer synthase in HeLa cells because the Stx-binding negative population appeared in the transfection of a pair of TALEN-B4GalT5 plasmids, and TAL-G5#2 clone showed considerable reduction in Gb3 and GM3, both downstream metabolites of LacCer."]
 - Consistent with B4GalT5-knockout mice; the paralog B4GalT6 has minor/redundant
-  LacCer synthase activity (`[PMID:24498430 "we confirmed that B4GalT6 also exhibits discernible activity of LacCer synthase in cells"]`).
+  LacCer synthase activity ([source: PMID:24498430 "we confirmed that B4GalT6 also exhibits discernible activity of LacCer synthase in cells"]).
 This directly supports the IMP annotation to GO:0008489 (PMID:24498430).
 
 LacCer is the common branch-point precursor for ganglio-, globo-, (iso)globo- and
-(neo)lacto-series glycosphingolipids: `[PMID:24498430 "GlcCer is converted to lactosylceramide (LacCer) on the lumen side of the Golgi apparatus"]`;
+(neo)lacto-series glycosphingolipids: [source: PMID:24498430 "GlcCer is converted to lactosylceramide (LacCer) on the lumen side of the Golgi apparatus"];
 LacCer is "the starting point in the biosynthesis of all gangliosides"
-(`[file:human/B4GALT5/B4GALT5-uniprot.txt "LacCer is the starting point in the biosynthesis"]`).
+([source: file:human/B4GALT5/B4GALT5-uniprot.txt "LacCer is the starting point in the biosynthesis"]).
 
 ## Broader galactosyltransferase activity (glycoproteins)
 
@@ -55,9 +55,9 @@ activity relative to the dominant LacCer-synthase role.
 ## Localization
 
 Golgi apparatus, Golgi stack (trans cisternae) membrane; single-pass type II
-membrane protein: `[file:human/B4GALT5/B4GALT5-uniprot.txt "Golgi apparatus, Golgi stack membrane"]`,
-`[file:human/B4GALT5/B4GALT5-uniprot.txt "Single-pass type II membrane protein"]`,
-Note=`[file:human/B4GALT5/B4GALT5-uniprot.txt "Trans"]` cisternae of Golgi stack.
+membrane protein: [source: file:human/B4GALT5/B4GALT5-uniprot.txt "Golgi apparatus, Golgi stack membrane"],
+[source: file:human/B4GALT5/B4GALT5-uniprot.txt "Single-pass type II membrane protein"],
+Note=[source: file:human/B4GALT5/B4GALT5-uniprot.txt "Trans"] cisternae of Golgi stack.
 IDA to trans-Golgi network (GO:0005802) from PMID:23913272 (D'Angelo et al 2013),
 a study of intra-Golgi GlcCer transport and glycosphingolipid glycosylation tracks
 (abstract-only in cache; experimental annotation deferred to curator).
@@ -70,8 +70,8 @@ role in glycosylation/stability of BMPR1A; ganglioside biosynthesis; CNS neurona
 maturation, axonogenesis, myelination. These human annotations are ISS/IEA
 transferred from mouse and are plausible but not directly demonstrated in human;
 kept as non-core (developmental/tissue-level roles downstream of the core enzymatic
-function). `[file:human/B4GALT5/B4GALT5-uniprot.txt "Plays a role in the glycosylation of BMPR1A"]`,
-`[file:human/B4GALT5/B4GALT5-uniprot.txt "Essential for"]` extraembryonic development.
+function). [source: file:human/B4GALT5/B4GALT5-uniprot.txt "Plays a role in the glycosylation of BMPR1A"],
+[source: file:human/B4GALT5/B4GALT5-uniprot.txt "Essential for"] extraembryonic development.
 
 ## Induction / disease context
 

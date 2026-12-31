@@ -6,22 +6,22 @@ literature below is from cached publications, PubMed abstracts and PMC full text
 ## Mechanism
 
 - CDC37 tests kinases and keeps the unstable ones
-  [PMID:27105117 "Cdc37 recognizes kinase specificity determinants in both clients and nonclients and acts as a general kinase scanning factor."],
+  [source: PMID:27105117 "Cdc37 recognizes kinase specificity determinants in both clients and nonclients and acts as a general kinase scanning factor."],
   by local unfolding
-  [PMID:27105117 "Kinase sorting within the client-to-nonclient continuum relies on the ability of Cdc37 to challenge the conformational stability of clients by locally unfolding them."].
+  [source: PMID:27105117 "Kinase sorting within the client-to-nonclient continuum relies on the ability of Cdc37 to challenge the conformational stability of clients by locally unfolding them."].
   Its N-domain is a helical bundle, not a regular coiled coil
-  [PMID:27105117 "the lack of a regular coiled-coil repeat pitch results in a loosely packed structure"].
+  [source: PMID:27105117 "the lack of a regular coiled-coil repeat pitch results in a loosely packed structure"].
 - In the complex it takes the place of part of the kinase N-lobe
-  [PMID:27339980 "Cdc37 mimics part of the kinase N lobe, stabilizing an open kinase conformation by wedging itself between the two lobes."]
+  [source: PMID:27339980 "Cdc37 mimics part of the kinase N lobe, stabilizing an open kinase conformation by wedging itself between the two lobes."]
   and bridges kinase and chaperone
-  [PMID:38431713 "CDC37 bridges the HSP90-RAF1 interaction"].
+  [source: PMID:38431713 "CDC37 bridges the HSP90-RAF1 interaction"].
 - It slows the HSP90 ATPase while the client is loaded
-  [PMID:23569206 "The inhibition of the ATPase activity is caused by a reduction in the closing rate of Hsp90"],
-  [PMID:11916974 "also suppresses ATP turnover by Hsp90"].
+  [source: PMID:23569206 "The inhibition of the ATPase activity is caused by a reduction in the closing rate of Hsp90"],
+  [source: PMID:11916974 "also suppresses ATP turnover by Hsp90"].
 - Ser13 phosphorylation is needed and is reversed only on HSP90
-  [PMID:18922470 "it is efficiently dephosphorylated by the chaperone-targeted protein phosphatase 5 (PP5/Ppt1), which does not affect isolated Cdc37"].
+  [source: PMID:18922470 "it is efficiently dephosphorylated by the chaperone-targeted protein phosphatase 5 (PP5/Ppt1), which does not affect isolated Cdc37"].
 - It binds HSP90 through its middle domain
-  [PMID:19073599 "NMR and mutagenesis experiments reveal Leu-205 in Cdc37 as a key residue enabling complex formation."].
+  [source: PMID:19073599 "NMR and mutagenesis experiments reveal Leu-205 in Cdc37 as a key residue enabling complex formation."].
 
 ## Decisions worth recording
 
@@ -30,7 +30,7 @@ literature below is from cached publications, PubMed abstracts and PMC full text
 - **HuRI (PMID:32296183) contributes 96 of these rows.** About half of its partners are keratins, golgins, TRAFs,
   centrosomal and synaptonemal coiled-coil proteins. That class pairs promiscuously in yeast two-hybrid, and the
   LUMIER survey found CDC37 binding kinases and not transcription factors or E3 ligases
-  [PMID:22939624 "CDC37 interacted with kinases, but not with transcription factors or E3 ligases."]. Each row is still
+  [source: PMID:22939624 "CDC37 interacted with kinases, but not with transcription factors or E3 ligases."]. Each row is still
   judged individually, by partner.
 - **GO:0006605 protein targeting (TAS, PMID:8666233)** is MODIFY to protein stabilization. The paper calls CDC37 a
   "protein kinase-targeting subunit of Hsp90", which is not the GO sense of targeting (delivery to an organelle); what

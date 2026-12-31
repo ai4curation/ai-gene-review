@@ -26,7 +26,7 @@ transient cytosolic state of PEX11B during PEX19-dependent PMP import), and
 experimental support in human — PEX11B is an integral peroxisomal membrane
 protein; and GO:0007165 signal transduction, an over-broad ISS transfer —
 PEX11B is a membrane-remodeling effector, not a signal transducer, and is
-constitutively expressed [PMID:9792670 "Levels of PEX11beta mRNA were similar in all tissues examined and were unaffected by peroxisome-proliferating agents"]).
+constitutively expressed [source: PMID:9792670 "Levels of PEX11beta mRNA were similar in all tissues examined and were unaffected by peroxisome-proliferating agents"]).
 
 Notable curation findings:
 
@@ -36,7 +36,7 @@ Notable curation findings:
   the two IBD rows in `interpro/panther/PTHR12652/PTHR12652-paint.tsv` and are
   both reviewed as ACCEPT — the propagation is sound, and PEX11B's own
   experimental evidence (it appears in its own WITH/FROM, as expected) grounds
-  the node placement [PMID:9792670 "Overexpression of the human PEX11beta gene alone was sufficient to induce peroxisome proliferation"].
+  the node placement [source: PMID:9792670 "Overexpression of the human PEX11beta gene alone was sufficient to induce peroxisome proliferation"].
 - **Human PEX11G is not in PTHR12652.** Per `interpro/panther/panther-members.tsv`,
   PEX11G (Q96HA9) is classified in PTHR20990, so PTHR12652's human members are
   PEX11A (O75192, SF22) and PEX11B (O96011, SF7) only. Statements that the
@@ -44,4 +44,4 @@ Notable curation findings:
   the PANTHER family level.
 - Core function is well settled: constitutive peroxisome membrane elongation and
   fission, via N-terminal-domain-dependent homo-oligomerization and coordination
-  with FIS1/DLP1 [PMID:17408615 "ternary complexes comprising Fis1, Pex11pbeta, and DLP1 were detected by chemical cross-linking"].
+  with FIS1/DLP1 [source: PMID:17408615 "ternary complexes comprising Fis1, Pex11pbeta, and DLP1 were detected by chemical cross-linking"].

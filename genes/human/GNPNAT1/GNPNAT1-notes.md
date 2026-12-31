@@ -5,13 +5,13 @@ UniProt: Q96EK6 (GNA1_HUMAN). HGNC:19980. Gene ID 64841. Chromosome 14. 184 aa.
 ## Identity and core enzymatic function
 
 GNPNAT1 (synonym GNA1) is **glucosamine 6-phosphate N-acetyltransferase**, EC 2.3.1.4
-[file:human/GNPNAT1/GNPNAT1-uniprot.txt "RecName: Full=Glucosamine 6-phosphate N-acetyltransferase" / "EC=2.3.1.4"].
+[source: file:human/GNPNAT1/GNPNAT1-uniprot.txt "RecName: Full=Glucosamine 6-phosphate N-acetyltransferase"] [source: file:human/GNPNAT1/GNPNAT1-uniprot.txt "EC=2.3.1.4"].
 It catalyzes the acetyl-CoA-dependent acetylation of D-glucosamine 6-phosphate to
 N-acetyl-D-glucosamine 6-phosphate (GlcNAc-6-P), the **second committed step of the
 hexosamine biosynthetic pathway (HBP)**:
 
 > Reaction=D-glucosamine 6-phosphate + acetyl-CoA = N-acetyl-D-glucosamine 6-phosphate + CoA + H(+)
-[file:human/GNPNAT1/GNPNAT1-uniprot.txt "Reaction=D-glucosamine 6-phosphate + acetyl-CoA = N-acetyl-D-"].
+[source: file:human/GNPNAT1/GNPNAT1-uniprot.txt "Reaction=D-glucosamine 6-phosphate + acetyl-CoA = N-acetyl-D-"].
 
 UniProt PATHWAY: "Nucleotide-sugar biosynthesis; UDP-N-acetyl-alpha-D-glucosamine
 biosynthesis; N-acetyl-alpha-D-glucosamine 1-phosphate from alpha-D-glucosamine
@@ -20,7 +20,7 @@ biosynthesis (GNPNAT1 = HBP step 2 overall, after GFPT1/GFAT).
 
 Belongs to the acetyltransferase family, GNA1 subfamily; contains a GNAT
 (GCN5-related N-acetyltransferase) domain (residues 39-184)
-[file:human/GNPNAT1/GNPNAT1-uniprot.txt "Belongs to the acetyltransferase family. GNA1 subfamily"].
+[source: file:human/GNPNAT1/GNPNAT1-uniprot.txt "Belongs to the acetyltransferase family. GNA1 subfamily"].
 
 ## Structural / kinetic evidence (experimental, EXP)
 
@@ -38,15 +38,14 @@ Belongs to the acetyltransferase family, GNA1 subfamily; contains a GNAT
   binding and role of Glu156. Basis of the second GO:0004343 EXP annotation and of the
   GO:0042802 (identical protein binding) self-interaction annotation.
 
-Both papers, plus UniProt SUBUNIT "Homodimer" [file:human/GNPNAT1/GNPNAT1-uniprot.txt
-"SUBUNIT: Homodimer."], support that the active enzyme is a homodimer. This grounds the
+Both papers, plus UniProt SUBUNIT "Homodimer" [source: file:human/GNPNAT1/GNPNAT1-uniprot.txt "SUBUNIT: Homodimer."], support that the active enzyme is a homodimer. This grounds the
 GO:0042802 identical protein binding annotations (self-interaction, WITH/FROM Q96EK6).
 
 ## Subcellular location
 
 UniProt SUBCELLULAR LOCATION: "Golgi apparatus membrane; Peripheral membrane protein.
 Endosome membrane {ECO:0000250}; Peripheral membrane protein {ECO:0000250}."
-[file:human/GNPNAT1/GNPNAT1-uniprot.txt "SUBCELLULAR LOCATION: Golgi apparatus membrane; Peripheral membrane"].
+[source: file:human/GNPNAT1/GNPNAT1-uniprot.txt "SUBCELLULAR LOCATION: Golgi apparatus membrane; Peripheral membrane"].
 Note the endosome-membrane location is by similarity (ECO:0000250), not direct.
 Reactome R-HSA-449734 places the catalytic reaction in the **cytosol**: "Cytosolic
 GNPNAT1 catalyzes the reaction of glucosamine 6-phosphate and acetyl-CoA to form

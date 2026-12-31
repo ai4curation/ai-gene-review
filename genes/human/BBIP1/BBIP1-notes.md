@@ -14,12 +14,11 @@ corresponds to UniProt "Ref.4" Loktev et al. supplying FUNCTION/SUBUNIT/SUBCELLU
 - Discovered BBIP10 as the eighth BBSome subunit. "We have now discovered a BBSome subunit that
   we named BBIP10. Similar to other BBSome subunits, BBIP10 localizes to the primary cilium,
   BBIP10 is present exclusively in ciliated organisms"
-  [PMID:19081074 "BBIP10 localizes to the primary cilium, BBIP10 is present exclusively in ciliated organisms"].
+  [source: PMID:19081074 "BBIP10 localizes to the primary cilium, BBIP10 is present exclusively in ciliated organisms"].
 - Depletion produces canonical BBS phenotypes in zebrafish
-  [PMID:19081074 "depletion of BBIP10 yields characteristic BBS phenotypes in zebrafish"].
+  [source: PMID:19081074 "depletion of BBIP10 yields characteristic BBS phenotypes in zebrafish"].
 - A unique (non-BBSome-shared) function: required for cytoplasmic microtubule polymerization and
-  acetylation [PMID:19081074 "BBIP10 is required for cytoplasmic microtubule polymerization and
-  acetylation, two functions not shared with any other BBSome subunits"].
+  acetylation [source: PMID:19081074 "BBIP10 is required for cytoplasmic microtubule polymerization and acetylation, two functions not shared with any other BBSome subunits"].
 - Mechanism links to the tubulin deacetylase HDAC6: "inhibition of the tubulin deacetylase HDAC6
   restores microtubule acetylation in BBIP10-depleted cells, and BBIP10 physically interacts with HDAC6"
   [PMID:19081074]. HDAC6 = UniProt Q9UBN7 (the WITH/FROM in the GOA IPI row).
@@ -34,7 +33,7 @@ BBS1, BBS2, BBS4, BBS5, BBS7, BBS8, BBS9 and BBIP10. Interacts with HDAC6." SUBC
 ## BBSome architecture / assembly
 PMID:22500027 (Zhang et al., JBC 2012; full text available):
 - BBIP10 is "an integral BBSome protein that binds to the complex through BBS4"
-  [PMID:22500027 "BBIP10, an integral BBSome protein that binds to the complex through BBS4"].
+  [source: PMID:22500027 "BBIP10, an integral BBSome protein that binds to the complex through BBS4"].
 - PCM1 can interact with BBIP10 only when BBS4 is present [PMID:22500027].
 - Establishes ordered BBSome assembly (core BBS7-BBS2-BBS9; then BBS1, BBS5, BBS8, BBS4).
 - The GOA IPI row from this paper uses WITH/FROM UniProtKB:Q96RK4 (= BBS4), consistent with the

@@ -6,7 +6,7 @@ UniProt: P23526 (SAHH_HUMAN). Gene: AHCY / SAHH. HGNC:343. 432 aa. EC 3.13.2.1.
 
 AHCY is **adenosylhomocysteinase** (S-adenosyl-L-homocysteine hydrolase, SAHH / AdoHcyase),
 the NAD+-dependent enzyme that reversibly hydrolyses **S-adenosyl-L-homocysteine (SAH/AdoHcy)
-to L-homocysteine + adenosine** [file:human/AHCY/AHCY-uniprot.txt "Reaction=S-adenosyl-L-homocysteine + H2O = L-homocysteine + adenosine"; RHEA:21708; EC=3.13.2.1].
+to L-homocysteine + adenosine** [source: file:human/AHCY/AHCY-uniprot.txt "Reaction=S-adenosyl-L-homocysteine + H2O = L-homocysteine + adenosine"] (RHEA:21708; EC=3.13.2.1).
 
 Function is experimentally established: [PMID:10933798] provides FUNCTION and CATALYTIC ACTIVITY
 evidence (ECO:0000269) and is the IDA basis for GO:0004013.

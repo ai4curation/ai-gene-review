@@ -17,36 +17,30 @@ electron-transfer flavoprotein (ETF).
   electron acceptor, resulting in the formation of trans-2-enoyl-CoA ((2E)-enoyl-CoA)" [UniProt P11310].
 - Substrate preference C6-C12 (optimum hexanoyl/octanoyl-CoA), can extend to C14/C16:
   KM values 175 uM butyryl-CoA, 15 uM hexanoyl-CoA, 3.4 uM octanoyl-CoA [UniProt P11310 BIOPHYSICOCHEMICAL PROPERTIES, PMID:8823175].
-- [PMID:19224950 "MCAD is a member of the acyl-CoA dehydrogenase (ACAD) family of flavoproteins, which catalyzes the first step of the mitochondrial β-oxidation of medium-chain fatty acids"].
+- [source: PMID:19224950 "MCAD is a member of the acyl-CoA dehydrogenase (ACAD) family of flavoproteins, which catalyzes the first step of the mitochondrial β-oxidation of medium-chain fatty acids"].
 
 ## Catalysis, active site, FAD
 
 - Catalytic base is Glu (Glu376 in mature numbering = Glu401 in precursor used by UniProt FT ACT_SITE 401).
-  [PMID:1970566 "Glutamic acid 376, which has been proposed by Powell and Thorpe ... as an essential
-  residue and the proton-abstracting base at the active site of the enzyme, was mutated to glutamine"];
+  [source: PMID:1970566 "Glutamic acid 376, which has been proposed by Powell and Thorpe ... as an essential residue and the proton-abstracting base at the active site of the enzyme, was mutated to glutamine"];
   the Gln376 mutant "is devoid of activity (less than 0.02% that of wild type)".
 - The position of the catalytic Glu determines chain-length specificity: MCAD has Glu376 on loop JK;
-  LCAD/IVD have Glu255 on helix G. [PMID:8823175 "The catalytically essential glutamate residue that
-  initiates catalysis by abstracting the substrate alpha-hydrogen as H+ is located at position 376
-  (mature MCADH numbering) on loop JK in medium chain acyl-CoA dehydrogenase (MCADH)"].
+  LCAD/IVD have Glu255 on helix G. [source: PMID:8823175 "The catalytically essential glutamate residue that initiates catalysis by abstracting the substrate alpha-hydrogen as H+ is located at position 376 (mature MCADH numbering) on loop JK in medium chain acyl-CoA dehydrogenase (MCADH)"].
 - FAD is the bound cofactor; the WT enzyme "is a yellow protein due to the content of stoichiometric FAD"
   [PMID:1970566]. UniProt COFACTOR: FAD. Each subunit contains 1 mol FAD [PMID:3597357].
 
 ## Oligomeric state and location
 
-- Soluble homotetramer. [PMID:3597357 "indicating a homotetrameric structure"] (native MW ~178,000;
+- Soluble homotetramer. [source: PMID:3597357 "indicating a homotetrameric structure"] (native MW ~178,000;
   subunit ~44,000). UniProt SUBUNIT: "Homotetramer". Maier et al. confirm recombinant human MCAD elutes
-  as a tetramer: [PMID:19224950 "Wild-type MCAD was eluted in the tetrameric form with an almost
-  negligible amount of aggregates"].
+  as a tetramer: [source: PMID:19224950 "Wild-type MCAD was eluted in the tetrameric form with an almost negligible amount of aggregates"].
 - Mitochondrial matrix. [UniProt P11310 SUBCELLULAR LOCATION "Mitochondrion matrix" ECO:...PubMed:16020546].
   N.B. PMID:16020546 is the ACAD9 paper; it reports MCAD localization context only indirectly. UniProt
   cites PubMed:16020546 for the matrix location of MCAD. Mature protein after cleavage of a 25-aa transit peptide.
 - GOA also has a "mitochondrial membrane" IDA (PMID:16020546) and a sperm-nucleus HDA (PMID:21630459) and
-  an "axon" IDA (PMID:21237683). The axon call reflects neuronal expression: [PMID:21237683 "MCAD in the
-  molecular layer and axons of specific neurons"]. The nucleus HDA is from a sperm-nucleus proteome whose
+  an "axon" IDA (PMID:21237683). The axon call reflects neuronal expression: [source: PMID:21237683 "MCAD in the molecular layer and axons of specific neurons"]. The nucleus HDA is from a sperm-nucleus proteome whose
   isolation explicitly removed mitochondria; for a matrix FAO enzyme this is best treated as contaminant /
-  non-core. [PMID:21630459 "sperm nuclei were obtained through CTAB treatment and isolated to over 99.9%
-  purity without any tail fragments, acrosome or mitochondria"].
+  non-core. [source: PMID:21630459 "sperm nuclei were obtained through CTAB treatment and isolated to over 99.9% purity without any tail fragments, acrosome or mitochondria"].
 
 ## ETF as physiological electron acceptor
 
@@ -55,25 +49,19 @@ electron-transfer flavoprotein (ETF).
   respiratory chain via ETF-ubiquinone oxidoreductase" ECO:...PubMed:15159392, PubMed:25416781].
 - METTL20/ETFbeta-KMT methylation of ETFbeta reduces electron transfer FROM MCAD; this is a regulatory
   observation about ETFbeta, used by GOA to support MCAD's FAO process annotation.
-  [PMID:25416781 "METTL20-mediated methylation of ETFβ in vitro reduced its ability to receive electrons
-  from the medium chain acyl-CoA dehydrogenase and the glutaryl-CoA dehydrogenase"].
+  [source: PMID:25416781 "METTL20-mediated methylation of ETFβ in vitro reduced its ability to receive electrons from the medium chain acyl-CoA dehydrogenase and the glutaryl-CoA dehydrogenase"].
 
 ## Disease (MCAD deficiency, ACADMD; MIM 201450)
 
 - Most common inherited FAO disorder; common mutation c.985A>G (K304E precursor numbering; K329E by mature
-  pre-cleavage convention used in older papers). [PMID:2393404 "A single A to G nucleotide replacement which
-  resulted in lysine329-to-glutamic acid329 substitution of the MCAD protein was identified in all cultures
-  ... this point mutation was present in 91% (31 of 34) of mutant MCAD alleles"].
+  pre-cleavage convention used in older papers). [source: PMID:2393404 "A single A to G nucleotide replacement which resulted in lysine329-to-glutamic acid329 substitution of the MCAD protein was identified in all cultures ... this point mutation was present in 91% (31 of 34) of mutant MCAD alleles"].
 - Mechanism is protein misfolding / impaired tetramer assembly with loss of function.
-  [PMID:1902818 "mutant MCAD, which was demonstrated to be inactive, probably because of the inability to
-  form active tetrameric MCAD"]; [PMID:19224950 "results substantiate the hypothesis of protein misfolding
-  with loss-of-function being the common molecular basis in MCADD"].
+  [source: PMID:1902818 "mutant MCAD, which was demonstrated to be inactive, probably because of the inability to form active tetrameric MCAD"]; [source: PMID:19224950 "results substantiate the hypothesis of protein misfolding with loss-of-function being the common molecular basis in MCADD"].
 
 ## Physiology: carnitine, exercise
 
 - MCADD patients accumulate octanoylcarnitine; they can upregulate carnitine biosynthesis during exercise.
-  [PMID:16972171 "Our results suggest that MCADD patients are able to increase carnitine biosynthesis during
-  exercise to compensate for carnitine losses"]. This is an indirect, secondary metabolic consequence of
+  [source: PMID:16972171 "Our results suggest that MCADD patients are able to increase carnitine biosynthesis during exercise to compensate for carnitine losses"]. This is an indirect, secondary metabolic consequence of
   MCAD deficiency (acylcarnitine handling), NOT evidence that MCAD itself carries out carnitine biosynthesis;
   the IMP carnitine-process annotations (GO:0045329 carnitine biosynthetic process, GO:0019254 carnitine
   metabolic process CoA-linked) are downstream/indirect and should be demoted from core.

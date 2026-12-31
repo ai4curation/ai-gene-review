@@ -14,19 +14,19 @@ ER-membrane enzyme of the post-lanosterol cholesterol biosynthesis pathway.
 - Catalyzes isomerisation of the Delta(8) double bond of sterol intermediates to Delta(7):
   zymostenol -> lathosterol (modified Kandutsch-Russell) and zymosterol ->
   cholesta-7,24-dien-3beta-ol (Bloch pathway).
-  [PMID:8798407 "This endoplasmic reticulum-resident membrane protein catalyzes the conversion of delta8-sterols to their corresponding delta7-isomers"]
+  [source: PMID:8798407 "This endoplasmic reticulum-resident membrane protein catalyzes the conversion of delta8-sterols to their corresponding delta7-isomers"]
 - Activity demonstrated by heterologous yeast complementation of erg2 deficiency and by
   Ala-scanning mutagenesis identifying catalytic residues (H77, E81, E123, T126, N194, W197).
-  [PMID:9894009 "The human emopamil binding protein (hEBP) exhibits sterol Delta8-Delta7 isomerase activity (EC 5.3.3.5)"]
+  [source: PMID:9894009 "The human emopamil binding protein (hEBP) exhibits sterol Delta8-Delta7 isomerase activity (EC 5.3.3.5)"]
 - 4 predicted transmembrane helices; EXPERA domain (PROSITE PS51751); EBP family.
 - Localises to ER membrane and nuclear envelope; redistributes to cytoplasmic vesicles at
-  mitosis. [PMID:10406945 "hSI and SR-BP-1 were associated with the endoplasmic reticulum and with the outer and inner membranes of the nuclear envelope"; "delocalized during the cell cycle at the mitosis step when the nuclear membranes disappeared"]
+  mitosis. [source: PMID:10406945 "hSI and SR-BP-1 were associated with the endoplasmic reticulum and with the outer and inner membranes of the nuclear envelope"] [source: PMID:10406945 "delocalized during the cell cycle at the mitosis step when the nuclear membranes disappeared"]
 
 ## Disease
 
 - CDPX2 (X-linked dominant chondrodysplasia punctata / Conradi-Hunermann-Happle syndrome):
   loss of isomerase activity; accumulation of 8-dehydrocholesterol and 8(9)-cholestenol.
-  [PMID:10391219 "defects in sterol-delta8-isomerase cause CDPX2 and suggest a role for sterols in bone development"]
+  [source: PMID:10391219 "defects in sterol-delta8-isomerase cause CDPX2 and suggest a role for sterols in bone development"]
   [PMID:10391218 delta8-delta7 sterol isomerase = Ebp mutated in tattered mouse / CDPX2]
 - MEND syndrome (hypomorphic hemizygous male variants), from UniProt DISEASE.
 
@@ -34,7 +34,7 @@ ER-membrane enzyme of the post-lanosterol cholesterol biosynthesis pathway.
 
 EBP is a component of the microsomal antiestrogen binding site (AEBS), a hetero-oligomeric
 complex with DHCR7, that carries cholesterol-5,6-epoxide hydrolase (ChEH) activity.
-[PMID:20615952 "The AEBS, a hetero-oligomeric complex composed of 3beta-hydroxysterol-Delta8-Delta7-isomerase (D8D7I) and ... cholesterol-5,6-epoxide hydrolase (ChEH)"]
+[source: PMID:20615952 "The AEBS, a hetero-oligomeric complex composed of 3beta-hydroxysterol-Delta8-Delta7-isomerase (D8D7I) and ... cholesterol-5,6-epoxide hydrolase (ChEH)"]
 UniProt notes: "The precise role of each component of this complex has not been described yet."
 So GO:0033963 cholesterol-5,6-oxide hydrolase activity is a genuine (complex-level, tamoxifen/AEBS)
 activity but is not the isomerase's own core catalytic function -> KEEP_AS_NON_CORE.

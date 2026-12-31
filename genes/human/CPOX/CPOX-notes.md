@@ -15,7 +15,7 @@ propionate side chains on rings A and B of coproporphyrinogen III to vinyl group
 protoporphyrinogen IX. Reaction (RHEA:18257): coproporphyrinogen III + O2 + 2 H+ ->
 protoporphyrinogen IX + 2 CO2 + 2 H2O.
 
-- [PMID:8159699 "Coproporphyrinogen oxidase (EC 1.3.3.3) catalyzes the sixth step in the heme biosynthetic pathway, the oxidation of coproporphyrinogen III to protoporphyrinogen IX"] — cloning + functional expression in E. coli gave a "17-fold increase in coproporphyrinogen activity over endogenous activity" (EXP evidence for MF).
+- [source: PMID:8159699 "Coproporphyrinogen oxidase (EC 1.3.3.3) catalyzes the sixth step in the heme biosynthetic pathway, the oxidation of coproporphyrinogen III to protoporphyrinogen IX"] — cloning + functional expression in E. coli gave a "17-fold increase in coproporphyrinogen activity over endogenous activity" (EXP evidence for MF).
 - UniProt FUNCTION: "Catalyzes the aerobic oxidative decarboxylation of propionate groups of rings A and B of coproporphyrinogen-III to yield the vinyl groups in protoporphyrinogen-IX and participates to the sixth step in the heme biosynthetic pathway."
 - Human enzyme is uniquely **oxygen-dependent** (aerobic CPO family); anaerobes use HemN (radical-SAM, unrelated).
 
@@ -23,14 +23,14 @@ protoporphyrinogen IX + 2 CO2 + 2 H2O.
 
 Mitochondrial **intermembrane space**, associated with the inner membrane. Human localization
 to the IMS is inferred from the homologous rat enzyme (Reactome; UniProt ISS from Q3B7D0).
-- [PMID:8407975 "mammalian coproporphyrinogen oxidase is mitochondrial enzyme"] — activity mainly in mitochondria of transfected cells.
+- [source: PMID:8407975 "mammalian coproporphyrinogen oxidase is mitochondrial enzyme"] — activity mainly in mitochondria of transfected cells.
 - HPA IDA (GO_REF:0000052) and mitochondrial-proteome MS (PMID:34800366) both place it in mitochondrion.
 
 ## Structure / subunit
 
 Functions as a **homodimer**. Crystal structure (PDB 2AEX, 1.58 Å) solved; metal- and
 cofactor-independent mechanism.
-- [PMID:16176984 "In the biologically active dimer (K(D) = 5 x 10(-7) M), one monomer rotates relative to the second by approximately 40 degrees"] — IDA for protein homodimerization; residues 392–418 (exon 6) needed for dimerization; K404E harderoporphyria mutation impairs 2nd decarboxylation cycle.
+- [source: PMID:16176984 "In the biologically active dimer (K(D) = 5 x 10(-7) M), one monomer rotates relative to the second by approximately 40 degrees"] — IDA for protein homodimerization; residues 392–418 (exon 6) needed for dimerization; K404E harderoporphyria mutation impairs 2nd decarboxylation cycle.
 
 ## Disease
 

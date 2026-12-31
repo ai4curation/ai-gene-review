@@ -19,23 +19,23 @@ efficiently, Mn2+) as cofactor.
 ## Key provenance (verbatim quotes)
 
 ### Dual specificity / final Kennedy step (PMID:10191259, Henneberry & McMaster 1999; abstract-only)
-- [PMID:10191259 "Cholinephosphotransferase catalyses the final step in the synthesis of phosphatidylcholine (PtdCho) via the Kennedy pathway by the transfer of phosphocholine from CDP-choline to diacylglycerol."]
-- [PMID:10191259 "Ethanolaminephosphotransferase catalyses an analogous reaction with CDP-ethanolamine as the phosphobase donor for the synthesis of phosphatidylethanolamine (PtdEtn)."]
-- [PMID:10191259 "In vitro, hCEPT1p displayed broad substrate specificity, utilizing both CDP-choline and CDP-ethanolamine as phosphobase donors to a broad range of diacylglycerols, resulting in the synthesis of both PtdCho and PtdEtn."]
-- [PMID:10191259 "In vivo, S. cerevisiae cells (HJ091, cpt1::LEU2 ept1-) expressing hCEPT1 efficiently incorporated both radiolabelled choline and ethanolamine into phospholipids"]
-- 416 aa; ubiquitously expressed: [PMID:10191259 "Northern blot analysis revealed one hCEPT1 2.3 kb transcript that was ubiquitous"]
+- [source: PMID:10191259 "Cholinephosphotransferase catalyses the final step in the synthesis of phosphatidylcholine (PtdCho) via the Kennedy pathway by the transfer of phosphocholine from CDP-choline to diacylglycerol."]
+- [source: PMID:10191259 "Ethanolaminephosphotransferase catalyses an analogous reaction with CDP-ethanolamine as the phosphobase donor for the synthesis of phosphatidylethanolamine (PtdEtn)."]
+- [source: PMID:10191259 "In vitro, hCEPT1p displayed broad substrate specificity, utilizing both CDP-choline and CDP-ethanolamine as phosphobase donors to a broad range of diacylglycerols, resulting in the synthesis of both PtdCho and PtdEtn."]
+- [source: PMID:10191259 "In vivo, S. cerevisiae cells (HJ091, cpt1::LEU2 ept1-) expressing hCEPT1 efficiently incorporated both radiolabelled choline and ethanolamine into phospholipids"]
+- 416 aa; ubiquitously expressed: [source: PMID:10191259 "Northern blot analysis revealed one hCEPT1 2.3 kb transcript that was ubiquitous"]
 - Note: this abstract states "seven membrane-spanning domains" (the 2023 cryo-EM structure PMID:37137909 revises this to 10 TMs per protomer).
 
 ### CEPT1 vs CPT1 (dual vs choline-only) (PMID:10893425, Henneberry et al. 2000; abstract-only)
-- CPT1 (a paralog) is choline-specific; CEPT1 is dual-specificity: [PMID:10893425 "This contrasted with our previously cloned human choline/ethanolaminephosphotransferase cDNA that was demonstrated to code for a dual specificity choline/ethanolaminephosphotransferase."]
-- This paper is the primary source for the 1-alkenyl/alkyl-acylglycerol choline phosphotransferase (platelet-activating-factor precursor) activities: [PMID:10893425 "their capacity to synthesize platelet-activating factor and platelet-activating factor precursor."]
+- CPT1 (a paralog) is choline-specific; CEPT1 is dual-specificity: [source: PMID:10893425 "This contrasted with our previously cloned human choline/ethanolaminephosphotransferase cDNA that was demonstrated to code for a dual specificity choline/ethanolaminephosphotransferase."]
+- This paper is the primary source for the 1-alkenyl/alkyl-acylglycerol choline phosphotransferase (platelet-activating-factor precursor) activities: [source: PMID:10893425 "their capacity to synthesize platelet-activating factor and platelet-activating factor precursor."]
 
 ### Subcellular localization — ER + nuclear membrane, NOT Golgi (PMID:12221122, Henneberry et al. 2002; abstract-only)
-- CEPT1 makes both PC and PE; CPT1 is Golgi and choline-only: [PMID:12221122 "CEPT1 transfers a phosphobase from either CDP-choline or CDP-ethanolamine to diacylglycerol to synthesize both phosphatidylcholine and phosphatidylethanolamine, whereas CPT1 synthesizes phosphatidylcholine exclusively."]
-- Localization: [PMID:12221122 "brefeldin A treatment relocalizes CPT1, but not CEPT1, implying CPT1 is found in the Golgi."]
-- [PMID:12221122 "confirmed that CPT1 was found in the Golgi and CEPT1 was found in both the endoplasmic reticulum and nuclear membranes."]
-- Residue Gly156 governs dual specificity; residues 214–228 helix positions the catalytic site: [PMID:12221122 "This pinpointed glycine 156 within the catalytic motif as being responsible for the dual CDP-alcohol specificity of CEPT1"]
-- UniProt confirms location: [file:human/CEPT1/CEPT1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"] and "Nucleus membrane ... Multi-pass membrane protein".
+- CEPT1 makes both PC and PE; CPT1 is Golgi and choline-only: [source: PMID:12221122 "CEPT1 transfers a phosphobase from either CDP-choline or CDP-ethanolamine to diacylglycerol to synthesize both phosphatidylcholine and phosphatidylethanolamine, whereas CPT1 synthesizes phosphatidylcholine exclusively."]
+- Localization: [source: PMID:12221122 "brefeldin A treatment relocalizes CPT1, but not CEPT1, implying CPT1 is found in the Golgi."]
+- [source: PMID:12221122 "confirmed that CPT1 was found in the Golgi and CEPT1 was found in both the endoplasmic reticulum and nuclear membranes."]
+- Residue Gly156 governs dual specificity; residues 214–228 helix positions the catalytic site: [source: PMID:12221122 "This pinpointed glycine 156 within the catalytic motif as being responsible for the dual CDP-alcohol specificity of CEPT1"]
+- UniProt confirms location: [source: file:human/CEPT1/CEPT1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"] and "Nucleus membrane ... Multi-pass membrane protein".
 
 **Interpretation for the Golgi IBA annotation (GO:0005794):** the definitive human localization
 study (PMID:12221122) explicitly shows CEPT1 is NOT in the Golgi (brefeldin A does not
@@ -44,16 +44,16 @@ phylogenetic/orthology inference driven partly by fly (FBgn0031948) and mouse or
 is retained as non-core, flagged as contradicted for human by direct evidence.
 
 ### Cryo-EM structure & mechanism (PMID:37137909, Wang et al. 2023; FULL TEXT available)
-- Final step of PC/PE synthesis, dual specificity: [PMID:37137909 "Choline/ethanolamine phosphotransferase 1 (CEPT1) catalyzes the last step of the biosynthesis of PC and PE in the Kennedy pathway by transferring the substituted phosphate group from CDP-choline/ethanolamine to diacylglycerol."]
-- Dimer, 10 TMs per protomer: [PMID:37137909 "CEPT1 is a dimer with 10 transmembrane segments (TMs) in each protomer."]
-- Cofactor Mg2+ (Mn2+ ~50%): [PMID:37137909 "the enzymatic activity was nearly abolished when other divalent cations were added instead of Mg2+, except Mn2+; with the addition of Mn2+, the enzyme maintained approximately 50% of the activity"]
-- CDP-choline preferred over CDP-ethanolamine (~2x): [PMID:37137909 "CMP release was approximately doubled when CDP-choline was used as the substrate compared with CDP-ethanolamine"]
-- Catalytic aspartate D154 essential: [PMID:37137909 "Substitution of one conserved aspartate in the CDP-binding motif with alanine (D154A) completely abolished the enzymatic activity."]
-- DAG required (no CMP release without it): [PMID:37137909 "No CMP release was detected in the absence of DAG, confirming that CMP was not produced by the hydrolysis of CDP-choline"]
+- Final step of PC/PE synthesis, dual specificity: [source: PMID:37137909 "Choline/ethanolamine phosphotransferase 1 (CEPT1) catalyzes the last step of the biosynthesis of PC and PE in the Kennedy pathway by transferring the substituted phosphate group from CDP-choline/ethanolamine to diacylglycerol."]
+- Dimer, 10 TMs per protomer: [source: PMID:37137909 "CEPT1 is a dimer with 10 transmembrane segments (TMs) in each protomer."]
+- Cofactor Mg2+ (Mn2+ ~50%): [source: PMID:37137909 "the enzymatic activity was nearly abolished when other divalent cations were added instead of Mg2+, except Mn2+; with the addition of Mn2+, the enzyme maintained approximately 50% of the activity"]
+- CDP-choline preferred over CDP-ethanolamine (~2x): [source: PMID:37137909 "CMP release was approximately doubled when CDP-choline was used as the substrate compared with CDP-ethanolamine"]
+- Catalytic aspartate D154 essential: [source: PMID:37137909 "Substitution of one conserved aspartate in the CDP-binding motif with alanine (D154A) completely abolished the enzymatic activity."]
+- DAG required (no CMP release without it): [source: PMID:37137909 "No CMP release was detected in the absence of DAG, confirming that CMP was not produced by the hydrolysis of CDP-choline"]
 - Note: the paper's title/abstract foreground PC (CDP-choline) because CDP-choline was used in all assays; both PC and PE production are established here and by PMID:10191259. Hence GO:0004307 (ethanolaminephosphotransferase) IDA is separately from PMID:10191259.
 
 ### Cofactor (UniProt)
-- [file:human/CEPT1/CEPT1-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"] and Mn(2+) alternative — supports metal ion binding (GO:0046872, present in UniProt DR but not in GOA TSV; not among the 31 GOA annotations).
+- [source: file:human/CEPT1/CEPT1-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"] and Mn(2+) alternative — supports metal ion binding (GO:0046872, present in UniProt DR but not in GOA TSV; not among the 31 GOA annotations).
 
 ## Interactions (PMID:32296183 — HuRI reference interactome)
 - GOA seeds two IPI "protein binding" (GO:0005515) annotations from the HuRI binary

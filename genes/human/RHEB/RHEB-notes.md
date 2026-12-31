@@ -14,13 +14,9 @@ Sources read:
 - No PubMed searches were run.
 
 Key findings:
-- Core: allosteric activator of mTORC1 [PMID:29236692 "RHEB binds to mTOR distally from the kinase active site, yet
-  causes a global conformational change that allosterically realigns active-site residues, accelerating
-  catalysis."].
-- Low intrinsic GTPase activity, accelerated by TSC2 [PMID:22819219 "Rheb, an activator of mammalian target of
-  rapamycin (mTOR), displays low intrinsic GTPase activity favoring the biologically activated, GTP-bound state."].
-- Lysosomal pool [PMID:24529379 "We demonstrate that insulin stimulates acute dissociation of the TSC complex from the lysosomal
-  surface, where subpopulations of Rheb and mTORC1 reside."]; Golgi, ER and cytosolic (PDE6D-bound) pools kept as non-core.
+- Core: allosteric activator of mTORC1 [source: PMID:29236692 "RHEB binds to mTOR distally from the kinase active site, yet causes a global conformational change that allosterically realigns active-site residues, accelerating catalysis."].
+- Low intrinsic GTPase activity, accelerated by TSC2 [source: PMID:22819219 "Rheb, an activator of mammalian target of rapamycin (mTOR), displays low intrinsic GTPase activity favoring the biologically activated, GTP-bound state."].
+- Lysosomal pool [source: PMID:24529379 "We demonstrate that insulin stimulates acute dissociation of the TSC complex from the lysosomal surface, where subpopulations of Rheb and mTORC1 reside."]; Golgi, ER and cytosolic (PDE6D-bound) pools kept as non-core.
 
 Decisions worth a second look:
 - Protein kinase activator activity (IDA) MODIFY to protein serine/threonine kinase activator activity.

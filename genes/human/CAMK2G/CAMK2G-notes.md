@@ -15,14 +15,11 @@ No deep-research provider was available in this environment, so the search was d
 ## Findings
 
 - Kinase and CaM binding: all four isoforms are dodecamers; gamma has the highest CaM
-  affinity [PMID:14722083 "the rank order of CaM binding affinity (gamma > beta > delta > alpha)"].
-- Neurodevelopment: [PMID:30184290 "We found that knockdown of CAMK2G results in inappropriate
-  precocious neuronal maturation."] The ID variant p.Arg292Pro is a gain of function.
-- CaM shuttle: [PMID:25303525 "whereas γCaMKII operates as a carrier, not as a kinase"];
-  [PMID:29934532 "elimination of γCaMKII prevents activity-dependent expression of key genes
-  (BDNF, c-Fos, Arc), inhibits persistent synaptic strengthening, and impairs spatial memory in vivo"].
-- STAT1: [PMID:11972023 "These results indicate that there is a specific interaction between
-  Stat1 and the ubiquitous members of the CaMKII family, i.e., CaMKIIγ/δ."] The GO-CAM built
+  affinity [source: PMID:14722083 "the rank order of CaM binding affinity (gamma > beta > delta > alpha)"].
+- Neurodevelopment: [source: PMID:30184290 "We found that knockdown of CAMK2G results in inappropriate precocious neuronal maturation."] The ID variant p.Arg292Pro is a gain of function.
+- CaM shuttle: [source: PMID:25303525 "whereas γCaMKII operates as a carrier, not as a kinase"];
+  [source: PMID:29934532 "elimination of γCaMKII prevents activity-dependent expression of key genes (BDNF, c-Fos, Arc), inhibits persistent synaptic strengthening, and impairs spatial memory in vivo"].
+- STAT1: [source: PMID:11972023 "These results indicate that there is a specific interaction between Stat1 and the ubiquitous members of the CaMKII family, i.e., CaMKIIγ/δ."] The GO-CAM built
   from this paper, `gocams/62b4ffe300004489/62b4ffe300004489-src.yaml`, has its kinase node
   (activity 62b4ffe300004580) enabled by CAMK2A (UniProtKB:Q9UQM7). That is recorded in this
   review as a WRONG_GENE_PRODUCT source defect (resource GO_CAM) on the GO:0042501 NEW row. (A

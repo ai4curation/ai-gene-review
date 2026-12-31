@@ -10,46 +10,46 @@ which functions are ancestral and which are animal recruitments.
 ## Molecular function
 
 - **Beta-catenin / plakoglobin binding (N-terminal domain).** Direct binding:
-  [PMID:7890674 "the amino-terminal half independently binds alpha-catenin"];
-  [PMID:7890674 "Plakoglobin, also known as gamma-catenin, directly binds to both APC and alpha-catenin"];
+  [source: PMID:7890674 "the amino-terminal half independently binds alpha-catenin"];
+  [source: PMID:7890674 "Plakoglobin, also known as gamma-catenin, directly binds to both APC and alpha-catenin"];
   the plakoglobin site maps to its first armadillo repeat
-  [PMID:7650039 "the alpha-catenin-binding region maps within the first repeat"].
+  [source: PMID:7650039 "the alpha-catenin-binding region maps within the first repeat"].
 - **Not a direct cadherin or APC binder.** Alpha-catenin reaches cadherin through
-  beta-catenin [PMID:16184169 "the cytoplasmic domain binds beta-catenin, which then recruits alpha-catenin"]
+  beta-catenin [source: PMID:16184169 "the cytoplasmic domain binds beta-catenin, which then recruits alpha-catenin"]
   and APC through beta-catenin
-  [PMID:7890674 "alpha-Catenin cannot directly bind APC but associates with it by binding to beta-catenin"].
+  [source: PMID:7890674 "alpha-Catenin cannot directly bind APC but associates with it by binding to beta-catenin"].
   So the cadherin binding rows (IPI/HDA/IEA) are marked over-annotated, not removed.
 - **Monomer/dimer switch** (mouse protein, in vitro):
-  [PMID:16325583 "Monomeric alpha-catenin binds more strongly to E-cadherin-beta-catenin, whereas the dimer preferentially binds actin filaments."];
-  [PMID:16325583 "alpha-catenin directly regulates actin-filament organization by suppressing Arp2/3-mediated actin polymerization"].
+  [source: PMID:16325583 "Monomeric alpha-catenin binds more strongly to E-cadherin-beta-catenin, whereas the dimer preferentially binds actin filaments."];
+  [source: PMID:16325583 "alpha-catenin directly regulates actin-filament organization by suppressing Arp2/3-mediated actin polymerization"].
   The complex does not bind actin in solution
-  [PMID:16325582 "alpha-catenin does not interact with actin filaments and the E-cadherin-beta-catenin complex simultaneously"].
+  [source: PMID:16325582 "alpha-catenin does not interact with actin filaments and the E-cadherin-beta-catenin complex simultaneously"].
   Human alpha-catenin crystallizes as an asymmetric homodimer
-  [PMID:23292143 "α-catenin forms an asymmetric dimer where the four-helix bundle domains of each subunit engage in distinct intermolecular interactions"].
+  [source: PMID:23292143 "α-catenin forms an asymmetric dimer where the four-helix bundle domains of each subunit engage in distinct intermolecular interactions"].
 - **Force-dependent F-actin binding (catch bond):**
-  [PMID:25359979 "the minimal cadherin-catenin complex formed stable bonds with an actin filament under force"];
-  [PMID:25359979 "Bond dissociation kinetics can be explained by a catch-bond model in which force shifts the bond from a weakly to a strongly bound state."].
+  [source: PMID:25359979 "the minimal cadherin-catenin complex formed stable bonds with an actin filament under force"];
+  [source: PMID:25359979 "Bond dissociation kinetics can be explained by a catch-bond model in which force shifts the bond from a weakly to a strongly bound state."].
 - **Vinculin binding (M domain):**
-  [PMID:9700171 "All these results indicate that αE-catenin can directly bind to the head domain of vinculin at the 326–509 domain."];
+  [source: PMID:9700171 "All these results indicate that αE-catenin can directly bind to the head domain of vinculin at the 326–509 domain."];
   needed for the apical junctional complex
-  [PMID:9700171 "the alphaE-catenin-vinculin interaction plays a role in the assembly of the apical junctional complex in epithelia"].
+  [source: PMID:9700171 "the alphaE-catenin-vinculin interaction plays a role in the assembly of the apical junctional complex in epithelia"].
 - **Other junctional adaptor partners** (no specific GO binding terms, so the
   generic protein binding rows were removed):
-  - EPLIN [PMID:18093941 "an actin-binding protein, couples with alpha-catenin and, in turn, links the cadherin-catenin complex to F-actin"]
-  - centralspindlin and ECT2 [PMID:22750944 "We therefore conclude that α-catenin serves as a cortical anchor for centralspindlin at the zonula adherens, to thereby support the Ect2-Rho signalling pathway."]
-  - CAP350 [PMID:25764135 "A two-hybrid screen for centrosomal protein partners revealed a consistent high-confidence interaction of CAP350 with the adhesion protein α-catenin."]
-  - IkappaB-alpha in E-cadherin-negative basal-like breast cancer cells [PMID:24509793 "Mechanistically, α-catenin interacts with the IκBα protein, and stabilizes IκBα by inhibiting its ubiquitylation and its association with the proteasome."]
+  - EPLIN [source: PMID:18093941 "an actin-binding protein, couples with alpha-catenin and, in turn, links the cadherin-catenin complex to F-actin"]
+  - centralspindlin and ECT2 [source: PMID:22750944 "We therefore conclude that α-catenin serves as a cortical anchor for centralspindlin at the zonula adherens, to thereby support the Ect2-Rho signalling pathway."]
+  - CAP350 [source: PMID:25764135 "A two-hybrid screen for centrosomal protein partners revealed a consistent high-confidence interaction of CAP350 with the adhesion protein α-catenin."]
+  - IkappaB-alpha in E-cadherin-negative basal-like breast cancer cells [source: PMID:24509793 "Mechanistically, α-catenin interacts with the IκBα protein, and stabilizes IκBα by inhibiting its ubiquitylation and its association with the proteasome."]
 - **PDZ fragmentomics rows (PMID:36115835, 21 rows).** These are PDZ-domain AP-MS
   hits. CTNNA1 has no known PDZ-binding motif, and the authors note that
   cadherin-complex proteins co-purify via beta-catenin's PBM
-  [PMID:36115835 "E-cadherin and GIT1 proteins, both repeatedly identified by our PDZ-AP-MS assays, do not have any identifiable C-terminal PBM; they probably indirectly co-precipitate via their respective partners β-catenin (CTNNB1) and β-Pix (ARHGEF7)"].
+  [source: PMID:36115835 "E-cadherin and GIT1 proteins, both repeatedly identified by our PDZ-AP-MS assays, do not have any identifiable C-terminal PBM; they probably indirectly co-precipitate via their respective partners β-catenin (CTNNB1) and β-Pix (ARHGEF7)"].
   Removed as generic protein binding; PDZ domain binding was not proposed.
 
 ## Isoforms
 
 The N-terminally truncated neural isoform 3 (CTNNA1b) lacks the beta-catenin
 binding domain yet is at the membrane
-[PMID:21708131 "N-terminally truncated CTNNA1 and CTNNA2 proteins lacking the β-catenin interaction domain are produced from these alternative CTNNA mRNAs"].
+[source: PMID:21708131 "N-terminally truncated CTNNA1 and CTNNA2 proteins lacking the β-catenin interaction domain are produced from these alternative CTNNA mRNAs"].
 
 ## GO-CAM
 
@@ -78,25 +78,25 @@ suggested questions).
 ## Premetazoan / evolutionary context
 
 - VIN family proteins predate animals
-  [PMID:29880641 "VIN proteins link actin filaments to membrane proteins at the plasma membrane and are found in all animals and their close outgroups (choanoflagellates, chytridomycetes, apusozoa, amoebozoa)"];
-  [PMID:29880641 "homologs of the vinculin/α-catenin family are widespread in eukaryotes including the social amoeba Dictyostelium discoideum"].
+  [source: PMID:29880641 "VIN proteins link actin filaments to membrane proteins at the plasma membrane and are found in all animals and their close outgroups (choanoflagellates, chytridomycetes, apusozoa, amoebozoa)"];
+  [source: PMID:29880641 "homologs of the vinculin/α-catenin family are widespread in eukaryotes including the social amoeba Dictyostelium discoideum"].
 - Sponges already have a distinct alpha-catenin
-  [PMID:29880641 "Op α-catenin grouped with other animal α-catenin sequences"];
+  [source: PMID:29880641 "Op α-catenin grouped with other animal α-catenin sequences"];
   animal alpha-catenins share beta-catenin and actin binding
-  [PMID:29880641 "but all α-catenins characterized to date bind β-catenin and F-actin at the AJ and developmental disruption of α-catenin leads to morphological abnormalities and death"].
+  [source: PMID:29880641 "but all α-catenins characterized to date bind β-catenin and F-actin at the AJ and developmental disruption of α-catenin leads to morphological abnormalities and death"].
   Sponge vinculin binds talin but not a beta-catenin peptide
-  [PMID:29880641 "Moreover, Op vinculin bound talin but not β-catenin"].
+  [source: PMID:29880641 "Moreover, Op vinculin bound talin but not β-catenin"].
   So in sponges the beta-catenin interface already looks alpha-catenin-specific.
   Sponge alpha-catenin itself was not tested.
 - **Dictyostelium (non-animal, aggregative multicellularity).** PMID:21393547
   (Dickinson, Nelson & Weis 2011 Science; PubMed-verified, fetched with
   `just fetch-pmid`, read):
-  - [PMID:21393547 "Although D. discoideum lacks a cadherin homolog"]
-  - [PMID:21393547 "we identify an α-catenin ortholog that binds a β-catenin-related protein"]
-  - F-actin co-sedimentation [PMID:21393547 "High-speed pelleting assay demonstrating binding of 5 μM full-length (FL) or the isolated tail domain of Dd α-catenin to 5 μM F-actin."]
-  - [PMID:21393547 "Both proteins are essential for formation of the epithelium, polarized protein secretion and proper multicellular morphogenesis."]
-  - [PMID:21393547 "the role of the catenins in cell polarity predates the evolution of Wnt signaling and classical cadherins"]
-  - Follow-up, PMID:22902739: [PMID:22902739 "The polarity and morphology of the tip epithelium require an α-catenin ortholog and the β-catenin-related protein Aardvark that co-localize to the basolateral plasma membrane"].
+  - [source: PMID:21393547 "Although D. discoideum lacks a cadherin homolog"]
+  - [source: PMID:21393547 "we identify an α-catenin ortholog that binds a β-catenin-related protein"]
+  - F-actin co-sedimentation [source: PMID:21393547 "High-speed pelleting assay demonstrating binding of 5 μM full-length (FL) or the isolated tail domain of Dd α-catenin to 5 μM F-actin."]
+  - [source: PMID:21393547 "Both proteins are essential for formation of the epithelium, polarized protein secretion and proper multicellular morphogenesis."]
+  - [source: PMID:21393547 "the role of the catenins in cell polarity predates the evolution of Wnt signaling and classical cadherins"]
+  - Follow-up, PMID:22902739: [source: PMID:22902739 "The polarity and morphology of the tip epithelium require an α-catenin ortholog and the β-catenin-related protein Aardvark that co-localize to the basolateral plasma membrane"].
 - Caveats: Dictyostelium is an amoebozoan. Its tip epithelium arose
   independently of animal multicellularity (aggregative, not clonal), so these
   data show the catenin module is older than animals. They do not show that it

@@ -9,27 +9,15 @@ sharing a term share a verdict.
 NLRP6 (PYPAF5, NALP6) is a cytosolic pattern recognition receptor of the NLRP family: pyrin domain
 (1–103), NACHT ATPase (196–513) with winged-helix and helical extensions, C-terminal leucine-rich
 repeats, and an intrinsically disordered poly-lysine stretch between the pyrin and NACHT domains
-(human K352–356; mouse K350–354) [file:human/NLRP6/NLRP6-uniprot.txt "The poly-Lys disordered region
-(352-356) mediates the formation of liquid-liquid phase separation (LLPS), an essential step for
-nucleation and formation of the NLRP6 inflammasome complex"]. It senses lipoteichoic acid from
-Gram-positive cell walls [PMID:30392956 "We find that lipoteichoic acid (LTA), a molecule produced by
-Gram-positive bacteria, binds and activates NLRP6."] and viral double-stranded RNA, the latter with
-the helicase DHX15 [PMID:34161762 "Mechanistically, DHX15 interacts with NLRP6 to trigger NLRP6
-inflammasome assembly and activation for inducing IL-18 secretion in IECs."].
+(human K352–356; mouse K350–354) [source: file:human/NLRP6/NLRP6-uniprot.txt "The poly-Lys disordered region (352-356) mediates the formation of liquid-liquid phase separation (LLPS), an essential step for nucleation and formation of the NLRP6 inflammasome complex"]. It senses lipoteichoic acid from
+Gram-positive cell walls [source: PMID:30392956 "We find that lipoteichoic acid (LTA), a molecule produced by Gram-positive bacteria, binds and activates NLRP6."] and viral double-stranded RNA, the latter with
+the helicase DHX15 [source: PMID:34161762 "Mechanistically, DHX15 interacts with NLRP6 to trigger NLRP6 inflammasome assembly and activation for inducing IL-18 secretion in IECs."].
 
 The mechanism that distinguishes NLRP6 from other sensors is ligand-driven phase separation
-[PMID:34678144 "NLRP6 undergoes liquid-liquid phase separation (LLPS) upon interaction with
-double-stranded RNA (dsRNA) in vitro and in cells, and an intrinsically disordered poly-lysine
-sequence (K350-354) of NLRP6 is important for multivalent interactions, phase separation, and
-inflammasome activation"]. Within the condensate the pyrin domain polymerises
-[PMID:30674671 "We show that NLRP6 PYD alone is able to self-assemble into filamentous structures
-accompanied by large conformational changes and can recruit the ASC adaptor using PYD-PYD
-interactions."] and ASC recruitment solidifies it [PMID:34678144 "Recruitment of ASC via helical
-assembly solidifies NLRP6 condensates, and ASC further recruits and activates caspase-1."]. In human
-barrier cells the effector is often caspase-4 [PMID:33377178 "After LPS priming, cytosolic
-Streptococcus mutans LTA triggered NLRP6-caspase 4 inflammasome activation."], while mouse
-macrophages recruit caspase-11 and caspase-1 [PMID:30392956 "In response to cytosolic LTA or infection
-with Listeria monocytogenes, NLRP6 recruited caspase-11 and caspase-1 via the adaptor ASC."].
+[source: PMID:34678144 "NLRP6 undergoes liquid-liquid phase separation (LLPS) upon interaction with double-stranded RNA (dsRNA) in vitro and in cells, and an intrinsically disordered poly-lysine sequence (K350-354) of NLRP6 is important for multivalent interactions, phase separation, and inflammasome activation"]. Within the condensate the pyrin domain polymerises
+[source: PMID:30674671 "We show that NLRP6 PYD alone is able to self-assemble into filamentous structures accompanied by large conformational changes and can recruit the ASC adaptor using PYD-PYD interactions."] and ASC recruitment solidifies it [source: PMID:34678144 "Recruitment of ASC via helical assembly solidifies NLRP6 condensates, and ASC further recruits and activates caspase-1."]. In human
+barrier cells the effector is often caspase-4 [source: PMID:33377178 "After LPS priming, cytosolic Streptococcus mutans LTA triggered NLRP6-caspase 4 inflammasome activation."], while mouse
+macrophages recruit caspase-11 and caspase-1 [source: PMID:30392956 "In response to cytosolic LTA or infection with Listeria monocytogenes, NLRP6 recruited caspase-11 and caspase-1 via the adaptor ASC."].
 
 ## Sources read
 
@@ -73,9 +61,7 @@ with Listeria monocytogenes, NLRP6 recruited caspase-11 and caspase-1 via the ad
   the first step of that pathway itself. Comparator: human NLRP1 carries `GO:0002221` (NAS,
   PMID:22258606), so the term is used for sensors of this family.
 - **NF-kappaB direction conflict.** `GO:0043124` (negative regulation, Compara from mouse) is kept as
-  non-core, with the opposite human result recorded [PMID:12387869 "Co-expression of PYPAF5 with ASC
-  results in a synergistic activation of NF-kappaB and the recruitment of PYPAF5 to punctate
-  structures in the cytoplasm."]. Raised as a question rather than resolved.
+  non-core, with the opposite human result recorded [source: PMID:12387869 "Co-expression of PYPAF5 with ASC results in a synergistic activation of NF-kappaB and the recruitment of PYPAF5 to punctate structures in the cytoplasm."]. Raised as a question rather than resolved.
 - **Compara transfers from mouse Q91WS2** (eighteen rows) are kept as peripheral with the doubt
   stated: the donor annotations were not read, so none is accepted as an established human function
   and none is removed.

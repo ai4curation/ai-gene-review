@@ -4,12 +4,12 @@
 `just deep-research-falcon human TULP3` first failed (falcon timed out at 600 s; perplexity-lite fallback unavailable in this environment). Re-run with `--timeout 2400` succeeded: see TULP3-deep-research-falcon.md.
 
 ## Summary of function
-- TULP3 binds IFT-A, which directs TULP3 into cilia [PMID:20889716 "We find that specific Tubby family proteins, notably Tubby-like protein 3 (TULP3), bind to the IFT-A complex."; "the IFT-A complex has a second role directing ciliary entry of TULP3"]; both IFT-A binding and phosphoinositide binding are needed for ciliary GPCR localization [PMID:20889716 "Both IFT-A and membrane phosphoinositide-binding properties of TULP3 are required for ciliary GPCR localization."].
-- General adaptor for integral membrane cargo [PMID:28154160 "the tubby family protein TULP3 functions as a general adapter for ciliary trafficking of structurally diverse integral membrane cargo"], three-step model: PI(4,5)P2-dependent capture, IFT-A delivery, release into PI(4,5)P2-deficient ciliary membrane.
-- Structure: TULP3 N-terminus binds IFT-A [PMID:36775821 "TULP3, the cargo adapter, interacts with IFT-A through its N-terminal region, and interface mutations disrupt cargo transport."].
-- Negative regulator of Hh in neural tube [PMID:20889716 "TULP3 and IFT-A proteins both negatively regulate Hedgehog signaling in the mouse embryo"].
-- Tubby domain binds PI(4,5)P2; Gq/PLC releases tubby/TULP3 to nucleus [PMID:11375483 "The localization of tubby-like protein 3 (TULP3) is similarly regulated."].
-- Reads ciliary phosphoinositides set by INPP5E [PMID:26305592 "Tulp3 reads out ciliary phosphoinositides to control ciliary protein localization, enabling Hh signaling."].
+- TULP3 binds IFT-A, which directs TULP3 into cilia [source: PMID:20889716 "We find that specific Tubby family proteins, notably Tubby-like protein 3 (TULP3), bind to the IFT-A complex."] [source: PMID:20889716 "the IFT-A complex has a second role directing ciliary entry of TULP3"]; both IFT-A binding and phosphoinositide binding are needed for ciliary GPCR localization [source: PMID:20889716 "Both IFT-A and membrane phosphoinositide-binding properties of TULP3 are required for ciliary GPCR localization."].
+- General adaptor for integral membrane cargo [source: PMID:28154160 "the tubby family protein TULP3 functions as a general adapter for ciliary trafficking of structurally diverse integral membrane cargo"], three-step model: PI(4,5)P2-dependent capture, IFT-A delivery, release into PI(4,5)P2-deficient ciliary membrane.
+- Structure: TULP3 N-terminus binds IFT-A [source: PMID:36775821 "TULP3, the cargo adapter, interacts with IFT-A through its N-terminal region, and interface mutations disrupt cargo transport."].
+- Negative regulator of Hh in neural tube [source: PMID:20889716 "TULP3 and IFT-A proteins both negatively regulate Hedgehog signaling in the mouse embryo"].
+- Tubby domain binds PI(4,5)P2; Gq/PLC releases tubby/TULP3 to nucleus [source: PMID:11375483 "The localization of tubby-like protein 3 (TULP3) is similarly regulated."].
+- Reads ciliary phosphoinositides set by INPP5E [source: PMID:26305592 "Tulp3 reads out ciliary phosphoinositides to control ciliary protein localization, enabling Hh signaling."].
 - Other reported roles (mouse, UniProt by similarity): lithocholic acid binding, SIRT1 activation, AMPK/TORC1 regulation; human TULP3-SIRT1 co-IP (PMID:35397207). Treated as non-core.
 
 ## Key decisions
