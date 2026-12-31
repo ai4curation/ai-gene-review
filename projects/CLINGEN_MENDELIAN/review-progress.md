@@ -10132,3 +10132,60 @@ if __name__ == '__main__':
     p, q, j = CONFIG['paths']
     print(json.dumps(verify(json.loads(Path(q).read_bytes()), Path(p).read_text(), Path(j).read_bytes(), Path(__file__).read_text()), indent=2))
 ```
+
+
+<a id="completion-checkpoint-795-2026-12-31-083932-utc"></a>
+
+## Completion checkpoint 795 (2026-12-31T08:39:32Z)
+
+The [AP3B2 review](https://github.com/ai4curation/ai-gene-review/pull/11234) brings the total to 795 of 2,876 genes, with 2,081 remaining. This records one existing acceptance. The review remains DRAFT and covers 25 current and three retired annotations.
+
+Neuronal AP-3 contributes to vesicle formation from endosomes. Four contexts remain undecided for neuronal beta3B. They concern endocytic uptake, NCAM-dependent presynaptic membrane retrieval, localization to clathrin-coated vesicle membranes and cargo loading into clathrin-coated vesicles. No molecular function was assigned.
+
+The [approval](https://github.com/ai4curation/ai-gene-review/pull/11234#pullrequestreview-6569209575) covers the reviewed head. The [PR build](https://github.com/ai4curation/ai-gene-review/actions/runs/52881045403) tested a provisional merge. The [queue build](https://github.com/ai4curation/ai-gene-review/actions/runs/52923904882) tested the [delivered commit](https://github.com/ai4curation/ai-gene-review/commit/215bc98ab737398635d522235b75d3125c8163d0). The queue tested the actual merge. Eleven files match the reviewed head byte for byte. The notes incorporate upstream citation formatting. All eight merged excerpts were checked against six sources.
+
+Run the following check from the repository root with the merge and its parent available locally.
+
+```python
+import hashlib, json, re, subprocess
+from pathlib import Path
+
+def read(rev, path):
+    return subprocess.check_output(['git', 'show', rev + ':' + str(path)])
+
+base = '215bc98ab737398635d522235b75d3125c8163d0'
+project = Path('projects/CLINGEN_MENDELIAN.md')
+queue = project.with_suffix('') / 'publication-queue.json'
+journal = queue.parent / 'review-progress.md'
+before = json.loads(read(base, queue))
+after = json.loads(queue.read_bytes())
+updates = after['completion_updates']
+assert updates[:200] == before['completion_updates']
+assert before['genes'] == after['genes']
+update = updates[200]
+assert update['counts']['completed'] == 795 and update['counts']['remaining'] == 2081
+assert update['completion_cutoff_main'] == base
+entry, = update['new_completed_genes']
+assert entry['gene'] == 'AP3B2'
+e = entry['durable_merge_evidence']
+assert e['actual_merge'] == e['tested_checkout'] == base
+assert e['required_merge_queue_build']['conclusion'] == 'success'
+assert e['exact_head_approval']['commit_id'] == e['reviewed_head']
+paths = subprocess.check_output(['git', 'diff', '--name-only', base + '^', base], text=True).splitlines()
+assert len(paths) == 12 and sorted(paths) == sorted(f['path'] for f in e['delivered_files'])
+for f in e['delivered_files'] + e['retained_inputs']:
+    assert hashlib.sha256(read(base, f['path'])).hexdigest() == f['sha256'], f['path']
+for path, digest in e['validation_inputs'].items():
+    assert hashlib.sha256(read(base, path)).hexdigest() == digest, path
+assert journal.read_bytes().startswith(read(base, journal))
+def rows(text):
+    return re.findall(r'^- \[([ x])\] (\*\*.+)$', text, re.M)
+old = rows(read(base, project).decode())
+new = rows(project.read_text())
+assert len(old) == len(new) == 2876
+assert [r for _, r in old] == [r for _, r in new]
+assert sum(v == 'x' for v, _ in old) == 794
+assert sum(v == 'x' for v, _ in new) >= 795
+assert all(v == 'x' for (u, r), (v, _) in zip(old, new) if u == 'x' or r.startswith('**AP3B2**'))
+print('Verified checkpoint 795 and merged AP3B2 inputs')
+```

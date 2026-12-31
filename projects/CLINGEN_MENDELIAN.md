@@ -2993,9 +2993,9 @@ records that review’s scoped use of supported, non-core interaction annotation
 and its evidence limits. It is a gene-specific exception to the general
 generic-binding guidance.
 
-**794 of 2,876 genes are complete; 2,082 remain.**
-This checkpoint publishes the accepted human AP1S2 and AP3B1 reviews with their recorded integration scope and unresolved evidence limits. Earlier acceptances and their recorded uncertainties are preserved.
-[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-794-2026-12-30-232025-utc) records the evidence and retained uncertainties.
+**795 of 2,876 genes are complete; 2,081 remain.**
+This checkpoint adds the merged human AP3B2 review. Four annotation decisions remain open.
+[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-795-2026-12-31-083932-utc) records the evidence and retained uncertainties.
 
 Completion records accepted merged work; it does not resolve every biological
 uncertainty or change the reviews' computed statuses. Catalogue identities,
@@ -3204,7 +3204,7 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [x] **AP1S2** — HGNC:560; [X-linked syndromic complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9caaaacd-e262-421c-826b-8433848721ff-2025-04-22T160000.000Z) (MONDO:1040018; XL; Definitive).
 - [x] **AP2M1** — HGNC:564; [complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_800ffff6-7cf0-4131-aa96-e3bb4f0bde76-2024-10-01T040000.000Z) (MONDO:0100038; AD; Definitive).
 - [x] **AP3B1** — HGNC:566; [Hermansky-Pudlak syndrome 2](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_00ce813c-9493-48f9-9351-b70defb71d75-2020-02-26T050000.000Z) (MONDO:0011997; AR; Definitive).
-- [ ] **AP3B2** — HGNC:567; [genetic developmental and epileptic encephalopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d0721f5e-9bff-4add-9265-9e67ebf995f6-2025-09-16T160000.000Z) (MONDO:0100062; AR; Definitive).
+- [x] **AP3B2** — HGNC:567; [genetic developmental and epileptic encephalopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d0721f5e-9bff-4add-9265-9e67ebf995f6-2025-09-16T160000.000Z) (MONDO:0100062; AR; Definitive).
 - [ ] **AP4B1** — HGNC:572; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_4436344a-e0da-4c42-b06a-cdf8a2581ce5-2021-07-25T220000.000Z) (MONDO:0100176; AR; Definitive).
 - [x] **AP4E1** — HGNC:573; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_be93d2e7-f302-41a7-9675-032510e46ad2-2020-12-16T170000.000Z) (MONDO:0100176; AR; Definitive).
 - [ ] **AP4M1** — HGNC:574; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_f49be3e4-4e1f-478b-b4e0-f41623e5b548-2021-04-06T220000.000Z) (MONDO:0100176; AR; Definitive).
