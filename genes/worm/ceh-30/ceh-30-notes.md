@@ -16,3 +16,6 @@
 - Direct CEH-30/UNC-37 target genes in CEM neurons are unknown; whether another DNA-binding partner tethers the repressosome (given homeodomain dispensability) is open.
 - PANTHER phylo not run: `.cache/panther_release` is absent in this shared checkout and was not re-downloaded. No IBA row is REMOVE/MARK_AS_OVER_ANNOTATED, so validation has no tree-evidence warning, but the IBA ACCEPT/MODIFY calls have not had tree placement, seeds or self-seeding inspected; run `just phylo worm ceh-30` before finalizing.
 - GOA file has 13 rows including a duplicated nucleus IDA row (PMID:18056428); fetch seeded 12 annotations, so the duplicate is not separately reviewed.
+
+## Phylo update 2026-12-31
+- PANTHER 19.0 cache restored and `just phylo worm ceh-30` run; `ceh-30-phylo.yaml` added (PAINT family PTHR24330, 4 IBA rows; UniProt DR PANTHER is PTHR24333, a family-split difference). GO:0000977 single human BARHL2 seed 14 steps below Eukaryota node, ceh-30 outside seed clade: ACCEPT rests on homeodomain capability/homolog substitution, not node depth, and says so. GO:0006357 seeds inside Bilateria clade, unsigned transfer, negative sign from Groucho evidence. GO:0005634 self-seeded. Verdicts unchanged.
