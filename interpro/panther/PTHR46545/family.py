@@ -26,7 +26,7 @@ def emit(*fields):
 def placements(release):
     directory = Path(__file__).parent
     with (directory / f"{FAMILY}-entries.csv").open() as stream:
-        inventory = {row["id"]: row["gene"] for row in csv.DictReader(stream)}
+        inventory = {row["id"]: row["subfamily"] for row in csv.DictReader(stream)}
     # Add the axoneme seed and the human TBCE donor to the reviewed inventory.
     for accession in sorted(set(inventory) | {"Q580G7", "Q15813"}):
         locations = release.locate_accession(accession)
@@ -42,6 +42,18 @@ def placements(release):
             emit("release 19.0", accession, tree.leaf(leaf).organism, tree.subfamily_of[leaf],
                  tree.ptn_of[leaf], f"length {length}", f"aligned to {reference} {stats.aligned}",
                  f"identical {stats.identical}")
+
+            signature = inventory.get(accession)
+            if signature and signature != tree.subfamily_of[leaf]:
+                emit("PAINT scope", accession, "InterPro signature", signature,
+                     "PANTHER 19.0 tree subfamily used", tree.subfamily_of[leaf])
+
+    tree = release.tree(FAMILY)
+    human, bovine = [next(leaf for family, leaf in release.locate_accession(accession) if family == FAMILY)
+                     for accession in ("Q96E66", "Q5EAD8")]
+    ancestor = tree.mrca(human, bovine)
+    emit("orthology", "Q96E66", "Q5EAD8", tree.ptn_of[ancestor],
+         tree.nodes[ancestor].event, tree.nodes[ancestor].taxon)
 
     for ptn in ("PTN000493874", "PTN001031924"):
         family, node = release.locate_node(ptn)
