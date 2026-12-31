@@ -264,3 +264,32 @@ needs the filament, either from a deposition or from a polymer prediction, and
 AlphaFold DB supplies neither. Until that is solved the honest position is that the
 sequence screen is a candidate generator with no automated second stage, and the
 second stage remains the cryo-EM work the papers did by hand.
+
+## What the archaeal depositions model, and what UniProt notes
+
+`heme_geometry.py` reports each entry's `struct_conn` links beside the count its
+attachment motifs require, so a silent parser cannot be mistaken for a silent model:
+
+```
+8E5F  PcECN  modelled links: 2 of 8 the motifs require covalent Cys [88, 113]
+                             7 axial His [30, 38, 89, 104, 116, 120, 308]
+8E5G  AvECN  modelled links: 6 of 8 the motifs require covalent Cys [46, 49, 81, 115, 118, 185]
+                             5 axial His [50, 64, 85, 119, 189]
+```
+
+Three things follow, and they matter for reading either UniProt entry.
+
+**Neither deposition links every thioether its motifs require.** 8E5F models all eight motif
+cysteines and His73 as residues, then records covalent links for only Cys88 and Cys113. At
+3.8 Angstrom a depositor need not build every link, so the absence of a link is not a claim
+that no bond exists.
+
+**An inter-subunit contact cannot appear at all.** Both asymmetric units hold one chain, so
+His73's coordination of the next subunit's heme in PcECN has no partner in the file to point
+at. Its absence from the axial list is a property of the deposition's scope, not of the model.
+
+**UniProt's `covalent` note tracks neither count consistently.** A3MW92 carries it on fourteen
+heme-feature positions, including all eight histidines, which is neither the eight the motifs
+require nor the two the model links; F2KMU8's six cysteines happen to match 8E5G's six links
+exactly. So the note does not distinguish a thioether from an Fe-N coordination, and in these
+entries it cannot be read as an enumeration of either.

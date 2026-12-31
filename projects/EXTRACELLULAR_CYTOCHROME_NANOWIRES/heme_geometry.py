@@ -258,6 +258,12 @@ def chain_continuity(sites) -> tuple[float, float, float, int, int] | None:
     )
 
 
+#: Cysteines the attachment motifs require, per entry: the control for `heme_links()`.
+#: A canonical CXXCH and the shorter CXCH both contribute two. Confirming this can
+#: return a positive is what stops a parser's silence being read as a deposition's.
+EXPECTED_THIOETHERS: dict[str, int] = {"8E5F": 8, "8E5G": 8}
+
+
 def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
     """Links to heme that the deposition models, read from `struct_conn`.
 
@@ -338,6 +344,16 @@ def report(entry: str, cache: Path) -> None:
         f" = {len(sites) / len(chains):.0f} per protomer\n"
         f"    all chains pooled : {_summary(nearest_neighbour_distances(sites))}"
     )
+    links = heme_links(fetch(entry, cache))
+    if links:
+        cov = [n for comp, n in links.get("covale", []) if comp == "CYS"]
+        his = [n for comp, n in links.get("metalc", []) if comp == "HIS"]
+        want = EXPECTED_THIOETHERS.get(entry)
+        note = f" of {want} the motifs require" if want else ""
+        print(
+            f"    modelled links    : {len(cov)}{note} covalent Cys {cov or '-'}"
+            f"; {len(his)} axial His {his or '-'}"
+        )
     if len(chains) > 1:
         print(
             "    within one chain  : "
