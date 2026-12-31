@@ -58,7 +58,7 @@
 ### Zebrafish Knockdown
 - Visual impairment
 - Kupffer's vesicle defects (ciliary organ)
-- Delayed retrograde intraflagellar transport [source: PMID:36233334 "defects in retrograde melanosome transport"] (cited before as PMID:27008867)
+- Delayed retrograde intraflagellar transport [PMID:27008867; not found word for word in our copy: defects in retrograde melanosome transport]
 - Left-right asymmetry defects
 
 ## Molecular Function

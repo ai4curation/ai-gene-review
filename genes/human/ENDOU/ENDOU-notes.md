@@ -32,7 +32,7 @@ ENDOU (Endonuclease, Poly(U) specific) encodes a uridylate-specific endoribonucl
 ## Expression Patterns and Cellular Localization
 
 ### Tissue-Specific Expression
-- **Placenta**: Highly expressed in placental syncytiotrophoblasts [source: PMID:18936097 "abundant expression of PP11 in syncytiotrophoblast"] (cited before as PMID:2350438)
+- **Placenta**: Highly expressed in placental syncytiotrophoblasts [PMID:2350438; quoted from the paper, not in our copy: abundant expression of PP11 in syncytiotrophoblast]
 - **Tumor tissues**: Aberrantly expressed in various cancers, particularly ovarian carcinomas
   - 66.7% of mucinous ovarian cystadenocarcinomas express PP11 [source: PMID:6755403 "PP11 in 66.7%"]
   - 57.1% of serous ovarian cystadenocarcinomas express PP11 [source: PMID:6755403 "PP11 in 57.1%"]

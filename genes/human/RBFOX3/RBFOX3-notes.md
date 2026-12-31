@@ -86,7 +86,7 @@ Mutations and dysregulation of RBFOX3 have been associated with:
 ## Alternative Splicing Mechanisms
 
 ### Splicing Regulation Principles
-RBFOX3 functions through position-dependent mechanisms [source: PMID:23420872 "Rbfox protein can function as an activator and a repressor of alternative splicing depending on its binding location on premRNA"] (cited before as PMID:21655089):
+RBFOX3 functions through position-dependent mechanisms [PMID:21655089; quoted from the paper, not in our copy: Rbfox protein can function as an activator and a repressor of alternative splicing depending on its binding location on premRNA]:
 
 - **Downstream Binding**: Enhances exon inclusion when bound downstream of alternative exons
 - **Upstream Binding**: Represses exon inclusion when bound upstream of alternative exons

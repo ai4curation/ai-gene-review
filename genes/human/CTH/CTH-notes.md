@@ -21,7 +21,7 @@ doing any research; retrying does not help. Per project policy I did NOT fabrica
   2-oxobutanoate. PLP (pyridoxal-5'-phosphate)-dependent. [source: PMID:10212249 "high gamma-lyase activity toward L-cystathionine (Km = 0.5 mM, Vmax = 2.5 units/mg) with an optimum pH of 8.2"] (abstract) [source: PMID:19428278 "the enzyme that catalyzes the conversion of cystathionine to cysteine, ammonia, and 2-oxobutyrate"] (UniProt FUNCTION).
 - **H2S biosynthesis (second physiological function)**: uses L-cysteine and
   L-homocysteine (at lower rates) to generate the gasotransmitter hydrogen sulfide.
-  [source: PMID:19019829 "an enzyme responsible for the production of H(2)S"] (title) [source: PMID:19019829 "cystathionine-γ-lyase (CSE) ... largely responsible for the production of H(2)S in mammals"] (cited before as PMID:22169477). UniProt lists CATALYTIC ACTIVITY reactions for L-cysteine ->
+  [source: PMID:19019829 "an enzyme responsible for the production of H(2)S"] (title) [PMID:22169477; not found word for word in our copy: cystathionine-γ-lyase (CSE) ... largely responsible for the production of H(2)S in mammals]. UniProt lists CATALYTIC ACTIVITY reactions for L-cysteine ->
   H2S + pyruvate + NH4+ and L-homocysteine -> 2-oxobutanoate + H2S + NH4+.
 - **Cysteine-protein sulfhydrase**: converts protein -SH to -SSH (persulfidation) on
   target Cys residues (GAPDH, PTPN1/PTP1B, NF-kB RELA). [source: PMID:22169477 "Sulfhydration of PTP1B in cells required the presence of cystathionine γ-lyase (CSE)"] (IMP).

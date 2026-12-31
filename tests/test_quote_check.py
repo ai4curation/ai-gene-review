@@ -318,6 +318,9 @@ def test_main_reports_an_excerpt_that_names_no_source(tmp_path: Path, capsys):
         ('(see "section 2") and ["A title"](x.md)', 0),
         ('---\nautolink_exclude: [A, "B"]\n---\ntext', 0),
         ('| [{"k": "v", "m": ["75%"]}] |', 0),
+        ('| {"m":["75%"]} |', 0),
+        ('[SGD:"a b c"]', 1),
+        ('[source: file:no/x.md "2-[5-amino-4-"]', 1),
     ],
 )
 def test_a_quotation_in_square_brackets_must_be_a_marker(tmp_path: Path, page, status):

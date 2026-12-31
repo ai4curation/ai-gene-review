@@ -19,7 +19,7 @@ substrate tolerance among the three isoforms.
 
 [source: file:human/NMNAT3/NMNAT3-uniprot.txt "Catalyzes the formation of NAD(+) from nicotinamide mononucleotide (NMN) and ATP (PubMed:16118205, PubMed:17402747, PubMed:26616331). Can also use the deamidated form; nicotinic acid mononucleotide (NaMN) as substrate with the same efficiency."]
 
-[source: PMID:16118205 "Nicotinamide mononucleotide adenylyltransferase (NMNAT) is the central enzyme of"] (cited before as file:human/NMNAT3/NMNAT3-uniprot.txt) — from PMID:16118205 abstract.
+[source: PMID:16118205 "Nicotinamide mononucleotide adenylyltransferase (NMNAT) is the central enzyme of the NAD biosynthetic pathway."]
 
 PMID:16118205 (Berger et al. 2005) [source: PMID:16118205 "Analyses of the subcellular localization confirmed NMNAT1 to be a nuclear protein, whereas NMNAT2 and -3 were localized to the Golgi complex and the mitochondria, respectively."] — establishes NMNAT3 mitochondrial localization
 and differential catalytic properties (broad substrate tolerance; can also form NADH directly
