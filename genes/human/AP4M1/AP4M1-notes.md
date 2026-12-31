@@ -413,3 +413,15 @@ files". That is deliberate: the affinage record tripped its trust gate, the camp
 forbids quoting an affinage sentence as `supporting_text` for a mechanistic claim, and
 nothing in this review rests on it. It is carried in `references` with a
 `reference_review` of `relevance: LOW`, `correctness: LOW_QUALITY` instead.
+
+## 2026-12-30 AP4M1 evidence update
+
+**Cargo selection.** Mu4 binds an ATG9A peptide directly [source: PMID:41565640 "The binding affinity between the ATG9A peptide and μ4-CTD was measured by the isothermal titration calorimetry"]. The reported dissociation constant is 1.1 ± 0.1 μM. This establishes domain-level recognition. Whether the peptide occupies the pocket seen in the APP co-crystal remains open. ARF1 and cargo cooperatively recruit the assembled core, which has an additional ARF1 site on epsilon [PMID:11707398, PMID:41565640]. Cooperation of the complex does not determine whether binding surfaces overlap on isolated mu4.
+
+**Neuronal trafficking.** The Tac reporter established biosynthetic targeting capacity [PMID:11139587]. There is also an endogenous receptor phenotype [source: PMID:35976706 "This retention of Sortilin at TGN in AP-4 i3Neurons suggests that Sortilin export from TGN is AP-4 dependent"]. Majumder and colleagues targeted AP4E1 in human neurons. Their observation narrows the question to direct recognition of Sortilin by mu4 and the subsequent trafficking route. It leaves direct binding and lysosomal residence of the coat unproven.
+
+**What the evidence supports.** The AP4M1-dependent step in autophagy is selection and export of ATG9A [PMID:29180427, PMID:29698489]. The LC3B and maturation phenotype is downstream. For tepsin the mapped contacts are on beta4 and epsilon [PMID:26542808]. Hook proteins engage mu4 [PMID:32073997]. IntAct and UniProt both record the same HOOK1 interaction, explaining the 53 GOA rows and 52 distinct annotation contexts. Two existing proposed annotations remain separate.
+
+**Phylogenetic evidence.** The PANTHER 20.0 tree and December 15 mapping agree on 1,008 nodes for PTHR10529. All five IBA rows resolve in the tree. The three clathrin-cargo adaptor seeds listed by current GOA fall outside the AP-4 branch PTN000242612. Coat composition and cargo binding support the more general cargo adaptor activity. This comparison uses tree topology, without a new alignment.
+
+**Urinary exosome evidence.** The [NHLBI Urinary Exosome Protein Database](https://esbl.nhlbi.nih.gov/UrinaryExosomes/) lists one peptide for AP4M1 (NP_004713) under reference 2 [PMID:19056867]. [ExoCarta](https://www.exocarta.org/gene_summary?gene_id=9179) indexes the same sample source and publication. These two records describe one study. Retain GO:0070062 as a non-core observation in this fraction. The peptide count does not establish reproducibility or a role in exosome formation.
