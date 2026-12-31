@@ -23,17 +23,17 @@ nanowire project
 
 ### Identification and structure
 - Grown as wild type on sulfite
-  [PMID:37290436 "we grew wt A. veneficus cells (DSM 11195) 29 with sodium sulfite as the electron acceptor"].
+  [source: PMID:37290436 "we grew wt A. veneficus cells (DSM 11195) 29 with sodium sulfite as the electron acceptor"].
 - Four hemes per subunit
-  [PMID:37290436 "it was apparent that each AvECN subunit also contains four heme molecules"].
+  [source: PMID:37290436 "it was apparent that each AvECN subunit also contains four heme molecules"].
 - Identification was by elimination, which makes it stronger than a bare fold match: of seventeen
   proteins in the proteome with three or more CXXCH motifs, three had folds compatible with the chain
   trace, and two were excluded on specific structural grounds, leaving
-  [PMID:37290436 "F2KMU8 can be fully built into the cryo-EM map and was therefore uniquely identified as the AvECN protein in A. veneficus"].
+  [source: PMID:37290436 "F2KMU8 can be fully built into the cryo-EM map and was therefore uniquely identified as the AvECN protein in A. veneficus"].
 - Exported by Sec, cleaved between Ser26 and Leu27
-  [PMID:37290436 "is thus also likely transported across the membrane through the Sec secretion system"].
+  [source: PMID:37290436 "is thus also likely transported across the membrane through the Sec secretion system"].
 - The most regular ECN subunit solved
-  [PMID:37290436 "The AvECN has an even higher percentage of secondary structure content than PcECN, with 29% α-helices and 15% β-strands"],
+  [source: PMID:37290436 "The AvECN has an even higher percentage of secondary structure content than PcECN, with 29% α-helices and 15% β-strands"],
   against the *Geobacter* subunits, which are largely loop. Filament morphology is strongly sinusoidal,
   pitch about 350 Å, and N-linked glycosylation is more abundant than in PcECN.
 
@@ -65,9 +65,9 @@ resources cannot classify this class.
 
 ### What is *not* established
 No conductivity, no acceptor, no mutant
-[PMID:37290436 "While we have not been able to directly measure the conductivity of the PcECN and AvECN"],
+[source: PMID:37290436 "While we have not been able to directly measure the conductivity of the PcECN and AvECN"],
 and the heme-packing argument offered in its place is undercut by the authors' own observation
-[PMID:37290436 "Similar four-heme arrays can also be identified in multi-heme enzymes"],
+[source: PMID:37290436 "Similar four-heme arrays can also be identified in multi-heme enzymes"],
 which this project's geometry measurement independently confirmed against three nitrite reductases.
 
 ## Annotation decisions

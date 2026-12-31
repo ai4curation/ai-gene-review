@@ -31,21 +31,21 @@ OmcZ nanowires and no high-density current.
 ### The one characterised function
 - An *ozpA* disruption mutant produces as little current as an *omcZ* mutant, and
   biochemically it accumulates the precursor and makes none of the mature form
-  [PMID:33837010 "the ozpA mutant accumulated OmcZL and did not produce OmcZS, which is thought to be a mature form that is essential for the extracellular electron transfer to the electrode"].
+  [source: PMID:33837010 "the ozpA mutant accumulated OmcZL and did not produce OmcZS, which is thought to be a mature form that is essential for the extracellular electron transfer to the electrode"].
 - The cleavage is OzpA's own: a lysate from *E. coli* expressing OzpA cuts OmcZL
-  [PMID:33837010 "A heterologous expression system cell lysate from an Escherichia coli strain producing OzpA cleaved OmcZL and generated OmcZS as the proteolytic product."],
+  [source: PMID:33837010 "A heterologous expression system cell lysate from an Escherichia coli strain producing OzpA cleaved OmcZL and generated OmcZS as the proteolytic product."],
   and purified OzpA does it to both native and recombinant substrate, after which the
   product self-assembles
-  [PMID:36732469 "We found that purified OzpA cleaves both native and recombinant OmcZ50 into OmcZ30 which then self-assembled into nanowires"].
+  [source: PMID:36732469 "We found that purified OzpA cleaves both native and recombinant OmcZ50 into OmcZ30 which then self-assembled into nanowires"].
 - The authors' own summary of the role
-  [PMID:33837010 "These results indicate that OzpA is an essential protease for current production via the maturation of OmcZ"].
+  [source: PMID:33837010 "These results indicate that OzpA is an essential protease for current production via the maturation of OmcZ"].
 - An AlphaFold model of the complex places OzpA's catalytic triad against the loop
-  that is cut [PMID:36732469 "Our model of OzpA placed the catalytic triad (His, Asp and Ser) of OzpA near Asn 258"].
+  that is cut [source: PMID:36732469 "Our model of OzpA placed the catalytic triad (His, Asp and Ser) of OzpA near Asn 258"].
   That is a model, not a structure, and is cited as corroboration only.
 
 ### Where it acts
 - Only the culture supernatant fraction carries OmcZL-cleaving activity
-  [PMID:33837010 "only the culture supernatant protein fraction showed OmcZL cleavage activity, indicating that the mature form of OmcZ, OmcZS, can be produced outside the cells"].
+  [source: PMID:33837010 "only the culture supernatant protein fraction showed OmcZL cleavage activity, indicating that the mature form of OmcZ, OmcZS, can be produced outside the cells"].
 - Gu et al. state OzpA "is predicted to localize primarily in the outer-membrane and
   extracellular space" (PMID:36732469) — a prediction, not a measurement.
 - **No cellular-component row is proposed.** The signal peptide shows OzpA is

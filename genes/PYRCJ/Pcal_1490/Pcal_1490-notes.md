@@ -29,19 +29,19 @@ floor.
 
 ### Identification and structure
 - Grown as wild type on thiosulfate, microaerobically
-  [PMID:37290436 "We grew WT P. calidifontis (DSM 21063)20 using sodium thiosulfate as the electron acceptor under microaerobic conditions"].
+  [source: PMID:37290436 "We grew WT P. calidifontis (DSM 21063)20 using sodium thiosulfate as the electron acceptor under microaerobic conditions"].
   The same conditions also produce TasA-like bundling filaments, type IV pili and conjugation pili, so
   the ECN had to be separated from other appendages during 2D classification.
 - Four hemes per subunit in the map
-  [PMID:37290436 "the map showed that each ECN subunit contains four hemes"], and the subunit was
+  [source: PMID:37290436 "the map showed that each ECN subunit contains four hemes"], and the subunit was
   identified unambiguously
-  [PMID:37290436 "A3MW92 was uniquely identified as the ECN protein in P. calidifontis"].
+  [source: PMID:37290436 "A3MW92 was uniquely identified as the ECN protein in P. calidifontis"].
 - The mature chain is what polymerises
-  [PMID:37290436 "The model starts at the position 24 of the predicted protein, suggesting that A3MW92 is N-terminally processed"],
+  [source: PMID:37290436 "The model starts at the position 24 of the predicted protein, suggesting that A3MW92 is N-terminally processed"],
   consistent with a strongly predicted signal peptide and Sec export
-  [PMID:37290436 "These results suggest that PcECN is externalized using the Sec secretion system"].
+  [source: PMID:37290436 "These results suggest that PcECN is externalized using the Sec secretion system"].
 - Unlike the *Geobacter* filaments it appears glycosylated
-  [PMID:37290436 "PcECN appear to be glycosylated"].
+  [source: PMID:37290436 "PcECN appear to be glycosylated"].
 
 ### The three-motif, four-heme mismatch
 The entry carries only **three** canonical CXXCH motifs but binds four hemes. The one left over is
@@ -65,12 +65,12 @@ pattern set a floor of four finds this protein too.
 
 ### What is *not* established
 No conductivity, no acceptor, no mutant. The discovering authors say so themselves
-[PMID:37290436 "While we have not been able to directly measure the conductivity of the PcECN and AvECN"].
+[source: PMID:37290436 "While we have not been able to directly measure the conductivity of the PcECN and AvECN"].
 The argument offered in its place is the near-identity of heme packing to the *Geobacter* filaments —
 and that argument is weaker than it appears. This project measured the deposited coordinates and found
 the same nearest-neighbour Fe–Fe spacing in pentaheme nitrite reductases, which are not wires. The
 authors reach the same conclusion from their own data
-[PMID:37290436 "Similar four-heme arrays can also be identified in multi-heme enzymes"].
+[source: PMID:37290436 "Similar four-heme arrays can also be identified in multi-heme enzymes"].
 
 ## Annotation decisions
 
