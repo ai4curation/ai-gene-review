@@ -267,16 +267,16 @@ REMOVE; the prose argument is unchanged and is now machine-readable.
 The `ced-9` entry is the one this pass had retained with a note making exactly
 the participation argument; the defect now carries it upstream. The `ced-3`
 and `ced-4` rows name Complex Portal, where every defect recorded by this pass
-named UniProt; they are not the first in the repo, which already held 177
-Complex Portal defects across 102 reviews.
+named UniProt; they are not the first in the repo, which already held 167
+Complex Portal defects across 97 reviews.
 
 Both Complex Portal defects carry `cause: OTHER`, as the three marker-allele
 defects above do, but for a weaker reason. The marker-allele case has no
 candidate value at all. The complex case has two partial ones:
 `OVER_PROPAGATION` is written for a clade, family or node rather than a
 complex, yet its fix clause describes this exactly, and across the corpus the
-same mechanism is recorded as `OVER_PROPAGATION` (27 rows), `SCOPE_OVER_REACH`
-(22), `OTHER` (20) and `UNKNOWN` (27), with 54 giving no cause. That is a
+same mechanism is recorded as `OVER_PROPAGATION` (27), `SCOPE_OVER_REACH` (22),
+`OTHER` (20) and `UNKNOWN` (17), with 54 giving no cause. That is a
 vocabulary decision for
 [COMPLEXPORTAL](../COMPLEXPORTAL.md#rejected-rows-recorded-as-source-defects)
 to settle, not a per-row one, and these two rows should be repointed with the

@@ -164,8 +164,8 @@ review's reason, are in [`data/cp_rejected_rows.yaml`](COMPLEXPORTAL/data/cp_rej
 ### Rejected rows recorded as source defects
 
 The verdict on a CP row says it is wrong for the subunit; a `source_defects` entry says so in a
-form `just export-source-defects` can send to the resource. 177 such rows, in 102 reviews, already
-name `COMPLEX_PORTAL`. Two more were added for the worm apoptosis complexes
+form `just export-source-defects` can send to the resource. **167 such defects, in 97 reviews**,
+already name `COMPLEX_PORTAL`. Two more were added for the worm apoptosis complexes
 ([ai4curation/ai-gene-review#10440](https://github.com/ai4curation/ai-gene-review/pull/10440),
 merged 29 December 2026):
 
@@ -175,23 +175,23 @@ merged 29 December 2026):
 | worm/ced-4 | GO:1900118, IMP PMID:10101135 | the same, for the CED-4/MAC-1 complexes | `DELETE_ROW` | PROBABLE |
 
 **The `cause` of a complex-to-subunit row is recorded inconsistently across the corpus**, which
-matters here because it is this project's central mechanism. Over those 177 rows:
+matters here because it is this project's central mechanism. Over those 167 defects:
 
-| `cause` | Rows |
+| `cause` | Defects |
 |---|---:|
 | (none given) | 54 |
-| `UNKNOWN` | 27 |
 | `OVER_PROPAGATION` | 27 |
 | `SCOPE_OVER_REACH` | 22 |
 | `OTHER` | 20 |
+| `UNKNOWN` | 17 |
 | `SYMBOL_COLLISION` | 9 |
 | `CONTEXT_NOT_ASSAYED` | 7 |
 | `LABEL_WITHOUT_DEFINITION` | 7 |
 | `SPECULATION_AS_ASSERTION`, `IDENTIFIER_TRANSPOSITION` | 2 each |
 
-Not all 177 are propagation defects - the `WRONG_REFERENCE` majority (84 rows) and the
-`WRONG_GENE_PRODUCT` rows (21) have causes of their own - but no reading of the vocabulary makes
-four different values correct for one mechanism. The candidates each fit partly.
+Not all 167 are propagation defects - `WRONG_REFERENCE` (74) and `WRONG_GENE_PRODUCT` (21) have
+causes of their own - but no reading of the vocabulary makes four different values correct for one
+mechanism. The candidates each fit partly.
 `OVER_PROPAGATION` is defined for an annotation "propagated beyond the clade, family or node where
 its evidence holds ... emitted to every descendant", and its fix clause describes the CP case
 exactly ("the fix is at the seed or the node, not on the rows that inherit it"), but a complex is
@@ -201,8 +201,18 @@ two rows above use `OTHER` on that reasoning, which is defensible but is not obv
 
 This is a vocabulary decision, not a per-row one, and it should be settled before the audit in the
 plan below produces CP defects in bulk: either rule that `OVER_PROPAGATION` covers a complex's term
-emitted to each subunit, or add a value for it. Whichever way it goes, the rows above and the 20
-other `OTHER` rows should be repointed to it in a content pass.
+emitted to each subunit, or add a value for it. Whichever way it goes, the rows above and the 19
+other `OTHER` defects should be repointed to it in a content pass, together with any `explanation`
+that asserts the vocabulary has no value for this mechanism: that text is shipped to Complex Portal
+by the exporter, and the two rows above still carry it.
+
+**How these are counted.** As declarations in the review YAML. Five are each shared by three
+annotation rows through a YAML anchor (`human/COPB1`, `COPZ1`, `COPZ2`, `GABBR1` and `BIRC2`), so
+the same 167 defects sit on 174 rows and make 177 row-and-defect pairs, while a grep for the
+literal `resource: COMPLEX_PORTAL` line sees 167. The per-cause counts are per declaration, since
+the cause is written once per declaration. A first version of this section said 177 defects in 102
+reviews: it double-counted those five anchored declarations, and reached the file count with a grep
+that also matched four `-notes.md` files.
 
 ## Rules for flagging suspect rows
 
@@ -427,7 +437,7 @@ budding yeast CPX-1275) and four predicted human complexes containing GPAA1.
 - [ ] Prepare feedback for CP and UniProt curators once there are several confirmed cases.
 - [ ] Settle the `cause` of a complex-to-subunit defect: rule that `OVER_PROPAGATION` covers it or
       add a value, then repoint the rows that currently use `OTHER`, `SCOPE_OVER_REACH` or
-      `UNKNOWN` (96 of 177 rows, 54 more giving no cause at all).
+      `UNKNOWN` (59 of the 167 defects, with 54 more giving no cause at all).
 - [ ] Refresh the snapshot: the counts here are from 2026-10-11 and the corpus has since doubled
       (10,687 CP rows, 1,458 rejected). Regenerate the data and redo the analysis in one pass.
 
@@ -443,6 +453,7 @@ uv run python $D/scripts/cp_review_join.py /tmp/cp_joined.json $D/data/cp_reject
 uv run python $D/scripts/cp_pmid_usage.py $D/data/cp_pmid_usage.yaml        # GOA-wide PMID usage
 uv run python $D/scripts/cp_pmid_pubtypes.py $D/data/cp_pmid_usage.yaml     # add PubMed types
 uv run python $D/scripts/cp_flag_rules.py /tmp/cp_joined.json $D/data/cp_pmid_usage.yaml $D/data/cp_rule_eval.yaml
+uv run python $D/scripts/cp_defect_causes.py                                  # defect cause/type census
 ```
 
 Step 1 also writes `data/cp_rejected_rows.yaml` (rows whose action is `MARK_AS_OVER_ANNOTATED`,
