@@ -1,0 +1,26 @@
+# fliI (`UniProtKB:Q24020`, *Drosophila melanogaster* `FBgn0000709`) Curation Notes
+
+## Family & Structural Architecture (`PANTHER:PTHR11977:SF51`)
+- **Sequence**: `UniProtKB:Q24020` (1256 aa, sequence version 1), *Drosophila melanogaster* Protein flightless-1 (`fliI`, `CG1484`).
+- **Modular architecture**: N-terminal 16 tandem leucine-rich repeats (LRR domain, ~residues 1–400, protein-interaction scaffold binding formin Diaphanous/Daam) fused to six C-terminal gelsolin-homology repeats (G1–G6, residues 492–1250), lacking a C-terminal villin headpiece (`VHP` absent in `file:DROME/fliI/fliI-phylo.yaml`).
+- **Complete divergence of Ca2+-coordinating motifs (`file:DROME/fliI/fliI-phylo.yaml`, `file:../../interpro/panther/PTHR11977/PTHR11977-bioinformatics/RESULTS.md`)**:
+  - `PANTHER:PTHR11977#g1_calcium_severing_triad` (anchored on human `GSN` `P06396` `D93`/`E124`/`D136`): `fliI` retains `Asp524` (`D93`) but replaces the G1 intra-domain type-II `Glu124` and G1–actin intermolecular type-I `Asp136` carboxylates with basic residues `Lys555` and `Arg567`!
+  - `PANTHER:PTHR11977#g2_calcium_activation_dyad` (`P06396` `D214`/`E236`): `fliI` carries `His646` and `Leu668`, lacking the G2 Ca2+-activation dyad and C-terminal helical latch of canonical gelsolins.
+
+## External Provider Check (`mod-description-deep-research`)
+- Ran `ai-gene-review mod-description-deep-research DROME fliI`: returned `no_curated: 1` because `FB:FBgn0000709` on Alliance of Genome Resources carries only automated GO-derived text and no hand-written FlyBase curator narrative (`MOD_provided_gene_description`), so no `fliI-deep-research-flybase.md` file is emitted by the ETL tool.
+
+## Key Biochemical & Genetic Literature
+1. **Campbell et al. 1993 (`PMID:8248259`) & de Couet et al. 1995 (`PMID:8582612`)**: Cloned *Drosophila* `fliI` (1256 aa, LRR + 6G); showed viable hypomorphic alleles cause indirect flight muscle (IFM) myofibrillar degeneration and flightlessness (mapping missense lesions to the G1-like domain), while severe/null maternal-effect and zygotic alleles disrupt cellularization of the syncytial blastoderm actin cortex with secondary defects in mesoderm invagination and gastrulation (see also Perrimon et al. 1989 `PMID:2499511`).
+2. **Pintér et al. 2020 (`PMID:33033719`)**: Definitive biochemical and single-filament TIRF microscopy dissection of purified *Drosophila* `Fli-I` proteins (`GST–GH16`, `GST–GH13`, `GH46`, `LRR`):
+   - **High-affinity barbed-end capping (`GO:0051016`, `GO:0008154`, `GO:0051015`)**: `GH13`/`GH16` bind F-actin (`Kd ~ 0.58 uM` for `GH13`) and cap filament barbed ends at nanomolar concentrations, preventing barbed-end elongation and protecting filaments from dilution-induced depolymerization (`Kd ~ 6–13 nM`). `GH46` binds G-actin with low micromolar affinity.
+   - **No actin filament severing (`REMOVE GO:0051014`)**: Both bulk dilution-induced depolymerization and real-time single-filament TIRFM directly prove `Fli-I` **does not sever** actin filaments, in sharp contrast to human gelsolin (`GSN`).
+   - **Ca2+-independent regulation (`REMOVE GO:0005509`)**: `Fli-I` actin binding and barbed-end capping are completely unaffected by free Ca2+ vs EGTA (`1 mM EGTA` vs `0.1–1 mM CaCl2`), consistent with loss of the canonical type-I/type-II Ca2+-binding sites and C-terminal helical latch.
+   - **LRR formin interaction**: The N-terminal LRR binds the *Drosophila* formins `Daam` and `Diaphanous` (`Dia`), coordinating barbed-end regulation.
+3. **Deng et al. 2021 (`PMID:32980309`)**: Demonstrated by immunofluorescence and genetics in *Drosophila* IFM that `FliI` localizes to sarcomere Z-discs (`GO:0030018`) and collaborates antagonistically with `Diaphanous` to control thin-filament / sarcomere length and myofibril assembly (`GO:0030239`). Note: Deng et al. referred to `FliI` in their title and model as `"the actin severing protein Flightless I"` without performing any biochemical severing assay; that background label is refuted by Pintér et al. 2020 (`PMID:33033719`) and recorded as an `OVERTURNED` finding in `PMID:32980309`.
+
+## GOA & Source-Defect Audit
+- **Rows 3–4 `GO:0005509` (`calcium ion binding`, `ISS` from `P06396` and `P09327`, `PMID:8248259`, `FlyBase`)**: **`REMOVE`** — over-propagated sequence-similarity transfer from Ca2+-activated human gelsolin/villin; disproved both structurally (`K555`/`R567` at G1 `E124`/`D136`, `H646`/`L668` at G2 `D214`/`E236`) and biochemically (`PMID:33033719`).
+- **Row 5 `GO:0005546` (`PIP2 binding`, `IBA` `PTN000240164`)**: **`REMOVE`** — `fliI` sits outside the Bilateria seed clade (`PTN008334338`) and lacks the canonical Ca2+/PIP2-regulated gelsolin switch.
+- **Row 13 `GO:0030239` (`myofibril assembly`, `IMP` `PMID:16297904`, `FlyBase`)**: **`ACCEPT`** the term (myofibril assembly is genuinely impaired in `fliI` mutants, `PMID:8582612`, `PMID:32980309`), but record `source_defects` (`WRONG_REFERENCE`, `BACKGROUND_CLAIM_CURATED`) because `PMID:16297904` (Gajewski et al. 2006) characterizes *calcineurin B2* (`CanB2`) mutants and mentions `flightless I` only as a comparison flight-muscle mutant.
+- **Row 14 `GO:0051014` (`actin filament severing`, `IBA` `PTN000240164`)**: **`REMOVE`** — directly refuted by Pintér et al. 2020 (`PMID:33033719`) and loss of `E124`/`D136` (`K555`/`R567`).
