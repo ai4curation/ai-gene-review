@@ -151,3 +151,22 @@ Supersedes the calls above where they differ. The entries above are kept as the 
   archaeal and 11 eukaryotic leaves. PTN002586362 holds exactly the 24 SF41 (NCKX2) leaves.
 - The slc24a5 review (#8362) and a PTHR10846 family review (#7531) are now on main. The family review here
   is main's, with this branch's findings added.
+
+## 2026-12-31 revision
+
+Supersedes the LTP calls above.
+
+- CLAUDE.md gained a participation test on 2026-12-30. It keeps MARK_AS_OVER_ANNOTATED for a precursor the
+  process uses up, a distant consequence of losing the gene, or a screen hit. A gene that only regulates the
+  process is MODIFY to the "regulation of" term.
+- The knockout's loss of LTP is a direct defect in LTP, not a distant consequence. The 2015 follow-up
+  suggests that NCKX2's role in plasticity may act through local dendritic Ca2+ [PMID:26410028 "may be
+  mediated by its kinetic effect on the local Ca(2+) concentration"]. On that reading NCKX2 regulates LTP.
+- Both GO:0060291 rows (IBA and IMP) are now MODIFY to GO:1900273 positive regulation of long-term synaptic
+  potentiation, non-core, with the step stated as unknown. This matches the LTD rows' GO:1900453. The
+  2026-12-29 argument against this (only LTD had a sign error) no longer holds under the new test.
+- The GO_CENTRAL request on PTN000851795 stays a deletion, and now names GO:1900273 at PTN002586362 as the
+  annotation the evidence supports. The family review's LTP node row is WRONG_NODE/REMOVE_IBD, as for LTD.
+- Learning and memory (GO:0007612, GO:0007613) stay MARK_AS_OVER_ANNOTATED: whole-organism behaviour, with no
+  traced path from lost Ca2+ extrusion, is the distant-consequence case.
+- Status stays DRAFT: schema and quote checks are clean, but the ontology check (`--terms`) could not run here.
