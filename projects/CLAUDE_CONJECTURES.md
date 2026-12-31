@@ -112,6 +112,88 @@ the gene's PANTHER tree placement (ECOLI/aroD on `GO:0046279`, MYCTU/aroQ on
 of the pattern: a conjecture's main value here was as a traversal order through
 a part of the corpus nobody had re-read.
 
+### 2. Cnidarian glutamate receptors as potassium channels
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/271](https://conjectures.claude.com/genome-gazing/271) |
+| **Claim** | Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potassium channels, most of them carrying the complete K<sup>+</sup> selectivity-filter motif |
+| **Taken up** | 2026-12 |
+| **Maturity** | Family review merged; functional claim untested |
+
+**Adjudicated.** Both halves failed, and the second is the one this project
+exists to test. The **motif claim is false** for the UniProt entry set: of 338
+cnidarian members of `PTHR18966` across 13 species, 303 have the pore region
+covered by the Pfam `Lig_chan` alignment and **one** carries a complete
+`[ST]xG[YF]G` filter — `A0A7M5V5Q6` (*Clytia hemisphaerica*, `TVGYG` at
+246&ndash;250). The modal cnidarian motif is the AMPA/kainate-like `QQGx` (111
+entries). The filter position was read from HMM match states 56&ndash;59, which
+the GluA2 Q/R site, the GluN1 N site and the first threonine of `TVGYG` in both
+GluR0 and KcsA all occupy, rather than by counting along a sequence. The likely
+source of a "most" figure is a motif scan run over whole proteins instead of the
+aligned pore position; the same scan calls rat and human GluA2 and mouse GluA1
+positive, through an `SKGYG` in the S2 lobe some 140 residues from a pore whose
+own motif is `QQGC`.
+
+The **predicted wrong-branch propagation does not exist**. Every
+ion-selectivity-committed molecular function in the family is placed at Bilateria
+or deeper — NMDA at three Bilateria nodes, AMPA and kainate at Deuterostomia,
+sodium channel activity at Endopterygota — and the two nodes cnidarians descend
+from carry, in the MF aspect, only terms silent about the permeant ion. GOA
+agrees: zero annotations across all 338 members to the five ion-committed terms,
+whether matched as exact ids or expanded to their descendants. The PAINT curator
+had already confined those terms below the cnidarian split, so this is a worked
+example of the IBA-review machinery running and correctly **not** firing.
+
+One real defect did surface, unrelated to the conjecture. `GO:0098839`
+postsynaptic density membrane descends from the Eumetazoan node to four
+*Nematostella* leaves, and PAINT prunes it on two of them; all four sit in
+`PTHR18966:SF422`, so the split is not a subfamily distinction, and QuickGO
+returns the term on exactly the two unpruned accessions. The review therefore
+requests a single `ADD_IRD` at `PTN008567312`, the branch holding every cnidarian
+leaf below that node.
+
+**Left open.** Whether `A0A7M5V5Q6` conducts K<sup>+</sup> selectively. It does
+combine a eukaryotic iGluR architecture with a complete filter — the
+configuration Janovjak, Sandoz and Isacoff described for AvGluR1 — but a
+retained motif is not a measurement, and the one receptor of this kind that was
+characterised was reported as functionally *intermediate* between bacterial and
+eukaryotic glutamate-gated channels rather than K<sup>+</sup>-selective. That
+paper's measured permeability ratios were **not** read: it is not open access and
+`publications/PMID_21407198.md` is abstract-only, which is flagged in the review
+rather than papered over. Two-electrode voltage clamp under Na<sup>+</sup>/K<sup>+</sup>
+substitution would settle it, and the cnidarian oocyte pipeline to do it already
+exists. Coverage is also partial: *Hydractinia symbiolongicarpus*, the genome the
+conjecture's expression evidence came from, has no UniProt proteome and is not
+tested here, and *Hydra vulgaris* contributes only 5 entries. The single-cell
+expression claims were not reanalysed; neuronal expression is equally consistent
+with an ordinary glutamate-gated receptor, which is what the annotation already
+says.
+
+**Side effects.** The review cycle produced two corrections to this repository's
+own work, both recorded as dated corrections rather than smoothed over. The GO
+half of the analysis had no committed script, and writing one to make its figures
+re-derivable immediately showed the original read was wrong: it had paged QuickGO
+at 200 rows per batch while batches returned up to 360, undercounting the corpus
+as 1,554 annotations over 255 entries and reporting `GO:0008066` as zero when
+four members carry it. The ion-selectivity conclusion survived unchanged, but
+"zero for all eight" was a truncation artifact — the exact failure mode `CLAUDE.md`
+warns about for negatives, produced by the half of the analysis that had no
+receipts. A later pass found the same shape again in a tree query whose select
+columns were inverted, returning "not under this node" for ten accessions
+including four that are; the leaf count gave it away. Both scans now abort rather
+than report a short read.
+
+The scan also surfaced a lead for a separate pass: emitting all 27 terms present
+on these accessions, rather than a top-N view, exposes `GO:0004930` G
+protein-coupled receptor activity and `GO:0007186` on four members each, plus
+`GO:0046556` alpha-L-arabinofuranosidase activity. All are IEA with no IBA among
+them, so they are InterPro2GO-class electronic mappings rather than PAINT
+propagation and falsify nothing above — but a *metabotropic* molecular function
+on members of an *ionotropic* family is prima facie wrong-branch, which is the
+pattern this conjecture was taken up to look for, found in a different place than
+it predicted.
+
 ## Adding an entry
 
 1. Review the genes the conjecture implicates in the ordinary way. The
