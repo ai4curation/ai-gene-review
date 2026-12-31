@@ -258,6 +258,33 @@ def chain_continuity(sites) -> tuple[float, float, float, int, int] | None:
     )
 
 
+def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
+    """Covalent and metal-coordination links to heme, as the deposition models them.
+
+    UniProt's heme `BINDING` features carry `/ligand_note="covalent"` on histidines
+    as well as cysteines, so that note cannot be read as a thioether enumeration.
+    This reports what the cited deposition actually records, which is the thing a
+    thioether claim has to be checked against. Returns `struct_conn` rows grouped by
+    `conn_type_id`, each as (residue name, sequence position).
+    """
+    out: dict[str, list[tuple[str, int]]] = {}
+    for line in path.read_text().splitlines():
+        if not line[:1].isalpha():
+            continue
+        f = line.split()
+        # struct_conn rows are emitted as `<type><n> <type> ... ptnr1 fields ...`
+        if len(f) < 10 or f[0].rstrip("0123456789") not in ("covale", "metalc", "disulf"):
+            continue
+        kind = f[0].rstrip("0123456789")
+        if f[1] != kind:
+            continue
+        try:
+            out.setdefault(kind, []).append((f[5], int(f[6])))
+        except (ValueError, IndexError):
+            continue
+    return out
+
+
 def _summary(nn: list[float]) -> str:
     quartiles = statistics.quantiles(nn, n=4) if len(nn) > 3 else None
     iqr = f"  IQR {quartiles[0]:.1f}-{quartiles[2]:.1f}" if quartiles else ""
