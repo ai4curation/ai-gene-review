@@ -112,3 +112,34 @@ A working provider exists for this repo — `just deep-research-claude-code <org
 was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
 retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
 and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.
+
+## Follow-up (not in PR #9588): GO:0070476 is the exact process term for this reaction
+
+`GO:0070476` **rRNA (guanine-N7)-methylation** — "The addition of a methyl group to the N7 atom in the
+base portion of a guanine nucleotide residue in an rRNA molecule" — is precisely the m7G1405 reaction
+this enzyme catalyses. This review carries **no rRNA-methylation process row at all**: its only
+biological-process row is `GO:0046677` response to antibiotic. So the term would be a `NEW` row, not a
+repoint of an existing one.
+
+**Deliberately not added to PR #9588.** A `NEW` process row is a different judgement from the repoint
+that PR was making, it needs the participation and comparator work CLAUDE.md requires in its own right,
+and that PR had been through six review rounds and was awaiting an approval. Recorded here so the
+evidence is not lost.
+
+### The comparator evidence, measured 2026-12-31
+
+- `GO:0070476` carries **36,928 annotations** with `goUsage=exact`, so the term is heavily populated and
+  the absence here is not a convention of omission.
+- Restricted to experimental evidence (`ECO:0000269`, exact usage) it carries **4**: `O43709` BUD23
+  (human, IMP, PMID:25851604), `P25627` BUD23 (yeast, IMP, PMID:18332120), `P53738` TRM112 (yeast, IMP,
+  PMID:22493060) and `Q9UI30` TRMT112 (human, IMP, PMID:25851604). A 100-annotation sample of the
+  unrestricted set was **100% IEA**.
+- All four experimental annotations are **eukaryotic**, on BUD23/TRM112 acting at **18S** rRNA m7G1575.
+
+So an annotation here would not be the first experimental annotation to the term, but it would be the
+**first bacterial one and the first on an antibiotic-resistance determinant** — a 16S m7G1405
+methyltransferase rather than an 18S m7G1575 one. That is the argument for doing it, and for doing it as
+its own considered pass rather than as a late commit.
+
+(Figure provenance: the coordinating session reported the experimental count as zero; re-derived here it
+is four. Recorded with the corrected number because this note is where the follow-up will be read from.)
