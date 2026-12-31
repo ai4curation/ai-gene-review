@@ -16,12 +16,10 @@ orthology, and the (sparse) literature. No invented function.
 - **Zinc/metal-binding is domain-defensible**: CCCH zinc fingers coordinate Zn2+ via 3 Cys + 1 His.
   KW: Metal-binding, Zinc, Zinc-finger. LEE1 was independently identified as one of 582 known/potential
   zinc-binding proteins in a proteome-wide bioinformatic+MS survey of the yeast zinc proteome
-  [PMID:30358795 "The yeast zinc proteome of 582 known or potential zinc-binding proteins was identified
-  using a bioinformatics analysis that combined global domain searches with local motif searches."] —
+  [source: PMID:30358795 "The yeast zinc proteome of 582 known or potential zinc-binding proteins was identified using a bioinformatics analysis that combined global domain searches with local motif searches."] —
   this is the source of the RCA GO:0008270 (zinc ion binding) annotation.
 - **Phosphoprotein**: phosphoserine at Ser-21, Ser-30, Ser-282 detected in large-scale phosphoproteomics.
-  Ser-21/30/282 are Cdk1-substrate-related sites [PMID:19779198, "Global analysis of Cdk1 substrate
-  phosphorylation sites"]. N-terminal region (1–25) is disordered (MobiDB-lite), polar-residue biased.
+  Ser-21/30/282 are Cdk1-substrate-related sites "Global analysis of Cdk1 substrate phosphorylation sites" (PMID:19779198). N-terminal region (1–25) is disordered (MobiDB-lite), polar-residue biased.
 - **PANTHER family**: PTHR11224 MAKORIN-RELATED; subfamily **PTHR11224:SF10** (IP09428P-RELATED)
   [interpro/panther/PTHR11224 cached data]. eggNOG KOG1039.
 - **Viable null**; documented deletion phenotypes at SGD (all from high-throughput screens): altered

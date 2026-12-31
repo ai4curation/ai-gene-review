@@ -553,8 +553,9 @@ def check_best_practices_rules(
     if check_ontology and yaml_file is not None:
         check_ec_class_consistency(data, report, Path(yaml_file), go_term_ecs())
         # GO restricts intracellular terms to cellular organisms; a viral protein's
-        # location is stated with the host-cell terms (projects/CYTOPLASM.md).
-        check_viral_host_terms(data, report, Path(yaml_file), go_viral_lookup())
+        # location is stated with the host-cell terms (projects/CYTOPLASM.md). The
+        # factory is passed uncalled: the GO lookup is built only for a viral review.
+        check_viral_host_terms(data, report, Path(yaml_file), go_viral_lookup)
     if has_paint_losses(data):
         from ai_gene_review.validation.module_validator import load_paint_index
 

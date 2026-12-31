@@ -18,29 +18,19 @@ Abstract-only caches (curators read the full text; I did not): PMID:9203579, 974
 
 - Identity: 198-aa Ras-superfamily small GTPase; 57% identical to S. cerevisiae Tem1; a
   distinct Tem1/Spg1 family closest to Rab/Ypt but lacking Rab-defining residues and the
-  C-terminal CAAX motif [file:SCHPO/spg1/spg1-deep-research-falcon.md "Spg1 lacks the
-  canonical C-terminal CAAX prenylation motif."]. UniProt: GTP-binding motifs 17-24, 65-69,
+  C-terminal CAAX motif [source: file:SCHPO/spg1/spg1-deep-research-falcon.md "Spg1 lacks the canonical C-terminal CAAX prenylation motif."]. UniProt: GTP-binding motifs 17-24, 65-69,
   122-125; CDD cd04128 "Spg1"; IPR017231 Small_GTPase_Tem1/Spg1.
-- Founding paper [PMID:9203579 "The spg1 gene (septum-promoting GTPase) was cloned as a
-  multicopy suppressor of a dominant-negative mutant of the Cdc7p kinase."]. Essential;
+- Founding paper [source: PMID:9203579 "The spg1 gene (septum-promoting GTPase) was cloned as a multicopy suppressor of a dominant-negative mutant of the Cdc7p kinase."]. Essential;
   null/ts alleles: no septum, growth/S-phase/mitosis continue, elongated multinucleate cells.
   Overexpression induces septation in G2, S and pre-Start G1 cells, requiring Cdc7 but not
-  Cdc2; extra Cdc7 bypasses Spg1; Spg1-Cdc7 co-IP and two-hybrid [PMID:9203579 "Spg1p and
-  Cdc7p can be coimmunoprecipitated from cell extracts, and interact in the two-hybrid
-  system."].
+  Cdc2; extra Cdc7 bypasses Spg1; Spg1-Cdc7 co-IP and two-hybrid [source: PMID:9203579 "Spg1p and Cdc7p can be coimmunoprecipitated from cell extracts, and interact in the two-hybrid system."].
 - Biochemistry [PMID:9742395]: purified Spg1 binds and hydrolyses GTP; Byr4 alone inhibits
   GTP dissociation and hydrolysis; Byr4 + Cdc16 = two-component GAP; Cdc16 alone inactive;
   specific (no effect on seven Ypt GTPases) ["Byr4 and Cdc16 form a two-component GAP for
   the Spg1 GTPase."]. Deep research: >2/min combined dissociation+hydrolysis with Byr4-Cdc16
   vs ~0.2/min alone.
-- Localisation and nucleotide-state asymmetry [PMID:9420333 "We demonstrate that Spg1p
-  localizes to the spindle pole body in interphase and to both spindle poles during
-  mitosis."; "Spg1p activity is required for localization of Cdc7p in vivo but not for its
-  kinase activity in vitro."; GDP-Spg1-preferring antiserum: GTP-Spg1 predominates in mitosis
-  when Cdc7 is on the SPB; Cdc7 asymmetry "may be mediated by inactivation of Spg1p on one
-  spindle pole"]. Byr4 sits on SPBs lacking Cdc7; Byr4 overexpression displaces Spg1 and Cdc7
-  from SPBs [PMID:10799520 "In contrast, Byr4 overexpression prevented Spg1 and Cdc7
-  localization to SPBs."].
+- Localisation and nucleotide-state asymmetry [source: PMID:9420333 "We demonstrate that Spg1p localizes to the spindle pole body in interphase and to both spindle poles during mitosis."] [source: PMID:9420333 "Spg1p activity is required for localization of Cdc7p in vivo but not for its kinase activity in vitro."]; GDP-Spg1-preferring antiserum: GTP-Spg1 predominates in mitosis when Cdc7 is on the SPB; Cdc7 asymmetry [source: PMID:9420333 "may be mediated by inactivation of Spg1p on one spindle pole"]. Byr4 sits on SPBs lacking Cdc7; Byr4 overexpression displaces Spg1 and Cdc7
+  from SPBs [source: PMID:10799520 "In contrast, Byr4 overexpression prevented Spg1 and Cdc7 localization to SPBs."].
 - Anchoring: Sid4-Cdc11 scaffold; Cdc11 N-terminus binds Spg1 (Morrell 2004, PMID:15062098,
   in UniProt SUBUNIT, not cached). Cached Cdc11 papers: "Spg1p, Sid2p, and Mob1p are detected
   at the SPB throughout the cell cycle" [PMID:12546793].
@@ -51,7 +41,7 @@ Abstract-only caches (curators read the full text; I did not): PMID:9203579, 974
   from the half-cell with active Spg1 triggers Spg1 inactivation after ring constriction.
   GEF status open ["Although a GAP for Spg1 is known, no GEF has been identified."; binding
   persists in excess GppNHp, unlike most GEFs; no co-IP of endogenous proteins].
-- Meiosis [PMID:16787941 "The SIN proteins localise to the spindle pole body in meiosis."];
+- Meiosis [source: PMID:16787941 "The SIN proteins localise to the spindle pole body in meiosis."];
   SIN mutants complete meiotic divisions but fail to encapsulate nuclei / form spores.
   Network-level phenotype; secondary role.
 

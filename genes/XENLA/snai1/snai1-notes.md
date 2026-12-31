@@ -29,8 +29,7 @@ Reviewed 2026-10-07. Read alongside `genes/XENLA/snai2/` (paralog; Tier 1).
   plate border."]; persists in migrating crest [PMID:8305705 "Xsna expression persists in the neural
   crest during migration and in some derivatives at least until metamorphosis"].
 - Precedes slug in the crest [PMID:12490555 "in Xenopus, Snail precedes Slug expression in this
-  population"]; [PMID:24360906 "Snail1 is expressed in the mesoderm during gastrulation and starts to
-  be expressed at the neural border along with snail2 at stage 11"].
+  population"]; [source: PMID:24360906 "Snail1 is expressed in the mesoderm during gastrulation and starts to be expressed at the neural border along with snail2 at stage 11.5"].
 - Blastula animal-pole (pluripotent) cells co-express Snail1 with Oct/Sox/Vent factors
   [PMID:25931449 "We found that Id3, TF-AP2, Ets1, FoxD3 and Snail1 were co-expressed with the core
   pluripotency factors"].

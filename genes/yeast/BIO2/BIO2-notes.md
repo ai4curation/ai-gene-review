@@ -5,7 +5,7 @@
 - Catalyses the last step of biotin synthesis: dethiobiotin -> biotin (sulfur insertion) [UniProt "PATHWAY: Cofactor biosynthesis; biotin biosynthesis; biotin from 7,8-"].
 
 ## Experimental evidence
-- A transposon mutant blocked in the last step of biotin synthesis was disrupted in BIO2 [PMID:10525840 "The gene BIO2, encoding a biotin synthase, is shown to be interrupted in this mutant."] (abstract only).
+- A transposon mutant blocked in the last step of biotin synthesis was disrupted in BIO2 [source: PMID:10525840 "The gene BIO2, encoding a biotin synthase, is shown to be interrupted in this mutant."] (abstract only).
 - Mitochondrial localization: GFP survey (Huh et al. 2003, PMID:14562095) and mitochondrial proteomics (PMID:24769239) (both abstract-only in cache; UniProt records mitochondrion from PMID:14562095).
 
 ## Context

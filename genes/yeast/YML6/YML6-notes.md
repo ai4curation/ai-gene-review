@@ -33,9 +33,7 @@ the cached primary literature listed below.
 ### Experimental evidence in S. cerevisiae itself
 
 1. Protein chemistry. YmL6 was purified from the mitochondrial large subunit and
-   partially sequenced, which assigned it to its gene [PMID:9151978 "We have
-   purified 13 large subunit proteins of the mitochondrial ribosome of the yeast
-   Saccharomyces cerevisiae and determined their partial amino acid sequences."].
+   partially sequenced, which assigned it to its gene [source: PMID:9151978 "We have purified 13 large subunit proteins of the mitochondrial ribosome of the yeast Saccharomyces cerevisiae and determined their partial amino acid sequences."].
    The UniProt RP line for this paper is "PROTEIN SEQUENCE OF 110-121; 147-156;
    241-249 AND 279-286, AND SUBUNIT". Only the abstract is cached.
 2. Structure. In the 3.2 A cryo-EM structure of the yeast 54S subunit, the protein

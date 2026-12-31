@@ -3,10 +3,9 @@
 ## 2026-07-20
 
 - Target identity: PP_3298 / UniProtKB Q88HQ5, an unreviewed 167-aa protein
-  submitted only as a CinA domain protein [UniProtKB:Q88HQ5, "SubName:
-  Full=CinA domain protein"].
+  submitted only as a CinA domain protein [source: file:PSEPK/PP_3298/PP_3298-uniprot.txt "SubName: Full=CinA domain protein"].
 - Domain evidence: the target carries IPR036653, IPR008136, PF02464, and
-  TIGR00199 [UniProtKB:Q88HQ5, "NCBIfam; TIGR00199; PncC_domain; 1."]. The
+  TIGR00199 [source: file:PSEPK/PP_3298/PP_3298-uniprot.txt "NCBIfam; TIGR00199; PncC_domain; 1."]. The
   local KT2440 partition places it in `orphan:domain_only_no_pathway`, so it was
   added as a manual pathway hole-fill rather than recovered from ppu00760.
 - Annotation evidence: the fetched GOA file contains no annotation rows, and

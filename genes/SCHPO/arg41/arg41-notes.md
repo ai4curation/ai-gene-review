@@ -5,7 +5,7 @@
 - [source: file:SCHPO/arg41/arg41-uniprot.txt "RecName: Full=Probable argininosuccinate lyase;"]; ortholog of S. cerevisiae ARG4. Paralog arg7 (SPBC1773.14).
 
 ## Evidence
-- [PMID:32896087 "arg7 is one of two argininosuccinate lyases (with deletion of the other one, arg41, showing arginine auxotrophy)"] -> arg41 is the paralog needed for prototrophy.
+- [source: PMID:32896087 "arg7 is one of two argininosuccinate lyases (with deletion of the other one, arg41, showing arginine auxotrophy)"] -> arg41 is the paralog needed for prototrophy.
 - Cytosol (ORFeome HDA).
 - PomBase GO-CAM: both arg7 (IMP PMID:1868575) and arg41 (IBA only) enable GO:0004056 in cytosol.
 

@@ -19,47 +19,27 @@ budding-yeast Cdc53 and human CUL1. Not to be confused with the other S. pombe c
 ## Biology (with provenance)
 
 **SCF composition and scaffold role.** Cullin-1 was identified as the common scaffold of the
-Pop1/Pop2 SCF complexes [PMID:9990507 "SCF also contains cullin-1 as a universal scaffold and each
-cullin member plays a distinct biological role"]. At endogenous levels, Pip1 (Rbx1), Pop1 and Pop2
+Pop1/Pop2 SCF complexes [source: PMID:9990507 "SCF also contains cullin-1 as a universal scaffold and each cullin member plays a distinct biological role"]. At endogenous levels, Pip1 (Rbx1), Pop1 and Pop2
 antisera co-precipitate all five SCF-Pop subunits, and gel filtration places them in a ~500 kDa
-complex [PMID:12167173 "co-elution of Pip1p with Pop1p, Pop2p, Pcu1p, and Psh1p in a high molecular
-weight complex of approximately 500 kDa, which we refer to as SCFPop1p-Pop2p"]. The core
-Pip1/Pcu1/Psh1 does not vary through the cell cycle [PMID:12167173 "The composition of the core
-complex Pip1p/Pcu1p/Psh1p did not undergo major variations during the cell cycle"]. Homo-oligomeric
-SCF-Pop1 and SCF-Pop2 also exist [PMID:12167173 "both F-box proteins, in the absence of their
-respective heterooligomerization partner, could individually bind to Pip1p in complexes that also
-contained Psh1p and Pcu1p"]. Other receptors shown to assemble on Pcu1: Pof3 [PMID:11809834 "Pof3
-forms a complex with Skp1 and Pcu1"], Pof14 [PMID:17016471 "Pof14, which forms a canonical, F-box
-dependent SCF"], Fbh1 [PMID:25165823 "we separately purified Fbh1-Skp1 and Pcu1 (fission yeast
-Cullin1)-Rbx1 complexes, mixed them to form the SpSCFFbh1 complex"]. Skp1-ts mutants keep the
-Pcu1 contact while losing F-box contacts [PMID:15147268 "This systematic analysis showed that ts
-Skp1 retains binding to Pcu1."].
+complex [source: PMID:12167173 "co-elution of Pip1p with Pop1p, Pop2p, Pcu1p, and Psh1p in a high molecular weight complex of approximately 500 kDa, which we refer to as SCFPop1p-Pop2p"]. The core
+Pip1/Pcu1/Psh1 does not vary through the cell cycle [source: PMID:12167173 "The composition of the core complex Pip1p/Pcu1p/Psh1p did not undergo major variations during the cell cycle"]. Homo-oligomeric
+SCF-Pop1 and SCF-Pop2 also exist [source: PMID:12167173 "both F-box proteins, in the absence of their respective heterooligomerization partner, could individually bind to Pip1p in complexes that also contained Psh1p and Pcu1p"]. Other receptors shown to assemble on Pcu1: Pof3 [source: PMID:11809834 "Pof3 forms a complex with Skp1 and Pcu1"], Pof14 [source: PMID:17016471 "Pof14, which forms a canonical, F-box dependent SCF"], Fbh1 [source: PMID:25165823 "we separately purified Fbh1-Skp1 and Pcu1 (fission yeast Cullin1)-Rbx1 complexes, mixed them to form the SpSCFFbh1 complex"]. Skp1-ts mutants keep the
+Pcu1 contact while losing F-box contacts [source: PMID:15147268 "This systematic analysis showed that ts Skp1 retains binding to Pcu1."].
 
 **Ligase activity of Cul1-based SCFs.** Immunopurified SCF-Pop1/Pop2 polyubiquitylates
-CDK-phosphorylated Rum1 in vitro [PMID:12167173 "SCFPop1p-Pop2p complexes immunopurified with
-Pip1p antibodies converted a small portion of phosphorylated Rum1p into high molecular weight
-species"]. Reconstituted SCF-Fbh1 (Pcu1-Rbx1 + Fbh1-Skp1) ubiquitinates Rad51 with Ubc4 as E2
-[PMID:25165823 "Rad51 was ubiquitinated in an Ubc4- and SCFFbh1-dependent manner"], and Rad51 is
-cleared in stationary phase in an F-box-dependent way [PMID:25165823 "Fbh1 regulates the level of
-Rad51 protein in stationary phase, which is dependent on its F-box motif"].
+CDK-phosphorylated Rum1 in vitro [source: PMID:12167173 "SCFPop1p-Pop2p complexes immunopurified with Pip1p antibodies converted a small portion of phosphorylated Rum1p into high molecular weight species"]. Reconstituted SCF-Fbh1 (Pcu1-Rbx1 + Fbh1-Skp1) ubiquitinates Rad51 with Ubc4 as E2
+[source: PMID:25165823 "Rad51 was ubiquitinated in an Ubc4- and SCFFbh1-dependent manner"], and Rad51 is
+cleared in stationary phase in an F-box-dependent way [source: PMID:25165823 "Fbh1 regulates the level of Rad51 protein in stationary phase, which is dependent on its F-box motif"].
 
 **Neddylation.** Pcu1 is modified by NEDD8/Ned8 on Lys713; the SCF-assembled pool is essentially
-fully modified [PMID:10880460 "Pcu1 assembled on SCF ubiquitin-ligase was completely modified by
-NEDD8."; "Pcu1 assembled into the SCF Pop1 complex is modified preferentially by NEDD8"]. K713R
-still enters SCF-Pop1 and a ~400 kDa complex but cannot complement deletion [PMID:10880460 "Pcu1
-K713R defective for NEDD8 conjugation lost the ability to complement lethality due to pcu1
-deletion."], and its overexpression stabilises Rum1 and delays cells in G2 [PMID:10880460 "it was
-stabilized greatly by overexpression of Pcu1 K713R"]. Conclusion of that paper: [PMID:10880460
-"covalent modification of Pcu1 by NEDD8 is essential for the function of SCF Ub-ligase in fission
-yeast"]. Pof3 binds both modified and unmodified Pcu1, whereas Pop1 binds only the modified form
-[PMID:11809834 "Pcu1, unmodified and modified by NEDD8, are capable of forming a complex with Pof3"].
+fully modified [source: PMID:10880460 "Pcu1 assembled on SCF ubiquitin-ligase was completely modified by NEDD8."] [source: PMID:10880460 "Pcu1 assembled into the SCF Pop1 complex is modified preferentially by NEDD8"]. K713R
+still enters SCF-Pop1 and a ~400 kDa complex but cannot complement deletion [source: PMID:10880460 "Pcu1 K713R defective for NEDD8 conjugation lost the ability to complement lethality due to pcu1 deletion."], and its overexpression stabilises Rum1 and delays cells in G2 [source: PMID:10880460 "it was stabilized greatly by overexpression of Pcu1 K713R"]. Conclusion of that paper: [source: PMID:10880460 "covalent modification of Pcu1 by NEDD8 is essential for the function of SCF Ub-ligase in fission yeast"]. Pof3 binds both modified and unmodified Pcu1, whereas Pop1 binds only the modified form
+[source: PMID:11809834 "Pcu1, unmodified and modified by NEDD8, are capable of forming a complex with Pof3"].
 
-**Essentiality.** pcu1 deletion is lethal and stays lethal without rum1 [PMID:10880460 "we found
-that pcu1 deletion is still lethal in a rum1 deletion background"]; PomBase: inviable.
+**Essentiality.** pcu1 deletion is lethal and stays lethal without rum1 [source: PMID:10880460 "we found that pcu1 deletion is still lethal in a rum1 deletion background"]; PomBase: inviable.
 
 **Localisation.** GFP-Pcu1 (low-level expression) is in both cytoplasm and nucleus; Pop1 is
-nuclear, Pop2 in both [PMID:12167173 "While Pip1p, Psh1p, Pcu1p, and Pop2p were present in both
-the cytoplasm and the nucleus, surprisingly, GFP-Pop1p was largely restricted to the nucleus"].
+nuclear, Pop2 in both [source: PMID:12167173 "While Pip1p, Psh1p, Pcu1p, and Pop2p were present in both the cytoplasm and the nucleus, surprisingly, GFP-Pop1p was largely restricted to the nucleus"].
 The ORFeome YFP screen scored Cul1 as cytoplasmic (UniProt SUBCELLULAR LOCATION from
 PMID:16823372).
 

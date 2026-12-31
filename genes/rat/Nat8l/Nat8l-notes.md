@@ -17,7 +17,7 @@ GOA refresh (commit a3cf70b6d): 2 new rows, no retired rows.
 - GO:0017188 L-aspartate N-acetyltransferase activity, ISO from human NAT8L (UniProtKB:Q8N9F0): donor-split of the mouse-donor ISO row; ACCEPT.
 
 Action changes: none. Re-audit notes:
-- GO:0051586 positive regulation of dopamine uptake involved in synaptic transmission (ISO, mouse): MARK_AS_OVER_ANNOTATED kept, but the rationale was corrected. The earlier text attributed the effect to altered NAA levels and stated the deep research does not mention dopamine; the refreshed UniProt entry states the mechanism is indirect via TNF [UniProtKB:D3ZVU9 "Promotes dopamine uptake by regulating TNF expression (By similarity)."].
+- GO:0051586 positive regulation of dopamine uptake involved in synaptic transmission (ISO, mouse): MARK_AS_OVER_ANNOTATED kept, but the rationale was corrected. The earlier text attributed the effect to altered NAA levels and stated the deep research does not mention dopamine; the refreshed UniProt entry states the mechanism is indirect via TNF [source: file:rat/Nat8l/Nat8l-uniprot.txt "Promotes dopamine uptake by regulating TNF expression (By similarity)."].
 - GO:0005759 mitochondrial matrix (ISO): KEEP_AS_NON_CORE kept; re-anchored to [PMID:18621030 "about 70% of the total Asp-NAT activity in the crude supernatant was present in the mitochondrial fraction"]; UniProt describes a single-pass mitochondrial membrane protein, so matrix vs membrane remains unresolved.
 
 Quote hygiene: 10 UniProtKB quotes cited DR GO cross-reference lines that are gone from the refreshed entry; 11 more cited DR GO lines that still exist but merely restate the annotation. All 21 were replaced with verbatim CC text (FUNCTION, CATALYTIC ACTIVITY, SUBCELLULAR LOCATION).

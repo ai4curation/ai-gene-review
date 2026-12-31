@@ -18,16 +18,16 @@
 - 551 aa; synonyms PEP21, VPT3. N-terminal disordered region (1-100), PX domain 108-227, coiled
   coil 359-385 in a C-terminal BAR region (CDD BAR_Vps17p). Ser544 phosphorylated (HTP).
 - Hydrophilic, no signal sequence or transmembrane segment; peripheral membrane protein
-  [PMID:8416961 "Vps17p can be released from this particulate fraction by treatment with either Triton X-100 or urea, indicating that the Vps17p is peripherally associated with a crude membrane fraction."].
-- Human counterparts are SNX5/SNX6/SNX32 [PMID:34524084 "Vps17 (SNX5/6/32 in humans)"]. No yeast paralog.
+  [source: PMID:8416961 "Vps17p can be released from this particulate fraction by treatment with either Triton X-100 or urea, indicating that the Vps17p is peripherally associated with a crude membrane fraction."].
+- Human counterparts are SNX5/SNX6/SNX32 [source: PMID:34524084 "Vps17 (SNX5/6/32 in humans)"]. No yeast paralog.
 
 ## Complex membership and partners
 
 - Heterodimer with Vps5 through the C-terminal halves [PMID:12181349; UniProt DOMAIN, ECO:0000269].
-  Vps5's peripheral membrane association depends on Vps17 [PMID:9285823 "This association was found to be dependent on the presence of another class B VPS gene product, Vps17p."].
+  Vps5's peripheral membrane association depends on Vps17 [source: PMID:9285823 "This association was found to be dependent on the presence of another class B VPS gene product, Vps17p."].
 - Retromer pentamer member [PMID:9700157]; ComplexPortal CPX-1653.
 - Vps17 does not itself bind the cargo-selective subcomplex: its N-terminus has no PL motif and
-  shows no binding by ITC [PMID:40234461 "Under the same conditions and concentrations no interaction is detected with the Vps17 N-terminal domain."].
+  shows no binding by ITC [source: PMID:40234461 "Under the same conditions and concentrations no interaction is detected with the Vps17 N-terminal domain."].
   But Vps17 binding to Vps5 "synergizes the interaction between Vps5p and other retromer components" [PMID:12181349].
 - In vps17Δ cells a retromer with two Vps5 molecules is said to form [PMID:42135947, citing its ref. 43, not cached].
 - Two-hybrid partners Yip1 and Yif1 [PMID:15263065]; interaction with Vps26 (Pep8)

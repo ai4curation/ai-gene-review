@@ -5,7 +5,7 @@ Fetch: `just fetch-gene SCHPO ecm31` FAILED (UniProt has no gene name for this e
 
 ## Evidence
 - Family and reaction [source: file:SCHPO/ecm31/ecm31-uniprot.txt "SIMILARITY: Belongs to the PanB family."]; no S. pombe experiments on activity.
-- Mitochondrial in ORFeome screen [PMID:16823372] (PomBase HDA). S. cerevisiae ECM31 deletion requires pantothenate [PMID:19266201 "we show that deletion of ECM31 and PAN6 results in mutants requiring pantothenate"].
+- Mitochondrial in ORFeome screen [PMID:16823372] (PomBase HDA). S. cerevisiae ECM31 deletion requires pantothenate [source: PMID:19266201 "we show that deletion of ECM31 and PAN6 results in mutants requiring pantothenate"].
 - Gene is adjacent to pan6 (SPAC5H10.08c).
 
 ## Decisions

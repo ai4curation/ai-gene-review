@@ -9,23 +9,23 @@
   protein and with a cyclin."
 - Nine cyclins: Cln1-3 (G1), Clb5/6 (S), Clb3/4 (G2), Clb1/2 (M). Cks1 is required
   for G1 cyclin-Cdc28 activity but not Clb-Cdc28
-  [PMID:10913169 "Cdc28 forms stable, active complexes with the B-type cyclins Clb4 and Clb5 regardless of whether Cks1 is present."].
-- Start: [PMID:7002718 "Each mutation produces stage-specific arrest of cell division at start, the same point where mating pheromone interrupts division."];
-  Cln2-Cdc28 is the G1/S kinase [PMID:2142620 "Cln proteins are an essential component of the active protein kinase complex required for the G1 to S transition"].
-- Mitosis: [PMID:2165600 "the Cdc28 protein kinase is also required for mitosis and that this function is executed in the G2 interval of the cell cycle"];
-  cdc28-1N/Clb suppression [PMID:1849457 "Its mitotic role, we believe, involves interaction with a family of at least four G2-specific cyclins."];
-  Clb1-4 essential at G2/M [PMID:1427070 "the CLB genes perform an essential role at the G2/M-phase transition, and also a role in S phase."].
+  [source: PMID:10913169 "Cdc28 forms stable, active complexes with the B-type cyclins Clb4 and Clb5 regardless of whether Cks1 is present."].
+- Start: [source: PMID:7002718 "Each mutation produces stage-specific arrest of cell division at start, the same point where mating pheromone interrupts division."];
+  Cln2-Cdc28 is the G1/S kinase [source: PMID:2142620 "Cln proteins are an essential component of the active protein kinase complex required for the G1 to S transition"].
+- Mitosis: [source: PMID:2165600 "the Cdc28 protein kinase is also required for mitosis and that this function is executed in the G2 interval of the cell cycle"];
+  cdc28-1N/Clb suppression [source: PMID:1849457 "Its mitotic role, we believe, involves interaction with a family of at least four G2-specific cyclins."];
+  Clb1-4 essential at G2/M [source: PMID:1427070 "the CLB genes perform an essential role at the G2/M-phase transition, and also a role in S phase."].
 - Tyr19: dephosphorylation needed for SPB separation
-  [PMID:8887667 "dephosphorylation of Tyr-19 is required for the segregation of SPBs"], mechanism = stabilisation
-  of Cin8/Kip1/Ase1 against APC-Cdh1 [PMID:16688214 "Tyrosine 19 dephosphorylation of Cdk1 is necessary to specifically prevent proteolysis of these proteins."].
-  Swe1 is itself a Cdk1 substrate [PMID:16096060 "Phosphorylation of Swe1 by Cdk1 activates Swe1"].
+  [source: PMID:8887667 "dephosphorylation of Tyr-19 is required for the segregation of SPBs"], mechanism = stabilisation
+  of Cin8/Kip1/Ase1 against APC-Cdh1 [source: PMID:16688214 "Tyrosine 19 dephosphorylation of Cdk1 is necessary to specifically prevent proteolysis of these proteins."].
+  Swe1 is itself a Cdk1 substrate [source: PMID:16096060 "Phosphorylation of Swe1 by Cdk1 activates Swe1"].
 - Mitotic exit: Cdc28 phosphorylates Hct1/Cdh1 to keep APC off
-  [PMID:10074450 "Phosphorylation of Hct1 provides a mechanism by which Cdc28 blocks its own inactivation during S phase and early mitosis."].
-- DNA replication: Hartwell 1973 [PMID:4580573 "Mutations in three genes (cdc 4, 7, and 28) appear to block a precondition for DNA synthesis"];
-  Dpb2 [PMID:14747467]; meiotic S phase [PMID:12783856 "Early inhibition of analog-sensitive cdc28-as1 blocked DNA replication"].
+  [source: PMID:10074450 "Phosphorylation of Hct1 provides a mechanism by which Cdc28 blocks its own inactivation during S phase and early mitosis."].
+- DNA replication: Hartwell 1973 [source: PMID:4580573 "Mutations in three genes (cdc 4, 7, and 28) appear to block a precondition for DNA synthesis"];
+  Dpb2 [PMID:14747467]; meiotic S phase [source: PMID:12783856 "Early inhibition of analog-sensitive cdc28-as1 blocked DNA replication"].
 - Localisation: primarily cytoplasmic by IF in 1987 [PMID:3312233]; Cln3-Cdc28 cytoplasmic in early G1 (Whi3), nuclear
   in late G1 [PMID:14685274]; fraction at ER with Cln3 [PMID:17560371]; SPB -> CM plus ends -> bud neck with Kar9
-  [PMID:12554645 "in G(1)/S the yeast Cdk1, Cdc28, associates with SPBs and phosphorylates Kar9"]; meiotic chromosome
+  [source: PMID:12554645 "in G(1)/S the yeast Cdk1, Cdc28, associates with SPBs and phosphorylates Kar9"]; meiotic chromosome
   foci [PMID:20825495]; DSB enrichment [PMID:26801641].
 - The deep-research file (falcon) is mostly built on theses/reviews (Ubersax 2004, Robertson 2020) and adds the
   docking-motif picture (LP / RxL / NLxxxL / LxF; Cks1 priming) and Whi5 hyperphosphorylation (Xiao 2024); none of
@@ -49,7 +49,7 @@
     from mitosis (what the paper shows).
   - 0045893 "positive regulation of DNA-templated transcription" x2 (Swi5 paper, PMID:1652372) -> GO:0042308
     negative regulation of protein import into nucleus; the abstract shows Cdc28 phosphorylation *prevents* Swi5
-    nuclear entry [PMID:1652372 "we propose a model in which the CDC28 kinase acts directly to control nuclear entry of SWI5"]. Flagged that the curator may have had full-text data.
+    nuclear entry [source: PMID:1652372 "we propose a model in which the CDC28 kinase acts directly to control nuclear entry of SWI5"]. Flagged that the curator may have had full-text data.
   - 0030163 "protein catabolic process" x2 (Sic1, Ash1) -> GO:0032436 positive regulation of proteasomal
     ubiquitin-dependent protein catabolic process (Cdc28 builds the phosphodegron; it is not part of the
     degradation machinery).

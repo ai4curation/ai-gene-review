@@ -27,15 +27,10 @@ output was not consulted.
 ### S. pombe experimental data (PomBase API, 2026-10-21)
 - No GO annotation with experimental evidence. All GO terms are IBA/ISS/IEA/TAS.
 - Deletion viable (PMID:20473289, PMID:23697806).
-- FK506 screen [PMID:21850271 "The results showed that in Δapm1, Δvps1302 and Δgos1
-  cells the acid phosphatase secretion index was dramatically decreased to
-  approximately 50% of that in wild-type cells (Figure 4)."]; moderate micafungin
-  sensitivity; normal vacuole fusion [PMID:21850271 "Only 6 of the 16 genes (Aps3,
-  Apl6, Vps1302, Vps71, Erv15 and Myo1) showed normal vacuole fusion."]. The paper's
+- FK506 screen [source: PMID:21850271 "The results showed that in Δapm1, Δvps1302 and Δgos1 cells the acid phosphatase secretion index was dramatically decreased to approximately 50% of that in wild-type cells (Figure 4)."]; moderate micafungin
+  sensitivity; normal vacuole fusion [source: PMID:21850271 "Only 6 of the 16 genes (Aps3, Apl6, Vps1302, Vps71, Erv15 and Myo1) showed normal vacuole fusion."]. The paper's
   "vacuole protein sorting" category for Vps1302 comes from GeneDB annotation, not an
-  assay [PMID:21850271 "Table 1 lists the intracellular localization and
-  intracellular transport steps that these genes are involved in based on our
-  previous reports [23], [29], [33] and on the S. pombe GeneDB"]. ORFeome GFP
+  assay [source: PMID:21850271 "Table 1 lists the intracellular localization and intracellular transport steps that these genes are involved in based on our previous reports [23], [29], [33] and on the S. pombe GeneDB"]. ORFeome GFP
   localization: "no apparent signal".
 - Meiotic chromosome segregation phenotype (PMID:29259000) and tunicamycin
   sensitivity (PMID:28945192) per PomBase; not used for GO (downstream phenotypes;

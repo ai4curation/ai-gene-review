@@ -9,8 +9,8 @@
 - Anaplerotic NAGS in S. pombe is arg6 (module fungal_nags variant), so GO:0004042 kept as non-core (matches ARG7 review).
 
 ## Localisation / phenotype
-- Mitochondrion in ORFeome screen (HDA PMID:16823372) [PMID:16823372 "we determined the localization of 4,431 proteins"].
-- Arginine auxotrophy in the deletion-collection screen [PMID:32896087 "This screen identified 31 mutants that grew substantially better when supplemented with arginine"]; per-gene calls in Dataset EV1 (not cached) - deferred to curator.
+- Mitochondrion in ORFeome screen (HDA PMID:16823372) [source: PMID:16823372 "we determined the localization of 4,431 proteins"].
+- Arginine auxotrophy in the deletion-collection screen [source: PMID:32896087 "This screen identified 31 mutants that grew substantially better when supplemented with arginine"]; per-gene calls in Dataset EV1 (not cached) - deferred to curator.
 - PomBase GO-CAM gomodel:6690711d00000916: aga1 enables GO:0004358 in mitochondrial matrix (ISS/TAS), downstream of arg1.
 
 ## Decisions

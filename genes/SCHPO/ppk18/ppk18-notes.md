@@ -31,12 +31,7 @@ P79058), Ser64 in the conserved endosulfine motif.
 ### Holistic picture
 
 1. **Core function: TORC1-restrained Igo1 kinase that switches off PP2A-B55.**
-   [PMID:26776736 "In the presence of nutrients, greatwall (Ppk18) protein
-   kinase is inhibited by TORC1 and PP2A·B55 is active."; "When nutrients are
-   limiting, TORC1 activity falls off, and the activation of greatwall (Ppk18)
-   leads to the phosphorylation of endosulfine (Igo1) and inhibition of
-   PP2A·B55, which in turn allows full activation of Cdk1·CyclinB and entry
-   into mitosis with a smaller cell size."]. ppk18Δ fails to reduce size in
+   [source: PMID:26776736 "In the presence of nutrients, greatwall (Ppk18) protein kinase is inhibited by TORC1 and PP2A·B55 is active."] [source: PMID:26776736 "When nutrients are limiting, TORC1 activity falls off, and the activation of greatwall (Ppk18) leads to the phosphorylation of endosulfine (Igo1) and inhibition of PP2A·B55, which in turn allows full activation of Cdk1·CyclinB and entry into mitosis with a smaller cell size."]. ppk18Δ fails to reduce size in
    poor nitrogen; moderate overexpression advances mitosis in rich medium
    (Falcon, from Pérez-Hidalgo & Moreno 2017). This is GO:1905287 (IMP) and
    its parents GO:1901992 (ARBA IEA) and GO:0007346 (IBA).
@@ -44,9 +39,7 @@ P79058), Ser64 in the conserved endosulfine motif.
    igo1-S64A weakly induce ste11+/mei2+ and differentiation, fail to
    phosphorylate Taf12, and pab1Δ suppresses ppk18Δ sterility (Fig 5, Appendix
    Fig S8; full text at PMC). Cached abstract only supports the framework
-   [PMID:29079657 "Taf12 phosphorylation increases early upon starvation and
-   is controlled by the opposing activities of the PP2A phosphatase, which is
-   activated by TORC1, and the TORC2-activated Gad8AKT kinase."]. Falcon adds
+   [source: PMID:29079657 "Taf12 phosphorylation increases early upon starvation and is controlled by the opposing activities of the PP2A phosphatase, which is activated by TORC1, and the TORC2-activated Gad8AKT kinase."]. Falcon adds
    G1-arrest and sporulation defects of ppk18Δ. GO:0031139 IMP kept as ACCEPT
    and made the second core function.
 3. **Quiescence / translation (Falcon only, not cached).** del Dedo 2024 Nat
@@ -55,9 +48,7 @@ P79058), Ser64 in the conserved endosulfine motif.
    used igo1Δ or ppk18Δ cek1Δ, so not attributable to Ppk18 alone. Not
    annotated in GOA; not proposed as NEW (double-mutant evidence, and the work
    of translation is done by Elongator/TORC2-Gad8 downstream).
-4. **Sds23 genetic interaction (full text).** [PMID:31553675 "Both igo1∆ and
-   ppk18∆ mutants alone did not display defects in cell shape, cell length at
-   division, or division symmetry under normal growing conditions"]; double
+4. **Sds23 genetic interaction (full text).** [source: PMID:31553675 "Both igo1∆ and ppk18∆ mutants alone did not display defects in cell shape, cell length at division, or division symmetry under normal growing conditions"]; double
    mutants larger and more bent, but for division symmetry "the double mutants
    were not significantly different from sds23∆ alone despite this trend
    (Figure 5E)". The IGI to GO:1902472 (division site positioning) rests on

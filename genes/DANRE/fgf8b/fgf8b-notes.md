@@ -19,7 +19,7 @@
 - Even at first description it was closer to Fgf8 in sequence
   [PMID:11091072 "In spite of a slightly higher aminoacid similarity to Fgf8"].
 - Synteny: fgf8b on Dre1 with FGF8-flanking orthologues
-  [PMID:19562753 "4 Mb region on zebrafish chromosome Dre1 containing fgf8b (Fig 4B)"].
+  [source: PMID:19562753 "4C) are located in a 0.4 Mb region on zebrafish chromosome Dre1 containing fgf8b (Fig 4B)."].
 - The fgf8b block lost fbxw4, whose introns carry fgf8 enhancers
   [PMID:17387144 "This block has retained NP_056263.1 and POLL , two genes that in the human genome are downstream from FGF8 , but has undergone deletion of fbxw4"].
 - Protein: 212 aa, signal peptide 1-27, one N-glycosylation site; 70.8% identity to fgf8a

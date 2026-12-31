@@ -1,7 +1,7 @@
 # Atp6v1b1 (V-type proton ATPase subunit B, kidney isoform; VATB1_MOUSE, Q91YH6)
 
 ## Identity & Subfamily Placement
-- **Gene / UniProt**: *Mus musculus* `Atp6v1b1` (`UniProtKB:Q91YH6`, 513 aa, sequence version 1; 93% identical to human `ATP6V1B1` `P15313`) [PMID:14585495, "Cloning of the mouse cDNA reveals that murine Atp6v1b1 encodes a 513-amino acid protein with 93% identity to its human ortholog."].
+- **Gene / UniProt**: *Mus musculus* `Atp6v1b1` (`UniProtKB:Q91YH6`, 513 aa, sequence version 1; 93% identical to human `ATP6V1B1` `P15313`) [PMID:14585495; quoted from the paper, not in our copy: Cloning of the mouse cDNA reveals that murine Atp6v1b1 encodes a 513-amino acid protein with 93% identity to its human ortholog.].
 - **PANTHER subfamily**: `PANTHER:PTHR43389:SF1` (`PTN009169438`), the vertebrate epithelial B1 paralog sister to ubiquitous `Atp6v1b2` (`UniProtKB:P62814`, `PTHR43389:SF5`) below vertebrate duplication node `PTN000389708` [file:mouse/Atp6v1b1/Atp6v1b1-phylo.yaml].
 - **Key sequence determinants**: Retains the invariant inter-subunit arginine finger `Arg394` (`PANTHER:PTHR43389#arg_finger`), the `SF1`-characteristic catalytic-interface `Phe365` (`PANTHER:PTHR43389#catalytic_cleft_aromatic`), the non-catalytic `GLPHN` loop `His193`/`Asn194` (`PANTHER:PTHR43389#noncatalytic_loop`), and the placental-mammal C-terminal class-I PDZ-binding motif `Asp510-Thr511-Ala512-Leu513` (`-DTAL`, `PANTHER:PTHR43389#mammalian_b1_pdz_motif`) [file:interpro/panther/PTHR43389/PTHR43389-review.yaml].
 

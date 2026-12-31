@@ -63,19 +63,14 @@ PANTHER PTHR31392:SF1 members in S. cerevisiae + C. albicans
 
 Family biology (established for the *characterized* members, NOT MNT4):
 - The *S. cerevisiae* genome has five type II membrane proteins similar to the
-  alpha-1,3-mannosyltransferase Mnn1p [PMID:10521541 abstract: *"The genome of Saccharomyces cerevisiae
-  contains five genes that encode type II transmembrane proteins with significant amino acid similarity
-  to the alpha-1,3-mannosyltransferase Mnn1p."*].
+  alpha-1,3-mannosyltransferase Mnn1p [source: PMID:10521541 "The genome of Saccharomyces cerevisiae contains five genes that encode type II transmembrane proteins with significant amino acid similarity to the alpha-1,3-mannosyltransferase Mnn1p."] (abstract: *).
 - **MNN1** adds terminal alpha-1,3-mannose to N- and O-linked glycans in the Golgi.
 - **MNT2 and MNT3** (with MNN1) add the 4th and 5th alpha-1,3-linked mannoses of O-linked glycans
-  [PMID:10521541 abstract: *"the MNT2 (YGL257c) and MNT3 (YIL014w) genes in combination with MNN1 have
-  overlapping roles in the addition of the fourth and fifth alpha-1,3-linked mannose residues to form
-  Man4 and Man5 oligosaccharides"*].
+  [source: PMID:10521541 "the MNT2 (YGL257c) and MNT3 (YIL014w) genes in combination with MNN1 have overlapping roles in the addition of the fourth and fifth alpha-1,3-linked mannose residues to form Man4 and Man5 oligosaccharides"] (abstract: *).
 
 ## MNT4-specific evidence (all of it)
 
-1. **Not required for O-glycan synthesis.** [PMID:10521541 abstract: *"whereas MNT4 (YNR059w) does not
-   appear to be required for O-glycan synthesis."*] This is the *only* functional experimental datum
+1. **Not required for O-glycan synthesis.** [source: PMID:10521541 "whereas MNT4 (YNR059w) does not appear to be required for O-glycan synthesis."] (abstract: *) This is the *only* functional experimental datum
    for MNT4, and it is a **negative** result for the O-glycosylation role.
 2. **No enzyme assay / no acceptor substrate reported.** UniProt lists the name as *"Probable
    alpha-1,3-mannosyltransferase MNT4"* and EC **2.4.1.-** (incomplete), PE **3 (inferred from

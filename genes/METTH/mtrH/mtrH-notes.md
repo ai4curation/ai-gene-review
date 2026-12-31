@@ -33,7 +33,7 @@ is not stated in the cached abstract of PMID:10338124.
   TIM barrel (InterPro IPR011005, Gene3D 3.20.20.20; AlphaFold2 models, PMID:38530900).
 - Mechanism of the whole complex: Co(I) nucleophilic attack on the N5-methyl of
   methyl-H4MPT, then demethylation of methyl-cob(III)amide by CoM (Na+-dependent)
-  [PMID:8001564; PMID:11248186 "demethylation being sodium ion-dependent"]. The
+  [source: PMID:11248186 "demethylation being sodium ion-dependent"] (PMID:8001564). The
   methylation half-reaction (MtrH) is therefore not the Na+-coupled step.
 - MtrH is the only soluble subunit, peripherally attached on the cytoplasmic side and
   easily lost [PMID:38530900 "Soluble MtrH, hosting the binding site for methyl-H4MPT is

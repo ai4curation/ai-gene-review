@@ -11,7 +11,7 @@ The TtgABC efflux pump is a tripartite system typical of RND family transporters
 - **TtgB** (PP_1385): Inner membrane RND transporter (proton-dependent substrate extrusion)
 - **TtgC** (PP_1386): Outer membrane factor (OMF/channel)
 
-The three genes form an operon, transcribed from a single promoter upstream of ttgA. Expression is constitutive but regulated by the TtgR repressor (PP_1387), which is transcribed divergently from ttgA [PMID:11251828 "TtgR represses expression from the ttgA promoter... expression from the ttgA promoter increased about 20-fold in TtgR-deficient background"].
+The three genes form an operon, transcribed from a single promoter upstream of ttgA. Expression is constitutive but regulated by the TtgR repressor (PP_1387), which is transcribed divergently from ttgA [PMID:11251828; quoted from the paper, not in our copy: TtgR represses expression from the ttgA promoter... expression from the ttgA promoter increased about 20-fold in TtgR-deficient background].
 
 ## Substrate Specificity and Function
 
@@ -20,7 +20,7 @@ In DOT-T1E strain, TtgABC extrudes toluene, styrene, m-xylene, ethylbenzene, and
 
 ### Antibiotics
 TtgABC confers resistance to multiple antibiotics in KT2440:
-- Chloramphenicol: TtgABC knockout is compromised [PMID:22143519 "survival of a knockout mutant in the TtgABC RND efflux pump... were compromised in the presence of chloramphenicol"]
+- Chloramphenicol: TtgABC knockout is compromised [PMID:22143519; quoted from the paper, not in our copy: survival of a knockout mutant in the TtgABC RND efflux pump... were compromised in the presence of chloramphenicol]
 - Fluoroquinolones and beta-lactams: Overexpression of TtgABC via TtgR mutations leads to increased resistance [PMID:32840000 "Mutants of the first type were more resistant to fluoroquinolones and β-lactams except imipenem, and overproduced the efflux system TtgABC"]
 - Also quinolones, sulfonamides [PMID:24907323]
 - Indole induces ttgABC expression contributing to ampicillin resistance [PMID:28352264]

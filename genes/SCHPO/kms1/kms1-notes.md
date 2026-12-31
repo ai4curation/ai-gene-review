@@ -4,8 +4,8 @@ Context: fungal KASH-side comparator for `modules/linc_complex.yaml`. Human comp
 
 ## Biology (with provenance)
 
-- KASH ONM partner of Sad1 in the meiotic LINC complex [PMID:27889481 "the LINC complex, which comprises the KASH-domain outer NE protein Kms1 and the SUN-domain inner NE protein Sad1"].
-- Present at vegetative SPB but dispensable for growth [PMID:10899136 "Kms1p was also present in vegetative cells and localized to the SPB"].
+- KASH ONM partner of Sad1 in the meiotic LINC complex [source: PMID:27889481 "the LINC complex, which comprises the KASH-domain outer NE protein Kms1 and the SUN-domain inner NE protein Sad1"].
+- Present at vegetative SPB but dispensable for growth [source: PMID:10899136 "Kms1p was also present in vegetative cells and localized to the SPB"].
 - kms1 blocks telomere clustering, disorganizes meiotic chromosomes, reduces allelic and raises ectopic recombination [PMID:10899136].
 - Two-hybrid: Kms1 (202-607) binds dynein light chain Dlc1 [PMID:11907273]; Dlc1 vegetative SPB localization is Kms1-independent.
 - Sad1-Kms1 foci at persistent DSBs couple them to microtubules; Kms1 affects repair pathway choice, not essential for repair [PMID:24943839].

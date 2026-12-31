@@ -57,7 +57,7 @@ UniProt Q9I8G3 (TrEMBL, unreviewed, PE 2), ZFIN:ZDB-GENE-000920-1, 188 aa.
 - Dorsoventral patterning: induces ventral/intermediate genes (hand2, dlx3b/5a/6a, msxe, gsc, nkx3.2/bapx1, barx1) and represses dorsal jag1b/hey1:
   [PMID:22031546 "Edn1 promotes the expression of nkx3.2 and three Dlx genes (dlx3b, dlx5a and dlx6a) in intermediate precursors"],
   [PMID:20431122 "Endothelin 1 (Edn1) inhibits jag1b and hey1 expression in the ventral domain"].
-- Jaw joint: [PMID:12588851 "edn1 (edn1 or sucker) is required for formation of ventral cartilages and joints in the anterior pharyngeal arches"] (wraps), [PMID:16678149 "with a loss of joints that normally form at an intermediate dorsal-ventral position"].
+- Jaw joint: [source: PMID:12588851 "(edn1 or sucker) is required for formation of ventral cartilages and joints in the anterior pharyngeal arches"] (wraps), [PMID:16678149 "with a loss of joints that normally form at an intermediate dorsal-ventral position"].
   Comparator: zebrafish nkx3-2 carries GO:0060272 by IMP (PMID:34411150); edn1 carries no joint term. Basis of the NEW embryonic skeletal joint morphogenesis row (acts_upstream_of_or_within).
 - Outgrowth/proliferation: [PMID:23826316 "ventral-specific edn1-mediated proliferation of neural crest derived cells is required for DV expansion and outgrowth"].
 - Dermal bones, dose-dependent: [PMID:12588850 "We propose that Edn1 acts as a morphogen"].
