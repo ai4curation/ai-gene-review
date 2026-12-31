@@ -1,4 +1,7 @@
 ---
+transcribed_opencell:
+- PSMG2,ENSG00000128789,nucleoplasm;cytoplasmic,,
+- PSMG2 | Q969U7 | ENST00000585331 | C
 transcribed_hpa_cells:
 - HPA046741 A-431 75.9 Nuclear bodies
 - HPA046741 U-251MG 58.8 Nuclear bodies
@@ -52,11 +55,11 @@ Accessed 2026-12-31.
 
 target_name,ensg_id,annotations_grade_3,annotations_grade_2,annotations_grade_1
 
-PSMG2,ENSG00000128789,nucleoplasm;cytoplasmic,,
+See the first transcribed OpenCell row above.
 
 Selected library metadata (gene, accession, transcript, tagged terminus)
 
-PSMG2 | Q969U7 | ENST00000585331 | C
+See the second transcribed OpenCell row above.
 
 https://opencell.czbiohub.org/data/datasets/opencell-localization-annotations.csv
 

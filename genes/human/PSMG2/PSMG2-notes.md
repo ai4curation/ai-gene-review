@@ -19,3 +19,9 @@ iRhom1 affects PAC2 abundance in HEK293 cells and the interaction of tagged PAC2
 Both UniProt nuclear ISS records from mouse Q9EST4 are retained with their separate source dates. QuickGO carries has_output GO:0005839 on the IDA and IGI chaperone-mediated assembly records and part_of CL:0000019 on the sperm nuclear HDA. The TSV lacks an extension column. The PAINT donors were inspected by accession and reference. The gene and family trees place the mouse and yeast proteins in SF1. The literature review used primary reports and records directly. The Perplexity research provider was unavailable.
 
 The current checklist key omits source dates. Its single ISS entry covers the 2008-01-29 and 2025-10-27 records. The independent GOA row-count check compares all 37 records as a multiset. The checklist pilot reports one duplicate key for those dates.
+
+## Comparison with PSMG1, 2026-12-31
+
+The human PSMG1 review proposes proteasome binding (GO:0070628) for the PSMA5 and PSMA7 interactions from PMID:16251969. The experiment recovered the PAC1–PAC2 heterodimer on assembly intermediates. The human structures show PAC1–PAC2 release as the proteolytic core matures (PMID:39294158). Both α-subunit contacts support core-particle assembly for each chaperone. The PSMG1 replacements need a separate correction.
+
+The Arabidopsis assembly comparison (PMID:33033180) maps to At3g18940, UniProtKB Q9LJ72. The PANTHER 19.0 PTHR12970 release tree identifies the Arabidopsis leaf as AN155 (PTN000311838, SF1). This places the comparison on the plant branch.
