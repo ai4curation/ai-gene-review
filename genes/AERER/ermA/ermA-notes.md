@@ -156,3 +156,41 @@ A working provider exists for this repo — `just deep-research-claude-code <org
 was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
 retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
 and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.
+
+## A false "no term" claim, found by auditing the construction (2026-12-31)
+
+The `GO:0031167` row said the term was "as precise as GO allows on the process side: there is no term
+for methylation of the peptidyl transferase centre or of a particular 23S nucleotide." The second half
+is true. The first half was **false**, and it was holding an `ACCEPT` on a general term.
+
+**`GO:0070475` rRNA base methylation** is current, is an `is_a` descendant of `GO:0031167` (verified
+against QuickGO on 2026-12-31), and is defined as "The addition of a methyl group to an atom in the
+nucleoside base portion of a nucleotide residue in an rRNA molecule." Erm dimethylates the **N6 of
+adenine 2058** — an atom of a base — so the term is true of this enzyme and one level deeper than the
+row claimed was available.
+
+Both process rows now `MODIFY` to it: `GO:0000154` rRNA modification, which previously pointed at
+`GO:0031167`, and `GO:0031167` itself. `core_functions.directly_involved_in` follows.
+
+I checked for something deeper before repointing, rather than stopping at the first improvement.
+`GO:0070475` has exactly **one** child, `GO:0070476` rRNA (guanine-N7)-methylation, which is the wrong
+base for Erm. Every adenine-methylation term in GO — `GO:0008988`, `GO:0000179`, `GO:0106142`,
+`GO:0070040` — is **molecular_function**, not process, and `GO:0120049` adenine-N6 methylation is for
+snRNA. So `GO:0070475` is genuinely the deepest process term that fits, and the surviving half of the
+original claim stands: no process term names a particular 23S nucleotide.
+
+The row's own evidence supports the refinement, which is what CLAUDE.md requires of a `MODIFY`: its
+UniProt quote is the SIMILARITY line naming the "rRNA adenine **N(6)**-methyltransferase family", and
+N6 is a base atom.
+
+### How it was found, and why that matters
+
+Not by re-reading the review. A sibling session's landed NOD2 review had asserted three times that GO
+had no term for a relation, each assertion false, and each one justifying a `REMOVE` of a real row.
+That prompted a scan of all 30 reviews in this slice for the same construction — "no term", "GO lacks",
+"does not exist" — with the query's positive control verified first.
+
+**No `REMOVE` or `MARK_AS_OVER_ANNOTATED` in this slice rests on such a claim**, so the dangerous
+version of the failure is absent here. What the scan found instead was this: a false "no term" claim
+propping up an `ACCEPT` on a term that had a usable descendant. Less harmful than a deletion, and still
+a wrong annotation decision in three reviews.
