@@ -2,24 +2,24 @@
 
 ## Identity and core molecular function
 - Arabidopsis mitogen-activated protein kinase 6; CMGC/MAPK family, TEY-motif (TXY motif at 221-223). EC 2.7.11.24. Kinase domain residues 63-348; ATP-binding K92 (invariant Lys) essential.
-- Core MF = MAP kinase activity (GO:0004707) / protein serine/threonine kinase activity. Activated by dual phosphorylation on Thr221/Tyr223 [PMID:10713056 "AtMPK6 is phosphorylated on threonine and tyrosine residues in elicited cells"].
-- Substrate consensus is proline-directed L/P-x-S/T-P-R/K [PMID:22631074 "a preference towards the sequence L/P-P/X-S-P-R/K for both kinases"].
-- K92M/K93M abolish kinase activity (UniProt MUTAGEN) [PMID:11875555 "MUTAGENESIS OF LYS-92 AND LYS-93"]. Crystal structures 5CI6, 6DTL.
+- Core MF = MAP kinase activity (GO:0004707) / protein serine/threonine kinase activity. Activated by dual phosphorylation on Thr221/Tyr223 [source: PMID:10713056 "AtMPK6 is phosphorylated on threonine and tyrosine residues in elicited cells"].
+- Substrate consensus is proline-directed L/P-x-S/T-P-R/K [source: PMID:22631074 "a preference towards the sequence L/P-P/X-S-P-R/K for both kinases"].
+- K92M/K93M abolish kinase activity (UniProt MUTAGEN) [source: file:ARATH/MPK6/MPK6-uniprot.txt "MUTAGENESIS OF LYS-92 AND LYS-93"] (PMID:11875555). Crystal structures 5CI6, 6DTL.
 
 ## Upstream activators (MAPKKs) — these are the IPI "protein binding" partners
 - MKK2 (Q9S7U9), MKK4 (O80397), MKK5 (Q8RXG3), MKK6 (Q9FJV0); also MKK3, MKK7, MKK9. MAPKKKs: MEKK1, YODA, ANP1, MKKK20.
 - These IPI bare protein-binding annotations (PMID:15225555, 19513235, 21798944, 32612234, 27913741) are uninformative and were marked REMOVE; the cascade relationship is captured by MAPK cascade (GO:0000165).
 
 ## Substrates (also annotated as bare protein binding -> REMOVE)
-- ERF104 (Q9FKG1) [PMID:19416906 "the in vivo enzyme-substrate interaction of the Arabidopsis thaliana MAP kinase, MPK6, with an ethylene response factor (ERF104)"]
-- MYB41 (Q9M0J5), Ser251 [PMID:22575450 "Ser(251) in MYB41 was identified as the site phosphorylated by MPK6"]
-- VQ4 (O82170), IKU1/VQ14 (Q5M750) [PMID:24750137 "target a subclass of 'VQ-motif'-containing proteins to regulate immune responses"]
-- LIP5 (Q9SZ15) [PMID:25010425 "LIP5 is a target of pathogen-responsive ... MPKs"]
-- PTI1-4/CARK3 (O80719), OXI1 [PMID:21276203 "OXI1 and PTI1-4 were substrates of MPK3 and MPK6 in vitro"]
-- ICE1 (AT3G26744) [PMID:29056553 "MPK3- and MPK6-Mediated ICE1 Phosphorylation Negatively Regulates ICE1 Stability and Freezing Tolerance"]
-- BASL (Q5BPF3), YDA (Q9CAD5) [PMID:25843888 "BASL polarity protein controls a MAPK signaling feedback loop"]
-- AHL13 (AT4G17950) [PMID:33419940 "AT-hook motif nuclear localized protein AHL13 in PAMP-triggered immunity"]
-- WRKY34/WRKY2 [PMID:24830428 "Phosphorylation of a WRKY transcription factor by MAPKs is required for pollen development"]
+- ERF104 (Q9FKG1) [source: PMID:19416906 "the in vivo enzyme-substrate interaction of the Arabidopsis thaliana MAP kinase, MPK6, with an ethylene response factor (ERF104)"]
+- MYB41 (Q9M0J5), Ser251 [source: PMID:22575450 "Ser(251) in MYB41 was identified as the site phosphorylated by MPK6"]
+- VQ4 (O82170), IKU1/VQ14 (Q5M750) [source: PMID:24750137 "target a subclass of 'VQ-motif'-containing proteins to regulate immune responses"]
+- LIP5 (Q9SZ15) [source: PMID:25010425 "LIP5 is a target of pathogen-responsive ... MPKs"]
+- PTI1-4/CARK3 (O80719), OXI1 [source: PMID:21276203 "OXI1 and PTI1-4 were substrates of MPK3 and MPK6 in vitro"]
+- ICE1 (AT3G26744) "MPK3- and MPK6-Mediated ICE1 Phosphorylation Negatively Regulates ICE1 Stability and Freezing Tolerance" (PMID:29056553)
+- BASL (Q5BPF3), YDA (Q9CAD5) [source: PMID:25843888 "BASL polarity protein controls a MAPK signaling feedback loop"]
+- AHL13 (AT4G17950) [source: PMID:33419940 "AT-hook motif nuclear localized protein AHL13 in PAMP-triggered immunity"]
+- WRKY34/WRKY2 "Phosphorylation of a WRKY transcription factor by MAPKs is required for pollen development" (PMID:24830428)
 - Also ACS2/ACS6 and EIN3 (UniProt FUNCTION; ethylene), SPCH (stomatal).
 
 ## Negative regulators (phosphatases) — phosphatase binding GO:0019902 kept (informative)
@@ -27,8 +27,8 @@
 - PTP1 IPI from PMID:27029354 is annotated as phosphatase binding (GO:0019902) — kept as ACCEPT since it is more informative than bare protein binding.
 
 ## Localization
-- Cytoplasm (resting) and nucleus (upon activation/phosphorylation) [PMID:15500467 "activation and nuclear translocation ... during ozone exposure"; PMID:31235876 nuclear, stomatal].
-- Cytosol HDA [PMID:28887381]. Cell cortex via BASL recruitment [PMID:25843888]. Preprophase band, phragmoplast, TGN, PM in dividing root cells [PMID:19832943 "distinct fine spots in the pre-prophase band and phragmoplast ... plasma membrane (PM) and the trans-Golgi network (TGN)"].
+- Cytoplasm (resting) and nucleus (upon activation/phosphorylation) [source: PMID:15500467 "activation and nuclear translocation ... during ozone exposure"] (PMID:31235876 nuclear, stomatal).
+- Cytosol HDA [PMID:28887381]. Cell cortex via BASL recruitment [PMID:25843888]. Preprophase band, phragmoplast, TGN, PM in dividing root cells [source: PMID:19832943 "distinct fine spots in the pre-prophase band and phragmoplast ... plasma membrane (PM) and the trans-Golgi network (TGN)"].
 
 ## Pleiotropy / biological processes (mostly KEEP_AS_NON_CORE)
 - Immunity (FLS2->MEKK1-MKK4/MKK5-MPK3/MPK6) [PMID:11875555]; camalexin biosynthesis [PMID:18378893]; priming [PMID:19318610]; bacterial/fungal defense [PMID:11875555, 21947882].
@@ -92,9 +92,9 @@ REMOVE annotations with bare-title supporting_text left as-is (out of scope; REM
 
 Context: MPK6 is a member of the `stomatal_lineage_development` module (EPF2 -> ERECTA/TMM -> YDA -> MKK4/5 -> MPK3/6 -> SPCH/SCRM).
 
-- GO:0005829 cytosol (HDA, PMID:28887381): UNDECIDED -> ACCEPT. The HDA is a curated high-throughput direct assay; MPK6 cytoplasmic localization is independently documented (MPK6-YFP in nucleus and cytoplasm of stomatal lineage cells [PMID:25843888 "Considering the overall subcellular localization of MPK6-YFP in the stomatal lineage cells (both nucleus and cytoplasm, data not shown)"]; MPK6 interacts with PTP1 "in the cytoplasm and nucleus" [PMID:27029354]). Accepted deferring to the curator; the MPK6-specific row lives in supplementary data not in our cache.
-- GO:0005938 cell cortex (IDA and IEA, PMID:25843888): KEEP_AS_NON_CORE -> ACCEPT, because cortical recruitment by BASL with YODA is part of MPK6's developmental core function (stomatal asymmetric division) already listed in core_functions [PMID:25843888 "Phosphorylated BASL functions as a scaffold and recruits the MAPKKK YODA and MPK3/6 to spatially concentrate signaling at the cortex"].
-- GO:0042742 defense response to bacterium (IEP, PMID:11875555): KEEP_AS_NON_CORE -> ACCEPT, to agree with the immunity core function [PMID:11875555 "Activation of this MAPK cascade confers resistance to both bacterial and fungal pathogens"].
+- GO:0005829 cytosol (HDA, PMID:28887381): UNDECIDED -> ACCEPT. The HDA is a curated high-throughput direct assay; MPK6 cytoplasmic localization is independently documented (MPK6-YFP in nucleus and cytoplasm of stomatal lineage cells [source: PMID:25843888 "Considering the overall subcellular localization of MPK6-YFP in the stomatal lineage cells (both nucleus and cytoplasm, data not shown)"]; MPK6 interacts with PTP1 "in the cytoplasm and nucleus" [PMID:27029354]). Accepted deferring to the curator; the MPK6-specific row lives in supplementary data not in our cache.
+- GO:0005938 cell cortex (IDA and IEA, PMID:25843888): KEEP_AS_NON_CORE -> ACCEPT, because cortical recruitment by BASL with YODA is part of MPK6's developmental core function (stomatal asymmetric division) already listed in core_functions [source: PMID:25843888 "Phosphorylated BASL functions as a scaffold and recruits the MAPKKK YODA and MPK3/6 to spatially concentrate signaling at the cortex"].
+- GO:0042742 defense response to bacterium (IEP, PMID:11875555): KEEP_AS_NON_CORE -> ACCEPT, to agree with the immunity core function [source: PMID:11875555 "Activation of this MAPK cascade confers resistance to both bacterial and fungal pathogens"].
 - Validation now clean (no warnings); status set to COMPLETE.
 
 
