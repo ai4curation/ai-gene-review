@@ -95,20 +95,13 @@ lipoprotein pairs [source: PMID:8071606 "Inhibition followed the order of very l
 ### 1999: the two literatures merge
 
 [PMID:9880564] is the pivotal paper. Purification exploited LDL association
-["Purification of LTIP, in contrast to other published protocols, took advantage
-of the tight association of this protein with LDL."]; N-terminal sequencing
+[source: PMID:9880564 "Purification of LTIP, in contrast to other published protocols, took advantage of the tight association of this protein with LDL."]; N-terminal sequencing
 matched the apoF cDNA; recombinant apoF from transfected COS-7 cells reproduced
-the activity ["Conditioned media containing secreted apoF demonstrated CETP
-inhibitor activity, whereas cells transfected with vector alone did not."]; and
-the conclusion is flat ["We conclude that LTIP and apoF are identical."].
+the activity [source: PMID:9880564 "Conditioned media containing secreted apoF demonstrated CETP inhibitor activity, whereas cells transfected with vector alone did not."]; and
+the conclusion is flat [source: PMID:9880564 "We conclude that LTIP and apoF are identical."].
 
-It also stated the selectivity ["Although LTIP inhibits CETP activity among
-different lipoprotein classes, it preferentially suppresses transfer events
-involving low density lipoprotein (LDL), whereas transfers involving high density
-lipoprotein as donor are less affected."] and — importantly for the particle
-question below — contradicted the earlier HDL assignment ["In contrast to that
-previously reported, apoF was shown to be associated almost exclusively with LDL,
-identical to the distribution of LTIP activity."].
+It also stated the selectivity [source: PMID:9880564 "Although LTIP inhibits CETP activity among different lipoprotein classes, it preferentially suppresses transfer events involving low density lipoprotein (LDL), whereas transfers involving high density lipoprotein as donor are less affected."] and — importantly for the particle
+question below — contradicted the earlier HDL assignment [source: PMID:9880564 "In contrast to that previously reported, apoF was shown to be associated almost exclusively with LDL, identical to the distribution of LTIP activity."].
 
 This is the annotation-relevant paper that GO has never used.
 
@@ -149,8 +142,7 @@ essentially all apoF activity is on LDL. This is not a dispute to be resolved by
 choosing a side; it is a two-state system, and any CC annotation that records only
 one of the two misrepresents the biology.
 
-VLDL is a different matter. Lagor et al. found none ["Apo F was not detected on
-VLDL or HDL2."], and the review qualifies the later report
+VLDL is a different matter. Lagor et al. found none [source: PMID:19008531 "Apo F was not detected on VLDL or HDL2."], and the review qualifies the later report
 [source: PMID:32520778 "Although ApoF was not detected on VLDL in that study, a recent lipoproteomic analysis showed that ApoF in VLDL is 5-fold lower that than associated with LDL (39)."]. UniProt's FUNCTION line nonetheless says apoF "Also
 associates to a lesser degree with VLDL, Apo-AI and Apo-AII", citing
 PubMed:9880564, whose abstract does not mention VLDL. **Decision: no VLDL

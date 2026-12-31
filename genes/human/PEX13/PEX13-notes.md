@@ -58,8 +58,7 @@ membrane assembly. [source: PMID:8858165 "loss of Pex13p further reduces the amo
 Cited `file:human/PEX13/PEX13-deep-research-falcon.md` on the GO:0008320 and GO:0016561
 rows and in `core_functions`, where it genuinely informed the decision — it is the source
 that frames PEX13 as the conduit rather than a docking-only factor
-["PEX13 contributes the core **translocation conduit** in the peroxisomal
-docking/translocation module (DTM)"], which is exactly the point on which I reversed the
+[source: file:human/PEX13/PEX13-deep-research-falcon.md "PEX13 contributes the core **translocation conduit** in the peroxisomal docking/translocation module (DTM)"], which is exactly the point on which I reversed the
 GO:0008320 call.
 
 ### Notable

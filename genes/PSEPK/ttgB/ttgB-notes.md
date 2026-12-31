@@ -16,7 +16,7 @@ The three genes form an operon, transcribed from a single promoter upstream of t
 ## Substrate Specificity and Function
 
 ### Organic Solvents
-In DOT-T1E strain, TtgABC extrudes toluene, styrene, m-xylene, ethylbenzene, and propylbenzene [source: PMID:11395460 "TtgABC and TtgGHI pumps extruded toluene, styrene, m-xylene, ethylbenzene, and propylbenzene"]. However, in KT2440 this operon may not function primarily in toluene efflux [UniProt CAUTION: "In KT2400 this operon does not seem to function in toluene efflux"].
+In DOT-T1E strain, TtgABC extrudes toluene, styrene, m-xylene, ethylbenzene, and propylbenzene [source: PMID:11395460 "TtgABC and TtgGHI pumps extruded toluene, styrene, m-xylene, ethylbenzene, and propylbenzene"]. However, in KT2440 this operon may not function primarily in toluene efflux [source: file:PSEPK/ttgB/ttgB-uniprot.txt "In KT2400 this operon does not seem to function in toluene efflux"] (UniProt CAUTION).
 
 ### Antibiotics
 TtgABC confers resistance to multiple antibiotics in KT2440:

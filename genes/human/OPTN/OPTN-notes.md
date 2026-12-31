@@ -19,7 +19,7 @@ OPTN simultaneously binds ubiquitinated cargo (via UBAN) and ATG8/LC3/GABARAP (v
 
 ## Ubiquitin binding (MF)
 - GO:0070530 K63-linked polyubiquitin modification-dependent protein binding (IBA + IEA) — core; UBAN binds K63 and linear chains.
-- GO:0031593 polyubiquitin modification-dependent protein binding (IDA, PMID:21617041) — core; OPTN bound to ubiquitin chains but not mono-ubiquitin ["OPTN bound to ubiquitin chains and autophagy modifiers ... but not to mono-ubiquitin"].
+- GO:0031593 polyubiquitin modification-dependent protein binding (IDA, PMID:21617041) — core; OPTN bound to ubiquitin chains but not mono-ubiquitin [source: PMID:21617041 "OPTN bound to ubiquitin chains and autophagy modifiers ... but not to mono-ubiquitin"].
 - GO:0030674 protein-macromolecule adaptor activity (IPI, PMID:25803835, TBK1) — captures adaptor/bridging function; core MF for receptor role.
 
 ## Golgi / membrane trafficking (secondary, real)

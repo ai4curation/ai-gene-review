@@ -17,9 +17,7 @@
 - Required for mitochondrial inner membrane organization; functions through association with MICOS and
   the SAM complex. [source: file:human/DNAJC11/DNAJC11-uniprot.txt "Required for mitochondrial inner membrane organization. Seems to function through its association with the MICOS complex and the mitochondrial outer membrane sorting assembly machinery (SAM) complex."]
 - Part of the MIB (mitochondrial intermembrane space bridging) complex spanning both mito membranes.
-  [uniprot SUBUNIT "The MICOS and SAM complexes together with DNAJC11 are part of a large protein complex
-  spanning both mitochondrial membranes termed the mitochondrial intermembrane space bridging (MIB)
-  complex."]
+  [source: file:human/DNAJC11/DNAJC11-uniprot.txt "The MICOS and SAM complexes together with DNAJC11 are part of a large protein complex spanning both mitochondrial membranes termed the mitochondrial intermembrane space bridging (MIB) complex."] (uniprot SUBUNIT)
 - Originally found in mitofilin (IMMT)/SAM50/metaxin complex. [PMID:17624330 - mitofilin complex with
   SAM50, metaxins 1/2, CHCHD3/6 and DnaJC11] (uniprot ref, not in GOA).
 - Mouse hypomorph: motor neuron pathology with cristae disorganization, mitochondria losing proper inner

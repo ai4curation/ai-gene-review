@@ -12,14 +12,14 @@
 ## Sequence
 
 - The entry is a truncated SNAP23 product [source: file:EQUAS/SNAP23/SNAP23-bioinformatics/RESULTS.md "The donkey entry A0A8C4M285 is a 97-residue product."].
-- It keeps the first SNARE motif and the palmitoylated cysteine linker [RESULTS.md "all five linker cysteines (human C79, C80, C83, C85, C87) are conserved"].
-- It lacks the second SNARE motif [RESULTS.md "The product lacks the human region 90..211, which includes the C-terminal t-SNARE coiled-coil motif (Qc, human 146..208)."].
+- It keeps the first SNARE motif and the palmitoylated cysteine linker [source: file:EQUAS/SNAP23/SNAP23-bioinformatics/RESULTS.md "all five linker cysteines (human C79, C80, C83, C85, C87) are conserved"] (RESULTS.md).
+- It lacks the second SNARE motif [source: file:EQUAS/SNAP23/SNAP23-bioinformatics/RESULTS.md "The product lacks the human region 90..211, which includes the C-terminal t-SNARE coiled-coil motif (Qc, human 146..208)."] (RESULTS.md).
 - Other donkey SNAP23 entries exist in UniProt (A0A8C4M333, 211 aa; A0A8C4M5X5, 222 aa; A0A9L0K6I4, 209 aa; A0A9L0J3X0, 158 aa), queried 2026-10-14.
 
 ## Function (human ortholog)
 
-- [human UniProt "SNAP23 is a t-SNARE (target-SNARE) that resides on"] target membranes and functions in fusion of transport vesicles with the plasma membrane; it supplies two of the four helices of the SNARE bundle.
-- Localization: [human UniProt "Lipid-anchor {ECO:0000269|PubMed:21044946}"]; donkey record [donkey UniProt "SUBCELLULAR LOCATION: Cell membrane"].
+- [source: file:human/SNAP23/SNAP23-uniprot.txt "SNAP23 is a t-SNARE (target-SNARE) that resides on"] (human UniProt) target membranes and functions in fusion of transport vesicles with the plasma membrane; it supplies two of the four helices of the SNARE bundle.
+- Localization: [source: file:human/SNAP23/SNAP23-uniprot.txt "Lipid-anchor {ECO:0000269|PubMed:21044946}"] (human UniProt); donkey record [source: file:EQUAS/SNAP23/SNAP23-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane"].
 
 ## Review decisions (summary)
 

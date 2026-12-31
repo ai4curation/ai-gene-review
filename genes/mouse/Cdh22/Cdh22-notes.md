@@ -21,11 +21,10 @@ online 2026-11-26); cited by DOI, cached at `publications/DOI_10.1038_s41593-026
 ### New finding (Kroon et al. 2026): CDH22 is the FEZF2 effector for PV+ perisomatic inhibition
 - CDH22 is one of three top-ranked cell-surface molecules (with Cntn6, Igsf21) downregulated
   when L5 ET neuron activity is lowered [source: DOI:10.1038/s41593-026-02515-6 "the three top-ranked genes downregulated by a reduction in the activity of L5 ET neurons, Cdh22, Cntn6 and Igsf21, encode cell-surface molecules"]. It functions **downstream of the transcription factor FEZF2**
-  in an activity-dependent manner [... "the cell-surface molecule CDH22 functions downstream of
-  FEZF2 in L5 ET pyramidal cells in an activity-dependent manner"]: FEZF2 overexpression raises
-  Cdh22 (+22%) [... "overexpression of Fezf2 increases Cdh22 expression"], shFezf2 abolishes the
+  in an activity-dependent manner [source: DOI:10.1038/s41593-026-02515-6 "the cell-surface molecule CDH22 functions downstream of FEZF2 in L5 ET pyramidal cells in an activity-dependent manner"]: FEZF2 overexpression raises
+  Cdh22 (+22%) [source: DOI:10.1038/s41593-026-02515-6 "overexpression of Fezf2 increases Cdh22 expression"], shFezf2 abolishes the
   activity-induced Cdh22 increase, and activity promotes FOS binding to intronic Cdh22 regions
-  [... "activity promotes FOS binding to intronic regions of the Cdh22 locus, but not of Cntn6"].
+  [source: DOI:10.1038/s41593-026-02515-6 "activity promotes FOS binding to intronic regions of the Cdh22 locus, but not of Cntn6"].
 - **Localization:** overexpressed CDH22-HA is "primarily restricted to the perisomatic plasma
   membrane" and "clusters at the postsynaptic sites of PV+ inputs in ET neurons" → NEW CC row
   `GO:0098982 GABA-ergic synapse` (IDA; caveat: tagged overexpression construct).
@@ -35,7 +34,7 @@ online 2026-11-26); cited by DOI, cached at `publications/DOI_10.1038_s41593-026
   the adhesion molecule physically at the synapse (participation test passes — unlike the TF
   FEZF2, which acts upstream), so `involved_in` is appropriate, as for neuroligins.
 - **Specificity:** knockdown of Cdh22 (or Fezf2) does **not** affect mEPSCs
-  [... "knockdown of Fezf2 or Cdh22 did not affect mEPSCs"] — the role is inhibitory-specific.
+  [source: DOI:10.1038/s41593-026-02515-6 "knockdown of Fezf2 or Cdh22 did not affect mEPSCs"] — the role is inhibitory-specific.
 - **Partner:** "CDH22 can form homophilic and heterophilic interactions with other
   cadherin-family members"; Cdh7 is enriched in PV+ basket cells, a candidate heterophilic
   trans-synaptic partner. Left as a `suggested_question` / `knowledge_gap`, not asserted.

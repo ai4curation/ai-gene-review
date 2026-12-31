@@ -40,12 +40,10 @@ publications and the bioRxiv preprint of PMID:32857975 (read 2026-10-01).
   [source: DOI:10.1101/2020.02.27.967653 "Distinct patches of vinculin are observed in the filopodia."]; "both antibodies stain the cell body and multiple distinct patches along
   filopodia".
 - Co-immunostaining with anti-integrin beta2 (β2E3): partial overlap
-  ["Co-immunostaining showed a partial overlap, some patches contain both, whereas others
-  have just one of the proteins"]. Authors' interpretation: "may represent anchorage
+  [source: DOI:10.1101/2020.02.27.967653 "Co-immunostaining showed a partial overlap, some patches contain both, whereas others have just one of the proteins"]. Authors' interpretation: "may represent anchorage
   sites of adhesion" (speculative; no further markers, no live imaging of vinculin).
 - On fibronectin-coated versus BSA-coated coverslips, vinculin fluorescence intensity in
-  filopodia increases (Fig. 3H) ["The overall fluorescence intensity of integrin β2 and
-  vinculin staining within filopodia increased"], interpreted as recruitment.
+  filopodia increases (Fig. 3H) [source: DOI:10.1101/2020.02.27.967653 "The overall fluorescence intensity of integrin β2 and vinculin staining within filopodia increased"], interpreted as recruitment.
 - Antibody validation (Fig 3 supp 1): Western blots of the purified antigen and of
   soluble/insoluble Capsaspora extracts ("major bands at the predicted molecular
   weights"), IP + mass spectrometry versus IgG control ("strong specificity"), and
@@ -66,8 +64,7 @@ publications and the bioRxiv preprint of PMID:32857975 (read 2026-10-01).
   talin-activated actin coupling at cell-substrate contacts is ancestral; for Capsaspora
   itself only the localisation is shown.
 - Origin of the adhesome [source: PMID:20479219 "all scaffolding proteins involved in the integrin adhesion apparatus (that is, α-actinin, vinculin, paxillin, and talin) are common among unikonts"]; the authors argued the scaffolds predate integrins and were
-  co-opted ["an ancient scaffolding machinery was coopted to the integrin adhesion
-  system"].
+  co-opted [source: PMID:20479219 "an ancient scaffolding machinery was coopted to the integrin adhesion system"].
 
 ## Curation decisions (summary)
 

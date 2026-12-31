@@ -10,7 +10,7 @@ marked as over-annotated. Cluster context supports rfbC as the committed PSEPK
 step-three representative. Final actions: 3 ACCEPT, 1 MODIFY,
 1 MARK_AS_OVER_ANNOTATED; no PENDING or unresolved row.
 
-Provenance: [UniProt Q88LZ4, "forming dTDP-6-deoxy-L-lyxo-4-hexulose"] and `projects/P_PUTIDA/deep-research/PSEPK__dtdp_l_rhamnose_biosynthesis__ppu00523-deep-research-openscientist.md`.
+Provenance: [source: file:PSEPK/rfbC/rfbC-uniprot.txt "forming dTDP-6-deoxy-L-lyxo-4-hexulose"] (UniProt Q88LZ4) and `projects/P_PUTIDA/deep-research/PSEPK__dtdp_l_rhamnose_biosynthesis__ppu00523-deep-research-openscientist.md`.
 
 ## Completion pass (2026-11-10, dTDP-L-rhamnose module)
 

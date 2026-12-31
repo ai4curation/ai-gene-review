@@ -50,8 +50,8 @@
 ## Functional Evidence
 
 ### Mouse Knockout Studies
-- Progressive photoreceptor degeneration (rods and cones) [Deep research: "C8orf37 knockout mouse, the absence of CFAP418 caused disorganized photoreceptor outer segment discs"]
-- **Disorganized outer segment discs**: Key phenotype, suggests role in disc morphogenesis [Deep research: "severely disorganized outer segment discs in photoreceptors lacking CFAP418"]
+- Progressive photoreceptor degeneration (rods and cones) [source: file:human/CFAP418/CFAP418-deep-research.md "C8orf37 knockout mouse, the absence of CFAP418 caused disorganized photoreceptor outer segment discs"] (Deep research)
+- **Disorganized outer segment discs**: Key phenotype, suggests role in disc morphogenesis [source: file:human/CFAP418/CFAP418-deep-research.md "severely disorganized outer segment discs in photoreceptors lacking CFAP418"] (Deep research)
 - Normal connecting cilium structure
 - No systemic BBS features in mice (species difference)
 

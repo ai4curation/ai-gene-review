@@ -25,7 +25,7 @@ UniProt: P51798 (CLCN7_HUMAN), "H(+)/Cl(-) exchange transporter 7", 805 aa, gene
 ## Physiological role
 
 - Provides counter-ion (Cl-) flux that permits V-ATPase-driven luminal acidification of lysosomes and the osteoclast resorption lacuna; loss reduces lysosomal acidification [PMID:18449189]. Note nuance: some studies report normal steady-state lysosomal pH in Clcn7-/- mice, suggesting the dominant role is raising luminal [Cl-] using the H+ gradient rather than a simple shunt [source: PMID:32851177 "lysosomal pH is normal in Clcn7−/− and Ostm1−/− mice ... the major role of CLC-7 is to increase the luminal Cl− concentration"]. The Y715C gain-of-function variant alters lysosomal pH, supporting a role in pH regulation [PMID:32851177].
-- Loss-of-function → osteopetrosis (OPTB4 recessive, OPTA2/Albers-Schonberg dominant) and lysosomal storage / neurodegeneration. UniProt DISEASE. Gain-of-function de novo Y715C → hypopigmentation/organomegaly/delayed myelination (HOD), with increased lysosomal acidification [VARIANT 715 "increased voltage-gated chloride channel activity; increased lysosomal lumen acidification"].
+- Loss-of-function → osteopetrosis (OPTB4 recessive, OPTA2/Albers-Schonberg dominant) and lysosomal storage / neurodegeneration. UniProt DISEASE. Gain-of-function de novo Y715C → hypopigmentation/organomegaly/delayed myelination (HOD), with increased lysosomal acidification [source: file:human/CLCN7/CLCN7-uniprot.txt "increased voltage-gated chloride channel activity; increased lysosomal lumen acidification"] (VARIANT 715).
 
 ## Annotation review reasoning
 

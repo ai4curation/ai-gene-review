@@ -104,8 +104,7 @@ annotated on this gene with IDA and IMP evidence.
   (`relevance: MEDIUM`, `correctness: UNVERIFIED` — LLM synthesis, used only where
   UniProt or PMID:10745006 corroborate). It is also now cited as `supported_by` on the
   `response to nutrient` IBA, where it genuinely does support the claim
-  [file "BCKDK is upregulated under nutrient-excess conditions and suppressed during
-  nutrient scarcity or catabolic stress"].
+  [source: file:human/BCKDHB/BCKDHB-deep-research-falcon.md "BCKDK is upregulated under nutrient-excess conditions and suppressed during nutrient scarcity or catabolic stress"].
 
 **GO:0007584 response to nutrient (IBA)** — kept `KEEP_AS_NON_CORE`, but the reasoning is
 now grounded in the PAINT data rather than assertion: the IBD sits at

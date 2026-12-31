@@ -21,55 +21,35 @@ The mouse orthologue P57110 has 10 annotations, all IBA/IEA, and no experimental
 
 - **PMID:10438512** (Vazquez 1999, JBC; abstract only in cache, `full_text_available: false`).
   The METH-1/METH-2 paper that defines the gene. Recombinant human METH-2 (= ADAMTS8) is a
-  secreted, proteolytically processed protein ["Both METH-1 and METH-2 represent single copy
-  genes, which encode secreted and proteolytically processed proteins."] that suppresses
-  FGF-2-induced corneal vascularisation and VEGF-induced CAM angiogenesis ["METH proteins
-  suppressed fibroblast growth factor-2-induced vascularization in the cornea pocket assay
-  and inhibited vascular endothelial growth factor-induced angiogenesis in the chorioallantoic
-  membrane assay."], more potently than TSP-1 or endostatin on a molar basis, and it inhibits
-  endothelial but not fibroblast or smooth-muscle proliferation ["METH-1 and METH-2 were
-  shown to inhibit endothelial cell proliferation, but not fibroblast or smooth muscle
-  growth."]. The host species of the cornea and CAM assays is not stated in the cached
+  secreted, proteolytically processed protein [source: PMID:10438512 "Both METH-1 and METH-2 represent single copy genes, which encode secreted and proteolytically processed proteins."] that suppresses
+  FGF-2-induced corneal vascularisation and VEGF-induced CAM angiogenesis [source: PMID:10438512 "METH proteins suppressed fibroblast growth factor-2-induced vascularization in the cornea pocket assay and inhibited vascular endothelial growth factor-induced angiogenesis in the chorioallantoic membrane assay."], more potently than TSP-1 or endostatin on a molar basis, and it inhibits
+  endothelial but not fibroblast or smooth-muscle proliferation [source: PMID:10438512 "METH-1 and METH-2 were shown to inhibit endothelial cell proliferation, but not fibroblast or smooth muscle growth."]. The host species of the cornea and CAM assays is not stated in the cached
   abstract, so it is not asserted here. This is the direct evidence behind the two NEW/MODIFY
   verdicts below.
 - **PMID:10610729** (Georgiadis 1999, Genomics; abstract only). Cloning of **mouse** Adamts8
   cDNA and chromosomal mapping (mouse chr 9 ~11 cM, human 11q25). Defines the family as zinc
-  metalloendopeptidases ["A disintegrin-like and metalloprotease domain with thrombospondin
-  type I modules (ADAM-TS) describes a novel family of zinc metalloendopeptidases."] and gives
-  the lung/heart expression ["Adamts8 is expressed at low levels throughout development and in
-  adult mouse lung and heart."]. It contains **no transport assay of any kind** - see the
+  metalloendopeptidases [source: PMID:10610729 "A disintegrin-like and metalloprotease domain with thrombospondin type I modules (ADAM-TS) describes a novel family of zinc metalloendopeptidases."] and gives
+  the lung/heart expression [source: PMID:10610729 "Adamts8 is expressed at low levels throughout development and in adult mouse lung and heart."]. It contains **no transport assay of any kind** - see the
   GO:0009673 defect below.
 - **PMID:34687701** (Santamaria 2021, JBC; **full text cached**). The definitive biochemical
-  characterisation. Recombinant human WT ADAMTS8 and its active-site mutant ["its active site
-  mutant (E364Q, hereafter designated as “EQ”)"] were expressed in HEK293T and purified.
+  characterisation. Recombinant human WT ADAMTS8 and its active-site mutant [source: PMID:34687701 "its active site mutant (E364Q, hereafter designated as EQ)"] were expressed in HEK293T and purified.
   Findings used here:
-  - Enzymatically active: cleaves α2-macroglobulin ["ADAMTS8-mediated proteolysis of α2M was
-    observed, confirming its enzymatic activity."].
-  - ECM-bound: ["These results suggest that ADAMTS8 remains bound to the cell-ECM monolayer
-    unless heparin is added."]; ["Once secreted, ADAMTS8 binds to the ECM, where it can be
-    released by heparin"]. First direct human evidence for the GO:0031012 rows.
-  - Zymogen plus furin-activated mature forms ["corresponding to the predicted size of zymogen
-    and furin-cleaved mature (activated) forms of the enzyme"]; autolysis at six sites
+  - Enzymatically active: cleaves α2-macroglobulin [source: PMID:34687701 "ADAMTS8-mediated proteolysis of α2M was observed, confirming its enzymatic activity."].
+  - ECM-bound: [source: PMID:34687701 "These results suggest that ADAMTS8 remains bound to the cell-ECM monolayer unless heparin is added."]; [source: PMID:34687701 "Once secreted, ADAMTS8 binds to the ECM, where it can be released by heparin"]. First direct human evidence for the GO:0031012 rows.
+  - Zymogen plus furin-activated mature forms [source: PMID:34687701 "corresponding to the predicted size of zymogen and furin-cleaved mature (activated) forms of the enzyme"]; autolysis at six sites
     (Ala734-Leu735, Tyr742-Leu743, Gln789-Leu790, Leu790-Leu791, Met816-Gln817, Ser818-Ser819),
     all in the spacer domain.
-  - **Not a proteoglycanase**: no aggrecan cleavage to 500 nM ["neither ADAMTS1 nor ADAMTS8 was
-    able to significantly cleave aggrecan even at concentrations up to 500 nM"], no biglycan
-    ["ADAMTS8 did not appreciably cleave biglycan even upon 24 h incubation at 500 nM"], no
-    versican ["In contrast, ADAMTS8 did not show any proteolytic activity in these assays."],
-    and the authors' conclusion ["our results strongly suggest that aggrecan is not a
-    physiologically relevant substrate for ADAMTS8"].
+  - **Not a proteoglycanase**: no aggrecan cleavage to 500 nM [source: PMID:34687701 "neither ADAMTS1 nor ADAMTS8 was able to significantly cleave aggrecan even at concentrations up to 500 nM"], no biglycan
+    [source: PMID:34687701 "ADAMTS8 did not appreciably cleave biglycan even upon 24 h incubation at 500 nM"], no
+    versican [source: PMID:34687701 "In contrast, ADAMTS8 did not show any proteolytic activity in these assays."],
+    and the authors' conclusion [source: PMID:34687701 "our results strongly suggest that aggrecan is not a physiologically relevant substrate for ADAMTS8"].
   - **Osteopontin (SPP1) is the one validated substrate**: cleaved at an enzyme/substrate ratio
-    of 0.07 ["we found that ADAMTS8 cleaved OPN at a minimal enzyme/substrate molar ratio of
-    0.07"], with EQ-mutant specificity control ["Importantly, the same OPN species was absent in
-    the presence of ADAMTS8 EQ, thus demonstrating the specificity of proteolysis."]; ten sites
+    of 0.07 [source: PMID:34687701 "we found that ADAMTS8 cleaved OPN at a minimal enzyme/substrate molar ratio of 0.07"], with EQ-mutant specificity control [source: PMID:34687701 "Importantly, the same OPN species was absent in the presence of ADAMTS8 EQ, thus demonstrating the specificity of proteolysis."]; ten sites
     mapped by LC-MS/MS (Tyr33-Asn34, Asn53-Leu54, Asp217-Asp218, Ser225-His226, His226-Lys227,
     Gln228-Ser229, Ser229-Arg230, Glu251-Leu252, Glu263-Phe264, Phe264-His265).
-  - Inhibited by TIMP-3 and, unusually for an ADAMTS, TIMP-2 ["TIMP-3 was the most potent
-    inhibitor of ADAMTS8 activity, followed by TIMP-2"]; **not** cleared by LRP1 endocytosis.
+  - Inhibited by TIMP-3 and, unusually for an ADAMTS, TIMP-2 [source: PMID:34687701 "TIMP-3 was the most potent inhibitor of ADAMTS8 activity, followed by TIMP-2"]; **not** cleared by LRP1 endocytosis.
 - **PMID:15296936** (Collins-Racie 2004, Matrix Biol; abstract only). Reported aggrecanase
-  activity at Glu373-Ala374 using the anti-NITEGE373 neoepitope antibody ["used to demonstrate
-  the ability of ADAMTS-8 to cleave aggrecan at the aggrecanase-susceptible Glu373-Ala374
-  peptide bond"]. **Superseded**: PMID:34687701 repeated the assay at a 7.5-fold more
+  activity at Glu373-Ala374 using the anti-NITEGE373 neoepitope antibody [source: PMID:15296936 "used to demonstrate the ability of ADAMTS-8 to cleave aggrecan at the aggrecanase-susceptible Glu373-Ala374 peptide bond"]. **Superseded**: PMID:34687701 repeated the assay at a 7.5-fold more
   favourable enzyme:substrate ratio and saw nothing. Recorded as `finding_status: OVERTURNED`
   with `superseded_by: PMID:34687701`. (The two papers use different aggrecan numbering -
   Glu373-Ala374 in the 2004 paper is Glu392-Ala393 in current human P16112 numbering, which is
@@ -88,32 +68,24 @@ The mouse orthologue P57110 has 10 annotations, all IBA/IEA, and no experimental
   guessed.
 - **PMID:31556812** (Omura 2019, Circ Res; abstract only). ADAMTS8 is upregulated in PAH; in
   **mouse** (rodent) smooth-muscle- and cardiomyocyte-specific knockouts, hypoxic pulmonary
-  hypertension and RV failure are attenuated, and ["In addition, ADAMTS8ΔαMHC mice showed
-  enhanced angiogenesis and reduced RV ischemia and fibrosis."]. Critically for the
+  hypertension and RV failure are attenuated, and [source: PMID:31556812 "In addition, ADAMTS8ΔαMHC mice showed enhanced angiogenesis and reduced RV ischemia and fibrosis."]. Critically for the
   GO:0008285 rows, in **pulmonary artery smooth muscle cells ADAMTS8 *promotes* proliferation**
-  ["ADAMTS8 overexpression increased PASMC proliferation with downregulation of AMPK
-  (AMP-activated protein kinase)."], the opposite sign from its effect on endothelial cells.
-  Also ["Moreover, recombinant ADAMTS8 induced endothelial dysfunction and matrix
-  metalloproteinase activation in an autocrine/paracrine manner."].
+  [source: PMID:31556812 "ADAMTS8 overexpression increased PASMC proliferation with downregulation of AMPK (AMP-activated protein kinase)."], the opposite sign from its effect on endothelial cells.
+  Also [source: PMID:31556812 "Moreover, recombinant ADAMTS8 induced endothelial dysfunction and matrix metalloproteinase activation in an autocrine/paracrine manner."].
 - **PMID:24184540** (Choi 2014, Mol Cancer Res; abstract only). Tumour-suppressor behaviour in
-  carcinoma lines: ["ADAMTS8 as a secreted protease inhibited epidermal growth factor receptor
-  (EGFR) signaling along with decreased levels of phosphorylated MEK and ERK."], apoptosis
+  carcinoma lines: [source: PMID:24184540 "ADAMTS8 as a secreted protease inhibited epidermal growth factor receptor (EGFR) signaling along with decreased levels of phosphorylated MEK and ERK."], apoptosis
   induction, promoter CpG methylation silencing.
 - **PMID:35149432** (Zhang 2022, BBRC; abstract only). Lung-cancer cells: ADAMTS8 suppresses
-  VEGFA and, in a HUVEC assay, ["knockdown of ADAMTS8 induced tube formation and migration of
-  HUVECs and upregulation of ADAMTS8 inhibited this"]; xenografts ["upregulation of ADAMTS8 in
-  nude mice inhibited tumor growth and also suppressed VEGFA and CD31 in tumors"]. Second,
+  VEGFA and, in a HUVEC assay, [source: PMID:35149432 "knockdown of ADAMTS8 induced tube formation and migration of HUVECs and upregulation of ADAMTS8 inhibited this"]; xenografts [source: PMID:35149432 "upregulation of ADAMTS8 in nude mice inhibited tumor growth and also suppressed VEGFA and CD31 in tumors"]. Second,
   independent line for anti-angiogenesis (indirect, via VEGFA expression).
 - **PMID:25510509** (Rossier 2015, Mol Psychiatry; full text cached). **Mouse** in-situ and
   single-cell RT-PCR: Adamts8 is enriched in cortical parvalbumin fast-spiking interneurons
   enwrapped by the perineuronal net. Expression only; the perineuronal-net role is the
   authors' inference, not an assay, and no annotation follows from it.
 - **PMID:19734141** (Apte 2009, JBC minireview; full text cached). Used for the ADAMTS
-  disintegrin-like domain: ["the disintegrin-like module is functionally a part of the protease
-  domain"]. Relevant to the GO:0005178 integrin-binding row.
+  disintegrin-like domain: [source: PMID:19734141 "the disintegrin-like module is functionally a part of the protease domain"]. Relevant to the GO:0005178 integrin-binding row.
 - **PMID:22261194** (Barallobre-Barreiro 2012, Circulation; abstract only). Porcine cardiac
-  ECM proteomics, ["ECM proteins were sequentially extracted and identified by liquid
-  chromatography tandem mass spectrometry."]. The cached abstract does **not** name ADAMTS8 -
+  ECM proteomics, [source: PMID:22261194 "ECM proteins were sequentially extracted and identified by liquid chromatography tandem mass spectrometry."]. The cached abstract does **not** name ADAMTS8 -
   the >100 ECM proteins are in the supplementary tables - but QuickGO (2026-12-22) shows
   BHF-UCL made the HDA row on the pig protein F1S6D3 (`colocalizes_with GO:0031012`) from this
   paper, and the human Q9UP79 row is the ISS transfer of it, also by BHF-UCL. Donor verified

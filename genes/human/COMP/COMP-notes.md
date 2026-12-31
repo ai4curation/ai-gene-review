@@ -17,7 +17,7 @@ COMP is a pentameric extracellular matrix (ECM) glycoprotein with dual functions
 - **Tissue specificity**: Highly expressed in cartilage, tendon, ligament, synovium - all load-bearing tissues [deep research]
 
 ### 2. Intracellular Function
-- **Novel discovery**: Facilitates collagen secretion from endoplasmic reticulum (ER) [deep research "COMP-assisted collagen secretion"]
+- **Novel discovery**: Facilitates collagen secretion from endoplasmic reticulum (ER) [source: file:human/COMP/COMP-deep-research-perplexity.md "COMP-assisted collagen secretion"] (deep research)
 - **Evidence**: COMP-deficient fibroblasts show dilated ER cisternae with accumulated collagen; introducing WT COMP rescues secretion [deep research]
 - **Mechanism**: Forms intracellular COMP-collagen complexes that facilitate trafficking through secretory pathway [deep research]
 
@@ -92,7 +92,7 @@ COMP is a pentameric extracellular matrix (ECM) glycoprotein with dual functions
 - **Regulation of gene expression**: Through mechanotransduction [GO:0010468]
 
 ### Mechanotransduction (Important Context)
-- COMP expression upregulated by mechanical loading [deep research "mechano-responsive promoter region"]
+- COMP expression upregulated by mechanical loading [deep research; not in our copy: mechano-responsive promoter region]
 - Essential for pericellular matrix organization that transduces biomechanical signals to chondrocytes [deep research]
 - β1-integrin-mediated mechanotransduction; lost when integrin blocked [deep research]
 

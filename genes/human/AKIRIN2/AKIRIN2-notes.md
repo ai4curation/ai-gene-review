@@ -14,7 +14,7 @@ Decision: add `GO:0070628 proteasome binding` as a `NEW` annotation with `PMID:3
 
 ## Existing GOA review stance
 
-AKIRIN2's core PN function is proteasome binding/adaptor-mediated nuclear proteasome import, directly involved in `protein import into nucleus`, `proteasome localization`, and `nuclear protein quality control by the ubiquitin-proteasome system` "nuclear import of proteasomes in vertebrates" (PMID:34711951) [source: PMID:34711951 "nuclear protein degradation"].
+AKIRIN2's core PN function is proteasome binding/adaptor-mediated nuclear proteasome import, directly involved in `protein import into nucleus`, `proteasome localization`, and `nuclear protein quality control by the ubiquitin-proteasome system` [source: PMID:34711951 "nuclear import of proteasomes in vertebrates"] [source: PMID:34711951 "nuclear protein degradation"].
 
 The conserved transcriptional coregulator role is also real. The original akirin paper shows human AKIRIN2 is nuclear [source: PMID:18066067 "Antibody staining of the human cells clearly showed the nuclear localization of HsAkirin1 and HsAkirin2"] and that mouse Akirin2 acts downstream of NF-kappaB for TLR/IL-1R-inducible gene expression [source: PMID:18066067 "Akirins are novel important nuclear cofactors regulating the transcriptional activities of main transactivators"]. These transcription and immune annotations are valid, but in the PN batch they should not be used to broaden AKIRIN2 beyond the supported proteasome-import projection.
 

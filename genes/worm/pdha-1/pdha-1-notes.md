@@ -12,7 +12,7 @@
   phenotypes (elevated alanine/lactate, lethality/sterility, UPRmt) - necessity evidence supporting the IBA
   process row, not a basis for new process terms.
 - MF qualifier: E1 is an alpha2beta2 heterotetramer with ThDP bound at the alpha/beta interface
-  [uniprot "ligand shared with beta subunit"]. Core function uses contributes_to_molecular_function GO:0004739.
+  [source: file:worm/pdha-1/pdha-1-uniprot.txt "ligand shared with beta subunit"] (uniprot). Core function uses contributes_to_molecular_function GO:0004739.
   The two enables rows are accepted for the term but recorded with WRONG_QUALIFIER source defects (PROBABLE).
   Note other reviews in the repo (human PDHA1, yeast PDA1) keep enables; this is a convention question raised in
   suggested_questions.

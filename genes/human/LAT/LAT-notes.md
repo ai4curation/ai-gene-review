@@ -72,8 +72,7 @@ the review's decisions, 4 not relevant or unsupported. One claim exposed an erro
   I verified this against peer-reviewed primary papers: PMID:29789604 [surface LAT phosphorylated first,
   vesicular pool recruited later], PMID:23666293 [VAMP7 required for recruitment of LAT vesicles;
   abstract-only], PMID:29440364 [Rab6/syntaxin-16 retrograde transport to Golgi-TGN], and
-  PMID:33572370 [the Saez study as published in Cells 2021: "more abundantly in intracellular
-  compartments"]. Changes: one description sentence added; the four papers added to `references` with
+  PMID:33572370 [source: PMID:33572370 "more abundantly in intracellular compartments"] (the Saez study as published in Cells 2021). Changes: one description sentence added; the four papers added to `references` with
   findings; PMID:29789604 added to supported_by for core function 1.
 - **Report quote as core-function context.** The report's scaffold sentence was added to
   core function 1 supported_by.

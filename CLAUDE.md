@@ -208,7 +208,7 @@ When creating a new review, always make sure files are in place:
 
 This creates the uniprot, goa files, and a stub for the gene review.
 
-The next thing is for you to do deep research on that gene and make a GENE-notes.md file, with citations inline (e.g [PMID:12345 title, "<supporting text>"]). In some cases this will have been done ahead of time for you.
+The next thing is for you to do deep research on that gene and make a GENE-notes.md file, with citations inline (e.g. `[source: PMID:12345 "<supporting text>"]`). In some cases this will have been done ahead of time for you.
 
 ## Reviewing existing annotations
 
@@ -984,13 +984,17 @@ that copy with the quote.
 **Quotes in markdown.** In project pages and gene notes, write a quote as
 `[source: PMID:12345 "exact words"]`: on one line, with no double quote inside the excerpt
 (leave out a passage with `...`). This is the marker linkml-reference-validator uses for
-markdown reports. `just validate-quotes` checks every marker in `projects/**/*.md`, and
-there the older `[PMID:12345 "words"]` form is an error. Quoted text without a marker is not
+markdown reports. `just validate-quotes` checks every marker in the
+markdown we write under `projects/`, `genes/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `terms/`
+and `issues/`. Any other quotation in square brackets is an error there, whatever it names as its
+source: the older `[PMID:12345 "words"]`, `[UniProt FUNCTION: "words"]`, `["words" PMID:12345]` and a
+bare `["words"]`. Put a label after the marker, and use round brackets for words that are not quoted
+from a source. A marker formatted as code is an example and is not checked. Quoted text without a marker is not
 checked, so mark every sentence you quote from a paper. The check cannot see two mistakes:
 your own emphasis inside the quote (keep it outside), and a title that matches only because
-the cited paper lists it in its references. Write a title as `"Title" (PMID:12345)`. In
-gene notes every marker is checked too, but the older form is still allowed until all notes
-have been moved.
+the cited paper lists it in its references. Write a title as `"Title" (PMID:12345)`.
+When our copy of a source does not hold the words, drop the quotation marks and say so:
+`[PMID:12345; quoted from the paper, not in our copy: words]`.
 
 **Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against

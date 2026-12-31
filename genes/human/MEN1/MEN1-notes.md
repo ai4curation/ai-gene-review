@@ -19,9 +19,7 @@ recognized sequence-specific DNA-binding domain.
 - Source on mouse menin O88559: **GO:0001216 IDA PMID:14992727, assigned_by UniProt**.
   PMID:14992727 (Hughes et al. 2004) shows menin co-purifies with an MLL2/Ash2L H3K4
   methyltransferase complex, binds Ser5-phosphorylated Pol II, is ChIP-bound at Hoxc8, and
-  Men1-null cells lose Hoxc6/Hoxc8 expression ["Chromatin immunoprecipitation experiments
-  reveal that menin is bound to the Hoxc8 locus."; "menin activates the transcription of
-  differentiation-regulating genes by covalent histone modification"]. Nothing in it shows
+  Men1-null cells lose Hoxc6/Hoxc8 expression [source: PMID:14992727 "Chromatin immunoprecipitation experiments reveal that menin is bound to the Hoxc8 locus."] [source: PMID:14992727 "menin activates the transcription of differentiation-regulating genes by covalent histone modification"]. Nothing in it shows
   sequence-specific DNA binding by menin. The activity it supports is a coactivator /
   scaffold activity, not a DNA-binding TF activity -> source defect on the UniProt mouse
   row (GO:0001216 -> GO:0003713 transcription coactivator activity).
@@ -42,10 +40,8 @@ recognized sequence-specific DNA-binding domain.
 ## DNA binding: non-specific, not TF-like
 
 - La et al. 2004 [source: PMID:15331604 "Here we show that menin directly binds to double stranded DNA in a sequence-independent manner."]; binds Y-form, branched and 4-way junction DNA
-  ["It also binds a variety of DNA structures, including Y-structures, branched structures,
-  and 4-way junction structures."]; binding needs positively charged residues of NLS1/NLS2
-  in the C-terminus; random-sequence probes bind and poly dI/dC competes ["menin not only
-  binds to DNA in a non-sequence specific fashion"]. Disease truncations (R527X, M558X)
+  [source: PMID:15331604 "It also binds a variety of DNA structures, including Y-structures, branched structures, and 4-way junction structures."]; binding needs positively charged residues of NLS1/NLS2
+  in the C-terminus; random-sequence probes bind and poly dI/dC competes [source: PMID:15331604 "menin not only binds to DNA in a non-sequence specific fashion"]. Disease truncations (R527X, M558X)
   lose DNA binding and fail to repress proliferation.
 - Milne et al. 2005 [source: PMID:15640349 "Menin has been shown to bind nonspecifically to DNA; however, the mechanisms responsible for its recruitment to specific chromosomal sites are not known."]
 - Locus targeting is through partners: MLL1-LEDGF (chromatin anchoring), JunD, c-Myb/GATA-3,

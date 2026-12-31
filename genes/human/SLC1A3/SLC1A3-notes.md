@@ -19,8 +19,7 @@ tissues (adipocytes).
   UniProt curated reaction (Rhea:70699): `K(+)(in) + L-glutamate(out) + 3 Na(+)(out) + H(+)(out) = K(+)(out) + L-glutamate(in) + 3 Na(+)(in) + H(+)(in)`.
 - Also carries a thermodynamically **uncoupled Cl- conductance** (glutamate-gated anion channel
   mode) that is not coupled to amino acid transport; this dissipates charge from the Na+/aspartate
-  symport [UniProt CC:FUNCTION: "Mediates Cl(-) flux that is not coupled to amino acid transport;
-  this avoids the accumulation of negative charges due to aspartate and Na(+) symport"; PMID:20477940].
+  symport [source: file:human/SLC1A3/SLC1A3-uniprot.txt "Mediates Cl(-) flux that is not coupled to amino acid transport; this avoids the accumulation of negative charges due to aspartate and Na(+) symport"] (UniProt CC:FUNCTION) (PMID:20477940).
 - High affinity: Km ~20-62 µM for L-glutamate; transports L-glutamate, L-aspartate and D-aspartate
   [UniProt BIOPHYSICOCHEMICAL PROPERTIES; PMID:7521911; PMID:8123008 Km=78.4 µM].
 

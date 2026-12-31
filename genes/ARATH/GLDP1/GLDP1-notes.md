@@ -39,14 +39,10 @@ and the UniProt record (`GLDP1-uniprot.txt`). No `-deep-research-*.md` file exis
 
 - GDC + SHMT form the mitochondrial part of photorespiration [source: PMID:22303256 "The combined reaction of glycine decarboxylase (GLD) and serine hydroxymethyltransferase (SHM) represents the mitochondrial part of the major photorespiratory pathway."].
 - Genetics [PMID:17496108]: single gldp1 or gldp2 knockouts are near wild type
-  ["The individual knockout of either of these two genes does not significantly alter metabolism and
-  photosynthetic performance indicating functional redundancy"], but gldp1 mutants accumulate
-  glycine under photorespiratory conditions ["which were significantly elevated under
-  photorespiratory conditions"], and ["AtGLDP1 clearly carries a somewhat higher photorespiratory
-  workload than AtGLDP2"]. The double mutant arrests at the cotyledon stage even in high CO2,
+  [source: PMID:17496108 "The individual knockout of either of these two genes does not significantly alter metabolism and photosynthetic performance indicating functional redundancy"], but gldp1 mutants accumulate
+  glycine under photorespiratory conditions [source: PMID:17496108 "which were significantly elevated under photorespiratory conditions"], and [source: PMID:17496108 "AtGLDP1 clearly carries a somewhat higher photorespiratory workload than AtGLDP2"]. The double mutant arrests at the cotyledon stage even in high CO2,
   indicating GDC is indispensable for one-carbon metabolism, not only photorespiration
-  ["provides evidence for the nonreplaceable function of GDC in vital metabolic processes other than
-  photorespiration"].
+  [source: PMID:17496108 "provides evidence for the nonreplaceable function of GDC in vital metabolic processes other than photorespiration"].
 - Expression: [source: PMID:17496108 "AtGLDP1 transcripts dominate in photosynthesizing organs while AtGLDP2 transcripts are more abundant in roots."].
 
 ## Annotation decisions (summary)

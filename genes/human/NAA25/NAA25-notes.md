@@ -14,7 +14,7 @@
 - NatB N-terminal acetylation of actin/tropomyosin in yeast is linked to actin cytoskeleton/tropomyosin function (origin of the IBA "cytoskeleton organization" annotation from yeast/fly NatB phenotypes). In humans this is an inferred downstream BP, not a direct molecular activity of NAA25.
 
 ## Structure / complex
-- NatB complex composed of NAA20 + NAA25. [UniProt SUBUNIT "composed of NAA20 and NAA25"; PMID:34230638]
+- NatB complex composed of NAA20 + NAA25. [source: file:human/NAA25/NAA25-uniprot.txt "composed of NAA20 and NAA25"] (UniProt SUBUNIT) (PMID:34230638)
 - Cryo-EM structures of human NatB (PDB 6VP9, 7STX, 8G0L) confirm NAA25 as the large α-solenoid auxiliary subunit cradling catalytic NAA20.
 - NAA20 missense variants impairing NatB cause autosomal-recessive developmental delay/ID/microcephaly. [PMID:34230638]
 

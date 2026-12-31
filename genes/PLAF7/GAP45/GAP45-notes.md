@@ -17,8 +17,7 @@ PubMed records.
   uses the abstract plus the curated UniProt SUBUNIT and SUBCELLULAR LOCATION
   comments for the GOA rows assigned from this paper.
 - Rees-Channer et al. 2006 showed that GAP45 is N-myristoylated and
-  palmitoylated in merozoites [UniProt CC:PTM, "N-myristoylated by NMT" and
-  "Palmitoylated"]. PMID:16750579 is abstract-only in the cache and has no
+  palmitoylated in merozoites [source: file:PLAF7/GAP45/GAP45-uniprot.txt "N-myristoylated by NMT"] (UniProt CC:PTM) [source: file:PLAF7/GAP45/GAP45-uniprot.txt "Palmitoylated"]. PMID:16750579 is abstract-only in the cache and has no
   scientific abstract body, so no direct methods or results were quoted from it.
 - Green et al. 2008 showed that PfCDPK1 phosphorylates GAP45 in vitro and that
   GAP45 is phosphorylated in schizonts [source: PMID:18768477 "Both MTIP and GAP45 were efficiently phosphorylated by CDPK1"].

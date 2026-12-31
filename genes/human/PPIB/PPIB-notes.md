@@ -10,14 +10,14 @@ UniProt P23284. ER-lumenal peptidyl-prolyl cis-trans isomerase (PPIase), EC 5.2.
 
 ## Localization
 - ER lumen; retained via C-terminal retention motif (213-216).
-  - [file "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen."]
+  - [source: file:human/PPIB/PPIB-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen."]
 - Also secreted (S-cyclophilin/SCYLP), melanosome, exosomes, cell surface. Originally described as secreted cyclophilin.
 
 ## Biology
 - Collagen folding / prolyl isomerization: part of P3H1/CRTAP/PPIB prolyl 3-hydroxylation complex.
   - "The structural basis for the collagen processing by human P3H1/CRTAP/PPIB ternary complex" (PMID:39245686)
 - Osteogenesis imperfecta type IX (OI9): autosomal recessive, caused by PPIB mutations.
-  - [file "Osteogenesis imperfecta 9 (OI9)"]
+  - [source: file:human/PPIB/PPIB-uniprot.txt "Osteogenesis imperfecta 9 (OI9)"]
 - Interesting: PPIB-null OI has NORMAL collagen folding (unlike P3H1/CRTAP), i.e. PPIB loss does not delay overall collagen folding rate -> the NOT|protein folding IMP (PMID:20089953).
   - "Lack of cyclophilin B in osteogenesis imperfecta with normal collagen folding." (PMID:20089953)
 - ERp72(PDIA4)-cyclophilin B complex enhances IgG folding rate.

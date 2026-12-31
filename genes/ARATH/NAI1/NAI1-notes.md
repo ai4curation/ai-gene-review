@@ -10,7 +10,7 @@
   and NAI2/PYK10 expression is positively regulated by NAI1
   [source: PMID:23155454 "the expression of both of these proteins is positively regulated by NAI1 (Figure S4B)"].
 - DNA binding and promoter activation: PMID:33315514 (abstract only)
-  ["NAI1 binds to the promoter region of NAI2 and activates the NAI2 promoter"; "Subcellular localization of NAI1 was evident in the nucleus"].
+  [source: PMID:33315514 "NAI1 binds to the promoter region of NAI2 and activates the NAI2 promoter"] [source: PMID:33315514 "Subcellular localization of NAI1 was evident in the nucleus"].
 
 ## Decisions
 

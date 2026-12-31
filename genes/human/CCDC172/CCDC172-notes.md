@@ -1,10 +1,10 @@
 # Human CCDC172
 
-The human RNA expression group comprises retina and testis. [Human UniProt record, “DR   HPA; ENSG00000182645; Group enriched (retina, testis).”](https://www.uniprot.org/uniprotkb/P0C7W6/entry)
+The human RNA expression group comprises retina and testis. [source: file:human/CCDC172/CCDC172-uniprot.txt "HPA; ENSG00000182645; Group enriched (retina, testis)."]
 
 Yamaguchi et al. localized the native rat protein to the midpiece, with the strongest labeling in the mitochondrial sheath. [source: PMID:24394471 "Immunocytochemical studies discovered that TEKT2BP1 localized in the middle piece of rat spermatozoa, predominantly concentrated at the mitochondria sheath of the flagella."]
 
-The mouse testis-library screen identified a tektin-2 interaction. [source: PMID:24394471 "By yeast two-hybrid screening, we intended to isolate flagellar proteins that could interact with TEKT2, which resulted in the isolation of novel two genes from the mouse testis library, referred as a TEKT2-binding protein 1 (TEKT2BP1) and -protein 2 (TEKT2BP2)."] Mouse UniProtKB Q810N9 assigns cytoplasm to this paper. The human record transfers that compartment by similarity. The molecular site of activity remains open. [Mouse UniProt record, “CC   -!- SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:24394471}.”](https://rest.uniprot.org/uniprotkb/Q810N9.txt)
+The mouse testis-library screen identified a tektin-2 interaction. [source: PMID:24394471 "By yeast two-hybrid screening, we intended to isolate flagellar proteins that could interact with TEKT2, which resulted in the isolation of novel two genes from the mouse testis library, referred as a TEKT2-binding protein 1 (TEKT2BP1) and -protein 2 (TEKT2BP2)."] Mouse UniProtKB Q810N9 assigns cytoplasm to this paper. The human record transfers that compartment by similarity. The molecular site of activity remains open. ([mouse UniProt record](https://rest.uniprot.org/uniprotkb/Q810N9.txt), SUBCELLULAR LOCATION: Cytoplasm, from PMID:24394471)
 
 The authors proposed a link to outer dense fibers. The functional test of that link remains open. [source: PMID:24394471 "We hypothesize that the TEKT2-TEKT2BP1 complex might be involved in the structural linkage between the ODF and mitochondria in the middle piece of the sperm flagella."]
 

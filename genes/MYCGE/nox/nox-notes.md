@@ -56,7 +56,7 @@ GlpO (Hames 2009); I did not cache or cite that paper.
   Nox reoxidises the NADH produced by glycolysis and PDH in a cell with no respiratory
   chain (mollicutes have no cytochromes, PMID:9439886). That would be functional
   coupling through the NADH pool and does not imply that Nox performs the E3 reaction.
-- Essentiality: [UniProt DISRUPTION PHENOTYPE "Probably essential, it was not disrupted in a global transposon mutagenesis study." ECO:0000269 PubMed:16407165].
+- Essentiality: [source: file:MYCGE/nox/nox-uniprot.txt "Probably essential, it was not disrupted in a global transposon mutagenesis study."] (UniProt DISRUPTION PHENOTYPE) (ECO:0000269 PubMed:16407165).
   Absence of insertions in a saturating screen suggests, but does not prove, that the
   gene is needed (a negative result). It is a necessity statement, not function.
 

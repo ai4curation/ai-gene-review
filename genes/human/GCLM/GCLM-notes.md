@@ -49,7 +49,7 @@ only with `contributes_to` (PMID:16183645, IMP), which is appropriate.
 
 - Both subunits are essential for neuron survival: shRNA knockdown of either GCLC or GCLM in
   primary cortical neurons disrupted GCL (activity + GSH) and caused apoptotic death rescued by
-  γ-glutamylcysteine/GSH ethyl ester "both catalytic and modulatory subunits are essential for the survival of primary neurons" (PMID:16183645) [source: PMID:16183645 "Independent targeting of the catalytic and modulatory subunits by shRNA caused disruption of GCL as assessed by ... enzyme activity, and glutathione concentrations"]. Note: overexpressing the catalytic (but not modulatory) subunit
+  γ-glutamylcysteine/GSH ethyl ester [source: PMID:16183645 "both catalytic and modulatory subunits are essential for the survival of primary neurons"] [source: PMID:16183645 "Independent targeting of the catalytic and modulatory subunits by shRNA caused disruption of GCL as assessed by ... enzyme activity, and glutathione concentrations"]. Note: overexpressing the catalytic (but not modulatory) subunit
   alone raised activity/GSH — GCLM is rate-optimizing but GCLC carries catalysis.
 - Transcriptional regulation: GCLM (GLCLR) promoter is oxidant-inducible; sodium nitroprusside
   raised GSH ~2-fold, GCS activity ~6-fold, and GLCLR transcription ~2.5-fold in HepG2/HT29

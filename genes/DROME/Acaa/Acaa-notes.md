@@ -7,7 +7,7 @@ Yip2 / yip2 / YIP2 ("Yippee interacting protein 2"), Dmel\CG4600. Ortholog of hu
 ## Identity and family
 
 - 398 aa protein (MW ~41.6 kDa). Belongs to the thiolase-like superfamily, thiolase family
-  [UniProt Q9VL70, "Belongs to the thiolase-like superfamily. Thiolase family."].
+  [source: file:DROME/Acaa/Acaa-uniprot.txt "Belongs to the thiolase-like superfamily. Thiolase family."] (UniProt Q9VL70).
 - Two-domain thiolase architecture: Thiolase N-terminal (Pfam PF00108, res 8–268) and
   Thiolase C-terminal (Pfam PF02803, res 275–396) [UniProt Q9VL70 FT DOMAIN records].
 - Conserved catalytic residues predicted by PIRSR: ACT_SITE 94 "Acyl-thioester intermediate"

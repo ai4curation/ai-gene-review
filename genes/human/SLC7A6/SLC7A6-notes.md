@@ -11,7 +11,7 @@ trafficking of the light chain to the plasma membrane while the light chain carr
 pore [source: PMID:11311135 "whereas the transport process itself is catalysed by the light"] [source: PMID:31705628 "that is required for the proper expression of the transporter on the plasma membrane"].
 The complex is the system **y+L** transporter (ComplexPortal CPX-8188; GO complex GO:1902495).
 
-Mechanism: **electroneutral, obligatory 1:1 antiport (exchanger)** [UniProt CC:FUNCTION "The transport mechanism is electroneutral and operates with a stoichiometry of 1:1"].
+Mechanism: **electroneutral, obligatory 1:1 antiport (exchanger)** [source: file:human/SLC7A6/SLC7A6-uniprot.txt "The transport mechanism is electroneutral and operates with a stoichiometry of 1:1"] (UniProt CC:FUNCTION).
 It exchanges intracellular **cationic amino acids** (L-arginine, L-lysine) for extracellular
 **neutral amino acids** (L-leucine, L-glutamine, isoleucine, methionine, histidine, cysteine)
 **plus Na+**; it also exchanges L-arginine for L-lysine in a **Na-independent** manner

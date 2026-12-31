@@ -5,8 +5,7 @@
 PP_0075 (Q88RQ4) is a 521-aa multi-pass membrane protein annotated as a
 choline-sulfate transporter. Its current architecture is SLC26A/SulP plus a
 cytoplasmic STAS domain, not a canonical ABC permease/ATPase architecture
-[`PP_0075-uniprot.txt`, "InterPro; IPR001902; SLC26A/SulP_fam.";
-"InterPro; IPR002645; STAS_dom."].
+[source: file:PSEPK/PP_0075/PP_0075-uniprot.txt "InterPro; IPR001902; SLC26A/SulP_fam."] [source: file:PSEPK/PP_0075/PP_0075-uniprot.txt "InterPro; IPR002645; STAS_dom."].
 
 The adjacent KT2440 `betC` locus was studied genetically. The paper describes
 an adjacent putative ABC transporter, but the decisive phenotype is that a

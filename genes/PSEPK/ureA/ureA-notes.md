@@ -3,7 +3,7 @@
 ## 2026-08-11
 
 - Q88J06 is reviewed UniProt UreA/PP_2843, the 100-aa gamma chain of the
-  cytoplasmic UreABC heterotrimer [`ureA-uniprot.txt`, "Urease subunit gamma"].
+  cytoplasmic UreABC heterotrimer [source: file:PSEPK/ureA/ureA-uniprot.txt "Urease subunit gamma"].
 - The historical Asta-backed review at commit `86cf4fd8e9` was inspected but
   not reused wholesale. In particular, its acceptance of nickel binding and
   individual `enables urease activity` overstates this structural chain.

@@ -61,13 +61,7 @@ Addressing the PR #2362 review:
    annotation, but never listed it as a core function. `GO:0030212` moved to
    that second entry, where it is the BP counterpart of the catalytic MF.
 2. Promoted the orthologue evidence out of bare in-prose PMIDs into
-   `references:` with verbatim findings — PMID:20463016 [Sanggaard et al. "In
-   concert with HC2, TSG-6 have a unique catalytic activity transferring HCs
-   from bikunin proteins to hyaluronan (HA)."], PMID:26468290 [Briggs et al.
-   "TSG-6 was shown to play a direct role in the transfer of HCs from IαI onto
-   HA via the formation of covalent intermediates"], PMID:16873769 [Forteza et
-   al. "potentiating the antiplasmin activity of this serine protease
-   inhibitor"] — and cited them in `supported_by` for the `GO:0016787` MODIFY
+   `references:` with verbatim findings — PMID:20463016 [source: PMID:20463016 "In concert with HC2, TSG-6 have a unique catalytic activity transferring HCs from bikunin proteins to hyaluronan (HA)."] (Sanggaard et al), PMID:26468290 [source: PMID:26468290 "TSG-6 was shown to play a direct role in the transfer of HCs from IαI onto HA via the formation of covalent intermediates"] (Briggs et al), PMID:16873769 [source: PMID:16873769 "potentiating the antiplasmin activity of this serine protease inhibitor"] (Forteza et al) — and cited them in `supported_by` for the `GO:0016787` MODIFY
    and the `GO:0030212` NEW.
 3. Re-anchored the `GO:0030212` ISS annotation from the deep-research falcon
    file to PMID:20463016, since the stated justification is orthologue transfer.
