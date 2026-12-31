@@ -15,3 +15,11 @@ All six target QuickGO rows are electronic. The combined mapping supports the co
 For GO:0046933 the human comparator P00846 carries contributes_to by IDA and IBA and bovine P00847 by IBA (QuickGO, exact-term lookup, 2026-12-31). Human and bovine GO:0015078 rows have the same electronic enables relation as the Aedes row. Those repeated InterPro assignments share a source. ATP6 helps form the transport pathway with the c-ring, while ATP synthesis occurs in F1. The requested qualifier corrections preserve both terms and apply only to the relation on the target annotations.
 
 The literature search combined Aedes aegypti with ATP6, ATPase6 and ATP synthase subunit a in Europe PMC titles and abstracts (2026-12-31). The sequence and primary studies used here distinguish mosquito identity from the comparative mechanistic evidence. The existing Aedes ATP6/ATP8 module describes assembly. The gene review concerns the role of ATP6 in the assembled enzyme.
+
+## Mitochondrial process and subunit scope
+
+EU352212.1 places ABY51627.1 in the Aedes mitochondrial genome. The family mappings identify F0 subunit a and the human assembly study links ATP6 incorporation to coupled ATP synthesis (PMID:29440398). The process row and core function therefore use GO:0042776. QuickGO lists GO:0015986 among the is_a/part_of ancestors of GO:0042776. Neither ATP-synthesis term has GO:1902600 among those ancestors (2026-12-31). Proton transmembrane transport also describes the direct contribution of ATP6 at the c-ring interface.
+
+Zhou et al. resolved the tilted helices of bovine subunit a at the c-ring and localized Arg159 in helix 5 (PMID:26439008, Results). The shared AVRLTAN segment spans bovine residues 157–163 and Aedes residues 159–165, placing the corresponding arginine at Aedes position 161. These coordinates agree with the sequence records and the module's sequence_features.tsv. The structural assignment in mosquito ATP6 is comparative.
+
+For a separate part_of GO:0033177 row, exact QuickGO searches (2026-12-31) returned no assignment for bovine P00847, human P00846, fly P00850 or budding yeast P00854. Human and bovine subunit a each have direct GO:0045259 complex-membership annotations. The core function and the existing assembly module describe the F0 role, while the gene review retains the complex term used by those experimental comparators.
