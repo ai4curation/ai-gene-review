@@ -5,7 +5,6 @@
 ## 1. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9I537
-- **Subject:** UniProtKB:Q9I537
 - **Change:** EC:2.3.2.3 → EC:2.3.2.11 (alanylphosphatidylglycerol synthase)
 - **Likely cause:** OTHER
 - **Recorded in:** `genes/PSEAE/PA0920/PA0920-ai-review.yaml`
@@ -58,7 +57,6 @@ ARBA00086662 assigns the ArgJ ornithine acetyltransferase term to an ArgA-type N
 ## 5. WRONG_STATEMENT (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:P80358
-- **Subject:** UniProtKB:P80358
 - **Field:** CC:SIMILARITY
 - **Change:** revise "Belongs to the succinylarginine dihydrolase family." in CC:SIMILARITY (see explanation)
 - **Likely cause:** OTHER
@@ -82,7 +80,6 @@ P80358 is one chain of the two-chain heterotetrameric arginine/ornithine N-succi
 ## 7. WRONG_STATEMENT (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:P80357
-- **Subject:** UniProtKB:P80357
 - **Field:** CC:SIMILARITY
 - **Change:** revise "Belongs to the succinylarginine dihydrolase family." in CC:SIMILARITY (see explanation)
 - **Likely cause:** OTHER
@@ -192,9 +189,8 @@ Review organism-specific scope of MF_00601 / its UniRule propagation. PAO1 has t
 ## 16. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9I788
-- **Subject:** UniProtKB:Q9I788
 - **Field:** CC:FUNCTION
-- **Change:** revise "In addition to this activity, acts via its N-terminal region as a GTPase-activating protein (GAP) for host Rho GTPases including RhoA, Rac1, Cdc42 and Ras (PubMed:11895987)." in CC:FUNCTION (see explanation)
+- **Change:** revise "In addition to this activity, acts via its N-terminal region as a GTPase-activating protein (GAP) for host Rho GTPases including RhoA, Rac1, Cdc42 and Ras (PubMed:11895987)." in CC:FUNCTION → "In addition to this activity, acts via its N-terminal region as a GTPase-activating protein (GAP) for host Rho GTPases RhoA, Rac1, and Cdc42 (PubMed:11895987)."
 - **Likely cause:** OTHER
 - **Recorded in:** `genes/PSEAE/exoT/exoT-ai-review.yaml`
 
@@ -256,7 +252,6 @@ UniProt IEA row: GatA hydrolyses glutamine and channels ammonia to GatB, which p
 ## 21. OTHER (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9I296
-- **Subject:** UniProtKB:Q9I296
 - **Field:** DE
 - **Change:** Isovaleryl-CoA dehydrogenase, mitochondrial → Isovaleryl-CoA dehydrogenase
 - **Recorded in:** `genes/PSEAE/liuA/liuA-ai-review.yaml`
@@ -279,7 +274,6 @@ The entry cites two references: an EMBL submission dated July 2002 (AY129296) an
 ## 23. WRONG_STATEMENT (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HUL8
-- **Subject:** UniProtKB:Q9HUL8
 - **Field:** CC:FUNCTION
 - **Change:** revise "It is required for dam-dependent methyl-directed DNA mismatch repair." in CC:FUNCTION (see explanation)
 - **Likely cause:** OVER_PROPAGATION
@@ -309,7 +303,6 @@ involved_in GO:0006351 DNA-templated transcription (IEA, GO_REF:0000104) on PA28
 ## 25. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q51553
-- **Subject:** UniProtKB:Q51553
 - **Field:** DE EC
 - **Change:** revise "EC:2.4.1.-" in DE EC (see explanation)
 - **Recorded in:** `genes/PSEAE/phaG/phaG-ai-review.yaml`
@@ -369,9 +362,8 @@ G3XCY5 (pvdN, PA2394) is named "cysteine desulfurase" with EC 2.8.1.7 on the str
 ## 29. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9I6J2
-- **Subject:** UniProtKB:Q9I6J2
 - **Field:** CC:INDUCTION
-- **Change:** revise "By putrescine and agmatine." in CC:INDUCTION (see explanation)
+- **Change:** revise "By putrescine and agmatine." in CC:INDUCTION → "By putrescine and spermidine."
 - **Recorded in:** `genes/PSEAE/spuC/spuC-ai-review.yaml`
 
 The INDUCTION line of UniProtKB:Q9I6J2 reads "By putrescine and agmatine. Also regulated by the global CbrA/CbrB two-component system." with evidence ECO:0000269|PubMed:12081945. That paper reaches the opposite conclusion about agmatine, and says so in its abstract: "Since the observed induction effect of agmatine was abolished in an aguA mutant where conversion of agmatine into putrescine was blocked, putrescine or spermidine, but not agmatine, serves as the inducer molecule of the spuA-spuI divergent promoters." The agmatine effect is indirect, mediated by its conversion to putrescine, and the paper identifies spermidine as the second genuine inducer. The line appears to have been written from the experiments rather than from the authors' interpretation of them. Requested change: check the line against the cited paper; it should read "By putrescine and spermidine", optionally noting that agmatine induces indirectly through conversion to putrescine.
@@ -403,7 +395,6 @@ GO:0008761 is defined as UDP-N-acetyl-D-glucosamine = UDP-N-acetyl-D-mannosamine
 ## 32. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HT73
-- **Subject:** UniProtKB:Q9HT73
 - **Field:** Qualifier
 - **Change:** check enables (alternatives in the explanation)
 - **Likely cause:** SCOPE_OVER_REACH

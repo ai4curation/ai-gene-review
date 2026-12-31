@@ -460,3 +460,30 @@ def test_annotation_defect_can_name_a_donor_record(tmp_path: Path) -> None:
     assert "- **Record:** MGI:MGI:87983" in md
     assert "- **Subject:** UniProtKB:Q9UJF2" in md
     assert "delete the record asserting GO:0140928" in md
+
+
+@pytest.mark.parametrize(
+    "corrected,label,expected",
+    [
+        ("New text.", "", 'revise "Old text." in CC:FUNCTION → "New text."'),
+        ("GO:2", "right term", 'revise "Old text." in CC:FUNCTION → "GO:2" (right term)'),
+        ("", "", 'revise "Old text." in CC:FUNCTION (see explanation)'),
+    ],
+)
+def test_statement_check_shows_replacement_text(
+    corrected: str, label: str, expected: str
+) -> None:
+    """A statement CHECK shows the proposed text, or defers to the explanation."""
+    row = {"asserted_value": "Old text.", "corrected_value": corrected,
+           "corrected_label": label, "slot": "CC:FUNCTION", "requested_change": "CHECK",
+           "defect_type": "WRONG_STATEMENT"}
+    assert _describe_change(row) == expected
+
+
+@pytest.mark.parametrize("record,shown", [("UniProtKB:P1", False), ("MGI:MGI:1", True)])
+def test_subject_line_is_omitted_when_it_repeats_the_record(record: str, shown: bool) -> None:
+    row = {**{c: "" for c in COLUMNS}, "record": record, "subject_id": "UniProtKB:P1",
+           "supported_by": "[]"}
+    md = render_report("UNIPROT", [row])
+    assert f"- **Record:** {record}" in md
+    assert ("- **Subject:** UniProtKB:P1" in md) is shown

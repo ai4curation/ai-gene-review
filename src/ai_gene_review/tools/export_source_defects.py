@@ -213,6 +213,10 @@ def _describe_change(r: dict[str, str]) -> str:
     >>> _describe_change({**base, "requested_change": "ADD", "slot": "",
     ...                   "corrected_value": "RefSeq:NP_1.1"})
     'add RefSeq:NP_1.1 to A:1'
+    >>> _describe_change({**base, "requested_change": "CHECK", "slot": "CC:FUNCTION",
+    ...                   "defect_type": "WRONG_STATEMENT", "asserted_value": "Old.",
+    ...                   "corrected_value": "New."})
+    'revise "Old." in CC:FUNCTION → "New."'
     """
     asserted, corrected = r["asserted_value"], r["corrected_value"]
     label = f" ({r['corrected_label']})" if r["corrected_label"] else ""
@@ -229,6 +233,8 @@ def _describe_change(r: dict[str, str]) -> str:
         return f"add {corrected}{label} to {asserted}{where}"
     if action == "CHECK" and r.get("defect_type", "").endswith("_STATEMENT"):
         where = f" in {r['slot']}" if r["slot"] else ""
+        if corrected:
+            return f'revise "{asserted}"{where} → "{corrected}"{label}'
         return f'revise "{asserted}"{where} (see explanation)'
     if action == "CHECK":
         return f"check {asserted} (alternatives in the explanation)"
@@ -270,7 +276,7 @@ def render_report(resource: str, rows: list[dict[str, str]]) -> str:
             "",
             f"- **Record:** {target}",
         ]
-        if r["record"] and r["subject_id"]:
+        if r["record"] and r["subject_id"] and r["record"] != r["subject_id"]:
             lines.append(f"- **Subject:** {r['subject_id']}")
         if r["slot"]:
             lines.append(f"- **Field:** {r['slot']}")
