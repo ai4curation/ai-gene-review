@@ -1,6 +1,6 @@
 # LEO1 family evidence
 
-The PANTHER 19.0 tree contains 114 leaves across three subfamilies. The plant expansions SF2 and SF5 contain three proteins each. The seven PAINT seeds for membership in PAF1C lie in SF0 and cover both daughters of the eukaryotic root. The individual accessions and placements are in the reproducible family.tsv table.
+The PANTHER 19.0 tree contains 114 leaves across three subfamilies. The plant expansions SF2 and SF5 contain three proteins each. The seven PAINT seeds for membership in PAF1C lie in SF0 and cover both daughters of the eukaryotic root. The PANTHER entries and PAINT node records retain the accessions and placements. The cached Arabidopsis UniProt record identifies VIP4 as the LEO1 component of plant PAF1C.
 
 Arabidopsis VIP4 associates with the plant PAF1 machinery. [source: PMID:15472079 "Genetic analysis and coimmunoprecipitation experiments suggest that VIP5 and VIP6 function in the same mechanism as the previously described VIP3 and VIP4."]
 
