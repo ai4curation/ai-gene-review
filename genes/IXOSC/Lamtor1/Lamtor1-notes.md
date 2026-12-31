@@ -10,7 +10,7 @@ PTHR13401-paint.tsv preserves the node, qualifier, GO ID, evidence, seeds, taxon
 
 ## Evidence for the anchor and the exchange reaction
 
-PMID:19177150 reports that mouse p18 loss displaces the p14–MP1 scaffold and disrupts endosome dynamics. PMID:22227194 reports a defect in integrating late endosomes and lysosomes and reduced tracer degradation. Both claims use the cached abstracts. [Nada et al.](https://pubmed.ncbi.nlm.nih.gov/19177150/) [Takahashi et al.](https://pubmed.ncbi.nlm.nih.gov/22227194/)
+PMID:19177150 reports that mouse p18 loss displaces the p14–MP1 scaffold and disrupts endosome dynamics. PMID:22227194 reports a defect in integrating late endosomes and lysosomes and reduced tracer degradation. Both claims use the cached abstracts. Fig. 3J of PMID:19177150 follows integrin β1–GFP in mouse embryo-derived cells. Integrin remained perinuclear in the p18 knockout and reached the periphery and focal adhesions after p18 rescue. The receptor-recycling row cites the verified full-text excerpt. [Nada et al.](https://pubmed.ncbi.nlm.nih.gov/19177150/) [Takahashi et al.](https://pubmed.ncbi.nlm.nih.gov/22227194/)
 
 In human SHEP cells, GFP-tagged Pdro colocalized with late-endosomal and lysosomal markers. Substituting its two N-terminal cysteines abolished recovery in detergent-resistant membrane fractions. These results support a secondary raft association. Sterol content and efflux also changed on depletion. The human LDL phenotype alone does not establish cholesterol homeostasis as a tick p18 function. [PMID:20544018](https://pubmed.ncbi.nlm.nih.gov/20544018/)
 
