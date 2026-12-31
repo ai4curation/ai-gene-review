@@ -1,0 +1,11 @@
+# Human USF3
+
+Ye and colleagues studied promoter regulation in human osteoblast-like U-2OS cells. They report allele-sensitive activation at WNT16 and inhibition of RANKL transactivation. Both directions belong in the account of the nuclear factor. The accessible abstract identifies the promoters, cells and regulatory outcome. It leaves the protein constructs and the assay for physical DNA binding unspecified. The DNA-binding row records the figure request. [PMID:33058301](https://pubmed.ncbi.nlm.nih.gov/33058301/)
+
+Ni and colleagues depleted USF3 in cultured cells and expressed the three-glutamine deletion in HEK293T cells carrying a single-glutamine deletion on one endogenous allele. They found increased migration and changes in EMT markers. The experiment supports a role in restraining the mesenchymal program in this setting. It does not establish the direct transcriptional targets responsible. [PMID:28011713](https://pubmed.ncbi.nlm.nih.gov/28011713/)
+
+Wang and colleagues tested a different regulatory element, the USF3 transcript’s own 3′ UTR. The authors report that miR-345-5p affects USF3 expression and can also inhibit osteoblast maturation through RUNX3 and SMAD1. The miRNA perturbation therefore cannot independently assign all of the maturation phenotype to USF3. [PMID:31883164](https://pubmed.ncbi.nlm.nih.gov/31883164/)
+
+The PANTHER 19.0 tree has 22 SF1 proteins in 21 species. All 22 retain aligned residues throughout the 52 positions of the annotated human bHLH domain. The alignment comparison supports an inference of shared DNA recognition. Evidence for the sign of EMT regulation comes from human cells. The PAINT slice contains five gains and no loss on the human lineage.
+
+Exact-term QuickGO searches for negative regulation of transcription by RNA polymerase II returned an experimental human TWIST1 record (PMID:17690110), zero records for TCF12 or FOS, and zero pre-existing records for USF3. The proposed USF3 annotation rests on the direct RANKL promoter experiment. For positive regulation of osteoblast differentiation, RUNX2 carries an IMP, but the USF3 abstract does not specify which USF3 perturbation produced the differentiation readout. The promoter experiments are the better basis for assigning USF3's role.
