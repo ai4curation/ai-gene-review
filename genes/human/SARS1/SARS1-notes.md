@@ -17,15 +17,9 @@
 ## Biology summary (with provenance)
 
 - Canonical function: cytoplasmic class II seryl-tRNA synthetase, two-step reaction
-  (Ser-AMP formation, transfer to tRNA(Ser)). [UniProt CC FUNCTION; PMID:9431993 "In
-  functional studies, the enzyme aminoacylates calf liver tRNA and prokaryotic E. coli
-  tRNA."] Kinetics with tRNASer and structure with Ser-SA [PMID:24095058 "on the overall
-  aminoacylation activity of human SerRS as measured by the incorporation of serine onto
-  tRNASer"]. Functional homodimer [PMID:22353712 "Three independent homodimers of SerRS
-  were found in the asymmetric unit of the crystal"].
+  (Ser-AMP formation, transfer to tRNA(Ser)). [source: PMID:9431993 "In functional studies, the enzyme aminoacylates calf liver tRNA and prokaryotic E. coli tRNA."] (UniProt CC FUNCTION) Kinetics with tRNASer and structure with Ser-SA [source: PMID:24095058 "on the overall aminoacylation activity of human SerRS as measured by the incorporation of serine onto tRNASer"]. Functional homodimer [source: PMID:22353712 "Three independent homodimers of SerRS were found in the asymmetric unit of the crystal"].
 - tRNA(Sec) serylation, the first step of selenocysteine biosynthesis on its tRNA
-  [PMID:26433229 "Here we present two cocrystal structures of human SerRS bound with
-  tRNA(Sec)"; "dual substrate specificity of SerRS for both tRNASec and tRNASer"].
+  [source: PMID:26433229 "Here we present two cocrystal structures of human SerRS bound with tRNA(Sec)"] [source: PMID:26433229 "dual substrate specificity of SerRS for both tRNASec and tRNASer"].
   Reactome R-HSA-2408526 places the SARS dimer at the start of Sec synthesis.
 - Nuclear, vertebrate-specific moonlighting role: UNE-S C-terminal domain carries a
   bipartite NLS (482KKQKKQHEGSKKK494); ~10% of endogenous SerRS is nuclear in HUVEC and

@@ -41,13 +41,13 @@ That split fell out cleanly on the **partner**, not the reference:
 AIRIM is a **structural subunit of the 55LCC complex** (AFG2A/SPATA5 + AFG2B/SPATA5L1 + CINP +
 AIRIM):
 
-> [PMID:38554706 "Here, we identify replisome factor interactions with a protein complex composed of AAA+ ATPases SPATA5-SPATA5L1 together with heterodimeric partners C1orf109-CINP (55LCC)."]
-> [PMID:38554706 "An integrative structural biology approach revealed a molecular architecture of SPATA5-SPATA5L1 N-terminal domains interacting with C1orf109-CINP to form a funnel-like structure above a cylindrically shaped ATPase motor."]
+> [source: PMID:38554706 "Here, we identify replisome factor interactions with a protein complex composed of AAA+ ATPases SPATA5-SPATA5L1 together with heterodimeric partners C1orf109-CINP (55LCC)."]
+> [source: PMID:38554706 "An integrative structural biology approach revealed a molecular architecture of SPATA5-SPATA5L1 N-terminal domains interacting with C1orf109-CINP to form a funnel-like structure above a cylindrically shaped ATPase motor."]
 
 One structural role, two settings:
 
-- **Cytoplasmic pre-60S maturation** — [PMID:35354024 "We provide evidence that these factors, together with CINP and SPATA5L1, control a late step of human pre-60S maturation in the cytoplasm."], with [PMID:35354024 "Loss of either C1orf109 or SPATA5 impairs global protein synthesis."]
-- **Chromatin replisome proteostasis** — [PMID:38554706 "55LCC showed ATPase activity that was specifically enhanced by replication fork DNA and was coupled to cysteine protease-dependent cleavage of replisome substrates in response to replication fork damage."]
+- **Cytoplasmic pre-60S maturation** — [source: PMID:35354024 "We provide evidence that these factors, together with CINP and SPATA5L1, control a late step of human pre-60S maturation in the cytoplasm."], with [source: PMID:35354024 "Loss of either C1orf109 or SPATA5 impairs global protein synthesis."]
+- **Chromatin replisome proteostasis** — [source: PMID:38554706 "55LCC showed ATPase activity that was specifically enhanced by replication fork DNA and was coupled to cysteine protease-dependent cleavage of replisome substrates in response to replication fork damage."]
 
 ## The MF gap, and how I filled it without over-reaching
 
@@ -108,7 +108,7 @@ respectively — were cached by this PR and cited nowhere. Worse, the descriptio
 hypomorphic AIRIM variants cause a neurodevelopmental disorder **on the strength of nothing**,
 while the source sat in the same diff:
 
-> [PMID:40760247 "Here we describe variants in the ribosome biogenesis factor AIRIM/C1orf109 that are primarily associated with neurodevelopmental disorders."]
+> [source: PMID:40760247 "Here we describe variants in the ribosome biogenesis factor AIRIM/C1orf109 that are primarily associated with neurodevelopmental disorders."]
 
 Same shape as the ADIG cold-tolerance claim and the ADM5 heart-failure diuresis claim earlier
 today. The common cause is that I cache papers while researching, use them to form the picture,
@@ -120,8 +120,8 @@ it is a process failure, not a slip.
 I wrote that AIRIM's contribution is "structural integrity and substrate presentation". The
 higher-resolution structure says the opposite:
 
-> [PMID:40268917 "CINP contributes to both the interfaces between the SPATA5 complex and the pre-60S particle, while C1orf109 does not interact with the pre-60S particle directly"]
-> [PMID:40268917 "the recognition of the pre-60S particle is mediated by human-specific factor CINP, through two distinct sets of interactions: one with GTPBP4 and the other with ES27A."]
+> [source: PMID:40268917 "CINP contributes to both the interfaces between the SPATA5 complex and the pre-60S particle, while C1orf109 does not interact with the pre-60S particle directly"]
+> [source: PMID:40268917 "the recognition of the pre-60S particle is mediated by human-specific factor CINP, through two distinct sets of interactions: one with GTPBP4 and the other with ES27A."]
 
 AIRIM makes **no direct pre-60S contact**. The structural-integrity half stands and `GO:0005198`
 is unaffected — the N-terminal ring supports it — but the substrate half is removed, and the
@@ -130,8 +130,8 @@ say explicitly that gating is ruled out.
 
 ### Stoichiometry
 
-> [PMID:40268917 "Here we reveal that SPATA5 forms a 4:2:2:2 complex with SPATA5L1, C1orf109, and CINP."]
-> [PMID:40268917 "This complex features an N-terminal ring made of C1orf109, CINP and NTDs of SPATA5/SPATA5L1, and two hexameric AAA+ ATPase rings."]
+> [source: PMID:40268917 "Here we reveal that SPATA5 forms a 4:2:2:2 complex with SPATA5L1, C1orf109, and CINP."]
+> [source: PMID:40268917 "This complex features an N-terminal ring made of C1orf109, CINP and NTDs of SPATA5/SPATA5L1, and two hexameric AAA+ ATPase rings."]
 
 "Heterohexameric" (which I took from UniProt and PMID:38554706) describes the **SPATA5–SPATA5L1
 motor**, not the 4:2:2:2 assembly. Replaced everywhere it described the whole complex; the three
@@ -166,19 +166,19 @@ reviewer retracted that: **the sentence is about the docking platform, not the s
 I verified the retraction rather than accepting it on the rebound, and it is right. The AAA+
 substrate is **RLP24**, and on that the paper concludes the opposite of what I had written:
 
-> [PMID:40268917 "these data collectively support that CINP and C1orf109 are adapter proteins to mediate the interaction between the SPATA5 complex and its substrate RLP24"]
+> [source: PMID:40268917 "these data collectively support that CINP and C1orf109 are adapter proteins to mediate the interaction between the SPATA5 complex and its substrate RLP24"]
 
 It is not a structural inference alone — there is co-IP:
 
-> [PMID:40268917 "our immunoprecipitation experiments show that a fragment (residues 85-163) of RLP24 was indeed able to immunoprecipitate both CINP and C1orf109"]
+> [source: PMID:40268917 "our immunoprecipitation experiments show that a fragment (residues 85-163) of RLP24 was indeed able to immunoprecipitate both CINP and C1orf109"]
 
 and the structure names the binding element:
 
-> [PMID:40268917 "the last two helices (residues 80-163) of RLP24 are able to bind to both CINP and C1orf109"]
+> [source: PMID:40268917 "the last two helices (residues 80-163) of RLP24 are able to bind to both CINP and C1orf109"]
 
 with AIRIM forming the surface it binds against:
 
-> [PMID:40268917 "the helical bundles of CINP and C1orf109 constitute the inner wall of the funnel"]
+> [source: PMID:40268917 "the helical bundles of CINP and C1orf109 constitute the inner wall of the funnel"]
 
 **The accurate distinction is narrow:** AIRIM binds the *substrate* RLP24 inside the funnel, but
 makes no direct contact with the *pre-60S particle* the substrate sits on — docking onto the

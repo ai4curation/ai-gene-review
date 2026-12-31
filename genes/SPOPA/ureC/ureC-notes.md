@@ -3,7 +3,7 @@
 ## What the protein is
 
 - Reviewed Swiss-Prot entry P41020, 570 aa, strain ATCC 11859 / DSM 33 / NCIB 8841 /
-  NCTC 4822 [file:SPOPA/ureC/ureC-uniprot.txt "STRAIN=ATCC 11859 / DSM 33 / NCIB 8841 / NCTC 4822"].
+  NCTC 4822 [source: file:SPOPA/ureC/ureC-uniprot.txt "STRAIN=ATCC 11859 / DSM 33 / NCIB 8841 / NCTC 4822"].
 - Alpha (catalytic) chain of the three-chain bacterial urease: "Heterotrimer of UreA
   (gamma), UreB (beta) and UreC (alpha) subunits. Three heterotrimers associate to form
   the active enzyme" [file:SPOPA/ureC/ureC-uniprot.txt]. The entry is at protein-existence
@@ -22,8 +22,7 @@
   ions" [file:SPOPA/ureC/ureC-uniprot.txt].
 - Crystallography: "In the native enzyme, the coordination sphere of each of the two
   nickel ions is completed by a water molecule and a bridging hydroxide"
-  [PMID:10368287 "A new proposal for urease mechanism based on the crystal structures of
-  the native and inhibited enzyme from Bacillus pasteurii"].
+  "A new proposal for urease mechanism based on the crystal structures of the native and inhibited enzyme from Bacillus pasteurii" (PMID:10368287).
 - Independent spectroscopy: "The results indicate the presence of octahedrally
   coordinated Ni2+, in a sphere of six N/O donors at an average distance of 0.203 nm. An
   average of two histidine residues are bound to nickel." [PMID:8706719].

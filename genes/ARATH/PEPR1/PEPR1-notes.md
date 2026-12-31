@@ -31,36 +31,28 @@ from FLS2/EFR and it matters for term choice (see "Ontology notes" below).
 - PEPR1 was isolated as the AtPep1 binding protein: a radiolabelled AtPep1 analogue bound
   suspension cells with Kd 0.25 nM, a photoaffinity analogue labelled a ~170 kDa membrane protein,
   and tryptic peptides identified At1g73080
-  [PMID:16785433, "An (125)I-labeled AtPep1 analog interacted with suspension-cultured Arabidopsis
-  with a K(d) of 0.25 nM, and an (125)I-labeled azido-Cys-AtPep1 photoaffinity analog specifically
-  labeled a membrane-associated protein of approximately 170 kDa"]. Receptor identity was confirmed
+  [source: PMID:16785433 "An (125)I-labeled AtPep1 analog interacted with suspension-cultured Arabidopsis with a K(d) of 0.25 nM, and an (125)I-labeled azido-Cys-AtPep1 photoaffinity analog specifically labeled a membrane-associated protein of approximately 170 kDa"]. Receptor identity was confirmed
   by loss of function in two SALK insertion mutants and gain of function (alkalinisation response to
   AtPep1) in transgenic tobacco cells expressing the At1g73080 transgene.
 - Ligand range: PEPR1 is a receptor for Pep1-Pep6, whereas PEPR2 is a receptor only for Pep1 and
-  Pep2 [PMID:20179141, "Photoaffinity labeling and binding assays using transgenic tobacco
-  (Nicotiana tabacum) cells expressing PEPR1 and PEPR2 clearly demonstrated that PEPR1 is a
-  receptor for Pep1-6 and that PEPR2 is a receptor for Pep1 and Pep2"]. PEPR1 is therefore the
+  Pep2 [source: PMID:20179141 "Photoaffinity labeling and binding assays using transgenic tobacco (Nicotiana tabacum) cells expressing PEPR1 and PEPR2 clearly demonstrated that PEPR1 is a receptor for Pep1-6 and that PEPR2 is a receptor for Pep1 and Pep2"]. PEPR1 is therefore the
   broader-specificity of the two receptors.
 - Structure: the crystal structure of the PEPR1 LRR ectodomain with AtPep1 (PDB 5GR8) shows AtPep1
   fully extended along the inner surface of the LRR superhelix, with Asn23 of AtPep1 making
   extensive contacts; AtPep1 induces PEPR1(LRR)-BAK1(LRR) heterodimerisation in vitro
-  [PMID:25475059, "The structure reveals that AtPep1 adopts a fully extended conformation and binds
-  to the inner surface of the superhelical PEPR1LRR"].
+  [source: PMID:25475059 "The structure reveals that AtPep1 adopts a fully extended conformation and binds to the inner surface of the superhelical PEPR1LRR"].
 - Genetics: single `pepr1` and `pepr2` mutants retain AtPep1 sensitivity but the `pepr1 pepr2`
   double mutant is completely insensitive, including for AtPep2 and AtPep3
-  [PMID:20200150, "wild type plants and the pepr1 and pepr2 mutants, affected in PEPR1 and in its
-  homologue PEPR2, are sensitive to AtPep1, but that the double mutant pepr1/pepr2 is completely
-  insensitive"]. Pep perception triggers receptor-dependent plasma-membrane anion-channel activation
+  [source: PMID:20200150 "wild type plants and the pepr1 and pepr2 mutants, affected in PEPR1 and in its homologue PEPR2, are sensitive to AtPep1, but that the double mutant pepr1/pepr2 is completely insensitive"]. Pep perception triggers receptor-dependent plasma-membrane anion-channel activation
   and depolarisation.
 
 ### Kinase activity and immediate substrates
 
 - PEPR1 interacts specifically with the receptor-like cytoplasmic kinases BIK1 and PBL1 and
   phosphorylates BIK1 in response to Pep1
-  [PMID:23431184, "PEPR1 specifically interacts with receptor-like cytoplasmic kinases
-  botrytis-induced kinase 1 (BIK1) and PBS1-like 1 (PBL1) to mediate \nPep1-induced defenses"].
-  The same paper places PEPRs/BIK1 in ethylene-amplified immunity: "ET-induced \nexpression of
-  defense genes and resistance to Botrytis cinerea were compromised \nin pepr1/pepr2 and bik1
+  [source: PMID:23431184 "PEPR1 specifically interacts with receptor-like cytoplasmic kinases botrytis-induced kinase 1 (BIK1) and PBS1-like 1 (PBL1) to mediate Pep1-induced defenses"].
+  The same paper places PEPRs/BIK1 in ethylene-amplified immunity: "ET-induced expression of
+  defense genes and resistance to Botrytis cinerea were compromised in pepr1/pepr2 and bik1
   mutants".
 - The isolated cytoplasmic domain autophosphorylates on Thr and strongly on Tyr; Tyr995 is the
   major in-vitro Tyr autophosphorylation site, and PEPR1(Y995F)/PEPR1(Y995D) transgenics in the
@@ -69,16 +61,14 @@ from FLS2/EFR and it matters for term choice (see "Ontology notes" below).
   output, and the "Ser/Thr kinase" label understates an experimentally dual-specificity kinase.
 - Co-receptor: PEPR1 associates with BAK1/SERK3 [PMID:20018402; PMID:25475059]. BAK1 C-terminal
   tail phosphorylation is required for Pep1-induced PEPR1 internalisation and immune signalling,
-  and the two receptors are endocytosed together [PMID:41345823, "the ligand-induced PEPR1
-  endocytosis depends on its kinase activity and requires BAK1 C-terminal tail phosphorylation"].
+  and the two receptors are endocytosed together [source: PMID:41345823 "the ligand-induced PEPR1 endocytosis depends on its kinase activity and requires BAK1 C-terminal tail phosphorylation"].
 
 ### Downstream and physiological outputs
 
 - Ca2+/cGMP branch: Peps activate inward Ca2+-permeable channels in mesophyll cells in a
   PEPR1- and CNGC2-dependent manner [PMID:21088220]. Pep-induced cGMP generation and downstream
   signalling are lost when the *predicted* PEPR guanylyl cyclase active site is mutated
-  [PMID:23150556, "Pep application causes in vivo cGMP generation and downstream\nsignaling that is
-  lost when the predicted PEPR receptor guanylyl cyclase (GC)\nactive site is mutated"].
+  [source: PMID:23150556 "Pep application causes in vivo cGMP generation and downstream signaling that is lost when the predicted PEPR receptor guanylyl cyclase (GC) active site is mutated"].
 - Immunity to bacteria: Pep1-induced defense gene induction and enhanced resistance to
   *Pseudomonas syringae* pv. tomato DC3000 were **partially reduced in single `pepr1` and `pepr2`
   mutants and abolished in the double mutant** [PMID:20179141]. Peps/PEPRs also act in stomatal
@@ -89,8 +79,7 @@ from FLS2/EFR and it matters for term choice (see "Ontology notes" below).
   antagonistic jasmonate and salicylate branches [PMID:24357608].
 - Backup for MAMP signalling: when BAK1 is depleted (as pathogens cause), the PEPR pathway becomes
   necessary for basal resistance, including to *Colletotrichum higginsianum*
-  [PMID:26574534, "the PEPR pathway ensures basal resistance when MAMP-triggered defenses are\n
-  compromised by BAK1 depletion"]. Note this is also the clearest demonstration that PEPR function
+  [source: PMID:26574534 "the PEPR pathway ensures basal resistance when MAMP-triggered defenses are compromised by BAK1 depletion"]. Note this is also the clearest demonstration that PEPR function
   is partly BAK1-independent.
 - Amplification of PAMP-triggered immunity: a fungal NLP pattern (SsNLP1 from *Sclerotinia
   sclerotiorum*) induces PEPR expression, and SsNLP1-triggered ROS, defense-gene activation and

@@ -12,19 +12,19 @@ record, the cached publications cited in GOA, and one additional primary paper
 - Many crystal structures of the ectodomain (residues ~97-442), e.g. PDB 1Z40, 3ZWZ
   (with a PfRON2 peptide), 3SRJ (with R1 peptide).
 - Cloned in 1989 and named for its apparent apical localization
-  [PMID:2701947 "This antigen is designated apical membrane antigen 1 because it appears to be located in the apical complex."]
+  [source: PMID:2701947 "This antigen is designated apical membrane antigen 1 because it appears to be located in the apical complex."]
   and transport to the merozoite surface
-  [PMID:2701947 "Apical membrane antigen 1 appears to be transported to the merozoite surface near the time of schizont rupture."]
+  [source: PMID:2701947 "Apical membrane antigen 1 appears to be transported to the merozoite surface near the time of schizont rupture."]
 
 ## Localization
 
 - Microneme: unprocessed precursor resides in micronemes of schizonts
-  [PMID:12228305 "We localized unprocessed PfAMA1 to the microneme organelles of the intraerythrocytic schizont."]
-  [PMID:12228305 "AMA1 is synthesized as an 83-kDa precursor protein that traffics to and is N-terminally processed within the micronemes."]
+  [source: PMID:12228305 "We localized unprocessed PfAMA1 to the microneme organelles of the intraerythrocytic schizont."]
+  [source: PMID:12228305 "AMA1 is synthesized as an 83-kDa precursor protein that traffics to and is N-terminally processed within the micronemes."]
 - Merozoite surface after prodomain removal
-  [PMID:12228305 "Apical membrane antigen 1 of Plasmodium falciparum (PfAMA1) contains an N-terminal propeptide that is removed prior to the translocation of the mature protein onto the merozoite surface."]
+  [source: PMID:12228305 "Apical membrane antigen 1 of Plasmodium falciparum (PfAMA1) contains an N-terminal propeptide that is removed prior to the translocation of the mature protein onto the merozoite surface."]
 - Moving/tight junction during invasion, with RON complex
-  [PMID:22737069 "The MJ contains two key parasite components: the surface protein Apical Membrane Antigen 1 (AMA1) and its receptor, the Rhoptry Neck Protein (RON) complex, which is targeted to the host cell membrane during invasion."]
+  [source: PMID:22737069 "The MJ contains two key parasite components: the surface protein Apical Membrane Antigen 1 (AMA1) and its receptor, the Rhoptry Neck Protein (RON) complex, which is targeted to the host cell membrane during invasion."]
   No GO CC term exists for the moving junction (OLS search returned nothing).
 - GOA `membrane` (IEA) is correct but too general; plasma membrane (merozoite surface)
   plus microneme is more informative.
@@ -35,14 +35,14 @@ record, the cached publications cited in GOA, and one additional primary paper
 
 - AMA1 binds directly to RON2, a rhoptry-neck protein that the parasite inserts into the
   host erythrocyte membrane
-  [PMID:22737069 "In particular, RON2, a transmembrane component of the RON complex, interacts directly with AMA1."]
-  [PMID:22737069 "The receptor-binding site of PfAMA1 comprises the hydrophobic groove and a region that becomes exposed by displacement of the flexible Domain II loop."]
-  [PMID:22737069 "Mutations of key contact residues of PfRON2 and PfAMA1 abrogate binding between the recombinant proteins."]
+  [source: PMID:22737069 "In particular, RON2, a transmembrane component of the RON complex, interacts directly with AMA1."]
+  [source: PMID:22737069 "The receptor-binding site of PfAMA1 comprises the hydrophobic groove and a region that becomes exposed by displacement of the flexible Domain II loop."]
+  [source: PMID:22737069 "Mutations of key contact residues of PfRON2 and PfAMA1 abrogate binding between the recombinant proteins."]
 - Binding of RON2 to the AMA1 hydrophobic pocket commits the merozoite to invasion
-  [PMID:21788485 "Collectively, these results identify the binding of RON2 to the hydrophobic pocket of AMA1 as the step that commits Plasmodium merozoites to RBC invasion and point to RON2 as a potential vaccine candidate."]
+  [source: PMID:21788485 "Collectively, these results identify the binding of RON2 to the hydrophobic pocket of AMA1 as the step that commits Plasmodium merozoites to RBC invasion and point to RON2 as a potential vaccine candidate."]
 - PfAMA1 coimmunoprecipitates with PfRON4 (likely indirect, via the RON2/RON4/RON5
   complex)
-  [PMID:16835460 "Plasmodium falciparum apical membrane antigen 1 (PfAMA1) coimmunoprecipitates with the Plasmodium homologue of TgRON4"]
+  [source: PMID:16835460 "Plasmodium falciparum apical membrane antigen 1 (PfAMA1) coimmunoprecipitates with the Plasmodium homologue of TgRON4"]
 - Because RON2 sits in the host membrane, AMA1-RON2 binding is effectively binding to a
   component exposed on the host cell surface, supporting `host cell surface binding`.
   However, RON2 is a parasite protein, so `host cell surface receptor binding`
@@ -51,12 +51,12 @@ record, the cached publications cited in GOA, and one additional primary paper
 ## Biological process: erythrocyte invasion
 
 - Conditional DiCre knockdown in P. falciparum
-  [PMID:24571085 "These results show that PfAMA1 is an essential protein for merozoite invasion in P. falciparum and either directly or indirectly plays a role in resealing of the red blood cell at the posterior end of the invasion event."]
-  [PMID:24571085 "The interaction between PfAMA1 and another parasite protein called rhoptry neck protein 2 (RON2) is essential for tight junction formation, which commits the merozoite for invasion (Srinivasan et al."]
+  [source: PMID:24571085 "These results show that PfAMA1 is an essential protein for merozoite invasion in P. falciparum and either directly or indirectly plays a role in resealing of the red blood cell at the posterior end of the invasion event."]
+  [source: PMID:24571085 "The interaction between PfAMA1 and another parasite protein called rhoptry neck protein 2 (RON2) is essential for tight junction formation, which commits the merozoite for invasion (Srinivasan et al."]
 - Dissenting genetic data (P. berghei and Toxoplasma knockouts): AMA1 is an adhesin that
   helps attachment but is dispensable for penetration
-  [PMID:24108241 "Therefore, apical membrane antigen 1, rather than an essential invasin, is a dispensable adhesin of apicomplexan zoites."]
-  [PMID:24108241 "Therefore, as with the Toxoplasma tachyzoite, AMA1 favours Plasmodium merozoite attachment to, but not internalization into, the host cell."]
+  [source: PMID:24108241 "Therefore, apical membrane antigen 1, rather than an essential invasin, is a dispensable adhesin of apicomplexan zoites."]
+  [source: PMID:24108241 "Therefore, as with the Toxoplasma tachyzoite, AMA1 favours Plasmodium merozoite attachment to, but not internalization into, the host cell."]
   Note: the full text of PMID:24108241 uses P. berghei and T. gondii mutants; I found no
   P. falciparum experiment, so the IDA `host cell surface binding` on PfAMA1 is a
   cross-species inference from a knockout adhesion phenotype. The function is still
@@ -64,7 +64,7 @@ record, the cached publications cited in GOA, and one additional primary paper
   structural work, so it is accepted as the core molecular function.
   Yap et al. discuss that residual AMA1 or compensation (e.g., by the paralog-like
   AMA1 homologues/MAEBL in the KO lines) may explain the discrepancy
-  [PMID:24571085 "Since these merozoites could still invade despite not having any detectable AMA1 these authors concluded that AMA1 was not essential for tight junction formation or invasion (Bargieri et al."]
+  [source: PMID:24571085 "Since these merozoites could still invade despite not having any detectable AMA1 these authors concluded that AMA1 was not essential for tight junction formation or invasion (Bargieri et al."]
 - GO term `symbiont entry into host` (GO:0044409) is appropriately parasite-side (the
   merozoite enters the host erythrocyte) but is less specific than the evidence supports.
   The child "symbiont entry into host cell" (GO:0046718) is defined around breaching the

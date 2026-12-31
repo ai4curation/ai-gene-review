@@ -38,21 +38,21 @@ The decisive fly-specific evidence comes from Geronazzo et al. 2025 (G3), who ma
 knockouts of putative FAO genes and read acylcarnitine profiles.
 
 - Both predicted ACADS orthologs:
-  [PMID:40519079 "Two different fly genes were predicted by DIOPT to be orthologs of human ACADS: Arc42 and CG4860"]
+  [source: PMID:40519079 "Two different fly genes were predicted by DIOPT to be orthologs of human ACADS: Arc42 and CG4860"]
 - CG4860 scored **lower** than Arc42:
-  [PMID:40519079 "While CG4860 received a lower prediction score from the algorithm, they are both annotated on FlyBase as predicted orthologs of ACADS"]
-  and [PMID:40519079 "Arc42 received a higher score, but both are annotated on FlyBase as orthologous to ACADS, so we were interested in observing both"]
+  [source: PMID:40519079 "While CG4860 received a lower prediction score from the algorithm, they are both annotated on FlyBase as predicted orthologs of ACADS"]
+  and [source: PMID:40519079 "Arc42 received a higher score, but both are annotated on FlyBase as orthologous to ACADS, so we were interested in observing both"]
 - Human/mouse SCAD (ACADS) deficiency = elevated C4 (butyrylcarnitine):
-  [PMID:40519079 "In human individuals with SCAD (short-chain acyl-CoA dehydrogenase) deficiency, the stereotypical acylcarnitine profile is dominated by elevated C4 (butyrylcarnitine)"]
+  [source: PMID:40519079 "In human individuals with SCAD (short-chain acyl-CoA dehydrogenase) deficiency, the stereotypical acylcarnitine profile is dominated by elevated C4 (butyrylcarnitine)"]
 - **Arc42** knockout mirrors ACADS loss (elevated C4); **CG4860 does not**:
-  [PMID:40519079 "C4 was elevated in the homozygous Arc42 mutant flies, and this elevation was exacerbated in the starved condition, as expected"]
-  [PMID:40519079 "In contrast, we did not observe an elevation of acylcarnitine C4 in the homozygous CG4860 mutant flies as compared to controls in either condition"]
+  [source: PMID:40519079 "C4 was elevated in the homozygous Arc42 mutant flies, and this elevation was exacerbated in the starved condition, as expected"]
+  [source: PMID:40519079 "In contrast, we did not observe an elevation of acylcarnitine C4 in the homozygous CG4860 mutant flies as compared to controls in either condition"]
 - Instead, CG4860 knockout showed **lower** C4 and elevated C2 (acetylcarnitine):
-  [PMID:40519079 "Instead, we observed a significantly lower concentration of C4, and a significant elevation of C2 (acteylcarnitine). This is the only genotype for which we observed an elevation in C2"]
+  [source: PMID:40519079 "Instead, we observed a significantly lower concentration of C4, and a significant elevation of C2 (acteylcarnitine). This is the only genotype for which we observed an elevation in C2"]
 - The authors' summary statement:
-  [PMID:40519079 "the acylcarnitine profile for Arc42 loss of function mimics that of ACADS loss of function, while that of CG4860 does not"]
+  [source: PMID:40519079 "the acylcarnitine profile for Arc42 loss of function mimics that of ACADS loss of function, while that of CG4860 does not"]
 - Speculative interpretations of CG4860's actual role (explicitly hedged by the authors):
-  [PMID:40519079 "Instead, we observe a significantly lower level of C4 in starved CG4860 knockout flies, which could indicate a role in SCAD synthesis. In addition, this is the only fly for which we observe a modest but significant elevation of C2, which could be related to a role in ketone utilization"]
+  [source: PMID:40519079 "Instead, we observe a significantly lower level of C4 in starved CG4860 knockout flies, which could indicate a role in SCAD synthesis. In addition, this is the only fly for which we observe a modest but significant elevation of C2, which could be related to a role in ketone utilization"]
 - CRISPR allele: CG4860 carried a **1 bp deletion, predicted frameshift** (Table 4), and the
   KO was **viable** (acylcarnitine profiling was done on homozygous mutant adults, unlike the
   homozygous-lethal Etf-QO/CG7834). Table 4 records CG4860 phenotype as

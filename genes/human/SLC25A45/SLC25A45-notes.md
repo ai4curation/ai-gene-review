@@ -20,27 +20,21 @@
 
 - Accepted `GO:7770026` for N(6),N(6),N(6)-trimethyl-L-lysine transport because
   isolated mitochondria expressing SLC25A45-8xHis imported labeled TML while
-  matched controls did not [PMID:41075794, "Expression of SLC25A45-8xHis was
-  essential for the uptake of deuterium-labeled trimethyllysine [2H9]-TML by
-  isolated mitochondria"], and both Khan et al. and Banks et al. independently
+  matched controls did not [source: PMID:41075794 "Expression of SLC25A45-8xHis was essential for the uptake of deuterium-labeled trimethyllysine [2H9]-TML by isolated mitochondria"], and both Khan et al. and Banks et al. independently
   support SLC25A45 as a mitochondrial TML carrier.
 - Accepted `GO:7770027` for dimethylarginine transport because the same isolated
   mitochondria assay showed SLC25A45-dependent uptake of both ADMA and SDMA
-  [PMID:41075794, "SLC25A45 was also required for the mitochondrial uptake of the
-  deuterium-labeled dimethylarginine isomers, asymmetric dimethylarginine
-  ([2H6]-ADMA) and symmetric dimethylarginine ([2H6]-SDMA)"].
+  [source: PMID:41075794 "SLC25A45 was also required for the mitochondrial uptake of the deuterium-labeled dimethylarginine isomers, asymmetric dimethylarginine ([2H6]-ADMA) and symmetric dimethylarginine ([2H6]-SDMA)"].
 - Accepted `GO:0005743` mitochondrial inner membrane. SLC25A45-FLAG colocalized
   with mitochondria and SLC25A45 pull-downs recovered mitochondrial inner-membrane
   proteins, which is also the expected location for an SLC25 transporter
-  [PMID:41075794, "WT SLC25A45-FLAG and SLC25A45R285C-FLAG interacted with IMM
-  proteins"].
+  [source: PMID:41075794 "WT SLC25A45-FLAG and SLC25A45R285C-FLAG interacted with IMM proteins"].
 - Accepted `GO:0045329` carnitine biosynthetic process. This is a direct participation
   row: SLC25A45 is the transporter that supplies mitochondrial TML to TMLHE, not
   just a perturbation whose loss changes carnitine abundance. Dias et al. showed
   that BBOX1 plus SLC25A45 restored labeled carnitine production in AsPC-1 cells
   and that SLC25A45 loss or siRNA limited labeled carnitine production in OVCAR-3
-  and Kuramochi cells [PMID:41075794, "Together, these results show that SLC25A45
-  is required for the de novo biosynthesis of carnitine in BBOX1-expressing cells"].
+  and Kuramochi cells [source: PMID:41075794 "Together, these results show that SLC25A45 is required for the de novo biosynthesis of carnitine in BBOX1-expressing cells"].
 - Accepted the `GO:0005739` mitochondrial root rows rather than modifying them to
   `GO:0005743`: under the root-organelle policy, mitochondrion is an informative
   location even when the inner-membrane sublocation is also asserted.

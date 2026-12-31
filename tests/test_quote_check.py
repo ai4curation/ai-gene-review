@@ -15,8 +15,10 @@ from ai_gene_review.validation.quote_check import (
     Outcome,
     Quote,
     check_document,
+    check_markdown,
     check_quote,
     default_files,
+    default_markdown_files,
     iter_quotes,
     main,
     validate_quote_sources_exist,
@@ -156,11 +158,31 @@ def test_wrong_reference_title_fails(tmp_path, monkeypatch, capsys):
 def test_default_scope_covers_every_non_gene_review_kind():
     """The gate reaches shared review kinds, sidecars and shadow issues."""
     rel = {p.relative_to(PROJECT_ROOT).as_posix() for p in default_files()}
-    for prefix in ("modules/", "interpro/panther/", "interpro/pfam/", "gocams/", "rules/", "projects/", "issues/"):
+    for prefix in ("modules/", "interpro/panther/", "interpro/pfam/", "gocams/", "rules/", "projects/", "issues/", "rubrics/checklists/", "rubrics/examples/"):
         assert any(r.startswith(prefix) for r in rel), prefix
     assert not any(r.endswith("-ai-review.yaml") and r.startswith("genes/") for r in rel)
     assert not any("recapitulation-experiment" in r for r in rel)
     assert "genes/PSEPK/BenR/BenR-regulatory-evidence.yaml" in rel
+
+
+def test_default_scope_reads_evidence_files_whatever_their_name(tmp_path: Path):
+    quoted, plain = "supporting_text: q\n", "rows: []\n"
+    for name, text in {
+        "genes/human/X/X-any-name.yaml": quoted,
+        "genes/human/X/X-titles.yaml": "references:\n- id: PMID:1\n  title: t\n",
+        "genes/human/X/X-bioinformatics/results/y.yaml": quoted,
+        "interpro/panther/F/F-notes.yaml": quoted,
+        "genes/human/X/X-phylo.yaml": plain,
+        "genes/human/X/X-ai-review.yaml": quoted,
+    }.items():
+        (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / name).write_text(text)
+    assert [p.relative_to(tmp_path).as_posix() for p in default_files(tmp_path)] == [
+        "genes/human/X/X-any-name.yaml",
+        "genes/human/X/X-bioinformatics/results/y.yaml",
+        "genes/human/X/X-titles.yaml",
+        "interpro/panther/F/F-notes.yaml",
+    ]
 
 
 def test_main_reports_unparseable_yaml_and_fails(tmp_path: Path, capsys):
@@ -202,3 +224,77 @@ def test_dr_go_only_quote_in_a_non_uniprot_file_is_not_flagged(tmp_path):
     notes.write_text(f"DR   GO; {DR_GO_TP53}.\n")
     result = check_quote(Quote("x", "file:human/X/X-notes.md", DR_GO_TP53), project_root=tmp_path)
     assert result.outcome is Outcome.VERIFIED
+
+
+@pytest.mark.parametrize(
+    "page,status,message",
+    [
+        (f'A claim [source: {TP53} "{GOOD_TP53}"].', 0, "1 verified"),
+        (f'Say [source: {TP53} "words the record does not have"].', 1, "line 1 ["),
+        (f'Split [source: {TP53} "Nucleus.\nCytoplasm."].', 1, "1 malformed markdown marker;"),
+        (f'Older [{TP53} "Nucleus. Cytoplasm."].', 1, "1 malformed markdown marker;"),
+        ('Code `[source: PMID:N "words"]` quotes nothing.', 0, "0 verified"),
+    ],
+)
+def test_main_checks_markdown_markers(tmp_path: Path, capsys, page, status, message):
+    path = tmp_path / "page.md"
+    path.write_text(page + "\n")
+    assert main([str(path)]) == status
+    assert message in capsys.readouterr().out
+
+
+def test_default_markdown_scope(tmp_path: Path):
+    for name in ("projects/P.md", "projects/P/sub.md", "genes/human/X/X-notes.md"):
+        (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / name).write_text("text\n")
+    (tmp_path / "genes/human/Y").mkdir()
+    for name in ("Y-notes.md", "Y-deep-research-manual.md", "Y-deep-research-falcon.md"):
+        (tmp_path / "genes/human/Y" / name).write_text('A [source: PMID:1 "b"].\n')
+    found = [p.relative_to(tmp_path).as_posix() for p in default_markdown_files(tmp_path)]
+    assert sorted(found) == [
+        "genes/human/Y/Y-deep-research-manual.md",
+        "genes/human/Y/Y-notes.md",
+        "projects/P.md",
+        "projects/P/sub.md",
+    ]
+
+
+@pytest.mark.parametrize(
+    "entry,status,message",
+    [
+        ({"reference_id": TP53}, 0, "0 citations without"),
+        ({"reference_id": "GO:0005515"}, 0, "0 citations without"),
+        ({"note": "read by hand"}, 1, "claims[0].supported_by[0] names no source"),
+        ("PMID:1", 1, "claims[0].supported_by[0] names no source"),
+        ({"reference_id": "file:does/not/exist.md"}, 1, "cites file:does/not/exist.md, which does not exist"),
+    ],
+)
+def test_main_checks_citations_without_a_quote(tmp_path: Path, capsys, entry, status, message):
+    path = tmp_path / "claims.yaml"
+    path.write_text(yaml.safe_dump({"claims": [{"statement": "s", "supported_by": [entry]}]}))
+    assert main([str(path)]) == status
+    assert message in capsys.readouterr().out
+
+
+def test_older_quote_form_is_allowed_only_in_gene_notes():
+    text = '[PMID:1 "words"]'
+    assert check_markdown(text).marker_errors
+    assert not check_markdown(text, old_form=False).marker_errors
+
+
+@pytest.mark.parametrize(
+    "source",
+    [{"reference_id": TP53}, {"file_path": "genes/human/TP53/TP53-uniprot.txt", "line": 1}],
+)
+@pytest.mark.parametrize("excerpt,status", [("Nucleus. Cytoplasm.", 0), ("no such words", 1)])
+def test_main_checks_checklist_excerpts(tmp_path: Path, source, excerpt, status):
+    path = tmp_path / "x.checklist.yaml"
+    path.write_text(yaml.safe_dump({"check": {"evidence": [{**source, "excerpt": excerpt}]}}))
+    assert main([str(path)]) == status
+
+
+def test_main_reports_an_excerpt_that_names_no_source(tmp_path: Path, capsys):
+    path = tmp_path / "x.checklist.yaml"
+    path.write_text(yaml.safe_dump({"check": {"evidence": [{"command": "ls", "excerpt": "words"}]}}))
+    assert main([str(path)]) == 1
+    assert "the quote names no source" in capsys.readouterr().out

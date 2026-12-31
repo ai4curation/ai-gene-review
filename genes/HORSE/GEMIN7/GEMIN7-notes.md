@@ -26,14 +26,13 @@ relevant papers were cached with `just fetch-pmid`).
 
 ### Literature (human unless noted)
 
-- [PMID:12065586 "Gemin7 interacts directly with SMN and Gemin6 and mediates the association of
-  Gemin6 with the SMN complex"]; also binds Sm proteins, especially SmE; cytoplasm and gems.
-- [PMID:15939020 "Gemin6 and Gemin7 exist as a heterodimer"] with Sm folds; the heterodimer binds
+- [source: PMID:12065586 "Gemin7 interacts directly with SMN and Gemin6 and mediates the association of Gemin6 with the SMN complex"]; also binds Sm proteins, especially SmE; cytoplasm and gems.
+- [source: PMID:15939020 "Gemin6 and Gemin7 exist as a heterodimer"] with Sm folds; the heterodimer binds
   Sm proteins.
-- [PMID:17178713 "SMN, Gemin8, and Gemin7 in its center"] of the SMN complex.
-- [PMID:17023415 "Gemin6, Gemin7, and Unrip form a stable cytoplasmic complex"]; loss of this
+- [source: PMID:17178713 "SMN, Gemin8, and Gemin7 in its center"] of the SMN complex.
+- [source: PMID:17023415 "Gemin6, Gemin7, and Unrip form a stable cytoplasmic complex"]; loss of this
   module from SMN impairs Sm protein, but not snRNA, association.
-- [PMID:19321448 "Gemin7 knockdown revealed a decrease in snRNP assembly activity"]; Gemin6-Gemin7
+- [source: PMID:19321448 "Gemin7 knockdown revealed a decrease in snRNP assembly activity"]; Gemin6-Gemin7
   likely exchanged for SmD3-SmB with UNRIP's help.
 
 ### Decisions

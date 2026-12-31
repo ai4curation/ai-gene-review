@@ -11,20 +11,14 @@
   IBA and both GO:0051082 annotations are modified to GO:0140662, while generic
   nucleotide binding is marked over-annotated because ATP binding and ATP
   hydrolysis are already represented. SSA-family Hsp70 is experimentally
-  required for folding newly translated cytosolic proteins. [PMID:9789005
-  "yeast cytosolic OTC is assisted to its native state by the SSA class of yeast
-  cytosolic Hsp70 proteins"]
+  required for folding newly translated cytosolic proteins. [source: PMID:9789005 "yeast cytosolic OTC is assisted to its native state by the SSA class of yeast cytosolic Hsp70 proteins"]
 - The two GO:0006616 annotations retain their existing modification to
   GO:0031204. The IMP rationale is narrowed to the strong rapid effect on
   post-translational ER prepro-alpha-factor import; the paper's separate
   mitochondrial precursor phenotype is recorded but is not encoded by that
-  ER-scoped replacement. [PMID:8754838 "The processing of
-  prepro-alpha-factor was inhibited within 2 min of the shift to 37 degrees C,
-  suggesting a direct effect of the hsp70 defect on translocation."]
+  ER-scoped replacement. [source: PMID:8754838 "The processing of prepro-alpha-factor was inhibited within 2 min of the shift to 37 degrees C, suggesting a direct effect of the hsp70 defect on translocation."]
 - Nuclear localization remains non-core rather than removed because it is an
-  experimentally observed, reversible starvation response. [PMID:11279056 "the
-  hsp70 Ssa4p concentrates in nuclei upon starvation. Nuclear concentration of
-  Ssa4p in starving cells is reversible"]
+  experimentally observed, reversible starvation response. [source: PMID:11279056 "the hsp70 Ssa4p concentrates in nuclei upon starvation. Nuclear concentration of Ssa4p in starving cells is reversible"]
 - The plasma-membrane IBA is removed as a stale PAINT transfer. The pinned 2025
   GOA row points to PTN002500132, but the current local PTHR19375 PAINT snapshot
   carries nucleus and cytosol at that node and no longer carries GO:0005886.
@@ -36,9 +30,7 @@
   live QuickGO absence is consistent with current PAINT, but the report wrongly
   implies that the pinned SSA4 snapshot lacks the 2025 IBA and speculates about
   donor origins. Those claims remain marked DISPUTED and are not used.
-  [file:yeast/SSA4/SSA4-hypotheses/existing-go-0005886-keep-as-non-core/openscientist.md
-  "The only yeast PM evidence for this family ... covers the paralogs
-  Ssa1/Ssa2/Ssb1 ... and excludes Ssa4"]
+  [source: file:yeast/SSA4/SSA4-hypotheses/existing-go-0005886-keep-as-non-core/openscientist.md "The only yeast PM evidence for this family ... covers the paralogs Ssa1/Ssa2/Ssb1 ... and excludes Ssa4"]
 - The UNFOLDED_PROTEIN_BINDING project row now uses GO:0140662 for SSA4, aligning
   the project decision with the review's ATP-dependent Hsp70 mechanism. All nine
   generic protein-binding IPI rows are now represented separately and modified
@@ -55,11 +47,7 @@
 - A newly cached primary study directly supports a second conditional nuclear
   localization context. Under cadmium stress, ScSsa4 translocates to the nucleus,
   associates with Pom34, and regulates VHS1 expression in a pathway that reduces
-  cadmium accumulation. [PMID:39456809 "ScSSA4 binds to POre Membrane 34 (POM34),
-  a key component of nuclear pore complex (NPC), and translocates from the cytoplasm
-  to the nucleus, where it regulates the expression of its downstream gene, Viable
-  in a Hal3 Sit4 background 1 (VHS1), resulting in reduced Cd accumulation in yeast
-  cells."] Both nucleus rows remain KEEP_AS_NON_CORE because starvation and cadmium
+  cadmium accumulation. [source: PMID:39456809 "ScSSA4 binds to POre Membrane 34 (POM34), a key component of nuclear pore complex (NPC), and translocates from the cytoplasm to the nucleus, where it regulates the expression of its downstream gene, Viable in a Hal3 Sit4 background 1 (VHS1), resulting in reduced Cd accumulation in yeast cells."] Both nucleus rows remain KEEP_AS_NON_CORE because starvation and cadmium
   trigger context-specific relocalization rather than defining Ssa4's default
   cytosolic site.
 - The redundant synthetic NEW GO:0140662 row was removed. GO:0140662 remains the

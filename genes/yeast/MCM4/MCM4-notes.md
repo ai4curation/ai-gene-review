@@ -33,24 +33,24 @@ GOA-cited PMIDs (14 with full text), the UniProt record and the PANTHER/PAINT da
 
 ### Experimentally established in S. cerevisiae (direct evidence)
 
-- Subunit of Mcm2-7, reconstituted from recombinant subunits [PMID:12480933 "have reconstituted the Mcm2-7p complex from individual subunits"].
+- Subunit of Mcm2-7, reconstituted from recombinant subunits [source: PMID:12480933 "have reconstituted the Mcm2-7p complex from individual subunits"].
 - Loaded by ORC-Cdc6-Cdt1 onto origins as head-to-head double hexamers that encircle and slide on dsDNA
-  [PMID:19896182 "DNA runs through a central channel in the double hexamer, and, once loaded, Mcm2-7 can slide passively along double-stranded DNA"];
-  [PMID:19910535 "MCM2-7 loading was found to be dependent on the presence of all pre-RC proteins, origin DNA, and ATP hydrolysis"].
+  [source: PMID:19896182 "DNA runs through a central channel in the double hexamer, and, once loaded, Mcm2-7 can slide passively along double-stranded DNA"];
+  [source: PMID:19910535 "MCM2-7 loading was found to be dependent on the presence of all pre-RC proteins, origin DNA, and ATP hydrolysis"].
 - Required continuously for fork progression
-  [PMID:10834843 "depletion of MCMs after initiation irreversibly blocks the progression of replication forks in Saccharomyces cerevisiae"].
+  [source: PMID:10834843 "depletion of MCMs after initiation irreversibly blocks the progression of replication forks in Saccharomyces cerevisiae"].
 - Mcm467 helicase with leading-strand tracking, polarity opposite to DnaB (3'->5')
-  [PMID:13679365 "The Mcm4,6,7 mechanism is very similar to DnaB, except the proteins translocate with opposite polarity along DNA"].
+  [source: PMID:13679365 "The Mcm4,6,7 mechanism is very similar to DnaB, except the proteins translocate with opposite polarity along DNA"].
 - Mcm2-7 helicase reconstituted; Mcm4 Walker A K574A abolishes it
-  [PMID:18657510 "Our results show that purified Mcm2-7 acts as a helicase"].
+  [source: PMID:18657510 "Our results show that purified Mcm2-7 acts as a helicase"].
 - ATP-dependent ssDNA binding
-  [PMID:17895243 "possess a similar ATP-dependent single-stranded DNA (ssDNA) binding activity"].
-- CMG subunit [PMID:26854665 "The CMG helicase is composed of Cdc45, Mcm2-7 and GINS"].
+  [source: PMID:17895243 "possess a similar ATP-dependent single-stranded DNA (ssDNA) binding activity"].
+- CMG subunit [source: PMID:26854665 "The CMG helicase is composed of Cdc45, Mcm2-7 and GINS"].
 - Principal DDK target at firing
-  [PMID:26854664 "Dbf4-dependent kinase (DDK, composed of Cdc7 and Dbf4) phosphorylation of primarily Mcm4 recruits Cdc45"].
-- Required for BIR [PMID:20516198 "BIR requires the replicative DNA helicase (Cdc45, the GINS, and Mcm2-7 proteins)"].
+  [source: PMID:26854664 "Dbf4-dependent kinase (DDK, composed of Cdc7 and Dbf4) phosphorylation of primarily Mcm4 recruits Cdc45"].
+- Required for BIR [source: PMID:20516198 "BIR requires the replicative DNA helicase (Cdc45, the GINS, and Mcm2-7 proteins)"].
 - CDK-driven nuclear exclusion
-  [PMID:10559985 "CDKs exclude the essential prereplicative-complex component Mcm4 from the nucleus"].
+  [source: PMID:10559985 "CDKs exclude the essential prereplicative-complex component Mcm4 from the nucleus"].
 
 ### Inferred or not experimentally established here
 

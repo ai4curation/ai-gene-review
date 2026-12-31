@@ -7,20 +7,20 @@ UniProt: Q92844 (TANK_HUMAN), 425 aa, HGNC:11562. Synonyms: ITRAF, I-TRAF.
 TANK is a cytoplasmic adaptor/scaffold protein with no catalytic activity. It was
 originally cloned as a TRAF-interacting protein ("I-TRAF") that binds the TRAF-C
 domains of TRAF1, TRAF2 and TRAF3 and was proposed to keep TRAFs in a latent state
-[PMID:8710854 "I-TRAF is a novel TRAF-interacting protein that regulates TRAF-mediated signal transduction"].
+"I-TRAF is a novel TRAF-interacting protein that regulates TRAF-mediated signal transduction" (PMID:8710854).
 Its best-established role is as one of three mutually exclusive adaptors (with SINTBAD/TBKBP1
 and NAP1/AZI2) that bridge the IKK-related kinases TBK1 and IKBKE (IKKε) into signaling
 complexes that drive IRF3/IRF7 phosphorylation and type I interferon induction during
-antiviral innate immunity [PMID:21931631 "TANK, Sintbad ... and NAP1 ... whose functional relationship to TBK1 and IKK-i is poorly understood ... TBK1 activation was strictly dependent on the integrity of the TBK1/TANK interaction"].
+antiviral innate immunity [source: PMID:21931631 "TANK, Sintbad ... and NAP1 ... whose functional relationship to TBK1 and IKK-i is poorly understood ... TBK1 activation was strictly dependent on the integrity of the TBK1/TANK interaction"].
 
 The adaptors bind the same C-terminal coiled-coil 2 of TBK1 and compete for it; TANK
-resides in a distinct subcellular pool from SINTBAD/NAP1 [PMID:21931631 "the individual adaptors reside in different subcellular locations ... TANK, Sintbad and NAP1 competed for binding of TBK1"].
+resides in a distinct subcellular pool from SINTBAD/NAP1 [source: PMID:21931631 "the individual adaptors reside in different subcellular locations ... TANK, Sintbad and NAP1 competed for binding of TBK1"].
 
 TANK also has a separable negative-regulatory function. In response to genotoxic stress
 (DNA damage) or IL-1β/LPS, TANK acts as a scaffold assembling a deubiquitination complex
 with ZC3H12A (MCPIP1) and the deubiquitinase USP10, facilitating USP10-dependent
 deubiquitination of TRAF6 (and IKBKG/NEMO), thereby restraining NF-kB activation
-[PMID:25861989 "TANK formed a complex with MCPIP1 ... and a deubiquitinase, USP10, which was essential for the USP10-dependent deubiquitination of TRAF6 ... CRISPR/Cas9-mediated deletion of TANK ... significantly enhanced NF-kB activation by genotoxic treatment"].
+[source: PMID:25861989 "We found TANK formed a complex with MCPIP1 (also known as ZC3H12A) and a deubiquitinase, USP10, which was essential for the USP10-dependent deubiquitination of TRAF6"].
 TANK itself lacks a DUB domain — its GO annotations to "cysteine-type deubiquitinase
 activity" (contributes_to) and "deubiquitinase activator activity" reflect this scaffolding
 role, not intrinsic enzymatic activity.
@@ -32,7 +32,7 @@ giving a phospho-switch on its TRAF-binding adaptor function.
 - N-terminal coiled-coil (aa 22–62); region 1–31 needed for ZC3H12A interaction.
 - TBD (TBK1-binding domain) region ~133–172 binds TBK1 and IKBKE.
 - TRAF family interaction region ~172–191 (crystal structure 1L0A/1KZZ of TANK 174–194
-  bound to TRAF3; binds the CD40 recognition site on TRAF3) [PMID:12005438 "Downstream regulator TANK binds to the CD40 recognition site on TRAF3"].
+  bound to TRAF3; binds the CD40 recognition site on TRAF3) "Downstream regulator TANK binds to the CD40 recognition site on TRAF3" (PMID:12005438).
 - C-terminal UBZ1-type zinc finger (aa 393–420) — basis of the IEA "zinc ion binding"
   keyword annotation.
 

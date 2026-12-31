@@ -6,10 +6,10 @@ Q88EH4 / PP_4489 is the KT2440 NtrC/TyrR-family regulator PhhR (UniProt names it
 
 The primary papers come from the Ramos laboratory and are cached as abstracts only:
 
-- [PMID:17217960 "Expression of the phhA promoter is mediated by the phhR gene product in the presence of L-phenylalanine or L-tyrosine"]. PhhR binds two upstream phhA sites, measured by ITC, [PMID:17217960 "binding stoichiometry is of a dimer per binding site"], and [PMID:17217960 "Both target sequences are sine qua non requirements for transcription"]. Activation uses sigma-70, not sigma-54.
-- [PMID:19781550 "it is a dual regulatory protein"]. It activates further promoters: [PMID:19781550 "PhhR activates transcription from both the PP2827 and PP2078 promoters regardless of the absence or presence of aromatic amino acids"]. It represses others: [PMID:19781550 "PhhR represses transcription from its own promoter and the promoter of the paaY gene by steric hindrance"].
-- [PMID:20050871 "PhhR is a global regulator responsible for the activation of genes essential for phenylalanine degradation"]. Also [PMID:20050871 "the PhhR regulon also includes genes involved in the biosynthesis of aromatic amino acids that are repressed in the presence of phenylalanine"].
-- [PMID:22081386 "the specific regulator PhhR acts as an enhancer protein that binds to two distant upstream sites"]. Crp/cAMP co-binds at phhA.
+- [source: PMID:17217960 "Expression of the phhA promoter is mediated by the phhR gene product in the presence of L-phenylalanine or L-tyrosine"]. PhhR binds two upstream phhA sites, measured by ITC, [source: PMID:17217960 "binding stoichiometry is of a dimer per binding site"], and [source: PMID:17217960 "Both target sequences are sine qua non requirements for transcription"]. Activation uses sigma-70, not sigma-54.
+- [source: PMID:19781550 "it is a dual regulatory protein"]. It activates further promoters: [source: PMID:19781550 "PhhR activates transcription from both the PP2827 and PP2078 promoters regardless of the absence or presence of aromatic amino acids"]. It represses others: [source: PMID:19781550 "PhhR represses transcription from its own promoter and the promoter of the paaY gene by steric hindrance"].
+- [source: PMID:20050871 "PhhR is a global regulator responsible for the activation of genes essential for phenylalanine degradation"]. Also [source: PMID:20050871 "the PhhR regulon also includes genes involved in the biosynthesis of aromatic amino acids that are repressed in the presence of phenylalanine"].
+- [source: PMID:22081386 "the specific regulator PhhR acts as an enhancer protein that binds to two distant upstream sites"]. Crp/cAMP co-binds at phhA.
 
 The abstracts say "P. putida" without naming the strain. CollecTF anchored the IPI/IMP rows to the KT2440 genome (NC_002947.3), and the review treats them as KT2440 evidence on that basis.
 

@@ -11,11 +11,11 @@ activities cite PMID:22797760 with ECO:0000269.
 
 ### Function
 - chb operon (chbBCARFG) is the E. coli system for N,N'-diacetylchitobiose
-  [PMID:9405618 "wild-type Escherichia coli can grow on the chitin disaccharide, N,N'-diacetylchitobiose (GlcNAc)2, as the sole source of carbon"].
+  [source: PMID:9405618 "wild-type Escherichia coli can grow on the chitin disaccharide, N,N'-diacetylchitobiose (GlcNAc)2, as the sole source of carbon"].
 - ChbG is a monodeacetylase "essential for growth on the acetylated chitooligosaccharides chitobiose and chitotriose but is dispensable for growth on cellobiose and chitosan dimer" [PMID:22797760].
-- Metal-binding active site validated by mutagenesis [PMID:22797760 "The predicted active site of the enzyme was validated by demonstrating loss of function upon substitution of its putative metal-binding residues that are conserved across the YdjC family of proteins."].
+- Metal-binding active site validated by mutagenesis [source: PMID:22797760 "The predicted active site of the enzyme was validated by demonstrating loss of function upon substitution of its putative metal-binding residues that are conserved across the YdjC family of proteins."].
 - Deacetylation of the PTS-phosphorylated sugars is needed for ChbR induction and
-  for ChbF hydrolysis [PMID:22797760 "deacetylation of chitobiose-6-P and chitotriose-6-P is necessary for their recognition by ChbR as inducers"].
+  for ChbF hydrolysis [source: PMID:22797760 "deacetylation of chitobiose-6-P and chitotriose-6-P is necessary for their recognition by ChbR as inducers"].
 - UniProt (curated): removes one acetyl group from chitobiose-6-P to give
   monoacetylchitobiose-6-P (RHEA:35083), and also acts on free chitobiose
   (RHEA:27469, EC 3.5.1.105). Cytoplasmic (ECO:0000269 PubMed:22797760).

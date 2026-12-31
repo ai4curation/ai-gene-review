@@ -5,11 +5,8 @@
 No Perplexity/Falcon/OpenAI deep research available (no provider keys); OpenScientist report
 read. Reviewed UniProt entry (HAMAP MF_00472). No KT2440 experiment.
 
-- Both O-methylations: [PMID:10419476 "In addition, E. coli UbiGp was purified and found to
-  catalyze both O-methylation steps."]
-- GO:0010420 (Coq3 substrate with carboxyl): [PMID:8703953 "UbiG methylates both the derivative
-  of the eukaryotic intermediate, 3,4-dihydroxy-5-farnesylbenzoate, as well as that of the E.
-  coli intermediate, 2-farnesyl-6-hydroxyphenol."] Real in vitro activity, but the
+- Both O-methylations: [source: PMID:10419476 "In addition, E. coli UbiGp was purified and found to catalyze both O-methylation steps."]
+- GO:0010420 (Coq3 substrate with carboxyl): [source: PMID:8703953 "UbiG methylates both the derivative of the eukaryotic intermediate, 3,4-dihydroxy-5-farnesylbenzoate, as well as that of the E. coli intermediate, 2-farnesyl-6-hydroxyphenol."] Real in vitro activity, but the
   carboxylated substrate does not occur in the bacterial pathway (UbiD acts first) ->
   MARK_AS_OVER_ANNOTATED. PAINT has GO:0010420 only at eukaryotic node PTN000566263. For
   yeast/human Coq3 the same term is the physiological activity; the difference is pathway order,

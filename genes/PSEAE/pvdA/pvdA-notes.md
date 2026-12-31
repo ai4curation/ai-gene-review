@@ -12,29 +12,29 @@ reviewed, but its evidence is largely orthology-based.
   (RHEA:41508, EC 1.14.13.195), curated in UniProt from PMID:17015659 and
   PMID:17900176. Purified enzyme assayed both by NADPH oxidation and by direct
   Csaky-type hydroxylation assay
-  [PMID:17900176 "PvdA is dependent on FAD for activity and FMN is not an effective coenzyme."].
+  [source: PMID:17900176 "PvdA is dependent on FAD for activity and FMN is not an effective coenzyme."].
 - **Cofactors.** Strictly FAD and NADPH; FMN and NADH do not substitute
-  [PMID:17015659 "The enzyme is specific for NADPH and flavin adenine dinucleotide (FAD(+)) as cofactors, as it cannot utilize NADH and flavin mononucleotide."].
+  [source: PMID:17015659 "The enzyme is specific for NADPH and flavin adenine dinucleotide (FAD(+)) as cofactors, as it cannot utilize NADH and flavin mononucleotide."].
   One FAD per subunit, bound weakly (Kd in the micromolar range), with
   FAD-binding residues curated from the crystal structures
-  [PMID:21757711 "PvdA has the two expected Rossmann-like dinucleotide-binding domains for FAD and NADPH and also a substrate-binding domain"].
+  [source: PMID:21757711 "PvdA has the two expected Rossmann-like dinucleotide-binding domains for FAD and NADPH and also a substrate-binding domain"].
 - **Specificity.** Shortening or lengthening the side chain abolishes
   hydroxylation; L-lysine supports NADPH oxidation but yields no hydroxylated
   product, i.e. it is a non-substrate effector that uncouples the reaction
-  [PMID:17900176 "By extending the side chain by one methylene group (L-lysine), NADPH oxidation occurred at 80 % of the rate of L-ornithine; however, no hydroxylated product was formed."].
+  [source: PMID:17900176 "By extending the side chain by one methylene group (L-lysine), NADPH oxidation occurred at 80 % of the rate of L-ornithine; however, no hydroxylated product was formed."].
   D-ornithine, 5-aminopentanoate, 1,4-diaminobutane and L-norleucine are inactive.
   This is the fact that makes the PANTHER family unusable as a grounding for the
   ornithine-specific term (see below).
 - **Pathway role.** pvdA disruption gives a pyoverdine-negative strain that is
   rescued genetically and by feeding the hydroxylated precursor
-  [PMID:8106324 "the pvdA mutant obtained by gene disruption also disclosed no pyoverdin synthesis, lacked L-Orn N5-oxygenase activity, was complemented by the cloned pvdA gene, and produced pyoverdin at wild-type levels when fed with the biosynthetic precursor L-N5-OH-Orn"].
+  [source: PMID:8106324 "the pvdA mutant obtained by gene disruption also disclosed no pyoverdin synthesis, lacked L-Orn N5-oxygenase activity, was complemented by the cloned pvdA gene, and produced pyoverdin at wild-type levels when fed with the biosynthetic precursor L-N5-OH-Orn"].
   The rescue is what places PvdA upstream of NRPS assembly rather than inside it.
 - **Location.** Topology analysis concluded a peripheral inner-membrane protein
   with the bulk of the chain in the cytosol and no transmembrane segment
-  [PMID:18757814 "Cell fractionation and proteinase K accessibility experiments in P. aeruginosa confirmed the membrane-bound nature of PvdA, but excluded the transmembrane topology of its N-terminal hydrophobic region"];
+  [source: PMID:18757814 "Cell fractionation and proteinase K accessibility experiments in P. aeruginosa confirmed the membrane-bound nature of PvdA, but excluded the transmembrane topology of its N-terminal hydrophobic region"];
   fluorescent fusions put PvdA among the cytoplasmic pathway enzymes while
   recovering a substantial membrane fraction and old-pole clustering
-  [PMID:22498339 "fluorescent fusions with PvdA, one of the initial enzymes in the biosynthetic pathway of PVDI in the cytoplasm"].
+  [source: PMID:22498339 "fluorescent fusions with PvdA, one of the initial enzymes in the biosynthetic pathway of PVDI in the cytoplasm"].
   The review therefore accepts cytoplasm as the core location and keeps plasma
   membrane as a supported non-core row rather than choosing between them.
 

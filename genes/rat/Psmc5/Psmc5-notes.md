@@ -13,8 +13,7 @@
 
 1. GO:0031531 thyrotropin-releasing hormone receptor binding (ISS, ISO, IEA) all
    derive from human P62195 IPI PMID:7870181 with UniProtKB:P10828 (THRB). The
-   paper is about the thyroid-hormone receptor [PMID:7870181 "Interaction of
-   thyroid-hormone receptor with a conserved transcriptional mediator"]. The
+   paper is about the thyroid-hormone receptor "Interaction of thyroid-hormone receptor with a conserved transcriptional mediator" (PMID:7870181). The
    correct term is GO:0046966 nuclear thyroid hormone receptor binding. Recorded as
    WRONG_TERM source defects (UniProt for the root IPI; RGD for the rat ISS).
 2. GO:0005102 signaling receptor binding (ISO, IEA) derives from mouse P62196

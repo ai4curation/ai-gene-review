@@ -16,10 +16,10 @@ cached seed paper (PMID:16549659, abstract-only, no PMC full text) and the UniPr
 ## Literature
 
 - ChtA is the outer-membrane receptor for the citrate-hydroxamate xenosiderophores
-  [PMID:16549659 "it was demonstrated that ChtA is the outer-membrane receptor for aerobactin."];
-  [PMID:16549659 "ChtA also mediated the utilization of rhizobactin 1021 and schizokinen, which are structurally similar to aerobactin."];
-  no redundancy [PMID:16549659 "there was no apparent redundancy in the utilization of aerobactin, rhizobactin 1021 and schizokinen"];
-  TonB1-dependent [PMID:16549659 "The utilization of citrate hydroxamate siderophores by P. aeruginosa was demonstrated to be TonB1 dependent."]. Fur-regulated.
+  [source: PMID:16549659 "it was demonstrated that ChtA is the outer-membrane receptor for aerobactin."];
+  [source: PMID:16549659 "ChtA also mediated the utilization of rhizobactin 1021 and schizokinen, which are structurally similar to aerobactin."];
+  no redundancy [source: PMID:16549659 "there was no apparent redundancy in the utilization of aerobactin, rhizobactin 1021 and schizokinen"];
+  TonB1-dependent [source: PMID:16549659 "The utilization of citrate hydroxamate siderophores by P. aeruginosa was demonstrated to be TonB1 dependent."]. Fur-regulated.
 
 ## Annotation decisions
 

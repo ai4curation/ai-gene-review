@@ -42,10 +42,9 @@ nucleus on stress: "Present in the cytoplasm under non-stressed conditions and E
 leads to its nuclear accumulation" (`CC SUBCELLULAR LOCATION`, from PMID:29083303).
 
 The gene was cloned as the growth-arrest/DNA-damage-inducible *GADD153*
-[PMID:1339368 "the growth arrest and DNA-damage-inducible gene, GADD153"] and is the
+[source: PMID:1339368 "the growth arrest and DNA-damage-inducible gene, GADD153"] and is the
 3' partner of the *FUS-DDIT3* fusion in myxoid liposarcoma
-[PMID:8510758 "In TLS-CHOP the RNA-binding domain of TLS is replaced by the DNA-binding
-and leucine zipper dimerization domain of CHOP"].
+[source: PMID:8510758 "In TLS-CHOP the RNA-binding domain of TLS is replaced by the DNA-binding and leucine zipper dimerization domain of CHOP"].
 
 ## Core function: a dimerization-dependent bZIP that both activates and represses
 

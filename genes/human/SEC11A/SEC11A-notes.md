@@ -50,8 +50,7 @@ cancer biomarker papers (gastric PMID:36456166; HNSC PMID:35653344). All were al
 - NEW reference added: competitive inhibition of ER signal peptidase by non-cleavable preproteins.
   The non-cleavable variant "binds to the catalytic SPase subunit SEC11A, inhibiting SPase activity
   in a dose-dependent manner" and impairs processing in trans, including of viral polypeptides; the
-  authors propose eukaryotic SPase as an antiviral drug target [PMID:26446786 "it binds to the
-  catalytic SPase subunit SEC11A, inhibiting SPase activity in a dose-dependent manner"]. PubMed-
+  authors propose eukaryotic SPase as an antiviral drug target [source: PMID:26446786 "it binds to the catalytic SPase subunit SEC11A, inhibiting SPase activity in a dose-dependent manner"]. PubMed-
   verified (DOI 10.1074/jbc.M115.692350, J Biol Chem 2015). Added to references (relevance MEDIUM,
   correctness VERIFIED). Not in GOA, so no new GO annotation; supports SEC11A's signal peptidase
   activity (GO:0009003/GO:0004252) and its druggability. The Falcon report cites this paper only in

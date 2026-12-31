@@ -15,8 +15,7 @@
 ## This gene
 
 - The strongest genetic evidence in the module: the benA insertion mutant RBD169
-  neither grows on nor transforms benzoate [PMID:11673430 "The resultant mutant
-  strain, RBD169, neither grew on benzoate nor transformed benzoate"]. GO:0043639
+  neither grows on nor transforms benzoate [source: PMID:11673430 "The resultant mutant strain, RBD169, neither grew on benzoate nor transformed benzoate"]. GO:0043639
   is already IMP in GOA from this paper and is ACCEPTed; the molecular function
   GO:0018623 is absent from GOA and is added as NEW.
 - UniProt flags `CAUTION: Lacks conserved residue(s) required for the propagation

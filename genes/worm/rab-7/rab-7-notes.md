@@ -12,7 +12,7 @@
     apoptotic cell clearance: ACCEPT.
   - oocyte growth and body morphogenesis (PMID:10588660 RNAi): MARK_AS_OVER_ANNOTATED.
     The paper says rab-7 RNAi did not significantly impair yolk uptake
-    [PMID:10588660 "Although Ce-rab7 (RNAi) did not appear to significantly impair the uptake of YP170::GFP into oocytes"];
+    [source: PMID:10588660 "Although Ce-rab7 (RNAi) did not appear to significantly impair the uptake of YP170::GFP into oocytes"];
     Dpy is "mild" and indirect. Table 1 not cached, so not REMOVE.
   - endosomal transport: MODIFY to GO:0045022 + GO:0008333.
   - organelle membrane (PMID:17203072): MODIFY to late endosome membrane.

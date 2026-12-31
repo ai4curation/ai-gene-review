@@ -22,46 +22,46 @@ is annotated.
 
 Cas9 is catalytically inert as an apoprotein and requires a two-part guide:
 
-- [PMID:22745249 "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA"]
-- [PMID:22745249 "mature crRNA alone was incapable of directing Cas9-catalyzed plasmid DNA cleavage"]
-- [PMID:22745249 "The cleavage reaction required both magnesium and the presence of a crRNA sequence complementary to the DNA"]
+- [source: PMID:22745249 "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA"]
+- [source: PMID:22745249 "mature crRNA alone was incapable of directing Cas9-catalyzed plasmid DNA cleavage"]
+- [source: PMID:22745249 "The cleavage reaction required both magnesium and the presence of a crRNA sequence complementary to the DNA"]
 
 Target *binding* is likewise guide-dependent, measured directly by EMSA with
 catalytically dead Cas9:
 
-- [PMID:22745249 "Addition of tracrRNA substantially enhanced target DNA binding by Cas9, whereas little specific DNA binding was observed with Cas9 alone or Cas9-crRNA"]
+- [source: PMID:22745249 "Addition of tracrRNA substantially enhanced target DNA binding by Cas9, whereas little specific DNA binding was observed with Cas9 alone or Cas9-crRNA"]
 
 PAM recognition is the licensing step for both binding and catalysis:
 
-- [PMID:22745249 "Mutation of either G in the PAM sequence substantially reduced the affinity of Cas9-tracrRNA:crRNA for the target DNA"]
-- [PMID:22745249 "This finding argues for specific recognition of the PAM sequence by Cas9 as a prerequisite for target DNA binding"]
-- [PMID:24476820 "We show that both binding and cleavage of DNA by Cas9-RNA require recognition of a short trinucleotide protospacer adjacent motif (PAM)"]
-- [PMID:24476820 "sequences fully complementary to the guide RNA but lacking a nearby PAM are ignored by Cas9-RNA"]
-- [PMID:24476820 "DNA strand separation and RNA-DNA heteroduplex formation initiate at the PAM and proceed directionally towards the distal end of the target sequence"]
-- [PMID:24476820 "PAM interactions trigger Cas9 catalytic activity"]
+- [source: PMID:22745249 "Mutation of either G in the PAM sequence substantially reduced the affinity of Cas9-tracrRNA:crRNA for the target DNA"]
+- [source: PMID:22745249 "This finding argues for specific recognition of the PAM sequence by Cas9 as a prerequisite for target DNA binding"]
+- [source: PMID:24476820 "We show that both binding and cleavage of DNA by Cas9-RNA require recognition of a short trinucleotide protospacer adjacent motif (PAM)"]
+- [source: PMID:24476820 "sequences fully complementary to the guide RNA but lacking a nearby PAM are ignored by Cas9-RNA"]
+- [source: PMID:24476820 "DNA strand separation and RNA-DNA heteroduplex formation initiate at the PAM and proceed directionally towards the distal end of the target sequence"]
+- [source: PMID:24476820 "PAM interactions trigger Cas9 catalytic activity"]
 
 Substrate range includes both relaxed and supercoiled DNA, unlike type I Cascade-Cas3:
 
-- [PMID:22745249 "Cas9 cleaves both linearized and supercoiled plasmids"]
+- [source: PMID:22745249 "Cas9 cleaves both linearized and supercoiled plasmids"]
 
 ## 2. The dual-nuclease architecture (HNH + RuvC) — one function or two?
 
 The division of labour is unambiguous:
 
-- [PMID:22745249 "the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand"]
-- [PMID:22745249 "Plasmid DNA cleavage produced blunt ends at a position three base pairs upstream of the PAM sequence"]
+- [source: PMID:22745249 "the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand"]
+- [source: PMID:22745249 "Plasmid DNA cleavage produced blunt ends at a position three base pairs upstream of the PAM sequence"]
 
 I considered modelling these as two core functions. Two lines of evidence argue
 against splitting them, and for one core function plus prose:
 
 1. **The two centres are allosterically coupled, not independent.** In the
    meningococcal orthologue the catalytic HNH conformation is what switches RuvC
-   on: [PMID:31668930 "The HNH active conformation activates the RuvC domain"].
+   on: [source: PMID:31668930 "The HNH active conformation activates the RuvC domain"].
    A GO model with two independent `DNA endonuclease activity` nodes would assert
    something the mechanism denies.
 2. **Occluding HNH alone abolishes cleavage outright** rather than converting Cas9
-   into a nickase: [PMID:28844692 "AcrIIC1 is a broad-spectrum Cas9 inhibitor that prevents DNA cutting by multiple divergent Cas9 orthologs through direct binding to the conserved HNH catalytic domain of Cas9"],
-   [PMID:28844692 "AcrIIC1 blocks DNA cleavage by multiple Cas9 orthologs without impacting DNA binding, effectively transforming catalytically active Cas9 into catalytically inactive dCas9"].
+   into a nickase: [source: PMID:28844692 "AcrIIC1 is a broad-spectrum Cas9 inhibitor that prevents DNA cutting by multiple divergent Cas9 orthologs through direct binding to the conserved HNH catalytic domain of Cas9"],
+   [source: PMID:28844692 "AcrIIC1 blocks DNA cleavage by multiple Cas9 orthologs without impacting DNA binding, effectively transforming catalytically active Cas9 into catalytically inactive dCas9"].
 
 That second result also cuts the other way and is the single most useful datum for
 the module pair: AcrIIC1 **separates recognition from cleavage**, leaving DNA
@@ -82,7 +82,7 @@ My prior was that this is a domain-based inference (HNH and RuvC are both
 endonucleolytic and the canonical product is a blunt DSB), but that is wrong. It is a
 **direct observation in the cited paper**:
 
-- [PMID:22745249 "the non-complementary strand is first cleaved endonucleolytically and subsequently trimmed by a 3’-5’ exonuclease activity"]
+- [source: PMID:22745249 "the non-complementary strand is first cleaved endonucleolytically and subsequently trimmed by a 3’-5’ exonuclease activity"]
 
 UniProt stands behind it independently: the Q99ZW2 reference block carries
 `FUNCTION AS AN EXONUCLEASE` against PMID:22745249, the `FUNCTION` comment states
@@ -119,28 +119,28 @@ CRISPR repeat arrays into RNA and processing". Cas9 does work in two of those li
 **(a) Transcription/processing limb — crRNA biogenesis.** Cas9 (as Csn1) is required
 for mature crRNA production, non-catalytically:
 
-- [PMID:21455174 "tracrRNA directs the maturation of crRNAs by the activities of the widely conserved endogenous RNase III and the CRISPR-associated Csn1 protein; all these components are essential to protect S. pyogenes against prophage-derived DNA"]
-- [PMID:21455174 "In-frame deletions of any of the operon’s four genes then revealed Csn1 as the only Cas protein required for the production of mature crRNAs and concomitant tracrRNA cleavage"]
-- [PMID:21455174 "Csn1 acts as a molecular anchor facilitating the base-pairing of tracrRNA with pre-crRNA"]
-- [PMID:21455174 "the strongly reduced accumulation of tracrRNA in the absence of csn1"]
+- [source: PMID:21455174 "tracrRNA directs the maturation of crRNAs by the activities of the widely conserved endogenous RNase III and the CRISPR-associated Csn1 protein; all these components are essential to protect S. pyogenes against prophage-derived DNA"]
+- [source: PMID:21455174 "In-frame deletions of any of the operon’s four genes then revealed Csn1 as the only Cas protein required for the production of mature crRNAs and concomitant tracrRNA cleavage"]
+- [source: PMID:21455174 "Csn1 acts as a molecular anchor facilitating the base-pairing of tracrRNA with pre-crRNA"]
+- [source: PMID:21455174 "the strongly reduced accumulation of tracrRNA in the absence of csn1"]
 
 The role is explicitly non-catalytic — RNase III does the cutting:
 
-- [PMID:24270795 "demonstrating that none of the catalytic motifs is involved in dual-RNA maturation by RNase III"]
-- [PMID:24270795 "Cas9 seems to have a stabilizing function on dual-RNA"]
+- [source: PMID:24270795 "demonstrating that none of the catalytic motifs is involved in dual-RNA maturation by RNase III"]
+- [source: PMID:24270795 "Cas9 seems to have a stabilizing function on dual-RNA"]
 
 **(b) Spacer-capture limb — adaptation.** Cas9 is a member of the acquisition
 machinery and its PAM-binding motif decides which protospacers enter the array:
 
-- [PMID:25707807 "Here we show that Cas9 selects functional spacers by recognizing their PAM during spacer acquisition"]
-- [PMID:25707807 "Cas9 associates with other proteins of the acquisition machinery (Cas1, Cas2 and Csn2), presumably to provide PAM-specificity to this process"]
-- [PMID:25707807 "these results indicate that Cas1 and Cas9 are part of a complex dedicated to spacer acquisition which requires Cas1 nuclease activity and Cas9 PAM-binding properties for the selection of new spacer sequences"]
-- [PMID:25707807 "whereas spacers acquired in the presence of dCas9 displayed correct PAMs, those acquired in the presence of Cas9PAM matched DNA regions without a conserved flanking sequence"]
-- [PMID:25707807 "These results establish a new function for Cas9 in the genesis of prokaryotic immunological memory"]
+- [source: PMID:25707807 "Here we show that Cas9 selects functional spacers by recognizing their PAM during spacer acquisition"]
+- [source: PMID:25707807 "Cas9 associates with other proteins of the acquisition machinery (Cas1, Cas2 and Csn2), presumably to provide PAM-specificity to this process"]
+- [source: PMID:25707807 "these results indicate that Cas1 and Cas9 are part of a complex dedicated to spacer acquisition which requires Cas1 nuclease activity and Cas9 PAM-binding properties for the selection of new spacer sequences"]
+- [source: PMID:25707807 "whereas spacers acquired in the presence of dCas9 displayed correct PAMs, those acquired in the presence of Cas9PAM matched DNA regions without a conserved flanking sequence"]
+- [source: PMID:25707807 "These results establish a new function for Cas9 in the genesis of prokaryotic immunological memory"]
 
 Note the dissociation that makes this *participation* and not mere necessity: Cas9's
 own nuclease activity is dispensable for acquisition, while its PAM-binding motif is
-what performs the selection step — [PMID:25707807 "the nuclease activity and PAM-binding function of Cas9 are dispensable for this process"]
+what performs the selection step — [source: PMID:25707807 "the nuclease activity and PAM-binding function of Cas9 are dispensable for this process"]
 (dispensable for acquisition *occurring*; the PAM mutant still acquires spacers, but
 acquires the wrong ones). The step being performed by Cas9 is PAM recognition, which
 is the test CLAUDE.md asks for: name the entity that does the work. It is Cas9.
@@ -200,12 +200,12 @@ but it is a decision for the ontology editors, so it is raised in
 - **GO:0004520 DNA endonuclease activity** (IDA) → `ACCEPT`; core.
 - **GO:0046872 metal ion binding** (IEA, UniRule) → `MODIFY` to GO:0000287 magnesium
   ion binding. UniProt's COFACTOR block names only Mg(2+) (ChEBI:18420), cleavage
-  requires magnesium [PMID:22745249 "The cleavage reaction required both magnesium and the presence of a crRNA sequence complementary to the DNA"],
+  requires magnesium [source: PMID:22745249 "The cleavage reaction required both magnesium and the presence of a crRNA sequence complementary to the DNA"],
   and the orthologue structures place a Mg2+ ion in the HNH pocket
-  [PMID:31668930 "The HNH domains of Cas9 orthologs use a metal ion cofactor to catalyze TS cleavage between nts 3 and 4 of the protospacer"].
+  [source: PMID:31668930 "The HNH domains of Cas9 orthologs use a metal ion cofactor to catalyze TS cleavage between nts 3 and 4 of the protospacer"].
 - **GO:0051607 defense response to virus** (IEA, UniRule) → `ACCEPT`. Unlike the
   meningococcal orthologue, phage immunity is directly demonstrated for this locus:
-  [PMID:25707807 "the Cas9 nuclease inactivates infective phages using crRNAs as guides to introduce double-strand DNA breaks into the viral genome"],
+  [source: PMID:25707807 "the Cas9 nuclease inactivates infective phages using crRNAs as guides to introduce double-strand DNA breaks into the viral genome"],
   and the adaptation assays were phage-challenge assays with ϕNM4γ4 using the cloned
   *S. pyogenes* type II-A locus. The native substrate set is wider than virus
   (prophage-derived DNA and plasmids — PMID:21455174), which is why a `NEW` GO:0099048

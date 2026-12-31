@@ -13,7 +13,7 @@ high IEDB load x unknown function).
 - **Second independent fatty-acid study added.** Janssen-Weets et al. measured recombinant
   Can f 1 (O18873 in their methods) by 1,8-ANS fluorescence quenching: Ki 1.3 microM for
   arachidonic acid, 7.4 microM for tetradecanoic acid
-  [PMID:35991307 "Although Can f 1 binds to similar structures as LCN1, it specifically binds arachidonic acid with high affinity, followed by tetradecanoic acid."].
+  [source: PMID:35991307 "Although Can f 1 binds to similar structures as LCN1, it specifically binds arachidonic acid with high affinity, followed by tetradecanoic acid."].
   So `GO:0005504` now rests on two laboratories, two probes and two ligand panels, not one.
 - Replaced the previous truncated quote from PMID:36960093 (which matched the source but
   stated no finding) with the 75-ligand screen and the 2:1 oleate stoichiometry.

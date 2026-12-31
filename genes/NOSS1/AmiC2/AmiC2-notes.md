@@ -34,41 +34,30 @@ paralog AmiC1 (alr0092).
   (`MKLHWLLSGTVGTIFLLSSPALAA…`), consistent with export across the cytoplasmic membrane to
   the periplasmic/cell-wall compartment where the septal PG resides.
 - The Zn²⁺ ion in the active site is essential for catalysis; a point mutation of a
-  conserved glutamate near the zinc abolishes activity [PMID:26833702 "A single point
-  mutation of a conserved glutamate near the zinc ion results in total loss of activity,
-  whereas zinc removal leads to instability of AmiC2-cat"].
+  conserved glutamate near the zinc abolishes activity [source: PMID:26833702 "A single point mutation of a conserved glutamate near the zinc ion results in total loss of activity, whereas zinc removal leads to instability of AmiC2-cat"].
 
 The high-resolution (1.12 Å) crystal structure of the AmiC2 catalytic domain (AmiC2-cat)
 from N. punctiforme (PDB 5EMI) differs markedly from the daughter-cell-separation and
 PG-recycling amidases: it has a wide, shallow substrate-binding cavity and **lacks the
-autoinhibitory α-helix** seen in E. coli AmiC [PMID:26833702 "A wide and shallow binding
-cavity allows easy access of the substrate to the active site, which harbors an essential
-zinc ion" ; "An inhibitory α-helix, as found in the Escherichia coli AmiC(E. coli)
-structure, is absent"].
+autoinhibitory α-helix** seen in E. coli AmiC [source: PMID:26833702 "A wide and shallow binding cavity allows easy access of the substrate to the active site, which harbors an essential zinc ion"] [source: PMID:26833702 "An inhibitory α-helix, as found in the Escherichia coli AmiC(E. coli) structure, is absent"].
 
 ## Molecular function — amidase activity
 
 AmiC2 is a bona fide N-acetylmuramoyl-L-alanine amidase. The N. punctiforme ortholog shows
-amidase activity **in vivo and in vitro** [PMID:23444428 "The AmiC2 protein localizes to
-the young septum between cells and shows bona fide amidase activity in vivo and in vitro"],
+amidase activity **in vivo and in vitro** [source: PMID:23444428 "The AmiC2 protein localizes to the young septum between cells and shows bona fide amidase activity in vivo and in vitro"],
 and the isolated catalytic domain "exhibits strong hydrolytic activity in vitro"
-[PMID:26833702 "AmiC2-cat exhibits strong hydrolytic activity in vitro"]. It is assigned
-EC 3.5.1.28 [PMID:26833702 "The N-acetylmuramoyl-l-alanine amidase AmiC2 (Npun_F1846; EC
-3.5.1.28) in N. punctiforme generates arrays of such nanopores in the septal PGN"].
-UniProt names alr0093 as "N-acetylmuramoyl-L-alanine amidase" [file:NOSS1/AmiC2/AmiC2-uniprot.txt
-"SubName: Full=N-acetylmuramoyl-L-alanine amidase"].
+[source: PMID:26833702 "AmiC2-cat exhibits strong hydrolytic activity in vitro"]. It is assigned
+EC 3.5.1.28 [source: PMID:26833702 "The N-acetylmuramoyl-l-alanine amidase AmiC2 (Npun_F1846; EC 3.5.1.28) in N. punctiforme generates arrays of such nanopores in the septal PGN"].
+UniProt names alr0093 as "N-acetylmuramoyl-L-alanine amidase" [source: file:NOSS1/AmiC2/AmiC2-uniprot.txt "SubName: Full=N-acetylmuramoyl-L-alanine amidase"].
 
 ## Biological process — septal PG remodelling / nanopore array / cell–cell communication
 
 The enzyme perforates the septal peptidoglycan, creating the nanopore array
-[PMID:28929086 "This enzyme perforates the septal peptidoglycan creating an array of
-nanopores, which may be the framework for septal junction complexes"]. Ultrastructural
+[source: PMID:28929086 "This enzyme perforates the septal peptidoglycan creating an array of nanopores, which may be the framework for septal junction complexes"]. Ultrastructural
 work on N. punctiforme showed AmiC2 "drills holes into the cross-walls, forming an array of
 ~155 nanopores with a diameter of ~20 nm each" [PMID:23444428], and this represents a
 **novel function for a cell-wall amidase** distinct from the daughter-cell-separation role
-of homologous amidases in unicellular bacteria [PMID:26833702 "in contrast to homologous
-amidases that mediate daughter cell separation after cell division in unicellular
-bacteria. Nanopore formation is therefore a novel property of AmiC homologs"].
+of homologous amidases in unicellular bacteria [source: PMID:26833702 "in contrast to homologous amidases that mediate daughter cell separation after cell division in unicellular bacteria. Nanopore formation is therefore a novel property of AmiC homologs"].
 
 In Anabaena PCC 7120, inactivation of amiC2 (alr0093) reduces the septal nanopore array and
 impairs intercellular communication: "in the amiC2 mutant DR1992, the quantity of nanopores
@@ -95,9 +84,7 @@ neck areas connecting heterocysts with vegetative cells" [PMID:28929086]. AmiC2-
 "localizes in the cell wall with a focus in the cross walls of dividing cells"
 [PMID:21244533]; native AmiC2 "localizes to the maturing septum" by immunofluorescence
 [PMID:26833702]. AmiC2 covers the septal plane during invagination and is no longer
-detectable in older septa [PMID:28929086 "AmiC2 localizes to the newly formed septum and
-migrates during septal invagination to cover the entire septal plane. In older septa,
-however, the protein can no longer be detected"].
+detectable in older septa [source: PMID:28929086 "AmiC2 localizes to the newly formed septum and migrates during septal invagination to cover the entire septal plane. In older septa, however, the protein can no longer be detected"].
 
 The GOA CC annotation (GO:0030288 outer membrane-bounded periplasmic space) is a
 defensible compartment call for a secreted amidase of a diderm (outer-membrane-bearing)
@@ -110,12 +97,7 @@ AmiC1 (alr0092) is an adjacent, very similar paralog. In Anabaena the two are pa
 functionally redundant for nanopore formation and cell–cell communication, but they are not
 equivalent: amiC1 mutants are Fox− (cannot fix N2 aerobically) and delayed in heterocyst
 differentiation, and AmiC1 (not AmiC2) is required for proper focal SepJ localisation and
-influences the sepJ/fraCD filament-fragmentation phenotype [PMID:28929086 "these results
-indicate that AmiC1 but not AmiC2 appears to be needed for proper subcellular localization
-of SepJ" — paraphrase; verbatim: "deletion of amiC2 had no impact on the localization of
-SepJ-GFP"]. AmiC1 was independently characterised in Berendt et al. 2012 [PMID:22821973
-"Cell wall amidase AmiC1 is required for cellular communication and heterocyst development
-in the cyanobacterium Anabaena PCC 7120 but not for filament integrity"] — that paper is
+influences the sepJ/fraCD filament-fragmentation phenotype [source: PMID:28929086 "these results indicate that AmiC1 but not AmiC2 appears to be needed for proper subcellular localization of SepJ"] — paraphrase; verbatim: [source: PMID:28929086 "deletion of amiC2 had no impact on the localization of SepJ-GFP"]. AmiC1 was independently characterised in Berendt et al. 2012 "Cell wall amidase AmiC1 is required for cellular communication and heterocyst development in the cyanobacterium Anabaena PCC 7120 but not for filament integrity" (PMID:22821973) — that paper is
 about the paralog, not alr0093. Care was taken to attribute each result to the amidase
 actually assayed.
 

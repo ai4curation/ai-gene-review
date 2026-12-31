@@ -5,13 +5,11 @@ campaign, reviewed alongside PROZ, its obligate partner. Research by hand.
 
 ## Core function, and a cofactor requirement nothing records
 
-[UniProtKB:Q9UK55 "FUNCTION: Inhibits activity of the coagulation protease factor Xa in the
-presence of PROZ, calcium and phospholipids. Also inhibits factor XIa in the absence of
-cofactors."]
+[source: file:human/SERPINA10/SERPINA10-uniprot.txt "FUNCTION: Inhibits activity of the coagulation protease factor Xa in the presence of PROZ, calcium and phospholipids. Also inhibits factor XIa in the absence of cofactors."]
 
 That first sentence is unusual for a serpin: inhibition of factor Xa needs protein Z, calcium
 and an anionic phospholipid surface *together*, and the complete assembly accelerates the reaction by about 2000-fold over the serpin alone
-[PMID:20427285 "PZ accelerates the inhibition reaction ∼2000-fold in the presence of phospholipid and Ca 2+"]. Protein Z is a catalytically dead protease whose job is to bind this inhibitor and localise
+[source: PMID:20427285 "PZ accelerates the inhibition reaction ∼2000-fold in the presence of phospholipid and Ca 2+"]. Protein Z is a catalytically dead protease whose job is to bind this inhibitor and localise
 it, through its own Gla domain, to the membrane surface where factor Xa is assembled — see the PROZ review in this batch, where the two lost catalytic residues are
 identified by alignment.
 

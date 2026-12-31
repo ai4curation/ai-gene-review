@@ -13,17 +13,12 @@ together with PA2078 (operon partner, same PAINT node).
 
 - PMID:24980978 (Estupinan et al. 2014), abstract only: PA2077 and PA2078 mutants lose
   oleate-diol synthase activity; complementation assigns the first step to PA2077:
-  [PMID:24980978 "gene PA2077 codes for the 10S-dioxygenase activity (10S-DOX) responsible for
-  the first step of the reaction"]; enzymes act separately [PMID:24980978 "no hetero-complex
-  formation is required for enzymatic activity"].
+  [source: PMID:24980978 "gene PA2077 codes for the 10S-dioxygenase activity (10S-DOX) responsible for the first step of the reaction"]; enzymes act separately [source: PMID:24980978 "no hetero-complex formation is required for enzymatic activity"].
 - PMID:26154497 (Estupinan et al. 2015), full text: di-heme (CXXCH x2) cytochrome c
   peroxidase-family proteins, closest to RoxA; both hemes needed for PA2077 activity
-  [PMID:26154497 "both histidines (the two hemes) are required by PA2077 to display activity"];
-  periplasmic, signal peptide, PhoA fusion [PMID:26154497 "a fact experimentally confirmed by
-  PhoA fusion screening"]; PA2077 and PA2078 are in-paralogs with very low homology to anything
-  except Pseudomonas orthologues [PMID:26154497 "PA2077 and PA2078 display very low homology to
-  other proteins in the databases, except for those corresponding to their orthologues in
-  other P."]; new subfamily FadCcp, outside the characterized Ccp branch.
+  [source: PMID:26154497 "both histidines (the two hemes) are required by PA2077 to display activity"];
+  periplasmic, signal peptide, PhoA fusion [source: PMID:26154497 "a fact experimentally confirmed by PhoA fusion screening"]; PA2077 and PA2078 are in-paralogs with very low homology to anything
+  except Pseudomonas orthologues [source: PMID:26154497 "PA2077 and PA2078 display very low homology to other proteins in the databases, except for those corresponding to their orthologues in other P."]; new subfamily FadCcp, outside the characterized Ccp branch.
 - UniProt Q9I238: signal peptide 1-21, PANTHER PTHR30600:SF9 (BLR7738 PROTEIN), Pfam
   RoxA-like_Cyt-c (PF21419).
 

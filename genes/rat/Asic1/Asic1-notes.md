@@ -5,13 +5,10 @@
 - fetch-gene resolved P55926 (ASIC1_RAT, RGD:71062, GeneID 79123); 61 GOA rows.
 - No deep-research API; literature synthesis in `Asic1-deep-research-manual.md`.
 - Core function: pH-gated, Na+-selective cation channel (GO:0160125) at the plasma /
-  postsynaptic membrane [PMID:9062189 "Heterologous expression of ASIC induces an
-  amiloride-sensitive cation (Na+ > Ca2+ > K+) channel which is transiently activated by
-  rapid extracellular acidification."]. The many generic channel/transport MF and BP rows
+  postsynaptic membrane [source: PMID:9062189 "Heterologous expression of ASIC induces an amiloride-sensitive cation (Na+ > Ca2+ > K+) channel which is transiently activated by rapid extracellular acidification."]. The many generic channel/transport MF and BP rows
   are MODIFIED to GO:0160125 / GO:0035725.
 - The ISO NOT|enables GO:0160128 row (With UniProtKB:P78348-1) was propagated from a
-  primate-only, non-functional human isoform [PMID:21036899 "Human ACCN2 transcript variant
-  1 (hVariant 1) is not present in rodents"]; REMOVED and recorded as a source defect for
+  primate-only, non-functional human isoform [source: PMID:21036899 "Human ACCN2 transcript variant 1 (hVariant 1) is not present in rodents"]; REMOVED and recorded as a source defect for
   RGD.
 - Behavioural rows (fear, memory, associative learning) kept as non-core; response to
   amphetamine, negative regulation of neurotransmitter secretion and sour taste marked

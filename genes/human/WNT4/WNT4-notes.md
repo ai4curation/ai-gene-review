@@ -3,7 +3,7 @@
 Human WNT4, a secreted lipid-modified Wnt-family ligand (signal peptide 1-22, CHAIN 23-351,
 palmitoleoylation at Ser212; UniProt P56705). Belongs to the Wnt family (PTHR12027,
 PTN000246517). Binds Frizzled-family seven-transmembrane receptors
-[file:genes/human/WNT4/WNT4-uniprot.txt "Ligand for members of the frizzled family of seven"].
+[source: file:human/WNT4/WNT4-uniprot.txt "Ligand for members of the frizzled family of seven"].
 
 ## Core molecular function
 - GO:0005109 frizzled binding is the family-defining extracellular ligand activity (IBA/IEA, and
@@ -14,21 +14,18 @@ PTN000246517). Binds Frizzled-family seven-transmembrane receptors
 ## Biology
 - **Female sex determination / anti-male factor.** WNT4 suppresses male sexual differentiation and
   represses gonadal androgen biosynthesis in females
-  [PMID:15317892 "WNT4, a secreted protein that suppresses male sexual differentiation"];
-  mouse knockout masculinizes XX pups [PMID:11283799 "targeted deletion of Wnt-4 causes the
-  masculinization of XX pups"]. Overexpression/gain represses testosterone synthesis via
-  disrupting SF1/beta-catenin synergy [PMID:12949260 "Wnt4 signaling antagonizes expression of
-  male hormones and effectively blocks male development in the female embryo"; "Wnt4 repressed
-  steroidogenesis in adrenocortical and Leydig cell lines"]. Human loss-of-function causes
+  [source: PMID:15317892 "WNT4, a secreted protein that suppresses male sexual differentiation"];
+  mouse knockout masculinizes XX pups [source: PMID:11283799 "targeted deletion of Wnt-4 causes the masculinization of XX pups"]. Overexpression/gain represses testosterone synthesis via
+  disrupting SF1/beta-catenin synergy [source: PMID:12949260 "Wnt4 signaling antagonizes expression of male hormones and effectively blocks male development in the female embryo"] [source: PMID:12949260 "Wnt4 repressed steroidogenesis in adrenocortical and Leydig cell lines"]. Human loss-of-function causes
   Müllerian-duct regression/virilization (MULLAPL) with androgen excess
-  [PMID:16959810 "signs of androgen excess"; PMID:18182450]. SERKAL (46,XX sex reversal) from
+  [source: PMID:16959810 "signs of androgen excess"] (PMID:18182450). SERKAL (46,XX sex reversal) from
   recessive WNT4 variants (UniProt DISEASE).
 - **Canonical Wnt signaling IS documented for WNT4** (unlike WNT5A/5B/11): WNT4 acts through
   beta-catenin in sex determination and Müllerian/renal contexts (IDA GO:0060070 from
   PMID:15317892, PMID:16959810, PMID:18182450). So GO:0060070 is accepted here.
 - **Non-canonical Wnt signaling** also documented: WNT4 activates p38 MAPK independent of
   beta-catenin stabilization in MSC osteogenesis
-  [PMID:17720811 "it activated p38 MAPK in a novel noncanonical signaling pathway"] (GO:0035567).
+  [source: PMID:17720811 "it activated p38 MAPK in a novel noncanonical signaling pathway"] (GO:0035567).
 - **Kidney/urogenital development**: WNT4 is required for mesenchyme-to-epithelium transition in
   nephrogenesis, downstream of PAX2 [PMID:16368682]; ureteric/metanephric roles.
 - **Steroidogenesis in adrenal/gonad**: context-dependent regulation of aldosterone/cortisol/

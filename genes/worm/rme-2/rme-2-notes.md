@@ -4,7 +4,7 @@
 
 - fetch-gene resolved O44191 (WormBase WBGene00004374, GeneID 177329), as expected; 16 GOA rows.
 - Literature: Grant & Hirsh 1999 (PMID:10588660, full text) is the primary paper: RME-2 is the LDLR-family
-  yolk receptor of the oocyte [PMID:10588660 "We show that RME-2 is the C. elegans yolk receptor."].
+  yolk receptor of the oocyte [source: PMID:10588660 "We show that RME-2 is the C. elegans yolk receptor."].
   Supporting localization papers: PMID:15895077 (immuno-EM, PM/endosome cycling), PMID:19798448 (PM),
   PMID:22768351 (VHA-19 needed for RME-2 delivery to PM), PMID:23840591 (RME-2 degraded after
   fertilization). PMID:15456850 and PMID:17234175 are abstract-only and do not mention RME-2 in the abstract.

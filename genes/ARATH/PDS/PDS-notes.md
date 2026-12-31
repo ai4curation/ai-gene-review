@@ -5,9 +5,9 @@
 - UniProt Q07356, `PDS_ARATH`, 566-aa precursor, EC 1.3.5.5. RecName
   "15-cis-phytoene desaturase, chloroplastic/chromoplastic"; AltName "Phytoene
   dehydrogenase" / "Phytoene desaturase"
-  [file:ARATH/PDS/PDS-uniprot.txt "RecName: Full=15-cis-phytoene desaturase, chloroplastic/chromoplastic"].
+  [source: file:ARATH/PDS/PDS-uniprot.txt "RecName: Full=15-cis-phytoene desaturase, chloroplastic/chromoplastic"].
 - Single-copy Arabidopsis locus At4g14210, TAIR name PDS3
-  [file:ARATH/PDS/PDS-uniprot.txt "TAIR; AT4G14210; PDS3."]. Deep-research
+  [source: file:ARATH/PDS/PDS-uniprot.txt "TAIR; AT4G14210; PDS3."]. Deep-research
   (retrieval support only, not citable) agrees: "PDS, also called PDS3, is the
   single-copy Arabidopsis thaliana locus At4g14210". Distinct from ZDS
   (At3g04870, zeta-carotene desaturase, the downstream enzyme).
@@ -25,8 +25,7 @@
   neighboring double bonds at the C9 and C9' positions from trans to cis."
   [file:ARATH/PDS/PDS-uniprot.txt].
 - Rhea reaction (EC 1.3.5.5): 2 plastoquinone + 15-cis-phytoene =
-  9,9',15-tri-cis-zeta-carotene + 2 plastoquinol [RHEA:30287;
-  file:ARATH/PDS/PDS-uniprot.txt "Reaction=2 a plastoquinone + 15-cis-phytoene ="].
+  9,9',15-tri-cis-zeta-carotene + 2 plastoquinol [source: file:ARATH/PDS/PDS-uniprot.txt "Reaction=2 a plastoquinone + 15-cis-phytoene ="] (RHEA:30287).
   This matches the module concept (`modules/carotene_backbone_biosynthesis.yaml`,
   pds_step): GO:0016166, RHEA:30287, PTHR42923:SF45, PAINT node PTN000078359.
 - Cofactor FAD (by similarity to A2XDA1); plastoquinone is the electron acceptor.
@@ -36,10 +35,7 @@
   CRTISO).
 - Experimental basis: Bartley, Scolnik & Beyer (1999) expressed Arabidopsis PDS
   and ZDS in E. coli and showed the poly-cis desaturation pathway yields
-  pro-lycopene [PMID:9914519 "the two carotene desaturases phytoene desaturase
-  and carotene zeta-carotene desaturase from Arabidopsis thaliana"; "pro-lycopene
-  (7,9,7',9'-tetra-cis)-lycopene is the main end product of the plant
-  desaturation pathway"]. This is the IDA source (TAIR/TIGR); cached record is
+  pro-lycopene [source: PMID:9914519 "the two carotene desaturases phytoene desaturase and carotene zeta-carotene desaturase from Arabidopsis thaliana"] [source: PMID:9914519 "pro-lycopene (7,9,7',9'-tetra-cis)-lycopene is the main end product of the plant desaturation pathway"]. This is the IDA source (TAIR/TIGR); cached record is
   abstract-only (`full_text_available: false`) but the curators read the full
   text. Product of PDS itself is (tri-cis) zeta-carotene; downstream Z-ISO, ZDS
   and CRTISO complete conversion to all-trans-lycopene.
@@ -124,7 +120,7 @@ process (GO:0016117) and carotene biosynthetic process (GO:0016120), at plastid
   desaturase ZDS, in the same role in the same pathway and characterised in the
   same paper (PMID:9914519), carries GO:1901177 (IDA); PDS lacked it. UniProt
   PATHWAY explicitly places PDS in "lycopene biosynthesis"
-  [file:ARATH/PDS/PDS-uniprot.txt "PATHWAY: Carotenoid biosynthesis; lycopene biosynthesis."].
+  [source: file:ARATH/PDS/PDS-uniprot.txt "PATHWAY: Carotenoid biosynthesis; lycopene biosynthesis."].
   Both tests satisfied; proposed conservatively.
 - cytosol (GO:0005829, HDA PMID:28887381) kept as KEEP_AS_NON_CORE, not REMOVE:
   it is an experimental HDA hit; the study reports many proteins "clearly

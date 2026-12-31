@@ -9,11 +9,11 @@ Part of the category-4 counter-example set in
 the committed entry step of a plasmid-borne catabolic pathway, located by
 transposon mutagenesis of the degradation-negative phenotype and confirmed by
 complementation
-[PMID:3036764 "A 3-kilobase fragment of pJP4 cloned in a broad-host-range vector could complement the 2,4-D-negative phenotype of two mutants which lacked 2,4-D monooxygenase activity."].
+[source: PMID:3036764 "A 3-kilobase fragment of pJP4 cloned in a broad-host-range vector could complement the 2,4-D-negative phenotype of two mutants which lacked 2,4-D monooxygenase activity."].
 
 Transferring tfdA alone to a cured derivative conferred growth on
 phenoxyacetate as sole carbon and energy source
-[PMID:3036764 "The recombinant strain could utilize phenoxyacetic acid as a sole source of carbon and energy."],
+[source: PMID:3036764 "The recombinant strain could utilize phenoxyacetic acid as a sole source of carbon and energy."],
 which also shows the chlorine substituents are not required for activity and
 makes an unchlorinated aryloxyacetate a plausible ancestral substrate.
 

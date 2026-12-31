@@ -6,47 +6,38 @@ All UniProt quotes below are from `file:human/NPL/NPL-uniprot.txt`.
 ## Identity and enzyme classification
 - RecName: N-acetylneuraminate lyase (NALase); AltNames include N-acetylneuraminate
   pyruvate-lyase, N-acetylneuraminic acid aldolase, sialate lyase, sialate-pyruvate
-  lyase, sialic acid aldolase, sialic acid lyase [file:human/NPL/NPL-uniprot.txt
-  "RecName: Full=N-acetylneuraminate lyase"].
-- EC=4.1.3.3, evidence from PubMed:33895133 [file:human/NPL/NPL-uniprot.txt
-  "EC=4.1.3.3 {ECO:0000269|PubMed:33895133}"].
+  lyase, sialic acid aldolase, sialic acid lyase [source: file:human/NPL/NPL-uniprot.txt "RecName: Full=N-acetylneuraminate lyase"].
+- EC=4.1.3.3, evidence from PubMed:33895133 [source: file:human/NPL/NPL-uniprot.txt "EC=4.1.3.3 {ECO:0000269|PubMed:33895133}"].
 - Class I (Schiff-base) aldolase / lyase. Active sites: proton donor at residue 143;
-  Schiff-base intermediate lysine at residue 173 [file:human/NPL/NPL-uniprot.txt
-  "Schiff-base intermediate with substrate"]. Belongs to the DapA family, NanA
-  subfamily [file:human/NPL/NPL-uniprot.txt "Belongs to the DapA family. NanA
-  subfamily"]. TIM-barrel (aldolase class I) fold; CDD cd00954 NAL; Pfam PF00701 DHDPS.
+  Schiff-base intermediate lysine at residue 173 [source: file:human/NPL/NPL-uniprot.txt "Schiff-base intermediate with substrate"]. Belongs to the DapA family, NanA
+  subfamily [source: file:human/NPL/NPL-uniprot.txt "Belongs to the DapA family. NanA subfamily"]. TIM-barrel (aldolase class I) fold; CDD cd00954 NAL; Pfam PF00701 DHDPS.
 - KW: Lyase; Schiff base; Carbohydrate metabolism; Cytoplasm.
 
 ## Catalytic reaction / function
 - Reversibly cleaves free N-acetylneuraminic acid (sialic acid, Neu5Ac) to pyruvate
   and N-acetylmannosamine (ManNAc) via a Schiff base intermediate
-  [file:human/NPL/NPL-uniprot.txt "Catalyzes the cleavage of N-acetylneuraminic acid (sialic"].
+  [source: file:human/NPL/NPL-uniprot.txt "Catalyzes the cleavage of N-acetylneuraminic acid (sialic"].
 - CATALYTIC ACTIVITY (Rhea:RHEA:23296): aceneuramate = aldehydo-N-acetyl-D-mannosamine
-  + pyruvate; EC 4.1.3.3; evidence PubMed:33895133 [file:human/NPL/NPL-uniprot.txt
-  "Reaction=aceneuramate = aldehydo-N-acetyl-D-mannosamine + pyruvate"].
+  + pyruvate; EC 4.1.3.3; evidence PubMed:33895133 [source: file:human/NPL/NPL-uniprot.txt "Reaction=aceneuramate = aldehydo-N-acetyl-D-mannosamine + pyruvate"].
 - Function is to prevent sialic acids from being recycled to the cell surface — i.e.
   it controls the intracellular free-sialic-acid pool and commits sialic acid to
-  catabolism [file:human/NPL/NPL-uniprot.txt
-  "It prevents sialic acids from being recycled and returning to the cell surface"].
+  catabolism [source: file:human/NPL/NPL-uniprot.txt "It prevents sialic acids from being recycled and returning to the cell surface"].
 - Also degrades N-glycolylneuraminic acid (Neu5Gc): "Involved in the
   N-glycolylneuraminic acid (Neu5Gc) degradation pathway" — humans lack functional
   CMAHP so cannot synthesize Neu5Gc, but dietary Neu5Gc must be degraded
-  [file:human/NPL/NPL-uniprot.txt "Involved" / "in the"; "Although human is not able to";
-  Reactome R-HSA-4085217].
+  [source: file:human/NPL/NPL-uniprot.txt "Involved"] [source: file:human/NPL/NPL-uniprot.txt "in the"] [source: file:human/NPL/NPL-uniprot.txt "Although human is not able to"] (Reactome R-HSA-4085217).
 
 ## Pathway and localization
 - PATHWAY: Amino-sugar metabolism; N-acetylneuraminate degradation (UniPathway
-  UPA00629) [file:human/NPL/NPL-uniprot.txt "Amino-sugar metabolism; N-acetylneuraminate degradation"].
+  UPA00629) [source: file:human/NPL/NPL-uniprot.txt "Amino-sugar metabolism; N-acetylneuraminate degradation"].
   Downstream: ManNAc is phosphorylated to ManNAc-6-P and processed by an epimerase
-  (mammalian pathway parallels E. coli) [PMID:33895133 "N-acetylneuraminate is
-  metabolized by a similar pathway in mammalian cells"].
+  (mammalian pathway parallels E. coli) [source: PMID:33895133 "N-acetylneuraminate is metabolized by a similar pathway in mammalian cells"].
 - SUBCELLULAR LOCATION: Cytoplasm (by similarity, ECO:0000250)
-  [file:human/NPL/NPL-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]. Reactome places
-  the reaction in the cytosol [Reactome:R-HSA-4085217 "N-acetylneuraminate lyase (NPL)
-  is a cytosolic, tetrameric enzyme"].
+  [source: file:human/NPL/NPL-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]. Reactome places
+  the reaction in the cytosol [source: Reactome:R-HSA-4085217 "N-acetylneuraminate lyase (NPL) is a cytosolic, tetrameric enzyme"].
 
 ## Quaternary structure
-- Homotetramer [file:human/NPL/NPL-uniprot.txt "SUBUNIT: Homotetramer"], based on the
+- Homotetramer [source: file:human/NPL/NPL-uniprot.txt "SUBUNIT: Homotetramer"], based on the
   1.60 Å crystal structure PDB 6ARH (Pearce, Bundela, Keown, submitted 2017). Reactome
   also describes it as tetrameric.
 
@@ -54,9 +45,7 @@ All UniProt quotes below are from `file:human/NPL/NPL-uniprot.txt`.
 - **PMID:33895133** (Kentache et al., 2021, J Biol Chem; full text cached). Primarily
   about E. coli NanA and the anomerase YhcH, but explicitly assays human NPL: the true
   substrate of Neu5Ac aldolase is the open (linear) form of Neu5Ac; both NanM and YhcH
-  stimulate human NPL activity on Neu5Ac [PMID:33895133 "both NanM and YhcH stimulated
-  the activity of human NPL on Neu5Ac"; "human homolog of NanA (NPL), which only shares
-  about 30% sequence identity with the E. coli NanA"]. This is the source of the IDA
+  stimulate human NPL activity on Neu5Ac [source: PMID:33895133 "both NanM and YhcH stimulated the activity of human NPL on Neu5Ac"] [source: PMID:33895133 "human homolog of NanA (NPL), which only shares about 30% sequence identity with the E. coli NanA"]. This is the source of the IDA
   MF/BP annotations and the EC=4.1.3.3 catalytic-activity assignment in UniProt.
 - **PMID:22692205** (Bergfeld et al., 2012, J Biol Chem; ABSTRACT ONLY in cache,
   full_text_available: false). Establishes the intracellular Neu5Gc degradation pathway
@@ -83,8 +72,7 @@ All UniProt quotes below are from `file:human/NPL/NPL-uniprot.txt`.
   self/self). These are large-scale binary interactome maps (HuRI / Rolland et al.,
   Luck et al.); NPL is not named in the cached article text (interactions are in
   supplementary data). UniProt records the same: IntAct self-interaction (NbExp=4) and
-  NPL–NTAQ1 (NbExp=3) [file:human/NPL/NPL-uniprot.txt "Q9BXD5; Q9BXD5: NPL" and
-  "Q9BXD5; Q96HA8: NTAQ1"]. The self-interaction is consistent with the homotetramer;
+  NPL–NTAQ1 (NbExp=3) [source: file:human/NPL/NPL-uniprot.txt "Q9BXD5; Q9BXD5: NPL"] [source: file:human/NPL/NPL-uniprot.txt "Q9BXD5; Q96HA8: NTAQ1"]. The self-interaction is consistent with the homotetramer;
   the NTAQ1 heterodimer has no established functional meaning for NPL's core catabolic
   role.
 

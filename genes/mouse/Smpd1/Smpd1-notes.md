@@ -6,26 +6,14 @@ distinct GO terms; every row carries its own review block and rows sharing a ter
 ## What the gene is
 
 Acid sphingomyelinase: a lysosomal and secreted glycoprotein that hydrolyses sphingomyelin to
-ceramide and phosphocholine [PMID:27435900 "Acid sphingomyelinase (ASMase, ASM, SMPD1) converts
-sphingomyelin into ceramide, modulating membrane properties and signal transduction."]. The catalytic
-domain is calcineurin-like with two zinc ions [PMID:27435900 "The catalytic domain adopts a
-calcineurin-like fold with two zinc ions and a hydrophobic track leading to the active site."] and the
+ceramide and phosphocholine [source: PMID:27435900 "Acid sphingomyelinase (ASMase, ASM, SMPD1) converts sphingomyelin into ceramide, modulating membrane properties and signal transduction."]. The catalytic
+domain is calcineurin-like with two zinc ions [source: PMID:27435900 "The catalytic domain adopts a calcineurin-like fold with two zinc ions and a hydrophobic track leading to the active site."] and the
 saposin domain must open onto it for activity. One transcript gives two pools
-[file:mouse/Smpd1/Smpd1-uniprot.txt "Exists as two enzymatic forms that arise from alternative
-trafficking of a single protein precursor, one that is targeted to the endolysosomal compartment,
-whereas the other is released extracellularly"]; knockout macrophages secrete none of the
-zinc-stimulated activity [PMID:8702487 "Remarkably, peritoneal macrophages from mice in which the acid
-SMase gene had been disrupted by homologous recombination secreted no Zn-SMase activity, indicating
-that this enzyme and the intracellular lysosomal SMase, which is Zn-independent, arise from the same
-gene."].
+[source: file:mouse/Smpd1/Smpd1-uniprot.txt "Exists as two enzymatic forms that arise from alternative trafficking of a single protein precursor, one that is targeted to the endolysosomal compartment, whereas the other is released extracellularly"]; knockout macrophages secrete none of the
+zinc-stimulated activity [source: PMID:8702487 "Remarkably, peritoneal macrophages from mice in which the acid SMase gene had been disrupted by homologous recombination secreted no Zn-SMase activity, indicating that this enzyme and the intracellular lysosomal SMase, which is Zn-independent, arise from the same gene."].
 
 Why it is in the inflammasome batch: caspase-7, activated by caspase-1, cleaves the secreted enzyme
-and the ceramide it then makes reseals the membrane [PMID:35705808 "Mechanistically, caspase-7
-counteracts gasdermin D pores and preserves cell integrity by cleaving and activating acid
-sphingomyelinase (ASM), which thereby generates copious amounts of ceramide to enable enhanced
-membrane repair."]. The classic mouse genetics is the ceramide-apoptosis axis [PMID:8706124 "Acid
-sphingomyelinase knockout mice also expressed defects in radiation-induced ceramide generation and
-apoptosis in vivo."].
+and the ceramide it then makes reseals the membrane [source: PMID:35705808 "Mechanistically, caspase-7 counteracts gasdermin D pores and preserves cell integrity by cleaving and activating acid sphingomyelinase (ASM), which thereby generates copious amounts of ceramide to enable enhanced membrane repair."]. The classic mouse genetics is the ceramide-apoptosis axis [source: PMID:8706124 "Acid sphingomyelinase knockout mice also expressed defects in radiation-induced ceramide generation and apoptosis in vivo."].
 
 ## Sources read
 

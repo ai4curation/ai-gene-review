@@ -31,8 +31,7 @@ active sites; C-terminal KDEL ER-retention.
   signaling (Reactome TAS).
 - beta-actin Cys374 interaction regulating actin (cytoplasmic/cytoskeletal pool): actin binding
   GO:0003779 (IPI PMID:24415753 P60709=ACTB), positive regulation of cell adhesion/spreading,
-  lamellipodium/cytoskeleton localization [PMID:24415753 "Protein disulfide isomerase directly
-  interacts with beta-actin Cys374 and regulates..."].
+  lamellipodium/cytoskeleton localization [source: PMID:24415753 "Protein disulfide isomerase directly interacts with beta-actin Cys374 and regulates..."].
 - Insulin processing (GO:0030070 IEA/TAS).
 
 ## Subcellular location

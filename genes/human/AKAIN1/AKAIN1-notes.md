@@ -9,8 +9,8 @@ RIIβ/PRKAR2B) through a predicted amphipathic helix — the AKAP binding mode �
 domain. So it occupies the docking site AKAPs need, and expressed AKAIN1 **blocks AKAP-mediated PKA
 localization**:
 
-> [PMID:25653177 "Immunoprecipitation and pull-down assays showed that C18orf42 binds specifically to the type II regulatory subunits of PKA."]
-> [PMID:25653177 "that of C18orf42 could block the AKAP-mediated subcellular localization of PKA."]
+> [source: PMID:25653177 "Immunoprecipitation and pull-down assays showed that C18orf42 binds specifically to the type II regulatory subunits of PKA."]
+> [source: PMID:25653177 "that of C18orf42 could block the AKAP-mediated subcellular localization of PKA."]
 
 One paper, abstract only. The authors' "endogenous disruptor peptide" framing is a proposal: the
 displacement result is from *expression*, and the endogenous-protein work used a FLAG knock-in in

@@ -9,16 +9,9 @@ other hits concern E. coli, Proteus or P. putida; PMID:26957519 is the only PAO1
 - PLP-dependent D-serine dehydratase (D-serine ammonia-lyase, EC 4.3.1.18) of the
   serine/threonine dehydratase family, DsdA subfamily (HAMAP MF_01030). The PLP lysine is K119
   (HAMAP).
-- Activity and substrate range [PMID:26957519 "Among D- and L-amino acids tested, only D-serine
-  and D-threonine could serve as the substrates of DsdA, and the Km of DsdA with D-serine was
-  calculated to be 330 μM."].
+- Activity and substrate range [source: PMID:26957519 "Among D- and L-amino acids tested, only D-serine and D-threonine could serve as the substrates of DsdA, and the Km of DsdA with D-serine was calculated to be 330 μM."].
 - Physiology: the gene is cryptic. PAO1 uses D-serine through DadA, and dsdA supports growth
-  only when supplied on a plasmid [PMID:26957519 "Growth on D-serine as the sole source of
-  nitrogen was retained in the ∆dsdA mutant and was abolished completely in the ∆dadA and
-  ∆dadA-∆dsdA mutants."; "However, when complemented by dsdA on a plasmid, the double mutant
-  was able to grow on D-serine as the sole source of carbon and nitrogen, supporting the
-  proposed biochemical function of DsdA in the conversion of D-serine into pyruvate and
-  ammonia."].
+  only when supplied on a plasmid [source: PMID:26957519 "Growth on D-serine as the sole source of nitrogen was retained in the ∆dsdA mutant and was abolished completely in the ∆dadA and ∆dadA-∆dsdA mutants."] [source: PMID:26957519 "However, when complemented by dsdA on a plasmid, the double mutant was able to grow on D-serine as the sole source of carbon and nitrogen, supporting the proposed biochemical function of DsdA in the conversion of D-serine into pyruvate and ammonia."].
 
 ## PseudoCAP IBA-seed assessment
 

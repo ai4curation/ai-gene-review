@@ -14,25 +14,18 @@ and were removed from the review: IBA GO:0043067 and GO:0097345, and
 keyword IEAs GO:0006914 and GO:0006915 (GO_REF:0000043).
 
 ### Literature summary (with provenance)
-- Mitophagy receptor: [PMID:25896323 "We find that DCT-1 is a key mediator of
-  mitophagy and longevity assurance under conditions of stress in C. elegans"].
+- Mitophagy receptor: [source: PMID:25896323 "We find that DCT-1 is a key mediator of mitophagy and longevity assurance under conditions of stress in C. elegans"].
   The cached copy is abstract-only. Full-text details come from UniProt Q09969:
-  OMM localization [file:worm/dct-1/dct-1-uniprot.txt "SUBCELLULAR LOCATION:
-  Mitochondrion outer membrane"] and K26 ubiquitination [file:worm/dct-1/dct-1-uniprot.txt
-  "Under oxidative stress conditions, ubiquitinated at Lys-26 in a pink-1
-  dependent manner"]. The deep-research summary says DCT-1 "colocalizes with
+  OMM localization [source: file:worm/dct-1/dct-1-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion outer membrane"] and K26 ubiquitination [source: file:worm/dct-1/dct-1-uniprot.txt "Under oxidative stress conditions, ubiquitinated at Lys-26 in a pink-1 dependent manner"]. The deep-research summary says DCT-1 "colocalizes with
   LGG-1/Atg8" and carries a WXXL motif [file:worm/dct-1/dct-1-deep-research-falcon.md].
   A web search (2026-10-10) confirmed WXXL and LGG-1 colocalization on the OMM
   in the Nature paper (Extended Data). I found **no direct binding assay and no
   LIR-mutant experiment**. The previous description claimed "direct binding to
   LGG-1", which I corrected. GO:0140580 is kept as a NEW proposal, now coded
   ISS rather than IDA.
-- Apoptosis literature: [PMID:9824163 "In transiently transfected mammalian
-  cells, ceBNIP3 complexes with CED-9"] and ["CeBNIP3 also efficiently
+- Apoptosis literature: [source: PMID:9824163 "In transiently transfected mammalian cells, ceBNIP3 complexes with CED-9"] and ["CeBNIP3 also efficiently
   heterodimerizes with the cell death protease proCED-3 by direct binding via
-  the prodomain"]. Cizeau et al. found [PMID:11114722 "although ceBNIP3
-  interacts with CED-9 and CED-3 it kills by a BH3- and caspase-independent
-  mechanism"]. Every experiment in these papers is overexpression in mammalian
+  the prodomain"]. Cizeau et al. found [source: PMID:11114722 "although ceBNIP3 interacts with CED-9 and CED-3 it kills by a BH3- and caspase-independent mechanism"]. Every experiment in these papers is overexpression in mammalian
   cells. I found no in vivo worm study showing dct-1 affects developmental or
   germline apoptosis (web search 2026-10-10 returned none).
 

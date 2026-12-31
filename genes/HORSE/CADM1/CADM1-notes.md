@@ -21,8 +21,7 @@ human UniProt record Q9BY67 (`CADM1-bioinformatics/human-CADM1-Q9BY67-uniprot.tx
 - The only length difference that matters is a 28-residue gap at human 332..359 in the stalk, the
   segment UniProt marks as missing from human isoform 5 (VAR_SEQ 333..360). Horse therefore
   corresponds to the human isoform 5 / SP4 splice form (exons 7/8/11), not the displayed human
-  isoform 1 (SP1). SP4 is the main isoform in human mast cells [PMID:22438059 "Differentiated HLMCs
-  and LAD2 cells expressed the functional isoform SP4 containing exons 7/8/11 (~80% of clones)"].
+  isoform 1 (SP1). SP4 is the main isoform in human mast cells [source: PMID:22438059 "Differentiated HLMCs and LAD2 cells expressed the functional isoform SP4 containing exons 7/8/11 (~80% of clones)"].
 - It is a complete product, not a fragment: signal peptide, three Ig-like domains, TM helix and
   the full cytoplasmic tail ending EYFI (PDZ-binding) are present. Unlike the donkey partner entry
   (A0A9L0IX39, divergent tail), the horse tail is identical to human.
@@ -39,10 +38,10 @@ human UniProt record Q9BY67 (`CADM1-bioinformatics/human-CADM1-Q9BY67-uniprot.tx
 
 ### Function (orthologs)
 
-- Homophilic adhesion [PMID:12050160 "TSLC1 mediates intracellular adhesion through homophilic interactions in a Ca(2+)/Mg(2+)-independent manner"].
-- Synapse [PMID:12202822 "functions as a homophilic cell adhesion molecule at the synapse"].
-- CRTAM ligand [PMID:15811952 "natural killer (NK) cells and CD8+ T cells recognize Necl-2 through a receptor known as class I-restricted T-cell-associated molecule (CRTAM)"].
-- Actin link via 4.1 [PMID:12234973 "TSLC1 directly associates with DAL-1"].
+- Homophilic adhesion [source: PMID:12050160 "TSLC1 mediates intracellular adhesion through homophilic interactions in a Ca(2+)/Mg(2+)-independent manner"].
+- Synapse [source: PMID:12202822 "functions as a homophilic cell adhesion molecule at the synapse"].
+- CRTAM ligand [source: PMID:15811952 "natural killer (NK) cells and CD8+ T cells recognize Necl-2 through a receptor known as class I-restricted T-cell-associated molecule (CRTAM)"].
+- Actin link via 4.1 [source: PMID:12234973 "TSLC1 directly associates with DAL-1"].
 
 ### Decisions
 

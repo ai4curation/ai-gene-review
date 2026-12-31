@@ -10,7 +10,7 @@ provider call was made.
 ## Sequence
 
 - Donkey 481 aa vs human 345 aa: 97.1% identity over all 345 human residues
-  [file:EQUAS/NDEL1/NDEL1-bioinformatics/RESULTS.md "with 97.1% identity across 345 paired residues"].
+  [source: file:EQUAS/NDEL1/NDEL1-bioinformatics/RESULTS.md "with 97.1% identity across 345 paired residues"].
 - Donkey residues 339-474 have no human counterpart [RESULTS.md "donkey residues 339-474."]; human
   canonical sequence runs to ...SSAP(338) then GMLPLSV, and none of the three human isoforms has the donkey
   extension (human VAR_SEQ at 316..345 gives isoforms 2 and 3 with different C-termini). Whether this is a
@@ -19,15 +19,14 @@ provider call was made.
 
 ## Function (human/rodent, transferred)
 
-- Dynein regulator via LIS1 [file:human/NDEL1/NDEL1-uniprot.txt "Also positively regulates the activity of
-  the minus-end directed microtubule motor protein dynein."].
+- Dynein regulator via LIS1 [source: file:human/NDEL1/NDEL1-uniprot.txt "Also positively regulates the activity of the minus-end directed microtubule motor protein dynein."].
 - Centrosome microtubule anchoring [human UniProt "Required for organization of the cellular microtubule
   array and microtubule anchoring at the centrosome."].
 - Neuronal migration [human UniProt "Also required during brain development for the migration of newly
   formed neurons from the ventricular/subventricular zone toward the cortical plate."].
 - Kinetochore via CENP-F [human UniProt "Localizes to the kinetochore in a CENPF-dependent manner."].
 - Family review: cytoskeletal motor regulator activity is family-wide; kinesin complex not applicable
-  [file:interpro/panther/PTHR10921/PTHR10921-review.yaml "No member is a kinesin subunit."].
+  [source: file:interpro/panther/PTHR10921/PTHR10921-review.yaml "No member is a kinesin subunit."].
 
 ## Decisions
 
@@ -58,8 +57,7 @@ review (PMID:16291865, 15473966, 20007476, 20403325, 14970193, 17600710, 3708678
 
 - UniProt holds ten unreviewed donkey NDEL1 entries from one Ensembl gene; none is reviewed, so no
   reviewed donkey canonical exists. They share the N-terminus and differ at the C-terminus
-  [file:EQUAS/NDEL1/NDEL1-bioinformatics/RESULTS-rereview.md "All share the same N-terminal
-  sequence and differ at the C-terminus, as alternative last exons would."].
+  [source: file:EQUAS/NDEL1/NDEL1-bioinformatics/RESULTS-rereview.md "All share the same N-terminal sequence and differ at the C-terminus, as alternative last exons would."].
 - A0A9L0IJ72 (481 aa) is the only donkey model with the human isoform-1 last exon. It is collinear with human
   Q9GZM8 isoform 1 (345 aa) through residue 338, then replaces human GMLPLSV (339-345) with a 143-residue tail
   (donkey 339-481) found in no human isoform. The earlier note "donkey residues 339-474" came from end
@@ -77,7 +75,7 @@ review (PMID:16291865, 15473966, 20007476, 20403325, 14970193, 17600710, 3708678
 - NEW GO:0030473 nuclear migration along microtubule, GO:0034454 microtubule anchoring at centrosome and
   GO:0060090 molecular adaptor activity (ISS from human/rodent, matching the human review's core functions;
   participation via LIS1-dynein regulation and dynein/dynactin tethering at the mother centriole
-  [PMID:16291865 "Moreover, Nudel seems to tether dynactin and dynein to the mother centriole for MT anchoring."]).
+  [source: PMID:16291865 "Moreover, Nudel seems to tether dynactin and dynein to the mother centriole for MT anchoring."]).
 - Primary-paper quotes added to the rows that had only UniProt support. The description was rewritten to state
   the correct tail span.
 - Unchanged: REMOVE kinesin complex (kinesin-1 cargo, not a subunit; family review NOT_APPLICABLE);

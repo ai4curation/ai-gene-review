@@ -42,53 +42,27 @@ ornithine, phosphocreatine and creatinine).
 
 ## Molecular function: facilitative creatine transport
 
-- Discovery [PMID:23578822 "we identified a second creatine transporter (CRT2) known as
-  monocarboxylate transporter 12 (MCT12), encoded by the cataract and glucosuria associated gene
-  SLC16A12"]. Kinetics in oocytes [PMID:23578822 "Michaelis-Menten kinetics yielded a Vmax of
-  838.8 pmol/h/oocyte and a Km of 567.4 µm"]. Ion independence [PMID:23578822 "CRT2
-  (MCT12)-mediated uptake of creatine was not sensitive to sodium and chloride ions or creatine
-  biosynthesis precursors, breakdown product creatinine or creatine phosphate"]. Full text:
+- Discovery [source: PMID:23578822 "we identified a second creatine transporter (CRT2) known as monocarboxylate transporter 12 (MCT12), encoded by the cataract and glucosuria associated gene SLC16A12"]. Kinetics in oocytes [source: PMID:23578822 "Michaelis-Menten kinetics yielded a Vmax of 838.8 pmol/h/oocyte and a Km of 567.4 µm"]. Ion independence [source: PMID:23578822 "CRT2 (MCT12)-mediated uptake of creatine was not sensitive to sodium and chloride ions or creatine biosynthesis precursors, breakdown product creatinine or creatine phosphate"]. Full text:
   efflux of injected creatine was also shown, and CD147 was co-injected throughout.
-- Mammalian cells [PMID:32249133 "coexpression of MCT12 resulted in a decrease in the
-  intracellular [14C]creatine and remarkably enhanced the efflux of [14C]creatine from the cells
-  in a time-dependent manner"], [PMID:32249133 "These results suggest that MCT12 mediates
-  facilitative diffusion of creatine, depending on the concentration gradient across the plasma
-  membrane in mammalian cells"]. Net uptake was not detectable in HEK293 [PMID:32249133 "the
-  uptake of [14C]creatine was not significantly increased in HEK293 cells transiently expressing
-  MCT12 with or without CD147"], whereas PMID:29088427 measured MCT12-dependent uptake in HEK293T.
+- Mammalian cells [source: PMID:32249133 "coexpression of MCT12 resulted in a decrease in the intracellular [14C]creatine and remarkably enhanced the efflux of [14C]creatine from the cells in a time-dependent manner"], [source: PMID:32249133 "These results suggest that MCT12 mediates facilitative diffusion of creatine, depending on the concentration gradient across the plasma membrane in mammalian cells"]. Net uptake was not detectable in HEK293 [source: PMID:32249133 "the uptake of [14C]creatine was not significantly increased in HEK293 cells transiently expressing MCT12 with or without CD147"], whereas PMID:29088427 measured MCT12-dependent uptake in HEK293T.
   The two results are not reconciled in the literature; a low-affinity equilibrative carrier in a
   cell that also expresses the concentrative SLC6A8 would give both, depending on the gradient.
-- Kinetic model [PMID:42866217 "applied it to characterize the transport cycle of the
-  electroneutral monocarboxylate transporter MCT12"], [PMID:42866217 "while MCT12 operates as a
-  uniporter"]; fitted values are a turnover near 13 per second and a KM near 0.14 mM, the same in
+- Kinetic model [source: PMID:42866217 "applied it to characterize the transport cycle of the electroneutral monocarboxylate transporter MCT12"], [source: PMID:42866217 "while MCT12 operates as a uniporter"]; fitted values are a turnover near 13 per second and a KM near 0.14 mM, the same in
   both directions (full text, Figure 6).
-- Constitutive, non-exchange efflux in 293 cells [PMID:39792585 "In contrast to the permanent
-  creatine efflux mediated by SLC16A12 and SLC16A9, SLC22A15 was, by default, completely
-  inactive"].
-- pH: uptake rises with extracellular pH in oocytes [PMID:23578822 "Increasing pH correlated with
-  increased creatine uptake"], while efflux from HEK293 cells [PMID:32249133 "was not affected by
-  extracellular pH"]. No proton coupling has been shown.
-- Residues [PMID:32249133 "The creatine efflux activity involved dissipation by the mutations of
-  conserved charged amino acids such as Arg37, Asp65 and Asp299 in the transmembrane domains"].
+- Constitutive, non-exchange efflux in 293 cells [source: PMID:39792585 "In contrast to the permanent creatine efflux mediated by SLC16A12 and SLC16A9, SLC22A15 was, by default, completely inactive"].
+- pH: uptake rises with extracellular pH in oocytes [source: PMID:23578822 "Increasing pH correlated with increased creatine uptake"], while efflux from HEK293 cells [source: PMID:32249133 "was not affected by extracellular pH"]. No proton coupling has been shown.
+- Residues [source: PMID:32249133 "The creatine efflux activity involved dissipation by the mutations of conserved charged amino acids such as Arg37, Asp65 and Asp299 in the transmembrane domains"].
   These are Arg67, Asp95 and Asp329 of the canonical sequence (see numbering below).
 
 ## Second substrate: guanidinoacetate (contested, now supported by direct flux)
 
-- Against: [PMID:26376857 "functional studies in Xenopus oocytes revealed that MCT12 transports
-  creatine but not its precursor, guanidinoacetate"]. Full text: this was a competition assay
+- Against: [source: PMID:26376857 "functional studies in Xenopus oocytes revealed that MCT12 transports creatine but not its precursor, guanidinoacetate"]. Full text: this was a competition assay
   (unlabelled guanidinoacetate did not inhibit creatine uptake); labelled guanidinoacetate flux was
   not measured.
-- For: [PMID:32781157 "[14C]GAA uptake by the human and rat MCT12-expressing oocytes was
-  significantly higher than that by the water-injected oocytes"], [PMID:32781157 "exhibited
-  saturable kinetics with a Michaelis-Menten constant of 3.38 mM"], [PMID:32781157 "the efflux
-  transport of [14C]GAA from the human and rat MCT12-expressing oocytes was significantly higher
-  than that from the water-injected oocytes"], and in native cells [PMID:32781157 "[14C]GAA efflux
-  transport was significantly reduced by the transfection of MCT12-specific siRNAs"].
+- For: [source: PMID:32781157 "[14C]GAA uptake by the human and rat MCT12-expressing oocytes was significantly higher than that by the water-injected oocytes"], [source: PMID:32781157 "exhibited saturable kinetics with a Michaelis-Menten constant of 3.38 mM"], [source: PMID:32781157 "the efflux transport of [14C]GAA from the human and rat MCT12-expressing oocytes was significantly higher than that from the water-injected oocytes"], and in native cells [source: PMID:32781157 "[14C]GAA efflux transport was significantly reduced by the transfection of MCT12-specific siRNAs"].
 - In vivo both creatine and guanidinoacetate handling depend on the gene: human carriers
-  [PMID:26376857 "Patients with MCT12 mutation exhibited reduced plasma levels and increased
-  fractional excretion of guanidinoacetate, but normal creatine levels"]; rat knockout
-  [PMID:33459166 "Slc16a12 KO rats had lower plasma levels and increased absolute and fractional
-  urinary excretion of creatine and its precursor guanidinoacetate (GAA)"].
+  [source: PMID:26376857 "Patients with MCT12 mutation exhibited reduced plasma levels and increased fractional excretion of guanidinoacetate, but normal creatine levels"]; rat knockout
+  [source: PMID:33459166 "Slc16a12 KO rats had lower plasma levels and increased absolute and fractional urinary excretion of creatine and its precursor guanidinoacetate (GAA)"].
 - Judgement: direct labelled flux in both directions for the human protein outweighs a negative
   competition result at low competitor concentration, given the millimolar KM. Guanidinoacetate
   transport is treated as a second activity, lower affinity than creatine, with the caveat that
@@ -97,30 +71,20 @@ ornithine, phosphocreatine and creatinine).
 
 ## Where it acts
 
-- Plasma membrane of transfected cells [PMID:21778275 "the full-length protein was trafficked to
-  the plasma membrane (PM)"].
-- Kidney: [PMID:26376857 "we examined MCT12 in the kidney and found that it resides on basolateral
-  membranes of proximal tubules"]. Full text: the staining is of mouse kidney.
-- Liver (rat): [PMID:34075817 "both MCT9 and MCT12 were localized on the sinusoidal membrane of
-  the hepatocytes"], [PMID:34075817 "the contribution ratio of MCT12 in Cr efflux was calculated as
-  76.4%"].
-- Lens: [PMID:21778275 "MCT12 protein was detected in the lens epithelium and secondary fiber
-  cells at postnatal day 1"]. Full text: mouse lens, basolateral membrane of the epithelium.
-- Expression: [PMID:23578822 "SLC6A8 was predominantly found in brain, heart and muscle, while
-  SLC16A12 was more abundant in kidney and retina"]; absent from oligodendrocytes
-  [PMID:39792585 "The known creatine efflux transporters SLC16A12 and SLC16A9 [29, 30] are not
-  expressed in oligodendrocytes (see Results)"].
+- Plasma membrane of transfected cells [source: PMID:21778275 "the full-length protein was trafficked to the plasma membrane (PM)"].
+- Kidney: [source: PMID:26376857 "we examined MCT12 in the kidney and found that it resides on basolateral membranes of proximal tubules"]. Full text: the staining is of mouse kidney.
+- Liver (rat): [source: PMID:34075817 "both MCT9 and MCT12 were localized on the sinusoidal membrane of the hepatocytes"], [source: PMID:34075817 "the contribution ratio of MCT12 in Cr efflux was calculated as 76.4%"].
+- Lens: [source: PMID:21778275 "MCT12 protein was detected in the lens epithelium and secondary fiber cells at postnatal day 1"]. Full text: mouse lens, basolateral membrane of the epithelium.
+- Expression: [source: PMID:23578822 "SLC6A8 was predominantly found in brain, heart and muscle, while SLC16A12 was more abundant in kidney and retina"]; absent from oligodendrocytes
+  [source: PMID:39792585 "The known creatine efflux transporters SLC16A12 and SLC16A9 [29, 30] are not expressed in oligodendrocytes (see Results)"].
 
 ## Basigin (CD147) dependence
 
-[PMID:21778275 "MCT12 was identified as another MCT isoform that requires CD147 for trafficking to
-the cell surface"]. Full text: co-immunoprecipitation in both directions from HEK-293 lysates and
+[source: PMID:21778275 "MCT12 was identified as another MCT isoform that requires CD147 for trafficking to the cell surface"]. Full text: co-immunoprecipitation in both directions from HEK-293 lysates and
 loss of MCT12-GFP on CD147 knockdown, with lysosomal degradation. No binary interaction assay, and
 no basigin isoform is identified in the paper. UniProt's "Interacts with isoform 2 of BSG"
 therefore states more than the cited paper shows; recorded as a `CHECK` source defect. Variant
-rescue: [PMID:29088427 "Abnormal creatine transport of mutations in monocarboxylate transporter
-12 (MCT12) found in patients with age-related cataract can be partially rescued by exogenous
-chaperone CD147"].
+rescue: "Abnormal creatine transport of mutations in monocarboxylate transporter 12 (MCT12) found in patients with age-related cataract can be partially rescued by exogenous chaperone CD147" (PMID:29088427).
 
 The feature map (`SLC16A12-bioinformatics/RESULTS.md`) adds a homology argument: 14 of the 18
 MCT1 residues that contact basigin in PDB 6LZ0 are identical in MCT12, on TM6.
@@ -131,10 +95,8 @@ Kidney proximal tubule makes guanidinoacetate (GATM) and liver methylates it to 
 consuming tissues take creatine up through SLC6A8. MCT12 is the equilibrative exit step:
 guanidinoacetate and reabsorbed creatine leave the proximal tubule cell across the basolateral
 membrane, and creatine leaves the hepatocyte across the sinusoidal membrane
-[PMID:34921896 "Monocarboxylate transporter 12 (MCT12/SLC16A12) functions as an efflux
-transporter for Cr and GAA, and contributes to the process of Cr biosynthesis"]. Loss of the exit
-step shows as urinary wasting [PMID:33459166 "Slc16a12 in the basolateral membrane of the proximal
-tubule is critical for the reabsorption of creatine and GAA"].
+[source: PMID:34921896 "Monocarboxylate transporter 12 (MCT12/SLC16A12) functions as an efflux transporter for Cr and GAA, and contributes to the process of Cr biosynthesis"]. Loss of the exit
+step shows as urinary wasting [source: PMID:33459166 "Slc16a12 in the basolateral membrane of the proximal tubule is critical for the reabsorption of creatine and GAA"].
 
 No `NEW` process row is proposed for renal absorption or creatine biosynthesis. The transporter
 does carry out a step of reabsorption, but the direct evidence is the rat knockout, the human
@@ -146,36 +108,23 @@ biosynthesis term names the enzymes; moving the intermediate between organs is n
 
 ## Disease: what is and is not attributable to SLC16A12
 
-- The family: [PMID:18304496 "In a Swiss family with autosomal dominant juvenile cataract,
-  microcornea, and renal glucosuria, we have identified a nonsense mutation in a member of the
-  carboxylic acid transporter family SLC16"].
-- Glucosuria is not caused by the SLC16A12 variant: [PMID:26376857 "Whereas the MCT12 mutation
-  cosegregated with the eye phenotype, poor correlation with the glucosuria phenotype did not
-  support a pathogenic role of the mutation in the kidney"]; a second variant, SLC5A2 p.A89T,
+- The family: [source: PMID:18304496 "In a Swiss family with autosomal dominant juvenile cataract, microcornea, and renal glucosuria, we have identified a nonsense mutation in a member of the carboxylic acid transporter family SLC16"].
+- Glucosuria is not caused by the SLC16A12 variant: [source: PMID:26376857 "Whereas the MCT12 mutation cosegregated with the eye phenotype, poor correlation with the glucosuria phenotype did not support a pathogenic role of the mutation in the kidney"]; a second variant, SLC5A2 p.A89T,
   segregates with it (abstract of PMID:26376857). Full text of PMID:33459166: neither heterozygous
   nor knockout rats excrete more glucose.
 - Mechanism of dominance is unresolved. The truncated protein is retained in the ER and does not
-  trap the wild type [PMID:21778275 "the truncated protein was retained in the endoplasmic
-  reticulum (ER) whereas full-length MCT12 was trafficked to the PM"]; complete loss gives no eye
-  phenotype in the rat [PMID:21778275 "In the Slc16a12(TKO) rat, complete loss of MCT12 did not
-  result in any detectable ocular phenotype"]; the authors conclude [PMID:21778275 "These data
-  support a model whereby the SLC16A12 (c.643C>T) mutation causes juvenile cataract by a defect in
-  protein trafficking rather than by haploinsufficiency"]. Full text: no ER-stress or unfolded
+  trap the wild type [PMID:21778275; quoted from the paper, not in our copy: the truncated protein was retained in the endoplasmic reticulum (ER) whereas full-length MCT12 was trafficked to the PM]; complete loss gives no eye
+  phenotype in the rat [source: PMID:21778275 "In the Slc16a12(TKO) rat, complete loss of MCT12 did not result in any detectable ocular phenotype"]; the authors conclude [source: PMID:21778275 "These data support a model whereby the SLC16A12 (c.643C>T) mutation causes juvenile cataract by a defect in protein trafficking rather than by haploinsufficiency"]. Full text: no ER-stress or unfolded
   protein response marker was measured, and the paper states that the truncated protein does not
   act as a dominant negative in their co-expression assay. The kidney papers nevertheless infer a
-  dominant-negative effect because heterozygous rats are normal [PMID:33459166 "Our data suggest a
-  dominant-negative mechanism underlying the phenotype of humans affected by the heterozygous
-  SLC16A12 mutation"]. So: haploinsufficiency is argued against by the rat data in eye and kidney;
+  dominant-negative effect because heterozygous rats are normal [source: PMID:33459166 "Our data suggest a dominant-negative mechanism underlying the phenotype of humans affected by the heterozygous SLC16A12 mutation"]. So: haploinsufficiency is argued against by the rat data in eye and kidney;
   a toxic effect of the retained truncated protein is the lens hypothesis but is unmeasured; a
   dominant-negative effect is inferred in kidney and was tested and not seen in cultured cells.
 - Age-related cataract: rare heterozygous missense variants with reduced transport
-  [PMID:23578822 "A non-synonymous alteration in MCT12 (p.G407S) found in a patient with
-  age-related cataract (ARC) leads to a significant reduction of creatine transport"],
-  [PMID:29088427 "Four variants (p.Ser158Pro, p.Gly205Val, p.Pro395Gln and p.Ser453Arg) displayed
-  severe reduction in both model systems"]. These are functional effects of rare variants, not a
+  [source: PMID:23578822 "A non-synonymous alteration in MCT12 (p.G407S) found in a patient with age-related cataract (ARC) leads to a significant reduction of creatine transport"],
+  [source: PMID:29088427 "Four variants (p.Ser158Pro, p.Gly205Val, p.Pro395Gln and p.Ser453Arg) displayed severe reduction in both model systems"]. These are functional effects of rare variants, not a
   demonstrated causal link to cataract. A 5'UTR haplotype is also reported
-  [PMID:20181839 "Sequences within the 5'UTR modulate translational efficiency with pathogenic
-  consequences"].
+  [source: PMID:20181839 "Sequences within the 5'UTR modulate translational efficiency with pathogenic consequences"].
 
 ## Residue numbering (checked against the sequence; see the bioinformatics folder)
 
@@ -190,12 +139,11 @@ clone a 486-residue protein. Nucleotide naming of the family variant differs bet
 ## Existing annotations: points that needed a decision
 
 - `GO:0005308` IDA from PMID:31784090: the paper is about MCT9, but its abstract names MCT12 as
-  assayed [PMID:31784090 "A cis-inhibition assay of hMCT9-and hMCT12-mediated creatine transport"],
+  assayed [source: PMID:31784090 "A cis-inhibition assay of hMCT9-and hMCT12-mediated creatine transport"],
   and UniProt takes a KM of 0.32 mM for MCT12 from it. Accepted.
 - `GO:0046449` creatinine metabolic process (Ensembl Compara transfer from rat): creatinine forms
   non-enzymatically from creatine and phosphocreatine; the knockout phenotype
-  [PMID:33459166 "Slc16a12 KO rats displayed lower plasma and urinary creatinine levels, but the
-  glomerular filtration rate was normal"] follows from the lower creatine pool, and creatinine is
+  [source: PMID:33459166 "Slc16a12 KO rats displayed lower plasma and urinary creatinine levels, but the glomerular filtration rate was normal"] follows from the lower creatine pool, and creatinine is
   not a substrate or competitor (PMID:23578822 abstract). Marked as over-annotated.
 - `GO:0150104` transport across blood-brain barrier (NAS, PMID:30280653): see the end of this
   file.
@@ -229,10 +177,7 @@ The sentence is recorded on the row as `supporting_text_fulltext` with an open
 
 The one study of MCT12 at a brain barrier concerns the blood-cerebrospinal fluid barrier, in rat
 (found late, on the PR reviewer's prompt to look for brain-barrier work by the same group):
-[PMID:35658878 "Immunohistochemical staining revealed that MCT12-derived signals merged with those
-of the marker protein at the apical membrane of CPxEpic, suggesting that MCT12 is localized on the
-apical membrane of CPxEpic"], [PMID:35658878 "Creatine release from TR-CSFB3 cells decreased
-following MCT12 knockdown"]. Choroid plexus epithelial cells take up guanidinoacetate from the
+[source: PMID:35658878 "Immunohistochemical staining revealed that MCT12-derived signals merged with those of the marker protein at the apical membrane of CPxEpic, suggesting that MCT12 is localized on the apical membrane of CPxEpic"], [source: PMID:35658878 "Creatine release from TR-CSFB3 cells decreased following MCT12 knockdown"]. Choroid plexus epithelial cells take up guanidinoacetate from the
 cerebrospinal fluid, methylate it and release the creatine back through MCT12. This is the same
 producing-cell exit role as in liver and kidney, it is not transport across the blood-brain
 barrier, and it shows that the carrier is apical in this epithelium, so "basolateral" describes

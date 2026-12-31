@@ -16,25 +16,18 @@ abstract-only) and the UniProt record (`ilvN-uniprot.txt`).
   UniProt REST API during this review; P0DP89 is the K-12 pseudogene
   fragment). This is why valine inhibits growth of wild-type K-12.
 - AHAS I is apparently restricted to enterobacteria and differs from the other
-  isozymes [PMID:16326011 "AHAS I is an isozyme of acetohydroxyacid synthase
-  which is apparently unique to enterobacteria."]; it lacks the preference for
-  forming acetohydroxybutyrate [PMID:16326011 "the absence of a preference for
-  forming acetohydroxybutyrate"].
+  isozymes [source: PMID:16326011 "AHAS I is an isozyme of acetohydroxyacid synthase which is apparently unique to enterobacteria."]; it lacks the preference for
+  forming acetohydroxybutyrate [source: PMID:16326011 "the absence of a preference for forming acetohydroxybutyrate"].
 
 ## IlvN is the small, regulatory subunit
 
 - Purified AHAS I contains a 60 kDa and a 9.5 kDa polypeptide in constant 1:1
   proportion with activity, co-immunoprecipitated by anti-large-subunit serum
-  [PMID:6360995 "These two polypeptides were present in constant proportion to
-  each other and to enzyme activity."].
+  [source: PMID:6360995 "These two polypeptides were present in constant proportion to each other and to enzyme activity."].
 - IlvN binds the catalytic subunit IlvB near the FAD site and activates the
-  enzyme [PMID:18193896 title "Escherichia coli ilvN interacts with the FAD
-  binding domain of ilvB and activates the AHAS I enzyme."; "NMR chemical
-  shift mapping methods show that ilvN binds close to the FAD binding site in
-  ilvBbeta"].
+  enzyme "Escherichia coli ilvN interacts with the FAD binding domain of ilvB and activates the AHAS I enzyme." (PMID:18193896) (title) [source: PMID:18193896 "NMR chemical shift mapping methods show that ilvN binds close to the FAD binding site in ilvBbeta"].
 - Holoenzyme reconstituted from purified IlvB and IlvN shows cooperative
-  valine feedback inhibition [PMID:16326011 "Unlike other AHASs, AHAS I
-  demonstrates cooperative feedback inhibition by valine"].
+  valine feedback inhibition [source: PMID:16326011 "Unlike other AHASs, AHAS I demonstrates cooperative feedback inhibition by valine"].
 - IlvN is 96 aa, a single ACT domain (PROSITE PS51671, Pfam PF22629,
   NCBIfam NF006036 ilvN); crystal structures 5YPP etc.
 

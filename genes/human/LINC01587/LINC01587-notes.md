@@ -14,9 +14,7 @@
 ### Evidence behind the GOA row
 - GO:0007399 nervous system development, TAS (ProtInc), PMID:9016955. The paper is a
   fluorescent differential-display method paper: clones differentially expressed during
-  retinoic-acid differentiation of SH-SY5Y neuroblastoma cells [PMID:9016955 "we analyzed
-  the gene expression profile in the retinoic acid-induced differentiation of a human
-  neuroblastoma cell line SH-SY5Y"]. Abstract-only in cache. An expression change during
+  retinoic-acid differentiation of SH-SY5Y neuroblastoma cells [source: PMID:9016955 "we analyzed the gene expression profile in the retinoic acid-induced differentiation of a human neuroblastoma cell line SH-SY5Y"]. Abstract-only in cache. An expression change during
   differentiation is not participation in nervous system development, and the paper did not
   study the protein.
 - PubMed "LINC01587 OR C4orf6" gave nothing functional (checked 2026-10-08).

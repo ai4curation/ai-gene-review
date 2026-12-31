@@ -6,20 +6,20 @@
   retinylidene. Downstream of OPN1LW in the X-linked tandem array; the array often carries
   further M copies, which UniProt keeps as separate entries (OPN1MW2, OPN1MW3). All rows here
   are on P04001. Only the first two genes of the array are expressed
-  [PMID:10319869 "the green-red hybrid gene will only cause deutan defects when it occupies the second position of the pigment gene array"].
+  [source: PMID:10319869 "the green-red hybrid gene will only cause deutan defects when it occupies the second position of the pigment gene array"].
 - One row (ISS from P04000) transfers activity from the L opsin, which differs at 15 of 364
   residues [PMID:8185948]; that is merged paralog evidence and is said so on the row.
 
 ## What was assayed
 
 - Pigment: human green opsin in COS-7 cells regenerates with 11-cis-retinal, lambda max 530 nm
-  [PMID:12051694 "The normal red and green opsins showed absorbance spectra with lambda(max) of 560 and 530 nm, respectively"].
-  Native human green cone outer segments 531 nm [PMID:6140680 "green cones, 530.8 +/- 3.5 nm"].
+  [source: PMID:12051694 "The normal red and green opsins showed absorbance spectra with lambda(max) of 560 and 530 nm, respectively"].
+  Native human green cone outer segments 531 nm [source: PMID:6140680 "green cones, 530.8 +/- 3.5 nm"].
 - Transducin activation and phosphorylation: PMID:15773913 used intact ground squirrel and pig
   retinas; "recombinant M opsin" activated G(t) and lost activity when phosphorylated. The
   abstract does not say which species the recombinant opsin was, so the IDA rows on the human
   protein rest on mammalian M opsin, probably non-human. Function is conserved; accepted.
-- Dimer: human green opsin expressed in Sf9 cells, H/D exchange MS [PMID:28402104 "green cone opsin exists as a dimer in both dark (inactive) and bleached (active) states"].
+- Dimer: human green opsin expressed in Sf9 cells, H/D exchange MS [source: PMID:28402104 "green cone opsin exists as a dimer in both dark (inactive) and bleached (active) states"].
 - Disease: C203R in green genes with deuteranomaly [PMID:1302020]; N94K, R330Q deutan
   [PMID:12051694]; W177R in LW and MW genes misfolds and causes cone dystrophy XLCOD5
   [PMID:20579627].

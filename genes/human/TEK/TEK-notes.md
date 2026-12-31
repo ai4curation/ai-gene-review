@@ -12,22 +12,16 @@ structures, signalling outputs and disease genetics of TEK.
 ## Key facts with provenance
 
 - TEK is an endothelial receptor tyrosine kinase; ANGPT1 is its activating ligand
-  [PMID:8980223 "Although Angiopoietin-1 binds and induces the tyrosine
-  phosphorylation of TIE2, it does not directly promote the growth of cultured
-  endothelial cells."].
+  [source: PMID:8980223 "Although Angiopoietin-1 binds and induces the tyrosine phosphorylation of TIE2, it does not directly promote the growth of cultured endothelial cells."].
 - ANGPT2 is context dependent: an agonist when ANGPT1 is absent and an antagonist of
-  ANGPT1 when it is present [PMID:19223473 "Here we show that Ang2 functions as an
-  agonist when Ang1 is absent but as a dose-dependent antagonist when Ang1 is
-  present."]. TIE1 association with TEK decides whether ANGPT2 acts as agonist
+  ANGPT1 when it is present [source: PMID:19223473 "Here we show that Ang2 functions as an agonist when Ang1 is absent but as a dose-dependent antagonist when Ang1 is present."]. TIE1 association with TEK decides whether ANGPT2 acts as agonist
   [PMID:22342979; PMID:17054925]. ANGPT4 (human) is an agonist [PMID:15284220].
 - Structure: ANGPT2 binds the tip of the TEK Ig/EGF arrowhead, and all angiopoietins
   are thought to bind the same way [PMID:16732286].
 - Location-dependent signalling: ANGPT1 bridges TEK in trans at cell-cell contacts
   (with VE-PTP, AKT, quiescence) or locates TEK at cell-matrix contacts (ERK,
   migration) [PMID:18425120; PMID:18425119].
-- VE-PTP (PTPRB) associates with and restrains TEK [PMID:19451274 "Vascular
-  endothelial protein tyrosine phosphatase (VE-PTP) is an endothelial-specific
-  receptor-type tyrosine phosphatase that associates with Tie-2 and VE-cadherin."].
+- VE-PTP (PTPRB) associates with and restrains TEK [source: PMID:19451274 "Vascular endothelial protein tyrosine phosphatase (VE-PTP) is an endothelial-specific receptor-type tyrosine phosphatase that associates with Tie-2 and VE-cadherin."].
 - Disease: activating germline and somatic TEK mutations cause venous malformations
   [PMID:8980225; PMID:19079259]; loss-of-function variants cause primary congenital
   glaucoma via Schlemm's canal hypoplasia [PMID:27270174].

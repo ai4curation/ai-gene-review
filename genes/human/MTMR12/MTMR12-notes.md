@@ -22,14 +22,14 @@ the UniProt record, the Reactome entries, and the PANTHER/PAINT data for PTHR108
 
 ## Literature
 
-- [PMID:11504939 "insect cell-expressed 3-PAP recombinant protein was catalytically inactive"]
+- [source: PMID:11504939 "insect cell-expressed 3-PAP recombinant protein was catalytically inactive"]
   Human 3-PAP (MTMR12) cloned; recombinant protein inactive, but immunoprecipitates from
   platelet cytosol carry PtdIns(3)P 3-phosphatase activity (abstract only cached).
-- [PMID:12847286 "studies 3-PAP coimmunoprecipitated with MTM1 and MTMR2 but not MTMR6"]
+- [source: PMID:12847286 "studies 3-PAP coimmunoprecipitated with MTM1 and MTMR2 but not MTMR6"]
   Human cells (K562, COS-7). Endogenous 3-PAP co-purifies MTM1 (mass spec). 3-PAP localizes to
   cytosolic punctate vesicles; coexpression relocates MTM1 from plasma membrane to cytosol.
   Region 449-558 (absent in isoform 3, "3-PAPdeltaSID") needed for MTM1 association.
-- [PMID:23818870 "MTM1-GST protein pulled down MTMR12-B10 protein whereas no interaction was observed with the GST alone"]
+- [source: PMID:23818870 "MTM1-GST protein pulled down MTMR12-B10 protein whereas no interaction was observed with the GST alone"]
   Direct binding (human proteins, in vitro). Endogenous Mtm1-Mtmr12 co-IP from mouse muscle;
   co-localization at triads and partial with RyR (SR marker) in mouse muscle. Mtmr12 siRNA in
   mouse C2C12 lowers MTM1 protein; zebrafish morphants lose myotubularin protein; human MTMR12

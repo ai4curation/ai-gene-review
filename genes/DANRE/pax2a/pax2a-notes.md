@@ -48,8 +48,7 @@ Module context: zebrafish inner ear and lateral line sensory organ development. 
 - Maintenance of midbrain identity: "the genetic program controlled by Pax2.1 is not only involved in initiating but also
   in maintaining the identity of midbrain and isthmus cells" [PMID:14579372].
 - Secondary hindbrain effects (raphe serotonergic neurons, locus coeruleus) follow from loss of MHB Fgf8
-  [PMID:15281067 "Both 5HT-IR and tphR expression in the hindbrain are reduced in noi−/− embryos"; PMID:10595509
-  "its expression there is dependent on FGF8 from the mid/hindbrain boundary"].
+  [source: PMID:15281067 "Both 5HT-IR and tphR expression in the hindbrain are reduced in noi−/− embryos"] [source: PMID:10595509 "its expression there is dependent on FGF8 from the mid/hindbrain boundary"].
 
 ## Inner ear and epibranchial placodes
 
@@ -68,8 +67,7 @@ Module context: zebrafish inner ear and lateral line sensory organ development. 
 - Maculae: "Otic expression of pax5 requires pax2a and fgf3, mutations in which cause vestibular defects"
   [PMID:17013878]; utricular (pax5) and saccular (pou3f3b) markers "were lost in pax2a-/- mutants" and "Maintenance of
   pax2a expression requires Fgf, Hh and Pax2a itself" [PMID:37171017]; utricular hair cells are lost progressively in
-  pax2a mutants [PMID:39332789 "The phenotype is far more severe in pax2a-/- mutants and is progressive, resulting in
-  loss of large swaths of the utricular hair cells by 82 hpf"].
+  pax2a mutants [source: PMID:39332789 "The phenotype is far more severe in pax2a-/- mutants and is progressive, resulting in loss of large swaths of the utricular hair cells by 82 hpf"].
 - Sensory versus neural patterning of the otic vesicle: "pax2a, sp5a and sp5l are critical for mediating Fgf and Wnt
   signaling to promote spatially localized sensory and neural development" [PMID:36244503].
 - Lateral line: no pax2a functional paper on neuromasts was found in this search; no lateral line annotation is

@@ -11,11 +11,11 @@ family review, the paralog review `genes/ECOLI/moeB`, and cached publications (m
 
 ## Function
 
-- ThiS adenylation [PMID:9632726 "ThiF catalyzes the adenylation by ATP of the carboxyl-terminal glycine of ThiS."].
-- Sequence after adenylation [PMID:16388576 "ThiF catalyzes the adenylation of the carboxy terminus of ThiS and the subsequent displacement of AMP catalyzed by ThiI-persulfide to give a ThiS-ThiI acyl disulfide. Disulfide interchange, involving Cys184 on ThiF, then generates the ThiS-ThiF acyl disulfide, which functions as the sulfur donor for thiazole formation."].
-- Cys184 conjugate is an acyl-disulfide, not a thioester [PMID:11438688 "This ThiF/ThiS conjugate is the first characterized example of a unique acyldisulfide intermediate in a biosynthetic system."]. C184S does not support growth.
+- ThiS adenylation [source: PMID:9632726 "ThiF catalyzes the adenylation by ATP of the carboxyl-terminal glycine of ThiS."].
+- Sequence after adenylation [source: PMID:16388576 "ThiF catalyzes the adenylation of the carboxy terminus of ThiS and the subsequent displacement of AMP catalyzed by ThiI-persulfide to give a ThiS-ThiI acyl disulfide. Disulfide interchange, involving Cys184 on ThiF, then generates the ThiS-ThiF acyl disulfide, which functions as the sulfur donor for thiazole formation."].
+- Cys184 conjugate is an acyl-disulfide, not a thioester [source: PMID:11438688 "This ThiF/ThiS conjugate is the first characterized example of a unique acyldisulfide intermediate in a biosynthetic system."]. C184S does not support growth.
 - Structural zinc, homodimer (UniProt COFACTOR/SUBUNIT, PMID:15896804, PMID:16388576).
-- thiF mutants need thiazole [PMID:8432721 "The thiE, thiF, thiG, and thiH gene products are required for synthesis of the thiazole."].
+- thiF mutants need thiazole [source: PMID:8432721 "The thiE, thiF, thiG, and thiH gene products are required for synthesis of the thiazole."].
 
 ## GO term choice
 

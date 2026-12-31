@@ -39,15 +39,15 @@ is falsifiable, and it is false.
 **Four independent lines say so.**
 
 *Explicit statement in the primary structural literature.*
-[PMID:20927107 "Blood pressure is critically controlled by angiotensins, which are vasopressor peptides specifically released by the enzyme renin from the tail of angiotensinogen-a non-inhibitory member of the serpin family of protease inhibitors."]
+[source: PMID:20927107 "Blood pressure is critically controlled by angiotensins, which are vasopressor peptides specifically released by the enzyme renin from the tail of angiotensinogen-a non-inhibitory member of the serpin family of protease inhibitors."]
 
 *Structural demonstration that the inhibitory mechanism is absent.* Serpins
 inhibit by cleaving at the reactive centre loop and undergoing a stressed-to-relaxed
 transition that traps the protease. Yan et al. crystallised loop-cleaved AGT
 specifically to test this:
-[PMID:30563843 "To confirm conclusions from biochemical experiments that cleavage of the reactive center loop of AGT does not trigger the stressed-to-relaxed (S-to-R) transition characteristic of inhibitory serpins, we solved the structure of AGT cleaved by thermolysin treatment and compared it with that of intact AGT."]
+[source: PMID:30563843 "To confirm conclusions from biochemical experiments that cleavage of the reactive center loop of AGT does not trigger the stressed-to-relaxed (S-to-R) transition characteristic of inhibitory serpins, we solved the structure of AGT cleaved by thermolysin treatment and compared it with that of intact AGT."]
 and, in the discussion,
-[PMID:30563843 "In contrast, it has been shown that AGT has lost the ability to undergo this typical serpin S-to-R transition (29), confirmed here by our structure of loop-cleaved AGT, so it was very puzzling why the serpin framework was selected in the course of evolution as an angiotensin carrier."]
+[source: PMID:30563843 "In contrast, it has been shown that AGT has lost the ability to undergo this typical serpin S-to-R transition (29), confirmed here by our structure of loop-cleaved AGT, so it was very puzzling why the serpin framework was selected in the course of evolution as an angiotensin carrier."]
 
 *Sequence features* (`AGT-bioinformatics/serpin_inhibitory.py`, 19-serpin panel).
 UniProt annotates a `SITE` "Reactive bond" for 10 of the 12 inhibitors in the
@@ -95,7 +95,7 @@ function; the gene-level signatures produce the right process.
 
 The TAS copy is the origin story. It cites a 1988 mouse gene-cloning paper whose
 own words are careful and hedged:
-[PMID:3397061 "Because angiotensinogen is homologous to other members of the serine protease inhibitor family, we aligned the putative reactive center of angiotensinogens from various species."]
+[source: PMID:3397061 "Because angiotensinogen is homologous to other members of the serine protease inhibitor family, we aligned the putative reactive center of angiotensinogens from various species."]
 — *homologous*, *putative reactive center*, an alignment. The same abstract then
 says the human site differs from the rodent one. A sequence-similarity
 observation became a molecular function annotation.
@@ -106,13 +106,13 @@ The layer-1 biology is genuinely interesting and entirely absent from GOA.
 
 **AGT is not a passive substrate.** The renin cleavage site is buried and has to
 be released by a conformational change:
-[PMID:20927107 "The 63-residue amino-terminal tail of angiotensinogen is seen as an ordered superstructure, anchored by two new helices, and with the renin-cleavage site, Leu10-Val11 in humans, held in an inaccessibly buried position."]
+[source: PMID:20927107 "The 63-residue amino-terminal tail of angiotensinogen is seen as an ordered superstructure, anchored by two new helices, and with the renin-cleavage site, Leu10-Val11 in humans, held in an inaccessibly buried position."]
 The renin complex is not a simple active-site encounter:
-[PMID:20927107 "In addition to the predicted7,8 intimate interaction between the N-terminal substrate (angiotensin I) region of angiotensinogen and the active site cleft of renin there is a substantial contact surface of 670Å2 between the bodies of the two proteins, primarily hydrophobic in nature."]
+[source: PMID:20927107 "In addition to the predicted7,8 intimate interaction between the N-terminal substrate (angiotensin I) region of angiotensinogen and the active site cleft of renin there is a substantial contact surface of 670Å2 between the bodies of the two proteins, primarily hydrophobic in nature."]
 Yan et al. worked out the mechanism and showed the specificity determinants sit
 outside renin's catalytic cleft:
-[PMID:30563843 "These structures revealed that AGT undergoes profound conformational changes and binds renin through a tail-into-mouth allosteric mechanism that inserts the N terminus into a pocket equivalent to a hormone-binding site on other serpins."]
-[PMID:30563843 "Mutagenesis and kinetic analyses confirmed that renin-mediated production of angiotensin I is controlled by interactions of amino acid residues and glycan components outside renin's active-site cleft."]
+[source: PMID:30563843 "These structures revealed that AGT undergoes profound conformational changes and binds renin through a tail-into-mouth allosteric mechanism that inserts the N terminus into a pocket equivalent to a hormone-binding site on other serpins."]
+[source: PMID:30563843 "Mutagenesis and kinetic analyses confirmed that renin-mediated production of angiotensin I is controlled by interactions of amino acid residues and glycan components outside renin's active-site cleft."]
 
 That is a real molecular function of the precursor and it is currently recorded
 only as bare `protein binding`. **`GO:0002020 protease binding`** is the
@@ -171,9 +171,9 @@ exactly the part it does not do.
 so proposing both would have been redundant even on its own terms.
 
 The perturbation data cited in support — knockout removing the product,
-[PMID:7989296 "These mice do not produce angiotensinogen in the liver, resulting in the complete loss of plasma immunoreactive angiotensin I."]
+[source: PMID:7989296 "These mice do not produce angiotensinogen in the liver, resulting in the complete loss of plasma immunoreactive angiotensin I."]
 and AAV re-expression restoring it,
-[PMID:25691624 "High plasma renin concentrations in hepAGT-/- mice were suppressed equally by both forms of AGT, which were accompanied by comparable increases of plasma AngII concentrations similar to hepAGT+/+ mice."]
+[source: PMID:25691624 "High plasma renin concentrations in hepAGT-/- mice were suppressed equally by both forms of AGT, which were accompanied by comparable increases of plasma AngII concentrations similar to hepAGT+/+ mice."]
 — is real, but it establishes that angiotensinogen is *necessary* for angiotensin
 production, which is what being the substrate means. Necessity is not
 participation; every one of the prohormones above would pass the same test.
@@ -219,10 +219,10 @@ needs to be added to AGT.
 UniProt records `DISULFID 42..162` (mature Cys18–Cys138) and Zhou et al. built a
 model on it: the bridge is labile, plasma holds a ~40:60 reduced:oxidised
 mixture, and the oxidised form binds receptor-bound renin better
-[PMID:20927107 "the prorenin receptor whilst having little effect on the reduced form gives a 4-fold increase in the renin-binding affinity (Km) of the oxidised form, with a consequent 4-fold increase in the catalytic release of angiotensin"].
+[source: PMID:20927107 "the prorenin receptor whilst having little effect on the reduced form gives a 4-fold increase in the renin-binding affinity (Km) of the oxidised form, with a consequent 4-fold increase in the catalytic release of angiotensin"].
 It is a beautiful mechanism and I nearly proposed a GO term for it. Then I found
 the in vivo test, which affinage did not surface:
-[PMID:25691624 "These data indicate that the Cys18-Cys137 disulfide bond in AGT is dispensable for AngII production and AngII-dependent functions in mice."]
+[source: PMID:25691624 "These data indicate that the Cys18-Cys137 disulfide bond in AGT is dispensable for AngII production and AngII-dependent functions in mice."]
 Cys→Ser mutants delivered by AAV into hepatocyte-specific Agt-null mice gave
 equivalent plasma Ang II, systolic blood pressure and atherosclerotic lesion
 size. So the structural observation stands but the physiological claim is
@@ -231,7 +231,7 @@ gap instead.
 
 The M235T variant is worth one line because it is so often mis-told. The
 structure places it away from the functional sites:
-[PMID:20927107 "This strengthens previous deductions5,6 that the predisposition to hypertension results from the small increase in concentration of the polymorphic angiotensinogen rather than a change in its function."]
+[source: PMID:20927107 "This strengthens previous deductions5,6 that the predisposition to hypertension results from the small increase in concentration of the polymorphic angiotensinogen rather than a change in its function."]
 Concentration, not function — which is also why `GO:0007267 cell-cell signaling`
 TAS from the preeclampsia association paper (PMID:8513325) is not a real
 functional annotation.
@@ -245,7 +245,7 @@ could not read.
 has the sign backwards.** The model is dTGR — rats carrying human renin *and*
 human angiotensinogen, which is why the row is correctly coded IGI with
 `UniProtKB:P00797`. The result:
-[PMID:17416596 "Left-ventricular mRNA expression of potassium channel subunit Kv4.3 and gap-junction protein connexin 43 were significantly reduced in dTGR compared with Los-treated dTGR and SD."]
+[source: PMID:17416596 "Left-ventricular mRNA expression of potassium channel subunit Kv4.3 and gap-junction protein connexin 43 were significantly reduced in dTGR compared with Los-treated dTGR and SD."]
 Connexin 43 goes **down** when the human RAS transgenes are active. MODIFIED to
 `GO:1903597 negative regulation of gap junction assembly`.
 
@@ -253,10 +253,10 @@ Connexin 43 goes **down** when the human RAS transgenes are active. MODIFIED to
 own paper.** The definition is "The function that stimulates a cell to grow or
 proliferate". The cited study is an AT2-receptor intracellular-loop mutagenesis
 in PC12 cells, and what it measures is
-[PMID:10406457 "Deletion of residues 240-244 within the intermediate portion of the i3 loop resulted in a complete loss of AT2-mediated apoptosis, inhibition of extracellular signal-regulated kinases (ERK), and SHP-1 activation."]
+[source: PMID:10406457 "Deletion of residues 240-244 within the intermediate portion of the i3 loop resulted in a complete loss of AT2-mediated apoptosis, inhibition of extracellular signal-regulated kinases (ERK), and SHP-1 activation."]
 — apoptosis and ERK *inhibition*. A second AGT-cited paper independently reports
 no proliferative effect in its own system:
-[PMID:15652490 "Moreover, Ang II induces a time- and dose-dependent augmentation in cell migration, but does not affect HUVEC proliferation."]
+[source: PMID:15652490 "Moreover, Ang II induces a time- and dose-dependent augmentation in cell migration, but does not affect HUVEC proliferation."]
 Marked over-annotated rather than removed, because Ang II is genuinely mitogenic
 for vascular smooth muscle via AT1 — the term is not absurd, this citation just
 does not support it.
@@ -265,7 +265,7 @@ does not support it.
 autoantibody biomarker study.** The full text is cached and complete. It reports
 that anti-angiotensinogen autoantibody titres are raised in chronic kidney
 disease, and it explicitly cannot say what the antibodies even bind:
-[PMID:21183621 "We cannot distinguish whether these auto-Ab are targeting angiotensinogen or angiotensin I, as cross-reactivity in antibodies against these two antigens has been described ( 33 )."]
+[source: PMID:21183621 "We cannot distinguish whether these auto-Ab are targeting angiotensinogen or angiotensin I, as cross-reactivity in antibodies against these two antigens has been described ( 33 )."]
 There is no renal-process experiment in it. AGT's genuine renal biology is
 already carried by `GO:0002019` and `GO:0035813`.
 
@@ -410,7 +410,7 @@ claim in this review.
   case; the metric is only diagnostic for the yeast two-hybrid rows, and
   `RESULTS.md` says so.
 - **I did not claim the serpin fold is degraded.** It is not:
-  [PMID:20927107 "Although angiotensinogen has only 22% sequence identity to its closest relatives amongst other serpins3, it substantially retains the typical serpin fold"].
+  [source: PMID:20927107 "Although angiotensinogen has only 22% sequence identity to its closest relatives amongst other serpins3, it substantially retains the typical serpin fold"].
   The fold is intact; the *mechanism* is not. Those are different claims and the
   review only makes the second.
 

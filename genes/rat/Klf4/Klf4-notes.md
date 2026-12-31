@@ -16,8 +16,7 @@
   General DNA-binding / TF rows are MODIFY to these terms.
 - `GO:0035014 phosphatidylinositol 3-kinase regulator activity` (IMP, PMID:19531492):
   REMOVE. The paper's own abstract attributes the PI3K effect to transcriptional
-  repression of RARalpha and PDGFRbeta [PMID:19531492 "Klf4 inhibits RAR alpha and PDGFR
-  beta expression while blocking PI3K and ERK signaling"], so KLF4 has no regulator
+  repression of RARalpha and PDGFRbeta [source: PMID:19531492 "Klf4 inhibits RAR alpha and PDGFR beta expression while blocking PI3K and ERK signaling"], so KLF4 has no regulator
   activity on PI3K itself; the BP row (negative regulation of PI3K/PKB signalling) is kept
   as non-core. Flagged for expert check (full text not cached).
 - `GO:0060070 canonical Wnt signaling pathway`: MODIFY to negative regulation

@@ -6,9 +6,9 @@ Review based on cached GOA-cited publications, the UniProt entry, the rat Hspa5 
 
 ## Key findings
 - ATP-dependent Hsp70 cycle structurally characterized for human BiP
-  [PMID:26655470 "ATP binding allosterically accelerates polypeptide binding and release."]
-- Represses PERK [PMID:11907036 "this ER chaperone serves as a repressor of PEK activity"] and IRE1alpha
-  [PMID:19538957 "the regulation of mammalian IRE1alpha strongly depends on the dissociation of BiP."]
+  [source: PMID:26655470 "ATP binding allosterically accelerates polypeptide binding and release."]
+- Represses PERK [source: PMID:11907036 "this ER chaperone serves as a repressor of PEK activity"] and IRE1alpha
+  [source: PMID:19538957 "the regulation of mammalian IRE1alpha strongly depends on the dissociation of BiP."]
 - Auxiliary translocation component with Sec62/Sec63 [PMID:29719251].
 - ERdj4/ERdj5 stimulate BiP ATPase for ERAD of misfolded SP-C [PMID:18400946].
 

@@ -25,29 +25,23 @@ UniProt record.
 
 - Chowdhary et al. surveyed 350 Indian C. auris isolates and found Erg11 Y132
   or K143 substitutions in most of the sequenced fluconazole-resistant strains,
-  while wild-type ERG11 genotypes appeared in low-MIC isolates [PMID:29325167,
-  "ERG11 sequences of C. auris exhibited amino acid substitutions Y132 and K143
-  in 77%"].
+  while wild-type ERG11 genotypes appeared in low-MIC isolates [source: PMID:29325167 "ERG11 sequences of C. auris exhibited amino acid substitutions Y132 and K143 in 77%"].
 - Healey et al. cloned C. auris ERG11 alleles into a low-copy Saccharomyces
   cerevisiae expression plasmid and showed that the Y132F and K143R alleles,
   but not I466M, Y501H, or clade polymorphisms alone, elevate fluconazole and
-  voriconazole MICs [PMID:30082281, "S. cerevisiae that expressed C. auris
-  Erg11-Y132F or Erg11-K143R exhibited elevated MICs to fluconazole"].
+  voriconazole MICs [source: PMID:30082281 "S. cerevisiae that expressed C. auris Erg11-Y132F or Erg11-K143R exhibited elevated MICs to fluconazole"].
 - Toepfer et al. expressed wild-type C. auris Erg11, Erg11-Y132F, and
   Erg11-K143R in a sensitized S. cerevisiae platform lacking background drug
   efflux pumps; the C. auris enzymes complemented deletion of S. cerevisiae
   ERG11, the mutant alleles reduced fluconazole/voriconazole susceptibility,
   and purified CauErg11 preparations supported azole type-II binding
   measurements. The authors described CauErg11 as an essential contributor to
-  sterol biosynthesis [PMID:36836283, "CauERG11-6×His and its Y132F and K143R
-  mutants complemented deletion of the native S. cerevisiae ERG11"; "an
-  essential contributor to sterol biosynthesis"].
+  sterol biosynthesis [source: PMID:36836283 "CauERG11-6×His and its Y132F and K143R mutants complemented deletion of the native S. cerevisiae ERG11"] [source: PMID:36836283 "an essential contributor to sterol biosynthesis"].
 - The exact CYP51 molecular function is supported directly for Candida orthologs:
   purified C. albicans CaCYP51 bound lanosterol and eburicol in substrate-binding
-  assays [PMID:20625155, "bound the CYP51 substrates lanosterol and eburicol"],
+  assays [source: PMID:20625155 "bound the CYP51 substrates lanosterol and eburicol"],
   and C. glabrata ERG11 promoter shutoff depleted ergosterol while accumulating
-  lanosterol and 4,14-dimethylzymosterol [PMID:11600353, "large amounts of
-  lanosterol and 4,14-dimethylzymosterol were accumulated"].
+  lanosterol and 4,14-dimethylzymosterol [source: PMID:11600353 "large amounts of lanosterol and 4,14-dimethylzymosterol were accumulated"].
 
 ## Review decisions
 

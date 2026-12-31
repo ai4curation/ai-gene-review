@@ -7,8 +7,8 @@ deep-research provider used. PMID:14507375 is abstract-only (no PMC record).
 
 ### Literature
 
-- [PMID:14507375 "We have identified a second two-component regulatory system, PmrA-PmrB, that regulates resistance to polymyxin B and cationic antimicrobial peptides."]
-- [PMID:14507375 "Inactivation of the pmrB sensor kinase and pmrA response regulator greatly decreased the expression of the operon encoding pmrA-pmrB"]
+- [source: PMID:14507375 "We have identified a second two-component regulatory system, PmrA-PmrB, that regulates resistance to polymyxin B and cationic antimicrobial peptides."]
+- [source: PMID:14507375 "Inactivation of the pmrB sensor kinase and pmrA response regulator greatly decreased the expression of the operon encoding pmrA-pmrB"]
 - UniProt: two TM helices, HAMP, HisKA (His249 phosphohistidine), HATPase. No receiver or HPt domain.
   pmrB carries no GO:0009927 histidine phosphotransfer kinase row, so the HPt problem recorded on
   PA1611 and pfeS does not arise here.

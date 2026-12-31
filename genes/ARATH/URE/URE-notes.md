@@ -1,11 +1,11 @@
 # URE (Q9SR52, At1g67550) notes
 
 - Single-chain plant urease (fused gamma-beta-alpha), dinickel enzyme; UniProt: "Urea hydrolase involved in nitrogen recycling from ureide, purine, and arginine catabolism." [file:ARATH/URE/URE-uniprot.txt]
-- ure mutants defective in urease activity, cannot grow on urea [PMID:16244137 "In contrast to wild-type plants, the mutant lines were not able to support growth with urea as the sole nitrogen source."]
-- Activation in E. coli needs URED+UREF+UREG [PMID:16244137 "In these bacteria, urease activity was observed only when all three plant accessory genes were coexpressed together with the plant urease gene."]
-- Cytosolic urea hydrolysis in vivo [PMID:23940254 "The postulated bypass of the UAH reaction via URE was confirmed by the significantly increased urea content in the uah ure double mutant"]
-- Urease-UreD-UreF-UreG complex; UreD is the only UAP binding urease directly [PMID:28710280 "a direct interaction with urease was only observed for UreD but not for UreF or UreG"]
-- In vivo activation takes days after nickel supply [PMID:28710280 "in vivo the process of urease activation is rather a matter of days than of hours."]
+- ure mutants defective in urease activity, cannot grow on urea [source: PMID:16244137 "In contrast to wild-type plants, the mutant lines were not able to support growth with urea as the sole nitrogen source."]
+- Activation in E. coli needs URED+UREF+UREG [source: PMID:16244137 "In these bacteria, urease activity was observed only when all three plant accessory genes were coexpressed together with the plant urease gene."]
+- Cytosolic urea hydrolysis in vivo [source: PMID:23940254 "The postulated bypass of the UAH reaction via URE was confirmed by the significantly increased urea content in the uah ure double mutant"]
+- Urease-UreD-UreF-UreG complex; UreD is the only UAP binding urease directly [source: PMID:28710280 "a direct interaction with urease was only observed for UreD but not for UreF or UreG"]
+- In vivo activation takes days after nickel supply [source: PMID:28710280 "in vivo the process of urease activation is rather a matter of days than of hours."]
 
 ## Decisions
 - cytoplasm ISM -> MODIFY to cytosol; generic hydrolase rows TOO_GENERAL; urease activator complex (URE as client) KEEP_AS_NON_CORE.

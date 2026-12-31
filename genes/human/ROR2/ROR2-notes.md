@@ -7,13 +7,12 @@ and UniProt.
 - Single-pass type I plasma membrane receptor: UniProt `SUBCELLULAR LOCATION: Cell membrane
   {ECO:0000250}; Single-pass type I membrane protein`; extracellular Ig-like, Frizzled-like
   cysteine-rich and kringle domains are surface-exposed.
-- [PMID:17717073 "Ror2 homodimerizes at the cell surface"] — cell-surface accessible, confirmed by
+- [source: PMID:17717073 "Ror2 homodimerizes at the cell surface"] — cell-surface accessible, confirmed by
   bivalent-antibody-induced dimerization (relevant for antibody-based targeting).
 - Clathrin-coated endocytic vesicle membrane (Reactome) kept as non-core trafficking compartment.
 
 ## Kinase activity
-- [PMID:17717073 "Purified Ror2 phosphorylates 14-3-3beta in vitro, confirming 14-3-3beta as the
-  first identified Ror2 substrate."]; UniProt EC 2.7.10.1. UniProt also notes "has also been shown
+- [source: PMID:17717073 "Purified Ror2 phosphorylates 14-3-3beta in vitro, confirming 14-3-3beta as the first identified Ror2 substrate."]; UniProt EC 2.7.10.1. UniProt also notes "has also been shown
   to have very little tyrosine kinase activity in vitro", and TAK1-dependent phosphorylation of ROR2
   is "not mediated by the Ror2 tyrosine kinase domain" [PMID:18762249]. The kinase rows were
   therefore ACCEPTed (not removed as for a true pseudokinase such as PTK7) but the weak-activity

@@ -7,8 +7,7 @@ PDE6A with the same reasoning; see genes/human/PDE6A/PDE6A-notes.md.
 
 - Catalytic beta subunit of rod PDE6 (PDE6A/PDE6B heterodimer plus two PDE6G) [file:human/PDE6B/PDE6B-uniprot.txt].
 - Own catalytic site: the human PDE6B catalytic domain (aa 447-853) in a PDE6C-B chimera expressed in
-  Xenopus rods hydrolyses cGMP like the PDE6A chimera [PMID:20940301 "Chimeric PDE6C-A and PDE6C-B
-  catalyze hydrolysis of cGMP with equivalent K m and k cat values."]. Decision, as for PDE6A:
+  Xenopus rods hydrolyses cGMP like the PDE6A chimera [source: PMID:20940301 "Chimeric PDE6C-A and PDE6C-B catalyze hydrolysis of cGMP with equivalent K m and k cat values."]. Decision, as for PDE6A:
   molecular_function GO:0047555, in_complex GO:7770030.
 - GAFa allosteric cGMP site: bovine cryo-EM [PMID:33007200]; NEW ISS row GO:0030553 cGMP binding.
 - Geranylgeranylated (rat retina) [PMID:1309771]; PDE6D-assisted delivery to outer segments (mouse)

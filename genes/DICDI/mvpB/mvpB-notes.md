@@ -23,13 +23,13 @@ full text, so it could not be checked whether Dictyostelium nuclei were assayed.
 ## Key findings
 
 - Dictyostelium vaults contain two major proteins, MvpA (94 kDa) and MvpB (92 kDa), 60% identical
-  [PMID:8340365 "Dictyostelium vaults contain two major proteins, MVP alpha (94.2 kDa) and MVP beta (approximately 92 kDa)"];
-  [PMID:7622465 "MvpB shares 60% identity with MvpA at the amino acid level"].
+  [source: PMID:8340365 "Dictyostelium vaults contain two major proteins, MVP alpha (94.2 kDa) and MVP beta (approximately 92 kDa)"];
+  [source: PMID:7622465 "MvpB shares 60% identity with MvpA at the amino acid level"].
 - mvpA disruption: MvpB still made, but no characteristic vault particles
-  [PMID:8340365 "Although the cells still produce MVP beta, they do not contain characteristic vault particles, suggesting that MVP alpha is required for normal vault structure"].
+  [source: PMID:8340365 "Although the cells still produce MVP beta, they do not contain characteristic vault particles, suggesting that MVP alpha is required for normal vault structure"].
 - Single and double mutants are viable; they grow poorly under nutritional stress, reaching one third of the
   wild-type stationary density in suspension; ovoid remnants persist; the double mutant's remnants copurify with MvpC
-  [PMID:7622465 "loss of MvpA and/or MvpB interferes with vault function sufficiently to impede growth under conditions of nutritional stress"].
+  [source: PMID:7622465 "loss of MvpA and/or MvpB interferes with vault function sufficiently to impede growth under conditions of nutritional stress"].
 - In situ cryo-ET (2026): Dictyostelium vaults resemble metazoan vaults; 1.4% (14/999) associate with ER and
   nuclear envelope membranes; about 8% of cytosolic vaults and 4/14 membrane-bound vaults enclose 80S ribosomes
   in defined orientations. MvpA-TurboID labels untagged MvpB in the shell, suggesting at least partly

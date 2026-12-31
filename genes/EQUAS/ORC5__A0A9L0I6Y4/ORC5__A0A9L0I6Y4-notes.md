@@ -20,11 +20,11 @@ Evolutionary grounding (`ORC5__A0A9L0I6Y4-bioinformatics/RESULTS.md`, live UniPr
 
 Evidence (all human; nothing experimental in donkey):
 - ORC5 in ORC1/4/5 motor module; ATP bound at the ORC5 Walker A/B site
-  [PMID:28112645 "The third nucleotide binds to Walker-A and -B motifs on ORC5 (Figure 3c)"].
+  [source: PMID:28112645 "The third nucleotide binds to Walker-A and -B motifs on ORC5 (Figure 3c)"].
 - ORC5 Walker B D125 mutation barely affects ATPase, so the ORC5 site is mainly non-catalytic
-  [PMID:28112645 "both are only slightly reduced for ATPase activity compared with wild-type activity"].
-- ATP binding by ORC5 needed for assembly [PMID:17716973 "Mutations in the ATP-binding sites of Orc4 or Orc5 impair complex assembly"].
-- ORC5 hairpin H398 near DNA [PMID:32808929 "H398 in close proximity to DNA"].
+  [source: PMID:28112645 "both are only slightly reduced for ATPase activity compared with wild-type activity"].
+- ATP binding by ORC5 needed for assembly [source: PMID:17716973 "Mutations in the ATP-binding sites of Orc4 or Orc5 impair complex assembly"].
+- ORC5 hairpin H398 near DNA [source: PMID:32808929 "H398 in close proximity to DNA"].
 - OBI1 ubiquitylates chromatin-bound ORC5; required for origin firing [PMID:31160578].
 
 Decisions: GO:0000808 -> MODIFY to GO:0005664; GO:0006260 -> MODIFY to GO:0006270;

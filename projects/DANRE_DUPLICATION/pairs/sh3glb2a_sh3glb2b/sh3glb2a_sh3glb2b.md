@@ -59,8 +59,8 @@ single gar orthologue, medaka retaining both copies, and three co-duplicated nei
 - **Domains.** Against human SH3GLB2 the two copies are equally conserved: N-terminal amphipathic helix 85.2% in
   both; BAR domain 76.9% and 78.8%; SH3 domain 88.5% and 86.9%. All three end in the same SH3 sequence
   (...GKVPVTYLELLS). These are the parts that matter in mammals:
-  [PMID:28455444 "The endophilin B family of proteins contains an N-terminal Bin/amphiphysin/Rvs (N-BAR) domain that induces membrane curvature to regulate intracellular membrane dynamics."]
-  [PMID:28455444 "Interestingly, we found that the N-BAR domain of endophilin B2 is required to rescue EGFR degradation in endophilin B2-deficient cells, whereas the SH3 domain appears to be dispensable"]
+  [source: PMID:28455444 "The endophilin B family of proteins contains an N-terminal Bin/amphiphysin/Rvs (N-BAR) domain that induces membrane curvature to regulate intracellular membrane dynamics."]
+  [source: PMID:28455444 "Interestingly, we found that the N-BAR domain of endophilin B2 is required to rescue EGFR degradation in endophilin B2-deficient cells, whereas the SH3 domain appears to be dispensable"]
 - **Rate.** With gar as outgroup, 36 changes are unique to sh3glb2a and 23 to sh3glb2b (chi2 = 2.86, not
   significant at 0.05).
 - **Biochemistry and cross-rescue.** None for either zebrafish protein.
@@ -84,7 +84,7 @@ From my queries of public resources
 - **Pre-duplication state.** Gar SH3GLB2 is called in 14 tissues, highest in eye and brain, and broad otherwise, like
   both zebrafish copies.
 - **Tetrapod context.** Mouse endophilin-B2 is broadly expressed, with brain-enriched isoforms:
-  [PMID:28455444 "Collectively, these results demonstrate that endophilin B2 is dispensable for murine embryonic development, shares a similar tissue distribution profile with endophilin B1, and exists as three predominant isoforms with isoform 1 ubiquitously expressed and isoforms 2 and 4 enriched in the brain."]
+  [source: PMID:28455444 "Collectively, these results demonstrate that endophilin B2 is dispensable for murine embryonic development, shares a similar tissue distribution profile with endophilin B1, and exists as three predominant isoforms with isoform 1 ubiquitously expressed and isoforms 2 and 4 enriched in the brain."]
 
 **Shared vs copy-specific.** Adult tissue expression is shared. The differences are quantitative and temporal:
 maternal and post-gastrula embryonic expression is mostly sh3glb2b; the blastula peak is shared.
@@ -95,9 +95,9 @@ maternal and post-gastrula embryonic expression is mostly sh3glb2b; the blastula
   mutants or rescue experiments.
 - **Mammalian context.** The mouse knockout is viable, and cells lacking endophilin-B2 are slow to move endocytic
   cargo to lysosomes:
-  [PMID:28455444 "In this study, we used genetic approaches that revealed that endophilin B2 is not required for embryonic development in vivo but that endophilin B2 deficiency impairs endosomal trafficking in vitro, as evidenced by suppressed endosome acidification, EGFR degradation, autophagic flux, and influenza A viral RNA nuclear entry and replication."]
+  [source: PMID:28455444 "In this study, we used genetic approaches that revealed that endophilin B2 is not required for embryonic development in vivo but that endophilin B2 deficiency impairs endosomal trafficking in vitro, as evidenced by suppressed endosome acidification, EGFR degradation, autophagic flux, and influenza A viral RNA nuclear entry and replication."]
   Endophilin-B2 also acts with endophilin-B1 in mitophagy:
-  [PMID:27112121 "Here we report that EB2 plays an indispensable role in mitochondria sequestration and inner mitochondrial membrane (IMM) protein degradation during mitophagy."]
+  [source: PMID:27112121 "Here we report that EB2 plays an indispensable role in mitochondria sequestration and inner mitochondrial membrane (IMM) protein degradation during mitophagy."]
 
 ## 5. Fate classification
 

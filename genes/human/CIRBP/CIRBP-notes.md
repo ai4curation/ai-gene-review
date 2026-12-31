@@ -19,7 +19,7 @@ RNA-binding protein. Chromosome 19.
    localizes to nucleoplasm, and overexpression impairs cell growth by prolonging G1 phase;
    antisense knockdown alleviates cold-induced growth impairment. "CIRP plays an essential
    role in cold-induced growth suppression of mouse fibroblasts."
-   [PMID:9151692 "CIRP plays an essential role in cold-induced growth suppression of mouse fibroblasts"]
+   [source: PMID:9151692 "CIRP plays an essential role in cold-induced growth suppression of mouse fibroblasts"]
    Human CIRP cloned/characterized in [PMID:9434172] and as UV-inducible A18 in [PMID:9334257].
 
 2. **mRNA 3'-UTR binding and stabilization of stress-responsive transcripts (RPA2, TXN).**
@@ -27,15 +27,15 @@ RNA-binding protein. Chromosome 19.
    3'-UTR of RPA2 and thioredoxin (TXN) transcripts; overexpression increases mRNA stability
    and enhances translation dose-dependently; knockdown sensitizes cells to UV. Protective role
    in genotoxic stress.
-   [PMID:11574538 "Overexpression of A18 hnRNP increases the mRNAs stability and consequently enhances translation in a dose-dependent manner"]
+   [source: PMID:11574538 "Overexpression of A18 hnRNP increases the mRNAs stability and consequently enhances translation in a dose-dependent manner"]
 
 3. **Post-transcriptional/translational regulation of thioredoxin (TXN); interaction with
    eIF4G1; ribosome association; GSK3B phosphorylation.** RRM and RGG bind TXN 3'-UTR
    independently, both required for maximal binding; CIRP co-localizes with TXN transcripts on
    ribosomal fractions; increases TXN translation; interacts with eIF4G; GSK3β phosphorylation
    increases RNA-binding activity in response to UV.
-   [PMID:16513844 "hnRNP A18 increases TRX translation and interacts with the eukaryotic Initiation Factor 4G (eIF4G)"]
-   [PMID:16513844 "hnRNP A18 phosphorylation by the hypoxia inducible GSK3beta increases hnRNP A18 RNA binding activity"]
+   [source: PMID:16513844 "hnRNP A18 increases TRX translation and interacts with the eukaryotic Initiation Factor 4G (eIF4G)"]
+   [source: PMID:16513844 "hnRNP A18 phosphorylation by the hypoxia inducible GSK3beta increases hnRNP A18 RNA binding activity"]
 
 4. **General mRNA-binding protein (RBP).** Identified in unbiased mRNA-interactome capture atlases
    (HeLa; HEK293) by UV-crosslinking + oligo(dT) capture.
@@ -47,7 +47,7 @@ RNA-binding protein. Chromosome 19.
    upon UV, osmotic, heat, and other cytoplasmic stresses. Nuclear import mediated by Transportin-1
    (TNPO1) recognizing the RG/RGG region and Transportin-3 (TNPO3) recognizing an RSY-rich region;
    importin binding also prevents aberrant phase separation / SG recruitment.
-   [PMID:32234784 "both TNPO1 and Transportin-3 (TNPO3) recognize two nonclassical NLSs within the cold-inducible RNA-binding protein (CIRBP)"]
+   [source: PMID:32234784 "both TNPO1 and Transportin-3 (TNPO3) recognize two nonclassical NLSs within the cold-inducible RNA-binding protein (CIRBP)"]
    RGG arginine methylation is a prerequisite for SG recruitment (By similarity, UniProt PTM).
 
 6. **Induction by hypoxia (HIF-1-independent).** [PMID:15075239]

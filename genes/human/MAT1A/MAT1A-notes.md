@@ -16,19 +16,16 @@ Note: falcon deep research was OUT OF CREDITS (HTTP 402) at review time, so ther
   + diphosphate" (Rhea:RHEA:21080; EC 2.5.1.6; ECO:0000269|PubMed:10677294).
 - Unusual two-step reaction, both steps catalyzed by the same enzyme: formation of AdoMet +
   tripolyphosphate (PPPi), then hydrolysis of PPPi to PPi + Pi
-  [PMID:23425511 "MAT catalyses the transfer of the adenosyl group from ATP to the sulfur atom
-  of Met (L-methionine), in an unusual two-step reaction cleaving at both ends of the ATP
-  triphosphate chain"].
+  [source: PMID:23425511 "MAT catalyses the transfer of the adenosyl group from ATP to the sulfur atom of Met (L-methionine), in an unusual two-step reaction cleaving at both ends of the ATP triphosphate chain"].
 - SAM is the principal methyl donor of the cell; committed entry to the methionine cycle
-  [PMID:23425511 "MAT constitutes the first reaction step of the essential 'methionine cycle'"].
+  [source: PMID:23425511 "MAT constitutes the first reaction step of the essential 'methionine cycle'"].
 - Cofactors: 2 Mg2+ and 1 K+ per subunit (UniProt COFACTOR, by similarity to P13444).
 
 ## Isoforms / oligomerization
 - MAT1A gene product = α1 catalytic subunit. Assembles into MAT I (homotetramer) and
-  MAT III (homodimer) [PMID:10677294 "MAT I and MAT III are homotetramers and homodimers of
-  the α1 subunit, encoded by the MAT1A gene"].
+  MAT III (homodimer) [source: PMID:10677294 "MAT I and MAT III are homotetramers and homodimers of the α1 subunit, encoded by the MAT1A gene"].
 - Crystal structure of human MAT1A (PDB 2OBV) solved bound to product SAM; dimer of dimers
-  [PMID:23425511; UniProt SUBUNIT "Homotetramer (MAT-I); dimer of dimers ... Homodimer (MAT-III)"].
+  [source: file:human/MAT1A/MAT1A-uniprot.txt "Homotetramer (MAT-I); dimer of dimers ... Homodimer (MAT-III)"] (UniProt SUBUNIT) (PMID:23425511).
 - MAT2A (α2, ubiquitous) is the paralog; MAT II is its product; MAT2B is the regulatory
   β subunit that partners MAT2A (not MAT1A in vivo).
 
@@ -41,8 +38,7 @@ Note: falcon deep research was OUT OF CREDITS (HTTP 402) at review time, so ther
 - Methionine adenosyltransferase deficiency (MATD; MIM 250850) = isolated persistent
   hypermethioninemia, without elevated homocysteine or tyrosine. Usually benign; severe
   (biallelic null) forms have hepatic SAM deficiency and CNS demyelination
-  [PMID:10677294 abstract + discussion; PMID:8770875 "Demyelination of the brain is associated
-  with methionine adenosyltransferase I/III deficiency"].
+  [source: file:human/MAT1A/MAT1A-uniprot.txt "Demyelination of the brain is associated with methionine adenosyltransferase I/III deficiency"] (abstract + discussion) (PMID:10677294) (PMID:8770875).
 - PMID:10677294 characterized MATD missense variants by transient-expression enzyme assays
   (S38N abolishes activity; R264C virtually none; G336R 23%; E344A 12%; I322M 46%), directly
   supporting MF (GO:0004478 IDA) and the SAM-biosynthesis / methionine-catabolism processes (IMP).
@@ -50,9 +46,7 @@ Note: falcon deep research was OUT OF CREDITS (HTTP 402) at review time, so ther
 ## PTM / regulation
 - S-nitrosylation of Cys120 inactivates the enzyme (UniProt PTM, by similarity to P13444).
 - Formaldehyde reacts with the isoform-specific hyperreactive Cys120 of MAT1A, inhibiting
-  activity and lowering SAM [PMID:37917677 "formaldehyde dose-dependent inhibition of SAM
-  production through targeting S-adenosylmethionine synthase isoform type-1 (MAT1A), the
-  terminal enzyme in SAM biosynthesis, at a privileged, isoform-specific Cys120"].
+  activity and lowering SAM [source: PMID:37917677 "formaldehyde dose-dependent inhibition of SAM production through targeting S-adenosylmethionine synthase isoform type-1 (MAT1A), the terminal enzyme in SAM biosynthesis, at a privileged, isoform-specific Cys120"].
 
 ## Annotation-review reasoning
 - GO:0004478 (MF), GO:0006556 (SAM biosynthetic process), GO:0005829 (cytosol): core; ACCEPT
@@ -99,26 +93,21 @@ Changes to earlier actions, with reasons:
   the action now matches it.
 
 Quote problems fixed. Four cytosol rows (IBA + three Reactome TAS) cited
-[PMID:10677294 "The MAT1A gene is expressed primarily in the liver, the organ in which synthesis of
-the predominant portion of AdoMet occurs"], which is about tissue expression and says nothing about
-subcellular location. Replaced with [PMID:19497982 "The methyl donor S-adenosylmethionine is
-synthesized in mammalian cytosol by three isoenzymes"]. The IEA molecular-function row cited the
+[source: PMID:10677294 "The MAT1A gene is expressed primarily in the liver, the organ in which synthesis of the predominant portion of AdoMet occurs"], which is about tissue expression and says nothing about
+subcellular location. Replaced with [source: PMID:19497982 "The methyl donor S-adenosylmethionine is synthesized in mammalian cytosol by three isoenzymes"]. The IEA molecular-function row cited the
 `DE` EC-number line, which is a label and not evidence; replaced with the CATALYTIC ACTIVITY
 reaction. The IMP SAM-biosynthesis row cited the same tissue-expression sentence; replaced with
-[PMID:10677294 "mutations in MAT1A that abolish or greatly reduce MAT I/III activity cause a
-persistent form of hypermethioninemia"].
+[source: PMID:10677294 "mutations in MAT1A that abolish or greatly reduce MAT I/III activity cause a persistent form of hypermethioninemia"].
 
 PMID:25075345 was read in full and does **not** support what two rows claimed. Its activity assays
 are of MATα2 complexes; for MATα1 it shows only that an α1/βV1 complex can be assembled in vitro, and
 it says in so many words that "in vivo, MATβ has so far been found to only interact with MATα2". The
 ComplexPortal IDA row for GO:0006556 is kept (the process is right) but its support is now
-[PMID:37917677 "To probe the effects of formaldehyde on MAT1A activity, we performed kinetic enzyme
-assays to monitor SAM production in vitro"], which did assay purified MAT1A. The complex row keeps
+[source: PMID:37917677 "To probe the effects of formaldehyde on MAT1A activity, we performed kinetic enzyme assays to monitor SAM production in vitro"], which did assay purified MAT1A. The complex row keeps
 the α1 quote and gains the in-vivo caveat.
 
 New row: **GO:0005759 mitochondrial matrix, IC, NEW.** Two papers from one group report a
-mitochondrial pool of MATα1 in hepatocytes [PMID:31077594 "Normal human liver showed the presence of
-MATα1 within the mitochondria"]. In mouse liver, two independent sub-organelle assays agree on the
+mitochondrial pool of MATα1 in hepatocytes [source: PMID:31077594 "Normal human liver showed the presence of MATα1 within the mitochondria"]. In mouse liver, two independent sub-organelle assays agree on the
 matrix — subfractionation with compartment markers, and immunogold EM used specifically to rule out
 contamination ["the presence of MATα1 can be seen as discrete concentric gold particles within the
 mitochondrial matrix and cytosol"] — which is the two-independent-lines bar in `projects/ORGANELLES.md`

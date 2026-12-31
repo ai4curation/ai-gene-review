@@ -6,26 +6,26 @@ falcon run completed later and wrote `cos-deep-research-falcon.md`, folded in as
 ## Literature journal
 
 - Cos2 is a kinesin-related protein, cytoplasmic, binds microtubules, associates with Ci
-  [PMID:9244298 "COS2 is cytoplasmic and binds microtubules."]
+  [source: PMID:9244298 "COS2 is cytoplasmic and binds microtubules."]
 - HSC: Fu, Ci, Cos2 complex binds microtubules in an Hh-reversible way
-  [PMID:9244297 "The complex binds with great affinity to microtubules in the absence of HH, but binding is reversed by HH."]
+  [source: PMID:9244297 "The complex binds with great affinity to microtubules in the absence of HH, but binding is reversed by HH."]
 - Direct trimeric Cos2-Fu-Ci complex
-  [PMID:10825151 "three members of this complex, Costal2 (Cos2), Fused (Fu), and Cubitus interruptus (Ci), bind each other directly to form a trimeric complex"]
+  [source: PMID:10825151 "three members of this complex, Costal2 (Cos2), Fused (Fu), and Cubitus interruptus (Ci), bind each other directly to form a trimeric complex"]
 - Cytoplasmic tethering of Ci, and positive role at high Hh
-  [PMID:11090136 "We show that Cos2 binds Ci, prevents its nuclear import, and inhibits its activity via this domain."]
-  [PMID:11090136 "Cos2 is required for transducing high levels of Hh signaling activity"]
+  [source: PMID:11090136 "We show that Cos2 binds Ci, prevents its nuclear import, and inhibits its activity via this domain."]
+  [source: PMID:11090136 "Cos2 is required for transducing high levels of Hh signaling activity"]
 - Scaffold for PKA, GSK3, CK1
-  [PMID:15691767 "PKA, GSK3, and CKI directly bind the N- and C-terminal regions of Cos2, both of which are essential for Ci processing."]
+  [source: PMID:15691767 "PKA, GSK3, and CKI directly bind the N- and C-terminal regions of Cos2, both of which are essential for Ci processing."]
 - Smo C-tail binds Cos2/Fu
-  [PMID:14597665 "Smo physically interacts with Costal2 (Cos2) and Fused (Fu) through its C-tail."]
+  [source: PMID:14597665 "Smo physically interacts with Costal2 (Cos2) and Fused (Fu) through its C-tail."]
 - Fu phosphorylates Cos2 at S572 (feedback on Smo)
-  [PMID:17671093 "Fu antagonizes Cos2 by phosphorylating Cos2 at Ser572"]
+  [source: PMID:17671093 "Fu antagonizes Cos2 by phosphorylating Cos2 at Ser572"]
 - Motor domain: atypical kinesin; motility reported (Farzan et al., cited) and nucleotide-state mutants
-  [PMID:20850429 "Cos2 has been shown to move along microtubules and this activity is perturbed by alterations, including S182N, expected to block nucleotide binding or hydrolysis"]
+  [source: PMID:20850429 "Cos2 has been shown to move along microtubules and this activity is perturbed by alterations, including S182N, expected to block nucleotide binding or hydrolysis"]
 - Ciliary transport of Smo in olfactory neurons
-  [PMID:24768000 "We show that Cos2 and Fused are required for the ciliary transport of Smoothened"]
+  [source: PMID:24768000 "We show that Cos2 and Fused are required for the ciliary transport of Smoothened"]
 - Ubr3 ubiquitinates Cos2
-  [PMID:27195754 "Here we show that Ubr3 promotes Hh signaling by mediating the ubiquitination and degradation of Cos2/Kif7."]
+  [source: PMID:27195754 "Here we show that Ubr3 promotes Hh signaling by mediating the ubiquitination and degradation of Cos2/Kif7."]
 
 ## Curation decisions
 
@@ -33,7 +33,7 @@ falcon run completed later and wrote `cos-deep-research-falcon.md`, folded in as
   smoothened binding; complex = Hedgehog signaling complex (same as fu/ci reviews).
 - Motor activity: the deep-research report summarizes single-molecule data (Yue et al. 2018) showing
   purified Cos2(1-743) is immotile on microtubules (static binding/diffusion, 0 nm/s)
-  [file:DROME/cos/cos-deep-research-falcon.md "Purified **DmCos2(1–743)** showed static binding or diffusion on microtubules"],
+  [source: file:DROME/cos/cos-deep-research-falcon.md "Purified **DmCos2(1–743)** showed static binding or diffusion on microtubules"],
   in contrast to an earlier motility report cited in PMID:20850429. Motor activity, MT-based movement and
   intracellular transport rows were therefore marked over-annotated (initially kept non-core); ATP
   hydrolysis UNDECIDED (not measured for Cos2).
@@ -46,9 +46,9 @@ falcon run completed later and wrote `cos-deep-research-falcon.md`, folded in as
 ## Review-bot follow-up (PR #4478)
 
 - Motor-activity calls are now grounded directly in Yue et al. 2018 (PMID:29351996, full text cached):
-  [PMID:29351996 "DmCos2 motors bind microtubules in a stationary manner with a long dwell time regardless of nucleotide condition."]
+  [source: PMID:29351996 "DmCos2 motors bind microtubules in a stationary manner with a long dwell time regardless of nucleotide condition."]
   The paper also re-examines the earlier Farzan et al. motility data:
-  [PMID:29351996 "the motility of these structures was not consistent with kinesin-driven movement as it was spatially limited, not directional, and similar for full-length Cos2 and a construct lacking the motor domain"]
+  [source: PMID:29351996 "the motility of these structures was not consistent with kinesin-driven movement as it was spatially limited, not directional, and similar for full-length Cos2 and a construct lacking the motor domain"]
 - ATPase was measured only for KIF27/KIF7 in that paper, so GO:0016887 stays UNDECIDED.
 - Kinesin complex is kept non-core because the term is compositional (kinesin dimer), not motility-based.
 

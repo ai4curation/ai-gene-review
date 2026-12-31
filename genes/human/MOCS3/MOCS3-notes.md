@@ -6,13 +6,12 @@ Two-domain, bifunctional enzyme: EC 2.7.7.80 (adenylyltransferase) + EC 2.8.1.11
 
 ## Domain architecture (from UniProt file:human/MOCS3/MOCS3-uniprot.txt)
 - N-terminal HesA/MoeB/ThiF (E1-like / MoeB) adenylation domain, UBA4 subfamily.
-  [file:human/MOCS3/MOCS3-uniprot.txt "In the N-terminal section; belongs to the HesA/MoeB/ThiF
-  family. UBA4 subfamily."]
+  [source: file:human/MOCS3/MOCS3-uniprot.txt "In the N-terminal section; belongs to the HesA/MoeB/ThiF family. UBA4 subfamily."]
 - C-terminal Rhodanese-like domain (RLD), residues 347..458 (PROSITE RHODANESE_3).
   X-ray structure 3I2V (1.25 Å) of residues 335-460.
 - ACT_SITE 239: "Glycyl thioester intermediate; for adenylyltransferase activity".
 - ACT_SITE 412: "Cysteine persulfide intermediate; for sulfurtransferase activity"
-  [file:human/MOCS3/MOCS3-uniprot.txt "Cysteine persulfide intermediate; for"].
+  [source: file:human/MOCS3/MOCS3-uniprot.txt "Cysteine persulfide intermediate; for"].
 - ATP-binding residues (92,113,120-124,137,181-182); Zn(2+) binding (222,225,297,300),
   1 Zn per subunit. Disulfide 316-324.
 
@@ -22,24 +21,17 @@ MOCS2A (MoCo pathway) and URM1 (tRNA-thiolation / urmylation), by a two-step
 mechanism: (1) N-terminal adenylation domain forms an acyl-adenylate (-COAMP) at the
 C-terminus; (2) C-terminal rhodanese-like domain transfers persulfide sulfur (from
 Cys412) to form a thiocarboxylate (-COSH).
-[file:human/MOCS3/MOCS3-uniprot.txt "Its N-terminus first activates URM1
-and MOCS2A as acyl-adenylates (-COAMP), then the persulfide sulfur on
-the catalytic cysteine is transferred to URM1 and MOCS2A to form
-thiocarboxylation"]
+[source: file:human/MOCS3/MOCS3-uniprot.txt "Its N-terminus first activates URM1 and MOCS2A as acyl-adenylates (-COAMP), then the persulfide sulfur on the catalytic cysteine is transferred to URM1 and MOCS2A to form thiocarboxylation"]
 - The physiological sulfur donor is the L-cysteine desulfurase NFS1, NOT thiosulfate.
-  [file:human/MOCS3/MOCS3-uniprot.txt "Does not use thiosulfate as sulfur donor; NFS1 acting
-  as a sulfur donor for thiocarboxylation reactions"]
+  [source: file:human/MOCS3/MOCS3-uniprot.txt "Does not use thiosulfate as sulfur donor; NFS1 acting as a sulfur donor for thiocarboxylation reactions"]
 
 ## Two pathways served
 1. Molybdenum cofactor (Moco) biosynthesis: MOCS3 thiocarboxylates MOCS2A, the small
    subunit of molybdopterin (MPT) synthase; MPT synthase converts cPMP to MPT (dithiolene
-   that coordinates Mo). [PMID:15073332 "the sulfurated form of MOCS3-RLD was able to
-   provide the sulfur for the thiocarboxylation of MOCS2A, the small MPT synthase
-   subunit in humans"]
+   that coordinates Mo). [source: PMID:15073332 "the sulfurated form of MOCS3-RLD was able to provide the sulfur for the thiocarboxylation of MOCS2A, the small MPT synthase subunit in humans"]
 2. Cytosolic tRNA 2-thiolation (mcm5s2U34) for tRNA-Lys, tRNA-Glu, tRNA-Gln: MOCS3
    thiocarboxylates URM1, which donates sulfur to the tRNA C2 position.
-   [file:human/MOCS3/MOCS3-uniprot.txt "Plays a central role in 2-thiolation of mcm(5)S(2)U at tRNA
-   wobble positions of cytosolic tRNA(Lys), tRNA(Glu) and tRNA(Gln)"]
+   [source: file:human/MOCS3/MOCS3-uniprot.txt "Plays a central role in 2-thiolation of mcm(5)S(2)U at tRNA wobble positions of cytosolic tRNA(Lys), tRNA(Glu) and tRNA(Gln)"]
 
 ## Key experimental references (all abstract-only in cache except PMID:23593335)
 - PMID:15073332 (Matthies 2004, PNAS): physiological role; MOCS3-RLD transfers sulfur

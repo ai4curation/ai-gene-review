@@ -10,18 +10,18 @@
 
 ## Key points
 
-- BOSS is the R8-presented ligand of the Sevenless RTK [PMID:3167983 "boss expression is required in the R8 cell for a neighboring cell to become R7"];
-  [PMID:7680109 "boss activates tyrosine phosphorylation of the sev receptor"].
+- BOSS is the R8-presented ligand of the Sevenless RTK [source: PMID:3167983 "boss expression is required in the R8 cell for a neighboring cell to become R7"];
+  [source: PMID:7680109 "boss activates tyrosine phosphorylation of the sev receptor"].
 - Binding epitope: C-terminal peptide of the BOSS ectodomain and Sev FNIII-3 [PMID:39827240].
   Membrane anchoring, not the 7TM bundle as such, is what activation needs
-  [PMID:39510067 "a single-pass transmembrane form of Boss activates Sev"].
-- Localization: apical plasma membrane of R8 [PMID:42043338 "the Boss protein is localized on the apical plasma membrane of the R8 cell"].
+  [source: PMID:39510067 "a single-pass transmembrane form of Boss activates Sev"].
+- Localization: apical plasma membrane of R8 [source: PMID:42043338 "the Boss protein is localized on the apical plasma membrane of the R8 cell"].
 - Glucose response, metabolic and lifespan phenotypes come from one lab
   (PMID:18832180, PMID:26193363, PMID:28045997); the G-protein mechanism is open
-  [PMID:18832180 "Further studies, however, are required to elucidate the mechanism of BOSS-mediated signaling."].
-- Evolution: [PMID:42043338 "Thus, the Boss/Sev signaling module appears to be restricted to Dipterans."]
+  [source: PMID:18832180 "Further studies, however, are required to elucidate the mechanism of BOSS-mediated signaling."].
+- Evolution: [source: PMID:42043338 "Thus, the Boss/Sev signaling module appears to be restricted to Dipterans."]
   Outside Diptera the BOSS cognate is recognized by its transmembrane stack
-  [PMID:18392882 "The extracellular region, however, is only detectably conserved within but not outside Diptera."];
+  [source: PMID:18392882 "The extracellular region, however, is only detectably conserved within but not outside Diptera."];
   the authors attribute this to fast co-evolution with Sevenless and raise the possibility of conserved
   Sevenless signaling in endopterygote insects, which is in tension with the statement above. The CR-0006
   Diptera scope therefore rests on ectodomain detectability and on the absence of functional evidence

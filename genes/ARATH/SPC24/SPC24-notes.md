@@ -13,8 +13,7 @@ reviewed in this project.
   globular domain; pairs with SPC25 to anchor NDC80-NUF2 to the inner kinetochore.
 
 ## Defining experimental study
-[PMID:29356153 Shin et al. 2018 Plant J, "MUN (MERISTEM UNSTRUCTURED), encoding a
-SPC24 homolog of NDC80 kinetochore complex..."] — abstract-only in cache, but it
+"MUN (MERISTEM UNSTRUCTURED), encoding a SPC24 homolog of NDC80 kinetochore complex..." (PMID:29356153) (Shin et al. 2018 Plant J) — abstract-only in cache, but it
 is the source of UniProt FUNCTION/SUBUNIT/LOCATION/TISSUE/DISRUPTION and of all
 TAIR experimental (IDA/IMP/IPI) annotations.
 - FUNCTION: component of the essential NDC80 complex, required for chromosome

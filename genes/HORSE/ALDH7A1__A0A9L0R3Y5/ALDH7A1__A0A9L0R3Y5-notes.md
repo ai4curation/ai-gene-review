@@ -53,13 +53,9 @@ folder was opened. The review does not use ProtNLM2 output.
 
 ### Biology carried over from human (cited in the review)
 
-- AASA/P6C oxidation to alpha-aminoadipate in lysine degradation [PMID:20207735 "the intermediate lysine
-  degradation product, alpha-aminoadipic semialdehyde"; PMID:16491085 "these mutations abolish the
-  activity of antiquitin as a delta1-piperideine-6-carboxylate (P6C)-alpha-aminoadipic semialdehyde
-  (alpha-AASA) dehydrogenase"].
-- Broad NAD+-dependent aldehyde oxidation [PMID:20207735 "Purified recombinant ALDH7A1 efficiently
-  metabolized a number of aldehyde substrates"].
-- Active form is a tetramer [PMID:38604394 "Because the tetramer is the active form of ALDH7A1"].
+- AASA/P6C oxidation to alpha-aminoadipate in lysine degradation [source: PMID:20207735 "the intermediate lysine degradation product, alpha-aminoadipic semialdehyde"] [source: PMID:16491085 "these mutations abolish the activity of antiquitin as a delta1-piperideine-6-carboxylate (P6C)-alpha-aminoadipic semialdehyde (alpha-AASA) dehydrogenase"].
+- Broad NAD+-dependent aldehyde oxidation [source: PMID:20207735 "Purified recombinant ALDH7A1 efficiently metabolized a number of aldehyde substrates"].
+- Active form is a tetramer [source: PMID:38604394 "Because the tetramer is the active form of ALDH7A1"].
 - Membrane NADH generation [PMID:31492851; PMID:40233740]. These are human-cell findings. The membrane
   locations are in the PAINT node, but ferroptosis regulation is not, so I keep the locations and do not
   add the process.

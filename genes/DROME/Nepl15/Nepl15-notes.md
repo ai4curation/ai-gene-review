@@ -21,10 +21,8 @@ ProtNLM2 output was opened or used.
   knockout (ends-out recombination) is viable and fertile; knockout males have less TAG and glycogen;
   knockout males and females both die sooner under starvation; larval development is slower; and
   overexpression with arm-, Cg- or mex1-Gal4 increases storage. Transcripts are enriched in the fat body
-  [PMID:33483521 "Knock-out mutations in Nepl15 result in reduced levels of triglycerides and glycogen in
-  adult males but not in females."]. Secretion and catalytic inactivity are predictions from SignalP,
-  topology and homology models [PMID:33483521 "Nepl15 is likely to be a secreted protein, rather than a
-  transmembrane protein."]. Peptide sequestration is a hypothesis from modelling.
+  [source: PMID:33483521 "Knock-out mutations in Nepl15 result in reduced levels of triglycerides and glycogen in adult males but not in females."]. Secretion and catalytic inactivity are predictions from SignalP,
+  topology and homology models [source: PMID:33483521 "Nepl15 is likely to be a secreted protein, rather than a transmembrane protein."]. Peptide sequestration is a hypothesis from modelling.
 - PMID:22952997 (Nfonsam et al. 2012, full text): an RNAi screen downstream of Ey+N, in which CG4721
   knockdown disrupts eye development (Ato, R8 selection, furrow). One UAS-RNAi line was used, and there is
   no rescue. The knockout paper does not report eye defects.

@@ -6,18 +6,18 @@ comes from cached publications, PubMed abstracts and PMC full text.
 ## Core picture
 
 - Sole O-GlcNAc transferase of nucleocytoplasmic proteins
-  [file:human/OGT/OGT-uniprot.txt "Catalyzes the transfer of a single N-acetylglucosamine from UDP-GlcNAc to a serine or threonine residue in cytoplasmic and nuclear proteins"].
+  [source: file:human/OGT/OGT-uniprot.txt "Catalyzes the transfer of a single N-acetylglucosamine from UDP-GlcNAc to a serine or threonine residue in cytoplasmic and nuclear proteins"].
 - Structures of the human enzyme with donor and acceptor
-  [PMID:21240259 "show how OGT recognizes target peptide sequences"], the full kinetic pathway
-  [PMID:23103939 "structural snapshots of all species along the kinetic pathway"], and the basis of sequence
-  selectivity [PMID:26237509 "a combination of size and conformational restriction defines sequence specificity in the -3 to +2 subsites"].
+  [source: PMID:21240259 "show how OGT recognizes target peptide sequences"], the full kinetic pathway
+  [source: PMID:23103939 "structural snapshots of all species along the kinetic pathway"], and the basis of sequence
+  selectivity [source: PMID:26237509 "a combination of size and conformational restriction defines sequence specificity in the -3 to +2 subsites"].
 - Substrate recognition and dimerisation through the TPR superhelix
-  [PMID:15361863 "OGT contains an N-terminal domain of tetratricopeptide (TPR) repeats that mediates the recognition of a broad range of target proteins."],
-  which is where the XLID mutations fall [PMID:28584052 "Both mutations reside in the tetratricopeptide repeats of OGT that are essential for substrate recognition."].
+  [source: PMID:15361863 "OGT contains an N-terminal domain of tetratricopeptide (TPR) repeats that mediates the recognition of a broad range of target proteins."],
+  which is where the XLID mutations fall [source: PMID:28584052 "Both mutations reside in the tetratricopeptide repeats of OGT that are essential for substrate recognition."].
 - Own nuclear localisation signal, importin alpha5 import
-  [PMID:27713473 "three amino acids (DFP; residues 451-453) as the nuclear localisation signal of OGT"];
+  [source: PMID:27713473 "three amino acids (DFP; residues 451-453) as the nuclear localisation signal of OGT"];
   PIP3-dependent recruitment to the plasma membrane after insulin [PMID:18288188].
-- Second catalytic activity: OGT cleaves HCF-1 [PMID:21295698 "O-GlcNAc transferase catalyzes site-specific proteolysis of HCF-1."],
+- Second catalytic activity: OGT cleaves HCF-1 "O-GlcNAc transferase catalyzes site-specific proteolysis of HCF-1." (PMID:21295698),
   which is why GO:0045862 positive regulation of proteolysis was modified to GO:0016485 protein processing.
 
 ## Decisions worth recording
@@ -26,7 +26,7 @@ comes from cached publications, PubMed abstracts and PMC full text.
   FNIP1, SNAP29, CAPRIN1, NOD2), where the transferase activity carries the function, or complex partners
   (SIN3A, HCFC1, THAP1/THAP3, URI1), where the complex rows carry it. None is asserted to be false.
 - **Chromatin DNA binding (GO:0031490, IEA from mouse)** marked over-annotated: OGT has no DNA-binding domain and
-  needs TET proteins to reach chromatin [PMID:23352454 "Tet1 is required for binding of Ogt to chromatin"].
+  needs TET proteins to reach chromatin [source: PMID:23352454 "Tet1 is required for binding of Ogt to chromatin"].
 - **ComplexPortal NAS rows.** GO:0030336 and GO:0030512 cite the FAM60A paper, which attributes the migration and
   TGF-beta phenotypes to FAM60A and SDS3 and does not test OGT; both are marked over-annotated. The two opposite
   stem-cell maintenance rows (GO:1902455 and GO:1902459) come from one reference and are also complex-level
@@ -55,11 +55,8 @@ comes from cached publications, PubMed abstracts and PMC full text.
 ## HCF-1 cleavage: which molecular function (2026-12-22)
 
 The cleaving activity has no GO term, so the core function uses `proposed_molecular_function`. OGT does not
-hydrolyse the peptide bond itself [PMID:27618188 "Here we show that HCF-1 cleavage occurs via glycosylation of a
-glutamate side chain followed by on-enzyme formation of an internal pyroglutamate, which undergoes spontaneous
-backbone hydrolysis"], so a peptidase term does not fit. GO:0097363 is defined on serine and threonine, so it
+hydrolyse the peptide bond itself [source: PMID:27618188 "Here we show that HCF-1 cleavage occurs via glycosylation of a glutamate side chain followed by on-enzyme formation of an internal pyroglutamate, which undergoes spontaneous backbone hydrolysis"], so a peptidase term does not fit. GO:0097363 is defined on serine and threonine, so it
 does not cover the glutamate step.
 
 The proposed term is named `protein-glutamate O-acetylglucosaminyltransferase activity`, after the step OGT catalyses, not after the hydrolysis, which is
-spontaneous. The first step was seen directly [PMID:27618188 "unambiguous assignment of the GlcNAc modification
-to glutamate 10"].
+spontaneous. The first step was seen directly [source: PMID:27618188 "unambiguous assignment of the GlcNAc modification to glutamate 10"].

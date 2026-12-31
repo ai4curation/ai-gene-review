@@ -13,20 +13,20 @@ PMID:24871464 and a 2013 review predating it (PMID:24062743, not cited). One-pap
 
 Key findings from PMID:24871464 (full text, PMC4311403):
 - Locus is processed-pseudogene-like but keeps an ORF under purifying selection
-  [PMID:24871464 "The entire NLRP2P coding region appears to be under purifying selection regardless of which two species were compared (Fig. 2A–C)."]
-- Structure: only helices 1-2 of a PYD [PMID:24871464 "Since POP4 (45 a.a.) is shorter than POP2 (97 a.a.) and other Pyrin domains, POP4 likely forms only the first two α-helices."]
+  [source: PMID:24871464 "The entire NLRP2P coding region appears to be under purifying selection regardless of which two species were compared (Fig. 2A–C)."]
+- Structure: only helices 1-2 of a PYD [source: PMID:24871464 "Since POP4 (45 a.a.) is shorter than POP2 (97 a.a.) and other Pyrin domains, POP4 likely forms only the first two α-helices."]
 - mRNA induced by LPS in THP-1; absent from HeLa and A293T
-  [PMID:24871464 "Despite detection in all tissue types tested, NLRP2P was not detectable in epithelial (HeLa) or fibroblast-like (A293T) cells"]
+  [source: PMID:24871464 "Despite detection in all tissue types tested, NLRP2P was not detectable in epithelial (HeLa) or fibroblast-like (A293T) cells"]
 - Protein itself was never seen by western blot; only intracellular FLAG staining
-  [PMID:24871464 "Although the predicted molecular mass of POP4, approximately 5 kDa, likely accounts for our lack of detection by western blot, intracellular POP4 was detectable (Fig. 3B, right panel)."]
+  [source: PMID:24871464 "Although the predicted molecular mass of POP4, approximately 5 kDa, likely accounts for our lack of detection by western blot, intracellular POP4 was detectable (Fig. 3B, right panel)."]
 - NF-kB: reduces TNF-induced reporter, acts at/downstream of RelA, reduces S536 phosphorylation
-  [PMID:24871464 "Together these results strongly suggest that POP4 limits NF-κB phosphorylation of S536 in these cells, thereby reducing transactivation by the p65 TAD1."]
+  [source: PMID:24871464 "Together these results strongly suggest that POP4 limits NF-κB phosphorylation of S536 in these cells, thereby reducing transactivation by the p65 TAD1."]
 - TLR cytokines: overexpression lowers, siRNA knockdown in THP-1 raises TNF/IL-6
-  [PMID:24871464 "In cells with reduced POP4 expression (250 ng siRNA), there was a statistically significant increase in IL-6 and TNFα cytokine release as compared to control cells (Fig. 7E)."]
+  [source: PMID:24871464 "In cells with reduced POP4 expression (250 ng siRNA), there was a statistically significant increase in IL-6 and TNFα cytokine release as compared to control cells (Fig. 7E)."]
 - No inflammasome inhibition (contrast with POP2)
-  [PMID:24871464 "Therefore, POP4 appears not to be an inhibitor of the NLRP3 inflammasome and is unlikely to inhibit other ASC-dependent inflammasomes"]
+  [source: PMID:24871464 "Therefore, POP4 appears not to be an inhibitor of the NLRP3 inflammasome and is unlikely to inhibit other ASC-dependent inflammasomes"]
 - Cell cycle / apoptosis: HeLa overexpression, only under CHX (+TNF)
-  [PMID:24871464 "Further, apoptosis (as indicated by hypodiploid nuclei) was significantly increased by POP4, but only in the presence of both CHX and TNFα (Fig. 6D)."]
+  [source: PMID:24871464 "Further, apoptosis (as indicated by hypodiploid nuclei) was significantly increased by POP4, but only in the presence of both CHX and TNFα (Fig. 6D)."]
 
 **Decisions.** 11 rows: 9 ACCEPT (4 location, TNF and TLR signalling, S536 phosphorylation,
 two NOT rows), 2 KEEP_AS_NON_CORE (apoptosis, cell cycle). No REMOVE: every row is

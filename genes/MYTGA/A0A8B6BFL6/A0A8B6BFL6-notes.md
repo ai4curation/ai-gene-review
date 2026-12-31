@@ -40,16 +40,14 @@ as support for DNA integration and DNA recombination. Those claims are dropped b
 
 - RNA-directed DNA polymerase activity (GO:0003964). The RT domain retains motif C `YLDD`
   (300-303). Within the DIRS order, the DIRS-1 RT is genetically required and acts in trans
-  [PMID:32170321 "indicated that the endogenous DIRS-1 reverse transcriptase can act in trans"].
+  [source: PMID:32170321 "indicated that the endogenous DIRS-1 reverse transcriptase can act in trans"].
 - RNA-DNA hybrid ribonuclease activity (GO:0004523). This rests on the cd09275 RNase H
   assignment and the alignment to the DIRS-1 RNase H, with a candidate SDA-context first
   carboxylate at 463. It is weaker than the RT claim.
 - Retrotransposition (GO:0032197). The RT does the cDNA-synthesis step, so it participates
   in the process. This is not just a necessity argument.
 - NOT transferred: DNA integration and DNA recombination. In DIRS elements these steps
-  belong to the separately encoded tyrosine recombinase [PMID:32170321 "As this name
-  suggests, the group is characterized by the presence of tyrosine recombinases instead of an
-  integrase (INT) or endonuclease"], and this protein has no YR domain.
+  belong to the separately encoded tyrosine recombinase [source: PMID:32170321 "As this name suggests, the group is characterized by the presence of tyrosine recombinases instead of an integrase (INT) or endonuclease"], and this protein has no YR domain.
 - NOT transferred: nucleus and cytoplasm. No evidence supports them. The earlier review
   inferred them by analogy to LINE-1, which is the wrong element order. Hepadnavirus-specific
   biology (protein priming, capsid-internal replication, DNA-dependent DNA polymerase,

@@ -47,8 +47,7 @@ invented function.
 - BUT: the **cached PMID:11733989 abstract** ("Purification and characterization of the 1.0 MDa
   CCR4-NOT complex identifies two novel components") lists the identified 1.0 MDa components as
   "CCR4, CAF1, NOT1-5 and two new proteins, **CAF40 and CAF130**" — the abstract does **not**
-  name CAF120 [PMID:11733989 "The 1.0 MDa complex was found to contain CCR4, CAF1, NOT1-5 and
-  two new proteins, CAF40 and CAF130."]. The full text is not in our cache (full_text_available:
+  name CAF120 [source: PMID:11733989 "The 1.0 MDa complex was found to contain CCR4, CAF1, NOT1-5 and two new proteins, CAF40 and CAF130."]. The full text is not in our cache (full_text_available:
   false), so I cannot confirm what the paper says about CAF120 specifically.
 - Critically, the **GO ontology's own definition of GO:0030015 "CCR4-NOT core complex"**
   enumerates the Saccharomyces core subunits as "Ccr4p, Caf1p, Caf40p, Caf130p, Not1p, Not2p,
@@ -73,9 +72,7 @@ invented function.
   nucleus). Reasonable, evidence-backed subcellular locations.
 - PMID:25028499 (Lee et al. 2014, "Proteome-wide remodeling of protein location and function by
   stress"; abstract-only in cache) reports that under **DNA-damaging conditions** Caf120 (among
-  Tsr1, Dip5, Skg6, Lte1, Nnf2) **changes subcellular location** [PMID:25028499 "under
-  DNA-damaging conditions, Tsr1, Caf120, Dip5, Skg6, Lte1, and Nnf2 change subcellular
-  location"]. This is a condition-dependent relocalization observation, consistent with the
+  Tsr1, Dip5, Skg6, Lte1, Nnf2) **changes subcellular location** [source: PMID:25028499 "under DNA-damaging conditions, Tsr1, Caf120, Dip5, Skg6, Lte1, and Nnf2 change subcellular location"]. This is a condition-dependent relocalization observation, consistent with the
   multi-compartment (cytoplasm/nucleus/bud neck) steady-state localization.
 
 ## Phenotypes (SGD, background context — not directly annotatable here)
@@ -146,11 +143,11 @@ primary paper (NOT taking falcon's word for it):
   intermediate-processing enzymes across mitosis and meiosis and found CAF120 as a meiosis-
   specific (metaphase-I-enriched) interactor of the MutLgamma (Mlh1-Mlh3)-Exo1 crossover
   machinery. A functional screen showed caf120Δ reproducibly REDUCES crossover frequency:
-  [PMID:31351878 "Rtk1, Caf120, and Chd1 as regulators of crossing-over"] and
-  [PMID:31351878 "chd1Δ, rtk1Δ, and caf120Δ" (the 3 of 5 mutants with reduced genetic distance)].
+  [source: PMID:31351878 "Rtk1, Caf120, and Chd1 as regulators of crossing-over"] and
+  [source: PMID:31351878 "chd1Δ, rtk1Δ, and caf120Δ"] (the 3 of 5 mutants with reduced genetic distance).
 - The authors characterized the MECHANISM only for the co-identified factor Chd1 (via DNA
   binding), and explicitly leave CAF120 as unresolved:
-  [PMID:31351878 "Rtk1 and Caf120 are interesting candidates for further functional analyses"].
+  [source: PMID:31351878 "Rtk1 and Caf120 are interesting candidates for further functional analyses"].
 - Verified independently via PubMed/abstract (PMID:31351878) and WebSearch — the abstract states
   the same. This is a genuine experimental role, so CAF120 is NOT wholly dark; it is MF-dark with
   one now-known BP (meiotic crossover regulation) whose mechanism is a residual sub-gap.

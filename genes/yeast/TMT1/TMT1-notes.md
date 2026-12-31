@@ -20,19 +20,13 @@ found no newer primary characterisation of Tmt1.
 
 - Gene identity and activity: deletion of YER175c abolishes extract methyltransferase
   activity toward trans-aconitate, cis-aconitate, isocitrate and citrate; plasmid
-  reintroduction overexpresses it [PMID:11695919 "Extracts of a yeast strain with a
-  disrupted YER175c gene demonstrate a complete loss of activity toward the methyl-accepting
-  substrates trans-aconitate, cis-aconitate, DL-isocitrate, and citrate."].
+  reintroduction overexpresses it [source: PMID:11695919 "Extracts of a yeast strain with a disrupted YER175c gene demonstrate a complete loss of activity toward the methyl-accepting substrates trans-aconitate, cis-aconitate, DL-isocitrate, and citrate."].
 - Substrate preference: trans-aconitate is the best of the tricarboxylates tested (Km 0.66
-  mM); others are very poor [PMID:11695919 "We found that trans-aconitate was the best
-  substrate with a Km of 0.66 mM."].
-- Localization: activity is cytosolic and rises at the diauxic shift [PMID:11695919 "the
-  activity of the yeast trans-aconitate methyltransferase is localized in the cytosol and
-  increases markedly as cells undergo the metabolic transition at the diauxic shift"].
+  mM); others are very poor [source: PMID:11695919 "We found that trans-aconitate was the best substrate with a Km of 0.66 mM."].
+- Localization: activity is cytosolic and rises at the diauxic shift [source: PMID:11695919 "the activity of the yeast trans-aconitate methyltransferase is localized in the cytosol and increases markedly as cells undergo the metabolic transition at the diauxic shift"].
   The genome-wide GFP screen also calls it cytoplasmic (UniProt, PubMed:14562095).
 - Major endogenous substrate: (2R,3S)-3-isopropylmalate (leucine pathway intermediate),
-  with kinetics similar to trans-aconitate [PMID:15147181 "The Tmt1 methyltransferase
-  recognizes (2R,3S)-3-isopropylmalate with similar kinetics as it does trans-aconitate"].
+  with kinetics similar to trans-aconitate [source: PMID:15147181 "The Tmt1 methyltransferase recognizes (2R,3S)-3-isopropylmalate with similar kinetics as it does trans-aconitate"].
   Note: all measurements are in Tmt1-overexpressing extracts, not purified enzyme.
 - Product and signalling: methylation yields 3-isopropylmalate-1-methyl ester, which is
   secreted and enhances haploid invasive growth; TMT1 is induced by amino-acid (especially

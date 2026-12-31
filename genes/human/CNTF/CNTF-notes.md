@@ -6,10 +6,10 @@ Reviewed 2026-12-23. Status DRAFT. All 69 GOA rows reviewed; rows sharing a term
 ## What the gene is
 
 Ciliary neurotrophic factor, a cytosolic IL-6-family cytokine with no signal peptide
-[PMID:1861138 "like these homologues, lacks an apparent secretion signal sequence"], acting through
-CNTFR, gp130 and LIFR [PMID:36930708 "CNTF binds to CNTF receptor subunit alpha (CNTFRα) first and then assembles into a 1:1:1:1 quaternary signaling complex with gp130 and LIFR"]
+[source: PMID:1861138 "like these homologues, lacks an apparent secretion signal sequence"], acting through
+CNTFR, gp130 and LIFR [source: PMID:36930708 "CNTF binds to CNTF receptor subunit alpha (CNTFRα) first and then assembles into a 1:1:1:1 quaternary signaling complex with gp130 and LIFR"]
 or soluble CNTFR (PMID:7681218), and in human also IL-6R (PMID:12643274). Neuronal survival
-[PMID:1883844 "High-purified recombinant human CNTF supported the survival of chick embryo parasympathetic, sympathetic and sensory neurons in culture at low picomolar concentrations."].
+[source: PMID:1883844 "High-purified recombinant human CNTF supported the survival of chick embryo parasympathetic, sympathetic and sensory neurons in culture at low picomolar concentrations."].
 
 ## Sources and limits
 

@@ -5,29 +5,29 @@ UniProt: O94925 (GLSK_HUMAN), "Glutaminase kidney isoform, mitochondrial"; gene 
 ## Identity and core biochemistry
 
 GLS is the kidney-type / phosphate-activated glutaminase. Two catalytically active isoforms exist by alternative splicing: **KGA** (isoform 1, O94925-1) and **GAC / Glutaminase C** (isoform 3, O94925-3); a third splice product **GAM** (isoform 2, O94925-2) lacks catalytic activity.
-- Catalytic reaction (UniProt CATALYTIC ACTIVITY): [file:human/GLS/GLS-uniprot.txt "Reaction=L-glutamine + H2O = L-glutamate + NH4(+)"]; EC=3.5.1.2; Rhea:RHEA:15889.
-- FUNCTION (UniProt): [file:human/GLS/GLS-uniprot.txt "Catalyzes the first reaction in the primary pathway for the"] renal catabolism of glutamine; plays a role in maintaining acid-base homeostasis; regulates the levels of the neurotransmitter glutamate.
-- Isoform 2 (GAM): [file:human/GLS/GLS-uniprot.txt "Lacks catalytic activity."]
-- [PMID:22049910 "Glutaminase (GLS1/2) catalyzes the conversion of L-glutamine to L-glutamate and ammonia."]
-- [PMID:24451979 "Glutaminase controls the first step in the glutaminolysis pathway by converting glutamine (Gln) to glutamate (Glu), with subsequent enzymatic reactions generating aspartate, malate, pyruvate, citrate, alanine, and lactate"] — feeds glutamate into the TCA cycle (glutaminolysis/anaplerosis).
-- [PMID:11015561 "One isoform contains an open reading frame with high homology with the rat kidney-type glutaminase, suggesting that this isoform represents the human kidney-type glutaminase, hKGA."] and the catalytically inactive hGAM is muscle-specific.
+- Catalytic reaction (UniProt CATALYTIC ACTIVITY): [source: file:human/GLS/GLS-uniprot.txt "Reaction=L-glutamine + H2O = L-glutamate + NH4(+)"]; EC=3.5.1.2; Rhea:RHEA:15889.
+- FUNCTION (UniProt): [source: file:human/GLS/GLS-uniprot.txt "Catalyzes the first reaction in the primary pathway for the"] renal catabolism of glutamine; plays a role in maintaining acid-base homeostasis; regulates the levels of the neurotransmitter glutamate.
+- Isoform 2 (GAM): [source: file:human/GLS/GLS-uniprot.txt "Lacks catalytic activity."]
+- [source: PMID:22049910 "Glutaminase (GLS1/2) catalyzes the conversion of L-glutamine to L-glutamate and ammonia."]
+- [source: PMID:24451979 "Glutaminase controls the first step in the glutaminolysis pathway by converting glutamine (Gln) to glutamate (Glu), with subsequent enzymatic reactions generating aspartate, malate, pyruvate, citrate, alanine, and lactate"] — feeds glutamate into the TCA cycle (glutaminolysis/anaplerosis).
+- [source: PMID:11015561 "One isoform contains an open reading frame with high homology with the rat kidney-type glutaminase, suggesting that this isoform represents the human kidney-type glutaminase, hKGA."] and the catalytically inactive hGAM is muscle-specific.
 
 ## Subcellular location
 
 Mitochondrion; the mature enzyme is generated from a ~74-kDa cytosolic precursor imported and processed by the mitochondrial-processing peptidase (MPP) to 68-/65-kDa matrix chains.
-- [file:human/GLS/GLS-uniprot.txt "The 74-kDa cytosolic precursor is"] translocated into the mitochondria and processed... to yield the mature 68- and 65-kDa subunits.
-- Matrix chains: [file:human/GLS/GLS-uniprot.txt "Mitochondrion matrix {ECO:0000250|UniProtKB:P13264}."]
-- GAC is distinctly mitochondrial: [PMID:22228304 "GAC is distinctly mitochondrial"].
-- Brain GA cDNA encodes a protein with an N-terminal mitochondrial targeting signal: [PMID:10719215 "N-terminal mitochondrial targeting signal"].
-- KGA can be relocalised from mitochondria to neurite terminals by ATCAY/Caytaxin: [PMID:16899818 "relocalised \nKGA from the mitochondria to neurite terminals"].
-- The cytosol annotation (GO:0005829, IEA UniProtKB-SubCell) reflects the cytosolic precursor stage of isoform 1 before mitochondrial import ([file:human/GLS/GLS-uniprot.txt "Cytoplasm, cytosol"]); it is a real but non-core, transient localization.
+- [source: file:human/GLS/GLS-uniprot.txt "The 74-kDa cytosolic precursor is"] translocated into the mitochondria and processed... to yield the mature 68- and 65-kDa subunits.
+- Matrix chains: [source: file:human/GLS/GLS-uniprot.txt "Mitochondrion matrix {ECO:0000250|UniProtKB:P13264}."]
+- GAC is distinctly mitochondrial: [source: PMID:22228304 "GAC is distinctly mitochondrial"].
+- Brain GA cDNA encodes a protein with an N-terminal mitochondrial targeting signal: [source: PMID:10719215 "N-terminal mitochondrial targeting signal"].
+- KGA can be relocalised from mitochondria to neurite terminals by ATCAY/Caytaxin: [source: PMID:16899818 "relocalised KGA from the mitochondria to neurite terminals"].
+- The cytosol annotation (GO:0005829, IEA UniProtKB-SubCell) reflects the cytosolic precursor stage of isoform 1 before mitochondrial import ([source: file:human/GLS/GLS-uniprot.txt "Cytoplasm, cytosol"]); it is a real but non-core, transient localization.
 
 ## Quaternary structure / regulation
 
 - Homotetramer, dimer of dimers (UniProt SUBUNIT, citing PubMed:22538822, 26988803, 28526749, 29317493). Tetramerization is coupled to activation.
 - Phosphate-activated; BPTES/CB-839-class allosteric inhibitors bind at the dimer interface and lock a nonproductive tetramer.
-  - [PMID:22049910 "Two BPTES molecules bind at an interface region of the GAC \ntetramer in a manner that appears to lock the GAC tetramer into a nonproductive \nconformation."]
-  - Phosphate activation / tetramerization: [PMID:22228304 "the \ntetramerization-induced lifting of a \"gating loop\" as essential for the \nphosphate-dependent activation process"].
+  - [source: PMID:22049910 "Two BPTES molecules bind at an interface region of the GAC tetramer in a manner that appears to lock the GAC tetramer into a nonproductive conformation."]
+  - Phosphate activation / tetramerization: [source: PMID:22228304 "the tetramerization-induced lifting of a ... as essential for the phosphate-dependent activation process"].
 - Active-site catalytic residues (KGA numbering): catalytic nucleophile Ser286, Lys289 general base, Tyr466; substrate/active-site residues Tyr249, Asn335, Glu381, Asn388, Tyr414, Val484 ([PMID:24451979]). DON covalently modifies Ser286.
 - KGA activity is stimulated by EGF/Raf-Mek-Erk phosphorylation and the enzyme associates with RAF1/MAP2K2 ([PMID:22538822]); interacts with ATCAY (Caytaxin), which relocalises it and reduces its activity ([PMID:16899818]).
 - C-terminal ANK repeats: [PMID:28526749] — glutaminase ANK repeats fold via intramolecular contacts that occlude the usual ANK protein-protein-interaction surface and limit assembly into supra-tetrameric filaments.
@@ -35,12 +35,12 @@ Mitochondrion; the mature enzyme is generated from a ~74-kDa cytosolic precursor
 ## Biological roles
 
 - Glutaminolysis / anaplerosis: first, committed step feeding glutamate to TCA (via GLUD1/transaminases -> alpha-ketoglutarate). Central to cancer "glutamine addiction"; drug target (CB-839/telaglenastat, BPTES).
-  - [PMID:29317493 "This requirement is met by the overexpression of glutaminase C \n(GAC), which catalyzes the first step in glutamine metabolism and therefore \nrepresents a potential therapeutic target."]
+  - [source: PMID:29317493 "This requirement is met by the overexpression of glutaminase C (GAC), which catalyzes the first step in glutamine metabolism and therefore represents a potential therapeutic target."]
 - Renal ammoniagenesis / acid-base homeostasis (UniProt FUNCTION).
 - Brain glutamate-glutamine cycle: supplies neurotransmitter glutamate.
-  - [PMID:16899818 "KGA converts glutamine to glutamate, which could serve as an important \nsource of neurotransmitter."]
+  - [source: PMID:16899818 "KGA converts glutamine to glutamate, which could serve as an important source of neurotransmitter."]
 - Intracellular glutamate homeostasis: gain-of-function Ser482Cys causes hyperactivity, increased glutamate/decreased glutamine.
-  - [PMID:30239721 "increased glutamate and decreased glutamine \nconcentrations were measured in urine and fibroblasts"]; "we describe an inborn error of glutamate metabolism caused by a GLS hyperactivity variant".
+  - [source: PMID:30239721 "increased glutamate and decreased glutamine concentrations were measured in urine and fibroblasts"]; "we describe an inborn error of glutamate metabolism caused by a GLS hyperactivity variant".
 
 ## Disease
 

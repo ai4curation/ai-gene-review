@@ -80,7 +80,7 @@ No ProtNLM2 file or prediction-evidence folder was opened in this pass, and none
 
 ### Evidence re-checked (quotes grep-verified against cached full text)
 
-- PMID:30309901 (Kikuchi 2018): FTSH12 is one of the six subunits of the 2-MD Ycf2/FtsHi import motor, and the only one that keeps the FtsH zinc site. Two points bear on the protease question and were missing from the earlier pass: [PMID:30309901 "Hydrophobic residues at the pore loop ... were well conserved in FtsHi1, FtsHi2, FtsHi3, FtsHi4, and FtsHi5, but not in FtsH12"] and [PMID:30309901 "We also detected trace amounts of FtsH12 in the pull-down fraction"]. The authors also write [PMID:30309901 "The role of FtsH12 in the complex remains unclear, but its zinc binding motif is not crucial for its essential function"].
+- PMID:30309901 (Kikuchi 2018): FTSH12 is one of the six subunits of the 2-MD Ycf2/FtsHi import motor, and the only one that keeps the FtsH zinc site. Two points bear on the protease question and were missing from the earlier pass: [source: PMID:30309901 "Hydrophobic residues at the pore loop ... were well conserved in FtsHi1, FtsHi2, FtsHi3, FtsHi4, and FtsHi5, but not in FtsH12"] and [source: PMID:30309901 "We also detected trace amounts of FtsH12 in the pull-down fraction"]. The authors also write [source: PMID:30309901 "The role of FtsH12 in the complex remains unclear, but its zinc binding motif is not crucial for its essential function"].
 - PMID:33216923 (Mielke 2021): inner-envelope localization with the AAA+ and catalytic domains facing the stroma, and normal N-terminal maturation of imported proteins whatever the FTSH12 level.
 - PMID:39197452 (Liang 2024, Cell; abstract only): heterohexameric AAA+ motor structure.
 

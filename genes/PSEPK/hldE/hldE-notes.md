@@ -3,12 +3,10 @@
 - Q88D93 is a bifunctional HldE whose kinase domain forms
   D-glycero-beta-D-manno-heptose 1,7-bisphosphate and whose
   adenylyltransferase domain forms ADP-D-glycero-beta-D-manno-heptose
-  [file:PSEPK/hldE/hldE-uniprot.txt, "yielding
-  ADP-D-glycero-beta-D-manno-heptose"].
+  [source: file:PSEPK/hldE/hldE-uniprot.txt "yielding ADP-D-glycero-beta-D-manno-heptose"].
 - The target-genome analysis found no credible HldD/GmhD ortholog by KEGG,
   UniProt/UniRef, RefSeq, or genome-level similarity search
-  [file:projects/P_PUTIDA/deep-research/PSEPK__adp-heptose-biosynthesis__ppu00541-deep-research-openscientist.md,
-  "is a genome-confirmed GAP in KT2440"]. No broad NAD-dependent epimerase is
+  [source: file:projects/P_PUTIDA/deep-research/PSEPK__adp-heptose-biosynthesis__ppu00541-deep-research-openscientist.md "is a genome-confirmed GAP in KT2440"]. No broad NAD-dependent epimerase is
   assigned to fill this step.
 - GO:0097171 names the downstream ADP-L,D-heptose endpoint and remains
   `UNDECIDED`. GO has no process term for the directly produced ADP-D,D-heptose
@@ -19,7 +17,7 @@
 All 11 seeded annotations were reviewed individually. Both exact catalytic activities are accepted by curated HldE-specific domain/rule evidence with E. coli primary homolog support, not a KT2440 biochemical assay.
 
 - The reaction order is HldE kinase → GmhB phosphatase → HldE adenylyltransferase. It is essential to retain the intervening C-7 dephosphorylation, since HldE's second domain consumes heptose 1-phosphate, not the bisphosphate kinase product.
-- [PMID:11751812, "Synthetic d -β- d -heptose 1-phosphate was incubated with the RfaE protein and ATP, resulting in a peak comigrating with synthetic ADP- d -β- d -heptose"] supports the E. coli reaction. The tested proteins are E. coli and, in some coupled mixtures, A. thermoaerophilus; Q88D93 was not assayed in this study.
+- [source: PMID:11751812 "Synthetic d -β- d -heptose 1-phosphate was incubated with the RfaE protein and ATP, resulting in a peak comigrating with synthetic ADP- d -β- d -heptose"] supports the E. coli reaction. The tested proteins are E. coli and, in some coupled mixtures, A. thermoaerophilus; Q88D93 was not assayed in this study.
 - The adenylyltransferase transfers **AMP**, not ADP, from ATP to the phosphate-bearing sugar, releasing pyrophosphate. The previous review and UniProt CC:FUNCTION phrase "ADP transfer" were chemically misleading. The review now quotes the correct curated CC:CATALYTIC ACTIVITY equation. Immutable UniProt source text was preserved.
 - Kinase, alcohol-acceptor phosphotransferase, nucleotidyltransferase and broad catalytic/transferase rows are MODIFY to the appropriate one or both existing exact activities. ATP binding is accepted as core cosubstrate recognition. Carbohydrate metabolism is refined to nucleotide-sugar biosynthesis without imposing terminal stereochemistry.
 - Cytosol was UNDECIDED in this round and is now ACCEPT (see the 2026-11-02 entry): TreeGrafter supplies the original annotation and no independent target localization statement was found, but the PAINT node the graft descends from is seeded by E. coli HldE's own IDA cytosol rows. Purified soluble E. coli HldE is compatible with the inference but still does not directly localize native Q88D93.
@@ -67,8 +65,7 @@ two independent committed sources rather than the earlier unresolved assignment:
   [file:interpro/panther/PTHR43103/PTHR43103-entries.csv].
 - The project deep-research page reaches the same conclusion from KEGG,
   UniProt/UniRef, RefSeq and genome-level similarity search
-  [file:projects/P_PUTIDA/deep-research/PSEPK__adp-heptose-biosynthesis__ppu00541-deep-research-openscientist.md,
-  "is a genome-confirmed GAP in KT2440"].
+  [source: file:projects/P_PUTIDA/deep-research/PSEPK__adp-heptose-biosynthesis__ppu00541-deep-research-openscientist.md "is a genome-confirmed GAP in KT2440"].
 
 A reproducible UniProt query, with *P. aeruginosa* as a positive control, is
 committed at `hldE-bioinformatics/` (script, raw TSV, RESULTS.md) so the negative is

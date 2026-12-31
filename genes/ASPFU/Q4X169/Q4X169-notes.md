@@ -20,27 +20,18 @@ UniProt already projects this from Rhea/EC, and the broader GO:0004152 and
 GO:0016627 rows can be narrowed to it. Pinder et al. summarize the mechanistic
 distinction: class 2 fungal DHODH is targeted by olorofim in the quinone channel,
 blocking ubiquinone-mediated FMN reoxidation and DHO oxidation to orotate
-[PMID:37531380 "Olorofim selectively targets the fungal class 2 DHODH and is
-predicted to bind in the quinone channel, preventing ubiquinone-mediated
-reoxidation of FMN and thus inhibiting the oxidation of DHO to orotate"]. Oliver
+[source: PMID:37531380 "Olorofim selectively targets the fungal class 2 DHODH and is predicted to bind in the quinone channel, preventing ubiquinone-mediated reoxidation of FMN and thus inhibiting the oxidation of DHO to orotate"]. Oliver
 et al. is the primary F901318/olorofim mechanism paper; the PMC cache is
 abstract-only, but the abstract records fungal DHODH as the target and says the
-authors homology-modeled A. fumigatus DHODH for inhibitor binding [PMID:27791100
-"Homology modeling of Aspergillus fumigatus DHODH has identified a predicted
-binding mode of the inhibitor and important interacting amino acid residues"].
+authors homology-modeled A. fumigatus DHODH for inhibitor binding [source: PMID:27791100 "Homology modeling of Aspergillus fumigatus DHODH has identified a predicted binding mode of the inhibitor and important interacting amino acid residues"].
 Buil et al. then selected A. fumigatus olorofim-resistant isolates, found a
 PyrE G119 hotspot, assayed mutant recombinant DHODH, and directly introduced
-G119C into A. fumigatus [PMID:35109772 "The effect on olorofim susceptibility of
-mutations in PyrE at locus G119 was proven by both olorofim inhibition assay of
-mutant recombinant DHODH and by introducing the PyrE G119C mutation directly in
-A. fumigatus."].
+G119C into A. fumigatus [source: PMID:35109772 "The effect on olorofim susceptibility of mutations in PyrE at locus G119 was proven by both olorofim inhibition assay of mutant recombinant DHODH and by introducing the PyrE G119C mutation directly in A. fumigatus."].
 
 The Buil PyrE numbering aligns with Q4X169 at residue level: Q4X169 residues
 111-120 are `DAEEAHHIGV`, placing H116 and G119 in the same local context as
 the H116 outlier and G119 hotspot in the Buil study. The Buil mutagenesis primer
-altered the wild-type `GGT` in `CGCATCATATTxyzGTGGAAGCTCT` [PMID:35109772 "The
-sequence of xyz (GGT in wild type) was: GTT for G119V; GCT for G119A; AGT for
-G119S; TGT for G119C."], and `ATT-GGT-GTG-GAA-GCT-CT` translates across Q4X169
+altered the wild-type `GGT` in `CGCATCATATTxyzGTGGAAGCTCT` [source: PMID:35109772 "The sequence of xyz (GGT in wild type) was: GTT for G119V; GCT for G119A; AGT for G119S; TGT for G119C."], and `ATT-GGT-GTG-GAA-GCT-CT` translates across Q4X169
 I118-G119-V120-E121-A122-L123.
 
 My initial sparse-checkout search for `DHODH`, `dihydroorotate`, `PyrE`, `pyrE`,

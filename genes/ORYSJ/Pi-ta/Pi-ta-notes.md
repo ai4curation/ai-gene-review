@@ -10,9 +10,7 @@
   taxon 4530 *Oryza sativa*), which has **Ala918** (`...LPWLLSLPAMHLQPDLMIV`).
   Checked by fetching both FASTA sequences from UniProt REST.
 - So Q84UB1 is the product of a **susceptible pi-ta(-) allele**. Bryan et al.:
-  [PMID:11090207 "Susceptible rice varieties contain pi-ta(-) alleles encoding
-  predicted proteins that share a single amino acid difference relative to the
-  Pi-ta resistance protein: serine instead of alanine at position 918."]
+  [source: PMID:11090207 "Susceptible rice varieties contain pi-ta(-) alleles encoding predicted proteins that share a single amino acid difference relative to the Pi-ta resistance protein: serine instead of alanine at position 918."]
 - Gramene attached the same IMP `defense response` (PMID:11090207) and the same
   IEA set to both Q84UB1 and Q9AY26. GO annotation is gene-level, so this is not
   a mistake as such, but it means the reviewed record is the allele that the
@@ -31,20 +29,11 @@
 
 ## Historical model (2000-2004)
 
-- Map-based cloning; [PMID:11090207 "Pi-ta encodes a predicted 928-amino acid
-  cytoplasmic receptor with a centrally localized nucleotide binding site."]
-- Transient co-expression assay: [PMID:11090207 "Transient expression in rice
-  cells of a Pi-ta(+) R gene together with AVR-Pita(+) induces a resistance
-  response."] and the Ser918 allele does not.
-- Direct binding: [PMID:10921881 "AVR-Pita 176 protein is shown to bind
-  specifically to the LRD of the Pi-ta protein, both in the yeast two-hybrid
-  system and in an in vitro binding assay."] and [PMID:10921881 "Consistent with
-  the results obtained from the yeast two-hybrid system, the susceptible LRD
-  A918S protein did not bind to AVR-Pita 176 under the same conditions (Figure 6
-  C)."]
+- Map-based cloning; [source: PMID:11090207 "Pi-ta encodes a predicted 928-amino acid cytoplasmic receptor with a centrally localized nucleotide binding site."]
+- Transient co-expression assay: [source: PMID:11090207 "Transient expression in rice cells of a Pi-ta(+) R gene together with AVR-Pita(+) induces a resistance response."] and the Ser918 allele does not.
+- Direct binding: [source: PMID:10921881 "AVR-Pita 176 protein is shown to bind specifically to the LRD of the Pi-ta protein, both in the yeast two-hybrid system and in an in vitro binding assay."] and [source: PMID:10921881 "Consistent with the results obtained from the yeast two-hybrid system, the susceptible LRD A918S protein did not bind to AVR-Pita 176 under the same conditions (Figure 6 C)."]
 - Localisation was never measured; "putative cytoplasmic" is inferred from
-  architecture [PMID:10921881 "Pi-ta is a single copy gene encoding a putative
-  cytoplasmic protein of 928 amino acids"].
+  architecture [source: PMID:10921881 "Pi-ta is a single copy gene encoding a putative cytoplasmic protein of 928 amino acids"].
 - US germplasm association study [PMID:18943978] (abstract only): Pi-ta marker
   co-segregates with resistance to races IB-49 and IC-17. Linkage only; does not
   separate Pi-ta from linked Ptr.
@@ -52,20 +41,15 @@
 ## Ptr and the 2024 revision
 
 - Zhao et al. 2018 cloned Ptr, an ARM-repeat protein next to Pi-ta:
-  [PMID:29795191 "These data indicate that Ptr is required for a
-  broader-spectrum of blast resistance than Pi-ta alone."] At the time Ptr was
+  [source: PMID:29795191 "These data indicate that Ptr is required for a broader-spectrum of blast resistance than Pi-ta alone."] At the time Ptr was
   framed as acting together with Pi-ta.
-- Xiao et al. 2024 (abstract only in cache): [PMID:38834685 "we found that
-  AVR-Pita recognition relies solely on Ptr and that the NLR Pi-ta has no role
-  in it, indicating that it is not the Pi-ta resistance gene."] PtrB confers
+- Xiao et al. 2024 (abstract only in cache): [source: PMID:38834685 "we found that AVR-Pita recognition relies solely on Ptr and that the NLR Pi-ta has no role in it, indicating that it is not the Pi-ta resistance gene."] PtrB confers
   "Pi-ta" resistance, PtrA confers Pi-ta2 resistance. Deep research reports that
   they could not reproduce the yeast two-hybrid interaction and that four
   independent NLR pi-ta mutants in IR64 stayed resistant
   [file:ORYSJ/Pi-ta/Pi-ta-deep-research-falcon.md].
 - Contrary data: He et al. 2022 (full text) knocked out the Fuhui 2663 allele:
-  [PMID:36050368 "Using CRISPR/Cas9 genome editing technology, we knocked out
-  Pita-Fuhui2663 in Fuhui 2663 and found that the knockout mutants lost its
-  resistance, indicating that Pita-Fuhui2663 confers blast resistance."] Only
+  [source: PMID:36050368 "Using CRISPR/Cas9 genome editing technology, we knocked out Pita-Fuhui2663 in Fuhui 2663 and found that the knockout mutants lost its resistance, indicating that Pita-Fuhui2663 confers blast resistance."] Only
   two lines, one isolate (KJ201), AVR status of KJ201 not tested, and no
   complementation reported. Off-target edits or effects on the linked Ptr
   region were not excluded.

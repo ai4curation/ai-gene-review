@@ -4,9 +4,7 @@
 
 - fetch-gene first failed on an OLS NCBITaxon lookup (404); a re-run completed and
   created the stub. UniProt id is C6F010 (no switch). GOA: 6 IEA rows.
-- Identity: C6F010 = ZmrbohD variant alpha [PMID:19592501 "A 2972 bp ZmrbohD
-  transcript was also cloned, which had an ORF of 2799 nucleotides, encoding a
-  protein of 932 amino acids"]; GeneID 100136880 (rbohD, Zm00001d052653).
+- Identity: C6F010 = ZmrbohD variant alpha [source: PMID:19592501 "A 2972 bp ZmrbohD transcript was also cloned, which had an ORF of 2799 nucleotides, encoding a protein of 932 amino acids"]; GeneID 100136880 (rbohD, Zm00001d052653).
 - PMID:20693409 (key paper) was read in full: expression-only evidence (BR induces
   ZmrbohA-D transcripts; ZmMPK5 and apoplastic H2O2 needed for the late phase).
   It does not justify any process annotation for this protein.

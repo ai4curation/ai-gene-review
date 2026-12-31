@@ -19,16 +19,9 @@
   fungal Hsp78 PAINT node.
 
 - SGD HSP78 is the experimental source for the fungal Hsp78 clade. Its product
-  is directly localized to the mitochondrial matrix [PMID:8413229,
-  "Submitochondrial fractionation showed that hsp78 is a soluble protein
-  located in the mitochondrial matrix."], cooperates with the mitochondrial Hsp70
-  system in substrate reactivation [PMID:11734006, "Studies on the chaperone
-  activity of Hsp78 show that its cooperation with the mitochondrial Hsp70
-  system, consisting of Ssc1p, Mdj1p and Mge1p, is needed for the efficient
-  reactivation of substrate proteins."], and has ATP-dependent disaggregation
-  activity [PMID:16460754, "The ATP-dependent disaggregation activity of Hsp78
-  was capable of reversing the preprotein import defect of a destabilized mutant
-  form of Ssc1."].
+  is directly localized to the mitochondrial matrix [source: PMID:8413229 "Submitochondrial fractionation showed that hsp78 is a soluble protein located in the mitochondrial matrix."], cooperates with the mitochondrial Hsp70
+  system in substrate reactivation [source: PMID:11734006 "Studies on the chaperone activity of Hsp78 show that its cooperation with the mitochondrial Hsp70 system, consisting of Ssc1p, Mdj1p and Mge1p, is needed for the efficient reactivation of substrate proteins."], and has ATP-dependent disaggregation
+  activity [source: PMID:16460754 "The ATP-dependent disaggregation activity of Hsp78 was capable of reversing the preprotein import defect of a destabilized mutant form of Ssc1."].
 
 - The broad `PANTHER:PTN000181243` rows were split by term. ATP hydrolysis and
   cellular response to heat were accepted because they apply across both Hsp104

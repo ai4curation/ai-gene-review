@@ -38,12 +38,9 @@ the UniProt record.
 
 - **Protein Ser/Thr kinase activity** (direct): in vitro autophosphorylation
   lost in kinase-dead D211A; consensus-motif peptide arrays; direct
-  phosphorylation of Atg9 [PMID:24440502 "The multimembrane-spanning protein
-  Atg9 is a direct target of this kinase essential for autophagy."]; of Atg4,
-  which inhibits Atg4 [PMID:28821724 "Here we show that phosphorylation by Atg1
-  inhibits Atg4 function"]; re-phosphorylation of Atg13 to end autophagy under
-  long starvation [PMID:33536246 "termination is mediated by re-phosphorylation
-  of Atg13 by the Atg1 protein kinase"]. Kinase activity is raised by
+  phosphorylation of Atg9 [source: PMID:24440502 "The multimembrane-spanning protein Atg9 is a direct target of this kinase essential for autophagy."]; of Atg4,
+  which inhibits Atg4 [source: PMID:28821724 "Here we show that phosphorylation by Atg1 inhibits Atg4 function"]; re-phosphorylation of Atg13 to end autophagy under
+  long starvation [source: PMID:33536246 "termination is mediated by re-phosphorylation of Atg13 by the Atg1 protein kinase"]. Kinase activity is raised by
   starvation or rapamycin and by Atg13 binding [PMID:10995454].
 - **Autophagosome formation**: required for autophagosome formation and
   autophagic vesicle accumulation [PMID:9190802, PMID:9224897]; the Atg1
@@ -102,9 +99,7 @@ the UniProt record.
 ## Follow-up on the UniProt FUNCTION text (2026-11-01)
 
 - UniProt says ATG1 is required for glycogen storage during stationary phase. The source shows that
-  autophagy-defective mutants make glycogen but cannot keep it [PMID:11486014 "Mutants defective for
-  autophagy were able to synthesize glycogen upon approaching the stationary phase, but were unable to
-  maintain their glycogen stores"]. This is an indirect effect of losing autophagy, so it is not annotated.
+  autophagy-defective mutants make glycogen but cannot keep it [source: PMID:11486014 "Mutants defective for autophagy were able to synthesize glycogen upon approaching the stationary phase, but were unable to maintain their glycogen stores"]. This is an indirect effect of losing autophagy, so it is not annotated.
 - UniProt also gives a role in regulating filamentous growth, citing PMID:17700056 ("Overexpression of
   autophagy-related genes inhibits yeast filamentous growth"; not cached). It is an overexpression
   phenotype and is treated as peripheral.

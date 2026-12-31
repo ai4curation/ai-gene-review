@@ -23,10 +23,10 @@ E. coli K-12 and P. putida KT2440 (see projects/PROTEIN_COMPLEX_FUNCTIONS.md):
   assimilation, motility, flagellum assembly, biofilm, envelope stress) and
   regulation of initiation are MARK_AS_OVER_ANNOTATED: the specificity in each
   cited paper belongs to a sigma factor or regulator
-  [PMID:28666008 "The promoter selectivity of Escherichia coli RNA polymerase (RNAP) is determined by the sigma subunit."].
+  [source: PMID:28666008 "The promoter selectivity of Escherichia coli RNA polymerase (RNAP) is determined by the sigma subunit."].
   GO:0008023 (a factor complex that acts on RNAP) is over-annotated for an RNAP
   subunit. Antitermination is kept as non-core: RNAP is part of the processive
-  antitermination complex [PMID:28452979 "render elongating RNA polymerase termination-resistant"].
+  antitermination complex [source: PMID:28452979 "render elongating RNA polymerase termination-resistant"].
 - Bare protein binding rows are removed under the protein-binding policy.
 - Membrane (HDA, blue-native complexome) is over-annotated; RNAP has no
   membrane anchor.
@@ -36,7 +36,7 @@ UniProt contributes EXP rows for 5'-3' RNA polymerase activity from whole-enzyme
 assays (PMID:18289874, PMID:33339820). These follow the same policy: MODIFY to
 GO:0003899 on beta/beta-prime, MARK_AS_OVER_ANNOTATED on alpha/omega. Omega is
 dispensable for activity in B. subtilis
-[PMID:18289874 "In transcription time-course assays all of the recombinant enzymes exhibited identical activity to native RNAP."].
+[source: PMID:18289874 "In transcription time-course assays all of the recombinant enzymes exhibited identical activity to native RNAP."].
 The B. subtilis core also carries the Firmicutes-specific delta (rpoE) and
 epsilon (rpoY/ykzG) subunits, which lie outside the conserved bacterial core
 module.

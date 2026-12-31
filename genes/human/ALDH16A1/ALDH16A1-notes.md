@@ -3,8 +3,8 @@
 ## 2026-10-04: PAINT/affinage review
 
 ALDH16A1 is a pseudoenzyme of the ALDH superfamily.
-- **Direct assay:** [PMID:30529746 "In contrast, human ALDH16A1 apparently lacks measurable aldehyde oxidation activity, suggesting that it is a pseudoenzyme, consistent with the absence of the catalytic Cys in its sequence."]
-- **Independent confirmation:** [PMID:40897711 "Surprisingly, ALDH16A1 lacks ALDH enzymatic activity, but binds to the anti-ferroptotic oxidoreductase thioredoxin (TXN), facilitating its translocation to the lysosome and subsequent degradation."]
+- **Direct assay:** [source: PMID:30529746 "In contrast, human ALDH16A1 apparently lacks measurable aldehyde oxidation activity, suggesting that it is a pseudoenzyme, consistent with the absence of the catalytic Cys in its sequence."]
+- **Independent confirmation:** [source: PMID:40897711 "Surprisingly, ALDH16A1 lacks ALDH enzymatic activity, but binds to the anti-ferroptotic oxidoreductase thioredoxin (TXN), facilitating its translocation to the lysosome and subsequent degradation."]
 
 Decisions:
 - **IBA GO:0004029 aldehyde dehydrogenase (NAD+) activity** (deep node PTN000192666): REMOVE. This is target-specific loss inside the clade, recorded in propagation_review as PROPAGATION_BAD / PSEUDO_OR_SUBACTIVITY_LOSS.

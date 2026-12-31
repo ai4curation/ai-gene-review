@@ -33,8 +33,7 @@ Suggested correction text:
 ## Evidence
 
 1. **Homology.** Cgl2304 is 40-44% identical over 91-99% of its length to six characterised
-   maltokinases [file:CORGL/Cgl2304/Cgl2304-bioinformatics/RESULTS.md "Cgl2304 is about 40-44%
-   identical to all six characterised maltokinases over 91-99% of its length."]:
+   maltokinases [source: file:CORGL/Cgl2304/Cgl2304-bioinformatics/RESULTS.md "Cgl2304 is about 40-44% identical to all six characterised maltokinases over 91-99% of its length."]:
    - Mvan A1TH50: 43.5%
    - Mtb O07177 and M. bovis Q7U2S7: 42.9%
    - M. smegmatis A0R6D9: 39.5%

@@ -7,13 +7,9 @@ PubMed MCP). fabB (PA1609) was reviewed earlier and shares the biology.
 ## Function
 
 - Dual dehydratase/isomerase of type II FAS; the isomerase introduces cis
-  unsaturation [file:PSEAE/fabA/fabA-uniprot.txt "Necessary for the introduction of
-  cis unsaturation into fatty acids. Catalyzes the dehydration of
-  (3R)-3-hydroxydecanoyl-ACP to E-(2)-decenoyl-ACP and then its isomerization to
-  Z-(3)-decenoyl-ACP"].
+  unsaturation [source: file:PSEAE/fabA/fabA-uniprot.txt "Necessary for the introduction of cis unsaturation into fatty acids. Catalyzes the dehydration of (3R)-3-hydroxydecanoyl-ACP to E-(2)-decenoyl-ACP and then its isomerization to Z-(3)-decenoyl-ACP"].
 - fabA/fabB cloned; chromosomal fabA mutants auxotrophic for UFA; fabAB operon
-  [PMID:9286984 "the mutants were auxotrophic for unsaturated fatty acids";
-  "fabA and fabB are cotranscribed"].
+  [source: PMID:9286984 "the mutants were auxotrophic for unsaturated fatty acids"] [source: PMID:9286984 "fabA and fabB are cotranscribed"].
 
 ## PseudoCAP IBA-seed assessment
 

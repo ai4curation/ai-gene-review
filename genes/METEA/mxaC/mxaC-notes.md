@@ -14,12 +14,12 @@ MxaC is part of the mxa operon in Methylorubrum extorquens AM1 (formerly Methylo
 The mxa operon contains genes involved in methanol oxidation: mxaFIRSACKLDGJ
 - mxaF and mxaI encode the large and small subunits of methanol dehydrogenase
 - mxaC is located between mxaA and mxaK
-- Identified by Morris et al. (1995) through sequencing of a 4.4-kb region [PMID:7592474 "DNA sequence for a 4.4-kb HindIII-XhoI Methylobacterium extorquens AM1 DNA fragment that is known to contain three genes (mxaAKL) involved in incorporation of calcium into methanol dehydrogenase"]
+- Identified by Morris et al. (1995) through sequencing of a 4.4-kb region [source: PMID:7592474 "DNA sequence for a 4.4-kb HindIII-XhoI Methylobacterium extorquens AM1 DNA fragment that is known to contain three genes (mxaAKL) involved in incorporation of calcium into methanol dehydrogenase"]
 
 ## Function
 
 ### Essential for Methanol Oxidation
-[PMID:7592474 "mutant complementation studies showed that mxaC is required for methanol oxidation"]
+[source: PMID:7592474 "mutant complementation studies showed that mxaC is required for methanol oxidation"]
 
 ### Role in Ca²⁺ Incorporation
 The auxiliary proteins MxaS, MxaC, and MxaL contain VWA domains and, along with MxaR (a MoxR-class AAA+ ATPase), likely assemble into a MoxR/VWA complex. This is an evolutionarily conserved prokaryotic machinery that specializes in metal cofactor insertion and presumably facilitates Ca²⁺ transport and incorporation into the methanol dehydrogenase complex [Nature Communications 2025, recent work on PQQ-dependent methanol dehydrogenase assembly].

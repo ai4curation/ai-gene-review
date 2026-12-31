@@ -18,18 +18,13 @@
 
 ## Function and topology
 
-- [file:GLUOX/pstC/pstC-uniprot.txt "Part of the binding protein-dependent transport system for
-  phosphate; probably responsible for the translocation of the substrate across the
-  membrane."] (`CC FUNCTION`, ECO:0000256|RuleBase:RU363054)
-- [file:GLUOX/pstC/pstC-uniprot.txt "SUBCELLULAR LOCATION: Cell inner membrane"] with
+- [source: file:GLUOX/pstC/pstC-uniprot.txt "Part of the binding protein-dependent transport system for phosphate; probably responsible for the translocation of the substrate across the membrane."] (`CC FUNCTION`, ECO:0000256|RuleBase:RU363054)
+- [source: file:GLUOX/pstC/pstC-uniprot.txt "SUBCELLULAR LOCATION: Cell inner membrane"] with
   `Multi-pass membrane protein` (`CC SUBCELLULAR LOCATION`, RuleBase).
 - Six PROSITE-ProRule/RuleBase transmembrane helices are annotated (34..62, 82..114,
   121..152, 172..195, 256..275, 295..318), the canonical MetI-like fold of an ABC-importer
   permease.
-- [PMID:40425722 "The Pst phosphate-specific transport system is a transmembrane protein
-  complex located in the bacterial inner membrane. The transmembrane sub-units PstA and
-  PstC bind to the periplasmic phosphate-binding protein, PstS, and to the cytoplasmic
-  signaling protein, PstB"]
+- [source: PMID:40425722 "The Pst phosphate-specific transport system is a transmembrane protein complex located in the bacterial inner membrane. The transmembrane sub-units PstA and PstC bind to the periplasmic phosphate-binding protein, PstS, and to the cytoplasmic signaling protein, PstB"]
 
 PstC is therefore one of the two transmembrane subunits of the PstSCAB ABC importer: it
 forms part of the translocation pathway, but the transport reaction is a property of the
@@ -92,18 +87,11 @@ by the accepted GO:0005886 plasma membrane row).
 Transposon disruption of `pstC` in *G. oxydans B58* gives the most acidic biolixiviant of the
 whole knockout collection and improved REE extraction:
 
-- [PMID:34795278 "The most acidic biolixiviant was produced by a disruption in the phosphate
-  transport gene δpstC at pH 2.09. In fact, 4 of the 11 mutant strains that produced a more
-  acidic biolixiviant were disrupted in genes involved in the phosphate-specific transport
-  system (δpstA, δpstB, δpstC, and δpstS)."]
-- [PMID:34795278 "Under phosphate-limiting conditions, the PstSCAB phosphate transporter will
-  activate the histidine kinase PhoR, which in turn phosphorylates the transcription factor
-  PhoB and activates the pho regulon, enabling phosphate solubilization and uptake"]
-- [PMID:34795278 "We speculate that by disrupting pstSCAB or PhoR, we prevent G. oxydans from
-  sensing when there is adequate phosphate in its environment and when to stop producing
-  biolixiviants."]
+- [source: PMID:34795278 "The most acidic biolixiviant was produced by a disruption in the phosphate transport gene δpstC at pH 2.09. In fact, 4 of the 11 mutant strains that produced a more acidic biolixiviant were disrupted in genes involved in the phosphate-specific transport system (δpstA, δpstB, δpstC, and δpstS)."]
+- [source: PMID:34795278 "Under phosphate-limiting conditions, the PstSCAB phosphate transporter will activate the histidine kinase PhoR, which in turn phosphorylates the transcription factor PhoB and activates the pho regulon, enabling phosphate solubilization and uptake"]
+- [source: PMID:34795278 "We speculate that by disrupting pstSCAB or PhoR, we prevent G. oxydans from sensing when there is adequate phosphate in its environment and when to stop producing biolixiviants."]
 - A clean deletion was less acidic than the transposon disruption
-  [PMID:40425722 "ΔpstC did not produce additional bioleaching improvement."], so even the
+  [source: PMID:40425722 "ΔpstC did not produce additional bioleaching improvement."], so even the
   direction of the effect is not a simple loss-of-function readout.
 
 No GO annotation is derived from this. The work is in strain B58 (locus tags `GO_nnnn`), not

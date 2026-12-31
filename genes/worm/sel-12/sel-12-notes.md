@@ -6,14 +6,14 @@
 - Paralogs: hop-1 (redundant presenilin), spe-4 (sperm-specific).
 
 ## Key findings
-- Identified as a lin-12(gf) suppressor acting in receiving cells [PMID:7566091 "we identified a new gene, sel-12, which appears to function in receiving cells to facilitate signalling mediated by lin-12 and glp-1."]
-- Acts upstream of the active ICD [PMID:9716525 "Reducing sel-12 activity can suppress the effects of elevated lin-12 activity when LIN-12 is activated by missense mutations but not when LIN-12 is activated by removal of the extracellular and transmembrane domains."]
+- Identified as a lin-12(gf) suppressor acting in receiving cells [source: PMID:7566091 "we identified a new gene, sel-12, which appears to function in receiving cells to facilitate signalling mediated by lin-12 and glp-1."]
+- Acts upstream of the active ICD [source: PMID:9716525 "Reducing sel-12 activity can suppress the effects of elevated lin-12 activity when LIN-12 is activated by missense mutations but not when LIN-12 is activated by removal of the extracellular and transmembrane domains."]
 - SEL-12::GFP perinuclear (ER/Golgi) [PMID:9716525]
 - Redundant with HOP-1; sel-12 single mutants primarily affect pi cell induction [PMID:11518514]
 - Neuronal: AIY neurite morphology and thermotaxis memory; human PS1 rescues [PMID:10917532]
 - SEL-10 (F-box) physically complexes with SEL-12; sel-10 loss suppresses sel-12 Egl [PMID:9861048]
 - Presenilins not required for SUP-17-dependent BMP signaling [PMID:28068334]
-- APL-1 lacks amyloid-beta region [PMID:8265668 "APL-1 does not appear to contain the beta-amyloid peptide."] -> amyloid-beta formation IBA is taxonomically inappropriate for worm.
+- APL-1 lacks amyloid-beta region [source: PMID:8265668 "APL-1 does not appear to contain the beta-amyloid peptide."] -> amyloid-beta formation IBA is taxonomically inappropriate for worm.
 
 ## Review decisions (summary)
 - Core MF: GO:0042500 aspartic endopeptidase activity, intramembrane cleaving; BP GO:0007220 Notch receptor processing; complex GO:0070765 gamma-secretase complex; ER/Golgi membrane.
@@ -34,12 +34,8 @@
 
 - WormBase says "sel-12 presenilin activity and/or levels are likely regulated by the SET/NAP
   protein sub-family member encoded by spr-2". The source is the spr screen
-  [PMID:11114162 "We identified four spr (suppressor of presenilin) genes by reverting the
-  egg-laying defective phenotype caused by a null allele of the sel-12 presenilin gene."].
-- Suppression needs the second presenilin [PMID:11114162 "loss of spr-2 activity suppresses
-  the egg-laying defective phenotype of different sel-12 alleles and requires activity of the
-  hop-1 presenilin gene, suggesting that suppression is accomplished by elevating presenilin
-  activity rather than by bypassing the need for presenilin activity"]. Because the screen used
+  [source: PMID:11114162 "We identified four spr (suppressor of presenilin) genes by reverting the egg-laying defective phenotype caused by a null allele of the sel-12 presenilin gene."].
+- Suppression needs the second presenilin [source: PMID:11114162 "loss of spr-2 activity suppresses the egg-laying defective phenotype of different sel-12 alleles and requires activity of the hop-1 presenilin gene, suggesting that suppression is accomplished by elevating presenilin activity rather than by bypassing the need for presenilin activity"]. Because the screen used
   a sel-12 null, the regulated presenilin is HOP-1, not SEL-12. Added to the description as
   genetic context; no annotation.
 
@@ -47,4 +43,4 @@
 
 - GO:0018991 egg-laying behavior (InterPro IEA) is now MARK_AS_OVER_ANNOTATED, the action already on the IMP row
   of the same term: rows that share a term are judged alike. The Egl defect is real but anatomical
-  [PMID:11518514 "We found that the sel-12 egg-laying defect was partially rescued by expression of the sel-12 gene in the pi cells."].
+  [source: PMID:11518514 "We found that the sel-12 egg-laying defect was partially rescued by expression of the sel-12 gene in the pi cells."].

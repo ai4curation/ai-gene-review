@@ -8,8 +8,7 @@
   38250364 (rof proteomics), 22268595 (ROF2 pH homeostasis).
 
 ### Key reasoning
-- Core: TPR-domain HSP90 co-chaperone [PMID:19366428 "ROF1 binds heat shock proteins HSP90.1 via its
-  tetratricopeptide repeat domain"] sustaining HsfA2-dependent sHSP expression during long-term
+- Core: TPR-domain HSP90 co-chaperone [source: PMID:19366428 "ROF1 binds heat shock proteins HSP90.1 via its tetratricopeptide repeat domain"] sustaining HsfA2-dependent sHSP expression during long-term
   acquired thermotolerance; FKBD1 is the canonical PPIase domain [PMID:23133621].
 - PPIase activity is by similarity only (no direct assay found); IBA placement in the FKBP4/5 clade is
   sound, accept.
@@ -19,7 +18,7 @@
 - response to heat -> MODIFY to cellular heat acclimation (GO:0070370 is_a heat acclimation, is_a
   cellular response to heat), which the gene already carries by IMP.
 - Seed germination phenotype is only seen under salt/osmotic stress
-  [PMID:23133621 "no difference was recorded on the germination rate of plants grown on media without NaCl"]
+  [source: PMID:23133621 "no difference was recorded on the germination rate of plants grown on media without NaCl"]
   -> non-core.
 - PI(3)P / PI(3,5)P2 binding only by lipid overlay; physiological relevance unproven -> non-core.
 - No NEW terms proposed. Considered "protein import into nucleus" style terms for heat-induced

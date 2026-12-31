@@ -16,8 +16,7 @@ the C-terminus). It is a **signal-peptide–bearing secreted protein** (SIGNAL 1
 SUBCELLULAR LOCATION: Secreted) and forms a **disulfide-linked homodimer, PDGF-DD**.
 
 - Secreted as a **latent** full-length dimer (CUB domain still attached), which cannot
-  bind the receptor [Reactome:R-HSA-382057 "Novel PDGFs both PDGF-CC and PDGF-DD dimers
-  are secreted as latent factors without removal of the N-terminal CUB domain."].
+  bind the receptor [source: Reactome:R-HSA-382057 "Novel PDGFs both PDGF-CC and PDGF-DD dimers are secreted as latent factors without removal of the N-terminal CUB domain."].
 - **Activation requires extracellular proteolysis** that removes the CUB domain and
   unmasks the receptor-binding epitopes [UniProt PTM: "Proteolytic removal of the
   N-terminal CUB domain releasing the core domain is necessary for unmasking the
@@ -29,14 +28,10 @@ SUBCELLULAR LOCATION: Secreted) and forms a **disulfide-linked homodimer, PDGF-D
 
 ## Receptor specificity (molecular function)
 
-PDGF-DD is the **first PDGFR-beta–specific ligand** [PMID:11331881 "Upon limited
-proteolysis, PDGF-DD is activated and becomes a specific agonistic ligand for
-PDGFR-beta." and "PDGF-DD is the first known PDGFR-beta-specific ligand"]. In cells
+PDGF-DD is the **first PDGFR-beta–specific ligand** [source: PMID:11331881 "Upon limited proteolysis, PDGF-DD is activated and becomes a specific agonistic ligand for PDGFR-beta."] [source: PMID:11331881 "PDGF-DD is the first known PDGFR-beta-specific ligand"]. In cells
 expressing only one receptor it binds/activates PDGFR-beta but not PDGFR-alpha; in cells
 with both receptors it can activate both, via PDGFRalpha/beta heterodimerization
-[PMID:11331882 "In cells expressing individual PDGFRs, PDGF-D binds to and activates
-PDGFR-beta but not PDGFR-alpha. However, in cells expressing both PDGFRs, PDGF-D
-activates both receptors."]. UniProt SUBUNIT: "Homodimer; disulfide-linked. Interacts
+[source: PMID:11331882 "In cells expressing individual PDGFRs, PDGF-D binds to and activates PDGFR-beta but not PDGFR-alpha. However, in cells expressing both PDGFRs, PDGF-D activates both receptors."]. UniProt SUBUNIT: "Homodimer; disulfide-linked. Interacts
 with PDGFRB homodimers, and with heterodimers formed by PDGFRA and PDGFRB."
 
 Core MF = **GO:0008083 growth factor activity** (the specific PDGF-family child). The
@@ -45,14 +40,10 @@ per LIGANDS_IN_SIGNALING decision 4: PDGF-D is the activating ligand, not the re
 
 ## Biological processes / phenotype
 
-- Potent **mitogen and chemoattractant for mesenchymal cells** [PMID:15988036 "PDGF
-  (PDGF) protein family members are potent mitogens and chemoattractants for mesenchymal
-  cells."; PMID:11331882 "Recombinant, purified PDGF-D induces DNA synthesis and growth
-  in cells expressing PDGFRs."].
+- Potent **mitogen and chemoattractant for mesenchymal cells** [source: PMID:15988036 "(PDGF) protein family members are potent mitogens and chemoattractants for mesenchymal cells."] [source: PMID:11331882 "Recombinant, purified PDGF-D induces DNA synthesis and growth in cells expressing PDGFRs."].
 - In vivo (transgenic/AAV mouse) PDGF-D **induces macrophage recruitment**, raises
   interstitial fluid pressure, and promotes blood-vessel maturation/pericyte coating
-  during angiogenesis [PMID:15271796 "PDGF-D transgenic mice displayed increased numbers
-  of macrophages and elevated interstitial fluid pressure in the dermis."].
+  during angiogenesis [source: PMID:15271796 "PDGF-D transgenic mice displayed increased numbers of macrophages and elevated interstitial fluid pressure in the dermis."].
 - UniProt FUNCTION: mesangial proliferative glomerulonephritis, influx of
   monocytes/macrophages, ECM production; wound healing; vascular smooth muscle.
   Consistent with the Ensembl ortholog-transferred process rows (SMC proliferation and

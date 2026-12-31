@@ -5,18 +5,13 @@
   written; this review rests on the cached publications and the UniProt record.
 - Q9I476 is the P. aeruginosa 4-hydroxyproline 2-epimerase (PaHyPRE/LhpA).
   Purified recombinant protein epimerizes 4-hydroxyproline and has no proline
-  racemase activity [PMID:17849014, "B. pseudomallei and P. aeruginosa
-  recombinant proteins presented no measurable PRAC activity but demonstrated
-  strong epimerization of OH-L/D-Pro behaving as genuine OH-Pro epimerases."].
-- Both catalytic cysteines are required [PMID:17849014, "C88SHyPRE and
-  C236SHyPRE single mutations induce radical loss of OH-L/D-Pro epimerization"].
+  racemase activity [source: PMID:17849014 "B. pseudomallei and P. aeruginosa recombinant proteins presented no measurable PRAC activity but demonstrated strong epimerization of OH-L/D-Pro behaving as genuine OH-Pro epimerases."].
+- Both catalytic cysteines are required [source: PMID:17849014 "C88SHyPRE and C236SHyPRE single mutations induce radical loss of OH-L/D-Pro epimerization"].
 - The paper cloned the gene from strain PAK; UniProt maps it to PAO1 PA1268.
 - lhpA lies in an LhpR-controlled, Hyp-inducible locus with the three-subunit
-  D-Hyp dehydrogenase LhpBEF [PMID:27145750, "The first locus includes lhpABFE
-  encoding a Hyp epimerase (LhpA) and d-Hyp dehydrogenase (LhpBEF)"]. This is
+  D-Hyp dehydrogenase LhpBEF [source: PMID:27145750 "The first locus includes lhpABFE encoding a Hyp epimerase (LhpA) and d-Hyp dehydrogenase (LhpBEF)"]. This is
   the convergent alternative to the single-chain P. putida PP_1255 oxidase
-  [PMID:22833679, "the L-hydroxyproline pathway clearly evolved convergently in
-  P. putida and P. aeruginosa"].
+  [source: PMID:22833679 "the L-hydroxyproline pathway clearly evolved convergently in P. putida and P. aeruginosa"].
 - Naming caution: Li & Lu 2016 call a second epimerase LhpK, while Watanabe
   et al. 2016 (PMID:27929065) name PA1255 LhpL, the bifunctional
   t3LHyp dehydratase/2-epimerase. Locus tags are safer than lhp letters.

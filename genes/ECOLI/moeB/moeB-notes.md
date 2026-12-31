@@ -11,8 +11,8 @@ the PTHR10953 PAINT table and the cached publications in `publications/` (mostly
 
 ## Function
 
-- ATP-dependent MoaD adenylation [PMID:11463785 "we have demonstrated the ATP-dependent formation of a complex of MoeB and MoaD adenylate that is stable to gel filtration"].
-- No thioester and no MoeB-bound sulfur [PMID:11463785 "the formation of a thioester intermediate between MoeB and MoaD could not be observed"].
+- ATP-dependent MoaD adenylation [source: PMID:11463785 "we have demonstrated the ATP-dependent formation of a complex of MoeB and MoaD adenylate that is stable to gel filtration"].
+- No thioester and no MoeB-bound sulfur [source: PMID:11463785 "the formation of a thioester intermediate between MoeB and MoaD could not be observed"].
 - Zinc site cysteines (C172/C175/C244/C247) required.
 
 ## PAINT reading (PTHR10953)

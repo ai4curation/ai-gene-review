@@ -9,16 +9,12 @@ aeruginosa`, 30 hits read as titles). Papers used (all abstract only):
    also associated with succinyl-CoA synthetase.
 2. Shankar et al. 1996 [PMID:8606147]: a 16-kDa cytoplasmic form and a protease-derived
    12-kDa membrane-associated form; both autophosphorylate; the membrane form prefers GTP
-   synthesis [PMID:8606147 "In the membrane-associated state, the 12-kDa form of Ndk was
-   found to synthesize GTP in preference to other nucleoside triphosphates."].
+   synthesis [source: PMID:8606147 "In the membrane-associated state, the 12-kDa form of Ndk was found to synthesize GTP in preference to other nucleoside triphosphates."].
 3. Sundin et al. 1996 [PMID:8809750]: cloning of ndk; NDK activity in cytosolic and
    membrane fractions; cytosolic Ndk transfers the ATP gamma-phosphate to other NDPs
-   non-specifically [PMID:8809750 "The cytosolic Ndk was non-specific in its transfer
-   activity of the terminal phosphate from ATP to other nucleoside diphosphates."]. ndk
+   non-specifically [source: PMID:8809750 "The cytosolic Ndk was non-specific in its transfer activity of the terminal phosphate from ATP to other nucleoside diphosphates."]. ndk
    hyperexpression in an algR2 mutant restored alginate to ~60% of wild type
-   [PMID:8809750 "Hyperexpression of ndk from pGWS95 in the P. aeruginosa algR2 mutant
-   also restored alginate production to levels that were approximately 60% of wild
-   type."]. The authors link this to GTP supply for GDP-mannose.
+   [source: PMID:8809750 "Hyperexpression of ndk from pGWS95 in the P. aeruginosa algR2 mutant also restored alginate production to levels that were approximately 60% of wild type."]. The authors link this to GTP supply for GDP-mannose.
 
 UniProt Q59636 (reviewed): HAMAP MF_00451, active-site His117 (phosphohistidine).
 

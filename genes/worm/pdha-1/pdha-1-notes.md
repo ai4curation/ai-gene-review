@@ -5,9 +5,7 @@
 - fetch-gene resolved P52899 (ODPA_CAEEL, Swiss-Prot, WormBase WBGene00011510, GeneID 3565996). 9 GOA rows.
 - No deep research API; manual summary in pdha-1-deep-research-manual.md.
 - PMID:15340492 (mmBCFA paper) was requested as a key paper. Read in full: its only pdha-1 content is one
-  sentence citing unpublished RNAi data [PMID:15340492 "RNAi suppression of another predicted component of the
-  BCKAD complex, pyruvate dehydrogenase (T05H10.6), resulted in a similar decrease in C15ISO and C17ISO
-  (unpublished data)"]. This calls T05H10.6 a BCKAD component, which is inaccurate (it is the PDH E1 alpha,
+  sentence citing unpublished RNAi data [source: PMID:15340492 "RNAi suppression of another predicted component of the BCKAD complex, pyruvate dehydrogenase (T05H10.6), resulted in a similar decrease in C15ISO and C17ISO (unpublished data)"]. This calls T05H10.6 a BCKAD component, which is inaccurate (it is the PDH E1 alpha,
   PTHR11516/TIGR03182 PDH_E1_alph_y). Not used for any GO term; no NEW BP proposed (RNAi phenotype, unpublished,
   indirect). Not a GOA source so no source_defects entry.
 - RNAi literature (PMID:24445252, PMID:42844987, PMID:21533078, PMID:30586284) consistently shows PDH-deficiency

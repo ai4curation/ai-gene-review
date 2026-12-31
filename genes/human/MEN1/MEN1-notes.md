@@ -37,51 +37,36 @@ recognized sequence-specific DNA-binding domain.
   - GO:0003677 DNA binding <- mouse IDA PMID:14992727 and PMID:24824656 (MGI). Human has a
     direct IDA for dsDNA binding (PMID:15331604), so the generic term is true.
   - GO:0000781 chromosome, telomeric region <- mouse IDA PMID:12203793 (BHF-UCL): meiotic
-    telomere localization only [PMID:12203793 "found that it localizes exclusively at
-    telomeres"; "menin does not specifically associate with telomeres in somatic cells"].
+    telomere localization only [source: PMID:12203793 "found that it localizes exclusively at telomeres"] [source: PMID:12203793 "menin does not specifically associate with telomeres in somatic cells"].
 
 ## DNA binding: non-specific, not TF-like
 
-- La et al. 2004 [PMID:15331604 "Here we show that menin directly binds to double stranded
-  DNA in a sequence-independent manner."]; binds Y-form, branched and 4-way junction DNA
+- La et al. 2004 [source: PMID:15331604 "Here we show that menin directly binds to double stranded DNA in a sequence-independent manner."]; binds Y-form, branched and 4-way junction DNA
   ["It also binds a variety of DNA structures, including Y-structures, branched structures,
   and 4-way junction structures."]; binding needs positively charged residues of NLS1/NLS2
   in the C-terminus; random-sequence probes bind and poly dI/dC competes ["menin not only
   binds to DNA in a non-sequence specific fashion"]. Disease truncations (R527X, M558X)
   lose DNA binding and fail to repress proliferation.
-- Milne et al. 2005 [PMID:15640349 "Menin has been shown to bind nonspecifically to DNA;
-  however, the mechanisms responsible for its recruitment to specific chromosomal sites are
-  not known."]
+- Milne et al. 2005 [source: PMID:15640349 "Menin has been shown to bind nonspecifically to DNA; however, the mechanisms responsible for its recruitment to specific chromosomal sites are not known."]
 - Locus targeting is through partners: MLL1-LEDGF (chromatin anchoring), JunD, c-Myb/GATA-3,
   SMAD3, NF-kB.
 
 ## Core biology
 
 1. **Scaffold/adaptor of MLL1/MLL2 (KMT2A/KMT2B) H3K4 methyltransferase complexes.**
-   [PMID:14992727 "menin is associated with a histone methyltransferase complex containing
-   two trithorax family proteins, MLL2 and Ash2L"]; [PMID:15199122 "Menin, a product of the
-   MEN1 tumor suppressor gene, is also a component of the 1-MDa MLL complex."];
-   [PMID:17500065 "Menin is shared by MLL and MLL2 complexes only"]. Crystal structures:
-   [PMID:22327296 "menin acts as a scaffold protein to assemble a menin-MLL1-LEDGF ternary
-   complex to coordinating gene transcription"]. MLL fusion oncoproteins need menin
-   [PMID:16239140 "oncogenic MLL fusion proteins retain an ability to stably associate with
-   menin through a high-affinity, amino-terminal, conserved binding motif"]. This
+   [source: PMID:14992727 "menin is associated with a histone methyltransferase complex containing two trithorax family proteins, MLL2 and Ash2L"]; [source: PMID:15199122 "Menin, a product of the MEN1 tumor suppressor gene, is also a component of the 1-MDa MLL complex."];
+   [source: PMID:17500065 "Menin is shared by MLL and MLL2 complexes only"]. Crystal structures:
+   [source: PMID:22327296 "menin acts as a scaffold protein to assemble a menin-MLL1-LEDGF ternary complex to coordinating gene transcription"]. MLL fusion oncoproteins need menin
+   [source: PMID:16239140 "oncogenic MLL fusion proteins retain an ability to stably associate with menin through a high-affinity, amino-terminal, conserved binding motif"]. This
    dependency is the basis of menin-MLL inhibitors (PMID:22936661, MI-2/MI-2-2).
 2. **Coactivator of target genes** (Hox genes, CDKN1B/p27, CDKN2C/p18, GATA3):
-   [PMID:15640349 "Menin activates transcription by means of a mechanism involving
-   recruitment of MLL to the p27Kip1 and p18Ink4c promoters and coding regions."];
-   [PMID:15199122 "Abrogation of menin expression phenocopies loss of MLL and reveals a
-   critical role for menin in the maintenance of Hox gene expression."];
-   [PMID:20484083 "c-Myb, GATA-3, and Menin form a core transcription complex that regulates
-   GATA-3 expression"].
-3. **Corepressor of JunD (AP-1) and NF-kB**: [PMID:9989505 "Menin repressed transcriptional
-   activation mediated by JunD"]; the same pocket binds JunD and MLL1 [PMID:22327296 "The
-   menin-JUND interaction blocks JUN N-terminal kinase (JNK)-mediated JUND phosphorylation
-   and suppresses JUND-induced transcription."]; [PMID:11526476 "Menin represses
-   p65-mediated transcriptional activation on NF-kappaB sites"]; hTERT repression
-   [PMID:12837246 "the tumor suppressor Menin, is a direct repressor of hTERT"];
-   [PMID:23784080 "JunD and menin form a repressor complex of hTERT transcription"].
-4. **Location**: nucleus [PMID:9465067 "menin is located primarily in the nucleus"],
+   [source: PMID:15640349 "Menin activates transcription by means of a mechanism involving recruitment of MLL to the p27Kip1 and p18Ink4c promoters and coding regions."];
+   [source: PMID:15199122 "Abrogation of menin expression phenocopies loss of MLL and reveals a critical role for menin in the maintenance of Hox gene expression."];
+   [source: PMID:20484083 "c-Myb, GATA-3, and Menin form a core transcription complex that regulates GATA-3 expression"].
+3. **Corepressor of JunD (AP-1) and NF-kB**: [source: PMID:9989505 "Menin repressed transcriptional activation mediated by JunD"]; the same pocket binds JunD and MLL1 [source: PMID:22327296 "The menin-JUND interaction blocks JUN N-terminal kinase (JNK)-mediated JUND phosphorylation and suppresses JUND-induced transcription."]; [source: PMID:11526476 "Menin represses p65-mediated transcriptional activation on NF-kappaB sites"]; hTERT repression
+   [source: PMID:12837246 "the tumor suppressor Menin, is a direct repressor of hTERT"];
+   [source: PMID:23784080 "JunD and menin form a repressor complex of hTERT transcription"].
+4. **Location**: nucleus [source: PMID:9465067 "menin is located primarily in the nucleus"],
    chromatin and nuclear matrix [PMID:12874027]. Minor cytoplasmic pools (cleavage furrow
    with NMHC II-A, PMID:14508515; Pem, PMID:11500056).
 
@@ -93,8 +78,7 @@ recognized sequence-specific DNA-binding domain.
   ATR-CHK1 (PMID:16690369), S-phase checkpoint with CHES1/FOXN3 (PMID:16951149). No
   evidence that menin carries out a DNA repair step.
 - JNK: Gallo et al. show menin does not affect JNK/ERK activation but blocks
-  phosphorylation of Jun/Elk-1 targets [PMID:12226747 "Kinase assays show that Menin
-  overexpression does not interfere with activation of either ERK2 or JNK1"], so
+  phosphorylation of Jun/Elk-1 targets [source: PMID:12226747 "Kinase assays show that Menin overexpression does not interfere with activation of either ERK2 or JNK1"], so
   "negative regulation of JNK cascade" overstates.
 - Reactome places menin in ER lumen only through the generic FAM20C-substrate reaction
   (R-HSA-8952289); menin is a nuclear protein, so that row was removed.

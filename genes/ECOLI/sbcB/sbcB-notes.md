@@ -6,11 +6,11 @@ Context: 3'->5' excision exonuclease candidate for the MMR module.
 
 ### Function summary (with provenance)
 
-- Processive Mg2+-dependent 3'-5' ssDNA exonuclease [PMID:23609540 "Escherichia coli Exonuclease I (ExoI) digests single-stranded DNA (ssDNA) in the 3'-5' direction in a highly processive manner."]; monomer, C/O-shaped structure [PMID:11101894].
-- SSB C-terminus recruits ExoI to its substrate [PMID:18591666 "SSB stimulates ExoI by recruiting the enzyme to its substrate"; PMID:20018747].
-- MMR excision: component of the reconstituted reaction [PMID:2665076]; one of four redundant exonucleases [PMID:11418610 "extracts deficient in RecJ, ExoI, ExoVII, and ExoX exonucleases were devoid of normal repair activity"]; in vivo requirement [PMID:11381137 "These observations confirm involvement of the four exonucleases in methyl-directed mismatch repair in vivo"]; frameshift avoidance with ExoVII [PMID:9584082].
+- Processive Mg2+-dependent 3'-5' ssDNA exonuclease [source: PMID:23609540 "Escherichia coli Exonuclease I (ExoI) digests single-stranded DNA (ssDNA) in the 3'-5' direction in a highly processive manner."]; monomer, C/O-shaped structure [PMID:11101894].
+- SSB C-terminus recruits ExoI to its substrate [source: PMID:18591666 "SSB stimulates ExoI by recruiting the enzyme to its substrate"] (PMID:20018747).
+- MMR excision: component of the reconstituted reaction [PMID:2665076]; one of four redundant exonucleases [source: PMID:11418610 "extracts deficient in RecJ, ExoI, ExoVII, and ExoX exonucleases were devoid of normal repair activity"]; in vivo requirement [source: PMID:11381137 "These observations confirm involvement of the four exonucleases in methyl-directed mismatch repair in vivo"]; frameshift avoidance with ExoVII [PMID:9584082].
 - Replication completion at converging forks with SbcCD [PMID:29208713].
-- dRpase activity co-purifies with ExoI [PMID:1329027 "a major dRpase activity in E. coli is associated with the exonuclease I protein"].
+- dRpase activity co-purifies with ExoI [source: PMID:1329027 "a major dRpase activity in E. coli is associated with the exonuclease I protein"].
 
 ### Decisions
 

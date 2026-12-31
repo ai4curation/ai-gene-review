@@ -14,7 +14,7 @@ i.e. this is a **Mid2-like cell-wall-integrity (CWI) stress sensor**.
 machinery." That description is a **name collision**: in *S. pombe* the **Mtr4-like helicase**
 is a *different* gene, PomBase standard name **mtl1 = SPAC17H9.02** (an MTREC/NURS-complex
 DExH-box RNA helicase; UniProt O60058), reviewed e.g. in
-[PMID:24210919 "Mtr4-like protein coordinates nuclear RNA processing..."] and
+"Mtr4-like protein coordinates nuclear RNA processing..." (PMID:24210919) and
 [PMID:26089201 (MTREC targets CUTs), Nat Commun 6:7050]. The two share the abbreviation
 "Mtl" but stand for entirely different things (Mid-Two-Like vs Mtr4-Like). The UniProt
 record for O94317 is decisive: it is a **serine-rich GPI-anchored plasma-membrane/ER

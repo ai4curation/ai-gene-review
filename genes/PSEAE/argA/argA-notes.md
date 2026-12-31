@@ -2,9 +2,9 @@
 
 ## Literature summary
 
-- ArgA is the classical NAGS, the first enzyme of arginine biosynthesis [PMID:22447897 "N -acetyl- l -glutamate synthase (NAGS), the enzyme encoded by argA , catalyzes the first step of arginine biosynthesis"], using acetyl-CoA as the acetyl donor [PMID:22447897 "producing N -acetyl- l -glutamate (NAG) from glutamate and acetyl coenzyme A (acetyl-CoA) and being feedback inhibited by arginine"].
-- The activity assays in this paper use glutamate plus acetyl-CoA [PMID:22447897 "30 mM l -glutamate (sodium salt), 4 mM acetyl-CoA, and, when used, the indicated concentrations of arginine hydrochloride"].
-- Domain dissection: [PMID:22447897 "The AAK domain was hexameric and inactive, whereas the GNAT domain was monomeric/dimeric and catalytically active"]; [PMID:22447897 "the hexameric architecture appears to be essential for arginine inhibition"].
+- ArgA is the classical NAGS, the first enzyme of arginine biosynthesis [source: PMID:22447897 "N -acetyl- l -glutamate synthase (NAGS), the enzyme encoded by argA , catalyzes the first step of arginine biosynthesis"], using acetyl-CoA as the acetyl donor [source: PMID:22447897 "producing N -acetyl- l -glutamate (NAG) from glutamate and acetyl coenzyme A (acetyl-CoA) and being feedback inhibited by arginine"].
+- The activity assays in this paper use glutamate plus acetyl-CoA [source: PMID:22447897 "30 mM l -glutamate (sodium salt), 4 mM acetyl-CoA, and, when used, the indicated concentrations of arginine hydrochloride"].
+- Domain dissection: [source: PMID:22447897 "The AAK domain was hexameric and inactive, whereas the GNAT domain was monomeric/dimeric and catalytically active"]; [source: PMID:22447897 "the hexameric architecture appears to be essential for arginine inhibition"].
 - The UniProt record gives the acetyl-CoA reaction (RHEA:24292) and the HAMAP rule MF_01105 (N_acetyl_glu_synth).
 
 Literature search (2026-11-05): PubMed MCP and NCBI E-utilities failed all session; Europe PMC search was

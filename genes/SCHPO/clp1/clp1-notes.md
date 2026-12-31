@@ -14,39 +14,29 @@ has no OA full text for any of these. Full text cached for the other 15 papers.
 
 - Founding paper: Clp1 is the S. pombe Cdc14 homolog, "not required for mitotic exit but rather
   functions together with the SIN in coordinating cytokinesis with the nuclear-division cycle"
-  [PMID:11448769 "We have identified the S. pombe Cdc14p homolog, Clp1p, and show that it is not
-  required for mitotic exit but rather functions together with the SIN in coordinating cytokinesis
-  with the nuclear-division cycle."]. It leaves the nucleolus at mitotic entry (earlier than Cdc14)
+  [source: PMID:11448769 "We have identified the S. pombe Cdc14p homolog, Clp1p, and show that it is not required for mitotic exit but rather functions together with the SIN in coordinating cytokinesis with the nuclear-division cycle."]. It leaves the nucleolus at mitotic entry (earlier than Cdc14)
   and goes to the spindle and division site; the SIN keeps it out of the nucleolus until cytokinesis
-  is done [PMID:11448769 "the SIN is required for keeping Clp1p out of the nucleolus until
-  completion of cytokinesis"]. clp1Δ enters mitosis early; overexpression delays G2/M
-  [PMID:11448769 "cells deleted for clp1 enter mitosis precociously and cells overexpressing Clp1p
-  delay mitotic entry"].
+  is done [source: PMID:11448769 "the SIN is required for keeping Clp1p out of the nucleolus until completion of cytokinesis"]. clp1Δ enters mitosis early; overexpression delays G2/M
+  [source: PMID:11448769 "cells deleted for clp1 enter mitosis precociously and cells overexpressing Clp1p delay mitotic entry"].
 - Substrate specificity: Ser/Thr-Pro (Cdk1) sites. "belongs to a conserved family of
   serine-threonine-phosphatases" [PMID:15128870]; "proline-directed Cdc14-like phosphatase Clp1"
   [PMID:21965289]. Substrate-trap proteomics: >70 C286S-enriched candidates, Cdk1 sites in 44/73
-  [PMID:23297348 "we and others detected Cdk1 phosphorylation sites in over half (44/73) of these
-  potential substrates"]. No phosphotyrosine substrate is known (deep research agrees). Clp1 affects
+  [source: PMID:23297348 "we and others detected Cdk1 phosphorylation sites in over half (44/73) of these potential substrates"]. No phosphotyrosine substrate is known (deep research agrees). Clp1 affects
   Cdc2 Tyr15 only indirectly, via Cdc25.
 - Mitotic exit / G2-M: Cdc25 is an in vitro substrate and Flp1 is needed for its rapid degradation
-  at the end of mitosis [PMID:15128870 "Cdc25p is a substrate of Flp1p in vitro"; PMID:18418059
-  "Flp1p is required for the rapid degradation of Cdc25p"]. Cdk1 phosphorylates and inhibits Clp1
-  before anaphase; Clp1 autodephosphorylates as Cdk1 falls [PMID:16950131 "Clp1/Flp1
-  autocatalytically reverses these phosphorylation events to stimulate its own activity"]. Pxl1 is
+  at the end of mitosis [source: PMID:15128870 "Cdc25p is a substrate of Flp1p in vitro"] [source: PMID:18418059 "Flp1p is required for the rapid degradation of Cdc25p"]. Cdk1 phosphorylates and inhibits Clp1
+  before anaphase; Clp1 autodephosphorylates as Cdk1 falls [source: PMID:16950131 "Clp1/Flp1 autocatalytically reverses these phosphorylation events to stimulate its own activity"]. Pxl1 is
   dephosphorylated by Clp1 and Dis2 at mitotic exit [PMID:34133210].
 - Spindle: dephosphorylates Klp9 and Ase1 at anaphase B onset so they bind at the midzone; clp1off
-  halves elongation velocity [PMID:19686686 "mutants clp1off and ase1S>D-klp9S>D cells showed
-  significantly decreased spindle velocities (0.35 ± 0.05 n=9 and 0.48 ± 0.08 n=12 μm/min"]. Also
-  Dis1 [PMID:34080538 "Upon clp1 deletion, Dis1-EGFP was only detected at spindle poles"]. Clp1
-  concentrates at the midzone in anaphase B [PMID:19686686 "clp1p appeared to concentrate at the
-  spindle midzone during anaphase B"]. Meadows 2017: Klp9 C-terminus dephosphorylation by Clp1 is
+  halves elongation velocity [source: PMID:19686686 "mutants clp1off and ase1S>D-klp9S>D cells showed significantly decreased spindle velocities (0.35 ± 0.05 n=9 and 0.48 ± 0.08 n=12 μm/min"]. Also
+  Dis1 [source: PMID:34080538 "Upon clp1 deletion, Dis1-EGFP was only detected at spindle poles"]. Clp1
+  concentrates at the midzone in anaphase B [source: PMID:19686686 "clp1p appeared to concentrate at the spindle midzone during anaphase B"]. Meadows 2017: Klp9 C-terminus dephosphorylation by Clp1 is
   needed for Klp9-CPC interaction at the midzone; no change in pole-separation rate but more
   anaphase B spindle collapse in clp1Δ/C286S [PMID:28178520].
 - Kinetochores: Clp1 at kinetochores in prometaphase; clp1Δ cosegregates sisters when
   mono-orientation-prone; works with Aurora/Ark1 [PMID:15525536]. Nsk1 substrate: dephosphorylation
-  needed for kinetochore-SPB junction localization [PMID:21965289; PMID:22065639 "purified MBP-Clp1
-  but not catalytically inactive MBP-Clp1-C286S dephosphorylated Nsk1"]. Mde4 (monopolin) substrate
-  [PMID:19523829 "Clp1 can dephosphorylate Mde4 in vitro"].
+  needed for kinetochore-SPB junction localization [source: PMID:22065639 "purified MBP-Clp1 but not catalytically inactive MBP-Clp1-C286S dephosphorylated Nsk1"] (PMID:21965289). Mde4 (monopolin) substrate
+  [source: PMID:19523829 "Clp1 can dephosphorylate Mde4 in vitro"].
 - IMPORTANT opposite sign: Choi & McCollum 2012 — clp1Δ *reduces* lagging chromosomes in mde4Δ and
   swi6Δ; Clp1-NLS increases them: "Clp1 antagonizes correction of merotelic attachments"
   [PMID:22264609], mechanism = Klp9-dependent metaphase spindle length / tension.
@@ -57,12 +47,9 @@ has no OA full text for any of these. Full text cached for the other 15 papers.
   Clp1 substrates [PMID:23297348].
 - Cytokinesis checkpoint: Clp1-dependent G2 delay and ring maintenance under mild cytokinetic
   perturbation; ectopic SIN activation bypasses the need for Clp1 [PMID:15265986]. Sid2 (SIN)
-  phosphorylates Clp1 RxxS sites → 14-3-3 Rad24 binding → cytoplasmic retention [PMID:16085489;
-  PMID:18951025 "Mutation of the Sid2 phosphorylation sites on Clp1 disrupts the Clp1-Rad24
-  interaction and causes Clp1 to return prematurely to the nucleolus during cytokinesis"]. clp1-6A
+  phosphorylates Clp1 RxxS sites → 14-3-3 Rad24 binding → cytoplasmic retention [source: PMID:18951025 "Mutation of the Sid2 phosphorylation sites on Clp1 disrupts the Clp1-Rad24 interaction and causes Clp1 to return prematurely to the nucleolus during cytokinesis"] (PMID:16085489). clp1-6A
   keeps the checkpoint but fails to complete cytokinesis under ring stress.
-- Nuclear import via Sal3 (importin-β3); C-terminal basic NLS [PMID:23297348 "Thus, Sal3 is
-  required for Clp1 nuclear import."].
+- Nuclear import via Sal3 (importin-β3); C-terminal basic NLS [source: PMID:23297348 "Thus, Sal3 is required for Clp1 nuclear import."].
 - Stress: HU/H2O2 (not heat/osmotic) trigger interphase nucleoplasmic release via Cds1/Chk1, Pmk1
   and Cdk1 phosphorylation [PMID:22918952]. Deep research adds Cañete 2023 (Sci Rep; not in GOA):
   released Clp1 dephosphorylates Pcr1 and limits the oxidative-stress transcriptional response.

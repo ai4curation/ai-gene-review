@@ -6,12 +6,9 @@ Review batch: canonical-surfaceome backfill, batch 9.
 
 ## Identity and family
 
-- First cloned from human brain by Nelson et al. 1990 [PMID:2387399 "A cDNA clone encoding a
-  transporter for the neurotransmitter gamma-aminobutyric acid in human brain was cloned and
-  sequenced"], encoding a "hydrophobic protein of 599 amino acids" whose
+- First cloned from human brain by Nelson et al. 1990 [source: PMID:2387399 "A cDNA clone encoding a transporter for the neurotransmitter gamma-aminobutyric acid in human brain was cloned and sequenced"], encoding a "hydrophobic protein of 599 amino acids" whose
   "Hydropathy analysis revealed twelve potential transmembrane segments" [PMID:2387399].
-- SLC6/NSS family. UniProt: [file:human/SLC6A1/SLC6A1-uniprot.txt "Belongs to the
-  sodium:neurotransmitter symporter (SNF)" ... "(TC 2.A.22) family. SLC6A1 subfamily"].
+- SLC6/NSS family. UniProt: [source: file:human/SLC6A1/SLC6A1-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF)"] [source: file:human/SLC6A1/SLC6A1-uniprot.txt "(TC 2.A.22) family. SLC6A1 subfamily"].
   TCDB 2.A.22.3.2 (neurotransmitter:sodium symporter, NSS). Pfam PF00209 (SNF), InterPro
   IPR002980 (Na/ntran_symport_GABA_GAT1), PANTHER PTHR11616:SF138. This is a secondary-active
   symporter, NOT an antiporter, NOT a facilitative uniporter, and NOT a heteromeric transporter
@@ -19,24 +16,18 @@ Review batch: canonical-surfaceome backfill, batch 9.
 
 ## Core molecular function: GABA:Na+:Cl- symport
 
-- UniProt CC:FUNCTION: [file:human/SLC6A1/SLC6A1-uniprot.txt "Mediates transport of
-  gamma-aminobutyric acid (GABA) together" with sodium and chloride and is responsible for the
-  reuptake of GABA from the synapse (PubMed:30132828)]. Transport is electrogenic and reversible;
+- UniProt CC:FUNCTION: [source: file:human/SLC6A1/SLC6A1-uniprot.txt "Mediates transport of gamma-aminobutyric acid (GABA) together"] (with sodium and chloride and is responsible for the reuptake of GABA from the synapse (PubMed:30132828)). Transport is electrogenic and reversible;
   direction set by membrane potential and the Na+/Cl-/GABA gradients.
 - Curated catalytic reaction (Rhea RHEA:70687), left-to-right = uptake:
-  [file:human/SLC6A1/SLC6A1-uniprot.txt "4-aminobutanoate(out) + chloride(out) + 2 Na(+)(out)"
-  = 4-aminobutanoate(in) + chloride(in) + 2 Na(+)(in)]. ChEBI xrefs: 4-aminobutanoate
+  [source: file:human/SLC6A1/SLC6A1-uniprot.txt "4-aminobutanoate(out) + chloride(out) + 2 Na(+)(out) = 4-aminobutanoate(in) + chloride(in) + 2 Na(+)(in)"]. ChEBI xrefs: 4-aminobutanoate
   (GABA) = CHEBI:59888, chloride = CHEBI:17996, Na+ = CHEBI:29101. A minor hypotaurine
   reaction (RHEA:71243) is recorded By similarity only.
-- Stoichiometry directly measured in oocytes by Loo et al. 2000: [PMID:10973981 "the GAT1
-  stoichiometry was 2Na(+):1GABA"], and [PMID:10973981 "Cl(-) was transported by GAT1"] with
-  [PMID:10973981 "suggesting unidirectional influx of 2Na(+):1Cl(-):1GABA per transport cycle"].
+- Stoichiometry directly measured in oocytes by Loo et al. 2000: [source: PMID:10973981 "the GAT1 stoichiometry was 2Na(+):1GABA"], and [source: PMID:10973981 "Cl(-) was transported by GAT1"] with
+  [source: PMID:10973981 "suggesting unidirectional influx of 2Na(+):1Cl(-):1GABA per transport cycle"].
   So the GAT1 cycle moves 2 Na+ : 1 Cl- : 1 GABA, net +2 charge inward — electrogenic. This IDA
   grounds GO:0005332 (GABA:Na:Cl symporter activity) directly on the human protein.
-- Disease/functional confirmation: Mattison et al. 2018 screened epilepsy patients; [PMID:30132828
-  "the seven identified exonic variants were found to reduce GABA transport activity"] and
-  [PMID:30132828 "reduced GAT-1 function is a common consequence of epilepsy-causing SLC6A1
-  variants"]. Loss-of-function → myoclonic-atonic epilepsy (MAE, MIM:616421), confirming the
+- Disease/functional confirmation: Mattison et al. 2018 screened epilepsy patients; [source: PMID:30132828 "the seven identified exonic variants were found to reduce GABA transport activity"] and
+  [source: PMID:30132828 "reduced GAT-1 function is a common consequence of epilepsy-causing SLC6A1 variants"]. Loss-of-function → myoclonic-atonic epilepsy (MAE, MIM:616421), confirming the
   GABA-reuptake function is the disease-relevant activity (IMP grounding of GO:0005332).
 
 ### GO term granularity (MF)
@@ -72,8 +63,7 @@ rests only on an ARBA rule.
 ## Localization
 
 - Plasma membrane is the molecular location (multi-pass, 12 TM). UniProt CC:SUBCELLULAR
-  LOCATION: Cell membrane; [file:human/SLC6A1/SLC6A1-uniprot.txt "Note=Localized at the
-  presynaptic"] terminals of interneurons (Presynapse). IDA plasma-membrane localization on the
+  LOCATION: Cell membrane; [source: file:human/SLC6A1/SLC6A1-uniprot.txt "Note=Localized at the presynaptic"] terminals of interneurons (Presynapse). IDA plasma-membrane localization on the
   human protein in Loo et al. (is_active_in). → GO:0005886 ACCEPT (core); GO:0016020 membrane
   MODIFY→GO:0005886.
 - Synaptic/neuronal context terms: GO:0098793 presynapse and GO:0098982 GABA-ergic synapse are
@@ -83,9 +73,7 @@ rests only on an ARBA rule.
 
 ## Interactions
 
-- The functionally meaningful partner is the MPP5/PALS1 scaffold: [file:human/SLC6A1/SLC6A1-uniprot.txt
-  "Interacts (via PDZ domain-binding motif) with PALS1"]; [file:human/SLC6A1/SLC6A1-uniprot.txt
-  "interaction increases SLC6A1-mediated GABA uptake"] (By similarity; PDZ-binding motif at aa
+- The functionally meaningful partner is the MPP5/PALS1 scaffold: [source: file:human/SLC6A1/SLC6A1-uniprot.txt "Interacts (via PDZ domain-binding motif) with PALS1"]; [source: file:human/SLC6A1/SLC6A1-uniprot.txt "interaction increases SLC6A1-mediated GABA uptake"] (By similarity; PDZ-binding motif at aa
   597-599). The single bare protein-binding GOA row is instead an IntAct high-throughput hit with
   HSF2BP (O75031) from the binary-interactome screen [PMID:32296183] — uninformative; REMOVE per
   the protein-binding policy. PALS1 is noted here, not asserted as a GOA row.

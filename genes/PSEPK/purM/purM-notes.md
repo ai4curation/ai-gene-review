@@ -1,6 +1,6 @@
 # purM curation notes
 
-- UniProt identifies Q88MA9 as Phosphoribosylformylglycinamidine cyclo-ligase [file:PSEPK/purM/purM-uniprot.txt "RecName: Full=Phosphoribosylformylglycinamidine cyclo-ligase"].
+- UniProt identifies Q88MA9 as Phosphoribosylformylglycinamidine cyclo-ligase [source: file:PSEPK/purM/purM-uniprot.txt "RecName: Full=Phosphoribosylformylglycinamidine cyclo-ligase"].
 - Remove the transferred PurD ligase activity because the exact protein is PurM/AIR
   synthetase. Retain both electronic cytoplasm and cytosol localizations as
   non-core, and replace broad purine biosynthesis with `GO:0006189`; adenine

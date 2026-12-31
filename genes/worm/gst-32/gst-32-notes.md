@@ -10,9 +10,7 @@
 - PubMed has no paper naming gst-32 in title/abstract. The only experimental data is the
   RNAi screen in PMID:23593298 (full text cached): gst-32(RNAi) worms are sensitive to 3 mM
   arsenite (24.0% vs 90.0% survival) but not to 0.15 mM juglone (87.8% vs 90.8%)
-  [PMID:23593298 "knockdown of an alpha-class related GST (gst-32), an omega-class GST
-  (gst-44) and an extracellular glutathione peroxidase (C11E4.1) less profoundly affected the
-  survival rate under arsenite stress"].
+  [source: PMID:23593298 "knockdown of an alpha-class related GST (gst-32), an omega-class GST (gst-44) and an extracellular glutathione peroxidase (C11E4.1) less profoundly affected the survival rate under arsenite stress"].
 - Decision: MODIFY the IMP from response to ROS (GO:0000302) to response to
   arsenic-containing substance (GO:0046685) and log a WRONG_TERM source defect for WB
   (PROBABLE: the juglone column argues against the ROS claim; arsenite-induced oxidative stress

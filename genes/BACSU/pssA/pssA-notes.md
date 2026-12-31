@@ -16,7 +16,7 @@ BACSU pssA` reports no MOD provider for BACSU.
   manganese-dependent PS synthase activity is found exclusively in the
   membrane fraction; overproduction raises phosphatidylethanolamine to 93% of
   phospholipid
-  [PMID:8002567 "A manganese-dependent phosphatidylserine synthase activity, a characteristic of the B. subtilis enzyme, was found exclusively in the membrane fraction of E. coli (pssA1) cells harboring a B. subtilis pss plasmid."].
+  [source: PMID:8002567 "A manganese-dependent phosphatidylserine synthase activity, a characteristic of the B. subtilis enzyme, was found exclusively in the membrane fraction of E. coli (pssA1) cells harboring a B. subtilis pss plasmid."].
 - PMID:27362352: UniProt cites it only for a disruption phenotype (cells
   appear normal, no effect on flotillin clusters).
 - PMID:39693441: places Gram-positive PssA in the type-II (integral-membrane,

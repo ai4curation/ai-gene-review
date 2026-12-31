@@ -6,10 +6,10 @@
 - `just deep-research-falcon ARATH MYC3` failed (HTTP 402); review based on cached publications.
 
 ### Key evidence
-- JAZ target, nuclear, G-box binding like MYC2, acts additively with MYC2 [PMID:21335373 "Our results show that MYC3 and MYC4 are activators of JA-regulated programs that act additively with MYC2 to regulate specifically different subsets of the JA-dependent transcriptional response."].
-- Nearly identical DNA specificity to MYC2 [PMID:21335373 "These results indicate that MYC2 and MYC3 have almost identical DNA binding specificities"].
-- Transactivates JAZ promoters [PMID:21321051 "MYC2, MYC3, and MYC4 were all capable of inducing expression of JAZ::GUS reporter constructs following transfection of carrot protoplasts."].
-- Structure: JAZ9 Jas helix binds MYC3 N-terminus and blocks MED25 [PMID:26258305 "In this position, the Jas helix competitively inhibits MYC3 interaction with the MED25 subunit of the transcriptional Mediator complex."].
+- JAZ target, nuclear, G-box binding like MYC2, acts additively with MYC2 [source: PMID:21335373 "Our results show that MYC3 and MYC4 are activators of JA-regulated programs that act additively with MYC2 to regulate specifically different subsets of the JA-dependent transcriptional response."].
+- Nearly identical DNA specificity to MYC2 [source: PMID:21335373 "These results indicate that MYC2 and MYC3 have almost identical DNA binding specificities"].
+- Transactivates JAZ promoters [source: PMID:21321051 "MYC2, MYC3, and MYC4 were all capable of inducing expression of JAZ::GUS reporter constructs following transfection of carrot protoplasts."].
+- Structure: JAZ9 Jas helix binds MYC3 N-terminus and blocks MED25 [source: PMID:26258305 "In this position, the Jas helix competitively inhibits MYC3 interaction with the MED25 subunit of the transcriptional Mediator complex."].
 - Represses FT in photoperiodic flowering [PMID:31178399, abstract only].
 
 ### Decisions

@@ -23,12 +23,12 @@ no worm-specific enzyme assay, localization or rescue study was retrieved.
   mutant glycan analysis was found.
 - **Experimentally in relatives in the same PANTHER subfamily (PTHR43398:SF1):**
   - Yeast Dpm1 (P14020): the cloned gene confers Dol-P-Man synthase activity on E. coli
-    [PMID:3053713 "DPM1 is the structural gene for yeast Dol-P-Man synthase since Escherichia coli transformants harboring this gene express Dol-P-Man synthase activity in vitro"];
+    [source: PMID:3053713 "DPM1 is the structural gene for yeast Dol-P-Man synthase since Escherichia coli transformants harboring this gene express Dol-P-Man synthase activity in vitro"];
     ts mutants block GPI anchoring, N-glycosylation and O-mannosylation in vivo [PMID:2146492].
   - Human DPM1 (O60762): catalytic subunit of a DPM1-DPM2-DPM3 complex
-    [PMID:10835346 "mammalian DPM synthase contains catalytic DPM1 and regulatory DPM2 subunits, and that DPM1 requires DPM2 for its stable expression in the endoplasmic reticulum"];
+    [source: PMID:10835346 "mammalian DPM synthase contains catalytic DPM1 and regulatory DPM2 subunits, and that DPM1 requires DPM2 for its stable expression in the endoplasmic reticulum"];
     DPM3 tethers DPM1 to the ER membrane
-    [PMID:16280320 "A coiled-coil domain near the C terminus of DPM3 was important for tethering DPM1, the catalytic subunit of the enzyme, to the endoplasmic reticulum membrane"].
+    [source: PMID:16280320 "A coiled-coil domain near the C terminus of DPM3 was important for tethering DPM1, the catalytic subunit of the enzyme, to the endoplasmic reticulum membrane"].
   - Class structure: Colussi et al. split DPM synthases into an S. cerevisiae class with a C-terminal
     hydrophobic anchor and a human class without one; a Caenorhabditis (C. briggsae) synthase falls in the
     human class, and the two classes are functionally interchangeable in S. pombe [PMID:9223280].

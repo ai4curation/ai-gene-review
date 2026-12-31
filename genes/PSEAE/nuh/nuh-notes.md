@@ -19,8 +19,8 @@ record.
 
 - Nuh degrades adenosine; required for growth on adenosine as sole carbon source; used as a
   LasR reporter (Nuh- phenotype)
-  [PMID:15995202 "lasR mutants did not grow on adenosine as the sole carbon source because a key degradative enzyme, nucleoside hydrolase (Nuh), is positively controlled by LasR"];
-  [PMID:15995202 "five consecutive cycles of 48 h of incubation sufficed to enrich for about 10% of spontaneous mutants with a Nuh(-) phenotype"].
+  [source: PMID:15995202 "lasR mutants did not grow on adenosine as the sole carbon source because a key degradative enzyme, nucleoside hydrolase (Nuh), is positively controlled by LasR"];
+  [source: PMID:15995202 "five consecutive cycles of 48 h of incubation sufficed to enrich for about 10% of spontaneous mutants with a Nuh(-) phenotype"].
 
 ## Annotation decisions
 

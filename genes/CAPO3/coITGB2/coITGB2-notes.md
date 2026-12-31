@@ -27,30 +27,18 @@ PANTHER tree and the bioRxiv preprint of PMID:32857975.
 - UniProt: signal peptide 1-19, single TM helix 985-1006, cytoplasmic tail ~1007-1056;
   Pfam Integrin_beta (PF00362, x2), EGF_2 (x5), Integrin_b_cyt (PF08725); PSI; vWA-like
   beta-I domain (IPR002369).
-- Sebé-Pedrós et al. 2010 [PMID:20479219 "The cation-binding motifs MIDAS, ADMIDAS, and
-  LIMB, which are located in the extracellular domain ( 35 , 36 ), are well conserved in
-  the different nonmetazoan integrin β, except for C. owczarzaki integrin β4"]; β1-β3
-  have an expanded cysteine-rich stalk [PMID:20479219 "C. owczarzaki integrin β1, β2,
-  and β3 and Amastigomonas sp. integrin β have a clear expansion of the cysteine-rich
-  stalk"]; α-interacting and NPXY tail motifs conserved [PMID:20479219 "Both motifs are
-  well conserved in C. owczarzaki integrin β1–β3"].
+- Sebé-Pedrós et al. 2010 [source: PMID:20479219 "The cation-binding motifs MIDAS, ADMIDAS, and LIMB, which are located in the extracellular domain ( 35 , 36 ), are well conserved in the different nonmetazoan integrin β, except for C. owczarzaki integrin β4"]; β1-β3
+  have an expanded cysteine-rich stalk [source: PMID:20479219 "C. owczarzaki integrin β1, β2, and β3 and Amastigomonas sp. integrin β have a clear expansion of the cysteine-rich stalk"]; α-interacting and NPXY tail motifs conserved [source: PMID:20479219 "Both motifs are well conserved in C. owczarzaki integrin β1–β3"].
 - My own regex check of the A0A0D2WRB3 sequence (UniProt REST FASTA): a DXSXS MIDAS-type
   motif at 123 (DLSGS) and two NPx[YF] motifs in the tail, NPLF at 1035 and NPLY at 1047
   (cf. the two NPxY motifs of animal integrin beta tails). Not deposited as a
   bioinformatics folder; trivial to reproduce.
-- Capsaspora has four alpha subunits [PMID:20479219 "we found four integrin β and four
-  integrin α genes in C. owczarzaki"]. Heterodimerisation is presumed, not shown
-  [PMID:20479219 "Thus, we can assume that they too work as heterodimers and that they
-  interact and function similarly to metazoan homologs. Functional analysis will be
-  needed to test this hypothesis."].
+- Capsaspora has four alpha subunits [source: PMID:20479219 "we found four integrin β and four integrin α genes in C. owczarzaki"]. Heterodimerisation is presumed, not shown
+  [source: PMID:20479219 "Thus, we can assume that they too work as heterodimers and that they interact and function similarly to metazoan homologs. Functional analysis will be needed to test this hypothesis."].
 
 ## Function (Parra-Acero et al. 2020, PMID:32857975)
 
-Abstract (cached): [PMID:32857975 "We show that integrin β2 and its associated protein
-vinculin localize as distinct patches in the filopodia."]; [PMID:32857975 "We also
-demonstrate that substrate adhesion and integrin localization are enhanced by mammalian
-fibronectin."]; [PMID:32857975 "Finally, using a specific antibody for integrin β2, we
-inhibited cell adhesion to a fibronectin-coated surface."].
+Abstract (cached): [source: PMID:32857975 "We show that integrin β2 and its associated protein vinculin localize as distinct patches in the filopodia."]; [source: PMID:32857975 "We also demonstrate that substrate adhesion and integrin localization are enhanced by mammalian fibronectin."]; [source: PMID:32857975 "Finally, using a specific antibody for integrin β2, we inhibited cell adhesion to a fibronectin-coated surface."].
 
 Preprint details (not in cache; DOI:10.1101/2020.02.27.967653):
 - Two polyclonal antibodies: anti-β2E3 (stalk, aa 733-835) and anti-β2GP1 (beta-I

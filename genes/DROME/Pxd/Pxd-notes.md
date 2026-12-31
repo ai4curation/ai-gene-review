@@ -16,17 +16,14 @@ and cached with `just fetch-pmid`. All cached Pxd papers are abstract-only.
 ### Literature
 
 - Ng et al. 1992: cloning of DmPO, 690 aa, similar to myeloperoxidase and thyroid peroxidase
-  [PMID:1482687 "The deduced amino acid sequence reveals an overall homology to myeloeosinophil and thyroid peroxidase"].
-- Konstandi et al. 2005, the key paper: recombinant Pxd makes di-tyrosine with H2O2 [PMID:15979004
-  "in the presence of H2O2 was able to convert tyrosine residues to di-tyrosine moieties"]. Its mRNA
-  is in follicle cells at stages 11-14 [PMID:15979004 "the Pxd mRNA is specifically expressed in
-  follicle cells during the late stages of oogenesis 11-14"], and the protein is in the endochorion
-  and ICL [PMID:15979004 "the Pxd peroxidase is selectively localized in the chorion structures and
-  particularly in the endochorion and innermost chorionic layer (ICL)"]. The antibody was raised against
+  [source: PMID:1482687 "The deduced amino acid sequence reveals an overall homology to myeloeosinophil and thyroid peroxidase"].
+- Konstandi et al. 2005, the key paper: recombinant Pxd makes di-tyrosine with H2O2 [source: PMID:15979004 "in the presence of H2O2 was able to convert tyrosine residues to di-tyrosine moieties"]. Its mRNA
+  is in follicle cells at stages 11-14 [source: PMID:15979004 "the Pxd mRNA is specifically expressed in follicle cells during the late stages of oogenesis 11-14"], and the protein is in the endochorion
+  and ICL [source: PMID:15979004 "the Pxd peroxidase is selectively localized in the chorion structures and particularly in the endochorion and innermost chorionic layer (ICL)"]. The antibody was raised against
   Aedes peroxidase (anti-rAePO).
 - Earlier work, before the gene was known: the chorion has an endogenous peroxidase that cross-links
-  chorion proteins in late stage 14 [PMID:28305174 "normal crosslinking can be prevented with peroxidase inhibitors"].
-  H2O2 comes from the follicle cells [PMID:18620142 "hydrogen peroxide is an endogenous, programmed product of the follicle cells"].
+  chorion proteins in late stage 14 [source: PMID:28305174 "normal crosslinking can be prevented with peroxidase inhibitors"].
+  H2O2 comes from the follicle cells [source: PMID:18620142 "hydrogen peroxide is an endogenous, programmed product of the follicle cells"].
 - Keramaris et al. 1991 proposed that S38 is the eggshell peroxidase (anti-HRP immunoreactivity)
   [PMID:1903086]. This is superseded by the Pxd identification and is recorded as DISPUTED.
 - Bactrocera oleae bPxd (PMID:16741869) behaves the same way, but it is another species and its

@@ -13,13 +13,11 @@ was compared against every decision.
   MODIFY/REMOVE decisions are consistent with the report. No annotation action changed.
 - **Additions (verified in primary papers):** UNC93B1 also negatively regulates TLR7/TLR8 after
   delivery, and gain-of-function variants cause monogenic SLE/chilblain lupus
-  [PMID:38869500 "these observations suggest that UNC93B1 mutations cause monogenic SLE
-or CBL due to differentially enhanced TLR7 and TLR8 signaling"];
-  [PMID:38780621 "identified both negative and positive regulatory regions affecting TLR3, TLR7,
-and TLR9 responses"].
+  [source: PMID:38869500 "these observations suggest that UNC93B1 mutations cause monogenic SLE or CBL due to differentially enhanced TLR7 and TLR8 signaling"];
+  [source: PMID:38780621 "identified both negative and positive regulatory regions affecting TLR3, TLR7, and TLR9 responses"].
   Description extended with one sentence; both papers added to references.
 - **Additions (abstract-only, not used for annotation):** UNC93B1 binds STING and delivers it to
-  lysosomes for degradation, attenuating cGAS-STING signalling [PMID:35577759 "UNC93B1 interacts with STING and suppresses STING-activated downstream signaling by delivering STING to the lysosomes for degradation"].
+  lysosomes for degradation, attenuating cGAS-STING signalling [source: PMID:35577759 "UNC93B1 interacts with STING and suppresses STING-activated downstream signaling by delivering STING to the lysosomes for degradation"].
   Single-laboratory report; raised as a suggested question rather than a NEW annotation.
 - **Nuance / mild tension:** the report (via Song 2022, Front Immunol, PMID:35874766, not cached)
   says Asn272 glycosylation of UNC93B1 is needed for MyD88 recruitment to TLR9, which qualifies the
@@ -33,25 +31,25 @@ and TLR9 responses"].
 ## Core biology
 - ER-resident polytopic membrane protein; its function is to deliver nucleotide-sensing TLRs
   (TLR7, TLR9; also TLR3, TLR8) from the ER to endolysosomes
-  [PMID:18305481 "function of the polytopic membrane protein UNC93B1 is to deliver the nucleotide-sensing receptors TLR7 and TLR9 from the ER to endolysosomes"].
+  [source: PMID:18305481 "function of the polytopic membrane protein UNC93B1 is to deliver the nucleotide-sensing receptors TLR7 and TLR9 from the ER to endolysosomes"].
 - Physically interacts with TLR3/7/8/9 in the ER via their transmembrane regions
-  [PMID:18305481 "essential for\nsignalling of TLR3, TLR7 and TLR9 in both humans and mice, physically interacts\nwith these TLRs in the endoplasmic reticulum (ER)"; PMID:33432245 "Both TLRs interact with the UNC93B1\namino-terminal six-helix bundle through their transmembrane and luminal\njuxtamembrane regions"].
+  [source: PMID:18305481 "essential for signalling of TLR3, TLR7 and TLR9 in both humans and mice, physically interacts with these TLRs in the endoplasmic reticulum (ER)"] [source: PMID:33432245 "Both TLRs interact with the UNC93B1 amino-terminal six-helix bundle through their transmembrane and luminal juxtamembrane regions"].
 - Cryo-EM structures of human/mouse TLR3-UNC93B1 and human TLR7-UNC93B1 complexes; UNC93B1
   resembles MFS transporters and is indispensable for TLR ER-to-endosome trafficking
-  [PMID:33432245 "indispensable for the\ntrafficking of TLRs from the endoplasmic reticulum to the endosome"].
+  [source: PMID:33432245 "indispensable for the trafficking of TLRs from the endoplasmic reticulum to the endosome"].
 - UNC93B1 also physically associates with human TLR8 and is critical for TLR8 signalling
-  [PMID:22164301 "UNC93B1 physically associated with human TLR8,\nsimilar to TLRs 3, 7, and 9, and played a critical role in TLR8-mediated\nsignaling"].
+  [source: PMID:22164301 "UNC93B1 physically associated with human TLR8, similar to TLRs 3, 7, and 9, and played a critical role in TLR8-mediated signaling"].
 - Crucially, UNC93B1 is DISPENSABLE for ligand recognition and signal initiation by the TLRs
   themselves — it acts upstream as a trafficking chaperone, not as a signal transducer
-  [PMID:18305481 "UNC93B1 is dispensable for ligand recognition and signal initiation by TLRs"].
+  [source: PMID:18305481 "UNC93B1 is dispensable for ligand recognition and signal initiation by TLRs"].
 - The mouse 3d mutation (H412R, Unc93b1) abolishes TLR3/7/9 signalling and antigen cross-presentation
-  [PMID:16415873 "no signaling\noccurs via the intracellular Toll-like receptors 3, 7 and 9"].
+  [source: PMID:16415873 "no signaling occurs via the intracellular Toll-like receptors 3, 7 and 9"].
 - Human UNC-93B (UNC93B1) deficiency causes isolated herpes simplex encephalitis via impaired
-  type I/III IFN responses [PMID:16973841 "autosomal recessive deficiency in the intracellular protein\nUNC-93B, resulting in impaired cellular interferon-alpha/beta and -lambda\nantiviral responses"].
+  type I/III IFN responses [source: PMID:16973841 "autosomal recessive deficiency in the intracellular protein UNC-93B, resulting in impaired cellular interferon-alpha/beta and -lambda antiviral responses"].
 - UNC93B1-deficient human cells are unresponsive to TLR3, TLR7, TLR8 and TLR9 and patients show
-  defective B-cell tolerance checkpoints [PMID:19006693 "UNC-93B-deficient cells are unresponsive to TLR3, TLR7,\nTLR8, and TLR9"].
+  defective B-cell tolerance checkpoints [source: PMID:19006693 "UNC-93B-deficient cells are unresponsive to TLR3, TLR7, TLR8, and TLR9"].
 - Also required for TLR5 (a cell-surface TLR) plasma membrane localization and signalling
-  [PMID:24778236 "TLR5, a cell surface receptor for bacterial protein flagellin, also\nrequires UNC93B1 for plasma membrane localization and signaling"].
+  [source: PMID:24778236 "TLR5, a cell surface receptor for bacterial protein flagellin, also requires UNC93B1 for plasma membrane localization and signaling"].
 
 ## Participation-test analysis for TLR signaling-pathway process terms (project focus)
 UNC93B1 is a trafficking chaperone. Applying the CLAUDE.md participation test: the "work" of a TLR
@@ -99,7 +97,7 @@ ACCEPT; consistent with the ER-to-endolysosome trafficking route.
 
 - Three GO:0005764 rows: IBA is_active_in (PTN002928790, seed MGI:1859307), IEA GO_REF:0000120 (Ensembl projection from mouse Q8VCW4 plus SubCell), ISS (Q8VCW4). Review and GOA agree; no sub-compartment rows.
 - Donor trace: the human UniProt lysosome item is ECO:0000250 to mouse Q8VCW4; the mouse entry's lysosome item is untagged and its relocalization note is itself ECO:0000250 (looked up at rest.uniprot.org, 2026-11-22). The only experimental mouse lysosome row in QuickGO is a UniProt IDA from PMID:18305481 (Kim et al. 2008), abstract-only here with no PMC copy.
-- PMID:31546247 (Majer et al. 2019, Nature; PMC6856438, DOI 10.1038/s41586-019-1611-7): full text read in PMC and fetched into the cache. Tagged Unc93b1 retrovirally expressed in mouse macrophages is quantified within Lamp1-positive endosomes (Extended Data Fig. 1a), co-purifies with TLR9 from bead phagosomes, and TLR9 is released from it only within endosomes [PMID:31546247 "The plot shows quantification of the percentage of total Unc93b1 within Lamp1+ endosomes."].
+- PMID:31546247 (Majer et al. 2019, Nature; PMC6856438, DOI 10.1038/s41586-019-1611-7): full text read in PMC and fetched into the cache. Tagged Unc93b1 retrovirally expressed in mouse macrophages is quantified within Lamp1-positive endosomes (Extended Data Fig. 1a), co-purifies with TLR9 from bead phagosomes, and TLR9 is released from it only within endosomes [source: PMID:31546247 "The plot shows quantification of the percentage of total Unc93b1 within Lamp1+ endosomes."].
 - Call: all three rows ACCEPT -> KEEP_AS_NON_CORE. Real functional pool (TLR9 release), not cargo; non-core because LAMP1 alone does not separate late endosome/endolysosome from lysosome and the core chaperone activity is at the ER. ACCEPT is the close alternative. is_active_in kept without a WRONG_QUALIFIER defect (release activity shown in Lamp1-positive endosomes). No GO:0005765 row: only one weak line.
 - Endosome rows (GO:0005768 IBA, IEA, ISS) rest on the same mouse donor chain; out of scope, not changed.
 - Description sentence on relocalization to "endosomes and lysosomes" (uncited UniProt note) reworded to the LAMP1-positive endolysosome pool.

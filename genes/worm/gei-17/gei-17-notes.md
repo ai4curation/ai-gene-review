@@ -17,49 +17,49 @@
 - PIAS family; sole PIAS/Siz-type E3 in the worm, co-ortholog of human PIAS1/PIAS2
   (PANTHER PTHR10782:SF94) and fly Su(var)2-10.
 - PINIT domain aa 203-367; SP-RING zinc finger aa 400-485 with Zn(2+) ligands at
-  431/433/454/457 [file:worm/gei-17/gei-17-uniprot.txt "L->A: Greatly reduces E3 ligase activity and"]
+  431/433/454/457 [source: file:worm/gei-17/gei-17-uniprot.txt "L->A: Greatly reduces E3 ligase activity and"]
 - C-terminal SIMs (aa 423-602 of isoform f) bind SUMO-modified proteins
-  [PMID:27939944 "a fragment containing the two predicted high-affinity SIMs in GEI-17 (aa 423–602 in isoform f), pulled down higher molecular weight forms of both sumoylated GEI-17 and sumoylated KLP-19"]
+  [source: PMID:27939944 "a fragment containing the two predicted high-affinity SIMs in GEI-17 (aa 423–602 in isoform f), pulled down higher molecular weight forms of both sumoylated GEI-17 and sumoylated KLP-19"]
 
 ## Molecular function: SUMO E3 ligase (strong, multiple IDA)
 
-- MUS-101/TopBP1 SUMOylation in vitro [PMID:15654100 "The appearance of these bands was dependent on the presence of both GEI-17 and SUMO in the reaction mixture"]
-- POLH-1 SUMOylation in vitro and in vivo [PMID:19111656 "These data demonstrate that recombinant GEI-17 stimulates SUMOylation of POLH-1 in vitro."]
-  [PMID:19111656 "These data show that POLH-1 is SUMOylated in vivo, in a manner dependent on DNA damage and GEI-17."]
+- MUS-101/TopBP1 SUMOylation in vitro [source: PMID:15654100 "The appearance of these bands was dependent on the presence of both GEI-17 and SUMO in the reaction mixture"]
+- POLH-1 SUMOylation in vitro and in vivo [source: PMID:19111656 "These data demonstrate that recombinant GEI-17 stimulates SUMOylation of POLH-1 in vitro."]
+  [source: PMID:19111656 "These data show that POLH-1 is SUMOylated in vivo, in a manner dependent on DNA damage and GEI-17."]
 - AIR-2 SUMOylation, SUMO chain formation, SP-RING L417A mutant
-  [PMID:25475837 "Moreover, the L/A mutation of the SP-RING within GEI-17 drastically diminishes its SUMO E3 activity."]
-- KLP-19 SUMOylation, auto-SUMOylation [PMID:27939944 "Full-length, untagged KLP-19 is efficiently modified by SUMO in a GEI-17-dependent manner"]
-- BUB-1 SUMOylation dose-dependent [PMID:31243051 "BUB-1 SUMO modification was increased by GEI-17 in a dose-dependent manner"]
+  [source: PMID:25475837 "Moreover, the L/A mutation of the SP-RING within GEI-17 drastically diminishes its SUMO E3 activity."]
+- KLP-19 SUMOylation, auto-SUMOylation [source: PMID:27939944 "Full-length, untagged KLP-19 is efficiently modified by SUMO in a GEI-17-dependent manner"]
+- BUB-1 SUMOylation dose-dependent [source: PMID:31243051 "BUB-1 SUMO modification was increased by GEI-17 in a dose-dependent manner"]
 
 ## Biological roles
 
 ### DNA damage tolerance / TLS (core)
 - GEI-17 SUMOylates POLH-1 at damaged chromatin and protects it from CRL4-Cdt2 degradation
-  [PMID:19111656 "Based on these data, we conclude that the major function of GEI-17 during the early embryonic DNA damage response is to protect POLH-1 from the CRL4-Cdt2 pathway."]
+  [source: PMID:19111656 "Based on these data, we conclude that the major function of GEI-17 during the early embryonic DNA damage response is to protect POLH-1 from the CRL4-Cdt2 pathway."]
 - Suppression by cdt-2 co-depletion; GEI-17 is not needed for POLH-1 catalysis per se
-  [PMID:19111656 "GEI-17 is not directly required for POLH-1 to performs its function"]
-- Epistatic with polh-1;polk-1 [PMID:22761594 "Our results suggest that GEI-17 is implicated in TLS mediated by both POLH-1 and POLK-1."]
+  [source: PMID:19111656 "GEI-17 is not directly required for POLH-1 to performs its function"]
+- Epistatic with polh-1;polk-1 [source: PMID:22761594 "Our results suggest that GEI-17 is implicated in TLS mediated by both POLH-1 and POLK-1."]
 - Note: PMID:22761594 twice miscalls gei-17 a "SUMO protease"; this is a slip in that paper.
 
 ### Checkpoint silencing in embryos (indirect consequence)
-- [PMID:16549501 "This result demonstrates that gei-17 activity suppresses checkpoint activation in response to DNA damage in the early embryo."]
+- [source: PMID:16549501 "This result demonstrates that gei-17 activity suppresses checkpoint activation in response to DNA damage in the early embryo."]
 - Mechanism is suppression of fork stalling, i.e. removal of the activating signal
-  rather than action on ATL-1/CHK-1: [PMID:16549501 "These results provide further evidence that loss of gei-17 causes replication fork stalling in MMS-exposed embryos."]
+  rather than action on ATL-1/CHK-1: [source: PMID:16549501 "These results provide further evidence that loss of gei-17 causes replication fork stalling in MMS-exposed embryos."]
   -> keep GO:1904290 as non-core.
 
 ### Mitotic and meiotic chromosome segregation
-- Mitosis: [PMID:25475837 "Altogether, SUMO conjugates accumulate on chromatin during metaphase in a manner dependent on not only UBC-9 but also on the E3 ligase GEI-17."]
-  GEI-17 at metaphase plate [PMID:25475837 "Immunostaining showed that, like SUMO, GEI-17 is localized to the metaphase plate"]
+- Mitosis: [source: PMID:25475837 "Altogether, SUMO conjugates accumulate on chromatin during metaphase in a manner dependent on not only UBC-9 but also on the E3 ligase GEI-17."]
+  GEI-17 at metaphase plate [source: PMID:25475837 "Immunostaining showed that, like SUMO, GEI-17 is localized to the metaphase plate"]
 - Oocyte meiosis: GEI-17 assembles the midbivalent ring complex by SUMO conjugation + SIM
-  binding [PMID:27939944 "We identified GEI-17/PIAS as the key SUMO E3 ligase required for this complex to assemble and show that it is directly involved in SUMO modification of KLP-19."]
-  [PMID:27939944 "In the absence of GEI-17, chromosome alignment was compromised"]
-- Anaphase I: BUB-1 and CLS-2 dynamics [PMID:31243051 "In addition, we have shown that BUB-1 is a SUMO substrate and its modification is determined by GEI-17-mediated conjugation and ULP-1-mediated deconjugation."]
+  binding [source: PMID:27939944 "We identified GEI-17/PIAS as the key SUMO E3 ligase required for this complex to assemble and show that it is directly involved in SUMO modification of KLP-19."]
+  [source: PMID:27939944 "In the absence of GEI-17, chromosome alignment was compromised"]
+- Anaphase I: BUB-1 and CLS-2 dynamics [source: PMID:31243051 "In addition, we have shown that BUB-1 is a SUMO substrate and its modification is determined by GEI-17-mediated conjugation and ULP-1-mediated deconjugation."]
 - Possible NEW for mitotic metaphase chromosome alignment (GO:0007080) not proposed:
   the mitotic alignment phenotype is described mainly for UBC-9/SUMO; kept as a question.
 
 ### Transcriptional repression (non-core)
-- tbx-2 autorepression requires SUMO pathway incl. GEI-17 [PMID:25873636 "SUMOylation is required for tbx-2 repression, as RNAi knockdown of the UBC-9 E2 SUMO-conjugating enzyme, the GEI-17 E3 SUMO-ligase, or the SMO-1 SUMO peptide also resulted in ectopic Ptbx-2::gfp expression."]
-- TBX-2 Y2H interaction [PMID:25873636 "TBX-2 binds the E2 SUMO-conjugating enzyme UBC-9 and the E3 SUMO ligase GEI-17 in yeast 2-hybrid assays"]
+- tbx-2 autorepression requires SUMO pathway incl. GEI-17 [source: PMID:25873636 "SUMOylation is required for tbx-2 repression, as RNAi knockdown of the UBC-9 E2 SUMO-conjugating enzyme, the GEI-17 E3 SUMO-ligase, or the SMO-1 SUMO peptide also resulted in ectopic Ptbx-2::gfp expression."]
+- TBX-2 Y2H interaction [source: PMID:25873636 "TBX-2 binds the E2 SUMO-conjugating enzyme UBC-9 and the E3 SUMO ligase GEI-17 in yeast 2-hybrid assays"]
 - GEI-17-dependent SUMOylation of TBX-2 itself in worms was not shown; deep research
   overstates "GEI-17 SUMOylates ... TBX-2".
 - Vulva: LIN-1 K169 SUMOylation is required for vulA contraction (PMID:35666766); AID of
@@ -67,9 +67,9 @@
 
 ### Germline piRNA/nuclear silencing (redundant with PIE-1)
 - gei-17 nulls alone do not desilence the piRNA sensor; with pie-1[K68R] they cause
-  complete desilencing and sterility [PMID:34003111 "Thus PIE-1 and GEI-17 appear to function redundantly to promote piRNA surveillance and fertility in the adult germline."]
+  complete desilencing and sterility [source: PMID:34003111 "Thus PIE-1 and GEI-17 appear to function redundantly to promote piRNA surveillance and fertility in the adult germline."]
 - HDA-1 SUMOylation/NuRD formation depend redundantly on PIE-1 and GEI-17
-  [PMID:34003109 "SUMOylation of HDA-1, formation of an adult NuRD complex, and piRNA-mediated silencing depend redundantly on PIE-1"]
+  [source: PMID:34003109 "SUMOylation of HDA-1, formation of an adult NuRD complex, and piRNA-mediated silencing depend redundantly on PIE-1"]
 - GEI-17 inhibits piRNA transcription foci (PMID:40316696 abstract only).
 - No GOA annotation currently; not proposed as NEW: genetic redundancy evidence and
   no direct demonstration that GEI-17 (rather than PIE-1) SUMOylates HDA-1 in vivo.
@@ -77,7 +77,7 @@
 
 ### Nuclear organization
 - Telomere anchoring at the nuclear periphery in embryos requires GEI-17
-  [PMID:24297748 "Telomere anchoring in embryos depends on GEI-17, SUN-1, and POT-1."]
+  [source: PMID:24297748 "Telomere anchoring in embryos depends on GEI-17, SUN-1, and POT-1."]
   Substrate unknown; no NEW proposed.
 
 ## Deep research (openscientist) check
@@ -98,11 +98,11 @@ SUMOylation by GEI-17 (only Y2H + RNAi). Omission: PIE-1/HDA-1 germline silencin
 ## Literature review integration (2026-10-04)
 
 - Liongue & Ward 2013 (PMID:24058787) added to the GO:0046426 IBA REMOVE. The canonical JAK-STAT pathway was
-  assembled in the bilaterian ancestor [PMID:24058787 "These came together to form the canonical JAK-STAT signaling pathway prior to the divergence of protostomia"],
+  assembled in the bilaterian ancestor [source: PMID:24058787 "These came together to form the canonical JAK-STAT signaling pathway prior to the divergence of protostomia"],
   so the eumetazoan PIAS node (PTN000845825) is a sound IBD placement, and nematode JAK absence is a
   lineage-specific loss that needs an IRD.
-- Palvimo 2007 (PMID:18031232, abstract only) added for PIAS-family background [PMID:18031232 "PIAS proteins were initially named for their ability to interact with STAT proteins and inhibit their activity, but their interactions and functions are not restricted to the STATs."].
-  It also says [PMID:18031232 "their co-regulator effects are often independent of their RING finger but dependent on their SIM (SUMO-interacting motif) or SAP (scaffold attachment factor-A/B/acinus/PIAS) domain"].
+- Palvimo 2007 (PMID:18031232, abstract only) added for PIAS-family background [source: PMID:18031232 "PIAS proteins were initially named for their ability to interact with STAT proteins and inhibit their activity, but their interactions and functions are not restricted to the STATs."].
+  It also says [source: PMID:18031232 "their co-regulator effects are often independent of their RING finger but dependent on their SIM (SUMO-interacting motif) or SAP (scaffold attachment factor-A/B/acinus/PIAS) domain"].
   This qualifies the GO:0140416 MARK_AS_OVER_ANNOTATED reasoning, which rests on GEI-17 transcriptional
   effects being SUMOylation-dependent. The action is unchanged, but this is worth revisiting.
 - No actions changed.
@@ -117,13 +117,9 @@ review's MARK_AS_OVER_ANNOTATED on GO:0140416 was withheld from the run).
 - Verdict: refuted as a mechanism for GO:0140416; the over-annotation call stands.
 - Checked against repo data before wiring: GEI-17's UniProt entry lists PINIT and the SP-RING
   zinc finger but no SAP domain; human PIAS1's lists IPR003034 SAP_dom and PS50800.
-- Human PIAS1 ligase-independent inhibition is SAP-independent [PMID:24036127 "PIAS1 with a
-  mutation in the SAP domain retained the inhibitory function in virus-induced IFN
-  transcription"] and ligase-independent [PMID:24036127 "SUMO E3 ligase activity dead mutant
-  PIAS1/C350S still had the comparable inhibitory function with WT PIAS1"]; for PIASy and Oct4
-  [PMID:17991485 "These modes of PIASy action are uncoupled from its sumoylation activity"].
-- Worm repression is ligase-dependent [PMID:40316696 "isolated the SUMO E3 ligase GEI-17 as
-  inhibiting and the SUMO protease TOFU-3 as promoting piRNA transcription foci formation"].
+- Human PIAS1 ligase-independent inhibition is SAP-independent [source: PMID:24036127 "PIAS1 with a mutation in the SAP domain retained the inhibitory function in virus-induced IFN transcription"] and ligase-independent [source: PMID:24036127 "SUMO E3 ligase activity dead mutant PIAS1/C350S still had the comparable inhibitory function with WT PIAS1"]; for PIASy and Oct4
+  [source: PMID:17991485 "These modes of PIASy action are uncoupled from its sumoylation activity"].
+- Worm repression is ligase-dependent [source: PMID:40316696 "isolated the SUMO E3 ligase GEI-17 as inhibiting and the SUMO protease TOFU-3 as promoting piRNA transcription foci formation"].
 - From the run, not re-derived: a cryptic SAP-like fold may remain in the N-terminus (AlphaFold),
   but the DNA-binding helix is not conserved. This resolves the Palvimo 2007 caveat recorded
   earlier: RING-independent co-regulation by PIAS proteins does not run through the SAP domain.
@@ -143,9 +139,7 @@ to that route. It does not refute the term.
 - Binding route through the SAP domain: not supported (no SAP domain in GEI-17; PIAS1's
   ligase-independent inhibition does not need it, PMID:24036127).
 - Modification route: plausible. GEI-17 inhibits piRNA transcription condensates built by the
-  USTC complex (PRDE-1, SNPC-4, TOFU-4, TOFU-5) in a SUMOylation-dependent way [PMID:40316696
-  "isolated the SUMO E3 ligase GEI-17 as inhibiting and the SUMO protease TOFU-3 as promoting
-  piRNA transcription foci formation"], but the cached abstract does not show direct SUMOylation
+  USTC complex (PRDE-1, SNPC-4, TOFU-4, TOFU-5) in a SUMOylation-dependent way [source: PMID:40316696 "isolated the SUMO E3 ligase GEI-17 as inhibiting and the SUMO protease TOFU-3 as promoting piRNA transcription foci formation"], but the cached abstract does not show direct SUMOylation
   of a USTC component, and the full text is unavailable.
 - Action changed to UNDECIDED; propagation_review root cause back to UNRESOLVED. The PTHR10782
   family review's node text was updated to match. Prompted by the ai4c-reviewer finding on

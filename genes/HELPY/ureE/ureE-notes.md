@@ -11,16 +11,11 @@ UreE is the nickel metallochaperone that stands between cellular nickel traffick
 urease activation:
 
 - Binds one Ni(2+) per dimer, Kd 0.15 uM; also a distinct Zn(2+) site, Kd 0.49 uM
-  [PMID:19476442 "ITC (isothermal titration calorimetry) showed that HpUreE binds one
-  equivalent of Ni(2+) (Kd=0.15 microM) or Zn(2+) (Kd=0.49 microM) per dimer"].
+  [source: PMID:19476442 "ITC (isothermal titration calorimetry) showed that HpUreE binds one equivalent of Ni(2+) (Kd=0.15 microM) or Zn(2+) (Kd=0.49 microM) per dimer"].
 - Receives nickel from HypA and hands it to UreG via the 2E-2G complex, which also
-  pre-loads GTP onto UreG [PMID:25752610 "the formation of 2E-2G complex not only facilitates
-  nickel transfer from UreE to UreG, but also enhances the binding of GTP"; "UreE serves as a
-  bridge to grasp Ni(2+) from HypA, subsequently donating it to UreG"].
+  pre-loads GTP onto UreG [source: PMID:25752610 "the formation of 2E-2G complex not only facilitates nickel transfer from UreE to UreG, but also enhances the binding of GTP"] [source: PMID:25752610 "UreE serves as a bridge to grasp Ni(2+) from HypA, subsequently donating it to UreG"].
 - Nickel-charged UreE is the sufficient nickel source for in vitro urease activation, and
-  apo-UreE is inactive [PMID:29203664 "The nickel-charged UreE dimer, providing the sole
-  source of nickel, and the UreG2F2H2 complex could activate urease in vitro in the presence
-  of GTP."; "adding apo-UreE 2 without the bound nickel (UreE 2 ) failed to activate urease"].
+  apo-UreE is inactive [source: PMID:29203664 "The nickel-charged UreE dimer, providing the sole source of nickel, and the UreG2F2H2 complex could activate urease in vitro in the presence of GTP."] [source: PMID:29203664 "adding apo-UreE 2 without the bound nickel (UreE 2 ) failed to activate urease"].
 
 Note that `ureE` is **not** in the set of genes whose mutation abolished urease in the E. coli
 reconstitution [PMID:1313413], and stepwise addition of ureE to ureFGH increases activity

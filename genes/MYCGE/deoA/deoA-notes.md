@@ -28,17 +28,14 @@ PMID:3038846 (all abstract-only).
 ## Substrate specificity: thymidine phosphorylase or pyrimidine-nucleoside phosphorylase?
 
 - The closest characterised mycoplasma ortholog, the M. hyorhinis enzyme annotated as TP,
-  is a PyNP: [PMID:22475552 "it prefers uridine (Km=92 μM) as a substrate"] and
-  [PMID:22475552 "the annotated M. hyorhinis TP belongs to the NP (nucleoside
-  phosphorylase)-II class PyNPs (pyrimidine NPs), and is distinct from the NP-II class TP"].
+  is a PyNP: [source: PMID:22475552 "it prefers uridine (Km=92 μM) as a substrate"] and
+  [source: PMID:22475552 "the annotated M. hyorhinis TP belongs to the NP (nucleoside phosphorylase)-II class PyNPs (pyrimidine NPs), and is distinct from the NP-II class TP"].
   Thymidine (Km 473 uM) and deoxyuridine (Km 578 uM) are also substrates.
 - MG051 matches NCBIfam TIGR02644 (Y_phosphoryl, the bacterial pyrimidine-nucleoside
   phosphorylase model) and InterPro IPR018090 (pyrimidine-nucleoside phosphorylase,
   bacterial/eukaryotic). In the PANTHER tree its nearest seed is B. subtilis Pdp (P39142,
   41% identity), a pyrimidine-nucleoside phosphorylase.
-- M. pneumoniae TP-deficient mutant: [PMID:24940683 "Deficiency in TP activity led to increased
-  uptake and incorporation of radiolabeled deoxyuridine and uracil but thymidine uptake was not
-  affected."] and [PMID:24940683 "TP is not an essential gene for Mpn survival"].
+- M. pneumoniae TP-deficient mutant: [source: PMID:24940683 "Deficiency in TP activity led to increased uptake and incorporation of radiolabeled deoxyuridine and uracil but thymidine uptake was not affected."] and [source: PMID:24940683 "TP is not an essential gene for Mpn survival"].
 - Conclusion: MG051 is best described as a pyrimidine-nucleoside phosphorylase (EC 2.4.2.2;
   GO:0016154) acting on uridine, deoxyuridine and thymidine. Thymidine phosphorylase activity
   (GO:0009032, a child of GO:0016154) is true, but UniProt's name and EC 2.4.2.4 are narrower
@@ -46,8 +43,7 @@ PMID:3038846 (all abstract-only).
   uridine phosphorylase row: the only uridine evidence is the M. hyorhinis ortholog, and
   GO:0016154 already covers it.
 - Direction in vivo: mollicutes run phosphorylase reactions in the synthetic direction too
-  [PMID:3038846 "The pyrimidine nucleobase uracil could also be ribosylated by using either R-1-P
-  or dR-1-P as a donor."] (assayed in other mollicutes, not M. genitalium).
+  [source: PMID:3038846 "The pyrimidine nucleobase uracil could also be ribosylated by using either R-1-P or dR-1-P as a donor."] (assayed in other mollicutes, not M. genitalium).
 
 ## GOA rows (all IEA/IBA)
 
@@ -61,10 +57,7 @@ PMID:3038846 (all abstract-only).
 
 ## Whole-cell model (Karr et al. 2012, PMID:22817898)
 
-What it says: [PMID:22817898 "In a similar case, DeoD catalyzes the conversion of deoxyadenosine
-to adenine and D-ribose-1-phosphate; these products can also be produced by the pdp gene product
-from deoxyuridine. We identified a Pdp kcat range for which the wild type and deoD gene
-disruption strains produce the same growth rate (Figure 7G)."]
+What it says: [source: PMID:22817898 "In a similar case, DeoD catalyzes the conversion of deoxyadenosine to adenine and D-ribose-1-phosphate; these products can also be produced by the pdp gene product from deoxyuridine. We identified a Pdp kcat range for which the wild type and deoD gene disruption strains produce the same growth rate (Figure 7G)."]
 
 Evidence type: a kcat fitted so the simulated deoD disruption strain matches a measured growth
 rate. This is a computational inference; there is no assay of Pdp. It is not evidence for any GO

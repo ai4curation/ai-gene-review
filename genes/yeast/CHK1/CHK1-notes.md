@@ -14,37 +14,37 @@ with inline provenance.
 Chk1 is one of the two effector kinases of the budding-yeast DNA damage checkpoint. The
 sensor kinase Mec1 (ATR) signals through the Rad9 adaptor, which activates **two parallel
 effector branches**: Rad53 (Chk2) and Chk1
-[PMID:12947083 "Following the detection of DNA damage, the checkpoint signal is transduced via the Mec1 kinase, which in turn activates two kinases, Rad53 and Chk1 that act in parallel pathways to bring about the cell cycle arrest."].
+[source: PMID:12947083 "Following the detection of DNA damage, the checkpoint signal is transduced via the Mec1 kinase, which in turn activates two kinases, Rad53 and Chk1 that act in parallel pathways to bring about the cell cycle arrest."].
 Rad9 uses separable domains for the two branches; its N-terminal **Chk1 activation domain
 (CAD)** is specifically required for Chk1
-[PMID:14709724 "We show here that the N-terminus of Rad9 is specifically important for phosphorylation and activation of the Chk1 kinase but not for the phosphorylation and activation of the Rad53 kinase."].
+[source: PMID:14709724 "We show here that the N-terminus of Rad9 is specifically important for phosphorylation and activation of the Chk1 kinase but not for the phosphorylation and activation of the Rad53 kinase."].
 
 The characterised Chk1 substrate is **Pds1 (securin)**, the anaphase inhibitor
-[PMID:12947083 "The target of Chk1 is Pds1, an inhibitor of anaphase initiation whose degradation is a prerequisite for mitotic progression."].
+[source: PMID:12947083 "The target of Chk1 is Pds1, an inhibitor of anaphase initiation whose degradation is a prerequisite for mitotic progression."].
 Chk1 phosphorylates Pds1 at multiple sites after damage
-[PMID:11390356 "Here, we show that Pds1 is phosphorylated at multiple sites in vivo in response to DNA damage by Chk1."],
+[source: PMID:11390356 "Here, we show that Pds1 is phosphorylated at multiple sites in vivo in response to DNA damage by Chk1."],
 and that phosphorylation blocks APC/C(Cdc20)-dependent ubiquitination of Pds1, so securin
 persists and anaphase is not entered
-[PMID:12947083 "the Rad53 pathway inhibits the Pds1-Cdc20 interaction whereas Chk1-dependent phosphorylation of Pds1 inhibits the ubiquitination reaction itself"].
+[source: PMID:12947083 "the Rad53 pathway inhibits the Pds1-Cdc20 interaction whereas Chk1-dependent phosphorylation of Pds1 inhibits the ubiquitination reaction itself"].
 Wang et al. call this the key function of the kinase
-[PMID:11390356 "Our results indicate that phosphorylation of Pds1 by Chk1 is the key function of Chk1 required to prevent anaphase entry."].
+[source: PMID:11390356 "Our results indicate that phosphorylation of Pds1 by Chk1 is the key function of Chk1 required to prevent anaphase entry."].
 Pds1 dephosphorylation after repair contributes to recovery
-[PMID:12947083 "once the DNA damage is repaired, Pds1 dephosphorylation is involved in the recovery from the checkpoint induced cell cycle arrest"].
+[source: PMID:12947083 "once the DNA damage is repaired, Pds1 dephosphorylation is involved in the recovery from the checkpoint induced cell cycle arrest"].
 
 ## The mechanism is *not* the fission-yeast / mammalian one
 
 This is the single most important point for annotation. In *S. pombe* and mammals Chk1
 arrests the cell cycle at the **G2/M transition** by maintaining inhibitory Cdk
 phosphorylation (Wee1/Cdc25 on Cdc2 Tyr15)
-[PMID:10550056 "In fission yeast and mammals, mitotic arrest in response to DNA damage requires inhibitory Cdk phosphorylation regulated by Chk1."].
+[source: PMID:10550056 "In fission yeast and mammals, mitotic arrest in response to DNA damage requires inhibitory Cdk phosphorylation regulated by Chk1."].
 Budding yeast does not use that mechanism
-[PMID:10660074 "In this organism, G2/M arrest following DNA damage is considered to be independent of tyrosine phosphorylation of the Cdc2 homologue Cdc28."],
+[source: PMID:10660074 "In this organism, G2/M arrest following DNA damage is considered to be independent of tyrosine phosphorylation of the Cdc2 homologue Cdc28."],
 and Chk1 instead acts on securin abundance
-[PMID:10550056 "This study indicates that Chk1 is required for function of the DNA damage checkpoint in Saccharomyces cerevisiae but acts through a distinct mechanism maintaining the abundance of Pds1, an anaphase inhibitor."].
+[source: PMID:10550056 "This study indicates that Chk1 is required for function of the DNA damage checkpoint in Saccharomyces cerevisiae but acts through a distinct mechanism maintaining the abundance of Pds1, an anaphase inhibitor."].
 The Chk1-dependent delay is detectable in cells already arrested in M phase with nocodazole
-[PMID:10660074 "The fact that such an effect remains detectable in cells synchronized with the microtubule inhibitor nocodazole prior to gamma irradiation implies the existence of a CHK1-dependent checkpoint in M phase."],
+[source: PMID:10660074 "The fact that such an effect remains detectable in cells synchronized with the microtubule inhibitor nocodazole prior to gamma irradiation implies the existence of a CHK1-dependent checkpoint in M phase."],
 and epistasis places Chk1 in the Pds1 branch
-[PMID:10660074 "We conclude from epistasis analysis that Chk1 participates in the Pds1-dependent subpathway of M-phase arrest."].
+[source: PMID:10660074 "We conclude from epistasis analysis that Chk1 participates in the Pds1-dependent subpathway of M-phase arrest."].
 
 Consequence: the IBA row `GO:0007095` *mitotic G2 DNA damage checkpoint signaling*,
 propagated from *S. pombe* chk1, carries the fission-yeast mechanism with it. The parent
@@ -56,22 +56,22 @@ anything the ortholog asserts.
 ## Parallel branches and division of labour with Rad53
 
 Chk1 and Rad53 converge on blocking anaphase but by different routes
-[PMID:10550056 "These results support a model in which Chk1 and Rad53 function in parallel through Pds1 and Cdc5, respectively, to prevent anaphase entry and mitotic exit after DNA damage."].
+[source: PMID:10550056 "These results support a model in which Chk1 and Rad53 function in parallel through Pds1 and Cdc5, respectively, to prevent anaphase entry and mitotic exit after DNA damage."].
 Because the branches are redundant, `chk1` single mutants are only mildly damage-sensitive
-[PMID:10550056 "Unlike other checkpoint mutants, chk1 mutants were only mildly sensitive to DNA damage, indicating that checkpoint functions besides cell cycle arrest influence damage sensitivity."]
+[source: PMID:10550056 "Unlike other checkpoint mutants, chk1 mutants were only mildly sensitive to DNA damage, indicating that checkpoint functions besides cell cycle arrest influence damage sensitivity."]
 and colony survival is near normal
-[PMID:10660074 "In spite of the partial checkpoint defect of the chk1 mutant, the survival of colony-forming cells is not notably decreased following UV and gamma irradiation."].
+[source: PMID:10660074 "In spite of the partial checkpoint defect of the chk1 mutant, the survival of colony-forming cells is not notably decreased following UV and gamma irradiation."].
 Redundancy also explains the replication-fork result: Chk1 only becomes visible as a
 fork-stabilising kinase when Rad53 is gone
-[PMID:18593882 "Finally, our analysis indicates that a second downstream effector kinase, Chk1, can stabilize replication forks in the absence of Rad53."].
+[source: PMID:18593882 "Finally, our analysis indicates that a second downstream effector kinase, Chk1, can stabilize replication forks in the absence of Rad53."].
 That is a backup role, not the core function.
 
 ## Chk1 has targets beyond Pds1
 
 Triple-mutant analysis shows the arrest is not fully explained by securin
-[PMID:17586685 "This delay is eliminated only in the triple mutant chk1Delta rad53Delta pds1Delta, suggesting that Rad53 and Chk1 control targets other than the stability of securin in enforcing checkpoint-mediated cell cycle arrest."],
+[source: PMID:17586685 "This delay is eliminated only in the triple mutant chk1Delta rad53Delta pds1Delta, suggesting that Rad53 and Chk1 control targets other than the stability of securin in enforcing checkpoint-mediated cell cycle arrest."],
 and `chk1` cells arrested at G2/M show inappropriate nuclear movements
-[PMID:17586685 "The G(2)/M arrest in rad53Delta and chk1Delta revealed a unique cytoplasmic phenotype in which there are frequent dynein-dependent excursions of the nucleus through the bud neck, without entering anaphase."].
+[source: PMID:17586685 "The G(2)/M arrest in rad53Delta and chk1Delta revealed a unique cytoplasmic phenotype in which there are frequent dynein-dependent excursions of the nucleus through the bud neck, without entering anaphase."].
 The unknown non-Pds1 substrates are a genuine biological gap.
 
 ## Localisation
@@ -81,7 +81,7 @@ UniProt gives Nucleus only, and by similarity (`CC SUBCELLULAR LOCATION: Nucleus
 record. The GOA nucleus rows are an IPI with Pds1 (PMID:11390356), the UniProt SubCell
 IEA, and an IBA in which *S. cerevisiae* CHK1 is itself one of the seeds. The checkpoint
 signal that produces the arrest is nuclear
-[PMID:17586685 "The checkpoint signal leading to G(2)/M arrest was previously shown to be nuclear-limited."].
+[source: PMID:17586685 "The checkpoint signal leading to G(2)/M arrest was previously shown to be nuclear-limited."].
 
 The `GO:0005737` cytoplasm and `GO:0035861` site-of-double-strand-break IBA rows both come
 from PAINT node PTN002389494 (Opisthokonts) seeded only by *S. pombe* chk1. Checked what
@@ -97,14 +97,14 @@ uninformative in a eukaryote (`projects/CYTOPLASM.md`).
 
 The `GO:0005515` IPI with Cdc14 (UniProtKB:Q00684) comes from the global AP-MS
 kinase/phosphatase interaction survey
-[PMID:20489023 "We identified a kinase and phosphatase interaction (KPI) network of 1844 interactions in budding yeast by mass spectrometric analysis of protein complexes."].
+[source: PMID:20489023 "We identified a kinase and phosphatase interaction (KPI) network of 1844 interactions in budding yeast by mass spectrometric analysis of protein complexes."].
 Bare `protein binding` is uninformative and is removed under the project's
 protein-binding policy. The interaction itself is interesting — Cdc14 is the phosphatase
 that drives mitotic exit, and Chk1-branch signalling restrains mitotic exit — so it is
 carried into `suggested_questions` rather than discarded.
 
 Liu et al. also reported two-hybrid partners
-[PMID:10660074 "In two-hybrid screens, we identified a heme-binding stress protein (encoded by the yeast ORF YNL234W), a protein involved in genomic silencing (Sas3) and Chk1 itself as interacting partners of Chk1."];
+[source: PMID:10660074 "In two-hybrid screens, we identified a heme-binding stress protein (encoded by the yeast ORF YNL234W), a protein involved in genomic silencing (Sas3) and Chk1 itself as interacting partners of Chk1."];
 none of these is in GOA for CHK1 and none has been followed up functionally, so nothing is
 proposed from them.
 

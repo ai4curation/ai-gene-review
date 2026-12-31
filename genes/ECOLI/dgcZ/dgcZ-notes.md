@@ -2,7 +2,7 @@
 
 ## 2026-11-05
 
-DgcZ is a CZB-GGDEF protein, not a single-domain cyclase [PMID:23769666]. Zinc ligation and dimerization are direct structural findings. Its strongest established output is PGA production [PMID:19460094, “production of c-di-GMP by the dedicated diguanylate cyclase YdeH”].
+DgcZ is a CZB-GGDEF protein, not a single-domain cyclase [PMID:23769666]. Zinc ligation and dimerization are direct structural findings. Its strongest established output is PGA production [source: PMID:19460094 "production of c-di-GMP by the dedicated diguanylate cyclase YdeH"].
 
 Localization is conditional: “evenly distributed in the cytoplasm in transition phase” versus polar foci in stationary phase [PMID:27402625]. FrdB association does not prove that DgcZ is a resident plasma-membrane protein. The membrane IBA is therefore over-annotated; `paint-losses` found no IRD/IKR on the available lineage. Family descent supports catalysis, not automatic conservation of accessory localization architecture.
 

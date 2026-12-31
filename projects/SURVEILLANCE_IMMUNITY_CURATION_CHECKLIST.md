@@ -87,7 +87,7 @@ Row 2: GO:0050830 | defense response to Gram-positive bacterium | IGI | PMID:206
 **ISSUE 1: Row 2 - GO:0007165 (signal transduction) - IBA**
 - Action: REMOVE
 - Reason: LYS-7 is an effector downstream of signaling pathways, not a signaling component itself
-- Supported by: PMID:18927620 "repression of immune effector expression, such as...lys-7, may represent a virulence mechanism"
+- Supported by: PMID:18927620 [source: PMID:18927620 "repression of immune effector expression, such as...lys-7, may represent a virulence mechanism"]
 - Remove this line from review: "involved_in: GO:0007165"
 
 **ISSUE 2: Row 5 - GO:0003796 (lysozyme activity) - IEA via InterPro**

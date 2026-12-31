@@ -12,15 +12,15 @@ The XML evidence keys, model scores, string-match hydration metadata and alignme
 
 UNC: Crt10 has a diagnostic CRT10 domain and a documented orthologous role in Rtt101-Mms1-dependent nonfunctional rRNA decay. This supports a relationship to cullin-mediated ubiquitination, but does not establish residence in the specific Cul4-RING E3 complex in fission yeast. The XML claim is a low-scoring phmmer transfer from Arabidopsis WDR5B Q9SY00 (model_score 0.11; phmmer_score 66.0); shared WD-repeat architecture does not demonstrate the relevant cullin partner or conserved subfamily function. Direct target-complex evidence or defensible orthology connecting this complex membership is missing. The claim is neither validated nor conclusively refuted.
 
-[PMID:25534857 "We herein demonstrated that another accessory component, Crt10 was required for 25S NRD, but not for DNA repair, suggesting that this accessory component specifies the function of the E3 complex differently."]
+[source: PMID:25534857 "We herein demonstrated that another accessory component, Crt10 was required for 25S NRD, but not for DNA repair, suggesting that this accessory component specifies the function of the E3 complex differently."]
 
-[file:SCHPO/crt10/crt10-uniprot.txt "DR   InterPro; IPR014839; Crt10."]
+[source: file:SCHPO/crt10/crt10-uniprot.txt "InterPro; IPR014839; Crt10."]
 
 UNC: The exact UV-B response prediction is not supported by the reviewed target annotations. Its source is a TMalign comparison to Arabidopsis DHU1 Q8GYY7 (model_score 0.11; chain-normalized scores 0.56569 and 0.36277), rather than a demonstrated conserved UV-B response mechanism. The experimentally characterized budding-yeast Crt10 directs nonfunctional 25S rRNA decay and is dispensable for the DNA-repair assay examined in that study, which does not exclude every possible UV-B response. Shared WD-repeat structure alone cannot validate this wavelength-specific phenotype in fission yeast. Target UV-B experiments or a conserved mechanistic link are missing, so UNC is appropriate.
 
-[PMID:25534857 "We herein demonstrated that another accessory component, Crt10 was required for 25S NRD, but not for DNA repair, suggesting that this accessory component specifies the function of the E3 complex differently."]
+[source: PMID:25534857 "We herein demonstrated that another accessory component, Crt10 was required for 25S NRD, but not for DNA repair, suggesting that this accessory component specifies the function of the E3 complex differently."]
 
-[file:SCHPO/crt10/crt10-uniprot.txt "DR   Pfam; PF08728; CRT10; 1. DR   Pfam; PF00400; WD40; 1."]
+[source: file:SCHPO/crt10/crt10-uniprot.txt "Pfam; PF08728; CRT10; 1. DR Pfam; PF00400; WD40; 1."]
 
 
 ## Research-provider audit
@@ -47,7 +47,7 @@ ProtNLM2 output and prediction-evidence files were not opened or used for this r
 - GO:0003674 ND: ACCEPT. There is no characterized molecular activity in fission yeast.
 - nucleus (HDA, IEA), cytosol (HDA), cytoplasm (IEA): ACCEPT, from the ORFeome localization (PMID:16823372) that UniProt cites as ECO:0000269.
 - cytoplasm HDA PMID:22146723: changed from UNDECIDED to ACCEPT. This curator HDA comes from a screen whose abstract reports cytoplasm as the majority class. It agrees with PMID:16823372, and I have no basis to second-guess it.
-- nonfunctional rRNA decay ISO: ACCEPT. The basis is now stated explicitly: PomBase orthology plus the reciprocal phmmer result. In budding yeast, Crt10 is the targeting subunit of the ligase that carries out the decay [PMID:25534857 "We herein demonstrated that another accessory component, Crt10 was required for 25S NRD, but not for DNA repair, suggesting that this accessory component specifies the function of the E3 complex differently."].
+- nonfunctional rRNA decay ISO: ACCEPT. The basis is now stated explicitly: PomBase orthology plus the reciprocal phmmer result. In budding yeast, Crt10 is the targeting subunit of the ligase that carries out the decay [source: PMID:25534857 "We herein demonstrated that another accessory component, Crt10 was required for 25S NRD, but not for DNA repair, suggesting that this accessory component specifies the function of the E3 complex differently."].
 - I replaced the description and core function text. I also replaced a suggested question that referred to UV-B exposure: that question came from the earlier prediction-driven review and has no basis in the literature for this gene.
 
 ### Family and modules

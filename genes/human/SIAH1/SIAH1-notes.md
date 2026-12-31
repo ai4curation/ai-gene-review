@@ -14,32 +14,27 @@ UniProt: Q8IUQ4 (SIAH1_HUMAN), 282 aa. EC 2.3.2.27. RING-type E3 ubiquitin ligas
   [UniProt FUNCTION; EC 2.3.2.27 ECO:0000269|PubMed:19224863, PubMed:28546513]
 - Zinc ion binding (RING + Zn fingers structurally require Zn) [UniProt; PMID:16085652 structural; PMID:11863358].
 - Binds E2 ubiquitin-conjugating enzymes (UBE2D1, UBE2E2, UBE2I, UBE2L6) — "ubiquitin conjugating enzyme binding".
-  [PMID:9334332 "the Sina/Siah proteins interacted with ubiquitin-conjugating enzymes (Ubcs)"]
+  [source: PMID:9334332 "the Sina/Siah proteins interacted with ubiquitin-conjugating enzymes (Ubcs)"]
 
 ## Substrates / processes (the heart of SIAH1 biology)
 - DCC (deleted in colorectal cancer) — first mammalian substrate; ubiquitin-proteasome degradation.
-  [PMID:9334332 "DCC was found to be ubiquitinated and the Sina/Siah proteins regulated its expression"]
+  [source: PMID:9334332 "DCC was found to be ubiquitinated and the Sina/Siah proteins regulated its expression"]
 - beta-catenin (CTNNB1) — Siah1 mediates a p53-inducible, GSK3beta/beta-TrCP-INDEPENDENT
   beta-catenin degradation pathway via APC; part of a multiprotein E3 complex with SIP/CACYBP,
-  SKP1, Ebi (TBL1X). [PMID:11389840; PMID:16085652 "Siah1 is the central component of a multiprotein
-  E3 ubiquitin ligase complex that targets beta-catenin for destruction in response to p53 activation"]
+  SKP1, Ebi (TBL1X). [source: PMID:16085652 "Siah1 is the central component of a multiprotein E3 ubiquitin ligase complex that targets beta-catenin for destruction in response to p53 activation"] (PMID:11389840)
   -> beta-catenin destruction complex (GO:0030877) part_of [PMID:16085652].
 - AXIN1 — Wnt-induced degradation; SIAH1/2 mediate Wnt-induced Axin degradation, a feed-forward
   mechanism to sustain Wnt/beta-catenin signaling. NOTE: this is POSITIVE regulation of canonical Wnt
   (degrading Axin promotes signaling), distinct from the beta-catenin-degrading (negative) role above.
-  [PMID:28546513 "identify SIAH1/2 (SIAH) as the E3 ligase mediating Wnt-induced Axin degradation...
-  important feed-forward mechanism to achieve sustained Wnt/β-catenin signaling"]
+  [source: PMID:28546513 "identify SIAH1/2 (SIAH) as the E3 ligase mediating Wnt-induced Axin degradation... important feed-forward mechanism to achieve sustained Wnt/β-catenin signaling"]
 - De novo SIAH1 variants -> developmental delay; also affect Wnt. [PMID:32430360]
 - alpha-synuclein (SNCA) monoubiquitylation + synphilin-1 (SNCAIP) ubiquitination -> Lewy body /
   inclusion formation; relevant to Parkinson disease. SIAH activity inhibited by synphilin-1A.
-  [PMID:19224863 "SIAH is a ubiquitin-ligase that ubiquitylates alpha-synuclein and synphilin-1
-  and is present in Lewy bodies"]. Also Reactome SIAH1 ubiquitinates SNCA/SNCAIP.
+  [source: PMID:19224863 "SIAH is a ubiquitin-ligase that ubiquitylates alpha-synuclein and synphilin-1 and is present in Lewy bodies"]. Also Reactome SIAH1 ubiquitinates SNCA/SNCAIP.
 - XIAP — ARTS (SEPT4) bridges SIAH1 to XIAP for degradation -> promotes apoptosis (intrinsic).
-  [PMID:21185211 "ARTS interacts with the E3 ligase Siah-1...to induce ubiquitination and
-  degradation of XIAP...promoting cell death"]
+  [source: PMID:21185211 "ARTS interacts with the E3 ligase Siah-1...to induce ubiquitination and degradation of XIAP...promoting cell death"]
 - HIPK2 — constitutive degradation; DAZAP2 promotes SIAH1-mediated HIPK2 ubiquitination/degradation;
-  DNA-damage context (p53 response). [PMID:33591310 "DAZAP2 stimulates HIPK2 polyubiquitination and
-  degradation through interplay with the ubiquitin ligase SIAH1"]
+  DNA-damage context (p53 response). [source: PMID:33591310 "DAZAP2 stimulates HIPK2 polyubiquitination and degradation through interplay with the ubiquitin ligase SIAH1"]
 - Jade-1 (PHF17) — ubiquitination regulated by polycystin-1; "Jade-1 ubiquitination was mediated by
   Siah-1". [PMID:23001567]
 - BOB.1/OBF.1 (POU2AF1) stability regulated by SIAH. [PMID:11483518]

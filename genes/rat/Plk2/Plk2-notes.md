@@ -10,10 +10,8 @@
 ### Key decisions
 
 - Core: Ser/Thr kinase acting at the postsynapse in homeostatic synaptic downscaling (phosphorylates
-  SPAR, RasGRF1, SynGAP, PDZGEF1) [PMID:21382555 "CA Plk2, but not KD Plk2, robustly phosphorylated each of
-  these Ras/Rap regulators in this defined system"], plus a kinase-independent NSF-binding function that
-  removes surface GluA2 [PMID:20802490 "Plk2 engagement of NSF, but not Plk2 kinase activity, was required
-  for this mechanism"]. Centriole duplication (human evidence) kept as a non-neuronal core function.
+  SPAR, RasGRF1, SynGAP, PDZGEF1) [source: PMID:21382555 "CA Plk2, but not KD Plk2, robustly phosphorylated each of these Ras/Rap regulators in this defined system"], plus a kinase-independent NSF-binding function that
+  removes surface GluA2 [source: PMID:20802490 "Plk2 engagement of NSF, but not Plk2 kinase activity, was required for this mechanism"]. Centriole duplication (human evidence) kept as a non-neuronal core function.
 - `regulation of synaptic plasticity` rows MODIFIED to `regulation of synaptic scaling` (GO:0150092, is_a
   GO:0048167, checked with OAK).
 - RGD IPI rows from PMID:20802490: RGD ids resolved via RGD REST: 2064=Ap1b1, 71015=Ap2a2, 2364=Cltc,

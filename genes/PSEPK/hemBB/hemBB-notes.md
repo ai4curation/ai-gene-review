@@ -5,8 +5,8 @@
 Q88HN1 (PP_3322) is one of two KT2440 ALAD-family proteins assigned EC
 4.2.1.24. UniProt predicts condensation of two 5-aminolevulinate molecules to
 porphobilinogen, two Schiff-base active-site lysines, and an Mg2+-binding site
-[file:PSEPK/hemBB/hemBB-uniprot.txt "RecName: Full=Delta-aminolevulinic acid dehydratase"]
-[file:PSEPK/hemBB/hemBB-uniprot.txt 'ligand="Mg(2+)"'].
+[source: file:PSEPK/hemBB/hemBB-uniprot.txt "RecName: Full=Delta-aminolevulinic acid dehydratase"]
+[source: file:PSEPK/hemBB/hemBB-uniprot.txt "Mg(2+)"] ('ligand=).
 These are sequence/rule-based assignments rather than direct KT2440
 biochemistry.
 

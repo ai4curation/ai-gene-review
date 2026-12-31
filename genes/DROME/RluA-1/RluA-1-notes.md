@@ -14,7 +14,7 @@ The Falcon report completed but missed the central 2020 Drosophila study (PMID:3
 
 Identity: Q9VKV0 is the 739-aa canonical RluA-1 product (FlyBase PA/PB/PC, identical sequences); not a fragment or alternative model. Pfam PF00849 domain 385-531; UniProt ACT_SITE Asp428 (verified D in sequence; the paper's model numbers it D426). The 378-aa PD product (M9PCT9) is a separate entry.
 
-Evolutionary placement: PANTHER PTHR21600:SF40 (PSEUDOURIDYLATE SYNTHASE RPUSD2). Characterized SF40 members: yeast Rib2/Pus8 (Q12362, cytoplasmic tRNA Psi32) and Pus9 (Q12069, mitochondrial tRNA Psi32) [PMID:15466869 "two enzymes, Rib2/Pus8p and Pus9p, are required for Psi32 formation in cytoplasmic and mitochondrial tRNAs, respectively"]; human RPUSD2 (Q8IZ73) [PMID:41698914 "RPUSD2 pseudouridylates Ψ31 of mt-tRNALeu(CUN), Ψ32 of mt-tRNAPro and mt-tRNACys"; PMID:41136621 "Compared with bacterial RluA, eukaryotic RPUSD2 has lost its activity towards rRNAs, while its function on tRNA Ψ32 is well maintained."]. The fly paralog RluA-2 (Q9VKU8) is also in SF40, so fly has a lineage duplication; human RPUSD2 is the co-ortholog.
+Evolutionary placement: PANTHER PTHR21600:SF40 (PSEUDOURIDYLATE SYNTHASE RPUSD2). Characterized SF40 members: yeast Rib2/Pus8 (Q12362, cytoplasmic tRNA Psi32) and Pus9 (Q12069, mitochondrial tRNA Psi32) [source: PMID:15466869 "two enzymes, Rib2/Pus8p and Pus9p, are required for Psi32 formation in cytoplasmic and mitochondrial tRNAs, respectively"]; human RPUSD2 (Q8IZ73) [source: PMID:41698914 "RPUSD2 pseudouridylates Ψ31 of mt-tRNALeu(CUN), Ψ32 of mt-tRNAPro and mt-tRNACys"] [source: PMID:41136621 "Compared with bacterial RluA, eukaryotic RPUSD2 has lost its activity towards rRNAs, while its function on tRNA Ψ32 is well maintained."]. The fly paralog RluA-2 (Q9VKU8) is also in SF40, so fly has a lineage duplication; human RPUSD2 is the co-ortholog.
 
 Changes vs prior review:
 - GO:0000455 rRNA pseudouridine synthesis (IBA, deep node PTN002727951 seeded by bacterial and Pus5 rRNA enzymes): UNDECIDED -> MARK_AS_OVER_ANNOTATED (SF40 diverged to tRNA; RPUSD2 lost rRNA activity).
@@ -32,8 +32,7 @@ The review of PR #5305 suggested GO:0106029 tRNA pseudouridine synthase activity
 GO:0160151 tRNA pseudouridine(32) synthase activity, because of the two fly SF40 paralogs. OLS
 (checked 2026-10-21): GO:0160151 and GO:0160152 (Psi31) are both is_a GO:0106029, which is_a
 GO:0009982. GO:0160151 is kept. The yeast SF40 pair Rib2/Pus8 and Pus9 splits by compartment, and
-both form Psi32 [PMID:15466869 "two enzymes, Rib2/Pus8p and Pus9p, are required for Psi32
-formation in cytoplasmic and mitochondrial tRNAs, respectively"]. Human RPUSD2 also forms Psi32.
+both form Psi32 [source: PMID:15466869 "two enzymes, Rib2/Pus8p and Pus9p, are required for Psi32 formation in cytoplasmic and mitochondrial tRNAs, respectively"]. Human RPUSD2 also forms Psi32.
 Psi32 is therefore the position conserved across every characterized member. Psi34 is reported
 only for human cytosolic tRNA-Ile-TAT, and Psi31 is already kept as non-core. The GO:0009982 IBA
 row's reason now says this explicitly.

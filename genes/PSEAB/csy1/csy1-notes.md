@@ -8,20 +8,14 @@ quote from the cached record in `publications/`.
 
 PA14_33330, 434 aa, "CRISPR-associated protein Csy1" = **Cas8f, the large subunit** of
 the type I-F surveillance complex. It occupies the PAM-proximal tail:
-[PMID:32170016 "the maps exhibit an asymmetric spiral, with one Cas6f subunit in the
-head, one Cas5f and one Cas8f in the tail, and six Cas7f comprising the spiral
-backbone"], in a complex of defined composition
-[PMID:32170016 "The Csy complex is comprised of four types of Cas proteins (Cas5f-8f)
-and a single 60-nt crRNA"]. The original biochemistry on the PA14 proteins:
-[PMID:21536913 "the Csy proteins (Csy1-4) assemble into a 350 kDa ribonucleoprotein
-complex that facilitates target recognition by enhancing sequence-specific
-hybridization between the CRISPR RNA and complementary target sequences"]. GOA's two
+[source: PMID:32170016 "the maps exhibit an asymmetric spiral, with one Cas6f subunit in the head, one Cas5f and one Cas8f in the tail, and six Cas7f comprising the spiral backbone"], in a complex of defined composition
+[source: PMID:32170016 "The Csy complex is comprised of four types of Cas proteins (Cas5f-8f) and a single 60-nt crRNA"]. The original biochemistry on the PA14 proteins:
+[source: PMID:21536913 "the Csy proteins (Csy1-4) assemble into a 350 kDa ribonucleoprotein complex that facilitates target recognition by enhancing sequence-specific hybridization between the CRISPR RNA and complementary target sequences"]. GOA's two
 `GO:0005515` rows are the IntAct Csy1–Csy2 pair (Q02ML9–Q02MM0, NbExp=6) from that work
 and from PMID:26416740.
 
 The structures behind the claims below are of the *P. aeruginosa* complex:
-[PMID:28985564 "The structural studies we describe here are focused on the type I-F Csy
-(CRISPR system yersinia) found in Pseudomonas aeruginosa"].
+[source: PMID:28985564 "The structural studies we describe here are focused on the type I-F Csy (CRISPR system yersinia) found in Pseudomonas aeruginosa"].
 
 ## What Cas8f actually does
 
@@ -29,48 +23,33 @@ This is the structural-subunit problem, but Cas8f is not a passive scaffold — 
 three assignable jobs, all resolved in cryo-EM of the PA14 complex.
 
 **1. Binds the PAM-containing target DNA duplex.**
-[PMID:28985564 "the duplex region of the target DNA (including the G-C/G-C PAM) is
-sandwiched between the Cas8f N-terminal hook domain (residues 1-166), the Cas5f thumb
-domain (residues 48-109), and Cas7"], with the pocket dominated by Cas8f side chains:
-[PMID:28985564 "Numerous positively charged residues line this DNA binding pocket,
-including residues from Cas7.6f (K299), the Cas5f thumb (R90), and especially the Cas8f
-hook (R24, K28, K31, R59, K71 and R78)"].
+[source: PMID:28985564 "the duplex region of the target DNA (including the G-C/G-C PAM) is sandwiched between the Cas8f N-terminal hook domain (residues 1-166), the Cas5f thumb domain (residues 48-109), and Cas7.6f subunit"], with the pocket dominated by Cas8f side chains:
+[source: PMID:28985564 "Numerous positively charged residues line this DNA binding pocket, including residues from Cas7.6f (K299), the Cas5f thumb (R90), and especially the Cas8f hook (R24, K28, K31, R59, K71 and R78)"].
 
 **2. Splits the duplex and reads the PAM.** A Cas8f loop wedges into the fork:
-[PMID:28985564 "Wedged into this fork is the tip of a loop (residues 246-250, sequence
-TKPQN) emanating from the central domain of Cas8f"] and
-[PMID:28985564 "The placement of this loop, which we refer to as the lysine-containing
-wedge (or K-wedge), would sterically block a 1TS-1NTS base pair"]. Independently
+[source: PMID:28985564 "Wedged into this fork is the tip of a loop (residues 246-250, sequence TKPQN) emanating from the central domain of Cas8f"] and
+[source: PMID:28985564 "The placement of this loop, which we refer to as the lysine-containing wedge (or K-wedge), would sterically block a 1TS-1NTS base pair"]. Independently
 confirmed as functionally required:
-[PMID:32170016 "Residue K247 of Cas8f has been shown to promote foreign DNA duplex
-splitting by wedging into the strands, which is a prerequisite for DNA binding to Csy"].
+[source: PMID:32170016 "Residue K247 of Cas8f has been shown to promote foreign DNA duplex splitting by wedging into the strands, which is a prerequisite for DNA binding to Csy"].
 
 **3. Anchors the crRNA 5' handle, sequence-specifically.**
-[PMID:32170016 "the Cas5f and Cas8f subunits in the tail region also make extensive
-interactions with crRNA, causing the 8 nt of crRNA at its 5′ terminus to display an
-“S”-shape architecture, called the 5′ handle"], and
-[PMID:32170016 "supporting a sequence-specific recognition of the crRNA 5′ handle by
-Cas5f and Cas8f"].
+[source: PMID:32170016 "the Cas5f and Cas8f subunits in the tail region also make extensive interactions with crRNA, causing the 8 nt of crRNA at its 5′ terminus to display an ... S ... -shape architecture, called the 5′ handle"], and
+[source: PMID:32170016 "supporting a sequence-specific recognition of the crRNA 5′ handle by Cas5f and Cas8f"].
 
 **4. Recruits Cas3.**
-[PMID:32170016 "The Cas3 protein (P. aeruginosa) was proposed to interact with the
-C-terminal helical bundle of Cas8f"]. This is the function AcrIF3 neutralises from the
-Cas3 side ([PMID:27455460 "masks the linker region and C-terminal domain of PaCas3,
-thereby preventing recruitment by Cascade"], read with PMID:26416740).
+[source: PMID:32170016 "The Cas3 protein (P. aeruginosa) was proposed to interact with the C-terminal helical bundle of Cas8f"]. This is the function AcrIF3 neutralises from the
+Cas3 side ([source: PMID:27455460 "masks the linker region and C-terminal domain of PaCas3, thereby preventing recruitment by Cascade"], read with PMID:26416740).
 
 ## In vivo
 
 Csy1 is required for the phage-dependent phenotype but, unlike Csy2 and Csy4, it is not
 strictly required for crRNA accumulation:
-[PMID:21398535 "proteins Csy4 and Csy2 are essential for small CRISPR RNA (crRNA)
-production in vivo, while the Csy1 and Csy3 proteins are not absolutely required for
-production of these small RNAs"]. UniProt records a reduction rather than a loss
+[source: PMID:21398535 "proteins Csy4 and Csy2 are essential for small CRISPR RNA (crRNA) production in vivo, while the Csy1 and Csy3 proteins are not absolutely required for production of these small RNAs"]. UniProt records a reduction rather than a loss
 ("Decreased production of crRNA"). This asymmetry is why I propose `GO:0043571` for
 `csy2` but **not** for `csy1`.
 
 The complete Csy complex is required for adaptation as well as interference:
-[PMID:26586803 "both modes require, in addition to Cas1 and Cas2, intact Csy complex,
-an ortholog of the E. coli Cascade, and crRNA"] — but the gene-level alleles tested in
+[source: PMID:26586803 "both modes require, in addition to Cas1 and Cas2, intact Csy complex, an ortholog of the E. coli Cascade, and crRNA"] — but the gene-level alleles tested in
 that study were `csy3` and `csy4`, not `csy1`, so I do not transfer an IMP to Csy1.
 
 ## Curation decisions

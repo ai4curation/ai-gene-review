@@ -14,13 +14,9 @@
 ## Evidence summary
 
 - catA catB catC form one cluster in 1CP and the clone expresses all three activities
-  [PMID:8990288 "The clone thus obtained expressed catechol 1,2-dioxygenase, muconate
-  cycloisomerase, and muconolactone isomerase activities."].
+  [source: PMID:8990288 "The clone thus obtained expressed catechol 1,2-dioxygenase, muconate cycloisomerase, and muconolactone isomerase activities."].
 - Crystal structures of the 1CP catechol 1,2-dioxygenase and its adducts with catechol
-  and substituted catechols, with kcat measurements [PMID:20040374 "The first
-  crystallographic structures of a catechol 1,2-dioxygenase from a Gram-positive
-  bacterium Rhodococcus opacus 1CP (Rho 1,2-CTD), a Fe(III) ion containing enzyme
-  specialized in the aerobic biodegradation of catechols"]. UniProt P95607 lists the
+  and substituted catechols, with kcat measurements [source: PMID:20040374 "The first crystallographic structures of a catechol 1,2-dioxygenase from a Gram-positive bacterium Rhodococcus opacus 1CP (Rho 1,2-CTD), a Fe(III) ion containing enzyme specialized in the aerobic biodegradation of catechols"]. UniProt P95607 lists the
   corresponding PDB entries (3HGI, 3HHX, 3HHY, ...) although it does not cite the
   paper in its RX lines.
 - Family: NCBIfam TIGR02438 (actinobacterial catechol 1,2-dioxygenase), not the
