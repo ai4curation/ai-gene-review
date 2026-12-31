@@ -21,9 +21,11 @@ LABEL_PERMUTATIONS = 5000  # more, because this test is corrected over more comp
 RINGS = range(1, 9)
 
 
-def normalise(adata: ad.AnnData) -> ad.AnnData:
+def normalise(adata: ad.AnnData, scale: bool = True) -> ad.AnnData:
+    """Log counts, after scaling every cell to the same total unless told not to."""
     adata = adata.copy()
-    sc.pp.normalize_total(adata)
+    if scale:
+        sc.pp.normalize_total(adata)
     sc.pp.log1p(adata)
     return adata
 
@@ -63,6 +65,7 @@ def liana_moran(adata: ad.AnnData, interactions: list[tuple[str, str]], k: int) 
     out = li.mt.bivariate(
         adata, interactions=interactions, connectivity_key="ring", local_name=None,
         global_name="morans", n_perms=PERMUTATIONS, nz_prop=0, seed=1,
+        mask_negatives=True,  # makes the p value one-sided; the score is unchanged
     )
     out = out.set_index([out["ligand"], out["receptor"]]).loc[interactions]
     p = (out["morans_pvals"].to_numpy() * PERMUTATIONS + 1) / (PERMUTATIONS + 1)
@@ -117,12 +120,12 @@ def shifts(xy: np.ndarray, size: int, rng: np.random.Generator) -> np.ndarray:
 
 
 def tail(seen: float, null: np.ndarray) -> float:
-    """Two-sided permutation p value.
+    """One-sided permutation p value, like every other p value here: we only look for a positive link.
 
     >>> tail(3.0, np.array([0.0, 1.0, -4.0]))
-    0.5
+    0.25
     """
-    return float((np.sum(np.abs(null) >= abs(seen)) + 1) / (len(null) + 1))
+    return float((np.sum(null >= seen) + 1) / (len(null) + 1))
 
 
 def called(out: pd.DataFrame) -> pd.DataFrame:
@@ -178,7 +181,9 @@ class Misty:
             x = np.asarray(self.model.get_weighted_matrix(view, others).todense())
             y = self.genes[target].to_numpy()
             seen = t_values(x, y[:, None], others.index(ligand))[0]
-            rows.append((plain["score"][i], tail(seen, t_values(x, y[moved].T, others.index(ligand)))))
+            if not np.isclose(seen, plain["score"][i], rtol=1e-3, atol=1e-3):
+                raise ValueError(f"our t value {seen} is not MISTy's {plain['score'][i]} for {ligand} and {target}")
+            rows.append((seen, tail(seen, t_values(x, y[moved].T, others.index(ligand)))))
         out = called(pd.DataFrame(rows, columns=["score", "p"]))
         gain = self.model.uns["target_metrics"].set_index("target")["gain_R2"]
         out["called"] &= np.array([gain[p[2]] > 0 for p in PAIRS])

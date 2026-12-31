@@ -159,7 +159,7 @@ def analyse(job: tuple[Condition, np.ndarray]) -> dict:
         "shuffled_cells": pd.concat([liana_moran(norm, [(ligand, target)], k) for k in RINGS]),
         "shifted_tissue": pd.concat([moran_shift(norm, [(ligand, target)], k, moved) for k in RINGS]),
     }
-    calls = {"ligrec": ligrec(norm)["called"]}
+    calls = {"ligrec": ligrec(norm)["called"], "ligrec_unscaled": ligrec(normalise(adata, scale=False))["called"]}
     for name, partner in (("receptor", 1), ("target", 2)):
         calls[f"liana_{name}"] = liana(norm, partner)["called"]
         calls[f"liana_{name}_shift"] = called(moran_shift(norm, [(p[0], p[partner]) for p in PAIRS], 1, moved))["called"]

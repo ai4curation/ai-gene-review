@@ -3813,7 +3813,7 @@ validate-families-changed base:
 
 # Spatial cell-cell communication benchmark on rdc-simulated tissue (exploration; not in CI).
 # Has its own environment, so nothing is added to this repository's. STEP: install, run, misty, commot, embryo, figures, demo, test
-spatial-ccc-benchmark STEP:
+spatial-ccc-benchmark STEP="--help":
     #!/usr/bin/env bash
     set -euo pipefail
     export UV_PROJECT_ENVIRONMENT="$PWD/.cache/spatial_ccc/venv"
