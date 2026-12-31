@@ -142,15 +142,16 @@ UniProt entries in `PTHR46272`, only **5** are in the GPR139/GPR142 family — 2
 GPR139 orthologs in `SF3` and 3 GPR142 orthologs in `SF1` — with the three
 proteomes holding just one full-length GPR139 ortholog between them. The
 `SF4+SF5+SF6` group (64 entries, 51 passing coverage) averages 16.1% identity
-across the pocket with R6.51 in 3.9%. Decisively for the conjecture, long `SF6`
+across the pocket with R6.51 in 3.9%. For the conjecture, long `SF6`
 representatives searched against 773 human reviewed class A GPCRs returned
 **olfactory receptors**, MRGPRE, taste 2 receptors and MC2R as their best hits —
 though the margin is thin, 25.7 to 27.3% against GPR139's 21.5 to 24.1%, and the
 source reports four rankings for five representatives because the sweep hit an
 execution limit, so this shows what they are not rather than what they are. So
-the shark sequences PANTHER files under the GPR139-like family are OR-like rather
-than GPR139-like — the family label is doing the work, and `PTHR46272` membership
-is not evidence that a shark sequence is GPR139-like. Arginine at 6x51 is
+the shark sequences PANTHER files under the GPR139-like family are **not
+GPR139-like**, their nearest human relatives being olfactory receptors — the
+family label is doing the work, and `PTHR46272` membership is not evidence that a
+shark sequence is GPR139-like. Arginine at 6x51 is
 likewise a family signature, not a GPR139 marker: among the 288 human receptors
 in the GPCRdb class A TM6 alignment it occurs in GPR139, GPR142 and `NPY6R`, the
 last an expressed pseudogene truncated before TM7.
