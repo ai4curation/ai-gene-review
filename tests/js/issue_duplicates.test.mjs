@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
+import { cpSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 
 const require = createRequire(import.meta.url);
 const { fingerprint, prepareSearch, proposeDuplicates } = require(
@@ -40,6 +43,17 @@ function fixture() {
 }
 
 describe("duplicate notices", () => {
+  it("loads when an agent step has left an empty package.json at the repository root", () => {
+    const root = mkdtempSync(join(tmpdir(), "aigr-"));
+    try {
+      writeFileSync(join(root, "package.json"), "");
+      cpSync(new URL("../../.github/scripts", import.meta.url), join(root, "scripts"), { recursive: true });
+      assert.ok(require(join(root, "scripts", "issue-duplicates.js")).proposeDuplicates);
+    } finally {
+      rmSync(root, { recursive: true });
+    }
+  });
+
   it("posts one notice, which a rerun neither repeats nor searches again", async () => {
     const { github, state, propose } = fixture();
     assert.equal(await propose(), true);
