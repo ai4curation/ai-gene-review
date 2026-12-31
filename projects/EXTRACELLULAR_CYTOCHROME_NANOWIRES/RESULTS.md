@@ -284,12 +284,25 @@ cysteines and His73 as residues, then records covalent links for only Cys88 and 
 3.8 Angstrom a depositor need not build every link, so the absence of a link is not a claim
 that no bond exists.
 
-**An inter-subunit contact cannot appear at all.** Both asymmetric units hold one chain, so
-His73's coordination of the next subunit's heme in PcECN has no partner in the file to point
-at. Its absence from the axial list is a property of the deposition's scope, not of the model.
+**An inter-subunit contact cannot appear at all**, and AvECN predicts which ones are missing.
+Both asymmetric units hold one chain, so a ligand contributed across the interface has no
+partner in the file to point at. 8E5G's axial list holds five histidines, 50, 64, 85, 119 and
+189, and omits three, 32, 108 and 165. Those three are exactly the ones the paper places on a
+neighbouring subunit, and the five it keeps are the intra-subunit ligands:
 
-**UniProt's `covalent` note tracks neither count consistently.** A3MW92 carries it on fourteen
-heme-feature positions, including all eight histidines, which is neither the eight the motifs
-require nor the two the model links; F2KMU8's six cysteines happen to match 8E5G's six links
-exactly. So the note does not distinguish a thioether from an Fe-N coordination, and in these
-entries it cannot be read as an enumeration of either.
+[source: PMID:37290436 "heme 1 is coordinated by H50 of the same subunit and H165 of the subunit above; heme 2 is coordinated by H85 of the same subunit and H32 of the subunit beneath; heme 4 is coordinated by H189 of the same subunit and H108 of the subunit beneath"]
+ Three for three and five for five, so
+an absence from an axial list reflects the deposition's scope rather than its model. PcECN's
+missing His73 is the same case with one instance.
+
+**The records do separate the two bond types, by `/ligand_part`.** The `covalent` note alone
+does not: both entries carry it on all eight heme-feature histidines as well as the six
+cysteines, fourteen positions each. But `/ligand_part="Fe"` is on every covalent histidine
+block and on no covalent cysteine block -- 28 blocks out of 28 across the two records -- so
+covalent-without-`/ligand_part` is the record's thioether enumeration. It gives six, two short
+of the eight the motifs require, in both entries.
+
+**Where the shortfall sits differs between the twins, and neither case is UniProt dropping
+what it was given.** F2KMU8's six match 8E5G's six covalent links exactly, so that record
+mirrors its model and the two unmodelled thioethers are the deposition's. A3MW92's six exceed
+8E5F's two, so that record carries four thioethers its cited model does not link.
