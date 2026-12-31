@@ -108,6 +108,13 @@ def shifts(xy: np.ndarray, size: int, rng: np.random.Generator) -> np.ndarray:
     >>> moved = shifts(xy, 8, np.random.default_rng(0))
     >>> moved.shape, bool((moved == np.arange(56)).any())
     ((500, 56), False)
+
+    Where a cell lands on an empty site, the nearest cell stands in, so some cells appear twice
+    and some not at all. Tests must therefore rescale each shifted map (see ``standardise``).
+
+    >>> gappy = shifts(np.delete(xy, [3, 17, 30, 41], axis=0), 8, np.random.default_rng(0))
+    >>> repeated(moved) < 0.01, repeated(gappy) > 0.05
+    (True, True)
     """
     box = np.array([size, size * np.sqrt(3) / 2])
     tree = cKDTree(xy % box, boxsize=box)
@@ -117,6 +124,21 @@ def shifts(xy: np.ndarray, size: int, rng: np.random.Generator) -> np.ndarray:
         if np.hypot(*by) >= box.min() / 4:
             out.append(tree.query((xy + by) % box)[1])
     return np.array(out)
+
+
+def repeated(moved: np.ndarray) -> float:
+    """Average share of cells left out of a shifted map because another appears twice."""
+    return float(np.mean([1 - len(np.unique(m)) / len(m) for m in moved]))
+
+
+def standardise(x: np.ndarray) -> np.ndarray:
+    """Give each row mean 0 and length 1.
+
+    >>> standardise(np.array([[1.0, 3.0], [5.0, 5.0]])).round(3).tolist()
+    [[-0.707, 0.707], [0.0, 0.0]]
+    """
+    x = x - x.mean(axis=-1, keepdims=True)
+    return x / (np.linalg.norm(x, axis=-1, keepdims=True) + 1e-12)
 
 
 def tail(seen: float, null: np.ndarray) -> float:
@@ -139,10 +161,10 @@ def moran_shift(adata: ad.AnnData, pairs: list[tuple[str, str]], k: int, moved: 
     x = pd.DataFrame(adata.X, columns=adata.var_names)
     rows = []
     for a, b in pairs:
-        za, zb = (x[g].to_numpy(float) - x[g].mean() for g in (a, b))
-        scale = np.sqrt((za @ za) * (zb @ zb)) * w.sum() / len(x) + 1e-12
-        near = w @ za / scale
-        rows.append((near @ zb, tail(near @ zb, zb[moved] @ near)))
+        y = x[b].to_numpy(float)
+        near = w @ standardise(x[a].to_numpy(float)) * len(x) / w.sum()
+        seen = near @ standardise(y)
+        rows.append((seen, tail(seen, standardise(y[moved]) @ near)))
     return pd.DataFrame(rows, columns=["score", "p"])
 
 
@@ -244,7 +266,7 @@ def commot_target(adata: ad.AnnData, received: np.ndarray, moved: np.ndarray | N
         r, p = partial_spearman(received[:, i], y, own)
         if moved is not None and np.ptp(received[:, i]) > 0:
             rx, ry = residuals(received[:, i], y, own)
-            p = tail(float(rx @ ry), ry[moved] @ rx)
+            p = tail(float(rx @ standardise(ry)), standardise(ry[moved]) @ rx)
         rows.append((r, p))
     return called(pd.DataFrame(rows, columns=["score", "p"]))
 

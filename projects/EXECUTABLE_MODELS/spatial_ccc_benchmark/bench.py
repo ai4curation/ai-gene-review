@@ -41,6 +41,7 @@ from methods import (
     moran_shift,
     normalise,
     quiet,
+    repeated,
     ring,
     shifts,
 )
@@ -168,7 +169,7 @@ def analyse(job: tuple[Condition, np.ndarray]) -> dict:
         "profile": by_ring["shuffled_cells"]["score"].to_numpy(),
         "reach": {k: reach(v["score"].to_numpy(), v["p"].to_numpy()) for k, v in by_ring.items()},
         "truth": true_profile(adata.obsm["spatial"], adata.obs["state"].to_numpy(str)),
-        "states": adata.obs["state"].value_counts(normalize=True),
+        "states": adata.obs["state"].value_counts(normalize=True), "repeated": repeated(moved),
     }
 
 
@@ -241,6 +242,7 @@ def run() -> None:
         out.append({
             "condition": label(group[0]["condition"]), "cells": round(float(np.mean([r["cells"] for r in group]))),
             "share_of_cells": {str(k): round(float(v), 3) for k, v in states.sort_index().items()},
+            "share_of_cells_repeated_by_shift": round(float(np.mean([r["repeated"] for r in group])), 3),
             "share_called": {m: share(group, m) for m in group[0]["calls"]},
             "reach_in_cell_spacings": {k: [r["reach"][k] for r in group] for k in group[0]["reach"]},
             "ligand_target_score_by_distance": np.mean([r["profile"] for r in group], axis=0).round(4).tolist(),

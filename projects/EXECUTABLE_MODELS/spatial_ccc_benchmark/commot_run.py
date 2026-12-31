@@ -3,6 +3,7 @@
 # dependencies = [
 #     "commot==0.0.3", "numpy==1.26.4", "scipy==1.11.4", "anndata==0.10.9",
 #     "scanpy==1.11.5", "pandas==2.3.3", "pot==0.9.7.post1", "pysal==25.1", "setuptools==80.10.2",
+#     "scikit-learn==1.7.2",
 # ]
 # ///
 """Run COMMOT on exported tissues. It has its own environment because it needs numpy 1.

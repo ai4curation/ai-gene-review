@@ -93,7 +93,9 @@ ten, though in two settings it found it in one more.
 
 The shift works neatly here because our simulated sheet wraps around. Real tissue has edges and
 holes, so it would need a version that keeps only the overlap or shifts within regions. Even here the match is not perfect: the
-shift wraps around the edges, but the scores treat the edges as real, so a few neighbours at the seam differ.
+shift wraps around the edges, but the scores treat the edges as real, so a few neighbours at the seam differ. And where a
+cell lands on an empty site the nearest cell stands in, which repeats about 12% of cells (37% in the sparsest tissue). We rescale every shifted
+map to allow for that.
 
 ## What was recovered
 
@@ -121,7 +123,8 @@ tissue except for the cell-type test:
   comparisons, and 53-67% in the larger tissue. The cause is mostly scaling each cell to the same
   total count, which makes flat genes look different between cell types. Without scaling the average falls from
   23% to 6%, and from 59% to about 10% in the larger tissue (`ligrec_unscaled` in `results.yaml`).
-- **A fifth no-signal case** is the contact model with signal strength 0. JAG1, the weaker of the two contact
+- **A fifth no-signal case** is the contact model with signal strength 0. It is not like for like: without inhibition, 84% of
+  its cells are senders. JAG1, the weaker of the two contact
   ligands, was still reported there by the ligand-target test, in 3 of 10 runs with shuffled cells and 2 of 10 with shifted tissue. DLL1 was not.
 
 ### Contact or diffusing?
@@ -154,8 +157,9 @@ COMMOT is far better than chance but did worse than simply multiplying ligand by
 better when told the wrong range: 0.54 for the contact signal when told 4 cells, against 0.07 for the simple
 product. The last row has an unfair advantage, because a true pair is defined partly by its target gene.
 
-COMMOT's total signal for the planted pair barely differs between tissues: 1,359 with contact signalling, 1,335
-and 1,326 without, and 476 with the diffusing signal, 479 and 509 without. It shares out ligand among
+COMMOT's total signal for the planted pair says nothing about whether cells signal: 1,359 with contact signalling, 1,335
+and 1,326 in the same mix of cells without it, and 2,422 at signal strength 0, where most cells make ligand. For the diffusing
+signal it is 476 with signalling, 479 and 509 without. It shares out ligand among
 receptors, whether or not anything happened as a result.
 
 ## How strong and how far must a signal be?
@@ -172,7 +176,7 @@ receptors, whether or not anything happened as a result.
 
 ![Recovery as the signal weakens, counts drop and cells thin out, and the recovered range](spatial_ccc_benchmark/recovery.png)
 
-The contact signal survived everything except the lowest counts (9 of 10 runs at 5% of full counts). The diffusing signal
+The contact signal survived everything except the lowest counts (8 of 10 runs at 5% of full counts). The diffusing signal
 has few senders, about 30 per tissue, and that limits it more than counts or density.
 
 ## Which tools ran
@@ -203,8 +207,8 @@ z is how many standard deviations the count lies from chance.
 | Embryo brain (38% detected) | | 1.29 times (5.4) |
 | Embryo presomitic mesoderm (84% detected) | | 1.15 times (3.6) |
 
-**The embryo does not show the lateral-inhibition pattern.** *Dll1* cells sit together there, over
-long distances, as in the patches tissue. That does not mean lateral inhibition is absent. With so loose a cut-off
+**The embryo does not show the lateral-inhibition pattern.** *Dll1* cells sit together there, about equally at every
+distance we measured, up to 8 cells. In our patches tissue that fades within 5 cells, so the embryo's pattern is broader than either. That does not mean lateral inhibition is absent. With so loose a cut-off
 the pattern is faint even in our simulation. Broad regions differ in their *Dll1* level, and cells with
 more counts overall detect more of every gene. Any of these could hide a cell-by-cell pattern. The usual
 readouts, *Hes1* and *Hes5*, were not measured. A fair comparison needs a tissue known to
