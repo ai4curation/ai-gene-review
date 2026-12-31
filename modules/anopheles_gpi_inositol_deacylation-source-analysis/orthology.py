@@ -16,8 +16,14 @@ def main() -> None:
         ("PTHR13456", "Q7PSY2", "Q8TCD1"),
     ]:
         tree = release.tree(family)
+        if tree is None:
+            raise SystemExit(f"PANTHER tree {family} is missing (expected {mosquito} and {human}).")
         left = tree.find_leaf(f"UniProtKB:{mosquito}")
         right = tree.find_leaf(f"UniProtKB:{human}")
+        if left is None:
+            raise SystemExit(f"UniProtKB:{mosquito} is missing from the {family} tree.")
+        if right is None:
+            raise SystemExit(f"UniProtKB:{human} is missing from the {family} tree.")
         common = tree.mrca(left, right)
         paths = set(tree.path(common, left) + tree.path(common, right))
         duplications = sum(tree.nodes[node].event == "DUPLICATION" for node in paths)
