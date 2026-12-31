@@ -769,9 +769,16 @@ happens to carry something else looks like evidence of loss. `family_residue_val
 aligns each control with the site's anchor and fails a control whose declared position is
 credibly elsewhere (`CONTROL_CORRESPONDENCE`); a site the alignment cannot place in that
 protein at all — a short tail motif, a SOCS box — is reported UNRESOLVED, which is a real
-situation and not an error. The four controls that already failed when the check landed
-are listed in `conf/residue_control_baseline.yaml`, which only shrinks
-(`just residue-control-baseline --prune-control-baseline`); never add to it.
+situation and not an error. A disagreement is only judged real where the alignment around
+the anchor residue is good enough to be trusted (`MIN_WINDOW_IDENTITY`, 0.5): below that
+it reads UNRESOLVED, because a pairwise alignment slips between the repeats of a
+repeat-rich protein, and that is how a sound kelch control was first reported as a
+failure. The three controls that still fail are listed in
+`conf/residue_control_baseline.yaml`, which only shrinks
+(`just residue-control-baseline --prune-control-baseline`); never add to it. If a new
+control fails, fix the control: the list is for what predates the check, and a position
+copied from the anchor is an error curators are still making, so it is not somewhere to
+park new ones.
 
 **On a site with more than one position, report them all.** `control_position` states one
 position and cannot say which of the site's positions it is, so the residue can only be

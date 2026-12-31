@@ -110,3 +110,44 @@ def test_the_alignment_is_cached_per_sequence_pair():
     """One anchor is compared with the same target once per site, not once per residue."""
     first = align_pair(ANCHOR, SHIFTED)
     assert align_pair(ANCHOR, SHIFTED) is first
+
+
+def test_the_gate_excludes_the_population_the_calibration_found_unreliable():
+    """The gate must sit above the contradicted set's ceiling, not below it.
+
+    The module's own measurement is that every claim the pairwise alignment
+    contradicted sat at a window identity of at most 0.43, against a median of
+    0.67 where the two agreed. A gate below 0.43 therefore treats that whole
+    population as credible and leaves only ``INDEL_TOLERANCE`` between it and a
+    FAIL -- which is where the original "no corpus failures" result actually came
+    from. It was first set to 0.40, and a corpus measurement of the controls then
+    showed the cost: of the 50 disagreements beyond the indel tolerance, the two
+    at 0.43 included a demonstrable false positive
+    (``PTHR46376#kelch_g248_switch1_gate``), while every disagreement that
+    survives scrutiny sits at 0.52 or above. Between 0.45 and 0.50 there are
+    none at all, so the gate is placed in that empty band rather than next to
+    either case it decides.
+    """
+    contradicted_ceiling = 0.43
+    assert MIN_WINDOW_IDENTITY > contradicted_ceiling
+    assert MIN_WINDOW_IDENTITY <= 0.52  # the weakest disagreement still judged real
+
+
+def test_a_position_in_a_poorly_aligned_window_is_not_trusted():
+    """The gate judges the window, not whether the alignment happens to agree.
+
+    ``confident`` is what stands between a disagreement and a FAIL, so a position
+    the alignment places but cannot vouch for must read as not confident. The
+    flanks here align exactly and the position is placed at its own number; only
+    the window around it is divergent.
+    """
+    flank = "MKTAYIAKQRQISFVKSHFSR"
+    middle = "LDQVSAEQVHKLWEDTQRNVGCFAMPTSDIK"
+    diverged = "".join(
+        c if i % 5 == 0 else ("W" if c != "W" else "P") for i, c in enumerate(middle)
+    )
+    pair = align_pair(flank + middle + flank, flank + diverged + flank)
+    position = len(flank) + 16
+    assert pair.position_of(position) == position     # placed, in register
+    assert pair.window_identity(position) < MIN_WINDOW_IDENTITY
+    assert not pair.confident(position)

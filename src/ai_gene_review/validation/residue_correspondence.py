@@ -74,8 +74,16 @@ WINDOW = 10
 
 #: Identity in that window below which a disagreement is not treated as evidence.
 #: See the module docstring: in the committed corpus every contradicted claim fell
-#: below 0.43, and agreeing claims had a median of 0.67.
-MIN_WINDOW_IDENTITY = 0.4
+#: below 0.43, and agreeing claims had a median of 0.67. The gate must therefore sit
+#: ABOVE 0.43: at 0.40, where it started, the whole contradicted population counted as
+#: credible and only ``INDEL_TOLERANCE`` stood between it and a FAIL, which is where the
+#: original "no corpus failures" result came from. Measuring the controls settled where
+#: to put it. Of 80 declared positions the alignment disagrees with, 30 are within the
+#: indel tolerance and 45 of the remaining 50 fall below 0.40 already; of the five that
+#: failed at 0.40, the two at 0.43 include a demonstrable false positive and the other
+#: three sit at 0.52, 0.67 and 0.95. Nothing at all falls between 0.45 and 0.50, so the
+#: gate is placed in that empty band rather than beside either case it decides.
+MIN_WINDOW_IDENTITY = 0.5
 
 #: Discrepancy, in residues, that a misplaced short gap can explain. A larger one
 #: means the two positions are not the same site.
