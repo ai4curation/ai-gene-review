@@ -53,3 +53,8 @@ O14423 (CBH1_SCHPO, SPAC9E9.10c) is the reviewed, canonical, full-length 514-aa 
 - Added propagation_review to the DNA-binding IBA row.
 - I rewrote the description to cover the domain architecture, the convergent-domestication origin, the absence of any demonstrated catalysis, and redundancy with Abp1.
 - PMID:18094683 is kept in references but is no longer cited as support, because the abstract describes the CENP-B homologues collectively.
+
+## ND re-check (2026-12-31)
+
+- PubMed searched 2026-12-31 through E-utilities: (cbh1 OR SPAC9E9.10c OR "CENP-B homolog") AND pombe, All Fields: 10 hits (PMID:11238404, PMID:12130537, PMID:17940212, PMID:18354497, PMID:21151105, PMID:22042869, PMID:27343236, PMID:27345571, PMID:28007890, PMID:40132111). PomBase's phenotype file (release of 2026-12-30) records cbh1delta phenotypes from PMID:10733588, among them increased minichromosome loss, and drug-sensitivity screens; PomBase annotates no biological process to Cbh1, and its BP ND row is dated 2026-07-24.
+- The literature on S. pombe Cbh1 gives necessity phenotypes (reduced centromeric Swi6 and silencing, minichromosome loss, redundant missegregation with Abp1) but no paper shows Cbh1 itself doing part of the work of a process. This is the phenotype-only flavour of a true knowledge gap (projects/NO_DATA.md, N4), so the BP ND row is ACCEPT with nd_case TRUE_GAP and a BP_DARK knowledge gap, replacing the earlier UNDECIDED. PomBase, which curated these papers, made the same call.

@@ -116,3 +116,8 @@ not cached, but a Tos7-focused title is not evidence of a wrong-gene annotation.
 The new PM paper means the old accepted ND biological-process row is now unresolved:
 Dcv1 has target-specific evidence for a mating front-rear polarity role, but the
 full paper should be curated before proposing an exact BP term.
+
+## ND re-check (2026-12-31)
+
+- PubMed searched 2026-12-31 through E-utilities: (DCV1 OR YFR012W) AND (yeast OR cerevisiae), All Fields: 1 hit, PMID:36601911 (2023).
+- Literature on S. cerevisiae Dcv1 identifies a biological process: dcv1 deletion mislocalizes polarity and trafficking proteins and plasma-membrane lipids in pheromone-responding cells, with defects in pheromone-gradient tracking and cell fusion (PMID:36601911). The SGD ND for BP dates from 2013, so it is stale (nd_case STALE) and the row is REMOVE, replacing the earlier UNDECIDED. The specific process term (polarity establishment in mating, or cell fusion) is left for curation from the full text.
