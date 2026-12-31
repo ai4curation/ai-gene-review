@@ -42,8 +42,7 @@ claims about their expression are withdrawn):
   function is found. No claim is made here about total DM-domain gene count
   or about dmd-1/dmd-2, neither sourced in this PR.
 - **dmd-11 = dmd-10** is the one checkable synonym claim
-  [source: file:worm/dmd-10/dmd-10-uniprot.txt "GN   Synonyms=dmd-11
-  {ECO:0000312|WormBase:C34D1.1};"], same locus C34D1.1 as dmd-10, so older
+  [source: file:worm/dmd-10/dmd-10-uniprot.txt "Synonyms=dmd-11 {ECO:0000312|WormBase:C34D1.1};"], same locus C34D1.1 as dmd-10, so older
   literature counting them separately double-counts this gene.
 - **dmd-4 included despite hermaphrodite specificity**: the one dimorphic
   DMRT acting in the other sex, with opposite TRA-1 sign (TRA-1 promotes
