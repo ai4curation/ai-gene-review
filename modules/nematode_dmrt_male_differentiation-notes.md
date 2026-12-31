@@ -34,8 +34,15 @@ dmd-5 and dmd-10 were curated in full for this PR and modeled as parts 4-6
 hermaphrodite phasmid pruning). Outputs renumbered to order 7.
 
 Boundary decisions:
-- **dmd-6/7/8/9 excluded**: no known dimorphic expression or
-  sexual-differentiation function; stated boundary, not omission.
+- **dmd-6/7/8/9 excluded**: no known sexual-differentiation function;
+  stated boundary, not omission. (dmd-6 is male-enriched in whole-animal
+  transcriptomes and dmd-9 is expressed in both sexes' head neurons plus
+  sex-specific tissues, with no dimorphic function found; expression bias
+  alone does not make them output-layer parts.)
+- **No dmd-1/dmd-2** exist (numbering starts at dmd-3); literature counting
+  eleven DM genes treats dmd-10/dmd-11 as separate loci, where current
+  UniProt/WormBase annotation has one gene (dmd-11 = dmd-10 synonym,
+  UniProtKB:G5EEJ1).
 - **dmd-4 included despite hermaphrodite specificity**: the one dimorphic
   DMRT acting in the other sex, with opposite TRA-1 sign (TRA-1 promotes
   DMD-4 expression; DMA ubiquitin binding stabilizes it). Excluding it
