@@ -3812,14 +3812,14 @@ validate-families-changed base:
     exit $rc
 
 # Spatial cell-cell communication benchmark on rdc-simulated tissue (exploration; not in CI).
-# Has its own environment, so nothing is added to this repository's. ARGS: install, run, commot, embryo, figures, demo, test
-spatial-ccc-benchmark *ARGS:
+# Has its own environment, so nothing is added to this repository's. STEP: install, run, misty, commot, embryo, figures, demo, test
+spatial-ccc-benchmark STEP:
     #!/usr/bin/env bash
     set -euo pipefail
     export UV_PROJECT_ENVIRONMENT="$PWD/.cache/spatial_ccc/venv"
     dir=projects/EXECUTABLE_MODELS/spatial_ccc_benchmark
-    if [ "{{ARGS}}" = test ]; then
+    if [ "{{STEP}}" = test ]; then
       uv run --project "$dir" pytest -c /dev/null --rootdir "$dir" -p no:cacheprovider --doctest-modules "$dir" --ignore "$dir/commot_run.py"
     else
-      uv run --project "$dir" python "$dir/bench.py" {{ARGS}}
+      uv run --project "$dir" python "$dir/bench.py" "{{STEP}}"
     fi

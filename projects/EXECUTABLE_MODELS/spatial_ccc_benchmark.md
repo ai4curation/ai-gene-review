@@ -22,17 +22,19 @@ where we decided who signals to whom and how far.
 
 **Yes, it works as a test, and it separates methods clearly.**
 
-- **Comparing a ligand with its receptor did not find the signal.** The signal changes the
-  receiving cell's target genes, not where the receptor is.
-- **Comparing a ligand with the target gene in nearby cells did.** It found the contact
-  signal in 10 of 10 runs, and got its range right: touching cells only. For the diffusing signal
-  it needed more cells: 6 of 10 runs with about 2,200 cells, 10 of 10 with about 8,800.
-- **A test that ignores positions cannot tell signalling from no signalling.** It reported the
-  planted pair in every run, including every run where nothing signalled.
-- **Genes that each occupy their own patch of tissue fool the spatial tests.** This is
-  the main source of false findings.
+- **A better notion of chance removes most false findings.** Genes that each fill their own patch of
+  tissue used to fool the LIANA+ tests in 20-30% of cases. Shifting the whole tissue, rather than
+  shuffling single cells, cuts that to 0-5%.
+- **That costs some sensitivity.** The contact signal is still found in 10 of 10 runs. The diffusing
+  signal drops from 6 to 3 of 10 with about 2,200 cells, and stays at 10 of 10 with about 8,800.
+- **MISTy is careful but less sensitive.** It found the contact signal in 10 of 10 runs and placed it
+  correctly, but the diffusing one in only 2 of 10 (7 of 10 in the larger tissue), and never saw that it
+  reaches beyond touching cells.
+- **COMMOT cannot tell signalling from no signalling by itself.** It reported about as much signal
+  for the planted pair in tissues where nothing signals.
+- **A test that ignores positions reports the planted pair every time**, signalling or not.
 
-All rates and gene counts are invented. The results show how methods behave on these tissues, not
+**All rates and gene counts are invented.** The results show how methods behave on these tissues, not
 how accurate they are on real ones.
 
 ## What we planted
@@ -47,7 +49,7 @@ how accurate they are on real ones.
 | No signalling, patches | The same cells, dividing into their neighbours' places, so each type forms patches | None |
 
 Each tissue is a hexagonal sheet with 48 sites on a side, about 2,200 cells. Each condition was run ten times
-with different random seeds.
+with different random seeds (COMMOT: three).
 
 Each cell then gets random counts for 56 genes, with averages set by its state. The list of
 candidate pairs has the planted ones (DLL1 or JAG1 with NOTCH1, or TGFB1 with TGFBR2) and
@@ -59,81 +61,142 @@ decoys:
 
 Every cell in the contact tissue has NOTCH1, as lateral inhibition assumes.
 
+## Judging chance without breaking up patches
+
+To decide whether a ligand and a target gene are related, these tests compare the real tissue with
+tissues where any relation has been destroyed. The usual way is to shuffle single cells. That also
+destroys each gene's own patches, so two unrelated patchy genes look related by comparison.
+
+Instead we slide one gene's whole map across the tissue by a random distance, wrapping at the edges. Every
+patch survives; only the match between the two genes is lost. The score itself does not change.
+
+![False reports of patch decoys under each way of judging chance](spatial_ccc_benchmark/nulls.png)
+
+Share of patch decoys falsely reported, before and after:
+
+| Test | Contact | Diffusing | No signal, mixed | No signal, patches |
+|---|---|---|---|---|
+| Ligand vs target gene (LIANA+) | 25% → 0% | 25% → 0% | 23% → 0% | 20% → 0% |
+| Ligand vs receptor (LIANA+) | 30% → 5% | 30% → 5% | 30% → 5% | 30% → 5% |
+| MISTy, touching cells | 5% → 0% | 5% → 0% | 3% → 0% | 3% → 0% |
+| MISTy, cells further out | 0% → 0% | 5% → 0% | 5% → 0% | 3% → 0% |
+| COMMOT signal vs target gene (3 runs) | 17% → 0% | 17% → 0% | 17% → 0% | 17% → 0% |
+
+The larger tissue made the old problem worse: 40-55% for ligand against target. With the shift it is 0%.
+
+The shift works neatly here because our simulated sheet wraps around. Real tissue has edges and
+holes, so it would need a version that keeps only the overlap or shifts within regions.
+
 ## What was recovered
 
-Share of ten runs in which each method reported the planted pair (DLL1 or TGFB1):
+Share of runs in which each method reported the planted pair (DLL1 or TGFB1), judged with shifted
+tissue except for the cell-type test:
 
-| Method | Contact | Diffusing | No signalling (four cases) |
+| Method | Contact | Diffusing | Diffusing, larger tissue | No signal, mixed | No signal, patches |
+|---|---|---|---|---|---|
+| Ligand vs target gene, touching cells (LIANA+) | 100% | 30% | 100% | 0% | 0% |
+| MISTy, touching cells | 100% | 20% | 70% | 0% | 0% |
+| MISTy, cells further out | 0% | 0% | 0% | 0% | 0% |
+| Ligand vs receptor, touching cells (LIANA+) | 0% | 0% | 0% | 0% | 0% |
+| COMMOT signal vs target gene (3 runs) | 100% | 100% | not run | DLL1 0%, **TGFB1 67%** | 0% |
+| Cell-type test, no positions (squidpy `ligrec`) | 100% | 100% | 100% | **100%** | **100%** |
+
+- The no-signal columns cover both sets of cell types.
+- **COMMOT's false reports go beyond the table.** It also reported JAG1 in all 3 mixed contact tissues without signalling
+  and in 1 of 3 patches ones. Shifting the tissue does not help, because the cause is not patches: a cell's
+  COMMOT signal is built from its own ligand and receptor, which go with its target gene anyway.
+- **Ligand vs receptor scores 0% by design.** In our models the receptor carries no spatial
+  information, so no such test could succeed. When we made signalling raise the
+  receptor, it found the contact pair in 10 of 10 runs, and the twin decoy too.
+- **The cell-type test** was given the true cell states, which no real analysis has. It always
+  reports the twin decoy. It also reports 20-30% of the flat decoys, even after correcting for the number of
+  comparisons, and about 60% in the larger tissue. The cause is scaling each cell to the same
+  total count, which makes flat genes look different between cell types: in a check on ten large
+  tissues the rate fell from 63% to 7% without scaling.
+- **A fifth no-signal case** is the contact model with signal strength 0. JAG1, the weaker of the two contact
+  ligands, was still reported there in 2 of 10 runs by the ligand-target test under either null. DLL1 was not.
+
+### Contact or diffusing?
+
+We repeated the ligand-target test at each distance from 1 to 8 cells and called a signal "diffusing" if it
+reached past touching cells.
+
+| Method | Contact called contact | Diffusing called diffusing | Same, larger tissue |
 |---|---|---|---|
-| Ligand vs target gene, touching cells (LIANA+) | 100% | 60% | 0% |
-| Ligand vs receptor, touching cells (LIANA+) | 0% | 0% | 0% |
-| Cell-type test, no positions (squidpy `ligrec`) | 100% | 100% | **100%** |
+| Ligand vs target gene (LIANA+) | 10 of 10 | 3 of 10 | 10 of 10 |
+| MISTy | 10 of 10 | 0 of 10 | 0 of 10 (7 called contact) |
 
-The cell-type test was given the true cell states, which is better than any real analysis could do.
-It also always reported the twin decoy.
+In the larger tissue the ligand-target test saw the diffusing signal out to 2-5 cells. One of 80 runs without
+signalling gave a false range of 1 cell. COMMOT has to be told the range, so it cannot answer this.
+
+### Which cells signal to which?
+
+Only COMMOT scores pairs of cells. We ranked all ordered pairs of cells up to 4 cells apart by its score. A
+true pair is a sender and a cell with its target gene on, touching (contact) or within 3.5 cells (diffusing).
+Average precision is 1 for a perfect ranking.
+
+| Ranking | Contact | Diffusing |
+|---|---|---|
+| By chance | 0.02 | 0.005 |
+| COMMOT, told the true range | 0.52 | 0.14 |
+| Ligand count times receptor count, within the true range | 0.63 | 0.39 |
+| Ligand count times target count, within the true range | 0.82 | 0.73 |
+
+COMMOT is far better than chance but did worse than simply multiplying ligand by receptor. It did hold up
+better when told the wrong range: 0.54 for the contact signal when told 4 cells, against 0.07 for the simple
+product. The last row has an unfair advantage, because a true pair is defined partly by its target gene.
+
+COMMOT's total signal for the planted pair barely differs between tissues: 1,359 with contact signalling, 1,335
+and 1,326 without, and 476 with the diffusing signal, 479 and 509 without. It shares out ligand among
+receptors, whether or not anything happened as a result.
+
+## How strong and how far must a signal be?
+
+![Recovery as signal strength and range change](spatial_ccc_benchmark/sweeps.png)
+
+- **Contact.** The ligand-target test found it at 2% of full strength, MISTy at 20%. COMMOT found it at 20% and
+  missed it at 5%, the only two weaker settings we ran.
+- **Diffusing.** Nothing found it reliably with 2,200 cells except COMMOT, and COMMOT also reported it in 2 of 3 mixed
+  tissues with no signal, so its line here should not be read as skill.
+- **Range.** The diffusing signal was easiest to find when it reached about 2.4 cells. At 6.9 cells the ligand is
+  nearly everywhere, so no gradient is left, and neither LIANA+ nor MISTy found it. We changed range through the ligand's loss rate,
+  so a longer range also means more ligand.
 
 ![Recovery as the signal weakens, counts drop and cells thin out, and the recovered range](spatial_ccc_benchmark/recovery.png)
 
-**Range.** We repeated the ligand-target test at each distance from 1 to 8 cells. The contact
-signal showed at distance 1 only in all ten runs. The diffusing signal faded with distance
-just as the simulated cells did. In the larger tissue it was detectable out to 5 cells in the
-typical run, but single runs varied from 2 to 8. With 2,200 cells the range was too noisy to
-use. No tissue without signalling gave a range, in 80 runs.
+The contact signal survived everything except the lowest counts (6 of 10 runs at 5% of full counts). The diffusing signal
+has few senders, about 33 per tissue, and that limits it more than counts or density.
 
-## Where methods fail
+## Which tools ran
 
-- **Few senders.** Only 1.5% of cells make the diffusing ligand, about 33 per tissue. This limits
-  recovery more than anything else we varied. The contact signal, with many senders, survived
-  everything except the lowest counts (8 of 10 runs at 5% of full counts).
-- **Weak signals.** At a tenth of full strength or less, the diffusing signal was never found.
-- **Patches.** LIANA+ reported a patch decoy in 20-30% of cases. In the larger tissue this rose to
-  40-55% for ligand against target and fell to 15% or less for ligand against receptor. Its
-  test shuffles single cells, so two unrelated patchy genes can look related. More cells do not
-  reliably cure this.
-- **Receptor tests work only if signalling changes the receptor.** When we made signalling raise
-  NOTCH1, the ligand-receptor test found the contact pair in 10 of 10 runs. It found the twin
-  decoy in all of them too.
-
-## COMMOT: a smaller test
-
-COMMOT estimates how much signal each cell receives, sharing out ligand among nearby receptors.
-It took minutes per tissue, so we ran it on three seeds of the main cases only, without varying signal, counts or
-density. COMMOT does not itself say which pairs are real. We added that step: does the received signal go with the
-pair's target gene? The table counts runs where it did, out of three, with a distance limit of 4 cells.
-
-| Pair | Readout | Signalling | None, mixed | None, patches |
-|---|---|---|---|---|
-| DLL1 (contact) | Plain | 0 | 0 | 0 |
-| DLL1 (contact) | Adjusted | 3 | 0 | 0 |
-| JAG1 (contact) | Adjusted | 3 | **3** | **2** |
-| TGFB1 (diffusing) | Plain | 3 | **3** | **3** |
-| TGFB1 (diffusing) | Adjusted | 3 | **2** | 0 |
-
-COMMOT's received signal depends on the cell's own ligand and receptor, and these already go with its
-target gene whether or not anyone signals. "Adjusted" allows for them, but gene counts are too noisy to
-remove the effect fully. So this readout cannot be trusted without a no-signalling
-comparison, which a simulation supplies. The scores were similar with limits of 1.5 and 4 cells, so they did
-not reveal the range either. This is a verdict on our added step, not on COMMOT's own estimates.
+- **MISTy:** the version in LIANA+, with linear models. The original R package, mistyR, could not be installed
+  cleanly: its dependency `r-distances` has no conda build for Apple silicon. MISTy's usual random-forest mode gives
+  importances with no significance level, so we did not score it.
+- **NicheNet:** not run. It ranks ligands using a prior table of known ligand-target links for real genes, and our panel
+  has only three real target genes and invented decoys, so it would test the table, not the tissue.
+- **COMMOT:** 48 runs, three seeds. The step that compares its signal with target genes is ours.
+- **SpatialDM:** not run separately. LIANA+'s ligand-receptor score is the same statistic.
 
 ## Does the simulated pattern look like real tissue?
 
 We compared it with a public mouse embryo measured by seqFISH, from
 "Integration of spatial and single-cell transcriptomic data elucidates mouse organogenesis" (PMID:34489600).
 We chose it over Xenium or MERFISH because it is small and includes *Dll1* and *Notch1*. The table shows how
-often two *Dll1*-high cells touch, compared with chance.
+often two *Dll1*-high cells touch, compared with chance. In the embryo, "high" means any *Dll1* detected, which is
+46% of spinal cord cells, so the simulated tissues are shown with that cut-off too.
 
-| Tissue | Touching *Dll1* pairs vs chance |
-|---|---|
-| Simulated lateral inhibition | 0.33 times |
-| Simulated, no signalling, mixed | 0.99 times |
-| Simulated, no signalling, patches | 2.2 times |
-| Embryo spinal cord | 1.27 times |
-| Embryo brain | 1.29 times |
-| Embryo presomitic mesoderm | 1.15 times |
+| Tissue | Top 20% of cells | Top 46% of cells |
+|---|---|---|
+| Simulated lateral inhibition | 0.40 times | 0.92 times |
+| Simulated, no signalling, mixed | 0.99 times | 1.02 times |
+| Simulated, no signalling, patches | 2.2 times | 1.17 times |
+| Embryo spinal cord | | 1.27 times |
+| Embryo brain (38% detected) | | 1.29 times |
+| Embryo presomitic mesoderm (84% detected) | | 1.15 times |
 
 **The embryo does not show the lateral-inhibition pattern.** *Dll1* cells sit together there, over
-long distances, as in the patches tissue. That does not mean lateral inhibition is absent.
-*Dll1* is detected in 38-84% of cells in these tissues, broad regions differ in their *Dll1* level, and cells with
+long distances, as in the patches tissue. That does not mean lateral inhibition is absent. With so loose a cut-off
+the pattern is faint even in our simulation. Broad regions differ in their *Dll1* level, and cells with
 more counts overall detect more of every gene. Any of these could hide a cell-by-cell pattern. The usual
 readouts, *Hes1* and *Hes5*, were not measured. A fair comparison needs a tissue known to
 use lateral inhibition, and a model with regions as well as signalling.
@@ -144,26 +207,26 @@ use lateral inhibition, and a model with regions as well as signalling.
 
 - The truth is known for every cell, and range comes from the mechanism, not from a formula we
   drew the data from.
-- The tissues without signalling keep the same mix of cells. They were the most useful part: they
-  exposed the cell-type test at once.
-- It is fast. Simulating and scoring 440 tissues took under two minutes.
+- The tissues without signalling were the most useful part: they exposed the cell-type test and COMMOT at
+  once. The mixed ones keep exactly the same cells; in the patches ones the shares drift by about two
+  percentage points at most.
+- Simulating is fast. The time goes into the inference methods.
 
 **Limits:**
 
 - One cell per grid site, all the same size, no cell shapes and no errors in assigning
   RNA to cells, which are a real problem in imaging data.
+- The simulated sheet wraps around, but the methods treat it as flat, so cells on the edges miss some neighbours.
 - Gene counts are added afterwards by our own script, so conclusions about noise depend on it.
 - We changed the rates until each signal had a clear spatial pattern, before running the
   scoring. With our first rates nearly every cell responded and there was little left to find.
 
 ## Next steps
 
-1. Use a shuffle that keeps patches intact, and check that the patch decoys disappear.
-2. Test methods that look at target genes or whole neighbourhoods by design, such as NicheNet
-   and MISTy.
-3. Add regions, uneven cell sizes and RNA assigned to the wrong cell.
-4. Take the wiring from a curated module, so that a benchmark tests a pathway we have reviewed.
-5. Compare with a tissue where lateral inhibition is established and *Hes1* or *Hes5* is measured.
+1. Make the tissue shift work on real sections, with edges, holes and regions, and try it on the embryo.
+2. Add regions, uneven cell sizes and RNA assigned to the wrong cell.
+3. Take the wiring from a curated module, so that a benchmark tests a pathway we have reviewed.
+4. Compare with a tissue where lateral inhibition is established and *Hes1* or *Hes5* is measured.
 
 ## Run it
 
@@ -172,8 +235,9 @@ nothing is added to this repository's, and nothing runs in CI.
 
 ```bash
 just spatial-ccc-benchmark install   # fetch the pinned rdc
-just spatial-ccc-benchmark run       # about 2 minutes
-just spatial-ccc-benchmark commot    # about 20 minutes on a busy laptop
+just spatial-ccc-benchmark run       # LIANA+ and squidpy; 13 minutes on a very busy laptop
+just spatial-ccc-benchmark misty     # 27 minutes on the same
+just spatial-ccc-benchmark commot    # 40 minutes on the same
 just spatial-ccc-benchmark embryo    # downloads 32 MB once
 just spatial-ccc-benchmark figures
 ```

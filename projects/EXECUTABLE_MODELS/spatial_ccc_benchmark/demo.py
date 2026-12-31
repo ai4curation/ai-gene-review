@@ -9,7 +9,7 @@ from dataclasses import asdict, replace
 from pathlib import Path
 
 import yaml
-from bench import SWEEPS, core, label
+from bench import LOSS, SWEEPS, TOUCHING, core, label
 from simulate import (
     CACHE,
     HERE,
@@ -18,6 +18,7 @@ from simulate import (
     WORK,
     Condition,
     compile_models,
+    decay_length,
     expression,
     simulate,
 )
@@ -37,7 +38,7 @@ NULL_INIT = "init(t(0), 17). init(t(1), 20). init(t(2), 63). init(gap, 5).\n"
 LIVE = {
     "contact": ("contact", "signal(1.0).\n", "init(n(0, 0), 95). init(gap, 5).\npalette(n(1, 0)). palette(gap).\n", 40),
     "diffusing": (
-        "paracrine", "signal(1.0).\n" + LIGAND,
+        "paracrine", "signal(1.0).\nloss(0.5).\n" + LIGAND,
         "init(c(0, src), 15). init(c(0, other), 285). init(c(0, rcv(0)), 700). init(c(0, gap), 50).\n", 40,
     ),
     "no_signal_mixed": ("null", "mode(mixed).\n", NULL_INIT, 40),
@@ -59,22 +60,26 @@ def shown() -> list[Condition]:
     out = core()
     for t in PLANTED:
         out += [replace(Condition(t), **{k: v}) for k in ("signal", "depth", "density") for v in SWEEPS[k]]
-    return out
+    return out + [Condition("paracrine", loss=v) for v in LOSS]
 
 
 def tissues() -> list[dict]:
-    results = yaml.safe_load((HERE / "results.yaml").read_text())["results"]
+    results = [
+        (prefix, row) for prefix, name in (("", "results"), ("misty_", "misty"), ("commot_", "commot"))
+        for row in reversed(yaml.safe_load((HERE / f"{name}.yaml").read_text())["results"])
+    ]  # reversed, so that COMMOT told the true range wins over COMMOT told the wrong one
     conditions = shown()
     out = []
     for c, sites in zip(conditions, simulate(conditions)):
         a = expression(c, sites[-1])
         names = sorted(set(a.obs["state"]))
-        result = next(r for r in results if r["condition"] == label(c))
+        called = {f"{prefix}{m}": v for prefix, row in results if row["condition"] == label(c) for m, v in row["share_called"].items()}
         out.append({
             **asdict(c), "states": names, "state": [names.index(s) for s in a.obs["state"]],
             "xy": [round(float(v), 2) for v in a.obsm["spatial"].ravel()],
             "counts": {g: a[:, g].X.ravel().astype(int).tolist() for g in GENES[c.tissue]},
-            "called": result["share_called"],
+            "called": called,
+            "range": round(TOUCHING if c.tissue == "contact" else decay_length(c.loss), 1),
         })
     return out
 
@@ -99,6 +104,6 @@ def build() -> Path:
     ]))
     (SITE / "data.json").write_text(json.dumps(tissues(), separators=(",", ":")))
     shutil.copy(HERE / "demo.html", SITE / "index.html")
-    for name in ("tissues.png", "recovery.png"):
+    for name in ("tissues.png", "nulls.png", "sweeps.png", "recovery.png"):
         shutil.copy(HERE / name, SITE / name)
     return SITE

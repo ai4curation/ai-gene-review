@@ -44,12 +44,22 @@ class Condition:
     density: float = 0.95
     feedback: bool = False
     size: int = SIZE
+    loss: float = 0.5  # paracrine only: faster loss of ligand means a shorter range
     seed: int = 1
 
     @property
     def key(self) -> str:
         text = json.dumps(asdict(self), sort_keys=True)
         return f"{self.tissue}_{self.layout}_{hashlib.sha256(text.encode()).hexdigest()[:10]}"
+
+
+def decay_length(loss: float) -> float:
+    """Distance over which the diffusing ligand falls by a factor e, in cell spacings.
+
+    >>> round(decay_length(0.5), 1)
+    3.5
+    """
+    return float(np.sqrt(HOP / loss))
 
 
 def positions(width: int, height: int) -> np.ndarray:
@@ -116,8 +126,8 @@ def states(c: Condition, sites: list[str]) -> np.ndarray:
 def simulate(conditions: list[Condition], times: tuple[float, ...] = (UNTIL,)) -> list[list[np.ndarray]]:
     """States per site at each time, for every condition."""
     programs = {
-        f"{t}_{s}": f"signal({s}).\n" + (HERE / "models" / f"{t}.pl").read_text()
-        for t, s in {(c.tissue, c.signal) for c in conditions}
+        f"{t}_{s}_{l}": f"signal({s}).\nloss({l}).\n" + (HERE / "models" / f"{t}.pl").read_text()
+        for t, s, l in {(c.tissue, c.signal, c.loss) for c in conditions}
     }
     programs |= {
         f"null_{m}": f"mode({m}).\n" + (HERE / "models" / "null.pl").read_text()
@@ -125,7 +135,7 @@ def simulate(conditions: list[Condition], times: tuple[float, ...] = (UNTIL,)) -
     }
     compile_models(programs)
     first = run_jobs([
-        {"dir": str(WORK / "models" / f"{c.tissue}_{c.signal}"), "width": c.size, "height": c.size, "seed": c.seed,
+        {"dir": str(WORK / "models" / f"{c.tissue}_{c.signal}_{c.loss}"), "width": c.size, "height": c.size, "seed": c.seed,
          "times": list(times), "initial": initial(c)} for c in conditions
     ])
     out = [[states(c, sites) for sites in run] for c, run in zip(conditions, first)]
@@ -164,6 +174,7 @@ PAIRS = [
     ("FLATL2", "FLATR2", "FLATT2"),
     ("FLATL3", "FLATR3", "FLATT3"),
 ]
+HOP = 6.0  # spacing^2 per unit time, from models/paracrine.pl
 PLANTED = {"contact": {"DLL1", "JAG1"}, "paracrine": {"TGFB1"}}
 HOUSEKEEPING = [f"HK{i}" for i in range(1, 31)]
 DISPERSION = 2.0  # negative binomial size: variance = mean + mean^2 / 2

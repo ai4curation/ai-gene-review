@@ -17,6 +17,7 @@ from simulate import PAIRS
 
 ALPHA = 0.05
 PERMUTATIONS = 500
+LABEL_PERMUTATIONS = 5000  # more, because this test is corrected over more comparisons
 RINGS = range(1, 9)
 
 
@@ -72,20 +73,139 @@ def liana(adata: ad.AnnData, partner: int, k: int = 1) -> pd.DataFrame:
     """Ligand against receptor (partner 1) or against the pair's target gene (partner 2)."""
     names = [(p[0], p[partner]) for p in PAIRS]
     out = liana_moran(adata, names, k)
+    return called(out)
+
+
+def ligrec(adata: ad.AnnData) -> pd.DataFrame:
+    """squidpy's CellPhoneDB-style test between cell states. It never looks at positions.
+
+    Corrected over every gene pair and every pair of states, since either can be the hit.
+    """
+    out = sq.gr.ligrec(
+        adata, cluster_key="state", interactions=pd.DataFrame([p[:2] for p in PAIRS], columns=["source", "target"]),
+        n_perms=LABEL_PERMUTATIONS, rng=1, use_raw=False, copy=True, show_progress_bar=False, n_jobs=1, threshold=0,
+    )["pvalues"]
+    p = (out.to_numpy(float) * LABEL_PERMUTATIONS + 1) / (LABEL_PERMUTATIONS + 1)
+    tested = np.isfinite(p)
+    p[~tested] = 1.0
+    p[tested] = fdr(p[tested])
+    table = {(str(a).upper(), str(b).upper()): row for (a, b), row in zip(out.index, p)}
+    q = np.array([table[x[:2]].min() for x in PAIRS])
+    return pd.DataFrame({"score": -np.log10(q + 1e-3), "p": q, "called": q < ALPHA})
+
+
+def shifts(xy: np.ndarray, size: int, rng: np.random.Generator) -> np.ndarray:
+    """Slide the whole tissue around itself: which cell lands on each cell, per shift.
+
+    Each gene keeps its own patches; only the match between two genes is broken. The simulated
+    sheet wraps around, so nothing falls off an edge. Shifts shorter than a quarter of the
+    sheet are left out, because they would leave part of a real signal in place.
+
+    >>> xy = np.array([[x, y] for x in range(8) for y in range(7)], float)
+    >>> moved = shifts(xy, 8, np.random.default_rng(0))
+    >>> moved.shape, bool((moved == np.arange(56)).any())
+    ((500, 56), False)
+    """
+    box = np.array([size, size * np.sqrt(3) / 2])
+    tree = cKDTree(xy % box, boxsize=box)
+    out = []
+    while len(out) < PERMUTATIONS:
+        by = rng.uniform(-box / 2, box / 2)
+        if np.hypot(*by) >= box.min() / 4:
+            out.append(tree.query((xy + by) % box)[1])
+    return np.array(out)
+
+
+def tail(seen: float, null: np.ndarray) -> float:
+    """Two-sided permutation p value.
+
+    >>> tail(3.0, np.array([0.0, 1.0, -4.0]))
+    0.5
+    """
+    return float((np.sum(np.abs(null) >= abs(seen)) + 1) / (len(null) + 1))
+
+
+def called(out: pd.DataFrame) -> pd.DataFrame:
     out["called"] = (fdr(out["p"].to_numpy()) < ALPHA) & (out["score"] > 0)
     return out
 
 
-def ligrec(adata: ad.AnnData) -> pd.DataFrame:
-    """squidpy's CellPhoneDB-style test between cell states. It never looks at positions."""
-    out = sq.gr.ligrec(
-        adata, cluster_key="state", interactions=pd.DataFrame([p[:2] for p in PAIRS], columns=["source", "target"]),
-        n_perms=PERMUTATIONS, rng=1, use_raw=False, copy=True, show_progress_bar=False, n_jobs=1,
-        corr_method="fdr_bh", corr_axis="interactions", threshold=0,
-    )
-    table = {(str(a).upper(), str(b).upper()): row for (a, b), row in zip(out["pvalues"].index, out["pvalues"].to_numpy(float))}
-    p = np.array([np.nanmin(np.r_[table[q[:2]], 1.0]) for q in PAIRS])
-    return pd.DataFrame({"score": -np.log10(p + 1e-3), "p": p, "called": p < ALPHA})
+def moran_shift(adata: ad.AnnData, pairs: list[tuple[str, str]], k: int, moved: np.ndarray) -> pd.DataFrame:
+    """The same Moran's R as LIANA+, tested against shifted tissue instead of shuffled cells."""
+    w = ring(adata.obsm["spatial"], k)
+    x = pd.DataFrame(adata.X, columns=adata.var_names)
+    rows = []
+    for a, b in pairs:
+        za, zb = (x[g].to_numpy(float) - x[g].mean() for g in (a, b))
+        scale = np.sqrt((za @ za) * (zb @ zb)) * w.sum() / len(x) + 1e-12
+        near = w @ za / scale
+        rows.append((near @ zb, tail(near @ zb, zb[moved] @ near)))
+    return pd.DataFrame(rows, columns=["score", "p"])
+
+
+class Misty:
+    """MISTy, as implemented in LIANA+, with linear models.
+
+    Every gene is predicted from the cell's own genes, from touching cells ("juxta") and from
+    cells further out ("para"). A pair counts as found if the ligand in a view has a significant
+    positive weight for the target gene, and the views improve on the cell's own genes.
+    """
+
+    VIEWS = ("juxta", "para")
+
+    def __init__(self, adata: ad.AnnData) -> None:
+        plain = ad.AnnData(np.asarray(adata.X, float), obs=adata.obs[[]], var=adata.var[[]], obsm={"spatial": adata.obsm["spatial"]})
+        self.genes = plain.to_df()
+        self.model = li.mt.genericMistyData(
+            plain, nz_threshold=0, bandwidth=3, zoi=1.5, set_diag=False, add_juxta=True, n_neighs=6, max_neighs=6,
+        )
+        self.model(model=li.mt.sp.LinearModel, seed=1)
+
+    def pairs(self, view: str) -> pd.DataFrame:
+        weight = self.model.uns["interactions"].query("view == @view").set_index(["predictor", "target"])["importances"]
+        gain = self.model.uns["target_metrics"].set_index("target")["gain_R2"]
+        t = np.array([weight[p[0], p[2]] for p in PAIRS], float)
+        out = called(pd.DataFrame({"score": t, "p": norm.sf(t)}))
+        out["called"] &= np.array([gain[p[2]] > 0 for p in PAIRS])
+        return out
+
+    def pairs_shift(self, view: str, moved: np.ndarray) -> pd.DataFrame:
+        """The same weights, tested against shifted tissue."""
+        plain = self.pairs(view)
+        rows = []
+        for i, (ligand, _, target) in enumerate(PAIRS):
+            others = [g for g in self.genes if g != target]
+            x = np.asarray(self.model.get_weighted_matrix(view, others).todense())
+            y = self.genes[target].to_numpy()
+            seen = t_values(x, y[:, None], others.index(ligand))[0]
+            rows.append((plain["score"][i], tail(seen, t_values(x, y[moved].T, others.index(ligand)))))
+        out = called(pd.DataFrame(rows, columns=["score", "p"]))
+        gain = self.model.uns["target_metrics"].set_index("target")["gain_R2"]
+        out["called"] &= np.array([gain[p[2]] > 0 for p in PAIRS])
+        return out
+
+
+def t_values(x: np.ndarray, y: np.ndarray, column: int) -> np.ndarray:
+    """t value of one predictor in a linear model, for each column of y.
+
+    >>> rng = np.random.default_rng(0)
+    >>> x = rng.normal(size=(200, 3))
+    >>> t_values(x, (x[:, 1] + rng.normal(size=200))[:, None], 1)[0] > 5
+    np.True_
+    """
+    full = np.column_stack([np.ones(len(x)), x])
+    inverse = np.linalg.pinv(full.T @ full)
+    beta = inverse @ (full.T @ y)
+    left = (y**2).sum(axis=0) - np.einsum("ij,ij->j", full.T @ y, beta)
+    freedom = len(x) - np.linalg.matrix_rank(full)
+    return beta[column + 1] / np.sqrt(left / freedom * inverse[column + 1, column + 1])
+
+
+def residuals(x: np.ndarray, y: np.ndarray, given: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """Ranks of x and y with a linear fit of the ranks of `given` removed."""
+    basis = np.column_stack([np.ones(len(x)), *(rankdata(g) for g in given.T)])
+    rx, ry = (v - basis @ np.linalg.lstsq(basis, v, rcond=None)[0] for v in (rankdata(x), rankdata(y)))
+    return rx, ry
 
 
 def partial_spearman(x: np.ndarray, y: np.ndarray, given: np.ndarray) -> tuple[float, float]:
@@ -101,26 +221,27 @@ def partial_spearman(x: np.ndarray, y: np.ndarray, given: np.ndarray) -> tuple[f
     """
     if np.ptp(x) == 0 or np.ptp(y) == 0:
         return 0.0, 1.0
-    basis = np.column_stack([np.ones(len(x)), *(rankdata(g) for g in given.T)])
-    rx, ry = (v - basis @ np.linalg.lstsq(basis, v, rcond=None)[0] for v in (rankdata(x), rankdata(y)))
+    rx, ry = residuals(x, y, given)
     r = float(rx @ ry / np.sqrt((rx @ rx) * (ry @ ry)))
     return r, float(norm.sf(np.arctanh(r) * np.sqrt(len(x) - given.shape[1] - 3)))
 
 
-def commot_target(adata: ad.AnnData, received: np.ndarray, adjust: bool) -> pd.DataFrame:
+def commot_target(adata: ad.AnnData, received: np.ndarray, moved: np.ndarray | None = None) -> pd.DataFrame:
     """Does the signal COMMOT says a cell received go with the pair's target gene?
 
-    ``adjust`` accounts for the cell's own ligand and receptor, which COMMOT's
-    received signal contains by construction.
+    Accounts for the cell's own ligand and receptor, which COMMOT's received signal contains by
+    construction. With ``moved``, tested against shifted tissue.
     """
     x = pd.DataFrame(adata.X, columns=adata.var_names)
-    rows = [
-        partial_spearman(received[:, i], x[t].to_numpy(), x[[lig, rec]].to_numpy() if adjust else np.empty((len(x), 0)))
-        for i, (lig, rec, t) in enumerate(PAIRS)
-    ]
-    out = pd.DataFrame(rows, columns=["score", "p"])
-    out["called"] = (fdr(out["p"].to_numpy()) < ALPHA) & (out["score"] > 0)
-    return out
+    rows = []
+    for i, (ligand, receptor, target) in enumerate(PAIRS):
+        own, y = x[[ligand, receptor]].to_numpy(), x[target].to_numpy()
+        r, p = partial_spearman(received[:, i], y, own)
+        if moved is not None and np.ptp(received[:, i]) > 0:
+            rx, ry = residuals(received[:, i], y, own)
+            p = tail(float(rx @ ry), ry[moved] @ rx)
+        rows.append((r, p))
+    return called(pd.DataFrame(rows, columns=["score", "p"]))
 
 
 def quiet() -> None:

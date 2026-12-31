@@ -2,7 +2,8 @@
 
     just spatial-ccc-benchmark install   # fetch the pinned rdc (needs git, swipl, node)
     just spatial-ccc-benchmark run       # LIANA+ and squidpy on every condition
-    just spatial-ccc-benchmark commot    # COMMOT on the core conditions (slow)
+    just spatial-ccc-benchmark misty     # MISTy (slower)
+    just spatial-ccc-benchmark commot    # COMMOT, fewer conditions (slowest)
     just spatial-ccc-benchmark embryo    # compare with a public seqFISH embryo
     just spatial-ccc-benchmark figures
     just spatial-ccc-benchmark demo      # build the browser demo
@@ -18,8 +19,10 @@ for _name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "NUMBA_NUM_THREADS"):
     os.environ.setdefault(_name, "1")
 
 import subprocess
+from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import replace
+from pathlib import Path
 
 import anndata as ad
 import numpy as np
@@ -28,15 +31,20 @@ import typer
 import yaml
 from methods import (
     RINGS,
+    Misty,
+    called,
     commot_target,
     fdr,
     liana,
     liana_moran,
     ligrec,
+    moran_shift,
     normalise,
     quiet,
     ring,
+    shifts,
 )
+from scipy.stats import rankdata
 from simulate import (
     HERE,
     PAIRS,
@@ -46,19 +54,22 @@ from simulate import (
     UNTIL,
     WORK,
     Condition,
+    decay_length,
     expression,
     simulate,
 )
 
 SEEDS = range(1, 11)
 COMMOT_SEEDS = range(1, 4)
-COMMOT_DISTANCES = ("1.5", "4")
+WORKERS = 5
+TOUCHING = 1.5  # cells closer than this many spacings touch
 SWEEPS = {
     "signal": (0.0, 0.02, 0.05, 0.1, 0.2, 0.5),
     "depth": (0.05, 0.1, 0.2, 0.5),
     "density": (0.2, 0.35, 0.5, 0.7),
     "size": (24, 96),
 }
+LOSS = (0.125, 1.0, 2.0)  # the diffusing ligand's loss rate; the default is 0.5
 DECOY = {
     "TWINL": "same_expression_as_planted", "PATCHL1": "own_patches", "PATCHL2": "own_patches",
     "FLATL1": "no_pattern", "FLATL2": "no_pattern", "FLATL3": "no_pattern",
@@ -75,7 +86,17 @@ def conditions() -> list[Condition]:
     # The nulls at the larger size too, so that power is never bought with false calls unseen.
     out += [Condition(t, m, size=96) for t in PLANTED for m in ("mixed", "clonal")]
     out += [replace(Condition(t), **{k: v}) for t in PLANTED for k, vs in SWEEPS.items() for v in vs]
-    return out
+    return out + [Condition("paracrine", loss=v) for v in LOSS]
+
+
+def misty_conditions() -> list[Condition]:
+    keep = ("signal", "loss", "layout", "size")
+    return [c for c in conditions() if not set(label(c)) - {"tissue", *keep} and c.size >= Condition("contact").size]
+
+
+def commot_conditions() -> list[Condition]:
+    out = core() + [Condition(t, signal=v) for t in PLANTED for v in (0.0, 0.05, 0.2)]
+    return out + [Condition("paracrine", loss=v) for v in LOSS if decay_length(v) < 4]
 
 
 def seeded(items: list[Condition], seeds: range) -> list[Condition]:
@@ -85,7 +106,7 @@ def seeded(items: list[Condition], seeds: range) -> list[Condition]:
 def label(c: Condition) -> dict:
     """What distinguishes a condition from the default one."""
     default = Condition(c.tissue)
-    keys = ("layout", "signal", "depth", "density", "feedback", "size")
+    keys = ("layout", "signal", "depth", "density", "feedback", "size", "loss")
     return {"tissue": c.tissue} | {k: getattr(c, k) for k in keys if getattr(c, k) != getattr(default, k)}
 
 
@@ -123,24 +144,58 @@ def reach(scores: np.ndarray, p: np.ndarray) -> int:
     return int(np.argmin(np.r_[ok, False]))
 
 
+def tissue_shifts(adata: ad.AnnData, c: Condition) -> np.ndarray:
+    return shifts(adata.obsm["spatial"], c.size, np.random.default_rng([c.seed, 4]))
+
+
 def analyse(job: tuple[Condition, np.ndarray]) -> dict:
     c, sites = job
     quiet()
     adata = expression(c, sites)
-    if c in seeded(core(), COMMOT_SEEDS):
-        (WORK / "data").mkdir(parents=True, exist_ok=True)
-        adata.write_h5ad(WORK / "data" / f"{c.key}.h5ad", compression="gzip")
     norm = normalise(adata)
-    ligand, _, target = PAIRS[{"contact": 0, "paracrine": 2}[c.tissue]]
-    rings = pd.concat([liana_moran(norm, [(ligand, target)], k) for k in RINGS])
-    profile, p = rings["score"].to_numpy(), rings["p"].to_numpy()
-    calls = {
-        "ligrec": ligrec(norm)["called"], "liana_receptor": liana(norm, 1)["called"], "liana_target": liana(norm, 2)["called"],
+    moved = tissue_shifts(norm, c)
+    ligand, _, target = PAIRS[planted_index(c)]
+    by_ring = {
+        "shuffled_cells": pd.concat([liana_moran(norm, [(ligand, target)], k) for k in RINGS]),
+        "shifted_tissue": pd.concat([moran_shift(norm, [(ligand, target)], k, moved) for k in RINGS]),
     }
+    calls = {"ligrec": ligrec(norm)["called"]}
+    for name, partner in (("receptor", 1), ("target", 2)):
+        calls[f"liana_{name}"] = liana(norm, partner)["called"]
+        calls[f"liana_{name}_shift"] = called(moran_shift(norm, [(p[0], p[partner]) for p in PAIRS], 1, moved))["called"]
     return {
         "condition": c, "cells": adata.n_obs, "calls": {k: v.tolist() for k, v in calls.items()},
-        "profile": profile, "reach": reach(profile, p), "truth": true_profile(adata.obsm["spatial"], adata.obs["state"].to_numpy(str)),
+        "profile": by_ring["shuffled_cells"]["score"].to_numpy(),
+        "reach": {k: reach(v["score"].to_numpy(), v["p"].to_numpy()) for k, v in by_ring.items()},
+        "truth": true_profile(adata.obsm["spatial"], adata.obs["state"].to_numpy(str)),
+        "states": adata.obs["state"].value_counts(normalize=True),
     }
+
+
+def planted_index(c: Condition) -> int:
+    return {"contact": 0, "paracrine": 2}[c.tissue]
+
+
+def analyse_misty(job: tuple[Condition, np.ndarray]) -> dict:
+    c, sites = job
+    quiet()
+    norm = normalise(expression(c, sites))
+    moved = tissue_shifts(norm, c)
+    model = Misty(norm)
+    calls = {}
+    for view in Misty.VIEWS:
+        calls[view] = model.pairs(view)["called"].tolist()
+        calls[f"{view}_shift"] = model.pairs_shift(view, moved)["called"].tolist()
+    return {"condition": c, "calls": calls}
+
+
+def spread(function, conditions: list[Condition], chunk: int) -> list[list[dict]]:
+    """Run a function on ten seeds of every condition; one list of results per condition."""
+    todo = seeded(conditions, SEEDS)
+    tissue = [s[-1] for s in simulate(todo)]
+    with ProcessPoolExecutor(WORKERS, initializer=os.nice, initargs=(10,)) as pool:
+        rows = list(pool.map(function, zip(todo, tissue), chunksize=chunk))
+    return [rows[i : i + len(SEEDS)] for i in range(0, len(rows), len(SEEDS))]
 
 
 def share(rows: list[dict], method: str) -> dict[str, float]:
@@ -171,30 +226,27 @@ def run() -> None:
     # Has the pattern settled by the time we look?
     base = seeded([Condition(t) for t in PLANTED], SEEDS)
     times = (UNTIL / 4, UNTIL / 2, UNTIL)
+    settled = simulate(base, times)
     settling = {
         t: {
             f"time_{when:g}": round(float(np.mean([
                 np.isin(s[i], ["responder_on", "sender_on"]).sum() / (s[i] != "").sum()
-                for c, s in zip(base, simulate(base, times)) if c.tissue == t])), 3)
+                for c, s in zip(base, settled) if c.tissue == t])), 3)
             for i, when in enumerate(times)
         } for t in PLANTED
     }
-    todo = seeded(conditions(), SEEDS)
-    tissue = [s[-1] for s in simulate(todo)]
-    with ProcessPoolExecutor(6) as pool:
-        rows = list(pool.map(analyse, zip(todo, tissue), chunksize=4))
-    n = len(SEEDS)
     out = []
-    for i in range(0, len(rows), n):
-        group = rows[i : i + n]
+    for group in spread(analyse, conditions(), 4):
+        states = pd.DataFrame([r["states"] for r in group]).fillna(0).mean()
         out.append({
             "condition": label(group[0]["condition"]), "cells": round(float(np.mean([r["cells"] for r in group]))),
+            "share_of_cells": {str(k): round(float(v), 3) for k, v in states.sort_index().items()},
             "share_called": {m: share(group, m) for m in group[0]["calls"]},
-            "reach_in_cell_spacings": [r["reach"] for r in group],
+            "reach_in_cell_spacings": {k: [r["reach"][k] for r in group] for k in group[0]["reach"]},
             "ligand_target_score_by_distance": np.mean([r["profile"] for r in group], axis=0).round(4).tolist(),
             "true_excess_of_responders_by_distance": np.mean([r["truth"] for r in group], axis=0).round(4).tolist(),
         })
-    dump("results.yaml", {"rdc_revision": REV, "seeds": n, "share_of_cells_with_target_on": settling, "results": out})
+    dump("results.yaml", {"rdc_revision": REV, "seeds": len(SEEDS), "share_of_cells_with_target_on": settling, "results": out})
     # A small example of each tissue to keep in git.
     small = [Condition(t, size=24) for t in PLANTED]
     (HERE / "example").mkdir(exist_ok=True)
@@ -203,35 +255,73 @@ def run() -> None:
 
 
 @app.command()
+def misty() -> None:
+    """Run MISTy (LIANA+'s version) and write misty.yaml."""
+    out = []
+    for group in spread(analyse_misty, misty_conditions(), 1):
+        i = planted_index(group[0]["condition"])
+        out.append({
+            "condition": label(group[0]["condition"]), "share_called": {m: share(group, m) for m in group[0]["calls"]},
+            # Found only in touching cells, or also further out?
+            "range": {
+                n: dict(Counter(
+                    "diffusing" if r["calls"]["para" + n_][i] else "contact" if r["calls"]["juxta" + n_][i] else "none" for r in group))
+                for n, n_ in (("shuffled_cells", ""), ("shifted_tissue", "_shift"))
+            },
+        })
+    dump("misty.yaml", {"seeds": len(SEEDS), "results": out})
+
+
+def true_radius(c: Condition) -> float:
+    return TOUCHING if c.tissue == "contact" else decay_length(c.loss)
+
+
+@app.command()
 def commot() -> None:
-    """Run COMMOT on the core conditions and write commot.yaml. Needs `run` first."""
+    """Run COMMOT on some conditions, told the true range, and write commot.yaml."""
     quiet()
-    todo = seeded(core(), COMMOT_SEEDS)
-    data = [normalise(ad.read_h5ad(WORK / "data" / f"{c.key}.h5ad")) for c in todo]
-    files = [str(WORK / "data" / f"{c.key}.npz") for c in todo]
-    for a, f in zip(data, files):
-        np.savez(f, x=a.X, genes=np.array(a.var_names, dtype=str), spatial=a.obsm["spatial"])
+    jobs = [(c, true_radius(c)) for c in seeded(commot_conditions(), COMMOT_SEEDS)]
+    # And told the other tissue's range.
+    jobs += [(c, 4.0 if c.tissue == "contact" else TOUCHING) for c in seeded([Condition(t) for t in PLANTED], COMMOT_SEEDS)]
+    (WORK / "data").mkdir(parents=True, exist_ok=True)
+    data, files = [], []
+    for (c, told), sites in zip(jobs, simulate([c for c, _ in jobs])):
+        a = normalise(expression(c, sites[-1]))
+        state = a.obs["state"].to_numpy(str)
+        files.append(str(WORK / "data" / f"{c.key}_{told:.2f}.npz"))
+        data.append(a)
+        signals = c.layout == "signalling" and c.signal > 0
+        np.savez(
+            files[-1], x=a.X, genes=np.array(a.var_names, dtype=str), spatial=a.obsm["spatial"], told=told,
+            radius=true_radius(c), planted=np.array(PAIRS[planted_index(c)]),
+            sender=np.isin(state, ["sender", "sender_on"]) & signals, receiver=np.isin(state, ["responder_on", "sender_on"]),
+        )
     pairs = WORK / "data" / "pairs.json"
     pairs.write_text(json.dumps(PAIRS))
-    subprocess.run(
-        ["uv", "run", "--script", str(HERE / "commot_run.py"), str(pairs), *COMMOT_DISTANCES, "--", *files],
-        check=True, env={k: v for k, v in os.environ.items() if k != "UV_PROJECT_ENVIRONMENT"},
-    )
+    todo = [f for f in files if not Path(f.replace(".npz", ".commot.npz")).is_file()]
+    if todo:
+        subprocess.run(
+            ["uv", "run", "--script", str(HERE / "commot_run.py"), str(pairs), str(WORKERS), *todo],
+            check=True, env={k: v for k, v in os.environ.items() if k != "UV_PROJECT_ENVIRONMENT"},
+        )
     out = []
     n = len(COMMOT_SEEDS)
-    for i in range(0, len(todo), n):
-        entry: dict = {"condition": label(todo[i])}
-        for d in COMMOT_DISTANCES:
-            for adjust in (False, True):
-                tables = [
-                    commot_target(a, np.load(f.replace(".npz", ".commot.npz"))[d], adjust)
-                    for a, f in zip(data[i : i + n], files[i : i + n])
-                ]
-                entry[f"distance_{d}_{'adjusted' if adjust else 'plain'}"] = {
-                    p[0]: {"score": [round(float(t["score"][j]), 3) for t in tables], "called": int(sum(t["called"][j] for t in tables))}
-                    for j, p in enumerate(PAIRS)
-                }
-        out.append(entry)
+    for i in range(0, len(jobs), n):
+        group = []
+        for (c, _), a, f in zip(jobs[i : i + n], data[i : i + n], files[i : i + n]):
+            result = np.load(f.replace(".npz", ".commot.npz"))
+            received, moved = result["received"], tissue_shifts(a, c)
+            group.append({
+                "condition": c, "total": float(received[:, planted_index(c)].sum()), "cell_pairs": json.loads(str(result["cell_pairs"])),
+                "calls": {"plain": commot_target(a, received)["called"].tolist(), "shift": commot_target(a, received, moved)["called"].tolist()},
+            })
+        out.append({
+            "condition": label(jobs[i][0]), "told_range": round(jobs[i][1], 2),
+            "share_called": {m: share(group, m) for m in ("plain", "shift")},
+            "signal_reported_for_planted_pair": round(float(np.mean([g["total"] for g in group])), 1),
+            "average_precision_on_cell_pairs": {
+                k: round(float(np.mean([g["cell_pairs"][k] for g in group])), 3) for k in group[0]["cell_pairs"]},
+        })
     dump("commot.yaml", {"seeds": n, "results": out})
 
 
@@ -259,13 +349,15 @@ def embryo() -> None:
     quiet()
     rng = np.random.default_rng(1)
     out: dict = {}
-    for c in (Condition("contact"), Condition("contact", "mixed"), Condition("contact", "clonal")):
-        a = ad.read_h5ad(WORK / "data" / f"{c.key}.h5ad").to_df()
-        xy = ad.read_h5ad(WORK / "data" / f"{c.key}.h5ad").obsm["spatial"]
-        high = {g: (a[g] > a[g].quantile(0.8)).to_numpy(float) for g in ("DLL1", "HES1")}
-        out[f"simulated_{c.layout}"] = {
-            "cells": len(a),
-            "DLL1_DLL1": enrichment(xy, high["DLL1"], high["DLL1"], rng), "DLL1_HES1": enrichment(xy, high["DLL1"], high["HES1"], rng),
+    shown = [Condition("contact", m) for m in ("signalling", "mixed", "clonal")]
+    for c, sites in zip(shown, simulate(shown)):
+        tissue = expression(c, sites[-1])
+        a, xy = tissue.to_df(), tissue.obsm["spatial"]
+        # Dll1 is seen in 46% of the embryo's spinal cord cells, so use that cut-off too. Ties are broken at random.
+        high = {(g, s): (rankdata(a[g] + rng.random(len(a)) / 2, method="ordinal") > (1 - s) * len(a)).astype(float) for g in ("DLL1", "HES1") for s in (0.2, 0.46)}
+        out[f"simulated_{c.layout}"] = {"cells": len(a)} | {
+            f"{x}_{y}_top_{s:.0%}": enrichment(xy, high[x, s], high[y, s], rng)
+            for s in (0.2, 0.46) for x, y in (("DLL1", "DLL1"), ("DLL1", "HES1"))
         }
     data = sq.datasets.seqfish(path=WORK / "public")
     for tissue in ("Spinal cord", "Forebrain/Midbrain/Hindbrain", "Presomitic mesoderm"):

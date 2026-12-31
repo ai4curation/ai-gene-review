@@ -6,10 +6,11 @@
 %   src       makes the ligand
 %   other     neither makes nor senses it
 %   rcv(A)    has the receptor; A = 1 when its target gene is on
-% simulate.py puts the fact  signal(S).  in front; S = 0 cuts the signal.
+% simulate.py puts two facts in front: signal(S), where S = 0 cuts the signal, and
+% loss(L), the rate at which ligand is lost, which sets how far it gets.
 %
 % Range: a unit hops to each of 6 neighbours at rate 4, so D = 6 (spacing^2 per
-% unit time), and it is lost at rate 0.5, so the decay length is sqrt(6/0.5) = 3.5
+% unit time), and it is lost at rate 0.5 by default, so the decay length is sqrt(6/0.5) = 3.5
 % cell spacings. The target needs two units at once, so it falls off faster.
 world(hex).
 cell(c(N, A)) :- between(0, 7, N), kind(A).
@@ -17,7 +18,7 @@ kind(gap). kind(src). kind(other). kind(rcv(0)). kind(rcv(1)).
 
 c(N, A) + c(M, B) => c(N1, A) + c(M1, B) @ R :-
     N > 0, M < 7, N1 is N - 1, M1 is M + 1, R is 4.0 * N.
-c(N, A) => c(N1, A) @ R :- N > 0, N1 is N - 1, R is 0.5 * N.
+c(N, A) => c(N1, A) @ R :- N > 0, N1 is N - 1, loss(L), R is L * N.
 c(N, src) => c(N1, src) @ 40.0 :- N < 7, N1 is N + 1.
 
 % THE PLANTED SIGNAL: ligand at the site switches the target on (0.02 is a leak).
