@@ -179,3 +179,12 @@ That prompted a scan of all 30 reviews in this slice for the same construction �
 version of the failure is absent here. What the scan found instead was this: a false "no term" claim
 propping up an `ACCEPT` on a term that had a usable descendant. Less harmful than a deletion, and still
 a wrong annotation decision in three reviews.
+
+## Cross-reference: the process aspect is stated here but not for the 16S enzymes
+
+This review now carries the rRNA-methylation process aspect at `GO:0070475` rRNA base methylation. The
+16S m7G1405 methyltransferases in the same slice — `ECOLX/rmtE`, `KLEPN/rmtD`, `KLEPN/rmtF` — carry **no**
+rRNA-methylation process row at all, and `GO:0070476` rRNA (guanine-N7)-methylation is recorded in their
+notes as a follow-up rather than added. So the slice is deliberately asymmetric on this aspect: stated
+for the 23S enzymes, deferred for the 16S ones. A later reader comparing them should not read the
+absence as a judgement that the term does not apply there.

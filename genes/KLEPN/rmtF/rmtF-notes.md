@@ -112,7 +112,8 @@ gap is visible rather than silent.
 ## Follow-up (not in PR #9588): GO:0070476 is the exact process term for this reaction
 
 `GO:0070476` **rRNA (guanine-N7)-methylation** — "The addition of a methyl group to the N7 atom in the
-base portion of a guanine nucleotide residue in an rRNA molecule" — is precisely the m7G1405 reaction
+base portion of a guanine nucleotide residue in an rRNA molecule" (term definition, QuickGO, retrieved
+2026-12-31) — is precisely the m7G1405 reaction
 this enzyme catalyses. This review carries **no rRNA-methylation process row at all**: its only
 biological-process row is `GO:0046677` response to antibiotic. So the term would be a `NEW` row, not a
 repoint of an existing one.
@@ -131,6 +132,9 @@ evidence is not lost.
   PMID:22493060) and `Q9UI30` TRMT112 (human, IMP, PMID:25851604). A 100-annotation sample of the
   unrestricted set was **100% IEA**.
 - All four experimental annotations are **eukaryotic**, on BUD23/TRM112 acting at **18S** rRNA m7G1575.
+- Two of the four sit on **TRM112/TRMT112**, which is the activating subunit rather than the catalytic
+  protein. So if this count is later used to argue what kind of gene product the term is applied to,
+  it is two catalytic subunits and two partners, not four methyltransferases.
 
 So an annotation here would not be the first experimental annotation to the term, but it would be the
 **first bacterial one and the first on an antibiotic-resistance determinant** — a 16S m7G1405
@@ -139,3 +143,11 @@ its own considered pass rather than as a late commit.
 
 (Figure provenance: the coordinating session reported the experimental count as zero; re-derived here it
 is four. Recorded with the corrected number because this note is where the follow-up will be read from.)
+
+## Cross-reference: the process aspect is stated for the 23S enzymes in this slice
+
+`AERER/ermA`, `BACFG/ermF` and `BACAN/ermJ` now carry the rRNA-methylation process aspect at
+`GO:0070475` rRNA base methylation, repointed from `GO:0031167` after a "no deeper term exists" claim
+turned out to be false. This review carries no such row, and the `GO:0070476` follow-up above is why.
+The asymmetry is deliberate: a repoint of an existing row and a `NEW` row are different judgements, and
+only the first was in scope for PR #9588.
