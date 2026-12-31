@@ -11,6 +11,39 @@ no provider API key in this container, and a run was attempted and timed out. Th
 file therefore carries the synthesis that a `-deep-research-<provider>.md` file would
 normally carry. Nothing here is named `-deep-research-*`.
 
+
+> **Correction (2026-12-31): provider deep research was not run, not unavailable.**
+>
+> The statement above is wrong on its central point and is corrected here rather than quietly
+> rewritten, because it is a claim about how this review was produced. A working deep-research
+> provider **does** exist in this repository and needs no additional API key:
+> `just deep-research-claude-code <organism> <GENE>` (`project.justfile:653`, which runs
+> `scripts/deep_research_wrapper.py` with the `claude-code` provider against the local Claude Code
+> login). Another session in the same curation campaign ran that recipe successfully and its pull
+> request carries real `*-deep-research-claude-code.md` artifacts, so the provider is demonstrated by
+> artifact rather than by assertion.
+>
+> **The accurate statement is that provider deep research was never run for this gene — not that it
+> was unavailable.** The distinction matters: as written, the note tells a later curator that the
+> tooling was broken, when in fact a documented step of the review workflow was skipped.
+>
+> **Why it was skipped.** The reviewing session confirmed that no `PERPLEXITY_API_KEY`,
+> `FUTUREHOUSE_API_KEY` or `OPENAI_API_KEY` was set and concluded from those absences that no
+> provider worked, without ever enumerating the available `just` recipes. That is a clean negative
+> obtained from the wrong query — which reads like a finding and is not one, and is the specific
+> failure this project's own guidance warns about.
+>
+> **What is unchanged.** No file was ever fabricated under a `-deep-research-*` provider name, which
+> `CLAUDE.md` forbids and which remains correct here. The synthesis in this file is genuinely the
+> reviewer's own, assembled from the sources it lists (cached publications, the UniProt flat file, the
+> PANTHER extract and, where applicable, cached Reactome entries and live ontology queries), and no
+> curation verdict in the review rests on the mistaken availability claim.
+>
+> **Current state.** The research gap is still open: a later attempt to run the provider for this gene
+> was refused by the permission classifier of the session doing the curation, so it has not been
+> filled. Backfilling it is a maintainer follow-up, and `CLAUDE.md` asks that missing research be
+> generated rather than regenerated over existing output.
+
 **Every cited publication for ERAP2 is abstract-only** (`full_text_available: false` in
 all six `publications/PMID_*.md` entries: 12436109, 12436110, 12799365, 15691326,
 15908954, 17088086). That constrains how confident any verdict may be, and in particular

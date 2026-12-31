@@ -83,4 +83,42 @@ same holds in this container: there is no `PERPLEXITY_API_KEY`, `FUTUREHOUSE_API
 `OPENAI_API_KEY`, and an OpenScientist run was attempted and died on timeout without
 producing output. No provider file was fabricated, here or previously.
 
+
+> **Correction (2026-12-31): provider deep research was not run, not unavailable.**
+>
+> The statement above is wrong on its central point and is corrected here rather than quietly
+> rewritten, because it is a claim about how this review was produced. A working deep-research
+> provider **does** exist in this repository and needs no additional API key:
+> `just deep-research-claude-code <organism> <GENE>` (`project.justfile:653`, which runs
+> `scripts/deep_research_wrapper.py` with the `claude-code` provider against the local Claude Code
+> login). Another session in the same curation campaign ran that recipe successfully and its pull
+> request carries real `*-deep-research-claude-code.md` artifacts, so the provider is demonstrated by
+> artifact rather than by assertion.
+>
+> **The accurate statement is that provider deep research was never run for this gene — not that it
+> was unavailable.** The distinction matters: as written, the note tells a later curator that the
+> tooling was broken, when in fact a documented step of the review workflow was skipped.
+>
+> **Why it was skipped.** The reviewing session confirmed that no `PERPLEXITY_API_KEY`,
+> `FUTUREHOUSE_API_KEY` or `OPENAI_API_KEY` was set and concluded from those absences that no
+> provider worked, without ever enumerating the available `just` recipes. That is a clean negative
+> obtained from the wrong query — which reads like a finding and is not one, and is the specific
+> failure this project's own guidance warns about.
+>
+> **What is unchanged.** No file was ever fabricated under a `-deep-research-*` provider name, which
+> `CLAUDE.md` forbids and which remains correct here. The synthesis in this file is genuinely the
+> reviewer's own, assembled from the sources it lists (cached publications, the UniProt flat file, the
+> PANTHER extract and, where applicable, cached Reactome entries and live ontology queries), and no
+> curation verdict in the review rests on the mistaken availability claim.
+>
+> **Current state.** The research gap is still open: a later attempt to run the provider for this gene
+> was refused by the permission classifier of the session doing the curation, so it has not been
+> filled. Backfilling it is a maintainer follow-up, and `CLAUDE.md` asks that missing research be
+> generated rather than regenerated over existing output.>
+> **Specific to CIITA.** This gene's earlier curation session recorded a *genuine* failed attempt — a
+> Falcon timeout and a Perplexity `HTTP 401` for insufficient quota — and that record is accurate and
+> is not withdrawn. What is corrected is only the later generalisation that provider research
+> "remains unavailable": those two providers did fail, but the `claude-code` provider above was never
+> tried.
+
 `status` is left at `DRAFT` for the maintainer to promote.
