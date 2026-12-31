@@ -58,5 +58,8 @@ The cleaving activity has no GO term, so the core function uses `proposed_molecu
 hydrolyse the peptide bond itself [source: PMID:27618188 "Here we show that HCF-1 cleavage occurs via glycosylation of a glutamate side chain followed by on-enzyme formation of an internal pyroglutamate, which undergoes spontaneous backbone hydrolysis"], so a peptidase term does not fit. GO:0097363 is defined on serine and threonine, so it
 does not cover the glutamate step.
 
-The proposed term is named `protein-glutamate O-acetylglucosaminyltransferase activity`, after the step OGT catalyses, not after the hydrolysis, which is
+The proposed term is named `protein-glutamate N-acetylglucosaminyltransferase activity`, after the step OGT catalyses, not after the hydrolysis, which is
 spontaneous. The first step was seen directly [source: PMID:27618188 "unambiguous assignment of the GlcNAc modification to glutamate 10"].
+
+2026-12-31: the name now says N-acetylglucosaminyl, as GO:0106362 and GO:0033830 do. The N belongs to the sugar's name; the
+linkage to glutamate is through oxygen, as in GO:0033830.
