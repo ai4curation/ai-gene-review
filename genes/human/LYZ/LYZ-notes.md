@@ -360,13 +360,58 @@ and airway fluid [Reactome:R-HSA-8862300 "Human lysozyme (LYZ), also known as
 
 - `just paint-losses human LYZ` → "No IRD or IKR loss on this gene's lineage."
 - `uv run python -m ai_gene_review.validation.quote_check genes/human/LYZ/LYZ-ai-review.yaml` →
-  **106 quotes verified; 0 not found, 0 missing source, 0 DR-GO-only, 0 unchecked.** (Note for
+  **108 quotes verified; 0 not found, 0 missing source, 0 DR-GO-only, 0 unchecked.** (Note for
   future reviewers: bare `just validate-quotes` does **not** scan `*-ai-review.yaml`; its globs cover
   three other `genes/` patterns. Scan the file explicitly.)
 - `just backfill-record-sections genes/human/LYZ` → added 30 `record_section` values, 0 mismatched.
+- **Support pass (quotes re-read against the sentences they sit under; `quote_check` verifies that a
+  quote is verbatim, never that it supports anything).** Three quotes repointed, all on `GO:0005576`
+  rows sourced from the neutrophil-degranulation Reactome events:
+  1. `Reactome:R-HSA-6798745` — the granule-ontogeny sentence ("part of a continuum of
+     peroxidase-negative granules formed in myelocytes…") says nothing about release; repointed to
+     "…and are more readily exocytosed", with the event name beside it.
+  2. `Reactome:R-HSA-6798749` — the content sentence ("peroxidase-negative and rich in antimicrobial
+     substances") does not assert release either; the curated event name "Exocytosis of specific
+     granule lumen proteins" added as the assertion of the step.
+  3. `Reactome:R-HSA-6798751` — the quote first used ("their primary role is believed to be killing
+     and degradation of engulfed microbes in the phagolysosome") pointed **against** the row's own
+     extracellular claim; repointed to "Azurophil granules undergo limited exocytosis in response to
+     stimulation". The phagolysosome sentence is retained where it does support the claim, on the
+     `GO:0035578` azurophil granule lumen row.
+
+  Quotes deliberately kept although they do not carry the claim on their own, each flagged in its own
+  row's `reason` with a `full_text_request` attached: the three proteomics rows whose cached text
+  does not name lysozyme (PMID:16502470, PMID:22664934, PMID:21805676) and the HLysC comparator
+  sentence on `GO:0042742` (PMID:21093056). In each case the claim is independently supported on the
+  same row.
 - `just validate human LYZ` → `✓ Valid`. Every GO id authored here (`GO:0019731` in the MODIFY,
   the `core_functions` ids, `CHEBI:8005`) was checked against the live QuickGO/OLS services, not the
   offline cache, which is known to show `GO:0005615` as live when it is obsolete.
 - PMIDs fetched with `just fetch-pmid` because they were cited and not cached: 4371042, 16785549,
   21841315, 9041653, 1918365, 28934357, 39511224, 8464497, 11067934 (review) and 3413092 (these
   notes) — **10 in total**.
+
+## 13. Project-page checks (`projects/INNATE_IMMUNITY.md`)
+
+LYZ is on the candidate list under **Antimicrobial effectors**, alongside DEFB4A and CAMP, and the
+project page's own prose groups it with the antimicrobial peptides. That grouping is the loose usage
+the field applies to lysozyme generally; it is noted here because it bears on the `GO:0061844`
+question in §4, and it did not change the answer — the term was declined on structural grounds (a
+folded, four-disulfide 14.7 kDa enzyme is a protein), and the GOA set contains no such row to act on.
+
+**Open question 7 of the project, "Effectors versus participants", has no row to adjudicate on this
+gene.** The GOA set contains **no signalling-pathway term at all** — no `GO:0045087` innate immune
+response, no NOD-like or NLRP3 pathway term — so there was nothing to put through the
+substrate/output test. Nor was one proposed, even though lysozyme generates the muropeptide that
+NOD2 and the NLRP3 inflammasome sense: making a ligand is not performing the signalling steps, and
+on the participation test the sensors do that work, not lysozyme. The ligand-generating role is
+recorded instead as a `suggested_questions` entry asking whether GO has, or should have, a term for
+it.
+
+**No cross-family propagation risk from the reviewed invertebrate lysozyme.** *C. elegans* `lys-7`,
+which is reviewed in this corpus and is also an antimicrobial-effector candidate, sits in
+`PTHR23208` (LYSOZYME PROTEIN, glycoside hydrolase family 25), **not** in LYZ's `PTHR11407`, so it
+is not in this gene's tree and cannot contribute a seed. Worth recording alongside it: the `lys-7`
+review marks `GO:0009253` and `GO:0016998` as over-annotated IEA mappings, so no lysozyme in this
+corpus carries an accepted catabolic-process term — which is consistent with the comparator result
+in §9 and with the decision not to propose one here.
