@@ -45,7 +45,7 @@ Key curation decisions:
   rows. The fission-site paper places BAX at apoptotic scission foci
   [source: PMID:12499352 "Bax foci were also present at mitochondrial constriction sites"], but this is not the core pore-forming activity.
 - Removed Humanin fiber organization for BAX. Humanin sequesters BAX into fibers
-  and blocks BAX MOMP "sequesters it into fibers, preventing mitochondrial outer-membrane permeabilization" (PMID:31690630), so BAX is the restrained
+  and blocks BAX MOMP [source: PMID:31690630 "sequesters it into fibers, preventing mitochondrial outer-membrane permeabilization"], so BAX is the restrained
   target, not the organizer of the supramolecular fibers.
 - Left four rows undecided where the cached evidence could not verify the exact
   imported annotation: SARS-CoV 7a top-level apoptosis, a cell-screen

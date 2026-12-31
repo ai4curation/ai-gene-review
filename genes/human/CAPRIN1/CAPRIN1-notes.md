@@ -142,10 +142,7 @@ The human phenotype is consistent: [source: PMID:35979925 "CAPRIN1 encodes a ubi
 - **`GO:0106288 regulation of deadenylation-dependent decapping of nuclear-transcribed mRNA`
   (IDA, PMID:31439799) → MODIFY to `GO:0060213 positive regulation of nuclear-transcribed
   mRNA poly(A) tail shortening`.** Right pathway, wrong step. What the paper and the curated
-  record show is CNOT7 recruitment and faster poly(A) shortening [UniProt `CC:FUNCTION` "In
-  these cytoplasmic ribonucleoprotein granules, CAPRIN1 mediates recruitment of CNOT7
-  deadenylase, leading to mRNA deadenylation and degradation"; PMID:31439799 "tune
-  deadenylation and translation rates in vitro"]. `GO:0106288` modulates the *decapping* step
+  record show is CNOT7 recruitment and faster poly(A) shortening [source: file:human/CAPRIN1/CAPRIN1-uniprot.txt "In these cytoplasmic ribonucleoprotein granules, CAPRIN1 mediates recruitment of CNOT7 deadenylase, leading to mRNA deadenylation and degradation"] (UniProt `CC:FUNCTION`) [source: PMID:31439799 "tune deadenylation and translation rates in vitro"]. `GO:0106288` modulates the *decapping* step
   that follows deadenylation in the same decay pathway, and neither source assays decapping,
   so an effect there would be indirect. `GO:0060213` has "positive regulation of mRNA
   deadenylation" as an exact synonym, so it names the assayed step and keeps the direction.

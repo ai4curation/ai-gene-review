@@ -14,7 +14,7 @@ C-terminal transactivation domain (TAD) and the IRF9 interaction surface.
 - 851 aa; STAT family. Domains: N-terminal domain (NTD), coiled-coil (CC), DNA-binding
   domain (DBD), linker, SH2 domain (residues 572–667), C-terminal transactivation domain.
 - SH2 domain mediates docking to phospho-IFNAR1 (pTyr466) and STAT1/STAT2 dimerization.
-- Tyr690 is the activating JAK-phosphorylation site [UniProt MOD_RES 690 "Phosphotyrosine; by JAK"].
+- Tyr690 is the activating JAK-phosphorylation site [source: file:human/STAT2/STAT2-uniprot.txt "Phosphotyrosine; by JAK"] (UniProt MOD_RES 690).
 - Ser287 phosphorylation in the CC domain negatively regulates transcriptional output.
 
 ### Canonical mechanism (type I IFN / ISGF3)

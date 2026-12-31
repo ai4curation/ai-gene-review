@@ -7,7 +7,7 @@ Human short-chain enoyl-CoA hydratase 1 / mitochondrial enoyl-CoA hydratase ("cr
 ECHS1 catalyses the second step of the mitochondrial beta-oxidation spiral: reversible hydration of a 2-trans-enoyl-CoA to the corresponding (3S)-3-hydroxyacyl-CoA.
 
 - UniProt FUNCTION: "Converts unsaturated trans-2-enoyl-CoA species ((2E)-enoyl-CoA) to the corresponding (3S)-3hydroxyacyl-CoA species through addition of a water molecule to the double bond" and "Plays a key role in the beta-oxidation spiral of short- and medium-chain fatty acid oxidation" (UniProtKB P30084, ECO:0000269|PubMed:25125611, PubMed:26251176).
-- Catalyzes hydration of medium- and short-chain enoyl-CoA from C4 up to C16 [UniProt: "Catalyzes the hydration of medium- and short-chained fatty enoyl-CoA thioesters from 4 carbons long (C4) up to C16"].
+- Catalyzes hydration of medium- and short-chain enoyl-CoA from C4 up to C16 [source: file:human/ECHS1/ECHS1-uniprot.txt "Catalyzes the hydration of medium- and short-chained fatty enoyl-CoA thioesters from 4 carbons long (C4) up to C16"] (UniProt).
 - Catalytic activity EC 4.2.1.17 experimentally established [UniProt EC=4.2.1.17 {ECO:0000269|PubMed:26251176}].
 - Also has a slower secondary delta(3)-delta(2)-enoyl-CoA isomerase activity (EC 5.3.3.8), by similarity to rat (P14604); UniProt: "At a lower rate than the hydratase reaction, catalyzes the isomerase reaction of trans-3-enoyl-CoA species ... to trans-2-enoyl-CoA species" (ECO:0000250|UniProtKB:P14604). This isomerase activity is NOT experimentally demonstrated in human ECHS1 (electronic/by-similarity only).
 
@@ -24,7 +24,7 @@ ECHS1 deficiency (ECHS1D, MIM:616277) is "A severe, autosomal recessive inborn e
 
 ## Subcellular localization
 
-- Soluble homohexamer (dimer of trimers) in the mitochondrial matrix [UniProt SUBUNIT: "Homohexamer; dimer of trimers"; SUBCELLULAR LOCATION: "Mitochondrion matrix"]. Crystal/EM structures: PDB 2HW5 (with crotonyl-CoA), 8ZRU-8ZRY.
+- Soluble homohexamer (dimer of trimers) in the mitochondrial matrix [source: file:human/ECHS1/ECHS1-uniprot.txt "Homohexamer; dimer of trimers"] (UniProt SUBUNIT) [source: file:human/ECHS1/ECHS1-uniprot.txt "Mitochondrion matrix"] (SUBCELLULAR LOCATION). Crystal/EM structures: PDB 2HW5 (with crotonyl-CoA), 8ZRU-8ZRY.
 - N-terminal mitochondrial transit peptide (residues 1-27), cleaved after Phe-27 [UniProt TRANSIT 1..27; PubMed:25944712].
 - Experimental localization: mitochondrial matrix IDA from PMID:40056416 (FlyBase); mitochondrion IDA from HPA; mitochondrion HTP from PMID:34800366 (mitochondrial proteome). All consistent.
 

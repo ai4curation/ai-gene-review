@@ -18,7 +18,7 @@ UniProt: P04083. Human, NCBITaxon:9606. PANTHER PTHR10502:SF17 (ANNEXIN A1).
 - Classical annexin: N-terminal ~40 aa unique domain + four ~70 aa annexin repeats
   (IPR001464, IPR018502); ANXA1-specific IPR002388.
 - Calcium binding and Ca2+-dependent binding to anionic phospholipids
-  [UniProt P04083 "Displays Ca(2+)-dependent binding to phospholipid membranes"].
+  [source: file:human/ANXA1/ANXA1-uniprot.txt "Displays Ca(2+)-dependent binding to phospholipid membranes"] (UniProt P04083).
   - Ca2+ requirement lowest for phosphatidic acid, then PS, then PI; no PC binding
     [source: PMID:2138016 "The Ca2+ requirement for all of the proteins was lowest for binding to vesicles composed of phosphatidic acid, followed by phosphatidylserine and then phosphatidylinositol."]
   - Placental transglutaminase-crosslinked dimer also binds PS vesicles

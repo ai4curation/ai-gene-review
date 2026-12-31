@@ -7,7 +7,7 @@ directly from the cached publications, the UniProt record, Reactome entries, and
 - HGNC:10940, SLC1A2. UniProt P43004 (EAA2_HUMAN), 574 aa, PE 1 (protein level).
 - "Excitatory amino acid transporter 2"; synonyms EAAT2, GLT-1, GLT1, glutamate/aspartate
   transporter II. Dicarboxylate/amino acid:cation symporter (DAACS, TC 2.A.23) family, SLC1A2
-  subfamily [file UniProt, "Belongs to the dicarboxylate/amino acid:cation symporter"].
+  subfamily [source: file:human/SLC1A2/SLC1A2-uniprot.txt "Belongs to the dicarboxylate/amino acid:cation symporter"] (UniProt).
 - PANTHER PTHR11958:SF93 (EXCITATORY AMINO ACID TRANSPORTER 2). PAINT node for the family-level
   glutamate-transport IBA is PTN000238242; the glutamate/aspartate import IBAs use PTN004328784.
 - Paralogs: SLC1A1/EAAT3 (P43005), SLC1A3/EAAT1 (P43007), SLC1A6/EAAT4 (P46411), SLC1A7/EAAT5
@@ -16,8 +16,7 @@ directly from the cached publications, the UniProt record, Reactome entries, and
 
 ## Core molecular function (well established)
 - Na+-dependent, high-affinity symporter: imports one L-glutamate (or L-/D-aspartate) with 3 Na+
-  and 1 H+, countertransporting 1 K+ [file UniProt CC:FUNCTION, "Functions as a symporter that
-  transports one amino acid molecule"; CATALYTIC ACTIVITY Rhea:70699/70851/71379].
+  and 1 H+, countertransporting 1 K+ [source: file:human/SLC1A2/SLC1A2-uniprot.txt "Functions as a symporter that transports one amino acid molecule"] (UniProt CC:FUNCTION) (CATALYTIC ACTIVITY Rhea:70699/70851/71379).
 - KM ~18-97 µM for L-glutamate; also L-aspartate (KM 7 µM) and D-aspartate (KM 13-54 µM)
   [source: PMID:7521911 "The affinities of the EAAT subtypes for L-glutamate were similar, with Km determinations varying from 48 to 97 microM in the mammalian cell assay"] (UniProt BIOPHYSICOCHEMICAL).
 - EAAT2 is distinguished from EAAT1/3 by potent inhibition by kainate and dihydrokainate

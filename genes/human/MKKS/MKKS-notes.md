@@ -2,7 +2,7 @@
 
 ## Identity & family
 - HGNC:7108, MKKS, synonym BBS6. UniProt Q9NPJ1, 570 aa, chromosome 20.
-- Divergent member of the **TCP-1 / group II (type II) chaperonin (CCT/TRiC) family** [UniProt SIMILARITY: "Belongs to the TCP-1 chaperonin family"]. InterPro IPR002423 (Cpn60/GroEL/TCP-1), IPR028790 (MKKS); Pfam PF00118.
+- Divergent member of the **TCP-1 / group II (type II) chaperonin (CCT/TRiC) family** [source: file:human/MKKS/MKKS-uniprot.txt "Belongs to the TCP-1 chaperonin family"] (UniProt SIMILARITY). InterPro IPR002423 (Cpn60/GroEL/TCP-1), IPR028790 (MKKS); Pfam PF00118.
 - UniProt RecName is "Molecular chaperone MKKS"; original gene paper calls it a "putative chaperonin" "Mutation of a gene encoding a putative chaperonin causes McKusick-Kaufman syndrome" (PMID:10802661).
 
 ## Core molecular/cellular function
@@ -12,7 +12,7 @@
 - UniProt FUNCTION: "Probable molecular chaperone that assists the folding of proteins upon ATP hydrolysis... Plays a role in the assembly of BBSome... May play a role in cytokinesis" [ECO:0000269|PubMed:20080638, PubMed:28753627]. ATP binding is **inferred from the chaperonin fold** (IEA, InterPro IPR002423; UniProt FT BINDING 192..199 ATP, ECO:0000255). No experimental ATPase assay specific to MKKS in the cached literature.
 
 ## Localization
-- Centrosome / pericentriolar material (PCM); shuttles rapidly between cytosol and centrosome [UniProt SUBCELLULAR LOCATION: "Cytoplasm, cytoskeleton, microtubule organizing center, centrosome... The majority of the protein resides within the pericentriolar material... highly mobile and rapidly shuttles between the cytosol and centrosome"]. Original characterization: "MKKS/BBS6... is a novel centrosomal component required for cytokinesis" [PMID:15731008, J Cell Sci].
+- Centrosome / pericentriolar material (PCM); shuttles rapidly between cytosol and centrosome [source: file:human/MKKS/MKKS-uniprot.txt "Cytoplasm, cytoskeleton, microtubule organizing center, centrosome... The majority of the protein resides within the pericentriolar material... highly mobile and rapidly shuttles between the cytosol and centrosome"] (UniProt SUBCELLULAR LOCATION). Original characterization: "MKKS/BBS6... is a novel centrosomal component required for cytokinesis" [PMID:15731008, J Cell Sci].
 - HPA IDA: centrosome (GO:0005813) and ciliary basal body (GO:0036064) [GOA, GO_REF:0000052].
 - Actively transported between cytoplasm and nucleus; the McKusick-Kaufman allele (H84Y;A242S) is defective in this transport [source: PMID:28753627 "BBS6 is actively transported between the cytoplasm and nucleus, and that BBS6H84Y; A242S, is defective in this transport"]. IDA nucleus + cytoplasm from this paper.
 

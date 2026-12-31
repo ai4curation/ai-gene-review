@@ -14,15 +14,15 @@ RB1-centric. UniProt features fix the domain layout: `DNA_BIND 110..194`, a
 `REGION 368..437` "Transactivation", and `REGION 409..426` "RB1 binding".
 
 The protein is an obligate heterodimer, which matters for grading nearly every MF row
-[UniProt Q01094, "SUBUNIT: Component of the DRTF1/E2F transcription factor complex. Forms"].
+[source: file:human/E2F1/E2F1-uniprot.txt "SUBUNIT: Component of the DRTF1/E2F transcription factor complex. Forms"] (UniProt Q01094).
 TFDP3 is the exception that proves the rule — it binds E2F1 but the resulting dimer
 cannot engage DNA [source: PMID:17062573 "Although TFDP3 retained the capacity to bind to E2F proteins, the resulting heterodimers failed to interact with the E2F consensus sequence."].
 
 ## 2. Core molecular function
 
 A sequence-specific Pol II transcriptional activator
-[UniProt Q01094, "Transcription activator that binds DNA cooperatively with DP"], driving
-the G1/S program [UniProt Q01094, "The DRTF1/E2F complex functions in the control of"].
+[source: file:human/E2F1/E2F1-uniprot.txt "Transcription activator that binds DNA cooperatively with DP"] (UniProt Q01094), driving
+the G1/S program [source: file:human/E2F1/E2F1-uniprot.txt "The DRTF1/E2F complex functions in the control of"] (UniProt Q01094).
 E2F1 over-expression forces quiescent cells into S phase
 [source: PMID:20224733 "Overexpression of E2F-1 is sufficient to induce S-phase in most quiescent cells, as reported previously 30, 31."] and reduces the G1 fraction of cycling cells
 [source: PMID:20224733 "It was found that the overexpression of E2F-1/wt and E2F-1/411 significantly decreased the cell number in G1 phase compared to the control (pX17) cells."].
@@ -116,7 +116,7 @@ response to LPS (traceable to a microglial Reg3g GO-CAM, `gocams/6348a65d0000119
 cellular response to fatty acid, hypoxia, and NGF. `GO:0070345` (negative regulation of fat
 cell *proliferation*, IEA + ISS) is separately problematic: the underlying experiments
 concern blocked adipocyte *differentiation* via C/EBPalpha
-[UniProt Q01094, "Blocks adipocyte differentiation"], and E2F1 promotes rather than
+[source: file:human/E2F1/E2F1-uniprot.txt "Blocks adipocyte differentiation"] (UniProt Q01094), and E2F1 promotes rather than
 restrains proliferation — so the term looks mis-scoped at the mouse source.
 `GO:0045599` (negative regulation of fat cell differentiation) is properly supported
 [source: PMID:20176812 "E2F represses the transactivation of C/EBPα target genes by disrupting the binding of C/EBPα to its cis -regulatory sites."] and was kept as non-core. Spermatogenesis

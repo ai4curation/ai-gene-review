@@ -14,9 +14,7 @@ oxidoreductase (C27 3beta-HSD). EC 1.1.1.181. HGNC:18324. Chromosome 16p11.2-12.
   Active against four 7alpha-hydroxylated sterols; does not metabolise C19/21 steroids
   [source: PMID:11067870 "active against four 7alpha-hydroxylated sterols"] [source: PMID:11067870 "The expressed enzyme did not metabolize several different C(19/21) steroids as substrates"] [source: file:human/HSD3B7/HSD3B7-uniprot.txt "HSD VII is active against four 7-alpha-hydroxylated sterols. Does not metabolize several different C(19/21) steroids as substrates"] (UniProt Q9H2F3) (PMID:11067870). This distinguishes it from the steroidogenic
   paralogs HSD3B1/HSD3B2 (which it shares only 34% identity with).
-- **Localisation: endoplasmic reticulum membrane, multi-pass.** [UniProt Q9H2F3 SUBCELLULAR
-  LOCATION "Endoplasmic reticulum membrane; Multi-pass membrane protein"; two predicted TM
-  helices 289-309, 311-331; PMID:11067870 "microsomal"]. HPA reports a lipid-droplet IF
+- **Localisation: endoplasmic reticulum membrane, multi-pass.** [source: file:human/HSD3B7/HSD3B7-uniprot.txt "Endoplasmic reticulum membrane; Multi-pass membrane protein"] (UniProt Q9H2F3 SUBCELLULAR LOCATION) [source: PMID:11067870 "microsomal"] (two predicted TM helices 289-309, 311-331). HPA reports a lipid-droplet IF
   signal (GO:0005811, IDA); ER is the primary, mechanistically-supported compartment.
 - **Disease.** Congenital bile acid synthesis defect type 1 (CBAS1, MIM:607765): neonatal
   cholestasis, progressive liver disease, fat-soluble-vitamin malabsorption

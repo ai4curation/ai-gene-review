@@ -13,8 +13,7 @@
 - **Domain architecture (UniProt)**: N-terminal FGAR-AT / PurL synthetase region (ATP-binding,
   Mg2+-binding) + C-terminal class-I glutamine amidotransferase (GATase-1) domain (residues
   1064–1302; catalytic Cys1158 nucleophile). Glutamine amidotransferase keyword.
-- **Localization**: cytoplasm/cytosol [UniProt SUBCELLULAR LOCATION: Cytoplasm; Reactome R-HSA-73812
-  "the enzyme is cytosolic"]. Also detected in B-cell exosome proteome (HDA, PMID:20458337) as one of
+- **Localization**: cytoplasm/cytosol [source: Reactome:R-HSA-73812 "the enzyme is cytosolic"] (UniProt SUBCELLULAR LOCATION: Cytoplasm). Also detected in B-cell exosome proteome (HDA, PMID:20458337) as one of
   539 proteins — non-specific mass-spec catalog, not a functional localization.
 - **Biology**: houses-keeping DNPS enzyme; a component of the purinosome (multi-enzyme DNPS complex).
   No well-established Mendelian disease; of interest in cancer metabolism / nucleotide demand.

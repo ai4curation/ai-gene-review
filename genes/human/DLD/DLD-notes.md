@@ -28,8 +28,7 @@ Human dihydrolipoyl dehydrogenase (DLD), the **E3** component. Shared, pleiotrop
 
 ## Disease
 - DLD deficiency (DLDD, MIM 246900): combined deficiency of PDH + OGDH + BCKDH (and OADH).
-  MSUD variant + lactic acidosis + alpha-ketoglutaric aciduria. [UniProt DISEASE; dismech
-  Maple_Syrup_Urine_Disease.yaml "deficiency in the shared E3 subunit (DLD) produces..."]
+  MSUD variant + lactic acidosis + alpha-ketoglutaric aciduria. [UniProt DISEASE; dismech Maple_Syrup_Urine_Disease.yaml; not found word for word: deficiency in the shared E3 subunit (DLD) produces...]
 
 ## Annotation strategy
 - Core MF: GO:0004148 (many EXP/IDA/IMP/IBA/TAS lines — ACCEPT).

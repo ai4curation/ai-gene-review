@@ -18,9 +18,7 @@ facilitated transport" for all substrates.
 ### Ergothioneine (defining function)
 - Named the "ergothioneine transporter" (ETT/ETTh) by Gründemann et al.
   "Discovery of the ergothioneine transporter" (PMID:15795384). UniProt records
-  ergothioneine as the high-affinity substrate: [Q9H015 UniProt CC:FUNCTION
-  "Na(+)-dependent and pH-dependent high affinity microbial symporter of"
-  "potent food-derived antioxidant ergothioeine" (sic)]. KM = 21 µM
+  ergothioneine as the high-affinity substrate: [source: file:human/SLC22A4/SLC22A4-uniprot.txt "Na(+)-dependent and pH-dependent high affinity microbial symporter of"] (Q9H015 UniProt CC:FUNCTION) [source: file:human/SLC22A4/SLC22A4-uniprot.txt "potent food-derived antioxidant ergothioeine"] ((sic)). KM = 21 µM
   [Q9H015 CC:BIOPHYSICOCHEMICAL PROPERTIES "KM=21 uM for ergothioneine (at pH 7.4)"].
 - Catalytic reaction is Na+-coupled: [Q9H015 CC:CATALYTIC ACTIVITY
   "Reaction=ergothioneine(out) + Na(+)(out) = ergothioneine(in) +" ... RHEA:75843;
