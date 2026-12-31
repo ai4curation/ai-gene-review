@@ -10144,10 +10144,11 @@ Neuronal AP-3 contributes to vesicle formation from endosomes. Four contexts rem
 
 The [approval](https://github.com/ai4curation/ai-gene-review/pull/11234#pullrequestreview-6569209575) covers the reviewed head. The [PR build](https://github.com/ai4curation/ai-gene-review/actions/runs/52881045403) tested a provisional merge. The [queue build](https://github.com/ai4curation/ai-gene-review/actions/runs/52923904882) tested the [delivered commit](https://github.com/ai4curation/ai-gene-review/commit/215bc98ab737398635d522235b75d3125c8163d0). The queue tested the actual merge. Eleven files match the reviewed head byte for byte. The notes incorporate upstream citation formatting. All eight merged excerpts were checked against six sources.
 
-Run the following check from the repository root with the merge and its parent available locally.
+The comparison with the approved head is recorded in the integration audit. Receipt paths under `tmp/` identify local campaign records. The check below uses the public merge and its parent. Run it with PyYAML from the repository root at this checkpoint, before applying later tracker updates.
 
 ```python
-import hashlib, json, re, subprocess
+import hashlib, json, re, subprocess, yaml
+from collections import Counter
 from pathlib import Path
 
 def read(rev, path):
@@ -10157,14 +10158,23 @@ base = '215bc98ab737398635d522235b75d3125c8163d0'
 project = Path('projects/CLINGEN_MENDELIAN.md')
 queue = project.with_suffix('') / 'publication-queue.json'
 journal = queue.parent / 'review-progress.md'
+assert __debug__, 'Run with assertions enabled'
+assert hashlib.sha256(project.read_bytes()).hexdigest() == '228d1740673042a2b55c15b360bcd855fa2f6c2ad15a9d6242a3673f02488112'
+assert hashlib.sha256(queue.read_bytes()).hexdigest() == '4b7c12437311c0a9cd379fbee8bd66eca37379aef6d0d8ee3734bcdb53d71601'
 before = json.loads(read(base, queue))
 after = json.loads(queue.read_bytes())
 updates = after['completion_updates']
+assert len(updates) == 201 and len(before['completion_updates']) == 200
 assert updates[:200] == before['completion_updates']
 assert before['genes'] == after['genes']
 update = updates[200]
 assert update['counts']['completed'] == 795 and update['counts']['remaining'] == 2081
 assert update['completion_cutoff_main'] == base
+assert update['logical_predecessor_checkpoint'] == before['completion_updates'][-1]['counts']['completed'] == 794
+assert update['recorded_utc'] == after['latest_completion_snapshot_utc']
+assert after['status'] == '795 accepted merged genes, 2081 remaining. Includes the existing AP3B2 acceptance.'
+assert update['new_distinct_campaign_genes'] == update['new_distinct_original_genes'] == 1
+assert update['new_gene_acceptances'] == 0 and update['completion_credit'] is False
 entry, = update['new_completed_genes']
 assert entry['gene'] == 'AP3B2'
 e = entry['durable_merge_evidence']
@@ -10177,7 +10187,29 @@ for f in e['delivered_files'] + e['retained_inputs']:
     assert hashlib.sha256(read(base, f['path'])).hexdigest() == f['sha256'], f['path']
 for path, digest in e['validation_inputs'].items():
     assert hashlib.sha256(read(base, path)).hexdigest() == digest, path
-assert journal.read_bytes().startswith(read(base, journal))
+review = yaml.safe_load(read(base, e['review_path']))
+assert review['gene_symbol'] == e['gene'] == 'AP3B2' and review['id'] == e['uniprot']
+assert review['status'] == e['review_status'] == 'DRAFT'
+for key in ('alternative_products', 'core_functions'):
+    assert len(review[key]) == e[key]
+annotations = review['existing_annotations']
+def actions(items):
+    return Counter(item['review']['action'] for item in items)
+current = [r for r in annotations if not r.get('retired')]
+retired = [r for r in annotations if r.get('retired')]
+assert len(annotations) == e['total_contexts'] == 28
+assert len(current) == e['current_contexts'] == 25 and len(retired) == e['historical_retired_contexts'] == 3
+assert actions(annotations) == e['all_context_actions']
+assert actions(current) == e['current_actions'] == e['actions']
+assert actions(retired) == e['retired_context_actions']
+assert actions(annotations)['NEW'] == e['new_annotations'] == 0
+original = read(base, journal)
+data = journal.read_bytes()
+assert data.startswith(original)
+suffix = data[len(original):]
+expected = '2433993c1a74bf07e39d35615b9bf7d93c4e60e0c36259e7be82a169700337fa'
+assert suffix.count(expected.encode()) == 1
+assert hashlib.sha256(suffix.replace(expected.encode(), b'0' * 64)).hexdigest() == expected
 def rows(text):
     return re.findall(r'^- \[([ x])\] (\*\*.+)$', text, re.M)
 old = rows(read(base, project).decode())
@@ -10185,7 +10217,8 @@ new = rows(project.read_text())
 assert len(old) == len(new) == 2876
 assert [r for _, r in old] == [r for _, r in new]
 assert sum(v == 'x' for v, _ in old) == 794
-assert sum(v == 'x' for v, _ in new) >= 795
+assert sum(v == 'x' for v, _ in new) == 795
 assert all(v == 'x' for (u, r), (v, _) in zip(old, new) if u == 'x' or r.startswith('**AP3B2**'))
+assert [(u, v, r.split('**')[1]) for (u, r), (v, _) in zip(old, new) if u != v] == [(' ', 'x', 'AP3B2')]
 print('Verified checkpoint 795 and merged AP3B2 inputs')
 ```
