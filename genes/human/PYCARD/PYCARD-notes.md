@@ -185,3 +185,85 @@ Checks:
 Outcome: actions unchanged (KEEP_AS_NON_CORE); reasons record the check. Recruited pool on the
 cytosolic face, stays at the root (A1CF, BRSK2 precedent), consistent with the batch 4
 mitochondrion rows. IEA row given a UniProt quote.
+
+## 2026-12-31 re-audit of the negative calls (REMOVE / MARK_AS_OVER_ANNOTATED)
+
+35 substantive negatives (34 `MARK_AS_OVER_ANNOTATED` + 1 `REMOVE`; the other 48 `REMOVE`s are bare `GO:0005515`).
+**This review is the opposite of the pattern the rest of the sweep has found.** Its reasons are specific, cite
+particular papers, and name particular confounds — and **27 of the 35 negatives were upheld**, most of them on
+stronger evidence than the reason originally offered. What needed changing was mostly action-vs-reason mismatch,
+not judgment.
+
+### The Dock2 passenger mutation: 16 rows, and the authors said it themselves
+
+The single best-grounded call in the review. The ASC→Dock2→Rac→actin phenotype comes from
+[PMID:21892172] *"The inflammasome adaptor ASC regulates the function of adaptive immune cells by controlling
+Dock2-mediated Rac activation and actin polymerization"* — and **the same authors then published**
+[PMID:22905357] *"**Addendum: defective Dock2 expression in a subset of ASC-deficient mouse lines**"*. A passenger
+mutation segregating with the knockout allele is the textbook confound, and when the original authors say so there
+is nothing left to defer to. Sixteen rows trace to that one experiment: dendritic-cell activation and
+antigen presentation (×4), actin filament polymerization (×2), protein stability (×2, which also mislabels *mRNA*
+stability as protein stability), T-cell proliferation (×2) and migration (×2), macropinocytosis (×2), phagocytosis
+(×2). All upheld. Marked rather than removed because the addendum reports the defect in *a subset* of lines rather
+than retracting the biology, so some of these may yet prove ASC-dependent on clean backgrounds.
+
+### The PML interactome: five binding terms with nothing else behind them
+
+[PMID:24407287] is *"Promyelocytic leukemia protein interacts with the apoptosis-associated speck-like protein to
+limit inflammasome activation"* — one interaction study whose supplement has seeded six binding terms on this gene:
+enteropeptidase, the IL-6 receptor, tropomyosin, myosin I, bare enzyme binding, the BMP receptor. For a cytosolic
+PYD–CARD adaptor that is what one affinity dataset looks like, not a set of functions. **Five upheld — but the
+sixth was raised, and the split is the point** (below).
+
+### Two claims the full texts confirm word for word
+
+- **`nucleolus`** — the cited paper is an *NLRP1* paper, and its only nucleolar sentence says so: *"NLRP1 is
+  primarily in the nucleolus of THP-1 cells"*. The word occurs nowhere else.
+- **`icosanoid biosynthetic process`** — *"This unexpected response depends on the inflammasome components
+  **NAIP5, NLRC4 and CASP1**, but is independent of the production of IL-1β or IL-18."* The strings "ASC" and
+  "Pycard" occur **zero** times in the full text. Nor is that an accident: NLRC4 carries its own CARD and recruits
+  procaspase-1 without the adaptor, so an ASC-independent response is what the biology predicts.
+
+### `pattern recognition receptor activity` (REMOVE): the tree names the seeds
+
+The reason argued from domain architecture — ASC has only PYD and CARD and lacks LRR/NACHT/HIN. `PYCARD-phylo.yaml`
+makes that concrete: the PAINT node's **two seeds are Q9C000 and Q9Y2G2 — NLRP1 and NLRP2**, exactly the
+NACHT-and-LRR sensors ASC is not. The extract states the seeds *"all sit in one branch below the node"*, that
+*"PYCARD is outside that clade"*, and that *"By the tree the seeds are 2 paralogs of PYCARD"*, at 28% identity over
+columns spanning 17% of the seed; `self_seed: false`, `target_in_seed_clade: false`. The sensor function arose in
+the NLR branch after PYCARD diverged, and the IBA carries it across a paralogy boundary to the adaptor those
+sensors recruit. Nothing in the tree speaks for the row. This also clears the `missing_tree_evidence` warning.
+
+### What changed: action-vs-reason, and one direction reversed
+
+- **11 `GO:0005737` cytoplasm rows were `ACCEPT`ed** → `TOO_GENERAL`. `projects/CYTOPLASM.md` never accepts
+  cytoplasm in a eukaryote, and the test is met squarely: the review asserts `GO:0005829` cytosol **`located_in` on
+  eight rows**, and `located_in` entails `located_in`.
+- **`signal transduction` and `protein-containing complex` (×2)** → `TOO_GENERAL`. Their reasons said "far too
+  general" and "True but uninformative… adds nothing" — which is that action's definition, not an over-annotation.
+  Entailment checked: `GO:0002221` (ACCEPTed ×4) is under `GO:0007165`, and `GO:0061702` (ACCEPTed ×7) under
+  `GO:0032991`.
+- **`protease binding` (×2) raised — the action-consistency rule was run backwards.** The reason invoked it
+  correctly ("Rows that share a term are judged alike") but let the *weaker* row set the verdict. CLAUDE.md says
+  the opposite: rows sharing a term **reinforce** each other, and REMOVE/MARK is never the way to deduplicate. One
+  row is the enteropeptidase hit from the PML dataset; the other rests on ASC's interactions with caspases, which
+  the reason itself concedes are real — and they are central, since ASC recruits procaspase-1 through CARD–CARD.
+  The deduplication argument also fails on the ontology: `GO:0008656` is neither ancestor nor descendant of
+  `GO:0002020`.
+- **`osmosensory signaling pathway` raised.** "ASC is not itself an osmosensor" is the performer test; the
+  definition is *"The series of molecular signals initiated in response to osmotic change"*, which asks for
+  participation in the series, not for being the sensor.
+- **`nucleolus` raised to non-core after validation flagged an inconsistency that turned out to be substantive.**
+  An independent `GO_REF:0000052` IDA row supports a nucleolar subpool. A wrong citation is not a wrong claim, so
+  the claim keeps its sibling's register and the citation error is recorded as a source defect.
+
+One warning is left standing deliberately: the three `GO:0008385` rows diverge because the **IDA is
+`colocalizes_with`** (a regulator meeting its target) while the other two are **`part_of`** (membership in a complex
+of settled composition — IKKα, IKKβ, NEMO). Levelling them would either credit ASC with subunit status or discard a
+sound colocalization. A `consistency_exception` does not fit this check and only adds warnings, so the divergence is
+explained in the reason instead.
+
+### Outcome
+
+27 `MARK_AS_OVER_ANNOTATED` and 1 `REMOVE` upheld; 14 → `TOO_GENERAL` (11 of them the cytoplasm fix), 4 →
+`KEEP_AS_NON_CORE`. 2 source defects, 1 propagation review, 167 quotes verifying, `just validate` **16 warnings → 3**.
