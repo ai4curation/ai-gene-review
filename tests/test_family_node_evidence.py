@@ -118,7 +118,7 @@ def test_fill_review_text_is_idempotent() -> None:
 
 
 def test_fill_review_text_ignores_other_families_rows() -> None:
-    """PTN ids are not family-unique; another family's row for the node must not be used."""
+    """A row filed under another family must not be used, even for the same node."""
     other = PaintAnnotationRow(
         family="PTHR11111", node_curie="PANTHER:PTN2", go_id="GO:0000002", aspect="F",
         evidence="IRD", negated=True, seeds="PANTHER:PTN1", source_path=Path("unused"),

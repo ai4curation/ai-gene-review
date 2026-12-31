@@ -42,8 +42,7 @@ annotation can sit above or below SF level. We store PTNs and never ANs; the
 ## Convention
 
 - **Claims about where a function sits, or which lineage has it:** anchor on a
-  PTN, stored with its family id (PTN ids are not family-unique in our PAINT
-  slices; see Risks). Node assessments and `ancestral_nodes` already do this.
+  PTN, stored with its family id. Node assessments and `ancestral_nodes` already do this.
 - **Claims about membership ("protein P is one of these"):** use the family id
   and `representative_members`. Only HMMs can classify a sequence from outside
   the reference genomes, and the member index is built from HMM classifications.
@@ -242,9 +241,11 @@ On 2026-11-17 it found:
 
 ## Risks
 
-- **PTN ids are not family-unique in our PAINT slices.** 283 of 6,094 nodes appear
-  under more than one family (`family_residue_validator.py`). This is why every PTN
-  is stored with its family id.
+- **A node filed under the wrong family.** Each PTN is in exactly one family in
+  PANTHER's node table (3,564,945 nodes, 19.0). The 283 of 6,094 nodes once counted
+  under more than one family came from building slices from InterPro member lists
+  (#11413); slices now come from the node table. Storing the family id with every
+  PTN still lets validation catch such a slip.
 - **A surviving PTN can change content.** Genomes added or dropped between
   releases change what lies below a node. `representative_members` are the check.
 - **Duplication and horizontal-transfer nodes carry forward least** (85% and 81%

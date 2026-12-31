@@ -4183,8 +4183,8 @@ def fetch_panther_paint(
         Optional[List[str]],
         typer.Option(
             "--extra-uniprot",
-            help="Extra member UniProt id(s) to include when resolving nodes "
-            "(repeatable). Single-family mode only.",
+            hidden=True,
+            help="Deprecated, ignored: nodes come from PANTHER's node table, not members.",
         ),
     ] = None,
     force_download: Annotated[
@@ -4194,18 +4194,16 @@ def fetch_panther_paint(
 ):
     """Fetch PANTHER PAINT (PTN node-level) annotations for a family (or --all).
 
-    Resolves the family's PTN tree nodes (from its cached ``<FAM>-entries.csv``
-    member list joined against the leaf IBA GAF), then slices the node-level
-    ``IBD.gaf`` (IBD/IRD/IKR annotations) for those nodes. Writes:
+    Takes the family's PTN tree nodes from PANTHER's own node table, then slices
+    the node-level ``IBD.gaf`` (IBD/IRD/IKR annotations) for those nodes. Writes:
 
         interpro/panther/<FAMILY>/<FAMILY>-paint.tsv   (one row per node annotation)
 
-    Run ``fetch-gene`` for a member first (or otherwise populate the family's
-    ``<FAMILY>-entries.csv``) so the member list is available.
+    The family needs no ``<FAMILY>-entries.csv``: that list follows InterPro, which
+    puts some proteins in a different family from the PANTHER tree they are in.
 
     Examples:
         ai-gene-review fetch-panther-paint PTHR10177
-        ai-gene-review fetch-panther-paint PTHR35730 --extra-uniprot Q67XT3
         ai-gene-review fetch-panther-paint --all
     """
     from ai_gene_review.etl.panther_families import paint_cache_dir
@@ -4223,8 +4221,8 @@ def fetch_panther_paint(
             typer.echo("❌ Pass either a FAMILY or --all, not both.")
             raise typer.Exit(code=1)
         typer.echo(
-            "Resolving PTN nodes for ALL cached families (single leaf-GAF pass; "
-            "this downloads/caches PAINT GAFs)..."
+            "Slicing PAINT for ALL cached families (this downloads/caches PANTHER's "
+            "node table and IBD.gaf)..."
         )
         counts, removed = fetch_all_family_paint(
             panther_root, cache_dir=cache, force_download=force_download
@@ -4244,24 +4242,19 @@ def fetch_panther_paint(
         typer.echo("❌ Provide a FAMILY id or use --all.")
         raise typer.Exit(code=1)
 
-    family_dir = panther_root / family
-    entries_csv = family_dir / f"{family}-entries.csv"
-    if not entries_csv.exists():
-        typer.echo(
-            f"❌ {entries_csv} not found. Fetch the family first "
-            f"(e.g. via fetch-gene for a member of {family})."
+    if extra_uniprot:
+        typer.echo("⚠ --extra-uniprot is ignored: nodes come from PANTHER's node table.")
+    typer.echo(f"Slicing PAINT for {family} (this downloads/caches PANTHER's node files)...")
+    try:
+        tsv_path, nodes = fetch_family_paint(
+            family,
+            out_dir=panther_root / family,
+            cache_dir=cache,
+            force_download=force_download,
         )
-        raise typer.Exit(code=1)
-
-    typer.echo(f"Resolving PTN nodes for {family} (this downloads/caches PAINT GAFs)...")
-    tsv_path, nodes = fetch_family_paint(
-        family,
-        entries_csv=entries_csv,
-        out_dir=family_dir,
-        cache_dir=cache,
-        extra_uniprot=extra_uniprot,
-        force_download=force_download,
-    )
+    except ValueError as exc:
+        typer.echo(f"❌ {exc}")
+        raise typer.Exit(code=1) from exc
     if tsv_path is None:
         typer.echo(f"✓ {family}: {len(nodes)} node(s), no node-level annotations")
         typer.echo("  No PAINT slice retained; any stale slice was removed.")
@@ -5908,13 +5901,11 @@ def panther_report_stats(
             # node count) and either way credits or blames a term with evidence
             # that does not back it.
             #
-            # An annotation is (aspect, term), NOT a row. The same PAINT
-            # annotation is committed once per family slice whose tree contains
-            # the node -- PTN000010968's GO:0008168 sits in three -- and
-            # load_paint_index appends across slices. Counting rows would let
-            # "how many slices we happened to commit" masquerade as citation
-            # frequency, inflating the denominator by 120 and, because the
-            # duplicates are overwhelmingly thick, deflating the thin fraction.
+            # An annotation is (aspect, term), NOT a row. A node belongs to one
+            # family, so its annotations should be in one slice, but
+            # load_paint_index appends across slices and does not check that.
+            # Counting rows would let a node committed in two slices count as
+            # cited twice.
             depth: dict[tuple[str, str], int] = {}
             for row in rows:
                 key = (row.aspect, row.go_id)
