@@ -8,9 +8,9 @@ actin binding: Holaska et al. purified emerin-associated actin from HeLa nuclear
 extracts and showed that recombinant emerin caps pointed ends of F-actin
 [source: PMID:15328537 "Emerin binds F-actin with high affinity"].
 
-This actin-binding activity is part of nuclear-envelope organization rather
-than a generic cytoskeletal process. The same study concluded that emerin helps
-build a cortical actin network at the inner nuclear membrane [source: PMID:15328537 "We propose that emerin contributes to the formation of an actin-based cortical network at the nuclear inner membrane"].
+Holaska et al. proposed that capping helps stabilize a cortical actin network at the
+inner nuclear membrane. Figure 4 depicts this model. Figure 3 measures capping in vitro.
+[Holaska et al., Figures 3–4](https://pubmed.ncbi.nlm.nih.gov/15328537/)
 
 EMD also contributes to nuclear-envelope stiffness in a NEMP1/emerin complex.
 Tsatskis et al. showed EMERIN/NEMP1 biochemical association and measured softer
@@ -73,3 +73,14 @@ The redistribution experiment used endogenous emerin in wild-type cells (PMID:31
 Fernandez et al. report the separate self-assembly measurement in PMID:35178558 (abstract). “We show that emerin monomers form localized oligomeric nanoclusters stabilized by both lamin A/C and the SUN1-containing linker of nucleoskeleton and cytoskeleton (LINC) complex.” “In nuclei subjected to mechanical challenges, the mechanotransduction functions of emerin are coupled to changes in its oligomeric state, and the incremental self-assembly of emerin determines nuclear shape adaptation against mechanical forces.” These observations leave the relationship between oligomerization and the phosphosite-dependent stiffening measured in PMID:24609268 open.
 
 QuickGO exact-term checks on 2026-12-30 returned GO:0005789 for human LBR (IDA and IEA), with no exact hit for human TMPO or EMD. No retained EMD term entails the ER membrane through is_a or part_of. The emerin–lamin stiffening module models the isolated-nucleus assay. The GO-CAM index lists no activity for human P50402.
+
+
+## Pointed-end capping by the nucleoplasmic domain
+
+Holaska et al. used HeLa nuclear lysates to detect the association with actin. “Consistent with previous reports (Fairley et al. 1999; Lattanzi et al. 2003), antibodies specific for emerin coprecipitated actin from HeLa cell nuclear lysates, as shown by Western blotting with immune serum (Figure 1B, Im).” The capping assay used a separate, purified preparation. “The full nucleoplasmic domain of wild-type emerin (residues 1–222) and corresponding mutants (detailed in Holaska et al. 2003) were expressed in bacteria and purified as described (Lee et al. 2001; Holaska et al. 2003).” “Purified rabbit actin was purchased from Cytoskeleton.” Holaska et al. cite Lee et al. for the construct. Segura-Totten et al. used the Lee et al. construct in a separate BAF assay and identify the species in the Figure 2 legend. “Blots bearing human emerin protein (residues 1–222) were cut into strips.” The capping evidence comes from Holaska et al. [Holaska et al., Figures 1 and 3](https://pubmed.ncbi.nlm.nih.gov/15328537/) · [Segura-Totten et al.](https://pubmed.ncbi.nlm.nih.gov/12163470/)
+
+With barbed ends blocked by gelsolin, the second color marked growth at the pointed end. “In the absence of emerin, single filaments contained both short red (gelsolin–actin seeds) and longer green (pointed-end growth) segments (Figure 3D).” “However, when emerin was present, the preformed filaments remained predominantly short and red, demonstrating that emerin blocks pointed-end growth (Figure 3D).” Dilution of preformed filaments tested subunit loss. “Supporting our model, depolymerization was slowed up to 8-fold by emerin (Figure 3B).” The filament-binding activity (GO:0051015) describes physical association. The direction of growth and the dilution experiment identify pointed-end capping (GO:0051694). [Holaska et al., Figure 3](https://pubmed.ncbi.nlm.nih.gov/15328537/)
+
+The cellular model and the stiffening experiment answer different questions. Holaska et al. wrote, “We propose that emerin stabilizes and promotes the formation of a nuclear actin cortical network, analogous to the actin cortical network at the plasma membrane (Figure 4).” Guilluy et al. tested repeated loading through nesprin-1. “Consistent with this, we found that treatment of nuclei with agents that disrupt actin filaments (latrunculin A or cytochalasin D) did not affect stiffening of isolated nuclei in response to force (Figure 2b).” The emerin–lamin stiffening module describes that load response. The GO-CAM index lists no activity for P50402. [Holaska et al., Figure 4](https://pubmed.ncbi.nlm.nih.gov/15328537/) · [Guilluy et al., Figure 2](https://pubmed.ncbi.nlm.nih.gov/24609268/) · [Emerin–lamin stiffening module](../../../modules/emerin_lamin_nuclear_stiffening.yaml)
+
+QuickGO exact-term searches on 2026-12-31 returned no GO:0051694 row for human EMD. Human tropomodulins carry electronic mappings. Chicken skeletal tropomodulin and C. elegans UNC-94 carry IDA annotations for this process. They provide comparisons for term usage. The proposed human emerin annotation rests on the direct filament assays. GO:0051694 has no is_a or part_of descendants, and the existing nuclear membrane organization and actin filament binding terms do not entail it. [Pointed-end actin filament capping](https://www.ebi.ac.uk/QuickGO/term/GO:0051694)
