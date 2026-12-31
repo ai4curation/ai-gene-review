@@ -28,7 +28,7 @@ In short, this genome has **no tandem AmiC1** — the AmiC2 ortholog (K9X2S2) is
 
 Corrected 2026-12-31: these notes first read the duplication as specific to *Nostoc/Anabaena*. *Fischerella*
 (Stigonematales) also carries both genes, so the module analysis now favours an ancestral pair with AmiC1 lost here
-[source: file:modules/septal_junction/RESULTS.md "duplication with lineage-specific AmiC1 loss** (in *Cylindrospermum* and *Chlorogloeopsis*)"].
+[source: file:modules/septal_junction/RESULTS.md "makes an **ancestral duplication with lineage-specific AmiC1 loss** (in *Cylindrospermum* and *Chlorogloeopsis*) the more parsimonious reading"].
 In *C. stagnale* a single AmiC likely carries out the
 septal-PG nanopore-drilling role that is (partly redundantly) shared between two amidases in
 PCC 7120.
@@ -79,9 +79,7 @@ For K9X2S2 (by orthology, ISS):
 ## Cellular localisation
 
 The characterized AmiC2 localises to the division septum / cross-wall. AmiC2-GFP
-"localizes in the cell wall with a focus in the cross walls of dividing cells"
-[PMID:21244533], and in Anabaena AmiC2 "localizes to the newly formed septum and migrates
-during septal invagination to cover the entire septal plane" [PMID:28929086].
+[source: PMID:21244533 "localizes in the cell wall with a focus in the cross walls of dividing cells"], and in Anabaena AmiC2 [source: PMID:28929086 "localizes to the newly formed septum and migrates during septal invagination to cover the entire septal plane"].
 
 - **GO:0030288 outer membrane-bounded periplasmic space** — the GOA IEA (TreeGrafter) call is
   defensible for a secreted amidase of a diderm cyanobacterium acting on periplasmic septal
