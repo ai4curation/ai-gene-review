@@ -4,6 +4,8 @@
 
 The human enzyme hydrolyzes GTP with stimulation by K+ and DFRP1. DFRP1 is ZC3H15 or Lerepo4. Binding increases DRG1 stability and catalytic activity. Partner-swapping experiments distinguish DFRP1 from DFRP2 (RWDD1). The RWDD1 screen pairs therefore warrant different treatment from the ZC3H15 pairs. Mammalian Drg1–Dfrp1 sediments with polysomes. A yeast Rbg1–Tma46 ribosome structure and ribosome profiling explain how the ortholog opposes prolonged pausing. This mechanism remains more precisely established in yeast than in human cells. [PMID:23711155, PMID:39276770, PMID:19819225, PMID:34706231]
 
+On 31 December 2026, the human QuickGO search for Q8WU90 (ZC3H15/DFRP1) returned 20 records. None assigned GO:0005096 (GTPase activator activity) or a descendant. Record `UniProtKB:Q8WU90!178610610` assigns GO:0043547 (positive regulation of GTPase activity) by IDA from PMID:23711155. The eight DRG1 rows naming ZC3H15 use GO:0032794 because DFRP1 binds DRG1 and its DFRP domain increases DRG1 turnover fourfold. This meets the functional definition of a GTPase activator without specifying an arginine-finger mechanism. [PMID:23711155, PMID:39276770]
+
 Mouse cardiac CARDINAL interferes with the DRG1–DFRP1 complex and changes translation under stress. In patients, recessive loss-of-function alleles compromise DRG1 abundance, GTPase activity or partner binding. These studies support biological importance without making heart hypertrophy or a clinical syndrome the biochemical function. Frog Drg1–Dishevelled in multiciliated embryonic epidermis is a separate context. [PMID:38743498, PMID:37179472, PMID:31270137]
 
 ## Microtubules and cellular location
