@@ -18,7 +18,7 @@
 - Membrane TAS (PMID:8887539): MARK_AS_OVER_ANNOTATED — abstract describes cytosolic family, no TM feature, Sokol & Kuwabara only speculate C2-mediated membrane localisation. REMOVE is the stated alternative; transient recruitment to cleave TRA-2A is plausible but unshown. Judgement choice for reviewer.
 
 ## Necrosis role (not in seeded GOA)
-- Neuronal necrotic degeneration requires TRA-3 and CLP-1 calpains plus ASP-3/ASP-4 [PMID:12410314, abstract-only cache, "requires the activity of the calcium-regulated CLP-1 and"].
+- Neuronal necrotic degeneration requires TRA-3 and CLP-1 calpains plus ASP-3/ASP-4 [PMID:12410314 "requires the activity of the calcium-regulated CLP-1 and"] (abstract-only cache).
 - tra-3(e1107) reduces Cry6Aa/heat-stroke sensitivity in intestinal necrosis [PMID:26795495 "mutations in itr-1(sa73), tra-3(e1107), and vha-12(ok821) reduced the sensitivity of nematodes to Cry6Aa"].
 - No NEW necrotic-cell-death row proposed in this pass: conservative NEW policy, term choice/comparator check not done; recorded as suggested question. WormBase/UniProt both assert this role, so it is a real curation gap to adjudicate, not a knowledge gap.
 
@@ -26,4 +26,4 @@
 - Three IBA rows (GO:0004198, GO:0005737, GO:0006508), PANTHER:PTN000021568. Proteolysis IBA is self-seeded (WB:WBGene00006606); activity/cytoplasm IBAs are family-seeded and corroborated by direct assay/family description. Phylo tree not inspected in this pass; no REMOVE/MODIFY rests on a propagated row (membrane row is TAS).
 
 ## Verdict summary
-17 seeded rows: 8 ACCEPT (GO:0004198 x3, GO:0019099, GO:0031293, GO:0042001 x2, GO:0042004), 6 TOO_GENERAL (GO:0004197 x2, GO:0006508 x4), 2 KEEP_AS_NON_CORE (cytoplasm, autoprocessing), 1 MARK_AS_OVER_ANNOTATED (membrane). No NEW rows. Core: GO:0004198 calcium-dependent cysteine-type endopeptidase activity, directly involved in GO:0031293, GO:0042001, GO:0019099, GO:0042004; no core location asserted.
+17 seeded rows: 8 ACCEPT (GO:0004198 x3, GO:0019099, GO:0031293, GO:0042001 x2, GO:0042004), 2 MODIFY (GO:0004197 x2 to GO:0004198, own IDA/IMP evidence reaches the child per 2026-11-14 ruling), 4 TOO_GENERAL (GO:0006508 x4, imprecise on its own), 2 KEEP_AS_NON_CORE (cytoplasm, autoprocessing), 1 MARK_AS_OVER_ANNOTATED (membrane, REMOVE stated alternative). No NEW rows. Core: GO:0004198 calcium-dependent cysteine-type endopeptidase activity, directly involved in GO:0031293, GO:0042001, GO:0019099, GO:0042004; no core location asserted.
