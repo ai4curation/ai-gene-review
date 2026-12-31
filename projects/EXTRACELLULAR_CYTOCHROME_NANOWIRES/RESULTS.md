@@ -272,19 +272,22 @@ attachment motifs require, so a silent parser cannot be mistaken for a silent mo
 
 ```
 8E5F  PcECN  (A3MW92), Pyrobaculum calidifontis
+    motif Cys built    : all 8 present in the model
     modelled links    : 2 of 8 the motifs require covalent Cys [88, 113]; 7 axial His [30, 38, 89, 104, 116, 120, 308]
 8E5G  AvECN  (F2KMU8), Archaeoglobus veneficus
+    motif Cys built    : all 8 present in the model
     modelled links    : 6 of 8 the motifs require covalent Cys [46, 49, 81, 115, 118, 185]; 5 axial His [50, 64, 85, 119, 189]
 ```
 
-Three things follow, and they matter for reading either UniProt entry.
+Four things follow, and they matter for reading either UniProt entry.
 
 **Neither deposition links every thioether its motifs require.** 8E5F records covalent links
-for only two of its eight, Cys88 and Cys113. The eight cysteines are not missing from the
-model: reading 8E5F's `atom_site` records directly, which the script above does not report,
-its chain covers residues 24-316 and every one of 34, 37, 85, 88, 113, 115, 304 and 307 is
-built, His73 included. So the cysteines are present and unlinked, and at 3.8 Angstrom a
-depositor need not build every link: the absence of a link is not a claim that no bond exists.
+for only two of its eight, Cys88 and Cys113. The cysteines are not missing from the model:
+the `motif Cys built` line reads `atom_site` and reports all eight present in both entries,
+which is why that line sits beside the link count -- an unlinked residue and an unbuilt one
+are different claims, and `struct_conn` cannot tell them apart. So the cysteines are present
+and unlinked, and at 3.8 Angstrom a depositor need not build every link: the absence of a
+link is not a claim that no bond exists.
 
 **An inter-subunit contact cannot appear at all**, and AvECN predicts which ones are missing.
 Both asymmetric units hold one chain, so a ligand contributed across the interface has no
@@ -293,9 +296,10 @@ partner in the file to point at. 8E5G's axial list holds five histidines, 50, 64
 neighbouring subunit, and the five it keeps are the intra-subunit ligands:
 
 [source: PMID:37290436 "heme 1 is coordinated by H50 of the same subunit and H165 of the subunit above; heme 2 is coordinated by H85 of the same subunit and H32 of the subunit beneath; heme 4 is coordinated by H189 of the same subunit and H108 of the subunit beneath"]
- Three for three and five for five, so
-an absence from an axial list reflects the deposition's scope rather than its model. PcECN's
-missing His73 is the same case with one instance.
+
+Three for three and five for five, so an absence from an axial list reflects the
+deposition's scope rather than its model. PcECN's missing His73 is the same case with one
+instance.
 
 **The records do separate the two bond types, by `/ligand_part`.** The `covalent` note alone
 does not: both entries carry it on all eight heme-feature histidines as well as the six

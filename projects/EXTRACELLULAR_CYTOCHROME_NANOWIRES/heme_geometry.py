@@ -272,8 +272,10 @@ def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
     """Links to heme that the deposition models, read from `struct_conn`.
 
     UniProt's heme `BINDING` features carry `/ligand_note="covalent"` on histidines
-    as well as cysteines, so that note cannot be read as a thioether enumeration.
-    This reports what the cited deposition records instead.
+    as well as cysteines, so that note *alone* cannot be read as a thioether
+    enumeration; `/ligand_part="Fe"` is what separates the two, and it is on every
+    covalent histidine block and no covalent cysteine block in both archaeal records.
+    This reports what the cited deposition records, which is the independent count.
 
     Reads the loop header rather than fixed columns, and takes the non-heme partner
     from **either** side of each row: a `struct_conn` row may carry the protein
@@ -313,6 +315,39 @@ def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
                     j += 1
         i = j
     return {k: sorted(v, key=lambda x: x[1]) for k, v in out.items()}
+
+
+def modelled_residues(path: Path) -> set[int]:
+    """Author-numbered residues the deposition actually builds, from `atom_site`.
+
+    An unlinked residue and an unbuilt one are different claims, and `struct_conn`
+    cannot tell them apart. Reporting this beside the link count is what stops
+    "no covalent link" being read as "no cysteine there".
+    """
+    out: set[int] = set()
+    lines = path.read_text().splitlines()
+    i = 0
+    while i < len(lines):
+        if lines[i].strip() == "loop_":
+            hdr: list[str] = []
+            j = i + 1
+            while j < len(lines) and lines[j].startswith("_atom_site."):
+                hdr.append(lines[j].strip())
+                j += 1
+            if hdr and "_atom_site.auth_seq_id" in hdr:
+                col = hdr.index("_atom_site.auth_seq_id")
+                while j < len(lines) and lines[j][:1] not in ("#", "_", "") and lines[j].strip() != "loop_":
+                    f = lines[j].split()
+                    if len(f) > col:
+                        try:
+                            out.add(int(f[col]))
+                        except ValueError:
+                            pass
+                    j += 1
+            i = j
+            continue
+        i += 1
+    return out
 
 
 def expected_thioethers(motifs: list[tuple[str, int]]) -> int:
@@ -355,6 +390,19 @@ def report(entry: str, cache: Path) -> None:
         motifs = ATTACHMENT_MOTIFS.get(entry)
         want = expected_thioethers(motifs) if motifs else None
         note = f" of {want} the motifs require" if want else ""
+        if motifs:
+            built = modelled_residues(fetch(entry, cache))
+            missing = [
+                pos + i
+                for motif, pos in motifs
+                for i, ch in enumerate(motif)
+                if ch == "C" and (pos + i) not in built
+            ]
+            print(
+                "    motif Cys built    : "
+                + (f"{want - len(missing)} of {want}; absent {missing}" if missing
+                   else f"all {want} present in the model")
+            )
         print(
             f"    modelled links    : {len(cov)}{note} covalent Cys {cov or '-'}"
             f"; {len(his)} axial His {his or '-'}"
