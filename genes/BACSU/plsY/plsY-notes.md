@@ -19,27 +19,18 @@ Part of projects/LIPID_DIVIDE.md (Part B, acyltransferases that accept both enan
 ## Function: acyl-phosphate:G3P acyltransferase (first acylation)
 
 - PlsY is the GPAT of the PlsX/PlsY pathway: PlsX converts acyl-ACP to acyl-phosphate, and PlsY transfers the acyl
-  group to the sn-1 position of G3P to give LPA [PMID:17557823 "plsY (yneS)
-  (acyl-phosphate:glycerol-phosphate acyltransferase)"].
-- Acyl donor specificity in B. subtilis membranes: [PMID:17557823 "PlsY was an acylphosphate-specific
-  acyltransferase"].
-- Genetic loss of activity: [PMID:19282621 "Membrane fractions from B. subtilis cells catalyzed
-  palmitoylphosphate-dependent acylation of [14C]-labeled G3P to synthesize [14C]-labeled LPA, whereas those from
-  DeltaplsY cells did not."] and [PMID:19282621 "The results indicate unequivocally that PlsY is an acyl-phosphate
-  dependent GPAT."]
-- In vivo block: [PMID:17645809 "no phospholipids were detectable in yneS-ts cells following a shift to the
-  restrictive temperature"]; [PMID:17557823 "The inactivation of PlsY also blocked phospholipid synthesis"].
+  group to the sn-1 position of G3P to give LPA [source: PMID:17557823 "plsY (yneS) (acyl-phosphate:glycerol-phosphate acyltransferase)"].
+- Acyl donor specificity in B. subtilis membranes: [source: PMID:17557823 "PlsY was an acylphosphate-specific acyltransferase"].
+- Genetic loss of activity: [source: PMID:19282621 "Membrane fractions from B. subtilis cells catalyzed palmitoylphosphate-dependent acylation of [14C]-labeled G3P to synthesize [14C]-labeled LPA, whereas those from DeltaplsY cells did not."] and [source: PMID:19282621 "The results indicate unequivocally that PlsY is an acyl-phosphate dependent GPAT."]
+- In vivo block: [source: PMID:17645809 "no phospholipids were detectable in yneS-ts cells following a shift to the restrictive temperature"]; [source: PMID:17557823 "The inactivation of PlsY also blocked phospholipid synthesis"].
 - Essentiality: the IPTG-dependent yneS strain YNESp fails to grow when depleted, and B. subtilis has no plsB
-  [PMID:17645809 "Both plsX and yneS are essential for 1-acyl-G3P synthesis"]; [PMID:17645809 "our results
-  demonstrate in vivo that the PlsX/Y pathway is essential for the growth of bacteria lacking plsB"].
-  E. coli plsB rescues plsY repression [PMID:19282621 "growth arrests after repression of either a plsY homologue
-  or a plsX homologue were overcome by expression of E. coli plsB"].
+  [source: PMID:17645809 "Both plsX and yneS are essential for 1-acyl-G3P synthesis"]; [source: PMID:17645809 "our results demonstrate in vivo that the PlsX/Y pathway is essential for the growth of bacteria lacking plsB"].
+  E. coli plsB rescues plsY repression [source: PMID:19282621 "growth arrests after repression of either a plsY homologue or a plsX homologue were overcome by expression of E. coli plsB"].
 - G3P is a physiologically limiting substrate in vivo: the yneS-ts phenotype is suppressed by raising intracellular
-  G3P (glpD loss, or G3P/glycerol in the medium) [PMID:17645809 "supplementation of the growth medium (LB) with
-  0.1% (w/v) G3P, or glycerol, complemented the yneS-ts phenotype"]. This is the only in vivo substrate evidence for
+  G3P (glpD loss, or G3P/glycerol in the medium) [source: PMID:17645809 "supplementation of the growth medium (LB) with 0.1% (w/v) G3P, or glycerol, complemented the yneS-ts phenotype"]. This is the only in vivo substrate evidence for
   either enantiomer, and it concerns G3P.
 - Regulation: inhibited by acyl-CoA (UniProt, ECO:0000269 PMID:17557823). Two-hybrid suggests PlsX–PlsY
-  association [PMID:19282621 "Two-hybrid examinations suggested that PlsY is associated with PlsX"] — not used for a
+  association [source: PMID:19282621 "Two-hybrid examinations suggested that PlsY is associated with PlsX"] — not used for a
   GO term (protein-binding policy).
 
 ## Location
@@ -51,26 +42,18 @@ Part of projects/LIPID_DIVIDE.md (Part B, acyltransferases that accept both enan
 
 ## Stereochemistry (the lipid-divide question)
 
-- In vitro, detergent: BsPlsY and EcPlsY acylate G1P and G3P at similar levels [PMID:42286214 "Remarkably, the
-  addition of glycerol 3-phosphate, as well as glycerol 1-phosphate, resulted in the substantial production of
-  LPA, with only minor differences in quantities over time."; "it appears there is no major preference of either
-  PlsY enzyme for G3P/G1P as substrate"].
+- In vitro, detergent: BsPlsY and EcPlsY acylate G1P and G3P at similar levels [source: PMID:42286214 "Remarkably, the addition of glycerol 3-phosphate, as well as glycerol 1-phosphate, resulted in the substantial production of LPA, with only minor differences in quantities over time."] [source: PMID:42286214 "it appears there is no major preference of either PlsY enzyme for G3P/G1P as substrate"].
 - In vitro, liposome-reconstituted (closer to native): G3P clearly preferred, and more so for the Bacillus enzyme
-  [PMID:42286214 "However, the levels of (R)-LPA (containing a G3P lipid backbone) were significantly higher
-  compared to the levels of (S)-LPA, a difference that was not observed for the enzyme in detergent"; for EcPlsY
-  "Again, the levels of produced (R)-LPA were significantly higher than (S)-LPA, but to a much lesser extent as for
-  the Bacillus enzyme."]. No kinetic constants were measured [PMID:42286214 "proper kinetic analysis is required"].
+  [source: PMID:42286214 "However, the levels of (R)-LPA (containing a G3P lipid backbone) were significantly higher compared to the levels of (S)-LPA, a difference that was not observed for the enzyme in detergent"] [source: PMID:42286214 "Again, the levels of produced (R)-LPA were significantly higher than (S)-LPA, but to a much lesser extent as for the Bacillus enzyme."] (for EcPlsY). No kinetic constants were measured [source: PMID:42286214 "proper kinetic analysis is required"].
 - In vivo observation (Řezanka lab only): G1P and G3P detected in B. subtilis and other Gram-positives, and "the
   presence of both enantiomers in the glycerol backbone of some molecular species of PG was revealed"
   [PMID:35767906]. The 4:1 G3P:G1P ratio in that abstract refers to the glycerol phosphates detected, not explicitly
   to the PG backbone; Rieche summarise it as 4:1 to 3:1 for membrane backbones. Abstract only; method details (and
   whether headgroup glycerol was excluded — PG's headgroup glycerol is itself sn-1-linked) could not be checked
   beyond "enzymatic cleavage by phospholipase C". Not independently replicated by another group.
-- Inference by Rieche: [PMID:42286214 "As in this microorganism, PlsY is its sole GPAT, the observed in vivo
-  heterochirality is in line with our in vitro observations."]. "In line with" is not a demonstration.
+- Inference by Rieche: [source: PMID:42286214 "As in this microorganism, PlsY is its sole GPAT, the observed in vivo heterochirality is in line with our in vitro observations."]. "In line with" is not a demonstration.
 - G1P source: B. subtilis AraM/EgsA is the only known G1PDH; it supplies G1P for heptaprenylglyceryl phosphate (PcrB).
-  Rieche note G1P biosynthesis routes are incompletely known [PMID:42286214 "At present, there is no other mechanism
-  of G1P biosynthesis known"]. No araM knockout or overexpression has been tested for PG backbone chirality.
+  Rieche note G1P biosynthesis routes are incompletely known [source: PMID:42286214 "At present, there is no other mechanism of G1P biosynthesis known"]. No araM knockout or overexpression has been tested for PG backbone chirality.
 
 ### Judgement (in vivo vs promiscuity)
 
