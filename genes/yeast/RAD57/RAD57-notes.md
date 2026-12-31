@@ -178,7 +178,7 @@ PTHR22942), so the two reviews quote different trees even though the biology is 
 | GO:0042275 error-free postreplication repair | ACCEPT | Second arm, established by epistasis and the Csm2-Rad55 contact |
 | GO:1903112 positive regulation of SSB repair via HR | MODIFY → GO:1905168 | Everything measured in the cited paper is double-strand breaks |
 | GO:0000722 telomere maintenance via recombination | KEEP_AS_NON_CORE | Real, but the same mediator activity in a telomeric context |
-| GO:0120230 recombinase activator activity | NEW (`contributes_to`) | GOA gives this gene no molecular function that says what it does |
+| GO:0140619 DNA strand exchange activator activity | NEW (`contributes_to`) | GOA gives this gene no molecular function that says what it does; taken over the sibling GO:0120230 because strand exchange is what the assays measure |
 
 The comparator check behind the GO:0042148 call (QuickGO, *S. cerevisiae*, term plus descendants):
 RAD51, DMC1 and SNF2 carry it; RAD52, RAD54, RDH54, the Shu subunits and RAD55 — every mediator —
