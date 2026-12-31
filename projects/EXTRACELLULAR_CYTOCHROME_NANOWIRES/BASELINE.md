@@ -271,7 +271,10 @@ changes.
 | `--min-hemes 4` | **0** | **MISS** |
 | `--min-hemes 3` | **1** | PASS |
 
-At a floor of 4 the screen does not merely rank the answer badly, it returns nothing at all
+This table was measured with the **old pattern set**, before `CXCH` was added; with `CXCH` a
+floor of 4 finds the PcECN too, and the floor of 3 is kept as the conservative setting rather
+than as a requirement (see the `CXCH` section below). As measured then, a floor of 4 did not
+merely rank the answer badly, it returned nothing at all
 from a proteome that demonstrably contains an ECN. At a floor of 3 it returns **one
 candidate, and that candidate is the PcECN** — 2,151 proteins to 1.
 

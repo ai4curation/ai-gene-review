@@ -23,7 +23,7 @@ Two of the opening conditions were later measured to be wrong:
 
   * a floor of four heme motifs lost the P. calidifontis filament, which the paper scores
     at three canonical CXXCH motifs. The default floor is therefore 3. The stated cause was
-    wrong: its fourth heme uses a CXCH, which the pattern set now includes, and with it a
+    wrong: its heme 3 uses a CXCH, which the pattern set now includes, and with it a
     floor of 4 finds the filament too. 3 is kept as the conservative setting.
   * the signal-peptide requirement cost a real positive and excluded no known negative.
     It is still ON by default, so that the funnel documented in BASELINE.md reproduces

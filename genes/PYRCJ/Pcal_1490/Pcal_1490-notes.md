@@ -44,11 +44,22 @@ floor.
   [PMID:37290436 "PcECN appear to be glycosylated"].
 
 ### The three-motif, four-heme mismatch
-The entry carries only **three** canonical CXXCH motifs but binds four hemes; the fourth is completed
-across the subunit interface and is visible only in the assembled polymer. This is not a curiosity:
-it is why the nanowire project's sequence screen uses a floor of three heme motifs. At a floor of four
-the screen returns **nothing at all** from this proteome, which demonstrably contains an ECN; at three
-it returns exactly one candidate, and that candidate is this protein.
+The entry carries only **three** canonical CXXCH motifs but binds four hemes. The one left over is
+**heme 3** in both the paper's numbering and UniProt's `ligand_label` grouping — not "the fourth",
+which is a different, canonically attached heme (`CFNCH` at 304–308). It is attached by a shorter
+`CXCH` at 113–116, and that attachment is **intra-subunit**, through Cys113 and Cys115; what the
+assembled polymer supplies is its distal axial ligand, His73 of the neighbour. All four hemes are
+resolved in the filament map.
+
+The screen's floor of three motifs is kept as the conservative setting, and with `CXCH` in the
+pattern set a floor of four finds this protein too.
+
+> **Corrected 2026-12-31.** This section previously said the heme "is visible only in the assembled
+> polymer" and that at a floor of four "the screen returns **nothing at all** from this proteome".
+> Both were wrong and both had already been retired in `BASELINE.md`, the project page and the
+> screen's own docstring; this file was not swept. The visibility claim overstates the paper — the
+> polymer supplies a ligand, not visibility — and the floor-of-four behaviour changed when `CXCH`
+> was added to the pattern set.
 
 ### What is *not* established
 No conductivity, no acceptor, no mutant. The discovering authors say so themselves
