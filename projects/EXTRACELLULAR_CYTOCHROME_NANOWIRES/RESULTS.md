@@ -302,7 +302,7 @@ three of this entry's four labels pair a same-subunit histidine with a cross-sub
 (32 with 85, 108 with 189, 50 with 165). So all five rest on the paper, three named directly
 and two by elimination:
 
-[source: PMID:37290436 "heme 1 is coordinated by H50 of the same subunit and H165 of the subunit above; heme 2 is coordinated by H85 of the same subunit and H32 of the subunit beneath; heme 4 is coordinated by H189 of the same subunit and H108 of the subunit beneath"]
+[source: PMID:37290436 "three out of four hemes in every AvECN subunit are coordinated by residues from two adjacent subunits: heme 1 is coordinated by H50 of the same subunit and H165 of the subunit above; heme 2 is coordinated by H85 of the same subunit and H32 of the subunit beneath; heme 4 is coordinated by H189 of the same subunit and H108 of the subunit beneath"]
 
 Three for three on the omitted and five for five on the kept, so an absence from
 an axial list reflects the deposition's scope rather than its model. PcECN's missing His73 is the same case with one
