@@ -466,6 +466,24 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#propagated-rows-file-against-the-record-that-holds-the-defect" class="md-nav__link">
+    <span class="md-ellipsis">
+      Propagated rows: file against the record that holds the defect
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-may-name-a-candidate-correction" class="md-nav__link">
+    <span class="md-ellipsis">
+      CHECK may name a candidate correction
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#generating-reports" class="md-nav__link">
     <span class="md-ellipsis">
       Generating reports
@@ -937,6 +955,24 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#propagated-rows-file-against-the-record-that-holds-the-defect" class="md-nav__link">
+    <span class="md-ellipsis">
+      Propagated rows: file against the record that holds the defect
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-may-name-a-candidate-correction" class="md-nav__link">
+    <span class="md-ellipsis">
+      CHECK may name a candidate correction
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#generating-reports" class="md-nav__link">
     <span class="md-ellipsis">
       Generating reports
@@ -999,8 +1035,12 @@ should fix, in a form from which a report to that resource can be generated.</p>
 <h2 id="where-it-goes">Where it goes</h2>
 <ul>
 <li>Gene reviews: <code>existing_annotations[].review.source_defects</code>. The defective
-  record is the GOA/MOD row described by the enclosing annotation, so <code>record</code>
-  is usually left unset.</li>
+  record is usually the GOA/MOD row described by the enclosing annotation, so
+  <code>record</code> is usually left unset. When the defect is in a <em>different</em> record,
+  set <code>record</code> to it: usually a propagated row's donor (see "Propagated rows"
+  below), sometimes another record the row leans on, such as an InterPro entry
+  (<code>InterPro:IPR025703</code>), a UniProt comment (<code>UniProtKB:P50870</code>) or a GO-CAM
+  activity (<code>gomodel:.../...</code>).</li>
 <li>GO-CAM reviews: <code>activity_reviews[].source_defects</code>. Set <code>record</code> to the
   activity id.</li>
 <li>Functional isoforms: <code>functional_isoforms[].source_defects</code>, for a defect in
@@ -1053,7 +1093,7 @@ should fix, in a form from which a report to that resource can be generated.</p>
 <tr>
 <td><code>record</code></td>
 <td>no</td>
-<td>Id of the defective record when it is not the enclosing annotation.</td>
+<td>Id of the defective record when it is not the enclosing annotation. When it is set, <code>requested_change</code> describes what should happen to <strong>that</strong> record, not to the enclosing row.</td>
 </tr>
 <tr>
 <td><code>slot</code></td>
@@ -1063,7 +1103,7 @@ should fix, in a form from which a report to that resource can be generated.</p>
 <tr>
 <td><code>requested_change</code></td>
 <td>no</td>
-<td><code>REPOINT</code> (replace with <code>corrected_value</code>), <code>DELETE_VALUE</code> (drop the value, keep the record), <code>DELETE_ROW</code>, <code>ADD</code> (add <code>corrected_value</code>, which the record lacks), or <code>CHECK</code> (the right change depends on information we could not see; the explanation gives the alternatives).</td>
+<td><code>REPOINT</code> (replace with <code>corrected_value</code>), <code>DELETE_VALUE</code> (drop the value, keep the record), <code>DELETE_ROW</code>, <code>ADD</code> (add <code>corrected_value</code>, which the record lacks), or <code>CHECK</code> (the right change depends on information we could not see; the explanation gives the alternatives, and <code>corrected_value</code> may name a candidate direction — see below).</td>
 </tr>
 <tr>
 <td><code>asserted_value</code></td>
@@ -1144,6 +1184,42 @@ entries do. The functional isoform maps to those sequences (<code>REFSEQ_PROTEIN
 entry does not contain. When a paper only <em>numbers</em> residues on a non-displayed
 isoform, nothing in UniProt is wrong: record that with <code>residue_mappings</code> on
 the finding instead (see <code>CLAUDE.md</code>, Isoform and Negation Tracking).</p>
+<h2 id="propagated-rows-file-against-the-record-that-holds-the-defect">Propagated rows: file against the record that holds the defect</h2>
+<p>A row under review is often a transfer — ISO, IEA from Ensembl Compara, ISS, IBA —
+and the error is then in the record it was transferred <em>from</em>, not in the row in
+front of you. Fixing the donor removes every row transferred from it, so that is
+where the report should go:</p>
+<ul>
+<li>Set <code>resource</code> to the group that <strong>holds the defective record</strong> and <code>record</code> to
+  that record (the donor gene, e.g. <code>MGI:MGI:87983</code> or <code>RGD:2248</code>), not to the group
+  that ran the transfer. <code>requested_change</code> then describes what should happen to the
+  donor's row; the enclosing row follows from it, and the explanation should say so.</li>
+<li>When the donor is sound and only the transfer is wrong, the defect belongs to the
+  transferring group, with <code>record</code> unset.</li>
+<li>When the transfer has no current donor — the donor annotation is already gone —
+  it is an orphan: file <code>DELETE_ROW</code> against the transferring group, again with
+  <code>record</code> unset, since the enclosing row identifies itself.</li>
+</ul>
+<p>Human <code>ALPL</code> and rat <code>Alpl</code> both file <code>GO:0140928</code> against <code>MGI:MGI:87983</code> this way.
+About a third of the gene-review defects in the corpus set <code>record</code> (1949 of 5901 at
+the time of writing), so this is the established minority case rather than an
+exception.</p>
+<p><strong>Open:</strong> when the propagating group and the group that would fix it differ — a
+TreeGrafter row (<code>GO_REF:0000118</code>) whose remedy is a PAINT edit at a PAINT node —
+"the holder of the defective record" picks out two different groups. Name both nodes
+in the <code>explanation</code> so the reader lands in the right place whichever report carries
+it, and prefer <code>CHECK</code>, which commits to no specific edit. This is not settled.</p>
+<h2 id="check-may-name-a-candidate-correction"><code>CHECK</code> may name a candidate correction</h2>
+<p><code>CHECK</code> means the right change depends on something the reviewer could not see, but it
+may still carry <code>corrected_value</code>: read as "if the check confirms the problem, this is
+the direction". 920 of the 3233 <code>CHECK</code> defects in gene reviews do this. Use it when
+you have a specific replacement in mind and <code>REPOINT</code> would overstate your confidence.</p>
+<p><strong>State the candidate in <code>explanation</code> as well.</strong> <code>_describe_change</code> in
+<code>export_source_defects.py</code> renders a <code>CHECK</code> row as "check <asserted> (alternatives in
+the explanation)" and does not interpolate <code>corrected_value</code>, so a candidate recorded
+only in that field reaches the TSV but never the Markdown report sent to the resource.
+Until the exporter is taught to append it, the <code>explanation</code> is the only place the
+reader will see it.</p>
 <h2 id="generating-reports">Generating reports</h2>
 <pre><code class="language-bash">just export-source-defects
 </code></pre>
