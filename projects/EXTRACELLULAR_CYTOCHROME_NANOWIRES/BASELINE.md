@@ -390,7 +390,11 @@ checked rather than taken from this table. The three carrying no note are R234, 
 arginine, tryptophan and lysine, so not ligating residues; heme 3 has none.
 
 The sequence at 113 reads `C-A-C-H`: a **`CXCH`**, one residue shorter than canonical, whose
-histidine is exactly the proximal ligand the paper names.
+histidine is one of the two the paper names as coordinating this heme. Reading it as the
+*proximal* ligand, rather than His73 from the next subunit, is this project's inference from the
+motif geometry and not something either source states: the paper uses neither word, and the record
+annotates His73 and His116 with the same two notes apiece. The attachment claim does not rest on
+it, since both cysteines are intra-subunit.
 
 **Read the `covalent` note carefully, because on its own it proves nothing.** Of the positions
 appearing in this record's heme `BINDING` features, every one of the eight histidines (30, 38,
