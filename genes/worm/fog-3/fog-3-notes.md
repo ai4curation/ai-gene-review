@@ -19,3 +19,6 @@
 ## Open / incomplete
 - PANTHER phylo not run: `.cache/panther_release` is absent in this shared checkout and was not re-downloaded. The `GO:0003714` IBA REMOVE therefore carries a `missing_tree_evidence` warning; run `just phylo worm fog-3` and quote the row summary (checking seeds/self-seeding and whether the node carries both signs) before finalizing.
 - Whether repression is via deadenylation/decay, translational repression, or both in vivo, and which effectors the multimer recruits, is unresolved.
+
+## Phylo update 2026-12-31
+- PANTHER 19.0 cache restored and `just phylo worm fog-3` run; `fog-3-phylo.yaml` added (PTHR17537, 4 IBA rows). GO:0003714 single mouse seed MGI:1349721 sits 11 steps below the Bilateria family root, fog-3 not self-seeded and outside the seed clade; REMOVE retained, classification now over-deep node/family term-scoping rather than provisional. GO:0010468 MODIFY summary also quoted (vertebrate-only seeds, fog-3 outside clade; sign from worm evidence). Nucleus/cytoplasm rows are self-seeded. No both-signs IBA conflict. Verdicts unchanged.
