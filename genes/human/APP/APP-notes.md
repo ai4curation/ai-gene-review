@@ -127,3 +127,29 @@ is a disease phenotype, separate from a normal molecular function.
   term, evidence, reference, qualifier, negation and interacting partners.
   The calreticulin association [PMID:23585889] covers both the precursor
   accession and the amyloid-beta 40 chain. Superseded records are retired.
+
+## 2026-12-31 Pairwise binding evidence
+
+The earlier exclusion of generic binding from the functional summary does
+not settle individual interaction annotations. Of 465 current binding
+contexts, 407 retain non-core binding, 10 have a more specific replacement
+and 48 remain undecided. A physical association in an assay may involve a
+fragment and need not imply a physiological role for intact APP.
+
+I checked [IntAct MITAB records](https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/identifier%3AP05067?format=tab27)
+by subject accession, PMID and exact partner, including isoforms. The
+amyloid-beta 40 chain has its own accession P05067-PRO_0000000093. The
+IntAct identifiers in the review locate individual assays. Publication titles
+and abstracts provide context for screens and cannot identify every pair.
+
+All 335 partners from PMID:32814053 have validated two-hybrid records
+(MI:1356). Table S2 and the IntAct construct features distinguish interactions
+affected by substitutions at positions 670–671. Three pairs show interaction
+only in the gain-of-binding records. Their unqualified annotations remain
+open. Multiple stages of the screen count as one line of evidence.
+Coisolation, proximity and cleavage alone also leave binding unresolved
+unless independent evidence supports the same pair.
+
+The inherited antimicrobial quotations concern longer peptides. They
+provide context for the P3(40) questions. Likewise, the apoE passage in
+PMID:9211985 leaves the apoA-I interaction unresolved.
