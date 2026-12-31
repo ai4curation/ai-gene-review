@@ -24,8 +24,8 @@
 2. **Root Organelle Policy (`GO:0005794` Golgi apparatus)**:
    - Retained as `KEEP_AS_NON_CORE` (`IDA` from `PMID:21994944`) per `projects/ORGANELLES.md`: newly synthesized pro-GDNF transits through the Golgi apparatus / trans-Golgi network where SorLA sorts it into regulated secretory vesicles en route to its active extracellular destination (`GO:0005576`).
 
-3. **Erroneous Nuclear / Post-Transcriptional Annotations from `PMID:12358785` (`REMOVE`)**:
-   - Xiao et al. 2002 (`PMID:12358785`) treated human `TGW` neuroblastoma cells with extracellular `GDNF` and observed `RET`-dependent elevation of tyrosine hydroxylase (`TH`) promoter transcription and `TH` mRNA half-life (`"GDNF-induced TH expression was only observed in the cells possessing Ret protein"`). `BHF-UCL` erroneously annotated secreted `GDNF` itself with `GO:0045944` (`positive regulation of transcription by RNA polymerase II`, `IDA`) and `GO:0048255` (`mRNA stabilization`, `IDA`), as well as `TAS` rows on `GO:0008344` (`adult locomotory behavior`) and `GO:0033603` (`positive regulation of dopamine secretion`) that were never assayed in `PMID:12358785`. `GO:0045944` and `GO:0048255` are `REMOVE`d (with upstream `source_defects`), and the unassayed `TAS` extrapolations `GO:0008344` and `GO:0033603` are `MARK_AS_OVER_ANNOTATED` / `REMOVE`d.
+3. **Nuclear / Post-Transcriptional Annotations from `PMID:12358785` (`REMOVE`)** *(this heading said "Erroneous"; see the 2026-12-31 follow-up below, which withdraws that framing)*:
+   - Xiao et al. 2002 (`PMID:12358785`) treated human `TGW` neuroblastoma cells with extracellular `GDNF` and observed `RET`-dependent elevation of tyrosine hydroxylase (`TH`) promoter transcription and `TH` mRNA half-life (`"GDNF-induced TH expression was only observed in the cells possessing Ret protein"`). `BHF-UCL` annotated secreted `GDNF` itself with `GO:0045944` (`positive regulation of transcription by RNA polymerase II`, `IDA`) and `GO:0048255` (`mRNA stabilization`, `IDA`), as well as `TAS` rows on `GO:0008344` (`adult locomotory behavior`) and `GO:0033603` (`positive regulation of dopamine secretion`) that were never assayed in `PMID:12358785`. `GO:0045944` and `GO:0048255` are `REMOVE`d (with upstream `source_defects`), and the unassayed `TAS` extrapolations `GO:0008344` and `GO:0033603` are `MARK_AS_OVER_ANNOTATED` / `REMOVE`d.
 
 ## Audit of `GDNF-deep-research-affinage.md`
 
@@ -34,3 +34,63 @@
   1. **Uncritical elevation of single-study `ALK5`/`Smad2/3` claim (`OVERSTATED_EVIDENCE` / `MISSING_CONTEXT`)**: Presents a single hepatic stellate cell report of direct `GDNF`-`ALK5`/`TGFBR1` binding without `GFRalpha1` or `TGFBR2` as settled canon in `Current model` and `partners` (`ALK5`), without noting that GFLs structurally diverge from canonical TGF-beta receptor-binding surfaces and lack `TGFBR2` recruitment (`PMID:25242331`).
   2. **Major literature omissions (`MISSING_STATEMENT`)**: Omits the foundational discovery and cloning of `GDNF` (Lin et al. 1993, `PMID:8493557`), cryo-EM/EM structural determination of the human `GDNF`/`GFRA1`/`RET` ternary complex (`PMID:25242331`, `PMID:31535977`), and syndecan-3 (`SDC3`) heparan sulfate receptor binding (`PMID:21200028`).
   3. **Faulty `goslim_generic` GO grounding (`WRONG_STATEMENT`)**: Assigns `GO:0098631` (`cell adhesion mediator activity` — membrane-anchored `GFRalpha1` is the trans-homophilic cell adhesion molecule induced by soluble `GDNF`), `GO:0098772` (`molecular function regulator activity`), and `GO:0005886` (`plasma membrane`) instead of `GO:0008083` (`growth factor activity`) in `GO:0005576` (`extracellular region`). None of Affinage's GO terms are imported.
+
+## Re-review of the `PMID:12358785` rows (2026-12-31)
+
+Follow-up to the DANRE sweep (PR #10439), where the sibling `ISS` rows on zebrafish `gdnf`
+were reviewed and the argument used here was found wanting. Actions on the two `IDA` rows
+are unchanged; the reasoning behind them is rebuilt, and the two `TAS` rows move to
+`UNDECIDED`.
+
+- **The retracted argument.** Both `IDA` reasons rested on "secreted extracellular GDNF does
+  not enter the nucleus to regulate RNA polymerase II or bind cytoplasmic mRNA", i.e. that a
+  secreted ligand cannot carry such a term. That proves too much. Queried by term id, human
+  `TGFB1` carries 3 `GO:0045944` rows, `BMP2` 7 and `VEGFA` 4 — fourteen between them, almost
+  all `involved_in` with `IDA`, `IMP` or `IGI` from independent papers. GO's practice does
+  annotate secreted ligands to transcription-regulation terms, so these rows follow a
+  consortium convention rather than being curation errors, and the words "erroneous" and
+  "conflating" are withdrawn from both rows and from the heading above.
+- **What carries the removals instead.** The participation test
+  (`CLAUDE.md`, "Do not add what curators deliberately declined to add"): positive regulation
+  of Pol II transcription is work done by the transcription machinery and the factors acting
+  on it, and mRNA stabilization is work done by the RNA-binding proteins that hold the
+  transcript. GDNF does neither; its own activity is receptor binding at the cell surface.
+  The curated family review for `PTHR12173` scopes both terms `NOT_APPLICABLE` for every GFL
+  member and names the human rows explicitly, so the `CONFIRMED` confidence on the
+  `GO:0045944` defect now says in the file that it tracks that adjudication rather than an
+  independent reading of the term.
+- **The donor evidence is genuinely transcriptional.** Worth recording so no one re-reads this
+  as a curator mistaking a signalling result for a transcriptional one: actinomycin D prevented
+  the induction of TH mRNA and GDNF raised TH promoter activity [PMID:12358785 "GDNF
+  significantly enhances the transcription rate of the TH gene as actinomycin D prevented the
+  induction of TH mRNA and GDNF increased the activity of the TH promoter."]. The quote on both
+  rows was previously the RET-dependency sentence, which supports the mechanism but not the
+  removal; each row now quotes the measurement it concerns.
+- **`GO:0048255` stands on its own evidence, not only on the family scoping.** The paper
+  attributes the effect to a strengthened mRNA/protein interaction, i.e. to the RNA-binding
+  protein, and calls it weak [PMID:12358785 "In addition, GDNF exerts a relatively weak but
+  significant effect on the stability of TH mRNA, because GDNF delayed the degradation of TH
+  mRNA and strengthened a special TH mRNA/protein interaction known to be relevant with TH mRNA
+  stability."]. A claim relayed during the PR review, that no consortium convention annotates
+  extracellular ligands to mRNA stabilization, is *nearly* but not strictly right and was
+  checked here: of 96 human annotations to the term, nearly all are RNA-binding proteins
+  (`ELAVL1`, `FUS`, `YBX1`, `PABPC1`, `LARP1`, the `TENT5` family), and one other secreted
+  factor, `VIP`, carries it by `ISS`.
+- **The two `TAS` rows: `MARK_AS_OVER_ANNOTATED` -> `UNDECIDED`.** Their reasons faulted the
+  paper for not assaying locomotion or dopamine secretion. `CLAUDE.md` names that as the wrong
+  objection to a `TAS`, which needs only an author statement and may rest on the discussion;
+  the cached record for `PMID:12358785` is abstract-only (`full_text_available: false`), so the
+  statement the curator read cannot be checked. Each row now carries a `full_text_request`
+  (`FIND_SUPPORT`) naming what to look for.
+- **`GO:0033603` is also a term mismatch, filed as a query not an error.** The abstract's
+  closing statement is about dopamine *biosynthesis* through TH [PMID:12358785 "Thus, GDNF
+  exerts its neurotrophic role not only in promoting cells survival, but also in affecting
+  dopamine biosynthesis."], while the term sits under dopamine secretion, whose human
+  annotations are mostly receptors, channels and the vesicle protein `SYT1`. `GO:1903181`
+  (positive regulation of dopamine biosynthetic process) is what that statement would support,
+  but it carries only two human annotations, both intracellular proteins, so it is recorded as
+  a candidate and not proposed as a replacement. The defect is `SUSPECTED` / `CHECK`.
+- **Not changed.** The three bare `GO:0005515` removals (protein-binding policy), the two
+  `MODIFY` refinements (`GO:0005102` -> `GO:0030116`, `GO:0043066` -> `GO:0043524`), and
+  `GO:0010468` `MARK_AS_OVER_ANNOTATED` all survive review. `GO:0010468` rests on the same
+  participation reading as `GO:0045944` and is consistent with it.
