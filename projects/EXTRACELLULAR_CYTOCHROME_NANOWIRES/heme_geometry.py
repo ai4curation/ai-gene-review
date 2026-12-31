@@ -107,19 +107,23 @@ def fetch(entry: str, cache: Path) -> Path:
     return path
 
 
-def iron_sites(path: Path) -> list[tuple[str, str, float, float, float]]:
-    """(chain, residue, x, y, z) for every heme iron in an mmCIF file."""
-    sites: list[tuple[str, str, float, float, float]] = []
+def atom_site_rows(path: Path):
+    """Yield `(cols, fields)` for each `atom_site` row: the module's one mmCIF walker.
+
+    `iron_sites()` and `modelled_residues()` both need it, and two hand-rolled
+    scanners in one module is how they drift apart.
+    """
     order: list[str] = []
     cols: dict[str, int] = {}
     in_loop = False
+    seen = False
     for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
         if line.startswith("_atom_site."):
             order.append(line.strip().split(".", 1)[1])
             in_loop = True
             continue
         if in_loop and (line.startswith("#") or line.startswith("loop_")):
-            if sites or cols:
+            if seen or cols:
                 break
             in_loop = False
             order = []
@@ -130,23 +134,29 @@ def iron_sites(path: Path) -> list[tuple[str, str, float, float, float]]:
             fields = line.split()
             if len(fields) < len(order):
                 continue
-            if (
-                fields[cols["label_comp_id"]] in HEME_COMPS
-                and fields[cols["label_atom_id"]] == "FE"
-            ):
-                chain_key = (
-                    "auth_asym_id" if "auth_asym_id" in cols else "label_asym_id"
+            seen = True
+            yield cols, fields
+
+
+def iron_sites(path: Path) -> list[tuple[str, str, float, float, float]]:
+    """(chain, residue, x, y, z) for every heme iron in an mmCIF file."""
+    sites: list[tuple[str, str, float, float, float]] = []
+    for cols, fields in atom_site_rows(path):
+        if (
+            fields[cols["label_comp_id"]] in HEME_COMPS
+            and fields[cols["label_atom_id"]] == "FE"
+        ):
+            chain_key = "auth_asym_id" if "auth_asym_id" in cols else "label_asym_id"
+            resid_key = "auth_seq_id" if "auth_seq_id" in cols else "label_seq_id"
+            sites.append(
+                (
+                    fields[cols[chain_key]],
+                    fields[cols[resid_key]],
+                    float(fields[cols["Cartn_x"]]),
+                    float(fields[cols["Cartn_y"]]),
+                    float(fields[cols["Cartn_z"]]),
                 )
-                resid_key = "auth_seq_id" if "auth_seq_id" in cols else "label_seq_id"
-                sites.append(
-                    (
-                        fields[cols[chain_key]],
-                        fields[cols[resid_key]],
-                        float(fields[cols["Cartn_x"]]),
-                        float(fields[cols["Cartn_y"]]),
-                        float(fields[cols["Cartn_z"]]),
-                    )
-                )
+            )
     return sites
 
 
@@ -323,38 +333,22 @@ def modelled_residues(path: Path) -> dict[int, str]:
     An unlinked residue and an unbuilt one are different claims, and `struct_conn`
     cannot tell them apart, so the caller needs to know what is actually there.
 
-    Records the residue *name* and not just the number, and reads only `ATOM` rows,
-    because a bare number test cannot fail in the one way that matters: author
-    numbering that disagrees with the UniProt sequence would still find every
-    position somewhere in `atom_site` -- on a heme, a ligand or a water -- and
-    report a confident, wrong "present".
+    Records the residue *name*, not just the number, and reads only `ATOM` rows: a
+    bare number test cannot fail in the one way that matters, since author numbering
+    that disagreed with the UniProt sequence would still find every position
+    somewhere in `atom_site` -- on a heme, a ligand or a water -- and report a
+    confident, wrong "present".
     """
     out: dict[int, str] = {}
-    lines = path.read_text().splitlines()
-    i = 0
-    while i < len(lines):
-        if lines[i].strip() == "loop_":
-            hdr: list[str] = []
-            j = i + 1
-            while j < len(lines) and lines[j].startswith("_atom_site."):
-                hdr.append(lines[j].strip())
-                j += 1
-            need = ("_atom_site.auth_seq_id", "_atom_site.label_comp_id", "_atom_site.group_PDB")
-            if hdr and all(n in hdr for n in need):
-                seq_c = hdr.index("_atom_site.auth_seq_id")
-                comp_c = hdr.index("_atom_site.label_comp_id")
-                grp_c = hdr.index("_atom_site.group_PDB")
-                while j < len(lines) and lines[j][:1] not in ("#", "_", "") and lines[j].strip() != "loop_":
-                    f = lines[j].split()
-                    if len(f) > max(seq_c, comp_c, grp_c) and f[grp_c] == "ATOM":
-                        try:
-                            out[int(f[seq_c])] = f[comp_c]
-                        except ValueError:
-                            pass
-                    j += 1
-            i = j
+    for cols, fields in atom_site_rows(path):
+        if "auth_seq_id" not in cols or "label_comp_id" not in cols:
+            break
+        if cols.get("group_PDB") is not None and fields[cols["group_PDB"]] != "ATOM":
             continue
-        i += 1
+        try:
+            out[int(fields[cols["auth_seq_id"]])] = fields[cols["label_comp_id"]]
+        except ValueError:
+            continue
     return out
 
 
