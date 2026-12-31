@@ -121,3 +121,11 @@ WWTR1 shares the transcriptional output and the MSC rescue phenotype. Its IGI an
 the kindlin-2 partner, whereas the YAP1 study also tested YAP1-specific loss. TEAD-dependent
 transcription is represented in the Hippo module. The AFM result concerns YAP localization and
 does not establish that force activates LATS1/2 or that YAP detects the initial stimulus.
+
+## Endothelial responses to fluid shear
+
+Li et al. applied oscillatory shear to human umbilical vein endothelial cells. YAP accumulated in nuclei. ATN161 prevented both that redistribution and the shear-dependent Tyr357 phosphorylation. The IDA for GO:0097706 rests on direct assays of YAP in the exposed cells [PMID:30629551]. Wang et al. found that active YAP was sufficient for endothelial proliferation and inflammation, whereas their loss experiment tested both YAP and TAZ [PMID:27671657].
+
+Xu et al. detected increased YAP Ser127 phosphorylation and reduced nuclear staining under laminar flow compared with static culture. YAP depletion and laminar flow each lowered CCNA1 and CCL2 expression in separate assays [PMID:27295628]. Nakajima et al. reported laminar flow-induced nuclear import and transcription in cultured human endothelial cells. Their evidence for vessel stability comes from mutant zebrafish [PMID:28350986]. GO:0097700 captures participation across both human studies. The direction of the response depends on the conditions tested.
+
+QuickGO exact-term checks on 2026-12-31 found neither endothelial term on human YAP1 (P46937), its paralog WWTR1 (Q9GZV5), or its transcription factor partner TEAD1 (P28347). ABL1 and PTK2 carry GO:0097706 by TAS from Reactome R-HSA-9860927. AKT1 and PDPK1 carry GO:0097700 by TAS from Reactome R-HSA-9856530. Each pair reflects one pathway source. Both terms descend from GO:0097699, have no stricter is_a/part_of descendants, and describe distinct waveforms. The existing GO:0071260 proposal concerns force on nuclei and substrate stiffness. The indexed human YAP1 GO-CAMs describe Hippo signaling and cell-specific transcription in other settings. These endothelial results describe a context for YAP1 coactivation.
