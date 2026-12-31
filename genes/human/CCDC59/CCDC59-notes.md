@@ -1,0 +1,21 @@
+# Human CCDC59 (TAP26, BR22)
+
+## Pulmonary transcription
+
+Yang and colleagues isolated BR22 from a human lung cDNA library and showed that it associates with thyroid transcription factor-1 (NKX2-1, P43699). A cotransfected human SFTPB promoter responded to the combination. In H441 cells TAP26 enhanced both SFTPB and SFTPC reporter activity. ChIP placed it in the two promoter complexes, and the SFTPC reporter depended on adjacent NKX2-1 sites. In murine MLE12 cells only SFTPB showed an additional response. The evidence supports transcription coactivation and binding to a polymerase II transcription factor. It leaves intrinsic sequence-specific DNA recognition by CCDC59 unresolved. The module records the human H441 mechanism. [Human lung cDNA and interaction](https://pubmed.ncbi.nlm.nih.gov/11152647/) · [Promoter occupancy, reporters and site mutations](https://pubmed.ncbi.nlm.nih.gov/16630564/)
+
+The 2003 report describes endogenous H441 co-immunoprecipitation and human alveolar cell staining. A 2025 erratum is indexed without an abstract. The independent assays within the 2001 and 2006 studies support the partner and promoter assignments. The additional binary MAGEA8 hit in HuRI has no comparable functional experiment. [Lung cell study](https://pubmed.ncbi.nlm.nih.gov/12882447/) · [Erratum](https://pubmed.ncbi.nlm.nih.gov/40274302/) · [HuRI](https://pubmed.ncbi.nlm.nih.gov/32296183/)
+
+## Reactome identities
+
+The binding event takes CCDC59 (Q9P031) and R-HSA-74974 (Q15361) as inputs. Its product R-HSA-5683820 is reused by each promoter-binding event. Q15361 is transcription termination factor 1. The pulmonary experiments studied NKX2-1, also called TTF-1. The defect belongs to the partner in the lung pathway. The three imported locations still refer to the correct CCDC59 protein in nucleoplasm. The tracked source records preserve the participant chain and the two UniProt identifiers. [Binding event](https://reactome.org/content/detail/R-HSA-5683831) · [SFTPC event](https://reactome.org/content/detail/R-HSA-5685201) · [SFTPB event](https://reactome.org/content/detail/R-HSA-5685208)
+
+## RNA evidence
+
+Castello et al. captured proteins crosslinked to mRNA in proliferating human HeLa cells. Supplemental Table S1, sheet “HeLa mRNA interactome.txt”, identifies ENSG00000133773 (CCDC59) in crosslinked samples, with no identification in the control. The tracked excerpt retains the five identifying and classification columns (A1:E1, A431:E431). The experiment resolves the RNA class but does not assign a sequence, RNA target or regulatory consequence. [Paper](https://pubmed.ncbi.nlm.nih.gov/22658674/) · [Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S0092867412005764-mmc1.xls)
+
+In a separate HeLa depletion screen, Tafforeau et al. classified CCDC59 in Class 1. Supplemental Table S2 reports decreases in 47S, 45S, 41S, 32S and 21S pre-rRNAs. The tracked excerpt includes the column headers and the observed profile (A2:E2, A26:E26). An abundance decrease that includes the primary precursor cannot by itself establish a processing reaction: reduced transcription or stability could give this pattern. A direct role in a particular cleavage or maturation step remains open. [Paper](https://pubmed.ncbi.nlm.nih.gov/23973377/) · [Supplemental workbook](https://ars.els-cdn.com/content/image/1-s2.0-S1097276513005844-mmc2.xlsx)
+
+## Family and nuclear localization
+
+The release 19.0 tree places all 80 reference leaves in SF1. The root IBD rests on a trypanosome seed (Q381W4). Goos et al. recovered the corresponding two-entry Tb927.11.14710 protein group from the nuclear fraction. The tracked excerpt is Table S1B, columns A–E, rows 1 and 374. The donor fraction localizes the group, whereas the human promoter experiments demonstrate a nuclear activity on the other side of the root. The ten reviewed family entries include vertebrate TAP26 and fungal Fyv7 proteins. There is no evidence for a family-wide requirement for NKX2-1. Searches of the production GO-CAM index and existing modules on main found no prior human CCDC59 model. [Nuclear proteome](https://pubmed.ncbi.nlm.nih.gov/28727848/) · [Table S1B](https://journals.plos.org/plosone/article/file?type=supplementary&id=info:doi/10.1371/journal.pone.0181884.s002)
