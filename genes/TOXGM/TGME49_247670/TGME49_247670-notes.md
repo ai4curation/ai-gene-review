@@ -15,3 +15,7 @@ Xia et al. observed cytoplasmic TgRuPE staining with the TgALD marker in RHΔku8
 ## Process terms
 
 The QuickGO is_a and part_of ancestors of GO:0009052 include GO:0006091, GO:0006163 and GO:1901135. Purine nucleotide metabolism is therefore an inherited grouping here even though neither substrate is a nucleotide. Carbohydrate metabolic process (GO:0005975) is absent from that ancestry. The obsolete GO:0046496 has no direct replacement in the current term record. Exact-term QuickGO searches for GO:0009052 returned zero annotations for S8G0B9, one for human RPE (Q96AT9) and two for budding yeast RPE1 (P46969). The repo GO-CAM index has no entry for S8G0B9 or its locus. [Non-oxidative shunt](https://www.ebi.ac.uk/QuickGO/term/GO:0009052) · [Retired nicotinamide nucleotide term](https://www.ebi.ac.uk/QuickGO/term/GO:0046496)
+
+## Knockout phenotype and the ME49 protein model
+
+Xia et al. found TgRuPE dispensable in vitro and in vivo under the conditions tested. A pathway step can be dispensable in those conditions and still supply xylulose 5-phosphate. The phenotype addresses the requirement for the locus, while the RH tagging experiment provides the expression evidence. Neither establishes the native ME49 N terminus or measures substrate turnover by the 409-residue protein. The gap concerns the identity and activity of that protein. The accepted locus-level reaction rests on the ME49 structure and the published pathway assignment. [Xia et al.](https://pubmed.ncbi.nlm.nih.gov/36121870/) · [Lykins et al.](https://pubmed.ncbi.nlm.nih.gov/30345257/)
