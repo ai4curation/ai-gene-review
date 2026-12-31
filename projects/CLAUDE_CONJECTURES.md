@@ -132,23 +132,35 @@ pocket is genuinely conserved in chondrichthyan GPR139 orthologs: across 31
 proteins from 25 cartilaginous fish species spanning chimaeras, sharks and rays,
 14 of 17 structure-defined pocket positions are invariant with human and R6.51 is
 present in 31 of 31, with the pocket more conserved than the protein carrying it
-(90.7% against 82.3% full length, paired Wilcoxon p = 1.8e-06). The 17 positions
-were fixed from the 7VUH cryo-EM structure before any comparison, so the test is
-not circular.
+(90.7% against 82.3% full length for the 28 sequences with over 95% coverage,
+paired Wilcoxon p = 1.8e-06; the 30-sequence means at over 89% coverage are
+91.0% and 82.0%). The 17 positions were fixed from the 7VUH cryo-EM structure
+before any comparison, so the test is not circular.
 
 **The family premise does not survive, and it inverts.** Of the 69 chondrichthyan
 UniProt entries in `PTHR46272`, only **5** are in the GPR139/GPR142 family — 2
 GPR139 orthologs in `SF3` and 3 GPR142 orthologs in `SF1` — with the three
-proteomes holding just one full-length GPR139 ortholog between them. The 58
-`SF6` entries share no UniRef50 cluster with either human receptor, and the
+proteomes holding just one full-length GPR139 ortholog between them. The
 `SF4+SF5+SF6` group (64 entries, 51 passing coverage) averages 16.1% identity
-across the pocket with R6.51 in 3.9%. Decisively for the conjecture, five long
-`SF6` representatives searched against 773 human reviewed class A GPCRs returned
-**olfactory receptors**, MRGPRE, taste 2 receptors and MC2R as their best hits,
-with GPR139 ranking 50th to 206th. So the shark sequences PANTHER files under the
-GPR139-like family are OR-like rather than GPR139-like — the family label is
-doing the work, and `PTHR46272` membership is not evidence that a shark sequence
-is GPR139-like. Arginine at 6x51 is likewise a family signature, not a GPR139
+across the pocket with R6.51 in 3.9%. Decisively for the conjecture, long `SF6`
+representatives searched against 773 human reviewed class A GPCRs returned
+**olfactory receptors**, MRGPRE, taste 2 receptors and MC2R as their best hits —
+though the margin is thin, 25.7 to 27.3% against GPR139's 21.5 to 24.1%, and the
+source reports four rankings for five representatives because the sweep hit an
+execution limit, so this shows what they are not rather than what they are. So
+the shark sequences PANTHER files under the GPR139-like family are OR-like rather
+than GPR139-like — the family label is doing the work, and `PTHR46272` membership
+is not evidence that a shark sequence is GPR139-like.
+
+*A test that was dropped from this entry.* None of the 69 entries shares a
+UniRef50 cluster with either human receptor, which initially read as support for
+the inversion. It is not: the one credible chondrichthyan GPR139 ortholog,
+`A0A4W3I4V1` at 83.0% identity with 16 of 17 pocket residues, sits in
+`UniRef50_Q80UC8` rather than with human GPR139 too. The test fails on its own
+true positive, so it separates nothing, and the inversion rests on the pocket
+identity and the reciprocal best hits alone. Recorded because it is the negative
+whose query cannot return a positive that `CLAUDE.md` warns about, caught here by
+a reviewer rather than by its author. Arginine at 6x51 is likewise a family signature, not a GPR139
 marker: among the 288 human receptors in the GPCRdb class A TM6 alignment it
 occurs in GPR139, GPR142 and `NPY6R`, the last an expressed pseudogene truncated
 before TM7.
