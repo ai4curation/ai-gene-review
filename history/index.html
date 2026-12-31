@@ -1026,7 +1026,7 @@ skeleton with the helper, then edit the emitted <code>details</code>:</p>
 <pre><code class="language-bash">just new-history --kind gene --organism human --slug CFAP300 \
   --event CREATE --outcome changed \
   --summary &quot;Create review: CFAP300&quot; \
-  --agent-tool claude-code --model &lt;model-id&gt; --reasoning-effort &lt;effort&gt; \
+  --agent-tool claude-code --model &lt;model-id&gt; \
   --sections existing_annotations,core_functions \
   --pr 2500 --issue 2400 \
   --details &quot;One-paragraph summary of what was curated and how it was validated.&quot;
@@ -1039,15 +1039,26 @@ accept bare numbers (expanded to repo URLs) or full URLs and repeat.</p>
 <p><code>--reasoning-effort</code> records the reasoning effort an AI agent ran with
 (<code>none</code>, <code>minimal</code>, <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code>, <code>max</code>, <code>ultra</code>, or
 <code>unknown</code>), stored as <code>reasoning_effort</code> next to <code>model</code> on the actor. For an
-<code>ai_agent</code> actor it defaults from the agent's own environment, chosen by
-<code>--agent-tool</code> (or <code>--actor-name</code>): <code>CLAUDE_EFFORT</code> under Claude Code, and
-<code>model_reasoning_effort</code> (or the selected profile's value) in
-<code>$CODEX_HOME/config.toml</code>, default <code>~/.codex/config.toml</code>, under Codex. The
-Codex config is only the default, so a session launched with a different
-effort (<code>codex -c model_reasoning_effort=...</code>) must pass the flag. If nothing
-can be inferred the command stops and asks for the flag; use <code>unknown</code> only
-when the effort genuinely cannot be determined. Human and automation actors
-carry no effort. Run
+<code>ai_agent</code> actor it is inferred from the agent's own environment, chosen by
+<code>--agent-tool</code> (or <code>--actor-name</code>):</p>
+<ul>
+<li><strong>Codex: omit both <code>--model</code> and <code>--reasoning-effort</code>.</strong> They are read from
+  the running session's log. Codex sets <code>CODEX_THREAD_ID</code> for the commands it
+  runs; that id names the log
+  (<code>$CODEX_HOME/sessions/YYYY/MM/DD/rollout-*-&lt;id&gt;.jsonl</code>, default
+  <code>~/.codex</code>), and its last <code>turn_context</code> entry holds the model and effort of
+  the current turn, including any <code>codex -m</code> or <code>/model</code> override. A flag that
+  disagrees with the log is an error. If the session cannot be identified, the
+  flags are taken as given and the effort defaults from
+  <code>model_reasoning_effort</code> (or the selected profile's value) in
+  <code>$CODEX_HOME/config.toml</code>, which is only the default for new sessions.</li>
+<li><strong>Claude Code: pass <code>--model</code>.</strong> The effort defaults from <code>CLAUDE_EFFORT</code>.
+  The model is not filled in: the environment identifies the main session, not
+  the subagent that may be running the command, often on a different model.</li>
+</ul>
+<p>If no effort can be inferred the command stops and asks for the flag; use
+<code>unknown</code> only when the effort genuinely cannot be determined. Human and
+automation actors carry no effort. Run
 <code>just new-history --help</code> for the full option list. The command prints the
 path it created; validate it with <code>just validate-history &lt;path&gt;</code> and
 <code>git add history/</code>.</p>
