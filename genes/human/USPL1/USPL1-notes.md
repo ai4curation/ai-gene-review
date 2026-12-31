@@ -1,0 +1,11 @@
+# Human USPL1
+
+Schulz and colleagues distinguished SUMO recognition and cleavage from a separate requirement for Cajal-body integrity and proliferation. The human protein does not bind ubiquitin in their assay, despite its name. The zebrafish homolog also acts on SUMO. The catalytic assignment applies to the canonical human product. The annotated deletion in isoform 2 removes the catalytic cysteine. [PMID:22878415](https://pubmed.ncbi.nlm.nih.gov/22878415/)
+
+The human catalytic-domain structure resolves the cysteine–histidine–aspartate triad and a SUMO2 recognition surface. Substrate preference depends in part on what linkage the reporter presents. Isopeptide assays discriminate more strongly between SUMO2 and SUMO1 than fluorogenic substrates do. [PMID:35383180](https://pubmed.ncbi.nlm.nih.gov/35383180/) · [PMID:37712884](https://pubmed.ncbi.nlm.nih.gov/37712884/)
+
+Endogenous USPL1 co-immunoprecipitates with ELL and occupies U1 and U2 loci. USPL1 depletion decreases Pol II occupancy at these genes. Reduced snRNP assembly and altered splicing follow the transcriptional defect. The data do not identify the noncatalytic molecular activity that maintains coilin organization. In a separate overexpression study, wild-type and catalytic-mutant USPL1 differ in their effects on snRNA processing. INTS11 SUMOylation responds to tagged USPL1 and SENP6. Endogenous substrate turnover within Cajal bodies remains unresolved. [PMID:24413172](https://pubmed.ncbi.nlm.nih.gov/24413172/) · [PMID:36454007](https://pubmed.ncbi.nlm.nih.gov/36454007/)
+
+Table II of the tear proteome study identifies human USPL1 in the merged list. It provides no basis for assigning an extracellular activity or attributing the signal to a particular study group. [PMID:22664934](https://pubmed.ncbi.nlm.nih.gov/22664934/)
+
+The PANTHER alignment separates catalysis from localization. Among 23 sequences the sea urchin member alone replaces the catalytic cysteine with serine. Human C236S is inactive in the reporter comparison. The sea urchin sequence differences do not establish loss of noncatalytic SUMO binding or a change in location. A QuickGO query on A0A7M7GEH4 on 2026-12-31 recovered seven records, all inferred. [PMID:36454007](https://pubmed.ncbi.nlm.nih.gov/36454007/)
