@@ -114,7 +114,11 @@ def last_turn_context(rollout: Path) -> dict | None:
     running now, whatever ``-m`` or ``/model`` changed since the session began.
     Rollouts reach several GB, so the file is searched backwards from its end.
     A final line without a newline is still being written and is ignored.
+    ``ai_gene_review.history_effort.session_index`` indexes the same format in
+    full; keep the two in step if Codex changes it.
     """
+    if rollout.stat().st_size == 0:  # just created; mmap rejects empty files
+        return None
     marker = b'"type":"turn_context"'
     with rollout.open("rb") as fh, mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ) as log:
         end = log.rfind(b"\n") + 1
@@ -134,8 +138,10 @@ def codex_session_settings(env: Mapping[str, str], home: Path) -> SessionSetting
     Codex sets ``CODEX_THREAD_ID`` for the commands it runs, and names the
     session's log ``sessions/YYYY/MM/DD/rollout-<time>-<thread id>.jsonl``. The
     config file is no substitute: it holds only the default, which
-    ``codex -m`` overrides. Returns None when the session has no usable log,
-    with a warning if a thread id was set.
+    ``codex -m`` overrides. ``codex resume`` appends to the session's existing
+    log, so more than one log per thread is unexpected and stops the command
+    rather than guessing. Returns None when the session has no usable log, with
+    a warning if a thread id was set.
 
     >>> codex_session_settings({}, Path("/nonexistent")) is None
     True
@@ -148,7 +154,7 @@ def codex_session_settings(env: Mapping[str, str], home: Path) -> SessionSetting
     if len(rollouts) > 1:
         sys.exit(f"error: several logs for Codex session {thread_id}: {', '.join(map(str, rollouts))}")
     context = last_turn_context(rollouts[0]) if rollouts else None
-    if context is None:
+    if context is None or not context.get("model"):
         print(
             f"warning: no model found for Codex session {thread_id} under {sessions}; "
             "--model and --reasoning-effort are not checked",
@@ -235,6 +241,11 @@ def apply_codex_session(args: argparse.Namespace) -> None:
     session = codex_session_settings(os.environ, Path.home())
     if session is None:
         return
+    if session.effort and session.effort not in REASONING_EFFORTS:
+        sys.exit(
+            f"error: Codex reasoning effort {session.effort!r} ({session.source}) is not one of "
+            f"{REASONING_EFFORTS}; add it here and to HistoryReasoningEffortEnum"
+        )
     args.model = session_value("--model", args.model, session.model, session.source)
     args.reasoning_effort = session_value(
         "--reasoning-effort", args.reasoning_effort, session.effort, session.source

@@ -777,9 +777,18 @@ def test_new_history_uses_config_effort_when_codex_log_has_none(codex_rollout):
     assert (actor["model"], actor["reasoning_effort"]) == ("gpt-6.3-astra", "low")
 
 
-@pytest.mark.parametrize("content", [None, '{"timestamp":"t","type":"session_meta","payload":{}}\n'])
+@pytest.mark.parametrize(
+    "content",
+    [
+        None,
+        "",
+        '{"timestamp":"t","type":"session_meta","payload":{}}\n',
+        '{"timestamp":"t","type":"turn_context","payload":{"effort":"high"}}\n',
+    ],
+    ids=["missing", "empty", "no-turn", "no-model"],
+)
 def test_new_history_unreadable_codex_session_keeps_flags(codex_rollout, capsys, content):
-    """No log, or a log without a turn: warn, then behave as without a session."""
+    """No log, or a log that names no model: warn, then behave as without a session."""
     if content is None:
         codex_rollout.unlink()
     else:
@@ -787,6 +796,15 @@ def test_new_history_unreadable_codex_session_keeps_flags(codex_rollout, capsys,
     actor = _actor(_load_new_history_module(), _CODEX_ARGS + ["--model", "gpt-6"])
     assert (actor["model"], actor["reasoning_effort"]) == ("gpt-6", "low")
     assert "not checked" in capsys.readouterr().err
+
+
+def test_new_history_rejects_codex_effort_missing_from_schema(codex_rollout):
+    with codex_rollout.open("a", encoding="utf-8") as fh:
+        fh.write(
+            '{"timestamp":"t","type":"turn_context","payload":{"model":"gpt-7","effort":"turbo"}}\n'
+        )
+    with pytest.raises(SystemExit, match="'turbo' .*rollout-.* is not one of"):
+        _actor(_load_new_history_module(), _CODEX_ARGS)
 
 
 def test_new_history_without_codex_thread_id_keeps_flags(codex_rollout, monkeypatch, capsys):
