@@ -45,14 +45,18 @@ tra-2/fog-3/mab-3 accessions were read from their initialized review
 headers and cross-checked against search results, claims rest on primary
 PMIDs). Accessions: her-1 P34704, tra-2 P34709, fem-1 P17221, fem-2
 P49594, fem-3 P34691, cul-2 Q17390, tra-1 P34708, mab-3 O18214, ceh-30
-Q22909, egl-1 O61667, fog-3 G5EDX7. fog-1 and dmd-3 are gene-level only
-(no verified canonical UniProt accession at drafting) — pin before
-leaving DRAFT.
+Q22909, egl-1 O61667, fog-3 G5EDX7. fog-1 and dmd-3 were gene-level only
+at drafting; both are now pinned (PR #8406 yellow-item pass): fog-1 to
+UniProtKB:G5EBS6 (unreviewed TrEMBL, official SubName 'FOG-1 protein') and
+dmd-3 to UniProtKB:Q9XWN9 (Doublesex- and mab-3-related transcription
+factor dmd-3), verified against their UniProt records. This branch adds
+tra-2/fem-3/fog-3/ceh-30 reviews; her-1/fem-2/tra-3/tra-1/fog-1/mab-3/
+dmd-3 reviews are in sibling PRs, not this branch.
 
 ### Known gaps / not modeled
 
 - Upstream X:A sensing (xol-1/sdc) and dosage compensation.
-- Modulators: TRA-3 cleavage of TRA-2A (PMID:10783162), TRA-1 nuclear
+- Modulators not modeled: TRA-1 nuclear
   export (PMID:11703944), sex-specific TRA-1 proteolysis beyond FEM-CUL-2
   (PMID:17084364), WDR-5.1/5.2 dependence of germline repression
   (PMID:24682813), NOS-3/MPK-1 reuse of FEM-CUL-2-TRA-1 in oogenesis
