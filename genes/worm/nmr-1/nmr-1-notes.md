@@ -1,8 +1,8 @@
 # nmr-1 (worm, UniProtKB:G5EGQ9) — Research & Curation Notes
 
 ## Core picture
-- NMR-1 is the NMDA1-like pore subunit of the heteromeric NMR-1/NMR-2 NMDA receptor [PMID:18583134 "These data further support the notion that NMR-1 and NMR-2 form a heteromeric NMDAR."].
-- Direct activity: [PMID:11545720 "Electrical recordings from the interneuron AVA show that NMDA-dependent currents are selectively disrupted in nmr-1 mutants."]; slow currents regulate reversal frequency/foraging and decode ASH glutamate release for osmotic (not mechanical) avoidance [PMID:12467596].
+- NMR-1 is the NMDA1-like pore subunit of the heteromeric NMR-1/NMR-2 NMDA receptor [source: PMID:18583134 "These data further support the notion that NMR-1 and NMR-2 form a heteromeric NMDAR."].
+- Direct activity: [source: PMID:11545720 "Electrical recordings from the interneuron AVA show that NMDA-dependent currents are selectively disrupted in nmr-1 mutants."]; slow currents regulate reversal frequency/foraging and decode ASH glutamate release for osmotic (not mechanical) avoidance [PMID:12467596].
 - Non-neuronal role at the oocyte cortex controlling UNC-43 CaMKII activation [PMID:16267094]; plasma-membrane ACCEPT rests on both sites.
 - Memory retention requires NMR-1/NMR-2 in RIM [PMID:18583134]; recorded in description/notes, no separate NEW memory term manufactured.
 

@@ -2,7 +2,7 @@
 
 ## Core picture
 - NMR-2 is the NR2-like pore subunit of the heteromeric NMR-1/NMR-2 NMDA receptor, co-expressed with NMR-1 in AVA/AVD/AVE/RIM/AVG/PVC interneurons.
-- Direct activity: [PMID:18583134 "showed that like nmr-1, nmr-2 is required for in vivo NMDA-gated currents."]; memory of learned salt avoidance depends on NMR-1 and NMR-2.
+- Direct activity: [source: PMID:18583134 "showed that like nmr-1, nmr-2 is required for in vivo NMDA-gated currents."]; memory of learned salt avoidance depends on NMR-1 and NMR-2.
 - Expression in AVA/AVE positively regulated by FAX-1 [PMID:16183052].
 
 ## Key curation calls
