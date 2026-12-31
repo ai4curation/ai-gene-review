@@ -27,11 +27,17 @@ the edge cases that motivated the Mechanobiology evidence guide. The assay chain
   and mouse endothelial cells, plus sufficiency of human PIEZO1 for a shear response
   in HEK293 cells [source: PMID:25119035 "These cells had little or no shear stress response unless exogenous wild-type (WT) human Piezo1 was expressed"].
 
-The existing annotations mostly needed granularity fixes rather than removals. Generic
-GO:0005261 monoatomic cation channel activity, GO:0008381 mechanosensitive monoatomic
-ion channel activity, GO:0006812 monoatomic cation transport and GO:0034220 monoatomic
-ion transmembrane transport were refined to mechanosensitive cation-channel or cation
-transmembrane-transport descendants where the same evidence supported that refinement.
+The channel-activity rows GO:0005261 and GO:0008381 propose the more specific
+mechanosensitive cation channel activity, GO:0140135. Two broader transport rows
+are already covered. Coste et al. showed cation conduction by full-length mouse
+Piezo1. Gnanasambandam et al. measured single-channel conductance for several
+cations in HEK293 cells expressing human PIEZO1. The accepted human activity
+entails monoatomic cation transmembrane transport (GO:0098655) through the
+part_of relation on GO:0008324. Both monoatomic cation transport (GO:0006812)
+and monoatomic ion transmembrane transport (GO:0034220) are ancestors of that
+process. [Coste et al.](https://doi.org/10.1126/science.1193270) ·
+[Gnanasambandam et al.](https://doi.org/10.1371/journal.pone.0125503)
+
 The old GO:0008381 InterPro2GO mapping is biologically correct for Piezo as a family,
 but should now point at GO:0140135.
 
