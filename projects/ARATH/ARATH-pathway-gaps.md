@@ -18,6 +18,11 @@ of the nine hormone biosynthesis pathways, starch and sucrose,
 flavonoids and anthocyanins, cuticle lipids, plastid lipids,
 phytosterols, and nitrate and ammonium assimilation.
 
+**The lists on this page are from the run of 2026-10-21.** The YAML output was
+regenerated on 2026-12-31, and the coverage is now 35 with no module, 17 that never
+mention Arabidopsis, 13 without a reviewed Arabidopsis gene and 42 with one. Use the
+YAML for the current state of a pathway.
+
 ## Method
 
 - Pathway list: [`ARATH-pathway-map.yaml`](ARATH-pathway-map.yaml) is a

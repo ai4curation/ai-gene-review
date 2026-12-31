@@ -65,18 +65,18 @@ The first run had 61 failures. Three were faults in the modules, which are now f
 
 TCA is unconfirmed because GOA does not annotate SDH3-1 and SDH3-2 to succinate dehydrogenase activity.
 
-Three steps of the methionine module also named GO terms as broad as "sulfurtransferase activity", which all 13
-proteomes we tried satisfy. Those steps are now identified by protein family, and human, *Rickettsia*, *Chlamydia* and
-*Buchnera* no longer pass its homocysteine step.
+Three steps of the methionine module also named GO terms as broad as "sulfurtransferase activity". We checked the fixes
+in [13 proteomes](../proteome_scan/README.md#checking-a-module-edit), and all 13 satisfy those terms. The steps are now
+identified by protein family, and human, *Rickettsia*, *Chlamydia* and *Buchnera* no longer pass the homocysteine step.
 
 ### Changes that would help most
 
 1. **Photosynthesis, Calvin cycle and oxphos:** name a family or protein at the empty steps. Oxphos could refer to
    the five mitochondrial complex modules.
 2. **PANTHER families:** add the ones that hold the plant proteins. PANTHER files several plant proteins apart from their
-   animal counterparts: ISD11 (PTHR47158), ND6 (PTHR33269), SDH4 (PTHR36358, still missing from the complex II
-   module), COX6B (PTHR46281), complex III subunit 8 (PTHR34559), NDUFB8 (PTHR36401), PIGP (PTHR47681) and PIGQ
-   (PTHR47555).
+   animal counterparts: ISD11 (PTHR47158), ND6 (PTHR33269), SDH4 (PTHR36358, now in `tca_cycle` but not in
+   `mitochondrial_complex_ii`, which also needs SDHAF1, PTHR13675), COX6B (PTHR46281), complex III subunit 8
+   (PTHR34559), NDUFB8 (PTHR36401), PIGP (PTHR47681) and PIGQ (PTHR47555).
 3. **Arabidopsis pathway map:** review three rows. `eukaryotic_thiamine_biosynthesis` and
    `cdp_dag_phospholipid_synthesis` model the yeast route, and `galactose_leloir_pathway` is discussed below.
 

@@ -76,6 +76,38 @@ What the run shows:
   on the HldE steps for a fused representative) offers GmhA as a candidate for the
   kinase step.
 
+## Checking a module edit
+
+`module_panel.py` runs chosen modules against 13 proteomes and compares each module with an earlier commit. The results
+for the TCA, lysine and methionine fixes are in [module-panel.yaml](module-panel.yaml) (run of 2026-12-31, compared with
+commit `9b5366e151`):
+
+| Organism | TCA cycle | Lysine | Methionine |
+|---|---|---|---|
+| *E. coli* | pass | pass | pass |
+| *P. putida* | pass | pass | pass |
+| *B. subtilis* | near complete → **pass** | incomplete | pass |
+| *Synechocystis* | near complete | incomplete → **pass** | pass |
+| *R. prowazekii* | near complete → **pass** | incomplete | incomplete → absent |
+| *C. trachomatis* | incomplete | incomplete | incomplete → absent |
+| *Buchnera* | incomplete | pass | pass → **incomplete** |
+| *M. jannaschii* | incomplete | incomplete → **pass** | pass |
+| *S. cerevisiae* | near complete → **pass** | absent | pass |
+| *S. pombe* | near complete → **pass** | absent | pass |
+| Human | by family → **pass** | absent | pass → **incomplete** |
+| *Arabidopsis* | near complete → **pass** | incomplete → **pass** | pass |
+| *Chlamydomonas* | near complete → **pass** | incomplete → by family | pass |
+
+- **The old methionine module could not fail at homocysteine.** Three of its steps named `GO:0016765`, `GO:0016783` and
+  `GO:0051539`. Every proteome has proteins with each term, 4 at the fewest. That is why human passed, and why
+  Arabidopsis passed here before it had a plant route.
+- **The three family selectors that replaced them find the right enzymes.** `NCBIfam:TIGR01325` finds only *P. putida*
+  MetZ. `Pfam:PF01837` finds MJ0100 and *Synechocystis* slr0689, plus the uncharacterized MJ1681. `Pfam:PF09383` finds
+  MJ0099 and slr2059, but also ssr2439 and the methionine importer MetN, so it is not specific alone. The route needs both subunits.
+  The accessions and names were checked against InterPro.
+- This oracle reads UniProt's GO annotation. The [Arabidopsis check](../arath_proteome/README.md) reads GOA and is
+  stricter, so it reports the TCA cycle there as unconfirmed.
+
 ## Limits
 
 - Presence permits a step; it does not show the pathway runs.
