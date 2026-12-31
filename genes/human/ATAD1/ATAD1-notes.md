@@ -13,9 +13,7 @@ mislocalized protein from mitochondrial outer membrane. The direct ATAD1/Msp1
 paper says human ATAD1 limits mitochondrial mislocalization of PEX26 and GOS28
 and proposes ATAD1/Msp1 as mitochondrial protein quality-control factors that
 promote extraction and degradation of mislocalized tail-anchored proteins
-[PMID:24843043 "human ATAD1 limits the mitochondrial mislocalization of PEX26
-and GOS28"; PMID:24843043 "promote the extraction and degradation of
-mislocalized TA proteins"].
+[source: PMID:24843043 "human ATAD1 limits the mitochondrial mislocalization of PEX26 and GOS28"] [source: PMID:24843043 "promote the extraction and degradation of mislocalized TA proteins"].
 
 The PN projection report proposes `GO:0035694` mitochondrial protein catabolic
 process for ATAD1 from
@@ -33,14 +31,12 @@ Peroxisomal membrane localization is retained as non-core. UniProt reports
 peroxisome membrane localization and Reactome lists ATAD1 as a class I
 peroxisomal membrane protein bound by PEX19, but the current evidence does not
 establish peroxisomal substrate extraction as ATAD1's primary function
-[file:human/ATAD1/ATAD1-uniprot.txt "Peroxisome membrane";
-Reactome:R-HSA-9603804 "ATAD1 (Liu et al. 2016)"].
+[source: file:human/ATAD1/ATAD1-uniprot.txt "Peroxisome membrane"] [source: Reactome:R-HSA-9603804 "ATAD1 (Liu et al. 2016)"].
 
 The synaptic/behavioral block is treated conservatively. UniProt summarizes
 mouse-derived AMPAR trafficking, synaptic plasticity, learning, and memory
 biology by similarity, and human ATAD1 encephalopathy provides disease context
-[file:human/ATAD1/ATAD1-uniprot.txt "Required for NMDA-stimulated AMPAR
-internalization"; PMID:29659736 "ATAD1 encephalopathy and stiff baby syndrome"].
+[source: file:human/ATAD1/ATAD1-uniprot.txt "Required for NMDA-stimulated AMPAR internalization"] "ATAD1 encephalopathy and stiff baby syndrome" (PMID:29659736).
 I kept postsynaptic/receptor-internalization terms as non-core and marked the
 high-level learning/memory annotations as over-annotations.
 
@@ -56,8 +52,7 @@ review):
   uses ATP hydrolysis to thread membrane-embedded substrates (especially
   mislocalized tail-anchored proteins, e.g. PEX26/GOS28, and stalled import
   substrates) through its central pore for rerouting or degradation
-  [PMID:24843043 "human ATAD1 limits the mitochondrial mislocalization of PEX26
-  and GOS28"]. This is already the accepted core (GO:0140567, GO:0140570).
+  [source: PMID:24843043 "human ATAD1 limits the mitochondrial mislocalization of PEX26 and GOS28"]. This is already the accepted core (GO:0140567, GO:0140570).
 
 - NEW (human, direct, primary): ATAD1 directly and selectively extracts the
   pro-apoptotic BH3-only protein BIM from mitochondrial membranes to inactivate
@@ -66,18 +61,14 @@ review):
   lost in the catalytic E193Q mutant). This connects ATAD1 to apoptotic priming
   and to a cancer "collateral lethality" with PTEN (10q23 co-deletion):
   ATAD1-null cells/xenografts are hypersensitized to proteasome inhibitors via
-  BIM-dependent apoptosis [PMID:36409067 Winter et al. 2022 eLife, doi:10.7554/eLife.82860
-  "ATAD1 directly and specifically extracts the pro-apoptotic protein BIM from
-  mitochondria to inactivate it"]. This is a genuinely new molecular substrate
+  BIM-dependent apoptosis [source: PMID:36409067 "ATAD1 directly and specifically extracts the pro-apoptotic protein BIM from mitochondria to inactivate it"] (Winter et al. 2022 eLife, doi:10.7554/eLife.82860). This is a genuinely new molecular substrate
   axis and a new disease/translational link not in the prior review.
 
 - NEW (human, structural/mechanistic, primary): Cryo-EM of human ATAD1 bound to
   a peptide substrate shows phylogenetically conserved pore-loop aromatics
   (pore-loop 1 W166/Y167) are required to grip hydrophobic substrate and cannot
   be replaced by aliphatic residues; a C-terminal alpha-helix promotes
-  oligomerization, specializing ATAD1 among AAA proteins [PMID:35550246 Wang et
-  al. 2022 eLife, doi:10.7554/eLife.73941 "both aromatic amino acids in pore-loop 1
-  are required for ATAD1's function"]. Mechanistic support for the dislocase /
+  oligomerization, specializing ATAD1 among AAA proteins [source: PMID:35550246 "both aromatic amino acids in pore-loop 1 are required for ATAD1's function"] (Wang et al. 2022 eLife, doi:10.7554/eLife.73941). Mechanistic support for the dislocase /
   ATP-hydrolysis core via yeast Msp1 structure [PMID:31999255 Wang et al. 2020
   eLife, doi:10.7554/eLife.54031] and processive bidirectional translocase /
   unfoldase activity, dependent on hexamerization and inhibited by Pex3

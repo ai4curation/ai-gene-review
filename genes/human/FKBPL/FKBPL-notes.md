@@ -10,8 +10,7 @@ but NO canonical FKBP-type PPIase catalytic domain -> not a bona fide rotamase (
   protein"]. Forms ternary complex with CDKN1A/p21 and HSP90AB1 [uniprot "Forms a ternary complex
   with CDKN1A/p21 and HSP90AB1/Hsp90"]. K287A/R291A mutations abolish HSP90AB1 binding.
 - Stress/radiation response: novel stress-response gene with potential role in induced radioresistance
-  [PMID:10521921 "A novel human stress response-related gene with a potential role in induced
-  radioresistance"]; response to radiation (NAS).
+  "A novel human stress response-related gene with a potential role in induced radioresistance" (PMID:10521921); response to radiation (NAS).
 - Secreted/extracellular anti-angiogenic factor (extracellular region IDA PMID:25767277); FKBPL
   and its peptide derivatives (e.g. ALM201) have anti-angiogenic activity. Extracellular detection.
 - Interactors: HSP90AB1 (P08238, via TPR), CDKN1A/p21, ANKRD49 (Q8WVL7), CALCOCO2/NDP52 (Q13137).

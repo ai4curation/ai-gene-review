@@ -14,20 +14,14 @@ Sources checked (2026-11-04):
 ## Key findings
 
 - IL-1alpha is one of two IL-1 agonists. Unlike pro-IL-1beta, the IL-1alpha precursor binds IL1R1
-  without processing [PMID:2950091 "the initial translation product of IL-1 alpha mRNA can bind to the
-  IL-1 receptor without further proteolytic processing"].
-- Same receptor and outputs as IL-1beta [PMID:33482337 "The cytokine binds the IL-1 receptor 1
-  (IL-1R1), as does IL-1β, and induces the same pro-inflammatory effects."].
-- Alarmin: constitutive intracellular precursor released on necrosis [PMID:33482337 "The IL-1α
-  precursor is constitutively present in nearly all cell types in health, but is released upon
-  necrotic cell death as a bioactive mediator."].
+  without processing [source: PMID:2950091 "the initial translation product of IL-1 alpha mRNA can bind to the IL-1 receptor without further proteolytic processing"].
+- Same receptor and outputs as IL-1beta [source: PMID:33482337 "The cytokine binds the IL-1 receptor 1 (IL-1R1), as does IL-1β, and induces the same pro-inflammatory effects."].
+- Alarmin: constitutive intracellular precursor released on necrosis [source: PMID:33482337 "The IL-1α precursor is constitutively present in nearly all cell types in health, but is released upon necrotic cell death as a bioactive mediator."].
 - Leaderless; unconventional secretion routes: S100A13/Cu2+-dependent stress export
   [PMID:12746488], caspase-1-dependent secretion [PMID:18329368], TMED10 channel into ERGIC
   [PMID:32272059].
 - Nuclear pool via NLS in the N-terminal propiece, binds HAX1 [PMID:11554782, PMID:16971486];
-  DNA damage sensing and secretion without loss of integrity [PMID:26439902 "Together, this data
-  shows that IL-1α can localize to DNA damage sites and can be secreted without the loss of
-  cellular integrity."].
+  DNA damage sensing and secretion without loss of integrity [source: PMID:26439902 "Together, this data shows that IL-1α can localize to DNA damage sites and can be secreted without the loss of cellular integrity."].
 - Decoy receptor IL1R2 captures IL-1alpha, including pro-IL-1alpha in the cytosol [PMID:23847621].
 - Processing by calpain increases activity ~50-fold affinity [PMID:33391283].
 

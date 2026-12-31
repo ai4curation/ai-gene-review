@@ -11,8 +11,7 @@ than a bare actin fold.
 Verified against UniProt: `Q9BYD9 ACTT3_HUMAN ACTRT3 ARPM1` and `Q8TDY3 ACTT2_HUMAN ACTRT2
 ARPM2`. The two cDNAs were reported together in one paper, so any ARPM-keyed literature
 search returns both genes and the M1/M2 suffixes must be resolved before a claim is
-attributed [PMID:11750065 "We identified two cDNAs coding for the novel human actin-related
-proteins (Arps) hArpM1 and hArpM2."].
+attributed [source: PMID:11750065 "We identified two cDNAs coding for the novel human actin-related proteins (Arps) hArpM1 and hArpM2."].
 
 Consequence: PMID:11750065 is **shared literature with the parallel ACTRT2 review**, and its
 tissue statement applies to both genes jointly.
@@ -101,9 +100,7 @@ ACTL10 10. Controls: β-actin 19/19, Arp53D 19/19, Arp1 (ACTR1A) 18/19, Arp11 (A
 The whole P1 phosphate loop is conserved (G13-S14-G15-M16 → G13-S14-G15-M16), K18, the
 Mg-coordinating Q137 → Q136, G156/G158, G182, K213/E214, the adenine-contacting G301-G302 and
 K336. The two non-conservative losses are D157 → A156 and M305 → S302. This is a measured
-confirmation of a 25-year-old claim made from sequence alone [PMID:11750065 "Both of them
-show remarkable similarity to conventional actin, and the ATP-binding motif and
-nuclear-export signals of actin are highly conserved."].
+confirmation of a 25-year-old claim made from sequence alone [source: PMID:11750065 "Both of them show remarkable similarity to conventional actin, and the ATP-binding motif and nuclear-export signals of actin are highly conserved."].
 
 **Direction 2 — the polymerisation surface is not intact, so a filament claim is not
 supported.** 18 of 38 protomer-interface contacts are compatible. Every protein in the panel
@@ -198,8 +195,7 @@ the structural integrity of a cytoskeletal structure" — `GO:0005200` arguably 
 ACTRT3, because GO classifies `GO:0033011 perinuclear theca` under `GO:0005856 cytoskeleton`
 (verified: `GO:0033011` ancestors include `GO:0005856` and `GO:0005737` but **not**
 `GO:0015629`), and the mouse knockout shows ACTRT3 contributes to PT structure
-[PMID:41668650 "We conclude that lack of ACTRT3 affects acrosome biogenesis, PT structure and
-actin remodeling."]. I did not take that route, for two reasons. First, it would license the
+[source: PMID:41668650 "We conclude that lack of ACTRT3 affects acrosome biogenesis, PT structure and actin remodeling."]. I did not take that route, for two reasons. First, it would license the
 row on grounds entirely unrelated to the evidence chain the row actually carries, leaving a
 reader to conclude that ACTRT3 is a cytoskeletal *filament* constituent by inference from
 actin — the reading the interface measurement excludes. Second, ACTL7A is a perinuclear-theca
@@ -218,8 +214,7 @@ The mouse orthologue carries `GO:0005515 protein binding` by IPI from PMID:18692
 annotation rows spread over only two entities, i.e. one co-immunoprecipitation logged once by
 UniProt and once by IntAct and recorded reciprocally on Actrt3 and Pfn3, not two experiments (see
 §14b) — with WITH/FROM `UniProtKB:Q9DAD6`, which resolves to `PROF3_MOUSE`, gene `Pfn3`, 137 aa,
-Swiss-Prot — profilin-3 [PMID:18692047 "By co-immunoprecipitation analysis, profilin III was
-identified as ArpM1-interacting protein."]. UniProt carries the human side by similarity:
+Swiss-Prot — profilin-3 [source: PMID:18692047 "By co-immunoprecipitation analysis, profilin III was identified as ArpM1-interacting protein."]. UniProt carries the human side by similarity:
 `file:human/ACTRT3/ACTRT3-uniprot.txt` line 88, `CC   -!- SUBUNIT: Interacts with PFN3.
 {ECO:0000250}.`
 
@@ -228,10 +223,7 @@ already used with `GO_REF:0000024` ISS for DBN1, EVL and PCLO — so an ISS row 
 `UniProtKB:Q8BXF8` is ordinary practice, not a novelty. Three independent strands support it:
 
 1. the co-immunoprecipitation itself [PMID:18692047];
-2. genetic dependency in the reciprocal knockout [PMID:34869336 "Western blot showed that
-   ARPM1 could not be detected in the nuclear fraction of Pfn3-deficient testes and sperm,
-   while cytoplasmic ARPM1 protein levels in testes are slightly reduced in Pfn3-deficient
-   mice"], which is a stability relationship, not just co-purification; and
+2. genetic dependency in the reciprocal knockout [source: PMID:34869336 "Western blot showed that ARPM1 could not be detected in the nuclear fraction of Pfn3-deficient testes and sperm, while cytoplasmic ARPM1 protein levels in testes are slightly reduced in Pfn3-deficient mice"], which is a stability relationship, not just co-purification; and
 3. a directed structural prediction that this review computed *before* looking for
    corroboration: the profilin-binding face of β-actin is retained in ACTRT3 at 16/21
    compatible contacts, against 10/21 for ACTL8 and 8/21 for ACTR10, and 20-21/21 for
@@ -253,15 +245,12 @@ but the underlying observation is narrower than the phrase suggests, and three o
 in the same UniProt entry disagree with it:
 
 - The cited evidence is a 2001 **mRNA** survey with an explicit abundance caveat
-  [PMID:11750065 "Their mRNAs are expressed in all tested human tissues, but in smaller
-  amounts than that of actin."].
+  [source: PMID:11750065 "Their mRNAs are expressed in all tested human tissues, but in smaller amounts than that of actin."].
 - The same UniProt entry's own cross-references say testis: `DR   HPA; ENSG00000184378;
   Tissue enriched (testis).` and `DR   Bgee; ENSG00000184378; Bgee`… `Expressed in sperm and
   107 other cell types or tissues.` HPA's API gives one tissue above its specificity
   threshold, testis at 54.1 nTPM.
-- At the **protein** level in mouse the orthologue is testis-exclusive [PMID:18692047 "we
-  demonstrate here that mouse ArpM1, which closely resembles the conventional actin, is
-  expressed exclusively in the testis, particularly in haploid germ cells."].
+- At the **protein** level in mouse the orthologue is testis-exclusive [source: PMID:18692047 "we demonstrate here that mouse ArpM1, which closely resembles the conventional actin, is expressed exclusively in the testis, particularly in haploid germ cells."].
 
 Reconciliation: broad low-level transcript, strongly testis-enriched, with protein-level
 detection confined to male germ cells in the organism where it has been looked for. So
@@ -309,11 +298,9 @@ localisation was established in 2022, four years before the dedicated knockout p
 ## 9. Reading the whole paragraph: an F-actin result that cuts the other way
 
 The affinage narrative and the 2026 knockout paper both support an actin-remodelling role
-[PMID:41668650 "Expression of Actrt3 caused changes in HEK239T cell shape and F-actin
-filament distribution, suggesting a role in cytoskeletal shaping."]. But the one paper with
+[source: PMID:41668650 "Expression of Actrt3 caused changes in HEK239T cell shape and F-actin filament distribution, suggesting a role in cytoskeletal shaping."]. But the one paper with
 cached full text contains a section head and a result pointing the other way: in *Pfn3*-null
-mice, where ARPM1 is absent from the nuclear fraction, [PMID:34869336 "Interestingly, in the
-mid-piece of the sperm flagellum, actin organization seemed not affected."]
+mice, where ARPM1 is absent from the nuclear fraction, [source: PMID:34869336 "Interestingly, in the mid-piece of the sperm flagellum, actin organization seemed not affected."]
 
 These are not strictly contradictory — different compartment (flagellar mid-piece vs sperm
 head), different perturbation (indirect ARPM1 depletion vs direct knockout), and ARPM1 is
@@ -384,8 +371,7 @@ claim and not strong enough to refute actin association, and that asymmetry is t
 
 ACTRT3's only BP row is `GO:0007010 cytoskeleton organization`, inherited from a molecular
 function. The knockout phenotype is entirely absent from the record:
-[PMID:41668650 "We generated Actrt3-/- male mice and showed that they are subfertile, with
-defects of the acrosome first observed during cap phase."] and "Actrt3 deficiency causes
+[source: PMID:41668650 "We generated Actrt3-/- male mice and showed that they are subfertile, with defects of the acrosome first observed during cap phase."] and "Actrt3 deficiency causes
 reduced protein levels of the trans-Golgi network markers TGN46 and GOPC and mislocalization
 of the cis-Golgi protein GM130."
 

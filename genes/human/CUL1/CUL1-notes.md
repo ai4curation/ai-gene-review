@@ -7,38 +7,24 @@ ubiquitin ligases (CRL1). It is not an enzyme: it is an elongated, rigid platfor
 N-terminal stalk (three cullin repeats) binds the SKP1 adaptor, which in turn carries one of
 ~70 interchangeable F-box substrate receptors, while its C-terminal globular domain binds the
 RING protein RBX1, which recruits ubiquitin-charged E2s (CDC34/UBE2R, UBE2D) or the RBR E3
-ARIH1. [PMID:11961546 "Cul1 serves as a rigid scaffold that organizes the Skp1-F boxSkp2 and Rbx1
-subunits, holding them over 100 A apart"] [source: PMID:15520277 "The CUL1/RBX1 complex functions as a scaffold to assemble the E2 ubiquitin conjugating enzyme with the substrate specificity module"].
+ARIH1. [source: PMID:11961546 "Cul1 serves as a rigid scaffold that organizes the Skp1-F boxSkp2 and Rbx1 subunits, holding them over 100 A apart"] [source: PMID:15520277 "The CUL1/RBX1 complex functions as a scaffold to assemble the E2 ubiquitin conjugating enzyme with the substrate specificity module"].
 
 Key mechanistic facts used in the review:
 
 - Scaffold/positioning contribution to catalysis, no covalent ubiquitin intermediate on CUL1.
-  [PMID:11961546 "The structure suggests that Cul1 may contribute to catalysis through the positioning
-  of the substrate and the ubiquitin-conjugating enzyme"]
+  [source: PMID:11961546 "The structure suggests that Cul1 may contribute to catalysis through the positioning of the substrate and the ubiquitin-conjugating enzyme"]
 - Processivity: the CUL1 "basic canyon" binds the acidic tail of the E2 CDC34 with nanomolar
-  affinity but rapid on/off kinetics. [PMID:19945379 "rapid association driven by electrostatic
-  interactions between the acidic tail of Cdc34 and a basic 'canyon' in the Cul1 subunit of SCF"]
+  affinity but rapid on/off kinetics. [source: PMID:19945379 "rapid association driven by electrostatic interactions between the acidic tail of Cdc34 and a basic 'canyon' in the Cul1 subunit of SCF"]
 - Activation by NEDD8 conjugation (Lys720), which reorients the WHB/RBX1 RING module and
-  removes the CAND1-binding site. [PMID:18805092 "In NEDD8ylated CRL structures, the cullin WHB and
-  Rbx1 RING subdomains are dramatically reoriented, eliminating a CAND1-binding site and imparting
-  multiple potential catalytic geometries to an associated E2"]; autoinhibition by the CUL1 extreme
-  C-terminal domain [PMID:18723677 "deletion of ECTD, or missense mutations designed to disrupt the
-  predicted ECTD x ROC1 interaction, markedly increased the ability of SCF(betaTrCP2) to promote
-  IkappaB alpha polyubiquitination"].
+  removes the CAND1-binding site. [source: PMID:18805092 "In NEDD8ylated CRL structures, the cullin WHB and Rbx1 RING subdomains are dramatically reoriented, eliminating a CAND1-binding site and imparting multiple potential catalytic geometries to an associated E2"]; autoinhibition by the CUL1 extreme
+  C-terminal domain [source: PMID:18723677 "deletion of ECTD, or missense mutations designed to disrupt the predicted ECTD x ROC1 interaction, markedly increased the ability of SCF(betaTrCP2) to promote IkappaB alpha polyubiquitination"].
 - CAND1 binds unneddylated CUL1, blocks SKP1 binding and drives F-box exchange.
-  [PMID:12504026 "CAND1 prevents the binding of SKP1 and SKP2 to CUL1 while dissociation of CAND1 from
-  CUL1 promotes the reverse reaction"] [PMID:15537541 "Cand1, a 120 kDa HEAT repeat protein, forms a
-  tight complex with the Cul1-Roc1 SCF catalytic core, inhibiting the assembly of the multisubunit E3
-  complex"]. Deneddylation by the COP9 signalosome.
+  [source: PMID:12504026 "CAND1 prevents the binding of SKP1 and SKP2 to CUL1 while dissociation of CAND1 from CUL1 promotes the reverse reaction"] [source: PMID:15537541 "Cand1, a 120 kDa HEAT repeat protein, forms a tight complex with the Cul1-Roc1 SCF catalytic core, inhibiting the assembly of the multisubunit E3 complex"]. Deneddylation by the COP9 signalosome.
 - Neddylated CUL1–RBX1 also recruits and activates the RBR E3 ARIH1 (tandem SCF/ARIH1
-  ubiquitination). [PMID:24076655 "binding of the cognate neddylated CRL to TRIAD1 or HHARI greatly
-  stimulates RBR ligase activity in vitro"]
+  ubiquitination). [source: PMID:24076655 "binding of the cognate neddylated CRL to TRIAD1 or HHARI greatly stimulates RBR ligase activity in vitro"]
 - Neddylated CUL1–RBX1 serves as the catalytic module of the CUL7–FBXW8 assembly.
-  [PMID:35982156 "our data indicate that CRL7 serves as a substrate receptor linked via SKP1-FBXW8 to a
-  neddylated CUL1-RBX1 catalytic module mediating ubiquitination"]
-- Alternative RING partner TRIM21/Ro52 in an SCF(SKP2)-like p27 ligase. [PMID:16880511 "we
-  identify Skp2 as a component of an Skp1-cullin-F-box complex that is based on a Cul1-Ro52 RING finger
-  B-box coiled-coil motif family protein catalytic core"]
+  [source: PMID:35982156 "our data indicate that CRL7 serves as a substrate receptor linked via SKP1-FBXW8 to a neddylated CUL1-RBX1 catalytic module mediating ubiquitination"]
+- Alternative RING partner TRIM21/Ro52 in an SCF(SKP2)-like p27 ligase. [source: PMID:16880511 "we identify Skp2 as a component of an Skp1-cullin-F-box complex that is based on a Cul1-Ro52 RING finger B-box coiled-coil motif family protein catalytic core"]
 
 Canonical outputs (F-box receptor → substrate): SKP2 → p27/CDKN1B, p21, p130 (G1/S);
 beta-TrCP (BTRC/FBXW11) → IkappaB-alpha, beta-catenin, EMI1, CDC25A, DEPTOR, MDM2, TFE3/MITF;

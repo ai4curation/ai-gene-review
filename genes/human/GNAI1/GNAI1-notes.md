@@ -223,8 +223,7 @@ A second, independent review of GNAI1 was made in PR #5350 while this one (#5582
 merging. This review is kept as the base. Ported from #5350:
 
 - PMID:42870023 (Deutsch et al. 2026, Nat Struct Mol Biol), whose smFRET construct is
-  human Gαi1 [PMID:42870023 "previously published minimal cysteine background
-  (C3S;C66A;C214S;C350S;C325A;C351I) of human Gαi1"]. It shows receptor-catalysed GDP
+  human Gαi1 [source: PMID:42870023 "previously published minimal cysteine background (C3S;C66A;C214S;C350S;C325A;C351I) of human Gαi1"]. It shows receptor-catalysed GDP
   release requires opening of the α-helical domain, through a partly open intermediate,
   with agonist efficacy encoded in the rate of opening. Added as a reference and as
   support for the G protein activity core function.

@@ -13,16 +13,11 @@ The best direct human and mammalian process evidence splits into three branches:
   as the activity in mouse liver extracts that preferentially cleaves
   5-hydroxymethylcytosine-modified DNA, showed recombinant EndoG cleavage, and showed
   that 5hmC stimulates conservative recombination in an EndoG-dependent manner
-  [PMID:25355512 Endonuclease G preferentially cleaves 5-hydroxymethylcytosine-modified
-  DNA creating a substrate for recombination., "recombinant EndoG preferentially
-  recognizes and cleaves a core sequence"; "promote conservative recombination in an
-  EndoG-dependent manner"].
+  [source: PMID:25355512 "recombinant EndoG preferentially recognizes and cleaves a core sequence"] (Endonuclease G preferentially cleaves 5-hydroxymethylcytosine-modified DNA creating a substrate for recombination) [source: PMID:25355512 "promote conservative recombination in an EndoG-dependent manner"].
 - **Mitochondrial DNA turnover.** Wiehe et al. used human-cell knockdown, knockout,
   re-expression, and nuclease-mutant assays to show that ENDOG stimulates mitochondrial
   DNA depletion and compensatory mitochondrial DNA replication in a nuclease-dependent
-  manner, especially under oxidative stress [PMID:29719607 Endonuclease G promotes
-  mitochondrial genome cleavage and replication., "EndoG stimulates both mtDNA
-  replication"].
+  manner, especially under oxidative stress [source: PMID:29719607 "EndoG stimulates both mtDNA replication"] (Endonuclease G promotes mitochondrial genome cleavage and replication).
 - **Starvation autophagy.** Wang et al. showed that starvation-released, GSK3beta-
   phosphorylated ENDOG binds YWHAG/14-3-3gamma, freeing TSC2 and VPS34 from YWHAG to
   suppress mTORC1 and initiate autophagy; they also support an endonuclease-dependent
@@ -50,51 +45,33 @@ ENDOG sits in PANTHER PTHR13966 subfamily SF5 with worm CPS-6, yeast NUC1, fissi
 yeast pnu1 and the secreted bacterial nucleases NucA (*Serratia*, *Nostoc*). Two
 sibling subfamilies matter for interpretation. SF19 is EXOG, a metazoan paralog
 produced by duplication of an ancestral mitochondrial endo/exonuclease
-[PMID:18187503 "during metazoan evolution duplication of an ancestral nuclease gene
-obviously generated the paralogous EndoG- and EXOG-protein subfamilies in higher
-eukaryotes"]; a Wing domain converts it into a 5' exonuclease for mtDNA base-excision
-repair [PMID:28466855 "A Wing domain, absent in other ββα-Me members, suppresses
-endonuclease activity"]. SF17 is secreted insect salivary DNases, one of which
+[source: PMID:18187503 "during metazoan evolution duplication of an ancestral nuclease gene obviously generated the paralogous EndoG- and EXOG-protein subfamilies in higher eukaryotes"]; a Wing domain converts it into a 5' exonuclease for mtDNA base-excision
+repair [source: PMID:28466855 "A Wing domain, absent in other ββα-Me members, suppresses endonuclease activity"]. SF17 is secreted insect salivary DNases, one of which
 destroys neutrophil extracellular traps to help *Leishmania* survive
-[PMID:24516388 "Lundep hydrolyzes both ss- and dsDNA with little sequence
-specificity"]. So the same His-Me finger fold is used for mtDNA housekeeping, for
+[source: PMID:24516388 "Lundep hydrolyzes both ss- and dsDNA with little sequence specificity"]. So the same His-Me finger fold is used for mtDNA housekeeping, for
 mtDNA repair, and — on a secreted branch — for host-DNA destruction.
 
 Regulation by a dedicated inhibitor is conserved in outline. Flies have EndoGI
-[PMID:19129189 "We propose that EndoGI protects the cell against low levels of EndoG
-outside mitochondria"], and two 2026 papers independently identify KU80 as the
-mammalian equivalent [PMID:41837724 "The KU80 C-terminal domain (CTD) shares
-structural homology with Drosophila EndoG inhibitor (EGI), directly binds ENDOG and
-inhibits its nuclease activity in vitro"].
+[source: PMID:19129189 "We propose that EndoGI protects the cell against low levels of EndoG outside mitochondria"], and two 2026 papers independently identify KU80 as the
+mammalian equivalent [source: PMID:41837724 "The KU80 C-terminal domain (CTD) shares structural homology with Drosophila EndoG inhibitor (EGI), directly binds ENDOG and inhibits its nuclease activity in vitro"].
 
 Ortholog phenotypes do not transfer cleanly. Worm CPS-6 and fly EndoG degrade
 paternal mtDNA [PMID:27338704, PMID:22421049], but mouse Endog knockouts have normal
-spermatogenesis and sperm mtDNA [PMID:39373150 "our results indicate that ENDOG is
-not essential for spermatogenesis or the elimination of sperm mtDNA in mice"].
+spermatogenesis and sperm mtDNA [source: PMID:39373150 "our results indicate that ENDOG is not essential for spermatogenesis or the elimination of sperm mtDNA in mice"].
 
 ### Human disease: mitochondrial, not immune
 
 One genetically defined patient is reported: biallelic ENDOG variants with absent
 protein, progressive external ophthalmoplegia, mitochondrial myopathy and multiple
-mtDNA deletions in muscle [PMID:35326425 "we report biallelic ENDOG variants
-identified by NGS in a patient with progressive external ophthalmoplegia,
-mitochondrial myopathy and multiple mtDNA deletions in muscle"], plus low-level
-heteroplasmic point mutations in fibroblasts [PMID:35326425 "we detected an
-accumulation of low-level heteroplasmy mtDNA point mutations compared with
-age-matched controls"]. dismech's Gene Table of Neuromuscular Disorders transcription
+mtDNA deletions in muscle [source: PMID:35326425 "we report biallelic ENDOG variants identified by NGS in a patient with progressive external ophthalmoplegia, mitochondrial myopathy and multiple mtDNA deletions in muscle"], plus low-level
+heteroplasmic point mutations in fibroblasts [source: PMID:35326425 "we detected an accumulation of low-level heteroplasmy mtDNA point mutations compared with age-matched controls"]. dismech's Gene Table of Neuromuscular Disorders transcription
 classifies ENDOG under `mitochondrial_myopathies`. MONDO has no ENDOG-specific term;
 such a disease would sit under MONDO:0000090 progressive external ophthalmoplegia
 with mitochondrial DNA deletions.
 
 The other established mammalian phenotype is cardiac. Rat systems genetics mapped a
-blood-pressure-independent left-ventricular-mass locus to Endog [PMID:21979051 "we
-found a loss-of-function mutation in Endog that is associated with increased LVM and
-impaired cardiac function"], with depleted mitochondria and elevated ROS in the
-knockout heart [PMID:21979051 "the Endog-deleted mouse heart had depleted
-mitochondria, mitochondrial dysfunction and elevated levels of reactive oxygen
-species"]; the hypertrophy is ROS-dependent [PMID:29502044 "Cardiomyocyte hypertrophy
-induced by Endonuclease G deficiency requires reactive oxygen radicals
-accumulation"].
+blood-pressure-independent left-ventricular-mass locus to Endog [source: PMID:21979051 "we found a loss-of-function mutation in Endog that is associated with increased LVM and impaired cardiac function"], with depleted mitochondria and elevated ROS in the
+knockout heart [source: PMID:21979051 "the Endog-deleted mouse heart had depleted mitochondria, mitochondrial dysfunction and elevated levels of reactive oxygen species"]; the hypertrophy is ROS-dependent "Cardiomyocyte hypertrophy induced by Endonuclease G deficiency requires reactive oxygen radicals accumulation" (PMID:29502044).
 
 **No immune phenotype is reported for ENDOG loss in any organism.** Human LoF is
 entirely unconstrained in gnomAD v4 (pLI 4.5e-08; o/e LoF 0.97, 22 observed vs 22.6
@@ -106,16 +83,11 @@ causes monogenic SLE.
 
 Two recent yeast papers put the EndoG family on the mtDNA-escape route that feeds
 cytosolic DNA sensing. Nuc1 degrades mtDNA destined to leave the organelle
-[PMID:41638207 "We identify the mechanism by which an intermembrane space nuclease,
-endonuclease G (human ENDOG; yeast Nuc1), prevents mtDNA escape to the cytosol in
-yeast"], and both its catalytic activity and its mitochondrial localization are
-required [PMID:41638207 "Nuc1 nuclease activity and mitochondrial localization are
-essential for preventing mtDNA escape"]; escape runs through mitophagy and the
+[source: PMID:41638207 "We identify the mechanism by which an intermembrane space nuclease, endonuclease G (human ENDOG; yeast Nuc1), prevents mtDNA escape to the cytosol in yeast"], and both its catalytic activity and its mitochondrial localization are
+required [source: PMID:41638207 "Nuc1 nuclease activity and mitochondrial localization are essential for preventing mtDNA escape"]; escape runs through mitophagy and the
 vacuole. Separately, Nuc1 limits transfer of long mtDNA to the nucleus
-[PMID:39227600 "nuclease limits insertion of cDNA and transfer of very long mtDNA"],
-in a paper that frames the metazoan question explicitly [PMID:39227600
-"mitochondrial DNA (mtDNA) or retrotransposon cDNA released to cytoplasm are degraded
-by nucleases to prevent sterile inflammation"].
+[source: PMID:39227600 "nuclease limits insertion of cDNA and transfer of very long mtDNA"],
+in a paper that frames the metazoan question explicitly [source: PMID:39227600 "mitochondrial DNA (mtDNA) or retrotransposon cDNA released to cytoplasm are degraded by nucleases to prevent sterile inflammation"].
 
 Whether human ENDOG does either job is untested. That is the gap worth an
 OpenScientist run, and it is a mechanistic question rather than a disease-gene one.
@@ -128,14 +100,10 @@ OpenScientist run, and it is a mechanistic question rather than a disease-gene o
   has a GEO series indexed by PMID. So an "ENDOG-null interferon signature" cannot be
   read off public transcriptomes today.
 - **NUMT catalog.** 1,637 NUMTs with mtDNA coordinates across 66,083 genomes
-  [PMID:36198798 "More than 99% of individuals had at least one of 1,637 different
-  NUMTs"], including the observation that [PMID:36198798 "NUMTs preferentially
-  involved non-coding mitochondrial DNA, linking transcription and replication to
-  their origin"]. The per-individual genotypes are UK Biobank and restricted, but the
+  [source: PMID:36198798 "More than 99% of individuals had at least one of 1,637 different NUMTs"], including the observation that [source: PMID:36198798 "NUMTs preferentially involved non-coding mitochondrial DNA, linking transcription and replication to their origin"]. The per-individual genotypes are UK Biobank and restricted, but the
   NUMT breakpoint coordinates are published, so breakpoint-versus-motif analysis is
   open.
-- **mtDNA population variation.** gnomAD v3.1 mtDNA [PMID:35074858 "Our gnomAD v3.1
-  release contains population frequencies for 10,850 unique mtDNA variants"] is open
+- **mtDNA population variation.** gnomAD v3.1 mtDNA [source: PMID:35074858 "Our gnomAD v3.1 release contains population frequencies for 10,850 unique mtDNA variants"] is open
   and queryable; it reports heteroplasmy at >=10% only, and explicitly treats NUMT
   misalignment as a false-positive source.
 - **Sub-mitochondrial reference proteomes.** MitoCarta3.0 (PMID:33174596) carries
@@ -160,9 +128,7 @@ Result, in two parts:
   whole signal in deletions flanked by a direct repeat of >=5 bp (fold 1.24) and none in
   repeat-free deletions (fold 0.97, p 0.91). mtDNA direct repeats are themselves G/C-rich,
   so the motif enrichment is collinear with the classical mechanism
-  [file:human/ENDOG/ENDOG-hypotheses/mtdna-breakpoint-motif-enrichment/openscientist.md
-  "a mechanism that does not require ENDOG and fully accounts for the observed G/C-rich
-  localization"].
+  [source: file:human/ENDOG/ENDOG-hypotheses/mtdna-breakpoint-motif-enrichment/openscientist.md "a mechanism that does not require ENDOG and fully accounts for the observed G/C-rich localization"].
 - **NUMTs.** No enrichment in the 66,083-genome catalogue (germline p 0.39, somatic p 0.10)
   or the independent UCSC set (p 0.59). That arm of the hypothesis is refuted.
 
@@ -206,9 +172,7 @@ presequence 16.7% arginine with net charge +5, and no twin CX9C or CX3C motif.
 
 The one solid gain is a negative. ENDOG enters by the cleavable-presequence TIM23 route and
 is **not** a MIA40 disulfide-relay substrate
-[file:human/ENDOG/ENDOG-hypotheses/submitochondrial-localization-ims-vs-matrix/openscientist.md
-"ENDOG is imported via the cleavable-presequence (TOM/TIM23) pathway, not the MIA40
-twin-cysteine pathway"], which rules out the twin-cysteine class of intermembrane-space
+[source: file:human/ENDOG/ENDOG-hypotheses/submitochondrial-localization-ims-vs-matrix/openscientist.md "ENDOG is imported via the cleavable-presequence (TOM/TIM23) pathway, not the MIA40 twin-cysteine pathway"], which rules out the twin-cysteine class of intermembrane-space
 residents such as CHCHD4 and TIMM13. That rests on a cysteine count anyone can repeat.
 
 It does not settle the compartment, and the run is clear about why. The presequence route
@@ -251,12 +215,10 @@ whether to *add* a sub-compartment row rather than whether *this* row should sta
 ran the donor check the organelle policy prescribes, and it settles the row in the
 keep direction. Both PAINT donors carry `GO:0005743`: yeast Nuc1, where the purification
 of the major yeast mitochondrial nuclease places the activity in the inner membrane
-[PMID:3286639 "in the mitochondrial inner membrane"], and human EXOG, by IDA from
+[source: PMID:3286639 "in the mitochondrial inner membrane"], and human EXOG, by IDA from
 PMID:18187503. That EXOG paper turns out to carry the decisive evidence for ENDOG itself,
-not just for the donor [PMID:18187503 "Following mitochondrial subfractionation EXOG and
-EndoG were both found in membrane fractions, co-localizing with CYTC, COX-IV and TOM20"],
-and it explicitly [PMID:18187503 "exclude their presence as soluble proteins of the
-intermembrane space or the mitochondrial matrix"]. Two limits recorded on the row: the
+not just for the donor [source: PMID:18187503 "Following mitochondrial subfractionation EXOG and EndoG were both found in membrane fractions, co-localizing with CYTC, COX-IV and TOM20"],
+and it explicitly [source: PMID:18187503 "exclude their presence as soluble proteins of the intermembrane space or the mitochondrial matrix"]. Two limits recorded on the row: the
 assay used tagged expressed protein, and the membrane fractions co-stained for inner
 (COX-IV) and outer (TOM20) markers together, so it supports membrane association without
 separating inner from outer. The row stays `KEEP_AS_NON_CORE`, now for a stated reason.
@@ -270,9 +232,7 @@ it was wrong, and the reviewer identified exactly why: I justified it as "should
 a curator reading the primary assays", but I had read PMID:36394256, cached its full text,
 and was already quoting it for a core function. That reason correctly rejects run 1's
 inference about the breakpoint landscape; it says nothing about the binding activity. The
-paper shows selectivity in cells [PMID:36394256 "The findings from mito IP studies suggest
-that Endonuclease G only binds to the G-quadruplex forming regions and not to the other
-areas of mtDNA"] plus BG4 colocalisation and in vitro structure work. The gene otherwise
+paper shows selectivity in cells [source: PMID:36394256 "The findings from mito IP studies suggest that Endonuclease G only binds to the G-quadruplex forming regions and not to the other areas of mtDNA"] plus BG4 colocalisation and in vitro structure work. The gene otherwise
 carries no DNA-binding molecular function once `GO:0003676` is narrowed to the catalytic
 terms. The substantive caveat is recorded on the row: selectivity is shown by
 immunoprecipitation and imaging, not by a measured affinity comparison against
@@ -301,15 +261,13 @@ check rested on it, yet it appeared only in a `reason` and a `supported_by`, nev
 title cross-check against the fetched record and no `reference_review`, so a 1988
 abstract-only paper was doing load-bearing work with no recorded adjudication. Declared,
 with the abstract-only state stated, and its quote extended from the bare fragment to the
-clause that carries its subject [PMID:3286639 "The enzyme is located in the mitochondrial
-inner membrane"]. Worth noting that local validation passes either way — nothing in the
+clause that carries its subject [source: PMID:3286639 "The enzyme is located in the mitochondrial inner membrane"]. Worth noting that local validation passes either way — nothing in the
 tooling catches a cited-but-undeclared reference, which is why a reader caught it.
 
 **Figure 3B removes the limit the row was conceding.** I had recorded that
 subfractionation cannot separate inner from outer membrane, which is true of panel A. The
 reviewer pointed at panel B, immunogold electron microscopy, whose legend does separate
-them [PMID:18187503 "Both proteins are often found delineating the cristae, pointing
-towards an association with the inner mitochondrial membrane"]. Cristae are inner
+them [source: PMID:18187503 "Both proteins are often found delineating the cristae, pointing towards an association with the inner mitochondrial membrane"]. Cristae are inner
 membrane, so this speaks to the row's own term. Taken, with the discrepancy inside that
 paper recorded rather than smoothed over: the running text describes the EM for EXOG and
 cites earlier work for mammalian EndoG, so the legend's statement about both proteins is
@@ -344,8 +302,7 @@ review whose whole point is not doing that. Both verified independently before e
 
 **The `PMID:18187503` EndoG construct is bovine, not human.** The reviewer corrected
 credit it had given me in round 2, and it is right. That paper's methods say
-[PMID:18187503 "we expressed 3 × FLAG fusion proteins of human EXOG, and, for comparison,
-of bovine EndoG in mammalian cell lines"], and its Table 1 lists the organisms as
+[source: PMID:18187503 "we expressed 3 × FLAG fusion proteins of human EXOG, and, for comparison, of bovine EndoG in mammalian cell lines"], and its Table 1 lists the organisms as
 [PMID:18187503; not found word for word in our copy: OrganismS. cerevisiaeB. taurusH. sapiens] — yeast Nuc1, bovine EndoG,
 human EXOG. I had read that sentence while pulling the membrane quotes and missed what it
 meant for the claim I then wrote, which was that this is "direct evidence for membrane

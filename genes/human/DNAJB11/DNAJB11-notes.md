@@ -8,10 +8,7 @@ Soluble, glycosylated (N-261), disulfide-bonded Cys-rich domain. Paralog within 
   degradation of proteins... Binds directly to both unfolded proteins that are substrates for ERAD and
   nascent unfolded peptide chains... Stimulates HSPA5 ATPase activity... necessary for maturation and
   correct trafficking of PKD1."]
-- [PMID:18923428 "DnaJ proteins often bind to unfolded substrates and recruit their Hsp70 partners...
-  BiP promoted the release of ERdj3 only in the presence of ATP... a functional interaction between
-  ERdj3 and BiP, including both a direct interaction and the ability to stimulate BiP's ATPase
-  activity are required to release ERdj3 from substrate"]. ERdj3 binds substrate first, recruits BiP,
+- [source: PMID:18923428 "DnaJ proteins often bind to unfolded substrates and recruit their Hsp70 partners... BiP promoted the release of ERdj3 only in the presence of ATP... a functional interaction between ERdj3 and BiP, including both a direct interaction and the ability to stimulate BiP's ATPase activity are required to release ERdj3 from substrate"]. ERdj3 binds substrate first, recruits BiP,
   stimulates BiP ATPase.
 - GOA: GO:0032781 positive regulation of ATP-dependent activity IDA PMID:20335166 (= stimulates BiP
   ATPase). GO:0051787 misfolded protein binding IDA PMID:28597544 + IBA. GO:0051604 protein maturation
@@ -28,9 +25,7 @@ Soluble, glycosylated (N-261), disulfide-bonded Cys-rich domain. Paralog within 
   PMID:28597544 (with SDF2/SDF2L1 Q99470/Q9HCN8). GO:0034663 ER chaperone complex IEA.
 
 ## Disease: ADPKD (PKD6)
-- [PMID:29706351 "Monoallelic Mutations to DNAJB11 Cause Atypical Autosomal-Dominant Polycystic Kidney
-  Disease"]; [PMID:29706351 "DNAJB11 is a co-factor of BiP... maturation and trafficking defects
-  involving the ADPKD protein, PC1, and ADTKD proteins, such as UMOD."]. Phenotype = hybrid ADPKD/ADTKD.
+- "Monoallelic Mutations to DNAJB11 Cause Atypical Autosomal-Dominant Polycystic Kidney Disease" (PMID:29706351); [source: PMID:29706351 "DNAJB11 is a co-factor of BiP... maturation and trafficking defects involving the ADPKD protein, PC1, and ADTKD proteins, such as UMOD."]. Phenotype = hybrid ADPKD/ADTKD.
 
 ## Localization — ER lumen (core). Conflicting IEA over-annotations to flag:
 - ER lumen/ER: well established (UniProt, IDA HPA, TAS Reactome). CORE.

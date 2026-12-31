@@ -15,37 +15,37 @@ HSD17B10 has **two distinct, essential roles** that are functionally independent
      (2S,3S)-3-hydroxy-2-methylbutanoyl-CoA to 2-methyl-3-oxobutanoyl-CoA
      (EC 1.1.1.178; GO:0047015). Deficiency causes the "2-methyl-3-hydroxybutyryl-CoA
      dehydrogenase (MHBD) deficiency" organic aciduria
-     [PMID:20077426 "a deficiency of the mitochondrial enzyme 2-methyl-3-hydroxybutyryl-CoA dehydrogenase (MHBD) involved in isoleucine metabolism"].
+     [source: PMID:20077426 "a deficiency of the mitochondrial enzyme 2-methyl-3-hydroxybutyryl-CoA dehydrogenase (MHBD) involved in isoleucine metabolism"].
    - Broad **(S)-3-hydroxyacyl-CoA dehydrogenase** activity (EC 1.1.1.35; GO:0003857),
      preferring short/medium straight-chain acyl-CoA, e.g. 3-hydroxybutyryl-CoA
-     [PMID:9553139 "This NAD+-dependent dehydrogenase catalyzes the reversible oxidation of L-3-hydroxyacyl-CoAs to form 3-ketoacyl-CoAs, but it does not act on the D-isomers."].
+     [source: PMID:9553139 "This NAD+-dependent dehydrogenase catalyzes the reversible oxidation of L-3-hydroxyacyl-CoAs to form 3-ketoacyl-CoAs, but it does not act on the D-isomers."].
    - Weak intrinsic **17-beta-hydroxysteroid / 3-alpha-hydroxysteroid / alcohol
      dehydrogenase** activity toward steroids, bile acids and 2-propanol
-     [PMID:10600649 "The k(cat) of the ADH activity was three orders of magnitude less than the l-3-hydroxyacyl-CoA dehydrogenase activity but was comparable with that of the enzyme's hydroxysteroid dehydrogenase (HSD) activity for oxidizing 17beta-oestradiol"].
+     [source: PMID:10600649 "The k(cat) of the ADH activity was three orders of magnitude less than the l-3-hydroxyacyl-CoA dehydrogenase activity but was comparable with that of the enzyme's hydroxysteroid dehydrogenase (HSD) activity for oxidizing 17beta-oestradiol"].
    - Multiple steroid/bile-acid substrate specificities were characterized in vitro
-     [PMID:12917011 "we here demonstrate novel activities of 17beta-HSD10. Both species variants oxidize the 20beta-OH and 21-OH groups in C21 steroids, and act as 7beta-OH dehydrogenases of ursodeoxycholic or isoursodeoxycholic acid"; "the human orthologue oxidizes the 7alpha-OH of chenodeoxycholic acid ... and cholic acid"].
+     [source: PMID:12917011 "we here demonstrate novel activities of 17beta-HSD10. Both species variants oxidize the 20beta-OH and 21-OH groups in C21 steroids, and act as 7beta-OH dehydrogenases of ursodeoxycholic or isoursodeoxycholic acid"] [source: PMID:12917011 "the human orthologue oxidizes the 7alpha-OH of chenodeoxycholic acid ... and cholic acid"].
    - Oxidizes the 3-alpha-OH of **allopregnanolone (brexanolone)**, a neurosteroid
-     GABA-A modulator [PMID:19706438 "HSD10(E249Q) was unable to catalyze the dehydrogenation of 2-methyl-3-hydroxybutyryl-CoA and the oxidation of allopregnanolone, a positive modulator of the gamma-aminobutyric acid type A receptor"].
+     GABA-A modulator [source: PMID:19706438 "HSD10(E249Q) was unable to catalyze the dehydrogenation of 2-methyl-3-hydroxybutyryl-CoA and the oxidation of allopregnanolone, a positive modulator of the gamma-aminobutyric acid type A receptor"].
    - Also reported as a **cardiolipin phospholipase C-like** enzyme in vitro
-     [PMID:26338420 "SCADs that prevent neurodegenerative disorders, such as Drosophila Sniffer and human HSD10, oxidize cardiolipin with similar kinetic parameters. HSD10 exhibits a strong preference for cardiolipin with oxidized fatty acids. This activity is inhibited in the presence of the amyloid β peptide."].
+     [source: PMID:26338420 "SCADs that prevent neurodegenerative disorders, such as Drosophila Sniffer and human HSD10, oxidize cardiolipin with similar kinetic parameters. HSD10 exhibits a strong preference for cardiolipin with oxidized fatty acids. This activity is inhibited in the presence of the amyloid β peptide."].
 
 2. **Structural, NON-catalytic moonlighting** as **MRPP2**, an essential subunit of
    **mitochondrial RNase P** (with TRMT10C/MRPP1 and PRORP/MRPP3). This role is
    independent of the dehydrogenase activity.
    - mt-RNase P is a protein-only enzyme that removes tRNA 5' extensions
-     [PMID:18984158 "we identified the components of human mitochondrial RNase P and reconstituted the enzymatic activity from three recombinant proteins ... human mitochondrial RNase P is a protein enzyme that does not require a trans-acting RNA component for catalysis ... composed of a tRNA methyltransferase, a short-chain dehydrogenase/reductase-family member, and a protein of hitherto unknown functional and evolutionary origin"].
+     [source: PMID:18984158 "we identified the components of human mitochondrial RNase P and reconstituted the enzymatic activity from three recombinant proteins ... human mitochondrial RNase P is a protein enzyme that does not require a trans-acting RNA component for catalysis ... composed of a tRNA methyltransferase, a short-chain dehydrogenase/reductase-family member, and a protein of hitherto unknown functional and evolutionary origin"].
    - The MRPP1-MRPP2 (TRMT10C-SDR5C1) subcomplex is a bifunctional
      **m1A9/m1G9 methyltransferase** (SDR5C1/MRPP2 is the non-catalytic partner)
-     [PMID:23042678 "a subcomplex of human mitochondrial RNase P ... is the methyltransferase responsible for m(1)G9 and m(1)A9 formation ... the human mitochondrial enzyme, moreover, requires a short-chain dehydrogenase as a partner protein"].
+     [source: PMID:23042678 "a subcomplex of human mitochondrial RNase P ... is the methyltransferase responsible for m(1)G9 and m(1)A9 formation ... the human mitochondrial enzyme, moreover, requires a short-chain dehydrogenase as a partner protein"].
    - The MRPP1/2 complex is a **tRNA-maturation platform**: after 5' cleavage it
      retains the tRNA and enhances ELAC2 3'-processing and presents the tRNA to the
      CCA-adding enzyme
-     [PMID:29040705 "MRPP1/2 is not only a component of the mitochondrial RNase P but that it retains the tRNA product from the 5'-processing step and significantly enhances the efficiency of ELAC2-catalyzed 3'-processing for 17 of the 22 tRNAs ... presents the nascent tRNA to the mitochondrial CCA-adding enzyme"].
+     [source: PMID:29040705 "MRPP1/2 is not only a component of the mitochondrial RNase P but that it retains the tRNA product from the 5'-processing step and significantly enhances the efficiency of ELAC2-catalyzed 3'-processing for 17 of the 22 tRNAs ... presents the nascent tRNA to the mitochondrial CCA-adding enzyme"].
    - Confirmed by cryo-EM structures of mt-RNase P and mt-RNase Z (ELAC2/SDR5C1/TRMT10C)
      [source: PMID:38824131 "A tetramer of SDR5C1 interacts with a monomer of TRMT10C that wraps around"] (PMID:39516281).
    - Binds tRNA [GOA: GO:0000049 tRNA binding IDA PMID:29040705].
    - Localizes to mitochondrial matrix / nucleoid, initiating RNA processing there
-     [PMID:24703694 "mitochondrial RNA processing enzymes involved in tRNA excision, ribonuclease P (RNase P) and ELAC2 ... associate with nucleoids to initiate RNA processing and ribosome assembly"].
+     [source: PMID:24703694 "mitochondrial RNA processing enzymes involved in tRNA excision, ribonuclease P (RNase P) and ELAC2 ... associate with nucleoids to initiate RNA processing and ribosome assembly"].
 
 ## Disease (HSD10 mitochondrial disease / MHBD deficiency)
 
@@ -53,20 +53,20 @@ X-linked, progressive neurodegeneration, psychomotor regression, seizures,
 cardiomyopathy. Crucially, **symptom severity does NOT correlate with residual
 dehydrogenase activity** — the pathogenic mechanism is loss of the non-enzymatic
 mitochondrial (RNase P/tRNA processing, mitochondrial integrity) function
-[PMID:20077426 "clinical symptoms in patients are not correlated with residual enzymatic activity of mutated HSD10 ... a property of HSD10 independent of its enzymatic activity is essential for structural and functional integrity of mitochondria"];
-[PMID:25575635 title "Mitochondrial energy failure in HSD10 disease is due to defective mtDNA transcript processing"];
-[PMID:24549042 "HSD10 protein levels are significantly reduced ... A reduction in HSD10 levels was accompanied by a reduction in MRPP1 protein ... evidence of impaired processing of precursor tRNA transcripts of the mitochondrial heavy strand"].
+[source: PMID:20077426 "clinical symptoms in patients are not correlated with residual enzymatic activity of mutated HSD10 ... a property of HSD10 independent of its enzymatic activity is essential for structural and functional integrity of mitochondria"];
+"Mitochondrial energy failure in HSD10 disease is due to defective mtDNA transcript processing" (PMID:25575635) (title);
+[source: PMID:24549042 "HSD10 protein levels are significantly reduced ... A reduction in HSD10 levels was accompanied by a reduction in MRPP1 protein ... evidence of impaired processing of precursor tRNA transcripts of the mitochondrial heavy strand"].
 Pathogenic missense mutations (e.g. R130C, D86G, Q165H, K212E, P210S, R226Q, N247S,
 V12L, V176M, E249Q) impair dehydrogenase AND tRNA methylation/processing
-[PMID:25925575 "pathogenic mutations impair SDR5C1-dependent dehydrogenation, tRNA processing and methylation. Some mutations disrupt the homotetramerization of SDR5C1 and/or impair its interaction with TRMT10C"];
-[PMID:26950678 "the p.K212E mutation impairs the SDR5C1-dependent mitochondrial RNase P activities"];
-[PMID:28888424 "Both mutant proteins showed significant reduction in the dehydrogenase, methyltransferase and tRNA processing activities compared to wildtype"].
+[source: PMID:25925575 "pathogenic mutations impair SDR5C1-dependent dehydrogenation, tRNA processing and methylation. Some mutations disrupt the homotetramerization of SDR5C1 and/or impair its interaction with TRMT10C"];
+[source: PMID:26950678 "the p.K212E mutation impairs the SDR5C1-dependent mitochondrial RNase P activities"];
+[source: PMID:28888424 "Both mutant proteins showed significant reduction in the dehydrogenase, methyltransferase and tRNA processing activities compared to wildtype"].
 
 ## ABAD/ERAB (Alzheimer / Aβ) — treat as disease-association binding, non-core
 
 Historically discovered as an intracellular Aβ-binding protein (ERAB/ABAD) that
 mediates neurotoxicity; identical to SCHAD
-[PMID:9553139 "the amino acid sequence of this human brain enzyme is identical to that of an endoplasmic reticulum amyloid beta-peptide-binding protein (ERAB), which mediates neurotoxicity in Alzheimer's disease"].
+[source: PMID:9553139 "the amino acid sequence of this human brain enzyme is identical to that of an endoplasmic reticulum amyloid beta-peptide-binding protein (ERAB), which mediates neurotoxicity in Alzheimer's disease"].
 The Aβ (APP) interaction is real but is a disease-association / binding role, not the
 protein's evolved core function. Kept as non-core.
 

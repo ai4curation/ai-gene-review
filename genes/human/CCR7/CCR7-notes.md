@@ -17,25 +17,19 @@ the ISS/IEA rows, found by listing P47774 experimental annotations in QuickGO (P
 
 ## Receptor identity and ligands
 
-- Cloned as EBV-induced gene 1, a lymphocyte GPCR [PMID:8383238 "EBI 1 is expressed exclusively in B- and
-  T-lymphocyte cell lines and in lymphoid tissues and is highly homologous to the interleukin 8
-  receptors"].
-- CCL19 is a specific ligand [PMID:9153236 "ELC-SEAP was found to bind specifically to an orphan receptor
-  EBI1"; "We propose EBI1 to be designated as CCR7"]; CCL21 is the second ligand [PMID:9507024 "SLC is a
-  high affinity functional ligand for chemokine receptor 7 (CCR7)"].
+- Cloned as EBV-induced gene 1, a lymphocyte GPCR [source: PMID:8383238 "EBI 1 is expressed exclusively in B- and T-lymphocyte cell lines and in lymphoid tissues and is highly homologous to the interleukin 8 receptors"].
+- CCL19 is a specific ligand [source: PMID:9153236 "ELC-SEAP was found to bind specifically to an orphan receptor EBI1"] [source: PMID:9153236 "We propose EBI1 to be designated as CCR7"]; CCL21 is the second ligand [source: PMID:9507024 "SLC is a high affinity functional ligand for chemokine receptor 7 (CCR7)"].
 - Biased signaling: both ligands activate G protein equally, only CCL19 drives GRK phosphorylation,
-  beta-arrestin recruitment and desensitization [PMID:15054093 "CCL19 and CCL21 place CCR7 in
-  functionally distinct conformations that are independent of their G protein-coupling potency"].
+  beta-arrestin recruitment and desensitization [source: PMID:15054093 "CCL19 and CCL21 place CCR7 in functionally distinct conformations that are independent of their G protein-coupling potency"].
 - Structure: crystal structure with an intracellular allosteric antagonist [PMID:31442409] (not cached;
   background only).
 
 ## In vivo role
 
-- CCR7-deficient mice: lymphocyte and DC homing to secondary lymphoid organs fails [PMID:10520991 "Upon
-  activation, mature skin dendritic cells fail to migrate into the draining lymph nodes"]; delayed
+- CCR7-deficient mice: lymphocyte and DC homing to secondary lymphoid organs fails [source: PMID:10520991 "Upon activation, mature skin dendritic cells fail to migrate into the draining lymph nodes"]; delayed
   antibody responses and absent DTH are downstream of the homing defect.
 - Review: thymic architecture, HEV homing of naive/regulatory T cells, lymphatic DC migration
-  [PMID:18379575 "lymph-node homing of naive and regulatory T cells via high endothelial venules"].
+  [source: PMID:18379575 "lymph-node homing of naive and regulatory T cells via high endothelial venules"].
 - Thymus: Ccr7-/- thymocytes show defective negative selection [PMID:17785582].
 - Neutrophil subpopulation expresses CCR7 and migrates to lymph nodes [PMID:21051556].
 

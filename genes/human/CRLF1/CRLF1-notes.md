@@ -6,9 +6,9 @@ Reviewed 2026-12-23. Status DRAFT. All 47 GOA rows reviewed; rows sharing a term
 ## What the gene is
 
 A secreted, membrane-anchorless member of the type I cytokine receptor family that chaperones the
-secretion of CLCF1 [PMID:10966616 "CLF expression was required for CLC secretion, and the complex acted only on cells expressing functional CNTF receptors."].
-Structure: [PMID:36930708 "CLCF1 sites 2 and 3 are engaged by two CRLF1 molecules analogous to how they are engaged by gp130 and LIFR in the CLCF1 signaling complex."]
-and [PMID:36930708 "However, our structure of the CRLF1-CLCF1-CNTFRα complex shows that CLRF1 does not contact CNTFRα directly, and CNTFRα is not required for CLCF1-mediated CRLF1 dimerization."].
+secretion of CLCF1 [source: PMID:10966616 "CLF expression was required for CLC secretion, and the complex acted only on cells expressing functional CNTF receptors."].
+Structure: [source: PMID:36930708 "CLCF1 sites 2 and 3 are engaged by two CRLF1 molecules analogous to how they are engaged by gp130 and LIFR in the CLCF1 signaling complex."]
+and [source: PMID:36930708 "However, our structure of the CRLF1-CLCF1-CNTFRα complex shows that CLRF1 does not contact CNTFRα directly, and CNTFRα is not required for CLCF1-mediated CRLF1 dimerization."].
 Also pairs with IL-27 p28 (PMID:19933857).
 
 ## Sources and limits

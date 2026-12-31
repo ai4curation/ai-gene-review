@@ -13,18 +13,13 @@ PubMed/PMC research. The evidence synthesis is in
 
 ELAVL2 (HuB/Hel-N1) is a neural ELAV-family RNA-binding protein with three RRMs.
 Human biochemical studies show that Hel-N1 binds mRNA 3'-UTRs and selects A/U-
-rich RNA sequences [PMID:8158249 "can bind to the 3' untranslated region (3'
-UTR) of Id mRNA, a transcript that"] [PMID:7972035 "combinatorial libraries
-yielded (A+U)-rich consensus sequences for both Hel-N1"]. A family study that
+rich RNA sequences [source: PMID:8158249 "can bind to the 3' untranslated region (3' UTR) of Id mRNA, a transcript that"] [source: PMID:7972035 "combinatorial libraries yielded (A+U)-rich consensus sequences for both Hel-N1"]. A family study that
 explicitly includes Hel-N1 independently records AU-rich 3'-UTR recognition
-[PMID:10710437 "include HuC, HuD, Hel-N1 and HuR. These proteins bind to AU-rich
-elements in the"].
+[source: PMID:10710437 "include HuC, HuD, Hel-N1 and HuR. These proteins bind to AU-rich elements in the"].
 
 Human-neuron perturbation studies reveal two major downstream RNA-processing
 roles. ELAVL2 reduction changes alternatively spliced transcripts
-[PMID:27260404 "spliced genes resulting from haploinsufficient levels of
-ELAVL2."]. A separate study shows that [PMID:37862432 "Depleting ELAVL2 in WT
-neurons led to global shortening of 3'UTR"], establishing a role in distal
+[source: PMID:27260404 "spliced genes resulting from haploinsufficient levels of ELAVL2."]. A separate study shows that [source: PMID:37862432 "Depleting ELAVL2 in WT neurons led to global shortening of 3'UTR"], establishing a role in distal
 poly(A)-site choice and 3'-UTR lengthening. Long 3'-UTRs increase endogenous
 dsRNA and tonic antiviral signaling in that experimental system, but these
 immune phenotypes are treated as downstream context rather than ELAVL2's primary

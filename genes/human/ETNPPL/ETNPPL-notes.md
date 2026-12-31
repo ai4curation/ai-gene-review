@@ -35,9 +35,9 @@ cached into `publications/`.
 ### Molecular function (experimental, human protein)
 
 - Recombinant human AGXT2L1 converts phosphoethanolamine to ammonia, Pi and acetaldehyde
-  [PMID:22241472 "AGXT2L1 catalyzed a similar reaction on phosphoethanolamine, converting it to ammonia, inorganic phosphate, and acetaldehyde."]
+  [source: PMID:22241472 "AGXT2L1 catalyzed a similar reaction on phosphoethanolamine, converting it to ammonia, inorganic phosphate, and acetaldehyde."]
   UniProt records Km 680 uM, Vmax 1.46 umol/min/mg at pH 7.4 (ECO:0000269 PubMed:22241472).
-- Lacks transaminase activity [PMID:22241472 "Unlike AGXT2, AGXT2L1 and AGXT2L2 did not act as transaminases"];
+- Lacks transaminase activity [source: PMID:22241472 "Unlike AGXT2, AGXT2L1 and AGXT2L2 did not act as transaminases"];
   at least 500-fold more active as lyase than aminotransferase and very selective for
   O-phosphoethanolamine [PMID:23761375].
 - Kinetics: dianion-binding active site; an unusual stable Michaelis complex (400 nm

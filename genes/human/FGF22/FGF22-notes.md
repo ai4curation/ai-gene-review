@@ -9,22 +9,19 @@ Selected because GOA carries no positive experimental evidence code for this ent
 - 170-residue precursor, cleavable signal peptide 1–22 (`ECO:0000255`), mature chain 23–170,
   no transmembrane segment, no reported PTMs. UniProt `SUBCELLULAR LOCATION: Secreted`
   (`ECO:0000305`), keyword `Secreted`, `PE 1: Evidence at protein level`.
-- Cloned from human placenta [PMID:11342227 "We isolated cDNA encoding a novel fibroblast growth
-  factor (FGF-22) (170 amino acids) from human placenta"]; closest relatives FGF-10 (~46% identity)
+- Cloned from human placenta [source: PMID:11342227 "We isolated cDNA encoding a novel fibroblast growth factor (FGF-22) (170 amino acids) from human placenta"]; closest relatives FGF-10 (~46% identity)
   and FGF-7 (~40%).
 - Member of PANTHER family PTHR11486 (FIBROBLAST GROWTH FACTOR), InterPro IPR002209
   (Fibroblast_GF_fam), Pfam PF00167, i.e. the heparin-binding growth-factor fold.
 - Within the FGF family it belongs to the **FGF7 (FGF3/7/10/22) paracrine subfamily**, not to the
-  endocrine FGF19/21/23 subfamily [PMID:30809251 "The FGF7 subfamily is the sole subfamily expressed
-  exclusively in the mesenchyme, and interacts primarily with the "b" isoforms of FGFR2 (FGFR2b)
-  and, to a lesser extent, FGFR1 (FGFR1b)"]. This placement is the single most load-bearing fact in
+  endocrine FGF19/21/23 subfamily [source: PMID:30809251 "The FGF7 subfamily is the sole subfamily expressed exclusively in the mesenchyme, and interacts primarily with the b isoforms of FGFR2 (FGFR2b) and, to a lesser extent, FGFR1 (FGFR1b)"]. This placement is the single most load-bearing fact in
   this review: it fixes the receptor specificity, the heparan-sulfate dependence, and the fact that
   FGF22 is *not* a Klotho-dependent metabolic hormone.
 - Tissue distribution: human skin, brain and ovary [PMID:40139106]; HPA "Tissue enhanced (brain,
   skin)". In mouse, skin (inner root sheath of the hair follicle), brain, retina, spinal cord and
   cochlea.
 - A 2025 review states that human and mouse FGF22 each produce **two splice isoforms**
-  [PMID:40139106 "in humans and mice, FGF22 is produced as two isoforms by alternative splicing"].
+  [source: PMID:40139106 "in humans and mice, FGF22 is produced as two isoforms by alternative splicing"].
   UniProt Q9HCT0 records no alternative products and only one MANE transcript (NM_020637.2). Not
   filed as a `MISSING_ISOFORM` defect because no second accession or transcript could be identified
   from here to put in `corrected_value`; raised as a `suggested_questions` entry instead.

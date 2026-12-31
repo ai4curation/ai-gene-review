@@ -10,28 +10,28 @@ exported from mitochondria is cleaved in the cytosol.
 
 - RecName in UniProt: "ATP-citrate synthase"; AltName "ATP-citrate (pro-S-)-lyase";
   "Citrate cleavage enzyme"; EC 2.3.3.8
-  [file:human/ACLY/ACLY-uniprot.txt "RecName: Full=ATP-citrate synthase"].
+  [source: file:human/ACLY/ACLY-uniprot.txt "RecName: Full=ATP-citrate synthase"].
 - CATALYTIC ACTIVITY (UniProt / Rhea RHEA:21160): "oxaloacetate + acetyl-CoA + ADP +
   phosphate = citrate + ATP + CoA"; physiological direction right-to-left (i.e.
   citrate + ATP + CoA -> acetyl-CoA + oxaloacetate + ADP + Pi)
-  [file:human/ACLY/ACLY-uniprot.txt "Reaction=oxaloacetate + acetyl-CoA + ADP +"].
+  [source: file:human/ACLY/ACLY-uniprot.txt "Reaction=oxaloacetate + acetyl-CoA + ADP +"].
 - FUNCTION: "Catalyzes the cleavage of citrate into oxaloacetate and acetyl-CoA, the
   latter serving as common substrate in multiple biochemical reactions in protein,
   carbohydrate and lipid metabolism."
-  [file:human/ACLY/ACLY-uniprot.txt "Catalyzes the cleavage of citrate into oxaloacetate and"].
-- COFACTOR: Mg(2+) [file:human/ACLY/ACLY-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420"].
-- SUBUNIT: Homotetramer [file:human/ACLY/ACLY-uniprot.txt "SUBUNIT: Homotetramer."].
+  [source: file:human/ACLY/ACLY-uniprot.txt "Catalyzes the cleavage of citrate into oxaloacetate and"].
+- COFACTOR: Mg(2+) [source: file:human/ACLY/ACLY-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420"].
+- SUBUNIT: Homotetramer [source: file:human/ACLY/ACLY-uniprot.txt "SUBUNIT: Homotetramer."].
 - SUBCELLULAR LOCATION: Cytoplasm, cytosol
-  [file:human/ACLY/ACLY-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytosol"].
+  [source: file:human/ACLY/ACLY-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytosol"].
 - Active site His-760, tele-phosphohistidine intermediate; the H760A mutant has reduced
-  activity [file:human/ACLY/ACLY-uniprot.txt "Tele-phosphohistidine intermediate"].
+  activity [source: file:human/ACLY/ACLY-uniprot.txt "Tele-phosphohistidine intermediate"].
 
 ## Supporting literature (all cached)
 
 - **PMID:1371749** (Elshourbagy 1992, abstract-only): cloning/expression of human ACLY
   cDNA; enzymatically active recombinant enzyme; His->Ala mutagenesis of the catalytic
   histidine "diminishes the catalytic activity of the expressed ATP-citrate lyase
-  protein" [PMID:1371749 "Site-specific mutagenesis of His765----Ala diminishes the catalytic activity of the expressed"].
+  protein" [source: PMID:1371749 "Site-specific mutagenesis of His765----Ala diminishes the catalytic activity of the expressed"].
   Note the paper numbers the catalytic His as 765 (its 1105-aa numbering); UniProt maps
   the active-site His to residue 760. This is the primary source for the BHF-UCL
   experimental annotations (MF, acetyl-CoA/citrate/oxaloacetate metabolism, ATP binding).
@@ -39,7 +39,7 @@ exported from mitochondria is cleaved in the cytosol.
   generator of cytosolic acetyl-coenzymeA, which is required for both fatty acid and
   cholesterol biosynthesis"; purified recombinant enzyme "observed to exist as a
   tetramer by gel filtration chromatography"
-  [PMID:9116495 "ATP:citrate lyase (ACL) is a major generator of cytosolic acetyl-coenzymeA"].
+  [source: PMID:9116495 "ATP:citrate lyase (ACL) is a major generator of cytosolic acetyl-coenzymeA"].
 - **PMID:10653665** (Potapova 2000, abstract-only): kinetic characterization;
   phosphorylation by PKA increases Vmax 6-fold and abolishes homotropic allosteric
   regulation by citrate; fructose 6-phosphate is a potent activator. Supports catalytic
@@ -49,7 +49,7 @@ exported from mitochondria is cleaved in the cytosol.
   oxaloacetate using citrate, CoA, and ATP as substrates and Mg(2+) as a necessary
   cofactor"; "The ACL-dependent synthesis of acetyl-CoA is thought to be an essential
   step for the de novo synthesis of fatty acids and cholesterol"
-  [PMID:19286649 "The ACL-dependent synthesis of acetyl-CoA is thought to be an essential"].
+  [source: PMID:19286649 "The ACL-dependent synthesis of acetyl-CoA is thought to be an essential"].
 - **PMID:23932781** (Lin 2013, abstract-only): ACLY acetylated at K540/K546/K554 by
   PCAF under high glucose; acetylation blocks ubiquitylation, stabilizes ACLY and
   "promotes de novo lipid synthesis, cell proliferation, and tumor growth"; SIRT2

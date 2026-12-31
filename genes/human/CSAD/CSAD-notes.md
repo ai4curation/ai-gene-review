@@ -6,32 +6,26 @@ UniProt: Q9Y600 (CSAD_HUMAN). Gene HGNC:18966 (synonym CSD). Chromosome 12.
 ## Identity and family
 - Name: Cysteine sulfinic acid decarboxylase; AltNames: Cysteine-sulfinate
   decarboxylase, Sulfinoalanine decarboxylase; also annotated Aspartate
-  1-decarboxylase (secondary activity) [file:human/CSAD/CSAD-uniprot.txt
-  "RecName: Full=Cysteine sulfinic acid decarboxylase"].
+  1-decarboxylase (secondary activity) [source: file:human/CSAD/CSAD-uniprot.txt "RecName: Full=Cysteine sulfinic acid decarboxylase"].
 - Belongs to the group II decarboxylase family (glutamate-decarboxylase-like /
   DOPA decarboxylase-like fold; Type I PLP-dependent aspartate
-  aminotransferase-like major domain) [file:human/CSAD/CSAD-uniprot.txt
-  "Belongs to the group II decarboxylase family."]. InterPro IPR002129
+  aminotransferase-like major domain) [source: file:human/CSAD/CSAD-uniprot.txt "Belongs to the group II decarboxylase family."]. InterPro IPR002129
   (PyrdxlP-dep_de-COase); Pfam PF00282 (Pyridoxal_deC); PANTHER
   PTHR45677:SF8 CYSTEINE SULFINIC ACID DECARBOXYLASE.
 
 ## Molecular function / catalysis
 - PLP (pyridoxal 5'-phosphate)-dependent decarboxylase. Cofactor:
   pyridoxal 5'-phosphate, established from the crystal structure in complex
-  with PLP (Ref.6, SGC) [file:human/CSAD/CSAD-uniprot.txt
-  "Name=pyridoxal 5'-phosphate; Xref=ChEBI:CHEBI:597326;"]. PLP is bound via a
+  with PLP (Ref.6, SGC) [source: file:human/CSAD/CSAD-uniprot.txt "Name=pyridoxal 5'-phosphate; Xref=ChEBI:CHEBI:597326;"]. PLP is bound via a
   Schiff base to Lys305 (MOD_RES 305 "N6-(pyridoxal phosphate)lysine").
 - Catalyzes the decarboxylation of L-aspartate, 3-sulfino-L-alanine (cysteine
   sulfinic acid / L-cysteinesulfinate) and L-cysteate to beta-alanine,
   hypotaurine and taurine respectively; the preferred substrate is
   3-sulfino-L-alanine; does not decarboxylate glutamate
-  [file:human/CSAD/CSAD-uniprot.txt "sulfino-L-alanine. Does not exhibit any
-  decarboxylation activity toward"].
+  [source: file:human/CSAD/CSAD-uniprot.txt "sulfino-L-alanine. Does not exhibit any decarboxylation activity toward"].
 - Principal committed reaction (EC 4.1.1.29): 3-sulfino-L-alanine + H+ ->
-  hypotaurine + CO2 [file:human/CSAD/CSAD-uniprot.txt
-  "Reaction=3-sulfino-L-alanine + H(+) = hypotaurine + CO2;"]. Can also convert
-  L-cysteate -> taurine + CO2 [file:human/CSAD/CSAD-uniprot.txt
-  "Reaction=L-cysteate + H(+) = taurine + CO2;"].
+  hypotaurine + CO2 [source: file:human/CSAD/CSAD-uniprot.txt "Reaction=3-sulfino-L-alanine + H(+) = hypotaurine + CO2;"]. Can also convert
+  L-cysteate -> taurine + CO2 [source: file:human/CSAD/CSAD-uniprot.txt "Reaction=L-cysteate + H(+) = taurine + CO2;"].
 - Secondary/promiscuous aspartate 1-decarboxylase activity (EC 4.1.1.11):
   L-aspartate + H+ -> beta-alanine + CO2, inferred by similarity to mouse
   Csad (Q9DBE0). This is a minor side activity, not the physiological core role.
@@ -39,8 +33,7 @@ UniProt: Q9Y600 (CSAD_HUMAN). Gene HGNC:18966 (synonym CSD). Chromosome 12.
 ## Pathway / biological process
 - Committed step of taurine/hypotaurine biosynthesis: "Organosulfur
   biosynthesis; taurine biosynthesis; hypotaurine from L-cysteine: step 2/2"
-  [file:human/CSAD/CSAD-uniprot.txt "PATHWAY: Organosulfur biosynthesis; taurine
-  biosynthesis; hypotaurine"]. Hypotaurine is subsequently oxidized to taurine.
+  [source: file:human/CSAD/CSAD-uniprot.txt "PATHWAY: Organosulfur biosynthesis; taurine biosynthesis; hypotaurine"]. Hypotaurine is subsequently oxidized to taurine.
 - CSAD is the principal route of endogenous taurine synthesis in mammals
   (highest in liver). GO BP terms in GOA: taurine biosynthetic process
   (GO:0042412), L-cysteine catabolic process (GO:0019448). NB the more specific
@@ -54,14 +47,13 @@ UniProt: Q9Y600 (CSAD_HUMAN). Gene HGNC:18966 (synonym CSD). Chromosome 12.
   membrane/signal features.
 
 ## Subunit / structure
-- Homodimer [file:human/CSAD/CSAD-uniprot.txt "SUBUNIT: Homodimer."]. Crystal
+- Homodimer [source: file:human/CSAD/CSAD-uniprot.txt "SUBUNIT: Homodimer."]. Crystal
   structure PDB 2JIS at 1.6 Å solved by the Structural Genomics Consortium in
   complex with PLP (Ref.6).
 
 ## Tissue expression
 - Expressed in liver and brain; expressed in both astrocytes and neurons, with
-  lower levels in astrocytes [file:human/CSAD/CSAD-uniprot.txt "Expressed in
-  liver and brain. Also expressed in"], per PMID:26327310 (Winge et al. 2015,
+  lower levels in astrocytes [source: file:human/CSAD/CSAD-uniprot.txt "Expressed in liver and brain. Also expressed in"], per PMID:26327310 (Winge et al. 2015,
   Neurochem Int; abstract-only, NOT cached locally). This paper also compares
   CSAD and its paralog GADL1, showing they have distinct biochemical properties
   and brain-expression patterns.

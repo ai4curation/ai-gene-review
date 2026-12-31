@@ -18,7 +18,7 @@ best-established, distinct activities reported in the literature are:
    references and is NOT cached in this repo, so it cannot be used for verbatim supporting_text;
    however, the UniProt IntAct interaction table directly records BCL2L13 binding to the human Atg8
    ortholog GABARAPL2 (P60520), consistent with the LIR-dependent receptor model.
-   [file:human/BCL2L13/BCL2L13-uniprot.txt "Q9BXK5; P60520: GABARAPL2; NbExp=4; IntAct=EBI-747430, EBI-720116;"]
+   [source: file:human/BCL2L13/BCL2L13-uniprot.txt "Q9BXK5; P60520: GABARAPL2; NbExp=4; IntAct=EBI-747430, EBI-720116;"]
    UniProt/Ensembl GOA also carries GO:0000423 mitophagy (IEA:Ensembl) and GO:0007005 mitochondrion
    organization (IEA:Ensembl), reflecting this role, though these specific terms are not in the
    seeded existing_annotations set.
@@ -28,15 +28,15 @@ best-established, distinct activities reported in the literature are:
    BCL-2 homolog whose cell-death activity is induced by its membrane-anchored C-terminal domain
    (the unique insertion + TM), NOT by its BH motifs, and is blocked by caspase inhibitors/IAPs but
    not by Bcl-xL. Notably it does NOT heterodimerize with other BCL-2-family members.
-   [PMID:11262395 "Bcl-rambo was localized to mitochondria, and its overexpression induces apoptosis that is specifically blocked by the caspase inhibitors, IAPs, whereas inhibitors controlling upstream events of either the 'death receptor' (FLIP, FADD-DN) or the 'mitochondrial' pro-apoptotic pathway (Bcl-x(L)) had no effect."]
-   [PMID:11262395 "No interaction of Bcl-rambo with either anti-apoptotic (Bcl-2, Bcl-x(L), Bcl-w, A1, MCL-1, E1B-19K, and BHRF1) or pro-apoptotic (Bax, Bak, Bik, Bid, Bim, and Bad) members of the Bcl-2 family was observed."]
-   [PMID:11262395 "Bcl-rambo constitutes a novel type of pro-apoptotic Bcl-2 member that triggers cell death independently of its BH motifs."]
+   [source: PMID:11262395 "Bcl-rambo was localized to mitochondria, and its overexpression induces apoptosis that is specifically blocked by the caspase inhibitors, IAPs, whereas inhibitors controlling upstream events of either the 'death receptor' (FLIP, FADD-DN) or the 'mitochondrial' pro-apoptotic pathway (Bcl-x(L)) had no effect."]
+   [source: PMID:11262395 "No interaction of Bcl-rambo with either anti-apoptotic (Bcl-2, Bcl-x(L), Bcl-w, A1, MCL-1, E1B-19K, and BHRF1) or pro-apoptotic (Bax, Bak, Bik, Bid, Bim, and Bad) members of the Bcl-2 family was observed."]
+   [source: PMID:11262395 "Bcl-rambo constitutes a novel type of pro-apoptotic Bcl-2 member that triggers cell death independently of its BH motifs."]
 
 The apoptosis function is the basis of the GOA NAS annotations (PMID:11262395): apoptotic process
 (GO:0006915), mitochondrion (GO:0005739), cysteine-type endopeptidase activator activity involved
 in apoptotic process (GO:0008656, i.e. caspase-3 activation), and membrane (GO:0016020, IDA).
 UniProt FUNCTION: "May promote the activation of caspase-3 and apoptosis."
-[file:human/BCL2L13/BCL2L13-uniprot.txt "FUNCTION: May promote the activation of caspase-3 and apoptosis."]
+[source: file:human/BCL2L13/BCL2L13-uniprot.txt "FUNCTION: May promote the activation of caspase-3 and apoptosis."]
 
 The original overexpression-driven apoptosis phenotype is the historical view; the more recent and
 mechanistically distinct mitophagy-receptor role (Atg32 homolog) is now regarded as a central,
@@ -48,8 +48,8 @@ context-dependent apoptosis annotations is the main curation task.
 Legionella pneumophila effector SidF specifically interacts with and neutralizes BNIP3 and Bcl-rambo
 to inhibit host macrophage apoptosis, confirming Bcl-rambo as a genuine pro-death host protein and a
 pathogen target. UniProt IntAct records Q9BXK5-sidF (Q5ZSD5, Xeno).
-[PMID:17360363 "SidF contributes to apoptosis resistance in L. pneumophila-infected cells by specifically interacting with and neutralizing the effects of BNIP3 and Bcl-rambo, two proapoptotic members of Bcl2 protein family."]
-[PMID:17360363 "binding of SidF to Bcl-rambo can be detected under various conditions, including in cells in which SidF is delivered directly from the bacterium"]
+[source: PMID:17360363 "SidF contributes to apoptosis resistance in L. pneumophila-infected cells by specifically interacting with and neutralizing the effects of BNIP3 and Bcl-rambo, two proapoptotic members of Bcl2 protein family."]
+[source: PMID:17360363 "binding of SidF to Bcl-rambo can be detected under various conditions, including in cells in which SidF is delivered directly from the bacterium"]
 The seeded GO:0005515 protein binding IPI from PMID:17360363 corresponds to this SidF interaction;
 as bare protein binding it is uninformative and is marked over-annotated.
 
@@ -57,7 +57,7 @@ as bare protein binding it is uninformative and is marked over-annotated.
 
 UniProt: Isoform 2 (canonical, Q9BXK5-1): Mitochondrion membrane; Single-pass membrane protein;
 Nucleus. Isoform 1 (Q9BXK5-2, a short 201-aa form): Nucleus.
-[file:human/BCL2L13/BCL2L13-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 2]: Mitochondrion membrane"]
+[source: file:human/BCL2L13/BCL2L13-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 2]: Mitochondrion membrane"]
 Mitochondrial (outer) membrane is the core functional location. The Nucleus localization is reported
 (largely for the truncated isoform 1, which lacks the TM anchor) and is secondary; isoform 1
 (Q9BXK5-2) ends at residue 201 (VSP_000526/VSP_000527) and is nuclear.
@@ -104,10 +104,7 @@ verbatim supporting_text).
   via a WXXI/LIR motif and induces both mitochondrial fragmentation and mitophagy. BH domains drive
   fragmentation; the WXXI/LIR motif drives mitophagy. Fragmentation occurs without DRP1/DNM1L, and
   mitophagy proceeds in Parkin-deficient cells (ubiquitin-independent, Parkin-independent).
-  [PMID:26146385 "Bcl2-L-13 binds to LC3 through the WXXI motif and induces mitochondrial fragmentation
-  and mitophagy in HEK293 cells... BH domains are important for the fragmentation, while the WXXI motif
-  facilitates mitophagy... induces mitochondrial fragmentation in the absence of Drp1, while it induces
-  mitophagy in Parkin-deficient cells"] (Murakawa 2015, Nat Commun). This grounds the existing
+  [source: PMID:26146385 "Bcl2-L-13 binds to LC3 through the WXXI motif and induces mitochondrial fragmentation and mitophagy in HEK293 cells... BH domains are important for the fragmentation, while the WXXI motif facilitates mitophagy... induces mitochondrial fragmentation in the absence of Drp1, while it induces mitophagy in Parkin-deficient cells"] (Murakawa 2015, Nat Commun). This grounds the existing
   description/core_functions that were previously inferred only from UniProt.
 
 - NEW (mechanism): Phosphorylation regulates the receptor. A Ser site adjacent to the LIR
@@ -130,21 +127,17 @@ verbatim supporting_text).
   promotes mitochondrial fission and high mitophagy flux by targeting DNM1L at Ser616, supporting tumor
   proliferation/invasion. This is notable because it is DNM1L(DRP1)-DEPENDENT, in apparent contrast to
   the DRP1-independent fragmentation seen by Murakawa 2015 - i.e., context-dependent fission wiring.
-  [PMID:37660127 "BCL2L13 targeted DNM1L at the Ser616 site, leading to mitochondrial fission and high
-  mitophagy flux"] (Wang 2023, Cell Death Dis). Do NOT use this to override the DRP1-independent core
+  [source: PMID:37660127 "BCL2L13 targeted DNM1L at the Ser616 site, leading to mitochondrial fission and high mitophagy flux"] (Wang 2023, Cell Death Dis). Do NOT use this to override the DRP1-independent core
   claim; both are valid in their respective contexts.
 
 - NEW (interactor/pathway, disease): In diabetic kidney disease, BCL2L13 was identified by LC-MS/MS as
   an interacting partner of the inner-membrane protease YME1L; YME1L promotes BCL2L13 phosphorylation,
   strengthening BCL2L13-LC3 binding and mitophagy to restrain renal tubular senescence.
-  [PMID:38494498 "BCL2L13... as an interacting partner of YME1L. Furthermore, YME1L was found to
-  promote the phosphorylation of BCL2L13"] (Luo 2024, Biol Res). New YME1L interactor.
+  [source: PMID:38494498 "BCL2L13... as an interacting partner of YME1L. Furthermore, YME1L was found to promote the phosphorylation of BCL2L13"] (Luo 2024, Biol Res). New YME1L interactor.
 
 - NEW (disease, prognosis): In clear-cell and papillary renal cell carcinoma, BCL2L13 is downregulated
   and lower expression correlates with poorer prognosis (independent of grade); BCL2L13 is positively
-  correlated with and acts through SLC25A4/ANT in its pro-apoptotic pathway. [PMID:34193180
-  "Down-regulation of BCL2L13 renders poor prognosis in ccRCC and pRCC... actively correlates with
-  SLC25A4"] (Meng 2021, Cancer Cell Int). Contrasts with the pro-survival/oncogenic role in GBM,
+  correlated with and acts through SLC25A4/ANT in its pro-apoptotic pathway. [source: PMID:34193180 "Down-regulation of BCL2L13 renders poor prognosis in ccRCC and pRCC... actively correlates with SLC25A4"] (Meng 2021, Cancer Cell Int). Contrasts with the pro-survival/oncogenic role in GBM,
   reinforcing strong context/tissue dependence.
 
 - PROVISIONAL / not used to change annotations: a 2024 study reports miR-449b-5p directly targets the

@@ -16,8 +16,7 @@ RB1-centric. UniProt features fix the domain layout: `DNA_BIND 110..194`, a
 The protein is an obligate heterodimer, which matters for grading nearly every MF row
 [UniProt Q01094, "SUBUNIT: Component of the DRTF1/E2F transcription factor complex. Forms"].
 TFDP3 is the exception that proves the rule — it binds E2F1 but the resulting dimer
-cannot engage DNA [PMID:17062573 "Although TFDP3 retained the capacity to bind to E2F
-proteins, the resulting heterodimers failed to interact with the E2F consensus sequence."].
+cannot engage DNA [source: PMID:17062573 "Although TFDP3 retained the capacity to bind to E2F proteins, the resulting heterodimers failed to interact with the E2F consensus sequence."].
 
 ## 2. Core molecular function
 
@@ -25,29 +24,22 @@ A sequence-specific Pol II transcriptional activator
 [UniProt Q01094, "Transcription activator that binds DNA cooperatively with DP"], driving
 the G1/S program [UniProt Q01094, "The DRTF1/E2F complex functions in the control of"].
 E2F1 over-expression forces quiescent cells into S phase
-[PMID:20224733 "Overexpression of E2F-1 is sufficient to induce S-phase in most quiescent
-cells, as reported previously 30, 31."] and reduces the G1 fraction of cycling cells
-[PMID:20224733 "It was found that the overexpression of E2F-1/wt and E2F-1/411
-significantly decreased the cell number in G1 phase compared to the control (pX17) cells."].
+[source: PMID:20224733 "Overexpression of E2F-1 is sufficient to induce S-phase in most quiescent cells, as reported previously 30, 31."] and reduces the G1 fraction of cycling cells
+[source: PMID:20224733 "It was found that the overexpression of E2F-1/wt and E2F-1/411 significantly decreased the cell number in G1 phase compared to the control (pX17) cells."].
 The deep research reaches the same conclusion
-[file:human/E2F1/E2F1-deep-research-falcon.md "The best-established physiological role is
-activation of a coordinated proliferation program at the **G1/S transition**."].
+[source: file:human/E2F1/E2F1-deep-research-falcon.md "The best-established physiological role is activation of a coordinated proliferation program at the **G1/S transition**."].
 
 It is not an enzyme
-[file:human/E2F1/E2F1-deep-research-falcon.md "Its primary molecular function is to act in
-the **nucleus as a sequence-specific, DP-dependent transcriptional activator**."].
+[source: file:human/E2F1/E2F1-deep-research-falcon.md "Its primary molecular function is to act in the **nucleus as a sequence-specific, DP-dependent transcriptional activator**."].
 
 ## 3. The RB1 switch, and why repression was ACCEPTed
 
 The Rb-E2F complex is structurally settled
-[PMID:16360038 "The crystal structure of an RbC-E2F1-DP1 complex reveals an intertwined
-heterodimer in which the marked box domains of both E2F1 and DP1 contact RbC."], with a
+[source: PMID:16360038 "The crystal structure of an RbC-E2F1-DP1 complex reveals an intertwined heterodimer in which the marked box domains of both E2F1 and DP1 contact RbC."], with a
 second, pocket-domain interface on E2F1 residues 409-426
-[PMID:12598654 "The fragment of E2F used in our structural studies, residues 409–426 of
-E2F-1, represents the core of the pRb-binding region of the transcription factor."].
+[source: PMID:12598654 "The fragment of E2F used in our structural studies, residues 409–426 of E2F-1, represents the core of the pRb-binding region of the transcription factor."].
 Repression works by masking, not by an intrinsic E2F1 repressor activity
-[PMID:9468140 "Rb, which is recruited to target promoters by E2F1, represses transcription
-by masking the E2F1 transactivation domain and by inhibiting surrounding enhancer elements"].
+[source: PMID:9468140 "Rb, which is recruited to target promoters by E2F1, represses transcription by masking the E2F1 transactivation domain and by inhibiting surrounding enhancer elements"].
 
 **Decision point.** `GO:0000122` (negative regulation of transcription by Pol II, IMP,
 PMID:20224733) was initially graded `KEEP_AS_NON_CORE` on the reasoning that RB1 does the
@@ -57,44 +49,28 @@ sequence-specific DNA binding that positions RB1 and its deacetylase activity on
 promoter, and repression fails when that interface is broken (the Y411C/411 mutant). This
 is the *scaffold* shape of participation described in CLAUDE.md, so the row was upgraded to
 `ACCEPT`. The paper is explicit that the direction depends on cell-cycle position
-[PMID:20224733 "E2F-1 acts as part of the repression complex with pRB in the expression of
-DHFR, b-myb, TK and cdc2 in asynchronously growing cells; on the other hand, E2F-1 acts as
-an activator in the expression of the same genes in cells that are re-entering the cycle."].
+[source: PMID:20224733 "E2F-1 acts as part of the repression complex with pRB in the expression of DHFR, b-myb, TK and cdc2 in asynchronously growing cells; on the other hand, E2F-1 acts as an activator in the expression of the same genes in cells that are re-entering the cycle."].
 Note this study used a murine fibroblast line carrying human E2F1 constructs.
 
 ## 4. Apoptotic arm
 
 Stabilisation is the trigger
-[PMID:12717439 "A Chk2 consensus phosphorylation site in E2F-1 is phosphorylated in
-response to DNA damage, resulting in protein stabilization, increased half-life,
-transcriptional activation and localization of phosphorylated E2F-1 to discrete nuclear
-structures."], and the output is apoptosis
-[PMID:12717439 "Expression of a dominant-negative Chk2 mutant blocks induction of E2F-1 and
-prevents E2F-1-dependent apoptosis."]. Direct pro-apoptotic targets are well attested:
-ASPP1/2 [PMID:15731768 "We show here that E2F-1 binds in vivo the promoters of ASPP1 and
-ASPP2 genes, two activators of p53-mediated apoptosis, E2F-1, E2F-2 and E2F-3 all activate
-the isolated ASPP1 and ASPP2 promoters."], p73 via MCPH1
-[PMID:18660752 "MCPH1 interacts with E2F1 on the p73 promoter, and regulates p73 induction
-and E2F1-induced apoptosis as a result of DNA damage."], and the p53-independent mediator
-DIP [PMID:15565177 "Yet, inhibition of endogenous DIP function by small interfering RNA
-rescued p53-negative cells from E2F1-induced apoptosis, indicating that DIP is an essential
-mediator of the p53-independent E2F1 death pathway."].
+[source: PMID:12717439 "A Chk2 consensus phosphorylation site in E2F-1 is phosphorylated in response to DNA damage, resulting in protein stabilization, increased half-life, transcriptional activation and localization of phosphorylated E2F-1 to discrete nuclear structures."], and the output is apoptosis
+[source: PMID:12717439 "Expression of a dominant-negative Chk2 mutant blocks induction of E2F-1 and prevents E2F-1-dependent apoptosis."]. Direct pro-apoptotic targets are well attested:
+ASPP1/2 [source: PMID:15731768 "We show here that E2F-1 binds in vivo the promoters of ASPP1 and ASPP2 genes, two activators of p53-mediated apoptosis, E2F-1, E2F-2 and E2F-3 all activate the isolated ASPP1 and ASPP2 promoters."], p73 via MCPH1
+[source: PMID:18660752 "MCPH1 interacts with E2F1 on the p73 promoter, and regulates p73 induction and E2F1-induced apoptosis as a result of DNA damage."], and the p53-independent mediator
+DIP [source: PMID:15565177 "Yet, inhibition of endogenous DIP function by small interfering RNA rescued p53-negative cells from E2F1-induced apoptosis, indicating that DIP is an essential mediator of the p53-independent E2F1 death pathway."].
 
 `GO:0000077` (DNA damage checkpoint signaling, IMP) was graded `KEEP_AS_NON_CORE`: the
 checkpoint signal is generated by ATM/ATR-CHK2, and E2F1 is the transcriptional output.
-The authors themselves hedge [PMID:12717439 "These results suggest a role for E2F-1 in
-checkpoint control and provide a plausible explanation for the tumour suppressor activity
-of E2F-1."]. `GO:0008630` was `ACCEPT`ed as the accurate representation.
+The authors themselves hedge [source: PMID:12717439 "These results suggest a role for E2F-1 in checkpoint control and provide a plausible explanation for the tumour suppressor activity of E2F-1."]. `GO:0008630` was `ACCEPT`ed as the accurate representation.
 
 ## 5. Transcription-independent role at DNA lesions — and why no BP term was asserted
 
 Strong, direct evidence
-[PMID:20972224 "Here we demonstrate that E2F1 associates with the GCN5 histone
-acetyltransferase in response to UV radiation and recruits GCN5 to sites of damage."],
-[PMID:20972224 "UV radiation induces the acetylation of histone H3 lysine 9 (H3K9) and this
-requires both GCN5 and E2F1."], and E2F1 is an accessory factor, not an enzyme
-[file:human/E2F1/E2F1-deep-research-falcon.md "E2F1 is consequently an **accessory
-organizer**, not a nuclease, ligase, helicase, or repair enzyme."].
+[source: PMID:20972224 "Here we demonstrate that E2F1 associates with the GCN5 histone acetyltransferase in response to UV radiation and recruits GCN5 to sites of damage."],
+[source: PMID:20972224 "UV radiation induces the acetylation of histone H3 lysine 9 (H3K9) and this requires both GCN5 and E2F1."], and E2F1 is an accessory factor, not an enzyme
+[source: file:human/E2F1/E2F1-deep-research-falcon.md "E2F1 is consequently an **accessory organizer**, not a nuclease, ligase, helicase, or repair enzyme."].
 
 **Decision point.** I considered a `NEW` row for `GO:0006281` (DNA repair), and declined.
 PMID:20972224 is already cited in GOA — for the KAT2A `protein binding` row — so a curator
@@ -115,17 +91,13 @@ Per the repository policy, bare `protein binding` takes only `MODIFY` / `REMOVE`
 - **DP partners TFDP1/2/3 (8 rows) → `MODIFY` to `GO:0046982`** protein heterodimerization
   activity, the obligate dimerization that licenses DNA binding.
 - **Coactivators (9 rows) → `MODIFY` to `GO:0001223`**: TRRAP
-  [PMID:11418595 "We conclude that E2F stimulates transcription by recruiting
-  acetyltransferase activity and the essential cofactors GCN5 and TRRAP."], PARP1
-  [PMID:14627987 "Protein-binding reactions and coimmunoprecipitation experiments with
-  purified PARP-1 and E2F-1, however, revealed that PARP-1 binds to E2F-1 in vitro."],
+  [source: PMID:11418595 "We conclude that E2F stimulates transcription by recruiting acetyltransferase activity and the essential cofactors GCN5 and TRRAP."], PARP1
+  [source: PMID:14627987 "Protein-binding reactions and coimmunoprecipitation experiments with purified PARP-1 and E2F-1, however, revealed that PARP-1 binds to E2F-1 in vitro."],
   DDB2, HCFC1, PHF8, MCPH1, RRP1B, BIRC2/cIAP1
-  [PMID:21653699 "Here, we show that the N-terminal part of cIAP1 directly interacts with
-  the DNA binding domain of the E2F1 transcription factor."].
+  [source: PMID:21653699 "Here, we show that the N-terminal part of cIAP1 directly interacts with the DNA binding domain of the E2F1 transcription factor."].
 - **HATs KAT2A/GCN5 (3 rows) → `GO:0035035`**; **deacetylases HDAC1/SIRT1 (6 rows) →
   `GO:0042826`**, including KAP1-bridged HDAC1
-  [PMID:17704056 "KAP1 stimulates formation of E2F1-HDAC1 complex and inhibits E2F1
-  acetylation."]. The HDAC1 rows from PMID:9468139/9468140 are Rb-bridged rather than
+  [source: PMID:17704056 "KAP1 stimulates formation of E2F1-HDAC1 complex and inhibits E2F1 acetylation."]. The HDAC1 rows from PMID:9468139/9468140 are Rb-bridged rather than
   direct; `histone deacetylase binding` does not overstate this.
 - **Corepressors TRIM28, NCOR2, L3MBTL3 → `GO:0001222`**; **CDK8 → `GO:0019901`**;
   **SP1, STAT1 → `GO:0140297`**.
@@ -147,14 +119,13 @@ concern blocked adipocyte *differentiation* via C/EBPalpha
 [UniProt Q01094, "Blocks adipocyte differentiation"], and E2F1 promotes rather than
 restrains proliferation — so the term looks mis-scoped at the mouse source.
 `GO:0045599` (negative regulation of fat cell differentiation) is properly supported
-[PMID:20176812 "E2F represses the transactivation of C/EBPα target genes by disrupting the
-binding of C/EBPα to its cis -regulatory sites."] and was kept as non-core. Spermatogenesis
+[source: PMID:20176812 "E2F represses the transactivation of C/EBPα target genes by disrupting the binding of C/EBPα to its cis -regulatory sites."] and was kept as non-core. Spermatogenesis
 and glial cell proliferation were kept as non-core tissue-level outputs of the generic
 G1/S program.
 
 `GO:0048255` (mRNA stabilization, IDA) was `MARK_AS_OVER_ANNOTATED`: E2F1 has no
 RNA-binding domain, and the observation
-[PMID:15766563 "Second, E2F1 induces stabilisation of axin2 mRNAs."] is a downstream
+[source: PMID:15766563 "Second, E2F1 induces stabilisation of axin2 mRNAs."] is a downstream
 phenotype most simply explained by E2F1-dependent transcription of an RNA-binding
 regulator. Not removed, since the result stands unchallenged.
 

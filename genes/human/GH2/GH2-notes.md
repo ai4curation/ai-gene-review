@@ -23,114 +23,68 @@
 GH2 sits in the GH/CSH cluster on chromosome 17q23 (GH1, CSHL1, CSH1, GH2, CSH2) and
 differs from pituitary GH1 at 13 residues. It is made by the syncytiotrophoblast and
 secreted into the maternal circulation, where from mid-gestation it replaces pituitary GH,
-which becomes undetectable [PMID:3372680 "serum GH levels progressively declined to
-undetectable levels during the second half of pregnancy"]. Secretion is tonic rather than
-pulsatile [PMID:2775694 "The 'normal' episodic peak activity of GH in non-pregnant and
-first trimester pregnant women was dramatically changed into a continuous very stable
-secretion during late pregnancy."] and the hormone is not detectable in cord serum
-[PMID:3372680 "cord serum contained high GH levels, but no PGH"], so the gene product acts
+which becomes undetectable [source: PMID:3372680 "serum GH levels progressively declined to undetectable levels during the second half of pregnancy"]. Secretion is tonic rather than
+pulsatile [source: PMID:2775694 "The 'normal' episodic peak activity of GH in non-pregnant and first trimester pregnant women was dramatically changed into a continuous very stable secretion during late pregnancy."] and the hormone is not detectable in cord serum
+[source: PMID:3372680 "cord serum contained high GH levels, but no PGH"], so the gene product acts
 on the maternal compartment and locally at the maternal-fetal interface, not on the fetus
-directly. Two size forms exist, differing by N-glycosylation [PMID:2196278 "the 25K form is
-shown to be glycosylated, while the 22K form is not"]; UniProt lists four splice isoforms,
+directly. Two size forms exist, differing by N-glycosylation [source: PMID:2196278 "the 25K form is shown to be glycosylated, while the 22K form is not"]; UniProt lists four splice isoforms,
 including the exon-3 acceptor-site 20 kDa form (isoform 3, VSP_043206) and the
 intron-D-retaining GH-V2 (isoform 2).
 
 Identity of placental GH with the GH-V gene product was settled by protein sequencing
-[PMID:2196278 "Here we provide final evidence that this is indeed the case by sequence
-analysis of both the 22K and 25K forms."], which is also the only ECO:0000269 evidence on
+[source: PMID:2196278 "Here we provide final evidence that this is indeed the case by sequence analysis of both the 22K and 25K forms."], which is also the only ECO:0000269 evidence on
 the UniProt entry (the signal peptide).
 
 Cellular source: immunocytochemistry with an antibody that discriminates placental from
-pituitary GH stains the syncytiotrophoblast [PMID:2477389 "the syncytiotrophoblast of the
-placental villi were stained with Mab 5B4"], [PMID:2477389 "The results demonstrate that
-pituitary hGH and placental hGH are expressed uniquely in the pituitary and fetal placenta,
-respectively."], and both in situ hybridisation studies agree
-[PMID:2723069 "directly sublocalize hGH-V gene expression to the syncytiotrophoblastic
-epithelium of the term placenta by in situ cDNA-mRNA histohybridization"],
-[PMID:8319824 "The hGH-V gene appears expressed in the placental syncytiotrophoblast."].
+pituitary GH stains the syncytiotrophoblast [source: PMID:2477389 "the syncytiotrophoblast of the placental villi were stained with Mab 5B4"], [source: PMID:2477389 "The results demonstrate that pituitary hGH and placental hGH are expressed uniquely in the pituitary and fetal placenta, respectively."], and both in situ hybridisation studies agree
+[source: PMID:2723069 "directly sublocalize hGH-V gene expression to the syncytiotrophoblastic epithelium of the term placenta by in situ cDNA-mRNA histohybridization"],
+[source: PMID:8319824 "The hGH-V gene appears expressed in the placental syncytiotrophoblast."].
 
 ## Molecular function
 
 **GH receptor binding and agonism (core).** Purified placental GH binds the hepatic GH
-receptor [PMID:3372680 "Pure PGH, obtained in small quantities by preparative
-electrophoresis, was found to bind to hepatic GH receptor with an apparent high potency
-compared to that of pituitary GH"]. Competition binding against both receptor classes
-[PMID:2335510 "hGH-V was found to displace 125I-ovine prolactin bound to rat liver
-microsomes (lactogen binding) and to displace 125I-hGH bound to rabbit liver microsomes
-(somatogen binding)."] shows the hormone is selective for the somatogen (GH) receptor
-[PMID:2335510 "suggesting significantly greater selectivity by hGH-V in binding to the
-somatogen receptor"]. Recombinant hormone forms the same 1:2 complex with the human GHR
-ectodomain as hGH-N [PMID:17010651 "All three purified hGH molecules formed a 1:2 complex
-with hGH receptor extracellular domain (hGHR-ECD), similar to hGH-N 22K."]. All of this is
+receptor [source: PMID:3372680 "Pure PGH, obtained in small quantities by preparative electrophoresis, was found to bind to hepatic GH receptor with an apparent high potency compared to that of pituitary GH"]. Competition binding against both receptor classes
+[source: PMID:2335510 "hGH-V was found to displace 125I-ovine prolactin bound to rat liver microsomes (lactogen binding) and to displace 125I-hGH bound to rabbit liver microsomes (somatogen binding)."] shows the hormone is selective for the somatogen (GH) receptor
+[source: PMID:2335510 "suggesting significantly greater selectivity by hGH-V in binding to the somatogen receptor"]. Recombinant hormone forms the same 1:2 complex with the human GHR
+ectodomain as hGH-N [source: PMID:17010651 "All three purified hGH molecules formed a 1:2 complex with hGH receptor extracellular domain (hGHR-ECD), similar to hGH-N 22K."]. All of this is
 receptor binding by the human hormone; note the binding competitions use rabbit and rat
 liver membranes, and the stoichiometry work uses the recombinant human ectodomain.
 
 **Receptor-ligand activity and JAK-STAT.** The hormone activates STAT5b in three GHR-bearing
-cell systems [PMID:12213191 "GH-V activates the STAT5b transcription factor in the IM-9
-human lymphocyte and 3T3-F442A preadipocyte cell lines, and in primary porcine smooth
-muscle cells, which all homologously express GH receptors."], and the response is abolished
-by a GH-receptor antagonist [PMID:12213191 "Like hGH, signaling by GH-V is inhibited by the
-GH antagonist (G120K)."]. In primary human extravillous cytotrophoblast, which makes and
-responds to the hormone [PMID:15718272 "EVCT isolated from first-trimester chorionic villi
-and cultured on Matrigel secreted hPGH and expressed human GH receptor (hGHR)"], treatment
-activates the same cascade [PMID:15718272 "the Janus kinase-2/signal transducer and
-activator of transcription factor-5 signaling pathway was activated in EVCT by hPGH
-treatment"]. That is the one fully human ligand/receptor/pathway experiment on this gene
+cell systems [source: PMID:12213191 "GH-V activates the STAT5b transcription factor in the IM-9 human lymphocyte and 3T3-F442A preadipocyte cell lines, and in primary porcine smooth muscle cells, which all homologously express GH receptors."], and the response is abolished
+by a GH-receptor antagonist [source: PMID:12213191 "Like hGH, signaling by GH-V is inhibited by the GH antagonist (G120K)."]. In primary human extravillous cytotrophoblast, which makes and
+responds to the hormone [source: PMID:15718272 "EVCT isolated from first-trimester chorionic villi and cultured on Matrigel secreted hPGH and expressed human GH receptor (hGHR)"], treatment
+activates the same cascade [source: PMID:15718272 "the Janus kinase-2/signal transducer and activator of transcription factor-5 signaling pathway was activated in EVCT by hPGH treatment"]. That is the one fully human ligand/receptor/pathway experiment on this gene
 product.
 
 **Lactogenic (PRLR) activity: contested, and negative in the homologous assay.** Early work
 reported lactogen-receptor binding and Nb2 mitogenesis
-[PMID:2298178 "Conditioned medium from GC[hGH-V] cells permitted growth of
-lactogen-dependent Nb2 lymphoma cells in culture."], but quantitatively the lactogenic arm
-is weak [PMID:1999151 "While the average increase in rat body weight in response to a fixed
-concentration of hormone was comparable using either hGH-V or hGH-N, the mitotic response of
-the lactogen-inducible Nb2 cells was significantly less for hGH-V."],
-[PMID:7749349 "The two variants exert a similar somatogenic effect on rabbit and rat cells,
-but differ as regards their lactogenic activity in the rat."], and at the human prolactin
-receptor it is absent [PMID:17010651 "in a homologous lactogenic assay using Baf/3 LP cells
-stably transfected with hPRLR, the activity of both placental hGHs was nil"],
-[PMID:19509186 "20-kDa hGH-V had reduced lactogenic (prolactin receptor mediated) activity
-characteristic of hGH-N as tested in vitro compared with the 20-kDa hGH-N and 22-kDa hGH-N
-variants"], [PMID:40524488 "has previously been shown to promote growth but lacks the
-diabetogenic and lactogenic activities of human GH"]. This matters for the Reactome TAS
+[source: PMID:2298178 "Conditioned medium from GC[hGH-V] cells permitted growth of lactogen-dependent Nb2 lymphoma cells in culture."], but quantitatively the lactogenic arm
+is weak [source: PMID:1999151 "While the average increase in rat body weight in response to a fixed concentration of hormone was comparable using either hGH-V or hGH-N, the mitotic response of the lactogen-inducible Nb2 cells was significantly less for hGH-V."],
+[source: PMID:7749349 "The two variants exert a similar somatogenic effect on rabbit and rat cells, but differ as regards their lactogenic activity in the rat."], and at the human prolactin
+receptor it is absent [source: PMID:17010651 "in a homologous lactogenic assay using Baf/3 LP cells stably transfected with hPRLR, the activity of both placental hGHs was nil"],
+[source: PMID:19509186 "20-kDa hGH-V had reduced lactogenic (prolactin receptor mediated) activity characteristic of hGH-N as tested in vitro compared with the 20-kDa hGH-N and 22-kDa hGH-N variants"], [source: PMID:40524488 "has previously been shown to promote growth but lacks the diabetogenic and lactogenic activities of human GH"]. This matters for the Reactome TAS
 rows: seven of them are prolactin-receptor events.
 
 ## Biological process
 
 **Maternal IGF-I.** Across normal and pathological pregnancies, maternal IGF-I tracks
-placental GH and not placental lactogen [PMID:2360624 "individual IGF-I values exhibited a
-highly significant positive correlation with placental GH"], [PMID:2360624 "no evidence of
-correlation was found between IGF-I and hPL at any period"], [PMID:8238332 "Regardless of
-pathology and gestational age, IGF-I values correlated with corresponding placental GH but
-not with hPL values."], and low hormone goes with low IGF-I [PMID:8238332 "In women with a
-fetoplacental unit disorder, low placental GH levels resulted in low IGF-I and in a
-secondary pituitary GH increase"]. This is correlative human physiology, not perturbation,
+placental GH and not placental lactogen [source: PMID:2360624 "individual IGF-I values exhibited a highly significant positive correlation with placental GH"], [source: PMID:2360624 "no evidence of correlation was found between IGF-I and hPL at any period"], [source: PMID:8238332 "Regardless of pathology and gestational age, IGF-I values correlated with corresponding placental GH but not with hPL values."], and low hormone goes with low IGF-I [source: PMID:8238332 "In women with a fetoplacental unit disorder, low placental GH levels resulted in low IGF-I and in a secondary pituitary GH increase"]. This is correlative human physiology, not perturbation,
 so it supports the GH-receptor signalling and hormone-activity claims rather than licensing
 a separate IGF-production process row.
 
 **Metabolic actions.** On rat adipose tissue the hormone is indistinguishable from pituitary
-GH [PMID:1915067 "The three preparations were quite similar in their ability to bind
-specifically to intact fat cells and were virtually indistinguishable in their ability to
-increase glucose oxidation (an insulin-like response), induce refractoriness to insulin-like
-stimulation, and induce lipolysis in the presence of glucocorticoid."],
-[PMID:1915067 "We conclude that placentally expressed hGH-V has a spectrum of metabolic
-activity comparable to pituitary hGH-N"]. In vivo (rodent) it reduces fat mass
-[PMID:19509186 "Both 22-kDa hGH-N and 20-kDa hGH-V significantly reduced total body fat mass
-compared with control animals"] and in transgenic mice it produces insulin resistance
-[PMID:14633976 "We recently demonstrated that human placental GH (hPGH) can trigger severe
-insulin resistance in transgenic (TG) mice."], [PMID:14633976 "Insulin-stimulated GLUT-4
-translocation to the plasma membrane (PM) was reduced in the TG compared with wild-type (WT)
-mice"]. Human-side corroboration is indirect: trophoblast ER stress raises GH2 secretion and
-tracks gestational insulin resistance [PMID:38760159 "ANGPTL4 overexpression in trophoblast
-cells resulted in endoplasmic reticulum (ER) stress, which stimulated the expression and
-secretion of growth hormone-variant (GH2) but not human placental lactogen."]. All of these
+GH [source: PMID:1915067 "The three preparations were quite similar in their ability to bind specifically to intact fat cells and were virtually indistinguishable in their ability to increase glucose oxidation (an insulin-like response), induce refractoriness to insulin-like stimulation, and induce lipolysis in the presence of glucocorticoid."],
+[source: PMID:1915067 "We conclude that placentally expressed hGH-V has a spectrum of metabolic activity comparable to pituitary hGH-N"]. In vivo (rodent) it reduces fat mass
+[source: PMID:19509186 "Both 22-kDa hGH-N and 20-kDa hGH-V significantly reduced total body fat mass compared with control animals"] and in transgenic mice it produces insulin resistance
+[source: PMID:14633976 "We recently demonstrated that human placental GH (hPGH) can trigger severe insulin resistance in transgenic (TG) mice."], [source: PMID:14633976 "Insulin-stimulated GLUT-4 translocation to the plasma membrane (PM) was reduced in the TG compared with wild-type (WT) mice"]. Human-side corroboration is indirect: trophoblast ER stress raises GH2 secretion and
+tracks gestational insulin resistance [source: PMID:38760159 "ANGPTL4 overexpression in trophoblast cells resulted in endoplasmic reticulum (ER) stress, which stimulated the expression and secretion of growth hormone-variant (GH2) but not human placental lactogen."]. All of these
 readouts are effects in the responding tissue, which does the work; the gene product's own
 contribution is the ligand step, so they argue for the hormone/receptor rows rather than for
 new metabolic process rows on GH2.
 
 **Trophoblast invasion.** The one process the gene product itself drives in a human system:
-[PMID:15718272 "hPGH stimulated EVCT invasiveness, and this effect was inhibited by a Janus
-kinase-2 inhibitor."] in an autocrine/paracrine setting where the same cells make the hormone
+[source: PMID:15718272 "hPGH stimulated EVCT invasiveness, and this effect was inhibited by a Janus kinase-2 inhibitor."] in an autocrine/paracrine setting where the same cells make the hormone
 and carry GHR. GO has `GO:1901165` positive regulation of trophoblast cell migration, whose
 human annotations (ACVR1B, AGO2, APELA, C1QBP, SMURF2, SYDE1, VEGFA by IDA/IMP) include
 secreted ligands such as APELA and VEGFA, so a secreted hormone in this role is conventional
@@ -140,23 +94,17 @@ the regulation-of-migration one, proposed here as a `NEW` IDA row rather than a 
 migration term.
 
 **Fetal growth.** Maternal hormone concentration tracks fetal growth rate and birth weight
-[PMID:14715876 "The change in placental GH during 24.5-37.5 wk gestation was positively
-associated with fetal growth rate (P = 0.027) and birth weight (P = 0.027)."],
-[PMID:14715876 "Placental GH levels were detectable in all samples from as early as 5 wk
-gestation"], and a GH2 coding variant associates with adult height
-[PMID:24035309 "This is the first study demonstrating a link between a placental gene variant
-and programming of growth potential in adulthood."]. The deletion case the Affinage record
-leans on removes GH2 together with CSH1 and CSH2 [PMID:9490304 "We report a pregnancy with
-complete lack of HPL and the placental variant of the human growth hormone HGH-V."],
-[PMID:9490304 "The pregnancy resulted in a severely growth-retarded but otherwise normal
-male baby."] — a single contiguous three-gene deletion in one pregnancy, so it cannot
+[source: PMID:14715876 "The change in placental GH during 24.5-37.5 wk gestation was positively associated with fetal growth rate (P = 0.027) and birth weight (P = 0.027)."],
+[source: PMID:14715876 "Placental GH levels were detectable in all samples from as early as 5 wk gestation"], and a GH2 coding variant associates with adult height
+[source: PMID:24035309 "This is the first study demonstrating a link between a placental gene variant and programming of growth potential in adulthood."]. The deletion case the Affinage record
+leans on removes GH2 together with CSH1 and CSH2 [source: PMID:9490304 "We report a pregnancy with complete lack of HPL and the placental variant of the human growth hormone HGH-V."],
+[source: PMID:9490304 "The pregnancy resulted in a severely growth-retarded but otherwise normal male baby."] — a single contiguous three-gene deletion in one pregnancy, so it cannot
 attribute the growth restriction to GH2, and other hPL-deficient pregnancies with normal
 outcomes are on record (PMID:6494092, PMID:484621). No `NEW` growth process row is proposed
 from this.
 
 **Nutrient levels.** Placental GH is not glucose-suppressible in vivo
-[PMID:12063638 "No suppression of PGH was noted at one, two or three hours after a 75 g oral
-glucose load."], which is the opposite of what the IBA `response to nutrient levels` row
+[source: PMID:12063638 "No suppression of PGH was noted at one, two or three hours after a 75 g oral glucose load."], which is the opposite of what the IBA `response to nutrient levels` row
 (seeded by pituitary GH orthologs) would predict for the placental paralog. In vitro
 glucose does modulate hGH-V transcription in choriocarcinoma cells (PMID:20005926), but that
 is regulation of the gene, not an activity of the protein, and would be an IEP-style
@@ -199,9 +147,7 @@ inference in any case.
   `endosome lumen` row — which places the gene product inside an internalised PRLR complex —
   is not supportable and is marked over-annotated, with a CHECK-level source defect.
 - **PINC TAS row on PMID:8943276.** The cited paper is the crystal structure of the G120R
-  antagonist mutant of *pituitary* hGH with its receptor [PMID:8943276 "Human growth hormone
-  binds two receptor molecules and thereby induces signal transduction through receptor
-  dimerization."]. It never mentions hGH-V; QuickGO by reference shows the paper's other rows
+  antagonist mutant of *pituitary* hGH with its receptor [source: PMID:8943276 "Human growth hormone binds two receptor molecules and thereby induces signal transduction through receptor dimerization."]. It never mentions hGH-V; QuickGO by reference shows the paper's other rows
   are all on GH1 and GHR (GO:0005131 IPI, GO:0070186, GO:0070195, GO:0004903), i.e. the
   intended subject is GH1. The term (hormone activity) is nonetheless true of GH2, so the row
   is kept and the citation is flagged as a `WRONG_REFERENCE` query at PROBABLE confidence

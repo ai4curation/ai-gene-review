@@ -6,11 +6,9 @@ UniProt: Q8NEY4 (VATC2_HUMAN), 427 AA. Gene HGNC:18264, chromosome 2.
 
 - ATP6V1C2 encodes the "C" subunit of the V1 peripheral domain of the vacuolar
   H+-ATPase (V-ATPase), a multisubunit rotary proton pump. It is one of two human
-  paralogs of subunit C (the other being ATP6V1C1) [file:human/ATP6V1C2/ATP6V1C2-uniprot.txt
-  "Belongs to the V-ATPase C subunit family"].
+  paralogs of subunit C (the other being ATP6V1C1) [source: file:human/ATP6V1C2/ATP6V1C2-uniprot.txt "Belongs to the V-ATPase C subunit family"].
 - The protein was cloned as a tissue-specific isoform of the human V-ATPase C subunit
-  [PMID:12384298 "Molecular cloning and characterization of novel tissue-specific
-  isoforms of the human vacuolar H(+)-ATPase C, G and d subunits"].
+  "Molecular cloning and characterization of novel tissue-specific isoforms of the human vacuolar H(+)-ATPase C, G and d subunits" (PMID:12384298).
 - Two splice isoforms exist: Q8NEY4-1 (displayed, 427 AA) and Q8NEY4-2 (VSP_024883,
   residues 276-321 missing) [file:human/ATP6V1C2/ATP6V1C2-uniprot.txt ALTERNATIVE PRODUCTS].
 
@@ -40,12 +38,9 @@ UniProt: Q8NEY4 (VATC2_HUMAN), 427 AA. Gene HGNC:18264, chromosome 2.
 - As a V1 subunit, it is cytosolic/peripheral-membrane-associated; the free pool of subunit C
   (after disassembly) is cytosolic [Reactome TAS GO:0005829 cytosol].
 - Detected by proteomics in lysosomal membrane fractions of human placenta
-  [PMID:17897319 "In membranes purified from placental lysosomes, we identified 58 proteins ...
-  These included 17 polypeptides comprising or associated with the vacuolar adenosine
-  triphosphatase"] - consistent with V-ATPase residing on the lysosomal/endolysosomal membrane.
+  [source: PMID:17897319 "In membranes purified from placental lysosomes, we identified 58 proteins ... These included 17 polypeptides comprising or associated with the vacuolar adenosine triphosphatase"] - consistent with V-ATPase residing on the lysosomal/endolysosomal membrane.
 - Detected in human urinary exosomes by large-scale proteomics
-  [PMID:19056867 "we used LC-MS/MS to profile the proteome of human urinary exosomes ...
-  identified 1132 proteins"] - a high-throughput catalog hit, not evidence of a primary
+  [source: PMID:19056867 "we used LC-MS/MS to profile the proteome of human urinary exosomes ... identified 1132 proteins"] - a high-throughput catalog hit, not evidence of a primary
   exosomal function.
 
 ## Physiological roles / pathway context
@@ -55,16 +50,13 @@ UniProt: Q8NEY4 (VATC2_HUMAN), 427 AA. Gene HGNC:18264, chromosome 2.
   V1 subunit [file:human/ATP6V1C2/ATP6V1C2-uniprot.txt FUNCTION].
 - V-ATPase-mediated acidification is required for Wnt/beta-catenin signaling; the prorenin
   receptor (ATP6AP2/PRR) acts as an adaptor between Wnt receptors and the V-ATPase complex
-  [PMID:20093472 "PRR functions in a renin-independent manner as an adaptor between Wnt
-  receptors and the vacuolar H+-adenosine triphosphatase (V-ATPase) complex. Moreover, PRR
-  and V-ATPase were required to mediate Wnt signaling"]. The IMP annotation of
+  [source: PMID:20093472 "PRR functions in a renin-independent manner as an adaptor between Wnt receptors and the vacuolar H+-adenosine triphosphatase (V-ATPase) complex. Moreover, PRR and V-ATPase were required to mediate Wnt signaling"]. The IMP annotation of
   GO:0030177 (positive regulation of Wnt signaling) to ATP6V1C2 derives from this work; it
   reflects a downstream consequence of V-ATPase acidification rather than a subunit-specific
   Wnt function. Keep as non-core.
 - A NAS annotation links the gene to regulation of macroautophagy via PMID:22982048, a study of
   lipofuscin formation and lysosomal/autophagy activity in senescent fibroblasts
-  [PMID:22982048 "macroautophagy is responsible for the uptake of lipofuscin into the
-  lysosomes"]. This paper does not establish a direct ATP6V1C2 role in autophagy regulation;
+  [source: PMID:22982048 "macroautophagy is responsible for the uptake of lipofuscin into the lysosomes"]. This paper does not establish a direct ATP6V1C2 role in autophagy regulation;
   the link is indirect (V-ATPase dependent lysosomal acidification supports autophagic
   degradation). Keep as non-core / over-annotation.
 - Reactome maps the protein into many acidification and mTORC1-amino-acid-sensing reactions

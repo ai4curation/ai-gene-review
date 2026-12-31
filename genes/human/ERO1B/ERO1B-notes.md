@@ -4,8 +4,8 @@ UniProt Q86YB8. ER oxidoreductin-1 beta; FAD-dependent sulfhydryl oxidase (EC 1.
 
 ## Core molecular function
 - Reoxidizes P4HB/PDI to drive disulfide-bond formation; passes electrons to O2 via FAD producing H2O2.
-  - [file:human/ERO1B/ERO1B-uniprot.txt "Oxidoreductase involved in disulfide bond formation in the endoplasmic reticulum. Efficiently reoxidizes P4HB/PDI..."]
-- More active than ERO1A, looser regulation: [PMID:21091435 "recombinant human Ero1β is twice as active as Ero1α in enzymatic assays. Ero1β oxidizes PDI more efficiently than other PDI family members"]
+  - [source: file:human/ERO1B/ERO1B-uniprot.txt "Oxidoreductase involved in disulfide bond formation in the endoplasmic reticulum. Efficiently reoxidizes P4HB/PDI..."]
+- More active than ERO1A, looser regulation: [source: PMID:21091435 "recombinant human Ero1β is twice as active as Ero1α in enzymatic assays. Ero1β oxidizes PDI more efficiently than other PDI family members"]
 - FAD cofactor (PMID:21091435); 7 FAD binding residues mapped by similarity to ERO1A.
 - Redox-active center Cys90/Cys95 and Cys393/Cys396. Long-range regulatory disulfides; Cys130 critical for feedback.
 
@@ -13,8 +13,8 @@ UniProt Q86YB8. ER oxidoreductin-1 beta; FAD-dependent sulfhydryl oxidase (EC 1.
 - Enriched in professional secretory tissues, esp pancreas (islets of Langerhans), digestive tract, stomach chief cells.
   - [file "In the pancreas, expressed in islets of Langerhans"]
 - May function in oxidative proinsulin folding -> glucose homeostasis: [file "May be involved in oxidative proinsulin folding in pancreatic cells, hence may play a role in glucose homeostasis."]
-- Induced by UPR: [PMID:10818100 "only ERO1-Lbeta transcripts are induced in the course of the unfolded protein response"]
-- Primarily ER-localized: [PMID:10818100 "the products of the ERO1-Lbeta gene are primarily localized in the ER of mammalian cells"]
+- Induced by UPR: [source: PMID:10818100 "only ERO1-Lbeta transcripts are induced in the course of the unfolded protein response"]
+- Primarily ER-localized: [source: PMID:10818100 "the products of the ERO1-Lbeta gene are primarily localized in the ER of mammalian cells"]
 - Homodimer (disulfide-linked); heterodimer with ERO1A.
 
 ## Action plan

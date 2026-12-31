@@ -5,21 +5,21 @@ Context: ADAPTIVE_IMMUNITY project, T cell receptor trunk.
 ## Biology summary (with provenance)
 
 - Invariant subunit of the TCR-CD3 complex; forms CD3 gamma-epsilon heterodimer.
-  [PMID:9485181 "The TCR/CD3 complex is assembled after a series of pairwise interactions involving the formation of dimers of CD3 epsilon with either CD3 gamma or CD3 delta."]
-  [PMID:31461748 "The octameric TCR-CD3 complex is assembled with 1:1:1:1 stoichiometry of TCRαβ:CD3γε:CD3δε:CD3ζζ."]
+  [source: PMID:9485181 "The TCR/CD3 complex is assembled after a series of pairwise interactions involving the formation of dimers of CD3 epsilon with either CD3 gamma or CD3 delta."]
+  [source: PMID:31461748 "The octameric TCR-CD3 complex is assembled with 1:1:1:1 stoichiometry of TCRαβ:CD3γε:CD3δε:CD3ζζ."]
 - EC Ig domain sites bind CD3E; TM acidic residue binds TCR beta.
-  [PMID:8636209 "Site-directed mutagenesis of the acidic amino acid in the TM domain of CD3 gamma demonstrated that this residue is involved in TCR assembly probably by binding to Ti beta."]
+  [source: PMID:8636209 "Site-directed mutagenesis of the acidic amino acid in the TM domain of CD3 gamma demonstrated that this residue is involved in TCR assembly probably by binding to Ti beta."]
 - ITAM tyrosine-phosphorylated by LCK.
-  [PMID:2470098 "members of the CD3 complex, including the gamma, delta, and epsilon chains, as well as a putative zeta subunit, can be phosphorylated at tyrosine residues by the CD4/CD8.p56lck complex."]
+  [source: PMID:2470098 "members of the CD3 complex, including the gamma, delta, and epsilon chains, as well as a putative zeta subunit, can be phosphorylated at tyrosine residues by the CD4/CD8.p56lck complex."]
 - PKC-phosphorylated S126 + di-leucine L131/L132 mediate clathrin-dependent TCR down-regulation.
-  [PMID:8187769 "a membrane-proximal di-leucine motif (L131 and L132) in the cytoplasmic tail of CD3 gamma was required for PKC-mediated TCR down-regulation in addition to phosphorylation at S126."]
-  [PMID:1535555 "A di-leucine- and a tyrosine-based motif are individually sufficient to induce both endocytosis and delivery to lysosomes of Tac."]
+  [source: PMID:8187769 "a membrane-proximal di-leucine motif (L131 and L132) in the cytoplasmic tail of CD3 gamma was required for PKC-mediated TCR down-regulation in addition to phosphorylation at S126."]
+  [source: PMID:1535555 "A di-leucine- and a tyrosine-based motif are individually sufficient to induce both endocytosis and delivery to lysosomes of Tac."]
 - Human CD3G-deficient T cells: reduced surface TCR, impaired ligand-induced endocytosis, no PMA-induced down-modulation.
-  [PMID:12794121 "Kinetic confocal analysis indicated that early ligand-induced endocytosis was impaired."]
+  [source: PMID:12794121 "Kinetic confocal analysis indicated that early ligand-induced endocytosis was impaired."]
 - gamma-delta TCRs contain CD3 gamma-epsilon but mostly lack CD3 delta.
-  [PMID:30976362 "In fact, the CD3δ subunit is not even incorporated into the γδTCR complex and is not required for γδT cell development"]
+  [source: PMID:30976362 "In fact, the CD3δ subunit is not even incorporated into the γδTCR complex and is not required for γδT cell development"]
 - IMD17: CD3G deficiency milder than CD3D/CD3E deficiency.
-  [PMID:17277165 "We propose a CD3delta >> CD3gamma hierarchy for the relative impact of their absence on the signaling for T cell production in humans."]
+  [source: PMID:17277165 "We propose a CD3delta >> CD3gamma hierarchy for the relative impact of their absence on the signaling for T cell production in humans."]
 
 ## Curation decisions
 
@@ -71,20 +71,15 @@ activity MARK_AS_OVER_ANNOTATED and contributes_to GO:0004888); not an enzyme/tr
 milder than CD3D/CD3E.
 
 Adopted (new):
-- CD3G K128 required for AP-2 internalization [PMID:15778375 "an absolute requirement for the position of this
-  signal in the context of the TCR complex and for a highly conserved lysine residue, K128, which is not
-  present in CD3delta"] -> description, core function 2 description + supported_by.
-- Phospho-CD3 gamma ITAM binds ZAP-70 (and Shc/Grb2/p85 in vitro) [PMID:8647168 "The data show that the
-  doubly phosphorylated ITAM all bind the PTK ZAP-70"] -> description, core function 1 supported_by.
+- CD3G K128 required for AP-2 internalization [source: PMID:15778375 "an absolute requirement for the position of this signal in the context of the TCR complex and for a highly conserved lysine residue, K128, which is not present in CD3delta"] -> description, core function 2 description + supported_by.
+- Phospho-CD3 gamma ITAM binds ZAP-70 (and Shc/Grb2/p85 in vitro) [source: PMID:8647168 "The data show that the doubly phosphorylated ITAM all bind the PTK ZAP-70"] -> description, core function 1 supported_by.
   Shc/Grb2/p85 binding not used for annotations (peptide pull-down only).
-- Treg repertoire/suppression defect in CD3G patients [PMID:29653965 "Treg cells of patients with CD3G
-  defects had reduced diversity, increased clonality, and reduced suppressive function."] -> description
+- Treg repertoire/suppression defect in CD3G patients [source: PMID:29653965 "Treg cells of patients with CD3G defects had reduced diversity, increased clonality, and reduced suppressive function."] -> description
   and a suggested question. No NEW process term (e.g. regulatory T cell differentiation/tolerance): this is
   necessity evidence downstream of reduced TCR signalling, CD3G performs no step of Treg selection itself.
 - Phenotypic variability (CVID-like, preserved Treg function) [PMID:31921117] -> description ("CVID-like"),
   suggested question.
-- Human gamma-delta TCR-CD3 contains CD3 epsilon-gamma [PMID:38657677 "In humans, the TCRγ and TCRδ chains
-  associate with three CD3 dimeric subunits—CD3εγ, CD3εδ and CD3ζζ—forming an octameric γδ TCR–CD3 complex"]
+- Human gamma-delta TCR-CD3 contains CD3 epsilon-gamma [source: PMID:38657677 "In humans, the TCRγ and TCRδ chains associate with three CD3 dimeric subunits—CD3εγ, CD3εδ and CD3ζζ—forming an octameric γδ TCR–CD3 complex"]
   -> added as human structural support to the GO:0042106 part_of row (still ACCEPT).
 
 Conflict (by omission) raised as a question: the review previously stated that in gamma-delta T cells CD3

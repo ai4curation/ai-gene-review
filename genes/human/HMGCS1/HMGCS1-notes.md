@@ -11,11 +11,11 @@ review is grounded in the cached UniProt record, the seeded GOA, and cached
   the first committed / second step of the cytosolic **mevalonate pathway** that
   feeds isoprenoid and **cholesterol** biosynthesis. HMG-CoA is subsequently reduced
   by HMGCR to mevalonate.
-  - [file:human/HMGCS1/HMGCS1-uniprot.txt "Catalyzes the condensation of acetyl-CoA with acetoacetyl-CoA to form HMG-CoA, which is converted by HMG-CoA reductase (HMGCR) into mevalonate, a precursor for cholesterol synthesis."]
+  - [source: file:human/HMGCS1/HMGCS1-uniprot.txt "Catalyzes the condensation of acetyl-CoA with acetoacetyl-CoA to form HMG-CoA, which is converted by HMG-CoA reductase (HMGCR) into mevalonate, a precursor for cholesterol synthesis."]
   - CATALYTIC ACTIVITY: RHEA:10188, EC=2.3.3.10 (acetoacetyl-CoA + acetyl-CoA + H2O = (3S)-3-hydroxy-3-methylglutaryl-CoA + CoA + H+).
   - PATHWAY: "(R)-mevalonate from acetyl-CoA: step 2/3." (UniPathway UPA00058, UER00102).
-  - [PMID:20346956 abstract "The eukaryotic cytosolic isoform also participates in the mevalonate pathway but its end product is cholesterol."] — distinguishes HMGCS1 (cytosolic, cholesterol) from HMGCS2 (mitochondrial, ketogenesis).
-  - [reactome:R-HSA-191323 "The cytosolic form of 3-hydroxy-3-methylglutaryl Coenzyme A synthase (HMGCS1) catalyzes the condensation of acetyl CoA with acetoacetyl CoA to produce HMG-CoA. HMGCS1 is ubiquitously expressed in the body and is involved in synthesis of isoprenoids and cholesterol biosynthesis (Rokosz et al. 1994)."]
+  - [source: PMID:20346956 "The eukaryotic cytosolic isoform also participates in the mevalonate pathway but its end product is cholesterol."] (abstract) — distinguishes HMGCS1 (cytosolic, cholesterol) from HMGCS2 (mitochondrial, ketogenesis).
+  - [source: Reactome:R-HSA-191323 "The cytosolic form of 3-hydroxy-3-methylglutaryl Coenzyme A synthase (HMGCS1) catalyzes the condensation of acetyl CoA with acetoacetyl CoA to produce HMG-CoA. HMGCS1 is ubiquitously expressed in the body and is involved in synthesis of isoprenoids and cholesterol biosynthesis (Rokosz et al. 1994)."]
 
 - Distinct from mitochondrial HMGCS2 (P54868), which makes HMG-CoA for ketone body
   synthesis (ketogenesis). Both are in the same PANTHER family (PTHR43323); HMGCS1 =
@@ -23,15 +23,15 @@ review is grounded in the cached UniProt record, the seeded GOA, and cached
 
 - Catalytic mechanism: Cys129 is the active-site nucleophile forming the acetyl-thioester
   intermediate. Cys129Ala/Ser abolishes activity.
-  - [PMID:7913309 abstract "Mutation of Cys129 to serine or alanine destroys HMG-CoA synthase activity by disrupting the first catalytic step in HMG-CoA synthesis, enzyme acetylation by acetyl coenzyme A."]
+  - [source: PMID:7913309 "Mutation of Cys129 to serine or alanine destroys HMG-CoA synthase activity by disrupting the first catalytic step in HMG-CoA synthesis, enzyme acetylation by acetyl coenzyme A."] (abstract)
   - UniProt ACT_SITE 129 "Acyl-thioester intermediate"; MUTAGEN 129 "C->A,S: Loss of activity."
 
 - Quaternary structure: homodimer (crystal structure 2P8U, thiolase-like fold).
-  - [PMID:20346956 abstract "we report high-resolution crystal structures of the human cytosolic (hHMGCS1) and mitochondrial (hHMGCS2) isoforms in binary product complexes."]
+  - [source: PMID:20346956 "we report high-resolution crystal structures of the human cytosolic (hHMGCS1) and mitochondrial (hHMGCS2) isoforms in binary product complexes."] (abstract)
   - UniProt SUBUNIT "Homodimer."
 
 - Localization: cytoplasm / cytosol.
-  - [file:human/HMGCS1/HMGCS1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]
+  - [source: file:human/HMGCS1/HMGCS1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]
   - HPA IDA GO:0005829 cytosol; Reactome cytosol.
 
 - Regulation: SREBP-regulated cholesterogenic gene (UniProt DR Reactome R-HSA-2426168
@@ -40,7 +40,7 @@ review is grounded in the cached UniProt record, the seeded GOA, and cached
 - Disease: biallelic HMGCS1 variants cause congenital myopathy 28 with rigid spine
   (CMYO28); rescuable with mevalonic acid in a zebrafish model. Highly expressed in
   cerebral cortex.
-  - [file:human/HMGCS1/HMGCS1-uniprot.txt "HMGCS1 variants cause rigid spine syndrome amenable to mevalonic acid treatment"] (PMID:39531736; not cached as full text)
+  - [source: file:human/HMGCS1/HMGCS1-uniprot.txt "HMGCS1 variants cause rigid spine syndrome amenable to mevalonic acid treatment"] (PMID:39531736; not cached as full text)
 
 ## Annotation-specific notes
 

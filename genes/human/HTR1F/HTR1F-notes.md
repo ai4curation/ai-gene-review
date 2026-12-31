@@ -11,8 +11,7 @@ Sources read:
 - No PubMed searches beyond the cached set.
 
 Key findings:
-- Core: Gi/o-coupled serotonin receptor [PMID:8380639 "5-HT produced a dose-dependent inhibition of
-  forskolin-stimulated cAMP accumulation (EC50 = 7.9 nM) in transfected cells."], selective for serotonin over
+- Core: Gi/o-coupled serotonin receptor [source: PMID:8380639 "5-HT produced a dose-dependent inhibition of forskolin-stimulated cAMP accumulation (EC50 = 7.9 nM) in transfected cells."], selective for serotonin over
   other biogenic amines [PMID:8384716].
 - Position 6.55 mutations nearly abolish 5-CT activity at HTR1F [PMID:35610220].
 

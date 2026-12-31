@@ -90,7 +90,7 @@ review:
   mTORC signaling; knockdown of APC2 (or CDH1) increased DEPTOR protein,
   indicating APC2-containing APC/C is required for DEPTOR turnover. This adds a
   specific human substrate (DEPTOR) and an oncogenic-pathway context (mTOR)
-  [PMID:36548081 Zhang 2023 "The UBE2C/CDH1/DEPTOR axis...", doi:10.1172/JCI162434].
+  [source: PMID:36548081 "The UBE2C/CDH1/DEPTOR axis..."] (Zhang 2023) (doi:10.1172/JCI162434).
   Treated as substrate/pathway context, not a new core MF.
 
 - CONFIRMS/CONTEXT: APC/C is restrained by the spindle assembly checkpoint via the
