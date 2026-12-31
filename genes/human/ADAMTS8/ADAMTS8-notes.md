@@ -32,7 +32,7 @@ The mouse orthologue P57110 has 10 annotations, all IBA/IEA, and no experimental
   the lung/heart expression [source: PMID:10610729 "Adamts8 is expressed at low levels throughout development and in adult mouse lung and heart."]. It contains **no transport assay of any kind** - see the
   GO:0009673 defect below.
 - **PMID:34687701** (Santamaria 2021, JBC; **full text cached**). The definitive biochemical
-  characterisation. Recombinant human WT ADAMTS8 and its active-site mutant [not found word for word in our copies: its active site mutant (E364Q, hereafter designated as EQ)] were expressed in HEK293T and purified.
+  characterisation. Recombinant human WT ADAMTS8 and its active-site mutant [source: PMID:34687701 "its active site mutant (E364Q, hereafter designated as EQ)"] were expressed in HEK293T and purified.
   Findings used here:
   - Enzymatically active: cleaves α2-macroglobulin [source: PMID:34687701 "ADAMTS8-mediated proteolysis of α2M was observed, confirming its enzymatic activity."].
   - ECM-bound: [source: PMID:34687701 "These results suggest that ADAMTS8 remains bound to the cell-ECM monolayer unless heparin is added."]; [source: PMID:34687701 "Once secreted, ADAMTS8 binds to the ECM, where it can be released by heparin"]. First direct human evidence for the GO:0031012 rows.

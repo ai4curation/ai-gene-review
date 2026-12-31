@@ -28,9 +28,9 @@ _NO_QUOTE = re.compile(r"\[source:[ \t]*([^\s\]\"“]+)[ \t]*\]")
 #: source, if anything. It may run over lines but not over a blank one, and hold one level
 #: of brackets. Not matched: JSON, and link text unless it names a source (``_SOURCE``).
 _QUOTED_BRACKET = re.compile(
-    r"""(?<!":\ )\[(?!source:|\{)
+    r"""(?<!":)(?<!":\ )\[(?!source:|\{)
         ((?:[^\]\["“\n]|\n(?!\s*\n))*)
-        (?<=[\s\[*(/])["“]
+        (?<![\w=])["“]
         (?:[^\]\[\n]|\n(?!\s*\n)|\[[^\]\[\n]*\])*
         \](\(?)""",
     re.VERBOSE,
@@ -59,8 +59,8 @@ def _without_code(text: str) -> str:
 def _quoted_brackets(body: str) -> Iterator[Tuple[int, str]]:
     """Yield the position and the leading words of each quotation that is not a marker.
 
-    >>> [lead for _, lead in _quoted_brackets('[SGD: "a b"], ["c d"] and ["e f" PMID:1]')]
-    ['SGD: ', '', '']
+    >>> [lead for _, lead in _quoted_brackets('[SGD:"a b"], ["c d"] and ["e f" PMID:1]')]
+    ['SGD:', '', '']
     >>> list(_quoted_brackets('["A title"](x.md) [{"id": "x"}] {"k": ["v w"]} [alt="x"]'))
     []
     """
@@ -109,6 +109,8 @@ def malformed_markers(text: str) -> List[str]:
     []
     >>> malformed_markers('[source: PMID:1 "two\\nlines"]')
     ['line 1: write the marker on one line, as [source: ID "exact words"], with no double quote inside the excerpt']
+    >>> malformed_markers('[source: PMID:1 "2-[5-amino-4-"] and [source: PMID:2 "words"]')
+    []
     >>> malformed_markers('[source: PMID:1]')
     ['line 1: this marker has no quote; add the exact words, or cite the source as [PMID:1]']
     >>> malformed_markers('\\n[PMID:1 "words"]')
@@ -138,7 +140,7 @@ def malformed_markers(text: str) -> List[str]:
                 "with no double quote inside the excerpt"
             )
         problems.append((m.start(), problem))
-    for at, lead in _quoted_brackets(body):
+    for at, lead in _quoted_brackets(MARKER.sub(_blank, body)):
         named = _SOURCE.search(lead)
         if named:
             problem = (

@@ -113,7 +113,7 @@ UniProt cross-references one Reactome event: [`Reactome; R-HSA-390471; Associati
 with target proteins during biosynthesis.`] (FKBP9 was among the TRiC/CCT substrates of Yam et
 al. 2008). **This is not a GOA row** — there is no Reactome TAS annotation on O95302 — so there
 is nothing to review against it. The cached `reactome/R-HSA-390471.md` summary does not name
-FKBP9 at all: [not found word for word in our copies: TRiC has broad recognition specificities, but in the cell it interacts with only a defined set of substrates (Yam et al. 2008).] It is recorded in `references:` with that
+FKBP9 at all: [source: Reactome:R-HSA-390471 "TRiC has broad recognition specificities, but in the cell it interacts with only a defined set of substrates (Yam et al. 2008)."] It is recorded in `references:` with that
 assessment and supports no verdict. R-HSA-390471 is the only Reactome id on the gene and it
 does have a cached file.
 

@@ -85,7 +85,7 @@ This is the paper behind every SynGO row on mouse Syt10, and it cuts two ways.
   [source: PMID:28683263 "Approximately half of the presynaptic dendritic terminals of mitral cells, identified by vGlut1 staining, were positive for Syt10 (47 ± 11%, n = 3 mice; Figure 4E, 4F, S5), suggesting that a considerable proportion of Syt10-containing vesicles that mediate IGF1 exocytosis in mitral cells are in close proximity to reciprocal M-G-M synapses."]
   Note the authors' own wording: *in close proximity to*, not *at*.
 - It refutes a transmission role in vivo: [source: PMID:28683263 "the Syt10 KO had no effect on basal transmission at G-M synapses (Figure 4H), consistent with previous observations indicating that Syt10 is not a Ca2+-sensor for neurotransmitter release (Cao et al."]
-- What the KO does block is plasticity: [not found word for word in our copies: oth of which did not induce LTP at these synapses; Figure 4J, 4K), but that the Syt10 KO blocked the STFP-induced LTP at G-M synapses of M72-associated mitral cells that is sensitive to Acp (Figure 4L).]
+- What the KO does block is plasticity: [source: PMID:28683263 "both of which did not induce LTP at these synapses; Figure 4J, 4K), but that the Syt10 KO blocked the STFP-induced LTP at G-M synapses of M72-associated mitral cells that is sensitive to Acp (Figure 4L)."]
 
 ### 3.3 Tucker et al. 2003 (mouse constructs, rat cells) — the biochemistry
 "Identification of synaptotagmin effectors via acute inhibition of secretion from cracked PC12 cells." (PMID:12860971), full text cached and read. Species is explicit:

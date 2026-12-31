@@ -181,7 +181,7 @@ delivers to both destinations
 those proteins while reaching only [source: file:human/ENDOG/ENDOG-hypotheses/submitochondrial-localization-ims-vs-matrix/openscientist.md "LOO-CV accuracy = 60.0% (9/15)"] against a
 53% majority-class baseline. The presequence signature is also shared with EXOG, so it is a
 family trait, not a discriminator. A dual or regulated localization fits everything computed
-[not found word for word in our copies: reconciles all observations and is not excluded by any sequence feature computed here].
+[source: file:human/ENDOG/ENDOG-hypotheses/submitochondrial-localization-ims-vs-matrix/openscientist.md "reconciles all observations and is not excluded by any sequence feature computed here"].
 
 Two limitations it stated plainly rather than papering over: no external localization
 predictor was reachable (DeepMito returned 404, MitoFates refused the connection), so the

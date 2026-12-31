@@ -8,7 +8,7 @@
   `Mad-deep-research-manual.md`.
 - PMID:22879948 (fussel) is mainly about Fuss; relevant to Mad only in that Fuss binds Medea, not Mad
   [source: PMID:22879948 "However, we could not verify an interaction of Fuss with Mad on an in vitro level (data not shown)."]
-  and does not block pMad nuclear translocation [not found word for word in our copies: (F–G”) Fuss does not inhibit the nuclear translocation of pMad.]. No GOA row cites it; recorded as a MEDIUM-relevance reference.
+  and does not block pMad nuclear translocation [source: PMID:22879948 "Fuss does not inhibit the nuclear translocation of pMad."]. No GOA row cites it; recorded as a MEDIUM-relevance reference.
 
 ### Decisions
 

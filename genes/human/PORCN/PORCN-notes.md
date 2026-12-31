@@ -141,8 +141,8 @@ branches, so GO:0030258 is not a vague parent of what PORCN does; it is a claim 
 lipids. PORCN's acyl *acceptor* is a protein. The node's three seeds are Drosophila family members
 other than porcupine — the fly porcupine id `FB:FBgn0004957`, which seeds three of the four
 PTN001016659 rows, is absent from this seed list — and the family review records SF12 Porcupine as
-`diverged_from_family: true`, [not found word for word in our copies: Protein-serine O-palmitoleoyltransferase acting on Wnt.], with
-[not found word for word in our copies: Lysophospholipid acyltransferases (SF4, SF14, SF6, SF7, SF16, SF18) and protein O-acyltransferases (Porcupine SF12, GOAT SF3) act on different acceptors.] So the lipid-modification IBD is sound for
+`diverged_from_family: true`, [source: file:interpro/panther/PTHR13906/PTHR13906-review.yaml "Protein-serine O-palmitoleoyltransferase acting on Wnt."], with
+[source: file:interpro/panther/PTHR13906/PTHR13906-review.yaml "Lysophospholipid acyltransferases (SF4, SF14, SF6, SF7, SF16, SF18) and protein O-acyltransferases (Porcupine SF12, GOAT SF3) act on different acceptors."] So the lipid-modification IBD is sound for
 the LPLAT members that seed it and over-propagated onto the diverged Porcupine branch. Marked as an
 over-annotation (not removed: a lipid *is* consumed, and the family review judged the node itself
 sound) with a CHECK request to GO_CENTRAL.

@@ -406,20 +406,20 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
 
 
 def _is_our_own(path: Path) -> bool:
-    """Whether we wrote a markdown file; a provider's research report is kept as it came.
+    """Whether we wrote a markdown file; the output of a provider or model is kept as it came.
 
-    >>> _is_our_own(Path("X-notes.md")), _is_our_own(Path("X-deep-research-falcon.md"))
-    (True, False)
-    >>> _is_our_own(Path("X-deep-research-manual.md"))
-    True
-
-    Older reports leave out ``deep``:
-
-    >>> _is_our_own(Path("X-falcon-research.md")), _is_our_own(Path("X-falcon-citations.md"))
-    (False, False)
+    >>> _is_our_own(Path("X-notes.md")), _is_our_own(Path("X-deep-research-manual.md"))
+    (True, True)
+    >>> [_is_our_own(Path(name)) for name in (
+    ...     "X-deep-research-falcon.md", "X-falcon-research.md", "X-citations.md",
+    ...     "X-bioreason-rl-predictions.md", "X-hypotheses/topic/openscientist.md")]
+    [False, False, False, False, False]
     """
+    if any(part.endswith(("-hypotheses", "_artifacts")) for part in path.parts):
+        return False
     return path.name.endswith("-deep-research-manual.md") or not re.search(
-        r"-deep-research|-(falcon-research|citations|wikicrow)\.md$", path.name
+        r"-deep-research|-(falcon-research|citations|wikicrow|predictions)\.md$",
+        path.name,
     )
 
 

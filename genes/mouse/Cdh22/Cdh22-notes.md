@@ -34,7 +34,7 @@ online 2026-11-26); cited by DOI, cached at `publications/DOI_10.1038_s41593-026
   the adhesion molecule physically at the synapse (participation test passes — unlike the TF
   FEZF2, which acts upstream), so `involved_in` is appropriate, as for neuroligins.
 - **Specificity:** knockdown of Cdh22 (or Fezf2) does **not** affect mEPSCs
-  [not found word for word in our copies: knockdown of Fezf2 or Cdh22 did not affect mEPSCs] — the role is inhibitory-specific.
+  [source: DOI:10.1038/s41593-026-02515-6 "knockdown of Fezf2 or Cdh22 did not affect mEPSCs"] — the role is inhibitory-specific.
 - **Partner:** "CDH22 can form homophilic and heterophilic interactions with other
   cadherin-family members"; Cdh7 is enriched in PV+ basket cells, a candidate heterophilic
   trans-synaptic partner. Left as a `suggested_question` / `knowledge_gap`, not asserted.

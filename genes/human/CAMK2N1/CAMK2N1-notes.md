@@ -102,7 +102,7 @@ The mechanism paper, and the origin of the CN21/tatCN21 reagent.
 - [source: PMID:17942605 "The natural CaMKII inhibitor protein CaM-KIIN provides a promising alternative, because it potently inhibits CaMKII but not CaMKI, CaMKIV, PKA, or PKC"] — specificity.
 - [source: PMID:17942605 "Here, we identify the minimal region of CaM-KIINα that retains full potency and specificity of CaMKII inhibition (CN21)"]; [source: PMID:17942605 "Thus, the full inhibitory activity is contained in CN21a (CaM-KIIN 43–63)."]
 - [source: PMID:17942605 "CN21a retained this specificity, because it had no inhibitory effect on CaMKIV, PKA, PKC, MAPK1, JNK1α1, or Raf even at 5 μM"]
-- [source: PMID:17942605 "Indeed, both CN21a and CaM-KIIN inhibited the T-site mutants much less than CaMKII wild type"]; [not found word for word in our copies: These results indicate that inhibition by CNs requires interaction w…]
+- [source: PMID:17942605 "Indeed, both CN21a and CaM-KIIN inhibited the T-site mutants much less than CaMKII wild type"]; [source: PMID:17942605 "inhibition by CNs requires interaction with the T-site of CaMKII"]
 - [source: PMID:17942605 "Both CN21a and CaM-KIIN dramatically reduced the CaM off-rate from CaMKII."] and
   [source: PMID:17942605 "The direct action of CN21a was on CaMKII and not on CaM, because CN21a did not slow down dissociation of TA-CaM from a CBD peptide"] — **the protein acts on the kinase,
   not on calmodulin.** This is why GO:0005516 calmodulin binding is *not* proposed here.
@@ -122,7 +122,7 @@ ligands.
 - [source: PMID:35830796 "mutating the hydrophobic pocket at the −5 position (I205K) showed significant loss of CaMKII binding to Tiam1, GluN2B, and CaMKIIN"]
 - Revises the two-site model: [source: PMID:35830796 "we find that all interactors, including activators, bind to the CaMKII kinase domain using a continuous single site across the surface of the kinase domain"]. So "T-site" in Vest 2007 is better read as one end of a single
   continuous groove. The *fact* that CaMKIIN occupies the substrate groove is unchanged.
-- Methods state the structure used: [not found word for word in our copies: N in complex with the kinase domain from C. elegans CaMKII (PDB:3KL8)].
+- Methods state the structure used: [source: PMID:35830796 "in complex with the kinase domain from C. elegans CaMKII (PDB:3KL8)"].
 - Note: it cites "Wang et al., 2008" (the retracted PMID:18305109) among the papers
   establishing CaMKIIN as an endogenous inhibitor. Not consequential — the claim is
   independently established — but worth knowing.

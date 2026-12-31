@@ -24,7 +24,7 @@ Row-level changes:
   MARK_AS_OVER_ANNOTATED retained, but the reason is now grounded: the UniRule fires
   on the PROSITE tensin-type phosphatase domain (residues 109-276, predicted
   phosphocysteine Cys218), no auxilin has demonstrated phosphatase activity, human
-  UniProt hedges it [not found word for word in our copies: May act as a protein phosphatase and/or a lipid phosphatase.]
+  UniProt hedges it [source: file:human/DNAJC6/DNAJC6-uniprot.txt "May act as a protein phosphatase and/or a lipid phosphatase."]
   and the only functional test of zAux depended on the J domain [source: PMID:20082716 "these J-deletions failed to rescue the extra Elav-positive cell phenotype (Figure 4E &4F) and the lethality"].
 - GO:0016787 hydrolase activity (IEA): REMOVE -> MARK_AS_OVER_ANNOTATED, for
   consistency with the phosphatase row from the same rule; the fold is present, the

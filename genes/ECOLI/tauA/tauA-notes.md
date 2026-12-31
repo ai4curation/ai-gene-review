@@ -13,8 +13,8 @@ cached publications for every GOA reference, read directly:
 - PMID:8808933 (abstract): identification of the sulfate-starvation-regulated
   tauABCD cluster [source: PMID:8808933 "Disruption of these genes resulted in the loss of the ability to utilize taurine (2-aminoethanesulfonate) as a source of sulfur"].
 - PMID:10781534, read in full through its PMC101965 copy: in-frame deletions
-  with complementation [not found word for word in our copies: The growth data indicate that taurine entered the cell exclusively via the TauABC transporter]; TauABC also imports some other
-  sulfonates [not found word for word in our copies: Some sulfonates were taken up via both the TauABC and the SsuABC systems.]; Tau and Ssu components do not form hybrid transporters.
+  with complementation [source: file:publications/url_https___pmc.ncbi.nlm.nih.gov_articles_PMC101965_.md "The growth data indicate that taurine entered the cell exclusively via the TauABC transporter"]; TauABC also imports some other
+  sulfonates [source: file:publications/url_https___pmc.ncbi.nlm.nih.gov_articles_PMC101965_.md "Some sulfonates were taken up via both the TauABC and the SsuABC systems."]; Tau and Ssu components do not form hybrid transporters.
 - PMID:17203388 (abstract): purified TauA binds taurine [source: PMID:17203388 "Measurement of K (d) value (mean 11.3 nM) by binding/dialysis studies revealed high affinity and specificity with taurine"]. This supports the NEW GO:0030977 taurine binding
   row.
 

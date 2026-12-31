@@ -19,7 +19,7 @@ Mak2/Mak3–Mpr1–Mcs4 phosphorelay (two-component system).
   [source: PMID:9718372 "Sty1 is activated by a single MAPKK, Wis1."]
   [source: PMID:12181336 "Wis1 is the only MAPKK responsible for the phosphorylation and activation of Spc1 MAPK under various stress conditions"]
 - Activates Spc1 via Thr-171/Tyr-173 (dual-specificity)
-  [PMID:12181336; not found word for word in our copy: Wis1 activates Spc1 by phosphorylating threonine-171 and tyrosine-173] [PMID:12181336, phrased in 9585506 as; not found word for word in our copy: Wis1 activates Spc1 by phosphorylating threonine-171 and tyrosine-173]
+  [source: PMID:9585506 "Wis1 activates Spc1 by phosphorylating threonine-171 and tyrosine-173"] (cited before as PMID:12181336) [source: PMID:9585506 "Wis1 activates Spc1 by phosphorylating threonine-171 and tyrosine-173"] (PMID:12181336, phrased in 9585506 as)
 - Activation requires phosphorylation of Wis1 Ser-469 and Thr-473 in its activation loop
   [source: PMID:12181336 "Phosphorylation of Ser-469 and Thr-473 in the activation loop of the Wis1 kinase domain by two MAPKKKs, Wis4 ... and Win1 ..., is essential for stress-induced activation of Wis1"]
   [source: PMID:9718372 "the conserved MAPKKK phosphorylation sites Ser 469 and Thr 473 in the catalytic domain of Wis1 are normally essential for Sty1 activation."]

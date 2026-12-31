@@ -35,7 +35,7 @@ directly from the cached publications, the UniProt record, Reactome entries, and
   astrocytic processes, ~14% in axon terminals (a real but minority neuronal pool)
   [source: PMID:21258616 "In both astrocytic processes and axon terminals, most EAAT2a is perisynaptic"].
 - Expression largely restricted to brain, with lower expression elsewhere (e.g. perivenous
-  hepatocytes, pancreas) [source: PMID:7521911 "expression of EAAT2 was largely restricted to brain"] [PMID:7521911, Reactome R-HSA-428015; quoted from the paper, not in our copy: GLT1 is expressed mainly in the brain and is essential for terminating the postsynaptic action of glutamate by rapidly removing released glutamate from the synaptic cleft].
+  hepatocytes, pancreas) [source: PMID:7521911 "expression of EAAT2 was largely restricted to brain"] [source: Reactome:R-HSA-428015 "GLT1 is expressed mainly in the brain and is essential for terminating the postsynaptic action of glutamate by rapidly removing released glutamate from the synaptic cleft"] (PMID:7521911, Reactome R-HSA-428015).
 - Associates with cholesterol-rich lipid raft/membrane microdomains of the plasma membrane;
   raft association is lost in Alzheimer brain [source: PMID:20193040 "EAAT2 is associated with lipid raft microdomains of the plasma membrane"]. Surface level is regulated by PKC-triggered,
   flotillin-1-dependent endocytosis [PMID:21399631] and negatively by caveolin-1 [PMID:26690923].

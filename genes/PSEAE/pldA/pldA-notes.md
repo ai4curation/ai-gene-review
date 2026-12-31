@@ -26,7 +26,7 @@ Literature names: **PldA**, Tle5a.
 ## Locus identity: PA3487 is pldA, PA5089 is pldB
 
 The strain table of PMID:31417515 lists `pldA (PA3487)` and `pldB (PA5089)`
-separately [not found word for word in our copies: Deletion in rsmA, pldA-tli5a (PA3487-PA3488)] [source: PMID:31417515 "vgrG5 (PA5090, blue) is encoded directly upstream of pldB (PA5089, cyan)"]. This matters because the
+separately [source: PMID:31417515 "rsmA, pldA-tli5a (PA3487-PA3488)"] (strain table: deletion in both) [source: PMID:31417515 "vgrG5 (PA5090, blue) is encoded directly upstream of pldB (PA5089, cyan)"]. This matters because the
 PseudoCAP seed row on PA3487 cites PMID:24832454, whose abstract states that the
 work characterises PldB [source: PMID:24832454 "Here we describe the characterization of a P. aeruginosa H3-T6SS-dependent phospholipase D effector, PldB, and its three tightly linked cognate immunity proteins."]. The claim (PldA is a phospholipase D) is true and
 well supported by PMID:11136451 and PMID:23552891; it is the citation that is

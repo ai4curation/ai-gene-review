@@ -27,7 +27,7 @@ UniProt record, cached papers and the searches below. The searches are shared wi
   PMID:22849378).
 - Human MVD, donor of the UniProt ISS rows and a PAINT seed, is cytosolic [source: PMID:14972328 "We found a cytosolic localization for both endogenous human mevalonate pyrophosphate decarboxylase"].
 - Sterols: Dictyostelium cyclises oxidosqualene to cycloartenol and makes dictyosterol, not
-  cholesterol [source: PMID:11607106 "the stereochemical outcome of squalene oxide cyclization leads to the production of cycloartenol rather than lanosterol"]; [thesis; not in our copy: In D.discoideum the biosynthesis of dictysterol, the major sterol that is produced by growing amoebae]. The cycloartenol synthase cDNA
+  cholesterol [source: PMID:11607106 "the stereochemical outcome of squalene oxide cyclization leads to the production of cycloartenol rather than lanosterol"]; [source: url:https://etheses.whiterose.ac.uk/id/eprint/7085/2/full%20thesis%20final%20Em.pdf "In D.discoideum the biosynthesis of dictysterol, the major sterol that is produced by growing amoebae"] (thesis). The cycloartenol synthase cDNA
   is characterised (PMID:10783001).
 - So UniProt's PATHWAY line "Steroid biosynthesis; cholesterol biosynthesis" (ECO:0000305), and
   the GO:0006695 row mapped from it, transfer the human end product to an organism that does not

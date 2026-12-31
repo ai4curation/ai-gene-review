@@ -22,13 +22,9 @@ No deep-research provider call was made.
 ## Function (transferred)
 
 - Activating dynein adaptor: links dynein to cargo, converts dynein to a processive motor with dynactin,
-  recruits two dyneins [human UniProt record, not in our copy: Acts as an adapter protein linking the dynein motor complex to various
-  cargos and converts dynein from a non-processive to a highly processive motor in the presence of
-  dynactin].
+  recruits two dyneins [source: file:EQUAS/BICDL1/BICDL1-bioinformatics/human_Q6ZP65-uniprot.txt "Acts as an adapter protein linking the dynein motor complex to various cargos and converts dynein from a non-processive to a highly processive motor in the presence of dynactin"] (human UniProt record).
 - Rab6 vesicles: pericentrosomal accumulation of Rab6 secretory vesicles, restricting anterograde secretion
-  in early neuronal differentiation; regulator of neurite outgrowth [human UniProt record, not in our copy: Regulates the secretory
-  vesicle transport by controlling the accumulation of Rab6-containing secretory vesicles in the
-  pericentrosomal region].
+  in early neuronal differentiation; regulator of neurite outgrowth [source: file:EQUAS/BICDL1/BICDL1-bioinformatics/human_Q6ZP65-uniprot.txt "Regulates the secretory vesicle transport by controlling the accumulation of Rab6-containing secretory vesicles in the pericentrosomal region"] (human UniProt record).
 - Binds RAB6A/B, KIF1C; tripartite complex with dynein and dynactin.
 
 ## Decisions
