@@ -1,0 +1,19 @@
+# Human CCDC150
+
+## Localization
+
+Giotti et al. imaged human HEK293T cells after cDNA transfection. Their Figure 5 legend identifies GFP-tagged CCDC150 at mitotic centrosomes marked by γ-tubulin. Supplementary Data S1, page 5, records interphase perinuclear foci for both tag orientations and punctate prophase staining for GFP-CCDC150. The marker experiment supports GO:0005813. Diffraction-limited colocalization cannot assign a centriole substructure or a role in centrosome organization. [Giotti et al., PMID 30452682](https://pubmed.ncbi.nlm.nih.gov/30452682/)
+
+HPA048104 has an Approved ICC/IF grade. The antibody record calls nucleoplasm in U-251MG. The HeLa and U2OS image entries have no individual location call in the XML. The antibody and transfection experiments differ in cell line, tagging and cell-cycle context. They leave open whether the endogenous protein redistributes during mitosis. Nuclear staining from a single reagent and a binary NUP62 interaction provide insufficient grounds for a separate nucleoplasm annotation. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000144395-CCDC150/subcellular)
+
+## Interactions and activity
+
+The two IntAct GOA rows trace to Rolland et al. The deposited HI-II-14 dataset has two pairs for ENSG00000144395, one with NUP62 and one with GOLGA2. The gene-level dataset does not resolve isoforms. UniProt lists both partners for the canonical accession, and GOLGA2, EAF1, NUTF2, PRPF18 and PSMB5 for isoform 3. The screen does not establish a nuclear transport, Golgi tethering or splicing role for CCDC150. Q8NCX0 has four predicted coiled-coil segments (106–299, 398–680, 712–940, 970–1033) and the CCDC150 family signature IPR038807. None specifies an effector activity. [Rolland et al., PMID 25416956](https://pubmed.ncbi.nlm.nih.gov/25416956/)
+
+Zhang et al. used CCDC150-specific siRNA in human MDA-MB-231 breast cancer cells. “The cytoskeletal F-actin of MDA-MB-231 cells was rearranged after CCDC150 knockdown (Fig. 3H), and its polarization coefficient and spreading area increased significantly (Fig. 3I and J).” The same perturbation reduced viability and increased G1 arrest. TGF-β1 and phospho-SMAD3 decreased while total SMAD3 was unchanged. The agonist comparison tested magnetic-field treatment. It does not isolate a molecular step performed by CCDC150. These results leave actin binding, direct actin polymerization, receptor signaling and an intrinsic migration activity unassigned. In particular, discussion reference 55 studies a different gene product, CCDC25. The direct actin assembly claim in that sentence extends beyond the CCDC150 experiments. [Zhang et al., PMID 38420580](https://pubmed.ncbi.nlm.nih.gov/38420580/) · [Yang et al., PMID 32528174](https://pubmed.ncbi.nlm.nih.gov/32528174/)
+
+## Family and model scope
+
+PTHR35352 contains one human member and 24 release-tree leaves in SF1, including three lancelet entries. Mouse Q8CDI7 is a reviewed sequence. No PAINT node-level annotations were returned for the family, and the human GOA has no IBA row. The human centrosome result therefore has no node to correct and lacks experimental support for transfer throughout SF1. The GO-CAM index has no model for Q8NCX0. An interaction screen and downstream knockdown phenotypes do not yet supply a causal activity for a module.
+
+The QuickGO exact-term search for GO:0005813 returned zero rows for CCDC150 and for the other two proteins in the same localization figure, CEP15 (C3orf14) and C18orf54. The same query returned IDA rows for the centrosomal proteins CEP135 and CEP192. The term names the observed location and lies under microtubule organizing center. A search of Europe PMC for CCDC150 or FLJ39660 with centrosome, actin, spindle or nucleoplasm terms and inspection of the primary studies identified no direct assay of CCDC150 biochemical activity.
