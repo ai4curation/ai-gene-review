@@ -374,3 +374,66 @@ covers, and it is the half of the phenotype that *was* measured directly.
 All scripts are committed under `ARFGEF1-bioinformatics/` and run from the repo
 root with `uv run python`. See that folder's `README.md` for what each produces
 and `RESULTS.md` for the numbers quoted above.
+
+## 2026-12-31 — ClinGen evidence review
+
+This entry supersedes the earlier generic binding exclusions. The QuickGO export
+for Q9Y6D6 still matches all 63 rows, including partner identifiers and the
+negated GAP activity. The four existing proposals remain separate. The human
+case series supports a dosage effect [source: PMID:34113008 "ARFGEF1-related conditions are caused by haploinsufficiency"].
+Its abstract does not identify which BIG1 interaction explains the phenotype.
+
+### Partner evidence
+
+I checked the following records in [IntAct](https://www.ebi.ac.uk/intact/ws/interaction/findInteractions/Q9Y6D6?page=0&pageSize=5000)
+by accession, publication and detection method. A complex can yield several
+pairs from the same experiment. I retain these associations without counting
+each pair as an independent test of direct contact.
+
+* **MYO9B and KIF21A** account for the four more specific replacements.
+  PMID:15644318 reports [source: PMID:15644318 "myosin IXb and BIG1 directly bind to each other"].
+  IntAct EBI-6251341 and EBI-6251244 identify Q13459-2. Neither the pull-down
+  nor the co-IP resolves the separate B2RTY4 row. The cached abstract cannot
+  exclude an IXa assay in the full paper. BIG1 inhibits MYO9B GAP activity,
+  consistent with NOT GO:0005096. For KIF21A see PMID:19020088 and PMID:22084092
+  abstracts and UniProt INTERACTION entries EBI-2691397 and EBI-6251716.
+  Preserve both accessions without inferring selectivity between isoforms.
+* **BIG2** co-fractionates and co-precipitates with BIG1 (PMID:10716990,
+  EBI-6249169 and EBI-6249183). The PDE3A study (PMID:19332778, EBI-15766353)
+  and KANK1 study (PMID:22084092, EBI-15953606) also recover the pair.
+  For PDE3A itself see UniProt INTERACTION EBI-7192066 and the depletion
+  result in the abstract. For KANK1 the abstract limits reciprocal recovery
+  to small fractions of both proteins. Neither assay resolves binary contact.
+* **MYCBP** binds BIG1 in vitro, but the RNA interference experiment assigns
+  its TGN targeting to BIG2 (PMID:16866877, abstract and EBI-6251879).
+  Anti-tag co-IP records EBI-54686134 and EBI-54833803 (PMID:33961781) and
+  EBI-61216599 (PMID:40205054) support association. I checked these map
+  entries through IntAct, without assuming independent sample sets.
+* **OpenCell** (PMID:35271311, EBI-52317057 and EBI-52317070). In the
+  [interaction table](https://opencell.sf.czbiohub.org/data/datasets/opencell-protein-interactions.csv)
+  the ARFGEF1 target has both MYCBP and ARFGEF2 interactors. The ARFGEF2
+  target also recovers ARFGEF1. This checks the current release only.
+* **Hem-1/NCKAP1L**. The [original Figure 3A](https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.0040038.g003)
+  of PMID:16417406 labels Big1 beside the Hem-1 1114 lane. The label is
+  in the image and was missing from a search of the cached text.
+* **DPY30**. [PMID:19651892 full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2728403/),
+  cloning methods and Figure 5A–F, describe a rat brain cDNA source, recovery
+  with BIG1 and BIG1-dependent TGN localization. Panels B and C use endogenous
+  mDpy-30. The clone explains why rat sequence is relevant without proving the
+  exact species assignment of every preparation.
+* **Nucleolin**. In the PMID:18292223 abstract, RNase or DNase disrupts
+  reciprocal recovery. A nucleic acid bridge remains possible.
+* **TBC1D22A and TBC1D22B**. The specificity analysis in PMID:23572552
+  confines ARFGEF1 peptides to six AP-MS runs involving these constructs in
+  over 2,100 runs. It establishes selective recovery without identifying a
+  Rab GAP activity for BIG1.
+
+### Direction of the phenotype
+
+BIG1 depletion raises regulatory light chain phosphorylation and F-actin and
+impairs movement [source: PMID:23918382 "impaired cell migration in Transwell assays"].
+The rescue experiments are in the Results section on BIG1-C and BIG2-C
+fragments. BIG1 therefore supports directed migration. This is consistent
+with the polarity phenotype in PMID:22084092 and does not establish tissue
+repair. The retrograde furin result (PMID:18417613, abstract) uses combined
+BIG1 and BIG2 depletion and cannot isolate a unique BIG1 requirement.
