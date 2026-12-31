@@ -103,3 +103,29 @@ on main, so no publication file is added to this PR; the full-text upgrade of
 that file rides on PR #11309 and is not duplicated here. Endogenous TRA-2A
 cleavage in the worm remains genetically inferred, not directly detected,
 and the part description states this.
+
+## 2026-12-31 completeness audit: upstream switch modeled
+
+Chris: modules should include all relevant genes, not just reviewed ones.
+Audit of the upstream boundary found xol-1 and sdc-1/2/3 central to sex
+determination (they directly repress her-1 in XX animals) and previously
+excluded as "inputs". All four were absent on main and in open PRs, so they
+were curated in full for this PR (xol-1, sdc-1, sdc-2, sdc-3 reviews ride
+here) and modeled as parts 1-2: XOL-1 switch with FOX-1 input annoton
+(fox-1 review already on main), then the SDC complex with one annoton per
+sdc gene. Existing parts renumbered 3-8.
+
+Boundary decisions:
+- **Dosage compensation complex proper excluded** (dpy-27/26/28, dpy-21,
+  mix-1, capg-1): chromosome-wide X repression machinery, not sex-fate
+  specification; rare dpy XX escapers develop as hermaphrodites
+  (PMID:11937488). The sdc genes are in for her-1 repression, with their
+  dosage-compensation role stated on their annotons.
+- **Other X-signal inputs named, not modeled**: sex-1 and ceh-39 (repress
+  xol-1 transcription) and sea-1 (activates it) have no gene reviews yet;
+  fox-1 is modeled because its review is on main. Curating sex-1/ceh-39/
+  sea-1 is the remaining upstream gap.
+- XOL-1 annoton asserts no molecular function: GHMP fold, does not bind
+  ATP (PMID:12672694), mechanism unknown (knowledge gap in its review).
+- mab-23 and other dimorphic DMRTs are in the companion DMRT module
+  (PR #8473), cross-referenced in notes.
