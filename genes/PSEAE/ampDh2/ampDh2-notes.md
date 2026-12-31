@@ -10,16 +10,8 @@ ampDh3 (shared PAINT nodes).
 ### Literature
 
 - Seed paper PMID:23510438 (Zhang et al. 2013), full text cached and read. Kinetics with six
-  synthetic substrates and sacculus digestion [PMID:23510438 "Overnight incubation of the
-  polymeric sacculus with AmpDh2 produced products with oligomeric cell-wall sugars without the
-  peptide stem."]. No localization experiment: [PMID:23510438 "AmpDh2 has a signal peptide that
-  targets it to the periplasm and an anchor that is believed to insert it into the outer
-  membrane."]. No beta-lactamase assay; the AmpC link is interpretive [PMID:23510438
-  "the marginal activity in turnover of metabolite 1 with AmpDh2 and AmpDh3 explains the
-  stepwise effect observed in augmenting derepression of AmpC β-lactamase"].
-- PMID:23931161 (Lee et al. 2013, full text): [PMID:23931161 "AmpDh2 is a dimeric protein that
-  inserts itself into the inner leaflet of the outer membrane, where it interacts and
-  hydrolyzes the amide bond between the stem peptide and the NAM moiety of the sacculus."]
+  synthetic substrates and sacculus digestion [source: PMID:23510438 "Overnight incubation of the polymeric sacculus with AmpDh2 produced products with oligomeric cell-wall sugars without the peptide stem."]. No localization experiment: [source: PMID:23510438 "AmpDh2 has a signal peptide that targets it to the periplasm and an anchor that is believed to insert it into the outer membrane."]. No beta-lactamase assay; the AmpC link is interpretive [source: PMID:23510438 "the marginal activity in turnover of metabolite 1 with AmpDh2 and AmpDh3 explains the stepwise effect observed in augmenting derepression of AmpC β-lactamase"].
+- PMID:23931161 (Lee et al. 2013, full text): [source: PMID:23931161 "AmpDh2 is a dimeric protein that inserts itself into the inner leaflet of the outer membrane, where it interacts and hydrolyzes the amide bond between the stem peptide and the NAM moiety of the sacculus."]
 - UniProt Q9HT86: SignalP signal peptide 1-16 and PROSITE PS51257 lipoprotein site; PG_binding_1
   domain; crystal structures 4BJ4, 4BOL.
 

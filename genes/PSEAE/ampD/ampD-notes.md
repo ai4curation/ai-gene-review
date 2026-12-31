@@ -10,14 +10,9 @@ and NCBI eutils were returning errors during the session).
 ### Literature
 
 - Seed paper PMID:9835532 (Langaee et al. 1998), abstract only; PMC106040 is a scanned
-  article and no text could be retrieved. [PMID:9835532 "The ampD product transcomplemented
-  Escherichia coli ampD mutants to wild-type beta-lactamase expression."]
+  article and no text could be retrieved. [source: PMID:9835532 "The ampD product transcomplemented Escherichia coli ampD mutants to wild-type beta-lactamase expression."]
 - PMID:23510438 (Zhang et al. 2013, full text cached): purified AmpD hydrolyses only
-  1,6-anhydromuramyl peptides [PMID:23510438 "AmpD is the true protease for the recycling
-  process in P. aeruginosa, as its function is exclusive for turnover of 1,6-anhydromuramyl
-  variants 4–6"]; it is the cytoplasmic paralogue [PMID:23510438 "This analysis identifies
-  AmpD of P. aeruginosa as the cytoplasmic protease for commitment to the cell-wall
-  recycling events"]. The same paper notes "AmpD is believed to be cytoplasmic and the
+  1,6-anhydromuramyl peptides [source: PMID:23510438 "AmpD is the true protease for the recycling process in P. aeruginosa, as its function is exclusive for turnover of 1,6-anhydromuramyl variants 4–6"]; it is the cytoplasmic paralogue [source: PMID:23510438 "This analysis identifies AmpD of P. aeruginosa as the cytoplasmic protease for commitment to the cell-wall recycling events"]. The same paper notes "AmpD is believed to be cytoplasmic and the
   cellular location of AmpDh3 is currently unknown".
 - Comparators fetched by `ampD-bioinformatics/fetch_comparators.sh`: E. coli AmpD P13016
   is cytoplasmic; E. coli AmiD P75820 is an outer-membrane lipoprotein.

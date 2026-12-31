@@ -10,16 +10,12 @@ together with ampD and ampDh2 (shared PAINT nodes).
 ### Literature
 
 - Seed paper PMID:23510438 (full text read): kinetics with six substrates; sacculus digestion
-  [PMID:23510438 "The reaction with AmpDh3 also produced products (20), but its quantity was
-  three times less than that with AmpDh2."]. Location not assayed [PMID:23510438 "the cellular
-  location of AmpDh3 is currently unknown"]; a periplasmic role is proposed from substrate
+  [source: PMID:23510438 "The reaction with AmpDh3 also produced products (20), but its quantity was three times less than that with AmpDh2."]. Location not assayed [source: PMID:23510438 "the cellular location of AmpDh3 is currently unknown"]; a periplasmic role is proposed from substrate
   preference. No beta-lactamase assay.
-- PMID:23931161 (full text): tetramer, processive on polymeric sacculus [PMID:23931161 "This
-  enzyme is soluble, it has higher specific activity and it does not leave behind partially
-  hydrolyzed peptidoglycan."]; the abstract calls it "a periplasmic zinc protease".
+- PMID:23931161 (full text): tetramer, processive on polymeric sacculus [source: PMID:23931161 "This enzyme is soluble, it has higher specific activity and it does not leave behind partially hydrolyzed peptidoglycan."]; the abstract calls it "a periplasmic zinc protease".
 - PMID:36577706 (Colautti et al. 2023, abstract): found no export of AmpDh3, did not reproduce
   the proposed T6SS effector-immunity pair with PA0808, and calls AmpDh3 a cytosolic enzyme
-  [PMID:36577706 "we found no evidence that AmpDh3 is exported from cells"].
+  [source: PMID:36577706 "we found no evidence that AmpDh3 is exported from cells"].
 - UniProt Q9I5D1 has no signal peptide feature; the N-terminus (MLTIDYNSYR...) is not a
   Sec signal. Structures 4BXD, 4BXE, 4BXJ with Zn ligands.
 
