@@ -26,19 +26,14 @@ behaviour.
 
 AP4S1 is the single small (sigma) subunit of adaptor protein complex 4, an obligate
 heterotetramer of two large adaptins (epsilon/AP4E1 and beta4/AP4B1), one medium adaptin
-(mu4/AP4M1) and sigma4 [`file:human/AP4S1/AP4S1-uniprot.txt` "SUBUNIT: Adaptor protein
-complex 4 (AP-4) is a heterotetramer composed of two large adaptins (epsilon-type subunit
-AP4E1 and beta-type subunit AP4B1), a medium adaptin (mu-type subunit AP4M1) and a small
-adaptin (sigma-type AP4S1)."]. AP-4 was described twice independently in 1999, by
+(mu4/AP4M1) and sigma4 [source: file:human/AP4S1/AP4S1-uniprot.txt "SUBUNIT: Adaptor protein complex 4 (AP-4) is a heterotetramer composed of two large adaptins (epsilon-type subunit AP4E1 and beta-type subunit AP4B1), a medium adaptin (mu-type subunit AP4M1) and a small adaptin (sigma-type AP4S1)."]. AP-4 was described twice independently in 1999, by
 co-immunoprecipitation and yeast two-hybrid [PMID:10436028] and by gel filtration,
 sedimentation velocity and immunoprecipitation [PMID:10066790]; sigma4 is a component in
 both.
 
 AP-4 assembles a **non-clathrin** coat on vesicles budding from the trans-Golgi network.
 Immunogold EM put it on non-clathrin-coated vesicles at the TGN [source: PMID:10436028 "Immunogold electron microscopy indicates that AP-4 is associated with nonclathrin-coated vesicles in the region of the trans-Golgi network."], and immunofluorescence put it at the TGN or an
-adjacent structure in a brefeldin-A-sensitive manner, i.e. ARF-dependent [PMID:10066790
-"Immunofluorescence analyses showed that AP-4 is associated with the trans-Golgi network
-or an adjacent structure and that this association is sensitive to the drug brefeldin A."].
+adjacent structure in a brefeldin-A-sensitive manner, i.e. ARF-dependent [source: PMID:10066790 "Immunofluorescence analyses showed that AP-4 is associated with the trans-Golgi network or an adjacent structure and that this association is sensitive to the drug brefeldin A."].
 The ARF dependence is now structural: cryo-EM of the AP-4 core and of the AP-4/ARF1 complex
 shows two ARF1 sites, on epsilon and on mu4-CTD, and that efficient membrane recruitment
 needs ARF1 and cargo together [PMID:41565640].
@@ -112,9 +107,7 @@ the difference is instructive:
   companion GST pull-down is weaker still for AP-4, because the input preparation
   "contained large quantities of AP-1 and AP-2, moderate quantities of AP-3, and traces of
   AP-4" — an AP-4 negative from a prep containing traces of AP-4 is close to uninformative.
-  The paper says so itself in the discussion [PMID:14691137 "In particular, it will be of
-  interest to determine whether other"... signals "are recognized by α–σ2 or ɛ–σ4, which
-  tested negative in our assays despite having structures similar to γ1–σ1 and δ–σ3."].
+  The paper says so itself in the discussion [source: PMID:14691137 "In particular, it will be of interest to determine whether other [DE]XXXL[LI] signals are recognized by α–σ2 or ɛ–σ4, which tested negative in our assays despite having structures similar to γ1–σ1 and δ–σ3."].
   On this paper alone, sigma4 would be an *untested-beyond-two-signals* non-binder, not a
   verified one.
 - PMID:21097499 (Mattera 2011) is the load-bearing citation. It tested three signals
@@ -159,9 +152,7 @@ lost. **No cargo-signal-binding MF is proposed for AP4S1.**
 the original tyrosine-signal result [source: PMID:10436028 "The mu4 subunit of the complex specifically interacts with a tyrosine-based sorting signal"]; the APP YKFFE signal, bound
 at a site on mu4 that is distinct from the canonical one [PMID:20230749, PMID:24498434];
 and the ATG9A peptide, bound by mu4-CTD with a measured affinity [source: PMID:41565640 "The binding affinity between the ATG9A peptide and μ4-CTD was measured by the isothermal titration calorimetry (ITC) assay with the Kd of 1.1 ± 0.1 μM"]. Reactome says the same
-thing in its own reaction summary [`file:reactome/R-HSA-5229132.md` "The medium (mu)
-adaptins of all AP complexes can recognise and interact with tyrosine-based (YXXphi)
-sorting signals found within the cytoplasmic tails of integral membrane proteins"].
+thing in its own reaction summary [source: Reactome:R-HSA-5229132 "The medium (mu) adaptins of all AP complexes can recognise and interact with tyrosine-based (YXXphi) sorting signals found within the cytoplasmic tails of integral membrane proteins"].
 
 ## 5. ATG9A: the readout, and what it licenses for AP4S1 specifically
 
@@ -273,8 +264,7 @@ compartment-inheritance artefact, and the Reactome API shows exactly how it aris
 R-HSA-5229111 is a `BlackBoxEvent` whose **output entity is the complex `AP4:APP` placed in
 compartment "endosome lumen"**, so every member of that complex — all four AP-4 subunits —
 inherits "endosome lumen" in the Reactome-to-GO CC mapping. AP-4 is a cytosolic peripheral
-membrane coat [`file:human/AP4S1/AP4S1-uniprot.txt` "SUBCELLULAR LOCATION: Golgi apparatus,
-trans-Golgi network membrane {ECO:0000305|PubMed:10436028}; Peripheral membrane protein"],
+membrane coat [source: file:human/AP4S1/AP4S1-uniprot.txt "SUBCELLULAR LOCATION: Golgi apparatus, trans-Golgi network membrane {ECO:0000305|PubMed:10436028}; Peripheral membrane protein"],
 it engages ARF1 and the *cytosolic* tails of cargo [PMID:41565640], the paper that
 established AP-4 as an ARF1 effector says so in its own first sentence [source: PMID:11707398 "This complex consists of four subunits (epsilon, beta4, mu4 and sigma4) and localizes to the cytoplasmic face of the trans-Golgi network (TGN)."], and GO:0031904 is "The volume
 enclosed by the membrane of an endosome" (QuickGO). A cytosolic coat adaptor cannot
@@ -445,3 +435,16 @@ PTN000204281 supports the general vesicle transport inference. The PAINT
 slice and GOA row have different dates and seed lists. The assignment is
 consistent with the coat assembly and cargo sorting data [PMID:31915823].
 Neither the PANTHER nor InterPro family label alone establishes transport.
+
+### Evidence follow-up
+
+The Reactome ContentService lists AP4:APP (R-HSA-5229085) in the endosome
+lumen as the output of R-HSA-5229111. A QuickGO reference query returned
+11 rows including five GO:0031904 assignments, one for each AP-4 subunit
+and APP. The projection accounts for the AP4S1 row. Cytoplasmic coat
+topology independently contradicts that assignment [PMID:11707398].
+
+The older post-Golgi transport proposal refines the general transport IBA.
+Its specific evidence comes from ATG9A redistribution in patient fibroblasts
+[PMID:31915823] together with the structural contribution of sigma4 to
+the coat [PMID:11409905, PMID:41565640]. No process term was added here.
