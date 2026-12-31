@@ -73,3 +73,13 @@ The PDBe SIFTS mappings above use author chain IDs. In the human 5XTD model the 
 Stroud Table S7 records median log2 steady-state protein abundance ratios relative to controls. The worksheet column AB refers to the NDUFC1 knockout.
 
 [Primary supplementary workbook](https://static-content.springer.com/esm/art%3A10.1038%2Fnature19754/MediaObjects/41586_2016_BFnature19754_MOESM333_ESM.xlsx), SHA256 698fcb42b859223058e2b85f47024ffe0cee2b343d5be17d06a67db718df5c86.
+
+Bovine UniProtKB record, accession and PDB cross-reference (selected lines).
+
+```text
+ID   NDUC1_BOVIN             Reviewed;          76 AA.
+AC   Q02376; Q3T0H7;
+DR   PDB; 5LC5; EM; 4.35 A; c=1-76.
+```
+
+[UniProtKB Q02376](https://rest.uniprot.org/uniprotkb/Q02376.txt)
