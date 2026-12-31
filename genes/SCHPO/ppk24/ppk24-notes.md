@@ -27,6 +27,25 @@ catalytic proton acceptor at 256 and the glycine-rich ATP loop at 126–134, and
 sequence carries the canonical `AHRDLKPEN` catalytic loop and `TDFGTSE` activation-segment
 start. So this is a kinase with a fold, in an organelle, with no known target.
 
+## Which PANTHER family, and why it matters here
+
+The sources disagree. UniProt's own cross-reference and InterPro's member list both place
+O94647 in **PTHR24346** (MAP/MICROTUBULE AFFINITY-REGULATING KINASE), subfamily SF76, which
+is what the UniProt record shows
+[source: file:SCHPO/ppk24/ppk24-uniprot.txt "PANTHER; PTHR24346:SF76; NON-SPECIFIC SERINE_THREONINE PROTEIN KINASE; 1."].
+The PANTHER 19.0 release tree, however, carries this protein's leaf only in **PTHR24343**
+(SERINE/THREONINE KINASE), as PTN000678892 in subfamily SF541, and the disputed node
+PTN008613667 resolves to PTHR24343 as well. PAINT writes the identical IBD row into the
+slices of five related families (PTHR24343, PTHR24345, PTHR24346, PTHR24348, PTHR44167),
+so the same row is visible under whichever family a curator looks at.
+
+The analysis below uses PTHR24343, because that is the tree the IBD actually propagates
+through and the only one holding both the node and this protein's leaf. The family
+assignment is recorded, not resolved: the repository's rule is not to re-point a family id
+to the other source without establishing which placement is right, and nothing here
+establishes that. It does not affect the verdict, since the node and the leaf sit in one
+tree either way.
+
 ## The reported IBA, and why it is wrong
 
 `GO:0000086` reaches ppk24 from PTN008613667 with three seeds: budding yeast HSL1
