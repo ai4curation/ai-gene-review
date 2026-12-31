@@ -4,6 +4,7 @@ description: Machine-generated conjectures taken up as curation leads, and a reg
 index_group: CROSS_CUTTING
 maturity: SCOPING
 tags: [EVALUATION]
+autolink_exclude: [put, sea]
 ---
 
 # Claude Conjectures as Curation Leads
@@ -64,6 +65,27 @@ case the deleted entry turned out to have carried four terms that neither live
 fragment now has, which was a genuine finding — but one that only came into view
 after the novelty claim was abandoned.
 
+## When the annotation layer cannot be wrong
+
+Entries 3 and 4 are a kind of conjecture worth naming, because the audit resolves
+before it ever reaches the evidence: a claim that some lineage has **lost** a gene.
+
+GO propagates function across phylogeny, so a gene loss sounds like exactly the
+thing that should leave a wrong annotation behind somewhere. It cannot. An IBA
+propagates a PAINT node's assertion to the descendant **leaves of a PANTHER family
+tree**, and a clade that lost the gene contributes no sequence, so it has no leaf,
+so it receives no row. There is nothing there to be wrong. The same fact closes the
+obvious follow-up: PAINT records a loss as an IRD or IKR **on a node**, and a clade
+with no leaves has no node to carry one — so there is no change request to file
+either, which is a step further than such an audit usually gets.
+
+For a loss conjecture, then, the decisive check is **membership, not node depth**:
+read the family's leaf set out of the PANTHER release bundle and see whether the
+disputed clade is in the tree at all. It is one query, it is the same query for any
+gene, and it settles the annotation question whether or not the loss is real. What
+it leaves untouched is the organismal claim — which is where both entries below put
+everything they could not reach.
+
 ## Register
 
 One row per conjecture taken up. `Adjudicated` is what the annotation record
@@ -111,6 +133,103 @@ the gene's PANTHER tree placement (ECOLI/aroD on `GO:0046279`, MYCTU/aroQ on
 `status_manager` recomputes, in both directions. Both are fixed. This is typical
 of the pattern: a conjecture's main value here was as a traversal order through
 a part of the corpus nobody had re-read.
+
+### 3. Spadefoot and mustache toad *BRCA1* loss
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/229](https://conjectures.claude.com/genome-gazing/229) |
+| **Claim** | American spadefoots, European spadefoots, and mustache toads and kin have lost *BRCA1*, while European spadefoots still transcribe *BARD1* with its RING domain intact |
+| **Taken up** | 2026-12 |
+| **Maturity** | Audited; no annotation change; organismal claim untested |
+
+**Adjudicated.** Nothing in the BRCA1 review or its annotation set asserts a
+conservation this disputes, and no edit was warranted. `PTHR13763` is a single
+family holding both paralogues — 158 leaves, with 91 BRCA1 leaves in `SF0` and 48
+BARD1 leaves in `SF9` and `SF7`, under a root that is a duplication before
+Eukaryota. Its amphibian leaves, read out of the PANTHER 19.0 release bundle, are
+*Xenopus laevis* and *X. tropicalis* and nothing else: no pelobatoid, no anuran
+outside Pipidae, and not the parsley frog the conjecture says **retains** the gene.
+So none of the seven IBA rows is affected, and there is no node for PAINT to mark.
+The IBD nodes are `PTN000349139` (Eukaryota, 155 leaves in 73 species) for
+`GO:0000724`, `GO:0004842`, `GO:0031436`, `GO:0070531` and `GO:0045944`, and
+`PTN000349142` (Chordata, 25 leaves in 20 species) for `GO:0007095` and
+`GO:0043009`; every path from node to human runs Euteleostomi → Tetrapoda →
+Amniota → Mammalia and never enters Amphibia, so `paint_losses_on_path: []` is
+correct **and** complete. The orthology transfers were checked too: the single ISS
+row and the whole `GO_REF:0000107` Ensembl-Compara block, fourteen rows, come from
+one donor, mouse `P48754`. All seven IBA rows carry `ACCEPT` or
+`KEEP_AS_NON_CORE`, so no tree-evidence quotation is owed.
+`genes/human/BRCA1/BRCA1-phylo.yaml` did not exist before this audit and now does.
+
+Incidentally, `PTHR13763` has **no *Danio rerio* leaf at all**, neither brca1 nor
+bard1, and NCBI Gene carries 2 zebrafish bard1 records and 0 brca1. That fits the
+conjecture's zebrafish remark — a bard1 whose annotated protein lacks the RING
+domain would plausibly fall below the family HMM threshold — but the audit cannot
+show that is the reason.
+
+**Left open.** Whether the loss is real. NCBI Gene has 30 BRCA1 records across 30
+anuran species including *Ascaphus truei*, sister to all other frogs, so BRCA1 was
+present in the anuran ancestor and any pelobatoid absence is derived — the
+direction the conjecture claims; and *Pelobates fuscus*, with about 50,000
+annotated genes, carries a BARD1 record and no BRCA1. Directionally consistent,
+but it cannot carry the claim: *Spea bombifrons* has no bard1 record either despite
+43,000 annotated genes, and *Pelodytes punctatus* has no NCBI Gene records whatever,
+so what the query measures is symbol-level annotation coverage. No tblastn, synteny
+or read-linkage work was done and none is planned here.
+
+Also left open, and unrelated to the conjecture: `GO:0070531` BRCA1-A complex is
+asserted at the Eukaryota node, which spans both the BRCA1 and BARD1 subfamilies
+and both Unikonts and Bikonts, while the complex itself is characterised in
+vertebrates. Noticed during the audit, recorded in the notes, deliberately not
+acted on; settling it needs `just phylo-family PTHR13763` and a judgement across
+all 155 leaves.
+
+### 4. Lanternfish and deep-sea fish *LHB* loss
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/289](https://conjectures.claude.com/genome-gazing/289) |
+| **Claim** | Lanternfishes, deep-sea lizardfishes, moray cods and possibly the giant oarfish lack *LHB*; the two coelacanths instead share an apparent truncation of *FSHB* |
+| **Taken up** | 2026-12 |
+| **Maturity** | Audited; no annotation change; organismal claim untestable from the annotation record |
+
+**Adjudicated.** The same shape as entry 3, and no edit was warranted here either.
+`PTHR11515` has 120 leaves, of which the ray-finned fishes are *Danio rerio*,
+*Oryzias latipes* and *Lepisosteus oculatus* — three model fishes and nothing else.
+There is no Myctophidae, Muraenolepididae, Regalecidae, Bathysauridae or Ipnopidae
+leaf, and no coelacanth either, so the *FSHB* remark has no counterpart in this
+family. This entry is the clearer demonstration that **depth is not what settles
+it**: three of the four IBD nodes genuinely do sit deep enough to span ray-finned
+fishes — the family root `PTN000162063` at Bilateria for `GO:0005179` hormone
+activity and `GO:0005576` extracellular region, and `PTN002609050` at Euteleostomi
+for `GO:0001541` ovarian follicle development — while only `PTN008972000` at
+Tetrapoda, for `GO:0042700`, fails to reach fish at all. Membership decides it
+regardless. `LHB-goa.tsv` carries no ISO and no ISS row, and its electronic rows
+are InterPro2GO, a subcellular-location mapping and two ARBA associations, none of
+them an orthology transfer, so no donor set spans a disputed clade. All four IBA
+rows carry `ACCEPT` or `KEEP_AS_NON_CORE`, and their existing reasons already read
+the tree, naming the Euteleostomi node, its paralogous mouse *Fshb* seed and the
+later duplication.
+
+**Left open.** Whether the loss is real — and here the annotation record cannot
+even approximate the test, which is worth recording as a result in its own right.
+NCBI Gene has no lhb record for Myctophidae across 180,902 annotated genes, but it
+has no fshb, tshb or lhcgr record either, while the conjecture itself reports 184
+lanternfish reads matching *TSHB*. The gene is there and the symbol is not, so the
+query measures nomenclature coverage and tests nothing; the controls that make that
+readable are 230 lhb and 162 fshb records across Actinopterygii. The conjecture's
+own read-level comparison against a control gene is the better-designed check.
+Settling the claim needs tblastn against the assemblies plus synteny around the
+expected locus, which was not done.
+
+**Context, not evidence.** Recorded in `genes/human/LHB/LHB-notes.md` because it
+bears on how surprising the conjecture is rather than on any row: zebrafish
+*lhb*-null females have normal ovaries but fail to spawn
+([PMID:25396299](https://pubmed.ncbi.nlm.nih.gov/25396299/)), so in a teleost the
+cost of losing *lhb* falls on ovulation rather than on gametogenesis, which makes a
+lineage-specific loss tolerable in a way the mammalian phenotype would not suggest.
+No annotation follows from it.
 
 ## Adding an entry
 
