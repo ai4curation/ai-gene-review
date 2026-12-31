@@ -25,3 +25,9 @@ study found that PC-1 and PC-2 depended on each other for clustering at the
 cell surface. Endothelial deletion of either or both produced a similar
 deficit in flow-mediated dilation. These experiments supply the mouse
 mechanism in the module. [Pkd2 knockout, PMID:32364494](https://pmc.ncbi.nlm.nih.gov/articles/PMC7228764/) · [Polycystin complex, PMID:35229718](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933003/) · [Endothelial flow module](../../../modules/polycystin_endothelial_flow_vasodilation.yaml)
+
+## Calcium source during endothelial shear and epithelial stimulation
+
+Human endothelial PKD2 siRNA reduced both the calcium signal and NO production under flow. Chelating extracellular calcium abolished the shear response. Inhibiting eNOS preserved the calcium signal, placing NO synthesis downstream. In the mouse endothelial comparison the ATP response persisted in Pkd2-null cells even with EGTA (Figure 7d). The human IMP evidence supports context-specific positive regulation of NO synthesis and leaves the intracellular contribution to the flow transient unresolved. [source: PMID:19265036 "As expected, L-NAME inhibited NO production but not calcium signaling in response to fluid flow."]
+
+Koulen et al. separately found that full-length PKD2 augmented the calcium transient in porcine LLC-PK1 epithelial cells. Its persistence in calcium-free medium identifies a store-release process. [source: PMID:11854751 "The increased duration and amplitude of transients persisted in the absence of extracellular calcium, suggesting that the increase in cytosolic calcium results from release of intracellular stores (Fig. 4c,d)."]
