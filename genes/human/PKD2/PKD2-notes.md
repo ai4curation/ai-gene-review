@@ -13,8 +13,9 @@ PKD2 has reported roles in mechanical or physical stimuli through ciliary and PK
 ## Endothelial flow responses in human cells and mouse arteries
 
 AbouAlaiwi et al. knocked down PKD2 in cultured human umbilical vein
-endothelial cells. The two most effective siRNAs reduced the cytosolic calcium
-and nitric oxide responses to shear (Fig. 4). These whole-cell readouts establish
+endothelial cells. Figure 4d reports reduced calcium and nitric oxide responses to shear
+with human PKD2 siRNA2 or siRNA3. The corresponding mouse embryonic aortic endothelial
+cell experiment used Pkd2 siRNA1 or siRNA4 (Figure 2e). These whole-cell readouts establish
 a role in the response to flow and leave the physical gating mechanism open.
 [Human knockdown, PMID:19265036](https://pmc.ncbi.nlm.nih.gov/articles/PMC3085025/)
 
@@ -28,12 +29,14 @@ mechanism in the module. [Pkd2 knockout, PMID:32364494](https://pmc.ncbi.nlm.nih
 
 ## Calcium source during endothelial shear and epithelial stimulation
 
-Human endothelial PKD2 siRNA reduced both the calcium signal and NO production under flow. Chelating extracellular calcium abolished the shear response. Inhibiting eNOS preserved the calcium signal, placing NO synthesis downstream. In the mouse endothelial comparison the ATP response persisted in Pkd2-null cells even with EGTA (Figure 7d). The human IMP evidence supports context-specific positive regulation of NO synthesis and leaves the intracellular contribution to the flow transient unresolved. [source: PMID:19265036 "As expected, L-NAME inhibited NO production but not calcium signaling in response to fluid flow."]
+In human umbilical vein endothelial cells, PKD2 knockdown reduced both shear responses (Figure 4d). [source: PMID:19265036 "Their calcium and NO responses were statistically repressed, compared to corresponding calcium and NO in control groups."]
+
+Figure 6 examined wild-type endothelial cells. The authors do not identify their species for this assay. Chelating extracellular calcium abolished both signals, and inhibiting eNOS preserved the calcium signal while suppressing NO production. Figure 7d separately shows an ATP response in Pkd2-null mouse cells even with EGTA. The contribution of intracellular calcium stores to the human shear response remains open. [source: PMID:19265036 "As expected, L-NAME inhibited NO production but not calcium signaling in response to fluid flow."]
 
 Koulen et al. separately found that full-length PKD2 augmented the calcium transient in porcine LLC-PK1 epithelial cells. Its persistence in calcium-free medium identifies a store-release process. [source: PMID:11854751 "The increased duration and amplitude of transients persisted in the absence of extracellular calcium, suggesting that the increase in cytosolic calcium results from release of intracellular stores (Fig. 4c,d)."]
 
 ## Voltage gating and potassium rectification in cilia
 
-Kleene and Kleene recorded a depolarization-sensitive, potassium-conducting channel in mouse mIMCD-3 cilia and lost its current after knocking out TRPP2. A follow-up found that loss of TRPM3 also abolished the channel despite preserved ciliary TRPP2. Both human transfers share this mouse donor. [Mouse TRPP2 knockout, PMID:27760766](https://pubmed.ncbi.nlm.nih.gov/27760766/) · [TRPM3 dependence, PMID:30883612](https://doi.org/10.1371/journal.pone.0214053)
+Kleene and Kleene recorded a depolarization-sensitive, potassium-conducting channel in mouse mIMCD-3 cilia and lost its current after knocking out TRPP2. The relative permeabilities (K:Ca:Na = 1:0.55:0.14) identify K+ as the preferred ion. They do not quantify outward versus inward K+ current at matched driving forces. A follow-up found that loss of TRPM3 also abolished the channel despite preserved ciliary TRPP2. Both human transfers share this mouse donor. [Mouse TRPP2 knockout, PMID:27760766](https://pubmed.ncbi.nlm.nih.gov/27760766/) · [TRPM3 dependence, PMID:30883612](https://doi.org/10.1371/journal.pone.0214053)
 
 Liu et al. observed outward rectification in HEK-293 cilia expressing C-terminally tagged human PKD2. Figure 7 supplement 2 used a NaCl-containing patch electrode. Supplement 3 separately measured K+ and Na+ permeability under bi-ionic conditions. The evidence supports GO:0005249 for human PKD2. A potassium current–voltage relation at matched driving forces in the human preparation would resolve the narrower GO:0015271 claim. [Human PKD2-GFP recordings, PMID:29443690](https://doi.org/10.7554/eLife.33183)
