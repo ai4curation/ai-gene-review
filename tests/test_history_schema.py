@@ -720,6 +720,109 @@ def test_new_history_reads_codex_config(tmp_path, monkeypatch, config, expected)
     assert actor["reasoning_effort"] == expected
 
 
+# --- Codex session log -------------------------------------------------------
+
+_CODEX_ARGS = ["--actor-name", "codex", "--agent-tool", "codex"]
+_CODEX_THREAD = "01a2659d-0000-7000-8000-000000000001"
+_CODEX_ROLLOUT = ROOT_DIR / "tests" / "data" / "codex" / "rollout-sample.jsonl"
+
+
+@pytest.fixture
+def codex_rollout(tmp_path, monkeypatch):
+    """A Codex home whose running session moved from gpt-6.3-astra/high to gpt-6.2-astra/xhigh."""
+    day = tmp_path / "sessions" / "2026" / "12" / "11"
+    day.mkdir(parents=True)
+    rollout = day / f"rollout-2026-12-11T14-59-14-{_CODEX_THREAD}.jsonl"
+    shutil.copy(_CODEX_ROLLOUT, rollout)
+    (tmp_path / "config.toml").write_text(
+        'model = "gpt-6.3-astra"\nmodel_reasoning_effort = "low"\n', encoding="utf-8"
+    )
+    monkeypatch.setenv("CODEX_HOME", str(tmp_path))
+    monkeypatch.setenv("CODEX_THREAD_ID", _CODEX_THREAD)
+    return rollout
+
+
+@pytest.mark.parametrize(
+    "flags", [[], ["--model", "gpt-6.2-astra", "--reasoning-effort", "xhigh"]]
+)
+def test_new_history_records_running_codex_session(codex_rollout, flags):
+    """The last turn's settings win over earlier turns and over config.toml."""
+    actor = _actor(_load_new_history_module(), _CODEX_ARGS + flags)
+    assert (actor["model"], actor["reasoning_effort"]) == ("gpt-6.2-astra", "xhigh")
+
+
+@pytest.mark.parametrize(
+    "flag,value,running",
+    [
+        ("--model", "gpt-6.3-astra", "gpt-6.2-astra"),
+        ("--reasoning-effort", "high", "xhigh"),
+        ("--reasoning-effort", "unknown", "xhigh"),
+    ],
+)
+def test_new_history_rejects_flag_contradicting_codex_session(codex_rollout, flag, value, running):
+    with pytest.raises(SystemExit, match=f"{flag} '{value}' disagrees .* running '{running}'"):
+        _actor(_load_new_history_module(), _CODEX_ARGS + [flag, value])
+
+
+def test_new_history_ignores_codex_line_still_being_written(codex_rollout):
+    with codex_rollout.open("a", encoding="utf-8") as fh:
+        fh.write('{"timestamp":"t","type":"turn_context","payload":{"model":"gpt-')
+    assert _actor(_load_new_history_module(), _CODEX_ARGS)["model"] == "gpt-6.2-astra"
+
+
+def test_new_history_uses_config_effort_when_codex_log_has_none(codex_rollout):
+    with codex_rollout.open("a", encoding="utf-8") as fh:
+        fh.write('{"timestamp":"t","type":"turn_context","payload":{"model":"gpt-6.3-astra"}}\n')
+    actor = _actor(_load_new_history_module(), _CODEX_ARGS)
+    assert (actor["model"], actor["reasoning_effort"]) == ("gpt-6.3-astra", "low")
+
+
+@pytest.mark.parametrize(
+    "content",
+    [
+        None,
+        "",
+        '{"timestamp":"t","type":"session_meta","payload":{}}\n',
+        '{"timestamp":"t","type":"turn_context","payload":{"effort":"high"}}\n',
+    ],
+    ids=["missing", "empty", "no-turn", "no-model"],
+)
+def test_new_history_unreadable_codex_session_keeps_flags(codex_rollout, capsys, content):
+    """No log, or a log that names no model: warn, then behave as without a session."""
+    if content is None:
+        codex_rollout.unlink()
+    else:
+        codex_rollout.write_text(content, encoding="utf-8")
+    actor = _actor(_load_new_history_module(), _CODEX_ARGS + ["--model", "gpt-6"])
+    assert (actor["model"], actor["reasoning_effort"]) == ("gpt-6", "low")
+    assert "not checked" in capsys.readouterr().err
+
+
+def test_new_history_rejects_codex_effort_missing_from_schema(codex_rollout):
+    with codex_rollout.open("a", encoding="utf-8") as fh:
+        fh.write(
+            '{"timestamp":"t","type":"turn_context","payload":{"model":"gpt-7","effort":"turbo"}}\n'
+        )
+    with pytest.raises(SystemExit, match="'turbo' .*rollout-.* is not one of"):
+        _actor(_load_new_history_module(), _CODEX_ARGS)
+
+
+def test_new_history_without_codex_thread_id_keeps_flags(codex_rollout, monkeypatch, capsys):
+    monkeypatch.delenv("CODEX_THREAD_ID")
+    actor = _actor(_load_new_history_module(), _CODEX_ARGS + ["--model", "gpt-6"])
+    assert (actor["model"], actor["reasoning_effort"]) == ("gpt-6", "low")
+    assert capsys.readouterr().err == ""
+
+
+def test_new_history_codex_session_does_not_leak_into_other_actors(codex_rollout, monkeypatch):
+    module = _load_new_history_module()
+    monkeypatch.setenv("CLAUDE_EFFORT", "medium")
+    actor = _actor(module, ["--agent-tool", "claude-code", "--model", "claude-opus-5-6"])
+    assert (actor["model"], actor["reasoning_effort"]) == ("claude-opus-5-6", "medium")
+    human = _actor(module, ["--actor-name", "cjm", "--actor-type", "human"])
+    assert "model" not in human and "reasoning_effort" not in human
+
+
 def test_new_history_requires_effort_when_not_inferable(tmp_path, monkeypatch):
     module = _load_new_history_module()
     monkeypatch.delenv("CLAUDE_EFFORT", raising=False)
