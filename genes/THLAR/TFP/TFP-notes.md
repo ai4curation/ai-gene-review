@@ -8,14 +8,11 @@ PDB: 5A10 (1.42 Å), 5A11 (2.47 Å)
   defense system. It does **not** hydrolyze intact glucosinolate; it captures the
   unstable aglucone produced by myrosinase and **redirects its rearrangement** away from
   the default isothiocyanate toward **organic thiocyanates, epithionitriles, and simple
-  nitriles**. [PMID:21783213 "A thiocyanate-forming protein generates multiple products
-  upon allylglucosinolate hydrolysis"]
+  nitriles**. "A thiocyanate-forming protein generates multiple products upon allylglucosinolate breakdown in Thlaspi arvense." (PMID:21783213)
 - UniProt RecName: "N-(sulfonatooxy)prop-2-enimidothioate **sulfolyase**" (EC 4.8.1.8) —
   i.e. it is curated as a **lyase/catalyst**, not merely a regulator. Eisenschmidt-Bönn
   et al. 2019 reclassify specifier proteins as **Fe(2+)-dependent lyases** based on
-  structure, cofactor dependence, and mutagenesis. [PMID:30900313 "Structural
-  diversification during glucosinolate breakdown: mechanisms of thiocyanate,
-  epithionitrile and simple nitrile formation"]
+  structure, cofactor dependence, and mutagenesis. "Structural diversification during glucosinolate breakdown: mechanisms of thiocyanate, epithionitrile and simple nitrile formation" (PMID:30900313)
 
 ## Biochemistry
 - Catalyzes allylthiocyanate + 3,4-epithiobutanenitrile formation from allylglucosinolate
@@ -29,8 +26,7 @@ PDB: 5A10 (1.42 Å), 5A11 (2.47 Å)
 ## Structure / quaternary state
 - **Kelch repeat protein**, six-bladed **β-propeller** fold; **homodimer** (crystal
   structure). Lacks the mannose-binding lectin domain found in some family members.
-  [PMID:26260516 "The crystal structure of the thiocyanate-forming protein from Thlaspi
-  arvense, a kelch protein involved in glucosinolate breakdown"]
+  "The crystal structure of the thiocyanate-forming protein from Thlaspi arvense, a kelch protein involved in glucosinolate breakdown" (PMID:26260516)
 
 ## Expression / localization
 - Constitutively expressed in roots, stems, leaves, flowers, siliques, seedlings.
@@ -59,3 +55,12 @@ PDB: 5A10 (1.42 Å), 5A11 (2.47 Å)
 Pennycress is a winter-annual oilseed cover crop / SAF feedstock. Glucosinolate breakdown
 chemistry (TFP and related specifier proteins) governs seed-meal palatability and defense
 volatiles — a target for engineering low-antinutrient feed co-products.
+
+
+## Module-member evidence audit — 2026-10-25
+
+Reviewed every original row (8) and core function using review/annotation-reviewer instructions, current cached primary publications and the existing research. Preserved all source annotation fields and all pre-existing proposed rows. Reused the existing genuine Falcon provider report and its artifacts. These plant targets do not require bacterial FEBA retrieval.
+
+Direct pennycress proteinG1FNI6 has recombinant product evidence21783213, structure26260516, and mechanistic30900313 support. Replaced a title-only core quote with the actual allylthiocyanate/epithionitrile result. Other tested substrates yield simple nitriles; product output depends on aglucone structure and specifier type. A lack of strict addedFe2+ dependence in early assays is not absence of bound iron. Propagated nuclear localization remains unresolved; ESP interaction-specific nuclear recruitment is not a demonstrated TaTFP location.
+
+Broad and substrate-specific terms were assessed consistently across evidence codes. No NEW rows were added. Previously proposed rows were evaluated for direct participation rather than filled from pathway adjacency. Experimental cohort calls whose protein-level data were not verified were left UNDECIDED; full-text availability alone was not treated as proof of a target-specific assay. Original sources and provider reports were not hand-edited.

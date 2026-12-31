@@ -30,8 +30,7 @@ invented function.
   two PH models). This is decisive for judging the IBA "protein kinase activity" annotation
   (see below).
 - Heavily phosphorylated: MOD_RES phosphoserines at S491, S510, S518, S538, S556, S871, S885;
-  S556 and others are **Cdk1 (Cdc28) substrate sites** [ECO:0007744|PubMed:19779198 "Global
-  analysis of Cdk1 substrate phosphorylation sites"]. So CAF120 is a substrate of cell-cycle
+  S556 and others are **Cdk1 (Cdc28) substrate sites** [source: file:yeast/CAF120/CAF120-uniprot.txt "Global analysis of Cdk1 substrate phosphorylation sites"] (ECO:0007744|PubMed:19779198). So CAF120 is a substrate of cell-cycle
   kinases, not itself a kinase.
 - **Paralog SKG3 (YHR133C)** arose from the whole-genome duplication (SGD homology; shared
   IPR058155 PH family). SKG3 is likewise poorly characterized.
@@ -47,8 +46,7 @@ invented function.
 - BUT: the **cached PMID:11733989 abstract** ("Purification and characterization of the 1.0 MDa
   CCR4-NOT complex identifies two novel components") lists the identified 1.0 MDa components as
   "CCR4, CAF1, NOT1-5 and two new proteins, **CAF40 and CAF130**" — the abstract does **not**
-  name CAF120 [PMID:11733989 "The 1.0 MDa complex was found to contain CCR4, CAF1, NOT1-5 and
-  two new proteins, CAF40 and CAF130."]. The full text is not in our cache (full_text_available:
+  name CAF120 [source: PMID:11733989 "The 1.0 MDa complex was found to contain CCR4, CAF1, NOT1-5 and two new proteins, CAF40 and CAF130."]. The full text is not in our cache (full_text_available:
   false), so I cannot confirm what the paper says about CAF120 specifically.
 - Critically, the **GO ontology's own definition of GO:0030015 "CCR4-NOT core complex"**
   enumerates the Saccharomyces core subunits as "Ccr4p, Caf1p, Caf40p, Caf130p, Not1p, Not2p,
@@ -73,9 +71,7 @@ invented function.
   nucleus). Reasonable, evidence-backed subcellular locations.
 - PMID:25028499 (Lee et al. 2014, "Proteome-wide remodeling of protein location and function by
   stress"; abstract-only in cache) reports that under **DNA-damaging conditions** Caf120 (among
-  Tsr1, Dip5, Skg6, Lte1, Nnf2) **changes subcellular location** [PMID:25028499 "under
-  DNA-damaging conditions, Tsr1, Caf120, Dip5, Skg6, Lte1, and Nnf2 change subcellular
-  location"]. This is a condition-dependent relocalization observation, consistent with the
+  Tsr1, Dip5, Skg6, Lte1, Nnf2) **changes subcellular location** [source: PMID:25028499 "under DNA-damaging conditions, Tsr1, Caf120, Dip5, Skg6, Lte1, and Nnf2 change subcellular location"]. This is a condition-dependent relocalization observation, consistent with the
   multi-compartment (cytoplasm/nucleus/bud neck) steady-state localization.
 
 ## Phenotypes (SGD, background context — not directly annotatable here)
@@ -146,11 +142,11 @@ primary paper (NOT taking falcon's word for it):
   intermediate-processing enzymes across mitosis and meiosis and found CAF120 as a meiosis-
   specific (metaphase-I-enriched) interactor of the MutLgamma (Mlh1-Mlh3)-Exo1 crossover
   machinery. A functional screen showed caf120Δ reproducibly REDUCES crossover frequency:
-  [PMID:31351878 "Rtk1, Caf120, and Chd1 as regulators of crossing-over"] and
-  [PMID:31351878 "chd1Δ, rtk1Δ, and caf120Δ" (the 3 of 5 mutants with reduced genetic distance)].
+  [source: PMID:31351878 "Rtk1, Caf120, and Chd1 as regulators of crossing-over"] and
+  [source: PMID:31351878 "chd1Δ, rtk1Δ, and caf120Δ"] (the 3 of 5 mutants with reduced genetic distance).
 - The authors characterized the MECHANISM only for the co-identified factor Chd1 (via DNA
   binding), and explicitly leave CAF120 as unresolved:
-  [PMID:31351878 "Rtk1 and Caf120 are interesting candidates for further functional analyses"].
+  [source: PMID:31351878 "Rtk1 and Caf120 are interesting candidates for further functional analyses"].
 - Verified independently via PubMed/abstract (PMID:31351878) and WebSearch — the abstract states
   the same. This is a genuine experimental role, so CAF120 is NOT wholly dark; it is MF-dark with
   one now-known BP (meiotic crossover regulation) whose mechanism is a residual sub-gap.
@@ -181,14 +177,38 @@ annotations (only the crossover finding, which I verified, was incorporated).
 Rechecked both CAF120 IBA rows against the current cached PTHR11584 PAINT export:
 
 - `GO:0004672 protein kinase activity` remains an over-propagation from
-  PTN001969686. The node's 2026-08-28 IBD is still sourced by Arabidopsis
-  MAP3Ks (`AT1G05100`, `AT1G07150`, `AT3G50310`, `AT4G26890`), while yeast
-  Caf120 has a divergent Skg3/CAF120-like PH domain and no kinase domain.
+  the PTHR11584 eukaryote-root node PTN001969686. The node's 2026-08-28
+  IBD is still sourced by Arabidopsis MAP3Ks (`AT1G05100`, `AT1G07150`,
+  `AT3G50310`, `AT4G26890`), while yeast Caf120 has a divergent Skg3/CAF120-like
+  PH domain and no kinase domain.
 - `GO:0007165 signal transduction` remains the linked process
-  over-propagation from the same PTN001969686 branch and its Arabidopsis MAP3K
-  sources (`AT1G05100`, `AT2G32510`, `AT3G50310`).
+  over-propagation from the same eukaryote-root PTHR11584 node and its Arabidopsis
+  MAP3K sources (`AT1G05100`, `AT2G32510`, `AT3G50310`).
 - The post-2022 public-paper search did not surface a newer focused CAF120
   functional paper. Recent hits were broad yeast-expression, yeast-engineering,
   database, or dissertation records and did not reopen the kinase/signaling IBA
   removals or the conservative meiotic-crossover `NEW` annotation from the
   cached Wild et al. 2019 full text.
+
+## 2026-10-01 current GOA refresh
+
+Refreshed UniProt/GOA and kept exact parity: the current source set has 8 live GOA rows,
+and the only non-GOA row in the review remains the conservative `NEW` meiotic-crossover
+proposal from Wild et al. 2019. Copied the current GOA `WITH/FROM` strings into
+`supporting_entities` for both IBA rows and the three UniProt SubCell IEA rows.
+
+Refetched `PTHR11584`; the PAINT table now has 23 node-level assertions. CAF120's two
+bad IBA annotations still trace to `PTN001969686`, a taxon:2759 eukaryote-root
+node in `PTHR11584` (`SERINE/THREONINE PROTEIN KINASE`) seeded only by Arabidopsis
+MAP3K loci: the 2026-08-28 protein-kinase IBD is seeded by `AT1G05100`,
+`AT1G07150`, `AT3G50310`, and `AT4G26890`, while the signal-transduction IBD
+is seeded by `AT1G05100`, `AT2G32510`, and `AT3G50310`. That node placement,
+rather than the size of the donor set, is the error: the plant source genes
+are bona fide MAP3Ks, but they do not rescue the non-kinase CAF120 target,
+so both `REMOVE` calls stand.
+
+UniProt P53836 advanced from entry version 165 to 166. The 2026 flat file no longer
+mirrors the old GO_Central `GO:0004672` and `GO:0007165` xrefs and still has no PANTHER
+family xref for CAF120; current GOA itself still carries both IBA rows. A newer-paper
+search for `CAF120`/`YNL278W` did not find a focused S. cerevisiae paper that reopens the
+kinase/signaling IBA removals or the existing meiotic crossover proposal.

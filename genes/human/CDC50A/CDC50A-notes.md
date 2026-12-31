@@ -1,0 +1,9 @@
+# CDC50A review notes
+
+`just deep-research-perplexity-lite human CDC50A` was attempted on 2026-12-12, but the local deep-research client reported that the `perplexity` provider was unavailable and exposed only `claude_code`. No provider-authored deep-research file was written; this review therefore uses the cached UniProt record, GOA rows, the newly cached CDC50C papers and the PANTHER 19.0 PAINT/phylogeny files.
+
+CDC50A/TMEM30A is the broad human CDC50 beta subunit for P4-ATPase phospholipid flippases. Direct work shows that CDC50A changes fluorescent aminophospholipid and perifosine uptake and that surface CDC50A with ATP8B1 forms a plasma-membrane translocator (PMID:20510206). CDC50A also binds ATP8A1, ATP8B1, ATP8B2 and ATP8B4 in class-1 studies (PMID:20947505, PMID:20961850), is required mainly by ATP10A/B/D and ATP11A/B/C for ER exit and final localization (PMID:21914794, PMID:25947375), and is present in ATP8A1-CDC50A and ATP11C-CDC50A structures (PMID:31416931, PMID:32493773).
+
+PANTHER PTHR10926 assigns five IBA rows to CDC50A from the family root. The ER and Golgi rows are kept: ER seeds span both root branches and include CDC50A/CDC50B, and the Golgi seeds span animal, fungal and plant CDC50/ALIS members. The phospholipid-translocation and enzyme-substrate-adaptor root IBDs are sound but need plant ALA/ALIS seeding; only the plasma-membrane row remains too deep at Eukaryota, with current seeds all at or below the Opisthokont node PTN000100869, so the family review requests `MOVE_IBD` to PTN000100869 for `GO:0005886`.
+
+The 33 protein-binding rows plus the 8 duplicate GOA rows restored in the review all report CDC50A interactions with P4-ATPases or APP. They are row-faithful, but bare `GO:0005515` adds no function beyond the accepted phospholipid-translocating ATPase complex/adaptor rows and should be removed by the protein-binding policy.

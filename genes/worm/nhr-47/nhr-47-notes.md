@@ -4,7 +4,7 @@ Gene: **nhr-47** / sequence name **C24G6.4** / WormBase **WBGene00003637** / Uni
 Locus: Chromosome V. Protein: 579 aa nuclear hormone receptor.
 
 ## Provenance conventions
-Inline provenance uses `[PMID:xxxxx "verbatim quote"]`. WormBase/Alliance-curated statements
+Inline provenance uses `[source: PMID:xxxxx "verbatim quote"]`. WormBase/Alliance-curated statements
 (no direct primary PMID to hand) are marked `[WormBase/AGR]` and are NOT used as verbatim
 `supporting_text` in the review; only cached-publication PMID quotes are used for that.
 
@@ -12,7 +12,7 @@ Inline provenance uses `[PMID:xxxxx "verbatim quote"]`. WormBase/Alliance-curate
 nhr-47 is one of the ~280 nuclear hormone receptors (NHRs) of C. elegans, the great majority of
 which arose by a nematode-specific expansion of an ancestral HNF4-like orphan receptor and remain
 functionally uncharacterized ("supplementary nuclear receptors", supnrs)
-[PMID:15983867 "the supplementary\nnuclear receptors (supnrs) originated from an explosive burst of duplications of\na unique orphan receptor, HNF4"]. Its DNA-binding domain is HNF4-like (CDD cd06960 NR_DBD_HNF4A;
+[source: PMID:15983867 "the supplementary nuclear receptors (supnrs) originated from an explosive burst of duplications of a unique orphan receptor, HNF4"]. Its DNA-binding domain is HNF4-like (CDD cd06960 NR_DBD_HNF4A;
 InterPro IPR049636 HNF4-like_DBD).
 
 ## Molecular architecture (KNOWN, from sequence/UniProt Q17370)
@@ -41,17 +41,17 @@ context:
 1. Nanoplastics, transgenerational toxicity [PMID:38922100]:
    - nhr-47 is one of only 4 of 33 germline-expressed NHRs whose expression responds to polystyrene
      nanoparticles; it is UP-regulated
-     [PMID:38922100 "the expressions of nhr-14, nhr-47, and daf-12 were significantly increased by exposure to 10 μg/L of PS-NPs"].
+     [source: PMID:38922100 "the expressions of nhr-14, nhr-47, and daf-12 were significantly increased by exposure to 10 μg/L of PS-NPs"].
    - Germline RNAi of nhr-47 makes animals RESISTANT to transgenerational nanoplastic toxicity
-     [PMID:38922100 "daf-12(RNAi), nhr-14(RNAi), and nhr-47(RNAi) nematodes showed resistance to transgenerational PS-NP toxicity"].
+     [source: PMID:38922100 "daf-12(RNAi), nhr-14(RNAi), and nhr-47(RNAi) nematodes showed resistance to transgenerational PS-NP toxicity"].
    - Under exposure, nhr-47 RNAi changes downstream secreted-ligand gene expression
-     [PMID:38922100 "the RNAi of nhr-47 decreased expressions of germline ins-3, ins-39, daf-28, and efn-3 in PS-NP-exposed animals"]
+     [source: PMID:38922100 "the RNAi of nhr-47 decreased expressions of germline ins-3, ins-39, daf-28, and efn-3 in PS-NP-exposed animals"]
      (ins-3/ins-39/daf-28 = insulin ligands; efn-3 = Ephrin) — i.e. nhr-47 sits upstream of insulin/Ephrin
      signalling in this stress context. These are downstream/indirect readouts, NOT demonstrated direct targets.
 
 2. 6-PPD-quinone, reproductive toxicity [PMID:40482507]:
    - nhr-47 is among germline NHRs whose knockdown SUPPRESSES 6-PPDQ reproductive toxicity
-     [PMID:40482507 "6-PPDQ reproductive toxicity was suppressed by nhr-47, nhr-14, daf-12, and nhr-249 RNAi and accelerated by nhr-12, nhr-145, and nhr-171 RNAi"].
+     [source: PMID:40482507 "6-PPDQ reproductive toxicity was suppressed by nhr-47, nhr-14, daf-12, and nhr-249 RNAi and accelerated by nhr-12, nhr-145, and nhr-171 RNAi"].
    - nhr-47 expression is modulated by DNA-damage-checkpoint and ferroptosis-related signals under 6-PPDQ.
 
 Consistent theme: in the germline, nhr-47 acts (with daf-12/nhr-14) as a positive mediator of
@@ -76,7 +76,7 @@ KNOWN:
 NOT KNOWN (knowledge gaps):
 - Ligand: whether nhr-47 has any endogenous small-molecule ligand, and its identity — it is an orphan
   receptor, and supnrs may have altered/lost ligand-dependence
-  [PMID:15983867 "This origin has specific implications for the\nrole of ligand binding in the function and evolution of the nematode\nsupplementary nuclear receptors"].
+  [source: PMID:15983867 "This origin has specific implications for the role of ligand binding in the function and evolution of the nematode supplementary nuclear receptors"].
 - Direct target genes / response element: no ChIP, reporter, or motif defines the nhr-47 regulon;
   it is unknown whether it is an activator or repressor, and whether the toxicant-context downstream
   genes (ins-3, daf-28, efn-3, …) are direct or indirect targets.

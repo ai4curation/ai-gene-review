@@ -6,16 +6,12 @@ Sources: UniProt Q8N205, cached GOA-cited papers, PMID:19164528 (abstract only),
 fetched after reading `SYNE4-deep-research-falcon.md`: PMID:36211453 (Taiber 2022), PMID:33350593 (Taiber 2021).
 
 ### Biology
-- 404-aa ONM KASH protein; kinesin-1 binding, SUN-dependent ONM localization [PMID:19164528 "Nesp4 is a
-  kinesin-1-binding protein that displays Sun-dependent localization to the ONM."].
+- 404-aa ONM KASH protein; kinesin-1 binding, SUN-dependent ONM localization [source: PMID:19164528 "Nesp4 is a kinesin-1-binding protein that displays Sun-dependent localization to the ONM."].
 - LEWD motif (aa 243-246) mediates Kif5b binding; LEWD->LEAA mutant fails to rescue OHC nuclear position and
-  hearing in vivo [PMID:36211453 "Thus, the LEWD interaction domain in Nesprin-4 is required for proper nuclear
-  positioning, hearing function, and survival of OHC."].
+  hearing in vivo [source: PMID:36211453 "Thus, the LEWD interaction domain in Nesprin-4 is required for proper nuclear positioning, hearing function, and survival of OHC."].
 - SUN1-KASH4 / SUN2-KASH4 6:6 complexes with zinc coordination by CCSH motif [PMID:33393904]; SUN2-KASH4 crystal
   structure [PMID:33058875].
-- Hair cells: Nesp4 and Sun1 KO mice lose basal OHC nuclear position, then OHCs degenerate [PMID:23348741 "These
-  results demonstrate that nesprin-4 and Sun1 play an essential role in the basal positioning of OHC nuclei and at
-  the same time are essential for the maintenance of OHC viability."]; human c.228delAT causes DFNB76.
+- Hair cells: Nesp4 and Sun1 KO mice lose basal OHC nuclear position, then OHCs degenerate [source: PMID:23348741 "These results demonstrate that nesprin-4 and Sun1 play an essential role in the basal positioning of OHC nuclei and at the same time are essential for the maintenance of OHC viability."]; human c.228delAT causes DFNB76.
 - Expressed mainly in secretory epithelia (e.g. salivary gland) and cochlear hair cells (OHC and IHC).
 
 ### Decisions

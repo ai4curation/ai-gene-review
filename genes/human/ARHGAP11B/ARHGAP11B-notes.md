@@ -24,9 +24,7 @@ residues with a C-terminus found in no other protein.
 > kingdom" [PMID:27957544]
 
 The substitution predates the split from Neanderthals and Denisovans and is fixed in
-present-day humans [PMID:27957544, "The crucial C→G base substitution was also found in
-Neanderthal and Denisova ARHGAP11B (fig. S3). Moreover, all present-day humans analyzed
-(31) carry the C→G substitution."].
+present-day humans [source: PMID:27957544 "The crucial C→G base substitution was also found in Neanderthal and Denisova ARHGAP11B (fig. S3). Moreover, all present-day humans analyzed (31) carry the C→G substitution."].
 
 ## The central curation problem: GOA asserts GAP activity and its negation simultaneously
 
@@ -346,6 +344,12 @@ analysis directory, rather than as `supported_by` entries. Since CI does not che
 supporting_text at all, nothing verifiable was lost — but the `⚠ No annotations reference
 available deep research files` warning that `just validate` emits is a direct result of this
 and should not be read as the affinage record having been ignored.
+
+2026-10-05 update: the Codex environment validates `file:` references from the checkout root,
+so the review now carries a `file:human/ARHGAP11B/ARHGAP11B-bioinformatics/RESULTS.md`
+reference. The PMID-supported annotation decisions are unchanged; the file reference records
+the residue, interface and domain-boundary audit that explains why the propagated RhoGAP
+activity and signalling calls fail even though the catalytic arginine is retained.
 
 ## Open items and limits on what could be verified
 

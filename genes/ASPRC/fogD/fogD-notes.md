@@ -11,9 +11,9 @@
 
 ## The fog Biosynthetic Gene Cluster
 
-The fog (flavoglaucin) gene cluster contains 9 genes (fogA-fogI) and was characterized by Nies et al. (2020) [PMID:32134669, DOI:10.1021/acs.orglett.0c00440, "The biosynthetic pathway of the prenylated salicylaldehyde flavoglaucin and congeners in *Aspergillus ruber* was elucidated by genome mining, heterologous expression, precursor feeding, and biochemical characterization"]. The cluster produces prenylated salicylaldehyde derivatives: flavoglaucin, dihydroauroglaucin, auroglaucin, and aspergin.
+The fog (flavoglaucin) gene cluster contains 9 genes (fogA-fogI) and was characterized by Nies et al. (2020) [source: PMID:32134669 "The biosynthetic pathway of the prenylated salicylaldehyde flavoglaucin and congeners in *Aspergillus ruber* was elucidated by genome mining, heterologous expression, precursor feeding, and biochemical characterization"] (DOI:10.1021/acs.orglett.0c00440). The cluster produces prenylated salicylaldehyde derivatives: flavoglaucin, dihydroauroglaucin, auroglaucin, and aspergin.
 
-The genome of *A. ruber* CBS 135680 was sequenced by Kis-Papo et al. (2014) [PMID:24811710, DOI:10.1038/ncomms4745, "Genomic adaptations of the halophilic Dead Sea filamentous fungus Eurotium rubrum"].
+The genome of *A. ruber* CBS 135680 was sequenced by Kis-Papo et al. (2014) "Genomic adaptations of the halophilic Dead Sea filamentous fungus Eurotium rubrum" (PMID:24811710) (DOI:10.1038/ncomms4745).
 
 ## fogD's Role in Biosynthesis
 
@@ -118,3 +118,12 @@ donor/NAD(P) acceptor oxidoreductase chemistry but not the Ayr1-specific
 acyl-DHAP substrate. The other Ayr1 lipid activity, location and process rows
 remain non-core or over-annotated rather than reverting to the earlier REMOVE
 decisions because the source Ayr1 annotations are experimentally supported.
+
+## Re-review 2026-10-01 (GOA refresh)
+
+- GO:0044550 secondary metabolite biosynthetic process (IEA, GO_REF:0000117 ARBA) is no
+  longer present in the current GOA snapshot and is marked `retired: true`; its ACCEPT
+  review is kept as a historical judgment (the biology still holds; core_functions uses
+  the more specific GO:0030639 polyketide biosynthetic process).
+- The six TreeGrafter (GO_REF:0000118, PTN001211783) rows are unchanged in GOA; prior
+  judgments re-audited and left as is. No PENDING rows.

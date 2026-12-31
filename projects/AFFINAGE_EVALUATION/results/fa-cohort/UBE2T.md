@@ -31,7 +31,7 @@ factual contradiction on core function.
 
 | PMID | Supports | How used |
 |---|---|---|
-| PMID:19887602 | UBE2T polyubiquitinates BRCA1 in a Cys86-dependent manner in breast cancer cells | Already in `references` (reference_review MEDIUM/VERIFIED). Added a verbatim `supported_by` anchor ("BRCA1 to be polyubiquitinated by incubation with") to the previously unanchored GO:0000209 protein polyubiquitination (IBA) annotation, which the `reason` already cited. |
+| PMID:19887602 | UBE2T polyubiquitinates BRCA1 in a Cys86-dependent manner in breast cancer cells | Already in `references` (reference_review MEDIUM/VERIFIED). Added a verbatim `supported_by` anchor ([source: PMID:19887602 "BRCA1 to be polyubiquitinated by incubation with wild-type UBE2T protein, but not with C86A-UBE2T protein"]) to the previously unanchored GO:0000209 protein polyubiquitination (IBA) annotation, which the `reason` already cited. |
 
 No new references were fetched and **no new annotations were added.** The one existing annotation lacking a
 verbatim quote for its cited-in-`reason` paper — GO:0051865 autoubiquitination (IDA, PMID:19111657) — could not

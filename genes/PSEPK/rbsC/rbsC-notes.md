@@ -5,8 +5,7 @@ UniProt predicts seven transmembrane helices; this is not treated as a settled
 family topology because the experimentally mapped E. coli ortholog has ten.
 Unlike the ambiguous RbsB and RbsA-I family labels, its PANTHER subfamily is
 specifically named RbsC
-[file:PSEPK/rbsC/rbsC-uniprot.txt, "DR   PANTHER; PTHR32196:SF72; RIBOSE IMPORT
-PERMEASE PROTEIN RBSC; 1."].
+[source: file:PSEPK/rbsC/rbsC-uniprot.txt "PANTHER; PTHR32196:SF72; RIBOSE IMPORT PERMEASE PROTEIN RBSC; 1."].
 
 RbsC contributes the membrane pathway to the collective RbsABC transporter; it
 does not independently enable the complete ATP-coupled transport activity. The

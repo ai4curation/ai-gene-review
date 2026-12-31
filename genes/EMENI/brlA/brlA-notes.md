@@ -10,29 +10,29 @@ regulator of conidiophore development ("bristle"). Part of the
   switch from indeterminate apical hyphal growth to the budding growth pattern of
   the conidiophore; misscheduled (forced) expression in vegetative cells activates
   developmentally regulated genes and drives conidiophore/spore formation.
-  [PMID:3293800 "brlA is necessary and sufficient to direct conidiophore development"];
-  [PMID:3293800 "The brlA gene of A. nidulans mediates the developmental switch from the indeterminate, apical growth pattern of vegetative cells to the budding growth pattern of conidiophores"].
+  "brlA is necessary and sufficient to direct conidiophore development" (PMID:3293800);
+  [source: PMID:3293800 "The brlA gene of A. nidulans mediates the developmental switch from the indeterminate, apical growth pattern of vegetative cells to the budding growth pattern of conidiophores"].
 - **C2H2 zinc-finger TF.** 432-aa polypeptide with two directly repeated
   TFIIIA-type Zn(II) coordination motifs.
-  [PMID:3293800 "brlA encodes a 432 amino acid polypeptide containing two directly repeated motifs resembling the Zn(II) coordination sites first recognized in Xenopus TFIIIA"].
+  [source: PMID:3293800 "brlA encodes a 432 amino acid polypeptide containing two directly repeated motifs resembling the Zn(II) coordination sites first recognized in Xenopus TFIIIA"].
 - **DNA-binding transcriptional regulator (direct).** BrlA binds specific DNA
   response elements (BREs); expressed in yeast it activates a BRE-driven reporter,
   demonstrating sequence-specific transcriptional activation.
-  [PMID:8417986 "The brlA gene of Aspergillus nidulans plays a central role in controlling conidiophore development"];
-  [PMID:8417986 "to test the hypothesis that brlA encodes a transcriptional regulator and to identify sites of interaction for the BrlA polypeptide"].
+  [source: PMID:8417986 "The brlA gene of Aspergillus nidulans plays a central role in controlling conidiophore development"];
+  [source: PMID:8417986 "to test the hypothesis that brlA encodes a transcriptional regulator and to identify sites of interaction for the BrlA polypeptide"].
 - **Top of the brlA→abaA→wetA dependent pathway.** The three genes form a
   dependent pathway regulating asexual reproductive development; brlA expression
   activates abaA and wetA and leads to cessation of vegetative growth and spore
   formation.
-  [PMID:2655931 "Aspergillus nidulans brlA, abaA, and wetA form a dependent pathway that regulates asexual reproductive development"];
-  [PMID:2655931 "Expression of brlA in vegetative cells leads to activation of abaA and wetA, cessation of vegetative growth, cellular vacuolization, and spore formation"].
+  [source: PMID:2655931 "Aspergillus nidulans brlA, abaA, and wetA form a dependent pathway that regulates asexual reproductive development"];
+  [source: PMID:2655931 "Expression of brlA in vegetative cells leads to activation of abaA and wetA, cessation of vegetative growth, cellular vacuolization, and spore formation"].
 - **Two overlapping transcription units brlAα / brlAβ**, individually required for
   conidiophore development.
-  [PMID:8508769 "the brlA locus consists of overlapping transcription units, designated alpha and beta"].
+  [source: PMID:8508769 "the brlA locus consists of overlapping transcription units, designated alpha and beta"].
 - **Induced by the FluG/Flb upstream activators.** Recessive mutations in
   fluG/flbA–E reduce brlA expression (fluffy phenotype), placing brlA downstream
   of the developmental-competence machinery.
-  [PMID:9339347 "The initiation of conidiophore development in the filamentous fungus Aspergillus nidulans is a complex process requiring the activities of several genes including fluG, flbA, flbB, flbC, flbD, and flbE"].
+  [source: PMID:9339347 "The initiation of conidiophore development in the filamentous fungus Aspergillus nidulans is a complex process requiring the activities of several genes including fluG, flbA, flbB, flbC, flbD, and flbE"].
 
 ## Secondary / non-core roles
 
@@ -59,3 +59,11 @@ regulator of conidiophore development ("bristle"). Part of the
   a *regulator*, not part of ST biosynthesis; the regulation term GO:0010913 already
   captures the real relationship. Also the IBA **response to starvation**
   (GO:0042594, involved_in) is a phylogenetic over-propagation from SGD paralogs.
+
+## Re-review 2026-10-01 (GOA refresh)
+
+- Retired: GO:0006357 regulation of transcription by RNA polymerase II (IEA, ARBA
+  GO_REF:0000117) - this electronic row is no longer present in the current GOA snapshot.
+  Its ACCEPT review is kept as history; the same term remains well supported by the
+  current IDA/IMP rows (PMID:8417986, PMID:2655931, PMID:2823119, PMID:3293800).
+- No new GOA rows; other judgments unchanged.

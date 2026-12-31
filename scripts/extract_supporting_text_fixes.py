@@ -13,22 +13,11 @@ import sys
 import yaml
 from pathlib import Path
 
-from linkml_reference_validator.validation.supporting_text_validator import SupportingTextValidator
-from linkml_reference_validator.models import ReferenceValidationConfig
+from ai_gene_review.validation.reference_scope import reads
+from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
 
-config = ReferenceValidationConfig(
-    cache_dir="publications",
-    literal_bracket_patterns=[r"[^a-zA-Z\s]"],
-)
-validator = SupportingTextValidator(config)
-
-SKIP_PREFIXES = {
-    "GO_REF", "GO", "Reactome", "UniProt", "UniProtKB",
-    "PDB", "EC", "TEMP", "ISBN", "RHEA", "file",
-    "curator_inference", "ComplexPortal", "HPA",
-    "PROSITE", "CHEBI", "PMC", "CONTACT_INFO",
-}
+validator, _ = build_supporting_text_validator(Path("publications"))
 
 
 def check_file(filepath: Path):
@@ -46,8 +35,7 @@ def check_file(filepath: Path):
             if "reference_id" in obj and "supporting_text" in obj:
                 ref_id = obj["reference_id"]
                 text = obj["supporting_text"]
-                prefix = ref_id.split(":")[0] if ":" in ref_id else ref_id
-                if prefix not in SKIP_PREFIXES and text:
+                if reads(ref_id) and text:
                     yield path, ref_id, text
             else:
                 for k, v in obj.items():

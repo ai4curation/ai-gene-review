@@ -1,7 +1,7 @@
 # TRAF3 (Q13114) — curation notes
 
 Working journal for the TRAF3 GO annotation review. Provenance is recorded inline as
-`[PMID:xxxx "verbatim supporting text"]`. Quotes are taken from the cached records in
+`[source: PMID:xxxx "verbatim supporting text"]`. Quotes are taken from the cached records in
 `publications/`; where only an abstract is cached this is noted.
 
 ## 1. Identity and architecture
@@ -21,17 +21,11 @@ Working journal for the TRAF3 GO annotation review. Provenance is recorded inlin
 
 The two original cloning papers already establish the adaptor architecture:
 
-- [PMID:7527023 "One such interacting protein, designated CD40-binding protein, has a
-  N-terminal RING finger motif that is found in a number of DNA-binding proteins, including
-  the V(D)J recombination activating gene RAG1."] (abstract only)
-- [PMID:7530216 "The CAP-1 protein contains a C-terminal domain that shares strong amino acid
-  sequence homology with a unique domain found recently in two putative signal transducing
-  proteins that bind to the TNF-R2 cytosolic tail, TRAF1 and TRAF2."] (abstract only)
+- [source: PMID:7527023 "One such interacting protein, designated CD40-binding protein, has a N-terminal RING finger motif that is found in a number of DNA-binding proteins, including the V(D)J recombination activating gene RAG1."] (abstract only)
+- [source: PMID:7530216 "The CAP-1 protein contains a C-terminal domain that shares strong amino acid sequence homology with a unique domain found recently in two putative signal transducing proteins that bind to the TNF-R2 cytosolic tail, TRAF1 and TRAF2."] (abstract only)
 
 Quaternary structure: TRAF3 homotrimerises and also forms heterotrimers with TRAF2/TRAF5.
-[PMID:15383523 "A novel flow cytometric FRET analysis utilizing a two-step approach to achieve
-linked FRET from CFP to YFP to HcRed established that TRAF2 and -3 constitutively form homo-
-and heterotrimers."] (abstract only)
+[source: PMID:15383523 "A novel flow cytometric FRET analysis utilizing a two-step approach to achieve linked FRET from CFP to YFP to HcRed established that TRAF2 and -3 constitutively form homo- and heterotrimers."] (abstract only)
 
 ## 2. Two opposite-sign core roles
 
@@ -43,14 +37,10 @@ TRAF3 is unusual among TRAFs in being a *negative* regulator of one NF-κB branc
 This is the best-established TRAF3 function and it is **absent from the current GOA set**.
 
 - TRAF3 binds NIK and targets it for proteasomal degradation:
-  [PMID:15084608 "TRAF3 physically associates with NIK via a specific sequence motif located
-  in the N-terminal region of NIK; this molecular interaction appears to target NIK for
-  degradation by the proteasome."] (abstract only)
+  [source: PMID:15084608 "TRAF3 physically associates with NIK via a specific sequence motif located in the N-terminal region of NIK; this molecular interaction appears to target NIK for degradation by the proteasome."] (abstract only)
 - The brake operates inside a TRAF2–TRAF3–cIAP1/2 assembly, with TRAF3 supplying NIK
   recruitment and TRAF2 supplying the cIAPs:
-  [PMID:18997794 "we demonstrated that the degradation of NIK occurs upon assembly of a
-  regulatory complex through TRAF3 recruitment of NIK and TRAF2 recruitment of cIAP1 and
-  cIAP2."]
+  [source: PMID:18997794 "we demonstrated that the degradation of NIK occurs upon assembly of a regulatory complex through TRAF3 recruitment of NIK and TRAF2 recruitment of cIAP1 and cIAP2."]
   Note the same paper shows the genetic epistasis: `the lethality of TRAF3 deficiency in mice
   could be rescued by a single NIK gene`.
 - The complementary study reaches the same architecture from the TRAF2 side
@@ -58,11 +48,7 @@ This is the best-established TRAF3 function and it is **absent from the current 
   ubiquitination cascade that activates NIK-dependent alternative NF-kappaB signaling").
 - TRAF3 also restrains **canonical** NF-κB downstream of LTβR, and its loss de-represses
   the non-canonical pathway autonomously:
-  [PMID:20185819 "TRAF3 knock-down also increased mRNA and protein expression of several
-  non-canonical NFkappaB components, including NFkappaB2/p100, RelB, and NIK, accompanied by
-  processing of NFkappaB2/p100 into p52. These effects of TRAF3 depletion did not require
-  LTBR signaling and were consistent with autonomous activation of the non-canonical NFkappaB
-  pathway."]
+  [source: PMID:20185819 "TRAF3 knock-down also increased mRNA and protein expression of several non-canonical NFkappaB components, including NFkappaB2/p100, RelB, and NIK, accompanied by processing of NFkappaB2/p100 into p52. These effects of TRAF3 depletion did not require LTBR signaling and were consistent with autonomous activation of the non-canonical NFkappaB pathway."]
 - Loss-of-function of TRAF3 is a recurrent, selected event in multiple myeloma, exactly as
   expected for a constitutive brake on this pathway (PMID:17692805, "Promiscuous mutations
   activate the noncanonical NF-kappaB pathway in multiple myeloma").
@@ -79,62 +65,40 @@ IMP from PMID:20185819) is the vague shadow of this.
 
 - TRAF3 is required for IFN induction by several TLRs and by cytosolic virus sensing, and it
   bridges TLR adaptors to the IRF kinases:
-  [PMID:16306936 "we show that TRAF3 associates with the TLR adaptors TRIF and IRAK1, as well
-  as downstream IRF3/7 kinases TBK1 and IKK-epsilon, suggesting that TRAF3 serves as a
-  critical link between TLR adaptors and downstream regulatory kinases important for IRF
-  activation."] (abstract only)
+  [source: PMID:16306936 "we show that TRAF3 associates with the TLR adaptors TRIF and IRAK1, as well as downstream IRF3/7 kinases TBK1 and IKK-epsilon, suggesting that TRAF3 serves as a critical link between TLR adaptors and downstream regulatory kinases important for IRF activation."] (abstract only)
 - The division of labour with TRAF6 is explicit, and gives the TRIF/TBK1 mechanism:
-  [PMID:16306937 "TRAF3 is also recruited to the adaptor TRIF (Toll/IL-1 receptor
-  domain-containing adaptor-inducing IFN-beta) and is required for marshalling the protein
-  kinase TBK1 (also called NAK) into TIR signalling complexes, thereby explaining its unique
-  role in activation of the IFN response."] (abstract only)
+  [source: PMID:16306937 "TRAF3 is also recruited to the adaptor TRIF (Toll/IL-1 receptor domain-containing adaptor-inducing IFN-beta) and is required for marshalling the protein kinase TBK1 (also called NAK) into TIR signalling complexes, thereby explaining its unique role in activation of the IFN response."] (abstract only)
 - On the RLR arm, TRAF3 is recruited to mitochondrial MAVS through a TRAF-interacting motif,
   and this contact is required:
-  [PMID:16858409 "Cardif-mediated IFNalpha induction occurs through a direct interaction
-  between the TRAF domain of TRAF3 and a TRAF-interaction motif (TIM) within Cardif."]
-  and [PMID:21200404 "A consensus TRAF-interacting motif (TIM), 455-PEENEY-460, within this
-  site is required for TRAF3 binding and activation of IFN antiviral response genes, whereas
-  mutation of the TIM eliminates TRAF3 binding and the downstream IFN response."]
+  [source: PMID:16858409 "Cardif-mediated IFNalpha induction occurs through a direct interaction between the TRAF domain of TRAF3 and a TRAF-interaction motif (TIM) within Cardif."]
+  and [source: PMID:21200404 "A consensus TRAF-interacting motif (TIM), 455-PEENEY-460, within this site is required for TRAF3 binding and activation of IFN antiviral response genes, whereas mutation of the TIM eliminates TRAF3 binding and the downstream IFN response."]
 - Human genetics confirms non-redundancy in vivo:
-  [PMID:20832341 "TRAF3 deficiency is associated with a clinical phenotype limited to HSE
-  resulting from the impairment of TLR3-dependent induction of IFN."]
+  [source: PMID:20832341 "TRAF3 deficiency is associated with a clinical phenotype limited to HSE resulting from the impairment of TLR3-dependent induction of IFN."]
   UniProt records this as Immunodeficiency 132A (MIM:614849), with a second, distinct
   dominant disorder IMD132B (MIM:621096).
   Note the mechanism is **dominant-negative, not haploinsufficiency**: the paper's own
   results section is headed "The TRAF3 mutant allele is dominant-negative", and patient
-  cells retain [PMID:20832341 "only about 17.5% the amount of TRAF3 present in controls"] -
+  cells retain [source: PMID:20832341 "only about 17.5% the amount of TRAF3 present in controls"] -
   well below the ~50% a null allele would leave - because R118W destabilises the product of
   the wild-type allele through heterotrimer formation
-  [PMID:20832341 "although the R118W allele is a loss-of-expression allele, it may exert a
-  dominant-negative effect, by destabilizing proteins produced from the WT allele"].
+  [source: PMID:20832341 "although the R118W allele is a loss-of-expression allele, it may exert a dominant-negative effect, by destabilizing proteins produced from the WT allele"].
 
 ### 2.3 The ubiquitin switch that separates the two outputs
 
 The sign of TRAF3's output is set by which chain type it carries:
 
-[PMID:19898473 "Degradative ubiquitination of TRAF3 during MyD88-dependent TLR signaling was
-essential for the activation of mitogen-activated protein kinases (MAPKs) and production of
-inflammatory cytokines. In contrast, TRIF-dependent signaling triggered noncanonical TRAF3
-self-ubiquitination that activated the interferon response."]
+[source: PMID:19898473 "Degradative ubiquitination of TRAF3 during MyD88-dependent TLR signaling was essential for the activation of mitogen-activated protein kinases (MAPKs) and production of inflammatory cytokines. In contrast, TRIF-dependent signaling triggered noncanonical TRAF3 self-ubiquitination that activated the interferon response."]
 
 Upstream and downstream of that switch:
 
-- cIAP1/2 place the degradative marks: [PMID:20097753 "we demonstrated that cIAP1- and
-  cIAP2-mediated virus-triggered ubiquitination of TRAF3 and TRAF6."]
-- DUBA removes the activating K63 chains: [PMID:17991829 "DUBA selectively cleaved the
-  lysine-63-linked polyubiquitin chains on TRAF3, resulting in its dissociation from the
-  downstream signaling complex containing TANK-binding kinase 1."] Note this abstract also
+- cIAP1/2 place the degradative marks: [source: PMID:20097753 "we demonstrated that cIAP1- and cIAP2-mediated virus-triggered ubiquitination of TRAF3 and TRAF6."]
+- DUBA removes the activating K63 chains: [source: PMID:17991829 "DUBA selectively cleaved the lysine-63-linked polyubiquitin chains on TRAF3, resulting in its dissociation from the downstream signaling complex containing TANK-binding kinase 1."] Note this abstract also
   states directly: `TRAF3 is an E3 ubiquitin ligase that preferentially assembled
   lysine-63-linked polyubiquitin chains.`
-- PTPN22 promotes the activating marks: [PMID:23871208 "PTPN22 directly associated with TNF
-  receptor-associated factor 3 (TRAF3) and promotes TRAF3 lysine 63-linked ubiquitination."]
+- PTPN22 promotes the activating marks: [source: PMID:23871208 "PTPN22 directly associated with TNF receptor-associated factor 3 (TRAF3) and promotes TRAF3 lysine 63-linked ubiquitination."]
 - DDX3 scaffolds two successive K63 waves on TRAF3 downstream of MAVS:
-  [PMID:27980081 "Interestingly, we observed two waves of K63-linked TRAF3 ubiquitination
-  following RIG-I activation by Sendai virus (SeV) infection, both of which were suppressed by
-  DDX3 knockdown."]
-- Triad3A/RNF216 imposes the K48 off-switch: [PMID:19893624 "we demonstrate that Triad3A
-  negatively regulates the RIG-I RNA sensing pathway through Lys48-linked, ubiquitin-mediated
-  degradation of the tumor necrosis factor receptor-associated factor 3 (TRAF3) adapter."]
+  [source: PMID:27980081 "Interestingly, we observed two waves of K63-linked TRAF3 ubiquitination following RIG-I activation by Sendai virus (SeV) infection, both of which were suppressed by DDX3 knockdown."]
+- Triad3A/RNF216 imposes the K48 off-switch: [source: PMID:19893624 "we demonstrate that Triad3A negatively regulates the RIG-I RNA sensing pathway through Lys48-linked, ubiquitin-mediated degradation of the tumor necrosis factor receptor-associated factor 3 (TRAF3) adapter."]
 - NEDD4L and FBXO11 add further, non-degradative marks
   (PMID:33608556 K29-linked; PMID:36897010 K63-linked, NEDD8-dependent).
 - ATP1B1 and TRIM35 are positive regulators acting through TRAF3 ubiquitination
@@ -147,9 +111,7 @@ TRAF3 molecular function during curation.
 
 The clearest direct-substrate evidence is ASC:
 
-[PMID:25847972 "In particular, TNFR-associated factor 3 was found to be a direct E3 ligase for
-ASC. Ubiquitination of ASC at Lys(174) was critical for speck formation and inflammasome
-activation."] (abstract only; this is the EC 2.3.2.27 evidence in UniProt)
+[source: PMID:25847972 "In particular, TNFR-associated factor 3 was found to be a direct E3 ligase for ASC. Ubiquitination of ASC at Lys(174) was critical for speck formation and inflammasome activation."] (abstract only; this is the EC 2.3.2.27 evidence in UniProt)
 
 Plus TRAF3 self-ubiquitination (PMID:19898473, above) and the NIK degradation route
 (§2.1). Supports **GO:0070534 protein K63-linked ubiquitination** as a NEW annotation.
@@ -158,23 +120,15 @@ Plus TRAF3 self-ubiquitination (PMID:19898473, above) and the NIK degradation ro
 
 - Receptor engagement is via the MATH/TRAF-C domain, to CD40 (the founding interaction,
   PMID:7527023, PMID:7530216), LTβR, BAFF-R, BCMA, OX40, CD30, EDAR, and the EBV oncoprotein
-  LMP1. Fn14/TweakR also recruits it: [PMID:11728344 "The TweakR cytoplasmic domain binds
-  TRAFs 1, 2, and 3."] (abstract only)
-- LIGHT–LTβR death signalling is TRAF3-dependent: [PMID:10799510 "LTbetaR, not HveA, recruits
-  TNF receptor-associated factor-3 (TRAF3), and LIGHT-induced death is blocked by a dominant
-  negative TRAF3 mutant."] (abstract only; dominant-negative evidence, so an indirect,
+  LMP1. Fn14/TweakR also recruits it: [source: PMID:11728344 "The TweakR cytoplasmic domain binds TRAFs 1, 2, and 3."] (abstract only)
+- LIGHT–LTβR death signalling is TRAF3-dependent: [source: PMID:10799510 "LTbetaR, not HveA, recruits TNF receptor-associated factor-3 (TRAF3), and LIGHT-induced death is blocked by a dominant negative TRAF3 mutant."] (abstract only; dominant-negative evidence, so an indirect,
   context-restricted claim on apoptosis).
-- Endosomal pool on the TLR4/TRAM route: [PMID:18222170 "The internalized signaling complex
-  consisting of TLR4 and TRAM colocalizes with TRAF3, a signaling molecule downstream of TRIF,
-  in endosome/lysosome."] (abstract only)
+- Endosomal pool on the TLR4/TRAM route: [source: PMID:18222170 "The internalized signaling complex consisting of TLR4 and TRAM colocalizes with TRAF3, a signaling molecule downstream of TRIF, in endosome/lysosome."] (abstract only)
 - Mitochondrial pool: via MAVS (PMID:16858409, PMID:21200404) and co-localisation with TRIM35
   (PMID:32562145). UniProt: `Mitochondrion {ECO:0000269|PubMed:32562145}` and `Co-localized to
   mitochondria with TRIM35`.
 - A K33-linked mark connects TRAF3 to vesicle trafficking:
-  [PMID:27438768 "Toll-like receptor (TLR) 4 signals emanating from bacteria-containing
-  vesicles (BCVs) were found to trigger K33-linked polyubiquitination of TRAF3 at Lys168,
-  which was then detected by RalGDS, a guanine nucleotide exchange factor (GEF) that
-  precipitated the assembly of the exocyst complex."] This is real but narrow (bladder
+  [source: PMID:27438768 "Toll-like receptor (TLR) 4 signals emanating from bacteria-containing vesicles (BCVs) were found to trigger K33-linked polyubiquitination of TRAF3 at Lys168, which was then detected by RalGDS, a guanine nucleotide exchange factor (GEF) that precipitated the assembly of the exocyst complex."] This is real but narrow (bladder
   epithelial cells, bacterial expulsion) — non-core.
 
 ## 4. Notes on specific GOA rows
@@ -210,8 +164,7 @@ Points where the review departs from GOA, with the reasoning:
 - **GO:0031996 "thioesterase binding" / GO:0031625 "ubiquitin protein ligase binding"
   (IPI, PMID:11279055).** That paper is a bioinformatics-driven survey in which the isolated
   TRAF domains of MUL/TRIM37 and USP7 bound *all six* TRAFs in vitro
-  ["MUL and USP7 are capable of binding in vitro via their TDs to all of the previously
-  identified TRAF family proteins (TRAF1, TRAF2, TRAF3, TRAF4, TRAF5, and TRAF6)"], i.e. a
+  [source: PMID:11279055 "MUL and USP7 are capable of binding in vitro via their TDs to all of the previously identified TRAF family proteins (TRAF1, TRAF2, TRAF3, TRAF4, TRAF5, and TRAF6)"], i.e. a
   pan-TRAF, non-selective interaction. Kept, but non-core. (Independently, TRAF3 genuinely
   binds ubiquitin thioesterases OTUB1/OTUB2/OTUD5 (= DUBA), so the term itself is not wrong.)
 - **GO:1902554 "serine/threonine protein kinase complex" (NAS, PMID:24622840).** From the
@@ -264,3 +217,10 @@ production (GO:0032641, GO:0032681, GO:0062048), none for LTBR-initiated signall
 - Isoform 2 (Q13114-2) has no functional data at all in the reviewed literature.
 - Which substrates besides ASC does TRAF3 ubiquitinate directly? Most published "TRAF3
   ubiquitination" work is TRAF3-as-substrate.
+
+## 2026-10-20 ORGANELLES batch 1 (mitochondrion rows)
+
+- Rows: GO:0005739 IEA (SL-0173), EXP (PMID:32562145), IC (PMID:16858409), IDA (PMID:19898473); all stay ACCEPT. Reasons rewritten on the IEA and IC rows to record the check; EXP reason notes the assay resolves only the organelle.
+- IEA: SL-0173 comes from the UniProt curated location [source: file:human/TRAF3/TRAF3-uniprot.txt "Mitochondrion {ECO:0000269|PubMed:32562145}"], so the mapping is sound.
+- IC: built on MAVS binding [source: PMID:16858409 "Cardif-mediated IFNalpha induction occurs through a direct interaction between the TRAF domain of TRAF3 and a TRAF-interaction motif (TIM) within Cardif"]; confirmed by co-localisation [source: PMID:32562145 "TRIM35 associates with TRAF3 in the mitochondria"].
+- No GO:0005741: TRAF3 is a peripheral adaptor with no anchor; binding to OMM-anchored MAVS is one line, and no cached paper shows TRAF3 in an outer-membrane fraction. Stays at the root (brief rule for peripheral recruitment). The IDA row on PMID:19898473 remains questionable (no mitochondria in the cached full text), as already noted above.

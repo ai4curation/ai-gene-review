@@ -12,25 +12,25 @@ HAB1, AHG3/PP2CA), which are negative regulators of ABA signaling. Inhibition of
 PP2Cs releases SnRK2 kinases (e.g. OST1/SnRK2.6) from inhibition, allowing downstream
 ABA responses such as stomatal closure, germination inhibition and drought tolerance.
 
-- ABA receptor / direct ABA binding: [PMID:19407142 "we show that ABA binds to PYR1, which in turn binds to and inhibits PP2Cs"]; ABA binds within a large internal cavity [PMID:19898494 "the crystal structure of Arabidopsis thaliana PYR1, which consists of a dimer in which one of the subunits is bound to ABA"]; [PMID:19933100 "ABA binds directly to PYR1 within a large internal water-filled cavity"].
-- PP2C inhibition (MF): [PMID:19407142 "PYR/PYLs are ABA receptors functioning at the apex of a negative regulatory pathway that controls ABA signaling by inhibiting PP2Cs"]; in vitro inhibition IC50 ~125 nM [PMID:19407142 "(+)-ABA acts as a potent saturable inhibitor of phosphatase activity in the presence of PYR1 (IC50 = 125 nM)"]; [PMID:23844015 "dimeric PYLs ... then bound and inhibited the group A protein phosphatases type 2Cs (PP2C)"].
-- Dual stereoisomer binding: [PMID:23844015 "Steric hindrance and hydrophobic interaction are the two key factors in determining the stereospecificity"]; PYR1 can be activated by both (-)-ABA and (+)-ABA (UniProt FUNCTION, ECO:0000269|PubMed:23844015).
-- Homodimer: [PMID:19933100 "The crystallographic structure reveals an alpha/beta helix-grip fold and homodimeric assembly, verified in vivo by coimmunoprecipitation"]; [PMID:19898494 "consists of a dimer in which one of the subunits is bound to ABA"]. Monomerizes upon CARK-mediated phosphorylation (UniProt SUBUNIT; [PMID:35388459]).
-- Receptor activity / signaling pathway: [PMID:19624469 "PYL5 is a cytosolic and nuclear ABA receptor that activates ABA signaling through direct inhibition of clade A PP2Cs"] (PYL5; mechanism shared by PYR1).
+- ABA receptor / direct ABA binding: [source: PMID:19407142 "we show that ABA binds to PYR1, which in turn binds to and inhibits PP2Cs"]; ABA binds within a large internal cavity [source: PMID:19898494 "the crystal structure of Arabidopsis thaliana PYR1, which consists of a dimer in which one of the subunits is bound to ABA"]; [source: PMID:19933100 "ABA binds directly to PYR1 within a large internal water-filled cavity"].
+- PP2C inhibition (MF): [source: PMID:19407142 "PYR/PYLs are ABA receptors functioning at the apex of a negative regulatory pathway that controls ABA signaling by inhibiting PP2Cs"]; in vitro inhibition IC50 ~125 nM [source: PMID:19407142 "(+)-ABA acts as a potent saturable inhibitor of phosphatase activity in the presence of PYR1 (IC50 = 125 nM)"]; [source: PMID:23844015 "dimeric PYLs ... then bound and inhibited the group A protein phosphatases type 2Cs (PP2C)"].
+- Dual stereoisomer binding: [source: PMID:23844015 "Steric hindrance and hydrophobic interaction are the two key factors in determining the stereospecificity"]; PYR1 can be activated by both (-)-ABA and (+)-ABA (UniProt FUNCTION, ECO:0000269|PubMed:23844015).
+- Homodimer: [source: PMID:19933100 "The crystallographic structure reveals an alpha/beta helix-grip fold and homodimeric assembly, verified in vivo by coimmunoprecipitation"]; [source: PMID:19898494 "consists of a dimer in which one of the subunits is bound to ABA"]. Monomerizes upon CARK-mediated phosphorylation (UniProt SUBUNIT; [PMID:35388459]).
+- Receptor activity / signaling pathway: [source: PMID:19624469 "PYL5 is a cytosolic and nuclear ABA receptor that activates ABA signaling through direct inhibition of clade A PP2Cs"] (PYL5; mechanism shared by PYR1).
 - Drought tolerance: [PMID:29970817] RCAR11 (=PYR1) overexpression increases drought tolerance.
 
 ## Mechanism / structure
 
-- Gate-latch-lock mechanism: [PMID:19898420 "A gate-latch-lock mechanism for hormone signalling by abscisic acid receptors"]; ABA-induced loop closure (Pro-Cap "gate", Leu-Lock "latch") creates the PP2C-docking surface. UniProt MOTIF: gate loop 85-89, latch loop 115-117. SITE 88 and 152 involved in PP2C interaction.
+- Gate-latch-lock mechanism: "A gate-latch-lock mechanism for hormone signalling by abscisic acid receptors" (PMID:19898420); ABA-induced loop closure (Pro-Cap "gate", Leu-Lock "latch") creates the PP2C-docking surface. UniProt MOTIF: gate loop 85-89, latch loop 115-117. SITE 88 and 152 involved in PP2C interaction.
 - Thermodynamic switch / monomer-dimer modulates ABA sensitivity: [PMID:21847091]. ComplexPortal CPX-1620 "PYR1 ABA receptor complex" -> GO:0062049 protein phosphatase inhibitor complex.
 
 ## Subcellular location
 
 PYR1 is fundamentally cytosolic/nuclear; membrane/vacuole localizations are transient
 and tied to regulatory degradation, not the catalytic site of action.
-- Cytoplasm/cytosol: UniProt SUBCELLULAR LOCATION Cytoplasm (PMID:35388459), cytosol (PMID:29928509). [PMID:19624469 "PYL5 is a cytosolic and nuclear ABA receptor"].
+- Cytoplasm/cytosol: UniProt SUBCELLULAR LOCATION Cytoplasm (PMID:35388459), cytosol (PMID:29928509). [source: PMID:19624469 "PYL5 is a cytosolic and nuclear ABA receptor"].
 - Nucleus: UniProt (ECO:0000269|PubMed:25465408); binds CARs both at plasma membrane and in nucleus.
-- Plasma membrane: transient/CAR- and RSL1-dependent. [PMID:25465408] CAR proteins mediate Ca2+-dependent recruitment of PYR/PYLs to the PM; [PMID:25330042 "the RSL1-PYL4 and RSL1-PYR1 interaction is localized to plasma membrane"].
+- Plasma membrane: transient/CAR- and RSL1-dependent. [PMID:25465408] CAR proteins mediate Ca2+-dependent recruitment of PYR/PYLs to the PM; [source: PMID:25330042 "the RSL1-PYL4 and RSL1-PYR1 interaction is localized to plasma membrane"].
 - Vacuole / plant-type vacuole membrane: transient, RSL1/FREE1-mediated degradation route. [PMID:27495812] FREE1 delivers ubiquitylated receptors to the vacuolar degradation pathway; UniProt Note "Localized transiently in the vacuole when in complex with RSL1".
 
 ## Protein interactions (the basis of "protein binding" IPI annotations)
@@ -90,3 +90,8 @@ turnover (Bueso 2014 RSL1; García-León 2019 ALIX/ESCRT), Ca2+ feedback via CBL
 (You 2023), and chemical-genetics modulation of the dimer interface (DBSA; Wang 2024), but
 these concern regulation/chemistry rather than new core PYR1 functions, so no new
 `existing_annotations` were created. No `UNDECIDED` actions were present to resolve.
+
+
+## 2026-10-25 ABA module source audit
+
+Reviewed all 50 existing rows against cached primary sources and the existing Falcon report. Corrected the unsupported claim that PYR1 does not associate with kinases: PMID:19874541 directly reports PYR1-SnRK2.3 co-IP. The proximal activity remains PP2C inhibition (PMID:19407142), now used to refine kinase regulator activity. Refined cytoplasm and identical-protein binding to the supported cytosol and homodimer terms. Consolidated core functions into receptor and phosphatase inhibitor activities with target-specific primary evidence. PMID:35388459 reports RCAR12/PYL1 phosphomimic/affinity experiments; these no longer become PYR1 mechanisms in the description. PMID:29970817 is a combined CARK1/RCAR11 transgene experiment. PMID:25652827 concerns engineered ligand recognition. Family studies and abstract-only records are scoped in reference reviews; no experimental interaction was rejected merely because its abstract foregrounds a paralog.

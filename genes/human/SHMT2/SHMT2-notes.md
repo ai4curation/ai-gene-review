@@ -11,7 +11,7 @@ paralog is SHMT1, P34896). It is a PLP-dependent enzyme, EC 2.1.2.1.
 
 - RecName in UniProt: "Serine hydroxymethyltransferase, mitochondrial" with AltName
   "Glycine hydroxymethyltransferase" and EC=2.1.2.1
-  [file:human/SHMT2/SHMT2-uniprot.txt "RecName: Full=Serine hydroxymethyltransferase, mitochondrial"].
+  [source: file:human/SHMT2/SHMT2-uniprot.txt "RecName: Full=Serine hydroxymethyltransferase, mitochondrial"].
 - Catalytic activity (UniProt CATALYTIC ACTIVITY, RHEA:15481):
   "(6R)-5,10-methylene-5,6,7,8-tetrahydrofolate + glycine + H2O = (6S)-5,6,7,8-tetrahydrofolate + L-serine; ... EC=2.1.2.1"
   [file:human/SHMT2/SHMT2-uniprot.txt]. The physiological (serine-consuming) direction is
@@ -21,7 +21,7 @@ paralog is SHMT1, P34896). It is a PLP-dependent enzyme, EC 2.1.2.1.
   Serine provides the major source of folate one-carbon in cells by catalyzing the transfer
   of one carbon from serine to tetrahydrofolate"
   [file:human/SHMT2/SHMT2-uniprot.txt]. Evidence: PubMed 24075985, 25619277, 29364879, 33015733.
-- Cofactor: pyridoxal 5'-phosphate (PLP) [file:human/SHMT2/SHMT2-uniprot.txt "Name=pyridoxal 5'-phosphate"].
+- Cofactor: pyridoxal 5'-phosphate (PLP) [source: file:human/SHMT2/SHMT2-uniprot.txt "Name=pyridoxal 5'-phosphate"].
   PLP binds at Lys-280 (Schiff base). Kinetics: KM=278 uM L-serine, KM=23 uM THF (PubMed:25619277).
 - Catalytic MF experimentally supported for the human protein by IDA/IMP in multiple papers:
   PMID:8505317 (functional complementation of E. coli glyA mutant), PMID:17482557, PMID:24075985,

@@ -2,8 +2,12 @@
 
 from __future__ import annotations
 
+import os
 import re
+import shutil
 from collections.abc import Collection
+
+import pytest
 
 
 INTERPOLATION = re.compile(r"\{\{(?P<body>[^{}]+)\}\}")
@@ -25,3 +29,11 @@ def find_unquoted_recipe_path_interpolations(
             if match.start() == 0 or line[match.start() - 1] not in {'"', "'"}:
                 unquoted.append(f"line {line_number}: {match.group(0)}")
     return unquoted
+
+
+def require_just() -> None:
+    """Recipe tests may skip on a local Python-only installation."""
+    if shutil.which("just") is None:
+        if os.environ.get("CI"):
+            pytest.fail("CI requires just to run the recipe tests")
+        pytest.skip("just is not installed")

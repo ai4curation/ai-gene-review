@@ -7,8 +7,7 @@ UniProt: Q19572 (GPA12_CAEEL) · WormBase: WBGene00001674 / F18G5.3 · 355 aa ·
 GPA-12 is a heterotrimeric guanine-nucleotide-binding protein alpha subunit of the
 **Gα12/13 subfamily** (InterPro IPR000469 Gprotein_alpha_12/13; PRINTS PR00440 GPROTEINA12;
 PANTHER PTHR10218 "GTP-binding protein alpha subunit"). It is the C. elegans homolog of
-mammalian Gα12/Gα13 [PMID:12646136 "a C. elegans Galpha subunit gene, gpa-12, which is a
-homolog of mammalian G(12)/G(13)alpha, and found that animals defective in gpa-12 are viable"].
+mammalian Gα12/Gα13 [source: PMID:12646136 "a C. elegans Galpha subunit gene, gpa-12, which is a homolog of mammalian G(12)/G(13)alpha, and found that animals defective in gpa-12 are viable"].
 The protein has the canonical G-alpha domain with all five G-box GTP/Mg2+-binding motifs
 (G1 31–44 … G5 325–330; UniProt) and N-terminal cysteines (…MVCCFGKK…) typical of
 membrane-anchored Gα subunits.
@@ -28,27 +27,20 @@ membrane-anchored Gα subunits.
   (gomodel:5b91dbd100002057) models GPA-12's molecular function as **GO:0031683 G-protein
   beta/gamma-subunit complex binding**, partnered in the pathway with the Gβ RACK-1.
 
-### Biological process — epidermal antifungal innate immunity (the core physiological role)
+### Epidermal antifungal innate immunity
 - Required for **antifungal innate immune response / defense response to fungus** in the
   epidermis: GPA-12 signaling is needed for infection- and wounding-induced up-regulation of
   antimicrobial peptides of the NLP (nlp-29 cluster) and CNC families
   [PMID:19380113 IMP; PMID:22470487 IMP].
 - **Genetic pathway position (epistasis):** GPA-12/G-protein signaling acts **upstream of**
   PKCδ (TPA-1) and a conserved p38 MAPK cassette (TIR-1 → NSY-1 → SEK-1 → PMK-1) →
-  STAT-like STA-2, driving nlp/cnc gene expression [PMID:19380113 "This involves G protein
-  signaling and specific C-type phospholipases acting upstream of PKCdelta"; "C. elegans PKC
-  acts through the p38 MAPK pathway to regulate nlp-29"]. In PMID:22470487:
+  STAT-like STA-2, driving nlp/cnc gene expression [source: PMID:19380113 "This involves G protein signaling and specific C-type phospholipases acting upstream of PKCdelta"] [source: PMID:19380113 "C. elegans PKC acts through the p38 MAPK pathway to regulate nlp-29"]. In PMID:22470487:
   "Wounding and infection require G-protein signaling, involving the Gα protein GPA-12 and the
   Gß RACK-1, while infection specifically involves the Tribbles-like kinase NIPI-3".
 - **Gain-of-function drives the effector program:** epidermis-restricted expression of active
   GPA-12* (Pcol-19::GPA-12*) causes marked constitutive Pnlp-29::GFP expression
-  ["In uninfected transgenic worms carrying the Pcol-19::GPA-12* construct, we observed a very
-  marked increase in the expression of Pnlp-29::GFP in the epidermis from the late L4 stage
-  onwards"] and constitutive nlp/cnc transcript induction ["the transgenic strain exhibited an
-  elevated constitutive expression of nlp-29, nlp-31 and nlp-34, and cnc-1, cnc-4"]; this
-  effect is abrogated in a nipi-4 (downstream pseudokinase) mutant ["When we crossed the
-  Pcol-19::GPA-12* transgene into nipi-4(fr106) mutant, the elevated expression of the
-  Pnlp-29::GFP reporter provoked by the active form of GPA-12 was abrogated"] (all
+  [source: PMID:22470487 "In uninfected transgenic worms carrying the Pcol-19::GPA-12* construct, we observed a very marked increase in the expression of Pnlp-29::GFP in the epidermis from the late L4 stage onwards"] and constitutive nlp/cnc transcript induction [source: PMID:22470487 "the transgenic strain exhibited an elevated constitutive expression of nlp-29, nlp-31 and nlp-34, and cnc-1, cnc-4"]; this
+  effect is abrogated in a nipi-4 (downstream pseudokinase) mutant [source: PMID:22470487 "When we crossed the Pcol-19::GPA-12* transgene into nipi-4(fr106) mutant, the elevated expression of the Pnlp-29::GFP reporter provoked by the active form of GPA-12 was abrogated"] (all
   PMID:22470487). → supports **positive regulation of gene expression (GO:0010628, IMP)**.
 - **GO-CAM causal structure** (gomodel:5b91dbd100002057, "Antifungal innate immune response in
   the hypodermis via MAPK cascade"): GPA-12 activity is causally **upstream, positive effect**
@@ -58,38 +50,28 @@ membrane-anchored Gα subunits.
 ### A second, developmental context (Gα12 gain-of-function)
 - Activated **GPA-12 (G12QL) causes a developmental growth arrest** via a feeding defect
   (reduced pharyngeal pumping); genetic suppressors map to **tpa-1** (PKCθ/δ), placing TPA-1
-  downstream of G12 signaling here too [PMID:12646136 "Expression of activated GPA-12 (G(12)QL)
-  results in a developmental growth arrest caused by a feeding behavior defect that is due to a
-  dramatic reduction in pharyngeal pumping"; "TPA-1 is a downstream target of both G(12)
-  signaling and PMA in modulating feeding and growth in C. elegans"]. gpa-12 loss-of-function
+  downstream of G12 signaling here too [source: PMID:12646136 "Expression of activated GPA-12 (G(12)QL) results in a developmental growth arrest caused by a feeding behavior defect that is due to a dramatic reduction in pharyngeal pumping"] [source: PMID:12646136 "TPA-1 is a downstream target of both G(12) signaling and PMA in modulating feeding and growth in C. elegans"]. gpa-12 loss-of-function
   animals are viable (i.e. not essential).
 
 ### Localization
-- WormBase IDA: **cytoplasm (GO:0005737)** and **nucleus (GO:0005634)** [PMID:12646136, IDA].
-  Full text of PMID:12646136 is not in cache (abstract-only); the localization data are in the
-  full text I cannot read. Cytoplasmic/peripheral-membrane localization is expected for a Gα;
-  nuclear localization of a Gα is unusual — I defer to the WormBase curator but treat these as
-  non-core.
+A full-length GPA-12::GFP fusion was visible in the cytoplasm and nuclei of the L1 hyp7 syncytium.
+Figure 1B supports both WormBase IDA locations. It does not establish where GPA-12 activates its
+effectors. The PAINT cytoplasm node includes GPA-12 itself among its seeds.
+[PMID:12646136, author’s copy, Fig. 1B](https://dbc.library.uu.nl/bitstream/handle/1874/468/full.pdf?isAllowed=y&sequence=1#page=66)
 
 ## NOT known / genuine knowledge gaps
-- **Cognate receptor / activating input.** The receptor(s) and ligand(s) that activate GPA-12
-  to launch epidermal immune signaling, and whether GPA-12 couples directly to a damage-sensing
-  GPCR, are not established from the cached primary literature. PMID:22470487 states the
-  upstream elements are only partly defined ("Our current understanding of both epidermal and
-  intestinal innate immunity is far from complete"). (A candidate epidermal GPCR, DCAR-1,
-  has been reported elsewhere in the field, but that paper is not in the cache and the direct
-  GPA-12↔receptor biochemical coupling is not shown here.)
-- **Direct downstream effector.** Genetic epistasis places GPA-12 upstream of PLC-3 / TPA-1
-  (PKCδ) and the p38 cascade, but the *immediate biochemical* effector of GPA-12 is unproven.
-  Notably, the canonical mammalian Gα12/13 effector arm (RhoGEF → Rho; GO:0007266 Rho protein
-  signal transduction) has not been demonstrated for the worm protein; in worm the demonstrated
-  arm runs through phospholipase/PKCδ, which is more Gq-like. Whether GPA-12 directly engages a
-  RhoGEF, a phospholipase, or another effector is unresolved.
+- **Epidermal receptor coupling.** HPLA activates DCAR-1, and active GPA-12 bypasses DCAR-1
+  depletion in the epidermal reporter assay. Direct biochemical coupling remains open. [PMID:25086774]
+- **Epidermal effector.** Genetics places GPA-12 upstream of phospholipases and TPA-1.
+  Whether RHGF-1 participates in this tissue remains open. Its association with GPA-12 and
+  its role in neurons are established. [PMID:19380113, PMID:14657363, PMID:17139250]
 - **Tissue-restricted requirement / broader physiology.** GPA-12 is required for AMP induction
   in the hyp7 epidermal syncytium (UniProt DISRUPTION PHENOTYPE, from PMID:19380113 full text),
   and activated G12 separately perturbs pharyngeal pumping/feeding (PMID:12646136). The full
   endogenous tissue/behavioral repertoire of GPA-12, and why the immune requirement is
   epidermis/cell-type restricted, are not resolved.
+
+The following historical plan predates the December 2026 neuronal Rho review below.
 
 ## Annotation review plan (existing_annotations, 20 total)
 - ACCEPT (core): GO:0003925 G protein activity (IBA); GO:0061760 antifungal innate immune
@@ -120,4 +102,21 @@ membrane-anchored Gα subunits.
   epidermal GPA-12* drives constitutive nlp/cnc AMP expression, nipi-4-dependent. (full text)
 - GO-CAM gomodel:5b91dbd100002057 — antifungal innate immune response in the hypodermis via MAPK
   cascade; GPA-12 (Gβγ-binding) causally upstream (+) of TPA-1.
-</content>
+
+## Neuronal Rho signaling (December 2026)
+
+The PAINT node for the Rho term has four vertebrate seeds. InterPro IPR000469 identifies the
+Gα12/13 family. Neither source assigns a neuronal process. The review marks both GO:0007266
+rows as over-annotated under option C and proposes two process annotations from worm experiments.
+GO:0007266 remains in GO. The change records the project’s choice of biological process while
+retaining the experimentally supported RHGF-1 and RHO-1 connection. The current review also
+classifies GO:0007165 as TOO_GENERAL beside the retained GPCR signaling pathway (GO:0007186)
+and keeps the two cytoplasm rows as non-core.
+
+- Activated GPA-12 associates with the RGS domain of RHGF-1. In cholinergic motor neurons,
+  activated GPA-12 increased acetylcholine release through RHGF-1 and RHO-1. The effect depended
+  on DAG binding by UNC-13. Baseline aldicarb sensitivity was normal in the single deletion
+  mutant (Hiley et al., Fig. 1). [PMID:14657363, PMID:17139250]
+- In D-type motor neurons, two gpa-12 mutant alleles impaired axon regeneration after injury.
+  Activated RHO-1 rescued the rhgf-1 regeneration defect. This supports a positive role for
+  GPA-12 downstream of SER-7 in axon regeneration (Alam et al., Fig. 3). [PMID:26790951]

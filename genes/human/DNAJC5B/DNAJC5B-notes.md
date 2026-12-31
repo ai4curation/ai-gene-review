@@ -2,8 +2,8 @@
 
 ## Identity
 - DnaJ homolog subfamily C member 5B; cysteine-string protein isoform beta (CSP-beta). Paralog of DNAJC5/CSPalpha.
-- 199 aa. J domain (aa 19-84) [file:human/DNAJC5B/DNAJC5B-uniprot.txt "DOMAIN 19..84 /note=\"J\""]. Cysteine-string region downstream of J domain. Palmitoylated.
-- Testis specific [uniprot "TISSUE SPECIFICITY: Testis specific"].
+- 199 aa. J domain (aa 19-84) [source: file:human/DNAJC5B/DNAJC5B-uniprot.txt "DOMAIN 19..84 /note= ... J"]. Cysteine-string region downstream of J domain. Palmitoylated.
+- Testis specific [source: file:human/DNAJC5B/DNAJC5B-uniprot.txt "TISSUE SPECIFICITY: Testis specific"] (uniprot).
 
 ## Function / experimental data
 - PMID:17034881 (Boal et al. 2007, BBA): CSP-beta interacts with the HSC70+SGTA chaperone complex; targeted to the trans-Golgi network as a non-palmitoylated CSP in clonal beta-cells; palmitoylation NOT required for membrane association.

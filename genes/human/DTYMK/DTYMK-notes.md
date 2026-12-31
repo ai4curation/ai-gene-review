@@ -9,7 +9,7 @@ DTYMK is thymidylate kinase (dTMP kinase). It catalyses the ATP-dependent, Mg2+-
 phosphorylation of dTMP to dTDP:
 
 - Reaction: dTMP + ATP = dTDP + ADP (RHEA:13517; EC 2.7.4.9)
-  [file:human/DTYMK/DTYMK-uniprot.txt "Reaction=dTMP + ATP = dTDP + ADP"]
+  [source: file:human/DTYMK/DTYMK-uniprot.txt "Reaction=dTMP + ATP = dTDP + ADP"]
 - UniProt FUNCTION: "Catalyzes the phosphorylation of thymidine monophosphate (dTMP) to
   thymidine diphosphate (dTDP), the immediate precursor for the DNA building block dTTP,
   with ATP as the preferred phosphoryl donor in the presence of Mg(2+)."
@@ -19,9 +19,7 @@ This is the **penultimate, common step** of dTTP synthesis. dTMP is produced by 
 de novo route (dUMP -> dTMP by thymidylate synthase) and the salvage route (thymidine ->
 dTMP by thymidine kinase); both converge on dTMPK, which is therefore the bottleneck for
 dTTP biosynthesis. dTDP is then phosphorylated to dTTP by nucleoside diphosphate kinase.
-[PMID:34918187 "The thymidine de novo and salvage pathways converge at the point of the
-phosphorylation of dTMP to dTDP by dTMPK"; "This makes dTMPK the bottleneck for dTTP
-biosynthesis"]
+[source: PMID:34918187 "The thymidine de novo and salvage pathways converge at the point of the phosphorylation of dTMP to dTDP by dTMPK"] [source: PMID:34918187 "This makes dTMPK the bottleneck for dTTP biosynthesis"]
 
 Homodimer (Lee & Cheng 1977, PMID:18469; cited in UniProt SUBUNIT "Homodimer.").
 Cofactor Mg2+. KM for dTMP ~5 uM (PMID:12614151).
@@ -34,9 +32,7 @@ Cofactor Mg2+. KM for dTMP ~5 uM (PMID:12614151).
   minimal dTMPK activity in patient fibroblasts and impaired DNA replication; zebrafish
   dtymk mutants recapitulate microcephaly/neuronal death/early lethality with increased
   ribonucleotide misincorporation.
-  [PMID:34918187 "In cells of affected individuals, dTMPK enzyme activity was minimal";
-  abstract "loss-of-function of DTYMK as the cause of a severe postnatal neurodegenerative
-  disease"]
+  [source: PMID:34918187 "In cells of affected individuals, dTMPK enzyme activity was minimal"] [source: PMID:34918187 "loss-of-function of DTYMK as the cause of a severe postnatal neurodegenerative disease"] (abstract)
 - Also reported as a gene for mitochondrial DNA depletion syndrome (PMID:31271740).
 - Essential across CRISPR screens (BioGRID-ORCS: 809 hits in 1168 screens).
 
@@ -77,3 +73,34 @@ process and GO:0006235 dTTP biosynthetic process; located in cytosol GO:0005829.
   human enzyme).
 - mitochondrion (GO:0005739) IBA and HTP — MARK_AS_OVER_ANNOTATED (IBA over-propagation +
   HTP proteomics co-purification; the functional compartment is cytosol).
+
+## 2026-10-25 ORGANELLES batch 3 (mitochondrion rows)
+
+Rows: GO:0005739 IBA (GO_REF:0000033, is_active_in) and GO:0005739 HTP (PMID:34800366,
+MitoCoP). No sub-compartment rows.
+
+Checks:
+- PAINT: `interpro/panther/PTHR10344/PTHR10344-paint.tsv` puts GO:0005739 at PTN000038987
+  (taxon:2759), seeds AGI_LocusCode:AT5G59440 and RGD:1309614. A fungal descendant node
+  (PTN000819740) carries a NOT (IRD).
+  - Arabidopsis seed is isoform-specific: UniProt Q0WW55 "[Isoform 1]: Mitochondrion
+    {ECO:0000269|PubMed:18036198}.; ... [Isoform 2]: Cytoplasm" (UniProt REST, 2026-10-25).
+  - Rat seed: RGD's IDA to GO:0005759 mitochondrial matrix cites RGD ref 5133687 =
+    PMID:220041 (Greger & Fabianowska 1979, "dTMP kinase activity in rat liver mitochondria"),
+    an enzyme-activity assay that cannot attribute the activity to Dtymk rather than CMPK2
+    (CMPK2, Q5EBM0, is PTHR10344:SF4 and seeds its own mitochondrion node PTN001620248).
+    PMID:40967432 (2025, not cached) attributes mitochondrial thymidylate phosphorylation to
+    TK2 with CMPK2.
+- MitoCoP (PMID:34800366, full text cached): per-protein calls are in supplementary tables,
+  DTYMK not named in the cached text. Built by subtractive proteomics.
+- MitoCarta3.0 (Human.MitoCarta3.0.xls, Broad, downloaded 2026-10-25): DTYMK listed,
+  evidence "Rickettsial homolog, MS/MS+", SubMitoLocalization "Matrix", MSMS_Score
+  "75-100ambig" (12 tissues, 85% coverage). Not citable as a cached source.
+- UniProt P23919 has no subcellular location, no transit peptide, no TM.
+
+Outcome: both rows revised MARK_AS_OVER_ANNOTATED -> KEEP_AS_NON_CORE (as for ADO): the
+earlier call overruled a MitoCoP HTP row without the per-protein data, and the organelle
+claim has two independent proteomic lines. IBA propagation_review root cause changed from
+PROPAGATION_BAD to NO_FAILURE_NON_CORE. `is_active_in` not shown: no evidence that DTYMK
+phosphorylates dTMP inside human mitochondria. Stay at root: the only sub-compartment line is
+MitoCarta's matrix call.

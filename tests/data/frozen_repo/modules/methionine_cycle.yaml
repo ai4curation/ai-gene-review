@@ -1,0 +1,750 @@
+id: MODULE:methionine_cycle
+title: Methionine (S-adenosylmethionine) cycle module
+description: 'A taxon-neutral decomposition of the methionine / S-adenosylmethionine (SAM) cycle, the
+  core methyl-group-cycling pathway that interconverts methionine, S-adenosyl-L-methionine, S-adenosyl-L-homocysteine,
+  and homocysteine, with exits to transsulfuration (via cystathionine beta-synthase) and remethylation
+  inputs from folate (via methionine synthase) and choline/betaine (via BHMT).
+
+  This module is intentionally structured in two layers. The CATALYTIC layer (enzymatic steps) grounds
+  each step to a GO molecular-function term, the same EC <-> GO MF alignment used by the gluconeogenesis
+  module. The REGULATORY layer is captured as connections of type POSITIVELY_REGULATES / NEGATIVELY_REGULATES
+  whose predicate is grounded to a Systems Biology Ontology (SBO) term that distinguishes the MECHANISM
+  (competitive vs allosteric), with the effector represented as a ChEBI-grounded metabolite-pool node.
+  This regulatory wiring (small-molecule effector -> enzyme, with mechanism and sign) is information GO
+  cannot express: GO annotations attach to gene products, the effectors here are metabolites, and GO has
+  no competitive-vs-allosteric distinction.
+
+  The regulatory structure is transcribed from the biosustain Maud kinetic model `data/methionine/methionine_cycle.toml`.
+  A notable showcase is METAT, where two isozyme forms of methionine adenosyltransferase catalyse the
+  SAME reaction but are OPPOSITELY regulated by SAM: MAT-I is competitively product-inhibited by SAM,
+  whereas MAT-III is allosterically activated by SAM. Isozyme-specific regulation of this kind is the
+  central thing GO flattens away.
+
+  The core chemistry (SAM synthesis, transmethylation, SAH hydrolysis, homocysteine remethylation) is
+  universal; the lineage-specific pieces are modelled as optional parts or variants. Fungi such as budding
+  and fission yeast run the cycle with single-chain SAM synthetases (two paralogues in S. cerevisiae),
+  a single adenosylhomocysteinase, and a cobalamin-independent (MetE-type) methionine synthase that uses
+  5-methyltetrahydropteroyl triglutamate; they have no glycine N-methyltransferase or betaine-homocysteine
+  methyltransferase, whereas mammals use the cobalamin-dependent MetH-type enzyme plus hepatic BHMT and
+  GNMT. The 5''-methylthioadenosine (MTA) salvage route back to methionine is a separate module (methionine_salvage_mta_cycle).'
+status: DRAFT
+module:
+  id: methionine_cycle
+  label: Methionine (SAM) cycle
+  module_type: METABOLIC_PATHWAY
+  concepts:
+  - preferred_term: methionine cycle
+    term:
+      id: GO:0033353
+      label: L-methionine cycle
+    description: Cyclic interconversion of methionine, S-adenosyl-L-methionine, S-adenosyl-L-homocysteine,
+      and homocysteine, coupling methyl-donor supply to folate one-carbon and transsulfuration metabolism.
+  gocam_associations:
+  - model: gomodel:YeastPathways_PWY-5041
+    title: 'S-adenosyl-L-methionine cycle II - imported from: Saccharomyces Genome Database (S. cerevisiae)'
+  parts:
+  - order: 1
+    role: SAM-forming step (methionine activation)
+    node:
+      id: metat_step
+      label: Methionine -> S-adenosyl-L-methionine
+      module_type: REACTION
+      description: Methionine adenosyltransferase (EC 2.5.1.6) condenses methionine and ATP to S-adenosyl-L-methionine
+        (SAM), the universal methyl donor. The isozyme forms differ in their feedback logic, so they are
+        modelled as variants to carry isozyme-specific regulation. Outside vertebrate liver the step is
+        carried by MAT2A-type / MetK-type synthetases (including both yeast paralogues), modelled as a
+        third variant.
+      concepts:
+      - preferred_term: methionine adenosyltransferase reaction
+      variant_sets:
+      - id: mat_isozyme_form
+        label: Methionine adenosyltransferase isozyme/oligomeric forms
+        axis: isozyme / oligomeric form
+        selection: ONE_OR_MORE
+        variants:
+        - id: mat1_form
+          label: MAT-I (tetrameric hepatic form)
+          module_type: REACTION
+          annotons:
+          - id: mat1_activity
+            label: MAT-I methionine adenosyltransferase activity
+            participant:
+              selector_type: GENE_PRODUCT
+              gene_product:
+                preferred_term: MAT-I (MAT1A-encoded tetrameric hepatic isozyme)
+                term:
+                  id: UniProtKB:Q00266
+                  label: S-adenosylmethionine synthase isoform type-1
+                description: Tetrameric hepatic methionine adenosyltransferase form. It has the LOWER
+                  K_m for L-methionine of the two MAT1A forms (41 uM against 215 uM for MAT-III in rat
+                  liver) and accounts for about 15% of total liver MAT activity. It is only slightly SAM-inhibited
+                  in vitro; the kinetic model represents that inhibition as competitive.
+            function:
+              preferred_term: methionine adenosyltransferase activity
+              term:
+                id: GO:0004478
+                label: methionine adenosyltransferase activity
+              substrates:
+              - preferred_term: L-methionine
+              - preferred_term: ATP
+              products:
+              - preferred_term: S-adenosyl-L-methionine
+              - preferred_term: phosphate
+              - preferred_term: diphosphate
+        - id: mat3_form
+          label: MAT-III (dimeric hepatic form, higher K_m, predominant in liver)
+          module_type: REACTION
+          annotons:
+          - id: mat3_activity
+            label: MAT-III methionine adenosyltransferase activity
+            participant:
+              selector_type: GENE_PRODUCT
+              gene_product:
+                preferred_term: MAT-III (MAT1A-encoded dimeric hepatic isozyme)
+                term:
+                  id: UniProtKB:Q00266
+                  label: S-adenosylmethionine synthase isoform type-1
+                description: Dimeric hepatic methionine adenosyltransferase form. It has the HIGHER K_m
+                  for L-methionine (S0.5 215 uM in rat liver) and is the predominant liver isozyme, accounting
+                  for about 80% of total liver MAT activity (MAT-I 15%, MAT-II 5%). It is allosterically
+                  activated by its own product SAM and by methionine (feed-forward), the opposite of MAT-I.
+            function:
+              preferred_term: methionine adenosyltransferase activity
+              term:
+                id: GO:0004478
+                label: methionine adenosyltransferase activity
+              substrates:
+              - preferred_term: L-methionine
+              - preferred_term: ATP
+              products:
+              - preferred_term: S-adenosyl-L-methionine
+              - preferred_term: phosphate
+              - preferred_term: diphosphate
+        - id: mat_single_chain_form
+          label: MAT2A-type / MetK-type SAM synthetase (non-hepatic, fungal, bacterial)
+          module_type: REACTION
+          description: The general form of the step outside vertebrate liver. Budding yeast has two nearly
+            identical, differentially regulated paralogues (SAM1, SAM2); fission yeast has one (sam1).
+          annotons:
+          - id: mat_single_chain_activity
+            label: Methionine adenosyltransferase (MAT2A/MetK/SAM1-type)
+            participant:
+              selector_type: FAMILY
+              required_function:
+                preferred_term: methionine adenosyltransferase activity
+                term:
+                  id: GO:0004478
+                  label: methionine adenosyltransferase activity
+              family:
+                preferred_term: S-adenosylmethionine synthetase family
+                term:
+                  id: PANTHER:PTHR11964
+                  label: S-ADENOSYLMETHIONINE SYNTHETASE
+                representative_members:
+                - preferred_term: SAM1 (S. cerevisiae)
+                  term:
+                    id: UniProtKB:P10659
+                    label: S-adenosylmethionine synthase 1
+                - preferred_term: SAM2 (S. cerevisiae)
+                  term:
+                    id: UniProtKB:P19358
+                    label: S-adenosylmethionine synthase 2
+                - preferred_term: sam1 (S. pombe)
+                  term:
+                    id: UniProtKB:O60198
+                    label: S-adenosylmethionine synthase
+                - preferred_term: MAT2A (human)
+                  term:
+                    id: UniProtKB:P31153
+                    label: S-adenosylmethionine synthase isoform type-2
+                - preferred_term: metK (Escherichia coli K-12)
+                  term:
+                    id: UniProtKB:P0A817
+                    label: S-adenosylmethionine synthase
+            function:
+              preferred_term: methionine adenosyltransferase activity
+              term:
+                id: GO:0004478
+                label: methionine adenosyltransferase activity
+              substrates:
+              - preferred_term: L-methionine
+              - preferred_term: ATP
+              products:
+              - preferred_term: S-adenosyl-L-methionine
+              - preferred_term: phosphate
+              - preferred_term: diphosphate
+            locations:
+            - preferred_term: cytosol
+              term:
+                id: GO:0005829
+                label: cytosol
+            gocam_associations:
+            - model: gomodel:YeastPathways_PWY-5041
+              activity: gomodel:S-ADENMETSYN-RXN
+              title: S-adenosyl-L-methionine cycle II (S. cerevisiae)
+  - order: 2
+    role: bulk transmethylation (SAM-dependent methyltransferases)
+    node:
+      id: meth_step
+      label: SAM-dependent transmethylation (general)
+      module_type: REACTION
+      description: Lumped node for the many SAM-dependent methyltransferases (EC 2.1.1.-) that transfer
+        SAM's methyl group to acceptors (DNA, protein, small molecules), yielding S-adenosyl-L-homocysteine
+        (SAH). Competitively product-inhibited by SAH in the kinetic model.
+      annotons:
+      - id: meth_activity
+        label: SAM-dependent methyltransferase activity (general)
+        participant:
+          selector_type: ANY_WITH_FUNCTION
+          required_function:
+            preferred_term: methyltransferase activity
+            term:
+              id: GO:0008168
+              label: methyltransferase activity
+        function:
+          preferred_term: methyltransferase activity
+          term:
+            id: GO:0008168
+            label: methyltransferase activity
+          substrates:
+          - preferred_term: S-adenosyl-L-methionine
+          - preferred_term: methyl acceptor
+          products:
+          - preferred_term: S-adenosyl-L-homocysteine
+          - preferred_term: methylated acceptor
+  - order: 3
+    optional: true
+    role: SAM disposal / glycine sink
+    node:
+      id: gnmt_step
+      label: Glycine N-methyltransferase (SAM:SAH buffering)
+      module_type: REACTION
+      description: Glycine N-methyltransferase (EC 2.1.1.20) methylates glycine to sarcosine, acting as
+        the overflow valve that buffers the SAM:SAH ratio. Allosterically inhibited by 5,10-methylenetetrahydrofolate
+        and competitively inhibited by SAH; activated by SAM.
+      annotons:
+      - id: gnmt_activity
+        label: Glycine N-methyltransferase activity
+        participant:
+          selector_type: ANY_WITH_FUNCTION
+          required_function:
+            preferred_term: glycine N-methyltransferase activity
+            term:
+              id: GO:0017174
+              label: glycine N-methyltransferase activity
+        function:
+          preferred_term: glycine N-methyltransferase activity
+          term:
+            id: GO:0017174
+            label: glycine N-methyltransferase activity
+          substrates:
+          - preferred_term: S-adenosyl-L-methionine
+          - preferred_term: glycine
+          products:
+          - preferred_term: S-adenosyl-L-homocysteine
+          - preferred_term: sarcosine
+  - order: 4
+    role: SAH hydrolysis
+    node:
+      id: ahc_step
+      label: S-adenosyl-L-homocysteine -> L-homocysteine
+      module_type: REACTION
+      description: Adenosylhomocysteinase (EC 3.3.1.1) hydrolyses SAH to L-homocysteine and adenosine,
+        relieving SAH product inhibition of methyltransferases.
+      annotons:
+      - id: ahc_activity
+        label: Adenosylhomocysteinase activity
+        participant:
+          selector_type: FAMILY
+          required_function:
+            preferred_term: adenosylhomocysteinase activity
+            term:
+              id: GO:0004013
+              label: adenosylhomocysteinase activity
+          family:
+            preferred_term: adenosylhomocysteinase family
+            family_terms:
+            - id: PANTHER:PTHR23420:SF0
+              label: ADENOSYLHOMOCYSTEINASE
+            - id: PANTHER:PTHR23420:SF17
+              label: ADENOSYLHOMOCYSTEINASE
+            - id: PANTHER:PTHR23420:SF29
+              label: ADENOSYLHOMOCYSTEINASE 1
+            - id: PANTHER:PTHR23420:SF16
+              label: ADENOSYLHOMOCYSTEINASE 2
+            representative_members:
+            - preferred_term: SAH1 (S. cerevisiae)
+              term:
+                id: UniProtKB:P39954
+                label: Adenosylhomocysteinase
+              description: Sole SAH-degrading enzyme in yeast (PMID:18591246).
+            - preferred_term: sah1 (S. pombe, SPBC8D2.18c)
+              term:
+                id: UniProtKB:O13639
+                label: Adenosylhomocysteinase
+            - preferred_term: AHCY (human)
+              term:
+                id: UniProtKB:P23526
+                label: Adenosylhomocysteinase
+        function:
+          preferred_term: adenosylhomocysteinase activity
+          term:
+            id: GO:0004013
+            label: adenosylhomocysteinase activity
+          substrates:
+          - preferred_term: S-adenosyl-L-homocysteine
+          products:
+          - preferred_term: L-homocysteine
+          - preferred_term: adenosine
+        locations:
+        - preferred_term: cytosol
+          term:
+            id: GO:0005829
+            label: cytosol
+        gocam_associations:
+        - model: gomodel:YeastPathways_PWY-5041
+          activity: gomodel:ADENOSYLHOMOCYSTEINASE-RXN
+          title: S-adenosyl-L-methionine cycle II (S. cerevisiae)
+  - order: 5
+    role: homocysteine fate (remethylation vs transsulfuration)
+    node:
+      id: homocysteine_fate
+      label: Homocysteine fate branch
+      module_type: REACTION
+      description: Homocysteine is either remethylated back to methionine (folate-dependent via methionine
+        synthase, or betaine-dependent via BHMT) or committed to transsulfuration via cystathionine beta-synthase.
+      variant_sets:
+      - id: homocysteine_fate_axis
+        label: Homocysteine disposal routes
+        axis: metabolic fate
+        selection: ONE_OR_MORE
+        variants:
+        - id: ms_route
+          label: Folate-dependent remethylation, cobalamin-dependent (MetH/MTR-type methionine synthase)
+          module_type: REACTION
+          description: Cobalamin-dependent methionine synthase using monoglutamyl 5-methyltetrahydrofolate
+            (animals, many bacteria). Absent from yeasts, which use the MetE-type enzyme below.
+          annotons:
+          - id: ms_activity
+            label: Methionine synthase activity
+            participant:
+              selector_type: FAMILY
+              required_function:
+                preferred_term: methionine synthase activity
+                term:
+                  id: GO:0008705
+                  label: methionine synthase activity
+              family:
+                preferred_term: cobalamin-dependent methionine synthase
+                term:
+                  id: PANTHER:PTHR45833
+                  label: METHIONINE SYNTHASE
+                representative_members:
+                - preferred_term: MTR (human)
+                  term:
+                    id: UniProtKB:Q99707
+                    label: Methionine synthase
+                - preferred_term: metH (Escherichia coli K-12)
+                  term:
+                    id: UniProtKB:P13009
+                    label: Methionine synthase
+            function:
+              preferred_term: methionine synthase activity
+              term:
+                id: GO:0008705
+                label: methionine synthase activity
+              substrates:
+              - preferred_term: L-homocysteine
+              - preferred_term: 5-methyltetrahydrofolate
+              products:
+              - preferred_term: L-methionine
+              - preferred_term: tetrahydrofolate
+        - id: mete_route
+          label: Folate-dependent remethylation, cobalamin-independent (MetE-type methionine synthase)
+          module_type: REACTION
+          description: Cobalamin-independent, zinc-dependent methionine synthase that requires the polyglutamylated
+            (triglutamate) methyl-folate donor. This is the only remethylation route in budding and fission
+            yeast (MET6, met26), and is also used by plants and many bacteria.
+          annotons:
+          - id: mete_activity
+            label: Cobalamin-independent methionine synthase activity
+            participant:
+              selector_type: FAMILY
+              required_function:
+                preferred_term: 5-methyltetrahydropteroyltriglutamate-homocysteine S-methyltransferase
+                  activity
+                term:
+                  id: GO:0003871
+                  label: 5-methyltetrahydropteroyltriglutamate-homocysteine S-methyltransferase activity
+              family:
+                preferred_term: cobalamin-independent methionine synthase (MetE)
+                term:
+                  id: PANTHER:PTHR30519
+                  label: 5-METHYLTETRAHYDROPTEROYLTRIGLUTAMATE--HOMOCYSTEINE METHYLTRANSFERASE
+                representative_members:
+                - preferred_term: MET6 (S. cerevisiae)
+                  term:
+                    id: UniProtKB:P05694
+                    label: 5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase
+                - preferred_term: met26 (S. pombe)
+                  term:
+                    id: UniProtKB:Q9UT19
+                    label: Probable 5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase
+                - preferred_term: metE (Escherichia coli K-12)
+                  term:
+                    id: UniProtKB:P25665
+                    label: 5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase
+            function:
+              preferred_term: 5-methyltetrahydropteroyltriglutamate-homocysteine S-methyltransferase activity
+              term:
+                id: GO:0003871
+                label: 5-methyltetrahydropteroyltriglutamate-homocysteine S-methyltransferase activity
+              substrates:
+              - preferred_term: L-homocysteine
+              - preferred_term: 5-methyltetrahydropteroyl tri-L-glutamate
+              products:
+              - preferred_term: L-methionine
+              - preferred_term: tetrahydropteroyl tri-L-glutamate
+            locations:
+            - preferred_term: cytosol
+              term:
+                id: GO:0005829
+                label: cytosol
+            gocam_associations:
+            - model: gomodel:YeastPathways_PWY-5041
+              activity: gomodel:HOMOCYSMET-RXN
+              title: S-adenosyl-L-methionine cycle II (S. cerevisiae)
+        - id: bhmt_route
+          label: Betaine-dependent remethylation (BHMT)
+          module_type: REACTION
+          description: Vertebrate (liver/kidney) route; absent from fungi.
+          annotons:
+          - id: bhmt_activity
+            label: Betaine-homocysteine S-methyltransferase activity
+            participant:
+              selector_type: ANY_WITH_FUNCTION
+              required_function:
+                preferred_term: betaine-homocysteine S-methyltransferase activity
+                term:
+                  id: GO:0047150
+                  label: betaine-homocysteine S-methyltransferase activity
+            function:
+              preferred_term: betaine-homocysteine S-methyltransferase activity
+              term:
+                id: GO:0047150
+                label: betaine-homocysteine S-methyltransferase activity
+              substrates:
+              - preferred_term: L-homocysteine
+              - preferred_term: glycine betaine
+              products:
+              - preferred_term: L-methionine
+              - preferred_term: N,N-dimethylglycine
+        - id: cbs_route
+          label: Transsulfuration commitment (cystathionine beta-synthase)
+          module_type: REACTION
+          description: Exit from the cycle toward cysteine biosynthesis; allosterically activated by SAM.
+          annotons:
+          - id: cbs_activity
+            label: Cystathionine beta-synthase activity
+            participant:
+              selector_type: FAMILY
+              required_function:
+                preferred_term: cystathionine beta-synthase activity
+                term:
+                  id: GO:0004122
+                  label: cystathionine beta-synthase activity
+              family:
+                preferred_term: cystathionine beta-synthase family
+                term:
+                  id: PANTHER:PTHR10314:SF194
+                  label: CYSTATHIONINE BETA-SYNTHASE
+                representative_members:
+                - preferred_term: CYS4 (S. cerevisiae)
+                  term:
+                    id: UniProtKB:P32582
+                    label: Cystathionine beta-synthase
+                - preferred_term: CBS (human)
+                  term:
+                    id: UniProtKB:P35520
+                    label: Cystathionine beta-synthase
+            function:
+              preferred_term: cystathionine beta-synthase activity
+              term:
+                id: GO:0004122
+                label: cystathionine beta-synthase activity
+              substrates:
+              - preferred_term: L-homocysteine
+              - preferred_term: L-serine
+              products:
+              - preferred_term: L-cystathionine
+  - order: 6
+    role: folate methyl input arm
+    node:
+      id: mthfr_step
+      label: Methylenetetrahydrofolate reductase (5-methyl-THF supply)
+      module_type: REACTION
+      description: Methylenetetrahydrofolate reductase (EC 1.5.1.20) reduces 5,10-methylenetetrahydrofolate
+        to 5-methyltetrahydrofolate, the methyl donor consumed by methionine synthase. Allosterically
+        inhibited by SAM and activated by SAH, coupling folate flux to methyl-group demand.
+      annotons:
+      - id: mthfr_activity
+        label: Methylenetetrahydrofolate reductase activity
+        participant:
+          selector_type: FAMILY
+          required_function:
+            preferred_term: methylenetetrahydrofolate reductase [NAD(P)H] activity
+            term:
+              id: GO:0004489
+              label: methylenetetrahydrofolate reductase [NAD(P)H] activity
+          family:
+            preferred_term: eukaryotic methylenetetrahydrofolate reductase
+            term:
+              id: PANTHER:PTHR45754
+              label: METHYLENETETRAHYDROFOLATE REDUCTASE
+            representative_members:
+            - preferred_term: MET13 (S. cerevisiae)
+              term:
+                id: UniProtKB:P53128
+                label: Methylenetetrahydrofolate reductase 2
+              description: Major, SAM-inhibited yeast MTHFR; met13 disruption causes methionine auxotrophy
+                (PMID:10600168, PMID:11729203).
+            - preferred_term: MET12 (S. cerevisiae)
+              term:
+                id: UniProtKB:P46151
+                label: Methylenetetrahydrofolate reductase 1
+              description: Minor isozyme without a disruption phenotype (PMID:10600168).
+            - preferred_term: met9 (S. pombe)
+              term:
+                id: UniProtKB:Q10258
+                label: Methylenetetrahydrofolate reductase 1
+            - preferred_term: met11 (S. pombe)
+              term:
+                id: UniProtKB:O74927
+                label: Methylenetetrahydrofolate reductase 2
+            - preferred_term: MTHFR (human)
+              term:
+                id: UniProtKB:P42898
+                label: Methylenetetrahydrofolate reductase (NADPH)
+        function:
+          preferred_term: methylenetetrahydrofolate reductase [NAD(P)H] activity
+          term:
+            id: GO:0004489
+            label: methylenetetrahydrofolate reductase [NAD(P)H] activity
+          substrates:
+          - preferred_term: 5,10-methylenetetrahydrofolate
+          - preferred_term: NAD(P)H
+          products:
+          - preferred_term: 5-methyltetrahydrofolate
+          - preferred_term: NAD(P)+
+  - order: 7
+    optional: true
+    role: regulatory effector pools (metabolite endpoints for regulation edges)
+    node:
+      id: regulatory_effectors
+      label: Regulatory effector pools
+      module_type: MODULE
+      parts:
+      - role: methyl-donor effector
+        node:
+          id: amet_pool
+          label: S-adenosyl-L-methionine (SAM) pool
+          concepts:
+          - preferred_term: S-adenosyl-L-methionine
+            term:
+              id: CHEBI:15414
+              label: S-adenosyl-L-methionine
+            description: Master regulatory effector of the cycle; signals methyl-donor sufficiency.
+      - role: demethylated-donor effector
+        node:
+          id: ahcys_pool
+          label: S-adenosyl-L-homocysteine (SAH) pool
+          concepts:
+          - preferred_term: S-adenosyl-L-homocysteine
+            term:
+              id: CHEBI:16680
+              label: S-adenosyl-L-homocysteine
+            description: Pan-methyltransferase product inhibitor; signals methyl-donor depletion.
+      - role: folate effector
+        node:
+          id: mlthf_pool
+          label: 5,10-methylenetetrahydrofolate pool
+          concepts:
+          - preferred_term: 5,10-methylenetetrahydrofolate
+            term:
+              id: CHEBI:1989
+              label: (6R)-5,10-methylenetetrahydrofolic acid
+            description: Folate one-carbon node; allosteric inhibitor of GNMT in the model.
+      - role: amino-acid effector
+        node:
+          id: met_pool
+          label: L-methionine pool
+          concepts:
+          - preferred_term: L-methionine
+            term:
+              id: CHEBI:16643
+              label: L-methionine
+            description: Substrate that feed-forward activates MAT-III.
+  connections:
+  - source: mat1_activity
+    target: meth_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: SAM produced by methionine adenosyltransferase is the methyl donor for transmethylation.
+  - source: mat3_activity
+    target: meth_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: SAM produced by methionine adenosyltransferase is the methyl donor for transmethylation.
+  - source: mat1_activity
+    target: gnmt_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: SAM is also consumed by glycine N-methyltransferase (overflow disposal).
+  - source: mat3_activity
+    target: gnmt_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: SAM is also consumed by glycine N-methyltransferase (overflow disposal).
+  - source: mat_single_chain_activity
+    target: meth_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: SAM made by MAT2A/MetK/SAM1-type synthetases is the methyl donor for transmethylation.
+  - source: meth_step
+    target: ahc_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: Transmethylation produces SAH, the substrate of adenosylhomocysteinase.
+  - source: gnmt_step
+    target: ahc_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: GNMT produces SAH, the substrate of adenosylhomocysteinase.
+  - source: ahc_step
+    target: homocysteine_fate
+    connection_type: PROVIDES_INPUT_FOR
+    description: SAH hydrolysis yields homocysteine, the branch-point metabolite.
+  - source: ms_route
+    target: metat_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: Folate-dependent remethylation regenerates methionine, closing the cycle.
+  - source: mete_route
+    target: metat_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: Cobalamin-independent remethylation (MetE/MET6) regenerates methionine, closing the cycle.
+  - source: bhmt_route
+    target: metat_step
+    connection_type: PROVIDES_INPUT_FOR
+    description: Betaine-dependent remethylation regenerates methionine, closing the cycle.
+  - source: mthfr_step
+    target: ms_route
+    connection_type: PROVIDES_INPUT_FOR
+    description: MTHFR supplies 5-methyltetrahydrofolate consumed by methionine synthase.
+  - source: mthfr_step
+    target: mete_route
+    connection_type: PROVIDES_INPUT_FOR
+    description: MTHFR supplies the 5-methyltetrahydrofolate that, after polyglutamylation, is the methyl
+      donor for MetE-type methionine synthase.
+  - source: amet_pool
+    target: mat3_activity
+    connection_type: POSITIVELY_REGULATES
+    predicate:
+      preferred_term: allosteric activation
+      term:
+        id: SBO:0000636
+        label: allosteric activator
+    description: SAM allosterically activates MAT-III (feed-forward). Contrast with MAT-I, which SAM competitively
+      inhibits - same reaction, opposite isozyme logic.
+  - source: met_pool
+    target: mat3_activity
+    connection_type: POSITIVELY_REGULATES
+    predicate:
+      preferred_term: allosteric activation
+      term:
+        id: SBO:0000636
+        label: allosteric activator
+    description: Methionine feed-forward activates MAT-III.
+  - source: amet_pool
+    target: gnmt_activity
+    connection_type: POSITIVELY_REGULATES
+    predicate:
+      preferred_term: allosteric activation
+      term:
+        id: SBO:0000636
+        label: allosteric activator
+    description: SAM allosterically activates GNMT, opening the SAM overflow valve when methyl donor is
+      in excess.
+  - source: mlthf_pool
+    target: gnmt_activity
+    connection_type: NEGATIVELY_REGULATES
+    predicate:
+      preferred_term: allosteric inhibition
+      term:
+        id: SBO:0000639
+        label: allosteric inhibitor
+    description: 5,10-methylenetetrahydrofolate allosterically inhibits GNMT, linking folate status to
+      SAM disposal.
+  - source: amet_pool
+    target: cbs_activity
+    connection_type: POSITIVELY_REGULATES
+    predicate:
+      preferred_term: allosteric activation
+      term:
+        id: SBO:0000636
+        label: allosteric activator
+    description: SAM allosterically activates CBS, diverting homocysteine to transsulfuration when methyl
+      donor is abundant.
+  - source: amet_pool
+    target: mthfr_activity
+    connection_type: NEGATIVELY_REGULATES
+    predicate:
+      preferred_term: allosteric inhibition
+      term:
+        id: SBO:0000639
+        label: allosteric inhibitor
+    description: SAM allosterically inhibits MTHFR, throttling folate-dependent remethylation when SAM
+      is high.
+  - source: ahcys_pool
+    target: mthfr_activity
+    connection_type: POSITIVELY_REGULATES
+    predicate:
+      preferred_term: allosteric activation
+      term:
+        id: SBO:0000636
+        label: allosteric activator
+    description: SAH allosterically activates MTHFR, restoring remethylation flux when the methylation
+      index falls.
+  - source: amet_pool
+    target: mat1_activity
+    connection_type: NEGATIVELY_REGULATES
+    predicate:
+      preferred_term: competitive inhibition
+      term:
+        id: SBO:0000206
+        label: competitive inhibitor
+    description: SAM competitively (product-feedback) inhibits MAT-I - opposite sign to its allosteric
+      activation of MAT-III.
+  - source: ahcys_pool
+    target: meth_activity
+    connection_type: NEGATIVELY_REGULATES
+    predicate:
+      preferred_term: competitive inhibition
+      term:
+        id: SBO:0000206
+        label: competitive inhibitor
+    description: SAH competitively inhibits bulk transmethylation (classic product inhibition / methylation
+      index).
+  - source: ahcys_pool
+    target: gnmt_activity
+    connection_type: NEGATIVELY_REGULATES
+    predicate:
+      preferred_term: competitive inhibition
+      term:
+        id: SBO:0000206
+        label: competitive inhibitor
+    description: SAH competitively inhibits GNMT.
+executable_models:
+- id: maud_methionine_cycle
+  title: Maud kinetic model of the methionine cycle (biosustain)
+  model_type: KINETIC
+  derivation: EXTERNAL
+  description: Bayesian kinetic model of the methionine cycle from the biosustain Maud project. Only its
+    regulation tables (allostery, competitive inhibition) are ingested, as evidence for this module's
+    regulatory connections through a reviewed id-mapping; stoichiometry, kinetics and priors are not used.
+    Compare with ai-gene-review compare-module-regulation.
+  files:
+  - models/methionine/methionine_cycle.regulation.toml
+  - models/methionine/maud_methionine_mapping.yaml

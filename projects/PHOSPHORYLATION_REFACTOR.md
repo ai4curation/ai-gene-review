@@ -14,9 +14,17 @@ manifest:
   artifacts:
     - href: https://claude.ai/artifact/FZZCXiuP5Hpq5kY7s6nMFh
       title: Project brief
+index_group: CROSS_CUTTING
 ---
 
 # Phosphorylation Annotation Refactor Project
+
+**Interactive demo shortlist (2026-09-28):** [48 unreviewed candidates](PHOSPHORYLATION_REFACTOR/demo/README.md)
+— 31 mouse, 13 rat, 2 fly, and 2 zebrafish — with current positive
+`involved_in` rows, verified identifiers, per-gene triage rationales, and a
+script to recheck annotation and review status. Human hits from this screen
+were already reviewed or were kinase/complex false positives. These are
+candidates for review, not completed curation decisions.
 
 **Bottom line:** GO often annotates proteins to "protein phosphorylation"
 (GO:0006468) and its children when they are the substrate, regulator or even
@@ -24,16 +32,18 @@ the opposite enzyme of a kinase. We queried nine model organism databases for
 genes carrying a phosphorylation process term but no protein kinase activity
 (GO:0004672), then reviewed every flagged row in the mouse and human sets
 gene by gene. The repo now holds reviews for 60 of these genes (15 mouse, 45
-human) covering 68 phosphorylation-branch rows: 34 REMOVE, 26 MODIFY (mostly
+human) covering 68 phosphorylation-branch rows: 36 REMOVE, 26 MODIFY (mostly
 to GO:0045859 regulation of protein kinase activity or a substrate-specific
-term), 4 UNDECIDED, 3 MARK_AS_OVER_ANNOTATED and 1 ACCEPT.
+term), 2 UNDECIDED, 3 MARK_AS_OVER_ANNOTATED and 1 ACCEPT.
 The errors fall into a small taxonomy: substrates annotated as enzymes,
 ligands and cyclins that only regulate a kinase, lipid and sugar kinases on the
 protein term, and phosphatases annotated to the reaction they reverse. SGD,
 PomBase and WormBase had no such rows; the human and mouse sets had the most,
 and RGD shows the same errors copied in by ISS. The per-gene status lists
-below predate some later edits: in the YAMLs Ang2 and BIRC6 are now UNDECIDED,
-ADM2 is REMOVE, and Egf, Ednra and Drd1 are MARK_AS_OVER_ANNOTATED. The fly,
+below predate some later edits: in the YAMLs Ang2 is REMOVE (full text of
+both cited angiotensin II papers confirms the Ang2/AngII symbol confusion),
+Ccne1's PMID:12124778 row and BIRC6 remain UNDECIDED because their full texts
+are inaccessible, ADM2 is REMOVE, and Egf, Ednra and Drd1 are MARK_AS_OVER_ANNOTATED. The fly,
 zebrafish, Arabidopsis and rat findings are
 query-level recommendations with no gene reviews behind them.
 
@@ -808,8 +818,7 @@ annotated to phosphorylation. These genes are SUBSTRATES of kinases, not enzymes
    - Annotation: GO:0006468 "protein phosphorylation" (TAS, PMID:3420405)
    - LIPE is a lipase (EC 3.1.1.79) - NOT a kinase
    - Paper title: "Hormone-sensitive lipase: sequence, expression, and chromosomal localization"
-   - PMID:3420405: "Hormone-sensitive lipase...is acutely controlled through reversible
-     phosphorylation by catecholamines and insulin"
+   - PMID:3420405: [source: PMID:3420405 "Hormone-sensitive lipase...is acutely controlled through reversible phosphorylation by catecholamines and insulin"]
    - "The activity-controlling phosphorylation site was localized to Ser563"
    - LIPE is the SUBSTRATE of PKA/AMPK phosphorylation that regulates its lipase activity
    - Action: **REMOVE**
@@ -840,14 +849,14 @@ All 3 adapter/scaffold proteins reviewed:
 1. **ABI2** (Q9NYB9) - Abl interactor 2
    - Annotation: GO:0018108 "peptidyl-tyrosine phosphorylation" (IDA, PMID:17101133)
    - ABI2 is an Abl interactor that PROMOTES c-Abl kinase-mediated phosphorylation
-   - PMID:17101133: "Abi-2... promoted the c-Abl-mediated phosphorylation of Mena"
+   - PMID:17101133: [source: PMID:17101133 "Abi-2... promoted the c-Abl-mediated phosphorylation of Mena"]
    - c-Abl is the kinase, ABI2 is the regulator/adapter
    - Action: **MODIFY** → GO:0045859
 
 2. **ABI3** (Q9P2A4) - ABI gene family member 3 (NESH)
    - Annotation: GO:0018108 "peptidyl-tyrosine phosphorylation" (IDA, PMID:17101133, **NEGATED**)
    - This is a CORRECT NEGATIVE annotation
-   - PMID:17101133: "NESH (Abi-3) had no such effect" on promoting phosphorylation
+   - PMID:17101133: [source: PMID:17101133 "NESH (Abi-3) had no such effect"] on promoting phosphorylation
    - Unlike Abi-1/2, NESH does NOT promote c-Abl-mediated phosphorylation
    - Action: **ACCEPT** (correct negative annotation)
 
@@ -886,8 +895,7 @@ SUBSTRATE of phosphorylation (is phosphorylated BY kinases), not the enzyme:
 3. **ERG** (P11308) - Transcriptional regulator ERG
    - Annotation: GO:0006468 "protein phosphorylation" (TAS, PMID:8502479)
    - ERG is an ETS family transcription factor that is PHOSPHORYLATED by PKC
-   - PMID:8502479: "ERG-2 is a nuclear phosphoprotein" and "phosphorylated by
-     activation of protein kinase C" - ERG is substrate
+   - PMID:8502479: "ERG-2 is a nuclear phosphoprotein" and [source: PMID:8502479 "phosphorylated by activation of protein kinase C"] - ERG is substrate
    - Action: **REMOVE**
 
 4. **RUNX3** (Q13761) - Runt-related transcription factor 3
@@ -929,8 +937,7 @@ should be MODIFY → GO:0042531 "positive regulation of tyrosine phosphorylation
 
 3. **IFNL4** (K9M1U5) - Interferon lambda-4
    - Annotation: GO:0007260 "tyrosine phosphorylation of STAT protein" (IDA, PMID:23291588)
-   - PMID:23291588: "Transient overexpression of IFNL4 in a hepatoma cell line induced STAT1
-     and STAT2 phosphorylation" - interferon triggers downstream kinases
+   - PMID:23291588: [source: PMID:23291588 "Transient overexpression of IFNL4 in a hepatoma cell line induced STAT1 and STAT2 phosphorylation"] - interferon triggers downstream kinases
    - IFNL4 is a secreted type III interferon (cytokine) with no kinase activity
    - Action: **MODIFY** → GO:0042531
 
@@ -949,8 +956,7 @@ PHOSPHORYLATION (the opposite reaction they catalyze).
    - Annotation: GO:0006468 "protein phosphorylation" (IDA, PMID:17332740)
    - **CRITICAL ERROR**: CDC25B is EC 3.1.3.48 (protein tyrosine phosphatase)
    - UniProt: "Directly dephosphorylates CDK1 and stimulates its kinase activity"
-   - PMID:17332740: describes CDC25B as "the phosphatase required for activation of
-     mitotic cyclin/Cdk1 complexes"
+   - PMID:17332740: describes CDC25B as [source: PMID:17332740 "the phosphatase required for activation of mitotic cyclin/Cdk1 complexes"]
    - Action: **REMOVE** (phosphatase, not kinase)
 
 2. **PPP3CB** (P16298) - Calcineurin A subunit beta
@@ -1053,7 +1059,7 @@ All 5 genes reviewed. 4 are over-annotations (MODIFY), 1 is a misannotation (REM
    - Annotations: GO:0006468 "protein phosphorylation" (IDA PMID:28096417, IMP PMID:25313067)
    - **CRITICAL ERROR**: Both PMIDs are about **Angiotensin II** (AngII), NOT Angiogenin-2!
      - PMID:25313067: "Angiotensin II signaling via protein kinase C phosphorylates Kelch-like 3"
-     - PMID:28096417: "Phosphorylation by PKC and PKA regulate...WNK4"
+     - PMID:28096417: [source: PMID:28096417 "Phosphorylation by PKC and PKA regulate...WNK4"]
    - These papers describe how the hormone Angiotensin II activates PKC/PKA
    - Ang2 (Angiogenin-2) is a RIBONUCLEASE (EC 3.1.27.-) with no involvement in angiotensin signaling
    - Gene symbol confusion: Ang2 vs AngII

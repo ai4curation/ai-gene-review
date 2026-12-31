@@ -9,19 +9,19 @@
 ## Core physiological role: MAAI, step 5 of Phe/Tyr catabolism
 - Catalyzes cis-trans isomerization of 4-maleylacetoacetate -> 4-fumarylacetoacetate,
   the penultimate step of tyrosine/phenylalanine degradation (glutathione-dependent).
-- [PMID:9417084 "characterize at the cDNA level the human gene for maleylacetoacetate isomerase (MAAI, EC 5.2.1.2), the only as yet unidentified structural gene of the phenylalanine catabolic pathway"] — human homologue of A. nidulans maiA; MAAI activity when expressed in E. coli.
-- [PMID:10373324 "The gene for maleylacetoacetate isomerase (MAAI) (EC 5.2.1.2) was the last gene in the mammalian phenylalanine/tyrosine catabolic pathway to be cloned"] — gene expressed ubiquitously though pathway restricted to liver/kidney; "suggests a possible second role."
+- [source: PMID:9417084 "characterize at the cDNA level the human gene for maleylacetoacetate isomerase (MAAI, EC 5.2.1.2), the only as yet unidentified structural gene of the phenylalanine catabolic pathway"] — human homologue of A. nidulans maiA; MAAI activity when expressed in E. coli.
+- [source: PMID:10373324 "The gene for maleylacetoacetate isomerase (MAAI) (EC 5.2.1.2) was the last gene in the mammalian phenylalanine/tyrosine catabolic pathway to be cloned"] — gene expressed ubiquitously though pathway restricted to liver/kidney; "suggests a possible second role."
 - UniProt PATHWAY: "L-phenylalanine degradation; acetoacetate and fumarate from L-phenylalanine: step 5/6." UniProt KW: Tyrosine catabolism, Phenylalanine catabolism.
 - UniProt DR includes GO:0006572 L-tyrosine catabolic process (IEA UniProtKB-KW) and Reactome R-HSA-8963684 Tyrosine catabolism.
 
 ## GST / xenobiotic role
-- [PMID:9396740 "Recombinant human GSTZ1-1 ... minimal glutathione-conjugating activity with ethacrynic acid and 7-chloro-4-nitrobenz-2-oxa-1,3-diazole. Although low in comparison with other GSTs, GSTZ1-1 has glutathione peroxidase activity with t-butyl and cumene hydroperoxides."] — defines Zeta class GST; low GST + low GPx activity.
+- [source: PMID:9396740 "a dimer composed of 24.2 kDa subunits and has minimal glutathione-conjugating activity with ethacrynic acid and 7-chloro-4-nitrobenz-2-oxa-1, 3-diazole. Although low in comparison with other GSTs, GSTZ1-1 has glutathione peroxidase activity with t-butyl and cumene hydroperoxides."] — defines Zeta class GST; low GST + low GPx activity.
 - [PMID:10739172] — functional polymorphism (GSTZ1*A K32/R42 vs variants); GSTZ1a-1a has 3.6-fold higher DCA activity. UniProt FUNCTION cites this for both catalytic activities and DCA oxygenation.
 - Crystal structure with GSH [PMID:11327815] "molecular basis for its remarkable catalytic promiscuity"; homodimer.
 
 ## Dichloroacetate (DCA) biotransformation — clinically important
 - GSTZ1 dehalogenates/biotransforms DCA to glyoxylate; DCA inactivates GSTZ1 (mechanism-based) -> reduced clearance on repeat dosing.
-- [PMID:20884751 "Repeated doses of DCA result in reduced drug clearance, probably through inhibition of glutathione transferase zeta1 (GSTZ1), a cytosolic enzyme that converts DCA to glyoxylate"; "the mitochondrion is a novel site of DCA biotransformation catalyzed by GSTZ1, an enzyme colocalized in cytosol and mitochondrial matrix"].
+- [source: PMID:20884751 "Repeated doses of DCA result in reduced drug clearance, probably through inhibition of glutathione transferase zeta1 (GSTZ1), a cytosolic enzyme that converts DCA to glyoxylate"] [source: PMID:20884751 "the mitochondrion is a novel site of DCA biotransformation catalyzed by GSTZ1, an enzyme colocalized in cytosol and mitochondrial matrix"].
 - Original DCA oxygenation report: PMID:9531472 (not cached) "Glutathione transferase zeta catalyses the oxygenation of the carcinogen dichloroacetic acid to glyoxylic acid."
 
 ## Localization
@@ -51,3 +51,26 @@
 - CC mitochondrion / mitochondrial matrix (IBA, IDA, HTP, TAS, ISS): real secondary loc -> KEEP_AS_NON_CORE.
 - protein binding / identical protein binding (IPI HuRI/SH3): uninformative -> MARK_AS_OVER_ANNOTATED.
 - protein homodimerization activity (IPI PMID:10739172): genuine homodimer -> KEEP_AS_NON_CORE.
+
+## 2026-10-24 re-review (status COMPLETE)
+
+- Both bare GO:0005515 rows (SH3 peptide array; HuRI) are now REMOVE under the
+  protein-binding policy. Neither paper supports a more informative term; the homodimer
+  is already captured by GO:0042802/GO:0042803.
+- Glutathione transferase activity (all four rows) and cellular detoxification (IDA)
+  are now ACCEPT, as the second core function. That function is the
+  glutathione-dependent dehalogenation of dichloroacetate, directly assayed
+  [PMID:10739172] and localized to the cytosol and mitochondrial matrix [PMID:20884751].
+  Activity toward classical CDNB-type substrates stays noted as minimal [PMID:9396740].
+- Cytoplasm is now MODIFY -> cytosol. Catalytic activity and aromatic amino acid
+  metabolic process are now TOO_GENERAL.
+- Weak title-fragment quotes were replaced with curated UniProt statements (MAAI
+  reaction with ECO:0000269; GSH cofactor note; homodimer from PubMed:11327815) and with
+  PAINT rows.
+
+## 2026-11-01 review follow-up (PR 5356)
+
+- GO:1902000 homogentisate catabolic process is now asserted uniformly for all nine
+  homogentisate-pathway exemplars (KT2440 hmgA/hmgC/hmgB, human HGD/GSTZ1/FAH,
+  A. nidulans hmgA/maiA/fahA), as NEW where GOA lacks it: each enzyme performs one of
+  the three catalytic steps of homogentisate breakdown.

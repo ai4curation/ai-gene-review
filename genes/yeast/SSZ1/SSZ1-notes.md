@@ -39,17 +39,13 @@
   directly localizes Jjj1/Zuo1 and discusses Ssb nuclear cycling, whereas its only
   Ssz1-specific result is 27S rRNA precursor accumulation in an SSZ1 deletion.
   That phenotype supports GO:0006364 rRNA processing, not `is_active_in nucleus`.
-  [PMID:20368619 "When compared with WT cells, we observed a strong accumulation
-  of the 27S rRNA precursor in Δjjj1 and Δzuo1 strains as well as in Δssz1 and
-  Δssb1/2"]
+  [source: PMID:20368619 "When compared with WT cells, we observed a strong accumulation of the 27S rRNA precursor in Δjjj1 and Δzuo1 strains as well as in Δssz1 and Δssb1/2"]
 - Retained the refolding IBA as `MARK_AS_OVER_ANNOTATED`. Its supported related
   biology is already represented by two accepted GO:0051083 de novo
   cotranslational-folding rows, so a redundant MODIFY replacement would weaken
   the explicit record of the canonical-Hsp70 transfer error.
 - Added a NEW GO:0022626 `cytosolic ribosome` annotation and the same location to
-  `core_functions`, directly supported by the original RAC study. [PMID:11274393
-  "Zuotin and Ssz1p form a ribosome-associated complex (RAC) that is bound to the
-  ribosome via the zuotin subunit."]
+  `core_functions`, directly supported by the original RAC study. [source: PMID:11274393 "Zuotin and Ssz1p form a ribosome-associated complex (RAC) that is bound to the ribosome via the zuotin subunit."]
 - RAC membership is captured explicitly in the core-function description and
   evidence, but no `in_complex` GO identifier was asserted: the review found no
   RAC-specific GO cellular-component term, and using generic `ribosome` as a

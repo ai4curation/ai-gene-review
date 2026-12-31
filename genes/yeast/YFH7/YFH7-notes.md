@@ -19,14 +19,14 @@ completed, reproducible bioinformatics analysis in `YFH7-bioinformatics/RESULTS.
 ### Enzyme / fold identity (well established, experimental + structural)
 - YFH7 is an **ATP-dependent kinase** of the P-loop NTPase superfamily. The 2008 crystal
   structure paper solved the fold and did enzymology:
-  [PMID:18004758 "Structural and ligand binding analysis combined with enzymatic assays suggest that YFH7 is an ATP-dependent small molecule kinase with new substrate specificity."]
+  [source: PMID:18004758 "Structural and ligand binding analysis combined with enzymatic assays suggest that YFH7 is an ATP-dependent small molecule kinase with new substrate specificity."]
 - Fold assignment: weak similarity to the **PRK/URK/PANK** (phosphoribulokinase / uridine
   kinase / bacterial pantothenate kinase) subfamily of P-loop kinases, with the
   characteristic core, lid, and NMP(bind) subdomains:
-  [PMID:18004758 "yeast YFH7 is a yeast-specific protein showing weak similarity with the phosphoribulokinase/uridine kinase/bacterial pantothenate kinase (PRK/URK/PANK) subfamily of P-loop containing kinases."]
+  [source: PMID:18004758 "yeast YFH7 is a yeast-specific protein showing weak similarity with the phosphoribulokinase/uridine kinase/bacterial pantothenate kinase (PRK/URK/PANK) subfamily of P-loop containing kinases."]
 - A **~100-residue insertion** distinguishes YFH7 from other family members and forms an
   "additional alpha/beta domain of novel topology":
-  [PMID:18004758 "A large insertion of about 100 residues distinguishes YFH7 from other members of the family."]
+  [source: PMID:18004758 "A large insertion of about 100 residues distinguishes YFH7 from other members of the family."]
 - Measured biophysical parameter: **KM = 1178 µM for ATP** (UniProt BIOPHYSICOCHEMICAL
   PROPERTIES, ECO:0000269|PubMed:18004758). This anchors the IDA ATP-turnover annotation.
 
@@ -72,7 +72,7 @@ completed, reproducible bioinformatics analysis in `YFH7-bioinformatics/RESULTS.
 - **The physiological substrate / phosphoacceptor of YFH7 is unknown.** The crystallographers
   could only conclude "**new substrate specificity**" — i.e. it is a small-molecule kinase
   but they could not identify what it phosphorylates:
-  [PMID:18004758 "...an ATP-dependent small molecule kinase with new substrate specificity."]
+  [source: PMID:18004758 "...an ATP-dependent small molecule kinase with new substrate specificity."]
   No substrate has been identified since from sequence, structure, or the bioinformatics
   analysis here.
 - **The pathway / biological process** in which YFH7 acts is undefined. The ER-biogenesis
@@ -96,12 +96,12 @@ completed, reproducible bioinformatics analysis in `YFH7-bioinformatics/RESULTS.
   for a soluble P-loop kinase; not core to function.
 - GO:0005575 cellular_component (ND) — this is the root "no data" placeholder. KEEP_AS_NON_CORE
   (it is the standard ND stub; nothing to remove, adds no information).
-- ATP binding (GO:0005524) is present in UniProt DR (IEA UniProtKB-KW) but NOT in the GOA TSV
-  rows. Final decision: add it explicitly as an `existing_annotation` with `action: NEW`
-  (original_reference_id GO_REF:0000043, the UniProt-keyword mapping reference) AND include it
-  in `core_functions`. Rationale: it is a genuine UniProt annotation and the mechanistic basis
-  (Walker A P-loop) of the accepted kinase/ATP-hydrolysis activities, so recording it as a NEW
-  annotation makes the provenance explicit rather than leaving it only in core_functions.
+- ATP binding (GO:0005524) was present in the 2026-06 UniProt DR xrefs as an IEA
+  UniProtKB-KW annotation but absent from the GOA TSV. UniProt entry version 155 no longer
+  exposes this GO xref, so the old proposed `NEW` ATP-binding row should not be carried
+  forward: the Walker A P-loop is mechanistically important evidence for `GO:0016301` and
+  `GO:0016887`, but current GOA/UniProt are not asserting a standalone ATP-binding
+  molecular function.
 
 ## 2026-09-29 IBA re-review
 
@@ -126,3 +126,20 @@ a newer functional publication. The 2008 crystal-structure/enzymology paper
 (PMID:18004758) remains the only YFH7-specific mechanistic paper found in
 PubMed, and the ER-biogenesis and petite-frequency papers remain screen-level
 phenotype context rather than substrate evidence.
+
+## 2026-10-01 current GOA refresh
+
+- Forced a fresh GOA/UniProt pull for YFH7. QuickGO still returns five live rows: the
+  `PTHR10285` cytoplasm IBA, one cellular-component ND root, kinase activity and
+  phosphorylation ISS rows from the Gueguen-Chaignon structure/enzymology paper, and the
+  IDA ATP hydrolysis row from the same paper.
+- Copied the current GOA `WITH/FROM` values into `supporting_entities` for the IBA and
+  two ISS rows. The IBA row still resolves to `PANTHER:PTN000032154`; the PAINT cache
+  still places only a broad cytoplasm assertion there, so the existing `NO_FAILURE_CORE`
+  propagation review remains appropriate.
+- Updated the UniProt cache to entry version 155. UniProt no longer lists its previous
+  `GO:0005737` IBA or `GO:0005524` keyword-derived ATP-binding xrefs, matching QuickGO's
+  absence of a live ATP-binding row; the prior ATP-binding `NEW` proposal was therefore
+  removed as stale and redundant with kinase/ATP hydrolysis activity.
+- Searched again for recent direct YFH7/YFR007W/AIM12/P43591 literature. No newer paper
+  assigning the physiological phosphoacceptor or pathway was found.

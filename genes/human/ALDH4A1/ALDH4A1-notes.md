@@ -12,32 +12,24 @@ oxidation of L-glutamate-5-semialdehyde (glutamate gamma-semialdehyde, GSA,
 in spontaneous equilibrium with its cyclic tautomer delta-1-pyrroline-5-carboxylate,
 P5C) to L-glutamate, using NAD+.
 
-- EC 1.2.1.88 [file:human/ALDH4A1/ALDH4A1-uniprot.txt "EC=1.2.1.88"].
-- Reaction [file:human/ALDH4A1/ALDH4A1-uniprot.txt
-  "Reaction=L-glutamate 5-semialdehyde + NAD(+) + H2O = L-glutamate + NADH"].
-- Function statement [file:human/ALDH4A1/ALDH4A1-uniprot.txt
-  "Irreversible conversion of delta-1-pyrroline-5-carboxylate"] "(P5C), derived
+- EC 1.2.1.88 [source: file:human/ALDH4A1/ALDH4A1-uniprot.txt "EC=1.2.1.88"].
+- Reaction [source: file:human/ALDH4A1/ALDH4A1-uniprot.txt "Reaction=L-glutamate 5-semialdehyde + NAD(+) + H2O = L-glutamate + NADH"].
+- Function statement [source: file:human/ALDH4A1/ALDH4A1-uniprot.txt "Irreversible conversion of delta-1-pyrroline-5-carboxylate"] "(P5C), derived
   either from proline or ornithine, to glutamate. This is a necessary step in the
   pathway interconnecting the urea and tricarboxylic acid cycles."
-- Pathway [file:human/ALDH4A1/ALDH4A1-uniprot.txt
-  "Amino-acid degradation; L-proline degradation into L-"] "glutamate;
+- Pathway [source: file:human/ALDH4A1/ALDH4A1-uniprot.txt "Amino-acid degradation; L-proline degradation into L-"] "glutamate;
   L-glutamate from L-proline: step 2/2."
-- Location [file:human/ALDH4A1/ALDH4A1-uniprot.txt "Mitochondrion matrix."].
-- Homodimer [file:human/ALDH4A1/ALDH4A1-uniprot.txt "Homodimer."].
+- Location [source: file:human/ALDH4A1/ALDH4A1-uniprot.txt "Mitochondrion matrix."].
+- Homodimer [source: file:human/ALDH4A1/ALDH4A1-uniprot.txt "Homodimer."].
 
 The substrate P5C/GSA is generated from proline by proline dehydrogenase (PRODH),
 and from ornithine by ornithine aminotransferase; thus P5CDH sits at the node
 interconnecting the urea and TCA cycles (glutamate is fed into central metabolism)
-[PMID:22516612 "GSA is the hydrolysis product of Δ1-pyrroline-5-carboxylate (P5C),
-which is generated from proline by proline dehydrogenase (PRODH)"; "GSA is also
-produced from ornithine by ornithine aminotransferase"].
+[source: PMID:22516612 "GSA is the hydrolysis product of Δ1-pyrroline-5-carboxylate (P5C), which is generated from proline by proline dehydrogenase (PRODH)"] [source: PMID:22516612 "GSA is also produced from ornithine by ornithine aminotransferase"].
 
 Cloning/characterization: two full-length human P5CDh cDNAs encode a 563-residue
 protein; expression in P5CDh-deficient yeast confers P5CDH activity and growth on
-proline [PMID:8621661 "a mitochondrial matrix NAD(+)-dependent dehydrogenase,
-catalyzes the second step of the proline degradation pathway"; "Both conferred
-measurable P5CDh activity and the ability to grow on proline as a sole nitrogen
-source"]. (Note: this 1996 paper used the older EC 1.5.1.12; current EC is 1.2.1.88.)
+proline [source: PMID:8621661 "a mitochondrial matrix NAD(+)-dependent dehydrogenase, catalyzes the second step of the proline degradation pathway"] [source: PMID:8621661 "Both conferred measurable P5CDh activity and the ability to grow on proline as a sole nitrogen source"]. (Note: this 1996 paper used the older EC 1.5.1.12; current EC is 1.2.1.88.)
 
 ## Dual substrate specificity: hydroxyproline catabolism
 
@@ -46,8 +38,7 @@ By analogy to proline, trans-4-hydroxy-L-proline is oxidized to
 1-pyrroline-3-hydroxy-5-carboxylate (3OH-P5C) by hydroxyproline oxidase; the
 nonenzymatic hydrolysis product 4-hydroxyglutamate semialdehyde (OH-GSA) is then
 oxidized by P5CDH to 4-erythro-hydroxy-L-glutamate (OH-Glu)
-[PMID:22516612 "P5CDH is also the second enzyme of hydroxyproline catabolism in
-humans"; "which is oxidized to 4-erythro-hydroxy-L-glutamate (OH-Glu) by P5CDH"].
+[source: PMID:22516612 "P5CDH is also the second enzyme of hydroxyproline catabolism in humans"] [source: PMID:22516612 "which is oxidized to 4-erythro-hydroxy-L-glutamate (OH-Glu) by P5CDH"].
 The GO term GO:0003842 explicitly covers this dual activity ("The activity can also
 oxidize other 1-pyrrolines, e.g. oxidation of 3-hydroxy-1-pyrroline-5-carboxylate to
 4-hydroxyglutamate") per its OLS definition.
@@ -55,9 +46,7 @@ oxidize other 1-pyrrolines, e.g. oxidation of 3-hydroxy-1-pyrroline-5-carboxylat
 PMID:21998747 (Riedel et al. 2011) is primarily about HOGA1 (4-hydroxy-2-oxoglutarate
 aldolase), the terminal enzyme of the 4-Hyp pathway, but its Figure 1 / pathway
 description places 1P5CDH as the second of four mitochondrial 4-Hyp-degrading enzymes
-[PMID:21998747 "the step-wise action of four mitochondrial enzymes: hydroxyproline
-oxidase (HPOX), Δ1-pyrroline-5-carboxylate dehydrogenase (1P5CDH), aspartate
-aminotransferase (AspAT), and 4-hydroxy-2-oxoglutarate aldolase (HOGA"]. This supports
+[source: PMID:21998747 "the step-wise action of four mitochondrial enzymes: hydroxyproline oxidase (HPOX), Δ1-pyrroline-5-carboxylate dehydrogenase (1P5CDH), aspartate aminotransferase (AspAT), and 4-hydroxy-2-oxoglutarate aldolase (HOGA"]. This supports
 GO:0019470 (trans-4-hydroxy-L-proline catabolic process) TAS for ALDH4A1.
 
 ## Structure and mechanism
@@ -66,9 +55,7 @@ First human P5CDH crystal structure solved by Srivastava et al. 2012 (PMID:22516
 Classic ALDH fold: N-terminal NAD+-binding (Rossmann-like) domain, C-terminal
 catalytic domain furnishing the essential cysteine nucleophile Cys348 and
 substrate-binding Ser349, plus an oligomerization domain. Homodimer (domain-swapped),
-~122 kDa in solution [PMID:22516612 "This domain furnishes the essential cysteine
-nucleophile (Cys348) and several residues that bind GSA, including Ser349";
-"The molar mass is estimated to be 122 kDa"]. Kinetics: Km(NAD+)=100 uM,
+~122 kDa in solution [source: PMID:22516612 "This domain furnishes the essential cysteine nucleophile (Cys348) and several residues that bind GSA, including Ser349"] [source: PMID:22516612 "The molar mass is estimated to be 122 kDa"]. Kinetics: Km(NAD+)=100 uM,
 Km(L-P5C)=32 uM, kcat=10 s-1 for wild-type HsP5CDH.
 
 Mechanism (general ALDH): nucleophilic attack by conserved Cys on the aldehyde C to
@@ -78,19 +65,16 @@ NADH, then hydrolysis to the carboxylic acid product.
 ## Disease: type II hyperprolinemia (HYRPRO2)
 
 Autosomal recessive; deficiency of P5CDH causes accumulation of P5C and proline
-[file:human/ALDH4A1/ALDH4A1-uniprot.txt "Hyperprolinemia 2 (HYRPRO2)"; PMID:22516612
-"Type II hyperprolinemia is an autosomal recessive disorder caused by a deficiency
-in Δ(1)-pyrroline-5-carboxylate dehydrogenase (P5CDH; also known as ALDH4A1)"].
+[source: file:human/ALDH4A1/ALDH4A1-uniprot.txt "Hyperprolinemia 2 (HYRPRO2)"] [source: PMID:22516612 "Type II hyperprolinemia is an autosomal recessive disorder caused by a deficiency in Δ(1)-pyrroline-5-carboxylate dehydrogenase (P5CDH; also known as ALDH4A1)"].
 The disease mutation S352L abolishes catalytic activity and eliminates NAD+ binding
-by inducing an ~8 Å rearrangement of the catalytic loop [PMID:22516612 "Mutation of
-Ser352 to Leu is shown to abolish catalytic activity and eliminate NAD(+) binding"].
+by inducing an ~8 Å rearrangement of the catalytic loop [source: PMID:22516612 "Mutation of Ser352 to Leu is shown to abolish catalytic activity and eliminate NAD(+) binding"].
 S352L and variant P16L were originally reported by Geraghty et al. 1998
 (PubMed:9700195; not in local publications cache).
 
 ## Localization evidence
 
 - Mitochondrion matrix (UniProt subcellular location, and TAS from Reactome + Hu 1996)
-  [file:human/ALDH4A1/ALDH4A1-uniprot.txt "Mitochondrion matrix."].
+  [source: file:human/ALDH4A1/ALDH4A1-uniprot.txt "Mitochondrion matrix."].
 - Mitochondrion IDA from HPA (immunofluorescence, GO_REF:0000052).
 - Mitochondrion HTP from PMID:34800366 (quantitative high-confidence human
   mitochondrial proteome). Abstract-only in cache; consistent with all other evidence.
@@ -104,8 +88,7 @@ authoritative location.
 - protein binding (GO:0005515), IPI PMID:32814053 with UniProtKB:Q09028 (RBBP4).
   PMID:32814053 is a large-scale Y2H neurodegenerative-disease interactome map
   (abstract-only in cache; does not describe ALDH4A1 specifically). UniProt records the
-  RBBP4 interaction [file:human/ALDH4A1/ALDH4A1-uniprot.txt
-  "P30038; Q09028: RBBP4"]. Bare "protein binding" is uninformative and this is a
+  RBBP4 interaction [source: file:human/ALDH4A1/ALDH4A1-uniprot.txt "P30038; Q09028: RBBP4"]. Bare "protein binding" is uninformative and this is a
   single high-throughput Y2H hit with no known biological role for ALDH4A1; keep as
   non-core.
 
@@ -139,9 +122,7 @@ authoritative location.
 
 Hsu et al. 2025 (Nat Cell Biol) propose that ALDH4A1 is a third, catalysis-independent
 component of the mitochondrial pyruvate carrier
-[PMID:40355545 "Here we show that ALDH4A1, a proline-metabolizing enzyme localized in
-mitochondria, serves as a previously unrecognized MPC component maintaining pyruvate
-mitochondrial import and the TCA cycle independently of its enzymatic activity."].
+[source: PMID:40355545 "Here we show that ALDH4A1, a proline-metabolizing enzyme localized in mitochondria, serves as a previously unrecognized MPC component maintaining pyruvate mitochondrial import and the TCA cycle independently of its enzymatic activity."].
 
 Lines of evidence in that paper:
 
@@ -150,40 +131,26 @@ Lines of evidence in that paper:
 2. Complex formation: co-immunoprecipitation, sequential co-IP and gel filtration are
    reported to show a trimeric ALDH4A1-MPC1-MPC2 species of ~88-100 kDa.
 3. Reconstitution: 14C-pyruvate transport into proteoliposomes
-   [PMID:40355545 "Remarkably, wild-type ALDH4A1 or ALDH4A1(S352L) could markedly enhance
-   pyruvate transport into proteoliposomes by MPC1–MPC2"].
+   [source: PMID:40355545 "Remarkably, wild-type ALDH4A1 or ALDH4A1(S352L) could markedly enhance pyruvate transport into proteoliposomes by MPC1–MPC2"].
 4. Catalysis-independence: S352L is the type II hyperprolinemia substitution that
    abolishes P5C dehydrogenase activity and NAD+ binding (PMID:22516612), and it behaves
    like wild type in the transport assay. Tumour suppression is likewise enzyme-independent
-   [PMID:40355545 "Collectively, our findings suggest that ALDH4A1 displays
-   tumour-suppressive activity in a manner independent of its enzymatic activity."].
-5. Framing [PMID:40355545 "In summary, our study identifies ALDH4A1 as the third component
-   of MPC complex critical for constituting an active MPC trimeric complex consisting of
-   ALDH4A1, MPC1 and MPC2 for mitochondrial pyruvate import for TCA cycle entry in
-   mammalian cells"].
+   [source: PMID:40355545 "Collectively, our findings suggest that ALDH4A1 displays tumour-suppressive activity in a manner independent of its enzymatic activity."].
+5. Framing [source: PMID:40355545 "In summary, our study identifies ALDH4A1 as the third component of MPC complex critical for constituting an active MPC trimeric complex consisting of ALDH4A1, MPC1 and MPC2 for mitochondrial pyruvate import for TCA cycle entry in mammalian cells"].
 
 ### The counter-evidence, weighed carefully
 
 Three independent 2025 cryo-EM analyses of human MPC resolve only MPC1 and MPC2:
 
-- Liang et al., Nature [PMID:40101766 "MPC is a heterodimer consisting of MPC1 and MPC2,
-  with the transmembrane domain adopting pseudo-C2 symmetry."] — six structures across
+- Liang et al., Nature [source: PMID:40101766 "MPC is a heterodimer consisting of MPC1 and MPC2, with the transmembrane domain adopting pseudo-C2 symmetry."] — six structures across
   IMS-open, occluded and matrix-facing states, i.e. a complete alternating-access cycle.
-- He et al., Nature [PMID:40044865 "Our structures show that MPC1 and MPC2 form a
-  heterodimer with the substrate translocation pathway at the center of the dimer
-  interface, defining the basic functional unit and architecture of this important
-  transporter family."].
-- Sun et al., Nat Commun [PMID:40691140 "Structural analysis shows that the transport
-  channel of MPC is formed by the interaction of transmembrane helix (TM) 1 and TM2 of
-  MPC1 with TM2 and TM1 of MPC2, respectively."].
+- He et al., Nature [source: PMID:40044865 "Our structures show that MPC1 and MPC2 form a heterodimer with the substrate translocation pathway at the center of the dimer interface, defining the basic functional unit and architecture of this important transporter family."].
+- Sun et al., Nat Commun [source: PMID:40691140 "Structural analysis shows that the transport channel of MPC is formed by the interaction of transmembrane helix (TM) 1 and TM2 of MPC1 with TM2 and TM1 of MPC2, respectively."].
 
 **Important caveat that limits how much these structures can refute.** All three were
 determined from heterologously co-expressed, tagged MPC1 and MPC2 only
-[PMID:40044865 "We found that co-expressing MPC1 and MPC2 in HEK293 cells yielded the best
-outcome and decided to focus on human MPC, given its direct medical relevance."]
-[PMID:40691140 "We co-expressed the full-length human MPC1 with a C-terminal Flag tag and
-full-length human MPC2 with a C-terminal 6xHis tag in HEK293 GnTI– cells and purified the
-protein complex with anti-Flag affinity resin and size exclusion chromatography (SEC)."].
+[source: PMID:40044865 "We found that co-expressing MPC1 and MPC2 in HEK293 cells yielded the best outcome and decided to focus on human MPC, given its direct medical relevance."]
+[source: PMID:40691140 "We co-expressed the full-length human MPC1 with a C-terminal Flag tag and full-length human MPC2 with a C-terminal 6xHis tag in HEK293 GnTI– cells and purified the protein complex with anti-Flag affinity resin and size exclusion chromatography (SEC)."].
 ALDH4A1 was therefore never in the sample. Not seeing a subunit you did not put in is not
 evidence that the subunit is absent in vivo. The honest statement of what these structures
 do establish is narrower but still relevant: the pyruvate permeation pathway and its
@@ -193,15 +160,13 @@ cannot be part of the translocation path itself.
 Two further points cut against the "third component" framing:
 
 - The long-standing position, restated by He et al., is that MPC1 and MPC2
-  [PMID:40044865 "are essential and sufficient to give rise to MPC activity"].
+  [source: PMID:40044865 "are essential and sufficient to give rise to MPC activity"].
 - Hsu et al.'s own reconstitution agrees: MPC1 and MPC2 transport pyruvate without ALDH4A1
-  [PMID:40355545 "While MPC1 alone or MPC2 alone displayed basal activity towards pyruvate
-  transport in vitro compared with control empty liposome, adding MPC1 and MPC2 together
-  further enhanced pyruvate transport in proteoliposomes"]. ALDH4A1 raises that activity.
+  [source: PMID:40355545 "While MPC1 alone or MPC2 alone displayed basal activity towards pyruvate transport in vitro compared with control empty liposome, adding MPC1 and MPC2 together further enhanced pyruvate transport in proteoliposomes"]. ALDH4A1 raises that activity.
   An enhancer/stabiliser is a different claim from a constituent subunit.
 - Topology and oligomeric state. MPC1/MPC2 are inner-membrane proteins; ALDH4A1 is a
   soluble matrix protein whose catalytic form is an obligate domain-swapped homodimer of
-  ~122 kDa [PMID:22516612 "The molar mass is estimated to be 122 kDa"]. A 1:1:1 trimer of
+  ~122 kDa [source: PMID:22516612 "The molar mass is estimated to be 122 kDa"]. A 1:1:1 trimer of
   ~88-100 kDa implies monomeric ALDH4A1 in the complex, which is not addressed.
 
 ### Curation decision
@@ -329,10 +294,7 @@ Extended Data Figure 8 report enhanced MPC association/oligomerization with adde
 ALDH4A1. Figure 7 compares empty proteoliposomes, individual MPC subunits,
 MPC1+MPC2, and MPC1+MPC2 with WT or catalytic S352L ALDH4A1. MPC1+MPC2 already
 transports; added WT or S352L increases transport over time. The source explicitly
-states [PMID:40355545, Results, "In vitro binding assay demonstrated the direct
-interaction of ALDH4A1 with both MPC1 and MPC2"] and [PMID:40355545, Results,
-"Either wild-type ALDH4A1 or mutant ALDH4A1(S352L) further enhanced pyruvate
-transport by MPC1–MPC2 in a time-dependent manner compared with MPC1–MPC2"].
+states [source: PMID:40355545 "In vitro binding assay demonstrated the direct interaction of ALDH4A1 with both MPC1 and MPC2"] (Results) and [source: PMID:40355545 "Either wild-type ALDH4A1 or mutant ALDH4A1(S352L) further enhanced pyruvate transport by MPC1–MPC2 in a time-dependent manner compared with MPC1–MPC2"] (Results).
 
 The reconstitution Methods use purified recombinant proteins, phosphatidylcholine
 and cardiolipin, detergent removal and radiolabeled uptake/filter washing. The
@@ -427,3 +389,27 @@ The optional broad-location and self-association suggestions do not warrant acti
 All 17 original source assertions, three alternative products and the integrated core are preserved. The sole action change is the historical assay MODIFY to KEEP_AS_NON_CORE. All 11 required PMIDs and three Reactome records remain cached; the prior DOI-inclusive census and six explicitly unused raw-bibliography exclusions still apply. There are no new provider artifacts or source dependencies.
 
 Full targeted validation passed without curation warnings. All 35 case-sensitive, whitespace-normalized cached quotations and source-preservation checks passed. Independent review of every changed biological block and this notes addition concurred, including a separate check of the original indexed CACAO source. Status remains COMPLETE.
+
+## 2026-10-25 complete comparative arginase-route audit
+
+All 18 rows were reviewed, comprising 17 inherited GOA assertions and the one previously proposed NEW transporter-activator activity. No row is added, removed from the file or reseeded; every original non-review field remains unchanged. The previous detailed primary-source work is retained. This session changes the two broad mitochondrial localization decisions to MODIFY mitochondrial matrix, applying the current general-term policy. This supersedes historical task-specific permissions to keep the broad location, not the original HPA/proteomic observations. The independent human cloning source PMID:8621661 explicitly identifies a "mitochondrial matrix NAD(+)-dependent dehydrogenase"; that specificity does not imply that each original imaging assay had matrix resolution.
+
+### Chemistry and source scope
+
+The human cloning/complementation PMID:8621661 and direct recombinant human kinetics/structures PMID:22516612 establish NAD+-dependent glutamate-semialdehyde oxidation to glutamate. The latter says "it catalyzes the NAD+-dependent oxidation of L-glutamate-γ-semialdehyde (GSA) to L-glutamate". Its mouse ligand structures are distinguished from the human kinetic experiments; the native human dimer conclusion is supported by solution analysis, not simply by assuming all ALDH family proteins have identical assemblies. Hydroxyproline-pathway evidence in PMID:21998747 and the corresponding Reactome reaction is retained with the existing distinction between a pathway statement, mouse structural modeling and direct human substrate kinetics. The original PMID:4015840/CACAO broad aldehyde-dehydrogenase evidence remains KEEP_AS_NON_CORE: reported alternative-aldehyde activity cannot be erased by simply refining every aldehyde activity to GSA. The abstract's focus on other ALDH isoforms is not a basis for alleging a misattribution.
+
+The same GSA pool can come from proline oxidation or ornithine transamination. Consequently the arginine-catabolic module may connect OAT to ALDH4A1 through the shared substrate, but ALDH4A1 has no universal obligatory PRODH or OAT protein partner. This is a pathway input distinction, not a reason to manufacture another biological-process NEW term.
+
+### Previously proposed MPC activity retained
+
+The full PMID:40355545 was rechecked, particularly the interaction and reconstitution experiments. Purified MPC1/MPC2 transport is enhanced by ALDH4A1, including the catalytically inactive S352L variant. This supports the prior GO:0141109 proposal as accessory transport activation. It does not make ALDH4A1 a pyruvate-translocating channel, an obligatory third carrier subunit or a fixed native stoichiometric component. The interaction-defective deletion experiment is distinct from a complete purified-mutant catalytic characterization. The existing questions about native occupancy and normalization per active MPC remain appropriate. Independent MPC structures PMID:40044865, PMID:40101766 and PMID:40691140 do not by themselves falsify an accessory activator, and their scope was preserved.
+
+### Access and provenance
+
+Normal Falcon and fallback perplexity-lite attempts failed with authentication/credit errors (403 and 401); no new provider output was invented. Publication caching ran in parallel and existing genuine research was reused. All original publications, curated source notes, reference assessments, core functions and the prior NEW payload were preserved. Current focused strict plus term validation, record-section backfill, render and helper-generated history record document the update. No GOA file was used as biological evidence.
+
+## 2026-10-26 PR #5566 root-organelle follow-up
+
+The human P5CDH cloning study identifies a mitochondrial matrix enzyme (PMID:8621661), independently supporting the mitochondrial organelle claim. Retain that informative assertion alongside the matrix rows. The current root-organelle policy explicitly keeps the organelle; it does not replace it with the subcompartment or upgrade the resolution of the original HPA/proteomics assay. Existing matrix annotations and core functions are preserved.
+
+The current policy retains informative organelle terms; the earlier blanket MODIFY-to-matrix rationale was incorrect. Original machine annotation payloads are preserved.

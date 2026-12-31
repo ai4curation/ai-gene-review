@@ -17,7 +17,7 @@ sphingoid-1-phosphate — chiefly sphingosine-1-phosphate (S1P).
   L-threo-dihydrosphingosine." [file:human/SPHK2/SPHK2-uniprot.txt]
 - Cloning/characterization: "Expression of SPHK2 in HEK 293 cells resulted in elevated SPP
   levels. d-erythro-dihydrosphingosine was a better substrate than d-erythro-sphingosine for
-  SPHK2." [PMID:10751414 "Expression of SPHK2 in HEK 293 cells resulted in elevated SPP levels"]
+  SPHK2." [source: PMID:10751414 "Expression of SPHK2 in HEK 293 cells resulted in elevated SPP levels"]
 - Catalytic activity (UniProt): "a sphingoid base + ATP = a sphingoid 1-phosphate + ADP + H(+)";
   EC=2.7.1.91. ATP-binding sites and DAGKc catalytic residues are annotated (ACT_SITE 247;
   multiple ATP BINDING sites). Cofactor Mg(2+). [file:human/SPHK2/SPHK2-uniprot.txt]
@@ -35,18 +35,14 @@ nuclear export signal (MOTIF 416..425).
   in various cell lines, it was localized in the nuclei as well as in the cytosol, whereas
   SPHK1 was distributed in the cytosol but not in the nucleus." [PMID:12954646]
 - Nucleus/cytoplasm shuttling via PKD: PKD phosphorylates a serine in the NES driving nuclear
-  export. [PMID:17635916 "phosphorylation of SPHK2 catalyzed by protein kinase D (PKD), which
-  regulates its localization"]
+  export. [source: PMID:17635916 "phosphorylation of SPHK2 catalyzed by protein kinase D (PKD), which regulates its localization"]
 - ER accumulation upon serum starvation; ER-targeting converts SPHK1 to pro-apoptotic.
-  [PMID:16118219 "Serum starvation increased the proportion of SphK2 in the endoplasmic
-  reticulum and targeting SphK1 to the endoplasmic reticulum converted it from anti-apoptotic
-  to pro-apoptotic."]
-- Mitochondrial S1P production. [PMID:20959514 "S1P, produced in the mitochondria mainly by
-  sphingosine kinase 2 (SphK2)"]
+  [source: PMID:16118219 "Serum starvation increased the proportion of SphK2 in the endoplasmic reticulum and targeting SphK1 to the endoplasmic reticulum converted it from anti-apoptotic to pro-apoptotic."]
+- Mitochondrial S1P production. [source: PMID:20959514 "S1P, produced in the mitochondria mainly by sphingosine kinase 2 (SphK2)"]
 - Lysosomal-membrane co-purification is from a placental lysosomal-membrane proteomics survey
   (isoform 2). [PMID:17897319]
 - AD brains: SphK2 shifts from cytosol to nucleus; cytosolic expression decreases with amyloid
-  density. [PMID:29615132 "SphK2 is preferentially localized in the nucleus in AD brain extracts"]
+  density. [source: PMID:29615132 "SphK2 is preferentially localized in the nucleus in AD brain extracts"]
 
 ## Nuclear S1P / HDAC "moonlighting" (epigenetic role)
 
@@ -59,8 +55,7 @@ sphingolipid metabolism to histone acetylation and gene transcription.
 - "Only H3, but not histones H4, H2B, or H2A, bound to SphK2." → histone binding (GO:0042393)
   is well supported (IDA). [PMID:19729656]
 - Catalytically-dead SphK2G212E still binds H3 but does not increase acetylation → the effect
-  is via S1P production, not the protein per se. [PMID:19729656 "catalytically inactive
-  SphK2G212E ... did not affect its acetylation status"]
+  is via S1P production, not the protein per se. [source: PMID:19729656 "catalytically inactive SphK2G212E ... did not affect its acetylation status"]
 
 This is a **genuine second molecular function**: the ENZYME produces the inhibitory ligand
 (S1P) in situ; the inhibition of HDAC is a consequence of the kinase reaction, and SPHK2
@@ -95,7 +90,7 @@ Supports IMP GO:1904959 (regulation of cytochrome-c oxidase activity) → KEEP_A
 - ERK/MAPK phosphorylation (Ser387, Thr614) increases kinase activity (PMID:17311928, in
   UniProt PTM); PKD phosphorylation (Ser419/421) drives nuclear export (PMID:17635916).
 - EEF1A1 (eEF1A) interacts with and directly enhances SPHK2 (and SPHK1) catalytic activity
-  ~2.6-fold. [PMID:18263879 "GST-eEF1A1 was shown to increase SK2 activity by ~2.6-fold"]
+  ~2.6-fold. [source: PMID:18263879 "GST-eEF1A1 was shown to increase SK2 activity by ~2.6-fold"]
   → the PMID:18263879 "protein binding" IPI (with UniProtKB:P68104 = EEF1A1) is a real
   interaction but bare "protein binding" is uninformative → MARK_AS_OVER_ANNOTATED.
 - OPTN interaction listed in UniProt INTERACTION (Q96CV9); this is the PMID:32814053 IPI
@@ -117,8 +112,7 @@ Supports IMP GO:1904959 (regulation of cytochrome-c oxidase activity) → KEEP_A
 - **GO:0031267 small GTPase binding** (NAS PMID:12391145): abstract says "siRNA that targets
   SPK1, but not SPK2, blocks VEGF-induced accumulation of Ras-GTP" — i.e. the effect is SPHK1,
   not SPHK2, and this is only NAS (author statement) for a Ras/MAPK signaling paper, not a
-  direct GTPase-binding assay. Over-annotation. [PMID:12391145 "siRNA ... that targets SPK1, but
-  not SPK2, blocks VEGF-induced accumulation of Ras-GTP"]
+  direct GTPase-binding assay. Over-annotation. [source: PMID:12391145 "siRNA ... that targets SPK1, but not SPK2, blocks VEGF-induced accumulation of Ras-GTP"]
 - **GO:0005515 protein binding** IPI x3 (PMID:11777919 TRAF2/Q12933; PMID:18263879 EEF1A1;
   PMID:19729656 HDAC1/HDAC2/MBD2/SIN3A; PMID:32814053 OPTN): all bare protein binding →
   MARK_AS_OVER_ANNOTATED per policy (do not REMOVE IPI). The PMID:11777919 TRAF2 interaction is
@@ -155,3 +149,10 @@ association → ACCEPT. Lysosomal membrane (HDA proteomics, isoform 2) → KEEP_
    direct, mechanistically-supported second function).
 </content>
 </invoke>
+
+## 2026-11-06 ORGANELLES ER batch 4 (endoplasmic reticulum rows)
+
+- Rows: GO:0005783 IEA (GO_REF:0000120, Q9JIA7 + SL-0095) and ISS (GO_REF:0000024, from Q9JIA7; GOA lists it twice, 2019 and 2024). Human UniProt ER line is ECO:0000250 from Q9JIA7; mouse ER is a UniProt IDA on PMID:16118219 (QuickGO, 2026-11-06).
+- PMID:16118219 (abstract only): [source: PMID:16118219 "Serum starvation increased the proportion of SphK2 in the endoplasmic reticulum"]; built on overexpressed SphK2; knockdown of SphK2 reduces sphingosine recycling into ceramide.
+- SPHK2 is soluble; UniProt REGION 1-175 "Required for binding to sulfatide and phosphoinositides and for membrane localization" (ECO:0000269 PubMed:19168031).
+- Outcome: both stay KEEP_AS_NON_CORE (close call vs MARK_AS_OVER_ANNOTATED, stated in reason); recruited, stimulus-regulated pool; root only.

@@ -20,8 +20,7 @@ GOA (`ALAD-goa.tsv`), and cached `publications/PMID_*.md` + `reactome/*.md`.
   - PMID:19812033 / PMID:12897770: "catalyzes the first common step in tetrapyrrole" biosynthesis.
 - **Cofactor / metal ion**: Zn2+-dependent metalloenzyme. Binds 8 zinc ions per homo-octamer;
   4 are required for catalysis (catalytic ZnB site, Cys122/Cys124/Cys132).
-  [PMID:11032836 "purifies with eight Zn(II) per homo-octamer"; "Only four ... are required for
-  activity"]. Zinc binding is a supporting/secondary MF underpinning the catalytic activity.
+  [source: PMID:11032836 "purifies with eight Zn(II) per homo-octamer"] [source: PMID:11032836 "Only four ... are required for activity"]. Zinc binding is a supporting/secondary MF underpinning the catalytic activity.
 - **Quaternary structure / allostery**: equilibrium of high-activity homooctamer and
   low-activity homohexamer; a bound Mg2+ promotes octamer assembly. Morpheein/allosteric enzyme.
   [PMID:12897770; PMID:19812033]
@@ -31,15 +30,12 @@ GOA (`ALAD-goa.tsv`), and cached `publications/PMID_*.md` + `reactome/*.md`.
   MIM:612740); loss-of-function variants (G133R, V275M, R240W, A274T, V153M, F12L) shift the
   quaternary equilibrium toward the low-activity hexamer. [PMID:2063868; PMID:17236137]
 - **Lead poisoning**: ALAD is the classic biomarker/target of lead poisoning; Pb2+ inhibits by
-  partially displacing the catalytic zinc. [PMID:11032836 "is a main target in lead poisoning";
-  Reactome R-HSA-190141 "Lead binds to ALAD enzyme displacing half the zinc ions essential for
-  its catalytic activity and inactivating it"]. Supports GO:0032791 lead ion binding (EXP).
+  partially displacing the catalytic zinc. [source: PMID:11032836 "is a main target in lead poisoning"] [source: Reactome:R-HSA-190141 "Lead binds to ALAD enzyme displacing half the zinc ions essential for its catalytic activity and inactivating it"] (PMID:11032836, Reactome R-HSA-190141). Supports GO:0032791 lead ion binding (EXP).
 
 ## Moonlighting / non-catalytic
 
 - ALAD = CF-2, a 240-kDa endogenous proteasome inhibitor (ATP-stabilized component of the 26S
-  proteasome). [PMID:8175643 "inhibitory factor is indistinguishable from delta-aminolevulinic
-  acid dehydratase (ALAD), the second enzyme in the pathway of heme"]. This is a bona fide
+  proteasome). [source: PMID:8175643 "inhibitory factor is indistinguishable from delta-aminolevulinic acid dehydratase (ALAD), the second enzyme in the pathway of heme"]. This is a bona fide
   moonlighting function (MoonProt/MoonDB list ALAD), supporting GO:0004655 IDA (CAFA),
   GO:1904854 proteasome core complex binding, and GO:1901799 negative regulation of proteasomal
   protein catabolic process. Kept as non-core relative to the heme-synthesis catalytic role.
@@ -72,4 +68,26 @@ GOA (`ALAD-goa.tsv`), and cached `publications/PMID_*.md` + `reactome/*.md`.
   defensible given ALAD's role as the lead target — KEEP_AS_NON_CORE.
 - GO:1904854 proteasome core complex binding (IEA, Ensembl) duplicates the moonlighting role
   captured experimentally by PMID:8175643 — KEEP_AS_NON_CORE.
-</content>
+
+## Completion pass (2026-11-10, Claude (AI-assisted))
+
+Deep research still unavailable (no provider output); review grounded in UniProt, cached
+abstracts/full text and Reactome. Changes on re-review:
+
+- Every row now carries vetted, complete quotes (UniProt CC:FUNCTION / CATALYTIC ACTIVITY /
+  PATHWAY / COFACTOR / SUBUNIT text tied to PubMed:11032836, 12897770, 19812033; abstracts of
+  PMID:11032836, 8175643, 3463993, 3758678; PANTHER PTHR11458 for the IBA rows). The DE-line
+  quote "EC=4.2.1.24" was replaced (labels are not support).
+- GO:0033014 tetrapyrrole biosynthetic process (InterPro2GO) -> MODIFY to GO:0006783: humans
+  make no chlorophyll/cobalamin, so the tetrapyrrole pathway ALAD feeds is heme synthesis.
+- GO:0046872 metal ion binding -> MODIFY to GO:0008270 zinc ion binding; the zinc-binding IDA row
+  is now ACCEPT (catalytic ZnB site; PMID:11032836 "MinusZnB is far less active"), matching the
+  zinc-binding core function.
+- GO:0042802 identical protein binding: changed from MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE;
+  the homo-octamer is real and the term is not GO:0005515.
+- Extracellular region (Compara IEA + two Reactome TAS) and the two granule-lumen rows ->
+  MARK_AS_OVER_ANNOTATED, since the reasons argue bystander detection of a cytosolic enzyme in
+  neutrophil-granule cargo lists. Exosome and sperm-nucleus HDA rows stay KEEP_AS_NON_CORE
+  (direct detection, peripheral).
+- Rat Compara "response to X" block: MARK_AS_OVER_ANNOTATED with UniProt function/location
+  support; metal/zinc/lead-response rows stay KEEP_AS_NON_CORE.

@@ -17,8 +17,7 @@ paralogs: STAU1 (ubiquitous) and STAU2 (brain-enriched).
   Drosophila staufen mapping to chromosome 8q13-q21.1. The initial clone encoded 479 aa with
   three dsRBDs, showing 48.5% similarity to Drosophila Staufen and 59.9% to human STAU1.
 
-- Duchaine et al. 2002 [PMID:12140260 "Stau2 is a double-stranded RNA-binding protein that
-  is mainly expressed in the brain"] characterized isoforms and localization. Key findings:
+- Duchaine et al. 2002 [source: PMID:12140260 "Stau2 is a double-stranded RNA-binding protein that is mainly expressed in the brain"] characterized isoforms and localization. Key findings:
   STAU2 is found in the somatodendritic compartment of neurons, aligned on microtubule
   tracts. Three isoforms (62, 59, 52 kDa) fractionate differently: Stau2(62) in light
   fractions, Stau2(59) and Stau2(52) in high-density EDTA-resistant complexes. Some isoforms
@@ -27,9 +26,7 @@ paralogs: STAU1 (ubiquitous) and STAU2 (brain-enriched).
 
 ### Nuclear-Cytoplasmic Shuttling
 
-- Monshausen et al. 2004 [PMID:15970630 "Staufen2 interacts with the nuclear pore protein
-  p62, with the RNA export protein Tap and with the exon-exon junction complex (EJC) proteins
-  Y14-Mago"] demonstrated that STAU2 links nuclear and cytoplasmic RNA processing. STAU2
+- Monshausen et al. 2004 [source: PMID:15970630 "Staufen2 interacts with the nuclear pore protein p62, with the RNA export protein Tap and with the exon-exon junction complex (EJC) proteins Y14-Mago"] demonstrated that STAU2 links nuclear and cytoplasmic RNA processing. STAU2
   shuttles between nucleus and cytoplasm. The interaction with Y14-Mago is conserved from
   the Drosophila oskar mRNA export pathway. This suggests STAU2 binds RNA in the nucleus
   and the RNP is then transported to cytoplasmic RNA granules.
@@ -45,8 +42,7 @@ paralogs: STAU1 (ubiquitous) and STAU2 (brain-enriched).
   dendrites and are translationally incompetent. STAU2 nucleocytoplasmic shuttling
   suggests it binds RNA in the nucleus and the RNP is transported to RNA granules.
 
-- Bauer et al. 2019 [PMID:31320644 "the Rgs4 3'-UTR causes an anterograde transport bias,
-  which requires the Staufen2 protein"] demonstrated by live-cell imaging that STAU2 is
+- Bauer et al. 2019 [source: PMID:31320644 "the Rgs4 3'-UTR causes an anterograde transport bias, which requires the Staufen2 protein"] demonstrated by live-cell imaging that STAU2 is
   required for 3'-UTR-dependent anterograde mRNA transport bias in dendrites. mRNA granules
   patrol dendrites and are dynamically recruited to active synapses (the "sushi-belt model").
   Chemical silencing or local glutamate uncaging regulates both transport bias and synaptic
@@ -58,14 +54,11 @@ paralogs: STAU1 (ubiquitous) and STAU2 (brain-enriched).
 
 ### Staufen-Mediated mRNA Decay (SMD)
 
-- Park and Maquat 2013 [PMID:23681777 "Recently, STAU2, a paralog of STAU1, has also been
-  reported to mediate SMD"] reviewed Staufen-mediated mRNA decay. Both STAU1 and STAU2
+- Park and Maquat 2013 [source: PMID:23681777 "Recently, STAU2, a paralog of STAU1, has also been reported to mediate SMD"] reviewed Staufen-mediated mRNA decay. Both STAU1 and STAU2
   interact directly with UPF1 to promote mRNA degradation. SMD competes with NMD for UPF1,
   and this competition contributes to cellular differentiation (myogenesis, adipogenesis).
 
-- Park et al. 2013 [PMID:23263869 "Compared with STAU1, STAU2 binds ~10-fold more UPF1
-  and ~two- to fivefold more of those SBS-containing mRNAs that were tested, and it
-  comparably promotes UPF1 helicase activity"] provided the key mechanistic characterization.
+- Park et al. 2013 [source: PMID:23263869 "Compared with STAU1, STAU2 binds ~10-fold more UPF1 and ~two- to fivefold more of those SBS-containing mRNAs that were tested, and it comparably promotes UPF1 helicase activity"] provided the key mechanistic characterization.
   STAU2 binds UPF1 more avidly than STAU1, and promotes UPF1 helicase activity without
   enhancing ATP hydrolysis. STAU1-STAU1, STAU2-STAU2, and STAU1-STAU2 dimers all form
   in vitro and in cells. SMD efficiency reflects cumulative STAU1+STAU2 abundance.
@@ -79,26 +72,21 @@ paralogs: STAU1 (ubiquitous) and STAU2 (brain-enriched).
 
 ### Asymmetric Cell Division and Neural Development
 
-- Kusek et al. 2012 [PMID:22902295 "Stau2 is distributed asymmetrically during progenitor
-  divisions in the developing mouse cortex, preferentially segregating into the Tbr2+
-  neuroblast daughter"] showed STAU2 segregates asymmetrically during mouse cortical
+- Kusek et al. 2012 [source: PMID:22902295 "Stau2 is distributed asymmetrically during progenitor divisions in the developing mouse cortex, preferentially segregating into the Tbr2+ neuroblast daughter"] showed STAU2 segregates asymmetrically during mouse cortical
   progenitor cell divisions. Knockdown stimulates differentiation, overexpression causes
   periventricular neuronal masses. STAU2 cargo mRNAs include Trim32 and mRNAs involved
   in primary cilium function.
 
 ### Behavioral Phenotypes
 
-- Popper et al. 2018 [PMID:29496644 "Stau2 mice displayed reduced locomotor activity
-  in the open field and altered novelty preference"] generated a gene-trap Stau2-deficient
+- Popper et al. 2018 [source: PMID:29496644 "Stau2GT mice displayed reduced locomotor activity in the open field and altered novelty preference"] generated a gene-trap Stau2-deficient
   mouse model. Stau2 mice show reduced locomotor activity, altered novelty preference
   (fail to discriminate familiar vs new objects), and deficits in spatial context
   discrimination in Barnes maze.
 
 ### mRNP Complex Membership
 
-- Weidensdorfer et al. 2009 [PMID:19029303 "Identified in a mRNP complex, at least
-  composed of DHX9, DDX3X, ELAVL1, HNRNPU, IGF2BP1, ILF3, PABPC1, PCBP2, PTBP2, STAU1,
-  STAU2, SYNCRIP and YBX1"] identified STAU2 in an IGF2BP1-associated mRNP that controls
+- Weidensdorfer et al. 2009 [source: file:human/STAU2/STAU2-uniprot.txt "Identified in a mRNP complex, at least composed of DHX9, DDX3X, ELAVL1, HNRNPU, IGF2BP1, ILF3, PABPC1, PCBP2, PTBP2, STAU1, STAU2, SYNCRIP and YBX1"] (PMID:19029303) identified STAU2 in an IGF2BP1-associated mRNP that controls
   c-myc mRNA stability.
 
 ### Protein Interactions
@@ -167,3 +155,12 @@ The BioReason "deep research" document makes several claims that need verificati
    the real UniProt FUNCTION annotation.
 
 7. **Empty GO predictions**: BioReason provided NO GO term predictions (all subsections empty).
+
+## 2026-11-06 ORGANELLES ER batch 4 (endoplasmic reticulum rows)
+
+Row: GO:0005783 IEA (GO_REF:0000044), the only ER row. No sub-compartment rows.
+
+- Human UniProt SUBCELLULAR LOCATION block (including "Endoplasmic reticulum" and the RNP-granule note "associated with microtubules, polysomes and the endoplasmic reticulum") carries only {ECO:0000250}: a by-similarity line.
+- Donor: mouse Q8CJ67 (UniProt REST, 2026-11-06) has "Endoplasmic reticulum {ECO:0000269|PubMed:15166236}". PMID:15166236 (Macchi et al. 2004) is abstract-only; abstract: [source: PMID:15166236 "This is in contrast to wild type Stau2 that mostly localizes in the cytosol."] - no ER result stated. Rat Q68SB1 has the same text unattributed. The oligodendrocyte RNP-granule note matches PMID:15525674 (Thomas et al. 2005), abstract-only (PMC full text not retrievable via the PubMed MCP); its abstract mentions microfilaments and microtubules, not ER. Fetched to check, not cited, deleted.
+- PMID:12140260 (human, abstract-only) shows ribosome association, not ER.
+- Outcome: KEEP_AS_NON_CORE -> UNDECIDED (batch 2 rule: projection whose donor paper cannot be read). If an ER pool is real it is a recruited RNP pool on rough ER (no signal peptide or TM), KEEP_AS_NON_CORE at root. Settling experiment: endogenous STAU2 co-stained or co-fractionated with calnexin/Sec61 in neurons. The old supporting quote cited this notes file; replaced with the UniProt text and PMID:15166236.

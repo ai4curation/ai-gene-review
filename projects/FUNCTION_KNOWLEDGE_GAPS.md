@@ -2,6 +2,7 @@
 title: "Function Knowledge Gaps"
 maturity: MATURE
 tags: [PIPELINE, FLAGSHIP]
+last_reviewed: 2026-10-04
 sidecars:
   slide_figures:
     - FUNCTION_KNOWLEDGE_GAPS/slides/dark-score-decomposed.svg
@@ -14,26 +15,27 @@ manifest:
   artifacts:
     - href: https://claude.ai/artifact/Atsg3qcaESE4Psj7FDs2Um
       title: Project brief
+index_group: CROSS_CUTTING
 ---
 
 # Function Knowledge Gaps
 
 **Bottom line:** about a fifth of the proteins in well-studied organisms
-still have no informative functional description, and many are conserved
-from yeast to human. This project records what is *not* known about a gene
-product as a curated, sourced statement, with the same evidentiary discipline
-the rest of the repo applies to what is known. We first tested a metric for
-"darkness" and found that most genes it flagged were structural subunits GO
-cannot describe or plain curation gaps, so a gap is now a judgement made by
-reading. We wrote 23 worked prose entries spanning biology, curation and
-ontology gaps, added a fourth kind (contested functions), and made
-`KnowledgeGap` a schema class that can sit on a gene, annotation, core
-function, module or module step. Reviews have since adopted it widely: on
-2026-09-26 the YAMLs hold 1,461 structured gaps in 535 gene and module files
-(1,117 OPEN, 59 NARROWING), more than the 1,073 in the last generated
-[register](FUNCTION_KNOWLEDGE_GAPS/structured-gaps.md). Open items are a
-deep-research PMID validator, a fourth read-list batch and curating the
-contested-function candidates.
+still have no informative functional description, and many are conserved from
+yeast to human. This project records what is *not* known about a gene product
+as a curated, sourced statement, with the same evidentiary discipline the rest
+of the repo applies to what is known. We first tested a metric for "darkness"
+and found that most genes it flagged were structural subunits GO cannot
+describe or plain curation gaps, so a gap is now a judgement made by reading.
+We wrote 23 worked prose entries spanning biology, curation and ontology gaps,
+added a fourth prose category for contested functions, and made `KnowledgeGap`
+a schema class that can sit on a gene, annotation, core function, module or
+module step. Reviews have since adopted it widely: as of 2026-10-04 the
+generated [register](FUNCTION_KNOWLEDGE_GAPS/structured-gaps.md) holds 1,620
+structured gaps in 638 gene and module YAML files, including 1,186 OPEN and 69
+NARROWING gaps. Open items are a PMID/title consistency mode for
+`validate-deep-research`, a fourth read-list batch, curation of the
+contested-function candidates, and a conservation/disease prioritization pass.
 
 What does biology genuinely *not* know about how a gene works — and how do we state it
 rigorously enough that someone could close it?
@@ -155,7 +157,7 @@ Each gap is a small, defensible scholarly object. Required elements:
   uncurated. The gold standard is the field's own admissions: primary-literature hedges
   ("remains to be determined", "the precise role is unknown"), "domain of unknown function"
   names, and a literature *trajectory* that confirms-but-never-mechanizes. Cited with the same
-  `[PMID:xxxx "supporting text"]` discipline this repo uses for positive claims.
+  `[source: PMID:xxxx "supporting text"]` discipline this repo uses for positive claims.
 - **Type judgment** — biology / curation / ontology (or blend), per the taxonomy.
 - **Significance** — why closing it matters.
 - **What would resolve it** — the experiment, ontology term, or curation action.
@@ -235,7 +237,7 @@ IDA-specific steps.
 
 **Provenance that the gap is real (the judgment):**
 1. Both founding papers describe the gene as *"uncharacterized"* and frame the mechanism as a
-   **hypothesis** ("supporting our hypothesis that C11orf70 is a preassembly factor") — they
+   **hypothesis** ([source: PMID:29727693 "supporting our hypothesis that C11orf70 is a preassembly factor"]) — they
    establish *requirement* and *localization*, never a biochemical activity (PMID:29727692,
    PMID:29727693).
 2. Its sole domain is **DUF4498 — a "domain of unknown function"**
@@ -287,8 +289,7 @@ rather than to an unverified PMID (see the KCTD14 caution).
 ### mxaC (METEA) — methanol-oxidation auxiliary VWA protein
 
 - **Boundary:** In the *mxa* methanol-oxidation cluster and genetically required for methanol
-  oxidation — the founding paper states *mxaC* is required while "the function of the other two
-  genes is still unknown" (Morris et al. 1995, *J Bacteriol*, PMID:7592474,
+  oxidation — the founding paper states *mxaC* is required while [source: PMID:7592474 "the function of the other two genes is still unknown"] (Morris et al. 1995, *J Bacteriol*, PMID:7592474,
   [DOI](https://doi.org/10.1128/jb.177.23.6825-6831.1995)). Encodes a von Willebrand factor A
   (VWA) domain protein; recent work implicates it in Ca²⁺ loading during methanol-dehydrogenase
   (MDH) maturation alongside a MoxR AAA+ ATPase module (Zhou et al. 2025, *Nat Commun* — cited by
@@ -316,8 +317,7 @@ rather than to an unverified PMID (see the KCTD14 caution).
 - **Gap statement:** The molecular mechanism of the mitotic kinetochore function — and how it is
   biochemically partitioned from the TRAPP trafficking role — is undefined; the CENP-E interaction
   is captured only as uninformative `protein binding`.
-- **Provenance (verbatim):** *"TRAMM cycles between its role in TRAPP in interphase cells, and its
-  newly identified roles during mitosis"*; *"Small amounts of TRAMM associated with chromosomes"*
+- **Provenance (verbatim):** *[source: PMID:25918224 "TRAMM cycles between its role in TRAPP in interphase cells, and its newly identified roles during mitosis"]*; *[source: PMID:25918224 "Small amounts of TRAMM associated with chromosomes"]*
   (`genes/human/TRAPPC12/TRAPPC12-notes.md`, re PMID:25918224).
 - **Type:** blend — biology gap (mechanism of the second, non-TRAPP pool) + curation/ontology gap
   (CENP-E recruitment under-captured as `protein binding`).
@@ -386,7 +386,7 @@ rather than to an unverified PMID (see the KCTD14 caution).
 ### KCTD14 (human) — least-studied KCTD-family BTB protein
 
 - **Boundary (PubMed-verified):** member of the potassium-channel-tetramerization-domain (KCTD)
-  family, which "consists of 26 members with mostly unknown functions"; many KCTDs act as BTB-domain
+  family, which [source: PMID:24268103 "consists of 26 members with mostly unknown functions"]; many KCTDs act as BTB-domain
   CUL3 substrate adaptors, but most members remain functionally uncharacterized (Liu et al. 2013,
   *Cell Biosci*, PMID:24268103, [DOI](https://doi.org/10.1186/2045-3701-3-45)).
 - **Gap statement:** KCTD14's biochemical activity, bona fide substrate/partner, and biological
@@ -397,7 +397,7 @@ rather than to an unverified PMID (see the KCTD14 caution).
   entire molecular-function content is five `protein binding` (GO:0005515, IPI) rows plus one
   electronic protein-homooligomerization term (GO:0051260, IEA), with no IDA/IMP/IGI evidence for
   any specific activity, substrate, or process. Combined with the family review's explicit
-  "mostly unknown functions" (PMID:24268103), this establishes an unfilled molecular-function gap
+  [source: PMID:24268103 "mostly unknown functions"], this establishes an unfilled molecular-function gap
   rather than mere under-curation.
 - **Type:** biology gap (primary; no experiment defines its activity) + curation gap (the
   high-throughput interactors behind the `protein binding` rows are uninformative and no specific MF
@@ -958,14 +958,14 @@ human/SOCS4/SOCS5, human/RFT1, worm/pef-1, worm/fshr-1, SCHPO/alo1, and DESVH/Q7
 - [x] All three gap kinds now have worked exemplars (biology = most; ontology = POLE4; curation = woven through MAP7D1/AP3B2)
 - [x] Re-sourced summary-only entries (KCTD14, AP3B2) onto verified primary literature + repo GOA data
 - [x] Documented deep-research review mechanisms (failure-mode table + layered checks)
-- [ ] Implement `validate-deep-research`: PMID resolution + title-match + per-file reliability score (extends `validate_pmid_references.py`)
+- [ ] Extend `validate-deep-research` with PMID resolution + title-match + per-file reliability score
 - [ ] Read-list deepening, batch 4: PUS3, CFAP418, SOCS4/SOCS5, RFT1, pef-1, fshr-1, alo1
 - [x] Fourth gap kind identified: the *contested-function gap*, with a 2025-2026 literature
       survey and ranked read-list ([sub-page](FUNCTION_KNOWLEDGE_GAPS/contested-functions-2025-2026.md));
       all cited PMIDs re-verified for title/journal/year and DOI
 - [ ] Curate contested-function read-list into reviews (first picks: TMEM175; TMEM65 + SLC8B1
       as a pair; MEFV update for the CDC42 mechanism)
-- [ ] Decide unit granularity (per-gap vs per-gene narrative)
+- [x] Decide unit granularity — repeatable `KnowledgeGap` rows in YAML, with prose narratives retained on project pages
 - [x] Decide home: standalone register vs `knowledge_gaps` schema element — **done**: added a first-class `KnowledgeGap` schema class (gene/annotation/core-function/module/module-node), with the structured register rendered from it
 - [ ] Conservation / disease prioritization pass over candidates
 

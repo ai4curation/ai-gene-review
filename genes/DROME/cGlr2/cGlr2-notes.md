@@ -19,32 +19,28 @@ NF-κB factor Relish. Its distinctive product is 2'3'-c-di-GMP; it also produces
 isomers.
 
 - Identified with cGLR1 as inducing Sting/NF-κB antiviral immunity:
-  [PMID:34261128 "We show that cGLR1 and cGLR2 activate Sting- and NF-κB-dependent antiviral"]
+  [source: PMID:34261128 "We show that cGLR1 and cGLR2 activate Sting- and NF-κB-dependent antiviral"]
   immunity in response to RNA or DNA viruses.
 - Product profile (Holleufer, abstract): cGLR2 produces a combination of 2'3'-cGAMP and
   3'2'-cGAMP; its activating stimulus was unresolved at the time:
-  [PMID:34261128 "produces a combination of 2'3'-cGAMP and 3'2'-cGAMP in response to an"]
+  [source: PMID:34261128 "produces a combination of 2'3'-cGAMP and 3'2'-cGAMP in response to an"]
   as-yet-unidentified stimulus.
 - Enzyme (UniProt): catalyzes GTP + ATP -> 3'2'-cGAMP, -> 2'3'-cGAMP (EC 2.7.7.86), and
   -> pppGp(2'-5')A intermediate; Mg2+/Mn2+ cofactor.
-  [file:genes/DROME/cGlr2/cGlr2-uniprot.txt "Nucleotidyltransferase that catalyzes the
-  formation of cyclic GMP-AMP from ATP and GTP and plays a key role in antiviral innate
-  immunity"].
+  [source: file:DROME/cGlr2/cGlr2-uniprot.txt "Nucleotidyltransferase that catalyzes the formation of cyclic GMP-AMP from ATP and GTP and plays a key role in antiviral innate immunity"].
 - Nucleic-acid (dsRNA) sensing (Cai 2023): dsRNA facilitates cGLR2 CDN synthesis and the
   paper models cGLR2 as a nucleic-acid sensor:
-  [PMID:37659413 "activation is enhanced most strongly in the presence of dsRNA"];
-  [PMID:37659413 "providing a structural explanation for the role of cGLR2 as a nucleic acid
-  sensor"]. Note the strongest in vitro binding/structural data are for the D.
+  [source: PMID:37659413 "activation is enhanced most strongly in the presence of dsRNA"];
+  [source: PMID:37659413 "providing a structural explanation for the role of cGLR2 as a nucleic acid sensor"]. Note the strongest in vitro binding/structural data are for the D.
   pseudoananassae / D. bipectinata orthologs; the endogenous activating ligand of D.
   melanogaster cGLR2 in vivo remains formally unidentified
-  [PMID:37659413 "The ligand activating cGLR2 is still unknown"].
+  [source: PMID:37659413 "The ligand activating cGLR2 is still unknown"].
 - Distinctive product 2'3'-c-di-GMP:
-  [PMID:37659413 "we confirmed that 2′3′-c-di-GMP is major product of Drosophila cGLR2"];
+  [source: PMID:37659413 "we confirmed that 2′3′-c-di-GMP is major product of Drosophila cGLR2"];
   cGLR2-expressing flies produce all CDN isomers:
-  [PMID:37659413 "were detected in the hemolymph of flies ectopically expressing cGLR2"].
+  [source: PMID:37659413 "were detected in the hemolymph of flies ectopically expressing cGLR2"].
 - Virus-induced, cGLR-dependent CDN production in vivo:
-  [PMID:37659413 "systemic DCV infection resulted in the induction of 2′3′-cGAMP,
-  3′2′-cGAMP and 2′3′-c-di-GMP"].
+  [source: PMID:37659413 "systemic DCV infection resulted in the induction of 2′3′-cGAMP, 3′2′-cGAMP and 2′3′-c-di-GMP"].
 
 ## GO review summary
 

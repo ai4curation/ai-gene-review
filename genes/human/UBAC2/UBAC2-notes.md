@@ -13,17 +13,17 @@ catalytic Ser/His dyad of active rhomboid proteases is NOT conserved, so it has 
    description/core_functions rather than as an existing annotation review.)
 2. **FAF2/UBXD8 ER receptor.** UBAC2 is the ER receptor that restricts trafficking of FAF2/UBXD8 from
    the ER to lipid droplets.
-   [PMID:23297223 "association of UBXD8 with the ER-resident rhomboid pseudoprotease UBAC2 specifically restricts trafficking of UBXD8 to LDs"]
+   [source: PMID:23297223 "association of UBXD8 with the ER-resident rhomboid pseudoprotease UBAC2 specifically restricts trafficking of UBXD8 to LDs"]
    This is the basis of the IDA ER localization and "protein localization to ER" annotations (MGI,
    PMID:23297223), and the IMP "negative regulation of retrograde protein transport ER to cytosol"
    (PMID:25660456).
 3. **ER-phagy receptor.** UBAC2 is an ER-phagy (reticulophagy) receptor with a LIR motif that binds
    GABARAP; MARK2 phosphorylates UBAC2 at Ser223 to drive dimerization and GABARAP binding, restraining
    inflammatory responses.
-   [PMID:39284914 "we identified ubiquitin-associated domain-containing protein 2 (UBAC2) as a receptor for ER-phagy, while at the same time being a negative regulator of inflammatory responses. UBAC2 harbors a canonical LC3-interacting region (LIR) in its cytoplasmic domain, which binds to autophagosomal GABARAP"]
+   [source: PMID:39284914 "we identified ubiquitin-associated domain-containing protein 2 (UBAC2) as a receptor for ER-phagy, while at the same time being a negative regulator of inflammatory responses. UBAC2 harbors a canonical LC3-interacting region (LIR) in its cytoplasmic domain, which binds to autophagosomal GABARAP"]
 4. **Wnt regulation.** With LMBR1L and the E3 ligase AMFR, UBAC2 negatively regulates canonical Wnt
    signaling in lymphocytes by promoting degradation of CTNNB1 and Wnt receptors FZD6/LRP6.
-   [PMID:31073040 "(UBAC2) attenuated Wnt signaling in lymphocytes by preventing the maturation of"]
+   [source: PMID:31073040 "(UBAC2) attenuated Wnt signaling in lymphocytes by preventing the maturation of"]
 
 ## Annotation assessment summary
 - **serine-type endopeptidase activity (GO:0004252) IBA**: UBAC2 is a rhomboid **pseudoprotease** lacking
@@ -47,14 +47,10 @@ genuinely new, verifiable additions are the disease-genetics references:
 - UBAC2 is a confirmed Behçet's disease (BD) susceptibility locus in Han Chinese (two-stage study,
   477 BD cases / 1,334 controls). The risk T allele of promoter SNP rs3825427 has lower promoter
   activity and lowers UBAC2 transcript variant 1 expression, suggesting disease risk acts via
-  transcriptional modulation of UBAC2. [PMID:22455605 "This study replicates a predisposition gene
-  to BD, UBAC2, and suggests that UBAC2 may be involved in the development of BD through its
-  transcriptional modulation"] (PubMed-verified; doi:10.1186/ar3789). Added as a top-level reference
+  transcriptional modulation of UBAC2. [source: PMID:22455605 "This study replicates a predisposition gene to BD, UBAC2, and suggests that UBAC2 may be involved in the development of BD through its transcriptional modulation"] (PubMed-verified; doi:10.1186/ar3789). Added as a top-level reference
   (relevance MEDIUM) — locus/regulatory evidence, not tied to a specific GO term.
 - The 13q32 locus near UBAC2 (variant rs7335046) confers susceptibility to cutaneous basal cell
-  carcinoma and squamous cell carcinoma. [PMID:21700618 "In the locus on 13q32 near the UBAC2 gene
-  encoding ubiquitin-associated domain-containing protein 2, we also identified a variant conferring
-  susceptibility to BCC"] (PubMed-verified; doi:10.1093/hmg/ddr287). Added as a top-level reference
+  carcinoma and squamous cell carcinoma. [source: PMID:21700618 "In the locus on 13q32 near the UBAC2 gene encoding ubiquitin-associated domain-containing protein 2, we also identified a variant conferring susceptibility to BCC"] (PubMed-verified; doi:10.1093/hmg/ddr287). Added as a top-level reference
   (relevance LOW) — locus-level GWAS only, does not establish UBAC2 as the causal gene.
 - Falcon also cites several rhomboid/ERAD reviews (Adrain 2020 FEBS J doi:10.1111/febs.15548; Kandel
   2020 BBA-MCR doi:10.1016/j.bbamcr.2020.118793; Lemberg 2016 Semin Cell Dev Biol

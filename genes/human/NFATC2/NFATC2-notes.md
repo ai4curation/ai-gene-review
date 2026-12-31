@@ -1,0 +1,5 @@
+## 2026-12-07 NFAT family review notes
+
+- Deep-research providers were unavailable in this workspace: `claude_code` was not authenticated and `perplexity-lite` was not exposed by the installed deep-research client. I therefore reviewed NFATC2 from the seeded GOA rows, UniProt, cached PMIDs, Reactome, PAINT loss checks, and the merged NFATC1 review rather than creating a provider-labeled deep-research file by hand.
+- NFATC2 is the canonical NFAT1/NFATp member: the core function is calcineurin-regulated Pol-II cis-regulatory DNA binding and transcriptional activation after cytoplasmic-to-nuclear shuttling. Homer, FOXP3, AKAP5 and calcineurin binding rows describe regulatory contacts and not a new bare protein-binding molecular function.
+- The HPA/Reactome `cytosol` and `nucleoplasm` rows need exact child-location evidence. NFATC2 clearly shuttles between cytoplasm and nucleus, but the cached Reactome summaries only name cytoplasm/nucleus, so the child rows are left unresolved instead of quoting parent terms.

@@ -24,11 +24,11 @@ Curation journal for the AI gene review. All assertions carry provenance.
 
 **Spa47 is a bona fide, oligomerization-activated ATPase.** The Dickenson lab
 produced the first purified active enzyme:
-[PMID:26947936 "providing the first direct evidence that Spa47 is a bona fide ATPase"]
+[source: PMID:26947936 "providing the first direct evidence that Spa47 is a bona fide ATPase"]
 and showed activity tracks oligomeric state
-[PMID:26947936 "identified multiple oligomeric species of Spa47 with the largest greater than 8 fold more active for ATP hydrolysis than the monomer"].
+[source: PMID:26947936 "identified multiple oligomeric species of Spa47 with the largest greater than 8 fold more active for ATP hydrolysis than the monomer"].
 A Walker-A lysine mutant (K165A) is catalytically dead
-[PMID:26947936 "An ATPase inactive Spa47 point mutant was then engineered by targeting a conserved Lysine within the predicted Walker A motif of Spa47"]
+[source: PMID:26947936 "An ATPase inactive Spa47 point mutant was then engineered by targeting a conserved Lysine within the predicted Walker A motif of Spa47"]
 and fails to complement a *spa47* null for invasion.
 
 **Kinetics** (UniProt BIOPHYSICOCHEMICAL PROPERTIES, from PMID:29595954):
@@ -39,37 +39,37 @@ enzyme anywhere in the literature.
 **Structure.** Crystal structures of Spa47(80-430) WT and active-site mutants
 (PDB 5SWJ/5SWL/5SYP/5SYR) support an activated hexamer model with shared
 inter-protomer active sites
-[PMID:27770024 "each of the tested residues are essential for Spa47 ATPase activity"],
-[PMID:27770024 "Spa47 oligomerization and ATP hydrolysis are needed for complete T3SS apparatus formation, a proper translocator secretion profile, and Shigella virulence"].
+[source: PMID:27770024 "each of the tested residues are essential for Spa47 ATPase activity"],
+[source: PMID:27770024 "Spa47 oligomerization and ATP hydrolysis are needed for complete T3SS apparatus formation, a proper translocator secretion profile, and Shigella virulence"].
 Nucleotide-bound structures (PDB 5YBH/5YBI/5ZT1) define the ATP site
-[PMID:30013545 "a catalytic magnesium ion and an ordered water molecule"].
+[source: PMID:30013545 "a catalytic magnesium ion and an ordered water molecule"].
 Interfacial residues supporting oligomerization were mapped in
-[PMID:31162724 "we developed a model of an activated Spa47 homo-hexamer"],
-[PMID:31162724 "many of the engineered mutants are unable to form oligomers and efficiently hydrolyze ATP in vitro"].
+[source: PMID:31162724 "we developed a model of an activated Spa47 homo-hexamer"],
+[source: PMID:31162724 "many of the engineered mutants are unable to form oligomers and efficiently hydrolyze ATP in vitro"].
 
 **Homo-oligomerization is the activation mechanism**, so the two IntAct
 `identical protein binding` rows (GO:0042802, IPI, PMID:30460850 and
 PMID:31162724) are informative rather than boilerplate self-interaction. The
 inhibitor paper also purified the oligomer
-[PMID:30460850 "we leveraged the ability to purify an active oligomeric Shigella T3SS ATPase"]
+[source: PMID:30460850 "we leveraged the ability to purify an active oligomeric Shigella T3SS ATPase"]
 and showed the inhibitors act without dissolving it
-[PMID:30460850 "the inhibitors do not function through disruption of Spa47 oligomers or by preventing T3SA formation"].
+[source: PMID:30460850 "the inhibitors do not function through disruption of Spa47 oligomers or by preventing T3SA formation"].
 
 **Location and complex.** Native Spa47 is cytoplasmic and in large complexes
-[PMID:18657109 "the native T3SS ATPase, Spa47, from the cytoplasm of Shigella flexneri"],
-[PMID:18657109 "demonstrating it to be in two distinct high-molecular-weight complexes with Spa33: MxiN and MxiK"].
+[source: PMID:18657109 "the native T3SS ATPase, Spa47, from the cytoplasm of Shigella flexneri"],
+[source: PMID:18657109 "demonstrating it to be in two distinct high-molecular-weight complexes with Spa33: MxiN and MxiK"].
 Cryo-ET of intact *S. flexneri* injectisomes places the hexamer at the hub of
 the cytoplasmic sorting platform
-[PMID:25583506 "the hub consists mainly of a hexamer of the Spa47 ATPase"],
+[source: PMID:25583506 "the hub consists mainly of a hexamer of the Spa47 ATPase"],
 aligned below the export gate
-[PMID:25583506 "Multiple contacts among those components are essential to align the Spa47 ATPase with the central channel of the MxiA protein export gate"].
+[source: PMID:25583506 "Multiple contacts among those components are essential to align the Spa47 ATPase with the central channel of the MxiA protein export gate"].
 Interactions with MxiK/SctK and MxiN/SctL were established genetically and
 biochemically
-[PMID:12864857 "we identified interactions between MxiK and Spa33 and Spa47 and between MxiN and Spa33 and Spa47"];
+[source: PMID:12864857 "we identified interactions between MxiK and Spa33 and Spa47 and between MxiN and Spa33 and Spa47"];
 MxiN/SctL regulates the enzyme differentially by oligomeric state
-[PMID:29595954 "interaction of MxiN with Spa47 requires the six N-terminal residues of Spa47 that are also necessary for stable Spa47 oligomer formation and activation"].
+[source: PMID:29595954 "interaction of MxiN with Spa47 requires the six N-terminal residues of Spa47 that are also necessary for stable Spa47 oligomer formation and activation"].
 Injectisome targeting is a property of the N-terminal domain, not of catalysis
-[PMID:31978132 "the N-terminus of Spa47, not ATPase activity, is responsible for incorporation into the injectisome"].
+[source: PMID:31978132 "the N-terminus of Spa47, not ATPase activity, is responsible for incorporation into the injectisome"].
 
 ## Energetics: why the proton terms are wrong for Spa47
 
@@ -77,12 +77,12 @@ Spa47 is a soluble cytoplasmic protein with no transmembrane segment. The
 proton motive force *is* used by the Shigella T3SS, but it is used by the
 **inner-membrane export gate MxiA/SctV**, not by the ATPase:
 
-- [PMID:27171191 "Efficient T3S requires a cytoplasmic ATPase and the proton motive force (PMF)"] —
+- [source: PMID:27171191 "Efficient T3S requires a cytoplasmic ATPase and the proton motive force (PMF)"] —
   these are listed as two separate requirements.
-- [PMID:27171191 "MxiA family proteins and their regulators are implicated in utilization of the PMF for protein export"] —
+- [source: PMID:27171191 "MxiA family proteins and their regulators are implicated in utilization of the PMF for protein export"] —
   PMF utilization is assigned to MxiA (SctV), the membrane protein.
-- [PMID:30107569 "Substrate translocation itself is mainly fueled by the PMF across the bacterial inner membrane"]
-  and [PMID:30107569 "Several conserved charged residues reside within the predicted TMD of SctV that seem to be implicated in utilization of the PMF"] —
+- [source: PMID:30107569 "Substrate translocation itself is mainly fueled by the PMF across the bacterial inner membrane"]
+  and [source: PMID:30107569 "Several conserved charged residues reside within the predicted TMD of SctV that seem to be implicated in utilization of the PMF"] —
   again the charged residues that handle protons are in SctV's TMD.
 
 So: depending on the PMF is not the same as transporting protons, and
@@ -96,7 +96,7 @@ GOA row: `GO:0046933 proton-transporting ATP synthase activity, rotational
 mechanism`, IEA, `GO_REF:0000118` (TreeGrafter), `WITH/FROM
 PANTHER:PTN001807734`.
 
-From `projects/TREEGRAFTER/rotary_atpase/node_placement.tsv`:
+From `projects/CONSERVED_FUNCTION_RECOVERY/f_type_atp_synthase/node_placement.tsv`:
 
 - `PTN008558586` is the **IBD node** carrying GO:0046933 and GO:0045259, and its
   `event_type` is **DUPLICATION**.

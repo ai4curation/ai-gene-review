@@ -15,26 +15,26 @@
 
 No functional study of either copy. The only specific mention is a single-cell atlas of larval
 brain, where olfm3a is one of the effector genes shared by glutamatergic clusters
-[PMID:34895465 "The first case was a glutamatergic pair cluster from different brain regions: tectal glutamatergic Cluster 1 and hindbrain glutamatergic Cluster 31 shared effector gene profiles including camk2n1a/stmn4/cbln2b/olfm3a/cd63, but differentially expressed TF profiles, atf5b/bhlhe41/lhx1a and ddit3/cebpb/lef1, respectively (Figure 3C)."].
+[source: PMID:34895465 "The first case was a glutamatergic pair cluster from different brain regions: tectal glutamatergic Cluster 1 and hindbrain glutamatergic Cluster 31 shared effector gene profiles including camk2n1a/stmn4/cbln2b/olfm3a/cd63, but differentially expressed TF profiles, atf5b/bhlhe41/lhx1a and ddit3/cebpb/lef1, respectively (Figure 3C)."].
 ZFIN has no curated wild-type expression for olfm3a or olfm3b (checked in the ZFIN
 wildtype-expression download, 2026-09-28).
 
 ## Mammalian OLFM3 (optimedin, noelin-3)
 
 - Secreted olfactomedin-domain glycoprotein of retina, brain and anterior eye
-  [PMID:12019210 "Optimedin and noelin are both expressed in brain and retina."];
-  [PMID:12019210 "Both optimedin and myocilin are localized in Golgi and are secreted proteins."];
+  [source: PMID:12019210 "Optimedin and noelin are both expressed in brain and retina."];
+  [source: PMID:12019210 "Both optimedin and myocilin are localized in Golgi and are secreted proteins."];
   binds myocilin via the OLF domain and homodimerizes via the N-terminus
-  [PMID:12019210 "The C-terminal olfactomedin domains are essential for interaction between optimedin and myocilin, while the N-terminal domains of both proteins are involved in the formation of protein homodimers."].
-- Pax6 target with two promoters [PMID:16115881 "There are two major splice variants of the Optimedin mRNA, Optimedin A and Optimedin B, transcribed from different promoters."].
-- Overexpression in PC12 cells changes adhesion [PMID:17054946 "Expression of optimedin induced Ca(2+)-dependent aggregation of NGF-stimulated PC12 cells and this aggregation was blocked by the expression of N-cadherin siRNA."].
-- Forms heteromers with Olfm1/Olfm2 [PMID:21228389 "Results of the present interaction study show that Olfm1, OLFM2, and Olfm3 proteins form heterodimers in the CLs and CM."].
+  [source: PMID:12019210 "The C-terminal olfactomedin domains are essential for interaction between optimedin and myocilin, while the N-terminal domains of both proteins are involved in the formation of protein homodimers."].
+- Pax6 target with two promoters [source: PMID:16115881 "There are two major splice variants of the Optimedin mRNA, Optimedin A and Optimedin B, transcribed from different promoters."].
+- Overexpression in PC12 cells changes adhesion [source: PMID:17054946 "Expression of optimedin induced Ca(2+)-dependent aggregation of NGF-stimulated PC12 cells and this aggregation was blocked by the expression of N-cadherin siRNA."].
+- Forms heteromers with Olfm1/Olfm2 [source: PMID:21228389 "Results of the present interaction study show that Olfm1, OLFM2, and Olfm3 proteins form heterodimers in the CLs and CM."].
 - Noelins 1-3 are extracellular AMPA-receptor complex constituents; triple KO reduces synaptic
-  AMPARs [PMID:37591201 "Knock out of Noelins1-3 profoundly reduced AMPARs in synapses onto excitatory and inhibitory (inter)neurons, decreased their density and clustering in dendrites, and abolished activity-dependent synaptic plasticity."].
-  Olfm3 single KO is mild [PMID:37591201 "The behavior of Noe3 KO mice appears normal and preliminary assessment of the brain sections found no defects."];
+  AMPARs [source: PMID:37591201 "Knock out of Noelins1-3 profoundly reduced AMPARs in synapses onto excitatory and inhibitory (inter)neurons, decreased their density and clustering in dendrites, and abolished activity-dependent synaptic plasticity."].
+  Olfm3 single KO is mild [source: PMID:37591201 "The behavior of Noe3 KO mice appears normal and preliminary assessment of the brain sections found no defects."];
   Noe3 transcripts are sparse and interneuron-biased in hippocampus.
 - OLFM3 co-immunoprecipitates with GluA1/GluA2 and raises seizure susceptibility in mouse
-  [PMID:32850838 "We found that OLFM3 co-immunoprecipitation with GluA1 and GluA2."].
+  [source: PMID:32850838 "We found that OLFM3 co-immunoprecipitation with GluA1 and GluA2."].
 - IBA donors for "signal transduction" are myocilin (mouse, human) and mouse Olfm1; no OLFM3
   member donates.
 

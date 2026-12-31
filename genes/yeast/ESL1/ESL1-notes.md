@@ -10,27 +10,18 @@ ESL1/ESL2 pair jointly, that is stated explicitly.
   1118 aa, 128.7 kDa. UniProt evidence level 1 (protein level). [UniProt P40456]
 - Named by Lai et al. 2013, which is the ONLY dedicated functional study of this gene.
   ESL = "EST/SMG-like". The paralog is **ESL2 = YKR096W** (>70% similarity to ESL1 along
-  the entire polypeptide). [PMID:23893744 "the previously uncharacterized yeast open
-  reading frames Yil151c and Ykr096w, share >70% similarity with each other along their
-  entire polypeptide sequence"]
+  the entire polypeptide). [source: PMID:23893744 "the previously uncharacterized yeast open reading frames Yil151c and Ykr096w, share >70% similarity with each other along their entire polypeptide sequence"]
 
 ### Domains
 - **PIN (PilT N-terminus) endonuclease domain**, C-terminal. UniProt annotates a PINc
   domain at residues **947–1087** (ECO:0000255, sequence-analysis). InterPro IPR002716
   (PIN_dom); Pfam PF13638 (PIN_4); SMART SM00670 (PINc). [UniProt P40456]
 - **14-3-3-like "Est-one-homology" (EOH) domain**, central. Not given explicit FT
-  coordinates in UniProt, but described by the primary paper. [PMID:23893744 "these two
-  proteins also share extensive similarity ... with human hEST1A/B and Drosophila and
-  Caenohabditis elegans SMG5/6 proteins ... encompassed the region corresponding to the
-  14-3-3–like Est-one-homology domain (45–51% similarity ...) and the C-terminal PIN
-  endonuclease domain (49–53% similarity ...)"]
+  coordinates in UniProt, but described by the primary paper. [source: PMID:23893744 "these two proteins also share extensive similarity ... with human hEST1A/B and Drosophila and Caenohabditis elegans SMG5/6 proteins ... encompassed the region corresponding to the 14-3-3–like Est-one-homology domain (45–51% similarity ...) and the C-terminal PIN endonuclease domain (49–53% similarity ...)"]
 - The four acidic catalytic residues of the PIN domain are **conserved** in Esl1/Esl2.
   The ESL1 "nuclease-dead" allele used in the paper carries **D952N and E982Q** (two
   substitutions); the ESL2 nuclease-dead allele carries a single D1123N substitution.
-  [PMID:23893744 "complete conservation of four critical D/E residues required for
-  nuclease activity of the PIN-domain proteins"; "The esl1-nd mutant carries two amino
-  acid substitutions (D952N and E982Q) while the esl2-nd mutant carries a single amino
-  acid substitution (D1123N)"]
+  [source: PMID:23893744 "complete conservation of four critical D/E residues required for nuclease activity of the PIN-domain proteins"] [source: PMID:23893744 "The esl1-nd mutant carries two amino acid substitutions (D952N and E982Q) while the esl2-nd mutant carries a single amino acid substitution (D1123N)"]
 - InterPro family assignment: **IPR045153 Est1/Ebs1-like**; PANTHER PTHR15696 (SMG-7 /
   telomerase-binding protein EST1A family). [UniProt P40456 DR lines]
 - N-terminal ~1–119 region is disordered (MobiDB-lite); phosphoserines at S170 and S190
@@ -53,45 +44,33 @@ between ESL1 and ESL2. ESL1-specific single-mutant results are called out below.
    hEST1A/B (SMG5/6), esl1Δ, esl2Δ and esl1Δ esl2Δ mutants have wild-type telomere
    length, normal senescence/ALT kinetics (with est2Δ), normal subtelomeric silencing
    (5-FOA), no TERRA accumulation, and no accumulation of NMD substrates (ade2-1;
-   unspliced pre-CYH2). [PMID:23893744 "Esl1 and Esl2 were not involved in
-   nonsense-mediated mRNA decay or telomere maintenance pathways"; "ESL1 and ESL2 do not
-   seem to have NMD-related functions"; "Esl1 and Esl2 are not required for
-   telomerase-dependent or alternative telomere maintenance mechanisms"]
-   → This directly REFUTES the IBA-propagated NMD (GO:0000184), telomerase holoenzyme
-     complex (GO:0005697), telomeric DNA binding (GO:0042162), and telomerase RNA binding
-     (GO:0070034) annotations for this yeast gene.
+   unspliced pre-CYH2). [source: PMID:23893744 "Esl1 and Esl2 were not involved in nonsense-mediated mRNA decay or telomere maintenance pathways"] [source: PMID:23893744 "ESL1 and ESL2 do not seem to have NMD-related functions"] [source: PMID:23893744 "Esl1 and Esl2 are not required for telomerase-dependent or alternative telomere maintenance mechanisms"]
+   → The NMD substrate assays directly support removing the IBA-propagated NMD
+     annotation (GO:0000184). The telomere-maintenance assays indirectly challenge,
+     but do not directly negate, the IBA-propagated telomerase holoenzyme complex
+     (GO:0005697), telomeric DNA binding (GO:0042162), and telomerase RNA binding
+     (GO:0070034) annotations.
 
 2. **Environment-sensing adaptive gene expression.** esl1Δ esl2Δ deregulate ~50–53
    transcripts (≥2-fold) — hexose transporters (HXT3/6/7), hexokinase HXK1, MAL genes,
    JEN1, glycogen genes (GPH1, PGM2), and one-carbon/glycine-regulon genes (GCV1/2/3,
    SHM2, ADE17) — in the direction *opposite* to the environmentally appropriate
-   response. [PMID:23893744 "absence of Esl1 and Esl2 led to more than two-fold
-   deregulation of ∼50 transcripts, most of which were expressed inversely to the
-   appropriate metabolic response to environmental nutrient supply"; "esl1Δ esl2Δ double
-   mutants may have a defect in adapting the expression of hexose and one-carbon
-   metabolism genes to environmentally appropriate requirements"]
+   response. [source: PMID:23893744 "absence of Esl1 and Esl2 led to more than two-fold deregulation of ∼50 transcripts, most of which were expressed inversely to the appropriate metabolic response to environmental nutrient supply"] [source: PMID:23893744 "esl1Δ esl2Δ double mutants may have a defect in adapting the expression of hexose and one-carbon metabolism genes to environmentally appropriate requirements"]
 
 3. **Genetic interaction with the Rim101 pH-sensing pathway.** esl1Δ esl2Δ is synthetic
    sick with rim8Δ and dfg16Δ (the arrestin-like adaptor and GPCR of the Rim101 pathway),
    and ESL2 interacts with RIM9/RIM13/RIM20 in an independent screen — supporting a role
-   parallel to Rim101 in environmental adaptation. [PMID:23893744 "esl1Δ esl2Δ double
-   mutants were synthetic sick with null mutations for Rim8 and Dfg16, which form the
-   environmental-sensing complex of the Rim101 pH response gene expression pathway"]
+   parallel to Rim101 in environmental adaptation. [source: PMID:23893744 "esl1Δ esl2Δ double mutants were synthetic sick with null mutations for Rim8 and Dfg16, which form the environmental-sensing complex of the Rim101 pH response gene expression pathway"]
 
 4. **Genome-stability / stress phenotypes (pair; some nuclease-dependent).** esl1Δ esl2Δ
    show elevated mitochondrial-genome instability (petite formation) and altered
    sensitivity to genotoxins (better on bleomycin/HU, worse on adriamycin). Bleomycin
    resistance is phenocopied by nuclease-dead alleles, implicating the PIN catalytic
-   residues in *this* phenotype. [PMID:23893744 "ESL1 and ESL2 contribute to maintenance
-   of mitochondrial genome stability"; "the nuclease-dead mutants phenocopied the
-   bleomycin sensitivity of the esl1Δ or esl2Δ mutants"]
+   residues in *this* phenotype. [source: PMID:23893744 "ESL1 and ESL2 contribute to maintenance of mitochondrial genome stability"] [source: PMID:23893744 "the nuclease-dead mutants phenocopied the bleomycin sensitivity of the esl1Δ or esl2Δ mutants"]
 
 5. **Synthetic interaction with trf4Δ** (TRAMP-complex poly(A) polymerase); esl1Δ esl2Δ
    deregulate neighboring CUTs/SUTs — but this CUT/SUT change is **nuclease-independent**
-   and not directly coupled to the coding-gene changes. [PMID:23893744 "loss of Esl1 and
-   of Esl2 lead to impaired genetic fitness with trf4Δ, rim8Δ, and dfg16Δ"; "these
-   changes in transcript levels were again independent of Esl1 and Esl2 nuclease domain
-   integrity"]
+   and not directly coupled to the coding-gene changes. [source: PMID:23893744 "loss of Esl1 and of Esl2 lead to impaired genetic fitness with trf4Δ, rim8Δ, and dfg16Δ"] [source: PMID:23893744 "these changes in transcript levels were again independent of Esl1 and Esl2 nuclease domain integrity"]
 
 ### ESL1-specific vs pair
 - Single-mutant SGA hits attributed to **esl1Δ alone**: synthetic sick with FUS3, DAL81,
@@ -106,19 +85,15 @@ between ESL1 and ESL2. ESL1-specific single-mutant results are called out below.
   catalytic residues, but no biochemical assay of Esl1 (or Esl2) endoribonuclease
   activity has been reported; the key transcriptome phenotype is *largely
   nuclease-independent*. So RNA-endonuclease activity is domain-*suggestive* but unproven
-  for ESL1. [PMID:23893744 "all other PIN domain-containing proteins characterized to
-  date exert ribonuclease activity in vitro and/or in vivo"; "Esl1 and Esl2 may regulate
-  the expression of the altered transcripts in a largely nuclease-independent manner"]
+  for ESL1. [source: PMID:23893744 "all other PIN domain-containing proteins characterized to date exert ribonuclease activity in vitro and/or in vivo"] [source: PMID:23893744 "Esl1 and Esl2 may regulate the expression of the altered transcripts in a largely nuclease-independent manner"]
 - **Direct RNA/DNA/protein substrates and partners of ESL1 are unknown.** The only
   reported physical interaction motivating the study is a two-hybrid hit with Mdt1/Pin4
   (Uetz et al. 2000, via the paper); no direct target of the EOH or PIN domain is
-  established. [PMID:23893744 "a large-scale two-hybrid screen (Uetz et al. 2000) had
-  found it to interact with two uncharacterized ... open reading frames"]
+  established. [source: PMID:23893744 "a large-scale two-hybrid screen (Uetz et al. 2000) had found it to interact with two uncharacterized ... open reading frames"]
 - **Mechanism linking ESL1 to nutrient/pH-adaptive gene expression is unknown** —
   whether it acts on mRNA stability, transcription, or the Rim101 axis, and whether the
   EOH 14-3-3-like domain mediates a regulatory protein-protein interaction (as in
-  metazoan SMG5/6→UPF1) is undetermined. [PMID:23893744 "provide a basis for future
-  investigations into the detailed mechanisms by which they exert this function"]
+  metazoan SMG5/6→UPF1) is undetermined. [source: PMID:23893744 "provide a basis for future investigations into the detailed mechanisms by which they exert this function"]
 - **Redundancy vs ESL2 and ESL1-specific role.** Almost all phenotypes are stronger in
   esl1Δ esl2Δ; the individual, non-redundant contribution of ESL1 is not resolved.
 - **Subcellular localization of Esl1 protein not experimentally reported** (no CC data in
@@ -128,21 +103,25 @@ between ESL1 and ESL2. ESL1-specific single-mutant results are called out below.
 ## Existing GOA annotations — assessment summary
 | GO term | aspect | evidence | verdict |
 |---|---|---|---|
-| GO:0000184 NMD | BP | IBA | REMOVE — directly refuted for this yeast gene (PMID:23893744) |
-| GO:0005697 telomerase holoenzyme complex | CC | IBA | REMOVE — refuted (no telomere role) |
-| GO:0042162 telomeric repeat DNA binding | MF | IBA | REMOVE — refuted (no telomere role) |
-| GO:0070034 telomerase RNA binding | MF | IBA | REMOVE — refuted (no telomere role) |
+| GO:0000184 NMD | BP | IBA | REMOVE — scoped target-specific conflict from two NMD-substrate assays vs an upf1 control (PMID:23893744) |
+| GO:0005697 telomerase holoenzyme complex | CC | IBA | UNDECIDED — maintenance phenotypes do not assay physical holoenzyme incorporation |
+| GO:0042162 telomeric repeat DNA binding | MF | IBA | UNDECIDED — maintenance phenotypes do not directly assay Esl1 DNA binding |
+| GO:0070034 telomerase RNA binding | MF | IBA | UNDECIDED — maintenance phenotypes do not directly assay Esl1 RNA binding |
 | GO:0003674 molecular_function (root) | MF | ND | KEEP_AS_NON_CORE (ND placeholder) |
 | GO:0005575 cellular_component (root) | CC | ND | KEEP_AS_NON_CORE (ND placeholder) |
-| GO:0008150 biological_process (root) | BP | ND | KEEP_AS_NON_CORE (ND placeholder) |
+| GO:0008150 biological_process (root) | BP | ND | ACCEPT — retained while the direct step underlying the double-mutant phenotypes remains unresolved |
 
-The four IBA annotations are phylogenetic propagations from the metazoan SMG5/6 / EST1A
-clade. Lai et al. 2013 experimentally tested exactly these two functions (NMD and
-telomere maintenance) in the yeast proteins and found them absent. This is a textbook
-case where experimental data in the target species overrides an IBA propagation. Note the
-NMD IBA even lists SGD:S000002614 (EBS1) among the with/from set — EBS1, not ESL1, is the
-yeast SMG7 ortholog with NMD links; ESL1's inclusion in the tree does not reflect yeast
-NMD function.
+The four IBA annotations are phylogenetic propagations from PTN000403280. The cached PAINT
+export seeds the NMD IBD from seven descendants across plants, flies, human, nematode,
+zebrafish and yeast, so `SGD:S000002614` (EBS1) is not a single-donor reason to distrust
+the ancestral placement, and the Esl1/Ebs1 subfamily split is not a validity test of that
+IBD. ESL1 descends from the positive PTN000403280 node; the NMD `REMOVE` rests only on the
+target-specific Lai et al. 2013 result that single and double esl mutants do not accumulate
+the two tested NMD substrates (`ade2-1`, `pre-CYH2`) relative to an `upf1` control. The same
+paper also tested telomere-length, senescence, subtelomeric-silencing and
+telomeric-transcript phenotypes; those are relevant negatives, but they do not directly
+measure Esl1-TLC1 RNA binding, Esl1-telomeric DNA binding or Esl1 telomerase-holoenzyme
+association.
 
 ## Deep research (falcon)
 `ESL1-deep-research-falcon.md` was generated (Edison, 21 citations, ~29 min). It is
@@ -179,3 +158,28 @@ Description, core narrative and knowledge gaps now avoid categorical loss of all
 Read the full telomerase-association report, HTML rendition and all three CSV artifacts. Its recommendations exceed its evidence: IBA-only is not an annotation failure, zero STRING experimental score is not a negative assay, and identical database scores do not trace the database source. The sequence matrix lacks executable code, sequence versions and aligned sequences; neither its reported global identity nor an uninspected subfamily name establishes interface loss. The positive IBD PTN000403280 is an actual ancestor of P40456/PTN007651903, and the related loss node is outside that lineage. NMD-substrate negatives cannot refute a separate binding/complex function by analogy.
 
 The report explicitly did not read primary full texts. Newly fetched [PMID:22544908] Fig.4 and assay Results establish purified KlEst1–Ter1 UV crosslinking despite failed EMSA, not an Esl1 negative. The previously reviewed full target paper [PMID:23893744] tests telomere outcomes, not physical Esl1 binding or complex incorporation. Retain UNDECIDED for all three telomerase assertions and record an expert/interface or direct-assay follow-up. No repeat OpenScientist call, no new process/nuclease term, and no change to the scoped canonical-NMD judgment.
+
+## 2026-10-01 current-GOA / IBA review
+
+- Refreshed ESL1 from current UniProt/GOA before editing. Current GOA still has
+  the same seven live rows: four `PANTHER:PTN000403280` IBA transfers plus the
+  three SGD ND root placeholders. No new current-GOA rows appeared and no
+  historical source signatures needed retirement.
+- Checked `interpro/panther/PTHR15696/PTHR15696-paint.tsv`. The four live IBA
+  rows remain rooted at `PANTHER:PTN000403280`. The NMD row remains a
+  target-specific conflict because Lai et al. tested `ade2-1` and `pre-CYH2`
+  RNA accumulation against an `upf1` control, while the three telomerase
+  association/binding rows remain `UNDECIDED` because the target telomere
+  phenotypes do not directly assay Esl1 binding or complex incorporation.
+- Backfilled deterministic `supporting_entities` from current GOA onto the four
+  IBA rows. The extra donor accessions do not change the IBA assessment: the
+  review is about PTN000403280's placement above P40456, not the extant donor
+  count.
+- UniProt v157 no longer carries the `GO:0000184` NMD cross-reference, but the
+  row remains live in GOA and the cached PAINT export re-dated the NMD IBD to
+  2026-08-28, so this was recorded as a UniProt-side xref difference rather
+  than a retired source assertion.
+- Searched recent literature for exact yeast ESL1/YIL151C/Est1-SMG updates and
+  found no newer ESL1-specific primary paper after Lai et al. A newer broad
+  paralog-abundance/localization resource lists the ESL1-ESL2 pair, but does
+  not justify a new GO row or a change to the open molecular-mechanism gaps.

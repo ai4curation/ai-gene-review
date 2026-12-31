@@ -17,7 +17,7 @@ that phosphorylates the free sphingoid base sphingosine to sphingosine
   phosphorylated D-erythro-sphingosine and to a lesser extent sphinganine, but not
   other lipids, such as D,L-threo-dihydrosphingosine, N, N-dimethylsphingosine,
   diacylglycerol, ceramide, or phosphatidylinositol." [PMID:10802064]
-- Cofactor Mg2+ [file:human/SPHK1/SPHK1-uniprot.txt, "Name=Mg(2+)"]; kinetics
+- Cofactor Mg2+ [source: file:human/SPHK1/SPHK1-uniprot.txt "Name=Mg(2+)"]; kinetics
   KM=14 uM sphingosine, KM=77 uM ATP [PMID:10947957].
 - Crystal structures (2.0–2.3 Å) show a two-domain architecture with the catalytic
   site in a cleft and a hydrophobic lipid-binding pocket; Asp81 is the catalytic

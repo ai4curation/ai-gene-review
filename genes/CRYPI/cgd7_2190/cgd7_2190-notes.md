@@ -1,0 +1,21 @@
+# Guanylate kinase (cgd7_2190, Q5CYI7)
+
+The Q5CYI7 sequence belongs to the catalytic SF13 branch of PTHR23117. The family also contains the phosphonate-pathway kinase PhnN and the noncatalytic GK domain of LRGUK. Its guanylate-kinase-specific InterPro signature IPR017665 and SF13 membership support the assignment at the GMP-to-GDP step of purine nucleotide interconversion. By contrast, UniRule UR000400325 recognizes the broader PS50052 domain and supplies the nucleotide-binding, ATP-binding, kinase and transferase rows. The encoded reaction uses ATP to convert GMP to GDP. Nucleoside-diphosphate kinase performs the subsequent GDP-to-GTP step. [InterPro signature](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR017665/) · [UniRule](https://www.uniprot.org/unirule/UR000400325) · [PTHR23117 family review](../../../interpro/panther/PTHR23117/PTHR23117-review.yaml) · [Purine nucleotide interconversion](../../../modules/purine_nucleotide_interconversion.yaml)
+
+## Catalysis and family-level evidence
+
+Konrad characterized yeast GUK1 and described its reversible phosphoryl transfer between ATP and GMP. Kandeel et al. assayed the P. falciparum guanylate kinase. Its preference for GMP over dGMP supports the reaction assignment in apicomplexans. The measured efficiency ratio belongs to that enzyme. An exact Europe PMC search for “cgd7_2190” or “Q5CYI7”, supplemented with “Cryptosporidium parvum” and “guanylate kinase” in title or abstract, returned no records on 19 December 2026. Catalysis and substrate binding in Q5CYI7 therefore remain predictions in this review. [Yeast GUK1](https://pubmed.ncbi.nlm.nih.gov/1334480/) · [P. falciparum enzyme](https://pubmed.ncbi.nlm.nih.gov/18374996/)
+
+The PAINT snapshot records gains for GMP kinase activity and GDP biosynthesis at PTN000563396. The activity seeds include the experimentally annotated P. falciparum protein Q8I2M1. Yeast and rat provide the process seeds. Losses on the PhnN and LRGUK branches agree with the family review's SF13 restriction. If PAINT adds Iowa II, Q5CYI7 is a candidate for these two gains. The existing activity row is electronic, with the PANTHER node among its source entities. [PAINT snapshot](../../../interpro/panther/PTHR23117/PTHR23117-paint.tsv) · [Iowa II coverage audit](../../../projects/EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.md)
+
+## Localization
+
+The QuickGO cytosol row names PTN000563396. The PAINT snapshot assigns cytoplasm to this node, and yeast GUK1 inherits that broad term. The yeast cytosol annotations come from separate SGD pathway records. The explicit PAINT cytosol gain at PTN000563470 has bacterial Gmk seed P60546. The source check concerns which node supplied the TreeGrafter row. [PAINT snapshot](../../../interpro/panther/PTHR23117/PTHR23117-paint.tsv) · [Yeast GUK1 annotations](../../yeast/GUK1/GUK1-goa.tsv)
+
+The Q5CYI7 kinase domain starts at residue 2, leaving no long N-terminal extension. The short human GUK1 isoform was found in the cytosol. This makes cytosol plausible for Q5CYI7, although native parasite localization remains unmeasured. CpAK has a eukaryotic cytosol gain and separate parasite metabolic evidence. Neither supplies a location for Q5CYI7. [Human localization study](https://pubmed.ncbi.nlm.nih.gov/39230499/) · [CpAK review](../CpAK/CpAK-ai-review.yaml)
+
+Falcon and Perplexity were unavailable. The primary literature, ontology relationships and ancestral assignments were checked manually.
+
+Residues 9–16 are the UniProt ATP-binding feature. The sequence comparison in Q5CYI7 spans the broader phosphate-binding loop at 9–17, the GMP-binding region at 31–45 and the lid segment at 96–105. The latter two segments correspond to residues 33–47 and 98–107 in the canonical human Q16774 sequence. The guanylate kinase-specific NCBIfam signature TIGR03263 and PANTHER subfamily SF13 support the catalytic assignment independently of the family review.
+
+The pathway reconstruction identified dependence on host-derived purines. Subsequent work found evidence of direct import of host purine nucleotides. Neither paper establishes that Q5CYI7 itself is essential. [Purine salvage reconstruction](https://pubmed.ncbi.nlm.nih.gov/14973196/) · [Host nucleotide uptake](https://pubmed.ncbi.nlm.nih.gov/31570573/)

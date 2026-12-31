@@ -18,9 +18,7 @@ evidence from the original yeast characterization [PMID:9162072]. The 2024
 S. pombe Shy1/SURF1 homolog study provides newer ortholog corroboration for
 mitochondrial localization and complex IV assembly, but it also reports that
 S. pombe shy1 deletion does not critically disrupt respiratory-chain assembly
-[PMID:39289458 "Unlike its homologs, deletion of shy1 does not critically
-disrupt respiratory chain assembly, indicating the presence of the compensatory
-mechanism(s) within S. pombe that ensure mitochondrial functionality."]. I
+[source: PMID:39289458 "Unlike its homologs, deletion of shy1 does not critically disrupt respiratory chain assembly, indicating the presence of the compensatory mechanism(s) within S. pombe that ensure mitochondrial functionality."]. I
 therefore treated it as corroborating ortholog context rather than direct
 S. cerevisiae evidence.
 
@@ -41,3 +39,20 @@ direct S. cerevisiae SHY1 paper. The relevant recent paper is Luo et al. 2024 on
 the S. pombe SURF1 homolog Shy1 [PMID:39289458], which is useful for IBA
 ortholog context because PomBase:SPBC1215.01 appears in the GOA
 `WITH/FROM` field for the mitochondrial IBA.
+
+## 2026-10-01 current GOA refresh
+
+Refreshing GOA added updated exact-source IBA rows for `GO:0005739
+mitochondrion` and `GO:0033617 mitochondrial respiratory chain complex IV
+assembly`, both still traced to the same SURF1-family PAINT node,
+`PANTHER:PTN000603741`. The 2026-10-01 PAINT export adds the mouse `MGI:MGI:98443`
+seed to both rows while retaining direct S. cerevisiae SHY1 support and the
+same inherited mitochondrial-localization and complex-IV-assembly calls, so I
+accepted the refreshed rows and marked the previous no-MGI/no-qualifier
+duplicates as retired provenance.
+
+The current GOA export has also withdrawn the `GO:0051082 unfolded protein
+binding` IMP row from PMID:11389896. I left that older MODIFY review in place
+with `retired: true` because the literature still supports a Shy1 role in
+stabilizing complex IV assembly intermediates rather than a broad
+unfolded-protein-binding activity.

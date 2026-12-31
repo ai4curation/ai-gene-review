@@ -26,25 +26,17 @@
   This self appearance is expected IBA evidence, not circularity.
 - SlyD is also a nickel metallochaperone for [NiFe]-hydrogenase maturation. Loss of
   slyD reduces nickel accumulation and hydrogenase processing, while excess nickel
-  rescues the phenotypes [PMID:15569666, “These experiments demonstrate that SlyD
-  has a role in the nickel insertion step of the hydrogenase maturation pathway”].
-  SlyD stimulates nickel release from HypB [PMID:17426034, “SlyD stimulates release
-  of nickel from the high affinity Ni(II)-binding site of HypB”] and contacts HycE
-  before metal insertion [PMID:21185288, “A SlyD-HycE interaction preceding both
-  iron and nickel insertion to the enzyme was detected”]. GO:0170061 is therefore
+  rescues the phenotypes [source: PMID:15569666 "These experiments demonstrate that SlyD has a role in the nickel insertion step of the hydrogenase maturation pathway"].
+  SlyD stimulates nickel release from HypB [source: PMID:17426034 "SlyD stimulates release of nickel from the high affinity Ni(II)-binding site of HypB"] and contacts HycE
+  before metal insertion [source: PMID:21185288 "A SlyD-HycE interaction preceding both iron and nickel insertion to the enzyme was detected"]. GO:0170061 is therefore
   an evidence-matched authored term.
 - Nickel maturation is separable from PPIase catalysis: PPIase-deficient mutants do
-  not show corresponding hydrogenase-production defects [PMID:17720786, “Mutations
-  that result in deficient PPIase activity do not produce corresponding decreases
-  in the other activities of SlyD in vitro or in hydrogenase production levels in
-  vivo”].
+  not show corresponding hydrogenase-production defects [source: PMID:17720786 "Mutations that result in deficient PPIase activity do not produce corresponding decreases in the other activities of SlyD in vitro or in hydrogenase production levels in vivo"].
 
 ## Holdase ontology gap
 
 - The insert-in-flap domain directly recognizes unfolded or partially folded clients
-  and slows insulin aggregation [PMID:19356587, “NMR titration experiments revealed
-  that the IF domain recognizes and binds unfolded or partially folded proteins and
-  peptides. Insulin aggregation is markedly slowed by SlyD*”]. This is a constitutive,
+  and slows insulin aggregation [source: PMID:19356587 "NMR titration experiments revealed that the IF domain recognizes and binds unfolded or partially folded proteins and peptides. Insulin aggregation is markedly slowed by SlyD*"]. This is a constitutive,
   ATP-independent in-situ holdase activity.
 - GO:0051082 is now obsolete and has disappeared from the current SlyD GOA. It should
   not remain as an authored core-function ID. GO:0140309 is also not evidence-matched:

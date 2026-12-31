@@ -1,7 +1,7 @@
 # BIT2 (YBR270C) curation notes
 
 Journal-style working notes for the AI GO-annotation review of *Saccharomyces cerevisiae* BIT2.
-Provenance is recorded inline as `[PMID:xxxx "verbatim supporting text"]` or `[source "..."]`.
+Provenance is recorded inline as `[source: PMID:xxxx "verbatim supporting text"]` or `[source "..."]`.
 BIT2-specific evidence is kept strictly separate from evidence about its paralog BIT61.
 
 ## Identity (from UniProt P38346 / SGD S000000474)
@@ -39,9 +39,7 @@ BIT2-specific evidence is kept strictly separate from evidence about its paralog
    - GOA: `GO:0031932 TORC2 complex`, **IDA**, PMID:15689497, assigned by SGD (part_of). This is the
      experimental anchor for complex membership.
    - The TORC2 subunit inventory in the cryo-EM paper explicitly names BIT2 as an alternative
-     paralog subunit: [PMID:29170376 "TORC2 (mTORC2) is composed of Tor2 (mTOR), Lst8 (mLst8/GβL),
-     Avo1 (hSin1), Avo2 (no ortholog), Avo3 (Rictor) and Bit61 or its paralog Bit2 (Protor1 or
-     Protor2)."]. NOTE: TORC2 contains **Bit61 *or* Bit2** — the two paralogs are alternative,
+     paralog subunit: [source: PMID:29170376 "TORC2 (mTORC2) is composed of Tor2 (mTOR), Lst8 (mLst8/GβL), Avo1 (hSin1), Avo2 (no ortholog), Avo3 (Rictor) and Bit61 or its paralog Bit2 (Protor1 or Protor2)."]. NOTE: TORC2 contains **Bit61 *or* Bit2** — the two paralogs are alternative,
      largely interchangeable accessory subunits of the same complex.
 2. **BIT2 physically interacts with TORC2 components / effectors.**
    - UniProt SUBUNIT: "Interacts with the target of rapamycin complex 2 (TORC2) subunit TSC11 and
@@ -49,8 +47,7 @@ BIT2-specific evidence is kept strictly separate from evidence about its paralog
    - These are the physical-interaction data (Ito et al. 2001 genome-wide two-hybrid PMID:11283351;
      Fadri et al. 2005 PMID:15689497) that place BIT2 in the TORC2/Slm1-Slm2 interaction network.
    - CAUTION: PMID:15689497 is cached **abstract-only** (`full_text_available: false`); its abstract
-     foregrounds **Slm1/Slm2 binding Avo2 and Bit61** [PMID:15689497 "Slm1 and Slm2 physically
-     interact with Avo2 and Bit61, two components of the TORC2 signaling complex"]. The BIT2 IDA to
+     foregrounds **Slm1/Slm2 binding Avo2 and Bit61** [source: PMID:15689497 "Slm1 and Slm2 physically interact with Avo2 and Bit61, two components of the TORC2 signaling complex"]. The BIT2 IDA to
      TORC2 complex is attributed by the SGD curator to this paper, so the BIT2-specific data are in
      the full text / figures that I cannot see. Per project rules I do NOT remove or downgrade the
      experimental IDA on the basis that the abstract names the paralog.
@@ -64,10 +61,7 @@ BIT2-specific evidence is kept strictly separate from evidence about its paralog
 
 - The **cryo-EM TORC2 structure was solved from TORC2 purified via Bit61-TAP in a *bit2Δ* strain**;
   the structural placement ("Finger2", the acute angle of the rhombohedron, contact with Avo3) is
-  therefore for **Bit61, not BIT2**: [PMID:29170376 "TORC2 was prepared through pull-down of
-  TAP-tagged Bit61 from yeast extracts lacking Bit2"] and [PMID:29170376 "despite the fact that we
-  purified TORC2 via tagged Bit61 from cells lacking Bit2, the density for the Bit61 subunit is not
-  well-defined, and beyond a general localization to Finger2, we cannot conclude more."]. I will NOT
+  therefore for **Bit61, not BIT2**: [source: PMID:29170376 "TORC2 was prepared through pull-down of TAP-tagged Bit61 from yeast extracts"] and [source: PMID:29170376 "despite the fact that we purified TORC2 via tagged Bit61 from cells lacking Bit2, the density for the Bit61 subunit is not well-defined, and beyond a general localization to Finger2, we cannot conclude more."]. I will NOT
   cite the Finger2/edge placement as BIT2 evidence — only the general "Bit61 or its paralog Bit2 is
   a TORC2 subunit" statement is BIT2-applicable.
 - BIT61 (YJL058C, P47041) has its own SGD phenotypes (decreased competitive fitness on minimal/SC
@@ -145,3 +139,11 @@ literature (PMID:15689497, PMID:11283351, PMID:29170376), the PANTHER/InterPro f
 - SGD locus page S000000474 — phenotype/paralog summary (viable null; oxidative-stress &
   farnesyltransferase-inhibitor sensitivities; WGD paralog BIT61).
 - GO_REF:0000015 (ND policy), GO_REF:0000033 (phylogenetic IBA) — method references.
+
+## 2026-10-01 Update: PTHR32428 IBA source review
+
+- Refreshed BIT2 from QuickGO and UniProt. The live GOA set still has seven rows; the refresh backfilled exact `supporting_entities` on the four IBA rows and the IC row without creating stale or new source assertions.
+- Re-read the cached PTHR32428 PAINT export. `PANTHER:PTN001286149` is the current IBD source node for `GO:0031932 TORC2 complex`, `GO:0019887 protein kinase regulator activity`, and `GO:0038203 TORC2 signaling`; `PANTHER:PTN001286169` is the current fungal Bit61/Bit2 source node for `GO:0007163 establishment or maintenance of cell polarity`.
+- Follow-up on PR 3725 corrected the `GO:0019887 protein kinase regulator activity` propagation root cause from `NO_FAILURE_NON_CORE` to `TERM_SCOPING_PROBLEM`: the PTHR32428 node supports kinase-regulator activity for TORC2 accessory subunits, but the live `enables` qualifier is less precise than `contributes_to` for BIT2.
+- Kept the action calls unchanged: TORC2 complex and TORC2 signaling are core for BIT2, while the broader cell-polarity and kinase-regulator IBAs remain non-core because the direct BIT2 molecular contribution is unresolved. Also kept SGD's `GO:0003674 molecular_function` ND row as a truthful MF-dark marker.
+- Searched for newer BIT2/TORC2 literature and cached PMID:41997113, the 2026 endogenous yeast TORC2 structure. Its abstract describes refined positions and interactions for TORC2-specific subunits and Avo1/Avo3-mediated activation, but it does not mention BIT2 or assign a BIT2-specific function, so it does not change the curation.

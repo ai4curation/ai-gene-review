@@ -30,6 +30,8 @@ from typing import Any, Iterable, Optional
 
 import yaml
 
+from ai_gene_review import uniprot_http
+
 INTERPRO = "https://www.ebi.ac.uk/interpro/api"
 UNIPROT = "https://rest.uniprot.org"
 _UA = {"User-Agent": "ai-gene-review/module-scan"}
@@ -120,11 +122,10 @@ def extract_components(module_data: dict) -> list[Component]:
 # HTTP helpers
 # --------------------------------------------------------------------------- #
 def _get(url: str, accept: str = "application/json", timeout: int = 60) -> Optional[bytes]:
+    """GET ``url`` with the shared retry and back-off; ``None`` for an empty (204) reply."""
     req = urllib.request.Request(url, headers={**_UA, "Accept": accept})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        if getattr(r, "status", 200) == 204:
-            return None
-        return r.read()
+    body, _ = uniprot_http.urlopen_read(req, timeout=timeout)
+    return body or None
 
 
 def interpro_members(interpro_id: str, taxon: str, page_size: int = 200) -> list[str]:

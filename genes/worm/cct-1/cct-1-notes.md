@@ -27,61 +27,41 @@ machine; it folds actin, tubulin, and a subset of other cytosolic proteins.
 
 1. **cct-1 is the alpha subunit of a large ATP-binding chaperonin complex in
    C. elegans (experimental, worm-specific).**
-   [PMID:7758963 "Ce TCP-1 is a 57-kDa protein subunit of a high-molecular-mass
-   complex capable of binding ATP"] — direct biochemical evidence (sucrose gradient
+   [source: PMID:7758963 "Ce TCP-1 is a 57-kDa protein subunit of a high-molecular-mass complex capable of binding ATP"] — direct biochemical evidence (sucrose gradient
    + ATP-agarose) that the C. elegans TCP-1/CCT-1 protein is a subunit of a large
    ATP-binding complex. Also: single-copy gene on chromosome II, transcript
-   constant through development [PMID:7758963 "the overall level of the tcp-1
-   transcript is approximately constant throughout the development of the
-   nematode"], and unlike Hsp60 it is not heat-inducible ("tcp-1 is not upregulated
+   constant through development [source: PMID:7758963 "the overall level of the tcp-1 transcript is approximately constant throughout the development of the nematode"], and unlike Hsp60 it is not heat-inducible ("tcp-1 is not upregulated
    at elevated temperatures, but instead appears to be down-regulated").
 
 2. **The C. elegans CCT complex contains CCT-1 as a subunit (experimental IDA).**
-   [PMID:9434769 "The chaperonin containing TCP-1 (CCT) from the free-living
-   nematode Caenorhabditis elegans was purified and shown to contain at least seven
-   subunit species ranging from 52-65 kDa"] with Western blots using anti-CCT-1 and
+   [source: PMID:9434769 "The chaperonin containing TCP-1 (CCT) from the free-living nematode Caenorhabditis elegans was purified and shown to contain at least seven subunit species ranging from 52-65 kDa"] with Western blots using anti-CCT-1 and
    anti-CCT-5 antibodies; the worm CCT subunit composition closely matches bovine
    CCT. This paper is the basis for the WormBase IDA annotations
    (GO:0005832 chaperonin-containing T-complex; GO:0005634 nucleus).
 
 3. **CCT/TRiC is an ATP-dependent foldase for actin and tubulin (conserved
    mechanism).**
-   [PMID:16762366 "The eukaryotic cytosolic chaperonin CCT is an essential
-   ATP-dependent protein folding machine whose action is required for folding the
-   cytoskeletal proteins actin and tubulin, and a small number of other substrates,
-   including members of the WD40-propellor repeat-containing protein family"];
-   purified yeast CCT catalyses actin folding [PMID:16762366 "Yeast CCT catalyses
-   the folding of yeast ACT1p and human beta-actin with nearly identical rate
-   constants and yields"].
+   [source: PMID:16762366 "The eukaryotic cytosolic chaperonin CCT is an essential ATP-dependent protein folding machine whose action is required for folding the cytoskeletal proteins actin and tubulin, and a small number of other substrates, including members of the WD40-propellor repeat-containing protein family"];
+   purified yeast CCT catalyses actin folding [source: PMID:16762366 "Yeast CCT catalyses the folding of yeast ACT1p and human beta-actin with nearly identical rate constants and yields"].
 
 4. **The eight subunits are non-equivalent and form a stoichiometric ring.**
-   [PMID:15704212 "Eukaryotic chaperonins, the Cct complexes, are assembled into
-   two rings, each of which is composed of a stoichiometric array of eight different
-   subunits, which are denoted Cct1p-Cct8p"] and "These results provide evidence for
+   [source: PMID:15704212 "Eukaryotic chaperonins, the Cct complexes, are assembled into two rings, each of which is composed of a stoichiometric array of eight different subunits, which are denoted Cct1p-Cct8p"] and "These results provide evidence for
    functional differences among Cct subunits and for physiological properties of
    unassembled subunits."
 
 5. **In C. elegans the CCT subunits (cct-1..cct-8) are ubiquitously expressed,
    essential for embryogenesis, and required in vivo for actin/tubulin biogenesis.**
-   [PMID:25143409 "The C. elegans genome contains eight genes encoding the
-   individual CCT subunits (cct-1 to cct-8)...These genes are ubiquitously expressed
-   during all developmental stages and are essential for embryogenesis"];
-   [PMID:25143409 "In C. elegans, CCT is important for tubulin folding and
-   microtubule growth in the early embryo"]; loss of CCT causes actin/tubulin
-   biogenesis failure and [PMID:25143409 "essential for proper formation of
-   microvilli in intestinal cells"]. IFB-2 intermediate filament is unaffected —
+   [source: PMID:25143409 "The C. elegans genome contains eight genes encoding the individual CCT subunits (cct-1 to cct-8)...These genes are ubiquitously expressed during all developmental stages and are essential for embryogenesis"];
+   [source: PMID:25143409 "In C. elegans, CCT is important for tubulin folding and microtubule growth in the early embryo"]; loss of CCT causes actin/tubulin
+   biogenesis failure and [source: PMID:25143409 "essential for proper formation of microvilli in intestinal cells"]. IFB-2 intermediate filament is unaffected —
    substrate specificity for actin/tubulin.
 
 6. **Subcellular localization: predominantly cytoplasmic.**
-   [PMID:25143409 "Immunostaining using an anti-CCT-5 antibody showed that CCT
-   existed diffusely in the cytoplasm but less in the nucleus"]. Consistent with
+   [source: PMID:25143409 "Immunostaining using an anti-CCT-5 antibody showed that CCT existed diffusely in the cytoplasm but less in the nucleus"]. Consistent with
    UniProt SUBCELLULAR LOCATION: Cytoplasm.
 
 7. **cct-1 promoter drives expression in neuronal and muscle tissues** (transcriptional
-   reporter), consistent with actin/tubulin-rich tissues [PMID:9434769 "Expression
-   of a reporter gene under the control of the C. elegans cct-1 promoter is found to
-   be mainly restricted to neuronal and muscle tissues, an observation which is
-   consistent with the participation of CCT in actin and tubulin folding"].
+   reporter), consistent with actin/tubulin-rich tissues [source: PMID:9434769 "Expression of a reporter gene under the control of the C. elegans cct-1 promoter is found to be mainly restricted to neuronal and muscle tissues, an observation which is consistent with the participation of CCT in actin and tubulin folding"].
 
 ## NOT known / uncertain
 
@@ -135,3 +115,17 @@ contributes_to_molecular_function = ATP-dependent protein folding chaperone
 (GO:0006457), in_complex = chaperonin-containing T-complex (GO:0005832),
 locations = cytoplasm (GO:0005737). Unlike theta (a low-ATPase subunit), alpha
 retains a canonical nucleotide-binding/ATPase site.
+
+## WormBase description follow-up (2026-10-30)
+
+The WormBase description says CCT-1 is "required to repress SKN-1-dependent
+transcription of gst-4". The likely source is the RNAi survey of Kahn et al.
+(PMID:17714076, abstract only in cache), which reports that knockdown of chaperonin
+components causes SKN-1 nuclear localization and sometimes gst-4 induction
+[source: PMID:17714076 "RNAi knockdown of ubiquitin-specific hydrolases and chaperonin components also caused nuclear localization of SKN-1 and, in some cases, also induced gst-4 transcription."]. The abstract does not name cct-1. A
+later screen found the same for the beta subunit cct-2 [source: PMID:20700440 "knockdown of the chaperonin cct-2 and the proteasome lid subunit rpn-9 upregulated SKN-1 target genes in a skn-1-dependent manner without detectably increasing the presence of SKN-1 in nuclei"]. This is best read as an indirect proteostasis-stress readout of
+losing CCT folding capacity, not a regulatory activity of CCT-1 on SKN-1, so no GO
+annotation is proposed. The RNAi phenotypes in the same description
+(pronuclear-centrosome rotation, spindle positioning, meiosis, distal tip cell
+migration) are consistent with loss of tubulin and actin folding and are likewise
+treated as peripheral.

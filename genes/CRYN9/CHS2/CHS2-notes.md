@@ -1,0 +1,5 @@
+# H99 CHS2 annotation notes
+
+QuickGO lists eight rows for J9VQ06 (CNAG_03326), six IEA and two ISS. H99 has no PAINT IBA in this snapshot. TreeGrafter cites a leaf from the distinct JEC21 reference strain. The root annotation supports the biosynthetic process, and membership in SF44 links H99 Chs2 to an independently imaged septal synthase. [TreeGrafter placement](CHS2-bioinformatics/RESULTS.md) · [Weber et al.](https://doi.org/10.1105/tpc.105.037341)
+
+The two ISS rows use H99 Chs3 as their sequence donor. Both enzymes conserve chitin synthesis, but only Chs3 is implicated by the Banks et al. chitosan result used here. The SF44 assignment also distinguishes H99 Chs2 from the budding-yeast primary-septum enzyme of the same name (P14180, SF38). The surface phenotype reported for H99 Chs2 is consistent with a role in the cell wall. Direct activity, location and isoform-selective inhibitor sensitivity are distinct evidence questions. [Banks et al.](https://doi.org/10.1128/EC.4.11.1902-1912.2005) · [Rodrigues et al.](https://doi.org/10.1016/j.tcsw.2018.05.002)

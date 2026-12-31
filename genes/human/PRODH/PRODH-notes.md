@@ -11,24 +11,24 @@ L-proline to (S)-1-pyrroline-5-carboxylate (P5C), a FAD-dependent dehydrogenase
 that donates electrons to the mitochondrial electron transport chain (ubiquinone).
 
 - Reaction (UniProt CATALYTIC ACTIVITY, EC 1.5.5.2):
-  [file:human/PRODH/PRODH-uniprot.txt "Reaction=L-proline + a quinone = (S)-1-pyrroline-5-carboxylate + a"]
-- FUNCTION: [file:human/PRODH/PRODH-uniprot.txt "Converts proline to delta-1-pyrroline-5-carboxylate."]
-- Cofactor FAD: [file:human/PRODH/PRODH-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692;"]
-- Pathway: [file:human/PRODH/PRODH-uniprot.txt "L-proline degradation into L-"] glutamate; step 1/2.
+  [source: file:human/PRODH/PRODH-uniprot.txt "Reaction=L-proline + a quinone = (S)-1-pyrroline-5-carboxylate + a"]
+- FUNCTION: [source: file:human/PRODH/PRODH-uniprot.txt "Converts proline to delta-1-pyrroline-5-carboxylate."]
+- Cofactor FAD: [source: file:human/PRODH/PRODH-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692;"]
+- Pathway: [source: file:human/PRODH/PRODH-uniprot.txt "L-proline degradation into L-"] glutamate; step 1/2.
 - GO:0004657 "proline dehydrogenase activity" definition matches exactly: "L-proline + a
   quinone = (S)-1-pyrroline-5-carboxylate + a quinol + H+" (OLS/go.db). This is the correct
   catalytic MF; verified experimentally in [PMID:15662599].
 
 Bender et al. 2005 directly assayed POX activity of WT and mutant PRODH and describe it as a
 "mitochondrial inner-membrane enzyme that catalyzes the first step in the proline"
-degradation pathway [PMID:15662599 "mitochondrial inner-membrane enzyme that catalyzes the first step in the proline"].
+degradation pathway [source: PMID:15662599 "mitochondrial inner-membrane enzyme that catalyzes the first step in the proline"].
 The EC=1.5.5.2 and FAD cofactor are ECO:0000269|PubMed:15662599 in UniProt.
 
 ## Localization
 
-- UniProt SUBCELLULAR LOCATION: [file:human/PRODH/PRODH-uniprot.txt "Mitochondrion matrix."]
+- UniProt SUBCELLULAR LOCATION: [source: file:human/PRODH/PRODH-uniprot.txt "Mitochondrion matrix."]
 - Reactome (R-HSA-70670) and Bender 2005: the enzyme is tightly bound to the inner
-  mitochondrial membrane [reactome:R-HSA-70670 "coupled to the conversion of FAD to FADH2 is the first step in proline breakdown"].
+  mitochondrial membrane [source: Reactome:R-HSA-70670 "coupled to the conversion of FAD to FADH2 is the first step in proline breakdown"].
 - Functionally, PRODH is an inner-membrane-associated flavoprotein whose FAD passes electrons to
   ubiquinone in the ETC; the enzyme is bound to the matrix face of the inner membrane. Both
   GO:0005743 (inner membrane, TAS/Reactome) and GO:0005759 (matrix, IEA/SubCell) are consistent.
@@ -37,7 +37,7 @@ The EC=1.5.5.2 and FAD cofactor are ECO:0000269|PubMed:15662599 in UniProt.
 ## Secondary / regulatory functions (genuine, non-core)
 
 - p53 target ("PIG6"). Induced during p53/TP53-induced apoptosis
-  [file:human/PRODH/PRODH-uniprot.txt "During p53/TP53-induced apoptosis."]. Polyak et al. 1997
+  [source: file:human/PRODH/PRODH-uniprot.txt "During p53/TP53-induced apoptosis."]. Polyak et al. 1997
   identified PRODH among p53-induced redox genes as part of a ROS-generating apoptotic program
   [PMID:9305847] — this is the basis of the NAS annotation to GO:0008631 (intrinsic apoptotic
   signaling in response to oxidative stress). PRODH generates ROS/superoxide during proline
@@ -58,7 +58,7 @@ The EC=1.5.5.2 and FAD cofactor are ECO:0000269|PubMed:15662599 in UniProt.
   degradation pathway as using **hydroxyproline oxidase (HPOX)** as the first enzyme — this is the
   distinct paralog PRODH2 (HYPDH), NOT PRODH. PRODH oxidizes L-proline; 4-hydroxy-L-proline is the
   substrate of PRODH2. The paper does not implicate PRODH in hydroxyproline catabolism
-  [PMID:21998747 "hydroxyproline oxidase (HPOX)"]. This looks like a paralog mis-attribution /
+  [source: PMID:21998747 "hydroxyproline oxidase (HPOX)"]. This looks like a paralog mis-attribution /
   over-annotation. It is TAS (not experimental), so MARK_AS_OVER_ANNOTATED (conservative; not
   removed).
 
@@ -87,3 +87,15 @@ GO:1903376 regulation of oxidative-stress neuron apoptosis (IDA) → KEEP_AS_NON
 
 GO:0010133 "L-proline catabolic process to L-glutamate" (in UniProt DR line as IBA:GO_Central) is
 now OBSOLETE in GO — not present in the seeded GOA TSV, so not reviewed; would map to GO:0006562.
+
+## 2026-10-09 completion pass (alignment with dismech Hyperprolinemia Type 1)
+
+- Re-checked all 18 GOA rows; dispositions above stand. Status set to COMPLETE.
+- PMID:23743200 (DJ-1/PYCR1): abstract does not mention PRODH, but PubMed MeSH terms for the
+  paper include "Proline Oxidase", so PRODH appears in the full text (not accessible here).
+  The IDA GO:1903376 annotation stays KEEP_AS_NON_CORE.
+- Added disease anchors: [source: PMID:17412540 "Hyperprolinemia type I (HPI) results from a deficiency of proline oxidase (POX),"]
+  and [source: PMID:18806117 "Hyperprolinemia type I (HPI) is a result of a deficiency in POX."]; the latter also names
+  hydroxyproline oxidase (PRODH2) as the hyperhydroxyprolinemia enzyme, supporting the over-annotation call on GO:0019470.
+- dismech Hyperprolinemia_Type_1 binds GO:0004657 (DECREASED), GO:0006562 (DECREASED) and
+  GO:0005743 on its PRODH node: identical to core function 1 here.

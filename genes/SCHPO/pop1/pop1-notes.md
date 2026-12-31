@@ -36,49 +36,49 @@ and diploidise on refeeding (fully suppressed by rum1 deletion).
 ## Key evidence (verbatim quotes)
 
 - Founding paper, ploidy and substrates.
-  [PMID:9203581 "By screening for sterile mutants that show increased ploidy, we have identified a new gene, pop1+, in mutants that become polyploid."]
-  [PMID:9203581 "In a pop1 mutant Rum1 and Cdc18 proteins become accumulated to high levels."]
-  [PMID:9203581 "The high ploidy phenotype in the pop1 mutant is dependent on the presence of the rum1+ gene, whereas the accumulation of Cdc18 is independent of Rum1."]
-  [PMID:9203581 "In the pop1 mutant, however, no ubiquitinated forms of these proteins are detected."]
-  [PMID:9203581 "Finally we show that Pop1 binds Cdc18 in vivo."]
-  [PMID:9203581 "We propose that Pop1 functions as a recognition factor for Rum1 and Cdc18, which are subsequently ubiquitinated and targeted to the 26S proteasome for degradation."]
+  [source: PMID:9203581 "By screening for sterile mutants that show increased ploidy, we have identified a new gene, pop1+, in mutants that become polyploid."]
+  [source: PMID:9203581 "In a pop1 mutant Rum1 and Cdc18 proteins become accumulated to high levels."]
+  [source: PMID:9203581 "The high ploidy phenotype in the pop1 mutant is dependent on the presence of the rum1+ gene, whereas the accumulation of Cdc18 is independent of Rum1."]
+  [source: PMID:9203581 "In the pop1 mutant, however, no ubiquitinated forms of these proteins are detected."]
+  [source: PMID:9203581 "Finally we show that Pop1 binds Cdc18 in vivo."]
+  [source: PMID:9203581 "We propose that Pop1 functions as a recognition factor for Rum1 and Cdc18, which are subsequently ubiquitinated and targeted to the 26S proteasome for degradation."]
 
 - ste16 = pop1; starvation G1 arrest.
-  [PMID:9472077 "We isolated the sterile mutants which were defective in G1 arrest following nitrogen starvation."]
-  [PMID:9472077 "The ste16 disruptant was viable, but arrested the cell cycle in the G2-phase after the nutritional down-shift."]
-  [PMID:9472077 "This diploidization phenomenon was completely suppressed by the null mutation of rum1 encoding the inhibitor of Cdc2 kinase."]
-  [PMID:9472077 "As the Rum1 protein level was remarkably elevated in the ste16Delta, the Ste16 protein negatively controls the Rum1 level."]
+  [source: PMID:9472077 "We isolated the sterile mutants which were defective in G1 arrest following nitrogen starvation."]
+  [source: PMID:9472077 "The ste16 disruptant was viable, but arrested the cell cycle in the G2-phase after the nutritional down-shift."]
+  [source: PMID:9472077 "This diploidization phenomenon was completely suppressed by the null mutation of rum1 encoding the inhibitor of Cdc2 kinase."]
+  [source: PMID:9472077 "As the Rum1 protein level was remarkably elevated in the ste16Delta, the Ste16 protein negatively controls the Rum1 level."]
 
 - Pop2 discovery, hetero-/homo-dimers, cullin-1.
-  [PMID:9990507 "Pop1 and Pop2 form hetero-as well as homo-dimers in the cell."]
-  [PMID:9990507 "By forming three distinct complexes, SCFPop1/Pop1, SCFPop1/Pop2 and SCFPop2/Pop2, SCF has evolved a sophisticated mechanism to control the level of Rum1 and Cdc18."]
-  [PMID:9990507 "cullin-1 functions as a component of SCFPop1,2"]
+  [source: PMID:9990507 "Pop1 and Pop2 form hetero-as well as homo-dimers in the cell."]
+  [source: PMID:9990507 "By forming three distinct complexes, SCFPop1/Pop1, SCFPop1/Pop2 and SCFPop2/Pop2, SCF has evolved a sophisticated mechanism to control the level of Rum1 and Cdc18."]
+  [source: PMID:9990507 "cullin-1 functions as a component of SCFPop1,2"]
 
 - Pop1-Pop2 complexes and Cdc18.
-  [PMID:10209119 "Pop1p and Pop2p formed heterooligomeric complexes when overexpressed, and binding of Cdc18p to Pop2p was dependent on Pop1p."]
-  [PMID:10209119 "The Pop1p-Pop2p interaction was mediated by the amino-terminal domain of Pop2p which, when fused to full-length Pop1p, rescued the phenotype of a Deltapop1Deltapop2 double mutant."]
+  [source: PMID:10209119 "Pop1p and Pop2p formed heterooligomeric complexes when overexpressed, and binding of Cdc18p to Pop2p was dependent on Pop1p."]
+  [source: PMID:10209119 "The Pop1p-Pop2p interaction was mediated by the amino-terminal domain of Pop2p which, when fused to full-length Pop1p, rescued the phenotype of a Deltapop1Deltapop2 double mutant."]
 
 - Biochemistry of the complex (full text read).
-  [PMID:12167173 "We have identified Psh1p and Pip1p, the fission yeast homologues of human SKP1 and HRT1/RBX1/ROC1, and show that both associate with Pop1p, Pop2p, and Pcu1p into a ~500 kDa SCFPop1p-Pop2p complex, which supports polyubiquitylation of Rum1p."]
-  [PMID:12167173 "Only the F-box of Pop1p is required for SCFPop1p-Pop2p function, while Pop2p seems to be attracted into the complex through binding to Pop1p."]
-  [PMID:12167173 "Rum1p half-life was increased from ~20 minutes in wild-type to greater than 100 minutes in pop1 or pop2 mutants"]
-  [PMID:12167173 "F-box-deleted Pop1p was completely defective in rescuing the Rum1p proteolysis defect of pop1 mutants"]
-  [PMID:12167173 "A further truncation mutant mapped the Pop2p binding domain to a region between residues 228 and 402 of Pop1p"]
-  [PMID:12167173 "Thus Pop1p and Pop2p appear to assemble into distinct SCF complexes bearing ubiquitin ligase activity in vitro."]
-  [PMID:12167173 "Since all SCFPop1p-Pop2p subunits, except for Pop1p, which is exclusively nuclear, localize to both the nucleus and the cytoplasm"]
-  [PMID:12167173 "While Pip1p, Psh1p, Pcu1p, and Pop2p were present in both the cytoplasm and the nucleus, surprisingly, GFP-Pop1p was largely restricted to the nucleus"]
+  [source: PMID:12167173 "We have identified Psh1p and Pip1p, the fission yeast homologues of human SKP1 and HRT1/RBX1/ROC1, and show that both associate with Pop1p, Pop2p, and Pcu1p into a ~500 kDa SCFPop1p-Pop2p complex, which supports polyubiquitylation of Rum1p."]
+  [source: PMID:12167173 "Only the F-box of Pop1p is required for SCFPop1p-Pop2p function, while Pop2p seems to be attracted into the complex through binding to Pop1p."]
+  [source: PMID:12167173 "Rum1p half-life was increased from ~20 minutes in wild-type to greater than 100 minutes in pop1 or pop2 mutants"]
+  [source: PMID:12167173 "F-box-deleted Pop1p was completely defective in rescuing the Rum1p proteolysis defect of pop1 mutants"]
+  [source: PMID:12167173 "A further truncation mutant mapped the Pop2p binding domain to a region between residues 228 and 402 of Pop1p"]
+  [source: PMID:12167173 "Thus Pop1p and Pop2p appear to assemble into distinct SCF complexes bearing ubiquitin ligase activity in vitro."]
+  [source: PMID:12167173 "Since all SCFPop1p-Pop2p subunits, except for Pop1p, which is exclusively nuclear, localize to both the nucleus and the cytoplasm"]
+  [source: PMID:12167173 "While Pip1p, Psh1p, Pcu1p, and Pop2p were present in both the cytoplasm and the nucleus, surprisingly, GFP-Pop1p was largely restricted to the nucleus"]
 
 - Cig2.
-  [PMID:14970237 "Cig2 instability during G(2) and M phase is dependent upon the SCF complex, whereas the APC/C is responsible for Cig2 destruction during anaphase and G(1)"]
-  [PMID:14970237 "Two F-box/WD proteins Pop1 and Pop2, homologues of budding yeast Cdc4 and human Fbw7, are responsible for Cig2 instability."]
-  [PMID:14970237 "Pop1 binds Cig2 in vivo."]
-  [PMID:14970237 "Cig2 phosphorylation is also required for interaction with Pop1."]
+  [source: PMID:14970237 "Cig2 instability during G(2) and M phase is dependent upon the SCF complex, whereas the APC/C is responsible for Cig2 destruction during anaphase and G(1)"]
+  [source: PMID:14970237 "Two F-box/WD proteins Pop1 and Pop2, homologues of budding yeast Cdc4 and human Fbw7, are responsible for Cig2 instability."]
+  [source: PMID:14970237 "Pop1 binds Cig2 in vivo."]
+  [source: PMID:14970237 "Cig2 phosphorylation is also required for interaction with Pop1."]
 
 - Skp1 co-IP survey (Pop1 one of 12 F-box proteins).
-  [PMID:15147268 "In order to assess the binding properties of ts Skp1, 12 F-box proteins and Pcu1 were epitope-tagged, and co-immunoprecipitation performed."]
+  [source: PMID:15147268 "In order to assess the binding properties of ts Skp1, 12 F-box proteins and Pcu1 were epitope-tagged, and co-immunoprecipitation performed."]
 
 - ORFeome localisation (source of the HDA nucleus row).
-  [PMID:16823372 "we determined the localization of 4,431 proteins, corresponding to approximately 90% of the fission yeast proteome, by tagging each ORF with the yellow fluorescent protein"]
+  [source: PMID:16823372 "we determined the localization of 4,431 proteins, corresponding to approximately 90% of the fission yeast proteome, by tagging each ORF with the yellow fluorescent protein"]
 
 ## Curation decisions
 

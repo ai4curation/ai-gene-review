@@ -37,9 +37,7 @@ section plus domain/orthology-grounded (not invented) reasoning.
 - Predicted TM helices at 15–35, 42–62, 180–200 (ECO:0000255) with an N-in/loop-out topology;
   the FAD-binding domain (70–173) sits in the large loop.
 - AIM33/YML087C is one of the 546 membrane proteins with an experimentally-constrained topology
-  model in [PMID:16847258 "we report the cloning and expression of 617 S. cerevisiae membrane
-  proteins as fusions to a C-terminal topology reporter and present experimentally constrained
-  topology models for 546 proteins."]. (AIM33 is in the dataset; the paper text is genome-wide
+  model in [source: PMID:16847258 "we report the cloning and expression of 617 S. cerevisiae membrane proteins as fusions to a C-terminal topology reporter and present experimentally constrained topology models for 546 proteins."]. (AIM33 is in the dataset; the paper text is genome-wide
   and does not discuss AIM33 individually.)
 - **Note**: This makes AIM33 structurally DISTINCT from most soluble CYB5R enzymes. Human
   CYB5R4 (the SGD-stated homolog) is a **soluble** flavohemoprotein; MCR1 is anchored at the
@@ -54,8 +52,7 @@ section plus domain/orthology-grounded (not invented) reasoning.
   (including the AIM-named genes) with altered mitochondrial transmission phenotypes. AIM33 is
   one of these; the specific value is in the paper's supplementary tables (S2/S6), not the main
   text, so no gene-specific verbatim quote is available from the cached full text.
-- WT S288C baseline: [PMID:19300474 "genetic background produce petite daughter cells at a
-  baseline frequency of ~20%"] and "mutation of genes involved in mitochondrial biogenesis can
+- WT S288C baseline: [source: PMID:19300474 "genetic background produce petite daughter cells at a baseline frequency of ~20%"] and "mutation of genes involved in mitochondrial biogenesis can
   significantly alter this rate."
 - The "AIM" name (Altered Inheritance of Mitochondria) was assigned to genes discovered/confirmed
   in this class of screens for altered mitochondrial genome transmission.
@@ -93,8 +90,9 @@ section plus domain/orthology-grounded (not invented) reasoning.
 - The current plasma-membrane assertion is `PTN001064672 / GO:0005886`, a Saccharomycetaceae
   AIM33/PGA3-branch IBD seeded only by **PGA3** (`SGD:S000004594`, 2025-04-08). That same node
   carries an explicit negated `GO:0005739` mitochondrial IRD from the broader `PTN000452207`
-  node. The negation supports the existing conclusion that neither the PGA3 plasma-membrane
-  site nor the upstream mitochondrial site should be assigned to AIM33 before direct localization.
+  node. The negation shows that PAINT made a clade-specific call against propagating
+  the upstream mitochondrial site; the plasma-membrane site still rests on PGA3,
+  so neither site should be assigned to AIM33 before direct localization.
 - `PTN000452207 / GO:0004128` remains current and is seeded by **MCR1** and **PGA3**. The
   ancestral flavin reductase fold is real, but the mixed donor biology still leaves AIM33's
   acceptor unresolved: MCR1 is a cytochrome-b5 reductase, whereas the PGA3 PANTHER subfamily is
@@ -157,3 +155,21 @@ section plus domain/orthology-grounded (not invented) reasoning.
   PubMed-verified secondary sources (SGD S000004552, NCBI Gene 854887); it does not depend on the
   deep-research file. If the falcon retry produced `AIM33-deep-research-falcon.md`, it is included
   for the record but was not the basis for any specific claim.
+
+## 2026-10-01 current GOA refresh
+- Refreshed UniProt/GOA: AIM33 still has 9 live rows, with the same three IBA rows, three
+  UniProt/InterPro IEA rows, and three SGD ND roots. The UniProt and InterPro rows advanced from
+  `20260616` to `20260727`; no rows were added or removed.
+- Copied current GOA `WITH/FROM` strings into `supporting_entities` for the six computational
+  rows: `PTN001064672|PGA3` for plasma membrane, `PTN000452207|MCR1|PGA3` for cytochrome-b5
+  reductase, `PTN000452208|MCR1` for ergosterol biosynthesis, `ARBA00027922`,
+  `UniProtKB-SubCell:SL-0162`, and the four InterPro reductase-domain signatures.
+- Refetched `PTHR19370`; the family currently has 16 node-level PAINT assertions. The tree carries
+  a broad mitochondrial `GO:0005739` IBD at `PTN000452207`, and still carries a
+  negated `GO:0005739` IRD at the AIM33/PGA3 `PTN001064672` node, so current GOA still omits
+  mitochondrial localization for AIM33. The three existing IBA judgments therefore remain valid:
+  generalize the PGA3-seeded plasma-membrane IBA to membrane, and keep cytochrome-b5 reductase
+  activity and ergosterol biosynthesis marked as over-specific paralog transfers.
+- Searched newer `AIM33` / `YML087C` / `Q04516` literature after the refresh. No direct paper was
+  found that identifies AIM33's endogenous membrane, physiological electron acceptor, or
+  mitochondrial/sterol-pathway mechanism, so no literature-backed action changed.

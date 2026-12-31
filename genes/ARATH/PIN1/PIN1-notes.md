@@ -11,16 +11,16 @@ gradients/maxima that drive organogenesis, vascular patterning, embryo axis form
 and phyllotaxis.
 
 - Founding identification as auxin efflux carrier component, basal localization in vascular
-  cells, polar auxin transport: [PMID:9856939 "the AtPIN1 protein was detected at the basal end of auxin transport-competent cells in vascular tissue. AtPIN1 may act as a transmembrane component of the auxin efflux carrier"]. Disruption phenotype: naked, pin-shaped inflorescences.
+  cells, polar auxin transport: [source: PMID:9856939 "the AtPIN1 protein was detected at the basal end of auxin transport-competent cells in vascular tissue. AtPIN1 may act as a transmembrane component of the auxin efflux carrier"]. Disruption phenotype: naked, pin-shaped inflorescences.
 - Direct demonstration of active auxin efflux and structural mechanism: PIN1 expressed in
   HEK293F cells mediates active IAA efflux (enhanced by D6PK), inhibited by NPA
-  [PMID:35917925 "These results show that PIN1 mediates active auxin efflux when expressed in HEK293F cells, and is further activated by D6PK. This PIN1-mediated auxin efflux is inhibited by NPA"].
+  [source: PMID:35917925 "These results show that PIN1 mediates active auxin efflux when expressed in HEK293F cells, and is further activated by D6PK. This PIN1-mediated auxin efflux is inhibited by NPA"].
 - Substrate recognition: binds IAA (and IBA, IPA, 4-Cl-IAA) at an intracellular pocket;
-  residues V51, N112, N478, I582 coordinate IAA [PMID:35917925 "IAA is coordinated through both hydrogen bonding and hydrophobic interactions ... All interacting residues (V51, N112, N478 and I582) are highly conserved in PINs"].
+  residues V51, N112, N478, I582 coordinate IAA [source: PMID:35917925 "IAA is coordinated through both hydrogen bonding and hydrophobic interactions ... All interacting residues (V51, N112, N478 and I582) are highly conserved in PINs"].
 - Fold: 10-TM NhaA fold, TM1–TM5 / TM6–TM10 inverted repeats; inward-facing conformation
-  [PMID:35917925 "The transmembrane domain of PIN1 has ten transmembrane segments (TM1 to TM10) ... PIN1 adopts a NhaA fold"].
+  [source: PMID:35917925 "The transmembrane domain of PIN1 has ten transmembrane segments (TM1 to TM10) ... PIN1 adopts a NhaA fold"].
 - Homodimer: cryo-EM shows a dimeric PIN1 (TM1, TM2, TM7 dimer interface)
-  [PMID:35917925 "we determined a dimeric structure of PIN1"]. This supports the GOA
+  [source: PMID:35917925 "we determined a dimeric structure of PIN1"]. This supports the GOA
   IDA annotations GO:0042802 identical protein binding and GO:0042803 protein
   homodimerization activity.
 
@@ -31,9 +31,9 @@ So the appropriate, informative MF terms are:
 ## Localization
 
 - Plasma membrane is the functional site (multiple IDA/EXP): [PMID:9856939], [PMID:20439545],
-  [PMID:33705718 "PINs, MAB4/MELs, and AGC kinases interact in the same complex at the plasma membrane"].
+  [source: PMID:33705718 "PINs, MAB4/MELs, and AGC kinases interact in the same complex at the plasma membrane"].
 - Polar PM domains: apical vs basal localization is phosphorylation-dependent
-  [PMID:20407025 "The apical-basal polar localization of the PIN proteins that determines the direction of auxin flow is controlled by reversible phosphorylation of the PIN hydrophilic loop"].
+  [source: PMID:20407025 "The apical-basal polar localization of the PIN proteins that determines the direction of auxin flow is controlled by reversible phosphorylation of the PIN hydrophilic loop"].
   Basal PM localization in vascular cells [PMID:9856939]. Apical/basal domains:
   GO:0016324 apical plasma membrane, GO:0009925 basal plasma membrane, GO:0045177 apical
   part of cell — all reflect the polar PM domain (cell periphery GO:0071944).
@@ -50,7 +50,7 @@ So the appropriate, informative MF terms are:
   about calcium and wound-induced rooting; it concerns ER localization of BIG, not PIN1
   ER-body localization. ER bodies are ER-derived structures found in Brassicaceae; there is
   no strong support that PIN1 is an ER-body resident. The long PINs (incl. PIN1) are PM
-  proteins; only short PINs (PIN5/PIN8) are ER [PMID:35917925 "The short PINs are typically found at the endoplasmic reticulum, whereas the long PINs are at the plasma membrane"]. Treat ER body as a dubious annotation -> REMOVE/over-annotated. Marked UNDECIDED-leaning-REMOVE; chose MARK_AS_OVER_ANNOTATED conservatively is not appropriate since it appears to be a mis-assignment; chose REMOVE with rationale.
+  proteins; only short PINs (PIN5/PIN8) are ER [source: PMID:35917925 "The short PINs are typically found at the endoplasmic reticulum, whereas the long PINs are at the plasma membrane"]. Treat ER body as a dubious annotation -> REMOVE/over-annotated. Marked UNDECIDED-leaning-REMOVE; chose MARK_AS_OVER_ANNOTATED conservatively is not appropriate since it appears to be a mis-assignment; chose REMOVE with rationale.
 
 ## Regulation / interactors (the "protein binding" GO:0005515 IPI rows)
 
@@ -94,8 +94,7 @@ review:
 
 - Disambiguation: the target is the Arabidopsis PIN-FORMED1 auxin transporter (Q9C6B8,
   At1g73590), not the animal PIN1 prolyl isomerase; the 2022 cryo-EM study explicitly
-  references Q9C6B8 ["demonstrates PIN1-mediated auxin (IAA) efflux and inhibitor (NPA)
-  binding, matching the UniProt record provided"].
+  references Q9C6B8 [source: file:ARATH/PIN1/PIN1-deep-research-falcon.md "demonstrates PIN1-mediated auxin (IAA) efflux and inhibitor (NPA) binding, matching the UniProt record provided"].
 - Core MF: PIN1 "exports auxin from the cytosol toward the apoplast" via "a defined
   intracellular binding pocket that coordinates IAA" (apo/IAA-bound/NPA-bound inward-facing
   states); IAA Kd = 83 ± 10 µM vs NPA Kd = 0.15 ± 0.08 µM (ITC, pH 7.0), NPA a competitive
@@ -163,3 +162,31 @@ Note: PIN1 plasma-membrane localization itself remains well supported by other r
 *particular* citations don't substantiate localization, hence the validator's
 "inconsistent review actions for GO:0005886" warning (expected/acceptable).
 Status kept DRAFT; validation: ✓ Valid.
+
+## 2026-10-05 update (auxin_polar_transport module curation)
+- Resolved eight UNDECIDED rows. Several had been judged from abstract-only caches; per the curation policy experimental annotations are deferred to curators rather than rejected:
+  - leaf shaping (PMID:16971475) and xylem/phloem pattern formation (PMID:16943276): KEEP_AS_NON_CORE. The 16943276 abstract shows pin1 was among the mutants analysed [source: PMID:16943276 "Our analyses of double mutant and transgenic plants indicated that auxin transport and perception act independently to pattern leaf veins"].
+  - photomorphogenesis TAS (PMID:16141452): supported by the full text [source: PMID:16141452 "the PIN-FORMED1 (PIN1) protein is required for basipetal auxin movement and crucial for shoot vascular development, gravitropic responses, and photomorphogenesis"].
+  - plasmodesma HDA: KEEP_AS_NON_CORE; cytoplasm HDA: MARK_AS_OVER_ANNOTATED; gravitropism IMP (PMID:16601150, abstract-only): stays UNDECIDED.
+- All GO:0005515 rows switched to REMOVE (repository policy: protein binding is uninformative; removal does not deny the interaction).
+- Basal and apical plasma membrane rows upgraded to ACCEPT (core polar locations used in core_functions).
+- 2026-10-06: gravitropism IMP (PMID:16601150) — Europe PMC reports no PMC/open-access full text; evidence not seen. Deferred to curator as KEEP_AS_NON_CORE (polar auxin transport is required for gravitropic responses). No UNDECIDED rows remain.
+
+
+## Polar auxin transport source audit — 2026-10-26
+
+This dated audit supersedes conflicting earlier shorthand. All 45 original annotation payloads, including qualifiers and inherited NEW rows, were retained exactly. Every row was reconsidered against the target biology and cited sources. Actual Falcon and fallback provider attempts failed; the orchestration logs are preserved in `.cache/module-audit-logs/auxin-polar-fetch/provider-publication-results.json`. Existing provider reports, where present, served only as discovery aids. Manual primary-source inspection and normally fetched caches support the decisions below. No provider report was fabricated.
+
+The core is direct plasma-membrane auxin efflux. PMID:35917925 resolves the transport pocket, inhibitor interaction and homodimer, but also observes monomeric particles; do not infer obligatory native dimer stoichiometry. Protein homodimerization is an integral structural property, not an automatically peripheral interaction. Polar localization is tissue/construct dependent. PMID:15514156 supports a PID-induced basal-to-apical shift, while the PIN1-GFP2 construct under the PIN2 promoter in PMID:33705718 is predominantly basal. Cellular export is distinct from the anatomical direction of transport.
+
+Full PMID:36398993 was normally recovered from the publisher at publications/url_https___oup.silverchair-cdn.com_article-minimal_6833154.md. Its Arabidopsis pin1;2 and higher-order PIN root-regeneration genetics are real; pin1;2 has a reported 32% rooting reduction. Fig.7 ER-body localization is instead the C-terminal BIG fragment fused to mScarlet-i, compared with an ER-HDEL marker. Only the ER-body claim is rejected after target-resolved full-text inspection. The finding is not based on a tomato-focused title/abstract. Live GO:0010168 refers to the specialized ER-derived body, not the general ER organelle.
+
+Cytoplasm HDA is retained as contextual: cytoplasm is not synonymous with soluble cytosol and PIN1 intracellular trafficking independently corroborates a cytoplasmic membrane pool. The cell-wall IDA remains UNDECIDED after the accessible abstract and unsuccessful full-PDF retrieval; plasma-membrane localization does not establish exclusion. Plasmodesmata HDA is retained non-core using the actual PMID:21533090 Table S1 raw identification: AT1G73590.1, Excel row 1345, two unique peptides, 4.34% coverage. The fraction is enriched, not pure; no exclusive plasmodesmatal residence or function is inferred. Reproducible shared analysis is in ../ABCB1/ABCB1-source-analysis/. Imported GO Table S3 is not evidence. Reversed FYPP accessions in old prose were removed; actual FYPP1/FYPP3 interaction evidence remains.
+
+Final actions: 15 ACCEPT, 15 KEEP_AS_NON_CORE, 6 MODIFY, 8 REMOVE, 1 UNDECIDED. This panel contains no negated source rows; there are no manufactured NOT assertions. Exact-row payload proof and focused validation are recorded in `.cache/module-audit-logs/auxin-polar-six-*`. Reciprocal scientific consultation with the parallel annotation reviewer confirmed source-specific localization, integral binding and substrate-assay distinctions.
+
+## 2026-12-04: re-review of REMOVE actions
+
+- GO:0010168 ER body (IDA, PMID:36398993) stays REMOVE, and the row now carries a source defect for TAIR: the ER-body observation is the localisation of a C-terminal fragment of BIG, not of PIN1 [source: file:publications/url_https___oup.silverchair-cdn.com_article-minimal_6833154.md "Confocal images of the C-terminal region of the BIG protein fused to the mScarlet-i (A), the ER marker YFP–HDEL (B) and the overlay of both (C) in epidermal cells of Arabidopsis cotyledons. Arrowheads point to ER bodies."].
+- The paper is about the tomato rosette mutant and does not say which species the BIG fragments come from. The cloning primers it prints were searched against both coding sequences in `PIN1-bioinformatics/` [source: file:ARATH/PIN1/PIN1-bioinformatics/RESULTS.md "All three primers match the coding sequence of Arabidopsis BIG and none matches tomato BIG."]. The defect therefore names Arabidopsis BIG (UniProtKB:Q9SRU2, At3g02260) as the gene product the observation concerns.
+- TAIR made three rows from this paper, all on PIN1 and none on BIG (QuickGO, checked 2026-12-04). The other two, adventitious root development and auxin transport by mutant phenotype, were not part of this pass.

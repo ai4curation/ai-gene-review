@@ -25,11 +25,9 @@ Cofactor: pyridoxal 5'-phosphate, bound via Schiff base at Lys-257
 [file:human/SHMT1/SHMT1-uniprot.txt COFACTOR; FT BINDING].
 
 Quaternary structure: homotetramer ("dimer of dimers"); crystal structure 1BJ4
-[PMID:9753690 "The tetramer association is best described as a 'dimer of dimers'"].
+[source: PMID:9753690 "The tetramer association is best described as a 'dimer of dimers'"].
 Rat-liver work established the tetramer with 4 mol PLP/mol enzyme
-[PMID:3110140 "showed a Mr value of 220,000 on gel filtration, indicating a
-tetrameric structure"; PMID:6795186 "each of the isozymes is composed of 4
-identical polypeptide chains"].
+[source: PMID:3110140 "showed a Mr value of 220,000 on gel filtration, indicating a tetrameric structure"] [source: PMID:6795186 "each of the isozymes is composed of 4 identical polypeptide chains"].
 
 Pathway (UniProt): "One-carbon metabolism; tetrahydrofolate interconversion";
 also "Amino-acid degradation" (via HTMLA/threonine-aldolase side activities)
@@ -60,8 +58,7 @@ site and are genuine but promiscuous.
 SHMT1 (and the cytosolic SHMT2α splice form) translocate to the nucleus, where
 SHMT1 acts as a scaffold anchoring the de novo thymidylate synthesis complex
 (SHMT1 + DHFR + TYMS) to the nuclear lamina (LMNB1) at replication forks
-[PMID:22235121 "SHMT serves as scaffold protein that is essential for complex
-formation"; "de novo thymidylate biosynthesis occurs at replication forks"].
+[source: PMID:22235121 "SHMT serves as scaffold protein that is essential for complex formation"] [source: PMID:22235121 "de novo thymidylate biosynthesis occurs at replication forks"].
 This is IDA-supported (interaction with TYMS, DHFR, LMNB1; lamin binding
 GO:0005521; replication fork GO:0005657). Nuclear import is SUMO-dependent
 (SUMOylation at Lys-38/39 by UBC9) [PMID:17446168].
@@ -80,14 +77,11 @@ catalytic function. Treated as KEEP_AS_NON_CORE.
 ## RNA-binding / riboregulation (moonlighting)
 
 SHMT1 is an mRNA-binding protein. It binds its own 5'-UTR and represses its own
-translation [PMID:10995219 "Human cSHMT protein at 10 microM inhibits in vitro
-translation of cSHMT 5' UTR-luciferase fusion mRNA templates by more than 90%"].
+translation [source: PMID:10995219 "Human cSHMT protein at 10 microM inhibits in vitro translation of cSHMT 5' UTR-luciferase fusion mRNA templates by more than 90%"].
 The riboregulation was later structurally characterized: RNA binding acts as an
 allosteric switch that selectively inhibits the serine-cleavage direction and
 promotes glycine→serine conversion, feeding THF/serine to mitochondrial SHMT2
-[PMID:38996576 "the RNA modulator competes with polyglutamylated folates and
-acts as an allosteric switch, selectively altering the enzyme's reactivity vs.
-serine"]. This is a well-supported moonlighting/regulatory function; the mRNA
+[source: PMID:38996576 "the RNA modulator competes with polyglutamylated folates and acts as an allosteric switch, selectively altering the enzyme's reactivity vs. serine"]. This is a well-supported moonlighting/regulatory function; the mRNA
 5'-UTR binding (GO:0048027), translation repressor activity (GO:0000900) and
 negative regulation of translation (GO:0017148) IDA annotations are kept as
 non-core.
@@ -97,8 +91,7 @@ non-core.
 - BRISC-SHMT complex (ABRAXAS2, BRCC3/BRCC36, BABAM2, BABAM1); deubiquitinates
   IFNAR1 [UniProt SUBUNIT; PMID:24075985, not in review list].
 - IDH3A/cSHMT interaction regulating one-carbon metabolism in glioblastoma
-  [PMID:30613765 "IDH3α, by colocalizing and interacting with cytosolic serine
-  hydroxymethyltransferase (cSHMT), regulates one-carbon metabolism"].
+  [source: PMID:30613765 "IDH3α, by colocalizing and interacting with cytosolic serine hydroxymethyltransferase (cSHMT), regulates one-carbon metabolism"].
 - Various IntAct binary interactors (DDX6, GORASP2, MAPK9, MDFI, SULT1A4, self).
 - The bare `protein binding` (GO:0005515) IPI annotations are uninformative;
   MARK_AS_OVER_ANNOTATED (never REMOVE an IPI). `identical protein binding`
@@ -157,3 +150,26 @@ Secondary (non-core but real): nuclear de novo thymidylate synthesis / scaffold
 (dTMP biosynthetic process GO:0006231, lamin binding), riboregulation / mRNA
 5'-UTR binding, and HTMLA/threonine-aldolase promiscuous activities (carnitine
 biosynthesis backup).
+
+## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
+
+Row: GO:0005739 IBA (GO_REF:0000033, is_active_in), MARK_AS_OVER_ANNOTATED. No
+sub-compartment rows.
+
+Checks:
+- PAINT: `interpro/panther/PTHR11680/PTHR11680-paint.tsv` puts GO:0005739 at PTN000188068
+  (taxon:2759), seeds AT4G37930 (SHM1, Q9SZJ5), MGI:1277989 (Shmt2, Q9CZN7), RGD:1308582
+  (Shmt2), SGD:S000000467 (SHM1, P37292), UniProtKB:P34897 (SHMT2), ZFIN:ZDB-GENE-071213-1
+  (shmt2); identities checked via UniProt REST. All mitochondrial SHMT2-type enzymes. A NOT
+  (IRD) sits only at PTN008523729 (taxon:4895, fission yeast). The bilaterian node
+  PTN000188070 (nucleus) is seeded by SHMT1 P34896, mouse Shmt1 (MGI:98299), FB:FBgn0029823 and ZDB-GENE-040426-1558.
+- UniProt P34896: [source: file:human/SHMT1/SHMT1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:17446168}. Nucleus"];
+  no transit peptide.
+- MitoCarta3.0: SHMT1 not listed (was in MitoCarta2.0 on Rickettsial homolog, domain,
+  induction and coexpression scores, no MS/MS); HPA "Cytosol;Nucleoplasm (Supported)".
+- QuickGO: mouse Shmt1 P50431 has MGI HDA mitochondrion rows from PMID:14651853 and
+  PMID:18614015 (2003/2008 mouse proteomes), which MitoCarta3.0 supersedes.
+
+Outcome: MARK_AS_OVER_ANNOTATED kept. Added propagation_review source_entities and a
+source defect (MISSING_NEGATION, GO_CENTRAL): a NOT at the vertebrate SHMT1 node would block
+the propagation. `is_active_in`: not shown. Stay at the root.

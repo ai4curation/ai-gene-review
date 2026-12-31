@@ -1,0 +1,48 @@
+# AP3B2 Notes
+
+## 2026-10-05: OpenScientist clathrin/Arf1 follow-up
+
+- Re-read the AP3B2 OpenScientist report in `AP3B2-hypotheses/kgap-ap3b2-clathrin-vs-arf1-neuronal-ap3/openscientist.md`.
+- The stale review was overpromoting PMID:9545220 into a proposed `GO:0035615 clathrin-cargo adaptor activity` core molecular function. The 1998 Dell'Angelica paper supports beta3/clathrin binding, but not that AP3B2-containing AP-3 primarily loads cargo into clathrin-coated vesicles.
+- Added the final PNAS version of the Begley, Aragon, and Baker AP-3 structure paper, PMID:39705307. It supersedes the preprint PMID:38895279 cited by the OpenScientist report and supports a cargo- and Arf1-coupled AP-3 coat-initiation model.
+- Added Kaufman et al. 2026, PMID:42139345, to match the sibling AP-3 subunit reviews' decisive clathrin-independence evidence: reconstituted AP3:ARF1 carriers assemble without a clathrin lattice.
+- Added Peden et al. 2002, PMID:11807095, because it is the key functional counterweight to a clathrin-centric AP-3 model. The clathrin-box point mutant was beta3A/AP3B1, not beta3B/AP3B2, so it weakens an obligate AP-3 clathrin model but does not by itself settle the neuronal beta3B clathrin-box question.
+- Removed the proposed `GO:0035615` row, changed the AP3B2 core molecular function to `GO:0140312 cargo adaptor activity`, modified `GO:0035654` to the clathrin-neutral parent `GO:0035459 vesicle cargo loading`, and kept the clathrin-coated vesicle membrane row as an over-annotation rather than deleting curator-imported assertions wholesale.
+
+## 2026-11-13 ORGANELLES Golgi batch 1 (Golgi apparatus rows)
+
+Row: GO:0005794 IEA (GO_REF:0000044), `located_in`; ACCEPT -> KEEP_AS_NON_CORE. UniProt line: [source: file:human/AP3B2/AP3B2-uniprot.txt "Golgi apparatus {ECO:0000250}"] (by similarity). The strongest beta3B-specific line is the 1996 immuno-EM of the endogenous neuronal complex at the TGN [PMID:8666661], which supports the root; it is contradicted for the TGN by the 1997 marker double-labelling and the HepG2 EM, so no TGN row. The old support quote from PMID:7671305 (soluble and membrane-bound pools) said nothing about the Golgi and was replaced. Core functions had no Golgi location; unchanged.
+
+Shared AP-3 evidence (same claim for AP3B1, AP3B2, AP3S1, AP3S2; siblings AP3D1, AP3M1, AP3M2 already KEEP_AS_NON_CORE):
+- [source: PMID:9151686 "Immunofluorescence using anti-delta antibodies reveals that the AP-3 complex is associated with the Golgi region of the cell as well as with more peripheral structures."] Full text: endogenous AP-3 is BFA-sensitive [source: PMID:9151686 "We have shown that the complex is brefeldin A–sensitive in vivo as well as in vitro"], but double labelling with the TGN markers p200 and gamma-adaptin gives distinct patterns in the same perinuclear region.
+- [source: PMID:8666661 "Endogenous complex in primary cultures of neuronal cells is also localized to the TGN"] (abstract only; immuno-EM of the neuronal p47/beta-NAP complex).
+- [source: PMID:9118953 "Immunofluorescence microscopy analyses show that the sigma3-containing complex is present both in the area of the TGN and in peripheral structures, some of which contain the transferrin receptor."]
+- [source: PMID:15051738 "No significant AP-3 labeling was found in these TGN profiles"] and [source: PMID:15051738 "Our results provide evidence for the function of the AP-3 complex in the trafficking of lysosomal membrane proteins from endosomes, whereas no support for a role at the TGN was found."] (quantitative immuno-EM, HepG2).
+- AP-3 is a cytosolic coat recruited by ARF1: complex membership supports the root at most, never a sub-compartment; the tethering route does not apply (cycling coat).
+- Outcome: Golgi rows KEEP_AS_NON_CORE (recruited pool reported, activity shown at endosomes, not Golgi). MARK_AS_OVER_ANNOTATED is the close alternative if the HepG2 EM is taken as decisive for nonneuronal AP-3. No TGN (GO:0005802) row: the sub-compartment lines disagree. No is_active_in rows.
+
+## Neuronal AP-3 and the AP3B2 annotation refresh
+
+**What beta3B contributes.** Beta-NAP coimmunoprecipitates with p47 in an adaptor heterotetramer [PMID:8666661]. The AP-3 characterization distinguishes neuronal beta3B from ubiquitous beta3A [PMID:9151686]. Mouse beta3B-containing complexes preferentially enter neuronal processes, and loss of beta3B compromises ZnT3 and ClC-3 targeting [PMID:15537701]. These findings establish a role in neuronal cargo sorting. The molecular mechanism of coupling cargo to the coat remains unresolved. The structure in [PMID:39705307] uses beta3A. I withdrew the previous proposal for a direct human beta3B IPI annotation based on that structure. Its history is separate from the three GOA records absent in the refreshed data.
+
+**Where the coat acts.** The new trans-Golgi network inference prompted a second look at the November notes. The neuronal p47 study reports endogenous complex at the TGN and recruitment to TGN-associated buds [PMID:8666661]. The anti-delta comparison with p200 [PMID:9151686] and the lack of significant TGN labeling in HepG2 cells [PMID:15051738] limit generalization across cell types. The November assessment declined to propose a new TGN row because localization varied across systems. The refreshed GOA now contains a TGN row. The neuronal observation supports retaining it as a secondary location, while ORGANELLES rule 1 preserves the broader Golgi assignment as non-core. The older PTHR11134 PAINT extract places the TGN inference at PTN000123869. The PANTHER 20.0 tree places the current GOA node PTN000123671 at the root. The five TGN seeds fall outside the beta3 branch, so the neuronal localization evidence matters here. With the cytoplasmic vesicle keyword mapping gone, the two intracellular vesicle rows now warrant a more specific replacement based on the discrete nerve-terminal pool [PMID:7671305].
+
+**Binding and uptake.** The delta-adaptin immunoprecipitation recovered intact AP-3 [PMID:19010779]. Recovery of a constituent leaves open whether beta3B also recognizes the complex as a binding target. The introduction of [PMID:11807095] summarizes earlier in vitro clathrin binding by both beta3 paralogs. The clathrin-site rescue experiments concern beta3A. The cellular beta3B compartment and the role of clathrin in cargo loading remain open. The NCAM study supports a developmental switch in presynaptic adaptor use [PMID:24133283]. The available abstract leaves the beta3B-specific uptake step unresolved. Formation of vesicles from endosomes [PMID:11588176] supports recycling but cannot by itself establish uptake at the plasma membrane.
+
+**Physiological consequences.** Ap3b2 knockout attenuates asynchronous release in mouse hippocampal slices [PMID:25410111]. Mouse beta3B loss also affects dopamine distribution and high-frequency release. The reinforcement-learning experiment manipulated VPS41 [PMID:37812725]. The human series of 12 affected individuals from eight families links recessive AP3B2 variants to early-onset epileptic encephalopathy [PMID:27889060]. The contribution of individual cargos and circuits to the human phenotype remains unclear.
+
+**Phylogenetic evidence.** The PANTHER 20.0 tree and December 15 node mapping agree on 689 nodes. This analysis uses topology only. For endocytosis, mouse Ap3b2 and fly FBgn0003210 fall under PTN000123784 with AP3B2. Mouse SynGO cites PMID:24133283 for synaptic vesicle endocytosis. The cached abstract describes an AP-3 to AP-2 switch and leaves the beta3B-specific retrieval step unresolved.
+
+For anterograde transport, the mouse ortholog and a paralog support PTN000123790. The mouse IMP record cites PMID:21998198. Its synaptosome experiment used the delta-subunit mutant [source: PMID:21998198 “AP-3–deficient mocha (Ap3d1mh/mh) brains”], supporting complex-level trafficking. Beta3B-specific evidence comes from ZnT3 and ClC-3 targeting [PMID:15537701] and VMAT2 trafficking [PMID:37812725].
+
+## 2026-12-30 Review follow-up
+
+The four subunits recovered together in the delta-adaptin immunoprecipitate establish complex integrity [PMID:19010779, Fig. 2B]. This is insufficient evidence for a separate AP-3 binding activity. The source limitation also applies to the human transfer.
+
+The neuronal budding assay [PMID:11588176] establishes AP-3 activity at endosomes. ORGANELLES rule 11 requires stage-specific localization evidence for beta3B to retain the early endosome claim. The core model now uses endosome, synaptic vesicle recycling and anterograde transport. The sorting phenotype [PMID:15537701] supports these roles while leaving direct cargo recognition and the clathrin requirement open.
+
+## 2026-12-30 Molecular function assessment
+
+This assessment supersedes the earlier proposal for GO:0140312. I am leaving both molecular function slots empty. Even a contributes_to annotation requires evidence that the beta3B-containing complex performs the defined activity. LAMP-1 sorting rescue [PMID:11807095] and ZnT3 and ClC-3 targeting [PMID:15537701] show what happens to cargo. They leave open how neuronal AP-3 bridges the cargo receptor, membrane and coat scaffold. The clathrin-site mutant tested for rescue was beta3A, as was the structural subunit in [PMID:39705307]. This distinction explains the MF_DARK gap despite the established transport processes.
+
+I requested a full-text check of the beta3 constructs and cargo-loading evidence in [PMID:9545220]. QuickGO confirms that the mouse Ap3b2 GO:0035651 IDA is assigned by MGI from [PMID:19010779]. The source defect asks whether there is binding evidence independent of the complex recovery in Figure 2B.

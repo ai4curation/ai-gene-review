@@ -1,0 +1,3 @@
+# Literature and sequence evidence for CNAG_04764
+
+I searched Europe PMC for CNAG_04764 with DFR1 or DHFR and for Cryptococcus with dihydrofolate reductase in titles or abstracts. Sirawaraporn et al. characterized a cloned reductase. The primary accession S58802 and its CDS translation identify the assayed sequence. The comparison in RESULTS.md places it against the H99 gene product. The paper's protein assignment is strong evidence for a cryptococcal ortholog. The assay did not use the H99 protein sequence. The literature search identified no direct measurement of the native compartment of H99 DHFR. [Sirawaraporn et al.](https://pubmed.ncbi.nlm.nih.gov/8473332/) · [Sequence comparison](CNAG_04764-bioinformatics/RESULTS.md)

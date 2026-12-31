@@ -11,7 +11,7 @@ molecular function and unknown biological role**. The deliverable is an honest
 
 - Standard name PRM5 ("Pheromone-Regulated Membrane protein 5"); systematic YIL117C; verified ORF.
 - 318 aa, ~34.7 kDa (UniProt P40476).
-- Paralog **YNL058C** (arose from the whole-genome duplication) [SGD locus page, "Paralog: YNL058C (arose from whole genome duplication)"].
+- Paralog **YNL058C** (arose from the whole-genome duplication) [SGD locus page; not in our copy: Paralog: YNL058C (arose from whole genome duplication)].
 - UniProt: `PE 1: Evidence at protein level` (protein identified in MS studies), but this is
   identification-level evidence only; no direct functional assay exists.
 
@@ -65,15 +65,11 @@ PRM5's own localization directly and do NOT imply any molecular function.
 2. **Regulated by two stimuli (INDUCTION, experimental).** UniProt: "Expression is regulated by the
    cell integrity signaling pathway and by pheromone." (ECO:0000269|PubMed:10594829,
    ECO:0000269|PubMed:11062271).
-   - CWI/Mpk1–Rlm1 induction: [PMID:10594829 "The cell integrity pathway of Saccharomyces cerevisiae
-     monitors cell wall remodelling during growth and differentiation... We identified 25 genes whose
-     regulation was altered by Mpk1 activity... All of the regulation detected was mediated by the
-     Rlm1 transcription factor"]. (Abstract does not enumerate PRM5 by name — it is one of the Mpk1/Rlm1
+   - CWI/Mpk1–Rlm1 induction: [source: PMID:10594829 "The cell integrity pathway of Saccharomyces cerevisiae monitors cell wall remodelling during growth and differentiation... We identified 25 genes whose regulation was altered by Mpk1 activity... All of the regulation detected was mediated by the Rlm1 transcription factor"]. (Abstract does not enumerate PRM5 by name — it is one of the Mpk1/Rlm1
      targets in the full dataset; regulation attribution follows UniProt's ECO:0000269 curation.)
    - Pheromone induction: the "PRM" designation comes from Heiman & Walter, who defined 20
      pheromone-regulated membrane-protein (PRM) genes induced >3-fold by α-factor and encoding ≥1
-     hydrophobic domain [PMID:11062271 "This parameter narrowed our pool of 54 candidates to 20 genes,
-     which we henceforth refer to as PRM genes (pheromone-regulated membrane proteins)."]. That paper
+     hydrophobic domain [source: PMID:11062271 "This parameter narrowed our pool of 54 candidates to 20 genes, which we henceforth refer to as PRM genes (pheromone-regulated membrane proteins)."]. That paper
      characterized PRM1 in depth; PRM5 is one of the co-identified PRM set (listed in its Fig. 1 table),
      not individually characterized there.
 3. **Post-translational modifications (large-scale MS, experimental identification).**
@@ -111,6 +107,20 @@ PRM5's own localization directly and do NOT imply any molecular function.
 4. `GO:0003674 molecular_function` (ND) — correct honest placeholder; MF genuinely unknown. **ACCEPT**
    (the ND root annotation accurately records "no data").
 5. `GO:0008150 biological_process` (ND) — likewise the honest placeholder; BP unknown. **ACCEPT.**
+
+## 2026-10-01 current GOA refresh
+
+- Force-refreshed PRM5 GOA and UniProt. The live GOA row set is unchanged except
+  for the UniProt SubCell `GO:0016020` annotation date moving from 2026-06-16 to
+  2026-07-27, and current UniProt adds the InterPro `SCY_4732_TM` member entry.
+- Rechecked the two PTHR36089 IBA localizations against a fresh PAINT pull. Current
+  local PAINT still exposes only `PTN002188658` for `GO:0000324`; the GOA-provided
+  bud-neck `PTN002188659` remains absent from the local PAINT slice, so the existing
+  lower-confidence wording for `GO:0005935` still stands.
+- Searched for newer direct PRM5/YIL117C functional papers and found no publication
+  that establishes a molecular function or biological process for PRM5. The ND MF/BP
+  rows, membrane localization row, and two non-core IBA component rows remain the
+  appropriate conservative review.
 
 `core_functions`: at most a minimal localization statement (integral membrane component); no MF can
 be responsibly asserted. `knowledge_gaps` carries the substance.

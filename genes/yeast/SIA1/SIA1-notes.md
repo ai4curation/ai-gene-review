@@ -20,8 +20,7 @@ Journal / working notes for the AI GO-annotation review of *Saccharomyces cerevi
 ## KNOWN (evidence-supported)
 
 1. **Required for glucose-triggered post-translational activation of the Pma1 plasma-membrane
-   H+-ATPase.** [PMID:9450541 "Deletion of YOR137c does not affect the level of Pma1 at the plasma
-   membrane, but disturbs the glucose-triggered Vmax increase of the enzyme."] The same abstract:
+   H+-ATPase.** [source: PMID:9450541 "Deletion of YOR137c does not affect the level of Pma1 at the plasma membrane, but disturbs the glucose-triggered Vmax increase of the enzyme."] The same abstract:
    "the YOR137c gene product is implicated in this activation" and "We propose that at least two
    independent mechanisms are involved in glucose activation of the H+-ATPase." This is the sole
    experimental functional characterisation (deletion phenotype, IMP-grade). It shows SIA1 is
@@ -125,9 +124,7 @@ Pma1 H+-ATPase; molecular mechanism unknown. I will use the BP "regulation of pr
   demonstrates SIA1's molecular activity, localization, or SIA1-Pma1 contact. The 2024 Guarini
   et al. Pma1 phosphoregulation paper is relevant pathway context: it places Pma1 S911-T912
   phosphorylation under largely redundant Ptk1/Ptk2 kinases and Glc7 PP1 dephosphorylation
-  [PMID:38227612 "In this study, we show that S911-T912 phosphorylation in Pma1 is mediated by the
-  largely redundant Ptk1 and Ptk2 kinase paralogs. Dephosphorylation of S911-T912, as occurs under
-  glucose starvation, is dependent on the Glc7 PP1 phosphatase."]. It still does not close the SIA1
+  [source: PMID:38227612 "In this study, we show that S911-T912 phosphorylation in Pma1 is mediated by the largely redundant Ptk1 and Ptk2 kinase paralogs. Dephosphorylation of S911-T912, as occurs under glucose starvation, is dependent on the Glc7 PP1 phosphatase."]. It still does not close the SIA1
   mechanistic gap.
 
 ## Files / provenance
@@ -139,3 +136,22 @@ Pma1 H+-ATPase; molecular mechanism unknown. I will use the BP "regulation of pr
   (abstract only), publications/PMID_11389906.md (abstract only), publications/PMID_38227612.md
   (full text; Pma1 context).
 - Deep research: genes/yeast/SIA1/SIA1-deep-research-falcon.md, used for context only.
+
+## ND literature-search citations (2026-11-06)
+
+- existing_annotations[4], GO:0005575 cellular_component (ND, GO_REF:0000015), ACCEPT: the ND may be stale. SIA1-deep-research-falcon.md states that in the Huh et al. (2003) genome-wide GFP localization study (PMID:14562095) Sia1p localizes to the cytoplasm. If that is right, a localization screen identifies a location for this gene product in S. cerevisiae. GOA carries no HDA cytoplasm row for SIA1, so the falcon claim needs checking against the Huh et al. dataset before any CC annotation is made. The review action was left unchanged.
+
+### Resolution (2026-12-13)
+
+Checked the per-gene calls of the two genome-wide GFP studies. Huh et al. 2003
+[PMID:14562095], yeastgfp dataset (https://yeastgfp.yeastgenome.org/allOrfData.txt), row for
+YOR137C: `tagged / not visualized / not TAP visualized / abundance: not visualized`, with an empty
+localization summary, so the falcon claim of a Huh 2003 cytoplasmic call is wrong.
+Weill et al. 2018 [PMID:29988094], Supplementary table 1 (Europe PMC supplementary files for
+PMC6076999), row for YOR137C: tagging type SWAT (GFP placed in front of the predicted 1-27 signal
+peptide), NOP1pr-GFP `ER`, TEF2pr-mCherry `ER,vacuole`, NATIVEpr-GFP `below threshold`, known C'
+localization `below threshold`. SGD has no CC annotation from either paper (SGD makes no GO
+annotations from Weill 2018 for any gene reviewed here).
+Deciding sentence: SIA1 was not visualized in Huh 2003 and was below threshold from its native
+promoter in Weill 2018; the ER/vacuole calls come only from overexpressed N-terminal fusions that
+mask its signal peptide. The CC ND stays ACCEPT (not stale), nd_case TRUE_GAP.

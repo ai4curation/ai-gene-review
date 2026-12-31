@@ -1,0 +1,42 @@
+history_version: 1
+target:
+  kind: project
+  slug: ALPHAFOLD
+  path: projects/ALPHAFOLD.md
+session:
+  id: 2026-12-30T061934Z-claude-code-d4d20c
+  timestamp: '2026-12-30T06:19:34Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues:
+  - https://github.com/ai4curation/ai-gene-review/issues/3959
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/10976
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - Action Items
+  summary: 'AFDB accession form: correct the record-precedence claim and tighten the
+    CLI'
+  details: |
+    Review follow-up on PR #10976 (ai4c-reviewer, CHANGES_REQUESTED).
+
+    The IMPORTANT finding was accurate and is fixed: docs/alphafold.md and the afdb.py module docstring said a gene folder's own UniProt record "always wins" over the cached copy, but no code consults genes/ in the accession form. Confirmed locally -- `ai-gene-review alphafold report P60484` reports "no cached UniProt record for P60484", even though genes/human/PTEN/PTEN-uniprot.txt holds that entry. Reworded rather than adding a fallback: there is no accession->folder index here, and building one would mean globbing every gene folder per invocation. Both texts now say the two records are independent, that neither falls back to the other, that they can drift (just fetch-gene refreshes the folder's copy, --refresh only the cached one), and that a protein with a folder should be named as a gene folder.
+
+    Also from the review:
+    - review.report_for_gene now calls targets.gene_uniprot_file() instead of rebuilding the gene-folder path inline, so that convention lives in one module.
+    - Renamed the two near-identical exports: afdb.uniprot_path -> cached_uniprot_path and targets.uniprot_file -> gene_uniprot_file. Both were introduced in this PR, so nothing outside it referred to them.
+    - The two "run this first" hints in afdb.py now both name the recipe form with the accession (`just afdb-fetch <ACC>`), as the docs and justfile do.
+    - report_for_accession now names the primary accession when the cached record turns out to be a different entry, which is what an older rule's member list hitting a since-merged secondary accession looks like: the record caches under the argument while the model is keyed on the primary. It failed before as an apparently missing model.
+    - fetch_cmd catches requests.RequestException and prints the yellow one-liner, so an exhausted retry or dropped connection in a loop over a rule's members is a message rather than a traceback.
+
+    Not done: the reviewer's note that the earlier record carries prs: [] -- records are append-only, so this one carries the PR instead.
+
+    Checks: pytest tests/test_alphafold.py (65 passed, 2 integration deselected), pytest --doctest-modules src/ai_gene_review/alphafold, mypy src/ai_gene_review/alphafold, ruff check.

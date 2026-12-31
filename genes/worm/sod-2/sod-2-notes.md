@@ -23,29 +23,24 @@ Cu/Zn).
   E. coli deficient in cytosolic SODs, and directly measured SOD activity: the
   enzymes are Mn-type (not inhibited by H2O2 or cyanide, which distinguishes
   Mn-SOD from Fe-SOD and Cu/Zn-SOD), dimeric, and have comparable specific
-  activities [PMID:9353332 "The expressed enzymes, which were not inhibited by
-  hydrogen peroxide or cyanide, are dimeric, show quite different electrophoretic
-  mobilities and isoelectric points, but exhibit comparable specific activities."].
+  activities [source: PMID:9353332 "The expressed enzymes, which were not inhibited by hydrogen peroxide or cyanide, are dimeric, show quite different electrophoretic mobilities and isoelectric points, but exhibit comparable specific activities."].
   This is the basis of the WormBase IDA annotation to GO:0004784 (superoxide
   dismutase activity).
 - Functional (heterologous) evidence for superoxide removal: the worm enzymes
   protected SOD-deficient E. coli against methyl-viologen (paraquat) oxidative
-  stress [PMID:9353332 "Both proteins were shown to be active in E. coli,
-  providing similar protection against methyl viologen-induced oxidative stress."].
+  stress [source: PMID:9353332 "Both proteins were shown to be active in E. coli, providing similar protection against methyl viologen-induced oxidative stress."].
   Basis of the WormBase IMP annotation to GO:0019430 (removal of superoxide
   radicals). NOTE: this is a heterologous E. coli complementation assay, not a
   worm mutant phenotype; the annotation is nonetheless functionally sound.
 
 ### Localization: mitochondrion / mitochondrial matrix, and ETC supercomplex
 - N-terminal mitochondrial transit peptide (residues 1-24); UniProt subcellular
-  location = mitochondrion matrix [PMID:9353332 "Both deduced protein sequences
-  contain the expected N-terminal mitochondrial transit peptides."].
+  location = mitochondrion matrix [source: PMID:9353332 "Both deduced protein sequences contain the expected N-terminal mitochondrial transit peptides."].
 - SOD-2 is the primary mitochondrial SOD: "sod-2 encodes the primary SOD found
   in the mitochondrion" [PMID:23895727].
 - SOD-2 physically co-localizes with the mitochondrial respiratory
   supercomplex I:III:IV by blue-native gel Western blotting (Fig 4D)
-  [PMID:23895727 "Western blots of BNGs indicated that SOD-2 co-localized with
-  the I:III:IV supercomplex (Figure 4D)."]. Basis of the WormBase IDA
+  [source: PMID:23895727 "Western blots of BNGs indicated that SOD-2 co-localized with the I:III:IV supercomplex (Figure 4D)."]. Basis of the WormBase IDA
   annotation to GO:0098803 (respiratory chain complex, located_in). SOD-3 also
   localizes there. This is an association/embedding, not classical structural
   subunit membership; the authors conclude "mtSODs are embedded within the
@@ -60,9 +55,7 @@ Cu/Zn).
 
 ### Effect of loss of SOD-2 on the ETC (sod-2-specific, from PMID:23895727)
 - Loss of SOD-2 specifically decreases complex I and complex II activities;
-  complexes III and IV remain normal [PMID:23895727 "Loss of SOD-2 specifically
-  (i) decreases the activities of complexes I and II, complexes III and IV
-  remain normal"].
+  complexes III and IV remain normal [source: PMID:23895727 "Loss of SOD-2 specifically (i) decreases the activities of complexes I and II, complexes III and IV remain normal"].
 - sod-2(0) reduces formation of I:III and I:III:IV supercomplexes (~28%),
   implying SOD-2 stabilizes or protects the supercomplex.
 - Complex I function decreases out of proportion to ROS damage, suggesting a
@@ -93,10 +86,8 @@ Cu/Zn).
    lengthened lifespan, and that clk-1;sod-2 lived longer than the long-lived
    clk-1, despite increased oxidative damage in mitochondrial protein"
    [PMID:23895727]; and note that all five SODs could be eliminated without
-   shortening lifespan [PMID:23895727 "Van Raamsdonk eliminated all of the
-   superoxide dismutases in C. elegans without shortening lifespan"]. Yet
-   sod-2(gk257) on its own has a normal lifespan [PMID:23895727 "sod-2(gk257)
-   had a normal lifespan in agreement with Gems and colleagues"]. The mechanism
+   shortening lifespan [source: PMID:23895727 "Van Raamsdonk eliminated all of the superoxide dismutases in C. elegans without shortening lifespan"]. Yet
+   sod-2(gk257) on its own has a normal lifespan [source: PMID:23895727 "sod-2(gk257) had a normal lifespan in agreement with Gems and colleagues"]. The mechanism
    (mitohormesis / superoxide as a pro-longevity signal vs. metabolic slowing)
    is unresolved: "no single component of mitochondrial physiology that we
    studied correlates simply with lifespan" [PMID:23895727].
@@ -141,24 +132,17 @@ Additional sod-2-specific literature retrieved (PMIDs then cached and cited in t
 review):
 - **Lifespan extension (seminal).** Van Raamsdonk & Hekimi 2009 deleted each of the
   five worm sod genes; none shortens lifespan and sod-2 loss extends it
-  [PMID:19197346 "we find that sod-2 mutants are long-lived despite a significant
-  increase in oxidatively damaged proteins"; "deletion of sod-2 extends worm lifespan
-  by altering mitochondrial function"]. Threshold model: sod-2 deletion increases
+  [source: PMID:19197346 "we find that sod-2 mutants are long-lived despite a significant increase in oxidatively damaged proteins"] [source: PMID:19197346 "deletion of sod-2 extends worm lifespan by altering mitochondrial function"]. Threshold model: sod-2 deletion increases
   lifespan in clk-1 (mild mito dysfunction) but decreases it in isp-1 (severe)
-  [PMID:19197346 "sod-2 deletion markedly increases lifespan in clk-1 worms while
-  clearly decreasing the lifespan of isp-1 worms"].
+  [source: PMID:19197346 "sod-2 deletion markedly increases lifespan in clk-1 worms while clearly decreasing the lifespan of isp-1 worms"].
 - **Mechanism (RDRS).** Branicky et al. 2022 Sci Adv: loss of SOD-2 raises
   mitochondrial superoxide; cytosolic SOD-1 converts it to H2O2 that oxidizes
   LET-60/RAS Cys118, driving a genome-wide developmental program; requires SOD-1
-  [PMID:36449615 "RDRS is regulated by negative feedback from the superoxide
-  dismutase 1 (SOD-1)-dependent conversion of superoxide into cytoplasmic hydrogen
-  peroxide, which, in turn, acts on a redox-sensitive cysteine (C118) of RAS"]. This
+  [source: PMID:36449615 "RDRS is regulated by negative feedback from the superoxide dismutase 1 (SOD-1)-dependent conversion of superoxide into cytoplasmic hydrogen peroxide, which, in turn, acts on a redox-sensitive cysteine (C118) of RAS"]. This
   substantially NARROWS knowledge gap 1 (mechanism of longevity).
 - **Sperm activation (sod-2-specific).** Sakamoto & Imai 2017: SOD-2-produced H2O2 is
   a positive signal for sperm pseudopod extension; sod-2, not sod-1, is the required
-  SOD [PMID:28724632 "sod-2 is required for pseudopod extension"; "SOD-2 plays an
-  important role in the sperm activation of C. elegans by producing H2O2 as an
-  activator of pseudopod extension"]. Reinforces sod-2/sod-3 non-redundancy and the
+  SOD [source: PMID:28724632 "sod-2 is required for pseudopod extension"] [source: PMID:28724632 "SOD-2 plays an important role in the sperm activation of C. elegans by producing H2O2 as an activator of pseudopod extension"]. Reinforces sod-2/sod-3 non-redundancy and the
   signalling (not merely detoxifying) role of the H2O2 product.
 - **Transcriptional regulation split (from falcon; sources not cached).** falcon
   reports sod-2 is regulated mainly by SKN-1/Nrf2 via p38 MAPK, whereas sod-3 is a

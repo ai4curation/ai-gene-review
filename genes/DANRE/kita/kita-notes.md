@@ -40,9 +40,9 @@ was annotated to kita here.
 
 kita is one of two zebrafish co-orthologs of mammalian *KIT*, arising from the
 teleost whole-genome duplication; the paralog is *kitb*.
-[PMID:17257055 "the two zebrafish copies arose from a duplication event in the teleost lineage"].
+[source: PMID:17257055 "the two zebrafish copies arose from a duplication event in the teleost lineage"].
 kita corresponds to the classical pigment-pattern mutant *sparse*
-[PMID:10393121 "the pigment pattern mutation sparse corresponds to an orthologue of"].
+[source: PMID:10393121 "the pigment pattern mutation sparse corresponds to an orthologue of"].
 kita retains the ancestral melanocyte/pigment role clearly, whereas kitb is
 expressed differently (Rohon-Beard neurons, trigeminal ganglion, ear) and is not
 involved in melanocyte development, i.e. does not compensate for kita in pigment
@@ -61,8 +61,8 @@ Regulation of KIT signaling, RAF/MAP kinase cascade, PIP3/AKT.
 
 The cognate ligand in zebrafish is **kitla** (SCF/Kit-ligand ortholog): kitla
 morphants phenocopy the kita null and kitla-induced hyperpigmentation is
-kita-dependent [PMID:17257055 "kitla is the functional ligand to kita"];
-[PMID:17257055 "most or all of the kita receptor's function in the embryo are promoted by its"].
+kita-dependent [source: PMID:17257055 "kitla is the functional ligand to kita"];
+[source: PMID:17257055 "most or all of the kita receptor's function in the embryo are promoted by its"].
 This grounds the specific molecular function **stem cell factor receptor activity
 (GO:0005020)** — more informative than the generic IBA `growth factor binding` and
 IEA `cytokine binding` currently annotated.
@@ -78,36 +78,36 @@ review, where hematopoietic/mast/germ-cell/pigment outputs are all non-core).
 ## Zebrafish-specific physiology (from cached primary literature)
 
 - **Melanocyte migration + survival** (embryonic): kita required for both.
-  [PMID:10393121 "required both for normal migration and for survival of embryonic"] melanocytes.
+  [source: PMID:10393121 "required both for normal migration and for survival of embryonic"] melanocytes.
 - **Melanocyte differentiation**: NOT required during normal embryonic development,
   but required when melanoblast development is delayed
-  [PMID:15300437 "for differentiation of embryonic melanocytes during normal development"];
+  [source: PMID:15300437 "for differentiation of embryonic melanocytes during normal development"];
   contrast with mammals where kit "is required for migration, survival and
   differentiation of all neural"-crest melanocytes
-  [PMID:15300437 "is required for migration, survival and differentiation of all neural"].
+  [source: PMID:15300437 "is required for migration, survival and differentiation of all neural"].
 - **Adult pigment pattern**: kita is required by early-metamorphic (EM)
   melanophores; kit mutants lack EM but retain kit-independent late-metamorphic (LM)
-  melanophores [PMID:17287252 "require the kit receptor tyrosine kinase, as kit mutants lack these cells but"];
-  [PMID:17287252 "kit-dependent EM melanophores that arise in a"] dispersed pattern.
+  melanophores [source: PMID:17287252 "require the kit receptor tyrosine kinase, as kit mutants lack these cells but"];
+  [source: PMID:17287252 "kit-dependent EM melanophores that arise in a"] dispersed pattern.
 - **Pigmentation** (discovery screen): *sparse* among 94 pigment loci
-  [PMID:9007256 "we have isolated 285 mutations"] [PMID:9007256 "affecting all aspects of zebrafish larval pigmentation"].
+  [source: PMID:9007256 "we have isolated 285 mutations"] [source: PMID:9007256 "affecting all aspects of zebrafish larval pigmentation"].
 - **Melanocyte stem cell (MSC) fate/establishment**: reduced Kit signaling reduces
   larval melanocyte regeneration via an MSC establishment defect
-  [PMID:23364331 "kit functions in larval melanocyte regeneration to establish the MSC"];
-  [PMID:23364331 "the regeneration defect in kita mutants is not due to defects in MSC recruitment"].
+  [source: PMID:23364331 "kit functions in larval melanocyte regeneration to establish the MSC"];
+  [source: PMID:23364331 "the regeneration defect in kita mutants is not due to defects in MSC recruitment"].
 - **Melanophore survival / apoptosis**: kita-null (kitw34) melanophores die
-  prematurely by apoptosis [PMID:23724125 "kitw34 zebrafish have a null mutation in kit tyrosine kinase receptor and only lose melanophores prematurely due to increased apoptosis"].
-  (bnc2/bonaparte context: [PMID:19956727 "null alleles of sparse (kit) in zebrafish or a closely related species retain substantial numbers of melanophores"].)
+  prematurely by apoptosis [source: PMID:23724125 "kitw34 zebrafish have a null mutation in kit tyrosine kinase receptor and only lose melanophores prematurely due to increased apoptosis"].
+  (bnc2/bonaparte context: [source: PMID:19956727 "null alleles of sparse (kit) in zebrafish or a closely related species retain substantial numbers of melanophores"].)
 - **GI motility**: kita (Sparse) required for coordinated GI motility via
-  interstitial cells of Cajal (ICC) [PMID:23297728 "kit function is required for development of coordinated motility patterns" — actual: "kita function is required for development of coordinated motility patterns"];
-  [PMID:23297728 "Sparse mutants exhibit a reduced contraction frequency and an enlarged GI tract"];
-  [PMID:23297728 "Kit signaling is required for development and maintenance of ICC"].
+  interstitial cells of Cajal (ICC) [source: PMID:23297728 "The data show that kita function is required for development of coordinated motility patterns."] [source: PMID:23297728 "kita function is required for development of coordinated motility patterns"] (actual);
+  [source: PMID:23297728 "Sparse mutants exhibit a reduced contraction frequency and an enlarged GI tract"];
+  [source: PMID:23297728 "Kit signaling is required for development and maintenance of ICC"].
 
 ## Key divergence from mammalian KIT
 
 Unlike mouse/human KIT, zebrafish kita is **NOT essential for hematopoiesis or
 primordial germ cell development**
-[PMID:10393121 "not essential for hematopoiesis or primordial germ cell development"].
+[source: PMID:10393121 "not essential for hematopoiesis or primordial germ cell development"].
 This is target-specific divergence following the teleost duplication (functions
 partitioned between kita/kitb and/or with kit ligands kitla/kitlb). Consequently
 the phylogenetic (IBA) annotations transferred from the ancestral Kit node for
@@ -140,3 +140,14 @@ for kita, with the zebrafish dispensability noted.
 - No `NEW` terms proposed: the core MFs are already representable via ACCEPT/MODIFY;
   substrate/participation and comparator tests do not justify additional process
   terms.
+
+## Re-review 2026-09-29
+- Audit of the existing 53-row review (recently curated with a Kit-signaling module). No PENDING rows; actions left largely intact.
+- Fixed the one IBA MODIFY row lacking propagation_review: GO:0019838 growth factor binding (IBA, family node PANTHER:PTN004704336) MODIFY -> GO:0005020 stem cell factor receptor activity. Added propagation_review (root_cause TERM_SCOPING_PROBLEM, GRANULARITY_MISMATCH): the type-III RTK family node correctly carries generic growth-factor binding, but kita's specific ligand is the SCF ortholog kitla [source: PMID:17257055 "kitla is the functional ligand to kita"], so the specific child term is the informative one.
+- Added reference_review (relevance + VERIFIED correctness) to all 10 PMID references.
+- Confirmed the two other MODIFY rows (GO:0004672 -> GO:0004714 RTK activity; GO:0019955 cytokine binding -> GO:0005020) and the REMOVE of GO:0038093 Fc receptor signaling pathway (IEA mis-mapping) as sound. Validation: 0 errors.
+
+### Follow-up after PR review (2026-10-09)
+
+- The GO:0038093 Fc receptor signaling pathway REMOVE row rested on the unreferenced claim that teleosts lack IgE and an FcepsilonRI alpha subunit. Cached the teleost immunoglobulin review PMID:33439286 (Bilal, Etayo & Hordvik, Immunogenetics 2021; abstract only) and added it to `references` with a reference_review (LOW relevance, VERIFIED), and the row now carries [source: PMID:33439286 "In teleosts, three immunoglobulin isotypes, IgM, IgT, and IgD, are present"].
+- The abstract lists the complete teleost isotype set rather than naming IgE; the reason now says explicitly that the absence of IgE/FcepsilonRI alpha is inferred from that list and is not directly quotable from the cached abstract. No action changed. Validation: zero errors; the pre-existing deep-research warning remains.

@@ -27,31 +27,31 @@ Key experimental results **on the S. pombe gene itself** (named "SPA" in the pap
 
 - **ODC inhibitory activity (direct assay).** Recombinant GST–SPA fusion protein expressed in
   E. coli and purified inhibits *S. pombe* ODC in vitro; GST alone does not
-  [PMID:10775274 "The results (Figure 2) show that the recombinant protein can inhibit S.pombe ODC. GST alone (1 µg) does not inhibit S.pombe ODC"]. → supports **GO:0008073 ornithine decarboxylase inhibitor activity** (experimental, IDA-grade).
+  [source: PMID:10775274 "The results (Figure 2) show that the recombinant protein can inhibit S.pombe ODC. GST alone (1 µg) does not inhibit S.pombe ODC"]. → supports **GO:0008073 ornithine decarboxylase inhibitor activity** (experimental, IDA-grade).
 - **Negative regulation of polyamine biosynthesis (loss-of-function genetics).** Δspa knockouts
   accumulate putrescine, spermidine and cadaverine, most dramatically in stationary phase (up to
   ~40× putrescine)
-  [PMID:10775274 "The cellular concentrations of putrescine, spermidine and cadaverine (but not spermine) were higher in the knockout strains than in wild-type cells"].
+  [source: PMID:10775274 "The cellular concentrations of putrescine, spermidine and cadaverine (but not spermine) were higher in the knockout strains than in wild-type cells"].
   Overexpression depletes all polyamines
-  [PMID:10775274 "overexpression of SPA results in significant reduction in the intracellular levels of all four polyamines"].
+  [source: PMID:10775274 "overexpression of SPA results in significant reduction in the intracellular levels of all four polyamines"].
   → SPA is a negative regulator of polyamine biosynthesis. The authors conclude "SPA is the
   primary regulator of ODC activity in S.pombe"
-  [PMID:10775274 "This suggests that SPA is the primary regulator of ODC activity in S.pombe, not only during cell growth (short term regulation) but also in non-dividing cells (longer term regulation)"].
+  [source: PMID:10775274 "This suggests that SPA is the primary regulator of ODC activity in S.pombe, not only during cell growth (short term regulation) but also in non-dividing cells (longer term regulation)"].
 - **Autoregulatory +1 ribosomal frameshifting.** Expression of full-length SPA requires a
   polyamine-responsive +1 frameshift between ORF1 and ORF2
-  [PMID:10775274 "This result is consistent with +1 frameshifting being crucial for expression of SPA"];
+  [source: PMID:10775274 "This result is consistent with +1 frameshifting being crucial for expression of SPA"];
   frameshift efficiency rises with spermidine
-  [PMID:10775274 "Addition of spermidine to the translation mixture to a final concentration of 1 mM results in a 3.7-fold increase in frameshifting"]
+  [source: PMID:10775274 "Addition of spermidine to the translation mixture to a final concentration of 1 mM results in a 3.7-fold increase in frameshifting"]
   and falls when polyamines are depleted by SPA overexpression, closing the autoregulatory loop
-  [PMID:10775274 "a significant reduction (6.5-fold) in frameshifting efficiency in SPA-overproducing cells that correlates with a decrease of polyamine content"].
+  [source: PMID:10775274 "a significant reduction (6.5-fold) in frameshifting efficiency in SPA-overproducing cells that correlates with a decrease of polyamine content"].
   UniProt records the frameshift between Ser-67 and Glu-68 [spa1-uniprot.txt lines 76–82].
 - **Deletion phenotype.** Δspa is viable with no overt growth/morphology/mating defect
-  [PMID:10775274 "Complete deletion of SPA (both ORFs) did not affect the viability of S.pombe cells... the growth rates, mating efficiencies and overall morphology of the knockout strains are apparently indistinguishable from those of wild-type cells"].
+  [source: PMID:10775274 "Complete deletion of SPA (both ORFs) did not affect the viability of S.pombe cells... the growth rates, mating efficiencies and overall morphology of the knockout strains are apparently indistinguishable from those of wild-type cells"].
 
 **PMID:10871270** (Zhu, Karplus, Grate, Coffino, Bioinformatics 2000). HMM-based identification of
 the *S. pombe* antizyme homolog; abstract-only cached. Establishes the sequence/family assignment
 and the conserved frameshift signal
-[PMID:10871270 "The most divergent homolog detected was that of the fission yeast Schizosaccharomyces pombe... The authenticity of the S.POMBE: AZ is validated by the presence of a conserved nucleotide sequence that, in metazoa, promotes a +1 programmed ribosomal frameshift required for AZ expression"].
+[source: PMID:10871270 "The most divergent homolog detected was that of the fission yeast Schizosaccharomyces pombe... The authenticity of the S.POMBE: AZ is validated by the presence of a conserved nucleotide sequence that, in metazoa, promotes a +1 programmed ribosomal frameshift required for AZ expression"].
 Note: sequence identity to metazoan antizymes is low (~10% identity / ~24% similarity per
 PMID:10775274; 18–22% in the most conserved C-terminal regions per PMID:10871270).
 
@@ -60,7 +60,7 @@ PMID:10775274; 18–22% in the most conserved C-terminal regions per PMID:108712
 UniProt propagates by similarity (ISS from Q02803 = rat AZ1): antizyme binds ODC monomers,
 sterically blocking assembly of the active ODC homodimer, and targets ODC monomers for
 ubiquitin-independent degradation by the 26S proteasome
-[spa1-uniprot.txt lines 67–75 "Binds to ODC monomers, inhibiting the assembly of the functional ODC homodimer, and targets the monomers for ubiquitin-independent proteolytic destruction by the 26S proteasome"].
+[source: file:SCHPO/spa1/spa1-uniprot.txt "Binds to ODC monomers, inhibiting the assembly of the functional ODC homodimer, and targets the monomers for ubiquitin-independent proteolytic destruction by the 26S proteasome"] (lines 67–75).
 The Ivanov paper directly demonstrated ODC *inhibition* by SPA but did NOT test the
 degradation-targeting or monomer-binding mechanism in S. pombe — that specific mechanistic step
 is inferred from the mammalian ortholog, not shown for spa1.
@@ -113,7 +113,7 @@ GOA GO:1901305 spermidine-specific term.
   assayed.
 - **Physiological role of polyamine feedback** (biology): why the antizyme frameshift circuit is
   so deeply conserved yet dispensable for growth is explicitly unresolved by the authors
-  [PMID:10775274 "It is not obvious why this very special mechanism is so exquisitely preserved over vast evolutionary time. Perhaps there is another whole aspect to the system that our experiments do not yet detect"].
+  [source: PMID:10775274 "It is not obvious why this very special mechanism is so exquisitely preserved over vast evolutionary time. Perhaps there is another whole aspect to the system that our experiments do not yet detect"].
 - **Second target (polyamine transporter)?** In mammals AZ also inhibits the polyamine
   transporter; the Ivanov paper raised but did not resolve whether SPA does so in S. pombe
-  [PMID:10775274 "maybe SPA inhibits not only ODC but also the polyamine transporter. Further experiments will help to distinguish between these two models"].
+  [source: PMID:10775274 "maybe SPA inhibits not only ODC but also the polyamine transporter. Further experiments will help to distinguish between these two models"].

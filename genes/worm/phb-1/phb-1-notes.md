@@ -20,13 +20,13 @@ functional unit; loss of either subunit abolishes the whole complex.
   that together form a high molecular weight complex in the mitochondrial inner
   membrane" and, in worm, "prohibitins in C. elegans form a high molecular weight
   complex in the mitochondrial inner membrane similar to that of yeast and humans"
-  [PMID:12794069 "prohibitins in C. elegans form a high molecular weight complex in the mitochondrial inner membrane similar to that of yeast and humans"].
+  [source: PMID:12794069 "prohibitins in C. elegans form a high molecular weight complex in the mitochondrial inner membrane similar to that of yeast and humans"].
   The two subunits "bind to each other to form a heterodimer that is assembled into
   a ring-like macromolecular structure at the inner mitochondrial membrane" and are
   "interdependent for the formation of the complex, leading the absence of one of
   them to the absence of the whole complex"
-  [PMID:26092086 "which bind to each other to form a heterodimer that is assembled into a ring-like macromolecular structure at the inner mitochondrial membrane"]
-  [PMID:26092086 "These two subunits are interdependent for the formation of the complex, leading the absence of one of them to the absence of the whole complex"].
+  [source: PMID:26092086 "which bind to each other to form a heterodimer that is assembled into a ring-like macromolecular structure at the inner mitochondrial membrane"]
+  [source: PMID:26092086 "These two subunits are interdependent for the formation of the complex, leading the absence of one of them to the absence of the whole complex"].
   Basis for GO:0035632 (mitochondrial prohibitin complex), GO:0005743 (mitochondrial
   inner membrane). The IPI part_of annotation (PMID:19812672) is with phb-2
   (WB:WBGene00004015).
@@ -34,19 +34,19 @@ functional unit; loss of either subunit abolishes the whole complex.
 - **Essential for embryonic viability and germline/gonad development.** RNAi against
   phb-1 or phb-2 "PHB proteins are essential during embryonic development and are
   required for somatic and germline differentiation in the larval gonad"
-  [PMID:12794069 "PHB proteins are essential during embryonic development and are required for somatic and germline differentiation in the larval gonad"].
+  [source: PMID:12794069 "PHB proteins are essential during embryonic development and are required for somatic and germline differentiation in the larval gonad"].
   Restated later: prohibitin depletion "gives rise to a wide range of somatic and
   germline defects, spanning from complete sterility to severely reduce brood sizes
   and a morphologically abnormal somatic gonad"
-  [PMID:26092086 "gives rise to a wide range of somatic and germline defects, spanning from complete sterility to severely reduce brood sizes and a morphologically abnormal somatic gonad"].
+  [source: PMID:26092086 "gives rise to a wide range of somatic and germline defects, spanning from complete sterility to severely reduce brood sizes and a morphologically abnormal somatic gonad"].
   Basis for the WB IMP annotations to embryo development (GO:0009792), gonad
   development (GO:0008406), oogenesis (GO:0048477), spermatogenesis (GO:0007283).
 
 - **Altered mitochondrial biogenesis / organization on depletion.** "a deficiency in
   PHB proteins results in altered mitochondrial biogenesis in body wall muscle
-  cells" [PMID:12794069 "a deficiency in PHB proteins results in altered mitochondrial biogenesis in body wall muscle cells"].
+  cells" [source: PMID:12794069 "a deficiency in PHB proteins results in altered mitochondrial biogenesis in body wall muscle cells"].
   Basis for GO:0007005 (mitochondrion organization). PHB-2 knockdown "influences ...
-  mitochondrial proliferation" [PMID:19812672 "animal fat content and mitochondrial proliferation in a genetic-background- and age-specific manner"].
+  mitochondrial proliferation" [source: PMID:19812672 "animal fat content and mitochondrial proliferation in a genetic-background- and age-specific manner"].
 
 - **Context-dependent modulator of longevity, coupling to insulin/diapause signalling
   and fat metabolism.** "the mitochondrial prohibitin complex promotes longevity by
@@ -54,15 +54,15 @@ functional unit; loss of either subunit abolishes the whole complex.
   elegans"; "prohibitin deficiency shortens the lifespan of otherwise wild-type
   animals" but "knockdown of prohibitin promotes longevity in diapause mutants or
   under conditions of dietary restriction"
-  [PMID:19812672 "prohibitin deficiency shortens the lifespan of otherwise wild-type"]
-  [PMID:19812672 "knockdown of prohibitin promotes longevity in diapause mutants or under conditions of dietary restriction"].
+  [source: PMID:19812672 "prohibitin deficiency shortens the lifespan of otherwise wild-type"]
+  [source: PMID:19812672 "knockdown of prohibitin promotes longevity in diapause mutants or under conditions of dietary restriction"].
   Later restated with genotype: "prohibitin deficiency shortens the lifespan of
   otherwise wild type nematodes, while it dramatically extends the lifespan of the
   already long-lived daf-2(e1370) insulin receptor mutants"
-  [PMID:26092086 "while it dramatically extends the lifespan of the already long-lived daf-2(e1370) insulin receptor mutants"].
+  [source: PMID:26092086 "while it dramatically extends the lifespan of the already long-lived daf-2(e1370) insulin receptor mutants"].
   Depletion "influences ATP levels, animal fat content and mitochondrial
   proliferation in a genetic-background- and age-specific manner"
-  [PMID:19812672 "Depletion of prohibitin influences ATP levels, animal fat content and mitochondrial proliferation"].
+  [source: PMID:19812672 "Depletion of prohibitin influences ATP levels, animal fat content and mitochondrial proliferation"].
 
 - **Proposed complex-level molecular roles (from yeast/mammalian work, invoked for
   the worm complex):** membrane-bound chaperone that stabilizes newly synthesized
@@ -71,13 +71,13 @@ functional unit; loss of either subunit abolishes the whole complex.
   "The PHB complex has been shown to play a role in the stabilization of newly
   synthesized subunits of mitochondrial respiratory enzymes in the yeast
   Saccharomyces cerevisiae"
-  [PMID:12794069 "the stabilization of newly synthesized subunits of mitochondrial respiratory enzymes in the yeast Saccharomyces cerevisiae"].
+  [source: PMID:12794069 "the stabilization of newly synthesized subunits of mitochondrial respiratory enzymes in the yeast Saccharomyces cerevisiae"].
   "Several roles have been proposed for the mitochondrial prohibitin complex,
   including a role as a membrane-bound chaperone, which holds and stabilizes newly
   synthesised mitochondrial-encoded proteins ... and as scaffold proteins that
   recruit membrane proteins to a specific lipid environment"
-  [PMID:26092086 "a membrane-bound chaperone, which holds and stabilizes newly synthesised mitochondrial-encoded proteins"]
-  [PMID:26092086 "as scaffold proteins that recruit membrane proteins to a specific lipid environment"].
+  [source: PMID:26092086 "a membrane-bound chaperone, which holds and stabilizes newly synthesised mitochondrial-encoded proteins"]
+  [source: PMID:26092086 "as scaffold proteins that recruit membrane proteins to a specific lipid environment"].
   Basis for GO:0050821 (protein stabilization, NAS). Note the qualifier: these are
   *proposed* roles imported largely from yeast/human, not directly demonstrated
   biochemically in worm.
@@ -87,7 +87,7 @@ functional unit; loss of either subunit abolishes the whole complex.
 - **The molecular mechanism of the prohibitin complex is genuinely unresolved.**
   The 2015 metabolome paper states plainly: "the true function of the mitochondrial
   prohibitin complex remains elusive"
-  [PMID:26092086 "the true function of the mitochondrial prohibitin complex remains elusive"].
+  [source: PMID:26092086 "the true function of the mitochondrial prohibitin complex remains elusive"].
   Whether the complex works primarily as (a) a membrane-bound chaperone/holdase for
   nascent inner-membrane proteins, (b) a scaffold that organizes a specific
   cardiolipin/phospholipid microdomain and recruits client membrane proteins, or

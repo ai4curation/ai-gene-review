@@ -12,12 +12,12 @@ COQ2 is **4-hydroxybenzoate polyprenyltransferase, mitochondrial** (para-hydroxy
 - Catalytic activity (Rhea RHEA:44504): "an all-trans-polyprenyl diphosphate + 4-hydroxybenzoate = a 4-hydroxy-3-(all-trans-polyprenyl)benzoate + diphosphate; EC=2.5.1.39" [file:human/COQ2/COQ2-uniprot.txt]. Human-specific decaprenyl form is RHEA:44564.
 - COFACTOR: Mg(2+) [file:human/COQ2/COQ2-uniprot.txt].
 - PATHWAY: "Cofactor biosynthesis; ubiquinone biosynthesis." (UniPathway UPA00232) [file:human/COQ2/COQ2-uniprot.txt].
-- This is the committed prenylation/condensation step attaching the aromatic ring (4-HB) to the isoprenoid tail made by PDSS1/PDSS2, producing 3-decaprenyl-4-hydroxybenzoate (DHB) [Reactome R-HSA-2162192, "COQ2 catalyses the combination of 4-hydroxybenzoic acid ... with the polyisoprenoid tail all-trans-decaprenyl diphosphate ... to form 3-decaprenyl-4-hydroxybenzoate (DHB)"].
+- This is the committed prenylation/condensation step attaching the aromatic ring (4-HB) to the isoprenoid tail made by PDSS1/PDSS2, producing 3-decaprenyl-4-hydroxybenzoate (DHB) [source: Reactome:R-HSA-2162192 "COQ2 catalyses the combination of 4-hydroxybenzoic acid ... with the polyisoprenoid tail all-trans-decaprenyl diphosphate ... to form 3-decaprenyl-4-hydroxybenzoate (DHB)"].
 
 ## Subcellular location and topology
 
 - SUBCELLULAR LOCATION: "Mitochondrion inner membrane ...; Multi-pass membrane protein ...; Matrix side" [file:human/COQ2/COQ2-uniprot.txt].
-- Seven transmembrane helices (TRANSMEM 84–104, 109–129, 149–169, 173–193, 204–224, 232–252, 278–298, 301–321, 333–353 in UniProt FT); C-terminus faces intermembrane space [file:human/COQ2/COQ2-uniprot.txt].
+- Nine transmembrane helices (TRANSMEM 84–104, 109–129, 149–169, 173–193, 204–224, 232–252, 278–298, 301–321, 333–353 in UniProt FT); C-terminus faces intermembrane space [file:human/COQ2/COQ2-uniprot.txt].
 - IDA localization to mitochondrial inner membrane established in [PMID:27493029]: "its protein product localizes to mitochondria with the C-terminus facing the intermembrane space."
 - HTP mitochondrial proteome dataset [PMID:34800366] localizes COQ2 to mitochondrion (aspect C).
 

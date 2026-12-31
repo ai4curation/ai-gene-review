@@ -7,24 +7,16 @@ record. Its one characterised function is not catalytic at all — it is a scaff
 an enzyme to a substrate.
 
 The single primary paper is PMID:39225180, which shows ABHD8 binds NLRP3 and routes it into
-chaperone-mediated autophagy for degradation: [PMID:39225180 "ABHD8, a member of the
-α/β-hydrolase domain-containing (ABHD) family, interacts with NLRP3 and promotes its
-degradation through the chaperone-mediated autophagy (CMA) pathway"]. The mechanism is
-explicitly an adaptor one — the authors' own word is *scaffold*: [PMID:39225180 "ABHD8 acts as
-a scaffold to recruit palmitoyltransferase ZDHHC12 to NLRP3 for its palmitoylation as well as
-subsequent CMA-mediated degradation"].
+chaperone-mediated autophagy for degradation: [source: PMID:39225180 "ABHD8, a member of the α/β-hydrolase domain-containing (ABHD) family, interacts with NLRP3 and promotes its degradation through the chaperone-mediated autophagy (CMA) pathway"]. The mechanism is
+explicitly an adaptor one — the authors' own word is *scaffold*: [source: PMID:39225180 "ABHD8 acts as a scaffold to recruit palmitoyltransferase ZDHHC12 to NLRP3 for its palmitoylation as well as subsequent CMA-mediated degradation"].
 
 Both perturbation directions are reported, which is why the `GO:1900226` IMP is solid rather
-than suggestive: [PMID:39225180 "ABHD8 deficiency results in the stabilization of NLRP3
-protein and promotes NLRP3 inflammasome activation"] and [PMID:39225180 "ABHD8 overexpression
-ameliorates LPS- or alum-triggered NLRP3 inflammasome activation in vivo"]. Loss-of-function
+than suggestive: [source: PMID:39225180 "ABHD8 deficiency results in the stabilization of NLRP3 protein and promotes NLRP3 inflammasome activation"] and [source: PMID:39225180 "ABHD8 overexpression ameliorates LPS- or alum-triggered NLRP3 inflammasome activation in vivo"]. Loss-of-function
 plus gain-of-function on the same axis, one *in vivo*.
 
-The axis is virally targeted: [PMID:39225180 "the nucleocapsid (N) protein of severe acute
-respiratory syndrome coronavirus 2 (SARS-CoV-2) impairs the ABHD8-NLRP3 association, resulting
-in an elevation in NLRP3 protein level and excessive inflammasome activation"]. UniProt
+The axis is virally targeted: [source: PMID:39225180 "the nucleocapsid (N) protein of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) impairs the ABHD8-NLRP3 association, resulting in an elevation in NLRP3 protein level and excessive inflammasome activation"]. UniProt
 records this as a separate SUBUNIT line
-[file:human/ABHD8/ABHD8-uniprot.txt "CC   -!- SUBUNIT: (Microbial infection) Interacts with SARS-CoV-2 nucleoprotein"].
+[source: file:human/ABHD8/ABHD8-uniprot.txt "SUBUNIT: (Microbial infection) Interacts with SARS-CoV-2 nucleoprotein"].
 
 Because the scaffold role is a demonstrated molecular function and no existing annotation
 captured it, `GO:0140767` *enzyme-substrate adaptor activity* was added as a `NEW` IDA. That
@@ -36,10 +28,10 @@ entries — 15 reviewed rows plus this one proposal, which correctly has no GOA 
 Five IBA rows push lipid-enzyme activities onto ABHD8 (`GO:0004620`, `GO:0052689`,
 `GO:0042171`, `GO:0006654`, `GO:0055088`), plus an InterPro-derived `GO:0003824`. No reaction
 or substrate has ever been reported for ABHD8. UniProt's own EC number is the maximally
-uninformative one — [file:human/ABHD8/ABHD8-uniprot.txt "DE            EC=3.-.-.-;"] — which is
+uninformative one — [source: file:human/ABHD8/ABHD8-uniprot.txt "EC=3.-.-.-;"] — which is
 the signature of a protein placed in an enzyme family with nothing measured.
 
-All six are `MARK_AS_OVER_ANNOTATED` rather than `REMOVE`, and it took a bioinformatics check
+None of these six rows is removed outright, and it took a bioinformatics check
 to establish that this is the right call rather than a hedge. `ABHD8-bioinformatics/`
 resolves all seven distinct WITH/FROM accessions against UniProt and queries each one's own GO
 evidence via QuickGO, at run time
@@ -67,7 +59,7 @@ Two counts, at two scopes, and they must not be conflated:
 | all five IBA rows | 6 of 7 (only the PANTHER node lacks it) | 5 of 6 protein sources are reviewed |
 | the two **hydrolase** rows (`GO:0004620`, `GO:0052689`) | 4 of 4 protein sources | **3** — the fourth is the unreviewed fly entry |
 
-The 3 is what matters for the hydrolase rows' `MARK_AS_OVER_ANNOTATED` reasoning, since those are
+The 3 is what matters for the hydrolase rows' `KEEP_AS_NON_CORE` reasoning, since those are
 the rows whose sources include the fly entry. Stated globally it would be wrong.
 
 That ambiguity was found only because the resolver was changed to fetch more than one hit and
@@ -101,9 +93,9 @@ The other two facts that decided the verdict:
   name *1-acylglycerol-3-phosphate O-acyltransferase ICT1*. What is missing is a demonstration
   **in ABHD8**, not an activity in the family.
 - **ABHD8 retains a complete catalytic triad.** UniProt annotates three active-site residues
-  ([file:human/ABHD8/ABHD8-uniprot.txt "FT   ACT_SITE        252"], plus 370 and 398) and
+  ([source: file:human/ABHD8/ABHD8-uniprot.txt "ACT_SITE 252"], plus 370 and 398) and
   places it in MEROPS S33
-  ([file:human/ABHD8/ABHD8-uniprot.txt "DR   MEROPS; S33.011; -."]). A protein with an intact
+  ([source: file:human/ABHD8/ABHD8-uniprot.txt "MEROPS; S33.011; -."]). A protein with an intact
   charge relay system cannot be called a pseudoenzyme — though note those residues are
   themselves `ECO:0000250`, transferred by similarity.
 
@@ -134,9 +126,7 @@ are shortcuts around looking at the sequence.
 
 Worth recording because it frames the whole record: most ABHD8 literature is not about ABHD8's
 activity. It is a candidate target gene of the 19p13.1 breast/ovarian cancer susceptibility
-locus — [PMID:27601076 "Chromosome conformation capture identifies interactions between four
-candidate SNPs and ABHD8, and luciferase assays indicate six risk alleles increased
-transactivation of the ADHD8 promoter"] (the abstract's `ADHD8` is its own typo for ABHD8).
+locus — [source: PMID:27601076 "Chromosome conformation capture identifies interactions between four candidate SNPs and ABHD8, and luciferase assays indicate six risk alleles increased transactivation of the ADHD8 promoter"] (the abstract's `ADHD8` is its own typo for ABHD8).
 
 This is *cis*-regulation of ABHD8 expression, not ABHD8 protein function, so it supports no GO
 annotation. But it explains the shape of the evidence: a gene with sustained genetic interest
@@ -155,7 +145,7 @@ toward the adaptor MF, the other `KEEP_AS_NON_CORE`.
 `GO:0070062` *extracellular exosome* (HDA, PMID:18570454) is a single neural-stem-cell exosome
 proteomics dataset; the paper is abstract-only in the cache. Bulk exosome-proteome membership
 is weak evidence of residence for a protein UniProt localises to cytoplasm
-([file:human/ABHD8/ABHD8-uniprot.txt "CC   -!- SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:39225180}."]),
+([source: file:human/ABHD8/ABHD8-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:39225180}."]),
 so it is over-annotated rather than accepted — but not removed, since HDA is a real
 observation and I have not read the full text.
 
@@ -195,3 +185,20 @@ No direct target assay alone does not refute an IBD, and an adaptor function can
 PAINT: {'family': 'PTHR42886', 'node': 'PTN008676419', 'finding': 'Fetched actual family membership and PAINT slice. Current hydrolase, LPAAT, PA-biosynthesis and homeostasis IBDs were checked. Human ABHD5/yeast Ict1/plant CGI-58 evidence is distinguished from mouse Abhd4/yeast Cld1 hydrolase evidence.'}
 
 All 16 rows were assessed, including experimental, electronic, negated and old proposed entries. All actual GOA rows and source fields remain unchanged. One redundant old reviewer-authored NEW proposal was deleted; the original reviewed-row count includes that proposal. Remaining questions are recorded in `projects/IBA_REVIEW/rereview-2026-09-20/receptor-and-lipid-claims.yaml`; coordinated reports will be assessed critically when available.
+
+## 2026-10-05 - OpenScientist lipid-catalysis follow-up
+
+Evaluated `ABHD8-hypotheses/lipid-catalysis-versus-inflammasome-adaptor/openscientist.md`.
+The report agrees with the narrow current position that ABHD8 has a predicted
+Ser/Asp/His catalytic triad but no demonstrated lipid substrate.
+
+I did not adopt the stronger recommendation to mark the specific hydrolase IBAs
+over-annotated. Absence of direct ABHD8 substrate assays does not by itself
+refute a PAINT ancestral-function placement, and the current review already
+separates hydrolase source evidence from the unresolved ABHD5, plant CGI-58 and
+yeast Ict1 source conflicts behind LPAAT and phosphatidic-acid biosynthesis.
+
+The IBA batch record now treats the focused lipid-catalysis report as assessed:
+GO:0004620, GO:0052689 and GO:0003824 are closed as non-core rather than core
+catalytic functions, GO:0055088 remains non-core, and the specific LPAAT/PA
+biosynthesis assertions remain unresolved pending yeast Ict1 adjudication.
