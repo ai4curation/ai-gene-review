@@ -262,7 +262,7 @@ hemes per subunit but only three *canonical* CXXCH motifs, and the floor of 4 th
 returned nothing from its proteome. That much is right, and it is why the floor is 3. But
 the cause was not that motif count must underestimate heme count in a filament: it was that
 this counter's pattern vocabulary had a hole. See
-[the correction](#the-fourth-heme-is-attached-by-a-cxch-and-the-blind-spot-was-the-patterns)
+[the correction](#heme-3-is-attached-by-a-cxch-and-the-blind-spot-was-the-patterns)
 below; the floor stays at 3 as the safe setting, and no candidate count in this section
 changes.
 
