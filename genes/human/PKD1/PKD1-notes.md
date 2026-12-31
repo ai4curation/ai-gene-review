@@ -35,3 +35,9 @@ experiments support the PC-1/PC-2 complex as a transducer in a defined vascular
 response. The authors left direct force gating and a contribution from cilia
 open. The renal ciliary detection question above therefore remains a separate
 experimental question. [Mouse flow study, PMID:35229718](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933003/) · [Endothelial flow module](../../../modules/polycystin_endothelial_flow_vasodilation.yaml)
+
+## Flow-induced nuclear export of HDAC5 in mouse renal epithelium
+
+Xia et al. followed two tagged proteins in mouse embryonic kidney cells. After flow stimulation, wild-type cells exported HDAC5-GFP while FLAG-MEF2C stayed nuclear. Pkd1-null cells retained HDAC5-GFP in the nucleus. This identifies a positive regulatory role for PC1 in the renal epithelial response. Figure 2A did not test PC1 as a nuclear transport factor or identify the molecule that initially detects force. [Xia et al., Figure 2A](https://doi.org/10.1242/dev.049437)
+
+Both human protein-export annotations trace back to the same mouse Pkd1 IMP record from that experiment (UniProtKB:O08852). The proposed term for both is GO:0046827, positive regulation of protein export from nucleus. This downstream response is inferred for human PKD1 by orthology. [Mouse source annotation](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=UniProtKB%3AO08852&goId=GO%3A0006611&goUsage=exact)

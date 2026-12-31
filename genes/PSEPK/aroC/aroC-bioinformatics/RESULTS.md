@@ -1,6 +1,6 @@
 # AroC in the E. coli cytosolic fraction
 
-Ishihama et al. identified proteins from the cytosolic fraction of strain MC4100 and listed them in supplementary Table S2. [PMID:18304323 "Using a combination of LC-MS/MS approaches with protein and peptide fractionation steps we identified 1103 proteins from the cytosolic fraction of the Escherichia coli strain MC4100."]
+Ishihama et al. identified proteins from the cytosolic fraction of strain MC4100 and listed them in supplementary Table S2. [source: PMID:18304323 "Using a combination of LC-MS/MS approaches with protein and peptide fractionation steps we identified 1103 proteins from the cytosolic fraction of the Escherichia coli strain MC4100."]
 
 The script selects accession P12008 in the published workbook. Run it with `uv run cytosol_table.py` from this directory. The output gives the worksheet, one-based row number, entry name, accession and description.
 

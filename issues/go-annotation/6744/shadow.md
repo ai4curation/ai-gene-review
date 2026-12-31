@@ -77,41 +77,26 @@ full text now cached) solved full-length human TMEM94 at 2.45-3.24 Å in six
 conditions chosen to trap Post-Albers intermediates, and tested the hypothesis
 directly:
 
-- [PMID:40461468 "In addition, no detectable ATPase activity was observed for
-  TMEM94, in contrast to the positive control SERCA2b, which exhibited obvious
-  ATPase activity."]
-- [PMID:40461468 "Comparison of the CTD1 with the A domain of sarco/endoplasmic
-  reticulum calcium ATPase (SERCA) reveals the absence of the crucial
-  dephosphorylation motif TGES in CTD1."]
-- [PMID:40461468 "we did not observe nucleotides surrounding the previously
-  proposed phosphorylation site D4175, even at a higher AMPPCP concentration"]
-- [PMID:40461468 "all six structures exhibit a nearly identical conformation, with
-  the mean RMSD value relative to the Condition 5 structure being ~0.49 Å"]
+- [source: PMID:40461468 "In addition, no detectable ATPase activity was observed for TMEM94, in contrast to the positive control SERCA2b, which exhibited obvious ATPase activity."]
+- [source: PMID:40461468 "Comparison of the CTD1 with the A domain of sarco/endoplasmic reticulum calcium ATPase (SERCA) reveals the absence of the crucial dephosphorylation motif TGES in CTD1."]
+- [source: PMID:40461468 "we did not observe nucleotides surrounding the previously proposed phosphorylation site D4175, even at a higher AMPPCP concentration"]
+- [source: PMID:40461468 "all six structures exhibit a nearly identical conformation, with the mean RMSD value relative to the Condition 5 structure being ~0.49 Å"]
 
 This turns the issue's "seriously disputed" into "experimentally refuted" for the
 P-type claim, and makes the case for the fix much stronger than the bioinformatic
 objection alone does.
 
 **It also undercuts the proposed replacement.** The same paper found no magnesium
-anywhere: [PMID:40461468 "even under extremely high Mg2+ conditions, no
-discernible density corresponding to Mg2+ was observed in the vicinity of the GMN
-motif, the Y1132 residue (Fig. 1k, l), or any other resolved regions of TMEM94"]
-and [PMID:40461468 "Notably, the MST binding assay indicates that no interaction
-between TMEM94 and Mg2+ was detected."] The cytoplasmic entry route into the
-transmembrane domain is positively charged, so [PMID:40461468 "these features
-exhibit a preference for entry of anion rather than cation, in contrast to the
-recent identification of TMEM94 as a Mg2+ transporter"], and a
+anywhere: [source: PMID:40461468 "even under extremely high Mg2+ conditions, no discernible density corresponding to Mg2+ was observed in the vicinity of the GMN motif, the Y1132 residue (Fig. 1k, l), or any other resolved regions of TMEM94"]
+and [source: PMID:40461468 "Notably, the MST binding assay indicates that no interaction between TMEM94 and Mg2+ was detected."] The cytoplasmic entry route into the
+transmembrane domain is positively charged, so [source: PMID:40461468 "these features exhibit a preference for entry of anion rather than cation, in contrast to the recent identification of TMEM94 as a Mg2+ transporter"], and a
 phosphatidic-acid-like lipid occupies the canonical substrate cavity. So
 `GO:0015095`, which the issue proposes, asserts magnesium transport by this
 protein — and nobody has detected it binding magnesium, let alone moving it.
 
 **Why I still land on `GO:0015095` rather than removal.** The structural work was
 on detergent-solubilised protein and its own authors decline to close the
-question: [PMID:40461468 "However, we cannot rule out the possibility that TMEM94
-undergoes autoinhibition under detergent micelle conditions or that essential
-factors may be missing during protein purification."] and [PMID:40461468
-"Therefore, whether TMEM94 can function as a P-type Mg2+ ATPase remains to be
-further validated."] Meanwhile the cellular requirement stands untouched: ER
+question: [source: PMID:40461468 "However, we cannot rule out the possibility that TMEM94 undergoes autoinhibition under detergent micelle conditions or that essential factors may be missing during protein purification."] and [source: PMID:40461468 "Therefore, whether TMEM94 can function as a P-type Mg2+ ATPase remains to be further validated."] Meanwhile the cellular requirement stands untouched: ER
 magnesium refilling needs TMEM94 in human iPSC-cardiomyocytes and in mouse
 cardiomyocytes. So the honest position is the parent term plus a flag, not a `NOT`
 and not a bare removal. The distinction that organises the whole review is that

@@ -8,7 +8,7 @@ PMID:23840591, PMID:25190516, PMID:26115433, PMID:35998789).
 
 - UniProt G5EGS5 (GBF1_CAEEL, Swiss-Prot, 1975 aa, PE 3), WormBase WBGene00007703, ORF C24H11.7,
   synonym phi-34. Two isoforms: a (displayed) and b, which lacks residues 1-1490 (VSP_060671) and
-  therefore lacks the Sec7 domain (624-812) [file:worm/gbf-1/gbf-1-uniprot.txt "VAR_SEQ         1..1490"].
+  therefore lacks the Sec7 domain (624-812) [source: file:worm/gbf-1/gbf-1-uniprot.txt "VAR_SEQ 1..1490"].
 - Domains: DCB/HUS region (Pfam PF12783 Sec7-like_HUS), catalytic Sec7 domain (PF01369, PROSITE
   PS50190, residues 624-812), GBF1-like TPR region (PF23325), long disordered C-terminus.
   PANTHER PTHR10663:SF388 (GBF1 subfamily).
