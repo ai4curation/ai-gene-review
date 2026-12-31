@@ -1,4 +1,4 @@
-"""Map the PTHR23118 site from the archived human ACLY to ME49 ACL."""
+"""Compare the PTHR23118 family site and the RH and ME49 ACL sequences."""
 from pathlib import Path
 
 import yaml
@@ -28,6 +28,16 @@ def main():
         b = positions[a]
         mapped = f"{target.seq[b]}{b + 1}" if b >= 0 else "gap"
         print(f"{anchor.seq[a]}{a + 1}\t{mapped}")
+
+
+    donor = SeqIO.read(folder / "A7LNF0-uniprot-v70.txt", "swiss")
+    rh_alignment = aligner.align(donor.seq, target.seq)[0]
+    counts = rh_alignment.counts()
+    print(
+        f"RH {donor.id} and ME49 {target.id} have {counts.identities} identical "
+        f"residues in a global alignment of {rh_alignment.length} columns "
+        f"with {counts.gaps} gaps."
+    )
 
 
 if __name__ == "__main__":
