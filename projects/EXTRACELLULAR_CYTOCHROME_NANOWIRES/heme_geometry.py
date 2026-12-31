@@ -259,30 +259,61 @@ def chain_continuity(sites) -> tuple[float, float, float, int, int] | None:
 
 
 def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
-    """Covalent and metal-coordination links to heme, as the deposition models them.
+    """Links to heme that the deposition models, read from `struct_conn`.
 
     UniProt's heme `BINDING` features carry `/ligand_note="covalent"` on histidines
     as well as cysteines, so that note cannot be read as a thioether enumeration.
-    This reports what the cited deposition actually records, which is the thing a
-    thioether claim has to be checked against. Returns `struct_conn` rows grouped by
-    `conn_type_id`, each as (residue name, sequence position).
+    This reports what the cited deposition records instead.
+
+    Reads the loop header rather than fixed columns, and takes the non-heme partner
+    from **either** side of each row: a `struct_conn` row may carry the protein
+    residue in `ptnr1` or `ptnr2`, and reading only `ptnr1` silently under-reports.
+    Use `expected_thioethers()` as the control before trusting a negative here --
+    an inter-subunit link cannot appear at all when the asymmetric unit holds one
+    chain, and a deposition may model fewer links than the motifs require (8E5F
+    models all eight motif cysteines but records covalent links for only two).
     """
-    out: dict[str, list[tuple[str, int]]] = {}
-    for line in path.read_text().splitlines():
-        if not line[:1].isalpha():
+    lines = path.read_text().splitlines()
+    out: dict[str, set[tuple[str, int]]] = {}
+    i = 0
+    while i < len(lines):
+        if lines[i].strip() != "loop_":
+            i += 1
             continue
-        f = line.split()
-        # struct_conn rows are emitted as `<type><n> <type> ... ptnr1 fields ...`
-        if len(f) < 10 or f[0].rstrip("0123456789") not in ("covale", "metalc", "disulf"):
-            continue
-        kind = f[0].rstrip("0123456789")
-        if f[1] != kind:
-            continue
-        try:
-            out.setdefault(kind, []).append((f[5], int(f[6])))
-        except (ValueError, IndexError):
-            continue
-    return out
+        hdr: list[str] = []
+        j = i + 1
+        while j < len(lines) and lines[j].startswith("_struct_conn."):
+            hdr.append(lines[j].strip())
+            j += 1
+        if hdr:
+            idx = {h: k for k, h in enumerate(hdr)}
+            cols = ["_struct_conn.conn_type_id"] + [
+                f"_struct_conn.ptnr{s}_label_{f}" for s in "12" for f in ("comp_id",)
+            ] + [f"_struct_conn.ptnr{s}_auth_seq_id" for s in "12"]
+            if all(c in idx for c in cols):
+                while j < len(lines) and lines[j] and lines[j][0] not in "#_" and lines[j].strip() != "loop_":
+                    f = lines[j].split()
+                    if len(f) >= len(hdr):
+                        kind = f[idx["_struct_conn.conn_type_id"]]
+                        for side in "12":
+                            comp = f[idx[f"_struct_conn.ptnr{side}_label_comp_id"]]
+                            seq = f[idx[f"_struct_conn.ptnr{side}_auth_seq_id"]]
+                            if comp != "HEC" and seq not in (".", "?"):
+                                out.setdefault(kind, set()).add((comp, int(seq)))
+                    j += 1
+        i = j
+    return {k: sorted(v, key=lambda x: x[1]) for k, v in out.items()}
+
+
+def expected_thioethers(motifs: list[tuple[str, int]]) -> int:
+    """Cysteines the attachment motifs require: the control for `heme_links()`.
+
+    Each motif binds its heme at both cysteines, so a canonical CXXCH or a shorter
+    CXCH contributes two. Compare with the `covale` cysteines `heme_links()` finds:
+    a large shortfall means the deposition did not build every link, or the query
+    cannot see them, and neither is a statement about the chemistry.
+    """
+    return sum(m.count("C") for m, _ in motifs)
 
 
 def _summary(nn: list[float]) -> str:
