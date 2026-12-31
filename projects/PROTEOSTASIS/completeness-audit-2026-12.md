@@ -8,8 +8,8 @@ autolink_exclude: [HSP70, HSP90, RPS7]
 
 This note records what was checked, what changed and what is still missing in four parts of
 the project: the PN-to-GO mappings, the gene reviews, the pathway modules and the GO-CAM
-reviews. It is a companion to the [project page](../PROTEOSTASIS.md), which has not been
-updated yet; the last section lists the lines there that are now out of date.
+reviews. It is a companion to the [project page](../PROTEOSTASIS.md), which was updated
+from it on 2026-12-31. Counts here are from the audit itself and are not kept current.
 
 ## Summary
 
@@ -84,7 +84,7 @@ cytoplasm policy are not retroactively defective, so the labels were left alone.
 
 **Next genes to review.** These are central to their pathways and have no review:
 
-- translation control: EIF4EBP1, EIF4EBP2, EIF4EBP3
+- translation control: EIF4EBP2, EIF4EBP3
 - ubiquitin and NEDD8 activation: UBA1, UBA6, NAE1, UBA3, UBE2M
 - VCP cofactors: PLAA, YOD1, UBXN6
 - chaperones: DNAJA1, HSPBP1, ODF1
@@ -129,13 +129,3 @@ picks them up.
 
 Not reviewed: viral models, further mTORC1 variants, cGAS–STING and NF-κB signalling, and
 models of single cullin-ligase substrates.
-
-## Changes the project page needs
-
-These belong in a separate status PR once this work is merged:
-
-- Section 4.2: the exceptions listed as "not yet" recorded are now in the mapping files.
-- Section 5: the table of gaps counts GO-CAMs only. HSP70, HSP90, GET insertion and
-  autophagic lysosome reformation now have modules in this repository.
-- Section 7: the item on missing exceptions is done, and so are the reviews of the hub genes
-  HSP90AB1, HUWE1 and OGT, which completes that list.
