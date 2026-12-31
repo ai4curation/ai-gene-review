@@ -83,3 +83,80 @@ for the PTPN1 review.
 - PMID:18074158 argues against zinc as a cofactor: it states that PTP1B is not
   classified as a zinc enzyme and is instead strongly inhibited by Zn(II), so the
   zinc-binding row overstates inhibitory metal binding as a molecular function.
+
+## 2026-12-31 re-audit of the negative calls (REMOVE / MARK_AS_OVER_ANNOTATED)
+
+35 substantive negatives (32 `MARK_AS_OVER_ANNOTATED`, 3 `REMOVE`); the other 98 `REMOVE`s are bare `GO:0005515`.
+Outcome: **29 raised to `KEEP_AS_NON_CORE`, 3 marks and 3 removals upheld** — the latter six on better grounds than
+the reasons originally gave.
+
+### The "Ensembl phenotype tail" formula, and what the donors actually are
+
+Roughly twenty negatives carried one of two interchangeable sentences:
+
+> *"This Ensembl orthology transfer is a downstream mouse or rat phenotype/stimulus term. It does not identify a
+> **direct substrate-dephosphorylation event** for human PTPN1 and is therefore too distal for this review."*
+> *"The row is part of the **Ensembl mouse/rat phenotype tail**."*
+
+Three errors. `GO_REF:0000107` **is** Ensembl Compara projection, so faulting a row for being one rejects the
+evidence type rather than the claim. Asking an `involved_in` row to "identify a direct substrate-dephosphorylation
+event" applies the molecular-function test to a process annotation — a regulatory phosphatase is involved in the
+processes its substrates run, which is how GO annotates every kinase and phosphatase. And "too distal for a **core**
+process annotation" is, in its own words, the definition of `KEEP_AS_NON_CORE`.
+
+**23 of 35 negatives have an experimental rodent donor, and the "phenotype tail" is nothing of the kind** — it is a
+run of rat siRNA, knockout and inhibitor studies of this enzyme, most with PTP-1B in the title and several with it
+as the paper's stated mechanism:
+
+| rows | donor |
+|---|---|
+| blood pressure, heart rate | *"Protein phosphatase 1b in the solitary tract nucleus is necessary for normal baroreflex function"* |
+| synapse ×3 | *"Protein tyrosine phosphatase PTP1B is involved in hippocampal synapse formation and learning"* |
+| cardiac hypertrophy, proteolysis, hypoxia | *"Small interference RNA against PTP-1B reduces hypoxia/reoxygenation induced apoptosis of rat cardiomyocytes"* |
+| cell-substrate adhesion, VSMC migration | *"Role of PTP-1B in aortic smooth muscle cell motility and tyrosine phosphorylation of focal adhesion proteins"* |
+| response to nitric oxide | *"NO attenuates insulin signaling and motility ... via protein tyrosine phosphatase 1B-mediated mechanism"* |
+| neuron projection | *"identification of protein tyrosine phosphatase 1B as a key regulator of NGF receptor"* signalling |
+| angiotensin ×2, endothelial apoptosis | *"Angiotensin II induces apoptosis of cardiac microvascular endothelial cells via regulating PTP1B/PI3K/Akt pathway"* |
+
+### The nine cytosol rows: the review's own accepted row answers the objection
+
+Nine identical Reactome TAS rows were marked with: *"full-length PTP1B is an ER-tail-anchored peripheral membrane
+protein. The catalytic site is cytoplasm-facing, yet a soluble cytosol location overstates the actual topology."*
+The topology is right — and it is **the reason the rows are not over-annotations.** The catalytic domain projects
+into the cytosol where its phosphotyrosine substrates are, calpain cleavage releases a soluble cytosolic form, and
+this review already accepts `GO:0098554 cytoplasmic side of endoplasmic reticulum membrane` on an IDA row. A
+Reactome TAS assigns the compartment the reaction chemistry occurs in, which for a cytosolic substrate is the
+cytosol. `TOO_GENERAL` does not apply: checked against the ontology with endosome terms as controls, **`GO:0098554`
+is not a descendant of `GO:0005829`**, so nothing asserted here entails the row. All nine → `KEEP_AS_NON_CORE`.
+
+### The six that stand
+
+- **`mitochondrial matrix` + `mitochondrial crista` (REMOVE).** The original reason argued only from human
+  topology, which would also have to call the rat IDA wrong. Read carefully, the donor's abstract claims **tissue**
+  specificity, not a sub-compartment: *"An immunodetection study ... in isolated mitochondria from different rat
+  tissues (brain, muscle, heart, liver, and kidney) revealed their exclusive localization in **the brain**."*
+  Immunodetection on a crude organelle prep resolves neither the matrix nor a crista, both inside the inner
+  membrane; `projects/ORGANELLES.md` is explicit that such a fraction cannot separate mitochondrion from
+  mitochondria-associated ER membrane, and PTP1B is the textbook resident of that membrane. A tail-anchored protein
+  cannot put its catalytic domain in the matrix in any case. Full text could not be retrieved (Europe PMC served
+  only abstract-level text for PMC3259839), so the source defect is `PROBABLE`/`CHECK` with a full-text request.
+- **`endosome lumen` (REMOVE) — and a likely account of how the term was chosen.** The lumen is the wrong side:
+  PTP1B dephosphorylates VEGFR2 at **Y1175, a cytoplasmic-tail residue**. Then the telling detail — in that paper
+  "lumen" occurs **eight times and not once beside an endosome**; every occurrence is the 3-D endothelial tube
+  assay (*"EC lumen and tube areas were quantitated ... by tracing total lumen area in each field"*). The
+  annotation looks to have taken a lumen-*formation* phenotype for a lumenal location. Repoint, not delete: the
+  same paper's real finding is kept on the two **sorting endosome** rows, which this review raises.
+- **`zinc ion binding` (MARK) — the one reason that quotes its source accurately.** *"Protein tyrosine phosphatase
+  1B (PTP 1B), on the other hand, is **not classified as a zinc enzyme** but is strongly **inhibited** by Zn(II),
+  with log K = 7.8 ± 0.1."* The affinity is real and tight, so the row is not false; what was measured is
+  inhibition of a catalytic-cysteine phosphatase, which `enables GO:0008270` reads as an evolved function.
+- **`RNA binding` (MARK)** — one proteome-wide mRNA-interactome atlas, no follow-up, for a tyrosine phosphatase.
+- **`protein-containing complex` (MARK)** — the root of the complex branch, from *"ZMPSTE24 defends against
+  influenza and other pathogenic viruses"*, whose ~14,500 cached words contain **zero** occurrences of PTP1B,
+  PTPN1, PTP-1B or even "phosphatase". Recorded as a `SUSPECTED`/`CHECK` query, not a finding: a large interactome
+  supplement could carry the accession, which is the likeliest route by which the row arose.
+
+### Outcome
+
+29 → `KEEP_AS_NON_CORE`; 3 `MARK_AS_OVER_ANNOTATED`, 3 `REMOVE`; 14 new references, 3 source defects, 1 full-text
+request, 267 quotes verifying, `just validate` ✓ 2 warnings (unchanged from baseline).
