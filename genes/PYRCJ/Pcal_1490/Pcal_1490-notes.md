@@ -48,7 +48,9 @@ The entry carries only **three** canonical CXXCH motifs but binds four hemes. Th
 **heme 3** in both the paper's numbering and UniProt's `ligand_label` grouping — not "the fourth",
 which is a different, canonically attached heme (`CFNCH` at 304–308). It is attached by a shorter
 `CXCH` at 113–116, and that attachment is **intra-subunit**, through Cys113 and Cys115; what the
-assembled polymer supplies is its distal axial ligand, His73 of the neighbour. All four hemes are
+assembled polymer supplies is His73 of the neighbour, the heme's other axial ligand. (Which of
+His73 and His116 is the distal one is a reading from the motif, not a statement of either source:
+the paper uses neither word and the record annotates the two identically.) All four hemes are
 resolved in the filament map.
 
 The screen's floor of three motifs is kept as the conservative setting, and with `CXCH` in the
