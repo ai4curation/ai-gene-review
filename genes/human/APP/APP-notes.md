@@ -35,20 +35,20 @@ APP variants can change total peptide production, the distribution of peptide le
 | London | V717I | Increases Abeta42/40 ratio |
 | Flemish | A692G | Increases Abeta aggregation |
 | Arctic | E693G | Increases protofibril formation |
-| Iowa | D694N | Increases cerebral amyloid angiopathy |
+| Iowa | D694N | Associated with cerebral amyloid angiopathy |
 
-## Key Human-Specific Points
+## Human APP sequence and dosage
 
-1. Human Abeta sequence at positions 5, 10, 13 differs from rodent - more aggregation-prone
-2. Most AD mouse models use human APP transgenes
-3. Down syndrome (trisomy 21) causes AD due to APP gene triplication on chromosome 21
-4. Protective mutation (A673T, "Icelandic") reduces Abeta production and AD risk
+Human and rodent amyloid-beta differ at positions 5, 10 and 13.
+Many mouse models express human APP. Extra APP dosage in trisomy 21
+contributes to amyloid accumulation.
 
-## References
-
-- PMID:2881207 - Original APP cloning
-- PMID:8886002 - Swedish mutation characterization
-- PMID:23150908 - Icelandic protective mutation
+- The original precursor sequence is indexed under Kang et al. in
+  [file:human/APP/APP-uniprot.txt] (DOI 10.1038/325733a0).
+- The Swedish substitution enhances beta-site cleavage
+  [source: file:human/APP/APP-uniprot.txt "Swedish mutation; highly increases hydrolysis by BACE1 and amyloid-beta proteins production"].
+- A673T reduces peptide production in the reported assay
+  [source: PMID:22801501 "40% reduction in the formation of amyloidogenic peptides in vitro"].
 
 ## 2026-06-20 Second-Pass Review Notes
 
@@ -57,15 +57,11 @@ context. The review description now emphasizes full-length APP receptor/adhesion
 activity, regulated proteolytic processing, APP751/770 KPI-domain protease
 inhibitor activity, and copper/metal-binding biology.
 
-Key evidence anchors:
-- UniProt supports full-length APP receptor/adhesion biology: "Functions as a
-  cell surface receptor" and "neuronal adhesion and axonogenesis"
-  [file:human/APP/APP-uniprot.txt].
-- UniProt supports APP-family synaptic adhesion output: "promotes synaptogenesis"
-  [file:human/APP/APP-uniprot.txt].
-- UniProt supports copper/metal biology: "Extracellular binding and reduction of
-  copper" and "Amyloid-beta peptides are lipophilic metal chelators"
-  [file:human/APP/APP-uniprot.txt].
+The UniProt entry describes three aspects of APP biology.
+
+- Cell surface role [source: file:human/APP/APP-uniprot.txt "Functions as a cell surface receptor"] and neuronal development [source: file:human/APP/APP-uniprot.txt "neuronal adhesion and axonogenesis"].
+- Synaptic contacts [source: file:human/APP/APP-uniprot.txt "promotes synaptogenesis"].
+- Metal interactions of the precursor [source: file:human/APP/APP-uniprot.txt "Extracellular binding and reduction of copper"] and peptide [source: file:human/APP/APP-uniprot.txt "Amyloid-beta peptides are lipophilic metal chelators"].
 
 Second-pass curation decisions:
 - Added NEW review entries for GO:0098631 cell adhesion mediator activity,
@@ -84,7 +80,7 @@ Second-pass curation decisions:
 ## 2026-10-23 — GO:0008285 IDA row cites an islet amyloid polypeptide paper
 
 The `involved_in GO:0008285 negative regulation of cell population proliferation` IDA row cites
-PMID:22944668, "Antimicrobial activity of human islet amyloid polypeptides". Its abstract (the only
+[source: PMID:22944668 "Antimicrobial activity of human islet amyloid polypeptides"]. Its abstract (the only
 text cached) is about bacterial membrane disruption by hIAPP (amylin) aggregates and does not mention
 APP, amyloid-beta or cell proliferation. Following the rule against overruling curators on incomplete
 evidence, the row is now UNDECIDED rather than ACCEPT or REMOVE. A `source_defects` entry asks UniProt
@@ -99,7 +95,7 @@ at 687 and sAPPbeta at 671. Amyloid-beta 40 starts at 672, whereas P3(40)
 starts at 688. Both end at 711. The C-terminal intracellular fragments are
 PRO_0000000097 through PRO_0000000099.
 
-The authors retracted the original N-APP model [PMID:19225519]. Their
+The authors retracted the original paper [PMID:19225519]. Their
 notice [PMID:38110576] preserves evidence that APP and DR6 participate in
 a shared pruning pathway but specifically disputes the binding model and
 the requirement for beta-secretase. Neither isolated N-APP nor sAPPbeta
