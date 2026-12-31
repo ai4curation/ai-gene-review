@@ -76,3 +76,12 @@ For this task, the explicit instruction is not to remove generic binding solely 
 The two retained associations concern Survivin and INCENP. Their context in the chromosome passenger complex and the existing accepted complex-membership annotations are acknowledged; the generic rows do not establish an additional catalytic activity. The current source-specific interaction and kinase reasoning is preserved without replacing a molecular-function assertion with a cellular-component term. Six unadjudicated interaction-screen rows remain UNDECIDED, separately from these two assessed associations. The single kinase/CPC core, cytokinesis contribution and natural-product distinctions are unchanged.
 
 This addendum adds no primary-source reading, assay verification or quotation. All existing actions, source assertions, products, reference findings and core claims remain unchanged.
+
+
+## Batch 84 PANTHER PTHR24350 Completion Notes (2026-12-30)
+- Upgraded `AURKC-ai-review.yaml` from `DRAFT` to `COMPLETE` and integrated `AURKC-phylo.yaml` (`PTN002519313`, `PTHR24350:SF3`, canonical `Q9UQB9-1` `309` aa with intact `K72`, `D166`, `D184`, `T198`; note `-34` aa offset in 275-aa `Q9UQB9-2` and `-19` aa offset in 290-aa `Q9UQB9-3` / Aurora C-SV `T179`).
+- Resolved all 14 `UNDECIDED` rows and eliminated all 4 warnings:
+  - Harmonized `GO:0004672` (`IDA` `PMID:15670791` and `IEA` `InterPro:IPR008271|IPR030616`) to `MODIFY` -> `GO:0004674` (`protein serine/threonine kinase activity`).
+  - Set all 8 bare `GO:0005515` (`protein binding` `IPI`) rows to `REMOVE` per GO protein-binding policy, explicitly noting that direct interactions with `INCENP` and `BIRC5`/Survivin (`PMID:27332895`) are genuine CPC holoenzyme interactions captured by `GO:0032133`.
+  - Evaluated `IBA` rows against `PTHR24350-review.yaml` (`GO:0000776` `KEEP_AS_NON_CORE`; `GO:0000922`, `GO:0005813`, `GO:0007052` `MARK_AS_OVER_ANNOTATED` with full `AURKC-phylo.yaml` summaries and `propagation_review`).
+  - Audited `AURKC-deep-research-affinage.md` in `reference_review` and `source_defects` (`MISSING_STATEMENT` for omitted CPC partners `INCENP`, `BIRC5`, `CDCA8` in `partners`; `WRONG_STATEMENT` for listing promoter repressor `PLZF`/`ZBTB16` in `partners`; noted mouse oocyte conflation in `current_model`).

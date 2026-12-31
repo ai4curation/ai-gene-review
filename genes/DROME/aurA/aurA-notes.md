@@ -1,0 +1,24 @@
+# Curation Notes for *Drosophila melanogaster* `aurA` (`UniProtKB:Q9VGF9`, `FB:FBgn0000147`)
+
+## 1. Gene Identity & Phylogenetic Placement
+- **Gene**: `aurA` (*aurora A*, `CG3068`, `FBgn0000147`; formerly `aurora` / `ck10`), encoding the 411-aa *Drosophila* Aurora A serine/threonine protein kinase (`UniProtKB:Q9VGF9`, unreviewed TrEMBL entry with `PE 1`).
+- **PANTHER 19.0 Placement**: Leaf `PTN000681948` (`PTHR24350:SF0`), in the insect Aurora A clade (`PTN002806163`, 5 leaves) arising from the pancrustacean/insect duplication node `PTN001219027`, sister to the *Drosophila* chromosomal passenger complex (CPC) paralog `aurB` (`PTN000682036`, `Q9VKN7`, `PTHR24350:SF24`).
+- **Active-Site Architecture (`aurA-phylo.yaml`)**: Retains all four canonical Aurora kinase catalytic/regulatory residues: β3-strand `VAIK` `Lys183` (`K183`), `HRD` proton-acceptor `Asp279` (`D279`), `DFG` Mg2+-binding `Asp297` (`D297`), and activation-loop `RxT` phospho-acceptor `Thr311` (`T311`).
+
+## 2. Core Biological Functions
+1. **Centrosome Maturation, Centrosome Separation, and Bipolar/Astral Spindle Organization**:
+   - Loss-of-function `aur` (`aurA`) alleles fail to separate centrosomes at mitosis and arrest with circular monopolar spindles (`PMID:7720077`, `"loss of function of the serine-threonine protein kinase encoded by aur leads to a failure of the centrosomes to separate and form a bipolar spindle"`), corroborated by S2R+ RNAi and larval brain analyses (`PMID:18798690`).
+   - At mitotic entry, Cdc2/Cdk1 releases nuclear Bora (`Q9VVR2`) into the cytoplasm to bind and activate Aurora-A (`PMID:16890155`), while Ajuba (`jub`) maintains active Aurora-A at centrosomes (`PMID:21402878`).
+   - Centrosomal Aurora-A promotes recruitment of pericentriolar material (Centrosomin/Cnn and γ-tubulin; `PMID:11967150`) and directly binds and phosphorylates D-TACC to recruit the D-TACC–Msps (`XMAP215`) polymerase complex to spindle poles, stabilizing astral microtubules (`PMID:11827981`, `"We show that D-TACC interacts with a subpopulation of Aurora A in vivo, and that D-TACC is a substrate of the kinase."`).
+   - Downstream of centrosome/astral-microtubule organization, syncytial embryos from `aurA` mutant mothers show impaired dynein-dependent transport of `nanos`/Vasa germ plasm onto posterior nuclei and reduced pole cell formation (`PMID:21376599`).
+2. **Cortical Cell Polarity, Asymmetric Cell Fate Determination, and Mitotic Spindle Orientation**:
+   - Independently of centrosomal microtubule nucleation (`PMID:11967150`), mitotic Aurora-A directly phosphorylates Par-6 in sensory organ precursors and larval neuroblasts, activating aPKC to release Lgl from the Par complex, admit Bazooka, and phosphorylate/exclude Numb from the apical/posterior cortex so Numb segregates asymmetrically into the differentiating daughter cell (`PMID:18854163`).
+   - Consequently, `aurA` loss causes uniform cortical Numb, ectopic Notch activation, misaligned mitotic spindles, and tumor-like neuroblast overproliferation/ectopic self-renewal (`PMID:17182870`; `PMID:17182871`).
+   - In symmetrically dividing follicular and imaginal epithelia, Aurora-A (redundantly with Aurora-B) directly phosphorylates Lgl to trigger its prophase cortical release into the cytoplasm, freeing Dlg to engage Pins/LGN for planar mitotic spindle orientation (`PMID:25484294`; `PMID:25484300`).
+
+## 3. Subfunctionalization vs `aurB` & Audit of FlyBase MOD Description
+- **CPC Over-Propagation (`IBA` & `ARBA`/`SubCell` `IEA`)**:
+  - Unlike single-copy fungal Ipl1/Ark1 or insect CPC paralog `aurB` (`PMID:11266459`), `aurA` is not a chromosomal passenger subunit (`GO:0032133` -> `REMOVE`), does not localize to the anaphase spindle midzone (`GO:0051233` -> `REMOVE`) or cytokinetic midbody (`GO:0030496` `IEA` -> `MARK_AS_OVER_ANNOTATED`), is over-annotated for kinetochore (`GO:0000776` -> `MARK_AS_OVER_ANNOTATED`) and regulation of cytokinesis (`GO:0032465` -> `MARK_AS_OVER_ANNOTATED`), and is not the physiological mitotic histone H3 kinase in *Drosophila* (`GO:0140996` & `GO:0006338` -> `MARK_AS_OVER_ANNOTATED`; `PMID:11266459` established `aurB` as the *Drosophila* H3S10 kinase).
+- **FlyBase MOD Description (`aurA-deep-research-flybase.md`)**:
+  - Contains a spelling error (`"assymmetric"`) and imprecisely states `aurA` is `"required for proper neuroblast self-renewal"` without clarifying that `aurA` **inhibits/suppresses** ectopic neuroblast self-renewal to promote differentiation (`PMID:17182870`, `PMID:17182871`).
+  - Completely omits `aurA`'s foundational centrosome maturation role (recruitment of Cnn, γ-tubulin, and D-TACC/Msps; `PMID:11827981`, `PMID:11967150`), mitotic activation by Bora (`PMID:16890155`), and direct cortical phosphorylation of Par-6 (`PMID:18854163`) and Lgl (`PMID:25484294`, `PMID:25484300`).
