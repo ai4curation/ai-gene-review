@@ -64,17 +64,13 @@ Q9EQC4 (ECO:0000250) or ECO:0000305|PubMed:23479632.
 - ELOVL4 physically interacts with TECR (trans-2-enoyl-CoA reductase, Q9NZ01;
   IntAct NbExp=5), consistent with the elongation machinery being an
   ER-membrane complex of ELOVL + KAR + HACD + TECR
-  [PMID:38422897 abstract, "the VLCFAs elongation machinery is located in ER
-  membrane and consists of four components, FA elongase (ELOVL), 3-ketoacyl-CoA
-  reductase (KAR), 3-hydroxyacyl-CoA dehydratase (HACD), and trans-2-enoyl-CoA
-  reductase (TECR)"].
+  [source: PMID:38422897 "the VLCFAs elongation machinery is located in ER membrane and consists of four components, FA elongase (ELOVL), 3-ketoacyl-CoA reductase (KAR), 3-hydroxyacyl-CoA dehydratase (HACD), and trans-2-enoyl-CoA reductase (TECR)"] (abstract).
 - The large set of GO:0005515 "protein binding" IPI annotations (PMID:32296183)
   come from the HuRI human binary-interactome map (systematic Y2H); ELOVL4 is a
   polytopic ER membrane protein and many of the reported partners are other
   small ER/membrane proteins, so most are best treated as non-informative
   large-scale interactions rather than functional partners.
-  [PMID:32296183 abstract, "a human 'all-by-all' reference interactome map of
-  human binary protein interactions, or 'HuRI'"]
+  [source: PMID:32296183 "a human 'all-by-all' reference interactome map of human binary protein interactions, or 'HuRI'"] (abstract)
 
 ## Disease
 

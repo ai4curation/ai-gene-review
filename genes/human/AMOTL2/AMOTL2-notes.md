@@ -3,8 +3,8 @@
 ## 2026-10-04: PAINT/affinage review
 
 AMOTL2 is a junctional angiomotin-family scaffold with two characterized roles.
-- **Actin coupling:** [PMID:28842668 "In this report we show that p100 amotL2 forms a complex with E-cadherin that associates with radial actin filaments connecting cells over multiple layers."]
-- **YAP/TAZ retention:** [PMID:23911299 "Here we demonstrate that AMOTL2 robustly co-immunoprecipitates with TAZ, and their interaction is dependent on the WW domain of TAZ and the PPXY motif in the N-terminus of AMOTL2."]
+- **Actin coupling:** [source: PMID:28842668 "In this report we show that p100 amotL2 forms a complex with E-cadherin that associates with radial actin filaments connecting cells over multiple layers."]
+- **YAP/TAZ retention:** [source: PMID:23911299 "Here we demonstrate that AMOTL2 robustly co-immunoprecipitates with TAZ, and their interaction is dependent on the WW domain of TAZ and the PPXY motif in the N-terminus of AMOTL2."]
 
 Decisions:
 - **YAP1 and TAZ protein-binding rows (x3): MODIFY to GO:0050699 WW domain binding.**

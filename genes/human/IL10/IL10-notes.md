@@ -41,11 +41,8 @@ The IEA `positive regulation of macrophage activation` row (ortholog transfer fr
 Il10, `UniProtKB:P29456`) had been left UNDECIDED as "seemingly contradictory". The rat
 source annotation was traced in QuickGO to an **IDA supported by PMID:25837415** (fetched
 into the publications cache), which shows IL-10 on nanofibre scaffolds implanted around
-rat sciatic nerve driving M2 polarization: [PMID:25837415 "IL-10 conjugated nanofibres
-successfully induced macrophage polarisation towards the M2 activated state within the
-scaffold material as well as the adjacent tissue surrounding the nerve."] and
-[PMID:25837415 "Interleukin 10 (IL-10) is a cytokine that promotes macrophages toward an
-anti-inflammatory/wound healing state (M2 phenotype)."].
+rat sciatic nerve driving M2 polarization: [source: PMID:25837415 "IL-10 conjugated nanofibres successfully induced macrophage polarisation towards the M2 activated state within the scaffold material as well as the adjacent tissue surrounding the nerve."] and
+[source: PMID:25837415 "Interleukin 10 (IL-10) is a cytokine that promotes macrophages toward an anti-inflammatory/wound healing state (M2 phenotype)."].
 
 GO:0042116 (macrophage activation) is defined broadly ("A change in morphology and
 behavior of a macrophage resulting from exposure to a cytokine, chemokine, cellular
@@ -63,9 +60,7 @@ misread without the M2 qualifier given that IL-10 potently suppresses classical 
   KRTAP4-1. The draft called them all "keratins"; corrected to the actual identities. All
   six are intracellular/nuclear or hair-shaft proteins with no compartment overlap with a
   secreted cytokine. Supporting quote swapped from the paper title to the authors' own
-  caveat [PMID:32296183 "we expect HuRI to be depleted for PPIs that depend on
-  post-translational processing of human proteins that the yeast cell is unable to
-  catalyze or that require additional partners to stabilize the interaction"]. REMOVE
+  caveat [source: PMID:32296183 "we expect HuRI to be depleted for PPIs that depend on post-translational processing of human proteins that the yeast cell is unable to catalyze or that require additional partners to stabilize the interaction"]. REMOVE
   retained.
 - **Receptor-binding MODIFY entries** (PMID:11485736, PMID:15837194, PMID:16982608) had
   hedging summaries ("likely describes…"). Replaced with what the papers actually report,

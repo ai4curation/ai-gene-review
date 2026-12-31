@@ -39,98 +39,57 @@ defect on a human row.
 - **PMID:31056283** (Hwang et al. 2019, *Cell*, full text). Identified EFCAB9 by comparative
   proteomics of Catsper1-null vs WT mouse sperm. Core findings, all mouse unless stated:
   - Localisation, and the only human-protein experiment in the paper:
-    [PMID:31056283 "EFCAB9 is localized to the principal piece of the WT mouse and human sperm
-    tail (Figures 1E and 1F), as are other CatSper subunits, but is not detected in mouse sperm
-    lacking the CatSper channel (Figure 1D)."] The antibody was raised against a mouse peptide
+    [source: PMID:31056283 "EFCAB9 is localized to the principal piece of the WT mouse and human sperm tail (Figures 1E and 1F), as are other CatSper subunits, but is not detected in mouse sperm lacking the CatSper channel (Figure 1D)."] The antibody was raised against a mouse peptide
     chosen to recognise both species ["To produce EFCAB9 antibody recognizing both mouse and
     human EFCAB9, peptide corresponding to mouse EFCAB9 (137-154, KKQELRDLFHDFDITGDR) was
     synthesized"]. This is human IDA-grade support for `GO:0097228` and, by entailment, for the
     motile-cilium/flagellum rows.
   - Ca2+-dependent binding to CATSPERZ through the EF-hands, abolished by the D72N/E160Q
-    charge-neutralising mutant: [PMID:31056283 "These results confirm that the EF-hands of
-    EFCAB9 mediate Ca2+-sensitive interaction, and EFCAB9, in complex with CatSperζ, can
-    function as a Ca2+ sensor for the CatSper channel."]
-  - pH tuning of that interaction and of channel gating: [PMID:31056283 "These results provide
-    evidence that EFCAB9-CatSperζ regulates pH-dependent CatSper activation."] and, from the
-    electrophysiology, [PMID:31056283 "alkaline intracellular pH (pHi = 7.4) dramatically
-    potentiated CatSper channel activation in WT sperm (12- to 20-fold) in a
-    concentration-dependent manner but to a much lower degree in Efcab9 null sperm (~5-fold)"].
+    charge-neutralising mutant: [source: PMID:31056283 "These results confirm that the EF-hands of EFCAB9 mediate Ca2+-sensitive interaction, and EFCAB9, in complex with CatSperζ, can function as a Ca2+ sensor for the CatSper channel."]
+  - pH tuning of that interaction and of channel gating: [source: PMID:31056283 "These results provide evidence that EFCAB9-CatSperζ regulates pH-dependent CatSper activation."] and, from the
+    electrophysiology, [source: PMID:31056283 "alkaline intracellular pH (pHi = 7.4) dramatically potentiated CatSper channel activation in WT sperm (12- to 20-fold) in a concentration-dependent manner but to a much lower degree in Efcab9 null sperm (~5-fold)"].
   - Knockout phenotype: subfertile males with **normal sperm production**:
-    [PMID:31056283 "However, fertility was severely impaired in Efcab9 null males (Figures 2A,
-    2B, and S4A), despite normal sperm morphology and epididymal sperm count (Figures 2H and
-    S4B)."] Flagellar waveform is abnormal [PMID:31056283 "Importantly, Efcab9 null spermatozoa
-    displayed stiff flagella with a fixed curvature from the midpiece to the proximal region of
-    the principal piece (Figures 2D and 2G; Video S1)."] and does not respond to capacitating
-    conditions [PMID:31056283 "In contrast, the beat frequency of Efcab9 null sperm, which is
-    faster than het spermatozoa, did not change by capacitation."] while the biochemical
-    capacitation programme still runs, indeed overshoots [PMID:31056283 "Therefore, elevation of
-    the capacitation-associated P-Tyr in Efcab9 null sperm (Figure S4C) indicates the
-    CatSper-mediated Ca2+ current was aberrant, further supporting EFCAB9 regulation of
-    CatSper."].
-  - Complex stability: [PMID:31056283 "In Efcab9 null sperm, we found all CatSper TM subunits
-    express at 20%-30% of their normal range (Figures 3A and 3B), identical to the CatSperz null
-    phenotypes"].
-  - Expression: testis-only [PMID:31056283 "We confirmed that Efcab9 is expressed only in the
-    testis"], post-meiotic [PMID:31056283 "Efcab9 transcripts are detected after meiosis, similar
-    to the CatSper genes encoding the pore-forming α-subunits and unlike the other auxiliary
-    subunits"].
+    [source: PMID:31056283 "However, fertility was severely impaired in Efcab9 null males (Figures 2A, 2B, and S4A), despite normal sperm morphology and epididymal sperm count (Figures 2H and S4B)."] Flagellar waveform is abnormal [source: PMID:31056283 "Importantly, Efcab9 null spermatozoa displayed stiff flagella with a fixed curvature from the midpiece to the proximal region of the principal piece (Figures 2D and 2G; Video S1)."] and does not respond to capacitating
+    conditions [source: PMID:31056283 "In contrast, the beat frequency of Efcab9 null sperm, which is faster than het spermatozoa, did not change by capacitation."] while the biochemical
+    capacitation programme still runs, indeed overshoots [source: PMID:31056283 "Therefore, elevation of the capacitation-associated P-Tyr in Efcab9 null sperm (Figure S4C) indicates the CatSper-mediated Ca2+ current was aberrant, further supporting EFCAB9 regulation of CatSper."].
+  - Complex stability: [source: PMID:31056283 "In Efcab9 null sperm, we found all CatSper TM subunits express at 20%-30% of their normal range (Figures 3A and 3B), identical to the CatSperz null phenotypes"].
+  - Expression: testis-only [source: PMID:31056283 "We confirmed that Efcab9 is expressed only in the testis"], post-meiotic [source: PMID:31056283 "Efcab9 transcripts are detected after meiosis, similar to the CatSper genes encoding the pore-forming α-subunits and unlike the other auxiliary subunits"].
   - The protein is treated throughout as the cytosolic partner of the channel
-    [PMID:31056283 "to examine the molecular interaction between cytosolic EFCAB9-CatSperζ and
-    individual CatSper TM subunits"].
+    [source: PMID:31056283 "to examine the molecular interaction between cytosolic EFCAB9-CatSperζ and individual CatSper TM subunits"].
   - Species caveat the authors themselves raise: the EF-loop residues differ between species
-    [PMID:31056283 "The same position in EF1 is glutamine in mouse EFCAB9, while lysine in
-    human."] and [PMID:31056283 "These changes can contribute to different pH sensitivities
-    between mouse and human CatSper."] So the *quantitative* pH set-point may not transfer even
+    [source: PMID:31056283 "The same position in EF1 is glutamine in mouse EFCAB9, while lysine in human."] and [source: PMID:31056283 "These changes can contribute to different pH sensitivities between mouse and human CatSper."] So the *quantitative* pH set-point may not transfer even
     though the mechanism does.
 
 ### Structure and complex membership (mouse)
 - **PMID:34225353** (Lin et al. 2021, *Nature*, abstract only in cache). Cryo-EM of the
   CatSpermasome **isolated from mouse sperm**; EFCAB9 is listed among the auxiliary subunits
-  [PMID:34225353 "CatSper comprises the pore-forming proteins CATSPER1-4 and multiple auxiliary
-  subunits, including CATSPERβ, γ, δ, ε, ζ, and EFCAB91,3-9."] The abstract states the
-  complex's role as [PMID:34225353 "The cation channel of sperm (CatSper) is essential for sperm
-  motility and fertility1,2."] - motility and fertility, **not** spermatogenesis. This is the
+  [source: PMID:34225353 "CatSper comprises the pore-forming proteins CATSPER1-4 and multiple auxiliary subunits, including CATSPERβ, γ, δ, ε, ζ, and EFCAB91,3-9."] The abstract states the
+  complex's role as [source: PMID:34225353 "The cation channel of sperm (CatSper) is essential for sperm motility and fertility1,2."] - motility and fertility, **not** spermatogenesis. This is the
   paper behind four of the five human NAS rows.
 - **PMID:41271765** (Zhao, Lin et al. 2025, *Nat Commun*, full text). Identifies ARMH2 and
-  resolves the cytosolic ternary subcomplex [PMID:41271765 "We find that ARMH2 interacts with
-  EFCAB9 and CATSPERζ to form an intracellular ternary subcomplex."]; the three subunits are
-  mutually dependent in sperm [PMID:41271765 "These results suggest that the three components of
-  the cytosolic ARMH2-EFCAB9-CATSPERζ subcomplex are interdependent, yet their assembly or
-  stability is largely independent of other CatSper components."] Mouse sperm throughout; the
+  resolves the cytosolic ternary subcomplex [source: PMID:41271765 "We find that ARMH2 interacts with EFCAB9 and CATSPERζ to form an intracellular ternary subcomplex."]; the three subunits are
+  mutually dependent in sperm [source: PMID:41271765 "These results suggest that the three components of the cytosolic ARMH2-EFCAB9-CATSPERζ subcomplex are interdependent, yet their assembly or stability is largely independent of other CatSper components."] Mouse sperm throughout; the
   word "human" appears only in background sentences, so nothing here is human evidence.
 - **PMID:35715406** (Zhao et al. 2022, *Nat Commun*, full text). Cryo-ET of intact mouse and
   human sperm flagella. Places the EFCAB9-CATSPERZ density on the intracellular face of the
-  channel [PMID:35715406 "The filled cyan arrowhead in (g) indicates the position of the
-  EFCAB9-CATSPERζ subcomplex, which is missing in Efcab9−/− flagella (white arrowheads in l and
-  q)."] and shows the higher-order role [PMID:35715406 "Taken all together, these results suggest
-  that the absence of the EFCAB9-CATSPERζ complex from the intracellular side of the channel
-  causes disruption of the higher-order arrangement of the CatSper channel complex and the linear
-  alignment within the longitudinal nanodomains."] Human relevance is at the level of the channel
-  array, not of EFCAB9 [PMID:35715406 "Cryo-tomograms of human sperm flagella revealed similar
-  linear rows that are ~24 nm wide and consist of repeating units that are also arranged in a
-  zigzag pattern (Fig. 2u-x), suggesting that assembly of the higher-order CatSper complex is
-  conserved in mammalian sperm."]
+  channel [source: PMID:35715406 "The filled cyan arrowhead in (g) indicates the position of the EFCAB9-CATSPERζ subcomplex, which is missing in Efcab9−/− flagella (white arrowheads in l and q)."] and shows the higher-order role [source: PMID:35715406 "Taken all together, these results suggest that the absence of the EFCAB9-CATSPERζ complex from the intracellular side of the channel causes disruption of the higher-order arrangement of the CatSper channel complex and the linear alignment within the longitudinal nanodomains."] Human relevance is at the level of the channel
+  array, not of EFCAB9 [source: PMID:35715406 "Cryo-tomograms of human sperm flagella revealed similar linear rows that are ~24 nm wide and consist of repeating units that are also arranged in a zigzag pattern (Fig. 2u-x), suggesting that assembly of the higher-order CatSper complex is conserved in mammalian sperm."]
 
 ### Conservation of the interaction, including human recombinant protein
 - **PMID:33946695** (Hwang et al. 2021, *Cells*, full text). Opossum study. Reports that the
   interaction works across eutherian species with human protein included
-  [PMID:33946695 "Mouse and human recombinant EFCAB9 and CatSperζ can interact with each other
-  across species despite sequence variability of the eutherian CatSperζ orthologs (Figure 5B,C)
-  [14,15]."] (stated with this paper's own figure call-out as well as citations to the earlier
+  [source: PMID:33946695 "Mouse and human recombinant EFCAB9 and CatSperζ can interact with each other across species despite sequence variability of the eutherian CatSperζ orthologs (Figure 5B,C) [14,15]."] (stated with this paper's own figure call-out as well as citations to the earlier
   papers), and that opossum EFCAB9 complexes with eutherian CATSPERZ
-  [PMID:33946695 "Opossum EFCAB9 was found in the same complex with human and mouse CatSperζ,
-  indicating that opossum EFCAB9 can interact with eutherian CatSperζ."] via a CATSPERZ IQ-like
+  [source: PMID:33946695 "Opossum EFCAB9 was found in the same complex with human and mouse CatSperζ, indicating that opossum EFCAB9 can interact with eutherian CatSperζ."] via a CATSPERZ IQ-like
   motif. Useful for judging how safe the mouse-to-human transfer is: the binding module is
   conserved well beyond the mouse-human split.
 
 ### Downstream phenotype (mouse)
 - **PMID:35438819** (Wiesehöfer et al. 2022, *FASEB J*, full text). Swim-path chirality
-  [PMID:35438819 "Sperm from CatSper1 or EFCAB9 mutant mice - which lack the entire channel or
-  the Ca2+ sensitivity, respectively - display no chiral memory."] Mouse only; a motility
+  [source: PMID:35438819 "Sperm from CatSper1 or EFCAB9 mutant mice - which lack the entire channel or the Ca2+ sensitivity, respectively - display no chiral memory."] Mouse only; a motility
   parameter, so it reinforces `GO:0030317` rather than adding a term.
 - **PMID:34919125** (Yang et al. 2022, *Development*, abstract only). C2CD6/CATSPERT
-  [PMID:34919125 "C2CD6 interacts with EFCAB9, a pH-dependent calcium sensor in the CatSper
-  complex."] Partner statement; mouse.
+  [source: PMID:34919125 "C2CD6 interacts with EFCAB9, a pH-dependent calcium sensor in the CatSper complex."] Partner statement; mouse.
 
 ### Human genetics and human functional data: none found
 Europe PMC searches (`EFCAB9`, 87 hits; `EFCAB9 AND (infertility OR asthenozoospermia OR

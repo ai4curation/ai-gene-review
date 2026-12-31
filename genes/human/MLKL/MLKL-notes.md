@@ -18,31 +18,31 @@
 
 ## Pseudokinase status (firm)
 
-- Mouse MLKL: [PMID:24012422 "Although the pseudokinase domain binds ATP, it is catalytically inactive"].
+- Mouse MLKL: [source: PMID:24012422 "Although the pseudokinase domain binds ATP, it is catalytically inactive"].
 - Human MLKL binds ATP without divalent cations (Class 2 pseudokinase) and the earlier reported kinase
-  activity is attributed to contamination: [PMID:24107129 "it is probable that the catalytic activity previously attributed to MLKL is likely to arise from the catalytic activity of a contaminating protein"];
-  [PMID:24107129 "We measured ATP binding to human MLKL by both thermal-shift assay and ITC"].
+  activity is attributed to contamination: [source: PMID:24107129 "it is probable that the catalytic activity previously attributed to MLKL is likely to arise from the catalytic activity of a contaminating protein"];
+  [source: PMID:24107129 "We measured ATP binding to human MLKL by both thermal-shift assay and ITC"].
 - Human structure: PMID:24219132 (abstract only) - crystal structure of human PsKD, nucleotide-binding
   mutagenesis; source of the IDA ATP binding annotation.
-- [PMID:24703947 "binds to RIP3 through its kinase-like domain but lacks kinase activity of its own"].
-- [PMID:29930286 "Despite lacking catalytic activity, MLKL has retained the ability to bind ATP"].
+- [source: PMID:24703947 "binds to RIP3 through its kinase-like domain but lacks kinase activity of its own"].
+- [source: PMID:29930286 "Despite lacking catalytic activity, MLKL has retained the ability to bind ATP"].
 - GOA has NO positive kinase-activity rows for human MLKL; both kinase rows are NOT (ISS GO:0004672 and
   IBA GO:0004674 from PTN008689042). Both accepted.
 
 ## Activation and execution
 
-- RIPK3 phosphorylates MLKL T357/S358: [PMID:22265413 "MLKL was phosphorylated by RIP3 at the threonine 357 and serine 358 residues"].
-- Oligomerization: Cai 2014 reported trimers [PMID:24316671 "MLKL forms a homotrimer through its amino-terminal coiled-coil domain"],
-  but the trimer was partly disulfide-stabilized during lysis [PMID:24316671 "the disulphide bonds of the trimerized MLKL proteins were formed by oxidation during cell lysis"];
-  later work shows human MLKL tetramers [PMID:29930286 "Wild-type hMLKL assembled into tetramers in vitro, robustly permeabilized liposomes"].
+- RIPK3 phosphorylates MLKL T357/S358: [source: PMID:22265413 "MLKL was phosphorylated by RIP3 at the threonine 357 and serine 358 residues"].
+- Oligomerization: Cai 2014 reported trimers [source: PMID:24316671 "MLKL forms a homotrimer through its amino-terminal coiled-coil domain"],
+  but the trimer was partly disulfide-stabilized during lysis [source: PMID:24316671 "the disulphide bonds of the trimerized MLKL proteins were formed by oxidation during cell lysis"];
+  later work shows human MLKL tetramers [source: PMID:29930286 "Wild-type hMLKL assembled into tetramers in vitro, robustly permeabilized liposomes"].
   Stoichiometry remains debated -> generalize homotrimerization to protein homooligomerization.
-- PIP binding / membrane permeabilization: [PMID:24813885 "a patch of positively charged amino acids on the surface of the 4HBD binds to phosphatidylinositol phosphates (PIPs)"];
-  [PMID:24813885 "induces leakage of PIP-containing liposomes as potently as BAX"];
-  [PMID:24703947 "The phosphorylated MLKL forms an oligomer that binds to phosphatidylinositol lipids and cardiolipin"];
-  [PMID:26853145 "PI(4,5)P2 is the preferred PIP-binding partner"].
+- PIP binding / membrane permeabilization: [source: PMID:24813885 "a patch of positively charged amino acids on the surface of the 4HBD binds to phosphatidylinositol phosphates (PIPs)"];
+  [source: PMID:24813885 "induces leakage of PIP-containing liposomes as potently as BAX"];
+  [source: PMID:24703947 "The phosphorylated MLKL forms an oligomer that binds to phosphatidylinositol lipids and cardiolipin"];
+  [source: PMID:26853145 "PI(4,5)P2 is the preferred PIP-binding partner"].
 - Inositol phosphate code: IPMK/ITPK1 needed for MLKL oligomerization and membrane localization
-  [PMID:29883610 "In IP kinase mutant cells, MLKL failed to oligomerize"].
-- 4HB clusters: membrane localization necessary but not sufficient [PMID:25288762 "membrane localization is necessary, but insufficient, to induce cell death"].
+  [source: PMID:29883610 "In IP kinase mutant cells, MLKL failed to oligomerize"].
+- 4HB clusters: membrane localization necessary but not sufficient [source: PMID:25288762 "membrane localization is necessary, but insufficient, to induce cell death"].
 - Downstream Ca2+ influx via TRPM7 (Cai 2014) - not taken as an MLKL activity.
 
 ## Localization

@@ -9,13 +9,13 @@ recognizes ribosomes stalled at the 3' end of an mRNA (truncated/non-stop, no-go
 with the GTPase HBS1L and the recycling ATPase ABCE1, drives subunit dissociation (ribosome
 disassembly), initiating No-Go Decay (NGD) and Non-Stop Decay (NSD).
 
-- [file:human/PELO/PELO-uniprot.txt "Component of the Pelota-HBS1L complex, a complex that recognizes stalled ribosomes and triggers the No-Go Decay (NGD) pathway"]
-- [file:human/PELO/PELO-uniprot.txt "In the Pelota-HBS1L complex, PELO recognizes ribosomes stalled at the 3' end of an mRNA and engages stalled ribosomes by destabilizing mRNA in the mRNA channel"]
-- [file:human/PELO/PELO-uniprot.txt "Belongs to the eukaryotic release factor 1 family. Pelota subfamily."]
-- [PMID:21448132 "Dissociation by Pelota, Hbs1 and ABCE1 of mammalian vacant 80S ribosomes and stalled elongation complexes"] — biochemical reconstitution of subunit dissociation (ribosome disassembly).
-- [PMID:27863242 "Decoding Mammalian Ribosome-mRNA States by Translational GTPase Complexes"] — cryo-EM of the PELO-HBS1L complex on stalled ribosomes; defines stalled-ribosome sensor activity, ribosome binding, Dom34-Hbs1 complex.
-- [PMID:23667253 "The Hbs1-Dom34 protein complex functions in non-stop mRNA decay in mammalian cells"] — NSD/no-go decay role.
-- [PMID:27543824 "Conserved functions of human Pelota in mRNA quality control of nonstop mRNA"] — K2A/R45A mutants abolish rescue of stalled ribosomes (UniProt MUTAGEN).
+- [source: file:human/PELO/PELO-uniprot.txt "Component of the Pelota-HBS1L complex, a complex that recognizes stalled ribosomes and triggers the No-Go Decay (NGD) pathway"]
+- [source: file:human/PELO/PELO-uniprot.txt "In the Pelota-HBS1L complex, PELO recognizes ribosomes stalled at the 3' end of an mRNA and engages stalled ribosomes by destabilizing mRNA in the mRNA channel"]
+- [source: file:human/PELO/PELO-uniprot.txt "Belongs to the eukaryotic release factor 1 family. Pelota subfamily."]
+- "Dissociation by Pelota, Hbs1 and ABCE1 of mammalian vacant 80S ribosomes and stalled elongation complexes" (PMID:21448132) — biochemical reconstitution of subunit dissociation (ribosome disassembly).
+- "Decoding Mammalian Ribosome-mRNA States by Translational GTPase Complexes" (PMID:27863242) — cryo-EM of the PELO-HBS1L complex on stalled ribosomes; defines stalled-ribosome sensor activity, ribosome binding, Dom34-Hbs1 complex.
+- "The Hbs1-Dom34 protein complex functions in non-stop mRNA decay in mammalian cells" (PMID:23667253) — NSD/no-go decay role.
+- "Conserved functions of human Pelota in mRNA quality control of nonstop mRNA" (PMID:27543824) — K2A/R45A mutants abolish rescue of stalled ribosomes (UniProt MUTAGEN).
 
 ## Other / non-core
 - PINK1-regulated mitophagy: upon mitochondrial damage PELO is recruited to mito-OM-associated ribosome/mRNP, enabling autophagy receptor recruitment [PMID:29861391]. Peripheral, context-specific.

@@ -4,7 +4,7 @@
 
 - The `WRONG_REFERENCE` defect on the ComplexPortal NAS row GO:0070160 tight junction
   (PMID:11257119) was withdrawn. The paper does describe PARD6A, not PARD6B
-  [PMID:11257119 "a 1,041-bp open reading frame encoding a protein of 346 amino acid residues"],
+  [source: PMID:11257119 "a 1,041-bp open reading frame encoding a protein of 346 amino acid residues"],
   but the row is not a citation slip. The Complex Portal records for the PARD6B variants of the
   PAR polarity complex (CPX-6193 PARD6B-PRKCI, CPX-6196 PARD6B-PRKCZ) give their evidence as
   ECO:0005546, inferred by paralogy, and QuickGO by reference shows the same NAS row on all six

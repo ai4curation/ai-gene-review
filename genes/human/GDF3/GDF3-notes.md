@@ -45,8 +45,7 @@ cytoplasm policy this is non-core and not resolved to cytosol.
 ## Disease
 
 GDF3 missense variants cause Klippel-Feil syndrome 3 (vertebral fusion; KFS3), microphthalmia (MCOP7)
-and microphthalmia/coloboma (MCOPCB6) [UniProt DISEASE; PMID:19864492 "patients with ocular and/or
-skeletal (Klippel-Feil) anomalies"]. Zebrafish co-orthologue knockdown recapitulates the phenotypes
+and microphthalmia/coloboma (MCOPCB6) [source: PMID:19864492 "patients with ocular and/or skeletal (Klippel-Feil) anomalies"] (UniProt DISEASE). Zebrafish co-orthologue knockdown recapitulates the phenotypes
 [PMID:19864492].
 
 ## Annotation decisions (highlights)

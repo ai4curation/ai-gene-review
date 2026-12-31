@@ -6,39 +6,39 @@ subfamily, JNK branch (InterPro IPR008351 MAPK_JNK; PANTHER PTHR24055).
 ## Identity and activation
 
 - Proline-directed Ser/Thr MAP kinase; activation-loop TPY motif (Thr183/Tyr185).
-  [file:human/MAPK8/MAPK8-uniprot.txt "Dually phosphorylated on Thr-183 and Tyr-185 by MAP2K7 and MAP2K4"]
+  [source: file:human/MAPK8/MAPK8-uniprot.txt "Dually phosphorylated on Thr-183 and Tyr-185 by MAP2K7 and MAP2K4"]
 - MKK4 prefers Tyr185, MKK7 prefers Thr183; the two act synergistically.
-  [PMID:11062067 "MKK4 shows a striking preference for the tyrosine residue (Tyr-185), and MKK7 a striking preference for the threonine residue (Thr-183)"]
+  [source: PMID:11062067 "MKK4 shows a striking preference for the tyrosine residue (Tyr-185), and MKK7 a striking preference for the threonine residue (Thr-183)"]
 - MKK7 docks on JNK1 through three N-terminal D-sites; D-site peptides compete with substrates.
-  [PMID:16533805 "Full-length MKK7 containing combined D1/D2 mutations was compromised for binding to JNK1 and exhibited reduced JNK1 kinase activity"]
+  [source: PMID:16533805 "Full-length MKK7 containing combined D1/D2 mutations was compromised for binding to JNK1 and exhibited reduced JNK1 kinase activity"]
 - Pin1 isomerises the phospho-Thr-Pro in the activation loop, promoting activation and substrate association.
-  [PMID:21660049 "Pin1 associates with JNK1, and then catalyzes prolyl isomerization of the phospho-Thr-Pro motif in JNK1 from trans- to cis-conformation."]
+  [source: PMID:21660049 "Pin1 associates with JNK1, and then catalyzes prolyl isomerization of the phospho-Thr-Pro motif in JNK1 from trans- to cis-conformation."]
 - Inactivated by dual-specificity phosphatases (MKP-7/DUSP16, DUSP8, MKP-1).
-  [PMID:11489891 "MKP-7 works as a JNK-specific phosphatase in vivo"]
+  [source: PMID:11489891 "MKP-7 works as a JNK-specific phosphatase in vivo"]
 - Scaffolds: JIP1/MAPK8IP1, JIP2/MAPK8IP2, JIP3, JIP4. JIP1 also retains JNK1 in the cytoplasm and
   inhibits it (structural basis PMID:15141161).
-  [PMID:15141161 "Overexpression of JIP1 deactivates the JNK pathway selectively by cytoplasmic retention of JNK"]
+  [source: PMID:15141161 "Overexpression of JIP1 deactivates the JNK pathway selectively by cytoplasmic retention of JNK"]
 
 ## Molecular function (core)
 
 - MAP kinase activity (GO:0004707), JUN kinase activity (GO:0004705): c-Jun Ser63/73, ATF2, Elk-1.
-  [PMID:8654373 "The protein kinase activity of these JNK isoforms was measured using the transcription factors ATF2, Elk-1 and members of the Jun family as substrates."]
+  [source: PMID:8654373 "The protein kinase activity of these JNK isoforms was measured using the transcription factors ATF2, Elk-1 and members of the Jun family as substrates."]
 - JDP2 and ATF2 phosphorylated by human JNK1 co-expressed in E. coli (direct activity).
-  [PMID:18307971 "we were able to phosphorylate mouse and human Jun dimerization protein 2 (JDP2) and human activation transcription factor 2 (ATF-2) by the action of human JNK1"]
+  [source: PMID:18307971 "we were able to phosphorylate mouse and human Jun dimerization protein 2 (JDP2) and human activation transcription factor 2 (ATF-2) by the action of human JNK1"]
 - Many other direct substrates (all with in vitro kinase evidence):
-  - HSF1 (inhibitory) [PMID:10747973 "JNK binds to HSF-1 in the conserved mitogen-activated protein kinases binding motifs and phosphorylates HSF-1 in the regulatory domain"]
-  - BAD Thr201 (pro-survival) [PMID:14967141 "JNK phosphorylates BAD at threonine 201, thereby inhibiting BAD association with the antiapoptotic molecule BCL-X(L)"]; EPO-driven in erythroid cells [PMID:21095239]
-  - SIRT1 Ser27/Ser47/Thr530 [PMID:20027304 "human SIRT1 was phosphorylated by JNK1 on three sites: Ser27, Ser47, and Thr530"]
-  - SIRT6 Ser10 [PMID:27568560 "phosphorylates SIRT6 on serine 10 in response to oxidative stress"]
-  - YAP [PMID:21364637 "We identified JNK1 and JNK2 as robust YAP kinases"]
-  - Cdt1 Thr29 [PMID:21856198 "JNK phosphorylates Cdt1 on threonine 29"]
+  - HSF1 (inhibitory) [source: PMID:10747973 "JNK binds to HSF-1 in the conserved mitogen-activated protein kinases binding motifs and phosphorylates HSF-1 in the regulatory domain"]
+  - BAD Thr201 (pro-survival) [source: PMID:14967141 "JNK phosphorylates BAD at threonine 201, thereby inhibiting BAD association with the antiapoptotic molecule BCL-X(L)"]; EPO-driven in erythroid cells [PMID:21095239]
+  - SIRT1 Ser27/Ser47/Thr530 [source: PMID:20027304 "human SIRT1 was phosphorylated by JNK1 on three sites: Ser27, Ser47, and Thr530"]
+  - SIRT6 Ser10 [source: PMID:27568560 "phosphorylates SIRT6 on serine 10 in response to oxidative stress"]
+  - YAP [source: PMID:21364637 "We identified JNK1 and JNK2 as robust YAP kinases"]
+  - Cdt1 Thr29 [source: PMID:21856198 "JNK phosphorylates Cdt1 on threonine 29"]
   - NFAT3 Ser213/217 [PMID:17875713]
   - 4E-T/EIF4ENIF1 (P-body assembly) [PMID:22966201]
-  - BMAL1/CLOCK [PMID:22441692 "preactivated JNK1, JNK2 or JNK3 phosphorylated glutathione S -transferase (GST)–BMAL1"]
-  - NLRP3 Ser194 (inflammasome priming) [PMID:28943315 "JNK1-mediated NLRP3 phosphorylation at S194 is a critical priming event"]
+  - BMAL1/CLOCK [source: PMID:22441692 "preactivated JNK1, JNK2 or JNK3 phosphorylated glutathione S -transferase (GST)–BMAL1"]
+  - NLRP3 Ser194 (inflammasome priming) [source: PMID:28943315 "JNK1-mediated NLRP3 phosphorylation at S194 is a critical priming event"]
   - ALKBH5 (ERK/JNK) [PMID:34048572]
   - BIM, BMF (release from dynein/myosin V motor complexes) [Reactome:R-HSA-139918, R-HSA-139908]
-  - BCL2 (autophagy) [PMID:26546165 "Phosphorylation of Bcl-2 in response to starvation is mediated by JNK1"]
+  - BCL2 (autophagy) [source: PMID:26546165 "Phosphorylation of Bcl-2 in response to starvation is mediated by JNK1"]
   - Elk-1 (via Rev7) [PMID:17296730]; HSF4b [PMID:16581800]; CapZIP [PMID:15850461]
 
 ## Processes
@@ -55,8 +55,8 @@ subfamily, JNK branch (InterPro IPR008351 MAPK_JNK; PANTHER PTHR24055).
 ## Localization
 
 - Cytoplasm and nucleus; active JNK translocates to nucleoplasm to phosphorylate TFs.
-  [Reactome:R-HSA-450348 "c-Jun NH2 terminal kinase (JNK) plays a role in conveying signals from the cytosol to the nucleus"]
-- HA-JNK1 uniform cytoplasm + nucleus [PMID:22966201 "Immunofluorescence of HA-tagged JNK1 in untreated U2OS cells resulted in uniform staining throughout the cytoplasm and the nucleus"]
+  [source: Reactome:R-HSA-450348 "c-Jun NH2 terminal kinase (JNK) plays a role in conveying signals from the cytosol to the nucleus"]
+- HA-JNK1 uniform cytoplasm + nucleus [source: PMID:22966201 "Immunofluorescence of HA-tagged JNK1 in untreated U2OS cells resulted in uniform staining throughout the cytoplasm and the nucleus"]
 - Neuronal: axons/synapses (rodent, ISS).
 
 ## Annotation issues noted

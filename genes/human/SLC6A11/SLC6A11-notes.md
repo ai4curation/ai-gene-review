@@ -9,8 +9,8 @@ HGNC:11044. Chromosome 3p25.3. Batch 9 canonical-surfaceome backfill.
   of the SLC6 / sodium:neurotransmitter symporter (SNF) family (TC 2.A.22;
   neurotransmitter:sodium symporter, NSS). 12 transmembrane helices (LeuT fold),
   cytoplasmic N- and C-termini.
-  [file:human/SLC6A11/SLC6A11-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF)"]
-  [PMID:1400419 "can be modeled with 12 transmembrane"]
+  [source: file:human/SLC6A11/SLC6A11-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF)"]
+  [source: PMID:1400419 "can be modeled with 12 transmembrane"]
 - This is a **secondary-active symporter** (ion-gradient driven), NOT an antiporter,
   uniporter, channel or heteromeric transporter. No heavy chain, no obligate complex
   partner. Cryo-EM structures of human GAT-3 now exist (PDB 9CP4/9CP5/9LK7-9/9QO8/9QO9).
@@ -18,36 +18,36 @@ HGNC:11044. Chromosome 3p25.3. Batch 9 canonical-surfaceome backfill.
 ## Transport mechanism and substrates
 
 - Mediates sodium- and chloride-dependent transport of GABA.
-  [file:human/SLC6A11/SLC6A11-uniprot.txt "Mediates sodium- and chloride-dependent transport of gamma-"]
+  [source: file:human/SLC6A11/SLC6A11-uniprot.txt "Mediates sodium- and chloride-dependent transport of gamma-"]
 - Stoichiometry ~2 Na+ : 1 Cl- : 1 GABA, confirmed by the UniProt/Rhea catalytic-activity
   reaction: "4-aminobutanoate(out) + chloride(out) + 2 Na(+)(out) = 4-aminobutanoate(in) +
   chloride(in) + 2 Na(+)(in)" (Rhea:70687; ChEBI GABA=CHEBI:59888, Na+=CHEBI:29101,
   Cl-=CHEBI:17996).
-  [file:human/SLC6A11/SLC6A11-uniprot.txt "chloride(out) + 2 Na(+)(out)"]
+  [source: file:human/SLC6A11/SLC6A11-uniprot.txt "chloride(out) + 2 Na(+)(out)"]
 - High affinity for GABA (Km ~10 uM in the rat orthologs cloned alongside).
-  [PMID:1400419 "display high affinity for GABA (Km approximately 10 microM)"]
-  [PMID:1400419 "Both transporters require sodium and chloride for transport"]
+  [source: PMID:1400419 "display high affinity for GABA (Km approximately 10 microM)"]
+  [source: PMID:1400419 "Both transporters require sodium and chloride for transport"]
 - Human GAT-3 cloned and functionally expressed; inhibited by (S)-SNAP-5114 (selective
   GAT-3 inhibitor, IC50 ~5 uM).
-  [PMID:7874447 "In the present communication we describe the cloning and expression"]
+  [source: PMID:7874447 "In the present communication we describe the cloning and expression"]
 - **Secondary substrates** (same Na+/Cl- symport mechanism, physiologically lower
   priority than GABA): beta-alanine, and to a lower extent taurine and hypotaurine
   (UniProt catalytic-activity entries, mostly By similarity to mouse P31650).
-  [file:human/SLC6A11/SLC6A11-uniprot.txt "of beta-alanine and to a lower extent that of taurine and hypotaurine"]
+  [source: file:human/SLC6A11/SLC6A11-uniprot.txt "of beta-alanine and to a lower extent that of taurine and hypotaurine"]
 - **Guanidinoacetate (GAA)** is a genuine substrate: human GAT3 (and GAT2/SLC6A13)
   expressed in CHO cells take up GAA in a Na+/Cl--dependent, GABA-sensitive manner;
   astrocytic GAT2/GAT3 are proposed to be major routes of GAA handling in brain. GAA is
   a monocarboxylic acid, hence the GO:0008028/GO:0015718 "monocarboxylic acid transport"
   IDA rows. This is a real but secondary activity, not the gene's core evolved function.
-  [PMID:29175673 "GAT3/SLC6A11 and BGT1/SLC6A12 exhibited GAA transport"]
-  [PMID:29175673 "GAA uptake by rat brain slices was Na+- and Cl--dependent"]
-  [PMID:29175673 "play major roles in GAA uptake as regulatory"]
+  [source: PMID:29175673 "GAT3/SLC6A11 and BGT1/SLC6A12 exhibited GAA transport"]
+  [source: PMID:29175673 "GAA uptake by rat brain slices was Na+- and Cl--dependent"]
+  [source: PMID:29175673 "play major roles in GAA uptake as regulatory"]
 
 ## Localization
 
 - Plasma-membrane (cell-membrane), multi-pass integral membrane protein.
-  [file:human/SLC6A11/SLC6A11-uniprot.txt "Cell membrane"]
-  [file:human/SLC6A11/SLC6A11-uniprot.txt "Multi-pass membrane protein"]
+  [source: file:human/SLC6A11/SLC6A11-uniprot.txt "Cell membrane"]
+  [source: file:human/SLC6A11/SLC6A11-uniprot.txt "Multi-pass membrane protein"]
 - **Predominantly astrocytic/glial.** GAT-3 localizes to (perisynaptic) astrocytic
   processes, in contrast to GAT-1 (SLC6A1) which is the mainly neuronal/presynaptic
   transporter. Immunogold and human-hippocampus studies place GAT-3 in protoplasmic
@@ -61,7 +61,7 @@ HGNC:11044. Chromosome 3p25.3. Batch 9 canonical-surfaceome backfill.
   from rodent orthologs, are over-annotations for a glial transporter
   (MARK_AS_OVER_ANNOTATED).
 - Tissue: widespread in brain (brain-enriched per HPA).
-  [file:human/SLC6A11/SLC6A11-uniprot.txt "Widespread distribution in the brain"]
+  [source: file:human/SLC6A11/SLC6A11-uniprot.txt "Widespread distribution in the brain"]
 
 ## Function / role
 

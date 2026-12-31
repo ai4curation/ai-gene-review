@@ -11,30 +11,30 @@ with `just fetch-pmid`, and read in its cached full text.
 
 - **Choanoflagellate Myc and Max (Monosiga brevicollis), biochemistry.**
   Young et al. 2011 (PMID:21571926):
-  - [PMID:21571926 "We find that Myc and Max from M. brevicollis heterodimerize and bind to both canonical and noncanonical E-boxes"]
-  - [PMID:21571926 "MbMyc in most cells was concentrated in the nucleus"]
-  - Their conclusion: [PMID:21571926 "core features of metazoan Myc function, including heterodimerization with Max, binding to E-box sequences in DNA, and localization to the nucleus, predate the origin of metazoans"]
-  - The partner interface has diverged: [PMID:21571926 "cross-species dimerization between Mb and human Myc and Max proteins was not observed"], and [PMID:21571926 "we have been unable to detect any biological or transcriptional activity of MbMyc or MbMax in mammalian cells"].
-  - N-terminal Myc boxes: [PMID:21571926 "MBI and MBIV were not detected in either MbMyc or C. owczarzaki Myc"]; [PMID:21571926 "Like MBII, the MBIII domain is conserved from vertebrates to sponges to C. owczarzaki"]. MBI contains the T58/S62 phosphodegron that FBXW7 recognises in human MYC, so this layer of MYC turnover control has no detectable counterpart in the unicellular homologs.
-  - Antagonists: [PMID:21571926 "M. brevicollis contains homologs of Myc and Max but seemingly lacks the Max-binding partners Mxd or Mnt"]. The authors speculate that [PMID:21571926 "the regulation of critical cellular processes like apoptosis, growth, and proliferation that are under the auspices of bilaterian Myc proteins are not part of MbMyc function"] (stated as one possibility, not tested).
+  - [source: PMID:21571926 "We find that Myc and Max from M. brevicollis heterodimerize and bind to both canonical and noncanonical E-boxes"]
+  - [source: PMID:21571926 "MbMyc in most cells was concentrated in the nucleus"]
+  - Their conclusion: [source: PMID:21571926 "core features of metazoan Myc function, including heterodimerization with Max, binding to E-box sequences in DNA, and localization to the nucleus, predate the origin of metazoans"]
+  - The partner interface has diverged: [source: PMID:21571926 "cross-species dimerization between Mb and human Myc and Max proteins was not observed"], and [source: PMID:21571926 "we have been unable to detect any biological or transcriptional activity of MbMyc or MbMax in mammalian cells"].
+  - N-terminal Myc boxes: [source: PMID:21571926 "MBI and MBIV were not detected in either MbMyc or C. owczarzaki Myc"]; [source: PMID:21571926 "Like MBII, the MBIII domain is conserved from vertebrates to sponges to C. owczarzaki"]. MBI contains the T58/S62 phosphodegron that FBXW7 recognises in human MYC, so this layer of MYC turnover control has no detectable counterpart in the unicellular homologs.
+  - Antagonists: [source: PMID:21571926 "M. brevicollis contains homologs of Myc and Max but seemingly lacks the Max-binding partners Mxd or Mnt"]. The authors speculate that [source: PMID:21571926 "the regulation of critical cellular processes like apoptosis, growth, and proliferation that are under the auspices of bilaterian Myc proteins are not part of MbMyc function"] (stated as one possibility, not tested).
 - **Ribosome biogenesis regulon (computational).** Brown, Cole & Erives 2008 (PMID:18816399):
-  [PMID:18816399 "a distinct mode of RiBi regulation co-evolved with the E(CG)-binding, Myc:Max bHLH heterodimer complex in a stem-holozoan"];
-  the regulon [PMID:18816399 "has primordial roots in the evolution of an inducible growth regime in a protozoan ancestor of animals"].
-  Loss tracks Myc loss: [PMID:18816399 "this holozoan RiBi promoter signature is absent in nematode genomes, which have not only secondarily lost Myc"].
-  Young et al. cite this as a prediction only: [PMID:21571926 "A previous survey of the M. brevicollis genome predicted the presence of Myc-binding sites upstream of ribosome biogenesis genes, suggesting that MbMyc might regulate their transcription"].
+  [source: PMID:18816399 "a distinct mode of RiBi regulation co-evolved with the E(CG)-binding, Myc:Max bHLH heterodimer complex in a stem-holozoan"];
+  the regulon [source: PMID:18816399 "has primordial roots in the evolution of an inducible growth regime in a protozoan ancestor of animals"].
+  Loss tracks Myc loss: [source: PMID:18816399 "this holozoan RiBi promoter signature is absent in nematode genomes, which have not only secondarily lost Myc"].
+  Young et al. cite this as a prediction only: [source: PMID:21571926 "A previous survey of the M. brevicollis genome predicted the presence of Myc-binding sites upstream of ribosome biogenesis genes, suggesting that MbMyc might regulate their transcription"].
 - **Capsaspora repertoire.** Sebé-Pedrós et al. 2011 (PMID:21087945):
-  [PMID:21087945 "Our data reveals that a basic Myc, MAX, Mxd/Mnt network of bHLH TFs was already present in the common ancestor of metazoans and Capsaspora"];
-  [PMID:21087945 "Interestingly, Capsaspora bHLH proteins are all homologs of those implicated in cell cycle and metabolism and none of those are involved in differentiation"].
+  [source: PMID:21087945 "Our data reveals that a basic Myc, MAX, Mxd/Mnt network of bHLH TFs was already present in the common ancestor of metazoans and Capsaspora"];
+  [source: PMID:21087945 "Interestingly, Capsaspora bHLH proteins are all homologs of those implicated in cell cycle and metabolism and none of those are involved in differentiation"].
 - **Capsaspora regulatory genome.** Sebé-Pedrós et al. 2016 (PMID:27114036). A Myc-like motif enriched in ATAC-seq sites
-  [PMID:27114036 "appears to be strongly associated with regulatory sites that show higher ATAC-seq signal in the filopodial stage"]
-  (the proliferative stage), and [PMID:27114036 "Moreover, Myc regulates genes mainly involved in ribosome biogenesis and translation (Figure 6O), similar to what is known for animal Myc networks"].
-  Caveat: this is motif inference, not ChIP, and is stated as conditional: [PMID:27114036 "Assuming that the motifs represent the consensus motifs for these Capsaspora orthologs"].
-  Authors' synthesis: [PMID:27114036 "These findings suggest that core downstream target networks of some developmental TF evolved long before the advent of animal multicellularity"].
+  [source: PMID:27114036 "appears to be strongly associated with regulatory sites that show higher ATAC-seq signal in the filopodial stage"]
+  (the proliferative stage), and [source: PMID:27114036 "Moreover, Myc regulates genes mainly involved in ribosome biogenesis and translation (Figure 6O), similar to what is known for animal Myc networks"].
+  Caveat: this is motif inference, not ChIP, and is stated as conditional: [source: PMID:27114036 "Assuming that the motifs represent the consensus motifs for these Capsaspora orthologs"].
+  Authors' synthesis: [source: PMID:27114036 "These findings suggest that core downstream target networks of some developmental TF evolved long before the advent of animal multicellularity"].
 - **Early-branching animal comparator (Hydra).** Hartl et al. 2010 (PMID:20142507):
-  [PMID:20142507 "A recombinant Hydra Myc/Max complex binds to the consensus DNA sequence CACGTG with high affinity"];
-  [PMID:20142507 "Hydra myc is specifically activated in all stem cells and nematoblast nests"];
-  Hydra Myc alone is weak in transformation assays ([PMID:20142507 "Hydra Myc1 induced only a marginal increase in cell proliferation"]),
-  but [PMID:20142507 "Hybrid proteins composed of segments from the retroviral v-Myc oncoprotein and the Hydra Myc protein display oncogenic potential in cell transformation assays"].
+  [source: PMID:20142507 "A recombinant Hydra Myc/Max complex binds to the consensus DNA sequence CACGTG with high affinity"];
+  [source: PMID:20142507 "Hydra myc is specifically activated in all stem cells and nematoblast nests"];
+  Hydra Myc alone is weak in transformation assays ([source: PMID:20142507 "Hydra Myc1 induced only a marginal increase in cell proliferation"]),
+  but [source: PMID:20142507 "Hybrid proteins composed of segments from the retroviral v-Myc oncoprotein and the Hydra Myc protein display oncogenic potential in cell transformation assays"].
 
 ### Classification of the core functions in the existing review
 

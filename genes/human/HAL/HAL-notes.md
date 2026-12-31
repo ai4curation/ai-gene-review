@@ -7,8 +7,8 @@ chromosome 12q. 657 aa. EC 4.3.1.3. Evidence at protein level (PE 1).
 
 - **Molecular function.** Histidine ammonia-lyase (histidase): catalyzes the
   non-oxidative deamination of L-histidine to trans-urocanate + ammonia.
-  [file:human/HAL/HAL-uniprot.txt "RecName: Full=Histidine ammonia-lyase;"]
-  [file:human/HAL/HAL-uniprot.txt "Reaction=L-histidine = trans-urocanate + NH4(+); Xref=Rhea:RHEA:21232,"]
+  [source: file:human/HAL/HAL-uniprot.txt "RecName: Full=Histidine ammonia-lyase;"]
+  [source: file:human/HAL/HAL-uniprot.txt "Reaction=L-histidine = trans-urocanate + NH4(+); Xref=Rhea:RHEA:21232,"]
   Core MF term = **GO:0004397 histidine ammonia-lyase activity** (label verified
   current in local go.db; MF branch confirmed via entailed ancestors).
 
@@ -16,11 +16,11 @@ chromosome 12q. 657 aa. EC 4.3.1.3. Evidence at protein level (PE 1).
   (4-methylideneimidazol-5-one) prosthetic group, made by cyclization/dehydration
   of an internal Ala-Ser-Gly tripeptide (crosslink FT 253..255; MOD_RES 254
   2,3-didehydroalanine).
-  [file:human/HAL/HAL-uniprot.txt "Contains an active site 4-methylidene-imidazol-5-one (MIO), which"]
+  [source: file:human/HAL/HAL-uniprot.txt "Contains an active site 4-methylidene-imidazol-5-one (MIO), which"]
 
 - **Pathway / BP.** First step (step 1/3) of L-histidine degradation to
   L-glutamate.
-  [file:human/HAL/HAL-uniprot.txt "glutamate; N-formimidoyl-L-glutamate from L-histidine: step 1/3."]
+  [source: file:human/HAL/HAL-uniprot.txt "glutamate; N-formimidoyl-L-glutamate from L-histidine: step 1/3."]
   Core BP term = **GO:0006548 L-histidine catabolic process** (current; BP branch
   confirmed). Note: UniProt DR lines also carry GO:0019556 / GO:0019557
   ("...to glutamate and formamide/formate"), but both are now **obsolete** in
@@ -29,24 +29,24 @@ chromosome 12q. 657 aa. EC 4.3.1.3. Evidence at protein level (PE 1).
 - **Location.** Soluble cytosolic enzyme (homotetramer). Reactome localizes to
   cytosol. Core CC = **GO:0005829 cytosol** (CC branch confirmed); the InterPro
   IEA "cytoplasm" (GO:0005737) is the less-specific parent.
-  [Reactome:R-HSA-70899 "Cytosolic histidine ammonia lyase (HAL) catalyzes the reaction of histidine to form urocanate and NH4+"]
+  [source: Reactome:R-HSA-70899 "Cytosolic histidine ammonia lyase (HAL) catalyzes the reaction of histidine to form urocanate and NH4+"]
 
 - **Expression.** Group-enriched in liver and skin.
-  [file:human/HAL/HAL-uniprot.txt "Group enriched (liver, skin)"] Epidermal
+  [source: file:human/HAL/HAL-uniprot.txt "Group enriched (liver, skin)"] Epidermal
   urocanate (the product) is a major UV chromophore of the stratum corneum
   (background biology, not separately quoted).
 
 - **Family.** PAL/histidase (aromatic amino acid ammonia-lyase) family; shares
   the MIO mechanism with phenylalanine ammonia-lyase.
-  [file:human/HAL/HAL-uniprot.txt "Belongs to the PAL/histidase family."]
+  [source: file:human/HAL/HAL-uniprot.txt "Belongs to the PAL/histidase family."]
 
 - **Disease.** Histidinemia (HISTID; MIM 235800), autosomal recessive, caused by
   HAL loss of function; elevated histidine, decreased urocanate.
-  [file:human/HAL/HAL-uniprot.txt "Histidinemia (HISTID) [MIM:235800]: Autosomal recessive"]
-  [PMID:15806399 "and decreased urocanic acid in blood and skin and results from histidase"]
+  [source: file:human/HAL/HAL-uniprot.txt "Histidinemia (HISTID) [MIM:235800]: Autosomal recessive"]
+  [source: PMID:15806399 "and decreased urocanic acid in blood and skin and results from histidase"]
   Four disease missense mutations (R322P, P259L, R206T, R208L) in the human HAL
   gene were the first coding-region mutations reported.
-  [PMID:15806399 "report describes the first mutations occurring in the coding region of the"]
+  [source: PMID:15806399 "report describes the first mutations occurring in the coding region of the"]
 
 ## Annotation review summary
 
@@ -111,8 +111,8 @@ except the two generic protein-binding rows:
   response, not a participant in one.
 - **`findings` added to all 8 bare references**, with verbatim `supporting_text`
   for the two interactome papers and both Reactome entries.
-  [PMID:33961781 "Through affinity-purification mass spectrometry, we have created two proteome-scale, cell-line-specific interaction networks."]
-  [PMID:40205054 "Here we construct a global map of human subcellular architecture through joint measurement of biophysical interactions and immunofluorescence images for over 5,100 proteins in U2OS osteosarcoma cells."]
+  [source: PMID:33961781 "Through affinity-purification mass spectrometry, we have created two proteome-scale, cell-line-specific interaction networks."]
+  [source: PMID:40205054 "Here we construct a global map of human subcellular architecture through joint measurement of biophysical interactions and immunofluorescence images for over 5,100 proteins in U2OS osteosarcoma cells."]
   GO_REF findings are statement-only: GO_REF documents are not cached, so any
   quote would be unverifiable by the quote validator. Left deliberately empty
   rather than filled with an unprovenanced string.

@@ -32,8 +32,7 @@ read only for `ASSIGNED BY` and date (provenance tracing) and is never cited as 
 A zinc-dependent M1-family (MEROPS M01.018) aminopeptidase of the oxytocinase subfamily,
 a single-pass type II ER membrane protein: residue 1 cytoplasmic, a signal-anchor
 transmembrane helix at 2–21, residues 22–941 lumenal
-[file:human/ERAP1/ERAP1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum
-membrane"]. It has an unusually long list of historical names, each attached to a
+[source: file:human/ERAP1/ERAP1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"]. It has an unusually long list of historical names, each attached to a
 different discovery context, and the names explain most of the heterogeneity in its GO
 annotation set: **A-LAP** (adipocyte-derived leucine aminopeptidase, from the cloning
 paper), **PILS-AP** (puromycin-insensitive leucyl-specific aminopeptidase), **ARTS-1**
@@ -117,13 +116,9 @@ exo branch from direct evidence.
 The three cited papers assay the exo reaction, and two of them contain the decisive
 counter-observation: **an endopeptidase cleaves internal bonds and would not spare an
 8-mer.**
-- [PMID:12436109 "ERAP1 is inhibited by agents that block precursor trimming in ER vesicles
-  and although it trimmed NH2-extended precursors, it spared presented peptides of 8 amino
-  acid and less."]
-- [PMID:12436110 "We found that purified ERAP1 trimmed peptides that were ten residues or
-  longer, but spared eight-residue peptides."]
-- [PMID:17088086 "...and then in the endoplasmic reticulum (ER) by the ER aminopeptidase
-  associated with antigen processing (ERAAP)."]
+- [source: PMID:12436109 "ERAP1 is inhibited by agents that block precursor trimming in ER vesicles and although it trimmed NH2-extended precursors, it spared presented peptides of 8 amino acid and less."]
+- [source: PMID:12436110 "We found that purified ERAP1 trimmed peptides that were ten residues or longer, but spared eight-residue peptides."]
+- [source: PMID:17088086 "...and then in the endoplasmic reticulum (ER) by the ER aminopeptidase associated with antigen processing (ERAAP)."]
 
 EC corroboration (`ec_class_consistency`): the ontology cross-references `GO:0004175` to
 `EC:3.4.99.-` and `GO:0004177` to `EC:3.4.11.-` (plus 3.4.11.1/5/6/9/21/22); UniProt gives
@@ -168,10 +163,7 @@ never needed 3b.
   so the replacement is a lateral correction of aspect, and it points at a term GOA
   already asserts `part_of` from the same publication.
 - **Partner `UniProtKB:P38159` (RBMX), IPI, PMID:18445477 → `REMOVE`.** Co-IP of ARTS-1
-  with a hnRNP, plus RNAi showing RBMX modulates TNFR1 release [PMID:18445477 "RNA
-  interference attenuated RBMX expression, which reduced both the constitutive release of
-  TNFR1 exosome-like vesicles and the IL-1beta-mediated inducible proteolytic cleavage of
-  soluble TNFR1 ectodomains."]. No specific MF term follows from that — inventing an
+  with a hnRNP, plus RNAi showing RBMX modulates TNFR1 release [source: PMID:18445477 "RNA interference attenuated RBMX expression, which reduced both the constitutive release of TNFR1 exosome-like vesicles and the IL-1beta-mediated inducible proteolytic cleavage of soluble TNFR1 ectodomains."]. No specific MF term follows from that — inventing an
   adapter or scaffold function from interaction evidence alone is exactly what the policy
   forbids — so the row goes as uninformative. Removal does not say the interaction is
   false; the interaction is recorded in UniProt's SUBUNIT line, which this review quotes.

@@ -6,8 +6,8 @@ Reviewed 2026-12-23. Status DRAFT. All 44 GOA rows reviewed; rows sharing a term
 
 OSMRbeta, the shared signalling chain of the type II oncostatin M receptor (with gp130) and of the
 interleukin-31 receptor (with IL31RA)
-[file:human/OSMR/OSMR-uniprot.txt "Functions as a shared membrane-bound signal-transducing subunit in two distinct receptor complexes, the type II OSM receptor (heterodimer composed of OSMR and IL6ST) and the IL31 receptor complex (heterodimer composed of OSMR and IL31RA) which respectively bind OSM and IL31"]
-[PMID:8999038 "We have cloned and characterized an alternative subunit (OSMRbeta) for an OSM receptor complex (a heterodimer of gp130 and OSMRbeta) that is activated by OSM but not by LIF."].
+[source: file:human/OSMR/OSMR-uniprot.txt "Functions as a shared membrane-bound signal-transducing subunit in two distinct receptor complexes, the type II OSM receptor (heterodimer composed of OSMR and IL6ST) and the IL31 receptor complex (heterodimer composed of OSMR and IL31RA) which respectively bind OSM and IL31"]
+[source: PMID:8999038 "We have cloned and characterized an alternative subunit (OSMRbeta) for an OSM receptor complex (a heterodimer of gp130 and OSMRbeta) that is activated by OSM but not by LIF."].
 
 ## Sources and limits
 

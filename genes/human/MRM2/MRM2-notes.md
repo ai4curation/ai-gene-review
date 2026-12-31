@@ -29,12 +29,8 @@ primary literature (`publications/`), the UniProt record and the PTHR10920 PAINT
 
 Established in human cells:
 - Mitochondrial (matrix) localisation: endogenous protein cofractionates with matrix
-  mtSSB1 and is proteinase K protected [PMID:25009282 "Cell fractionation experiments
-  confirmed the mitochondrial localization of the three proteins, as the endogenous
-  proteins cofractionated with the well-characterized mitochondrial matrix protein mtSSB1
-  and were resistant to proteinase K treatment (Figure 2C)."]; foci near mtDNA nucleoids
-  [PMID:24036117 "These proteins are confined to foci located in the vicinity of mtDNA
-  nucleoids."].
+  mtSSB1 and is proteinase K protected [source: PMID:25009282 "Cell fractionation experiments confirmed the mitochondrial localization of the three proteins, as the endogenous proteins cofractionated with the well-characterized mitochondrial matrix protein mtSSB1 and were resistant to proteinase K treatment (Figure 2C)."]; foci near mtDNA nucleoids
+  [source: PMID:24036117 "These proteins are confined to foci located in the vicinity of mtDNA nucleoids."].
 - Site of action: Um1369 of 16S mt-rRNA (U3039 in mtDNA numbering) in the A-loop
   [PMID:25074936 DNAzyme assay; PMID:25009282; PMID:35177605 RNA LC-MS2 and
   transcriptome-wide 2'-O-Me profiling in MRM2 KO cells]. Catalytic residues K59 and D154
@@ -42,14 +38,9 @@ Established in human cells:
 - MRM3-dependent Gm1370 and MRM2-dependent Um1369 are interdependent [PMID:35177605].
 - Catalysis-independent assembly-factor role in mtLSU biogenesis: KO causes accumulation
   of immature mtLSU with disordered domains IV/V and bound MALSU1:L0R8F8:mtACP; K59A and
-  D154A rescue mitochondrial translation [PMID:35177605 "As observed by the restoration of
-  the expression of MT-CO2, both K59A and D154A MRM2 variants were able to rescue the
-  defect in mitochondrial translation caused by knock-out of the endogenous gene despite
-  their null methyltransferase activity."].
+  D154A rescue mitochondrial translation [source: PMID:35177605 "As observed by the restoration of the expression of MT-CO2, both K59A and D154A MRM2 variants were able to rescue the defect in mitochondrial translation caused by knock-out of the endogenous gene despite their null methyltransferase activity."].
 - MRM2 is bound to late mtLSU assembly intermediates in cryo-EM structures (GTPBP5 KO
-  intermediates) [PMID:34135318 "Both the GTPBP5KO and GTPBP5IP mt-LSU assembly
-  intermediates reveal several trapped assembly factors: the MTERF4-NSUN4 complex, MRM2,
-  MTG1, and the MALSU1:L0R8F8:mt-ACP module"]; MTERF4/NSUN4 expose the A-loop for MRM2
+  intermediates) [source: PMID:34135318 "Both the GTPBP5KO and GTPBP5IP mt-LSU assembly intermediates reveal several trapped assembly factors: the MTERF4-NSUN4 complex, MRM2, MTG1, and the MALSU1:L0R8F8:mt-ACP module"]; MTERF4/NSUN4 expose the A-loop for MRM2
   [PMID:34135320 abstract].
 - GTPBP5 (MTG2) promotes Um1369 installation; GTPBP5 interacts with MRM2
   [PMID:32652011].
@@ -64,8 +55,7 @@ in UniProt is by similarity to RlmE (ECO:0000250).
 
 - Nucleolus (IDA, PMID:11827451): REMOVE. Contradicted by all later work; the nucleolar
   signal came from an N-terminally GFP-tagged construct, which masks the N-terminal
-  mitochondrial targeting sequence [PMID:24036117 "In that report, fusion of GFP on the N
-  terminus of MRM2/FTSJ2 resulted in a nucleolar location."].
+  mitochondrial targeting sequence [source: PMID:24036117 "In that report, fusion of GFP on the N terminus of MRM2/FTSJ2 resulted in a nucleolar location."].
 - mitochondrion (6 rows) -> MODIFY to mitochondrial matrix (GO:0005759), which the gene
   already carries and which fractionation supports.
 - rRNA processing, rRNA methylation, methyltransferase activity, ribosomal LSU assembly:

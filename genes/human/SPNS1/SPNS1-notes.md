@@ -17,20 +17,20 @@ function, especially for LPC and LPE, with LPG and lysoplasmalogens also
 transported in some assays. He et al. 2022 identified SPNS1 as a
 proton-dependent LPC/LPE transporter and showed SPNS1-dependent efflux from
 lysosomes followed by re-acylation into cytoplasmic phospholipid pools
-[PMID:36161949 "Spns1 is a lysophospholipid transporter mediating lysosomal phospholipid salvage"].
+"Spns1 is a lysophospholipid transporter mediating lysosomal phospholipid salvage" (PMID:36161949).
 Scharenberg et al. 2023 independently found SPNS1 in an endolysosomal CRISPR
 screen under choline limitation and concluded that SPNS1 exports LPC from the
 lysosome to support phospholipid synthesis and cell survival
-[PMID:37075117 "An SPNS1-dependent lysosomal lipid transport pathway that enables cell survival under choline limitation"].
+"An SPNS1-dependent lysosomal lipid transport pathway that enables cell survival under choline limitation" (PMID:37075117).
 
 Chen et al. 2025 provide structural support for this molecular function: a
 cryo-EM structure of human SPNS1 in an LPC-bound lumen-facing conformation,
 transport assays for cavity residues, and a proton-sensing residue network
-[PMID:39739806 "Molecular basis of Spns1-mediated lysophospholipid transport from the lysosome"].
+"Molecular basis of Spns1-mediated lysophospholipid transport from the lysosome" (PMID:39739806).
 He et al. 2025 extend the physiology to human disease, reporting biallelic
 SPNS1 loss-of-function variants with lysosomal lysophospholipid/cholesterol
 accumulation and altered triglyceride/cholesterol homeostasis
-[PMID:40608416 "SPNS1 variants cause multiorgan disease and implicate lysophospholipid transport as critical for mTOR-regulated lipid homeostasis"].
+"SPNS1 variants cause multiorgan disease and implicate lysophospholipid transport as critical for mTOR-regulated lipid homeostasis" (PMID:40608416).
 
 ## Proteostasis network context
 

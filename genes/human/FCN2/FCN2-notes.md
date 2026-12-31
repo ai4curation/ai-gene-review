@@ -5,18 +5,10 @@ rows sharing a term share a verdict. No NEW rows.
 
 ## What the gene is
 
-- Ficolin-2 (L-ficolin, P35, hucolin): liver-made serum lectin [PMID:8576206 "We report here a novel
-  Ca(2+)-dependent and GlcNAc-binding lectin consisting of subunits of 35 kDa (P35) with a collagen-like
-  sequence."].
-- Activates the lectin pathway with MASPs [PMID:10679061 "The ficolin/P35-MASPs-sMAP complex that was bound to
-  Salmonella typhimurium activated complement."], on lipoteichoic acid [PMID:14707097 "This report shows that
-  L-ficolin specifically binds to lipoteichoic acid (LTA), a cell wall component found in all Gram-positive
-  bacteria."], phosphocholine of pneumococcal teichoic acid [PMID:25344472 "Competition studies and direct
-  interaction measurements by surface plasmon resonance identified PCho as a novel L-ficolin ligand."] and
-  apoptotic cells [PMID:15804047 "We conclude that L-ficolin, in addition to MBL, recognizes apoptotic cells and
-  activates complement via the lectin pathway."].
-- Opsonin [PMID:8576206 "P35 enhanced phagocytosis of Salmonella typhimurium by neutrophils, suggesting an
-  opsonic effect via the collagen region."].
+- Ficolin-2 (L-ficolin, P35, hucolin): liver-made serum lectin [source: PMID:8576206 "We report here a novel Ca(2+)-dependent and GlcNAc-binding lectin consisting of subunits of 35 kDa (P35) with a collagen-like sequence."].
+- Activates the lectin pathway with MASPs [source: PMID:10679061 "The ficolin/P35-MASPs-sMAP complex that was bound to Salmonella typhimurium activated complement."], on lipoteichoic acid [source: PMID:14707097 "This report shows that L-ficolin specifically binds to lipoteichoic acid (LTA), a cell wall component found in all Gram-positive bacteria."], phosphocholine of pneumococcal teichoic acid [source: PMID:25344472 "Competition studies and direct interaction measurements by surface plasmon resonance identified PCho as a novel L-ficolin ligand."] and
+  apoptotic cells [source: PMID:15804047 "We conclude that L-ficolin, in addition to MBL, recognizes apoptotic cells and activates complement via the lectin pathway."].
+- Opsonin [source: PMID:8576206 "P35 enhanced phagocytosis of Salmonella typhimurium by neutrophils, suggesting an opsonic effect via the collagen region."].
 
 ## Sources read
 

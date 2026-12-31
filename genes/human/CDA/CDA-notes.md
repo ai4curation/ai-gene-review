@@ -12,16 +12,16 @@ endogenous (deoxy)cytidine.
 
 - Catalytic activities (UniProt CATALYTIC ACTIVITY):
   - "cytidine + H2O + H(+) = uridine + NH4(+)" (RHEA:16069), EC=3.5.4.5, ECO:0000269|PubMed:7923172
-    [file:human/CDA/CDA-uniprot.txt "Reaction=cytidine + H2O + H(+) = uridine + NH4(+);"]
+    [source: file:human/CDA/CDA-uniprot.txt "Reaction=cytidine + H2O + H(+) = uridine + NH4(+);"]
   - "2'-deoxycytidine + H2O + H(+) = 2'-deoxyuridine + NH4(+)" (RHEA:13433), EC=3.5.4.5,
     ECO:0000269|PubMed:9596658
-    [file:human/CDA/CDA-uniprot.txt "Reaction=2'-deoxycytidine + H2O + H(+) = 2'-deoxyuridine + NH4(+);"]
+    [source: file:human/CDA/CDA-uniprot.txt "Reaction=2'-deoxycytidine + H2O + H(+) = 2'-deoxyuridine + NH4(+);"]
 - FUNCTION (UniProt): "This enzyme scavenges exogenous and endogenous cytidine and
   2'-deoxycytidine for UMP synthesis."
-  [file:human/CDA/CDA-uniprot.txt "This enzyme scavenges exogenous and endogenous cytidine and"]
+  [source: file:human/CDA/CDA-uniprot.txt "This enzyme scavenges exogenous and endogenous cytidine and"]
 - Cofactor: Zn(2+) (ChEBI:CHEBI:29105); catalytic zinc coordinated by residues 65, 99, 102
   (UniProt BINDING features). ICP-OES showed 1 Zn atom per subunit
-  [PMID:8812871 "analysis revealed the presence of 1 atom of Zn"].
+  [source: PMID:8812871 "analysis revealed the presence of 1 atom of Zn"].
 - Active site: proton donor at residue 67 (UniProt ACT_SITE).
 
 ## Enzyme characterization / discovery
@@ -29,23 +29,20 @@ endogenous (deoxy)cytidine.
 - Purified 47,000-fold to homogeneity from human placenta; monomer ~16.1 kDa (SDS-PAGE),
   ~48.7 kDa native (gel filtration) → 3–4 identical subunits; cDNA cloned encoding 146 aa;
   gene localized to chromosome 1. High CR deaminase activity of E. coli-expressed protein
-  [PMID:7923172 "The expressed protein had a high CR deaminase activity", "suggesting that it contains three or four identical subunits"].
+  [source: PMID:7923172 "The expressed protein had a high CR deaminase activity"] [source: PMID:7923172 "suggesting that it contains three or four identical subunits"].
 - Recombinant human CDA characterized: tetramer (cross-linking), 1 Zn per subunit; used to
   deaminate several antitumoral cytidine-analog drugs
-  [PMID:8812871 "Cross-linking experiment indicated that the enzyme is a tetramer",
-  "CDA causes the deamination of several antitumoral cytidine-analog drugs"].
+  [source: PMID:8812871 "Cross-linking experiment indicated that the enzyme is a tetramer"] [source: PMID:8812871 "CDA causes the deamination of several antitumoral cytidine-analog drugs"].
 
 ## Quaternary structure
 
 - Homotetramer. UniProt SUBUNIT "Homotetramer." (ECO:0000269|PubMed:15689149).
-  [file:human/CDA/CDA-uniprot.txt "Homotetramer."]
+  [source: file:human/CDA/CDA-uniprot.txt "Homotetramer."]
 - Crystal structure (PDB 1MQ0) of human CDA bound to diazepinone riboside inhibitor 1; a
   substrate-analog/inhibitor sits in the active site making pi/pi with Phe137
-  [PMID:15689149 "the first crystal structure of human CDA as a complex with",
-  "a canonical pi/pi-interaction with a key active site residue, Phe 137"].
+  [source: PMID:15689149 "the first crystal structure of human CDA as a complex with"] [source: PMID:15689149 "a canonical pi/pi-interaction with a key active site residue, Phe 137"].
 - Homology-model / homotetramer confirmation of the cytosolic metalloprotein
-  [PMID:16303324 "Cytidine deaminase (CDA) is a cytosolic metalloprotein whose functional unit can",
-  "be either a homotetramer (T-CDA) or a homodimer (D-CDA)"].
+  [source: PMID:16303324 "Cytidine deaminase (CDA) is a cytosolic metalloprotein whose functional unit can"] [source: PMID:16303324 "be either a homotetramer (T-CDA) or a homodimer (D-CDA)"].
 
 ## Biological roles
 
@@ -56,10 +53,8 @@ endogenous (deoxy)cytidine.
 - Hematopoietic growth regulation: recombinant CDA potently inhibits growth of
   granulocyte-macrophage colony-forming cells (GM-CFC); requires catalytic activity; acts by
   depleting the cytidine/deoxycytidine pool needed for DNA synthesis
-  [PMID:9596658 "the catalytic nucleoside deaminating function of the protein is essential for the growth suppressive effect",
-  "CDD exerts growth inhibition by depleting the cytidine and deoxycytidine pool"].
-  dCMP is NOT a substrate: [PMID:9596658 "deoxycytidine monophosphate, which is",
-  "not a substrate for CDD"] — i.e. CDA acts on nucleosides, not the monophosphates.
+  [source: PMID:9596658 "the catalytic nucleoside deaminating function of the protein is essential for the growth suppressive effect"] [source: PMID:9596658 "CDD exerts growth inhibition by depleting the cytidine and deoxycytidine pool"].
+  dCMP is NOT a substrate: [source: PMID:9596658 "deoxycytidine monophosphate, which is"] [source: PMID:9596658 "not a substrate for CDD"] — i.e. CDA acts on nucleosides, not the monophosphates.
 - Drug metabolism (pharmacology): CDA inactivates cytidine-analog chemotherapeutics
   (cytarabine/ara-C, gemcitabine, decitabine, azacitidine, capecitabine); UniProt DrugBank
   cross-references list these. It is a Tclin pharmacology target (Pharos). CDA polymorphisms

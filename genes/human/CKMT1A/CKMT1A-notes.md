@@ -58,8 +58,7 @@
   matrix-derived ATP and returning ADP for re-phosphorylation; at the outer membrane it associates with VDAC/porin to
   release phosphocreatine to the cytosol [ScienceDirect overview; review framing of the phosphocreatine circuit].
 - This is the "phosphate-loading" limb of the phosphocreatine (creatine/PCr) shuttle, replenishing the cytosolic PCr pool
-  that buffers ATP at sites of high, fluctuating energy demand [PMID:2914937 "support the phosphocreatine shuttle
-  hypothesis"; UniProt FUNCTION].
+  that buffers ATP at sites of high, fluctuating energy demand [source: PMID:2914937 "support the phosphocreatine shuttle hypothesis"] (UniProt FUNCTION).
 
 ## Mitochondrial permeability transition
 

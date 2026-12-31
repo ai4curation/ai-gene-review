@@ -27,10 +27,7 @@ This is the beta isoform of the rate-limiting enzyme of the CDP-choline
 - "CCTbeta and CCTalpha proteins share highly related, but not identical,
   catalytic domains followed by three amphipathic helical repeats. Like
   CCTalpha, CCTbeta required the presence of lipid regulators for maximum
-  catalytic activity." [PMID:9593753 "CCTbeta and CCTalpha proteins share
-  highly related, but not identical, catalytic domains followed by three
-  amphipathic helical repeats. Like CCTalpha, CCTbeta required the presence of
-  lipid regulators for maximum catalytic activity."]
+  catalytic activity." [source: PMID:9593753 "CCTbeta and CCTalpha proteins share highly related, but not identical, catalytic domains followed by three amphipathic helical repeats. Like CCTalpha, CCTbeta required the presence of lipid regulators for maximum catalytic activity."]
 - The amphipathic helices are the membrane-lipid-sensing element that
   interconverts a soluble inactive form and a membrane-bound active form
   (amphitropic behaviour); GO:0031210 phosphatidylcholine binding (IBA)
@@ -41,16 +38,11 @@ This is the beta isoform of the rate-limiting enzyme of the CDP-choline
 - CCTβ lacks the CCTα N-terminal nuclear localization signal. "The amino
   terminus of CCTbeta bears no resemblance to the amino terminus of CCTalpha,
   and CCTbeta protein was localized to the cytoplasm as detected by indirect
-  immunofluorescent microscopy." [PMID:9593753 "and CCTbeta protein was
-  localized to the cytoplasm as detected by indirect immunofluorescent
-  microscopy."]
+  immunofluorescent microscopy." [source: PMID:9593753 "and CCTbeta protein was localized to the cytoplasm as detected by indirect immunofluorescent microscopy."]
 - Both β splice variants are ER-associated, unlike nuclear CCTα: "both
   CCTbeta1 and CCTbeta2 localized to the endoplasmic reticulum of cells, in
   contrast to CCTalpha which resided in the nucleus in addition to associating
-  with the endoplasmic reticulum." [PMID:10480912 "both CCTbeta1 and CCTbeta2
-  localized to the endoplasmic reticulum of cells, in contrast to CCTalpha
-  which resided in the nucleus in addition to associating with the endoplasmic
-  reticulum."]
+  with the endoplasmic reticulum." [source: PMID:10480912 "both CCTbeta1 and CCTbeta2 localized to the endoplasmic reticulum of cells, in contrast to CCTalpha which resided in the nucleus in addition to associating with the endoplasmic reticulum."]
 - UniProt SUBCELLULAR LOCATION: isoform 1 Cytoplasm + Endoplasmic reticulum;
   isoform 2 Endoplasmic reticulum. [file:human/PCYT1B/PCYT1B-uniprot.txt]
 - Reactome R-HSA-1483081 places the active PCYT1 homodimer at the ER membrane.
@@ -61,25 +53,18 @@ This is the beta isoform of the rate-limiting enzyme of the CDP-choline
 - "CCTbeta2 protein has enzymatic activity in vitro and was able to complement
   the temperature-sensitive cytidylyltransferase defect in CHO58 cells, just as
   CCTalpha and CCTbeta1 supporting proliferation at the nonpermissive
-  conditions." [PMID:10480912 "CCTbeta2 protein has enzymatic activity in vitro
-  and was able to complement the temperature-sensitive cytidylyltransferase
-  defect in CHO58 cells, just as CCTalpha and CCTbeta1 supporting proliferation
-  at the nonpermissive conditions."]
+  conditions." [source: PMID:10480912 "CCTbeta2 protein has enzymatic activity in vitro and was able to complement the temperature-sensitive cytidylyltransferase defect in CHO58 cells, just as CCTalpha and CCTbeta1 supporting proliferation at the nonpermissive conditions."]
 - Overexpression drives pathway flux: "Transfection of COS-7 cells with a
   CCTbeta expression construct led to the overexpression of CCT activity, the
   accumulation of cellular CDP-choline, and enhanced radiolabeling of
-  phosphatidylcholine." [PMID:9593753 "Transfection of COS-7 cells with a
-  CCTbeta expression construct led to the overexpression of CCT activity, the
-  accumulation of cellular CDP-choline, and enhanced radiolabeling of
-  phosphatidylcholine."] This supports both the enzyme MF and the BP
+  phosphatidylcholine." [source: PMID:9593753 "Transfection of COS-7 cells with a CCTbeta expression construct led to the overexpression of CCT activity, the accumulation of cellular CDP-choline, and enhanced radiolabeling of phosphatidylcholine."] This supports both the enzyme MF and the BP
   (phosphatidylcholine biosynthesis / CDP-choline pathway).
 
 ## Tissue distribution and structure
 
 - Tissue-restricted vs ubiquitous CCTα: "CCTbeta transcripts were detected in
   human adult and fetal tissues, and very high transcript levels were found in
-  placenta and testis." [PMID:9593753 "very high transcript levels were found
-  in placenta and testis."] UniProt TISSUE SPECIFICITY (isoform 1): "Highly
+  placenta and testis." [source: PMID:9593753 "very high transcript levels were found in placenta and testis."] UniProt TISSUE SPECIFICITY (isoform 1): "Highly
   expressed in testis, placenta, brain, ovary, liver and fetal lung."
   [file:human/PCYT1B/PCYT1B-uniprot.txt] HPA: tissue enhanced in brain, retina,
   testis. [file:human/PCYT1B/PCYT1B-uniprot.txt]
@@ -88,8 +73,7 @@ This is the beta isoform of the rate-limiting enzyme of the CDP-choline
 - Four alternatively spliced isoforms (β2 displayed = Q9Y5K3-1; β1 =
   Q9Y5K3-2). β2 is heavily phosphorylated in vivo, β1 is not: "Like CCTalpha,
   CCTbeta2 is heavily phosphorylated in vivo, in contrast to CCTbeta1."
-  [PMID:10480912 "CCTbeta2 is heavily phosphorylated in vivo, in contrast to
-  CCTbeta1."]
+  [source: PMID:10480912 "CCTbeta2 is heavily phosphorylated in vivo, in contrast to CCTbeta1."]
 - SIMILARITY: cytidylyltransferase family; catalytic Rossmann-like HUP fold
   (Pfam PF01467 CTP_transf_like; CDD cd02174 CCT; PANTHER PTHR10739:SF20).
   [file:human/PCYT1B/PCYT1B-uniprot.txt]

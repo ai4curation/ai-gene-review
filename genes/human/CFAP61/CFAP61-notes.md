@@ -8,27 +8,27 @@ CFAP61 (Cilia- and flagella-associated protein 61; formerly C20orf26) encodes a 
 
 ### CSC complex composition and function
 
-CFAP61 is the mammalian ortholog of Chlamydomonas FAP61 (also known as CaM-IP3). The CSC consists of three core proteins: FAP61, FAP91, and FAP251 (mammalian orthologs: CFAP61, CFAP91/MAATS1, CFAP251/WDR66) [PMID:21613541 "We previously identified a CaM and Spoke associated Complex (CSC) and provided evidence that this complex mediates regulatory signals between the radial spokes and dynein arms"; DOI:10.1091/mbc.E11-03-0271].
+CFAP61 is the mammalian ortholog of Chlamydomonas FAP61 (also known as CaM-IP3). The CSC consists of three core proteins: FAP61, FAP91, and FAP251 (mammalian orthologs: CFAP61, CFAP91/MAATS1, CFAP251/WDR66) [source: PMID:21613541 "We previously identified a CaM and Spoke associated Complex (CSC) and provided evidence that this complex mediates regulatory signals between the radial spokes and dynein arms"] (DOI:10.1091/mbc.E11-03-0271).
 
 ### Role in radial spoke 3 assembly (Tetrahymena)
 
-In Tetrahymena, FAP61 and FAP251 are crucial for stable assembly of radial spoke 3 (RS3). Loss of FAP61 causes loss of an adjacent portion of the RS3 stem region, while FAP251 loss removes an arch-like density at the RS3 base [PMID:25694453 "loss of either FAP61 or FAP251 reduces cell swimming and affects the ciliary waveform and that RS3 is either missing or incomplete, whereas RS1 and RS2 are unaffected"; DOI:10.1091/mbc.E14-11-1545].
+In Tetrahymena, FAP61 and FAP251 are crucial for stable assembly of radial spoke 3 (RS3). Loss of FAP61 causes loss of an adjacent portion of the RS3 stem region, while FAP251 loss removes an arch-like density at the RS3 base [source: PMID:25694453 "loss of either FAP61 or FAP251 reduces cell swimming and affects the ciliary waveform and that RS3 is either missing or incomplete, whereas RS1 and RS2 are unaffected"] (DOI:10.1091/mbc.E14-11-1545).
 
 ### CSC connects radial spokes, N-DRC, and dynein regulation
 
-The CSC connects three major axonemal complexes: RS2, the nexin-dynein regulatory complex (N-DRC), and RS3 stand-in (RS3S). This provides a structural link for signal transduction from radial spokes to dynein motors [PMID:22740634 "the CSC connects three major axonemal complexes involved in dynein regulation: RS2, the nexin-dynein regulatory complex (N-DRC), and RS3S"; DOI:10.1091/mbc.E12-05-0357].
+The CSC connects three major axonemal complexes: RS2, the nexin-dynein regulatory complex (N-DRC), and RS3 stand-in (RS3S). This provides a structural link for signal transduction from radial spokes to dynein motors [source: PMID:22740634 "the CSC connects three major axonemal complexes involved in dynein regulation: RS2, the nexin-dynein regulatory complex (N-DRC), and RS3S"] (DOI:10.1091/mbc.E12-05-0357).
 
 ### CFAP61 in human sperm flagellum formation (Liu et al. 2021)
 
-Liu et al. demonstrated CFAP61 is a conserved CSC component required for sperm flagellum formation. A splice variant (c.143+5G>A) causes MMAF phenotype. Cfap61 knockout mice recapitulate the infertility phenotype without other PCD symptoms. CFAP61 interacts with the CSC, radial spoke stalk and head. During early spermatid development, loss of CFAP61 impairs radial spoke component assembly [PMID:34792097 "CFAP61 is a conserved component of the calmodulin- and radial spoke-associated complex (CSC) of cilia... the assembly of radial spoke components is impaired. As spermiogenesis progresses, the axoneme in Cfap61-/- cells becomes unstable and scatters"; DOI:10.1242/dev.199805].
+Liu et al. demonstrated CFAP61 is a conserved CSC component required for sperm flagellum formation. A splice variant (c.143+5G>A) causes MMAF phenotype. Cfap61 knockout mice recapitulate the infertility phenotype without other PCD symptoms. CFAP61 interacts with the CSC, radial spoke stalk and head. During early spermatid development, loss of CFAP61 impairs radial spoke component assembly [source: PMID:34792097 "CFAP61 is a conserved component of the calmodulin- and radial spoke-associated complex (CSC) of cilia... the assembly of radial spoke components is impaired. As spermiogenesis progresses, the axoneme in Cfap61-/- cells becomes unstable and scatters"] (DOI:10.1242/dev.199805).
 
 ### CFAP61 mutations cause MMAF and male infertility (Ma et al. 2022)
 
-Three Pakistani families with 11 infertile males carrying biallelic CFAP61 variants showed MMAF. TEM revealed severely disorganized axonemal ultrastructures with missing central pair, radial spokes, and inner dynein arms. Both CFAP61 and CFAP251 signals were absent from patient sperm tails [PMID:35174165 "CFAP61 and CFAP251 signals were absent from sperm tails of the patients, which suggested the loss of functional CSC in sperm flagella"; DOI:10.3389/fcell.2021.803818].
+Three Pakistani families with 11 infertile males carrying biallelic CFAP61 variants showed MMAF. TEM revealed severely disorganized axonemal ultrastructures with missing central pair, radial spokes, and inner dynein arms. Both CFAP61 and CFAP251 signals were absent from patient sperm tails [source: PMID:35174165 "CFAP61 and CFAP251 signals were absent from sperm tails of the patients, which suggested the loss of functional CSC in sperm flagella"] (DOI:10.3389/fcell.2021.803818).
 
 ### Mouse Cfap61 knockout (Huang et al. 2020)
 
-Cfap61 knockout mice show MMAF phenotype including short, coiled, and irregular flagella. Cfap61 initially localizes at the neck of sperm, functioning in flagellum formation, and later localizes to the midpiece [PMID:36659204 "Cfap61 is initially localized at the neck of sperm, where it potentially functions in flagellum formation, and is later localized to the midpiece of the sperm"; DOI:10.1016/j.scib.2020.01.023].
+Cfap61 knockout mice show MMAF phenotype including short, coiled, and irregular flagella. Cfap61 initially localizes at the neck of sperm, functioning in flagellum formation, and later localizes to the midpiece [source: PMID:36659204 "Cfap61 is initially localized at the neck of sperm, where it potentially functions in flagellum formation, and is later localized to the midpiece of the sperm"] (DOI:10.1016/j.scib.2020.01.023).
 
 ### OAT phenotype and additional variants (Hu et al. 2023)
 
@@ -40,11 +40,11 @@ In Tetrahymena, loss of Cfap91 causes significant reduction of RS3-specific prot
 
 ### Proteomic identification in airway cilia (Blackburn et al. 2017)
 
-CFAP61 was identified in quantitative proteomic analysis of human airway cilia, establishing its presence in respiratory motile cilia (not just sperm flagella) [PMID:28282151 "Quantitative Proteomic Analysis of Human Airway Cilia Identifies Previously Uncharacterized Proteins of High Abundance"; DOI:10.1021/acs.jproteome.6b00972].
+CFAP61 was identified in quantitative proteomic analysis of human airway cilia, establishing its presence in respiratory motile cilia (not just sperm flagella) "Quantitative Proteomic Analysis of Human Airway Cilia Identifies Previously Uncharacterized Proteins of High Abundance" (PMID:28282151) (DOI:10.1021/acs.jproteome.6b00972).
 
 ### Testosterone/Leydig cell study (Zhu et al. 2023)
 
-CFAP61 knockdown in Leydig cells reduced testosterone secretion via MAPK/COX-2 pathway. This study suggests broader roles beyond structural functions, though the physiological relevance and specificity of these in vitro findings remain uncertain [PMID:37982895 "CFAP61 knockdown reduced the Leydig cell viability and testosterone secretion and enhanced apoptosis"; DOI:10.1007/s10142-023-01271-1].
+CFAP61 knockdown in Leydig cells reduced testosterone secretion via MAPK/COX-2 pathway. This study suggests broader roles beyond structural functions, though the physiological relevance and specificity of these in vitro findings remain uncertain [source: PMID:37982895 "CFAP61 knockdown reduced the Leydig cell viability and testosterone secretion and enhanced apoptosis"] (DOI:10.1007/s10142-023-01271-1).
 
 ## Domain Architecture and Pseudoenzyme Status
 
@@ -103,11 +103,8 @@ Final quality pass over CFAP61-ai-review.yaml for the PAINT "human no-IBA" proje
 - Re-checked every existing_annotations entry against the GOA rows and cached
   publications; all actions were found justified and were retained unchanged:
   ACCEPT for the experimental axoneme/sperm flagellum localizations
-  [PMID:36659204 "Cfap61 is initially localized at the neck of sperm, where it
-  potentially functions in flagellum formation, and is later localized to the midpiece
-  of the sperm"], the IMP sperm flagellum assembly / flagellated sperm motility
-  annotations [PMID:34792097 "CFAP61 is required for sperm flagellum formation and male
-  fertility in human and mouse"], both IBAs, and the well-founded ISS transfers from
+  [source: PMID:36659204 "Cfap61 is initially localized at the neck of sperm, where it potentially functions in flagellum formation, and is later localized to the midpiece of the sperm"], the IMP sperm flagellum assembly / flagellated sperm motility
+  annotations "CFAP61 is required for sperm flagellum formation and male fertility in human and mouse" (PMID:34792097), both IBAs, and the well-founded ISS transfers from
   Tetrahymena/Chlamydomonas; MODIFY for the overly general IEA cytoskeleton/cilium
   terms and ISS cilium organization (proposed: axoneme, motile cilium, radial spoke
   assembly); NEW for GO:0005200 structural constituent of cytoskeleton (no MF in GOA)
@@ -123,9 +120,5 @@ Final quality pass over CFAP61-ai-review.yaml for the PAINT "human no-IBA" proje
   (interpro/panther/PTHR21178/PTHR21178-review.yaml). The remaining PAINT gap is
   under-assertion, not over-propagation: the family-wide axonemal role (axoneme,
   cilium movement, radial spoke assembly) is experimentally grounded in Tetrahymena
-  [PMID:25694453 "loss of either FAP61 or FAP251 reduces cell swimming and affects the
-  ciliary waveform and that RS3 is either missing or incomplete, whereas RS1 and RS2
-  are unaffected"] and Chlamydomonas [PMID:21613541 "analysis of both flagellar beating
-  and microtubule sliding in vitro demonstrates that the CSC plays a critical role in
-  modulating dynein activity"] yet unasserted by PAINT; recorded as family-level
+  [source: PMID:25694453 "loss of either FAP61 or FAP251 reduces cell swimming and affects the ciliary waveform and that RS3 is either missing or incomplete, whereas RS1 and RS2 are unaffected"] and Chlamydomonas [source: PMID:21613541 "analysis of both flagellar beating and microtubule sliding in vitro demonstrates that the CSC plays a critical role in modulating dynein activity"] yet unasserted by PAINT; recorded as family-level
   term_assessments for a future IBD.

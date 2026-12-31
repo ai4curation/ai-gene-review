@@ -12,10 +12,10 @@ RQT/hRQT complex to drive subunit dissociation and downstream nascent-chain degr
   collided di-ribosome ... leading to terminally arrest translation."
 - UniProt FUNCTION: "mediates monoubiquitination of 40S ribosomal proteins RPS10/eS10 and
   RPS3/uS3, and 'Lys-63'-linked polyubiquitination of RPS20/uS10"
-- [PMID:28065601 "the ubiquitin ligase ZNF598 is required for ribosomes to terminally stall during translation of poly(A) sequences"]
-- [PMID:28065601 "two sites of mono-ubiquitination on the 40S protein eS10 as the primary ribosomal target of ZNF598"]
-- [PMID:30293783 "the minimal unit engaged by ZNF598 is the collided" di-ribosome]
-- [PMID:36302773 "the collided ribosomes are first marked by the Hel2/ZNF598 E3 ubiquitin ligase to recruit the RQT complex for subunit dissociation"]
+- [source: PMID:28065601 "the ubiquitin ligase ZNF598 is required for ribosomes to terminally stall during translation of poly(A) sequences"]
+- [source: PMID:28065601 "two sites of mono-ubiquitination on the 40S protein eS10 as the primary ribosomal target of ZNF598"]
+- [source: PMID:30293783 "the minimal unit engaged by ZNF598 is the collided di-ribosome"]
+- [source: PMID:36302773 "the collided ribosomes are first marked by the Hel2/ZNF598 E3 ubiquitin ligase to recruit the RQT complex for subunit dissociation"]
 - E3 activity depends on E2 UBE2D3 (PMID:28685749).
 
 ## Sensor / MF annotations

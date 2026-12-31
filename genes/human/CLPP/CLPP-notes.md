@@ -16,16 +16,14 @@ my own literature research (PubMed MCP plus cached publications), not from a dee
 - Peptidase S14 (ClpP) family, MEROPS S14.003; PANTHER PTHR10381:SF11. Transit peptide 1-56;
   nucleophile Ser153, His178 (UniProt). S153A/C abolishes protease activity [PMID:11923310 via UniProt].
 - Two heptameric rings with 7-fold symmetry, matrix-localized, tending to associate with the inner
-  membrane [PMID:10525407 "the mammalian homologue of ClpP is located in the mitochondrial matrix"].
+  membrane [source: PMID:10525407 "the mammalian homologue of ClpP is located in the mitochondrial matrix"].
 - Crystal structure: active sites sequestered in the chamber; N-terminal peptides line the axial
-  channel and are needed for activity [PMID:15522782 "Mutation or deletion of these residues causes a
-  drastic decrease in ClpX-mediated protein and peptide degradation."]. The 28-residue C-terminal
+  channel and are needed for activity [source: PMID:15522782 "Mutation or deletion of these residues causes a drastic decrease in ClpX-mediated protein and peptide degradation."]. The 28-residue C-terminal
   extension is mammal-specific.
 - Alone, human CLPP is a heptamer with almost no activity; ATP-bound CLPX converts it to an active
   tetradecamer [PMID:16115876, paraphrase: In the reported preparation, CLPP alone had minimal peptide cleavage and no protein degradation; ATP-bound CLPX favored the active double-ring assembly.].
 - Reconstituted human ClpXP is an ATP-dependent protease; substrate choice is set by CLPX
-  [PMID:11923310 "Our results establish that human ClpX and ClpP constitute a bone fide ATP-dependent
-  protease"].
+  [source: PMID:11923310 "Our results establish that human ClpX and ClpP constitute a bone fide ATP-dependent protease"].
 
 ### Substrates and roles
 
@@ -42,8 +40,7 @@ my own literature research (PubMed MCP plus cached publications), not from a dee
 ### UPRmt
 
 - C. elegans clpp-1 is needed for UPRmt signalling [PMID:17925224].
-- In mice, CLPP is not required for UPRmt [PMID:27154400 "our results clearly show that mammalian CLPP
-  is neither required for, nor it regulates the UPR(mt) in mammals"]. Loss of CLPP even improved
+- In mice, CLPP is not required for UPRmt [source: PMID:27154400 "our results clearly show that mammalian CLPP is neither required for, nor it regulates the UPR(mt) in mammals"]. Loss of CLPP even improved
   DARS2-deficient cardiomyopathy. Reactome still asserts UPRmt involvement by inference from worm and
   rat; I did not add GO:0034514.
 
@@ -51,13 +48,12 @@ my own literature research (PubMed MCP plus cached publications), not from a dee
 
 - Perrault syndrome 3: homozygous T145P, C147S, splice variants [PMID:23541340]; Y229D [PMID:25956234].
 - Clpp-/- mice: infertility, hearing loss, growth retardation, CLPX and mtDNA accumulation
-  [PMID:23851121 "Thus, murine Clpp deletion represents a faithful Perrault model."].
+  [source: PMID:23851121 "Thus, murine Clpp deletion represents a faithful Perrault model."].
 
 ### Pharmacology
 
 - Imipridones (ONC201, ONC212) bind CLPP non-covalently in hydrophobic pockets between subunits and
-  hyperactivate it, degrading respiratory chain proteins and killing cancer cells [PMID:31056398 "We
-  identified imipridones as potent activators of ClpP."]. Resistance mutation D190A.
+  hyperactivate it, degrading respiratory chain proteins and killing cancer cells [source: PMID:31056398 "We identified imipridones as potent activators of ClpP."]. Resistance mutation D190A.
 - Independent target identification of CLPP for ONC201/TR compounds by affinity chromatography
   [PMID:31021596].
 - Not annotation material for normal function (drug response), but confirms the docking-pocket
@@ -95,10 +91,8 @@ However, the orphaned falcon client kept running and wrote `CLPP-deep-research-f
 after the main review and added three of its sources after verifying them against cached text:
 
 - Complex I N-module salvage [PMID:32242014, paraphrase: Mouse ClpXP promotes preferential renewal of the complex I N-module independently of much of the remaining complex.].
-- Perrault variant biochemistry [PMID:30150665 "The Y229D mutant not only inhibited CLPP-peptidase
-  activity, but unexpectedly also prevented CLPX-docking"]; T145P disrupts oligomerization.
-- Phosphoserine degrons recognized by CLPX [PMID:39879245 "We demonstrated that phosphorylated serine
-  (pSer) targets substrates to ClpX and facilitates their degradation by ClpXP in biochemical assays."].
+- Perrault variant biochemistry [source: PMID:30150665 "The Y229D mutant not only inhibited CLPP-peptidase activity, but unexpectedly also prevented CLPX-docking"]; T145P disrupts oligomerization.
+- Phosphoserine degrons recognized by CLPX [source: PMID:39879245 "We demonstrated that phosphorylated serine (pSer) targets substrates to ClpX and facilitates their degradation by ClpXP in biochemical assays."].
 
 Falcon also cites a 2026 Nat Commun study (Aljghami et al.; CHCHD2, ALAS1, TFAM as human ClpXP
 substrates, PDIP38 adaptor). I did not find or cache its PMID and did not cite it in the review.

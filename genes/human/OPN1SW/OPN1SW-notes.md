@@ -3,12 +3,12 @@
 ## Identity
 
 - UniProt P03999 OPSB_HUMAN, short-wave-sensitive (S, blue) cone opsin, 345 aa, Lys-290 retinylidene, autosomal, 43% identical to the
-  L/M pigments [PMID:2937147 "The red and green pigments show 96 percent mutual identity but only 43 percent identity with the blue pigment"].
+  L/M pigments [source: PMID:2937147 "The red and green pigments show 96 percent mutual identity but only 43 percent identity with the blue pigment"].
 
 ## What was assayed
 
-- Native human blue cone outer segments absorb at 419 nm [PMID:6140680 "blue cones, 419.0 +/- 3.6 nm"].
-- Dominant missense variants cause tritanopia [PMID:1531728 "to detect in four of nine unrelated tritanopic subjects two different point mutations in the gene encoding the blue-sensitive opsin"].
+- Native human blue cone outer segments absorb at 419 nm [source: PMID:6140680 "blue cones, 419.0 +/- 3.6 nm"].
+- Dominant missense variants cause tritanopia [source: PMID:1531728 "to detect in four of nine unrelated tritanopic subjects two different point mutations in the gene encoding the blue-sensitive opsin"].
 - No cached paper assays transducin activation by the human S pigment. The GPCR activity rests
   on the opsin-clade IBA, an ISS from the human L opsin (P04000, a 43%-identity paralog) and the
   Reactome events; the GO-CAM gomodel:69ea894900003713 uses the same function.

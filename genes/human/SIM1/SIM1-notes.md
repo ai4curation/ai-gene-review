@@ -23,9 +23,9 @@ review on 2026-10-11.
   intrinsic DNA binding.
 
 ## Function
-- bHLH-PAS TF requiring ARNT/ARNT2 [PMID:23778136 "One of the aryl hydrocarbon receptor nuclear translocators, either ARNT or ARNT2, is required as a dimerization partner for SIM1 to function as a transcription factor, with mouse knockout studies suggesting that ARNT2 is the in vivo partner in the hypothalamus"]; [PMID:10640708 "we provide evidence that Sim1 and Arnt2 form dimers in vitro"].
-- PVN/SON development: [PMID:9784500 "we show that SIM1 controls the development of these secretory neurons at the final stages of their differentiation"].
-- Obesity: [PMID:11448938 "Sim1 heterozygous mice are viable but develop early-onset obesity, with increased linear growth, hyperinsulinemia and hyperleptinemia"]; human translocation [PMID:10587584 "it disrupts the SIM1 gene on 6q"]; human LoF variants [PMID:23778136]; melanocortin link [PMID:16728530 "Our results demonstrate that Sim1 heterozygotes are resistant to hypothalamic melanocortin signaling"].
+- bHLH-PAS TF requiring ARNT/ARNT2 [source: PMID:23778136 "One of the aryl hydrocarbon receptor nuclear translocators, either ARNT or ARNT2, is required as a dimerization partner for SIM1 to function as a transcription factor, with mouse knockout studies suggesting that ARNT2 is the in vivo partner in the hypothalamus"]; [source: PMID:10640708 "we provide evidence that Sim1 and Arnt2 form dimers in vitro"].
+- PVN/SON development: [source: PMID:9784500 "we show that SIM1 controls the development of these secretory neurons at the final stages of their differentiation"].
+- Obesity: [source: PMID:11448938 "Sim1 heterozygous mice are viable but develop early-onset obesity, with increased linear growth, hyperinsulinemia and hyperleptinemia"]; human translocation [source: PMID:10587584 "it disrupts the SIM1 gene on 6q"]; human LoF variants [PMID:23778136]; melanocortin link [source: PMID:16728530 "Our results demonstrate that Sim1 heterozygotes are resistant to hypothalamic melanocortin signaling"].
 
 ## Annotation notes
 - Ureteric bud development (IEA from mouse) left UNDECIDED: expression in developing kidney is documented (PMID:8812055) but the functional source was not reviewed.

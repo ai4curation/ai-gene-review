@@ -20,40 +20,29 @@
 - Core: MASTL/Greatwall phosphorylates Ser62 at mitotic entry; pSer62-ARPP19 binds and
   inhibits PP2A-B55 so CDK1 substrate phosphorylation persists; it is later slowly
   dephosphorylated by PP2A-B55, which times mitotic exit.
-  [PMID:21164014 "We identified cyclic adenosine monophosphate-regulated phosphoprotein 19
-  (Arpp19) and α-Endosulfine as two substrates of Gwl that, when phosphorylated by this
-  kinase, associate with and inhibit PP2A, thus promoting mitotic entry."]
-  [PMID:38123684; not found word for word in our copy: ARPP19 strictly requires phosphorylation by MASTL kinase to inhibit PP2A:B55] [PMID:38123684 "pS62-ARPP19 functions first as an inhibitor of PP2A:B55 but
-  later becomes a substrate"]
+  [source: PMID:21164014 "We identified cyclic adenosine monophosphate-regulated phosphoprotein 19 (Arpp19) and α-Endosulfine as two substrates of Gwl that, when phosphorylated by this kinase, associate with and inhibit PP2A, thus promoting mitotic entry."]
+  [PMID:38123684; not found word for word in our copy: ARPP19 strictly requires phosphorylation by MASTL kinase to inhibit PP2A:B55] [source: PMID:38123684 "pS62-ARPP19 functions first as an inhibitor of PP2A:B55 but later becomes a substrate"]
 - Structure: cryo-EM 8TTB of PP2A:B55 with thiophosphorylated ARPP19; tripartite binding
   to the top of B55 (res 25-61), PP2Ac (pS62 + helix alpha4) and a distal B55 pocket
   (res 86-112). C-terminal deletion abolishes inhibition of the unphosphorylated protein
-  and weakens the phosphorylated one >50-fold. [PMID:38123684 "tpARPP19 binds PP2A:B55
-  using a tripartite mechanism"]
+  and weakens the phosphorylated one >50-fold. [source: PMID:38123684 "tpARPP19 binds PP2A:B55 using a tripartite mechanism"]
 - Endogenous relevance: in Xenopus egg extracts Arpp19, not ENSA, is the mitotic-entry
-  inhibitor [PMID:21164014 "endogenous Arpp19, but not α-Endosulfine, is responsible for
-  PP2A inhibition at mitotic entry in Xenopus egg extracts"]. Deep research: mouse Arpp19
+  inhibitor [source: PMID:21164014 "endogenous Arpp19, but not α-Endosulfine, is responsible for PP2A inhibition at mitotic entry in Xenopus egg extracts"]. Deep research: mouse Arpp19
   KO is embryonic lethal; Arpp19-null MEFs prematurely dephosphorylate CDK1 substrates in
   mitosis and ENSA does not compensate (Hached et al. 2019, not cached).
 - Neuronal arm: ARPP-16 in striatal MSNs is phosphorylated on Ser46 (= Ser62 of ARPP-19)
   by MAST3, giving basal inhibition of B55alpha/B56delta PP2A; PKA phosphorylation of
   Ser88 (= Ser104) is accompanied by Ser46 dephosphorylation, i.e. dopamine/cAMP relieves
   the inhibition. Conditional KO increases dephosphorylation of DARPP-32 Thr75, Akt
-  Thr308, ERK. [PMID:28167675 "phosphorylation of ARPP-16 at Ser46 by MAST3 kinase
-  converts the protein into a selective inhibitor of B55α- and B56δ-containing
-  heterotrimeric forms of PP2A"]
-- PKA site Ser104 confirmed on human protein [PMID:38123684 "Ser104, a serine that was
-  previously identified as a protein kinase A (PKA) substrate"]. Xenopus oocyte
+  Thr308, ERK. [source: PMID:28167675 "phosphorylation of ARPP-16 at Ser46 by MAST3 kinase converts the protein into a selective inhibitor of B55α- and B56δ-containing heterotrimeric forms of PP2A"]
+- PKA site Ser104 confirmed on human protein [source: PMID:38123684 "Ser104, a serine that was previously identified as a protein kinase A (PKA) substrate"]. Xenopus oocyte
   prophase-I arrest via the PKA site is model-organism evidence (deep research).
 - Localization: UniProt cytoplasm (by similarity); IBA cytoplasm; Reactome models the
   MASTL reaction in nucleoplasm. Deep research: ectopic Arpp19 in MEFs is both cytoplasmic
   and nuclear. No direct localization study of endogenous human ARPP19 through the cell
   cycle.
 - The family authors themselves conclude the function is limited to PP2A control and
-  that older ENSA "extracellular ligand" ideas are unsupported. [PMID:28167675 "suggest
-  that the function of the ARPP-16/19/ENSA family of proteins is limited to control of
-  PP2A activity."] [PMID:28167675 "However, there is no evidence that ENSA is found
-  extracellularly."]
+  that older ENSA "extracellular ligand" ideas are unsupported. [source: PMID:28167675 "suggest that the function of the ARPP-16/19/ENSA family of proteins is limited to control of PP2A activity."] [source: PMID:28167675 "However, there is no evidence that ENSA is found extracellularly."]
 
 ### Key curation decision: PMID:9653196 rows
 
@@ -62,12 +51,9 @@ GO:0045722 IDA, GO:0046326 NAS). The full text is cached. The paper clones and e
 human alpha-endosulfine (ENSA) and performs every functional assay with that recombinant
 protein; ARPP-19 appears only as a partial cDNA cloned for sequence comparison, explicitly
 described as a different gene.
-[PMID:9653196 "We therefore cloned part of the human ARPP-19 cDNA (EMBL accession no.
-AJ223091 ), and compared its sequence to that of human α-endosulfine (Fig. 1 A )."]
-[PMID:9653196 "although the two proteins appeared to be encoded by different genes ( 14 )."]
-[PMID:9653196 "The recombinant protein displaces binding of the sulfonylurea
-[ 3 H]glibenclamide to β cell membranes, inhibits cloned K ATP channel currents, and
-stimulates insulin secretion."]
+[source: PMID:9653196 "We therefore cloned part of the human ARPP-19 cDNA (EMBL accession no. AJ223091 ), and compared its sequence to that of human α-endosulfine (Fig. 1 A )."]
+[source: PMID:9653196 "although the two proteins appeared to be encoded by different genes ( 14 )."]
+[source: PMID:9653196 "The recombinant protein displaces binding of the sulfonylurea [ 3 H]glibenclamide to β cell membranes, inhibits cloned K ATP channel currents, and stimulates insulin secretion."]
 
 The paper never mentions gluconeogenesis or glucose import at all (grep of full text).
 The same paper is correctly annotated to ENSA in GOA (GO:0005102, GO:0019870, GO:0050796,

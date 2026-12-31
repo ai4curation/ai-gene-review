@@ -17,23 +17,16 @@ creating a fake provider-named deep-research file.
 
 The strongest gene-specific biology comes from mouse Btbd11. Bygrave et al.
 identify Btbd11 as an inhibitory interneuron-specific synapse-enriched protein
-that is highly conserved and binds Psd-95: [PMID:37261953 "identifying Btbd11 as
-an inhibitory interneuron-specific, synapse-enriched protein"] and
-[PMID:37261953 "Btbd11 is highly conserved across species and binds to core
-postsynaptic proteins, including Psd-95."]. The paper directly supports the
+that is highly conserved and binds Psd-95: [source: PMID:37261953 "identifying Btbd11 as an inhibitory interneuron-specific, synapse-enriched protein"] and
+[source: PMID:37261953 "Btbd11 is highly conserved across species and binds to core postsynaptic proteins, including Psd-95."]. The paper directly supports the
 orthology-derived human GOA terms for PDZ domain binding and glutamatergic
-synapse: [PMID:37261953 "Btbd11 contains a PDZ binding motif that interacts with
-PDZ1,2 of Psd-95"] and [PMID:37261953 "These data indicate that Btbd11 is
-localized at glutamatergic synapses."].
+synapse: [source: PMID:37261953 "Btbd11 contains a PDZ binding motif that interacts with PDZ1,2 of Psd-95"] and [source: PMID:37261953 "These data indicate that Btbd11 is localized at glutamatergic synapses."].
 
 The same mouse study supports adding two missing, conservative BP terms by
 orthology. For protein stabilization, the relevant evidence is Psd-95 FRAP and
-puncta-size data: [PMID:37261953 "Exogenous expression of Btbd11 stabilizes
-Psd-95 at glutamatergic synapses"] and [PMID:37261953 "Psd-95-mCherry FRAP was
-slower in the presence of overexpressed Btbd11"]. For glutamatergic synaptic
+puncta-size data: [source: PMID:37261953 "Exogenous expression of Btbd11 stabilizes Psd-95 at glutamatergic synapses"] and [source: PMID:37261953 "Psd-95-mCherry FRAP was slower in the presence of overexpressed Btbd11"]. For glutamatergic synaptic
 transmission, the direct phenotype is reduced excitatory signaling onto PV
-interneurons: [PMID:37261953 "Knockout of Btbd11 decreased glutamatergic
-signaling onto parvalbumin-positive interneurons."].
+interneurons: [source: PMID:37261953 "Knockout of Btbd11 decreased glutamatergic signaling onto parvalbumin-positive interneurons."].
 
 Conservative calls:
 

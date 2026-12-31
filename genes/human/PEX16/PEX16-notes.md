@@ -13,9 +13,7 @@ First journal entry for this gene. The review already had all actions assigned a
   produced a nonsense MF annotation if acted on. Changed to GO:0060090 *molecular adaptor
   activity*, which is the term already used in `core_functions` and already proposed as a
   NEW annotation from the same paper. GO:0022615 remains correctly annotated separately as
-  the process. [PMID:19114594 "we demonstrate that Pex16p functions as the Pex3p-docking
-  site and serves as the peroxisomal membrane receptor that is specific to the Pex3p-Pex19p
-  complexes"]
+  the process. [source: PMID:19114594 "we demonstrate that Pex16p functions as the Pex3p-docking site and serves as the peroxisomal membrane receptor that is specific to the Pex3p-Pex19p complexes"]
 - **GO:0005515 (IPI, PMID:14709540 and PMID:15713480): MODIFY → MARK_AS_OVER_ANNOTATED.**
   Both drafts proposed GO:0045046 (a BP term) as an MF replacement — the same branch
   mismatch. In these two rows PEX16 is PEX19's *cargo*: PEX19 recognises PEX16's two mPTS
@@ -34,17 +32,14 @@ First journal entry for this gene. The review already had all actions assigned a
   an indirect consequence of PEX16 loss. True, but the GOA row carries the qualifier
   `acts_upstream_of_or_within`, not `involved_in` — the MGI curator had already encoded the
   relation as upstream/indirect, so the annotation is not making the claim being objected
-  to. The observed ordering is exactly what that qualifier is for. [PMID:9922452 "Peroxisome
-  synthesis and peroxisomal membrane protein import could be detected within 2-3 h of PEX16
-  injection and was followed by matrix protein import"]
+  to. The observed ordering is exactly what that qualifier is for. [source: PMID:9922452 "Peroxisome synthesis and peroxisomal membrane protein import could be detected within 2-3 h of PEX16 injection and was followed by matrix protein import"]
 - **GO:0005829 cytosol ×3 (TAS, Reactome): REMOVE retained, reasoning tightened.** The draft
   said "PEX16 is never found in the cytosol", which is stronger than the evidence and sits
   awkwardly next to PMID:14709540 showing PEX19 binding PEX16 mPTS fragments. The precise
   argument is that the Reactome reactions model PEX16 as a class I PMP with a cytosolic
   PEX19-bound intermediate, and PEX16 does not follow that route: it is inserted
   cotranslationally into the ER and fractionates entirely into the non-soluble fraction.
-  [PMID:16717127 "The data thus confirmed that PEX16 undergoes cotranslational insertion
-  into the ER"] Note this is a *deliberate divergence* from the sibling PEX13 review, where
+  [source: PMID:16717127 "The data thus confirmed that PEX16 undergoes cotranslational insertion into the ER"] Note this is a *deliberate divergence* from the sibling PEX13 review, where
   the same Reactome cytosol rows are kept as non-core — PEX13 genuinely is a
   post-translationally inserted class I PMP with PEX19-bound cytosolic intermediates. The
   divergence is now stated explicitly in both reviews so it does not look like an

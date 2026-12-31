@@ -8,7 +8,7 @@
 - Structural/co-chaperone component of the axonemal **radial spoke complex** (radial spoke stalk),
   essential for motility of sperm flagella and motile (respiratory) cilia.
   [source: file:human/DNAJB13/DNAJB13-uniprot.txt "Functions as part of axonemal radial spoke complexes that play an important part in the motility of sperm and cilia."] (PMID:27486783) ((UniProt FUNCTION))
-- The Chlamydomonas ortholog localizes to radial spokes [PMID:27486783 "a gene encoding a HSP40 co-chaperone whose ortholog in the flagellated alga Chlamydomonas localizes to the radial spokes."].
+- The Chlamydomonas ortholog localizes to radial spokes [source: PMID:27486783 "a gene encoding a HSP40 co-chaperone whose ortholog in the flagellated alga Chlamydomonas localizes to the radial spokes."].
 - Homodimer; component of radial spoke complex 1 (RS1) spoke stalk together with RSPH14, DYDC1, ROPN1L, NME5 (UniProt SUBUNIT).
 - RS1 composition / function in mammalian flagella confirmed by Iqub mouse model [PMID:36417862].
 
@@ -19,7 +19,7 @@
 
 ## Disease
 - Biallelic mutations cause **primary ciliary dyskinesia type 34 (CILD34, MIM:617091)**, autosomal recessive, with central-complex (CC) defects but normal dynein arms; male infertility from sperm flagellar dysfunction.
-  [PMID:27486783 "this study, which establishes mutations in DNAJB13 as a cause of PCD, unveils the key role played by DNAJB13 in the proper formation and function of ciliary and flagellar axonemes in humans."]
+  [source: PMID:27486783 "this study, which establishes mutations in DNAJB13 as a cause of PCD, unveils the key role played by DNAJB13 in the proper formation and function of ciliary and flagellar axonemes in humans."]
 - p.Met278Arg (CILD34 variant): protein instability, proteasomal degradation; loss of endogenous DNAJB13 in cilia/sperm. No effect on homodimerization.
 
 ## Chaperone activity

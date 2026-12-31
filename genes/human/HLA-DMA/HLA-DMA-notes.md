@@ -22,39 +22,20 @@ abstract-only (checked via `full_text_available:` in each `publications/PMID_*.m
 HLA-DM is a **peptide-exchange catalyst**, not a peptide-presenting molecule. Everything in this
 review turns on that distinction, and the literature states it directly:
 
-- [PMID:23222639 "The mammalian class II major histocompatibility (MHCII) locus includes genes for
-  classical MHCII proteins that bind peptide antigens and present them to T cells, interspersed with
-  genes for non-classical MHCII proteins that play accessory roles in the antigen loading process."]
-- [PMID:23222639 "The non-classical MHCII protein DM (HLA-DM in humans, H-2M or H2-DM in mice) has a
-  well-understood function in catalyzing peptide exchange on MHCII proteins"]
-- [PMID:22247549 "DM is a nonclassical MHC-II dimer that acts as a catalyst for CLIP exchange, edits
-  the peptide-repertoire bound to MHC-II at acidic pH, and contributes to MHC-II stability (8–13)."]
+- [source: PMID:23222639 "The mammalian class II major histocompatibility (MHCII) locus includes genes for classical MHCII proteins that bind peptide antigens and present them to T cells, interspersed with genes for non-classical MHCII proteins that play accessory roles in the antigen loading process."]
+- [source: PMID:23222639 "The non-classical MHCII protein DM (HLA-DM in humans, H-2M or H2-DM in mice) has a well-understood function in catalyzing peptide exchange on MHCII proteins"]
+- [source: PMID:22247549 "DM is a nonclassical MHC-II dimer that acts as a catalyst for CLIP exchange, edits the peptide-repertoire bound to MHC-II at acidic pH, and contributes to MHC-II stability (8–13)."]
 
-The catalysis itself was established in vitro: [PMID:7606781 "Here we show that HLA-DM catalyzes the
-dissociation of CLIP from MHC class II-CLIP complexes in vitro and facilitates the binding of
-antigenic peptides."] with [PMID:7606781 "The reaction has an acidic pH optimum, consistent with its
-occurrence in a lysosome-like compartment in vivo."] and a transient DM/class II contact
-[PMID:7606781 "Antibody blocking experiments suggest that a transient interaction between HLA-DM and
-the MHC class II-CLIP complex is required."].
+The catalysis itself was established in vitro: [source: PMID:7606781 "Here we show that HLA-DM catalyzes the dissociation of CLIP from MHC class II-CLIP complexes in vitro and facilitates the binding of antigenic peptides."] with [source: PMID:7606781 "The reaction has an acidic pH optimum, consistent with its occurrence in a lysosome-like compartment in vivo."] and a transient DM/class II contact
+[source: PMID:7606781 "Antibody blocking experiments suggest that a transient interaction between HLA-DM and the MHC class II-CLIP complex is required."].
 
-The chaperone face of the same activity: [PMID:9075930 "Here we provide evidence that in lysosomal
-compartments of B cells a considerable fraction of DM is stably associated with empty DR alphabeta
-dimers, thereby preventing their functional inactivation and aggregation."] and [PMID:9075930 "Upon
-encounter with cognate peptide, the DM-associated DR molecules can be rapidly loaded and no longer
-bind to DM."], concluding [PMID:9075930 "Thus, DM seems to act as a dedicated class II-specific
-chaperone."]. Reactome says the same: [Reactome:R-HSA-2213244 "DM acts as a peptide editor, favouring
-the formation and presentation of long-lived MHC II peptide complexes on the surface of APCs."] and
-[Reactome:R-HSA-2213246 "In addition to peptide release, DM also acts as a chaperone for MHC class II
-molecules in endosomal/lysosomal compartments."].
+The chaperone face of the same activity: [source: PMID:9075930 "Here we provide evidence that in lysosomal compartments of B cells a considerable fraction of DM is stably associated with empty DR alphabeta dimers, thereby preventing their functional inactivation and aggregation."] and [source: PMID:9075930 "Upon encounter with cognate peptide, the DM-associated DR molecules can be rapidly loaded and no longer bind to DM."], concluding [source: PMID:9075930 "Thus, DM seems to act as a dedicated class II-specific chaperone."]. Reactome says the same: [source: Reactome:R-HSA-2213244 "DM acts as a peptide editor, favouring the formation and presentation of long-lived MHC II peptide complexes on the surface of APCs."] and
+[source: Reactome:R-HSA-2213246 "In addition to peptide release, DM also acts as a chaperone for MHC class II molecules in endosomal/lysosomal compartments."].
 
 UniProt's curated FUNCTION, tagged to four publications, phrases it in a way that matters for the
 peptide-binding question: HLA-DM frees *the class II molecule's* site, for acquisition by *that*
-molecule — [file:human/HLA-DMA/HLA-DMA-uniprot.txt CC FUNCTION "Plays a critical role in catalyzing
-the release of class II-associated invariant chain peptide (CLIP) from newly synthesized MHC class II
-molecules and freeing the peptide binding site for acquisition of antigenic peptides."]. Its SUBUNIT
-section names the ligand: [file:human/HLA-DMA/HLA-DMA-uniprot.txt CC SUBUNIT "Interacts with MHCII;
-this interaction mediates rapid selection of high-affinity peptides in a pH-dependent manner, with an
-optimum at pH 5.5"].
+molecule — [source: file:human/HLA-DMA/HLA-DMA-uniprot.txt "Plays a critical role in catalyzing the release of class II-associated invariant chain peptide (CLIP) from newly synthesized MHC class II molecules and freeing the peptide binding site for acquisition of antigenic peptides."] (CC FUNCTION). Its SUBUNIT
+section names the ligand: [source: file:human/HLA-DMA/HLA-DMA-uniprot.txt "Interacts with MHCII; this interaction mediates rapid selection of high-affinity peptides in a pH-dependent manner, with an optimum at pH 5.5"] (CC SUBUNIT).
 
 ## The central issue: GO:0042605 peptide antigen binding
 
@@ -85,13 +66,9 @@ is a statement about the node, not about HLA-DM; it is equally true of beta-2-mi
 the family review excludes from this term.
 
 Against that, direct evidence on the molecule. The DM–DR1 co-crystal is decisive:
-[PMID:23260142 "DM binds to a lateral surface of the DRα1 domain, close to the peptide-binding
-groove, without contacting the DRβ1 domain or obstructing the open end of the groove where peptide
-N-termini can exit (Figure 1B, E, F)."] — the groove is DR's, DM contacts it laterally and does not
+[source: PMID:23260142 "DM binds to a lateral surface of the DRα1 domain, close to the peptide-binding groove, without contacting the DRβ1 domain or obstructing the open end of the groove where peptide N-termini can exit (Figure 1B, E, F)."] — the groove is DR's, DM contacts it laterally and does not
 enter it. Everything the structures resolve is about the substrate's peptide, not DM's:
-[PMID:23260142 "The two structures provide mechanistic insights into three central aspects of DM
-function: DM-catalyzed peptide dissociation, DM-dependent stabilization of empty DR and rapid
-selection of high-affinity peptides by the DM-DR complex."].
+[source: PMID:23260142 "The two structures provide mechanistic insights into three central aspects of DM function: DM-catalyzed peptide dissociation, DM-dependent stabilization of empty DR and rapid selection of high-affinity peptides by the DM-DR complex."].
 
 PAINT's own seed sets corroborate the reading. For **GO:0023026 MHC class II protein complex
 binding** the seeds are the two *non-classical* pairs — HLA-DOA (P06340), HLA-DOB (P13765), HLA-DMA,
@@ -121,15 +98,11 @@ Opposite verdict, `ACCEPT`, and the reason is the term definition, checked befor
 > beta chain, and with or without a bound peptide or polysaccharide antigen."
 
 HLA-DMA *is* an MHC class II alpha chain and HLA-DMB *is* an MHC class II beta chain
-[file:human/HLA-DMA/HLA-DMA-uniprot.txt CC SUBUNIT "Heterodimer of an alpha chain (DMA) and a beta
-chain (DMB)"], both single-pass type I membrane proteins, so the DM dimer satisfies the definition
+[source: file:human/HLA-DMA/HLA-DMA-uniprot.txt "Heterodimer of an alpha chain (DMA) and a beta chain (DMB)"] (CC SUBUNIT), both single-pass type I membrane proteins, so the DM dimer satisfies the definition
 literally — and the clause **"with or without a bound peptide"** is exactly what makes the term
 indifferent to whether the groove is occupied or even functional. The literature treats DM as a
-class II dimer throughout: [PMID:7606781 "Human leukocyte antigen DM (HLA-DM) molecules are
-structurally related to classical MHC class II molecules and reside in the lysosome-like compartment
-where class II-restricted antigen processing is thought to occur."] and
-[PMID:23222639 "The structure of HLA-DO provides insight into the nature of αβ subunit association
-for both classical and non-classical MHCII proteins"].
+class II dimer throughout: [source: PMID:7606781 "Human leukocyte antigen DM (HLA-DM) molecules are structurally related to classical MHC class II molecules and reside in the lysosome-like compartment where class II-restricted antigen processing is thought to occur."] and
+[source: PMID:23222639 "The structure of HLA-DO provides insight into the nature of αβ subunit association for both classical and non-classical MHCII proteins"].
 
 So the two verdicts differ on what kind of claim each term makes. GO:0042605 asserts an **activity**
 HLA-DM does not have and reached it by descent; GO:0042613 asserts a **structural composition** HLA-DM
@@ -140,28 +113,20 @@ binds is recorded separately and correctly as GO:0023026.
 
 ## Location rows
 
-Correct and core. [file:human/HLA-DMA/HLA-DMA-uniprot.txt CC SUBCELLULAR LOCATION "Late endosome
-membrane; Single-pass type I membrane protein. Lysosome membrane; Single-pass type I membrane
-protein."] with [file:human/HLA-DMA/HLA-DMA-uniprot.txt CC SUBCELLULAR LOCATION "Localizes to late
-endocytic compartment. Associates with lysosome membranes."]. Both GO:0005765 and GO:0031902 are
+Correct and core. [source: file:human/HLA-DMA/HLA-DMA-uniprot.txt "Late endosome membrane; Single-pass type I membrane protein. Lysosome membrane; Single-pass type I membrane protein."] (CC SUBCELLULAR LOCATION) with [source: file:human/HLA-DMA/HLA-DMA-uniprot.txt "Localizes to late endocytic compartment. Associates with lysosome membranes."] (CC SUBCELLULAR LOCATION). Both GO:0005765 and GO:0031902 are
 `ACCEPT`.
 
 `GO:0016020 membrane` (HDA PMID:19946888 + InterPro IEA) is `TOO_GENERAL`: ancestry was verified
 against the GO snapshot rather than assumed — GO:0005765 and GO:0031902 are both `is_a`/`part_of`
 descendants of GO:0016020, and both are accepted here. GO:0016020 is not one of the five root
 organelle terms, so the organelle-policy exception does not apply. The HDA row is a membrane-proteome
-survey that cannot resolve which membrane: [PMID:19946888 "Mass spectrometric analysis identified
-1843 proteins with high confidence scores."].
+survey that cannot resolve which membrane: [source: PMID:19946888 "Mass spectrometric analysis identified 1843 proteins with high confidence scores."].
 
 `GO:0009986 cell surface` (IDA PMID:22247549) is `KEEP_AS_NON_CORE`. The surface pool is real —
-[PMID:22247549 "HLA-DM plays an essential role in the peptide loading of classical class II molecules
-and is present both at the cell surface and in late endosomal peptide-loading compartments."] and
-[PMID:22247549 "In the case of MARCH1 and MARCH9, lysine 230 and the YTPL endocytic motif acted
-cumulatively to induce loss of surface DM expression."] — but it is a trafficking intermediate
-[PMID:22247549 "During biosynthesis DM traffics from the ER to the cell surface and is then targeted
-into the late endocytic pathway by a tyrosine-based endocytic motif, YTPL."], the measurements are on
-over-expressed DM [PMID:22247549 "Expression of DM in 293T cells allowed us to examine the influence
-of MARCH E3 ligases on surface DM levels."], and peptide exchange needs acidic pH, so nothing
+[source: PMID:22247549 "HLA-DM plays an essential role in the peptide loading of classical class II molecules and is present both at the cell surface and in late endosomal peptide-loading compartments."] and
+[source: PMID:22247549 "In the case of MARCH1 and MARCH9, lysine 230 and the YTPL endocytic motif acted cumulatively to induce loss of surface DM expression."] — but it is a trafficking intermediate
+[source: PMID:22247549 "During biosynthesis DM traffics from the ER to the cell surface and is then targeted into the late endocytic pathway by a tyrosine-based endocytic motif, YTPL."], the measurements are on
+over-expressed DM [source: PMID:22247549 "Expression of DM in 293T cells allowed us to examine the influence of MARCH E3 ligases on surface DM levels."], and peptide exchange needs acidic pH, so nothing
 catalytic happens there.
 
 ## Broad process rows
@@ -174,8 +139,7 @@ catalytic happens there.
   and antigen processing and presentation are sibling children of GO:0002376 immune system process —
   so nothing kept here entails it. True and broad, so kept.
 - `GO:0050778` and `GO:0050870` → `KEEP_AS_NON_CORE`. Real downstream consequences of repertoire
-  editing [PMID:23222639 "In the absence of DM, many MHCII proteins do not exchange peptides and
-  remain bound to CLIP, so that DM-deficient cells are defective in antigen presentation 4,5."], but
+  editing [source: PMID:23222639 "In the absence of DM, many MHCII proteins do not exchange peptides and remain bound to CLIP, so that DM-deficient cells are defective in antigen presentation 4,5."], but
   asked which entity performs the step, the answer is the lymphocyte, not this glycoprotein. Neither
   is `MODIFY`: a propagated row stopping at a general term has no evidence of its own for a deeper one.
 - `GO:0019886` → `KEEP_AS_NON_CORE`. Genuine participation (DM performs the exchange step), but the
@@ -200,10 +164,8 @@ the replacement. Never `MARK_AS_OVER_ANNOTATED` on a bare protein-binding row, p
 HLA-DMB carries five rows HLA-DMA does not: four IMP rows from PMID:8139689 (GO:0002399, GO:0019886,
 GO:0042102, GO:2001190) and two extra protein-binding rows against AP3M1 (and HLA-DMA carries a
 cell-surface row HLA-DMB does not). The IMP asymmetry is **a single-paper artefact, not biology**:
-[PMID:8139689 "Here we report that multiple independent mutants with the class II presentation defect
-harbour lesions in HLA-DMB, an MHC-linked gene encoding a class II-like beta-chain."] and
-[PMID:8139689 "Expression of DMB complementary DNA in mutants lacking DMB messenger RNA restores the
-wild-type phenotype."]. The lesions happened to be in the beta chain, so all four rows landed there.
+[source: PMID:8139689 "Here we report that multiple independent mutants with the class II presentation defect harbour lesions in HLA-DMB, an MHC-linked gene encoding a class II-like beta-chain."] and
+[source: PMID:8139689 "Expression of DMB complementary DNA in mutants lacking DMB messenger RNA restores the wild-type phenotype."]. The lesions happened to be in the beta chain, so all four rows landed there.
 HLA-DM is an obligate heterodimer, so a DMA-null cell would show the same defect. The review does not
 silently mirror the rows onto HLA-DMA (that would propagate judgements this review does not endorse)
 and does not silently diverge: the asymmetry is stated in both reviews' `reason` text and raised as a
@@ -216,8 +178,7 @@ positions 162, 163, 166, 181, 210 and 235, i.e. in the alpha-2/connecting region
 transmembrane segment rather than in the alpha-1 surface that contacts the class II substrate. None
 of the results relied on here is allele-specific, and none was obtained on the classical complex and
 read onto DM: the mutagenesis cited (DMA Arg-124, Phe-126, Asn-151, Ile-199, Arg-220 —
-[file:human/HLA-DMA/HLA-DMA-uniprot.txt FT MUTAGEN "N->A,R: Abrogates the interaction with MHCII and
-peptide exchange."]) was done on DM itself.
+[source: file:human/HLA-DMA/HLA-DMA-uniprot.txt "N->A,R: Abrogates the interaction with MHCII and peptide exchange."] (FT MUTAGEN)) was done on DM itself.
 
 ## Ontology gap
 

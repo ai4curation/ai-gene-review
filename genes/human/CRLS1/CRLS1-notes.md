@@ -22,18 +22,15 @@ IPR050324 (CDP-alcohol phosphatidyltransferase class I), PANTHER PTHR14269:SF60.
 ## Molecular function: CDP-type cardiolipin synthase
 
 - Final step of eukaryotic de novo CL synthesis: CDP-DAG + PG -> CL + CMP.
-  [PMID:16716149 "CLS (cardiolipin synthase) is involved in the final step of cardiolipin synthesis
-  by catalysing the transfer of a phosphatidyl residue from CDP-DAG (diacylglycerol) to PG
-  (phosphatidylglycerol)"]
+  [source: PMID:16716149 "CLS (cardiolipin synthase) is involved in the final step of cardiolipin synthesis by catalysing the transfer of a phosphatidyl residue from CDP-DAG (diacylglycerol) to PG (phosphatidylglycerol)"]
 - Three independent 2006 groups identified the human gene:
   - Houtkooper et al.: complementation of yeast crd1 null; enzyme characterised in mitochondria
     of the complemented strain; alkaline pH optimum, divalent-cation requirement.
-    [PMID:16678169 "Expression of this candidate cDNA in the (cardiolipin synthase-deficient)
-    crd1Delta yeast confirmed that it indeed encodes human cardiolipin synthase."]
+    [source: PMID:16678169 "Expression of this candidate cDNA in the (cardiolipin synthase-deficient) crd1Delta yeast confirmed that it indeed encodes human cardiolipin synthase."]
   - Chen et al. (Lilly): recombinant enzyme in COS-7 makes CL from CDP-DAG + PG in vitro; mito
     localisation by IF and fractionation. [PMID:16716149]
   - Lu et al. (Feingold/Hatch): expression raised CLS activity, specific for CL (no PGP synthase
-    increase); CL pool increased. [PMID:16547353 "The enzyme is specific for CL synthesis"]
+    increase); CL pool increased. [source: PMID:16547353 "The enzyme is specific for CL synthesis"]
 - It is the CDP-alcohol phosphatidyltransferase (CDP-type) CLS, not the PLD-type
   (2 PG -> CL + glycerol; GO:0008808 "cardiolipin synthase activity") found in bacteria and some
   protist mitochondria. All MF annotations on CRLS1 (GO:0043337 and its ancestor GO:0016780 via
@@ -42,15 +39,14 @@ IPR050324 (CDP-alcohol phosphatidyltransferase class I), PANTHER PTHR14269:SF60.
   PG + PG reaction.
 - Chen et al. 2026 Cell comparative mitoproteome paper: LECA mitochondria likely had both
   CDP-type and PLD-type CLS, differentially lost; PLD-type CLS is a candidate pathogen target
-  (absent in humans, essential in P. knowlesi). [PMID:42822426 "LECA mitochondria also contained
-  multiple pairs of non-homologous enzymes with similar activities, such as class I and"]
+  (absent in humans, essential in P. knowlesi). [source: PMID:42822426 "LECA mitochondria also contained multiple pairs of non-homologous enzymes with similar activities, such as class I and"]
   This is comparative/computational context, not evidence for CRLS1's activity.
 
 ## Disputed secondary activity: LPG acyltransferase
 
 - Nie et al. 2010 (Shi lab, same group as PMID:16716149) reported acyl-CoA-dependent LPG
   acyltransferase activity of recombinant and purified hCLS1, independent of CDP-DAG.
-  [PMID:20025994 "In this report, we identified a novel function of the hCLS1 enzyme as an acyl-CoA dependent LPG acyltransferase."]
+  [source: PMID:20025994 "In this report, we identified a novel function of the hCLS1 enzyme as an acyl-CoA dependent LPG acyltransferase."]
 - This is the basis of the Reactome events R-HSA-1482546 / R-HSA-1482689 ("LPG is acylated to PG by
   CRLS1") and R-HSA-1482925 (PG acyl-chain remodelling).
 - Caveats: (i) single-lab, apparently not replicated; (ii) mechanistically unusual: CRLS1 is a
@@ -63,20 +59,20 @@ IPR050324 (CDP-alcohol phosphatidyltransferase class I), PANTHER PTHR14269:SF60.
 ## Localisation
 
 - Mitochondrial inner membrane, multipass. [PMID:16547353 UniProt cites for IM];
-  [PMID:16716149 "the recombinant hCLS1 protein was localized to the mitochondria"]
+  [source: PMID:16716149 "the recombinant hCLS1 protein was localized to the mitochondria"]
 - Mieap paper (PMID:38322995) treats EGFP-CRLS1 as an inner membrane marker and shows it in the
   Mieap-depleted phase of Mieap condensates; cites a 700-800 kDa CL synthesis complex.
 - Serricchio et al. 2018: PGS1 associates with CLS1 and PTPMT1 in large complexes.
-  [PMID:29343430 "We show that PGS1 forms oligomers and associates with CLS1 and PTPMT1."]
+  [source: PMID:29343430 "We show that PGS1 forms oligomers and associates with CLS1 and PTPMT1."]
   (abstract only)
 
 ## Physiology / disease
 
 - Biallelic CRLS1 variants cause COXPD57: progressive mitochondrial encephalopathy; patient
   fibroblasts show reduced CL, increased PG; WT CRLS1 rescues mitochondrial morphology.
-  [PMID:35147173 "significantly increased levels of phosphatidylglycerol, the substrate of CRLS1"]
+  [source: PMID:35147173 "significantly increased levels of phosphatidylglycerol, the substrate of CRLS1"]
 - Crls1 null mice: peri-implantation lethality; neuronal cKO -> neurodegeneration, abnormal cristae,
-  reduced ETC supercomplexes. [PMID:31914590 "Homozygous null mutant mice exhibited early embryonic lethality at the peri-implantation stage."]
+  reduced ETC supercomplexes. [source: PMID:31914590 "Homozygous null mutant mice exhibited early embryonic lethality at the peri-implantation stage."]
 - Cardiomyocyte cKO blocks postnatal CL increase, cristae and respiratory chain maturation, death
   by 2 weeks; tafazzin cKO does not. [PMID:42414597]
 - These are downstream consequences of CL loss; they support the CL biosynthesis BP but should not

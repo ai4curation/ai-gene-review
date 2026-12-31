@@ -179,12 +179,9 @@ output (`named_residue_locations`, with K336/L353/L501 as positive controls) so 
 mistake cannot be made silently again.
 
 **Added: the Tcra mechanism is direct.** Their question about whether GO has a term for Tcra
-locus accessibility led to [PMID:38489350 "This analysis revealed strong binding of RORγt to
-both TEA and Eα (Fig. 7A). JASPAR TF motif analysis identified two overlapping, conserved
-ROREs immediately upstream of, but separated from, the Tα1 protein binding region of Eα (28)."],
+locus accessibility led to [source: PMID:38489350 "This analysis revealed strong binding of RORγt to both TEA and Eα (Fig. 7A). JASPAR TF motif analysis identified two overlapping, conserved ROREs immediately upstream of, but separated from, the Tα1 protein binding region of Eα (28)."],
 with CRISPR deletion of those ROREs cutting distal Jα rearrangement by 32–41%
-[PMID:38489350 "indicating that RORγt regulates the Tcra repertoire, in part, by direct
-binding to Tcra locus chromatin"]. So the thymic row is not only the Bcl-xL survival-window
+[source: PMID:38489350 "indicating that RORγt regulates the Tcra repertoire, in part, by direct binding to Tcra locus chromatin"]. So the thymic row is not only the Bcl-xL survival-window
 argument. GO has no regulation term over `GO:0033153`, and `GO:0033153` itself is carried both
 by the machinery (LIG4, PRKDC) and by transcription factors (Bcl11b, Lef1, Tcf7); rather than
 join the second group, this review proposes
@@ -192,13 +189,10 @@ join the second group, this review proposes
 
 **Added: the Treg caveat on the repressor rows.** The FOXP3-repression rows (`GO:0001227`,
 `GO:0000122`) now carry the human boundary condition: in the twelve reported patients
-[PMID:42695969 "whereas the frequencies of regulatory T cells (TREG) and non-TREG CD4+ T cells
-remained unaffected"], in the same run that found the TH17 and TH1* reductions. The in vitro
+[source: PMID:42695969 "whereas the frequencies of regulatory T cells (TREG) and non-TREG CD4+ T cells remained unaffected"], in the same run that found the TH17 and TH1* reductions. The in vitro
 repression stands; what does not follow from it is a Treg phenotype.
 
-**Noted, no change needed: myeloid development is intact** [PMID:42695969 "Thus, the
-development of all major myeloid lineages remains intact in individuals with inherited
-RORγ/RORγT deficiency."]. The mycobacterial disease runs through failed macrophage
+**Noted, no change needed: myeloid development is intact** [source: PMID:42695969 "Thus, the development of all major myeloid lineages remains intact in individuals with inherited RORγ/RORγT deficiency."]. The mycobacterial disease runs through failed macrophage
 activation, but the lesion is in the signal reaching the macrophage. No myeloid
 differentiation term belongs on this gene, and none is proposed.
 

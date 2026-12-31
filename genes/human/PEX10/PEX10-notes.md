@@ -10,13 +10,9 @@ assigned and evidence-cited. Changes made:
    (ubiquitin ligase complex)** (IDA, PMID:35768507). core_functions declared PEX10 in the
    ubiquitin ligase complex but GOA carries no complex-membership CC term. The complex is
    structurally demonstrated
-   [PMID:35768507 "Recycling requires receptor modification by a membrane-embedded ubiquitin
-   ligase complex comprising three RING finger domain-containing proteins (Pex2, Pex10 and
-   Pex12)"] and biochemically supported — PEX12 complex formation dramatically augments
+   [source: PMID:35768507 "Recycling requires receptor modification by a membrane-embedded ubiquitin ligase complex comprising three RING finger domain-containing proteins (Pex2, Pex10 and Pex12)"] and biochemically supported — PEX12 complex formation dramatically augments
    PEX10's E3 activity
-   [PMID:24662292 "Here, we report that RING finger of human Pex10p possesses ubiquitin
-   ligase activity with E2 UbcH5C and that the E3 activity is dramatically augmented by
-   formation of a Pex10p complex with Pex12p"], with co-IP support from PMID:10837480.
+   [source: PMID:24662292 "Here, we report that RING finger of human Pex10p possesses ubiquitin ligase activity with E2 UbcH5C and that the E3 activity is dramatically augmented by formation of a Pex10p complex with Pex12p"], with co-IP support from PMID:10837480.
 
 2. **Changed the PMID:10837480 GO:0005515 (protein binding, IPI) action from MODIFY to
    MARK_AS_OVER_ANNOTATED.** The previous MODIFY proposed GO:0061630 (ubiquitin protein

@@ -9,10 +9,7 @@ publications plus two papers fetched during review.
 ### Core activity and the paralogue problem
 
 Four independent IDAs support `GO:0004653`. The specificity study is the one that
-matters for how far the term may be pushed: [PMID:9295285 "The enzymes have
-distinct but partly overlapping specificities with short peptide acceptor
-substrates"] and [PMID:9295285 "GalNAc-T1 and -T3 showed strict donor substrate
-specificities for UDP-GalNAc"].
+matters for how far the term may be pushed: [source: PMID:9295285 "The enzymes have distinct but partly overlapping specificities with short peptide acceptor substrates"] and [source: PMID:9295285 "GalNAc-T1 and -T3 showed strict donor substrate specificities for UDP-GalNAc"].
 
 The family-level IBA is well placed (36 WITH/FROM entries spanning fly, worm,
 mouse, rat, Xenopus and fourteen human paralogues) but it asserts the *shared*
@@ -27,12 +24,8 @@ Originally the Golgi rows leaned on PMID:12506059, an isoform-antibody survey of
 ocular surface epithelia (rated `relevance: MEDIUM` here). UniProt's own
 `RP SUBCELLULAR LOCATION` reference for the entry is better and is now cited:
 
-- [PMID:9394011 "In this study, we have localized endogenous and epitope-tagged
-  human GalNAc-T1, -T2 and -T3 to the Golgi apparatus in HeLa cells by
-  subcellular fractionation, immunofluorescence and immunoelectron microscopy."]
-- [PMID:9394011 "We show that all three GalNAc-transferases are concentrated
-  about tenfold in Golgi stacks over Golgi associated tubular-vesicular membrane
-  structures."]
+- [source: PMID:9394011 "In this study, we have localized endogenous and epitope-tagged human GalNAc-T1, -T2 and -T3 to the Golgi apparatus in HeLa cells by subcellular fractionation, immunofluorescence and immunoelectron microscopy."]
+- [source: PMID:9394011 "We show that all three GalNAc-transferases are concentrated about tenfold in Golgi stacks over Golgi associated tubular-vesicular membrane structures."]
 
 Three independent methods, GALNT1-specific. The "throughout the Golgi stack"
 finding also supports `GO:0032580 Golgi cisterna membrane`.
@@ -55,18 +48,14 @@ act. That treated an assertion as evidence. Three checks changed the call:
 2. No GALNT1-specific secretion or extracellular-localisation study was found.
 3. The shedding mechanism that would justify the term is characterised, and
    GALNT1 is not among the enzymes it was shown for:
-   [PMID:35279766 "secretion of select novel substrates such as the key
-   mucin-type O-glycosylation enzyme GALNT2 is dependent on endogenous SPPL3
-   protease activity"].
+   [source: PMID:35279766 "secretion of select novel substrates such as the key mucin-type O-glycosylation enzyme GALNT2 is dependent on endogenous SPPL3 protease activity"].
 
 **GALNT1 has zero word-boundary mentions in PMID:35279766** — apparent hits are
 substrings of *B4GALNT1*. Worth recording because the substring trap is easy to
 fall into when grepping a family name.
 
 Marked `MARK_AS_OVER_ANNOTATED` rather than removed: the mechanism is real
-([PMID:35279766 "Secretion of soluble Golgi enzymes that are released from their
-membrane anchor by endoprotease activity is a wide-spread yet largely unexplored
-phenomenon"]), so a shed GALNT1 species remains plausible, just unshown.
+([source: PMID:35279766 "Secretion of soluble Golgi enzymes that are released from their membrane anchor by endoprotease activity is a wide-spread yet largely unexplored phenomenon"]), so a shed GALNT1 species remains plausible, just unshown.
 
 ### Viral protein processing
 

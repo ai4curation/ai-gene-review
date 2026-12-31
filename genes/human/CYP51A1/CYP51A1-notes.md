@@ -3,13 +3,13 @@
 ## Identity and core function
 CYP51A1 = lanosterol 14-alpha-demethylase (LDM; sterol 14alpha-demethylase; P450 51A1; EC 1.14.14.154).
 Cytochrome P450 monooxygenase (heme-thiolate, axial Cys binding residue at position 455, ligand Fe;
-[file:human/CYP51A1/CYP51A1-uniprot.txt "axial binding residue"]). It is the only P450 species conserved
-across phyla (animals, fungi, plants) [PMID:8619637 "which is the only P450 described so far to be expressed in different phyla"].
+[source: file:human/CYP51A1/CYP51A1-uniprot.txt "axial binding residue"]). It is the only P450 species conserved
+across phyla (animals, fungi, plants) [source: PMID:8619637 "which is the only P450 described so far to be expressed in different phyla"].
 
 Catalyses the first post-lanosterol step of cholesterol biosynthesis: the three-step oxidative removal of the
 14alpha-methyl group (C-32) of lanosterol and 24,25-dihydrolanosterol, released as formate, producing
-4,4-dimethyl-cholesta-dienols (FF-MAS type intermediates) [file:human/CYP51A1/CYP51A1-uniprot.txt "the three-step oxidative removal of the"].
-In mammals CYP51 also produces meiosis-activating sterols [PMID:20149798 "important intermediates, meiosis-activating sterols, are produced by CYP51"].
+4,4-dimethyl-cholesta-dienols (FF-MAS type intermediates) [source: file:human/CYP51A1/CYP51A1-uniprot.txt "the three-step oxidative removal of the"].
+In mammals CYP51 also produces meiosis-activating sterols [source: PMID:20149798 "important intermediates, meiosis-activating sterols, are produced by CYP51"].
 
 ## Evidence highlights
 - Purified human liver P450 catalysing lanosterol 14alpha-demethylation; demethylated 24,25-dihydrolanosterol
@@ -19,7 +19,7 @@ In mammals CYP51 also produces meiosis-activating sterols [PMID:20149798 "import
   oxysterols (SREBP-type sterol feedback) [source: PMID:8619637 "the cDNA encodes an enzyme having lanosterol 14 alpha-demethylase activity"].
 - Crystal structures (ligand-free + ketoconazole/econazole) confirm heme cofactor and monooxygenase mechanism;
   target of azole antifungals [source: PMID:20149798 "Three crystal structures of human CYP51"].
-- ER membrane, single-pass membrane protein (TM 30-50) [file:human/CYP51A1/CYP51A1-uniprot.txt "Endoplasmic reticulum membrane"].
+- ER membrane, single-pass membrane protein (TM 30-50) [source: file:human/CYP51A1/CYP51A1-uniprot.txt "Endoplasmic reticulum membrane"].
 - Post-translationally regulated by MARCHF6 E3 ligase ubiquitination -> proteasomal degradation
   (PubMed:31904814; abstract not cached).
 

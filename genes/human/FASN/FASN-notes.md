@@ -28,8 +28,7 @@ mainly **palmitate (C16:0)** from acetyl-CoA and malonyl-CoA using NADPH.
 The full-length MBP-hFAS "catalyzed palmitate synthesis from acetyl-CoA, malonyl-CoA,
 and NADPH and exhibited all of the partial activities of FAS at levels comparable with
 those of the native human enzyme purified from HepG2 cells... the products of MBP-hFAS
-are mainly palmitic acid (> 90%)" [PMID:8962082 "catalyzed palmitate synthesis from
-acetyl-CoA, malonyl-CoA, and NADPH and exhibited all of the partial activities of FAS"].
+are mainly palmitic acid (> 90%)" [source: PMID:8962082 "catalyzed palmitate synthesis from acetyl-CoA, malonyl-CoA, and NADPH and exhibited all of the partial activities of FAS"].
 Domain I (KS + acetyl/malonyl transacylases + beta-hydroxyacyl dehydratase) and domains
 II+III (enoyl and beta-ketoacyl reductases, ACP, thioesterase) were dissected and shown
 to carry their respective partial activities [PMID:8962082].
@@ -58,9 +57,7 @@ Domain order N→C: KS (1-406) — MAT/acyl+malonyl transferase region (429-817)
 (2207-2511) [file:human/FASN/FASN-uniprot.txt]. Cryo-EM/structure papers describe an
 X-shaped/pseudo-symmetric homodimer with a condensing region (KS, LD, MAT) and a
 modifying region (DH, ΨME, ΨKR, ER, KR, ACP, TE), plus catalytically dead pseudo-domains
-(ΨKR, ΨME) [PMID:37308485 "the modifying region—dehydratase (DH), pseudo-methyltransferase
-(ΨME), pseudo-ketoacyl reductase (ΨKR), enoyl reductase (ER), ketoacyl reductase (KR),
-acyl carrier protein (ACP), and thioesterase (TE) domains"]. Active sites: KS Cys-161,
+(ΨKR, ΨME) [source: PMID:37308485 "the modifying region—dehydratase (DH), pseudo-methyltransferase (ΨME), pseudo-ketoacyl reductase (ΨKR), enoyl reductase (ER), ketoacyl reductase (KR), acyl carrier protein (ACP), and thioesterase (TE) domains"]. Active sites: KS Cys-161,
 His-293, His-331; malonyltransferase Ser-581; DH His-878/His-1031; TE Ser-2308/His-2481
 [file:human/FASN/FASN-uniprot.txt].
 
@@ -70,8 +67,7 @@ His-293, His-331; malonyltransferase Ser-581; DH His-878/His-1031; TE Ser-2308/H
 tethered acyl carrier protein (ACP) domain that shuttles intermediates between active
 sites for fatty acid biosynthesis" [PMID:39979457]. "FASN is the primary enzyme in DNL
 that condenses cytosolic acetyl-CoA and malonyl-CoA into the 16-carbon saturated fatty
-acid palmitate" [PMID:39979457 "FASN is the primary enzyme in DNL that condenses cytosolic
-acetyl-CoA and malonyl-CoA into the 16-carbon saturated fatty acid palmitate"]. Both human
+acid palmitate" [source: PMID:39979457 "FASN is the primary enzyme in DNL that condenses cytosolic acetyl-CoA and malonyl-CoA into the 16-carbon saturated fatty acid palmitate"]. Both human
 and mouse FASN "formed stable homodimers in solution." Ppant arm on Ser-2156 of the ACP
 traced to catalytic His-878 of the DH domain; ACP-DH and ACP-ER interface mutations reduce
 both in vitro activity and cellular de novo lipogenesis (palmitate ^13C labeling) — this is
@@ -86,8 +82,7 @@ GO:0046949 (fatty-acyl-CoA biosynthetic process) [PMID:39979457].
 - ACTIVITY REGULATION: activated by S-nitrosylation which promotes dimerization
   (Cys-1471, Cys-2091); inhibited by cerulenin (covalent, condensing enzyme) and orlistat
   (thioesterase) [source: PMID:26851298 "S-nitrosylation of FAS at Cys(1471)and Cys(2091)... increased its enzymatic activity"]. Key lipogenic enzyme in
-  adipocytes; S-nitrosylation increases during adipogenesis [PMID:26851298 "FAS, a key
-  lipogenic enzyme in adipocytes"].
+  adipocytes; S-nitrosylation increases during adipogenesis [source: PMID:26851298 "FAS, a key lipogenic enzyme in adipocytes"].
 - ACP holo-enzyme formation: AASDHPPT (human holo-ACP synthase / PPTase) attaches the
   phosphopantetheine to the ACP domain; structure of ACP domain (2119-2207) in complex with
   AASDHPPT and CoA [file:human/FASN/FASN-uniprot.txt, PubMed:18022563]. This is the basis of
@@ -96,9 +91,8 @@ GO:0046949 (fatty-acyl-CoA biosynthetic process) [PMID:39979457].
 
 ## Localization
 
-- Cytoplasm / cytosol is the primary site [file:human/FASN/FASN-uniprot.txt SUBCELLULAR
-  LOCATION "Cytoplasm"; HPA IDA GO:0005829; PMID:17081065]. Also detected in melanosome
-  fractions by MS [file:human/FASN/FASN-uniprot.txt "Melanosome"; PMID:17081065].
+- Cytoplasm / cytosol is the primary site [source: file:human/FASN/FASN-uniprot.txt "Cytoplasm"] (SUBCELLULAR LOCATION) (HPA IDA GO:0005829; PMID:17081065). Also detected in melanosome
+  fractions by MS [source: file:human/FASN/FASN-uniprot.txt "Melanosome"] (PMID:17081065).
 - Many "membrane", "plasma membrane", "extracellular exosome" annotations are from large
   proteomic surveys (HDA / high-throughput IDA); FASN is a soluble cytosolic enzyme, so
   these are contaminant/secondary localizations best kept non-core.
@@ -106,15 +100,11 @@ GO:0046949 (fatty-acyl-CoA biosynthetic process) [PMID:39979457].
 ## Context / disease roles (non-core)
 
 - **Antiviral / proviral (host factor):** FASN activity required for SARS-CoV-2 replication;
-  FASN knockout impairs replication, rescued by fatty-acid supplementation [PMID:34320401
-  "FASN knockout results in significantly impaired SARS-CoV-2 replication that can be rescued
-  with fatty acid supplementation"]. GOA term GO:0044788 "host-mediated perturbation of viral
+  FASN knockout impairs replication, rescued by fatty-acid supplementation [source: PMID:34320401 "FASN knockout results in significantly impaired SARS-CoV-2 replication that can be rescued with fatty acid supplementation"]. GOA term GO:0044788 "host-mediated perturbation of viral
   process" IDA is the "microbial infection" FUNCTION line in UniProt. Also HCV NS5B interaction
   [PMID:23427160].
 - **Immunometabolism:** FAMIN (LACC1, Q8IV20) "formed a complex with fatty acid synthase (FASN)
-  on peroxisomes and promoted flux through de novo lipogenesis" [PMID:27478939 "FAMIN formed a
-  complex with fatty acid synthase (FASN) on peroxisomes and promoted flux through de novo
-  lipogenesis"].
+  on peroxisomes and promoted flux through de novo lipogenesis" [source: PMID:27478939 "FAMIN formed a complex with fatty acid synthase (FASN) on peroxisomes and promoted flux through de novo lipogenesis"].
 - **Cancer:** FASN is overexpressed in many solid tumors (breast, prostate, liver, lung); drug
   target (denifanstat/TVB-2640, orlistat, cerulenin) [PMID:37308485].
 

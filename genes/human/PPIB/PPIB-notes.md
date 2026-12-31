@@ -4,7 +4,7 @@ UniProt P23284. ER-lumenal peptidyl-prolyl cis-trans isomerase (PPIase), EC 5.2.
 
 ## Core MF
 - PPIase: catalyzes cis-trans isomerization of proline imidic peptide bonds.
-  - [file:human/PPIB/PPIB-uniprot.txt "PPIase that catalyzes the cis-trans isomerization of proline imidic peptide bonds in oligopeptides and may therefore assist protein folding."]
+  - [source: file:human/PPIB/PPIB-uniprot.txt "PPIase that catalyzes the cis-trans isomerization of proline imidic peptide bonds in oligopeptides and may therefore assist protein folding."]
   - [PMID:20676357 structural/biochem characterization of human cyclophilin family PPIases; IDA PPIase activity; inhibited by CsA]
 - Cyclosporin A binding (GO:0016018) - cyclophilins bind CsA. Crystal structure with CsA (1CYN).
 
@@ -15,16 +15,16 @@ UniProt P23284. ER-lumenal peptidyl-prolyl cis-trans isomerase (PPIase), EC 5.2.
 
 ## Biology
 - Collagen folding / prolyl isomerization: part of P3H1/CRTAP/PPIB prolyl 3-hydroxylation complex.
-  - [PMID:39245686 "The structural basis for the collagen processing by human P3H1/CRTAP/PPIB ternary complex"]
+  - "The structural basis for the collagen processing by human P3H1/CRTAP/PPIB ternary complex" (PMID:39245686)
 - Osteogenesis imperfecta type IX (OI9): autosomal recessive, caused by PPIB mutations.
   - [file "Osteogenesis imperfecta 9 (OI9)"]
 - Interesting: PPIB-null OI has NORMAL collagen folding (unlike P3H1/CRTAP), i.e. PPIB loss does not delay overall collagen folding rate -> the NOT|protein folding IMP (PMID:20089953).
-  - [PMID:20089953 "Lack of cyclophilin B in osteogenesis imperfecta with normal collagen folding."]
+  - "Lack of cyclophilin B in osteogenesis imperfecta with normal collagen folding." (PMID:20089953)
 - ERp72(PDIA4)-cyclophilin B complex enhances IgG folding rate.
-  - [PMID:22665516 "novel ERp72-cyclophilin B complex that enhances the rate of folding of immunoglobulin G"]
+  - [source: PMID:22665516 "novel ERp72-cyclophilin B complex that enhances the rate of folding of immunoglobulin G"]
 - Part of large ER chaperone complex (PMID:12475965).
-- CD147/EMMPRIN signaling receptor -> neutrophil chemotaxis (secreted CypB). [PMID:11688976 "CD147 is a signaling receptor for cyclophilin B."]
-- Host factor for HCV RNA polymerase (NS5B), measles virus. [PMID:15989969 "Cyclophilin B is a functional regulator of hepatitis C virus RNA polymerase."]
+- CD147/EMMPRIN signaling receptor -> neutrophil chemotaxis (secreted CypB). "CD147 is a signaling receptor for cyclophilin B." (PMID:11688976)
+- Host factor for HCV RNA polymerase (NS5B), measles virus. "Cyclophilin B is a functional regulator of hepatitis C virus RNA polymerase." (PMID:15989969)
 
 ## Action plan
 - PPIase activity (GO:0003755) IDA/IEA/ISS/NAS - ACCEPT (CORE MF).

@@ -1,8 +1,8 @@
 # ACTR8 (ARP8, hArp8) — review notes
 
 UniProt: `Q9H981` (ARP8_HUMAN), 624 aa, Swiss-Prot reviewed, `PE 1: Evidence at protein level`.
-Family: `[file:human/ACTR8/ACTR8-uniprot.txt "Belongs to the actin family. ARP8 subfamily."]`
-Structure: `[file:human/ACTR8/ACTR8-uniprot.txt "DR   PDB; 4FO0; X-ray; 2.60 A; A=34-624."]`
+Family: [source: file:human/ACTR8/ACTR8-uniprot.txt "Belongs to the actin family. ARP8 subfamily."]
+Structure: [source: file:human/ACTR8/ACTR8-uniprot.txt "PDB; 4FO0; X-ray; 2.60 A; A=34-624."]
 
 GOA snapshot reviewed: 32 TSV data rows → 31 review rows (GOA carries the
 `GO:0031011`/IDA/`PMID:21303910` row **twice**, once from ComplexPortal and once from
@@ -38,15 +38,15 @@ Two distinct jobs, and the literature separates them cleanly.
 
 **(a) The nucleosome-recognition module of INO80.** ARP8 sits with ARP4, nuclear actin and the
 HSA domain of the INO80 ATPase in one of the three modules of the human complex
-[PMID:21303910 "the actin-related proteins Arp4 and Arp8, and the GLI-Kruppel family transcription factor YY1"],
+[source: PMID:21303910 "the actin-related proteins Arp4 and Arp8, and the GLI-Kruppel family transcription factor YY1"],
 and that module is part of the catalytically competent core
-[PMID:21303910 "ATP-dependent nucleosome remodeling by the hINO80 complex is catalyzed by a core complex comprising the hIno80 protein HSA/PTH and Snf2 ATPase domains acting in concert with YY1 and the complete set of its evolutionarily conserved subunits"].
+[source: PMID:21303910 "ATP-dependent nucleosome remodeling by the hINO80 complex is catalyzed by a core complex comprising the hIno80 protein HSA/PTH and Snf2 ATPase domains acting in concert with YY1 and the complete set of its evolutionarily conserved subunits"].
 A recombinant **human** minimal core containing ARP8 slides nucleosomes
-[PMID:27257055 "The complex comprises one subunit each of an N-terminally truncated Ino80, actin, Arp4, Arp5, Arp8, Ies2 and Ies6, together with a single heterohexamer of the Tip49a and Tip49b proteins."],
-[PMID:27257055 "This core complex has nucleosome sliding activity that is similar to that of endogenous human and yeast Ino80 complexes"].
+[source: PMID:27257055 "The complex comprises one subunit each of an N-terminally truncated Ino80, actin, Arp4, Arp5, Arp8, Ies2 and Ies6, together with a single heterohexamer of the Tip49a and Tip49b proteins."],
+[source: PMID:27257055 "This core complex has nucleosome sliding activity that is similar to that of endogenous human and yeast Ino80 complexes"].
 
 The recognition itself is quantified on the purified human protein
-[PMID:22977180 "strongly prefer nucleosomes and H3-H4 tetramers over H2A-H2B dimers, suggesting that Arp8 functions as a nucleosome recognition module"].
+[source: PMID:22977180 "strongly prefer nucleosomes and H3-H4 tetramers over H2A-H2B dimers, suggesting that Arp8 functions as a nucleosome recognition module"].
 **Table 2 mixes species and must be read per-species** — see §13, where a cross-species join in my
 first draft produced an inverted conclusion. The human rows only:
 
@@ -58,23 +58,23 @@ first draft produced an inverted conclusion. The human rows only:
 | 30-bp dsDNA | **6938 ± 3448** | 2.6 ± 0.6 |
 
 `HsArp8 Δ1–33` is closely comparable (nucleosome 62.6 ± 16, `nH` 2.11 ± 0.4)
-[PMID:22977180 "All Arp8 variants bind (H3–H4)2 and nucleosomes with comparable affinity, while the interaction with H2A–H2B is"],
-[PMID:22977180 "We conclude that the contribution of Arp8 to the nucleosome-binding ability of INO80 is significant."].
+[source: PMID:22977180 "All Arp8 variants bind (H3–H4)2 and nucleosomes with comparable affinity, while the interaction with H2A–H2B is"],
+[source: PMID:22977180 "We conclude that the contribution of Arp8 to the nucleosome-binding ability of INO80 is significant."].
 The paper reports cooperativity
-[PMID:22977180 "This suggests cooperative binding of more than one Arp8 molecule per nucleosome"],
+[source: PMID:22977180 "This suggests cooperative binding of more than one Arp8 molecule per nucleosome"],
 and this is the biochemical basis of UniProt's dimer statement
-`[file:human/ACTR8/ACTR8-uniprot.txt "it may act as a nucleosome recognition module within the complex."]` —
+[source: file:human/ACTR8/ACTR8-uniprot.txt "it may act as a nucleosome recognition module within the complex."] —
 but note the **full-length human** value `nH` = 1.31 ± 0.4 overlaps 1; the unambiguous cooperativity is
 in `Δ1–33` (2.11 ± 0.4) and the *yeast* sub-complex (3.13 ± 0.7). The `GO:0031491` proposal therefore
 rests on the **affinity**, not on the Hill coefficient.
 
 **(b) A mitotic, INO80-independent role on condensed chromosomes.**
-[PMID:18163988 "Here we report that hArp8, but not hArp5, accumulates on mitotic chromosomes."],
-[PMID:18163988 "Expression of truncated hArp8 proteins and depletion of endogenous hArp8 by RNA interference caused misalignment of mitotic chromosomes, suggesting that chromosome-associated hArp8 has a role in chromosome behavior."],
+[source: PMID:18163988 "Here we report that hArp8, but not hArp5, accumulates on mitotic chromosomes."],
+[source: PMID:18163988 "Expression of truncated hArp8 proteins and depletion of endogenous hArp8 by RNA interference caused misalignment of mitotic chromosomes, suggesting that chromosome-associated hArp8 has a role in chromosome behavior."],
 and decisively
-[PMID:18163988 "In contrast, depletion of hIno80 and hArp5 did not cause misalignment of chromosomes, suggesting that the role of hArp8 at mitotic chromosomes is independent of the activity of hINO80 complexes."].
+[source: PMID:18163988 "In contrast, depletion of hIno80 and hArp5 did not cause misalignment of chromosomes, suggesting that the role of hArp8 at mitotic chromosomes is independent of the activity of hINO80 complexes."].
 This is why UniProt records
-`[file:human/ACTR8/ACTR8-uniprot.txt "Note=Specifically localizes to mitotic"]` chromosomes,
+[source: file:human/ACTR8/ACTR8-uniprot.txt "Note=Specifically localizes to mitotic"] chromosomes,
 and why ARP8–ACTR5 co-IP is seen in interphase but not in metaphase-arrested cells.
 
 **Consequence for curation:** GOA has **no** term for (b). `GO:0007080 mitotic metaphase
@@ -89,31 +89,31 @@ GO:0033044), so it is a genuine addition, not a specificity upgrade of an existi
 The brief's residue check does not need a homology model here: PDB `4FO0` is human ARP8 itself.
 
 **ATP pocket: retained, and the activity was measured.**
-[PMID:22977180 "We report the crystal structure of the INO80 complex subunit Arp8 in its ATP-bound form."]
+[source: PMID:22977180 "We report the crystal structure of the INO80 complex subunit Arp8 in its ATP-bound form."]
 ATP is *observed*, not inferred; UniProt's `BINDING` features (`55`, `56`, `283..286`) carry no
 `ECO:0000250` similarity tag and come from this structure
-`[file:human/ACTR8/ACTR8-uniprot.txt "FT   BINDING         55"]`. The pocket is functional:
-[PMID:22977180 "We tested the structure-based hypothesis that Arp8 harbours weak ATPase activity by a 32P ATP hydrolysis assay."],
-[PMID:22977180 "We found that yeast and human Arp8 possess a low basal ATPase activity, while Arp4 did not hydrolyse ATP above background"].
+[source: file:human/ACTR8/ACTR8-uniprot.txt "BINDING 55"]. The pocket is functional:
+[source: PMID:22977180 "We tested the structure-based hypothesis that Arp8 harbours weak ATPase activity by a 32P ATP hydrolysis assay."],
+[source: PMID:22977180 "We found that yeast and human Arp8 possess a low basal ATPase activity, while Arp4 did not hydrolyse ATP above background"].
 The authors bound their own claim, and I keep the bound:
-[PMID:22977180 "In summary, the intact nucleotide-binding site suggests that Arp8, like actin, is an extremely weak ATPase in a monomeric state."],
+[source: PMID:22977180 "In summary, the intact nucleotide-binding site suggests that Arp8, like actin, is an extremely weak ATPase in a monomeric state."],
 and no ligand they tested stimulated it
-[PMID:22977180 "We did not find a significant stimulation or inhibition"].
+[source: PMID:22977180 "We did not find a significant stimulation or inhibition"].
 Catalytic-activation residues are *substituted*, not conserved: actin's Q137 → E266^Arp8^,
 actin's H73 sensor → R187^Arp8^. So hydrolysis exists but has no demonstrated physiological
 trigger. Verdict: **ATP binding is established; ATP hydrolysis is measured but functionally
 unassigned** — I propose the former and file the latter as a question, not a term.
 
 **Polymerisation interface: not retained, and structurally explained.**
-[PMID:22977180 "Human Arp8 has several insertions in the conserved actin fold that explain its inability to polymerize."]
+[source: PMID:22977180 "Human Arp8 has several insertions in the conserved actin fold that explain its inability to polymerize."]
 This is the positive structural argument that a cytoskeletal-actin term does not belong on
 ARP8 — and it is not needed, because no such term is in GOA and PAINT actively blocks it
 (section 5).
 
 **The pocket is not decorative — it gates DNA binding.**
-[PMID:25299602 "addition of ATP significantly inhibited the DNA binding activity of the wild-type Arp8"],
+[source: PMID:25299602 "addition of ATP significantly inhibited the DNA binding activity of the wild-type Arp8"],
 and the effect is lost in pocket mutants
-[PMID:25299602 "these results suggest that the S55, T56, K288, and S290 residues of Arp8, all of which are located in the ATP binding pocket, might play some regulatory role in the binding of Arp8 to DNA in the presence of ATP"],
+[source: PMID:25299602 "these results suggest that the S55, T56, K288, and S290 residues of Arp8, all of which are located in the ATP binding pocket, might play some regulatory role in the binding of Arp8 to DNA in the presence of ATP"],
 i.e. exactly the residues UniProt annotates as ATP-binding. That is a *functional* consequence
 of nucleotide occupancy, which is more than most ARPs can show.
 
@@ -127,21 +127,21 @@ annotate the ligand actually resolved — different observed ligand. ARP8's stru
 ## 4. DNA binding: two papers that look contradictory and are not
 
 - 2012, 30-bp duplex, fluorescence titration:
-  [PMID:22977180 "Both human and yeast Arp8 bind to DNA with low affinity in the micromolar range, while no interaction with DNA was observed for Arp4."]
+  [source: PMID:22977180 "Both human and yeast Arp8 bind to DNA with low affinity in the micromolar range, while no interaction with DNA was observed for Arp4."]
   and the complex's DNA affinity is attributed elsewhere:
-  [PMID:22977180 "The sub-complex I on the other hand has substantial DNA-binding activity (366 nM), which most likely is accounted for by the HSA/DBINO domain with a potential minor contribution of Arp8"].
+  [source: PMID:22977180 "The sub-complex I on the other hand has substantial DNA-binding activity (366 nM), which most likely is accounted for by the HSA/DBINO domain with a potential minor contribution of Arp8"].
 - 2014, long linear/circular DNA and ssDNA, gel shift:
-  [PMID:25299602 "Gel shift analysis revealed that the full length Arp8 bound to a linearized plasmid DNA"],
-  [PMID:25299602 "Gel shift assay revealed that indeed Arp8 forms a stable complex with the ssDNA"],
-  [PMID:25299602 "These results suggest that Arp8 binds preferentially to ssDNA and that this property likely contributes to recruiting the INO80 complex to the DSB sites"].
+  [source: PMID:25299602 "Gel shift analysis revealed that the full length Arp8 bound to a linearized plasmid DNA"],
+  [source: PMID:25299602 "Gel shift assay revealed that indeed Arp8 forms a stable complex with the ssDNA"],
+  [source: PMID:25299602 "These results suggest that Arp8 binds preferentially to ssDNA and that this property likely contributes to recruiting the INO80 complex to the DSB sites"].
 
 Reconciliation: the 2012 assay used a **30-bp** duplex, the 2014 assay long DNA and ssDNA, and
 the binding element is the basic N-terminal extension
-[PMID:25299602 "The N-terminal extension of the human Arp8 is abundant in basic amino acids."]
+[source: PMID:25299602 "The N-terminal extension of the human Arp8 is abundant in basic amino acids."]
 which is dispensable for a 30-mer but required for long duplex
-[PMID:25299602 "which lacked the N-terminal extension, was unable to cause any shift in the DNA mobility"].
+[source: PMID:25299602 "which lacked the N-terminal extension, was unable to cause any shift in the DNA mobility"].
 Independent yeast corroboration of the same element (labelled as yeast, not asserted for human):
-[PMID:30120252 "We show that the N-terminus of Arp8, C-terminus of Arp4 and the HSA domain of Ino80 bind extranucleosomal DNA 37-51 base pairs from the edge of nucleosomes and function as a DNA-length sensor that regulates nucleosome sliding by INO80."]
+[source: PMID:30120252 "We show that the N-terminus of Arp8, C-terminus of Arp4 and the HSA domain of Ino80 bind extranucleosomal DNA 37-51 base pairs from the edge of nucleosomes and function as a DNA-length sensor that regulates nucleosome sliding by INO80."]
 
 **So the well-founded MF is the specific one, `GO:0003697 single-stranded DNA binding`,** not a
 bare `GO:0003677 DNA binding`: ssDNA is the *preferred* ligand in a direct competition assay
@@ -167,9 +167,9 @@ cytoplasmic-actin cell biology can enter ACTR8 through it.
 
 The reciprocal direction is the interesting half. The repo's own PAINT file shows PAINT has
 placed an explicit **negative** at this node:
-`[file:interpro/panther/PTHR11937/PTHR11937-paint.tsv "PTHR11937 PTN000234048 GO:0005200 F IRD true PANTHER:PTN000940351"]`
+[source: file:interpro/panther/PTHR11937/PTHR11937-paint.tsv "PTHR11937 PTN000234048 GO:0005200 F IRD true PANTHER:PTN000940351"]
 — `IRD`, `NOT`-flagged, against `PTN000940351`, which is the conventional-actin node
-`[file:interpro/panther/PTHR11937/PTHR11937-paint.tsv "PTHR11937 PTN000940351 GO:0005200 F IBD false SGD:S000001855|UniProtKB:P61160"]`
+[file:interpro/panther/PTHR11937/PTHR11937-paint.tsv; not found word for word: PTHR11937 PTN000940351 GO:0005200 F IBD false SGD:S000001855|UniProtKB:P61160]
 (donors include yeast ACT1 and human ACTB `P60709`; 969 annotations over ≥200 gene products, all
 `GO:0005200`). PTHR11937 carries **9** `GO:0005200` rows in total, of which **8 are IRD
 negatives** at divergent nodes and 1 is the IBD positive at the actin node.
@@ -274,11 +274,11 @@ Donor evidence for the term each donated, via QuickGO per-accession + per-GO que
 
 I expected this to be an unvalidated screen artefact and **it is not** — checking rather than
 assuming changed the verdict. Yeast ARP8 is in the paper's confirmed set:
-[PMID:20844764 "Novel RBPs identified in the protein microarray experiments and confirmed by IP-microarray experiments."]
-[PMID:20844764 "Other candidate RBPs (Vtc1, Arc15, Hsp26, Arp8, Gis2) co-purified with smaller sets of mRNAs, but these small sets of putative mRNA targets shared distinct functional and/or cytotopical themes, increasing our confidence that the RNA-protein interactions we observed were genuine."]
+[source: PMID:20844764 "Novel RBPs identified in the protein microarray experiments and confirmed by IP-microarray experiments."]
+[source: PMID:20844764 "Other candidate RBPs (Vtc1, Arc15, Hsp26, Arp8, Gis2) co-purified with smaller sets of mRNAs, but these small sets of putative mRNA targets shared distinct functional and/or cytotopical themes, increasing our confidence that the RNA-protein interactions we observed were genuine."]
 231 targets at FDR ≤ 0.01 **%** — the Methods define the cut-off as a SAM-calculated false
 discovery rate *"less than or equal to 0.01%"*, i.e. 100-fold stricter than a bare 0.01 — and only
-[PMID:20844764 "Of 35 putative novel RBPs identified by either or both of these methods, 12, including 75% of the eight most highly-ranked candidates, reproducibly associated with specific cellular RNAs."]
+[source: PMID:20844764 "Of 35 putative novel RBPs identified by either or both of these methods, 12, including 75% of the eight most highly-ranked candidates, reproducibly associated with specific cellular RNAs."]
 So the SGD `IDA` is sound and `SOURCE_EVIDENCE_WEAK` would be **factually wrong**.
 
 What is wrong is the **propagation**, on three independent grounds:
@@ -291,7 +291,7 @@ What is wrong is the **propagation**, on three independent grounds:
    `GO:0006302` is accepted. What separates them is target-side evidence: human ARP8 has direct
    DSB-repair data and no RNA data at all.
 2. **The assay cannot distinguish RNA from DNA binding.** The primary screen is
-   [PMID:20844764 "We describe here a proteome-wide approach to identify RNA-protein interactions based on in vitro binding of RNA samples to yeast protein microarrays that represent over 80% of the yeast proteome."]
+   [source: PMID:20844764 "We describe here a proteome-wide approach to identify RNA-protein interactions based on in vitro binding of RNA samples to yeast protein microarrays that represent over 80% of the yeast proteome."]
    — RNA in, RNA out. No DNA competitor was included anywhere in the design. For a protein whose
    nucleic-acid-binding element is a **basic, disordered N-terminal extension** and whose
    demonstrated preference is for *single-stranded* nucleic acid, "binds polyanion" and "binds
@@ -301,7 +301,7 @@ What is wrong is the **propagation**, on three independent grounds:
    because it is the exact failure mode the campaign brief warns about. The tempting quote is
    *"It is rather short in human Arp8 compared to yeast Arp8"*. Continuing to the end of the
    qualifying clause:
-   [PMID:22977180 "It is rather short in human Arp8 compared to yeast Arp8, but still comprises 46 mostly charged residues"].
+   [source: PMID:22977180 "It is rather short in human Arp8 compared to yeast Arp8, but still comprises 46 mostly charged residues"].
    So the human protein **retains** a substantial basic extension. Yeast ARP8 is 881 aa against
    human 624 aa with much of the difference in this region, which makes the transfer less safe —
    it does not make it impossible. **Grounds (1) and (2) carry the argument; (3) only supports
@@ -338,11 +338,11 @@ are `IEA`/`GO_REF:0000107` from mouse Actr8. Tracing the mouse side:
   term/evidence sets on `Ino80`, `Ino80b/c/d/e`, `Ruvbl1/2`, `Yy1`, `Tfpt`, `Nfrkb`, `Mcrs1`,
   `Uchl5`, `Actl6a`, `Actr5` and `Actr8`.
 - The paper's experiment is an **Ino80** knockout:
-  [PMID:23979016 "Here, we use a conditional knockout approach to explore the cellular and organismal functions of mIno80."]
+  [source: PMID:23979016 "Here, we use a conditional knockout approach to explore the cellular and organismal functions of mIno80."]
   The embryonic phenotype behind `GO:0045995` is an *Ino80*-null phenotype:
-  [PMID:23979016 "mouse embryos die early during embryogenesis, while conditional deletion of mIno80 in adult mice results in weight loss and premature death"]
+  [source: PMID:23979016 "mouse embryos die early during embryogenesis, while conditional deletion of mIno80 in adult mice results in weight loss and premature death"]
   and the telomere conclusions behind `GO:0000723`/`GO:1904507` are stated for the complex:
-  [PMID:23979016 "Our studies suggest that the mIno80 chromatin remodeling complex plays important roles in telomere replication, HDR-mediated repair of dysfunctional telomeres, and maintenance of genome stability."]
+  [source: PMID:23979016 "Our studies suggest that the mIno80 chromatin remodeling complex plays important roles in telomere replication, HDR-mediated repair of dysfunctional telomeres, and maintenance of genome stability."]
   `Actr8` is not named in the abstract, and no *Actr8* mouse knockout exists.
 
 ComplexPortal's own layer is a documented convention — it annotates the complex and projects to
@@ -357,8 +357,8 @@ Split by whether the term survives on ACTR8's *own* evidence:
 
 - `GO:0006282` / `GO:0045739` (regulation / positive regulation of DNA repair) — **do** survive
   independently, on human ARP8-specific data
-  [PMID:20971067 "We also found that an actin-related protein, ARP8, is an important subunit that is required for the recruitment of the mammalian INO80 complex to the DNA damage sites"]
-  and [PMID:25299602 "This result suggests that knockout of Arp8 probably impairs DNA repair, which probably takes place via the HR or an HR-like repair process."].
+  [source: PMID:20971067 "We also found that an actin-related protein, ARP8, is an important subunit that is required for the recruitment of the mammalian INO80 complex to the DNA damage sites"]
+  and [source: PMID:25299602 "This result suggests that knockout of Arp8 probably impairs DNA repair, which probably takes place via the HR or an HR-like repair process."].
   → `KEEP_AS_NON_CORE`, with the bad route recorded rather than the term deleted.
 - `GO:0000723`, `GO:1904507`, `GO:0045995` — have **no** ARP8-specific support in any organism.
   → `MARK_AS_OVER_ANNOTATED`. Not `REMOVE`: ARP8 is a core INO80 subunit and I cannot show it is
@@ -476,8 +476,8 @@ functionally unassigned trace activity is the mirror of accepting one off a fold
 
 - `GO:0006355 regulation of DNA-templated transcription` (IBA) stays as-is even though ACTR8 has
   its own `IMP` to the child `GO:0045893`. The complex works in **both** directions — it
-  activates [PMID:27641337 "It occupies enhancer regions near lung cancer-associated genes, and its occupancy correlates with increased genome accessibility and enhanced expression of downstream genes."]
-  and it represses [PMID:26340092 "we first demonstrate that INO80 complex negatively regulates the p21Waf1/Cip1 (p21) expression in a p53-mediated mechanism"].
+  activates [source: PMID:27641337 "It occupies enhancer regions near lung cancer-associated genes, and its occupancy correlates with increased genome accessibility and enhanced expression of downstream genes."]
+  and it represses [source: PMID:26340092 "we first demonstrate that INO80 complex negatively regulates the p21Waf1/Cip1 (p21) expression in a p53-mediated mechanism"].
   A direction-neutral parent is the correct LCA, so `GRANULARITY_MISMATCH` does not apply: the
   donors and the target's own data do **not** agree on sign.
 - `GO:0005694 chromosome` (IEA) → not modified to `GO:0000793`; see §9.
@@ -495,7 +495,7 @@ validation.
    publication count and beats it on MI-score. See §8; the corrected version is a stronger
    finding.
 2. **"ARP8 was the only INO80 subunit whose depletion abolished recruitment"** — the source says
-   [PMID:25299602 "among all the tested subunits only Arp8 was indispensable for recruiting the INO80 complex to DSB in human cells"].
+   [source: PMID:25299602 "among all the tested subunits only Arp8 was indispensable for recruiting the INO80 complex to DSB in human cells"].
    The qualifier is **"tested"**. Dropping it converts a screen result into a claim about every
    subunit. Restored in all three places the claim appears (the `GO:0006302` IBA row, the
    `GO:0006282` row, and core function 2), and the sentence is now quoted rather than paraphrased.
@@ -692,7 +692,7 @@ here** — but the check is what establishes that, not the absence of a symptom.
 `KEEP_AS_NON_CORE` where the only evidence is a complex-level manipulation (INO80 knockdown,
 CPX-846/CPX-878 projection) or a redundant general parent. Applied uniformly, this puts
 `GO:0006275` and `GO:0060382` in the ACCEPT column (Arp8 was assayed:
-[PMID:25016522 "we found that cells deficient for Ino80 and Arp8 had impaired replication restart after treatment with replication inhibitors and accumulated double-strand breaks"])
+[source: PMID:25016522 "we found that cells deficient for Ino80 and Arp8 had impaired replication restart after treatment with replication inhibitors and accumulated double-strand breaks"])
 and `GO:0033044`, `GO:0045893`, `GO:0051726` in the KEEP_AS_NON_CORE column (INO80 RNAi only).
 The rule is stated here so the pairing of a core parent (`GO:0006355`) with a non-core child
 (`GO:0045893`) reads as deliberate rather than inconsistent.

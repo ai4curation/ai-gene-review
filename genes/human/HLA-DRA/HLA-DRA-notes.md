@@ -22,10 +22,8 @@ status, ancestry or annotation set had to be checked.
 The DR alpha chain is a 254-residue precursor with a 25-residue signal peptide, an extracellular
 region of 191 residues organised into an alpha-1 domain and a C1-set Ig-like alpha-2 domain, a
 single transmembrane helix and a 15-residue cytoplasmic tail
-[file:human/HLA-DRA/HLA-DRA-uniprot.txt "FT   TOPO_DOM        26..216"], a topology first deduced
-from the cDNA and gene sequences [PMID:6812963 "The extracellular portion, with carbohydrate
-moieties linked to Asn78 and Asn118, seems to be organized into two domains."; PMID:6304715
-"Fifteen amino acids (residues 215-229) reside on the cytoplasmic side of the plasma membrane."].
+[source: file:human/HLA-DRA/HLA-DRA-uniprot.txt "TOPO_DOM 26..216"], a topology first deduced
+from the cDNA and gene sequences [source: PMID:6812963 "The extracellular portion, with carbohydrate moieties linked to Asn78 and Asn118, seems to be organized into two domains."] [source: PMID:6304715 "Fifteen amino acids (residues 215-229) reside on the cytoplasmic side of the plasma membrane."].
 
 It functions only as half of a heterodimer: UniProt states "Heterotrimer that consists of an alpha
 chain HLA-DRA, a beta chain HLA-DRB and a peptide (peptide-MHCII)"

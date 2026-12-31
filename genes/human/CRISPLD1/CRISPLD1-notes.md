@@ -17,11 +17,8 @@
 
 CRISPLD1 is a reviewed 500-aa precursor with a predicted signal peptide (residues
 1-23), an SCP/CAP domain (66-206), and two LCCL domains (289-384 and 390-492)
-[file:human/CRISPLD1/CRISPLD1-uniprot.txt, "FT   SIGNAL          1..23";
-"FT   DOMAIN          66..206"; "FT   DOMAIN          289..384";
-"FT   DOMAIN          390..492"]. UniProt calls the protein secreted
-[file:human/CRISPLD1/CRISPLD1-uniprot.txt, "CC   -!- SUBCELLULAR LOCATION: Secreted
-{ECO:0000305}."]. This architecture distinguishes CRISPLD1 from the approximately
+[source: file:human/CRISPLD1/CRISPLD1-uniprot.txt "SIGNAL 1..23"] [source: file:human/CRISPLD1/CRISPLD1-uniprot.txt "DOMAIN 66..206"] [source: file:human/CRISPLD1/CRISPLD1-uniprot.txt "DOMAIN 289..384"] [source: file:human/CRISPLD1/CRISPLD1-uniprot.txt "DOMAIN 390..492"]. UniProt calls the protein secreted
+[source: file:human/CRISPLD1/CRISPLD1-uniprot.txt "SUBCELLULAR LOCATION: Secreted {ECO:0000305}."]. This architecture distinguishes CRISPLD1 from the approximately
 240-aa, CAP-only GLIPR/CRISP proteins even though all share the broad CAP superfamily.
 
 ## Focused functional literature
@@ -33,14 +30,9 @@ to heart failure in both human myocardium and the analogous mouse model. The foc
 functional experiment used CRISPR/Cas9 loss of function in human iPSC-derived
 cardiomyocytes. Knockout increased calcium-transient amplitude and rise time and
 shortened decay, producing a higher systolic calcium transient
-[PMID:32146539, "Compared to WT controls, CRISPLD1-KO-CM show a significant increase
-in CaT amplitude (WT mean = 2.8, KO mean = 3.5; Fig. 4b, e), a significant increase in
-CaT rise time (WT mean = 169.5 ms, KO mean = 199.0 ms; Fig. 4c, f) and a significant
-decrease in CaT decay (WT mean = 603.5 ms, KO mean = 460.8 ms; Fig. 4d, g), pointing
-towards higher systolic CaT in KO-CM."]. The authors' evidence-bounded interpretation
+[source: PMID:32146539 "Compared to WT controls, CRISPLD1-KO-CM show a significant increase in CaT amplitude (WT mean = 2.8, KO mean = 3.5; Fig. 4b, e), a significant increase in CaT rise time (WT mean = 169.5 ms, KO mean = 199.0 ms; Fig. 4c, f) and a significant decrease in CaT decay (WT mean = 603.5 ms, KO mean = 460.8 ms; Fig. 4d, g), pointing towards higher systolic CaT in KO-CM."]. The authors' evidence-bounded interpretation
 is that CRISPLD1 inhibits cardiomyocyte calcium cycling
-[PMID:32146539, "This loss-of-function and rescue experiments support the converse
-argument, that CRISPLD1 plays an inhibitory role in CM Ca2+ cycling."].
+[source: PMID:32146539 "This loss-of-function and rescue experiments support the converse argument, that CRISPLD1 plays an inhibitory role in CM Ca2+ cycling."].
 
 The molecular mechanism remains unresolved. Sequence similarity to the calcium-channel
 regulating toxin helothermine motivated the experiment, but the study did not identify
@@ -55,11 +47,8 @@ GO:0005246 (calcium channel regulator activity) is not yet justified.
 This is a human family genetic-association study, not a CRISPLD1 perturbation study.
 It found little evidence for CRISPLD1 variation alone and instead reported statistical
 interactions with CRISPLD2 and folate-pathway variants. The full text explicitly says
-[PMID:21254358, "We show that only one CRISPLD1 SNP, rs1455809, had marginally altered
-transmission (p=0.05) suggesting that variation in CRISPLD1 alone does not play a
-significant etiologic role in NSCLP."]. The paper also says that additional validation
-and functional studies are required [PMID:21254358, "These results are intriguing and
-require both validation and functional studies"]. Developmental expression in mouse
+[source: PMID:21254358 "We show that only one CRISPLD1 SNP, rs1455809, had marginally altered transmission (p=0.05) suggesting that variation in CRISPLD1 alone does not play a significant etiologic role in NSCLP."]. The paper also says that additional validation
+and functional studies are required [source: PMID:21254358 "These results are intriguing and require both validation and functional studies"]. Developmental expression in mouse
 nose/skeleton and zebrafish splanchocranium makes a facial-development relationship
 plausible, but the paper does not establish a direct CRISPLD1 mutant phenotype. Thus
 GO:0060325 is treated as over-annotated, not as a core function.
@@ -71,11 +60,9 @@ parotid saliva and expressed prostatic secretions in urine. These HDA observatio
 compatible with a secreted protein and are retained as non-core localization context.
 They do not demonstrate that CRISPLD1 functions on/in exosomes. Both studies discuss
 the limitations of high-throughput vesicle preparations. The prostate study notes that
-some detected proteins may also exist in soluble form [PMID:23533145, "some of these
-proteins could also exist as a soluble form"], and the parotid study states that highly
+some detected proteins may also exist in soluble form [source: PMID:23533145 "some of these proteins could also exist as a soluble form"], and the parotid study states that highly
 abundant extracellular proteins can be incorporated during vesicle formation or arise
-from minor contamination [PMID:19199708, "Alternatively, some minor contamination may
-have occurred during the isolation procedure of the exosomes."].
+from minor contamination [source: PMID:19199708 "Alternatively, some minor contamination may have occurred during the isolation procedure of the exosomes."].
 
 ## PANTHER/IBA trace
 
@@ -90,11 +77,8 @@ membrane in sperm and connects it to protein localization involved in the acroso
 reaction [file:gocams/62f58d8800005094/62f58d8800005094-src.yaml]. The local family
 files show human CRISPLD1 as a 500-aa SF9 CAP-plus-two-LCCL protein, while mouse
 Glipr1l1 is a 236-aa CAP-only protein in the much broader PTHR10334 collection
-[file:interpro/panther/PTHR31331/PTHR31331-entries.csv,
-"Q9H336,Cysteine-rich secretory protein LCCL domain-containing 1,protein,9606,Homo
-sapiens,Homo sapiens (Human),CRISPLD1,500,PTHR31331:SF9"]
-[file:interpro/panther/PTHR10334/PTHR10334-entries.csv,
-"Q9DAG6,GLIPR1-like protein 1,protein,10090,Mus musculus,Mus musculus (Mouse),Glipr1l1,236"].
+[source: file:interpro/panther/PTHR31331/PTHR31331-entries.csv "Q9H336,Cysteine-rich secretory protein LCCL domain-containing 1,protein,9606,Homo sapiens,Homo sapiens (Human),CRISPLD1,500,PTHR31331:SF9"]
+[source: file:interpro/panther/PTHR10334/PTHR10334-entries.csv "Q9DAG6,GLIPR1-like protein 1,protein,10090,Mus musculus,Mus musculus (Mouse),Glipr1l1,236"].
 No CRISPLD1-specific evidence shows it bridging macromolecules. The sole PANTHER seed
 for GO:0060090 is therefore biologically specific to a divergent reproductive CAP
 paralog and does not support transfer to CRISPLD1; the IBA is removed as a propagation

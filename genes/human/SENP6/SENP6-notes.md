@@ -26,11 +26,9 @@ No ProtNLM2 files were opened.
 
 ### Experimentally established for human SENP6
 - Activity: isopeptidase (deSUMOylase) for SUMO2/3 chains. It prefers three or more SUMO2/3
-  moieties [PMID:17000875 "SUSP1 acts preferentially against substrates bearing three or more
-  SUMO2/3 moieties"], cleaves di- and poly-SUMO2/3 with purified enzyme [PMID:18799455], and
+  moieties [source: PMID:17000875 "SUSP1 acts preferentially against substrates bearing three or more SUMO2/3 moieties"], cleaves di- and poly-SUMO2/3 with purified enzyme [PMID:18799455], and
   cleaves mixed SUMO1-SUMO2/3 chains [PMID:21148299]. Precursor processing is weak
-  [PMID:18799455 "SENP6 and SENP7 exhibit lower rates for processing pre-SUMO1, pre-SUMO2, or
-  pre-SUMO3 in comparison with SENP2"; PMID:17000875 "SUSP1 has little processing activity"].
+  [source: PMID:18799455 "SENP6 and SENP7 exhibit lower rates for processing pre-SUMO1, pre-SUMO2, or pre-SUMO3 in comparison with SENP2"] [source: PMID:17000875 "SUSP1 has little processing activity"].
   SUMO2/3 specificity depends on the Loop1 insertion [PMID:21878624, PMID:24424631].
 - Location: nucleoplasm, with minimal cytoplasmic signal [PMID:17000875], plus a chromatin
   fraction [PMID:37735495].

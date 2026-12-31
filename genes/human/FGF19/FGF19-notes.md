@@ -6,29 +6,29 @@
 
 ## Core biology (with provenance)
 - Endocrine FGF19 subfamily: reduced heparin-binding affinity confers endocrine mode of action; requires Klotho/betaKlotho
-  [PMID:17339340 "This reduces the heparin-binding affinity of these ligands and confers endocrine function."]
+  [source: PMID:17339340 "This reduces the heparin-binding affinity of these ligands and confers endocrine function."]
 - Receptor: high-affinity, heparin-dependent ligand of FGFR4
-  [PMID:10525310 "FGF-19 is a high affinity, heparin dependent ligand for FGFR4 and is the first member of the FGF family to show exclusive binding to FGFR4."]
+  [source: PMID:10525310 "FGF-19 is a high affinity, heparin dependent ligand for FGFR4 and is the first member of the FGF family to show exclusive binding to FGFR4."]
 - beta-Klotho (KLB) co-receptor is required for FGF19 binding to FGFR4 and signaling
-  [PMID:17627937 "KLB is required for FGF19 binding to FGFR4, intracellular signaling, and downstream modulation of gene expression."]
-  [PMID:17623664 "Here we show that, like FGF21, FGF19 also requires betaKlotho."]
+  [source: PMID:17627937 "KLB is required for FGF19 binding to FGFR4, intracellular signaling, and downstream modulation of gene expression."]
+  [source: PMID:17623664 "Here we show that, like FGF21, FGF19 also requires betaKlotho."]
 - FGF19 can also signal via KLB-FGFR1c/2c/3c (unlike FGF21, it also signals efficiently through FGFR4)
-  [PMID:17623664 "Both FGF19 and FGF21 can signal through FGFR1-3 bound by betaKlotho and increase glucose uptake in adipocytes expressing FGFR1."]
-  [PMID:18187602 "By contrast, these cells were stimulated fully by FGF19, which induced maximal DNA synthesis at levels comparable to FGF1 in all four transfectants examined."]
+  [source: PMID:17623664 "Both FGF19 and FGF21 can signal through FGFR1-3 bound by betaKlotho and increase glucose uptake in adipocytes expressing FGFR1."]
+  [source: PMID:18187602 "By contrast, these cells were stimulated fully by FGF19, which induced maximal DNA synthesis at levels comparable to FGF1 in all four transfectants examined."]
 - Binds both alpha- and beta-Klotho in vitro; C-terminal tail determines Klotho recognition
-  [PMID:18829467 "We previously showed that FGF19 can bind to both alpha and betaKlotho"]
+  [source: PMID:18829467 "We previously showed that FGF19 can bind to both alpha and betaKlotho"]
 - Bile acid feedback: FXR induces FGF19; FGF19 represses CYP7A1 in human hepatocytes and mouse liver
-  [PMID:12815072 "We demonstrate that FXR directly regulates expression of fibroblast growth factor-19 (FGF-19), a secreted growth factor that signals through the FGFR4 cell-surface receptor tyrosine kinase."]
-  [PMID:19085950 "FGF19 strongly and rapidly repressed CYP7A1 but not small heterodimer partner (SHP) mRNA levels."]
-  Mouse ortholog: [PMID:16213224 "Mice lacking FGF15 have increased hepatic CYP7A1 mRNA and protein levels and corresponding increases in CYP7A1 enzyme activity and fecal bile acid excretion."]
+  [source: PMID:12815072 "We demonstrate that FXR directly regulates expression of fibroblast growth factor-19 (FGF-19), a secreted growth factor that signals through the FGFR4 cell-surface receptor tyrosine kinase."]
+  [source: PMID:19085950 "FGF19 strongly and rapidly repressed CYP7A1 but not small heterodimer partner (SHP) mRNA levels."]
+  Mouse ortholog: [source: PMID:16213224 "Mice lacking FGF15 have increased hepatic CYP7A1 mRNA and protein levels and corresponding increases in CYP7A1 enzyme activity and fecal bile acid excretion."]
 - Downstream kinase: ERK1/2 is well supported; JNK is contested.
-  - Holt 2003: JNK activity increased [PMID:12815072 "Thus, FGF-19 treatment of primary human hepatocytes is able to activate the JNK pathway."]
-  - Song 2009: [PMID:19085950 "Surprisingly, FGF19 did not activate JNK in this assay."] and [PMID:19085950 "FGF19 (40 ng/ml) time-dependently stimulated phosphorylation of ERK1/2 in primary human hepatocytes"]
+  - Holt 2003: JNK activity increased [source: PMID:12815072 "Thus, FGF-19 treatment of primary human hepatocytes is able to activate the JNK pathway."]
+  - Song 2009: [source: PMID:19085950 "Surprisingly, FGF19 did not activate JNK in this assay."] and [source: PMID:19085950 "FGF19 (40 ng/ml) time-dependently stimulated phosphorylation of ERK1/2 in primary human hepatocytes"]
 - Hepatic glycogen/protein synthesis (insulin-independent, via Ras-ERK-p90RSK)
-  [PMID:21436455 "We show that FGF19 stimulates hepatic protein and glycogen synthesis but does not induce lipogenesis."]
-  [PMID:21436455 "Because recombinant mouse FGF15 is unstable and has variable bioactivity, we used human FGF19 for these studies."]
+  [source: PMID:21436455 "We show that FGF19 stimulates hepatic protein and glycogen synthesis but does not induce lipogenesis."]
+  [source: PMID:21436455 "Because recombinant mouse FGF15 is unstable and has variable bioactivity, we used human FGF19 for these studies."]
 - Adipocyte glucose uptake is pharmacological; physiological relevance questioned by the authors
-  [PMID:17623664 "contribution of FGF15/19 to the regulation of adipocyte function could be minimal under physiological conditions"]
+  [source: PMID:17623664 "contribution of FGF15/19 to the regulation of adipocyte function could be minimal under physiological conditions"]
 
 ## Annotation decisions (summary)
 - Core MF: GO:0005104 fibroblast growth factor receptor binding (as in FGFR signaling module).
@@ -45,7 +45,7 @@
 
 ## 2026-12-09 batch 6 review follow-up: hormone activity
 
-- PR review pointed out that the core MF fell back to the bare parent GO:0048018 for a procedural reason (no existing row), while FGF21 and FGF23 cores use hormone activity. A core does not need an existing row, and FGF19 is a circulating enterohepatic hormone: [PMID:19085950 "FGF19 is detected in human patient sera"]; [PMID:19085950 "These investigators suggest that serum FGF19 is derived from the intestine and is transported via blood circulation to hepatocytes to inhibit CYP7A1 in human liver."]
+- PR review pointed out that the core MF fell back to the bare parent GO:0048018 for a procedural reason (no existing row), while FGF21 and FGF23 cores use hormone activity. A core does not need an existing row, and FGF19 is a circulating enterohepatic hormone: [source: PMID:19085950 "FGF19 is detected in human patient sera"]; [source: PMID:19085950 "These investigators suggest that serum FGF19 is derived from the intestine and is transported via blood circulation to hepatocytes to inhibit CYP7A1 in human liver."]
 - Added a NEW GO:0005179 hormone activity row (TAS, PMID:19085950) and moved both cores to it. This supersedes the 2026-09-30 note that hormone activity was "not proposed". The growth factor activity rows stay KEEP_AS_NON_CORE (FGF19 is genuinely mitogenic), and their reasons now point to the hormone row rather than to the FGF receptor binding term this batch retired.
 - Song 2009 also reports FGF19 expression in stimulated human hepatocytes, so a local paracrine role is possible; the endocrine route remains the established one.
 - The alpha-Klotho (Q9UEF7) protein-binding row keeps its caveat that the binding was shown in vitro and that physiological FGF19 signaling is beta-Klotho-dependent.

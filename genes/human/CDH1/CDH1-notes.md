@@ -48,11 +48,11 @@ PMID:20817718 are abstract-only. The rest are full text.
 
 **Cadherins predate animals**
 - Choanoflagellate genome:
-  The genome survey identified at least 23 cadherin-domain genes in M. brevicollis [PMID:18273011 "At least 23 M. brevicollis genes encode one or more cadherin domains"] ([source](https://pubmed.ncbi.nlm.nih.gov/18273011/)).
+  The genome survey identified at least 23 cadherin-domain genes in M. brevicollis [source: PMID:18273011 "At least 23 M. brevicollis genes encode one or more cadherin domains"] ([source](https://pubmed.ncbi.nlm.nih.gov/18273011/)).
 - Abedin & King 2008 (Science 319:946; abstract only):
-  The abstract compares the numerous M. brevicollis cadherin genes with metazoan repertoires [PMID:18276888 "cadherin genes at numbers similar"] ([source](https://pubmed.ncbi.nlm.nih.gov/18276888/))
+  The abstract compares the numerous M. brevicollis cadherin genes with metazoan repertoires [source: PMID:18276888 "cadherin genes at numbers similar"] ([source](https://pubmed.ncbi.nlm.nih.gov/18276888/))
 - Nichols et al. 2012 add *S. rosetta* and *Capsaspora*:
-  Capsaspora contains a cadherin, placing domain-family origins before its divergence from choanoflagellates and animals [PMID:22837400 "cadherins predate the divergence"] ([source](https://pubmed.ncbi.nlm.nih.gov/22837400/))
+  Capsaspora contains a cadherin, placing domain-family origins before its divergence from choanoflagellates and animals [source: PMID:22837400 "cadherins predate the divergence"] ([source](https://pubmed.ncbi.nlm.nih.gov/22837400/))
 - The families shared with choanoflagellates are lefftyrins, coherins and hedglings,
   not classical cadherins
   The inferred shared ancestral repertoire includes lefftyrin, coherin and hedgling families ([PMID:22837400](https://pubmed.ncbi.nlm.nih.gov/22837400/)).
@@ -61,7 +61,7 @@ PMID:20817718 are abstract-only. The rest are full text.
 - The cytoplasmic cadherin domain (CCD) defines a classical cadherin:
   Classical cadherins have a C-terminal cytoplasmic domain involved in beta-catenin association ([PMID:22837400](https://pubmed.ncbi.nlm.nih.gov/22837400/)).
 - The authors place classical-cadherin emergence near animal origins, later than the shared premetazoan families ([PMID:22837400](https://pubmed.ncbi.nlm.nih.gov/22837400/))
-- The surveyed choanoflagellates lack classical cadherins [PMID:27189570 "also lack classical cadherins"] ([source](https://pubmed.ncbi.nlm.nih.gov/27189570/)).
+- The surveyed choanoflagellates lack classical cadherins [source: PMID:27189570 "also lack classical cadherins"] ([source](https://pubmed.ncbi.nlm.nih.gov/27189570/)).
 - Choanoflagellate colonies lack adherens-junction-like structures:
   S. rosetta colonies have cytoplasmic bridges rather than recognizable animal-like cadherin adherens junctions ([PMID:22837400](https://pubmed.ncbi.nlm.nih.gov/22837400/)).
 - My own check (`CDH1-bioinformatics/premetazoan_check.py`, output in
@@ -69,7 +69,7 @@ PMID:20817718 are abstract-only. The rest are full text.
   Pfam PF01049 (Cadherin_C, the CCD) number 0 in Choanoflagellata, Filasterea and
   Ichthyosporea, against 23,575 in Metazoa.
 - In early animals the CCD is conserved:
-  The cytoplasmic catenin-binding region is conserved across the surveyed placozoan-to-human sequences [PMID:20817718 "remained quite conserved from placozoa to man"] ([source](https://pubmed.ncbi.nlm.nih.gov/20817718/)) (abstract only).
+  The cytoplasmic catenin-binding region is conserved across the surveyed placozoan-to-human sequences [source: PMID:20817718 "remained quite conserved from placozoa to man"] ([source](https://pubmed.ncbi.nlm.nih.gov/20817718/)) (abstract only).
   - Sponge (*Oscarella*): the CCD keeps the beta-catenin-contact residues, and a Y2H screen
     recovered the classical cadherin
     The Oscarella beta-catenin bait recovered OcCdh1 in a yeast two-hybrid screen ([PMID:22837400](https://pubmed.ncbi.nlm.nih.gov/22837400/)).
@@ -78,7 +78,7 @@ PMID:20817718 are abstract-only. The rest are full text.
     The measured Nematostella cadherin-1 and -2 affinities for beta-catenin were 7.9 and 1.3 nM ([PMID:27189570](https://pubmed.ncbi.nlm.nih.gov/27189570/)).
     Function: alpha-catenin knockdown and calcium removal block re-aggregation of embryonic
     cells
-    Alpha-catenin depletion and calcium removal impaired aggregation of dissociated Nematostella cells [PMID:30629955 "Cell adhesion is inhibited by α-catenin knockdown"] ([source](https://pubmed.ncbi.nlm.nih.gov/30629955/)).
+    Alpha-catenin depletion and calcium removal impaired aggregation of dissociated Nematostella cells [source: PMID:30629955 "Cell adhesion is inhibited by α-catenin knockdown"] ([source](https://pubmed.ncbi.nlm.nih.gov/30629955/)).
     The authors conclude the cadherin-catenin complex (CCC) was a working adhesion module
     in the cnidarian-bilaterian ancestor.
 - Sponge adhesion may not depend mainly on the CCC
@@ -228,7 +228,7 @@ The three synaptic donor rows now each quote the cached abstract's identificatio
 
 Two further primary anchors make the experimental identities checkable without overstating cache completeness: [source: PMID:20951947 "Cdh1-derived C-terminal peptide"] occurs in the [full Figure 2E legend](https://pmc.ncbi.nlm.nih.gov/articles/PMC2957475/#F2); [PMID:19822757; not found word for word in our copy: HA Cdh1 or HA Cdh1 ΔWD40] occurs in the [full Figure 2D legend](https://pmc.ncbi.nlm.nih.gov/articles/PMC2775311/). Those selected full-text passages are external to the portions retained by the normal caches. The ordinary caches anchor APC activation and Ube2S association; neither cache is represented as containing all figure text.
 
-The Gram-positive-bacterium response is now `KEEP_AS_NON_CORE`. The rat Bifidobacterium expression/staining donor remains an inadequate mechanistic source by itself. Independent human E-cadherin/InlA receptor evidence establishes an actual receptor step in the cellular response to Gram-positive Listeria, rather than merely a responsive abundance measurement. The original electronic provenance is preserved, no new process row is added, and bacterial effector enzymatic activities are not assigned to E-cadherin. The decisive [PMID:10963665 primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC27655/) directly separates attachment from uptake using human E-cadherin variants in L2071 cells and a human E-cadherin/mouse alpha-catenin chimera; human Caco-2/LoVo experiments provide complementary recruitment evidence. [PMID:10963665 "the beta-catenin binding domain"]. Selected full Methods, Results and legends were read externally; the new normal cache is abstract-only and is not represented as containing the complete experiments.
+The Gram-positive-bacterium response is now `KEEP_AS_NON_CORE`. The rat Bifidobacterium expression/staining donor remains an inadequate mechanistic source by itself. Independent human E-cadherin/InlA receptor evidence establishes an actual receptor step in the cellular response to Gram-positive Listeria, rather than merely a responsive abundance measurement. The original electronic provenance is preserved, no new process row is added, and bacterial effector enzymatic activities are not assigned to E-cadherin. The decisive [PMID:10963665 primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC27655/) directly separates attachment from uptake using human E-cadherin variants in L2071 cells and a human E-cadherin/mouse alpha-catenin chimera; human Caco-2/LoVo experiments provide complementary recruitment evidence. [source: PMID:10963665 "the beta-catenin binding domain"]. Selected full Methods, Results and legends were read externally; the new normal cache is abstract-only and is not represented as containing the complete experiments.
 
 The five EGFR/FGFR1 refinements now use [GO:0030971 receptor tyrosine kinase binding](https://www.ebi.ac.uk/QuickGO/term/GO:0030971), retaining their original assay and directness limits. The core locations include the lateral plasma membrane. Species provenance is recorded here and in the source-specific reasons: PMID:21300292 supplies mouse ectodomain structures and full-length human E-cadherin cellular junction assays; these are not claimed as a newly inspected human ectodomain calcium-binding structure. The core descriptions state the biology. For flotillin, the [current GO:0016600 definition](https://www.ebi.ac.uk/QuickGO/term/GO:0016600) explicitly permits associated proteins; the IBA and IDA reasons now distinguish their evidence routes.
 

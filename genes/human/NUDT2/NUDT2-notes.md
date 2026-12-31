@@ -4,37 +4,37 @@
 
 - Human asymmetrical Ap4A hydrolase, Nudix (MutT motif) family; cDNA cloned 1995; unrelated
   to prokaryotic/fungal Ap4A-degrading enzymes (the symmetrical ApaH type).
-  [PMID:7487923 "It is unrelated to the enzymes of diadenosine tetraphosphate catabolism found in prokaryotes and fungi."]
+  [source: PMID:7487923 "It is unrelated to the enzymes of diadenosine tetraphosphate catabolism found in prokaryotes and fungi."]
 - NMR structures, free and ATP-bound; asymmetric cleavage of Ap4A to ATP + AMP.
-  [PMID:15596429 "cleaving the metabolite diadenosine tetraphosphate (Ap(4)A) back into ATP and AMP"]
+  [source: PMID:15596429 "cleaving the metabolite diadenosine tetraphosphate (Ap(4)A) back into ATP and AMP"]
 - Loss of function raises Ap4A ~175-fold in KBM-7 cells and changes thousands of transcripts
   (interferon/inflammation genes down, MHC II up).
-  [PMID:27144453 "causing a 175-fold increase in intracellular Ap4A"]
+  [source: PMID:27144453 "causing a 175-fold increase in intracellular Ap4A"]
 - Mast-cell signalling: NUDT2 degrades LysRS-produced Ap4A after FcepsilonRI activation;
   knockdown alters MITF/USF2 target genes (Ap4A releases MITF/USF2 from HINT1).
-  [PMID:18644867 "The knockdown of Ap(4)A hydrolase modulated Ap(4)A accumulation, resulting in changes in the expression of MITF and USF2 target genes."]
+  [source: PMID:18644867 "The knockdown of Ap(4)A hydrolase modulated Ap(4)A accumulation, resulting in changes in the expression of MITF and USF2 target genes."]
 - RNA 5'-end activity: recombinant NUDT2 sequentially removes phosphates from 5'-PPP RNA,
   enabling XRN1 decay; E58A inactive; NUDT2 KO cells/MEFs support more growth of PPP-RNA
   viruses (VSV, IAV) but not HSV-1/SFV; Nudt2-/- mice viable, no VSV survival difference.
-  [PMID:34824277 "NUDT2 sequentially releases two phosphates, and a monophosphorylated RNA is generated that can then serve as a substrate for the cellular exonuclease XRN1."]
+  [source: PMID:34824277 "NUDT2 sequentially releases two phosphates, and a monophosphorylated RNA is generated that can then serve as a substrate for the cellular exonuclease XRN1."]
 - Localisation: nucleus and cytoplasm in human cells.
-  [PMID:34824277 "In human cells, NUDT2 localizes to both the nucleus and the cytoplasm"]
+  [source: PMID:34824277 "In human cells, NUDT2 localizes to both the nucleus and the cytoplasm"]
 - Non-canonical cap removal in vitro: FAD and dpCoA caps (not NAD); no FAD-cap change in KO cells.
-  [PMID:32432673 "Whereas Nudt2 possesses deFADding activity on FAD-capped RNAs in vitro (Figure 4), it does not hydrolyze NAD-capped RNA (Figure 1)."]
+  [source: PMID:32432673 "Whereas Nudt2 possesses deFADding activity on FAD-capped RNAs in vitro (Figure 4), it does not hydrolyze NAD-capped RNA (Figure 1)."]
   Ap4A-capped RNA is cleaved by NUDT2 and DXO.
-  [PMID:37934413 "A decapping enzyme screen identifies two enzymes cleaving Ap4 A-RNA,NUDT2 and DXO"]
+  [source: PMID:37934413 "A decapping enzyme screen identifies two enzymes cleaving Ap4 A-RNA,NUDT2 and DXO"]
 - Disease: biallelic loss-of-function variants cause IDDPN (ID +/- peripheral neuropathy);
   18 patients/10 families; variants lose activity; add-back of a decapping-defective
   enzyme implicates decapping loss in altered mRNA homeostasis.
-  [PMID:38141063 "add-back experiments using an Ap4A hydrolase defective in mRNA decapping highlighted loss of NUDT2 decapping as the activity implicated in altered mRNA homeostasis"]
-  [PMID:33058507 "A homozygous frameshift variant c.186delA (p.A63Qfs*3) in the NUDT2 gene"]
-  [PMID:38243213 "Bi-allelic loss of function variants in NUDT2 has recently been reported as a rare cause of intellectual disability (ID)."]
+  [source: PMID:38141063 "add-back experiments using an Ap4A hydrolase defective in mRNA decapping highlighted loss of NUDT2 decapping as the activity implicated in altered mRNA homeostasis"]
+  [source: PMID:33058507 "A homozygous frameshift variant c.186delA (p.A63Qfs*3) in the NUDT2 gene"]
+  [source: PMID:38243213 "Bi-allelic loss of function variants in NUDT2 has recently been reported as a rare cause of intellectual disability (ID)."]
 - Cancer: overexpressed in breast carcinoma, promotes proliferation; reported to bind Rag
   GTPases and promote mTORC1 lysosomal recruitment (single lab, abstract only).
-  [PMID:20533549 "NUDT2 promotes proliferation of breast carcinoma cells"]
-  [PMID:28089905 "NUDT2 binds to Rag GTPase and controls mTORC1 translocation to the lysosomal membrane."]
+  [source: PMID:20533549 "NUDT2 promotes proliferation of breast carcinoma cells"]
+  [source: PMID:28089905 "NUDT2 binds to Rag GTPase and controls mTORC1 translocation to the lysosomal membrane."]
 - PRPP pyrophosphatase: weak in vitro (kcat 0.057 s-1); not annotated in human GOA and not proposed.
-  [PMID:12370170 "the human diadenosine tetraphosphate hydrolase, and human DIPP-1"]
+  [source: PMID:12370170 "the human diadenosine tetraphosphate hydrolase, and human DIPP-1"]
 
 ## Curation decisions (consistent with genes/worm/ndx-4)
 
@@ -79,7 +79,7 @@ low-relevance secondary substrate [PMID:12370170], and that extracellular Ap4A h
 done by ecto-PDE/ENPP enzymes, not NUDT2.
 
 Additions used: human crystal structures (monomeric Nudix alpha-beta-alpha fold, E58 active site)
-[PMID:23384440 "Similar to the canonical Nudix fold, the human Ap4A hydrolase monomer shows the common αβα-sandwich architecture."].
+[source: PMID:23384440 "Similar to the canonical Nudix fold, the human Ap4A hydrolase monomer shows the common αβα-sandwich architecture."].
 
 Points treated with caution:
 - It calls NUDT2 an "m7G mRNA decapping" enzyme; the Brain abstract only says "mRNA decapping",

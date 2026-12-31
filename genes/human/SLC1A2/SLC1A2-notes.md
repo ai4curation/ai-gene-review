@@ -19,39 +19,29 @@ directly from the cached publications, the UniProt record, Reactome entries, and
   and 1 H+, countertransporting 1 K+ [file UniProt CC:FUNCTION, "Functions as a symporter that
   transports one amino acid molecule"; CATALYTIC ACTIVITY Rhea:70699/70851/71379].
 - KM ~18-97 µM for L-glutamate; also L-aspartate (KM 7 µM) and D-aspartate (KM 13-54 µM)
-  [PMID:7521911 "The affinities of the EAAT subtypes for L-glutamate were similar, with Km
-  determinations varying from 48 to 97 microM in the mammalian cell assay"; UniProt BIOPHYSICOCHEMICAL].
+  [source: PMID:7521911 "The affinities of the EAAT subtypes for L-glutamate were similar, with Km determinations varying from 48 to 97 microM in the mammalian cell assay"] (UniProt BIOPHYSICOCHEMICAL).
 - EAAT2 is distinguished from EAAT1/3 by potent inhibition by kainate and dihydrokainate
   [PMID:7521911].
 - Functional unit is a homotrimer of identical subunits, conserved from archaea/bacteria to human
-  [PMID:15265858 "assembled as trimers composed of three identical subunits"; PMID:15483603
-  "bowl-shaped trimer"; UniProt SUBUNIT "Homotrimer"].
+  [source: PMID:15265858 "assembled as trimers composed of three identical subunits"] [source: PMID:15483603 "bowl-shaped trimer"] [PMID:15483603, UniProt SUBUNIT; quoted from the paper, not in our copy: Homotrimer].
 - Carries a thermodynamically uncoupled anion (Cl-) conductance built into the transport pore —
-  genuine biophysical property but secondary to amino-acid transport [PMID:14506254 "a
-  stoichiometrically coupled transport of glutamate, Na+, K+, and H+, and a pore-mediated anion
-  conductance"; UniProt "Mediates Cl(-) flux that is not coupled to amino acid transport"]. Note
+  genuine biophysical property but secondary to amino-acid transport [source: PMID:14506254 "a stoichiometrically coupled transport of glutamate, Na+, K+, and H+, and a pore-mediated anion conductance"] [source: file:human/SLC1A2/SLC1A2-uniprot.txt "Mediates Cl(-) flux that is not coupled to amino acid transport"] (UniProt) (PMID:14506254). Note
   EAAT2 anion channels, unlike EAAT4, show no glutamate-modified voltage-dependent gating
-  [PMID:14506254 "EAAT4 but not EAAT2 anion channels displayed voltage-dependent gating"].
+  [source: PMID:14506254 "EAAT4 but not EAAT2 anion channels displayed voltage-dependent gating"].
 
 ## Biological role / localization
 - Dominant CNS glutamate transporter: highest expression, largest share of total glutamate uptake;
-  its loss raises extracellular glutamate to excitotoxic levels [PMID:21258616 "EAAT2 exhibits the
-  highest level of expression, is responsible for the largest proportion of total glutamate
-  transport and its functional inactivation raises extracellular glutamate to toxic levels"].
+  its loss raises extracellular glutamate to excitotoxic levels [source: PMID:21258616 "EAAT2 exhibits the highest level of expression, is responsible for the largest proportion of total glutamate transport and its functional inactivation raises extracellular glutamate to toxic levels"].
 - Chiefly astrocytic, perisynaptic: in human neocortex ~77% of EAAT2 immunoreactivity is in
   astrocytic processes, ~14% in axon terminals (a real but minority neuronal pool)
-  [PMID:21258616 "In both astrocytic processes and axon terminals, most EAAT2a is perisynaptic"].
+  [source: PMID:21258616 "In both astrocytic processes and axon terminals, most EAAT2a is perisynaptic"].
 - Expression largely restricted to brain, with lower expression elsewhere (e.g. perivenous
-  hepatocytes, pancreas) [PMID:7521911 "expression of EAAT2 was largely restricted to brain";
-  Reactome R-HSA-428015 "GLT1 is expressed mainly in the brain and is essential for terminating the
-  postsynaptic action of glutamate by rapidly removing released glutamate from the synaptic cleft"].
+  hepatocytes, pancreas) [source: PMID:7521911 "expression of EAAT2 was largely restricted to brain"] [PMID:7521911, Reactome R-HSA-428015; quoted from the paper, not in our copy: GLT1 is expressed mainly in the brain and is essential for terminating the postsynaptic action of glutamate by rapidly removing released glutamate from the synaptic cleft].
 - Associates with cholesterol-rich lipid raft/membrane microdomains of the plasma membrane;
-  raft association is lost in Alzheimer brain [PMID:20193040 "EAAT2 is associated with lipid raft
-  microdomains of the plasma membrane"]. Surface level is regulated by PKC-triggered,
+  raft association is lost in Alzheimer brain [source: PMID:20193040 "EAAT2 is associated with lipid raft microdomains of the plasma membrane"]. Surface level is regulated by PKC-triggered,
   flotillin-1-dependent endocytosis [PMID:21399631] and negatively by caveolin-1 [PMID:26690923].
 - Hepatic role: glutamate uptake into perivenous hepatocytes feeds glutamine synthesis; FXR
-  regulates this axis [PMID:21757002 "Glutamate is taken up by perivenous hepatocytes and is the
-  main source for the synthesis of glutamine, catalyzed by glutamine synthase (GS)"].
+  regulates this axis [source: PMID:21757002 "Glutamate is taken up by perivenous hepatocytes and is the main source for the synthesis of glutamine, catalyzed by glutamine synthase (GS)"].
 - Disease: autosomal-dominant developmental and epileptic encephalopathy 41 (DEE41), de novo
   variants G82R, L85P, P289R [UniProt DISEASE; PMID:27476654, PMID:28777935].
 

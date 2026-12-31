@@ -6,10 +6,10 @@ Also known as: Platelet-derived endothelial cell growth factor (PD-ECGF), Gliost
 ## Core biochemistry
 - EC 2.4.2.4. Catalyzes reversible phosphorolysis of thymidine (and 2'-deoxyuridine).
   Reaction (RHEA:16037): thymidine + phosphate <=> 2-deoxy-alpha-D-ribose 1-phosphate + thymine.
-  [file:human/TYMP/TYMP-uniprot.txt "Reaction=thymidine + phosphate = 2-deoxy-alpha-D-ribose 1-phosphate +"]
+  [source: file:human/TYMP/TYMP-uniprot.txt "Reaction=thymidine + phosphate = 2-deoxy-alpha-D-ribose 1-phosphate +"]
 - UniProt FUNCTION: "Catalyzes the reversible phosphorolysis of thymidine. The produced molecules are then
   utilized as carbon and energy sources or in the rescue of pyrimidine bases for nucleotide synthesis."
-- Homodimer; active form 90 kDa homodimer [PMID:1590793 "recombinant human PD-ECGF occurs as a 90 kDa homodimer"]
+- Homodimer; active form 90 kDa homodimer [source: PMID:1590793 "recombinant human PD-ECGF occurs as a 90 kDa homodimer"]
   and confirmed by X-ray crystallography [PMID:14725767, 16803458, 19555658 via UniProt SUBUNIT].
 - Cytosolic (IBA + Reactome TAS + UniProt).
 - Pathway (UniProt): Pyrimidine metabolism; dTMP biosynthesis via salvage pathway; dTMP from thymine: step 1/2.
@@ -18,7 +18,7 @@ Also known as: Platelet-derived endothelial cell growth factor (PD-ECGF), Gliost
 
 ## Discovery / moonlighting
 - PD-ECGF = TYMP: recombinant human PD-ECGF has TP activity; PD-ECGF stimulates angiogenesis in vivo
-  [PMID:1590793 "PD-ECGF has thymidine phosphorylase activity", "stimulates angiogenesis in vivo"].
+  [source: PMID:1590793 "PD-ECGF has thymidine phosphorylase activity"] [source: PMID:1590793 "stimulates angiogenesis in vivo"].
   UniProt FUNCTION also: "Has growth promoting activity on endothelial cells, angiogenic activity in vivo
   and chemotactic activity on endothelial cells in vitro." The angiogenic/growth-factor role is an
   extracellular moonlighting function (MoonDB/MoonProt curated). Treated as NON-CORE.
@@ -26,8 +26,7 @@ Also known as: Platelet-derived endothelial cell growth factor (PD-ECGF), Gliost
 ## Disease: MNGIE / MTDPS1
 - Loss-of-function TYMP mutations cause MNGIE (mitochondrial neurogastrointestinal encephalomyopathy),
   = mitochondrial DNA depletion syndrome 1 (MTDPS1, MIM:603041).
-  [PMID:9924029 "loss-of-function mutations in TP cause the disease"; TP activity <5% of controls in
-  MNGIE leukocytes; associated with multiple mtDNA deletions]. Mechanism: thymidine/deoxyuridine
+  [source: PMID:9924029 "loss-of-function mutations in TP cause the disease"] (TP activity <5% of controls in MNGIE leukocytes; associated with multiple mtDNA deletions). Mechanism: thymidine/deoxyuridine
   accumulation causes mitochondrial dNTP pool imbalance -> mtDNA instability/depletion.
   This grounds the core BP: by controlling systemic thymidine/deoxyuridine, TYMP protects the mtDNA pool.
 

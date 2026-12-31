@@ -34,55 +34,28 @@
 Fast skeletal troponin C is the calcium sensor of the thin filament in fast-twitch
 skeletal muscle fibres.
 
-- Troponin is TnC + TnI + TnT [PMID:15784741 "Structures of skeletal muscle troponin
-  composed of TnC (the sensor), TnI (the regulator), and TnT (the link to the muscle
-  thin filament) have been determined."].
+- Troponin is TnC + TnI + TnT [source: PMID:15784741 "Structures of skeletal muscle troponin composed of TnC (the sensor), TnI (the regulator), and TnT (the link to the muscle thin filament) have been determined."].
 - TnC is a thin-filament protein that triggers contraction when calcium is released
-  [PMID:8519752 "Troponin C (TnC) is an 18 kDa (162-residue) thin-filament
-  calcium-binding protein responsible for triggering muscle contraction upon the release
-  of calcium from the sarcoplasmic reticulum."].
-- Four divalent cation sites, in two classes [PMID:124731 "two high affinity Ca-2+
-  binding sites that also bind Mg-2+ competitively (Ca-2+-Mg-2+ sites); two sites with
-  lower affinity for Ca-2+ that do not bind Mg-2+ (Ca-2+-specific sites)"]. Activation
-  needs only the calcium-specific pair [PMID:124731 "full activation by Ca-2+ occurs only
-  upon binding of Ca-2+ to the two Ca-2+-specific binding sites in Tn but does not
-  require binding of Ca-2+ to the Ca-2+-Mg-2+ sites"]. In the sequence these are the
+  [source: PMID:8519752 "Troponin C (TnC) is an 18 kDa (162-residue) thin-filament calcium-binding protein responsible for triggering muscle contraction upon the release of calcium from the sarcoplasmic reticulum."].
+- Four divalent cation sites, in two classes [source: PMID:124731 "two high affinity Ca-2+ binding sites that also bind Mg-2+ competitively (Ca-2+-Mg-2+ sites); two sites with lower affinity for Ca-2+ that do not bind Mg-2+ (Ca-2+-specific sites)"]. Activation
+  needs only the calcium-specific pair [source: PMID:124731 "full activation by Ca-2+ occurs only upon binding of Ca-2+ to the two Ca-2+-specific binding sites in Tn but does not require binding of Ca-2+ to the Ca-2+-Mg-2+ sites"]. In the sequence these are the
   N-lobe loops 28-39 and 64-75 (regulatory) and the C-lobe loops 104-115 and 140-151
   (structural); see `TNNC2-bioinformatics/RESULTS.md`.
-- Site-directed test of the two classes in fibres [PMID:8626536 "the low affinity Ca2+
-  binding sites (I and II) in TnC are responsible for the Ca2+-dependent activation of
-  skeletal muscle contraction"]; the C-lobe sites hold the protein in the filament
-  [PMID:8626536 "site III appears to be the primary determinant for maintaining the
-  structural stability of TnC in the thin filament"].
-- Calcium opens a hydrophobic pocket in the N-lobe [PMID:8519752 "resulting in the
-  opening of a hydrophobic pocket presumably to present itself to its target protein
-  troponin I"], and the TnI switch helix binds there [PMID:15784741 "binds specifically,
-  together with the TnI switch helix, in a hydrophobic pocket of TnC upon activation by
-  Ca ions"]. The result is withdrawal of the TnI inhibitory segment from actin
-  [PMID:15784741 "Ca ions are thought to regulate contraction by controlling the
-  presentation to and withdrawal of the TnI inhibitory segment from the thin filament."].
+- Site-directed test of the two classes in fibres [source: PMID:8626536 "the low affinity Ca2+ binding sites (I and II) in TnC are responsible for the Ca2+-dependent activation of skeletal muscle contraction"]; the C-lobe sites hold the protein in the filament
+  [source: PMID:8626536 "site III appears to be the primary determinant for maintaining the structural stability of TnC in the thin filament"].
+- Calcium opens a hydrophobic pocket in the N-lobe [source: PMID:8519752 "resulting in the opening of a hydrophobic pocket presumably to present itself to its target protein troponin I"], and the TnI switch helix binds there [source: PMID:15784741 "binds specifically, together with the TnI switch helix, in a hydrophobic pocket of TnC upon activation by Ca ions"]. The result is withdrawal of the TnI inhibitory segment from actin
+  [source: PMID:15784741 "Ca ions are thought to regulate contraction by controlling the presentation to and withdrawal of the TnI inhibitory segment from the thin filament."].
 - In fibres, removing TnC lowers force and calcium sensitivity and adding it back
-  restores both [PMID:4056736 "Partial extraction of TnC resulted in reductions in
-  tension during maximal Ca activation and in a shift of the relative tension-pCa (i.e.,
-  -log[Ca2+]) relationship to lower pCa's."].
-- Expression: skeletal muscle only [PMID:3166492 "The fast skeletal muscle TnC gene
-  appears to be expressed exclusively in skeletal muscle."]; slow skeletal and cardiac
-  muscle use TNNC1 [PMID:3166492 "Only the slow TnC gene is expressed in human cardiac
-  ventricle."].
+  restores both [source: PMID:4056736 "Partial extraction of TnC resulted in reductions in tension during maximal Ca activation and in a shift of the relative tension-pCa (i.e., -log[Ca2+]) relationship to lower pCa's."].
+- Expression: skeletal muscle only [source: PMID:3166492 "The fast skeletal muscle TnC gene appears to be expressed exclusively in skeletal muscle."]; slow skeletal and cardiac
+  muscle use TNNC1 [source: PMID:3166492 "Only the slow TnC gene is expressed in human cardiac ventricle."].
 - Human protein differs from rabbit at one position in the 1976 protein sequence
-  [PMID:978749 "The only difference between rabbit skeletal muscle troponin C and the
-  major component of human skeletal troponin C was found at position 112: Ala (rabbit),
-  Pro (human)."], which is why transfer from the rabbit and chicken work is safe.
+  [source: PMID:978749 "The only difference between rabbit skeletal muscle troponin C and the major component of human skeletal troponin C was found at position 112: Ala (rabbit), Pro (human)."], which is why transfer from the rabbit and chicken work is safe.
 
 ### Human genetics and the direct functional evidence on the human protein
 
-- Dominant missense variants D34Y and M79I cause congenital myopathy 15 [PMID:33755597
-  "Patients present with a distinct, dominantly inherited congenital muscle disease."].
-- Measured in patient fibres and by protein exchange [PMID:33755597 "This pathomechanism
-  was further confirmed in experiments in which contractile dysfunction was evoked by
-  replacing TnC in myofibers from healthy control subjects with recombinant, mutant
-  TnC."] and [PMID:33755597 "the contractile dysfunction of myofibers from patients was
-  repaired by replacing endogenous, mutant TnC with recombinant, wild-type TnC"].
+- Dominant missense variants D34Y and M79I cause congenital myopathy 15 [source: PMID:33755597 "Patients present with a distinct, dominantly inherited congenital muscle disease."].
+- Measured in patient fibres and by protein exchange [source: PMID:33755597 "This pathomechanism was further confirmed in experiments in which contractile dysfunction was evoked by replacing TnC in myofibers from healthy control subjects with recombinant, mutant TnC."] and [source: PMID:33755597 "the contractile dysfunction of myofibers from patients was repaired by replacing endogenous, mutant TnC with recombinant, wild-type TnC"].
 - Full text of PMID:33755597 (read on the publisher site, not in the cache). In patient
   fast-twitch fibres the calcium concentration for half-maximal force rose by 2.59 uM
   (D34Y) and 1.35 uM (M79I) (Results text). The dismech partner session read Table 4,
@@ -97,9 +70,7 @@ skeletal muscle fibres.
 - Dominance differs by allele. Reconstituting patient fibres with a 50:50 mix of
   wild-type and mutant TnC gave about half of the full rescue for D34Y (dose-dependent)
   and no rescue for M79I (dominant-negative-like).
-- The molecular explanation is from simulation, not measurement [PMID:33755597 "Molecular
-  dynamics simulations suggested that the pathomechanisms by which the variants cause
-  muscle disease include disruption of the binding sites for Ca2+ and for troponin I."].
+- The molecular explanation is from simulation, not measurement [source: PMID:33755597 "Molecular dynamics simulations suggested that the pathomechanisms by which the variants cause muscle disease include disruption of the binding sites for Ca2+ and for troponin I."].
   No calcium affinity or TnI binding measurement on the mutant proteins is reported.
   My structural placement (see `TNNC2-bioinformatics/RESULTS.md`): Asp34 gives its
   backbone carbonyl to the site I calcium and its side chain hydrogen-bonds Thr70 in the
@@ -108,22 +79,14 @@ skeletal muscle fibres.
   site and is not in direct contact with the TnI switch segment. An earlier draft of
   these notes called Asp34 "a calcium ligand" without saying which atom; the partner
   session corrected that and the structure confirms the correction.
-- Recessive loss of function: one family, homozygous c.314+1G>C [PMID:40560134 "This
-  variant induces a splicing defect that leads to a complete loss of the TNNC2
-  physiological transcript."], with selective involvement of fast fibres [PMID:40560134
-  "A muscle biopsy was performed and revealed atrophied type II fibers along with type I
-  fibers hypertrophy on hematoxylin and eosin (HE) and ATPase staining."]. The parents
+- Recessive loss of function: one family, homozygous c.314+1G>C [source: PMID:40560134 "This variant induces a splicing defect that leads to a complete loss of the TNNC2 physiological transcript."], with selective involvement of fast fibres [source: PMID:40560134 "A muscle biopsy was performed and revealed atrophied type II fibers along with type I fibers hypertrophy on hematoxylin and eosin (HE) and ATPase staining."]. The parents
   are heterozygous and are not reported as affected, so loss of one copy is tolerated.
   The paper itself argues against haploinsufficiency from the normal maximal force. The
   dominant alleles act by incorporating a poorly responding sensor into the filament.
   Population data from the partner session's gnomAD v4 query (not re-run here): pLI
   0.0004, loss-of-function observed/expected 0.70 (0.46-1.09), c.314+1G>C seen once
   heterozygous, no homozygous loss-of-function genotype.
-- Pharmacology: fast skeletal troponin activators act on this protein [PMID:22344294
-  "CK-2017357 slows the rate of calcium release from troponin C and sensitizes muscle to
-  calcium"]; the human structure places the drug at the TnC-TnI interface [PMID:33703886
-  "tirasemtiv binds in a hydrophobic pocket between the regulatory domain of troponin C
-  and the switch region of troponin I"].
+- Pharmacology: fast skeletal troponin activators act on this protein [source: PMID:22344294 "CK-2017357 slows the rate of calcium release from troponin C and sensitizes muscle to calcium"]; the human structure places the drug at the TnC-TnI interface [source: PMID:33703886 "tirasemtiv binds in a hydrophobic pocket between the regulatory domain of troponin C and the switch region of troponin I"].
 
 ### Decisions on the GOA rows
 
@@ -213,15 +176,11 @@ skeletal muscle fibres.
 
 - The two fast-twitch MODIFY rows now quote the fibre typing: three sentences from the
   full text of PMID:33755597 as `supporting_text_fulltext` (the cache is abstract-only)
-  and one from the cached review [PMID:34502093 "Improvement might occur because of the
-  switch from predominantly fast-twitch (TNNC2-expressing) myofibers in muscles after
-  birth to a 50/50 distribution of slow- and fast-twitch myofibers at older age."].
+  and one from the cached review [source: PMID:34502093 "Improvement might occur because of the switch from predominantly fast-twitch (TNNC2-expressing) myofibers in muscles after birth to a 50/50 distribution of slow- and fast-twitch myofibers at older age."].
   PMID:3166492 is a tissue statement (skeletal muscle against heart), not a fibre-type
   statement, and is no longer cited for this.
 - The description no longer names reldesemtiv, for which no paper is cited here. The
-  activator site is at a subunit interface, not on isolated TnC [PMID:22344294
-  "suggesting the CK-2017357 binding site lies at an interface between two or more
-  troponin subunits"].
+  activator site is at a subunit interface, not on isolated TnC [source: PMID:22344294 "suggesting the CK-2017357 binding site lies at an interface between two or more troponin subunits"].
 - The two troponin I binding rows quote the UniProt INTERACTION lines that name TNNI3.
 - Family review: the SF57 `clade_node_id` was dropped (nothing can check it), and the
   notes record the tooling gap that keeps the pruning request out of

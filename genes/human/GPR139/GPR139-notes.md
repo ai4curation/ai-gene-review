@@ -25,36 +25,26 @@ been reported, and the picture changed substantially between 2015 and 2026.
 ### Expression — brain and pituitary only
 
 The cloning paper reports it is
-[PMID:15845401 "expressed almost exclusively in the brain"], specifically
+[source: PMID:15845401 "expressed almost exclusively in the brain"], specifically
 "abundantly expressed in the ventrolateral region of caudate putamen, the
 habenular nucleus, the zona incerta, and the medial mammillary nucleus".
 RNA-seq across human and rat tissues gave
-[PMID:26349500 "its exclusive expression in the brain and pituitary gland"],
+[source: PMID:26349500 "its exclusive expression in the brain and pituitary gland"],
 with protein "specific expression of the receptor in circumventricular regions
 of the habenula and septum in mice". It is co-expressed with DRD2
-[PMID:30971885 "in a majority of same cells within part of the dopaminergic
-mesolimbic pathways"] and is also present in hypothalamic POMC and AgRP neurons
-[PMID:36347339 "expressed in the hypothalamus and particularly in
-proopiomelanocortin and agouti-related peptide neurons of the mediobasal
-hypothalamus"].
+[source: PMID:30971885 "in a majority of same cells within part of the dopaminergic mesolimbic pathways"] and is also present in hypothalamic POMC and AgRP neurons
+[source: PMID:36347339 "expressed in the hypothalamus and particularly in proopiomelanocortin and agouti-related peptide neurons of the mediobasal hypothalamus"].
 
 ### Transduction — Gq/11 primary, broader coupling in vitro
 
 The cloning paper showed Gq coupling directly: overexpression
-[PMID:15845401 "activates serum response factor mediated transcription, which
-was completely inhibited by the Gq/11 selective inhibitor YM-254890, indicating
-the coupling of GPRg1 with Gq/11"]. The mouse receptor's signal was shown to be
-[PMID:16378626 "mediated by phospholipase C"]. Systematic reconstitution found
-[PMID:32576659 "GPR139 activates multiple heterotrimeric G proteins, including
-members of the Gq/11 and Gi/o families"], and in habenular neurons
-[PMID:32576659 "GPR139 signaling via Gq/11 is necessary and sufficient for
-counteracting MOR-mediated inhibition of neuronal firing"]. Cryo-EM structures
-were solved with both miniGs/q and Gi [PMID:34916631 "GPR139 activation triggers
-several G protein pathways of which Gq/11 is the primary"]. The most recent
+[source: PMID:15845401 "activates serum response factor mediated transcription, which was completely inhibited by the Gq/11 selective inhibitor YM-254890, indicating the coupling of GPRg1 with Gq/11"]. The mouse receptor's signal was shown to be
+[source: PMID:16378626 "mediated by phospholipase C"]. Systematic reconstitution found
+[source: PMID:32576659 "GPR139 activates multiple heterotrimeric G proteins, including members of the Gq/11 and Gi/o families"], and in habenular neurons
+[source: PMID:32576659 "GPR139 signaling via Gq/11 is necessary and sufficient for counteracting MOR-mediated inhibition of neuronal firing"]. Cryo-EM structures
+were solved with both miniGs/q and Gi [source: PMID:34916631 "GPR139 activation triggers several G protein pathways of which Gq/11 is the primary"]. The most recent
 systematic profiling reports
-[PMID:42619573 "broad coupling to multiple G protein families, including Gi/o,
-Gq/11 and G12/13, but not detectably to Gs/olf in standard G protein coupling
-assays"] plus a hidden Gs-driven cAMP rise; these are heterologous-cell results
+[source: PMID:42619573 "broad coupling to multiple G protein families, including Gi/o, Gq/11 and G12/13, but not detectably to Gs/olf in standard G protein coupling assays"] plus a hidden Gs-driven cAMP rise; these are heterologous-cell results
 and the authors note "translation to physiological systems remains to be
 established".
 
@@ -67,54 +57,35 @@ term beyond GO:0007200 is proposed.
 
 **(1) Aromatic L-amino acids.** Pharmacophore-driven testing of all 20
 proteinogenic amino acids found
-[PMID:24826842 "L-tryptophan and l-phenylalanine were found to have EC50 values
-of 220 and 320 μM, respectively, making them the first putative endogenous
-agonists for GPR139"]. Independently, and decisively, chromatography of tissue
+[source: PMID:24826842 "L-tryptophan and l-phenylalanine were found to have EC50 values of 220 and 320 μM, respectively, making them the first putative endogenous agonists for GPR139"]. Independently, and decisively, chromatography of tissue
 extracts showed
-[PMID:26349500 "two peaks of GPR139 activity, which corresponded to the elution
-peaks of L-Trp and L-Phe"], with potencies
-[PMID:26349500 "EC50 values in the 30- to 300-μM range, consistent with the
-physiologic concentrations of L-Trp and L-Phe in tissues"], and the radioligand
-[PMID:26349500 "could be specifically displaced by L-Trp and L-Phe"].
+[source: PMID:26349500 "two peaks of GPR139 activity, which corresponded to the elution peaks of L-Trp and L-Phe"], with potencies
+[source: PMID:26349500 "EC50 values in the 30- to 300-μM range, consistent with the physiologic concentrations of L-Trp and L-Phe in tissues"], and the radioligand
+[source: PMID:26349500 "could be specifically displaced by L-Trp and L-Phe"].
 
 **(2) Dynorphin peptides (2025).** A ~100-neuropeptide screen found
-[PMID:40701991 "orphan receptor GPR139 binds to and is activated by a series of
-dynorphin peptides"]. The construct was human: the paper states the cDNA
+[source: PMID:40701991 "orphan receptor GPR139 binds to and is activated by a series of dynorphin peptides"]. The construct was human: the paper states the cDNA
 "contained an N-terminal HA signal peptide (HASP), followed by an HA tag and
 human GPR139 (NM_001002911.4)". Binding is direct — radioligand competition
-showed [PMID:40701991 "all PDYN-derived peptides tested were able to compete
-with [3H]-JNJ-63533054 binding to the same extent"] — and functional:
-[PMID:40701991 "dynorphin A peptides were the most efficacious, exhibiting ~70%
-efficacy relative to reference agonist JNJ-63533054 and had potency in the
-micromolar range"]. Importantly this extends to native tissue:
-[PMID:40701991 "dynorphin release upon neuronal excitation is capable of
-activating GPR139 in endogenous circuits"]. The authors position it as
-[PMID:40701991 "a non-canonical dynorphin receptor as an essential component of
-the opioid system"], noting [PMID:40701991 "Unlike other opioid receptors,
-GPR139 couples to Gq/11 and avoids β-arrestin"]. The same assays found only
-[PMID:40701991 "modest binding of α-MSH and ACTH with no saturation to discern
-Ki values"].
+showed [source: PMID:40701991 "all PDYN-derived peptides tested were able to compete with [3H]-JNJ-63533054 binding to the same extent"] — and functional:
+[source: PMID:40701991 "dynorphin A peptides were the most efficacious, exhibiting ~70% efficacy relative to reference agonist JNJ-63533054 and had potency in the micromolar range"]. Importantly this extends to native tissue:
+[source: PMID:40701991 "dynorphin release upon neuronal excitation is capable of activating GPR139 in endogenous circuits"]. The authors position it as
+[source: PMID:40701991 "a non-canonical dynorphin receptor as an essential component of the opioid system"], noting [source: PMID:40701991 "Unlike other opioid receptors, GPR139 couples to Gq/11 and avoids β-arrestin"]. The same assays found only
+[source: PMID:40701991 "modest binding of α-MSH and ACTH with no saturation to discern Ki values"].
 
 **(3) Tryptamine (2026).** A trace amine derived from L-Trp:
-[PMID:42321470 "released TrpA binds to G-protein-coupled receptor 139 (GPR139)
-and enhances neuronal excitability in the hypothalamic preoptic area to promote
-sleep"], and [PMID:42321470 "TrpA-GPR139 signaling was necessary for homeostatic
-sleep rebound"].
+[source: PMID:42321470 "released TrpA binds to G-protein-coupled receptor 139 (GPR139) and enhances neuronal excitability in the hypothalamic preoptic area to promote sleep"], and [source: PMID:42321470 "TrpA-GPR139 signaling was necessary for homeostatic sleep rebound"].
 
 **The retracted claim — melanocortin peptides.** An earlier report that ACTH and
 α/β-MSH activate GPR139 was tested directly and did not hold:
-[PMID:29599718 "our findings do not support that GPR139 is activated by ACTH,
-α-MSH, and β-MSH at physiologically relevant concentration but we did unravel an
-in vitro interaction between GPR139 and the MCRs"]. In the GTPγS assay
-[PMID:29599718 "α-MSH, α-MSH1-9/α-MSH1-10, and β-MSH had no effect on
-[35S]GTPγS incorporation in cell membranes expressing GPR139 up to 30 μM"].
+[source: PMID:29599718 "our findings do not support that GPR139 is activated by ACTH, α-MSH, and β-MSH at physiologically relevant concentration but we did unravel an in vitro interaction between GPR139 and the MCRs"]. In the GTPγS assay
+[source: PMID:29599718 "α-MSH, α-MSH1-9/α-MSH1-10, and β-MSH had no effect on [35S]GTPγS incorporation in cell membranes expressing GPR139 up to 30 μM"].
 
 **This matters for the GOA rows.** The InterPro2GO mapping
 `IPR037486 → GO:0008188 neuropeptide receptor activity` and the mouse IDA for
 the same term both predate the dynorphin work. The mouse IDA (PMID:16378626,
 MGI) rests on a hedged, preliminary inference: the paper says only
-[PMID:16378626 "Preliminary results suggest that the cognate ligand is present
-in brain extracts and is, most likely, a small peptide"] — and that brain-extract
+[source: PMID:16378626 "Preliminary results suggest that the cognate ligand is present in brain extracts and is, most likely, a small peptide"] — and that brain-extract
 activity was later shown to be L-Trp/L-Phe, not a peptide (PMID:26349500). So
 the *original basis* for the neuropeptide-receptor annotation was wrong, yet the
 *claim itself* is now true for an entirely different ligand (dynorphin,
@@ -126,24 +97,14 @@ here.
 ### Physiology
 
 - **Anti-opioid.** Forward genetics in *C. elegans* identified
-  [PMID:31416932 "a conserved orphan receptor, GPR139, with anti-opioid
-  activity"]; it [PMID:31416932 "is coexpressed with MOR in opioid-sensitive
-  brain circuits, binds to MOR, and inhibits signaling to heterotrimeric guanine
-  nucleotide-binding proteins (G proteins)"], and
-  [PMID:31416932 "Deletion of GPR139 in mice enhanced opioid-induced inhibition
-  of neuronal firing to modulate morphine-induced analgesia, reward, and
-  withdrawal"].
-- **Sleep.** A selective agonist [PMID:32531213 "dose-dependently reduced
-  non-rapid eye movement (NREM) latency and increased NREM sleep duration
-  without altering rapid eye movement (REM) sleep"]; KO mice
-  [PMID:32531213 "spent less time in REM sleep compared to their wild type
-  littermates during the dark phase"]. Independently reinforced by the
+  [source: PMID:31416932 "a conserved orphan receptor, GPR139, with anti-opioid activity"]; it [source: PMID:31416932 "is coexpressed with MOR in opioid-sensitive brain circuits, binds to MOR, and inhibits signaling to heterotrimeric guanine nucleotide-binding proteins (G proteins)"], and
+  [source: PMID:31416932 "Deletion of GPR139 in mice enhanced opioid-induced inhibition of neuronal firing to modulate morphine-induced analgesia, reward, and withdrawal"].
+- **Sleep.** A selective agonist [source: PMID:32531213 "dose-dependently reduced non-rapid eye movement (NREM) latency and increased NREM sleep duration without altering rapid eye movement (REM) sleep"]; KO mice
+  [source: PMID:32531213 "spent less time in REM sleep compared to their wild type littermates during the dark phase"]. Independently reinforced by the
   tryptamine work (PMID:42321470).
 - **Energy balance.** Hypothalamic knockdown produced
-  [PMID:36347339 "an increase in body mass, a reduction in fasting blood glucose
-  levels, and an increase in insulin levels"]; agonist dosing
-  [PMID:43103604 "improved insulin sensitivity without significant changes in
-  cumulative food intake or body composition"].
+  [source: PMID:36347339 "an increase in body mass, a reduction in fasting blood glucose levels, and an increase in insulin levels"]; agonist dosing
+  [source: PMID:43103604 "improved insulin sensitivity without significant changes in cumulative food intake or body composition"].
 - **Drug target.** TAK-041 is in clinical development for negative symptoms of
   schizophrenia and for anhedonia in MDD (PMID:34260228 for the discovery).
 
@@ -510,8 +471,7 @@ plus ligand-dependent Gq/11 activation plus knockout validation, so IDA is the
 right code) and that `GO:0004985` is not disqualified by family or coupling,
 since the term is defined by ligand class and GO already applies it outside the
 OPR family. What it caught is that the term asserts responsiveness to opioids
-generally, while [file:human/GPR139/GPR139-hypotheses/function-hypothesis-go-0004985/openscientist.md
-"Every demonstrated GPR139 ligand is prodynorphin-derived."] — Leu-enkephalin
+generally, while [source: file:human/GPR139/GPR139-hypotheses/function-hypothesis-go-0004985/openscientist.md "Every demonstrated GPR139 ligand is prodynorphin-derived."] — Leu-enkephalin
 did not compete, and beta-endorphin, morphine and nociceptin were never tested.
 
 The row therefore now proposes `GO:0038048` dynorphin receptor activity, a
@@ -527,9 +487,7 @@ heavy-atom clash against 2.9-29.0% in four opioid peptide receptors, and find
 zero acidic residues in the GPR139 orthosteric shell where all six comparators
 carry the position 3.32 carboxylate that anchors the opioid message residue.
 If they hold they are a good argument that
-[file:human/GPR139/GPR139-hypotheses/function-hypothesis-go-0004985/openscientist.md
-"GPR139 therefore cannot recognise dynorphin the way OPRM1, OPRD1, OPRK1 and OPRL1
-do."], and so against propagating this annotation by ISS or IBA in either
+[source: file:human/GPR139/GPR139-hypotheses/function-hypothesis-go-0004985/openscientist.md "GPR139 therefore cannot recognise dynorphin the way OPRM1, OPRD1, OPRK1 and OPRL1 do."], and so against propagating this annotation by ISS or IBA in either
 direction. That is recorded in the row's reason as an argument, not asserted as
 a finding.
 
