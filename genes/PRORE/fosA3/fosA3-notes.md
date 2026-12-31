@@ -74,6 +74,8 @@ an annotation.
 ## Addendum: deep research
 
 A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
-was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
-retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
-and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.
+was not used when this review was finalised. Not retrofitting it was a coordinating decision about
+work already pushed, not a constraint from CLAUDE.md: CLAUDE.md says to "Generate missing research
+only", and this gene's research *is* missing, so the rule points toward generating it rather than
+against. That is why the backfill is a live follow-up and not a closed question. Recorded here so the
+gap is visible rather than silent.
