@@ -31,14 +31,14 @@
    - Wong et al. 2020 (`PMID:32583440`) generated CRISPR/Cas9 loss-of-function alleles/crispants of `gdnfa` and `gdnfb`, showing selective ~20% reductions in ventral diencephalic dopaminergic neuron clusters 8 and 13 (`GO:0021536` `diencephalon development` and `GO:1904338` `regulation of dopaminergic neuron differentiation`, 6 `IMP` rows each -> `KEEP_AS_NON_CORE`).
 
 5. **Propagated `PMID:12358785` Downstream Indirect Transcription/mRNA Artifacts**:
-   - UniProt `ISS` transferred `GO:0045944` (`positive regulation of transcription by RNA polymerase II`) and `GO:0048255` (`mRNA stabilization`) from human `P39905`, where both annotations stem from indirect `RET`-dependent upregulation of `TH` transcription and mRNA stability in neuroblastoma cells (`PMID:12358785`). Both are `REMOVE`d (`BAD_EXPERIMENTAL_SOURCE_ANNOTATION`).
+   - UniProt `ISS` transferred `GO:0045944` (`positive regulation of transcription by RNA polymerase II`) and `GO:0048255` (`mRNA stabilization`) from human `P39905`, where both annotations stem from indirect `RET`-dependent upregulation of `TH` transcription and mRNA stability in neuroblastoma cells (`PMID:12358785`). Both are `REMOVE`d (`BAD_EXPERIMENTAL_SOURCE_ANNOTATION`). *(Both are now `MARK_AS_OVER_ANNOTATED`; see the 2026-12-31 follow-up below.)*
 
 ## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
 
 Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
 
-- **GO:0045944 positive regulation of transcription by RNA polymerase II (ISS): REMOVE -> KEEP_AS_NON_CORE.** The previous reason, that a secreted ligand cannot regulate Pol II because it does not enter the nucleus, is not how GO annotates ligands: human TGFB1, BMP2 and VEGFA all carry GO:0045944 by IDA, and of 57 comparable ligand rows checked across this corpus 43 are kept. The donor evidence is directly about transcription [PMID:12358785 "GDNF significantly enhances the transcription rate of the TH gene as actinomycin D prevented the induction of TH mRNA and GDNF increased the activity of the TH promoter"]. Non-core: RET-dependent, one mammalian cell type, no zebrafish test. The CONFIRMED DELETE_ROW source defect was withdrawn and the propagation_review changed from SOURCE_BAD to NO_FAILURE_NON_CORE.
-- **GO:0048255 mRNA stabilization (ISS): REMOVE -> MARK_AS_OVER_ANNOTATED.** The effect is real but the authors call it weak [PMID:12358785 "GDNF exerts a relatively weak but significant effect on the stability of TH mRNA"], and it is a downstream consequence of receptor signalling. Treated as the rat Vegfa row is. Source defect withdrawn; propagation_review now SOURCE_WEAK_OR_INFERRED.
+- **GO:0045944 positive regulation of transcription by RNA polymerase II (ISS): REMOVE -> KEEP_AS_NON_CORE.** The previous reason, that a secreted ligand cannot regulate Pol II because it does not enter the nucleus, is not how GO annotates ligands: human TGFB1, BMP2 and VEGFA all carry GO:0045944 by IDA, and of 57 comparable ligand rows checked across this corpus 43 are kept. The donor evidence is directly about transcription [source: PMID:12358785 "GDNF significantly enhances the transcription rate of the TH gene as actinomycin D prevented the induction of TH mRNA and GDNF increased the activity of the TH promoter"]. Non-core: RET-dependent, one mammalian cell type, no zebrafish test. The CONFIRMED DELETE_ROW source defect was withdrawn and the propagation_review changed from SOURCE_BAD to NO_FAILURE_NON_CORE.
+- **GO:0048255 mRNA stabilization (ISS): REMOVE -> MARK_AS_OVER_ANNOTATED.** The effect is real but the authors call it weak [source: PMID:12358785 "GDNF exerts a relatively weak but significant effect on the stability of TH mRNA"], and it is a downstream consequence of receptor signalling. Treated as the rat Vegfa row is. Source defect withdrawn; propagation_review now SOURCE_WEAK_OR_INFERRED.
 - Upheld after checking: the GO:0004709 MAP3K IDA removal (the full text confirms a downstream MAPK/ERK luciferase reporter in MG87RET cells, and ZFIN made the same row on gfra1a and gdnfa on the same day), the derived GO:0000165 IEA, the four amniote ureteric-bud/metanephros ISS rows, GO:0060688, bare protein binding, and the two complex-assembly MARK rows.
 - Not acted on: PMID:28467503 would support GO:0043410 positive regulation of MAPK cascade, which GOA does not carry; left for a future review rather than proposed as NEW here.
 - Out of scope for this sweep: `genes/human/GDNF` removes the same two IDA rows with the same argument, from an abstract.
@@ -49,7 +49,7 @@ Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANN
 
 What I found that stands, and is now recorded on the rows:
 
-- The donor evidence really is about transcription and mRNA decay, not a curator misreading a signalling result [PMID:12358785 "GDNF significantly enhances the transcription rate of the TH gene as actinomycin D prevented the induction of TH mRNA and GDNF increased the activity of the TH promoter"].
+- The donor evidence really is about transcription and mRNA decay, not a curator misreading a signalling result [source: PMID:12358785 "GDNF significantly enhances the transcription rate of the TH gene as actinomycin D prevented the induction of TH mRNA and GDNF increased the activity of the TH promoter"].
 - The argument that a secreted ligand cannot carry such a term proves too much. QuickGO, queried per term id: human TGFB1 (P01137) has 3 `GO:0045944` rows, BMP2 (P12643) 7 and VEGFA (P15692) 4 — 14 rows between them, almost all `involved_in` with IDA, IMP or IGI from independent papers. GO's convention for secreted ligands is `involved_in`, not a qualifier distinction.
 
 What removes the rows anyway is this project's participation test: positive regulation of Pol II transcription is work done by the transcription machinery and the factors acting on it, and stabilising an mRNA is work done by the proteins that bind the transcript. GDNF does neither; its activity is receptor binding, and the rest is downstream. CLAUDE.md is explicit that a positive comparator result "never establish[es] that your gene does the work" and that the participation test governs. A 13-gene sweep is also the wrong place to overturn a family-level scoping decision covering every member.
@@ -63,3 +63,33 @@ What removes the rows anyway is this project's participation test: positive regu
 ### Follow-up: the `acts_upstream_of*` ruling (2026-12-28)
 
 - The `GO:0045944` and `GO:0048255` reasons offered `acts_upstream_of_positive_effect` as the representation for GDNF's downstream transcriptional effect. `CLAUDE.md` on `main` now carries the maintainer ruling *Ignore the `acts_upstream_of*` qualifiers: judge the term* (2026-12-28, lines 338-353): the qualifier never decides an action, so the same term carried with that qualifier would be removed identically and naming it points at a row this review would also remove. Both reasons now name only the GO-CAM causal chain, which is a genuinely different representation. Worth recording how this was missed: the branch's own `CLAUDE.md` predates the ruling, so grepping the working tree returned nothing. Check `origin/main` for a project rule, not the checkout.
+
+### Follow-up: the participation test (2026-12-31)
+
+**Both rows move `REMOVE` -> `MARK_AS_OVER_ANNOTATED`.** `CLAUDE.md` on `main` now writes the
+participation test down inside the 2026-12-28 qualifier ruling (test added 2026-12-30, merged in
+#11112, i.e. after PR #10439), and it lists what the test may conclude: keep the row if the gene
+product performs a step or forms a structure a step needs, keep it as non-core if it supplies a
+cofactor or carrier the process recycles, `MARK_AS_OVER_ANNOTATED` if it supplies a precursor the
+process consumes, and `MODIFY` to the matching "regulation of" term if it only regulates the
+process -- `MARK_AS_OVER_ANNOTATED` where GO has no such term. `REMOVE` is not among them, and the
+enum reserves it for a claim unlikely to be correct, which these are not.
+
+- The participation reading itself is unchanged and is what both rows now rest on: Pol II
+  transcription is work done by the transcription machinery, stabilising a transcript is work done
+  by the protein that binds it, and Gdnf's activity is receptor binding.
+- Neither row has a regulation-of term to move to. `GO:0045944` is already one, and the only such
+  term above `GO:0048255` is its own parent `GO:0043488` (regulation of mRNA stability), so a
+  `MODIFY` there would relocate the same misattribution one level up rather than name what Gdnf
+  does. That is exactly the case the rule sends to `MARK_AS_OVER_ANNOTATED`.
+- `MARK_AS_OVER_ANNOTATED` is non-retaining, so the `PTHR12173` `NOT_APPLICABLE` scoping is still
+  honoured -- the family/gene cross-check reports 0 conflicts. The relabels withdrawn on 2026-12-29
+  are not being reinstated: `KEEP_AS_NON_CORE` would retain the term and would conflict.
+- The source defects soften from `CONFIRMED` / `DELETE_ROW` to `PROBABLE` / `CHECK`, and
+  `propagation_review.root_cause` from `SOURCE_BAD` to `TERM_SCOPING_PROBLEM`. The donor
+  measurements are sound and GO's practice supports the rows, so the upstream message asks the
+  resource to review whether the term belongs on a ligand -- naming the participation reading and
+  the family scoping -- instead of asserting an error. The open question for the family review,
+  above, is unaffected and still stands.
+- The sibling `IDA` rows on human `GDNF` move the same way in the same change, so the two species
+  do not carry opposite verdicts on one claim.
