@@ -21,7 +21,14 @@ def main():
     with (Path(__file__).resolve().parents[1] / "PP_5359-uniprot.txt").open() as f:
         target = SwissProt.read(f)
     assert donor.accessions[0] == "P33030" and donor.annotation_update[1] == 169
-    assert target.accessions[0] == "Q88C24"
+    assert target.accessions[0] == "Q88C24" and target.annotation_update[1] == 92
+    for record in (donor, target):
+        signatures = {(xref[0], xref[1]) for xref in record.cross_references}
+        assert {("PANTHER", "PTHR13748:SF46"), ("InterPro", "IPR051316")} <= signatures
+    print("Both UniProt records carry PTHR13748:SF46 and IPR051316.")
+    feature_types = {feature.type for feature in target.features}
+    assert feature_types.isdisjoint({"SIGNAL", "TRANSMEM"})
+    print("Q88C24 has no annotated SIGNAL or TRANSMEM feature in entry version 92.")
     aligner = Align.PairwiseAligner(mode="global")
     aligner.substitution_matrix = substitution_matrices.load("BLOSUM62")
     aligner.open_gap_score = -10
