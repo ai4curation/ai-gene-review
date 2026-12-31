@@ -1777,6 +1777,25 @@ def test_a_stray_anchor_position_is_reported_once_by_the_residue_check():
             if r.accession == "UniProtKB:BOTH01"] == []
 
 
+def test_one_stray_entry_does_not_suppress_its_control_s_valid_entries():
+    """The stray arm drops the entry, not the control.
+
+    The all-stray case above would also pass a guard that returned early on any
+    stray entry, so this pins the half that tells the two apart: the valid entry
+    is still placed, and only it.
+    """
+    mixed = {"id": "UniProtKB:BOTH01", "site_residues": [
+        _entry(SITE_H + 1, SITE_H + OFFSET, "H"),   # names no site position
+        _entry(SITE_C, SITE_C + OFFSET, "C"),       # sound
+    ]}
+    review = _pair_review([mixed], [LOSTC_SHORT])
+    placed = [r for r in _correspondence(review)
+              if r.accession == "UniProtKB:BOTH01"]
+    assert [(r.position, r.outcome) for r in placed] == [
+        (SITE_C + OFFSET, Outcome.PASS)
+    ]
+
+
 @pytest.mark.parametrize("entry,placeable", [
     ({"anchor_position": SITE_H, "control_residue": "H"}, False),       # no position
     ({"anchor_position": SITE_H, "position": SITE_H + OFFSET}, True),   # no residue
