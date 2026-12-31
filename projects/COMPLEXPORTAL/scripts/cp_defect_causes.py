@@ -6,7 +6,8 @@ Counts `review.source_defects` entries whose `resource` is COMPLEX_PORTAL, by
 A defect is counted once per declaration in the YAML. A few reviews share one
 declaration between several annotation rows through a YAML anchor, so the count
 of (row, defect) pairs is higher than the count of declarations; both are
-reported, with the files where they differ. A grep for the literal
+reported, together with the number of annotation rows that carry at least one
+(lower than the pair count where one row carries two defects). A grep for the literal
 `resource: COMPLEX_PORTAL` line matches declarations, so it agrees with the
 first number and not the second.
 
@@ -24,7 +25,7 @@ RESOURCE = "COMPLEX_PORTAL"
 def census():
     causes, types = collections.Counter(), collections.Counter()
     declarations = pairs = 0
-    files, shared = set(), []
+    files, rows, shared = set(), 0, []
     for path in sorted(glob.glob("genes/*/*/*-ai-review.yaml")):
         # Cheap text pre-filter: parsing every review is slow, and a file without
         # the string cannot hold the defect. The parse below is still what counts.
@@ -32,31 +33,38 @@ def census():
             if RESOURCE not in handle.read():
                 continue
         try:
-            doc = yaml.safe_load(open(path)) or {}
+            with open(path) as handle:
+                doc = yaml.safe_load(handle) or {}
         except yaml.YAMLError as exc:
             print(f"  unparseable: {path}: {exc}")
             continue
         seen = collections.Counter()
         for row in doc.get("existing_annotations") or []:
+            on_this_row = 0
             for defect in (row.get("review") or {}).get("source_defects") or []:
                 if defect.get("resource") != RESOURCE:
                     continue
                 pairs += 1
+                on_this_row += 1
                 files.add(path)
                 seen[id(defect)] += 1
                 if seen[id(defect)] == 1:
                     declarations += 1
-                    causes[defect.get("cause", "(none given)")] += 1
+                    causes[defect.get("cause") or "(none given)"] += 1
                     types[defect.get("defect_type")] += 1
+            rows += 1 if on_this_row else 0
         for count in seen.values():
             if count > 1:
                 shared.append((path, count))
-    return causes, types, declarations, pairs, sorted(files), shared
+    return causes, types, declarations, pairs, rows, sorted(files), shared
 
 
 def main():
-    causes, types, declarations, pairs, files, shared = census()
-    print(f"{declarations} declarations in {len(files)} reviews, on {pairs} (row, defect) pairs")
+    causes, types, declarations, pairs, rows, files, shared = census()
+    print(
+        f"{declarations} declarations in {len(files)} reviews, "
+        f"on {rows} annotation rows, making {pairs} (row, defect) pairs"
+    )
     for label, counter in (("cause", causes), ("defect_type", types)):
         print(f"\nby {label}:")
         for key, count in counter.most_common():

@@ -201,8 +201,8 @@ two rows above use `OTHER` on that reasoning, which is defensible but is not obv
 
 This is a vocabulary decision, not a per-row one, and it should be settled before the audit in the
 plan below produces CP defects in bulk: either rule that `OVER_PROPAGATION` covers a complex's term
-emitted to each subunit, or add a value for it. Whichever way it goes, the rows above and the 19
-other `OTHER` defects should be repointed to it in a content pass, together with any `explanation`
+emitted to each subunit, or add a value for it. Whichever way it goes, the two rows above and the
+18 other `OTHER` defects should be repointed to it in a content pass, together with any `explanation`
 that asserts the vocabulary has no value for this mechanism: that text is shipped to Complex Portal
 by the exporter, and the two rows above still carry it.
 
