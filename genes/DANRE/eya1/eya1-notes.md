@@ -22,7 +22,7 @@ screen) and adenohypophysis-less (aal).
 ## Protein
 
 - UniProt places Q9W6E8 in the EYA family of the HAD-like hydrolase superfamily
-  ["Belongs to the HAD-like hydrolase superfamily. EYA family."], with PIRSR active-site
+  [source: file:DANRE/eya1/eya1-uniprot.txt "Belongs to the HAD-like hydrolase superfamily. EYA family."], with PIRSR active-site
   nucleophile at D345 and proton donor at D347 and Mg2+-binding residues D345, D347, D573.
   The C-terminal Eya domain is InterPro IPR006545 / NCBIfam TIGR01658; PANTHER PTHR10190:SF11
   (EYES ABSENT HOMOLOG 1). The N-terminal ~340 residues are largely disordered (MobiDB-lite).

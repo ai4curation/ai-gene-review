@@ -7,7 +7,7 @@
 ## Function
 - ATP-independent small HSP (holdase-type chaperone). Identified as MKBP, binds and activates myotonic dystrophy protein kinase (DMPK) and protects it from heat-induced inactivation.
   [source: PMID:9490724 "In vitro, MKBP enhances the kinase activity of DMPK and protects it from heat-induced inactivation."]
-  [UniProt FUNCTION "May regulate the kinase DMPK." SUBUNIT "Interacts with DMPK; may enhance its kinase activity."]
+  [source: file:human/HSPB2/HSPB2-uniprot.txt "May regulate the kinase DMPK."] (UniProt FUNCTION) [source: file:human/HSPB2/HSPB2-uniprot.txt "Interacts with DMPK; may enhance its kinase activity."] (SUBUNIT)
 - Forms its own oligomeric complex in muscle cytosol, separate from the alphaB-crystallin/HSP27 complex; not heat-inducible but redistributes to insoluble fraction under stress.
   [source: PMID:9490724 "In muscle cytosol, MKBP exists as an oligomeric complex separate from the complex formed by alphaB-crystallin and HSP27."] [source: PMID:9490724 "The expression of MKBP is not induced by heat shock"]
 - Localizes to the Z-membrane of myofibrils and the neuromuscular junction (where DMPK concentrates).

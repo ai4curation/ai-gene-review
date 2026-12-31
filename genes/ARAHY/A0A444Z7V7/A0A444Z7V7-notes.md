@@ -23,7 +23,7 @@ No ProtNLM2 files or prediction-evidence folders were opened for this review.
 - [source: PMID:11156607 "KOJAK encodes a cellulose synthase-like protein, AtCSLD3"]: the gene is needed
   for root hairs, which rupture at the tip in the mutant. The GFP fusion was seen in the ER.
 - [source: PMID:21765420 "eYFP-CSLD3 proteins, but not CESA cellulose synthases, localize to a polarized plasma-membrane domain in root hairs"],
-  and ["CSLD3 represents a distinct (1→4)-β-glucan synthase activity in apical plasma membranes"].
+  and [source: PMID:21765420 "CSLD3 represents a distinct (1→4)-β-glucan synthase activity in apical plasma membranes"].
 - [source: PMID:32169960 "CSLD3 is a UDP-glucose-dependent β-1,4-glucan synthase"]: shown by
   reconstitution. Abstract only.
 - [source: PMID:21904114 "CSLD2, CSLD3 and CSLD5 are involved in mannan synthesis"] and PMID:21471331:

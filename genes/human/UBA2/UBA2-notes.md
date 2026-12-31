@@ -22,9 +22,7 @@ the machinery for both:
   adenylation pocket and the SUMO adenylate" [PMID:20164921]. Reactome states the same
   [source: Reactome:R-HSA-2990833 "The UBA2:SAE1 complex catalyzes the formation of a thioester bond between SUMO1 and cysteine-173 of UBA2"].
 - Handoff to the E2. An interface on the UBA2 Cys domain binds UBE2I and brings the two
-  catalytic cysteines together [source: PMID:17643372 "places the two catalytic Cys residues of the two enzymes in close proximity"], and mutating it impairs transfer ["Site-directed
-  mutagenesis and enzymatic assays indicate that the interaction is fundamentally
-  important for the transfer of SUMO from E1 to E2."].
+  catalytic cysteines together [source: PMID:17643372 "places the two catalytic Cys residues of the two enzymes in close proximity"], and mutating it impairs transfer [source: PMID:17643372 "Site-directed mutagenesis and enzymatic assays indicate that the interaction is fundamentally important for the transfer of SUMO from E1 to E2."].
 
 ## enables vs contributes_to (companion decision to the SAE1 review)
 

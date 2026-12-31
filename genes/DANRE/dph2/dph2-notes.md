@@ -18,7 +18,7 @@ The Dph1-Dph2 heterodimer is a noncanonical radical SAM enzyme. In archaea, the 
 
 The catalytic mechanism involves the [4Fe-4S] cluster in Dph1 (not Dph2) attacking the gamma-carbon of methionine in SAM, generating an organometallic ACP-[4Fe-4S] intermediate and 5'-methylthioadenosine (MTA). In the presence of eEF2, homolytic cleavage of the Fe-C bond releases the ACP radical, which reacts with the target histidine "organometallic and radical intermediates reveal mechanism of diphthamide biosynthesis" (PMID:29590073).
 
-Dph2 binds its own [4Fe-4S] cluster (at Cys89, Cys110, Cys341 in zebrafish, by similarity to yeast P32461). The Dph2 cluster does not perform the radical chemistry but instead facilitates the reduction of the catalytic [4Fe-4S] cluster in Dph1 [UniProt A4QN59, "Facilitates the reduction of the catalytic iron-sulfur cluster found in the dph1 subunit"].
+Dph2 binds its own [4Fe-4S] cluster (at Cys89, Cys110, Cys341 in zebrafish, by similarity to yeast P32461). The Dph2 cluster does not perform the radical chemistry but instead facilitates the reduction of the catalytic [4Fe-4S] cluster in Dph1 [source: file:DANRE/dph2/dph2-uniprot.txt "Facilitates the reduction of the catalytic iron-sulfur cluster found in the dph1 subunit"] (UniProt A4QN59).
 
 Dph3 (also known as KTI11) serves as the physiological electron donor for the Dph1-Dph2 complex, reducing the iron-sulfur cluster required for catalysis "Dph3 is an electron donor for Dph1-Dph2 in the first step of eukaryotic diphthamide biosynthesis" (PMID:24422557). Under aerobic conditions, Dph3 also donates an iron atom to convert a degraded [3Fe-4S] cluster back to a functional [4Fe-4S] cluster in the Dph1-Dph2 complex "Dph3 Enables Aerobic Diphthamide Biosynthesis by Donating One Iron Atom to Transform a [3Fe-4S] to a [4Fe-4S] Cluster in Dph1-Dph2" (PMID:34154323).
 
@@ -61,8 +61,7 @@ blocks had empty `reason` fields and leaned on deep-research quotes.
   **kept deliberately** and the qualifier argument is now stated in both reasons. The ISS row
   carries `contributes_to` and is ACCEPTed; the InterPro IEA row asserts `enables` and is
   MARK_AS_OVER_ANNOTATED. The biology behind the distinction: dph2's own cluster is not the
-  catalytic one [UniProt "Facilitates the reduction of the catalytic iron-sulfur cluster found
-  in the dph1 subunit (By similarity)."], and the enzyme is the heterodimer [source: PMID:29590073 "The enzyme that performs this reaction is a Dph2 ... homodimer in archaea ... or a Dph1-Dph2 heterodimer in eukaryotes"] [source: PMID:24422557 "suggesting that Dph1 and Dph2 form a heterodimer."]. The remaining validator warning is therefore expected.
+  catalytic one [source: file:DANRE/dph2/dph2-uniprot.txt "Facilitates the reduction of the catalytic iron-sulfur cluster found in the dph1 subunit (By similarity)."] (UniProt), and the enzyme is the heterodimer [source: PMID:29590073 "The enzyme that performs this reaction is a Dph2 ... homodimer in archaea ... or a Dph1-Dph2 heterodimer in eukaryotes"] [source: PMID:24422557 "suggesting that Dph1 and Dph2 form a heterodimer."]. The remaining validator warning is therefore expected.
 - Wrote reasons for every row (they were empty on the IBA, both other GO:0017183 rows,
   GO:0120513 and GO:0051539) and replaced deep-research paraphrases of UniProt with the
   UniProt FUNCTION/COFACTOR/SUBUNIT lines and primary quotes [source: PMID:20559380 "A crystal structure of reconstituted PhDph2 along with UV-Vis, EPR, and Mössbauer spectroscopies confirmed the presence of a [4Fe-4S] cluster."].

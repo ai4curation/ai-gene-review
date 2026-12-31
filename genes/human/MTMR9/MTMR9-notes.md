@@ -41,7 +41,7 @@ Scope: re-examined all 76 GOA rows, the description and core functions. No ProtN
 Q96QG7 is the canonical reviewed UniProt entry for human MTMR9 (549 aa), not a fragment or alternative gene model. Isoform 2 (Q96QG7-2, VSP_056209) lacks residues 1-85, most of the PH-GRAM domain (4-99). No annotation in GOA is isoform-specific.
 
 ### Catalytic status (new analysis)
-`MTMR9-bioinformatics/catalytic_motif_rereview.py` → `RESULTS-rereview.md`: the HCX5R loop at 332-340 reads HGTEGTDST in human and mouse MTMR9, where the active partners MTMR6/7/8 have HCSDGWDRT. Both the catalytic Cys (G333) and Arg (S339) are lost [source: file:human/MTMR9/MTMR9-bioinformatics/RESULTS-rereview.md "MTMR9 lacks both the catalytic cysteine and the catalytic arginine"]. UniProt states the same thing [UniProt CAUTION "lacks the conserved active site cysteine residue at position 333"].
+`MTMR9-bioinformatics/catalytic_motif_rereview.py` → `RESULTS-rereview.md`: the HCX5R loop at 332-340 reads HGTEGTDST in human and mouse MTMR9, where the active partners MTMR6/7/8 have HCSDGWDRT. Both the catalytic Cys (G333) and Arg (S339) are lost [source: file:human/MTMR9/MTMR9-bioinformatics/RESULTS-rereview.md "MTMR9 lacks both the catalytic cysteine and the catalytic arginine"]. UniProt states the same thing [source: file:human/MTMR9/MTMR9-uniprot.txt "lacks the conserved active site cysteine residue at position 333"] (UniProt CAUTION).
 
 ### Evolutionary grounding (PAINT, PTHR10807)
 - MTMR9 is in subfamily PTHR10807:SF56 (MYOTUBULARIN-RELATED PROTEIN 9) together with mouse Mtmr9 (Q9Z2D0).

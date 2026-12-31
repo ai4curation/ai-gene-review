@@ -5,7 +5,7 @@
 - **PANTHER 19.0 Placement**: `PANTHER:PTHR11910:SF1` (*ATP SYNTHASE SUBUNIT O, MITOCHONDRIAL*), leaf `PTN000226867` under Eukaryota speciation node `PTN000226815`.
 - **Maturation & Domain Architecture**:
   - Precursor residues `1–17` (`MFNRVFTRSFASSLRAA`) form the cleaved N-terminal mitochondrial matrix targeting peptide; mature subunit 5 / OSCP spans residues `18–212` (195 aa) (`UniProtKB:P09457` [source: file:yeast/ATP5/ATP5-uniprot.txt "TRANSIT 1..17"]).
-  - **N-terminal six-helix bundle** (conserving `Tyr36` in `YATAL` and `Arg114` in `ENNRLGC`) sits atop the F1 crown and binds the N-terminal helices of the three F1 `alpha` (`Atp1`) subunits (`PMID:29650704` ["The OSCP subunit anchors the stator at the top of F1."]; `PMID:18722382`).
+  - **N-terminal six-helix bundle** (conserving `Tyr36` in `YATAL` and `Arg114` in `ENNRLGC`) sits atop the F1 crown and binds the N-terminal helices of the three F1 `alpha` (`Atp1`) subunits (`PMID:29650704` [source: PMID:29650704 "The OSCP subunit anchors the stator at the top of F1."]; `PMID:18722382`).
   - **C-terminal beta-sheet/two-helix peripheral-stalk module** (conserving `Gly183` in `KGGLIVEL`, `Asp194`, and `Ser196` in `KTVDLSIS`) docks onto stator subunits `b` (`Atp4`), `d` (`Atp7`), and `h`/`F6` (`Atp14`) (`PMID:29650704`).
 - **Nomenclature Note**: Yeast mitochondrial Complex V also contains central-stalk rotor subunit `delta` encoded by `ATP16` (`PANTHER:PTHR13822`, orthologous to human `ATP5F1D` and bacterial `atpC`/epsilon), whereas `ATP5` encodes peripheral-stalk stator subunit 5 / OSCP (`PANTHER:PTHR11910`, orthologous to human `ATP5PO` and bacterial `atpH`/delta).
 

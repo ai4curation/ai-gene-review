@@ -52,7 +52,7 @@ mutants, or recombinant S. pombe protein), except where noted.
 ### In vitro translation (rabbit reticulocyte lysate — heterologous)
 
 - Purified SNOR represses reporter synthesis in RRL; triple mutant does not [source: PMID:42129552 "The addition of purified SNOR to the RRL reaction significantly reduced levels of Flag reporter compared with the bovine serum albumin (BSA) control"].
-- Interpretation: occupying the PTC/P-site region of a heterologous ribosome is expected to block translation; the authors explicitly argue SNOR is not a canonical hibernation factor [abstract: "Rather than acting as a canonical hibernation factor, SNOR licenses dormant ribosomes for rapid translational restart"]. I do not annotate translation repressor activity or ribosome hibernation from this heterologous assay.
+- Interpretation: occupying the PTC/P-site region of a heterologous ribosome is expected to block translation; the authors explicitly argue SNOR is not a canonical hibernation factor [source: PMID:42129552 "Rather than acting as a canonical hibernation factor, SNOR licenses dormant ribosomes for rapid translational restart"] (abstract). I do not annotate translation repressor activity or ribosome hibernation from this heterologous assay.
 
 ### In vivo function (rtc3Δ::ura4+ and knock-in point mutants at the endogenous locus)
 

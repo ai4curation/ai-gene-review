@@ -1,6 +1,6 @@
 # Poplar ndhG
 
-The poplar chloroplast encodes NdhG (Poptr_cp082, UniProt A4GYW9). Its curated location is a homology assignment to the chloroplast thylakoid membrane. [UniProt A4GYW9, SUBCELLULAR LOCATION, "Plastid, chloroplast thylakoid membrane"](https://www.uniprot.org/uniprotkb/A4GYW9/entry)
+The poplar chloroplast encodes NdhG (Poptr_cp082, UniProt A4GYW9). Its curated location is a homology assignment to the chloroplast thylakoid membrane. [source: file:POPTR/ndhG/ndhG-uniprot.txt "Plastid, chloroplast thylakoid membrane"] ([UniProt A4GYW9](https://www.uniprot.org/uniprotkb/A4GYW9/entry), SUBCELLULAR LOCATION)
 
 **Electron donor and acceptor.** The Arabidopsis CRR31 experiment measured ferredoxin-dependent reduction of plastoquinone by chloroplast NDH. It identifies the donor and acceptor for the complex. [source: PMID:21505067 "CRR31 was essential for the efficient operation of Fd-dependent plastoquinone reduction in vitro."]
 

@@ -94,7 +94,7 @@ P-loop NTPase fold with ATP contacts at 188, 190–193, 228, 378, 389 and Mg2+ a
    measured: its only rad51 data are a negative result
    [source: PMID:25822194 "RAD51-null cells have unaffected Y' recombination, and deletion of RAD52 modestly reduces such recombination"],
    and the Type I statement in the paper is a citation to earlier work
-   ["it is generally believed that Rad51 and Rad50 are required for the formation of Type I and Type II survivors respectively"].
+   [source: PMID:25822194 "it is generally believed that Rad51 and Rad50 are required for the formation of Type I and Type II survivors respectively"].
    Kept as non-core (the claim stands on other literature) with a `source_defects` CHECK
    asking SGD to re-point the reference.
 4. **GO:0140664 "ATP-dependent DNA damage sensor activity" (IEA, InterPro IPR020588).**

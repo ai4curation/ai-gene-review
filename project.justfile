@@ -1825,7 +1825,7 @@ validate-changed *files:
 
 # Check every supporting_text quote outside gene reviews against its source
 # (modules, family reviews, GO-CAM reviews, rules, projects, evidence files), and every
-# [source: ID "exact words"] marker in project pages; see
+# [source: ID "exact words"] marker in the markdown we write; see
 # ai_gene_review.validation.quote_check. Every failure is an error. Pass files to narrow it.
 # Example: just validate-quotes
 #          just validate-quotes modules/notch_signaling.yaml

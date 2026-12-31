@@ -11,8 +11,8 @@ UniProt Q86YB8. ER oxidoreductin-1 beta; FAD-dependent sulfhydryl oxidase (EC 1.
 
 ## Tissue / biology
 - Enriched in professional secretory tissues, esp pancreas (islets of Langerhans), digestive tract, stomach chief cells.
-  - [file "In the pancreas, expressed in islets of Langerhans"]
-- May function in oxidative proinsulin folding -> glucose homeostasis: [file "May be involved in oxidative proinsulin folding in pancreatic cells, hence may play a role in glucose homeostasis."]
+  - [source: file:human/ERO1B/ERO1B-uniprot.txt "In the pancreas, expressed in islets of Langerhans"]
+- May function in oxidative proinsulin folding -> glucose homeostasis: [source: file:human/ERO1B/ERO1B-uniprot.txt "May be involved in oxidative proinsulin folding in pancreatic cells, hence may play a role in glucose homeostasis."]
 - Induced by UPR: [source: PMID:10818100 "only ERO1-Lbeta transcripts are induced in the course of the unfolded protein response"]
 - Primarily ER-localized: [source: PMID:10818100 "the products of the ERO1-Lbeta gene are primarily localized in the ER of mammalian cells"]
 - Homodimer (disulfide-linked); heterodimer with ERO1A.

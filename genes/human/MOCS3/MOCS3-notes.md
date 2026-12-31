@@ -38,44 +38,39 @@ Cys412) to form a thiocarboxylate (-COSH).
   thiosulfate→cyanide; sulfurated RLD provides sulfur for MOCS2A thiocarboxylation;
   C412 persulfide-forming active-site cysteine essential; MOCS3 and MPT synthase are
   cytosolic. IDA/IMP anchor for GO:0061604, GO:0006777, GO:0005829.
-  ["Mutation of the putative persulfide-forming active-site cysteine residue C412
-  abolished the sulfurtransferase activity of MOCS3-RLD completely"]
+  [source: PMID:15073332 "Mutation of the putative persulfide-forming active-site cysteine residue C412 abolished the sulfurtransferase activity of MOCS3-RLD completely"]
 - PMID:15910006 (Matthies 2005, Biochemistry): MS identifies persulfide on C412; disulfide
   C316-C324; only C412 conserved / catalytic. IDA anchor for GO:0016783.
-  ["direct evidence for the formation of a persulfide group that is exclusively formed on C412"]
+  [source: PMID:15910006 "direct evidence for the formation of a persulfide group that is exclusively formed on C412"]
 - PMID:17459099 (Krepinsky 2007, FEBS J): active-site loop mutagenesis of RLD; Asp417
   charge controls thiosulfate activity; thiosulfate is NOT the physiologic sulfur donor
   in eukaryotes. IMP anchor for GO:0016783.
-  ["in humans and most eukaryotes thiosulfate is not the physiologic sulfur donor for MOCS3"]
+  [source: PMID:17459099 "in humans and most eukaryotes thiosulfate is not the physiologic sulfur donor for MOCS3"]
 - PMID:18650437 (Marelja 2008, JBC): NFS1 is cytosolic sulfur donor for MOCS3; NFS1
   interacts specifically with MOCS3-RLD; sulfur from L-Cys via Nfs1 persulfide.
   EXP/IDA anchor for GO:0061604, GO:0061605, GO:0016783, GO:0006777; IPI with NFS1(Q9Y697).
-  ["Nfs1 interacted specifically with MOCS3-RLD and that sulfur is transferred from
-  L-cysteine to MOCS3-RLD via an Nfs1-bound persulfide intermediate"]
+  [source: PMID:18650437 "Nfs1 interacted specifically with MOCS3-RLD and that sulfur is transferred from L-cysteine to MOCS3-RLD via an Nfs1-bound persulfide intermediate"]
 - PMID:18491921 (Schmitz 2008, Biochemistry): yeast Uba4 (MOCS3 ortholog) N-terminal domain
   adenylates MOCS2A/Urm1 (acyl-adenylate), then persulfurated Uba4 forms thiocarboxylate.
   ISO source (with UniProtKB:P38820 = yeast UBA4) for GO:0061605.
-  ["The N-terminal domain of Uba4 catalyzes the activation of either MOCS2A or Urm1 by
-  formation of an acyl-adenylate bond"]
+  [source: PMID:18491921 "The N-terminal domain of Uba4 catalyzes the activation of either MOCS2A or Urm1 by formation of an acyl-adenylate bond"]
 - PMID:19017811 (Schlieker 2008, PNAS): links URM1 to tRNA thiolation; URM1 activated to
   thiocarboxylate that serves as sulfur donor in tRNA thiolation. IDA anchor for
   GO:0002098, GO:0016779, GO:0016783, GO:0034227, GO:0042292.
-  ["Urm1 is activated by an unusual mechanism to yield a thiocarboxylate intermediate
-  that serves as sulfur donor in tRNA thiolation reactions"]
+  [source: PMID:19017811 "Urm1 is activated by an unusual mechanism to yield a thiocarboxylate intermediate that serves as sulfur donor in tRNA thiolation reactions"]
 - PMID:22453920 (Chowdhury 2012, JBC): DUAL role; MOCS3 activates both MOCS2A and URM1 by
   adenylation + sulfur transfer forming C-terminal thiocarboxylate; deletion of terminal
   Gly abolishes interaction; C-terminus extension relocalizes MOCS3 cytosol→nucleus.
   EXP/IDA anchor for GO:0061604, GO:0061605, GO:0070566, GO:0002143, GO:0006777, GO:0005829.
-  ["MOCS3 activates both MOCS2A and URM1 by adenylation and a subsequent sulfur transfer
-  step for the formation of the thiocarboxylate group at the C terminus of each protein"]
+  [source: PMID:22453920 "MOCS3 activates both MOCS2A and URM1 by adenylation and a subsequent sulfur transfer step for the formation of the thiocarboxylate group at the C terminus of each protein"]
 - PMID:23593335 (Marelja 2013, PLoS ONE; FULL TEXT): NFS1 localized in cytosol; direct
   NFS1-MOCS3 interaction in cytosol; interaction site is C-terminal RLD (KD ~28 nM).
   IDA GO:0005829; IPI with NFS1(Q9Y697).
-  ["these results show that NFS1 interacts with MOCS3 in the cytosol"]
+  [source: PMID:23593335 "these results show that NFS1 interacts with MOCS3 in the cytosol"]
 - PMID:30817134 (Neukranz 2019, Biochemistry): MOCS3 CRISPR knockout in HEK293T abolishes
   sulfite oxidase activity (no Moco) and mcm5s2U thio-modified tRNAs; confirms dual role
   in vivo. IMP anchor for GO:0006777, GO:0034227.
-  ["mcm5s2U thio-modified tRNAs were not detectable"]
+  [source: PMID:30817134 "mcm5s2U thio-modified tRNAs were not detectable"]
 
 ## Interactors (protein binding IPI — bare GO:0005515, marked over-annotated)
 - URM1 (Q9BTM9) — PMID:21209336 (IntAct). Functionally meaningful substrate/partner but

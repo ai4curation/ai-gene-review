@@ -16,17 +16,14 @@ cached full text of PMID:34381247. No deep-research provider call was made.
 ## Function (from human/mouse experimental evidence, transferred)
 
 - GAP for RagC/RagD, activating mTORC1 toward TFEB/TFE3 [source: file:EQUAS/FLCN/FLCN-bioinformatics/human_Q8NFG4-uniprot.txt "Activates mTORC1 by acting as a GTPase-activating protein: specifically stimulates GTP hydrolysis by RagC/RRAGC or RagD/RRAGD"].
-- Non-canonical mTORC1 substrate selectivity: controls TFEB/TFE3, not S6K1/4E-BP1 [human UniProt "Acts as a key
-  component for non-canonical mTORC1-dependent control of the MiT/TFE factors TFEB and TFE3"].
+- Non-canonical mTORC1 substrate selectivity: controls TFEB/TFE3, not S6K1/4E-BP1 [source: file:human/FLCN/FLCN-uniprot.txt "Acts as a key component for non-canonical mTORC1-dependent control of the MiT/TFE factors TFEB and TFE3"] (human UniProt).
 - In low amino acids the lysosomal folliculin complex (LFC) forms and FLCN GAP activity is inhibited; this
-  maximizes TFEB/TFE3 nuclear translocation, so FLCN effects on transcription are indirect [human UniProt "In
-  low-amino acid conditions, the lysosomal folliculin complex (LFC) is formed on the membrane of lysosomes"].
-- Complex: FLCN-FNIP1/2 heterodimer (GO:1990877 FNIP-folliculin RagC/D GAP, human IDA) [human UniProt
-  "GO:1990877; C:FNIP-folliculin RagC/D GAP; IDA:UniProtKB."].
+  maximizes TFEB/TFE3 nuclear translocation, so FLCN effects on transcription are indirect [source: file:human/FLCN/FLCN-uniprot.txt "In low-amino acid conditions, the lysosomal folliculin complex (LFC) is formed on the membrane of lysosomes"] (human UniProt).
+- Complex: FLCN-FNIP1/2 heterodimer (GO:1990877 FNIP-folliculin RagC/D GAP, human IDA) [file:human/FLCN/FLCN-uniprot.txt: GO:1990877; C:FNIP-folliculin RagC/D GAP; IDA:UniProtKB.] (human UniProt).
 - Additional roles: LDHA uncompetitive inhibition [source: PMID:34381247 "we identify the human tumor suppressor folliculin (FLCN) as a binding partner and uncompetitive inhibitor of LDHA"]; autophagy via GABARAP;
   lysosome positioning via RILP/RAB34; primary cilia/LKB1.
 - Localization: lysosome membrane (starvation) and cytosol (fed); also cilia, centrosome, mitotic spindle,
-  nucleus [human UniProt "Also localizes to motile and non-motile cilia, centrosomes and the mitotic spindle"].
+  nucleus [source: file:human/FLCN/FLCN-uniprot.txt "Also localizes to motile and non-motile cilia, centrosomes and the mitotic spindle"] (human UniProt).
 - Mouse knockout: embryonic lethal at 5.5-6.5 dpc [source: file:EQUAS/FLCN/FLCN-bioinformatics/mouse_Q8QZS3-uniprot.txt "Embryonic lethality at 5.5-6.5 dpc"]. Mouse IMP annotations to positive regulation of TGF-beta receptor
   signaling and cell-cell junction assembly exist (DR lines) but the papers are not cached.
 

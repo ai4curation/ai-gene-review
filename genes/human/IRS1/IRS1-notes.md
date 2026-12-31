@@ -21,5 +21,4 @@ IRS1 adaptor signaling.
 Glucose-metabolic rows were kept narrow. PMID:16814735 supports IRS1 in human myoblast glucose metabolism [source: PMID:16814735 "IRS-1 and Akt2 were required for myoblast differentiation and glucose metabolism"], but the cached abstract does not
 resolve glycogen biosynthesis, fatty-acid beta-oxidation or whole-organism glucose homeostasis as direct IRS1 processes.
 Positive regulation of D-glucose import across the plasma membrane is retained as a non-core IRS1 output based on
-PMID:7493946 ["The formation of a multiprotein signaling complex involving the insulin receptor, PTP1D, and IRS-1
-enhances cellular glucose uptake"].
+PMID:7493946 [source: PMID:7493946 "The formation of a multiprotein signaling complex involving the insulin receptor, PTP1D, and IRS-1 enhances cellular glucose uptake"].

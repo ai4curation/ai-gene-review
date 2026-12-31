@@ -10,8 +10,7 @@ high-throughput interactome papers.
 
 - Receptor tyrosine kinase of the insulin/IGF receptor family (PANTHER PTHR24416:SF535 INSULIN
   RECEPTOR). Precursor cleaved into alpha chain (28-758, extracellular) and beta chain (763-1382,
-  single TM segment 957-979, kinase domain 1023-1298) [UniProt P06213 "Tetramer of 2 alpha and 2
-  beta chains linked by disulfide bonds."].
+  single TM segment 957-979, kinase domain 1023-1298) [source: file:human/INSR/INSR-uniprot.txt "Tetramer of 2 alpha and 2 beta chains linked by disulfide bonds."] (UniProt P06213).
 - Native receptor is the alpha2beta2 heterotetramer [source: PMID:1898103 "We conclude that the alpha 2 beta 2 tetramer is the only insulin receptor subunit structure native in intact cells and subsequently isolated from cell membranes."].
 - The receptor is itself the kinase [source: PMID:6849137 "These results suggest that the insulin receptor is itself a protein kinase."].
 - Activation-loop autophosphorylation (Tyr1158/1162/1163 in the older numbering = Tyr1185/1189/1190

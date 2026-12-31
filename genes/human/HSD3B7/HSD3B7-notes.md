@@ -9,14 +9,12 @@ oxidoreductase (C27 3beta-HSD). EC 1.1.1.181. HGNC:18324. Chromosome 16p11.2-12.
   produced by CYP7A1/CYP7B1, oxidising the 3-beta-hydroxyl and isomerising the Delta5
   double bond so that 7alpha-hydroxycholesterol -> 7alpha-hydroxy-4-cholesten-3-one
   (a 3-oxo-Delta4 intermediate). Confirmed in vivo by loss-of-function disease
-  [source: PMID:11067870 "a single C(27) 3beta-HSD enzyme can participate in all known pathways of bile acid synthesis"] (abstract) [PMID:11067870, Reactome R-HSA-192097; quoted from the paper, not in our copy: 7alpha-hydroxycholesterol and NAD+ react to form 4-cholesten-7alpha-ol-3-one, NADH, and H+, in a reaction catalyzed by HSD3B7].
+  [source: PMID:11067870 "a single C(27) 3beta-HSD enzyme can participate in all known pathways of bile acid synthesis"] (abstract) [source: Reactome:R-HSA-192097 "7alpha-hydroxycholesterol and NAD+ react to form 4-cholesten-7alpha-ol-3-one, NADH, and H+, in a reaction catalyzed by HSD3B7"] (PMID:11067870, Reactome R-HSA-192097).
 - **Substrate specificity is C27 bile-acid precursors, not steroidogenic C19/C21 steroids.**
   Active against four 7alpha-hydroxylated sterols; does not metabolise C19/21 steroids
   [source: PMID:11067870 "active against four 7alpha-hydroxylated sterols"] [source: PMID:11067870 "The expressed enzyme did not metabolize several different C(19/21) steroids as substrates"] [source: file:human/HSD3B7/HSD3B7-uniprot.txt "HSD VII is active against four 7-alpha-hydroxylated sterols. Does not metabolize several different C(19/21) steroids as substrates"] (UniProt Q9H2F3) (PMID:11067870). This distinguishes it from the steroidogenic
   paralogs HSD3B1/HSD3B2 (which it shares only 34% identity with).
-- **Localisation: endoplasmic reticulum membrane, multi-pass.** [UniProt Q9H2F3 SUBCELLULAR
-  LOCATION "Endoplasmic reticulum membrane; Multi-pass membrane protein"; two predicted TM
-  helices 289-309, 311-331; PMID:11067870 "microsomal"]. HPA reports a lipid-droplet IF
+- **Localisation: endoplasmic reticulum membrane, multi-pass.** [source: file:human/HSD3B7/HSD3B7-uniprot.txt "Endoplasmic reticulum membrane; Multi-pass membrane protein"] (UniProt Q9H2F3 SUBCELLULAR LOCATION) [source: PMID:11067870 "microsomal"] (two predicted TM helices 289-309, 311-331). HPA reports a lipid-droplet IF
   signal (GO:0005811, IDA); ER is the primary, mechanistically-supported compartment.
 - **Disease.** Congenital bile acid synthesis defect type 1 (CBAS1, MIM:607765): neonatal
   cholestasis, progressive liver disease, fat-soluble-vitamin malabsorption

@@ -4,8 +4,8 @@ Drosophila melanogaster **Echs1** / CG6543 (FlyBase FBgn0033879; UniProt Q0E987,
 
 ## Identity / orthology
 
-- UniProt entry name Q0E987_DROME, SubName "Enoyl-CoA hydratase, short chain 1, isoform A/B", with EC=4.2.1.17 and EC=4.2.1.116 assigned from EMBL records [Echs1-uniprot.txt: "EC=4.2.1.17 {ECO:0000313|EMBL:AAF58326.1, ECO:0000313|EMBL:AAF58327.1}"].
-- Gene symbol `Echs1` and ORF name `CG6543`, FlyBase FBgn0033879 [Echs1-uniprot.txt GN lines]. AGR/CTD cross-reference to human gene CTD:1892 (ECHS1) [Echs1-uniprot.txt: "DR   CTD; 1892; -."].
+- UniProt entry name Q0E987_DROME, SubName "Enoyl-CoA hydratase, short chain 1, isoform A/B", with EC=4.2.1.17 and EC=4.2.1.116 assigned from EMBL records [file:DROME/Echs1/Echs1-uniprot.txt; not found word for word in our copy: EC=4.2.1.17 {ECO:0000313|EMBL:AAF58326.1, ECO:0000313|EMBL:AAF58327.1}].
+- Gene symbol `Echs1` and ORF name `CG6543`, FlyBase FBgn0033879 [Echs1-uniprot.txt GN lines]. AGR/CTD cross-reference to human gene CTD:1892 (ECHS1) [source: file:DROME/Echs1/Echs1-uniprot.txt "CTD; 1892; -."].
 - Domain architecture: crotonase-like fold — CDD cd06558 "crotonase-like"; Pfam PF00378 ECH_1; InterPro IPR001753 Enoyl-CoA_hydra/iso, IPR014748 Enoyl-CoA_hydra_C, IPR018376 Enoyl-CoA_hyd/isom_CS; PROSITE PS00166 ENOYL_COA_HYDRATASE; PANTHER PTHR11941:SF54 "ENOYL-COA HYDRATASE, MITOCHONDRIAL"; SUPFAM SSF52096 ClpP/crotonase [Echs1-uniprot.txt DR lines]. This is the canonical short-chain enoyl-CoA hydratase (crotonase) signature.
 - The fly protein is 295 aa with an N-terminal region rich in Arg/Ser resembling a mitochondrial targeting presequence (MANIAKIFAS RAQCVLQAAA RQPQVATRFS SSS...) [Echs1-uniprot.txt SQ]. Consistent with a matrix enzyme, though the transit peptide is not experimentally annotated in this TrEMBL entry.
 

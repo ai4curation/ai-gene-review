@@ -18,7 +18,7 @@ lineage (`just paint-losses ECOLI aroB`).
 
 - 3-Dehydroquinate synthase (DHQS, EC 4.2.3.4), step 2 of the shikimate pathway:
   DAHP = 3-dehydroquinate + phosphate (RHEA:21968).
-  [UniProt P07639 CC FUNCTION "Catalyzes the conversion of 3-deoxy-D-arabino-heptulosonate 7-phosphate (DAHP) to dehydroquinate (DHQ)."]
+  [source: file:ECOLI/aroB/aroB-uniprot.txt "Catalyzes the conversion of 3-deoxy-D-arabino-heptulosonate 7-phosphate (DAHP) to dehydroquinate (DHQ)."] (UniProt P07639 CC FUNCTION)
 - Gene-enzyme link and purification: [source: PMID:6386050 "Dehydroquinate synthase has been purified 9000-fold from Escherichia coli K-12 (strain MM294)."]
   [source: PMID:6386050 "The synthase is encoded by the aroB gene"]
   Overexpression from the cloned gene raised activity: [source: PMID:6386050 "Subcloning of the aroB gene behind a tac promoter results in E. coli transformants that produce 1000 times more enzyme than MM294"]

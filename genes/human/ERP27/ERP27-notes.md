@@ -6,7 +6,7 @@ UniProt Q96DN0. ER-lumenal, non-catalytic PDI-family member. 273 aa, ER-retentio
 - NON-CATALYTIC: lacks CXXC active-site motif -> redox-inactive PDI-family member.
   - [source: file:human/ERP27/ERP27-uniprot.txt "Does not contain a CXXC active site motif indicating that it is a catalytically redox-inactive member of the protein disulfide isomerase family."]
 - Binds unfolded proteins via a hydrophobic pocket in its C-terminal (b'-like) domain, distinguishing folded vs unfolded.
-  - [file "Specifically binds unfolded proteins and may recruit protein disulfide isomerase PDIA3 to unfolded substrates"]
+  - [source: file:human/ERP27/ERP27-uniprot.txt "Specifically binds unfolded proteins and may recruit protein disulfide isomerase PDIA3 to unfolded substrates"]
   - [source: PMID:23192347 "ERp27 is able to distinguish between folded and unfolded substrates, only interacting with the latter. ERp27 is up-regulated during ER stress, thus presumably allowing it to bind accumulating misfolded substrates and present them to ERp57 for catalysis."]
 - Recruits/presents substrates to PDIA3/ERp57 (catalytic partner). PDIA3-binding site = residues 230-233 (E231/W232/D233 critical).
   - "ERp27, a new non-catalytic endoplasmic reticulum-located human protein disulfide isomerase family member, interacts with ERp57." (PMID:16940051)
@@ -14,7 +14,7 @@ UniProt Q96DN0. ER-lumenal, non-catalytic PDI-family member. 273 aa, ER-retentio
 - ER stress-induced. Pancreas-enriched (HPA tissue enriched pancreas).
 
 ## Localization
-- ER lumen [file "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen"].
+- ER lumen [source: file:human/ERP27/ERP27-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen"].
 
 ## Action plan
 - protein folding (GO:0006457) IBA - KEEP_AS_NON_CORE (assists folding as chaperone/substrate-presenter, not a foldase; downstream).

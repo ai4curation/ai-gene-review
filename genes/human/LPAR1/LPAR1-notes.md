@@ -223,11 +223,9 @@ experimental annotations.
   curated line from an unreadable paper. Kept KEEP_AS_NON_CORE (ligand-driven pool of a PM GPCR).
 - Readable full texts fetched and read: PMID:24657741 (PMC4064372, DOI 10.1016/j.freeradbiomed.2014.03.017):
   endogenous LPAR1 in PC3 cells, anti-LPAR1 antibody with blocking-peptide control, colocalizes
-  with EEA1 before and after LPA ["show extensive association with an early endosomal marker,
-  EEA1, both before and after exogenous LPA addition"]. PMID:23145131 (PMC3493537, DOI
+  with EEA1 before and after LPA [source: PMID:24657741 "show extensive association with an early endosomal marker, EEA1, both before and after exogenous LPA addition"]. PMID:23145131 (PMC3493537, DOI
   10.1371/journal.pone.0049227): FLAG-LPA1 stably expressed in HEK293 moves through APPL1
-  endosomes to EEA1 early endosomes by 30 min after LPA ["they dissociate from one another before
-  LPA1 reaches early (EEA1) endosomes (30 min)"].
+  endosomes to EEA1 early endosomes by 30 min after LPA [source: PMID:23145131 "they dissociate from one another before LPA1 reaches early (EEA1) endosomes (30 min)"].
 - Two independent unperturbed, marker-resolved lines agree on the early endosome, so a NEW IC
   GO:0005769 early endosome row was added beside the root. Not counted: PMID:12668728 (Rab5 S34N
   perturbation, HeLa, not cached) and PMID:37054840 (FRET with overexpressed Rab constructs).

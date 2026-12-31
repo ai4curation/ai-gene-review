@@ -10,7 +10,7 @@
 ## Function summary
 
 - Scaffold for Fe-S cluster assembly on IscS: UniProt (curated, PubMed:11577100,
-  22203963) ["A scaffold on which IscS assembles Fe-S clusters."]; the S-state
+  22203963) [source: file:ECOLI/iscU/iscU-uniprot.txt "A scaffold on which IscS assembles Fe-S clusters."]; the S-state
   "helps it dissociate from IscS to transfer the Fe-S to an acceptor".
 - Sulfur transfer from IscS: [source: PMID:11577100 "IscS catalyzed transfer of (35)S from [(35)S]cysteine to IscU in the absence of additional thiol reagents"]; covalent
   disulfide between IscS Cys328 and IscU Cys63 [source: PMID:11972033 "We here report that a covalent bond is formed between Cys-328 of IscS and Cys-63 of IscU."]; IscU

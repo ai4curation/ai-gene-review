@@ -164,8 +164,7 @@ Points where the review departs from GOA, with the reasoning:
 - **GO:0031996 "thioesterase binding" / GO:0031625 "ubiquitin protein ligase binding"
   (IPI, PMID:11279055).** That paper is a bioinformatics-driven survey in which the isolated
   TRAF domains of MUL/TRIM37 and USP7 bound *all six* TRAFs in vitro
-  ["MUL and USP7 are capable of binding in vitro via their TDs to all of the previously
-  identified TRAF family proteins (TRAF1, TRAF2, TRAF3, TRAF4, TRAF5, and TRAF6)"], i.e. a
+  [source: PMID:11279055 "MUL and USP7 are capable of binding in vitro via their TDs to all of the previously identified TRAF family proteins (TRAF1, TRAF2, TRAF3, TRAF4, TRAF5, and TRAF6)"], i.e. a
   pan-TRAF, non-selective interaction. Kept, but non-core. (Independently, TRAF3 genuinely
   binds ubiquitin thioesterases OTUB1/OTUB2/OTUD5 (= DUBA), so the term itself is not wrong.)
 - **GO:1902554 "serine/threonine protein kinase complex" (NAS, PMID:24622840).** From the

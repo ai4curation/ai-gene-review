@@ -8,4 +8,4 @@ Canonical difference at 70: Q8TD33 has I, P0DMR2 has R.
 Substituting I70R (rs2686894) in Q8TD33 reproduces the complete P0DMR2 sequence.
 ```
 
-A peptide compatible with P0DMR2 is also compatible with the SCGB1C1 I70R protein. This comparison concerns protein identification by sequence. HuRI used defined ORF constructs in its interaction screen. [UniProt Q8TD33](https://www.uniprot.org/uniprotkb/Q8TD33/entry) [PMID:32296183 “We screened this search space a total of nine times with a panel of three Y2H assay versions (Fig. 1a, b).”]
+A peptide compatible with P0DMR2 is also compatible with the SCGB1C1 I70R protein. This comparison concerns protein identification by sequence. HuRI used defined ORF constructs in its interaction screen. [UniProt Q8TD33](https://www.uniprot.org/uniprotkb/Q8TD33/entry) [source: PMID:32296183 "We screened this search space a total of nine times with a panel of three Y2H assay versions (Fig. 1a, b)."]

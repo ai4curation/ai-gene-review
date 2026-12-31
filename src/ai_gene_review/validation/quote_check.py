@@ -53,6 +53,7 @@ from typing import Any, Iterator, List, Optional, Sequence, Union
 import yaml
 
 from ai_gene_review.validation.markdown_quotes import (
+    holds_markers,
     iter_markdown_quotes,
     malformed_markers,
 )
@@ -95,6 +96,8 @@ DEFAULT_GLOBS = (
     "models/**/*.yaml",
     "projects/**/*.yaml",
     "issues/*/*/issue.yaml",
+    "rubrics/checklists/**/*.yaml",
+    "rubrics/examples/*.yaml",
     "src/ai_gene_review/data/imodulon_assays/*.yaml",
 )
 
@@ -108,12 +111,18 @@ SIDECAR_GLOBS = (
     "interpro/*/*/*.yaml",
 )
 
-#: Pages whose quotes are ``[source: ID "exact words"]`` markers (``markdown_quotes``).
-MARKDOWN_GLOBS = ("projects/**/*.md",)
-
-#: Gene notes are being moved to the marker file by file (issue #10425). One that uses it is
-#: checked; its older ``[PMID:1 "words"]`` quotes are not errors until all are moved.
-GENE_MARKDOWN_GLOBS = ("genes/*/*/*.md",)
+#: Markdown whose quotes are ``[source: ID "exact words"]`` markers (``markdown_quotes``).
+#: Research reports from providers are left out (``_is_our_own``).
+MARKDOWN_GLOBS = (
+    "projects/**/*.md",
+    "genes/*/*/**/*.md",
+    "modules/*.md",
+    "interpro/**/*.md",
+    "gocams/**/*.md",
+    "rules/**/*.md",
+    "terms/**/*.md",
+    "issues/**/*.md",
+)
 
 #: Directories excluded from the default scope: frozen experiment snapshots whose
 #: ``file:`` ids were written relative to a copied tree, not to this repository.
@@ -180,6 +189,13 @@ def iter_quotes(data: Any) -> Iterator[Quote]:
      ('evidence[0].supporting_text', 'PMID:1', 'b'),
      ('gaps[0].provenance[0].supporting_text', 'Reactome:R-1', 'c'),
      ('orphan.supporting_text', None, 'd')]
+
+    A review checklist (``rubrics/``) keeps its quote in ``excerpt``, beside a
+    ``reference_id`` or the ``file_path`` it was copied from.
+
+    >>> receipt = {"evidence": [{"file_path": "genes/a.md", "line": 3, "excerpt": "e"}]}
+    >>> [(q.path, q.reference_id, q.text) for q in iter_quotes(receipt)]
+    [('evidence[0].excerpt', 'file:genes/a.md', 'e')]
     """
 
     def walk(node: Any, path: str, inherited: Optional[str]) -> Iterator[Quote]:
@@ -194,6 +210,19 @@ def iter_quotes(data: Any) -> Iterator[Quote]:
                     f"{path}.supporting_text" if path else "supporting_text",
                     ref.strip() if ref else None,
                     text,
+                )
+            excerpt = node.get("excerpt")
+            source = own or (
+                f"file:{node['file_path']}"
+                if isinstance(node.get("file_path"), str)
+                else None
+            )
+            # A checklist has no references[] list, so an excerpt inherits no source.
+            if isinstance(excerpt, str) and excerpt.strip():
+                yield Quote(
+                    f"{path}.excerpt" if path else "excerpt",
+                    source.strip() if source else None,
+                    excerpt,
                 )
             for key, value in node.items():
                 if key == "references" and isinstance(value, list):
@@ -320,9 +349,11 @@ def citation_errors(data: Any, project_root: Path = PROJECT_ROOT) -> List[str]:
         ).strip()
         if not ref:
             yield f"{path} names no source; give its reference_id"
-        elif not fields.get("supporting_text") and local_prefix(ref) is not None:
-            source = resolve_local_source(ref, project_root)
-            if source is None or not source.exists():
+        elif (
+            not str(fields.get("supporting_text") or "").strip()
+            and local_prefix(ref) is not None
+        ):
+            if resolve_local_source(ref, project_root) is None:
                 yield f"{path} cites {ref}, which does not exist"
 
     return list(walk(data, ""))
@@ -374,21 +405,34 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     )
 
 
+def _is_our_own(path: Path) -> bool:
+    """Whether we wrote a markdown file; the output of a provider or model is kept as it came.
+
+    >>> _is_our_own(Path("X-notes.md")), _is_our_own(Path("X-deep-research-manual.md"))
+    (True, True)
+    >>> [_is_our_own(Path(name)) for name in (
+    ...     "X-deep-research-falcon.md", "X-falcon-research.md", "X-citations.md",
+    ...     "X-bioreason-rl-predictions.md", "X-hypotheses/topic/openscientist.md")]
+    [False, False, False, False, False]
+    """
+    if any(part.endswith(("-hypotheses", "_artifacts")) for part in path.parts):
+        return False
+    return path.name.endswith("-deep-research-manual.md") or not re.search(
+        r"-deep-research|-(falcon-research|citations|wikicrow|predictions)\.md$",
+        path.name,
+    )
+
+
 def default_markdown_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     """The markdown pages ``just validate-quotes`` checks when no files are given."""
-    pages = [
+    pages = {path for pattern in MARKDOWN_GLOBS for path in project_root.glob(pattern)}
+    return sorted(
         path
-        for pattern in MARKDOWN_GLOBS
-        for path in project_root.glob(pattern)
-        if not any(part in EXCLUDED_PARTS for part in path.parts)
-    ]
-    notes = [
-        path
-        for pattern in GENE_MARKDOWN_GLOBS
-        for path in project_root.glob(pattern)
-        if "-deep-research" not in path.name and b"[source:" in path.read_bytes()
-    ]
-    return sorted([*pages, *notes])
+        for path in pages
+        if _is_our_own(path)
+        and not any(part in EXCLUDED_PARTS for part in path.parts)
+        and holds_markers(path.read_text(errors="replace"))
+    )
 
 
 @dataclass(frozen=True)
@@ -413,21 +457,20 @@ def markdown_quotes(text: str) -> List[Quote]:
     ]
 
 
-def check_markdown(text: str, old_form: bool = True) -> FileResult:
+def check_markdown(text: str) -> FileResult:
     """Check every ``[source: ID "exact words"]`` marker of a markdown page.
 
     >>> check_markdown('No quotes here, only [a link](x.md).')
     FileResult(quotes=[], title_errors=[], marker_errors=[], citation_errors=[])
     """
     quotes = [check_quote(quote) for quote in markdown_quotes(text)]
-    return FileResult(quotes, [], malformed_markers(text, old_form))
+    return FileResult(quotes, [], malformed_markers(text))
 
 
 def _check_file(path: Path) -> Union[FileResult, str]:
     """Check one file, or return the YAML error text if it cannot be parsed."""
     if path.suffix == ".md":
-        in_genes = (repo_path(path) or "").startswith("genes/")
-        return check_markdown(path.read_text(), old_form=not in_genes)
+        return check_markdown(path.read_text())
     try:
         data = safe_load(path.read_text())
     except yaml.YAMLError as exc:  # reported by main, which keeps checking the rest

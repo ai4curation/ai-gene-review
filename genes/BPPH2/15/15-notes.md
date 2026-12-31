@@ -37,20 +37,15 @@ C-terminal LysM repeats appended to the GH24 catalytic domain
 peptidoglycan binding.", two PF01476/PS51782 matches in the record).
 
 UniProt curates the mechanism as the canonical holin/endolysin sequence:
-[`file:BPPH2/15/15-uniprot.txt` "Endolysin with lysozyme activity that degrades
-host peptidoglycans and participates with the holin and spanin proteins in the
-sequential events which lead to the programmed host cell lysis releasing the
-mature viral particles."] and [`file:BPPH2/15/15-uniprot.txt` "The endolysin is
-cytoplasmic, but can reach the periplasmic space with the help of the holins
-which disrupt the host cell membrane."]. Family placement:
-[`file:BPPH2/15/15-uniprot.txt` "Belongs to the glycosyl hydrolase 24 family."],
-[`file:BPPH2/15/15-uniprot.txt` "Pfam; PF00959; Phage_lysozyme; 1."].
+[source: file:BPPH2/15/15-uniprot.txt "Endolysin with lysozyme activity that degrades host peptidoglycans and participates with the holin and spanin proteins in the sequential events which lead to the programmed host cell lysis releasing the mature viral particles."] and [source: file:BPPH2/15/15-uniprot.txt "The endolysin is cytoplasmic, but can reach the periplasmic space with the help of the holins which disrupt the host cell membrane."]. Family placement:
+[source: file:BPPH2/15/15-uniprot.txt "Belongs to the glycosyl hydrolase 24 family."],
+[source: file:BPPH2/15/15-uniprot.txt "Pfam; PF00959; Phage_lysozyme; 1."].
 
 The holin partner is independently established: [source: PMID:8432697 "Phage phi 29 gene 14, the product of which is required for efficient lysis of Bacillus subtilis, was cloned in Escherichia coli."] and [source: PMID:8432697 "Production of protein 14 in E. coli resulted in cell death, whereas production of protein 14 concomitantly with the phi 29 lysozyme or unrelated murein-degrading enzymes led to lysis, suggesting that membrane-bound protein 14 induces a nonspecific lesion in the cytoplasmic membrane."]. The division of labour is stated flatly
 in [source: PMID:7831803 "The 131-codon gene 14 of Bacillus subtilis phage phi 29 encodes the holin function, whereas the downstream gene 15 codes for a lysozyme."].
 
 One caution worth noting but not acting on: the entry records
-[`file:BPPH2/15/15-uniprot.txt` "Lacks the conserved Asp active site."]. This
+[source: file:BPPH2/15/15-uniprot.txt "Lacks the conserved Asp active site."]. This
 is a HAMAP sequence observation; it does not survive as a doubt about activity,
 because the purified protein was assayed and is a lysozyme (PMID:3469652).
 Only Glu15 is annotated as proton donor/acceptor.
