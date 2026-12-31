@@ -407,7 +407,9 @@ The thioether evidence is the two cysteines, and the conclusion rests on them: C
 Cys115 are intra-subunit, so the covalent attachment is, whatever the His annotations say.
 `F2KMU8` annotates identically, 8/8 and 6/6, which is why His165 can be the distal ligand
 there and still carry `covalent`. So the attachment is intra-subunit
-and fully in the sequence; only the *distal* axial ligand H73 comes from the next subunit.
+and fully in the sequence; the next subunit contributes H73 and nothing else. Which of H73 and
+H116 is the distal ligand is a reading from the motif, not a statement of either source: the paper
+uses neither word and the record annotates the two identically.
 
 That changes the lesson, not the result. The screen's pattern set covered `CXXCH`, `CXXXCH`
 and `C.{4,20}CH` — everything longer than canonical and nothing shorter — so the hole was in
@@ -429,7 +431,8 @@ was wrong.
 
 **AvECN is the contrast that makes this interesting.** Its record groups the same way, and all
 four of its hemes use canonical motifs (`CEKCH`, `CGECH`, `CMACH`, `CIACH`); the paper's
-"heme 1" is attached by `CEKCH` at 46–50 and the adjacent subunit contributes only the distal
+"heme 1" is attached by `CEKCH` at 46–50 and the adjacent subunit contributes only the (on the
+motif reading, distal)
 axial ligand H165. So of the two archaeal filaments, only PcECN needs a non-canonical motif,
 and whether `CXCH` attachment is general in this class is now the open question — a better one
 than the review was asking.
@@ -463,7 +466,7 @@ not a constant.
   limit, not the sequence.** `A3MW92` binds four hemes through three *canonical* motifs,
   and an earlier revision of this page concluded that a heme coordinated across a subunit
   interface "is invisible to any single-sequence rule". That was wrong: its heme 3 is
-  attached by a `CXCH` that is fully in the sequence, and only its distal axial ligand comes
+  attached by a `CXCH` that is fully in the sequence, and only its other axial ligand comes
   from the neighbouring subunit. The pattern set now includes `CXCH`. A counter is only as
   good as its vocabulary, and the next hole will look exactly like this one did.
 - **A motif is not necessarily a heme.** `CXXCH`, `CXCH`, `CXXXCH` and long-linker variants

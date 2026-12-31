@@ -381,7 +381,8 @@ Then the real result. **A floor of four hemes lost the PcECN entirely.** `A3MW92
 four hemes through only three *canonical* CXXCH motifs. The stated cause was that motif count
 must underestimate heme count in a filament, and that was wrong: its heme 3 is attached
 by a `CXCH` at 113–116, one residue shorter than canonical and fully in the sequence, with
-only the distal axial ligand coming from the neighbouring subunit. The hole was in the
+only its other axial ligand coming from the neighbouring subunit, which the motif reading takes
+to be the distal one. The hole was in the
 counter's pattern vocabulary, which covered everything longer than canonical and nothing
 shorter. With `CXCH` added a floor of 4 finds it; the floor stays at 3 as the safe setting.
 At `--min-hemes 4` and the old pattern set the screen returned **nothing at all** from a proteome
