@@ -28,8 +28,8 @@ uv run ai-gene-review alphafold report O27134 --output /tmp/O27134.yaml
 ## Headline
 
 **The report changed no rule verdict — but for the opposite reason to the gene
-pilot.** There, eight of ten cases were silent because the decisive residue was not
-in the record. Here the report *spoke* in three of the four rules, and what it said
+pilot.** There, six of ten cases were silent because the decisive residue was not in
+the record. Here the report *spoke* in three of the four rules, and what it said
 agreed with the review every time: it **corroborated the discriminating feature**
 that two reviews had derived from sequence alone, showed the third rule's defect
 when a correct and an incorrect member were read side by side, and was silent only
