@@ -117,7 +117,7 @@ sdc gene. Existing parts renumbered 3-8.
 
 Boundary decisions:
 - **Dosage compensation complex proper excluded** (dpy-27/26/28, dpy-21,
-  mix-1, capg-1): chromosome-wide X repression machinery, not sex-fate
+  dpy-30, mix-1, capg-1): chromosome-wide X repression machinery, not sex-fate
   specification; rare dpy XX escapers develop as hermaphrodites
   (PMID:11937488). The sdc genes are in for her-1 repression, with their
   dosage-compensation role stated on their annotons.
@@ -129,3 +129,16 @@ Boundary decisions:
   ATP (PMID:12672694), mechanism unknown (knowledge gap in its review).
 - mab-23 and other dimorphic DMRTs are in the companion DMRT module
   (PR #8473), cross-referenced in notes.
+
+## 2026-12-31 boundary re-audit (second pass)
+
+Verified annotons present for fem-1, fem-2, fem-3, cul-2 (FEM complex active
+units), tra-1, her-1, tra-2, tra-3 (optional modulator), fog-1 and fog-3, plus
+fox-1/xol-1/sdc-1/sdc-2/sdc-3 upstream and mab-3/dmd-3/ceh-30/egl-1 outputs:
+23 annotons in 8 parts. Boundary completed: dpy-30 added to the excluded DCC
+list (regulatory subcomplex with sdc-1/2/3 and dpy-21, but no her-1 role), and
+the germline sperm/oocyte-switch modulators gld-1, mog-1..mog-6 and
+fbf-1/fbf-2 named as unmodeled (they tune tra-2/fem-3 translation in the germ
+line; no reviews yet), alongside the already-named sex-1/ceh-39/sea-1 X-signal
+inputs. No new curation: the remaining unmodeled genes are inputs/modulators,
+not cascade steps.
