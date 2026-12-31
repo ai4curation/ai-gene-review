@@ -274,7 +274,10 @@ sulfhydryl oxidase activity.
 of its InterPro entry, or the term holds equally well across the entry, so adding
 the term to interpro2go on that entry does the same job. A mapping written at
 Pfam level is the only route for 17 headline pairs, six of them in the
-well-supported set, from five families. The larger gain is a list of terms to
+well-supported set, from five families. Those 17 are the headline pairs whose
+family is in no InterPro entry (10 of them) or whose entry holds the term less
+purely than the family does (7); the census reports the route counts but not that
+combination. The larger gain is a list of terms to
 request on existing InterPro entries.
 
 **Curated rules from the Pfam-only candidates** (merged 2026-12-31 in
@@ -319,14 +322,18 @@ subunits. A plain mapping would mis-annotate those, so each needs a restricting
 condition and belongs in a curated rule (`rules/curated`).
 
 **Pfam in the restricting rules we have.** Before the four rules above, none of
-the eleven curated rules used a Pfam condition; they used InterPro, taxon, CDD
-and FunFam conditions. The 35 InterPro entries with a proposed removal or
-narrowing in `projects/INTERPRO/interpro2go.sssom.yaml` mention Pfam only in
-comments. For 17 of those entries a Pfam family is found on between 5% and 95% of
-the reviewed members and could serve as a splitting condition, for example
+the eleven rules that restrict an interpro2go mapping used a Pfam condition; they
+used InterPro, taxon, CDD and FunFam conditions. (There were fourteen curated
+rules in all; the other three are new coverage or replace an ARBA rule.) The
+InterPro entries with a proposed removal or narrowing in
+`projects/INTERPRO/interpro2go.sssom.yaml` mention Pfam only in comments: 35 such
+entries when the census was taken on 2026-11-25, and 43 on 2026-12-30, since that
+file keeps growing. For 17 of the 35 a Pfam family is found on between 5% and 95%
+of the reviewed members and could serve as a splitting condition, for example
 PF00069 against PF07714 within the protein kinase domain entry. Whether any of
 them separates right from wrong members is untested; the
-[census](PFAM/HIGH_VALUE_UNIQUE.md) lists them (refreshed 2026-11-25).
+[census](PFAM/HIGH_VALUE_UNIQUE.md) lists the 35 (refreshed 2026-11-25), and the
+later entries are not yet covered.
 
 Limits: purity is measured on reviewed members only; a Swiss-Prot term may itself
 be electronic; only molecular function is tested; and several headline families
